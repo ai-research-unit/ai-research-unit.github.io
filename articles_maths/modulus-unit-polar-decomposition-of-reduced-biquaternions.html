@@ -93,34 +93,32 @@ $$</p>
 \breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}
 $$</p>
 <p>taken in the cone $P$, the unit factor being $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$, which satisfies $u\bar u=1$. In the complex algebra the same formulas read $\varrho=\sqrt{Q\bar Q}$ and $u=Q/\varrho$; the difference is that the positive square root now lives in a two-dimensional cone, not in a ray, and that the unit factor runs on a two-torus, not on a circle.</p>
-<p>In the coordinates $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the two circular components are the two complex numbers $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$. The modulus–unit decomposition is therefore a pair of complex modulus–unit decompositions, written in the algebra. This is the source of every difference from the complex case: the modulus is doubled, the phase is doubled, the unit factor is a torus, and the failure set is the union of two real two-planes rather than the origin alone.</p>
+<p>In the coordinates $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ the two circular components are the two complex numbers $Q_+$ and $Q_-$. The modulus–unit decomposition is therefore a pair of complex modulus–unit decompositions, written in the algebra. This is the source of every difference from the complex case: the modulus is doubled, the phase is doubled, the unit factor is a torus, and the failure set is the union of two real two-planes rather than the origin alone.</p>
 <p>The decomposition is the algebraic member of the three polar decompositions of the algebra. The modulus–unit form, treated here, uses the bar, the positive square root and the unit torus, and chooses no coordinate on the torus. The rational-chart form puts the Cayley coordinate on each circle of the torus, and is developed in <em>Rational-Chart Polar Decomposition of Reduced Biquaternions</em>. The exponential form puts the Lie-algebra coordinate on the torus, and is developed in <em>Polar Decomposition of Reduced Biquaternions</em>.</p>
 <p>The plan is as follows. The two factors are defined (§<em>The Two Factors</em>), existence and uniqueness are proved (§<em>Existence and Uniqueness</em>), the group of invertibles and the torus are described (§<em>The Group of Invertibles and the Torus</em>), the two planes of the bar are classified (§<em>The Two Axes</em>), the matrix picture is given (§<em>The Matrix Picture</em>), examples are computed (§<em>Worked Examples</em>), and the place of the algebra in the family is recorded (§<em>The Other Algebras</em>).</p>
 <p>Every numerical value displayed below was recomputed in double precision.</p>
 <h2 id="the-two-factors">The Two Factors</h2>
 <h3 id="the-norm-and-the-modulus">The Norm and the Modulus</h3>
-<p>Let $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$. The <strong>bar</strong> is the involution</p>
+<p>Let $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$. The <strong>bar</strong> is the involution</p>
 <p>$$
-\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}.
+\bar Q_t - \bar Q_r\vec u_{\mathrm r} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r.
 $$</p>
 <p>It fixes $1$ and $i\vec u_{\mathrm r}$ and negates $i$ and $-\vec u_{\mathrm r}$. The algebra carries two quadratic norms. The <strong>reduced norm</strong> is</p>
 <p>$$
-\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=Q_{\mathrm{id},+}Q_{\mathrm{id},-},
+\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = Q_+Q_-, 
 $$</p>
-<p>complex-valued, multiplicative, and vanishing exactly on the two complex lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, that is on the zero divisors. The <strong>squared Euclidean norm</strong> is</p>
+<p>complex-valued, multiplicative, and vanishing exactly on the two complex lines $Q_t = -iQ_r$ and $Q_t = iQ_r$, that is on the zero divisors. The <strong>squared Euclidean norm</strong> is</p>
 <p>$$
-\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2,
+\langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2}, 
 $$</p>
 <p>real and positive definite. Neither form is the modulus: the first is complex and vanishes on the zero divisors, the second is real but is not multiplicative.</p>
 <p>The product $\breve Q\bar{\breve Q}$ is computed from the bar:</p>
 <p>$$
-\breve Q\bar{\breve Q}=(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})(\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}})
-=\bigl(|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})
-=q+i\vec u_{\mathrm r}q',
+\breve Q\bar \breve Q = (Q_t + Q_r\vec u_{\mathrm r})(\bar Q_t - \vec u_{\mathrm r}\bar Q_r) = \bigl(|Q_t|^{2} + |Q_r|^{2}\bigr) + 2i\vec u_{\mathrm r}\operatorname{Re}(iQ_t\bar Q_r) = q + iq'\vec u_{\mathrm r}, 
 $$</p>
-<p>with $q=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2$ and $q'=2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})$. The key identity is</p>
+<p>with $q = |Q_t|^{2} + |Q_r|^{2}$ and $q' = 2\operatorname{Re}(iQ_t\bar Q_r)$. The key identity is</p>
 <p>$$
-q^2-q'{}^2=|Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2|^2=|\langle\breve Q\rangle_{\mathrm{ts}}|^2.
+q^{2} - q'^{2} = |Q_t^{2} + Q_r^{2}|^{2} = |\langle \breve Q\rangle_{\mathrm{ts}}|^{2}.
 $$</p>
 <p>For an invertible element the right side is positive, so $q&gt;|q'|$, and $\breve Q\bar{\breve Q}$ lies in the positive cone</p>
 <p>$$
@@ -142,7 +140,7 @@ $$</p>
 $$</p>
 <p>Then</p>
 <p>$$
-\varrho_+=|Q_{\mathrm{id},+}|,\qquad \varrho_-=|Q_{\mathrm{id},-}|,\qquad \varrho_+\varrho_-=\sqrt{q^2-q'{}^2}=|\langle\breve Q\rangle_{\mathrm{ts}}|.
+\varrho_+=|Q_+|,\qquad \varrho_-=|Q_-|,\qquad \varrho_+\varrho_-=\sqrt{q^2-q'{}^2}=|\langle\breve Q\rangle_{\mathrm{ts}}|.
 $$</p>
 <p>Conversely,</p>
 <p>$$
@@ -153,9 +151,9 @@ $$</p>
 $$</p>
 <p><em>Proof.</em> Since $\breve M_{\mathrm{mod}}^2=q+i\vec u_{\mathrm r}q'$ and $\breve M_{\mathrm{mod}}^2=(x^2+y^2)+2xyi\vec u_{\mathrm r}$, one has $x^2+y^2=q$ and $2xy=q'$. Hence</p>
 <p>$$
-(x+y)^2=x^2+y^2+2xy=q+q'=|Q_{\mathrm{id},+}|^2,
+(x+y)^2=x^2+y^2+2xy=q+q'=|Q_+|^2,
 $$</p>
-<p>because $|Q_{\mathrm{id},+}|^2=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2+2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})=q+q'$; and similarly $(x-y)^2=q-q'=|Q_{\mathrm{id},-}|^2$. Both $x\pm y$ are positive because $x&gt;|y|$, so $\varrho_\pm=|Q_{\mathrm{id},\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{bst}}\pm\sinh\theta_{\mathrm{bst}}=e^{\pm\theta_{\mathrm{bst}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$.</p>
+<p>because $|Q_+|^{2} = |Q_t|^{2} + |Q_r|^{2} + 2\operatorname{Re}(iQ_t\bar Q_r) = q + q'$; and similarly $(x-y)^2=q-q'=|Q_-|^2$. Both $x\pm y$ are positive because $x&gt;|y|$, so $\varrho_\pm=|Q_{\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{bst}}\pm\sinh\theta_{\mathrm{bst}}=e^{\pm\theta_{\mathrm{bst}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$.</p>
 <p>The modulus therefore carries two positive scales, $\varrho_+$ and $\varrho_-$. The reduced norm sees only their product $\varrho_+\varrho_-$, and the Euclidean norm only their sum of squares $\varrho_+^2+\varrho_-^2$; neither form distinguishes the two scales from their interchange, and the pair carries the sign of the boost, which both forms lose. No scalar modulus exists, and the modulus is genuinely two-dimensional.</p>
 <h3 id="the-unit-factor-and-the-torus">The Unit Factor and the Torus</h3>
 <p>The <strong>unit factor</strong> is</p>
@@ -172,7 +170,7 @@ $$</p>
 T^2=\{\,u\in\mathbb{B}_{\mathrm{red}}:u\bar u=1\,\}.
 $$</p>
 <p>It is a group under multiplication: if $u\bar u=v\bar v=1$ then $(uv)\overline{(uv)}=uv\bar u\bar v=1$, and the inverse of $u$ is $\bar u$. It is closed and bounded in $\mathbb{B}_{\mathrm{red}}\cong\mathbb{R}^4$, hence compact.</p>
-<p><strong>Proposition (the torus as a product of two circles).</strong> Let $u=u_{\mathrm{sc}}+i\vec u_{\mathrm r}u_{\mathrm{vect}}$. Then</p>
+<p><strong>Proposition (the torus as a product of two circles).</strong> Let $u = u_t + u_r\vec u_{\mathrm r}$. Then</p>
 <p>$$
 u\bar u=1\quad\Longleftrightarrow\quad |u_{+}|=|u_{-}|=1.
 $$</p>
@@ -182,16 +180,16 @@ u\longmapsto(u_{+},\ u_{-})
 $$</p>
 <p>is a bijection from $T^2$ onto $S^1\times S^1$, with inverse</p>
 <p>$$
-u_{\mathrm{sc}}=\frac{u_{+}+u_{-}}{2},\qquad u_{\mathrm{vect}}=\frac{u_{+}-u_{-}}{2},\qquad u_{+}=u_{\mathrm{sc}}+u_{\mathrm{vect}},\quad u_{-}=u_{\mathrm{sc}}-u_{\mathrm{vect}}.
+u_t = \frac{u_+ + u_-}{2},  \qquad u_r = i\frac{u_+ - u_-}{2},  \qquad u_+ = u_t - iu_r,  \quad u_- = u_t + iu_r.
 $$</p>
-<p><em>Proof.</em> From the computation of $u\bar u$, the condition $u\bar u=1$ is $|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2=1$ and $\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=0$. Then</p>
+<p><em>Proof.</em> From the computation of $u\bar u$, the condition $u\bar u=1$ is $|u_t|^{2} + |u_r|^{2} = 1$ and $\operatorname{Re}(iu_t\bar u_r) = 0$. Then</p>
 <p>$$
-|u_{\pm}|^2=|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2\pm2\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=1.
+|u_{\pm}|^{2} = |u_t|^{2} + |u_r|^{2} \pm 2\operatorname{Re}(iu_t\bar u_r) = 1.
 $$</p>
-<p>Conversely, if $|u_{+}|=|u_{-}|=1$, adding the two squared identities gives $2(|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2)=2$ and subtracting gives $4\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=0$, so $u\bar u=1$. The inverse formula is the linear change $(u_{\mathrm{sc}},u_{\mathrm{vect}})\leftrightarrow(u_{+},u_{-})$.</p>
-<p>The torus is therefore the product of the two circles $|u_{+}|=1$ and $|u_{-}|=1$, and it is two-dimensional. In the coordinates $(u_{\mathrm{sc}},u_{\mathrm{vect}})\in\mathbb{C}^2\cong\mathbb{R}^4$ it is described by the single complex equation $u\bar u=1$, that is by the two real equations $|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2=1$ and $\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=0$.</p>
-<p><strong>Proposition (the torus is not a norm-one set).</strong> The reduced-norm-one set $\{\breve Q:\langle\breve Q\rangle_{\mathrm{ts}}=1\}$ is $\{Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=1\}$, a complex quadric of real dimension two, non-compact. The Euclidean unit sphere $S^3=\{\langle\breve Q\rangle_{\mathrm{ts}*}=1\}$ contains the zero divisor $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1/\sqrt2$, and is not a group. The unit factor is the bar-unitary torus, neither the reduced-norm-one set nor the Euclidean sphere.</p>
-<p><em>Proof.</em> The reduced-norm-one set is the level set of a holomorphic function, of real dimension two; it contains the unbounded curve $Q_{\mathrm{sc}}=\cosh t$, $Q_{\mathrm{vect}}=\sinh t$. The point $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1/\sqrt2$ lies on $S^3$ and is a zero divisor, since $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=0$. The bar-unitary set is compact and closed under multiplication by the proposition above.</p>
+<p>Conversely, if $|u_{+}|=|u_{-}|=1$, adding the two squared identities gives $2(|u_t|^{2} + |u_r|^{2}) = 2$ and subtracting gives $4\operatorname{Re}(iu_t\bar u_r) = 0$, so $u\bar u=1$. The inverse formula is the linear change $(u_t, u_r)\leftrightarrow(u_+, u_-)$.</p>
+<p>The torus is therefore the product of the two circles $|u_{+}|=1$ and $|u_{-}|=1$, and it is two-dimensional. In the coordinates $(u_t, u_r) \in \mathbb{C}^{2} \cong \mathbb{R}^{4}$ it is described by the single complex equation $u\bar u=1$, that is by the two real equations $|u_t|^{2} + |u_r|^{2} = 1$ and $\operatorname{Re}(iu_t\bar u_r) = 0$.</p>
+<p><strong>Proposition (the torus is not a norm-one set).</strong> The reduced-norm-one set $\{\breve Q:\langle\breve Q\rangle_{\mathrm{ts}}=1\}$ is $\{Q_t^{2} + Q_r^{2} = 1\}$, a complex quadric of real dimension two, non-compact. The Euclidean unit sphere $S^3=\{\langle\breve Q\rangle_{\mathrm{ts}*}=1\}$ contains the zero divisor $Q_t = Q_r = i\frac{1}{\sqrt{2}}$, and is not a group. The unit factor is the bar-unitary torus, neither the reduced-norm-one set nor the Euclidean sphere.</p>
+<p><em>Proof.</em> The reduced-norm-one set is the level set of a holomorphic function, of real dimension two; it contains the unbounded curve $Q_t = \cosh t$, $Q_r = i\sinh t$. The point $Q_t = Q_r = i\frac{1}{\sqrt{2}}$ lies on $S^3$ and is a zero divisor, since $Q_t^{2} + Q_r^{2} = 0$. The bar-unitary set is compact and closed under multiplication by the proposition above.</p>
 <p>The three sets coincide only in the complex algebra, where the norm is definite and the unit factor is one circle. Here the reduced norm is complex, the Euclidean norm is not multiplicative, and only the bar-unitary condition gives a compact group.</p>
 <h3 id="the-count-of-the-parameters">The Count of the Parameters</h3>
 <p>An invertible element carries four real parameters. The modulus carries two, the scales $\varrho_+,\varrho_-$, equivalently the radius $\varrho&gt;0$ and the boost $\theta_{\mathrm{bst}}\in\mathbb{R}$. The unit factor carries two, the two circles of $T^2$. The counts add:</p>
@@ -206,12 +204,10 @@ $$</p>
 <p>The pair $(\breve M_{\mathrm{mod}},u)$ is unique. This is a statement about the factorisation, not about a coordinate on the torus: two different charts of $T^2$ assign different parameters to the same unit factor.</p>
 <p><strong>Corollary (the failure set).</strong> The decomposition exists exactly on the invertibles. It fails exactly on the zero divisors</p>
 <p>$$
-\boxed{\;
-\{Q_{\mathrm{sc}}^2=Q_{\mathrm{vect}}^2\}=\{Q_{\mathrm{sc}}=Q_{\mathrm{vect}}\}\cup\{Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}\}
-\;},
+\boxed{ \; \{Q_t^{2} = -Q_r^{2}\} = \{Q_t = -iQ_r\}\cup\{Q_t = iQ_r\} \; }, 
 $$</p>
 <p>the union of the two complex lines $\mathbb{C}(1+i\vec u_{\mathrm r})$ and $\mathbb{C}(1-i\vec u_{\mathrm r})$, each of real dimension two. The failure set has real codimension two, as the origin does in $\mathbb{C}$.</p>
-<p><em>Proof.</em> The construction uses $\breve M_{\mathrm{mod}}\in P$, which requires $q^2-q'{}^2&gt;0$, that is $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\neq0$. The vanishing of $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ is the vanishing of $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, the two lines named.</p>
+<p><em>Proof.</em> The construction uses $\breve M_{\mathrm{mod}}\in P$, which requires $q^2-q'{}^2&gt;0$, that is $Q_t^{2} + Q_r^{2} \neq 0$. The vanishing of $Q_t^{2} + Q_r^{2}$ is the vanishing of $Q_+Q_-$, the two lines named.</p>
 <h2 id="the-group-of-invertibles-and-the-torus">The Group of Invertibles and the Torus</h2>
 <h3 id="the-splitting-of-the-group-of-invertibles">The Splitting of the Group of Invertibles</h3>
 <p>The map</p>
@@ -263,7 +259,7 @@ $$</p>
 T^2=\{\,|u_{+}|=|u_{-}|\,\}\cap S^3
 $$</p>
 <p>in it. The sphere is three-dimensional and the torus is two-dimensional; the remaining direction is the difference $|u_{+}|-|u_{-}|$, which the torus sets to zero.</p>
-<p><em>Proof.</em> On $T^2$ one has $|u_{+}|=|u_{-}|=1$ and $|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2=1$, so $T^2\subset S^3$. Conversely, on $S^3$ one has $|u_{+}|^2+|u_{-}|^2=2(|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2)=2$, so the single equation $|u_{+}|=|u_{-}|$ forces both moduli to be $1$, which is the torus. The remaining direction is the difference of the two moduli.</p>
+<p><em>Proof.</em> On $T^2$ one has $|u_{+}|=|u_{-}|=1$ and $|u_t|^{2} + |u_r|^{2} = 1$, so $T^2\subset S^3$. Conversely, on $S^3$ one has $|u_+|^{2} + |u_-|^{2} = 2(|u_t|^{2} + |u_r|^{2}) = 2$, so the single equation $|u_{+}|=|u_{-}|$ forces both moduli to be $1$, which is the torus. The remaining direction is the difference of the two moduli.</p>
 <h3 id="multiplication-powers-and-roots">Multiplication, Powers and Roots</h3>
 <p><strong>Theorem (the product in polar form).</strong> For two units</p>
 <p>$$
@@ -279,7 +275,7 @@ $$</p>
 \varrho_-(\breve Q_1\breve Q_2)=\varrho_-(\breve Q_1)\varrho_-(\breve Q_2),
 $$</p>
 <p>and the phases add.</p>
-<p><em>Proof.</em> The product of the moduli lies in $P$, because $(x_1x_2+y_1y_2)^2-(x_1y_2+y_1x_2)^2=(x_1^2-y_1^2)(x_2^2-y_2^2)&gt;0$ and the first coordinate is positive. The product of the unit factors lies in $T^2$, because $(u_1u_2)\overline{(u_1u_2)}=u_1\bar u_1u_2\bar u_2=1$. The scale identities follow from the product formula for $Q_{\mathrm{id},\pm}$.</p>
+<p><em>Proof.</em> The product of the moduli lies in $P$, because $(x_1x_2+y_1y_2)^2-(x_1y_2+y_1x_2)^2=(x_1^2-y_1^2)(x_2^2-y_2^2)&gt;0$ and the first coordinate is positive. The product of the unit factors lies in $T^2$, because $(u_1u_2)\overline{(u_1u_2)}=u_1\bar u_1u_2\bar u_2=1$. The scale identities follow from the product formula for $Q_{\pm}$.</p>
 <p><strong>Corollary (powers and roots).</strong> For a positive integer $n$,</p>
 <p>$$
 \breve Q^n=\breve M_{\mathrm{mod}}^n u^n,
@@ -292,9 +288,9 @@ $$</p>
 <p>The bar fixes $1$ and $i\vec u_{\mathrm r}$ and negates $i$ and $-\vec u_{\mathrm r}$, so its fixed space is the <strong>scale plane</strong> $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and its anti-fixed space is the <strong>angle plane</strong> $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$.</p>
 <p>The algebra is the direct sum $\mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,i\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, and the two planes are each of real dimension two. The modulus lies in $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$: it is bar-fixed and positive. The angle of the logarithm lies in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$: the exponent of <em>Polar Decomposition of Reduced Biquaternions</em> is $\breve Q_{\log}=\breve L_{\mathrm{log}}+i\Theta$ with $\breve L_{\mathrm{log}}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}\in\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and $i\Theta=i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}\in\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. The unit factor itself is not in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; it is the exponential of an element of $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, and it winds around the torus.</p>
 <h3 id="the-roots-of-plus-one-zero-and-minus-one">The Roots of Plus One, Zero and Minus One</h3>
-<p>Let $\breve R=R_{\mathrm{sc}}+i\vec u_{\mathrm r}R_{\mathrm{vect}}$ with $R_{\mathrm{sc}},R_{\mathrm{vect}}\in\mathbb{C}$. Then</p>
+<p>Let $\breve R = R_t + R_r\vec u_{\mathrm r}$ with $R_t, R_r \in \mathbb{C}$. Then</p>
 <p>$$
-\breve R^2=(R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2)+2R_{\mathrm{sc}}R_{\mathrm{vect}}\,i\vec u_{\mathrm r}.
+\breve R^{2} = (R_t^{2} - R_r^{2}) - 2iR_tR_r \, i\vec u_{\mathrm r}.
 $$</p>
 <p>The three scalar equations are solved directly.</p>
 <div class="table-scroll"><table>
@@ -327,46 +323,46 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>For $\breve R^2=-1$ the equations are $R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2=-1$ and $R_{\mathrm{sc}}R_{\mathrm{vect}}=0$. If $R_{\mathrm{sc}}=0$ then $R_{\mathrm{vect}}^2=-1$, so $R_{\mathrm{vect}}=\pm i$ and $\breve R=\mp \vec u_{\mathrm r}$; if $R_{\mathrm{vect}}=0$ then $R_{\mathrm{sc}}=\pm i$ and $\breve R=\pm i$. The four roots are the two scalar imaginary units and the two $-\vec u_{\mathrm r}$ directions. For $\breve R^2=+1$ the same computation with $R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2=1$ gives $R_{\mathrm{sc}}=\pm1$ or $R_{\mathrm{vect}}=\pm1$, that is $\breve R=\pm1$ or $\breve R=\pm i\vec u_{\mathrm r}$. For $\breve R^2=0$ the equations $R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2=0$ and $R_{\mathrm{sc}}R_{\mathrm{vect}}=0$ force $R_{\mathrm{sc}}=R_{\mathrm{vect}}=0$, so the algebra has no nilpotent direction.</p>
+<p>For $\breve R^2=-1$ the equations are $R_t^{2} - R_r^{2} = -1$ and $-iR_tR_r = 0$. If $R_t = 0$ then $-R_r^{2} = -1$, so $R_r = \pm 1$ and $\breve R=\mp \vec u_{\mathrm r}$; if $R_r = 0$ then $R_t = \pm i$ and $\breve R=\pm i$. The four roots are the two scalar imaginary units and the two $-\vec u_{\mathrm r}$ directions. For $\breve R^2=+1$ the same computation with $R_t^{2} - R_r^{2} = 1$ gives $R_t = \pm 1$ or $R_r = \pm i$, that is $\breve R=\pm1$ or $\breve R=\pm i\vec u_{\mathrm r}$. For $\breve R^2=0$ the equations $R_t^{2} - R_r^{2} = 0$ and $-iR_tR_r = 0$ force $R_t = R_r = 0$, so the algebra has no nilpotent direction.</p>
 <p>The unit factor uses the roots of $-1$: $\exp(i\theta_{\mathrm{pha}})$ and $\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ are the two circles. The modulus uses the roots of $+1$: the one-parameter subgroups $\exp(t)$ and $\exp(i\vec u_{\mathrm r}t)$ give the two positive directions of the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, and their product is the cone $P$. This is the exact doubling of the complex case: the two roots $\pm i$ of $-1$ give one circle there and two circles here, and the two roots $\pm1$ of $+1$ give one ray there and a two-dimensional cone here.</p>
 <h3 id="position-and-inertia">Position and Inertia</h3>
 <p>The algebraic norm of the multiplication is</p>
 <p>$$
-\langle\breve Q\rangle=Q_{\mathrm{sc}}^2+Q_{\mathrm{vect}}^2.
+\langle \breve Q\rangle = Q_t^{2} - Q_r^{2}.
 $$</p>
-<p>On the scale plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, for $\breve Q=q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}}$ with $q_{\mathrm{sc}},q_{\mathrm{vect}}\in\mathbb{R}$, it is $q_{\mathrm{sc}}^2+q_{\mathrm{vect}}^2$, positive definite. On the angle plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, for $\breve Q=iq_{\mathrm{sc}}-\vec u_{\mathrm r}q_{\mathrm{vect}}$, it is $-(q_{\mathrm{sc}}^2+q_{\mathrm{vect}}^2)$, negative definite. The algebraic norm therefore has real inertia $(2,2)$, with $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the positive plane and $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ the negative plane. This is the form that sees the split of the algebra.</p>
-<p>The reduced norm behaves differently. On $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ it is $q_{\mathrm{sc}}^2-q_{\mathrm{vect}}^2$, and on $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ it is $q_{\mathrm{vect}}^2-q_{\mathrm{sc}}^2$; it is indefinite on both planes, with null lines $q_{\mathrm{sc}}=\pm q_{\mathrm{vect}}$ in $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, that is $\mathbb{R}(1\pm i\vec u_{\mathrm r})$, and their $i$-rotates $\mathbb{R}i(1\pm i\vec u_{\mathrm r})$ in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. These four real lines are the real forms of the two complex zero-divisor lines.</p>
+<p>On the scale plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, for $\breve Q = q_t + iq'_r\vec u_{\mathrm r}$ with $q_t, q_r \in \mathbb{R}$, it is $q_t^{2} + q'_r^{2}$, positive definite. On the angle plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, for $\breve Q = -q'_r\vec u_{\mathrm r} + iq_t$, it is $-(q_t^{2} + q'_r^{2})$, negative definite. The algebraic norm therefore has real inertia $(2,2)$, with $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the positive plane and $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ the negative plane. This is the form that sees the split of the algebra.</p>
+<p>The reduced norm behaves differently. On $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ it is $q_t^{2} - q'_r^{2}$, and on $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ it is $q'_r^{2} - q_t^{2}$; it is indefinite on both planes, with null lines $q_t = \pm q'_r$ in $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, that is $\mathbb{R}(1\pm i\vec u_{\mathrm r})$, and their $i$-rotates $\mathbb{R}i(1\pm i\vec u_{\mathrm r})$ in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. These four real lines are the real forms of the two complex zero-divisor lines.</p>
 <p><strong>Remark (which form is used where).</strong> The modulus–unit decomposition uses the bar and the positive square root of $\breve Q\bar{\breve Q}$, not the reduced norm and not the algebraic norm. The algebraic norm is recorded here because it is the form whose inertia separates $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ from $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; it does not decide invertibility, and it is not the norm of the polar decomposition.</p>
 <h2 id="the-matrix-picture">The Matrix Picture</h2>
 <h3 id="the-matrix-of-multiplication">The Matrix of Multiplication</h3>
-<p>In the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the left multiplication by $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, has the matrix</p>
+<p>In the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the left multiplication by $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$, with $Q_t = q_t + iq'_t$ and $Q_r = q_r + iq'_r$, has the matrix</p>
 <p>$$
 M_{\breve Q}=
 \begin{pmatrix}
-q_{\mathrm{sc}}&amp;-q'_{\mathrm{sc}}&amp;q_{\mathrm{vect}}&amp;-q'_{\mathrm{vect}}\\
-q'_{\mathrm{sc}}&amp;q_{\mathrm{sc}}&amp;q'_{\mathrm{vect}}&amp;q_{\mathrm{vect}}\\
-q_{\mathrm{vect}}&amp;-q'_{\mathrm{vect}}&amp;q_{\mathrm{sc}}&amp;-q'_{\mathrm{sc}}\\
-q'_{\mathrm{vect}}&amp;q_{\mathrm{vect}}&amp;q'_{\mathrm{sc}}&amp;q_{\mathrm{sc}}
+q_t&amp;-q'_t&amp;-q_r&amp;q'_r\\
+q'_t&amp;q_t&amp;-q'_r&amp;-q_r\\
+q_r&amp;-q'_r&amp;q_t&amp;-q'_t\\
+q'_r&amp;q_r&amp;q'_t&amp;q_t
 \end{pmatrix}.
 $$</p>
 <p>Its transpose is the matrix of the bar:</p>
 <p>$$
 M_{\overline{\breve Q}}=M_{\breve Q}^{\mathsf T}.
 $$</p>
-<p>This is the matrix form of the identity $\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$ in the real basis. In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the same matrix is the block matrix</p>
+<p>This is the matrix form of the identity $\bar Q_t - \bar Q_r\vec u_{\mathrm r} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$ in the real basis. In the complex basis $\{1,\vec u_{\mathrm r}\}$ the same matrix is the block matrix</p>
 <p>$$
-M_{\breve Q}=\begin{pmatrix}Q_{\mathrm{sc}}&amp;Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&amp;Q_{\mathrm{sc}}\end{pmatrix},
+M_{\breve Q}=\begin{pmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{pmatrix},
 $$</p>
-<p>acting on $(z,w)\in\mathbb{C}^2$ by $z+i\vec u_{\mathrm r}w\mapsto(Q_{\mathrm{sc}}z+Q_{\mathrm{vect}}w)+i\vec u_{\mathrm r}(Q_{\mathrm{vect}}z+Q_{\mathrm{sc}}w)$.</p>
+<p>acting on $(z,w)\in\mathbb{C}^2$ by $z + \vec u_{\mathrm r}w \mapsto (Q_tz - Q_rw) + \vec u_{\mathrm r}(Q_rz + Q_tw)$.</p>
 <h3 id="the-matrix-of-a-unit">The Matrix of a Unit</h3>
 <p>The modulus has the matrix</p>
 <p>$$
 M_{\breve M_{\mathrm{mod}}}=
 \begin{pmatrix}
-x&amp;0&amp;y&amp;0\\
-0&amp;x&amp;0&amp;y\\
-y&amp;0&amp;x&amp;0\\
-0&amp;y&amp;0&amp;x
+x&amp;0&amp;0&amp;y\\
+0&amp;x&amp;-y&amp;0\\
+0&amp;-y&amp;x&amp;0\\
+y&amp;0&amp;0&amp;x
 \end{pmatrix},
 \qquad \breve M_{\mathrm{mod}}=x+i\vec u_{\mathrm r}y,
 $$</p>
@@ -375,9 +371,9 @@ $$</p>
 <p>$$
 M_u^{\mathsf T}M_u=M_{\bar u}M_u=M_{\bar u u}=M_1=I.
 $$</p>
-<p>Its determinant is the determinant of the complex matrix $\begin{pmatrix}u_{\mathrm{sc}}&amp;u_{\mathrm{vect}}\\u_{\mathrm{vect}}&amp;u_{\mathrm{sc}}\end{pmatrix}$, which is $u_{\mathrm{sc}}^2-u_{\mathrm{vect}}^2$, read in the real basis:</p>
+<p>Its determinant is the determinant of the complex matrix $\begin{pmatrix}u_t&amp;-u_r\\u_r&amp;u_t\end{pmatrix}$, which is $u_t^{2} + u_r^{2}$, read in the real basis:</p>
 <p>$$
-\det M_u=|u_{\mathrm{sc}}^2-u_{\mathrm{vect}}^2|^2=|u_{+}|^2|u_{-}|^2=1.
+\det M_u = |u_t^{2} + u_r^{2}|^{2} = |u_+|^{2}|u_-|^{2} = 1.
 $$</p>
 <p>Hence $M_u$ lies in the special orthogonal group $SO(4)$. The map $u\mapsto M_u$ is an injective homomorphism, and its image is a maximal torus of $SO(4)$.</p>
 <p>The decomposition of matrices is therefore</p>
@@ -397,22 +393,21 @@ $$</p>
 <p>The general polar decomposition of an invertible real $4\times4$ matrix $X$ is $X=M_+U$ with $M_+=(XX^{\mathsf T})^{1/2}$ and $U=M_+^{-1}X$. For $X=M_{\breve Q}$ the two factors collapse to the form above, because $M_{\breve Q}$ is the sum of two conformal blocks. The singular values of $M_{\breve Q}$ are $\varrho_+,\varrho_+,\varrho_-,\varrho_-$: each scale is repeated twice. The matrix is conformal exactly when $\varrho_+=\varrho_-$; otherwise it has two distinct singular values, and it is only block-conformal.</p>
 <h2 id="worked-examples">Worked Examples</h2>
 <h3 id="a-generic-element">A Generic Element</h3>
-<p>Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, that is $Q_{\mathrm{sc}}=3+4i$ and $Q_{\mathrm{vect}}=1-i$. Then</p>
+<p>Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, that is $Q_t = (3+4i)$ and $Q_r = (1+1i)$. Then</p>
 <p>$$
-Q_{\mathrm{id},+}=4+3i,\qquad Q_{\mathrm{id},-}=2+5i,
+Q_+=4+3i,\qquad Q_-=2+5i,
 $$</p>
 <p>so</p>
 <p>$$
-\varrho_+=|Q_{\mathrm{id},+}|=5,\qquad \varrho_-=|Q_{\mathrm{id},-}|=\sqrt{29}=5.385164807134504.
+\varrho_+=|Q_+|=5,\qquad \varrho_-=|Q_-|=\sqrt{29}=5.385164807134504.
 $$</p>
 <p>The squared Euclidean norm and the reduced norm are</p>
 <p>$$
-q=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2=25+2=27,\qquad
-q'=2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})=2\operatorname{Re}\bigl((3+4i)(1+i)\bigr)=-2,
+q = |Q_t|^{2} + |Q_r|^{2} = 27 = 27,  \qquad q' = 2\operatorname{Re}(iQ_t\bar Q_r) = 2\operatorname{Re}\bigl(((3+4i))((1+1i))\bigr) = -2, 
 $$</p>
 <p>and</p>
 <p>$$
-\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=(4+3i)(2+5i)=-7+26i,
+\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = ((4+3i))((2+5i)) = (-7+26i), 
 $$</p>
 <p>of modulus $\sqrt{49+676}=\sqrt{725}=\varrho_+\varrho_-$.</p>
 <p>The modulus is</p>
@@ -422,12 +417,12 @@ $$</p>
 $$</p>
 <p>whose coordinates are $x=(\varrho_++\varrho_-)/2=5.192582403567252$ and $y=(\varrho_+-\varrho_-)/2=-0.192582403567252$. The unit factor has the circular components</p>
 <p>$$
-(Q_{\mathrm{id},+})/\varrho_+=0.8+0.6i,\qquad (Q_{\mathrm{id},-})/\varrho_-=\frac{2+5i}{\sqrt{29}}=0.371390676354104+0.928476690885259\,i.
+(Q_+)/\varrho_+=0.8+0.6i,\qquad (Q_-)/\varrho_-=\frac{2+5i}{\sqrt{29}}=0.371390676354104+0.928476690885259\,i.
 $$</p>
 <h3 id="the-hyperbolic-line">The Hyperbolic Line</h3>
-<p>For $\breve Q=\exp(i\vec u_{\mathrm r}\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$ the coefficients are $Q_{\mathrm{sc}}=\cosh\theta_{\mathrm{bst}}$ and $Q_{\mathrm{vect}}=\sinh\theta_{\mathrm{bst}}$, so</p>
+<p>For $\breve Q=\exp(i\vec u_{\mathrm r}\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$ the coefficients are $Q_t = \cosh\theta_{\mathrm{bst}}$ and $Q_r = i\sinh\theta_{\mathrm{bst}}$, so</p>
 <p>$$
-Q_{\mathrm{id},+}=e^{\theta_{\mathrm{bst}}},\qquad Q_{\mathrm{id},-}=e^{-\theta_{\mathrm{bst}}},\qquad
+Q_+=e^{\theta_{\mathrm{bst}}},\qquad Q_-=e^{-\theta_{\mathrm{bst}}},\qquad
 \varrho_+=e^{\theta_{\mathrm{bst}}},\qquad \varrho_-=e^{-\theta_{\mathrm{bst}}}.
 $$</p>
 <p>The modulus is</p>
@@ -440,8 +435,8 @@ $$</p>
 $$</p>
 <p>which is the boost parameter of the split-complex companion. There is no separate boost factor: the split unit $i\vec u_{\mathrm r}$ is absorbed into the two scales, and the boost is their ratio.</p>
 <h3 id="the-zero-divisors">The Zero Divisors</h3>
-<p>For $\breve Q=1+i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1$, so $Q_{\mathrm{id},-}=0$ and $\varrho_-=0$: the element lies on the line $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and has no modulus–unit decomposition, because the second scale would have to be positive and it is zero. For $\breve Q=1-i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=1$, $Q_{\mathrm{vect}}=-1$, so $Q_{\mathrm{id},+}=0$ and the decomposition fails in the other scale.</p>
-<p>The element $i\vec u_{\mathrm r}$ is not a zero divisor: $Q_{\mathrm{sc}}=0$ and $Q_{\mathrm{vect}}=1$, so $Q_{\mathrm{id},+}=1$ and $Q_{\mathrm{id},-}=-1$, both of modulus one, and</p>
+<p>For $\breve Q=1+i\vec u_{\mathrm r}$ the coefficients are $Q_t = Q_r = i$, so $Q_-=0$ and $\varrho_-=0$: the element lies on the line $Q_t = -iQ_r$ and has no modulus–unit decomposition, because the second scale would have to be positive and it is zero. For $\breve Q=1-i\vec u_{\mathrm r}$ the coefficients are $Q_t = 1$, $Q_r = -i$, so $Q_+=0$ and the decomposition fails in the other scale.</p>
+<p>The element $i\vec u_{\mathrm r}$ is not a zero divisor: $Q_t = 0$ and $Q_r = i$, so $Q_+=1$ and $Q_-=-1$, both of modulus one, and</p>
 <p>$$
 i\vec u_{\mathrm r}=1\cdot i\vec u_{\mathrm r}
 $$</p>
@@ -451,8 +446,8 @@ $$</p>
 <thead>
 <tr>
 <th>$\breve Q$</th>
-<th>$Q_{\mathrm{id},+}$</th>
-<th>$Q_{\mathrm{id},-}$</th>
+<th>$Q_+$</th>
+<th>$Q_-$</th>
 <th>$\varrho_+$</th>
 <th>$\varrho_-$</th>
 <th>unit factor</th>
@@ -580,8 +575,8 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathbb{B}_{\mathrm{red}}$</td>
-<td>$\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$</td>
-<td>$Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$, complex, multiplicative</td>
+<td>$\breve Q = Q_t + Q_r\vec u_{\mathrm r}$</td>
+<td>$Q_t^{2} + Q_r^{2}$, complex, multiplicative</td>
 <td>the pair $(\varrho_+,\varrho_-)$</td>
 <td>$T^2$</td>
 <td>two-torus, compact and connected</td>
@@ -594,7 +589,7 @@ $$</p>
 <p>$$
 \breve Q=\breve M_{\mathrm{mod}} u,\qquad \breve M_{\mathrm{mod}}=\frac{\varrho_++\varrho_-}{2}+i\vec u_{\mathrm r}\,\frac{\varrho_+-\varrho_-}{2},\qquad u\bar u=1,
 $$</p>
-<p>with $\varrho_+=|Q_{\mathrm{id},+}|&gt;0$ and $\varrho_-=|Q_{\mathrm{id},-}|&gt;0$. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in the cone $P=\{x+i\vec u_{\mathrm r}y:x&gt;|y|\}$, and the unit factor is $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$ on the torus $T^2=\{u:u\bar u=1\}$. The pair is unique. The decomposition exists exactly on the invertibles and fails exactly on the zero divisors, the union of the two complex lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, of real codimension two.</p>
+<p>with $\varrho_+=|Q_+|&gt;0$ and $\varrho_-=|Q_-|&gt;0$. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in the cone $P=\{x+i\vec u_{\mathrm r}y:x&gt;|y|\}$, and the unit factor is $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$ on the torus $T^2=\{u:u\bar u=1\}$. The pair is unique. The decomposition exists exactly on the invertibles and fails exactly on the zero divisors, the union of the two complex lines $Q_t = -iQ_r$ and $Q_t = iQ_r$, of real codimension two.</p>
 <p>The group of invertibles splits as</p>
 <p>$$
 {\mathbb{B}_{\mathrm{red}}}^{\times}\cong P\times T^2\cong\mathbb{R}^2\times T^2,
@@ -620,23 +615,23 @@ $$</p>
 <td>the reduced biquaternion algebra, basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$</td>
 </tr>
 <tr>
-<td>$\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$</td>
-<td>an element, $Q_{\mathrm{sc}}$ the scalar part, $Q_{\mathrm{vect}}$ the split part</td>
+<td>$\breve Q = Q_t + Q_r\vec u_{\mathrm r}$</td>
+<td>an element, $Q_t$ the scalar part, $Q_r$ the split part</td>
 </tr>
 <tr>
-<td>$\bar{\breve Q}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$</td>
+<td>$\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$</td>
 <td>the bar</td>
 </tr>
 <tr>
-<td>$Q_{\mathrm{id},+}$, $Q_{\mathrm{id},-}$</td>
+<td>$Q_+$, $Q_-$</td>
 <td>the two circular components</td>
 </tr>
 <tr>
-<td>$\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$</td>
+<td>$\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$</td>
 <td>the reduced norm</td>
 </tr>
 <tr>
-<td>$\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^2+\lvert Q_{\mathrm{vect}}\rvert^2$</td>
+<td>$\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$</td>
 <td>the squared Euclidean norm</td>
 </tr>
 <tr>
@@ -648,7 +643,7 @@ $$</p>
 <td>the modulus, an element of $P$</td>
 </tr>
 <tr>
-<td>$\varrho_+=\lvert Q_{\mathrm{id},+}\rvert$, $\varrho_-=\lvert Q_{\mathrm{id},-}\rvert$</td>
+<td>$\varrho_+=\lvert Q_+\rvert$, $\varrho_-=\lvert Q_-\rvert$</td>
 <td>the two scales</td>
 </tr>
 <tr>

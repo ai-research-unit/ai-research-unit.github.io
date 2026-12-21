@@ -113,7 +113,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The acceleration term is the only one that makes the equation second order, so a term that is not second order in the quantity is not the acceleration. The transport term is genuinely dynamical: it vanishes when the quantity's rate is uniform in space but not when the flow is uniform, because the flow's <em>carrying</em> is what it records — and at the matrix rung it is the commutator $[\Omega,\Pi]$, the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian, the flow carrying the momentum and rotating it as it carries. The product-rule term is named by its origin rather than its appearance: its size is set by how fast the flow's own derivative changes, multiplied by the quantity; where that derivative is uniform the term is a total derivative and integrates away, and where it is not the term is nonzero and carries no dynamical information about $\mathcal Q$ at all. The two derivatives that matter are the partial $\partial_{t'}$ (at fixed position) and the material derivative $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ (along the flow); the convective term $\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ is their difference, and it is where the second kind of term is born.</p>
+<p>The acceleration term is the only one that makes the equation second order, so a term that is not second order in the quantity is not the acceleration. The transport term is genuinely dynamical: it vanishes when the quantity's rate is uniform in space but not when the flow is uniform, because the flow's <em>carrying</em> is what it records — and at the matrix rung it is the commutator $[\Omega,\mathsf{P}]$, the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian, the flow carrying the momentum and rotating it as it carries. The product-rule term is named by its origin rather than its appearance: its size is set by how fast the flow's own derivative changes, multiplied by the quantity; where that derivative is uniform the term is a total derivative and integrates away, and where it is not the term is nonzero and carries no dynamical information about $\mathcal Q$ at all. The two derivatives that matter are the partial $\partial_{t'}$ (at fixed position) and the material derivative $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ (along the flow); the convective term $\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ is their difference, and it is where the second kind of term is born.</p>
 <h3 id="2-three-tests-and-only-three">2. Three tests, and only three</h3>
 <p>A term that sits on the left-hand side where a force could sit is not thereby a force; each test is one a genuine force passes and the product-rule term fails, and they are independent.</p>
 <ul>
@@ -125,9 +125,9 @@ $$</p>
 <h3 id="3-the-matrix-rung-where-the-correspondence-is-exact">3. The matrix rung, where the correspondence is exact</h3>
 <p>The corpus's sharpest case is the matrix rung, with the balance</p>
 <p>$$
-\partial_{\jmath}\Pi_{\imath,kl}+[\Omega_{\jmath},\Pi_{\imath}]_{kl}+\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}=-[U_{\mathrm{frm}}D_{\jmath}D_{\imath}\Xi\,U_{\mathrm{frm}}^{\dagger}]_{kl},
+\partial_{\jmath}\mathsf{P}_{\imath,kl}+[\Omega_{\jmath},\mathsf{P}_{\imath}]_{kl}+\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}=-[U_{\mathrm{frm}}D_{\jmath}D_{\imath}\Xi\,U_{\mathrm{frm}}^{\dagger}]_{kl},
 $$</p>
-<p>where $\Pi$ (the pair momentum $M_{kl}$ in the notation of the conventions) is carried, $\Omega_{\imath,kl}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ is the internal velocity, and $q_{kl}$ is the inertia:</p>
+<p>where $\mathsf{P}$ (the pair momentum $M_{kl}$ in the notation of the conventions) is carried, $\Omega_{\imath,kl}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ is the internal velocity, and $q_{kl}$ is the inertia:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -138,12 +138,12 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\partial_{\jmath}\Pi_{\imath,kl}$</td>
+<td>$\partial_{\jmath}\mathsf{P}_{\imath,kl}$</td>
 <td>acceleration</td>
 <td>second order in the pair momentum; survives uniform inertia and uniform flow</td>
 </tr>
 <tr>
-<td>$[\Omega_{\jmath},\Pi_{\imath}]_{kl}$</td>
+<td>$[\Omega_{\jmath},\mathsf{P}_{\imath}]_{kl}$</td>
 <td>transport</td>
 <td>first order; survives uniform flow; vanishes when the momentum commutes with the connection</td>
 </tr>
@@ -159,7 +159,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The correspondence is exact — the three kinds at the matrix rung are the three kinds of the scalar law under $\mathcal Q\to\Pi$, $u\to\Omega$, $\partial\to D$ — so the classification is not a scalar-only device. The commutator is the general form of the transport: in an abelian chart it vanishes and the transport reduces to the scalar $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})$, so the scalar case is its abelian limit. The force term is the only one built from the field rather than from the pair: it vanishes when the field is covariantly constant, it carries the field's curvature, and setting the field flat leaves the other three terms and removes it.</p>
+<p>The correspondence is exact — the three kinds at the matrix rung are the three kinds of the scalar law under $\mathcal Q\to\mathsf{P}$, $u\to\Omega$, $\partial\to D$ — so the classification is not a scalar-only device. The commutator is the general form of the transport: in an abelian chart it vanishes and the transport reduces to the scalar $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})$, so the scalar case is its abelian limit. The force term is the only one built from the field rather than from the pair: it vanishes when the field is covariantly constant, it carries the field's curvature, and setting the field flat leaves the other three terms and removes it.</p>
 <h3 id="4-the-corpuss-error-and-why-it-looked-right">4. The corpus's error, and why it looked right</h3>
 <p>The corpus's primordial force law's derivation produced a display with four terms: three assigned correctly — the derivative of the pair momentum, the commutator, the curvature — and the fourth, the product-rule term, displayed on the same side as the force and read as part of it. It looked right because the product-rule term is nonzero in exactly the configurations where the force is nonzero: a field with a spatially varying eigenvalue splitting also has a spatially varying inertia, so the two terms appear together and their sum looks like a single force — the error was not visible in any one configuration, only in the classification, so a reader checking the display against a solution would find agreement while a reader checking the <em>kind</em> of each term would find the misassignment. It was caught by the three tests in order: with the curvature set to zero the equation still holds with the product-rule term nonzero, so that term cannot be part of the force; with $\partial_{\imath}q_{kl}=0$ the term vanishes and the force does not, so it is a function of the inertia's variation; and it vanishes in a chart where $\Omega$ is uniform while the force does not. The repair puts the product-rule term on the left with the acceleration and the transport, leaving the force alone on the right; verification check F is the repaired display's numerical witness — a residual of $4.5\times10^{-8}$ on data of order $0.6$ with the term on the left, and no such agreement with it on the right — and the check is not what caught the error, being written after, but what keeps the repair from regressing. The general lesson: a term's position in a display is a claim about its kind, and a claim about its kind is testable independently of any solution.</p>
 <h3 id="5-the-checklist-and-what-it-cannot-do">5. The checklist, and what it cannot do</h3>

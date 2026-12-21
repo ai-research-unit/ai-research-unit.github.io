@@ -116,7 +116,7 @@ $$</p>
 <h2 id="the-straight-line">The Straight Line</h2>
 <p>With both terms zero the pair-momentum balance becomes a conservation statement.</p>
 <p>$$
-\frac{d\Pi_{\imath}}{d\tau}=0 .
+\frac{d\mathsf{P}_{\imath}}{d\tau}=0 .
 $$</p>
 <p><strong>Three readings, and they are one statement.</strong> The worldline is straight, because the momentum that would bend it is conserved. The momentum is conserved, because no term remains to change it. And the trajectory is the free one, because the balance is the free balance. A reader who wants a "nearly straight" line will not find one: there is no small parameter left to make the bending small.</p>
 <p><strong>Why this is a theorem and not an omission.</strong> A force in this architecture is a transport of a charge by a connection. The case has the connections and has no charges under them, so the transport acts on nothing. Deleting the force by hand would be an omission; deriving its vanishing from a vanishing factor is a result.</p>
@@ -163,15 +163,15 @@ $$</p>
 <p>The parent's balance is a matrix equation, and at the value it becomes fifteen scalar equations and no matrix at all. Writing it entry by entry makes the vanishing visible.</p>
 <p><strong>The parent's entry.</strong> For a pair $k\ne l$ the off-diagonal entry of the pair-momentum balance reads</p>
 <p>$$
-\frac{d\Pi_{\imath,kl}}{d\tau}
+\frac{d\mathsf{P}_{\imath,kl}}{d\tau}
 =\underbrace{\bigl(\partial_{\imath}P\bigr)_{kl}}_{\text{the density's gradient}}
 +\underbrace{[\Omega_{\imath},P]_{kl}}_{\text{the frame's rotation}}
--\underbrace{g_{4}f_{abc}A_{b,\imath}\,\Pi_{c,kl}}_{\text{the exchange}}
-+\underbrace{g_{4}\bigl(A_{a,\imath}\Pi_{kl}\bigr)}_{\text{the transport of the label}} .
+-\underbrace{g_{4}f_{abc}A_{b,\imath}\,\mathsf{P}_{c,kl}}_{\text{the exchange}}
++\underbrace{g_{4}\bigl(A_{a,\imath}\mathsf{P}_{kl}\bigr)}_{\text{the transport of the label}} .
 $$</p>
 <p><strong>Which terms die and which do not.</strong> The first two carry no coupling and stand: the density's gradient and the frame's rotation are the centrifugal block's contents, and the fluid article counts them as the drive. The third and fourth carry $g_{4}$, and the third carries $f_{abc}$ as well. So at the value the balance is the first two terms against nothing:</p>
 <p>$$
-\frac{d\Pi_{\imath,kl}}{d\tau}=\bigl(\partial_{\imath}P\bigr)_{kl}+[\Omega_{\imath},P]_{kl},
+\frac{d\mathsf{P}_{\imath,kl}}{d\tau}=\bigl(\partial_{\imath}P\bigr)_{kl}+[\Omega_{\imath},P]_{kl},
 $$</p>
 <p>which is a <em>kinematic</em> identity rather than an equation of motion — it says how the momentum changes when the frame turns, and not what makes it turn.</p>
 <p><strong>Why that is the whole statement.</strong> A force would be a term on the right that is not a rewriting of the left. The two survivors are exactly such a rewriting: $[\Omega_{\imath},P]$ is the frame's rotation acting on the density, and $\partial_{\imath}P$ is the density's own gradient. Neither transports a charge, so neither is a force, and the equation's content is that the momentum is a function of the field and the frame and of nothing else.</p>
@@ -245,7 +245,7 @@ $$</p>
 <p><strong>The count of what a force would need.</strong> A force in this architecture needs three things — a curvature, a charge and a velocity — and the case has one of the three. Stating the inventory that way is more informative than stating the product, because it says <em>which</em> ingredient is missing rather than that the answer is zero.</p>
 <h2 id="the-straight-line-and-the-solutions">The Straight Line and the Solutions</h2>
 <p><strong>A trajectory exists only where a flow exists.</strong> The guidance equation determines the off-diagonal flow $\Omega_{\imath,kl}=M_{\imath,kl}/(\rho_{l}-\rho_{k})$ from the field, and the flow is the case's only notion of motion. The solutions article's shells are the configurations in which the densities and the frame are given; the trajectory here is what the flow does in one of them.</p>
-<p><strong>On a non-degenerate shell the flow is constant.</strong> With the potential's gradient and the frame's rotation the only terms in the balance, the flow's rate of change is fixed by the field's own profile and not by any transport. A shell whose profile is stationary therefore carries a flow that does not accelerate: the trajectory is a straight line in the frame's chart, and the straightness is the statement $\dot\Pi=0$ read geometrically.</p>
+<p><strong>On a non-degenerate shell the flow is constant.</strong> With the potential's gradient and the frame's rotation the only terms in the balance, the flow's rate of change is fixed by the field's own profile and not by any transport. A shell whose profile is stationary therefore carries a flow that does not accelerate: the trajectory is a straight line in the frame's chart, and the straightness is the statement $\dot\mathsf{P}=0$ read geometrically.</p>
 <p><strong>On a degenerate shell nothing moves at all.</strong> If a pair is degenerate the guidance equation is singular and the flow is undetermined, which the parent's article calls the case's most symmetric configuration. The vacuum $\Xi=0$ is the extreme instance: all six pairs degenerate, every frame parameter left to the constraint, no flow anywhere. A straight line needs a line to be straight along, and the vacuum supplies none.</p>
 <p><strong>What the two cases share.</strong> Both are statements that the case has no acceleration, and they differ in whether there is a velocity. The distinction is worth keeping because it is the only place in the category where the trajectory shelf and the solutions shelf touch: the solutions supply the shells, and the trajectory supplies the one dynamical statement the shells admit.</p>
 <h2 id="checks">Checks</h2>
@@ -278,7 +278,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\Pi_{\imath,kl}$</td>
+<td>$\mathsf{P}_{\imath,kl}$</td>
 <td>the pair momentum, a matrix entry</td>
 </tr>
 <tr>

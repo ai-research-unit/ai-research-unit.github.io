@@ -75,10 +75,10 @@
 <p>----&gt; <a href="../articles_physics/hamiltonian-field-theory-in-biquaternionic-form.html">Full version of this article</a></p>
 
 
-<p><strong>Claim.</strong> A field's conjugate momentum is not a number but an element of the dual module, the Legendre transform $\mathcal{H}=\langle\Pi,\partial_{t}X\rangle-L$ is the same display at every rung, and the transform is regular exactly when the Hessian $\mathbb{H}=\delta^{2}L/\delta(\partial_{t}X)\delta(\partial_{t}X)$ is an isomorphism of modules — so the Hamiltonian density and the field Poisson bracket transcribe to a field theory, and the scalar column is the one where nothing is constrained and the bracket is standard.</p>
+<p><strong>Claim.</strong> A field's conjugate momentum is not a number but an element of the dual module, the Legendre transform $\mathcal{H}=\langle\mathsf{P},\partial_{t}X\rangle-L$ is the same display at every rung, and the transform is regular exactly when the Hessian $\mathbb{H}=\delta^{2}L/\delta(\partial_{t}X)\delta(\partial_{t}X)$ is an isomorphism of modules — so the Hamiltonian density and the field Poisson bracket transcribe to a field theory, and the scalar column is the one where nothing is constrained and the bracket is standard.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-generic-transform-and-where-it-can-fail">1. The generic transform, and where it can fail</h3>
-<p>At every rung the field takes values in a module $\mathcal{M}$ over the algebra — the centre for the scalar rungs, the spinor module for Dirac, the complex vector space for Proca, the Hermitian matrices for the matrix rung — and the Lagrangian density is a real function of the field, its four derivatives and the position. The conjugate momentum is then an element of the dual module, $\Pi=\delta L/\delta(\partial_{t}X)\in\mathcal{M}^{*}$, defined by $\langle\Pi,\delta X\rangle=\frac{d}{d\epsilon}L[X,\partial_{t}X+\epsilon\,\delta X]|_{\epsilon=0}$ with $\langle\cdot,\cdot\rangle$ the pairing the rung supplies — the Hermitian form for the scalar rungs, the spinor form for Dirac, the weighted sum for Proca, the trace for the matrix rung. The transform is $\mathcal{H}=\langle\Pi,\partial_{t}X\rangle-L$ with Hamilton equations $\partial_{t}X=\delta H/\delta\Pi$ and $\partial_{t}\Pi=-\delta H/\delta X$; what differs between rungs is only the Hessian $\mathbb{H}:\mathcal{M}\to\mathcal{M}^{*}$, and the transform is regular when $\mathbb{H}$ is an isomorphism — at the central rung $\mathbb{H}$ is the identity on $\mathbb{C}$ and regularity is invisible, while at four of the five rungs it is not, and the failure is the constraint.</p>
+<p>At every rung the field takes values in a module $\mathcal{M}$ over the algebra — the centre for the scalar rungs, the spinor module for Dirac, the complex vector space for Proca, the Hermitian matrices for the matrix rung — and the Lagrangian density is a real function of the field, its four derivatives and the position. The conjugate momentum is then an element of the dual module, $\mathsf{P}=\delta L/\delta(\partial_{t}X)\in\mathcal{M}^{*}$, defined by $\langle\mathsf{P},\delta X\rangle=\frac{d}{d\epsilon}L[X,\partial_{t}X+\epsilon\,\delta X]|_{\epsilon=0}$ with $\langle\cdot,\cdot\rangle$ the pairing the rung supplies — the Hermitian form for the scalar rungs, the spinor form for Dirac, the weighted sum for Proca, the trace for the matrix rung. The transform is $\mathcal{H}=\langle\mathsf{P},\partial_{t}X\rangle-L$ with Hamilton equations $\partial_{t}X=\delta H/\delta\mathsf{P}$ and $\partial_{t}\mathsf{P}=-\delta H/\delta X$; what differs between rungs is only the Hessian $\mathbb{H}:\mathcal{M}\to\mathcal{M}^{*}$, and the transform is regular when $\mathbb{H}$ is an isomorphism — at the central rung $\mathbb{H}$ is the identity on $\mathbb{C}$ and regularity is invisible, while at four of the five rungs it is not, and the failure is the constraint.</p>
 <h3 id="2-the-regularity-table-and-four-different-failures">2. The regularity table, and four different failures</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -98,7 +98,7 @@
 <td>$i\tilde\Xi^{*}$</td>
 <td>rank zero: first order in the velocity</td>
 <td>none; four word momenta vanish identically</td>
-<td>the canonical bracket on $(\tilde\Xi,\tilde\Pi_{\mathrm{id}})$</td>
+<td>the canonical bracket on $(\tilde\Xi,\tilde Q_{\mathrm{id}})$</td>
 </tr>
 <tr>
 <td>Klein–Gordon</td>
@@ -127,7 +127,7 @@
 <tr>
 <td>$\mathrm{SU}(4)$</td>
 <td>Hermitian $4\times4$ and the connection</td>
-<td>$\Pi=(D_{t}\Xi)^{\dagger}$; the connection's momenta constrained</td>
+<td>$\mathsf{P}=(D_{t}\Xi)^{\dagger}$; the connection's momenta constrained</td>
 <td>regular on the sixteen matter directions, singular on the fifteen connection directions</td>
 <td>fifteen first-class Gauss laws, fifteen degrees of freedom</td>
 <td>the bracket with the trace pairing, projected by the Gauss laws</td>
@@ -168,7 +168,7 @@ $$</p>
 </ul>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
 <ol>
-<li>The conjugate momentum is an element of the dual module, the Legendre transform is $\mathcal{H}=\langle\Pi,\partial_{t}X\rangle-L$ at every rung, and regularity is invertibility of the Hessian $\mathbb{H}$.</li>
+<li>The conjugate momentum is an element of the dual module, the Legendre transform is $\mathcal{H}=\langle\mathsf{P},\partial_{t}X\rangle-L$ at every rung, and regularity is invertibility of the Hessian $\mathbb{H}$.</li>
 <li>Of the five rungs only Klein–Gordon is regular; Schrödinger and Dirac have rank-zero Hessians, Proca rank three of four, and the connection is singular exactly on the gauge directions, which is the only first-class failure.</li>
 <li>For the scalar field $\pi=(\partial\xi/\partial r'_{t})^{*}$ and $\mathcal{H}=|\partial\xi/\partial r'_{t}|^{2}+|\vec\nabla_{\Phi}\xi|^{2}+4\pi^{2}\nu_{m}^{2}|\xi|^{2}$, a sum of three squares equal to $T_{00}$ and not minus $\mathcal{L}$.</li>
 <li>The field Poisson bracket is the finite-dimensional bracket applied at every point and integrated, with delta-function canonical relations and a local Jacobi identity, and Hamilton's equations reproduce the Klein–Gordon equation.</li>
@@ -187,7 +187,7 @@ $$</p>
 <p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
 <h3 id="the-peirce-basis">The Peirce Basis</h3>
 <p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>The two projectors $\tilde\mathsf{P}_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\mathsf{P}_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\mathsf{P}_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\mathsf{P}_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\mathsf{P}_{\mathrm{nil},+-}^{2}=0,\quad \vec\mathsf{P}_{\mathrm{nil},-+}^{2}=0$ and $\vec\mathsf{P}_{\mathrm{nil},+-}\vec\mathsf{P}_{\mathrm{nil},-+}=\tilde\mathsf{P}_{\mathrm{id},++},\quad \vec\mathsf{P}_{\mathrm{nil},-+}\vec\mathsf{P}_{\mathrm{nil},+-}=\tilde\mathsf{P}_{\mathrm{id},--}$, and $\{\vec\mathsf{P}_{\mathrm{nil},+-},\vec\mathsf{P}_{\mathrm{nil},-+}\}=\tilde\mathsf{P}_{\mathrm{id},++}+\tilde\mathsf{P}_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\mathsf{P}_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\mathsf{P}_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\mathsf{P}_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
 <p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction_simplified.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
       </div>
     </main>

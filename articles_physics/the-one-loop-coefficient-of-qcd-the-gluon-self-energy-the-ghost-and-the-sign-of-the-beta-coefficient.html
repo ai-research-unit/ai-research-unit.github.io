@@ -142,15 +142,15 @@ seventeen flavours is not asymptotically free, and this is a statement about the
 group: the same $\mathrm{SU}(3)$ with a different number of triplets has a different sign. It is the cleanest example
 in the corpus of a coefficient counting the world rather than the algebra.</p>
 <h2 id="the-transverse-projection">The Transverse Projection</h2>
-<p><strong>Why the self-energy must be transverse.</strong> The vacuum polarisation $\Pi_{\imath\jmath}(k)$ is contracted with a
-conserved current, so $k_{\imath}\Pi_{\imath\jmath}=0$ and the tensor has the form
-$\Pi_{\imath\jmath}=(k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath})\Pi(k^2)$. In the non-abelian theory the statement is
+<p><strong>Why the self-energy must be transverse.</strong> The vacuum polarisation $\Sigma_{\imath\jmath}(k)$ is contracted with a
+conserved current, so $k_{\imath}\Sigma_{\imath\jmath}=0$ and the tensor has the form
+$\Sigma_{\imath\jmath}=(k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath})\Sigma(k^2)$. In the non-abelian theory the statement is
 the Slavnov–Taylor identity rather than the Ward identity, and it holds for the same reason: the current that couples
 to the gluon is conserved.</p>
 <p><strong>What the projection removes.</strong> The longitudinal part, which in a general gauge is nonzero diagram by diagram and
 cancels in the sum. The $\zeta$-dependent pieces live there, which is why the physical coefficient is
 gauge-independent and why a calculation that keeps only the transverse part never sees $\zeta$.</p>
-<p><strong>The residue.</strong> The divergent part of $\Pi$ is a constant times $1/\epsilon$ in dimensional regularisation; the
+<p><strong>The residue.</strong> The divergent part of $\Sigma$ is a constant times $1/\epsilon$ in dimensional regularisation; the
 counterterm absorbs it; the coefficient of $\ln\mu$ in the renormalised self-energy is the beta function. Three roads,
 one number: the residue of the counterterm, the logarithmic slope, and the coefficient in $b_0$. That identity is the
 subject of
@@ -192,21 +192,21 @@ same $b_0$ appears in
 <h2 id="the-self-energy-with-its-tensor-structure">The Self-Energy, with Its Tensor Structure</h2>
 <p><strong>The decomposition.</strong> Lorentz and colour invariance fix the vacuum polarisation's form:</p>
 <p>$$
-\Pi_{ab,\imath\jmath}(k)=i\delta_{ab}\bigl(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)\Pi(k^2)+i\delta_{ab}
-k_{\imath} k_{\jmath}\,\Pi_L(k^2).
+\Sigma_{ab,\imath\jmath}(k)=i\delta_{ab}\bigl(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)\Sigma(k^2)+i\delta_{ab}
+k_{\imath} k_{\jmath}\,\Sigma_L(k^2).
 $$</p>
-<p>The transverse part $\Pi$ carries the physical information; the longitudinal part $\Pi_L$ is gauge-dependent and, by the
+<p>The transverse part $\Sigma$ carries the physical information; the longitudinal part $\Sigma_L$ is gauge-dependent and, by the
 Slavnov–Taylor identity, contributes nothing to an observable.</p>
 <p><strong>Why the transverse structure is forced.</strong> The self-energy is the second derivative of the effective action with
 respect to the gluon field, and gauge invariance says the effective action depends on the field only through the
 curvature. A term proportional to $k_{\imath} k_{\jmath}$ alone would come from a mass term, which the invariance forbids;
 so the transverse projector is the only physical structure at this order.</p>
-<p><strong>The three contributions.</strong> $\Pi=\Pi_{\text{gluon}}+\Pi_{\text{ghost}}+\Pi_{\text{quark}}$, with the colour weights
+<p><strong>The three contributions.</strong> $\Sigma=\Sigma_{\text{gluon}}+\Sigma_{\text{ghost}}+\Sigma_{\text{quark}}$, with the colour weights
 $C_A$, $C_A$ (with a relative sign from the ghost's statistics) and $T_RN_f$. The weights are the whole of the colour
 content and the rest is the momentum integral.</p>
 <p><strong>The result.</strong> In $\overline{\mathrm{MS}}$,</p>
 <p>$$
-\Pi(k^2)=-\frac{g_s^2}{(4\pi)^2}\left[\frac{11}{3}C_A-\frac{4}{3}T_RN_f\right]\left(\frac{1}{\bar\epsilon}
+\Sigma(k^2)=-\frac{g_s^2}{(4\pi)^2}\left[\frac{11}{3}C_A-\frac{4}{3}T_RN_f\right]\left(\frac{1}{\bar\epsilon}
 -\ln\frac{k^2}{\mu^2}\right)+\text{finite},
 $$</p>
 <p>with $\bar\epsilon^{-1}=1/\epsilon-\gamma+\ln4\pi$, which is the statement that the residue of the pole times the
@@ -300,7 +300,7 @@ in the bracket is $11/3C_A-4/3T_RN_f$, and at $N_c=3$, $T_R=\tfrac12$ it is $11-
 is $17$. The category quotes both numbers in three articles and they agree.</p>
 <p><strong>The sign check.</strong> $\beta_{g_s}&lt;0$ for $N_f\le16$ with the convention $D=\partial-ig_sG$; the coupling decreases with
 $\mu$. The measured $\alpha_s$ decreases, so the convention and the data agree.</p>
-<p><strong>The transverse-projection check.</strong> The longitudinal part of $\Pi$ is proportional to $\zeta$ and cancels against the
+<p><strong>The transverse-projection check.</strong> The longitudinal part of $\Sigma$ is proportional to $\zeta$ and cancels against the
 ghost's in the physical combination. The check is that $b_0$ contains no $\zeta$.</p>
 <p><strong>The two-loop check.</strong> $b_1=102-\tfrac{38}{3}N_f$ at $N_c=3$; the coefficient is positive for $N_f\le16$ and the
 running remains asymptotically free. The check is the sign of the second coefficient.</p>
@@ -318,11 +318,11 @@ $b_0$, and the two computations use different objects. The agreement is the arti
 </thead>
 <tbody>
 <tr>
-<td>$\Pi_{ab,\imath\jmath}$</td>
+<td>$\Sigma_{ab,\imath\jmath}$</td>
 <td>vacuum polarisation</td>
 </tr>
 <tr>
-<td>$\Pi(k^2)$</td>
+<td>$\Sigma(k^2)$</td>
 <td>transverse scalar form factor</td>
 </tr>
 <tr>

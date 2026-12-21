@@ -165,27 +165,37 @@ P_\pm=\tfrac12\bigl(\mathrm I_4\mp iL_{e_t}R_{\vec e_z}\bigr)=\tfrac12(\mathrm I
 $$
 have rank two each, and their ranges are the two minimal left ideals:
 $$
-P_+\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},-},\qquad
-P_-\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},+},
+P_+\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},--},\qquad
+P_-\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},++},
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z).
+,\qquad 
+P_+\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},--},\qquad
+P_-\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},++},
+\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z).
 $$
 In the corner display the two are $\operatorname{diag}(0,0,1,1)$ and $\operatorname{diag}(1,1,0,0)$, and the split of the array is the split of the ideal written twice. The fifth is thus the grading operator of the algebra read as a left module, not a fifth direction: it is a product of the four, and it carries no index that would make it an image of a unit.</p>
 <p><strong>The two readings of the same operator.</strong> Read as a matrix, the fifth splits the carrier into two two-dimensional halves. Read as an operator, it is the difference of the two right multiplications by the complementary idempotents:
 $$
-\gamma_5=-iR_{\vec e_z}=R_{\tilde\Pi_{\mathrm{id},-}}-R_{\tilde\Pi_{\mathrm{id},+}},
+\gamma_5=-iR_{\vec e_z}=R_{\tilde\Pi_{\mathrm{id},--}}-R_{\tilde\Pi_{\mathrm{id},++}},
 \qquad
-\tilde\Pi_{\mathrm{id},-}-\tilde\Pi_{\mathrm{id},+}=-i\vec e_z .
+\tilde\Pi_{\mathrm{id},--}-\tilde\Pi_{\mathrm{id},++}=-i\vec e_z .
 $$
 The same identity is the reason the enveloping frame of §<em>The Second Frame</em> has a grading at all.</p>
 <h2 id="2-the-two-displays">2. The Two Displays</h2>
 <h3 id="21-the-corner-display">2.1 The Corner Display</h3>
 <p><strong>The frame.</strong> The idempotent frame is
 $$
-\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}),
+\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}),
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z),\quad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y).
+,\qquad 
+\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}),
+\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z),\quad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y).
 $$
 In it the left and right matrices are $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, with $\mathsf M_2(\vec e_k)=-i\sigma_k$.</p>
 <p><strong>The five arrays.</strong> Substituting the definition of §<em>One Definition, Five Elements</em> in the corner display gives
@@ -473,21 +483,21 @@ The level set $\{\mathfrak{Q}=\pm1\}$ is not closed under multiplication, so no 
 <p><strong>The entry.</strong> The comment in the maths menu over <em>The First-Order Root of the Biquaternion D'Alembertian</em> describes an enveloping frame with two-sided generators
 $$
 \gamma^t=R_u,\qquad \gamma^k=L_{\gamma_k}G,\qquad
-G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}},
+G=R_{\tilde\Pi_{\mathrm{id},++}}-R_{\tilde\Pi_{\mathrm{id},--}},
 $$
 with $u$ an exchange satisfying $u^2=e_t$ and $R_uG=-GR_u$, and with the display $\gamma^t=\sigma_1\otimes\mathrm I_2$, $\gamma^k=\sigma_3\otimes\sigma_k$, $\gamma_5=\sigma_2\otimes\mathrm I_2$. No other published article prints this frame. The article the comment sits over proves the obstruction of §<em>No Fourth Left Multiplication</em> and states that it does not use the frame, so the frame is described once, in a comment, and computed nowhere.</p>
 <p><strong>What a reader is owed.</strong> Either the frame is constructed and printed, or the comment is wrong. The rest of this section constructs it.</p>
 <h3 id="62-the-two-letters">6.2 The Two Letters</h3>
 <p><strong>The exchange.</strong> The exchange of <em>What the Fifth Is</em> is the element
 $$
-u=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}=i\vec e_x,
+u=\vec\Pi_{\mathrm{nil},-+}+\vec\Pi_{\mathrm{nil},+-}=i\vec e_x,
 \qquad
 u^2=(i\vec e_x)^2=-(-e_t)=e_t .
 $$
-It swaps the two idempotents by conjugation, $u\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},-}u$, and it is the element whose right multiplication displays as $\sigma_1\otimes\mathrm I_2$.</p>
+It swaps the two idempotents by conjugation, $u\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},--}u$, and it is the element whose right multiplication displays as $\sigma_1\otimes\mathrm I_2$.</p>
 <p><strong>The grading.</strong> The grading operator is the negative of the fifth of §<em>What the Fifth Is</em>, with the sign the comment uses:
 $$
-G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}}=R_{i\vec e_z}=-\gamma_5,
+G=R_{\tilde\Pi_{\mathrm{id},++}}-R_{\tilde\Pi_{\mathrm{id},--}}=R_{i\vec e_z}=-\gamma_5,
 $$
 and the two satisfy $R_uG+GR_u=R_{i\vec e_x\,i\vec e_z+i\vec e_z\,i\vec e_x}=0$, since the two spatial units anticommute.</p>
 <p><strong>The frame.</strong> Substituting,
@@ -544,7 +554,7 @@ and the even parts agree as well. Multiplying the three spatial generators by $\
 <li><strong>A promise without a display.</strong> <em>Frame and Metric Conventions</em>, §<em>The Clifford Map</em>, states that the four arrays are displayed in that section. The section prints the anticommutator, the squares and the trace weight, and no array. The five arrays are printed in <em>The AXF Matrices: Axis-Free, Integer Entries</em>, §<em>The Direction Inside the Gamma Matrices</em>, and in §<em>The Two Displays</em> of this article.</li>
 <li><strong>A count that moves.</strong> The same section says "the five images are the gamma set" and, four paragraphs later, "the fifth is a product, not a direction". There are four images and five elements: the map has four values, and the fifth is their product. The sentence should read "the four images and their product".</li>
 <li><strong>A sentence that says nothing.</strong> <em>The AXF Matrices: Axis-Free, Integer Entries</em>, §<em>The Five Basis Operators</em>, writes, after dropping the label: "every $\gamma_{\imath}[\mathbb{B}_{\Phi}]$ is $\gamma_{\imath}[\mathbb{B}_{\Phi}]$". The sentence is an identity of a symbol with itself; the intended content is that the operator is one and the label names the frame, and in that form it is the convention of today.</li>
-<li><strong>A frame that was described only in a comment.</strong> The enveloping frame of §<em>The Second Frame</em> was specified in a menu comment and printed in no article before this one, and the article the comment sits over explicitly declines to use it. It is constructed above, and it is correct up to the letter of $u$: the menu writes $u$ as a sum of two corner components, and the element is $i\vec e_x=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}$, which is the same object under the corpus's naming of the nilpotent frame vectors.</li>
+<li><strong>A frame that was described only in a comment.</strong> The enveloping frame of §<em>The Second Frame</em> was specified in a menu comment and printed in no article before this one, and the article the comment sits over explicitly declines to use it. It is constructed above, and it is correct up to the letter of $u$: the menu writes $u$ as a sum of two corner components, and the element is $i\vec e_x=\vec\Pi_{\mathrm{nil},-+}+\vec\Pi_{\mathrm{nil},+-}$, which is the same object under the corpus's naming of the nilpotent frame vectors.</li>
 <li><strong>A fifth that is not a grading.</strong> In the enveloping frame the comment's $\gamma_5$ squares to $-\mathrm I_4$. The letter is right as a Clifford element and wrong as a grading, and no page says so.</li>
 </ul>
 <p><strong>The open questions.</strong></p>
@@ -711,7 +721,7 @@ and the even parts agree as well. Multiplying the three spatial generators by $\
 </tr>
 <tr>
 <td>$\mathcal{P}$</td>
-<td>the idempotent frame $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$</td>
+<td>the idempotent frame $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$</td>
 </tr>
 <tr>
 <td>$C_{\Pi}$, $C_{\Pi}^{-1}$</td>

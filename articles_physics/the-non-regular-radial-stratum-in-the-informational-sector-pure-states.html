@@ -91,12 +91,12 @@ $$</p>
 =\left\{h_t(e_t+i\vec n)\ :\ h_t\in\mathbb{R}^{\times},\ \lvert\vec n\rvert=1\right\}.
 $$</p>
 <p>It has real dimension three: one parameter for the scale and two for the direction. Its spectrum is $\{2h_t,0\}$.</p>
-<p><strong>The idempotent.</strong> Write $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$. It is Hermitian and satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, and the element is</p>
+<p><strong>The idempotent.</strong> Write $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$. It is Hermitian and satisfies $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, and the element is</p>
 <p>$$
-\tilde Q=2h_t\,\tilde\Pi_{\mathrm{id}}.
+\tilde Q=2h_t\,\tilde Q_{\mathrm{id}}.
 $$</p>
 <p>The cell is the scaled-idempotent stratum on the informational slice: every element is a real multiple of a Hermitian projector. The projector is the one with weight $h_t=\tfrac12$; a general $h_t$ is a scaled projector, not a state.</p>
-<p><strong>On the state slice</strong> unit trace fixes $h_t=\tfrac12$, so $\tilde Q=\tilde\Pi_{\mathrm{id}}$ with $\lvert\vec s\rvert=1$. The cell becomes the boundary sphere of the Bloch ball: the pure states. Its weights are $\{1,0\}$, its norm is zero, its linear entropy vanishes, and it is the set of states of rank one.</p>
+<p><strong>On the state slice</strong> unit trace fixes $h_t=\tfrac12$, so $\tilde Q=\tilde Q_{\mathrm{id}}$ with $\lvert\vec s\rvert=1$. The cell becomes the boundary sphere of the Bloch ball: the pure states. Its weights are $\{1,0\}$, its norm is zero, its linear entropy vanishes, and it is the set of states of rank one.</p>
 <p><strong>What is absent.</strong> The cell contains no zero element; the apex is $\Sigma_{00}$. It contains no interior point of the ball; the mixed polarised states are $\Sigma_{11}$. The pure states are the boundary, not the open cell.</p>
 <h2 id="the-source-table">The Source Table</h2>
 <div class="table-scroll"><table>
@@ -139,10 +139,10 @@ $$</p>
 $$</p>
 <p>One eigenvalue vanishes, so the element has rank one. The spectral projection onto the non-zero eigenvalue is</p>
 <p>$$
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2h_t}
+\tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2h_t}
 =\tfrac12(e_t+i\vec n),
 $$</p>
-<p>which is Hermitian and idempotent. The element is $2h_t\tilde\Pi_{\mathrm{id}}$. The weight of the pure state is $h_t=\tfrac12$; a general scale $h_t$ gives a scaled projector with weights $\{2h_t,0\}$ and trace $2h_t$, and it is a state only when $2h_t=1$.</p>
+<p>which is Hermitian and idempotent. The element is $2h_t\tilde Q_{\mathrm{id}}$. The weight of the pure state is $h_t=\tfrac12$; a general scale $h_t$ gives a scaled projector with weights $\{2h_t,0\}$ and trace $2h_t$, and it is a state only when $2h_t=1$.</p>
 <p><strong>Pure states are Hermitian idempotents.</strong> The equivalence is exact on the state slice: a state is pure exactly when its Bloch radius is one, exactly when its norm vanishes, exactly when it is an idempotent of trace one.</p>
 <p><strong>The linear entropy and the norm.</strong> The linear entropy is twice the norm, $S_{\mathrm{lin}}=2N=\tfrac12(1-\lvert\vec s\rvert^2)$. On the boundary it vanishes; in the interior it is positive and reaches $\tfrac12$ at the maximally mixed centre. The linear entropy is a quadratic shadow of the von Neumann entropy: they vanish on the same boundary and are both maximal at the centre, but only $S$ is additive.</p>
 <h2 id="the-boundary-of-the-state-slice">The Boundary of the State Slice</h2>
@@ -183,7 +183,7 @@ $$</p>
 <p><strong>Checks.</strong></p>
 <ul>
 <li>The eigenvalues $\{2h_t,0\}$ give trace $2h_t$; unit trace gives $h_t=\tfrac12$ and weights $\{1,0\}$.</li>
-<li>The idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$ satisfies $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ for every unit $\vec n$.</li>
+<li>The idempotent $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$ satisfies $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ for every unit $\vec n$.</li>
 <li>The norm $N=\tfrac14(1-\lvert\vec s\rvert^2)$ vanishes on the sphere and is positive in the interior.</li>
 <li>The convex combination of distinct pure states has $\lvert\vec s_\lambda\rvert&lt;1$ and positive linear entropy.</li>
 <li>The rotation group acts transitively on the pure sphere with stabiliser $SO(2)$; the orbit dimension is two.</li>
@@ -205,7 +205,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>$\Sigma_{01}\cap\mathbb{B}_{\Psi}=\{h_t(e_t+i\vec n):h_t\in\mathbb{R}^{\times},\lvert\vec n\rvert=1\}$, the Hermitian cone minus its apex, real dimension $3$.</li>
-<li>Its spectrum is $\{2h_t,0\}$; the element is $2h_t\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$ a Hermitian idempotent.</li>
+<li>Its spectrum is $\{2h_t,0\}$; the element is $2h_t\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$ a Hermitian idempotent.</li>
 <li>On the state slice $h_t=\tfrac12$: the boundary sphere of the Bloch ball, the pure states, weights $\{1,0\}$, zero linear entropy.</li>
 <li>The full cell is a three-dimensional cone of scaled projectors; only the unit-trace section consists of states.</li>
 <li>Pure states belong to $\Sigma_{01}$, not to the open stratum $\Sigma_{11}$.</li>
@@ -232,7 +232,7 @@ $$</p>
 <td>the scale, fixed to $\tfrac12$ on the state slice</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$</td>
+<td>$\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$</td>
 <td>the Hermitian idempotent, a pure state</td>
 </tr>
 <tr>

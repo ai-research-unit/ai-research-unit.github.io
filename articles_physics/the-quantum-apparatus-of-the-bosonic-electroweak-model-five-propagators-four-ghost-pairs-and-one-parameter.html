@@ -88,9 +88,9 @@
 $$</p>
 <p>The five types are massive vector, photon, Goldstone, ghost and physical scalar. The four ghost pairs are two charged, one neutral and one photonic. The parameter is the common $R_\xi$ parameter $\zeta$.</p>
 <h2 id="the-five-propagator-types">The Five Propagator Types</h2>
-<p>For a field with mass $M$ and the projectors $P_{ij}=\delta_{ij}+p_ip_j/\Pi$, $L_{ij}=-p_ip_j/\Pi$ ($\Pi=-p_ip_i$),</p>
+<p>For a field with mass $M$ and the projectors $P_{ij}=\delta_{ij}+p_ip_j/p^{2}$, $L_{ij}=-p_ip_j/p^{2}$ ($p^{2}=-p_ip_i$),</p>
 <p>$$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\zeta L_{ij}}{\Pi-\zeta M^2}.
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\zeta L_{ij}}{p^{2}-\zeta M^2}.
 $$</p>
 <div class="table-scroll"><table>
 <thead>
@@ -134,7 +134,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The photon is the $M=0$ case of the massive-vector formula, with the $\zeta$-pole absent because there is no mass to create it. The physical residue at $\Pi=M^2$ is $P_{ij}$ and carries no $\zeta$. The scalar pole at $\Pi=m_h^2$ is physical.</p>
+<p>The photon is the $M=0$ case of the massive-vector formula, with the $\zeta$-pole absent because there is no mass to create it. The physical residue at $p^{2}=M^2$ is $P_{ij}$ and carries no $\zeta$. The scalar pole at $p^{2}=m_h^2$ is physical.</p>
 <h2 id="the-four-ghost-pairs">The Four Ghost Pairs</h2>
 <p>The gauge-fixing functionals are</p>
 <p>$$
@@ -156,7 +156,7 @@ $$</p>
 <li>$\zeta\to0$: Landau gauge, Goldstones and ghosts massless, transverse vector propagator;</li>
 <li>$\zeta\to\infty$: unitary gauge, ghosts and Goldstones decouple, Proca propagator.</li>
 </ul>
-<p>The unitary propagator is the $\zeta\to\infty$ limit because $p_ip_j=-\Pi L_{ij}$. The Goldstone equivalence theorem relates the longitudinal vector polarisation to the Goldstone amplitude up to $M/E$ corrections.</p>
+<p>The unitary propagator is the $\zeta\to\infty$ limit because $p_ip_j=-p^{2} L_{ij}$. The Goldstone equivalence theorem relates the longitudinal vector polarisation to the Goldstone amplitude up to $M/E$ corrections.</p>
 <h2 id="the-physical-count">The Physical Count</h2>
 <p>The physical states are the three massive vectors with three polarisations each, the photon with two and the Higgs with one:</p>
 <p>$$
@@ -190,9 +190,9 @@ D_{\imath\jmath}(p)
 +\frac{-i}{p^2-\xi M^2+i\varepsilon}
 \frac{p_\imath p_\jmath}{p^2}\left(1-\xi\right).
 $$</p>
-<p>The first term is transverse and has the physical pole at $p^2=M^2$; the second term is longitudinal and has the gauge-dependent pole at $p^2=\xi M^2$. The Residue of the physical pole is independent of $\xi$; the longitudinal pole is cancelled by the Goldstone and ghost propagators in loops and is absent from physical amplitudes. In the spatial-transverse/longitudinal projector notation with $\Pi=-p^2$ and $P_{ij}=\delta_{ij}+p_ip_j/\Pi$, $L_{ij}=-p_ip_j/\Pi$, the same formula reads</p>
+<p>The first term is transverse and has the physical pole at $p^2=M^2$; the second term is longitudinal and has the gauge-dependent pole at $p^2=\xi M^2$. The Residue of the physical pole is independent of $\xi$; the longitudinal pole is cancelled by the Goldstone and ghost propagators in loops and is absent from physical amplitudes. In the spatial-transverse/longitudinal projector notation with $p^{2}=-p^2$ and $P_{ij}=\delta_{ij}+p_ip_j/p^{2}$, $L_{ij}=-p_ip_j/p^{2}$, the same formula reads</p>
 <p>$$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\xi L_{ij}}{\Pi-\xi M^2}.
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\xi L_{ij}}{p^{2}-\xi M^2}.
 $$</p>
 <p>The Goldstone propagator is $i/(p^2-\xi M^2+i\varepsilon)$ for each of the three Goldstones; the ghost propagator is $i/(p^2-\xi M^2+i\varepsilon)$ with the Grassmann minus sign at loops; the photon propagator is the $M=0$ limit of the vector formula,</p>
 <p>$$
@@ -241,7 +241,7 @@ with three physical polarisations.</li>
 </thead>
 <tbody>
 <tr>
-<td>$\Pi$</td>
+<td>$p^{2}$</td>
 <td>Positive momentum invariant</td>
 </tr>
 <tr>

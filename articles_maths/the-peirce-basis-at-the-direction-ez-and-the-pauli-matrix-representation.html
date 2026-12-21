@@ -73,19 +73,19 @@
       <div class="article-body">
         <h1 id="the-peirce-basis-at-the-direction-math0-and-the-pauli-matrix-representation"><strong>The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The subject.</strong> A worked example of the Peirce decomposition of the biquaternion algebra at one declared direction, and its exact coincidence with the $4\times4$ Pauli representation. The direction is the coordinate axis $\vec e_z$. The root is $\vec{Ζ}=i\vec e_z$, the two idempotents are $\tilde\Pi_{\mathrm{id},\pm}$, the two nilpotents are $\vec\Pi_{\mathrm{nil},\pm}$, and the four elements form the Peirce basis
+<p><strong>The subject.</strong> A worked example of the Peirce decomposition of the biquaternion algebra at one declared direction, and its exact coincidence with the $4\times4$ Pauli representation. The direction is the coordinate axis $\vec e_z$. The root is $\vec{Ζ}=i\vec e_z$, the two idempotents are $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, the two nilpotents are $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$, and the four elements form the Peirce basis
 $$
-\mathcal{P}=\bigl(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}\bigr).
+\mathcal{P}=\bigl(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}\bigr).
 $$
 In this basis, left and right multiplication by a biquaternion are the matrices $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, where $\mathsf M_2$ is the $2\times2$ Pauli image.</p>
 <p><strong>The status of the example.</strong> The axis is a datum of this article, not an element selected by the algebra. The algebra is isotropic and has no preferred direction; the coordinate direction $\vec e_z$ is chosen so that every formula can be printed explicitly. The general construction, with the axis left arbitrary, is <em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em> and <em>The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</em>. This article reads the case $\vec e_z$ from start to finish and connects it to the matrix display.</p>
 <p><strong>The order of the article.</strong> The root and the two idempotents come first (§<em>The Axis and the Two Idempotents</em>). The nilpotents and the multiplication table of the basis follow (§<em>The Two Nilpotents and the Peirce Basis</em>). The four Peirce corners and the two minimal left ideals are read in the same table (§<em>The Corners and the Ideals</em>). The regular matrices in the Peirce basis are then computed (§<em>The Regular Matrices in the Peirce Basis</em>), and the same matrices are written in the coefficient basis by the change matrix $C_{\mathrm{mu}}$ (§<em>The Switch to the Coefficient Basis</em>). A worked element closes the computation (§<em>A Worked Element</em>).</p>
 <p><strong>The relation to the Pauli article.</strong> <em>$M_4(\mathbb{C})$ Pauli Representation</em> constructs the same matrices from the matrix-unit basis $\mathcal{E}=(E_{11},E_{21},E_{12},E_{22})$ of $M_2(\mathbb{C})$, without naming any idempotent. The preimage of $\mathcal{E}$ under the isomorphism $\mathsf M_2$ is exactly the Peirce basis $\mathcal{P}$ of this article:
 $$
-\tilde\Pi_{\mathrm{id},+}\leftrightarrow E_{11},\qquad
-\vec\Pi_{\mathrm{nil},+}\leftrightarrow E_{21},\qquad
-\vec\Pi_{\mathrm{nil},-}\leftrightarrow E_{12},\qquad
-\tilde\Pi_{\mathrm{id},-}\leftrightarrow E_{22}.
+\tilde\Pi_{\mathrm{id},++}\leftrightarrow E_{11},\qquad
+\vec\Pi_{\mathrm{nil},-+}\leftrightarrow E_{21},\qquad
+\vec\Pi_{\mathrm{nil},+-}\leftrightarrow E_{12},\qquad
+\tilde\Pi_{\mathrm{id},--}\leftrightarrow E_{22}.
 $$
 The two articles print the same four matrices; one reads them as elementary matrix units, the other as the Peirce decomposition of the algebra.</p>
 <p><strong>The algebra.</strong> The biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, with $\vec e_k^2=-e_t$ and
@@ -108,151 +108,157 @@ $$
 The element $\vec{Ζ}$ is a pure square root of the identity, non-central, and it singles out the direction $\vec e_z$ together with the central imaginary $i$.</p>
 <p><strong>The idempotents.</strong> The spectral halves of the involution $\vec{Ζ}$ are
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\frac12\bigl(e_t\pm\vec{Ζ}\bigr)=\frac12\bigl(e_t\pm i\vec e_z\bigr).
+\tilde\Pi_{\mathrm{id},++}=\frac12\bigl(e_t+\vec{Ζ}\bigr)=\frac12\bigl(e_t+ i\vec e_z\bigr).
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\frac12\bigl(e_t-\vec{Ζ}\bigr)=\frac12\bigl(e_t- i\vec e_z\bigr).
 $$
 They satisfy
 $$
-\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,\qquad
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t .
+\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t .
 $$
 Each is a non-central primitive idempotent of $\mathbb{B}$, and the root is recovered as their difference:
 $$
-\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec e_z=\vec{Ζ}.
+\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}=i\vec e_z=\vec{Ζ}.
 $$</p>
-<p><strong>What the axis fixes.</strong> The pair $\tilde\Pi_{\mathrm{id},\pm}$ cuts the algebra into the four Peirce corners
+<p><strong>What the axis fixes.</strong> The pair $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ cuts the algebra into the four Peirce corners
 $$
 \mathbb{B}_{\varsigma\varsigma'}=\tilde\Pi_{\mathrm{id},\varsigma}\mathbb{B}\tilde\Pi_{\mathrm{id},\varsigma'},
 \qquad \varsigma,\varsigma'\in\{+,-\},
 $$
 and the two minimal left ideals
 $$
-S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}.
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}.
+,\qquad 
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}.
 $$
 The decomposition $\mathbb{B}=S_+\oplus S_-$ is the $2+2$ split at the direction $\vec e_z$. These objects depend on the axis alone; the choice of the two nilpotents below uses one further normalisation.</p>
 <h2 id="the-two-nilpotents-and-the-peirce-basis">The Two Nilpotents and the Peirce Basis</h2>
 <p><strong>The standard pair.</strong> In the oriented coefficient basis $(\vec e_x,\vec e_y,\vec e_z)$, with $\vec e_x\vec e_y=\vec e_z$, the standard pair at the direction $\vec e_z$ is
 $$
-\vec\Pi_{\mathrm{nil},\pm}=\frac12\bigl(i\vec e_x\pm\vec e_y\bigr).
+\vec\Pi_{\mathrm{nil},-+}=\frac12\bigl(i\vec e_x+\vec e_y\bigr).
+,\qquad 
+\vec\Pi_{\mathrm{nil},+-}=\frac12\bigl(i\vec e_x-\vec e_y\bigr).
 $$
 The sign is the standard Pauli labelling of <em>Matrix Representations Conventions</em>, §<em>The Peirce Frame</em>; the other completion of the same axis exchanges the names of the two nilpotents, and the exchange is recorded in <em>The Particular Spatial Direction</em>, §<em>The Consequences</em>.</p>
 <p><strong>Nilpotence.</strong> The unit products are $\vec e_x^2=\vec e_y^2=-e_t$ and $\vec e_y\vec e_x=-\vec e_z$, so
 $$
-\vec\Pi_{\mathrm{nil},+}^2
+\vec\Pi_{\mathrm{nil},-+}^2
 =\frac14\bigl(i\vec e_x+\vec e_y\bigr)^2
 =\frac14\bigl(-\vec e_x^2+\vec e_y^2+2i\vec e_x\vec e_y\bigr)
 =\frac14\bigl(e_t-e_t+2i\vec e_z-2i\vec e_z\bigr)=0 .
 $$
-The same computation gives $\vec\Pi_{\mathrm{nil},-}^2=0$.</p>
+The same computation gives $\vec\Pi_{\mathrm{nil},+-}^2=0$.</p>
 <p><strong>The two products.</strong> Multiplying the two nilpotents gives the two idempotents:
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}
 =\frac14\bigl(i\vec e_x+\vec e_y\bigr)\bigl(i\vec e_x-\vec e_y\bigr)
-=\frac12\bigl(e_t-i\vec e_z\bigr)=\tilde\Pi_{\mathrm{id},-},
+=\frac12\bigl(e_t-i\vec e_z\bigr)=\tilde\Pi_{\mathrm{id},--},
 $$
 $$
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}
 =\frac14\bigl(i\vec e_x-\vec e_y\bigr)\bigl(i\vec e_x+\vec e_y\bigr)
-=\frac12\bigl(e_t+i\vec e_z\bigr)=\tilde\Pi_{\mathrm{id},+}.
+=\frac12\bigl(e_t+i\vec e_z\bigr)=\tilde\Pi_{\mathrm{id},++}.
 $$</p>
 <p><strong>The Peirce basis.</strong> The ordered quadruple
 $$
-\mathcal{P}=\bigl(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}\bigr)
+\mathcal{P}=\bigl(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}\bigr)
 $$
 is a $\mathbb{C}$-basis of $\mathbb{B}$. It is the Peirce basis of the standard pair at the direction $\vec e_z$. The one remaining freedom is the phase scaling
 $$
-\vec\Pi_{\mathrm{nil},+}\mapsto\lambda\vec\Pi_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\mapsto\lambda^{-1}\vec\Pi_{\mathrm{nil},-},\qquad \lambda\in\mathbb{C}^{\times},
+\vec\Pi_{\mathrm{nil},-+}\mapsto\lambda\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\mapsto\lambda^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \lambda\in\mathbb{C}^{\times},
 $$
 which leaves the two products and the two idempotents unchanged; the standard pair fixes $\lambda=1$.</p>
 <p><strong>The multiplication table.</strong> In the order $\mathcal{P}$, the four elements multiply as
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,
 $$
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-},\qquad
-\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=0,
+\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-},\qquad
+\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+},\qquad
+\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},+-}=0,
 $$
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0,
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}^2=\vec\Pi_{\mathrm{nil},+-}^2=0,
 $$
 and
 $$
-\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-},\qquad
-\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=0 .
+\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},++}=\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},--}=\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},--}=\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},++}=0 .
 $$
 No coefficient other than $0$ and $1$ appears. The table is the Peirce table of a pair of complementary idempotents; the two nilpotents are the chosen units of the two mixed corners.</p>
 <p><strong>The identification with the matrix units.</strong> Under the isomorphism $\mathsf M_2:\mathbb{B}\to M_2(\mathbb{C})$, the four basis elements map to the four matrix units:
 $$
-\mathsf M_2(\tilde\Pi_{\mathrm{id},+})=E_{11},\qquad
-\mathsf M_2(\vec\Pi_{\mathrm{nil},+})=E_{21},\qquad
-\mathsf M_2(\vec\Pi_{\mathrm{nil},-})=E_{12},\qquad
-\mathsf M_2(\tilde\Pi_{\mathrm{id},-})=E_{22}.
+\mathsf M_2(\tilde\Pi_{\mathrm{id},++})=E_{11},\qquad
+\mathsf M_2(\vec\Pi_{\mathrm{nil},-+})=E_{21},\qquad
+\mathsf M_2(\vec\Pi_{\mathrm{nil},+-})=E_{12},\qquad
+\mathsf M_2(\tilde\Pi_{\mathrm{id},--})=E_{22}.
 $$
 Indeed, with $E_{ij}=e_ie_j^{\mathsf T}$ and $E_{ij}E_{kl}=\delta_{jk}E_{il}$, the matrix-unit table is term-by-term the table above. This is the bridge to <em>$M_4(\mathbb{C})$ Pauli Representation</em>: the matrix-unit basis used there is precisely the Peirce basis printed here.</p>
 <h2 id="the-corners-and-the-ideals">The Corners and the Ideals</h2>
 <p><strong>The four corners.</strong> Multiplying the idempotents on both sides gives
 $$
-\mathbb{B}_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
-\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-},
+\mathbb{B}_{++}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++},\qquad
+\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},--}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-},
 $$
 $$
-\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-\mathbb{B}_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+},\qquad
+\mathbb{B}_{--}=\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},--}=\mathbb{C}\tilde\Pi_{\mathrm{id},--}.
 $$
 Each corner has complex dimension one, and
 $$
-\mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-}
+\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--}
 $$
-is the two-sided Peirce decomposition. The corner $\mathbb{B}_{\mathrm{nil},+}$ is the line of $\vec\Pi_{\mathrm{nil},-}$, and the corner $\mathbb{B}_{\mathrm{nil},-}$ is the line of $\vec\Pi_{\mathrm{nil},+}$; the off-diagonal corners are exchanged by the star and by the reversal of the product.</p>
+is the two-sided Peirce decomposition. The corner $\mathbb{B}_{+-}$ is the line of $\vec\Pi_{\mathrm{nil},+-}$, and the corner $\mathbb{B}_{-+}$ is the line of $\vec\Pi_{\mathrm{nil},-+}$; the off-diagonal corners are exchanged by the star and by the reversal of the product.</p>
 <p><strong>The minimal left ideals.</strong> The two minimal left ideals are
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+}\},\qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\{\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}\}.
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\},\qquad
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}=\mathbb{C}\{\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}\}.
 $$
 Each has complex dimension two, and $\mathbb{B}=S_+\oplus S_-$. The two minimal right ideals are
 $$
-T_+=\tilde\Pi_{\mathrm{id},+}\mathbb{B}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\},\qquad
-T_-=\tilde\Pi_{\mathrm{id},-}\mathbb{B}=\mathbb{C}\{\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-}\}.
+T_+=\tilde\Pi_{\mathrm{id},++}\mathbb{B}=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-}\},\qquad
+T_-=\tilde\Pi_{\mathrm{id},--}\mathbb{B}=\mathbb{C}\{\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--}\}.
 $$
 The left ideal $S_+$ is the span of the first two vectors of $\mathcal{P}$, and $S_-$ is the span of the last two; the right ideals cut the same basis across the diagonal.</p>
-<p><strong>The projection matrices.</strong> Left and right multiplication by the two idempotents are projections. In the basis $\mathcal{P}$, with coordinates ordered as $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$,
+<p><strong>The projection matrices.</strong> Left and right multiplication by the two idempotents are projections. In the basis $\mathcal{P}$, with coordinates ordered as $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$,
 $$
-L(\tilde\Pi_{\mathrm{id},+})=\operatorname{diag}(1,0,1,0),\qquad
-L(\tilde\Pi_{\mathrm{id},-})=\operatorname{diag}(0,1,0,1),
+L(\tilde\Pi_{\mathrm{id},++})=\operatorname{diag}(1,0,1,0),\qquad
+L(\tilde\Pi_{\mathrm{id},--})=\operatorname{diag}(0,1,0,1),
 $$
 $$
-R(\tilde\Pi_{\mathrm{id},+})=\operatorname{diag}(1,1,0,0),\qquad
-R(\tilde\Pi_{\mathrm{id},-})=\operatorname{diag}(0,0,1,1).
+R(\tilde\Pi_{\mathrm{id},++})=\operatorname{diag}(1,1,0,0),\qquad
+R(\tilde\Pi_{\mathrm{id},--})=\operatorname{diag}(0,0,1,1).
 $$
-The image of $R(\tilde\Pi_{\mathrm{id},+})$ is $S_+$ and the image of $L(\tilde\Pi_{\mathrm{id},+})$ is $T_+$. The two nilpotent left multiplications satisfy
+The image of $R(\tilde\Pi_{\mathrm{id},++})$ is $S_+$ and the image of $L(\tilde\Pi_{\mathrm{id},++})$ is $T_+$. The two nilpotent left multiplications satisfy
 $$
-L(\vec\Pi_{\mathrm{nil},+})^2=L(\vec\Pi_{\mathrm{nil},-})^2=0,\qquad
-R(\vec\Pi_{\mathrm{nil},+})^2=R(\vec\Pi_{\mathrm{nil},-})^2=0,
+L(\vec\Pi_{\mathrm{nil},-+})^2=L(\vec\Pi_{\mathrm{nil},+-})^2=0,\qquad
+R(\vec\Pi_{\mathrm{nil},-+})^2=R(\vec\Pi_{\mathrm{nil},+-})^2=0,
 $$
-and on $S_+$ the two operators shift the two lines $S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+}$; the shift has exactly two steps because the algebra has no third corner in a row.</p>
+and on $S_+$ the two operators shift the two lines $S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+}$; the shift has exactly two steps because the algebra has no third corner in a row.</p>
 <p><strong>The coordinates.</strong> A generic element written in the Peirce basis is
 $$
 \tilde Q
-=P_+\tilde\Pi_{\mathrm{id},+}
-+X_+\vec\Pi_{\mathrm{nil},+}
-+X_-\vec\Pi_{\mathrm{nil},-}
-+P_-\tilde\Pi_{\mathrm{id},-},
+=P_+\tilde\Pi_{\mathrm{id},++}
++X_+\vec\Pi_{\mathrm{nil},-+}
++X_-\vec\Pi_{\mathrm{nil},+-}
++P_-\tilde\Pi_{\mathrm{id},--},
 \qquad P_\pm,X_\pm\in\mathbb{C}.
 $$
 Its four Peirce coordinates are the coefficients of the four corners:
 $$
-P_+=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+},\quad
-X_+=\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+},\quad
-X_-=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-},\quad
-P_-=\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},-}.
+P_+=\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},++},\quad
+X_+=\tilde\Pi_{\mathrm{id},--}\tilde Q\tilde\Pi_{\mathrm{id},++},\quad
+X_-=\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},--},\quad
+P_-=\tilde\Pi_{\mathrm{id},--}\tilde Q\tilde\Pi_{\mathrm{id},--}.
 $$
 Comparing with the coefficient basis gives
 $$
@@ -263,35 +269,39 @@ The trace of the element is $Q_t=(P_++P_-)/2$, and the diagonal corners carry th
 <h3 id="the-peirce-basis-and-the-two-orders">The Peirce Basis and the Two Orders</h3>
 <p><strong>The frame.</strong> The standard Peirce frame is the ordered basis
 $$
-\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}),
+\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}),
 \qquad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y),
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y),
+,\qquad 
+\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}),
+\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y),
 $$
 introduced in §<em>The Two Nilpotents and the Peirce Basis</em>; its multiplication table is printed there. The two orders below are the left and right pairings of the same four vectors.</p>
 <p><strong>The second order.</strong> The second order is
 $$
-\mathcal{P}'=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-}).
+\mathcal{P}'=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--}).
 $$
 The images of the four frame vectors are the four matrix units:
 $$
-\mathsf M_2(\tilde\Pi_{\mathrm{id},+})=E_{11},\qquad
-\mathsf M_2(\vec\Pi_{\mathrm{nil},-})=E_{12},\qquad
-\mathsf M_2(\vec\Pi_{\mathrm{nil},+})=E_{21},\qquad
-\mathsf M_2(\tilde\Pi_{\mathrm{id},-})=E_{22}.
+\mathsf M_2(\tilde\Pi_{\mathrm{id},++})=E_{11},\qquad
+\mathsf M_2(\vec\Pi_{\mathrm{nil},+-})=E_{12},\qquad
+\mathsf M_2(\vec\Pi_{\mathrm{nil},-+})=E_{21},\qquad
+\mathsf M_2(\tilde\Pi_{\mathrm{id},--})=E_{22}.
 $$
 In the order $\mathcal{P}$ the images are $(E_{11},E_{21},E_{12},E_{22})$; in the order $\mathcal{P}'$ they are $(E_{11},E_{12},E_{21},E_{22})$, the standard matrix-unit order. The two orders differ by the swap of the two nilpotents,
 $$
-\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\vec\Pi_{\mathrm{nil},-},
+\vec\Pi_{\mathrm{nil},-+}\longleftrightarrow\vec\Pi_{\mathrm{nil},+-},
 $$
 which is the swap $\mathsf P$ of the $4\times4$ stitch. This is the only frame exchange that survives the compression.</p>
 <p><strong>The two ideal bases.</strong> The left ideals and the right ideals have the bases
 $$
-S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-S_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+},\qquad
+S_-=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--},
 $$
 $$
-T_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
-T_-=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+T_+=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-},\qquad
+T_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}.
 $$
 The left bases are the two pairs of $\mathcal{P}$; the right bases are the two pairs of $\mathcal{P}'$. This is the origin of the transpose: the left matrix is read in the $\mathcal{P}$ pairing, the right matrix in the $\mathcal{P}'$ pairing, and the two pairings differ by the exchange of the nilpotents.</p>
 <h2 id="the-regular-matrices-in-the-peirce-basis">The Regular Matrices in the Peirce Basis</h2>
@@ -323,7 +333,7 @@ X_+&amp;P_-&amp;0&amp;0\\
 0&amp;0&amp;X_+&amp;P_-
 \end{pmatrix}.
 $$
-The block repeats because the multiplication table treats the first two basis vectors in the same way as the last two: left multiplication by $\tilde Q$ acts on the pairs $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ and $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ with the same block $A$.</p>
+The block repeats because the multiplication table treats the first two basis vectors in the same way as the last two: left multiplication by $\tilde Q$ acts on the pairs $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ and $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ with the same block $A$.</p>
 <p><strong>The right matrix.</strong> The map $\rho_R(\tilde Q)(\tilde X)=\tilde X\tilde Q$ has the matrix
 $$
 R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2=
@@ -373,12 +383,12 @@ Each is monomial, with entries $0,\pm1,\pm i$, and each is unitary; the right fa
 <h2 id="the-switch-to-the-coefficient-basis">The Switch to the Coefficient Basis</h2>
 <p><strong>The change matrix.</strong> The four Peirce vectors written in the coefficient basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$ are
 $$
-\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z),\qquad
-\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x+\vec e_y),
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec e_z),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y),
 $$
 $$
-\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x-\vec e_y),\qquad
-\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z).
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y),\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-i\vec e_z).
 $$
 Hence the change matrix, with columns the four Peirce vectors in the order $\mathcal{P}$, is
 $$
@@ -393,12 +403,12 @@ $$
 It is the same array as in <em>$M_4(\mathbb{C})$ Pauli Representation</em>, §<em>The Two Basis Matrices</em>, and the same one denoted $C_{\Pi}$ in <em>Matrix Representations Conventions</em>; it splits into two $2\times2$ blocks: the idempotents use the plane $\{e_t,\vec e_z\}$ and the nilpotents use the plane $\{\vec e_x,\vec e_y\}$.</p>
 <p><strong>The inverse.</strong> The four units written in the Peirce basis are
 $$
-e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-},\qquad
-\vec e_x=-i\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr),
+e_t=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--},\qquad
+\vec e_x=-i\bigl(\vec\Pi_{\mathrm{nil},-+}+\vec\Pi_{\mathrm{nil},+-}\bigr),
 $$
 $$
-\vec e_y=\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-},\qquad
-\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i\tilde\Pi_{\mathrm{id},-},
+\vec e_y=\vec\Pi_{\mathrm{nil},-+}-\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec e_z=-i\tilde\Pi_{\mathrm{id},++}+i\tilde\Pi_{\mathrm{id},--},
 $$
 so
 $$
@@ -438,24 +448,24 @@ $$
 so $P_+=3+i$, $X_+=2-i$, $X_-=-4-i$ and $P_-=1+i$.</p>
 <p><strong>The element in the Peirce basis.</strong> The expansion is
 $$
-\tilde Q=(3+i)\tilde\Pi_{\mathrm{id},+}+(2-i)\vec\Pi_{\mathrm{nil},+}
-+(-4-i)\vec\Pi_{\mathrm{nil},-}+(1+i)\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=(3+i)\tilde\Pi_{\mathrm{id},++}+(2-i)\vec\Pi_{\mathrm{nil},-+}
++(-4-i)\vec\Pi_{\mathrm{nil},+-}+(1+i)\tilde\Pi_{\mathrm{id},--}.
 $$
 The four Peirce corner projections are
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}=(3+i)\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=(-4-i)\vec\Pi_{\mathrm{nil},-},
+\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},++}=(3+i)\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},--}=(-4-i)\vec\Pi_{\mathrm{nil},+-},
 $$
 $$
-\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}=(2-i)\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},-}=(1+i)\tilde\Pi_{\mathrm{id},-}.
+\tilde\Pi_{\mathrm{id},--}\tilde Q\tilde\Pi_{\mathrm{id},++}=(2-i)\vec\Pi_{\mathrm{nil},-+},\qquad
+\tilde\Pi_{\mathrm{id},--}\tilde Q\tilde\Pi_{\mathrm{id},--}=(1+i)\tilde\Pi_{\mathrm{id},--}.
 $$
-The diagonal part is $(3+i)\tilde\Pi_{\mathrm{id},+}+(1+i)\tilde\Pi_{\mathrm{id},-}$, and the off-diagonal part is $(2-i)\vec\Pi_{\mathrm{nil},+}+(-4-i)\vec\Pi_{\mathrm{nil},-}$. The two left-ideal projections are
+The diagonal part is $(3+i)\tilde\Pi_{\mathrm{id},++}+(1+i)\tilde\Pi_{\mathrm{id},--}$, and the off-diagonal part is $(2-i)\vec\Pi_{\mathrm{nil},-+}+(-4-i)\vec\Pi_{\mathrm{nil},+-}$. The two left-ideal projections are
 $$
-\tilde Q\tilde\Pi_{\mathrm{id},+}=(3+i)\tilde\Pi_{\mathrm{id},+}+(2-i)\vec\Pi_{\mathrm{nil},+}\in S_+,
+\tilde Q\tilde\Pi_{\mathrm{id},++}=(3+i)\tilde\Pi_{\mathrm{id},++}+(2-i)\vec\Pi_{\mathrm{nil},-+}\in S_+,
 $$
 $$
-\tilde Q\tilde\Pi_{\mathrm{id},-}=(-4-i)\vec\Pi_{\mathrm{nil},-}+(1+i)\tilde\Pi_{\mathrm{id},-}\in S_- .
+\tilde Q\tilde\Pi_{\mathrm{id},--}=(-4-i)\vec\Pi_{\mathrm{nil},+-}+(1+i)\tilde\Pi_{\mathrm{id},--}\in S_- .
 $$</p>
 <p><strong>The two matrices.</strong> The block is
 $$
@@ -474,7 +484,7 @@ L(\tilde Q)=\mathrm I_2\otimes A=
 $$
 The right matrix is $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$. The trace is $8+4i=4Q_t$, the determinant is $117+44i=\langle\tilde Q\rangle_{\natural}^2$, and the eigenvalues are $Q_t\pm iB$, each twice. The same matrices in the coefficient basis are $L_{\mathrm{axf}}(\tilde Q)=C_{\mathrm{mu}}L(\tilde Q)C_{\mathrm{mu}}^{-1}$, as printed in <em>$M_4(\mathbb{C})$ Pauli Representation</em>.</p>
 <h2 id="summary">Summary</h2>
-<p>At the declared direction $\vec e_z$ the root $\vec{Ζ}=i\vec e_z$ gives the idempotents $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ and, with the standard orientation, the nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y)$. The four elements form the Peirce basis $\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$. The four Peirce corners are one-dimensional, the two minimal left ideals are $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+}\}$ and $S_-=\mathbb{C}\{\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}\}$, and the two nilpotents are square-zero with $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$.</p>
+<p>At the declared direction $\vec e_z$ the root $\vec{Ζ}=i\vec e_z$ gives the idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ and, with the standard orientation, the nilpotents $\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y),\quad \vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y)$. The four elements form the Peirce basis $\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$. The four Peirce corners are one-dimensional, the two minimal left ideals are $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ and $S_-=\mathbb{C}\{\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}\}$, and the two nilpotents are square-zero with $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$.</p>
 <p>The regular matrices in this basis are $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, and the $2\times2$ block is the Pauli image
 $$
 \mathsf M_2(\tilde Q)=
@@ -499,15 +509,15 @@ The matrix-unit basis of <em>$M_4(\mathbb{C})$ Pauli Representation</em> is the 
 <td>the root at the direction $\vec e_z$, $\vec{Ζ}^2=e_t$</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$</td>
+<td>$\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$</td>
 <td>the two idempotents</td>
 </tr>
 <tr>
-<td>$\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y)$</td>
+<td>$\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y),\quad \vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y)$</td>
 <td>the two standard nilpotents</td>
 </tr>
 <tr>
-<td>$\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$</td>
+<td>$\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$</td>
 <td>the Peirce basis</td>
 </tr>
 <tr>
@@ -515,11 +525,11 @@ The matrix-unit basis of <em>$M_4(\mathbb{C})$ Pauli Representation</em> is the 
 <td>the four Peirce corners</td>
 </tr>
 <tr>
-<td>$S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>$S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$</td>
 <td>the minimal left ideals</td>
 </tr>
 <tr>
-<td>$T_\pm=\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}$</td>
+<td>$T_+=\tilde\Pi_{\mathrm{id},++}\mathbb{B},\quad T_-=\tilde\Pi_{\mathrm{id},--}\mathbb{B}$</td>
 <td>the minimal right ideals</td>
 </tr>
 <tr>

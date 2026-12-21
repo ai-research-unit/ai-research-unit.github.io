@@ -114,7 +114,7 @@ $$</p>
 <p><strong>The place where it recovers information.</strong> The two-sided operator is scalar on the carrier and is not scalar on the ambient. Its ambient form has eigenvalues $N$, $\lambda_+^{2}$, $\lambda_-^{2}$, $N$: it kills the boost on the two mixed directions and <strong>doubles</strong> it on the two pure ones. So the two-sided operator of this category is a map that acts as a scalar on the algebra and as a double boost on the endomorphisms, and the gap between the two behaviours is the subject of the section on the Kronecker display.</p>
 <p><strong>The absence of spin, precisely located.</strong> The biquaternion category has a half angle, a double cover and a spinor action. This category has a full angle and no cover, and the reason is not the commutativity alone but the fact that the eigenvalues of the one-sided operator are the <em>idempotent coordinates</em>, which are linear in $Q$. A half angle would need a square root: the operator of a square root would be a square root of the operator, and the spectrum of $M_Q$ is $\{\lambda_+,\lambda_-\}$, so a square root exists if and only if both coordinates are non-negative. So the half angle exists, but only on a cone, and it is a real square root and not a lift of a rotation. This is stated in the section on the pair.</p>
 <p><strong>Boundaries.</strong> The model, the frame, the trace, the determinant, the projectors, the adjugate, the norms and the subspaces are <em>$M_2(\mathbb{R})$ Hyperbolic Representation</em>. The polar decomposition of the algebra is <em>Modulus–Unit Polar Decomposition of Split-Complex Numbers</em> and <em>Polar Decomposition of Split-Complex Numbers</em>; the one-sided operators in the abstract setting are <em>One-Sided Operators on a Clifford Algebra</em> and <em>Operators Acting on Two Sides</em>, and the commutative complex companion of this article is <em>Operators on the Reduced Biquaternions</em>.</p>
-<p><strong>Conventions.</strong> The carrier has the basis $(1,j)$; a column of two real numbers is read as $x+jx'$. The operator $M_Q$ is multiplication by $Q$, with matrix $\mathsf{M}_2(Q)=qI_2+q'J$, $J=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$; $M_Q=L_Q=R_Q$. The two-sided operator is $L_{Q}R_{P}(X)=QXP$ on the carrier and $K_{Q,P}$ on the ambient. The split form is $g=\operatorname{diag}(1,-1)$; the idempotents are $\Pi_\pm$, with rank-one spectral matrices $\rho_\pm=\mathsf{M}_2(\Pi_\pm)$; the coordinates are $\lambda_\pm=q\pm q'$.</p>
+<p><strong>Conventions.</strong> The carrier has the basis $(1,j)$; a column of two real numbers is read as $x+jx'$. The operator $M_Q$ is multiplication by $Q$, with matrix $\mathsf{M}_2(Q)=qI_2+q'J$, $J=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$; $M_Q=L_Q=R_Q$. The two-sided operator is $L_{Q}R_{P}(X)=QXP$ on the carrier and $K_{Q,P}$ on the ambient. The split form is $g=\operatorname{diag}(1,-1)$; the idempotents are $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$, with rank-one spectral matrices $\rho_+=\mathsf{M}_2(\Pi_{\mathrm{id},++})$ and $\rho_-=\mathsf{M}_2(\Pi_{\mathrm{id},--})$; the coordinates are $\lambda_\pm=q\pm q'$.</p>
 <h2 id="the-one-sided-operators">The One-Sided Operators</h2>
 <p><strong>The family.</strong> The left multiplications are the hyperbolic Cayley matrices, and the right multiplications are the same set:</p>
 <p>$$
@@ -145,14 +145,14 @@ $$</p>
 <td>$0$</td>
 </tr>
 <tr>
-<td>$\lambda_+\Pi_+$, $\lambda_+\neq0$</td>
+<td>$\lambda_+\Pi_{\mathrm{id},++}$, $\lambda_+\neq0$</td>
 <td>$0$</td>
 <td>$1$</td>
 <td>$S_-$</td>
 <td>$S_+$</td>
 </tr>
 <tr>
-<td>$\lambda_-\Pi_-$, $\lambda_-\neq0$</td>
+<td>$\lambda_-\Pi_{\mathrm{id},--}$, $\lambda_-\neq0$</td>
 <td>$0$</td>
 <td>$1$</td>
 <td>$S_+$</td>
@@ -302,7 +302,7 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>The reading.</strong> Both operators are conformal, for $g$ on the carrier and for $g\otimes g$ on the ambient; both have determinants that are squares; and both have a rank ladder. The ladder of the display is $\{0,1,2,4\}$ and the value $3$ is missing — a rank-three product of two rank-$\le2$ factors is impossible.</p>
-<p><strong>The zero-divisor case in full.</strong> Let $Q$ be null and nonzero, $Q=\lambda_+\Pi_+$, and let $P$ be an invertible element. Then</p>
+<p><strong>The zero-divisor case in full.</strong> Let $Q$ be null and nonzero, $Q=\lambda_+\Pi_{\mathrm{id},++}$, and let $P$ be an invertible element. Then</p>
 <p>$$
 M_Q=\lambda_+\rho_+,\qquad \operatorname{rank}=1,\qquad M_{QP}=\lambda_+\lambda_+(P)\,\rho_+,
 $$</p>

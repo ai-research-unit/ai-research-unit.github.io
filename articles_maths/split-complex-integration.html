@@ -73,14 +73,14 @@
       <div class="article-body">
         <h1 id="split-complex-integration"><strong>Split-Complex Integration</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article develops integration for functions of one split complex variable. It follows <em>Split-Complex Analysis</em>, which fixed the split complex plane, its Euclidean topology, split complex differentiability and the split Cauchy–Riemann equations, and it follows <em>Split-Complex Algebra</em> for the ring $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[j]$, $j^2 = +1$, the idempotents $\Pi_\pm = \tfrac12(1 \pm j)$, the conjugation $\bar Q$, and the norm $\langle Q\rangle_{*} = Q\bar Q = q^2 - q'{}^2$. The aim is to construct the integral from first principles and then to determine exactly how much of the Cauchy theory survives when the coefficient ring is not a field.</p>
+<p>This article develops integration for functions of one split complex variable. It follows <em>Split-Complex Analysis</em>, which fixed the split complex plane, its Euclidean topology, split complex differentiability and the split Cauchy–Riemann equations, and it follows <em>Split-Complex Algebra</em> for the ring $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[j]$, $j^2 = +1$, the idempotents $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--} = \tfrac12(1 \pm j)$, the conjugation $\bar Q$, and the norm $\langle Q\rangle_{*} = Q\bar Q = q^2 - q'{}^2$. The aim is to construct the integral from first principles and then to determine exactly how much of the Cauchy theory survives when the coefficient ring is not a field.</p>
 <p>The base ring throughout is $\mathbb{C}_{\mathrm{spl}}$. It is a commutative ring with identity, of characteristic zero, in which $2$ is invertible; it is not an integral domain, because $1 + j$ and $1 - j$ are non-zero and their product is zero. This single algebraic fact governs the whole theory, and it divides the classical Cauchy theory into a half that survives and a half that does not. The <strong>vanishing</strong> statement — the integral of a split complex differentiable function over a closed contour is zero — survives, and it in fact holds on every domain, not merely on the simply connected ones. The <strong>representation</strong> statement — the Cauchy integral formula that recovers an interior value from a boundary integral, and with it the residue theorem, the Cauchy estimates, the mean value property and the Laurent expansion — does not survive, and the obstruction is exactly the zero-divisor cone. The kernel $1/(\omega - Q)$ of the formula is defined only where $\omega - Q$ is invertible, and the set where it is not is not the point $Q$ but the two lines through $Q$; no contour that surrounds $Q$ avoids them.</p>
 <p>No physics is invoked. Split complex differentiability and the idempotent decomposition are used as they were set up in <em>Split-Complex Analysis</em>, and the operator notation $\partial/\partial Q, \partial/\partial\bar Q$ is the one fixed there. The general shape of the integral theorems, and the place of the present theory among its companions for $\mathbb{C}$ and the dual numbers, is the subject of <em>Hypercomplex Integration</em>.</p>
 <p>Notation: $Q = q + jq'$ with $q, q' \in \mathbb{R}$, $\bar Q = q - jq'$, and $\|Q\| = \sqrt{q^2 + q'{}^2}$. The idempotent coordinates are</p>
 <p>$$
-Q_{\mathrm{id},+} = q + q', \qquad Q_{\mathrm{id},-} = q - q', \qquad Q = Q_{\mathrm{id},+} \Pi_+ + Q_{\mathrm{id},-} \Pi_-,
+Q_+ = q + q', \qquad Q_- = q - q', \qquad Q = Q_+ \Pi_{\mathrm{id},++} + Q_- \Pi_{\mathrm{id},--},
 $$</p>
-<p>and $\langle Q\rangle_{*} = Q_{\mathrm{id},+} Q_{\mathrm{id},-}$.</p>
+<p>and $\langle Q\rangle_{*} = Q_+ Q_-$.</p>
 <h2 id="the-split-complex-integral">The Split-Complex Integral</h2>
 <h3 id="paths-and-contours">Paths and Contours</h3>
 <p><strong>Definition.</strong> A <strong>path</strong> is a continuous map $\gamma : [a,b] \to \mathbb{C}_{\mathrm{spl}}$. It is <strong>piecewise continuously differentiable</strong>, written piecewise $C^1$, if there is a finite subdivision $a = t_0 &lt; t_1 &lt; \cdots &lt; t_n = b$ such that $\gamma$ is continuously differentiable on each closed subinterval $[t_{k-1}, t_k]$. A path is <strong>closed</strong> if $\gamma(a) = \gamma(b)$ and <strong>simple</strong> if it is injective on $[a,b)$; a simple closed path is a <strong>contour</strong>.</p>
@@ -129,16 +129,16 @@ $$</p>
 <p>$$
 \|QB\|^2 = (qb + q'b')^2 + (qb' + q'b)^2 = (q^2 + q'{}^2)(b^2 + b'{}^2) + 4qq'bb',
 $$</p>
-<p>and $4qq'bb' \leq 4\lvert qq'\rvert \lvert bb'\rvert \leq (q^2 + q'{}^2)(b^2 + b'{}^2)$ by the arithmetic–geometric mean inequality applied to each pair, so $\|QB\|^2 \leq 2\|Q\|^2\|B\|^2$. Equality holds if and only if $\lvert q\rvert = \lvert q'\rvert$, $\lvert b\rvert = \lvert b'\rvert$ and $qq'bb' &gt; 0$, that is, if and only if $Q$ and $B$ are non-zero elements of the same one of the two null lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$; the bound is therefore attained and $\sqrt2$ cannot be lowered. Hence $\|f(\gamma(t))\gamma'(t)\| \leq \sqrt2\,m\,\|\gamma'(t)\|$, and integrating gives the estimate.</p>
+<p>and $4qq'bb' \leq 4\lvert qq'\rvert \lvert bb'\rvert \leq (q^2 + q'{}^2)(b^2 + b'{}^2)$ by the arithmetic–geometric mean inequality applied to each pair, so $\|QB\|^2 \leq 2\|Q\|^2\|B\|^2$. Equality holds if and only if $\lvert q\rvert = \lvert q'\rvert$, $\lvert b\rvert = \lvert b'\rvert$ and $qq'bb' &gt; 0$, that is, if and only if $Q$ and $B$ are non-zero elements of the same one of the two null lines $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$; the bound is therefore attained and $\sqrt2$ cannot be lowered. Hence $\|f(\gamma(t))\gamma'(t)\| \leq \sqrt2\,m\,\|\gamma'(t)\|$, and integrating gives the estimate.</p>
 <p><strong>Remark.</strong> The factor $\sqrt2$ is a feature of the multiplicativity failure of the Euclidean norm and has no analogue in $\mathbb{C}$, where the modulus is multiplicative. It is the first sign that the Euclidean metric and the ring multiplication are not aligned; the alignment that does hold is the multiplicativity of $\langle\cdot\rangle_{*}$, used below.</p>
 <h3 id="the-idempotent-decomposition-of-the-integral">The Idempotent Decomposition of the Integral</h3>
-<p>The reason the split complex integral is tractable is that $Q \mapsto (Q_{\mathrm{id},+}, Q_{\mathrm{id},-})$ is an algebra isomorphism $\mathbb{C}_{\mathrm{spl}} \to \mathbb{R} \oplus \mathbb{R}$.</p>
-<p><strong>Theorem.</strong> Let $f : \Omega \to \mathbb{C}_{\mathrm{spl}}$ be written in the idempotent basis as $f = f_+ \Pi_+ + f_- \Pi_-$, with $f_\pm$ real-valued, and let $\gamma : [a,b] \to \Omega$ be piecewise $C^1$. Then</p>
+<p>The reason the split complex integral is tractable is that $Q \mapsto (Q_+, Q_-)$ is an algebra isomorphism $\mathbb{C}_{\mathrm{spl}} \to \mathbb{R} \oplus \mathbb{R}$.</p>
+<p><strong>Theorem.</strong> Let $f : \Omega \to \mathbb{C}_{\mathrm{spl}}$ be written in the idempotent basis as $f = f_+ \Pi_{\mathrm{id},++} + f_- \Pi_{\mathrm{id},--}$, with $f_\pm$ real-valued, and let $\gamma : [a,b] \to \Omega$ be piecewise $C^1$. Then</p>
 <p>$$
-\boxed{\; \int_\gamma f(Q)\,dQ = \Pi_+ \int_{\gamma_+} f_+(Q_{\mathrm{id},+})\,dQ_{\mathrm{id},+} + \Pi_- \int_{\gamma_-} f_-(Q_{\mathrm{id},-})\,dQ_{\mathrm{id},-} \;},
+\boxed{\; \int_\gamma f(Q)\,dQ = \Pi_{\mathrm{id},++} \int_{\gamma_+} f_+(Q_+)\,dQ_+ + \Pi_{\mathrm{id},--} \int_{\gamma_-} f_-(Q_-)\,dQ_- \;},
 $$</p>
 <p>where $\gamma_\pm(t) = q(\gamma(t)) \pm q'(\gamma(t))$ are the projected paths and each integral on the right is an ordinary real line integral.</p>
-<p><strong>Proof.</strong> Since $dQ = \Pi_+\,dQ_{\mathrm{id},+} + \Pi_-\,dQ_{\mathrm{id},-}$ and $\Pi_+ \Pi_- = \Pi_- \Pi_+ = 0$, $\Pi_\pm^2 = \Pi_\pm$, the product $f(Q)\,dQ$ splits as $f_+(Q_{\mathrm{id},+})\,\Pi_+\,dQ_{\mathrm{id},+} + f_-(Q_{\mathrm{id},-})\,\Pi_-\,dQ_{\mathrm{id},-}$. Integrating the two summands separately gives the stated identity.</p>
+<p><strong>Proof.</strong> Since $dQ = \Pi_{\mathrm{id},++}\,dQ_+ + \Pi_{\mathrm{id},--}\,dQ_-$ and $\Pi_{\mathrm{id},++} \Pi_{\mathrm{id},--} = \Pi_{\mathrm{id},--} \Pi_{\mathrm{id},++} = 0$, $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}^2 = \Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, the product $f(Q)\,dQ$ splits as $f_+(Q_+)\,\Pi_{\mathrm{id},++}\,dQ_+ + f_-(Q_-)\,\Pi_{\mathrm{id},--}\,dQ_-$. Integrating the two summands separately gives the stated identity.</p>
 <p>So a split complex contour integral is exactly a pair of real line integrals, one for each idempotent, and the two are independent of each other. This is the source of both the strength and the weakness of the theory.</p>
 <h2 id="the-cauchyriemann-operator-in-idempotent-coordinates">The Cauchy–Riemann Operator in Idempotent Coordinates</h2>
 <h3 id="the-operator-and-its-conjugate">The Operator and Its Conjugate</h3>
@@ -147,36 +147,36 @@ $$</p>
 \frac{\partial}{\partial Q} = \frac{1}{2}\left(\frac{\partial}{\partial q} + j\,\frac{\partial}{\partial q'}\right), \qquad \frac{\partial}{\partial \bar Q} = \frac{1}{2}\left(\frac{\partial}{\partial q} - j\,\frac{\partial}{\partial q'}\right),
 $$</p>
 <p>and $D = 2\,\partial/\partial\bar Q = \partial/\partial q - j\,\partial/\partial q'$ is the <strong>split Cauchy–Riemann operator</strong>.</p>
-<p><strong>Proposition.</strong> With $\partial/\partial Q_{\mathrm{id},\pm}$ denoting the null-coordinate derivatives,</p>
+<p><strong>Proposition.</strong> With $\partial/\partial Q_{\pm}$ denoting the null-coordinate derivatives,</p>
 <p>$$
-\frac{\partial}{\partial Q} = \Pi_+\, \partial/\partial Q_{\mathrm{id},+} + \Pi_-\, \partial/\partial Q_{\mathrm{id},-}, \qquad \frac{\partial}{\partial \bar Q} = \Pi_-\, \partial/\partial Q_{\mathrm{id},+} + \Pi_+\, \partial/\partial Q_{\mathrm{id},-}.
+\frac{\partial}{\partial Q} = \Pi_{\mathrm{id},++}\, \partial/\partial Q_+ + \Pi_{\mathrm{id},--}\, \partial/\partial Q_-, \qquad \frac{\partial}{\partial \bar Q} = \Pi_{\mathrm{id},--}\, \partial/\partial Q_+ + \Pi_{\mathrm{id},++}\, \partial/\partial Q_-.
 $$</p>
-<p><strong>Proof.</strong> Because $Q_{\mathrm{id},+} = q + q'$ and $Q_{\mathrm{id},-} = q - q'$, one has $\partial/\partial q = \partial/\partial Q_{\mathrm{id},+} + \partial/\partial Q_{\mathrm{id},-}$ and $\partial/\partial q' = \partial/\partial Q_{\mathrm{id},+} - \partial/\partial Q_{\mathrm{id},-}$. Substituting,</p>
+<p><strong>Proof.</strong> Because $Q_+ = q + q'$ and $Q_- = q - q'$, one has $\partial/\partial q = \partial/\partial Q_+ + \partial/\partial Q_-$ and $\partial/\partial q' = \partial/\partial Q_+ - \partial/\partial Q_-$. Substituting,</p>
 <p>$$
-\frac{\partial}{\partial Q} = \tfrac12\big((\partial/\partial Q_{\mathrm{id},+} + \partial/\partial Q_{\mathrm{id},-}) + j(\partial/\partial Q_{\mathrm{id},+} - \partial/\partial Q_{\mathrm{id},-})\big) = \tfrac12\big((1+j)\partial/\partial Q_{\mathrm{id},+} + (1-j)\partial/\partial Q_{\mathrm{id},-}\big) = \Pi_+\partial/\partial Q_{\mathrm{id},+} + \Pi_-\partial/\partial Q_{\mathrm{id},-},
+\frac{\partial}{\partial Q} = \tfrac12\big((\partial/\partial Q_+ + \partial/\partial Q_-) + j(\partial/\partial Q_+ - \partial/\partial Q_-)\big) = \tfrac12\big((1+j)\partial/\partial Q_+ + (1-j)\partial/\partial Q_-\big) = \Pi_{\mathrm{id},++}\partial/\partial Q_+ + \Pi_{\mathrm{id},--}\partial/\partial Q_-,
 $$</p>
-<p>and the conjugate is computed the same way with $j$ replaced by $-j$, which interchanges $\Pi_+$ and $\Pi_-$.</p>
+<p>and the conjugate is computed the same way with $j$ replaced by $-j$, which interchanges $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$.</p>
 <p><strong>Proposition (the d'Alembertian).</strong> For the conjugate operator $\bar D = 2\,\partial/\partial Q = \partial/\partial q + j\,\partial/\partial q'$,</p>
 <p>$$
-\bar D D = D \bar D = \Box_\Phi := \partial^2/\partial q^2 - \partial^2/\partial q'{}^2 = 4\,\partial^2/\partial Q_{\mathrm{id},+}\partial Q_{\mathrm{id},-}.
+\bar D D = D \bar D = \Box_\Phi := \partial^2/\partial q^2 - \partial^2/\partial q'{}^2 = 4\,\partial^2/\partial Q_+\partial Q_-.
 $$</p>
-<p><strong>Proof.</strong> Expanding, $\bar D D = (\partial/\partial q + j\partial/\partial q')(\partial/\partial q - j\partial/\partial q') = \partial^2/\partial q^2 - j^2 \partial^2/\partial q'{}^2 = \partial^2/\partial q^2 - \partial^2/\partial q'{}^2$, the mixed terms cancelling; the same expansion gives $D\bar D$. In the idempotent coordinates $\partial^2/\partial Q_{\mathrm{id},+}\partial Q_{\mathrm{id},-} = \tfrac14(\partial^2/\partial q^2 - \partial^2/\partial q'{}^2)$.</p>
-<p>So the split Cauchy–Riemann operator factors the wave operator, not the Laplacian. It is therefore not elliptic: the principal symbol of $D$ is $\zeta_1 - j\,\zeta_2$, whose norm is $\zeta_1^2 - \zeta_2^2$, so it is invertible off the two lines $\zeta_1 = \pm\zeta_2$ and a zero divisor on them; those lines are exactly the set on which the symbol of $\Box_\Phi = 4\partial^2/\partial Q_{\mathrm{id},+}\partial Q_{\mathrm{id},-}$ vanishes. This is the analytic face of the algebra's zero divisors, and the next sections show that it is the same set.</p>
+<p><strong>Proof.</strong> Expanding, $\bar D D = (\partial/\partial q + j\partial/\partial q')(\partial/\partial q - j\partial/\partial q') = \partial^2/\partial q^2 - j^2 \partial^2/\partial q'{}^2 = \partial^2/\partial q^2 - \partial^2/\partial q'{}^2$, the mixed terms cancelling; the same expansion gives $D\bar D$. In the idempotent coordinates $\partial^2/\partial Q_+\partial Q_- = \tfrac14(\partial^2/\partial q^2 - \partial^2/\partial q'{}^2)$.</p>
+<p>So the split Cauchy–Riemann operator factors the wave operator, not the Laplacian. It is therefore not elliptic: the principal symbol of $D$ is $\zeta_1 - j\,\zeta_2$, whose norm is $\zeta_1^2 - \zeta_2^2$, so it is invertible off the two lines $\zeta_1 = \pm\zeta_2$ and a zero divisor on them; those lines are exactly the set on which the symbol of $\Box_\Phi = 4\partial^2/\partial Q_+\partial Q_-$ vanishes. This is the analytic face of the algebra's zero divisors, and the next sections show that it is the same set.</p>
 <h3 id="the-cauchyriemann-equations">The Cauchy–Riemann Equations</h3>
-<p><strong>Theorem.</strong> For a real differentiable $f : \Omega \to \mathbb{C}_{\mathrm{spl}}$ with $f = f_+ \Pi_+ + f_- \Pi_-$, the following are equivalent.</p>
+<p><strong>Theorem.</strong> For a real differentiable $f : \Omega \to \mathbb{C}_{\mathrm{spl}}$ with $f = f_+ \Pi_{\mathrm{id},++} + f_- \Pi_{\mathrm{id},--}$, the following are equivalent.</p>
 <ol>
 <li>$f$ is split complex differentiable on $\Omega$.</li>
 <li>$\partial/\partial\bar Q f = 0$, that is $D f = 0$.</li>
-<li>$f_+$ is independent of $Q_{\mathrm{id},-}$ and $f_-$ is independent of $Q_{\mathrm{id},+}$.</li>
+<li>$f_+$ is independent of $Q_-$ and $f_-$ is independent of $Q_+$.</li>
 </ol>
-<p><strong>Proof.</strong> The equivalence of (1) and (2) is the split Cauchy–Riemann equations of <em>Split-Complex Analysis</em>. For (2) and (3), apply the factorised operator: for $f = f_+\Pi_+ + f_-\Pi_-$,</p>
+<p><strong>Proof.</strong> The equivalence of (1) and (2) is the split Cauchy–Riemann equations of <em>Split-Complex Analysis</em>. For (2) and (3), apply the factorised operator: for $f = f_+\Pi_{\mathrm{id},++} + f_-\Pi_{\mathrm{id},--}$,</p>
 <p>$$
-\partial/\partial\bar Q f = (\Pi_-\partial/\partial Q_{\mathrm{id},+} + \Pi_+\partial/\partial Q_{\mathrm{id},-})(f_+\Pi_+ + f_-\Pi_-) = (\partial/\partial Q_{\mathrm{id},+} f_-)\,\Pi_- + (\partial/\partial Q_{\mathrm{id},-} f_+)\,\Pi_+,
+\partial/\partial\bar Q f = (\Pi_{\mathrm{id},--}\partial/\partial Q_+ + \Pi_{\mathrm{id},++}\partial/\partial Q_-)(f_+\Pi_{\mathrm{id},++} + f_-\Pi_{\mathrm{id},--}) = (\partial/\partial Q_+ f_-)\,\Pi_{\mathrm{id},--} + (\partial/\partial Q_- f_+)\,\Pi_{\mathrm{id},++},
 $$</p>
-<p>because $\Pi_- \Pi_+ = \Pi_+ \Pi_- = 0$ and $\Pi_\pm^2 = \Pi_\pm$. The two idempotents are independent, so this vanishes if and only if $\partial/\partial Q_{\mathrm{id},+} f_- = 0$ and $\partial/\partial Q_{\mathrm{id},-} f_+ = 0$, that is, if and only if $f_-$ is locally a function of $Q_{\mathrm{id},-}$ alone and $f_+$ of $Q_{\mathrm{id},+}$ alone.</p>
+<p>because $\Pi_{\mathrm{id},--} \Pi_{\mathrm{id},++} = \Pi_{\mathrm{id},++} \Pi_{\mathrm{id},--} = 0$ and $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}^2 = \Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. The two idempotents are independent, so this vanishes if and only if $\partial/\partial Q_+ f_- = 0$ and $\partial/\partial Q_- f_+ = 0$, that is, if and only if $f_-$ is locally a function of $Q_-$ alone and $f_+$ of $Q_+$ alone.</p>
 <p><strong>Corollary (the derivative in idempotent coordinates).</strong> If $f$ is split complex differentiable, then</p>
 <p>$$
-f'(Q) = \frac{\partial f}{\partial Q} = f_+'(Q_{\mathrm{id},+})\,\Pi_+ + f_-'(Q_{\mathrm{id},-})\,\Pi_-,
+f'(Q) = \frac{\partial f}{\partial Q} = f_+'(Q_+)\,\Pi_{\mathrm{id},++} + f_-'(Q_-)\,\Pi_{\mathrm{id},--},
 $$</p>
 <p>the primes denoting ordinary differentiation of the one-variable functions $f_\pm$.</p>
 <p>The theorem says that split complex differentiability is not a restriction on the pair $(f_+, f_-)$ beyond the separation of variables: the two components do not interact at all. This is the precise sense in which the theory is soft, and it is visible at once in the idempotent basis.</p>
@@ -188,22 +188,22 @@ $$</p>
 <h2 id="the-cauchygoursat-theorem">The Cauchy–Goursat Theorem</h2>
 <h3 id="closedness-of-math174">Closedness of $f\,dQ$</h3>
 <p><strong>Theorem.</strong> Let $f$ be $C^1$ on a domain $\Omega$. Then the differential form $f\,dQ$ is closed if and only if $f$ is split complex differentiable on $\Omega$.</p>
-<p><strong>Proof.</strong> In the idempotent coordinates, $f\,dQ = f_+ \Pi_+ dQ_{\mathrm{id},+} + f_- \Pi_- dQ_{\mathrm{id},-}$, and since $\Pi_+$ and $\Pi_-$ are constant,</p>
+<p><strong>Proof.</strong> In the idempotent coordinates, $f\,dQ = f_+ \Pi_{\mathrm{id},++} dQ_+ + f_- \Pi_{\mathrm{id},--} dQ_-$, and since $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are constant,</p>
 <p>$$
-d(f\,dQ) = (\partial/\partial Q_{\mathrm{id},-} f_+)\,\Pi_+\, dQ_{\mathrm{id},-} \wedge dQ_{\mathrm{id},+} + (\partial/\partial Q_{\mathrm{id},+} f_-)\,\Pi_-\, dQ_{\mathrm{id},+} \wedge dQ_{\mathrm{id},-} = \big[(\partial/\partial Q_{\mathrm{id},+} f_-)\,\Pi_- - (\partial/\partial Q_{\mathrm{id},-} f_+)\,\Pi_+\big]\, dQ_{\mathrm{id},+} \wedge dQ_{\mathrm{id},-}.
+d(f\,dQ) = (\partial/\partial Q_- f_+)\,\Pi_{\mathrm{id},++}\, dQ_- \wedge dQ_+ + (\partial/\partial Q_+ f_-)\,\Pi_{\mathrm{id},--}\, dQ_+ \wedge dQ_- = \big[(\partial/\partial Q_+ f_-)\,\Pi_{\mathrm{id},--} - (\partial/\partial Q_- f_+)\,\Pi_{\mathrm{id},++}\big]\, dQ_+ \wedge dQ_-.
 $$</p>
-<p>The two idempotents are independent, so this vanishes if and only if $\partial/\partial Q_{\mathrm{id},+} f_- = 0$ and $\partial/\partial Q_{\mathrm{id},-} f_+ = 0$. Now compute directly in the coordinates $q, q'$: $dQ = dq + j\,dq'$ and</p>
+<p>The two idempotents are independent, so this vanishes if and only if $\partial/\partial Q_+ f_- = 0$ and $\partial/\partial Q_- f_+ = 0$. Now compute directly in the coordinates $q, q'$: $dQ = dq + j\,dq'$ and</p>
 <p>$$
 d(f\,dQ) = df \wedge dQ = (\partial/\partial q f\,dq + \partial/\partial q' f\,dq')\wedge(dq + j\,dq') = \big(\partial/\partial q f \, j - \partial/\partial q' f\big)\,dq \wedge dq'.
 $$</p>
-<p>This vanishes if and only if $\partial/\partial q' f = \partial/\partial q f\, j$, which is the split Cauchy–Riemann equation $Df = 0$. The two computations agree because $\partial/\partial Q_{\mathrm{id},+} f_- = 0$ and $\partial/\partial Q_{\mathrm{id},-} f_+ = 0$ is precisely that equation in the idempotent basis.</p>
-<p>In the complex plane the same computation gives the same conclusion, closedness being equivalent to holomorphy, so on the differentiable side the two theories have the same shape. What differs is what the condition costs. There it is an elliptic system, whose solutions are rigid; here it says only that $f_+$ does not depend on $Q_{\mathrm{id},-}$ and $f_-$ does not depend on $Q_{\mathrm{id},+}$, so that the differentiable functions are exactly the pairs of one-variable functions, one for each idempotent, with no interaction between the two components and no exclusion beyond the separation itself.</p>
+<p>This vanishes if and only if $\partial/\partial q' f = \partial/\partial q f\, j$, which is the split Cauchy–Riemann equation $Df = 0$. The two computations agree because $\partial/\partial Q_+ f_- = 0$ and $\partial/\partial Q_- f_+ = 0$ is precisely that equation in the idempotent basis.</p>
+<p>In the complex plane the same computation gives the same conclusion, closedness being equivalent to holomorphy, so on the differentiable side the two theories have the same shape. What differs is what the condition costs. There it is an elliptic system, whose solutions are rigid; here it says only that $f_+$ does not depend on $Q_-$ and $f_-$ does not depend on $Q_+$, so that the differentiable functions are exactly the pairs of one-variable functions, one for each idempotent, with no interaction between the two components and no exclusion beyond the separation itself.</p>
 <h3 id="primitives-and-path-independence">Primitives and Path Independence</h3>
 <p><strong>Theorem (primitive).</strong> Let $f$ be split complex differentiable on a domain $\Omega$. Then $f\,dQ$ has a primitive on $\Omega$: there is a split complex differentiable $F$ on $\Omega$ with $F' = f$. The integral of $f$ depends only on the endpoints:</p>
 <p>$$
 \boxed{\;\int_\gamma f(Q)\,dQ = F(\gamma(b)) - F(\gamma(a))\;}.
 $$</p>
-<p><strong>Proof.</strong> On $\Omega$ the components satisfy $f_+ = f_+(Q_{\mathrm{id},+})$ and $f_- = f_-(Q_{\mathrm{id},-})$ with $f_\pm$ continuous functions of one real variable on intervals $I_\pm$, the projections of $\Omega$. A continuous function of one real variable has an antiderivative, so choose $F_+$ on $I_+$ with $F_+' = f_+$ and $F_-$ on $I_-$ with $F_-' = f_-$, and set $F = F_+ \circ Q_{\mathrm{id},+} \cdot \Pi_+ + F_- \circ Q_{\mathrm{id},-} \cdot \Pi_-$. Then $F$ is split complex differentiable with $F' = f$ by the corollary of the previous section. Along a piecewise $C^1$ path, $\frac{d}{dt}F(\gamma(t)) = F'(\gamma(t))\gamma'(t) = f(\gamma(t))\gamma'(t)$, and the fundamental theorem of calculus in the two idempotent components gives the endpoint formula.</p>
+<p><strong>Proof.</strong> On $\Omega$ the components satisfy $f_+ = f_+(Q_+)$ and $f_- = f_-(Q_-)$ with $f_\pm$ continuous functions of one real variable on intervals $I_\pm$, the projections of $\Omega$. A continuous function of one real variable has an antiderivative, so choose $F_+$ on $I_+$ with $F_+' = f_+$ and $F_-$ on $I_-$ with $F_-' = f_-$, and set $F = F_+ \circ Q_+ \cdot \Pi_{\mathrm{id},++} + F_- \circ Q_- \cdot \Pi_{\mathrm{id},--}$. Then $F$ is split complex differentiable with $F' = f$ by the corollary of the previous section. Along a piecewise $C^1$ path, $\frac{d}{dt}F(\gamma(t)) = F'(\gamma(t))\gamma'(t) = f(\gamma(t))\gamma'(t)$, and the fundamental theorem of calculus in the two idempotent components gives the endpoint formula.</p>
 <p>Two facts distinguish this from the complex case. First, the primitive exists on <em>every</em> domain, with no simple connectivity hypothesis, because each component is a function of a single real variable and a real antiderivative always exists; in $\mathbb{C}$ the primitive exists only when the closed integrals vanish. Second, the primitive is determined only up to an additive split complex constant, since each one-variable antiderivative is determined up to a constant; the ambiguity does not affect differences.</p>
 <h3 id="the-cauchygoursat-theorem_1">The Cauchy–Goursat Theorem</h3>
 <p><strong>Theorem (Cauchy–Goursat).</strong> If $f$ is split complex differentiable on a domain $\Omega$ and $\gamma$ is a closed piecewise $C^1$ path in $\Omega$, then</p>
@@ -215,62 +215,62 @@ $$</p>
 <p><strong>Theorem (rectangle criterion).</strong> For a continuous $f : \Omega \to \mathbb{C}_{\mathrm{spl}}$, the following are equivalent.</p>
 <ol>
 <li>$\oint_{\partial R} f(Q)\,dQ = 0$ for every axis-parallel rectangle $R \subseteq \Omega$.</li>
-<li>$f$ has the separated form $f = f_+(Q_{\mathrm{id},+})\Pi_+ + f_-(Q_{\mathrm{id},-})\Pi_-$ with $f_\pm$ continuous functions of one variable.</li>
+<li>$f$ has the separated form $f = f_+(Q_+)\Pi_{\mathrm{id},++} + f_-(Q_-)\Pi_{\mathrm{id},--}$ with $f_\pm$ continuous functions of one variable.</li>
 </ol>
-<p><strong>Proof.</strong> If (2) holds, $\oint_{\partial R} f\,dQ = \Pi_+\oint_{\partial R} f_+(Q_{\mathrm{id},+})\,dQ_{\mathrm{id},+} + \Pi_-\oint_{\partial R} f_-(Q_{\mathrm{id},-})\,dQ_{\mathrm{id},-}$, and each term vanishes because the projected boundary of the rectangle is a closed real path over which a one-variable continuous function is integrated, and every continuous function of one real variable has an antiderivative. Conversely, if (1) holds, the integral $F$ of $f$ from a fixed base point along axis-parallel paths is well defined: two such paths inside a rectangle of $\Omega$ differ by the boundaries of the subrectangles between them, and a chain of overlapping rectangles inside $\Omega$ carries the independence from one rectangle to the next. The standard difference-quotient computation in each component then shows that $F$ is split complex differentiable with $F' = f$. By the Cauchy–Riemann theorem $F$ has the separated form $F = F_+(Q_{\mathrm{id},+})\Pi_+ + F_-(Q_{\mathrm{id},-})\Pi_-$, so $f = F' = F_+'(Q_{\mathrm{id},+})\Pi_+ + F_-'(Q_{\mathrm{id},-})\Pi_-$ has the separated form.</p>
+<p><strong>Proof.</strong> If (2) holds, $\oint_{\partial R} f\,dQ = \Pi_{\mathrm{id},++}\oint_{\partial R} f_+(Q_+)\,dQ_+ + \Pi_{\mathrm{id},--}\oint_{\partial R} f_-(Q_-)\,dQ_-$, and each term vanishes because the projected boundary of the rectangle is a closed real path over which a one-variable continuous function is integrated, and every continuous function of one real variable has an antiderivative. Conversely, if (1) holds, the integral $F$ of $f$ from a fixed base point along axis-parallel paths is well defined: two such paths inside a rectangle of $\Omega$ differ by the boundaries of the subrectangles between them, and a chain of overlapping rectangles inside $\Omega$ carries the independence from one rectangle to the next. The standard difference-quotient computation in each component then shows that $F$ is split complex differentiable with $F' = f$. By the Cauchy–Riemann theorem $F$ has the separated form $F = F_+(Q_+)\Pi_{\mathrm{id},++} + F_-(Q_-)\Pi_{\mathrm{id},--}$, so $f = F' = F_+'(Q_+)\Pi_{\mathrm{id},++} + F_-'(Q_-)\Pi_{\mathrm{id},--}$ has the separated form.</p>
 <p><strong>Remark (no regularity upgrade).</strong> In $\mathbb{C}$ the same rectangle hypothesis upgrades a merely continuous $f$ to a holomorphic one, because the primitive of a continuous function is holomorphic and the derivative of a holomorphic function is holomorphic. In $\mathbb{C}_{\mathrm{spl}}$ no such upgrade is available: the components $f_\pm = F_\pm'$ are derivatives of one-variable functions and are continuous by hypothesis, but a continuous function of one real variable need not be differentiable. The hypothesis of the theorem therefore stops at the separated form, one step short of differentiability, and this gap is a further face of the failure of the representation half of the theory. In particular there is no Morera theorem in $\mathbb{C}_{\mathrm{spl}}$ of the classical strength; the rectangle condition characterises the class of continuous separated densities, not the class of split complex differentiable functions.</p>
 <h2 id="the-obstruction-to-the-cauchy-theorem">The Obstruction to the Cauchy Theorem</h2>
 <p>The Cauchy–Goursat theorem is the vanishing half of the Cauchy theory. The other half is the representation of an interior value by a boundary integral, and it is here that the zero divisors obstruct.</p>
 <h3 id="the-cauchy-kernel-and-the-null-cone">The Cauchy Kernel and the Null Cone</h3>
-<p><strong>Proposition.</strong> Let $Q_0 \in \mathbb{C}_{\mathrm{spl}}$. The element $\omega - Q_0$ is invertible if and only if $\omega$ lies off the <strong>null cone</strong> through $Q_0$, that is, off the union of the two lines $\omega_+ = Q_{0\mathrm{id},+}$ and $\omega_- = Q_{0\mathrm{id},-}$. For $\omega - Q_0$ an invertible element,</p>
+<p><strong>Proposition.</strong> Let $Q_0 \in \mathbb{C}_{\mathrm{spl}}$. The element $\omega - Q_0$ is invertible if and only if $\omega$ lies off the <strong>null cone</strong> through $Q_0$, that is, off the union of the two lines $\omega_+ = Q_{0+}$ and $\omega_- = Q_{0-}$. For $\omega - Q_0$ an invertible element,</p>
 <p>$$
-(\omega - Q_0)^{-1} = \frac{\overline{\omega - Q_0}}{\langle \omega - Q_0\rangle_{*}} = \frac{\Pi_+}{\omega_+ - Q_{0\mathrm{id},+}} + \frac{\Pi_-}{\omega_- - Q_{0\mathrm{id},-}}.
+(\omega - Q_0)^{-1} = \frac{\overline{\omega - Q_0}}{\langle \omega - Q_0\rangle_{*}} = \frac{\Pi_{\mathrm{id},++}}{\omega_+ - Q_{0+}} + \frac{\Pi_{\mathrm{id},--}}{\omega_- - Q_{0-}}.
 $$</p>
-<p><strong>Proof.</strong> The inverse formula $B^{-1} = \bar B / \langle B\rangle_{*}$ is valid whenever $\langle B\rangle_{*} \neq 0$, and $\langle \omega - Q_0\rangle_{*} = (\omega_+ - Q_{0\mathrm{id},+})(\omega_- - Q_{0\mathrm{id},-})$, which vanishes exactly on the two stated lines.</p>
+<p><strong>Proof.</strong> The inverse formula $B^{-1} = \bar B / \langle B\rangle_{*}$ is valid whenever $\langle B\rangle_{*} \neq 0$, and $\langle \omega - Q_0\rangle_{*} = (\omega_+ - Q_{0+})(\omega_- - Q_{0-})$, which vanishes exactly on the two stated lines.</p>
 <p><strong>Theorem (obstruction).</strong> There is no Cauchy integral formula in $\mathbb{C}_{\mathrm{spl}}$: there is no constant $c \in \mathbb{C}_{\mathrm{spl}}$ such that</p>
 <p>$$
 \boxed{\;f(Q_0) = c \oint_\gamma \frac{f(\omega)}{\omega - Q_0}\,d\omega\;}
 $$</p>
 <p>holds for every split complex differentiable $f$, every $Q_0$ in the domain of $f$ and every closed piecewise $C^1$ path $\gamma$ in that domain. The constant of the classical formula, $1/(2\pi i)$, is not an element of $\mathbb{C}_{\mathrm{spl}}$ at all; but no constant whatever serves, because the kernel $(\omega - Q_0)^{-1}$ is undefined on the null cone through $Q_0$, and every closed curve whose winding number about $Q_0$ is non-zero meets that cone.</p>
-<p><strong>Proof.</strong> The complement of the two lines $\omega_+ = Q_{0\mathrm{id},+}$ and $\omega_- = Q_{0\mathrm{id},-}$ has four connected components, the open sectors determined by the signs of $\omega_+ - Q_{0\mathrm{id},+}$ and $\omega_- - Q_{0\mathrm{id},-}$, and each is convex. A closed curve lying in one component lies in a convex set omitting $Q_0$, hence is null-homotopic in $\mathbb{C}_{\mathrm{spl}} \setminus \{Q_0\}$ and has winding number zero about $Q_0$. So a curve of non-zero winding about $Q_0$ must leave every component, that is, must meet the cone, where the integrand is not defined.</p>
+<p><strong>Proof.</strong> The complement of the two lines $\omega_+ = Q_{0+}$ and $\omega_- = Q_{0-}$ has four connected components, the open sectors determined by the signs of $\omega_+ - Q_{0+}$ and $\omega_- - Q_{0-}$, and each is convex. A closed curve lying in one component lies in a convex set omitting $Q_0$, hence is null-homotopic in $\mathbb{C}_{\mathrm{spl}} \setminus \{Q_0\}$ and has winding number zero about $Q_0$. So a curve of non-zero winding about $Q_0$ must leave every component, that is, must meet the cone, where the integrand is not defined.</p>
 <p>This is the precise sense in which the Cauchy theorem of a ring with zero divisors is obstructed: the kernel of the would-be formula is not a function on the punctured neighbourhood of $Q_0$, because the punctured neighbourhood is not the set on which $\omega - Q_0$ is invertible. In $\mathbb{C}$ the two sets coincide and the formula holds; in $\mathbb{C}_{\mathrm{spl}}$ the invertible set is the complement of a pair of lines.</p>
 <h3 id="the-fundamental-solution-is-not-point-supported">The Fundamental Solution Is Not Point-Supported</h3>
 <p>The obstruction has an equivalent analytic form. In $\mathbb{C}$ the locally integrable function $1/(\pi Q)$ is the fundamental solution of the Cauchy–Riemann operator, and its singularity is carried by the single point $0$; that is what makes a small circle an adequate contour.</p>
 <p><strong>Theorem.</strong> Let $D = \partial/\partial q - j\,\partial/\partial q'$ be the split Cauchy–Riemann operator. A fundamental solution of $D$ is</p>
 <p>$$
-\boxed{\; E(Q) = H(Q_{\mathrm{id},-})\,\delta(Q_{\mathrm{id},+})\,\Pi_+ + H(Q_{\mathrm{id},+})\,\delta(Q_{\mathrm{id},-})\,\Pi_- \;},
+\boxed{\; E(Q) = H(Q_-)\,\delta(Q_+)\,\Pi_{\mathrm{id},++} + H(Q_+)\,\delta(Q_-)\,\Pi_{\mathrm{id},--} \;},
 $$</p>
 <p>where $H$ is the Heaviside function, $\delta$ is the one-dimensional delta distribution, and a normalisation is fixed by $D E = \delta_0$ in the Lebesgue measure of the plane. The support of $E$ is the union of the two null rays</p>
 <p>$$
-\{Q : Q_{\mathrm{id},+} = 0,\ Q_{\mathrm{id},-} \geq 0\} \cup \{Q : Q_{\mathrm{id},-} = 0,\ Q_{\mathrm{id},+} \geq 0\},
+\{Q : Q_+ = 0,\ Q_- \geq 0\} \cup \{Q : Q_- = 0,\ Q_+ \geq 0\},
 $$</p>
 <p>so $E$ is not a locally integrable function: its support, and hence its singular support, is the union of those two rays rather than a single point.</p>
-<p><strong>Proof.</strong> In the idempotent coordinates $D = 2(\Pi_-\partial/\partial Q_{\mathrm{id},+} + \Pi_+\partial/\partial Q_{\mathrm{id},-})$, so for $E = E_+\Pi_+ + E_-\Pi_-$,</p>
+<p><strong>Proof.</strong> In the idempotent coordinates $D = 2(\Pi_{\mathrm{id},--}\partial/\partial Q_+ + \Pi_{\mathrm{id},++}\partial/\partial Q_-)$, so for $E = E_+\Pi_{\mathrm{id},++} + E_-\Pi_{\mathrm{id},--}$,</p>
 <p>$$
-D E = 2\,(\partial/\partial Q_{\mathrm{id},+} E_-)\,\Pi_- + 2\,(\partial/\partial Q_{\mathrm{id},-} E_+)\,\Pi_+,
+D E = 2\,(\partial/\partial Q_+ E_-)\,\Pi_{\mathrm{id},--} + 2\,(\partial/\partial Q_- E_+)\,\Pi_{\mathrm{id},++},
 $$</p>
-<p>the cross terms vanishing as before. Taking $E_+ = H(Q_{\mathrm{id},-})\delta(Q_{\mathrm{id},+})$ and $E_- = H(Q_{\mathrm{id},+})\delta(Q_{\mathrm{id},-})$ gives $\partial/\partial Q_{\mathrm{id},-} E_+ = \delta(Q_{\mathrm{id},-})\delta(Q_{\mathrm{id},+})$ and $\partial/\partial Q_{\mathrm{id},+} E_- = \delta(Q_{\mathrm{id},+})\delta(Q_{\mathrm{id},-})$; with $\lvert\partial(Q_{\mathrm{id},+},Q_{\mathrm{id},-})/\partial(q,q')\rvert = 2$, so that $\delta(Q_{\mathrm{id},+})\delta(Q_{\mathrm{id},-}) = \tfrac12\delta_0$, one has $2\,\delta(Q_{\mathrm{id},+})\delta(Q_{\mathrm{id},-}) = \delta_0$ in the plane measure, so $DE = \delta_0$. The support statement is immediate from the factors $H$ and $\delta$.</p>
+<p>the cross terms vanishing as before. Taking $E_+ = H(Q_-)\delta(Q_+)$ and $E_- = H(Q_+)\delta(Q_-)$ gives $\partial/\partial Q_- E_+ = \delta(Q_-)\delta(Q_+)$ and $\partial/\partial Q_+ E_- = \delta(Q_+)\delta(Q_-)$; with $\lvert\partial(Q_+,Q_-)/\partial(q,q')\rvert = 2$, so that $\delta(Q_+)\delta(Q_-) = \tfrac12\delta_0$, one has $2\,\delta(Q_+)\delta(Q_-) = \delta_0$ in the plane measure, so $DE = \delta_0$. The support statement is immediate from the factors $H$ and $\delta$.</p>
 <p>The contrast with $\mathbb{C}$ is the contrast of an elliptic with a hyperbolic operator, and it is the same contrast as that of a field with a ring having zero divisors. In $\mathbb{C}$ the principal symbol never vanishes off the origin, the fundamental solution is a function singular at a point, and the boundary integral of the Cauchy formula is meaningful on any small circle. In $\mathbb{C}_{\mathrm{spl}}$ the principal symbol degenerates on the real characteristics, the fundamental solution is a distribution carried by those characteristics, and a boundary integral can represent an interior value only if the contour is allowed to meet the singular support — which the definition of the integral forbids.</p>
 <h3 id="what-fails">What Fails</h3>
 <p>The following are consequences of the obstruction, and they are recorded here to delimit the theory precisely. None of these failures occurs in $\mathbb{C}$, where each of the listed results holds.</p>
 <ul>
 <li><strong>No Cauchy integral formula.</strong> No constant $c \in \mathbb{C}_{\mathrm{spl}}$ makes $f(Q_0) = c\oint_\gamma f(\omega)(\omega - Q_0)^{-1}\,d\omega$ hold for all $f$ and all $Q_0$, by the obstruction theorem above.</li>
-<li><strong>No Cauchy estimates and no Liouville theorem.</strong> A bounded split complex differentiable function on $\mathbb{C}_{\mathrm{spl}}$ need not be constant: for instance $f(Q) = \tanh(Q_{\mathrm{id},+}) \Pi_+ + \tanh(Q_{\mathrm{id},-}) \Pi_-$ is split complex differentiable, bounded, and non-constant.</li>
+<li><strong>No Cauchy estimates and no Liouville theorem.</strong> A bounded split complex differentiable function on $\mathbb{C}_{\mathrm{spl}}$ need not be constant: for instance $f(Q) = \tanh(Q_+) \Pi_{\mathrm{id},++} + \tanh(Q_-) \Pi_{\mathrm{id},--}$ is split complex differentiable, bounded, and non-constant.</li>
 <li><strong>No mean value property and no maximum principle.</strong> Both would be consequences of the integral formula.</li>
 <li><strong>No Laurent expansion at a point.</strong> The negative powers $(Q - Q_0)^{-n}$ for $n \geq 1$ are undefined on the null cone through $Q_0$, so a Laurent series in $(Q - Q_0)$ does not exist; a power series in non-negative powers does exist wherever the components are real-analytic, by the corresponding one-variable expansions.</li>
-<li><strong>No analytic-continuation rigidity.</strong> The identity theorem fails: the function $f(Q) = Q_{\mathrm{id},+}\Pi_+$ is split complex differentiable and vanishes on the whole line $Q_{\mathrm{id},+} = 0$, every point of which is an accumulation point of its zero set, yet $f$ is not identically zero.</li>
+<li><strong>No analytic-continuation rigidity.</strong> The identity theorem fails: the function $f(Q) = Q_+\Pi_{\mathrm{id},++}$ is split complex differentiable and vanishes on the whole line $Q_+ = 0$, every point of which is an accumulation point of its zero set, yet $f$ is not identically zero.</li>
 </ul>
 <p>The common cause of all five is the same: the two idempotent components are independent, so a condition at a point or on a curve constrains only one component, and the other is free.</p>
 <h2 id="integration-along-the-null-directions">Integration Along the Null Directions</h2>
 <h3 id="the-characteristic-lines">The Characteristic Lines</h3>
-<p><strong>Definition.</strong> The <strong>null directions</strong> of $\mathbb{C}_{\mathrm{spl}}$ are the two directions spanned by $\Pi_+$ and by $\Pi_-$, equivalently the level lines of $Q_{\mathrm{id},+}$ and of $Q_{\mathrm{id},-}$. They are the characteristics of the operator $\Box_\Phi$, and their union through the origin is the zero-divisor cone.</p>
-<p>The behaviour of the integral along a null line is instructive. Let $f$ be split complex differentiable and let $\gamma$ run along a line on which $Q_{\mathrm{id},+}$ is constant. Then $dQ_{\mathrm{id},+} = 0$, so $dQ = \Pi_-\,dQ_{\mathrm{id},-}$ and</p>
+<p><strong>Definition.</strong> The <strong>null directions</strong> of $\mathbb{C}_{\mathrm{spl}}$ are the two directions spanned by $\Pi_{\mathrm{id},++}$ and by $\Pi_{\mathrm{id},--}$, equivalently the level lines of $Q_+$ and of $Q_-$. They are the characteristics of the operator $\Box_\Phi$, and their union through the origin is the zero-divisor cone.</p>
+<p>The behaviour of the integral along a null line is instructive. Let $f$ be split complex differentiable and let $\gamma$ run along a line on which $Q_+$ is constant. Then $dQ_+ = 0$, so $dQ = \Pi_{\mathrm{id},--}\,dQ_-$ and</p>
 <p>$$
-\int_\gamma f(Q)\,dQ = \Pi_- \int_{\gamma_-} f_-(Q_{\mathrm{id},-})\,dQ_{\mathrm{id},-}.
+\int_\gamma f(Q)\,dQ = \Pi_{\mathrm{id},--} \int_{\gamma_-} f_-(Q_-)\,dQ_-.
 $$</p>
-<p>Along such a line the integral sees only the minus idempotent component of $f$; symmetrically, along a line on which $Q_{\mathrm{id},-}$ is constant it sees only the plus component. A single null line is therefore blind to one of the two components of the integrand, and the two families of null lines probe the two components in opposite ways.</p>
+<p>Along such a line the integral sees only the minus idempotent component of $f$; symmetrically, along a line on which $Q_-$ is constant it sees only the plus component. A single null line is therefore blind to one of the two components of the integrand, and the two families of null lines probe the two components in opposite ways.</p>
 <p><strong>Proposition (characteristic tangency).</strong> If $\gamma$ is tangent to a null direction at $t_0$, then $\gamma'(t_0)$ is a zero divisor.</p>
-<p><strong>Proof.</strong> A null direction is the kernel of $dQ_{\mathrm{id},+}$ or of $dQ_{\mathrm{id},-}$; putting $Q'(t_0) = p + jr$, tangency to the line $Q_{\mathrm{id},+} = \mathrm{const}$ means $p + r = 0$, that is $Q'(t_0) = p(1 - j) = 2p\,\Pi_-$, a multiple of the zero divisor $\Pi_-$. The other family gives multiples of $\Pi_+$.</p>
+<p><strong>Proof.</strong> A null direction is the kernel of $dQ_+$ or of $dQ_-$; putting $Q'(t_0) = p + jr$, tangency to the line $Q_+ = \mathrm{const}$ means $p + r = 0$, that is $Q'(t_0) = p(1 - j) = 2p\,\Pi_{\mathrm{id},--}$, a multiple of the zero divisor $\Pi_{\mathrm{id},--}$. The other family gives multiples of $\Pi_{\mathrm{id},++}$.</p>
 <p>So the derivative of a curve is a zero divisor exactly at its tangencies with the characteristics. The difference quotient $(f(Q_0 + h) - f(Q_0))/h$ is not defined for a null increment $h$, since $h$ is not invertible, so the limit defining the split derivative is taken over the invertible increments; the null directions are exactly the increments excluded from it, and they are the directions in which the argument reducing differentiability to the Cauchy–Riemann equations cannot be run.</p>
 <h3 id="path-independence-within-a-sector">Path Independence Within a Sector</h3>
 <p>By the primitive theorem $f\,dQ$ is exact on <em>every</em> domain, so path independence is a global property of the integrand and needs no hypothesis at all. The null cone therefore does not enter by creating a period; it enters by removing paths from the domain. A domain that omits the cone through $Q_0$ falls into the four strata bounded by the two null lines through $Q_0$, and within one sector any two points can still be joined, so the integral between them is again independent of the route taken inside that sector.</p>
@@ -282,8 +282,8 @@ $$</p>
 <p><strong>Proof.</strong> By the primitive theorem $f\,dQ = dF$ for a globally defined primitive $F$ on $\Omega$, and the integral of an exact form along a path depends only on the endpoints, so both integrals equal $F(Q) - F(P)$.</p>
 <p>Thus path independence does hold within each sector bounded by the null lines; it is the <em>extension</em> to paths that would cross a line which fails, and that is the subject of the next subsection.</p>
 <h3 id="the-failure-of-path-independence-across-the-null-directions">The Failure of Path Independence Across the Null Directions</h3>
-<p><strong>Proposition (cut by a null line).</strong> Let $a \in \mathbb{R}$ and let $f$ on $\{Q : Q_{\mathrm{id},+} \neq a\}$ be given by $f(Q) = \Pi_+ (Q_{\mathrm{id},+} - a)^{-1}$. Then $f$ is split complex differentiable, $f$ has no singularity at a point, and its singular set is the whole null line $\{Q : Q_{\mathrm{id},+} = a\}$. There is no path in the domain joining a point with $Q_{\mathrm{id},+} &gt; a$ to a point with $Q_{\mathrm{id},+} &lt; a$, and the primitive $F = \Pi_+ \log|Q_{\mathrm{id},+} - a|$, which is defined on each half-plane, has no continuous extension across the line.</p>
-<p><strong>Proof.</strong> $f$ is of the form $f_+(Q_{\mathrm{id},+})\Pi_+$ with $f_+(t) = (t-a)^{-1}$, so it is split complex differentiable by the Cauchy–Riemann theorem, and $f\,dQ = \Pi_+\,dQ_{\mathrm{id},+}/(Q_{\mathrm{id},+} - a)$ has the primitive $\Pi_+\log|Q_{\mathrm{id},+} - a|$ on each of the two half-planes $Q_{\mathrm{id},+} &gt; a$ and $Q_{\mathrm{id},+} &lt; a$. The line $Q_{\mathrm{id},+} = a$ is exactly the set on which $f$ is undefined, and it separates the two half-planes.</p>
+<p><strong>Proposition (cut by a null line).</strong> Let $a \in \mathbb{R}$ and let $f$ on $\{Q : Q_+ \neq a\}$ be given by $f(Q) = \Pi_{\mathrm{id},++} (Q_+ - a)^{-1}$. Then $f$ is split complex differentiable, $f$ has no singularity at a point, and its singular set is the whole null line $\{Q : Q_+ = a\}$. There is no path in the domain joining a point with $Q_+ &gt; a$ to a point with $Q_+ &lt; a$, and the primitive $F = \Pi_{\mathrm{id},++} \log|Q_+ - a|$, which is defined on each half-plane, has no continuous extension across the line.</p>
+<p><strong>Proof.</strong> $f$ is of the form $f_+(Q_+)\Pi_{\mathrm{id},++}$ with $f_+(t) = (t-a)^{-1}$, so it is split complex differentiable by the Cauchy–Riemann theorem, and $f\,dQ = \Pi_{\mathrm{id},++}\,dQ_+/(Q_+ - a)$ has the primitive $\Pi_{\mathrm{id},++}\log|Q_+ - a|$ on each of the two half-planes $Q_+ &gt; a$ and $Q_+ &lt; a$. The line $Q_+ = a$ is exactly the set on which $f$ is undefined, and it separates the two half-planes.</p>
 <p>The failure of path independence is therefore not the appearance of a non-zero period, as it is in $\mathbb{C}$, where $\oint Q^{-1}dQ = 2\pi i$. The split complex form $f\,dQ$ is closed and has zero integral over every closed path in each component; indeed no closed path in the domain can leave a single half-plane. What fails is the <em>extension</em> of path independence across the null direction: the characteristic is an impenetrable cut, and the fundamental group that controls the complex case is replaced by a purely local, sector-wise statement. In $\mathbb{C}$ the singular set of $(\omega - Q_0)^{-1}$ is a point, whose complement is connected, so a contour can encircle it and produce the residue $2\pi i$; in $\mathbb{C}_{\mathrm{spl}}$ the singular set is a line, whose complement has two components, and no contour can encircle it at all.</p>
 <p><strong>Remark.</strong> The absence of periods for split complex differentiable forms is a general feature of the idempotent decomposition: each component is integrated over the projection $\gamma_\pm$, which is a closed path in the real line, and a continuous one-variable function integrates to zero over a closed real path. A non-vanishing closed integral therefore requires a density that is not split complex differentiable, as in $\oint_\gamma \bar Q\,dQ = 2j\,\mathrm{Area}(\gamma)$, where the detecting device is the failure of $\bar Q\,dQ$ to be closed.</p>
 <h2 id="residues-what-survives">Residues: What Survives</h2>
@@ -291,12 +291,12 @@ $$</p>
 <p>In $\mathbb{C}$ the residue of $f$ at an isolated singularity $Q_0$ is defined as the integral over a small positively oriented circle, and its independence of the radius is proved by Cauchy–Goursat applied to the annulus between two circles. In $\mathbb{C}_{\mathrm{spl}}$ the same construction fails at its first step: a small circle about $Q_0$ meets the null cone through $Q_0$ at four points, where the integrand is not defined, and no contour with non-zero winding about $Q_0$ avoids the cone. Consequently there is no point residue defined as a contour integral.</p>
 <h3 id="the-algebraic-residue-of-a-null-line-singularity">The Algebraic Residue of a Null-Line Singularity</h3>
 <p>What does survive is attached to a characteristic rather than to a point, and it is read off algebraically.</p>
-<p><strong>Definition.</strong> Let $a \in \mathbb{R}$ and let $f$ be split complex differentiable on a domain whose complement contains the null line $L : Q_{\mathrm{id},+} = a$, with $f = f_+(Q_{\mathrm{id},+})\Pi_+ + f_-(Q_{\mathrm{id},-})\Pi_-$ on that domain. If $f_+$ has a simple pole at $a$, the <strong>residue</strong> of $f$ at $L$ is</p>
+<p><strong>Definition.</strong> Let $a \in \mathbb{R}$ and let $f$ be split complex differentiable on a domain whose complement contains the null line $L : Q_+ = a$, with $f = f_+(Q_+)\Pi_{\mathrm{id},++} + f_-(Q_-)\Pi_{\mathrm{id},--}$ on that domain. If $f_+$ has a simple pole at $a$, the <strong>residue</strong> of $f$ at $L$ is</p>
 <p>$$
-\operatorname{Res}_L f = \Big(\lim_{Q_{\mathrm{id},+} \to a}(Q_{\mathrm{id},+} - a) f_+(Q_{\mathrm{id},+})\Big) \Pi_+.
+\operatorname{Res}_L f = \Big(\lim_{Q_+ \to a}(Q_+ - a) f_+(Q_+)\Big) \Pi_{\mathrm{id},++}.
 $$</p>
-<p>The residue at the null line $Q_{\mathrm{id},-} = b$ is defined symmetrically, and for a function with singularities on both lines the full residue datum is the pair.</p>
-<p><strong>Example.</strong> For $f(Q) = (Q - Q_0)^{-1}$ on the complement of the null cone through $Q_0$, the decomposition $(\omega - Q_0)^{-1} = \Pi_+(\omega_+ - Q_{0\mathrm{id},+})^{-1} + \Pi_-(\omega_- - Q_{0\mathrm{id},-})^{-1}$ shows that $f$ has a simple pole along each of the two null lines through $Q_0$, and the pair of residues is $(\Pi_+, \Pi_-)$, whose sum is $1$. The number that a contour integral would return in $\mathbb{C}$ survives as the sum of the two line residues, but neither line residue is detected by any contour.</p>
+<p>The residue at the null line $Q_- = b$ is defined symmetrically, and for a function with singularities on both lines the full residue datum is the pair.</p>
+<p><strong>Example.</strong> For $f(Q) = (Q - Q_0)^{-1}$ on the complement of the null cone through $Q_0$, the decomposition $(\omega - Q_0)^{-1} = \Pi_{\mathrm{id},++}(\omega_+ - Q_{0+})^{-1} + \Pi_{\mathrm{id},--}(\omega_- - Q_{0-})^{-1}$ shows that $f$ has a simple pole along each of the two null lines through $Q_0$, and the pair of residues is $(\Pi_{\mathrm{id},++}, \Pi_{\mathrm{id},--})$, whose sum is $1$. The number that a contour integral would return in $\mathbb{C}$ survives as the sum of the two line residues, but neither line residue is detected by any contour.</p>
 <h3 id="the-line-residue-as-a-boundary-jump">The Line Residue as a Boundary Jump</h3>
 <p>The algebraic residue has a distributional realisation, which is the form in which it can be used analytically. It is the Sokhotski–Plemelj jump of the component across the characteristic.</p>
 <p><strong>Proposition (standard).</strong> Complexify the idempotent line and let $(t - a \pm i0)^{-1}$ denote the boundary values of $(t - a)^{-1}$ from the two half-planes. Then</p>
@@ -306,7 +306,7 @@ $$</p>
 <p>in the sense of distributions on the real line.</p>
 <p>Applied to the component $f_+$ of the previous paragraph, the proposition gives</p>
 <p>$$
-f_+(t - i0) - f_+(t + i0) = 2\pi i\, r_+\, \delta(t - a), \qquad r_+ = \operatorname{Res}_L f \text{ in the } \Pi_+ \text{ component},
+f_+(t - i0) - f_+(t + i0) = 2\pi i\, r_+\, \delta(t - a), \qquad r_+ = \operatorname{Res}_L f \text{ in the } \Pi_{\mathrm{id},++} \text{ component},
 $$</p>
 <p>so the residue reappears as a measure carried by the null line: it is the density of the jump of the boundary value, exactly as a point residue in $\mathbb{C}$ is the coefficient that makes the primitive acquire a period. The reader will recognise the complexification of the idempotent component as the step already required for the inversion of the split complex Fourier transform.</p>
 <p><strong>Remark.</strong> The surviving residue theorem has no contour form. Its content is that for a split complex differentiable function with a simple pole along a null line, the jump of the component across that line is the residue times a one-dimensional delta supported on the line. The classical statement, in which a residue at a point equals a contour integral, is not available, because there is no contour to take.</p>
@@ -399,8 +399,8 @@ $$</p>
 <p><strong>Proof.</strong> Write $B = b + jb'$. Then $B^2 = (b^2 + b'{}^2) + 2bb'\,j$. The equation $B^2 = -1$ requires $bb' = 0$ and $b^2 + b'{}^2 = -1$, impossible for real $b, b'$ since $b^2 + b'{}^2 \geq 0$.</p>
 <p>The consequences are those of the preceding sections. The general Cauchy–Goursat theorem applies to the split system, because $\mathbb{C}_{\mathrm{spl}}$ is commutative, but it carries no information there, since the vanishing half of the theory is soft. The general residue theory and Cauchy integral formula, by contrast, have no split complex analogue, because their proofs use the point singularity of the fundamental solution. The mechanism of the failure is the constant in the characteristic equation: for $\mathbb{C}$ the characteristic set of $D$ is the single point $0$, for $\mathbb{C}_{\mathrm{spl}}$ it is the null cone, and the cone is the zero-divisor set. The split complex theory is thus the boundary case of the general theory at which ellipticity is lost and with it the representation half of the Cauchy theory, while the vanishing half survives in a form too weak to carry the rest.</p>
 <h2 id="summary">Summary</h2>
-<p>The <strong>split complex integral</strong> $\int_\gamma f\,dQ = \int_a^b f(\gamma(t))\gamma'(t)\,dt$ exists for every piecewise $C^1$ path and continuous $f$, is linear, additive, reversed by reversal of the path, and satisfies the estimate $\|\int_\gamma f\,dQ\| \leq \sqrt2\,m\,L(\gamma)$ with the sharp constant $\sqrt2$. Its <strong>idempotent decomposition</strong> $\int_\gamma f\,dQ = \Pi_+\int_{\gamma_+} f_+ \,dQ_{\mathrm{id},+} + \Pi_-\int_{\gamma_-} f_-\,dQ_{\mathrm{id},-}$ reduces it to a pair of real line integrals; this identity is the structural fact of the theory.</p>
-<p>In the idempotent coordinates the operator factorises as $\partial/\partial\bar Q = \Pi_-\partial/\partial Q_{\mathrm{id},+} + \Pi_+\partial/\partial Q_{\mathrm{id},-}$, and <strong>split complex differentiability</strong> is equivalent to $f_+$ depending on $Q_{\mathrm{id},+}$ alone and $f_-$ on $Q_{\mathrm{id},-}$ alone. Hence $f\,dQ$ is closed exactly when $f$ is differentiable, every differentiable $f$ has a primitive on every domain, the <strong>Cauchy–Goursat theorem</strong> $\oint_\gamma f\,dQ = 0$ holds for every closed path, and for continuous densities the rectangle criterion is equivalent to the separated form. The theorem is nevertheless soft, since differentiability excludes nothing, and the rectangle criterion stops one step short of differentiability.</p>
+<p>The <strong>split complex integral</strong> $\int_\gamma f\,dQ = \int_a^b f(\gamma(t))\gamma'(t)\,dt$ exists for every piecewise $C^1$ path and continuous $f$, is linear, additive, reversed by reversal of the path, and satisfies the estimate $\|\int_\gamma f\,dQ\| \leq \sqrt2\,m\,L(\gamma)$ with the sharp constant $\sqrt2$. Its <strong>idempotent decomposition</strong> $\int_\gamma f\,dQ = \Pi_{\mathrm{id},++}\int_{\gamma_+} f_+ \,dQ_+ + \Pi_{\mathrm{id},--}\int_{\gamma_-} f_-\,dQ_-$ reduces it to a pair of real line integrals; this identity is the structural fact of the theory.</p>
+<p>In the idempotent coordinates the operator factorises as $\partial/\partial\bar Q = \Pi_{\mathrm{id},--}\partial/\partial Q_+ + \Pi_{\mathrm{id},++}\partial/\partial Q_-$, and <strong>split complex differentiability</strong> is equivalent to $f_+$ depending on $Q_+$ alone and $f_-$ on $Q_-$ alone. Hence $f\,dQ$ is closed exactly when $f$ is differentiable, every differentiable $f$ has a primitive on every domain, the <strong>Cauchy–Goursat theorem</strong> $\oint_\gamma f\,dQ = 0$ holds for every closed path, and for continuous densities the rectangle criterion is equivalent to the separated form. The theorem is nevertheless soft, since differentiability excludes nothing, and the rectangle criterion stops one step short of differentiability.</p>
 <p>The <strong>obstruction to the Cauchy theorem</strong> is the zero divisor. The element $\omega - Q_0$ is invertible exactly off the null cone through $Q_0$, so the Cauchy kernel is undefined there and no contour of non-zero winding about $Q_0$ avoids the cone; the <strong>Cauchy integral formula</strong> therefore does not exist, and with it the Cauchy estimates, the mean value property, the maximum principle, Liouville's theorem and the Laurent expansion all fail. The same obstruction appears analytically as the <strong>fundamental solution</strong> of the split Cauchy–Riemann operator, which is a distribution supported on the null rays rather than a function singular at the origin.</p>
 <p><strong>Integration along the null directions</strong> reproduces only one idempotent component at a time. <strong>Path independence</strong> is global — $f\,dQ$ is exact on every domain — so the null lines create no periods to replace the complex winding number; what they do is cut the domain into sectors, so a path that would cross a characteristic is not available inside the domain at all. The residue datum that <strong>survives</strong> is attached to a null line rather than a point: it is the coefficient of the simple pole of an idempotent component, realised distributionally as the Sokhotski–Plemelj jump across the characteristic. Finally, the split complex system fails the ellipticity hypothesis $B_k^2 = -1$ of <em>Hypercomplex Integration</em> — $\mathbb{C}_{\mathrm{spl}}$ contains no square root of $-1$ — and it is the case in which the general theory degenerates to its vanishing half.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -437,11 +437,11 @@ $$</p>
 <td>Euclidean modulus</td>
 </tr>
 <tr>
-<td>$\Pi_+ = \tfrac12(1+j), \ \Pi_- = \tfrac12(1-j)$</td>
-<td>Idempotents, $\Pi_\pm^2 = \Pi_\pm$, $\Pi_+\Pi_- = 0$</td>
+<td>$\Pi_{\mathrm{id},++} = \tfrac12(1+j), \ \Pi_{\mathrm{id},--} = \tfrac12(1-j)$</td>
+<td>Idempotents, $\Pi_{\mathrm{id},++}^{2} = \Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^{2} = \Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--} = 0$</td>
 </tr>
 <tr>
-<td>$Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$, $Q_{\mathrm{id},+} = q+q'$, $Q_{\mathrm{id},-} = q-q'$</td>
+<td>$Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--}$, $Q_+ = q+q'$, $Q_- = q-q'$</td>
 <td>Idempotent decomposition and coordinates</td>
 </tr>
 <tr>
@@ -449,7 +449,7 @@ $$</p>
 <td>Piecewise $C^1$ path</td>
 </tr>
 <tr>
-<td>$\gamma_\pm(t) = Q_{\mathrm{id},\pm}(\gamma(t))$</td>
+<td>$\gamma_\pm(t) = Q_{\pm}(\gamma(t))$</td>
 <td>Projections of a path to the two null coordinates</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@ $$</p>
 <td>Split Wirtinger derivative, conjugate of $\partial/\partial Q$</td>
 </tr>
 <tr>
-<td>$\partial/\partial Q_{\mathrm{id},\pm}$</td>
+<td>$\partial/\partial Q_{\pm}$</td>
 <td>Null-coordinate derivatives</td>
 </tr>
 <tr>
@@ -485,7 +485,7 @@ $$</p>
 <td>Conjugate operator</td>
 </tr>
 <tr>
-<td>$\Box_\Phi = \partial^2/\partial q^2 - \partial^2/\partial q'{}^2 = 4\partial^2/\partial Q_{\mathrm{id},+}\partial Q_{\mathrm{id},-}$</td>
+<td>$\Box_\Phi = \partial^2/\partial q^2 - \partial^2/\partial q'{}^2 = 4\partial^2/\partial Q_+\partial Q_-$</td>
 <td>d'Alembertian</td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@ $$</p>
 <td>Heaviside function, $H(t) = 1$ for $t &gt; 0$ and $0$ for $t &lt; 0$</td>
 </tr>
 <tr>
-<td>$E = H(Q_{\mathrm{id},-})\delta(Q_{\mathrm{id},+})\Pi_+ + H(Q_{\mathrm{id},+})\delta(Q_{\mathrm{id},-})\Pi_-$</td>
+<td>$E = H(Q_-)\delta(Q_+)\Pi_{\mathrm{id},++} + H(Q_+)\delta(Q_-)\Pi_{\mathrm{id},--}$</td>
 <td>Fundamental solution of $D$, supported on the two null rays</td>
 </tr>
 <tr>

@@ -83,7 +83,7 @@ A\ast X\ast A=A,\qquad X\ast A\ast X=X,\qquad (A\ast X)^{\mathsf H}=A\ast X,\qqu
 $$</p>
 <p>These are the four <strong>Penrose equations</strong>, written with the t-product and the conjugate transpose of the branch. The inverse is written $A^\dagger$.</p>
 <p><strong>Theorem (existence and uniqueness).</strong> Every $A\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$ has exactly one Moore-Penrose inverse.</p>
-<p><em>Proof.</em> Write $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$. The product, the conjugate transpose and the idempotents act coordinatewise, so the four equations are equivalent to the two complex t-product Penrose systems</p>
+<p><em>Proof.</em> Write $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$. The product, the conjugate transpose and the idempotents act coordinatewise, so the four equations are equivalent to the two complex t-product Penrose systems</p>
 <p>$$
 A_{(i)}\ast X_{(i)}\ast A_{(i)}=A_{(i)},\quad
 X_{(i)}\ast A_{(i)}\ast X_{(i)}=X_{(i)},\quad
@@ -99,7 +99,7 @@ $$</p>
 $$</p>
 <p>with $r=\min(n_1,n_2)$ and the elementwise Moore-Penrose inverse</p>
 <p>$$
-s^\dagger=s_{(1)}^\dagger\Pi_{\mathrm{id},+}+s_{(2)}^\dagger\Pi_{\mathrm{id},-},\qquad
+s^\dagger=s_{(1)}^\dagger\Pi_{\mathrm{id},++}+s_{(2)}^\dagger\Pi_{\mathrm{id},--},\qquad
 z^\dagger=\begin{cases}1/z,&amp;z\neq0,\\0,&amp;z=0,\end{cases}
 $$</p>
 <p>for $s\in\mathbb{B}_{\mathrm{red}}$ and $z\in\mathbb{C}$. This is the scalar Moore-Penrose inverse with respect to the bar conjugation; it satisfies $ss^\dagger s=s$, $s^\dagger ss^\dagger=s^\dagger$, and $ss^\dagger$ and $s^\dagger s$ are each $0$ or $1$ in each idempotent coordinate. Then</p>
@@ -122,7 +122,7 @@ $$</p>
 <p>The theorem of the first section can be read as a statement about the two idempotent coordinates:</p>
 <p>$$
 \boxed{\;
-A^\dagger=A_{(1)}^\dagger\Pi_{\mathrm{id},+}+A_{(2)}^\dagger\Pi_{\mathrm{id},-}
+A^\dagger=A_{(1)}^\dagger\Pi_{\mathrm{id},++}+A_{(2)}^\dagger\Pi_{\mathrm{id},--}
 \;},
 $$</p>
 <p>where $A_{(i)}^\dagger$ is the Moore-Penrose inverse of the complex tensor $A_{(i)}$ under the complex t-product. The two complex inverses are computed independently. In the Fourier domain, for each $k$,</p>

@@ -92,9 +92,7 @@ $$</p>
 <p>The exponential and the logarithm are those of <em>Reduced Biquaternion Elementary Functions</em>: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}$, and the logarithm is its multivalued inverse. §<em>The Analytic Setting</em> states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates.</p>
 <p>The algebra is the product $\mathbb{C}\times\mathbb{C}$ in the two complex components</p>
 <p>$$
-C_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},
-\qquad
-C_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}},
+C_+ = Q_t - iQ_r,  \qquad C_- = Q_t + iQ_r, 
 $$</p>
 <p>which are a complex-linear change of coordinates on the element. The decomposition is componentwise: the scalar factor $\varrho e^{i\theta_{\mathrm{pha}}}$ multiplies both components, and the split factor $\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}$ enters with opposite signs. This is the form used throughout.</p>
 <p><strong>The result.</strong> The decomposition reads as follows.</p>
@@ -112,7 +110,7 @@ $$</p>
 </tr>
 <tr>
 <td>Domain</td>
-<td>${\mathbb{B}_{\mathrm{red}}}^\times=\{\breve Q:N=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\neq0\}$</td>
+<td>${\mathbb{B}_{\mathrm{red}}}^{\times} = \{\breve Q: N = Q_t^{2} + Q_r^{2} \neq 0\}$</td>
 </tr>
 <tr>
 <td>Decomposition</td>
@@ -160,9 +158,9 @@ $$</p>
 <h2 id="the-analytic-setting">The Analytic Setting</h2>
 <p>The decomposition rests on the exponential and the logarithm of <em>Reduced Biquaternion Elementary Functions</em>, and on the product structure of the algebra in the two complex components.</p>
 <h3 id="the-exponential-and-the-logarithm">The Exponential and the Logarithm</h3>
-<p>The exponential of $X=X_{\mathrm{sc}}+i\vec u_{\mathrm r}X_{\mathrm{vect}}$ is</p>
+<p>The exponential of $X = X_t + X_r\vec u_{\mathrm r}$ is</p>
 <p>$$
-\exp(X)=\exp(X_{\mathrm{sc}})\bigl(\cosh X_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh X_{\mathrm{vect}}\bigr),
+\exp(X) = \exp(X_t)\bigl(\cos X_r + \vec u_{\mathrm r}\sin X_r\bigr), 
 $$</p>
 <p>the reduced Euler formula of the algebra. The table collects the properties used below.</p>
 <div class="table-scroll"><table>
@@ -175,7 +173,7 @@ $$</p>
 <tbody>
 <tr>
 <td>Closed form</td>
-<td>$\exp(X_{\mathrm{sc}}+i\vec u_{\mathrm r}X_{\mathrm{vect}})=\exp(X_{\mathrm{sc}})(\cosh X_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh X_{\mathrm{vect}})$</td>
+<td>$\exp(X_t + X_r\vec u_{\mathrm r}) = \exp(X_t)(\cos X_r + \vec u_{\mathrm r}\sin X_r)$</td>
 </tr>
 <tr>
 <td>Image</td>
@@ -203,17 +201,11 @@ $$</p>
 <h3 id="the-two-complex-components">The Two Complex Components</h3>
 <p>Put</p>
 <p>$$
-C_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},
-\qquad
-C_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}.
+C_+ = Q_t - iQ_r,  \qquad C_- = Q_t + iQ_r.
 $$</p>
-<p>The change $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})\mapsto(C_+,C_-)$ is complex-linear and invertible:</p>
+<p>The change $(Q_t, Q_r) \mapsto (C_+, C_-)$ is complex-linear and invertible:</p>
 <p>$$
-Q_{\mathrm{sc}}=\frac{C_++C_-}{2},
-\qquad
-Q_{\mathrm{vect}}=\frac{C_+-C_-}{2},
-\qquad
-\breve Q=\frac{C_++C_-}{2}+i\vec u_{\mathrm r}\,\frac{C_+-C_-}{2}.
+Q_t = \frac{C_+ + C_-}{2},  \qquad Q_r = i\frac{C_+ - C_-}{2},  \qquad \breve Q = \frac{C_+ + C_-}{2} + i\vec u_{\mathrm r} \, \frac{C_+ - C_-}{2}.
 $$</p>
 <p>In these coordinates the product is componentwise:</p>
 <p>$$
@@ -225,36 +217,36 @@ i\vec u_{\mathrm r}=(1,-1).
 $$</p>
 <p>The reduced norm is the product of the components,</p>
 <p>$$
-N=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=C_+C_-,
+N = Q_t^{2} + Q_r^{2} = C_+C_-, 
 $$</p>
 <p>and an element is invertible exactly when both components are nonzero. The table records the change.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Object</th>
-<th>In $Q_{\mathrm{sc}},Q_{\mathrm{vect}}$</th>
+<th>In $Q_t, Q_r$</th>
 <th>In $C_+,C_-$</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Element</td>
-<td>$Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$</td>
+<td>$Q_t + Q_r\vec u_{\mathrm r}$</td>
 <td>$\tfrac12(C_++C_-)+i\vec u_{\mathrm r}\tfrac12(C_+-C_-)$</td>
 </tr>
 <tr>
 <td>Product</td>
-<td>$(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})(R_{\mathrm{sc}}+i\vec u_{\mathrm r}R_{\mathrm{vect}})$</td>
+<td>$(Q_t + Q_r\vec u_{\mathrm r})(R_t + R_r\vec u_{\mathrm r})$</td>
 <td>$(C_+D_+,C_-D_-)$</td>
 </tr>
 <tr>
 <td>Conjugate</td>
-<td>$\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$</td>
+<td>$\bar Q_t - \vec u_{\mathrm r}\bar Q_r$</td>
 <td>$(\bar C_+,\bar C_-)$</td>
 </tr>
 <tr>
 <td>Norm</td>
-<td>$Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$</td>
+<td>$Q_t^{2} + Q_r^{2}$</td>
 <td>$C_+C_-$</td>
 </tr>
 <tr>
@@ -354,11 +346,7 @@ $$</p>
 <h3 id="the-exponent-and-its-components">The Exponent and Its Components</h3>
 <p>The exponent is</p>
 <p>$$
-\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}},
-\qquad
-Q_{\log\mathrm{sc}}=\ln\varrho+i\theta_{\mathrm{pha}},
-\qquad
-Q_{\log\mathrm{vect}}=\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}.
+\breve Q_{\log} = Q_{\log t} + Q_{\log r}\vec u_{\mathrm r},  \qquad Q_{\log t} = \ln\varrho + i\theta_{\mathrm{pha}},  \qquad Q_{\log r} = -\theta_{\mathrm{phb}} + i\theta_{\mathrm{bst}}.
 $$</p>
 <p>Its four real coordinates are $(\ln\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\theta_{\mathrm{phb}})$. The table collects them.</p>
 <div class="table-scroll"><table>
@@ -488,10 +476,9 @@ $$</p>
 $$</p>
 <p>The polar word is one exponential, not a product of independent exponentials with an ordering correction. The closed form of the exponential is</p>
 <p>$$
-\exp(X_{\mathrm{sc}}+i\vec u_{\mathrm r}X_{\mathrm{vect}})
-=\exp(X_{\mathrm{sc}})\bigl(\cosh X_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh X_{\mathrm{vect}}\bigr),
+\exp(X_t + X_r\vec u_{\mathrm r}) = \exp(X_t)\bigl(\cos X_r + \vec u_{\mathrm r}\sin X_r\bigr), 
 $$</p>
-<p>which is the reduced Euler formula of <em>Reduced Biquaternion Elementary Functions</em>, §<em>The Exponential</em>. It reduces to $\exp(X_{\mathrm{sc}})$ when $X_{\mathrm{vect}}=0$ and to $\cosh X_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh X_{\mathrm{vect}}$ when $X_{\mathrm{sc}}=0$.</p>
+<p>which is the reduced Euler formula of <em>Reduced Biquaternion Elementary Functions</em>, §<em>The Exponential</em>. It reduces to $\exp(X_t)$ when $X_r = 0$ and to $\cos X_r + \vec u_{\mathrm r}\sin X_r$ when $X_t = 0$.</p>
 <p><strong>Example.</strong> For $\breve Q_{\log}=i\vec u_{\mathrm r}\ln2$ the closed form gives</p>
 <p>$$
 \exp(i\vec u_{\mathrm r}\ln2)=\cosh(\ln2)+i\vec u_{\mathrm r}\sinh(\ln2)=\tfrac54+\tfrac34i\vec u_{\mathrm r}.
@@ -582,7 +569,7 @@ $$</p>
 \qquad k,l\in\mathbb{Z},
 $$</p>
 <p>or, in the phases, the principal logarithm plus the lattice $\Lambda$.</p>
-<p><strong>Example.</strong> Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_{\mathrm{sc}}=3+4i$ and $Q_{\mathrm{vect}}=1-i$. Then</p>
+<p><strong>Example.</strong> Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_t = (3+4i)$ and $Q_r = (1+1i)$. Then</p>
 <p>$$
 C_+=4+3i,
 \qquad
@@ -602,14 +589,10 @@ $$</p>
 <h3 id="the-principal-logarithm">The Principal Logarithm</h3>
 <p>The <strong>principal logarithm</strong> is the formula of §<em>The General Logarithm</em> with the principal complex logarithm of each component, that is with the arguments in $(-\pi,\pi]$. In the four coordinates it is</p>
 <p>$$
-q_{\log\mathrm{sc}}=\tfrac12\ln\lvert C_+C_-\rvert,
-\qquad
-q'_{\log\mathrm{sc}}=\tfrac12\bigl(\operatorname{Arg}C_++\operatorname{Arg}C_-\bigr),
+q_{\log t} = \frac{1}{2}\ln\lvert C_+C_-\rvert,  \qquad q'_{\log t} = \frac{1}{2}\bigl(\operatorname{Arg} C_+ + \operatorname{Arg} C_-\bigr), 
 $$</p>
 <p>$$
-q_{\log\mathrm{vect}}=\tfrac12\ln\left\lvert\frac{C_+}{C_-}\right\rvert,
-\qquad
-q'_{\log\mathrm{vect}}=\tfrac12\bigl(\operatorname{Arg}C_+-\operatorname{Arg}C_-\bigr),
+q'_{\log r} = \frac{1}{2}\ln(\left\lvert \frac{C_+}{C_-}\right\rvert),  \qquad q_{\log r} = -\frac{1}{2}\bigl(\operatorname{Arg} C_+ - \operatorname{Arg} C_-\bigr), 
 $$</p>
 <p>with $\operatorname{Arg}$ the principal argument in $(-\pi,\pi]$. The phases satisfy</p>
 <p>$$
@@ -624,7 +607,7 @@ W_+=\{C_+\in(-\infty,0)\},
 W_-=\{C_-\in(-\infty,0)\},
 $$</p>
 <p>each of real dimension three, and it is discontinuous across them. A branch that continued analytically across a wall would have to continue by a period and would not be single-valued. The walls are the exact analogue of the negative real axis of $\mathbb{C}$; there is one wall for each component.</p>
-<p>The two walls are not the zero divisors. The zero divisors are the two real two-planes $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, on which $C_-=0$ or $C_+=0$; they lie in the closures of the walls. The walls are larger: An invertible element with $C_+=-1$ and $C_-=-2$ lies on both and has a perfectly good logarithm,</p>
+<p>The two walls are not the zero divisors. The zero divisors are the two real two-planes $Q_t = -iQ_r$ and $Q_t = iQ_r$, on which $C_-=0$ or $C_+=0$; they lie in the closures of the walls. The walls are larger: An invertible element with $C_+=-1$ and $C_-=-2$ lies on both and has a perfectly good logarithm,</p>
 <p>$$
 \operatorname{Log}\breve Q=\frac{\ln2}{2}+i\pi-\frac{\ln2}{2}i\vec u_{\mathrm r},
 $$</p>
@@ -701,14 +684,14 @@ $$</p>
 </table></div>
 <h2 id="the-matrix-picture">The Matrix Picture</h2>
 <h3 id="the-matrix-exponential">The Matrix Exponential</h3>
-<p>In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the multiplication by $\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}}$ is the matrix</p>
+<p>In the complex basis $\{1,\vec u_{\mathrm r}\}$ the multiplication by $\breve Q_{\log} = Q_{\log t} + Q_{\log r}\vec u_{\mathrm r}$ is the matrix</p>
 <p>$$
 M_{\breve Q_{\log}}
-=\begin{pmatrix}Q_{\log\mathrm{sc}}&amp;Q_{\log\mathrm{vect}}\\Q_{\log\mathrm{vect}}&amp;Q_{\log\mathrm{sc}}\end{pmatrix}.
+=\begin{pmatrix}Q_{\log t}&amp;-Q_{\log r}\\Q_{\log r}&amp;Q_{\log t}\end{pmatrix}.
 $$</p>
 <p>The change of coordinates to the two components,</p>
 <p>$$
-(C_+,C_-)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}}),
+(C_+, C_-) = (Q_t - iQ_r, Q_t + iQ_r), 
 $$</p>
 <p>puts it in diagonal form:</p>
 <p>$$
@@ -723,9 +706,9 @@ $$</p>
 <p>which is $M_{\breve Q}$ in the same coordinates. In the original basis,</p>
 <p>$$
 M_{\breve Q}=\exp M_{\breve Q_{\log}}
-=\begin{pmatrix}\exp(Q_{\log\mathrm{sc}})\cosh Q_{\log\mathrm{vect}}&amp;\exp(Q_{\log\mathrm{sc}})\sinh Q_{\log\mathrm{vect}}\\
-\exp(Q_{\log\mathrm{sc}})\sinh Q_{\log\mathrm{vect}}&amp;\exp(Q_{\log\mathrm{sc}})\cosh Q_{\log\mathrm{vect}}\end{pmatrix}
-=\begin{pmatrix}Q_{\mathrm{sc}}&amp;Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&amp;Q_{\mathrm{sc}}\end{pmatrix}.
+=\begin{pmatrix}\exp(Q_{\log t})\cos Q_{\log r}&amp;-\exp(Q_{\log t})\sin Q_{\log r}\\
+\exp(Q_{\log t})\sin Q_{\log r}&amp;\exp(Q_{\log t})\cos Q_{\log r}\end{pmatrix}
+=\begin{pmatrix}Q_t&amp;-Q_r\\Q_r&amp;Q_t\end{pmatrix}.
 $$</p>
 <p>In the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the same identity is the exponential of a $4\times4$ matrix. Its block structure is two copies of the complex $2\times2$ matrix, and its determinant is $\lvert N\rvert^2$.</p>
 <p><strong>Proposition (the derivative).</strong> The derivative of the exponential at $\breve Q_{\log}$ is left multiplication by $\exp\breve Q_{\log}$:</p>
@@ -736,12 +719,10 @@ $$</p>
 $$</p>
 <p>Its determinant is</p>
 <p>$$
-\det d\exp_{\breve Q_{\log}}
-=\lvert Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\rvert^2
-=\lvert C_+C_-\rvert^2=\varrho_+^2\varrho_-^2=\varrho^4,
+\det d\exp_{\breve Q_{\log}} = \lvert Q_t^{2} + Q_r^{2}\rvert^{2} = \lvert C_+C_-\rvert^{2} = \varrho_+^{2}\varrho_-^{2} = \varrho^{4}, 
 $$</p>
 <p>and its singular values are $\varrho_+,\varrho_+,\varrho_-,\varrho_-$.</p>
-<p><em>Proof.</em> The derivative follows from $\exp(\breve Q_{\log}+t\breve H)=\exp\breve Q_{\log}\exp(t\breve H)$ and $\exp(t\breve H)=1+t\breve H+O(t^2)$. The matrix of left multiplication by $\breve Q$ has complex determinant $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=C_+C_-$ in the basis $\{1,i\vec u_{\mathrm r}\}$, hence real determinant $\lvert C_+C_-\rvert^2$; and $\lvert C_+C_-\rvert=\varrho_+\varrho_-$. The singular values are those of $M_{\breve M_{\mathrm{mod}}}$, namely $\varrho_+$ and $\varrho_-$, each twice.</p>
+<p><em>Proof.</em> The derivative follows from $\exp(\breve Q_{\log}+t\breve H)=\exp\breve Q_{\log}\exp(t\breve H)$ and $\exp(t\breve H)=1+t\breve H+O(t^2)$. The matrix of left multiplication by $\breve Q$ has complex determinant $Q_t^{2} + Q_r^{2} = C_+C_-$ in the basis $\{1,i\vec u_{\mathrm r}\}$, hence real determinant $\lvert C_+C_-\rvert^2$; and $\lvert C_+C_-\rvert=\varrho_+\varrho_-$. The singular values are those of $M_{\breve M_{\mathrm{mod}}}$, namely $\varrho_+$ and $\varrho_-$, each twice.</p>
 <p>The exponential is conformal in each component coordinate, and conformal on the whole algebra exactly when $\varrho_+=\varrho_-$, that is when $\theta_{\mathrm{bst}}=0$.</p>
 <h3 id="the-matrix-logarithm-and-the-derivative">The Matrix Logarithm and the Derivative</h3>
 <p>On the principal domain the matrix $M_{\breve Q_{\log}}$ is a logarithm of $M_{\breve Q}$ obtained by applying the principal scalar logarithm to each component: its diagonal entries $\operatorname{Log}C_\pm$ have imaginary parts in $(-\pi,\pi]$, so they are the principal logarithms of the components of $M_{\breve Q}$, and the two matrices are put in diagonal form by the same change of coordinates.</p>
@@ -902,7 +883,7 @@ $$</p>
 <p>$$
 (\ln\varrho,\ \theta_{\mathrm{bst}},\ \theta_{\mathrm{pha}},\ \theta_{\mathrm{phb}}),
 $$</p>
-<p>equivalently the real and imaginary parts of the two complex coordinates $Q_{\log\mathrm{sc}}=\ln\varrho+i\theta_{\mathrm{pha}}$ and $Q_{\log\mathrm{vect}}=\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}$ of the exponent.</p>
+<p>equivalently the real and imaginary parts of the two complex coordinates $Q_{\log t} = \ln\varrho + i\theta_{\mathrm{pha}}$ and $Q_{\log r} = -\theta_{\mathrm{phb}} + i\theta_{\mathrm{bst}}$ of the exponent.</p>
 <p>Fixing the scales $\varrho,\theta_{\mathrm{bst}}$ and varying the phases gives the torus</p>
 <p>$$
 T^2=\{\exp(i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}):\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}\in\mathbb{R}\}.
@@ -919,9 +900,9 @@ $$</p>
 <p>with deck group $\Lambda\cong\mathbb{Z}^2$.</p>
 <p>The surfaces $\varrho=\mathrm{const}$ and $\theta_{\mathrm{bst}}=\mathrm{const}$ are the surfaces of constant scale; their intersection is the torus of constant modulus. The surfaces $\theta_{\mathrm{pha}}=\mathrm{const}$ and $\theta_{\mathrm{phb}}=\mathrm{const}$ are the surfaces of constant phase; their intersection is the cone $P u$ of constant unit factor, a copy of $P$ rotated by $u$. The exponential maps the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ onto the cone $P$ and the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ onto the torus $T^2$; each coordinate surface is the product of the image of a coordinate line in one plane with the other factor.</p>
 <h3 id="the-jacobian-and-the-volume-element">The Jacobian and the Volume Element</h3>
-<p>In the Cartesian coordinates $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})\in\mathbb{C}^2\cong\mathbb{R}^4$ the Euclidean volume element is</p>
+<p>In the Cartesian coordinates $(Q_t, Q_r) \in \mathbb{C}^{2} \cong \mathbb{R}^{4}$ the Euclidean volume element is</p>
 <p>$$
-dV=d(\operatorname{Re}Q_{\mathrm{sc}})\,d(\operatorname{Im}Q_{\mathrm{sc}})\,d(\operatorname{Re}Q_{\mathrm{vect}})\,d(\operatorname{Im}Q_{\mathrm{vect}}).
+dV = d(\operatorname{Re} Q_t) \, d(\operatorname{Im} Q_t) \, d(\operatorname{Im} Q_r) \, d(-\operatorname{Re} Q_r).
 $$</p>
 <p>The complex-linear change to the components $(C_+,C_-)$ has real determinant $4$, so</p>
 <p>$$
@@ -944,7 +925,7 @@ $$</p>
 <p>the integral of $\varrho^3$ over the box. Outside the principal domain the same integral counts the image with multiplicity. The formula is exact.</p>
 <h3 id="the-harmonic-reading">The Harmonic Reading</h3>
 <p>The functions $\ln\varrho$ and $\theta_{\mathrm{bst}}$ are harmonic in the component coordinates, being the real parts of the holomorphic functions $\tfrac12(\operatorname{Log}C_+\pm\operatorname{Log}C_-)$ away from the cuts, and the phases $\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are harmonic on the cut plane, that is on the universal cover on which they are single-valued. The complex coordinates $\operatorname{Log}C_+$ and $\operatorname{Log}C_-$ are the local holomorphic coordinates supplied by the principal logarithm, and the exponential is their inverse.</p>
-<p>The algebra carries two commuting complex structures: the left multiplication by $i$ and the left multiplication by $-\vec u_{\mathrm r}$. Both square to $-1$ and commute, and the two components are the coordinates in which the second is diagonal, with value $+i$ on $C_+$ and $-i$ on $C_-$. The exponential is holomorphic for both structures, because the closed form $\exp(Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}})=\exp(Q_{\log\mathrm{sc}})(\cosh Q_{\log\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\log\mathrm{vect}})$ is entire in $Q_{\log\mathrm{sc}}$ and in $Q_{\log\mathrm{vect}}$. The obstruction to a global logarithm is the lattice, not the complex structure.</p>
+<p>The algebra carries two commuting complex structures: the left multiplication by $i$ and the left multiplication by $-\vec u_{\mathrm r}$. Both square to $-1$ and commute, and the two components are the coordinates in which the second is diagonal, with value $+i$ on $C_+$ and $-i$ on $C_-$. The exponential is holomorphic for both structures, because the closed form $\exp(Q_{\log t} + Q_{\log r}\vec u_{\mathrm r}) = \exp(Q_{\log t})(\cos Q_{\log r} + \vec u_{\mathrm r}\sin Q_{\log r})$ is entire in $Q_{\log t}$ and in $Q_{\log r}$. The obstruction to a global logarithm is the lattice, not the complex structure.</p>
 <h2 id="summary">Summary</h2>
 <h3 id="main-results">Main Results</h3>
 <div class="table-scroll"><table>
@@ -961,7 +942,7 @@ $$</p>
 </tr>
 <tr>
 <td>Components</td>
-<td>$C_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$</td>
+<td>$C_{\pm} = Q_t \mp iQ_r$</td>
 </tr>
 <tr>
 <td>Decomposition</td>
@@ -1032,7 +1013,7 @@ $$</p>
 </tr>
 <tr>
 <td>Components</td>
-<td>$C_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}=\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})}$</td>
+<td>$C_{\pm} = Q_t \mp iQ_r = \varrho e^{i\theta_{\mathrm{pha}}}e^{\pm (\theta_{\mathrm{bst}} + i\theta_{\mathrm{phb}})}$</td>
 </tr>
 <tr>
 <td>Exponent</td>
@@ -1084,14 +1065,12 @@ C_-=\varrho e^{i\theta_{\mathrm{pha}}}e^{-\theta_{\mathrm{bst}}-i\theta_{\mathrm
 $$</p>
 <p>and the four real coordinates are</p>
 <p>$$
-(\ln\varrho,\ \theta_{\mathrm{pha}},\ \theta_{\mathrm{bst}},\ \theta_{\mathrm{phb}})
-=(q_{\log\mathrm{sc}},q'_{\log\mathrm{sc}},q_{\log\mathrm{vect}},q'_{\log\mathrm{vect}}).
+(\ln\varrho,  \  \theta_{\mathrm{pha}},  \  \theta_{\mathrm{bst}},  \  \theta_{\mathrm{phb}}) = (q_{\log t}, q'_{\log t}, q_{\log r}, q'_{\log r}).
 $$</p>
 <p>The exponent is the sum of the logarithmic scale $\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}$ in the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and the angle $i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$ in the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. The modulus is $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$ and the unit factor is $u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$, and the polar word is the single exponential $\breve Q=\breve M_{\mathrm{mod}} u$.</p>
 <p>The exponential is given by the closed form of <em>Reduced Biquaternion Elementary Functions</em>, §<em>The Exponential</em>:</p>
 <p>$$
-\exp(Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}})
-=\exp(Q_{\log\mathrm{sc}})\bigl(\cosh Q_{\log\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\log\mathrm{vect}}\bigr),
+\exp(Q_{\log t} + Q_{\log r}\vec u_{\mathrm r}) = \exp(Q_{\log t})\bigl(\cos Q_{\log r} + \vec u_{\mathrm r}\sin Q_{\log r}\bigr), 
 $$</p>
 <p>and it is a homomorphism. It is surjective onto the group of invertibles and its kernel is the lattice</p>
 <p>$$
@@ -1125,7 +1104,7 @@ $$</p>
 <tr>
 <td>Element</td>
 <td>$Q=q+i\vec u_{\mathrm r}q'$</td>
-<td>$\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$</td>
+<td>$\breve Q = Q_t + Q_r\vec u_{\mathrm r}$</td>
 <td>$\tilde Q=Q_te_t+\vec Q$</td>
 </tr>
 <tr>
@@ -1174,31 +1153,31 @@ $$</p>
 <td>the reduced biquaternion algebra</td>
 </tr>
 <tr>
-<td>$\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$</td>
-<td>the element, with scalar part $Q_{\mathrm{sc}}$ and split part $Q_{\mathrm{vect}}$</td>
+<td>$\breve Q = Q_t + Q_r\vec u_{\mathrm r}$</td>
+<td>the element, with scalar part $Q_t$ and split part $Q_r$</td>
 </tr>
 <tr>
-<td>$Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$</td>
+<td>$Q_t = q_t + iq'_t$, $Q_r = q_r + iq'_r$</td>
 <td>the two complex coefficients</td>
 </tr>
 <tr>
-<td>$C_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$</td>
+<td>$C_{\pm} = Q_t \mp iQ_r$</td>
 <td>the two complex components</td>
 </tr>
 <tr>
-<td>$N=C_+C_-=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$</td>
+<td>$N = C_+C_- = Q_t^{2} + Q_r^{2}$</td>
 <td>the reduced norm</td>
 </tr>
 <tr>
-<td>$\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}}$</td>
+<td>$\breve Q_{\log} = Q_{\log t} + Q_{\log r}\vec u_{\mathrm r}$</td>
 <td>the exponent</td>
 </tr>
 <tr>
-<td>$Q_{\log\mathrm{sc}}=q_{\log\mathrm{sc}}+iq'_{\log\mathrm{sc}}=\ln\varrho+i\theta_{\mathrm{pha}}$</td>
+<td>$Q_{\log t} = q_{\log t} + iq'_{\log t} = \ln\varrho + i\theta_{\mathrm{pha}}$</td>
 <td>the scalar part of the exponent</td>
 </tr>
 <tr>
-<td>$Q_{\log\mathrm{vect}}=q_{\log\mathrm{vect}}+iq'_{\log\mathrm{vect}}=\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}$</td>
+<td>$Q_{\log r} = q_{\log r} + iq'_{\log r} = \theta_{\mathrm{bst}} + i\theta_{\mathrm{phb}}$</td>
 <td>the split part of the exponent</td>
 </tr>
 <tr>
@@ -1246,7 +1225,7 @@ $$</p>
 <td>the unit torus</td>
 </tr>
 <tr>
-<td>$\exp(Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}})=\exp(Q_{\log\mathrm{sc}})(\cosh Q_{\log\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\log\mathrm{vect}})$</td>
+<td>$\exp(Q_{\log t} + Q_{\log r}\vec u_{\mathrm r}) = \exp(Q_{\log t})(\cos Q_{\log r} + \vec u_{\mathrm r}\sin Q_{\log r})$</td>
 <td>the closed form of the exponential</td>
 </tr>
 <tr>

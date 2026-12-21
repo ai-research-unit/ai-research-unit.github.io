@@ -173,15 +173,15 @@ $$</p>
 <p>The same statement for rotations: every rotation by a given angle has the same spectrum, and the family is an $S^{2}$.</p>
 <h2 id="what-extra-data-fixes-the-frame">What Extra Data Fixes the Frame</h2>
 <h3 id="the-eigenprojectors">The Eigenprojectors</h3>
-<p>The spectrum plus the two <strong>eigenprojectors</strong> $\Pi_\pm$ fixes the element completely:</p>
+<p>The spectrum plus the two <strong>eigenprojectors</strong> $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ fixes the element completely:</p>
 <p>$$
-\tilde U=\mu_+\Pi_++\mu_-\Pi_-,
+\tilde U=\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--},
 \qquad
-\Pi_\pm^{2}=\Pi_\pm,\quad \Pi_\pm^{*}=\Pi_\pm,\quad \operatorname{tr}\Pi_\pm=1,\quad \Pi_+\Pi_-=0 .
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\quad \tilde\Pi_{\mathrm{id},++}^{*}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--},\quad \operatorname{tr}\tilde\Pi_{\mathrm{id},++}=\operatorname{tr}\tilde\Pi_{\mathrm{id},--}=1,\quad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0 .
 $$</p>
 <p>A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\vec u_n\cdot\vec\sigma)$ in matrix language — so the eigenprojectors carry two real parameters. Two from the spectrum plus two from the projectors is four, which is the dimension of the normal elements.</p>
 <h3 id="what-the-projectors-are">What the Projectors Are</h3>
-<p>Physically, $\Pi_+$ is the state that the boost stretches and $\Pi_-$ the state that it squeezes. For a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.</p>
+<p>Physically, $\tilde\Pi_{\mathrm{id},++}$ is the state that the boost stretches and $\tilde\Pi_{\mathrm{id},--}$ the state that it squeezes. For a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.</p>
 <h3 id="the-remaining-freedom">The Remaining Freedom</h3>
 <p>With the spectrum and the projectors fixed there is still the order (which eigenvalue goes with which projector) and the sheet. Those are discrete, and they are the subject of the last section.</p>
 <h3 id="the-summary-table">The Summary Table</h3>
@@ -200,7 +200,7 @@ $$</p>
 <td>the boost magnitude and the rotation angle</td>
 </tr>
 <tr>
-<td>eigenprojectors $\{\Pi_+,\Pi_-\}$</td>
+<td>eigenprojectors $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$</td>
 <td>$2$</td>
 <td>the axis</td>
 </tr>
@@ -306,7 +306,7 @@ $$</p>
 <p>The question "does the spectrum determine the frame" is answered by the dimension of the class: a positive-dimensional class means no, and the dimension says by how much. So the article's answer is not merely negative but quantitative, and the number is two.</p>
 <h2 id="the-two-discrete-choices">The Two Discrete Choices</h2>
 <h3 id="the-order">The Order</h3>
-<p>The two eigenvalues are $\mu$ and $\mu^{-1}$ and the two projectors are $\Pi_+$ and $\Pi_-$; nothing in the spectrum says which goes with which. Exchanging them replaces $\mu$ by $\mu^{-1}$, that is, reverses the sign of the parameter. So the order is the choice of sign of the rapidity or of the angle, and the block fixes it by requiring $\theta_{\mathrm{rap}}\ge0$.</p>
+<p>The two eigenvalues are $\mu$ and $\mu^{-1}$ and the two projectors are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$; nothing in the spectrum says which goes with which. Exchanging them replaces $\mu$ by $\mu^{-1}$, that is, reverses the sign of the parameter. So the order is the choice of sign of the rapidity or of the angle, and the block fixes it by requiring $\theta_{\mathrm{rap}}\ge0$.</p>
 <p>For a boost this is not a symmetry of the parametrisation but a convention: the boost along $\vec u$ with rapidity $\theta_{\mathrm{rap}}$ equals the boost along $-\vec u$ with rapidity $-\theta_{\mathrm{rap}}$, and the spectrum is the same for both.</p>
 <h3 id="the-sheet">The Sheet</h3>
 <p>$\tilde U$ and $-\tilde U$ are different elements of $G$ with different spectra and the same Lorentz transformation. The block's rule is that the rotor is the physical object and the transformation is its congruence class: so a statement about the spectrum is a statement about the rotor and not about the transformation, and the sheet must be fixed separately, by positivity of the boost factor.</p>
@@ -434,7 +434,7 @@ $$</p>
 <td>scalar part and squared vector part of the rotor</td>
 </tr>
 <tr>
-<td>$\Pi_\pm$</td>
+<td>$\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$</td>
 <td>the eigenprojectors, Hermitian idempotents of trace one</td>
 </tr>
 <tr>

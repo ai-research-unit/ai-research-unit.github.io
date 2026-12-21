@@ -132,7 +132,7 @@ $$</p>
 <p>the three minus signs of the bilinear expansion being cancelled by $i^2=-1$ from the imaginary coefficients. The plain form is the restriction, not a second pairing.</p>
 <p>The two sign patterns. The Hermitian form has inertia $(4,0)$ on the whole algebra. The plain form has inertia $(4,0)$ on $\mathbb{B}_{\Psi}$ and $(0,4)$ on $\mathbb{B}_{\Phi}$; it is definite on each sector and indefinite on the algebra.</p>
 <p>Which of the four norms. The convention names four algebraic norms: the plain norm $\langle\tilde Q\rangle=\mathrm{Sc}(\tilde Q^2)$, the quaternionic norm $\langle\tilde Q\rangle_\natural=\tilde Q\tilde Q^\natural$, called the biquaternion norm elsewhere in the corpus, the Hermitian norm $\langle\tilde Q\rangle_*=\sum_{\imath}\lvert Q_{\imath}\rvert^2$, and the Krein norm $\langle\tilde Q\rangle_{\natural*}=\lvert Q_t\rvert^2-\lvert Q_x\rvert^2-\lvert Q_y\rvert^2-\lvert Q_z\rvert^2$. The weight above is none of them: it is the normalised Hermitian form, a pairing, not a quadratic form. On $\mathbb{B}_{\Psi}$ the plain and Hermitian norms coincide at $h_t^2+\lvert\vec h_\Psi\rvert^2$, and the quaternionic and Krein norms coincide at $h_t^2-\lvert\vec h_\Psi\rvert^2$; only the first pair is positive definite. The normalisation $\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12$ is linear and is not a norm condition.</p>
-<p>The normalisation. The idempotents along a unit vector $\vec u$ are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$. They satisfy $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ and $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm})=\tfrac12$. A state is a convex combination of the two idempotents along its axis, so</p>
+<p>The normalisation. The idempotents along a unit vector $\vec u$ are $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$. They satisfy $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ and $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++})=\tfrac12,\quad \mathrm{Sc}(\tilde\Pi_{\mathrm{id},--})=\tfrac12$. A state is a convex combination of the two idempotents along its axis, so</p>
 <p>$$
 \mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12,\qquad\text{that is}\qquad \langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12.
 $$</p>
@@ -142,7 +142,7 @@ p=\frac{\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}}{\langle\tilde{Ϛ}_{\P
 =\frac{\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
 =h_t+\vec s_{\Psi}\cdot\vec h_\Psi.
 $$</p>
-<p>The star is the Hermitian conjugation; it is inert here because $\tilde{Ϛ}_{\Psi}$ and $\tilde H_\Psi$ are Hermitian, and it is kept because $\langle\cdot,\cdot\rangle_{*}$ is the form that is positive definite on the whole algebra. For $\tilde H_\Psi=\tilde\Pi_{\mathrm{id}}(\vec u)$ this is $\tfrac12(1+\vec s_{\Psi}\cdot\vec u)$, which lies in $[0,1]$ when $|\vec s_{\Psi}|\le1$, and the weights of the two outcomes $\tilde\Pi_{\mathrm{id}}$ and $e_t-\tilde\Pi_{\mathrm{id}}$ sum to one. This is the Born rule on the sector, and it is complete before any matrix is chosen.</p>
+<p>The star is the Hermitian conjugation; it is inert here because $\tilde{Ϛ}_{\Psi}$ and $\tilde H_\Psi$ are Hermitian, and it is kept because $\langle\cdot,\cdot\rangle_{*}$ is the form that is positive definite on the whole algebra. For $\tilde H_\Psi=\tilde Q_{\mathrm{id}}(\vec u)$ this is $\tfrac12(1+\vec s_{\Psi}\cdot\vec u)$, which lies in $[0,1]$ when $|\vec s_{\Psi}|\le1$, and the weights of the two outcomes $\tilde Q_{\mathrm{id}}$ and $e_t-\tilde Q_{\mathrm{id}}$ sum to one. This is the Born rule on the sector, and it is complete before any matrix is chosen.</p>
 <h4 id="the-quaternionic-form-the-interval">The quaternionic form: the interval</h4>
 <p>The form. The quaternionic form applies the quaternion conjugation to the first slot,</p>
 <p>$$
@@ -295,19 +295,19 @@ $$</p>
 <li>
 <p>The state space is not added: it is the positive cone of the sector. The pure states are the algebra's own idempotents,
 $$
-\tilde\Pi_{\mathrm{id}} = \tfrac12(e_t \pm i\vec u_{\mathrm r}), \qquad \tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}, \qquad \tilde\Pi_{\mathrm{id}}^{*} = \tilde\Pi_{\mathrm{id}}, \qquad \langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*} = \tfrac12, \qquad \langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural} = 0,
+\tilde Q_{\mathrm{id}} = \tfrac12(e_t \pm i\vec u_{\mathrm r}), \qquad \tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}, \qquad \tilde Q_{\mathrm{id}}^{*} = \tilde Q_{\mathrm{id}}, \qquad \langle\tilde Q_{\mathrm{id}},e_t\rangle_{*} = \tfrac12, \qquad \langle\tilde Q_{\mathrm{id}}\rangle_{\natural} = 0,
 $$
 parametrised by the unit sphere — the Bloch sphere — and the mixed states are the positive elements with $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$, that is $\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12$
 $$
 \tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi}), \qquad \lvert\vec s_{\Psi}\rvert \le 1,
 $$
-with $\det\mathsf{M}_2(\tilde{Ϛ}_{\Psi}) = (1-\lvert\vec s_{\Psi}\rvert^2)/4 \ge 0$ as the positivity condition: the Bloch ball, exactly the convex set of states of a qubit. Nothing about the state space has to be put in by hand, and the pure states sit on the same null cone that the material sector calls the light cone, since $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural} = 0$.</p>
+with $\det\mathsf{M}_2(\tilde{Ϛ}_{\Psi}) = (1-\lvert\vec s_{\Psi}\rvert^2)/4 \ge 0$ as the positivity condition: the Bloch ball, exactly the convex set of states of a qubit. Nothing about the state space has to be put in by hand, and the pure states sit on the same null cone that the material sector calls the light cone, since $\langle\tilde Q_{\mathrm{id}}\rangle_{\natural} = 0$.</p>
 </li>
 <li>
 <p>The non-commutativity has exactly the quantum pattern. The product of two Hermitian elements is Hermitian exactly when the two commute. The commutator of two Hermitian elements is anti-Hermitian, hence an element of $\mathbb{B}_{\Phi}$. Therefore $i$ times a commutator is again Hermitian, hence again an observable. That is the pattern of the quantum commutator and of the generator of a dynamics. Equivalently, $\mathbb{B}_{\Psi}$ closes under the anticommutator and not under the commutator: it is a Jordan algebra, as an algebra of observables is, while the Lie algebra sits in the other sector.</p>
 </li>
 <li>
-<p>Interference has a home. A state can be represented as the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ with basis $\{\tilde\Pi_{\mathrm{id}}, \tilde\Pi_{\mathrm{nil}}\}$. Here $\tilde\Pi_{\mathrm{id}} = \tfrac12(e_t+i\vec u_{\mathrm r})$ — at the state's own axis, the particular spatial direction; the canonical print is $\vec e_z$ — is idempotent and $\tilde\Pi_{\mathrm{nil}} = \tfrac12(i\vec u_{\mathrm{r}1}+\vec u_{\mathrm{r}2})$ is nilpotent, $\tilde\Pi_{\mathrm{nil}}^2 = 0$, with $\tilde\Pi_{\mathrm{nil}}^{*}\neq\tilde\Pi_{\mathrm{nil}}$: a partner to the state and not itself a state. On that basis the positive form has Gram matrix $\tfrac12I_2$. So the two amplitudes are the two coefficients of the element, and the amplitudes add while the weights do not.</p>
+<p>Interference has a home. A state can be represented as the left ideal $\mathbb{B}\tilde Q_{\mathrm{id}}$ with basis $\{\tilde Q_{\mathrm{id}}, \tilde Q_{\mathrm{nil}}\}$. Here $\tilde Q_{\mathrm{id}} = \tfrac12(e_t+i\vec u_{\mathrm r})$ — at the state's own axis, the particular spatial direction; the canonical print is $\vec e_z$ — is idempotent and $\tilde Q_{\mathrm{nil}} = \tfrac12(i\vec u_{\mathrm{r}1}+\vec u_{\mathrm{r}2})$ is nilpotent, $\tilde Q_{\mathrm{nil}}^2 = 0$, with $\tilde Q_{\mathrm{nil}}^{*}\neq\tilde Q_{\mathrm{nil}}$: a partner to the state and not itself a state. On that basis the positive form has Gram matrix $\tfrac12I_2$. So the two amplitudes are the two coefficients of the element, and the amplitudes add while the weights do not.</p>
 </li>
 <li>
 <p>What the sector does not supply. The complex phase lives in the state module and not in the sector. $\mathbb{B}_{\Psi}$ is a four-real-dimensional subspace, $\mathbb{R}e_t\oplus i\mathbb{R}\vec e_x\oplus i\mathbb{R}\vec e_y\oplus i\mathbb{R}\vec e_z$ — one real direction and three imaginary ones. It is not an algebra under the ambient product, only a Jordan algebra under the anticommutator; the complex structure acts through the centre. So the $i$ of quantum mechanics is carried by the module. The canonical commutation relation is not in the algebra and must be imported. And only one qubit is built, so the relativistic state space does not exist yet. What the sector does supply is the action of the group on a state, and the failure of a boost to preserve the normalisation is the subject of <em>The Lorentz Action on the Informational Sector</em> below.</p>
@@ -410,7 +410,7 @@ $$</p>
 </tr>
 <tr>
 <td>The state module</td>
-<td>Left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ with basis $\{\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{nil}}\}$, Gram matrix $\tfrac12I_2$, amplitudes add</td>
+<td>Left ideal $\mathbb{B}\tilde Q_{\mathrm{id}}$ with basis $\{\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{nil}}\}$, Gram matrix $\tfrac12I_2$, amplitudes add</td>
 </tr>
 <tr>
 <td>The oscillator obstruction</td>
@@ -676,8 +676,8 @@ $$</p>
 <td>Unit-norm element; $SL(2,\mathbb{C})$, the Lorentz double cover</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id}} = \tfrac12(e_t+i\vec u_{\mathrm r})$</td>
-<td>Pure state: idempotent, Hermitian, null, normalised by $\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}=\tfrac12$; unit matrix trace in the $2\times2$ reading</td>
+<td>$\tilde Q_{\mathrm{id}} = \tfrac12(e_t+i\vec u_{\mathrm r})$</td>
+<td>Pure state: idempotent, Hermitian, null, normalised by $\langle\tilde Q_{\mathrm{id}},e_t\rangle_{*}=\tfrac12$; unit matrix trace in the $2\times2$ reading</td>
 </tr>
 <tr>
 <td>$\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, $\lvert\vec s_{\Psi}\rvert\le1$</td>
@@ -688,8 +688,8 @@ $$</p>
 <td>Observable: Hermitian, real spectrum $h_t\pm\lvert\vec h_\Psi\rvert$</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{nil}} = \tfrac12(i\vec e_x+\vec e_y)$</td>
-<td>Nilpotent partner of the idempotent $\tilde\Pi_{\mathrm{id}}$ in the state module</td>
+<td>$\tilde Q_{\mathrm{nil}} = \tfrac12(i\vec e_x+\vec e_y)$</td>
+<td>Nilpotent partner of the idempotent $\tilde Q_{\mathrm{id}}$ in the state module</td>
 </tr>
 <tr>
 <td>$\mathbb{B}_{H}$</td>

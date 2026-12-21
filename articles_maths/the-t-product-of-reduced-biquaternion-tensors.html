@@ -159,9 +159,9 @@ $$</p>
 <p>where $\mathbf 1$ is the $n_3\times1$ column of ones. The identity is the transform of the block circulant definition; the factor $1/n_3$ is the inverse transform, not a normalisation of the product.</p>
 <p><strong>Remark (the normalisation).</strong> The source uses the $*$-unitary Fourier matrix with entries $n_3^{-1/2}\omega^{(s-1)(t-1)}$ and carries the factors $\sqrt{n_3}$ in the transform. The product is the same; only the normalisation of the intermediate arrays differs. The convention here is the unnormalised transform, so that $\widehat{A\ast B}^{(k)}=\widehat A^{(k)}\widehat B^{(k)}$ without a scalar factor.</p>
 <h2 id="the-idempotent-reduction">The Idempotent Reduction</h2>
-<p>Write $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$ and $B=B_{(1)}\Pi_{\mathrm{id},+}+B_{(2)}\Pi_{\mathrm{id},-}$, with $\Pi_{\mathrm{id},\pm}=\frac12(1\pm i\vec u_{\mathrm r})$ and $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$, $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,</p>
+<p>Write $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$ and $B=B_{(1)}\Pi_{\mathrm{id},++}+B_{(2)}\Pi_{\mathrm{id},--}$, with $\Pi_{\mathrm{id},++}=\frac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\frac12(1- i\vec u_{\mathrm r})$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,</p>
 <p>$$
-A\ast B=(A_{(1)}\ast B_{(1)})\Pi_{\mathrm{id},+}+(A_{(2)}\ast B_{(2)})\Pi_{\mathrm{id},-},
+A\ast B=(A_{(1)}\ast B_{(1)})\Pi_{\mathrm{id},++}+(A_{(2)}\ast B_{(2)})\Pi_{\mathrm{id},--},
 $$</p>
 <p>where the two products on the right are the <strong>complex</strong> t-products, taken with the same block circulant or Fourier definition over $\mathbb{C}$. Conversely, a complex t-product is the case in which the second idempotent coordinate is zero. The map</p>
 <p>$$

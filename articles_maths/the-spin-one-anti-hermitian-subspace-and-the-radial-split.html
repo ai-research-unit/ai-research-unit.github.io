@@ -78,7 +78,7 @@
 <p>The answer is the mild one, and it is worth stating plainly because the two other carriers are extreme. On the carrier the two eigenvalues are $\pm i\lvert\vec v\rvert$, distinct for every nonzero $\vec v$, so the carrier is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) at every point except the origin. On the closure the degenerate locus is exactly the extra line $\mathbb{R}(ie_t)$, of real dimension one: an element is degenerate when its vector part vanishes and at no other time. So the closure is degenerate on a line and regular on the complement of it, and the carrier avoids the line altogether.</p>
 <p>The spectrum has a shape of its own here. Both eigenvalues are purely imaginary, and they are symmetric about the point $i\lambda$ on the imaginary axis. That is not a coincidence of the coordinates: the anti-Hermitian condition forces it, and the reason is given below. The carrier, which is anti-Hermitian with a vanishing central part, has the symmetric pair $\pm i\lvert\vec v\rvert$ about the origin.</p>
 <p>The article ends by comparing the degenerate loci of the three carriers. On the centre the spectrum is degenerate everywhere and the norm is regular; on the plane the norm is degenerate everywhere and the spectrum is regular; on the vector part both are regular away from the origin. On the closure the two degenerate loci are disjoint except at the origin, which is a sharper statement than the carrier comparison and is proved below.</p>
-<p>The companion article is <em>The Spin-One Anti-Hermitian Subspace and the Regular Split</em>, where the first predicate is computed: the norm there is indefinite of inertia $(3,1)$ with a cone of real dimension $3$. The subspace itself is <em>Introduction to the Spin-One Anti-Hermitian Subspace</em>. The predicates and the four strata are defined in <em>Relations between the N Norm and the Regular and Radial Strata</em>.</p>
+<p>The companion article is <em>The Spin-One Anti-Hermitian Subspace and the Regular Split</em>, where the first predicate is computed: the norm there is indefinite of inertia $(3,1)$ with a cone of real dimension $3$. The subspace itself is <em>Introduction to the Spin-One Anti-Hermitian Subspace</em>. The predicates and the four strata are defined in <em>Introduction to the Four Strata of Regularity and Radiality</em>.</p>
 <p>Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. The pure part is $\mathfrak{k}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, an element of it is written $\vec v$ with $\lvert\vec v\rvert^{2}=v_x^{2}+v_y^{2}+v_z^{2}$, and the star is the Hermitian conjugation.</p>
 <h2 id="the-two-eigenvalues">The Two Eigenvalues</h2>
 <p><strong>The quadratic relation.</strong> Every element satisfies $X^{2}-2Q_tX+N(X)e_t=0$, so its two eigenvalues are</p>
@@ -120,22 +120,24 @@ $$</p>
 <p><strong>The direction.</strong> Regularity buys a direction. For $\vec v\neq0$ put $\vec n=\vec v/\lvert\vec v\rvert$; then $\vec n^{2}=-e_t$, $\vec n$ is real and unitary, and the two eigenvalues are $\pm i\lvert\vec v\rvert$. The element carries its own axis, and no axis has to be declared to state the theorem above.</p>
 <p><strong>The own pair.</strong> The root of the eigenbasis is $\vec{Ζ}=-i\vec n$, so the pair of idempotents is the pair of the axis $-\vec n$,</p>
 <p>$$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\vec{Ζ}\bigr)=\tfrac12\bigl(e_t\mp i\vec n\bigr),
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+\vec{Ζ}\bigr)=\tfrac12\bigl(e_t- i\vec n\bigr),
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t-\vec{Ζ}\bigr)=\tfrac12\bigl(e_t+ i\vec n\bigr),
 $$</p>
 <p>and the element is the difference of its own idempotents,</p>
 <p>$$
-\vec v=i\lvert\vec v\rvert\bigl(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}\bigr)
-=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad \lambda_{\pm}=\pm i\lvert\vec v\rvert .
+\vec v=i\lvert\vec v\rvert\bigl(\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}\bigr)
+=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--},\qquad \lambda_{\pm}=\pm i\lvert\vec v\rvert .
 $$</p>
-<p>The pair sits at $-\vec n$ and not at $+\vec n$ precisely so that $\lambda_{\pm}$ sit on $\tilde\Pi_{\mathrm{id},\pm}$ without exchange.</p>
+<p>The pair sits at $-\vec n$ and not at $+\vec n$ precisely so that $\lambda_{\pm}$ sit on $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ without exchange.</p>
 <p><strong>The polar word.</strong> $\vec v^{*}\vec v=\lvert\vec v\rvert^{2}e_t$, so $\vec v=\lvert\vec v\rvert\vec n$ is the polar decomposition, with the modulus a positive scalar and the unitary factor the pure element $\vec n$. Since $\vec n^{2}=-e_t$, that factor is the rotor of the half-turn about $\vec n$:</p>
 <p>$$
 \vec n=\exp\Bigl(\frac{\pi}{2}\vec n\Bigr).
 $$</p>
-<p>So the polar factor of an element of the carrier is a rotor, and the rotation is the half-turn about the element's own direction. This is the second sharp contrast with the spin-half carrier, whose element $\lambda\tilde\Pi_{\mathrm{id},+}$ is singular and whose polar factor is a partial isometry.</p>
+<p>So the polar factor of an element of the carrier is a rotor, and the rotation is the half-turn about the element's own direction. This is the second sharp contrast with the spin-half carrier, whose element $\lambda\tilde\Pi_{\mathrm{id},++}$ is singular and whose polar factor is a partial isometry.</p>
 <p><strong>The declared axis, and why it is a different object.</strong> At a declared axis $\vec u_{\mathrm r}$ with $\vec v\times\vec u_{\mathrm r}\neq0$ the Peirce pair does not commute with the element,</p>
 <p>$$
-\bigl[\vec v,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr]=i\bigl(\vec v\times\vec u_{\mathrm r}\bigr)\neq0,
+\bigl[\vec v,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr]=i\bigl(\vec v\times\vec u_{\mathrm r}\bigr)\neq0,
 $$</p>
 <p>so a Peirce basis at an arbitrary family is a basis of the algebra and not an eigenbasis of the element. The construction, the two Peirce decompositions and the worked examples are <a href="the-own-axis-of-an-element-of-the-vector-part.html">The Own Axis of an Element of the Vector Part</a>; the coordinates of a vector in a frame are <a href="the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>.</p>
 <h2 id="the-two-degenerate-loci-are-disjoint">The Two Degenerate Loci Are Disjoint</h2>
@@ -290,7 +292,7 @@ $$</p>
 <ul>
 <li><a href="the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>, for the carrier, the closure and the action on it</li>
 <li><a href="the-spin-one-anti-hermitian-subspace-and-the-regular-split.html">The Spin-One Anti-Hermitian Subspace and the Regular Split</a>, for the other predicate on the same space</li>
-<li><a href="relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata</a>, for the definitions of the two predicates and the four strata</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the definitions of the two predicates and the four strata</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the two eigenvalues of an element and the quadratic relation</li>
 <li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the sector in which the carrier away from the origin lies</li>
 <li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>, for the sector containing the null cone of the closure</li>

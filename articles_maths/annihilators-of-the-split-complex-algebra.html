@@ -83,7 +83,7 @@ $$</p>
 Q_2Q_1=(q_2q_1+q'_2q'_1)+j(q_2q'_1+q'_2q_1).
 $$</p>
 <p>It is associative, commutative and unital, and the algebra is the product of two copies of $\mathbb{R}$, isomorphic to $\mathbb{R}\times\mathbb{R}$. Its zero divisors are the nonzero elements of the null cone $\mathcal{N}$, and such an element is a rank-one matrix in the regular matrix model (<em>Zero Divisors of the Split-Complex Algebra</em>, above this article in this category). The annihilator is the kernel of the corresponding multiplication: it is $\{0\}$ off the null cone, a real line on the nonzero part of the cone, and the whole algebra at the origin, and because the algebra is commutative the two sides carry the <strong>same</strong> subspace. The article owns that reading, the multiplication operators with their ranks, and the shape of the annihilator on the distinguished subspaces; the zero-divisor set is the cited article's.</p>
-<p><strong>The results.</strong> The annihilator of an element is the set of partners that it kills. For the general plain product the multiplication operator $L_Q$ has trace $2q$ and determinant $Q\bar Q=q^{2}-q'{}^{2}$; its rank is $2$ off the null cone, $1$ on the nonzero part of the cone, and $0$ at the origin. Both annihilators of an element coincide; they are trivial off the null cone, a real line on the nonzero part of the cone, and the whole algebra at the origin. The two null lines annihilate one another, $\operatorname{ann}(\mathbb{R}\Pi_{+})=\mathbb{R}\Pi_{-}$ and $\operatorname{ann}(\mathbb{R}\Pi_{-})=\mathbb{R}\Pi_{+}$; the annihilator of the origin is the whole algebra, and the annihilator of the whole algebra is the origin.</p>
+<p><strong>The results.</strong> The annihilator of an element is the set of partners that it kills. For the general plain product the multiplication operator $L_Q$ has trace $2q$ and determinant $Q\bar Q=q^{2}-q'{}^{2}$; its rank is $2$ off the null cone, $1$ on the nonzero part of the cone, and $0$ at the origin. Both annihilators of an element coincide; they are trivial off the null cone, a real line on the nonzero part of the cone, and the whole algebra at the origin. The two null lines annihilate one another, $\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},++})=\mathbb{R}\Pi_{\mathrm{id},--}$ and $\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},--})=\mathbb{R}\Pi_{\mathrm{id},++}$; the annihilator of the origin is the whole algebra, and the annihilator of the whole algebra is the origin.</p>
 <h2 id="the-annihilator-of-a-product">The Annihilator of a Product</h2>
 <p><strong>The annihilator of an element is the set of partners that it kills; the left annihilator is the kernel of the left multiplication and the right annihilator is the kernel of the right multiplication, and for a nonzero element both are nonzero exactly when the element is a zero divisor of the corresponding side.</strong></p>
 <p><strong>Definition (annihilator).</strong> Let $\star$ be a product on $\mathbb{C}_{\mathrm{spl}}$ and let $Q_2\in\mathbb{C}_{\mathrm{spl}}$. The <strong>left annihilator</strong> and the <strong>right annihilator</strong> of $Q_2$ in $\star$ are</p>
@@ -138,9 +138,9 @@ $$</p>
 <p>so the annihilator has dimension $0$ off the null cone, dimension $1$ on the nonzero part of the cone, and dimension $2$ at the origin.</p>
 <p><strong>Remark (the eigenvalues and the eigenlines).</strong> The characteristic polynomial of $\mathsf{L}(Q)$ is</p>
 <p>$$
-\lambda^{2}-2q\lambda+(q^{2}-q'{}^{2})=(\lambda-Q_{\mathrm{id},+})(\lambda-Q_{\mathrm{id},-}),
+\lambda^{2}-2q\lambda+(q^{2}-q'{}^{2})=(\lambda-Q_+)(\lambda-Q_-),
 $$</p>
-<p>so the eigenvalues are the idempotent coordinates $Q_{\mathrm{id},+}=q+q'$ and $Q_{\mathrm{id},-}=q-q'$, with eigenvectors $\Pi_{+}$ and $\Pi_{-}$. The operator is diagonal in the idempotent basis, $L_Q\Pi_{\pm}=Q_{\mathrm{id},\pm}\Pi_{\pm}$; it is singular exactly when one eigenvalue vanishes, and then its kernel is the eigenline of the vanishing eigenvalue. The matrix is symmetric, so $L_Q$ is self-adjoint for the Euclidean form.</p>
+<p>so the eigenvalues are the idempotent coordinates $Q_+=q+q'$ and $Q_-=q-q'$, with eigenvectors $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$. The operator is diagonal in the idempotent basis, $L_Q\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}=Q_{\pm}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; it is singular exactly when one eigenvalue vanishes, and then its kernel is the eigenline of the vanishing eigenvalue. The matrix is symmetric, so $L_Q$ is self-adjoint for the Euclidean form.</p>
 <h2 id="the-annihilator-of-an-element">The Annihilator of an Element</h2>
 <p><strong>The annihilator of a nonzero element is $\{0\}$ off the null cone and the opposite null line on the cone; the annihilator of the origin is the whole algebra.</strong></p>
 <p><strong>Theorem (the annihilator).</strong> For $Q\in\mathbb{C}_{\mathrm{spl}}$,</p>
@@ -148,16 +148,16 @@ $$</p>
 A(Q)=
 \begin{cases}
 \{0\}, &amp; Q\bar Q\neq0,\\
-\mathbb{R}\Pi_{-}, &amp; Q=\lambda\Pi_{+},\ \lambda\neq0,\\
-\mathbb{R}\Pi_{+}, &amp; Q=\lambda\Pi_{-},\ \lambda\neq0,\\
+\mathbb{R}\Pi_{\mathrm{id},--}, &amp; Q=\lambda\Pi_{\mathrm{id},++},\ \lambda\neq0,\\
+\mathbb{R}\Pi_{\mathrm{id},++}, &amp; Q=\lambda\Pi_{\mathrm{id},--},\ \lambda\neq0,\\
 \mathbb{C}_{\mathrm{spl}}, &amp; Q=0.
 \end{cases}
 $$</p>
-<p><strong>Proof.</strong> The first case is the invertibility criterion: if $Q$ is invertible then $QB=0$ implies $B=Q^{-1}0=0$. For the second, write $B=B_{+}\Pi_{+}+B_{-}\Pi_{-}$; then $QB=\lambda B_{+}\Pi_{+}$, which vanishes exactly when $B_{+}=0$, that is $B\in\mathbb{R}\Pi_{-}$. The third case is symmetric. The fourth is the definition: $0\cdot B=0$ for every $B$.</p>
+<p><strong>Proof.</strong> The first case is the invertibility criterion: if $Q$ is invertible then $QB=0$ implies $B=Q^{-1}0=0$. For the second, write $B=B_{+}\Pi_{\mathrm{id},++}+B_{-}\Pi_{\mathrm{id},--}$; then $QB=\lambda B_{+}\Pi_{\mathrm{id},++}$, which vanishes exactly when $B_{+}=0$, that is $B\in\mathbb{R}\Pi_{\mathrm{id},--}$. The third case is symmetric. The fourth is the definition: $0\cdot B=0$ for every $B$.</p>
 <p><strong>Corollary (the dichotomy).</strong> A nonzero element is a zero divisor exactly when its annihilator is nonzero, and then the annihilator is a line. The annihilator of a zero divisor is never the line that carries the element itself: the two null lines annihilate one another.</p>
 <p><strong>Remark (the origin is not a zero divisor).</strong> The origin has the largest annihilator, the whole algebra, and it is excluded from the zero-divisor set. The annihilator is therefore not a faithful witness of the zero-divisor property at the origin: it is maximal there, while the element is not a divisor. The convention is the one of <em>Zero Divisors of the Split-Complex Algebra</em>.</p>
 <h2 id="the-annihilator-of-an-ideal">The Annihilator of an Ideal</h2>
-<p><strong>The annihilator of an ideal is an ideal, and on the two minimal ideals it exchanges them: $\operatorname{ann}(\mathbb{R}\Pi_{+})=\mathbb{R}\Pi_{-}$, $\operatorname{ann}(\mathbb{R}\Pi_{-})=\mathbb{R}\Pi_{+}$; the annihilator of the whole algebra is the origin, and the annihilator of the origin is the whole algebra.</strong></p>
+<p><strong>The annihilator of an ideal is an ideal, and on the two minimal ideals it exchanges them: $\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},++})=\mathbb{R}\Pi_{\mathrm{id},--}$, $\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},--})=\mathbb{R}\Pi_{\mathrm{id},++}$; the annihilator of the whole algebra is the origin, and the annihilator of the origin is the whole algebra.</strong></p>
 <p><strong>Definition.</strong> For a subset $S\subseteq\mathbb{C}_{\mathrm{spl}}$ the <strong>annihilator</strong> of $S$ is</p>
 <p>$$
 \operatorname{ann}(S)=\{B:QB=0\text{ for every }Q\in S\}.
@@ -165,32 +165,32 @@ $$</p>
 <p>For an ideal $I$ the annihilator is an ideal, and it is the intersection of the annihilators of the elements of $I$.</p>
 <p><strong>Proposition (the minimal ideals).</strong> The two minimal ideals are the two null lines, and</p>
 <p>$$
-\boxed{\;\operatorname{ann}(\mathbb{R}\Pi_{+})=\mathbb{R}\Pi_{-},\qquad
-\operatorname{ann}(\mathbb{R}\Pi_{-})=\mathbb{R}\Pi_{+}\;}.
+\boxed{\;\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},++})=\mathbb{R}\Pi_{\mathrm{id},--},\qquad
+\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},--})=\mathbb{R}\Pi_{\mathrm{id},++}\;}.
 $$</p>
-<p><strong>Proof.</strong> The annihilator of $\mathbb{R}\Pi_{+}$ is the intersection over $\lambda\neq0$ of $\operatorname{ann}(\lambda\Pi_{+})$, each of which is $\mathbb{R}\Pi_{-}$; the intersection is $\mathbb{R}\Pi_{-}$. The other case is symmetric.</p>
+<p><strong>Proof.</strong> The annihilator of $\mathbb{R}\Pi_{\mathrm{id},++}$ is the intersection over $\lambda\neq0$ of $\operatorname{ann}(\lambda\Pi_{\mathrm{id},++})$, each of which is $\mathbb{R}\Pi_{\mathrm{id},--}$; the intersection is $\mathbb{R}\Pi_{\mathrm{id},--}$. The other case is symmetric.</p>
 <p><strong>Proposition (the two extremes).</strong></p>
 <p>$$
 \operatorname{ann}(\mathbb{C}_{\mathrm{spl}})=\{0\},\qquad \operatorname{ann}(\{0\})=\mathbb{C}_{\mathrm{spl}}.
 $$</p>
 <p><strong>Proof.</strong> If $B$ annihilates every element, it annihilates $1$, so $B=0$. Every element annihilates $0$.</p>
 <p><strong>Proposition (the null cone).</strong> $\operatorname{ann}(\mathcal{N})=\{0\}$.</p>
-<p><strong>Proof.</strong> The null cone contains $\Pi_{+}$ and $\Pi_{-}$, so an annihilator of the cone lies in $\mathbb{R}\Pi_{-}\cap\mathbb{R}\Pi_{+}=\{0\}$.</p>
+<p><strong>Proof.</strong> The null cone contains $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$, so an annihilator of the cone lies in $\mathbb{R}\Pi_{\mathrm{id},--}\cap\mathbb{R}\Pi_{\mathrm{id},++}=\{0\}$.</p>
 <p><strong>Corollary (the double annihilator).</strong> On the ideals of $\mathbb{C}_{\mathrm{spl}}$ the annihilator is an involution:</p>
 <p>$$
 \operatorname{ann}(\operatorname{ann}(I))=I
 $$</p>
-<p>for $I=0$, $I=\mathbb{R}\Pi_{+}$, $I=\mathbb{R}\Pi_{-}$ and $I=\mathbb{C}_{\mathrm{spl}}$.</p>
-<p><strong>Proof.</strong> Direct from the two propositions: $\operatorname{ann}(\operatorname{ann}(0))=\operatorname{ann}(\mathbb{C}_{\mathrm{spl}})=0$; $\operatorname{ann}(\operatorname{ann}(\mathbb{R}\Pi_{+}))=\operatorname{ann}(\mathbb{R}\Pi_{-})=\mathbb{R}\Pi_{+}$; the other line is symmetric; $\operatorname{ann}(\operatorname{ann}(\mathbb{C}_{\mathrm{spl}}))=\operatorname{ann}(0)=\mathbb{C}_{\mathrm{spl}}$.</p>
+<p>for $I=0$, $I=\mathbb{R}\Pi_{\mathrm{id},++}$, $I=\mathbb{R}\Pi_{\mathrm{id},--}$ and $I=\mathbb{C}_{\mathrm{spl}}$.</p>
+<p><strong>Proof.</strong> Direct from the two propositions: $\operatorname{ann}(\operatorname{ann}(0))=\operatorname{ann}(\mathbb{C}_{\mathrm{spl}})=0$; $\operatorname{ann}(\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},++}))=\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},--})=\mathbb{R}\Pi_{\mathrm{id},++}$; the other line is symmetric; $\operatorname{ann}(\operatorname{ann}(\mathbb{C}_{\mathrm{spl}}))=\operatorname{ann}(0)=\mathbb{C}_{\mathrm{spl}}$.</p>
 <h2 id="the-annihilator-on-the-distinguished-subspaces">The Annihilator on the Distinguished Subspaces</h2>
 <p><strong>On the two eigenspaces of the conjugation every nonzero element has zero annihilator; on the two idempotent lines every nonzero element has the opposite line as its annihilator; the origin has the whole algebra.</strong></p>
-<p>The distinguished one-dimensional subspaces are the real line $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, the split imaginary line $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the two idempotent lines $\mathbb{R}\Pi_{+}$ and $\mathbb{R}\Pi_{-}$.</p>
+<p>The distinguished one-dimensional subspaces are the real line $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, the split imaginary line $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the two idempotent lines $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$.</p>
 <h3 id="the-real-subspace-math131">The Real Subspace $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$</h3>
 <p>For $Q=q\neq0$ the operator $L_Q$ is multiplication by the nonzero real number $q$, of rank $2$ and kernel $\{0\}$. Every nonzero real number is invertible, and its annihilator is trivial.</p>
 <h3 id="the-split-imaginary-subspace-math137">The Split Imaginary Subspace $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$</h3>
 <p>For $Q=jq'$ with $q'\neq0$ the operator $L_Q$ is multiplication by $jq'$, of matrix $\begin{pmatrix}0&amp;q'\\q'&amp;0\end{pmatrix}$, of determinant $-q'{}^{2}\neq0$ and rank $2$. The annihilator is $\{0\}$.</p>
 <h3 id="the-idempotent-lines">The Idempotent Lines</h3>
-<p>For $Q=\lambda\Pi_{+}$ with $\lambda\neq0$ the matrix is $\lambda\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}$, of rank $1$ and kernel $\mathbb{R}(1,-1)=\mathbb{R}\Pi_{-}$. For $Q=\lambda\Pi_{-}$ the matrix is $\lambda\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}$, of rank $1$ and kernel $\mathbb{R}(1,1)=\mathbb{R}\Pi_{+}$.</p>
+<p>For $Q=\lambda\Pi_{\mathrm{id},++}$ with $\lambda\neq0$ the matrix is $\lambda\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}$, of rank $1$ and kernel $\mathbb{R}(1,-1)=\mathbb{R}\Pi_{\mathrm{id},--}$. For $Q=\lambda\Pi_{\mathrm{id},--}$ the matrix is $\lambda\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}$, of rank $1$ and kernel $\mathbb{R}(1,1)=\mathbb{R}\Pi_{\mathrm{id},++}$.</p>
 <h3 id="summary-of-the-distribution">Summary of the Distribution</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -215,16 +215,16 @@ $$</p>
 <td>$\{0\}$</td>
 </tr>
 <tr>
-<td>$\mathbb{R}\Pi_{+}$</td>
-<td>$\lambda\Pi_{+}\neq0$</td>
+<td>$\mathbb{R}\Pi_{\mathrm{id},++}$</td>
+<td>$\lambda\Pi_{\mathrm{id},++}\neq0$</td>
 <td>$1$</td>
-<td>$\mathbb{R}\Pi_{-}$</td>
+<td>$\mathbb{R}\Pi_{\mathrm{id},--}$</td>
 </tr>
 <tr>
-<td>$\mathbb{R}\Pi_{-}$</td>
-<td>$\lambda\Pi_{-}\neq0$</td>
+<td>$\mathbb{R}\Pi_{\mathrm{id},--}$</td>
+<td>$\lambda\Pi_{\mathrm{id},--}\neq0$</td>
 <td>$1$</td>
-<td>$\mathbb{R}\Pi_{+}$</td>
+<td>$\mathbb{R}\Pi_{\mathrm{id},++}$</td>
 </tr>
 <tr>
 <td>$\{0\}$</td>
@@ -244,15 +244,15 @@ $$</p>
 <p>$$
 \ker\mathsf{M}(Q)=A(Q).
 $$</p>
-<p>Off the null cone the determinant is nonzero and the kernel is $\{0\}$; on the nonzero part of the cone the determinant is zero and the rank is one, so the kernel is a line. The eigenvectors of $\mathsf{M}(Q)$ are $\Pi_{+}$ and $\Pi_{-}$, with eigenvalues $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$; the kernel is the eigenline of the vanishing eigenvalue, which is the opposite null line. The matrix model therefore reads the annihilator as the kernel of a singular $2\times2$ matrix of rank one.</p>
+<p>Off the null cone the determinant is nonzero and the kernel is $\{0\}$; on the nonzero part of the cone the determinant is zero and the rank is one, so the kernel is a line. The eigenvectors of $\mathsf{M}(Q)$ are $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$, with eigenvalues $Q_+$ and $Q_-$; the kernel is the eigenline of the vanishing eigenvalue, which is the opposite null line. The matrix model therefore reads the annihilator as the kernel of a singular $2\times2$ matrix of rank one.</p>
 <h2 id="summary">Summary</h2>
 <p>The annihilator of an element is the set of partners that it kills. For the plain product the two sides coincide, $A(Q)=B(Q)$, and the annihilator is an ideal and the kernel of the multiplication operator $L_Q$, of matrix $\begin{pmatrix}q&amp;q'\\q'&amp;q\end{pmatrix}$, trace $2q$ and determinant $Q\bar Q$. Its rank is $2$ off the null cone, $1$ on the nonzero part of the cone, and $0$ at the origin, so the annihilator is $\{0\}$ off the cone, the opposite null line on the cone, and the whole algebra at the origin:</p>
 <p>$$
 A(Q)=
 \begin{cases}
 \{0\}, &amp; Q\bar Q\neq0,\\
-\mathbb{R}\Pi_{-}, &amp; Q=\lambda\Pi_{+},\ \lambda\neq0,\\
-\mathbb{R}\Pi_{+}, &amp; Q=\lambda\Pi_{-},\ \lambda\neq0,\\
+\mathbb{R}\Pi_{\mathrm{id},--}, &amp; Q=\lambda\Pi_{\mathrm{id},++},\ \lambda\neq0,\\
+\mathbb{R}\Pi_{\mathrm{id},++}, &amp; Q=\lambda\Pi_{\mathrm{id},--},\ \lambda\neq0,\\
 \mathbb{C}_{\mathrm{spl}}, &amp; Q=0.
 \end{cases}
 $$</p>
@@ -291,7 +291,7 @@ $$</p>
 <td>Annihilator of a set</td>
 </tr>
 <tr>
-<td>$\operatorname{ann}(\mathbb{R}\Pi_{\pm})=\mathbb{R}\Pi_{\mp}$</td>
+<td>$\operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},++})=\mathbb{R}\Pi_{\mathrm{id},--},\quad \operatorname{ann}(\mathbb{R}\Pi_{\mathrm{id},--})=\mathbb{R}\Pi_{\mathrm{id},++}$</td>
 <td>The two null lines annihilate one another</td>
 </tr>
 <tr>
@@ -303,8 +303,8 @@ $$</p>
 <td>The double annihilator on the ideals</td>
 </tr>
 <tr>
-<td>$Q_{\mathrm{id},\pm}=q\pm q'$</td>
-<td>Eigenvalues of $L_Q$, with eigenvectors $\Pi_{\pm}$</td>
+<td>$Q_{\pm}=q\pm q'$</td>
+<td>Eigenvalues of $L_Q$, with eigenvectors $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$</td>
 </tr>
 </tbody>
 </table></div>

@@ -138,7 +138,7 @@ $$</p>
 <p>$$
 \langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=0 .
 $$</p>
-<p>This is the <strong>biquaternion-norm cone</strong> of $\mathbb{B}_{\Psi}$, and it is exactly the cone of idempotents: a rank-one idempotent satisfies $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$, and conversely a Hermitian element of the cone with unit trace is a pure state. Normalising $S_0=1$, the cone is</p>
+<p>This is the <strong>biquaternion-norm cone</strong> of $\mathbb{B}_{\Psi}$, and it is exactly the cone of idempotents: a rank-one idempotent satisfies $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ and $\langle\tilde Q_{\mathrm{id}}\rangle_{\natural}=0$, and conversely a Hermitian element of the cone with unit trace is a pure state. Normalising $S_0=1$, the cone is</p>
 <p>$$
 S_1^2+S_2^2+S_3^2=1 ,
 $$</p>
@@ -161,7 +161,7 @@ $$</p>
 <p>$$
 \tilde{Ϛ}_{\Psi} \;\longmapsto\; \tilde\Pi_{\mathrm{id},\vec u}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},\vec u} = 2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},\vec u}\right)\tilde\Pi_{\mathrm{id},\vec u},
 $$</p>
-<p>which holds because a rank-one idempotent satisfies $\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}} = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}^{*})\tilde\Pi_{\mathrm{id}}$, the trace reading $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}})$ being the same number at normalisation, the star being inert and the unstarred trace real and non-negative. The result is Malus' law,</p>
+<p>which holds because a rank-one idempotent satisfies $\tilde Q_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde Q_{\mathrm{id}} = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_{\mathrm{id}}^{*})\tilde Q_{\mathrm{id}}$, the trace reading $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_{\mathrm{id}}^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_{\mathrm{id}})$ being the same number at normalisation, the star being inert and the unstarred trace real and non-negative. The result is Malus' law,</p>
 <p>$$
 2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},\vec u}\right) = \tfrac12\left(S_0 + \vec u\cdot\vec S\right),
 $$</p>
@@ -281,7 +281,7 @@ $$</p>
 <p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
 <h3 id="the-peirce-basis">The Peirce Basis</h3>
 <p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
 <p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="summary">Summary</h2>
 <p>Pancharatnam's phase is the classical optical geometric phase, and in the biquaternion algebra it is the holonomy of the natural connection on the biquaternion-norm cone of the Hermitian sector.</p>

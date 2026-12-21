@@ -125,14 +125,14 @@ $$</p>
 <p>Relative to the decomposition $\mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-$, every matrix has a block form</p>
 <p>$$
 A=\begin{pmatrix}
-A_{\mathrm{id},+}&amp;A_{\mathrm{nil},+}\\
-A_{\mathrm{nil},-}&amp;A_{\mathrm{id},-}
+A_{++}&amp;A_{+-}\\
+A_{-+}&amp;A_{--}
 \end{pmatrix},
 \qquad
-A_{\mathrm{id},+}\in M_2(\mathbb{C}),\quad
-A_{\mathrm{id},-}\in M_2(\mathbb{C}),
+A_{++}\in M_2(\mathbb{C}),\quad
+A_{--}\in M_2(\mathbb{C}),
 $$</p>
-<p>with $A_{\mathrm{nil},+}:\mathbb{C}^2_-\to\mathbb{C}^2_+$ and $A_{\mathrm{nil},-}:\mathbb{C}^2_+\to\mathbb{C}^2_-$. Define the four <strong>graded corners</strong></p>
+<p>with $A_{+-}:\mathbb{C}^2_-\to\mathbb{C}^2_+$ and $A_{-+}:\mathbb{C}^2_+\to\mathbb{C}^2_-$. Define the four <strong>graded corners</strong></p>
 <p>$$
 \mathcal{A}=P_+M_4P_+,\qquad
 \mathcal{B}=P_+M_4P_-,\qquad
@@ -180,13 +180,13 @@ $$</p>
 <p>is the <strong>mass block</strong>. It is four-dimensional, and its elements are the maps from the right gradedity to the left gradedity. The opposite corner $\mathcal{C}$ is the conjugate mass block. The two together are the off-diagonal part of the algebra, of dimension $8$. The mass block is the subject of <em>The Mass Block and Its Polar Decomposition of $M_4(\mathbb{C})$</em>.</p>
 <p><strong>The traces.</strong> The trace of $A$ is the sum of the traces of the diagonal blocks:</p>
 <p>$$
-\operatorname{tr}A=\operatorname{tr}A_{\mathrm{id},+}+\operatorname{tr}A_{\mathrm{id},-}.
+\operatorname{tr}A=\operatorname{tr}A_{++}+\operatorname{tr}A_{--}.
 $$</p>
 <p>The off-diagonal blocks are traceless as blocks: they contribute nothing to the trace. The determinant is the determinant of the full $4\times4$ block matrix; on an invertible $A$ the Schur complement formula gives</p>
 <p>$$
-\det A=\det(A_{\mathrm{id},+}-A_{\mathrm{nil},+}A_{\mathrm{id},-}^{-1}A_{\mathrm{nil},-})\det A_{\mathrm{id},-}.
+\det A=\det(A_{++}-A_{+-}A_{--}^{-1}A_{-+})\det A_{--}.
 $$</p>
-<p>The formula shows that the mass block enters the determinant through the combination $A_{\mathrm{nil},+}A_{\mathrm{id},-}^{-1}A_{\mathrm{nil},-}$.</p>
+<p>The formula shows that the mass block enters the determinant through the combination $A_{+-}A_{--}^{-1}A_{-+}$.</p>
 <h2 id="the-even-and-odd-parts">The Even and Odd Parts</h2>
 <p><strong>The grading involution acts on the algebra by conjugation.</strong> Let</p>
 <p>$$
@@ -212,11 +212,11 @@ M_4^{-}=\mathcal{B}\oplus\mathcal{C},
 $$</p>
 <p><strong>Proof.</strong> Write $X$ in block form. The condition $\Gamma X=X\Gamma$ with $\Gamma=\operatorname{diag}(I_2,-I_2)$ reads</p>
 <p>$$
-\begin{pmatrix}X_{\mathrm{id},+}&amp;-X_{\mathrm{nil},+}\\-X_{\mathrm{nil},-}&amp;X_{\mathrm{id},-}\end{pmatrix}
+\begin{pmatrix}X_{++}&amp;-X_{+-}\\-X_{-+}&amp;X_{--}\end{pmatrix}
 =
-\begin{pmatrix}X_{\mathrm{id},+}&amp;X_{\mathrm{nil},+}\\X_{\mathrm{nil},-}&amp;X_{\mathrm{id},-}\end{pmatrix},
+\begin{pmatrix}X_{++}&amp;X_{+-}\\X_{-+}&amp;X_{--}\end{pmatrix},
 $$</p>
-<p>so $X_{\mathrm{nil},+}=X_{\mathrm{nil},-}=0$. The condition $\Gamma X=-X\Gamma$ gives $X_{\mathrm{id},+}=X_{\mathrm{id},-}=0$.</p>
+<p>so $X_{+-}=X_{-+}=0$. The condition $\Gamma X=-X\Gamma$ gives $X_{++}=X_{--}=0$.</p>
 <p><strong>The relation to the $\mathbb{Z}/4$ grading.</strong> Recall</p>
 <p>$$
 M_4=\mathcal{M}^{(0)}\oplus\mathcal{M}^{(1)}\oplus\mathcal{M}^{(2)}\oplus\mathcal{M}^{(3)},

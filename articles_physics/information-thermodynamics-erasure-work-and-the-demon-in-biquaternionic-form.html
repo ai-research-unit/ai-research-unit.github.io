@@ -128,7 +128,7 @@ In the matrix image this is the rank-two completely positive map whose Kraus ope
 <h2 id="the-szilard-cycle-and-the-information-ledger">The Szilard Cycle and the Information Ledger</h2>
 <p>The Szilard engine is the finite-dimensional demonstration that information can be converted into work without violating the second law. A particle occupies one of two cells; the cell label is a classical bit, represented in the informational sector by a diagonal state in a pointer basis,
 $$
-\tilde\rho_G=p_+\widetilde\Pi_{\mathrm{id},+}+p_-\widetilde\Pi_{\mathrm{id},-}.
+\tilde\rho_G=p_+\widetilde\Pi_{\mathrm{id},++}+p_-\widetilde\Pi_{\mathrm{id},--}.
 $$
 A measurement correlates the particle's cell with a memory $X$. In the ideal case the joint state is classically correlated with one bit of mutual information,
 $$
@@ -251,9 +251,9 @@ where the bracket is the mutual information $I(S:M)$ for a classical memory and 
 </tbody>
 </table></div>
 <p>At $r=0$ the state is maximally mixed and the cost is the full one-bit value; at $r=1$ the state is pure and no reset cost is required. The values are symmetric under $r\mapsto-r$ and match the Shannon expression; the table is the direct numerical check of $S(\tilde\rho)=h((1+r)/2)$.</p>
-<p><strong>Erasure of a thermal qubit.</strong> Take $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$, $S=0.562335$ nats. Erasing to the ground state $\widetilde\Pi_{\mathrm{id},+}$ has free-energy cost
+<p><strong>Erasure of a thermal qubit.</strong> Take $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},--}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$, $S=0.562335$ nats. Erasing to the ground state $\widetilde\Pi_{\mathrm{id},++}$ has free-energy cost
 $$
-F_\beta(\widetilde\Pi_{\mathrm{id},+})-F_\beta(\tilde\rho_\beta)
+F_\beta(\widetilde\Pi_{\mathrm{id},++})-F_\beta(\tilde\rho_\beta)
 =0-\bigl(\omega/4-\beta^{-1}0.562335\bigr)
 =0.26198\,\omega.
 $$
@@ -315,7 +315,7 @@ where $W_{\mathrm{rev}}=F_\beta(\tilde\sigma)-F_\beta(\tilde\rho)$ is the revers
 <p><strong>What the entropy production does not determine.</strong> The relative entropy gives the minimal total entropy production for a given initial and final state; it does not determine how the production is distributed among the system, the bath and the measurement apparatus. The biquaternion state has sectors for the material and informational components, and the distribution of entropy among them is a dynamical question, not a state-function question. The field-level thermodynamic articles treat the local heat and entropy currents; the finite-dimensional formula fixes the total and leaves the split to the model. This is the correct division: the state-function inequality is universal, while the dynamics that realises it is model-dependent.</p>
 <h2 id="summary-of-finite-dimensional-checks">Summary of Finite-Dimensional Checks</h2>
 <ul>
-<li>Two-level system: $\tilde\rho_\beta$ populations $(1+e^{-\beta\omega})^{-1}$ and $e^{-\beta\omega}(1+e^{-\beta\omega})^{-1}$; the erasure cost from $\tilde\rho_\beta$ to the ground state is the free-energy difference $F_\beta(\widetilde\Pi_{\mathrm{id},+})-F_\beta(\tilde\rho_\beta)$. At $\beta\omega=\log3$ this is $0.26198\,\omega$; in a degenerate Hamiltonian it reduces to the entropy-only value $\beta^{-1}S(\tilde\rho_\beta)=0.51198\,\omega$.</li>
+<li>Two-level system: $\tilde\rho_\beta$ populations $(1+e^{-\beta\omega})^{-1}$ and $e^{-\beta\omega}(1+e^{-\beta\omega})^{-1}$; the erasure cost from $\tilde\rho_\beta$ to the ground state is the free-energy difference $F_\beta(\widetilde\Pi_{\mathrm{id},++})-F_\beta(\tilde\rho_\beta)$. At $\beta\omega=\log3$ this is $0.26198\,\omega$; in a degenerate Hamiltonian it reduces to the entropy-only value $\beta^{-1}S(\tilde\rho_\beta)=0.51198\,\omega$.</li>
 <li>Maximally mixed qubit in a degenerate Hamiltonian: $W_{\mathrm{erase}}=\beta^{-1}\ln2$.</li>
 <li>Szilard with a maximally correlated bit and a classical reset: $I(X:S)=\ln2$ and the extractable work is $\beta^{-1}\ln2$, saturated by the ideal protocol; the subsequent ideal erasure costs the same and gives zero net work.</li>
 <li>A noisy record with error $e$ yields $I=\ln2-H_2(e)$ and a strictly negative net-work bound whenever $e&gt;0$.</li>

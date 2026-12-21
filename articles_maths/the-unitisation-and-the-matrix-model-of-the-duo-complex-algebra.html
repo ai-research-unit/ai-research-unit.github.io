@@ -86,19 +86,19 @@ T_2(\mathbb{C})=\left\{\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}:
 $$
 by
 $$
-\Pi_{\mathrm{id}}\longmapsto\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\qquad
-\Pi_{\mathrm{nil}}\longmapsto\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix},\qquad
+Q_{\mathrm{id}}\longmapsto\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\qquad
+Q_{\mathrm{nil}}\longmapsto\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix},\qquad
 1\longmapsto\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}.
 $$</p>
-<p><em>Proof.</em> The three matrices are linearly independent and satisfy the relations of $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}},1$; the lower triangular matrices have dimension three, so the span is all of $T_2(\mathbb{C})$. ∎</p>
-<p><strong>The upper triangular form.</strong> Swapping the two matrix coordinates conjugates $T_2(\mathbb{C})$ into the usual upper triangular matrices; the swap is the matrix $S=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ and $M\mapsto SMS^{-1}$. The lower triangular convention is the one that keeps $\Pi_{\mathrm{nil}}=E_{21}$ in companion position.</p>
+<p><em>Proof.</em> The three matrices are linearly independent and satisfy the relations of $Q_{\mathrm{id}},Q_{\mathrm{nil}},1$; the lower triangular matrices have dimension three, so the span is all of $T_2(\mathbb{C})$. ∎</p>
+<p><strong>The upper triangular form.</strong> Swapping the two matrix coordinates conjugates $T_2(\mathbb{C})$ into the usual upper triangular matrices; the swap is the matrix $S=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ and $M\mapsto SMS^{-1}$. The lower triangular convention is the one that keeps $Q_{\mathrm{nil}}=E_{21}$ in companion position.</p>
 <p><strong>The elements of the unitisation.</strong> An element is written
 $$
-Q+\lambda 1,\qquad Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}},
+Q+\lambda 1,\qquad Q=Q_+Q_{\mathrm{id}}+Q_-Q_{\mathrm{nil}},
 $$
 and in the triangular model it is the matrix
 $$
-\begin{pmatrix}Q_{\mathrm{id}}+\lambda&amp;0\\ Q_{\mathrm{nil}}&amp;\lambda\end{pmatrix}.
+\begin{pmatrix}Q_++\lambda&amp;0\\ Q_-&amp;\lambda\end{pmatrix}.
 $$</p>
 <h2 id="the-group-of-units-of-the-unitisation">The Group of Units of the Unitisation</h2>
 <p><strong>An element of $T_2(\mathbb{C})$ is invertible if and only if its two diagonal entries are nonzero.</strong></p>
@@ -117,9 +117,9 @@ a three-complex-dimensional solvable Lie group, the Borel subgroup of $\mathrm{G
 <p><strong>The algebra itself is the column algebra in $M_2(\mathbb{C})$.</strong></p>
 <p><strong>Theorem (the matrix model).</strong> The map
 $$
-Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}
+Q=Q_+Q_{\mathrm{id}}+Q_-Q_{\mathrm{nil}}
 \longmapsto
-\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}
+\begin{pmatrix}Q_+&amp;0\\ Q_-&amp;0\end{pmatrix}
 $$
 is an injective algebra homomorphism from $\mathcal{D}$ onto the subalgebra of $M_2(\mathbb{C})$ of matrices whose second column is zero (equivalently, whose only possibly nonzero column is the first).</p>
 <p><em>Proof.</em> The two matrices
@@ -127,45 +127,45 @@ $$
 \begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\qquad
 \begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix}
 $$
-satisfy the defining relations of $\Pi_{\mathrm{id}}$ and $\Pi_{\mathrm{nil}}$, and they are linearly independent; the product of two matrices of the displayed shape is
+satisfy the defining relations of $Q_{\mathrm{id}}$ and $Q_{\mathrm{nil}}$, and they are linearly independent; the product of two matrices of the displayed shape is
 $$
-\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}
-\begin{pmatrix}R_{\mathrm{id}}&amp;0\\ R_{\mathrm{nil}}&amp;0\end{pmatrix}
-=\begin{pmatrix}Q_{\mathrm{id}}R_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}R_{\mathrm{id}}&amp;0\end{pmatrix},
+\begin{pmatrix}Q_+&amp;0\\ Q_-&amp;0\end{pmatrix}
+\begin{pmatrix}R_+&amp;0\\ R_-&amp;0\end{pmatrix}
+=\begin{pmatrix}Q_+R_+&amp;0\\ Q_-R_+&amp;0\end{pmatrix},
 $$
 which agrees with the product formula. ∎</p>
 <p><strong>The matrices of the basis elements.</strong> In the matrix model,
 $$
-\Pi_{\mathrm{id}}=E_{11},\qquad \Pi_{\mathrm{nil}}=E_{21},
+Q_{\mathrm{id}}=E_{11},\qquad Q_{\mathrm{nil}}=E_{21},
 $$
-where $E_{jk}$ is the matrix unit. The right identity $\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$ is
+where $E_{jk}$ is the matrix unit. The right identity $Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}}$ is
 $$
 \begin{pmatrix}1&amp;0\\ \lambda&amp;0\end{pmatrix}.
 $$</p>
 <h2 id="the-regular-representation">The Regular Representation</h2>
 <p><strong>Left multiplication by $Q$ is a rank-one matrix in the Peirce basis.</strong></p>
-<p><strong>Theorem (the left regular representation).</strong> In the basis $(\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$, the left multiplication $L_Q:R\mapsto QR$ has the matrix
+<p><strong>Theorem (the left regular representation).</strong> In the basis $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$, the left multiplication $L_Q:R\mapsto QR$ has the matrix
 $$
-L_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix},
+L_Q=\begin{pmatrix}Q_+&amp;0\\ Q_-&amp;0\end{pmatrix},
 $$
 and the right multiplication $R_Q:R\mapsto RQ$ has the matrix
 $$
-R_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\0&amp;Q_{\mathrm{id}}\end{pmatrix}=Q_{\mathrm{id}}I_2.
+R_Q=\begin{pmatrix}Q_+&amp;0\\0&amp;Q_+\end{pmatrix}=Q_+I_2.
 $$</p>
-<p><em>Proof.</em> The left multiplication is $L_Q(R)=R_{\mathrm{id}}Q$, so $L_Q(\Pi_{\mathrm{id}})=Q$ and $L_Q(\Pi_{\mathrm{nil}})=0$; the columns are $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$ and $(0,0)$. The right multiplication is $R_Q(R)=RQ=Q_{\mathrm{id}}R$, hence the scalar matrix. ∎</p>
-<p><strong>The two representations agree with the matrix model.</strong> The matrix of $L_Q$ is precisely the matrix assigned to $Q$ in the matrix model; the right regular representation is the scalar action of the character $\chi(Q)=Q_{\mathrm{id}}$.</p>
+<p><em>Proof.</em> The left multiplication is $L_Q(R)=R_+Q$, so $L_Q(Q_{\mathrm{id}})=Q$ and $L_Q(Q_{\mathrm{nil}})=0$; the columns are $(Q_+,Q_-)$ and $(0,0)$. The right multiplication is $R_Q(R)=RQ=Q_+R$, hence the scalar matrix. ∎</p>
+<p><strong>The two representations agree with the matrix model.</strong> The matrix of $L_Q$ is precisely the matrix assigned to $Q$ in the matrix model; the right regular representation is the scalar action of the character $\chi(Q)=Q_+$.</p>
 <h2 id="the-trace-and-the-determinant-of-the-left-multiplication">The Trace and the Determinant of the Left Multiplication</h2>
-<p><strong>The left multiplication is rank one; its trace is $Q_{\mathrm{id}}$ and its determinant is zero.</strong></p>
+<p><strong>The left multiplication is rank one; its trace is $Q_+$ and its determinant is zero.</strong></p>
 <p><strong>Proposition.</strong> For every $Q\in\mathcal{D}$,
 $$
-\operatorname{tr}L_Q=Q_{\mathrm{id}},\qquad
+\operatorname{tr}L_Q=Q_+,\qquad
 \det L_Q=0,\qquad
 \operatorname{rank}L_Q=\begin{cases}1,&amp;Q\neq0,\\0,&amp;Q=0.\end{cases}
 $$
-The characteristic polynomial of $L_Q$ is $t(t-Q_{\mathrm{id}})$.</p>
-<p><em>Proof.</em> The matrix of $L_Q$ is upper triangular with diagonal $Q_{\mathrm{id}},0$; the rank is one for $Q\neq0$ because the first column is $Q$ and the second is zero. ∎</p>
+The characteristic polynomial of $L_Q$ is $t(t-Q_+)$.</p>
+<p><em>Proof.</em> The matrix of $L_Q$ is upper triangular with diagonal $Q_+,0$; the rank is one for $Q\neq0$ because the first column is $Q$ and the second is zero. ∎</p>
 <h2 id="summary">Summary</h2>
-<p>The unitisation of the duo-complex algebra is the lower triangular matrix algebra $T_2(\mathbb{C})$, into which $\mathcal{D}$ embeds as the matrices with only the first column nonzero. The basis is $\Pi_{\mathrm{id}}\leftrightarrow E_{11}$ and $\Pi_{\mathrm{nil}}\leftrightarrow E_{21}$, and an element $Q+\lambda1$ is the matrix $\begin{pmatrix}Q_{\mathrm{id}}+\lambda&amp;0\\ Q_{\mathrm{nil}}&amp;\lambda\end{pmatrix}$. The group of units of the unitisation is the Borel subgroup of lower triangular invertible matrices, of complex dimension three. The left regular representation is $L_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}$, the right regular representation is $R_Q=Q_{\mathrm{id}}I_2$, and $\operatorname{tr}L_Q=Q_{\mathrm{id}}$, $\det L_Q=0$.</p>
+<p>The unitisation of the duo-complex algebra is the lower triangular matrix algebra $T_2(\mathbb{C})$, into which $\mathcal{D}$ embeds as the matrices with only the first column nonzero. The basis is $Q_{\mathrm{id}}\leftrightarrow E_{11}$ and $Q_{\mathrm{nil}}\leftrightarrow E_{21}$, and an element $Q+\lambda1$ is the matrix $\begin{pmatrix}Q_++\lambda&amp;0\\ Q_-&amp;\lambda\end{pmatrix}$. The group of units of the unitisation is the Borel subgroup of lower triangular invertible matrices, of complex dimension three. The left regular representation is $L_Q=\begin{pmatrix}Q_+&amp;0\\ Q_-&amp;0\end{pmatrix}$, the right regular representation is $R_Q=Q_+I_2$, and $\operatorname{tr}L_Q=Q_+$, $\det L_Q=0$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -180,11 +180,11 @@ The characteristic polynomial of $L_Q$ is $t(t-Q_{\mathrm{id}})$.</p>
 <td>the unitisation, the lower triangular $2\times2$ matrices</td>
 </tr>
 <tr>
-<td>$\Pi_{\mathrm{id}}=E_{11}$, $\Pi_{\mathrm{nil}}=E_{21}$</td>
+<td>$Q_{\mathrm{id}}=E_{11}$, $Q_{\mathrm{nil}}=E_{21}$</td>
 <td>the basis in the matrix model</td>
 </tr>
 <tr>
-<td>$Q+\lambda1\mapsto\begin{pmatrix}Q_{\mathrm{id}}+\lambda&amp;0\\ Q_{\mathrm{nil}}&amp;\lambda\end{pmatrix}$</td>
+<td>$Q+\lambda1\mapsto\begin{pmatrix}Q_++\lambda&amp;0\\ Q_-&amp;\lambda\end{pmatrix}$</td>
 <td>the element in the unitisation</td>
 </tr>
 <tr>
@@ -192,15 +192,15 @@ The characteristic polynomial of $L_Q$ is $t(t-Q_{\mathrm{id}})$.</p>
 <td>the group of units, $\rho,\tau\in\mathbb{C}^{\times}$</td>
 </tr>
 <tr>
-<td>$L_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}$</td>
+<td>$L_Q=\begin{pmatrix}Q_+&amp;0\\ Q_-&amp;0\end{pmatrix}$</td>
 <td>the left regular representation</td>
 </tr>
 <tr>
-<td>$R_Q=Q_{\mathrm{id}}I_2$</td>
+<td>$R_Q=Q_+I_2$</td>
 <td>the right regular representation</td>
 </tr>
 <tr>
-<td>$\operatorname{tr}L_Q=Q_{\mathrm{id}}$, $\det L_Q=0$</td>
+<td>$\operatorname{tr}L_Q=Q_+$, $\det L_Q=0$</td>
 <td>the invariants of the left multiplication</td>
 </tr>
 </tbody>

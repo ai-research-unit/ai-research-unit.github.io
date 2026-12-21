@@ -129,6 +129,16 @@ $$</p>
 <p><strong>Definition.</strong> A <strong>$\mathbb{C}$-linear derivation</strong> of $\mathbb{B}$ is a $\mathbb{C}$-linear map $D : \mathbb{B} \to \mathbb{B}$ with $D(\tilde{Q}_2\tilde{Q}_4) = D(\tilde{Q}_2)\,\tilde{Q}_4 + \tilde{Q}_2\,D(\tilde{Q}_4)$ for all $\tilde{Q}_2, \tilde{Q}_4 \in \mathbb{B}$. The set of all such maps is a complex vector space, written $\mathrm{Der}_{\mathbb{C}}(\mathbb{B})$, and it is a Lie algebra under the commutator bracket $[D_1, D_2] = D_1 \circ D_2 - D_2 \circ D_1$.</p>
 <p>Every derivation satisfies $D(e_t) = 0$, since $D(e_t) = D(e_t e_t) = 2D(e_t)$.</p>
 <p><strong>Inner derivations.</strong> For each $\tilde Q_3 \in \mathbb{B}$ the map $\mathrm{ad}_{\tilde Q_3}(\tilde{Q}_2) = \tilde Q_3 \tilde{Q}_2 - \tilde{Q}_2 \tilde Q_3 = [\tilde Q_3, \tilde{Q}_2]$ is a $\mathbb{C}$-linear derivation, the <strong>inner derivation</strong> determined by $\tilde Q_3$; the Jacobi identity in the form $[[\tilde Q_3,\tilde{Q}_2],\tilde{Q}_4] + [\tilde{Q}_2,[\tilde Q_3,\tilde{Q}_4]] = [\tilde Q_3,[\tilde{Q}_2,\tilde{Q}_4]]$ is exactly the Leibniz rule for $\mathrm{ad}_{\tilde Q_3}$. The map $\mathrm{ad} : \mathbb{B} \to \mathrm{Der}_{\mathbb{C}}(\mathbb{B})$, $\tilde Q_3 \mapsto \mathrm{ad}_{\tilde Q_3}$, is $\mathbb{C}$-linear with kernel the centre, since $\mathrm{ad}_{\tilde Q_3} = 0$ says exactly that $\tilde Q_3$ commutes with everything: $\ker(\mathrm{ad}) = Z(\mathbb{B}) = \mathbb{B}_{C}$.</p>
+<p><strong>Theorem (nilpotency of the inner derivation).</strong> The inner derivation $\mathrm{ad}_{\tilde Q}$ is nilpotent exactly on the non-radial cone $\mathcal S=\{B^2=0\}$; it vanishes on the scalar line and is of index three off it.</p>
+<p><em>Proof.</em> The scalar part is central, so $\mathrm{ad}_{\tilde Q}=\mathrm{ad}_{\vec Q}$. Since $\vec Q^2=-B^2e_t$,</p>
+<p>$$
+\mathrm{ad}_{\vec Q}^{2}(\tilde X)=\vec Q^{2}\tilde X-2\vec Q\tilde X\vec Q+\tilde X\vec Q^{2}=-2B^{2}\tilde X-2\vec Q\tilde X\vec Q,
+$$</p>
+<p>and applying $\mathrm{ad}_{\vec Q}$ once more gives</p>
+<p>$$
+\mathrm{ad}_{\vec Q}^{3}(\tilde X)=-4B^{2}\,\mathrm{ad}_{\vec Q}(\tilde X).
+$$</p>
+<p>If $B^{2}=0$ then $\mathrm{ad}_{\vec Q}^{3}=0$, and it vanishes outright when $\vec Q=0$. If $B^{2}\neq0$ then $\vec Q\neq0$ and $\mathrm{ad}_{\vec Q}\neq0$; hence $\mathrm{ad}_{\vec Q}^{3}=-4B^{2}\,\mathrm{ad}_{\vec Q}\neq0$, so the derivation is not nilpotent. The index is three off the scalar line because $\mathrm{ad}_{\vec Q}^{2}\neq0$ there.</p>
 <p><strong>Every derivation is inner.</strong> For a central simple algebra over a field every derivation is inner. Hence $\mathrm{ad}$ is surjective and induces a $\mathbb{C}$-linear isomorphism</p>
 <p>$$
 \boxed{\;\mathrm{Der}_{\mathbb{C}}(\mathbb{B}) \cong \mathbb{B} / \mathbb{B}_{C}\;}.
@@ -155,7 +165,7 @@ $$</p>
 $$</p>
 <p>so $\{D_1, D_2, D_3\}$ is a complex basis of $\mathrm{Der}_{\mathbb{C}}(\mathbb{B})$. For instance $D_1(\vec e_y) = \tfrac{1}{2}(\vec e_x \vec e_y - \vec e_y \vec e_x) = \tfrac{1}{2}(\vec e_z + \vec e_z) = \vec e_z$, and $[D_1, D_2] = \tfrac{1}{4}\mathrm{ad}_{[\vec e_x,\vec e_y]} = \tfrac{1}{4}\mathrm{ad}_{2\vec e_z} = D_3$.</p>
 <p><strong>Derivations and automorphisms.</strong> The two structures are linked by the exponential: $\exp(t\,\mathrm{ad}_{\tilde Q_3})(\tilde{Q}_2) = \exp(t\tilde Q_3)\, \tilde{Q}_2\, \exp(-t\tilde Q_3)$ for $\tilde Q_3 \in \mathbb{B}$, $t \in \mathbb{R}$. The right-hand side is the inner automorphism determined by $\exp(t\tilde Q_3)$, so the Lie algebra of the automorphism group is the derivation algebra, $\mathrm{Lie}\,\mathrm{Aut}_{\mathbb{C}}(\mathbb{B}) = \mathrm{Der}_{\mathbb{C}}(\mathbb{B})$.</p>
-<h2 id="derivations-over-math271">Derivations over $\mathbb{R}$</h2>
+<h2 id="derivations-over-math286">Derivations over $\mathbb{R}$</h2>
 <p>Now the ground field is $\mathbb{R}$. An $\mathbb{R}$-linear derivation is required to satisfy the Leibniz rule but need not be $\mathbb{C}$-linear. At first sight this seems to allow a larger space, but in fact it does not.</p>
 <p><strong>Every real derivation is automatically $\mathbb{C}$-linear.</strong> Let $D$ be an $\mathbb{R}$-linear derivation. As in the automorphism case, $D$ maps the centre into itself: if $A$ is central, then for every $\tilde{Q}_2$,</p>
 <p>$$

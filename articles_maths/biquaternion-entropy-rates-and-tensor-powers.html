@@ -175,10 +175,10 @@ for every $m$, and the entropy rate is $0$. Nevertheless, a block of $2k+1$ cons
 <p><em>Proof.</em> Each Bell idempotent is a rank-one projection, and a product of rank-one projections is a rank-one projection; its entropy is zero. For the block, each Bell pair contributes $\ln2$ to the entropy of a region containing exactly one of its sites and $0$ if it contains both or neither. In a contiguous block of a chain of disjoint adjacent pairs, at most one pair is split, hence the block entropy is at most $\ln2$; it equals $\ln2$ precisely when the block starts or ends in the middle of a pair.</p>
 <p><strong>Reading.</strong> The total entropy rate is zero: the number of independent Bell pairs grows like $n/2$, but they are pure correlations and contribute no total entropy. The cut entropy, in contrast, can equal $\ln2$ at every split boundary, which is the discrete area-law bound of <em>Biquaternion Entropy Inequalities</em> with one crossing bond. The two rates are not in conflict: $S(\tilde\rho_{1\dots n})/n$ is the entropy of the whole state per site, while the cut entropy is the entropy of a block. The former is zero and the latter is $\ln2$ at the cut.</p>
 <h2 id="a-classical-markov-chain">A Classical Markov Chain</h2>
-<p>Take two Peirce projections $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$ at each site, and let $X_1,\dots,X_n$ be a stationary binary Markov chain represented by the diagonal register state
+<p>Take the two Peirce projections $\widetilde\Pi_{\mathrm{id},--},\widetilde\Pi_{\mathrm{id},++}$ at each site, and let $X_1,\dots,X_n$ be a stationary binary Markov chain represented by the diagonal register state
 $$
 \tilde\rho_n=\sum_{x_1,\dots,x_n}p(x_1,\dots,x_n)\,
- \widetilde\Pi_{\mathrm{id},x_1}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},x_n}.
+ \widetilde\Pi_{\mathrm{id},\sigma(x_1)}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},\sigma(x_n)},\qquad \sigma(0)=--,\quad \sigma(1)=++.
 $$
 The entropy is the classical Shannon entropy of the chain, and the marginal of the first $k$ symbols gives the block entropy.</p>
 <p><strong>Example (binary symmetric Markov chain).</strong> Suppose the transition matrix is

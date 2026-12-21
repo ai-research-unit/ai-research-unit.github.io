@@ -81,15 +81,15 @@
 <p><strong>Definition.</strong> A <strong>Hermitian module</strong> over $(\mathbb{C}_{\mathrm{spl}},\bar\cdot)$ is a finitely generated module $M$ with a map $\digamma_{\mathrm{hrm}}:M\times M\to\mathbb{C}_{\mathrm{spl}}$, linear in the first slot, conjugate-linear in the second, with $\digamma_{\mathrm{hrm}}(x,y)=\overline{\digamma_{\mathrm{hrm}}(y,x)}$.</p>
 <p>The form $H(A,C)=A\bar C$ on the ring as a module over itself is the basic example, and it is the one of <em>The Two Forms and the Two Algebraic Norms of the Split-Complex Space</em>.</p>
 <h3 id="the-conjugation-exchanges-the-two-components">The Conjugation Exchanges the Two Components</h3>
-<p><strong>Proposition.</strong> $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$; the conjugation exchanges the two components of every element, $Q_{\mathrm{id},+}\mapsto Q_{\mathrm{id},-}$.</p>
-<p><strong>Proof.</strong> $\bar j=-j$, so $\overline{\Pi_+}=\tfrac12(1-j)=\Pi_-$, and the conjugation is $\mathbb{R}$-linear and involutive.</p>
+<p><strong>Proposition.</strong> $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$ and $\overline{\Pi_{\mathrm{id},--}}=\Pi_{\mathrm{id},++}$; the conjugation exchanges the two components of every element, $Q_+\mapsto Q_-$.</p>
+<p><strong>Proof.</strong> $\bar j=-j$, so $\overline{\Pi_{\mathrm{id},++}}=\tfrac12(1-j)=\Pi_{\mathrm{id},--}$, and the conjugation is $\mathbb{R}$-linear and involutive.</p>
 <p>So the conjugation is not the identity on either component and does not act inside a component: it is the exchange. This is the fact that decides everything below, and it is where the product structure of the ring stops being a product of two independent halves.</p>
 <h3 id="a-module-is-a-pair-and-a-form-is-a-pairing">A Module Is a Pair and a Form Is a Pairing</h3>
 <p><strong>Theorem.</strong> A Hermitian form on $M=(V_+,V_-)$ is a real bilinear pairing $\beta:V_+\times V_-\to\mathbb{R}$, its two components being</p>
 <p>$$
 \digamma_{\mathrm{hrm}}{}_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \digamma_{\mathrm{hrm}}{}_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
 $$</p>
-<p><strong>Proof.</strong> Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}{}_-(x,y))$, so $\digamma_{\mathrm{hrm}}{}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}{}_+(x,y)=\digamma_{\mathrm{hrm}}{}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}{}_-$ as the transpose.</p>
+<p><strong>Proof.</strong> Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_{\mathrm{id},++}$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}{}_-(x,y))$, so $\digamma_{\mathrm{hrm}}{}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}{}_+(x,y)=\digamma_{\mathrm{hrm}}{}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}{}_-$ as the transpose.</p>
 <p>The form is therefore not a pair of forms on the two components but a single pairing between them. The description "a pair of real forms" names the pair $(\beta,\beta^{\mathsf T})$, and the two members of that pair are one datum.</p>
 <h2 id="the-form-as-one-real-matrix">The Form as One Real Matrix</h2>
 <h3 id="the-two-components-are-transposes">The Two Components Are Transposes</h3>
@@ -140,8 +140,8 @@ $$</p>
 <p>The naive column is what a product of two fields with the identity involution gives. The true column is what the exchange involution gives, and the exchange is forced: the conjugation of the algebra is $j\mapsto-j$, and it swaps the idempotents. A form over $\mathbb{C}_{\mathrm{spl}}$ does not see two independent real forms; it sees one real matrix.</p>
 <h2 id="the-hyperbolic-forms">The Hyperbolic Forms</h2>
 <h3 id="the-standard-form-is-metabolic">The Standard Form Is Metabolic</h3>
-<p><strong>Theorem.</strong> The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_+$ is totally isotropic and of real dimension one, half of the dimension two.</p>
-<p><strong>Proof.</strong> $H(\lambda\Pi_+,\mu\Pi_+)=\lambda\mu\Pi_+\Pi_-=0$, so $S_+$ is totally isotropic, and its real dimension is one, which is half of $2$.</p>
+<p><strong>Theorem.</strong> The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ is totally isotropic and of real dimension one, half of the dimension two.</p>
+<p><strong>Proof.</strong> $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $S_+$ is totally isotropic, and its real dimension is one, which is half of $2$.</p>
 <p>A <strong>metabolic</strong> form is one with a totally isotropic submodule of half the dimension; a <strong>hyperbolic</strong> form is one isometric to a sum of the standard forms. By the classification the two notions coincide here, and every non-degenerate form is hyperbolic.</p>
 <h3 id="every-form-is-a-sum-of-standard-ones">Every Form Is a Sum of Standard Ones</h3>
 <p><strong>Theorem.</strong> Every non-degenerate Hermitian module of rank $n$ is isometric to the orthogonal sum of $n$ copies of the standard form.</p>
@@ -200,7 +200,7 @@ $$</p>
 <td>The realified inertia of every non-degenerate form</td>
 </tr>
 <tr>
-<td>$S_+=\mathbb{R}\Pi_+$</td>
+<td>$S_+=\mathbb{R}\Pi_{\mathrm{id},++}$</td>
 <td>A Lagrangian, the isotropic submodule</td>
 </tr>
 <tr>

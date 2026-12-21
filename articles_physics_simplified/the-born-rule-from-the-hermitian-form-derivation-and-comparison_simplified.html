@@ -76,7 +76,7 @@
 
 
 <p><strong>Claim.</strong> In the informational sector $\mathbb{B}_\Psi$ the state and the observable are both Hermitian elements, and the Born weight is their normalised Hermitian pairing, $p=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi)=h_t+\vec s_\Psi\cdot\vec h_\Psi$. Reality, positivity, normalisation and the spectral law follow from the positive cone, the form and the idempotents; the identification of the numbers with observed frequencies remains empirical.</p>
-<p><strong>Symbols:</strong> $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ the state, $\lvert\vec s_\Psi\rvert\le1$; $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ the observable; $\widetilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ the sharp idempotents; $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ the Hermitian form; $2\,\mathrm{Sc}$ the matrix trace in the $\mathsf M_2(\mathbb C)$ image.</p>
+<p><strong>Symbols:</strong> $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ the state, $\lvert\vec s_\Psi\rvert\le1$; $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ the observable; $\widetilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \widetilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$ the sharp idempotents; $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ the Hermitian form; $2\,\mathrm{Sc}$ the matrix trace in the $\mathsf M_2(\mathbb C)$ image.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-one-pairing-for-two-elements">1. One pairing for two elements</h3>
 <p>On $\mathbb B_\Psi$ the star is inert, so the Hermitian form becomes the Euclidean pairing $\mathrm{Sc}(\tilde A\tilde B)=a_tb_t+\vec a\cdot\vec b$. The state is normalised by $\mathrm{Sc}(\tilde\varrho_\Psi)=\tfrac12$, equivalently $\langle\tilde\varrho_\Psi,e_t\rangle_{*}=\tfrac12$. The positive functional is $2\,\mathrm{Sc}$; the quaternionic norm $N(\tilde Q)=\tilde Q\tilde Q^\natural$ is indefinite of inertia $(1,3)$ and is not the probability norm.</p>
@@ -88,14 +88,19 @@ p(\tilde E_\Psi)=\frac{\langle\tilde\varrho_\Psi,\tilde E_\Psi\rangle_{*}}{\lang
 $$
 It is real because the scalar part is cyclic on Hermitian elements; non-negative because $2\,\mathrm{Sc}$ is the matrix trace and both images are positive; normalised because $2\,\mathrm{Sc}(\tilde\varrho_\Psi)=1$; additive over a POVM because the scalar part is linear.</p>
 <h3 id="3-the-spectral-law">3. The spectral law</h3>
-<p>With $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ and $\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$, the idempotents $\widetilde\Pi_{\mathrm{id},\pm}(\vec u)$ give
+<p>With $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ and $\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$, the idempotents $\widetilde\Pi_{\mathrm{id},++}(\vec u),\quad \widetilde\Pi_{\mathrm{id},--}(\vec u)$ give
 $$
-p_\pm=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},\pm}(\vec u)\bigr)
-=\tfrac12(1\pm\vec u\cdot\vec s_\Psi),
+p_+=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},++}(\vec u)\bigr)
+=\tfrac12(1+\vec u\cdot\vec s_\Psi),
+\qquad
+p_+\eta_++p_-\eta_-=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi).
+,\qquad 
+p_-=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},--}(\vec u)\bigr)
+=\tfrac12(1-\vec u\cdot\vec s_\Psi),
 \qquad
 p_+\eta_++p_-\eta_-=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi).
 $$
-For a pure state $\widetilde\Pi(\vec s)$ the pure-state overlap is $\tfrac12(1+\vec s\cdot\vec u)$; in the matrix image it is the squared modulus of the Hilbert-space overlap, with the overall phase cancelling between idempotents.</p>
+For a pure state $\widetilde Q_{\Psi,\mathrm{id}}(\vec s)$ the pure-state overlap is $\tfrac12(1+\vec s\cdot\vec u)$; in the matrix image it is the squared modulus of the Hilbert-space overlap, with the overall phase cancelling between idempotents.</p>
 <h3 id="4-comparison-with-the-hilbert-space-rule">4. Comparison with the Hilbert-space rule</h3>
 <p>Under the $*$-isomorphism $\mathbb B\cong\mathsf M_2(\mathbb C)$ the formula is $\operatorname{Tr}(\varrho E)$. The structural differences are that the state is an element rather than a vector ray, the observable is an element of the same sector, the pairing is the algebra's Hermitian form, and the central phase has already disappeared before the weight is formed. The empirical bridge from weights to frequencies is still a postulate, in both frameworks.</p>
 <h2 id="worked-check">Worked Check</h2>

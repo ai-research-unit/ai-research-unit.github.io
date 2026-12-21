@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-peirce-decomposition-of-the-reduced-biquaternion-algebra"><strong>The Peirce Decomposition of the Reduced Biquaternion Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is commutative, associative and unital, of complex dimension $2$, with basis $1,\vec u_{\mathrm r}$ and $(i\vec u_{\mathrm r})^{2}=+1$. Its two idempotents $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ are complete, orthogonal and central, and the Peirce decomposition relative to them is diagonal: the algebra is the sum of the two lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$, and the two mixed components vanish.</p>
+<p>The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is commutative, associative and unital, of complex dimension $2$, with basis $1,\vec u_{\mathrm r}$ and $(i\vec u_{\mathrm r})^{2}=+1$. Its two idempotents $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$ are complete, orthogonal and central, and the Peirce decomposition relative to them is diagonal: the algebra is the sum of the two lines $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$, and the two mixed components vanish.</p>
 <p>This is the degenerate case of the Peirce construction. The mixed components vanish because the idempotents are central, exactly as in the split-complex algebra. The article states the decomposition, the multiplication table and the root of $1$ that produces the family. The basis and the spinors are <em>The Peirce Basis of the Reduced Biquaternion Algebra</em> and <em>Spinors as Peirce Coordinates in the Reduced Biquaternion Algebra</em>.</p>
 <h2 id="the-algebra-and-the-family">The Algebra and the Family</h2>
 <p><strong>The algebra.</strong> Over $\mathbb{C}$,</p>
@@ -87,18 +87,18 @@ $$</p>
 <p>The algebra is commutative, associative and unital, with unit $1$. Over $\mathbb{R}$ it has dimension $4$; over $\mathbb{C}$ it has dimension $2$. The scalar field of the Peirce decomposition is $\mathbb{C}$.</p>
 <p><strong>The family.</strong> Set</p>
 <p>$$
-\Pi_{\mathrm{id},+}=\frac{1+i\vec u_{\mathrm r}}{2},\qquad \Pi_{\mathrm{id},-}=\frac{1-i\vec u_{\mathrm r}}{2}.
+\Pi_{\mathrm{id},++}=\frac{1+i\vec u_{\mathrm r}}{2},\qquad \Pi_{\mathrm{id},--}=\frac{1-i\vec u_{\mathrm r}}{2}.
 $$</p>
 <p>Then</p>
 <p>$$
-\Pi_{\mathrm{id},+}^{2}=\Pi_{\mathrm{id},+},\qquad \Pi_{\mathrm{id},-}^{2}=\Pi_{\mathrm{id},-},\qquad \Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0,\qquad \Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1 .
+\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++},\qquad \Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0,\qquad \Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1 .
 $$</p>
 <p>The family is complete, orthogonal and idempotent. It is central, because $i\vec u_{\mathrm r}$ commutes with $i$ and with every element.</p>
 <p><strong>The coordinates in the family.</strong> Every element has the unique expansion</p>
 <p>$$
-\breve Q=\breve Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+\breve Q_{\mathrm{id},-}\Pi_{\mathrm{id},-},\qquad \breve Q_{\mathrm{id},\pm}=u\pm v .
+\breve Q=\breve Q_+\Pi_{\mathrm{id},++}+\breve Q_-\Pi_{\mathrm{id},--},\qquad \breve Q_{\pm}=u\pm v .
 $$</p>
-<p>The map $\breve Q\mapsto(\breve Q_{\mathrm{id},+},\breve Q_{\mathrm{id},-})$ is an isomorphism of $\mathbb{C}$-algebras from $\mathbb{B}_{\mathrm{red}}$ to $\mathbb{C}\times\mathbb{C}$.</p>
+<p>The map $\breve Q\mapsto(\breve Q_+,\breve Q_-)$ is an isomorphism of $\mathbb{C}$-algebras from $\mathbb{B}_{\mathrm{red}}$ to $\mathbb{C}\times\mathbb{C}$.</p>
 <h2 id="the-peirce-lines">The Peirce Lines</h2>
 <p><strong>Definition.</strong> For $\sigma,\tau\in\{+,-\}$ the Peirce line is</p>
 <p>$$
@@ -106,17 +106,17 @@ $$</p>
 $$</p>
 <p><strong>Proposition.</strong> The two diagonal lines are one-dimensional over $\mathbb{C}$, the two mixed lines are zero, and</p>
 <p>$$
-\mathbb{B}_{\mathrm{red}}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}.
+\mathbb{B}_{\mathrm{red}}=\mathbb{B}_{++}\oplus\mathbb{B}_{--}.
 $$</p>
 <p><strong>Proof.</strong> Since $\Pi_{\mathrm{id},\sigma}$ is central,</p>
 <p>$$
 \mathbb{B}_{\sigma\tau}=\Pi_{\mathrm{id},\sigma}\Pi_{\mathrm{id},\tau}\mathbb{B}_{\mathrm{red}}=\delta_{\sigma\tau}\,\Pi_{\mathrm{id},\sigma}\mathbb{B}_{\mathrm{red}}.
 $$</p>
-<p>So $\mathbb{B}_{\mathrm{nil},+}=\mathbb{B}_{\mathrm{nil},-}=0$, and</p>
+<p>So $\mathbb{B}_{+-}=\mathbb{B}_{-+}=0$, and</p>
 <p>$$
-\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\Pi_{\mathrm{id},+},\qquad \mathbb{B}_{\mathrm{id},-}=\mathbb{C}\Pi_{\mathrm{id},-},
+\mathbb{B}_{++}=\mathbb{C}\Pi_{\mathrm{id},++},\qquad \mathbb{B}_{--}=\mathbb{C}\Pi_{\mathrm{id},--},
 $$</p>
-<p>each of complex dimension one. The two lines sum to the algebra because $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$, and their intersection is zero because $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$.</p>
+<p>each of complex dimension one. The two lines sum to the algebra because $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$, and their intersection is zero because $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$.</p>
 <p><strong>The diagonal is canonical.</strong> Each diagonal line is spanned by its idempotent, and the idempotent is determined by the family. There is no off-diagonal line and no off-diagonal element to choose.</p>
 <h2 id="the-multiplication-rule">The Multiplication Rule</h2>
 <p>The general rule gives, for $\sigma,\tau,\mu,\nu\in\{+,-\}$,</p>
@@ -125,14 +125,14 @@ $$</p>
 $$</p>
 <p>In this algebra the only nonzero lines are the diagonal ones, so the table reduces to</p>
 <p>$$
-\mathbb{B}_{\mathrm{id},+}\mathbb{B}_{\mathrm{id},+}\subseteq\mathbb{B}_{\mathrm{id},+},\qquad
-\mathbb{B}_{\mathrm{id},-}\mathbb{B}_{\mathrm{id},-}\subseteq\mathbb{B}_{\mathrm{id},-},\qquad
-\mathbb{B}_{\mathrm{id},+}\mathbb{B}_{\mathrm{id},-}=0,\qquad
-\mathbb{B}_{\mathrm{id},-}\mathbb{B}_{\mathrm{id},+}=0.
+\mathbb{B}_{++}\mathbb{B}_{++}\subseteq\mathbb{B}_{++},\qquad
+\mathbb{B}_{--}\mathbb{B}_{--}\subseteq\mathbb{B}_{--},\qquad
+\mathbb{B}_{++}\mathbb{B}_{--}=0,\qquad
+\mathbb{B}_{--}\mathbb{B}_{++}=0.
 $$</p>
 <p>In coordinates the product is componentwise:</p>
 <p>$$
-(\breve Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+\breve Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})(\breve R_{+}\Pi_{\mathrm{id},+}+\breve R_{-}\Pi_{\mathrm{id},-})=(\breve Q_{\mathrm{id},+}\breve R_{+})\Pi_{\mathrm{id},+}+(\breve Q_{\mathrm{id},-}\breve R_{-})\Pi_{\mathrm{id},-}.
+(\breve Q_+\Pi_{\mathrm{id},++}+\breve Q_-\Pi_{\mathrm{id},--})(\breve R_{+}\Pi_{\mathrm{id},++}+\breve R_{-}\Pi_{\mathrm{id},--})=(\breve Q_+\breve R_{+})\Pi_{\mathrm{id},++}+(\breve Q_-\breve R_{-})\Pi_{\mathrm{id},--}.
 $$</p>
 <h2 id="the-root-of-math42">The Root of $1$</h2>
 <p><strong>Proposition.</strong> The roots of $x^{2}=1$ in $\mathbb{B}_{\mathrm{red}}$ are $1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}$.</p>
@@ -143,27 +143,31 @@ $$</p>
 <p>If $v=0$ then $u=\pm1$; if $u=0$ then $v=\pm1$. These are the four elements listed.</p>
 <p><strong>The family from the root.</strong> The nontrivial roots are $\pm i\vec u_{\mathrm r}$, and</p>
 <p>$$
-\Pi_{\mathrm{id},\pm}=\frac{1\pm i\vec u_{\mathrm r}}{2}.
+\Pi_{\mathrm{id},++}=\frac{1+ i\vec u_{\mathrm r}}{2}.
+,\qquad 
+\Pi_{\mathrm{id},--}=\frac{1- i\vec u_{\mathrm r}}{2}.
 $$</p>
-<p>The root $i\vec u_{\mathrm r}$ attaches $\Pi_{\mathrm{id},+}$ to $+1$ and $\Pi_{\mathrm{id},-}$ to $-1$; the root $-i\vec u_{\mathrm r}$ exchanges the labels and gives the same unordered family. The family is the spectral family of $i\vec u_{\mathrm r}$.</p>
-<p><strong>The root is not needed.</strong> The idempotents of $\mathbb{C}\times\mathbb{C}$ are $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, so the nontrivial complete orthogonal pairs are $(\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-})$ and $(\Pi_{\mathrm{id},-},\Pi_{\mathrm{id},+})$, the same unordered family. Every nontrivial root of $1$ produces it.</p>
+<p>The root $i\vec u_{\mathrm r}$ attaches $\Pi_{\mathrm{id},++}$ to $+1$ and $\Pi_{\mathrm{id},--}$ to $-1$; the root $-i\vec u_{\mathrm r}$ exchanges the labels and gives the same unordered family. The family is the spectral family of $i\vec u_{\mathrm r}$.</p>
+<p><strong>The root is not needed.</strong> The idempotents of $\mathbb{C}\times\mathbb{C}$ are $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, so the nontrivial complete orthogonal pairs are $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$ and $(\Pi_{\mathrm{id},--},\Pi_{\mathrm{id},++})$, the same unordered family. Every nontrivial root of $1$ produces it.</p>
 <h2 id="central-idempotents-and-the-product-decomposition">Central Idempotents and the Product Decomposition</h2>
-<p>Because $\Pi_{\mathrm{id},\pm}$ is central, the decomposition is a decomposition into two algebras, each with unit $\Pi_{\mathrm{id},\pm}$, and the algebra is the direct product</p>
+<p>Because $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ is central, the decomposition is a decomposition into two algebras, each with unit $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$, and the algebra is the direct product</p>
 <p>$$
-\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\Pi_{\mathrm{id},+}\times\mathbb{C}\Pi_{\mathrm{id},-},\qquad \breve Q\longmapsto(\breve Q_{\mathrm{id},+},\breve Q_{\mathrm{id},-}).
+\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\Pi_{\mathrm{id},++}\times\mathbb{C}\Pi_{\mathrm{id},--},\qquad \breve Q\longmapsto(\breve Q_+,\breve Q_-).
 $$</p>
-<p>This is the structural reason for the vanishing of the mixed lines: for central $\Pi_{\mathrm{id},+}$,</p>
+<p>This is the structural reason for the vanishing of the mixed lines: for central $\Pi_{\mathrm{id},++}$,</p>
 <p>$$
-\Pi_{\mathrm{id},+}\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},-}=\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}\mathbb{B}_{\mathrm{red}}=0.
+\Pi_{\mathrm{id},++}\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},--}=\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}\mathbb{B}_{\mathrm{red}}=0.
 $$</p>
 <p>The generator $i\vec u_{\mathrm r}$ is the difference of the two idempotents:</p>
 <p>$$
-i\vec u_{\mathrm r}=\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-},\qquad \Pi_{\mathrm{id},\pm}=\frac{1\pm i\vec u_{\mathrm r}}{2}.
+i\vec u_{\mathrm r}=\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},++}=\frac{1+ i\vec u_{\mathrm r}}{2}.
+,\qquad 
+i\vec u_{\mathrm r}=\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},--}=\frac{1- i\vec u_{\mathrm r}}{2}.
 $$</p>
 <h2 id="what-the-decomposition-does-not-give">What the Decomposition Does Not Give</h2>
 <p>The decomposition gives two lines, each spanned by its idempotent, and no mixed line. It gives no off-diagonal element to choose, no frame freedom, no coordinate mixing and no two-component spinor. The basis is canonical and the spinor is a single complex scalar; these are the degenerate forms of the two constructions, treated in the next two articles.</p>
 <h2 id="summary">Summary</h2>
-<p>The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^{2}+1)$, of complex dimension $2$, has the complete orthogonal family $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The idempotents are central, so the Peirce decomposition is diagonal, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$, with the mixed components zero. The multiplication is componentwise, the algebra is $\mathbb{C}\times\mathbb{C}$, and the nontrivial roots of $1$ are $\pm i\vec u_{\mathrm r}$, both giving the same unordered family.</p>
+<p>The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^{2}+1)$, of complex dimension $2$, has the complete orthogonal family $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$. The idempotents are central, so the Peirce decomposition is diagonal, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$, with the mixed components zero. The multiplication is componentwise, the algebra is $\mathbb{C}\times\mathbb{C}$, and the nontrivial roots of $1$ are $\pm i\vec u_{\mathrm r}$, both giving the same unordered family.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -182,11 +186,11 @@ $$</p>
 <td>A general element</td>
 </tr>
 <tr>
-<td>$\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$</td>
+<td>$\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$</td>
 <td>The two idempotents</td>
 </tr>
 <tr>
-<td>$\breve Q_{\mathrm{id},\pm}=u\pm v$</td>
+<td>$\breve Q_{\pm}=u\pm v$</td>
 <td>The idempotent coordinates</td>
 </tr>
 <tr>

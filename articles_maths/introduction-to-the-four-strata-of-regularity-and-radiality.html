@@ -82,7 +82,7 @@
 \Sigma_{00}=\{N=0,\ B^2=0\}.
 $$</p>
 <p>The first index is regularity: <strong>Regular</strong> means $N\neq0$, <strong>Non-Regular</strong> means $N=0$. The second index is radiality: <strong>Radial</strong> means $B^2\neq0$, <strong>Non-Radial</strong> means $B^2=0$. The four stratum names spell the two predicates out: Regular Radial, Regular Non-Radial, Non-Regular Radial, Non-Regular Non-Radial.</p>
-<p>This article introduces the four strata as sets: the two conditions, the two cones they cut out, the partition, the geometry of the arrangement, and their relation to potency. Each stratum is developed in its own article: <em>The Regular Radial Stratum: Apotent Elements</em>, <em>The Regular Non-Radial Stratum: Scaled Unipotent Elements</em>, <em>The Non-Regular Radial Stratum: Scaled Idempotent Elements</em> and <em>The Non-Regular Non-Radial Stratum: Nilpotent Elements</em>. Potency in general — the shapes, their scaled versions and the apotent elements — is developed in <em>The Potencies of the Four Strata</em>, where the potency of each stratum is proved. The two individual conditions are <em>Regularity and Non-Regularity in the Biquaternion Algebra</em> and <em>The Spectrum of a Biquaternion</em>; the comparison of the two conditions, with the finer chain of invariants, is <em>Relations between the N Norm and the Regular and Radial Strata</em>.</p>
+<p>This article introduces the four strata as sets: the two conditions, the two cones they cut out, the partition, and the geometry of the arrangement. Each stratum is developed in its own article: Regular Radial, Regular Non-Radial, Non-Regular Radial and Non-Regular Non-Radial. The first condition is developed in full below: the norm and the group of invertibles (§<em>The Quaternionic Norm</em> to §<em>The Regular Case: The Group of Invertibles</em>), the null cone and its two strata, the zero-divisor sets of the twelve products, and the two cases on the remarkable subspaces. The second condition is <em>The Spectrum of a Biquaternion</em>; the comparison of the two conditions and the chain of invariants are below (§<em>The Chain of Invariants</em>).</p>
 <p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$, $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternionic conjugation is ${}^{\natural}$, the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central, and the product is the plain product unless stated otherwise.</p>
 <h2 id="the-two-conditions-and-the-two-cones">The Two Conditions and the Two Cones</h2>
 <p><strong>The two quadratic conditions.</strong> For $\tilde Q=Q_te_t+\vec Q$ put</p>
@@ -130,7 +130,7 @@ $$</p>
 \tilde Q=e_t+\vec e_x+i\vec e_y\in\Sigma_{10}\qquad(N=1,\ B^2=0),
 $$</p>
 <p>an invertible element with repeated eigenvalue. This is the independence of the two conditions, and it is why all four strata are non-empty.</p>
-<p><strong>Intersection and tangency.</strong> The two cones meet exactly in the nilpotent stratum:</p>
+<p><strong>Intersection and tangency.</strong> The two cones meet exactly in the stratum $\Sigma_{00}$:</p>
 <p>$$
 \mathcal N\cap\mathcal S=\{Q_t^2+B^2=0,\ B^2=0\}=\{Q_t=0,\ \vec Q^2=0\}=\Sigma_{00}.
 $$</p>
@@ -139,17 +139,481 @@ $$</p>
 \nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q),
 $$</p>
 <p>which coincide exactly when $Q_t=0$; on the two cones that is $\Sigma_{00}$. The cones are therefore tangent along $\Sigma_{00}\setminus\{0\}$, and both are singular at the origin. Their intersection is nowhere transverse.</p>
-<p><strong>The two cones and their strata.</strong> The null cone splits into the origin, the non-zero nilpotents and the scaled idempotents,</p>
+<p><strong>The two cones and their strata.</strong> In terms of the four strata the null cone splits into the two strata with $N=0$,</p>
 <p>$$
-\mathcal N=\{0\}\uplus\mathcal N_{\mathrm p}\uplus\mathcal N_{\mathrm{np}},\qquad
-\mathcal N_{\mathrm p}=\Sigma_{00}\setminus\{0\},\qquad
-\mathcal N_{\mathrm{np}}=\Sigma_{01},
+\mathcal N=\Sigma_{01}\sqcup\Sigma_{00},
 $$</p>
-<p>and the non-radial cone splits into the nilpotents and the scaled unipotents,</p>
+<p>and the non-radial cone splits into the two strata with $B^2=0$,</p>
 <p>$$
-\mathcal S=\Sigma_{00}\sqcup\Sigma_{10}.
+\mathcal S=\Sigma_{10}\sqcup\Sigma_{00}.
 $$</p>
-<p>The finer splits by the minimal polynomial are in <em>Relations between the N Norm and the Regular and Radial Strata</em>, §<em>The Chain of Invariants</em>.</p>
+<p>The finer splits by the minimal polynomial are in §<em>The Chain of Invariants</em> below.</p>
+<p><strong>Theorem (the spectrum reads both conditions).</strong> Let $\lambda_\pm=Q_t\pm iB$, with $B$ a fixed square root of $B^2$. Then</p>
+<p>$$
+p_{\tilde Q}(X)=(X-\lambda_+)(X-\lambda_-),
+$$</p>
+<p>and</p>
+<p>$$
+N=\lambda_+\lambda_-,\qquad 2Q_t=\lambda_++\lambda_-,\qquad \operatorname{disc}p_{\tilde Q}=(\lambda_+-\lambda_-)^2=-4B^2.
+$$</p>
+<p><em>Proof.</em> The product and the sum of the roots give the first two identities. The discriminant is the square of the difference of the roots, $(\lambda_+-\lambda_-)^2=(2iB)^2=-4B^2$, and $N=Q_t^2+B^2$ gives $-4B^2=4(Q_t^2-N)$.</p>
+<p><strong>Corollary (two degenerations of one quadratic).</strong> $\tilde Q\in\mathcal N$ exactly when $0$ is a root of $p_{\tilde Q}$; $\tilde Q\in\mathcal S$ exactly when $p_{\tilde Q}$ has a double root. In the coefficients, $\mathcal N$ is the vanishing of the constant term and $\mathcal S$ the vanishing of the discriminant.</p>
+<p><strong>Corollary (the strata are the spectral patterns).</strong> The four strata are exactly the four degeneration patterns of $p_{\tilde Q}$:</p>
+<p>(i) $\Sigma_{11}$: two distinct non-zero roots;
+(ii) $\Sigma_{10}$: a double non-zero root;
+(iii) $\Sigma_{01}$: two distinct roots, exactly one of them zero;
+(iv) $\Sigma_{00}$: a double root at zero.</p>
+<p><em>Proof.</em> The roots are $\lambda_\pm$. If $B^2\neq0$ they are distinct, and their product is $N=Q_t^2+B^2$; the product is non-zero exactly on $\Sigma_{11}$ and zero on $\Sigma_{01}$. If $B^2=0$ the roots coincide at $Q_t$, and $Q_t^2=N$; the double root is non-zero exactly on $\Sigma_{10}$ and zero on $\Sigma_{00}$.</p>
+<p><strong>The two conditions side by side.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>quaternionic norm</th>
+<th>spectral condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>quantity</td>
+<td>$N=Q_t^2+B^2$</td>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+</tr>
+<tr>
+<td>role in $p_{\tilde Q}$</td>
+<td>the constant term</td>
+<td>the discriminant, up to $-4$</td>
+</tr>
+<tr>
+<td>spectral reading</td>
+<td>the product $\lambda_+\lambda_-$</td>
+<td>the difference $\lambda_+-\lambda_-=2iB$</td>
+</tr>
+<tr>
+<td>zero locus</td>
+<td>$\mathcal N$</td>
+<td>$\mathcal S$</td>
+</tr>
+<tr>
+<td>vanishing means</td>
+<td>one eigenvalue is $0$</td>
+<td>the two eigenvalues coincide</td>
+</tr>
+<tr>
+<td>multiplicative</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>decides</td>
+<td>invertibility</td>
+<td>separation of the spectrum</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (why four).</strong> A monic quadratic over $\mathbb{C}$ has only four degeneration patterns: two distinct roots, both non-zero; a double non-zero root; two distinct roots, one zero; a double root at zero. There is no fifth. A finer reading, separating the punctured scalar line, the Jordan part, the origin and the non-zero nilpotents, refines $\Sigma_{10}$ and $\Sigma_{00}$ by the minimal polynomial; it does not add a stratum.</p>
+<h2 id="the-quaternionic-norm">The Quaternionic Norm</h2>
+<p><strong>Definition (the quaternionic norm).</strong> The <strong>quaternionic norm</strong>, also the <strong>general quaternionic bilinear algebraic norm</strong>, of $\tilde Q=Q_te_t+\vec Q$ is the complex scalar</p>
+<p>$$
+\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2=Q_t^2+(\vec Q,\vec Q)=N.
+$$</p>
+<p><strong>The identity of the norm.</strong> Because $(Q_t-\vec Q)(Q_t+\vec Q)=Q_t^2-\vec Q^2$ and $\vec Q^2=-(\vec Q,\vec Q)$ for a vector part,</p>
+<p>$$
+\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=\langle\tilde Q\rangle_{\natural}e_t.
+$$</p>
+<p>The value is a complex scalar, not a length; its vanishing set is the null cone in $\mathbb{B}$, not a sphere. The name records the algebra: $\mathbb{B}$ is the complexification of the quaternions, and $\langle\cdot\rangle_{\natural}$ is the quaternionic norm of that algebra.</p>
+<p><strong>Theorem (multiplicativity).</strong> For all $\tilde Q,\tilde Q_2\in\mathbb{B}$,</p>
+<p>$$
+\langle\tilde Q_2\tilde Q\rangle_{\natural}=\langle\tilde Q_2\rangle_{\natural}\langle\tilde Q\rangle_{\natural}.
+$$</p>
+<p><em>Proof.</em> The quaternion conjugation is an anti-automorphism, so $(\tilde Q_2\tilde Q)^{\natural}=\tilde Q^{\natural}\tilde Q_2^{\natural}$. Then</p>
+<p>$$
+(\tilde Q_2\tilde Q)(\tilde Q_2\tilde Q)^{\natural}
+=\tilde Q_2\tilde Q\tilde Q^{\natural}\tilde Q_2^{\natural}
+=\tilde Q_2\,\langle\tilde Q\rangle_{\natural}e_t\,\tilde Q_2^{\natural}
+=\langle\tilde Q\rangle_{\natural}\tilde Q_2\tilde Q_2^{\natural}
+=\langle\tilde Q_2\rangle_{\natural}\langle\tilde Q\rangle_{\natural}e_t,
+$$</p>
+<p>and the left side is $\langle\tilde Q_2\tilde Q\rangle_{\natural}e_t$ by the identity of the norm.</p>
+<p><strong>Consequence.</strong> The unit set $\{\langle\cdot\rangle_{\natural}\neq0\}$ and the null cone $\{\langle\cdot\rangle_{\natural}=0\}$ are both stable under the product.</p>
+<h2 id="the-two-cases">The Two Cases</h2>
+<p>The value of the norm separates the algebra into two parts.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition on $\langle\tilde Q\rangle_{\natural}$</th>
+<th>set</th>
+<th>name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\neq0$</td>
+<td>$\{\langle\cdot\rangle_{\natural}\neq0\}=\mathbb{B}^{\times}$</td>
+<td>the <strong>Regular case</strong>: the Regular set, which is the group of invertibles</td>
+</tr>
+<tr>
+<td>$=0$</td>
+<td>the <strong>null cone</strong> $\mathcal{N}=\{\langle\cdot\rangle_{\natural}=0\}$</td>
+<td>the <strong>Non-Regular case</strong>: the origin together with the zero divisors</td>
+</tr>
+</tbody>
+</table></div>
+<p>The split is by the value of the norm, not by zero-divisorhood. The origin lies in the null cone, and it is not a zero divisor; every non-zero point of the cone is one. So the Regular case is exactly the group of invertibles, and the Non-Regular case is the cone, of which the zero-divisor set is the punctured part.</p>
+<p><strong>Remark (the word regular).</strong> In ring theory a regular element is a non-zero-divisor, and the origin qualifies, so the ring-regular elements are $\mathbb{B}^{\times}\cup\{0\}$. In this corpus <strong>Regular</strong> is the norm predicate: $\langle\tilde Q\rangle_{\natural}\neq0$. The ring-regular set is therefore the Regular set together with the origin, and the two readings differ at one point, the apex; this article follows the norm and writes <em>ring-regular</em> or <em>non-zero-divisor</em> for the ring-theoretic sense.</p>
+<p><strong>Theorem (Regularity and invertibility).</strong> For $\tilde Q\neq0$ the following are equivalent:</p>
+<ol>
+<li>$\tilde Q$ is Regular, $\langle\tilde Q\rangle_{\natural}\neq0$;</li>
+<li>$\tilde Q$ is invertible in the plain product, with inverse $\langle\tilde Q\rangle_{\natural}^{-1}\tilde Q^{\natural}$;</li>
+<li>$\tilde Q$ is not a zero divisor;</li>
+<li>the left translation $\tilde X\mapsto\tilde Q\tilde X$ is injective;</li>
+<li>the right translation $\tilde X\mapsto\tilde X\tilde Q$ is injective.</li>
+</ol>
+<p><em>Proof.</em> (1)$\Rightarrow$(2): the inverse is $\tilde Q^{\natural}/\langle\tilde Q\rangle_{\natural}$, by the identity of the norm. (2)$\Rightarrow$(3): an invertible element cannot annihilate a non-zero element. (3)$\Rightarrow$(4): if the left translation is not injective, some $\tilde X\neq0$ has $\tilde Q\tilde X=0$, and $\tilde Q$ is a left zero divisor. (4)$\Rightarrow$(1): if $\langle\tilde Q\rangle_{\natural}=0$ then $\tilde Q\tilde Q^{\natural}=0$ with $\tilde Q^{\natural}\neq0$, so the left translation kills $\tilde Q^{\natural}$. The right-hand conditions are treated the same way.</p>
+<p>Equivalently, for $\tilde Q\neq0$, the element is Non-Regular exactly when it is a zero divisor; the origin is Non-Regular and is neither. The norm therefore decides regularity in the precise sense that its non-vanishing set is the group of invertibles, and its vanishing set minus the origin is the zero-divisor set.</p>
+<h2 id="the-regular-case-the-group-of-invertibles">The Regular Case: The Group of Invertibles</h2>
+<p><strong>Definition.</strong> The <strong>Regular set</strong> is the set of Regular biquaternions,</p>
+<p>$$
+\mathbb{B}^{\times}=\{\tilde Q\in\mathbb{B}:\langle\tilde Q\rangle_{\natural}\neq0\},
+$$</p>
+<p>and it is the <strong>group of invertibles</strong> of the plain product.</p>
+<p>By the criterion above it is the complement of the null cone: the algebra minus the origin and the zero divisors.</p>
+<p><strong>Theorem.</strong> $\mathbb{B}^{\times}$ is a group under the plain product.</p>
+<p><em>Proof.</em> Closure: $\langle\tilde Q_2\tilde Q\rangle_{\natural}=\langle\tilde Q_2\rangle_{\natural}\langle\tilde Q\rangle_{\natural}\neq0$. Associativity: the plain product is associative. Identity: $e_t$, with $\langle e_t\rangle_{\natural}=1$. Inverse: for $\tilde Q\in\mathbb{B}^{\times}$,</p>
+<p>$$
+\tilde Q^{-1}=\frac{\tilde Q^{\natural}}{\langle\tilde Q\rangle_{\natural}},
+$$</p>
+<p>since $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=\langle\tilde Q\rangle_{\natural}e_t$.</p>
+<p><strong>Remark (the inverse is the conjugate over the norm).</strong> In the plain product the two-sided inverse is $\tilde Q^{\natural}/\langle\tilde Q\rangle_{\natural}$. In the product $\tilde Q_2^{\natural}\tilde Q$ the one-sided solution is $\tilde Q/\langle\tilde Q\rangle_{\natural}$. The criterion $\langle\cdot\rangle_{\natural}\neq0$ is the same; the inverse is not. The group of invertibles is a plain-product object.</p>
+<p><strong>Theorem (the partition).</strong> The algebra is the disjoint union of the invertible and the non-invertible biquaternions,</p>
+<p>$$
+\mathbb{B}=\{\tilde Q:\langle\tilde Q\rangle_{\natural}\neq0\}\uplus\{\tilde Q:\langle\tilde Q\rangle_{\natural}=0\}=\mathbb{B}^{\times}\uplus\mathcal{N},
+$$</p>
+<p>and the second set, the null cone $\mathcal{N}$, is the origin together with the zero divisors, $\mathcal{N}=\{0\}\uplus\mathcal Z$. The first is the group of invertibles.</p>
+<p><em>Proof.</em> The two sets are complementary by the law of excluded middle on a complex number, and the cone splits into the origin and its punctured part, which is the zero-divisor set by §<em>The Non-Regular Case: the Origin Together with the Zero Divisors</em>.</p>
+<p><strong>Corollary (topology).</strong> $\mathbb{B}^{\times}$ is open and dense in $\mathbb{B}$; $\mathcal{N}$ is closed, has empty interior, and is of real codimension $2$; and</p>
+<p>$$
+\partial\mathbb{B}^{\times}=\mathcal{N}.
+$$</p>
+<p>The origin is the only point of the cone that is not a zero divisor.</p>
+<p><em>Proof.</em> The cone is the zero set of a polynomial, hence closed, and it is a proper algebraic subset, hence of empty interior; its complement is open and dense. The boundary of the group is the intersection of the closures of the group and of its complement, that is the cone.</p>
+<p><strong>Remark (the $\natural$-bilinear product).</strong> For the product $\tilde Q_2^{\natural}\tilde Q$ the element $e_t$ is a left unit and there is no right unit, so no element has a two-sided inverse and there is no group of invertibles. The two one-sided equations with $e_t$ have the common unique solution $\tilde Q/\langle\tilde Q\rangle_{\natural}$ exactly when $\langle\tilde Q\rangle_{\natural}\neq0$. The criterion is unchanged; what is lost is the group, and with it the two-sided inverse $\tilde Q^{\natural}/\langle\tilde Q\rangle_{\natural}$.</p>
+<h2 id="the-non-regular-case-the-origin-together-with-the-zero-divisors">The Non-Regular Case: the Origin Together with the Zero Divisors</h2>
+<p><strong>Definition.</strong> Let $\star$ be a product on $\mathbb{B}$. A non-zero $\tilde Q$ is a <strong>left zero divisor</strong> of $\star$ if $\tilde Q\star\tilde X=0$ for some $\tilde X\neq0$, a <strong>right zero divisor</strong> if $\tilde X\star\tilde Q=0$ for some $\tilde X\neq0$, and a <strong>zero divisor</strong> if it is one or the other. The element $0$ is not a zero divisor of any product.</p>
+<p>Throughout this section the product is the plain product $\tilde Q_1\tilde Q_2$ of the algebra, which is associative and has the two-sided unit $e_t$; it is the product in which the zero-divisor set is visible as a stratification.</p>
+<p><strong>Theorem (the criterion).</strong> A non-zero $\tilde Q$ is a zero divisor of the plain product exactly when $\langle\tilde Q\rangle_{\natural}=0$.</p>
+<p><em>Proof.</em> If $\langle\tilde Q\rangle_{\natural}=0$ and $\tilde Q\neq0$, then $\tilde Q\tilde Q^{\natural}=\langle\tilde Q\rangle_{\natural}e_t=0$ with $\tilde Q^{\natural}\neq0$, so $\tilde Q$ is a left zero divisor. Conversely, if $\tilde Q\tilde X=0$ with $\tilde X\neq0$ and $\langle\tilde Q\rangle_{\natural}\neq0$, then $\tilde Q$ is invertible in the plain product, of inverse $\tilde Q^{\natural}/\langle\tilde Q\rangle_{\natural}$, and $\tilde X=\tilde Q^{-1}\tilde Q\tilde X=0$, a contradiction.</p>
+<p><strong>Remark (one set for the four products).</strong> The same set is selected by the $\natural$-bilinear product: there the relevant square is $\tilde Q^{\natural}\tilde Q=\langle\tilde Q\rangle_{\natural}e_t$, so a vanishing norm gives $\tilde Q^{\natural}\tilde Q=0$. The four general products have four different zero-divisor equations and, in this algebra, one and the same zero-divisor set; the twelve products of the algebra are read one by one in §<em>The Zero-Divisor Set across the Twelve Products</em> below.</p>
+<p><strong>Definition (the two strata).</strong> The <strong>pure stratum</strong> and the <strong>non-pure stratum</strong> of the null cone are</p>
+<p>$$
+\mathcal{N}_{\mathrm p}=\{\langle\cdot\rangle_{\natural}=0,\ Q_t=0,\ \tilde Q\neq0\},\qquad
+\mathcal{N}_{\mathrm{np}}=\{\langle\cdot\rangle_{\natural}=0,\ Q_t\neq0\}.
+$$</p>
+<p><strong>Observation.</strong> On $\mathcal{N}$, $Q_t^2+\vec Q^2=0$, so</p>
+<p>$$
+Q_t=0\iff\vec Q^2=0\iff\tilde Q^2=0.
+$$</p>
+<p><strong>The two strata.</strong> The pure stratum is the set of non-zero nilpotents, of index two; it is the complex cone of complex dimension $2$ and real dimension $4$ cut out by $Q_x^2+Q_y^2+Q_z^2=0$ in the three vector coefficients, parametrised over $\mathbb{R}$ by $r(\vec u+i\vec u_\perp)$ with $\vec u,\vec u_\perp$ perpendicular real unit vectors, and it is $\Sigma_{00}\setminus\{0\}$ (developed in <em>The Non-Regular Non-Radial Stratum: Nilpotent Elements</em>). The non-pure stratum is the set of non-zero complex multiples of non-trivial idempotents: every $\tilde Q\in\mathcal{N}_{\mathrm{np}}$ is</p>
+<p>$$
+\tilde Q=2Q_t\tilde Q_{\mathrm{id}},\qquad \tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad \tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}},
+$$</p>
+<p>open in $\mathcal{N}$ and of real dimension $6$, and it is $\Sigma_{01}$ (developed in <em>The Non-Regular Radial Stratum: Scaled Idempotent Elements</em>). The two strata differ in the spectral condition: $\tilde Q^2=0$ on the pure stratum and $\tilde Q^2=2Q_t\tilde Q\neq0$ on the non-pure stratum, while both consist of zero divisors and of non-invertible elements. The idempotent $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ has scalar part $\tfrac12$ and $B^2=-\tfrac14$; the multiple $2Q_t\tilde Q_{\mathrm{id}}$ has $B^2=-Q_t^2\neq0$.</p>
+<p><strong>Matrix reading.</strong> In the model $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$ a non-zero null element is the rank-one matrix $uv^{\mathsf T}$; its scalar part is the contraction $\tfrac12 v^{\mathsf T}u$, the pure stratum is the locus $v^{\mathsf T}u=0$, and the identity $\tilde Q^2=2Q_t\tilde Q$ is the rank-one identity $\mathsf M_2(\tilde Q)^2=(v^{\mathsf T}u)\mathsf M_2(\tilde Q)$ (<em>The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$</em>, §<em>The Factorisation</em>).</p>
+<p><strong>Peirce factorisation.</strong> Let $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ be the idempotent of a non-pure zero divisor. The mixed Peirce corners contain elements</p>
+<p>$$
+u\in\tilde Q_{\mathrm{id}}\mathbb{B}(e_t-\tilde Q_{\mathrm{id}}),\qquad w\in(e_t-\tilde Q_{\mathrm{id}})\mathbb{B}\tilde Q_{\mathrm{id}},
+$$</p>
+<p>normalised so that $uw=\tilde Q_{\mathrm{id}}$, and both are square-zero: $u^2=w^2=0$. Hence every non-pure zero divisor is a scalar multiple of a product of two nilpotents,</p>
+<p>$$
+\tilde Q=2Q_t\,uw,\qquad u^2=w^2=0.
+$$</p>
+<p>The idempotents, their classification and their Peirce systems are <em>Peirce Decompositions of the Biquaternion Algebra</em>.</p>
+<h3 id="the-zero-divisor-set-across-the-twelve-products">The Zero-Divisor Set across the Twelve Products</h3>
+<p><strong>Definition (zero divisor of a product).</strong> Let $\star$ be a product on $\mathbb{B}$. A non-zero $\tilde Q_2\in\mathbb{B}$ is a <strong>left zero divisor of $\star$</strong> when $\tilde Q_2\star\tilde Q_1=0$ for some $\tilde Q_1\neq0$, a <strong>right zero divisor</strong> when $\tilde Q_1\star\tilde Q_2=0$ for some $\tilde Q_1\neq0$, and a <strong>two-sided zero divisor</strong> when it is both. The element $0$ is a zero divisor of no product.</p>
+<p><strong>The twelve names.</strong> The algebra carries twelve products, so the definition poses twelve questions. Each product is written by its two slots and the conjugation each slot carries: the plain family reads the first slot as it stands, the quaternionic family through ${}^{\natural}$, and the sesquilinear class reads the second slot through ${}^{*}$. A symmetric part carries the dot $\bullet$ and an antisymmetric part the wedge $\wedge$, with the class of the exchange in the subscript. The twelve are the three operations of each of the four families:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the operation</th>
+<th>the plain algebra</th>
+<th>the plain sesqualgebra</th>
+<th>the quaternionic algebra</th>
+<th>the quaternionic sesqualgebra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the general</td>
+<td>$\tilde Q_1\tilde Q_2$</td>
+<td>$\tilde Q_1\tilde Q_2^{*}$</td>
+<td>$\tilde Q_1^{\natural}\tilde Q_2$</td>
+<td>$\tilde Q_1^{\natural}\tilde Q_2^{*}$</td>
+</tr>
+<tr>
+<td>the symmetric</td>
+<td>$\tilde Q_1\bullet\tilde Q_2$</td>
+<td>$\tilde Q_1\bullet_{*}\tilde Q_2$</td>
+<td>$\tilde Q_1\bullet_{\natural}\tilde Q_2$</td>
+<td>$\tilde Q_1\bullet_{\natural*}\tilde Q_2$</td>
+</tr>
+<tr>
+<td>the antisymmetric</td>
+<td>$\tilde Q_1\wedge\tilde Q_2$</td>
+<td>$\tilde Q_1\wedge_{*}\tilde Q_2$</td>
+<td>$\tilde Q_1\wedge_{\natural}\tilde Q_2$</td>
+<td>$\tilde Q_1\wedge_{\natural*}\tilde Q_2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every table follows the new order: the four general structures first, then their four symmetric parts, then their four antisymmetric parts; and inside each group the plain algebra, then the plain sesqualgebra, then the quaternionic algebra, then the quaternionic sesqualgebra.</p>
+<p><strong>Definition (the zero-divisor cone).</strong> The <strong>zero-divisor cone</strong> is the vanishing set of the norm,</p>
+<p>$$
+\mathcal{N}=\{\tilde Q_2\in\mathbb{B}:\mathrm{Norm}(\tilde Q_2)=0\},
+$$</p>
+<p>instantiating the norm of the statement by the quaternionic norm of §<em>The Quaternionic Norm</em>; it is the common zero-divisor set of the four general products. A subset of $\mathbb{B}$ is a <strong>complex cone</strong> when it contains $\lambda\tilde Q_2$ for every $\tilde Q_2$ it contains and every $\lambda\in\mathbb{C}$; its <strong>apex</strong> is the origin.</p>
+<p><strong>Remark (the criterion is the singularity of the multiplication operator).</strong> The zero divisors of the plain product are exactly the elements whose left multiplication $L_{\tilde Q_1}:\tilde Q_2\mapsto\tilde Q_1\tilde Q_2$ has a non-zero kernel, that kernel being the left annihilator (<em>Annihilators in the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</em>). Finite dimension makes the kernel criterion and the invertibility criterion coincide, and the operator carries the norm in its determinant: $L(\tilde Q_1)=\mathrm I_2\otimes\mathsf M_2(\tilde Q_1)$ with $\det\mathsf M_2(\tilde Q_1)=\mathrm{Norm}(\tilde Q_1)$ (<em>$M_2(\mathbb{C})$ Pauli Representation</em>), hence</p>
+<p>$$
+\det L_{\tilde Q_1}=\mathrm{Norm}(\tilde Q_1)^{2},
+$$</p>
+<p>the square because the regular matrix is the repetition $\mathrm I_2\otimes\mathsf M_2(\tilde Q_1)$, so each eigenvalue of the block is counted once for each Peirce plane. The cone is thus the zero set of the determinant of the multiplication operator, and the singularity there is exact: $\mathrm{Norm}(\tilde Q_1)=0$ exactly when $L_{\tilde Q_1}$ is not invertible.</p>
+<p><strong>Theorem (the cone is the mark of the four general products).</strong> Among the twelve structures the zero-divisor set is the punctured cone $\mathcal{N}\setminus\{0\}$ exactly for the four general structures $\tilde Q_1\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2$ and $\tilde Q_1^{\natural}\tilde Q_2^{*}$, and for no other. The eight derived sets are strictly larger: the six antisymmetric and scalar-valued symmetric structures $\tilde Q_1\bullet_{*}\tilde Q_2$, $\tilde Q_1\bullet_{\natural}\tilde Q_2$, $\tilde Q_1\wedge\tilde Q_2$, $\tilde Q_1\wedge_{*}\tilde Q_2$, $\tilde Q_1\wedge_{\natural}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ have the whole punctured space, and the two remaining symmetric structures $\tilde Q_1\bullet\tilde Q_2$ and $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ have the enlarged set $(\{Q_{2t}=0\}\cup\mathcal{N})\setminus\{0\}$.</p>
+<p><strong>Corollary (the cone is the common core).</strong> The punctured cone $\mathcal{N}\setminus\{0\}$ is contained in the zero-divisor set of each of the twelve structures, and it is equal to the set of exactly four of them, the four general products.</p>
+<p><em>Proof.</em> Every row of the table of §<em>The Twelve Zero-Divisor Sets</em> contains the cone: the four general rows equal it, the rows of $\tilde Q_1\bullet\tilde Q_2$ and $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ contain it by their second clause, and the remaining six rows are the whole punctured space.</p>
+<p>Two consequences follow. First, because the cone lies in every set, an element of vanishing norm admits an annihilating factor in all twelve products, and the cone is the largest subset on which the twelve agree; the converse fails, since the derived sets are strictly larger. Second, the ring-theoretic picture breaks on the derived structures: the unit $\vec e_x$, whose norm is $1$, is a zero divisor of $\tilde Q_1\bullet\tilde Q_2$ and of $\tilde Q_1\bullet_{\natural*}\tilde Q_2$, because $\vec e_x\bullet\vec e_y=\tfrac12(\vec e_x\vec e_y+\vec e_y\vec e_x)=0$ for the Jordan product, and it is invertible in the algebra. A zero divisor need not be a non-invertible unless the product has a two-sided unit.</p>
+<h4 id="the-twelve-zero-divisor-sets">The Twelve Zero-Divisor Sets</h4>
+<p>Read against the cone $\mathcal{N}$ and against the whole space, the twelve sets are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>family</th>
+<th>structure</th>
+<th>the product</th>
+<th>the zero-divisor set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the plain algebra</td>
+<td>$\tilde Q_1\tilde Q_2$</td>
+<td>$\tilde Q_1\tilde Q_2$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the plain sesqualgebra</td>
+<td>$\tilde Q_1\tilde Q_2^{*}$</td>
+<td>$\tilde Q_1\tilde Q_2^{*}$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the quaternionic algebra</td>
+<td>$\tilde Q_1^{\natural}\tilde Q_2$</td>
+<td>$\tilde Q_1^{\natural}\tilde Q_2$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the quaternionic sesqualgebra</td>
+<td>$\tilde Q_1^{\natural}\tilde Q_2^{*}$</td>
+<td>$\tilde Q_1^{\natural}\tilde Q_2^{*}$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the plain algebra</td>
+<td>$\tilde Q_1\bullet\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1)$</td>
+<td>$(\{Q_{1t}=0\}\cup\mathcal{N})\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the plain sesqualgebra</td>
+<td>$\tilde Q_1\bullet_{*}\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1\tilde Q_2^{*}+\overline{\tilde Q_2\tilde Q_1^{*}})$</td>
+<td>$\mathbb{B}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the quaternionic algebra</td>
+<td>$\tilde Q_1\bullet_{\natural}\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1^{\natural}\tilde Q_2+\tilde Q_2^{\natural}\tilde Q_1)$</td>
+<td>$\mathbb{B}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the quaternionic sesqualgebra</td>
+<td>$\tilde Q_1\bullet_{\natural*}\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1^{\natural}\tilde Q_2^{*}+\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}})$</td>
+<td>$(\{Q_{1t}=0\}\cup\mathcal{N})\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the plain algebra</td>
+<td>$\tilde Q_1\wedge\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1\tilde Q_2-\tilde Q_2\tilde Q_1)$</td>
+<td>$\mathbb{B}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the plain sesqualgebra</td>
+<td>$\tilde Q_1\wedge_{*}\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1\tilde Q_2^{*}-\overline{\tilde Q_2\tilde Q_1^{*}})$</td>
+<td>$\mathbb{B}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the quaternionic algebra</td>
+<td>$\tilde Q_1\wedge_{\natural}\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1^{\natural}\tilde Q_2-\tilde Q_2^{\natural}\tilde Q_1)$</td>
+<td>$\mathbb{B}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>the quaternionic sesqualgebra</td>
+<td>$\tilde Q_1\wedge_{\natural*}\tilde Q_2$</td>
+<td>$\tfrac12(\tilde Q_1^{\natural}\tilde Q_2^{*}-\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}})$</td>
+<td>$\mathbb{B}\setminus\{0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four general products have one and the same set, the punctured cone. The six structures $\tilde Q_1\bullet_{*}\tilde Q_2$, $\tilde Q_1\bullet_{\natural}\tilde Q_2$, $\tilde Q_1\wedge\tilde Q_2$, $\tilde Q_1\wedge_{*}\tilde Q_2$, $\tilde Q_1\wedge_{\natural}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ have the whole punctured space, and the two remaining symmetric structures $\tilde Q_1\bullet\tilde Q_2$ and $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ have the enlarged set $(\{Q_{1t}=0\}\cup\mathcal{N})\setminus\{0\}$. The cone is therefore the zero-divisor set of exactly four of the twelve structures, and it is contained in all twelve, so that it is the common core of the twelve.</p>
+<h4 id="the-reasons-row-by-row">The Reasons, Row by Row</h4>
+<ul>
+<li><strong>$\tilde Q_1\tilde Q_2$, the general plain algebra.</strong> The form is $\mathrm{Form}(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)=Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2)$, whose value at equal arguments is the norm. On $\mathcal{N}$ the product $\tilde Q_1\tilde Q_1^{\natural}$ vanishes with $\tilde Q_1^{\natural}\neq0$, so every non-zero element of the cone is a zero divisor; off $\mathcal{N}$ the inverse $\tilde Q_1^{-1}=\tilde Q_1^{\natural}/\mathrm{Norm}(\tilde Q_1)$ is two-sided. This is the one structure of the twelve whose invertibles form a genuine group, with the two-sided unit $e_t$, and the complement of its zero-divisor set is $\mathbb{B}^{\times}\cup\{0\}$.</li>
+<li><strong>$\tilde Q_1\tilde Q_2^{*}$, the general plain sesqualgebra.</strong> The form is $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=Q_{1t}\overline{Q_{2t}}+(\vec Q_1,\overline{\vec Q_2})$, and the sesquilinear norm $\langle\tilde Q_1\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_1^{*})=|Q_{1t}|^{2}+|\vec Q_1|^{2}$ is definite, so it cuts no cone. The criterion is the quaternionic norm, and the witness is $\tilde Q_2=(\tilde Q_1^{\natural})^{*}$, since $\tilde Q_1\tilde Q_2^{*}=\tilde Q_1\tilde Q_1^{\natural}=\mathrm{Norm}(\tilde Q_1)e_t=0$ on the cone. The element $e_t$ is a right unit alone, $e_t\star\tilde Q_2=\tilde Q_2^{*}$, and the invertibles, the complement of the cone, form no group.</li>
+<li><strong>$\tilde Q_1^{\natural}\tilde Q_2$, the general quaternionic algebra.</strong> If $\mathrm{Norm}(\tilde Q_1)=0$ the partner $\tilde Q_2=\tilde Q_1^{\natural}$ annihilates, since $\tilde Q_1^{\natural}\tilde Q_1^{\natural}=\mathrm{Norm}(\tilde Q_1^{\natural})e_t=0$; conversely, multiplying $\tilde Q_1^{\natural}\tilde Q_2=0$ on the left by $\tilde Q_1$ gives $\mathrm{Norm}(\tilde Q_1)\tilde Q_2=0$. The element $e_t$ is a left unit alone, and the invertibles form no group.</li>
+<li><strong>$\tilde Q_1^{\natural}\tilde Q_2^{*}$, the general quaternionic sesqualgebra.</strong> The form is $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})=Q_{1t}\overline{Q_{2t}}-(\vec Q_1,\overline{\vec Q_2})$, whose sesquilinear norm $\langle\tilde Q_1\rangle_{\natural*}=|Q_{1t}|^{2}-|\vec Q_1|^{2}$ is indefinite and vanishes on a real cone distinct from $\mathcal{N}$. The criterion is again the quaternionic norm, with witness $\tilde Q_2=(\tilde Q_1^{\natural})^{*}$; there is no unit on either side, and the invertibles form no group.</li>
+<li><strong>$\tilde Q_1\bullet\tilde Q_2$, the symmetric plain algebra.</strong> The Jordan product $\tfrac12(\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1)$ reads, in the quaternion table, $\tilde Q_1\bullet\tilde Q_2=Q_{1t}Q_{2t}e_t+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1-(\vec Q_1,\vec Q_2)e_t$. If $Q_{1t}\neq0$ the vector part forces $\vec Q_2=-(Q_{2t}/Q_{1t})\vec Q_1$ and the scalar part becomes $Q_{2t}\mathrm{Norm}(\tilde Q_1)/Q_{1t}$, so a non-zero annihilator exists exactly when $\mathrm{Norm}(\tilde Q_1)=0$, and it is then $\tilde Q_1^{\natural}$; if $Q_{1t}=0$ and $\tilde Q_1\neq0$, any non-zero $\vec Q_2$ orthogonal to $\vec Q_1$ annihilates. The plane $Q_{1t}=0$ is a second family beside the cone. The unit $e_t$ is two-sided, but the product is not associative, so the invertibles form no group, and the element $\vec e_x$ is a zero divisor and invertible at once, $\vec e_x\bullet(-\vec e_x)=e_t$: the failure of <em>zero divisor if and only if non-invertible</em>.</li>
+<li><strong>$\tilde Q_1\bullet_{*}\tilde Q_2$, the symmetric plain sesqualgebra.</strong> The product $\tfrac12(\tilde Q_1\tilde Q_2^{*}+\overline{\tilde Q_2\tilde Q_1^{*}})$ is central, with the definite norm $\langle\cdot\rangle_{*}$ that does not decide; the equation $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=0$ is one complex linear equation in the conjugated components of $\tilde Q_2$, so the solutions fill a complex hyperplane and the zero-divisor set is the whole punctured space. There is no unit, the values lying in the centre.</li>
+<li><strong>$\tilde Q_1\bullet_{\natural}\tilde Q_2$, the symmetric quaternionic algebra.</strong> The product $\tfrac12(\tilde Q_1^{\natural}\tilde Q_2+\tilde Q_2^{\natural}\tilde Q_1)$ is central; the form is nondegenerate, its matrix being the identity in the four coordinates, so for $\tilde Q_1\neq0$ the equation $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)=0$ is one complex linear equation in the four components of $\tilde Q_2$ and its solutions fill a complex hyperplane of non-zero vectors. The zero-divisor set is the whole punctured space, and there is no unit, $e_t$ acting as $\langle e_t,\tilde Q_2\rangle_{\natural}e_t=Q_{2t}e_t$.</li>
+<li><strong>$\tilde Q_1\bullet_{\natural*}\tilde Q_2$, the symmetric quaternionic sesqualgebra.</strong> The two conjugations commute and the product becomes the Jordan product of $\tilde Q_1^{\natural}$ with $\tilde Q_2^{*}$,
+$$
+\tfrac12(\tilde Q_1^{\natural}\tilde Q_2^{*}+\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}})=\tfrac12(\tilde Q_1^{\natural}\tilde Q_2^{*}+\tilde Q_2^{*}\tilde Q_1^{\natural}),
+$$
+so the criterion is read on $\tilde Q_1^{\natural}$, which has the same scalar part and the same norm: the condition is $Q_{1t}=0$ or $\mathrm{Norm}(\tilde Q_1)=0$, the enlarged set. There is no unit, $e_t$ acting as $\tilde Q_2^{*}$ on one side and $\tilde Q_2^{\natural}$ on the other, and the complement of the enlarged set, $\{Q_{1t}\neq0,\ \mathrm{Norm}(\tilde Q_1)\neq0\}\cup\{0\}$, is no group of invertibles.</li>
+<li><strong>$\tilde Q_1\wedge\tilde Q_2$, the antisymmetric plain algebra.</strong> The commutator $\tfrac12(\tilde Q_1\tilde Q_2-\tilde Q_2\tilde Q_1)$ is alternating, $\tilde Q_1\star\tilde Q_1=0$; there is no form and no norm, and every non-zero element is annihilated by itself. No unit, the values lying in the vector subspace: the whole punctured space.</li>
+<li><strong>$\tilde Q_1\wedge_{*}\tilde Q_2$, the antisymmetric plain sesqualgebra.</strong> The product is $\mathrm{Vect}(\tilde Q_1\tilde Q_2^{*})$. Off the cone, $\mathrm{Norm}(\tilde Q_1)\neq0$ and $\tilde Q_2=(\tilde Q_1^{-1})^{*}$ gives $\tilde Q_1\tilde Q_2^{*}=e_t$, whose vector part is zero; on the cone, $\tilde Q_2=\tilde Q_1^{\natural}$ gives $\tilde Q_1\tilde Q_2^{*}=0$. Every non-zero element is a zero divisor.</li>
+<li><strong>$\tilde Q_1\wedge_{\natural}\tilde Q_2$, the antisymmetric quaternionic algebra.</strong> The commutator $\tfrac12(\tilde Q_1^{\natural}\tilde Q_2-\tilde Q_2^{\natural}\tilde Q_1)$ is alternating, $\tilde Q_1\star\tilde Q_1=0$, so there is no form and no norm; every non-zero element is annihilated by itself.</li>
+<li><strong>$\tilde Q_1\wedge_{\natural*}\tilde Q_2$, the antisymmetric quaternionic sesqualgebra.</strong> The product equals $\vec Q_1\times\overline{\vec Q_2}$. If $\vec Q_1\neq0$, $\tilde Q_2=\overline{\tilde Q_1}$ has vector part parallel to $\vec Q_1$ and the cross product vanishes; if $\vec Q_1=0$ the element is central and the product vanishes for every $\tilde Q_2$. Every non-zero element is a zero divisor.</li>
+</ul>
+<p><strong>Theorem (the four zero-divisor sets coincide, and they are the cone).</strong> For the four general products the zero-divisor sets coincide. A non-zero element $\tilde Q_1$ is a left, a right or a two-sided zero divisor of one of the four general products exactly when $\mathrm{Norm}(\tilde Q_1)=0$, that is exactly when $\tilde Q_1$ lies on the cone $\mathcal{N}$, and then it is a zero divisor of all four, on both sides. In symbols,</p>
+<p>$$ \boxed{\; \{\tilde Q_1\neq0:\tilde Q_1\text{ admits an annihilating factor in }\star\}=\mathcal{N}\setminus\{0\} \qquad\text{for each of the four general products }\star \;}. $$</p>
+<p><em>Proof.</em> Each general product is the plain product with a conjugation in one or both slots, a bijection of $\mathbb{B}$; a bijection in a slot identifies the kernel of the left multiplication by $\tilde Q_1$ with the kernel of the plain left multiplication by $\tilde Q_1$ or by $\tilde Q_1^{\natural}$. Now $\mathsf{M}_2(\tilde Q_1^{\natural})$ is $\mathsf{M}_2(\tilde Q_1)$ up to conjugation by a fixed invertible matrix, and $\mathrm{Norm}(\tilde Q_1^{\natural})=\mathrm{Norm}(\tilde Q_1)$, so the plain left multiplication is singular exactly when $\mathrm{Norm}(\tilde Q_1)=0$. In each case the deciding condition is the vanishing of the norm, read from the singularity of $\mathsf{M}_2(\tilde Q_1)$ or of its conjugate $\mathsf{M}_2(\tilde Q_1^{\natural})$. For a non-zero $\tilde Q_1$ with $\mathrm{Norm}(\tilde Q_1)=0$ the witness is the quaternion conjugate, $\tilde Q_1\tilde Q_1^{\natural}=\tilde Q_1^{\natural}\tilde Q_1=\mathrm{Norm}(\tilde Q_1)e_t=0$, on both sides.</p>
+<p>The four conditions are thus one condition, and the reason is structural: each general product is the plain product with a conjugation in one or both slots, each conjugation is a bijection that either fixes or conjugates the norm, and the norm is the single invariant that decides the invertibility of the element. Composing a one-sided multiplication with a bijection changes its kernel by the bijection, so the singularity is transported from product to product.</p>
+<p>The four rows below are identical, and that is the theorem. <strong>The word is <em>coincide</em>, not <em>independent</em>.</strong> The zero divisor is defined by an equation that names a product, so the notion belongs to the product and the four products are four definitions, not one; what the theorem says is that in the biquaternion algebra the four definitions select one and the same subset of $\mathbb{B}$. It does not say that they must, and it does not extend to the eight derived structures.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>product</th>
+<th>left condition</th>
+<th>right condition</th>
+<th>the set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q_1\tilde Q_2$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>$\tilde Q_1\tilde Q_2^{*}$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>$\tilde Q_1^{\natural}\tilde Q_2$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>$\tilde Q_1^{\natural}\tilde Q_2^{*}$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathrm{Norm}(\tilde Q_1)=0$</td>
+<td>$\mathcal{N}\setminus\{0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="the-one-sided-inverse-equations">The One-Sided Inverse Equations</h4>
+<p>Only the plain product has a two-sided unit, so the classical equivalence <em>zero divisor if and only if not an invertible element</em> is available for it alone, and there it is exact. The substitute for the other three products is the one-sided inverse criterion.</p>
+<p><strong>Theorem (the inverse equations).</strong> Let $\star$ be one of the four general products and let $\tilde Q_1\neq0$. Then $\tilde Q_1$ is a zero divisor of $\star$ exactly when neither of the two equations</p>
+<p>$$
+\tilde Q_1\star\tilde Q_3=e_t , \qquad \tilde Q_3\star\tilde Q_1=e_t
+$$</p>
+<p>has a solution; equivalently, both have a solution exactly when $\mathrm{Norm}(\tilde Q_1)\neq0$.</p>
+<p><em>Proof.</em> If $\tilde Q_1\star\tilde Q_3=e_t$ holds, then in the model the equation is $\mathsf{M}_2(\tilde Q_1)M=\mathrm{I}_2$ or $\mathsf{M}_2(\tilde Q_1^{\natural})M=\mathrm{I}_2$ for an invertible $M$, so $\mathsf{M}_2(\tilde Q_1)$ is invertible and $\mathrm{Norm}(\tilde Q_1)\neq0$. Conversely, if $\mathrm{Norm}(\tilde Q_1)\neq0$ the solutions are those of the table below.</p>
+<p>The solutions are written with the inverse $\tilde Q_1^{-1}=\tilde Q_1^{\natural}/\mathrm{Norm}(\tilde Q_1)$ of the algebra, which exists for $\mathrm{Norm}(\tilde Q_1)\neq0$. The two conjugations commute, ${}^{\natural}\circ{}^{*}={}^{*}\circ{}^{\natural}=\overline{\cdot}$, so the order of the two superscripts in the last row is immaterial.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>product</th>
+<th>$\tilde Q_3$ with $\tilde Q_1\star\tilde Q_3=e_t$</th>
+<th>$\tilde Q_3$ with $\tilde Q_3\star\tilde Q_1=e_t$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q_1\tilde Q_2$</td>
+<td>$\tilde Q_1^{-1}$</td>
+<td>$\tilde Q_1^{-1}$</td>
+</tr>
+<tr>
+<td>$\tilde Q_1^{\natural}\tilde Q_2$</td>
+<td>$(\tilde Q_1^{-1})^{\natural}$</td>
+<td>$(\tilde Q_1^{-1})^{\natural}$</td>
+</tr>
+<tr>
+<td>$\tilde Q_1\tilde Q_2^{*}$</td>
+<td>$(\tilde Q_1^{-1})^{*}$</td>
+<td>$(\tilde Q_1^{-1})^{*}$</td>
+</tr>
+<tr>
+<td>$\tilde Q_1^{\natural}\tilde Q_2^{*}$</td>
+<td>$(\tilde Q_1^{-1})^{\natural*}$</td>
+<td>$(\tilde Q_1^{-1})^{\natural*}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>This criterion uses the fixed element $e_t$, invariant under both conjugations, and makes no appeal to an invertible element of the product; it reads the same in the four products, and it says that the zero divisors are exactly the elements that cannot be inverted on either side.</p>
+<h2 id="the-two-cases-on-the-remarkable-subspaces">The Two Cases on the Remarkable Subspaces</h2>
+<p>The restriction of the norm to a remarkable subspace has a realified inertia, and the complex equation $\langle\cdot\rangle_{\natural}=0$ decides whether the subspace carries non-zero elements of norm zero. The inertias are tabulated in <em>Remarkable Subspaces and the Four General Products, Forms and Norms</em>, §<em>The Four Algebraic Norms</em>; the values and the null elements are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>remarkable subspace</th>
+<th>realified inertia of $\langle\cdot\rangle_{\natural}$</th>
+<th>elements of norm zero</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$, the centre</td>
+<td>$(1,1)$</td>
+<td>$0$ alone</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$, the vector subspace</td>
+<td>$(3,3)$</td>
+<td>the isotropic cone of the vector subspace</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$, the quaternion subspace</td>
+<td>$(4,0)$</td>
+<td>$0$ alone</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$, the anti-quaternion subspace</td>
+<td>$(0,4)$</td>
+<td>$0$ alone</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$, the Hermitian subspace</td>
+<td>$(1,3)$</td>
+<td>the isotropic cone of $\mathbb{B}_{\Psi}$, all of it non-pure</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$, the anti-Hermitian subspace</td>
+<td>$(3,1)$</td>
+<td>the isotropic cone of $\mathbb{B}_{\Phi}$, all of it non-pure</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Corollary.</strong> Every non-zero element of the centre, the quaternion subspace and the anti-quaternion subspace is invertible. The vector, Hermitian and anti-Hermitian subspaces contain zero divisors, and the origin is the only element of norm zero in those subspaces that is not one.</p>
+<p><em>Proof.</em> The inertias give the values, and the criterion above converts the values into the two statements. On the centre the norm is $Q_t^2$, which vanishes only at the origin. On a pure element the norm is $(\vec Q,\vec Q)$ and on a Hermitian element it is $|a_0|^2-|\vec b|^2$, so a zero in $\mathbb{B}_{\Psi}$ or $\mathbb{B}_{\Phi}$ has non-zero scalar part and is non-pure.</p>
+<p><strong>Remark.</strong> The geometry also uses one mixed real subspace, the split form $W=\operatorname{span}_{\mathbb{R}}\{e_t,\vec e_x,i\vec e_y,i\vec e_z\}$ of real dimension four, on which $\langle\cdot\rangle_{\natural}|_W=a^2+b^2-c^2-d^2$, of inertia $(2,2)$.</p>
 <h2 id="the-four-strata">The Four Strata</h2>
 <p><strong>Definition.</strong> For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$, and with $B^2\neq0$ if $j=1$ and $B^2=0$ if $j=0$.</p>
 <p><strong>Theorem (partition).</strong> The four strata are disjoint, and they exhaust the algebra:</p>
@@ -171,7 +635,7 @@ $$</p>
 <th>stratum</th>
 <th>conditions</th>
 <th>cone expression</th>
-<th>name</th>
+<th>stratum name</th>
 </tr>
 </thead>
 <tbody>
@@ -179,25 +643,25 @@ $$</p>
 <td>$\Sigma_{11}$</td>
 <td>$N\neq0$, $B^2\neq0$</td>
 <td>$\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$</td>
-<td>Regular Radial: Apotent Elements</td>
+<td>Regular Radial</td>
 </tr>
 <tr>
 <td>$\Sigma_{10}$</td>
 <td>$N\neq0$, $B^2=0$</td>
 <td>$\mathcal S\setminus\mathcal N$</td>
-<td>Regular Non-Radial: Scaled Unipotent Elements</td>
+<td>Regular Non-Radial</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>$N=0$, $B^2\neq0$</td>
 <td>$\mathcal N\setminus\mathcal S$</td>
-<td>Non-Regular Radial: Scaled Idempotent Elements</td>
+<td>Non-Regular Radial</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}$</td>
 <td>$N=0$, $B^2=0$</td>
 <td>$\mathcal N\cap\mathcal S$</td>
-<td>Non-Regular Non-Radial: Nilpotent Elements</td>
+<td>Non-Regular Non-Radial</td>
 </tr>
 </tbody>
 </table></div>
@@ -224,21 +688,21 @@ $$</p>
 <td>$\Sigma_{10}$</td>
 <td>$3$</td>
 <td>$6$</td>
-<td>scaled unipotents $Q_tu$, $u$ unipotent</td>
+<td>$Q_tu$ with $(u-e_t)^2=0$</td>
 <td>$\{Q_t\}$, repeated, $Q_t\neq0$</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>$3$</td>
 <td>$6$</td>
-<td>scaled idempotents $\alpha\tilde\Pi_{\mathrm{id}}$</td>
+<td>$\alpha p$ with $p^2=p$, $p\notin\{0,e_t\}$</td>
 <td>$\{\alpha,0\}$, $\alpha\neq0$</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}$</td>
 <td>$2$</td>
 <td>$4$</td>
-<td>non-zero nilpotents of index two, and the origin</td>
+<td>non-zero elements with square zero, and the origin</td>
 <td>$\{0\}$</td>
 </tr>
 </tbody>
@@ -248,9 +712,288 @@ $$</p>
 <li>$\Sigma_{11}$ is the generic stratum: invertible, with two distinct non-zero eigenvalues, a unique two-term spectral decomposition and a finite polar word. It is open and dense, and it is the only stratum on which both the spectral decomposition and the polar decomposition are available at once.</li>
 <li>$\Sigma_{10}$ is the regular non-radial stratum: invertible with a repeated non-zero eigenvalue, and no two-term eigenbasis. It is the independence witness on the invertible side.</li>
 <li>$\Sigma_{01}$ is the non-regular radial stratum: a zero divisor with distinct eigenvalues and a full eigenbasis. It is the independence witness on the non-invertible side.</li>
-<li>$\Sigma_{00}$ is the doubly degenerate stratum: the origin together with the non-zero nilpotents of index two, with repeated eigenvalue zero and no eigenbasis.</li>
+<li>$\Sigma_{00}$ is the doubly degenerate stratum: the origin together with the non-zero elements of square zero, with repeated eigenvalue zero and no eigenbasis.</li>
 </ul>
-<p><strong>Remark (the potencies).</strong> Each stratum is the set of elements with one potency: $\Sigma_{11}$ apotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{00}$ nilpotent. Potency in general, and the proof of the potency of each stratum, are in <em>The Potencies of the Four Strata</em>.</p>
+<h3 id="the-four-strata-compared">The Four Strata Compared</h3>
+<p><strong>The algebraic data of the four strata.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>conditions</th>
+<th>spectrum</th>
+<th>normal form</th>
+<th>norm</th>
+<th>minimal polynomial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>$\{\lambda_+,\lambda_-\}$, distinct and non-zero</td>
+<td>$\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}$, both terms non-zero</td>
+<td>$\lambda_+\lambda_-\neq0$</td>
+<td>$p_{\tilde Q}$, squarefree</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$N\neq0$, $B^2=0$</td>
+<td>$\{Q_t\}$, $Q_t\neq0$</td>
+<td>$Q_te_t$ on $\Sigma_{10}^{\mathrm{s}}$; $Q_tu$ with $u\neq e_t$ unipotent on $\Sigma_{10}^{\mathrm{J}}$</td>
+<td>$Q_t^2\neq0$</td>
+<td>$X-Q_t$ or $(X-Q_t)^2$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>$\{\alpha,0\}$, $\alpha\neq0$</td>
+<td>$\alpha\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent</td>
+<td>$0$</td>
+<td>$p_{\tilde Q}$, squarefree</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$N=0$, $B^2=0$</td>
+<td>$\{0\}$</td>
+<td>$0$ or a non-zero nilpotent of index two</td>
+<td>$0$</td>
+<td>$X$ or $X^2$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (the two degenerate rows as element classes).</strong> The row $\Sigma_{01}$ is the set of non-zero complex multiples of non-trivial idempotents; the row $\Sigma_{00}$ is the origin together with the non-zero nilpotents. Both classes are zero divisors, both are non-invertible, and both lie in the null cone. They differ in the spectral condition: $B^2\neq0$ at the idempotents, so they are Radial, and $B^2=0$ at the nilpotents, so they are Non-Radial; the status table is §<em>Zero-Divisor Status of the Two Null Strata</em> above.</p>
+<p><strong>Remark (the two mixed strata).</strong> $\Sigma_{10}$ and $\Sigma_{01}$ are the independence witnesses: $\Sigma_{10}$ is invertible with no eigenbasis, $\Sigma_{01}$ is a zero divisor with a full one. Neither cone contains the other, and these are the strata that show it.</p>
+<p><strong>Theorem (the norm does not separate the strata).</strong> Let $Q_t\neq0$ and let $\vec\Pi_{\mathrm{nil}}\neq0$ with $\vec\Pi_{\mathrm{nil}}^2=0$. The scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm $Q_t^2$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^2$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^2$. At the other degenerate stratum the same happens: the origin and a non-zero nilpotent share the norm $0$, the trace $0$ and the characteristic polynomial $X^2$, and differ in the minimal polynomial, $X$ against $X^2$.</p>
+<p><em>Proof.</em> The element $\vec\Pi_{\mathrm{nil}}$ is pure and square-zero, so $N(Q_te_t+\vec\Pi_{\mathrm{nil}})=Q_t^2$ and the scalar part is $Q_t$. The scalar satisfies $\tilde Q-Q_te_t=0$; the Jordan element satisfies $(\tilde Q-Q_te_t)^2=0$ and $\tilde Q-Q_te_t\neq0$. The nilpotent case is the same computation at $Q_t=0$.</p>
+<p><strong>Corollary (the norm does not see the strata).</strong> At fixed $Q_t$ the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm, and the origin and every non-zero nilpotent have norm $0$. The norm therefore cannot distinguish the scalar line from the Jordan part, nor the origin from the non-zero nilpotents.</p>
+<h3 id="the-chain-of-invariants">The Chain of Invariants</h3>
+<p><strong>Theorem (what each invariant separates).</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>invariant</th>
+<th>data</th>
+<th>types</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>norm</td>
+<td>$N$</td>
+<td>$2$: the group of invertibles $\Sigma_{11}\cup\Sigma_{10}$ and the null cone $\Sigma_{01}\cup\Sigma_{00}$</td>
+</tr>
+<tr>
+<td>characteristic polynomial</td>
+<td>$(2Q_t,N)$</td>
+<td>$4$: the sectors</td>
+</tr>
+<tr>
+<td>minimal polynomial</td>
+<td>$m_{\tilde Q}$</td>
+<td>$6$: the strata</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count is of degeneration types, not of values: the characteristic polynomial and the minimal polynomial take infinitely many values, and the table counts the patterns into which those values fall.</p>
+<p><em>Proof.</em> The norm separates the invertibles from the non-invertibles. The characteristic polynomial determines the sector by the root pattern of the four cases above, and each of the four patterns occurs. The minimal polynomial is $p_{\tilde Q}$ on $\Sigma_{11}$ and $\Sigma_{01}$; it is $X-Q_t$ on $\Sigma_{10}^{\mathrm{s}}$, $(X-Q_t)^2$ on $\Sigma_{10}^{\mathrm{J}}$, $X$ at the origin and $X^2$ on the non-zero nilpotents.</p>
+<p><strong>Corollary (the sector is the type of the characteristic polynomial).</strong> The partition of $\mathbb{B}$ by the root pattern of $p_{\tilde Q}$ is the partition into the four strata; the full polynomial refines it by the values of $Q_t$ and $N$.</p>
+<p><strong>Corollary (completeness off the cone).</strong> Off $\mathcal S$ the characteristic polynomial is a complete invariant of the similarity class. On $\mathcal S$ exactly two similarity classes share each characteristic polynomial: the scalar class and the Jordan class, or the origin and the nilpotent class at $Q_t=0$. The minimal polynomial separates them.</p>
+<p><em>Proof.</em> This is <em>The Spectrum of a Biquaternion</em>, §<em>The Similarity Classification</em>. Off $\mathcal S$ the eigenvalues are distinct, so the element is diagonalisable with that spectrum. On $\mathcal S$ the scalar class is central and the Jordan class has minimal polynomial $(X-Q_t)^2$.</p>
+<p><strong>Remark (the chain).</strong> Each invariant is a function of the next: the norm is the constant term of $p_{\tilde Q}$, and $p_{\tilde Q}$ is determined by $m_{\tilde Q}$, being $m_{\tilde Q}$ when the minimal polynomial has degree two and $m_{\tilde Q}^2$ when it has degree one. Read downward, information is lost: the norm forgets the sum of the eigenvalues, the characteristic polynomial forgets the defect, the minimal polynomial forgets nothing.</p>
+<h3 id="the-two-decompositions">The Two Decompositions</h3>
+<p><strong>Definition (two-term spectral decomposition).</strong> A <strong>two-term spectral decomposition</strong> of $\tilde Q$ is a writing</p>
+<p>$$
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--},\qquad \lambda_+\neq\lambda_-,
+$$</p>
+<p>with $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ orthogonal idempotents, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$.</p>
+<p><strong>Theorem (the eigenbasis follows the discriminant).</strong></p>
+<p>(i) On $\Sigma_{11}\cup\Sigma_{01}$ there is a unique two-term spectral decomposition, with non-trivial idempotents $\tilde\Pi_{\mathrm{id},++}=(\tilde Q-\lambda_- e_t)/(\lambda_+-\lambda_-),\quad \tilde\Pi_{\mathrm{id},--}=(\tilde Q-\lambda_+ e_t)/(\lambda_--\lambda_+)$.
+(ii) On $\Sigma_{10}^{\mathrm{s}}$ the element is scalar and the decomposition has one term.
+(iii) On $\Sigma_{10}^{\mathrm{J}}$ no non-trivial idempotent commutes with $\tilde Q$, so there is no two-term decomposition.
+(iv) On $\Sigma_{00}$ the same holds off the origin; at the origin only the trivial one-term writing $0=0\cdot e_t$ exists.</p>
+<p><em>Proof.</em> The first two statements and the last are <em>The Spectrum of a Biquaternion</em>, §<em>The Spectral Decomposition</em>, and <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Three Strata</em>. On $\Sigma_{10}^{\mathrm{J}}$ the minimal polynomial is $(X-Q_t)^2$ and the centraliser is the algebra of dual numbers, whose only idempotents are $0$ and $e_t$.</p>
+<p><strong>Definition (modulus–unit polar decomposition).</strong> A <strong>modulus–unit polar decomposition</strong> of $\tilde Q$ is a writing $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\in\mathbb{C}$, $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ and $\langle\tilde U\rangle_{\natural}=1$.</p>
+<p><strong>Theorem (the polar decomposition follows the norm).</strong> A modulus–unit polar decomposition exists exactly on $\Sigma_{11}\cup\Sigma_{10}$; the modulus is a choice of square root of $\langle\tilde Q\rangle_{\natural}$.</p>
+<p><em>Proof.</em> If $N\neq0$, choose a square root $\varrho\,e^{i\theta_{\mathrm{pha}}}$ and set $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$; then $\langle\tilde U\rangle_{\natural}=1$. If $N=0$ and $\tilde Q\neq0$, no $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$ has $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=0$; at the origin the same equation forces $\varrho\,e^{i\theta_{\mathrm{pha}}}=0$. This is the modulus of <em>The Complete Polar Decomposition of a Regular Biquaternion</em>.</p>
+<p><strong>The two decompositions in the strata.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>spectral decomposition</th>
+<th>polar decomposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>two terms, unique</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}^{\mathrm{s}}$</td>
+<td>one term</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}^{\mathrm{J}}$</td>
+<td>none</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>two terms, unique</td>
+<td>no</td>
+</tr>
+<tr>
+<td>origin</td>
+<td>one term</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}\setminus\{0\}$</td>
+<td>none</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Corollary (the two sharpest witnesses).</strong> $\Sigma_{10}^{\mathrm{J}}$ is invertible with a polar decomposition and no eigenbasis; $\Sigma_{01}$ is a zero divisor with an eigenbasis and no polar decomposition. The two failures are independent, and they occur in opposite mixed sectors. The comparison factor by factor is <em>Relations between Polar Decomposition and Eigenbasis of a Biquaternion</em>.</p>
+<h3 id="the-two-operator-loci">The Two Operator Loci</h3>
+<p><strong>Theorem (the rank of left multiplication).</strong> The left multiplication $L_{\tilde Q}(\tilde X)=\tilde Q\tilde X$ has complex rank $4$ on $\Sigma_{11}\cup\Sigma_{10}$, rank $2$ on $\Sigma_{01}$ and on $\Sigma_{00}\setminus\{0\}$, and rank $0$ at the origin.</p>
+<p><em>Proof.</em> If $N\neq0$ then $\tilde Q$ is invertible and $L_{\tilde Q}$ is invertible. If $N=0$ and $\tilde Q\neq0$, the rank is $2$ by <em>The Relations of the Four Products</em>, §<em>The Annihilators</em>. At the origin the map is zero.</p>
+<p><strong>Definition (the two-sided operator).</strong> The <strong>two-sided operator</strong> of $\tilde Q$ is the $\mathbb{C}$-linear operator</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*},
+$$</p>
+<p>where ${}^{*}$ is the Hermitian conjugate of the matrix model.</p>
+<p><strong>Theorem (the two-sided operator is singular on the null cone).</strong> $\mathrm{Sd}_{\tilde Q}$ is singular exactly on $\mathcal N$.</p>
+<p><em>Proof.</em> If $N=0$ and $\tilde Q\neq0$, then $\tilde Q^{\natural}\neq0$ and</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(\tilde Q^{\natural})=\tilde Q\tilde Q^{\natural}\tilde Q^{*}=N\tilde Q^{*}=0.
+$$</p>
+<p>At the origin the operator is zero. Off the origin on the null cone, $\tilde Q$ has rank one in the matrix model; writing $\mathsf M_2(\tilde Q)=uv^{*}$ for column vectors $u,v$ gives $\mathrm{Sd}_{\tilde Q}(\tilde X)=(v^{*}\tilde Xv)\,uu^{*}$, so the image is the line $\mathbb{C}\tilde Q\tilde Q^{*}$ and the rank is one. Conversely, if $N\neq0$ then $\tilde Q$ is invertible and $\mathrm{Sd}_{\tilde Q}^{-1}=\mathrm{Sd}_{\tilde Q^{-1}}$.</p>
+<p><strong>The inner derivation.</strong> The inner derivation $\mathrm{ad}_{\tilde Q}(\tilde X)=\tilde Q\tilde X-\tilde X\tilde Q$ is nilpotent exactly on $\mathcal S$; the computation of $\mathrm{ad}_{\vec Q}^{3}=-4B^{2}\mathrm{ad}_{\vec Q}$ and of the index is in <em>Biquaternion Automorphisms and Derivations</em>, §<em>Derivations over $\mathbb{C}$</em>.</p>
+<p><strong>The three operator readings in the strata.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>rank $L_{\tilde Q}$</th>
+<th>$\mathrm{Sd}_{\tilde Q}$</th>
+<th>$\mathrm{ad}_{\tilde Q}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$4$</td>
+<td>invertible</td>
+<td>not nilpotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$4$</td>
+<td>invertible</td>
+<td>nilpotent, zero on $\Sigma_{10}^{\mathrm{s}}$ and of index $3$ on $\Sigma_{10}^{\mathrm{J}}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$2$</td>
+<td>singular, rank $1$</td>
+<td>not nilpotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$0$ at the origin, $2$ otherwise</td>
+<td>singular, rank $1$ off the origin</td>
+<td>zero at the origin, index $3$ otherwise</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Corollary (the two operator loci).</strong> The two-sided operator is singular exactly on the null cone and the inner derivation is nilpotent exactly on the non-radial cone. The two-sided operator and the rank follow the norm and separate the origin from the non-zero nilpotents, but not the scalar line from the Jordan part. The derivation follows the discriminant and separates both pairs of strata: it is zero on the scalar line and at the origin, and of index three on the Jordan part and on the non-zero nilpotents.</p>
+<h3 id="zero-divisor-status-of-the-two-null-strata">Zero-Divisor Status of the Two Null Strata</h3>
+<p><strong>Definition (the three predicates).</strong> An element is <strong>in the null cone</strong> when $N(\tilde Q)=0$; a <strong>zero divisor</strong> when it is non-zero and has a non-zero one-sided annihilator; <strong>invertible</strong> when it has a two-sided inverse.</p>
+<p>The classes are collected below. The last two rows are the unit $e_t$ and the origin, included for contrast.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>$Q_t$</th>
+<th>$B^2$</th>
+<th>$N$</th>
+<th>spectrum</th>
+<th>minimal polynomial</th>
+<th>in $\mathcal{N}$?</th>
+<th>zero divisor?</th>
+<th>invertible?</th>
+<th>sector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>non-trivial idempotent $\tilde Q_{\mathrm{id}}$</td>
+<td>$\tfrac12$</td>
+<td>$-\tfrac14$</td>
+<td>$0$</td>
+<td>$\{1,0\}$</td>
+<td>$X(X-1)$</td>
+<td>yes</td>
+<td>yes</td>
+<td>no</td>
+<td>$\Sigma_{01}$</td>
+</tr>
+<tr>
+<td>scaled idempotent $\alpha\tilde Q_{\mathrm{id}}$, $\alpha\neq0$</td>
+<td>$\tfrac{\alpha}{2}$</td>
+<td>$-\tfrac{\alpha^2}{4}$</td>
+<td>$0$</td>
+<td>$\{\alpha,0\}$</td>
+<td>$X(X-\alpha)$</td>
+<td>yes</td>
+<td>yes</td>
+<td>no</td>
+<td>$\Sigma_{01}$</td>
+</tr>
+<tr>
+<td>non-zero nilpotent $\tilde Q_{\mathrm{nil}}$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\{0\}$</td>
+<td>$X^2$</td>
+<td>yes</td>
+<td>yes</td>
+<td>no</td>
+<td>$\Sigma_{00}$</td>
+</tr>
+<tr>
+<td>unit $e_t$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$\{1\}$</td>
+<td>$X-1$</td>
+<td>no</td>
+<td>no</td>
+<td>yes</td>
+<td>$\Sigma_{10}$</td>
+</tr>
+<tr>
+<td>origin $0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\{0\}$</td>
+<td>$X$</td>
+<td>yes</td>
+<td>no</td>
+<td>no</td>
+<td>$\Sigma_{00}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two zero-divisor rows agree in the failure columns — $N=0$, in the null cone, a zero divisor, not invertible — and differ in the spectral columns — $Q_t$, $B^2$, the spectrum, the minimal polynomial and the sector. The origin lies in the cone but is not a zero divisor; $e_t$ is an idempotent but is a unit, of norm $1$, outside the cone.</p>
 <h2 id="the-geometry-of-the-arrangement">The Geometry of the Arrangement</h2>
 <p><strong>Dimensions and singularities.</strong> The four curves and their dimensions are in the table above. The null cone and the non-radial cone are each a complex hypersurface of complex dimension $3$; their union is the boundary of $\Sigma_{11}$, of real codimension $2$ and Lebesgue measure zero. The strata $\Sigma_{10}$ and $\Sigma_{01}$ are Zariski-open in $\mathcal S$ and in $\mathcal N$ respectively, of complex dimension $3$. The stratum $\Sigma_{00}$ is the cone over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb P^2$, of complex dimension $2$, smooth off the origin and singular only at the origin.</p>
 <div class="table-scroll"><table>
@@ -301,42 +1044,40 @@ $$</p>
 \Sigma_{10}\cap\mathbb{B}_H=\mathbb{R}^{\times}e_t,\quad
 \Sigma_{11}\cap\mathbb{B}_H=\mathbb{B}_H\setminus(\{0\}\cup\mathbb{R}e_t).
 $$</p>
-<p>On the two indefinite slices $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the two conditions are independent; the intersections of each stratum with those slices are computed in the four stratum articles.</p>
-<h2 id="the-potency-of-each-stratum">The Potency of Each Stratum</h2>
-<p>Each stratum is the set of elements with one of the potencies of the algebra:</p>
+<p>On the two indefinite slices $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the two conditions are independent; the four classes read as follows, with the coefficient $\alpha=2Q_t$ of the scaled idempotents real on $\mathbb{B}_{\Psi}$ and imaginary on $\mathbb{B}_{\Phi}$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>stratum</th>
-<th>potency</th>
+<th>class</th>
+<th>on an indefinite slice</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>$\Sigma_{11}$</td>
 <td>apotent</td>
+<td>the non-zero elements off the light cone and the time axis</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}$</td>
-<td>scaled unipotent</td>
-</tr>
-<tr>
-<td>$\Sigma_{01}$</td>
 <td>scaled idempotent</td>
+<td>the light cone minus its apex: $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t$</td>
 </tr>
 <tr>
-<td>$\Sigma_{00}$</td>
+<td>scaled unipotent</td>
+<td>the punctured time axis only: $\mathbb{R}^{\times}e_t$ on $\mathbb{B}_{\Psi}$ and $i\mathbb{R}^{\times}e_t$ on $\mathbb{B}_{\Phi}$</td>
+</tr>
+<tr>
 <td>nilpotent</td>
+<td>the apex alone</td>
 </tr>
 </tbody>
 </table></div>
-<p>The general notion of potency, and the proof that every element of each of the four strata has exactly one, are in <em>The Potencies of the Four Strata</em>. The invariant names — Regular or Non-Regular, Radial or Non-Radial — and the potencies are two separate readings of the same partition, the first by the values of the two predicates and the second by the property of the element.</p>
+<p>The scaled idempotents are the light rays, and the halving $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ is the map from a lightlike momentum to a state; the scaled unipotents on a slice are the rest frames; the nilpotent name is the apex, where the two cones meet. The intersections of each stratum with the slices are computed in the four stratum articles.</p>
 <h2 id="summary">Summary</h2>
 <p>The algebra is cut by the two quadratic conditions $N=\langle\tilde Q\rangle_{\natural}$ and $B^2$ into four disjoint strata:</p>
 <p>$$
 \mathbb{B}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00},
 $$</p>
-<p>the four quadrants of the pair of predicates $(N\neq0,\ B^2\neq0)$. In cone notation, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, $\Sigma_{01}=\mathcal N\setminus\mathcal S$ and $\Sigma_{00}=\mathcal N\cap\mathcal S$; the two cones are tangent along $\Sigma_{00}$, and neither contains the other. The strata are those of regularity and radiality: invertibility and distinctness of the two eigenvalues, read together.</p>
+<p>the four quadrants of the pair of predicates $(N\neq0,\ B^2\neq0)$. The first condition is the quaternionic norm, multiplicative, whose non-vanishing set is the group of invertibles and whose vanishing set is the null cone: the null cone is the origin together with the zero divisors, it is the zero-divisor set of the four general products and the common core of the zero-divisor sets of the twelve, and it splits by the scalar part into the pure stratum of the nilpotents and the non-pure stratum of the scaled idempotents. In cone notation, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, $\Sigma_{01}=\mathcal N\setminus\mathcal S$ and $\Sigma_{00}=\mathcal N\cap\mathcal S$; the two cones are tangent along $\Sigma_{00}$, and neither contains the other. The strata are those of regularity and radiality: invertibility and distinctness of the two eigenvalues, read together.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -374,20 +1115,42 @@ $$</p>
 <td>$\mathbb{B}_H$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
 <td>the quaternion, material and informational real slices</td>
 </tr>
+<tr>
+<td>$\mathbb{B}^{\times}=\{N\neq0\}$</td>
+<td>the Regular set, the group of invertibles, with inverse $\tilde Q^{\natural}/N$</td>
+</tr>
+<tr>
+<td>$\mathcal Z=\mathcal N\setminus\{0\}$</td>
+<td>the zero-divisor set of the plain product and of the four general products</td>
+</tr>
+<tr>
+<td>$\mathcal N_{\mathrm p}=\{Q_t=0,\ N=0,\ \tilde Q\neq0\}$</td>
+<td>the pure stratum of the null cone, the non-zero nilpotents, $\Sigma_{00}\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>$\mathcal N_{\mathrm{np}}=\{Q_t\neq0,\ N=0\}$</td>
+<td>the non-pure stratum of the null cone, the scaled idempotents, $\Sigma_{01}$</td>
+</tr>
+<tr>
+<td>$\tilde Q=2Q_t\,\tilde Q_{\mathrm{id}}$</td>
+<td>the non-pure zero divisor written with its idempotent $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$</td>
+</tr>
+<tr>
+<td>$\star$</td>
+<td>one of the twelve products of the algebra</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for $\Sigma_{11}$, the generic stratum.</li>
-<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for $\Sigma_{10}$, the scaled unipotents and the scalar line.</li>
-<li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>, for $\Sigma_{01}$, the scaled idempotents.</li>
-<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for $\Sigma_{00}$, the nilpotents and the origin.</li>
-<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, for potency in general and the proof of the potency of each stratum.</li>
-<li><a href="regularity-and-non-regularity-in-the-biquaternion-algebra.html">Regularity and Non-Regularity in the Biquaternion Algebra</a>, for the norm, the null cone and the group of invertibles.</li>
+<li><a href="the-biquaternion-group-of-invertibles-as-a-topological-group.html">The Biquaternion Group of Invertibles as a Topological Group</a>, for the topology of the group of invertibles and its homotopy.</li>
+<li><a href="the-topology-of-the-zero-divisor-cone.html">The Topology of the Zero-Divisor Cone</a>, for the link, the singular apex and the projectivised cone.</li>
+<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the Peirce factorisation of the non-pure zero divisors.</li>
+<li><a href="remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a>, for the inertias of the norm on the six subspaces.</li>
+<li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a> and <a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the non-pure and the pure strata of the null cone.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, for the four general products and their forms.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the discriminant, the spectral criterion and the non-radial cone.</li>
-<li><a href="relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata</a>, for the comparison of the two conditions and the chain of invariants.</li>
-<li><a href="potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata</a>, for the classification of every element by its shape.</li>
-<li><a href="idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>, for the two zero-divisor classes.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, for the four strata read as apotent, scaled unipotent, scaled idempotent and nilpotent.</li>
 <li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, for the algebra and its conventions.</li>
 </ul>
       </div>

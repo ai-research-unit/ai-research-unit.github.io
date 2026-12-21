@@ -100,7 +100,7 @@ that the pole is not the whole integral.</p>
 <h2 id="the-one-divergence">The One Divergence</h2>
 <p>The photon's self-energy is transverse,</p>
 <p>$$
-\Pi_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Pi(k^{2}),
+\Sigma_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Sigma(k^{2}),
 $$</p>
 <p>and its divergent part is a constant times the transverse projector. The transversality is not an accident of the
 calculation: it is the Ward identity, and it is what forbids the mass term $m_\gamma^{2}\delta_{\imath\jmath}$ that a
@@ -108,14 +108,14 @@ non-transverse polarisation would generate.</p>
 <p><strong>The integral.</strong> The one-loop diagram is a fermion loop with two photon legs. With the vertex $2\sqrt{2}\,\pi e\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$
 and the fermion propagator of the rules article,</p>
 <p>$$
-i\Pi_{\imath\jmath}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
+i\Sigma_{\imath\jmath}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
 \operatorname{tr}\left[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\frac{i(i\sum_{\imath}(q+k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{(q+k)^{2}-m^{2}}
 iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\frac{i(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{q^{2}-m^{2}}\right].
 $$</p>
 <p>The two propagators are combined with Feynman parameters, the loop momentum is shifted, and the trace is taken with the
 four-vector identities of the tree article. The result is finite except for one pole:</p>
 <p>$$
-\Pi(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
+\Sigma(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
 \left[\frac{1}{\bar\epsilon}
 +\ln\frac{m^{2}-x(1-x)k^{2}}{\mu^{2}}\right]+\text{finite},
 \qquad
@@ -128,7 +128,7 @@ $2e^{2}/3$, which is the $Z_3$ of the box. In units of $2\pi\alpha_u$ (with $e^{
 \qquad
 Z_3=1-\frac{2\pi\alpha_u}{3\pi}\frac{1}{\bar\epsilon}.
 $$</p>
-<p><strong>What the divergence is.</strong> $\Pi(k^{2})$ has a quadratic divergence and a logarithmic one. The quadratic one is a
+<p><strong>What the divergence is.</strong> $\Sigma(k^{2})$ has a quadratic divergence and a logarithmic one. The quadratic one is a
 photon mass, forbidden by gauge invariance; the logarithmic one is the field renormalisation. The regulator preserves
 the gauge symmetry, so the quadratic piece cancels and only the logarithm survives. Dimensional regularisation makes
 the statement literal: a power divergence is set to zero by the integration measure, and the logarithm is the pole
@@ -146,7 +146,7 @@ theory stays massless. It is not a coupling divergence of the vertex alone: the 
 cancels against the fermion self-energy's by the Ward identity.</p>
 <p><strong>The finite part.</strong> At large $k^{2}$ the logarithm dominates,</p>
 <p>$$
-\Pi(k^{2})\to\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\Sigma(k^{2})\to\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
 $$</p>
 <p>and the constant $5/3$ comes from
 $\int_0^1x(1-x)\ln(x(1-x))\mathrm dx=2\times(-5/36)=-5/18$, multiplied by the $4\alpha_u$:
@@ -336,7 +336,7 @@ $$</p>
 puts virtual pairs between the probe and the charge, and at short distance the screening is incomplete, so the
 effective charge is larger. The sign is the same sign as the positivity of the spectral density,</p>
 <p>$$
-\mathrm{Im}\,\Pi(k^{2})=\frac{2\pi\alpha_u}{3}\left(1+\frac{2m^{2}}{k^{2}}\right)
+\mathrm{Im}\,\Sigma(k^{2})=\frac{2\pi\alpha_u}{3}\left(1+\frac{2m^{2}}{k^{2}}\right)
 \sqrt{1-\frac{4m^{2}}{k^{2}}}\;\theta(k^{2}-4m^{2})&gt;0,
 $$</p>
 <p>and it is not a choice.</p>
@@ -431,7 +431,7 @@ difference, $1.7\times10^{-6}$, is the two-loop and hadronic series, and it is f
 <li>The divergent object. The photon self-energy, transverse; one $Z_3$.</li>
 <li>The pole's coefficient. $\int_0^1x(1-x)\mathrm dx=1/6$; $1/6\times4e^{2}=2e^{2}/3$.</li>
 <li>The $2\pi\alpha_u$ form. $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$; $2e^{2}/3=2\pi\alpha_u/(3\pi)$.</li>
-<li>The large-$k^{2}$ part. $\Pi\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$.</li>
+<li>The large-$k^{2}$ part. $\Sigma\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$.</li>
 <li>The constants. $Z_1=Z_2=1-\alpha_u/2\bar\epsilon)$ in Feynman gauge; ratio $1$ exactly.</li>
 <li>The beta. $\beta(e)=2e^{3}/3$; $\beta(\alpha_u)=4\alpha_u^{2}/3$ per species.</li>
 <li>The weight. $b=2/3$ per species in $\mathrm d(2\pi\alpha_u)/\mathrm d\ln\mu=b\alpha_u^{2}/\pi$.</li>
@@ -486,7 +486,7 @@ twice.</p>
 <td>the dimensional-regularisation pole</td>
 </tr>
 <tr>
-<td>$\Pi_{\imath\jmath}(k)$</td>
+<td>$\Sigma_{\imath\jmath}(k)$</td>
 <td>the vacuum polarisation, transverse</td>
 </tr>
 <tr>

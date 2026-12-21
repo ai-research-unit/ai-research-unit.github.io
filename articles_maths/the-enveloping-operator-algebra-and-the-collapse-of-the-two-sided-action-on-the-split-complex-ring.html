@@ -87,10 +87,10 @@
 <h3 id="the-four-idempotents">The Four Idempotents</h3>
 <p><strong>Proposition.</strong> The elements</p>
 <p>$$
-\Pi_+\otimes\Pi_+, \quad \Pi_+\otimes\Pi_-, \quad \Pi_-\otimes\Pi_+, \quad \Pi_-\otimes\Pi_-
+\Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},++}, \quad \Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},--}, \quad \Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},++}, \quad \Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},--}
 $$</p>
 <p>are orthogonal idempotents summing to $1\otimes1$, and they are $\tfrac14(1\pm j)\otimes(1\pm j)$.</p>
-<p><strong>Proof.</strong> $(\Pi_i\otimes\Pi_j)^2=\Pi_i^2\otimes\Pi_j^2=\Pi_i\otimes\Pi_j$, and the products of distinct pairs vanish componentwise; the sum of the four is $(\Pi_++\Pi_-)\otimes(\Pi_++\Pi_-)=1\otimes1$. The displayed form is the expansion of $\tfrac14(1\pm j)(1\pm j)$.</p>
+<p><strong>Proof.</strong> $(\Pi_i\otimes\Pi_j)^2=\Pi_i^2\otimes\Pi_j^2=\Pi_i\otimes\Pi_j$, and the products of distinct pairs vanish componentwise; the sum of the four is $(\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--})\otimes(\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--})=1\otimes1$. The displayed form is the expansion of $\tfrac14(1\pm j)(1\pm j)$.</p>
 <p>So $E$ is the product of four copies of $\mathbb{R}$, and its identity is $1\otimes1$, not $1$. The distinction matters for the action: the idempotent $1\otimes1$ acts as the identity operator, while each of the four small idempotents acts as a multiplication by an idempotent of the ring.</p>
 <h2 id="the-two-sided-action">The Two-Sided Action</h2>
 <h3 id="the-definition_1">The Definition</h3>
@@ -109,7 +109,7 @@ $$</p>
 <h3 id="the-image-and-the-kernel">The Image and the Kernel</h3>
 <p><strong>Theorem.</strong> The map $e\mapsto(e\cdot)$ from $E$ to $\operatorname{End}_{\mathbb{R}}(\mathbb{C}_{\mathrm{spl}})$ has image of real dimension two and kernel of real dimension two.</p>
 <p><strong>Proof.</strong> The map factors as $E\to\mathbb{C}_{\mathrm{spl}}\to\operatorname{End}_{\mathbb{R}}(\mathbb{C}_{\mathrm{spl}})$, the first arrow the multiplication $m$ and the second the multiplication operator $L_Q$. The second is injective and its image has dimension two; the first is onto and its kernel has dimension $4-2=2$.</p>
-<p>In the four idempotents the kernel is spanned by the two off-diagonal ones, $\Pi_+\otimes\Pi_-$ and $\Pi_-\otimes\Pi_+$: their products $B_+C_-$ and $B_-C_+$ vanish, so they act by zero. The action sees the two diagonal coefficients of the tensor and ignores the two off-diagonal ones; the algebra $E$ is four-dimensional, the operator algebra it generates is two-dimensional, and the loss is exactly the two idempotents that mix the components.</p>
+<p>In the four idempotents the kernel is spanned by the two off-diagonal ones, $\Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},++}$: their products $B_+C_-$ and $B_-C_+$ vanish, so they act by zero. The action sees the two diagonal coefficients of the tensor and ignores the two off-diagonal ones; the algebra $E$ is four-dimensional, the operator algebra it generates is two-dimensional, and the loss is exactly the two idempotents that mix the components.</p>
 <h3 id="the-non-faithfulness">The Non-Faithfulness</h3>
 <p><strong>Corollary.</strong> The action is not faithful, and the ring is not a faithful module over its enveloping algebra.</p>
 <p><strong>Proof.</strong> The kernel is two-dimensional, so two distinct elements of $E$ act by the same operator; and a faithful action has trivial kernel.</p>
@@ -135,7 +135,7 @@ $$</p>
 <p>The collapse has one cause and one measure. <strong>The cause</strong> is the identity $BXC=XBC$, which is commutativity. <strong>The measure</strong> is the kernel of the multiplication $m:E\to\mathbb{C}_{\mathrm{spl}}$, of dimension two, spanned by the two idempotents that mix the components. Where the ring is a product of two copies of a field, the enveloping algebra is a product of four, and the action of the product is the action of its diagonal: the two off-diagonal factors act by zero.</p>
 <h2 id="summary">Summary</h2>
 <p>The enveloping algebra of the split ring over $\mathbb{R}$ is $\mathbb{R}^4$, with the four orthogonal idempotents $\Pi_i\otimes\Pi_j$ summing to $1\otimes1$. Its action on the ring by $\sum B_i\otimes C_i:X\mapsto\sum B_iXC_i$ collapses to $X\mapsto X\sum_iB_iC_i$, so every two-sided operator is the multiplication by a single element.</p>
-<p>The image of the action has real dimension two and its kernel has real dimension two, spanned by the two off-diagonal idempotents $\Pi_+\otimes\Pi_-$ and $\Pi_-\otimes\Pi_+$; the action is not faithful, and the two-sided operators add nothing to the one-sided ones. The composition of the operators is the multiplication of the parameters, and the image is a copy of the ring inside the endomorphism algebra.</p>
+<p>The image of the action has real dimension two and its kernel has real dimension two, spanned by the two off-diagonal idempotents $\Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},++}$; the action is not faithful, and the two-sided operators add nothing to the one-sided ones. The composition of the operators is the multiplication of the parameters, and the image is a copy of the ring inside the endomorphism algebra.</p>
 <p>The collapse is commutativity. Over $\mathbb{C}$ it happens as well, the enveloping algebra over $\mathbb{R}$ being $\mathbb{C}\oplus\mathbb{C}$ with two of its four real parameters surviving; in a non-commutative ring it does not happen, because the left and right multiplications differ and the two-sided operators form a strictly larger family.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>

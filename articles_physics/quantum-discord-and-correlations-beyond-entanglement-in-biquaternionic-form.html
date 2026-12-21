@@ -136,17 +136,23 @@ $$</p>
 <h3 id="measurement-on-one-subsystem">Measurement on one subsystem</h3>
 <p>To extract classical information from a bipartite quantum state one must measure. A projective measurement on $B$ along a direction $\vec u$ has idempotents</p>
 <p>$$
-\tilde\Pi_{\mathrm{id},\pm} = \tfrac12\bigl(e_t \pm i\vec u\bigr) \quad\text{on }B,
+\tilde\Pi_{\mathrm{id},++} = \tfrac12\bigl(e_t + i\vec u\bigr) \quad\text{on }B,
 \qquad
- e_t\otimes\tilde\Pi_{\mathrm{id},\pm} \ \text{on } AB ,
+ e_t\otimes\tilde\Pi_{\mathrm{id},++} \ \text{on } AB ,
+,\qquad 
+\tilde\Pi_{\mathrm{id},--} = \tfrac12\bigl(e_t - i\vec u\bigr) \quad\text{on }B,
+\qquad
+ e_t\otimes\tilde\Pi_{\mathrm{id},--} \ \text{on } AB ,
 $$</p>
-<p>with outcomes of probability $p_\pm = 4\,\mathrm{S}[(e_t\otimes\tilde\Pi_{\mathrm{id},\pm})\tilde{Ϛ}_{\Psi,AB}]$ at normalisation, and conditional states of $A$</p>
+<p>with outcomes of probability $p_+ = 4\,\mathrm{S}[(e_t\otimes\tilde\Pi_{\mathrm{id},++})\tilde{Ϛ}_{\Psi,AB}],\quad p_- = 4\,\mathrm{S}[(e_t\otimes\tilde\Pi_{\mathrm{id},--})\tilde{Ϛ}_{\Psi,AB}]$ at normalisation, and conditional states of $A$</p>
 <p>$$
-\tilde{Ϛ}_{\Psi,A|\pm} = \frac{2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},\pm})\tilde{Ϛ}_{\Psi,AB}(e_t\otimes\tilde\Pi_{\mathrm{id},\pm})\bigr]}{p_\pm}.
+\tilde{Ϛ}_{\Psi,A|+} = \frac{2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},++})\tilde{Ϛ}_{\Psi,AB}(e_t\otimes\tilde\Pi_{\mathrm{id},++})\bigr]}{p_+}.
+,\qquad 
+\tilde{Ϛ}_{\Psi,A|-} = \frac{2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},--})\tilde{Ϛ}_{\Psi,AB}(e_t\otimes\tilde\Pi_{\mathrm{id},--})\bigr]}{p_-}.
 $$</p>
-<p>The conditional entropy of $A$ given the measurement is $S(A|\{\tilde\Pi_{\mathrm{id}}\}) = \sum_\pm p_\pm S(\tilde{Ϛ}_{\Psi,A|\pm})$, and the <strong>classical mutual information</strong> extractable by that measurement is</p>
+<p>The conditional entropy of $A$ given the measurement is $S(A|\{\tilde Q_{\mathrm{id}}\}) = \sum_\pm p_\pm S(\tilde{Ϛ}_{\Psi,A|\pm})$, and the <strong>classical mutual information</strong> extractable by that measurement is</p>
 <p>$$
-J(A|B)_{\vec u} = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(A|\{\tilde\Pi_{\mathrm{id}}\}\bigr),
+J(A|B)_{\vec u} = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(A|\{\tilde Q_{\mathrm{id}}\}\bigr),
 $$</p>
 <p>the information about $A$ gained by measuring $B$. The <strong>quantum discord</strong> is</p>
 <p>$$
@@ -158,8 +164,12 @@ $$</p>
 <h3 id="discord-for-bell-diagonal-states">Discord for Bell-diagonal states</h3>
 <p>For Bell-diagonal states the calculation is explicit. A measurement of the coordinate $i\vec e_j$ on $B$ has the two outcomes with equal probability $\tfrac12$, and it leaves $A$ in the conditional states</p>
 <p>$$
-\tilde{Ϛ}_{\Psi,A|\pm} = 2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},j,\pm})\tilde{Ϛ}_{\Psi,AB}\bigr]\Big/\tfrac12
-= \tfrac{1}{2}\bigl(e_t \pm c_j\,i\vec e_j\bigr),
+\begin{aligned}
+\tilde{Ϛ}_{\Psi,A|+} &amp;= 2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},j,++})\tilde{Ϛ}_{\Psi,AB}\bigr]\Big/\tfrac12
+= \tfrac{1}{2}\bigl(e_t + c_j\,i\vec e_j\bigr),\\
+\tilde{Ϛ}_{\Psi,A|-} &amp;= 2\,\mathrm{S}_B\bigl[(e_t\otimes\tilde\Pi_{\mathrm{id},j,--})\tilde{Ϛ}_{\Psi,AB}\bigr]\Big/\tfrac12
+= \tfrac{1}{2}\bigl(e_t - c_j\,i\vec e_j\bigr),
+\end{aligned}
 $$</p>
 <p>whose eigenvalues are $\tfrac12(1\pm c_j)$ and whose entropies are $h_2\!\left(\tfrac{1\pm c_j}{2}\right)$, with $h_2$ the binary entropy in bits. The conditional entropy of that measurement is therefore</p>
 <p>$$
@@ -278,7 +288,7 @@ $$</p>
 <p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
 <h3 id="the-peirce-basis">The Peirce Basis</h3>
 <p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
 <p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="summary">Summary</h2>
 <p>The quantum discord of a bipartite state is the difference between the quantum mutual information and the classical mutual information extractable by a local measurement:</p>
@@ -287,7 +297,7 @@ D(A|B) = I(A:B) - \max_{\vec u} J(A|B)_{\vec u},
 \qquad
 I(A:B) = S(\tilde{Ϛ}_{\Psi,A})+S(\tilde{Ϛ}_{\Psi,B})-S(\tilde{Ϛ}_{\Psi,AB}),
 \qquad
-J(A|B)_{\vec u} = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(A\,|\,\{\tilde\Pi_{\mathrm{id}}\}\bigr).
+J(A|B)_{\vec u} = S(\tilde{Ϛ}_{\Psi,A}) - S\bigl(A\,|\,\{\tilde Q_{\mathrm{id}}\}\bigr).
 $$</p>
 <p>In the two-qubit algebra $\mathbb{B}\otimes\mathbb{B}$ the Bell-diagonal states $\tilde{Ϛ}_{\Psi,AB} = \sum_\epsilon p_\epsilon \tilde\Pi_{\mathrm{id},\epsilon}$ are parametrized by the three readings of the plain form</p>
 <p>$$
@@ -334,11 +344,11 @@ $$</p>
 <td>Quantum mutual information</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id},\pm} = \tfrac12(e_t\pm i\vec u)$</td>
+<td>$\tilde\Pi_{\mathrm{id},++} = \tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--} = \tfrac12(e_t- i\vec u)$</td>
 <td>Projective measurement on $B$</td>
 </tr>
 <tr>
-<td>$J(A\lvert B) = S(\tilde{Ϛ}_{\Psi,A})-S(A\rvert\{\tilde\Pi_{\mathrm{id}}\})$</td>
+<td>$J(A\lvert B) = S(\tilde{Ϛ}_{\Psi,A})-S(A\rvert\{\tilde Q_{\mathrm{id}}\})$</td>
 <td>Classical mutual information</td>
 </tr>
 <tr>

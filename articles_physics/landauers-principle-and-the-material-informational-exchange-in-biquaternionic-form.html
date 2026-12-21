@@ -114,9 +114,9 @@ $$</p>
 <p>Two refinements are worth recording because they structure the later articles. First, the bound is <strong>tight</strong>, and a protocol that erases quasistatically while keeping the memory in equilibrium with the bath attains it; the excess is the entropy produced by a finite-rate protocol. Second, the bound is a statement about the <strong>marginal</strong> memory: if the memory is correlated with another system, the bound is modified by the correlation, and the corrected statement is the subject of the companion article <em>Maxwell's Demon and the Informational Sector in Biquaternionic Form</em>. The marginal form above is the case of vanishing correlation.</p>
 <h2 id="the-two-ledgers">The Two Ledgers</h2>
 <h3 id="the-informational-ledger">The Informational Ledger</h3>
-<p>A classical bit in the informational sector is a state diagonal in a pointer basis $\{\tilde\Pi_{\mathrm{id},+}(\vec u),\tilde\Pi_{\mathrm{id},-}(\vec u)\}$:</p>
+<p>A classical bit in the informational sector is a state diagonal in a pointer basis $\{\tilde\Pi_{\mathrm{id},++}(\vec u),\tilde\Pi_{\mathrm{id},--}(\vec u)\}$:</p>
 <p>$$
-\tilde{Ϛ}_{\Psi} = p_+\,\tilde\Pi_{\mathrm{id},+}(\vec u) + p_-\,\tilde\Pi_{\mathrm{id},-}(\vec u), \qquad p_\pm \ge 0, \quad p_+ + p_- = 1 .
+\tilde{Ϛ}_{\Psi} = p_+\,\tilde\Pi_{\mathrm{id},++}(\vec u) + p_-\,\tilde\Pi_{\mathrm{id},--}(\vec u), \qquad p_\pm \ge 0, \quad p_+ + p_- = 1 .
 $$</p>
 <p>Its Bloch vector is $\vec s_{\Psi} = (p_+ - p_-)\vec u$, of length $|\vec s_{\Psi}| = |p_+ - p_-| \le 1$, and its entropy functional is</p>
 <p>$$
@@ -151,24 +151,24 @@ $$</p>
 <h3 id="the-erasure-map">The Erasure Map</h3>
 <p><strong>Erasure</strong> is the reset of the memory to one standard pointer state, independent of its prior state. In the sector it is the map</p>
 <p>$$
-\mathcal{E}_{\vec u} : \tilde{Ϛ}_{\Psi} \longmapsto \tilde\Pi_{\mathrm{id},+}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}),
+\mathcal{E}_{\vec u} : \tilde{Ϛ}_{\Psi} \longmapsto \tilde\Pi_{\mathrm{id},++}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}),
 $$</p>
-<p>which discards the state entirely and returns the fixed idempotent, scaled by the doubled scalar part; on the states of the sector, $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 1$ and the image is $\tilde\Pi_{\mathrm{id},+}(\vec u)$ itself. Written with the trace factor the map is linear; on the Bloch ball it acts by</p>
+<p>which discards the state entirely and returns the fixed idempotent, scaled by the doubled scalar part; on the states of the sector, $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 1$ and the image is $\tilde\Pi_{\mathrm{id},++}(\vec u)$ itself. Written with the trace factor the map is linear; on the Bloch ball it acts by</p>
 <p>$$
 \vec s_{\Psi} \longmapsto \vec u,
 $$</p>
 <p>a constant map, which drives every state to the same point of the sphere.</p>
-<p>The reset is <strong>not</strong> the limit of the dephasing flow, and the distinction is worth drawing because the two are easily conflated. Dephasing preserves the axial component $\vec u\cdot\vec s_{\Psi}$ and converges only to the projection $\vec s_{\Psi}\mapsto(\vec u\cdot\vec s_{\Psi})\vec u$ onto the pointer diameter, so it never moves a state that points the other way; a state with $\vec s_{\Psi} = -\tfrac{1}{2}\vec u$, for instance, is fixed by full dephasing and is sent to $+\vec u$ by the reset. The reset is instead the $r'_t\to\infty$ limit of a <strong>non-unital</strong> contraction semigroup — the amplitude-damping, or thermalising, semigroup whose stationary state is $\tilde\Pi_{\mathrm{id},+}(\vec u)$ — and it is precisely the non-unitality, absent from dephasing, that lets it move the state off the diameter and change the axial component.</p>
-<p>The map is linear, completely positive, trace-preserving and idempotent, but it is <strong>not unital</strong>: it sends the maximally mixed state to a pure state, $\mathcal{E}_{\vec u}(e_t/2) = \tilde\Pi_{\mathrm{id},+}(\vec u) \neq e_t/2$. It is therefore not a coarse-graining in the sense of the companion article, whose conditional expectations fix the maximally mixed state; it is the composition of the pointer coarse-graining with a reset, and the non-unital character is exactly what allows it to <strong>lower</strong> the entropy of the memory. The deficit is not created or destroyed by the map; it is exported to the environment, where it appears as the heat of the following section.</p>
+<p>The reset is <strong>not</strong> the limit of the dephasing flow, and the distinction is worth drawing because the two are easily conflated. Dephasing preserves the axial component $\vec u\cdot\vec s_{\Psi}$ and converges only to the projection $\vec s_{\Psi}\mapsto(\vec u\cdot\vec s_{\Psi})\vec u$ onto the pointer diameter, so it never moves a state that points the other way; a state with $\vec s_{\Psi} = -\tfrac{1}{2}\vec u$, for instance, is fixed by full dephasing and is sent to $+\vec u$ by the reset. The reset is instead the $r'_t\to\infty$ limit of a <strong>non-unital</strong> contraction semigroup — the amplitude-damping, or thermalising, semigroup whose stationary state is $\tilde\Pi_{\mathrm{id},++}(\vec u)$ — and it is precisely the non-unitality, absent from dephasing, that lets it move the state off the diameter and change the axial component.</p>
+<p>The map is linear, completely positive, trace-preserving and idempotent, but it is <strong>not unital</strong>: it sends the maximally mixed state to a pure state, $\mathcal{E}_{\vec u}(e_t/2) = \tilde\Pi_{\mathrm{id},++}(\vec u) \neq e_t/2$. It is therefore not a coarse-graining in the sense of the companion article, whose conditional expectations fix the maximally mixed state; it is the composition of the pointer coarse-graining with a reset, and the non-unital character is exactly what allows it to <strong>lower</strong> the entropy of the memory. The deficit is not created or destroyed by the map; it is exported to the environment, where it appears as the heat of the following section.</p>
 <p>The map is <strong>rank two</strong>: it has a Kraus representation with two operators. In the pointer basis they are</p>
 <p>$$
-M_{\mathrm{kraus},1} = \tilde\Pi_{\mathrm{id},0}, \qquad M_{\mathrm{kraus},2} = f_0 f_1^{*} ,
+M_{\mathrm{kraus},1} = \tilde Q_{\mathrm{id},0}, \qquad M_{\mathrm{kraus},2} = f_0 f_1^{*} ,
 $$</p>
-<p>where $M_{\mathrm{kraus},1}$ is $\tilde\Pi_{\mathrm{id},+}(\vec u)$ itself and $M_{\mathrm{kraus},2}$ is its raising companion, the off-diagonal element that carries the second logical state into the first. They satisfy $\sum_a K_a^\dagger K_a = e_t$ and $\sum_a K_a\,\tilde{Ϛ}_{\Psi}\,K_a^\dagger = \tilde\Pi_{\mathrm{id},+}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which is $\tilde\Pi_{\mathrm{id},+}(\vec u)$ on every state. The completeness and the reset property are elementary matrix identities; they were checked explicitly in the $2\times2$ representation, where $\sum_a K_a^\dagger K_a = I$ and the image of an arbitrary state $\tilde{Ϛ}_{\Psi}$ is $\tilde\Pi_{\mathrm{id},+}$ independent of $\tilde{Ϛ}_{\Psi}$. The minimal Kraus rank of the reset channel is two.</p>
+<p>where $M_{\mathrm{kraus},1}$ is $\tilde\Pi_{\mathrm{id},++}(\vec u)$ itself and $M_{\mathrm{kraus},2}$ is its raising companion, the off-diagonal element that carries the second logical state into the first. They satisfy $\sum_a K_a^\dagger K_a = e_t$ and $\sum_a K_a\,\tilde{Ϛ}_{\Psi}\,K_a^\dagger = \tilde\Pi_{\mathrm{id},++}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which is $\tilde\Pi_{\mathrm{id},++}(\vec u)$ on every state. The completeness and the reset property are elementary matrix identities; they were checked explicitly in the $2\times2$ representation, where $\sum_a K_a^\dagger K_a = I$ and the image of an arbitrary state $\tilde{Ϛ}_{\Psi}$ is $\tilde\Pi_{\mathrm{id},++}$ independent of $\tilde{Ϛ}_{\Psi}$. The minimal Kraus rank of the reset channel is two.</p>
 <h3 id="the-entropy-change">The Entropy Change</h3>
 <p>The entropy change of the memory is the difference between the entropies of the image and the state:</p>
 <p>$$
-\delta\mathcal{S} = \mathcal{S}\!\left(\tilde\Pi_{\mathrm{id},+}(\vec u)\right) - \mathcal{S}(\tilde{Ϛ}_{\Psi}) = 0 - \mathcal{S}(\tilde{Ϛ}_{\Psi}) = -\mathcal{S}(\tilde{Ϛ}_{\Psi}),
+\delta\mathcal{S} = \mathcal{S}\!\left(\tilde\Pi_{\mathrm{id},++}(\vec u)\right) - \mathcal{S}(\tilde{Ϛ}_{\Psi}) = 0 - \mathcal{S}(\tilde{Ϛ}_{\Psi}) = -\mathcal{S}(\tilde{Ϛ}_{\Psi}),
 $$</p>
 <p>because the erased state is pure, hence a zero divisor, hence of zero entropy. Erasure therefore removes exactly the state's entropy and nothing else. Three cases are worth isolating.</p>
 <p><strong>A full bit.</strong> For the maximally ignorant pointer state, $p_\pm = \tfrac{1}{2}$,</p>
@@ -177,13 +177,13 @@ $$</p>
 $$</p>
 <p>using $h(0) = \ln 2$.</p>
 <p><strong>A biased bit.</strong> For a classical bit with $|\vec s_{\Psi}| = |p_+ - p_-| \ne 0$, the removal is $\delta\mathcal{S} = -h(|\vec s_{\Psi}|)$, less than a full bit.</p>
-<p><strong>A superposition.</strong> For the interior state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(\tilde\Pi_{\mathrm{id},+}(\vec e_x) + \tilde\Pi_{\mathrm{id},+}(\vec e_y))$, with $\vec s_{\Psi} = \tfrac{1}{2}(\vec e_x+\vec e_y)$ and $|\vec s_{\Psi}| = 1/\sqrt{2}$, the functional gives $\mathcal{S} = 0.4164955307$ and erasure to any idempotent gives</p>
+<p><strong>A superposition.</strong> For the interior state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(\tilde\Pi_{\mathrm{id},++}(\vec e_x) + \tilde\Pi_{\mathrm{id},++}(\vec e_y))$, with $\vec s_{\Psi} = \tfrac{1}{2}(\vec e_x+\vec e_y)$ and $|\vec s_{\Psi}| = 1/\sqrt{2}$, the functional gives $\mathcal{S} = 0.4164955307$ and erasure to any idempotent gives</p>
 <p>$$
 \delta\mathcal{S} = -0.4164955307 .
 $$</p>
 <p>The entropy removed is the state's own, whether the state is a classical mixture or a superposition; the erasure map does not care which. Note the direction: the entropy <strong>falls</strong>, which is the opposite of the behavior of a coarse-graining in the companion article, where the functional is monotone increasing under the map. The difference is the non-unitality. A unital trace-preserving map cannot lower the entropy of its input; a non-unital one can, and the deficit is exported to whatever the map is coupled to. Erasure is the extreme case, in which the whole entropy of the state is removed and the whole of it must appear elsewhere.</p>
 <h3 id="erasure-is-irreversible">Erasure Is Irreversible</h3>
-<p>The erasure map is a contraction with an empty spectrum: its linear part on the Bloch vector is $L = 0$, so in the language of the companion article <em>The Lyapunov Exponent and Information Loss in the Biquaternion Framework</em> the state is contracted to a point and no distinction survives. The map is not invertible — infinitely many states share the image $\tilde\Pi_{\mathrm{id},+}$ — and it is the prototype of an <strong>irreversible</strong> operation. A reversible operation, by contrast, is a rotor conjugation, which preserves the biquaternion norm and increases no entropy. Erasure is where the framework's reversible and irreversible classes separate, and it is the operation that carries the entire thermodynamic cost.</p>
+<p>The erasure map is a contraction with an empty spectrum: its linear part on the Bloch vector is $L = 0$, so in the language of the companion article <em>The Lyapunov Exponent and Information Loss in the Biquaternion Framework</em> the state is contracted to a point and no distinction survives. The map is not invertible — infinitely many states share the image $\tilde\Pi_{\mathrm{id},++}$ — and it is the prototype of an <strong>irreversible</strong> operation. A reversible operation, by contrast, is a rotor conjugation, which preserves the biquaternion norm and increases no entropy. Erasure is where the framework's reversible and irreversible classes separate, and it is the operation that carries the entire thermodynamic cost.</p>
 <h2 id="the-material-cost-and-the-exchange-rate">The Material Cost and the Exchange Rate</h2>
 <h3 id="the-combined-statement">The Combined Statement</h3>
 <p>The memory is not isolated. Its entropy change is compensated by the environment, and the second law for the pair is</p>
@@ -242,7 +242,7 @@ $$</p>
 </tr>
 <tr>
 <td>Erasure</td>
-<td>reset to $\tilde\Pi_{\mathrm{id},+}(\vec u)$</td>
+<td>reset to $\tilde\Pi_{\mathrm{id},++}(\vec u)$</td>
 <td>$-\mathcal{S}(\tilde{Ϛ}_{\Psi})$ on the memory, $+\mathcal{S}(\tilde{Ϛ}_{\Psi})$ on the environment</td>
 <td>$-\infty$ (linear part $L=0$)</td>
 </tr>
@@ -262,10 +262,10 @@ with $S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$. If the Hamiltoni
 $$
 W_{\mathrm{cost}}\ge \beta^{-1}\bigl(S(\tilde\rho)-S(\tilde\sigma)\bigr).
 $$
-For a classical bit erased to a pure pointer state this is the familiar $\beta^{-1}\log2$. The factor $2\,\mathrm{Sc}$ is the same trace convention used in the thermal articles: on a rank-one idempotent $2\,\mathrm{Sc}(\widetilde\Pi)=1$, so the maximally mixed qubit has $S=\log2$ and the entropy-only erasure cost is $\beta^{-1}\log2$. The classical Landauer price is therefore not an independent formula; it is the special case in which the state is diagonal in a degenerate pointer basis.</p>
-<p><strong>The thermal qubit check.</strong> Take the shifted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$ and $S=0.562335$ nats. Erasing this thermal state to the ground state $\widetilde\Pi_{\mathrm{id},+}$ has free-energy cost
+For a classical bit erased to a pure pointer state this is the familiar $\beta^{-1}\log2$. The factor $2\,\mathrm{Sc}$ is the same trace convention used in the thermal articles: on a rank-one idempotent $2\,\mathrm{Sc}(\widetilde Q_{\mathrm{id}})=1$, so the maximally mixed qubit has $S=\log2$ and the entropy-only erasure cost is $\beta^{-1}\log2$. The classical Landauer price is therefore not an independent formula; it is the special case in which the state is diagonal in a degenerate pointer basis.</p>
+<p><strong>The thermal qubit check.</strong> Take the shifted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde Q_{\mathrm{id}}_{\mathrm{id},--}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$ and $S=0.562335$ nats. Erasing this thermal state to the ground state $\widetilde Q_{\mathrm{id}}_{\mathrm{id},++}$ has free-energy cost
 $$
-F_\beta(\widetilde\Pi_{\mathrm{id},+})-F_\beta(\tilde\rho_\beta)
+F_\beta(\widetilde Q_{\mathrm{id}}_{\mathrm{id},++})-F_\beta(\tilde\rho_\beta)
 =0-\left(\frac{\omega}{4}-\beta^{-1}0.562335\right)
 =0.26198\,\omega.
 $$
@@ -280,7 +280,7 @@ This is lower than the entropy-only value $\beta^{-1}S=0.51198\,\omega$ by the e
 <p><strong>Reset to a mixed reference.</strong> If the target of the erasure is a fixed mixed state $\tilde\sigma$ rather than a pure state, the entropy change is $S(\tilde\rho)-S(\tilde\sigma)$ in the degenerate case, and the free-energy difference in the general case. For two correlated bits reset to the maximally mixed product state, the entropy change is $\log2-2\log2=-\log2$; the free-energy bound is negative, which means the reset can extract work at the level of the bound rather than costing the full one-bit price. The physical interpretation is that the correlation was a resource; destroying it while leaving the marginals maximally mixed releases free energy. The classical one-bit formula is thus a special case both of the state and of the target.</p>
 <p><strong>Composition across the material sector.</strong> The material sector can absorb the entropy exported by several resets; the total heat delivered is the sum of the individual entropy decreases, weighted by $\beta^{-1}$. If the resets are correlated, the heat delivered is the joint entropy decrease, and the material ledger must use the joint entropy rather than summing the single-memory costs. This is the finite-dimensional statement of extensivity and subadditivity: $S(\tilde\rho_{12})\le S(\tilde\rho_1)+S(\tilde\rho_2)$, with equality for product states. The classical Ledger in the main text assumes independent bits; the correlated case is the quantum-information refinement and is treated in the companion article.</p>
 <h2 id="what-is-derived-and-what-is-imported">What Is Derived and What Is Imported</h2>
-<p><strong>Derived from the algebra.</strong> The representation of a classical bit as a diagonal state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},+} + p_-\tilde\Pi_{\mathrm{id},-}$ and the identification of its entropy with the Shannon entropy of the pointer distribution; the erasure map, its idempotent and non-unital character, and its minimal Kraus rank two, with the completeness and reset identities checked in the $2\times2$ representation; the entropy debit $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi})$ and its contrast with the monotonicity of a unital coarse-graining; the value $-\ln 2$ for a full bit and the superposition value $-0.4164955307$ for the interior state $\tfrac{1}{2}(\tilde\Pi_{\mathrm{id},+}(\vec e_x)+\tilde\Pi_{\mathrm{id},+}(\vec e_y))$; the energy-carrying role of the material sector; and the sector exchange $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$.</p>
+<p><strong>Derived from the algebra.</strong> The representation of a classical bit as a diagonal state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},++} + p_-\tilde\Pi_{\mathrm{id},--}$ and the identification of its entropy with the Shannon entropy of the pointer distribution; the erasure map, its idempotent and non-unital character, and its minimal Kraus rank two, with the completeness and reset identities checked in the $2\times2$ representation; the entropy debit $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi})$ and its contrast with the monotonicity of a unital coarse-graining; the value $-\ln 2$ for a full bit and the superposition value $-0.4164955307$ for the interior state $\tfrac{1}{2}(\tilde\Pi_{\mathrm{id},++}(\vec e_x)+\tilde\Pi_{\mathrm{id},++}(\vec e_y))$; the energy-carrying role of the material sector; and the sector exchange $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$.</p>
 <p><strong>Imported from standard thermodynamics.</strong> Landauer's principle and its derivation from the second law; the tightness of the bound and the refinements for correlated memories; the Clausius relation and the ideal-gas isothermal work; and the ideal-gas equation of state. These are copied from the standard literature.</p>
 <p><strong>Not supplied.</strong> The framework does not produce the value $T\ln2$, does not select a physical implementation of erasure, and does not derive the temperature of the environment. It predicts no departure from the standard Landauer accounting; it reorganises that accounting into the two sectors of the algebra.</p>
 <h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
@@ -289,11 +289,11 @@ This is lower than the entropy-only value $\beta^{-1}S=0.51198\,\omega$ by the e
 <p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
 <h3 id="the-peirce-basis">The Peirce Basis</h3>
 <p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
 <p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="summary">Summary</h2>
-<p>The informational and material sectors of the framework are the two ledgers of Landauer's principle. A classical bit is a state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},+}(\vec u) + p_-\tilde\Pi_{\mathrm{id},-}(\vec u)$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = h(|p_+ - p_-|)$ equal to the Shannon entropy of its pointer distribution. Energy and heat are carried by the material sector as the four-vector $\tilde{P}_{\Phi} = iEe_t + \vec p_\Phi$.</p>
-<p><strong>Erasure</strong> is the reset $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id},+}(\vec u)$, a rank-two completely positive trace-preserving map and the extreme case of the irreversible class. Its entropy debit is</p>
+<p>The informational and material sectors of the framework are the two ledgers of Landauer's principle. A classical bit is a state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},++}(\vec u) + p_-\tilde\Pi_{\mathrm{id},--}(\vec u)$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = h(|p_+ - p_-|)$ equal to the Shannon entropy of its pointer distribution. Energy and heat are carried by the material sector as the four-vector $\tilde{P}_{\Phi} = iEe_t + \vec p_\Phi$.</p>
+<p><strong>Erasure</strong> is the reset $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id},++}(\vec u)$, a rank-two completely positive trace-preserving map and the extreme case of the irreversible class. Its entropy debit is</p>
 <p>$$
 \delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } -\ln 2),
 $$</p>
@@ -333,11 +333,11 @@ $$</p>
 <td>State of the informational sector</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}(e_t\pm i\vec u)$</td>
+<td>$\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}(e_t- i\vec u)$</td>
 <td>Pointer idempotents (logical states)</td>
 </tr>
 <tr>
-<td>$\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},+} + p_-\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},++} + p_-\tilde\Pi_{\mathrm{id},--}$</td>
 <td>Classical bit (diagonal state)</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@ $$</p>
 <td>Binary entropy, bias argument: $h(0)=\ln 2$, $h(1)=0$</td>
 </tr>
 <tr>
-<td>$\mathcal{E}_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},+}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$</td>
+<td>$\mathcal{E}_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},++}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$</td>
 <td>Erasure map (non-unital reset)</td>
 </tr>
 <tr>

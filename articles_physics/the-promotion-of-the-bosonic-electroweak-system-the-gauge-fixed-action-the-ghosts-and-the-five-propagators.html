@@ -112,9 +112,9 @@ m_{G_{\pm}}^2=\xi_W M_W^2,\qquad m_{G_{0}}^2=\xi_Z M_Z^2,
 $$</p>
 <p>and the longitudinal poles of the massive vector propagators sit at the same values. The physical pole at $p^2=M_{W,Z}^2$ is independent of $\zeta$.</p>
 <h2 id="the-five-propagator-types">The Five Propagator Types</h2>
-<p>With $\Pi\equiv-\sum_i p_i p_i$ and projectors $P_{ij}=\delta_{ij}+p_ip_j/\Pi$, $L_{ij}=-p_ip_j/\Pi$, one formula covers the family:</p>
+<p>With $p^{2}\equiv-\sum_i p_i p_i$ and projectors $P_{ij}=\delta_{ij}+p_ip_j/p^{2}$, $L_{ij}=-p_ip_j/p^{2}$, one formula covers the family:</p>
 <p>$$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\zeta L_{ij}}{\Pi-\zeta M^2}.
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\zeta L_{ij}}{p^{2}-\zeta M^2}.
 $$</p>
 <div class="table-scroll"><table>
 <thead>
@@ -128,31 +128,31 @@ $$</p>
 <tbody>
 <tr>
 <td>massive vector</td>
-<td>$P/(\Pi-M^2)+\zeta L/(\Pi-\zeta M^2)$</td>
+<td>$P/(p^{2}-M^2)+\zeta L/(p^{2}-\zeta M^2)$</td>
 <td>$M^2,\ \zeta M^2$</td>
 <td>$W_{+},W_{-},Z$</td>
 </tr>
 <tr>
 <td>photon</td>
-<td>$P/\Pi+\zeta_A L/\Pi$</td>
+<td>$P/p^{2}+\zeta_A L/p^{2}$</td>
 <td>$0$</td>
 <td>$A$</td>
 </tr>
 <tr>
 <td>Goldstone</td>
-<td>$1/(\Pi-\zeta M^2)$</td>
+<td>$1/(p^{2}-\zeta M^2)$</td>
 <td>$\zeta M^2$</td>
 <td>$G_{\pm},G_{0}$</td>
 </tr>
 <tr>
 <td>ghost</td>
-<td>$1/(\Pi-\zeta M^2)$</td>
+<td>$1/(p^{2}-\zeta M^2)$</td>
 <td>$\zeta M^2$</td>
 <td>four ghost pairs</td>
 </tr>
 <tr>
 <td>physical scalar</td>
-<td>$1/(\Pi-m_h^2)$</td>
+<td>$1/(p^{2}-m_h^2)$</td>
 <td>$m_h^2$</td>
 <td>$h$</td>
 </tr>
@@ -202,7 +202,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The unitary limit is exact at tree level because $p_ip_j=-\Pi L_{ij}$; the deviation at finite $\zeta$ is of order $1/\zeta$ and not a physical effect. The Goldstone equivalence theorem relates longitudinal $W,Z$ amplitudes to Goldstone amplitudes up to corrections of order $M/E$.</p>
+<p>The unitary limit is exact at tree level because $p_ip_j=-p^{2} L_{ij}$; the deviation at finite $\zeta$ is of order $1/\zeta$ and not a physical effect. The Goldstone equivalence theorem relates longitudinal $W,Z$ amplitudes to Goldstone amplitudes up to corrections of order $M/E$.</p>
 <h2 id="what-is-absent">What Is Absent</h2>
 <p>There is no spin-half propagator, no spinor mode expansion, no fermion ghost and no Yukawa ghost. There is no colour ghost, no colour gauge-fixing term and no colour BRST quartet. The only ghosts are the four electroweak pairs of the gauge-fixing of the four connections.</p>
 <h2 id="from-the-classical-action-to-the-quantum-generating-functional">From the Classical Action to the Quantum Generating Functional</h2>
@@ -216,15 +216,15 @@ $$</p>
 <p>The ghost fields are Grassmann-valued Lorentz scalars in the adjoint representation of the gauge group. For the four connections there are four ghost pairs: two charged ghosts $c_{\pm},\bar c_{\pm}$ from the $W_{\pm}$ gauge fixing, one neutral ghost $c_{Z},\bar c_{Z}$ from the $Z$ gauge fixing, and one photon ghost $c_{A},\bar c_{A}$ from the photon gauge fixing. The photon ghost is massless and decouples from the physical $S$-matrix because the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ is abelian; the massive ghosts have masses $\xi M_W^2$ and $\xi M_Z^2$. There are no spin-half ghosts, no Yukawa ghosts and no colour ghosts.</p>
 <h2 id="mode-expansion-and-the-five-propagator-types">Mode Expansion and the Five Propagator Types</h2>
 <p>After symmetry breaking the free fields are expanded in plane waves with the appropriate polarisation vectors. The massive vectors $W_{\pm}$ and $Z$ have three polarisations each, the photon has two transverse polarisations, and the Higgs has one real scalar mode. The Goldstone fields $G_{\pm},G_{0}$ are kept in a general $R_\xi$ gauge and have masses $\xi M_W^2$ and $\xi M_Z^2$; they are unphysical because they are the would-be Nambu–Goldstone modes of the broken gauge symmetry. The total number of physical polarisations is $3+3+3+2+1=12$, matching the symmetric-phase count.</p>
-<p>The quadratic action in the broken basis gives five propagator types. Writing $\Pi=-p^2=-p_0^2+\mathbf p^2$ for the positive momentum invariant and the projectors</p>
+<p>The quadratic action in the broken basis gives five propagator types. Writing $p^{2}=-p^2=-p_0^2+\mathbf p^2$ for the positive momentum invariant and the projectors</p>
 <p>$$
-P_{ij}=\delta_{ij}+\frac{p_ip_j}{\Pi},
+P_{ij}=\delta_{ij}+\frac{p_ip_j}{p^{2}},
 \qquad
-L_{ij}=-\frac{p_ip_j}{\Pi},
+L_{ij}=-\frac{p_ip_j}{p^{2}},
 $$</p>
 <p>the propagator for a massive vector of mass $M$ is</p>
 <p>$$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\zeta L_{ij}}{\Pi-\zeta M^2}
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\zeta L_{ij}}{p^{2}-\zeta M^2}
 $$</p>
 <p>in the spatial-components notation; the covariant form is</p>
 <p>$$
@@ -293,7 +293,7 @@ $$</p>
 <td>Ghost fields</td>
 </tr>
 <tr>
-<td>$\Pi$</td>
+<td>$p^{2}$</td>
 <td>Positive momentum invariant</td>
 </tr>
 <tr>

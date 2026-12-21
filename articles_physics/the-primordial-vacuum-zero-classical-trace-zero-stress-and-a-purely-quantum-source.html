@@ -106,7 +106,7 @@ $$</p>
 <tbody>
 <tr>
 <td>algebraic</td>
-<td>the minimal idempotent $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$, $\lvert\vec u\rvert=1$</td>
+<td>the minimal idempotent $\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$, $\lvert\vec u\rvert=1$</td>
 <td>the algebra $\mathbb{B}$</td>
 <td>one fermionic mode</td>
 </tr>
@@ -124,7 +124,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The algebraic vacuum is not the field vacuum, and the difference is not a matter of taste. The idempotent $\tilde\Pi_{\mathrm{id}}(\vec u)$ is a rank-one projector, a zero divisor on the light cone, and a pure state of one fermionic mode; it is established in <a href="the-biquaternion-vacuum-as-a-minimal-idempotent.html">The Biquaternion Vacuum as a Minimal Idempotent</a>. It is not an element of the scalar's configuration space and it is not the value of $\Xi$. A reader who carries the idempotent into this article will look for a nonzero matrix where the answer is the zero matrix.</p>
+<p>The algebraic vacuum is not the field vacuum, and the difference is not a matter of taste. The idempotent $\tilde Q_{\mathrm{id}}(\vec u)$ is a rank-one projector, a zero divisor on the light cone, and a pure state of one fermionic mode; it is established in <a href="the-biquaternion-vacuum-as-a-minimal-idempotent.html">The Biquaternion Vacuum as a Minimal Idempotent</a>. It is not an element of the scalar's configuration space and it is not the value of $\Xi$. A reader who carries the idempotent into this article will look for a nonzero matrix where the answer is the zero matrix.</p>
 <p>The axis is a unit vector and not a coordinate axis. The corpus's canonical frame writes the idempotent along $\vec e_z$, as $\tfrac12(e_t+i\vec e_z)$; that display is one point of an $S^{2}$ orbit and it breaks the symmetry under the permutations of $x,y,z$ that the rest of the algebra keeps. Nothing in the idempotent's definition distinguishes $z$: for every unit $\vec u$ the element $\tfrac12(e_t+i\vec u)$ is idempotent, and $\vec e_z$ is only the axis of the frame the conventions article happens to write. So this article writes the general $\vec u$, and reads every statement about "the" idempotent — including those in <a href="the-biquaternion-vacuum-as-a-minimal-idempotent.html">The Biquaternion Vacuum as a Minimal Idempotent</a> — as a statement about the orbit. Pick any unit $\vec u$ and every such statement holds; none of them is a statement about $z$ in particular.</p>
 <p>The field-theoretic vacuum is a matrix, and that is the first thing to keep. $\Xi$ is a Hermitian $4\times4$ with sixteen real components, fifteen in the traceless part and one in the trace. Its vacuum expectation is a matrix-valued order parameter, not a number and not an algebra element. Above $M_{\mathrm{VR}}$ that matrix is the zero matrix. A zero matrix is still a matrix: the object is present, its value is zero, and the vanishing of the value is what makes the stress vanish.</p>
 <p>The quantised vacuum is the third sense, and it is the one that carries the quantum source. The Fock vacuum is where the zero-point sum is computed and where the trace anomaly is read. This article uses it only for that, and it does not identify the Fock vacuum with the classical expectation $\langle\Xi\rangle=0$.</p>
@@ -401,7 +401,7 @@ $$</p>
 <p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
 <h3 id="the-peirce-basis">The Peirce Basis</h3>
 <p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
 <p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="summary">Summary</h2>
 <p>The primordial vacuum is the zero matrix. At $\mu_{\Xi}&gt;0$, $\mu_{s}&gt;0$ the potential's minimum is at $\Xi=0$, $V(0)=0$, the fifteen traceless directions are at $\mu_{\Xi}$, the trace is at $\mu_{\Xi}+4\mu_{s}$, no direction is eaten, and the group is exact.</p>
@@ -463,7 +463,7 @@ $$</p>
 <td>the primordial coupling, $0.058$ at $M_{\mathrm{VR}}$</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id}}(\vec u)$</td>
+<td>$\tilde Q_{\mathrm{id}}(\vec u)$</td>
 <td>the algebraic one-mode vacuum, $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$; the canonical frame's $\vec e_z$ is one axis of the orbit</td>
 </tr>
 </tbody>

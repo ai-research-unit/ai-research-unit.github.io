@@ -82,9 +82,9 @@ M_n(\mathbb{R})=\operatorname{Sym}_n\oplus\operatorname{Skew}_n
 $$</p>
 <p>is the eigenspace decomposition of the involution $T:A\mapsto A^{\mathsf T}$, and it is a decomposition into two linear subspaces, of dimensions $n(n+1)/2$ and $n(n-1)/2$. The Peirce decomposition at an idempotent $E$ is</p>
 <p>$$
-M_n(\mathbb{R})=C_{\mathrm{id},+}\oplus C_{\mathrm{nil},+}\oplus C_{\mathrm{nil},-}\oplus C_{\mathrm{id},-},
+M_n(\mathbb{R})=C_{++}\oplus C_{+-}\oplus C_{-+}\oplus C_{--},
 $$</p>
-<p>with $C_{\mathrm{id},+}=EM_nE$, $C_{\mathrm{nil},+}=EM_n(\mathrm{I}-E)$, $C_{\mathrm{nil},-}=(\mathrm{I}-E)M_nE$ and $C_{\mathrm{id},-}=(\mathrm{I}-E)M_n(\mathrm{I}-E)$, a decomposition into four subspaces which are also multiplication pieces: $C_{ij}C_{kl}\subseteq\delta_{jk}C_{il}$.</p>
+<p>with $C_{++}=EM_nE$, $C_{+-}=EM_n(\mathrm{I}-E)$, $C_{-+}=(\mathrm{I}-E)M_nE$ and $C_{--}=(\mathrm{I}-E)M_n(\mathrm{I}-E)$, a decomposition into four subspaces which are also multiplication pieces: $C_{ij}C_{kl}\subseteq\delta_{jk}C_{il}$.</p>
 <p><strong>The two decompositions commute exactly when the idempotent is symmetric.</strong> The transpose carries $C_{ij}(E)$ to $C_{ji}(E^{\mathsf T})$, so it preserves the Peirce decomposition exactly when $E=E^{\mathsf T}$, that is when $E$ is an orthogonal projection. In that case each corner is stable under the transpose and splits into its symmetric and antisymmetric parts:</p>
 <p>$$
 C_{ij}=\big(C_{ij}\cap\operatorname{Sym}_n\big)\oplus\big(C_{ij}\cap\operatorname{Skew}_n\big)\qquad(i,j\in\{+,-\}).
@@ -93,23 +93,23 @@ $$</p>
 <p><strong>When the idempotent is not symmetric the decompositions do not commute.</strong> For a general idempotent the transpose sends the corners of $E$ to the corners of $E^{\mathsf T}$, and the two decompositions are then in general position. So the compatibility of the article is the statement that the idempotents of the split — the orthogonal projections — are exactly the idempotents whose Peirce decomposition respects the split, and that is why the Peirce theory of the category is written with orthogonal projections.</p>
 <p><strong>The common refinement has six parts.</strong> With $E$ a symmetric idempotent of rank $r$ and $s=n-r$,</p>
 <p>$$
-M_n(\mathbb{R})=\big(C_{\mathrm{id},+}^{s}\oplus C_{\mathrm{id},+}^{a}\big)\oplus\big(C_{\mathrm{id},-}^{s}\oplus C_{\mathrm{id},-}^{a}\big)\oplus\big((C_{\mathrm{nil},+}\oplus C_{\mathrm{nil},-})^{s}\big)\oplus\big((C_{\mathrm{nil},+}\oplus C_{\mathrm{nil},-})^{a}\big),
+M_n(\mathbb{R})=\big(C_{++}^{s}\oplus C_{++}^{a}\big)\oplus\big(C_{--}^{s}\oplus C_{--}^{a}\big)\oplus\big((C_{+-}\oplus C_{-+})^{s}\big)\oplus\big((C_{+-}\oplus C_{-+})^{a}\big),
 $$</p>
-<p>where the superscripts denote the symmetric and antisymmetric parts. The last two parts are written together because the transpose swaps $C_{\mathrm{nil},+}$ and $C_{\mathrm{nil},-}$, so neither corner alone is stable under it.</p>
+<p>where the superscripts denote the symmetric and antisymmetric parts. The last two parts are written together because the transpose swaps $C_{+-}$ and $C_{-+}$, so neither corner alone is stable under it.</p>
 <h2 id="a-symmetric-idempotent-and-its-corners">A Symmetric Idempotent and Its Corners</h2>
 <p><strong>In blocks the two halving operations are visible at once.</strong> Write a matrix in the two blocks of $E$:</p>
 <p>$$
 X=\begin{pmatrix}A&amp;B\\ C&amp;D\end{pmatrix},\qquad A\in M_r,\ D\in M_s,\ B\in M_{r\times s},\ C\in M_{s\times r}.
 $$</p>
 <p>The transpose acts by $A\mapsto A^{\mathsf T}$, $D\mapsto D^{\mathsf T}$ and $B\leftrightarrow C^{\mathsf T}$, and the Peirce projection to the corners reads off the four blocks. So the fixed space of the transpose consists of the symmetric $A$, the symmetric $D$ and the pairs $C=B^{\mathsf T}$, and the anti-fixed space consists of the antisymmetric $A$, the antisymmetric $D$ and the pairs $C=-B^{\mathsf T}$.</p>
-<p><strong>Each diagonal corner splits into the symmetric and the antisymmetric matrices of its size.</strong> Since $C_{\mathrm{id},+}=\{\begin{pmatrix}A&amp;0\\0&amp;0\end{pmatrix}\}\cong M_r$ and the transpose acts as the transpose of $A$,</p>
+<p><strong>Each diagonal corner splits into the symmetric and the antisymmetric matrices of its size.</strong> Since $C_{++}=\{\begin{pmatrix}A&amp;0\\0&amp;0\end{pmatrix}\}\cong M_r$ and the transpose acts as the transpose of $A$,</p>
 <p>$$
-\dim\big(C_{\mathrm{id},+}\cap\operatorname{Sym}_n\big)=\frac{r(r+1)}{2},\qquad \dim\big(C_{\mathrm{id},+}\cap\operatorname{Skew}_n\big)=\frac{r(r-1)}{2},
+\dim\big(C_{++}\cap\operatorname{Sym}_n\big)=\frac{r(r+1)}{2},\qquad \dim\big(C_{++}\cap\operatorname{Skew}_n\big)=\frac{r(r-1)}{2},
 $$</p>
-<p>and the same with $s$ for $C_{\mathrm{id},-}$. The two dimensions add to $r^{2}$, and at $r=1$ the second is zero: the one-dimensional corner $C_{\mathrm{id},+}$ is spanned by the idempotent, which is symmetric.</p>
-<p><strong>The two mixed corners are exchanged by the transpose, and their sum splits evenly.</strong> Since $C_{\mathrm{nil},+}=\{\begin{pmatrix}0&amp;B\\0&amp;0\end{pmatrix}\}$ and $C_{\mathrm{nil},-}=\{\begin{pmatrix}0&amp;0\\ C&amp;0\end{pmatrix}\}$ with $C=B^{\mathsf T}$ under the transpose,</p>
+<p>and the same with $s$ for $C_{--}$. The two dimensions add to $r^{2}$, and at $r=1$ the second is zero: the one-dimensional corner $C_{++}$ is spanned by the idempotent, which is symmetric.</p>
+<p><strong>The two mixed corners are exchanged by the transpose, and their sum splits evenly.</strong> Since $C_{+-}=\{\begin{pmatrix}0&amp;B\\0&amp;0\end{pmatrix}\}$ and $C_{-+}=\{\begin{pmatrix}0&amp;0\\ C&amp;0\end{pmatrix}\}$ with $C=B^{\mathsf T}$ under the transpose,</p>
 <p>$$
-\big(C_{\mathrm{nil},+}\oplus C_{\mathrm{nil},-}\big)\cap\operatorname{Sym}_n=\Big\{\begin{pmatrix}0&amp;B\\B^{\mathsf T}&amp;0\end{pmatrix}\Big\},\qquad \big(C_{\mathrm{nil},+}\oplus C_{\mathrm{nil},-}\big)\cap\operatorname{Skew}_n=\Big\{\begin{pmatrix}0&amp;B\\-B^{\mathsf T}&amp;0\end{pmatrix}\Big\},
+\big(C_{+-}\oplus C_{-+}\big)\cap\operatorname{Sym}_n=\Big\{\begin{pmatrix}0&amp;B\\B^{\mathsf T}&amp;0\end{pmatrix}\Big\},\qquad \big(C_{+-}\oplus C_{-+}\big)\cap\operatorname{Skew}_n=\Big\{\begin{pmatrix}0&amp;B\\-B^{\mathsf T}&amp;0\end{pmatrix}\Big\},
 $$</p>
 <p>both of dimension $rs$. So the mixed part of the algebra splits into two halves of equal dimension, one symmetric and one antisymmetric, and neither is a corner.</p>
 <p><strong>The mixed symmetric part is the Jordan middle space.</strong> The symmetric mixed elements are exactly the space $J_{1/2}$ of <em>The Peirce Decomposition of $\operatorname{Sym}_n$ as a Jordan Algebra</em>, of dimension $rs$. So the Jordan decomposition of the symmetric half is the collection of the symmetric parts of the four corners, with the two mixed corners merged, and the antisymmetric half has no Jordan structure at all.</p>
@@ -146,15 +146,15 @@ $$</p>
 <h2 id="the-case-math98">The Case $n=2$</h2>
 <p><strong>At $n=2$ with $r=1$ the six pieces are all one-dimensional.</strong> The corners are</p>
 <p>$$
-C_{\mathrm{id},+}=\mathbb{R}\tilde\Pi_{\mathrm{id},+},\qquad C_{\mathrm{id},-}=\mathbb{R}\tilde\Pi_{\mathrm{id},-},\qquad C_{\mathrm{nil},+}=\mathbb{R}u,\qquad C_{\mathrm{nil},-}=\mathbb{R}v,
+C_{++}=\mathbb{R}\tilde\Pi_{\mathrm{id},++},\qquad C_{--}=\mathbb{R}\tilde\Pi_{\mathrm{id},--},\qquad C_{+-}=\mathbb{R}u,\qquad C_{-+}=\mathbb{R}v,
 $$</p>
-<p>with $u$ and $v$ the two companion nilpotents, and the four dimensions add to $4=n^{2}$. The symmetric parts are $\mathbb{R}\tilde\Pi_{\mathrm{id},+}$, $\mathbb{R}\tilde\Pi_{\mathrm{id},-}$, $\mathbb{R}(u+v)$ and the antisymmetric part is $\mathbb{R}(u-v)$, which is one-dimensional and is the rotation line.</p>
-<p><strong>The identification of the symmetric part is the Pauli computation.</strong> With $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(\mathrm{I}\pm\sigma_3)$ and the nilpotents proportional to $\sigma_1\pm i\sigma_2$,</p>
+<p>with $u$ and $v$ the two companion nilpotents, and the four dimensions add to $4=n^{2}$. The symmetric parts are $\mathbb{R}\tilde\Pi_{\mathrm{id},++}$, $\mathbb{R}\tilde\Pi_{\mathrm{id},--}$, $\mathbb{R}(u+v)$ and the antisymmetric part is $\mathbb{R}(u-v)$, which is one-dimensional and is the rotation line.</p>
+<p><strong>The identification of the symmetric part is the Pauli computation.</strong> With $\tilde\Pi_{\mathrm{id},++}=\tfrac12(\mathrm{I}+\sigma_3),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(\mathrm{I}-\sigma_3)$ and the nilpotents proportional to $\sigma_1\pm i\sigma_2$,</p>
 <p>$$
 u+v\propto\sigma_1\ \text{(symmetric)},\qquad u-v\propto i\sigma_2\ \text{(antisymmetric)},
 $$</p>
-<p>so the two mixed corners produce the symmetric mixing and the antisymmetric difference, and the whole algebra is $\operatorname{Sym}_2\oplus\operatorname{Skew}_2$ with dimensions $3+1$. The computation confirms that $u+v$ is symmetric and $u-v$ is antisymmetric when the frame is normalised so that $v=u^{\mathsf T}$ and $uv=\tilde\Pi_{\mathrm{id},+}$.</p>
-<p><strong>The biquaternion frame is the common refinement.</strong> The four corners $\mathbb{B}_{\mathrm{id},+}$, $\mathbb{B}_{\mathrm{nil},+}$, $\mathbb{B}_{\mathrm{nil},-}$ and $\mathbb{B}_{\mathrm{id},-}$ are the four Peirce pieces, and the split into halves collects them as $\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}\oplus(\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-})^{s}$ against $(\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-})^{a}$. So the biquaternion Peirce basis and the symmetric-antisymmetric split are the two decompositions of the article, and their crossing is the four-term count of the frame.</p>
+<p>so the two mixed corners produce the symmetric mixing and the antisymmetric difference, and the whole algebra is $\operatorname{Sym}_2\oplus\operatorname{Skew}_2$ with dimensions $3+1$. The computation confirms that $u+v$ is symmetric and $u-v$ is antisymmetric when the frame is normalised so that $v=u^{\mathsf T}$ and $uv=\tilde\Pi_{\mathrm{id},++}$.</p>
+<p><strong>The biquaternion frame is the common refinement.</strong> The four corners $\mathbb{B}_{++}$, $\mathbb{B}_{+-}$, $\mathbb{B}_{-+}$ and $\mathbb{B}_{--}$ are the four Peirce pieces, and the split into halves collects them as $\mathbb{B}_{++}\oplus\mathbb{B}_{--}\oplus(\mathbb{B}_{+-}\oplus\mathbb{B}_{-+})^{s}$ against $(\mathbb{B}_{+-}\oplus\mathbb{B}_{-+})^{a}$. So the biquaternion Peirce basis and the symmetric-antisymmetric split are the two decompositions of the article, and their crossing is the four-term count of the frame.</p>
 <h2 id="summary">Summary</h2>
 <p>The Peirce decomposition at a symmetric idempotent and the split into the symmetric and antisymmetric halves commute, and their common refinement has six pieces: the symmetric and antisymmetric parts of the two diagonal corners, of dimensions $r(r\pm1)/2$ and $s(s\pm1)/2$, and the symmetric and antisymmetric parts of the two mixed corners, each of dimension $rs$. The symmetric parts add to $n(n+1)/2$ and the antisymmetric parts to $n(n-1)/2$, and the crossing is symmetric under $E\mapsto\mathrm{I}-E$. The antisymmetric half contains no idempotent, since an antisymmetric idempotent has $\operatorname{tr}K=\operatorname{tr}K^{2}=-\|K\|^{2}\le0$ and vanishes, so all Peirce theory of the algebra lives in the symmetric half.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -167,7 +167,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$C_{\mathrm{id},+}=EM_nE$, $C_{\mathrm{nil},+}=EM_n(\mathrm{I}-E)$</td>
+<td>$C_{++}=EM_nE$, $C_{+-}=EM_n(\mathrm{I}-E)$</td>
 <td>the four Peirce corners</td>
 </tr>
 <tr>

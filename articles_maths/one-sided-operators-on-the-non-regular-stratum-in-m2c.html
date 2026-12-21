@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="one-sided-operators-on-the-non-regular-stratum-in-math0"><strong>One-Sided Operators on the Non-Regular Stratum in $M_2(\mathbb{C})$</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The names.</strong> The stratum is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\alpha$ and the reciprocal rescaling is the potency $\alpha^{-1}$.</p>
+<p><strong>The names.</strong> The stratum is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\alpha$ and the rescaling scalar is $\alpha^{-1}$.</p>
 <p><strong>The question.</strong> On the null cone $\det A=0$, $A\neq0$, the matrix is singular, so $L_A(Y)=AY$ and $R_A(Y)=YA$ drop rank. What are their ranks, kernels, spectra, Jordan types and one-parameter groups, on the two strata $\Sigma_{01}$ and $\Sigma_{00}$?</p>
 <p><strong>Why it is the same statement.</strong> This is the in-depth matrix reading of <a href="one-sided-operators-on-the-non-regular-stratum.html">One-Sided Operators on the Non-Regular stratum</a>. The source's polar pair, its rank-one singular value decomposition and its two strata become, under $A=\mathsf M_2(\tilde Q)$, the rank-one matrix $A=2auv^{\dagger}$; the two slots become the two unit vectors $u$ and $v$; the overlap $v^{\dagger}u$ becomes the trace. The statements are the same statements, and only the writing is new.</p>
 <p><strong>What the article proves.</strong> In this order. The two strata as matrix sets. The rank-one decomposition $A=2auv^{\dagger}$ with $a=\lVert A\rVert_F/2$, and the two slots. The overlap $v^{\dagger}u=\operatorname{tr}A/(2a)$ and its criterion for the strata. The polar pair $P=uu^{\dagger}$, $A_H=2auu^{\dagger}$, $A_0=uv^{\dagger}$. The closed form on $\Sigma_{01}$ with $\kappa$ and $A_0^2=\frac{Q_t}{a}A_0$. The canonical Hermitian pair on $\Sigma_{00}$. The one-sided operators: rank $2$, two-dimensional kernel, minimal right ideal as image, spectra $\alpha,\alpha,0,0$ and $0,0,0,0$. Their exponentials.</p>
@@ -85,11 +85,11 @@ $$
 $$
 The Hermitian adjoint is $A^{\dagger}=\overline{A^{\mathsf T}}$. The Frobenius norm is $\lVert A\rVert_F$, and the scalar $a=\lVert A\rVert_F/2$ is the non-zero singular value.</p>
 <p><strong>Boundaries.</strong> The general rank trichotomy is <a href="introduction-to-the-operators-on-the-four-strata-in-m2c.html">Introduction to the Operators on the four strata in $M_2(\mathbb{C})$</a>. The invertible case is <a href="one-sided-operators-on-the-regular-stratum-in-m2c.html">One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>. The rank-one projections are <a href="the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html">The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$</a>. The $n=2$ spine is <a href="the-one-sided-operators-at-n-2.html">The One-Sided Operators at $n=2$</a> and <a href="the-two-sided-operators-and-the-segre-cone-at-n-2.html">The Two-Sided Operators and the Segre Cone at $n=2$</a>, and the display is <a href="m2c-pauli-representation-operators.html">$M_2(\mathbb{C})$ Pauli Representation : Operators</a>.</p>
-<p><strong>Letters.</strong> $A$ is the parameter matrix, $u,v$ the two slots, $a$ the singular value, $P,P'$ the rank-one projections, $\Pi$ an idempotent, $\nu$ a nilpotent, $\kappa$ the obliqueness, $\alpha=2Q_t$ the coefficient of the idempotent and $\alpha^{-1}=1/(2Q_t)$ the potency.</p>
+<p><strong>Letters.</strong> $A$ is the parameter matrix, $u,v$ the two slots, $a$ the singular value, $P,P'$ the rank-one projections, $Q_{\mathrm{id}}$ an idempotent, $\nu$ a nilpotent, $\kappa$ the obliqueness, $\alpha=2Q_t$ the coefficient of the idempotent and $\alpha^{-1}=1/(2Q_t)$ the potency.</p>
 <h2 id="the-two-strata-as-matrix-sets">The Two Strata as Matrix Sets</h2>
 <p><strong>The regular stratum.</strong> $\Sigma_{01}$ consists of the non-zero complex multiples of non-trivial idempotents:
 $$
-A=\alpha\Pi,\qquad \Pi^2=\Pi,\qquad \Pi\neq0,\mathrm I_2,\qquad \alpha=2Q_t\neq0,\qquad \operatorname{tr}\Pi=1 .
+A=\alpha Q_{\mathrm{id}},\qquad Q_{\mathrm{id}}^2=Q_{\mathrm{id}},\qquad Q_{\mathrm{id}}\neq0,\mathrm I_2,\qquad \alpha=2Q_t\neq0,\qquad \operatorname{tr}Q_{\mathrm{id}}=1 .
 $$
 A rank-one idempotent always has trace one, so $\alpha=\operatorname{tr}A$ and $Q_t=\operatorname{tr}A/2$.</p>
 <p><strong>The degenerate stratum.</strong> $\Sigma_{00}$ consists of the non-zero nilpotents:
@@ -97,7 +97,7 @@ $$
 A=\nu,\qquad \nu^2=0,\qquad \nu\neq0 .
 $$
 Every non-zero nilpotent matrix is similar to $\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$, and its norm vanishes: $\det\nu=0$ and $\operatorname{tr}\nu=0$, so $Q_t=0$ and $B^2=0$.</p>
-<p><strong>The example.</strong> $A=\begin{pmatrix}0&amp;1+2i\\0&amp;0\end{pmatrix}$ has $\det A=0$, $\operatorname{tr}A=0$, and $A^2=0$; it is on $\Sigma_{00}$. The matrix $A=\alpha\Pi$ with $\Pi=\frac{1}{v^{\dagger}u}uv^{\dagger}$ is on $\Sigma_{01}$ for every $\alpha\neq0$.</p>
+<p><strong>The example.</strong> $A=\begin{pmatrix}0&amp;1+2i\\0&amp;0\end{pmatrix}$ has $\det A=0$, $\operatorname{tr}A=0$, and $A^2=0$; it is on $\Sigma_{00}$. The matrix $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}=\frac{1}{v^{\dagger}u}uv^{\dagger}$ is on $\Sigma_{01}$ for every $\alpha\neq0$.</p>
 <h2 id="the-rank-one-decomposition">The Rank-One Decomposition</h2>
 <p><strong>The theorem.</strong> A non-zero $A$ has $\det A=0$ exactly when
 $$
@@ -117,7 +117,7 @@ Its modulus is the cosine of the angle between the two slots. The stratum criter
 $$
 \Sigma_{01}\iff v^{\dagger}u\neq0,\qquad \Sigma_{00}\iff v^{\dagger}u=0 .
 $$</p>
-<p><strong>The check.</strong> On $A=\begin{pmatrix}0&amp;1+2i\\0&amp;0\end{pmatrix}$ the decomposition is $u=(1,0)$, $v=(0,1)$, and $v^{\dagger}u=0$, as $\Sigma_{00}$ requires. On the idempotent $A=\alpha\Pi$ with $\Pi=uv^{\dagger}/(v^{\dagger}u)$ the overlap is $v^{\dagger}u$, and $\operatorname{tr}\Pi=1$.</p>
+<p><strong>The check.</strong> On $A=\begin{pmatrix}0&amp;1+2i\\0&amp;0\end{pmatrix}$ the decomposition is $u=(1,0)$, $v=(0,1)$, and $v^{\dagger}u=0$, as $\Sigma_{00}$ requires. On the idempotent $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}=uv^{\dagger}/(v^{\dagger}u)$ the overlap is $v^{\dagger}u$, and $\operatorname{tr}Q_{\mathrm{id}}=1$.</p>
 <h2 id="the-polar-pair">The Polar Pair</h2>
 <p><strong>The factorisation.</strong> For non-zero $A$ on the null cone put
 $$
@@ -135,13 +135,13 @@ L_A=2a\,L_{A_0}
 $$
 is the whole content: the one-sided operator is a positive scalar times the operator of a partial isometry.</p>
 <h2 id="the-closed-form-on-math122">The Closed Form on $\Sigma_{01}$</h2>
-<p><strong>The parameters.</strong> Let $A=\alpha\Pi$ with $\Pi^2=\Pi$, $\operatorname{tr}\Pi=1$ and $\alpha\neq0$. Put
+<p><strong>The parameters.</strong> Let $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}^2=Q_{\mathrm{id}}$, $\operatorname{tr}Q_{\mathrm{id}}=1$ and $\alpha\neq0$. Put
 $$
 \kappa=\frac{a^2}{\lvert Q_t\rvert^2}=\frac{1}{\lvert v^{\dagger}u\rvert^2}\ge1 .
 $$
 Then
 $$
-a=\lvert Q_t\rvert\sqrt{\kappa},\qquad P=\frac{\Pi\Pi^{\dagger}}{\kappa},\qquad A_H=\lvert Q_t\rvert\sqrt{\kappa}\,P,\qquad A_0=\frac{\alpha}{\lvert\alpha\rvert}\frac{\Pi}{\sqrt{\kappa}} .
+a=\lvert Q_t\rvert\sqrt{\kappa},\qquad P=\frac{Q_{\mathrm{id}}Q_{\mathrm{id}}^{\dagger}}{\kappa},\qquad A_H=\lvert Q_t\rvert\sqrt{\kappa}\,P,\qquad A_0=\frac{\alpha}{\lvert\alpha\rvert}\frac{Q_{\mathrm{id}}}{\sqrt{\kappa}} .
 $$
 Verified on a non-Hermitian idempotent: $a=1.80156$, $\kappa=2.07721$, $\lvert v^{\dagger}u\rvert=1/\sqrt{\kappa}=0.693841$.</p>
 <p><strong>The angle between the slots.</strong> $\cos\theta=\lvert v^{\dagger}u\rvert=1/\sqrt{\kappa}$. The idempotent is Hermitian exactly when the slots coincide, $\kappa=1$ and $\cos\theta=1$; the more oblique the idempotent, the larger $\kappa$.</p>
@@ -149,7 +149,7 @@ Verified on a non-Hermitian idempotent: $a=1.80156$, $\kappa=2.07721$, $\lvert v
 $$
 A_0^2=\frac{Q_t}{a}A_0,
 $$
-verified to $3\cdot10^{-17}$. So $A_0/(Q_t/a)=\Pi$ is an idempotent: the normalized element is a scalar times an idempotent, not a nilpotent.</p>
+verified to $3\cdot10^{-17}$. So $A_0/(Q_t/a)=Q_{\mathrm{id}}$ is an idempotent: the normalized element is a scalar times an idempotent, not a nilpotent.</p>
 <p><strong>The failure at the wall.</strong> The scalar $Q_t/a$ vanishes exactly when the overlap does, that is on $\Sigma_{00}$; there the normalized element is nilpotent and no scalar multiple of it is an idempotent.</p>
 <h2 id="the-canonical-hermitian-pair-on-math142">The Canonical Hermitian Pair on $\Sigma_{00}$</h2>
 <p><strong>The nilpotent form.</strong> Write $\nu=\vec A+i\vec B$ with $\vec A,\vec B$ real, orthogonal and of equal norm $a&gt;0$. Its matrix is
@@ -159,18 +159,18 @@ $$
 that is $B\cdot\sigma-iA\cdot\sigma$, and $A^2=(|B|^2-|A|^2)\mathrm I_2-2i(A\cdot B)\mathrm I_2=0$.</p>
 <p><strong>The pair.</strong> With $\vec n=\vec A\times\vec B/a^2$, a real unit vector,
 $$
-\Pi_+=\frac{\mathrm I_2+\vec n\cdot\sigma}{2},\qquad \Pi_-=\frac{\mathrm I_2-\vec n\cdot\sigma}{2},
+\Pi_{\mathrm{id},++}=\frac{\mathrm I_2+\vec n\cdot\sigma}{2},\qquad \Pi_{\mathrm{id},--}=\frac{\mathrm I_2-\vec n\cdot\sigma}{2},
 $$
-both Hermitian rank-one projections with $\Pi_++\Pi_-=\mathrm I_2$, $\Pi_+\Pi_-=0$. They satisfy
+both Hermitian rank-one projections with $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=\mathrm I_2$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$. They satisfy
 $$
-\Pi_+A=A,\qquad A\Pi_+=0,\qquad \Pi_-A=0,\qquad A\Pi_-=A,
+\Pi_{\mathrm{id},++}A=A,\qquad A\Pi_{\mathrm{id},++}=0,\qquad \Pi_{\mathrm{id},--}A=0,\qquad A\Pi_{\mathrm{id},--}=A,
 $$
 and
 $$
-AA^{\dagger}=4a^2\Pi_+,\qquad A^{\dagger}A=4a^2\Pi_-,\qquad \operatorname{tr}(AA^{\dagger})=4a^2 .
+AA^{\dagger}=4a^2\Pi_{\mathrm{id},++},\qquad A^{\dagger}A=4a^2\Pi_{\mathrm{id},--},\qquad \operatorname{tr}(AA^{\dagger})=4a^2 .
 $$
 All the identities are immediate from $(a\cdot\sigma)(b\cdot\sigma)=a\cdot b\,\mathrm I_2+i(a\times b)\cdot\sigma$.</p>
-<p><strong>The check.</strong> For $A=\begin{pmatrix}0&amp;1+2i\\0&amp;0\end{pmatrix}$ the singular value is $2a=\sqrt5$, $u=(1,0)$ and $v=(0,1)$, so $\Pi_+=uu^{\dagger}=E_{11}$ and $\Pi_-=vv^{\dagger}=E_{22}$; and indeed $E_{11}A=A$ and $AE_{22}=A$.</p>
+<p><strong>The check.</strong> For $A=\begin{pmatrix}0&amp;1+2i\\0&amp;0\end{pmatrix}$ the singular value is $2a=\sqrt5$, $u=(1,0)$ and $v=(0,1)$, so $\Pi_{\mathrm{id},++}=uu^{\dagger}=E_{11}$ and $\Pi_{\mathrm{id},--}=vv^{\dagger}=E_{22}$; and indeed $E_{11}A=A$ and $AE_{22}=A$.</p>
 <h2 id="the-one-sided-operators">The One-Sided Operators</h2>
 <p><strong>The rank.</strong> For $A$ of rank one, $L_A(Y)=A(Y)=2a\,u(v^{\dagger}Y)$ is zero exactly when $v^{\dagger}Y=0$. That is two independent linear conditions on $Y$, the columns of $Y$ lying in the hyperplane orthogonal to $v$. Hence
 $$
@@ -193,16 +193,16 @@ $$
 \Sigma_{00}:\ L_A\ \text{is nilpotent, of type}\ J_2(0)\oplus J_2(0).
 $$
 On $\Sigma_{01}$ the rank of $L_A-\alpha\mathrm I_4$ is $2$, so the geometric multiplicity of $\alpha$ is two. On $\Sigma_{00}$ the ranks of $L_A^k$ are $4,2,0$, so $L_A^2=0$ and the type is $2+2$.</p>
-<p><strong>The operator of a projection.</strong> For an idempotent $\Pi$, $L_\Pi$ is itself idempotent, $L_\Pi^2=L_{\Pi^2}=L_\Pi$, but not Hermitian unless $\Pi$ is. So $L_A$ is $2a$ times a projection of rank two, and the two-sided operator of the same $A$ is a projection of rank one: the one-sided reading keeps the rank of the slot, the two-sided one keeps the rank of the product.</p>
+<p><strong>The operator of a projection.</strong> For an idempotent $Q_{\mathrm{id}}$, $L_Q_{\mathrm{id}}$ is itself idempotent, $L_Q_{\mathrm{id}}^2=L_{Q_{\mathrm{id}}^2}=L_Q_{\mathrm{id}}$, but not Hermitian unless $Q_{\mathrm{id}}$ is. So $L_A$ is $2a$ times a projection of rank two, and the two-sided operator of the same $A$ is a projection of rank one: the one-sided reading keeps the rank of the slot, the two-sided one keeps the rank of the product.</p>
 <h2 id="the-exponential">The Exponential</h2>
 <p><strong>The element identity survives.</strong> Since $L_A^n=L_{A^n}$ at every point,
 $$
 \exp\left(tL_A\right)=L_{\exp(tA)} .
 $$</p>
-<p><strong>On $\Sigma_{01}$.</strong> With $A=\alpha\Pi$ and $\Pi^2=\Pi$,
+<p><strong>On $\Sigma_{01}$.</strong> With $A=\alpha Q_{\mathrm{id}}$ and $Q_{\mathrm{id}}^2=Q_{\mathrm{id}}$,
 $$
-\exp(tA)=\mathrm I_2+\left(e^{t\alpha}-1\right)\Pi,\qquad
-\exp\left(tL_A\right)=\mathrm I_4+\left(e^{t\alpha}-1\right)L_\Pi,
+\exp(tA)=\mathrm I_2+\left(e^{t\alpha}-1\right)Q_{\mathrm{id}},\qquad
+\exp\left(tL_A\right)=\mathrm I_4+\left(e^{t\alpha}-1\right)L_Q_{\mathrm{id}},
 $$
 verified to $4\cdot10^{-16}$. The group is the identity plus a multiple of a rank-two projection: a one-parameter family of affine maps along one direction of the operator space.</p>
 <p><strong>On $\Sigma_{00}$.</strong> With $A^2=0$,
@@ -212,19 +212,19 @@ $$
 verified exactly. The group is a transvection, and the operator $L_A$ is its infinitesimal generator.</p>
 <p><strong>The contrast.</strong> On $\Sigma_{01}$ the group has the eigenvalue $e^{t\alpha}$ twice and $1$ twice; on $\Sigma_{00}$ it is unipotent with a single eigenvalue $1$ and two blocks of size two.</p>
 <h2 id="worked-examples">Worked Examples</h2>
-<p><strong>A Hermitian idempotent.</strong> $A=\operatorname{diag}(2,0)$: $\Pi=\operatorname{diag}(1,0)$, $\alpha=2$, $a=1$, $\kappa=1$, $v^{\dagger}u=1$. Then $L_A=\operatorname{diag}(2,2,0,0)$ in the appropriate basis, of rank two, and $\exp(tL_A)=\operatorname{diag}(e^{2t},e^{2t},1,1)$.</p>
+<p><strong>A Hermitian idempotent.</strong> $A=\operatorname{diag}(2,0)$: $Q_{\mathrm{id}}=\operatorname{diag}(1,0)$, $\alpha=2$, $a=1$, $\kappa=1$, $v^{\dagger}u=1$. Then $L_A=\operatorname{diag}(2,2,0,0)$ in the appropriate basis, of rank two, and $\exp(tL_A)=\operatorname{diag}(e^{2t},e^{2t},1,1)$.</p>
 <p><strong>A non-Hermitian idempotent.</strong> The idempotent of the closed-form section has $\kappa=2.07721&gt;1$, so the two slots are at an angle $\arccos(1/\sqrt\kappa)\approx46.6^{\circ}$.</p>
 <p><strong>The standard nilpotent.</strong> $A=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$: $L_A$ has rank two and $L_A^2=0$, so its type is $J_2(0)\oplus J_2(0)$, and $\exp(tL_A)=\mathrm I_4+tL_A$.</p>
-<p><strong>A complex scalar multiple.</strong> $A=\alpha\Pi$ with $\Pi$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{t\alpha}-1)L_\Pi$.</p>
+<p><strong>A complex scalar multiple.</strong> $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{t\alpha}-1)L_Q_{\mathrm{id}}$.</p>
 <h2 id="where-math240-differs">Where $n=2$ Differs</h2>
 <p><strong>The rank.</strong> At $n=2$ a singular non-zero matrix has rank one, so the singular value decomposition has one term and the partial isometry is $uv^{\dagger}$. At order $n$ the rank can be anything from $1$ to $n-1$ and the decomposition has that many terms; the one-sided operator then has rank $2r$ and kernel of dimension $n^2-2r$.</p>
 <p><strong>The strata.</strong> At $n=2$ the null cone splits into exactly two strata, $\Sigma_{01}$ and $\Sigma_{00}$; there is no third. At order $n$ the discriminant is a form on a larger space and the Jordan types are partitions of $n^2$.</p>
-<p><strong>The canonical pair.</strong> At $n=2$ the nilpotent determines exactly two canonical rank-one projections $\Pi_\pm$, and they are the whole Peirce decomposition. At order $n$ a nilpotent of rank $r$ has a Peirce decomposition with more corners.</p>
+<p><strong>The canonical pair.</strong> At $n=2$ the nilpotent determines exactly two canonical rank-one projections $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, and they are the whole Peirce decomposition. At order $n$ a nilpotent of rank $r$ has a Peirce decomposition with more corners.</p>
 <p><strong>What does not differ.</strong> The scalar collapse $L_A=2a\,L_{A_0}$, the rank $2r$, the minimal ideals as images and the element identity for the exponential hold at every order.</p>
 <h2 id="summary">Summary</h2>
 <p>On the null cone $\det A=0$, $A\neq0$, the matrix is rank one, $A=2auv^{\dagger}$ with $a=\lVert A\rVert_F/2$, and the overlap $v^{\dagger}u=\operatorname{tr}A/(2a)$ distinguishes the strata: $\Sigma_{01}$ has $v^{\dagger}u\neq0$ and $\Sigma_{00}$ has $v^{\dagger}u=0$. The polar pair is $P=uu^{\dagger}$, $A_H=2auu^{\dagger}$, $A_0=uv^{\dagger}$, and $A=A_HA_0=2aA_0$.</p>
-<p>On $\Sigma_{01}$ the matrix is $\alpha\Pi$ with $\Pi$ idempotent, $a=|Q_t|\sqrt\kappa$, $\cos\theta=1/\sqrt\kappa$, and $A_0^2=(Q_t/a)A_0$. On $\Sigma_{00}$ the canonical pair $\Pi_\pm=(\mathrm I_2\pm \alpha\cdot\sigma)/2$ satisfies $\Pi_+A=A$ and $A\Pi_-=A$, with $AA^{\dagger}=4a^2\Pi_+$.</p>
-<p>The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\alpha,\alpha,0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\alpha,\alpha,0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{t\alpha}-1)L_\Pi$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.</p>
+<p>On $\Sigma_{01}$ the matrix is $\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ idempotent, $a=|Q_t|\sqrt\kappa$, $\cos\theta=1/\sqrt\kappa$, and $A_0^2=(Q_t/a)A_0$. On $\Sigma_{00}$ the canonical pair $\Pi_{\mathrm{id},++}=(\mathrm I_2+\alpha\cdot\sigma)/2,\ \Pi_{\mathrm{id},--}=(\mathrm I_2-\alpha\cdot\sigma)/2$ satisfies $\Pi_{\mathrm{id},++}A=A$ and $A\Pi_{\mathrm{id},--}=A$, with $AA^{\dagger}=4a^2\Pi_{\mathrm{id},++}$.</p>
+<p>The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\alpha,\alpha,0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\alpha,\alpha,0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{t\alpha}-1)L_Q_{\mathrm{id}}$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -251,8 +251,8 @@ verified exactly. The group is a transvection, and the operator $L_A$ is its inf
 <td>$uu^{\dagger}$ and $vv^{\dagger}$</td>
 </tr>
 <tr>
-<td>$\Pi$</td>
-<td>the idempotent with $A=\alpha\Pi$ on $\Sigma_{01}$</td>
+<td>$Q_{\mathrm{id}}$</td>
+<td>the idempotent with $A=\alpha Q_{\mathrm{id}}$ on $\Sigma_{01}$</td>
 </tr>
 <tr>
 <td>$\nu$</td>
@@ -263,7 +263,7 @@ verified exactly. The group is a transvection, and the operator $L_A$ is its inf
 <td>the obliqueness</td>
 </tr>
 <tr>
-<td>$\Pi_\pm$</td>
+<td>$\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$</td>
 <td>the canonical Hermitian pair</td>
 </tr>
 </tbody>

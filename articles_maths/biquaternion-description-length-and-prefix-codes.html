@@ -76,11 +76,11 @@
 <p>A biquaternion measurement in a Peirce basis produces a classical binary outcome. Coding the outcomes by binary strings gives a description length for the diagonal source, and the Shannon entropy of the resulting probability vector is the fundamental lower bound. This article proves Kraft's inequality, the source coding theorem $H(p)\le \mathbb E\ell&lt;H(p)+1$, the block-coding and arithmetic-coding statements, the Peirce-diagonal specialization, and the MDL two-part/NML description length for a finite statistical model. It ends with Kolmogorov complexity as a general, non-biquaternion invariant.</p>
 <p>The entropy and relative-entropy conventions are those of <em>Biquaternion Information Theory</em>. Base-$2$ logarithms are used for bit lengths; $\ln$ is reserved for nats.</p>
 <h2 id="peirce-outcomes-and-binary-codes">Peirce Outcomes and Binary Codes</h2>
-<p>Let $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$ be the two orthogonal primitive idempotents of a Peirce basis of $\mathbb B$ (in the matrix model, the diagonal idempotents of the declared display). A diagonal state
+<p>Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be the two orthogonal primitive idempotents of a Peirce basis of $\mathbb B$ (in the matrix model, the diagonal idempotents of the declared display). A diagonal state
 $$
-\tilde\rho=\sum_{x=0}^1p_x\widetilde\Pi_{\mathrm{id},x}
+\tilde\rho=\sum_{\sigma=\pm}p_\sigma\widetilde\Pi_{\mathrm{id},\sigma\sigma}
 $$
-produces outcome $x$ with probability $p_x=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},x}\tilde\rho)$ under the Peirce measurement. Repeating the preparation and measurement $n$ times produces a classical word $x^n=(x_1,\dots,x_n)\in\{0,1\}^n$ with probability
+produces outcome $\sigma$ with probability $p_\sigma=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},\sigma\sigma}\tilde\rho)$ under the Peirce measurement. Repeating the preparation and measurement $n$ times produces a classical word $x^n=(x_1,\dots,x_n)\in\{0,1\}^n$ with probability
 $$
 p(x^n)=\prod_{i=1}^np_{x_i}.
 $$
@@ -146,7 +146,7 @@ F(x^n)=\sum_{y^n&lt;x^n}p(y^n).
 $$
 Because $2^{-\ell}\le p(x^n)$, the interval fits; its binary expansion gives a prefix-free codeword of length $\ell$. Therefore arithmetic coding achieves $\ell(x^n)=\lceil-\log_2p(x^n)\rceil+O(1)$, and the block source coding bound applies.</p>
 <h2 id="the-diagonalpeirce-specialization">The Diagonal/Peirce Specialization</h2>
-<p><strong>Proposition.</strong> For the diagonal state $\tilde\rho=\sum_xp_x\widetilde\Pi_{\mathrm{id},x}$ and the Peirce measurement, the biquaternion entropy in bits is
+<p><strong>Proposition.</strong> For the diagonal state $\tilde\rho=\sum_\sigma p_\sigma\widetilde\Pi_{\mathrm{id},\sigma\sigma}$ and the Peirce measurement, the biquaternion entropy in bits is
 $$
 S_{\text{bits}}(\tilde\rho)=-\sum_xp_x\log_2p_x=H(p).
 $$

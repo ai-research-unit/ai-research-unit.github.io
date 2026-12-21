@@ -117,45 +117,149 @@
 <p>The rule that ties the names is a rule about the generator and not about the subspaces: the map is central, so it acts the same way in every subspace, and it is a scalar that acts through the centre and never through the quaternion directions; a non-central generator would give one rotation per representation. It is a rotation and not a projection, a collapse or a measurement — a loss of information is a non-invertible map and belongs to <em>The Operators: One-Sided, Two-Sided, Two-Sided Operator</em>.</p>
 <p>The relation to the Wick rotation. The coordinate continuation $r'_t \mapsto -i\tau$ of <em>Interpretation of the Wick Rotation in the Biquaternion Universe</em>, and the two senses in which the series uses the phrase <em>Wick rotation</em> — the exchange of the real and imaginary sectors, on the whole element, and the continuation of the time coordinate, a relabeling of one coordinate — are set out there. The two share one generator and one temporal sign flip, and they are not the same map.</p>
 <p>The phase gate of the gate articles is a rotation about $\vec e_z$, a non-central generator, and it must not be identified with the central rotation.</p>
-<h2 id="the-special-elements-root-idempotent-and-nilpotent">The Special Elements: Root, Idempotent and Nilpotent</h2>
-<p>The special glyphs are notational. A root $\tilde{Ζ}$, an idempotent $\tilde\Pi_{\mathrm{id}}$ or a nilpotent $\tilde\pi_{\mathrm{nil}}$ is not a different kind of object from a generic $\tilde Q$: the glyph records what the element is known to be, at the point of use.</p>
-<h3 id="the-potent-tag">The Potent Tag</h3>
-<p>The idempotent and the nilpotent are the two ends of one Peirce structure, and the tag says which end. The <strong>potent family</strong> is the idempotents and the nilpotents together, and a member carries its kind as the first word of its subscript: $\mathrm{id}$ for the idempotent, $\mathrm{nil}$ for the nilpotent. The case and the accent stay the letter's, as §<em>The Idempotent Convention</em> and §<em>The Nilpotent Convention</em> fix them: the tilde marks the quaternion and biquaternion layers and nobody else, the capital marks the algebras with a complex or quaternionic factor, and the tilde-free layers write the plain capital.</p>
+<h2 id="the-special-elements-potencies-and-roots">The Special Elements: Potencies and Roots</h2>
+<p>The special glyphs are notational. A root $\tilde{Ζ}$, an idempotent $\tilde Q_{\mathrm{id}}$ or a nilpotent $\tilde q_{\mathrm{nil}}$ is not a different kind of object from a generic $\tilde Q$: the glyph records what the element is known to be, at the point of use.</p>
+<h3 id="element-potencies">Element Potencies</h3>
+<p><strong>The element is generic, and the potency is a tag.</strong> An element of the algebra is written with the Q family, $\tilde Q$, $\tilde q$, $Q$, or $\breve Q$ by layer. Potency is a class of elements, and a <strong>class potency</strong> is written as an optional lowercase subscript on that generic glyph when the class is relevant; it is never a separate element glyph and never a coordinate label. <em>Potency</em> means the class or its tag and nothing else: the scalar $\alpha$ is the coefficient and its reciprocal $\alpha^{-1}$ is the rescaling scalar, not the potency. The four are four classes, or the four class potencies, and the classification of the algebra is a statement about the partition, not about four new objects.</p>
+<h4 id="the-four-class-potencies">The Four Class Potencies</h4>
+<p>Four classes partition the algebra $\mathbb{B}$. A class potency is a four-way class of elements, not a property of an element and not a scalar; the class is the definition, and the equivalent condition is a theorem (<em>The Potencies of the Four Strata</em>, §<em>Potency</em> and §<em>The Potency of Each Stratum</em>).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>tag</th>
+<th>class</th>
+<th>definition</th>
+<th>equivalent condition</th>
+<th>note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{apo}$</td>
+<td>apotent</td>
+<td>no non-zero scalar multiple is a nilpotent, an idempotent or a unipotent</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>the open dense class and the complement of the other three</td>
+</tr>
+<tr>
+<td>$\mathrm{nil}$</td>
+<td>nilpotent</td>
+<td>$\tilde Q^2=0$</td>
+<td>$N=0$, $B^2=0$</td>
+<td>includes $0$; scaling preserves the class</td>
+</tr>
+<tr>
+<td>$\mathrm{sid}$</td>
+<td>scaled idempotent</td>
+<td>$\tilde Q=\alpha p$, $\alpha\in\mathbb{C}^\times$, $p^2=p$, $p\notin\{0,e_t\}$</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>the scaled class</td>
+</tr>
+<tr>
+<td>$\mathrm{sun}$</td>
+<td>scaled unipotent</td>
+<td>$\tilde Q=\alpha u$, $\alpha\in\mathbb{C}^\times$, $(u-e_t)^2=0$</td>
+<td>$N\neq0$, $B^2=0$</td>
+<td>the scaled class; includes $e_t$ at $\alpha=1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The idempotent shape excludes the two trivial idempotents $0$ and $e_t$. Thus $0$ is class $\mathrm{nil}$ even though $0^2=0$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$; $e_t$ is class $\mathrm{sun}$ and may be refined to $\mathrm{uni}$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$. <strong>No scaled-nilpotent tag exists</strong>: scaling preserves nilpotency, since $(\alpha\tilde Q)^2=\alpha^2\tilde Q^2=0$ for every $\alpha\in\mathbb{C}^\times$, so the nil class is already a cone. No property sense exists outside the class tags, and there is no separate roster of idempotents and nilpotents in the element vocabulary.</p>
+<h4 id="the-exact-potencies">The Exact Potencies</h4>
+<p>The tags $\mathrm{id}$ and $\mathrm{uni}$ are the <strong>exact potencies</strong>: they mark the shapes at coefficient $\alpha=1$ inside the two scaled classes. They are optional refinements, not classes of their own; there are no exact-potency classes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>tag</th>
+<th>potency</th>
+<th>class</th>
+<th>condition</th>
+<th>edge case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{id}$</td>
+<td>idempotent</td>
+<td>$\mathrm{sid}$</td>
+<td>$\tilde Q^2=\tilde Q$ and $\tilde Q\notin\{0,e_t\}$</td>
+<td>$0$ is not tagged $\mathrm{id}$; it is class $\mathrm{nil}$</td>
+</tr>
+<tr>
+<td>$\mathrm{uni}$</td>
+<td>unipotent</td>
+<td>$\mathrm{sun}$</td>
+<td>$(\tilde Q-e_t)^2=0$</td>
+<td>includes $e_t$; $e_t$ is class $\mathrm{sun}$ and may be tagged $\mathrm{uni}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>An element tagged $\mathrm{id}$ also has the class potency $\mathrm{sid}$, and an element tagged $\mathrm{uni}$ also has the class potency $\mathrm{sun}$. An exact potency is never used outside its class.</p>
+<h4 id="the-optional-subscript">The Optional Subscript</h4>
+<p><strong>The tag is optional.</strong> The generic element is $\tilde Q$, with the sector label when the sector matters: $\tilde Q_\Psi$, $\tilde Q_\Phi$. The potency tag is written only when the class is relevant — in a definition, in a classification statement, in a proof step that uses the class, or where a sentence would otherwise leave the class open — and it is dropped where the class is irrelevant or already fixed by the sentence. It is not a new element and not a new identity: $\tilde Q$ and $\tilde Q_{\mathrm{nil}}$ are the same kind of object, the second carrying a class subscript.</p>
+<p>$$
+\tilde Q_{\mathrm{apo}},\qquad
+\tilde Q_{\mathrm{nil}},\qquad
+\tilde Q_{\mathrm{sid}},\qquad
+\tilde Q_{\mathrm{sun}},\qquad
+\tilde Q_{\mathrm{id}},\qquad
+\tilde Q_{\mathrm{uni}} .
+$$</p>
+<p><strong>The subscript order.</strong> The potency tag follows the sector label and precedes the sign and the index, in the order <strong>sector, potency, sign, index</strong>:</p>
+<p>$$
+\tilde Q_{\Psi,\mathrm{id}},\qquad
+\tilde Q_{\mathrm{id},j},\qquad
+\tilde Q_{\mathrm{nil},ij},\qquad
+\tilde Q_{\mathrm{sid},1},\qquad
+\vec Q_{\mathrm{nil}} .
+$$</p>
+<p>A sign or an index written on a generic element is an ordinary sign or index of that element; it is not a Peirce corner. Peirce corners belong only to the basis glyph $\Pi$. The tag is never a coordinate label: in the tilde-free layers the coordinates are $Q_{++},Q_{+-},Q_{-+},Q_{--}$, and no coordinate is written $Q_{\mathrm{id}}$ or $Q_{\mathrm{nil}}$.</p>
+<h4 id="the-idempotent-convention">The Idempotent Convention</h4>
+<p>A plain idempotent satisfies $p^2=p$. In the potency vocabulary its class is $\mathrm{sid}$ when $p\notin\{0,e_t\}$ and its exact tag is $\mathrm{id}$ at $\alpha=1$; the trivial idempotents $0$ and $e_t$ are class $\mathrm{nil}$ and $\mathrm{sun}$ respectively. A free idempotent element is written with the generic glyph and the tag, $\tilde Q_{\mathrm{id}}$ in the biquaternion and split-biquaternion layers, $\tilde q_{\mathrm{id}}$ in the quaternion and split-quaternion layers, and $Q_{\mathrm{id}}$ in the complex, split-complex, dual and reduced-biquaternion layers. The diagonal units of the Peirce basis are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ in the sign pair; a general family writes $\Pi_{n,ab}$.</p>
+<h4 id="the-nilpotent-convention">The Nilpotent Convention</h4>
+<p>A nilpotent satisfies $Q^2=0$ and is class $\mathrm{nil}$; the square is read in a named product, the algebra product unless the statement names another, so the class is relative to the product. Scaling preserves the class and there is no scaled-nilpotent tag. A free nilpotent element is written $\tilde Q_{\mathrm{nil}}$ in the biquaternion layers, $\tilde q_{\mathrm{nil}}$ in the quaternion layers, and $Q_{\mathrm{nil}}$ in the tilde-free layers; a pure nilpotent carries the arrow and no tilde, $\vec Q_{\mathrm{nil}}$ or $\vec q_{\mathrm{nil}}$. On the Peirce basis the off-diagonal mixed units are $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$ where pure; a basis idempotent has no arrow.</p>
+<h4 id="the-peirce-basis-glyph">The Peirce-Basis Glyph</h4>
+<p><strong>$\Pi$ is the Peirce-basis glyph and nothing else.</strong> It denotes the members of a complete orthogonal idempotent family and their mixed off-diagonal units. In the biquaternion sign pair the idempotent units are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$, and the mixed units are $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$ where pure; the basis tag $\mathrm{id}$ or $\mathrm{nil}$ is written on $\Pi$ with the sign corner. A general family labelled $n$ writes $\Pi_{n,ab}$ with the ordered pair of member labels $a,b$; for the two-member sign pair this gives $\Pi_{n,++}$, $\Pi_{n,--}$, $\Pi_{n,+-}$, $\Pi_{n,-+}$. A bare $\Pi$ is forbidden, and the ordinal corners $1,2,11,12,21,22$ are never written for the sign pair. The local product order fixes the off-diagonal labels. A basis idempotent has no arrow; a basis mixed unit carries the arrow when pure.</p>
+<p><strong>The layers.</strong> The generic element and the Peirce basis are written layer by layer, with the case rule of the layer:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>layer</th>
-<th>idempotent</th>
-<th>nilpotent</th>
+<th>generic free element</th>
+<th>Peirce basis in the sign pair</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>$\mathbb{B}$, $\mathbb{B}_{\mathrm{spl}}$</td>
-<td>$\tilde\Pi_{\mathrm{id}}$</td>
-<td>$\tilde\Pi_{\mathrm{nil}}$</td>
+<td>$\tilde Q$</td>
+<td>$\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$, $\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}$ where pure</td>
 </tr>
 <tr>
 <td>$\mathbb{H}$, $\mathbb{H}_{\mathrm{spl}}$</td>
-<td>$\tilde\pi_{\mathrm{id}}$</td>
-<td>$\tilde\pi_{\mathrm{nil}}$</td>
+<td>$\tilde q$</td>
+<td>$\tilde\pi_{\mathrm{id},++}$, $\tilde\pi_{\mathrm{id},--}$, $\vec\pi_{\mathrm{nil},+-}$, $\vec\pi_{\mathrm{nil},-+}$ where pure</td>
 </tr>
 <tr>
 <td>$\mathbb{C}$, $\mathbb{C}_{\mathrm{dln}}$</td>
-<td>$\Pi_{\mathrm{id}}$</td>
-<td>$\Pi_{\mathrm{nil}}$</td>
+<td>$Q$</td>
+<td>—</td>
 </tr>
 <tr>
 <td>$\mathbb{C}_{\mathrm{spl}}$, reduced $\mathbb{B}$</td>
-<td>$\Pi_{\mathrm{id},\pm}$</td>
-<td>$\Pi_{\mathrm{nil}}$</td>
+<td>$Q$</td>
+<td>only the basis corners present, $\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}$</td>
 </tr>
 </tbody>
 </table></div>
-<p>The tilde is the mark of the quaternion and biquaternion layers and it is written nowhere else. The complex, split-complex and dual layers carry the plain capital in both kinds, $\Pi_{\mathrm{id}}$ and $\Pi_{\mathrm{nil}}$, and the reduced biquaternion layer writes the plain capital with the sign pair, $\Pi_{\mathrm{id},\pm}$ and $\Pi_{\mathrm{nil}}$. The capital separates the nilpotent of those layers from the lower-case nilpotent of the quaternion layers, and the prose names the layer; the tilde never does that work on a tilde-free layer.</p>
-<p>The <strong>roots are outside the family</strong> in this pass and keep the glyphs of §<em>The Root Convention</em>. A pure member carries the arrow and no tilde, by §<em>The Centre and the Vector Subspace</em> of <em>Algebra and Element Conventions</em>, so the pure nilpotent is $\vec\Pi_{\mathrm{nil}}$ or $\vec\pi_{\mathrm{nil}}$; an idempotent has no pure form, and no arrowed idempotent exists. The subscript is read sector, kind, sign, index, so a member of a sign pair is $\tilde\Pi_{\mathrm{id},+}$ and a numbered member is $\tilde\Pi_{\mathrm{id},+}$, and a role label in upright roman is merged with the kind, $\tilde\Pi_{\mathrm{id,sym}}$.</p>
+<p>The tilde marks the quaternion and biquaternion layers and nobody else; the capital marks the algebras with a complex or quaternionic factor; the tilde-free layers write the plain capital. A corner symbol is written only where that basis unit exists and is nonzero; a zero component is written $0$, not a decorated $\Pi$.</p>
+<p><strong>Non-basis uses leave the glyph.</strong> A $\Pi$ that is not a Peirce-basis unit is not kept: a generic idempotent or nilpotent becomes the tagged $Q$; a pure state becomes $\tilde Q_{\Psi,\mathrm{id}}$ or $\tilde\rho$ where the state convention applies; a measurement member becomes $\tilde Q_{\mathrm{id},j}$; an operator projection on a carrier follows the operator convention and carries no $\Pi$; and the frame-change matrix $C_\Pi$ is a matrix of the Peirce frame, not a basis element, and is renamed separately. No sentence reads one glyph in two roles. The glyph $U$, with $\tilde u$ and $\tilde U$, is fixed by <em>Norm and Pairing Conventions</em> for a norm-one element: a non-trivial idempotent and a non-zero nilpotent both have $N=0$, so neither can take the $U$ glyph.</p>
+<h4 id="the-rescaling-scalar">The Rescaling Scalar</h4>
+<p>The coefficient $\alpha$ and the <strong>rescaling scalar</strong> $\alpha^{-1}$ are defined only on the two scaled classes $\mathrm{sid}$ and $\mathrm{sun}$. On those classes $\tilde Q=\alpha\cdot(\text{shape})$ and $\alpha^{-1}\tilde Q$ is the normalized shape; $\alpha=Q_t$ on $\mathrm{sun}$ and $\alpha=2Q_t$ on $\mathrm{sid}$. On $\mathrm{nil}$ and $\mathrm{apo}$ there is no coefficient, no rescaling scalar and no normalized shape. The word <em>potency</em> is not the scalar $\alpha^{-1}$; the scalar is the rescaling scalar, and <em>potency</em> is only the class tag.</p>
+<h4 id="the-root">The Root</h4>
+<p>The root keeps its own glyph, $\tilde{Ζ}$, $\tilde\zeta$ or $Ζ$ by layer, and stands outside the potency partition; it carries no potency tag. Its class, when needed, is said in words, by §<em>The Root Convention</em>.</p>
 <h3 id="the-root-convention">The Root Convention</h3>
-<p>The roots carry a symbol of their own, beside the idempotent $\tilde\Pi_{\mathrm{id}}$ (§<em>The Idempotent Convention</em>) and the nilpotent $\tilde\pi_{\mathrm{nil}}$ (§<em>The Nilpotent Convention</em>): the <strong>root glyph</strong>, in the two cases.</p>
+<p>The roots carry a symbol of their own, beside the idempotent $\tilde Q_{\mathrm{id}}$ (§<em>The Idempotent Convention</em>) and the nilpotent $\tilde q_{\mathrm{nil}}$ (§<em>The Nilpotent Convention</em>): the <strong>root glyph</strong>, in the two cases.</p>
 <p>A <strong>root of $1$</strong> of the algebra is an element $\tilde{Ζ}$ with $\tilde{Ζ}^2 = 1$. More generally a <strong>root of a central value</strong> $Q_t$ is an element with $\tilde{Ζ}^2 = Q_te_t$. The roots of the three central values $-1, 0, +1$ are those of <em>Square Roots of Minus One, Zero and Plus One in the General Plain Algebra</em>, and the general root is that of <em>The Square Roots of a General Element in the Biquaternion Algebra</em>; the roots the series uses are the roots of $1$.</p>
 <p><strong>The square is read in a named product</strong>, the algebra product unless the statement names another, as for the nilpotents (§<em>The Nilpotent Convention</em>), and the class is relative to the product; the roots of a value in the four general products are those of <em>Square Roots of a General Element in the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</em>.</p>
 <p>The case rule splits the glyph, as it does for the elements, the idempotents and the nilpotents. The roots of the biquaternion and split-biquaternion layers carry the upper-case tilde, $\tilde{Ζ}$; those of the quaternion and split-quaternion layers carry the lower-case tilde, $\tilde{\zeta}$; those of the complex, split-complex and dual layers carry the plain capital, $Ζ$; and those of the reduced biquaternion layer carry the same plain capital, $Ζ$, no tilde being written where there is no quaternionic factor. The layer fixes the glyph.</p>
@@ -189,6 +293,210 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="the-peirce-convention">The Peirce Convention</h3>
+<h4 id="the-general-peirce-convention">The General Peirce Convention</h4>
+<p><strong>Introduction.</strong> A Peirce decomposition writes an algebra as a direct sum of Peirce components, one for each ordered pair of members of a complete family of orthogonal idempotents. This convention fixes the words and the glyphs for those components; the articles state the properties.</p>
+<p><strong>Scope.</strong> $A$ is an associative algebra with unit $1$ over a field. Every Peirce article uses the four levels below and no others.</p>
+<p><strong>The family.</strong> A family labelled $n$ has members $\Pi_{n,aa}$ indexed by declared member labels $a$; it is <strong>complete, orthogonal and idempotent</strong> when</p>
+<p>$$
+\Pi_{n,aa}^2=\Pi_{n,aa},\qquad \Pi_{n,aa}\Pi_{n,bb}=0\ (a\ne b),\qquad \sum_a\Pi_{n,aa}=1 .
+$$</p>
+<p>The family label $n$ names the family and the ordered pair $(a,b)$ names the two members; a numeral in a corner is a declared member label, not an ordinal position. The family is unordered. A family that does not sum to $1$ is not a Peirce family; adjoining the complement is a construction of the articles, not part of this convention. The sign pair $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ belongs to §<em>The Idempotent Convention</em> and is the two-member case with member labels $+$ and $-$.</p>
+<p><strong>The decomposition.</strong> The Peirce decomposition relative to the family is</p>
+<p>$$
+A=\bigoplus_{a,b}A_{ab},\qquad A_{ab}=\Pi_{n,aa}A\Pi_{n,bb} .
+$$</p>
+<p>The left label is written first. The summands are <strong>Peirce components</strong>, and the array of them is the <strong>Peirce table</strong>. The components multiply by the rule: the second label of the first factor must equal the first label of the second, otherwise the product is zero. So $A_{ab}A_{bc}\subseteq A_{ac}$, and $A_{ab}A_{cd}=0$ when $b\ne c$.</p>
+<p>The decomposition is <strong>canonical</strong>: it depends on the family and on nothing else. A component is called a <strong>line</strong> when it is one-dimensional. The word <strong>fine</strong> is used only for a maximal family, when every component is a line. The word <strong>complete</strong> refers only to $\sum_a\Pi_{n,aa}=1$. The word <strong>full</strong> is not used.</p>
+<p><strong>The basis and the frame group.</strong> A <strong>Peirce basis</strong> is a choice of one nonzero element in each line, with</p>
+<p>$$
+E_{ab}E_{bc}=E_{ac},\qquad E_{aa}=\Pi_{n,aa} .
+$$</p>
+<p>It exists only when the components are lines, it is not canonical, and every statement using it says so: "in a Peirce basis", "in the basis adapted to the family".</p>
+<p>The <strong>Peirce frame group</strong> is the replacement</p>
+<p>$$
+E_{ab}\longmapsto t_at_b^{-1}E_{ab},\qquad t_a\ne0,
+$$</p>
+<p>which leaves the family, the components and the products fixed. With a star, $\lvert t_a\rvert=1$ and the frame group is a torus of phases.</p>
+<p>A <strong>Peirce frame</strong> is a Peirce basis together with the data that selects it.</p>
+<p><strong>Coordinates and spinors.</strong> The <strong>Peirce coordinates</strong> of an element $Q\in A$ are the numbers $Q_{ab}$ in $Q=\sum_{a,b}Q_{ab}E_{ab}$. <strong>A coordinate is a scalar of the coefficient field, so it carries the case and no tilde</strong>: $q_{ab}$ for a real element, $Q_{ab}$ for a complex, split-complex or dual one. The tilde marks the quaternionic factor of the <em>element</em> and is never written on a coordinate, by <em>Algebra and Element Conventions</em>, §<em>The Elements and their Coefficients</em>, where the biquaternion is $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_\mu$ complex and no tilde, and by §<em>The Root Convention</em>, where the root $\tilde{Ζ}$ carries the coordinates $Ζ_\mu$. No separate letter is used for a coordinate. The tags $\mathrm{id}$ and $\mathrm{nil}$ are never coordinate labels.</p>
+<p>A <strong>spinor</strong> is the tuple of coordinates of one row of the table, at fixed left label,</p>
+<p>$$
+(Q_{ab})_b\quad\text{at fixed } a .
+$$</p>
+<p>When a spinor is treated as an object of its own, its entries are the coordinates $Q_{ab}$ of one row, in the glyph of the element. The frame group acts on a spinor by $Q_{ab}\mapsto t_bQ_{ab}$, up to the common factor $t_a$, which is its overall phase. The word at this level names the tuple and never an element of $A$; the carrier element is the elementary spinor of §<em>The Spinor Convention</em>, and the tuple is its coordinate form.</p>
+<p><strong>Glyphs of the invertibles.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>Glyph</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diagonal unit</td>
+<td>The idempotent, $\Pi_{n,aa}$</td>
+</tr>
+<tr>
+<td>Off-diagonal unit, abstract algebra</td>
+<td>The mixed unit, $\Pi_{n,ab}$ ($a\ne b$), with the tilde in the quaternionic layers and the arrow where pure</td>
+</tr>
+<tr>
+<td>Off-diagonal unit, in $M_n$</td>
+<td>The matrix unit, $E_{ab}$</td>
+</tr>
+<tr>
+<td>Several units in one component</td>
+<td>Counting subscript, $\Pi_{n,ab,1},\dots,\Pi_{n,ab,m}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$E_{ab}$ is written only when the objects are matrices. In an abstract algebra the generic letter $E$ is not used.</p>
+<p><strong>What is not a Peirce notion.</strong> A root of unity, an eigenvalue, a grading, a weight, a Cartan subalgebra. A root may produce a family, through its Lagrange idempotents; the family is then a Peirce family like any other, and the root adds nothing to the Peirce vocabulary. Nor is a chirality a Peirce notion: the chirality of an operator is the side on which it multiplies (<em>Special Element Conventions</em>, §<em>The Value Convention</em>); the Peirce sign of the third axis, $iR_{\vec e_z}$, is minus the chirality operator of the frame, a coincidence of arrays at that one root and not an identity of notions (<em>Operator Chirality on the Biquaternion Algebra</em>, §<em>What Operator Chirality Is Not</em>). Neither is an ordered or nested reading of the family: an order on the indices, a sequence of cuts, a cumulative sum of the members. When an article reads the family step by step, it says so there, and the reading is called there what it is.</p>
+<p><strong>Excluded vocabulary.</strong> Left ideal, right ideal, minimal left ideal, carrier, module and representation are not used at the levels of the family and of the decomposition, and are not used to define a spinor here; the one place where a spinor is defined through an ideal is §<em>The Spinor Convention</em>, and it says so. A sum $\bigoplus_bA_{ab}$ or $\bigoplus_aA_{ab}$ is a <strong>row</strong> or a <strong>column</strong> of the Peirce table, never a component and never a carrier. If another article needs an ideal, it names it there, under its own name, with an explicit pointer.</p>
+<p><strong>Symbols.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Pi_{n,aa}$</td>
+<td>A member of the complete orthogonal family labelled $n$</td>
+</tr>
+<tr>
+<td>$A_{ab}$</td>
+<td>A Peirce component, left label first</td>
+</tr>
+<tr>
+<td>$\Pi_{n,ab}$</td>
+<td>An off-diagonal Peirce unit ($a\ne b$); the tilde in the quaternionic layers and the arrow where pure</td>
+</tr>
+<tr>
+<td>$E_{ab}$</td>
+<td>A matrix unit, only in $M_n$</td>
+</tr>
+<tr>
+<td>$Q_{ab}$</td>
+<td>A Peirce coordinate, the entry of a spinor</td>
+</tr>
+<tr>
+<td>$Ζ$</td>
+<td>A root of unity, by the case rule</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The summary sentence.</strong> The family gives the components, the decomposition is canonical, the basis is chosen, the frame group is its freedom, and the spinor is a tuple of coordinates in that basis.</p>
+<h4 id="the-biquaternion-peirce-convention">The Biquaternion Peirce Convention</h4>
+<p><strong>Introduction.</strong> The general Peirce convention read in the biquaternion algebra $\mathbb{B}$. It adds nothing to the family and fixes nothing about it; it fixes only the glyphs and the case rule of the layer.</p>
+<p><strong>Scope.</strong> $A=\mathbb{B}$, with unit $e_t$. The upper-case tilde is written in this layer, and a pure element carries the arrow and no tilde. At the sign pair the corners are named by the member labels of the basis unit they carry (§<em>The Decomposition</em>). The coordinates are the complex scalars $Q_{++},Q_{+-},Q_{-+},Q_{--}$, with no tilde (§<em>The General Peirce Convention</em>, §<em>Coordinates and spinors</em>). The four levels of §<em>The General Peirce Convention</em> are used, and no others.</p>
+<p><strong>The family.</strong> The complete, orthogonal and idempotent family is the sign pair $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ in $\mathbb{B}$, with ordered member labels $+$ and $-$. The canonical frame of the matrix model is written in the standard pair and its mixed units, $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec e_z)$, $\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-i\vec e_z)$ and $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y)$; that is a choice of frame, owned by <em>Matrix Representations Conventions</em>, §<em>The Peirce Frame</em>, and it fixes nothing here. The glyph is governed by §<em>The Idempotent Convention</em>.</p>
+<p><strong>The decomposition.</strong></p>
+<p>$$
+\mathbb{B}=A_{++}\oplus A_{+-}\oplus A_{-+}\oplus A_{--},\qquad A_{ab}=\tilde\Pi_{\mathrm{id},a}\mathbb{B}\tilde\Pi_{\mathrm{id},b},\quad a,b\in\{+,-\} .
+$$</p>
+<p>The left index is written first. The summands are Peirce components and the array is the Peirce table. The components multiply by the rule: the second label of the first factor must equal the first label of the second, otherwise the product is zero. So $A_{ab}A_{bc}\subseteq A_{ac}$, and $A_{ab}A_{cd}=0$ when $b\ne c$. The decomposition is canonical: it depends on the family and on nothing else.</p>
+<p><strong>The label is the ordered pair of member labels.</strong> At the sign pair of §<em>The Idempotent Convention</em> — the pair $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ — the four corners are labelled $\mathbb{B}_{\mathrm{id},++},\mathbb{B}_{\mathrm{nil},+-},\mathbb{B}_{\mathrm{nil},-+},\mathbb{B}_{\mathrm{id},--}$ and the four coordinates are $Q_{++},Q_{+-},Q_{-+},Q_{--}$. No ordinal corner label is written; a numeral appears only as a declared member label in a general family.</p>
+<p><strong>The basis and the frame group.</strong> The diagonal units are the idempotents themselves,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}\in A_{++},\qquad \tilde\Pi_{\mathrm{id},--}\in A_{--},
+$$</p>
+<p>and the mixed units carry the nilpotent glyph, with the arrow where the element is pure,</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}\in A_{+-},\qquad \vec\Pi_{\mathrm{nil},-+}\in A_{-+}.
+$$</p>
+<p>A Peirce basis is a choice of these two units, and every statement using it says so. The frame group is</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},ab}\longmapsto t_at_b^{-1}\vec\Pi_{\mathrm{nil},ab},\qquad t_+,t_-\ne0,
+$$</p>
+<p>which leaves the family, the components and the products fixed. With a star, $\lvert t_a\rvert=1$ and the frame group is a torus of phases.</p>
+<p><strong>Coordinates and spinors.</strong> An element is</p>
+<p>$$
+\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},++}+Q_{+-}\vec\Pi_{\mathrm{nil},+-}+Q_{-+}\vec\Pi_{\mathrm{nil},-+}+Q_{--}\tilde\Pi_{\mathrm{id},--},
+$$</p>
+<p>with the arrow where the basis at an axis is the one meant.</p>
+<p>The four coefficients $Q_{++},Q_{+-},Q_{-+},Q_{--}$ are the <strong>Peirce coordinates</strong>: complex scalars, no tilde, each attached to the corner of the basis unit it multiplies. A spinor is a pair of coordinates in one row:</p>
+<p>$$
+(Q_{++},Q_{+-})\quad\text{and}\quad(Q_{-+},Q_{--}).
+$$</p>
+<p>The frame group scales a mixed unit by $t_i t_j^{-1}$ and its coordinate by the inverse, $Q_{ij}\mapsto t_j t_i^{-1}Q_{ij}$, which leaves $\tilde Q$ fixed; the common factor of a row is its overall phase. The word spinor belongs to this level only.</p>
+<p><strong>Glyphs of the invertibles.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>Glyph</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diagonal, $A_{++}$, $A_{--}$</td>
+<td>$\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$</td>
+</tr>
+<tr>
+<td>Mixed, $A_{+-}$, $A_{-+}$</td>
+<td>$\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}$, with the arrow where pure</td>
+</tr>
+<tr>
+<td>Several units in one line</td>
+<td>Counting subscript, $\vec\Pi_{\mathrm{nil},+-,1},\dots$</td>
+</tr>
+<tr>
+<td>Quaternion or split-quaternion layer</td>
+<td>$\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$ and $\vec\pi_{\mathrm{nil},+-},\vec\pi_{\mathrm{nil},-+}$</td>
+</tr>
+<tr>
+<td>Complex, split-complex or dual layer</td>
+<td>$\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{nil},+-},\Pi_{\mathrm{nil},-+}$, with no tilde</td>
+</tr>
+<tr>
+<td>Matrix model of $\mathbb{B}$</td>
+<td>$E_{ij}$, 1-based, only there</td>
+</tr>
+</tbody>
+</table></div>
+<p>No generic $E$ is written outside the matrix model, and no tilde on a pure element.</p>
+<p><strong>Symbols.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$</td>
+<td>The complete orthogonal pair</td>
+</tr>
+<tr>
+<td>$A_{ab}$; $\mathbb{B}_{\mathrm{id},++},\mathbb{B}_{\mathrm{nil},+-},\mathbb{B}_{\mathrm{nil},-+},\mathbb{B}_{\mathrm{id},--}$</td>
+<td>A Peirce component, labelled by the ordered pair of member signs</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>The mixed Peirce units, nilpotents</td>
+</tr>
+<tr>
+<td>$E_{ij}$</td>
+<td>A matrix unit, only in the matrix model</td>
+</tr>
+<tr>
+<td>$Q_{++},Q_{+-},Q_{-+},Q_{--}$</td>
+<td>A Peirce coordinate, a complex scalar and the entry of a spinor, no tilde</td>
+</tr>
+<tr>
+<td>$t_+$, $t_-$</td>
+<td>The frame parameters</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The summary sentence.</strong> The family gives the four components, the decomposition is canonical, the two mixed units are chosen, the frame group is their freedom, and the spinor is a pair of coordinates in one row.</p>
+<p><strong>The index pair is also a pair of weights.</strong> The Peirce label is a position and a spectrum at once: on $\mathbb{B}_{\mathrm{id},++}$ the left and right multipliers by the imaginary axis have eigenvalues $(+,+)$; on $\mathbb{B}_{\mathrm{nil},+-}$ they have $(+,-)$; on $\mathbb{B}_{\mathrm{nil},-+}$ they have $(-,+)$; and on $\mathbb{B}_{\mathrm{id},--}$ they have $(-,-)$. The one-sided weights are $\lambda_L=\pm\tfrac12$ and $\lambda_R=\pm\tfrac12$, and the difference is the weight of the conjugation. No second notation is introduced: <strong>the label carries the weight</strong>, read on the corner. The per-unit table and the two readings are <a href="../articles_maths/the-peirce-index-as-a-pair-of-weights.html">The Peirce Index as a Pair of Weights</a>.</p>
 <h3 id="the-value-convention">The Value Convention</h3>
 <p>The word, on an operator. Operator chirality is the side on which an operator multiplies: the left slot for a pure left multiplier, $\,L_{\tilde Q}$; the right slot for a pure right multiplier, $\,R_{\tilde P,\Phi}$; both slots for a basis operator whose two multipliers are both occupied. The label is read from the basis operator and from nothing else: no root, no idempotent, no ideal, no spinor and no Clifford relation enters it. The vocabulary is <em>Operator Family Conventions</em>, §<em>The Slot Label, Which Is the Chirality</em>, and the properties of the two one-sided families and of the label are <em>Operator Chirality on the Biquaternion Algebra</em>, both in the mathematical corpus. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
 <p>The word, on a spinor. Spinor chirality is the value: which eigenspace of the chirality operator an element occupies, left-handed or right-handed. It is a property of a field and not of an operator, and it is the reading a physicist gives the bare word. The two words are not rivals. A field's spinor chirality is read with the operator chirality of the operator that splits it: the operator's side says how it acts, the field's value says which half it lives in. A value needs an axis, because the eigenspaces are the ideals of a declared $\vec u$; a side needs none.</p>
@@ -211,22 +519,22 @@ a scalar label and not a vector. The definition is the dimension of the represen
 <h3 id="the-spinor-convention">The Spinor Convention</h3>
 <p><strong>Definition (elementary spinor).</strong> An <strong>elementary spinor</strong> is an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp(-2\pi i\,\theta_{\mathrm{cen}}\,\vec u\,\vec S)$. In $\mathbb{B}$ that module is a minimal left ideal,
 $$
-S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
+S_+(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u),\quad S_-(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u),\qquad \tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12\bigl(e_t+i\vec u\bigr),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12\bigl(e_t-i\vec u\bigr),
 $$
-with $\vec u$ a unit real vector; each is of complex dimension two and of spin $\tfrac12$, and the axis $\vec u$ is part of the datum. An element of $S_+(\vec u)$ is $d_0\tilde\Pi_{\mathrm{id},+}(\vec u)+d_1\mathrm{spt}(\vec u)$ with $d_0,d_1\in\mathbb{C}$, so an elementary spinor is a pair of complex numbers in a chosen module.</p>
+with $\vec u$ a unit real vector; each is of complex dimension two and of spin $\tfrac12$, and the axis $\vec u$ is part of the datum. An element of $S_+(\vec u)$ is $d_0\tilde\Pi_{\mathrm{id},++}(\vec u)+d_1\mathrm{spt}(\vec u)$ with $d_0,d_1\in\mathbb{C}$, so an elementary spinor is a pair of complex numbers in a chosen module.</p>
 <p><strong>Definition (Dirac spinor).</strong> A <strong>Dirac spinor</strong> is an element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, the two parts being its two components in the decomposition of $\mathbb{B}$ into minimal left ideals,
 $$
-\mathbb{B}=S_+(\vec u)\oplus S_-(\vec u),\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
+\mathbb{B}=S_+(\vec u)\oplus S_-(\vec u),\qquad \tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12\bigl(e_t+i\vec u\bigr),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12\bigl(e_t-i\vec u\bigr),
 $$
 for a declared unit imaginary direction $\vec u$, and each part is an elementary spinor of complex dimension two. Every element of the algebra is a Dirac spinor and only the zero element has both parts zero, so the definition costs one declared axis and nothing else.</p>
-<p>The two parts carry the chirality letters. The decomposition is the decomposition into the two values of the chirality: the basis operator $-iR_{\vec u}$ of §<em>The Value Convention</em> is $-1$ on $S_+(\vec u)$ and $+1$ on $S_-(\vec u)$, so $\tilde{Ξ}_{L}\in S_+(\vec u)$ is the $L$ part and $\tilde{Ξ}_{R}\in S_-(\vec u)$ the $R$ part, and at $\vec u=\vec e_z$ the basis operator is $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$. Exchanging the two letters is the substitution $\vec u\mapsto-\vec u$, because $\tilde\Pi_{\mathrm{id},+}(\vec u)=\tilde\Pi_{\mathrm{id},-}(-\vec u)$: the pair is unordered, and the definition orders it only to name the two parts.</p>
+<p>The two parts carry the chirality letters. The decomposition is the decomposition into the two values of the chirality: the basis operator $-iR_{\vec u}$ of §<em>The Value Convention</em> is $-1$ on $S_+(\vec u)$ and $+1$ on $S_-(\vec u)$, so $\tilde{Ξ}_{L}\in S_+(\vec u)$ is the $L$ part and $\tilde{Ξ}_{R}\in S_-(\vec u)$ the $R$ part, and at $\vec u=\vec e_z$ the basis operator is $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$. Exchanging the two letters is the substitution $\vec u\mapsto-\vec u$, because $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tilde\Pi_{\mathrm{id},--}(-\vec u)$: the pair is unordered, and the definition orders it only to name the two parts.</p>
 <p>A column is a writing, not a definition. A column of two components is an elementary spinor written in a chosen module, and a column of four is a Dirac spinor written in a matrix model, one pair per part. The count $4=2\times2$ multiplies the spin dimension by the number of parts, and the two factors have different origins. Neither column is a second definition, and the definitions need no Clifford relation, no gamma basis operator and no extra rotation triple.</p>
 <h2 id="summary">Summary</h2>
 <p>Multiplication by $i$ is one map. On the centre it is the global phase; on the complex space sector it is the duality rotation; on the real and imaginary halves it is the Wick rotation, and on the two sectors it is the material–informational exchange. The generator satisfies $(ie_t)^2=-e_t$, and the group $\exp(i\theta_{\mathrm{cen}})e_t$ of the centre interpolates between the four values. The map is a rotation and not a projection, a collapse or a measurement, and it acts through the centre rather than through the quaternion directions.</p>
-<p>The special glyphs are notational: a root $\tilde{Ζ}$, an idempotent $\tilde\Pi_{\mathrm{id}}$ and a nilpotent $\tilde\pi_{\mathrm{nil}}$ or $\tilde\Pi_{\mathrm{nil}}$ are generic elements whose glyph records what they are known to be. A root is a root in the product the statement names; an idempotent squares to itself; a nilpotent squares to zero. The case rule applies to each, the coordinates carry the letter of the glyph, and several occurrences take subscripts by the rule of <em>Index and Notation Conventions</em>. The standard Peirce pair carries the arrow and not the tilde, because its members are pure.</p>
+<p>The special glyphs are notational: a root $\tilde{Ζ}$, an idempotent $\tilde Q_{\mathrm{id}}$ and a nilpotent $\tilde q_{\mathrm{nil}}$ or $\tilde Q_{\mathrm{nil}}$ are generic elements whose glyph records what they are known to be. Every element is written with the Q family; the four <strong>class potencies</strong> $\mathrm{apo}$, $\mathrm{nil}$, $\mathrm{sid}$, $\mathrm{sun}$ and the two <strong>exact potencies</strong> $\mathrm{id}$, $\mathrm{uni}$ are optional subscripts on that glyph, in the order sector, potency, sign, index. The coefficient $\alpha$ and the rescaling scalar $\alpha^{-1}$ are defined on the two scaled classes only, and the glyph $\Pi$ is the Peirce-basis glyph only. A root is a root in the product the statement names; an idempotent squares to itself; a nilpotent squares to zero. The case rule applies to each, the coordinates carry the letter of the glyph, and several occurrences take subscripts by the rule of <em>Index and Notation Conventions</em>. The standard Peirce pair carries the arrow and not the tilde, because its members are pure.</p>
 <p>Chirality is the side on which an operator multiplies, and not an element of the algebra: the left slot, the right slot, or both. The basis operator that shows it on a frame is the fifth basis operator, $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, a pure right multiplier and hence an example of the right slot, $i$ times the product of the four basis operators of the frame, of spectrum $+1,+1,-1,-1$ on the elements. The subscript of an element takes the two values $L$ and $R$, read from that basis operator and from the declared frame. The central form of the chirality is the sign of the double, and a Peirce sign is neither the basis operator nor its central form.</p>
 <p>Spin is defined once, on a representation space: it is the largest eigenvalue of $\vec u\cdot\vec S$ in units of $\frac{1}{2\pi}$, a scalar in $\tfrac12\mathbb{Z}_{\ge0}$ that does not depend on the axis, and physically it is the intrinsic angular momentum of a particle, with $\tilde S_{\Psi}^2=\frac{1}{4\pi^{2}}\,s\,(s+1)$, $\tilde S_{\Psi,z}=\frac{1}{2\pi}\,s_{z}$ and helicity in the massless case. The algebra supplies the rotation action and the weights of its generator; it supplies neither the one-particle space nor the unit $\frac{1}{2\pi}$.</p>
-<p>An elementary spinor is an element of a module, a minimal left ideal $S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ of complex dimension two with weights $\pm\tfrac12$; a Dirac spinor is an element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, its two parts being the components in $\mathbb{B}=S_+(\vec u)\oplus S_-(\vec u)$ for a declared axis $\vec u$. The two parts are the two values of the chirality, $\tilde{Ξ}_{L}$ in $S_+$ and $\tilde{Ξ}_{R}$ in $S_-$, and a column of two or of four components is a carrier element written in a basis and not a second definition.</p>
+<p>An elementary spinor is an element of a module, a minimal left ideal $S_+(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u)$, $S_-(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u)$ of complex dimension two with weights $\pm\tfrac12$; a Dirac spinor is an element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, its two parts being the components in $\mathbb{B}=S_+(\vec u)\oplus S_-(\vec u)$ for a declared axis $\vec u$. The two parts are the two values of the chirality, $\tilde{Ξ}_{L}$ in $S_+$ and $\tilde{Ξ}_{R}$ in $S_-$, and a column of two or of four components is a carrier element written in a basis and not a second definition.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -245,19 +553,43 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 <td>A root, $\tilde{Ζ}^2=e_t$ in the product the statement names</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id}}$</td>
-<td>An idempotent, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$; in the reduced layer written $\Pi_{\mathrm{id},\pm}$</td>
+<td>$\mathrm{apo}$, $\mathrm{nil}$, $\mathrm{sid}$, $\mathrm{sun}$</td>
+<td>The four class potencies, the tags $\mathrm{apo}$, $\mathrm{nil}$, $\mathrm{sid}$ and $\mathrm{sun}$ of the four-way partition of $\mathbb{B}$</td>
 </tr>
 <tr>
-<td>$\Pi_{\mathrm{nil}}$</td>
-<td>A nilpotent of the complex, split-complex or dual layer, $\Pi_{\mathrm{nil}}^2=0$, written with the plain capital and no tilde</td>
+<td>$\mathrm{id}$, $\mathrm{uni}$</td>
+<td>The exact potencies at $\alpha=1$ inside the scaled classes $\mathrm{sid}$ and $\mathrm{sun}$</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{nil}}$, $\tilde\pi_{\mathrm{nil}}$</td>
-<td>A nilpotent, $\tilde\Pi_{\mathrm{nil}}^2=0$; the capital in the biquaternion and split-biquaternion layers, the lower case in the quaternion and split-quaternion layers</td>
+<td>$\tilde Q_{\mathrm{apo}}$, $\tilde Q_{\mathrm{nil}}$, $\tilde Q_{\mathrm{sid}}$, $\tilde Q_{\mathrm{sun}}$, $\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{uni}}$</td>
+<td>The tagged generic element; the tag is an optional subscript, written only when the class is relevant</td>
 </tr>
 <tr>
-<td>$\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$</td>
+<td>$\alpha$; $\alpha^{-1}$</td>
+<td>The coefficient and the rescaling scalar, defined on the scaled classes $\mathrm{sid}$ and $\mathrm{sun}$ only</td>
+</tr>
+<tr>
+<td>$\tilde Q_{\Psi,\mathrm{id}}$</td>
+<td>A pure state, the Hermitian rank-one idempotent of $\mathbb{B}_{\Psi}$; or $\tilde\rho$ where the state convention applies</td>
+</tr>
+<tr>
+<td>$\Pi_{n,ab}$</td>
+<td>A Peirce-basis corner of a general family labelled $n$, with ordered member labels $a,b$</td>
+</tr>
+<tr>
+<td>$\tilde Q_{\mathrm{id}}$</td>
+<td>A free idempotent, $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$; the Peirce-basis diagonal units are $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$</td>
+</tr>
+<tr>
+<td>$Q_{\mathrm{nil}}$</td>
+<td>A nilpotent of the complex, split-complex or dual layer, $Q_{\mathrm{nil}}^2=0$, written with the plain capital and no tilde</td>
+</tr>
+<tr>
+<td>$\tilde Q_{\mathrm{nil}}$, $\tilde q_{\mathrm{nil}}$</td>
+<td>A nilpotent, $\tilde Q_{\mathrm{nil}}^2=0$; the capital in the biquaternion and split-biquaternion layers, the lower case in the quaternion and split-quaternion layers</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$</td>
 <td>The standard Peirce pair, $\tfrac12(i\vec e_x\mp\vec e_y)$, pure and written with the arrow; the signs of the quadruple, not numerals</td>
 </tr>
 <tr>
@@ -285,11 +617,11 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 <td>The generator read as one vector, $\vec u\cdot\vec S=u_{\imath}\tilde S_{\Psi,k}$; pure, so arrowed and without the tilde</td>
 </tr>
 <tr>
-<td>$S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$</td>
+<td>$S_+(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u)$, $S_-(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u)$</td>
 <td>An elementary spinor's module, a minimal left ideal of complex dimension two</td>
 </tr>
 <tr>
-<td>$\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$</td>
+<td>$\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+i\vec u)$, $\tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t-i\vec u)$</td>
 <td>The idempotents that generate the two modules, at the declared axis $\vec u$</td>
 </tr>
 <tr>

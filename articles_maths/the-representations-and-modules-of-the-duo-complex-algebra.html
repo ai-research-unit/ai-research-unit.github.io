@@ -80,7 +80,7 @@ $$
 that preserves the product, $\rho(Q_1Q_2)=\rho(Q_1)\rho(Q_2)$. There is no requirement that $\rho$ send any element to the identity, because $\mathcal{D}$ has no unit. This article classifies the finite-dimensional representations and the finite-dimensional modules.</p>
 <h2 id="the-data-of-a-representation">The Data of a Representation</h2>
 <p><strong>A representation is an idempotent $P$ and a nilpotent $N$ satisfying the four relations.</strong></p>
-<p>Put $P=\rho(\Pi_{\mathrm{id}})$ and $N=\rho(\Pi_{\mathrm{nil}})$. The defining relations of $\mathcal{D}$ become
+<p>Put $P=\rho(Q_{\mathrm{id}})$ and $N=\rho(Q_{\mathrm{nil}})$. The defining relations of $\mathcal{D}$ become
 $$
 P^{2}=P,\qquad PN=0,\qquad NP=N,\qquad N^{2}=0.
 $$</p>
@@ -94,35 +94,35 @@ N(U)\subseteq W,\qquad N|_{W}=0.
 $$
 Thus a representation of $\mathcal{D}$ on $V$ is exactly a decomposition $V=U\oplus W$ together with a linear map $N:U\to W$, extended by zero on $W$.</p>
 <p><em>Proof.</em> For an idempotent $P$, every $v\in V$ is $Pv+(v-Pv)$ with $Pv\in U$ and $P(v-Pv)=Pv-P^{2}v=0$, so $V=U+W$. If $v\in U\cap W$, then $v=Pv=0$, so the sum is direct. The condition $PN=0$ says $P(Nv)=0$ for every $v$, that is $\operatorname{im}N\subseteq\ker P=W$. The condition $NP=N$ says $N(Pv)=Nv$ for every $v$; since $N|_{W}=0$ follows by taking $v\in W$, it says that $N$ is determined by its restriction to $U$ and vanishes on $W$. Conversely, a map $N$ with $N(U)\subseteq W$ and $N|_W=0$ satisfies $PN=0$ and $NP=N$, and $N^{2}=0$ follows from $N(U)\subseteq W$ and $N|_W=0$. ∎</p>
-<p><strong>The action in coordinates.</strong> For $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$,
+<p><strong>The action in coordinates.</strong> For $Q=Q_+Q_{\mathrm{id}}+Q_-Q_{\mathrm{nil}}$,
 $$
-\rho(Q)=Q_{\mathrm{id}}P+Q_{\mathrm{nil}}N,
+\rho(Q)=Q_+P+Q_-N,
 \qquad
-\rho(Q)(u+w)=Q_{\mathrm{id}}u+Q_{\mathrm{nil}}N(u).
+\rho(Q)(u+w)=Q_+u+Q_-N(u).
 $$</p>
 <h2 id="the-simple-modules">The Simple Modules</h2>
 <p><strong>There are two one-dimensional simple modules.</strong></p>
 <p><strong>Proposition (the trivial module).</strong> Let $S_0=\mathbb{C}$ with the zero action,
 $$
-\Pi_{\mathrm{id}}\cdot s=0,\qquad \Pi_{\mathrm{nil}}\cdot s=0.
+Q_{\mathrm{id}}\cdot s=0,\qquad Q_{\mathrm{nil}}\cdot s=0.
 $$
 Then $S_0$ is a simple module.</p>
 <p><em>Proof.</em> The relations hold with $P=N=0$. A one-dimensional space has no nonzero proper submodule. ∎</p>
 <p><strong>Proposition (the character module).</strong> Let $S_+=\mathbb{C}$ with
 $$
-\Pi_{\mathrm{id}}\cdot s=s,\qquad \Pi_{\mathrm{nil}}\cdot s=0.
+Q_{\mathrm{id}}\cdot s=s,\qquad Q_{\mathrm{nil}}\cdot s=0.
 $$
 Then $S_+$ is a simple module.</p>
 <p><em>Proof.</em> The relations hold with $P=1$, $N=0$, and the space is one-dimensional. ∎</p>
 <p><strong>These are the only simple modules.</strong> If $V$ is simple, then either $U=0$ or $W=0$, because $U$ and $W$ are submodules: $U$ is stable under $P$ and under $N$ (since $N(U)\subseteq W\subseteq U$), and $W$ is stable because $P|_W=0$ and $N|_W=0$. If $U=0$ then $V=W$ and the action is zero, so $V\cong S_0$ with dimension one. If $W=0$, then $N:U\to0$ is zero, so $V=U$ and $P$ acts as the identity, giving $S_+$ with dimension one.</p>
 <h2 id="the-indecomposables">The Indecomposables</h2>
 <p><strong>The regular module supplies the third indecomposable; the three indecomposables are $S_0$, $S_+$ and $\mathcal{D}$.</strong></p>
-<p>Let $V=\mathcal{D}$ with the left action $\rho(Q)(R)=QR$. In the basis $(\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$,
+<p>Let $V=\mathcal{D}$ with the left action $\rho(Q)(R)=QR$. In the basis $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$,
 $$
-P=L_{\Pi_{\mathrm{id}}}=\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\qquad
-N=L_{\Pi_{\mathrm{nil}}}=\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix},
+P=L_{Q_{\mathrm{id}}}=\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\qquad
+N=L_{Q_{\mathrm{nil}}}=\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix},
 $$
-and $U=\mathbb{C}\Pi_{\mathrm{id}}$, $W=\mathbb{C}\Pi_{\mathrm{nil}}$, with $N:U\to W$ an isomorphism. The module is the <strong>regular module</strong> or <strong>defining module</strong>.</p>
+and $U=\mathbb{C}Q_{\mathrm{id}}$, $W=\mathbb{C}Q_{\mathrm{nil}}$, with $N:U\to W$ an isomorphism. The module is the <strong>regular module</strong> or <strong>defining module</strong>.</p>
 <p><strong>Theorem (classification of the finite-dimensional representations).</strong> Every finite-dimensional representation of $\mathcal{D}$ is isomorphic to a direct sum
 $$
 r\,\mathcal{D}\ \oplus\ p\,S_+\ \oplus\ q\,S_0,
@@ -133,7 +133,7 @@ where $r=\operatorname{rank}N$, $p=\dim(U)-\operatorname{rank}N$, and $q=\dim(W)
 <p><strong>Corollary (indecomposables).</strong> The indecomposable finite-dimensional modules are $S_0$, $S_+$ and $\mathcal{D}$, of dimensions $1$, $1$ and $2$.</p>
 <h2 id="the-right-modules">The Right Modules</h2>
 <p><strong>The right modules have the same classification, with the arrow reversed.</strong></p>
-<p>For a right module, the maps $T_{\Pi_{\mathrm{id}}}:v\mapsto v\Pi_{\mathrm{id}}$ and $T_{\Pi_{\mathrm{nil}}}:v\mapsto v\Pi_{\mathrm{nil}}$ are denoted by $P$ and $N$. The relations read
+<p>For a right module, the maps $T_{Q_{\mathrm{id}}}:v\mapsto vQ_{\mathrm{id}}$ and $T_{Q_{\mathrm{nil}}}:v\mapsto vQ_{\mathrm{nil}}$ are denoted by $P$ and $N$. The relations read
 $$
 P^{2}=P,\qquad NP=0,\qquad PN=N,\qquad N^{2}=0.
 $$
@@ -149,12 +149,12 @@ with $r=\operatorname{rank}N$, $p=\dim(U)-\operatorname{rank}N$ and $q=\dim(W)-\
 <p><strong>The element $Q$ is represented by its two Peirce coordinates, and the product is read in the two components.</strong></p>
 <p>The map
 $$
-Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}
-\longmapsto (Q_{\mathrm{id}},Q_{\mathrm{nil}})\in\mathbb{C}^{2}
+Q=Q_+Q_{\mathrm{id}}+Q_-Q_{\mathrm{nil}}
+\longmapsto (Q_+,Q_-)\in\mathbb{C}^{2}
 $$
-is the two-component representation of the carrier. In the regular module it is the coordinate column of $Q$, and in a general representation the pair $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$ acts by $Q_{\mathrm{id}}P+Q_{\mathrm{nil}}N$. The first component is the character $\chi(Q)=Q_{\mathrm{id}}$; the second is the nilpotent coefficient.</p>
+is the two-component representation of the carrier. In the regular module it is the coordinate column of $Q$, and in a general representation the pair $(Q_+,Q_-)$ acts by $Q_+P+Q_-N$. The first component is the character $\chi(Q)=Q_+$; the second is the nilpotent coefficient.</p>
 <h2 id="summary">Summary</h2>
-<p>A finite-dimensional representation of $\mathcal{D}$ on $V$ is an idempotent $P$, a nilpotent $N$ with $PN=0$ and $NP=N$, equivalently a decomposition $V=U\oplus W$ and a linear map $N:U\to W$ extended by zero to $W$. The simple modules are the two one-dimensional modules $S_+$ (with $\Pi_{\mathrm{id}}$ acting as $1$ and $\Pi_{\mathrm{nil}}$ as $0$) and $S_0$ (with both acting as $0$). Every finite-dimensional module decomposes as
+<p>A finite-dimensional representation of $\mathcal{D}$ on $V$ is an idempotent $P$, a nilpotent $N$ with $PN=0$ and $NP=N$, equivalently a decomposition $V=U\oplus W$ and a linear map $N:U\to W$ extended by zero to $W$. The simple modules are the two one-dimensional modules $S_+$ (with $Q_{\mathrm{id}}$ acting as $1$ and $Q_{\mathrm{nil}}$ as $0$) and $S_0$ (with both acting as $0$). Every finite-dimensional module decomposes as
 $$
 r\,\mathcal{D}\oplus p\,S_+\oplus q\,S_0,
 $$
@@ -169,7 +169,7 @@ where $r=\operatorname{rank}N$, $p=\dim U-\operatorname{rank}N$ and $q=\dim W-\o
 </thead>
 <tbody>
 <tr>
-<td>$P=\rho(\Pi_{\mathrm{id}})$, $N=\rho(\Pi_{\mathrm{nil}})$</td>
+<td>$P=\rho(Q_{\mathrm{id}})$, $N=\rho(Q_{\mathrm{nil}})$</td>
 <td>the data of a representation</td>
 </tr>
 <tr>
@@ -182,7 +182,7 @@ where $r=\operatorname{rank}N$, $p=\dim U-\operatorname{rank}N$ and $q=\dim W-\o
 </tr>
 <tr>
 <td>$S_+$</td>
-<td>the simple module with $\Pi_{\mathrm{id}}=1$, $\Pi_{\mathrm{nil}}=0$</td>
+<td>the simple module with $Q_{\mathrm{id}}=1$, $Q_{\mathrm{nil}}=0$</td>
 </tr>
 <tr>
 <td>$S_0$</td>

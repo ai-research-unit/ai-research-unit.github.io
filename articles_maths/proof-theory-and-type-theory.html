@@ -119,7 +119,7 @@ $$</p>
 <p>A second formulation, more symmetric than natural deduction, is Gentzen's <strong>sequent calculus</strong>.</p>
 <p><strong>Definition.</strong> A <strong>sequent</strong> is an expression $\Gamma \vdash \Delta$ in which $\Gamma$ and $\Delta$ are finite multisets of formulas. Its intended meaning is that the conjunction of $\Gamma$ implies the disjunction of $\Delta$. The <strong>sequent calculus LK</strong> has the following rules, in addition to the <strong>initial sequents</strong> $\digamma_{\mathrm{fml}} \vdash \digamma_{\mathrm{fml}}$ and $\bot \vdash$.</p>
 <p>$$
-\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Pi \vdash \Lambda}{\Gamma, \Pi \vdash \Delta, \Lambda} \ \text{cut}
+\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Theta \vdash \Lambda}{\Gamma, \Theta \vdash \Delta, \Lambda} \ \text{cut}
 \qquad
 \frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \Gamma \vdash \Delta, \digamma_{\mathrm{fml}}}{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \wedge \digamma_{\mathrm{fml}}} \wedge R
 \qquad
@@ -128,7 +128,7 @@ $$</p>
 <p>$$
 \frac{\digamma_{\mathrm{fml}}, \Gamma \vdash \Delta, \digamma_{\mathrm{fml}}}{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \to \digamma_{\mathrm{fml}}} \to R
 \qquad
-\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Pi \vdash \Lambda}{\digamma_{\mathrm{fml}} \to \digamma_{\mathrm{fml}}, \Gamma, \Pi \vdash \Delta, \Lambda} \to L
+\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Theta \vdash \Lambda}{\digamma_{\mathrm{fml}} \to \digamma_{\mathrm{fml}}, \Gamma, \Theta \vdash \Delta, \Lambda} \to L
 $$</p>
 <p>$$
 \frac{\digamma_{\mathrm{fml}}, \Gamma \vdash \Delta \qquad \digamma_{\mathrm{fml}}, \Gamma \vdash \Delta}{\digamma_{\mathrm{fml}} \vee \digamma_{\mathrm{fml}}, \Gamma \vdash \Delta} \vee L
@@ -241,7 +241,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\forall x\,\digamma_{\mathrm{fml}}$</td>
-<td>Dependent function type $\Pi x : A.\,B(x)$</td>
+<td>Dependent function type $\Theta x : A.\,B(x)$</td>
 </tr>
 <tr>
 <td>$\exists x\,\digamma_{\mathrm{fml}}$</td>
@@ -271,8 +271,8 @@ $$</p>
 \frac{\Gamma \vdash M : \forall X.\,A}{\Gamma \vdash M\,B : A[X := B]}
 $$</p>
 <p>and the corresponding $\beta$-reduction $(\Lambda X.M)B \to M[X:=B]$. System F is strongly normalising and its definable functions on the Church numerals are exactly the ones provably total in <strong>second-order arithmetic</strong>, which is the proof-theoretic strength of the system. The impredicativity of $\forall X$ is what gives it that strength: a type may be quantified over all types, including itself.</p>
-<p><strong>Definition.</strong> A <strong>dependent type theory</strong> adds types depending on terms. If $A$ is a type and $B(x)$ a type for $x : A$, then $\Pi x : A.\,B(x)$ is the type of functions taking $x$ to a term of $B(x)$, and $\Sigma x : A.\,B(x)$ is the type of pairs $(a,b)$ with $a : A$ and $b : B(a)$. The <strong>lambda cube</strong> arranges the systems obtained by allowing, independently, terms to depend on types ($\lambda_\to$ and its extension to polymorphism), types to depend on types (type operators) and types to depend on terms (dependency); its eight vertices include $\lambda_\to$, System F, and the <strong>calculus of constructions</strong>, the type theory of the Coq proof assistant.</p>
-<p><strong>Definition.</strong> <strong>Martin-Löf type theory</strong> is a dependent type theory with $\Pi$, $\Sigma$, a type of natural numbers, and <strong>identity types</strong> $\mathrm{Id}_A(a,b)$, whose elements are witnesses that $a$ and $b$ are equal. Its <strong>propositions-as-types</strong> reading strengthens the Curry–Howard correspondence: a proposition is a type, a proof is an element, and the equality of two proofs is itself a type. The identity types are the origin of <strong>homotopy type theory</strong>, in which a type is read as a space and its identity types as path spaces; that reading requires the topological language of Part II and is not developed here.</p>
+<p><strong>Definition.</strong> A <strong>dependent type theory</strong> adds types depending on terms. If $A$ is a type and $B(x)$ a type for $x : A$, then $\Theta x : A.\,B(x)$ is the type of functions taking $x$ to a term of $B(x)$, and $\Sigma x : A.\,B(x)$ is the type of pairs $(a,b)$ with $a : A$ and $b : B(a)$. The <strong>lambda cube</strong> arranges the systems obtained by allowing, independently, terms to depend on types ($\lambda_\to$ and its extension to polymorphism), types to depend on types (type operators) and types to depend on terms (dependency); its eight vertices include $\lambda_\to$, System F, and the <strong>calculus of constructions</strong>, the type theory of the Coq proof assistant.</p>
+<p><strong>Definition.</strong> <strong>Martin-Löf type theory</strong> is a dependent type theory with $\Theta$, $\Sigma$, a type of natural numbers, and <strong>identity types</strong> $\mathrm{Id}_A(a,b)$, whose elements are witnesses that $a$ and $b$ are equal. Its <strong>propositions-as-types</strong> reading strengthens the Curry–Howard correspondence: a proposition is a type, a proof is an element, and the equality of two proofs is itself a type. The identity types are the origin of <strong>homotopy type theory</strong>, in which a type is read as a space and its identity types as path spaces; that reading requires the topological language of Part II and is not developed here.</p>
 <p><strong>Remark.</strong> The correspondence between proofs and terms means that a <strong>proof assistant</strong> is a type checker: a formal proof is a term whose type is the theorem, and the correctness of the proof is the correctness of the typing derivation. The strong normalisation of the underlying type theory is what guarantees that a checked proof cannot be circular, and the impossibility of typing the fixed-point combinator is what forbids a proof from referring to itself. The corpus returns to these systems, where the categorical semantics of the typed calculi — the interpretation of types as objects and terms as morphisms — is available.</p>
 <h2 id="summary">Summary</h2>
 <p>Natural deduction is a calculus of introduction and elimination rules for each connective and quantifier, with assumptions discharged by the introduction rules and with the deduction theorem relating entailment and implication. The intuitionistic system NJ omits the law of excluded middle, and $\digamma_{\mathrm{fml}} \vee \neg\digamma_{\mathrm{fml}}$ is not derivable in it; classical logic NK is obtained by adding the rule of double-negation elimination. The sequent calculus LK is the symmetric formulation, with initial sequents and structural rules, and LJ is its intuitionistic restriction.</p>
@@ -341,7 +341,7 @@ $$</p>
 <td>Function, product and sum types</td>
 </tr>
 <tr>
-<td>$\Pi x : A.\,B(x)$, $\Sigma x : A.\,B(x)$</td>
+<td>$\Theta x : A.\,B(x)$, $\Sigma x : A.\,B(x)$</td>
 <td>Dependent function and sum types</td>
 </tr>
 <tr>
