@@ -87,7 +87,7 @@
 
 <a href="../articles_maths/non-radial-elements-in-the-biquaternion-algebra.html">Non-Radial Elements in the Biquaternion Algebra</a>
 
-#### Invertibility in the Biquaternion Algebra
+#### Regularity in the Biquaternion Algebra
 <a href="../articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/regular-elements-in-the-biquaternion-algebra.html">Regular Elements in the Biquaternion Algebra</a>

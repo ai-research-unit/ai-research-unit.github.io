@@ -7632,7 +7632,7 @@
 <a href="articles_maths/non-radial-elements-in-the-biquaternion-algebra.html">Non-Radial Elements in the Biquaternion Algebra</a>
 <!-- The condition $B=0$, equivalently $Q_x^2+Q_y^2+Q_z^2=0$, with the characteristic polynomial $(X-Q_t)^2$, the scalar line and the defective cone, the parametrisation of the isotropic cone, the minimal polynomial $X-Q_t$ or $(X-Q_t)^2$, the non-diagonalisable left multiplication off the scalar line, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
 
-#### Invertibility in the Biquaternion Algebra
+#### Regularity in the Biquaternion Algebra
 <a href="articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 <!-- The scalar $N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, its identity $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=Ne_t$, its multiplicativity and scaling, its zero cone, the right and left annihilators, their explicit bases in all cases, their dimensions $0$ or $2$, the two-sided annihilator, and the relation between the two one-sided annihilators. -->
 
