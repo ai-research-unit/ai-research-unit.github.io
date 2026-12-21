@@ -41,7 +41,7 @@ The scale question is the one place with real physical content. The eikonal alon
 
 That is where a fixed amplitude can come from, and it is not a quantum assumption: a linear theory cannot prefer an amplitude, because every multiple of a solution is a solution, while a theory whose field equations carry a quadratic term can. The step from a fixed amplitude to a discrete charge is the programme's further claim, not a corollary: its value is $q=N/4$ with $N$ an integer winding number.
 
-The singular locus of a solution is the branch set of the generating function, $d\Pi/dG=0$, and it is simultaneously the singularity of the semi-derivative, of the electromagnetic field and of the effective geometry — one locus, three readings.
+The singular locus of a solution is the branch set of the generating function, $d\mathcal{F}/dG=0$, and it is simultaneously the singularity of the semi-derivative, of the electromagnetic field and of the effective geometry — one locus, three readings.
 
 ### 5. What it costs
 

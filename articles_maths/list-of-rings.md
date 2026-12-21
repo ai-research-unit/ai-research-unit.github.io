@@ -17,7 +17,7 @@ The article introduces nothing and proves nothing. It records examples and non-e
 | $\mathbb{Q}$ | $\mathbb{Q}\setminus\{0\}$ | none | $0,\ \mathbb{Q}$; Noetherian and Artinian | *The Rational Numbers* |
 | $\mathbb{R}$ | $\mathbb{R}\setminus\{0\}$ | none | $0,\ \mathbb{R}$; Noetherian and Artinian | *The Real Numbers* |
 | $\mathbb{C}$ | $\mathbb{C}\setminus\{0\}$ | none | $0,\ \mathbb{C}$; Noetherian and Artinian | *The Complex Numbers* |
-| $\mathbb{C}_{\mathrm{spl}}$ | $\langle u\rangle_{*} \neq 0$ | the null cone $\{\langle u\rangle_{*} = 0\}$ | $0,\ \mathbb{C}_{\mathrm{spl}}\Pi_{1,2},\ \mathbb{C}_{\mathrm{spl}}$; Artinian | *Split-Complex Algebra* |
+| $\mathbb{C}_{\mathrm{spl}}$ | $\langle u\rangle_{*} \neq 0$ | the null cone $\{\langle u\rangle_{*} = 0\}$ | $0,\ \mathbb{C}_{\mathrm{spl}}\Pi_{\mathrm{id},++},\ \mathbb{C}_{\mathrm{spl}},\quad 0,\ \mathbb{C}_{\mathrm{spl}}\Pi_{\mathrm{id},--},\ \mathbb{C}_{\mathrm{spl}}$; Artinian | *Split-Complex Algebra* |
 | $\mathbb{C}_{\mathrm{dln}}$ | $x \neq 0$ | the maximal ideal $\mathrm{M} = (\varepsilon)$ | the powers $(\varepsilon^m)$; local, Artinian | *Dual-Numbers Algebra* |
 | $\mathbb{H}$ | $\mathbb{H}\setminus\{0\}$ | none | only $0$ and $\mathbb{H}$; simple | *Quaternion Algebra* |
 | $\mathbb{B}_{\mathrm{spl}}$ | $\langle u\rangle_{\natural} \in {\mathbb{C}_{\mathrm{spl}}}^{\times}$ | yes | two maximal ideals | *Split-Biquaternion Algebra* |

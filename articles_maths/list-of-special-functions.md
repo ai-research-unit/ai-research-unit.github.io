@@ -73,7 +73,7 @@ This article lists the special functions the corpus introduces. A special functi
 
 | Object | The equation or the property it satisfies | Introduced in |
 |---|---|---|
-| the incomplete elliptic integrals $F$, $E$, $\Pi$ | the integral forms, and the addition theorems of the elliptic theory | *Real Special Functions*; *Complex Special Functions* |
+| the incomplete elliptic integrals $F$, $E$, $\mathcal{E}_3$ | the integral forms, and the addition theorems of the elliptic theory | *Real Special Functions*; *Complex Special Functions* |
 | the Jacobi elliptic functions $\operatorname{sn}$, $\operatorname{cn}$, $\operatorname{dn}$ | the addition theorems and the double periodicity in the lattice | *Elliptic Functions and Integrals* (planned) |
 | the Weierstrass function $\wp$ | $\wp'{}^2 = 4\wp^3 - g_2\wp - g_3$; the associated elliptic curve | *Elliptic Functions and Integrals* (planned) |
 | the elliptic modular function $j$ | the modular invariance $j(\gamma\tau) = j(\tau)$ and the $j$-invariant of the curve | *Elliptic Functions and Integrals* (planned) |
@@ -103,7 +103,7 @@ The objects are named by their standard letters; the few symbols used in the tab
 | $P_n, T_n, H_n, L_n$ | Legendre, Chebyshev, Hermite, Laguerre polynomials |
 | $J_\nu$, $I_\nu$, $\operatorname{Ai}$ | Bessel, modified Bessel and Airy functions |
 | ${}_2F_1$, ${}_pF_q$ | hypergeometric and generalised hypergeometric functions |
-| $K$, $E$, $\Pi$ | complete and incomplete elliptic integrals |
+| $K$, $E$, $\mathcal{E}_3$ | complete and incomplete elliptic integrals |
 | $W$ | the Lambert $W$ function |
 
 ## Further Reading

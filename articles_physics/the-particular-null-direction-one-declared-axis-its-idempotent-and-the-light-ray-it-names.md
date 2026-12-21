@@ -9,7 +9,9 @@ A declared spatial direction and a null ray are one datum read in two sectors. T
 
 **The claim.** One declared direction, read in the Hermitian sector, fixes two idempotents. Those two idempotents, multiplied by $i$, are two null elements of the material sector,
 $$
-\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(i e_t\mp\vec u_{\mathrm r}\bigr).
+\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(i e_t-\vec u_{\mathrm r}\bigr).
+,\qquad 
+\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(i e_t+\vec u_{\mathrm r}\bigr).
 $$
 Every null leg of a null field whose axis is the declared direction is a positive multiple of one of them, the multiplier being the amplitude and the frequency of the leg. The declared direction and the light ray it names are therefore one datum, and the two readings are related by multiplication by $i$.
 
@@ -24,32 +26,42 @@ Two features make the datum usable. It is Hermitian, so it lies in the sector wh
 The declared direction fixes the two projectors
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+ i\vec u_{\mathrm r}\bigr).
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t- i\vec u_{\mathrm r}\bigr).
 $$
 
-They are Hermitian, idempotent, $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, orthogonal, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, and they sum to the identity. Their norms vanish, $\langle\tilde\Pi_{\mathrm{id},\pm}\rangle_\natural=\tilde\Pi_{\mathrm{id},\pm}\tilde\Pi_{\mathrm{id},\pm}^\natural=0$, which is the statement that a projector onto a null direction is itself a zero divisor.
+They are Hermitian, idempotent, $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$, orthogonal, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$, and they sum to the identity. Their norms vanish, $\langle\tilde\Pi_{\mathrm{id},++}\rangle_\natural=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},++}^\natural=0,\quad \langle\tilde\Pi_{\mathrm{id},--}\rangle_\natural=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},--}^\natural=0$, which is the statement that a projector onto a null direction is itself a zero divisor.
 
-**Multiplying by $i$ moves the datum to the material sector.** The element $i\tilde\Pi_{\mathrm{id},\pm}$ is anti-Hermitian and therefore lies in $\mathbb{B}_\Phi$; it is itself the material four-vector,
+**Multiplying by $i$ moves the datum to the material sector.** The element $i\tilde\Pi_{\mathrm{id},++},\quad i\tilde\Pi_{\mathrm{id},--}$ is anti-Hermitian and therefore lies in $\mathbb{B}_\Phi$; it is itself the material four-vector,
 $$
-\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}
-=\tfrac12\bigl(i e_t\mp\vec u_{\mathrm r}\bigr).
+\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}
+=\tfrac12\bigl(i e_t-\vec u_{\mathrm r}\bigr).
+,\qquad 
+\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}
+=\tfrac12\bigl(i e_t+\vec u_{\mathrm r}\bigr).
 $$
 Both null elements lie on the zero-divisor cone, $\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_\natural=\tfrac14(\lvert\vec u_{\mathrm r}\rvert^2-1)=0$, using $Q_t=i q'_t$ for the timelike coefficient. They are the two future rays through the declared axis, and the choice between them is the choice of projector. So the declared direction, which in $\mathbb{B}_\Psi$ names a plane of projectors, names in $\mathbb{B}_\Phi$ the two rays along that direction, and the passage is multiplication by $i$ and nothing else.
 
-**Outward and inward are the two projectors.** A null direction in a Lorentzian manifold is a ray, not a line: the future ray and the past ray are different objects. The two projectors are the two future rays. Calling a null direction "outward" or "inward" names one of them, and the sign written is the choice of projector. The ambiguity is not a convention about signs; it is the difference between $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$.
+**Outward and inward are the two projectors.** A null direction in a Lorentzian manifold is a ray, not a line: the future ray and the past ray are different objects. The two projectors are the two future rays. Calling a null direction "outward" or "inward" names one of them, and the sign written is the choice of projector. The ambiguity is not a convention about signs; it is the difference between $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$.
 
 ## The Frame Legs Are the Rays
 
 Let the frame be the one adapted to the declared direction: $\vec u_t$ timelike, $\vec u_{\mathrm r}$ the axis, and $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ transverse, with $\vec u_t^2=+1$, $\vec u_{\mathrm r}^2=-1$ and all cross products zero in the interval. The two null legs of that frame are $\vec u_t+\vec u_{\mathrm r}$ and $\vec u_t-\vec u_{\mathrm r}$; their null directions are the directions of the material null elements
 $$
-\tilde{\mathcal L}_{\Phi,\mp}=i\tilde\Pi_{\mathrm{id},\mp}
-=\tfrac12\bigl(i e_t\mp\vec u_{\mathrm r}\bigr),
+\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}
+=\tfrac12\bigl(i e_t-\vec u_{\mathrm r}\bigr),
 \qquad
-\langle\tilde{\mathcal L}_{\Phi,\mp}\rangle_{\natural}=0.
+\langle\tilde{\mathcal L}_{\Phi,-}\rangle_{\natural}=0.
+,\qquad 
+\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}
+=\tfrac12\bigl(i e_t+\vec u_{\mathrm r}\bigr),
+\qquad
+\langle\tilde{\mathcal L}_{\Phi,+}\rangle_{\natural}=0.
 $$
-Both legs are null and future in the orthonormal frame of the declared direction. Compare with §*The Two Idempotents and the Two Rays*: the null elements of $2i\tilde\Pi_{\mathrm{id},\mp}$ are $2\tilde{\mathcal L}_{\Phi,\mp}$. So the two legs of the frame and the two idempotents of the declared direction name the same two rays, and the correspondence is $\vec u_t+\vec u_{\mathrm r}\leftrightarrow 2\tilde{\mathcal L}_{\Phi,-}=2i\tilde\Pi_{\mathrm{id},-}$ and $\vec u_t-\vec u_{\mathrm r}\leftrightarrow 2\tilde{\mathcal L}_{\Phi,+}=2i\tilde\Pi_{\mathrm{id},+}$.
+Both legs are null and future in the orthonormal frame of the declared direction. Compare with §*The Two Idempotents and the Two Rays*: the null elements of $2i\tilde\Pi_{\mathrm{id},--},\quad 2i\tilde\Pi_{\mathrm{id},++}$ are $2\tilde{\mathcal L}_{\Phi,\mp}$. So the two legs of the frame and the two idempotents of the declared direction name the same two rays, and the correspondence is $\vec u_t+\vec u_{\mathrm r}\leftrightarrow 2\tilde{\mathcal L}_{\Phi,-}=2i\tilde\Pi_{\mathrm{id},--}$ and $\vec u_t-\vec u_{\mathrm r}\leftrightarrow 2\tilde{\mathcal L}_{\Phi,+}=2i\tilde\Pi_{\mathrm{id},++}$.
 
-**What the correspondence says, and what it does not.** It says that the null direction carried as a frame letter is an algebraic object of the declared direction: the material null element $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}$. It does not say that the frame leg and the idempotent are the same element: the frame leg is a covector basis letter, the idempotent is a projector, and the correspondence is an equality of null directions, not of two four-vectors. The distinction is visible in the standard worked example, where the one-form factor $d\beta=\vec u_t+\vec u_{\mathrm r}$ and the vector $\vec u_t-\vec u_{\mathrm r}$ are different objects and only the second is the principal direction.
+**What the correspondence says, and what it does not.** It says that the null direction carried as a frame letter is an algebraic object of the declared direction: the material null element $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++},\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$. It does not say that the frame leg and the idempotent are the same element: the frame leg is a covector basis letter, the idempotent is a projector, and the correspondence is an equality of null directions, not of two four-vectors. The distinction is visible in the standard worked example, where the one-form factor $d\beta=\vec u_t+\vec u_{\mathrm r}$ and the vector $\vec u_t-\vec u_{\mathrm r}$ are different objects and only the second is the principal direction.
 
 **The multiplier is a normalisation, and nothing more.** A null leg of a field is a positive multiple of one of the two rays, the multiplier carrying the amplitude and the frequency. The discrete content is the choice of ray, and that choice is the choice of projector. This is why a null direction is a ray and not a line: the past ray is the other projector, and no continuous parameter takes one to the other.
 
@@ -71,7 +83,7 @@ $$
 
 which is the inverse stereographic map from $\mathbb{CP}^1$ to $S^2$. For $G=\tan(\theta/2)e^{i\theta_{\mathrm{azm}}}$ it returns $\vec n=\vec u_r$: the components are $2\tan(\theta/2)\cos^2(\theta/2)\cos\theta_{\mathrm{azm}}=\sin\theta\cos\theta_{\mathrm{azm}}$, $\sin\theta\sin\theta_{\mathrm{azm}}$ and $\cos\theta$. So the declared axis, the Bloch vector of the spinor, and the principal null direction of the field are one direction, written in three languages.
 
-The same chain gives the idempotent reading. The projector $\tilde\Pi_{\mathrm{id},+}$ is the density matrix of the spinor state $\zeta=(1,0)$ up to the factor $\tfrac12$: $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ is a pure state, and $\tilde\Pi_{\mathrm{id},-}$ is the orthogonal one. The same projector can be read as a pure-state density matrix or as a light ray. Both readings are exact, and the difference is what is done with the object.
+The same chain gives the idempotent reading. The projector $\tilde\Pi_{\mathrm{id},++}$ is the density matrix of the spinor state $\zeta=(1,0)$ up to the factor $\tfrac12$: $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec u_{\mathrm r})$ is a pure state, and $\tilde\Pi_{\mathrm{id},--}$ is the orthogonal one. The same projector can be read as a pure-state density matrix or as a light ray. Both readings are exact, and the difference is what is done with the object.
 
 ## The Chart Caveat
 
@@ -81,9 +93,9 @@ The caveat matters because a null direction is a ray, and the two rays of an axi
 
 ## Checks
 
-1. **Idempotence and nullity.** For $\vec u_{\mathrm r}=e_z$, $\tilde\Pi_{\mathrm{id},+}=\tfrac12(1+ie_z)$ satisfies $\tilde\Pi_{\mathrm{id},+}^2=\tfrac14(1+2ie_z-e_z^2)=\tfrac14(2+2ie_z)=\tilde\Pi_{\mathrm{id},+}$, and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}^\natural=\tfrac14(1-(ie_z)^2)=\tfrac14(1+e_z^2)=0$.
-2. **The four-vector.** $i\tilde\Pi_{\mathrm{id},+}=\tilde{\mathcal L}_{\Phi,+}=\tfrac12(i e_t-\vec u_{\mathrm r})$ has $Q_t=i/2$, hence $q'_t=Q_t/i=\tfrac12$, and vector part $-\tfrac12\vec u_{\mathrm r}$; its natural norm is $\langle\tilde{\mathcal L}_{\Phi,+}\rangle_\natural=0$.
-3. **The correspondence, both signs.** $2i\tilde\Pi_{\mathrm{id},-}=2\tilde{\mathcal L}_{\Phi,-}=i e_t+\vec u_{\mathrm r}$ names the leg $\vec u_t+\vec u_{\mathrm r}$; $2i\tilde\Pi_{\mathrm{id},+}=2\tilde{\mathcal L}_{\Phi,+}=i e_t-\vec u_{\mathrm r}$ names the leg $\vec u_t-\vec u_{\mathrm r}$. Both legs have null correspondence, $\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_\natural=0$.
+1. **Idempotence and nullity.** For $\vec u_{\mathrm r}=e_z$, $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1+ie_z)$ satisfies $\tilde\Pi_{\mathrm{id},++}^2=\tfrac14(1+2ie_z-e_z^2)=\tfrac14(2+2ie_z)=\tilde\Pi_{\mathrm{id},++}$, and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},++}^\natural=\tfrac14(1-(ie_z)^2)=\tfrac14(1+e_z^2)=0$.
+2. **The four-vector.** $i\tilde\Pi_{\mathrm{id},++}=\tilde{\mathcal L}_{\Phi,+}=\tfrac12(i e_t-\vec u_{\mathrm r})$ has $Q_t=i/2$, hence $q'_t=Q_t/i=\tfrac12$, and vector part $-\tfrac12\vec u_{\mathrm r}$; its natural norm is $\langle\tilde{\mathcal L}_{\Phi,+}\rangle_\natural=0$.
+3. **The correspondence, both signs.** $2i\tilde\Pi_{\mathrm{id},--}=2\tilde{\mathcal L}_{\Phi,-}=i e_t+\vec u_{\mathrm r}$ names the leg $\vec u_t+\vec u_{\mathrm r}$; $2i\tilde\Pi_{\mathrm{id},++}=2\tilde{\mathcal L}_{\Phi,+}=i e_t-\vec u_{\mathrm r}$ names the leg $\vec u_t-\vec u_{\mathrm r}$. Both legs have null correspondence, $\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_\natural=0$.
 4. **The Bloch vector.** $G=\tan(\theta/2)e^{i\theta_{\mathrm{azm}}}$ at $\theta=1.1$, $\theta_{\mathrm{azm}}=0.4$ gives $\vec n=(0.820856,\,0.347052,\,0.453596)$, and $(\sin\theta\cos\theta_{\mathrm{azm}},\,\sin\theta\sin\theta_{\mathrm{azm}},\,\cos\theta)$ is the same triple.
 5. **The second chart.** $G'=(x-iy)/(r-z)$ has $\lvert G'\rvert=\sin\theta/(1-\cos\theta)=\cot(\theta/2)$, and the formula returns $(\sin\theta\cos\theta_{\mathrm{azm}},\,-\sin\theta\sin\theta_{\mathrm{azm}},\,-\cos\theta)=(x,-y,-z)/r$.
 6. **The antipode.** $G\mapsto-1/\bar G$ sends $\vec n$ to $-\vec n$, component by component, because $\lvert G\rvert\mapsto1/\lvert G\rvert$ and $G+\bar G\mapsto-(G+\bar G)/\lvert G\rvert^2$.
@@ -92,10 +104,15 @@ The caveat matters because a null direction is a ray, and the two rays of an axi
 
 One declared direction fixes two idempotents, and their imaginary multiples
 $$
-\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}
-=\tfrac12(i e_t\mp\vec u_{\mathrm r}),
+\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}
+=\tfrac12(i e_t-\vec u_{\mathrm r}),
 \qquad
-\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_\natural=0,
+\langle\tilde{\mathcal L}_{\Phi,+}\rangle_\natural=0,
+,\qquad 
+\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}
+=\tfrac12(i e_t+\vec u_{\mathrm r}),
+\qquad
+\langle\tilde{\mathcal L}_{\Phi,-}\rangle_\natural=0,
 $$
 are the two future null rays along that direction. A null leg of a null field is a positive multiple of one of them, the multiplier being a normalisation, so the declared direction and the light ray it names are one datum read in the two sectors. A congruence is that declaration made at every point, a map into the two-sphere, and geodesy and shear-freeness are conditions on the map. The chain chart, spinor, Bloch vector writes the same direction three ways, and the two affine charts differ by a half-turn, not by an antipode.
 
@@ -105,8 +122,8 @@ are the two future null rays along that direction. A null leg of a null field is
 |---|---|
 | $\vec u_{\mathrm r}$ | The declared real unit pure element, the axis of the construction |
 | $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | The ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
-| $\tilde\Pi_{\mathrm{id},\pm}$ | The two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ of the declared direction |
-| $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}$ | The null elements of $\mathbb{B}_\Phi$, $\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm |
+| $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | The two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ of the declared direction |
+| $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++},\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$ | The null elements of $\mathbb{B}_\Phi$, $\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm |
 | $\theta$ | The boost parameter that takes the rest frame to the frame in which the axis is $\vec u_{\mathrm r}$ |
 | $\zeta=(1,G)$ | The spinor of the direction and its stereographic coordinate |
 | $\vec n$ | The Bloch vector of the spinor, the direction field, and the principal null direction |
@@ -117,7 +134,7 @@ are the two future null rays along that direction. A null leg of a null field is
 - [Null Maxwell Fields Are the Real Part of a Two-Eikonal Product: Bateman's Converse Derived Without Spin Coefficients](null-maxwell-fields-are-the-real-part-of-a-two-eikonal-product-batemans-converse-derived-without-spin-coefficients.html), for the eikonal legs read as null rays, and for the twist criterion that decides when one of the two legs can be a real ray.
 - [The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), for the Hermitian and anti-Hermitian sectors, the conjugations and the norm.
 - [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html), for the passage between the sectors that multiplication by $i$ performs.
-- [The Null Four-Momentum: The Cone Derives the Unit Speed, the Mass Term Is Added](the-null-four-momentum.html), for the identity $\tilde P=2iE\tilde\Pi_{\mathrm{id}}(-\vec u)$ and the reading of a null momentum as a scaled idempotent.
+- [The Null Four-Momentum: The Cone Derives the Unit Speed, the Mass Term Is Added](the-null-four-momentum.html), for the identity $\tilde P=2iE\tilde Q_{\mathrm{id}}(-\vec u)$ and the reading of a null momentum as a scaled idempotent.
 - [The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move](the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move.html), for the two charts and the substitution the caveat above states.
 - [The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray](the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray.html), for the expansion, shear and twist of the congruence and the sign the ray carries.
 - [The Newman–Penrose Formalism in Biquaternionic Form](the-newman-penrose-formalism-in-biquaternionic-form.html), for the null tetrad of zero divisors and the principal null direction as a root of the algebraic classification.

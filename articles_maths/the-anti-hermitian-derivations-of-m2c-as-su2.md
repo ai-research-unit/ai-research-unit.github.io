@@ -149,7 +149,7 @@ Six matrices, three of them distinct: the right family differs from the left in 
 
 ### The Pauli Representation, $4\times4$
 
-**What this frame is.** The uncompressed form of the same two families, on the algebra rather than on one plane. In the Peirce order $\mathcal P=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$,
+**What this frame is.** The uncompressed form of the same two families, on the algebra rather than on one plane. In the Peirce order $\mathcal P=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$,
 $$
 L_{\vec e_k}=\mathrm I_2\otimes\mathsf M_2(\vec e_k)=\mathrm I_2\otimes T_k,\qquad
 R_{\vec e_k}=\mathsf M_2(\vec e_k)^{\mathsf T}\otimes\mathrm I_2=T_k^{\mathsf T}\otimes\mathrm I_2 ,
@@ -441,7 +441,7 @@ The three rotors are the phase mixing $e^{\theta G_1}$, the real rotation $e^{\t
 | $\sigma_k$ | the three arrays of the Pauli frame, printed in §*Three Representations, Kept Apart* |
 | $T_k$ | the image $\mathsf{M}_2(\vec e_k)$ of a vector unit, equal to $-i\sigma_k$ |
 | $\ell_k$, $r_k$ | the axis-free matrices of left and right multiplication by $\vec e_k$; the six are a basis of $\mathfrak{so}(4)$ |
-| $\mathcal P$ | the Peirce frame $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ |
+| $\mathcal P$ | the Peirce frame $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ |
 | $\mathrm I_2\otimes G_k$, $G_k^{\mathsf T}\otimes\mathrm I_2$ | the same three generators in the Peirce frame, left and right |
 | $G_k$ | the generator $\tfrac12 T_k$ |
 | $\mathrm{ad}_A$ | the derivation $[A,\cdot]$ |

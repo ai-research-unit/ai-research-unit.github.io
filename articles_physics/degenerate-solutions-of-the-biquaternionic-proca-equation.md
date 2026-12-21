@@ -101,10 +101,10 @@ $$
 
 The restriction is worth stating plainly: the Proca potential never sits in the nilpotent stratum, at any point of any solution. The nilpotent stratum is not a rare case here; it is an absent one.
 
-**The idempotent.** The sector's idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$. On the light cone put $\vec u=\vec A/a'_t$, which is a unit vector because $\lvert\vec A\rvert=\lvert a'_t\rvert$ and which carries the sign of $a'_t$. Then $\tilde A_\Phi=a'_t\,(ie_t+\vec u)$ and $\eta=2i\,a'_t$, so
+**The idempotent.** The sector's idempotent is $\tilde Q_{\mathrm{id}}=\tilde A_\Phi/\eta$. On the light cone put $\vec u=\vec A/a'_t$, which is a unit vector because $\lvert\vec A\rvert=\lvert a'_t\rvert$ and which carries the sign of $a'_t$. Then $\tilde A_\Phi=a'_t\,(ie_t+\vec u)$ and $\eta=2i\,a'_t$, so
 
 $$
-\tilde\Pi_{\mathrm{id}}=\frac{ie_t+\vec u}{2i}=\tfrac12\bigl(e_t-i\vec u\bigr),
+\tilde Q_{\mathrm{id}}=\frac{ie_t+\vec u}{2i}=\tfrac12\bigl(e_t-i\vec u\bigr),
 $$
 
 which is Hermitian, idempotent and null. The sector therefore keeps a null direction $\vec u$ and the weight $2i\,a'_t$; the direction is the spatial direction of the potential, and the weight is its scalar part. That is the material-sector form of the Dirac article's "a ray with a direction and a weight".
@@ -273,7 +273,7 @@ It is not the same statement for the two objects. The potential's degeneracy and
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the lightlike direction the degenerate stratum selects, and the projection read is which of the two cones the solution lies on. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm; the two cones are the two rays, so which cone the solution lies on is the index of the projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the lightlike direction the degenerate stratum selects, and the projection read is which of the two cones the solution lies on. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the two cones are the two rays, so which cone the solution lies on is the index of the projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Oriented Orthonormal Basis
 
@@ -283,7 +283,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -315,7 +315,7 @@ Degenerate values of the potential therefore arise from superpositions, which cr
 | $\mathcal N$ | The cone $\langle\tilde Q\rangle_\natural=0$, the zero divisors |
 | $\Sigma_{01}$, $\Sigma_{00}$ | The sectors $Q^2=\eta Q$ with $\eta\neq0$, and $Q^2=0$ |
 | $\eta=2Q_t$ | The non-zero eigenvalue of a $\Sigma_{01}$ element |
-| $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$ | The idempotent of a lightlike potential, $\tfrac12(e_t-i\vec u)$ |
+| $\tilde Q_{\mathrm{id}}=\tilde A_\Phi/\eta$ | The idempotent of a lightlike potential, $\tfrac12(e_t-i\vec u)$ |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | Square of the vector part; $N=Q_t^2+B^2$ |
 | $\tilde P_\Phi=i(\omega)e_t+2\pi\vec\nu_\Phi$ | Four-wavevector biquaternion |
 | $\theta_{\mathrm{pwp}}=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$ | Plane-wave angle |

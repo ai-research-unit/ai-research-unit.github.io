@@ -42,7 +42,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the fundamental symmetry $J={}^{\natural}$ and the bridge to the definite form | [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) |
 | the level sets, the complex hyperbolic ball, the real hyperbolic slice and the boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
 | the isometry group $\mathrm{U}(1,3)$, its boosts, its Cartan decomposition and its action | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
-| the multiplicative norm, the group of invertibles and the zero-divisor cone | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the multiplicative norm, the group of invertibles and the zero-divisor cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
 | the four products and their relations, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the minimal Hermitian idempotents, the corner lines and their normal form | [Hermitian Idempotents and the Peirce Decomposition](../articles_maths/hermitian-idempotents-and-the-peirce-decomposition.html) |
@@ -260,10 +260,10 @@ $$
 
 So a spectral subdivision of the doubly null stratum would have nothing to subdivide. Every point of the stratum is Radial, and the only Non-Radial point of the stratum is the origin, which lies in it as its apex and in no line.
 
-**No non-zero null element is nilpotent, and the two cones meet only at the apex of one of them.** A nilpotent has $Q_t=0$, and the null set off the origin has $Q_t\neq0$. The nilpotent cone is a different four-dimensional cone, and it lies entirely in the open negative region of the K norm: for a pure isotropic vector $\vec\Pi_{\mathrm{nil}}\neq0$,
+**No non-zero null element is nilpotent, and the two cones meet only at the apex of one of them.** A nilpotent has $Q_t=0$, and the null set off the origin has $Q_t\neq0$. The nilpotent cone is a different four-dimensional cone, and it lies entirely in the open negative region of the K norm: for a pure isotropic vector $\vec Q_{\mathrm{nil}}\neq0$,
 
 $$
-\mathrm{Kr}(\vec\Pi_{\mathrm{nil}})=-\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}<0 .
+\mathrm{Kr}(\vec Q_{\mathrm{nil}})=-\lVert\vec Q_{\mathrm{nil}}\rVert^{2}<0 .
 $$
 
 The products of null elements do not stay null, and the three possible outcomes all occur.
@@ -649,7 +649,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -725,7 +725,7 @@ The form itself. [Comparison of the Four Products, Their Forms and Their Halves]
 
 The geometry of the level sets. [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) carries the complex hyperbolic ball, its boundary and the real hyperbolic slice. [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) carries the group and its action.
 
-The algebraic partition. [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) carries the multiplicative norm and the zero-divisor cone. [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) carries the operator ranks. [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
+The algebraic partition. [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) carries the multiplicative norm and the zero-divisor cone. [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) carries the operator ranks. [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
 
 The earlier entries of the category. *The H Norm: Amplitude and Frame* reads amplitude and frame. *The N Norm: Mass, Angle and the Cone* reads mass, angle and the cone. The partition of the tenth section is read in five entries, from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder*. This entry is the fourth and last of the four norms and it closes the norm family.
 

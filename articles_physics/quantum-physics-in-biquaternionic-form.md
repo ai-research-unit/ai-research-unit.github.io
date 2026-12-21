@@ -106,29 +106,31 @@ The Hermitian form is the inner product on the space of operators; the biquatern
 A **pure state** of a qubit is a rank-one projection operator. In the biquaternion framework, the rank-one projections in $\mathbb{B}_{\Psi}$ are the **idempotents**:
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}\left(e_t \pm i\,\vec u\right),
+\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}\left(e_t + i\,\vec u\right),
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}\left(e_t - i\,\vec u\right),
 $$
 
 where $\vec u = u_x \vec e_x + u_y \vec e_y + u_z \vec e_z$ is a unit pure real quaternion, $|\vec u| = 1$.
 
 **Properties of the idempotents:**
 
-1. Hermitian: $\tilde\Pi_{\mathrm{id},\pm}^{*} = \tilde\Pi_{\mathrm{id},\pm}$.
-2. Idempotent: $\tilde\Pi_{\mathrm{id},\pm}^2 = \tilde\Pi_{\mathrm{id},\pm}$.
-3. Unit scalar part: $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}) = \tfrac12$.
-4. Complementary: $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$, and $\tilde\Pi_{\mathrm{id},+} \tilde\Pi_{\mathrm{id},-} = 0 = \tilde\Pi_{\mathrm{id},-} \tilde\Pi_{\mathrm{id},+}$.
-5. Zero divisors: $\langle\tilde\Pi_{\mathrm{id},\pm}\rangle_{\natural} = 0$.
+1. Hermitian: $\tilde\Pi_{\mathrm{id},++}^{*} = \tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{*} = \tilde\Pi_{\mathrm{id},--}$.
+2. Idempotent: $\tilde\Pi_{\mathrm{id},++}^2 = \tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2 = \tilde\Pi_{\mathrm{id},--}$.
+3. Unit scalar part: $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}) = \tfrac12,\quad \mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}) = \tfrac12$.
+4. Complementary: $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = e_t$, and $\tilde\Pi_{\mathrm{id},++} \tilde\Pi_{\mathrm{id},--} = 0 = \tilde\Pi_{\mathrm{id},--} \tilde\Pi_{\mathrm{id},++}$.
+5. Zero divisors: $\langle\tilde\Pi_{\mathrm{id},++}\rangle_{\natural} = 0,\quad \langle\tilde\Pi_{\mathrm{id},--}\rangle_{\natural} = 0$.
 
-The **parametrization** is by the unit sphere $S^2 \subset \mathbb{R}^3$: the direction $\vec u$ determines the idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u)$ uniquely, and the complementary idempotent $\tilde\Pi_{\mathrm{id},-}(\vec u) = \tilde\Pi_{\mathrm{id},+}(-\vec u)$ corresponds to the opposite direction.
+The **parametrization** is by the unit sphere $S^2 \subset \mathbb{R}^3$: the direction $\vec u$ determines the idempotent $\tilde\Pi_{\mathrm{id},++}(\vec u)$ uniquely, and the complementary idempotent $\tilde\Pi_{\mathrm{id},--}(\vec u) = \tilde\Pi_{\mathrm{id},++}(-\vec u)$ corresponds to the opposite direction.
 
-**Identification with standard states.** Under the series isomorphism $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$ fixed by $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ (*Algebra and Element Conventions*), the idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u)$ maps to the standard pure state with Bloch vector $\vec u$, the spin-up state along that direction. The map is computed in one line: $\mathsf{M}_2(\vec u)=-i\,\vec u\cdot\vec\sigma$, so $i\,\mathsf{M}_2(\vec u)=\vec u\cdot\vec\sigma$ and
+**Identification with standard states.** Under the series isomorphism $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$ fixed by $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ (*Algebra and Element Conventions*), the idempotent $\tilde\Pi_{\mathrm{id},++}(\vec u)$ maps to the standard pure state with Bloch vector $\vec u$, the spin-up state along that direction. The map is computed in one line: $\mathsf{M}_2(\vec u)=-i\,\vec u\cdot\vec\sigma$, so $i\,\mathsf{M}_2(\vec u)=\vec u\cdot\vec\sigma$ and
 
 $$
-\mathsf{M}_2\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u)\bigr)=\tfrac{1}{2}\left(I+\vec u\cdot\vec\sigma\right)
+\mathsf{M}_2\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u)\bigr)=\tfrac{1}{2}\left(I+\vec u\cdot\vec\sigma\right)
 =\tfrac{1}{2}\begin{pmatrix}1+u_z & u_x-i\,u_y\\ u_x+i\,u_y & 1-u_z\end{pmatrix},
 $$
 
-which is the Bloch density matrix of the spin-up state along $\vec u$, reducing to $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},+}(\vec e_z))=\operatorname{diag}(1,0)$ on the axis. The set of pure states is the Bloch sphere $S^2$.
+which is the Bloch density matrix of the spin-up state along $\vec u$, reducing to $\mathsf{M}_2(\tilde\Pi_{\mathrm{id},++}(\vec e_z))=\operatorname{diag}(1,0)$ on the axis. The set of pure states is the Bloch sphere $S^2$.
 
 ### Mixed States
 
@@ -179,7 +181,7 @@ The **scalar part** $h_t e_t$ carries the number $\mathrm{Sc}(\tilde H_\Psi) = h
 The **spectral decomposition** of $\tilde H_\Psi$ is
 
 $$
-\tilde H_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},+}(\vec u_\Psi) + \eta_{-} \tilde\Pi_{\mathrm{id},-}(\vec u_\Psi),
+\tilde H_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},++}(\vec u_\Psi) + \eta_{-} \tilde\Pi_{\mathrm{id},--}(\vec u_\Psi),
 $$
 
 with
@@ -188,9 +190,9 @@ $$
 \vec u_\Psi = \frac{\vec h_\Psi}{|\vec h_\Psi|}, \qquad \eta_{\pm} = h_t \pm |\vec h_\Psi|.
 $$
 
-The eigenvalues are $\eta_{\pm}$, and the eigenvectors are the idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u_\Psi)$. So every Hermitian element of $\mathbb{B}_{\Psi}$ has a spectral decomposition in terms of idempotents.
+The eigenvalues are $\eta_{\pm}$, and the eigenvectors are the idempotents $\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_\Psi)$. So every Hermitian element of $\mathbb{B}_{\Psi}$ has a spectral decomposition in terms of idempotents.
 
-Observables with no scalar part. The Hermitian elements $i\vec h_\Psi$ (with $h_t = 0$) are the analogs of the scalar-free observables of the qubit (the Pauli matrices). They have eigenvalues $\pm|\vec h_\Psi|$ and eigenvectors $\tilde\Pi_{\mathrm{id},\pm}(\vec u_\Psi)$.
+Observables with no scalar part. The Hermitian elements $i\vec h_\Psi$ (with $h_t = 0$) are the analogs of the scalar-free observables of the qubit (the Pauli matrices). They have eigenvalues $\pm|\vec h_\Psi|$ and eigenvectors $\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_\Psi)$.
 
 ### Compatibility
 
@@ -255,33 +257,33 @@ $$
 
 where $\vec u_\Psi = \vec h_\Psi/|\vec h_\Psi|$. The probabilities depend only on the angle between the measurement direction $\vec u_\Psi$ and the Bloch vector $\vec s_{\Psi}$.
 
-The derivation is direct: $p_+ = \langle\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi),\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*} = \mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})$, and this is $\tfrac{1}{2}(1 + \vec u_\Psi\cdot\vec s_{\Psi})$.
+The derivation is direct: $p_+ = \langle\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi),\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*} = \mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})$, and this is $\tfrac{1}{2}(1 + \vec u_\Psi\cdot\vec s_{\Psi})$.
 
 ### Measurement Update
 
 After a measurement of $\tilde H_\Psi$ with outcome $+$, the state is updated by the von Neumann–Lüders rule:
 
 $$
-\tilde{Ϛ}_{\Psi,\mathrm{out}} = \frac{\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)}{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})}.
+\tilde{Ϛ}_{\Psi,\mathrm{out}} = \frac{\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)}{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})}.
 $$
 
-Since $\tilde\Pi_{\mathrm{id},+}$ is idempotent and rank one, the two-sided operator is a real multiple of $\tilde\Pi_{\mathrm{id},+}$: in $M_2(\mathbb{C})$ a rank-one projection satisfies $P\,R\,P=(\operatorname{Tr}PR)P$, and $\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$ reads the multiple back as $p_+ = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}^{*})$. Hence the post-measurement state is simply
+Since $\tilde\Pi_{\mathrm{id},++}$ is idempotent and rank one, the two-sided operator is a real multiple of $\tilde\Pi_{\mathrm{id},++}$: in $M_2(\mathbb{C})$ a rank-one projection satisfies $P\,R\,P=(\operatorname{Tr}PR)P$, and $\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$ reads the multiple back as $p_+ = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}^{*})$. Hence the post-measurement state is simply
 
 $$
-\boxed{\;\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\;}.
+\boxed{\;\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\;}.
 $$
 
 So the state collapses to the idempotent associated with the outcome. This is the standard collapse, expressed as a composition of algebraic operations. What the rule gives is the state that follows a given outcome; it does not give the reason one outcome occurs rather than the other. The selection is the measurement problem, and the algebra does not touch it (question 6 below).
 
 ### Normalisation and the Scalar Part
 
-Why the unit weight is $\tfrac12$ and not $1$. The factor is forced by idempotency. Write a rank-one projection as $\tilde\Pi_{\mathrm{id}}=\alpha(e_t+i\vec u)$ with $\vec u$ a unit pure real quaternion. Since $e_t$ is central and $\vec u^2=-e_t$,
+Why the unit weight is $\tfrac12$ and not $1$. The factor is forced by idempotency. Write a rank-one projection as $\tilde Q_{\mathrm{id}}=\alpha(e_t+i\vec u)$ with $\vec u$ a unit pure real quaternion. Since $e_t$ is central and $\vec u^2=-e_t$,
 
 $$
-\tilde\Pi_{\mathrm{id}}^2=\alpha^2\left(e_t^2+2i\vec u+(i\vec u)^2\right)=2\alpha^2\,\tilde\Pi_{\mathrm{id}},
+\tilde Q_{\mathrm{id}}^2=\alpha^2\left(e_t^2+2i\vec u+(i\vec u)^2\right)=2\alpha^2\,\tilde Q_{\mathrm{id}},
 $$
 
-so $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ forces $\alpha=\tfrac12$. The alternative $\alpha=1$ gives $\tilde\Pi_{\mathrm{id}}^2=2\tilde\Pi_{\mathrm{id}}$, twice a projection and not a projection.
+so $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ forces $\alpha=\tfrac12$. The alternative $\alpha=1$ gives $\tilde Q_{\mathrm{id}}^2=2\tilde Q_{\mathrm{id}}$, twice a projection and not a projection.
 
 The normalisation is a statement about the scalar part, $\mathrm{Sc}(e_t)=1$. A normalised state has $\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12$, and the Born weight is the ratio of two scalar parts,
 
@@ -295,10 +297,10 @@ the star being inert because both arguments are Hermitian. The matrix image carr
 
 ### The Schrödinger Picture
 
-Time evolution of a pure state. A pure state is an idempotent $\tilde\Pi_{\mathrm{id}} = \tfrac{1}{2}(e_t + i\vec u)$. It evolves in time by conjugation with a one-parameter group of $*$-unitary elements:
+Time evolution of a pure state. A pure state is an idempotent $\tilde Q_{\mathrm{id}} = \tfrac{1}{2}(e_t + i\vec u)$. It evolves in time by conjugation with a one-parameter group of $*$-unitary elements:
 
 $$
-\tilde\Pi_{\mathrm{id}}(r'_t) = \tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id}}(0)\,\tilde Q(r'_t)^{*},
+\tilde Q_{\mathrm{id}}(r'_t) = \tilde Q(r'_t)\,\tilde Q_{\mathrm{id}}(0)\,\tilde Q(r'_t)^{*},
 $$
 
 where $r'_t=t'$ is the coordinate time carried as a length (*Physics Units and the Original Planck Units*) and $\tilde Q(r'_t)$ is a $*$-unitary biquaternion, $\tilde Q\tilde Q^{*} = e_t$, satisfying the **Schrödinger equation**
@@ -323,7 +325,7 @@ The element $\tilde Q(r'_t)$ is $*$-unitary, $\tilde Q(r'_t)\tilde Q(r'_t)^{*} =
 The scalar part of the Hamiltonian does not affect the state. Since $\exp(-i\theta_{\mathrm{evo}})$ is a central complex scalar, and since the conjugation
 
 $$
-\tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id}}\,\tilde Q(r'_t)^{*} = \exp(-i\theta_{\mathrm{evo}})\tilde u\,\tilde\Pi_{\mathrm{id}}\,\exp(+i\theta_{\mathrm{evo}})\tilde u^{*} = \tilde u\,\tilde\Pi_{\mathrm{id}}\,\tilde u^{*}
+\tilde Q(r'_t)\,\tilde Q_{\mathrm{id}}\,\tilde Q(r'_t)^{*} = \exp(-i\theta_{\mathrm{evo}})\tilde u\,\tilde Q_{\mathrm{id}}\,\exp(+i\theta_{\mathrm{evo}})\tilde u^{*} = \tilde u\,\tilde Q_{\mathrm{id}}\,\tilde u^{*}
 $$
 
 (with $\tilde u = \cos(|\vec h_\Psi|2\pi r'_{t} )e_t + \sin(|\vec h_\Psi|2\pi r'_{t} )\vec u_\Psi$ a unit real quaternion), the phase $\exp(-i\theta_{\mathrm{evo}})$ cancels out. So only the vector part $\vec h_\Psi$ of the Hamiltonian affects the state evolution. This is the standard result: the scalar part of the Hamiltonian contributes only to a global, unobservable phase.
@@ -378,12 +380,12 @@ Reversibility is one of the structural features of the biquaternion formulation.
 
 In the standard framework, the measurement postulate is stated separately from the $*$-unitary evolution. In the biquaternion framework, both are consequences of the same structure, the Hermitian form on $\mathbb{B}$, which restricts to the plain form on $\mathbb{B}_{\Psi}$.
 
-**Projective measurement.** A projective measurement of $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ is specified by the spectral decomposition $\tilde H_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},+} + \eta_{-} \tilde\Pi_{\mathrm{id},-}$, with $\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}(e_t \pm i\vec u_\Psi)$. The outcome $+$ has:
+**Projective measurement.** A projective measurement of $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ is specified by the spectral decomposition $\tilde H_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},++} + \eta_{-} \tilde\Pi_{\mathrm{id},--}$, with $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(e_t + i\vec u_\Psi),\quad \tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(e_t - i\vec u_\Psi)$. The outcome $+$ has:
 
-- Probability $p_+=\langle\tilde\Pi_{\mathrm{id},+},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which at normalisation is $2\langle\tilde\Pi_{\mathrm{id},+},\tilde{Ϛ}_{\Psi}\rangle_{*}$.
-- Post-measurement state $\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},+}$, from the two-sided operation.
+- Probability $p_+=\langle\tilde\Pi_{\mathrm{id},++},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which at normalisation is $2\langle\tilde\Pi_{\mathrm{id},++},\tilde{Ϛ}_{\Psi}\rangle_{*}$.
+- Post-measurement state $\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},++}$, from the two-sided operation.
 
-**A structural point.** The **reversible–irreversible distinction** is algebraic in the biquaternion framework. $*$-Unitary elements $\tilde Q$ preserve the biquaternion norm of $\mathbb{B}$ and generate reversible evolution. Idempotent elements $\tilde\Pi_{\mathrm{id}}$ do not preserve the biquaternion norm (they satisfy $\tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}$ but $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural} = \tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{\natural} = 0$) and generate irreversible projection. The two kinds of process are distinguished by a property of the acting element, not by a separate postulate.
+**A structural point.** The **reversible–irreversible distinction** is algebraic in the biquaternion framework. $*$-Unitary elements $\tilde Q$ preserve the biquaternion norm of $\mathbb{B}$ and generate reversible evolution. Idempotent elements $\tilde Q_{\mathrm{id}}$ do not preserve the biquaternion norm (they satisfy $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$ but $\langle\tilde Q_{\mathrm{id}}\rangle_{\natural} = \tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{id}}^{\natural} = 0$) and generate irreversible projection. The two kinds of process are distinguished by a property of the acting element, not by a separate postulate.
 
 What the rewriting does not do. The update says which state follows a given outcome; it does not say why that outcome rather than another occurs. The selection problem is untouched by the algebra and is the same problem as in the standard formalism, stated in different letters (question 6 below).
 
@@ -410,10 +412,10 @@ so purity is the condition $\tilde{Ϛ}_{\Psi}^2 = \tilde{Ϛ}_{\Psi}$: the pure s
 The **spectral decomposition** of $\tilde{Ϛ}_{\Psi}$ is
 
 $$
-\tilde{Ϛ}_{\Psi} = \eta_{+} \tilde\Pi_{\mathrm{id},+}(\vec u_s) + \eta_{-} \tilde\Pi_{\mathrm{id},-}(\vec u_s),
+\tilde{Ϛ}_{\Psi} = \eta_{+} \tilde\Pi_{\mathrm{id},++}(\vec u_s) + \eta_{-} \tilde\Pi_{\mathrm{id},--}(\vec u_s),
 $$
 
-with $\vec u_s = \vec s_{\Psi}/|\vec s_{\Psi}|$ and $\eta_{\pm} = (1 \pm |\vec s_{\Psi}|)/2$. A function of the element is the function of its eigenvalues on its own idempotents, $\log\tilde{Ϛ}_{\Psi}=\log\eta_{+}\,\tilde\Pi_{\mathrm{id},+}(\vec u_s)+\log\eta_{-}\,\tilde\Pi_{\mathrm{id},-}(\vec u_s)$, with the extension by continuity at a vanishing eigenvalue. The **von Neumann entropy** is
+with $\vec u_s = \vec s_{\Psi}/|\vec s_{\Psi}|$ and $\eta_{\pm} = (1 \pm |\vec s_{\Psi}|)/2$. A function of the element is the function of its eigenvalues on its own idempotents, $\log\tilde{Ϛ}_{\Psi}=\log\eta_{+}\,\tilde\Pi_{\mathrm{id},++}(\vec u_s)+\log\eta_{-}\,\tilde\Pi_{\mathrm{id},--}(\vec u_s)$, with the extension by continuity at a vanishing eigenvalue. The **von Neumann entropy** is
 
 $$
 S(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = -\eta_{+} \log \eta_{+} - \eta_{-} \log \eta_{-},
@@ -423,10 +425,10 @@ which depends only on $|\vec s_{\Psi}|$ and vanishes for pure states.
 
 ### Fidelity
 
-For two pure states $\tilde\Pi_{\mathrm{id},+}(\vec u_{1}) = \tfrac{1}{2}(e_t + i\vec u_1)$ and $\tilde\Pi_{\mathrm{id},+}(\vec u_{2}) = \tfrac{1}{2}(e_t + i\vec u_2)$, the **transition probability** is
+For two pure states $\tilde\Pi_{\mathrm{id},++}(\vec u_{1}) = \tfrac{1}{2}(e_t + i\vec u_1)$ and $\tilde\Pi_{\mathrm{id},++}(\vec u_{2}) = \tfrac{1}{2}(e_t + i\vec u_2)$, the **transition probability** is
 
 $$
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{1})\tilde\Pi_{\mathrm{id},+}(\vec u_{2})^{*}\bigr) = \tfrac{1}{2}\left(1 + \vec u_1\cdot\vec u_2\right),
+2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u_{1})\tilde\Pi_{\mathrm{id},++}(\vec u_{2})^{*}\bigr) = \tfrac{1}{2}\left(1 + \vec u_1\cdot\vec u_2\right),
 $$
 
 which is the standard $\cos^2(\theta/2)$ in biquaternion letters, where $\theta$ is the angle between $\vec u_1$ and $\vec u_2$ on the Bloch sphere.
@@ -584,7 +586,7 @@ The idempotent formalism raises several questions.
 
 ## Summary
 
-Quantum physics in the biquaternion framework is built on the Hermitian subspace $\mathbb{B}_{\Psi}$ of the biquaternion algebra. The **states** are the positive elements of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (unit weight), i.e., the Bloch ball, the **pure states** are the idempotents (the Bloch sphere), and the **observables** are the general Hermitian elements. The **Born rule** is the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the **dynamics** is rotor conjugation by $*$-unitary biquaternions, and **measurement** is the two-sided operation $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}$.
+Quantum physics in the biquaternion framework is built on the Hermitian subspace $\mathbb{B}_{\Psi}$ of the biquaternion algebra. The **states** are the positive elements of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (unit weight), i.e., the Bloch ball, the **pure states** are the idempotents (the Bloch sphere), and the **observables** are the general Hermitian elements. The **Born rule** is the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the **dynamics** is rotor conjugation by $*$-unitary biquaternions, and **measurement** is the two-sided operation $\tilde{Ϛ}_{\Psi}\mapsto\tilde Q_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde Q_{\mathrm{id}}$.
 
 The framework reproduces the standard qubit formalism for the states, observables, Born rule, dynamics, and measurement, with the structural advantages that states and observables live in the same space, the Born rule is a consequence of the Hermitian form, measurement is an algebraic operation, and the positivity condition on states is a biquaternion-norm condition.
 
@@ -602,7 +604,7 @@ The extension to many qubits, the second-quantized version, the connection to qu
 | $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | General Hermitian observable |
 | $\tilde H_{\Psi,\mathrm{ham}} = h_t e_t + i\vec h_\Psi$ | Hamiltonian, the energy |
 | $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ | State |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}(e_t \pm i\vec u)$ | Idempotent (pure state) |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}(e_t + i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}(e_t - i\vec u)$ | Idempotent (pure state) |
 | $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*} = \tfrac12(h_t + \vec s_{\Psi}\cdot\vec h_\Psi)$, $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ | Hermitian form on a state |
 | $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*} = h_t + \vec s_{\Psi}\cdot\vec h_\Psi$ | Born rule, the normalised Hermitian form |
 | $\mathrm{Sc}(\tilde H_\Psi) = h_t$, $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}) = h_t + \vec s_{\Psi}\cdot\vec h_\Psi$ | Scalar part, the value of the Hermitian form |
@@ -610,7 +612,7 @@ The extension to many qubits, the second-quantized version, the connection to qu
 | ${}^{\natural}$ | Quaternion conjugation, the reversion: fixes $e_t$ and $i$, negates $\vec e_{\imath}$ |
 | $\langle\tilde Q_\Psi\rangle_{\natural} = \langle\tilde Q_\Psi,\tilde Q_\Psi\rangle_{\natural} = \tilde Q_\Psi\tilde Q_\Psi^{\natural} = q_t^2 - |\vec Q_\Psi|^2$ | Biquaternion norm, inertia $(1,3)$ |
 | $\langle\tilde Q_{\Psi,1},\tilde Q_{\Psi,2}\rangle_{\natural} = q_{t,1} q_{t,2} - \vec Q_{\Psi,1}\cdot\vec Q_{\Psi,2}$ | Polarization of the biquaternion norm |
-| $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}$ | Projective measurement |
+| $\tilde{Ϛ}_{\Psi}\mapsto\tilde Q_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde Q_{\mathrm{id}}$ | Projective measurement |
 | $\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})(\cos(|\vec h_\Psi|2\pi r'_{t} )e_t + \sin(|\vec h_\Psi|2\pi r'_{t} )\vec u_\Psi)$, $\vec u_\Psi=\vec h_\Psi/|\vec h_\Psi|$ | $*$-Unitary evolution |
 | $\tilde{Ϛ}_{\Psi}(r'_t) = \tilde Q(r'_t)\tilde{Ϛ}_{\Psi}\tilde Q(r'_t)^{*}$ | Von Neumann evolution |
 | $\tilde Q_1\mapsto\tilde Q\tilde Q_1\tilde Q^{*}$, $\tilde Q$ invertible | Conjugation; quantum if $\tilde Q\tilde Q^{*} = e_t$ (group $\mathrm{U}(2)$), Lorentz if $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$ (group $SL(2,\mathbb{C})$) |

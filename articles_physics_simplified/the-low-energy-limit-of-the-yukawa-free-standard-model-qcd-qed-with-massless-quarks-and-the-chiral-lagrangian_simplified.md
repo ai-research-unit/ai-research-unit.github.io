@@ -25,7 +25,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{low}}=\mathcal L_{\mathrm{QCD+QED}}(m_q=m_\ell=0)
 +\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\imath U^\dagger\partial_{\imath} U)+\mathcal L_{\mathrm{WZW}}+\cdots,
-\qquad U=e^{2i\Pi/f_\pi}.\;}
+\qquad U=e^{2i\boldsymbol{\pi}/f_\pi}.\;}
 $$
 
 ## Additional Review Points

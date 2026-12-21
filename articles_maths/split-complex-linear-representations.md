@@ -33,22 +33,22 @@ Since $\mathbb{C}_{\mathrm{spl}}$ is commutative, the image of $\rho$ is a commu
 
 ### The Idempotent Action
 
-The idempotents $\Pi_+$ and $\Pi_-$ act as projection operators. For any representation $V$,
+The idempotents $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ act as projection operators. For any representation $V$,
 
 $$
-\Pi_+ \cdot (\Pi_+ \cdot v) = \Pi_+^2 \cdot v = \Pi_+ \cdot v,
+\Pi_{\mathrm{id},++} \cdot (\Pi_{\mathrm{id},++} \cdot v) = \Pi_{\mathrm{id},++}^2 \cdot v = \Pi_{\mathrm{id},++} \cdot v,
 $$
 
-so $\Pi_+$ is idempotent, and similarly for $\Pi_-$. Moreover,
+so $\Pi_{\mathrm{id},++}$ is idempotent, and similarly for $\Pi_{\mathrm{id},--}$. Moreover,
 
 $$
-\Pi_+ \cdot (\Pi_- \cdot v) = (\Pi_+ \Pi_-) \cdot v = 0,
+\Pi_{\mathrm{id},++} \cdot (\Pi_{\mathrm{id},--} \cdot v) = (\Pi_{\mathrm{id},++} \Pi_{\mathrm{id},--}) \cdot v = 0,
 $$
 
-and symmetrically. So the images of $\Pi_+$ and $\Pi_-$ are complementary subspaces:
+and symmetrically. So the images of $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are complementary subspaces:
 
 $$
-\boxed{\;V = V_+ \oplus V_-, \qquad V_+ = \Pi_+ \cdot V, \quad V_- = \Pi_- \cdot V\;}.
+\boxed{\;V = V_+ \oplus V_-, \qquad V_+ = \Pi_{\mathrm{id},++} \cdot V, \quad V_- = \Pi_{\mathrm{id},--} \cdot V\;}.
 $$
 
 This is the **idempotent decomposition** of the representation. It is the fundamental structural fact about representations of $\mathbb{C}_{\mathrm{spl}}$.
@@ -66,16 +66,16 @@ This is the representation $\rho_{\mathrm{reg}} : \mathbb{C}_{\mathrm{spl}} \to 
 Under the idempotent decomposition,
 
 $$
-\mathbb{C}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{spl}} \Pi_+ \oplus \mathbb{C}_{\mathrm{spl}} \Pi_-,
+\mathbb{C}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{spl}} \Pi_{\mathrm{id},++} \oplus \mathbb{C}_{\mathrm{spl}} \Pi_{\mathrm{id},--},
 $$
 
-where $\mathbb{C}_{\mathrm{spl}} \Pi_+$ and $\mathbb{C}_{\mathrm{spl}} \Pi_-$ are the two ideals of $\mathbb{C}_{\mathrm{spl}}$, each isomorphic to $\mathbb{R}$. The regular representation decomposes as
+where $\mathbb{C}_{\mathrm{spl}} \Pi_{\mathrm{id},++}$ and $\mathbb{C}_{\mathrm{spl}} \Pi_{\mathrm{id},--}$ are the two ideals of $\mathbb{C}_{\mathrm{spl}}$, each isomorphic to $\mathbb{R}$. The regular representation decomposes as
 
 $$
 \rho_{\mathrm{reg}} = \rho_+ \oplus \rho_-,
 $$
 
-where $\rho_+$ is the representation on $\mathbb{C}_{\mathrm{spl}} \Pi_+ \cong \mathbb{R}$ and $\rho_-$ is the representation on $\mathbb{C}_{\mathrm{spl}} \Pi_- \cong \mathbb{R}$.
+where $\rho_+$ is the representation on $\mathbb{C}_{\mathrm{spl}} \Pi_{\mathrm{id},++} \cong \mathbb{R}$ and $\rho_-$ is the representation on $\mathbb{C}_{\mathrm{spl}} \Pi_{\mathrm{id},--} \cong \mathbb{R}$.
 
 ### The One-Dimensional Representations
 
@@ -84,7 +84,7 @@ The two one-dimensional representations of $\mathbb{C}_{\mathrm{spl}}$ are:
 **The $+$ representation.** On $\mathbb{R}$, defined by
 
 $$
-\rho_+(Q) = Q_{\mathrm{id},+} = q + q', \qquad Q = q + jq'.
+\rho_+(Q) = Q_+ = q + q', \qquad Q = q + jq'.
 $$
 
 This is the representation that sends $j$ to $+1$.
@@ -92,7 +92,7 @@ This is the representation that sends $j$ to $+1$.
 **The $-$ representation.** On $\mathbb{R}$, defined by
 
 $$
-\rho_-(Q) = Q_{\mathrm{id},-} = q - q', \qquad Q = q + jq'.
+\rho_-(Q) = Q_- = q - q', \qquad Q = q + jq'.
 $$
 
 This is the representation that sends $j$ to $-1$.
@@ -117,13 +117,13 @@ $$
 V = V_+ \oplus V_-,
 $$
 
-with $V_+ = \Pi_+ \cdot V$ and $V_- = \Pi_- \cdot V$. On $V_+$, the action of $Q = q + jq'$ is
+with $V_+ = \Pi_{\mathrm{id},++} \cdot V$ and $V_- = \Pi_{\mathrm{id},--} \cdot V$. On $V_+$, the action of $Q = q + jq'$ is
 
 $$
 Q \cdot v = (q + q') v, \qquad v \in V_+,
 $$
 
-because $Q \Pi_+ = (q + q') \Pi_+$. So $V_+$ is a direct sum of copies of $\rho_+$. Similarly, on $V_-$,
+because $Q \Pi_{\mathrm{id},++} = (q + q') \Pi_{\mathrm{id},++}$. So $V_+$ is a direct sum of copies of $\rho_+$. Similarly, on $V_-$,
 
 $$
 Q \cdot v = (q - q') v, \qquad v \in V_-,
@@ -187,10 +187,10 @@ $$
 
 ### The Projection Operators
 
-In any representation $V$, the idempotents $\Pi_+$ and $\Pi_-$ act as projection operators:
+In any representation $V$, the idempotents $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ act as projection operators:
 
 $$
-P_+ = \rho(\Pi_+), \qquad P_- = \rho(\Pi_-).
+P_+ = \rho(\Pi_{\mathrm{id},++}), \qquad P_- = \rho(\Pi_{\mathrm{id},--}).
 $$
 
 They satisfy
@@ -329,7 +329,7 @@ the direct sum of the matrix rings of sizes $p$ and $q$. This is a semisimple ri
 
 A representation of $\mathbb{C}_{\mathrm{spl}}$ is a real vector space $V$ together with a bilinear action of the algebra on it. The classification theorem states that every finite-dimensional real representation is isomorphic to a direct sum of copies of the two one-dimensional representations $\rho_+$ and $\rho_-$, so the representation theory is completely determined by the algebra itself.
 
-The idempotent decomposition gives the theory its shape. In any representation the idempotents act as projection operators $P_+ = \rho(\Pi_+)$ and $P_- = \rho(\Pi_-)$, with $P_+ + P_-$ the identity and $P_+P_- = 0$, so every representation splits as the direct sum of its two idempotent components. This is the mechanism by which the algebra behaves as $\mathbb{R} \oplus \mathbb{R}$, and it is the essential difference from the complex case.
+The idempotent decomposition gives the theory its shape. In any representation the idempotents act as projection operators $P_+ = \rho(\Pi_{\mathrm{id},++})$ and $P_- = \rho(\Pi_{\mathrm{id},--})$, with $P_+ + P_-$ the identity and $P_+P_- = 0$, so every representation splits as the direct sum of its two idempotent components. This is the mechanism by which the algebra behaves as $\mathbb{R} \oplus \mathbb{R}$, and it is the essential difference from the complex case.
 
 The article also records the representation ring $R(\mathbb{C}_{\mathrm{spl}})$, the indecomposable representations and their relation to the irreducible ones, the dual or contragredient representation on $V^*$, the tensor product with its diagonal action, and the homomorphisms, the linear maps intertwining the two actions. The final comparison with the complex case isolates the difference between an algebra with two idempotents and one that is a field.
 
@@ -339,16 +339,16 @@ The article also records the representation ring $R(\mathbb{C}_{\mathrm{spl}})$,
 |---|---|
 | $\mathbb{C}_{\mathrm{spl}}$ | Split complex algebra |
 | $Q = q + jq'$ | General split complex number, $q = \operatorname{Re} Q$, $q' = \operatorname{Im} Q$ |
-| $\Pi_+ = (1 + j)/2$ | Positive idempotent |
-| $\Pi_- = (1 - j)/2$ | Negative idempotent |
+| $\Pi_{\mathrm{id},++} = (1 + j)/2$ | Positive idempotent |
+| $\Pi_{\mathrm{id},--} = (1 - j)/2$ | Negative idempotent |
 | $\rho : \mathbb{C}_{\mathrm{spl}} \to \operatorname{End}(V)$ | Representation |
 | $\rho_+$ | One-dimensional representation $j \mapsto +1$ |
 | $\rho_-$ | One-dimensional representation $j \mapsto -1$ |
 | $\rho_{\mathrm{reg}}$ | Regular representation |
-| $V_+ = \Pi_+ \cdot V$ | Positive isotypic component |
-| $V_- = \Pi_- \cdot V$ | Negative isotypic component |
-| $P_+ = \rho(\Pi_+)$ | Projection onto $V_+$ |
-| $P_- = \rho(\Pi_-)$ | Projection onto $V_-$ |
+| $V_+ = \Pi_{\mathrm{id},++} \cdot V$ | Positive isotypic component |
+| $V_- = \Pi_{\mathrm{id},--} \cdot V$ | Negative isotypic component |
+| $P_+ = \rho(\Pi_{\mathrm{id},++})$ | Projection onto $V_+$ |
+| $P_- = \rho(\Pi_{\mathrm{id},--})$ | Projection onto $V_-$ |
 | $V^*$ | Dual representation |
 | $V \otimes W$ | Tensor product |
 | $\operatorname{Hom}_{\mathbb{C}_{\mathrm{spl}}}(V, W)$ | Space of homomorphisms |

@@ -114,7 +114,7 @@ and the measured values are $50.251256$, $5000.250013$, $500000.249980$: the fir
 
 ### The Norm, and What Its Two Cases Cost
 
-**The maths the block has been using without naming.** [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) proves four things that the fluid block assumes:
+**The maths the block has been using without naming.** [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) proves four things that the fluid block assumes:
 
 | statement | content |
 | --- | --- |
@@ -199,7 +199,7 @@ $$
 **The cone is a corner of the chart, not a hole in it, and the block already knows what stands in the corner.** [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_physics/the-non-regular-radial-stratum-scaled-idempotent-elements.html) approaches the cone along a path of diverging rapidity with the scale collapsing at the same rate, and finds that the word converges to a non-zero rank-one null element, an imaginary multiple of a Hermitian idempotent. The maths gives the identity behind it: a non-zero null element is a scalar multiple of an idempotent,
 
 $$
-\tilde Q=2Q_t\tilde\Pi_{\mathrm{id}},\qquad \tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}},\qquad \tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}\ \ (Q_t\neq0),
+\tilde Q=2Q_t\tilde Q_{\mathrm{id}},\qquad \tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}},\qquad \tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}\ \ (Q_t\neq0),
 $$
 
 with the pure stratum — $Q_t=0$, $\tilde Q=2$-step nilpotent — as the other half of the cone.
@@ -413,7 +413,7 @@ $$
 
 **Where the propagator is computed.** [The Klein–Gordon Propagator and Its Green's Functions](../articles_physics/the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form.html) and [The Feynman Propagator](../articles_physics/the-feynman-propagator-in-biquaternionic-form.html) supply the object whose pole set this article identifies with the Fourier support. [Noether's Theorem](../articles_physics/noethers-theorem-in-biquaternionic-form.html) supplies the current whose integral is the zero label.
 
-**The algebra the block was using without naming.** [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) proves that one norm decides invertibility and that its two cases are the group of invertibles and the null cone. [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) proves the four-factor word exists exactly on the regular elements; [The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html) gives the two-factor form that survives on the cone. [Inversion of the Biquaternion Fourier Transform](../articles_maths/inversion-of-the-biquaternion-fourier-transform-poles-tails-and-the-degenerate-set.html) proves the reciprocal is an adjugate over a norm and that a simple null point's residue is null; [Biquaternion Fourier Inversion on the Degenerate Set](../articles_maths/biquaternion-fourier-inversion-on-the-degenerate-set.html) proves the three ranks and the least-squares inverse on the middle one.
+**The algebra the block was using without naming.** [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) proves that one norm decides invertibility and that its two cases are the group of invertibles and the null cone. [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) proves the four-factor word exists exactly on the regular elements; [The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html) gives the two-factor form that survives on the cone. [Inversion of the Biquaternion Fourier Transform](../articles_maths/inversion-of-the-biquaternion-fourier-transform-poles-tails-and-the-degenerate-set.html) proves the reciprocal is an adjugate over a norm and that a simple null point's residue is null; [Biquaternion Fourier Inversion on the Degenerate Set](../articles_maths/biquaternion-fourier-inversion-on-the-degenerate-set.html) proves the three ranks and the least-squares inverse on the middle one.
 
 **The two numbers behind the density.** [The Two Scales of the Field: the Proper Density and the Euclidean Size](../articles_physics/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html) separates $\rho_{\mathrm{num}}=\lvert N\rvert$ from $\langle\tilde\Xi\rangle_{*}=r^{2}\cosh\theta_{\mathrm{rap}}$, shows that the second is $j_{0}$ up to the corpus's imaginary time coefficient, and proves that the modulus is invariant under a boost while the size transforms as a time component. **That is what makes the two cones of this section comparable**: the chart's variable is the invariant and the chart's other variable is the component, so a statement about one is never a statement about the other.
 

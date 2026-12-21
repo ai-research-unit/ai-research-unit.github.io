@@ -30,7 +30,7 @@ The conjugate transpose is the bar-transpose with the reversal of the slices $2,
 
 ## The Matrix Decomposition over the Reduced Biquaternions
 
-The t-SVD is built from the matrix SVD over $\mathbb{B}_{\mathrm{red}}$. For a matrix $M\in{\mathbb{B}_{\mathrm{red}}}^{m\times n}$, write $M=M_{(1)}\Pi_{\mathrm{id},+}+M_{(2)}\Pi_{\mathrm{id},-}$ with $M_{(1)},M_{(2)}\in\mathbb{C}^{m\times n}$, and take the complex singular value decompositions
+The t-SVD is built from the matrix SVD over $\mathbb{B}_{\mathrm{red}}$. For a matrix $M\in{\mathbb{B}_{\mathrm{red}}}^{m\times n}$, write $M=M_{(1)}\Pi_{\mathrm{id},++}+M_{(2)}\Pi_{\mathrm{id},--}$ with $M_{(1)},M_{(2)}\in\mathbb{C}^{m\times n}$, and take the complex singular value decompositions
 
 $$
 M_{(1)}=U_{(1)}\Sigma_{(1)}V_{(1)}^{\mathsf H_{\mathbb C}},\qquad
@@ -40,9 +40,9 @@ $$
 Set
 
 $$
-U=U_{(1)}\Pi_{\mathrm{id},+}+U_{(2)}\Pi_{\mathrm{id},-},\qquad
-\Sigma=\Sigma_{(1)}\Pi_{\mathrm{id},+}+\Sigma_{(2)}\Pi_{\mathrm{id},-},\qquad
-V=V_{(1)}\Pi_{\mathrm{id},+}+V_{(2)}\Pi_{\mathrm{id},-}.
+U=U_{(1)}\Pi_{\mathrm{id},++}+U_{(2)}\Pi_{\mathrm{id},--},\qquad
+\Sigma=\Sigma_{(1)}\Pi_{\mathrm{id},++}+\Sigma_{(2)}\Pi_{\mathrm{id},--},\qquad
+V=V_{(1)}\Pi_{\mathrm{id},++}+V_{(2)}\Pi_{\mathrm{id},--}.
 $$
 
 Then
@@ -54,12 +54,12 @@ $$
 the matrices $U$ and $V$ are $*$-unitary over $\mathbb{B}_{\mathrm{red}}$, and $\Sigma$ is diagonal with entries
 
 $$
-\sigma_i=\sigma_{i,(1)}\Pi_{\mathrm{id},+}+\sigma_{i,(2)}\Pi_{\mathrm{id},-},\qquad 1\le i\le\min(m,n),
+\sigma_i=\sigma_{i,(1)}\Pi_{\mathrm{id},++}+\sigma_{i,(2)}\Pi_{\mathrm{id},--},\qquad 1\le i\le\min(m,n),
 $$
 
 where $\sigma_{i,(j)}$ are the nonnegative complex singular values of $M_{(j)}$. The **singular values of $M$** are the elements $\sigma_i$; they are not real numbers in general, and they may be zero divisors when one complex coordinate vanishes and the other does not. The **rank** of $M$ is the larger of the two complex ranks of $M_{(1)}$ and $M_{(2)}$. In an SVD whose two coordinates are ordered with the nonzero values in the same initial positions, it is the number of indices $i$ for which $\sigma_i\neq0$.
 
-*Proof.* The two complex decompositions hold by the matrix SVD. Multiplying by the orthogonal idempotents and using $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$ and $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ gives $M=U\Sigma V^{\mathsf H}$. The unitarity of $U$ and $V$ is coordinatewise, and $\Sigma$ is diagonal because each $\Sigma_{(j)}$ is diagonal.
+*Proof.* The two complex decompositions hold by the matrix SVD. Multiplying by the orthogonal idempotents and using $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ gives $M=U\Sigma V^{\mathsf H}$. The unitarity of $U$ and $V$ is coordinatewise, and $\Sigma$ is diagonal because each $\Sigma_{(j)}$ is diagonal.
 
 **Remark (the singular values are pairs).** A singular value of a reduced biquaternion matrix is a pair of complex singular values, one in each idempotent coordinate. **The pair need not be ordered**, and the two coordinates may order their singular values differently. The rank counts a pair as nonzero when at least one of its two members is nonzero.
 
@@ -101,7 +101,7 @@ The proof is an algorithm. Write the two idempotent coordinates $A_{(1)}$ and $A
     \widehat A_{(1)}^{(k)}=U_{1,k}S_{1,k}V_{1,k}^{\mathsf H_{\mathbb C}},\qquad
     \widehat A_{(2)}^{(k)}=U_{2,k}S_{2,k}V_{2,k}^{\mathsf H_{\mathbb C}}.
     $$
-3. Assemble the transform slices $\widehat U^{(k)}=U_{1,k}\Pi_{\mathrm{id},+}+U_{2,k}\Pi_{\mathrm{id},-}$, $\widehat S^{(k)}=S_{1,k}\Pi_{\mathrm{id},+}+S_{2,k}\Pi_{\mathrm{id},-}$, $\widehat V^{(k)}=V_{1,k}\Pi_{\mathrm{id},+}+V_{2,k}\Pi_{\mathrm{id},-}$.
+3. Assemble the transform slices $\widehat U^{(k)}=U_{1,k}\Pi_{\mathrm{id},++}+U_{2,k}\Pi_{\mathrm{id},--}$, $\widehat S^{(k)}=S_{1,k}\Pi_{\mathrm{id},++}+S_{2,k}\Pi_{\mathrm{id},--}$, $\widehat V^{(k)}=V_{1,k}\Pi_{\mathrm{id},++}+V_{2,k}\Pi_{\mathrm{id},--}$.
 4. Apply the inverse transform to each of $\widehat U,\widehat S,\widehat V$.
 
 The output is $U\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_1\times n_3}$, $S\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$ and $V\in{\mathbb{B}_{\mathrm{red}}}^{n_2\times n_2\times n_3}$, with $A=U\ast S\ast V^{\mathsf H}$. In practice the thin SVDs of the slices are computed and the factors are completed to $*$-unitary matrices by orthonormal bases of the orthogonal complements; the added columns carry zero singular values and do not change the product.
@@ -170,7 +170,7 @@ Every reduced biquaternion tensor $A\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_
 | $U,V$ | $*$-Unitary tensors, $U^{\mathsf H}\ast U=U\ast U^{\mathsf H}=\mathrm I$ |
 | $\widehat A$ | The Fourier transform of $A$ along the third mode |
 | $\operatorname{diag}(\widehat A)$ | The block diagonal matrix of the transform slices |
-| $\sigma_i=\sigma_{i,(1)}\Pi_{\mathrm{id},+}+\sigma_{i,(2)}\Pi_{\mathrm{id},-}$ | A singular value of a matrix over $\mathbb{B}_{\mathrm{red}}$ |
+| $\sigma_i=\sigma_{i,(1)}\Pi_{\mathrm{id},++}+\sigma_{i,(2)}\Pi_{\mathrm{id},--}$ | A singular value of a matrix over $\mathbb{B}_{\mathrm{red}}$ |
 
 ## Further Reading
 

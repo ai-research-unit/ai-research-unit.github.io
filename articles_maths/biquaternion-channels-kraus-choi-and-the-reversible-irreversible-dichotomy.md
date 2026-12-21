@@ -143,11 +143,11 @@ For $t=1$ the rank is one and $\mathcal D_1=\mathrm{id}$ is unitary. For $0\le t
 
 ### Dephasing or Pinching Channel
 
-Let $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis and put
+Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis and put
 $$
-\Delta(\tilde Q)=\widetilde\Pi_{\mathrm{id},+}\tilde Q\widetilde\Pi_{\mathrm{id},+} +\widetilde\Pi_{\mathrm{id},-}\tilde Q\widetilde\Pi_{\mathrm{id},-}.
+\Delta(\tilde Q)=\widetilde\Pi_{\mathrm{id},++}\tilde Q\widetilde\Pi_{\mathrm{id},++} +\widetilde\Pi_{\mathrm{id},--}\tilde Q\widetilde\Pi_{\mathrm{id},--}.
 $$
-Its Kraus operators are $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$, so its Kraus rank is two. It is unital and idempotent, and it is a conditional expectation. In Bloch coordinates it maps
+Its Kraus operators are $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$, so its Kraus rank is two. It is unital and idempotent, and it is a conditional expectation. In Bloch coordinates it maps
 $$
 \frac12(e_t+i\vec r\cdot\mathbf e)\longmapsto
 \frac12\bigl(e_t+i(\vec r\cdot\vec n)\,\vec n\cdot\mathbf e\bigr),
@@ -156,11 +156,11 @@ where $\vec n$ is the direction of the Peirce basis: the transverse components a
 
 ### Partial Dephasing and the Loss of Idempotency
 
-Let $\widetilde\Pi_+,\widetilde\Pi_-$ be an orthogonal pair of rank-one Hermitian idempotents with $\widetilde\Pi_++\widetilde\Pi_-=e_t$, and let $\Delta$ be the pinching of the preceding subsection. For $0\le p\le1$ define
+Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be an orthogonal pair of rank-one Hermitian idempotents with $\widetilde\Pi_{\mathrm{id},++}+\widetilde\Pi_{\mathrm{id},--}=e_t$, and let $\Delta$ be the pinching of the preceding subsection. For $0\le p\le1$ define
 $$
 \Xi_p=(1-p)\,\mathrm{id}+p\,\Delta.
 $$
-It is a channel, being a convex combination of channels, with Kraus operators $\sqrt{1-p}\,e_t$, $\sqrt p\,\widetilde\Pi_+$ and $\sqrt p\,\widetilde\Pi_-$. In Bloch coordinates along the axis of the pair it keeps the longitudinal component and multiplies the transverse component by $1-p$:
+It is a channel, being a convex combination of channels, with Kraus operators $\sqrt{1-p}\,e_t$, $\sqrt p\,\widetilde\Pi_{\mathrm{id},++}$ and $\sqrt p\,\widetilde\Pi_{\mathrm{id},--}$. In Bloch coordinates along the axis of the pair it keeps the longitudinal component and multiplies the transverse component by $1-p$:
 $$
 \frac12(e_t+i\vec r\cdot\mathbf e)\longmapsto
 \frac12\bigl(e_t+i((1-p)\vec r_\perp+\vec r_\parallel)\cdot\mathbf e\bigr).

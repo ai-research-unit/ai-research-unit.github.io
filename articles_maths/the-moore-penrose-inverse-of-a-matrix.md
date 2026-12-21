@@ -12,7 +12,7 @@ It exists for every matrix, and it inverts $A$ between the row space and the col
 
 The general theory is *The Moore–Penrose Inverse in an Involutive Algebra*: the four equations, their uniqueness, the characterisation by the two ideals and the algebraic identities are proved there for an arbitrary algebra with involution, and they are cited here rather than repeated. The matrix case adds three things: the rank factorisation, which gives the inverse in closed form; the singular value form, which gives it entry by entry in a unitary basis; and the numerical analysis, the least-squares reading and the limit formula. The tensor case is *The Moore-Penrose Inverse of a Reduced Biquaternion Tensor*; the biquaternion case, where the inverse of a Hermitian factor drives the polar decomposition, is *The Polar Decomposition of a Biquaternion*.
 
-Throughout, $A\in M_{m\times n}(\mathbb{C})$, $A^{*}=\overline{A}^{\mathsf T}$ is the conjugate transpose, and $I=I_{m}$ or $I_{n}$ according to the side. The rank is $\operatorname{rk}A$. A **projection** is a matrix $\Pi$ with $\Pi^{2}=\Pi=\Pi^{*}$, that is the orthogonal projection onto its range. The **operator norm** is $\lVert A\rVert_{2}=\max_{\lVert x\rVert=1}\lVert Ax\rVert$ and the **Frobenius norm** is $\langle A\rangle_*=\operatorname{Tr}(A^{*}A)$. On square matrices the conjugate transpose is the involution of the algebra $M_{n}(\mathbb{C})$, and it is the only involution used; on rectangular matrices it maps $M_{m\times n}(\mathbb{C})$ to $M_{n\times m}(\mathbb{C})$ and is read with it.
+Throughout, $A\in M_{m\times n}(\mathbb{C})$, $A^{*}=\overline{A}^{\mathsf T}$ is the conjugate transpose, and $I=I_{m}$ or $I_{n}$ according to the side. The rank is $\operatorname{rk}A$. A **projection** is a matrix $\mathsf{P}$ with $\mathsf{P}^{2}=\mathsf{P}=\mathsf{P}^{*}$, that is the orthogonal projection onto its range. The **operator norm** is $\lVert A\rVert_{2}=\max_{\lVert x\rVert=1}\lVert Ax\rVert$ and the **Frobenius norm** is $\langle A\rangle_*=\operatorname{Tr}(A^{*}A)$. On square matrices the conjugate transpose is the involution of the algebra $M_{n}(\mathbb{C})$, and it is the only involution used; on rectangular matrices it maps $M_{m\times n}(\mathbb{C})$ to $M_{n\times m}(\mathbb{C})$ and is read with it.
 
 ## The Four Conditions
 
@@ -25,10 +25,10 @@ Throughout, $A\in M_{m\times n}(\mathbb{C})$, $A^{*}=\overline{A}^{\mathsf T}$ i
 **Theorem (the four subspaces).** The two products are the orthogonal projections onto the column and the row space, and their complements are the projections onto the two null spaces:
 
 $$
-AA^{+}=\Pi_{\operatorname{col}A},\qquad
-A^{+}A=\Pi_{\operatorname{row}A},\qquad
-I_{m}-AA^{+}=\Pi_{\ker A^{*}},\qquad
-I_{n}-A^{+}A=\Pi_{\ker A}.
+AA^{+}=\mathsf{P}_{\operatorname{col}A},\qquad
+A^{+}A=\mathsf{P}_{\operatorname{row}A},\qquad
+I_{m}-AA^{+}=\mathsf{P}_{\ker A^{*}},\qquad
+I_{n}-A^{+}A=\mathsf{P}_{\ker A}.
 $$
 
 *Proof.* By the lemma of *The Moore–Penrose Inverse in an Involutive Algebra*, §*The Four Conditions*, the product $AA^{+}$ is a projection whose range is the column space of $A$, and $A^{+}A$ is a projection whose range is the row space. A projection in the sense of the definition is self-adjoint, so it is the orthogonal projection onto its range. The complements follow from $\operatorname{col}A\oplus\ker A^{*}=\mathbb{C}^{m}$ and $\operatorname{row}A\oplus\ker A=\mathbb{C}^{n}$.
@@ -273,7 +273,7 @@ The Moore–Penrose inverse of a matrix is the unique solution of the four Penro
 | full row rank | $A^{+}=A^{*}(AA^{*})^{-1}$ |
 | singular values | $A=UDV^{*}$, $A^{+}=VD^{+}U^{*}$ |
 | rank one | $(uv^{*})^{+}=vu^{*}/(\lVert u\rVert^{2}\lVert v\rVert^{2})$ |
-| projections | $AA^{+}=\Pi_{\operatorname{col}A}$, $A^{+}A=\Pi_{\operatorname{row}A}$ |
+| projections | $AA^{+}=\mathsf{P}_{\operatorname{col}A}$, $A^{+}A=\mathsf{P}_{\operatorname{row}A}$ |
 | least squares | $A^{+}b$ is the minimum-norm least-squares solution of $Ax=b$ |
 | limit | $A^{+}=\lim_{\epsilon\to0}(A^{*}A+\epsilon I)^{-1}A^{*}$ |
 | continuity | continuous on the full-rank stratum, discontinuous at every rank drop |
@@ -287,7 +287,7 @@ The three statements to carry away are these. The inverse exists for every matri
 | $A$ | a matrix in $M_{m\times n}(\mathbb{C})$ |
 | $A^{*}$ | the conjugate transpose |
 | $A^{+}$ | the Moore–Penrose inverse |
-| $\Pi_{V}$ | the orthogonal projection onto the subspace $V$ |
+| $\mathsf{P}_{V}$ | the orthogonal projection onto the subspace $V$ |
 | $\operatorname{col}A$, $\operatorname{row}A$ | the column space and the row space |
 | $\ker A$, $\ker A^{*}$ | the null space and the left null space |
 | $\operatorname{rk}A$ | the rank |

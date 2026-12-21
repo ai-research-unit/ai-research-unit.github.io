@@ -91,10 +91,10 @@ and it lies along the time-like direction $ie_t$ of the material sector, as the 
 
 ## The State Module and the Spinor Wave Function
 
-The framework's states are spinors in the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$. A position-space treatment requires a spinor **field**,
+The framework's states are spinors in the carrier $\mathbb{B}\tilde Q_{\mathrm{id}}\cong\mathbb{C}^2$. A position-space treatment requires a spinor **field**,
 
 $$
-\tilde{Ξ}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}\tilde\Pi_{\mathrm{id}} \cong \mathbb{C}^2,
+\tilde{Ξ}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}\tilde Q_{\mathrm{id}} \cong \mathbb{C}^2,
 $$
 
 a two-component object defined on the spatial coordinates of the material sector. This is an extension of the framework's quantum formalism, which the companion articles state for a single qubit, and it should be labelled as one: the position dependence is carried by the **argument** of the field, not by the algebra. The algebra acts on the internal two-dimensional index; the argument is external structure that the finite-dimensional algebra does not contain.
@@ -134,17 +134,17 @@ $$
 with $Y_{l,l_z}$ the spherical harmonics. The spin operators satisfy $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$, which is $\frac{1}{4\pi^{2}}\,s\,(s+1)$ with $s=\tfrac12$, and their eigenstates are the idempotents: the projection of the spin along a unit direction $\vec u$ has the two eigenspaces
 
 $$
-\sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde S_{\Psi,k}\,\tilde\Pi_{\mathrm{id}}(\pm\vec u) = \pm\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id}}(\pm\vec u),
+\sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde S_{\Psi,k}\,\tilde Q_{\mathrm{id}}(\pm\vec u) = \pm\frac{1}{4\pi}\,\tilde Q_{\mathrm{id}}(\pm\vec u),
 \qquad
-\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u),
+\tilde Q_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u),
 $$
 
-and for the axis $\vec u=\vec e_z$ the two idempotents $\tilde\Pi_{\mathrm{id}}(\pm \vec e_z)=\tfrac12(e_t\pm i\vec e_z)$ are the spin-up and spin-down states.
+and for the axis $\vec u=\vec e_z$ the two idempotents $\tilde Q_{\mathrm{id}}(\pm \vec e_z)=\tfrac12(e_t\pm i\vec e_z)$ are the spin-up and spin-down states.
 
-The framework's Born rule for the spin factor is the pairing formula. For the observable $\tilde S_{\Psi,k}$ in the pure state $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$,
+The framework's Born rule for the spin factor is the pairing formula. For the observable $\tilde S_{\Psi,k}$ in the pure state $\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$,
 
 $$
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\vec u)\,\tilde S_{\Psi,k}\bigr) = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\vec u)\,\tilde S_{\Psi,k}\bigr) =\frac{1}{4\pi}\vec u_\Phi ,
+2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\vec u)\,\tilde S_{\Psi,k}\bigr) = 2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\vec u)\,\tilde S_{\Psi,k}\bigr) =\frac{1}{4\pi}\vec u_\Phi ,
 $$
 
 which is the standard spin-1/2 expectation value, written as the plain form of $\mathbb{B}_{\Psi}$, read as the plain pairing.
@@ -155,7 +155,7 @@ Separate the field as
 
 $$
 \boxed{\;\tilde{Ξ}_{n l l_z s_z}(r,\theta,\theta_{\mathrm{azm}}) = R_{nl}(r)\,Y_{l,l_z}(\theta,\theta_{\mathrm{azm}})\,\xi_{s_z}\;},
-\qquad \xi_{s_z}\in\mathbb{B}\tilde\Pi_{\mathrm{id}} ,
+\qquad \xi_{s_z}\in\mathbb{B}\tilde Q_{\mathrm{id}} ,
 $$
 
 with $\xi_{s_z}$ a constant spinor. Substituting into the biquaternion Schrödinger equation $i\,\frac{1}{2\pi}\,\partial/\partial r'_t\tilde{Ξ}=H\tilde{Ξ}$ and using the spherical decomposition of the Laplacian,
@@ -197,7 +197,7 @@ $$
 \sum_{l=0}^{n-1}(2l+1)=n^2 ,
 $$
 
-and each carries the two spin values, so the level has degeneracy $2n^2$. The factor of two is the one part of the counting that is algebraic: the module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ on which the spin acts is two-dimensional, and $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$ says that its internal factor is spin-$\tfrac12$. The factor $n^2$ is another matter, and the framework does not account for it; see the section "What the Framework Does Not Supply" below.
+and each carries the two spin values, so the level has degeneracy $2n^2$. The factor of two is the one part of the counting that is algebraic: the module $\mathbb{B}\tilde Q_{\mathrm{id}}$ on which the spin acts is two-dimensional, and $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$ says that its internal factor is spin-$\tfrac12$. The factor $n^2$ is another matter, and the framework does not account for it; see the section "What the Framework Does Not Supply" below.
 
 ### The eigenstates
 
@@ -223,7 +223,7 @@ $$
 \qquad E_1=-\frac{\kappa}{2a_0},
 $$
 
-with $N_{100}^{2}=1/(\pi a_0^{3})$, the normalisation named through its square because a root of a volume is a half power of the base units; the state is a spinor field whose orbital factor is the familiar exponential and whose spin factor is any of the two idempotents $\tilde\Pi_{\mathrm{id}}(\pm \vec e_z)$. A complete eigenstate is the product $R_{nl}Y_{l,l_z}\xi_{s_z}$: the radial factor solves the radial equation, the angular factor is an eigenfunction of $L^2$ and $L_{\mathrm{orb},z}$ in the scalar slot, and the spin factor is an idempotent of the vector slot. The eigenvalue is $E_n$, independent of $l$, $m$ and $m_s$.
+with $N_{100}^{2}=1/(\pi a_0^{3})$, the normalisation named through its square because a root of a volume is a half power of the base units; the state is a spinor field whose orbital factor is the familiar exponential and whose spin factor is any of the two idempotents $\tilde Q_{\mathrm{id}}(\pm \vec e_z)$. A complete eigenstate is the product $R_{nl}Y_{l,l_z}\xi_{s_z}$: the radial factor solves the radial equation, the angular factor is an eigenfunction of $L^2$ and $L_{\mathrm{orb},z}$ in the scalar slot, and the spin factor is an idempotent of the vector slot. The eigenvalue is $E_n$, independent of $l$, $m$ and $m_s$.
 
 ## Correspondence with the Standard Solution
 
@@ -235,9 +235,9 @@ Under the isomorphism $\mathsf{M}_2$ the transcription is transparent. The field
 | Kinetic term $p^2/(2\,m)$ | $-\frac{1}{2\,m}\tilde p^{\,2}=\frac{1}{2\,m}\tilde p\tilde p^{\natural}$ | scalar |
 | $L_{\mathrm{orb},k}$ | $L_{\mathrm{orb},k} e_t$ | scalar |
 | Spin $S_{\imath}=\frac{1}{4\pi}\sigma_{\imath}$ | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ | vector |
-| Wavefunction $\tilde{Ξ}\in L^2(\mathbb{R}^3)\otimes\mathbb{C}^2$ | spinor field $\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}\tilde\Pi_{\mathrm{id}}$ | module |
+| Wavefunction $\tilde{Ξ}\in L^2(\mathbb{R}^3)\otimes\mathbb{C}^2$ | spinor field $\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}\tilde Q_{\mathrm{id}}$ | module |
 | Spectrum $E_n=-\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}}$ | identical | — |
-| Degeneracy $2n^2$ | identical, spin factor from $\dim\mathbb{B}\tilde\Pi_{\mathrm{id}}=2$ | — |
+| Degeneracy $2n^2$ | identical, spin factor from $\dim\mathbb{B}\tilde Q_{\mathrm{id}}=2$ | — |
 
 The spectrum, the eigenfunctions, the quantum numbers and the degeneracies are the standard ones. The biquaternion form is a transcription, and it predicts nothing beyond the standard solution. What it does isolate is three structural facts that the standard notation leaves implicit:
 
@@ -358,7 +358,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -378,7 +378,7 @@ $$
 E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}} = -\frac{\kappa}{2a_0n^2},
 $$
 
-the standard eigenstates $R_{nl}(r)Y_{l,l_z}(\theta,\theta_{\mathrm{azm}})\xi_{s_z}$, and the degeneracy $2n^2$, of which only the factor of two is algebraic, being the dimension of the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ together with $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$.
+the standard eigenstates $R_{nl}(r)Y_{l,l_z}(\theta,\theta_{\mathrm{azm}})\xi_{s_z}$, and the degeneracy $2n^2$, of which only the factor of two is algebraic, being the dimension of the state module $\mathbb{B}\tilde Q_{\mathrm{id}}\cong\mathbb{C}^2$ together with $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$.
 
 The framework's contribution is therefore structural, not spectral. It identifies the kinetic term as a biquaternion-norm object, places the observable in $\mathbb{B}_{\Psi}$ and the generator in $\mathbb{B}_{\Phi}$ along $ie_t$, and separates orbital from spin degrees of freedom by slot. It does not supply the bound-state space, which is not a module over the finite-dimensional algebra; it does not supply a position–momentum pair in $\mathbb{B}_{\Psi}$; and it does not account for the $n^2$ degeneracy, whose $SO(4)$ origin remains an open question in the corpus. The spectrum and eigenstates are the standard ones, and no deviation is predicted. The relativistic case, where the spin couples and the degeneracy is lifted, is left to its own article, whose opening object is now in place: $K_{\mathrm{dc}}$, the element whose eigenvalue is $\kappa_{\mathrm{dc}}$.
 
@@ -407,9 +407,9 @@ The framework's contribution is therefore structural, not spectral. It identifie
 | $L_{\mathrm{orb},k} e_t$, $L^2e_t$ | Orbital operators, scalar slot |
 | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$ | Spin operators, vector slots |
 | $\tilde S_{\Psi,\mathrm{tot},k}=L_{\mathrm{orb},k}+\tilde S_{\Psi,k}$ | Total angular momentum (needed only relativistically) |
-| $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ | State module of spinors $\tilde{Ξ}$ |
-| $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ | Spin eigenstates (idempotents) |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
+| $\mathbb{B}\tilde Q_{\mathrm{id}}\cong\mathbb{C}^2$ | State module of spinors $\tilde{Ξ}$ |
+| $\tilde Q_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ | Spin eigenstates (idempotents) |
+| $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 | $E_n=-\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}}$ | Bound-state spectrum, $n=n_r+l+1$ |
 
 ## Further Reading

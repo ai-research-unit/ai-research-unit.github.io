@@ -4,7 +4,7 @@
 
 This article studies the discrete Fourier transform of a reduced biquaternion-valued signal. The transform is defined by an algebra-valued kernel built from an algebra element whose square is $-1$; because the idempotents commute with every element and the multiplication is commutative, the transform splits into the pair of the ordinary complex discrete transforms of the two idempotent coordinates. The article records the kernel, the transform pair, the factorization, the convolution theorem, the vanishing-norm issue, and the two-dimensional and higher-dimensional transforms. The treatment is purely mathematical.
 
-Throughout the element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, the idempotent coordinates are $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, and $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ with $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. A signal of length $N$ is a map $f:\{0,1,\dots,N-1\}\to\mathbb{B}_{\mathrm{red}}$.
+Throughout the element is $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t = q_t + iq'_t$, $Q_r = q_r + iq'_r$, the idempotent coordinates are $Q_+ = Q_t - iQ_r$, $Q_- = Q_t + iQ_r$, and $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ with $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. A signal of length $N$ is a map $f:\{0,1,\dots,N-1\}\to\mathbb{B}_{\mathrm{red}}$.
 
 ## The Fourier Kernel
 
@@ -20,9 +20,9 @@ $$
 i,\quad -i,\quad \vec u_{\mathrm r},\quad -\vec u_{\mathrm r}
 \;},
 $$
-that is the elements with coordinates $Q_{\mathrm{id},+},Q_{\mathrm{id},-}\in\{i,-i\}$; the kernel with the choice $\rho=i$ is the complex kernel $W_{N}(n,m)=e^{-2\pi i nm/N}$ read in the algebra, and with $\rho=-\vec u_{\mathrm r}$ it is the same with $-\vec u_{\mathrm r}$ in place of $i$. In either case $W_{N}(n,m)=w_{1}^{nm}\Pi_{\mathrm{id},+}+w_{2}^{nm}\Pi_{\mathrm{id},-}$ with $w_{1},w_{2}$ the two $N$-th roots of unity determined by the chosen root; for the choice $\rho=i$ the two idempotent coordinates of the kernel are equal, while for $\rho=-\vec u_{\mathrm r}$ they are conjugate.
+that is the elements with coordinates $Q_+,Q_-\in\{i,-i\}$; the kernel with the choice $\rho=i$ is the complex kernel $W_{N}(n,m)=e^{-2\pi i nm/N}$ read in the algebra, and with $\rho=-\vec u_{\mathrm r}$ it is the same with $-\vec u_{\mathrm r}$ in place of $i$. In either case $W_{N}(n,m)=w_{1}^{nm}\Pi_{\mathrm{id},++}+w_{2}^{nm}\Pi_{\mathrm{id},--}$ with $w_{1},w_{2}$ the two $N$-th roots of unity determined by the chosen root; for the choice $\rho=i$ the two idempotent coordinates of the kernel are equal, while for $\rho=-\vec u_{\mathrm r}$ they are conjugate.
 
-*Proof.* An element $\rho=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ has $\rho^{2}=Q_{\mathrm{id},+}^{2}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}^{2}\Pi_{\mathrm{id},-}$, so $\rho^{2}=-1$ exactly when $Q_{\mathrm{id},+}^{2}=Q_{\mathrm{id},-}^{2}=-1$, that is $Q_{\mathrm{id},+},Q_{\mathrm{id},-}=\pm i$, four elements; the exponential $\exp(-2\pi\rho nm/N)$ acts coefficientwise, $e^{-2\pi Q_{\mathrm{id},+} nm/N}\Pi_{\mathrm{id},+}+e^{-2\pi Q_{\mathrm{id},-} nm/N}\Pi_{\mathrm{id},-}$, which is the displayed pair, and the choice $\rho=i$ has $Q_{\mathrm{id},+}=Q_{\mathrm{id},-}=i$ while $\rho=-\vec u_{\mathrm r}$ has $Q_{\mathrm{id},+}=i$, $Q_{\mathrm{id},-}=-i$.
+*Proof.* An element $\rho=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ has $\rho^{2}=Q_+^{2}\Pi_{\mathrm{id},++}+Q_-^{2}\Pi_{\mathrm{id},--}$, so $\rho^{2}=-1$ exactly when $Q_+^{2}=Q_-^{2}=-1$, that is $Q_+,Q_-=\pm i$, four elements; the exponential $\exp(-2\pi\rho nm/N)$ acts coefficientwise, $e^{-2\pi Q_+ nm/N}\Pi_{\mathrm{id},++}+e^{-2\pi Q_- nm/N}\Pi_{\mathrm{id},--}$, which is the displayed pair, and the choice $\rho=i$ has $Q_+=Q_-=i$ while $\rho=-\vec u_{\mathrm r}$ has $Q_+=i$, $Q_-=-i$.
 
 ## The Discrete Transform Pair
 
@@ -48,9 +48,9 @@ valid for **every** signal. The two formulas are the ordinary discrete transform
 
 ## Factorization into Two Complex Fourier Transforms
 
-**Theorem (the factorization).** Writing the signal as $f(n)=g_{1}(n)\Pi_{\mathrm{id},+}+g_{2}(n)\Pi_{\mathrm{id},-}$, the transform is
+**Theorem (the factorization).** Writing the signal as $f(n)=g_{1}(n)\Pi_{\mathrm{id},++}+g_{2}(n)\Pi_{\mathrm{id},--}$, the transform is
 $$
-(\mathcal F f)(m)=(\mathcal F g_{1})(m)\,\Pi_{\mathrm{id},+}+(\mathcal F g_{2})(m)\,\Pi_{\mathrm{id},-},
+(\mathcal F f)(m)=(\mathcal F g_{1})(m)\,\Pi_{\mathrm{id},++}+(\mathcal F g_{2})(m)\,\Pi_{\mathrm{id},--},
 $$
 where $\mathcal F g_{1}$ and $\mathcal F g_{2}$ are the ordinary complex discrete Fourier transforms of the two coordinate signals. Thus the reduced biquaternion transform is the pair of the two complex transforms, and it factorizes into exactly two complex transforms, one per idempotent.
 
@@ -74,7 +74,7 @@ and the convolution splits in the idempotent coordinates into the two ordinary c
 
 *Proof.* The index-shift computation is the standard one and uses only the commutativity of the algebra and the identity $W_{N}(n,m)=W_{N}(n-r,m)W_{N}(r,m)$, which holds because the kernel factors through the addition in the exponent; the coordinate statement follows from the factorization of the transform.
 
-**Corollary (the cyclic convolution and the two coordinates).** The cyclic convolution is the componentwise cyclic convolution, $(f*h)= (g_{1}*h_{1})\Pi_{\mathrm{id},+}+(g_{2}*h_{2})\Pi_{\mathrm{id},-}$; the convolution of two signals is again a signal, and no zero-divisor obstruction appears in the convolution theorem itself.
+**Corollary (the cyclic convolution and the two coordinates).** The cyclic convolution is the componentwise cyclic convolution, $(f*h)= (g_{1}*h_{1})\Pi_{\mathrm{id},++}+(g_{2}*h_{2})\Pi_{\mathrm{id},--}$; the convolution of two signals is again a signal, and no zero-divisor obstruction appears in the convolution theorem itself.
 
 *Proof.* In each coordinate the classical cyclic convolution theorem holds, and the two coordinates are carried by the idempotents.
 
@@ -125,7 +125,7 @@ The discrete Fourier transform of a reduced biquaternion signal is defined by th
 | $f*h$ | Cyclic convolution |
 | $\mathcal F(f*h)=\mathcal F f\,\mathcal F h$ | Convolution theorem |
 | $g_{1},g_{2}$ | The two coordinate signals |
-| $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | Idempotents |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$ | Idempotents |
 
 ## Further Reading
 

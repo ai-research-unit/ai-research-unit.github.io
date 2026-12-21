@@ -52,10 +52,12 @@ $$
 so that the states form the **Bloch ball**; the pure states are its boundary sphere. A pure state is an idempotent,
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}\left(e_t \pm i\,\vec u\right), \qquad |\vec u| = 1, \qquad \tilde\Pi_{\mathrm{id},\pm}^2 = \tilde\Pi_{\mathrm{id},\pm} ,
+\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}\left(e_t + i\,\vec u\right), \qquad |\vec u| = 1, \qquad \tilde\Pi_{\mathrm{id},++}^2 = \tilde\Pi_{\mathrm{id},++} ,
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}\left(e_t - i\,\vec u\right), \qquad |\vec u| = 1, \qquad \tilde\Pi_{\mathrm{id},--}^2 = \tilde\Pi_{\mathrm{id},--} ,
 $$
 
-and conversely every idempotent of $\mathbb{B}_{\Psi}$ has this form. The complementary idempotents are orthogonal and complete, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-} = 0$ and $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$.
+and conversely every idempotent of $\mathbb{B}_{\Psi}$ has this form. The complementary idempotents are orthogonal and complete, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--} = 0$ and $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = e_t$.
 
 ### The Biquaternion Norm of a State
 
@@ -112,17 +114,17 @@ so it is invertible and its logarithm exists. A **pure** state has $\langle\tild
 The logarithm of a state is evaluated with the idempotents. Writing $\vec u_s = \vec s_{\Psi}/|\vec s_{\Psi}|$ for a state with $\vec s_{\Psi} \neq 0$, the spectral decomposition of the state in its own basis is
 
 $$
-\tilde{Ϛ}_{\Psi} = \eta_{+}\, \tilde\Pi_{\mathrm{id},+}(\vec u_s) + \eta_{-}\, \tilde\Pi_{\mathrm{id},-}(\vec u_s), \qquad
+\tilde{Ϛ}_{\Psi} = \eta_{+}\, \tilde\Pi_{\mathrm{id},++}(\vec u_s) + \eta_{-}\, \tilde\Pi_{\mathrm{id},--}(\vec u_s), \qquad
 \eta_{\pm} = \tfrac{1}{2}\left(1 \pm |\vec s_{\Psi}|\right),
 $$
 
 as one verifies directly from the definitions of the idempotents. The eigenvalues $\eta_{\pm}$ are the classical probabilities of the two pointer outcomes in the eigenbasis, they are non-negative for $|\vec s_{\Psi}| \le 1$, and they sum to one. The functional calculus of the algebra then gives
 
 $$
-\log\tilde{Ϛ}_{\Psi} = \left(\log\eta_{+}\right)\tilde\Pi_{\mathrm{id},+}(\vec u_s) + \left(\log\eta_{-}\right)\tilde\Pi_{\mathrm{id},-}(\vec u_s),
+\log\tilde{Ϛ}_{\Psi} = \left(\log\eta_{+}\right)\tilde\Pi_{\mathrm{id},++}(\vec u_s) + \left(\log\eta_{-}\right)\tilde\Pi_{\mathrm{id},--}(\vec u_s),
 $$
 
-which is the principal branch on the positive part of $\mathbb{B}_{\Psi}$; on the general algebra the logarithm is multivalued, and positivity of the state removes the ambiguity by fixing the branch. Multiplying and taking the scalar part, using $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}) = \tfrac{1}{2}$, gives $\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = \tfrac{1}{2}(\eta_{+}\log\eta_{+} + \eta_{-}\log\eta_{-})$, and therefore
+which is the principal branch on the positive part of $\mathbb{B}_{\Psi}$; on the general algebra the logarithm is multivalued, and positivity of the state removes the ambiguity by fixing the branch. Multiplying and taking the scalar part, using $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}) = \tfrac{1}{2},\quad \mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}) = \tfrac{1}{2}$, gives $\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = \tfrac{1}{2}(\eta_{+}\log\eta_{+} + \eta_{-}\log\eta_{-})$, and therefore
 
 $$
 \mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}\right)
@@ -138,7 +140,7 @@ $$
 
 with the boundary values $h(0) = \ln 2$ and $h(1) = 0$.
 
-The evaluation is stable under the same computation in the full algebra. For the interior state obtained by superposing two orthogonal pure states with equal weight, $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}\left(\tilde\Pi_{\mathrm{id},+}(\vec e_x) + \tilde\Pi_{\mathrm{id},+}(\vec e_y)\right)$, one has $\vec s_{\Psi} = \tfrac{1}{2}(\vec e_x + \vec e_y)$, $|\vec s_{\Psi}| = 1/\sqrt{2}$, and the two routes agree:
+The evaluation is stable under the same computation in the full algebra. For the interior state obtained by superposing two orthogonal pure states with equal weight, $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}\left(\tilde\Pi_{\mathrm{id},++}(\vec e_x) + \tilde\Pi_{\mathrm{id},++}(\vec e_y)\right)$, one has $\vec s_{\Psi} = \tfrac{1}{2}(\vec e_x + \vec e_y)$, $|\vec s_{\Psi}| = 1/\sqrt{2}$, and the two routes agree:
 
 $$
 \mathcal{S} = -2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}\right) = 0.4164955307\ldots,
@@ -220,10 +222,10 @@ subject to four conditions, each of which has an operational interpretation.
 - **Preservation of the scalar part.** $2\,\mathrm{Sc}(Ξ(\tilde{Ϛ}_{\Psi})) = 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, so that a state is sent to a state. Equivalently the dual map fixes the identity, $Ξ^{*}(e_t) = e_t$.
 - **Idempotency and unitality.** $Ξ \circ Ξ = Ξ$ and $Ξ(e_t) = e_t$. The first says that coarse-graining twice is coarse-graining once: once a distinction has been discarded, it cannot be discarded again. The second says that the maximally mixed state is already as coarse as the description can be, so it is fixed.
 
-A linear, completely positive, idempotent, unital map that preserves the scalar part is a **conditional expectation**: it projects the state space onto the states of a commutative subalgebra, the subalgebra of the quantities the description retains. For a single qubit the commutative subalgebras of $\mathbb{B}$ are two-dimensional, generated by a pair of orthogonal idempotents, and the conditional expectation onto the subalgebra generated by $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ is the fully dephasing map
+A linear, completely positive, idempotent, unital map that preserves the scalar part is a **conditional expectation**: it projects the state space onto the states of a commutative subalgebra, the subalgebra of the quantities the description retains. For a single qubit the commutative subalgebras of $\mathbb{B}$ are two-dimensional, generated by a pair of orthogonal idempotents, and the conditional expectation onto the subalgebra generated by $\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)$ is the fully dephasing map
 
 $$
-Ξ_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},+}(\vec u)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},+}(\vec u) + \tilde\Pi_{\mathrm{id},-}(\vec u)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},-}(\vec u) .
+Ξ_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},++}(\vec u)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},++}(\vec u) + \tilde\Pi_{\mathrm{id},--}(\vec u)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},--}(\vec u) .
 $$
 
 This is the map of the companion article *Decoherence as Idempotent Projection* at $p = 1$. On the Bloch vector it acts by
@@ -394,7 +396,7 @@ The dephasing rate makes the statement quantitative: the fine-grained value $\ma
 There is one further relation between the fine and coarse interpretations, and it explains why the fine-grained value is the right reference. A **preparation** of a state is an ensemble of pure states with weights,
 
 $$
-\tilde{Ϛ}_{\Psi} = \sum_a w_a\, \tilde\Pi_{\mathrm{id}}(\vec u_a), \qquad w_a \ge 0, \quad \sum_a w_a = 1 ,
+\tilde{Ϛ}_{\Psi} = \sum_a w_a\, \tilde Q_{\mathrm{id}}(\vec u_a), \qquad w_a \ge 0, \quad \sum_a w_a = 1 ,
 $$
 
 so that $\vec s_{\Psi} = \sum_a w_a \vec u_a$. The Shannon entropy of the preparation is $H(w) = -\sum_a w_a\log w_a$. The standard theorem on ensembles with a common density matrix states that
@@ -403,7 +405,7 @@ $$
 \mathcal{S}(\tilde{Ϛ}_{\Psi}) \le H(w) ,
 $$
 
-with equality exactly for the spectral ensemble, whose states are the two idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u_s)$ with weights $\eta_{\pm}$. The fine-grained entropy is therefore the **minimum over preparations** — the least coarse description the state admits. A partition of the pure-state sphere into basis operators is one preparation among many; merging basis operators lowers $H$ but changes the mean state, so the comparison is not between $H$ and the entropy of the *same* state. The invariant entropy of the state is the infimum, and the coarse-grained entropies are the values above it.
+with equality exactly for the spectral ensemble, whose states are the two idempotents $\tilde\Pi_{\mathrm{id},++}(\vec u_s),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_s)$ with weights $\eta_{\pm}$. The fine-grained entropy is therefore the **minimum over preparations** — the least coarse description the state admits. A partition of the pure-state sphere into basis operators is one preparation among many; merging basis operators lowers $H$ but changes the mean state, so the comparison is not between $H$ and the entropy of the *same* state. The invariant entropy of the state is the infimum, and the coarse-grained entropies are the values above it.
 
 The identity is verified on the three-point ensemble
 
@@ -435,7 +437,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -474,19 +476,19 @@ The fine-grained value is also the minimum over all preparations of the state, $
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Central scalar imaginary, $i^2 = -1$ |
 | $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ | State of the informational sector, Bloch vector $\vec s_{\Psi}$ |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}(e_t \pm i\vec u)$ | Idempotent (pure state, rank one) |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}(e_t + i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}(e_t - i\vec u)$ | Idempotent (pure state, rank one) |
 | $\eta_{\pm} = \tfrac{1}{2}(1\pm\lvert\vec s_{\Psi}\rvert)$ | Eigenvalues (pointer probabilities) of the state |
 | $2\,\mathrm{Sc}(\tilde{Q})$, $2\,\mathrm{Sc}(e_t)=2$ | Doubled scalar part |
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath} Q_{\imath}^2$ | Biquaternion norm |
 | $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac{1}{4}(1-\lvert\vec s_{\Psi}\rvert^2)e_t$ | Biquaternion norm of a state |
 | $\tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac{1}{4}(\lvert\vec s_{\Psi}\rvert^2-1)e_t$ | Deviation from idempotency (mixedness) |
 | $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac{1}{2}(1+\lvert\vec s_{\Psi}\rvert^2)$ | Purity |
-| $\log\tilde{Ϛ}_{\Psi} = (\log\eta_{+})\tilde\Pi_{\mathrm{id},+}(\vec u_s) + (\log\eta_{-})\tilde\Pi_{\mathrm{id},-}(\vec u_s)$ | Logarithm of a state, $\lvert\vec s_{\Psi}\rvert<1$ |
+| $\log\tilde{Ϛ}_{\Psi} = (\log\eta_{+})\tilde\Pi_{\mathrm{id},++}(\vec u_s) + (\log\eta_{-})\tilde\Pi_{\mathrm{id},--}(\vec u_s)$ | Logarithm of a state, $\lvert\vec s_{\Psi}\rvert<1$ |
 | $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(\lvert\vec s_{\Psi}\rvert)$ | Biquaternion entropy functional |
 | $h(x) = -\tfrac{1+x}{2}\log\tfrac{1+x}{2} - \tfrac{1-x}{2}\log\tfrac{1-x}{2}$ | Binary entropy function |
 | $\mathcal{S} = h\!\left(\sqrt{1-4\,\mathrm{Sc}\,\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}\right)$ | Entropy as a function of the biquaternion norm |
 | $Ξ$ | Coarse-graining (conditional expectation) |
-| $Ξ_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-}$ | Pointer coarse-graining along $\vec u$ |
+| $Ξ_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},--}$ | Pointer coarse-graining along $\vec u$ |
 | $\vec s_{\Psi}\mapsto(\vec u\cdot\vec s_{\Psi})\vec u$ | Action of the pointer coarse-graining |
 | $\mathcal{S}_{\mathrm{cg}}[\tilde{Ϛ}_{\Psi};Ξ] = \mathcal{S}(Ξ(\tilde{Ϛ}_{\Psi}))$ | Coarse-grained entropy |
 | $\mathcal{S}_{\mathrm{cg}} = h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$ | Coarse-grained entropy, pointer basis |

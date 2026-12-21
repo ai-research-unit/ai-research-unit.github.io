@@ -24,7 +24,7 @@ so the two modes coincide. The element is $i p_0e_t$, a scaled copy of the unipo
 
 **The physical name is the rest frame.** A four-momentum at rest has no spatial part, so its only datum is the energy $p_0$, free along the line. The line is not a point because energy is not fixed; each $p_0$ gives a rest frame, and $p_0>0$ and $p_0<0$ are the two orientations. The mass shell meets the line in the two points $\pm im e_t$.
 
-**What is absent.** The full complex stratum $\Sigma_{10}$ has a second face, the Jordan stratum of elements $c(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}$ a non-zero complex nilpotent. That face lies on no real slice: a real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, which vanishes only when $\vec p=0$, and with $\vec p=0$ there is no nilpotent part. The exceptional point of the regime is therefore a property of the complexified algebra, not of a four-momentum.
+**What is absent.** The full complex stratum $\Sigma_{10}$ has a second face, the Jordan stratum of elements $c(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}$ a non-zero complex nilpotent. That face lies on no real slice: a real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, which vanishes only when $\vec p=0$, and with $\vec p=0$ there is no nilpotent part. The exceptional point of the regime is therefore a property of the complexified algebra, not of a four-momentum.
 
 ## The Source Table
 
@@ -90,7 +90,7 @@ The line contains rest frames of both energy signs; the cell does not select a d
 | $i p_0e_t$ | a rest-frame four-momentum |
 | $N=-p_0^{2}$ | the norm on the line |
 | $B^{2}=0$ | the vanishing momentum squared |
-| $\vec\Pi_{\mathrm{nil}}$ | a complex nilpotent, absent from the material slice |
+| $\vec Q_{\mathrm{nil}}$ | a complex nilpotent, absent from the material slice |
 
 ## Further Reading
 

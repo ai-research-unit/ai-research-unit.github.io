@@ -24,7 +24,7 @@ $$
 
 ### 1. A width needs an imaginary part
 
-For a carrier of mass $M$ the propagator is $\Delta(s)=1/(s-M^{2}+\Pi(s))$. A stable carrier has $\mathrm{Im}\,\Pi=0$ below threshold and a spectral line $\delta(s-M^{2})$. An unstable carrier has $\Pi(M^{2})=M^{2}-iM\Gamma$ and a Breit–Wigner of width $\Gamma$.
+For a carrier of mass $M$ the propagator is $\Delta(s)=1/(s-M^{2}+\Sigma(s))$. A stable carrier has $\mathrm{Im}\,\Sigma=0$ below threshold and a spectral line $\delta(s-M^{2})$. An unstable carrier has $\Sigma(M^{2})=M^{2}-iM\Gamma$ and a Breit–Wigner of width $\Gamma$.
 
 ### 2. A vertex supplies the imaginary part
 

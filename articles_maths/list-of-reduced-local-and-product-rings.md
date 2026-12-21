@@ -25,7 +25,7 @@ The word semisimple is used in the sense of *Simple and Semisimple Modules*: a r
 
 | Ring | Decomposition | Idempotents | Introduced in |
 |---|---|---|---|
-| $\mathbb{C}_{\mathrm{spl}}$ | $\mathbb{R} \times \mathbb{R}$, via $j \mapsto (1, -1)$ | $\Pi_{1,2} = \tfrac12(1 \pm j)$ | *Split-Complex Algebra* |
+| $\mathbb{C}_{\mathrm{spl}}$ | $\mathbb{R} \times \mathbb{R}$, via $j \mapsto (1, -1)$ | $\Pi_{\mathrm{id},++} = \tfrac12(1 + j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1 - j)$ | *Split-Complex Algebra* |
 | $\mathbb{R} \times \mathbb{R}$ | the product itself | $(1,0)$ and $(0,1)$ | *Examples of Rings and Fields* |
 | $\mathbb{C} \times \mathbb{C}$ | the product itself | $(1,0)$ and $(0,1)$ | *Examples of Rings and Fields* |
 | $\mathbb{Z}/6\mathbb{Z}$ | $\mathbb{F}_2 \times \mathbb{F}_3$ | four idempotents | *Modular Arithmetic and the Ring of Residues* |
@@ -105,7 +105,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 |---|---|
 | $\mathbb{C}_{\mathrm{spl}}$ | The split-complex numbers, $\mathbb{R}[j]/(j^2-1) \cong \mathbb{R}\times\mathbb{R}$ |
 | $\mathbb{C}_{\mathrm{dln}}$ | The dual numbers, $\mathbb{R}[\varepsilon]/(\varepsilon^2)$ |
-| $\Pi_{1,2}$ | The idempotents $\tfrac12(1 \pm j)$ of $\mathbb{C}_{\mathrm{spl}}$ |
+| $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ | The idempotents $\tfrac12(1 \pm j)$ of $\mathbb{C}_{\mathrm{spl}}$ |
 | $\mathrm{M}$ | The maximal ideal of a local ring |
 | $\mathbb{Z}/n\mathbb{Z}$, $\mathbb{F}_p$ | Residue ring, prime field |
 | $k[x]/(x^n)$, $\mathbb{F}_2[C_2]$ | Truncated polynomial ring, a local group ring |

@@ -52,12 +52,14 @@ $$
 
 **Proposition (spectral form).** Every state has a spectral resolution
 $$
-\tilde\rho=p_+\widetilde\Pi_{\mathrm{id},+} +p_-\widetilde\Pi_{\mathrm{id},-},
+\tilde\rho=p_+\widetilde\Pi_{\mathrm{id},++} +p_-\widetilde\Pi_{\mathrm{id},--},
 \qquad p_\pm=\frac{1\pm|\vec r|}{2}\ge0,\quad p_++p_-=1,
 $$
 where, for $\vec r\ne0$,
 $$
-\widetilde\Pi_{\mathrm{id},\pm}=\frac12\left(e_t\pm i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
+\widetilde\Pi_{\mathrm{id},++}=\frac12\left(e_t+ i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
+,\qquad 
+\widetilde\Pi_{\mathrm{id},--}=\frac12\left(e_t- i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
 $$
 are orthogonal rank-one Hermitian idempotents. The state is pure exactly when $|\vec r|=1$, in which case $\tilde\rho$ is a rank-one idempotent; it is maximally mixed exactly when $\vec r=0$, in which case $\tilde\rho=e_t/2$.
 
@@ -128,7 +130,7 @@ $$
 $$
 by operator convexity of $x\mapsto x\log x$ on the positive cone; the resulting inequality says precisely that $S$ is concave. Equality in the strict case requires the two states to commute and have the same spectral projectors on the support.
 
-**Proposition (diagonal specialization).** If $\tilde\rho=p\widetilde\Pi_{\mathrm{id},+} +(1-p)\widetilde\Pi_{\mathrm{id},-}$ is diagonal in a Peirce basis, then
+**Proposition (diagonal specialization).** If $\tilde\rho=p\widetilde\Pi_{\mathrm{id},++} +(1-p)\widetilde\Pi_{\mathrm{id},--}$ is diagonal in a Peirce basis, then
 $$
 S(\tilde\rho)=H_{\mathrm{nat}}(p,1-p)=h_{\mathrm{nat}}(p)
 $$

@@ -212,8 +212,8 @@ the object and nothing else.
 **The value is the helicity in the aligned frame, and that is derived.** At $\nu_m=0$ a plane wave of the $R$ member
 satisfies $\tilde\nabla_\Phi\tilde\Xi_R=2\pi i\tilde\Upsilon_\Phi\tilde\Xi_R=0$. On the light cone with
 $\vec\nu_\Phi\parallel\vec e_z$ the wave-number element is proportional to a frame idempotent,
-$\tilde\Upsilon_\Phi=2i\nu_t'\tilde\Pi_{\mathrm{id},-}$, so the equation is $\tilde\Pi_{\mathrm{id},-}\tilde\Xi_R=0$,
-whose kernel is the right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$ — a two-component carrier of definite value. The
+$\tilde\Upsilon_\Phi=2i\nu_t'\tilde\Pi_{\mathrm{id},--}$, so the equation is $\tilde\Pi_{\mathrm{id},--}\tilde\Xi_R=0$,
+whose kernel is the right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ — a two-component carrier of definite value. The
 coincidence of value with helicity is therefore a computation and not an assumption, and it holds for one plane wave in
 one frame: a superposition carries modes of different momenta, no single axis is aligned with all of them, and the two
 components of a general massless field then have no definite value.

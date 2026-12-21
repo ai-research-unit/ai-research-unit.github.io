@@ -16,7 +16,7 @@ This article treats the complementary case $\langle\tilde Q\rangle_{\natural}=0$
 
 The article states why the modulus and the four factors fail (§*The Vanishing of the Modulus*), records the surviving pair (§*The Two-Factor Decomposition*), computes the two factors in closed form (§*The Hermitian Factor*, §*The Partial-Isometry Factor*), describes the two sectors of the null cone (§*The Two Sectors*), and gives four worked examples. The general pair, its uniqueness and the continuity of its Hermitian factor are established in *The Polar Decomposition of a Biquaternion* and are cited, not proved again.
 
-The conventions and the symbols are those of *Algebra and Element Conventions*, *Regularity and Non-Regularity in the Biquaternion Algebra* and *Comparison of the Four Products, Their Forms and Their Halves*; the symbols are collected in §*Summary of Notation*. The product is the plain product and the conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$.
+The conventions and the symbols are those of *Algebra and Element Conventions*, *Introduction to the Four Strata of Regularity and Radiality* and *Comparison of the Four Products, Their Forms and Their Halves*; the symbols are collected in §*Summary of Notation*. The product is the plain product and the conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$.
 
 ## The Vanishing of the Modulus
 
@@ -48,7 +48,7 @@ $$
 \mathcal N=\{\tilde Q:\langle\tilde Q\rangle_{\natural}=0\},
 $$
 
-one complex equation, hence two real equations, of real codimension two (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*).
+one complex equation, hence two real equations, of real codimension two (*Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*).
 
 ## The Two-Factor Decomposition
 
@@ -164,7 +164,7 @@ $$
 \Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$
 
-It is *The Non-Regular Radial Stratum: Scaled Idempotent Elements*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
+It is *The Non-Regular Radial Stratum: Scaled Idempotent Elements*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde Q_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
 
 ### The stratum $\Sigma_{00}$
 

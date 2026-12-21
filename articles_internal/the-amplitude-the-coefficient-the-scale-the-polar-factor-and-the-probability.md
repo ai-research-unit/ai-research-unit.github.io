@@ -116,7 +116,7 @@ $$
 
 Unitarity is the statement that the amplitude carries only phase.
 
-**The truncated case.** When probability leaves the one-mode sector the element is $\tilde{\mathcal S}_{\Psi}=\tilde\Pi_{\mathrm{id},+}+a\,\tilde\Pi_{\mathrm{id},-}$ with $0<a<1$, the amplitude is $\tilde A_{\Phi}=\tilde\Pi_{\mathrm{id},+}+a\,\tilde\Pi_{\mathrm{id},-}$, and the lost probability is $1-a^{2}$. At $a=0.6$ the amplitude keeps $a^{2}=0.36$ of the weight and loses $0.64$. The amplitude multiplies the state; the probability is its square.
+**The truncated case.** When probability leaves the one-mode sector the element is $\tilde{\mathcal S}_{\Psi}=\tilde\Pi_{\mathrm{id},++}+a\,\tilde\Pi_{\mathrm{id},--}$ with $0<a<1$, the amplitude is $\tilde A_{\Phi}=\tilde\Pi_{\mathrm{id},++}+a\,\tilde\Pi_{\mathrm{id},--}$, and the lost probability is $1-a^{2}$. At $a=0.6$ the amplitude keeps $a^{2}=0.36$ of the weight and loses $0.64$. The amplitude multiplies the state; the probability is its square.
 
 **The clearest case.** The resonance pole carries $\tilde A_{\Phi}=\exp\!\left(-\frac{\Gamma t}{2\frac{1}{2\pi}}\right)$. The amplitude halves the exponent and the probability does not: the square is $\exp\!\left(-\frac{\Gamma t}{\frac{1}{2\pi}}\right)$. A reader who takes the amplitude for the probability doubles the lifetime. This is the smallest example in which the two readings differ by a factor of two in an exponent and not in a coefficient.
 
@@ -199,7 +199,7 @@ An object that is invariant under the largest compact group is not the same obje
 - The coefficient squares to the measure: $\frac{1}{4\pi E_{\vec p}}$ against $d^{3}p$, and the wave-number display is the same object to a relative $1.4\times10^{-16}$.
 - The scale squares to the density, $\rho_{\mathrm{num}}=\varrho^{2}$, and the action is even in the scale, so $\varrho>0$ is a convention of the word.
 - The polar factor keeps the norm, $H(\tilde Q_H)=H(\tilde Q)$ and $N(\tilde Q_H)=\lvert N(\tilde Q)\rvert$, and for a star-unitary element it is the identity.
-- The transition amplitude is an element, and the probability is its Born pairing, $2\,\mathrm{Sc}(\tilde\Pi\tilde{\mathcal S}\tilde{Ϛ}\tilde{\mathcal S}^{*})$, checked at $0.141044665$ and $0.643582134$.
+- The transition amplitude is an element, and the probability is its Born pairing, $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde{\mathcal S}\tilde{Ϛ}\tilde{\mathcal S}^{*})$, checked at $0.141044665$ and $0.643582134$.
 - The four traps cost a factor each: the measure, $\sqrt{\frac{1}{2\pi}}$ for the conversion, $a^{2}$ for the truncation, and $\varrho^{2}$ for the density.
 
 ## Summary of Notation

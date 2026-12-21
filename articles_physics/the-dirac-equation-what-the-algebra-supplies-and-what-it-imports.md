@@ -95,7 +95,7 @@ The Dirac equation's operator, pair, mass-term shape, solutions and minimal coup
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | the field, one element of $\mathbb{B}$, split by the frame's third direction |
 | $\nu_m=m$ | the mass wave number, the reciprocal of the Compton wavelength |
 | $\tilde{\mathcal P}\tilde{\mathcal P}^{\natural}=-\nu_m^{2}$ | the mass shell |
-| $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, where the two values are read |
+| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | the two minimal left ideals, where the two values are read |
 | $g=2$ | the tree-level gyromagnetic factor |
 | $a=(g-2)/2$ | the anomalous moment, outside the classical equation |
 

@@ -4,7 +4,7 @@
 
 The split-complex ring is the product of two copies of its base, and its spectrum is therefore a set of two points. This article reads the algebra through that set: the two characters, which are the two idempotent coordinates; the spectrum with its topology; the étale structure of rank two that makes the algebra a product and not a field; the exchange of the two points, which is the only automorphism; and the form the Galois correspondence takes when the base is not extended but split.
 
-The algebra is $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^2=1$, with $\Pi_\pm=\tfrac12(1\pm j)$ and the idempotent coordinates $Q_{\mathrm{id},\pm}=q\pm q'$. The algebra and the idempotents are *Split-Complex Algebra* and *Square Roots of One and the Idempotents of the Split-Complex Algebra*; the involution is *The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space*; the ideals are *Ideals and Peirce Decomposition of the Split-Complex Algebra*. The comparison throughout is with *Galois Theory of $\mathbb{C}/\mathbb{R}$*, of which this article is the split counterpart.
+The algebra is $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^2=1$, with $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ and the idempotent coordinates $Q_{\pm}=q\pm q'$. The algebra and the idempotents are *Split-Complex Algebra* and *Square Roots of One and the Idempotents of the Split-Complex Algebra*; the involution is *The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space*; the ideals are *Ideals and Peirce Decomposition of the Split-Complex Algebra*. The comparison throughout is with *Galois Theory of $\mathbb{C}/\mathbb{R}$*, of which this article is the split counterpart.
 
 ## The Characters
 
@@ -16,9 +16,9 @@ $$
 \digamma_{\mathrm{map},+} : Q=q+jq'\mapsto q+q' , \qquad \digamma_{\mathrm{map},-} : Q=q+jq'\mapsto q-q' ,
 $$
 
-with kernels $\ker\digamma_{\mathrm{map},\pm}=\mathbb{R}\Pi_\mp$.
+with kernels $\ker\digamma_{\mathrm{map},\pm}=\mathbb{R}\Pi_{\mathrm{id},--},\Pi_{\mathrm{id},++}$.
 
-**Proof.** A character fixes $\mathbb{R}$ and sends $j$ to an element $\xi$ with $\xi^2=1$, hence to $\xi=\pm1$. For $\xi=1$ the value on $Q$ is $q+q'$ and for $\xi=-1$ it is $q-q'$; each is additive, multiplicative and unital, since $(q+q')(c+c')$ and $(q-q')(c-c')$ are the two coordinates of the product. The kernel of $\digamma_{\mathrm{map},+}$ is the set $q'=-q$, that is $\mathbb{R}\Pi_-$, and the kernel of $\digamma_{\mathrm{map},-}$ is $\mathbb{R}\Pi_+$.
+**Proof.** A character fixes $\mathbb{R}$ and sends $j$ to an element $\xi$ with $\xi^2=1$, hence to $\xi=\pm1$. For $\xi=1$ the value on $Q$ is $q+q'$ and for $\xi=-1$ it is $q-q'$; each is additive, multiplicative and unital, since $(q+q')(c+c')$ and $(q-q')(c-c')$ are the two coordinates of the product. The kernel of $\digamma_{\mathrm{map},+}$ is the set $q'=-q$, that is $\mathbb{R}\Pi_{\mathrm{id},--}$, and the kernel of $\digamma_{\mathrm{map},-}$ is $\mathbb{R}\Pi_{\mathrm{id},++}$.
 
 The characters are the two idempotent coordinates, so the algebra is recovered from its characters: the map $Q\mapsto(\digamma_{\mathrm{map},+}(Q),\digamma_{\mathrm{map},-}(Q))$ is the isomorphism $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$. Two characters, two coordinates, one isomorphism.
 
@@ -27,7 +27,7 @@ The characters are the two idempotent coordinates, so the algebra is recovered f
 The characters read the idempotents as the two coordinate projectors,
 
 $$
-\digamma_{\mathrm{map},+}(\Pi_+)=1,\quad \digamma_{\mathrm{map},+}(\Pi_-)=0, \qquad \digamma_{\mathrm{map},-}(\Pi_+)=0,\quad \digamma_{\mathrm{map},-}(\Pi_-)=1 ,
+\digamma_{\mathrm{map},+}(\Pi_{\mathrm{id},++})=1,\quad \digamma_{\mathrm{map},+}(\Pi_{\mathrm{id},--})=0, \qquad \digamma_{\mathrm{map},-}(\Pi_{\mathrm{id},++})=0,\quad \digamma_{\mathrm{map},-}(\Pi_{\mathrm{id},--})=1 ,
 $$
 
 so each character is the evaluation of the Peirce coordinate it names and vanishes on the other idempotent. The two values on an element are its two Peirce coordinates, which is the reason the idempotent coordinates are also called the spectral coordinates (*Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*).
@@ -40,10 +40,10 @@ The count is forced twice over. An $\mathbb{R}$-algebra map is determined by the
 
 ### The Spectrum as a Set
 
-The prime ideals are the kernels of the characters, $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$, and there is no other: the two-sided ideals are $\{0\}$, the two lines and the ring (*Ideals and Peirce Decomposition of the Split-Complex Algebra*), the zero ideal is not prime because $\Pi_+\Pi_-=0$ with both factors non-zero, and the ring is excluded. So
+The prime ideals are the kernels of the characters, $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$, and there is no other: the two-sided ideals are $\{0\}$, the two lines and the ring (*Ideals and Peirce Decomposition of the Split-Complex Algebra*), the zero ideal is not prime because $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ with both factors non-zero, and the ring is excluded. So
 
 $$
-\operatorname{Spec}\mathbb{C}_{\mathrm{spl}}=\{\mathfrak p_+,\mathfrak p_-\}, \qquad \mathfrak p_+=\mathbb{R}\Pi_+,\quad \mathfrak p_-=\mathbb{R}\Pi_- ,
+\operatorname{Spec}\mathbb{C}_{\mathrm{spl}}=\{\mathfrak p_+,\mathfrak p_-\}, \qquad \mathfrak p_+=\mathbb{R}\Pi_{\mathrm{id},++},\quad \mathfrak p_-=\mathbb{R}\Pi_{\mathrm{id},--} ,
 $$
 
 a set of two points.
@@ -110,7 +110,7 @@ The fundamental theorem of Galois theory asks for a normal separable extension a
 
 ## Summary
 
-The characters of $\mathbb{C}_{\mathrm{spl}}$ are the two idempotent coordinates $\digamma_{\mathrm{map},\pm}(Q)=q\pm q'$, with kernels the two idempotent lines, and an $\mathbb{R}$-algebra map is fixed by the image of $j$, which satisfies $\xi^2=1$, so there are exactly two. The spectrum is the discrete two-point space $\{\mathbb{R}\Pi_+,\mathbb{R}\Pi_-\}$, each point has residue field $\mathbb{R}$, and the algebra is the ring of all real-valued functions on the two points.
+The characters of $\mathbb{C}_{\mathrm{spl}}$ are the two idempotent coordinates $\digamma_{\mathrm{map},\pm}(Q)=q\pm q'$, with kernels the two idempotent lines, and an $\mathbb{R}$-algebra map is fixed by the image of $j$, which satisfies $\xi^2=1$, so there are exactly two. The spectrum is the discrete two-point space $\{\mathbb{R}\Pi_{\mathrm{id},++},\mathbb{R}\Pi_{\mathrm{id},--}\}$, each point has residue field $\mathbb{R}$, and the algebra is the ring of all real-valued functions on the two points.
 
 The base map is finite étale of rank two and split, so the algebra is a product of two copies of the base and not a field. Up to isomorphism there are two such algebras over $\mathbb{R}$, this one and the field $\mathbb{C}$: the field has one point with a degree-two residue field, the split algebra two points with residue field the base. The conjugation acts on the two points as the transposition, and it is the only automorphism.
 
@@ -121,7 +121,7 @@ The Galois correspondence holds with two intermediate subalgebras against two su
 | Symbol | Meaning |
 |---|---|
 | $\digamma_{\mathrm{map},\pm}(Q)=q\pm q'$ | The two characters, the two idempotent coordinates |
-| $\ker\digamma_{\mathrm{map},\pm}=\mathbb{R}\Pi_\mp$ | The kernel of each character, a minimal ideal |
+| $\ker\digamma_{\mathrm{map},\pm}=\mathbb{R}\Pi_{\mathrm{id},--},\Pi_{\mathrm{id},++}$ | The kernel of each character, a minimal ideal |
 | $\operatorname{Spec}\mathbb{C}_{\mathrm{spl}}=\{\mathfrak p_+,\mathfrak p_-\}$ | The spectrum, two points |
 | $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$ | The algebra as the functions on the two points |
 | $\bar\cdot$ | The exchange of the two points, the only automorphism |

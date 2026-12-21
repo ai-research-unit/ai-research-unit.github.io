@@ -33,7 +33,7 @@ $$
 \star(J_{\imath}+iK_{\imath})=-K_{\imath}+iJ_{\imath}=i(J_{\imath}+iK_{\imath}),\qquad \star(J_{\imath}-iK_{\imath})=-i(J_{\imath}-iK_{\imath}),
 $$
 
-so $\vec J_{+}$ spans the self-dual bivectors and $\vec J_{-}$ the anti-self-dual ones — the two eigenspaces of the star, with $\Pi_{\pm}=\tfrac12(1\mp i\star)$ the complementary projectors and the $\tfrac12$ the normalisation that makes the projector formula come out with unit coefficient.
+so $\vec J_{+}$ spans the self-dual bivectors and $\vec J_{-}$ the anti-self-dual ones — the two eigenspaces of the star, with $\mathsf{P}_{\pm}=\tfrac12(1\mp i\star)$ the complementary projectors and the $\tfrac12$ the normalisation that makes the projector formula come out with unit coefficient.
 
 ### 4. The adjoint splits as $(0,0)\oplus(0,0)\oplus(1,0)\oplus(0,1)$
 

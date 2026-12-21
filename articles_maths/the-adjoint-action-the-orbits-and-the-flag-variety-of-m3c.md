@@ -184,7 +184,7 @@ and in the projective group it is $PGL_3/B'$ with $\dim B'=5$, again of dimensio
 **The Grassmannians.** The partial flag varieties are the quotients by the parabolic subgroups: $\operatorname{Gr}(1,3)=GL_3/P_1=\mathbb{P}^{2}$, of dimension $2$; $\operatorname{Gr}(2,3)=GL_3/P_2$, the dual projective plane, of dimension $2$; and $\mathcal{F}=GL_3/B$, of dimension $3$. The two Grassmannians are isomorphic, because a line in $\mathbb{C}^{3}$ is the same as a plane in the dual, but they are distinct as quotients: $P_1$ is the stabiliser of a line, $P_2$ the stabiliser of a plane. The incidence variety
 
 $$
-\{(L,\Pi):L\subset\Pi\}\subset\mathbb{P}^{2}\times\mathbb{P}^{2}
+\{(L,\mathcal{P}):L\subset\mathcal{P}\}\subset\mathbb{P}^{2}\times\mathbb{P}^{2}
 $$
 
 has dimension $3$: it is the full flag variety, and the two projections to $\mathbb{P}^{2}$ are the forgetful maps.

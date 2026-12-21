@@ -37,7 +37,7 @@ In general the two polar factors do not commute with the element, so they are no
 
 ### 5. The degenerate stratum is rigid, not a limit
 
-On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, the two angles are tied by one equation, $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the two axes are orthogonal on the Jordan part, and the closed form reduces the four word parameters to one complex number, one angle and a frame. The logarithm is exact and truncated: $\operatorname{Log}\tilde Q=\log Q_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$. This is the flow that cannot be split, and the impossibility is algebraic rather than numerical — a sector with one angle of freedom instead of two is a sector with a prediction.
+On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec Q_{\mathrm{nil}})$, the two angles are tied by one equation, $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the two axes are orthogonal on the Jordan part, and the closed form reduces the four word parameters to one complex number, one angle and a frame. The logarithm is exact and truncated: $\operatorname{Log}\tilde Q=\log Q_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^{2}=0$. This is the flow that cannot be split, and the impossibility is algebraic rather than numerical — a sector with one angle of freedom instead of two is a sector with a prediction.
 
 ### 6. One slot carries half the angle, two slots the full angle
 

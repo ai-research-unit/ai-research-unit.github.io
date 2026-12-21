@@ -23,7 +23,7 @@ $$
 The same $\mathrm{SU}(3)$ with seventeen flavours is not asymptotically free. The coefficient counts the world.
 
 ### 3. Why the result is gauge-independent
-The vacuum polarisation is transverse by the Slavnov–Taylor identity, so $k_{\imath}\Pi_{\imath\jmath}=0$ and the $\zeta$-dependent pieces live in the part that is projected away.
+The vacuum polarisation is transverse by the Slavnov–Taylor identity, so $k_{\imath}\Sigma_{\imath\jmath}=0$ and the $\zeta$-dependent pieces live in the part that is projected away.
 
 ### 4. The running
 
@@ -42,7 +42,7 @@ $\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$. The scale is not a ninth paramete
 It does not confine, does not give the spectrum, does not fix $N_c$, and does not say where perturbation theory fails — only that it must.
 
 ### 7. The self-energy's tensor structure
-$\Pi_{ab,\imath\jmath}\propto(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath})\Pi(k^2)$: gauge invariance allows only the transverse structure, and the longitudinal part is gauge-dependent and cancels.
+$\Sigma_{ab,\imath\jmath}\propto(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath})\Sigma(k^2)$: gauge invariance allows only the transverse structure, and the longitudinal part is gauge-dependent and cancels.
 
 ### 8. The three diagrams, in order
 Gluon loop $+\tfrac{11}{3}C_A$ after the symmetry factor, ghost loop $-\tfrac13C_A$ with its vertex's sign, quark loop $-\tfrac43T_RN_f$. The sum is $b_0=11-\tfrac23N_f$ with $C_A=3$, $T_R=\tfrac12$.

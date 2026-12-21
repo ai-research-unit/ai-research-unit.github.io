@@ -4,7 +4,7 @@
 
 This article studies the continuous Fourier transform of a reduced biquaternion-valued function. The transform is defined by an algebra-valued kernel built from a root of minus one; because the idempotents commute with every element and the multiplication is commutative, the transform splits into the pair of the ordinary complex Fourier transforms of the two idempotent coordinates. The article records the kernel, the transform pair, the factorization, the convolution theorem, the relation to the differential operators, the vanishing-norm issue and the relation to the discrete transform. The treatment is purely mathematical.
 
-Throughout the element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, the idempotent coordinates are $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, and $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ with $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. A signal is a function $f:\mathbb{R}\to\mathbb{B}_{\mathrm{red}}$, and the exponential is that of *Reduced Biquaternion Elementary Functions*.
+Throughout the element is $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t = q_t + iq'_t$, $Q_r = q_r + iq'_r$, the idempotent coordinates are $Q_+ = Q_t - iQ_r$, $Q_- = Q_t + iQ_r$, and $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ with $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. A signal is a function $f:\mathbb{R}\to\mathbb{B}_{\mathrm{red}}$, and the exponential is that of *Reduced Biquaternion Elementary Functions*.
 
 ## The Fourier Kernel
 
@@ -19,11 +19,11 @@ W(t,\omega)=\cos(2\pi\omega t)-\rho\,\sin(2\pi\omega t),
 $$
 and $W(t,\omega)$ is of norm one, with $\langle W\rangle_{\mathrm{ts}*}=W\bar W=1$ and inverse $W^{-1}=\bar W=\cos(2\pi\omega t)+\rho\sin(2\pi\omega t)$; its multiplicative norm is $\langle W\rangle_{\mathrm{ts}}=1$ when $\rho=\mp \vec u_{\mathrm r}$ and $\langle W\rangle_{\mathrm{ts}}=e^{-4\pi i\omega t}$ when $\rho=i$.
 
-*Proof.* An element $\rho=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ has $\rho^{2}=Q_{\mathrm{id},+}^{2}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}^{2}\Pi_{\mathrm{id},-}$, so $\rho^{2}=-1$ exactly when $Q_{\mathrm{id},+}^{2}=Q_{\mathrm{id},-}^{2}=-1$; the kernel has the closed form because $\rho^{2}=-1$ makes the exponential series the two trigonometric series; and $W\bar W=K(W)=\cos^{2}+\sin^{2}=1$, because $\rho\bar\rho=1$ and $\rho+\bar\rho=0$ for the two roots, so the inverse is $\bar W$; the multiplicative norm is $\langle W\rangle_{\mathrm{ts}}=W W_{\mathrm{ts}}$, which is $1$ for $\rho=\mp \vec u_{\mathrm r}$ and $e^{-4\pi i\omega t}$ for $\rho=i$, the tessarine sign fixing $i$.
+*Proof.* An element $\rho=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ has $\rho^{2}=Q_+^{2}\Pi_{\mathrm{id},++}+Q_-^{2}\Pi_{\mathrm{id},--}$, so $\rho^{2}=-1$ exactly when $Q_+^{2}=Q_-^{2}=-1$; the kernel has the closed form because $\rho^{2}=-1$ makes the exponential series the two trigonometric series; and $W\bar W=K(W)=\cos^{2}+\sin^{2}=1$, because $\rho\bar\rho=1$ and $\rho+\bar\rho=0$ for the two roots, so the inverse is $\bar W$; the multiplicative norm is $\langle W\rangle_{\mathrm{ts}}=W W_{\mathrm{ts}}$, which is $1$ for $\rho=\mp \vec u_{\mathrm r}$ and $e^{-4\pi i\omega t}$ for $\rho=i$, the tessarine sign fixing $i$.
 
 **Corollary (the kernel in the two coordinates).** With $\rho$ having coordinates $(w_{1},w_{2})$, both in $\{i,-i\}$, the kernel is
 $$
-W(t,\omega)=e^{-2\pi w_{1}\omega t}\Pi_{\mathrm{id},+}+e^{-2\pi w_{2}\omega t}\Pi_{\mathrm{id},-},
+W(t,\omega)=e^{-2\pi w_{1}\omega t}\Pi_{\mathrm{id},++}+e^{-2\pi w_{2}\omega t}\Pi_{\mathrm{id},--},
 $$
 so it is the same complex kernel in the two coordinates when $\rho=\pm i$ and the mutually conjugate kernels when $\rho=\mp \vec u_{\mathrm r}$; it is invertible in either case.
 
@@ -49,13 +49,13 @@ $$
 $$
 where $\lvert\cdot\rvert_{K}=\sqrt{K(\cdot)}$ is the Euclidean norm of the algebra.
 
-*Proof.* In each idempotent coordinate the transform is the ordinary complex Fourier transform of the complex signal $g_{j}$, since the kernel is the complex kernel in that coordinate; the classical theory gives continuity, decay, inversion and the Plancherel identity in each coordinate, and the two identities add because the Euclidean norm is the sum of the two coordinate moduli, $\lvert X\rvert_{K}^{2}=\lvert x_{1}\rvert^{2}+\lvert x_{2}\rvert^{2}$ for $X=x_{1}\Pi_{\mathrm{id},+}+x_{2}\Pi_{\mathrm{id},-}$.
+*Proof.* In each idempotent coordinate the transform is the ordinary complex Fourier transform of the complex signal $g_{j}$, since the kernel is the complex kernel in that coordinate; the classical theory gives continuity, decay, inversion and the Plancherel identity in each coordinate, and the two identities add because the Euclidean norm is the sum of the two coordinate moduli, $\lvert X\rvert_{K}^{2}=\lvert x_{1}\rvert^{2}+\lvert x_{2}\rvert^{2}$ for $X=x_{1}\Pi_{\mathrm{id},++}+x_{2}\Pi_{\mathrm{id},--}$.
 
 ## Factorization into Two Complex Fourier Transforms
 
-**Theorem (the factorization).** Writing $f(t)=g_{1}(t)\Pi_{\mathrm{id},+}+g_{2}(t)\Pi_{\mathrm{id},-}$, the transform is
+**Theorem (the factorization).** Writing $f(t)=g_{1}(t)\Pi_{\mathrm{id},++}+g_{2}(t)\Pi_{\mathrm{id},--}$, the transform is
 $$
-\hat f(\omega)=\hat g_{1}(\omega)\,\Pi_{\mathrm{id},+}+\hat g_{2}(\omega)\,\Pi_{\mathrm{id},-},
+\hat f(\omega)=\hat g_{1}(\omega)\,\Pi_{\mathrm{id},++}+\hat g_{2}(\omega)\,\Pi_{\mathrm{id},--},
 $$
 where $\hat g_{1}$ and $\hat g_{2}$ are the ordinary complex Fourier transforms of the two coordinate signals. The transform therefore factorizes into exactly two complex transforms, one per idempotent, with no coupling between them.
 
@@ -120,7 +120,7 @@ the characteristic set of the operator; a regular function of compact support is
 
 **Definition.** Let $\mu$ be a finite positive measure on $\mathbb{R}$. Its **transform** is $\hat\mu(\omega)=\int_{\mathbb{R}}W(t,\omega)\,\mathrm{d}\mu(t)$, an algebra-valued function of $\omega$. The **Hermitian pairing** of the algebra is
 $$
-\langle X,Y\rangle=x_{1}\bar y_{1}+x_{2}\bar y_{2},\qquad X=x_{1}\Pi_{\mathrm{id},+}+x_{2}\Pi_{\mathrm{id},-},
+\langle X,Y\rangle=x_{1}\bar y_{1}+x_{2}\bar y_{2},\qquad X=x_{1}\Pi_{\mathrm{id},++}+x_{2}\Pi_{\mathrm{id},--},
 $$
 whose real part is the Euclidean inner product of the two factors and whose diagonal is positive definite, $\langle X,X\rangle=\lvert x_{1}\rvert^{2}+\lvert x_{2}\rvert^{2}>0$ for $X\neq0$.
 

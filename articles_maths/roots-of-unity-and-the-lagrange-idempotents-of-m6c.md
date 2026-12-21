@@ -329,9 +329,9 @@ The eigenvalues of $\Gamma$ are $+1$ with multiplicity three, on $V_1\oplus V_3\
 **Corollary (the coarse idempotents).** The two idempotents of the involution are
 
 $$
-\Pi_+=\frac{I_6+\Gamma}{2}=P_1+P_3+P_5,
+E_+=\frac{I_6+\Gamma}{2}=P_1+P_3+P_5,
 \qquad
-\Pi_-=\frac{I_6-\Gamma}{2}=P_2+P_4+P_6 .
+E_-=\frac{I_6-\Gamma}{2}=P_2+P_4+P_6 .
 $$
 
 They are orthogonal, complete, of ranks $3$ and $3$, and each is a sum of three **primitive** Lagrange idempotents. They are therefore not primitive: the involution $\Gamma$ is a coarsening of the root, not a replacement for it.
@@ -401,7 +401,7 @@ $$
 
 idempotent, orthogonal, complete, and $E=P_+-P_-$. This is the frame of the biquaternion algebra $\mathbb{B}\cong M_2(\mathbb{C})$, whose Peirce decomposition has four one-dimensional corners. **No second root is needed.** The six-root construction of this article reduces to it at $n=2$: two roots of unity, two projectors, one grading by $\mathbb{Z}/2$.
 
-For $n=6$ the same reduction is available for the involution $\Gamma=H^3$: its two projectors are $\Pi_\pm=(I\pm\Gamma)/2$, of ranks three. They are the coarse idempotents of §*The Chirality Involution*, not primitive idempotents, and the primitive ones remain the six $P_k$. The order-two case is thus a **quotient** of the order-six case, obtained by grouping the six lines into the even and the odd three.
+For $n=6$ the same reduction is available for the involution $\Gamma=H^3$: its two projectors are $E_\pm=(I\pm\Gamma)/2$, of ranks three. They are the coarse idempotents of §*The Chirality Involution*, not primitive idempotents, and the primitive ones remain the six $P_k$. The order-two case is thus a **quotient** of the order-six case, obtained by grouping the six lines into the even and the odd three.
 
 **Remark (why one root suffices).** The biquaternion articles build their frame from a root of $+1$ and one nonzero element of a mixed Peirce line, the partner being fixed by the normalisation and the freedom being one reciprocal rescaling. In $M_6$ the root has six eigenvalues; the six lines are already distinct and the mixed units between them are indexed by pairs, so the relative scales form the $(6-1)$-parameter frame group. **The root is the only primitive object; the frame group is a choice of frame inside it.**
 
@@ -447,7 +447,7 @@ The root set is one conjugacy class of $PGL_6$, of complex dimension $30=35-5$; 
 | $A_{kl}=P_kM_6P_l$ | the thirty-six Peirce lines |
 | $A_r=\bigoplus_{k-l\equiv r}A_{kl}$ | the $\mathbb{Z}/6$ graded pieces, $\dim A_r=6$ |
 | $\Gamma=H^3$ | the chirality involution |
-| $\Pi_\pm=(I_6\pm\Gamma)/2$ | the coarse idempotents of ranks $3,3$ |
+| $E_\pm=(I_6\pm\Gamma)/2$ | the coarse idempotents of ranks $3,3$ |
 | $PGL_6/T$ | the root set, complex dimension $30$ |
 
 ## Further Reading

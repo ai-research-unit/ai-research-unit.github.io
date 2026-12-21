@@ -27,7 +27,7 @@ Everything in this note is the second. The first is a linear map; the second is 
 
 **The three ingredients.** A density $\mathcal L_{\mathrm{free}}$, which is a function of the field and its first derivatives at one event; a domain, which is the set of field configurations on which the integral converges; and stationarity, which is the condition that the first variation vanish at fixed boundary data. The equation is the content of the third, and it is read off the first.
 
-**The dimensions, stated once.** The algebra is $\mathbb{B}\cong M_2(\mathbb{C})$, real dimension $8$ and complex dimension $4$. Its three closures are the centre $\mathbb{C}e_t$ of real dimension $2$, the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ of real dimension $4$, and the material sector $\mathbb{B}_\Phi=\{X:X^{*}=-X\}$ of real dimension $4$. A field is a map from spacetime into one of the three, and the log variable is a map into $\mathbb{B}$.
+**The dimensions, stated once.** The algebra is $\mathbb{B}\cong M_2(\mathbb{C})$, real dimension $8$ and complex dimension $4$. Its three closures are the centre $\mathbb{C}e_t$ of real dimension $2$, the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ of real dimension $4$, and the material sector $\mathbb{B}_\Phi=\{X:X^{*}=-X\}$ of real dimension $4$. A field is a map from spacetime into one of the three, and the log variable is a map into $\mathbb{B}$.
 
 ## 2. How the Variation Produces the Equation
 
@@ -232,7 +232,7 @@ The action produces the equations, and the substitution is admissible because st
 |---|---|
 | $\mathbb{B}$ | the biquaternion algebra, real dimension $8$, complex dimension $4$, $\cong M_2(\mathbb{C})$ |
 | $\mathbb{C}e_t$ | the centre, the spin-zero closure, real dimension $2$ |
-| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | the first closure of spin one half, real dimension $4$ |
+| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ | the first closure of spin one half, real dimension $4$ |
 | $\mathbb{B}_\Phi$ | the material sector, anti-Hermitian, real dimension $4$ |
 | $\tilde\Xi$ | the field, an element-valued map on spacetime |
 | $\Xi_t$ | the central coefficient of a spin-zero field, $\tilde\Xi=\Xi_t e_t$ |

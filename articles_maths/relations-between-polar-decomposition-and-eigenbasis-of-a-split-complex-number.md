@@ -5,14 +5,14 @@
 A split-complex number carries two decompositions of the same element. The **eigenvalue decomposition** of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number* writes $Q=q+jq'$ as
 
 $$
-Q=\lambda_+\Pi_++\lambda_-\Pi_-,
+Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--},
 \qquad
 \lambda_\pm=q\pm q',
 \quad
-\Pi_\pm=\tfrac12(1\pm j),
+\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j),
 $$
 
-with $\lambda_\pm$ the eigenvalues and $\Pi_\pm$ the fixed central idempotents. The **polar decomposition** of *Polar Decomposition of Split-Complex Numbers* writes an invertible $Q$ as
+with $\lambda_\pm$ the eigenvalues and $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ the fixed central idempotents. The **polar decomposition** of *Polar Decomposition of Split-Complex Numbers* writes an invertible $Q$ as
 
 $$
 Q=\epsilon\exp(Q_{\log})=\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j),
@@ -22,7 +22,7 @@ $$
 
 with $\varrho>0$, $\theta_{\mathrm{hpa}}\in\mathbb{R}$ and $\epsilon\in\{\pm1,\pm j\}$ the component sign. This article states the dictionary between the two writings. It repeats no proof from the three source articles: the spectrum and the idempotents are those of the eigenvalue article, and the exponential, the logarithm and the components are those of the elementary and polar articles.
 
-The two decompositions answer different questions. The spectral writing separates $Q$ into its two real coordinates $\lambda_+=q+q'$ and $\lambda_-=q-q'$, with fixed directions $\Pi_\pm$. The polar writing separates $Q$ into a positive modulus $\varrho$, a hyperbolic angle $\theta_{\mathrm{hpa}}$, and a discrete sign $\epsilon$ that records the component. The dictionary is therefore a change of coordinates on the group of invertibles: the continuous pair $(\lambda_+,\lambda_-)$ is replaced by $(\varrho,\theta_{\mathrm{hpa}})$, and the two signs of $\lambda_\pm$ are replaced by the single discrete factor $\epsilon$.
+The two decompositions answer different questions. The spectral writing separates $Q$ into its two real coordinates $\lambda_+=q+q'$ and $\lambda_-=q-q'$, with fixed directions $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. The polar writing separates $Q$ into a positive modulus $\varrho$, a hyperbolic angle $\theta_{\mathrm{hpa}}$, and a discrete sign $\epsilon$ that records the component. The dictionary is therefore a change of coordinates on the group of invertibles: the continuous pair $(\lambda_+,\lambda_-)$ is replaced by $(\varrho,\theta_{\mathrm{hpa}})$, and the two signs of $\lambda_\pm$ are replaced by the single discrete factor $\epsilon$.
 
 **The results.** The eigenvalues are recovered from the polar data by
 
@@ -46,13 +46,13 @@ and $\epsilon$ is the component determined by the signs of $\lambda_\pm$. The pr
 |---|---|
 | Element | $Q=q+jq'$ |
 | Eigenvalues | $\lambda_\pm=q\pm q'$ |
-| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm j)$, fixed and central |
+| Eigenprojections | $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$, fixed and central |
 | Polar parameters | $\varrho>0$, $\theta_{\mathrm{hpa}}\in\mathbb{R}$, $\epsilon\in\{\pm1,\pm j\}$ |
 | Eigenvalues from polar data | $\lambda_\pm=\sigma_\pm \varrho e^{\pm\theta_{\mathrm{hpa}}}$ |
 | Polar data from eigenvalues | $\varrho=\sqrt{\lvert\lambda_+\lambda_-\rvert}$, $\theta_{\mathrm{hpa}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert$ |
 | Sign pattern | $(\sigma_+,\sigma_-)$ is the spectral reading of $\epsilon$ |
-| Factor decompositions | $\varrho=\varrho\Pi_++\varrho\Pi_-$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_++e^{-\theta_{\mathrm{hpa}}}\Pi_-$ |
-| Exponential on idempotents | $\exp(Q_{\log})=\varrho e^{\theta_{\mathrm{hpa}}}\Pi_++\varrho e^{-\theta_{\mathrm{hpa}}}\Pi_-$ |
+| Factor decompositions | $\varrho=\varrho\Pi_{\mathrm{id},++}+\varrho\Pi_{\mathrm{id},--}$, $\epsilon=\sigma_+\Pi_{\mathrm{id},++}+\sigma_-\Pi_{\mathrm{id},--}$, $e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ |
+| Exponential on idempotents | $\exp(Q_{\log})=\varrho e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+\varrho e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ |
 | Common domain | the invertibles, $q^2-q'{}^2=\lambda_+\lambda_-\neq0$ |
 | Spectral domain | all $Q$; the zero divisors have a spectrum but no polar word |
 | Kernel | trivial: no continuous period |
@@ -66,20 +66,20 @@ For $Q=q+jq'$, the spectrum is
 $$
 \sigma(Q)=\{\lambda_+,\lambda_-\},
 \qquad
-\lambda_+=q+q'=Q_{\mathrm{id},+},
+\lambda_+=q+q'=Q_+,
 \quad
-\lambda_-=q-q'=Q_{\mathrm{id},-}.
+\lambda_-=q-q'=Q_-.
 $$
 
 The eigenvalues are real, and they are distinct exactly when $q'\neq0$. In that case
 
 $$
-Q=\lambda_+\Pi_++\lambda_-\Pi_-,
+Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--},
 \qquad
-\Pi_\pm=\frac{1\pm j}{2},
+\Pi_{\mathrm{id},++}=\frac{1+j}{2},\quad \Pi_{\mathrm{id},--}=\frac{1-j}{2},
 $$
 
-with $\Pi_\pm$ primitive, orthogonal, complete and central. These are the statements of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*The Spectrum and the Characteristic Polynomial*, §*The Eigenprojections* and §*The Eigenvalue Decomposition*. In the scalar case $q'=0$, the eigenvalue is repeated, $\lambda_+=\lambda_-=q$, and the decomposition is the one-term writing $Q=q\cdot1$.
+with $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ primitive, orthogonal, complete and central. These are the statements of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*The Spectrum and the Characteristic Polynomial*, §*The Eigenprojections* and §*The Eigenvalue Decomposition*. In the scalar case $q'=0$, the eigenvalue is repeated, $\lambda_+=\lambda_-=q$, and the decomposition is the one-term writing $Q=q\cdot1$.
 
 | Spectral item | Value |
 |---|---|
@@ -87,8 +87,8 @@ with $\Pi_\pm$ primitive, orthogonal, complete and central. These are the statem
 | Sum | $\lambda_++\lambda_-=2q$ |
 | Product | $\lambda_+\lambda_-=q^2-q'{}^2$ |
 | Distinctness | $\lambda_+\neq\lambda_-\iff q'\neq0$ |
-| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm j)$ |
-| Decomposition | $Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
+| Eigenprojections | $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ |
+| Decomposition | $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ |
 
 ### The Polar Decomposition
 
@@ -138,7 +138,7 @@ The spectral domain is therefore strictly larger than the polar domain. The gap 
 
 ### The Eigenvalues from the Polar Parameters
 
-Let $Q=\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j)$ be an invertible element, and let $\sigma_\pm=\operatorname{sgn}\lambda_\pm$. Applying the eigenvalue relations $Q\Pi_\pm=\lambda_\pm\Pi_\pm$ to the polar writing gives
+Let $Q=\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j)$ be an invertible element, and let $\sigma_\pm=\operatorname{sgn}\lambda_\pm$. Applying the eigenvalue relations $Q\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}=\lambda_\pm\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ to the polar writing gives
 
 $$
 \lambda_\pm=\sigma_\pm\,\varrho\,e^{\pm\theta_{\mathrm{hpa}}}.
@@ -147,14 +147,14 @@ $$
 The formula is checked on the two idempotents:
 
 $$
-Q\Pi_+=\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j)\Pi_+,
+Q\Pi_{\mathrm{id},++}=\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j)\Pi_{\mathrm{id},++},
 \qquad
-\exp(\theta_{\mathrm{hpa}} j)\Pi_+=e^{\theta_{\mathrm{hpa}}}\Pi_+,
+\exp(\theta_{\mathrm{hpa}} j)\Pi_{\mathrm{id},++}=e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++},
 \qquad
-\epsilon\Pi_+=\sigma_+\Pi_+,
+\epsilon\Pi_{\mathrm{id},++}=\sigma_+\Pi_{\mathrm{id},++},
 $$
 
-and similarly for $\Pi_-$; the signs $\sigma_\pm$ are the eigenvalues of the component sign $\epsilon$, read through $\Pi_\pm$. The table lists the four components.
+and similarly for $\Pi_{\mathrm{id},--}$; the signs $\sigma_\pm$ are the eigenvalues of the component sign $\epsilon$, read through $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. The table lists the four components.
 
 | Component | Condition | $\epsilon$ | $\sigma_+$ | $\sigma_-$ | Unit factor eigenvalues | Exponent eigenvalues |
 |---|---|---|---|---|---|---|
@@ -185,7 +185,7 @@ The product is independent of the component; the modulus of the ratio is the exp
 
 ### The Polar Parameters from the Eigenvalues
 
-For an invertible element $Q=\lambda_+\Pi_++\lambda_-\Pi_-$, the modulus and the angle are
+For an invertible element $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$, the modulus and the angle are
 
 $$
 \boxed{\; \varrho=\sqrt{\lvert\lambda_+\lambda_-\rvert}=\sqrt{\lvert q^2-q'{}^2\rvert},
@@ -216,23 +216,23 @@ is a bijection from the four components, each parametrised by $(\varrho,\theta_{
 
 ### The Eigenprojections
 
-The eigenprojections are the fixed idempotents $\Pi_\pm$; they do not depend on $Q$ and are not part of the polar data. In the polar writing they read the unit factor:
+The eigenprojections are the fixed idempotents $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; they do not depend on $Q$ and are not part of the polar data. In the polar writing they read the unit factor:
 
 $$
 \frac{Q}{\varrho}=\epsilon\exp(\theta_{\mathrm{hpa}} j)
-=\frac{\lambda_+}{\varrho}\Pi_++\frac{\lambda_-}{\varrho}\Pi_-
-=\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_++\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_-.
+=\frac{\lambda_+}{\varrho}\Pi_{\mathrm{id},++}+\frac{\lambda_-}{\varrho}\Pi_{\mathrm{id},--}
+=\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}.
 $$
 
 The modulus $\varrho$ is scalar and disappears from the eigenprojections; the component sign $\epsilon$ acts on them by the sign pair $(\sigma_+,\sigma_-)$; the angle $\theta_{\mathrm{hpa}}$ acts by the hyperbolic factor $e^{\pm\theta_{\mathrm{hpa}}}$. The spectral decomposition of $Q$ and the spectral decomposition of its unit factor therefore have the same idempotents and eigenvalues differing by the scalar $\varrho$.
 
 | Object | Eigenvalue decomposition | Polar reading |
 |---|---|---|
-| $Q$ | $\lambda_+\Pi_++\lambda_-\Pi_-$ | $\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j)$ |
-| Unit factor $Q/\varrho$ | $\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_++\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_-$ | $\epsilon\exp(\theta_{\mathrm{hpa}} j)$ |
-| Exponent $Q_{\log}$ | $(\ln \varrho+\theta_{\mathrm{hpa}})\Pi_++(\ln \varrho-\theta_{\mathrm{hpa}})\Pi_-$ | $\ln \varrho+j\theta_{\mathrm{hpa}}$ |
-| Modulus $\varrho$ | $\varrho\Pi_++\varrho\Pi_-$ | $\varrho$ |
-| Component sign $\epsilon$ | $\sigma_+\Pi_++\sigma_-\Pi_-$ | $\epsilon$ |
+| $Q$ | $\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ | $\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j)$ |
+| Unit factor $Q/\varrho$ | $\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ | $\epsilon\exp(\theta_{\mathrm{hpa}} j)$ |
+| Exponent $Q_{\log}$ | $(\ln \varrho+\theta_{\mathrm{hpa}})\Pi_{\mathrm{id},++}+(\ln \varrho-\theta_{\mathrm{hpa}})\Pi_{\mathrm{id},--}$ | $\ln \varrho+j\theta_{\mathrm{hpa}}$ |
+| Modulus $\varrho$ | $\varrho\Pi_{\mathrm{id},++}+\varrho\Pi_{\mathrm{id},--}$ | $\varrho$ |
+| Component sign $\epsilon$ | $\sigma_+\Pi_{\mathrm{id},++}+\sigma_-\Pi_{\mathrm{id},--}$ | $\epsilon$ |
 
 The table shows the division of labour: the eigenvalues carry the continuous scale $\varrho$ and angle $\theta_{\mathrm{hpa}}$, the idempotents are fixed, and the discrete factor $\epsilon$ is the spectral sign pair.
 
@@ -241,32 +241,32 @@ The table shows the division of labour: the eigenvalues carry the continuous sca
 Each factor of the polar word has its own spectral decomposition on the fixed idempotents. The modulus is scalar, the component sign is the sign pair, and the hyperbolic factor is the exponential of $\theta_{\mathrm{hpa}} j$:
 
 $$
-\varrho=\varrho\Pi_++\varrho\Pi_-,
+\varrho=\varrho\Pi_{\mathrm{id},++}+\varrho\Pi_{\mathrm{id},--},
 \qquad
-\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-,
+\epsilon=\sigma_+\Pi_{\mathrm{id},++}+\sigma_-\Pi_{\mathrm{id},--},
 \qquad
-e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_++e^{-\theta_{\mathrm{hpa}}}\Pi_-.
+e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}.
 $$
 
 The unit factor and the element follow:
 
 $$
 u=\epsilon e^{\theta_{\mathrm{hpa}} j}
-=\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_++\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_-,
+=\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--},
 \qquad
 Q=\varrho u
-=\lambda_+\Pi_++\lambda_-\Pi_-.
+=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}.
 $$
 
 The table collects the five levels.
 
 | Factor | Closed form | Spectral decomposition | Eigenvalues |
 |---|---|---|---|
-| Modulus | $\varrho$ | $\varrho\Pi_++\varrho\Pi_-$ | $\varrho,\varrho$ |
-| Component sign | $\epsilon$ | $\sigma_+\Pi_++\sigma_-\Pi_-$ | $\sigma_+,\sigma_-$ |
-| Hyperbolic factor | $e^{\theta_{\mathrm{hpa}} j}$ | $e^{\theta_{\mathrm{hpa}}}\Pi_++e^{-\theta_{\mathrm{hpa}}}\Pi_-$ | $e^{\theta_{\mathrm{hpa}}},e^{-\theta_{\mathrm{hpa}}}$ |
-| Unit factor | $u=\epsilon e^{\theta_{\mathrm{hpa}} j}$ | $\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_++\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_-$ | $\sigma_+e^{\theta_{\mathrm{hpa}}},\sigma_-e^{-\theta_{\mathrm{hpa}}}$ |
-| Element | $Q=\varrho\epsilon e^{\theta_{\mathrm{hpa}} j}$ | $\lambda_+\Pi_++\lambda_-\Pi_-$ | $\lambda_\pm=\sigma_\pm \varrho e^{\pm\theta_{\mathrm{hpa}}}$ |
+| Modulus | $\varrho$ | $\varrho\Pi_{\mathrm{id},++}+\varrho\Pi_{\mathrm{id},--}$ | $\varrho,\varrho$ |
+| Component sign | $\epsilon$ | $\sigma_+\Pi_{\mathrm{id},++}+\sigma_-\Pi_{\mathrm{id},--}$ | $\sigma_+,\sigma_-$ |
+| Hyperbolic factor | $e^{\theta_{\mathrm{hpa}} j}$ | $e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ | $e^{\theta_{\mathrm{hpa}}},e^{-\theta_{\mathrm{hpa}}}$ |
+| Unit factor | $u=\epsilon e^{\theta_{\mathrm{hpa}} j}$ | $\sigma_+e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+\sigma_-e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ | $\sigma_+e^{\theta_{\mathrm{hpa}}},\sigma_-e^{-\theta_{\mathrm{hpa}}}$ |
+| Element | $Q=\varrho\epsilon e^{\theta_{\mathrm{hpa}} j}$ | $\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ | $\lambda_\pm=\sigma_\pm \varrho e^{\pm\theta_{\mathrm{hpa}}}$ |
 
 The table is the split-complex analogue of the factor table of the biquaternion article, with two differences: the idempotents are fixed, and there are only four components, so the factor $\epsilon$ is discrete and no axes occur.
 
@@ -276,15 +276,15 @@ The exponent is
 
 $$
 Q_{\log}=\ln \varrho+j\theta_{\mathrm{hpa}}
-=(\ln \varrho+\theta_{\mathrm{hpa}})\Pi_++(\ln \varrho-\theta_{\mathrm{hpa}})\Pi_-,
+=(\ln \varrho+\theta_{\mathrm{hpa}})\Pi_{\mathrm{id},++}+(\ln \varrho-\theta_{\mathrm{hpa}})\Pi_{\mathrm{id},--},
 $$
 
 and its exponential acts on the two idempotents by
 
 $$
 \exp(Q_{\log})
-=e^{\ln \varrho+\theta_{\mathrm{hpa}}}\Pi_++e^{\ln \varrho-\theta_{\mathrm{hpa}}}\Pi_-
-=\varrho e^{\theta_{\mathrm{hpa}}}\Pi_++\varrho e^{-\theta_{\mathrm{hpa}}}\Pi_-.
+=e^{\ln \varrho+\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+e^{\ln \varrho-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}
+=\varrho e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+\varrho e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}.
 $$
 
 On the future cone, where $\epsilon=1$, this is $Q$. On the other three components $Q=\epsilon\exp(Q_{\log})$, and the exponent is the logarithm of the future-cone element $\varrho e^{\theta_{\mathrm{hpa}} j}$, not of $Q$ itself. In every component the eigenvalues of the exponent are $\ln \varrho\pm\theta_{\mathrm{hpa}}=\ln\lvert\lambda_\pm\rvert$, while the eigenvalues of $Q$ are $\sigma_\pm \varrho e^{\pm\theta_{\mathrm{hpa}}}$. The exponential sees the modulus and the absolute values of the eigenvalues; the signs are the discrete factor $\epsilon$, outside the image of the exponential.
@@ -298,7 +298,7 @@ This is the exact sense in which the exponential is a bijection onto the future 
 | $\lambda_+\lambda_-$ | modulus and the sign of the product | $\varrho=\sqrt{\lvert\lambda_+\lambda_-\rvert}$, $\sigma_+\sigma_-=\operatorname{sgn}(\lambda_+\lambda_-)$ | the exchange $\sigma_+\leftrightarrow\sigma_-$, one bit |
 | $\lambda_+/\lambda_-$ | hyperbolic angle and the sign of the ratio | $\theta_{\mathrm{hpa}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert$, $\sigma_+/\sigma_-=\operatorname{sgn}(\lambda_+/\lambda_-)$ | the exchange $\sigma_+\leftrightarrow\sigma_-$, one bit |
 | Sign pair $(\sigma_+,\sigma_-)$ | component sign | the table of components | — |
-| $\lambda_\pm$ | the element | $Q=\lambda_+\Pi_++\lambda_-\Pi_-$ | — |
+| $\lambda_\pm$ | the element | $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ | — |
 | $\varrho,\theta_{\mathrm{hpa}},\epsilon$ | the element | $Q=\varrho\epsilon e^{\theta_{\mathrm{hpa}} j}$ | — |
 | $Q_{\log}$ | the future-cone part | $\exp(Q_{\log})=\varrho e^{\theta_{\mathrm{hpa}} j}$ | the component sign |
 
@@ -322,14 +322,14 @@ The spectral regimes of the eigenvalue article and the components of the polar a
 A nonzero zero divisor has $q^2-q'{}^2=0$ and $q'\neq0$, so $q'=\pm q$ and
 
 $$
-Q=q(1\pm j)=2q\,\Pi_\pm.
+Q=q(1\pm j)=2q\,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}.
 $$
 
-Its eigenvalues are $\lambda_+=2q$, $\lambda_-=0$ for $Q=2q\Pi_+$, and they are exchanged for $Q=2q\Pi_-$. The spectrum is distinct, and the eigenvalue decomposition exists. The polar decomposition does not: the angle formula gives $\theta_{\mathrm{hpa}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert=+\infty$, and the logarithm of the zero eigenvalue does not exist. The zero-divisor cone is the boundary of the polar domain, not a spectral degeneration.
+Its eigenvalues are $\lambda_+=2q$, $\lambda_-=0$ for $Q=2q\Pi_{\mathrm{id},++}$, and they are exchanged for $Q=2q\Pi_{\mathrm{id},--}$. The spectrum is distinct, and the eigenvalue decomposition exists. The polar decomposition does not: the angle formula gives $\theta_{\mathrm{hpa}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert=+\infty$, and the logarithm of the zero eigenvalue does not exist. The zero-divisor cone is the boundary of the polar domain, not a spectral degeneration.
 
 ### The Scalar Regime
 
-For $Q=q$ with $q\neq0$, the two eigenvalues coincide at $q$. The polar data are $\varrho=\lvert q\rvert$, $\theta_{\mathrm{hpa}}=0$ and $\epsilon=\operatorname{sgn}q$; the unit factor is $\epsilon=\pm1$. The repeated eigenvalue is therefore not a repeated polar datum: the angle vanishes and the two-term spectral writing collapses to $Q=q\Pi_++q\Pi_-$, while the polar writing keeps the single modulus and the single sign.
+For $Q=q$ with $q\neq0$, the two eigenvalues coincide at $q$. The polar data are $\varrho=\lvert q\rvert$, $\theta_{\mathrm{hpa}}=0$ and $\epsilon=\operatorname{sgn}q$; the unit factor is $\epsilon=\pm1$. The repeated eigenvalue is therefore not a repeated polar datum: the angle vanishes and the two-term spectral writing collapses to $Q=q\Pi_{\mathrm{id},++}+q\Pi_{\mathrm{id},--}$, while the polar writing keeps the single modulus and the single sign.
 
 ### The Absence of the Jordan and Nilpotent Regimes
 
@@ -466,13 +466,13 @@ The exponent is $Q_{\log}=\ln4+j\ln2$, with eigenvalues $\ln4\pm\ln2=\ln8$ and $
 For a split-complex unit $Q=q+jq'$, the eigenvalue decomposition and the polar decomposition are related by
 
 $$
-Q=\lambda_+\Pi_++\lambda_-\Pi_-
+Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}
 =\varrho\,\epsilon\exp(\theta_{\mathrm{hpa}} j),
 \qquad
 \lambda_\pm=\sigma_\pm \varrho e^{\pm\theta_{\mathrm{hpa}}},
 $$
 
-with $\Pi_\pm=\tfrac12(1\pm j)$, $\sigma_\pm=\operatorname{sgn}\lambda_\pm$, $\varrho=\sqrt{\lvert\lambda_+\lambda_-\rvert}$ and $\theta_{\mathrm{hpa}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert$. The component sign $\epsilon$ is the spectral sign pair. The dictionary is a bijection on the group of invertibles; the zero divisors have a spectrum but no polar word, and the scalar elements have a repeated eigenvalue and a vanishing angle.
+with $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$, $\sigma_\pm=\operatorname{sgn}\lambda_\pm$, $\varrho=\sqrt{\lvert\lambda_+\lambda_-\rvert}$ and $\theta_{\mathrm{hpa}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert$. The component sign $\epsilon$ is the spectral sign pair. The dictionary is a bijection on the group of invertibles; the zero divisors have a spectrum but no polar word, and the scalar elements have a repeated eigenvalue and a vanishing angle.
 
 ### Main Results
 
@@ -483,8 +483,8 @@ The table collects the formulas in one place.
 | Eigenvalues from polar data | $\lambda_\pm=\sigma_\pm \varrho e^{\pm\theta_{\mathrm{hpa}}}$ |
 | Polar data from eigenvalues | $\varrho=\sqrt{\lvert\lambda_+\lambda_-\rvert}$, $\theta_{\mathrm{hpa}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert$ |
 | Sign pair | $(\sigma_+,\sigma_-)$ is the spectral reading of $\epsilon$ |
-| Factor decompositions | $\varrho=\varrho\Pi_++\varrho\Pi_-$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_++e^{-\theta_{\mathrm{hpa}}}\Pi_-$ |
-| Exponential on idempotents | $\exp(Q_{\log})=\varrho e^{\theta_{\mathrm{hpa}}}\Pi_++\varrho e^{-\theta_{\mathrm{hpa}}}\Pi_-$ |
+| Factor decompositions | $\varrho=\varrho\Pi_{\mathrm{id},++}+\varrho\Pi_{\mathrm{id},--}$, $\epsilon=\sigma_+\Pi_{\mathrm{id},++}+\sigma_-\Pi_{\mathrm{id},--}$, $e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ |
+| Exponential on idempotents | $\exp(Q_{\log})=\varrho e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+\varrho e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ |
 | Product | $\lambda_+\lambda_-=q^2-q'{}^2=\varrho^2\operatorname{sgn}(q^2-q'{}^2)$ |
 | Ratio | $\lvert\lambda_+/\lambda_-\rvert=e^{2\theta_{\mathrm{hpa}}}$ |
 | Exponent eigenvalues | $\ln \varrho\pm\theta_{\mathrm{hpa}}=\ln\lvert\lambda_\pm\rvert$ |
@@ -499,13 +499,13 @@ The table compares the three relation articles; in the split-complex column, $\s
 
 | Feature | Split-complex | Reduced biquaternion | Biquaternion |
 |---|---|---|---|
-| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | $\lambda_\pm=Q_t\pm i\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{1/2}$ |
-| Eigenprojections | fixed $\Pi_\pm$ | fixed $\Pi_\pm$ | variable $\tilde\Pi_{\mathrm{id},\pm}$ |
+| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_{\pm} = Q_t \mp iQ_r$ | $\lambda_\pm=Q_t\pm i\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{1/2}$ |
+| Eigenprojections | fixed $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | fixed $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | variable $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ |
 | Polar parameters | $\varrho,\theta_{\mathrm{hpa}},\epsilon$ | $\varrho,\theta_{\mathrm{hpa}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | $\varrho,\theta_{\mathrm{pha}},Ξ_{\mathrm{wfn}},\theta_{\mathrm{rot}},\vec u_{\mathrm b},\vec u_{\mathrm r}$ |
 | Eigenvalues from polar data | $\sigma_\pm \varrho e^{\pm\theta_{\mathrm{hpa}}}$ | $\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm(\theta_{\mathrm{hpa}}+i\theta_{\mathrm{phb}})}$ | $\varrho e^{i\theta_{\mathrm{pha}}}\bigl(U_t\pm i(\vec U\cdot\vec U)^{1/2}\bigr)$ |
-| Polar factors from spectrum | $\varrho$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_++e^{-\theta_{\mathrm{hpa}}}\Pi_-$ | $\breve M_{\mathrm{mod}}=\varrho_+\Pi_++\varrho_-\Pi_-$, $u=e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},+}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
+| Polar factors from spectrum | $\varrho$, $\epsilon=\sigma_+\Pi_{\mathrm{id},++}+\sigma_-\Pi_{\mathrm{id},--}$, $e^{\theta_{\mathrm{hpa}} j}=e^{\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},++}+e^{-\theta_{\mathrm{hpa}}}\Pi_{\mathrm{id},--}$ | $\breve M_{\mathrm{mod}}=\varrho_+\Pi_{\mathrm{id},++}+\varrho_-\Pi_{\mathrm{id},--}$, $u=e^{i\theta_+}\Pi_{\mathrm{id},++}+e^{i\theta_-}\Pi_{\mathrm{id},--}$ | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},++}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},--}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
 | Discrete data | $\epsilon\in(\mathbb{Z}/2)^2$ | lattice $\Lambda$ in $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ | none |
-| Polar domain | $q^2-q'{}^2\neq0$ | $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\neq0$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2\neq0$ |
+| Polar domain | $q^2-q'{}^2\neq0$ | $Q_t^{2} + Q_r^{2} \neq 0$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2\neq0$ |
 | Spectral domain | all $Q$ | all $\breve Q$ | $Q_x^2+Q_y^2+Q_z^2\neq0$, or $\vec Q=0$ |
 | Zero divisors | spectral, no polar word | spectral, no polar word | spectral, no polar word |
 | Zero element | spectral, no polar word | spectral, no polar word | spectral, no polar word |
@@ -521,7 +521,7 @@ Read down a column for one algebra and across a row for one concept. The first t
 | $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^2=1$ | the split-complex algebra |
 | $Q=q+jq'$ | a split-complex number |
 | $\lambda_\pm=q\pm q'$ | the eigenvalues |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | the fixed central idempotents |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | the fixed central idempotents |
 | $q^2-q'{}^2=\lambda_+\lambda_-$ | the product |
 | $\varrho=\sqrt{\lvert q^2-q'{}^2\rvert}$ | the modulus |
 | $\theta_{\mathrm{hpa}}$ | the hyperbolic angle |

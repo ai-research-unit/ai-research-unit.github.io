@@ -62,4 +62,4 @@ $e_t,i\vec u_z,i\vec u_x,i\vec u_y$ are a complex basis of $\mathbb{B}$ and a re
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-$\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_z)$ are the two rays of the chart's axis. Neither is the string: the string is the antipodal point $-\vec u_z$, where $G\to\infty$, and a change of chart moves it to the other pole while the field and the locus $r=0$ stay fixed. The identities are stated in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html).
+$\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_z)$ are the two rays of the chart's axis. Neither is the string: the string is the antipodal point $-\vec u_z$, where $G\to\infty$, and a change of chart moves it to the other pole while the field and the locus $r=0$ stay fixed. The identities are stated in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html).

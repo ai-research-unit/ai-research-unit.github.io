@@ -160,7 +160,7 @@ $$
 
 ## The Two Idempotent Coordinates
 
-Write $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$, $B=B_{(1)}\Pi_{\mathrm{id},+}+B_{(2)}\Pi_{\mathrm{id},-}$ and $X=X_{(1)}\Pi_{\mathrm{id},+}+X_{(2)}\Pi_{\mathrm{id},-}$. The equation $A\ast X=B$ is equivalent to the two complex tensor equations
+Write $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$, $B=B_{(1)}\Pi_{\mathrm{id},++}+B_{(2)}\Pi_{\mathrm{id},--}$ and $X=X_{(1)}\Pi_{\mathrm{id},++}+X_{(2)}\Pi_{\mathrm{id},--}$. The equation $A\ast X=B$ is equivalent to the two complex tensor equations
 
 $$
 A_{(1)}\ast X_{(1)}=B_{(1)},\qquad A_{(2)}\ast X_{(2)}=B_{(2)}.

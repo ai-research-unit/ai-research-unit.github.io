@@ -42,7 +42,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ symmetry that the vacuum breaks to the diagonal $\mathrm{SU}(N_f)_V$ by
 the quark condensate. The broken generators are the pions: $N_f^2-1$ of them, eight for three flavours.
 
-**The field.** $U=\exp(2i\Pi/f_\pi)$ with $\Pi$ the pion octet and $f_\pi$ the decay constant; $U$ takes values in
+**The field.** $U=\exp(2i\boldsymbol{\pi}/f_\pi)$ with $\boldsymbol{\pi}$ the pion octet and $f_\pi$ the decay constant; $U$ takes values in
 $\mathrm{SU}(N_f)$ and transforms as $U\mapsto LUR^\dagger$.
 
 **The Lagrangian at leading order.**
@@ -105,7 +105,7 @@ there; the corrections away from it are what the mass term of the chiral Lagrang
 
 ## The Chiral Lagrangian, Written Out
 
-**The field.** $U=\exp(2i\Pi/f_\pi)$ with $\Pi=\tfrac12\sum_{a=1}^{8}\pi_a\lambda_a$ the pion octet and $f_\pi$ the decay
+**The field.** $U=\exp(2i\boldsymbol{\pi}/f_\pi)$ with $\boldsymbol{\pi}=\tfrac12\sum_{a=1}^{8}\pi_a\lambda_a$ the pion octet and $f_\pi$ the decay
 constant. $U$ takes values in $\mathrm{SU}(N_f)$ and transforms as $U\mapsto LUR^\dagger$ under the chiral group.
 
 **The leading order.** With $N_f=2$ or $3$ and the mass matrix $\mathcal M=\mathrm{diag}(m_u,m_d,m_s)$,
@@ -285,8 +285,8 @@ constant appear in both articles with the same numbers, and the two articles' de
 
 | Symbol | Meaning |
 |---|---|
-| $U$ | chiral field, $\exp(2i\Pi/f_\pi)$ |
-| $\Pi$ | pion octet |
+| $U$ | chiral field, $\exp(2i\boldsymbol{\pi}/f_\pi)$ |
+| $\boldsymbol{\pi}$ | pion octet |
 | $f_\pi$ | decay constant |
 | $B_0$ | $-\langle\bar qq\rangle/f_\pi^2$ |
 | $\chi$ | $2B_0\mathcal M$ |

@@ -78,12 +78,12 @@ G_{\tilde A,\tilde B}(\tau)
 $$
 The only $\tau$-dependence is through $e^{\tau(E_a-E_b)}$. For the KMS boundary at $\tau=t+i\beta$, the factor $e^{(E_a-E_b)i\beta}$ combines with the Boltzmann weight to reverse the ordering; for commuting operators, this produces the ordinary periodic thermal propagator. In the infinite-mode field case the sum over energy differences becomes an integral and the Matsubara sum is the Fourier transform of the circle correlator; the finite-dimensional formula is the truncation to a finite set of modes. The thermal circle is thus not an approximation imposed on the finite-dimensional system; it is the natural Fourier language of its KMS correlators.
 
-**The two-level check.** For $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and a corner unit $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$,
+**The two-level check.** For $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},--}$ and a corner unit $L\in\widetilde\Pi_{\mathrm{id},++}\mathbb B\widetilde\Pi_{\mathrm{id},--}$,
 $$
 G_{L^*,L}(\tau)
 =2\,\mathrm{Sc}\!\left(\tilde\rho_\beta e^{\tau\tilde H_{\Psi,\mathrm{ham}}}L^*e^{-\tau\tilde H_{\Psi,\mathrm{ham}}}L\right).
 $$
-Since $e^{\tau\tilde H}L^*e^{-\tau\tilde H}=e^{\tau\omega}L^*$ and $L^*L=\widetilde\Pi_{\mathrm{id},-}$,
+Since $e^{\tau\tilde H}L^*e^{-\tau\tilde H}=e^{\tau\omega}L^*$ and $L^*L=\widetilde\Pi_{\mathrm{id},--}$,
 $$
 G_{L^*,L}(\tau)=e^{\tau\omega}p_1=\frac{e^{\tau\omega}}{1+e^{\beta\omega}}.
 $$
@@ -119,7 +119,7 @@ The rescaled parameter is the thermal time $t=\beta s$; the Hamiltonian flow $\a
 
 ## Worked Values and Limiting Checks
 
-Take the shifted qubit Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$. Then $x=e^{-\beta\omega}=1/3$, $Z=4/3$, $p_0=3/4$, $p_1=1/4$. The fundamental Matsubara spacing is
+Take the shifted qubit Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},--}$ and $\beta\omega=\log3$. Then $x=e^{-\beta\omega}=1/3$, $Z=4/3$, $p_0=3/4$, $p_1=1/4$. The fundamental Matsubara spacing is
 $$
 \omega_1^{(\mathrm B)}=\frac{2\pi}{\beta}=\frac{2\pi\omega}{\log3}\approx5.719\,\omega,
 $$

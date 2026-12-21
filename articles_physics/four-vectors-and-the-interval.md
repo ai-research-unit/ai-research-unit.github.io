@@ -42,7 +42,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the sector, its basis, its coordinate blocks and its position among the six subspaces | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html), [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
-| the norm, its signs, the inverse formula, the invertibles and the zero-divisor cone | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the norm, its signs, the inverse formula, the invertibles and the zero-divisor cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the four forms, their Gram matrices and their inertia on the sector | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the products, the symmetric and antisymmetric decomposition and the cross-product formula | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the bracket, the anticommutator and the Lie algebra of the sector | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
@@ -91,7 +91,7 @@ with no temporal part and no dependence on $r'_{1t}$ or $r'_{2t}$. The temporal 
 
 For a momentum $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ the eigenvalues are $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$, the two frequencies are $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rap}}}$ for a massive momentum, and the product is the mass squared.
 
-The eigenprojectors lie in the other sector. They are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\mp i\vec u_p)$, Hermitian idempotents, so $\tilde\Pi_{\mathrm{id},\pm}\in\mathbb{B}_{\Psi}$ although $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$. The decomposition of a material element is written with informational idempotents.
+The eigenprojectors lie in the other sector. They are $\tilde\Pi_{\mathrm{id},++}=\frac12(e_t- i\vec u_p),\quad \tilde\Pi_{\mathrm{id},--}=\frac12(e_t+ i\vec u_p)$, Hermitian idempotents, so $\tilde\Pi_{\mathrm{id},++}\in\mathbb{B}_{\Psi},\quad \tilde\Pi_{\mathrm{id},--}\in\mathbb{B}_{\Psi}$ although $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$. The decomposition of a material element is written with informational idempotents.
 
 Two null sets coincide here and nowhere else. On the sector the K norm is minus the algebraic norm, so lightlike and massless are one equation. That coincidence is *The K Norm and the Indefinite Structure*, §*The Six Restrictions*, and it is used here as a boundary rather than reproved.
 
@@ -393,32 +393,44 @@ The two cases are the exceptional point and the massless point, and they are not
 **The eigenprojectors are Hermitian idempotents and they are not material.** With $\vec u_p=\vec p/\lvert\vec p\rvert$,
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\frac12\bigl(e_t\mp i\vec u_p\bigr),
+\tilde\Pi_{\mathrm{id},++}=\frac12\bigl(e_t- i\vec u_p\bigr),
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm},
+\tilde\Pi_{\mathrm{id},++}^{*}=\tilde\Pi_{\mathrm{id},++},
 \qquad
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,
 \qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\frac12\bigl(e_t+ i\vec u_p\bigr),
+\qquad
+\tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},
+\qquad
+\tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--},
+\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,
+\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,
 $$
 
-and the element reconstructs as $\tilde P_{\Phi}=\eta_{+}\tilde\Pi_{\mathrm{id},+}+\eta_{-}\tilde\Pi_{\mathrm{id},-}$. The projectors satisfy $\tilde P_{\Phi}\tilde\Pi_{\mathrm{id},\pm}=\eta_{\pm}\tilde\Pi_{\mathrm{id},\pm}$, so they are right eigenprojectors, and the reconstruction is exact.
+and the element reconstructs as $\tilde P_{\Phi}=\eta_{+}\tilde\Pi_{\mathrm{id},++}+\eta_{-}\tilde\Pi_{\mathrm{id},--}$. The projectors satisfy $\tilde P_{\Phi}\tilde\Pi_{\mathrm{id},++}=\eta_{+}\tilde\Pi_{\mathrm{id},++},\quad \tilde P_{\Phi}\tilde\Pi_{\mathrm{id},--}=\eta_{-}\tilde\Pi_{\mathrm{id},--}$, so they are right eigenprojectors, and the reconstruction is exact.
 
 Each projector is a null element, and that is the whole point of the display. A pure state is a null element of the algebra, so the two pieces into which a massive momentum splits are lightlike. The momentum is not null; its two spectral components are. The mass is the product of the two eigenvalues, which are scalars, and the null set is not closed under addition: the sum of two null elements need not be null, and that is why a massive momentum can be written as a sum of two lightlike pieces.
 
-The projectors lie in the informational sector while the momentum lies in the material one. Two statements are involved and only the second is specific to this element. First, there is no non-zero anti-Hermitian idempotent: if $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}^{*}=-\tilde\Pi_{\mathrm{id}}$, then $\tilde\Pi_{\mathrm{id}}^{*}=(\tilde\Pi_{\mathrm{id}}^{2})^{*}=\tilde\Pi_{\mathrm{id}}^{*}\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, so $\tilde\Pi_{\mathrm{id}}=0$. The projectors therefore cannot be material. Second, they are exactly the Hermitian ones, because the spectral projectors of a semisimple element are polynomials in it,
+The projectors lie in the informational sector while the momentum lies in the material one. Two statements are involved and only the second is specific to this element. First, there is no non-zero anti-Hermitian idempotent: if $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}^{*}=-\tilde Q_{\mathrm{id}}$, then $\tilde Q_{\mathrm{id}}^{*}=(\tilde Q_{\mathrm{id}}^{2})^{*}=\tilde Q_{\mathrm{id}}^{*}\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$, so $\tilde Q_{\mathrm{id}}=0$. The projectors therefore cannot be material. Second, they are exactly the Hermitian ones, because the spectral projectors of a semisimple element are polynomials in it,
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\frac{\tilde P_{\Phi}-\eta_\mp e_t}{\eta_{\pm}-\eta_\mp},
+\tilde\Pi_{\mathrm{id},++}=\frac{\tilde P_{\Phi}-\eta_- e_t}{\eta_{+}-\eta_-},
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\frac{\tilde P_{\Phi}-\eta_+ e_t}{\eta_{-}-\eta_+},
 $$
 
 and the interpolation of the two imaginary eigenvalues returns $\frac12(e_t\mp i\vec u_p)$. Non-Hermitian idempotents do exist in the algebra: for a real unit $\vec u$ and a null complex unit vector $\vec u_w$ orthogonal to it, $\tfrac12(e_t+i\vec u-\vec u_w)$ is idempotent and not Hermitian. They are simply not the spectral projectors of this element. The modes of a four-vector are therefore states, and the sector that carries the vector does not carry its own decomposition.
 
 The spectral decomposition is the one operation of this entry that leaves the sector and re-enters it. The element is material, the projectors are informational, the eigenvalues are imaginary scalars, and the reconstruction is a sum of informational elements with imaginary coefficients whose result is material. That is the algebra's version of the statement that a mode decomposition is a change of description and not a change of object.
 
-The eigenprojectors are also the idempotents of the decomposition of the momentum. The pair $\{\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\}$ is a complete set of orthogonal idempotents, so it defines a decomposition of the algebra relative to the momentum, with $\tilde P_{\Phi}$ acting as $\eta_{+}$ on the first space and $\eta_{-}$ on the second. The statement and its proofs are *The Biquaternion Eigenvalue Decomposition*; the entry uses only the pair and the two eigenvalues.
+The eigenprojectors are also the idempotents of the decomposition of the momentum. The pair $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$ is a complete set of orthogonal idempotents, so it defines a decomposition of the algebra relative to the momentum, with $\tilde P_{\Phi}$ acting as $\eta_{+}$ on the first space and $\eta_{-}$ on the second. The statement and its proofs are *The Biquaternion Eigenvalue Decomposition*; the entry uses only the pair and the two eigenvalues.
 
 ## The Seven Four-Vectors
 
@@ -500,9 +512,9 @@ Boundary. The reading names roles. It does not claim that every observable is a 
 
 Read: the eigenprojector display and the idempotent argument of §*The Spectrum of a Biquaternion*.
 
-The two spectral projectors of a momentum are Hermitian idempotents, so they lie in the informational half. The momentum lies in the material half. The decomposition $\eta_{+}\tilde\Pi_{\mathrm{id},+}+\eta_{-}\tilde\Pi_{\mathrm{id},-}$ therefore writes a material element as a combination of informational ones with imaginary coefficients.
+The two spectral projectors of a momentum are Hermitian idempotents, so they lie in the informational half. The momentum lies in the material half. The decomposition $\eta_{+}\tilde\Pi_{\mathrm{id},++}+\eta_{-}\tilde\Pi_{\mathrm{id},--}$ therefore writes a material element as a combination of informational ones with imaginary coefficients.
 
-An idempotent cannot be anti-Hermitian. If $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}^{*}=-\tilde\Pi_{\mathrm{id}}$, then $\tilde\Pi_{\mathrm{id}}^{*}=(\tilde\Pi_{\mathrm{id}}^{2})^{*}=\tilde\Pi_{\mathrm{id}}^{*}\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, hence $\tilde\Pi_{\mathrm{id}}=0$. There is therefore no material idempotent and no decomposition of a four-vector inside its own sector. The projectors that do occur are the Hermitian ones, obtained as the interpolation of the element at its two eigenvalues; the algebra also contains non-Hermitian idempotents, which are not the spectral projectors of anything in this entry.
+An idempotent cannot be anti-Hermitian. If $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}^{*}=-\tilde Q_{\mathrm{id}}$, then $\tilde Q_{\mathrm{id}}^{*}=(\tilde Q_{\mathrm{id}}^{2})^{*}=\tilde Q_{\mathrm{id}}^{*}\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$, hence $\tilde Q_{\mathrm{id}}=0$. There is therefore no material idempotent and no decomposition of a four-vector inside its own sector. The projectors that do occur are the Hermitian ones, obtained as the interpolation of the element at its two eigenvalues; the algebra also contains non-Hermitian idempotents, which are not the spectral projectors of anything in this entry.
 
 The modes are null elements. A pure state is a null element, and the projectors of a massive momentum are pure states. The two pieces of a massive momentum are lightlike even though the momentum is not, which is why the mass can be a product of two lightlike eigenvalues while the momentum is timelike.
 
@@ -624,7 +636,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -644,7 +656,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the group | $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO_{+}(1,3)$, $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$ |
 | the factorisation | $\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, boost informational, rotation material |
 | the spectrum | $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$; $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rap}}}$; $f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}$ |
-| the projectors | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents, null elements, in $\mathbb{B}_{\Psi}$ |
+| the projectors | $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t- i\vec u_p),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t+ i\vec u_p)$, Hermitian idempotents, null elements, in $\mathbb{B}_{\Psi}$ |
 | the degeneracies | $\vec p=0$: repeated eigenvalue; $E=\lvert\vec p\rvert$: null element, one zero eigenvalue |
 | the null set | the zero-divisor cone, real dimension three, apex excluded from the divisors |
 | the multiplicativity | $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, so causal character composes |
@@ -667,7 +679,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the rapidity | $\theta_{\mathrm{rap}}$ | $\tanh\theta_{\mathrm{rap}}=\lvert\vec p\rvert/E$ |
 | the eigenvalues | $\eta_{\pm}$ | $i(E\pm\lvert\vec p\rvert)$ |
 | the frequencies | $f_{\mathrm{dop},\pm}$ | $\eta_{\pm}/i=m\,e^{\pm\theta_{\mathrm{rap}}}$ |
-| the projectors | $\tilde\Pi_{\mathrm{id},\pm}$ | $\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents |
+| the projectors | $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | $\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents |
 | the four-velocity | $\tilde V_{\Phi}$ | $i\gamma e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, norm $-1$ |
 | the four-momentum | $\tilde P_{\Phi}$ | $iEe_t+\vec p$, norm $-m^{2}$ |
 | the four-wavevector | $\tilde\Upsilon_{\Phi}$ | $i\omega e_t+\vec\nu_\Phi$, norm zero for light |
@@ -683,4 +695,4 @@ The partition. [Relations between the N Norm and the Regular and Radial Strata: 
 
 The group of invertibles. [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html) reads the complement of the cone as the set of reversible processes.
 
-The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) owns the norm, the invertibles and the cone.
+The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) owns the norm, the invertibles and the cone.

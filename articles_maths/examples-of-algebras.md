@@ -15,7 +15,7 @@ The following table is the summary; each entry is justified in the sections belo
 |---|---|---|---|---|---|---|
 | $\mathbb{R}$ | $1$ | $\mathbb{R}$ | $\mathbb{R}\setminus\{0\}$ | none | $0,\ \mathbb{R}$ | field, division |
 | $\mathbb{C}$ | $2$ | $\mathbb{C}$ | $\mathbb{C}\setminus\{0\}$ | none | $0,\ \mathbb{C}$ | field, division |
-| $\mathbb{C}_{\mathrm{spl}}$ | $2$ | $\mathbb{C}_{\mathrm{spl}}$ | $\langle u\rangle_{*} \neq 0$ | yes | $0,\ \mathbb{C}_{\mathrm{spl}}\Pi_{1,2},\ \mathbb{C}_{\mathrm{spl}}$ | semisimple, not simple |
+| $\mathbb{C}_{\mathrm{spl}}$ | $2$ | $\mathbb{C}_{\mathrm{spl}}$ | $\langle u\rangle_{*} \neq 0$ | yes | $0,\ \mathbb{C}_{\mathrm{spl}}\Pi_{\mathrm{id},++},\ \mathbb{C}_{\mathrm{spl}},\quad 0,\ \mathbb{C}_{\mathrm{spl}}\Pi_{\mathrm{id},--},\ \mathbb{C}_{\mathrm{spl}}$ | semisimple, not simple |
 | $\mathbb{C}_{\mathrm{dln}}$ | $2$ | $\mathbb{C}_{\mathrm{dln}}$ | $x \neq 0$ | yes | $(\varepsilon^m)$ | local, not semisimple |
 | $\mathbb{H}$ | $4$ | $\mathbb{R}$ | $\mathbb{H}\setminus\{0\}$ | none | $0,\ \mathbb{H}$ | division, simple |
 | $\mathbb{B}_{\mathrm{spl}}$ | $8$ | $\mathbb{C}_{\mathrm{spl}}$ | $\langle u\rangle_{\natural} \in {\mathbb{C}_{\mathrm{spl}}}^\times$ | yes | two maximal ideals | semisimple, not simple |

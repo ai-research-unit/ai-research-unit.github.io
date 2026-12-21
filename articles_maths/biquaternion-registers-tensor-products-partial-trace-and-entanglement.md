@@ -182,7 +182,7 @@ The mutual information is therefore twice the entropic entanglement.
 ## Worked Checks
 
 1. **Bell idempotent.** For $\widetilde\Pi_{\mathrm{id},\epsilon}$ with $\epsilon_1\epsilon_2\epsilon_3=1$, the coefficient matrix in the computational basis is unitary up to scale, so $|\det c|=1/2$ and $C=1$. The reductions are $e_t/2$, with $S(\tilde\rho_A)=\ln2$ nats. Hence $S(AB)=0$, $I(A:B)=2\ln2$ nats, and $S(A|B)=-\ln2$ nats.
-2. **Product state.** The rank-one idempotent with $c=\operatorname{diag}(1,0)$ has $\det c=0$, $C=0$, and reduction $\tilde\rho_A=\widetilde\Pi_{\mathrm{id},+}$ of entropy $S(\tilde\rho_A)=0$.
+2. **Product state.** The rank-one idempotent with $c=\operatorname{diag}(1,0)$ has $\det c=0$, $C=0$, and reduction $\tilde\rho_A=\widetilde\Pi_{\mathrm{id},++}$ of entropy $S(\tilde\rho_A)=0$.
 3. **Family with $c=\operatorname{diag}(\cos\theta,\sin\theta)$.** Here $C=2|\sin\theta\cos\theta|=|\sin2\theta|$. The reduced state has eigenvalues $\cos^2\theta$ and $\sin^2\theta$, and
    $$
    S(\tilde\rho_A)=h_{\mathrm{nat}}(\cos^2\theta).

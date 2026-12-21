@@ -102,25 +102,25 @@ For a simple tensor $u\otimes v$ (rank-one matrix $uv^T$), $\sigma=1$.
 
 ### Explicit Checks in $\mathbb B\otimes\mathbb B$
 
-Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units in the computational basis of the declared display. Put $\widetilde\Pi_{\mathrm{id},0}$ and $\widetilde\Pi_{\mathrm{id},1}$ for the two diagonal primitive idempotents.
+Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units in the computational basis of the declared display. Put $\tilde Q_{\mathrm{id},0}$ and $\tilde Q_{\mathrm{id},++}$ for the two diagonal primitive idempotents.
 
 1. **Simple tensor.** Let
    $$
-   T_1=\widetilde\Pi_{\mathrm{id},0}\otimes\widetilde\Pi_{\mathrm{id},0}.
+   T_1=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}.
    $$
    Its flattening rank is $1$, so $\sigma(T_1)=1$ and $H(T_1)=0$.
 2. **Rank-two diagonal tensor.** Let
    $$
-   T=\widetilde\Pi_{\mathrm{id},0}\otimes\widetilde\Pi_{\mathrm{id},0}+\widetilde\Pi_{\mathrm{id},1}\otimes\widetilde\Pi_{\mathrm{id},1}.
+   T=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}+\tilde Q_{\mathrm{id},++}\otimes\tilde Q_{\mathrm{id},++}.
    $$
    As a $4\times4$ matrix this is diagonal with two nonzero entries, so its flattening rank is $2$. Hence $\sigma(T)=2$ and $H(T)=a\log_22=a$.
-3. **Sum bound.** Take $T_1=\widetilde\Pi_{\mathrm{id},0}\otimes\widetilde\Pi_{\mathrm{id},0}$ and $T_2=\widetilde\Pi_{\mathrm{id},1}\otimes\widetilde\Pi_{\mathrm{id},1}$. Both have $\sigma=1$ and $H=0$. Their sum is $T$ from item 2, so
+3. **Sum bound.** Take $T_1=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}$ and $T_2=\tilde Q_{\mathrm{id},++}\otimes\tilde Q_{\mathrm{id},++}$. Both have $\sigma=1$ and $H=0$. Their sum is $T$ from item 2, so
    $$
    \sigma(T_1+T_2)=2,\qquad
    H(T_1+T_2)=a,
    $$
    while $\max_jH(T_j)+a\log_2 2=0+a=a$; the bound is attained.
-4. **Tensor multiplicativity.** For $T$ of rank $2$ and $S=\widetilde\Pi_{\mathrm{id},0}\otimes\widetilde\Pi_{\mathrm{id},0}$ of rank $1$,
+4. **Tensor multiplicativity.** For $T$ of rank $2$ and $S=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}$ of rank $1$,
    $$
    \sigma(T\otimes S)=\operatorname{rank}(T\otimes S)
     =\operatorname{rank}(T)\operatorname{rank}(S)=2\cdot1=2.

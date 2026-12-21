@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-product-of-two-unipotent-elements-and-its-spectrum.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The product of two unipotents $T=U_+U_-$ leaves the norm-one wall; it is regular exactly when $s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-}\notin\{0,2\}$, and its type (elliptic, hyperbolic, complex) is decided by the sign of $s(2-s)$.
+**Claim.** The product of two unipotents $T=U_+U_-$ leaves the norm-one wall; it is regular exactly when $s=\vec\Pi_{\mathrm{nil},+-}\cdot\vec\Pi_{\mathrm{nil},-+}\notin\{0,2\}$, and its type (elliptic, hyperbolic, complex) is decided by the sign of $s(2-s)$.
 
 ## The Load-Bearing Ideas
 

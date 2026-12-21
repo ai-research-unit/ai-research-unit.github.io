@@ -22,7 +22,7 @@ and the spinor is the list $(d_0;d_1,\dots,d_s)$. The number of entries is $1+s$
 
 Four results organise the article. First, a spinor is an element of a Peirce carrier that also satisfies a weight condition: the half-root acts with weights $\tfrac12$ and $-\tfrac12$, each once. Second, semisimplicity of the algebra is exactly what makes the carrier irreducible: in a semisimple algebra a primitive idempotent gives an irreducible carrier, while the upper triangular algebra $T_2$ has a primitive idempotent with a reducible carrier. Third, the weight condition is restrictive: in $M_N(k)$ with the standard frame it holds only for $N=2$, so the column of $M_N$ is a spinor space only in the biquaternion case; for $N>2$ the column is the spin-$(N-1)/2$ carrier of the Peirce chain. Fourth, the column of a matrix model is one picture of the carrier, not its definition, and the number of coordinates $1+s$ is not the spin.
 
-**Setting.** Throughout, $k$ is a field, $A$ is a finite-dimensional unital associative $k$-algebra with $1_A\neq0$, and $e\in A$ is an idempotent with $f=1_A-e$. The corners and the companion count are those of *Peirce Coordinates and Companion Nilpotents*: $A_{st}=e_sAe_t$, $D=A_{\mathrm{id},+}=eAe$, and $s$ is the least number of generators of $A_{\mathrm{nil},-}=fAe$ over $D$. The primitive idempotents are those of *Primitive Idempotents and Minimal Left Ideals*; the module-theoretic comparison, used only for the theorem below, is *Modules over an Algebra* and *Simple and Semisimple Modules*. No form, no involution, no matrix model and no module theory is used in the definition.
+**Setting.** Throughout, $k$ is a field, $A$ is a finite-dimensional unital associative $k$-algebra with $1_A\neq0$, and $e\in A$ is an idempotent with $f=1_A-e$. The corners and the companion count are those of *Peirce Coordinates and Companion Nilpotents*: $A_{st}=e_sAe_t$, $D=A_{++}=eAe$, and $s$ is the least number of generators of $A_{-+}=fAe$ over $D$. The primitive idempotents are those of *Primitive Idempotents and Minimal Left Ideals*; the module-theoretic comparison, used only for the theorem below, is *Modules over an Algebra* and *Simple and Semisimple Modules*. No form, no involution, no matrix model and no module theory is used in the definition.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
@@ -40,13 +40,13 @@ Four results organise the article. First, a spinor is an element of a Peirce car
 
 *Proof.* Every module over a division ring is free. The expansion is unique by the direct sum $D\oplus fAe$.
 
-**Example (the biquaternion).** For $A=\mathbb{B}$, $e=\tilde\Pi_{\mathrm{id},+}$, $f=\tilde\Pi_{\mathrm{id},-}$, one has $D=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}$, $s=1$, and
+**Example (the biquaternion).** For $A=\mathbb{B}$, $e=\tilde\Pi_{\mathrm{id},++}$, $f=\tilde\Pi_{\mathrm{id},--}$, one has $D=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\cong\mathbb{C}$, $s=1$, and
 
 $$
-C(\tilde\Pi_{\mathrm{id},+})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-}\cong\mathbb{C}^2 .
+C(\tilde\Pi_{\mathrm{id},++})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\cong\mathbb{C}^2 .
 $$
 
-The two coordinates are the coefficient of the idempotent and the coefficient of the companion nilpotent. The other idempotent gives $C(\tilde\Pi_{\mathrm{id},-})=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, a second carrier with the same structure. The two are different subspaces of the algebra and the same two-dimensional complex space up to isomorphism.
+The two coordinates are the coefficient of the idempotent and the coefficient of the companion nilpotent. The other idempotent gives $C(\tilde\Pi_{\mathrm{id},--})=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$, a second carrier with the same structure. The two are different subspaces of the algebra and the same two-dimensional complex space up to isomorphism.
 
 ## The Definition of a Spinor
 
@@ -79,19 +79,22 @@ The condition of the previous section isolates one object. Two names are built o
 **Definition (Dirac spinor).** A **Dirac spinor** is an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$, the two parts being its two components in the decomposition of $\mathbb{B}$ into minimal left ideals,
 
 $$
-\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u),
+\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),
+,\qquad 
+\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u),
 $$
 
 for a declared unit imaginary direction $\vec u$, and each part is an elementary spinor of complex dimension two.
 
 **Proposition.** The two parts are closed under left multiplication, and each is an elementary spinor.
 
-*Proof.* For $x\in\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $a\in\mathbb{B}$, the product $ax=(a)(x\tilde\Pi_{\mathrm{id},+})=(ax)\tilde\Pi_{\mathrm{id},+}$ lies in $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, because $\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+}$; the same for $\tilde\Pi_{\mathrm{id},-}$. So the summands are left-invariant and the decomposition is a decomposition into left submodules. Each summand is $\mathbb{C}^2$ over $\mathbb{C}$, and on it the half-root $\tfrac12iL_{\vec u}$ has the weights $+\tfrac12$ and $-\tfrac12$, each once, so each is a carrier of the elementary type. The two summands are the two columns of the algebra, $\mathbb{C}E_{11}\oplus\mathbb{C}E_{21}$ and $\mathbb{C}E_{12}\oplus\mathbb{C}E_{22}$ for $\vec u=\vec e_z$.
+*Proof.* For $x\in\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $a\in\mathbb{B}$, the product $ax=(a)(x\tilde\Pi_{\mathrm{id},++})=(ax)\tilde\Pi_{\mathrm{id},++}$ lies in $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$, because $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++}$; the same for $\tilde\Pi_{\mathrm{id},--}$. So the summands are left-invariant and the decomposition is a decomposition into left submodules. Each summand is $\mathbb{C}^2$ over $\mathbb{C}$, and on it the half-root $\tfrac12iL_{\vec u}$ has the weights $+\tfrac12$ and $-\tfrac12$, each once, so each is a carrier of the elementary type. The two summands are the two columns of the algebra, $\mathbb{C}E_{11}\oplus\mathbb{C}E_{21}$ and $\mathbb{C}E_{12}\oplus\mathbb{C}E_{22}$ for $\vec u=\vec e_z$.
 
 **Remark (the multiplicity, and why the pair is not a repetition).** As a left module $\mathbb{B}\cong\mathbb{C}^2\otimes\mathbb{C}^2$, and left multiplication acts on the first factor alone. The first factor is the spin; the second, of dimension two, is a multiplicity. The idempotent multiplies on the right, so it acts on the second factor only, and its two summands are the two lines of that factor tensored with the whole spin space. The Dirac spinor is therefore a carrier of spin $\tfrac12$ with multiplicity two, and the pair of elementary spinors is the two lines of the multiplicity, not two copies of one state. This is what the definition buys and what a definition by "a pair of spinors" alone would miss.
 
-**Remark (the declared direction).** The direction $\vec u$ inside $\tilde\Pi_{\mathrm{id},\pm}$ is the only datum of the second definition, and it is declared, not derived. A change of $\vec u$ changes the decomposition; it changes neither the dimension, nor the spin, nor the number of parts. The definition of the elementary spinor names no direction at all, so the two definitions differ in exactly one respect: the second names the direction that selects its two parts.
+**Remark (the declared direction).** The direction $\vec u$ inside $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ is the only datum of the second definition, and it is declared, not derived. A change of $\vec u$ changes the decomposition; it changes neither the dimension, nor the spin, nor the number of parts. The definition of the elementary spinor names no direction at all, so the two definitions differ in exactly one respect: the second names the direction that selects its two parts.
 
 **Remark (what the two definitions do not use).** No Clifford relation, no Pauli array, no gamma matrix, no gamma basis operator, no volume element and no second rotation triple. The two parts are the two summands of a decomposition into left ideals, and the summands are isomorphic copies of one module: the index that separates them is a copy index, which is also the multiplicity of the remark above, and it is not a chirality (*Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*). A triple cannot separate them, because every left multiplier commutes with every right multiplier and therefore acts on the two summands in the same way. What the operator chirality of that article names is the side on which an operator multiplies, read from the operator and not from this decomposition; the two values of a basis operator are its two eigenspaces on a carrier, and those are not these two copies.
 
@@ -103,16 +106,16 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 
 | from the corners | element | type | what it is |
 |---|---|---|---|
-| the two diagonal corners | $\tilde\Pi_{\mathrm{id},\pm}$ | Hermitian, idempotent | the two populations along $\vec u_{\mathrm r}$ |
+| the two diagonal corners | $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | Hermitian, idempotent | the two populations along $\vec u_{\mathrm r}$ |
 | the symmetric part of the mixed corners | $\tfrac12 i\vec u_{\mathrm r3}$ | Hermitian | the real part of the coherence |
 | the antisymmetric part of the mixed corners | $\tfrac12\vec u_{\mathrm r2}$ | anti-Hermitian | the generator that exchanges the two populations |
 | $i$ times the antisymmetric part | $\tfrac12 i\vec u_{\mathrm r2}$ | Hermitian | the imaginary part of the coherence |
 
-**The pure states are the idempotents.** The normalized states are $\tilde\rho=\tfrac12(e_t+i\vec s)$ with $\lvert\vec s\rvert\le1$; purity is $\lvert\vec s\rvert=1$, and then $\tilde\rho=\tfrac12(e_t+i\vec u)=\tilde\Pi_{\mathrm{id},+}(\vec u)$ exactly. So the pure states are the Peirce idempotents, they fill the sphere and not the ball, the axis is the Bloch vector of $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and $\tilde\Pi_{\mathrm{id},-}$ is the antipodal pure state. A Peirce basis is therefore a pair of antipodal pure states together with the two coherences between them, and the family of Peirce bases is indexed by the sphere of axes times the circle of frames.
+**The pure states are the idempotents.** The normalized states are $\tilde\rho=\tfrac12(e_t+i\vec s)$ with $\lvert\vec s\rvert\le1$; purity is $\lvert\vec s\rvert=1$, and then $\tilde\rho=\tfrac12(e_t+i\vec u)=\tilde\Pi_{\mathrm{id},++}(\vec u)$ exactly. So the pure states are the Peirce idempotents, they fill the sphere and not the ball, the axis is the Bloch vector of $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$, and $\tilde\Pi_{\mathrm{id},--}$ is the antipodal pure state. A Peirce basis is therefore a pair of antipodal pure states together with the two coherences between them, and the family of Peirce bases is indexed by the sphere of axes times the circle of frames.
 
-**The diagonal reads the weight, the off-diagonal reads the phase.** With the expectation $\langle\tilde H\rangle_{\tilde\rho}=\mathrm{Sc}(\tilde\rho\tilde H^{*})/\mathrm{Sc}(\tilde\rho)=h_t+\vec s\cdot\vec h_{\Psi}$ for $\tilde H=h_te_t+i\vec h$, and with $\tilde\rho=\tilde\Pi_{\mathrm{id},\pm}$, where $\vec s=\pm\vec u_{\mathrm r}$,
+**The diagonal reads the weight, the off-diagonal reads the phase.** With the expectation $\langle\tilde H\rangle_{\tilde\rho}=\mathrm{Sc}(\tilde\rho\tilde H^{*})/\mathrm{Sc}(\tilde\rho)=h_t+\vec s\cdot\vec h_{\Psi}$ for $\tilde H=h_te_t+i\vec h$, and with $\tilde\rho=\tilde\Pi_{\mathrm{id},++},\quad \tilde\rho=\tilde\Pi_{\mathrm{id},--}$, where $\vec s=\pm\vec u_{\mathrm r}$,
 
-| observable | $\langle\cdot\rangle_{\tilde\Pi_{\mathrm{id},+}}$ | $\langle\cdot\rangle_{\tilde\Pi_{\mathrm{id},-}}$ |
+| observable | $\langle\cdot\rangle_{\tilde\Pi_{\mathrm{id},++}}$ | $\langle\cdot\rangle_{\tilde\Pi_{\mathrm{id},--}}$ |
 |---|---|---|
 | $e_t$ | $1$ | $1$ |
 | $\tfrac12 i\vec u_{\mathrm r}$ | $+\tfrac12$ | $-\tfrac12$ |
@@ -121,7 +124,7 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 
 The axis observable separates the two populations with the values $\pm\tfrac12$, and the two transverse observables are blind to both: their expectation vanishes on either eigenstate, because they are orthogonal to the axis. They are the observables that respond to a superposition and not to a population.
 
-**The coherences are not populations.** $\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\pm}\vec\Pi_{\mathrm{nil},\mp\pm}\bigr)=0$ on both signs, and the mixed elements are never Hermitian, so they are not observables and carry no weight of their own. The two Hermitian combinations of them, $\tfrac12i\vec u_{\mathrm r2}$ and $\tfrac12i\vec u_{\mathrm r3}$, do.
+**The coherences are not populations.** $\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-+}\bigr)=0,\quad \mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},+-}\bigr)=0$ on both signs, and the mixed elements are never Hermitian, so they are not observables and carry no weight of their own. The two Hermitian combinations of them, $\tfrac12i\vec u_{\mathrm r2}$ and $\tfrac12i\vec u_{\mathrm r3}$, do.
 
 **The two transverse observables cannot be sharp together.** With $h_k:=\tfrac12i\vec u_k$ and $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$,
 
@@ -134,9 +137,13 @@ the relations of $\mathfrak{su}(2)$ with Hermitian generators; the commutator of
 **The ladder moves the label and leaves the state set.** With the value read as the column, left multiplication raises and lowers:
 
 $$
-\vec\Pi_{\mathrm{nil},+}\,\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\,\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-},\qquad
-\vec\Pi_{\mathrm{nil},\pm}\,\tilde\Pi_{\mathrm{id},\pm}=0 .
+\vec\Pi_{\mathrm{nil},+-}\,\tilde\Pi_{\mathrm{id},--}=\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\,\tilde\Pi_{\mathrm{id},++}=\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\,\tilde\Pi_{\mathrm{id},++}=0 .
+,\qquad 
+\vec\Pi_{\mathrm{nil},+-}\,\tilde\Pi_{\mathrm{id},--}=\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\,\tilde\Pi_{\mathrm{id},++}=\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},-+}\,\tilde\Pi_{\mathrm{id},--}=0 .
 $$
 
 The raising operator applied to the lower population does not give the upper population: it gives the coherence, which is not a state. So the two nilpotents are the ladder operators of the frame in the raising and lowering of the Peirce index, and the operation that genuinely carries one population to the other is the *group* element generated by the anti-Hermitian half, not the algebra element itself.
@@ -169,7 +176,7 @@ and $kE_{12}$ is a proper left-invariant subspace: $E_{11}E_{12}=E_{12}$, $E_{22
 
 ## What the Definition Is Not
 
-**It is not a corner.** The space $A_{\mathrm{id},+}$ is the coefficient algebra, and a general element of it is a matrix of labels. The spinor uses $A_{\mathrm{id},+}$ for its first coordinate and $A_{\mathrm{nil},-}$ for the rest; neither corner alone is the carrier.
+**It is not a corner.** The space $A_{++}$ is the coefficient algebra, and a general element of it is a matrix of labels. The spinor uses $A_{++}$ for its first coordinate and $A_{-+}$ for the rest; neither corner alone is the carrier.
 
 **It is not a column.** A column appears when the algebra is written as $M_N(k)$ and the carrier is read on the first column of the matrix. That picture requires a basis of $A$ and the identification $A\cong M_N(k)$; it is not available in a general algebra. The column is the image of $C(e)$ under one model, not the object.
 
@@ -181,7 +188,7 @@ and $kE_{12}$ is a proper left-invariant subspace: $E_{11}E_{12}=E_{12}$, $E_{22
 
 | algebra | idempotent | $D$ | $s$ | carrier | irreducible? | spinor? |
 |---|---|---|---|---|---|---|
-| $\mathbb{B}=M_2(\mathbb{C})$ | $\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{C}$ | $1$ | $\mathbb{C}^2$ | yes | yes |
+| $\mathbb{B}=M_2(\mathbb{C})$ | $\tilde\Pi_{\mathrm{id},++}$ | $\mathbb{C}$ | $1$ | $\mathbb{C}^2$ | yes | yes |
 | $M_2(k)$ | $E_{11}$ | $k$ | $1$ | $k^2$ | yes | yes |
 | $M_3(k)$ | $E_{11}$ | $k$ | $2$ | $k^3$ | yes | no |
 | $M_N(k)$ | $E_{11}$ | $k$ | $N-1$ | $k^N$ | yes | no, $N>2$ |
@@ -222,7 +229,7 @@ with two simple components, the two graded halves; a primitive idempotent of eit
 
 A spinor is an element of the Peirce carrier $C(e)=Ae=eAe\oplus fAe$ of an idempotent $e$ when the half-root $\tfrac12h$, with $h=2e-1_A$, acts on $C(e)$ by left multiplication with the weights $+\tfrac12$ and $-\tfrac12$, each once over $D$. In coordinates over $D=eAe$ it is the vector $(d_0;d_1,\dots,d_s)$ with one diagonal entry and one entry for each of the $s$ companion directions. The definition uses an idempotent, a subspace, a square-zero corner and the weight condition; it does not use a matrix model or a column.
 
-Two names are built on it. An **elementary spinor** is an element of a complex two-dimensional carrier on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta$ about $\vec u$ multiplies it by $e^{-i\theta\vec u\cdot\vec S}$. A **Dirac spinor** is an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$ whose two parts are its two components in the decomposition into minimal left ideals, with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ for a declared direction $\vec u$, and each part is an elementary spinor of complex dimension two. The two parts are the two lines of the multiplicity in $\mathbb{B}\cong\mathbb{C}^2\otimes\mathbb{C}^2$; the idempotent multiplies on the right, so no triple of left multipliers can tell the two parts apart, and the side of the multiplication is what does. The elementary spinor names no direction; the Dirac spinor names the direction that selects its two parts.
+Two names are built on it. An **elementary spinor** is an element of a complex two-dimensional carrier on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta$ about $\vec u$ multiplies it by $e^{-i\theta\vec u\cdot\vec S}$. A **Dirac spinor** is an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$ whose two parts are its two components in the decomposition into minimal left ideals, with $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$ for a declared direction $\vec u$, and each part is an elementary spinor of complex dimension two. The two parts are the two lines of the multiplicity in $\mathbb{B}\cong\mathbb{C}^2\otimes\mathbb{C}^2$; the idempotent multiplies on the right, so no triple of left multipliers can tell the two parts apart, and the side of the multiplication is what does. The elementary spinor names no direction; the Dirac spinor names the direction that selects its two parts.
 
 In a semisimple algebra the primitive idempotents are exactly the idempotents with irreducible carriers, and $D$ is a division ring, so the carrier is $D^{1+s}$. Without semisimplicity the equivalence fails: the upper triangular algebra has a primitive idempotent with a reducible carrier. Irreducibility is not the spinor condition; the weight string is. In $M_N(k)$ with a primitive idempotent, $s=N-1$ and the carrier has $N$ coordinates. The weight condition holds only for $N=2$, so the biquaternion is the only matrix case in which those coordinates are spinor coordinates; for $N>2$ the carrier is the spin-$(N-1)/2$ module and the coordinates are Peirce coordinates.
 
@@ -243,7 +250,7 @@ In a semisimple algebra the primitive idempotents are exactly the idempotents wi
 | $(d_0;d_1,\dots,d_s)$ | The coordinates of a spinor |
 | $\tfrac12h$ with weights $\pm\tfrac12$ | The condition that makes $C(e)$ a spinor space |
 | elementary spinor | an element of a two-dimensional carrier satisfying that condition |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ | the idempotents of the declared direction $\vec u$, the two parts of a Dirac spinor |
+| $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$ | the idempotents of the declared direction $\vec u$, the two parts of a Dirac spinor |
 | Dirac spinor | an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$, its two parts the two minimal left ideals |
 
 ## Further Reading

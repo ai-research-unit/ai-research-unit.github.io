@@ -43,7 +43,9 @@ $$
 where $A_{1,i}$ and $A_{j,k}$ are complex tensors. The subscripts $1,i$ and $i\vec u_{\mathrm r},k$ name the units that build the two complex tensors; they are the notation of the source and are kept here. The idempotent form is
 
 $$
-A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-},\qquad \Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}),
+A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),
+,\qquad 
+A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r}),
 $$
 
 with
@@ -53,7 +55,7 @@ A_{(1)}=A_{1,i}+A_{j,k}=A_0+A_2+i(A_1+A_3),\qquad
 A_{(2)}=A_{1,i}-A_{j,k}=A_0-A_2+i(A_1-A_3).
 $$
 
-The two complex tensors $A_{(1)}$ and $A_{(2)}$ are the **idempotent coordinates** of $A$. They are the components written $X^+$ and $X^-$ in *Least Squares and Total Least Squares over the Reduced Biquaternions*, and they satisfy $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$, $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$, $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$. The element convention of *Algebra and Element Conventions* writes the idempotent coordinates with the sign, $Q_{\mathrm{id},+},Q_{\mathrm{id},-}$; the tensor branch keeps the parentheses $A_{(1)},A_{(2)}$ and the signs $+,-$ for the idempotents $\Pi_{\mathrm{id},\pm}$. The two notations name the same two complex tensors, and the parentheses avoid a collision with the entry indices.
+The two complex tensors $A_{(1)}$ and $A_{(2)}$ are the **idempotent coordinates** of $A$. They are the components written $X^+$ and $X^-$ in *Least Squares and Total Least Squares over the Reduced Biquaternions*, and they satisfy $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$. The element convention of *Algebra and Element Conventions* writes the idempotent coordinates with the sign, $Q_+,Q_-$; the tensor branch keeps the parentheses $A_{(1)},A_{(2)}$ and the signs $+,-$ for the idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$. The two notations name the same two complex tensors, and the parentheses avoid a collision with the entry indices.
 
 **Proposition (the two complex readings).** The map $A\mapsto(A_{(1)},A_{(2)})$ is a bijection from ${\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$ onto the pairs of complex tensors of the same shape. Its inverse is
 
@@ -77,7 +79,7 @@ $$
 
 where $A_{(j)}^{\mathbb C}$ is the entrywise complex conjugate of $A_{(j)}$.
 
-*Proof.* The idempotents $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$ are orthogonal and sum to $1$, so $A\Pi_{\mathrm{id},+}=A_{(1)}\Pi_{\mathrm{id},+}$ and $A\Pi_{\mathrm{id},-}=A_{(2)}\Pi_{\mathrm{id},-}$. The formulas for $A_{1,i}$ and $A_{j,k}$ follow by adding and subtracting. The real formulas follow from $A_{1,i}=A_0+A_1i$ and $A_{j,k}=A_2+A_3i$, using that $A_0,A_1,A_2,A_3$ are real.
+*Proof.* The idempotents $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are orthogonal and sum to $1$, so $A\Pi_{\mathrm{id},++}=A_{(1)}\Pi_{\mathrm{id},++}$ and $A\Pi_{\mathrm{id},--}=A_{(2)}\Pi_{\mathrm{id},--}$. The formulas for $A_{1,i}$ and $A_{j,k}$ follow by adding and subtracting. The real formulas follow from $A_{1,i}=A_0+A_1i$ and $A_{j,k}=A_2+A_3i$, using that $A_0,A_1,A_2,A_3$ are real.
 
 **Remark (the coordinates are independent).** A tensor is zero if and only if both $A_{(1)}$ and $A_{(2)}$ are zero. The two coordinates carry the same amount of information as the four real tensors, and no relation between them is imposed by the algebra: every pair of complex tensors of the given shape occurs. **The two coordinates are independent**; the product later acts on them separately, and the zero divisors later are exactly the nonzero tensors with one coordinate a non-invertible.
 
@@ -110,7 +112,7 @@ $$
 (A^{\mathsf H})^{(k)}=(A^{(n_3+2-k)})^{\mathsf H}\quad(2\le k\le n_3),
 $$
 
-where for a matrix $X$ over $\mathbb{B}_{\mathrm{red}}$ the **bar-transpose** is $X^{\mathsf H}=\bar X^{\mathsf T}$, with the bar acting entrywise. In the two idempotent coordinates it is the pair of the complex conjugate transposes, $X^{\mathsf H}=X_{(1)}^{\mathsf H_{\mathbb C}}\Pi_{\mathrm{id},+}+X_{(2)}^{\mathsf H_{\mathbb C}}\Pi_{\mathrm{id},-}$. The reversal is the convention that makes $A^{\mathsf H}$ the adjoint of the t-product; without it the transform identity of *The t-Product of Reduced Biquaternion Tensors* fails. For $n_3=1$ the reversal is empty and $A^{\mathsf H}$ is the matrix conjugate transpose. The source writes this operation $A^{*}$; the corpus writes $A^{\mathsf H}$ here, because the star $^{*}$ of *Algebra and Element Conventions* is the Hermitian conjugation of an element, not the bar. On an entry the conjugate transpose acts by the bar, $a\mapsto\bar a$, not by the star.
+where for a matrix $X$ over $\mathbb{B}_{\mathrm{red}}$ the **bar-transpose** is $X^{\mathsf H}=\bar X^{\mathsf T}$, with the bar acting entrywise. In the two idempotent coordinates it is the pair of the complex conjugate transposes, $X^{\mathsf H}=X_{(1)}^{\mathsf H_{\mathbb C}}\Pi_{\mathrm{id},++}+X_{(2)}^{\mathsf H_{\mathbb C}}\Pi_{\mathrm{id},--}$. The reversal is the convention that makes $A^{\mathsf H}$ the adjoint of the t-product; without it the transform identity of *The t-Product of Reduced Biquaternion Tensors* fails. For $n_3=1$ the reversal is empty and $A^{\mathsf H}$ is the matrix conjugate transpose. The source writes this operation $A^{*}$; the corpus writes $A^{\mathsf H}$ here, because the star $^{*}$ of *Algebra and Element Conventions* is the Hermitian conjugation of an element, not the bar. On an entry the conjugate transpose acts by the bar, $a\mapsto\bar a$, not by the star.
 
 **Proposition.** The conjugate transpose is an involution and is bar-antilinear:
 
@@ -187,7 +189,7 @@ The identities of this article were recomputed on random tensors of sizes $2\tim
 
 ## Summary
 
-A third-order reduced biquaternion tensor is an array $A\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$. It has four real coefficient tensors $A_0,A_1,A_2,A_3$, two complex tensors $A_{1,i}=A_0+A_1i$ and $A_{j,k}=A_2+A_3i$, and two idempotent coordinates $A_{(1)}=A_{1,i}+A_{j,k}$ and $A_{(2)}=A_{1,i}-A_{j,k}$, with $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$. The set is a free module of rank $n_1n_2n_3$ over $\mathbb{B}_{\mathrm{red}}$, of real dimension $4n_1n_2n_3$ and complex dimension $2n_1n_2n_3$. The frontal transpose transposes the first two modes; the conjugate transpose also conjugates the entries and reverses the slices $2,\dots,n_3$, and it is the adjoint used by the t-product. The Frobenius norm is the Euclidean norm of the real coordinates and equals the square root of the tessarine-Hermitian algebraic norm; the plain, tessarine and Hermitian algebraic sums are not positive definite. **The two complex readings are independent, and the Frobenius norm is the metric of the branch.**
+A third-order reduced biquaternion tensor is an array $A\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$. It has four real coefficient tensors $A_0,A_1,A_2,A_3$, two complex tensors $A_{1,i}=A_0+A_1i$ and $A_{j,k}=A_2+A_3i$, and two idempotent coordinates $A_{(1)}=A_{1,i}+A_{j,k}$ and $A_{(2)}=A_{1,i}-A_{j,k}$, with $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$. The set is a free module of rank $n_1n_2n_3$ over $\mathbb{B}_{\mathrm{red}}$, of real dimension $4n_1n_2n_3$ and complex dimension $2n_1n_2n_3$. The frontal transpose transposes the first two modes; the conjugate transpose also conjugates the entries and reverses the slices $2,\dots,n_3$, and it is the adjoint used by the t-product. The Frobenius norm is the Euclidean norm of the real coordinates and equals the square root of the tessarine-Hermitian algebraic norm; the plain, tessarine and Hermitian algebraic sums are not positive definite. **The two complex readings are independent, and the Frobenius norm is the metric of the branch.**
 
 ## Summary of Notation
 
@@ -198,8 +200,8 @@ A third-order reduced biquaternion tensor is an array $A\in{\mathbb{B}_{\mathrm{
 | $A^{(k)}$ | The $k$-th frontal slice $A(:,:,k)$, an $n_1\times n_2$ matrix |
 | $A_0,A_1,A_2,A_3$ | The four real coefficient tensors, $A=A_0+A_1i+A_2i\vec u_{\mathrm r}+A_3(-\vec u_{\mathrm r})$ |
 | $A_{1,i},A_{j,k}$ | The complex tensors $A_0+A_1i$ and $A_2+A_3i$ |
-| $A_{(1)},A_{(2)}$ | The idempotent coordinates, $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$ |
-| $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ | The idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
+| $A_{(1)},A_{(2)}$ | The idempotent coordinates, $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$ |
+| $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | The idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | $A^{\mathsf T}$ | The frontal transpose, $(A^{\mathsf T})^{(k)}=(A^{(k)})^{\mathsf T}$ |
 | $A^{\mathsf H}$ | The conjugate transpose, with the slices $2,\dots,n_3$ reversed |
 | $\langle A\rangle_*^{1/2}$ | The Frobenius norm, the Euclidean norm of the real coordinates |

@@ -75,7 +75,7 @@ The map is again the restriction of $\mathsf{M}_2$, now to the Hermitian sector.
 | pure state | idempotent $\tfrac12(e_t\pm i\vec u)$, $\lvert\vec u\rvert=1$ | rank-one projector |
 | Born weight | $\dfrac{\langle\tilde{Ϛ}_\Psi,\tilde H_\Psi\rangle_{*}}{\langle\tilde{Ϛ}_\Psi,e_t\rangle_{*}}$ | $\dfrac{\operatorname{tr}(\varrho\mathsf M)}{\operatorname{tr}\varrho}$ |
 | evolution | $\tilde{Ϛ}_\Psi\mapsto\tilde U\tilde{Ϛ}_\Psi\tilde U^{*}$, $\tilde U$ $*$-unitary | $\varrho\mapsto U\varrho U^{\dagger}$ |
-| measurement | $\tilde{Ϛ}_\Psi\mapsto\dfrac{\tilde\Pi\tilde{Ϛ}_\Psi\tilde\Pi}{2\langle\tilde\Pi\tilde{Ϛ}_\Psi\tilde\Pi,e_t\rangle_{*}}$ | $\varrho\mapsto\dfrac{P\varrho P}{\operatorname{tr}(P\varrho)}$ |
+| measurement | $\tilde{Ϛ}_\Psi\mapsto\dfrac{\tilde Q_{\mathrm{id}}\tilde{Ϛ}_\Psi\tilde Q_{\mathrm{id}}}{2\langle\tilde Q_{\mathrm{id}}\tilde{Ϛ}_\Psi\tilde Q_{\mathrm{id}},e_t\rangle_{*}}$ | $\varrho\mapsto\dfrac{P\varrho P}{\operatorname{tr}(P\varrho)}$ |
 
 **The one point of care.** The Hermitian sector is not a subalgebra. The product of two Hermitian elements is Hermitian exactly when they commute, so the standard operator product is not the algebra's product taken inside the sector; it is the product with one conjugation on a factor. The isomorphism $\mathsf{M}_2$ carries that product because it is an algebra map and preserves the adjoint. A map that preserved only the real vector-space structure would fail (E2) here. This is the exact place where a careless proof of equivalence breaks, and it is why the table names the pairing and not only the objects. The factor two in the measurement row is the unit's trace: $\langle e_t,e_t\rangle_{*}=1$ while $\operatorname{tr}e_t=2$, so the normalisation is by twice the pairing, which is the trace in the matrix image.
 
@@ -253,7 +253,7 @@ Equivalence is not only a constraint; it is the ground on which the framework's 
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$ | the Hermitian form, $\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ |
 | $\tilde H_\Psi$ | an observable, a Hermitian element |
 | $\tilde{Ϛ}_\Psi$ | a state, a positive element normalised by $\langle\tilde{Ϛ}_\Psi,e_t\rangle_{*}=\tfrac12$ |
-| $\tilde\Pi$ | an idempotent, the analyser of a measurement |
+| $\tilde Q_{\mathrm{id}}$ | an idempotent, the analyser of a measurement |
 | $\mathsf M$ | the matrix of an observable, $\mathsf M=\mathsf M_2(\tilde H_\Psi)$ |
 | $\varphi,\psi$ | the maps on states and on observables |
 | $D$ | a developed domain of standard physics |

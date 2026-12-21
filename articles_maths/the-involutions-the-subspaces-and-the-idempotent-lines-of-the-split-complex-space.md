@@ -47,14 +47,14 @@ $$
 
 **Proof.** $\bar Q=Q$ reads $q-jq'=q+jq'$, hence $q'=0$; $\bar Q=-Q$ reads $q-jq'=-q-jq'$, hence $q=0$.
 
-Both spaces are one-dimensional, and the algebra is their direct sum. The conjugation is also the exchange of the idempotent coordinates, $\overline{Q_{\mathrm{id},+}}=Q_{\mathrm{id},-}$ and $\overline{Q_{\mathrm{id},-}}=Q_{\mathrm{id},+}$, and it exchanges the two idempotents, $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$. The exchange of coordinates is the reason the bar can be read on the spectrum as the transposition of the two points, which is *The Spectrum and the Two-Point Structure of $\mathbb{C}^{\mathrm{spl}}$ over $\mathbb{R}$*.
+Both spaces are one-dimensional, and the algebra is their direct sum. The conjugation is also the exchange of the idempotent coordinates, $\overline{Q_+}=Q_-$ and $\overline{Q_-}=Q_+$, and it exchanges the two idempotents, $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$ and $\overline{\Pi_{\mathrm{id},--}}=\Pi_{\mathrm{id},++}$. The exchange of coordinates is the reason the bar can be read on the spectrum as the transposition of the two points, which is *The Spectrum and the Two-Point Structure of $\mathbb{C}^{\mathrm{spl}}$ over $\mathbb{R}$*.
 
 ### The Conjugation and the Two Other Marks
 
 Three descriptions of the involution occur in the corpus, and on $\mathbb{C}_{\mathrm{spl}}$ two of them coincide while the third is the identity.
 
 - The **conjugation** of the ring, $j\mapsto-j$, is the involution above.
-- The **exchange of the idempotent coordinates**, $Q_{\mathrm{id},+}\leftrightarrow Q_{\mathrm{id},-}$, is the same map, since $\overline{q\pm q'}=q\mp q'$.
+- The **exchange of the idempotent coordinates**, $Q_+\leftrightarrow Q_-$, is the same map, since $\overline{q\pm q'}=q\mp q'$.
 - The **intrinsic conjugation** ${}^{\natural}$, which reverses the sign of the vector part, is the identity here: there is no vector part to reverse.
 
 A non-commutative algebra with a vector part carries more marks than this one; here the marks act as two maps, the identity and the bar, and the group is $V_2$. The short list has two causes and no third: the ring is commutative, so no involution can be an anti-automorphism without being an automorphism, and the element has no vector part, so the intrinsic conjugation has no carrier.
@@ -67,7 +67,7 @@ The plane carries three decompositions into two subspaces, and it matters which 
 |---|---|---|---|
 | the identity | $\mathbb{C}_{\mathrm{spl}}$, $\{0\}$ | $2+0$ | degenerate |
 | the conjugation | $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | $1+1$ | the eigenspaces of $\bar\cdot$ |
-| the idempotents | $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ | $1+1$ | the minimal ideals |
+| the idempotents | $\mathbb{R}\Pi_{\mathrm{id},++}$, $\mathbb{R}\Pi_{\mathrm{id},--}$ | $1+1$ | the minimal ideals |
 
 ### The Degenerate Decomposition of the Identity
 
@@ -82,12 +82,12 @@ It separates the scalar from the hyperbolic part. The fixed line is the line of 
 The idempotent split is the decomposition
 
 $$
-\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_- , \qquad \Pi_\pm=\tfrac12(1\pm j) ,
+\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--} , \qquad \Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j) ,
 $$
 
-and it is the finest decomposition of the algebra into ideals: the two lines are the two minimal ideals and the only proper non-zero ones (*Ideals and Peirce Decomposition of the Split-Complex Algebra*). No line inside $\mathbb{R}\Pi_+$ is an ideal.
+and it is the finest decomposition of the algebra into ideals: the two lines are the two minimal ideals and the only proper non-zero ones (*Ideals and Peirce Decomposition of the Split-Complex Algebra*). No line inside $\mathbb{R}\Pi_{\mathrm{id},++}$ is an ideal.
 
-**The objection.** The idempotent split is not a refinement of the bar split: the fixed line $\mathbb{R}$ contains the element $\Pi_++\Pi_-=1$ and is not a sum of idempotent lines, and the idempotent line $\mathbb{R}\Pi_+$ meets the fixed line in $\{0\}$. So "finer" needs a meaning.
+**The objection.** The idempotent split is not a refinement of the bar split: the fixed line $\mathbb{R}$ contains the element $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$ and is not a sum of idempotent lines, and the idempotent line $\mathbb{R}\Pi_{\mathrm{id},++}$ meets the fixed line in $\{0\}$. So "finer" needs a meaning.
 
 **The answer.** Fineness is a property of a decomposition into ideals, and there the order is exact: the idempotent split refines every decomposition of the algebra into ideals, and the bar split is not one of those, its summands being the eigenspaces of a map and not ideals. The two splits answer different questions, and the idempotent one is the finest answer to the algebraic question.
 
@@ -122,19 +122,19 @@ The real line is closed under the product and the split imaginary line is not.
 
 So the real line is a subalgebra, in fact the smallest one, and the split imaginary line is not: it is closed under addition and under multiplication by reals, and the product of two of its elements falls out of it. The consequence is structural. The fixed part of the involution is a ring and the anti-fixed part is only a module over that ring. The failure is the split sign itself: with $j^2=-1$ the anti-fixed line of the complex conjugation would be closed, and the complex field would have two subrings where the split ring has one.
 
-The two lines together generate the algebra. The unital subalgebras are therefore $\mathbb{R}$ and $\mathbb{C}_{\mathrm{spl}}$ alone, since a unital subalgebra containing an element off the real line is two-dimensional. The non-unital ones are $\{0\}$ and the two idempotent lines $\mathbb{R}\Pi_\pm$, which are closed because $\Pi_\pm^2=\Pi_\pm$; the split imaginary line is not among them. The classification of the subalgebras is the split instance of the general theory of *Commutative Algebras with an Involution*.
+The two lines together generate the algebra. The unital subalgebras are therefore $\mathbb{R}$ and $\mathbb{C}_{\mathrm{spl}}$ alone, since a unital subalgebra containing an element off the real line is two-dimensional. The non-unital ones are $\{0\}$ and the two idempotent lines $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, which are closed because $\Pi_{\mathrm{id},++}^2=\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}^2=\Pi_{\mathrm{id},--}$; the split imaginary line is not among them. The classification of the subalgebras is the split instance of the general theory of *Commutative Algebras with an Involution*.
 
 ## The Two Isotropic Idempotent Lines
 
 The two idempotent lines are isotropic for the Hermitian form and for the split norm, and this is the property the complex field cannot reproduce.
 
-**Proposition.** $H(\lambda\Pi_+,\mu\Pi_+)=0$ and $H(\lambda\Pi_-,\mu\Pi_-)=0$ for all real $\lambda,\mu$, where $H(A,C)=A\bar C$, and $\langle\lambda\Pi_\pm\rangle_*=\lambda^2\Pi_\pm\bar\Pi_\pm=0$.
+**Proposition.** $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=0$ and $H(\lambda\Pi_{\mathrm{id},--},\mu\Pi_{\mathrm{id},--})=0$ for all real $\lambda,\mu$, where $H(A,C)=A\bar C$, and $\langle\lambda\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\rangle_*=\lambda^2\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\bar\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}=0$.
 
-**Proof.** $\overline{\Pi_+}=\Pi_-$ and $\Pi_+\Pi_-=0$, so $H(\lambda\Pi_+,\mu\Pi_+)=\lambda\mu\Pi_+\overline{\Pi_+}=\lambda\mu\Pi_+\Pi_-=0$; the computation for $\Pi_-$ is the same with the two labels exchanged. The split norm $\langle Q\rangle_*=Q\bar Q$ agrees with $H(Q,Q)$, so it vanishes on the same lines.
+**Proof.** $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\overline{\Pi_{\mathrm{id},++}}=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$; the computation for $\Pi_{\mathrm{id},--}$ is the same with the two labels exchanged. The split norm $\langle Q\rangle_*=Q\bar Q$ agrees with $H(Q,Q)$, so it vanishes on the same lines.
 
 ### The Isotropic Lines
 
-A line is **isotropic** for $H$ when the form vanishes on its square. The two idempotent lines are isotropic, and they are the only ones: $H(Q,Q)=q^2-q'{}^2$ vanishes exactly when $q^2=q'{}^2$, which is $Q\in\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$ (*Zero Divisors of the Split-Complex Algebra*). The isotropic set is therefore a pair of lines and not a point, and it is exactly the set of non-invertibles with the origin adjoined.
+A line is **isotropic** for $H$ when the form vanishes on its square. The two idempotent lines are isotropic, and they are the only ones: $H(Q,Q)=q^2-q'{}^2$ vanishes exactly when $q^2=q'{}^2$, which is $Q\in\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ (*Zero Divisors of the Split-Complex Algebra*). The isotropic set is therefore a pair of lines and not a point, and it is exactly the set of non-invertibles with the origin adjoined.
 
 The lines are also the two Peirce components, so the isotropic set is the union of the two minimal ideals. This coincidence is special to dimension two: in a higher-dimensional algebra the null set is larger than the union of the minimal ideals.
 
@@ -146,7 +146,7 @@ Over $\mathbb{C}$ with the conjugation $i\mapsto-i$ the group is again $V_2$, th
 
 The split-complex ring has exactly two involutions, the identity and the conjugation $j\mapsto-j$, and they form $V_2=\{\mathrm{id},\bar\cdot\}$: an involution is determined by the image of $j$, which satisfies $\xi^2=1$, and the bar is the exchange of the idempotent coordinates. The four marks of the general theory act here as two maps because the ring is commutative and has no vector part.
 
-The identity gives the degenerate decomposition $\mathbb{C}_{\mathrm{spl}}\oplus\{0\}$, the conjugation the eigenspace decomposition $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}\oplus j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the idempotents the split $\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$ into the two minimal ideals, which is the finest decomposition into ideals and is neither finer nor coarser than the bar split.
+The identity gives the degenerate decomposition $\mathbb{C}_{\mathrm{spl}}\oplus\{0\}$, the conjugation the eigenspace decomposition $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}\oplus j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the idempotents the split $\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--}$ into the two minimal ideals, which is the finest decomposition into ideals and is neither finer nor coarser than the bar split.
 
 The only non-zero subspace fixed by both involutions is the real line, and the two anti-fixed spaces meet in $\{0\}$. The real line is closed under the product and the split imaginary line is not, because $j^2=1$, so the fixed part of the involution is a subring and the anti-fixed part is only a module. The two idempotent lines are isotropic for the Hermitian form and for the split norm, and they are the only isotropic lines; over the complex field the fixed and anti-fixed lines are the real and imaginary axes and neither is isotropic, since the Hermitian form is definite there.
 
@@ -158,8 +158,8 @@ The only non-zero subspace fixed by both involutions is the real line, and the t
 | $V_2=\{\mathrm{id},\bar\cdot\}$ | The involution group, of order two |
 | $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | The fixed line of the conjugation, the real line |
 | $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | The anti-fixed line, the split imaginary line |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | The two idempotents; $\mathbb{R}\Pi_\pm$ the two idempotent lines |
-| $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$ | The idempotent split, the finest decomposition into ideals |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | The two idempotents; $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ the two idempotent lines |
+| $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--}$ | The idempotent split, the finest decomposition into ideals |
 | $H(A,C)=A\bar C$ | The Hermitian form, vanishing on both idempotent lines |
 | $\langle Q\rangle_*=Q\bar Q=q^2-q'{}^2$ | The split norm, with the same two null lines |
 

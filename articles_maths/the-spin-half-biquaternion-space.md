@@ -12,7 +12,7 @@ The family is infinite, and this is the point of the article. There is a plane f
 
 **The question in one line.** Which real subspaces of $\mathbb{B}$ of dimension $2$, $4$ and $8$ carry the action with weights $\pm\tfrac12$.
 
-**The answer in one line.** The plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, the minimal left ideals $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, and their sum, the algebra itself.
+**The answer in one line.** The plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$, the minimal left ideals $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\quad S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$, and their sum, the algebra itself.
 
 Nothing below is a statement of physics. The elements are written $X,Y$; the units are $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_k^{2}=-e_t$; $*$ is the Hermitian conjugation and ${}^{\natural}$ the natural conjugation; $G=\mathrm{U}(2)$ is the group of unitary elements; and $\vec u_{\mathrm r}$ is a unit real axis, with $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ an oriented orthonormal pair completing it.
 
@@ -23,17 +23,17 @@ Nothing below is a statement of physics. The elements are written $X,Y$; the uni
 **The idempotent.** For a unit real axis,
 
 $$
-\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),
+\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),
 \qquad
-\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+} .
+\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++} .
 $$
 
-The element is idempotent because $\vec u_{\mathrm r}^2=-e_t$: the square is $\tfrac14(e_t+2i\vec u_{\mathrm r}-\vec u_{\mathrm r}^2)=\tfrac14(2e_t+2i\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},+}$. The verification is one line and needs no array.
+The element is idempotent because $\vec u_{\mathrm r}^2=-e_t$: the square is $\tfrac14(e_t+2i\vec u_{\mathrm r}-\vec u_{\mathrm r}^2)=\tfrac14(2e_t+2i\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},++}$. The verification is one line and needs no array.
 
 **The plane.** The carrier is the complex line spanned by the idempotent, read as a real plane:
 
 $$
-\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\mathbb{R}\bigl\{\tilde\Pi_{\mathrm{id},+},\ i\tilde\Pi_{\mathrm{id},+}\bigr\},
+\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\mathbb{R}\bigl\{\tilde\Pi_{\mathrm{id},++},\ i\tilde\Pi_{\mathrm{id},++}\bigr\},
 $$
 
 of real dimension $2$ and complex dimension $1$.
@@ -43,13 +43,13 @@ of real dimension $2$ and complex dimension $1$.
 **The half angle.** The key identity is
 
 $$
-\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\vec u_{\mathrm r}=-i\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\vec u_{\mathrm r}=-i\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),
 $$
 
-which follows in one line from the definition, since $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=\tfrac12(\vec u_{\mathrm r}+i\vec u_{\mathrm r}^2)=\tfrac12(\vec u_{\mathrm r}-ie_t)=-i\tilde\Pi_{\mathrm{id},+}$. Then for a rotor of angle $\theta$ about the same axis,
+which follows in one line from the definition, since $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},++}=\tfrac12(\vec u_{\mathrm r}+i\vec u_{\mathrm r}^2)=\tfrac12(\vec u_{\mathrm r}-ie_t)=-i\tilde\Pi_{\mathrm{id},++}$. Then for a rotor of angle $\theta$ about the same axis,
 
 $$
-\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=\bigl(\cos\tfrac{\theta}{2}-i\sin\tfrac{\theta}{2}\bigr)\tilde\Pi_{\mathrm{id},+}=e^{-i\theta/2}\,\tilde\Pi_{\mathrm{id},+} .
+\tilde u_{\mathrm r}\tilde\Pi_{\mathrm{id},++}=\bigl(\cos\tfrac{\theta}{2}-i\sin\tfrac{\theta}{2}\bigr)\tilde\Pi_{\mathrm{id},++}=e^{-i\theta/2}\,\tilde\Pi_{\mathrm{id},++} .
 $$
 
 The rotor multiplies the plane by the phase $e^{-i\theta/2}$. The half angle is a consequence of the identity, not an insertion.
@@ -66,13 +66,13 @@ and the spin is the largest weight, $s=\tfrac12$. The identity reads $2s+1=2=\di
 
 ## The Plane Is Not a Carrier for the Whole Group
 
-**The failure.** The plane is invariant under the rotations about its own axis and under no others. Left multiplication by the transverse axis sends $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ out of the plane:
+**The failure.** The plane is invariant under the rotations about its own axis and under no others. Left multiplication by the transverse axis sends $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$ out of the plane:
 
 $$
-\vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\notin\Sigma(\vec u_{\mathrm r}).
+\vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\notin\Sigma(\vec u_{\mathrm r}).
 $$
 
-The product has a component along $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$, and that component is not a complex multiple of the idempotent.
+The product has a component along $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}$, and that component is not a complex multiple of the idempotent.
 
 **What this means.** Read strictly, the plane is a carrier for the circle of rotations about its axis, and not for the group. The defect is repaired by the closure, and the repair is the content of the next two sections. This is the one place among the three carriers where the carrier and the group do not match, and it is why the spin-half case has two closures while the other two have one.
 
@@ -81,8 +81,8 @@ The product has a component along $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$
 **The step.** The smallest real subspace containing the plane and invariant under the whole group is
 
 $$
-S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})
-=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},+}\bigr\},
+S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})
+=\mathbb{C}\bigl\{\tilde\Pi_{\mathrm{id},++},\ \vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},++}\bigr\},
 $$
 
 of real dimension $4$ and complex dimension $2$. The plane is one complex line of the ideal; the transverse direction gives the second, and the two together are the ideal.
@@ -94,10 +94,10 @@ of real dimension $4$ and complex dimension $2$. The plane is one complex line o
 **The second ideal.** The complementary idempotent
 
 $$
-\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr)=e_t-\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})
+\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr)=e_t-\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})
 $$
 
-gives a second left ideal $S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})$, also of real dimension $4$. The two idempotents satisfy $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, so the sum is direct:
+gives a second left ideal $S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$, also of real dimension $4$. The two idempotents satisfy $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$, so the sum is direct:
 
 $$
 S_+(\vec u_{\mathrm r})\cap S_-(\vec u_{\mathrm r})=\{0\},
@@ -116,7 +116,7 @@ Both spaces carry the same weights, $\pm\tfrac12$, and the same spin.
 **Why one space is a family.** There is one such splitting per Peirce basis, and one Peirce basis per unit real axis. Two axes that differ by a sign give the same unordered pair, since
 
 $$
-\tilde\Pi_{\mathrm{id},+}\bigl(-\vec u_{\mathrm r}\bigr)=\tilde\Pi_{\mathrm{id},-}\bigl(\vec u_{\mathrm r}\bigr),
+\tilde\Pi_{\mathrm{id},++}\bigl(-\vec u_{\mathrm r}\bigr)=\tilde\Pi_{\mathrm{id},--}\bigl(\vec u_{\mathrm r}\bigr),
 $$
 
 so the family is indexed by the real projective plane and it is infinite.
@@ -127,7 +127,7 @@ so the family is indexed by the real projective plane and it is infinite.
 
 ## The Closure Built from the Frame
 
-**Why a second construction.** The two closures above start from the idempotent: the plane is the complex line through $\tilde\Pi_{\mathrm{id},+}$, and the two minimal left ideals are the ones it cuts out. The same three spaces are built from the oriented orthonormal frame alone, with no idempotent in the construction: the frame supplies one Hermitian axis element, and the three spaces are its eigenspaces under left and right multiplication. This section gives that construction, the matrix between the two coordinate systems, and the reason the corpus writes physics in the frame. It is isolated on purpose: nothing before or after it uses the orthonormal frame as a basis.
+**Why a second construction.** The two closures above start from the idempotent: the plane is the complex line through $\tilde\Pi_{\mathrm{id},++}$, and the two minimal left ideals are the ones it cuts out. The same three spaces are built from the oriented orthonormal frame alone, with no idempotent in the construction: the frame supplies one Hermitian axis element, and the three spaces are its eigenspaces under left and right multiplication. This section gives that construction, the matrix between the two coordinate systems, and the reason the corpus writes physics in the frame. It is isolated on purpose: nothing before or after it uses the orthonormal frame as a basis.
 
 **The frame.** Let $\vec u_{\mathrm r}$ be the axis and let $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ be the right-handed pair completing it, $\vec u_{\mathrm r}\times\vec u_{\mathrm r1}=\vec u_{\mathrm r2}$. The maths corpus numbers the frame from the axis, so the same pair is written $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ there, with $\vec u_{\mathrm r1}:=\vec u_{\mathrm r}$; the passage is $\vec u_{\mathrm r1}^{\mathrm{phys}}=\vec u_{\mathrm r2}$ and $\vec u_{\mathrm r2}^{\mathrm{phys}}=\vec u_{\mathrm r3}$ (*The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*). The four elements
 
@@ -146,38 +146,42 @@ S_-=\ker(R_Z+1),\qquad
 \mathbb{B}=S_+\oplus S_- .
 $$
 
-**The plane.** $\ker(L_Z-1)\cap\ker(R_Z-1)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, of real dimension $2$.
+**The plane.** $\ker(L_Z-1)\cap\ker(R_Z-1)=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$, of real dimension $2$.
 
-*Proof.* $L_ZX=X$ is $(Z-e_t)X=0$, and $Z-e_t=-2\tilde\Pi_{\mathrm{id},-}$, so the condition is $\tilde\Pi_{\mathrm{id},-}X=0$, that is $X=\tilde\Pi_{\mathrm{id},+}X$: the kernel is the right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, of real dimension $4$. The same computation on the right gives $\ker(R_Z-1)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, the left ideal $S_+$, also of real dimension $4$. Both conditions together give $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, of real dimension $2$.
+*Proof.* $L_ZX=X$ is $(Z-e_t)X=0$, and $Z-e_t=-2\tilde\Pi_{\mathrm{id},--}$, so the condition is $\tilde\Pi_{\mathrm{id},--}X=0$, that is $X=\tilde\Pi_{\mathrm{id},++}X$: the kernel is the right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$, of real dimension $4$. The same computation on the right gives $\ker(R_Z-1)=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$, the left ideal $S_+$, also of real dimension $4$. Both conditions together give $\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$, of real dimension $2$.
 
-**The two ideals and the whole algebra.** $\ker(R_Z-1)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=S_+$ and $\ker(R_Z+1)=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=S_-$, each of real dimension $4$; the two are orthogonal because $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$, so their sum is direct and is $\mathbb{B}$. The algebra is therefore the $\pm1$ splitting of one involution, and the two ideals are its halves.
+**The two ideals and the whole algebra.** $\ker(R_Z-1)=\mathbb{B}\tilde\Pi_{\mathrm{id},++}=S_+$ and $\ker(R_Z+1)=\mathbb{B}\tilde\Pi_{\mathrm{id},--}=S_-$, each of real dimension $4$; the two are orthogonal because $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$, so their sum is direct and is $\mathbb{B}$. The algebra is therefore the $\pm1$ splitting of one involution, and the two ideals are its halves.
 
 **The corners as joint eigenspaces.** With $\epsilon$ the sign of $L_Z$ and $\delta$ the sign of $R_Z$,
 
 | | $R_Z=+1$ | $R_Z=-1$ |
 |---|---|---|
-| $L_Z=+1$ | $\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{\mathrm{nil},+}$ |
-| $L_Z=-1$ | $\mathbb{B}_{\mathrm{nil},-}$ | $\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$ |
+| $L_Z=+1$ | $\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ | $\mathbb{B}_{+-}$ |
+| $L_Z=-1$ | $\mathbb{B}_{-+}$ | $\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},--}$ |
 
 each of real dimension $2$. The Peirce indices are exactly the two signs, and the plane is the corner of the double $+1$.
 
 **The two closures read in the frame.** The plane is fixed by two conditions, the left ideal by one, the algebra by none: the first closure drops $\ker(L_Z-1)$, and the second drops the sign of $R_Z$ as well. In Peirce language the passage is from a corner to an ideal to the algebra; in frame language it is from two commuting involutions to one to none.
 
-**The base change.** In the orders $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ and $(e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2})$ the passage is
+**The base change.** In the orders $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ and $(e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2})$ the passage is
 
 $$
 \begin{pmatrix}e_t\\ i\vec u_{\mathrm r}\\ i\vec u_{\mathrm r1}\\ i\vec u_{\mathrm r2}\end{pmatrix}
 =\begin{pmatrix}1&0&0&1\\ 1&0&0&-1\\ 0&i&-i&0\\ 0&1&1&0\end{pmatrix}
-\begin{pmatrix}\tilde\Pi_{\mathrm{id},+}\\ \vec\Pi_{\mathrm{nil},+}\\ \vec\Pi_{\mathrm{nil},-}\\ \tilde\Pi_{\mathrm{id},-}\end{pmatrix},
+\begin{pmatrix}\tilde\Pi_{\mathrm{id},++}\\ \vec\Pi_{\mathrm{nil},+-}\\ \vec\Pi_{\mathrm{nil},-+}\\ \tilde\Pi_{\mathrm{id},--}\end{pmatrix},
 \qquad \det=-4i,
 $$
 
 with the inverse
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+ i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr).
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t- i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr).
 $$
 
 The two nilpotents are the combinations $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$, that is the same formula written with the Hermitian units, since $i\,(i\vec u_{\mathrm r1})=-\vec u_{\mathrm r1}$.
@@ -186,13 +190,13 @@ The two nilpotents are the combinations $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u
 
 | frame object | Peirce object | real dimension |
 |---|---|---|
-| $i\vec u_{\mathrm r}$ | $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$ | — |
-| $e_t$ | $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$ | — |
-| $i\vec u_{\mathrm r1}$ | $i(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-})$ | — |
-| $i\vec u_{\mathrm r2}$ | $\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}$ | — |
-| $\Sigma=\{X:L_ZX=R_ZX=X\}$ | $\mathbb{C}\tilde\Pi_{\mathrm{id},+}=\mathbb{B}_{\mathrm{id},+}$ | 2 |
-| $S_+=\{R_Z=1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | 4 |
-| $S_-=\{R_Z=-1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | 4 |
+| $i\vec u_{\mathrm r}$ | $\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$ | — |
+| $e_t$ | $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}$ | — |
+| $i\vec u_{\mathrm r1}$ | $i(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+})$ | — |
+| $i\vec u_{\mathrm r2}$ | $\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}$ | — |
+| $\Sigma=\{X:L_ZX=R_ZX=X\}$ | $\mathbb{C}\tilde\Pi_{\mathrm{id},++}=\mathbb{B}_{++}$ | 2 |
+| $S_+=\{R_Z=1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ | 4 |
+| $S_-=\{R_Z=-1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | 4 |
 | $\mathbb{B}=S_+\oplus S_-$ | the algebra as the sum of its two halves | 8 |
 | joint eigenspaces of $(L_Z,R_Z)$ | the four corners $\mathbb{B}_{\epsilon\delta}$ | 2 each |
 
@@ -212,7 +216,7 @@ The two nilpotents are the combinations $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u
 
 ## Summary
 
-The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$, with weights $\pm\tfrac12$, spin $\tfrac12$, and a full turn acting as $-1$. The plane is invariant only under the rotations about its own axis. Its first closure is the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, of real dimension $4$, and the second is the algebra itself, $\mathbb{B}=S_+\oplus S_-$, of real dimension $8$. The same three spaces are built from the oriented orthonormal frame, where they are the joint and single eigenspaces of two commuting involutions, $L_Z$ and $R_Z$ with $Z=i\vec u_{\mathrm r}$; that construction and the matrix to this one are §*The Closure Built from the Frame*. Both closures depend on the axis, so the family is infinite and indexed by the real projective plane. As sets the splittings coincide; as decompositions they differ.
+The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$, of real dimension $2$, with weights $\pm\tfrac12$, spin $\tfrac12$, and a full turn acting as $-1$. The plane is invariant only under the rotations about its own axis. Its first closure is the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$, of real dimension $4$, and the second is the algebra itself, $\mathbb{B}=S_+\oplus S_-$, of real dimension $8$. The same three spaces are built from the oriented orthonormal frame, where they are the joint and single eigenspaces of two commuting involutions, $L_Z$ and $R_Z$ with $Z=i\vec u_{\mathrm r}$; that construction and the matrix to this one are §*The Closure Built from the Frame*. Both closures depend on the axis, so the family is infinite and indexed by the real projective plane. As sets the splittings coincide; as decompositions they differ.
 
 ## Summary of Notation
 
@@ -222,10 +226,10 @@ The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\
 | $\vec u_{\mathrm r}$ | a unit real axis, the parameter of the family |
 | $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ (physics), $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ (maths, with $\vec u_{\mathrm r1}:=\vec u_{\mathrm r}$) | an oriented orthonormal pair completing the axis, in the two numberings, related by $\vec u_{\mathrm r1}^{\mathrm{phys}}=\vec u_{\mathrm r2}$, $\vec u_{\mathrm r2}^{\mathrm{phys}}=\vec u_{\mathrm r3}$ |
 | $\theta$ | the rotation angle, twice the rotor angle |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis, a Peirce basis |
-| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, $\dim_\mathbb{R}=2$ |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})=\tfrac12(e_t- i\vec u_{\mathrm r})$ | the two idempotents of the axis, a Peirce basis |
+| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$ | the plane, the carrier, $\dim_\mathbb{R}=2$ |
 | $L_Z$, $R_Z$ | left and right multiplication by $Z=i\vec u_{\mathrm r}$, commuting involutions in §*The Closure Built from the Frame* |
-| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the minimal left ideals, $\dim_\mathbb{R}=4$ |
+| $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\quad S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$ | the minimal left ideals, $\dim_\mathbb{R}=4$ |
 | $S_+\oplus S_-=\mathbb{B}$ | the algebra with a splitting, $\dim_\mathbb{R}=8$ |
 | $L_X$, $R_X$ | left and right multiplication by $X$ |
 | $\varrho$ | the representation of the action on the carrier |

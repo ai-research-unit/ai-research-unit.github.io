@@ -242,7 +242,7 @@ $$
 using $\tilde S_{\Psi,+1}\tilde S_{\Psi,-1}+\tilde S_{\Psi,-1}\tilde S_{\Psi,+1}=-(\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2)$ and $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2=\tilde S_{\Psi}^2-\tilde S_{\Psi,3}^2$, where $\tilde S_{\Psi,\imath}$ denotes the spherical component of order $\mu$ and $\tilde S_{\Psi,k}$ the Cartesian component along axis $k$. On a coherent state pointing at polar angle $\theta$ — an eigenstate of the adjoint rotation with $\langle\vec S\rangle=\vec u$ — its expectation is
 
 $$
-2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id}}(\vec u)\,\tfrac{1}{\sqrt6}\left(3\tilde S_{\Psi,3}^2-\tilde S_{\Psi}^2\right)\right)
+2\,\mathrm{Sc}\!\left(\tilde Q_{\mathrm{id}}(\vec u)\,\tfrac{1}{\sqrt6}\left(3\tilde S_{\Psi,3}^2-\tilde S_{\Psi}^2\right)\right)
 =\tfrac{1}{\sqrt6}\,P_2(\cos\theta),\qquad
 P_2(x)=\tfrac12\left(3x^2-1\right),
 $$
@@ -253,10 +253,10 @@ The general lesson is the one the counting predicts: the product of two rank-$1$
 
 ## The Pairing and the Born Rule
 
-The matrix elements of a tensor operator can be extracted from traces, which is the form in which the framework's Born rule is stated. For a state idempotent $\tilde\Pi_{\mathrm{id}}$ and an observable $\tilde H_\Psi$,
+The matrix elements of a tensor operator can be extracted from traces, which is the form in which the framework's Born rule is stated. For a state idempotent $\tilde Q_{\mathrm{id}}$ and an observable $\tilde H_\Psi$,
 
 $$
-2\,\mathrm{Sc}\left(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi\right),
+2\,\mathrm{Sc}\left(\tilde Q_{\mathrm{id}}\tilde H_\Psi\right),
 $$
 
 the pairing formula of the companion articles. A matrix element $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}$ is the trace of $T_{k,\imath}$ against the matrix unit $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}}^{*}$, and the reduced matrix element is therefore a trace once a normalisation is chosen. The orthogonality and completeness of the Clebsch–Gordan coefficients used in the theorem are the trace-orthogonality of the coupled idempotents of the two-spin problem, written in components.
@@ -284,7 +284,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -317,7 +317,7 @@ The article established the following.
 | $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}$ | Matrix element as module-vector pairing |
 | $T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$ | Reduced matrix element |
 | $C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\imath}$ | Imported scalar Clebsch–Gordan coefficient (Condon–Shortley), not a state-space bracket |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
+| $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi)=2\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 
 ## Further Reading
 

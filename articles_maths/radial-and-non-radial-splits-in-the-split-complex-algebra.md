@@ -10,7 +10,7 @@ $$
 q=(t+b)e_+ +(t-b)e_-.
 $$
 
-The corpus writes the same element $Q=q+jq'$; its $q$ and $q'$ are the $t$ and $b$ of this article, and its $\Pi_\pm$ are the $e_\pm$. The split norm is indefinite and is not a length.
+The corpus writes the same element $Q=q+jq'$; its $q$ and $q'$ are the $t$ and $b$ of this article, and its $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ are the $e_\pm$. The split norm is indefinite and is not a length.
 
 ## The Eigenvalue Problem
 

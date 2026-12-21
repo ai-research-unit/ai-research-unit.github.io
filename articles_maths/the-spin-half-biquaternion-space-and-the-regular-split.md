@@ -4,13 +4,13 @@
 
 **The names.** In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
-The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and its closures are the two ideals and their sum. This article computes the $N$ norm on all of them, and the answer is the extreme one.
+The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$, and its closures are the two ideals and their sum. This article computes the $N$ norm on all of them, and the answer is the extreme one.
 
 On the plane the norm vanishes identically. Not at one point, not on a line: at every point. The plane is a null plane, and every element of it is Non-Regular ($N=0$). The same holds for the whole ideal that contains it, since the norm is multiplicative and the idempotent has norm zero. So the carrier of spin one half is the one carrier on which the predicate fails everywhere, and the failure is structural rather than accidental.
 
 The reading on the whole algebra repairs the situation, and the repair is exact. The algebra is the direct sum of the two ideals, each of them null, and the norm of a sum is twice the polar pairing of its two components. So the norm is not lost on the algebra: it becomes a pairing between the two halves. An element is Regular exactly when its two components pair nontrivially, and no element of a single ideal is Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$) at all.
 
-The companion article is *The Spin-Half Biquaternion Space and the Radial Split*, where the second predicate is computed and the answer is the opposite: the plane is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. The two predicates are independent, and this pair of articles is where the independence is sharpest. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The norm and the predicate are defined in *Relations between the N Norm and the Regular and Radial Strata*.
+The companion article is *The Spin-Half Biquaternion Space and the Radial Split*, where the second predicate is computed and the answer is the opposite: the plane is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. The two predicates are independent, and this pair of articles is where the independence is sharpest. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The norm and the predicate are defined in *Introduction to the Four Strata of Regularity and Radiality*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. A unit real axis is written $\vec u_{\mathrm r}$, with $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal pair completing it.
 
@@ -36,10 +36,10 @@ symmetric and complex-bilinear, so that $N(X+Y)=N(X)+N(Y)+2B(X,Y)$ for all $X,Y$
 
 ## The Norm of the Idempotent
 
-**Theorem.** For the idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(e_t+i\vec u_{\mathrm r})$,
+**Theorem.** For the idempotent $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+i\vec u_{\mathrm r})$,
 
 $$
-N\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=\tfrac14\bigl(1-\lvert\vec u_{\mathrm r}\rvert^{2}\bigr)=0 .
+N\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=\tfrac14\bigl(1-\lvert\vec u_{\mathrm r}\rvert^{2}\bigr)=0 .
 $$
 
 *Proof.* The coordinates are $Q_t=\tfrac12$ and $Q_k=\tfrac i2 u_k$, so
@@ -57,7 +57,7 @@ and the axis is of unit length.
 **Theorem.** For every complex $\lambda$,
 
 $$
-N\bigl(\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=\lambda^{2}N\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=0 .
+N\bigl(\lambda\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=\lambda^{2}N\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=0 .
 $$
 
 **Corollary (every element of the carrier is Non-Regular).** The intersection of the plane with the null cone is the plane:
@@ -75,10 +75,10 @@ So the carrier of spin one half contains no Regular element, and the origin is n
 **Theorem.** For every element $X$ of the algebra,
 
 $$
-N\bigl(X\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=N(X)\,N\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=0 .
+N\bigl(X\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=N(X)\,N\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=0 .
 $$
 
-**Corollary.** The ideal $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ lies in the null cone, and so does $S_-(\vec u_{\mathrm r})$.
+**Corollary.** The ideal $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$ lies in the null cone, and so does $S_-(\vec u_{\mathrm r})$.
 
 **Remark (the closure does not repair the nullity).** The first closure adds two real dimensions to the plane, and it adds them inside the null cone. This is worth stating because the closure does repair the invariance: the plane is not invariant under the whole group and the ideal is. The two notions of closure are independent, and here one is repaired and the other is not.
 
@@ -96,7 +96,7 @@ $$
 
 **Corollary (the ideals are maximal).** Each ideal is isotropic of real dimension $4=\tfrac12\dim_\mathbb{R}\mathbb{B}$, hence maximal. The plane is isotropic of real dimension $2$ and is not maximal; the two extra dimensions of the ideal are what the first closure adds.
 
-**Remark (the three isotropic spaces).** The plane is totally isotropic as well, since $B(\lambda\tilde\Pi_{\mathrm{id},+},\mu\tilde\Pi_{\mathrm{id},+})=\lambda\mu N(\tilde\Pi_{\mathrm{id},+})=0$. What separates the plane from the ideals is not the total isotropy but the dimension: the plane has real dimension $2$ and the ideals $4$, and only the second is maximal.
+**Remark (the three isotropic spaces).** The plane is totally isotropic as well, since $B(\lambda\tilde\Pi_{\mathrm{id},++},\mu\tilde\Pi_{\mathrm{id},++})=\lambda\mu N(\tilde\Pi_{\mathrm{id},++})=0$. What separates the plane from the ideals is not the total isotropy but the dimension: the plane has real dimension $2$ and the ideals $4$, and only the second is maximal.
 
 ## The Algebra
 
@@ -162,9 +162,9 @@ The norm of the idempotent is zero, and by multiplicativity the norm vanishes on
 | $B(X,Y)=\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr)$ | the polar form of the norm |
 | $\mathcal N=\{N=0\}$ | the null cone |
 | Regular | $N\neq0$ |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis, a Peirce basis |
-| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | the plane, $\dim_\mathbb{R}=2$, null |
-| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the ideals, $\dim_\mathbb{R}=4$, maximal isotropic |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})=\tfrac12(e_t- i\vec u_{\mathrm r})$ | the two idempotents of the axis, a Peirce basis |
+| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ | the plane, $\dim_\mathbb{R}=2$, null |
+| $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | the ideals, $\dim_\mathbb{R}=4$, maximal isotropic |
 | $S_+\oplus S_-=\mathbb{B}$ | the algebra, $\dim_\mathbb{R}=8$ |
 | isotropic | $N$ vanishes on the subspace |
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
@@ -174,8 +174,8 @@ The norm of the idempotent is zero, and by multiplicativity the norm vanishes on
 - [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals and the family of splittings of the algebra
 - [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html), for the other predicate on the same spaces
 - [Primitive Idempotents and Minimal Left Ideals](primitive-idempotents-and-minimal-left-ideals.html), for the idempotents as the generators of the ideals
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the norm, its multiplicativity and its zero locus
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the definitions of the two predicates and the four strata
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the norm, its multiplicativity and its zero locus
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the sector in which the plane away from the origin lies
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents and the splitting of the algebra
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

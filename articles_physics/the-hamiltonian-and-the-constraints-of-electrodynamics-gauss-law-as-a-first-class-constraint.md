@@ -9,24 +9,24 @@
 other two go? The answer is not "they are gauged away" as a slogan: it is a constrained Hamiltonian system with two
 first-class constraints, and the count $4-2=2$ is arithmetic once the constraints are known.
 
-**The claim.** $A_0$ has no canonical momentum, so $\Pi_0\approx0$ is a primary constraint. Gauss's law,
-$\partial_i\Pi_i=j_0$, is a secondary constraint, produced by requiring the primary one to be preserved in time. Both
+**The claim.** $A_0$ has no canonical momentum, so $\mathsf{P}_0\approx0$ is a primary constraint. Gauss's law,
+$\partial_i\mathsf{P}_i=j_0$, is a secondary constraint, produced by requiring the primary one to be preserved in time. Both
 are first class — their Poisson brackets vanish on the constraint surface — so each removes two phase-space
 directions, and
 
 $$
 \boxed{\;
-\Pi_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
+\mathsf{P}_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
 \qquad
-\Pi_0\approx0,
+\mathsf{P}_0\approx0,
 \qquad
-G\equiv\partial_i\Pi_i-j_0\approx0,
+G\equiv\partial_i\mathsf{P}_i-j_0\approx0,
 \qquad
 \text{DOF}=\tfrac12\bigl(4\times2-2\times2\bigr)=2 .
 \;}
 $$
 
-**What the two constraints are physically.** $\Pi_0\approx0$ says that $A_0$ is not a dynamical variable: it is a
+**What the two constraints are physically.** $\mathsf{P}_0\approx0$ says that $A_0$ is not a dynamical variable: it is a
 Lagrange multiplier, and its equation of motion is Gauss's law. $G\approx0$ says that the electric field is not free
 to be anything: its divergence is fixed by the charge distribution at the same instant. The field has two radiative
 degrees of freedom and one constrained one, and the constrained one is the Coulomb field, which is not a wave.
@@ -41,14 +41,14 @@ With the density $\mathcal L=-\tfrac14F^{2}-\sum_{\imath}\bar{\tilde{Ξ}}_{\math
 $\delta_{\imath\jmath}$,
 
 $$
-\Pi_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
+\mathsf{P}_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
 $$
 
-so $\Pi_i=E_i$ — the canonical momentum of the vector potential is the electric field, with a sign fixed by the
+so $\mathsf{P}_i=E_i$ — the canonical momentum of the vector potential is the electric field, with a sign fixed by the
 density's sign convention. For the temporal component,
 
 $$
-\Pi_0=\frac{\partial\mathcal L}{\partial(\partial_0A_0)}=0 ,
+\mathsf{P}_0=\frac{\partial\mathcal L}{\partial(\partial_0A_0)}=0 ,
 $$
 
 because $\partial_0A_0$ appears nowhere: $F_{00}=0$ and $F_{0i}$ contains only spatial derivatives of $A_0$. The
@@ -57,62 +57,62 @@ vanishing is not a gauge choice; it is the statement that the density does not d
 **The Legendre transform.** The Hamiltonian density is
 
 $$
-\mathcal H=\Pi_{\imath}\partial_0A_{\imath}-\mathcal L
-=\tfrac12\bigl(\Pi_i\Pi_i+B_iB_i\bigr)-A_0\bigl(\partial_i\Pi_i-j_0\bigr),
+\mathcal H=\mathsf{P}_{\imath}\partial_0A_{\imath}-\mathcal L
+=\tfrac12\bigl(\mathsf{P}_i\mathsf{P}_i+B_iB_i\bigr)-A_0\bigl(\partial_i\mathsf{P}_i-j_0\bigr),
 $$
 
 and the second term is the interesting one. $A_0$ multiplies $G$ and appears nowhere else, so it is a Lagrange
 multiplier whose equation of motion *is* the constraint. The Hamiltonian is
 
 $$
-H=\int\mathrm d^{3}r\,\Bigl[\tfrac12\bigl(\vec\Pi^{2}+\vec B^{2}\bigr)-A_0\,G\Bigr],
+H=\int\mathrm d^{3}r\,\Bigl[\tfrac12\bigl(\vec\mathsf{P}^{2}+\vec B^{2}\bigr)-A_0\,G\Bigr],
 $$
 
 and varying with respect to $A_0$ gives $G=0$.
 
 **The fermion's momenta.** For the Dirac field the density is first order in $\partial_0\tilde{Ξ}_{\mathrm{sp}}$, so
-$\Pi_{\tilde{Ξ}_{\mathrm{sp}}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$ — the momentum is not independent of the field. That relation is a primary constraint of
+$\mathsf{P}_{\tilde{Ξ}_{\mathrm{sp}}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$ — the momentum is not independent of the field. That relation is a primary constraint of
 the fermionic sector, and it is second class: it can be solved, and solving it turns the Poisson bracket into the
 Dirac bracket, which is the anticommutator. The article records the structure and leaves the algebra to the
 promotion slot.
 
 ## The Constraint Chain
 
-**Primary.** $\Pi_0\approx0$. The symbol $\approx$ means "vanishes on the constraint surface", and the distinction
+**Primary.** $\mathsf{P}_0\approx0$. The symbol $\approx$ means "vanishes on the constraint surface", and the distinction
 from $=$ is the whole of the Dirac–Bergmann algorithm.
 
 **Secondary.** The primary constraint must be preserved in time:
 
 $$
-\dot\Pi_0=\{\Pi_0,H\}=\partial_i\Pi_i-j_0=G\approx0 .
+\dot\mathsf{P}_0=\{\mathsf{P}_0,H\}=\partial_i\mathsf{P}_i-j_0=G\approx0 .
 $$
 
-So Gauss's law is not put in by hand; it is forced by the requirement that $\Pi_0$ stay zero. This is the precise
+So Gauss's law is not put in by hand; it is forced by the requirement that $\mathsf{P}_0$ stay zero. This is the precise
 sense in which "the equation of motion of $A_0$ is Gauss's law": $A_0$'s equation is the statement that the primary
 constraint is preserved.
 
 **Tertiary: none.** Check $\dot G$:
 
 $$
-\dot G=\partial_i\dot\Pi_i-\dot j_0
+\dot G=\partial_i\dot\mathsf{P}_i-\dot j_0
 =\partial_i\bigl(\partial_jF_{ji}+j_i\bigr)-\dot j_0
 =-\partial_i j_i-\partial_0j_0=0,
 $$
 
-where the first equality uses $\dot\Pi_i=\partial_jF_{ji}+j_i$ (the spatial field equation) and the last uses current
+where the first equality uses $\dot\mathsf{P}_i=\partial_jF_{ji}+j_i$ (the spatial field equation) and the last uses current
 conservation. So the chain terminates: no new constraint, and the two constraints are the whole story. The termination
 is not automatic — in a theory with a non-conserved current it would produce a third constraint or an inconsistency —
 and here it is current conservation that closes the chain, which is the same identity the Noether article derived.
 
-**First class.** Two constraints $C_1=\Pi_0$, $C_2=G$ are first class when their brackets vanish on the surface:
+**First class.** Two constraints $C_1=\mathsf{P}_0$, $C_2=G$ are first class when their brackets vanish on the surface:
 
 $$
-\{\Pi_0(\vec r),\Pi_0(\vec r')\}=0,\qquad
-\{\Pi_0(\vec r),G(\vec r')\}=0,\qquad
+\{\mathsf{P}_0(\vec r),\mathsf{P}_0(\vec r')\}=0,\qquad
+\{\mathsf{P}_0(\vec r),G(\vec r')\}=0,\qquad
 \{G(\vec r),G(\vec r')\}=0 .
 $$
 
-All three hold: $G$ contains no $A_0$, and its dependence on $A_i$ is through $\Pi_i$ only, which commutes with
+All three hold: $G$ contains no $A_0$, and its dependence on $A_i$ is through $\mathsf{P}_i$ only, which commutes with
 itself. First-class constraints are the generators of gauge transformations, and this is why the theory has a gauge
 freedom rather than a set of second-class constraints that would remove variables physically.
 
@@ -143,7 +143,7 @@ bracket of a second-order theory.
 **The gauge transformation.** With the smeared constraints
 
 $$
-C[\alpha,\beta]=\int\mathrm d^{3}r\,\bigl(\alpha\,\Pi_0+\beta\,G\bigr),
+C[\alpha,\beta]=\int\mathrm d^{3}r\,\bigl(\alpha\,\mathsf{P}_0+\beta\,G\bigr),
 $$
 
 the brackets with the fields are
@@ -151,10 +151,10 @@ the brackets with the fields are
 $$
 \delta A_0=\{\!A_0,C\!\}=\alpha,\qquad
 \delta A_i=\{\!A_i,C\!\}=\partial_i\beta,\qquad
-\delta\Pi_i=0 .
+\delta\mathsf{P}_i=0 .
 $$
 
-So $\Pi_0$ generates the shift of $A_0$ and $G$ generates the shift of $\vec A$ by a gradient. On shell the two are
+So $\mathsf{P}_0$ generates the shift of $A_0$ and $G$ generates the shift of $\vec A$ by a gradient. On shell the two are
 the same transformation — the gauge parameter $\Lambda$ with $\Lambda=\beta$ and $\dot\Lambda=\alpha$ — and off shell
 they are two functions. The split is the Hamiltonian's way of saying that the gauge symmetry has one arbitrary
 function and one arbitrary time derivative, and the two constraints are the two halves.
@@ -163,7 +163,7 @@ function and one arbitrary time derivative, and the two constraints are the two 
 statement that the state is invariant under them. In the quantum theory this becomes an operator condition:
 
 $$
-\bigl(\partial_i\Pi_i-j_0\bigr)v_{\mathrm{phys}}=0 ,
+\bigl(\partial_i\mathsf{P}_i-j_0\bigr)v_{\mathrm{phys}}=0 ,
 $$
 
 the Dirac condition for constrained quantisation. It is the sharpest statement of what "physical state" means in QED:
@@ -191,7 +191,7 @@ $A_0$ is determined. Two degrees of freedom, no more.
 **The Hamiltonian in this gauge.** Substituting $A_0$ back gives
 
 $$
-H=\int\mathrm d^{3}r\,\tfrac12\bigl(\vec\Pi^{2}+\vec B^{2}\bigr)
+H=\int\mathrm d^{3}r\,\tfrac12\bigl(\vec\mathsf{P}^{2}+\vec B^{2}\bigr)
 +\frac12\int\mathrm d^{3}r\,\mathrm d^{3}r'\,\frac{j_0(\vec r)j_0(\vec r')}{4\pi\lvert\vec r-\vec r'\rvert},
 $$
 
@@ -203,14 +203,14 @@ Hamiltonian when the constraint is solved.
 ## The Energy Is the Stress Tensor's Component
 
 **The identification.** The Hamiltonian above is $\int\mathrm d^{3}r\,\mathcal H$ with
-$\mathcal H=\tfrac12(\vec\Pi^{2}+\vec B^{2})-A_0G$, and on the constraint surface the last term drops. Comparing with
+$\mathcal H=\tfrac12(\vec\mathsf{P}^{2}+\vec B^{2})-A_0G$, and on the constraint surface the last term drops. Comparing with
 the stress tensor of [The Noether Current and the Traceless Stress Tensor](the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html),
 
 $$
 T_{00}=\tfrac12\bigl(\vec E^{2}+\vec B^{2}\bigr)-\sum_{\imath}\bar{\tilde{Ξ}}_{\mathrm{sp}}\,\vec e_{i}\,(\partial_{i}\tilde{Ξ}_{\mathrm{sp}})\,\vec e_{\mathrm{spt}(i)} ,
 $$
 
-gives $\mathcal H=T_{00}$ for the Maxwell part once $\Pi_i=E_i$. The identification is not a coincidence of two
+gives $\mathcal H=T_{00}$ for the Maxwell part once $\mathsf{P}_i=E_i$. The identification is not a coincidence of two
 constructions: the Legendre transform of a density with no explicit time dependence produces the conserved energy,
 and the Noether procedure produces the same object from the time-translation invariance. The two routes give one
 number, and the equality is the statement that the Hamiltonian is the generator of time translations.
@@ -268,24 +268,24 @@ the transverse ones, and the two that do not are the scalar and the longitudinal
 
 ## Checks
 
-1. The momenta. $\Pi_i=-F_{0i}=E_i$; $\Pi_0=0$.
-2. The primary constraint. $\Pi_0\approx0$; $A_0$ has no velocity in the density.
-3. The secondary. $\dot\Pi_0=\partial_i\Pi_i-j_0=G$.
+1. The momenta. $\mathsf{P}_i=-F_{0i}=E_i$; $\mathsf{P}_0=0$.
+2. The primary constraint. $\mathsf{P}_0\approx0$; $A_0$ has no velocity in the density.
+3. The secondary. $\dot\mathsf{P}_0=\partial_i\mathsf{P}_i-j_0=G$.
 4. The termination. $\dot G=-\partial_i j_i-\partial_0j_0=0$ by current conservation.
 5. First class. All three brackets vanish on the surface.
 6. The count. $(2\cdot4-2\cdot2)/2=2$.
 7. The generator. $\delta A_i=\partial_i\beta$; $\delta A_0=\alpha$.
-8. The quantum condition. $(\partial_i\Pi_i-j_0)v_{\mathrm{phys}}=0$.
+8. The quantum condition. $(\partial_i\mathsf{P}_i-j_0)v_{\mathrm{phys}}=0$.
 9. The Coulomb gauge. $\nabla^{2}A_0=-j_0$; instantaneous potential.
 10. The Hamiltonian. Transverse radiation plus Coulomb energy.
-11. The fermion. $\Pi_{\tilde{Ξ}_{\mathrm{sp}}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$; second class; Dirac bracket gives the anticommutator.
+11. The fermion. $\mathsf{P}_{\tilde{Ξ}_{\mathrm{sp}}}=i\tilde{Ξ}_{\mathrm{sp}}^{\dagger}$; second class; Dirac bracket gives the anticommutator.
 12. The gauge fixing. A further choice; not physical.
 13. The energy. $\mathcal H=T_{00}$ on the surface; Maxwell part positive.
 14. The three gauges. Coulomb, Lorenz, axial: all give two.
 
 ## Summary
 
-$A_0$ has no canonical momentum, so $\Pi_0\approx0$ is primary; requiring it to be preserved gives Gauss's law as a
+$A_0$ has no canonical momentum, so $\mathsf{P}_0\approx0$ is primary; requiring it to be preserved gives Gauss's law as a
 secondary constraint; current conservation terminates the chain; and both constraints are first class. Four components
 minus two first-class constraints leave two physical modes, the transverse polarisations.
 
@@ -298,8 +298,8 @@ promotion slot's.
 
 | symbol | meaning |
 |---|---|
-| $\Pi_{\imath}$ | the canonical momentum, $\Pi_i=E_i$, $\Pi_0=0$ |
-| $G$ | $\partial_i\Pi_i-j_0$, Gauss's law as a constraint |
+| $\mathsf{P}_{\imath}$ | the canonical momentum, $\mathsf{P}_i=E_i$, $\mathsf{P}_0=0$ |
+| $G$ | $\partial_i\mathsf{P}_i-j_0$, Gauss's law as a constraint |
 | $\approx$ | equality on the constraint surface |
 | $C[\alpha,\beta]$ | the smeared first-class constraint |
 

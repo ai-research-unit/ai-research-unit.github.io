@@ -48,7 +48,7 @@ Why this matters for the earlier articles. Everything they wrote — the equatio
 Each dissipative flux gains a relaxation time and an inertial term, and the algebraic relation becomes a differential one.
 
 $$
-\tau_{\Pi}\,\frac{d\Pi}{d\tau}+\Pi=-\zeta\,\theta,
+\tau_{\mathcal{B}}\,\frac{d\mathcal{B}}{d\tau}+\mathcal{B}=-\zeta\,\theta,
 \qquad
 \tau_{\pi}\,\frac{d\pi_{k\jmath}}{d\tau}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\,\sigma_{\mathrm{sh},k\jmath},
 \qquad
@@ -59,7 +59,7 @@ the displays at the head of the article, with $\tau$ the proper time along the f
 
 The relaxation time is a transport coefficient of the same standing as the viscosity, and the second law constrains it: the production's new terms are quadratic in the fluxes and divided by the relaxation times, so a positive production requires the relaxation times to be positive as well as the coefficients.
 
-The limit in which the old theory is recovered. As $\tau_{\Pi},\tau_{\pi},\tau_{q}\to0$ the inertial terms vanish, the algebraic relations return, and the theory returns to the first order's — acausality and instability included. That is the correct statement of the relationship: **the first-order theory is the singular limit of the causal one**, and the singularity is the loss of the highest derivative.
+The limit in which the old theory is recovered. As $\tau_{\mathcal{B}},\tau_{\pi},\tau_{q}\to0$ the inertial terms vanish, the algebraic relations return, and the theory returns to the first order's — acausality and instability included. That is the correct statement of the relationship: **the first-order theory is the singular limit of the causal one**, and the singularity is the loss of the highest derivative.
 
 ### What the correction changes and what it does not
 
@@ -155,7 +155,7 @@ The same structure holds in the other two channels with the kinematic viscositie
 $$
 v_{\mathrm{frt,sh}}=\sqrt{\frac{\digamma_{\mathrm{vis}}}{m\,\rho_{\mathrm{num}}\,\tau_{\pi}}},
 \qquad
-v_{\mathrm{frt,bk}}=\sqrt{\frac{\zeta}{m\,\rho_{\mathrm{num}}\,\tau_{\Pi}}},
+v_{\mathrm{frt,bk}}=\sqrt{\frac{\zeta}{m\,\rho_{\mathrm{num}}\,\tau_{\mathcal{B}}}},
 $$
 
 with the mass $m$ in the denominator, and it is not decoration. A viscosity over a density is a kinematic viscosity only when the density is a *mass* density; $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ is a number density, as the pressure of [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) makes plain — $p_{\mathrm{qnt}}\sim(\frac{1}{4\pi^{2}}/m)(\rho_{\mathrm{num}}/L^{2})$ is a pressure only if $\rho_{\mathrm{num}}$ carries $1/\mathrm{length}^{3}$ — so for the scalar-rung fluid of this article, where the scalar bilinear equals the proper density, the mass density is $m\rho_{\mathrm{num}}$ and the kinematic viscosity is $\digamma_{\mathrm{vis}}/(m\rho_{\mathrm{num}})$; for a spinor superposition the mass density is $m\rho_{\mathrm{num}}\cos\theta$ of the Takabayasi article, and the two displays above carry that factor in place of $m\rho_{\mathrm{num}}$. A reader who drops the $m$ gets a front speed with the wrong dimensions and will not notice it in a table of pure numbers. The heat channel needs no such factor because $D_{\mathrm{th}}=\kappa_{\mathrm{th}}/c_{V}$ is already a diffusivity, the heat capacity being per unit volume.
@@ -171,7 +171,7 @@ The combined condition, in one line. With $v_{\mathrm{snd}}$ the sound speed, th
 The equilibrium is stable when the energy's second variation is a positive definite quadratic form in the dissipative fluxes, and the causal theory's form is the first-order one divided by the relaxation times.
 
 $$
-\delta^{2}w_{\mathrm{fl}}=\frac{\Pi^{2}}{2\zeta\tau_{\Pi}}+\frac{\pi_{k\jmath}\pi_{k\jmath}}{4\digamma_{\mathrm{vis}}\tau_{\pi}}+\frac{q_{\imath}q_{\imath}}{2\kappa_{\mathrm{th}}\tau_{q}} ,
+\delta^{2}w_{\mathrm{fl}}=\frac{\mathcal{B}^{2}}{2\zeta\tau_{\mathcal{B}}}+\frac{\pi_{k\jmath}\pi_{k\jmath}}{4\digamma_{\mathrm{vis}}\tau_{\pi}}+\frac{q_{\imath}q_{\imath}}{2\kappa_{\mathrm{th}}\tau_{q}} ,
 $$
 
 the standard Israel–Stewart result, quoted with every index low. Each term is a square divided by a positive coefficient and a positive relaxation time, so the form is positive definite exactly when the six coefficients are positive — the three transport coefficients and the three relaxation times.
@@ -202,11 +202,11 @@ Interpretation, and there is none in this article beyond the transcription. The 
 
 ## Summary
 
-The first-order theory's three algebraic relations make the shear, bulk and heat channels parabolic, so a signal travels unboundedly fast and the equilibrium is unstable against short wavelengths. The Israel–Stewart corrections replace them by three relaxation equations, $\tau_{\Pi}\dot\Pi+\Pi=-\zeta\theta$, $\tau_{\pi}\dot\pi_{k\jmath}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},k\jmath}$ and $\tau_{q}\dot q_{\imath}+q_{\imath}=-\kappa_{\mathrm{th}}\partial_{\imath} T$, with six coefficients instead of three and a system that is second order in time for the fluxes.
+The first-order theory's three algebraic relations make the shear, bulk and heat channels parabolic, so a signal travels unboundedly fast and the equilibrium is unstable against short wavelengths. The Israel–Stewart corrections replace them by three relaxation equations, $\tau_{\mathcal{B}}\dot\mathcal{B}+\mathcal{B}=-\zeta\theta$, $\tau_{\pi}\dot\pi_{k\jmath}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},k\jmath}$ and $\tau_{q}\dot q_{\imath}+q_{\imath}=-\kappa_{\mathrm{th}}\partial_{\imath} T$, with six coefficients instead of three and a system that is second order in time for the fluxes.
 
 The dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$ gives two over-damped modes when $D_{\mathrm{th}}k^{2}\tau_q<\tfrac14$ and two propagating ones above it, with the asymptotic front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$. Evaluated: $0.4472$ for $(2.468\times10^{18},1.234\times10^{19})$ and $(4.937\times10^{18},2.468\times10^{19})$, $1$ exactly for $(1.234\times10^{19},1.234\times10^{19})$ and $1.4142$ for $(2.468\times10^{19},1.234\times10^{19})$, so the causality condition $D_{\mathrm{th}}\le\tau_q$ is a real constraint. At $k=8.103\times10^{-20}$ with $D_{\mathrm{th}}=4.937\times10^{18}$ and $\tau_q=2.468\times10^{19}$ the root is $0.741\,620-0.500\,000\,i$, a phase speed of $0.370\,810$; at $D_{\mathrm{th}}=1.234\times10^{18}$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$ and the mode is over-damped, with the threshold at $D_{\mathrm{th}}=1.543\times10^{18}$.
 
-The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mathrm{fl}}=\Pi^{2}/(2\zeta\tau_{\Pi})+\pi_{k\jmath}\pi_{k\jmath}/(4\digamma_{\mathrm{vis}}\tau_{\pi})+q_{\imath}q_{\imath}/(2\kappa_{\mathrm{th}}\tau_{q})$, is positive definite — evaluated once at $\Pi=0.05$, $\pi=0.1$, $q=0.02$ with $\zeta=0.1$, $\digamma_{\mathrm{vis}}=0.2$, $\kappa_{\mathrm{th}}=0.05$ and all three relaxation times $1$, $1$ and $0.5$, the three terms are $0.012\,500$, $0.012\,500$ and $0.008\,000$ for a total of $0.033\,000$. The form is real by the Hermiticity declaration of [The Local Entropy Current](the-local-entropy-current.html), which this article inherits and does not repeat.
+The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mathrm{fl}}=\mathcal{B}^{2}/(2\zeta\tau_{\mathcal{B}})+\pi_{k\jmath}\pi_{k\jmath}/(4\digamma_{\mathrm{vis}}\tau_{\pi})+q_{\imath}q_{\imath}/(2\kappa_{\mathrm{th}}\tau_{q})$, is positive definite — evaluated once at $\mathcal{B}=0.05$, $\pi=0.1$, $q=0.02$ with $\zeta=0.1$, $\digamma_{\mathrm{vis}}=0.2$, $\kappa_{\mathrm{th}}=0.05$ and all three relaxation times $1$, $1$ and $0.5$, the three terms are $0.012\,500$, $0.012\,500$ and $0.008\,000$ for a total of $0.033\,000$. The form is real by the Hermiticity declaration of [The Local Entropy Current](the-local-entropy-current.html), which this article inherits and does not repeat.
 
 **This is standard Israel–Stewart-type causal fluid physics in the corpus's letters, with no framework interpretation.**
 
@@ -214,10 +214,10 @@ The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mat
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi$ | Bulk stress |
+| $\mathcal{B}$ | Bulk stress |
 | $\pi_{k\jmath}$ | Shear stress, indices low |
 | $q_{\imath}$ | Heat flux |
-| $\tau_{\Pi}$, $\tau_{\pi}$, $\tau_{q}$ | Relaxation times |
+| $\tau_{\mathcal{B}}$, $\tau_{\pi}$, $\tau_{q}$ | Relaxation times |
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $\theta=\partial_{\imath} v_{\Phi,\imath}$ | Expansion, the divergence of the flow |
 | $d/d\tau=v_{\Phi,\imath}\partial_{\imath}$ | Comoving derivative along the flow |

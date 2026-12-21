@@ -113,14 +113,20 @@ The biquaternion norm therefore measures the failure of a state to be a zero div
 The state has a spectral decomposition into the two complementary idempotents along its Bloch direction. Writing $\vec u_s = \vec s_{\Psi}/|\vec s_{\Psi}|$ for $\vec s_{\Psi}\neq0$,
 
 $$
-\tilde{Ϛ}_{\Psi} = \eta_{+}\,\tilde\Pi_{\mathrm{id},+}(\vec u_s) + \eta_{-}\,\tilde\Pi_{\mathrm{id},-}(\vec u_s),
+\tilde{Ϛ}_{\Psi} = \eta_{+}\,\tilde\Pi_{\mathrm{id},++}(\vec u_s) + \eta_{-}\,\tilde\Pi_{\mathrm{id},--}(\vec u_s),
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}(\vec u_s) = \tfrac{1}{2}\bigl(e_t \pm i\vec u_s\bigr),
+\tilde\Pi_{\mathrm{id},++}(\vec u_s) = \tfrac{1}{2}\bigl(e_t + i\vec u_s\bigr),
 \qquad
-\eta_{\pm} = \tfrac{1}{2}\bigl(1 \pm |\vec s_{\Psi}|\bigr).
+\eta_{+} = \tfrac{1}{2}\bigl(1 + |\vec s_{\Psi}|\bigr).
+,\qquad 
+\tilde{Ϛ}_{\Psi} = \eta_{+}\,\tilde\Pi_{\mathrm{id},++}(\vec u_s) + \eta_{-}\,\tilde\Pi_{\mathrm{id},--}(\vec u_s),
+\qquad
+\tilde\Pi_{\mathrm{id},--}(\vec u_s) = \tfrac{1}{2}\bigl(e_t - i\vec u_s\bigr),
+\qquad
+\eta_{-} = \tfrac{1}{2}\bigl(1 - |\vec s_{\Psi}|\bigr).
 $$
 
-The two idempotents are Hermitian, orthogonal, and sum to the identity: $\tilde\Pi_{\mathrm{id},\pm}^2 = \tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-} = 0$, $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$. Their normalisation is $\langle\tilde\Pi_{\mathrm{id},\pm},e_t\rangle_{*}=\tfrac12$, and the Hermitian form gives $2\langle\tilde\Pi_{\mathrm{id},\pm},\tilde{Ϛ}_{\Psi}\rangle_{*}=\eta_{\pm}$. This is the module-level spectral decomposition recalled in the article on the native qubit; the eigenvalues are read from the Bloch radius by $\eta_{+} - \eta_{-} = |\vec s_{\Psi}|$ and $\eta_{+} + \eta_{-} = 1$.
+The two idempotents are Hermitian, orthogonal, and sum to the identity: $\tilde\Pi_{\mathrm{id},++}^2 = \tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2 = \tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--} = 0$, $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = e_t$. Their normalisation is $\langle\tilde\Pi_{\mathrm{id},++},e_t\rangle_{*}=\tfrac12,\quad \langle\tilde\Pi_{\mathrm{id},--},e_t\rangle_{*}=\tfrac12$, and the Hermitian form gives $2\langle\tilde\Pi_{\mathrm{id},++},\tilde{Ϛ}_{\Psi}\rangle_{*}=\eta_{+},\quad 2\langle\tilde\Pi_{\mathrm{id},--},\tilde{Ϛ}_{\Psi}\rangle_{*}=\eta_{-}$. This is the module-level spectral decomposition recalled in the article on the native qubit; the eigenvalues are read from the Bloch radius by $\eta_{+} - \eta_{-} = |\vec s_{\Psi}|$ and $\eta_{+} + \eta_{-} = 1$.
 
 ### Entropy as a function of the biquaternion norm
 
@@ -152,7 +158,7 @@ As $N\to0$ this derivative diverges to $+\infty$: the entropy leaves the pure st
 The standard formula can also be written algebraically. On the interior of the Bloch ball the state has full rank, so its real logarithm exists and lies in $\mathbb{B}_{\Psi}$:
 
 $$
-\log \tilde{Ϛ}_{\Psi} = \log\eta_{+}\, \tilde\Pi_{\mathrm{id},+}(\vec u_s) + \log\eta_{-}\, \tilde\Pi_{\mathrm{id},-}(\vec u_s) .
+\log \tilde{Ϛ}_{\Psi} = \log\eta_{+}\, \tilde\Pi_{\mathrm{id},++}(\vec u_s) + \log\eta_{-}\, \tilde\Pi_{\mathrm{id},--}(\vec u_s) .
 $$
 
 Multiplying by $\tilde{Ϛ}_{\Psi}$ and taking the scalar part,
@@ -260,7 +266,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -293,7 +299,7 @@ The description is the standard qubit entropy, and it predicts nothing new. What
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion units, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Central scalar imaginary, $i^2 = -1$ |
 | $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ | State with Bloch vector $\vec s_{\Psi}$, $\lvert\vec s_{\Psi}\rvert\le1$ |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_s) = \tfrac12(e_t\pm i\vec u_s)$ | Spectral idempotents of the state |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u_s) = \tfrac12(e_t+ i\vec u_s),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_s) = \tfrac12(e_t- i\vec u_s)$ | Spectral idempotents of the state |
 | $\eta_{\pm} = \tfrac12(1\pm\lvert\vec s_{\Psi}\rvert)$ | Eigenvalues |
 | $2\,\mathrm{Sc}(\tilde{Q})$ | Twice the scalar part |
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath} Q_{\imath}^2$ | Biquaternion norm |

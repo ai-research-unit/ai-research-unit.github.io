@@ -214,13 +214,13 @@ for every pure vector $\vec u$ with $\vec u^2=-e_t$, the three coordinate direct
 **The idempotents.** For every such $\vec u$ the two elements
 
 $$
-\Pi_\pm=\tfrac12\bigl(e_t\pm i\vec u\bigr)
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+i\vec u\bigr),\qquad \tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t-i\vec u\bigr)
 $$
 
 are idempotent and orthogonal,
 
 $$
-\Pi_\pm^2=\tfrac14\bigl(e_t\pm2i\vec u+(i\vec u)^2\bigr)=\tfrac12\bigl(e_t\pm i\vec u\bigr)=\Pi_\pm,\qquad \Pi_+\Pi_-=\tfrac14\bigl(e_t-(i\vec u)^2\bigr)=0 .
+\tilde\Pi_{\mathrm{id},++}^2=\tfrac14\bigl(e_t+2i\vec u+(i\vec u)^2\bigr)=\tfrac12\bigl(e_t+i\vec u\bigr)=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2=\tfrac14\bigl(e_t-2i\vec u+(i\vec u)^2\bigr)=\tfrac12\bigl(e_t-i\vec u\bigr)=\tilde\Pi_{\mathrm{id},--},\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tfrac14\bigl(e_t-(i\vec u)^2\bigr)=0 .
 $$
 
 Neither vanishes, because $i\vec u$ has no real part and is not a real multiple of $e_t$. The layer therefore carries a continuum of orthogonal idempotent pairs, one pair to each unit direction, indexed by the sphere of directions modulo the sign.
@@ -233,7 +233,7 @@ $$
 
 This is the witness of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*, and the two accounts agree.
 
-**The division property is gone.** In $\mathbb{H}$ the only idempotents are $0$ and $e_t$, because $x^2=x$ gives $x(x-e_t)=0$ and the algebra has no zero divisors. In $\mathbb{B}$ every $\Pi_+$ of the family is a non-zero idempotent which is not the unit, so no such element is invertible, and the algebra is not a division algebra. The layer has kept the table and the associativity of $\mathbb{H}$ and has lost the property that made the table a division table.
+**The division property is gone.** In $\mathbb{H}$ the only idempotents are $0$ and $e_t$, because $x^2=x$ gives $x(x-e_t)=0$ and the algebra has no zero divisors. In $\mathbb{B}$ every $\tilde\Pi_{\mathrm{id},++}$ of the family is a non-zero idempotent which is not the unit, so no such element is invertible, and the algebra is not a division algebra. The layer has kept the table and the associativity of $\mathbb{H}$ and has lost the property that made the table a division table.
 
 **Why the loss is unavoidable.** The square of $i$ and the square of a direction are both $-e_t$, and the two signs multiply to $+e_t$ for every direction. A central element of square $-e_t$ adjoined to an algebra that already has a direction of square $-e_t$ produces $+e_t$ squares automatically, and with them the idempotents. The loss is not a defect of the construction; it is the construction.
 
@@ -341,7 +341,7 @@ two-sided, because $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ by the same comp
 | $\bar{\cdot}$ | the coefficient conjugation, $i\mapsto-i$ | *The Four Conjugations* |
 | ${}^{*}$ | the composite $\bar{\cdot}\circ\natural$, the Hermitian conjugation | *The Four Conjugations* |
 | $N(\tilde Q)$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the scalar of $\tilde Q\tilde Q^{\natural}$ | *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms* |
-| $\Pi_\pm$ | $\tfrac12(e_t\pm i\vec u)$, the idempotents of the layer | this article |
+| $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ | $\tfrac12(e_t\pm i\vec u)$, the idempotents of the layer | this article |
 | $J$ | the complex structure $\tilde Q\mapsto i\tilde Q$ | *The Four Conjugations* |
 
 ## Further Reading

@@ -114,7 +114,7 @@ $k_{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]+\tex
 transformation's parameter is a field. The extra term is not a correction; it is what restores the identity's
 consequence.
 
-**The identity for the three-gluon vertex.** $k_{\imath}\Gamma_{3g,\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
+**The identity for the three-gluon vertex.** $k_{\imath}\Gamma_{3g,\imath\jmath\rho}=g_sf_{abc}\bigl[\Sigma_{\jmath\rho}(k_2)-\Sigma_{\jmath\rho}(k_3)\bigr]$, with $\Sigma$ the transverse part of the inverse
 propagator. The longitudinal part of the vertex is fixed by the propagator's transverse projection.
 
 **Why the ghost is the price.** The non-abelian gauge transformation is $G\mapsto\Omega G\Omega^{-1}+\Omega\partial \Omega^{-1}$,

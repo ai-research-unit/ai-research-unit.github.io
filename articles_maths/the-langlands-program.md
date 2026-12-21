@@ -131,10 +131,10 @@ The local factors are multiplicative in exact sequences — the inductivity of $
 
 ### The Conjecture
 
-**Conjecture (global Langlands reciprocity).** Let $F$ be a number field and $G$ a connected reductive group over $F$. Then there is a partition of the set of automorphic representations of $G(\mathbb{A}_F)$ into $L$-packets in such a way that the packets are in bijection with the global $L$-parameters $W_F \to {}^L G$ whose local components are the parameters of the local packets, and the $L$-functions correspond: for a parameter $\digamma_{\mathrm{map}} = \otimes_v\digamma_{\mathrm{map},v}$ and the packet $\Pi_{\digamma_{\mathrm{map}}} = \otimes'_v \Pi_{\digamma_{\mathrm{map},v}}$,
+**Conjecture (global Langlands reciprocity).** Let $F$ be a number field and $G$ a connected reductive group over $F$. Then there is a partition of the set of automorphic representations of $G(\mathbb{A}_F)$ into $L$-packets in such a way that the packets are in bijection with the global $L$-parameters $W_F \to {}^L G$ whose local components are the parameters of the local packets, and the $L$-functions correspond: for a parameter $\digamma_{\mathrm{map}} = \otimes_v\digamma_{\mathrm{map},v}$ and the packet $\mathcal{A}_{\digamma_{\mathrm{map}}} = \otimes'_v \mathcal{A}_{\digamma_{\mathrm{map},v}}$,
 
 $$
-L(s, \Pi_{\digamma_{\mathrm{map}}}) = L(s, \digamma_{\mathrm{map}}) = \prod_v L(s, \digamma_{\mathrm{map},v}).
+L(s, \mathcal{A}_{\digamma_{\mathrm{map}}}) = L(s, \digamma_{\mathrm{map}}) = \prod_v L(s, \digamma_{\mathrm{map},v}).
 $$
 
 The conjecture has two directions. The **arithmetic-to-automorphic** direction attaches to each Galois representation an automorphic representation with the same $L$-function; the **automorphic-to-arithmetic** direction asserts that every automorphic representation of the relevant type arises this way, and it is the form taken by the Fontaine–Mazur conjecture: a geometric $\ell$-adic Galois representation of a number field should be automorphic. The two directions are the content of the reciprocity between the Galois world and the automorphic world.
@@ -165,21 +165,21 @@ $$
 {}^L H \longrightarrow {}^L G
 $$
 
-be an $L$-homomorphism — a homomorphism of the $L$-groups respecting the projections to $W_F$ and algebraic on the dual groups. Then there is a **transfer** of automorphic representations: to each automorphic representation $\pi$ of $H(\mathbb{A}_F)$ there corresponds an automorphic representation $\Pi$ of $G(\mathbb{A}_F)$ such that, for every finite-dimensional representation $r$ of ${}^L G$,
+be an $L$-homomorphism — a homomorphism of the $L$-groups respecting the projections to $W_F$ and algebraic on the dual groups. Then there is a **transfer** of automorphic representations: to each automorphic representation $\pi$ of $H(\mathbb{A}_F)$ there corresponds an automorphic representation $\mathcal{A}$ of $G(\mathbb{A}_F)$ such that, for every finite-dimensional representation $r$ of ${}^L G$,
 
 $$
-L(s, \Pi, r) = L(s, \pi, r \circ {}^L\digamma_{\mathrm{map}}),
+L(s, \mathcal{A}, r) = L(s, \pi, r \circ {}^L\digamma_{\mathrm{map}}),
 $$
 
-so that the $L$-functions of $\pi$ and $\Pi$ agree for all the representations of the dual groups related by the $L$-homomorphism.
+so that the $L$-functions of $\pi$ and $\mathcal{A}$ agree for all the representations of the dual groups related by the $L$-homomorphism.
 
 Functoriality is the generalisation of the reciprocity conjecture from the case $H$ trivial: the reciprocity conjecture attaches to the homomorphism $W_F \to {}^L G$ the transfer of the trivial automorphic representation of the trivial group, and the general statement transfers automorphic representations between groups. It is the organising conjecture of the subject, and it is known in a substantial number of cases.
 
 ### Base Change and Induction
 
-**Theorem (cyclic base change; Langlands, Saito, Shintani).** Let $E/F$ be a cyclic extension of number fields of prime degree and let $G = GL_n$. For each automorphic representation $\pi$ of $G(\mathbb{A}_F)$ there is a **base change** $\Pi = BC_{E/F}(\pi)$, an automorphic representation of $G(\mathbb{A}_E)$ whose $L$-function is the $L$-function of $\pi$ with respect to the restriction of the Galois representation, and the map is compatible with the local Langlands correspondence: the local parameter of $\Pi_v$ is the restriction of the local parameter of $\pi_v$ to $W_{E_w}$.
+**Theorem (cyclic base change; Langlands, Saito, Shintani).** Let $E/F$ be a cyclic extension of number fields of prime degree and let $G = GL_n$. For each automorphic representation $\pi$ of $G(\mathbb{A}_F)$ there is a **base change** $\mathcal{A} = BC_{E/F}(\pi)$, an automorphic representation of $G(\mathbb{A}_E)$ whose $L$-function is the $L$-function of $\pi$ with respect to the restriction of the Galois representation, and the map is compatible with the local Langlands correspondence: the local parameter of $\mathcal{A}_v$ is the restriction of the local parameter of $\pi_v$ to $W_{E_w}$.
 
-**Theorem (automorphic induction).** Let $E/F$ be as above and let $\pi$ be an automorphic representation of $GL_n(\mathbb{A}_E)$. Then there is an automorphic representation $\Pi = AI_{E/F}(\pi)$ of $GL_n(\mathbb{A}_F)$ with the $L$-function of the induced $n$-dimensional parameter; it corresponds to the $L$-homomorphism ${}^L H \to {}^L G$ induced by the inclusion of the dual groups when it exists, and to the induction of Galois representations.
+**Theorem (automorphic induction).** Let $E/F$ be as above and let $\pi$ be an automorphic representation of $GL_n(\mathbb{A}_E)$. Then there is an automorphic representation $\mathcal{A} = AI_{E/F}(\pi)$ of $GL_n(\mathbb{A}_F)$ with the $L$-function of the induced $n$-dimensional parameter; it corresponds to the $L$-homomorphism ${}^L H \to {}^L G$ induced by the inclusion of the dual groups when it exists, and to the induction of Galois representations.
 
 Base change and automorphic induction are the functorial transfers obtained from cyclic covers, and they are proved by the trace formula: one compares the twisted trace formula for $GL_n$ over $E$ with the stable trace formula over $F$ and identifies the spectral terms. They are the classical source of the applications — the proof of the Artin conjecture for the two-dimensional cases, the existence of automorphic forms of level one, and the Sato–Tate conjecture.
 

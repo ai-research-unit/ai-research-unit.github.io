@@ -24,7 +24,7 @@ The parameters are the energy $p_0$ and the direction $\vec n$: real dimension $
 The roots are $\eta_{\pm}=i(p_0\pm\lvert\vec p\rvert)=\{2ip_0,0\}$. The spectral projection is
 
 $$
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde P_\Phi}{2ip_0}=\tfrac12\left(e_t-i\vec n\right),
+\tilde Q_{\mathrm{id}}=\frac{\tilde P_\Phi}{2ip_0}=\tfrac12\left(e_t-i\vec n\right),
 $$
 
 a Hermitian idempotent in $\mathbb{B}_\Psi$. The material element is a scaled copy with imaginary scale $2ip_0$. The idempotent is a pure state in the informational reading.

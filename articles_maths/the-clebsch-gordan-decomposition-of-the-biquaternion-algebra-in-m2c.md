@@ -102,9 +102,9 @@ with values $\tfrac34$ on the traceless part and $-\tfrac14$ on the scalar line.
 
 **The half turn.** $\exp(\pi i\,H_{\mathrm{tot},z})$ acts as $-1$ on the two weight-$\pm1$ directions and $+1$ on the two weight-$0$ directions; verified, with array $\operatorname{diag}(1,-1,-1,1)$. It is not the identity. This is the difference between the rotation group and its cover, read on the algebra.
 
-**The slot is not a summand.** The spin-$\tfrac12$ carrier is $\mathbb{C}^2$, the defining carrier, and it is not a subspace of $M_2(\mathbb{C})$: it is one of the two factors of $M_2(\mathbb{C})=\mathbb{C}^2\otimes(\mathbb{C}^2)^{*}$. To see it inside the algebra one chooses a rank-one projection $\Pi=uu^{\dagger}$, and then
+**The slot is not a summand.** The spin-$\tfrac12$ carrier is $\mathbb{C}^2$, the defining carrier, and it is not a subspace of $M_2(\mathbb{C})$: it is one of the two factors of $M_2(\mathbb{C})=\mathbb{C}^2\otimes(\mathbb{C}^2)^{*}$. To see it inside the algebra one chooses a rank-one projection $Q_{\mathrm{id}}=uu^{\dagger}$, and then
 $$
-M_2(\mathbb{C})\,\Pi=\{Y\Pi\}
+M_2(\mathbb{C})\,Q_{\mathrm{id}}=\{YQ_{\mathrm{id}}\}
 $$
 is a minimal left ideal, of complex dimension two, carrying the defining action of $SU(2)$ by left multiplication. The choice of $u$ is a choice of axis, and different choices give different ideals.
 
@@ -136,7 +136,7 @@ The involution $\natural$ is the matrix conjugation, and on a $2\times2$ matrix 
 
 Both are equivariant for $Y\mapsto UYU^{\dagger}$, and neither commutes with one-sided multiplication, so the split belongs to the diagonal action. The diagonal weights are $\{-1,0,+1,0\}$ and the Casimir operator is $\mathbf H^2_{\mathrm{tot}}=2P_1=\mathrm{id}-\natural$, that is $Y\mapsto2Y-(\operatorname{tr}Y)\mathrm I_2$, with values $2$ and $0$: spin one and spin zero. The single-slot Casimir is $\tfrac34$, and the cross term is $\tfrac34\mathrm{id}-P_1$.
 
-No half-integer summand occurs, because the split has only integer labels and the full turn is the identity. The half-integer carrier is the defining factor $\mathbb{C}^2$, realised inside the algebra only as a minimal left ideal $M_2\Pi$ after a rank-one projection is chosen.
+No half-integer summand occurs, because the split has only integer labels and the full turn is the identity. The half-integer carrier is the defining factor $\mathbb{C}^2$, realised inside the algebra only as a minimal left ideal $M_2Q_{\mathrm{id}}$ after a rank-one projection is chosen.
 
 ## Summary of Notation
 
@@ -146,7 +146,7 @@ No half-integer summand occurs, because the split has only integer labels and th
 | $P_0,P_1$ | the projectors onto scalars and traceless matrices |
 | $H_k$ | $\tfrac i2(L_k-R_k)$, the diagonal generators |
 | $\mathbf H^2_{\mathrm{tot}}$ | the Casimir, $2P_1$ |
-| $\Pi$ | a rank-one projection, for the minimal left ideal |
+| $Q_{\mathrm{id}}$ | a rank-one projection, for the minimal left ideal |
 
 ## Further Reading
 

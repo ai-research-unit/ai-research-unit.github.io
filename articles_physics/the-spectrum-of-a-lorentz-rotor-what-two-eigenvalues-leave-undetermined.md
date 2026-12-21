@@ -120,19 +120,19 @@ The same statement for rotations: every rotation by a given angle has the same s
 
 ### The Eigenprojectors
 
-The spectrum plus the two **eigenprojectors** $\Pi_\pm$ fixes the element completely:
+The spectrum plus the two **eigenprojectors** $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ fixes the element completely:
 
 $$
-\tilde U=\mu_+\Pi_++\mu_-\Pi_-,
+\tilde U=\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--},
 \qquad
-\Pi_\pm^{2}=\Pi_\pm,\quad \Pi_\pm^{*}=\Pi_\pm,\quad \operatorname{tr}\Pi_\pm=1,\quad \Pi_+\Pi_-=0 .
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\quad \tilde\Pi_{\mathrm{id},++}^{*}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--},\quad \operatorname{tr}\tilde\Pi_{\mathrm{id},++}=\operatorname{tr}\tilde\Pi_{\mathrm{id},--}=1,\quad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0 .
 $$
 
 A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\vec u_n\cdot\vec\sigma)$ in matrix language — so the eigenprojectors carry two real parameters. Two from the spectrum plus two from the projectors is four, which is the dimension of the normal elements.
 
 ### What the Projectors Are
 
-Physically, $\Pi_+$ is the state that the boost stretches and $\Pi_-$ the state that it squeezes. For a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
+Physically, $\tilde\Pi_{\mathrm{id},++}$ is the state that the boost stretches and $\tilde\Pi_{\mathrm{id},--}$ the state that it squeezes. For a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
 
 ### The Remaining Freedom
 
@@ -143,7 +143,7 @@ With the spectrum and the projectors fixed there is still the order (which eigen
 | data | real parameters | what it fixes |
 |---|---|---|
 | spectrum $\{\imath,\mu^{-1}\}$ | $2$ | the boost magnitude and the rotation angle |
-| eigenprojectors $\{\Pi_+,\Pi_-\}$ | $2$ | the axis |
+| eigenprojectors $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$ | $2$ | the axis |
 | order | $1$ bit | which eigenvalue is associated with which projector |
 | sheet | $1$ bit | the sign of the rotor, invisible to the Lorentz transformation |
 | **total** | $4$ continuous | a normal element |
@@ -254,7 +254,7 @@ The question "does the spectrum determine the frame" is answered by the dimensio
 
 ### The Order
 
-The two eigenvalues are $\mu$ and $\mu^{-1}$ and the two projectors are $\Pi_+$ and $\Pi_-$; nothing in the spectrum says which goes with which. Exchanging them replaces $\mu$ by $\mu^{-1}$, that is, reverses the sign of the parameter. So the order is the choice of sign of the rapidity or of the angle, and the block fixes it by requiring $\theta_{\mathrm{rap}}\ge0$.
+The two eigenvalues are $\mu$ and $\mu^{-1}$ and the two projectors are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$; nothing in the spectrum says which goes with which. Exchanging them replaces $\mu$ by $\mu^{-1}$, that is, reverses the sign of the parameter. So the order is the choice of sign of the rapidity or of the angle, and the block fixes it by requiring $\theta_{\mathrm{rap}}\ge0$.
 
 For a boost this is not a symmetry of the parametrisation but a convention: the boost along $\vec u$ with rapidity $\theta_{\mathrm{rap}}$ equals the boost along $-\vec u$ with rapidity $-\theta_{\mathrm{rap}}$, and the spectrum is the same for both.
 
@@ -372,7 +372,7 @@ The spectrum of a rotor is two eigenvalues whose product is one, that is two rea
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$, $\theta_{\mathrm{pha}}$ | modulus and phase of $\mu$, with $\theta_{\mathrm{pha}}=\theta_{\mathrm{rot}}/2$ on a rotation |
 | $N=Q_t^{2}+B^{2}$ | the norm, the product of the two eigenvalues |
 | $Q_t$, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | scalar part and squared vector part of the rotor |
-| $\Pi_\pm$ | the eigenprojectors, Hermitian idempotents of trace one |
+| $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ | the eigenprojectors, Hermitian idempotents of trace one |
 | $\tilde V$ | the diagonalising unitary |
 | $\tilde W=\operatorname{diag}(e^{i\theta_{\mathrm{rot}}/2},e^{-i\theta_{\mathrm{rot}}/2})$ | the residual freedom of the diagonalisation, a rotation through $\theta_{\mathrm{rot}}$ |
 

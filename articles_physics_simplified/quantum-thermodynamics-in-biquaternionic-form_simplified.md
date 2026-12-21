@@ -21,7 +21,7 @@ $$
 Z=2\exp(-\beta h_t)\cosh\Theta,\qquad\Theta=\beta\lvert\vec h_{\Psi}\rvert\ \text{(the thermal rapidity)},\qquad \tilde{Ϛ}_{\Psi,\beta}=\tfrac12(e_t+i\vec s_{\Psi}),\qquad \vec s_{\Psi}=-\tanh(\beta\lvert\vec h_{\Psi}\rvert)\vec u_{\Psi}.
 $$
 
-Normalisation is itself a statement about the scalar part: $\mathrm{Sc}(\tilde{Ϛ}_{\Psi,\beta})=\tfrac12$, so $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,\beta})=1$; the state lies in the ball with $\lvert\vec s_{\Psi}\rvert=\tanh(\beta\lvert\vec h_{\Psi}\rvert)\le1$, mixed for every finite $\beta$, approaching the pure ground state $\tilde\Pi_{\mathrm{id}}(-\vec u_{\Psi})=\tfrac12(e_t-i\vec u_{\Psi})$ only as $\beta\to\infty$ and the maximally mixed $\tfrac12e_t$ as $\beta\to0$. The Gibbs state is a temperature-parametrised path from the ball's centre toward its boundary, and thermodynamics is the study of the scalars along that path.
+Normalisation is itself a statement about the scalar part: $\mathrm{Sc}(\tilde{Ϛ}_{\Psi,\beta})=\tfrac12$, so $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,\beta})=1$; the state lies in the ball with $\lvert\vec s_{\Psi}\rvert=\tanh(\beta\lvert\vec h_{\Psi}\rvert)\le1$, mixed for every finite $\beta$, approaching the pure ground state $\tilde Q_{\mathrm{id}}(-\vec u_{\Psi})=\tfrac12(e_t-i\vec u_{\Psi})$ only as $\beta\to\infty$ and the maximally mixed $\tfrac12e_t$ as $\beta\to0$. The Gibbs state is a temperature-parametrised path from the ball's centre toward its boundary, and thermodynamics is the study of the scalars along that path.
 
 ### 2. The quantities as scalar extractions, with the Schottky heat capacity
 
@@ -108,7 +108,7 @@ The limits test the signs and normalisations, and show where the convergence con
 
 | Quantity | $\beta\to\infty$ ($T\to0$) | $\beta\to0$ ($T\to\infty$) |
 |---|---|---|
-| $\tilde{Ϛ}_{\Psi}$ | $\tilde\Pi_{\mathrm{id}}(-\vec u_{\Psi})$ (pure) | $\tfrac12e_t$ (maximally mixed) |
+| $\tilde{Ϛ}_{\Psi}$ | $\tilde Q_{\mathrm{id}}(-\vec u_{\Psi})$ (pure) | $\tfrac12e_t$ (maximally mixed) |
 | $E$ | $h_t-\lvert\vec h_{\Psi}\rvert$ | $h_t$ |
 | $S$ | $0$ | $\log2$ |
 | $F$ | $h_t-\lvert\vec h_{\Psi}\rvert$ | $-\infty$ |
@@ -154,6 +154,6 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

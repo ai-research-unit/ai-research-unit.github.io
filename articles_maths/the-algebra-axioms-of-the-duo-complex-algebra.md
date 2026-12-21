@@ -2,14 +2,14 @@
 
 ## Introduction
 
-This article verifies the axioms of the duo-complex algebra $\mathcal{D}$, the basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ and the relations
+This article verifies the axioms of the duo-complex algebra $\mathcal{D}$, the basis $Q_{\mathrm{id}},Q_{\mathrm{nil}}$ and the relations
 $$
-\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}},\qquad
-\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0,\qquad
-\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}},\qquad
-\Pi_{\mathrm{nil}}^{2}=0.
+Q_{\mathrm{id}}^{2}=Q_{\mathrm{id}},\qquad
+Q_{\mathrm{id}}Q_{\mathrm{nil}}=0,\qquad
+Q_{\mathrm{nil}}Q_{\mathrm{id}}=Q_{\mathrm{nil}},\qquad
+Q_{\mathrm{nil}}^{2}=0.
 $$
-The algebra is associative and noncommutative over $\mathbb{C}$; it has no two-sided unit and no left identity, and its right identities form the affine line $\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$. Its centre is zero and it is not semisimple.
+The algebra is associative and noncommutative over $\mathbb{C}$; it has no two-sided unit and no left identity, and its right identities form the affine line $Q_{\mathrm{id}}+\mathbb{C}Q_{\mathrm{nil}}$. Its centre is zero and it is not semisimple.
 
 ## The Vector Space and Bilinearity
 
@@ -25,13 +25,13 @@ $$
 
 *Proof.* Expand the product formula
 $$
-Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\Pi_{\mathrm{id}}+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\Pi_{\mathrm{nil}}
+Q_1Q_2=Q_{1+}Q_{2+}Q_{\mathrm{id}}+Q_{1-}Q_{2+}Q_{\mathrm{nil}}
 $$
 in each slot; the identifications follow from componentwise addition and scalar multiplication in $\mathbb{C}^{2}$. ∎
 
 **Proposition (dimension).** The algebra has dimension $2$ over $\mathbb{C}$ and dimension $4$ over $\mathbb{R}$.
 
-*Proof.* The two basis elements $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ are complex-linearly independent; restricting scalars to $\mathbb{R}$ doubles the dimension. ∎
+*Proof.* The two basis elements $Q_{\mathrm{id}},Q_{\mathrm{nil}}$ are complex-linearly independent; restricting scalars to $\mathbb{R}$ doubles the dimension. ∎
 
 ## Associativity
 
@@ -44,14 +44,14 @@ $$
 
 *Proof.* From the product formula,
 $$
-Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\Pi_{\mathrm{id}}
-+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\Pi_{\mathrm{nil}},
+Q_1Q_2=Q_{1+}Q_{2+}Q_{\mathrm{id}}
++Q_{1-}Q_{2+}Q_{\mathrm{nil}},
 $$
 and then
 $$
 (Q_1Q_2)Q_3
-=Q_{1\mathrm{id}}Q_{2\mathrm{id}}Q_{3\mathrm{id}}\Pi_{\mathrm{id}}
-+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}Q_{3\mathrm{id}}\Pi_{\mathrm{nil}}.
+=Q_{1+}Q_{2+}Q_{3+}Q_{\mathrm{id}}
++Q_{1-}Q_{2+}Q_{3+}Q_{\mathrm{nil}}.
 $$
 The same computation with $Q_2Q_3$ in place of $Q_2$ gives $Q_1(Q_2Q_3)$ equal to the same expression. ∎
 
@@ -62,12 +62,12 @@ The same computation with $Q_2Q_3$ in place of $Q_2$ gives $Q_1(Q_2Q_3)$ equal t
 **Proposition.** For all $Q_1,Q_2\in\mathcal{D}$,
 $$
 Q_1Q_2-Q_2Q_1
-=\bigl(Q_{1\mathrm{nil}}Q_{2\mathrm{id}}-Q_{2\mathrm{nil}}Q_{1\mathrm{id}}\bigr)\Pi_{\mathrm{nil}}.
+=\bigl(Q_{1-}Q_{2+}-Q_{2-}Q_{1+}\bigr)Q_{\mathrm{nil}}.
 $$
 
 *Proof.* Subtract the product formula for $Q_2Q_1$ from that for $Q_1Q_2$. ∎
 
-**Corollary.** The algebra is commutative on the line $\mathbb{C}\Pi_{\mathrm{nil}}$, but $\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}}$ and $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$, so $\Pi_{\mathrm{id}}$ and $\Pi_{\mathrm{nil}}$ do not commute.
+**Corollary.** The algebra is commutative on the line $\mathbb{C}Q_{\mathrm{nil}}$, but $Q_{\mathrm{nil}}Q_{\mathrm{id}}=Q_{\mathrm{nil}}$ and $Q_{\mathrm{id}}Q_{\mathrm{nil}}=0$, so $Q_{\mathrm{id}}$ and $Q_{\mathrm{nil}}$ do not commute.
 
 ## The Identities and the Unit
 
@@ -75,19 +75,19 @@ $$
 
 **Theorem (the right identities).** An element $E$ satisfies $QE=Q$ for all $Q$ if and only if
 $$
-E=\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}},\qquad \lambda\in\mathbb{C}.
+E=Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}},\qquad \lambda\in\mathbb{C}.
 $$
 
-*Proof.* Write $E=E_{\mathrm{id}}\Pi_{\mathrm{id}}+E_{\mathrm{nil}}\Pi_{\mathrm{nil}}$. Then
+*Proof.* Write $E=E_+Q_{\mathrm{id}}+E_-Q_{\mathrm{nil}}$. Then
 $$
-QE=Q_{\mathrm{id}}E_{\mathrm{id}}\Pi_{\mathrm{id}}
-+Q_{\mathrm{nil}}E_{\mathrm{id}}\Pi_{\mathrm{nil}}.
+QE=Q_+E_+Q_{\mathrm{id}}
++Q_-E_+Q_{\mathrm{nil}}.
 $$
-This equals $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ for all $Q$ exactly when $E_{\mathrm{id}}=1$; the coefficient $E_{\mathrm{nil}}$ is free. ∎
+This equals $Q=Q_+Q_{\mathrm{id}}+Q_-Q_{\mathrm{nil}}$ for all $Q$ exactly when $E_+=1$; the coefficient $E_-$ is free. ∎
 
 **Theorem (no left identity).** There is no $F\in\mathcal{D}$ with $FQ=Q$ for every $Q$. In particular $\mathcal{D}$ has no two-sided unit.
 
-*Proof.* The formula $FQ=Q_{\mathrm{id}}F$ shows that $FQ$ lies in the line $\mathbb{C}F$. If $FQ=Q$ for all $Q$, then the whole two-dimensional algebra would lie in the one-dimensional line $\mathbb{C}F$, impossible. ∎
+*Proof.* The formula $FQ=Q_+F$ shows that $FQ$ lies in the line $\mathbb{C}F$. If $FQ=Q$ for all $Q$, then the whole two-dimensional algebra would lie in the one-dimensional line $\mathbb{C}F$, impossible. ∎
 
 **The constant term is therefore taken in the unitisation.** The unitisation of $\mathcal{D}$ is the lower triangular matrix algebra $T_2(\mathbb{C})$ of dimension three; it is *The Unitisation and the Matrix Model of the Duo-Complex Algebra*.
 
@@ -101,62 +101,62 @@ Z(\mathcal{D})=\{Q\in\mathcal{D}:QR=RQ\text{ for all }R\in\mathcal{D}\}
 $$
 is $\{0\}$.
 
-*Proof.* Suppose $Q$ commutes with $\Pi_{\mathrm{id}}$. Then
+*Proof.* Suppose $Q$ commutes with $Q_{\mathrm{id}}$. Then
 $$
-Q\Pi_{\mathrm{id}}=Q,\qquad \Pi_{\mathrm{id}}Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}},
+QQ_{\mathrm{id}}=Q,\qquad Q_{\mathrm{id}}Q=Q_+Q_{\mathrm{id}},
 $$
-so $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}$ and $Q_{\mathrm{nil}}=0$. If in addition $Q$ commutes with $\Pi_{\mathrm{nil}}$, then
+so $Q=Q_+Q_{\mathrm{id}}$ and $Q_-=0$. If in addition $Q$ commutes with $Q_{\mathrm{nil}}$, then
 $$
-Q\Pi_{\mathrm{nil}}=0,\qquad \Pi_{\mathrm{nil}}Q=Q_{\mathrm{id}}\Pi_{\mathrm{nil}},
+QQ_{\mathrm{nil}}=0,\qquad Q_{\mathrm{nil}}Q=Q_+Q_{\mathrm{nil}},
 $$
-so $Q_{\mathrm{id}}=0$. Hence $Q=0$. ∎
+so $Q_+=0$. Hence $Q=0$. ∎
 
 ## The Nilradical and Non-Semisimplicity
 
-**The nilradical is the line $\mathbb{C}\Pi_{\mathrm{nil}}$, and the algebra is not semisimple.**
+**The nilradical is the line $\mathbb{C}Q_{\mathrm{nil}}$, and the algebra is not semisimple.**
 
-**Proposition.** The set $\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$ is a two-sided ideal and satisfies $\mathcal{N}^{2}=0$.
+**Proposition.** The set $\mathcal{N}=\mathbb{C}Q_{\mathrm{nil}}$ is a two-sided ideal and satisfies $\mathcal{N}^{2}=0$.
 
-*Proof.* For $Q\in\mathcal{D}$ and $R\in\mathcal{N}$, write $R=R_{\mathrm{nil}}\Pi_{\mathrm{nil}}$. Then
+*Proof.* For $Q\in\mathcal{D}$ and $R\in\mathcal{N}$, write $R=R_-Q_{\mathrm{nil}}$. Then
 $$
-QR=Q_{\mathrm{id}}R_{\mathrm{nil}}\Pi_{\mathrm{nil}}+Q_{\mathrm{nil}}R_{\mathrm{nil}}\Pi_{\mathrm{nil}}^{2}
-=R_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{nil}}\in\mathcal{N},
+QR=Q_+R_-Q_{\mathrm{nil}}+Q_-R_-Q_{\mathrm{nil}}^{2}
+=R_-Q_+Q_{\mathrm{nil}}\in\mathcal{N},
 $$
 and
 $$
-RQ=R_{\mathrm{nil}}\Pi_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{id}}+R_{\mathrm{nil}}Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}^{2}
-=R_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{nil}}\in\mathcal{N}.
+RQ=R_-Q_{\mathrm{nil}}Q_+Q_{\mathrm{id}}+R_-Q_-Q_{\mathrm{nil}}^{2}
+=R_-Q_+Q_{\mathrm{nil}}\in\mathcal{N}.
 $$
-The square is zero because $\Pi_{\mathrm{nil}}^{2}=0$. ∎
+The square is zero because $Q_{\mathrm{nil}}^{2}=0$. ∎
 
-**Theorem (the quotient).** The quotient $\mathcal{D}/\mathbb{C}\Pi_{\mathrm{nil}}$ is isomorphic to $\mathbb{C}$. The kernel map
+**Theorem (the quotient).** The quotient $\mathcal{D}/\mathbb{C}Q_{\mathrm{nil}}$ is isomorphic to $\mathbb{C}$. The kernel map
 $$
-\chi:\mathcal{D}\longrightarrow\mathbb{C},\qquad \chi(Q)=Q_{\mathrm{id}},
+\chi:\mathcal{D}\longrightarrow\mathbb{C},\qquad \chi(Q)=Q_+,
 $$
 is the unique nonzero algebra homomorphism $\mathcal{D}\to\mathbb{C}$.
 
-*Proof.* The map $\chi$ is a homomorphism because the first coordinate of $Q_1Q_2$ is $Q_{1\mathrm{id}}Q_{2\mathrm{id}}$. It is surjective and its kernel is $\mathbb{C}\Pi_{\mathrm{nil}}$, so it induces the displayed isomorphism. Any homomorphism $\psi$ to $\mathbb{C}$ kills the nilradical, since $\psi(\Pi_{\mathrm{nil}})^{2}=0$ forces $\psi(\Pi_{\mathrm{nil}})=0$; then $\psi(Q)=\psi(Q_{\mathrm{id}}\Pi_{\mathrm{id}})=Q_{\mathrm{id}}\psi(\Pi_{\mathrm{id}})$, and $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$ forces $\psi(\Pi_{\mathrm{id}})\in\{0,1\}$. The zero map is the trivial homomorphism, so $\chi$ is the unique nonzero one. ∎
+*Proof.* The map $\chi$ is a homomorphism because the first coordinate of $Q_1Q_2$ is $Q_{1+}Q_{2+}$. It is surjective and its kernel is $\mathbb{C}Q_{\mathrm{nil}}$, so it induces the displayed isomorphism. Any homomorphism $\psi$ to $\mathbb{C}$ kills the nilradical, since $\psi(Q_{\mathrm{nil}})^{2}=0$ forces $\psi(Q_{\mathrm{nil}})=0$; then $\psi(Q)=\psi(Q_+Q_{\mathrm{id}})=Q_+\psi(Q_{\mathrm{id}})$, and $Q_{\mathrm{id}}^{2}=Q_{\mathrm{id}}$ forces $\psi(Q_{\mathrm{id}})\in\{0,1\}$. The zero map is the trivial homomorphism, so $\chi$ is the unique nonzero one. ∎
 
-**Corollary (not semisimple).** The algebra $\mathcal{D}$ is not semisimple, because $\mathbb{C}\Pi_{\mathrm{nil}}$ is a nonzero nilpotent two-sided ideal.
+**Corollary (not semisimple).** The algebra $\mathcal{D}$ is not semisimple, because $\mathbb{C}Q_{\mathrm{nil}}$ is a nonzero nilpotent two-sided ideal.
 
 ## Summary
 
 The duo-complex algebra is a two-dimensional complex vector space with the associative bilinear product
 $$
-Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\,\Pi_{\mathrm{id}}
-+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\,\Pi_{\mathrm{nil}}.
+Q_1Q_2=Q_{1+}Q_{2+}\,Q_{\mathrm{id}}
++Q_{1-}Q_{2+}\,Q_{\mathrm{nil}}.
 $$
-It is noncommutative, has no two-sided unit and no left identity, and has the right identities $\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$. Its centre is zero. The nilradical is $\mathbb{C}\Pi_{\mathrm{nil}}$, the quotient is $\mathbb{C}$ through the unique nonzero character $\chi(Q)=Q_{\mathrm{id}}$, and the algebra is not semisimple.
+It is noncommutative, has no two-sided unit and no left identity, and has the right identities $Q_{\mathrm{id}}+\mathbb{C}Q_{\mathrm{nil}}$. Its centre is zero. The nilradical is $\mathbb{C}Q_{\mathrm{nil}}$, the quotient is $\mathbb{C}$ through the unique nonzero character $\chi(Q)=Q_+$, and the algebra is not semisimple.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\mathcal{D}$ | the duo-complex algebra |
-| $\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$ | the set of right identities |
+| $Q_{\mathrm{id}}+\mathbb{C}Q_{\mathrm{nil}}$ | the set of right identities |
 | $Z(\mathcal{D})=0$ | the centre |
-| $\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$ | the nilradical, $\mathcal{N}^{2}=0$ |
-| $\chi(Q)=Q_{\mathrm{id}}$ | the unique nonzero character |
+| $\mathcal{N}=\mathbb{C}Q_{\mathrm{nil}}$ | the nilradical, $\mathcal{N}^{2}=0$ |
+| $\chi(Q)=Q_+$ | the unique nonzero character |
 | $\mathcal{D}/\mathcal{N}\cong\mathbb{C}$ | the quotient by the nilradical |
 
 ## Further Reading

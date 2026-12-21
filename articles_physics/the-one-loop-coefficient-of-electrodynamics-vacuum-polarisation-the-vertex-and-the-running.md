@@ -21,7 +21,7 @@ the Uehling potential.
 
 $$
 \boxed{\;
-\Pi(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\Sigma(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
 \qquad
 F_2(0)=\alpha_u,
 \qquad
@@ -42,7 +42,7 @@ subtraction is dimensional regularisation's.
 
 | diagram | the object | what it corrects |
 |---|---|---|
-| the fermion bubble on the photon line | $\Pi_{\imath\jmath}(k)$ | the photon propagator, hence the charge |
+| the fermion bubble on the photon line | $\Sigma_{\imath\jmath}(k)$ | the photon propagator, hence the charge |
 | the triangle | $\Gamma_\imath(p,p')$ | the vertex, hence the magnetic moment |
 | the fermion self-energy | $\Sigma(p)$ | the fermion propagator, its mass and its field |
 
@@ -56,7 +56,7 @@ of the regulator slot. Written as a table, the one-loop content of the category 
 
 | object | divergent part | counterterm | finite part |
 |---|---|---|---|
-| $\Pi_{\imath\jmath}$ | $(k_\imath k_\jmath-k^{2}g_{\imath\jmath})\,\delta\Pi$ | $Z_3$ | the running, the Uehling potential |
+| $\Sigma_{\imath\jmath}$ | $(k_\imath k_\jmath-k^{2}g_{\imath\jmath})\,\delta\Sigma$ | $Z_3$ | the running, the Uehling potential |
 | $\Gamma_\imath$ | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,\delta\Gamma$ | $Z_1$ | $F_2(0)$, the anomalous moment |
 | $\Sigma$ | $\delta m+\delta Z_2\,(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)$ | $Z_2,\ \delta m$ | the mass's scale dependence |
 
@@ -70,7 +70,7 @@ and the three divergent objects to two constants — which is why the loop is ca
 The one-loop photon self-energy is the fermion bubble,
 
 $$
-\Pi_{\imath\jmath}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
+\Sigma_{\imath\jmath}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
 \mathrm{tr}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,S(p)\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\,S(p-k)\bigr],
 $$
 
@@ -87,7 +87,7 @@ $p\mapsto p+xk$ and dropping the odd term makes the numerator symmetric, and the
 survives is one dimension:
 
 $$
-\Pi(k^{2})=\frac{4\pi\alpha_u}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
+\Sigma(k^{2})=\frac{4\pi\alpha_u}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
 \ln\frac{m^{2}}{m^{2}-k^{2}x(1-x)}.
 $$
 
@@ -116,7 +116,7 @@ positive sign read as a finite part.
 the closed form
 
 $$
-\operatorname{Im}\Pi(k^{2})=\frac{2\pi\alpha_u}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
+\operatorname{Im}\Sigma(k^{2})=\frac{2\pi\alpha_u}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
 \sqrt{1-\frac{4m^{2}}{k^{2}}},\qquad k^{2}>4m^{2}.
 $$
 
@@ -302,7 +302,7 @@ as outside.
 
 | symbol | meaning |
 |---|---|
-| $\Pi(k^{2})$ | the scalar vacuum polarisation |
+| $\Sigma(k^{2})$ | the scalar vacuum polarisation |
 | $F_1,F_2$ | the vertex form factors |
 | $\mathcal G_{\imath\jmath}=-i\,c_{\imath}c_{\jmath}$ | the bivector of a pair of directions |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | the informational and material sectors; Hermitian and anti-Hermitian insertions |

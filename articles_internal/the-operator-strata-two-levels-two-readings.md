@@ -59,13 +59,13 @@ The scale is the modulus, $\varrho=\sqrt{\lvert\langle\tilde Q\rangle_{\natural}
 
 ### 1.2 Regular Non-Radial
 
-**The shape.** $B^{2}=0$ with $\langle\tilde Q\rangle_{\natural}\neq0$ forces the vector part to be a nilpotent, $\vec\Pi_{\mathrm{nil}}^{2}=0$, and the element is
+**The shape.** $B^{2}=0$ with $\langle\tilde Q\rangle_{\natural}\neq0$ forces the vector part to be a nilpotent, $\vec Q_{\mathrm{nil}}^{2}=0$, and the element is
 
 $$
-\tilde Q=Q_{t}\bigl(e_{t}+\vec\Pi_{\mathrm{nil}}\bigr),\qquad \vec\Pi_{\mathrm{nil}}^{2}=0,\qquad Q_{t}\neq0 .
+\tilde Q=Q_{t}\bigl(e_{t}+\vec Q_{\mathrm{nil}}\bigr),\qquad \vec Q_{\mathrm{nil}}^{2}=0,\qquad Q_{t}\neq0 .
 $$
 
-The stratum has two halves and they must be kept apart. On the **Jordan line** $\vec\Pi_{\mathrm{nil}}\neq0$; on the **scalar line** $\vec\Pi_{\mathrm{nil}}=0$ and $\tilde Q=Q_{t}e_{t}$.
+The stratum has two halves and they must be kept apart. On the **Jordan line** $\vec Q_{\mathrm{nil}}\neq0$; on the **scalar line** $\vec Q_{\mathrm{nil}}=0$ and $\tilde Q=Q_{t}e_{t}$.
 
 **The operator.** Regular, rank four, one eigenvalue $Q_{t}$, and
 
@@ -78,13 +78,13 @@ Two Jordan blocks of size two, no eigenbasis, minimal polynomial $(x-Q_{t})^{2}$
 **The polar representation.** The word survives with the same four factors, and it is rigid.
 
 $$
-\boxed{\;\tilde Q=Q_{t}\bigl(e_{t}+\vec\Pi_{\mathrm{nil}}\bigr)=\varrho\,e^{i\alpha}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}\;}
+\boxed{\;\tilde Q=Q_{t}\bigl(e_{t}+\vec Q_{\mathrm{nil}}\bigr)=\varrho\,e^{i\alpha}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}\;}
 $$
 
 with $\varrho=\lvert Q_{t}\rvert$, $\alpha=\arg\Rho$ where $\Rho=\varepsilon_{\mathrm{nrm}} Q_{t}$ is the principal root of $Q_{t}^{2}$, and $\varepsilon_{\mathrm{nrm}}=\pm1$ the sign of that root. **The product of the two unit factors is $\pm$unipotent**:
 
 $$
-\tilde U_{\mathrm b}\tilde u_{\mathrm r}=\varepsilon_{\mathrm{nrm}}\bigl(e_{t}+\vec\Pi_{\mathrm{nil}}\bigr),
+\tilde U_{\mathrm b}\tilde u_{\mathrm r}=\varepsilon_{\mathrm{nrm}}\bigl(e_{t}+\vec Q_{\mathrm{nil}}\bigr),
 $$
 
 so its two eigenvalues coincide and it has no eigenbasis — the word's unit part is not a genuine boost times a genuine rotation. **The two angles are locked**:
@@ -95,21 +95,21 @@ $$
 \varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a ,
 $$
 
-where $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. **One real number $a$ replaces the two angles.** The corpus says the consequence in one line: "the four word parameters reduce to the single complex number $Q_{t}$, one angle and a frame."
+where $\vec Q_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. **One real number $a$ replaces the two angles.** The corpus says the consequence in one line: "the four word parameters reduce to the single complex number $Q_{t}$, one angle and a frame."
 
 **What it costs.** The two rotations are no longer independent: the boost and the rotor turn together, so the element carries one angle's worth of freedom and no more. On the scalar line $a=0$, both angles are zero, and the word collapses to $\tilde Q=re_{i\alpha}e_{t}$.
 
-**Its dimension.** Six real. The coordinates are $Q_{t}$ (two real) and the complex null vector $\vec\Pi_{\mathrm{nil}}$ (four real: one complex equation in $\mathbb{C}^{3}$).
+**Its dimension.** Six real. The coordinates are $Q_{t}$ (two real) and the complex null vector $\vec Q_{\mathrm{nil}}$ (four real: one complex equation in $\mathbb{C}^{3}$).
 
 ### 1.3 Non-Regular Radial
 
 **The shape.** $\langle\tilde Q\rangle_{\natural}=0$ with $B^{2}\neq0$ is the idempotent stratum: every element is a nonzero complex multiple of a non-trivial idempotent,
 
 $$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad \tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}},\qquad c\neq0,
+\tilde Q=c\,\tilde Q_{\mathrm{id}},\qquad \tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}},\qquad c\neq0,
 $$
 
-and the idempotent is the element's own spectral idempotent, $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_{t})$.
+and the idempotent is the element's own spectral idempotent, $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_{t})$.
 
 **The operator.** Singular and semisimple at the same time. Rank two, and
 
@@ -117,7 +117,7 @@ $$
 \mathrm{spec}\,L_{\tilde Q}=\{c,c,0,0\},\qquad L_{\tilde Q}^{2}=c\,L_{\tilde Q},\qquad \text{minimal polynomial } x(x-c).
 $$
 
-The spectrum is $\{c,0\}$ for the element and $\{c,c,0,0\}$ for the matrix, because each eigenvalue is carried twice. The minimal polynomial is square-free, so **the operator is diagonalisable despite being singular**: image and kernel are complementary, each of dimension two, and there is no Jordan defect. *The Non-Regular Radial Stratum: Scaled Idempotent Elements*, §*Spectrum and Minimal Polynomial*: "The spectrum is $\{c,0\}$, with distinct roots, and the minimal polynomial is $X(X-c)$. The element is semisimple"; §*The One-Sided Operators*: "Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\mathbb{B}$".
+The spectrum is $\{c,0\}$ for the element and $\{c,c,0,0\}$ for the matrix, because each eigenvalue is carried twice. The minimal polynomial is square-free, so **the operator is diagonalisable despite being singular**: image and kernel are complementary, each of dimension two, and there is no Jordan defect. *The Non-Regular Radial Stratum: Scaled Idempotent Elements*, §*Spectrum and Minimal Polynomial*: "The spectrum is $\{c,0\}$, with distinct roots, and the minimal polynomial is $X(X-c)$. The element is semisimple"; §*The One-Sided Operators*: "Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}\mathbb{B}$".
 
 **The polar representation.** The four-factor word fails, and it fails at the modulus, not at the angles:
 
@@ -128,21 +128,21 @@ $$
 so there is no $\varrho>0$ and no unit factor of norm one — the product of the four factors would have norm zero and could not equal a nonzero element (*The Polar Decomposition of a Non-Regular Biquaternion*, §*The Vanishing of the Modulus*). What replaces it is a **two-object word**: one complex number and one idempotent,
 
 $$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}} .
+\tilde Q=c\,\tilde Q_{\mathrm{id}} .
 $$
 
 The scale and the phase merge into the single complex number $c$; both unit factors are gone. Equivalently the two-factor pair survives, with a Hermitian factor of matrix rank one: $\tilde Q=\tilde Q_{H}\tilde Q_{0}$ with $\tilde Q_{H}^{2}=2a\tilde Q_{H}$, $\operatorname{spec}\tilde Q_{H}=\{0,2a\}$, and $\tilde Q_{0}$ a partial isometry which is not $*$-unitary, its support projection $\tilde Q_{H}/(2a)$ being minimal. The formulas for $\tilde Q_{H}$, $a$ and $\tilde Q_{0}$ are collected once in §1.5. The corpus's own summary is the honest one: "The failure is caused by the norm, not by the spectrum."
 
 **What it costs.** The two angle slots are gone: an idempotent cannot be rotated, only scaled. The spectral reading survives in full.
 
-**Its dimension.** Six real. The coordinates are the complex scale $c$ (two real) and the minimal idempotent (four real, one complex equation $\zeta^{2}=e_{t}$ for the pure root $\zeta$ in $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_{t}+\zeta)$).
+**Its dimension.** Six real. The coordinates are the complex scale $c$ (two real) and the minimal idempotent (four real, one complex equation $\zeta^{2}=e_{t}$ for the pure root $\zeta$ in $\tilde Q_{\mathrm{id}}=\tfrac12(e_{t}+\zeta)$).
 
 ### 1.4 Non-Regular Non-Radial
 
 **The shape.** Both bits vanish, and the two conditions together give $Q_{t}=0$, because $\langle\tilde Q\rangle_{\natural}=Q_{t}^{2}+B^{2}$. So the element is pure and null:
 
 $$
-\tilde Q=\vec\Pi_{\mathrm{nil}},\qquad \vec\Pi_{\mathrm{nil}}^{2}=0,\qquad \vec\Pi_{\mathrm{nil}}\neq0 .
+\tilde Q=\vec Q_{\mathrm{nil}},\qquad \vec Q_{\mathrm{nil}}^{2}=0,\qquad \vec Q_{\mathrm{nil}}\neq0 .
 $$
 
 **The operator.** Square-zero and nonzero,
@@ -178,8 +178,8 @@ with $\theta_{\mathrm{rap}}\ge0$, $\theta\in[0,2\pi)$, and $\vec u_{\mathrm b},\
 | stratum | the polar word, written out | status |
 |---|---|---|
 | $\Sigma_{11}$ | $\tilde Q=\varrho\,e^{i\alpha}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}$, $\varrho=\sqrt{\lvert\langle\tilde Q\rangle_{\natural}\rvert}$, $\alpha=\tfrac12\operatorname{Arg}\langle\tilde Q\rangle_{\natural}$ | four independent factors; no constraint linking them |
-| $\Sigma_{10}$ | $\tilde Q=\varrho\,e^{i\alpha}\bigl[\varepsilon_{\mathrm{nrm}}\,(e_{t}+\vec\Pi_{\mathrm{nil}})\bigr]=Q_{t}\bigl(e_{t}+\vec\Pi_{\mathrm{nil}}\bigr)$, $\vec\Pi_{\mathrm{nil}}^{2}=0$ | four factors, but $\tilde U_{\mathrm b}\tilde u_{\mathrm r}=\varepsilon_{\mathrm{nrm}}(e_{t}+\vec\Pi_{\mathrm{nil}})$ is $\pm$unipotent |
-| $\Sigma_{01}$ | $\tilde Q=c\,\tilde\Pi_{\mathrm{id}}$, $c=2Q_{t}$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $2\,\mathrm{Sc}\tilde\Pi_{\mathrm{id}}=1$ | two objects: no $\varrho$, no unit factor |
+| $\Sigma_{10}$ | $\tilde Q=\varrho\,e^{i\alpha}\bigl[\varepsilon_{\mathrm{nrm}}\,(e_{t}+\vec Q_{\mathrm{nil}})\bigr]=Q_{t}\bigl(e_{t}+\vec Q_{\mathrm{nil}}\bigr)$, $\vec Q_{\mathrm{nil}}^{2}=0$ | four factors, but $\tilde U_{\mathrm b}\tilde u_{\mathrm r}=\varepsilon_{\mathrm{nrm}}(e_{t}+\vec Q_{\mathrm{nil}})$ is $\pm$unipotent |
+| $\Sigma_{01}$ | $\tilde Q=c\,\tilde Q_{\mathrm{id}}$, $c=2Q_{t}$, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, $2\,\mathrm{Sc}\tilde Q_{\mathrm{id}}=1$ | two objects: no $\varrho$, no unit factor |
 | $\Sigma_{00}$ | no word; only the two-factor pair of the next paragraph | the word does not exist |
 
 **Why the modulus dies at $\Sigma_{01}$ and $\Sigma_{00}$.** The scale is $\varrho=\sqrt{\lvert\langle\tilde Q\rangle_{\natural}\rvert}$, and $\langle\tilde Q\rangle_{\natural}=0$ on both strata. So $\varrho=0$, and no unit factor of norm one can multiply to give a nonzero element. The word fails at the scale, not at the angles.
@@ -191,7 +191,7 @@ $$
 \qquad
 \varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a,
 \qquad
-\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B,\ \ \vec A\cdot\vec B=0,\ \ \lvert\vec A\rvert=\lvert\vec B\rvert=a .
+\vec Q_{\mathrm{nil}}=\vec A+i\vec B,\ \ \vec A\cdot\vec B=0,\ \ \lvert\vec A\rvert=\lvert\vec B\rvert=a .
 $$
 
 So both angles are functions of the single number $a$: **one angle replaces two.** At $a=0$ on the scalar line, both angles vanish and the word is its scale.
@@ -216,8 +216,8 @@ so $\tilde Q_{H}^{2}=2a\tilde Q_{H}$ and $\tilde Q_{H}$ has rank one. Verified o
 |---|---|---|---|---|---|
 | $\Sigma_{11}$ | $\varrho$, $\alpha$, $\theta_{\mathrm{rap}}$, $\theta$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$ | $1+1+1+1+2+2$ | $8$ | $2\times\tfrac12$ and $0\oplus1$ | $\vec e_z$ (spin $1$) |
 | $\Sigma_{10}$ | $Q_{t}$, $a$, $\vec A$ direction, $\vec B$ direction in the plane $\perp\vec A$ | $2+1+2+1$ | $6$ | $2\times\tfrac12$ and $0\oplus1$ | $e_t$ (spin $0$) |
-| $\Sigma_{01}$ | $c$, the minimal idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec\zeta)$, $\vec\zeta^{2}=e_t$ | $2+4$ | $6$ | $2\times\tfrac12$ and $0\oplus1$ | $\tilde\Pi_{\mathrm{id},\pm}$ (spin $\tfrac12$) |
-| $\Sigma_{00}$ | none: the element itself, $\vec\Pi_{\mathrm{nil}}^{2}=0$ | $4$ | $4$ | $2\times\tfrac12$ and $0\oplus1$ | none: the element is nilpotent |
+| $\Sigma_{01}$ | $c$, the minimal idempotent $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+\vec\zeta)$, $\vec\zeta^{2}=e_t$ | $2+4$ | $6$ | $2\times\tfrac12$ and $0\oplus1$ | $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ (spin $\tfrac12$) |
+| $\Sigma_{00}$ | none: the element itself, $\vec Q_{\mathrm{nil}}^{2}=0$ | $4$ | $4$ | $2\times\tfrac12$ and $0\oplus1$ | none: the element is nilpotent |
 
 **The spin column is the same in all four rows, and that is the result.** Every element of the algebra, in every stratum, reads as two halves of $\tfrac12$ on the left and as $0\oplus1$ in the adjoint action. §1.6 proves both readings and states the one thing that does vary: which carrier element sits in the stratum.
 
@@ -234,13 +234,13 @@ so $\tilde Q_{H}^{2}=2a\tilde Q_{H}$ and $\tilde Q_{H}$ has rank one. Verified o
 
 | reading | subspaces | complex dims | Casimir on each | measured |
 |---|---|---|---|---|
-| left module | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ | $2+2$ | $\tfrac34$ | left Casimir $=\tfrac34 I_4$ |
+| left module | $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$ | $2+2$ | $\tfrac34$ | left Casimir $=\tfrac34 I_4$ |
 | adjoint | $Z=\mathbb{C}e_t$, $V=\ker\mathrm{Sc}$ | $1+3$ | $0$ and $2$ | eigenvalues $0,2,2,2$ |
 
 **Reading 1, written on an element.** For every $\tilde Q$, with no condition at all,
 
 $$
-\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id},+} + \tilde Q\tilde\Pi_{\mathrm{id},-},
+\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id},++} + \tilde Q\tilde\Pi_{\mathrm{id},--},
 $$
 
 and each summand lies in $S_\pm$, so each is a rank-one matrix and **each is singular**. Verified on $200$ random elements with random axes: the identity holds and both summands have $\langle\cdot\rangle_{\natural}=0$, $200/200$. **Every element of the algebra is a sum of two elements of the spin-$\tfrac12$ spaces, in every stratum.**
@@ -251,19 +251,19 @@ and each summand lies in $S_\pm$, so each is a rank-one matrix and **each is sin
 
 **Clebsch–Gordan, realised by a sum and a difference of idempotents.** $\tfrac12\otimes\tfrac12=0\oplus1$, and both halves of that identity are elements of the algebra.
 
-- **The sum is the singlet.** $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t}$, which has $2\,\mathrm{Sc}=2$, lies on the scalar line, and has spin $0$ in the adjoint reading. **Two halves add to zero, not to one.**
-- **The difference is the triplet.** $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec u$, traceless, with $(1,1)$, so in $\Sigma_{11}$. **The spin $1$ is the difference, not the sum.**
+- **The sum is the singlet.** $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t}$, which has $2\,\mathrm{Sc}=2$, lies on the scalar line, and has spin $0$ in the adjoint reading. **Two halves add to zero, not to one.**
+- **The difference is the triplet.** $\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}=i\vec u$, traceless, with $(1,1)$, so in $\Sigma_{11}$. **The spin $1$ is the difference, not the sum.**
 
 **Every traceless element is a difference of two minimal idempotents.** The idempotent attached to a complex vector $m$ is
 
 $$
-\tilde\Pi_{\mathrm{id}}(m)=\tfrac12\bigl(e_t-i\,m\cdot\vec e\,\bigr),\qquad m\cdot m=1,
+\tilde Q_{\mathrm{id}}(m)=\tfrac12\bigl(e_t-i\,m\cdot\vec e\,\bigr),\qquad m\cdot m=1,
 $$
 
 which is minimal because $(m\cdot\vec e)^{2}=-e_t$. Given $\tilde Q_{V}=\sum_j A_j\vec e_j$ traceless, set $a=iA$ and take any $w$ with $w\cdot a=0$ and $w\cdot w=1-a\cdot a$; then
 
 $$
-\tilde\Pi_{\mathrm{id}}(a+w)-\tilde\Pi_{\mathrm{id}}(w-a)=-i\,a\cdot\vec e=\tilde Q_{V},
+\tilde Q_{\mathrm{id}}(a+w)-\tilde Q_{\mathrm{id}}(w-a)=-i\,a\cdot\vec e=\tilde Q_{V},
 $$
 
 and both terms are minimal idempotents. Verified $300/300$ on random traceless elements, on $\vec e_x,\vec e_y,\vec e_z$, and on nilpotent elements of $\Sigma_{00}$.
@@ -278,13 +278,13 @@ Measured: $0$ of $2000$ random elements satisfy $Q_{t}=1$; all $50$ of $50$ cons
 
 | combination | $2\,\mathrm{Sc}$ | strata it can reach | observed |
 |---|---|---|---|
-| $\Pi_{\mathrm{id},1}+\Pi_{\mathrm{id},2}$ | $2$ | $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$ | all three; $2\Pi_{\mathrm{id}}$ gives $\Sigma_{01}$, $\Pi_{\mathrm{id}}+(e_t-\Pi_{\mathrm{id}})$ gives $\Sigma_{10}$, generic pairs give $\Sigma_{11}$; **never $\Sigma_{00}$** |
-| $\Pi_{\mathrm{id},1}-\Pi_{\mathrm{id},2}$ | $0$ | $\Sigma_{11}$, $\Sigma_{00}$ | both; $\vec e_z$ gives $\Sigma_{11}$, both nilpotents give $\Sigma_{00}$; **never $\Sigma_{10}$ or $\Sigma_{01}$** |
+| $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}$ | $2$ | $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$ | all three; $2Q_{\mathrm{id}}$ gives $\Sigma_{01}$, $Q_{\mathrm{id}}+(e_t-Q_{\mathrm{id}})$ gives $\Sigma_{10}$, generic pairs give $\Sigma_{11}$; **never $\Sigma_{00}$** |
+| $\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--}$ | $0$ | $\Sigma_{11}$, $\Sigma_{00}$ | both; $\vec e_z$ gives $\Sigma_{11}$, both nilpotents give $\Sigma_{00}$; **never $\Sigma_{10}$ or $\Sigma_{01}$** |
 
 **Every element carries both halves.** Combining the two results,
 
 $$
-\tilde Q=Q_{t}\bigl(\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\bigr)+(P-Q),
+\tilde Q=Q_{t}\bigl(\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\bigr)+(P-Q),
 $$
 
 a sum of two minimal idempotents plus a difference of two, verified $300/300$ over random elements in all four strata. **So the two halves of $\tfrac12$ are present in every stratum, and the spin readings cannot vary down the table.**
@@ -293,7 +293,11 @@ a sum of two minimal idempotents plus a difference of two, verified $300/300$ ov
 
 $$
 Z=\mathbb{C}e_t\subset\Sigma_{10},\qquad
-S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}\subset\Sigma_{01},\qquad
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\subset\Sigma_{01},\qquad
+V=\ker\mathrm{Sc}\subset\Sigma_{11},
+,\qquad 
+Z=\mathbb{C}e_t\subset\Sigma_{10},\qquad
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}\subset\Sigma_{01},\qquad
 V=\ker\mathrm{Sc}\subset\Sigma_{11},
 $$
 
@@ -339,7 +343,7 @@ in the informational shape, with the imaginary unit on the space part and $\vec\
 
 **Rest: $\vec\nu_\Phi=0$ with $N\neq0$.** $B^{2}=0$ because the vector part vanishes, and the symbol is $-\nu_{t}e_{t}$, a multiple of the identity. Regular, kernel zero, one eigenvalue.
 
-**No momentum reaches the Jordan line.** That line needs $\vec\Pi_{\mathrm{nil}}^{2}=0$ with $\vec\Pi_{\mathrm{nil}}\neq0$. A momentum's vector part is real or purely imaginary, so its square is $\pm\lvert\vec p\rvert^{2}$, which vanishes only with $\vec p$ — and then the vector part is zero, not nilpotent. **So the gradient never puts its symbol in the non-diagonalisable half of this stratum**, and the lock of §1.2 degenerates: $a=0$, hence both angles zero.
+**No momentum reaches the Jordan line.** That line needs $\vec Q_{\mathrm{nil}}^{2}=0$ with $\vec Q_{\mathrm{nil}}\neq0$. A momentum's vector part is real or purely imaginary, so its square is $\pm\lvert\vec p\rvert^{2}$, which vanishes only with $\vec p$ — and then the vector part is zero, not nilpotent. **So the gradient never puts its symbol in the non-diagonalisable half of this stratum**, and the lock of §1.2 degenerates: $a=0$, hence both angles zero.
 
 ### 2.3 Non-Regular Radial
 
@@ -520,7 +524,7 @@ Recomputed on 96 elements at the operator level (24 in each stratum region), on 
 | §1.2 $\mathrm{rank}\,L=4$, $\mathrm{rank}(L-Q_{t})=2$, $(L-Q_{t})^{2}=0$ | 24/24, 24/24, 24/24 |
 | §1.2 the lock $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}}$ and $\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$ | 30/30, 30/30 |
 | §1.3 $\mathrm{rank}\,L=2$, $L^{2}=cL$, $L^{2}\neq0$ | 24/24, 24/24, 24/24 |
-| §1.3 $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_{t})$ is idempotent and $\tilde Q=2Q_{t}\tilde\Pi_{\mathrm{id}}$ | 30/30 |
+| §1.3 $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_{t})$ is idempotent and $\tilde Q=2Q_{t}\tilde Q_{\mathrm{id}}$ | 30/30 |
 | §1.3/§1.4 two-factor pair: $\tilde Q\tilde Q^{*}=\langle\tilde Q\rangle_{*}e_{t}+i\vec W$ with $\lvert\vec W\rvert=\langle\tilde Q\rangle_{*}$, $\tilde Q_{H}^{2}=2a\tilde Q_{H}$, $\tilde Q_{H}\tilde Q_{0}=\tilde Q$ | 40/40 in each stratum |
 | §1.4 $\mathrm{rank}\,L=2$, $L^{2}=0$, $Q_{t}=0$ | 24/24, 24/24, 20/20 |
 | §2 $\langle\tilde\Upsilon\rangle_{\natural}=N$ and $B^{2}(\tilde\Upsilon)=-\lvert\vec\nu_\Phi\rvert^{2}$ | 100/100, 100/100 |
@@ -533,17 +537,17 @@ Recomputed on 96 elements at the operator level (24 in each stratum region), on 
 | §2.3 null momenta: $\lvert\langle\tilde\Upsilon\rangle_{\natural}\rvert$ | $\le3.2\times10^{-8}$, zero to rounding, 20/20 |
 | §3.1 spin generators $\tfrac{i}{2}\vec u$ and $i\vec u$ | $(-\tfrac14,-\tfrac14)$ and $(-1,-1)$, both normal |
 | §1.6 $\langle\tilde Q\rangle_{\natural}\equiv0$ on $S_\pm(\vec u)$ | $\max\lvert\cdot\rvert=5.7\times10^{-17}$ over $600$ samples |
-| §1.6 $B^{2}(a\tilde\Pi_{\mathrm{id},+} + b\,w_-)=-\tfrac14a^{2}$, so $S_+\cap\Sigma_{00}=\mathbb{C}w_-$ | error $5.7\times10^{-17}$, 300 samples |
+| §1.6 $B^{2}(a\tilde\Pi_{\mathrm{id},++} + b\,w_-)=-\tfrac14a^{2}$, so $S_+\cap\Sigma_{00}=\mathbb{C}w_-$ | error $5.7\times10^{-17}$, 300 samples |
 | §1.6 $\langle\tilde Q\rangle_{\natural}=B^{2}$ on $V$ and $B^{2}\equiv0$ on $Z$ | exactly $0$ in both cases |
 | §1.6 Casimir values: $S_\pm$ $\tfrac34$, $Z$ $0$, $V$ $2$ | $3/3$ exact |
-| §1.6 $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ is idempotent and sits in $\Sigma_{01}$ | 400/400 |
+| §1.6 $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$ is idempotent and sits in $\Sigma_{01}$ | 400/400 |
 | §1.6 $w_-^{2}=0$ and $v_\pm^{2}=0$; $\vec e_x+i\vec e_z$ null with weight $0$ | $3/3$ exact |
 | §1.6 the inclusion is strict: $e_t+2\vec e_x$ has $(5,4)$, lies in $\Sigma_{11}$, belongs to no spin space | $(5,4)$ exact |
-| §1.6 $\tilde\Pi_{\mathrm{id},\pm}$ idempotent, $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, $\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=i\vec u$ in $\Sigma_{11}$ | 5/5 axes, exact |
-| §1.6 $\tilde\Pi_{\mathrm{id}}(m)^{2}=\tilde\Pi_{\mathrm{id}}(m)$ for complex $m$ with $m\cdot m=1$ | 200/200 |
-| §1.6 every traceless element $=\tilde\Pi_{\mathrm{id}}(a+w)-\tilde\Pi_{\mathrm{id}}(w-a)$ | 200/200 in the algebra, 300/300 in matrices |
-| §1.6 $\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id},+}+\tilde Q\tilde\Pi_{\mathrm{id},-}$, both summands singular | 200/200 |
-| §1.6 $\tilde Q=Q_t(\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-})+(P-Q)$ | 200/200 |
+| §1.6 $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ idempotent, $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$, $\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}=i\vec u$ in $\Sigma_{11}$ | 5/5 axes, exact |
+| §1.6 $\tilde Q_{\mathrm{id}}(m)^{2}=\tilde Q_{\mathrm{id}}(m)$ for complex $m$ with $m\cdot m=1$ | 200/200 |
+| §1.6 every traceless element $=\tilde Q_{\mathrm{id}}(a+w)-\tilde Q_{\mathrm{id}}(w-a)$ | 200/200 in the algebra, 300/300 in matrices |
+| §1.6 $\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id},++}+\tilde Q\tilde\Pi_{\mathrm{id},--}$, both summands singular | 200/200 |
+| §1.6 $\tilde Q=Q_t(\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--})+(P-Q)$ | 200/200 |
 | §1.6 a sum of two minimal idempotents has $Q_t=1$; no random element does | 50/50, 0 of 2000 |
 | §1.6 left Casimir $=\tfrac34I_4$; adjoint Casimir has eigenvalues $0,2,2,2$ | exact |
 

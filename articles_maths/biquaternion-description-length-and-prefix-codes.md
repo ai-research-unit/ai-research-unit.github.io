@@ -8,11 +8,11 @@ The entropy and relative-entropy conventions are those of *Biquaternion Informat
 
 ## Peirce Outcomes and Binary Codes
 
-Let $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$ be the two orthogonal primitive idempotents of a Peirce basis of $\mathbb B$ (in the matrix model, the diagonal idempotents of the declared display). A diagonal state
+Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be the two orthogonal primitive idempotents of a Peirce basis of $\mathbb B$ (in the matrix model, the diagonal idempotents of the declared display). A diagonal state
 $$
-\tilde\rho=\sum_{x=0}^1p_x\widetilde\Pi_{\mathrm{id},x}
+\tilde\rho=\sum_{\sigma=\pm}p_\sigma\widetilde\Pi_{\mathrm{id},\sigma\sigma}
 $$
-produces outcome $x$ with probability $p_x=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},x}\tilde\rho)$ under the Peirce measurement. Repeating the preparation and measurement $n$ times produces a classical word $x^n=(x_1,\dots,x_n)\in\{0,1\}^n$ with probability
+produces outcome $\sigma$ with probability $p_\sigma=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},\sigma\sigma}\tilde\rho)$ under the Peirce measurement. Repeating the preparation and measurement $n$ times produces a classical word $x^n=(x_1,\dots,x_n)\in\{0,1\}^n$ with probability
 $$
 p(x^n)=\prod_{i=1}^np_{x_i}.
 $$
@@ -89,7 +89,7 @@ Because $2^{-\ell}\le p(x^n)$, the interval fits; its binary expansion gives a p
 
 ## The Diagonal/Peirce Specialization
 
-**Proposition.** For the diagonal state $\tilde\rho=\sum_xp_x\widetilde\Pi_{\mathrm{id},x}$ and the Peirce measurement, the biquaternion entropy in bits is
+**Proposition.** For the diagonal state $\tilde\rho=\sum_\sigma p_\sigma\widetilde\Pi_{\mathrm{id},\sigma\sigma}$ and the Peirce measurement, the biquaternion entropy in bits is
 $$
 S_{\text{bits}}(\tilde\rho)=-\sum_xp_x\log_2p_x=H(p).
 $$

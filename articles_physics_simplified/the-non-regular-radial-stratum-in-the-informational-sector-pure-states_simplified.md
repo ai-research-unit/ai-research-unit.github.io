@@ -5,7 +5,7 @@
 
 **Claim.** The cell $\Sigma_{01}$ on the informational slice is the Hermitian cone minus its apex, of real dimension $3$; its elements are real multiples of the Hermitian idempotents $\tfrac12(e_t+i\vec n)$, and on the state slice it is the boundary sphere of the Bloch ball, the pure states.
 
-**Symbols:** $N=h_t^{2}-\lvert\vec h\rvert^{2}$, $B^{2}=-\lvert\vec h\rvert^{2}$, $\vec n$ unit real, $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$, spectrum $\{2h_t,0\}$.
+**Symbols:** $N=h_t^{2}-\lvert\vec h\rvert^{2}$, $B^{2}=-\lvert\vec h\rvert^{2}$, $\vec n$ unit real, $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$, spectrum $\{2h_t,0\}$.
 
 ## The Load-Bearing Ideas
 
@@ -21,7 +21,7 @@ of real dimension $3$: one scale and two direction parameters. The cell has two 
 
 ### 2. The spectrum and the idempotent
 
-The roots are $\{2h_t,0\}$: one vanishing eigenvalue, rank one. The projection is the Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$, and $\tilde Q=2h_t\tilde\Pi_{\mathrm{id}}$. On the state slice $h_t=\tfrac12$, so the state is the idempotent itself, with weights $\{1,0\}$, zero norm and zero linear entropy.
+The roots are $\{2h_t,0\}$: one vanishing eigenvalue, rank one. The projection is the Hermitian idempotent $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$, and $\tilde Q=2h_t\tilde Q_{\mathrm{id}}$. On the state slice $h_t=\tfrac12$, so the state is the idempotent itself, with weights $\{1,0\}$, zero norm and zero linear entropy.
 
 ### 3. The boundary sphere
 

@@ -30,16 +30,16 @@ Every nonzero nilpotent is a zero divisor, since $a \cdot a^{n-1} = 0$ with $a^{
 | $k[x]/(x^n)$ | $x$, with $x^n = 0$ | $n$ | *Examples of Rings and Fields* |
 | $\mathbb{F}_2[C_2]$ | $x + 1$, with $(x+1)^2 = 0$ | $2$ | *Examples of Rings and Fields* |
 | $M_2(\mathbb{R})$ | the strictly upper triangular $N = E_{12}$ | $2$ | *Matrix Algebras* |
-| $\mathbb{B}$, the biquaternions | the pure zero divisors satisfying $\tilde{Q}^2 = 0$ | $2$ | *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors* |
+| $\mathbb{B}$, the biquaternions | the pure zero divisors satisfying $\tilde{Q}^2 = 0$ | $2$ | *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors* |
 | $\mathbb{Z}/12\mathbb{Z}$ | $6$, with $6^2 = 0$ | $2$ | *Modular Arithmetic and the Ring of Residues* |
 
-The nilpotents of a commutative ring form an ideal, the nilradical, which is the intersection of the prime ideals; this is developed in *Reduced Rings and the Nilradical* and *Rings*. In $\mathbb{B}$ the nilpotents are exactly the pure zero divisors, the elements with vanishing scalar part and $\tilde{Q}^2 = 0$, and they form the nilpotent cone of real dimension $4$ described in *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*; a nilpotent element carries the glyph $\tilde\Pi_{\mathrm{nil}}$ where the nilpotency is the point (§*The Nilpotent Convention* of *Special Element and Peirce Conventions*).
+The nilpotents of a commutative ring form an ideal, the nilradical, which is the intersection of the prime ideals; this is developed in *Reduced Rings and the Nilradical* and *Rings*. In $\mathbb{B}$ the nilpotents are exactly the pure zero divisors, the elements with vanishing scalar part and $\tilde{Q}^2 = 0$, and they form the nilpotent cone of real dimension $4$ described in *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*; a nilpotent element carries the glyph $\tilde Q_{\mathrm{nil}}$ where the nilpotency is the point (§*The Nilpotent Convention* of *Special Element and Peirce Conventions*).
 
 ## The Idempotent Zero Divisors
 
 | Ring | The nontrivial idempotents | The decomposition they induce | Introduced in |
 |---|---|---|---|
-| $\mathbb{C}_{\mathrm{spl}}$, the split-complex numbers | $\Pi_{1,2} = \tfrac{1}{2}(1 \pm j)$ | $\mathbb{C}_{\mathrm{spl}} \cong \mathbb{R} \times \mathbb{R}$ | *Split-Complex Algebra* |
+| $\mathbb{C}_{\mathrm{spl}}$, the split-complex numbers | $\Pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + j),\quad \Pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - j)$ | $\mathbb{C}_{\mathrm{spl}} \cong \mathbb{R} \times \mathbb{R}$ | *Split-Complex Algebra* |
 | $\mathbb{Z}/6\mathbb{Z}$ | the images of $(1,0)$ and $(0,1)$ | $\mathbb{Z}/6\mathbb{Z} \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/3\mathbb{Z}$ | *Modular Arithmetic and the Ring of Residues* |
 | $R \times S$ | $(1,0)$ and $(0,1)$ | the ring is the product by construction | *Examples of Rings and Fields* |
 | $\mathbb{B}_{\mathrm{spl}}$, the split-biquaternions | $\pi_x$, $\pi_y$ | $\mathbb{B}_{\mathrm{spl}} \cong \mathbb{H} \oplus \mathbb{H}$ | *Split-Biquaternion Zero Divisors* |
@@ -67,7 +67,7 @@ The torsion case is where the three kinds of zero divisor separate most cleanly:
 | Ring | Nilpotents | Idempotent zero divisors | Introduced in |
 |---|---|---|---|
 | $M_2(\mathbb{R})$ | yes: the nilpotent matrices with $N^2 = 0$ | yes: $E_{11}$, $E_{22}$ | *Matrix Algebras* |
-| $\mathbb{B}$, the biquaternions | yes: the pure zero divisors | yes: the complex multiples of the idempotents | *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors* |
+| $\mathbb{B}$, the biquaternions | yes: the pure zero divisors | yes: the complex multiples of the idempotents | *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors* |
 | $\mathbb{B}_{\mathrm{spl}}$, the split-biquaternions | no nonzero nilpotents | yes: $\pi_x$, $\pi_y$ | *Split-Biquaternion Zero Divisors* |
 | $\mathbb{H}$ | none | none | *Quaternion Algebra* |
 | the upper triangular matrices | yes: the strictly upper triangular matrices | yes: the diagonal idempotents | *Matrix Algebras* |
@@ -75,7 +75,7 @@ The torsion case is where the three kinds of zero divisor separate most cleanly:
 
 The two eight-dimensional cases are the contrast the corpus records: $\mathbb{B}$ has both kinds, since the vanishing of its norm produces nilpotents as well as idempotents, while $\mathbb{B}_{\mathrm{spl}}$ has only the idempotents, since it is isomorphic to the product $\mathbb{H} \oplus \mathbb{H}$ of two division rings and a product of division rings has no nonzero nilpotents. The matrix ring $M_2(\mathbb{R})$ is semisimple and has no nonzero nilpotent ideal, yet it has nilpotent elements: semisimplicity forbids a nilpotent ideal and not a nilpotent element.
 
-In $\mathbb{B}$ the two kinds are the two strata of the punctured null cone. Both the non-zero nilpotents and the complex multiples of the non-trivial idempotents are zero divisors and non-invertible, and both have $N=0$. They differ in the spectral condition: $B^2=0$ for the nilpotents and $B^2\neq0$ for the idempotents. *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra* gives the status table.
+In $\mathbb{B}$ the two kinds are the two strata of the punctured null cone. Both the non-zero nilpotents and the complex multiples of the non-trivial idempotents are zero divisors and non-invertible, and both have $N=0$. They differ in the spectral condition: $B^2=0$ for the nilpotents and $B^2\neq0$ for the idempotents. *Introduction to the Four Strata of Regularity and Radiality* gives the status table.
 
 ## The Reduced Rings
 
@@ -103,7 +103,7 @@ A ring is reduced when it has no nonzero nilpotent, equivalently when its nilrad
 
 ## Summary
 
-This article has listed the rings of the corpus with zero divisors and with nilpotents, separating the three kinds. The nilpotents are $\varepsilon$ in the dual numbers, $2$ in $\mathbb{Z}/4\mathbb{Z}$ and $\mathbb{Z}/8\mathbb{Z}$, $p$ in $\mathbb{Z}/p^n\mathbb{Z}$, $x$ in $K[x]/(x^n)$, $x+1$ in $\mathbb{F}_2[C_2]$, the nilpotent and strictly upper triangular matrices in $M_2(\mathbb{R})$, and the pure zero divisors of the biquaternions; the idempotent zero divisors are $\Pi_{1,2}$ in the split-complex numbers and $\tilde\Pi_{\mathrm{id},1,2}$ in the split-biquaternions, the images of $(1,0)$ and $(0,1)$ in $\mathbb{Z}/6\mathbb{Z}$ and in every product ring, the matrix units in $M_2(\mathbb{R})$, the elements of a Boolean ring, and the idempotents of $\mathbb{Q}[C_3]$; and the torsion case separates $\mathbb{Z}/6\mathbb{Z}$, which is reduced, from $\mathbb{Z}/4\mathbb{Z}$, which is not. The reduced rings, the domains and the fields close the list as the objects with no nilpotent and, in the last two cases, no zero divisor at all.
+This article has listed the rings of the corpus with zero divisors and with nilpotents, separating the three kinds. The nilpotents are $\varepsilon$ in the dual numbers, $2$ in $\mathbb{Z}/4\mathbb{Z}$ and $\mathbb{Z}/8\mathbb{Z}$, $p$ in $\mathbb{Z}/p^n\mathbb{Z}$, $x$ in $K[x]/(x^n)$, $x+1$ in $\mathbb{F}_2[C_2]$, the nilpotent and strictly upper triangular matrices in $M_2(\mathbb{R})$, and the pure zero divisors of the biquaternions; the idempotent zero divisors are $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ in the split-complex numbers and $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ in the split-biquaternions, the images of $(1,0)$ and $(0,1)$ in $\mathbb{Z}/6\mathbb{Z}$ and in every product ring, the matrix units in $M_2(\mathbb{R})$, the elements of a Boolean ring, and the idempotents of $\mathbb{Q}[C_3]$; and the torsion case separates $\mathbb{Z}/6\mathbb{Z}$, which is reduced, from $\mathbb{Z}/4\mathbb{Z}$, which is not. The reduced rings, the domains and the fields close the list as the objects with no nilpotent and, in the last two cases, no zero divisor at all.
 
 ## Summary of Notation
 
@@ -113,7 +113,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 |---|---|
 | $\mathbb{Z}/n\mathbb{Z}$ | The residue ring; $\mathbb{Z}/6\mathbb{Z}$ reduced, $\mathbb{Z}/4\mathbb{Z}$ not |
 | $\varepsilon$ | The nilpotent generator of the dual numbers, $\varepsilon^2 = 0$ |
-| $\Pi_{1,2} = \tfrac{1}{2}(1 \pm j)$ in $\mathbb{C}_{\mathrm{spl}}$, $\tilde\Pi_{\mathrm{id},1,2}$ in $\mathbb{B}_{\mathrm{spl}}$ | The idempotents of the split-complex numbers and the split-biquaternions |
+| $\Pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + j),\quad \Pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - j)$ in $\mathbb{C}_{\mathrm{spl}}$, $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ in $\mathbb{B}_{\mathrm{spl}}$ | The idempotents of the split-complex numbers and the split-biquaternions |
 | $E_{11}$, $E_{22}$, $E_{12}$ | Matrix units; $E_{12}$ is nilpotent |
 | $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{C}_{\mathrm{dln}}$ | Split-complex numbers, dual numbers |
 | $\mathbb{B}$, $\mathbb{B}_{\mathrm{spl}}$ | Biquaternions with nilpotents, split-biquaternions without |

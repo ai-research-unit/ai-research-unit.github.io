@@ -30,7 +30,7 @@
 **The amplitude.** With the ghost-gluon vertex carrying one momentum, the loop is
 
 $$
-i\Pi_{\imath\jmath,ab}(q)=(-1)\int d^{d}k\,\frac{\left[gf_{acd}k_{\imath}\right]\left[gf_{bdc}(k+q)_{\jmath}\right]}{k^{2}(k+q)^{2}}
+i\Sigma_{\imath\jmath,ab}(q)=(-1)\int d^{d}k\,\frac{\left[gf_{acd}k_{\imath}\right]\left[gf_{bdc}(k+q)_{\jmath}\right]}{k^{2}(k+q)^{2}}
 =-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\imath}(k+q)_{\jmath}}{k^{2}(k+q)^{2}},
 $$
 
@@ -43,13 +43,13 @@ $$
 and projecting with $P_{\imath\jmath}$,
 
 $$
-P_{\imath\jmath}i\Pi_{\imath\jmath}=i\Pi(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\ell^{2}q^{2}(d-1)\right]\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
+P_{\imath\jmath}i\Sigma_{\imath\jmath}=i\Sigma(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\ell^{2}q^{2}(d-1)\right]\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
 $$
 
 which with $\ell^{2}\to-2\Delta$ gives
 
 $$
-\Pi_{\text{ghost}}\Big|_{\text{pole}}=-\frac{2}{3d}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\Sigma_{\text{ghost}}\Big|_{\text{pole}}=-\frac{2}{3d}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \;\xrightarrow{d=4}\;-\frac{1}{6}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}.
 $$
 

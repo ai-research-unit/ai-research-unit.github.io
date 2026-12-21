@@ -108,18 +108,23 @@ P_\pm=\tfrac12\bigl(\mathrm I_4\mp iL_{e_t}R_{\vec e_z}\bigr)=\tfrac12(\mathrm I
 $$
 have rank two each, and their ranges are the two minimal left ideals:
 $$
-P_+\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},-},\qquad
-P_-\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},+},
+P_+\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},--},\qquad
+P_-\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},++},
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z).
+,\qquad 
+P_+\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},--},\qquad
+P_-\,\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},++},
+\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z).
 $$
 In the corner display the two are $\operatorname{diag}(0,0,1,1)$ and $\operatorname{diag}(1,1,0,0)$, and the split of the array is the split of the ideal written twice. The fifth is thus the grading operator of the algebra read as a left module, not a fifth direction: it is a product of the four, and it carries no index that would make it an image of a unit.
 
 **The two readings of the same operator.** Read as a matrix, the fifth splits the carrier into two two-dimensional halves. Read as an operator, it is the difference of the two right multiplications by the complementary idempotents:
 $$
-\gamma_5=-iR_{\vec e_z}=R_{\tilde\Pi_{\mathrm{id},-}}-R_{\tilde\Pi_{\mathrm{id},+}},
+\gamma_5=-iR_{\vec e_z}=R_{\tilde\Pi_{\mathrm{id},--}}-R_{\tilde\Pi_{\mathrm{id},++}},
 \qquad
-\tilde\Pi_{\mathrm{id},-}-\tilde\Pi_{\mathrm{id},+}=-i\vec e_z .
+\tilde\Pi_{\mathrm{id},--}-\tilde\Pi_{\mathrm{id},++}=-i\vec e_z .
 $$
 The same identity is the reason the enveloping frame of §*The Second Frame* has a grading at all.
 
@@ -129,10 +134,15 @@ The same identity is the reason the enveloping frame of §*The Second Frame* has
 
 **The frame.** The idempotent frame is
 $$
-\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}),
+\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}),
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z),\quad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y).
+,\qquad 
+\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}),
+\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z),\quad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y).
 $$
 In it the left and right matrices are $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, with $\mathsf M_2(\vec e_k)=-i\sigma_k$.
 
@@ -447,7 +457,7 @@ The level set $\{\mathfrak{Q}=\pm1\}$ is not closed under multiplication, so no 
 **The entry.** The comment in the maths menu over *The First-Order Root of the Biquaternion D'Alembertian* describes an enveloping frame with two-sided generators
 $$
 \gamma^t=R_u,\qquad \gamma^k=L_{\gamma_k}G,\qquad
-G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}},
+G=R_{\tilde\Pi_{\mathrm{id},++}}-R_{\tilde\Pi_{\mathrm{id},--}},
 $$
 with $u$ an exchange satisfying $u^2=e_t$ and $R_uG=-GR_u$, and with the display $\gamma^t=\sigma_1\otimes\mathrm I_2$, $\gamma^k=\sigma_3\otimes\sigma_k$, $\gamma_5=\sigma_2\otimes\mathrm I_2$. No other published article prints this frame. The article the comment sits over proves the obstruction of §*No Fourth Left Multiplication* and states that it does not use the frame, so the frame is described once, in a comment, and computed nowhere.
 
@@ -457,15 +467,15 @@ with $u$ an exchange satisfying $u^2=e_t$ and $R_uG=-GR_u$, and with the display
 
 **The exchange.** The exchange of *What the Fifth Is* is the element
 $$
-u=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}=i\vec e_x,
+u=\vec\Pi_{\mathrm{nil},-+}+\vec\Pi_{\mathrm{nil},+-}=i\vec e_x,
 \qquad
 u^2=(i\vec e_x)^2=-(-e_t)=e_t .
 $$
-It swaps the two idempotents by conjugation, $u\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},-}u$, and it is the element whose right multiplication displays as $\sigma_1\otimes\mathrm I_2$.
+It swaps the two idempotents by conjugation, $u\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},--}u$, and it is the element whose right multiplication displays as $\sigma_1\otimes\mathrm I_2$.
 
 **The grading.** The grading operator is the negative of the fifth of §*What the Fifth Is*, with the sign the comment uses:
 $$
-G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}}=R_{i\vec e_z}=-\gamma_5,
+G=R_{\tilde\Pi_{\mathrm{id},++}}-R_{\tilde\Pi_{\mathrm{id},--}}=R_{i\vec e_z}=-\gamma_5,
 $$
 and the two satisfy $R_uG+GR_u=R_{i\vec e_x\,i\vec e_z+i\vec e_z\,i\vec e_x}=0$, since the two spatial units anticommute.
 
@@ -534,7 +544,7 @@ and the even parts agree as well. Multiplying the three spatial generators by $\
 - **A promise without a display.** *Frame and Metric Conventions*, §*The Clifford Map*, states that the four arrays are displayed in that section. The section prints the anticommutator, the squares and the trace weight, and no array. The five arrays are printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*The Direction Inside the Gamma Matrices*, and in §*The Two Displays* of this article.
 - **A count that moves.** The same section says "the five images are the gamma set" and, four paragraphs later, "the fifth is a product, not a direction". There are four images and five elements: the map has four values, and the fifth is their product. The sentence should read "the four images and their product".
 - **A sentence that says nothing.** *The AXF Matrices: Axis-Free, Integer Entries*, §*The Five Basis Operators*, writes, after dropping the label: "every $\gamma_{\imath}[\mathbb{B}_{\Phi}]$ is $\gamma_{\imath}[\mathbb{B}_{\Phi}]$". The sentence is an identity of a symbol with itself; the intended content is that the operator is one and the label names the frame, and in that form it is the convention of today.
-- **A frame that was described only in a comment.** The enveloping frame of §*The Second Frame* was specified in a menu comment and printed in no article before this one, and the article the comment sits over explicitly declines to use it. It is constructed above, and it is correct up to the letter of $u$: the menu writes $u$ as a sum of two corner components, and the element is $i\vec e_x=\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}$, which is the same object under the corpus's naming of the nilpotent frame vectors.
+- **A frame that was described only in a comment.** The enveloping frame of §*The Second Frame* was specified in a menu comment and printed in no article before this one, and the article the comment sits over explicitly declines to use it. It is constructed above, and it is correct up to the letter of $u$: the menu writes $u$ as a sum of two corner components, and the element is $i\vec e_x=\vec\Pi_{\mathrm{nil},-+}+\vec\Pi_{\mathrm{nil},+-}$, which is the same object under the corpus's naming of the nilpotent frame vectors.
 - **A fifth that is not a grading.** In the enveloping frame the comment's $\gamma_5$ squares to $-\mathrm I_4$. The letter is right as a Clifford element and wrong as a grading, and no page says so.
 
 **The open questions.**
@@ -600,7 +610,7 @@ A second frame exists and is the one the comment describes: $\gamma^t=R_{i\vec e
 | $\gamma_5=-iR_{\vec e_z}$ | the fifth, $i\gamma_0\gamma_1\gamma_2\gamma_3$, square $\mathrm I_4$ in the Minkowski weight |
 | $\varepsilon=(1,-1,-1,-1)$ | the weight of the Clifford relations, not the algebra metric |
 | $\delta_{\mu\nu}=(1,1,1,1)$ | the algebra metric of the coefficient tuple, a different object |
-| $\mathcal{P}$ | the idempotent frame $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ |
+| $\mathcal{P}$ | the idempotent frame $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ |
 | $C_{\Pi}$, $C_{\Pi}^{-1}$ | the corner change and its inverse, columns the frame vectors and the units |
 | $\sigma_1,\sigma_2,\sigma_3$ | the Pauli matrices, $\mathsf M_2(\vec e_k)=-i\sigma_k$ |
 | $c(M)$ | the coefficient matrix of an operator in the sixteen words |

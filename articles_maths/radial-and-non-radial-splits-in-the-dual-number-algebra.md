@@ -298,7 +298,7 @@ The comparison with the neighbouring algebras is the comparison of discriminants
 - [The defective set of the Dual-Number Algebra](the-defective-set-of-the-dual-number-algebra.html), for the defect, its two strata, the module picture and the polar decomposition.
 - [Relations between the Dual Norm and Non-Radiality](relations-between-the-dual-norm-and-non-radiality.html), for the comparison of the norm and the defect and the chain of invariants.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the same distinction on the biquaternion non-radial cone.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata in the biquaternion algebra.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the four strata in the biquaternion algebra.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for the additive decomposition $Q=a\cdot1+b\varepsilon$.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the Jordan block and the module picture of the defect.
 - [The Eigenvalue Decomposition of an Element](the-eigenvalue-decomposition-of-an-element.html), for the spectral decomposition in the general theory.

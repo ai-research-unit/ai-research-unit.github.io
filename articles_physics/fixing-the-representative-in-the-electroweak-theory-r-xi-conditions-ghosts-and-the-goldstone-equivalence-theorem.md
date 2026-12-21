@@ -22,20 +22,20 @@ Fixing the representative is where three separate statements meet, and each is u
 Three results are computed here.
 
 - The zero mode of the quadratic form is the orbit, and in the broken phase that orbit is the vector–Goldstone mixing. The vector $v=(p_{\imath},\,iM)$ is annihilated by the quadratic kernel before fixing the representative, to $\lVert Kv\rVert/\lVert v\rVert=4.6\times10^{-16}$, and it is not annihilated afterwards. So the mixing that the functional cancels and the flat direction that it lifts are one object.
-- One formula covers the three fixing conditions. With $\Pi$ the positive momentum invariant and $P$, $L$ the transverse and longitudinal projectors, the propagator is $\frac{P}{\Pi-M^2}+\frac{\zeta L}{\Pi-\zeta M^2}$; $\zeta=1$ gives $\delta/(\Pi-M^2)$, $\zeta=0$ gives the transverse part alone, and $\zeta\to\infty$ gives the Proca propagator. Verified against direct inversion of the kernel to $2.2\times10^{-16}$.
-- The $\zeta$-pole is shared by the Goldstone and the ghost, at $\Pi=\zeta M^2$, and at $\zeta=1$ all three poles coincide with the physical one. That is the structural reason the $\zeta$-dependent parts cancel in loops, and it is a statement about pole positions rather than about diagrams.
+- One formula covers the three fixing conditions. With $p^{2}$ the positive momentum invariant and $P$, $L$ the transverse and longitudinal projectors, the propagator is $\frac{P}{p^{2}-M^2}+\frac{\zeta L}{p^{2}-\zeta M^2}$; $\zeta=1$ gives $\delta/(p^{2}-M^2)$, $\zeta=0$ gives the transverse part alone, and $\zeta\to\infty$ gives the Proca propagator. Verified against direct inversion of the kernel to $2.2\times10^{-16}$.
+- The $\zeta$-pole is shared by the Goldstone and the ghost, at $p^{2}=\zeta M^2$, and at $\zeta=1$ all three poles coincide with the physical one. That is the structural reason the $\zeta$-dependent parts cancel in loops, and it is a statement about pole positions rather than about diagrams.
 
 ## Why the Quadratic Form Is Degenerate
 
-Write the quadratic part of the sector in momentum space, with $\Pi\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ positive for timelike momenta and equal to $M^2$ on the mass shell:
+Write the quadratic part of the sector in momentum space, with $p^{2}\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ positive for timelike momenta and equal to $M^2$ on the mass shell:
 
 $$
-\mathcal{L}^{(2)}=\tfrac12\sum_{\imath,\jmath}A_{\imath}\left[(\Pi-M^2)\delta_{\imath\jmath}+p_{\imath} p_{\jmath}\right]A_{\jmath} ,
+\mathcal{L}^{(2)}=\tfrac12\sum_{\imath,\jmath}A_{\imath}\left[(p^{2}-M^2)\delta_{\imath\jmath}+p_{\imath} p_{\jmath}\right]A_{\jmath} ,
 $$
 
-for one massive direction of mass $M$, and the same with $M=0$ for the photon. The sign of the $p_{\imath} p_{\jmath}$ term is fixed by the momentum convention, $\Pi\equiv-\sum_{\imath} p_{\imath} p_{\imath}$: with the opposite sign the kernel is neither transverse on shell nor invertible.
+for one massive direction of mass $M$, and the same with $M=0$ for the photon. The sign of the $p_{\imath} p_{\jmath}$ term is fixed by the momentum convention, $p^{2}\equiv-\sum_{\imath} p_{\imath} p_{\imath}$: with the opposite sign the kernel is neither transverse on shell nor invertible.
 
-For $M=0$ the kernel $\Pi\,\delta_{\imath\jmath}+p_{\imath} p_{\jmath}$ annihilates $p_{\imath}$, since $\Pi p_{\imath}+p_{\imath}\sum_{\jmath} p_{\jmath} p_{\jmath}=\Pi p_{\imath}-\Pi p_{\imath}=0$, so it has a zero eigenvalue and no inverse. For $M\neq0$ the same kernel acting on $p_{\imath}$ gives $-M^2p_{\imath}$, which is not zero, and the kernel is invertible. The reason is worth stating: a mass term removes the flat direction that local invariance leaves, so the Proca propagator exists without any fixing condition while the Maxwell propagator does not. *Canonical Quantization of the Biquaternion Proca Field* therefore needs none.
+For $M=0$ the kernel $p^{2}\,\delta_{\imath\jmath}+p_{\imath} p_{\jmath}$ annihilates $p_{\imath}$, since $p^{2} p_{\imath}+p_{\imath}\sum_{\jmath} p_{\jmath} p_{\jmath}=p^{2} p_{\imath}-p^{2} p_{\imath}=0$, so it has a zero eigenvalue and no inverse. For $M\neq0$ the same kernel acting on $p_{\imath}$ gives $-M^2p_{\imath}$, which is not zero, and the kernel is invertible. The reason is worth stating: a mass term removes the flat direction that local invariance leaves, so the Proca propagator exists without any fixing condition while the Maxwell propagator does not. *Canonical Quantization of the Biquaternion Proca Field* therefore needs none.
 
 The vector annihilated by the massless kernel is $p_{\imath}$, and a field variation proportional to $p_{\imath}$ in momentum space is a derivative in position space, that is, a local transformation. So the zero mode is not an accident of the algebra: the kernel is degenerate exactly along the orbit, and the number of zero modes equals the number of generators.
 
@@ -105,7 +105,7 @@ The cross terms are equal and opposite, $+M\xi\partial\cdot A$ against $-M\xi\pa
 | $\sum_{\imath}\varepsilon_{\imath} A_{\imath}\partial_{\imath}\xi$ | $-M\xi\,\partial\cdot A$ | $+M\xi\,\partial\cdot A$ | $0$ |
 | $\xi^2$ | $0$ | $-\frac{\zeta M^2}{2}\xi^2$ | $-\frac{\zeta M^2}{2}\xi^2$ |
 
-If the cross term does not cancel, the Goldstone propagator carries a numerator proportional to $p_{\imath} p_{\jmath}$ that grows with energy, and the theory loses manifest power counting even though it remains formally invariant. Cancelling it is what makes every field's propagator fall as $1/\Pi$, and that is the subject of §*Power Counting and the Renormalisability Argument*.
+If the cross term does not cancel, the Goldstone propagator carries a numerator proportional to $p_{\imath} p_{\jmath}$ that grows with energy, and the theory loses manifest power counting even though it remains formally invariant. Cancelling it is what makes every field's propagator fall as $1/p^{2}$, and that is the subject of §*Power Counting and the Renormalisability Argument*.
 
 Before fixing the representative the quadratic form is degenerate, so its determinant vanishes identically. After fixing the representative the determinant is a product of the blocks, and each block is invertible. What the functional does is factorise a degenerate form into invertible factors, which is the precise sense in which it "fixes" anything.
 
@@ -147,7 +147,7 @@ The Faddeev–Popov identity integrates over the symmetry group, so it needs the
 The Faddeev–Popov identity produces $\mathcal{J}_{\mathrm{FP}}=\det M$ with $M_{ab}=\delta G_{a}/\delta\alpha_{b}$, the variation of the functional under an infinitesimal local transformation. For the $R_\xi$ functionals,
 
 $$
-M_{ab}=-\delta_{ab}\,\Pi+\zeta M_W^2\,\delta_{ab}+\cdots ,
+M_{ab}=-\delta_{ab}\,p^{2}+\zeta M_W^2\,\delta_{ab}+\cdots ,
 $$
 
 so the ghost of each broken direction has the mass of the Goldstone of that direction, and the ellipsis is the connection dependence that makes the determinant field-dependent.
@@ -180,66 +180,66 @@ The minus sign is not optional. The Gaussian integral over anticommuting variabl
 
 The ghosts are not elements of $\mathbb{B}$: of $\mathbb{B}$: the algebra is even and ungraded, and no element anticommutes with its fellows. they are elements of the Grassmann envelope $\mathbb{B}\otimes\Lambda$, which is where the ghost sector lives.
 
-In the physical basis the quadratic part of the ghost action carries the operator $\Pi-\zeta M_a^2$ times $\delta_{ab}$, with $M_a$ the mass of the corresponding Goldstone, $M_W$ for the two charged, $M_Z$ for the neutral and $0$ for the photon, plus the connection couplings that come from the covariant derivative inside $M_{ab}$. The couplings are what make the ghosts more than a bookkeeping device: they are the vertices that cancel the longitudinal connection contributions in loops.
+In the physical basis the quadratic part of the ghost action carries the operator $p^{2}-\zeta M_a^2$ times $\delta_{ab}$, with $M_a$ the mass of the corresponding Goldstone, $M_W$ for the two charged, $M_Z$ for the neutral and $0$ for the photon, plus the connection couplings that come from the covariant derivative inside $M_{ab}$. The couplings are what make the ghosts more than a bookkeeping device: they are the vertices that cancel the longitudinal connection contributions in loops.
 
 ## The Propagators and the Three Limits
 
-With $\Pi\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ the positive invariant of *The Yang–Mills Path Integral and the Faddeev–Popov Procedure*, define
+With $p^{2}\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ the positive invariant of *The Yang–Mills Path Integral and the Faddeev–Popov Procedure*, define
 
 $$
-P_{\imath\jmath}=\delta_{\imath\jmath}+\frac{p_{\imath} p_{\jmath}}{\Pi} ,
+P_{\imath\jmath}=\delta_{\imath\jmath}+\frac{p_{\imath} p_{\jmath}}{p^{2}} ,
 \qquad
-L_{\imath\jmath}=-\frac{p_{\imath} p_{\jmath}}{\Pi} ,
+L_{\imath\jmath}=-\frac{p_{\imath} p_{\jmath}}{p^{2}} ,
 $$
 
-so that $P^2=P$, $L^2=L$, $PL=LP=0$, $P+L=\delta$, $\mathrm{tr}\,P=3$, $\mathrm{tr}\,L=1$ and $\sum_{\imath} p_{\imath} P_{\imath\jmath}=0$. All seven identities are verified numerically to $2.2\times10^{-16}$ at a generic momentum. On the mass shell $\Pi=M^2$ and $P$ is the sum over the three physical polarisations of the massive vector, which is the numerator that *Canonical Quantization of the Biquaternion Proca Field* displays.
+so that $P^2=P$, $L^2=L$, $PL=LP=0$, $P+L=\delta$, $\mathrm{tr}\,P=3$, $\mathrm{tr}\,L=1$ and $\sum_{\imath} p_{\imath} P_{\imath\jmath}=0$. All seven identities are verified numerically to $2.2\times10^{-16}$ at a generic momentum. On the mass shell $p^{2}=M^2$ and $P$ is the sum over the three physical polarisations of the massive vector, which is the numerator that *Canonical Quantization of the Biquaternion Proca Field* displays.
 
-$\Pi$ is positive and equals $M^2$ on the mass shell, every propagator below is written with the sign that gives a positive residue to the field it belongs to, and the formula for a scalar of mass $M$ is $\frac{1}{\Pi-M^2}$. The relative minus that a closed ghost loop carries is the measure's, recorded in the weights table, and not the propagator's.
+$p^{2}$ is positive and equals $M^2$ on the mass shell, every propagator below is written with the sign that gives a positive residue to the field it belongs to, and the formula for a scalar of mass $M$ is $\frac{1}{p^{2}-M^2}$. The relative minus that a closed ghost loop carries is the measure's, recorded in the weights table, and not the propagator's.
 
 One formula covers the family:
 
 $$
-\boxed{\;D_{\imath\jmath}(p)=\frac{P_{\imath\jmath}}{\Pi-M^2}+\frac{\zeta\,L_{\imath\jmath}}{\Pi-\zeta M^2}\;}
+\boxed{\;D_{\imath\jmath}(p)=\frac{P_{\imath\jmath}}{p^{2}-M^2}+\frac{\zeta\,L_{\imath\jmath}}{p^{2}-\zeta M^2}\;}
 $$
 
-The same formula at $M=0$ gives the photon:, $D^{(A)}_{\imath\jmath}=\frac{P_{\imath\jmath}}{\Pi}+\frac{\zeta_A L_{\imath\jmath}}{\Pi}=\frac{1}{\Pi}\left(\delta_{\imath\jmath}-(1-\zeta_A)\frac{p_{\imath} p_{\jmath}}{\Pi}\right)$.
+The same formula at $M=0$ gives the photon:, $D^{(A)}_{\imath\jmath}=\frac{P_{\imath\jmath}}{p^{2}}+\frac{\zeta_A L_{\imath\jmath}}{p^{2}}=\frac{1}{p^{2}}\left(\delta_{\imath\jmath}-(1-\zeta_A)\frac{p_{\imath} p_{\jmath}}{p^{2}}\right)$.
 
 $D$ is the inverse of the kernel
 
 $$
-K_{\imath\jmath}=\left(\Pi-M^2\right)\delta_{\imath\jmath}+\left(1-\frac{1}{\zeta}\right)p_{\imath} p_{\jmath} ,
+K_{\imath\jmath}=\left(p^{2}-M^2\right)\delta_{\imath\jmath}+\left(1-\frac{1}{\zeta}\right)p_{\imath} p_{\jmath} ,
 $$
 
-and the product $KD$ deviates from $\delta_{\imath\jmath}$ by at most $2.2\times10^{-16}$ at $\zeta=0.5$, $1$, $2$ and $3$ on a generic off-shell momentum. The term $-\frac{1}{\zeta}p_{\imath} p_{\jmath}$ in $K$ is exactly what the functional contributes: $K$ is the Proca kernel $(\Pi-M^2)\delta_{\imath\jmath}+p_{\imath} p_{\jmath}$ minus $\frac{1}{\zeta}p_{\imath} p_{\jmath}$, and at $\zeta\to\infty$ it is the Proca kernel again.
+and the product $KD$ deviates from $\delta_{\imath\jmath}$ by at most $2.2\times10^{-16}$ at $\zeta=0.5$, $1$, $2$ and $3$ on a generic off-shell momentum. The term $-\frac{1}{\zeta}p_{\imath} p_{\jmath}$ in $K$ is exactly what the functional contributes: $K$ is the Proca kernel $(p^{2}-M^2)\delta_{\imath\jmath}+p_{\imath} p_{\jmath}$ minus $\frac{1}{\zeta}p_{\imath} p_{\jmath}$, and at $\zeta\to\infty$ it is the Proca kernel again.
 
 The other propagators, in the same notation:
 
 | Field | Propagator | Pole |
 |---|---|---|
-| massive vector | $\dfrac{P_{\imath\jmath}}{\Pi-M^2}+\dfrac{\zeta L_{\imath\jmath}}{\Pi-\zeta M^2}$ | $\Pi=M^2$, $\Pi=\zeta M^2$ |
-| photon | $\dfrac{P_{\imath\jmath}}{\Pi}+\dfrac{\zeta_A L_{\imath\jmath}}{\Pi}$ | $\Pi=0$ only |
-| Goldstone | $\dfrac{1}{\Pi-\zeta M^2}$ | $\Pi=\zeta M^2$ |
-| ghost | $\dfrac{1}{\Pi-\zeta M^2}$ | $\Pi=\zeta M^2$ |
-| physical scalar | $\dfrac{1}{\Pi-M_H^2}$ | $\Pi=M_H^2$ |
+| massive vector | $\dfrac{P_{\imath\jmath}}{p^{2}-M^2}+\dfrac{\zeta L_{\imath\jmath}}{p^{2}-\zeta M^2}$ | $p^{2}=M^2$, $p^{2}=\zeta M^2$ |
+| photon | $\dfrac{P_{\imath\jmath}}{p^{2}}+\dfrac{\zeta_A L_{\imath\jmath}}{p^{2}}$ | $p^{2}=0$ only |
+| Goldstone | $\dfrac{1}{p^{2}-\zeta M^2}$ | $p^{2}=\zeta M^2$ |
+| ghost | $\dfrac{1}{p^{2}-\zeta M^2}$ | $p^{2}=\zeta M^2$ |
+| physical scalar | $\dfrac{1}{p^{2}-M_H^2}$ | $p^{2}=M_H^2$ |
 
 Three limits follow from the one formula.
 
-- At $\zeta=1$, $\frac{P+L}{\Pi-M^2}=\frac{\delta_{\imath\jmath}}{\Pi-M^2}$. The propagator is diagonal in the Lorentz indices, the Goldstone and ghost have mass $M$, and the $\zeta$-cancellation is between fields of equal mass. This is the Feynman–'t Hooft condition.
-- At $\zeta=0$, $\frac{P_{\imath\jmath}}{\Pi-M^2}$, which is regular: the second term is $\zeta L_{\imath\jmath}/\Pi$ to leading order and vanishes with $\zeta$. The longitudinal term is absent, and the Goldstone and ghost become massless, their poles moving to $\Pi=0$. This is the Landau fixing condition: the best representative for ultraviolet questions and the one in which the infrared structure of the Goldstone and ghost contributions has to be cancelled between them.
-- At $\zeta\to\infty$, $\frac{P_{\imath\jmath}}{\Pi-M^2}-\frac{L_{\imath\jmath}}{M^2}$, which is $\frac{\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/M^2}{\Pi-M^2}$, the Proca form. The sign of the second term flips in the limit, because $\Pi-\zeta M^2\to-\zeta M^2$ and the whole term tends to $-L/M^2$; the two forms then add to the transverse-plus-longitudinal numerator that *Canonical Quantization of the Biquaternion Proca Field* displays. The Goldstone and ghost masses diverge and those fields decouple. This is the unitary fixing condition, and it is the same object as the Proca field of the companion article.
+- At $\zeta=1$, $\frac{P+L}{p^{2}-M^2}=\frac{\delta_{\imath\jmath}}{p^{2}-M^2}$. The propagator is diagonal in the Lorentz indices, the Goldstone and ghost have mass $M$, and the $\zeta$-cancellation is between fields of equal mass. This is the Feynman–'t Hooft condition.
+- At $\zeta=0$, $\frac{P_{\imath\jmath}}{p^{2}-M^2}$, which is regular: the second term is $\zeta L_{\imath\jmath}/p^{2}$ to leading order and vanishes with $\zeta$. The longitudinal term is absent, and the Goldstone and ghost become massless, their poles moving to $p^{2}=0$. This is the Landau fixing condition: the best representative for ultraviolet questions and the one in which the infrared structure of the Goldstone and ghost contributions has to be cancelled between them.
+- At $\zeta\to\infty$, $\frac{P_{\imath\jmath}}{p^{2}-M^2}-\frac{L_{\imath\jmath}}{M^2}$, which is $\frac{\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/M^2}{p^{2}-M^2}$, the Proca form. The sign of the second term flips in the limit, because $p^{2}-\zeta M^2\to-\zeta M^2$ and the whole term tends to $-L/M^2$; the two forms then add to the transverse-plus-longitudinal numerator that *Canonical Quantization of the Biquaternion Proca Field* displays. The Goldstone and ghost masses diverge and those fields decouple. This is the unitary fixing condition, and it is the same object as the Proca field of the companion article.
 
-The unitary limit is exact. $\frac{P_{\imath\jmath}}{\Pi-M^2}-\frac{L_{\imath\jmath}}{M^2}$ equals $\frac{\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/M^2}{\Pi-M^2}$ identically, entry by entry, and the reason is one line: $p_{\imath} p_{\jmath}=-\Pi L_{\imath\jmath}$, so $\frac{\delta+pp/M^2}{\Pi-M^2}=\frac{P}{\Pi-M^2}+\frac{L+pp/M^2}{\Pi-M^2}=\frac{P}{\Pi-M^2}-\frac{L}{M^2}$. The cancellation is algebraic and holds at every momentum, on shell or off. At finite $\zeta$ the deviation from the Proca form is $\frac{\Pi\,L_{\imath\jmath}}{M^2\left(\Pi-\zeta M^2\right)}$, of order $1/\zeta$ and not of order of the off-shellness: $2.0\times10^{-9}$ at $\Pi=2M^2$ and $\zeta=10^{9}$. The Proca propagator is therefore the $\zeta\to\infty$ limit and not a separate object.
+The unitary limit is exact. $\frac{P_{\imath\jmath}}{p^{2}-M^2}-\frac{L_{\imath\jmath}}{M^2}$ equals $\frac{\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/M^2}{p^{2}-M^2}$ identically, entry by entry, and the reason is one line: $p_{\imath} p_{\jmath}=-p^{2} L_{\imath\jmath}$, so $\frac{\delta+pp/M^2}{p^{2}-M^2}=\frac{P}{p^{2}-M^2}+\frac{L+pp/M^2}{p^{2}-M^2}=\frac{P}{p^{2}-M^2}-\frac{L}{M^2}$. The cancellation is algebraic and holds at every momentum, on shell or off. At finite $\zeta$ the deviation from the Proca form is $\frac{p^{2}\,L_{\imath\jmath}}{M^2\left(p^{2}-\zeta M^2\right)}$, of order $1/\zeta$ and not of order of the off-shellness: $2.0\times10^{-9}$ at $p^{2}=2M^2$ and $\zeta=10^{9}$. The Proca propagator is therefore the $\zeta\to\infty$ limit and not a separate object.
 
 The third limit is not a representative in which one can compute loops: the vector propagator tends to a constant, which is the subject of the next section but one. It is the right representative for tree-level questions about the physical spectrum, and the wrong representative for everything else. That asymmetry is the reason the $R_\xi$ family is used at all: it contains both limits and a good representative in between.
 
 ## What the Parameter Cannot Change
 
-The pole at $\Pi=M^2$ sits in the first term only, whose residue is $P_{\imath\jmath}$, and $P$ carries no $\zeta$. Verified: multiplying $D$ by $(\Pi-M^2)$ and subtracting $P$ leaves a deviation that vanishes linearly with the off-shellness, $1.4\times10^{-9}$ for $2M\epsilon=4.79\times10^{-67}$. The physical pole's residue is $\zeta$-independent, and the $\zeta$-pole is somewhere else.
+The pole at $p^{2}=M^2$ sits in the first term only, whose residue is $P_{\imath\jmath}$, and $P$ carries no $\zeta$. Verified: multiplying $D$ by $(p^{2}-M^2)$ and subtracting $P$ leaves a deviation that vanishes linearly with the off-shellness, $1.4\times10^{-9}$ for $2M\epsilon=4.79\times10^{-67}$. The physical pole's residue is $\zeta$-independent, and the $\zeta$-pole is somewhere else.
 
 For a conserved external current, $\sum_{\jmath} p_{\jmath} j_{\jmath}=0$, the longitudinal projector annihilates it, $L_{\imath\jmath}j_{\jmath}=0$, so
 
 $$
-D_{\imath\jmath}(\zeta)\,j_{\jmath}=\frac{P_{\imath\jmath}j_{\jmath}}{\Pi-M^2}
+D_{\imath\jmath}(\zeta)\,j_{\jmath}=\frac{P_{\imath\jmath}j_{\jmath}}{p^{2}-M^2}
 $$
 
 for every $\zeta$. Verified: the vector $D_{\imath\jmath}j_{\jmath}$ drifts by at most $4.5\times10^{-16}$ across $\zeta=0,0.5,1,3,10$, while a current that is not conserved drifts by $0.78$ between $\zeta=0.5$ and $\zeta=3$. The parameter is invisible to conserved currents and visible to everything else, and that is the exact content of "physical amplitudes are gauge independent" in the abelian case.
@@ -252,23 +252,23 @@ Three things move with $\zeta$ — the Goldstone mass, the ghost mass and the po
 
 ## Power Counting and the Renormalisability Argument
 
-Every propagator falls as $1/\Pi$. In the $R_\xi$ representative all five propagators of the table above behave as $\Pi^{-1}$ at large $\Pi$, including the longitudinal part of the vector, whose second term is $\frac{\zeta L}{\Pi-\zeta M^2}\sim\frac{\zeta L}{\Pi}$. With every internal line contributing $\Pi^{-1}$ and every vertex having dimension at most four, the superficial degree of divergence of a graph with $L$ loops is bounded independently of $L$:
+Every propagator falls as $1/p^{2}$. In the $R_\xi$ representative all five propagators of the table above behave as $p^{2}^{-1}$ at large $p^{2}$, including the longitudinal part of the vector, whose second term is $\frac{\zeta L}{p^{2}-\zeta M^2}\sim\frac{\zeta L}{p^{2}}$. With every internal line contributing $p^{2}^{-1}$ and every vertex having dimension at most four, the superficial degree of divergence of a graph with $L$ loops is bounded independently of $L$:
 
 $$
 D\le 4 .
 $$
 
-The unitary fixing condition does not have this property: at $\zeta\to\infty$ the vector propagator tends to $-\frac{L_{\imath\jmath}}{M^2}$, a constant, so an internal vector line contributes $\Pi_{0}$ instead of $\Pi^{-1}$, and the bound becomes $D\le 4+2I_V$ with $I_V$ the number of internal vector lines. The theory is not manifestly renormalisable in that representative, although its $S$-matrix is the same.
+The unitary fixing condition does not have this property: at $\zeta\to\infty$ the vector propagator tends to $-\frac{L_{\imath\jmath}}{M^2}$, a constant, so an internal vector line contributes $\Pi_{0}$ instead of $p^{2}^{-1}$, and the bound becomes $D\le 4+2I_V$ with $I_V$ the number of internal vector lines. The theory is not manifestly renormalisable in that representative, although its $S$-matrix is the same.
 
-| Condition | Vector propagator at large $\Pi$ | Bound on $D$ | Manifest renormalisability |
+| Condition | Vector propagator at large $p^{2}$ | Bound on $D$ | Manifest renormalisability |
 |---|---|---|---|
-| $R_\xi$, any finite $\zeta$ | $\Pi^{-1}$ | $4$ | yes |
-| Landau, $\zeta=0$ | $\Pi^{-1}$ | $4$ | yes |
+| $R_\xi$, any finite $\zeta$ | $p^{2}^{-1}$ | $4$ | yes |
+| Landau, $\zeta=0$ | $p^{2}^{-1}$ | $4$ | yes |
 | unitary, $\zeta\to\infty$ | $\Pi_{0}$ | grows with $I_V$ | no |
 
 The two fixing conditions describe the same theory, so renormalisability is a property of the theory and not of the representative. What the $R_\xi$ family supplies is a *proof*: in it, every counterterm is local with dimension at most four, and the divergences can be absorbed into the parameters of the Lagrangian. This is the argument of 't Hooft and Veltman, and it is the reason the electroweak theory was accepted as renormalisable in 1971 rather than after the discovery of the $W$ and $Z$.
 
-The $\zeta$-dependent divergences of the connection loop are cancelled by the Goldstone and ghost loops, and the cancellation is possible because the three propagators share the pole at $\Pi=\zeta M^2$ and the vertices carry no $\zeta$. At $\zeta=1$ the three poles coincide, which is why the cancellation is most transparent there; at general $\zeta$ it holds by the Slavnov–Taylor identities, which do not care where the pole is.
+The $\zeta$-dependent divergences of the connection loop are cancelled by the Goldstone and ghost loops, and the cancellation is possible because the three propagators share the pole at $p^{2}=\zeta M^2$ and the vertices carry no $\zeta$. At $\zeta=1$ the three poles coincide, which is why the cancellation is most transparent there; at general $\zeta$ it holds by the Slavnov–Taylor identities, which do not care where the pole is.
 
 Local counterterms require that the ghost–connection vertices come from a local action, and they do, because the ghost action is $\bar c\,M c$ with $M$ a differential operator built from the covariant derivative. That locality is the Jacobi identity of the structure constants, which in the framework is the associativity of $\mathbb{B}$.
 
@@ -334,7 +334,7 @@ At the three standard makes the local Goldstone and ghost masses are these.
 | Feynman–'t Hooft | $1$ | $2.626\times10^{-18}$ | $2.980\times10^{-18}$ |
 | Unitary | $\infty$ | $\infty$ | $\infty$ |
 
-Physical pole at $\Pi=M^2$; $\zeta$-pole at $\Pi=\zeta M^2$, shared by the Goldstone and the ghost. At $\zeta=2$ the $\zeta$-pole of the $W$ sector sits at $\Pi=2M_W^2$, that is at $\sqrt2\,M_W=3.714\times10^{-18}$, above the physical pole by a factor $\sqrt2$ in mass.
+Physical pole at $p^{2}=M^2$; $\zeta$-pole at $p^{2}=\zeta M^2$, shared by the Goldstone and the ghost. At $\zeta=2$ the $\zeta$-pole of the $W$ sector sits at $p^{2}=2M_W^2$, that is at $\sqrt2\,M_W=3.714\times10^{-18}$, above the physical pole by a factor $\sqrt2$ in mass.
 
 The unitarity scale is $\sqrt{8\pi}\,v=4.02\times10^{-17}$, and $\sqrt{16\pi}\,v=5.72\times10^{-17}$ for the bound $\lvert a_0\rvert\le1$. The two differ by $\sqrt2$, which is the difference between the two conventions for the partial-wave bound, and both are quoted in the literature.
 
@@ -370,9 +370,9 @@ The $R_\xi$ functional $G_{a}=\partial\cdot W_{a}-\zeta M_W\xi_{a}$, with the an
 
 The ghosts come from the Faddeev–Popov determinant, have the mass of the Goldstone of their direction, and carry three weights: $\det M$ in the measure, $-1$ per closed loop, and ghost number $\pm1$. The neutral ghost mass matrix has determinant zero for every $\zeta$, and the zero eigenvalue is the photon's ghost, which exists because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken.
 
-One propagator formula covers the family, $D_{\imath\jmath}=\frac{P_{\imath\jmath}}{\Pi-M^2}+\frac{\zeta L_{\imath\jmath}}{\Pi-\zeta M^2}$, verified against the kernel $K_{\imath\jmath}=(\Pi-M^2)\delta_{\imath\jmath}+(1-\frac{1}{\zeta})p_{\imath} p_{\jmath}$ to $2.2\times10^{-16}$. It gives the Feynman–'t Hooft propagator at $\zeta=1$, the transverse-only propagator at $\zeta=0$, and the Proca propagator at $\zeta\to\infty$, the last to order $1/\zeta$ and algebraically exact in the limit.
+One propagator formula covers the family, $D_{\imath\jmath}=\frac{P_{\imath\jmath}}{p^{2}-M^2}+\frac{\zeta L_{\imath\jmath}}{p^{2}-\zeta M^2}$, verified against the kernel $K_{\imath\jmath}=(p^{2}-M^2)\delta_{\imath\jmath}+(1-\frac{1}{\zeta})p_{\imath} p_{\jmath}$ to $2.2\times10^{-16}$. It gives the Feynman–'t Hooft propagator at $\zeta=1$, the transverse-only propagator at $\zeta=0$, and the Proca propagator at $\zeta\to\infty$, the last to order $1/\zeta$ and algebraically exact in the limit.
 
-The parameter changes nothing observable: the residue at the physical pole is $P_{\imath\jmath}$ and carries no $\zeta$, and a conserved current is blind to the parameter, drifting by $4.5\times10^{-16}$ across five fixing conditions while a non-conserved current drifts by $0.78$. Every $R_\xi$ propagator falls as $1/\Pi$, so the superficial degree of divergence is bounded by four independently of the number of loops; the unitary fixing condition loses that property, which is why renormalisability is proved in the family and not at its endpoint.
+The parameter changes nothing observable: the residue at the physical pole is $P_{\imath\jmath}$ and carries no $\zeta$, and a conserved current is blind to the parameter, drifting by $4.5\times10^{-16}$ across five fixing conditions while a non-conserved current drifts by $0.78$. Every $R_\xi$ propagator falls as $1/p^{2}$, so the superficial degree of divergence is bounded by four independently of the number of loops; the unitary fixing condition loses that property, which is why renormalisability is proved in the family and not at its endpoint.
 
 The equivalence theorem follows from $\epsilon_{L,\imath}=p_{\imath}/M+O(M^2/E^2)$, since $p_{\imath}/M$ contracts to the divergence of the current and the Goldstone couples to that divergence by the Ward identity. Without the scalar the $W_LW_L$ amplitude grows as $s/v^2$ and the $J=0$ partial wave saturates unitarity at $\sqrt{8\pi}\,v=4.02\times10^{-17}$.
 
@@ -394,10 +394,10 @@ The framework realises the fixing the representative procedure itself, not the s
 | $G_{a}$, $G_{Z}$, $G_{A}$ | The fixing the representative functionals |
 | $B_{a}$ | The Nakanishi–Lautrup auxiliary field |
 | $\tilde\Xi$ | The fixing the representative fermion, $s$-exact |
-| $\Pi$ | $-\sum_{\imath} p_{\imath} p_{\imath}$, positive, equal to $M^2$ on shell |
+| $p^{2}$ | $-\sum_{\imath} p_{\imath} p_{\imath}$, positive, equal to $M^2$ on shell |
 | $P_{\imath\jmath}$, $L_{\imath\jmath}$ | Transverse and longitudinal projectors, traces $3$ and $1$ |
 | $D_{\imath\jmath}(p)$ | The connection propagator |
-| $K_{\imath\jmath}$ | Its kernel, $(\Pi-M^2)\delta_{\imath\jmath}+(1-\tfrac1\zeta)p_{\imath} p_{\jmath}$ |
+| $K_{\imath\jmath}$ | Its kernel, $(p^{2}-M^2)\delta_{\imath\jmath}+(1-\tfrac1\zeta)p_{\imath} p_{\jmath}$ |
 | $M_{\xi}$ | $\sqrt{\zeta}\,M$, the Goldstone mass |
 | $M_{\mathrm{gh}}$ | The ghost mass, equal to $M_\xi$ |
 | $M_a$ | The Goldstone mass of direction $a$, entering the ghost operator |

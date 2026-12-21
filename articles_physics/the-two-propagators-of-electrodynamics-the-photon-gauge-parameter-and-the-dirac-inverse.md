@@ -285,8 +285,8 @@ propagator is the geometric series the one-loop slot states. The tree propagator
 They are not the fields' Green's functions in a fixed background. A background field changes the operator, and the
 propagator becomes the background's inverse. The background-field method states the change.
 
-**The dressing's shape.** Writing the corrected inverse as $K-\Pi$, the corrected propagator is
-$D+D\,\Pi\,D+\cdots$, the geometric series in the self-energy insertion. For the photon the insertion is the
+**The dressing's shape.** Writing the corrected inverse as $K-\Sigma$, the corrected propagator is
+$D+D\,\Sigma\,D+\cdots$, the geometric series in the self-energy insertion. For the photon the insertion is the
 polarisation tensor, and its transversality is what keeps the corrected propagator transverse and the gauge parameter
 irrelevant at every order.
 

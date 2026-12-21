@@ -114,7 +114,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 | $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$ | Hermitian | $1$ | no, unless $\vec h=0$ | quantum physics |
 | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k$ | Hermitian | $1$ | no | $g-2$; Stern–Gerlach |
 | $\alpha=i\vec u$ (pointer observable) | Hermitian | $1$ | no | decoherence |
-| $\tilde\Xi\tilde\Pi_{\mathrm{id}}$ (state vector) | neither | $1$ | no | states and observables |
+| $\tilde\Xi\tilde Q_{\mathrm{id}}$ (state vector) | neither | $1$ | no | states and observables |
 
 **$\tilde\varrho_{\Psi}$ is the only row of the whole inventory whose Hermiticity is joined to positivity and normalisation**, and the join is a statement about the norm: $\langle\tilde\varrho_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, so positivity is $\langle\tilde\varrho\rangle_{\natural}\ge0$ and the Bloch ball is the $N\ge0$ slice. **A Hermitian element is an observable; a Hermitian element of non-negative norm and trace one is a state.** The inventory must keep the two apart, and the primordial action does not.
 

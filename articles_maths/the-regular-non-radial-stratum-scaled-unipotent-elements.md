@@ -8,7 +8,7 @@ $$
 N=\langle\tilde Q\rangle_{\natural}\neq0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2=0 .
 $$
 
-It is the difference of the non-radial cone and the null cone, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, and it is one of the two mixed strata. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+It is the difference of the non-radial cone and the null cone, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, and it is one of the two mixed strata. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Introduction to the Four Strata of Regularity and Radiality* and *The Spectrum of a Biquaternion*.
 
 Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$ and the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$; the product is the plain product. The null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$.
 
@@ -24,19 +24,23 @@ $$
 \Sigma_{10}=\{N\neq0,\ B^2=0\}=\{Q_t^2+B^2\neq0,\ B^2=0\}.
 $$
 
-**Theorem (five descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
+**Theorem (seven descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
-(i) $\tilde Q\in\Sigma_{10}$;
+(i) $\tilde Q\in\Sigma_{10}$, the Regular Non-Radial Stratum;
 
-(ii) $B^2=0$ and $Q_t\neq0$;
+(ii) $\tilde Q$ is regular and non-radial, that is $N\neq0$ and $B^2=0$;
 
-(iii) $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $Q_t\in\mathbb{C}^\times$ and $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$;
+(iii) $\tilde Q$ is a scaled unipotent;
 
-(iv) $\tilde Q=Q_tu$ with $Q_t\in\mathbb{C}^\times$ and $u$ a unipotent element, $(u-e_t)^2=0$;
+(iv) $B^2=0$ and $Q_t\neq0$;
 
-(v) $\tilde Q$ is invertible whose two eigenvalues coincide at $Q_t$.
+(v) $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $Q_t\in\mathbb{C}^\times$ and $\vec Q_{\mathrm{nil}}$ a pure nilpotent, $\vec Q_{\mathrm{nil}}^2=0$;
 
-*Proof.* (i) $\iff$ (ii): on $B^2=0$ one has $\langle\tilde Q\rangle_{\natural}=Q_t^2$, so $\langle\tilde Q\rangle_{\natural}\neq0$ exactly when $Q_t\neq0$. (ii) $\iff$ (iii): the vector part is pure, and $\vec Q^2=-B^2e_t=0$, so $\vec\Pi_{\mathrm{nil}}=\vec Q$ is nilpotent; conversely $B^2=0$ follows from $\vec\Pi_{\mathrm{nil}}^2=0$. (iii) $\iff$ (iv): $u=e_t+\vec\Pi_{\mathrm{nil}}$ has $u-e_t$ nilpotent, and conversely. (ii) $\iff$ (v): with $B^2=0$ the characteristic polynomial is $X^2-2Q_tX+Q_t^2=(X-Q_t)^2$, so both eigenvalues are $Q_t$; and $\langle\tilde Q\rangle_{\natural}=Q_t^2\neq0$ makes $\tilde Q$ an invertible element.
+(vi) $\tilde Q=Q_tu$ with $Q_t\in\mathbb{C}^\times$ and $u$ a unipotent element, $(u-e_t)^2=0$;
+
+(vii) $\tilde Q$ is invertible whose two eigenvalues coincide at $Q_t$.
+
+*Proof.* (i) $\iff$ (ii): definition of $\Sigma_{10}$. (ii) $\iff$ (iii): by the theorem of *The Potencies of the Four Strata*, §*The Potency of Each Stratum*. (ii) $\iff$ (iv): on $B^2=0$ one has $\langle\tilde Q\rangle_{\natural}=Q_t^2$, so $\langle\tilde Q\rangle_{\natural}\neq0$ exactly when $Q_t\neq0$. (iv) $\iff$ (v): the vector part is pure, and $\vec Q^2=-B^2e_t=0$, so $\vec Q_{\mathrm{nil}}=\vec Q$ is nilpotent; conversely $B^2=0$ follows from $\vec Q_{\mathrm{nil}}^2=0$. (v) $\iff$ (vi): $u=e_t+\vec Q_{\mathrm{nil}}$ has $u-e_t$ nilpotent, and conversely. (iv) $\iff$ (vii): with $B^2=0$ the characteristic polynomial is $X^2-2Q_tX+Q_t^2=(X-Q_t)^2$, so both eigenvalues are $Q_t$; and $\langle\tilde Q\rangle_{\natural}=Q_t^2\neq0$ makes $\tilde Q$ an invertible element.
 
 **Corollary (positive characterisation).** The stratum is the non-zero complex cone over the unipotent variety:
 
@@ -105,10 +109,10 @@ This split is the spectral refinement of the stratum: the scalar and Jordan stra
 
 **Definition.** $\Sigma_{10}^{\mathrm{s}}=\{\tilde Q=Q_te_t\ :\ Q_t\in\mathbb{C}^\times\}$.
 
-**Properties.** These elements are central and semisimple, with minimal polynomial $X-Q_t$, not $(X-Q_t)^2$: the eigenvalue is repeated but the element is diagonalisable. The centraliser is all of $\mathbb{B}$, and every idempotent commutes with $\tilde Q$. The spectral idempotent is $e_t$ itself, and it is unique; what is **not unique** is its refinement: every orthogonal pair $\tilde\Pi_{\mathrm{id},1+}\tilde\Pi_{\mathrm{id},2}=e_t$ gives
+**Properties.** These elements are central and semisimple, with minimal polynomial $X-Q_t$, not $(X-Q_t)^2$: the eigenvalue is repeated but the element is diagonalisable. The centraliser is all of $\mathbb{B}$, and every idempotent commutes with $\tilde Q$. The spectral idempotent is $e_t$ itself, and it is unique; what is **not unique** is its refinement: every orthogonal pair $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ gives
 
 $$
-\tilde Q=Q_t\tilde\Pi_{\mathrm{id},1}+Q_{t}\tilde\Pi_{\mathrm{id},2}
+\tilde Q=Q_t\tilde\Pi_{\mathrm{id},++}+Q_{t}\tilde\Pi_{\mathrm{id},--}
 $$
 
 with the same coefficient on both terms, and the pair is not determined by $\tilde Q$. The canonical Peirce decomposition attached to $\tilde Q$ has the **one-term** form $\tilde Q=Q_te_t$; every two-term refinement is non-unique.
@@ -117,42 +121,42 @@ This is the sharpest warning in the arrangement: $\mathcal S$ is not the locus o
 
 ### The Jordan part
 
-**Definition.** $\Sigma_{10}^{\mathrm{J}}=\{\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}\ :\ Q_t\in\mathbb{C}^\times,\ \vec\Pi_{\mathrm{nil}}\neq0,\ \vec\Pi_{\mathrm{nil}}^2=0\}$.
+**Definition.** $\Sigma_{10}^{\mathrm{J}}=\{\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}\ :\ Q_t\in\mathbb{C}^\times,\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^2=0\}$.
 
-**Properties.** These elements are defective. From $(\tilde Q-Q_te_t)^2=\vec\Pi_{\mathrm{nil}}^2=0$ and $\tilde Q\neq Q_te_t$, the minimal polynomial is $(X-Q_t)^2$: a single Jordan block of size two with eigenvalue $Q_t$.
+**Properties.** These elements are defective. From $(\tilde Q-Q_te_t)^2=\vec Q_{\mathrm{nil}}^2=0$ and $\tilde Q\neq Q_te_t$, the minimal polynomial is $(X-Q_t)^2$: a single Jordan block of size two with eigenvalue $Q_t$.
 
-**Centraliser.** An element $X=x_0e_t+\vec x$ commutes with $\tilde Q$ exactly when $\vec x\times\vec\Pi_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec\Pi_{\mathrm{nil}}$. The centraliser is therefore the plane
+**Centraliser.** An element $X=x_0e_t+\vec x$ commutes with $\tilde Q$ exactly when $\vec x\times\vec Q_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec Q_{\mathrm{nil}}$. The centraliser is therefore the plane
 
 $$
-\mathbb{C}[\tilde Q]=\{a e_t+b\vec\Pi_{\mathrm{nil}}\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^2),
+\mathbb{C}[\tilde Q]=\{a e_t+b\vec Q_{\mathrm{nil}}\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^2),
 $$
 
 the dual numbers. Its only idempotents are $0$ and $e_t$: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and $\tilde Q$ admits **no non-trivial Peirce decomposition attached to it**.
 
-**Peirce form.** A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec\Pi_{\mathrm{nil}}=e\vec\Pi_{\mathrm{nil}}(e_t-e)$. Relative to that $e$ the Peirce form of $\tilde Q$ is diagonal plus off-diagonal:
+**Peirce form.** A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. Relative to that $e$ the Peirce form of $\tilde Q$ is diagonal plus off-diagonal:
 
 $$
 e\tilde Qe=Q_te,\qquad
-e\tilde Q(e_t-e)=\vec\Pi_{\mathrm{nil}},\qquad
+e\tilde Q(e_t-e)=\vec Q_{\mathrm{nil}},\qquad
 (e_t-e)\tilde Qe=0,\qquad
 (e_t-e)\tilde Q(e_t-e)=Q_t(e_t-e).
 $$
 
 The semisimple part $Q_te_t$ is diagonal and the nilpotent part sits wholly in one mixed corner. This is the closest available structure to a spectral decomposition, and it is not one: the off-diagonal component does not vanish.
 
-**The spectral decomposition.** It exists only on the scalar line, and only in the one-term form $\tilde Q=Q_te_t$; the two-projector refinement is non-unique. On the Jordan part it fails: the only idempotents in the centraliser are $0$ and $e_t$, so no pair of non-trivial orthogonal idempotents summing to $e_t$ is attached to $\tilde Q$. There is no eigenbasis either: the eigenspace of $L_{\tilde Q}$ for $Q_t$ is the left annihilator of $\vec\Pi_{\mathrm{nil}}$, a complex plane of dimension $2$, and a basis of eigenvectors would need four independent vectors in it.
+**The spectral decomposition.** It exists only on the scalar line, and only in the one-term form $\tilde Q=Q_te_t$; the two-projector refinement is non-unique. On the Jordan part it fails: the only idempotents in the centraliser are $0$ and $e_t$, so no pair of non-trivial orthogonal idempotents summing to $e_t$ is attached to $\tilde Q$. There is no eigenbasis either: the eigenspace of $L_{\tilde Q}$ for $Q_t$ is the left annihilator of $\vec Q_{\mathrm{nil}}$, a complex plane of dimension $2$, and a basis of eigenvectors would need four independent vectors in it.
 
-**Powers and inverse.** From $(\tilde Q-Q_te_t)^2=\vec\Pi_{\mathrm{nil}}^2=0$, for $n\geq1$,
+**Powers and inverse.** From $(\tilde Q-Q_te_t)^2=\vec Q_{\mathrm{nil}}^2=0$, for $n\geq1$,
 $$
-\tilde Q^n=Q_t^ne_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}},\qquad
-\tilde Q^{-1}=\frac{1}{Q_t}e_t-\frac{1}{Q_t^2}\vec\Pi_{\mathrm{nil}}.
+\tilde Q^n=Q_t^ne_t+nQ_t^{n-1}\vec Q_{\mathrm{nil}},\qquad
+\tilde Q^{-1}=\frac{1}{Q_t}e_t-\frac{1}{Q_t^2}\vec Q_{\mathrm{nil}}.
 $$
 
-**The unipotent reading.** Put $u=e_t+\vec\Pi_{\mathrm{nil}}/Q_t$, so that $\tilde Q=\alpha u$ at the coefficient $\alpha=Q_t$. Then $u$ is unipotent, of spectrum $\{1\}$, and
+**The unipotent reading.** Put $u=e_t+\vec Q_{\mathrm{nil}}/Q_t$, so that $\tilde Q=\alpha u$ at the coefficient $\alpha=Q_t$. Then $u$ is unipotent, of spectrum $\{1\}$, and
 
 $$
-u^2=e_t+2\frac{\vec\Pi_{\mathrm{nil}}}{Q_t}=2u-e_t,\qquad
-u^{-1}=e_t-\frac{\vec\Pi_{\mathrm{nil}}}{Q_t}=2e_t-u,
+u^2=e_t+2\frac{\vec Q_{\mathrm{nil}}}{Q_t}=2u-e_t,\qquad
+u^{-1}=e_t-\frac{\vec Q_{\mathrm{nil}}}{Q_t}=2e_t-u,
 $$
 
 the second from $(e_t+n)(e_t-n)=e_t-n^2=e_t$. The inverse of $\tilde Q$ is therefore
@@ -165,7 +169,7 @@ which is the formula above read through the shape: inverting a scaled unipotent 
 
 ### The split
 
-$\Sigma_{10}^{\mathrm{s}}$ is a closed complex submanifold of the stratum, of complex dimension $1$; its complement $\Sigma_{10}^{\mathrm{J}}$ is open and dense, of complex dimension $3$. The scalar part is central and semisimple, the Jordan part is regular in the sense $\vec Q\neq0$ and defective. The union is the whole stratum, and the two pieces meet only in the limit: a sequence of Jordan elements with $\vec\Pi_{\mathrm{nil}}\to0$ converges to a point of the scalar line.
+$\Sigma_{10}^{\mathrm{s}}$ is a closed complex submanifold of the stratum, of complex dimension $1$; its complement $\Sigma_{10}^{\mathrm{J}}$ is open and dense, of complex dimension $3$. The scalar part is central and semisimple, the Jordan part is regular in the sense $\vec Q\neq0$ and defective. The union is the whole stratum, and the two pieces meet only in the limit: a sequence of Jordan elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the scalar line.
 
 ## Peirce Data
 
@@ -182,22 +186,22 @@ f\tilde Qe=0,\qquad
 f\tilde Qf=Q_tf,
 $$
 
-and the Peirce matrix is $Q_tI$ in every Peirce basis. The spectral decomposition has one term, $\tilde Q=Q_te_t$; a two-term refinement $Q_t\tilde\Pi_{\mathrm{id},1}+Q_{t}\tilde\Pi_{\mathrm{id},2}$ exists for every orthogonal pair summing to $e_t$ and is not determined by $\tilde Q$. The Peirce data therefore see a repeated eigenvalue as a repeated diagonal entry, and the freedom of the refinement as the freedom of the Peirce pair.
+and the Peirce matrix is $Q_tI$ in every Peirce basis. The spectral decomposition has one term, $\tilde Q=Q_te_t$; a two-term refinement $Q_t\tilde\Pi_{\mathrm{id},++}+Q_{t}\tilde\Pi_{\mathrm{id},--}$ exists for every orthogonal pair summing to $e_t$ and is not determined by $\tilde Q$. The Peirce data therefore see a repeated eigenvalue as a repeated diagonal entry, and the freedom of the refinement as the freedom of the Peirce pair.
 
 ### Peirce data on the Jordan part
 
-Let $\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^2=0$, $\vec\Pi_{\mathrm{nil}}\neq0$ and $Q_t\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec\Pi_{\mathrm{nil}}\}$, the dual numbers, whose only idempotents are $0$ and $e_t$. Hence no non-trivial idempotent commutes with $\tilde Q$ and there is no non-trivial Peirce decomposition attached to $\tilde Q$.
+Let $\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$, $\vec Q_{\mathrm{nil}}\neq0$ and $Q_t\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, the dual numbers, whose only idempotents are $0$ and $e_t$. Hence no non-trivial idempotent commutes with $\tilde Q$ and there is no non-trivial Peirce decomposition attached to $\tilde Q$.
 
-A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec\Pi_{\mathrm{nil}}=e\vec\Pi_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is
+A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is
 
 $$
 e\tilde Qe=Q_te,\qquad
-e\tilde Qf=\vec\Pi_{\mathrm{nil}},\qquad
+e\tilde Qf=\vec Q_{\mathrm{nil}},\qquad
 f\tilde Qe=0,\qquad
 f\tilde Qf=Q_tf.
 $$
 
-The semisimple part is diagonal and the nilpotent part lies in one mixed corner; in the corner coordinates fixed by $(e,\vec\Pi_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix of $\tilde Q$ is the single block
+The semisimple part is diagonal and the nilpotent part lies in one mixed corner; in the corner coordinates fixed by $(e,\vec Q_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix of $\tilde Q$ is the single block
 
 $$
 \begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
@@ -207,10 +211,10 @@ $$
 
 ### Peirce coordinates
 
-At the standard frame $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$, $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec e_x+i\vec e_y)$, every element is
+At the standard frame $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$, $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec e_x+i\vec e_y),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec e_x+i\vec e_y)$, every element is
 
 $$
-\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},+}+X_{12}\vec\Pi_{\mathrm{nil},+}+X_{21}\vec\Pi_{\mathrm{nil},-}+X_{22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},++}+X_{12}\vec\Pi_{\mathrm{nil},+-}+X_{21}\vec\Pi_{\mathrm{nil},-+}+X_{22}\tilde\Pi_{\mathrm{id},--},
 $$
 
 with the Peirce coordinates $X_{kl}\in\mathbb{C}$ of *The Jordan Basis of a Non-Radial Biquaternion*. Writing
@@ -245,13 +249,13 @@ $$
 
 and the product of two elements of the stratum can lie in $\Sigma_{10}^{\mathrm{s}}$, can lie in $\Sigma_{10}^{\mathrm{J}}$, and can lie in $\Sigma_{11}$.
 
-*Witnesses.* Write $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^2=0$. Then
+*Witnesses.* Write $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$. Then
 
 $$
-\tilde Q^2=Q_t^2(e_t+2\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil}}^2)=Q_t^2(e_t+2\vec\Pi_{\mathrm{nil}}),
+\tilde Q^2=Q_t^2(e_t+2\vec Q_{\mathrm{nil}}+\vec Q_{\mathrm{nil}}^2)=Q_t^2(e_t+2\vec Q_{\mathrm{nil}}),
 $$
 
-whose vector part squares to $4Q_t^2\vec\Pi_{\mathrm{nil}}^2=0$ and whose norm is $Q_t^4\neq0$: the square lies in $\Sigma_{10}$, and in $\Sigma_{10}^{\mathrm{J}}$ when $\vec\Pi_{\mathrm{nil}}\neq0$. For the scalar line, $Q_te_t\cdot Q'_te_t=QQ'_te_t\in\Sigma_{10}^{\mathrm{s}}$. For the exit to $\Sigma_{11}$, take
+whose vector part squares to $4Q_t^2\vec Q_{\mathrm{nil}}^2=0$ and whose norm is $Q_t^4\neq0$: the square lies in $\Sigma_{10}$, and in $\Sigma_{10}^{\mathrm{J}}$ when $\vec Q_{\mathrm{nil}}\neq0$. For the scalar line, $Q_te_t\cdot Q'_te_t=QQ'_te_t\in\Sigma_{10}^{\mathrm{s}}$. For the exit to $\Sigma_{11}$, take
 
 $$
 \tilde Q_2=e_t+\vec e_x+i\vec e_y,\qquad \tilde Q=e_t+i\vec e_x+\vec e_y,
@@ -269,13 +273,180 @@ with $B^2=4+4i\neq0$ and $\langle\tilde Q\rangle_{\natural}=1$. So the product l
 
 $$
 \tilde Q^{-1}=\frac{\tilde Q^{\natural}}{\langle\tilde Q\rangle_{\natural}}
-=\frac{Q_t-\vec\Pi_{\mathrm{nil}}}{Q_t^2}
-=\frac{1}{Q_t}\left(e_t-\frac{\vec\Pi_{\mathrm{nil}}}{Q_t}\right).
+=\frac{Q_t-\vec Q_{\mathrm{nil}}}{Q_t^2}
+=\frac{1}{Q_t}\left(e_t-\frac{\vec Q_{\mathrm{nil}}}{Q_t}\right).
 $$
 
-The element $-\vec\Pi_{\mathrm{nil}}$ is again nilpotent, so $\tilde Q^{-1}\in\Sigma_{10}$; it lies in the scalar line exactly when $\tilde Q$ does.
+The element $-\vec Q_{\mathrm{nil}}$ is again nilpotent, so $\tilde Q^{-1}\in\Sigma_{10}$; it lies in the scalar line exactly when $\tilde Q$ does.
 
 **Consequence.** The stratum is **closed under inversion and not closed under multiplication**. It is a symmetric subset of the group of invertibles, not a subgroup. The only part of it closed under both is the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$, a subgroup isomorphic to $\mathbb{C}^\times$.
+
+## Products of Two Unipotents and Their Spectrum
+
+The unipotent elements are the elements $U=e_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}$ a pure nilpotent, $\vec Q_{\mathrm{nil}}^2=0$; they are the norm-one part of the Jordan part of the stratum (the non-trivial ones have $\vec Q_{\mathrm{nil}}\neq0$). They are units of norm one, their spectrum is the double eigenvalue $1$, and the non-trivial ones have minimal polynomial $(X-1)^2$. The product of two non-trivial unipotents is again a unit of norm one, but it is not usually unipotent. One complex number decides its spectrum.
+
+**Conventions for this section.** The product is the plain product; $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and the matrix model is the $M_2(\mathbb{C})$ Pauli model, with $\det\mathsf M_2(\tilde Q)=N(\tilde Q)$ and $\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$. The norm-one group is $\mathbb{B}^{\times}_1=\{N=1\}\cong SL_2(\mathbb{C})$. The dot product is $\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}=\sum_k\upsilon_{1k}\upsilon_{2k}$, and $\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})=-\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}$.
+
+**The spectral criterion on the slice.** On $N=1$ the characteristic polynomial is $p_{\tilde Q}(X)=X^2-2Q_tX+1$, of discriminant $\Delta=4(Q_t^2-1)=-4B^2$, and the element is defective exactly when $B^2=0$ and $\vec Q\neq0$, which forces $Q_t=\pm1$. The part $Q_t=1$ consists of the unipotents $e_t+\vec Q_{\mathrm{nil}}$, and the part $Q_t=-1$ of their negatives.
+
+| element | $Q_t$ | $B^2$ | spectrum | minimal polynomial |
+|---|---|---|---|---|
+| $e_t$ | $1$ | $0$ | $\{1\}$ | $X-1$ |
+| $e_t+\vec Q_{\mathrm{nil}}$ | $1$ | $0$ | $\{1\}$ | $(X-1)^2$ |
+| $-e_t$ | $-1$ | $0$ | $\{-1\}$ | $X+1$ |
+| $-e_t+\vec Q_{\mathrm{nil}}$ | $-1$ | $0$ | $\{-1\}$ | $(X+1)^2$ |
+
+**Theorem (the product).** Let $\vec Q_{\mathrm{nil},1},\vec Q_{\mathrm{nil},2}$ be non-zero pure nilpotents, $U_i=e_t+\vec Q_{\mathrm{nil},i}$, $T=U_1U_2$, and $t=2\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})$. Then
+
+(i) $T=e_t+\vec Q_{\mathrm{nil},1}+\vec Q_{\mathrm{nil},2}+\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2}$;
+
+(ii) $2\operatorname{Sc}T=2+t$ and $\det\mathsf{M}_2(T)=1$;
+
+(iii) the characteristic polynomial is
+
+$$
+p_T(\lambda)=\lambda^2-(2+t)\lambda+1,
+$$
+
+with discriminant $\Delta=t(t+4)$;
+
+(iv) the scalar part and the vector square are
+
+$$
+Q_t=1+\frac t2,\qquad B^2(T)=-\frac{t(t+4)}4;
+$$
+
+(v) with $s=\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}$, one has $t=-2s$ and
+
+$$
+B^2(T)=s(2-s).
+$$
+
+*Proof.* The expansion is the product. Since $\vec Q_{\mathrm{nil},i}$ is a pure vector, $2\operatorname{Sc}\vec Q_{\mathrm{nil},i}=0$, and since $\vec Q_{\mathrm{nil},i}^2=0$, $\det\mathsf{M}_2(U_i)=N(U_i)=1$. Hence $2\operatorname{Sc}T=2+t$ and $\det\mathsf{M}_2(T)=1$. The characteristic polynomial of the $2\times2$ image is $\lambda^2-2\operatorname{Sc}T\,\lambda+\det T$, which gives (iii), and its discriminant is $(2+t)^2-4=t(t+4)$. The scalar part is $Q_t=1+t/2$. The product is a unit of norm one, because the norm is multiplicative and $N(U_i)=1$; hence $B^2(T)=N(T)-Q_t^2=1-Q_t^2=-t(t+4)/4$. Finally, $\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})=-\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}$ gives $t=-2s$, and substitution gives $B^2(T)=s(2-s)$.
+
+**Remark (the product law on the sector).** For $\tilde Q_i=Q_{ti}(e_t+\vec Q_{\mathrm{nil},i})$, *The Complete Polar Decomposition of a Regular Biquaternion*, §*The Group Law*, proves
+
+$$
+B^2(\tilde Q_1\tilde Q_2)=Q_{t1}^2Q_{t2}^2\,s(2-s),\qquad s=\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}.
+$$
+
+On the norm-one slice $Q_{t1}=Q_{t2}=1$, and $t=-2s$; the two formulas agree. The sector's criterion that the product stays on the non-radial cone exactly when $s=0$ or $s=2$ is the present criterion $t=0$ or $t=-4$.
+
+**Theorem (defective or regular).** With $T=U_1U_2$ and $t=2\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})$:
+
+(i) if $t\notin\{0,-4\}$, then $T$ is regular, with two distinct eigenvalues;
+
+(ii) if $t=0$, then $T$ has the single eigenvalue $1$; it is $e_t$ exactly when $\vec Q_{\mathrm{nil},2}=-\vec Q_{\mathrm{nil},1}$, and otherwise it is a non-trivial unipotent, hence defective;
+
+(iii) if $t=-4$, then $T$ has the single eigenvalue $-1$; it is $-e_t$ times a non-trivial unipotent, hence defective, and $T=-e_t$ is impossible.
+
+*Proof.* (i) The discriminant $t(t+4)$ is non-zero, so the two roots of $p_T$ are distinct; a $2\times2$ matrix with distinct eigenvalues is diagonalisable, hence semisimple.
+
+(ii) For $t=0$, $p_T(\lambda)=(\lambda-1)^2$. A semisimple element with this spectrum is $e_t$. If $T=e_t$, then $U_2=U_1^{-1}=e_t-\vec Q_{\mathrm{nil},1}$, so $\vec Q_{\mathrm{nil},2}=-\vec Q_{\mathrm{nil},1}$; conversely this choice gives $T=e_t$. If $T\neq e_t$, the minimal polynomial is $(X-1)^2$, so $T-e_t$ is a non-zero nilpotent and $T$ is a non-trivial unipotent.
+
+(iii) For $t=-4$, $p_T(\lambda)=(\lambda+1)^2$. A semisimple element with this spectrum is $-e_t$. If $T=-e_t$, then $U_2=-U_1^{-1}=-e_t+\vec Q_{\mathrm{nil},1}$, whose scalar part is $-1$, but $U_2=e_t+\vec Q_{\mathrm{nil},2}$ has scalar part $1$; contradiction. Hence $T\neq-e_t$, the minimal polynomial is $(X+1)^2$, and $T=-e_t+M$ with $M^2=0$, $M\neq0$, that is $T=-(e_t-M)$ with $e_t-M$ unipotent.
+
+| $t$ | $p_T(\lambda)$ | $T$ | type |
+|---|---|---|---|
+| $t\notin\{0,-4\}$ | two distinct roots | regular | semisimple |
+| $t=0$, $\vec Q_{\mathrm{nil},2}=-\vec Q_{\mathrm{nil},1}$ | $(\lambda-1)^2$ | $e_t$ | scalar |
+| $t=0$, $\vec Q_{\mathrm{nil},2}\neq-\vec Q_{\mathrm{nil},1}$ | $(\lambda-1)^2$ | non-trivial unipotent | defective |
+| $t=-4$ | $(\lambda+1)^2$ | $-e_t$ times a non-trivial unipotent | defective |
+
+**Theorem (the regular spectrum).** Let $t\notin\{0,-4\}$. The eigenvalues of $T$ are
+
+$$
+\lambda_\pm=1+\frac t2\pm\frac12\sqrt{t(t+4)},\qquad \lambda_+\lambda_-=1.
+$$
+
+(i) If $t$ is real and $-4<t<0$, the eigenvalues are non-real conjugates on the unit circle, $\lambda_-=\bar\lambda_+=\lambda_+^{-1}$; this is the **unit-circle type**.
+
+(ii) If $t$ is real and $t>0$ or $t<-4$, the eigenvalues are real and reciprocal; they are both positive for $t>0$ and both negative for $t<-4$; this is the **real type**.
+
+(iii) If $t$ is not real, the eigenvalues are non-real and reciprocal, with $\lvert\lambda_\pm\rvert\neq1$; this is the **non-real type**.
+
+*Proof.* The formula is the quadratic formula for $p_T$, and the product of the roots is the constant term, one.
+
+(i) For real $t$ in $(-4,0)$, $\Delta=t(t+4)<0$, so the roots are non-real conjugates; a conjugate pair with product one has modulus one.
+
+(ii) For real $t$ outside $[-4,0]$, $\Delta>0$, so the roots are real and distinct; their product is one, so they are reciprocal. For $t>0$, $Q_t=1+t/2>1$ and both roots are positive; for $t<-4$, $Q_t<-1$ and both are negative.
+
+(iii) If $t$ is not real, the roots cannot be real, since their sum $2+t=2Q_t$ would then be real. They are reciprocal because the product is one. If $\lvert\lambda\rvert=1$, then $1/\lambda=\bar\lambda$, so the two roots are $\lambda$ and $\bar\lambda$, and their sum $2Q_t$ is real, which forces $t$ real; contradiction. Hence $\lvert\lambda\rvert\neq1$.
+
+| $t$ | $Q_t$ | spectrum | type |
+|---|---|---|---|
+| real, $-4<t<0$ | $-1<Q_t<1$ | $Q_t\pm iB$, $\lvert\lambda\rvert=1$ | unit circle |
+| real, $t>0$ | $Q_t>1$ | real, reciprocal, positive | real |
+| real, $t<-4$ | $Q_t<-1$ | real, reciprocal, negative | real |
+| not real | not real | non-real, reciprocal, $\lvert\lambda\rvert\neq1$ | non-real |
+
+**Remark (the special line $t=-2+ib$).** On this line, $Q_t=ib/2$ is purely imaginary and $B^2=1+b^2/4>0$ is real positive, but the eigenvalues are $i(b/2\pm\sqrt{1+b^2/4})$, purely imaginary and reciprocal. They are not on the unit circle unless $b=0$. Thus $B^2>0$ alone does not imply the unit-circle type; the reality of $Q_t$ is also needed. For the product, $Q_t$ is real exactly when $t$ is real.
+
+**The sign of the pairing.** In terms of $s=\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}=-t/2$, the criterion reads as follows.
+
+| $s$ | $t=-2s$ | spectrum | type |
+|---|---|---|---|
+| real, $s<0$ | $t>0$ | real, reciprocal, positive | real, positive |
+| real, $0<s<2$ | $-4<t<0$ | unit circle | unit circle |
+| real, $s>2$ | $t<-4$ | real, reciprocal, negative | real, negative |
+| not real | not real | non-real, reciprocal | non-real |
+| $s=0$ | $t=0$ | $\{1\}$ | trivial or non-trivial unipotent |
+| $s=2$ | $t=-4$ | $\{-1\}$ | $-e_t$ times a non-trivial unipotent |
+
+The sign of $s$ alone does not decide the type. It is positive on $(0,2)$ and on $(2,\infty)$, which give the unit-circle and the real types respectively; it is negative on $(-\infty,0)$, which gives the real type. The type is fixed by whether $s$ lies in $(0,2)$ or outside it, equivalently by the sign of $s(2-s)$ when $s$ is real; the sign of $s$ then separates the two real branches. Since $B^2(T)=s(2-s)$, the type is read off the sign of $B^2(T)$ on the real line away from the two roots.
+
+In particular, the statement that a positive pairing gives a real spectrum and a negative pairing a unit-circle spectrum is false as stated: the positive interval $(0,2)$ gives the unit-circle type, and the positive interval $(2,\infty)$ gives the real type. The correct statement is that the unit-circle type is the interval $0<s<2$, the real type is $s<0$ or $s>2$, and the two endpoints are the scalar and defective roots.
+
+**Examples.** Two products, differing only in the pairing of the two nilpotent parts.
+
+*A unit-circle product.* Take $\vec Q_{\mathrm{nil},1}=\frac i2\vec e_x-\frac12\vec e_y$ and $\vec Q_{\mathrm{nil},2}=-\frac i2\vec e_x-\frac12\vec e_y$. Both are pure nilpotents: each has $B^2=(i/2)^2+(-1/2)^2=0$. Their pairing is $s=\frac i2(-\frac i2)+(-\frac12)(-\frac12)=\frac12$, hence $t=-1$. The unipotents are $U_1=e_t+\frac i2\vec e_x-\frac12\vec e_y$ and $U_2=e_t-\frac i2\vec e_x-\frac12\vec e_y$, with matrix images $\mathsf M_2(U_1)=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ and $\mathsf M_2(U_2)=\begin{pmatrix}1&0\\-1&1\end{pmatrix}$. The product is $T=U_1U_2=\frac12e_t-\vec e_y-\frac i2\vec e_z$, with $\mathsf M_2(T)=\begin{pmatrix}0&1\\-1&1\end{pmatrix}$; its invariants are $Q_t=1/2$, $B^2(T)=3/4$, $N(T)=1$, and $p_T(\lambda)=\lambda^2-\lambda+1$, with eigenvalues $e^{\pm i\pi/3}$. The product is regular and of unit-circle type.
+
+*A real product.* Keep $\vec Q_{\mathrm{nil},1}$ and replace the second nilpotent by $\vec Q_{\mathrm{nil},3}=\frac i2\vec e_x+\frac12\vec e_y=-\vec Q_{\mathrm{nil},2}$. Then $s=-\frac12$, hence $t=1$, and $U_3=e_t+\frac i2\vec e_x+\frac12\vec e_y$, $\mathsf M_2(U_3)=\begin{pmatrix}1&0\\1&1\end{pmatrix}$. The product is $T_3=U_1U_3=\frac32e_t+i\vec e_x+\frac i2\vec e_z$, with $\mathsf M_2(T_3)=\begin{pmatrix}2&1\\1&1\end{pmatrix}$; its invariants are $Q_t=3/2$, $B^2(T_3)=-5/4$, $N(T_3)=1$, and $p_{T_3}(\lambda)=\lambda^2-3\lambda+1$, with eigenvalues $(3\pm\sqrt5)/2$. The product is regular and of real type.
+
+| data | unit-circle example | real example |
+|---|---|---|
+| second nilpotent | $\vec Q_{\mathrm{nil},2}=-\frac i2\vec e_x-\frac12\vec e_y$ | $\vec Q_{\mathrm{nil},3}=\frac i2\vec e_x+\frac12\vec e_y$ |
+| $s$ | $1/2$ | $-1/2$ |
+| $t$ | $-1$ | $1$ |
+| product | $\frac12e_t-\vec e_y-\frac i2\vec e_z$ | $\frac32e_t+i\vec e_x+\frac i2\vec e_z$ |
+| $p_T$ | $\lambda^2-\lambda+1$ | $\lambda^2-3\lambda+1$ |
+| spectrum | $e^{\pm i\pi/3}$ | $(3\pm\sqrt5)/2$ |
+| type | unit circle | real |
+
+**The two roots.**
+
+*The identity at $t=0$.* At $t=0$ the product is $e_t$ or a non-trivial unipotent. Both occur, and the difference is the inverse: with $U_2=U_1^{-1}=e_t-\vec Q_{\mathrm{nil},1}$ the product is $T=e_t$; with $U_2=U_1$ the product is $T=e_t+2\vec Q_{\mathrm{nil},1}$, a non-trivial unipotent. Both have $s=0$, characteristic polynomial $(\lambda-1)^2$, norm one and scalar part one; they differ in the minimal polynomial, $X-1$ against $(X-1)^2$. The root $t=0$ is therefore not a defective locus without exception: it is the coalescence of the scalar $e_t$ and the unipotent Jordan block.
+
+*The second root at $t=-4$.* A witness is $\vec Q_{\mathrm{nil},1}=\frac i2\vec e_x-\frac12\vec e_y$ and $\vec Q_{\mathrm{nil},4}=-\frac32i\vec e_x-\frac52\vec e_y+2i\vec e_z$. The second is a pure nilpotent, because $(-\frac32i)^2+(-\frac52)^2+(2i)^2=-\frac94+\frac{25}4-4=0$, and its pairing with $\vec Q_{\mathrm{nil},1}$ is $s=\frac i2(-\frac32i)+(-\frac12)(-\frac52)=\frac34+\frac54=2$, hence $t=-4$. The product is $T_4=U_1U_4=-e_t-2i\vec e_x-2\vec e_y=-(e_t+2i\vec e_x+2\vec e_y)$, and the bracket is unipotent, since the square of its vector part is zero. So $T_4$ is $-e_t$ times a non-trivial unipotent. The scalar $-e_t$ itself is not a product: if $U_1U_2=-e_t$, then $U_2=-U_1^{-1}=-e_t+\vec Q_{\mathrm{nil},1}$, whose scalar part is $-1$, not $1$.
+
+**Theorem (the image of the product map).** Every element of the norm-one group except $-e_t$ is a product of two non-trivial unipotent elements. The element $-e_t$ is not.
+
+*Proof.* Work in $M_2(\mathbb{C})$, with $I=\mathrm I_2$. If $g=-I$, suppose $g=U_1U_2$ with $U_i=I+K_i$, $K_i^2=0$. Then $U_2=-U_1^{-1}=-I+K_1$, whose trace is $-2$, while $U_2$ has trace $2$; contradiction. If $g=I$, take any non-zero nilpotent $K$ and write $I=(I+K)(I-K)$. If $g$ is unipotent and $g\neq I$, put $K=g-I$; then $K^2=0$, $K\neq0$, and $g=(I+K/2)^2$. Otherwise $g$ is neither scalar nor unipotent, so $\operatorname{Tr}g\neq2$ and $g$ is not scalar. The linear form $\digamma_{\mathrm{map}}(K)=\operatorname{Tr}(Kg)$ is non-zero on $\mathfrak{sl}_2$, because the trace pairing is non-degenerate and $g$ is not scalar. Since the nilpotent cone spans $\mathfrak{sl}_2$ (the remark below), $\digamma_{\mathrm{map}}$ is non-zero at some nilpotent $K_0$; the cone is closed under scaling, so $K=\lambda K_0$ with $\lambda=(\operatorname{Tr}g-2)/\digamma_{\mathrm{map}}(K_0)$ is a non-zero nilpotent with $\digamma_{\mathrm{map}}(K)=\operatorname{Tr}g-2$. Put $U_1=I+K$ and $X=U_1^{-1}g=(I-K)g$. Then $\operatorname{Tr}X=\operatorname{Tr}g-\operatorname{Tr}(Kg)=2$ and $\det X=1$. If $X=I$, then $g=I+K$ is unipotent, contrary to the case; so $X\neq I$, and a non-scalar element of trace $2$ and determinant $1$ is unipotent. Hence $g=U_1X$ is a product of two unipotent elements. In each construction the two factors are non-trivial: the nilpotent $K$ is chosen non-zero, and in the last case $X\neq I$.
+
+**Remark (the spanning of $\mathfrak{sl}_2$).** The matrices
+
+$$
+A_+=\begin{pmatrix}-1&1\\-1&1\end{pmatrix},\qquad
+A_-=\begin{pmatrix}1&1\\-1&-1\end{pmatrix}
+$$
+
+are nilpotent, and $A_- - A_+ = 2\operatorname{diag}(1,-1)$. Together with $E_{12}=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ and $E_{21}=\begin{pmatrix}0&0\\1&0\end{pmatrix}$, which are also nilpotent, they span $\mathfrak{sl}_2$. Hence the nilpotent cone spans $\mathfrak{sl}_2$.
+
+**Corollary.** The product map from pairs of non-trivial unipotent elements to the norm-one group is surjective onto $\mathbb{B}^{\times}_1\setminus\{-e_t\}$. In particular, every regular element and every defective element of the norm-one group occurs; the only element missed is the scalar $-e_t$.
+
+**Scaling to the general stratum.** Every element of the Jordan part of the stratum is $\tilde Q_2=c\,U$ with $c\in\mathbb{C}^{\times}$, $U=e_t+\vec Q_{\mathrm{nil}}$ and $\vec Q_{\mathrm{nil}}^2=0$, $\vec Q_{\mathrm{nil}}\neq0$ (§*Definition and Characterisation*). For two such elements $\tilde Q_{2,i}=c_iU_i$,
+
+$$
+\tilde Q_{2,1}\tilde Q_{2,2}=c_1c_2\,T,
+$$
+
+with $T=U_1U_2$ the product on the norm-one slice. The characteristic polynomial is
+
+$$
+p(\lambda)=\lambda^2-c_1c_2(2+t)\lambda+(c_1c_2)^2,
+$$
+
+the discriminant is $(c_1c_2)^2t(t+4)$, and the norm is $(c_1c_2)^2$. The discriminant vanishes exactly when $t(t+4)=0$, so the product is scalar or defective exactly at the two roots; the scalar exception at $t=0$ is scaled to $c_1c_2e_t$. The spectrum is scaled by the central factor $c_1c_2$: the modulus is multiplied by $\lvert c_1c_2\rvert$ and the argument is shifted by $\arg(c_1c_2)$. The unit-circle type is preserved only when $\lvert c_1c_2\rvert=1$, and the real/non-real dichotomy is preserved by a real scale but not in general by a non-real one. The three types are properties of the norm-one slice, and that is why the classification is stated there.
 
 ## Relation to the Two Cones
 
@@ -308,7 +479,7 @@ the punctured time axis, with norm $N=-a^2$ on the first and $N=a^2$ on the seco
 
 ## Position
 
-Stratum $10$ is the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it splits into the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. The split is by the minimal polynomial and is recorded in *Relations between the N Norm and the Regular and Radial Strata*, §*The Chain of Invariants*.
+Stratum $10$ is the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it splits into the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. The split is by the minimal polynomial and is recorded in *Introduction to the Four Strata of Regularity and Radiality*, §*The Chain of Invariants*.
 
 ## Consequences
 
@@ -339,13 +510,13 @@ which is polynomial in $\theta$; it grows even when $Q_t$ is purely imaginary. T
 The nilpotent generator is the vector part,
 
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil}}=\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \vec\Pi_{\mathrm{nil}}^2=0,\qquad Q_t\neq0\ }
+\boxed{\ \vec Q_{\mathrm{nil}}=\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \vec Q_{\mathrm{nil}}^2=0,\qquad Q_t\neq0\ }
 $$
 
-Choose an idempotent $e$ with $\vec\Pi_{\mathrm{nil}}=e\vec\Pi_{\mathrm{nil}}(e_t-e)$, put $f=e_t-e$, and let $\vec X$ span the opposite mixed corner $f\mathbb{B}e$. The four Peirce generators of the pair $(e,f)$ are $e,\vec\Pi_{\mathrm{nil}},\vec X,f$, and the Peirce form is
+Choose an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$, put $f=e_t-e$, and let $\vec X$ span the opposite mixed corner $f\mathbb{B}e$. The four Peirce generators of the pair $(e,f)$ are $e,\vec Q_{\mathrm{nil}},\vec X,f$, and the Peirce form is
 
 $$
-\boxed{\ e\tilde Qe=Q_t\,e,\qquad e\tilde Qf=\vec\Pi_{\mathrm{nil}},\qquad f\tilde Qe=0,\qquad f\tilde Qf=Q_t\,f\ }
+\boxed{\ e\tilde Qe=Q_t\,e,\qquad e\tilde Qf=\vec Q_{\mathrm{nil}},\qquad f\tilde Qe=0,\qquad f\tilde Qf=Q_t\,f\ }
 $$
 
 The eigenvalue is repeated:
@@ -354,18 +525,18 @@ $$
 \boxed{\ \lambda=Q_t\ \text{with multiplicity }2,\qquad \lambda^2=\langle\tilde Q\rangle_{\natural}\ }
 $$
 
-On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $Q_t$, of multiplicity four. There is no Q-adapted root, and no eigenbasis off the scalar line, because $B=0$. On the scalar line every basis diagonalises $L_{\tilde Q}$, but the two eigenvalues coincide and no spectral pair is singled out. In the Peirce basis $(e,\vec\Pi_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
+On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $Q_t$, of multiplicity four. There is no Q-adapted root, and no eigenbasis off the scalar line, because $B=0$. On the scalar line every basis diagonalises $L_{\tilde Q}$, but the two eigenvalues coincide and no spectral pair is singled out. In the Peirce basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
 
 $$
-\boxed{\ \tilde Q=Q_t\,e+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+Q_t\,f\ }
+\boxed{\ \tilde Q=Q_t\,e+1\cdot\vec Q_{\mathrm{nil}}+0\cdot\vec X+Q_t\,f\ }
 $$
 
-The diagonal entries carry the eigenvalue $Q_t$; the nilpotent generator is the off-diagonal term, and its coefficient $1$ is a normalisation, not an eigenvalue. The pair $(e,f)$ is not unique, but the displayed sum does not depend on the choice, because $e+f=e_t$ and $\vec\Pi_{\mathrm{nil}}=\tilde Q-Q_t e_t$. On the scalar line $\vec\Pi_{\mathrm{nil}}=0$ the element is $\tilde Q=Q_te_t$, and the sum collapses to $Q_t\,e+Q_t\,f$.
+The diagonal entries carry the eigenvalue $Q_t$; the nilpotent generator is the off-diagonal term, and its coefficient $1$ is a normalisation, not an eigenvalue. The pair $(e,f)$ is not unique, but the displayed sum does not depend on the choice, because $e+f=e_t$ and $\vec Q_{\mathrm{nil}}=\tilde Q-Q_t e_t$. On the scalar line $\vec Q_{\mathrm{nil}}=0$ the element is $\tilde Q=Q_te_t$, and the sum collapses to $Q_t\,e+Q_t\,f$.
 
 **The standard representative.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For the standard element
 
 $$
-\boxed{\ \tilde Q=Q_te_t+r(\vec e_x+i\vec e_y),\qquad \vec\Pi_{\mathrm{nil}}=r(\vec e_x+i\vec e_y),\qquad r>0\ }
+\boxed{\ \tilde Q=Q_te_t+r(\vec e_x+i\vec e_y),\qquad \vec Q_{\mathrm{nil}}=r(\vec e_x+i\vec e_y),\qquad r>0\ }
 $$
 
 with $r$ the magnitude of the nilpotent part — not the coefficient $\alpha=Q_t$ of the unipotent shape — one choice of frame group is
@@ -382,7 +553,7 @@ $$
 \boxed{\ \vec X=\frac12(\vec e_x-i\vec e_y),\qquad \vec X\in f\mathbb{B}e,\quad \vec X^2=0\ }
 $$
 
-reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec\Pi_{\mathrm{nil}}$, $f\tilde Qe=0$, $f\tilde Qf=Q_tf$, and $\tilde Q=Q_te+\vec\Pi_{\mathrm{nil}}+Q_tf$.
+reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec Q_{\mathrm{nil}}$, $f\tilde Qe=0$, $f\tilde Qf=Q_tf$, and $\tilde Q=Q_te+\vec Q_{\mathrm{nil}}+Q_tf$.
 
 ## The Hermitian Subspace and the Anti-Hermitian Subspace
 
@@ -705,7 +876,7 @@ On $\Sigma_{10}$ one has $\vec r=0$ and $r_t\neq0$: both matrices reduce to $ir_
 | question | answer |
 |---|---|
 | definition | $\Sigma_{10}=\{N\neq0,\ B^2=0\}$ |
-| descriptions | $\mathcal S\setminus\mathcal N$; $Q_t\neq0$ on $\mathcal S$; $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^2=0$; $Q_tu$ with $u$ unipotent; unit with spectrum $\{Q_t\}$ |
+| descriptions | $\mathcal S\setminus\mathcal N$, i.e. regular and non-radial; scaled unipotent; $Q_t\neq0$ on $\mathcal S$; $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$; $Q_tu$ with $u$ unipotent; unit with spectrum $\{Q_t\}$ |
 | spectrum | $\{Q_t\}$, repeated; $\eta^2-2Q_t\eta+Q_t^2=(\eta-Q_t)^2$ |
 | minimal polynomial | $(X-Q_t)^2$ on the Jordan part, $X-Q_t$ on the scalar line |
 | invertibility | $\langle\tilde Q\rangle_{\natural}=Q_t^2\neq0$: invertible, never a zero divisor |
@@ -719,6 +890,7 @@ On $\Sigma_{10}$ one has $\vec r=0$ and $r_t\neq0$: both matrices reduce to $ir_
 | Peirce decomposition | the spectral pair fails on the Jordan part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Non-Radial Biquaternion*); one-term and non-unique on the scalar line |
 | annihilators | both zero: the element is invertible |
 | multiplication | $\Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11}$, with all three outcomes; inverse-closed, not product-closed |
+| products of unipotents | $T=U_1U_2$ has $p_T(\lambda)=\lambda^2-(2+t)\lambda+1$, $t=2\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})=-2s$, $\Delta=t(t+4)$; defective at $t=0,-4$, regular else; every element of $\mathbb{B}^{\times}_1$ except $-e_t$ is such a product |
 | relation to the cones | $\Sigma_{10}=\mathcal S\setminus\mathcal N$; gradients independent on the Jordan part; singular on the scalar line; intersection and tangency only on $\Sigma_{00}$ |
 | place in the arrangement | the Jordan and scalar strata: units with a repeated eigenvalue |
 
@@ -741,14 +913,20 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 | $\mathcal N=\{N=0\}$ | the null cone of the quaternionic norm |
 | $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\Sigma_{10}^{\mathrm{s}}=\mathbb{C}^\times e_t$ | the scalar line |
-| $\Sigma_{10}^{\mathrm{J}}$ | the Jordan part, $\vec\Pi_{\mathrm{nil}}\neq0$ |
-| $\vec\Pi_{\mathrm{nil}}$ | a pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$ |
-| $n$; $\mathcal N_{\mathrm{nil}}$ | the vector part as a nilpotent, $n=\vec\Pi_{\mathrm{nil}}$; the nilpotent cone $\{n\in\mathbb{B}_{V}:n^2=0\}$ |
+| $\Sigma_{10}^{\mathrm{J}}$ | the Jordan part, $\vec Q_{\mathrm{nil}}\neq0$ |
+| $\vec Q_{\mathrm{nil}}$ | a pure nilpotent, $\vec Q_{\mathrm{nil}}^2=0$ |
+| $n$; $\mathcal N_{\mathrm{nil}}$ | the vector part as a nilpotent, $n=\vec Q_{\mathrm{nil}}$; the nilpotent cone $\{n\in\mathbb{B}_{V}:n^2=0\}$ |
 | $r,\vec u,\vec u_\perp$ | the angular form $n=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors |
-| $X_{kl}$ | the Peirce coordinates at the standard frame, $\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},+}+X_{12}\vec\Pi_{\mathrm{nil},+}+X_{21}\vec\Pi_{\mathrm{nil},-}+X_{22}\tilde\Pi_{\mathrm{id},-}$ |
+| $X_{kl}$ | the Peirce coordinates at the standard frame, $\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},++}+X_{12}\vec\Pi_{\mathrm{nil},+-}+X_{21}\vec\Pi_{\mathrm{nil},-+}+X_{22}\tilde\Pi_{\mathrm{id},--}$ |
 | $\alpha,\beta,\gamma$ | the transverse coordinates, $X_{11}=Q_t-i\alpha$, $X_{22}=Q_t+i\alpha$, $X_{12}=\beta-i\gamma$, $X_{21}=-\beta-i\gamma$; $B^2=\alpha^2+\beta^2+\gamma^2$ |
 | $\alpha$ | the coefficient of the unipotent shape, $\alpha=Q_t$ on this stratum |
-| $u=e_t+\vec\Pi_{\mathrm{nil}}$ | a unipotent element, $(u-e_t)^2=0$ |
+| $u=e_t+\vec Q_{\mathrm{nil}}$ | a unipotent element, $(u-e_t)^2=0$ |
+| $U_i=e_t+\vec Q_{\mathrm{nil},i}$, $T=U_1U_2$ | two non-trivial unipotents and their product |
+| $t=2\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})$ | twice the scalar part of the product of the nilpotent parts |
+| $s=\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}=-t/2$ | the pairing of the two nilpotent parts |
+| $p_T(\lambda)=\lambda^2-(2+t)\lambda+1$ | the characteristic polynomial of $T$ |
+| $\Delta=t(t+4)=-4B^2(T)$ | the discriminant of $p_T$ |
+| $\mathfrak{sl}_2$ | the traceless matrices in the $M_2(\mathbb{C})$ model |
 | $Q_t$ | the scalar part, non-zero on the stratum |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both invertible on the stratum |
 | $L_{\mathrm{axf}}(\tilde Q)$ | the left regular matrix in the coefficient basis |
@@ -763,13 +941,9 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the partner mixed stratum $\Sigma_{01}$, the scaled idempotents.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the null cone, its two strata and the group of invertibles.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the null cone, its two strata and the group of invertibles.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the stratum as a whole: the equation, the three strata, the geometry and the Jordan basis.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the discriminant and the non-radial cone.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the comparison of the two cones.
-- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the two zero-divisor classes and their status against the norm and the spectrum.
-- [The Product of Two Unipotent Elements and Its Spectrum](the-product-of-two-unipotent-elements-and-its-spectrum.html), for the product law on the Jordan part, its spectrum and the defective locus.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners.
-- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and the unit factor.
+- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$, the unit factor and the group law $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.
-- [Potency, the N Norm and the Regular and Radial Strata](potency-the-n-norm-and-the-regular-and-radial-strata.html), for the classification of every element and the place of $\Sigma_{10}$ in it.

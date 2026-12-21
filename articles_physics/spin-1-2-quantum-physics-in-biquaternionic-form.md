@@ -29,7 +29,7 @@ A **two-state quantum system** is a quantum system whose state space is a two-di
 A pure state is a ray of the module $\mathbb{C}^2$, represented by a unit module vector $v_\Xi \in \mathbb{C}^2$ up to a global phase. In the density matrix formalism, the pure state is represented by the rank-1 idempotent
 
 $$
-\rho_{\mathrm{sp}} = \widetilde\Pi_{\mathrm{id}}(\tilde\Xi) = v_\Xi v_\Xi^{*},
+\rho_{\mathrm{sp}} = \widetilde Q_{\mathrm{id}}(\tilde\Xi) = v_\Xi v_\Xi^{*},
 $$
 
 which satisfies $\rho_{\mathrm{sp}}^2 = \rho_{\mathrm{sp}}$ (idempotent), $\rho_{\mathrm{sp}}^\dagger = \rho_{\mathrm{sp}}$ (Hermitian), and $2\,\mathrm{Sc}(\rho_{\mathrm{sp}}) = 1$.
@@ -60,7 +60,7 @@ $$
 \langle A \rangle_\rho = \mathrm{Tr}(\rho A).
 $$
 
-For a pure state $\rho_{\mathrm{sp}} = \widetilde\Pi_{\mathrm{id}}(\tilde\Xi)$ and an observable $A$, this reduces to $2\,\mathrm{Sc}(\rho_{\mathrm{sp}}A)$.
+For a pure state $\rho_{\mathrm{sp}} = \widetilde Q_{\mathrm{id}}(\tilde\Xi)$ and an observable $A$, this reduces to $2\,\mathrm{Sc}(\rho_{\mathrm{sp}}A)$.
 
 ### Spin-1/2
 
@@ -73,7 +73,8 @@ $$
 The state space is the spinor space $\mathbb{C}^2$, and the spin states are the eigenstates of $\vec S\cdot\vec u$ for a unit vector $\vec u$. The spin-up and spin-down projectors along the direction $\vec u$ are
 
 $$
-\tilde\Pi_{\mathrm{id},\pm,\vec u} = \frac{1}{2}\left(I_2 \pm \vec u\cdot\boldsymbol{\sigma}\right).
+\tilde\Pi_{\mathrm{id},++,\vec u} = \frac{1}{2}\left(I_2 + \vec u\cdot\boldsymbol{\sigma}\right),\qquad
+\tilde\Pi_{\mathrm{id},--,\vec u} = \frac{1}{2}\left(I_2 - \vec u\cdot\boldsymbol{\sigma}\right).
 $$
 
 These are Hermitian, idempotent, and of trace 1. They are the pure-state projectors of the spin system.
@@ -161,27 +162,31 @@ The idempotents of $\mathbb{B}_{\Psi}$ are the pure-state idempotents of the spi
 **Statement.** The idempotents of $\mathbb{B}_{\Psi}$ are exactly the elements
 
 $$
-\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}\left(e_t \pm \vec u i\right),
+\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}\left(e_t + \vec u i\right),
+,\qquad 
+\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}\left(e_t - \vec u i\right),
 $$
 
 where $\vec u = u_x \vec e_x + u_y \vec e_y + u_z \vec e_z$ is a unit pure real quaternion, $u_x^2 + u_y^2 + u_z^2 = 1$.
 
-Properties. Each such $\tilde\Pi_{\mathrm{id},\pm}$ satisfies:
+Properties. Each such $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ satisfies:
 
-1. Hermitian: $\tilde\Pi_{\mathrm{id},\pm}^{*} = \tilde\Pi_{\mathrm{id},\pm}$, since $\tilde\Pi_{\mathrm{id},\pm} \in \mathbb{B}_{\Psi}$.
-2. Idempotent: $\tilde\Pi_{\mathrm{id},\pm}^2 = \tilde\Pi_{\mathrm{id},\pm}$.
-3. Normalised: $\langle\tilde\Pi_{\mathrm{id},\pm},e_t\rangle_{*} = \tfrac12\langle e_t\rangle$ (the reduction reads this as $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}) = 1$).
-4. Rank one: in the matrix representation, $\tilde\Pi_{\mathrm{id},\pm}$ maps to a rank-1 projection matrix.
+1. Hermitian: $\tilde\Pi_{\mathrm{id},++}^{*} = \tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{*} = \tilde\Pi_{\mathrm{id},--}$, since $\tilde\Pi_{\mathrm{id},++} \in \mathbb{B}_{\Psi},\quad \tilde\Pi_{\mathrm{id},--} \in \mathbb{B}_{\Psi}$.
+2. Idempotent: $\tilde\Pi_{\mathrm{id},++}^2 = \tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2 = \tilde\Pi_{\mathrm{id},--}$.
+3. Normalised: $\langle\tilde\Pi_{\mathrm{id},++},e_t\rangle_{*} = \tfrac12\langle e_t\rangle,\quad \langle\tilde\Pi_{\mathrm{id},--},e_t\rangle_{*} = \tfrac12\langle e_t\rangle$ (the reduction reads this as $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}) = 1,\quad 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}) = 1$).
+4. Rank one: in the matrix representation, $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ maps to a rank-1 projection matrix.
 
 Proof. The idempotent form follows from the standard classification of the algebra's idempotents: every idempotent of $\mathbb{B}$ is $\tfrac{1}{2}(e_t \pm \tilde{Ζ} i)$ with $\tilde{Ζ}$ a root of $-1$. The idempotents in $\mathbb{B}_{\Psi}$ correspond to the "real roots" $\tilde{Ζ} = \pm \vec u$ with $\vec u$ a unit pure real quaternion. The Hermitian, idempotent and normalisation properties are direct computations.
 
-Identification with spin projectors. Under the isomorphism, $\tilde\Pi_{\mathrm{id},\pm}$ maps to
+Identification with spin projectors. Under the isomorphism, $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ maps to
 
 $$
-\tilde\Pi_{\mathrm{id},\pm} \mapsto \frac{1}{2}\left(I_2 \pm u_x\sigma_1 \pm u_y\sigma_2 \pm u_z\sigma_3\right) = \frac{1}{2}\left(I_2 \pm \vec u\cdot\boldsymbol{\sigma}\right).
+\tilde\Pi_{\mathrm{id},++} \mapsto \frac{1}{2}\left(I_2 + u_x\sigma_1 + u_y\sigma_2 + u_z\sigma_3\right) = \frac{1}{2}\left(I_2 + \vec u\cdot\boldsymbol{\sigma}\right).
+,\qquad 
+\tilde\Pi_{\mathrm{id},--} \mapsto \frac{1}{2}\left(I_2 - u_x\sigma_1 - u_y\sigma_2 - u_z\sigma_3\right) = \frac{1}{2}\left(I_2 - \vec u\cdot\boldsymbol{\sigma}\right).
 $$
 
-This is exactly the spin projector $\tilde\Pi_{\mathrm{id},\pm,\vec u}$ onto the spin-up or spin-down state along the direction $\vec u$.
+This is exactly the spin projectors $\tilde\Pi_{\mathrm{id},++,\vec u}$ and $\tilde\Pi_{\mathrm{id},--,\vec u}$ onto the spin-up or spin-down state along the direction $\vec u$.
 
 So every spin-1/2 pure state corresponds to exactly one idempotent of $\mathbb{B}_{\Psi}$, and vice versa.
 
@@ -189,42 +194,42 @@ So every spin-1/2 pure state corresponds to exactly one idempotent of $\mathbb{B
 
 The expectation value of an observable in a state is given by the normalised Hermitian form.
 
-**Statement.*** For an idempotent $\tilde\Pi_{\mathrm{id}} \in \mathbb{B}_{\Psi}$ (a pure state) and a Hermitian element $\tilde H_\Psi\in \mathbb{B}_{\Psi}$ (an observable), the quantity
+**Statement.*** For an idempotent $\tilde Q_{\mathrm{id}} \in \mathbb{B}_{\Psi}$ (a pure state) and a Hermitian element $\tilde H_\Psi\in \mathbb{B}_{\Psi}$ (an observable), the quantity
 $$
-\boxed{\;\langle \tilde H_\Psi \rangle_{\tilde\Pi_{\mathrm{id}}} = \frac{\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})\;}
+\boxed{\;\langle \tilde H_\Psi \rangle_{\tilde Q_{\mathrm{id}}} = \frac{\langle\tilde Q_{\mathrm{id}},\tilde H_\Psi\rangle_{*}}{\langle\tilde Q_{\mathrm{id}},e_t\rangle_{*}} = 2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})\;}
 $$
 
-isis real and is the Born-rule expectation value of $\tilde H_\Psi$ in the state $\tilde\Pi_{\mathrm{id}}$; in the $2\times2$ image it reads $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$.Proof. Under the isomorphism, $\tilde\Pi_{\mathrm{id}}$ maps to the projector $v_\Xi v_\Xi^{*}$ and $\tilde H_\Psi$ maps to the Hermitian matrix $H$. The Hermitian form $\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ maps to $\mathrm{Sc}(v_\Xi v_\Xi^{*} H) = \tfrac12 v_\Xi^{*}Hv_\Xi$; dividing by $\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}=\tfrac12$ gives $v_\Xi^{*}Hv_\Xi$, which is the standard Born-rule expectation. The biquaternion expression $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ is the same quantity, and the reduction formula is its $2\times2$ reading.
+isis real and is the Born-rule expectation value of $\tilde H_\Psi$ in the state $\tilde Q_{\mathrm{id}}$; in the $2\times2$ image it reads $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$.Proof. Under the isomorphism, $\tilde Q_{\mathrm{id}}$ maps to the projector $v_\Xi v_\Xi^{*}$ and $\tilde H_\Psi$ maps to the Hermitian matrix $H$. The Hermitian form $\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ maps to $\mathrm{Sc}(v_\Xi v_\Xi^{*} H) = \tfrac12 v_\Xi^{*}Hv_\Xi$; dividing by $\langle\tilde Q_{\mathrm{id}},e_t\rangle_{*}=\tfrac12$ gives $v_\Xi^{*}Hv_\Xi$, which is the standard Born-rule expectation. The biquaternion expression $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ is the same quantity, and the reduction formula is its $2\times2$ reading.
 
 ### Example
 
-Take $\vec u = \vec e_z$, so that $\tilde\Pi_{\mathrm{id},+} = \tfrac{1}{2}(e_t + \vec e_z i)$ corresponds to the spin-up state along the $z$ axis; the element $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2 = e_t$, and $\tilde\Pi_{\mathrm{id},+}$ with its complement $\tilde\Pi_{\mathrm{id},-} = \tfrac{1}{2}(e_t - \vec e_z i)$ are its two associated idempotents. L Let $\tilde H_\Psi= i \vec e_x$ (the spin observable along the $x$ axis).hen
+Take $\vec u = \vec e_z$, so that $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(e_t + \vec e_z i)$ corresponds to the spin-up state along the $z$ axis; the element $i\vec e_z$ is a root of $+1$, $(i\vec e_z)^2 = e_t$, and $\tilde\Pi_{\mathrm{id},++}$ with its complement $\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(e_t - \vec e_z i)$ are its two associated idempotents. L Let $\tilde H_\Psi= i \vec e_x$ (the spin observable along the $x$ axis).hen
 
 $$
-\tilde\Pi_{\mathrm{id},+} \tilde H_\Psi = \tfrac{1}{2}(e_t + \vec e_z i)(i\vec e_x) = \tfrac{1}{2}(i\vec e_x + \vec e_z i \cdot i \vec e_x) = \tfrac{1}{2}(i\vec e_x - \vec e_z \vec e_x) = \tfrac{1}{2}(i\vec e_x - \vec e_y).
+\tilde\Pi_{\mathrm{id},++} \tilde H_\Psi = \tfrac{1}{2}(e_t + \vec e_z i)(i\vec e_x) = \tfrac{1}{2}(i\vec e_x + \vec e_z i \cdot i \vec e_x) = \tfrac{1}{2}(i\vec e_x - \vec e_z \vec e_x) = \tfrac{1}{2}(i\vec e_x - \vec e_y).
 $$
 
-Dividing by $\langle\tilde\Pi_{\mathrm{id},+},e_t\rangle_{*}=\tfrac12$, i.e. taking twice the scalar part:
+Dividing by $\langle\tilde\Pi_{\mathrm{id},++},e_t\rangle_{*}=\tfrac12$, i.e. taking twice the scalar part:
 
 $$
-2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+} \tilde H_\Psi^{*}) = 2 \cdot 0 = 0,
+2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++} \tilde H_\Psi^{*}) = 2 \cdot 0 = 0,
 $$
 
-which is the correct expectation $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec e_z)\tilde S_{\Psi,x}) = 0$.
+which is the correct expectation $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec e_z)\tilde S_{\Psi,x}) = 0$.
 
 Take instead $\tilde H_\Psi= i\vec e_z$ (the spin observable along the $z$ axis):
 
 $$
-\tilde\Pi_{\mathrm{id},+} \tilde H_\Psi = \tfrac{1}{2}(e_t + \vec e_z i)(i\vec e_z) = \tfrac{1}{2}(i\vec e_z + \vec e_z i \cdot i\vec e_z) = \tfrac{1}{2}(i\vec e_z - \vec e_z \vec e_z) = \tfrac{1}{2}(i\vec e_z + e_t).
+\tilde\Pi_{\mathrm{id},++} \tilde H_\Psi = \tfrac{1}{2}(e_t + \vec e_z i)(i\vec e_z) = \tfrac{1}{2}(i\vec e_z + \vec e_z i \cdot i\vec e_z) = \tfrac{1}{2}(i\vec e_z - \vec e_z \vec e_z) = \tfrac{1}{2}(i\vec e_z + e_t).
 $$
 
-Dividing by $\langle\tilde\Pi_{\mathrm{id},+},e_t\rangle_{*}=\tfrac12$, i.e. taking twice the scalar part:
+Dividing by $\langle\tilde\Pi_{\mathrm{id},++},e_t\rangle_{*}=\tfrac12$, i.e. taking twice the scalar part:
 
 $$
-2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+} \tilde H_\Psi^{*}) = 2 \cdot \tfrac{1}{2} = 1,
+2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++} \tilde H_\Psi^{*}) = 2 \cdot \tfrac{1}{2} = 1,
 $$
 
-which is the correct expectation $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec e_z)\tilde S_{\Psi,z}) = 1$ (up to the factor $\frac{1}{4\pi}$, which is absorbed in the normalization).
+which is the correct expectation $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec e_z)\tilde S_{\Psi,z}) = 1$ (up to the factor $\frac{1}{4\pi}$, which is absorbed in the normalization).
 
 So the normalised Hermitian form reproduces the standard spin-1/2 expectation values; its $2\times2$ reading is the reduction formula.
 
@@ -345,7 +350,7 @@ We can now make a precise statement about what the biquaternion framework contai
 
 2. The pure states. The idempotents of $\mathbb{B}_{\Psi}$ are the rank-1 idempotents, i.e., the pure states of a spin-1/2 system.
 
-3. The Born rule. The The normalised Hermitian form $\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}/\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}$ is the Born-rule expectation; in the $2\times2$ image it reads $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$. The spin rotation group. The $SU(2)$ subgroup of unit-norm biquaternions acts as the spin rotation group.
+3. The Born rule. The The normalised Hermitian form $\langle\tilde Q_{\mathrm{id}},\tilde H_\Psi\rangle_{*}/\langle\tilde Q_{\mathrm{id}},e_t\rangle_{*}$ is the Born-rule expectation; in the $2\times2$ image it reads $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$. The spin rotation group. The $SU(2)$ subgroup of unit-norm biquaternions acts as the spin rotation group.
 
 5. The relativistic extension. The full $SL(2,\mathbb{C})$ group of unit-norm biquaternions acts as the Lorentz group, and the Hermitian elements of $\mathbb{B}_{\Psi}$ generate the boosts.
 
@@ -397,19 +402,19 @@ These questions are open.
 
 ### The Oriented Orthonormal Basis
 
-The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector, and they are the coordinates in which this article's objects are printed. The spinor plane is $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and the bispinor space is $S_+\oplus S_-$; the spin label is unchanged.
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector, and they are the coordinates in which this article's objects are printed. The spinor plane is $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ and the bispinor space is $S_+\oplus S_-$; the spin label is unchanged.
 
 ### The Peirce Basis
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
-The biquaternion algebra $\mathbb{B} \cong M_2(\mathbb{C})$ contains the complete algebraic structure of a two-state quantum system, which is the spin-1/2 system. Under the isomorphism, the Hermitian subspace $\mathbb{B}_{\Psi}$ corresponds to the space of Hermitian operators on $\mathbb{C}^2$, which are the observables of a spin-1/2 particle. The idempotents of $\mathbb{B}_{\Psi}$, of the form $\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}(e_t \pm \vec u i)$ for a unit pure quaternion $\vec u$, correspond to the rank-1 idempotents, i.e., the pure spin states. The The normalised Hermitian form $\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}/\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}$ is the Born rule; its $2\times2$ reading is the reduction formula $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$.e spin rotation group $SU(2)$ is realized in the biquaternion framework as the group of unit-norm biquaternions with real vector part. The full Lorentz group $SL(2,\mathbb{C})$ is realized as the group of unit-norm biquaternions in general, and the Hermitian elements of $\mathbb{B}_{\Psi}$ generate the boosts.
+The biquaternion algebra $\mathbb{B} \cong M_2(\mathbb{C})$ contains the complete algebraic structure of a two-state quantum system, which is the spin-1/2 system. Under the isomorphism, the Hermitian subspace $\mathbb{B}_{\Psi}$ corresponds to the space of Hermitian operators on $\mathbb{C}^2$, which are the observables of a spin-1/2 particle. The idempotents of $\mathbb{B}_{\Psi}$, of the form $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(e_t + \vec u i),\quad \tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(e_t - \vec u i)$ for a unit pure quaternion $\vec u$, correspond to the rank-1 idempotents, i.e., the pure spin states. The The normalised Hermitian form $\langle\tilde Q_{\mathrm{id}},\tilde H_\Psi\rangle_{*}/\langle\tilde Q_{\mathrm{id}},e_t\rangle_{*}$ is the Born rule; its $2\times2$ reading is the reduction formula $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$.e spin rotation group $SU(2)$ is realized in the biquaternion framework as the group of unit-norm biquaternions with real vector part. The full Lorentz group $SL(2,\mathbb{C})$ is realized as the group of unit-norm biquaternions in general, and the Hermitian elements of $\mathbb{B}_{\Psi}$ generate the boosts.
 
 The biquaternionic Dirac equation is the equation of motion for a relativistic spin-1/2 field. The biquaternion formulation describes this field as a pair of Weyl spinors (left-handed and right-handed); the full four-component Dirac spinor is recovered by taking the direct sum of this pair with its complex conjugate. The framework contains the classical Dirac field coupled to electromagnetism, but it does not contain the quantization of the field, the extension to bosonic or higher-spin fields, or the structure of many-body systems.
 
@@ -425,9 +430,9 @@ The identification is not an analogy. It is the same mathematics, expressed in t
 | $e_t, \vec e_x, \vec e_y, \vec e_z$ | Quaternion units, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\sigma_1, \sigma_2, \sigma_3$ | Pauli matrices |
-| $\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}(e_t \pm \vec u i)$ | Idempotent (pure spin state) |
+| $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(e_t + \vec u i),\quad \tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(e_t - \vec u i)$ | Idempotent (pure spin state) |
 | $\tilde H_\Psi= h_t e_t + ih_{\imath} \vec e_{\imath}$ | Hermitian element (observable) |
-| $\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}/\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*} = 2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Born-rule expectation value; scalar-part image $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ |
+| $\langle\tilde Q_{\mathrm{id}},\tilde H_\Psi\rangle_{*}/\langle\tilde Q_{\mathrm{id}},e_t\rangle_{*} = 2\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ | Born-rule expectation value; scalar-part image $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ |
 | $SU(2)$ | Spin rotation group |
 | $SL(2,\mathbb{C})$ | Lorentz group (double cover) |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L},\ (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$ | Biquaternionic Dirac equation (linear chiral pair) |

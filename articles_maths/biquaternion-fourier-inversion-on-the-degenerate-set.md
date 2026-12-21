@@ -56,9 +56,9 @@ $$
 
 *Proof.* Write $Q=Q_t+Q_v$ and expand: $Q^{2}=Q_t^{2}+2Q_tQ_v+Q_v^{2}$. The last term is $-(Q_x^{2}+Q_y^{2}+Q_z^{2})e_t=-(N(Q)-Q_t^{2})e_t$, and substituting $Q_v=Q-Q_t$ in the middle term gives the identity.
 
-**Corollary (the two halves of the degenerate set).** Let $\sigma\neq0$ with $N(\sigma)=0$. Then exactly one of the following holds: either $\sigma_t\neq0$ and $\sigma=2\sigma_t\Pi$ with $\Pi$ a nonzero idempotent, or $\sigma_t=0$ and $\sigma^{2}=0$.
+**Corollary (the two halves of the degenerate set).** Let $\sigma\neq0$ with $N(\sigma)=0$. Then exactly one of the following holds: either $\sigma_t\neq0$ and $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}$ a nonzero idempotent, or $\sigma_t=0$ and $\sigma^{2}=0$.
 
-*Proof.* The identity reads $\sigma^{2}=2\sigma_t\sigma$ when $N(\sigma)=0$. If $\sigma_t\neq0$, put $\Pi=\sigma/(2\sigma_t)$; then $\Pi^{2}=\sigma^{2}/(4\sigma_t^{2})=2\sigma_t\sigma/(4\sigma_t^{2})=\Pi$, and $\Pi\neq0$ because $\sigma\neq0$. If $\sigma_t=0$ the same display reads $\sigma^{2}=0$.
+*Proof.* The identity reads $\sigma^{2}=2\sigma_t\sigma$ when $N(\sigma)=0$. If $\sigma_t\neq0$, put $\tilde Q_{\mathrm{id}}=\sigma/(2\sigma_t)$; then $\tilde Q_{\mathrm{id}}^{2}=\sigma^{2}/(4\sigma_t^{2})=2\sigma_t\sigma/(4\sigma_t^{2})=\tilde Q_{\mathrm{id}}$, and $\tilde Q_{\mathrm{id}}\neq0$ because $\sigma\neq0$. If $\sigma_t=0$ the same display reads $\sigma^{2}=0$.
 
 **Remark (where the cut is made, and how the identity is read).** The identity is the minimal polynomial of $\sigma$ over the commutative algebra it generates, of degree at most two, and **the cut between the two halves is the scalar part, which is half the trace of left multiplication**. On the first half the element is a complex multiple of an idempotent and the two eigenvalues of left multiplication are $2\sigma_t$ and $0$; on the second both eigenvalues vanish. **No central idempotent makes that cut**: a split into two algebras belongs to the split-biquaternion layer and not here.
 
@@ -91,31 +91,31 @@ $$
 
 ### The Peirce Corners
 
-**Definition (the Peirce decomposition of one idempotent).** Let $\Pi$ be an idempotent, $\Pi^{2}=\Pi$, $\Pi\neq0$, and put $f=e_t-\Pi$, which is an idempotent with $\Pi f=f\Pi=0$ and $\Pi+f=e_t$. Every $X\in\mathbb{B}$ has one expansion
+**Definition (the Peirce decomposition of one idempotent).** Let $\tilde Q_{\mathrm{id}}$ be an idempotent, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}\neq0$, and put $f=e_t-\tilde Q_{\mathrm{id}}$, which is an idempotent with $\tilde Q_{\mathrm{id}} f=f\tilde Q_{\mathrm{id}}=0$ and $\tilde Q_{\mathrm{id}}+f=e_t$. Every $X\in\mathbb{B}$ has one expansion
 
 $$
-X=\Pi X\Pi+\Pi Xf+fX\Pi+fXf ,
+X=\tilde Q_{\mathrm{id}} X\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}} Xf+fX\tilde Q_{\mathrm{id}}+fXf ,
 $$
 
-whose four terms lie in the four **corners** $\Pi\mathbb{B}\Pi$, $\Pi\mathbb{B}f$, $f\mathbb{B}\Pi$ and $f\mathbb{B}f$.
+whose four terms lie in the four **corners** $\tilde Q_{\mathrm{id}}\mathbb{B}\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}\mathbb{B}f$, $f\mathbb{B}\tilde Q_{\mathrm{id}}$ and $f\mathbb{B}f$.
 
-**Proposition (each corner is a complex line).** The diagonal corners are $\Pi\mathbb{B}\Pi=\mathbb{C}\Pi$ and $f\mathbb{B}f=\mathbb{C}f$, and the two mixed corners are complex lines, so that the **Peirce coordinates** of $X$ are four complex numbers.
+**Proposition (each corner is a complex line).** The diagonal corners are $\tilde Q_{\mathrm{id}}\mathbb{B}\tilde Q_{\mathrm{id}}=\mathbb{C}\tilde Q_{\mathrm{id}}$ and $f\mathbb{B}f=\mathbb{C}f$, and the two mixed corners are complex lines, so that the **Peirce coordinates** of $X$ are four complex numbers.
 
-*Proof.* A nonzero idempotent of $\mathbb{B}$ is primitive, so $\Pi\mathbb{B}\Pi$ is a division algebra over $\mathbb{C}$ by *Primitive Idempotents and Minimal Left Ideals*, and being finite-dimensional over the algebraically closed field $\mathbb{C}$ it is $\mathbb{C}\Pi$; the same argument gives the other diagonal corner. The corner $\Pi\mathbb{B}f$ is a module over $\Pi\mathbb{B}\Pi=\mathbb{C}\Pi$, hence a complex vector space; it is nonzero, since $\Pi\mathbb{B}f=0$ would give $\Pi\mathbb{B}=\Pi\mathbb{B}\Pi=\mathbb{C}\Pi$ of real dimension two, against $\operatorname{rank}L_\Pi=4$ for the null idempotent $\Pi$; and the real dimension of the two mixed corners together is $8-2-2=4$, so each is one complex line.
+*Proof.* A nonzero idempotent of $\mathbb{B}$ is primitive, so $\tilde Q_{\mathrm{id}}\mathbb{B}\tilde Q_{\mathrm{id}}$ is a division algebra over $\mathbb{C}$ by *Primitive Idempotents and Minimal Left Ideals*, and being finite-dimensional over the algebraically closed field $\mathbb{C}$ it is $\mathbb{C}\tilde Q_{\mathrm{id}}$; the same argument gives the other diagonal corner. The corner $\tilde Q_{\mathrm{id}}\mathbb{B}f$ is a module over $\tilde Q_{\mathrm{id}}\mathbb{B}\tilde Q_{\mathrm{id}}=\mathbb{C}\tilde Q_{\mathrm{id}}$, hence a complex vector space; it is nonzero, since $\tilde Q_{\mathrm{id}}\mathbb{B}f=0$ would give $\tilde Q_{\mathrm{id}}\mathbb{B}=\tilde Q_{\mathrm{id}}\mathbb{B}\tilde Q_{\mathrm{id}}=\mathbb{C}\tilde Q_{\mathrm{id}}$ of real dimension two, against $\operatorname{rank}L_{\tilde Q_{\mathrm{id}}}=4$ for the null idempotent $\tilde Q_{\mathrm{id}}$; and the real dimension of the two mixed corners together is $8-2-2=4$, so each is one complex line.
 
 **Remark (how far the word coordinates reaches).** The four numbers are the components in the four lines, they are what the title of the article calls Peirce coordinates, and **they are never written as an array and never multiplied as one**: the product of two elements is read from the Peirce rule, which sends a product of corner elements to the corner named by the two indices, and everything below is stated in the algebra. **No pair of idempotents is preferred**, by *Special Element and Peirce Conventions*, and the one idempotent used in an example is declared where it is used.
 
 ### The Image and the Kernel on Each Half
 
-**Theorem (the idempotent half).** Let $\sigma=2\sigma_t\Pi$ with $\sigma_t\neq0$ and $\Pi$ a nonzero idempotent. Then
+**Theorem (the idempotent half).** Let $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$ with $\sigma_t\neq0$ and $\tilde Q_{\mathrm{id}}$ a nonzero idempotent. Then
 
 $$
-\operatorname{im}L_\sigma=2\sigma_t\,\Pi\mathbb{B},\qquad \ker L_\sigma=f\mathbb{B},\qquad \mathbb{B}=\operatorname{im}L_\sigma\oplus\ker L_\sigma ,
+\operatorname{im}L_\sigma=2\sigma_t\,\tilde Q_{\mathrm{id}}\mathbb{B},\qquad \ker L_\sigma=f\mathbb{B},\qquad \mathbb{B}=\operatorname{im}L_\sigma\oplus\ker L_\sigma ,
 $$
 
-both summands of real dimension four, and $L_\sigma/(2\sigma_t)$ is the idempotent operator $L_\Pi$.
+both summands of real dimension four, and $L_\sigma/(2\sigma_t)$ is the idempotent operator $L_{\tilde Q_{\mathrm{id}}}$.
 
-*Proof.* $\sigma X=2\sigma_t\Pi X$ gives the image, and $\Pi X=0$ is equivalent to $X=fX$, which gives the kernel. The two are complementary because $X=\Pi X+fX$ and the two terms lie in the two subspaces; the dimensions are four each by the quoted rank. Finally $L_\Pi^{2}=L_{\Pi^{2}}=L_\Pi$.
+*Proof.* $\sigma X=2\sigma_t\tilde Q_{\mathrm{id}} X$ gives the image, and $\tilde Q_{\mathrm{id}} X=0$ is equivalent to $X=fX$, which gives the kernel. The two are complementary because $X=\tilde Q_{\mathrm{id}} X+fX$ and the two terms lie in the two subspaces; the dimensions are four each by the quoted rank. Finally $L_{\tilde Q_{\mathrm{id}}}^{2}=L_{\tilde Q_{\mathrm{id}}^{2}}=L_{\tilde Q_{\mathrm{id}}}$.
 
 **Theorem (the nilpotent half).** Let $\sigma\neq0$ with $\sigma^{2}=0$. Then
 
@@ -137,11 +137,11 @@ $$
 N(Q)=\lvert q_0\rvert^{2}-\lvert q_1\rvert^{2}+2i\langle q_0,q_1\rangle ,
 $$
 
-so $Q$ is null exactly when $\lvert q_0\rvert=\lvert q_1\rvert$ and $\langle q_0,q_1\rangle=0$; and every nonzero null element has the form $Q=q_0(e_t+ir)$ with $r$ a real pure unit, that is $Q=2q_0\Pi_r$ with $\Pi_r=\tfrac12(e_t+ir)$ an idempotent.
+so $Q$ is null exactly when $\lvert q_0\rvert=\lvert q_1\rvert$ and $\langle q_0,q_1\rangle=0$; and every nonzero null element has the form $Q=q_0(e_t+ir)$ with $r$ a real pure unit, that is $Q=2q_0\tilde Q_{\mathrm{id},r}$ with $\tilde Q_{\mathrm{id},r}=\tfrac12(e_t+ir)$ an idempotent.
 
 *Proof.* Expanding $N(Q)=\sum_\mu(a_\mu+ib_\mu)^{2}$ gives the two parts as stated. If $q_0\neq0$ the two conditions give that $r=q_0^{-1}q_1$ is real, pure and of unit norm; and $q_0=0$ forces $q_1=0$. Finally $(e_t+ir)^{2}=e_t+2ir-r^{2}=2(e_t+ir)$, since $r^{2}=-e_t$.
 
-**Remark (the dimension, and the one thing the reading does not say).** The parameters are four in $q_0$ and two in $r$, so the null set has **real dimension six in eight**, the codimension two of *The Fourier Transform and the Symbol of a Differential Operator*. **The reading is a factorisation and not a product decomposition**: $q_0$ and $r$ do not commute in general, and $Q=2q_0\Pi_r$ is a left multiple of an idempotent, not a scalar multiple of one.
+**Remark (the dimension, and the one thing the reading does not say).** The parameters are four in $q_0$ and two in $r$, so the null set has **real dimension six in eight**, the codimension two of *The Fourier Transform and the Symbol of a Differential Operator*. **The reading is a factorisation and not a product decomposition**: $q_0$ and $r$ do not commute in general, and $Q=2q_0\tilde Q_{\mathrm{id},r}$ is a left multiple of an idempotent, not a scalar multiple of one.
 ## Inversion in the Algebra
 
 ### The Inverse Is the Conjugate Over the Norm
@@ -178,19 +178,19 @@ with $\sigma^{+}$ the Moore–Penrose inverse of §*The Moore–Penrose Inverse*
 
 **Definition (the coefficient norm).** For $X\in\mathbb{B}$ put $\lVert X\rVert^{2}=\sum_\mu\lvert X_\mu\rvert^{2}$, the sum of the eight second powers of the moduli, and write $X^{*}=\overline{\tilde X}$ for the star, quaternion conjugation followed by complex conjugation.
 
-**Theorem (a null symbol carries an Hermitian idempotent).** Let $\sigma\neq0$ with $N(\sigma)=0$, written $\sigma=2q_0\Pi_r$ as in §*The Two-Quaternion Form, and the Dimension of the Set*, and put $s=q_0r\tilde q_0/\lvert q_0\rvert^{2}$. Then $s$ is a real pure unit, $\Pi_\sigma=\tfrac12(e_t+is)$ is an Hermitian idempotent, and
+**Theorem (a null symbol carries an Hermitian idempotent).** Let $\sigma\neq0$ with $N(\sigma)=0$, written $\sigma=2q_0\tilde Q_{\mathrm{id},r}$ as in §*The Two-Quaternion Form, and the Dimension of the Set*, and put $s=q_0r\tilde q_0/\lvert q_0\rvert^{2}$. Then $s$ is a real pure unit, $\tilde Q_{\mathrm{id},\sigma}=\tfrac12(e_t+is)$ is an Hermitian idempotent, and
 
 $$
-\sigma\sigma^{*}=2\lVert\sigma\rVert^{2}\Pi_\sigma,\qquad \Pi_\sigma\sigma=\sigma,\qquad \operatorname{im}L_{\Pi_\sigma}=\operatorname{im}L_\sigma .
+\sigma\sigma^{*}=2\lVert\sigma\rVert^{2}\tilde Q_{\mathrm{id},\sigma},\qquad \tilde Q_{\mathrm{id},\sigma}\sigma=\sigma,\qquad \operatorname{im}L_{\tilde Q_{\mathrm{id},\sigma}}=\operatorname{im}L_\sigma .
 $$
 
-*Proof.* The element $s$ is the conjugate of the pure unit $r$ by the unit $q_0/\lvert q_0\rvert$, so it is a real pure unit; hence $(e_t+is)^{2}=2(e_t+is)$ and $\Pi_\sigma$ is an idempotent, and it is Hermitian because $i^{*}=-i$ and $s^{*}=-s$ give $\Pi_\sigma^{*}=\Pi_\sigma$. For the product, $\sigma^{*}=\tilde q_0+ir\tilde q_0$, since the conjugate reverses the order and $r$ is real; then
+*Proof.* The element $s$ is the conjugate of the pure unit $r$ by the unit $q_0/\lvert q_0\rvert$, so it is a real pure unit; hence $(e_t+is)^{2}=2(e_t+is)$ and $\tilde Q_{\mathrm{id},\sigma}$ is an idempotent, and it is Hermitian because $i^{*}=-i$ and $s^{*}=-s$ give $\tilde Q_{\mathrm{id},\sigma}^{*}=\tilde Q_{\mathrm{id},\sigma}$. For the product, $\sigma^{*}=\tilde q_0+ir\tilde q_0$, since the conjugate reverses the order and $r$ is real; then
 
 $$
-\sigma\sigma^{*}=2\lvert q_0\rvert^{2}+2iq_0r\tilde q_0=2\lvert q_0\rvert^{2}(e_t+is)=4\lvert q_0\rvert^{2}\Pi_\sigma ,
+\sigma\sigma^{*}=2\lvert q_0\rvert^{2}+2iq_0r\tilde q_0=2\lvert q_0\rvert^{2}(e_t+is)=4\lvert q_0\rvert^{2}\tilde Q_{\mathrm{id},\sigma} ,
 $$
 
-and $\lVert\sigma\rVert^{2}=\lvert q_0\rvert^{2}+\lvert q_1\rvert^{2}=2\lvert q_0\rvert^{2}$ gives the first display. Multiplying by $\sigma$ on the right of it and using $\lVert\sigma\rVert^{2}\sigma=2\lvert q_0\rvert^{2}\sigma$ gives $\Pi_\sigma\sigma=\sigma$, and then $\operatorname{im}L_\sigma\subseteq\operatorname{im}L_{\Pi_\sigma}$, with equality of the real dimensions four and four by the quoted rank.
+and $\lVert\sigma\rVert^{2}=\lvert q_0\rvert^{2}+\lvert q_1\rvert^{2}=2\lvert q_0\rvert^{2}$ gives the first display. Multiplying by $\sigma$ on the right of it and using $\lVert\sigma\rVert^{2}\sigma=2\lvert q_0\rvert^{2}\sigma$ gives $\tilde Q_{\mathrm{id},\sigma}\sigma=\sigma$, and then $\operatorname{im}L_\sigma\subseteq\operatorname{im}L_{\tilde Q_{\mathrm{id},\sigma}}$, with equality of the real dimensions four and four by the quoted rank.
 
 **Corollary (the three products that carry the inverse).** With $\sigma$ null and nonzero,
 
@@ -218,7 +218,7 @@ $$
 
 *Proof.* Four equations, each read in the algebra. The first is the corollary above; the second is its star; the third holds because $\sigma\sigma^{*}$ is Hermitian and $2\lVert\sigma\rVert^{2}$ is real; the fourth holds because $(\sigma^{+}\sigma)^{*}=\sigma^{*}\sigma/(2\lVert\sigma\rVert^{2})$ and $\sigma^{*}\sigma$ is Hermitian. **The four hold as identities in $\mathbb{B}$ and not merely on the operator**, since left multiplication is injective.
 
-**Corollary (the two products are the two projections).** On the degenerate set, $\sigma\sigma^{+}=\Pi_\sigma$ is the orthogonal projection onto $\operatorname{im}L_\sigma$, and $\sigma^{+}\sigma$ is the orthogonal projection onto the orthogonal complement of $\ker L_\sigma$.
+**Corollary (the two products are the two projections).** On the degenerate set, $\sigma\sigma^{+}=\tilde Q_{\mathrm{id},\sigma}$ is the orthogonal projection onto $\operatorname{im}L_\sigma$, and $\sigma^{+}\sigma$ is the orthogonal projection onto the orthogonal complement of $\ker L_\sigma$.
 
 *Proof.* The first is the theorem above. For the second, $\sigma^{+}\sigma=\sigma^{*}\sigma/(2\lVert\sigma\rVert^{2})$ is Hermitian and idempotent by the same two computations, and its kernel is $\ker L_\sigma$.
 
@@ -228,9 +228,9 @@ $$
 
 **Definition (the Drazin inverse).** For $T$ with index $k$, the least $k$ with $\operatorname{rank}T^{k+1}=\operatorname{rank}T^{k}$, the **Drazin inverse** $T^{D}$ is the unique map commuting with $T$ with $T^{D}TT^{D}=T^{D}$ and $T^{k+1}T^{D}=T^{k}$.
 
-**Theorem (the Drazin inverse on the two halves).** On the idempotent half, with $\sigma=c\Pi$, $\Pi^{2}=\Pi$ and $c\neq0$, $\sigma^{D}=\Pi/c$, of index one. On the nilpotent half $\sigma^{D}=0$, of index two.
+**Theorem (the Drazin inverse on the two halves).** On the idempotent half, with $\sigma=c\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $c\neq0$, $\sigma^{D}=\tilde Q_{\mathrm{id}}/c$, of index one. On the nilpotent half $\sigma^{D}=0$, of index two.
 
-*Proof.* For the first, $\sigma^{2}\sigma^{D}=c^{2}\Pi\cdot\Pi/c=c\Pi=\sigma$, so the index is one and the defining equations hold with $\sigma^{D}$ commuting with $\sigma$. For the second, $\sigma^{2}=0$ gives index two, since $\operatorname{rank}L_{\sigma}=4$ and $\operatorname{rank}L_{\sigma}^{2}=0$; the element $\sigma^{D}=0$ satisfies the three equations at $k=2$, and uniqueness of the Drazin inverse gives the claim.
+*Proof.* For the first, $\sigma^{2}\sigma^{D}=c^{2}\tilde Q_{\mathrm{id}}\cdot\tilde Q_{\mathrm{id}}/c=c\tilde Q_{\mathrm{id}}=\sigma$, so the index is one and the defining equations hold with $\sigma^{D}$ commuting with $\sigma$. For the second, $\sigma^{2}=0$ gives index two, since $\operatorname{rank}L_{\sigma}=4$ and $\operatorname{rank}L_{\sigma}^{2}=0$; the element $\sigma^{D}=0$ satisfies the three equations at $k=2$, and uniqueness of the Drazin inverse gives the claim.
 
 **Remark (which inverse answers which question).** The Moore–Penrose inverse uses the star, so it answers the least-norm question and its multiplier is $\sigma^{*}/2\lVert\sigma\rVert^{2}$, which reflects the frequency whenever the star does. **The Drazin inverse uses only the product, so it answers the algebraic question and its multiplier is again a function of the symbol alone**; the price is that it kills the nilpotent direction. **The star of the symbol at $\zeta$ is the symbol of the operator with starred coefficients at $-\zeta$**, so a Moore–Penrose inversion reflects the argument and a Drazin inversion does not; the choice is a choice of purpose and not a correction of one by the other.
 ## The Exponential on the Degenerate Set
@@ -261,7 +261,7 @@ $$
 
 | Case of the closed form | Condition | Intersection with the null set | Why the closed form misses it |
 |---|---|---|---|
-| $B^{2}\neq0$ | the vector part is not isotropic | $\sigma=2\sigma_t\Pi$, one eigenvalue $0$ | $\exp$ of it has eigenvalues $\exp(2\sigma_t)$ and $1$, neither zero |
+| $B^{2}\neq0$ | the vector part is not isotropic | $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$, one eigenvalue $0$ | $\exp$ of it has eigenvalues $\exp(2\sigma_t)$ and $1$, neither zero |
 | $B^{2}=0$, $\vec S\neq0$ | the vector part is isotropic and nonzero | $\sigma_t=0$, so $\sigma^{2}=0$ | $\exp$ of a nilpotent is unipotent, hence an invertible element |
 | $\vec S=0$ | the element is central | $\sigma=0$ only | the scalar exponential never vanishes |
 
@@ -289,7 +289,7 @@ $$
 N_0^{+}=-\frac{N_0^{*}}{4},\qquad N_0N_0^{+}=\tfrac12\bigl(e_t+i\vec e_z\bigr).
 $$
 
-**Example (the idempotent family).** Let $P(D)=\Pi\Delta$ with $\Pi=\tfrac12(e_t+i\vec e_z)$, an Hermitian idempotent — the frame's unit, and at a state's own axis, the particular spatial direction $\vec u_{\mathrm r}$, the same example with $\Pi=\tfrac12(e_t+i\vec u_{\mathrm r})$, since the argument uses only $\Pi^2=\Pi$ and $\Pi^{*}=\Pi$. Its symbol is $-\lvert\zeta\rvert^{2}\Pi$, null everywhere, and by §*The Moore–Penrose Inverse* the generalised inverse of the element is $\Pi$ itself, so the condition is $\Pi g=g$: **the data must take values in the image of left multiplication by $\Pi$ at every point**. The solution of least norm is $f=-\Delta^{-1}\Pi g$, the ordinary inversion followed by a projection.
+**Example (the idempotent family).** Let $P(D)=\tilde Q_{\mathrm{id}}\Delta$ with $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec e_z)$, an Hermitian idempotent — the frame's unit, and at a state's own axis, the particular spatial direction $\vec u_{\mathrm r}$, the same example with $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u_{\mathrm r})$, since the argument uses only $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$. Its symbol is $-\lvert\zeta\rvert^{2}\tilde Q_{\mathrm{id}}$, null everywhere, and by §*The Moore–Penrose Inverse* the generalised inverse of the element is $\tilde Q_{\mathrm{id}}$ itself, so the condition is $\tilde Q_{\mathrm{id}} g=g$: **the data must take values in the image of left multiplication by $\tilde Q_{\mathrm{id}}$ at every point**. The solution of least norm is $f=-\Delta^{-1}\tilde Q_{\mathrm{id}} g$, the ordinary inversion followed by a projection.
 
 **Remark (the two examples are one computation).** In both the condition is $SS^{+}g=g$, and the two differ only in which four-dimensional subspace the projection selects: **the nilpotent one reaches its subspace through the second power of the element, the idempotent one is already the projection.** That is the same difference as the one between image-equals-kernel and image-complementary-kernel in §*The Image and the Kernel on Each Half*.
 
@@ -333,9 +333,9 @@ When the norm vanishes identically the obstruction is real: the range is proper 
 | $\lVert X\rVert$ | The coefficient norm, the root of the sum of the eight second powers of the moduli |
 | $L_\sigma$ | Left multiplication, $X\mapsto\sigma X$ |
 | $\det L_\sigma$ | The determinant of the regular representation, equal to $\lvert N(\sigma)\rvert^{4}$ |
-| $\Pi$ | A nonzero idempotent, and $f=e_t-\Pi$ its complement |
-| $\Pi_\sigma$ | The Hermitian idempotent carried by a null $\sigma$, $\tfrac12(e_t+is)$ |
-| $\Pi_r$ | The idempotent $\tfrac12(e_t+ir)$ carried by a pure unit $r$ |
+| $\tilde Q_{\mathrm{id}}$ | A nonzero idempotent, and $f=e_t-\tilde Q_{\mathrm{id}}$ its complement |
+| $\tilde Q_{\mathrm{id},\sigma}$ | The Hermitian idempotent carried by a null $\sigma$, $\tfrac12(e_t+is)$ |
+| $\tilde Q_{\mathrm{id},r}$ | The idempotent $\tfrac12(e_t+ir)$ carried by a pure unit $r$ |
 | $s$ | The real pure unit $q_0r\tilde q_0/\lvert q_0\rvert^{2}$ |
 | $q_0,q_1$ | The two real quaternions of $Q=q_0+iq_1$ |
 | $r$ | A real pure unit quaternion, $r^{2}=-e_t$ |

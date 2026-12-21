@@ -14,7 +14,7 @@
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $N(\tilde Q)=\det A$. The centre is $\mathbb{C}\mathrm I_2$; a central element is written $\lambda\mathrm I_2$ with $\lambda=a+ib$ real $a,b$. The predicate is $\det A\neq0$ for Regular and $\det A=0$ for Non-Regular ($N=0$).
 
-**Boundaries.** The subspace and its action are [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html). The dictionary is [The Pauli Representation : Operators](m2c-pauli-representation-operators.html). The zero theory is [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html).
+**Boundaries.** The subspace and its action are [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html). The dictionary is [The Pauli Representation : Operators](m2c-pauli-representation-operators.html). The zero theory is [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html).
 
 **Letters.** $\lambda=a+ib$ is the complex coordinate, $B$ the polar form of the determinant, $\Sigma$ a minimal left ideal, $\mathfrak{su}(2)$ the vector part.
 
@@ -123,5 +123,5 @@ The polar form on the centre is $\lambda\mu$, complex-bilinear and nondegenerate
 - [The Spin-Zero Centre Subspace and the Regular Split](the-spin-zero-centre-subspace-and-the-regular-split.html), for the source's account of the two real forms.
 - [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html), for the carrier, the closure and the trivial action.
 - [The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html), for the other predicate on the same space.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for multiplicativity and the null cone.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for multiplicativity and the null cone.
 - [The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html), for the opposite extreme on the spin-half carrier.

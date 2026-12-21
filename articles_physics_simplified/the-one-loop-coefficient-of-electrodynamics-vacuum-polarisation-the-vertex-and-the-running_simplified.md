@@ -11,7 +11,7 @@
 
 $$
 \boxed{\;
-\Pi(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\Sigma(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
 \qquad
 F_2(0)=\alpha_u,
 \qquad
@@ -25,25 +25,25 @@ $$
 
 | diagram | the object | what it corrects |
 |---|---|---|
-| the fermion bubble on the photon line | $\Pi_{\imath\jmath}(k)$ | the photon propagator, hence the charge |
+| the fermion bubble on the photon line | $\Sigma_{\imath\jmath}(k)$ | the photon propagator, hence the charge |
 | the triangle | $\Gamma_\imath(p,p')$ | the vertex, hence the magnetic moment |
 | the fermion self-energy | $\Sigma(p)$ | the fermion propagator, its mass and its field |
 
-Three and not four: the scalar, if kept, adds a bubble and a seagull, but they are the same two objects with different coefficients — the Dirac trace carries four components against the scalar's one, so every scalar coefficient is the fermion's divided by four, exactly and not approximately. Each object has one divergent part pairing with a counterterm: $\Pi_{\imath\jmath}$ with $Z_3$, $\Gamma_\imath$ with $Z_1$, and $\Sigma$ with $Z_2$ and $\delta m$. The Ward identity makes the vertex's divergence equal the self-energy's, so the vertex and the self-energy share one counterterm and the independent constants are two, $Z_3$ for the photon and $Z_2$ for the fermion, with $Z_1=Z_2$. That is why the loop is called a two-constant calculation.
+Three and not four: the scalar, if kept, adds a bubble and a seagull, but they are the same two objects with different coefficients — the Dirac trace carries four components against the scalar's one, so every scalar coefficient is the fermion's divided by four, exactly and not approximately. Each object has one divergent part pairing with a counterterm: $\Sigma_{\imath\jmath}$ with $Z_3$, $\Gamma_\imath$ with $Z_1$, and $\Sigma$ with $Z_2$ and $\delta m$. The Ward identity makes the vertex's divergence equal the self-energy's, so the vertex and the self-energy share one counterterm and the independent constants are two, $Z_3$ for the photon and $Z_2$ for the fermion, with $Z_1=Z_2$. That is why the loop is called a two-constant calculation.
 
 ### 2. The vacuum polarisation
 
 The one-loop photon self-energy is the fermion bubble,
 
 $$
-\Pi_{\imath\jmath}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
+\Sigma_{\imath\jmath}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
 \mathrm{tr}\bigl[\mathbf{g}_\imath S(p)\mathbf{g}_\jmath S(p-k)\bigr],
 $$
 
 and the trace leaves a transverse tensor times a scalar. With $S(p)=i(\mathbf{g}_\imath p_\imath+m)/(p^{2}-m^{2})$ the trace is $4[2p_\imath p_\jmath-p_\imath k_\jmath-p_\jmath k_\imath+g_{\imath\jmath}(m^{2}-p^{2}+p\cdot k)]$, and the $p_\imath p_\jmath$ term carries the divergence while the rest reorganises, after the shift, into the transverse projector times a scalar; the projector is the only rank-two tensor available that vanishes at $k=0$, so no separate cancellation is needed. Combining the denominators with a parameter $x$, shifting $p\mapsto p+xk$ and dropping the odd term leaves one dimension:
 
 $$
-\Pi(k^{2})=\frac{4\pi\alpha_u}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
+\Sigma(k^{2})=\frac{4\pi\alpha_u}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
 \ln\frac{m^{2}}{m^{2}-k^{2}x(1-x)}.
 $$
 
@@ -58,7 +58,7 @@ $$
 The first gives $\frac{2\pi\alpha_u}{3\pi}\ln(k^{2}/m^{2})$ and the second $-\frac{10\pi\alpha_u}{9\pi}$, which is $-\frac53$ times the first coefficient: the $\frac53$ is a weighted logarithm, not a fitted number. The spectral density is positive, so the imaginary part is positive above threshold and the real part grows with $k^{2}$ — screening, the positive $\beta$ sign read as a finite part. Above the pair threshold
 
 $$
-\operatorname{Im}\Pi(k^{2})=\frac{2\pi\alpha_u}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
+\operatorname{Im}\Sigma(k^{2})=\frac{2\pi\alpha_u}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
 \sqrt{1-\frac{4m^{2}}{k^{2}}},\qquad k^{2}>4m^{2},
 $$
 
@@ -117,7 +117,7 @@ the $\beta$ function integrated at one loop, with $\frac{2\alpha_0}{3\pi}$ the p
 ## Five-Sentence Summary
 
 1. The loop has three objects — bubble, triangle, self-energy — but the Ward identity makes the vertex's divergence the self-energy's, leaving two constants $Z_3$ and $Z_2$.
-2. The bubble gives $\Pi(k^{2})=\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$, the $\frac53$ coming from $\int_0^1x(1-x)\ln[x(1-x)]=-\frac{5}{18}$.
+2. The bubble gives $\Sigma(k^{2})=\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$, the $\frac53$ coming from $\int_0^1x(1-x)\ln[x(1-x)]=-\frac{5}{18}$.
 3. The positive spectral density means screening and a charge that grows with scale, with an imaginary part above $2m$ and the Uehling potential below it.
 4. The triangle gives $F_2(0)=\alpha_u=1.1614\times10^{-3}$ and an infrared logarithm that cancels against bremsstrahlung.
 5. The self-energy gives $\gamma_m=3\alpha_u$ proportional to $m$, and the running $\alpha_0/(1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0))$ moves the electron-only value $861.023\to134.47$.

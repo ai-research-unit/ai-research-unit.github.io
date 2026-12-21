@@ -135,7 +135,7 @@ Commutation, and the anticommutation a reader will expect. On $\mathbb{B}$ the b
 **The light basis is a basis of zero divisors.** Take a right-handed triad $(\vec A,\vec B,\vec u)$ with $\vec A\perp\vec B$, $\lvert\vec A\rvert=\lvert\vec B\rvert$, $\vec A\times\vec B=\vec u$, and form
 
 $$
-\vec q=\tfrac12(\vec A+i\vec B),\quad \vec q^{*}=\tfrac12(\vec A-i\vec B),\quad N=\tilde\Pi_{\mathrm{id},+}(\vec u)=\tfrac12(e_t+i\vec u),\quad \bar N=\tilde\Pi_{\mathrm{id},-}(\vec u)=\tfrac12(e_t-i\vec u),
+\vec q=\tfrac12(\vec A+i\vec B),\quad \vec q^{*}=\tfrac12(\vec A-i\vec B),\quad N=\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+i\vec u),\quad \bar N=\tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t-i\vec u),
 $$
 
 with
@@ -168,7 +168,7 @@ Four null elements, two of them idempotents annihilating each other. **In this b
 
 **No root.** A root $\tilde{Ζ}$ with $\tilde{Ζ}^2=e_t$ is an element chosen in the algebra, and it is needed when a Peirce decomposition is wanted. The basis operator needs one element with a stated square and a stated trace, so the choice stops where $u$ is named. A change of root changes the Peirce data and leaves the label of every operator untouched.
 
-**No idempotent.** An idempotent satisfies $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, and it is the algebraic form of a projection, hence of a state preparation. The basis operator satisfies $(-iR_u)^2=\mathrm I$ and is not a projection: it is a sign, and a sign is not a state. The projectors $\tfrac12(\mathrm I\pm iR_u)$ are built from it when a projection is wanted, and they are derived objects.
+**No idempotent.** An idempotent satisfies $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$, and it is the algebraic form of a projection, hence of a state preparation. The basis operator satisfies $(-iR_u)^2=\mathrm I$ and is not a projection: it is a sign, and a sign is not a state. The projectors $\tfrac12(\mathrm I\pm iR_u)$ are built from it when a projection is wanted, and they are derived objects.
 
 No spectrum, and no pair of eigenvalues. The sentence a physicist is likeliest to write is that chirality is the two eigenvalues $+1$ and $-1$. It is true of one chosen basis operator and false of the notion, and the difference is visible in counting: the label has four cases, a spectrum is a list of numbers, and two of the four cases have no spectrum at all. The eigenvalues follow from the basis operator the moment the basis operator is fixed, and they do not tell a reader which slot it sits in. What they do supply is the balance, two of each sign, and that balance is what lets the basis operator be used as a projector once it has been chosen.
 
@@ -213,7 +213,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 

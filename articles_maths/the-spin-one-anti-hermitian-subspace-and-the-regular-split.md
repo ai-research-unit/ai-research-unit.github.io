@@ -10,7 +10,7 @@ The answer is the third of the three possible answers, and it is the one in the 
 
 Two further results are worth stating at the outset. The splitting of the closure into the negative line and the positive triple is orthogonal for the polar form, so the norm of a sum is the sum of the norms of the parts. And the norm is invariant under the conjugation action of the group, so it is constant on the orbits; it is one of the two numbers that label an orbit, and it does not separate the orbits from one another.
 
-The companion article is *The Spin-One Anti-Hermitian Subspace and the Radial Split*, where the second predicate is computed: the degenerate locus there is the extra line, and the carrier is regular away from the origin. The subspace itself is *Introduction to the Spin-One Anti-Hermitian Subspace*. The norm and the predicate are defined in *Relations between the N Norm and the Regular and Radial Strata*.
+The companion article is *The Spin-One Anti-Hermitian Subspace and the Radial Split*, where the second predicate is computed: the degenerate locus there is the extra line, and the carrier is regular away from the origin. The subspace itself is *Introduction to the Spin-One Anti-Hermitian Subspace*. The norm and the predicate are defined in *Introduction to the Four Strata of Regularity and Radiality*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. The pure part is $\mathfrak{k}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, an element of it is written $\vec v$ with $\lvert\vec v\rvert^{2}=v_x^{2}+v_y^{2}+v_z^{2}$, and the star is the Hermitian conjugation.
 
@@ -167,8 +167,8 @@ On the closure the norm is $N(i\lambda+\vec v)=\lvert\vec v\rvert^{2}-\lambda^{2
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier, the closure and the action on it
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the other predicate on the same space
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the norm, its multiplicativity and its zero locus
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the definitions of the two predicates and the four strata
-- [The Regular stratum](the-regular-stratum.html), for the open set on which the norm does not vanish
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the norm, its multiplicativity and its zero locus
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the open set on which the norm does not vanish
 - [The Topology of the Zero Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the cone as a union of null lines
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

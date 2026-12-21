@@ -343,7 +343,7 @@ Regular functions form a real vector space, are closed under right multiplicatio
 | $L_A$ | Left multiplications in $\operatorname{End}_\mathbb{R}(A)$, $\dim = m$ |
 | $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[j]/(j^2-1)$ | Split complex numbers, $j^2=+1$; degenerate for $D = \partial/\partial Q_t + j\partial/\partial Q_x$ |
 | $\mathbb{C}_{\mathrm{dln}} = \mathbb{R}[\varepsilon]/(\varepsilon^2)$ | Dual numbers, $\varepsilon^2=0$; degenerate for $D = \partial/\partial Q_t+\varepsilon\partial/\partial Q_x$ |
-| $\Pi_{1,2} = \tfrac12(1\pm j)$, $\zeta_\pm = x_t\pm x_1$ | Idempotents and characteristic coordinates of $\mathbb{C}_{\mathrm{spl}}$ |
+| $\Pi_{\mathrm{id},++} = \tfrac12(1+ j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1- j)$, $\zeta_\pm = x_t\pm x_1$ | Idempotents and characteristic coordinates of $\mathbb{C}_{\mathrm{spl}}$ |
 
 
 ## Further Reading

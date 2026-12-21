@@ -197,7 +197,7 @@ $$
 Hence $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=\tfrac12-4\det\mathsf U_{\mathrm{dir}}\in[\tfrac14,\tfrac{7}{12}]$, with $\tfrac{7}{12}$ at $D$
 and $\tfrac14$ at $E$ — the range the corpus quotes, now derived rather than asserted. Off the hyperplane the
 range widens to $[ \tfrac14,1]$: the maximum $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$ is attained at the rank-one
-directions $\mathsf U_{\mathrm{dir}}=\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})$, whose determinant vanishes and whose trace does not. The
+directions $\mathsf U_{\mathrm{dir}}=\tilde Q_{\mathrm{id}}(\tilde{Ξ})$, whose determinant vanishes and whose trace does not. The
 difference between the two ranges is exactly the difference between the two edges of the bounded cone, and it is
 the subject of the solutions article.
 

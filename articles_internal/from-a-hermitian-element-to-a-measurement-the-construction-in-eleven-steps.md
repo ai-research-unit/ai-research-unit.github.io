@@ -91,9 +91,13 @@ which is every Hermitian $2\times2$ matrix and every Hermitian $2\times2$ matrix
 **Statement.** Every $\tilde H_\Psi\in\mathbb{B}_{\Psi}$ factors through two idempotents of its own axis with real eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$:
 
 $$
-\tilde H_\Psi=\bigl(h_t+\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},1}(\vec u_\Psi)+\bigl(h_t-\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},2}(\vec u_\Psi),
+\tilde H_\Psi=\bigl(h_t+\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)+\bigl(h_t-\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},--}(\vec u_\Psi),
 \qquad
-\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
+\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12\bigl(e_t+ i\vec u\bigr),
+,\qquad 
+\tilde H_\Psi=\bigl(h_t+\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)+\bigl(h_t-\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},--}(\vec u_\Psi),
+\qquad
+\tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12\bigl(e_t- i\vec u\bigr),
 $$
 
 with $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$.
@@ -104,7 +108,7 @@ $$
 (i\vec u)^{2}=i^{2}\vec u^{2}=(-e_t)\bigl(-\lvert\vec u\rvert^{2}e_t\bigr)=+\lvert\vec u\rvert^{2}e_t=+e_t .
 $$
 
-**The element $i\vec u$ is a square root of $+e_t$, not of $-e_t$.** Hence $\tilde\Pi^{2}=\tfrac14(e_t+2i\vec u+(i\vec u)^{2})=\tfrac14(2e_t+2i\vec u)=\tilde\Pi$; the two cross terms cancel, $\tilde\Pi_1\tilde\Pi_2=\tfrac14(e_t-(i\vec u)^{2})=0$; and $\tilde\Pi_1+\tilde\Pi_2=e_t$. Expanding the right-hand side returns $h_te_t+i\vec h_\Psi$. ∎
+**The element $i\vec u$ is a square root of $+e_t$, not of $-e_t$.** Hence $\tilde Q_{\mathrm{id}}^{2}=\tfrac14(e_t+2i\vec u+(i\vec u)^{2})=\tfrac14(2e_t+2i\vec u)=\tilde Q_{\mathrm{id}}$; the two cross terms cancel, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tfrac14(e_t-(i\vec u)^{2})=0$; and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$. Expanding the right-hand side returns $h_te_t+i\vec h_\Psi$. ∎
 
 **The sign in $(i\vec u)^2=+e_t$ is the whole difference between the two sectors.** In $\mathbb{B}_{\Phi}$ the corresponding candidate is $\tfrac12(e_t+\vec u)$ with $\vec u$ a *real* unit vector, and $\vec u^{2}=-\lvert\vec u\rvert^{2}e_t=-e_t$, so
 
@@ -122,17 +126,17 @@ $$
 | --- | --- | --- |
 | $\tilde H_\Psi$ | $1.0\,e_t+0.3i\vec e_x+0.4i\vec e_y$ | $\tilde H_\Psi^{*}=\tilde H_\Psi$ ✓ |
 | eigenvalues | $\eta_+=1.5$, $\eta_-=0.5$ | sum $2=2h_t$ ✓, product $0.75=N$ ✓ |
-| $\tilde\Pi_{\mathrm{id},1}$ | $0.5\,e_t+0.3i\vec e_x+0.4i\vec e_y$ | $\tilde\Pi^{2}=\tilde\Pi$ to $10^{-16}$ ✓ |
-| $\tilde\Pi_{\mathrm{id},2}$ | $0.5\,e_t-0.3i\vec e_x-0.4i\vec e_y$ | $\tilde\Pi_1\tilde\Pi_2=0$ ✓ |
-| reconstruction | $1.5\tilde\Pi_1+0.5\tilde\Pi_2$ | residual $5.6\times10^{-17}$ ✓ |
-| $\mathrm{Sc}\tilde\Pi_{\mathrm{id}}$ | $0.5$ | equal for both, which is what makes the pair a partition of the unit |
-| $N(\tilde\Pi_{\mathrm{id}})$ | $0$ to $10^{-17}$ | **the projector is null** |
+| $\tilde\Pi_{\mathrm{id},++}$ | $0.5\,e_t+0.3i\vec e_x+0.4i\vec e_y$ | $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ to $10^{-16}$ ✓ |
+| $\tilde\Pi_{\mathrm{id},--}$ | $0.5\,e_t-0.3i\vec e_x-0.4i\vec e_y$ | $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ ✓ |
+| reconstruction | $1.5\tilde\Pi_{\mathrm{id},++}+0.5\tilde\Pi_{\mathrm{id},--}$ | residual $5.6\times10^{-17}$ ✓ |
+| $\mathrm{Sc}\tilde Q_{\mathrm{id}}$ | $0.5$ | equal for both, which is what makes the pair a partition of the unit |
+| $N(\tilde Q_{\mathrm{id}})$ | $0$ to $10^{-17}$ | **the projector is null** |
 
-**Two entries of the table are worth naming now and using later.** $\mathrm{Sc}\tilde\Pi=\tfrac12$ makes the resolution of the unit a partition of one; $N(\tilde\Pi)=0$ makes the projector a zero divisor, which is Step 4's "a pure state is a null element".
+**Two entries of the table are worth naming now and using later.** $\mathrm{Sc}\tilde Q_{\mathrm{id}}=\tfrac12$ makes the resolution of the unit a partition of one; $N(\tilde Q_{\mathrm{id}})=0$ makes the projector a zero divisor, which is Step 4's "a pure state is a null element".
 
 ### The projectors are a two-sphere, and that sphere is the state space's boundary
 
-The family $\{\tilde\Pi_{\mathrm{id},1}(\vec u):\lvert\vec u\rvert=1\}$ is indexed by the unit sphere $S^{2}$, with $\tilde\Pi_{\mathrm{id},1}(-\vec u)=\tilde\Pi_{\mathrm{id},2}(\vec u)$, so the *unordered pair* is indexed by $\mathbb{RP}^{2}$ and the ordered pair by $S^{2}$. **The Bloch sphere appears here, before any state is mentioned, as the set of measurement axes.** The mathematics is [The Spectral Theorem: the Hermitian Case and the Sphere of Idempotents](../articles_maths/the-spectral-theorem-the-hermitian-case-and-the-sphere-of-idempotents.html), which proves the same statement for $\mathrm{Herm}(2)$ without the biquaternion letters; the two are the same theorem.
+The family $\{\tilde\Pi_{\mathrm{id},++}(\vec u):\lvert\vec u\rvert=1\}$ is indexed by the unit sphere $S^{2}$, with $\tilde\Pi_{\mathrm{id},++}(-\vec u)=\tilde\Pi_{\mathrm{id},--}(\vec u)$, so the *unordered pair* is indexed by $\mathbb{RP}^{2}$ and the ordered pair by $S^{2}$. **The Bloch sphere appears here, before any state is mentioned, as the set of measurement axes.** The mathematics is [The Spectral Theorem: the Hermitian Case and the Sphere of Idempotents](../articles_maths/the-spectral-theorem-the-hermitian-case-and-the-sphere-of-idempotents.html), which proves the same statement for $\mathrm{Herm}(2)$ without the biquaternion letters; the two are the same theorem.
 
 ## Step 3 — Positivity: Why It Is a Condition on the Pair $(\mathrm{Sc},N)$
 
@@ -223,7 +227,7 @@ The purity is usually written $2\langle\tilde{Ϛ}\rangle_{*}=\tfrac12(1+r^{2})$ 
 
 ### The pure states are the null elements, and this is why the state is a ray
 
-**At $r=1$** the eigenvalues are $1$ and $0$, so $\tilde{Ϛ}_\Psi=\tilde\Pi_{\mathrm{id},1}(\vec u_s)$, an idempotent. Then $N=0$ and $\mathrm{Sc}=\tfrac12$: **the state of maximal information is annihilated by the quaternionic norm while the Hermitian norm is at its maximum**, $\langle\cdot\rangle_{*}=\tfrac12$. Both statements hold because the two forms are different, and confusing them produces the false claim that a pure state is "trivial".
+**At $r=1$** the eigenvalues are $1$ and $0$, so $\tilde{Ϛ}_\Psi=\tilde\Pi_{\mathrm{id},++}(\vec u_s)$, an idempotent. Then $N=0$ and $\mathrm{Sc}=\tfrac12$: **the state of maximal information is annihilated by the quaternionic norm while the Hermitian norm is at its maximum**, $\langle\cdot\rangle_{*}=\tfrac12$. Both statements hold because the two forms are different, and confusing them produces the false claim that a pure state is "trivial".
 
 **$N=0$ means no inverse.** $N$ is the determinant, so a pure state is a zero divisor: there is no element whose product with it returns the unit. **"A state is a ray and not a vector" is the geometric name for that algebra**, and the central phase is what the rank-one map $\xi\mapsto\xi\xi^{*}$ loses.
 
@@ -297,10 +301,10 @@ $$
 
 ### Worked case 7 — a two-outcome measurement
 
-**The projector along the observable's own axis**, $\tilde\Pi_{\mathrm{id},1}(\vec u)=\tfrac12(e_t+i\vec u)$ with $\vec u=(0.6,0.8,0)$:
+**The projector along the observable's own axis**, $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+i\vec u)$ with $\vec u=(0.6,0.8,0)$:
 
 $$
-p_+=\frac{\mathrm{Sc}\bigl(\tilde{Ϛ}\tilde\Pi_{\mathrm{id},1}\bigr)}{\mathrm{Sc}\tilde{Ϛ}}=\tfrac12\bigl(1+\vec u\cdot\vec s_\Psi\bigr)=\tfrac12\bigl(1+0.5\bigr)=0.75,\qquad p_-=0.25,\qquad p_++p_-=1 .
+p_+=\frac{\mathrm{Sc}\bigl(\tilde{Ϛ}\tilde\Pi_{\mathrm{id},++}\bigr)}{\mathrm{Sc}\tilde{Ϛ}}=\tfrac12\bigl(1+\vec u\cdot\vec s_\Psi\bigr)=\tfrac12\bigl(1+0.5\bigr)=0.75,\qquad p_-=0.25,\qquad p_++p_-=1 .
 $$
 
 **The two weights sum to one because the two projectors sum to the unit**, and the pairing is linear in its first slot. **This is an analyser transmission law**, and its content is exhausted by the two numbers.
@@ -590,7 +594,7 @@ $$
 | symbol | meaning |
 | --- | --- |
 | $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ | the observable: four reals, real scalar slot and imaginary vector slots |
-| $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | the spectral projectors, a two-sphere, null and of scalar part $\tfrac12$ |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t- i\vec u)$ | the spectral projectors, a two-sphere, null and of scalar part $\tfrac12$ |
 | $\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$ | the two real eigenvalues; sum $2h_t$, product $N$ |
 | $h_t\ge\lvert\vec h_\Psi\rvert$ | positivity: trace and determinant both non-negative |
 | $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ | the state: the cone at unit weight, $\lvert\vec s_\Psi\rvert\le1$ |

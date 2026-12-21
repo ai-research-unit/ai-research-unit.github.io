@@ -34,18 +34,18 @@ The companion articles are:
 The carrier is a module, and the transform is a map between a module and its dual. At every rung of the ladder the field takes its values in some space $\mathcal M$ over the algebra — the centre for the scalar rungs, the spinor module for the Dirac rung, the four-component complex vector space for the Proca rung, the Hermitian matrices for the matrix rung — and the Lagrangian density is a real function of the field, of its four derivatives and of the position. The conjugate momentum is then not a number but an element of the dual module, defined by the variational derivative
 
 $$
-\Pi=\frac{\delta L}{\delta\left(\partial_{t}X\right)}\in\mathcal M^{*},
+\mathsf{P}=\frac{\delta L}{\delta\left(\partial_{t}X\right)}\in\mathcal M^{*},
 \qquad
-\left\langle\Pi,\delta X\right\rangle=\frac{d}{d\epsilon}L\left[X,\partial_{t}X+\epsilon\,\delta X\right]\Big|_{\epsilon=0},
+\left\langle\mathsf{P},\delta X\right\rangle=\frac{d}{d\epsilon}L\left[X,\partial_{t}X+\epsilon\,\delta X\right]\Big|_{\epsilon=0},
 $$
 
 where $\left\langle\cdot,\cdot\right\rangle$ is the pairing the rung supplies — the Hermitian form for the scalar rungs, the spinor form for the Dirac rung, the weighted sum for the Proca rung, the trace for the matrix rung, exactly the row the dictionary calls *the pairing*. The Legendre transform is the same display at every rung,
 
 $$
-\mathcal H=\left\langle\Pi,\partial_{t}X\right\rangle-L,
+\mathcal H=\left\langle\mathsf{P},\partial_{t}X\right\rangle-L,
 $$
 
-and so is the pair of Hamilton equations, $\partial_{t}X=\delta H/\delta\Pi$ and $\partial_{t}\Pi=-\delta H/\delta X$. What differs between the rungs is not the transform but the **Hessian**,
+and so is the pair of Hamilton equations, $\partial_{t}X=\delta H/\delta\mathsf{P}$ and $\partial_{t}\mathsf{P}=-\delta H/\delta X$. What differs between the rungs is not the transform but the **Hessian**,
 
 $$
 \mathbb H=\frac{\delta^{2}L}{\delta\left(\partial_{t}X\right)\delta\left(\partial_{t}X\right)}:\ \mathcal M\longrightarrow\mathcal M^{*},
@@ -59,22 +59,22 @@ The table records, for each rung, what the Hessian is, whether it is invertible,
 
 | rung | value space $\mathcal M$ | conjugate momentum | Hessian | constraint structure | bracket |
 |---|---|---|---|---|---|
-| Schrödinger | $\mathbb C$ (central) | $i\tilde\Xi^{*}$ | rank zero: the density is first order in the velocity | none; four word momenta vanish identically | the canonical bracket on $(\tilde\Xi,\tilde\Pi_{\mathrm{id}})$ |
+| Schrödinger | $\mathbb C$ (central) | $i\tilde\Xi^{*}$ | rank zero: the density is first order in the velocity | none; four word momenta vanish identically | the canonical bracket on $(\tilde\Xi,\tilde Q_{\mathrm{id}})$ |
 | Klein–Gordon | $\mathbb C$ (central) | $\pi=\left(\partial\xi/\partial r'_{t}\right)^{*}$ | the identity: regular | none | the field Poisson bracket |
 | Dirac | the spinor module | the first-order bilinear; $\pi-i\tilde\Xi^{\dagger}\approx0$ | rank zero: first order throughout | eight second-class, four degrees of freedom | the Dirac bracket, then the anticommutator |
 | Proca | the complex vector part | $\pi_{0}=0$; $\pi_{\imath}=-F_{0\imath}^{*}$ | rank three of four | two second-class, three degrees of freedom | the Dirac bracket |
-| $\mathrm{SU}(4)$ | Hermitian $4\times4$ and the connection | $\Pi=\left(D_{t}\Xi\right)^{\dagger}$; the connection's momenta constrained | regular on the sixteen matter directions, singular on the fifteen connection directions | fifteen first-class Gauss laws, fifteen degrees of freedom | the bracket with the trace pairing, projected by the Gauss laws |
+| $\mathrm{SU}(4)$ | Hermitian $4\times4$ and the connection | $\mathsf{P}=\left(D_{t}\Xi\right)^{\dagger}$; the connection's momenta constrained | regular on the sixteen matter directions, singular on the fifteen connection directions | fifteen first-class Gauss laws, fifteen degrees of freedom | the bracket with the trace pairing, projected by the Gauss laws |
 
 Read the table by column and the four failures are four different things, and only one of them is a gauge symmetry. The Schrödinger rung's vanishing Hessian is a *first-order* action: the density is a coordinate and its conjugate is fixed by the action rather than by a constraint, and the Legendre transform is carried by the kinetic matrix instead of the second variation — which is why the Schrödinger articles speak of a kinetic metric and not of a mass matrix. The Dirac rung's vanishing Hessian is also first order, and there the consequence is a genuine constraint pair, because the spinor's conjugate is not free to be eliminated: the four components carry eight real second-class conditions. The Proca rung's rank-three Hessian is a constraint of the same second-class kind, and its two conditions are the primary $\pi_{0}=0$ and the Gauss law, which is why the Proca fluid's Euler equation is two of the frame's components and not all four. The connection's rank-three Hessian is the one first-class failure: its kernel is the gauge orbit, the Gauss laws generate the gauge transformations, and no gauge-invariant quantity depends on the eliminated direction. A reader who treats all four as "the Legendre transform is singular" has the right formal statement and the wrong physics, and the table is the four-way split.
 
 ### The Bracket Without a Carrier
 
-The canonical bracket is the inverse of the Hessian read as a bivector on the phase space. For a module-valued field the phase space is the space of pairs $(X,\Pi)$ with $\Pi\in\mathcal M^{*}$, and the bracket of two functionals is
+The canonical bracket is the inverse of the Hessian read as a bivector on the phase space. For a module-valued field the phase space is the space of pairs $(X,\mathsf{P})$ with $\mathsf{P}\in\mathcal M^{*}$, and the bracket of two functionals is
 
 $$
 \{A,B\}=\int d^{3}r\left(
-\left\langle\frac{\delta A}{\delta X},\frac{\delta B}{\delta\Pi}\right\rangle
--\left\langle\frac{\delta A}{\delta\Pi},\frac{\delta B}{\delta X}\right\rangle
+\left\langle\frac{\delta A}{\delta X},\frac{\delta B}{\delta\mathsf{P}}\right\rangle
+-\left\langle\frac{\delta A}{\delta\mathsf{P}},\frac{\delta B}{\delta X}\right\rangle
 \right),
 $$
 
@@ -180,10 +180,10 @@ time-independent, the statement that the flux of the companion stress–energy a
 The field is central-valued, $\tilde{Ξ}=\xi e_t$, and its conjugate momentum is central-valued for the same reason: the momentum field is obtained from the field by a central operation, so it lives in the centre. Writing
 
 $$
-\tilde\Pi_{\mathrm{id}}=\pi e_t\in\mathbb{B}_{C},
+\tilde Q_{\mathrm{id}}=\pi e_t\in\mathbb{B}_{C},
 $$
 
-the pair $(\tilde{Ξ},\tilde\Pi_{\mathrm{id}})$ is the field-theoretic analogue of the pair $(\tilde q,\tilde p)$ of the finite-dimensional article, with one difference that is worth stating: $\tilde q$ was a real quaternion in $\mathbb{B}_{H}$ and $\tilde p$ its conjugate momentum in the same subspace, while $\tilde{Ξ}$ and $\tilde\Pi_{\mathrm{id}}$ are central, in $\mathbb{B}_{C}$. The value space is smaller because the spin of the field is zero. A field that carried a spinor index would take its values in the spinor module, and its conjugate momentum would carry the same index; the central scalar is the case in which the index is absent, and in that case the momentum field is a second complex number at each point rather than a second biquaternion.
+the pair $(\tilde{Ξ},\tilde Q_{\mathrm{id}})$ is the field-theoretic analogue of the pair $(\tilde q,\tilde p)$ of the finite-dimensional article, with one difference that is worth stating: $\tilde q$ was a real quaternion in $\mathbb{B}_{H}$ and $\tilde p$ its conjugate momentum in the same subspace, while $\tilde{Ξ}$ and $\tilde Q_{\mathrm{id}}$ are central, in $\mathbb{B}_{C}$. The value space is smaller because the spin of the field is zero. A field that carried a spinor index would take its values in the spinor module, and its conjugate momentum would carry the same index; the central scalar is the case in which the index is absent, and in that case the momentum field is a second complex number at each point rather than a second biquaternion.
 
 ### The Hamiltonian Density as a Hermitian Bilinear
 
@@ -212,7 +212,7 @@ The static limit makes the arrangement visible. For a time-independent field the
 
 ### The Brackets in the Algebra
 
-The canonical bracket is read in the algebra as the scalar part of a pairing. Since $\xi$ and $\pi$ are the coefficients of central elements, the bracket of the algebra's central directions is the bracket of the two complex numbers, and the field bracket above is its integral over space. The biquaternion content of the brackets is therefore not a new bracket but the **sector bookkeeping** of the fields being bracketed: $\tilde{Ξ}\in\mathbb{B}_{C}$ while its gradient is not, and the momentum $\tilde\Pi_{\mathrm{id}}$ is central whereas the momentum of a bivector-valued field would lie in $\mathbb{B}_{\Phi}$ or $\mathbb{B}_{\Psi}$. The scalar field brackets with itself in the centre, and this is the classical face of the fact, recorded by the quantization article, that the scalar field's canonical structure is taken over from the classical theory without modification.
+The canonical bracket is read in the algebra as the scalar part of a pairing. Since $\xi$ and $\pi$ are the coefficients of central elements, the bracket of the algebra's central directions is the bracket of the two complex numbers, and the field bracket above is its integral over space. The biquaternion content of the brackets is therefore not a new bracket but the **sector bookkeeping** of the fields being bracketed: $\tilde{Ξ}\in\mathbb{B}_{C}$ while its gradient is not, and the momentum $\tilde Q_{\mathrm{id}}$ is central whereas the momentum of a bivector-valued field would lie in $\mathbb{B}_{\Phi}$ or $\mathbb{B}_{\Psi}$. The scalar field brackets with itself in the centre, and this is the classical face of the fact, recorded by the quantization article, that the scalar field's canonical structure is taken over from the classical theory without modification.
 
 ## The Other Four Columns
 
@@ -284,13 +284,13 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\mathsf{P}_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\mathsf{P}_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\mathsf{P}_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\mathsf{P}_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\mathsf{P}_{\mathrm{nil},+-}^{2}=0,\quad \vec\mathsf{P}_{\mathrm{nil},-+}^{2}=0$ and $\vec\mathsf{P}_{\mathrm{nil},+-}\vec\mathsf{P}_{\mathrm{nil},-+}=\tilde\mathsf{P}_{\mathrm{id},++},\quad \vec\mathsf{P}_{\mathrm{nil},-+}\vec\mathsf{P}_{\mathrm{nil},+-}=\tilde\mathsf{P}_{\mathrm{id},--}$, and $\{\vec\mathsf{P}_{\mathrm{nil},+-},\vec\mathsf{P}_{\mathrm{nil},-+}\}=\tilde\mathsf{P}_{\mathrm{id},++}+\tilde\mathsf{P}_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\mathsf{P}_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\mathsf{P}_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\mathsf{P}_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
-**The generic statement.** A field takes its values in a module $\mathcal M$ over the algebra; its conjugate momentum is an element of the dual module defined by the variational derivative against the rung's pairing; the Legendre transform is $\mathcal H=\left\langle\Pi,\partial_{t}X\right\rangle-L$ at every rung; and the transform is regular when the Hessian $\mathbb H:\mathcal M\to\mathcal M^{*}$ is an isomorphism. The five columns are read off one table: the Klein–Gordon column is the regular one, the Schrödinger and Dirac columns are first order with a vanishing Hessian, the Proca column is rank three of four, and the connection columns are singular exactly on the gauge directions. Where the Hessian is singular the bracket is the Dirac bracket, and the constraint count is the kernel's dimension — the Dirac–Bergmann table, not a separate bookkeeping.
+**The generic statement.** A field takes its values in a module $\mathcal M$ over the algebra; its conjugate momentum is an element of the dual module defined by the variational derivative against the rung's pairing; the Legendre transform is $\mathcal H=\left\langle\mathsf{P},\partial_{t}X\right\rangle-L$ at every rung; and the transform is regular when the Hessian $\mathbb H:\mathcal M\to\mathcal M^{*}$ is an isomorphism. The five columns are read off one table: the Klein–Gordon column is the regular one, the Schrödinger and Dirac columns are first order with a vanishing Hessian, the Proca column is rank three of four, and the connection columns are singular exactly on the gauge directions. Where the Hessian is singular the bracket is the Dirac bracket, and the constraint count is the kernel's dimension — the Dirac–Bergmann table, not a separate bookkeeping.
 
 The Klein–Gordon column is built from three objects.
 
@@ -307,13 +307,13 @@ The formalism is the instantaneous one. The covariant formalism treats the four 
 | Symbol | Meaning |
 |---|---|
 | $\mathcal M$, $\mathcal M^{*}$ | the value space of a field and its dual, the rung's pairing understood (the dictionary's columns) |
-| $\Pi=\delta L/\delta\left(\partial_{t}X\right)$ | the conjugate momentum as an element of the dual module; a number only where the pairing is the standard one |
+| $\mathsf{P}=\delta L/\delta\left(\partial_{t}X\right)$ | the conjugate momentum as an element of the dual module; a number only where the pairing is the standard one |
 | $\mathbb H=\delta^{2}L/\delta\left(\partial_{t}X\right)^{2}$ | the Hessian; the transform is regular when it is an isomorphism, and its kernel is the constraint count |
 | $\tilde{Ξ}=\xi\,e_t$ | The central scalar field, $\xi:\mathbb{R}^{1,3}\to\mathbb{C}$, $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\in\mathbb{B}_{\Phi}$ |
 | $\mathcal{L}=\lvert\partial\xi/\partial r'_t\rvert^2-\lvert\vec\nabla_\Phi\xi\rvert^2-4\pi^{2}\nu_m^{2}\lvert\xi\rvert^2$ | The Lagrangian density, the sign fixed by *Noether's Theorem in Biquaternionic Form* |
 | $1/(2\pi\nu_m)$ | The length of one radian of the mass phase, $\frac{1}{2\pi\nu_m}$, the range of the force; its reciprocal $2\pi\nu_m=m_0$ is the angular mass wave number, the mass parameter of the Klein–Gordon equation |
 | $\pi=\partial\mathcal{L}/\partial\left(\partial\xi/\partial r'_t\right)=\left(\partial\xi/\partial r'_t\right)^{\,*}$ | The conjugate momentum field, and $\pi^\dagger=\partial\xi/\partial r'_t$ its conjugate |
-| $\tilde\Pi_{\mathrm{id}}=\pi\,e_t\in\mathbb{B}_{C}$ | The conjugate momentum field as a central biquaternion |
+| $\tilde Q_{\mathrm{id}}=\pi\,e_t\in\mathbb{B}_{C}$ | The conjugate momentum field as a central biquaternion |
 | $\mathcal{H}=\pi\partial\xi/\partial r'_t+\pi^\dagger\left(\partial\xi/\partial r'_t\right)^{\,*}-\mathcal{L}$ | The Hamiltonian density; it is $\lvert\partial\xi/\partial r'_t\rvert^2+\lvert\vec\nabla_\Phi\xi\rvert^2+4\pi^{2}\nu_m^{2}\lvert\xi\rvert^2$ and equals the energy density $T_{00}$ |
 | $H=\int\mathcal{H}\,d^3r$ | The total Hamiltonian |
 | $\mathcal{H}=\mathrm{Sc}[(\tilde\nabla_\Phi\tilde{Ξ})^{*}(\tilde\nabla_\Phi\tilde{Ξ})]+4\pi^{2}\nu_m^{2}\mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}]$ | The Hamiltonian density as the sum of two Hermitian forms |

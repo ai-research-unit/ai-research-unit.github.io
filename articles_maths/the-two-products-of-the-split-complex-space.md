@@ -54,13 +54,13 @@ The second rule is the conjugation of the scalar and it is the reason the produc
 
 ### The Idempotent Coordinates: the Second Product Componentwise
 
-In the idempotent coordinates $Q_{\mathrm{id},\pm}=q\pm q'$ the two products are diagonal, and the second one exchanges the index:
+In the idempotent coordinates $Q_{\pm}=q\pm q'$ the two products are diagonal, and the second one exchanges the index:
 
 $$
 (AC)_\pm=A_\pm C_\pm, \qquad (A\bar C)_\pm=A_\pm C_\mp .
 $$
 
-**Proof.** $A=A_+\Pi_++A_-\Pi_-$ and $\bar C=C_-\Pi_++C_+\Pi_-$, since $\overline{\Pi_\pm}=\Pi_\mp$, and the idempotents are orthogonal and absorb: multiplying componentwise gives the two formulas.
+**Proof.** $A=A_+\Pi_{\mathrm{id},++}+A_-\Pi_{\mathrm{id},--}$ and $\bar C=C_-\Pi_{\mathrm{id},++}+C_+\Pi_{\mathrm{id},--}$, since $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--},\quad \overline{\Pi_{\mathrm{id},--}}=\Pi_{\mathrm{id},++}$, and the idempotents are orthogonal and absorb: multiplying componentwise gives the two formulas.
 
 This is the structural fact of the split case. The plain product is the pair of the two real multiplications, and the sesquilinear product is the same pair with the components crossed. Both are diagonal in the idempotent basis, and no real basis diagonalises the multiplication of $\mathbb{C}$.
 

@@ -10,8 +10,8 @@
 ### 1. Two structures become one
 
 $$
-\Pi_{\imath\jmath,ab}(q)=\delta_{ab}\left[\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Pi(q^{2})+q_{\imath}q_{\jmath}\Pi_{\text{long}}(q^{2})\right],
-\qquad q_\imath\Pi_{\imath\jmath}=0\;\Longrightarrow\;\Pi_{\text{long}}=0 .
+\Sigma_{\imath\jmath,ab}(q)=\delta_{ab}\left[\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Sigma(q^{2})+q_{\imath}q_{\jmath}\Sigma_{\text{long}}(q^{2})\right],
+\qquad q_\imath\Sigma_{\imath\jmath}=0\;\Longrightarrow\;\Sigma_{\text{long}}=0 .
 $$
 
 Two Lorentz structures and one colour structure — the Killing form, by simplicity — would allow several functions; the Slavnov–Taylor identity leaves one. A longitudinal piece would be a gauge-field mass, so transversality is the statement that the mass stays zero, and a regulator that breaks the symmetry breaks it.
@@ -48,7 +48,7 @@ $\pi_{3g}+\pi_{\text{seagull}}+\pi_{\text{ghost}}$ depends on the scheme and on 
 
 ## Five-Sentence Summary
 
-1. Lorentz and colour invariance allow two structures, and the Slavnov–Taylor identity kills one, leaving a single function $\Pi(q^2)$.
+1. Lorentz and colour invariance allow two structures, and the Slavnov–Taylor identity kills one, leaving a single function $\Sigma(q^2)$.
 2. Four diagrams produce it: three-gluon, seagull, ghost — all weighted by $C_A$ — and matter, weighted by $T_R$.
 3. The seagull is a scaleless tadpole, zero in dimensional regularisation and nonzero in a cutoff, required by the Ward identity in both.
 4. The ghost is a complex adjoint scalar of fermionic statistics with a one-momentum vertex, so it adds $+\frac16C_A$ where a real scalar would subtract $-\frac16C_A$ — half a scalar, sign reversed.

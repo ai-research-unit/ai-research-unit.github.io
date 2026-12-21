@@ -74,43 +74,48 @@ the algebra's own mass shell read in the four coordinates. The array is a way of
 **The two projectors, from the axis alone.**
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
-\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde\Pi_{\mathrm{id},-}^{2}=\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t .
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+ i\vec u_{\mathrm r}\bigr),\qquad
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t .
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t- i\vec u_{\mathrm r}\bigr),\qquad
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t .
 $$
 
-The two values of §*The Equation in the Algebra* are the images of $\tilde\Pi_{\mathrm{id},\pm}$ under right multiplication: $\tilde X\tilde\Pi_{\mathrm{id},+}$ is one value and $\tilde X\tilde\Pi_{\mathrm{id},-}$ the other. The projectors cost the axis and not the orientation bit.
+The two values of §*The Equation in the Algebra* are the images of $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ under right multiplication: $\tilde X\tilde\Pi_{\mathrm{id},++}$ is one value and $\tilde X\tilde\Pi_{\mathrm{id},--}$ the other. The projectors cost the axis and not the orientation bit.
 
 **The two nilpotents, from the completion.**
 
 $$
-\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),
 $$
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 $$
-\vec\Pi_{\mathrm{nil},+}^{2}=\vec\Pi_{\mathrm{nil},-}^{2}=0,\qquad
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
-\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t .
+\vec\Pi_{\mathrm{nil},+-}^{2}=\vec\Pi_{\mathrm{nil},-+}^{2}=0,\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t .
 $$
 
-These are the four entries of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*, and the anticommutator is their sum, $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$; no display is reprinted and none is checked on a matrix.
+These are the four entries of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*, and the anticommutator is their sum, $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$; no display is reprinted and none is checked on a matrix.
 
-**The ideals, the $2+2$ and the two spaces.** Right multiplication by the projectors cuts the two minimal left ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ of real dimension $4$, and $\mathbb{B}=S_+\oplus S_-$ is the split the corpus calls the $2+2$: the two values are the two summands. The plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space of one value, and the whole algebra as a pair of ideals is the bispinor space. The $2+2$ is a reading of the declared axis in the complex coordinates, not a new structure: the invariant four-corner decomposition, and the diagonal-against-transverse grouping of the corners, are what the axis fixes.
+**The ideals, the $2+2$ and the two spaces.** Right multiplication by the projectors cuts the two minimal left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ of real dimension $4$, and $\mathbb{B}=S_+\oplus S_-$ is the split the corpus calls the $2+2$: the two values are the two summands. The plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space of one value, and the whole algebra as a pair of ideals is the bispinor space. The $2+2$ is a reading of the declared axis in the complex coordinates, not a new structure: the invariant four-corner decomposition, and the diagonal-against-transverse grouping of the corners, are what the axis fixes.
 
-**Creation and annihilation.** On the two-dimensional ideal $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ the pair is the raising and lowering operators of a single mode,
+**Creation and annihilation.** On the two-dimensional ideal $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ the pair is the raising and lowering operators of a single mode,
 
 $$
-\vec\Pi_{\mathrm{nil},-}\,v_0=v_1,\qquad
-\vec\Pi_{\mathrm{nil},+}\,v_1=v_0,\qquad
-\vec\Pi_{\mathrm{nil},+}\,v_0=\vec\Pi_{\mathrm{nil},-}\,v_1=0,
+\vec\Pi_{\mathrm{nil},-+}\,v_0=v_1,\qquad
+\vec\Pi_{\mathrm{nil},+-}\,v_1=v_0,\qquad
+\vec\Pi_{\mathrm{nil},+-}\,v_0=\vec\Pi_{\mathrm{nil},-+}\,v_1=0,
 $$
 
-with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ the projector onto the empty one. The cap at one particle is the nilpotence: no state is doubly filled, and no relabelling extends the ladder inside $\mathbb{B}$. The algebra of the module, with its verification, is §*The Consequences* of *The Particular Spatial Direction*; the physics of the occupied mode is *The Vacuum and the Nilpotent Ladder* and *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*.
+with $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}$ the projector onto the empty one. The cap at one particle is the nilpotence: no state is doubly filled, and no relabelling extends the ladder inside $\mathbb{B}$. The algebra of the module, with its verification, is §*The Consequences* of *The Particular Spatial Direction*; the physics of the occupied mode is *The Vacuum and the Nilpotent Ladder* and *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*.
 
 **What this subsection does not print.** No gamma matrix, no Clifford algebra element and no array of operators. The nilpotents are elements of $\mathbb{B}$, the ladder is their product, and the reading needs no second display.
 
@@ -138,8 +143,8 @@ The Dirac equation in $\mathbb{B}$ is the chiral pair $\tilde\nabla_\Phi\tilde\X
 | $\vec u$ | The axis that fixes the two values, declared once |
 | $\vec u_{\mathrm r}$ | The particular spatial direction of the conditional section |
 | $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ | The ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
-| $\tilde\Pi_{\mathrm{id},\pm}$ | The two projectors of the axis |
-| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | The two nilpotents: annihilation and creation |
+| $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | The two projectors of the axis |
+| $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | The two nilpotents: annihilation and creation |
 
 ## Further Reading
 

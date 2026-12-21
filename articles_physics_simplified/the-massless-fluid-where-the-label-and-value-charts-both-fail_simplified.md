@@ -93,7 +93,7 @@ In fluid words: the fluid does not thin; the frame degrades ($\gamma\propto1/m$,
 
 ### 4. At zero mass the description stops, and what remains is a current
 
-Set $m=0$ and every quantity stops being a value of a fluid: the density, because $\rho_{\mathrm{num}}=0$ at every event and $\gamma$ has no value, so there is no rest volume to divide by; $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ by $1/m$; $\gamma$ and the rest frame; the three-velocity, whose limit is the unit speed with no frame to measure it; the four-factor word by $N=0$; the logarithm and generator ($\ln\varrho\to-\infty$ against a divergent rapidity); the inverse ($\tilde Q^{\natural}/N$ at $N=0$). The amplitude is not driven to zero by a path: it is forced into the kernel of a null symbol, the right ideal $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ (with $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $N(\tilde\Pi_{\mathrm{id}})=0$, Euclidean size $\tfrac12$), every element of which has $N=0$.
+Set $m=0$ and every quantity stops being a value of a fluid: the density, because $\rho_{\mathrm{num}}=0$ at every event and $\gamma$ has no value, so there is no rest volume to divide by; $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ by $1/m$; $\gamma$ and the rest frame; the three-velocity, whose limit is the unit speed with no frame to measure it; the four-factor word by $N=0$; the logarithm and generator ($\ln\varrho\to-\infty$ against a divergent rapidity); the inverse ($\tilde Q^{\natural}/N$ at $N=0$). The amplitude is not driven to zero by a path: it is forced into the kernel of a null symbol, the right ideal $\tilde Q_{\mathrm{id}}\mathbb{B}$ (with $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, $N(\tilde Q_{\mathrm{id}})=0$, Euclidean size $\tfrac12$), every element of which has $N=0$.
 
 What survives is three data, none a density: a unit direction $\vec u$, an intensity $\lvert\alpha\rvert^{2}$, and the sign of the energy —
 
@@ -111,7 +111,7 @@ $$
 N(\tilde\Upsilon_{\Phi})=0,\quad\tilde\Upsilon_{\Phi}=ik e_t+k\vec u\neq0,\quad\operatorname{rank}L_{\tilde\Upsilon_{\Phi}}=4\ \text{of}\ 8,
 $$
 
-and the kernel is $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ (four real parameters, two complex), while the mirror product is untouched: $\tilde\Upsilon_{\Phi}\tilde\Pi_{\mathrm{id},-}=\tilde\Upsilon_{\Phi}$. The wrong chirality is passed through unchanged, a stronger statement than "not in the kernel" — the algebraic form of helicity-momentum locking. At $k=1$ and $k=2.7$ the singular values of $L$ are $\{2,2,2,2,0,0,0,0\}$ and $\{5.4,5.4,5.4,5.4,0,0,0,0\}$, and the mirror product equals the symbol to $0$ exactly.
+and the kernel is $\tilde Q_{\mathrm{id}}\mathbb{B}$ (four real parameters, two complex), while the mirror product is untouched: $\tilde\Upsilon_{\Phi}\tilde\Pi_{\mathrm{id},--}=\tilde\Upsilon_{\Phi}$. The wrong chirality is passed through unchanged, a stronger statement than "not in the kernel" — the algebraic form of helicity-momentum locking. At $k=1$ and $k=2.7$ the singular values of $L$ are $\{2,2,2,2,0,0,0,0\}$ and $\{5.4,5.4,5.4,5.4,0,0,0,0\}$, and the mirror product equals the symbol to $0$ exactly.
 
 A rank drop of four is not a catastrophe, and the residue is a number: the least-squares inverse exists, has rank four, and
 
@@ -135,10 +135,10 @@ The rank is the rung's: at first order the symbol is an algebra element losing f
 ### 6. The value chart at the corner: a wave off the chart everywhere
 
 $$
-\tilde\Xi(X)=\alpha\,\tilde\Pi_{\mathrm{id}}e^{i\theta},\qquad \tilde\Upsilon_{\Phi}\tilde\Pi_{\mathrm{id}}=0,\qquad N(\tilde\Upsilon_{\Phi})=0,\qquad \theta=-2\pi\nu_t't'+2\pi\vec\nu_{\Phi}\cdot\vec X,
+\tilde\Xi(X)=\alpha\,\tilde Q_{\mathrm{id}}e^{i\theta},\qquad \tilde\Upsilon_{\Phi}\tilde Q_{\mathrm{id}}=0,\qquad N(\tilde\Upsilon_{\Phi})=0,\qquad \theta=-2\pi\nu_t't'+2\pi\vec\nu_{\Phi}\cdot\vec X,
 $$
 
-solves the massless first-order equation exactly because the symbol annihilates the amplitude; and $N$ multiplicative with $N(\tilde\Pi_{\mathrm{id}})=0$ gives $N(\tilde\Xi(X))=0$ at every $X$ — the whole world line is off the chart's domain, not a set of events and not a hypersurface. The label chart fails at one point of label space and the value chart fails everywhere in spacetime.
+solves the massless first-order equation exactly because the symbol annihilates the amplitude; and $N$ multiplicative with $N(\tilde Q_{\mathrm{id}})=0$ gives $N(\tilde\Xi(X))=0$ at every $X$ — the whole world line is off the chart's domain, not a set of events and not a hypersurface. The label chart fails at one point of label space and the value chart fails everywhere in spacetime.
 
 | quantity | the null wave |
 |---|---|
@@ -154,12 +154,12 @@ A current with no density: the time component is finite while the proper density
 ### 7. One factorisation, two failures; two waves, not one
 
 $$
-N\bigl(\tilde\Pi_{\mathrm{id}}\tilde B\bigr)=N(\tilde\Pi_{\mathrm{id}})N(\tilde B)=0\quad\text{for every }\tilde B,
+N\bigl(\tilde Q_{\mathrm{id}}\tilde B\bigr)=N(\tilde Q_{\mathrm{id}})N(\tilde B)=0\quad\text{for every }\tilde B,
 $$
 
-so the kernel of the null symbol is contained in the value cone — the set the label chart keeps is a subset of the set the value chart refuses, and the same idempotent names both. Checked on a hundred random right multiples: the largest $\lvert N(\tilde\Pi_{\mathrm{id}}\tilde B)\rvert$ is $4.4\times10^{-16}$, the arithmetic's zero. The kernel is four real dimensional, the value cone six (two real equations on eight coordinates), so the kernel is a four-dimensional slice of the cone and not the cone; the corner is one label crossed with a four-dimensional family of amplitudes.
+so the kernel of the null symbol is contained in the value cone — the set the label chart keeps is a subset of the set the value chart refuses, and the same idempotent names both. Checked on a hundred random right multiples: the largest $\lvert N(\tilde Q_{\mathrm{id}}\tilde B)\rvert$ is $4.4\times10^{-16}$, the arithmetic's zero. The kernel is four real dimensional, the value cone six (two real equations on eight coordinates), so the kernel is a four-dimensional slice of the cone and not the cone; the corner is one label crossed with a four-dimensional family of amplitudes.
 
-"The one-sided wave" needs repair on both halves. A given null label's solutions are a family, not a single wave: the kernel has four real parameters, the amplitudes being $\alpha\tilde\Pi_{\mathrm{id}}\tilde B$ for arbitrary $\tilde B$, with only the scale and phase of $\alpha$ visible here — "one wave" is shorthand for "one label". And the chiralities are two waves at two labels: $\tilde\Upsilon_{\Phi}=k(ie_t+\vec u)$ annihilates $\tfrac12(e_t+i\vec u)$ but passes $\tfrac12(e_t-i\vec u)$ through unchanged, and the mirror label the mirror set — because $2ik\tilde\Pi_{\mathrm{id},-}=k(ie_t+\vec u)=\tilde\Upsilon_{\Phi}$. So the label selects the value and the value does not select the label: one label, one value, one wave, which is helicity-momentum locking as a rank count, and the two are opposite momenta rather than two labels on one direction. "One-sided" also collides with the corpus's meaning (the Dirac chiral pair), so this article says null wave — the wave whose label is null, whose amplitude is null, and whose value is null at every event.
+"The one-sided wave" needs repair on both halves. A given null label's solutions are a family, not a single wave: the kernel has four real parameters, the amplitudes being $\alpha\tilde Q_{\mathrm{id}}\tilde B$ for arbitrary $\tilde B$, with only the scale and phase of $\alpha$ visible here — "one wave" is shorthand for "one label". And the chiralities are two waves at two labels: $\tilde\Upsilon_{\Phi}=k(ie_t+\vec u)$ annihilates $\tfrac12(e_t+i\vec u)$ but passes $\tfrac12(e_t-i\vec u)$ through unchanged, and the mirror label the mirror set — because $2ik\tilde\Pi_{\mathrm{id},--}=k(ie_t+\vec u)=\tilde\Upsilon_{\Phi}$. So the label selects the value and the value does not select the label: one label, one value, one wave, which is helicity-momentum locking as a rank count, and the two are opposite momenta rather than two labels on one direction. "One-sided" also collides with the corpus's meaning (the Dirac chiral pair), so this article says null wave — the wave whose label is null, whose amplitude is null, and whose value is null at every event.
 
 ### 8. What survives in both charts, and the limits of the claim
 
@@ -178,8 +178,8 @@ The value chart leaves $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$, the 
 1. The fluid chart fails on the value cone (codimension two) and the Fourier chart on the pole set (codimension one), and the mass is exactly the spacing between the label cone and the pole set, so at $\nu_m=0$ the two failures coincide.
 2. "Massless" names two families: a momentum whose frame degrades while its speed approaches the unit, and a field whose density is fixed while its quantum layer diverges as $1/m$ — with the Bohm force, a mass-free exception.
 3. At $m=0$ the fluid stops: no word, no logarithm, no inverse, no density, and what remains is a null current carrying a direction, an intensity and an energy sign.
-4. The label chart fails like a projection — rank four of eight, kernel $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, least-squares bound $1/(2\lvert k\rvert)$ — while the value chart fails at every event of the wave.
-5. The containment $N(\tilde\Pi_{\mathrm{id}}\tilde B)=0$ makes the two failures one factorisation, checked to $4.4\times10^{-16}$, and the corner holds a family of waves at one label per value, not one wave.
+4. The label chart fails like a projection — rank four of eight, kernel $\tilde Q_{\mathrm{id}}\mathbb{B}$, least-squares bound $1/(2\lvert k\rvert)$ — while the value chart fails at every event of the wave.
+5. The containment $N(\tilde Q_{\mathrm{id}}\tilde B)=0$ makes the two failures one factorisation, checked to $4.4\times10^{-16}$, and the corner holds a family of waves at one label per value, not one wave.
 
 ## One-Sentence Version
 
@@ -203,6 +203,6 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ are a basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ are a basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

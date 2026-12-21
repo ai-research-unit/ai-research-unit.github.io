@@ -9,7 +9,7 @@
 ## The Load-Bearing Ideas
 
 1. **Five types.** Massive vector, photon, Goldstone, ghost, physical scalar.
-2. **Propagator.** $D_{ij}=P_{ij}/(\Pi-M^2)+\zeta L_{ij}/(\Pi-\zeta M^2)$, with the photon as $M=0$.
+2. **Propagator.** $D_{ij}=P_{ij}/(p^{2}-M^2)+\zeta L_{ij}/(p^{2}-\zeta M^2)$, with the photon as $M=0$.
 3. **Four ghost pairs.** Charged (two), neutral (one), photon (one); masses $\zeta M_W^2$, $\zeta M_Z^2$, $0$.
 4. **Physical count.** $3\times3+2+1=12$.
 5. **One parameter.** $\zeta$ shifts Goldstone/ghost masses and the longitudinal pole, but cancels from physical amplitudes by BRST and Slavnov–Taylor.

@@ -449,7 +449,7 @@ The three carriers. The two predicates cut the algebra into four regions, and th
 | carrier | subspace | $\dim_\mathbb{R}$ | action | weights | spin | region away from the origin |
 | --- | --- | --- | --- | --- | --- | --- |
 | the centre | $\mathbb{C}e_t$ | $2$ | adjoint, trivial | $0$ | $0$ | $\Sigma_{10}$ |
-| the plane | $\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$ | $2$ | left multiplication | $\pm\tfrac12$ | $\tfrac12$ | $\Sigma_{01}$ |
+| the plane | $\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u)$ | $2$ | left multiplication | $\pm\tfrac12$ | $\tfrac12$ | $\Sigma_{01}$ |
 | the triple | $\mathfrak{k}$ | $3$ | adjoint | $\pm1,0$ | $1$ | $\Sigma_{11}$ |
 
 Why the assignment is forced. The centre has $B^{2}=0$ identically, so no point of it can be in a region with $B^{2}\neq0$. The plane has $N=0$ identically, so no point of it can be in a region with $N\neq0$. The triple has both quantities positive at every nonzero point, so it is contained in $\Sigma_{11}$ and in no other. The three assignments follow from the two identities $B^{2}=0$ on the centre and $N=0$ on the plane, and from no further computation.
@@ -524,7 +524,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -572,7 +572,7 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 | $C(\vec u)=\vec u\times$ | the adjoint operator of the generator on the triple |
 | $\varepsilon_+,\varepsilon_-,\varepsilon_0$ | the weight basis, circular and longitudinal |
 | $\tilde S_3=i[\tfrac12\vec u,\ \cdot\ ]$ | the Hermitian weight operator |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ | the idempotents $\tfrac12(e_t\pm i\vec u)$ |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)$ | the idempotents $\tfrac12(e_t\pm i\vec u)$ |
 | $\operatorname{Ad}_U(X)=UXU^{*}$ | the action of a Lorentz rotor of unit norm |
 | $\tilde U_{\mathrm b}$ | a boost rotor, $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ |
 | $\theta_{\mathrm{rot}},\ \theta_{\mathrm{rap}}$ | the rotation angle and the boost rapidity |

@@ -104,7 +104,7 @@ $$
 Ϙ=\tfrac{q_L+q_R}{2}\,e_t+\tfrac{i}{2}\left(q_L-q_R\right)\vec e_z\;\in\;\mathbb{B}_{\Psi} ,
 $$
 
-a derived form: $Ϙ=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two value states at the axis of the previous section. The element $Ϙ$ is Hermitian, and it is central only in the vector-like case $q_L=q_R$, where the action is also a left multiplication. The covariant derivative carries it,
+a derived form: $Ϙ=q_L\tilde\Pi_{\mathrm{id},++}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},--}(\vec e_z)$, the two value states at the axis of the previous section. The element $Ϙ$ is Hermitian, and it is central only in the vector-like case $q_L=q_R$, where the action is also a left multiplication. The covariant derivative carries it,
 
 $$
 D_{\imath}\tilde{Ξ}=\frac{\partial\tilde{Ξ}}{\partial R_{\imath}}+2\pi i A_{\imath}\,\tilde{Ξ}Ϙ .
@@ -293,8 +293,8 @@ What the framework does not supply is everything that makes the proton a proton.
 | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ | The d'Alembertian in the material reading |
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The field, an element of $\mathbb{B}$; $\tilde{Ξ}_{L}$ the value L, $\tilde{Ξ}_{R}$ the value R, at the axis $\vec e_z$ |
 | $\tilde{Ξ}^{\flat}=-\tilde{Ξ}^*$ | The algebra's real structure |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec e_z)$ | The two value states at the axis; $\tilde\Pi_{\mathrm{id},+}$ the L state, $\tilde\Pi_{\mathrm{id},-}$ the R state |
-| $Ϙ=\tfrac{q_L+q_R}{2}e_t+\tfrac{i}{2}(q_L-q_R)\vec e_z=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by it |
+| $\tilde\Pi_{\mathrm{id},++}(\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}(\vec e_z)$ | The two value states at the axis; $\tilde\Pi_{\mathrm{id},++}$ the L state, $\tilde\Pi_{\mathrm{id},--}$ the R state |
+| $Ϙ=\tfrac{q_L+q_R}{2}e_t+\tfrac{i}{2}(q_L-q_R)\vec e_z=q_L\tilde\Pi_{\mathrm{id},++}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},--}(\vec e_z)$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by it |
 | $D_{\imath}\tilde{Ξ}=\partial\tilde{Ξ}/\partial R_{\imath}+2\pi i A_{\imath}\tilde{Ξ}Ϙ$ | Covariant derivative of the chiral charge |
 | $q_L, q_R$ | Chiral couplings (real parameters); a massive field forces $q_L=q_R$ |
 | $Ϙ=q\,e_t$, $q_p=+e$ ($Q_p=+1$) | Vector-like charge element; the proton's value (inserted, not derived) |
@@ -306,7 +306,7 @@ What the framework does not supply is everything that makes the proton a proton.
 | $T_a=\tfrac12 e_a$ | Generators of $\mathfrak{su}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi}$; $T_a^2=-\tfrac14e_t$, values $\pm\tfrac i2$ |
 | $iT_a=\tfrac12 i e_a\in\mathbb{B}_{\Psi}$ | $(iT_a)^2=+\tfrac14e_t$, values $\pm\tfrac12$; neither is the electric charge |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ | Inherited state-pairing reading |
-| $G_N=\sigma\exp(i\theta_{\mathrm{cen}})+\bar\sigma\exp(i\theta_{\mathrm{axi}})$, $\sigma=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm{ls}})$ | Nishijima's two-parameter group of the doubled Lanczos system |
+| $G_N=\sigma\exp(i\theta_{\mathrm{cen}})+\bar\sigma\exp(i\theta_{\mathrm{axi}})$, $\sigma=\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm{ls}})$ | Nishijima's two-parameter group of the doubled Lanczos system |
 | $c=1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 
 ## Further Reading

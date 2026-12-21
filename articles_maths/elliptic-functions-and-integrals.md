@@ -21,7 +21,7 @@ $$
 and the **incomplete** integrals are the same integrands integrated from $0$ to an arbitrary amplitude $\digamma_{\mathrm{map}}$. The integral of the **third kind** is
 
 $$
-\Pi(n, k) = \int_0^{\pi/2} \frac{d\theta}{(1 - n\sin^2\theta)\sqrt{1 - k^2\sin^2\theta}} ,
+\mathcal{E}_3(n, k) = \int_0^{\pi/2} \frac{d\theta}{(1 - n\sin^2\theta)\sqrt{1 - k^2\sin^2\theta}} ,
 $$
 
 with a further parameter $n$; it is the integral that appears in the addition theorems for the incomplete integrals, and it is not used below.

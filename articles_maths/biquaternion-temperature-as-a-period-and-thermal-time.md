@@ -51,13 +51,13 @@ $$
 $$
 These are the **Matsubara frequencies**. In the biquaternion algebra the frequencies are not introduced as an approximation: the spectral expansion of the finite-dimensional correlator is a finite sum of exponentials in $\tau$, and the thermal circle packages the KMS shift.
 
-**Example.** For the two-level Hamiltonian $H=\omega\widetilde\Pi_{\mathrm{id},-}$ of the preceding article, the off-diagonal Euclidean correlator has a single frequency $\omega$:
+**Example.** For the two-level Hamiltonian $H=\omega\widetilde\Pi_{\mathrm{id},--}$ of the preceding article, the off-diagonal Euclidean correlator has a single frequency $\omega$:
 $$
 G_{L^*,L}(\tau)
  =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta e^{\tau H}L^*e^{-\tau H}L\bigr)
  =e^{\tau\omega}p_1,
 $$
-where $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$ is a corner matrix unit and $p_1=1/(1+e^{\beta\omega})$. The shift gives
+where $L\in\widetilde\Pi_{\mathrm{id},++}\mathbb B\widetilde\Pi_{\mathrm{id},--}$ is a corner matrix unit and $p_1=1/(1+e^{\beta\omega})$. The shift gives
 $$
 G_{L^*,L}(\tau+\beta)=e^{\tau\omega}e^{\beta\omega}p_1
  =e^{\tau\omega}p_0
@@ -107,7 +107,7 @@ This is the infinite-temperature limit $\beta\to0$: the Hamiltonian contribution
    e^{isK}=e^{is\beta H}e^{is\ln Z}=e^{i\beta s H},
    $$
    since the scalar $e^{is\ln Z}$ is central and cancels in the conjugation $e^{isK}ae^{-isK}$. Hence $\sigma_s^{\tilde\rho_\beta}=\alpha_{\beta s}$, so thermal time and modular time differ by the factor $\beta$.
-2. **Two-level gap.** For $H=\omega\widetilde\Pi_{\mathrm{id},-}$ and $x=e^{-\beta\omega}$,
+2. **Two-level gap.** For $H=\omega\widetilde\Pi_{\mathrm{id},--}$ and $x=e^{-\beta\omega}$,
    $$
    G_{L^*,L}(0)=p_1=\frac{x}{1+x},
    \qquad

@@ -36,9 +36,9 @@ $$
 \operatorname{tr}(E_{ij}E_{kl})=\delta_{jk}\delta_{il}.
 $$
 
-So the Gram entry of the units $(i,j)$ and $(k,l)$ equals $1$ exactly when $(k,l)=(j,i)$, and the Gram matrix is the permutation matrix $\Pi$ of the map $\tau(i,j)=(j,i)$.
+So the Gram entry of the units $(i,j)$ and $(k,l)$ equals $1$ exactly when $(k,l)=(j,i)$, and the Gram matrix is the permutation matrix $\mathsf{P}$ of the map $\tau(i,j)=(j,i)$.
 
-**The identification was checked in low dimensions.** At $n=2$ and $n=3$ the computed Gram matrix equals $\Pi$ entry for entry. The matrix $\Pi$ has one $1$ in each row and in each column, and $\Pi^{2}=\mathrm{I}$.
+**The identification was checked in low dimensions.** At $n=2$ and $n=3$ the computed Gram matrix equals $\mathsf{P}$ entry for entry. The matrix $\mathsf{P}$ has one $1$ in each row and in each column, and $\mathsf{P}^{2}=\mathrm{I}$.
 
 **The permutation has $n$ fixed points and $n(n-1)/2$ transposed pairs.** The fixed points are the diagonal units $E_{ii}$. The remaining $n(n-1)$ units fall into the pairs $\{(i,j),(j,i)\}$ with $i<j$.
 
@@ -197,8 +197,8 @@ The form $\langle X,Y\rangle=\operatorname{tr}(XY)$ on $M_n(\mathbb{R})$ is symm
 | $E_{ij}$ | the matrix unit, $1$ in the entry $(i,j)$ |
 | $\mathrm{I}$ | the identity matrix |
 | ${}^{\mathsf T}$ | the transpose |
-| $\Pi$ | the Gram matrix of the form in the matrix-unit basis, a permutation matrix |
-| $\tau(i,j)=(j,i)$ | the transposition whose permutation matrix is $\Pi$ |
+| $\mathsf{P}$ | the Gram matrix of the form in the matrix-unit basis, a permutation matrix |
+| $\tau(i,j)=(j,i)$ | the transposition whose permutation matrix is $\mathsf{P}$ |
 | $(p,q)$ | the inertia, $p=n(n+1)/2$ and $q=n(n-1)/2$ |
 | $\operatorname{Sym}_n$, $\operatorname{Skew}_n$ | the positive and negative halves, of dimensions $p$ and $q$ |
 | $\langle X,Y\rangle_{\mathrm{HS}}=\operatorname{tr}(X^{\mathsf T}Y)$ | the Hilbert–Schmidt form |

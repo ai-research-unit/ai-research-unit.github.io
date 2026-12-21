@@ -8,7 +8,7 @@ $$
 N=\langle\tilde Q\rangle_{\natural}\neq0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2\neq0 .
 $$
 
-It is the complement of the union of the two cones, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, and it is the **generic** stratum. The arrangement of the four strata, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. On this stratum the element is apotent; potency in general and the proof of the potency of each stratum are in *The Potencies of the Four Strata*.
+It is the complement of the union of the two cones, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, and it is the **generic** stratum. The arrangement of the four strata, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Introduction to the Four Strata of Regularity and Radiality* and *The Spectrum of a Biquaternion*. On this stratum the element is apotent; potency in general and the proof of the potency of each stratum are in *The Potencies of the Four Strata*.
 
 Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$ and the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$; the product is the plain product. The null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$.
 
@@ -26,25 +26,29 @@ $$
 \Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),\qquad \mathcal N=\{N=0\},\quad \mathcal S=\{B^2=0\}.
 $$
 
-**Theorem (five descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
+**Theorem (seven descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
-(i) $\tilde Q\in\Sigma_{11}$;
+(i) $\tilde Q\in\Sigma_{11}$, the Regular Radial Stratum;
 
-(ii) $\tilde Q$ is invertible and its two eigenvalues are distinct;
+(ii) $\tilde Q$ is regular and radial, that is $N\neq0$ and $B^2\neq0$;
 
-(iii) $\tilde Q$ is invertible and is semisimple with a non-scalar spectrum;
+(iii) $\tilde Q$ is apotent;
 
-(iv) $\tilde Q$ admits a spectral decomposition into two non-trivial idempotents with distinct non-zero coefficients;
+(iv) $\tilde Q$ is invertible and its two eigenvalues are distinct;
 
-(v) $\tilde Q$ is invertible, non-scalar, and admits a Peirce decomposition with idempotents commuting with it.
+(v) $\tilde Q$ is invertible and is semisimple with a non-scalar spectrum;
 
-*Proof.* (i) $\iff$ (ii): $\langle\tilde Q\rangle_{\natural}\neq0$ is the unit condition, and $B^2\neq0$ is the discriminant condition, so the eigenvalues $\lambda_\pm=Q_t\pm\beta$, with $\beta=iB$ and $B^2\neq0$, are distinct; conversely distinct eigenvalues give $B^2\neq0$ and $\langle\tilde Q\rangle_{\natural}=\lambda_+\lambda_-\neq0$ makes the element an invertible element.
+(vi) $\tilde Q$ admits a spectral decomposition into two non-trivial idempotents with distinct non-zero coefficients;
 
-(ii) $\iff$ (iii): in two dimensions a semisimple element with a repeated eigenvalue is a scalar, so semisimplicity with a non-scalar spectrum is the same as two distinct eigenvalues.
+(vii) $\tilde Q$ is invertible, non-scalar, and admits a Peirce decomposition with idempotents commuting with it.
 
-(ii) $\iff$ (iv): with distinct eigenvalues the spectral idempotents $e_\pm$ exist, are non-trivial, and are unique; the coefficients $\lambda_\pm$ are distinct and non-zero because $\langle\tilde Q\rangle_{\natural}=\lambda_+\lambda_-\neq0$. Conversely such a decomposition exhibits two distinct eigenvalues and a non-zero norm.
+*Proof.* (i) $\iff$ (ii): definition of $\Sigma_{11}$. (ii) $\iff$ (iii): by the theorem of *The Potencies of the Four Strata*, §*The Potency of Each Stratum*. (ii) $\iff$ (iv): $\langle\tilde Q\rangle_{\natural}\neq0$ is the unit condition, and $B^2\neq0$ is the discriminant condition, so the eigenvalues $\lambda_\pm=Q_t\pm\beta$, with $\beta=iB$ and $B^2\neq0$, are distinct; conversely distinct eigenvalues give $B^2\neq0$ and $\langle\tilde Q\rangle_{\natural}=\lambda_+\lambda_-\neq0$ makes the element an invertible element.
 
-(i) $\iff$ (v): for a non-scalar element a Peirce decomposition relative to $\tilde Q$ exists exactly when $B^2\neq0$, by the existence theorem of *The Spectrum of a Biquaternion*; invertibility is exactly $\langle\tilde Q\rangle_{\natural}\neq0$. So both conditions together are exactly (i).
+(iv) $\iff$ (v): in two dimensions a semisimple element with a repeated eigenvalue is a scalar, so semisimplicity with a non-scalar spectrum is the same as two distinct eigenvalues.
+
+(iv) $\iff$ (vi): with distinct eigenvalues the spectral idempotents $e_\pm$ exist, are non-trivial, and are unique; the coefficients $\lambda_\pm$ are distinct and non-zero because $\langle\tilde Q\rangle_{\natural}=\lambda_+\lambda_-\neq0$. Conversely such a decomposition exhibits two distinct eigenvalues and a non-zero norm.
+
+(ii) $\iff$ (vii): for a non-scalar element a Peirce decomposition relative to $\tilde Q$ exists exactly when $B^2\neq0$, by the existence theorem of *The Spectrum of a Biquaternion*; invertibility is exactly $\langle\tilde Q\rangle_{\natural}\neq0$. So both conditions together are exactly (ii).
 
 **Corollary (regular semisimple units).** The stratum is the set of regular semisimple elements of the group of invertibles:
 
@@ -132,7 +136,7 @@ $$
 \lambda_\pm\in\mathbb{C}^\times,\quad \lambda_+\neq\lambda_-,\quad \vec{Ζ}^2=e_t,\quad \vec{Ζ}\neq\pm e_t,\ }
 $$
 
-and the parameters are the ordered pair $(\lambda_+,\lambda_-)$ and the non-trivial root $\vec{Ζ}$; the two coefficients multiply the spectral idempotents $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, the same pair written $e_\pm$ in §*The Elements* and constructed in §*The Root, the Idempotents, and the Eigenvalues*. The map is surjective and exactly two-to-one: the only identification is
+and the parameters are the ordered pair $(\lambda_+,\lambda_-)$ and the non-trivial root $\vec{Ζ}$; the two coefficients multiply the spectral idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\vec{Ζ})$, the same pair written $e_\pm$ in §*The Elements* and constructed in §*The Root, the Idempotents, and the Eigenvalues*. The map is surjective and exactly two-to-one: the only identification is
 
 $$
 (\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ}),
@@ -159,7 +163,7 @@ $$
 **In a declared frame.** Fix a real unit axis $\vec u_{\mathrm r}$ with an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. The Peirce coordinates of *The Peirce Coordinates of the Vector Part* are then
 
 $$
-\tilde Q=(Q_t-iq_{\mathrm r})\tilde\Pi_{\mathrm{id},+}+(q_{\mathrm r2}-iq_{\mathrm r3})\vec\Pi_{\mathrm{nil},+}+(-q_{\mathrm r2}-iq_{\mathrm r3})\vec\Pi_{\mathrm{nil},-}+(Q_t+iq_{\mathrm r})\tilde\Pi_{\mathrm{id},-},
+\tilde Q=(Q_t-iq_{\mathrm r})\tilde\Pi_{\mathrm{id},++}+(q_{\mathrm r2}-iq_{\mathrm r3})\vec\Pi_{\mathrm{nil},-+}+(-q_{\mathrm r2}-iq_{\mathrm r3})\vec\Pi_{\mathrm{nil},+-}+(Q_t+iq_{\mathrm r})\tilde\Pi_{\mathrm{id},--},
 $$
 
 and the two apotent conditions read
@@ -168,7 +172,7 @@ $$
 N=Q_t^2+q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0,\qquad B^2=q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0 .
 $$
 
-So the apotent elements are exactly the elements whose four Peirce coordinates — $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$ — avoid the two hypersurfaces: the null cone, on which the diagonal product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ cancels the mixed product $Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}$, and the spectral cone, on which the mixed product vanishes. In the frame the second condition is the statement that $(q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3})$ is not the origin, and the first that the scalar part does not complete it to a complex isotropic triple.
+So the apotent elements are exactly the elements whose four Peirce coordinates — $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$ — avoid the two hypersurfaces: the null cone, on which the diagonal product $Q_{++}Q_{--}$ cancels the mixed product $Q_{+-}Q_{-+}$, and the spectral cone, on which the mixed product vanishes. In the frame the second condition is the statement that $(q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3})$ is not the origin, and the first that the scalar part does not complete it to a complex isotropic triple.
 
 ## The Elements
 
@@ -213,14 +217,14 @@ This is the only stratum in which the Peirce decomposition relative to $\tilde Q
 $$
 \tilde Q=\lambda_+e_++\lambda_-e_-,\qquad \lambda_\pm=Q_t\pm\beta,\quad \beta=iB,
 $$
-is the eigenvalue decomposition of $\tilde Q$. It exists because the minimal polynomial is split and squarefree, and it is unique: the eigenvalues are distinct, so the spectral idempotents are determined by $\tilde Q$. The eigenbasis construction — the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ and the diagonalisation of $L_{\tilde Q}$ — is in §*The Eigenbasis, the Nilpotents, and the Peirce Corners*; the general construction is in *The Eigenbasis of a Radial Biquaternion*, §*The Eigenbasis*.
+is the eigenvalue decomposition of $\tilde Q$. It exists because the minimal polynomial is split and squarefree, and it is unique: the eigenvalues are distinct, so the spectral idempotents are determined by $\tilde Q$. The eigenbasis construction — the eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ and the diagonalisation of $L_{\tilde Q}$ — is in §*The Eigenbasis, the Nilpotents, and the Peirce Corners*; the general construction is in *The Eigenbasis of a Radial Biquaternion*, §*The Eigenbasis*.
 
 **Powers, inverse, and the eigenvalue map.** For every polynomial $f\in\mathbb{C}[X]$,
 $$
 f(\tilde Q)=f(\lambda_+)e_++f(\lambda_-)e_-,\qquad
 \tilde Q^{-1}=\lambda_+^{-1}e_++\lambda_-^{-1}e_-,
 $$
-the second because $\lambda_+\lambda_-=N\neq0$; it agrees with $\tilde Q^{\natural}/N$, since $\lambda_-\tilde\Pi_{\mathrm{id},+}+\lambda_+\tilde\Pi_{\mathrm{id},-}=\tilde Q^{\natural}$. The eigenvalue map $\mathbb{B}^\times\to\mathbb{C}^\times\times\mathbb{C}^\times$, $\tilde Q\mapsto(\lambda_+,\lambda_-)$, is surjective, not injective and not a group homomorphism.
+the second because $\lambda_+\lambda_-=N\neq0$; it agrees with $\tilde Q^{\natural}/N$, since $\lambda_-\tilde\Pi_{\mathrm{id},++}+\lambda_+\tilde\Pi_{\mathrm{id},--}=\tilde Q^{\natural}$. The eigenvalue map $\mathbb{B}^\times\to\mathbb{C}^\times\times\mathbb{C}^\times$, $\tilde Q\mapsto(\lambda_+,\lambda_-)$, is surjective, not injective and not a group homomorphism.
 
 **Annihilators.** Since $\tilde Q$ is invertible,
 
@@ -255,21 +259,31 @@ and fix a square root $B$ of $B^2$, with $\beta=iB$. Define
 $$
 \vec U=\frac{\vec Q}{B},\qquad
 \vec{Ζ}=-i\vec U=-\frac{i\vec Q}{B},\qquad
-\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2},\qquad
-\lambda_\pm=Q_t\pm \beta.
+\tilde\Pi_{\mathrm{id},++}=\frac{e_t+\vec{Ζ}}{2},\qquad
+\lambda_+=Q_t+ \beta.
+,\qquad 
+\vec U=\frac{\vec Q}{B},\qquad
+\vec{Ζ}=-i\vec U=-\frac{i\vec Q}{B},\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{e_t-\vec{Ζ}}{2},\qquad
+\lambda_-=Q_t- \beta.
 $$
 Then
 $$
 \vec{Ζ}^2=e_t,\qquad
-\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,\qquad
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,
+\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,
+,\qquad 
+\vec{Ζ}^2=e_t,\qquad
+\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,
 $$
 and
 $$
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}.
+\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}.
 $$
-The pair $\tilde\Pi_{\mathrm{id},\pm}$ is the pair denoted $e_\pm$ in §*The Elements*; the two notations are the same spectral idempotents.
+The pair $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ is the pair denoted $e_\pm$ in §*The Elements*; the two notations are the same spectral idempotents.
 
 **The pure unit and the copy of $\mathbb{C}$.** The root $\vec U=\vec Q/B$ is a pure vector with
 
@@ -292,12 +306,15 @@ $$
 
 Under it the element is the complex number $Q_t+iB=\lambda_+$, its conjugate $\tilde Q^{\natural}=Q_te_t-B\vec U$ is $\lambda_-$, and the two spectral idempotents are the two projections of the copy, $\tfrac12(e_t\pm i\vec U)=\tfrac12(e_t\mp\vec{Ζ})$. This is why everything about $\tilde Q$ is two-dimensional: the element generates a copy of the complex numbers, and the spectrum is the image of $\tilde Q$ in that copy. The element is **normal** exactly when $\vec U$ is real, by the spectral theorem for a normal biquaternion of *The Biquaternion Eigenvalue Decomposition*, §*The Hermitian Case*; the Hermitian case is the further condition $Q_t\in\mathbb{R}$ and $\vec Q\in i\mathbb{R}^3$, and then $B\in i\mathbb{R}$ and the two eigenvalues $Q_t\pm iB$ are real. When $\vec U$ is not real the copy is still a copy of $\mathbb{C}$; only its identification inside $\mathbb{B}$ is skew, and the spectrum is a conjugate pair about $Q_t$ without being real.
 
-The pair $(\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-})$ is attached to $\tilde Q$: it is the pair of the root $\vec{Ζ}$, not an arbitrary pair of idempotents. The signs are fixed by
+The pair $(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ is attached to $\tilde Q$: it is the pair of the root $\vec{Ζ}$, not an arbitrary pair of idempotents. The signs are fixed by
 $$
-\vec{Ζ}\tilde\Pi_{\mathrm{id},\pm}=\tilde\Pi_{\mathrm{id},\pm}\vec{Ζ}=\pm\tilde\Pi_{\mathrm{id},\pm},\qquad
-\tilde Q\tilde\Pi_{\mathrm{id},\pm}=\lambda_\pm\tilde\Pi_{\mathrm{id},\pm}.
+\vec{Ζ}\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},++}\vec{Ζ}=+\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde Q\tilde\Pi_{\mathrm{id},++}=\lambda_+\tilde\Pi_{\mathrm{id},++}.
+,\qquad 
+\vec{Ζ}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\vec{Ζ}=-\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}.
 $$
-Choosing the negative square root sends $\vec{Ζ}$ to $-\vec{Ζ}$, exchanges $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$, and exchanges $\lambda_+$ and $\lambda_-$; the unordered pair and the unordered spectrum are unchanged.
+Choosing the negative square root sends $\vec{Ζ}$ to $-\vec{Ζ}$, exchanges $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$, and exchanges $\lambda_+$ and $\lambda_-$; the unordered pair and the unordered spectrum are unchanged.
 
 ### The Peirce Corners and the Nilpotents
 
@@ -313,95 +330,97 @@ $$
 
 **Construction of the two nilpotents.** Choose a nonzero
 $$
-\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}.
+\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},++}.
 $$
 Consider the map
 $$
-\mathbb{B}_{\mathrm{nil},+}\longrightarrow\mathbb{C}\tilde\Pi_{\mathrm{id},-},\qquad x\longmapsto\vec\Pi_{\mathrm{nil},+x}.
+\mathbb{B}_{+-}\longrightarrow\mathbb{C}\tilde\Pi_{\mathrm{id},--},\qquad x\longmapsto\vec\Pi_{\mathrm{nil},+x}.
 $$
-It is linear between complex lines, and it is nonzero. Otherwise $\vec\Pi_{\mathrm{nil},+x}=0$ for every $x\in\mathbb{B}_{\mathrm{nil},+}$, hence $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$, and then $\mathbb{B}\vec\Pi_{\mathrm{nil},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$. But $\vec\Pi_{\mathrm{nil},+}\neq0$, so the two-sided ideal $\mathbb{B}\vec\Pi_{\mathrm{nil},+}\mathbb{B}$ is the whole simple algebra $\mathbb{B}$, and $\mathbb{B}\tilde\Pi_{\mathrm{id},-}\neq0$, a contradiction. A nonzero linear map between complex lines is an isomorphism. Hence there is a unique
+It is linear between complex lines, and it is nonzero. Otherwise $\vec\Pi_{\mathrm{nil},+x}=0$ for every $x\in\mathbb{B}_{+-}$, hence $\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},--}=0$, and then $\mathbb{B}\vec\Pi_{\mathrm{nil},-+}\mathbb{B}\tilde\Pi_{\mathrm{id},--}=0$. But $\vec\Pi_{\mathrm{nil},-+}\neq0$, so the two-sided ideal $\mathbb{B}\vec\Pi_{\mathrm{nil},-+}\mathbb{B}$ is the whole simple algebra $\mathbb{B}$, and $\mathbb{B}\tilde\Pi_{\mathrm{id},--}\neq0$, a contradiction. A nonzero linear map between complex lines is an isomorphism. Hence there is a unique
 $$
-\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}
+\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-}
 \qquad\text{with}\qquad
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}.
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}.
 $$
-The other product is then forced. It lies in $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, say $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\alpha\tilde\Pi_{\mathrm{id},+}$, and
+The other product is then forced. It lies in $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$, say $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\alpha\tilde\Pi_{\mathrm{id},++}$, and
 $$
-\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+})=\alpha\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=\alpha\vec\Pi_{\mathrm{nil},+},
+\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+}(\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+})=\alpha\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},++}=\alpha\vec\Pi_{\mathrm{nil},-+},
 $$
 so $\alpha=1$. Therefore
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0.\ }
+\boxed{\ \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}^2=\vec\Pi_{\mathrm{nil},+-}^2=0.\ }
 $$
-**The two-line normalisation.** If one starts from arbitrary nonzero $u\in\mathbb{B}_{\mathrm{nil},-}$ and $v\in\mathbb{B}_{\mathrm{nil},+}$, then $uv=\alpha\tilde\Pi_{\mathrm{id},-}$ for some $\alpha\neq0$. Choose $\alpha$ with $\alpha^2=\alpha$ and set $\vec\Pi_{\mathrm{nil},+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=\alpha\tilde\Pi_{\mathrm{id},+}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.
+**The two-line normalisation.** If one starts from arbitrary nonzero $u\in\mathbb{B}_{-+}$ and $v\in\mathbb{B}_{+-}$, then $uv=\alpha\tilde\Pi_{\mathrm{id},--}$ for some $\alpha\neq0$. Choose $\alpha$ with $\alpha^2=\alpha$ and set $\vec\Pi_{\mathrm{nil},-+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},+-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=\alpha\tilde\Pi_{\mathrm{id},++}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.
 
-The construction from $\vec\Pi_{\mathrm{nil},+}$ alone makes one choice, the nonzero element $\vec\Pi_{\mathrm{nil},+}$ of the line $\mathbb{B}_{\mathrm{nil},-}$. That choice determines $\vec\Pi_{\mathrm{nil},-}$ uniquely. In that construction no intermediate scalar and no square root enter. A square root appears when the pair is parametrised by two arbitrary generators, as in the two-line normalisation above, or by a transverse vector, as in the closed forms below.
+The construction from $\vec\Pi_{\mathrm{nil},-+}$ alone makes one choice, the nonzero element $\vec\Pi_{\mathrm{nil},-+}$ of the line $\mathbb{B}_{-+}$. That choice determines $\vec\Pi_{\mathrm{nil},+-}$ uniquely. In that construction no intermediate scalar and no square root enter. A square root appears when the pair is parametrised by two arbitrary generators, as in the two-line normalisation above, or by a transverse vector, as in the closed forms below.
 
 The corners and their generators are collected in the table.
 
 | Corner | Definition | Generator |
 |---|---|---|
-| $\mathbb{B}_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},+}$ |
-| $\mathbb{B}_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | $\vec\Pi_{\mathrm{nil},-}$ |
-| $\mathbb{B}_{\mathrm{nil},-}$ | $\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},+}$ |
-| $\mathbb{B}_{\mathrm{id},-}$ | $\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | $\tilde\Pi_{\mathrm{id},-}$ |
+| $\mathbb{B}_{++}$ | $\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ | $\tilde\Pi_{\mathrm{id},++}$ |
+| $\mathbb{B}_{+-}$ | $\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | $\vec\Pi_{\mathrm{nil},+-}$ |
+| $\mathbb{B}_{-+}$ | $\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ | $\vec\Pi_{\mathrm{nil},-+}$ |
+| $\mathbb{B}_{--}$ | $\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | $\tilde\Pi_{\mathrm{id},--}$ |
 
-**The two signs.** The index is fixed by the left ideal, not by the corner: $\vec\Pi_{\mathrm{nil},+}$ lies in $\mathbb{B}_{\mathrm{nil},-}$ and, together with $\tilde\Pi_{\mathrm{id},+}$, generates $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$; $\vec\Pi_{\mathrm{nil},-}$ lies in $\mathbb{B}_{\mathrm{nil},+}$ and, together with $\tilde\Pi_{\mathrm{id},-}$, generates $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$. Thus
+**The two signs.** The index is fixed by the left ideal, not by the corner: $\vec\Pi_{\mathrm{nil},-+}$ lies in $\mathbb{B}_{-+}$ and, together with $\tilde\Pi_{\mathrm{id},++}$, generates $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$; $\vec\Pi_{\mathrm{nil},+-}$ lies in $\mathbb{B}_{+-}$ and, together with $\tilde\Pi_{\mathrm{id},--}$, generates $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$. Thus
 $$
-S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-S_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+},\qquad
+S_-=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}.
 $$
 
 **Uniqueness up to rescaling.** The pair is determined by the products and squares only up to
 $$
-\vec\Pi_{\mathrm{nil},+}\longmapsto\mu\,\vec\Pi_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\longmapsto\mu\,\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad
 \mu\in\mathbb{C}^{\times},
 $$
-which preserves both products and both squares. Indeed, $\mu^{-1}\vec\Pi_{\mathrm{nil},-}$ is the unique element of $\mathbb{B}_{\mathrm{nil},+}$ whose product with $\mu\vec\Pi_{\mathrm{nil},+}$ is $\tilde\Pi_{\mathrm{id},-}$, so the construction forces $\vec\Pi_{\mathrm{nil},-}'=\mu^{-1}\vec\Pi_{\mathrm{nil},-}$. Conversely every pair with the same products and squares arises this way, because the mixed corners are lines. The construction therefore defines the pair up to this one rescaling, and no further choice enters.
+which preserves both products and both squares. Indeed, $\mu^{-1}\vec\Pi_{\mathrm{nil},+-}$ is the unique element of $\mathbb{B}_{+-}$ whose product with $\mu\vec\Pi_{\mathrm{nil},-+}$ is $\tilde\Pi_{\mathrm{id},--}$, so the construction forces $\vec\Pi_{\mathrm{nil},+-}'=\mu^{-1}\vec\Pi_{\mathrm{nil},+-}$. Conversely every pair with the same products and squares arises this way, because the mixed corners are lines. The construction therefore defines the pair up to this one rescaling, and no further choice enters.
 
 **The corner, without a preferred axis.** For every pure biquaternion $\vec X$,
 $$
-\tilde\Pi_{\mathrm{id},-}\vec X\tilde\Pi_{\mathrm{id},+}=\frac12\left(\vec X_\perp+i\,\vec U\times\vec X\right)
+\tilde\Pi_{\mathrm{id},--}\vec X\tilde\Pi_{\mathrm{id},++}=\frac12\left(\vec X_\perp+i\,\vec U\times\vec X\right)
 =\frac12\left(\vec X-\frac{\vec X\cdot\vec Q}{B^2}\vec Q\right)+\frac{i}{4B}\,[\vec Q,\vec X],
 $$
 $$
-\tilde\Pi_{\mathrm{id},+}\vec X\tilde\Pi_{\mathrm{id},-}=\frac12\left(\vec X_\perp-i\,\vec U\times\vec X\right)
+\tilde\Pi_{\mathrm{id},++}\vec X\tilde\Pi_{\mathrm{id},--}=\frac12\left(\vec X_\perp-i\,\vec U\times\vec X\right)
 =\frac12\left(\vec X-\frac{\vec X\cdot\vec Q}{B^2}\vec Q\right)-\frac{i}{4B}\,[\vec Q,\vec X],
 $$
 where $\vec X_\perp=\vec X-\dfrac{\vec X\cdot\vec Q}{B^2}\vec Q$. No axis is singled out. When $\vec X_\perp^2\neq0$ both projections are nonzero.
 
 **The two nilpotents from a transverse vector.** Let $\vec X$ be a pure vector with $\vec X_\perp^2\neq0$, and put
 $$
-u_+=\tilde\Pi_{\mathrm{id},-}\vec X\tilde\Pi_{\mathrm{id},+},\qquad u_-=\tilde\Pi_{\mathrm{id},+}\vec X\tilde\Pi_{\mathrm{id},-}.
+u_+=\tilde\Pi_{\mathrm{id},--}\vec X\tilde\Pi_{\mathrm{id},++},\qquad u_-=\tilde\Pi_{\mathrm{id},++}\vec X\tilde\Pi_{\mathrm{id},--}.
 $$
 Then
 $$
-u_+u_-=\vec X_\perp^2\,\tilde\Pi_{\mathrm{id},-},\qquad
-u_-u_+=\vec X_\perp^2\,\tilde\Pi_{\mathrm{id},+},\qquad
+u_+u_-=\vec X_\perp^2\,\tilde\Pi_{\mathrm{id},--},\qquad
+u_-u_+=\vec X_\perp^2\,\tilde\Pi_{\mathrm{id},++},\qquad
 u_\pm^2=0,
 $$
 as the expansion of the two projections shows: the cross terms cancel because $\vec X_\perp\cdot(\vec U\times\vec X_\perp)=0$. Then
 $$
-\vec\Pi_{\mathrm{nil},\pm}=\frac{u_\pm}{\sqrt{\vec X_\perp^2}}
+\vec\Pi_{\mathrm{nil},-+}=\frac{u_+}{\sqrt{\vec X_\perp^2}}
+,\qquad 
+\vec\Pi_{\mathrm{nil},+-}=\frac{u_-}{\sqrt{\vec X_\perp^2}}
 $$
-satisfy $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},\pm}^2=0$. Every admissible pair arises this way, and two choices of $\vec X$ give pairs differing by the reciprocal rescaling. The scalar is
+satisfy $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}^2=0,\quad \vec\Pi_{\mathrm{nil},+-}^2=0$. Every admissible pair arises this way, and two choices of $\vec X$ give pairs differing by the reciprocal rescaling. The scalar is
 $$
 \vec X_\perp^2=\vec X^2+\frac{(\vec X\cdot\vec Q)^2}{B^2}.
 $$
 
-**The transverse unit vector.** If $\vec V$ is a pure unit vector with $\vec V\cdot\vec U=0$, then $\vec V\tilde\Pi_{\mathrm{id},+}\in\mathbb{B}_{\mathrm{nil},-}$ and $\vec V\tilde\Pi_{\mathrm{id},-}\in\mathbb{B}_{\mathrm{nil},+}$, and, up to the reciprocal rescaling,
+**The transverse unit vector.** If $\vec V$ is a pure unit vector with $\vec V\cdot\vec U=0$, then $\vec V\tilde\Pi_{\mathrm{id},++}\in\mathbb{B}_{-+}$ and $\vec V\tilde\Pi_{\mathrm{id},--}\in\mathbb{B}_{+-}$, and, up to the reciprocal rescaling,
 $$
-\vec\Pi_{\mathrm{nil},+}=i\,\vec V\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},-}=i\,\vec V\tilde\Pi_{\mathrm{id},-}.
+\vec\Pi_{\mathrm{nil},-+}=i\,\vec V\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},+-}=i\,\vec V\tilde\Pi_{\mathrm{id},--}.
 $$
-For $\vec V=\vec e_x$ and $\vec U=\vec e_z$ one has $\vec V\tilde\Pi_{\mathrm{id},+}=(\vec e_x+i\vec e_y)/2$ and $\vec V\tilde\Pi_{\mathrm{id},-}=(\vec e_x-i\vec e_y)/2$, and direct multiplication, using $\vec V^2=-e_t$, gives
+For $\vec V=\vec e_x$ and $\vec U=\vec e_z$ one has $\vec V\tilde\Pi_{\mathrm{id},++}=(\vec e_x+i\vec e_y)/2$ and $\vec V\tilde\Pi_{\mathrm{id},--}=(\vec e_x-i\vec e_y)/2$, and direct multiplication, using $\vec V^2=-e_t$, gives
 $$
-(\vec V\tilde\Pi_{\mathrm{id},+})(\vec V\tilde\Pi_{\mathrm{id},-})=-\tilde\Pi_{\mathrm{id},-},
+(\vec V\tilde\Pi_{\mathrm{id},++})(\vec V\tilde\Pi_{\mathrm{id},--})=-\tilde\Pi_{\mathrm{id},--},
 \qquad
-(\vec V\tilde\Pi_{\mathrm{id},-})(\vec V\tilde\Pi_{\mathrm{id},+})=-\tilde\Pi_{\mathrm{id},+}.
+(\vec V\tilde\Pi_{\mathrm{id},--})(\vec V\tilde\Pi_{\mathrm{id},++})=-\tilde\Pi_{\mathrm{id},++}.
 $$
 A general transverse unit is $\vec V=\lambda\vec e_x+\mu\vec e_y$ with $\lambda^2+\mu^2=1$; the factor $\lambda-i\mu$ cancels in the normalised pair, so the same products hold. The factor $i$ on both generators restores the plus signs. This is the transverse-vector construction with $\vec X=\vec V$ and $\sqrt{\vec V_\perp^2}=i$.
 
@@ -412,17 +431,25 @@ $$
 $$
 Therefore
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil},\pm}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q\pm\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}}\ }
+\boxed{\ \vec\Pi_{\mathrm{nil},-+}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}}\ }
+,\qquad 
+\boxed{\ \vec\Pi_{\mathrm{nil},+-}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}}\ }
 $$
 with $\vec w=\vec e_x+\vec e_y+\vec e_z$ and $\Sigma=Q_x+Q_y+Q_z$. In full coordinates,
 $$
-\vec\Pi_{\mathrm{nil},\pm}=\frac{\Bigl(B-\dfrac{\Sigma Q_x}{B}\pm i(Q_y-Q_z)\Bigr)\vec e_x+\Bigl(B-\dfrac{\Sigma Q_y}{B}\pm i(Q_z-Q_x)\Bigr)\vec e_y+\Bigl(B-\dfrac{\Sigma Q_z}{B}\pm i(Q_x-Q_y)\Bigr)\vec e_z}{2\sqrt{\Sigma^2-3B^2}}.
+\vec\Pi_{\mathrm{nil},-+}=\frac{\Bigl(B-\dfrac{\Sigma Q_x}{B}+ i(Q_y-Q_z)\Bigr)\vec e_x+\Bigl(B-\dfrac{\Sigma Q_y}{B}+ i(Q_z-Q_x)\Bigr)\vec e_y+\Bigl(B-\dfrac{\Sigma Q_z}{B}+ i(Q_x-Q_y)\Bigr)\vec e_z}{2\sqrt{\Sigma^2-3B^2}}.
+,\qquad 
+\vec\Pi_{\mathrm{nil},+-}=\frac{\Bigl(B-\dfrac{\Sigma Q_x}{B}- i(Q_y-Q_z)\Bigr)\vec e_x+\Bigl(B-\dfrac{\Sigma Q_y}{B}- i(Q_z-Q_x)\Bigr)\vec e_y+\Bigl(B-\dfrac{\Sigma Q_z}{B}- i(Q_x-Q_y)\Bigr)\vec e_z}{2\sqrt{\Sigma^2-3B^2}}.
 $$
 A permutation of the axes permutes the three components and leaves $B$ and $\Sigma$ unchanged, so the formula is symmetric in $x,y,z$. Expanding the brackets gives
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},\pm}^2=0,
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}^2=0,
+,\qquad 
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},+-}^2=0,
 $$
 and the denominator is
 $$
@@ -437,37 +464,40 @@ $$
 $$
 which for real $\vec Q$ is the line $Q_x=Q_y=Q_z$. On that cone use the axis chart: for $\mu\in\{x,y,z\}$,
 $$
-\vec\Pi_{\mathrm{nil},\pm}=\frac{B\,\vec e_\mu-\dfrac{Q_\mu}{B}\,\vec Q\pm\dfrac{i}{2}\,[\vec Q,\vec e_\mu]}{2\sqrt{Q_\mu^2-B^2}},
+\vec\Pi_{\mathrm{nil},-+}=\frac{B\,\vec e_\mu-\dfrac{Q_\mu}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec e_\mu]}{2\sqrt{Q_\mu^2-B^2}},
+,\qquad 
+\vec\Pi_{\mathrm{nil},+-}=\frac{B\,\vec e_\mu-\dfrac{Q_\mu}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec e_\mu]}{2\sqrt{Q_\mu^2-B^2}},
 $$
 which is the transverse-vector construction with $\vec X=\vec e_\mu$. The chart with axis $\mu$ is defined when $Q_\mu^2\neq B^2$, that is, when $Q_\nu^2+Q_\rho^2\neq0$ for the two other coordinates. At least one of the three is defined whenever $B\neq0$: if all three failed, then $Q_x^2+Q_y^2=Q_y^2+Q_z^2=Q_z^2+Q_x^2=0$, hence $Q_x^2=Q_y^2=Q_z^2$ and $2Q_x^2=0$, so $B=0$. The charts are the one formula read with $\mu=x,y,z$, and the ones that are defined give pairs differing by the reciprocal rescaling. The symmetric formula off the cone and the axis charts on it cover every $\vec Q$ with $B\neq0$.
 
-**The normalisation.** The symmetric formula off the exceptional cone, the axis chart on it and one fixed branch of the square root are the normalisation of *The Eigenbasis of a Radial Biquaternion*, §*The Transverse-Vector Construction*: they fix the scale of the pair, and with them the quadruple $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ is unique. Without this choice the pair is determined only up to the reciprocal rescaling of the theorem above.
+**The normalisation.** The symmetric formula off the exceptional cone, the axis chart on it and one fixed branch of the square root are the normalisation of *The Eigenbasis of a Radial Biquaternion*, §*The Transverse-Vector Construction*: they fix the scale of the pair, and with them the quadruple $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ is unique. Without this choice the pair is determined only up to the reciprocal rescaling of the theorem above.
 
 **Why no formula is axis-free everywhere.** A closed form with no auxiliary vector would be a map $F$ with $F(S\vec Q)=S\,F(\vec Q)$ for every rotation $S$, rational in $\vec Q$ and $B$. By invariant theory the only such maps are $F(\vec Q)=f(B^2)\vec Q$: the invariant tensors are $\delta_{ij}$ and $\epsilon_{ijk}$, and $\epsilon$ cannot build a vector from a single vector. But the corner is transverse to $\vec Q$, so $F$ would vanish. Every explicit generator therefore uses an auxiliary vector: the symmetric formula uses the permutation-invariant $\vec w$, the axis charts use $\vec e_x,\vec e_y,\vec e_z$. The corner line is a spinor line, and a spinor is not a function of $\vec Q$ alone.
 
-**The standard pair.** For the opposite root, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$, the corner generators of *Peirce Decompositions of the Biquaternion Algebra*, §*The Biquaternion Case*, are
+**The standard pair.** For the opposite root, $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$, the corner generators of *Peirce Decompositions of the Biquaternion Algebra*, §*The Biquaternion Case*, are
 $$
-\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}=\frac{i\vec e_x-\vec e_y}{2}\in\mathbb{B}_{\mathrm{nil},+},\qquad
-\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}=\frac{i\vec e_x+\vec e_y}{2}\in\mathbb{B}_{\mathrm{nil},-},
+\frac{i\vec e_x-\vec e_y}{2}\in\mathbb{B}_{+-},\qquad
+\frac{i\vec e_x+\vec e_y}{2}\in\mathbb{B}_{-+},
 $$
-with $\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. These are the $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, indexed by direction. The present root is $\vec{Ζ}=-i\vec e_z$ when $Q_z>0$ with the choice $B=Q_z$, which is the negative of that one; the two corner labels and the two idempotent labels are therefore exchanged. In the present indexing
+with products giving $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$. These are the corner units of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, indexed by direction. The present root is $\vec{Ζ}=-i\vec e_z$ when $Q_z>0$ with the choice $B=Q_z$, which is the negative of that one; the two corner labels and the two idempotent labels are therefore exchanged:
 $$
-\vec\Pi_{\mathrm{nil},+}=\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-},\qquad \vec\Pi_{\mathrm{nil},-}=\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+},
+\vec\Pi_{\mathrm{nil},-+}=\frac{i\vec e_x+\vec e_y}{2},\qquad
+\vec\Pi_{\mathrm{nil},+-}=\frac{i\vec e_x-\vec e_y}{2},
 $$
-and the products are $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$, as required: $+$ first and $-$ second gives the $-$ rung here, which is the exchange and not a change of element.
+and the products are $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, as required: $+$ first and $-$ second gives the $-$ rung here, which is the exchange and not a change of element.
 
 ### The Eigenbasis
 
 The four elements
 $$
-\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-},\qquad \vec\Pi_{\mathrm{nil},+},\qquad \tilde\Pi_{\mathrm{id},-}
+\tilde\Pi_{\mathrm{id},++},\qquad \vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil},-+},\qquad \tilde\Pi_{\mathrm{id},--}
 $$
 form a $\mathbb{C}$-basis of $\mathbb{B}$. It is the **eigenbasis of $L_{\tilde Q}$**. In this basis the multiplication by $\tilde Q$ is diagonal:
 $$
-\tilde Q\tilde\Pi_{\mathrm{id},+}=\lambda_+\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},-}=\lambda_+\vec\Pi_{\mathrm{nil},-},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},+}=\lambda_-\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde Q\tilde\Pi_{\mathrm{id},-}=\lambda_-\tilde\Pi_{\mathrm{id},-}.
+\tilde Q\tilde\Pi_{\mathrm{id},++}=\lambda_+\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde Q\vec\Pi_{\mathrm{nil},+-}=\lambda_+\vec\Pi_{\mathrm{nil},+-},\qquad
+\tilde Q\vec\Pi_{\mathrm{nil},-+}=\lambda_-\vec\Pi_{\mathrm{nil},-+},\qquad
+\tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}.
 $$
 The diagonal values are
 $$
@@ -477,137 +507,145 @@ The reason is the corner rule: an element of $\mathbb{B}_{st}$ has left sign $s$
 
 | Basis element | Corner | Left eigenvalue $L_{\tilde Q}$ | Right eigenvalue $R_{\tilde Q}$ |
 |---|---|---|---|
-| $\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{\mathrm{id},+}$ | $\lambda_+$ | $\lambda_+$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $\mathbb{B}_{\mathrm{nil},+}$ | $\lambda_+$ | $\lambda_-$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\mathbb{B}_{\mathrm{nil},-}$ | $\lambda_-$ | $\lambda_+$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $\mathbb{B}_{\mathrm{id},-}$ | $\lambda_-$ | $\lambda_-$ |
+| $\tilde\Pi_{\mathrm{id},++}$ | $\mathbb{B}_{++}$ | $\lambda_+$ | $\lambda_+$ |
+| $\vec\Pi_{\mathrm{nil},+-}$ | $\mathbb{B}_{+-}$ | $\lambda_+$ | $\lambda_-$ |
+| $\vec\Pi_{\mathrm{nil},-+}$ | $\mathbb{B}_{-+}$ | $\lambda_-$ | $\lambda_+$ |
+| $\tilde\Pi_{\mathrm{id},--}$ | $\mathbb{B}_{--}$ | $\lambda_-$ | $\lambda_-$ |
 
 Thus the left action is diagonal with the values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and the right action is diagonal with the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$, in the same basis.
 
 ### The Action of the Four Basis Elements
 
-**In the eigenbasis $\mathcal{B}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ the multiplication of the four basis elements is the table, and the left and right actions on the basis are read from it.**
+**In the eigenbasis $\mathcal{B}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ the multiplication of the four basis elements is the table, and the left and right actions on the basis are read from it.**
 
 The multiplication is the table.
 
-| $PX$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},-}$ | $\vec\Pi_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},-}$ |
+| $PX$ | $\tilde\Pi_{\mathrm{id},++}$ | $\vec\Pi_{\mathrm{nil},+-}$ | $\vec\Pi_{\mathrm{nil},-+}$ | $\tilde\Pi_{\mathrm{id},--}$ |
 |---|---|---|---|---|
-| $\tilde\Pi_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},-}$ | $0$ | $0$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $0$ | $0$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},-}$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\vec\Pi_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},-}$ | $0$ | $0$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $0$ | $0$ | $\vec\Pi_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},-}$ |
+| $\tilde\Pi_{\mathrm{id},++}$ | $\tilde\Pi_{\mathrm{id},++}$ | $\vec\Pi_{\mathrm{nil},+-}$ | $0$ | $0$ |
+| $\vec\Pi_{\mathrm{nil},+-}$ | $0$ | $0$ | $\tilde\Pi_{\mathrm{id},++}$ | $\vec\Pi_{\mathrm{nil},+-}$ |
+| $\vec\Pi_{\mathrm{nil},-+}$ | $\vec\Pi_{\mathrm{nil},-+}$ | $\tilde\Pi_{\mathrm{id},--}$ | $0$ | $0$ |
+| $\tilde\Pi_{\mathrm{id},--}$ | $0$ | $0$ | $\vec\Pi_{\mathrm{nil},-+}$ | $\tilde\Pi_{\mathrm{id},--}$ |
 
 **The left action.** For $\tilde Q_2\in\mathbb{B}$ write $L_{\tilde Q_2}(X)=\tilde Q_2X$. Reading the table row by row,
 $$
-L_{\tilde\Pi_{\mathrm{id},+}}(\tilde\Pi_{\mathrm{id},+})=\tilde\Pi_{\mathrm{id},+},\quad
-L_{\tilde\Pi_{\mathrm{id},+}}(\vec\Pi_{\mathrm{nil},-})=\vec\Pi_{\mathrm{nil},-},\quad
-L_{\tilde\Pi_{\mathrm{id},+}}(\vec\Pi_{\mathrm{nil},+})=0,\quad
-L_{\tilde\Pi_{\mathrm{id},+}}(\tilde\Pi_{\mathrm{id},-})=0,
+L_{\tilde\Pi_{\mathrm{id},++}}(\tilde\Pi_{\mathrm{id},++})=\tilde\Pi_{\mathrm{id},++},\quad
+L_{\tilde\Pi_{\mathrm{id},++}}(\vec\Pi_{\mathrm{nil},+-})=\vec\Pi_{\mathrm{nil},+-},\quad
+L_{\tilde\Pi_{\mathrm{id},++}}(\vec\Pi_{\mathrm{nil},-+})=0,\quad
+L_{\tilde\Pi_{\mathrm{id},++}}(\tilde\Pi_{\mathrm{id},--})=0,
 $$
 $$
-L_{\vec\Pi_{\mathrm{nil},-}}(\tilde\Pi_{\mathrm{id},+})=0,\quad
-L_{\vec\Pi_{\mathrm{nil},-}}(\vec\Pi_{\mathrm{nil},-})=0,\quad
-L_{\vec\Pi_{\mathrm{nil},-}}(\vec\Pi_{\mathrm{nil},+})=\tilde\Pi_{\mathrm{id},+},\quad
-L_{\vec\Pi_{\mathrm{nil},-}}(\tilde\Pi_{\mathrm{id},-})=\vec\Pi_{\mathrm{nil},-},
+L_{\vec\Pi_{\mathrm{nil},+-}}(\tilde\Pi_{\mathrm{id},++})=0,\quad
+L_{\vec\Pi_{\mathrm{nil},+-}}(\vec\Pi_{\mathrm{nil},+-})=0,\quad
+L_{\vec\Pi_{\mathrm{nil},+-}}(\vec\Pi_{\mathrm{nil},-+})=\tilde\Pi_{\mathrm{id},++},\quad
+L_{\vec\Pi_{\mathrm{nil},+-}}(\tilde\Pi_{\mathrm{id},--})=\vec\Pi_{\mathrm{nil},+-},
 $$
 $$
-L_{\vec\Pi_{\mathrm{nil},+}}(\tilde\Pi_{\mathrm{id},+})=\vec\Pi_{\mathrm{nil},+},\quad
-L_{\vec\Pi_{\mathrm{nil},+}}(\vec\Pi_{\mathrm{nil},-})=\tilde\Pi_{\mathrm{id},-},\quad
-L_{\vec\Pi_{\mathrm{nil},+}}(\vec\Pi_{\mathrm{nil},+})=0,\quad
-L_{\vec\Pi_{\mathrm{nil},+}}(\tilde\Pi_{\mathrm{id},-})=0,
+L_{\vec\Pi_{\mathrm{nil},-+}}(\tilde\Pi_{\mathrm{id},++})=\vec\Pi_{\mathrm{nil},-+},\quad
+L_{\vec\Pi_{\mathrm{nil},-+}}(\vec\Pi_{\mathrm{nil},+-})=\tilde\Pi_{\mathrm{id},--},\quad
+L_{\vec\Pi_{\mathrm{nil},-+}}(\vec\Pi_{\mathrm{nil},-+})=0,\quad
+L_{\vec\Pi_{\mathrm{nil},-+}}(\tilde\Pi_{\mathrm{id},--})=0,
 $$
 $$
-L_{\tilde\Pi_{\mathrm{id},-}}(\tilde\Pi_{\mathrm{id},+})=0,\quad
-L_{\tilde\Pi_{\mathrm{id},-}}(\vec\Pi_{\mathrm{nil},-})=0,\quad
-L_{\tilde\Pi_{\mathrm{id},-}}(\vec\Pi_{\mathrm{nil},+})=\vec\Pi_{\mathrm{nil},+},\quad
-L_{\tilde\Pi_{\mathrm{id},-}}(\tilde\Pi_{\mathrm{id},-})=\tilde\Pi_{\mathrm{id},-}.
+L_{\tilde\Pi_{\mathrm{id},--}}(\tilde\Pi_{\mathrm{id},++})=0,\quad
+L_{\tilde\Pi_{\mathrm{id},--}}(\vec\Pi_{\mathrm{nil},+-})=0,\quad
+L_{\tilde\Pi_{\mathrm{id},--}}(\vec\Pi_{\mathrm{nil},-+})=\vec\Pi_{\mathrm{nil},-+},\quad
+L_{\tilde\Pi_{\mathrm{id},--}}(\tilde\Pi_{\mathrm{id},--})=\tilde\Pi_{\mathrm{id},--}.
 $$
-The four lists are the Peirce identities read as left multiplication: $\tilde\Pi_{\mathrm{id},+}$ keeps the two vectors of $S_+$ and kills $S_-$, $\tilde\Pi_{\mathrm{id},-}$ does the reverse, and the two nilpotents exchange the two spinor spaces in the two directions. In particular
+The four lists are the Peirce identities read as left multiplication: $\tilde\Pi_{\mathrm{id},++}$ keeps the two vectors of $S_+$ and kills $S_-$, $\tilde\Pi_{\mathrm{id},--}$ does the reverse, and the two nilpotents exchange the two spinor spaces in the two directions. In particular
 $$
-L_{\tilde\Pi_{\mathrm{id},+}}+L_{\tilde\Pi_{\mathrm{id},-}}=\mathrm{id},
+L_{\tilde\Pi_{\mathrm{id},++}}+L_{\tilde\Pi_{\mathrm{id},--}}=\mathrm{id},
 \qquad
-L_{\vec\Pi_{\mathrm{nil},+}}L_{\vec\Pi_{\mathrm{nil},-}}=L_{\tilde\Pi_{\mathrm{id},-}},
+L_{\vec\Pi_{\mathrm{nil},-+}}L_{\vec\Pi_{\mathrm{nil},+-}}=L_{\tilde\Pi_{\mathrm{id},--}},
 \qquad
-L_{\vec\Pi_{\mathrm{nil},-}}L_{\vec\Pi_{\mathrm{nil},+}}=L_{\tilde\Pi_{\mathrm{id},+}},
+L_{\vec\Pi_{\mathrm{nil},+-}}L_{\vec\Pi_{\mathrm{nil},-+}}=L_{\tilde\Pi_{\mathrm{id},++}},
 \qquad
-L_{\vec\Pi_{\mathrm{nil},\pm}}^2=0,
+L_{\vec\Pi_{\mathrm{nil},-+}}^2=0,
+,\qquad 
+L_{\tilde\Pi_{\mathrm{id},++}}+L_{\tilde\Pi_{\mathrm{id},--}}=\mathrm{id},
+\qquad
+L_{\vec\Pi_{\mathrm{nil},-+}}L_{\vec\Pi_{\mathrm{nil},+-}}=L_{\tilde\Pi_{\mathrm{id},--}},
+\qquad
+L_{\vec\Pi_{\mathrm{nil},+-}}L_{\vec\Pi_{\mathrm{nil},-+}}=L_{\tilde\Pi_{\mathrm{id},++}},
+\qquad
+L_{\vec\Pi_{\mathrm{nil},+-}}^2=0,
 $$
-which are $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},\pm}^2=0$.
+which are $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}^2=0,\quad \vec\Pi_{\mathrm{nil},+-}^2=0$.
 
 For $\tilde Q$ itself the left action is diagonal,
 $$
-L_{\tilde Q}(\tilde\Pi_{\mathrm{id},+})=\lambda_+\tilde\Pi_{\mathrm{id},+},\quad
-L_{\tilde Q}(\vec\Pi_{\mathrm{nil},-})=\lambda_+\vec\Pi_{\mathrm{nil},-},\quad
-L_{\tilde Q}(\vec\Pi_{\mathrm{nil},+})=\lambda_-\vec\Pi_{\mathrm{nil},+},\quad
-L_{\tilde Q}(\tilde\Pi_{\mathrm{id},-})=\lambda_-\tilde\Pi_{\mathrm{id},-},
+L_{\tilde Q}(\tilde\Pi_{\mathrm{id},++})=\lambda_+\tilde\Pi_{\mathrm{id},++},\quad
+L_{\tilde Q}(\vec\Pi_{\mathrm{nil},+-})=\lambda_+\vec\Pi_{\mathrm{nil},+-},\quad
+L_{\tilde Q}(\vec\Pi_{\mathrm{nil},-+})=\lambda_-\vec\Pi_{\mathrm{nil},-+},\quad
+L_{\tilde Q}(\tilde\Pi_{\mathrm{id},--})=\lambda_-\tilde\Pi_{\mathrm{id},--},
 $$
 with the values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$ on the four basis vectors in the order $\mathcal{B}$. This is the eigenbasis property of the stratum: each basis vector is an eigenvector of $L_{\tilde Q}$.
 
 **The right action.** For $R_{\tilde Q_2}(X)=X\tilde Q_2$ the same table read column by column gives
 $$
-R_{\tilde\Pi_{\mathrm{id},+}}(\tilde\Pi_{\mathrm{id},+})=\tilde\Pi_{\mathrm{id},+},\quad
-R_{\tilde\Pi_{\mathrm{id},+}}(\vec\Pi_{\mathrm{nil},-})=0,\quad
-R_{\tilde\Pi_{\mathrm{id},+}}(\vec\Pi_{\mathrm{nil},+})=\vec\Pi_{\mathrm{nil},+},\quad
-R_{\tilde\Pi_{\mathrm{id},+}}(\tilde\Pi_{\mathrm{id},-})=0,
+R_{\tilde\Pi_{\mathrm{id},++}}(\tilde\Pi_{\mathrm{id},++})=\tilde\Pi_{\mathrm{id},++},\quad
+R_{\tilde\Pi_{\mathrm{id},++}}(\vec\Pi_{\mathrm{nil},+-})=0,\quad
+R_{\tilde\Pi_{\mathrm{id},++}}(\vec\Pi_{\mathrm{nil},-+})=\vec\Pi_{\mathrm{nil},-+},\quad
+R_{\tilde\Pi_{\mathrm{id},++}}(\tilde\Pi_{\mathrm{id},--})=0,
 $$
 $$
-R_{\vec\Pi_{\mathrm{nil},-}}(\tilde\Pi_{\mathrm{id},+})=\vec\Pi_{\mathrm{nil},-},\quad
-R_{\vec\Pi_{\mathrm{nil},-}}(\vec\Pi_{\mathrm{nil},-})=0,\quad
-R_{\vec\Pi_{\mathrm{nil},-}}(\vec\Pi_{\mathrm{nil},+})=\tilde\Pi_{\mathrm{id},-},\quad
-R_{\vec\Pi_{\mathrm{nil},-}}(\tilde\Pi_{\mathrm{id},-})=0,
+R_{\vec\Pi_{\mathrm{nil},+-}}(\tilde\Pi_{\mathrm{id},++})=\vec\Pi_{\mathrm{nil},+-},\quad
+R_{\vec\Pi_{\mathrm{nil},+-}}(\vec\Pi_{\mathrm{nil},+-})=0,\quad
+R_{\vec\Pi_{\mathrm{nil},+-}}(\vec\Pi_{\mathrm{nil},-+})=\tilde\Pi_{\mathrm{id},--},\quad
+R_{\vec\Pi_{\mathrm{nil},+-}}(\tilde\Pi_{\mathrm{id},--})=0,
 $$
 $$
-R_{\vec\Pi_{\mathrm{nil},+}}(\tilde\Pi_{\mathrm{id},+})=0,\quad
-R_{\vec\Pi_{\mathrm{nil},+}}(\vec\Pi_{\mathrm{nil},-})=\tilde\Pi_{\mathrm{id},+},\quad
-R_{\vec\Pi_{\mathrm{nil},+}}(\vec\Pi_{\mathrm{nil},+})=0,\quad
-R_{\vec\Pi_{\mathrm{nil},+}}(\tilde\Pi_{\mathrm{id},-})=\vec\Pi_{\mathrm{nil},+},
+R_{\vec\Pi_{\mathrm{nil},-+}}(\tilde\Pi_{\mathrm{id},++})=0,\quad
+R_{\vec\Pi_{\mathrm{nil},-+}}(\vec\Pi_{\mathrm{nil},+-})=\tilde\Pi_{\mathrm{id},++},\quad
+R_{\vec\Pi_{\mathrm{nil},-+}}(\vec\Pi_{\mathrm{nil},-+})=0,\quad
+R_{\vec\Pi_{\mathrm{nil},-+}}(\tilde\Pi_{\mathrm{id},--})=\vec\Pi_{\mathrm{nil},-+},
 $$
 $$
-R_{\tilde\Pi_{\mathrm{id},-}}(\tilde\Pi_{\mathrm{id},+})=0,\quad
-R_{\tilde\Pi_{\mathrm{id},-}}(\vec\Pi_{\mathrm{nil},-})=\vec\Pi_{\mathrm{nil},-},\quad
-R_{\tilde\Pi_{\mathrm{id},-}}(\vec\Pi_{\mathrm{nil},+})=0,\quad
-R_{\tilde\Pi_{\mathrm{id},-}}(\tilde\Pi_{\mathrm{id},-})=\tilde\Pi_{\mathrm{id},-},
+R_{\tilde\Pi_{\mathrm{id},--}}(\tilde\Pi_{\mathrm{id},++})=0,\quad
+R_{\tilde\Pi_{\mathrm{id},--}}(\vec\Pi_{\mathrm{nil},+-})=\vec\Pi_{\mathrm{nil},+-},\quad
+R_{\tilde\Pi_{\mathrm{id},--}}(\vec\Pi_{\mathrm{nil},-+})=0,\quad
+R_{\tilde\Pi_{\mathrm{id},--}}(\tilde\Pi_{\mathrm{id},--})=\tilde\Pi_{\mathrm{id},--},
 $$
 and for $\tilde Q$
 $$
-R_{\tilde Q}(\tilde\Pi_{\mathrm{id},+})=\lambda_+\tilde\Pi_{\mathrm{id},+},\quad
-R_{\tilde Q}(\vec\Pi_{\mathrm{nil},-})=\lambda_-\vec\Pi_{\mathrm{nil},-},\quad
-R_{\tilde Q}(\vec\Pi_{\mathrm{nil},+})=\lambda_+\vec\Pi_{\mathrm{nil},+},\quad
-R_{\tilde Q}(\tilde\Pi_{\mathrm{id},-})=\lambda_-\tilde\Pi_{\mathrm{id},-},
+R_{\tilde Q}(\tilde\Pi_{\mathrm{id},++})=\lambda_+\tilde\Pi_{\mathrm{id},++},\quad
+R_{\tilde Q}(\vec\Pi_{\mathrm{nil},+-})=\lambda_-\vec\Pi_{\mathrm{nil},+-},\quad
+R_{\tilde Q}(\vec\Pi_{\mathrm{nil},-+})=\lambda_+\vec\Pi_{\mathrm{nil},-+},\quad
+R_{\tilde Q}(\tilde\Pi_{\mathrm{id},--})=\lambda_-\tilde\Pi_{\mathrm{id},--},
 $$
 with the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The left and right actions do not coincide: $R_{\tilde Q}$ and $L_{\tilde Q}$ agree on an element exactly when the element is central, that is, on $\mathbb{C}e_t$.
 
-**A general element.** For $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$ the left action on the basis is
+**A general element.** For $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}$ the left action on the basis is
 $$
-L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},+})=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+},\qquad
-L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-})=Q_{2,11}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\tilde\Pi_{\mathrm{id},-},
+L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},++})=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+},\qquad
+L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+-})=Q_{2,11}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\tilde\Pi_{\mathrm{id},--},
 $$
 $$
-L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+})=Q_{2,12}\tilde\Pi_{\mathrm{id},+}+Q_{2,22}\vec\Pi_{\mathrm{nil},+},\qquad
-L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},-})=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
+L_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-+})=Q_{2,12}\tilde\Pi_{\mathrm{id},++}+Q_{2,22}\vec\Pi_{\mathrm{nil},-+},\qquad
+L_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},--})=Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}\tilde\Pi_{\mathrm{id},--},
 $$
 and the right action is
 $$
-R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},+})=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-},\qquad
-R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-})=Q_{2,21}\tilde\Pi_{\mathrm{id},+}+Q_{2,22}\vec\Pi_{\mathrm{nil},-},
+R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},++})=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-},\qquad
+R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+-})=Q_{2,21}\tilde\Pi_{\mathrm{id},++}+Q_{2,22}\vec\Pi_{\mathrm{nil},+-},
 $$
 $$
-R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},+})=Q_{2,11}\vec\Pi_{\mathrm{nil},+}+Q_{2,12}\tilde\Pi_{\mathrm{id},-},\qquad
-R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},-})=Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}.
+R_{\tilde Q_2}(\vec\Pi_{\mathrm{nil},-+})=Q_{2,11}\vec\Pi_{\mathrm{nil},-+}+Q_{2,12}\tilde\Pi_{\mathrm{id},--},\qquad
+R_{\tilde Q_2}(\tilde\Pi_{\mathrm{id},--})=Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}.
 $$
-The two actions are diagonal exactly on the diagonal subalgebra $\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, of which $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ is the member with the prescribed eigenvalues. This is the precise sense in which the Peirce coordinates of $\tilde Q_2=\tilde Q$ are the eigenvalues: $Q_{2,12}=Q_{2,21}=0$ is the condition that both actions be diagonal, and $\tilde Q$ is the member with $Q_{2,11}=\lambda_+$ and $Q_{2,22}=\lambda_-$.
+The two actions are diagonal exactly on the diagonal subalgebra $\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$, of which $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}$ is the member with the prescribed eigenvalues. This is the precise sense in which the Peirce coordinates of $\tilde Q_2=\tilde Q$ are the eigenvalues: $Q_{2,12}=Q_{2,21}=0$ is the condition that both actions be diagonal, and $\tilde Q$ is the member with $Q_{2,11}=\lambda_+$ and $Q_{2,22}=\lambda_-$.
 
 **The four elements of the fixed basis.** The coordinates of $e_t,\vec e_x,\vec e_y,\vec e_z$ in $\mathcal{B}$ are read from the expansions. In the standard case, $Q_x=Q_y=0$ with the standard root $i\vec e_z$, that is $B=-Q_z$ and $\lambda_\pm=Q_t\mp iQ_z$, the nilpotents are
 $$
-\vec\Pi_{\mathrm{nil},-}=\frac{i\vec e_x-\vec e_y}{2},\qquad
-\vec\Pi_{\mathrm{nil},+}=\frac{i\vec e_x+\vec e_y}{2},
+\vec\Pi_{\mathrm{nil},+-}=\frac{i\vec e_x-\vec e_y}{2},\qquad
+\vec\Pi_{\mathrm{nil},-+}=\frac{i\vec e_x+\vec e_y}{2},
 $$
 and
 $$
-e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-},\qquad
-\vec e_x=-i(\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}),\qquad
-\vec e_y=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\qquad
-\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i\tilde\Pi_{\mathrm{id},-}.
+e_t=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--},\qquad
+\vec e_x=-i(\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}),\qquad
+\vec e_y=\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec e_z=-i\tilde\Pi_{\mathrm{id},++}+i\tilde\Pi_{\mathrm{id},--}.
 $$
 Their coordinates are
 $$
@@ -620,11 +658,11 @@ and the left action of the four on the basis is read from the table. In particul
 
 **A general pure element.** Off the axis the coordinates of $\vec e_x,\vec e_y,\vec e_z$ depend on $\vec Q$. For any pure $\vec X$,
 $$
-\vec X=i\,\frac{\vec X\cdot\vec Q}{B}\,(\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-})+X_{12}\vec\Pi_{\mathrm{nil},-}+X_{21}\vec\Pi_{\mathrm{nil},+},
+\vec X=i\,\frac{\vec X\cdot\vec Q}{B}\,(\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--})+X_{12}\vec\Pi_{\mathrm{nil},+-}+X_{21}\vec\Pi_{\mathrm{nil},-+},
 \qquad
-X_{12}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},+}\vec X\tilde\Pi_{\mathrm{id},-},
+X_{12}\tilde\Pi_{\mathrm{id},--}=\vec\Pi_{\mathrm{nil},-+}\vec X\tilde\Pi_{\mathrm{id},--},
 \qquad
-X_{21}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-}\vec X\tilde\Pi_{\mathrm{id},+},
+X_{21}\tilde\Pi_{\mathrm{id},++}=\vec\Pi_{\mathrm{nil},+-}\vec X\tilde\Pi_{\mathrm{id},++},
 $$
 so its coordinates in $\mathcal{B}$ are
 $$
@@ -634,7 +672,7 @@ The standard case is $\vec Q=Q_z\vec e_z$, $B=-Q_z$.
 
 ### The Eigenbasis of Left Multiplication
 
-**A basis of $\mathbb{B}$ is an eigenbasis of $L_{\tilde Q}$ if each of its vectors $b$ satisfies $\tilde Qb=\mu b$ for some scalar $\mu$. The basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ is one. It is the normalised Peirce representative: the two idempotents are the spectral idempotents and the two nilpotents are the corner generators whose scale is fixed by the normalisation. As an arbitrary eigenbasis it is not unique, because each eigenspace is two-dimensional; as this representative it is unique with the normalisation fixed.**
+**A basis of $\mathbb{B}$ is an eigenbasis of $L_{\tilde Q}$ if each of its vectors $b$ satisfies $\tilde Qb=\mu b$ for some scalar $\mu$. The basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ is one. It is the normalised Peirce representative: the two idempotents are the spectral idempotents and the two nilpotents are the corner generators whose scale is fixed by the normalisation. As an arbitrary eigenbasis it is not unique, because each eigenspace is two-dimensional; as this representative it is unique with the normalisation fixed.**
 
 Write
 $$
@@ -642,28 +680,28 @@ L_{\tilde Q}(\tilde Q_2)=\tilde Q\tilde Q_2,\qquad R_{\tilde Q}(\tilde Q_2)=\til
 $$
 An eigenvector of $L_{\tilde Q}$ with eigenvalue $\mu$ is a nonzero element $\tilde Q_2$ with $\tilde Q\tilde Q_2=\mu\tilde Q_2$. The diagonal property of the eigenbasis reads
 $$
-\tilde Q\tilde\Pi_{\mathrm{id},+}=\lambda_+\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},-}=\lambda_+\vec\Pi_{\mathrm{nil},-},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},+}=\lambda_-\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde Q\tilde\Pi_{\mathrm{id},-}=\lambda_-\tilde\Pi_{\mathrm{id},-},
+\tilde Q\tilde\Pi_{\mathrm{id},++}=\lambda_+\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde Q\vec\Pi_{\mathrm{nil},+-}=\lambda_+\vec\Pi_{\mathrm{nil},+-},\qquad
+\tilde Q\vec\Pi_{\mathrm{nil},-+}=\lambda_-\vec\Pi_{\mathrm{nil},-+},\qquad
+\tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--},
 $$
 so the basis is an eigenbasis; the left action in it is diagonal with the values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$.
 
 **The two eigenspaces.** The eigenspaces are two-dimensional:
 $$
-\ker(L_{\tilde Q}-\lambda_+)=\tilde\Pi_{\mathrm{id},+}\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-},
+\ker(L_{\tilde Q}-\lambda_+)=\tilde\Pi_{\mathrm{id},++}\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-},
 \qquad
-\ker(L_{\tilde Q}-\lambda_-)=\tilde\Pi_{\mathrm{id},-}\mathbb{B}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+\ker(L_{\tilde Q}-\lambda_-)=\tilde\Pi_{\mathrm{id},--}\mathbb{B}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}.
 $$
-These are the two minimal **right** ideals. The basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$ is a basis of the first, $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ a basis of the second.
+These are the two minimal **right** ideals. The basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-})$ is a basis of the first, $(\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ a basis of the second.
 
-**Uniqueness.** An arbitrary eigenbasis of $L_{\tilde Q}$ is any pair of bases of these two eigenspaces, so it is not unique. The Peirce basis is the representative singled out by the spectral data: it orders each eigenspace as $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$ and $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$, the diagonal idempotent first, and the pair $(\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})$ is determined up to the reciprocal rescaling before the normalisation, and the normalisation fixes the scale. This is the precise sense in which $\mathcal{B}(\tilde Q)$ is the eigenbasis of $\tilde Q$: it is the unique normalised Peirce basis, not the unique basis of eigenvectors.
+**Uniqueness.** An arbitrary eigenbasis of $L_{\tilde Q}$ is any pair of bases of these two eigenspaces, so it is not unique. The Peirce basis is the representative singled out by the spectral data: it orders each eigenspace as $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-})$ and $(\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$, the diagonal idempotent first, and the pair $(\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-})$ is determined up to the reciprocal rescaling before the normalisation, and the normalisation fixes the scale. This is the precise sense in which $\mathcal{B}(\tilde Q)$ is the eigenbasis of $\tilde Q$: it is the unique normalised Peirce basis, not the unique basis of eigenvectors.
 
 **The left ideals are eigenspaces of right multiplication.** The two minimal left ideals
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+},
 \qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}
 $$
 are not eigenspaces of $L_{\tilde Q}$: each contains one eigenvector for $\lambda_+$ and one for $\lambda_-$. They are the eigenspaces of $R_{\tilde Q}$,
 $$
@@ -677,26 +715,26 @@ The two readings are compared in the table.
 
 | Operator | Eigenvalue | Eigenspace | Dimension over $\mathbb{C}$ | Basis |
 |---|---|---|---|---|
-| $L_{\tilde Q}$ | $\lambda_+$ | $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$ | $2$ | $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$ |
-| $L_{\tilde Q}$ | $\lambda_-$ | $\tilde\Pi_{\mathrm{id},-}\mathbb{B}$ | $2$ | $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ |
-| $R_{\tilde Q}$ | $\lambda_+$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},+}=S_+$ | $2$ | $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ |
-| $R_{\tilde Q}$ | $\lambda_-$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},-}=S_-$ | $2$ | $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ |
+| $L_{\tilde Q}$ | $\lambda_+$ | $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ | $2$ | $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-})$ |
+| $L_{\tilde Q}$ | $\lambda_-$ | $\tilde\Pi_{\mathrm{id},--}\mathbb{B}$ | $2$ | $(\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ |
+| $R_{\tilde Q}$ | $\lambda_+$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},++}=S_+$ | $2$ | $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ |
+| $R_{\tilde Q}$ | $\lambda_-$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},--}=S_-$ | $2$ | $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ |
 
-**Restriction to one left ideal.** On $S_+$ the operator $L_{\tilde Q}$ has the two distinct eigenvalues $\lambda_+,\lambda_-$, with eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$; on $S_-$ it has the same two eigenvalues, with eigenbasis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$. On each, the eigenvalues are distinct, so the eigenbasis is unique up to two independent scales.
+**Restriction to one left ideal.** On $S_+$ the operator $L_{\tilde Q}$ has the two distinct eigenvalues $\lambda_+,\lambda_-$, with eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$; on $S_-$ it has the same two eigenvalues, with eigenbasis $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$. On each, the eigenvalues are distinct, so the eigenbasis is unique up to two independent scales.
 
-**The eigenprojection and the projector.** The element $\tilde\Pi_{\mathrm{id},+}$ is the eigenprojection of the eigenvalue decomposition. The operator $L_{\tilde\Pi_{\mathrm{id},+}}$ is the spectral projector onto the $\lambda_+$-eigenspace of $L_{\tilde Q}$: it sends $\tilde Q_2$ to $\tilde\Pi_{\mathrm{id},+}\tilde Q_2$, the first Peirce component, and its image is the two-dimensional right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$. The two objects must not be confused: $L_{\tilde\Pi_{\mathrm{id},+}}$ is an operator on the four-dimensional algebra, while the spectral projector of the multiplication map is defined on the algebra itself.
+**The eigenprojection and the projector.** The element $\tilde\Pi_{\mathrm{id},++}$ is the eigenprojection of the eigenvalue decomposition. The operator $L_{\tilde\Pi_{\mathrm{id},++}}$ is the spectral projector onto the $\lambda_+$-eigenspace of $L_{\tilde Q}$: it sends $\tilde Q_2$ to $\tilde\Pi_{\mathrm{id},++}\tilde Q_2$, the first Peirce component, and its image is the two-dimensional right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$. The two objects must not be confused: $L_{\tilde\Pi_{\mathrm{id},++}}$ is an operator on the four-dimensional algebra, while the spectral projector of the multiplication map is defined on the algebra itself.
 
 ## Spinors and the Peirce Index
 
-**A spinor space of $\mathbb{B}$ is a minimal nonzero left ideal. The two spinor spaces are $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, each a complex plane, and the algebra is their direct sum.** This is the specialisation of §*Spinors and the Peirce Index* of *The Eigenbasis of a Radial Biquaternion*.
+**A spinor space of $\mathbb{B}$ is a minimal nonzero left ideal. The two spinor spaces are $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, each a complex plane, and the algebra is their direct sum.** This is the specialisation of §*Spinors and the Peirce Index* of *The Eigenbasis of a Radial Biquaternion*.
 
 ### The Two Spinor Spaces
 
 The two spaces are
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+},
 \qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--},
 $$
 each of complex dimension two, and
 $$
@@ -704,26 +742,26 @@ $$
 $$
 A **spinor of the first Peirce copy** is an element of $S_+$; a **spinor of the second Peirce copy** is an element of $S_-$.
 
-**The module structure.** Left multiplication makes $S_+$ and $S_-$ left $\mathbb{B}$-modules, and each is a complex plane: a spinor has two complex coordinates. The two are isomorphic as left modules: right multiplication by $\vec\Pi_{\mathrm{nil},-}$ maps $S_+$ onto $S_-$, with inverse right multiplication by $\vec\Pi_{\mathrm{nil},+}$, because
+**The module structure.** Left multiplication makes $S_+$ and $S_-$ left $\mathbb{B}$-modules, and each is a complex plane: a spinor has two complex coordinates. The two are isomorphic as left modules: right multiplication by $\vec\Pi_{\mathrm{nil},+-}$ maps $S_+$ onto $S_-$, with inverse right multiplication by $\vec\Pi_{\mathrm{nil},-+}$, because
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},
+\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},
 \qquad
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},
 \qquad
-\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}.
+\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+}.
 $$
 They are nevertheless distinct subspaces of $\mathbb{B}$, and the direct sum is the whole algebra.
 
 ### The Left Action and the Definition of the Peirce Index
 
-In the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ of $S_+$, a spinor of the first Peirce copy is
+In the eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ of $S_+$, a spinor of the first Peirce copy is
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+},\qquad Q_{2,11},Q_{2,21}\in\mathbb{C},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+},\qquad Q_{2,11},Q_{2,21}\in\mathbb{C},
 $$
 with the coordinate pair $(Q_{2,11},Q_{2,21})$, the first column of the matrix model of §*Matrices and the Column Correspondence*. Under left multiplication by $\tilde Q$,
 $$
-\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},+}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+},
+\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},++}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},-+},
 $$
 so the coordinate pair is sent to
 $$
@@ -731,53 +769,53 @@ $$
 $$
 A spinor of the second Peirce copy is an element of $S_-$,
 $$
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},\qquad Q_{2,12},Q_{2,22}\in\mathbb{C}.
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}\tilde\Pi_{\mathrm{id},--},\qquad Q_{2,12},Q_{2,22}\in\mathbb{C}.
 $$
-The order of the coefficients follows the eigenbasis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ of $S_-$, in which the eigenvalues are $(\lambda_+,\lambda_-)$, so the coordinate pair is $(Q_{2,12},Q_{2,22})$, the second column of the matrix model of §*Matrices and the Column Correspondence*, and
+The order of the coefficients follows the eigenbasis $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ of $S_-$, in which the eigenvalues are $(\lambda_+,\lambda_-)$, so the coordinate pair is $(Q_{2,12},Q_{2,22})$, the second column of the matrix model of §*Matrices and the Column Correspondence*, and
 $$
-\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-}
+\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},--}
 \longmapsto
 (\lambda_+Q_{2,12},\;\lambda_-Q_{2,22}).
 $$
 **Left versus right multiplication.** The diagonal action displayed above is the action of $L_{\tilde Q}$ on each spinor space, and it carries both eigenvalues. The space $S_+$ is not an eigenspace of $L_{\tilde Q}$; it is the $\lambda_+$-eigenspace of the right multiplication $R_{\tilde Q}$, and $S_-$ is the $\lambda_-$-eigenspace. The distinction is the side on which $\tilde Q$ multiplies: $R_{\tilde Q}$ is scalar on each $S_\pm$, while $L_{\tilde Q}$ carries the two eigenvalues on each. This is the content of §*The Eigenbasis of Left Multiplication*.
 
-The basis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ is part of the definition: writing the two vectors in the other order would exchange the two diagonal values.
+The basis $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ is part of the definition: writing the two vectors in the other order would exchange the two diagonal values.
 
 The two spinor spaces and their coordinates are collected in the table.
 
 | Spinor space | Eigenbasis | Spinor | Coordinates |
 |---|---|---|---|
-| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ | $Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}$ | $(Q_{2,11},Q_{2,21})$, column $1$ |
-| $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ | $Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-}$ | $(Q_{2,12},Q_{2,22})$, column $2$ |
+| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ | $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ | $Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}$ | $(Q_{2,11},Q_{2,21})$, column $1$ |
+| $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ | $Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}$ | $(Q_{2,12},Q_{2,22})$, column $2$ |
 
 **A general element is a pair of spinors.** Every $\tilde Q_2\in\mathbb{B}$ splits as
 $$
-\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},+}+\tilde Q_2\tilde\Pi_{\mathrm{id},-},
+\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},++}+\tilde Q_2\tilde\Pi_{\mathrm{id},--},
 $$
 and the two summands are a spinor of the first Peirce copy and a spinor of the second Peirce copy. In the eigenbasis coordinates they are
 $$
 \tilde Q_2\longmapsto(Q_{2,11},Q_{2,12},Q_{2,21},Q_{2,22}),
 \qquad
-\tilde Q_2\tilde\Pi_{\mathrm{id},+}\longmapsto(Q_{2,11},Q_{2,21}),
+\tilde Q_2\tilde\Pi_{\mathrm{id},++}\longmapsto(Q_{2,11},Q_{2,21}),
 \qquad
-\tilde Q_2\tilde\Pi_{\mathrm{id},-}\longmapsto(Q_{2,12},Q_{2,22}).
+\tilde Q_2\tilde\Pi_{\mathrm{id},--}\longmapsto(Q_{2,12},Q_{2,22}).
 $$
 A general element is therefore not a spinor: it has one spinor component of each Peirce copy.
 
-**Complex dimensions.** Each spinor has two complex components, hence four real parameters. The two spinor spaces have complex dimension two and real dimension four each, and their direct sum has the complex dimension four and the real dimension eight of $\mathbb{B}$. The label "first" versus "second" is fixed by the convention $\tilde\Pi_{\mathrm{id},+}=(e_t+\vec{Ζ})/2$; replacing the square root by its negative, or exchanging the two labels, exchanges the two Peirce copies.
+**Complex dimensions.** Each spinor has two complex components, hence four real parameters. The two spinor spaces have complex dimension two and real dimension four each, and their direct sum has the complex dimension four and the real dimension eight of $\mathbb{B}$. The label "first" versus "second" is fixed by the convention $\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2$; replacing the square root by its negative, or exchanging the two labels, exchanges the two Peirce copies.
 
 ### Matrices and the Column Correspondence
 
 Fix the assignment
 $$
-\tilde\Pi_{\mathrm{id},+}\mapsto E_{11},\qquad
-\vec\Pi_{\mathrm{nil},-}\mapsto E_{12},\qquad
-\vec\Pi_{\mathrm{nil},+}\mapsto E_{21},\qquad
-\tilde\Pi_{\mathrm{id},-}\mapsto E_{22},
+\tilde\Pi_{\mathrm{id},++}\mapsto E_{11},\qquad
+\vec\Pi_{\mathrm{nil},+-}\mapsto E_{12},\qquad
+\vec\Pi_{\mathrm{nil},-+}\mapsto E_{21},\qquad
+\tilde\Pi_{\mathrm{id},--}\mapsto E_{22},
 $$
 where $E_{ij}$ is the matrix unit with $1$ in row $i$ and column $j$. Then every $\tilde Q_2\in\mathbb{B}$ has the unique expansion
 $$
-\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--},
 \qquad Q_{2,ij}\in\mathbb{C},
 $$
 and is represented by
@@ -791,15 +829,15 @@ $$
 
 The two columns are the two spinor spaces:
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}\longleftrightarrow\operatorname{span}\{E_{11},E_{21}\}=\text{column }1,
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\longleftrightarrow\operatorname{span}\{E_{11},E_{21}\}=\text{column }1,
 \qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}\longleftrightarrow\operatorname{span}\{E_{12},E_{22}\}=\text{column }2.
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}\longleftrightarrow\operatorname{span}\{E_{12},E_{22}\}=\text{column }2.
 $$
-The first column of $\mathsf M_2^{Q}(\tilde Q_2)$ is the coordinate vector of $\tilde Q_2\tilde\Pi_{\mathrm{id},+}$, the second is the coordinate vector of $\tilde Q_2\tilde\Pi_{\mathrm{id},-}$.
+The first column of $\mathsf M_2^{Q}(\tilde Q_2)$ is the coordinate vector of $\tilde Q_2\tilde\Pi_{\mathrm{id},++}$, the second is the coordinate vector of $\tilde Q_2\tilde\Pi_{\mathrm{id},--}$.
 
 A spinor of the first Peirce copy
 $$
-\zeta_+=\alpha\tilde\Pi_{\mathrm{id},+}+\beta\vec\Pi_{\mathrm{nil},+}
+\zeta_+=\alpha\tilde\Pi_{\mathrm{id},++}+\beta\vec\Pi_{\mathrm{nil},-+}
 \longleftrightarrow
 \begin{pmatrix}\alpha\\\beta\end{pmatrix}
 $$
@@ -809,7 +847,7 @@ $$
 $$
 whose first column is $\zeta_+$ and whose second column is zero. A spinor of the second Peirce copy
 $$
-\zeta_-=\gamma\vec\Pi_{\mathrm{nil},-}\delta\tilde\Pi_{\mathrm{id},-}
+\zeta_-=\gamma\vec\Pi_{\mathrm{nil},+-}\delta\tilde\Pi_{\mathrm{id},--}
 \longleftrightarrow
 \begin{pmatrix}\gamma\\\delta\end{pmatrix}
 $$
@@ -817,7 +855,7 @@ is represented by the matrix
 $$
 \begin{pmatrix}0&\gamma\\0&\delta\end{pmatrix},
 $$
-whose first column is zero and whose second column is $\zeta_-$. The order $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ is the eigenbasis of $S_-$ used above; it is the order in which the diagonal values are $(\lambda_+,\lambda_-)$.
+whose first column is zero and whose second column is $\zeta_-$. The order $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ is the eigenbasis of $S_-$ used above; it is the order in which the diagonal values are $(\lambda_+,\lambda_-)$.
 
 Multiplication by $\tilde Q$ acts on the first column by $\mathsf M_2^{Q}(\tilde Q)$,
 $$
@@ -843,89 +881,106 @@ The eigenbasis data depend on $\tilde Q$ through its root. The comparison is col
 
 | Object | Depends on $\tilde Q$? |
 |---|---|
-| Root $\vec{Ζ}$ and idempotents $\tilde\Pi_{\mathrm{id},\pm}$ | yes |
-| Corner lines $\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-}$ as subspaces | yes |
-| Left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | yes |
-| Pair $(\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})$ | yes, through the root; the residual scale is removed by the normalisation |
+| Root $\vec{Ζ}$ and idempotents $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | yes |
+| Corner lines $\mathbb{B}_{+-},\mathbb{B}_{-+}$ as subspaces | yes |
+| Left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | yes |
+| Pair $(\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-})$ | yes, through the root; the residual scale is removed by the normalisation |
 | Diagonal values $(\lambda_+,\lambda_-)$ of $L_{\tilde Q}$ | yes |
 | Peirce coordinates of a general element $\tilde Q_2$ | yes |
 
-The eigenbasis is not the standard Peirce basis attached to the fixed root $i\vec e_z$. The two coincide, up to the reciprocal rescaling, exactly when $\vec Q$ is parallel to $\vec e_z$, that is, when $Q_x=Q_y=0$. In that case $\vec{Ζ}=\pm i\vec e_z$, the pair is the standard pair up to the exchange of its two members, and the nilpotents are $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$, in one order or the other, up to the reciprocal rescaling.
+The eigenbasis is not the standard Peirce basis attached to the fixed root $i\vec e_z$. The two coincide, up to the reciprocal rescaling, exactly when $\vec Q$ is parallel to $\vec e_z$, that is, when $Q_x=Q_y=0$. In that case $\vec{Ζ}=\pm i\vec e_z$, the pair is the standard pair up to the exchange of its two members, and the nilpotents are $\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-}$, in one order or the other, up to the reciprocal rescaling.
 
 ## The Eigenbasis Data
 
 Given $\tilde Q$ with $B^2\neq0$, the following data are attached to $\tilde Q$:
 $$
 \vec{Ζ}=-\frac{i\vec Q}{B},\qquad
-\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2},\qquad
-\lambda_\pm=Q_t\pm \beta,
+\tilde\Pi_{\mathrm{id},++}=\frac{e_t+\vec{Ζ}}{2},\qquad
+\lambda_+=Q_t+ \beta,
+,\qquad 
+\vec{Ζ}=-\frac{i\vec Q}{B},\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{e_t-\vec{Ζ}}{2},\qquad
+\lambda_-=Q_t- \beta,
 $$
 $$
-\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},\pm}^2=0,
+\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}^2=0,
+,\qquad 
+\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},+-}^2=0,
 $$
 with the symmetric closed form
 $$
-\vec\Pi_{\mathrm{nil},\pm}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q\pm\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}},
+\vec\Pi_{\mathrm{nil},-+}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}},
+\qquad
+\vec w=\vec e_x+\vec e_y+\vec e_z,\quad \Sigma=Q_x+Q_y+Q_z,
+,\qquad 
+\vec\Pi_{\mathrm{nil},+-}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}},
 \qquad
 \vec w=\vec e_x+\vec e_y+\vec e_z,\quad \Sigma=Q_x+Q_y+Q_z,
 $$
 valid off the cone $\Sigma^2=3B^2$; on that cone the axis charts
 $$
-\vec\Pi_{\mathrm{nil},\pm}=\frac{B\,\vec e_\mu-\dfrac{Q_\mu}{B}\,\vec Q\pm\dfrac{i}{2}\,[\vec Q,\vec e_\mu]}{2\sqrt{Q_\mu^2-B^2}},
+\vec\Pi_{\mathrm{nil},-+}=\frac{B\,\vec e_\mu-\dfrac{Q_\mu}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec e_\mu]}{2\sqrt{Q_\mu^2-B^2}},
+\qquad \mu=x,y,z,
+,\qquad 
+\vec\Pi_{\mathrm{nil},+-}=\frac{B\,\vec e_\mu-\dfrac{Q_\mu}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec e_\mu]}{2\sqrt{Q_\mu^2-B^2}},
 \qquad \mu=x,y,z,
 $$
 cover the pair, at least one of the three being defined, and the defined readings differ by the reciprocal rescaling.
 $$
-\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--},
 $$
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+},\qquad
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--},
 $$
 and every $\tilde Q_2\in\mathbb{B}$ has the unique expansion
 $$
-\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--},
 \qquad Q_{2,ij}\in\mathbb{C},
 $$
 with $\tilde Q_2=\tilde Q$ having $Q_{2,11}=\lambda_+$, $Q_{2,22}=\lambda_-$ and $Q_{2,12}=Q_{2,21}=0$.
 
 **Diagonal property.**
 $$
-\tilde Q\tilde\Pi_{\mathrm{id},+}=\lambda_+\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},-}=\lambda_+\vec\Pi_{\mathrm{nil},-},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},+}=\lambda_-\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde Q\tilde\Pi_{\mathrm{id},-}=\lambda_-\tilde\Pi_{\mathrm{id},-}.
+\tilde Q\tilde\Pi_{\mathrm{id},++}=\lambda_+\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde Q\vec\Pi_{\mathrm{nil},+-}=\lambda_+\vec\Pi_{\mathrm{nil},+-},\qquad
+\tilde Q\vec\Pi_{\mathrm{nil},-+}=\lambda_-\vec\Pi_{\mathrm{nil},-+},\qquad
+\tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}.
 $$
 The eigenbasis of $L_{\tilde Q}$ has eigenvalues
 $$
 (\lambda_+,\lambda_+,\lambda_-,\lambda_-).
 $$
-The $\lambda_+$-eigenspace of $L_{\tilde Q}$ is the right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, with basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$; the $\lambda_-$-eigenspace is $\tilde\Pi_{\mathrm{id},-}\mathbb{B}$, with basis $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$. The two left ideals $S_+,S_-$ are the eigenspaces of $R_{\tilde Q}$, with eigenvalues $\lambda_+,\lambda_-$ respectively. On each left ideal the restriction of $L_{\tilde Q}$ has the distinct eigenvalues $(\lambda_+,\lambda_-)$, so the eigenbasis of that restriction is unique up to two independent scales.
+The $\lambda_+$-eigenspace of $L_{\tilde Q}$ is the right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$, with basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-})$; the $\lambda_-$-eigenspace is $\tilde\Pi_{\mathrm{id},--}\mathbb{B}$, with basis $(\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$. The two left ideals $S_+,S_-$ are the eigenspaces of $R_{\tilde Q}$, with eigenvalues $\lambda_+,\lambda_-$ respectively. On each left ideal the restriction of $L_{\tilde Q}$ has the distinct eigenvalues $(\lambda_+,\lambda_-)$, so the eigenbasis of that restriction is unique up to two independent scales.
 
 **Spinors.**
 A spinor of the first Peirce copy is an element of $S_+$,
 $$
-\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+},
+\zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+},
 \qquad (Q_{2,11},Q_{2,21})\in\mathbb{C}^2,
 $$
 and under left multiplication
 $$
-\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},+}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},+},
+\tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},++}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},-+},
 \qquad\text{that is,}\qquad
 (Q_{2,11},Q_{2,21})\longmapsto(\lambda_+Q_{2,11},\;\lambda_-Q_{2,21}).
 $$
 A spinor of the second Peirce copy is an element of $S_-$,
 $$
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}\tilde\Pi_{\mathrm{id},--},
 \qquad (Q_{2,12},Q_{2,22})\in\mathbb{C}^2,
 $$
 and under left multiplication
 $$
-\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},-},
+\tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},--},
 \qquad\text{that is,}\qquad
 (Q_{2,12},Q_{2,22})\longmapsto(\lambda_+Q_{2,12},\;\lambda_-Q_{2,22}).
 $$
@@ -934,10 +989,10 @@ The two spinor spaces are the two Peirce carriers, which here are the two minima
 **Matrices.**
 With
 $$
-\tilde\Pi_{\mathrm{id},+}\mapsto E_{11},\qquad
-\vec\Pi_{\mathrm{nil},-}\mapsto E_{12},\qquad
-\vec\Pi_{\mathrm{nil},+}\mapsto E_{21},\qquad
-\tilde\Pi_{\mathrm{id},-}\mapsto E_{22},
+\tilde\Pi_{\mathrm{id},++}\mapsto E_{11},\qquad
+\vec\Pi_{\mathrm{nil},+-}\mapsto E_{12},\qquad
+\vec\Pi_{\mathrm{nil},-+}\mapsto E_{21},\qquad
+\tilde\Pi_{\mathrm{id},--}\mapsto E_{22},
 $$
 a general element has the matrix
 $$
@@ -1039,7 +1094,7 @@ $$
 e_\pm=\frac{\tilde Q-\lambda_\mp e_t}{\lambda_\pm-\lambda_\mp}.
 $$
 
-It is unique. The Peirce eigenbasis $(e_+,\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},e_-)$ is unique with the normalisation fixed. Both eigenvalues are non-zero and distinct, and both idempotents are non-trivial. This is the only stratum in which all of these hold at once.
+It is unique. The Peirce eigenbasis $(e_+,\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},e_-)$ is unique with the normalisation fixed. Both eigenvalues are non-zero and distinct, and both idempotents are non-trivial. This is the only stratum in which all of these hold at once.
 
 **The flow.** The element supplies the pure root $\vec U=\vec Q/B$ of $-1$, and $e^{\theta\tilde Q}=e^{\theta Q_t}W(-\theta,B/2\pi)$, with $W$ the Fourier kernel of *Biquaternion Continuous Harmonic Analysis*, §*The Fourier Kernel*. The Hermitian norm of the flow, $\langle\tilde X\rangle_*=\operatorname{Sc}(\tilde X\tilde X^*)$, is
 
@@ -1068,24 +1123,24 @@ $$
 $$
 
 $$
-\boxed{\ \tilde\Pi_{\mathrm{id},+}=\frac12\left(e_t-\frac{i}{B}\vec Q\right)=\frac12 e_t-\frac{iQ_x}{2B}\vec e_x-\frac{iQ_y}{2B}\vec e_y-\frac{iQ_z}{2B}\vec e_z\ }
+\boxed{\ \tilde\Pi_{\mathrm{id},++}=\frac12\left(e_t-\frac{i}{B}\vec Q\right)=\frac12 e_t-\frac{iQ_x}{2B}\vec e_x-\frac{iQ_y}{2B}\vec e_y-\frac{iQ_z}{2B}\vec e_z\ }
 $$
 
 $$
-\boxed{\ \tilde\Pi_{\mathrm{id},-}=\frac12\left(e_t+\frac{i}{B}\vec Q\right)=\frac12 e_t+\frac{iQ_x}{2B}\vec e_x+\frac{iQ_y}{2B}\vec e_y+\frac{iQ_z}{2B}\vec e_z\ }
+\boxed{\ \tilde\Pi_{\mathrm{id},--}=\frac12\left(e_t+\frac{i}{B}\vec Q\right)=\frac12 e_t+\frac{iQ_x}{2B}\vec e_x+\frac{iQ_y}{2B}\vec e_y+\frac{iQ_z}{2B}\vec e_z\ }
 $$
 
 **The two nilpotents.** Put $\vec w=\vec e_x+\vec e_y+\vec e_z$ and $\Sigma=Q_x+Q_y+Q_z$. Away from the exceptional cone $\Sigma^2=3B^2$, they are
 
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil},+}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}}\ }
+\boxed{\ \vec\Pi_{\mathrm{nil},-+}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}}\ }
 $$
 
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil},-}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}}\ }
+\boxed{\ \vec\Pi_{\mathrm{nil},+-}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}}\ }
 $$
 
-with the normalisation $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ for one fixed square root; on the exceptional cone the axis charts replace the symmetric formula.
+with the normalisation $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ for one fixed square root; on the exceptional cone the axis charts replace the symmetric formula.
 
 **The two eigenvalues.**
 
@@ -1099,19 +1154,19 @@ $$
 
 with $\lambda_++\lambda_-=2Q_t$ and $\lambda_+\lambda_-=\langle\tilde Q\rangle_{\natural}$.
 
-**The element.** In the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$,
+**The element.** In the eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$,
 
 $$
-\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+0\cdot\vec\Pi_{\mathrm{nil},-}+0\cdot\vec\Pi_{\mathrm{nil},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}\ }
+\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+0\cdot\vec\Pi_{\mathrm{nil},+-}+0\cdot\vec\Pi_{\mathrm{nil},-+}+\lambda_-\tilde\Pi_{\mathrm{id},--}\ }
 $$
 
 $$
-\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}
+\boxed{\ \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}
 =\frac{\lambda_++\lambda_-}{2}e_t+\frac{\lambda_+-\lambda_-}{2}\vec{Ζ}
 =Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\ }
 $$
 
-with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_+\vec\Pi_{\mathrm{nil},-}+\lambda_-\vec\Pi_{\mathrm{nil},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.
+with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_+\vec\Pi_{\mathrm{nil},+-}+\lambda_-\vec\Pi_{\mathrm{nil},-+}+\lambda_-\tilde\Pi_{\mathrm{id},--}$, is not $\tilde Q$.
 
 ## The Hermitian Subspace and the Anti-Hermitian Subspace
 
@@ -1168,7 +1223,9 @@ $$
 with the two real, distinct, non-zero eigenvalues $\lambda_\pm=q_t\pm q$. The element is Hermitian, and the spectral idempotents
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u)
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)
 $$
 
 are again Hermitian and orthogonal; explicitly
@@ -1209,7 +1266,10 @@ $$
 with the two purely imaginary, distinct, non-zero eigenvalues $i(q'_t\pm r)$. The spectral idempotents are Hermitian,
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u),\qquad
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t- i\vec u),\qquad
+\tilde Q=i(q'_t+r)\,\tfrac12(e_t-i\vec u)+i(q'_t-r)\,\tfrac12(e_t+i\vec u).
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t+ i\vec u),\qquad
 \tilde Q=i(q'_t+r)\,\tfrac12(e_t-i\vec u)+i(q'_t-r)\,\tfrac12(e_t+i\vec u).
 $$
 
@@ -1259,10 +1319,12 @@ so the excluded set is the complex cone $\{|\vec\alpha|=|\vec\beta|,\ \vec\alpha
 The characteristic polynomial is $X^2+B^2$, with the two distinct non-zero eigenvalues $\lambda_\pm=\pm iB$. The spectral idempotents are
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec U),
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t- i\vec U),
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t+ i\vec U),
 $$
 
-and $\tilde Q=B\vec U=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$.
+and $\tilde Q=B\vec U=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}$.
 
 ## The Quaternion Subspace and the Anti-Quaternion Subspace
 
@@ -1338,10 +1400,10 @@ $$
 the trace is $4Q_t$, the determinant is $N^2=\lambda_+^2\lambda_-^2\neq0$, and the matrix has rank four. It is semisimple, with minimal polynomial $(X-\lambda_+)(X-\lambda_-)$, and it decomposes as
 
 $$
-L_{\mathrm{axf}}(\tilde Q)=\lambda_+L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},+})+\lambda_-L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},-}).
+L_{\mathrm{axf}}(\tilde Q)=\lambda_+L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},++})+\lambda_-L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},--}).
 $$
 
-The two spectral projectors $L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},\pm})$ each have trace $2$, rank $2$, determinant $0$ and characteristic polynomial $X^2(X-1)^2$.
+The two spectral projectors $L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},++}),\quad L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},--})$ each have trace $2$, rank $2$, determinant $0$ and characteristic polynomial $X^2(X-1)^2$.
 
 ### The $M_2(\mathbb{C})$ Pauli Representation
 
@@ -1365,7 +1427,9 @@ $$
 with the two distinct non-zero roots $\lambda_\pm=Q_t\pm iB$. The matrix is invertible, of rank two, semisimple, with minimal polynomial $(X-\lambda_+)(X-\lambda_-)$; it is diagonalisable, and its spectral projectors are
 
 $$
-P_\pm=\frac{A-\lambda_\mp\mathrm I_2}{\lambda_\pm-\lambda_\mp}=\mathsf M_2(\tilde\Pi_{\mathrm{id},\pm}),\qquad A=\lambda_+P_++\lambda_-P_-.
+P_+=\frac{A-\lambda_-\mathrm I_2}{\lambda_+-\lambda_-}=\mathsf M_2(\tilde\Pi_{\mathrm{id},++}),\qquad A=\lambda_+P_++\lambda_-P_-.
+,\qquad 
+P_-=\frac{A-\lambda_+\mathrm I_2}{\lambda_--\lambda_+}=\mathsf M_2(\tilde\Pi_{\mathrm{id},--}),\qquad A=\lambda_+P_++\lambda_-P_-.
 $$
 
 ### The $M_4(\mathbb{C})$ Pauli Representation
@@ -1504,10 +1568,10 @@ On $\Sigma_{11}$ one has $\vec r\neq0$, and $A$ splits as $ir_t\mathrm I_2$ plus
 | question | answer |
 |---|---|
 | definition | $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ |
-| descriptions | $\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$; an invertible element with distinct eigenvalues; $\lambda_+e_++\lambda_-e_-$ with $\lambda_\pm$ distinct and non-zero; invertible with a non-trivial Peirce decomposition relative to $\tilde Q$ |
-| normal form | $\tilde Q=Q_te_t+B\vec U$, $\vec U^2=-e_t$, $B^2\neq0$; equivalently $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$ |
+| descriptions | $\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, i.e. regular and radial; apotent; an invertible element with distinct eigenvalues; $\lambda_+e_++\lambda_-e_-$ with $\lambda_\pm$ distinct and non-zero; invertible with a non-trivial Peirce decomposition relative to $\tilde Q$ |
+| normal form | $\tilde Q=Q_te_t+B\vec U$, $\vec U^2=-e_t$, $B^2\neq0$; equivalently $\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}$ |
 | scale | **none**: no potency, no non-zero multiple nilpotent, idempotent or unipotent — the name |
-| Peirce coordinates | $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$; the conditions are $N\neq0$ and $B^2\neq0$ |
+| Peirce coordinates | $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$; the conditions are $N\neq0$ and $B^2\neq0$ |
 | subspaces | $\mathbb{B}_{\Psi}$: $q_te_t+iq\vec u$ with $q_t\neq\pm q$; $\mathbb{B}_{\Phi}$: $iq'_te_t+r\vec u$ with $q'_t\neq\pm r$; $\mathbb{B}_{C}$: empty; $\mathbb{B}_{V}$: $B\vec U$ with $B^2\neq0$; $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$: all elements with non-zero vector part |
 | matrix models | $L_{\mathrm{axf}}$ and $L=\mathrm I_2\otimes A$ have eigenvalues $\lambda_\pm$ each twice, determinant $N^2$, rank $4$; $A$ has eigenvalues $\lambda_\pm$, determinant $N$, rank $2$; all are semisimple |
 | geometry | open dense, of full measure; complex dimension $4$ and real dimension $8$; connected; complement the hypersurface $NB^2=0$ |
@@ -1533,7 +1597,7 @@ $$
 \boxed{\ \tilde Q=\lambda_+\tfrac12\bigl(e_t+\vec{Ζ}\bigr)+\lambda_-\,\tfrac12\bigl(e_t-\vec{Ζ}\bigr),\qquad \lambda_\pm\in\mathbb{C}^\times,\ \lambda_+\neq\lambda_-,\ \vec{Ζ}^2=e_t,\ \vec{Ζ}\neq\pm e_t\ }
 $$
 
-An apotent element is invertible and Radial, semisimple with two distinct non-zero eigenvalues $\lambda_\pm=Q_t\pm iB$ and the unique spectral decomposition $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. No non-zero multiple is nilpotent, idempotent or unipotent, because scaling moves the pair of eigenvalues without ever making them equal or making either vanish: **the name is the name of a failure**. Parametrically the stratum is $\mathbb{C}^2$ of ordered eigenvalue pairs off the diagonal and the axes, times the non-trivial root quadric $\vec{Ζ}\cdot\vec{Ζ}=-1$ of complex dimension $2$, modulo the swap $(\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ})$: complex dimension $4$, real dimension $8$, open, dense and connected in $\mathbb{B}$, and on the quaternion slice exactly the non-zero elements with non-zero vector part — the massive states in motion.
+An apotent element is invertible and Radial, semisimple with two distinct non-zero eigenvalues $\lambda_\pm=Q_t\pm iB$ and the unique spectral decomposition $\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}$, with $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\vec{Ζ})$. No non-zero multiple is nilpotent, idempotent or unipotent, because scaling moves the pair of eigenvalues without ever making them equal or making either vanish: **the name is the name of a failure**. Parametrically the stratum is $\mathbb{C}^2$ of ordered eigenvalue pairs off the diagonal and the axes, times the non-trivial root quadric $\vec{Ζ}\cdot\vec{Ζ}=-1$ of complex dimension $2$, modulo the swap $(\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ})$: complex dimension $4$, real dimension $8$, open, dense and connected in $\mathbb{B}$, and on the quaternion slice exactly the non-zero elements with non-zero vector part — the massive states in motion.
 
 ## Summary of Notation
 
@@ -1548,14 +1612,14 @@ An apotent element is invertible and Radial, semisimple with two distinct non-ze
 | $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\mathbb{B}^\times=\{N\neq0\}$ | the group of invertibles |
 | $\lambda_\pm=Q_t\pm\beta$, $\beta=iB$ | the two eigenvalues |
-| $e_\pm=\tilde\Pi_{\mathrm{id},\pm}$ | the spectral idempotents, unique; the same pair in both notations |
+| $e_+=\tilde\Pi_{\mathrm{id},++},\quad e_-=\tilde\Pi_{\mathrm{id},--}$ | the spectral idempotents, unique; the same pair in both notations |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$ | the modulus |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both bijective on the stratum |
 | $\vec U=\vec Q/B$, $\vec U^2=-e_t$ | the pure unit of the element; $\mathbb{C}[\vec U]\cong\mathbb{C}$ with $\vec U\leftrightarrow i$ |
-| $\vec{Ζ}=-i\vec U$ | the root of $+1$: $\vec{Ζ}^2=e_t$, $\vec{Ζ}\neq\pm e_t$; $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$ |
+| $\vec{Ζ}=-i\vec U$ | the root of $+1$: $\vec{Ζ}^2=e_t$, $\vec{Ζ}\neq\pm e_t$; $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\vec{Ζ})$ |
 | $\vec\zeta,\vec\zeta'$ | the real and imaginary parts of the root, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$, with $\lvert\vec\zeta'\rvert^2=\lvert\vec\zeta\rvert^2+1$, $\vec\zeta\perp\vec\zeta'$ |
 | $q_{\mathrm r}$; $q_{\mathrm r2},q_{\mathrm r3}$ | the component of $\vec Q$ on a declared real unit axis and on an orthonormal pair perpendicular to it |
-| $Q_{\mathrm{id},\pm},Q_{\mathrm{nil},\pm}$ | the four Peirce coordinates: $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$ |
+| $Q_{++},Q_{+-},Q_{-+},Q_{--}$ | the four Peirce coordinates: $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$ |
 | $\mathbb{B}_H$, $\mathbb{B}_{iH}$; $\mathbb{B}_\Psi$, $\mathbb{B}_\Phi$; $\mathbb{B}_C$, $\mathbb{B}_V$ | the quaternion and anti-quaternion subspaces; the Hermitian and anti-Hermitian subspaces; the centre and vector subspaces |
 
 ## Further Reading
@@ -1567,11 +1631,8 @@ An apotent element is invertible and Radial, semisimple with two distinct non-ze
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$, the scaled idempotents.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$, the unipotents and the scalar line.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the null cone, its strata and the group of invertibles.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the null cone, its strata and the group of invertibles.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the discriminant, the spectral criterion and the non-radial cone.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the comparison of the two cones.
-- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the two zero-divisor classes of the arrangement, their status table and the spectral split between them.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and the minimal ideals.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and the unit factor.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.
-- [Potency, the N Norm and the Regular and Radial Strata](potency-the-n-norm-and-the-regular-and-radial-strata.html), for the four-way classification and its disjointness.

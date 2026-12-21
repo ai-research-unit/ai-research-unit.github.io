@@ -119,24 +119,24 @@ The Euclidean form is **not multiplicative**, and the Euclidean norm is not pres
 
 ## The Norm from the Halves
 
-**In the idempotent coordinates the algebraic norm is the product of the two coordinates, $\langle Q\rangle_{*}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, and this is the reason it vanishes exactly when one idempotent coordinate vanishes.**
+**In the idempotent coordinates the algebraic norm is the product of the two coordinates, $\langle Q\rangle_{*}=Q_+Q_-$, and this is the reason it vanishes exactly when one idempotent coordinate vanishes.**
 
-Write $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ with $Q_{\mathrm{id},\pm}=q\pm q'$. Since multiplication is componentwise in the idempotent basis,
-
-$$
-Q\bar Q=(Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-})(Q_{\mathrm{id},+}\Pi_{-}+Q_{\mathrm{id},-}\Pi_{+})=Q_{\mathrm{id},+}Q_{\mathrm{id},-}\Pi_{+}+Q_{\mathrm{id},+}Q_{\mathrm{id},-}\Pi_{-}=Q_{\mathrm{id},+}Q_{\mathrm{id},-},
-$$
-
-using $\bar\Pi_{\pm}=\Pi_{\mp}$. The two coordinates of the norm are equal, as they must be because the norm is real. In the same coordinates,
+Write $Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ with $Q_{\pm}=q\pm q'$. Since multiplication is componentwise in the idempotent basis,
 
 $$
-\|Q\|^{2}=q^{2}+q'{}^{2}=\tfrac12(Q_{\mathrm{id},+}^{2}+Q_{\mathrm{id},-}^{2}),
+Q\bar Q=(Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--})(Q_+\Pi_{\mathrm{id},--}+Q_-\Pi_{\mathrm{id},++})=Q_+Q_-\Pi_{\mathrm{id},++}+Q_+Q_-\Pi_{\mathrm{id},--}=Q_+Q_-,
+$$
+
+using $\bar\Pi_{\mathrm{id},++}=\Pi_{\mathrm{id},--},\quad \bar\Pi_{\mathrm{id},--}=\Pi_{\mathrm{id},++}$. The two coordinates of the norm are equal, as they must be because the norm is real. In the same coordinates,
+
+$$
+\|Q\|^{2}=q^{2}+q'{}^{2}=\tfrac12(Q_+^{2}+Q_-^{2}),
 $$
 
 so the Euclidean norm is the root of the mean of the squares of the two idempotent coordinates, while the algebraic norm is their product. The two are related by
 
 $$
-Q_{\mathrm{id},+}^{2}+Q_{\mathrm{id},-}^{2}=2\|Q\|^{2},\qquad Q_{\mathrm{id},+}Q_{\mathrm{id},-}=\langle Q\rangle_{*} .
+Q_+^{2}+Q_-^{2}=2\|Q\|^{2},\qquad Q_+Q_-=\langle Q\rangle_{*} .
 $$
 
 ## The Norm and the Hermitian Form
@@ -267,10 +267,10 @@ $$
 the pairs with both coordinates nonzero. Each factor $\mathbb{R}^{\times}$ has two connected components, so the product has four, indexed by the signs of the two idempotent coordinates:
 
 $$
-\{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}>0\},\quad \{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}<0\},\quad \{Q_{\mathrm{id},+}<0,Q_{\mathrm{id},-}>0\},\quad \{Q_{\mathrm{id},+}<0,Q_{\mathrm{id},-}<0\}.
+\{Q_+>0,Q_->0\},\quad \{Q_+>0,Q_-<0\},\quad \{Q_+<0,Q_->0\},\quad \{Q_+<0,Q_-<0\}.
 $$
 
-The identity component is $\{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}>0\}=\{\langle Q\rangle_{*}>0,\operatorname{Re}Q>0\}$, isomorphic as a Lie group to $\mathbb{R}^{2}$; it is the image of the exponential map of *Split-Complex Exponential and Lie Group Structure*.
+The identity component is $\{Q_+>0,Q_->0\}=\{\langle Q\rangle_{*}>0,\operatorname{Re}Q>0\}$, isomorphic as a Lie group to $\mathbb{R}^{2}$; it is the image of the exponential map of *Split-Complex Exponential and Lie Group Structure*.
 
 **Non-compactness.** The group ${\mathbb{C}_{\mathrm{spl}}}^{\times}$ is **not compact**: the real units $Q=t$ with $t\ge1$ form an unbounded subset in the Euclidean norm. Equivalently, the unit hyperbola $\{\langle Q\rangle_{*}=1\}$ is unbounded, in contrast with the compact unit circle of $\mathbb{C}$.
 
@@ -278,7 +278,7 @@ The identity component is $\{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}>0\}=\{\langle
 
 **The algebraic norm is definite on the real and the split imaginary lines and identically zero on the two idempotent lines; accordingly every nonzero element of the first two is a plain unit, while the two idempotent lines carry the zero divisors.**
 
-The distinguished one-dimensional subspaces of $\mathbb{C}_{\mathrm{spl}}$ are the eigenspaces of the conjugation, $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ and $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the two idempotent lines $\mathbb{R}\Pi_{+}$ and $\mathbb{R}\Pi_{-}$.
+The distinguished one-dimensional subspaces of $\mathbb{C}_{\mathrm{spl}}$ are the eigenspaces of the conjugation, $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ and $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the two idempotent lines $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$.
 
 ### The Real Subspace $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$
 
@@ -299,10 +299,10 @@ so $(jq')(j/q')=1$. There are no zero divisors on $j\mathbb{R}_{\mathbb{C}_{\mat
 The zero divisors lie on neither eigenspace but on the two diagonal lines
 
 $$
-\mathbb{R}\Pi_{+}=\mathbb{R}(1+j),\qquad \mathbb{R}\Pi_{-}=\mathbb{R}(1-j),
+\mathbb{R}\Pi_{\mathrm{id},++}=\mathbb{R}(1+j),\qquad \mathbb{R}\Pi_{\mathrm{id},--}=\mathbb{R}(1-j),
 $$
 
-on each of which $\langle\cdot\rangle_{*}$ vanishes identically. These lines are not fixed by the conjugation; it swaps them, $\overline{\Pi_{+}}=\Pi_{-}$. They are the two isotropic lines of the form $g$, and their union is the null cone $\mathcal{N}$.
+on each of which $\langle\cdot\rangle_{*}$ vanishes identically. These lines are not fixed by the conjugation; it swaps them, $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$. They are the two isotropic lines of the form $g$, and their union is the null cone $\mathcal{N}$.
 
 ### Summary of the Distribution
 
@@ -310,8 +310,8 @@ on each of which $\langle\cdot\rangle_{*}$ vanishes identically. These lines are
 |---|---|---|---|---|
 | $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | $1$ | $q^{2}$, positive definite | all nonzero, timelike | none |
 | $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | $1$ | $-q'{}^{2}$, negative definite | all nonzero, spacelike | none |
-| $\mathbb{R}\Pi_{+}$ | $1$ | $0$ | none but $0$ | all nonzero |
-| $\mathbb{R}\Pi_{-}$ | $1$ | $0$ | none but $0$ | all nonzero |
+| $\mathbb{R}\Pi_{\mathrm{id},++}$ | $1$ | $0$ | none but $0$ | all nonzero |
+| $\mathbb{R}\Pi_{\mathrm{id},--}$ | $1$ | $0$ | none but $0$ | all nonzero |
 
 So the two eigenspaces of the conjugation are totally invertible, while the two idempotent lines are totally singular; the null cone meets the two eigenspaces only at the origin.
 
@@ -323,7 +323,7 @@ $$
 \langle Q\rangle_{*}=Q\bar Q=q^{2}-q'{}^{2},
 $$
 
-real, of inertia $(1,1)$, indefinite, and multiplicative, $\langle Q_1\star Q_2\rangle_{*}=\langle Q_1\rangle_{*}\langle Q_2\rangle_{*}$. Its polar form is $g(Q_1,Q_2)=q_1q_2-q'_1q'_2$, the split bilinear form; its vanishing set is the two null lines $\mathbb{R}\Pi_{+}\cup\mathbb{R}\Pi_{-}$.
+real, of inertia $(1,1)$, indefinite, and multiplicative, $\langle Q_1\star Q_2\rangle_{*}=\langle Q_1\rangle_{*}\langle Q_2\rangle_{*}$. Its polar form is $g(Q_1,Q_2)=q_1q_2-q'_1q'_2$, the split bilinear form; its vanishing set is the two null lines $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$.
 
 The product has the right unit $1$ and no left unit, hence no two-sided unit, so no element is invertible of $\star$ and the product has no group of invertibles. The two one-sided equations relative to $1$ have the common unique solution $Q/\langle Q\rangle_{*}$ exactly when $\langle Q\rangle_{*}\neq0$, and no solution when the norm vanishes. The criterion is therefore the algebraic norm: a nonzero element is a zero divisor exactly when its norm vanishes, and the elements of non-vanishing norm form the plain group of invertibles
 
@@ -343,15 +343,15 @@ an abelian group with four connected components and non-compact, in contrast wit
 | $Q_1\star Q_2=Q_1\bar Q_2$ | General plain sesquilinear product |
 | $\langle Q\rangle_{*}=Q\bar Q=q^{2}-q'{}^{2}$ | Algebraic norm of $\star$, inertia $(1,1)$ |
 | $g(Q_1,Q_2)=q_1q_2-q'_1q'_2$ | Polarisation of $\langle\cdot\rangle_{*}$, the split bilinear form |
-| $Q_{\mathrm{id},\pm}=q\pm q'$ | Idempotent coordinates, $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ |
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | Idempotents |
-| $\mathcal{N}=\{\langle Q\rangle_{*}=0\}$ | Isotropic cone, the two null lines $\mathbb{R}\Pi_{\pm}$ |
-| $\varrho=\sqrt{|\langle Q\rangle_{*}|}=\sqrt{|Q_{\mathrm{id},+}Q_{\mathrm{id},-}|}$ | Modulus, multiplicative and absolutely homogeneous |
+| $Q_{\pm}=q\pm q'$ | Idempotent coordinates, $Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | Idempotents |
+| $\mathcal{N}=\{\langle Q\rangle_{*}=0\}$ | Isotropic cone, the two null lines $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ |
+| $\varrho=\sqrt{|\langle Q\rangle_{*}|}=\sqrt{|Q_+Q_-|}$ | Modulus, multiplicative and absolutely homogeneous |
 | $\|Q\|=\sqrt{q^{2}+q'{}^{2}}$ | Euclidean norm, the positive definite real norm |
 | $\langle Q,B\rangle_{E}=qb+q'b'$ | Euclidean inner product |
 | $H(Q_1,Q_2)=Q_1\bar Q_2=(q_1q_2-q'_1q'_2)+j(q'_1q_2-q_1q'_2)$ | Hermitian form; real part $g$, indefinite |
 | ${\mathbb{C}_{\mathrm{spl}}}^{\times}=\{\langle Q\rangle_{*}\neq0\}$ | Group of invertibles of the plain product |
-| ${\mathbb{C}_{\mathrm{spl}}}_{0}^{\times}$ | Identity component, $\{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}>0\}$ |
+| ${\mathbb{C}_{\mathrm{spl}}}_{0}^{\times}$ | Identity component, $\{Q_+>0,Q_->0\}$ |
 
 ## Further Reading
 

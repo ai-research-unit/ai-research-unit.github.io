@@ -13,7 +13,7 @@ $$
 
 The two predicates are the ones the partition entry named, and here they give opposite answers. The norm fails: the element is a zero divisor, it has no inverse, and it lies on the wall of the group of invertibles. The vector square holds: the two eigenvalues are distinct, the eigenbasis exists, and the corner decomposition attached to the element is unique.
 
-**The potency name.** The stratum is the **scaled idempotent stratum** $\Sigma_{01}$: every element is $\alpha\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent and $\alpha=2Q_t$.
+**The potency name.** The stratum is the **scaled idempotent stratum** $\Sigma_{01}$: every element is $\alpha\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent and $\alpha=2Q_t$.
 
 Every element of the stratum is a non-zero complex multiple of a primitive idempotent, with coefficient $\alpha=2Q_t\neq0$; every spectral description survives because the two eigenvalues $\alpha$ and $0$ are distinct; and every description that needs a magnitude fails, because the magnitude is zero. One predicate is false and the other is true, and the descriptions divide exactly along that line.
 
@@ -47,7 +47,7 @@ Nothing below is a model of a photon. The stratum is cut on the algebra by two e
 | the modulus and the place where the polar word has no value | [The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html) |
 | the exponential, the root supplied by the element and the degenerate boundary | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
 | the rank of left and right multiplication, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
-| the multiplicative norm, the group of invertibles and the null cone | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the multiplicative norm, the group of invertibles and the null cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 
 The remaining rows supply what the entry uses and does not build: the eigenbasis on the Radial part, the projective geometry of the null quadric, the idempotent calculus of the module, and the exponential with its degenerate boundary.
 
@@ -68,9 +68,9 @@ Five descriptions coincide. An element of the stratum is: a null element with no
 
 The dimension is three complex and six real, the same as the spectral stratum and one less than the open stratum in each count. The stratum is Zariski-open and dense in the null cone, smooth, connected, and a cone with its apex removed.
 
-Over sixty random null elements, built as $Q_t(e_t+\vec\zeta)$ with $\vec\zeta^{2}=e_t$, the norm vanished to $5.2\times10^{-14}$ and the idempotent $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ satisfied $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ to $2.0\times10^{-15}$.
+Over sixty random null elements, built as $Q_t(e_t+\vec\zeta)$ with $\vec\zeta^{2}=e_t$, the norm vanished to $5.2\times10^{-14}$ and the idempotent $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ satisfied $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ to $2.0\times10^{-15}$.
 
-In the potency vocabulary the cone splits exactly. A lightlike element with $Q_t\neq0$ is the scaled idempotent $\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha=2Q_t$, and a lightlike element with $Q_t=0$ is a nilpotent; the light ray of the material slice is the first family, because on that slice the only nilpotent is the apex.
+In the potency vocabulary the cone splits exactly. A lightlike element with $Q_t\neq0$ is the scaled idempotent $\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t$, and a lightlike element with $Q_t=0$ is a nilpotent; the light ray of the material slice is the first family, because on that slice the only nilpotent is the apex.
 
 ### Two Predicates, Opposite Answers
 
@@ -107,10 +107,10 @@ and they are proportional only if $Q_t=0$ or $\vec Q=0$, neither of which holds 
 | predicate | $N=0$, $B^{2}\neq0$ | the two invariants |
 | cone difference | $\mathcal N\setminus\mathcal S$ | the position among the strata |
 | scalar part | $Q_t\neq0$ on $\mathcal N$ | the eigenvalue sum, half of it |
-| idempotent form | $\alpha\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}\neq0,e_t$ | the direction and the coefficient |
+| idempotent form | $\alpha\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}\neq0,e_t$ | the direction and the coefficient |
 | spectrum | $\{\alpha,0\}$, $\alpha\neq0$ | the spectral type |
 
-The descriptions are equivalent and each names a different datum. The pair $(\alpha,\tilde\Pi_{\mathrm{id}})$ is determined by the element, and the element by the pair, so the correspondence is a bijection and not a parametrisation with a kernel. That matters for what follows: there is no redundancy in the decomposition of a null element, and the only freedom is the freedom to describe the same element twice.
+The descriptions are equivalent and each names a different datum. The pair $(\alpha,\tilde Q_{\mathrm{id}})$ is determined by the element, and the element by the pair, so the correspondence is a bijection and not a parametrisation with a kernel. That matters for what follows: there is no redundancy in the decomposition of a null element, and the only freedom is the freedom to describe the same element twice.
 
 The second description is the one that survives every later test. An element of the stratum is a scaled projector, and the projection is primitive: it is not a sum of two non-zero orthogonal idempotents. Everything in §*The Description That Survives* is a consequence of primitivity, and everything in §*The Description That Fails* is a consequence of the scale being a scale of a null object.
 
@@ -121,16 +121,16 @@ The stratum is the total space of a punctured-line bundle.
 $$
 \mathbb{C}^{\times}\times\{\text{primitive idempotents}\}\longrightarrow\Sigma_{01},
 \qquad
-(\alpha,\tilde\Pi_{\mathrm{id}})\mapsto\alpha\tilde\Pi_{\mathrm{id}} .
+(\alpha,\tilde Q_{\mathrm{id}})\mapsto\alpha\tilde Q_{\mathrm{id}} .
 $$
 
-The base is a smooth affine quadric with two points removed. A primitive idempotent is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec Z)$ with $\vec Z^{2}=e_t$, a root of $+1$; a root that is a pure vector has $\vec Z=\vec\zeta\in\mathbb{C}^{3}$ with
+The base is a smooth affine quadric with two points removed. A primitive idempotent is $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+\vec Z)$ with $\vec Z^{2}=e_t$, a root of $+1$; a root that is a pure vector has $\vec Z=\vec\zeta\in\mathbb{C}^{3}$ with
 
 $$
 \zeta_x^{2}+\zeta_y^{2}+\zeta_z^{2}=-1,
 $$
 
-which is an affine quadric of complex dimension two. The two roots that are not pure vectors are the central ones $\vec Z=\pm e_t$, which give $\tilde\Pi_{\mathrm{id}}=e_t$ and $\tilde\Pi_{\mathrm{id}}=0$; they are the two points removed. After removing them and multiplying by $\mathbb{C}^{\times}$ the count is $2+1=3$ complex and $4+2=6$ real.
+which is an affine quadric of complex dimension two. The two roots that are not pure vectors are the central ones $\vec Z=\pm e_t$, which give $\tilde Q_{\mathrm{id}}=e_t$ and $\tilde Q_{\mathrm{id}}=0$; they are the two points removed. After removing them and multiplying by $\mathbb{C}^{\times}$ the count is $2+1=3$ complex and $4+2=6$ real.
 
 The base is the complexified celestial sphere. The Hermitian idempotents are $\vec\zeta=i\vec n$ with $\vec n\in S^{2}$, and they form a two-sphere inside the quadric, since $(i\vec n)^{2}=e_t$ for every real unit $\vec n$. So the real directions sit in the complex directions as the real slice of the quadric, and the rest of the quadric is the complexification.
 
@@ -164,9 +164,9 @@ The stratum lies on the boundary of the group of invertibles. A path in $\Sigma_
 The element is a scale times a primitive idempotent, and both factors are determined by the element.
 
 $$
-\tilde Q=\alpha\,\tilde\Pi_{\mathrm{id}},\qquad
+\tilde Q=\alpha\,\tilde Q_{\mathrm{id}},\qquad
 \alpha=2Q_t,\qquad
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac{1}{2}\left(e_t+\vec\zeta\right),\qquad
+\tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac{1}{2}\left(e_t+\vec\zeta\right),\qquad
 \vec\zeta=\frac{\vec Q}{Q_t},\qquad
 \vec\zeta^{2}=e_t .
 $$
@@ -174,45 +174,45 @@ $$
 The idempotent has trace one half in the scalar part and norm zero.
 
 $$
-\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12,\qquad
-N(\tilde\Pi_{\mathrm{id}})=0,\qquad
-B^{2}(\tilde\Pi_{\mathrm{id}})=-\tfrac14 .
+\operatorname{Sc}\tilde Q_{\mathrm{id}}=\tfrac12,\qquad
+N(\tilde Q_{\mathrm{id}})=0,\qquad
+B^{2}(\tilde Q_{\mathrm{id}})=-\tfrac14 .
 $$
 
-Each null line contains exactly one idempotent. On the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}$ the equation $(\alpha\tilde\Pi_{\mathrm{id}})^{2}=\alpha\tilde\Pi_{\mathrm{id}}$ reduces to $\alpha^{2}=\alpha$, whose solutions are $0$ and $1$. Computed: $\alpha=2$ misses idempotence by $1.55$ and $\alpha=i$ by $1.10$.
+Each null line contains exactly one idempotent. On the line $\mathbb{C}\tilde Q_{\mathrm{id}}$ the equation $(\alpha\tilde Q_{\mathrm{id}})^{2}=\alpha\tilde Q_{\mathrm{id}}$ reduces to $\alpha^{2}=\alpha$, whose solutions are $0$ and $1$. Computed: $\alpha=2$ misses idempotence by $1.55$ and $\alpha=i$ by $1.10$.
 
 ### The Scale and the Direction
 
 The element factors, and the factorisation is unique.
 
 $$
-\tilde Q=\alpha\tilde\Pi_{\mathrm{id}},\qquad
+\tilde Q=\alpha\tilde Q_{\mathrm{id}},\qquad
 \alpha=2Q_t,\qquad
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{\alpha},\qquad
-\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}} .
+\tilde Q_{\mathrm{id}}=\frac{\tilde Q}{\alpha},\qquad
+\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}} .
 $$
 
-The identity $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ becomes $\tilde Q^{2}=2Q_t^{2}e_t+2Q_t\vec Q=2Q_t\tilde Q$ after substituting $B^{2}=-Q_t^{2}$; dividing by $4Q_t^{2}$ gives $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$.
+The identity $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ becomes $\tilde Q^{2}=2Q_t^{2}e_t+2Q_t\vec Q=2Q_t\tilde Q$ after substituting $B^{2}=-Q_t^{2}$; dividing by $4Q_t^{2}$ gives $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$.
 
 **The direction is a root of $+1$ and not an isotropic vector.** The vector part of a null element is not isotropic: $\vec\zeta=\vec Q/Q_t$ satisfies $\vec\zeta^{2}=e_t$, which in components is $\zeta_x^{2}+\zeta_y^{2}+\zeta_z^{2}=-1$, so its vector square is $B^{2}(\vec\zeta)=-1$ and not zero. This is the opposite of the previous stratum, where the vector part was isotropic and the scalar part was arbitrary. The two mixed strata divide the null directions of the algebra between them: one carries the isotropic vectors, the other the roots of $+1$.
 
 The idempotent is a projector of trace one half and norm zero.
 
 $$
-\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12,\qquad
-N(\tilde\Pi_{\mathrm{id}})=0,\qquad
-B^{2}(\tilde\Pi_{\mathrm{id}})=-\tfrac14,\qquad
-\operatorname{Sc}\tilde\Pi_{\mathrm{id}}'=\tfrac12,\qquad
-N(\tilde\Pi_{\mathrm{id}}')=0 .
+\operatorname{Sc}\tilde Q_{\mathrm{id}}=\tfrac12,\qquad
+N(\tilde Q_{\mathrm{id}})=0,\qquad
+B^{2}(\tilde Q_{\mathrm{id}})=-\tfrac14,\qquad
+\operatorname{Sc}\tilde Q_{\mathrm{id}}'=\tfrac12,\qquad
+N(\tilde Q_{\mathrm{id}}')=0 .
 $$
 
 The two idempotents of the pair are both null, and their sum is invertible.
 
 $$
-e_t=\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}',\qquad
+e_t=\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}',\qquad
 N(e_t)=1,\qquad
-N(\tilde\Pi_{\mathrm{id}})=N(\tilde\Pi_{\mathrm{id}}')=0,\qquad
-\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=0 .
+N(\tilde Q_{\mathrm{id}})=N(\tilde Q_{\mathrm{id}}')=0,\qquad
+\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{id}}'=0 .
 $$
 
 So the identity of the algebra is the sum of two null idempotents, and neither summand is degenerate in the spectral sense. The null cone contains the pieces of an invertible element and not the unit; that is the whole difference between this stratum and the open one.
@@ -221,12 +221,12 @@ So the identity of the algebra is the sum of two null idempotents, and neither s
 
 The two invariants measure different things, and the idempotent separates them.
 
-| quantity | value on $\tilde\Pi_{\mathrm{id}}$ | what it measures |
+| quantity | value on $\tilde Q_{\mathrm{id}}$ | what it measures |
 | --- | --- | --- |
-| $\operatorname{Sc}\tilde\Pi_{\mathrm{id}}$ | $\tfrac12$ | the weight, half the trace in the matrix model |
-| $N(\tilde\Pi_{\mathrm{id}})$ | $0$ | the multiplicative invariant |
-| $B^{2}(\tilde\Pi_{\mathrm{id}})$ | $-\tfrac14$ | the discriminant, the separation of the modes |
-| $\operatorname{rank}\tilde\Pi_{\mathrm{id}}$ | $1$ | the primitivity, in the matrix model |
+| $\operatorname{Sc}\tilde Q_{\mathrm{id}}$ | $\tfrac12$ | the weight, half the trace in the matrix model |
+| $N(\tilde Q_{\mathrm{id}})$ | $0$ | the multiplicative invariant |
+| $B^{2}(\tilde Q_{\mathrm{id}})$ | $-\tfrac14$ | the discriminant, the separation of the modes |
+| $\operatorname{rank}\tilde Q_{\mathrm{id}}$ | $1$ | the primitivity, in the matrix model |
 
 In the matrix model the idempotent is a rank-one projector with trace one. Its image is one-dimensional, its kernel is three-dimensional, and its determinant vanishes. So the four numbers are one number and one rank: the projector is normalised by its trace and annihilated by its determinant.
 
@@ -241,7 +241,7 @@ $$
 \tilde Q\longmapsto\frac{\tilde Q}{2Q_t}\quad\text{succeeds}.
 $$
 
-The replacement is not a convention, because it is unique. On the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}$ the idempotence condition is $\alpha^{2}=\alpha$, so the only idempotents on the line are $0$ and $\tilde\Pi_{\mathrm{id}}$ itself; the value $\alpha=1$ is forced, and the induced map on the projectivisation is a section. Computed: $\alpha=2$ misses idempotence by $1.55$ and $\alpha=i$ by $1.10$, so neither a real rescaling nor a phase rescaling preserves the normalisation.
+The replacement is not a convention, because it is unique. On the line $\mathbb{C}\tilde Q_{\mathrm{id}}$ the idempotence condition is $\alpha^{2}=\alpha$, so the only idempotents on the line are $0$ and $\tilde Q_{\mathrm{id}}$ itself; the value $\alpha=1$ is forced, and the induced map on the projectivisation is a section. Computed: $\alpha=2$ misses idempotence by $1.55$ and $\alpha=i$ by $1.10$, so neither a real rescaling nor a phase rescaling preserves the normalisation.
 
 So the phase of the coefficient is a datum and not a representative. A reader who is used to scaling a spinor by a phase will expect the ray to be indifferent to it. The algebra says the opposite: the ray is a projective class, and the idempotent is the canonical representative of the class, so any change of the representative is a change of the element and not a change of description.
 
@@ -252,7 +252,7 @@ The same statement read forwards is that null lines split into two kinds. A line
 The direction fixes the spectral data and the scale fixes the eigenvalue.
 
 $$
-\tilde\Pi_{\mathrm{id}}\ \text{fixed}\ \Longrightarrow\ e_\pm,\ \vec\zeta,\ \text{the idempotent pair, the kernels fixed};\qquad
+\tilde Q_{\mathrm{id}}\ \text{fixed}\ \Longrightarrow\ e_\pm,\ \vec\zeta,\ \text{the idempotent pair, the kernels fixed};\qquad
 \alpha\ \text{fixed}\ \Longrightarrow\ \text{the eigenvalue fixed}.
 $$
 
@@ -268,12 +268,12 @@ The spectrum is $\{\alpha,0\}$ with distinct roots, so every spectral object exi
 
 $$
 p_{\tilde Q}(X)=X(X-\alpha),\qquad
-e_{+}=\tilde\Pi_{\mathrm{id}},\qquad
-e_{-}=e_t-\tilde\Pi_{\mathrm{id}},\qquad
+e_{+}=\tilde Q_{\mathrm{id}},\qquad
+e_{-}=e_t-\tilde Q_{\mathrm{id}},\qquad
 \tilde Q=\alpha\,e_{+}+0\cdot e_{-}.
 $$
 
-The two spectral idempotents are both in the stratum, and they are orthogonal. So the identity decomposes into two null idempotents: $e_t=\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'$ with $N=1$, $N(\tilde\Pi_{\mathrm{id}})=N(\tilde\Pi_{\mathrm{id}}')=0$.
+The two spectral idempotents are both in the stratum, and they are orthogonal. So the identity decomposes into two null idempotents: $e_t=\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}'$ with $N=1$, $N(\tilde Q_{\mathrm{id}})=N(\tilde Q_{\mathrm{id}}')=0$.
 
 The powers are linear in the element.
 
@@ -325,9 +325,9 @@ L_{\tilde Q}\big|_{\text{eigenbasis}}=\operatorname{diag}(\alpha,\alpha,0,0),\qq
 R_{\tilde Q}\big|_{\text{eigenbasis}}=\operatorname{diag}(\alpha,0,\alpha,0).
 $$
 
-Four joint eigenvectors exist. The element commutes with itself, so $L_{\tilde Q}$ and $R_{\tilde Q}$ commute; the four basis vectors $\tilde\Pi_{\mathrm{id}}$, $\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},+}$, $\tilde\Pi_{\mathrm{id}}'$ are simultaneous eigenvectors with the pairs $(\alpha,\alpha)$, $(\alpha,0)$, $(0,\alpha)$, $(0,0)$. Computed: the commutator was $2.8\times10^{-16}$, both operators were diagonalisable with spectra $\{\alpha,\alpha,0,0\}$, and each had rank two.
+Four joint eigenvectors exist. The element commutes with itself, so $L_{\tilde Q}$ and $R_{\tilde Q}$ commute; the four basis vectors $\tilde Q_{\mathrm{id}}$, $\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},+-}$, $\tilde Q_{\mathrm{id}}'$ are simultaneous eigenvectors with the pairs $(\alpha,\alpha)$, $(\alpha,0)$, $(0,\alpha)$, $(0,0)$. Computed: the commutator was $2.8\times10^{-16}$, both operators were diagonalisable with spectra $\{\alpha,\alpha,0,0\}$, and each had rank two.
 
-The right eigenvalue is the value index. It is $\alpha$ on the spinor space $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and zero on $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id}}'$. So the two spinor spaces are distinguished by the right action and not by the left: the left action gives each of them the same spectrum, and the right action separates them. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+The right eigenvalue is the value index. It is $\alpha$ on the spinor space $S_{+}=\mathbb{B}\tilde Q_{\mathrm{id}}$ and zero on $S_{-}=\mathbb{B}\tilde Q_{\mathrm{id}}'$. So the two spinor spaces are distinguished by the right action and not by the left: the left action gives each of them the same spectrum, and the right action separates them. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 This is the sharpest contrast with the previous stratum. There the two eigenvalues coincided, the centraliser was the dual numbers, and the joint eigenspace was one line. Here the eigenvalues are distinct, the centraliser is $\mathbb{C}\oplus\mathbb{C}$, and there are four joint eigenvectors. Both strata are degenerate in one predicate; only one of them is degenerate in its eigenstructure.
 
@@ -336,7 +336,7 @@ This is the sharpest contrast with the previous stratum. There the two eigenvalu
 The centraliser is the span of the two idempotents.
 
 $$
-\mathbb{C}[\tilde Q]=\{a\tilde\Pi_{\mathrm{id}}+b\tilde\Pi_{\mathrm{id}}'\}\cong\mathbb{C}\oplus\mathbb{C},
+\mathbb{C}[\tilde Q]=\{a\tilde Q_{\mathrm{id}}+b\tilde Q_{\mathrm{id}}'\}\cong\mathbb{C}\oplus\mathbb{C},
 \qquad
 \dim_{\mathbb{C}}\mathbb{C}[\tilde Q]=2 .
 $$
@@ -344,10 +344,10 @@ $$
 It contains exactly four idempotents.
 
 $$
-0,\qquad e_t,\qquad \tilde\Pi_{\mathrm{id}},\qquad \tilde\Pi_{\mathrm{id}}' .
+0,\qquad e_t,\qquad \tilde Q_{\mathrm{id}},\qquad \tilde Q_{\mathrm{id}}' .
 $$
 
-Solving $a^{2}=a$ and $2ab+b^{2}=b$ gives $(a,b)\in\{(0,0),(1,0),(0,1),(1,-1)\}$, and the fourth pair gives $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$. All four were checked to $1.9\times10^{-16}$, and no random element commuted with $\tilde Q$ in two hundred draws.
+Solving $a^{2}=a$ and $2ab+b^{2}=b$ gives $(a,b)\in\{(0,0),(1,0),(0,1),(1,-1)\}$, and the fourth pair gives $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$. All four were checked to $1.9\times10^{-16}$, and no random element commuted with $\tilde Q$ in two hundred draws.
 
 A four-idempotent centraliser is what a two-point spectrum gives. A dual-number centraliser has two; a $\mathbb{C}\oplus\mathbb{C}$ has four; the whole algebra has infinitely many. So the count of idempotents in the centraliser is a rough measure of how much of the spectrum is alive, and the three strata order as two, four and infinitely many.
 
@@ -366,7 +366,7 @@ There is no growth in the power. The previous stratum had a defect that accumula
 The functional calculus is evaluation at two points.
 
 $$
-f(\tilde Q)=f(\alpha)\tilde\Pi_{\mathrm{id}}+f(0)\tilde\Pi_{\mathrm{id}}',
+f(\tilde Q)=f(\alpha)\tilde Q_{\mathrm{id}}+f(0)\tilde Q_{\mathrm{id}}',
 $$
 
 which is the two-term writing read as an algebra homomorphism. It is the exact analogue of the open stratum's $f(\eta_{+})e_+ + f(\eta_{-})e_-$, with one of the two values fixed at zero.
@@ -428,7 +428,7 @@ $$
 
 The vanishing of the norm is the vanishing of the product with the conjugate. That is one line and it is the exact statement: $N(\tilde Q)=0$ means $\tilde Q\tilde Q^{\natural}=0$, so the conjugate is a non-zero element that the element annihilates. In a division algebra this cannot happen; here it happens on a cone of real dimension six.
 
-The left multiplication is onto, not invertible. Its image is the right ideal $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, of complex dimension two, and its kernel is the plane $\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$. So the element maps a four-dimensional algebra onto a two-dimensional ideal and kills a two-dimensional ideal, and the count adds up: $2+2=4$.
+The left multiplication is onto, not invertible. Its image is the right ideal $\tilde Q_{\mathrm{id}}\mathbb{B}$, of complex dimension two, and its kernel is the plane $\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}'$. So the element maps a four-dimensional algebra onto a two-dimensional ideal and kills a two-dimensional ideal, and the count adds up: $2+2=4$.
 
 ### No Logarithm
 
@@ -501,9 +501,9 @@ $$
 The two kernels are different planes that meet in one line.
 
 $$
-\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
-\ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
-\ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}' .
+\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}',\qquad
+\ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}',\qquad
+\ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde Q_{\mathrm{id}}' .
 $$
 
 Computed: both ranks are two, the sum of the two kernels is three-dimensional, and the intersection is one-dimensional.
@@ -520,21 +520,21 @@ $$
 Left and right multiplication have different kernels.
 
 $$
-\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
-\ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',
+\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}',\qquad
+\ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}',
 $$
 
-where $\vec\Pi_{\mathrm{nil},+}\in S_{+}$ and $\vec\Pi_{\mathrm{nil},-}\in S_{-}$ are the nilpotents of the pair. Each kernel is a complex plane, and the two are distinct: the left action kills the nilpotent of $S_{+}$, the right action kills the nilpotent of $S_{-}$, and only the frozen line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ is common.
+where $\vec\Pi_{\mathrm{nil},+-}\in S_{+}$ and $\vec\Pi_{\mathrm{nil},-+}\in S_{-}$ are the nilpotents of the pair. Each kernel is a complex plane, and the two are distinct: the left action kills the nilpotent of $S_{+}$, the right action kills the nilpotent of $S_{-}$, and only the frozen line $\mathbb{C}\tilde Q_{\mathrm{id}}'$ is common.
 
 The shared line is the frozen mode.
 
 $$
-\ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}'.
+\ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde Q_{\mathrm{id}}'.
 $$
 
-Computed: both kernels are two-dimensional, their sum is three-dimensional, and their intersection is one-dimensional. The line is spanned by $\tilde\Pi_{\mathrm{id}}'$, the idempotent of the zero eigenvalue, which satisfies $\tilde\Pi_{\mathrm{id}}'\tilde Q=\tilde Q\tilde\Pi_{\mathrm{id}}'=0$.
+Computed: both kernels are two-dimensional, their sum is three-dimensional, and their intersection is one-dimensional. The line is spanned by $\tilde Q_{\mathrm{id}}'$, the idempotent of the zero eigenvalue, which satisfies $\tilde Q_{\mathrm{id}}'\tilde Q=\tilde Q\tilde Q_{\mathrm{id}}'=0$.
 
-So the two one-sided readings lose different information. The left action annihilates the plane $\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$; the right action annihilates $\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$. Only the frozen line is lost on both sides, and everything else that is lost is lost on one side only.
+So the two one-sided readings lose different information. The left action annihilates the plane $\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}'$; the right action annihilates $\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}'$. Only the frozen line is lost on both sides, and everything else that is lost is lost on one side only.
 
 The element itself is in neither kernel. $\tilde Q^{2}=\alpha\tilde Q\neq0$, so the element is not annihilated by itself on either side; it is annihilated by its conjugate, which is a different element of the stratum. That is the exact shape of a zero divisor: the annihilator is not the element but its mirror.
 
@@ -543,9 +543,9 @@ The element itself is in neither kernel. $\tilde Q^{2}=\alpha\tilde Q\neq0$, so 
 The two spinor spaces are the minimal left ideals.
 
 $$
-S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id}}=\mathbb{C}\tilde\Pi_{\mathrm{id}}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},
+S_{+}=\mathbb{B}\tilde Q_{\mathrm{id}}=\mathbb{C}\tilde Q_{\mathrm{id}}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-},
 \qquad
-S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id}}'=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',
+S_{-}=\mathbb{B}\tilde Q_{\mathrm{id}}'=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}',
 \qquad
 \mathbb{B}=S_{+}\oplus S_{-}.
 $$
@@ -580,14 +580,14 @@ All three outcomes occur, and the two exceptional ones need special pairs.
 
 | outcome | witness | what the pair has to be |
 | --- | --- | --- |
-| in the stratum | $\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+}$ | any non-orthogonal pair whose product is idempotent up to scale |
-| the origin | $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ | orthogonal idempotents |
-| the nilpotent stratum | $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id}}'=bE_{12}$ | a complementary pair with one corner turned on |
+| in the stratum | $\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++}$ | any non-orthogonal pair whose product is idempotent up to scale |
+| the origin | $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ | orthogonal idempotents |
+| the nilpotent stratum | $\tilde\Pi_{\mathrm{id},++}\tilde Q_{\mathrm{id}}'=bE_{12}$ | a complementary pair with one corner turned on |
 
-The third witness is the interesting one. With $\tilde\Pi_{\mathrm{id}}'=\tilde\Pi_{\mathrm{id},-}+bE_{12}$ for $b\neq0$, which is again a primitive idempotent, the product is
+The third witness is the interesting one. With $\tilde Q_{\mathrm{id}}'=\tilde\Pi_{\mathrm{id},--}+bE_{12}$ for $b\neq0$, which is again a primitive idempotent, the product is
 
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id}}'=bE_{12}=\frac{b}{2}\left(\vec e_x+i\vec e_y\right),
+\tilde\Pi_{\mathrm{id},++}\tilde Q_{\mathrm{id}}'=bE_{12}=\frac{b}{2}\left(\vec e_x+i\vec e_y\right),
 $$
 
 a non-zero nilpotent of index two: $N=0$, $B^{2}=0$, and the square vanishes. Computed for $b=1.7$: the product had $N=0$, $B^{2}=0$ and square zero, while both factors were idempotents of norm zero.
@@ -646,12 +646,12 @@ $$
 The normal form is
 
 $$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2q_t\in\mathbb{R}^{\times},\qquad
-\tilde\Pi_{\mathrm{id}}=\frac{1}{2}(e_t+i\vec u),\qquad
-\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},
+\tilde Q=c\,\tilde Q_{\mathrm{id}},\qquad c=2q_t\in\mathbb{R}^{\times},\qquad
+\tilde Q_{\mathrm{id}}=\frac{1}{2}(e_t+i\vec u),\qquad
+\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}},
 $$
 
-with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2q_t,0\}$ and $B^2=-q_t^2$. Thus every Hermitian scaled idempotent is a non-zero real multiple of a Hermitian idempotent.
+with $\tilde Q_{\mathrm{id}}$ Hermitian. The spectrum is $\{2q_t,0\}$ and $B^2=-q_t^2$. Thus every Hermitian scaled idempotent is a non-zero real multiple of a Hermitian idempotent.
 
 Multiplication by $i$ sends this element to
 
@@ -691,14 +691,14 @@ $$
 The normal form is
 
 $$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2iq'_t\in i\mathbb{R}^{\times},\qquad
-\tilde\Pi_{\mathrm{id}}=\frac{1}{2}(e_t-i\vec u),\qquad
-\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},
+\tilde Q=c\,\tilde Q_{\mathrm{id}},\qquad c=2iq'_t\in i\mathbb{R}^{\times},\qquad
+\tilde Q_{\mathrm{id}}=\frac{1}{2}(e_t-i\vec u),\qquad
+\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}},
 $$
 
-with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2iq'_t,0\}$ and $B^2=q'_t{}^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.
+with $\tilde Q_{\mathrm{id}}$ Hermitian. The spectrum is $\{2iq'_t,0\}$ and $B^2=q'_t{}^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.
 
-If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian, then $i\tilde Q=(ic)\tilde\Pi_{\mathrm{id}}$: multiplication by $i$ keeps the Hermitian projector and moves the coefficient from $\mathbb{R}^{\times}$ to $i\mathbb{R}^{\times}$ (in the displayed parametrisations the axis changes sign). Equivalently, from the Hermitian parametrisation, $i q_t(e_t+i\vec u)=q_t(i e_t-\vec u)$; from the anti-Hermitian parametrisation, $i q'_t(i e_t+\vec u)=-q'_t(e_t-i\vec u)$. The identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+If $\tilde Q=c\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}$ Hermitian, then $i\tilde Q=(ic)\tilde Q_{\mathrm{id}}$: multiplication by $i$ keeps the Hermitian projector and moves the coefficient from $\mathbb{R}^{\times}$ to $i\mathbb{R}^{\times}$ (in the displayed parametrisations the axis changes sign). Equivalently, from the Hermitian parametrisation, $i q_t(e_t+i\vec u)=q_t(i e_t-\vec u)$; from the anti-Hermitian parametrisation, $i q'_t(i e_t+\vec u)=-q'_t(e_t-i\vec u)$. The identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
 ## The Material Slice
 
@@ -715,7 +715,7 @@ The three carriers meet the stratum in three different ways, and one of them is 
 | carrier | dimension | invariant on it | intersection with $\Sigma_{01}$ |
 | --- | --- | --- | --- |
 | the centre $\mathbb{C}e_t$ | $2$ real | $B^{2}=0$, $N=q_t^{2}$ | empty |
-| the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | $4$ real | $N=0$ everywhere, $B^{2}=-q_t^{2}$ | the whole carrier minus the line $q_t=0$ |
+| the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | $4$ real | $N=0$ everywhere, $B^{2}=-q_t^{2}$ | the whole carrier minus the line $q_t=0$ |
 | the material sector $\mathbb{B}_{\Phi}$ | $4$ real | both vary | the light cone minus the apex, real dimension three |
 
 **The centre is empty, and the emptiness is exact.** On the centre $N=q_t^{2}$, which vanishes only at the apex, and the apex is in the doubly degenerate stratum. So the light cone of the first carrier is a single point: a null scalar amplitude is the zero amplitude. The reading is that a scale and a phase are not a direction, and the stratum's content is a direction.
@@ -739,7 +739,7 @@ $$
 
 whose scalar piece is a line inside the centre and whose vector piece is $i$ times the spin-one space. Recording it would list the centre and the spin-one space a second time, and the spin content would not change. The representative is $\mathbb{B}_{\Phi}$ because the material dictionary lands there: a four-momentum $i(E)e_t+\vec p$ has an imaginary scalar part and a real vector part, so it is anti-Hermitian and not Hermitian.
 
-The material share of a carrier is one direction. $\mathbb{B}_{\Phi}\cap S_{\pm}=\mathbb{R}\,i\tilde\Pi_{\mathrm{id},\pm}$, which has $N=0$ and $B^{2}=\tfrac14$, so it is a null four-vector along the frame's third axis. So the material light rays meet the spinor carrier in exactly one direction, the one the frame already names, and every other material ray lies in a different carrier.
+The material share of a carrier is one direction. $\mathbb{B}_{\Phi}\cap S_{+}=\mathbb{R}\,i\tilde\Pi_{\mathrm{id},++},\quad \mathbb{B}_{\Phi}\cap S_{-}=\mathbb{R}\,i\tilde\Pi_{\mathrm{id},--}$, which has $N=0$ and $B^{2}=\tfrac14$, so it is a null four-vector along the frame's third axis. So the material light rays meet the spinor carrier in exactly one direction, the one the frame already names, and every other material ray lies in a different carrier.
 
 ## The Null Cone
 
@@ -936,7 +936,7 @@ The boundary. The reading is of the spectrum. A zero eigenvalue in this algebra 
 
 ### I.10.aj — Normalise by the Weight When the Norm Is Gone
 
-Read: $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$, $\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12$, $N(\tilde\Pi_{\mathrm{id}})=0$, and the uniqueness of the idempotent on each null line.
+Read: $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$, $\operatorname{Sc}\tilde Q_{\mathrm{id}}=\tfrac12$, $N(\tilde Q_{\mathrm{id}})=0$, and the uniqueness of the idempotent on each null line.
 
 A normalisation needs a scale, and the modulus is not the only available scale. The inverse of the norm does not exist here; the inverse of the scalar part does, and it lands exactly on the idempotent. So the canonical representative of a null line is the projector, and every null line with a non-zero scalar part has exactly one.
 
@@ -950,7 +950,7 @@ The boundary. The word *weight* is a reading of the scalar part. Off the materia
 
 ### I.10.ak — Unit Weight and Norm Zero: the Norm Is Not a Probability
 
-Read: $\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12$, $N(\tilde\Pi_{\mathrm{id}})=0$, $\operatorname{rank}\tilde\Pi_{\mathrm{id}}=1$.
+Read: $\operatorname{Sc}\tilde Q_{\mathrm{id}}=\tfrac12$, $N(\tilde Q_{\mathrm{id}})=0$, $\operatorname{rank}\tilde Q_{\mathrm{id}}=1$.
 
 An element can have unit weight and zero norm. In the matrix model the idempotent is a rank-one projector with trace one; its norm, which is its determinant, vanishes. So the two invariants answer two questions: the trace counts dimensions, the norm multiplies.
 
@@ -998,9 +998,9 @@ The boundary. The celestial sphere is the base of the material slice only. Over 
 
 ### I.10.ao — Two Losses, Not One
 
-Read: $\ker L_{\tilde Q}\neq\ker R_{\tilde Q}$, with intersection the frozen line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$.
+Read: $\ker L_{\tilde Q}\neq\ker R_{\tilde Q}$, with intersection the frozen line $\mathbb{C}\tilde Q_{\mathrm{id}}'$.
 
-The element annihilates two different planes. The left action kills $\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$; the right action kills $\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$. Only the frozen line is killed by both, so the two one-sided readings lose different things and agree on one thing.
+The element annihilates two different planes. The left action kills $\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}'$; the right action kills $\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}'$. Only the frozen line is killed by both, so the two one-sided readings lose different things and agree on one thing.
 
 The reading is that a rank-one element is a filter with two faces. Multiplication by the element projects onto a plane and annihilates a plane, and the plane it annihilates depends on the side on which the product is taken. So a state passing through the element on the left loses one set of components and a state passing on the right loses another.
 
@@ -1028,7 +1028,7 @@ Every element of a minimal left ideal has zero norm. So the norm cannot grade a 
 
 The reading is that the norm is not a norm on spinor space. A spinor is graded by the right action, which is $\alpha$ on $S_+$ and zero on $S_-$, and by the value index. The left action and the norm agree on everything and distinguish nothing inside a carrier.
 
-The material case makes the statement concrete. The material share of a carrier is one real direction, $\mathbb{R}\,i\tilde\Pi_{\mathrm{id},\pm}$, a null four-vector along the frame's third axis. So a material spinor is null by construction, and the frame's axis is the only direction in which a material spinor can point.
+The material case makes the statement concrete. The material share of a carrier is one real direction, $\mathbb{R}\,i\tilde\Pi_{\mathrm{id},++},\quad \mathbb{R}\,i\tilde\Pi_{\mathrm{id},--}$, a null four-vector along the frame's third axis. So a material spinor is null by construction, and the frame's axis is the only direction in which a material spinor can point.
 
 The boundary. The statement is about the algebra's own norm and not about a spinor inner product used in a quantum theory. A different form on a module can be definite; the algebra's norm is not that form.
 
@@ -1048,7 +1048,7 @@ The boundary. The reading is about a limit of elements in the algebra. It does n
 
 **The massless reading needs the material slice.** *Massless* names the part of the stratum that the material sector reaches, where $N$ is the interval and $B^{2}$ is the momentum squared. In the full algebra the stratum is the null cone minus the spectral cone, and $Q_t$ is a complex number with no energy reading.
 
-The idempotent is a state only after a choice of form. On the material slice $\tilde\Pi_{\mathrm{id}}$ is Hermitian, rank one and of unit trace, which is what a state is in the matrix model. Over the complex algebra a primitive idempotent need not be Hermitian, and then it is a null flag and not a state. The entry does not claim that every element of the stratum is a state.
+The idempotent is a state only after a choice of form. On the material slice $\tilde Q_{\mathrm{id}}$ is Hermitian, rank one and of unit trace, which is what a state is in the matrix model. Over the complex algebra a primitive idempotent need not be Hermitian, and then it is a null flag and not a state. The entry does not claim that every element of the stratum is a state.
 
 The zero eigenvalue is not an empty mode and not a second particle. It is one eigenvalue of one element, with its own idempotent and its own line in both annihilators. A count of eigenvalues is a count of spectral data, not of particles.
 
@@ -1076,20 +1076,20 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
 - $\Sigma_{01}=\{N=0,\ B^{2}\neq0\}$ is the null cone minus the spectral cone: zero divisors with two distinct eigenvalues, of complex dimension three and real dimension six, smooth, connected, dense in the cone, with the apex removed and the nilpotent directions as its boundary.
-- Every element is a non-zero multiple of a primitive idempotent, $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha=2Q_t$, and the pair $(\alpha,\tilde\Pi_{\mathrm{id}})$ is determined by the element.
+- Every element is a non-zero multiple of a primitive idempotent, $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t$, and the pair $(\alpha,\tilde Q_{\mathrm{id}})$ is determined by the element.
 - The idempotent has scalar part $\tfrac12$, norm zero and vector square $-\tfrac14$: trace one and determinant zero in the matrix model.
 - Each null line with non-zero scalar part contains exactly one idempotent, so the stratum carries a canonical section of its own projectivisation: the trace normalises what the norm cannot.
 - The stratum is a $\mathbb{C}^{\times}$-bundle over the affine quadric $\vec\zeta^{2}=e_t$ minus two points; on the material slice the base is the celestial sphere and the fibre is the energy.
 - The spectral description survives in full: distinct eigenvalues $\{\alpha,0\}$, unique spectral idempotents, a two-term writing with a zero coefficient, a unique diagonal form $\operatorname{diag}(\alpha,0)$, four joint eigenvectors, a four-idempotent centraliser, and linear powers.
 - The polar description fails in full: the modulus is zero, there is no inverse, no logarithm, no polar decomposition, and the flow leaves the cone at once.
-- The two one-sided operators are $\alpha$ times projections of rank two, with distinct kernels meeting in the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$.
+- The two one-sided operators are $\alpha$ times projections of rank two, with distinct kernels meeting in the line $\mathbb{C}\tilde Q_{\mathrm{id}}'$.
 - The product of two null elements is always null, with three outcomes; the sum is null only on a hypersurface.
 - The material part is the light cone minus the apex, of real dimension three; the two frequencies are $2iE$ and $0$; the idempotent is the Hermitian projector along the direction.
 - Two null momenta sum to a massive element unless they are parallel: $m^{2}=2E_1E_2(1-\cos\theta)$.
@@ -1115,20 +1115,20 @@ The null cone is the determinant-zero quadric: complex dimension three over $\ma
 | $\mathcal N$ | the null cone, the wall of invertibility |
 | $\mathcal S$ | the spectral cone, the wall of separation |
 | $\alpha=2Q_t$ | the coefficient of the idempotent shape in the element, the non-zero eigenvalue, fixed by the element; the potency is $\alpha^{-1}=1/(2Q_t)$ |
-| $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ | the primitive idempotent, the direction |
-| $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$ | its complement, the idempotent of the zero eigenvalue |
+| $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ | the primitive idempotent, the direction |
+| $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$ | its complement, the idempotent of the zero eigenvalue |
 | $\vec\zeta=\vec Q/Q_t$ | the root of $+1$ attached to the direction, $\vec\zeta^{2}=e_t$ |
-| $e_+=\tilde\Pi_{\mathrm{id}},\ e_-=\tilde\Pi_{\mathrm{id}}'$ | the two spectral idempotents |
+| $e_+=\tilde Q_{\mathrm{id}},\ e_-=\tilde Q_{\mathrm{id}}'$ | the two spectral idempotents |
 | $\mathsf M_{Q}=\operatorname{diag}(\alpha,0)$ | the diagonal form of the element |
 | $L_{\tilde Q}^{2}=\alpha L_{\tilde Q}$ | the one-sided operators are scaled projections |
-| $\ker L_{\tilde Q},\ \ker R_{\tilde Q}$ | the two annihilator planes, meeting in $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ |
-| $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the spinor spaces, minimal left ideals, entirely null |
+| $\ker L_{\tilde Q},\ \ker R_{\tilde Q}$ | the two annihilator planes, meeting in $\mathbb{C}\tilde Q_{\mathrm{id}}'$ |
+| $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | the spinor spaces, minimal left ideals, entirely null |
 | $E_{12}=(\vec e_x+i\vec e_y)/2$ | the corner nilpotent, whose product is in $\Sigma_{00}$ |
 | $\vec U=\vec Q/B$ | the axis of the flow, $\vec U^{2}=e_t$ |
 | $\langle\tilde X\rangle_{*}=\operatorname{Sc}(\tilde X\tilde X^{*})$ | the Hermitian norm |
 | $\lVert\vec U\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert U_{\imath}\rvert^{2}$ | the size of the axis, one on the material slice |
 | $\tilde P_\Phi=iEe_t+\vec p_\Phi$ | a material momentum, null when $\lvert\vec p\rvert=\lvert E\rvert$ |
-| $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ | the material idempotent, Hermitian, along the direction $\vec n$ |
+| $\tilde Q_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ | the material idempotent, Hermitian, along the direction $\vec n$ |
 | symbol | meaning |
 |---|---|
 | $N(\tilde X)=\langle\tilde X\rangle_{\natural}$ | the norm, equal to $\det\mathsf{M}_2(\tilde X)$ |

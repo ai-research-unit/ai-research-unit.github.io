@@ -29,12 +29,12 @@ j_\imath=e\,\tilde{Ξ}^{\natural}\tilde{Ξ}\,v_\imath,
 \qquad
 \partial_\imath j_\imath=0,
 \qquad
-m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\partial_\imath\Pi
+m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\partial_\imath\mathfrak{p}
 \;}
 $$
 
-with $\varsigma$ the phase and $\Pi$ the pressure's contribution, defined by
-$\partial_\imath\Pi=(1/n)\partial_\imath p$ so that the box and the Euler equation below carry the same symbol.
+with $\varsigma$ the phase and $\mathfrak{p}$ the pressure's contribution, defined by
+$\partial_\imath\mathfrak{p}=(1/n)\partial_\imath p$ so that the box and the Euler equation below carry the same symbol.
 
 **What it does not do.** It does not derive the fluid from the action — [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html)
 does — and it does not take the non-relativistic limit, which is another category's. It states the abelian fluid and
@@ -195,7 +195,7 @@ $$
 
 and for cold matter $\epsilon=mn$, $p=0$, the division by $n$ returns the display. The projector is why only the
 transverse pressure gradient accelerates: the longitudinal part is absorbed into the enthalpy, and that absorption is
-the definition of $\Pi$.
+the definition of $\mathfrak{p}$.
 
 **The Maxwell equation.** $\partial_\imath F_{\imath\jmath}=4\pi j_\jmath$ with the fluid's current as the source, in the unrationalized convention $\epsilon_0=1$ where $e^{2}=\alpha_u=1/861.023$ and the Coulomb potential is $e/r$. The fluid and the field are one system: the field moves the fluid and the fluid sources the field. The plasma frequency below therefore carries the explicit $4\pi$.
 
@@ -204,7 +204,7 @@ the definition of $\Pi$.
 | equation | the display | what it states | the limit that flattens it |
 |---|---|---|---|
 | continuity | $\partial_\imath j_\imath=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
-| Euler | $m v\cdot\partial v=e F\cdot v-\partial\Pi$ | momentum balance along the flow | neutral: $q=0$, Bernoulli |
+| Euler | $m v\cdot\partial v=e F\cdot v-\partial\mathfrak{p}$ | momentum balance along the flow | neutral: $q=0$, Bernoulli |
 | Maxwell | $\partial_\imath F_{\imath\jmath}=j_\jmath$ | the field is sourced by the fluid | vacuum: $j=0$, free waves |
 | state | $p=p(n,\epsilon)$ | the closure | dust: $p=0$ |
 
@@ -343,7 +343,7 @@ two-field model.
 | $v_\imath$ | the fluid velocity, dimensionless in these units |
 | $\varsigma$ | the phase, the velocity's potential |
 | $j_\imath$ | the current, $e nv_\imath$ |
-| $\Pi$ | the pressure per unit number density, $\partial_\imath\Pi=(1/n)\partial_\imath p$ |
+| $\mathfrak{p}$ | the pressure per unit number density, $\partial_\imath\mathfrak{p}=(1/n)\partial_\imath p$ |
 | $F_{\imath\jmath}$ | the field strength |
 | $\omega_p$ | the plasma frequency |
 

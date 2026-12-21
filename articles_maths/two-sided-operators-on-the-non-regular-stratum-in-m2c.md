@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** The stratum is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\alpha$ and the reciprocal rescaling is the potency $\alpha^{-1}$.
+**The names.** The stratum is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\alpha$ and the rescaling scalar is $\alpha^{-1}$.
 
 **The question.** On the null cone $\det A=0$, $A\neq0$, the operator $\mathrm{Sd}_A(Y)=AYA^{\dagger}$ is singular. What is its array, its rank, its image, its kernel, its spectrum, its Jordan type and its one-parameter group, on each of the two strata?
 
@@ -48,15 +48,15 @@ one complex linear condition, hence of complex dimension three. Verified on both
 
 ## The Stratum $\Sigma_{01}$
 
-**The projection form.** With $A=\alpha\Pi$ and $\Pi^2=\Pi$,
+**The projection form.** With $A=\alpha Q_{\mathrm{id}}$ and $Q_{\mathrm{id}}^2=Q_{\mathrm{id}}$,
 $$
-\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_\Pi,\qquad \mathrm{Sd}_\Pi^2=\mathrm{Sd}_\Pi,\qquad \mathrm{Sd}_A^2=|\alpha|^2\mathrm{Sd}_A .
+\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_Q_{\mathrm{id}},\qquad \mathrm{Sd}_Q_{\mathrm{id}}^2=\mathrm{Sd}_Q_{\mathrm{id}},\qquad \mathrm{Sd}_A^2=|\alpha|^2\mathrm{Sd}_A .
 $$
-Verified: the idempotence of $\mathrm{Sd}_\Pi$ to $7\cdot10^{-16}$ and the second identity to $1.4\cdot10^{-14}$.
+Verified: the idempotence of $\mathrm{Sd}_Q_{\mathrm{id}}$ to $7\cdot10^{-16}$ and the second identity to $1.4\cdot10^{-14}$.
 
 **The spectrum.** The four eigenvalues are $|\alpha|^2,0,0,0$, with algebraic multiplicities $1$ and $3$ and the same geometric multiplicities, so the operator is diagonalizable with minimal polynomial $X(X-|\alpha|^2)$; verified on a non-Hermitian idempotent. The eigenvalue $|\alpha|^2=4a^2\cos^2\theta$ is the square of the singular value times the squared overlap.
 
-**The projection is oblique.** $\mathrm{Sd}_\Pi$ is a projection but not an orthogonal projection unless $\Pi$ is Hermitian: its adjoint is $\mathrm{Sd}_{\Pi^{\dagger}}$, and $\Pi^{\dagger}\neq\Pi$ exactly when the two slots are not parallel, that is $\kappa>1$.
+**The projection is oblique.** $\mathrm{Sd}_Q_{\mathrm{id}}$ is a projection but not an orthogonal projection unless $Q_{\mathrm{id}}$ is Hermitian: its adjoint is $\mathrm{Sd}_{Q_{\mathrm{id}}^{\dagger}}$, and $Q_{\mathrm{id}}^{\dagger}\neq Q_{\mathrm{id}}$ exactly when the two slots are not parallel, that is $\kappa>1$.
 
 **The image.** The image line is $\mathbb{C}P$ with $P=uu^{\dagger}$, which is a rank-one projection, hence an idempotent of determinant zero:
 $$
@@ -96,9 +96,9 @@ so $\mathrm{Sd}_A^{*}=\mathrm{Sd}_{A^{\dagger}}$. The operator is self-adjoint e
 
 ## The Exponential
 
-**On $\Sigma_{01}$.** Because $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_\Pi$ with $\mathrm{Sd}_\Pi^2=\mathrm{Sd}_\Pi$,
+**On $\Sigma_{01}$.** Because $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_Q_{\mathrm{id}}$ with $\mathrm{Sd}_Q_{\mathrm{id}}^2=\mathrm{Sd}_Q_{\mathrm{id}}$,
 $$
-\exp\left(t\,\mathrm{Sd}_A\right)=\mathrm I_4+\left(e^{t|\alpha|^2}-1\right)\mathrm{Sd}_\Pi,
+\exp\left(t\,\mathrm{Sd}_A\right)=\mathrm I_4+\left(e^{t|\alpha|^2}-1\right)\mathrm{Sd}_Q_{\mathrm{id}},
 $$
 verified to $7\cdot10^{-15}$.
 
@@ -118,7 +118,7 @@ verified exactly.
 
 **The standard nilpotent.** $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$: $\mathrm{Sd}_A(Y)=(Y_{22})\,E_{11}$, of rank one and square zero, with type $2+1+1$.
 
-**A complex scalar multiple.** $A=\alpha\Pi$ with $\Pi$ Hermitian: $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_\Pi$, an orthogonal projection up to the positive scale $|\alpha|^2$.
+**A complex scalar multiple.** $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ Hermitian: $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_Q_{\mathrm{id}}$, an orthogonal projection up to the positive scale $|\alpha|^2$.
 
 ## Where $n=2$ Differs
 
@@ -138,7 +138,7 @@ $$
 $$
 of rank one, image the line $\mathbb{C}uu^{\dagger}$ and kernel $\{Y:v^{\dagger}Yv=0\}$ of dimension three; verified to $2\cdot10^{-14}$. Its trace is $|\alpha|^2=4a^2\cos^2\theta$, and its determinant is zero.
 
-On $\Sigma_{01}$ it is $|\alpha|^2$ times the idempotent $\mathrm{Sd}_\Pi$ of the idempotent $\Pi$, with spectrum $\{|\alpha|^2,0,0,0\}$ and geometric multiplicities $1,3$. On $\Sigma_{00}$ it is square-zero, with Jordan type $J_2(0)\oplus0\oplus0$. The adjoint is $\mathrm{Sd}_{A^{\dagger}}$, both strata preserve the Hermitian and the skew subspaces, and the exponentials are $\mathrm I_4+(e^{t|\alpha|^2}-1)\mathrm{Sd}_\Pi$ and $\mathrm I_4+t\mathrm{Sd}_A$.
+On $\Sigma_{01}$ it is $|\alpha|^2$ times the idempotent $\mathrm{Sd}_Q_{\mathrm{id}}$ of the idempotent $Q_{\mathrm{id}}$, with spectrum $\{|\alpha|^2,0,0,0\}$ and geometric multiplicities $1,3$. On $\Sigma_{00}$ it is square-zero, with Jordan type $J_2(0)\oplus0\oplus0$. The adjoint is $\mathrm{Sd}_{A^{\dagger}}$, both strata preserve the Hermitian and the skew subspaces, and the exponentials are $\mathrm I_4+(e^{t|\alpha|^2}-1)\mathrm{Sd}_Q_{\mathrm{id}}$ and $\mathrm I_4+t\mathrm{Sd}_A$.
 
 The image line is the rank-one projection $uu^{\dagger}$: an idempotent of determinant zero, the matrix form of an idempotent of norm zero.
 
@@ -151,7 +151,7 @@ The image line is the rank-one projection $uu^{\dagger}$: an idempotent of deter
 | $u,v$ | the left and right slots |
 | $P=uu^{\dagger}$ | the rank-one projection spanning the image |
 | $\alpha=\operatorname{tr}A$ | the eigenvalue on $\Sigma_{01}$ |
-| $\Pi$ | the idempotent with $A=\alpha\Pi$ |
+| $Q_{\mathrm{id}}$ | the idempotent with $A=\alpha Q_{\mathrm{id}}$ |
 | $\theta$ | the angle between the slots, $\cos\theta=\lvert v^{\dagger}u\rvert$ |
 | $\mathrm{Sd}_A$ | $Y\mapsto AYA^{\dagger}$ |
 

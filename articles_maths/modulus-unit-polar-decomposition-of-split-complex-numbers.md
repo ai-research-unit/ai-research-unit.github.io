@@ -40,7 +40,7 @@ and indefinite. Its sign partitions the algebra into three regions, which are th
 | null | $\lvert q\rvert = \lvert q'\rvert$ | zero | the null cone, the zero-divisor set |
 | spacelike | $\lvert q\rvert < \lvert q'\rvert$ | negative | the two sectors through $\pm j$ |
 
-The **null cone** is the pair of lines $q = \pm q'$, equivalently $\mathbb{R}\Pi_+ \cup \mathbb{R}\Pi_-$ with the idempotents $\Pi_\pm = \tfrac12(1\pm j)$. Away from the origin it is exactly the zero-divisor set: a nonzero element of zero norm has no inverse. The null cone is the boundary of the polar decomposition.
+The **null cone** is the pair of lines $q = \pm q'$, equivalently $\mathbb{R}\Pi_{\mathrm{id},++} \cup \mathbb{R}\Pi_{\mathrm{id},--}$ with the idempotents $\Pi_{\mathrm{id},++} = \tfrac12(1+j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1-j)$. Away from the origin it is exactly the zero-divisor set: a nonzero element of zero norm has no inverse. The null cone is the boundary of the polar decomposition.
 
 On the invertible set $\langle Q\rangle_{*}\neq0$ the **modulus** is
 
@@ -54,10 +54,10 @@ $$
 \varrho(QB) = \varrho(Q)\varrho(B).
 $$
 
-In the idempotent coordinates $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$, with $Q_{\mathrm{id},\pm} = q\pm q'$, the norm is the product $\langle Q\rangle_{*} = Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, so the modulus is the geometric mean
+In the idempotent coordinates $Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--}$, with $Q_{\pm} = q\pm q'$, the norm is the product $\langle Q\rangle_{*} = Q_+Q_-$, so the modulus is the geometric mean
 
 $$
-\varrho = \sqrt{\lvert Q_{\mathrm{id},+}Q_{\mathrm{id},-}\rvert}.
+\varrho = \sqrt{\lvert Q_+Q_-\rvert}.
 $$
 
 The modulus vanishes on the null cone, so it is not a norm: $\varrho(1+j)=0$ while $1+j\neq0$. It is a multiplicative size on the group of invertibles.
@@ -106,16 +106,16 @@ The pair $(\varrho,u)$ is unique, with no sign or branch ambiguity. The sign of 
 
 ### The Idempotent Coordinates and the Components
 
-The group of invertibles is ${\mathbb{C}_{\mathrm{spl}}}^\times = \{Q : \langle Q\rangle_{*}\neq0\}$. In the idempotent coordinates $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$ the multiplication is componentwise and
+The group of invertibles is ${\mathbb{C}_{\mathrm{spl}}}^\times = \{Q : \langle Q\rangle_{*}\neq0\}$. In the idempotent coordinates $Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--}$ the multiplication is componentwise and
 
 $$
-{\mathbb{C}_{\mathrm{spl}}}^\times \cong \mathbb{R}^\times \times \mathbb{R}^\times, \qquad Q \longmapsto (Q_{\mathrm{id},+},Q_{\mathrm{id},-}).
+{\mathbb{C}_{\mathrm{spl}}}^\times \cong \mathbb{R}^\times \times \mathbb{R}^\times, \qquad Q \longmapsto (Q_+,Q_-).
 $$
 
-Each factor $\mathbb{R}^\times$ has two components, so the product has four. The components are indexed by the signs of $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$, equivalently by the four quadrants of the $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ plane. Each component is an open quadrant in the $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ coordinates, hence contractible and diffeomorphic to $\mathbb{R}^2$. The identity component is
+Each factor $\mathbb{R}^\times$ has two components, so the product has four. The components are indexed by the signs of $Q_+$ and $Q_-$, equivalently by the four quadrants of the $(Q_+,Q_-)$ plane. Each component is an open quadrant in the $(Q_+,Q_-)$ coordinates, hence contractible and diffeomorphic to $\mathbb{R}^2$. The identity component is
 
 $$
-({\mathbb{C}_{\mathrm{spl}}}^\times)_0 = \{Q : Q_{\mathrm{id},+}>0,\ Q_{\mathrm{id},-}>0\} = \{q>\lvert q'\rvert\} = \{\langle Q\rangle_{*}>0,\ q>0\},
+({\mathbb{C}_{\mathrm{spl}}}^\times)_0 = \{Q : Q_+>0,\ Q_->0\} = \{q>\lvert q'\rvert\} = \{\langle Q\rangle_{*}>0,\ q>0\},
 $$
 
 the future cone of the indefinite form. It is the image of the exponential, treated in *Split-Complex Exponential and Lie Group Structure* and in *Polar Decomposition of Split-Complex Numbers*.
@@ -140,7 +140,7 @@ $$
 \boxed{\;{\mathbb{C}_{\mathrm{spl}}}^\times \longrightarrow \mathbb{R}_{>0} \times \mathbb{R} \times (\mathbb{Z}/2\mathbb{Z})^2, \qquad Q \longmapsto (\varrho,\theta,\epsilon)\;}.
 $$
 
-Equivalently, the map $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})\mapsto(\varrho,\theta,\operatorname{sign}Q_{\mathrm{id},+},\operatorname{sign}Q_{\mathrm{id},-})$ with $\varrho=\sqrt{\lvert Q_{\mathrm{id},+}Q_{\mathrm{id},-}\rvert}$ and $\theta=\tfrac12\ln\lvert Q_{\mathrm{id},+}/Q_{\mathrm{id},-}\rvert$ is a diffeomorphism of $\mathbb{R}^\times\times\mathbb{R}^\times$ onto $\mathbb{R}_{>0}\times\mathbb{R}\times(\mathbb{Z}/2)^2$. The first factor is the scale, the second is the hyperbolic angle or rapidity, and the last two are the branch signs. The angle has no period: the unit factor ranges over a line, not over a circle.
+Equivalently, the map $(Q_+,Q_-)\mapsto(\varrho,\theta,\operatorname{sign}Q_+,\operatorname{sign}Q_-)$ with $\varrho=\sqrt{\lvert Q_+Q_-\rvert}$ and $\theta=\tfrac12\ln\lvert Q_+/Q_-\rvert$ is a diffeomorphism of $\mathbb{R}^\times\times\mathbb{R}^\times$ onto $\mathbb{R}_{>0}\times\mathbb{R}\times(\mathbb{Z}/2)^2$. The first factor is the scale, the second is the hyperbolic angle or rapidity, and the last two are the branch signs. The angle has no period: the unit factor ranges over a line, not over a circle.
 
 ### The Maximal Compact Subgroup
 
@@ -273,7 +273,7 @@ $$
 \exp(\theta j) = \cosh\theta + j\sinh\theta = 1.25+0.75j = u.
 $$
 
-In the idempotent coordinates $Q_{\mathrm{id},+} = 8$ and $Q_{\mathrm{id},-} = 2$, the modulus is the geometric mean $\sqrt{16} = 4$, and the angle is half the logarithm of their ratio, $\tfrac12\ln4 = \ln2$. The reconstruction $4(1.25+0.75j)$ is exact in the data.
+In the idempotent coordinates $Q_+ = 8$ and $Q_- = 2$, the modulus is the geometric mean $\sqrt{16} = 4$, and the angle is half the logarithm of their ratio, $\tfrac12\ln4 = \ln2$. The reconstruction $4(1.25+0.75j)$ is exact in the data.
 
 ### The Spacelike Regime
 
@@ -304,7 +304,7 @@ The following table applies the decomposition to elements of the four components
 | $5+3j$ | $16$ | $4$ | $1.25+0.75j$ | $+1$ | $1$ | $\ln2$ |
 | $1+2j$ | $-3$ | $\sqrt3$ | $0.5774+1.1547j$ | $-1$ | $j$ | $0.5493$ |
 | $1+j$ | $0$ | — | — | — | — | no polar form |
-| $\Pi_+$ | $0$ | — | — | — | — | no polar form |
+| $\Pi_{\mathrm{id},++}$ | $0$ | — | — | — | — | no polar form |
 
 The first four lines are the components. The fifth and sixth lines are the two nonzero-angle regimes. The last two lines are null: the modulus vanishes, the unit factor does not exist, and both are zero divisors.
 
@@ -347,9 +347,9 @@ Both axes are definite: the real axis has positive norm, the split-imaginary axi
 | $Q = q+jq'$ | a split-complex number, $q$ and $q'$ real |
 | $\bar Q = q-jq'$ | the split-complex conjugate |
 | $\langle Q\rangle_{*} = Q\bar Q = q^2-q'{}^2$ | the norm, indefinite of inertia $(1,1)$ |
-| $\Pi_\pm = \tfrac12(1\pm j)$ | the idempotents, $Q = Q_{\mathrm{id},+}\Pi_++Q_{\mathrm{id},-}\Pi_-$ |
-| $Q_{\mathrm{id},\pm} = q\pm q'$ | the idempotent coordinates |
-| $\varrho = \sqrt{\lvert \langle Q\rangle_{*}\rvert} = \sqrt{\lvert Q_{\mathrm{id},+}Q_{\mathrm{id},-}\rvert}$ | the modulus, a positive real |
+| $\Pi_{\mathrm{id},++} = \tfrac12(1+j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1-j)$ | the idempotents, $Q = Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ |
+| $Q_{\pm} = q\pm q'$ | the idempotent coordinates |
+| $\varrho = \sqrt{\lvert \langle Q\rangle_{*}\rvert} = \sqrt{\lvert Q_+Q_-\rvert}$ | the modulus, a positive real |
 | $u = Q/\varrho$ | the unit factor, $\lvert \langle u\rangle_{*}\rvert=1$ |
 | $\epsilon$ | the component sign, an element of $\{\pm1,\pm j\}$ |
 | $\theta$ | the hyperbolic angle or rapidity, $\theta\in\mathbb{R}$ |

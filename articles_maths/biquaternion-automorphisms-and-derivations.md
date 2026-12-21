@@ -97,6 +97,22 @@ Every derivation satisfies $D(e_t) = 0$, since $D(e_t) = D(e_t e_t) = 2D(e_t)$.
 
 **Inner derivations.** For each $\tilde Q_3 \in \mathbb{B}$ the map $\mathrm{ad}_{\tilde Q_3}(\tilde{Q}_2) = \tilde Q_3 \tilde{Q}_2 - \tilde{Q}_2 \tilde Q_3 = [\tilde Q_3, \tilde{Q}_2]$ is a $\mathbb{C}$-linear derivation, the **inner derivation** determined by $\tilde Q_3$; the Jacobi identity in the form $[[\tilde Q_3,\tilde{Q}_2],\tilde{Q}_4] + [\tilde{Q}_2,[\tilde Q_3,\tilde{Q}_4]] = [\tilde Q_3,[\tilde{Q}_2,\tilde{Q}_4]]$ is exactly the Leibniz rule for $\mathrm{ad}_{\tilde Q_3}$. The map $\mathrm{ad} : \mathbb{B} \to \mathrm{Der}_{\mathbb{C}}(\mathbb{B})$, $\tilde Q_3 \mapsto \mathrm{ad}_{\tilde Q_3}$, is $\mathbb{C}$-linear with kernel the centre, since $\mathrm{ad}_{\tilde Q_3} = 0$ says exactly that $\tilde Q_3$ commutes with everything: $\ker(\mathrm{ad}) = Z(\mathbb{B}) = \mathbb{B}_{C}$.
 
+**Theorem (nilpotency of the inner derivation).** The inner derivation $\mathrm{ad}_{\tilde Q}$ is nilpotent exactly on the non-radial cone $\mathcal S=\{B^2=0\}$; it vanishes on the scalar line and is of index three off it.
+
+*Proof.* The scalar part is central, so $\mathrm{ad}_{\tilde Q}=\mathrm{ad}_{\vec Q}$. Since $\vec Q^2=-B^2e_t$,
+
+$$
+\mathrm{ad}_{\vec Q}^{2}(\tilde X)=\vec Q^{2}\tilde X-2\vec Q\tilde X\vec Q+\tilde X\vec Q^{2}=-2B^{2}\tilde X-2\vec Q\tilde X\vec Q,
+$$
+
+and applying $\mathrm{ad}_{\vec Q}$ once more gives
+
+$$
+\mathrm{ad}_{\vec Q}^{3}(\tilde X)=-4B^{2}\,\mathrm{ad}_{\vec Q}(\tilde X).
+$$
+
+If $B^{2}=0$ then $\mathrm{ad}_{\vec Q}^{3}=0$, and it vanishes outright when $\vec Q=0$. If $B^{2}\neq0$ then $\vec Q\neq0$ and $\mathrm{ad}_{\vec Q}\neq0$; hence $\mathrm{ad}_{\vec Q}^{3}=-4B^{2}\,\mathrm{ad}_{\vec Q}\neq0$, so the derivation is not nilpotent. The index is three off the scalar line because $\mathrm{ad}_{\vec Q}^{2}\neq0$ there.
+
 **Every derivation is inner.** For a central simple algebra over a field every derivation is inner. Hence $\mathrm{ad}$ is surjective and induces a $\mathbb{C}$-linear isomorphism
 
 $$

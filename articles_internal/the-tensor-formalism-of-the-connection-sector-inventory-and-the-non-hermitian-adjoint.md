@@ -76,7 +76,7 @@ The last point is where a blanket repair fails. The algebra has two involutions 
 |---|---|---|---|
 | $SU(2)$ element, unit real quaternion | compact | $G^{*}$ and $G^{\natural}$ | yes |
 | unit-norm Lorentz rotor, including a boost | non-compact | $G^{\natural}$ only | no |
-| odd Clifford element $\Pi$ | pseudoautomorphism | $\Pi$ itself, $\Pi^{2}=\pm1$ | yes, up to sign |
+| odd Clifford element $\mathsf{J}$ | pseudoautomorphism | $\mathsf{J}$ itself, $\mathsf{J}^{2}=\pm1$ | yes, up to sign |
 
 So the replacement of $U^{-1}$ by $U^{*}$ is silent in the compact articles, and it is wrong on the Lorentz slice. There the correct rewrite is $U^{-1}\to U^{\natural}$. The example is the boost rotor of *Exercise: Duality Rotation and the Riemann–Silberstein Vector*,
 $$

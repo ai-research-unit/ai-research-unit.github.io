@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/spin-half-the-plane-carrier-the-idempotent-and-the-ideal.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The spin-half carrier is the plane $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, with closure the spinor space $S_+=\mathbb{B}\tilde\Pi(\vec u)$, of real dimension $4$, and then the algebra itself, of dimension $8$. The plane is named by an idempotent, and the idempotent carries an axis: the axis is a frame and not a datum. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier. The action's circle is a double cover of the rotation it performs: a rotation by $2\pi$ acts on the plane as $-1$.
+**Claim.** The spin-half carrier is the plane $\Sigma(\vec u)=\mathbb{C}\tilde Q_{\mathrm{id}}(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, with closure the spinor space $S_+=\mathbb{B}\tilde Q_{\mathrm{id}}(\vec u)$, of real dimension $4$, and then the algebra itself, of dimension $8$. The plane is named by an idempotent, and the idempotent carries an axis: the axis is a frame and not a datum. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier. The action's circle is a double cover of the rotation it performs: a rotation by $2\pi$ acts on the plane as $-1$.
 
 ## The Load-Bearing Ideas
 
@@ -11,8 +11,8 @@
 
 | object | set | real dimension | spin | action |
 |---|---|---:|---:|---|
-| the carrier | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$ | $2$ | $\tfrac12$ | left multiplication by the circle about $\vec u$ |
-| its closure | $S_+=\mathbb{B}\tilde\Pi(\vec u)$ | $4$ | — | the spinor space |
+| the carrier | $\Sigma(\vec u)=\mathbb{C}\tilde Q_{\mathrm{id}}(\vec u)$ | $2$ | $\tfrac12$ | left multiplication by the circle about $\vec u$ |
+| its closure | $S_+=\mathbb{B}\tilde Q_{\mathrm{id}}(\vec u)$ | $4$ | — | the spinor space |
 | the next closure | the algebra itself | $8$ | — | the pair of ideals |
 
 The carrier dimension is $2$, and $2s+1=2$ at $s=\tfrac12$. The plane is two real dimensions, the spinor space is four, and the algebra is eight. The plane is not the ideal, and a statement about one is not a statement about the other.
@@ -22,12 +22,12 @@ The carrier dimension is $2$, and $2s+1=2$ at $s=\tfrac12$. The plane is two rea
 The idempotent is
 
 $$
-\tilde\Pi(\vec u)=\tfrac12\left(e_t+i\vec u\right),
+\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12\left(e_t+i\vec u\right),
 \qquad
-\tilde\Pi^{2}=\tilde\Pi,
+\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}},
 $$
 
-and the left ideal $\mathbb{B}\tilde\Pi$ is four real dimensions, two complex. The idempotent carries the axis $\vec u$; a different axis gives a different idempotent and a different plane. Conjugation by a rotor sends the ideal to a different ideal of the same dimension, and the span of the two is the whole algebra. So the ideal is a property of the algebra together with a chosen axis, and the axis is a frame and not a datum.
+and the left ideal $\mathbb{B}\tilde Q_{\mathrm{id}}$ is four real dimensions, two complex. The idempotent carries the axis $\vec u$; a different axis gives a different idempotent and a different plane. Conjugation by a rotor sends the ideal to a different ideal of the same dimension, and the span of the two is the whole algebra. So the ideal is a property of the algebra together with a chosen axis, and the axis is a frame and not a datum.
 
 The plane is a carrier only for the circle about its own axis. Left multiplication by a transverse axis sends the plane out of itself, which is why no real two-dimensional subspace is invariant under the whole rotation group and why the closure exists.
 

@@ -184,12 +184,12 @@ At quadratic order in the fields the fixed-representative action is
 $$
 S^{(2)}=\tfrac12\int d^4r\;\sum_{\imath,\jmath,a}\mathcal{A}_{\imath a}\left(\delta_{\imath\jmath}\Box_\Phi-(1-\tfrac1\zeta)\partial^2/\partial R_{\imath}\partial R_{\jmath}\right)\mathcal{A}_{\jmath a},
 $$
-whose inversion gives the connection propagator, in momentum space, with $\Pi\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ the momentum-space invariant,
+whose inversion gives the connection propagator, in momentum space, with $p^{2}\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ the momentum-space invariant,
 $$
-D_{\imath\jmath}(p)=\frac{1}{\Pi}\left(\delta_{\imath\jmath}+\frac{p_{\imath} p_{\jmath}}{\Pi}\right)-\frac{\zeta}{\Pi}\frac{p_{\imath} p_{\jmath}}{\Pi}
-=\frac{1}{\Pi}\left(\delta_{\imath\jmath}+(1-\zeta)\frac{p_{\imath} p_{\jmath}}{\Pi}\right).
+D_{\imath\jmath}(p)=\frac{1}{p^{2}}\left(\delta_{\imath\jmath}+\frac{p_{\imath} p_{\jmath}}{p^{2}}\right)-\frac{\zeta}{p^{2}}\frac{p_{\imath} p_{\jmath}}{p^{2}}
+=\frac{1}{p^{2}}\left(\delta_{\imath\jmath}+(1-\zeta)\frac{p_{\imath} p_{\jmath}}{p^{2}}\right).
 $$
-The projector algebra is that of the companion article, and the series convention $\sum_{\imath} p_{\imath} p_{\imath}=-\Pi$ fixes its signs: writing $P_{\imath\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\Pi=\delta_{\imath\jmath}-p_{\imath} p_{\jmath}/(\sum_{\imath} p_{\imath} p_{\imath})$ and $L_{\imath\jmath}=-p_{\imath} p_{\jmath}/\Pi=p_{\imath} p_{\jmath}/(\sum_{\imath} p_{\imath} p_{\imath})$, one has $P^2=P$, $L^2=L$, $PL=LP=0$, $P+L=\delta$, $\mathrm{tr}\,P=3$, $\mathrm{tr}\,L=1$, and $\sum_{\imath} p_{\imath} P_{\imath\jmath}=0$. Here $\Pi$ is the momentum-space eigenvalue of the central $\Box_\Phi$ in the series convention, so that the transverse projector is $\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\Pi$. The signs of $P$ and $L$ are tied to the momentum convention: they are fixed by the invariant $\sum_{\imath} p_{\imath} p_{\imath}=-\Pi$, and using $+\sum_{\imath} p_{\imath} p_{\imath}$ in place of $\Pi$ gives a matrix that is neither transverse nor idempotent. This is the projector that *Canonical Quantization of the Biquaternion Proca Field* writes as the polarization completeness relation $\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\mu^2$, with $\mu$ the mass. On shell $\Pi=\mu^2$, so that relation is $\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\Pi$; the two symbols stay distinct, because $\mu$ is the mass there and the spacetime index here, and $\Pi$ exists in the massless theory where $\mu=0$. The connection path-integral companion writes the same projector with its norm $N=-\Pi$, and with $D=\Pi^{-1}(P+\zeta L)$ the two agree term by term. The parameter multiplies the longitudinal projector alone, and for a conserved external current, $\sum_{\jmath} p_{\jmath} j_{\jmath}=0$, the difference between two propagators with different $\zeta$ annihilates the current,
+The projector algebra is that of the companion article, and the series convention $\sum_{\imath} p_{\imath} p_{\imath}=-p^{2}$ fixes its signs: writing $P_{\imath\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/p^{2}=\delta_{\imath\jmath}-p_{\imath} p_{\jmath}/(\sum_{\imath} p_{\imath} p_{\imath})$ and $L_{\imath\jmath}=-p_{\imath} p_{\jmath}/p^{2}=p_{\imath} p_{\jmath}/(\sum_{\imath} p_{\imath} p_{\imath})$, one has $P^2=P$, $L^2=L$, $PL=LP=0$, $P+L=\delta$, $\mathrm{tr}\,P=3$, $\mathrm{tr}\,L=1$, and $\sum_{\imath} p_{\imath} P_{\imath\jmath}=0$. Here $p^{2}$ is the momentum-space eigenvalue of the central $\Box_\Phi$ in the series convention, so that the transverse projector is $\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/p^{2}$. The signs of $P$ and $L$ are tied to the momentum convention: they are fixed by the invariant $\sum_{\imath} p_{\imath} p_{\imath}=-p^{2}$, and using $+\sum_{\imath} p_{\imath} p_{\imath}$ in place of $p^{2}$ gives a matrix that is neither transverse nor idempotent. This is the projector that *Canonical Quantization of the Biquaternion Proca Field* writes as the polarization completeness relation $\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\mu^2$, with $\mu$ the mass. On shell $p^{2}=\mu^2$, so that relation is $\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/p^{2}$; the two symbols stay distinct, because $\mu$ is the mass there and the spacetime index here, and $p^{2}$ exists in the massless theory where $\mu=0$. The connection path-integral companion writes the same projector with its norm $N=-p^{2}$, and with $D=p^{2}^{-1}(P+\zeta L)$ the two agree term by term. The parameter multiplies the longitudinal projector alone, and for a conserved external current, $\sum_{\jmath} p_{\jmath} j_{\jmath}=0$, the difference between two propagators with different $\zeta$ annihilates the current,
 $$
 \big(D(\zeta)-D(\zeta_2)\big)_{\imath\jmath}j_{\jmath}=0 ,
 $$
@@ -269,7 +269,7 @@ whereas in the abelian limit $f_{abc}=0$, $M=-\Box_\Phi$, and the determinant is
 
 The fixed-representative action $S=S_{\mathrm{YM}}+S_{\mathrm{gf}}+S_{\mathrm{gh}}$ has a quadratic part whose inversion gives the propagator
 $$
-D_{\imath\jmath}(p)=\frac{1}{\Pi}\left(\delta_{\imath\jmath}+(1-\zeta)\frac{p_{\imath} p_{\jmath}}{\Pi}\right),
+D_{\imath\jmath}(p)=\frac{1}{p^{2}}\left(\delta_{\imath\jmath}+(1-\zeta)\frac{p_{\imath} p_{\jmath}}{p^{2}}\right),
 $$
 with the parameter in the longitudinal projector alone, so that amplitudes built from conserved currents are parameter independent. The non-abelian additions are the charged, covariantly conserved current; the Slavnov–Taylor identities in place of the abelian Ward identity; and the ghost and self-interaction loops that give the pure $SU(2)$ one-loop coefficient $b_0=22/3$.
 
@@ -309,9 +309,9 @@ The algebra's contribution is therefore specific and limited: it supplies the co
 | $\mathbb{B}\otimes\Lambda$ | Grassmann envelope; adjoined odd coordinates |
 | $S_{\mathrm{gh}}=-\int\sum_a\bar c_a\sum_{\imath}\partial/\partial R_{\imath}(D_{\imath} c)_a$ | Ghost action from the determinant |
 | $S_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\int\sum_a(\sum_{\imath}\partial/\partial R_{\imath}\,\mathcal{A}_{\imath a})^2$ | Fixing term; $\zeta$ the parameter |
-| $\Pi\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ | Momentum-space invariant of the series convention |
-| $D_{\imath\jmath}(p)=\Pi^{-1}(\delta_{\imath\jmath}+(1-\zeta)p_{\imath} p_{\jmath}/\Pi)$ | Connection propagator |
-| $P_{\imath\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\Pi$, $L_{\imath\jmath}=-p_{\imath} p_{\jmath}/\Pi$ | Transverse and longitudinal projectors, $P+L=\delta$ |
+| $p^{2}\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ | Momentum-space invariant of the series convention |
+| $D_{\imath\jmath}(p)=p^{2}^{-1}(\delta_{\imath\jmath}+(1-\zeta)p_{\imath} p_{\jmath}/p^{2})$ | Connection propagator |
+| $P_{\imath\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/p^{2}$, $L_{\imath\jmath}=-p_{\imath} p_{\jmath}/p^{2}$ | Transverse and longitudinal projectors, $P+L=\delta$ |
 | $\langle \sum_{\imath} D_{\imath} F_{\imath\jmath}\rangle=\langle J_{\jmath}\rangle$ | Quantum Yang–Mills equation (Schwinger–Dyson) |
 | Slavnov–Taylor identities | Quantum content of local invariance in the non-abelian theory |
 | Gribov copies, Gribov horizon | Multiple solutions of the fixing condition; zeros of $M$ |

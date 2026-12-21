@@ -55,9 +55,9 @@ in the corpus of a coefficient counting the world rather than the algebra.
 
 ## The Transverse Projection
 
-**Why the self-energy must be transverse.** The vacuum polarisation $\Pi_{\imath\jmath}(k)$ is contracted with a
-conserved current, so $k_{\imath}\Pi_{\imath\jmath}=0$ and the tensor has the form
-$\Pi_{\imath\jmath}=(k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath})\Pi(k^2)$. In the non-abelian theory the statement is
+**Why the self-energy must be transverse.** The vacuum polarisation $\Sigma_{\imath\jmath}(k)$ is contracted with a
+conserved current, so $k_{\imath}\Sigma_{\imath\jmath}=0$ and the tensor has the form
+$\Sigma_{\imath\jmath}=(k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath})\Sigma(k^2)$. In the non-abelian theory the statement is
 the Slavnov–Taylor identity rather than the Ward identity, and it holds for the same reason: the current that couples
 to the gluon is conserved.
 
@@ -65,7 +65,7 @@ to the gluon is conserved.
 cancels in the sum. The $\zeta$-dependent pieces live there, which is why the physical coefficient is
 gauge-independent and why a calculation that keeps only the transverse part never sees $\zeta$.
 
-**The residue.** The divergent part of $\Pi$ is a constant times $1/\epsilon$ in dimensional regularisation; the
+**The residue.** The divergent part of $\Sigma$ is a constant times $1/\epsilon$ in dimensional regularisation; the
 counterterm absorbs it; the coefficient of $\ln\mu$ in the renormalised self-energy is the beta function. Three roads,
 one number: the residue of the counterterm, the logarithmic slope, and the coefficient in $b_0$. That identity is the
 subject of
@@ -122,11 +122,11 @@ same $b_0$ appears in
 **The decomposition.** Lorentz and colour invariance fix the vacuum polarisation's form:
 
 $$
-\Pi_{ab,\imath\jmath}(k)=i\delta_{ab}\bigl(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)\Pi(k^2)+i\delta_{ab}
-k_{\imath} k_{\jmath}\,\Pi_L(k^2).
+\Sigma_{ab,\imath\jmath}(k)=i\delta_{ab}\bigl(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)\Sigma(k^2)+i\delta_{ab}
+k_{\imath} k_{\jmath}\,\Sigma_L(k^2).
 $$
 
-The transverse part $\Pi$ carries the physical information; the longitudinal part $\Pi_L$ is gauge-dependent and, by the
+The transverse part $\Sigma$ carries the physical information; the longitudinal part $\Sigma_L$ is gauge-dependent and, by the
 Slavnov–Taylor identity, contributes nothing to an observable.
 
 **Why the transverse structure is forced.** The self-energy is the second derivative of the effective action with
@@ -134,14 +134,14 @@ respect to the gluon field, and gauge invariance says the effective action depen
 curvature. A term proportional to $k_{\imath} k_{\jmath}$ alone would come from a mass term, which the invariance forbids;
 so the transverse projector is the only physical structure at this order.
 
-**The three contributions.** $\Pi=\Pi_{\text{gluon}}+\Pi_{\text{ghost}}+\Pi_{\text{quark}}$, with the colour weights
+**The three contributions.** $\Sigma=\Sigma_{\text{gluon}}+\Sigma_{\text{ghost}}+\Sigma_{\text{quark}}$, with the colour weights
 $C_A$, $C_A$ (with a relative sign from the ghost's statistics) and $T_RN_f$. The weights are the whole of the colour
 content and the rest is the momentum integral.
 
 **The result.** In $\overline{\mathrm{MS}}$,
 
 $$
-\Pi(k^2)=-\frac{g_s^2}{(4\pi)^2}\left[\frac{11}{3}C_A-\frac{4}{3}T_RN_f\right]\left(\frac{1}{\bar\epsilon}
+\Sigma(k^2)=-\frac{g_s^2}{(4\pi)^2}\left[\frac{11}{3}C_A-\frac{4}{3}T_RN_f\right]\left(\frac{1}{\bar\epsilon}
 -\ln\frac{k^2}{\mu^2}\right)+\text{finite},
 $$
 
@@ -271,7 +271,7 @@ is $17$. The category quotes both numbers in three articles and they agree.
 **The sign check.** $\beta_{g_s}<0$ for $N_f\le16$ with the convention $D=\partial-ig_sG$; the coupling decreases with
 $\mu$. The measured $\alpha_s$ decreases, so the convention and the data agree.
 
-**The transverse-projection check.** The longitudinal part of $\Pi$ is proportional to $\zeta$ and cancels against the
+**The transverse-projection check.** The longitudinal part of $\Sigma$ is proportional to $\zeta$ and cancels against the
 ghost's in the physical combination. The check is that $b_0$ contains no $\zeta$.
 
 **The two-loop check.** $b_1=102-\tfrac{38}{3}N_f$ at $N_c=3$; the coefficient is positive for $N_f\le16$ and the
@@ -287,8 +287,8 @@ $b_0$, and the two computations use different objects. The agreement is the arti
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi_{ab,\imath\jmath}$ | vacuum polarisation |
-| $\Pi(k^2)$ | transverse scalar form factor |
+| $\Sigma_{ab,\imath\jmath}$ | vacuum polarisation |
+| $\Sigma(k^2)$ | transverse scalar form factor |
 | $b_0$, $b_1$ | one- and two-loop coefficients |
 | $C_A$, $C_F$, $T_R$ | Casimirs and trace normalisation |
 | $N_f$ | effective flavour number |

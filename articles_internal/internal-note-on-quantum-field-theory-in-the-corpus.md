@@ -67,7 +67,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The vacuum is an algebraic object.** The promotion opens with the vacuum as a minimal idempotent:
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad \tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+},\qquad |0\rangle\langle0|=\tilde\Pi_{\mathrm{id},+},
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad \tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\qquad |0\rangle\langle0|=\tilde\Pi_{\mathrm{id},++},
 $$
 
 at the vacuum's own axis — the particular spatial direction, supplied by the state and not by the algebra, with $\vec e_z$ the worked example.
@@ -98,7 +98,7 @@ The one-particle space is a module over $\mathbb{B}$. The Fock space is the symm
 **The fermionic mode does exist.** The algebra contains nilpotent odd generators with
 
 $$
-\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t,\qquad \vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0 .
+\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t,\qquad \vec\Pi_{\mathrm{nil},+-}^2=\vec\Pi_{\mathrm{nil},-+}^2=0 .
 $$
 
 One fermionic mode is native. The rest of the fermionic Fock space is the exterior algebra of the Dirac one-particle module.
@@ -349,8 +349,8 @@ grep -n "It forbids calling the family" articles_physics/the-lagrangian-and-the-
 |---|---|
 | $\mathbb{B}$ | the biquaternion algebra, $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ |
 | $\mathbb{B}_\Phi$, $\mathbb{B}_\Psi$ | material and informational sectors |
-| $\tilde\Pi_{\mathrm{id},+}$ | minimal idempotent, the vacuum $\lvert 0\rangle\langle 0\rvert$ |
-| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | odd nilpotent generators, one fermionic mode |
+| $\tilde\Pi_{\mathrm{id},++}$ | minimal idempotent, the vacuum $\lvert 0\rangle\langle 0\rvert$ |
+| $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | odd nilpotent generators, one fermionic mode |
 | $a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}$ | annihilation and creation operators |
 | $\mathcal F$ | Fock space, the symmetric or exterior algebra of the one-particle module |
 | $S=T\exp(-i\int d^4r\,\mathcal H_I)$ | S-matrix, the Dyson series |

@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. Quark loops in the photon self-energy
-The photon self-energy is transverse, $\Pi_{\imath\jmath}(q)=i(q_{\imath} q_{\jmath}-q^2\delta_{\imath\jmath})\Pi(q^2)$, and the divergence is proportional to
+The photon self-energy is transverse, $\Sigma_{\imath\jmath}(q)=i(q_{\imath} q_{\jmath}-q^2\delta_{\imath\jmath})\Sigma(q^2)$, and the divergence is proportional to
 $$
 \sum_{\text{quarks}}N_cQ_f^2
 =3\left(3\cdot\frac49+3\cdot\frac19\right)

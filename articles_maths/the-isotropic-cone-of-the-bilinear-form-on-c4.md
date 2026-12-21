@@ -48,9 +48,9 @@ This article treats the bilinear form, the cone and its projectivisation, the tw
 
 **Definition.** A **ruling plane** of the cone is the inverse image in $\mathcal{Q}$ of a projective line of one of the two rulings of $Q^2$; it is a two-dimensional complex linear subspace of $\mathbb{C}^4$ contained in $\mathcal{Q}$.
 
-**Proposition (the planes).** Every projective line $L\subset Q^2$ lifts to a complex plane $\widetilde L\subset\mathbb{C}^4$ with $B|_{\widetilde L}=0$; conversely every two-dimensional subspace $\Pi\subset\mathbb{C}^4$ contained in $\mathcal{Q}$ is of this form. There are two families of such planes through the vertex.
+**Proposition (the planes).** Every projective line $L\subset Q^2$ lifts to a complex plane $\widetilde L\subset\mathbb{C}^4$ with $B|_{\widetilde L}=0$; conversely every two-dimensional subspace $\mathcal{S}\subset\mathbb{C}^4$ contained in $\mathcal{Q}$ is of this form. There are two families of such planes through the vertex.
 
-*Proof.* The inverse image of a projective point is the line through the origin; the inverse image of the projective line is a two-dimensional linear subspace because the cone is invariant under scalars. The equation $q=0$ on $\Pi$ is the vanishing of the restriction of the quadratic form to $\Pi$.
+*Proof.* The inverse image of a projective point is the line through the origin; the inverse image of the projective line is a two-dimensional linear subspace because the cone is invariant under scalars. The equation $q=0$ on $\mathcal{S}$ is the vanishing of the restriction of the quadratic form to $\mathcal{S}$.
 
 **Remark (the difference from the Klein quadric).** The Klein quadric of *The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$* is the smooth quadric $Q^4\subset\mathbb{P}(\Lambda^2\mathbb{C}^4)\cong\mathbb{CP}^5$ of lines in $\mathbb{CP}^3$. **The isotropic cone of this article is a different quadric: it lives in $\mathbb{C}^4$ (projectively in $\mathbb{CP}^3$) and parametrises the isotropic vectors of the bilinear form, not the lines of projective space.** The two are related by the duality between points and planes in $\mathbb{CP}^3$, but they are distinct varieties.
 

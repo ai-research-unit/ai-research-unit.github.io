@@ -94,10 +94,10 @@ the alternating form applied to the pair of columns. So $\det c$ is a reading of
 
 | state | module representative $v_\psi$ | $c$ | $\det c$ | $C=2\lvert\det c\rvert$ |
 | --- | --- | --- | ---: | ---: |
-| $\widetilde\Pi_{\mathrm{id},00}$ | $e_0\otimes e_0$ | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $0$ | $0$ |
-| $\widetilde\Pi_{\psi}$ | $(e_0\otimes e_0+e_0\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&1\\0&0\end{pmatrix}$ | $0$ | $0$ |
-| $\widetilde\Pi_{\psi'}$ | $(e_0\otimes e_0+e_1\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&0\\0&1\end{pmatrix}$ | $\tfrac12$ | $1$ |
-| $\widetilde\Pi_{\psi''}$ | $(e_0\otimes e_1-e_1\otimes e_0)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $-\tfrac12$ | $1$ |
+| $\tilde Q_{\mathrm{id},00}$ | $e_0\otimes e_0$ | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $0$ | $0$ |
+| $\tilde Q_{\psi}$ | $(e_0\otimes e_0+e_0\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&1\\0&0\end{pmatrix}$ | $0$ | $0$ |
+| $\tilde Q_{\psi'}$ | $(e_0\otimes e_0+e_1\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&0\\0&1\end{pmatrix}$ | $\tfrac12$ | $1$ |
+| $\tilde Q_{\psi''}$ | $(e_0\otimes e_1-e_1\otimes e_0)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $-\tfrac12$ | $1$ |
 
 **The reading of the table.** The two product states have linearly dependent columns and zero determinant. The two maximally entangled states have maximal determinant in modulus, and the singlet differs from the triplet state only in the *sign*: the determinant sees the singlet and the $m=0$ triplet as two signs of one modulus. That is the quantitative form of the statement that the singlet is $\omega$, since the state whose coefficient matrix is $\omega$ itself has $\det\omega=1$ and $C=2$ — the unnormalised singlet.
 

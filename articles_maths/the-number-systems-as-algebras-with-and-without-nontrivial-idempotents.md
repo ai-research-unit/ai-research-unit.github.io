@@ -9,7 +9,7 @@ The last example is the point of the article. "No nontrivial idempotents" is not
 The article is the comparative companion of *Examples of Algebras*, *Unital Algebras*, §*Idempotents and the Peirce Decomposition*, *Division Algebras*, *Split Complex Idempotents and Projections*, *Split-Biquaternion Idempotents and Projections*, and *Square Roots of One and the Idempotents of the Quaternion Algebra*. The detailed idempotent computations of the biquaternion algebra are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the Peirce decomposition is *Hermitian Idempotents and the Peirce Decomposition* and *The Centraliser and the Diagonal Peirce Part*; and the roots of one are *Roots of the Identity, Split Algebras and Nontrivial Idempotents*. The article uses no form and no topology.
 
 $$
-\Pi_+=\tfrac12(1+j), \qquad \Pi_-=\tfrac12(1-j).
+\Pi_{\mathrm{id},++}=\tfrac12(1+j), \qquad \Pi_{\mathrm{id},--}=\tfrac12(1-j).
 $$
 
 An idempotent is **nontrivial** when it is neither $0$ nor $1$; two idempotents are **orthogonal** when $ef=fe=0$; a family is **complete** when the sum of its members is $1$. The unit is **primitive** when it is not the sum of two nonzero orthogonal idempotents. The left regular module is $A$ with the left multiplication action of $A$; a direct summand of it is a left ideal $Ae$ with $e$ idempotent.
@@ -61,9 +61,9 @@ The following table records the roots of $1$ and the idempotents. The count "man
 | $\mathbb{R}$ | $\pm1$ | $0,1$ |
 | $\mathbb{C}$ | $\pm1$ | $0,1$ |
 | $\mathbb{H}$ | $\pm1$ | $0,1$ |
-| $\mathbb{C}_{\mathrm{spl}}$ | $\pm1,\ \pm j$ | $0,1,\ \Pi_+,\ \Pi_-$ |
+| $\mathbb{C}_{\mathrm{spl}}$ | $\pm1,\ \pm j$ | $0,1,\ \Pi_{\mathrm{id},++},\ \Pi_{\mathrm{id},--}$ |
 | $\mathbb{C}_{\mathrm{dln}}$ | $\pm1$ | $0,1$ |
-| $\mathbb{B}_{\mathrm{spl}}$ | $(\pm1,\pm1)$ | $0,1,\ \Pi_+,\ \Pi_-$ |
+| $\mathbb{B}_{\mathrm{spl}}$ | $(\pm1,\pm1)$ | $0,1,\ \Pi_{\mathrm{id},++},\ \Pi_{\mathrm{id},--}$ |
 | $\mathbb{B}$ | many | many |
 
 The table is the skeleton of the article. The first three rows are the division algebras; the fourth and sixth are the split algebras; the fifth is the local algebra; the last is the matrix algebra.
@@ -127,28 +127,28 @@ $$
 If $b=0$, then $a=0$ or $a=1$. If $b\neq0$, then $a=\frac12$ and $b^2=\frac14$, so $b=\pm\frac12$. Hence the idempotents are
 
 $$
-0, \qquad 1, \qquad \Pi_+=\tfrac12(1+j), \qquad \Pi_-=\tfrac12(1-j).
+0, \qquad 1, \qquad \Pi_{\mathrm{id},++}=\tfrac12(1+j), \qquad \Pi_{\mathrm{id},--}=\tfrac12(1-j).
 $$
 
-They satisfy $\Pi_+^2=\Pi_+$, $\Pi_-^2=\Pi_-$, $\Pi_+\Pi_-=0$ and $\Pi_++\Pi_-=1$. The two nontrivial idempotents are orthogonal and complete; they are the invertibles of the two factors in the isomorphism
+They satisfy $\Pi_{\mathrm{id},++}^2=\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^2=\Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ and $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$. The two nontrivial idempotents are orthogonal and complete; they are the invertibles of the two factors in the isomorphism
 
 $$
 \mathbb{C}_{\mathrm{spl}}\longrightarrow\mathbb{R}\times\mathbb{R}, \qquad a+bj\longmapsto(a+b,a-b).
 $$
 
-The inverse is $(x,y)\mapsto\frac12(x+y)+\frac12(x-y)j$. The idempotents $\Pi_+$ and $\Pi_-$ are the images of $(1,0)$ and $(0,1)$, so they are central: $\mathbb{C}_{\mathrm{spl}}$ is commutative.
+The inverse is $(x,y)\mapsto\frac12(x+y)+\frac12(x-y)j$. The idempotents $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are the images of $(1,0)$ and $(0,1)$, so they are central: $\mathbb{C}_{\mathrm{spl}}$ is commutative.
 
 ### The Peirce decomposition
 
-With $e=\Pi_+$ and $f=\Pi_-$, the Peirce corners are
+With $e=\Pi_{\mathrm{id},++}$ and $f=\Pi_{\mathrm{id},--}$, the Peirce corners are
 
 $$
-e\mathbb{C}_{\mathrm{spl}}e=\mathbb{R}\Pi_+, \qquad f\mathbb{C}_{\mathrm{spl}}f=\mathbb{R}\Pi_-, \qquad e\mathbb{C}_{\mathrm{spl}}f=f\mathbb{C}_{\mathrm{spl}}e=0,
+e\mathbb{C}_{\mathrm{spl}}e=\mathbb{R}\Pi_{\mathrm{id},++}, \qquad f\mathbb{C}_{\mathrm{spl}}f=\mathbb{R}\Pi_{\mathrm{id},--}, \qquad e\mathbb{C}_{\mathrm{spl}}f=f\mathbb{C}_{\mathrm{spl}}e=0,
 $$
 
 because $ef=0$ and the algebra is commutative. The Peirce decomposition is the direct sum of the two lines, and the algebra is the product of the two copies of $\mathbb{R}$. The two nontrivial idempotents are primitive: each factor is a field, and the only idempotent of a field is $0$ or $1$. The algebra is semisimple, not simple, and it is not a division algebra.
 
-**Remark.** The split complex numbers are the smallest algebra with a nontrivial idempotent. The idempotent $\Pi_+$ is a zero divisor, and its complementary idempotent $\Pi_-$ is the other factor; the pair $\Pi_+,\Pi_-$ is the algebraic model of the two-point space. The example is the prototype of the split algebras: a split algebra is one that contains a nontrivial idempotent, equivalently one whose identity has a proper direct sum decomposition.
+**Remark.** The split complex numbers are the smallest algebra with a nontrivial idempotent. The idempotent $\Pi_{\mathrm{id},++}$ is a zero divisor, and its complementary idempotent $\Pi_{\mathrm{id},--}$ is the other factor; the pair $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ is the algebraic model of the two-point space. The example is the prototype of the split algebras: a split algebra is one that contains a nontrivial idempotent, equivalently one whose identity has a proper direct sum decomposition.
 
 ## The Biquaternions
 
@@ -213,10 +213,10 @@ The isomorphism is the split-complex decomposition $\mathbb{C}_{\mathrm{spl}}\co
 An idempotent of a product $A_1\times A_2$ is a pair $(e_1,e_2)$ with $e_i$ idempotent in $A_i$. Each $A_i$ is the quaternion division algebra, whose only idempotents are $0$ and $1$; hence the product has exactly four idempotents:
 
 $$
-(0,0)=0, \qquad (1,1)=1, \qquad (1,0)=\Pi_+, \qquad (0,1)=\Pi_-.
+(0,0)=0, \qquad (1,1)=1, \qquad (1,0)=\Pi_{\mathrm{id},++}, \qquad (0,1)=\Pi_{\mathrm{id},--}.
 $$
 
-All four are central, because they are the characteristic functions of the two factors. The two nontrivial idempotents are the images of the two idempotents $\Pi_\pm$ of the centre $\mathbb{C}_{\mathrm{spl}}$ under the isomorphism, and they satisfy $\Pi_++\Pi_-=1$, $\Pi_+\Pi_-=0$, $\Pi_+^2=\Pi_+$, $\Pi_-^2=\Pi_-$.
+All four are central, because they are the characteristic functions of the two factors. The two nontrivial idempotents are the images of the two idempotents $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ of the centre $\mathbb{C}_{\mathrm{spl}}$ under the isomorphism, and they satisfy $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, $\Pi_{\mathrm{id},++}^2=\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^2=\Pi_{\mathrm{id},--}$.
 
 **Theorem.** The split biquaternions have exactly four idempotents, all central. There are no noncentral idempotents.
 
@@ -226,7 +226,7 @@ All four are central, because they are the characteristic functions of the two f
 
 ### The Peirce decomposition
 
-With $e=\Pi_+$ and $f=\Pi_-$, the Peirce corners are
+With $e=\Pi_{\mathrm{id},++}$ and $f=\Pi_{\mathrm{id},--}$, the Peirce corners are
 
 $$
 e\mathbb{B}_{\mathrm{spl}}e\cong\mathbb{H}, \qquad f\mathbb{B}_{\mathrm{spl}}f\cong\mathbb{H}, \qquad e\mathbb{B}_{\mathrm{spl}}f=f\mathbb{B}_{\mathrm{spl}}e=0.
@@ -309,7 +309,7 @@ The number systems split into two groups by their idempotents. The algebras with
 | $\mathbb{C}_{\mathrm{dln}}=\mathbb{R}[\varepsilon]$, $\varepsilon^2=0$ | the dual numbers |
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}\cong M_2(\mathbb{C})$ | the biquaternions |
 | $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_\mathbb{R}\mathbb{H}\cong\mathbb{H}\times\mathbb{H}$ | the split biquaternions |
-| $\Pi_\pm=\frac12(1\pm j)$ | the two nontrivial idempotents of $\mathbb{C}_{\mathrm{spl}}$ |
+| $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}=\frac12(1\pm j)$ | the two nontrivial idempotents of $\mathbb{C}_{\mathrm{spl}}$ |
 | $e,f$ | orthogonal idempotents, $ef=fe=0$ |
 | $Ae$ | the left ideal, a direct summand of the left regular module |
 | $1$ primitive | $1$ is not the sum of two nonzero orthogonal idempotents |

@@ -15,7 +15,7 @@ $$
 SL(2,\mathbb{C})=\{\tilde U_{\mathrm{lor}}\in\mathbb{B}:\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t\}\cong\{g\in M_2(\mathbb{C}):\det g=1\}
 $$
 
-acts on $S$ by left multiplication, $\tilde\Xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}})\tilde\Xi$. The carrier $S$ is the unique simple module of $\mathbb{B}\cong M_2(\mathbb{C})$, realized inside $\mathbb{B}$ as the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ with $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ primitive ($i\vec u_{\mathrm r}$ being a root of $+1$, $(i\vec u_{\mathrm r})^{2}=e_t$; the axis is the state's own, the particular spatial direction, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example).
+acts on $S$ by left multiplication, $\tilde\Xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}})\tilde\Xi$. The carrier $S$ is the unique simple module of $\mathbb{B}\cong M_2(\mathbb{C})$, realized inside $\mathbb{B}$ as the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ with $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec u_{\mathrm r})$ primitive ($i\vec u_{\mathrm r}$ being a root of $+1$, $(i\vec u_{\mathrm r})^{2}=e_t$; the axis is the state's own, the particular spatial direction, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example).
 
 Three properties distinguish it from the representations a physics reader meets first. It is irreducible: since $\mathbb{B}$ is simple it has exactly one simple module up to isomorphism, and Schur's lemma gives $\operatorname{End}_{\mathbb{B}}(S)=\mathbb{C}$. It is faithful: the kernel is trivial, since $\mathsf M_2(-e_t)=-I_2$, so $\pm\tilde U_{\mathrm{lor}}$ act differently on every spinor — in contrast with the four-vector action on $\mathbb{B}_\Phi$, whose kernel is $\{\pm e_t\}$; the spinor representation is a representation of the double cover that does *not* descend to $SO_{+}(1,3)$. It is not $*$-unitary: a finite-dimensional $*$-unitary representation maps every generator to an anti-self-adjoint operator, so $\rho(B_{\mathrm{boost},k})=\rho(i\vec e_{\imath})$ Hermitian would force $\rho(B_{\mathrm{boost},k})=0$, and since the boost generators and their brackets generate the whole algebra, $\rho=0$ — hence the only finite-dimensional $*$-unitary representation of $SL(2,\mathbb{C})$ is the trivial one.
 
@@ -39,7 +39,7 @@ One $\mathrm{SU}(2)$ half acts as spin $\tfrac12$ on $S$ and trivially on the co
 
 A dimension count confirms the elementary cases: an irreducible $(s,s_2)$ has complex dimension $(2s+1)(2s_2+1)$, and setting this equal to $2$ forces either $s=0,s_2=\tfrac12$ or $s=\tfrac12,s_2=0$ — so these are the only two-dimensional irreducible representations.
 
-Two cautions: the two values are *not* the two minimal left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, because $\mathbb{B}$ is simple, both ideals are isomorphic to $S$, and left multiplication acts by the same representation on each; and the right-handed chirality is *not* obtained by right multiplication either, since as a right module $\mathbb{B}\cong S^{*}\oplus S^{*}$ and $S^{*}\cong S$ via the invariant tensor $\epsilon$ ($g^{T}\epsilon g=\epsilon$ for $\det g=1$). The chirality distinction is therefore invisible to the complex algebra and requires the real structure — complex conjugation — to be seen. The Dirac spinor is the direct sum, $\mathcal S_{\mathrm{rep}}=S\oplus\bar S=(\tfrac12,0)\oplus(0,\tfrac12)$, of complex dimension $4$.
+Two cautions: the two values are *not* the two minimal left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, because $\mathbb{B}$ is simple, both ideals are isomorphic to $S$, and left multiplication acts by the same representation on each; and the right-handed chirality is *not* obtained by right multiplication either, since as a right module $\mathbb{B}\cong S^{*}\oplus S^{*}$ and $S^{*}\cong S$ via the invariant tensor $\epsilon$ ($g^{T}\epsilon g=\epsilon$ for $\det g=1$). The chirality distinction is therefore invisible to the complex algebra and requires the real structure — complex conjugation — to be seen. The Dirac spinor is the direct sum, $\mathcal S_{\mathrm{rep}}=S\oplus\bar S=(\tfrac12,0)\oplus(0,\tfrac12)$, of complex dimension $4$.
 
 ### 3. The four-vector representation is the tensor product, carried by conjugation
 
@@ -60,7 +60,7 @@ Every finite-dimensional irreducible representation is an outer tensor product $
 | Representation | $\dim_{\mathbb{C}}$ | Object | Carrier |
 |---|---|---|---|
 | $(0,0)$ | $1$ | scalar | $\mathbb{C}$ |
-| $(\tfrac12,0)$ | $2$ | left-handed Weyl spinor | $S=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ |
+| $(\tfrac12,0)$ | $2$ | left-handed Weyl spinor | $S=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ |
 | $(0,\tfrac12)$ | $2$ | right-handed Weyl spinor | $\bar S$ |
 | $(\tfrac12,\tfrac12)$ | $4$ | four-vector | $\mathbb{B}$ (conjugation) |
 | $(1,0)$ | $3$ | self-dual 2-form | $\operatorname{sym}^{2}(S)$ |

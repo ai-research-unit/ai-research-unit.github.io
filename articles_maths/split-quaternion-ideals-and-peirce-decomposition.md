@@ -56,7 +56,7 @@ $$
 \mathbb{H}_{\mathrm{spl}} \cong \mathbb{R}^2 \oplus \mathbb{R}^2 .
 $$
 
-With the idempotents $\tilde\pi_{\mathrm{id},1}, \tilde\pi_{\mathrm{id},2}$ below this reads $\mathbb{H}_{\mathrm{spl}} = \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} \oplus \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2}$ with $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1,2} \cong \mathbb{R}^2$. Hence $0 \subset \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} \subset \mathbb{H}_{\mathrm{spl}}$ is a composition series, and the **length of $\mathbb{H}_{\mathrm{spl}}$ as a left module over itself is $2$**, with both factors isomorphic to $\mathbb{R}^2$. The right regular module has length $2$ as well, with factors the dual module $(\mathbb{R}^2)^{*}$.
+With the idempotents $\tilde\pi_{\mathrm{id},++}, \tilde\pi_{\mathrm{id},--}$ below this reads $\mathbb{H}_{\mathrm{spl}} = \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} \oplus \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--}$ with $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} \cong \mathbb{R}^2$. Hence $0 \subset \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} \subset \mathbb{H}_{\mathrm{spl}}$ is a composition series, and the **length of $\mathbb{H}_{\mathrm{spl}}$ as a left module over itself is $2$**, with both factors isomorphic to $\mathbb{R}^2$. The right regular module has length $2$ as well, with factors the dual module $(\mathbb{R}^2)^{*}$.
 
 ## Idempotents and Orthogonal Idempotents
 
@@ -69,10 +69,10 @@ $$
 The idempotents
 
 $$
-\tilde\pi_{\mathrm{id},1} = \tfrac{1}{2}(1 + \vec e_y), \qquad \tilde\pi_{\mathrm{id},2} = \tfrac{1}{2}(1 - \vec e_y)
+\tilde\pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + \vec e_y), \qquad \tilde\pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - \vec e_y)
 $$
 
-satisfy $\tilde\pi_{\mathrm{id},1}^2 = \tilde\pi_{\mathrm{id},1}$, $\tilde\pi_{\mathrm{id},2}^2 = \tilde\pi_{\mathrm{id},2}$, $\tilde\pi_{\mathrm{id},1} \tilde\pi_{\mathrm{id},2} = \tilde\pi_{\mathrm{id},2} \tilde\pi_{\mathrm{id},1} = 0$ and $\tilde\pi_{\mathrm{id},1} + \tilde\pi_{\mathrm{id},2} = 1$; they are primitive. Their classification — the bijection with the roots of $+1$ in the vector subspace — is the subject of *Split-Quaternion Idempotents and Projections*, and is quoted here only for the pair used below.
+satisfy $\tilde\pi_{\mathrm{id},++}^2 = \tilde\pi_{\mathrm{id},++}$, $\tilde\pi_{\mathrm{id},--}^2 = \tilde\pi_{\mathrm{id},--}$, $\tilde\pi_{\mathrm{id},++} \tilde\pi_{\mathrm{id},--} = \tilde\pi_{\mathrm{id},--} \tilde\pi_{\mathrm{id},++} = 0$ and $\tilde\pi_{\mathrm{id},++} + \tilde\pi_{\mathrm{id},--} = 1$; they are primitive. Their classification — the bijection with the roots of $+1$ in the vector subspace — is the subject of *Split-Quaternion Idempotents and Projections*, and is quoted here only for the pair used below.
 
 ## Matrix Units in the Split-Quaternion Algebra
 
@@ -82,19 +82,19 @@ $$
 \tilde q = \tfrac{1}{2}(\vec e_z - \vec e_x), \qquad \tilde p = \tfrac{1}{2}(\vec e_x + \vec e_z).
 $$
 
-Then $\{\tilde\pi_{\mathrm{id},1}, \tilde q, \tilde p, \tilde\pi_{\mathrm{id},2}\}$ is an $\mathbb{R}$-basis of $\mathbb{H}_{\mathrm{spl}}$, and it satisfies the matrix-unit relations with
+Then $\{\tilde\pi_{\mathrm{id},++}, \tilde q, \tilde p, \tilde\pi_{\mathrm{id},--}\}$ is an $\mathbb{R}$-basis of $\mathbb{H}_{\mathrm{spl}}$, and it satisfies the matrix-unit relations with
 
 $$
-E_{11} = \tilde\pi_{\mathrm{id},1}, \qquad E_{12} = \tilde q, \qquad E_{21} = \tilde p, \qquad E_{22} = \tilde\pi_{\mathrm{id},2} .
+E_{11} = \tilde\pi_{\mathrm{id},++}, \qquad E_{12} = \tilde q, \qquad E_{21} = \tilde p, \qquad E_{22} = \tilde\pi_{\mathrm{id},--} .
 $$
 
-Explicitly, $\tilde\pi_{\mathrm{id},1}^2 = \tilde\pi_{\mathrm{id},1}$, $\tilde\pi_{\mathrm{id},2}^2 = \tilde\pi_{\mathrm{id},2}$, $\tilde\pi_{\mathrm{id},1} \tilde\pi_{\mathrm{id},2} = \tilde\pi_{\mathrm{id},2} \tilde\pi_{\mathrm{id},1} = 0$, $\tilde\pi_{\mathrm{id},1} + \tilde\pi_{\mathrm{id},2} = 1$, and
+Explicitly, $\tilde\pi_{\mathrm{id},++}^2 = \tilde\pi_{\mathrm{id},++}$, $\tilde\pi_{\mathrm{id},--}^2 = \tilde\pi_{\mathrm{id},--}$, $\tilde\pi_{\mathrm{id},++} \tilde\pi_{\mathrm{id},--} = \tilde\pi_{\mathrm{id},--} \tilde\pi_{\mathrm{id},++} = 0$, $\tilde\pi_{\mathrm{id},++} + \tilde\pi_{\mathrm{id},--} = 1$, and
 
 $$
-\tilde\pi_{\mathrm{id},1} \tilde q = \tilde q = \tilde q \tilde\pi_{\mathrm{id},2}, \qquad \tilde\pi_{\mathrm{id},2} \tilde p = \tilde p = \tilde p \tilde\pi_{\mathrm{id},1}, \qquad \tilde q \tilde p = \tilde\pi_{\mathrm{id},1}, \qquad \tilde p \tilde q = \tilde\pi_{\mathrm{id},2},
+\tilde\pi_{\mathrm{id},++} \tilde q = \tilde q = \tilde q \tilde\pi_{\mathrm{id},--}, \qquad \tilde\pi_{\mathrm{id},--} \tilde p = \tilde p = \tilde p \tilde\pi_{\mathrm{id},++}, \qquad \tilde q \tilde p = \tilde\pi_{\mathrm{id},++}, \qquad \tilde p \tilde q = \tilde\pi_{\mathrm{id},--},
 $$
 
-together with $\tilde q \tilde\pi_{\mathrm{id},1} = \tilde\pi_{\mathrm{id},2} \tilde q = 0$, $\tilde\pi_{\mathrm{id},1} \tilde p = \tilde p \tilde\pi_{\mathrm{id},2} = 0$, and $\tilde q^2 = \tilde p^2 = 0$. Both $\tilde q$ and $\tilde p$ are square zero, so $\{\tilde\pi_{\mathrm{id},1}, \tilde q, \tilde p, \tilde\pi_{\mathrm{id},2}\}$ is a system of matrix units of $\mathbb{H}_{\mathrm{spl}}$, with $E_{11} = \tilde\pi_{\mathrm{id},1}$, $E_{22} = \tilde\pi_{\mathrm{id},2}$, $E_{12} = \tilde q$ and $E_{21} = \tilde p$. The names $E_{ij}$ refer to this abstract multiplication table.
+together with $\tilde q \tilde\pi_{\mathrm{id},++} = \tilde\pi_{\mathrm{id},--} \tilde q = 0$, $\tilde\pi_{\mathrm{id},++} \tilde p = \tilde p \tilde\pi_{\mathrm{id},--} = 0$, and $\tilde q^2 = \tilde p^2 = 0$. Both $\tilde q$ and $\tilde p$ are square zero, so $\{\tilde\pi_{\mathrm{id},++}, \tilde q, \tilde p, \tilde\pi_{\mathrm{id},--}\}$ is a system of matrix units of $\mathbb{H}_{\mathrm{spl}}$, with $E_{11} = \tilde\pi_{\mathrm{id},++}$, $E_{22} = \tilde\pi_{\mathrm{id},--}$, $E_{12} = \tilde q$ and $E_{21} = \tilde p$. The names $E_{ij}$ refer to this abstract multiplication table.
 
 ## The Peirce Decomposition
 
@@ -116,45 +116,45 @@ $$
 
 Each diagonal corner $e_i A e_i$ is an algebra with identity $e_i$, and each off-diagonal piece is a bimodule over the corresponding corners.
 
-**The split-quaternion case.** Take $e_1 = \tilde\pi_{\mathrm{id},1}$ and $e_2 = \tilde\pi_{\mathrm{id},2}$. The Peirce decomposition of $\mathbb{H}_{\mathrm{spl}}$ is
+**The split-quaternion case.** Take $e_1 = \tilde\pi_{\mathrm{id},++}$ and $e_2 = \tilde\pi_{\mathrm{id},--}$. The Peirce decomposition of $\mathbb{H}_{\mathrm{spl}}$ is
 
 $$
-\boxed{\;\mathbb{H}_{\mathrm{spl}} = \tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} \oplus \tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2} \oplus \tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} \oplus \tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2}\;},
+\boxed{\;\mathbb{H}_{\mathrm{spl}} = \tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} \oplus \tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--} \oplus \tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} \oplus \tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--}\;},
 $$
 
 and by the table above each summand is one-dimensional over $\mathbb{R}$:
 
 $$
-\tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} = \mathbb{R} \tilde\pi_{\mathrm{id},1}, \qquad \tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2} = \mathbb{R} \tilde q, \qquad \tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} = \mathbb{R} \tilde p, \qquad \tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2} = \mathbb{R} \tilde\pi_{\mathrm{id},2} .
+\tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} = \mathbb{R} \tilde\pi_{\mathrm{id},++}, \qquad \tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--} = \mathbb{R} \tilde q, \qquad \tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} = \mathbb{R} \tilde p, \qquad \tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--} = \mathbb{R} \tilde\pi_{\mathrm{id},--} .
 $$
 
 So the Peirce decomposition is exactly the matrix-unit decomposition
 
 $$
-\mathbb{H}_{\mathrm{spl}} = \mathbb{R} \tilde\pi_{\mathrm{id},1} \oplus \mathbb{R} \tilde q \oplus \mathbb{R} \tilde p \oplus \mathbb{R} \tilde\pi_{\mathrm{id},2} = \bigoplus_{i,j=1}^{2} \mathbb{R} E_{ij}.
+\mathbb{H}_{\mathrm{spl}} = \mathbb{R} \tilde\pi_{\mathrm{id},++} \oplus \mathbb{R} \tilde q \oplus \mathbb{R} \tilde p \oplus \mathbb{R} \tilde\pi_{\mathrm{id},--} = \bigoplus_{i,j=1}^{2} \mathbb{R} E_{ij}.
 $$
 
-The diagonal part $\tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} \oplus \tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2} = \mathbb{R} \tilde\pi_{\mathrm{id},1} \oplus \mathbb{R} \tilde\pi_{\mathrm{id},2}$ is the two-dimensional commutative subalgebra isomorphic to $\mathbb{R} \times \mathbb{R}$, the diagonal subalgebra of the matrix picture. Each diagonal corner is a division ring, namely $\mathbb{R}$, which is the primitivity criterion. The off-diagonal corner $\tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2} = \mathbb{R} \tilde q$ is nonzero, and it is the reason the decomposition of $\mathbb{H}_{\mathrm{spl}}$ by the non-central idempotent $\tilde\pi_{\mathrm{id},1}$ is a module decomposition and not an algebra decomposition; the element $\tilde\pi_{\mathrm{id},1} \vec e_z \tilde\pi_{\mathrm{id},2} = \tilde q$ detects it.
+The diagonal part $\tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} \oplus \tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--} = \mathbb{R} \tilde\pi_{\mathrm{id},++} \oplus \mathbb{R} \tilde\pi_{\mathrm{id},--}$ is the two-dimensional commutative subalgebra isomorphic to $\mathbb{R} \times \mathbb{R}$, the diagonal subalgebra of the matrix picture. Each diagonal corner is a division ring, namely $\mathbb{R}$, which is the primitivity criterion. The off-diagonal corner $\tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--} = \mathbb{R} \tilde q$ is nonzero, and it is the reason the decomposition of $\mathbb{H}_{\mathrm{spl}}$ by the non-central idempotent $\tilde\pi_{\mathrm{id},++}$ is a module decomposition and not an algebra decomposition; the element $\tilde\pi_{\mathrm{id},++} \vec e_z \tilde\pi_{\mathrm{id},--} = \tilde q$ detects it.
 
 ## The Matrix-Unit Decomposition as a Sum of Minimal Ideals
 
-The matrix units group into one-sided ideals in a second way. With $E_{11} = \tilde\pi_{\mathrm{id},1}$ and $E_{22} = \tilde\pi_{\mathrm{id},2}$, the two **columns** $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1}, \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2}$ and the two **rows** $\tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}}, \tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}}$ are one-sided ideals, and
+The matrix units group into one-sided ideals in a second way. With $E_{11} = \tilde\pi_{\mathrm{id},++}$ and $E_{22} = \tilde\pi_{\mathrm{id},--}$, the two **columns** $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++}, \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--}$ and the two **rows** $\tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}}, \tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}}$ are one-sided ideals, and
 
 $$
-\mathbb{H}_{\mathrm{spl}} = \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1} \oplus \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2} = (\mathbb{R} \tilde\pi_{\mathrm{id},1} \oplus \mathbb{R} \tilde p) \oplus (\mathbb{R} \tilde q \oplus \mathbb{R} \tilde\pi_{\mathrm{id},2}),
+\mathbb{H}_{\mathrm{spl}} = \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++} \oplus \mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--} = (\mathbb{R} \tilde\pi_{\mathrm{id},++} \oplus \mathbb{R} \tilde p) \oplus (\mathbb{R} \tilde q \oplus \mathbb{R} \tilde\pi_{\mathrm{id},--}),
 $$
 
 $$
-\mathbb{H}_{\mathrm{spl}} = \tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}} \oplus \tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}} = (\mathbb{R} \tilde\pi_{\mathrm{id},1} \oplus \mathbb{R} \tilde q) \oplus (\mathbb{R} \tilde p \oplus \mathbb{R} \tilde\pi_{\mathrm{id},2}).
+\mathbb{H}_{\mathrm{spl}} = \tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}} \oplus \tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}} = (\mathbb{R} \tilde\pi_{\mathrm{id},++} \oplus \mathbb{R} \tilde q) \oplus (\mathbb{R} \tilde p \oplus \mathbb{R} \tilde\pi_{\mathrm{id},--}).
 $$
 
-The first exhibits $\mathbb{H}_{\mathrm{spl}}$ as a direct sum of the two minimal left ideals (the columns); the second exhibits it as a direct sum of the two minimal right ideals (the rows). The two groupings of the same four basis elements differ: the Peirce decomposition groups $\tilde\pi_{\mathrm{id},1}$ with $\tilde q$ and $\tilde\pi_{\mathrm{id},2}$ with $\tilde p$, whereas the column decomposition groups $\tilde\pi_{\mathrm{id},1}$ with $\tilde p$ and $\tilde\pi_{\mathrm{id},2}$ with $\tilde q$. Each column is two-dimensional and isomorphic, as a left $\mathbb{H}_{\mathrm{spl}}$-module, to $\mathbb{R}^2$; each row is isomorphic to the dual $(\mathbb{R}^2)^{*}$. Since $\mathbb{H}_{\mathrm{spl}}$ is simple, a column or a row is never a two-sided ideal; for instance $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1}$ is not stable under right multiplication by $\tilde p$.
+The first exhibits $\mathbb{H}_{\mathrm{spl}}$ as a direct sum of the two minimal left ideals (the columns); the second exhibits it as a direct sum of the two minimal right ideals (the rows). The two groupings of the same four basis elements differ: the Peirce decomposition groups $\tilde\pi_{\mathrm{id},++}$ with $\tilde q$ and $\tilde\pi_{\mathrm{id},--}$ with $\tilde p$, whereas the column decomposition groups $\tilde\pi_{\mathrm{id},++}$ with $\tilde p$ and $\tilde\pi_{\mathrm{id},--}$ with $\tilde q$. Each column is two-dimensional and isomorphic, as a left $\mathbb{H}_{\mathrm{spl}}$-module, to $\mathbb{R}^2$; each row is isomorphic to the dual $(\mathbb{R}^2)^{*}$. Since $\mathbb{H}_{\mathrm{spl}}$ is simple, a column or a row is never a two-sided ideal; for instance $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++}$ is not stable under right multiplication by $\tilde p$.
 
 ## Minimal Left and Right Ideals
 
 A **minimal left ideal** is a nonzero left ideal containing no nonzero proper left ideal; equivalently, a simple submodule of the left regular module. A **minimal right ideal** is defined the same way on the right.
 
-Since $\mathbb{H}_{\mathrm{spl}}$ is semisimple, every left ideal is a direct sum of minimal left ideals, and every minimal left ideal is of the form $\mathbb{H}_{\mathrm{spl}} e$ for a primitive idempotent $e$. The coordinate examples are the columns $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1}$ and $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},2}$, and all minimal left ideals are isomorphic as left $\mathbb{H}_{\mathrm{spl}}$-modules to the simple module $\mathbb{R}^2$: a general one is obtained from a column by an algebra automorphism, so it is again a column in a suitable basis. Dually, every minimal right ideal is a row and is isomorphic to $(\mathbb{R}^2)^{*}$, the coordinate examples being $\tilde\pi_{\mathrm{id},1} \mathbb{H}_{\mathrm{spl}}$ and $\tilde\pi_{\mathrm{id},2} \mathbb{H}_{\mathrm{spl}}$. Thus there is one isomorphism class of simple left modules and one of simple right modules. Being nonzero proper one-sided ideals, none of them is two-sided — which is exactly why their abundance is compatible with the simplicity theorem.
+Since $\mathbb{H}_{\mathrm{spl}}$ is semisimple, every left ideal is a direct sum of minimal left ideals, and every minimal left ideal is of the form $\mathbb{H}_{\mathrm{spl}} e$ for a primitive idempotent $e$. The coordinate examples are the columns $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++}$ and $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--}$, and all minimal left ideals are isomorphic as left $\mathbb{H}_{\mathrm{spl}}$-modules to the simple module $\mathbb{R}^2$: a general one is obtained from a column by an algebra automorphism, so it is again a column in a suitable basis. Dually, every minimal right ideal is a row and is isomorphic to $(\mathbb{R}^2)^{*}$, the coordinate examples being $\tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}}$ and $\tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}}$. Thus there is one isomorphism class of simple left modules and one of simple right modules. Being nonzero proper one-sided ideals, none of them is two-sided — which is exactly why their abundance is compatible with the simplicity theorem.
 
 ## The Lattice of Left Ideals as a Projective Line
 
@@ -192,19 +192,19 @@ The middle elements are pairwise incomparable; each covers $0$ and is covered by
 
 **The quaternions.** The algebra $\mathbb{H}$ is a division algebra, so every nonzero element is invertible and the only left ideal is $0$ or $\mathbb{H}$ itself; there are no proper one-sided ideals and no nontrivial idempotents. The absence of proper ideals is a consequence of the division property: if $I \neq 0$ is a left ideal and $0 \neq \tilde q \in I$, then $1 = \tilde q^{-1} \tilde q \in I$, so $I = \mathbb{H}$. The split-quaternion algebra has the same two-sided ideal lattice as $\mathbb{H}$ — just $0$ and the whole algebra — but its one-sided ideal lattice is as large as a circle, and the difference is entirely due to the zero divisors.
 
-**The biquaternions.** Over $\mathbb{C}$, $\mathbb{B} \cong M_2(\mathbb{C})$ is simple in the same way, its length as a left module over itself is $2$, its idempotents $p, q$ play the role of $\tilde\pi_{\mathrm{id},1,2}$, and its matrix units satisfy the same relations; the only change is that the minimal left ideals are indexed by the **complex** projective line $\mathbb{P}^1(\mathbb{C})$, a two-dimensional real surface, rather than the circle $\mathbb{P}^1(\mathbb{R})$. The ideal theory over the base field $\mathbb{R}$ is developed in *The Regular Module in the Biquaternion Algebra*; the passage from $\mathbb{C}$ to $\mathbb{R}$ restricts the parameter space of minimal left ideals to a real circle but leaves the shape of the lattice unchanged.
+**The biquaternions.** Over $\mathbb{C}$, $\mathbb{B} \cong M_2(\mathbb{C})$ is simple in the same way, its length as a left module over itself is $2$, its idempotents $p, q$ play the role of $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$, and its matrix units satisfy the same relations; the only change is that the minimal left ideals are indexed by the **complex** projective line $\mathbb{P}^1(\mathbb{C})$, a two-dimensional real surface, rather than the circle $\mathbb{P}^1(\mathbb{R})$. The ideal theory over the base field $\mathbb{R}$ is developed in *The Regular Module in the Biquaternion Algebra*; the passage from $\mathbb{C}$ to $\mathbb{R}$ restricts the parameter space of minimal left ideals to a real circle but leaves the shape of the lattice unchanged.
 
 ## Summary
 
 The split-quaternion algebra $\mathbb{H}_{\mathrm{spl}} \cong M_2(\mathbb{R})$ is simple: its only two-sided ideals are $0$ and $\mathbb{H}_{\mathrm{spl}}$. It is semisimple, artinian, and of length $2$ as a left module over itself, with $\mathbb{H}_{\mathrm{spl}} \cong \mathbb{R}^2 \oplus \mathbb{R}^2$ and $\mathbb{R}^2$ the defining module. Simplicity does not force the division property: $1 + \vec e_y$ is a nonzero zero divisor that nonetheless generates the algebra as a two-sided ideal.
 
-The standard idempotents $\tilde\pi_{\mathrm{id},1,2} = \tfrac{1}{2}(1 \pm \vec e_y)$ are orthogonal, complete and primitive. With the explicit matrix units $\tilde q = \tfrac{1}{2}(\vec e_z - \vec e_x)$ and $\tilde p = \tfrac{1}{2}(\vec e_x + \vec e_z)$, the set $\{\tilde\pi_{\mathrm{id},1}, \tilde q, \tilde p, \tilde\pi_{\mathrm{id},2}\}$ is a set of matrix units and the Peirce decomposition is the four-corner decomposition
+The standard idempotents $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} = \tfrac{1}{2}(1 \pm \vec e_y)$ are orthogonal, complete and primitive. With the explicit matrix units $\tilde q = \tfrac{1}{2}(\vec e_z - \vec e_x)$ and $\tilde p = \tfrac{1}{2}(\vec e_x + \vec e_z)$, the set $\{\tilde\pi_{\mathrm{id},++}, \tilde q, \tilde p, \tilde\pi_{\mathrm{id},--}\}$ is a set of matrix units and the Peirce decomposition is the four-corner decomposition
 
 $$
-\mathbb{H}_{\mathrm{spl}} = \mathbb{R} \tilde\pi_{\mathrm{id},1} \oplus \mathbb{R} \tilde q \oplus \mathbb{R} \tilde p \oplus \mathbb{R} \tilde\pi_{\mathrm{id},2} .
+\mathbb{H}_{\mathrm{spl}} = \mathbb{R} \tilde\pi_{\mathrm{id},++} \oplus \mathbb{R} \tilde q \oplus \mathbb{R} \tilde p \oplus \mathbb{R} \tilde\pi_{\mathrm{id},--} .
 $$
 
-The two columns $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1,2}$ are the minimal left ideals, each isomorphic to $\mathbb{R}^2$; the two rows $\tilde\pi_{\mathrm{id},1,2} \mathbb{H}_{\mathrm{spl}}$ are the minimal right ideals, each isomorphic to the dual $(\mathbb{R}^2)^{*}$. Every left ideal is $0$, the whole algebra, or a minimal left ideal $L_W$ indexed by a line $W$ in $\mathbb{R}^2$; the minimal left ideals form the middle layer of the lattice and are parametrised by the real projective line $\mathbb{P}^1(\mathbb{R})$. The quaternion algebra, being a division algebra, has no proper ideal at all, while the biquaternion algebra has the same ideal lattice with the complex projective line $\mathbb{P}^1(\mathbb{C})$ in place of the real one.
+The two columns $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$ are the minimal left ideals, each isomorphic to $\mathbb{R}^2$; the two rows $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}}$ are the minimal right ideals, each isomorphic to the dual $(\mathbb{R}^2)^{*}$. Every left ideal is $0$, the whole algebra, or a minimal left ideal $L_W$ indexed by a line $W$ in $\mathbb{R}^2$; the minimal left ideals form the middle layer of the lattice and are parametrised by the real projective line $\mathbb{P}^1(\mathbb{R})$. The quaternion algebra, being a division algebra, has no proper ideal at all, while the biquaternion algebra has the same ideal lattice with the complex projective line $\mathbb{P}^1(\mathbb{C})$ in place of the real one.
 
 ## Summary of Notation
 
@@ -213,7 +213,7 @@ The two columns $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},1,2}$ are the 
 | $\mathbb{H}_{\mathrm{spl}}$ | the split-quaternion algebra, $\mathrm{Cl}_{1,1} \cong M_2(\mathbb{R})$ | *Split-Quaternion Algebra* |
 | $I$ | an ideal (left, right or two-sided) | this article |
 | $M_2(\mathbb{R})$, $E_{ij}$ | the matrix algebra and its matrix units, $E_{ij}E_{kl}=\delta_{jk}E_{il}$ | *Matrix Algebras* |
-| $\tilde\pi_{\mathrm{id},1} = \tfrac{1}{2}(1+\vec e_y)$, $\tilde\pi_{\mathrm{id},2} = \tfrac{1}{2}(1-\vec e_y)$ | the standard orthogonal idempotents | *Split-Quaternion Idempotents and Projections* |
+| $\tilde\pi_{\mathrm{id},++} = \tfrac{1}{2}(1+\vec e_y)$, $\tilde\pi_{\mathrm{id},--} = \tfrac{1}{2}(1-\vec e_y)$ | the standard orthogonal idempotents | *Split-Quaternion Idempotents and Projections* |
 | $\tilde q = \tfrac{1}{2}(\vec e_z-\vec e_x)$, $\tilde p = \tfrac{1}{2}(\vec e_x+\vec e_z)$ | the off-diagonal matrix units $E_{12}$, $E_{21}$ | this article |
 | $\mathbb{R}^2$ | the simple (defining) left module, $\mathbb{H}_{\mathrm{spl}} \cong \mathbb{R}^2 \oplus \mathbb{R}^2$ | this article |
 | $(\mathbb{R}^2)^{*}$ | the dual (right) module | this article |

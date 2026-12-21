@@ -15,16 +15,16 @@ The ring is *Split-Complex Algebra*, its idempotents are *Ideals and Peirce Deco
 The ring carries the two idempotents
 
 $$
-\Pi_+=\tfrac12(1+j), \qquad \Pi_-=\tfrac12(1-j),
+\Pi_{\mathrm{id},++}=\tfrac12(1+j), \qquad \Pi_{\mathrm{id},--}=\tfrac12(1-j),
 $$
 
-orthogonal, $\Pi_+\Pi_-=0$, and summing to $1$. The idempotent $\Pi_+$ is not $0$ and not $1$, so the ring has a nontrivial direct sum decomposition, and that is the whole difference from a field: a field has no idempotent other than $0$ and $1$, which is why every module over a field is free.
+orthogonal, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, and summing to $1$. The idempotent $\Pi_{\mathrm{id},++}$ is not $0$ and not $1$, so the ring has a nontrivial direct sum decomposition, and that is the whole difference from a field: a field has no idempotent other than $0$ and $1$, which is why every module over a field is free.
 
 ### The Decomposition of the Ring
 
-**Theorem.** $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$ as a direct sum of two ideals, and each ideal is isomorphic to $\mathbb{R}$ as a ring, with $\Pi_\pm$ as its unit.
+**Theorem.** $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--}$ as a direct sum of two ideals, and each ideal is isomorphic to $\mathbb{R}$ as a ring, with $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ as its unit.
 
-**Proof.** Every element is $Q=Q_{\mathrm{id},+}\Pi_++Q_{\mathrm{id},-}\Pi_-$ with $Q_{\mathrm{id},\pm}\in\mathbb{R}$, uniquely, and the product is componentwise, $QR=(Q_{\mathrm{id},+}R_+)\Pi_++(Q_{\mathrm{id},-}R_-)\Pi_-$. The map $Q\mapsto Q_{\mathrm{id},+}$ is a ring homomorphism onto $\mathbb{R}$, and the map $Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is an isomorphism onto $\mathbb{R}\times\mathbb{R}$.
+**Proof.** Every element is $Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ with $Q_{\pm}\in\mathbb{R}$, uniquely, and the product is componentwise, $QR=(Q_+R_+)\Pi_{\mathrm{id},++}+(Q_-R_-)\Pi_{\mathrm{id},--}$. The map $Q\mapsto Q_+$ is a ring homomorphism onto $\mathbb{R}$, and the map $Q\mapsto(Q_+,Q_-)$ is an isomorphism onto $\mathbb{R}\times\mathbb{R}$.
 
 ### The Two Homomorphisms
 
@@ -37,16 +37,16 @@ The two projections are the two ring homomorphisms of $\mathbb{C}_{\mathrm{spl}}
 **Theorem.** A finitely generated module over $\mathbb{C}_{\mathrm{spl}}$ is a pair $(V_+,V_-)$ of real vector spaces, and the module structure is
 
 $$
-Q\cdot(x_+,x_-)=(Q_{\mathrm{id},+}x_+,Q_{\mathrm{id},-}x_-) .
+Q\cdot(x_+,x_-)=(Q_+x_+,Q_-x_-) .
 $$
 
-**Proof.** Evaluation at $\Pi_+$ and at $\Pi_-$ gives two real vector spaces $V_\pm=\Pi_\pm M$, and $M=V_+\oplus V_-$ because $\Pi_++\Pi_-=1$ and $\Pi_+\Pi_-=0$. The action of $Q$ on $V_+$ is the multiplication by the scalar $Q_{\mathrm{id},+}$, and on $V_-$ by $Q_{\mathrm{id},-}$.
+**Proof.** Evaluation at $\Pi_{\mathrm{id},++}$ and at $\Pi_{\mathrm{id},--}$ gives two real vector spaces $V_\pm=\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--} M$, and $M=V_+\oplus V_-$ because $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$. The action of $Q$ on $V_+$ is the multiplication by the scalar $Q_+$, and on $V_-$ by $Q_-$.
 
 ### The Equivalence of Categories
 
 **Corollary.** The category of modules over $\mathbb{C}_{\mathrm{spl}}$ is equivalent to the category of pairs of real vector spaces, by $M\mapsto(V_+,V_-)$, and a homomorphism is a pair of linear maps.
 
-**Proof.** A module map commutes with the action of $\Pi_\pm$, so it preserves each summand, and conversely a pair of linear maps gives a module map because the action is diagonal.
+**Proof.** A module map commutes with the action of $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, so it preserves each summand, and conversely a pair of linear maps gives a module map because the action is diagonal.
 
 ### The Count of the Invariants
 
@@ -56,11 +56,11 @@ The classification is therefore by the pair of dimensions $(\dim V_+,\dim V_-)$,
 
 ### The Two Simple Modules
 
-**Definition.** $S_+=\mathbb{R}\Pi_+$ and $S_-=\mathbb{R}\Pi_-$, each a module of real dimension one.
+**Definition.** $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{R}\Pi_{\mathrm{id},--}$, each a module of real dimension one.
 
 **Theorem.** $S_+$ and $S_-$ are simple, and they are not isomorphic.
 
-**Proof.** A submodule of $S_+$ is an $\mathbb{R}$-subspace stable under $\mathbb{C}_{\mathrm{spl}}$, and $S_+$ is one-dimensional, so the only submodules are $0$ and $S_+$. A module map $S_+\to S_-$ sends $\Pi_+$ to $\lambda\Pi_-$, and then $\lambda\Pi_-=f(\Pi_+)=f(\Pi_+^2)=\Pi_+f(\Pi_+)=\Pi_+\lambda\Pi_-=0$, so $\lambda=0$ and every such map is zero.
+**Proof.** A submodule of $S_+$ is an $\mathbb{R}$-subspace stable under $\mathbb{C}_{\mathrm{spl}}$, and $S_+$ is one-dimensional, so the only submodules are $0$ and $S_+$. A module map $S_+\to S_-$ sends $\Pi_{\mathrm{id},++}$ to $\lambda\Pi_{\mathrm{id},--}$, and then $\lambda\Pi_{\mathrm{id},--}=f(\Pi_{\mathrm{id},++})=f(\Pi_{\mathrm{id},++}^2)=\Pi_+f(\Pi_{\mathrm{id},++})=\Pi_{\mathrm{id},++}\lambda\Pi_{\mathrm{id},--}=0$, so $\lambda=0$ and every such map is zero.
 
 ### The Exhaustion
 
@@ -82,7 +82,7 @@ The regular module is $S_+\oplus S_-$, and this is the Peirce decomposition of *
 
 **Proof.** The regular module is free of rank one and it is $S_+\oplus S_-$, so $S_+$ is a direct summand of a free module, which is the definition of projective. It is not free: a free module of rank $n$ has real dimension $2n$, and $S_+$ has real dimension $1$; the free module of rank $0$ is the zero module, so no rank fits.
 
-The idempotent is the witness. The projector $\Pi_+$ is an endomorphism of the free module of rank one with $\Pi_+^2=\Pi_+$, and the image of a projector is always a direct summand of the source and never, in general, free. Over a field the same argument produces nothing, because the only idempotents there are $0$ and $1$ and their images are the zero module and the whole module, both free.
+The idempotent is the witness. The projector $\Pi_{\mathrm{id},++}$ is an endomorphism of the free module of rank one with $\Pi_{\mathrm{id},++}^2=\Pi_{\mathrm{id},++}$, and the image of a projector is always a direct summand of the source and never, in general, free. Over a field the same argument produces nothing, because the only idempotents there are $0$ and $1$ and their images are the zero module and the whole module, both free.
 
 ### What the Failure Costs
 
@@ -116,7 +116,7 @@ A module has no single dimension. The dimension is a pair, and the two entries a
 
 ### The Submodules Need Not Be Free
 
-The free module of rank one has exactly four submodules: $0$, $S_+$, $S_-$ and itself, and two of the four are not free. Over a field every submodule of a free module is free; here the exchange property fails with it, since the single element $\Pi_+$ spans $S_+$ and no subset of $\{\Pi_+\}$ is a basis of $S_+$.
+The free module of rank one has exactly four submodules: $0$, $S_+$, $S_-$ and itself, and two of the four are not free. Over a field every submodule of a free module is free; here the exchange property fails with it, since the single element $\Pi_{\mathrm{id},++}$ spans $S_+$ and no subset of $\{\Pi_{\mathrm{id},++}\}$ is a basis of $S_+$.
 
 ### The Composition Series
 
@@ -134,11 +134,11 @@ Over a field every module is free, so every module is a direct sum of copies of 
 
 ### The Two Types
 
-Over $\mathbb{C}_{\mathrm{spl}}$ the module $S_+$ is the type of the modules that are not free, and it has no counterpart over a field. It is one-dimensional over $\mathbb{R}$, it is the image of an idempotent, and it is the module of the projection $Q\mapsto Q_{\mathrm{id},+}$. The theory of the ring is the theory of these modules: what the Peirce decomposition does to the algebra, the same decomposition does to the modules.
+Over $\mathbb{C}_{\mathrm{spl}}$ the module $S_+$ is the type of the modules that are not free, and it has no counterpart over a field. It is one-dimensional over $\mathbb{R}$, it is the image of an idempotent, and it is the module of the projection $Q\mapsto Q_+$. The theory of the ring is the theory of these modules: what the Peirce decomposition does to the algebra, the same decomposition does to the modules.
 
 ## Summary
 
-The split-complex ring is $\mathbb{R}\times\mathbb{R}$, and a finitely generated module over it is a pair of real vector spaces with the diagonal action. The classification is by the pair of dimensions, the two simple modules are $S_+=\mathbb{R}\Pi_+$ and $S_-=\mathbb{R}\Pi_-$, and the regular module is their direct sum.
+The split-complex ring is $\mathbb{R}\times\mathbb{R}$, and a finitely generated module over it is a pair of real vector spaces with the diagonal action. The classification is by the pair of dimensions, the two simple modules are $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{R}\Pi_{\mathrm{id},--}$, and the regular module is their direct sum.
 
 $S_+$ is projective and not free: it is a direct summand of the free module of rank one, and its real dimension one is not twice a rank. Every module is projective and injective, the ring is semisimple, and the exchange property of bases fails while the Jordan-Hölder theorem holds.
 
@@ -148,12 +148,12 @@ The linear algebra that carries over is the linear algebra of pairs: matrices ar
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi_\pm=\tfrac12(1\pm j)$ | The two orthogonal idempotents |
-| $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$ | The decomposition of the ring |
-| $S_\pm=\mathbb{R}\Pi_\pm$ | The two simple modules |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | The two orthogonal idempotents |
+| $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--}$ | The decomposition of the ring |
+| $S_+=\mathbb{R}\Pi_{\mathrm{id},++},\quad S_-=\mathbb{R}\Pi_{\mathrm{id},--}$ | The two simple modules |
 | $(V_+,V_-)$ | A finitely generated module, a pair of real spaces |
 | $(\dim V_+,\dim V_-)$ | The rank pair, the complete invariant |
-| $Q\cdot(x_+,x_-)=(Q_{\mathrm{id},+}x_+,Q_{\mathrm{id},-}x_-)$ | The action, diagonal |
+| $Q\cdot(x_+,x_-)=(Q_+x_+,Q_-x_-)$ | The action, diagonal |
 | $\mathrm{rank}(n,n)$ | The free modules |
 | $\mathrm{projective}$ | All modules, by semisimplicity |
 

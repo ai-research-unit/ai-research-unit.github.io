@@ -16,13 +16,13 @@
 **The conventions, once.** Propagator $i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/k^{2}$ for a massless fermion; vertex $g\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$; a closed fermion loop carries $-1$; $\operatorname{tr}(t_{a}t_{b})=T_R\delta_{ab}$. The amplitude for the vacuum polarization with one Dirac field in the loop is
 
 $$
-i\Pi_{\imath\jmath,ab}(q)=(-1)\int d^{d}k\,\operatorname{tr}\left[g\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\,\frac{i\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)}{(k+q)^{2}}\,g\,L_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{b}\,\frac{i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)}{k^{2}}\right],
+i\Sigma_{\imath\jmath,ab}(q)=(-1)\int d^{d}k\,\operatorname{tr}\left[g\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\,\frac{i\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)}{(k+q)^{2}}\,g\,L_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{b}\,\frac{i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)}{k^{2}}\right],
 $$
 
 and the three signs multiply to one: $(-ig)^{2}=-g^{2}$ from the vertices, $(i)^{2}=-1$ from the two propagators, $-1$ from the closed loop, and $(-g^{2})(-1)(-1)=-g^{2}$. Hence
 
 $$
-i\Pi_{\imath\jmath,ab}(q)=-g^{2}T_R\delta_{ab}\int d^{d}k\,\frac{\operatorname{tr}\left[L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]}{k^{2}(k+q)^{2}} .
+i\Sigma_{\imath\jmath,ab}(q)=-g^{2}T_R\delta_{ab}\int d^{d}k\,\frac{\operatorname{tr}\left[L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]}{k^{2}(k+q)^{2}} .
 $$
 
 **The trace.** With $\operatorname{tr}[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}]=4((g^{-1})_{\imath\alpha}(g^{-1})_{\jmath\beta}-\delta_{\imath\jmath}(g^{-1})_{\alpha\beta}+(g^{-1})_{\imath\beta}(g^{-1})_{\jmath\alpha})$,
@@ -76,17 +76,17 @@ $$
 
 ## The Result
 
-**The two sides.** On one side $P_{\imath\jmath}i\Pi_{\imath\jmath}=i\Pi\,P_{\imath\jmath}P_{\imath\jmath}=i\Pi\,(d-1)q^{4}$, because $P_{\imath\jmath}P_{\imath\jmath}=(d-1)q^{4}$. On the other, the three ingredients above. Dividing,
+**The two sides.** On one side $P_{\imath\jmath}i\Sigma_{\imath\jmath}=i\Sigma\,P_{\imath\jmath}P_{\imath\jmath}=i\Sigma\,(d-1)q^{4}$, because $P_{\imath\jmath}P_{\imath\jmath}=(d-1)q^{4}$. On the other, the three ingredients above. Dividing,
 
 $$
-\Pi(q^{2})\Big|_{\text{pole}}=-\frac{4T_R}{d-1}\cdot\frac{1}{6}\cdot\frac{3d-4}{d}\cdot\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\Sigma(q^{2})\Big|_{\text{pole}}=-\frac{4T_R}{d-1}\cdot\frac{1}{6}\cdot\frac{3d-4}{d}\cdot\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 =-\frac{2}{3}\,\frac{3d-4}{d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}.
 $$
 
 The $(d-1)$ of the projection cancels against nothing on the right until it is divided out of the left-hand side, and that cancellation is the computation's one non-obvious step: keep it and the answer is $d$-dependent, drop it and the answer is right. At $d=4$, $\frac{3d-4}{d}=\frac84=2$ and
 
 $$
-\boxed{\;\Pi_{\text{fermion}}\Big|_{\text{pole}}=-\frac{4}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}\;}
+\boxed{\;\Sigma_{\text{fermion}}\Big|_{\text{pole}}=-\frac{4}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}\;}
 $$
 
 **The three factors, named.** $\frac43=\frac{4\cdot 2}{6}$: the trace's $4$, the projection's $2=\frac{3d-4}{d}\big|_{d=4}$, and $\frac16$ from $\int_0^1x(1-x)$. Nothing else enters. The $1/d$ of the angular average, the $(d-1)$ of the projector and the $(d-1)$ of the left-hand side have all cancelled, and their cancellation is why the coefficient is a rational number rather than a function of the regularisation.
@@ -113,7 +113,7 @@ The sign is not in the integral. The integral gives a magnitude; the statement t
 
 | symbol | meaning |
 | --- | --- |
-| $\Pi_{\imath\jmath,ab}$ | the one-loop vacuum polarization, $i\delta_{ab}(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath})\Pi$ |
+| $\Sigma_{\imath\jmath,ab}$ | the one-loop vacuum polarization, $i\delta_{ab}(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath})\Sigma$ |
 | $P_{\imath\jmath}$ | the transverse projector $q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}$ |
 | $\Delta$ | $x(1-x)q^{2}$, the parameter integral's denominator |
 | $\bar\epsilon$ | $1/\bar\epsilon=1/\epsilon-\gamma_E+\ln4\pi$ |

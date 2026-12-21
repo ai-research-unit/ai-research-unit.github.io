@@ -4,43 +4,43 @@
 
 The reduced biquaternion space carries **four** general products, and each carries a scalar-part form and an algebraic norm. The products are the **general plain bilinear product** $\breve Q_{1}\breve Q_{2}$, the **general tessarine bilinear product** $\breve Q_{\mathrm{ts},1}\breve Q_{2}$, the **general plain sesquilinear product** $\breve Q_{1}\breve Q_{2}^{*}$ and the **general tessarine sesquilinear product** $\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$; the four scalar-part forms are written $\langle\cdot,\cdot\rangle, \langle\cdot,\cdot\rangle_{*}, \langle\cdot,\cdot\rangle_{\mathrm{ts}}, \langle\cdot,\cdot\rangle_{\mathrm{ts}*}$, the forms of the pairs $(\mathrm{id},\mathrm{id})$, $(\mathrm{id},{}^{*})$, $({}_{\mathrm{ts}},\mathrm{id})$ and $({}_{\mathrm{ts}},{}^{*})$; and the algebraic norm of each is the diagonal of its form,
 $$
-\langle \breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2},\qquad \langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2},\qquad \langle \breve Q\rangle_{*}=|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2},\qquad \langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}.
+\langle \breve Q\rangle = Q_t^{2} - Q_r^{2},  \qquad \langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2},  \qquad \langle \breve Q\rangle_* = |Q_t|^{2} - |Q_r|^{2},  \qquad \langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2}.
 $$
 
 This is the article of the **definition of the four products and of the four algebraic norms**, following *The Four Products of the Biquaternion $\mathbb{C}$ Space*, *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms* of the biquaternion category. The clause that decides which product is which is the **slot**: the first slot carries either the identity or the tessarine sign, the second either the identity or the star, and the two choices give the four. The forms are recorded with their Gram matrices and their inertias; the norms with their fields of values; the relations between the products are recorded; and the products are compared.
 
-**The results.** The general plain bilinear product is the **multiplication** of the algebra; it is the only **associative** one and the only **commutative** one, its form is $\mathbb{C}$-bilinear and symmetric and its norm $\langle\cdot\rangle$ is complex-valued, indefinite of real inertia $(2,2)$, and **not multiplicative**. The general tessarine bilinear product has the same bilinearity and symmetry but is neither associative nor commutative; its norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ is complex-valued, indefinite of real inertia $(2,2)$, and it is the **multiplicative** one, $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}$, the **reduced norm** of the algebra and its **invertibility criterion**. The general plain sesquilinear product is $\mathbb{C}$-linear in the first variable and $\mathbb{C}$-antilinear in the second, Hermitian, and its norm $\langle \breve Q\rangle_{*}=|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2}$ is real-valued, indefinite of real inertia $(2,2)$ and not multiplicative. The general tessarine sesquilinear product is Hermitian like the former, and its norm $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}$ is real-valued and **positive definite**, of real inertia $(4,0)$, the **topological norm** of the space.
+**The results.** The general plain bilinear product is the **multiplication** of the algebra; it is the only **associative** one and the only **commutative** one, its form is $\mathbb{C}$-bilinear and symmetric and its norm $\langle\cdot\rangle$ is complex-valued, indefinite of real inertia $(2,2)$, and **not multiplicative**. The general tessarine bilinear product has the same bilinearity and symmetry but is neither associative nor commutative; its norm $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$ is complex-valued, indefinite of real inertia $(2,2)$, and it is the **multiplicative** one, $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}$, the **reduced norm** of the algebra and its **invertibility criterion**. The general plain sesquilinear product is $\mathbb{C}$-linear in the first variable and $\mathbb{C}$-antilinear in the second, Hermitian, and its norm $\langle \breve Q\rangle_* = |Q_t|^{2} - |Q_r|^{2}$ is real-valued, indefinite of real inertia $(2,2)$ and not multiplicative. The general tessarine sesquilinear product is Hermitian like the former, and its norm $\langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2}$ is real-valued and **positive definite**, of real inertia $(4,0)$, the **topological norm** of the space.
 
 **The one warning of this article.** An **algebraic norm** is an element of the algebra — a complex number here for $\langle\cdot\rangle$ and $\langle\cdot\rangle_{\mathrm{ts}}$, a real number for $\langle\cdot\rangle_{*}$ and $\langle\cdot\rangle_{\mathrm{ts}*}$ — and it is the diagonal of the scalar-part form of a product; it is **not** the positive real that the word *norm* means in topology and analysis. Only $\langle\cdot\rangle_{\mathrm{ts}*}$ is positive definite, so only $\langle\cdot\rangle_{\mathrm{ts}*}$ is a topological norm (squared). The two uses of the word are never conflated, and *Norm and Invertibility in the Algebra of the Reduced Biquaternions*, below this article, reads the algebraic norm of the multiplication against the criterion of invertibility.
 
 ## The Four General Products
 
-**Each product has a coordinate table in the two complex coordinates $Q_{1\mathrm{sc}}$ and $Q_{1\mathrm{vect}}$, read off from the relations $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and the four maps of the involutions.**
+**Each product has a coordinate table in the two complex coordinates $Q_{1t}$ and $Q_{1r}$, read off from the relations $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and the four maps of the involutions.**
 
-**Definition.** For $\breve Q_{1}=Q_{1\mathrm{sc}}+i\vec u_{\mathrm r}Q_{1\mathrm{vect}}$ and $\breve Q_{2}=Q_{2\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2\mathrm{vect}}$, the four general products are
+**Definition.** For $\breve Q_1 = Q_{1t} + Q_{1r}\vec u_{\mathrm r}$ and $\breve Q_2 = Q_{2t} + Q_{2r}\vec u_{\mathrm r}$, the four general products are
 $$
-\breve Q_{1}\breve Q_{2}=(Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}})+(Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}+Q_{1\mathrm{vect}}Q_{2\mathrm{sc}})i\vec u_{\mathrm r},
-$$
-$$
-\breve Q_{\mathrm{ts},1}\breve Q_{2}=(Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}})+(Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}-Q_{1\mathrm{vect}}Q_{2\mathrm{sc}})i\vec u_{\mathrm r},
+\breve Q_1\breve Q_2 = (Q_{1t}Q_{2t} - Q_{1r}Q_{2r}) + (Q_{1t}Q_{2r} + Q_{1r}Q_{2t})\vec u_{\mathrm r}, 
 $$
 $$
-\breve Q_{1}\breve Q_{2}^{*}=(Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}})+(Q_{1\mathrm{vect}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{sc}}\bar Q_{2\mathrm{vect}})i\vec u_{\mathrm r},
+\breve Q_{\mathrm{ts},1}\breve Q_2 = (Q_{1t}Q_{2t} + Q_{1r}Q_{2r}) + (Q_{1t}Q_{2r} - Q_{1r}Q_{2t})\vec u_{\mathrm r}, 
 $$
 $$
-\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}=(Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}})-(Q_{1\mathrm{sc}}\bar Q_{2\mathrm{vect}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{sc}})i\vec u_{\mathrm r},
+\breve Q_1\breve Q_2^{*} = (Q_{1t}\bar Q_{2t} - Q_{1r}\bar Q_{2r}) + (Q_{1r}\bar Q_{2t} + Q_{1t}\bar Q_{2r})\vec u_{\mathrm r}, 
+$$
+$$
+\breve Q_{\mathrm{ts},1}\breve Q_2^{*} = (Q_{1t}\bar Q_{2t} + Q_{1r}\bar Q_{2r}) - (-Q_{1t}\bar Q_{2r} + Q_{1r}\bar Q_{2t})\vec u_{\mathrm r}, 
 $$
 where the first slot carries $\mathrm{id}$ in the first and third and ${}_{\mathrm{ts}}$ in the second and fourth, and the second slot carries $\mathrm{id}$ in the first and second and ${}^{*}$ in the third and fourth. The scalar part of each is the **general plain bilinear**, the **general tessarine bilinear**, the **general plain sesquilinear** and the **general tessarine sesquilinear form** respectively.
 
-**Proposition (the tables of the plain products).** The general plain bilinear product is the multiplication of the algebra, since ${}_{\mathrm{ts}}$ appears in neither slot; its table is the multiplication table of *Reduced Biquaternion Space*, and its scalar part and axis part are $Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$ and $Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}+Q_{1\mathrm{vect}}Q_{2\mathrm{sc}}$.
+**Proposition (the tables of the plain products).** The general plain bilinear product is the multiplication of the algebra, since ${}_{\mathrm{ts}}$ appears in neither slot; its table is the multiplication table of *Reduced Biquaternion Space*, and its scalar part and axis part are $Q_{1t}Q_{2t} - Q_{1r}Q_{2r}$ and $-iQ_{1t}Q_{2r} - iQ_{1r}Q_{2t}$.
 
-*Proof.* With $\breve Q_{1}=Q_{1\mathrm{sc}}+i\vec u_{\mathrm r}Q_{1\mathrm{vect}}$ and $\breve Q_{2}=Q_{2\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2\mathrm{vect}}$, $\breve Q_{1}\breve Q_{2}=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}i\vec u_{\mathrm r}+Q_{1\mathrm{vect}}Q_{2\mathrm{sc}}i\vec u_{\mathrm r}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}(i\vec u_{\mathrm r})^{2}$, and $(i\vec u_{\mathrm r})^{2}=+1$ gives the display. This is the product of the algebra and nothing else.
+*Proof.* With $\breve Q_1 = Q_{1t} + Q_{1r}\vec u_{\mathrm r}$ and $\breve Q_2 = Q_{2t} + Q_{2r}\vec u_{\mathrm r}$, $\breve Q_1\breve Q_2 = Q_{1t}Q_{2t} + Q_{1t}Q_{2r}\vec u_{\mathrm r} + Q_{1r}Q_{2t}\vec u_{\mathrm r} + Q_{1r}Q_{2r}\vec u_{\mathrm r}^{2}$, and $(i\vec u_{\mathrm r})^{2}=+1$ gives the display. This is the product of the algebra and nothing else.
 
-**Proposition (the tables of the tessarine products).** The tessarine sign in the first slot replaces $\breve Q_{1}$ by $\breve Q_{\mathrm{ts},1}=Q_{1\mathrm{sc}}-i\vec u_{\mathrm r}Q_{1\mathrm{vect}}$; in the two tessarine products the coefficients $Q_{1\mathrm{vect}}$ and $Q_{2\mathrm{vect}}$ therefore change sign, and the tables are the second and fourth displays above.
+**Proposition (the tables of the tessarine products).** The tessarine sign in the first slot replaces $\breve Q_{1}$ by $\breve Q_{\mathrm{ts},1} = Q_{1t} - Q_{1r}\vec u_{\mathrm r}$; in the two tessarine products the coefficients $Q_{1r}$ and $Q_{2r}$ therefore change sign, and the tables are the second and fourth displays above.
 
-*Proof.* $\breve Q_{\mathrm{ts},1}\breve Q_{2}=(Q_{1\mathrm{sc}}-i\vec u_{\mathrm r}Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2\mathrm{vect}})=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}i\vec u_{\mathrm r}-Q_{1\mathrm{vect}}Q_{2\mathrm{sc}}i\vec u_{\mathrm r}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}(i\vec u_{\mathrm r})^{2}=(Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}})+(Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}-Q_{1\mathrm{vect}}Q_{2\mathrm{sc}})i\vec u_{\mathrm r}$, using $(i\vec u_{\mathrm r})^{2}=+1$; the same computation with $\breve Q_{2}$ replaced by $\breve Q_{2}^{*}$ gives the fourth display, and the third follows from the second by conjugating the coefficients of $\breve Q_{2}$ and using $Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}+\bar Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}=2\operatorname{Re}(Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}})$, which is the source of the identity $\breve Q_{1}\breve Q_{2}^{*}=(Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}})+(Q_{1\mathrm{vect}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{sc}}\bar Q_{2\mathrm{vect}})i\vec u_{\mathrm r}$.
+*Proof.* $\breve Q_{\mathrm{ts},1}\breve Q_2 = (Q_{1t} - Q_{1r}\vec u_{\mathrm r})(Q_{2t} + Q_{2r}\vec u_{\mathrm r}) = Q_{1t}Q_{2t} + Q_{1t}Q_{2r}\vec u_{\mathrm r} - Q_{1r}Q_{2t}\vec u_{\mathrm r} - Q_{1r}Q_{2r}\vec u_{\mathrm r}^{2} = (Q_{1t}Q_{2t} + Q_{1r}Q_{2r}) + (Q_{1t}Q_{2r} - Q_{1r}Q_{2t})\vec u_{\mathrm r}$, using $(i\vec u_{\mathrm r})^{2}=+1$; the same computation with $\breve Q_{2}$ replaced by $\breve Q_{2}^{*}$ gives the fourth display, and the third follows from the second by conjugating the coefficients of $\breve Q_{2}$ and using $Q_{1r}\bar Q_{2r} + \bar Q_{1r}Q_{2r} = 2\operatorname{Re}(Q_{1r}\bar Q_{2r})$, which is the source of the identity $\breve Q_1\breve Q_2^{*} = (Q_{1t}\bar Q_{2t} - Q_{1r}\bar Q_{2r}) + (Q_{1r}\bar Q_{2t} + Q_{1t}\bar Q_{2r})\vec u_{\mathrm r}$.
 
-**Remark (the double-complex alternativity).** The four products are the double-complex analogue of the four products of the biquaternion category; the second slot's star is a **coefficient** conjugation, because the coefficients are complex, and the first slot's tessarine sign is the intrinsic conjugate of the algebra. The two categories carry the same four slot choices on different coordinates: the biquaternion element has the four complex coordinates $P_0,P_1,P_2,P_3$ and its products carry a cross-product term, while the reduced biquaternion element has the two coordinates $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$, so its axis part is one-dimensional over $\mathbb{C}$ and no cross-product term appears.
+**Remark (the double-complex alternativity).** The four products are the double-complex analogue of the four products of the biquaternion category; the second slot's star is a **coefficient** conjugation, because the coefficients are complex, and the first slot's tessarine sign is the intrinsic conjugate of the algebra. The two categories carry the same four slot choices on different coordinates: the biquaternion element has the four complex coordinates $P_0,P_1,P_2,P_3$ and its products carry a cross-product term, while the reduced biquaternion element has the two coordinates $Q_t$ and $Q_r$, so its axis part is one-dimensional over $\mathbb{C}$ and no cross-product term appears.
 
 ## The Scalar-Part Forms
 
@@ -52,10 +52,10 @@ $$
 $$
 where $\mathrm{Sc}$ is the coefficient of $1$. The four forms are
 $$
-\langle \breve Q_{1},\breve Q_{2}\rangle=\mathrm{Sc}(\breve Q_{1}\breve Q_{2})=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}},\qquad \langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}}=\mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_{2})=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}},
+\langle \breve Q_1, \breve Q_2\rangle = \mathrm{Sc}(\breve Q_1\breve Q_2) = Q_{1t}Q_{2t} - Q_{1r}Q_{2r},  \qquad \langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}} = \mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_2) = Q_{1t}Q_{2t} + Q_{1r}Q_{2r}, 
 $$
 $$
-\langle \breve Q_{1},\breve Q_{2}\rangle_{*}=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}},\qquad \langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=\mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*})=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}.
+\langle \breve Q_1, \breve Q_2\rangle_* = \mathrm{Sc}(\breve Q_1\breve Q_2^{*}) = Q_{1t}\bar Q_{2t} - Q_{1r}\bar Q_{2r},  \qquad \langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}*} = \mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_2^{*}) = Q_{1t}\bar Q_{2t} + Q_{1r}\bar Q_{2r}.
 $$
 
 **Theorem (bilinear against sesquilinear).** $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are $\mathbb{C}$-**bilinear** and $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ are $\mathbb{C}$-**sesquilinear**, linear in the first variable and antilinear in the second; $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are **symmetric**, $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ are **Hermitian**,
@@ -63,7 +63,7 @@ $$
 \langle \breve Q_{1},\breve Q_{2}\rangle=\langle \breve Q_{2},\breve Q_{1}\rangle,\quad \langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{2},\breve Q_{1}\rangle_{\mathrm{ts}},\quad \langle \breve Q_{2},\breve Q_{1}\rangle_{*}=\overline{\langle \breve Q_{1},\breve Q_{2}\rangle_{*}},\quad \langle \breve Q_{2},\breve Q_{1}\rangle_{\mathrm{ts}*}=\overline{\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}}.
 $$
 
-*Proof.* $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are built from the bilinear products $\breve Q_{1}\breve Q_{2}$ and $\breve Q_{\mathrm{ts},1}\breve Q_{2}$, which have no conjugation, so they are bilinear; the tessarine sign is $\mathbb{C}$-linear and the star is $\mathbb{C}$-antilinear (*The Two Involutions and the Group of Involutions*), so $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ are linear in the first variable and antilinear in the second. Symmetry of $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ is the commutativity of the complex multiplication in the formulas $Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$ and $Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$; Hermiticity of $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is $\overline{Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}}=\bar Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-\bar Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}=Q_{2\mathrm{sc}}\bar Q_{1\mathrm{sc}}-Q_{2\mathrm{vect}}\bar Q_{1\mathrm{vect}}$, the same form with the arguments exchanged.
+*Proof.* $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are built from the bilinear products $\breve Q_{1}\breve Q_{2}$ and $\breve Q_{\mathrm{ts},1}\breve Q_{2}$, which have no conjugation, so they are bilinear; the tessarine sign is $\mathbb{C}$-linear and the star is $\mathbb{C}$-antilinear (*The Two Involutions and the Group of Involutions*), so $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ are linear in the first variable and antilinear in the second. Symmetry of $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ is the commutativity of the complex multiplication in the formulas $Q_{1t}Q_{2t} - Q_{1r}Q_{2r}$ and $Q_{1t}Q_{2t} + Q_{1r}Q_{2r}$; Hermiticity of $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is $\bar Q_{1t}Q_{2t} - \bar Q_{1r}Q_{2r} = \bar Q_{1t}Q_{2t} - \bar Q_{1r}Q_{2r} = Q_{2t}\bar Q_{1t} - Q_{2r}\bar Q_{1r}$, the same form with the arguments exchanged.
 
 **Theorem (the Gram matrices).** On the complex basis $1,\vec u_{\mathrm r}$ and on the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ the forms have the Gram matrices
 $$
@@ -87,7 +87,7 @@ $$
 $$
 one object with two arities: the form with two arguments and its diagonal with one. The four algebraic norms are
 $$
-\boxed{\; \langle \breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2},\qquad \langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2},\qquad \langle \breve Q\rangle_{*}=|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2},\qquad \langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2} \;}.
+\boxed{ \; \langle \breve Q\rangle = Q_t^{2} - Q_r^{2},  \qquad \langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2},  \qquad \langle \breve Q\rangle_* = |Q_t|^{2} - |Q_r|^{2},  \qquad \langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2} \; }.
 $$
 
 This is the definition of *Algebra and Element Conventions*, §*The Conjugations*, and of *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms* of the biquaternion category. The two arities of each letter are one object and are never given two letters.
@@ -96,46 +96,46 @@ This is the definition of *Algebra and Element Conventions*, §*The Conjugations
 
 | norm | product | formula | values | real inertia | definite? | multiplicative? |
 |---|---|---|---|---|---|---|
-| $\langle\cdot\rangle$ | plain bilinear | $Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$ | $\mathbb{C}$ | $(2,2)$ | no | **no** |
-| $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ | tessarine bilinear | $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | $\mathbb{C}$ | $(2,2)$ | no | **yes** |
-| $\langle\cdot,\cdot\rangle_{*}$ | plain sesquilinear | $\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2}$ | $\mathbb{R}$ | $(2,2)$ | no | no |
-| $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | tessarine sesquilinear | $\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$ | $\mathbb{R}$ | $(4,0)$ | **yes**, positive | no |
+| $\langle\cdot\rangle$ | plain bilinear | $Q_t^{2} - Q_r^{2}$ | $\mathbb{C}$ | $(2,2)$ | no | **no** |
+| $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ | tessarine bilinear | $Q_t^{2} + Q_r^{2}$ | $\mathbb{C}$ | $(2,2)$ | no | **yes** |
+| $\langle\cdot,\cdot\rangle_{*}$ | plain sesquilinear | $\lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2}$ | $\mathbb{R}$ | $(2,2)$ | no | no |
+| $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | tessarine sesquilinear | $\lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$ | $\mathbb{R}$ | $(4,0)$ | **yes**, positive | no |
 
-*Proof.* In the real coordinates $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$,
+*Proof.* In the real coordinates $Q_t = q_t + iq'_t$, $Q_r = q_r + iq'_r$,
 $$
-\langle \breve Q\rangle=q_{\mathrm{sc}}^{2}-(q'_{\mathrm{sc}})^{2}+q_{\mathrm{vect}}^{2}-(q'_{\mathrm{vect}})^{2}+2i(q_{\mathrm{sc}}q'_{\mathrm{sc}}+q_{\mathrm{vect}}q'_{\mathrm{vect}}),\qquad \langle \breve Q\rangle_{\mathrm{ts}}=q_{\mathrm{sc}}^{2}-(q'_{\mathrm{sc}})^{2}-q_{\mathrm{vect}}^{2}+(q'_{\mathrm{vect}})^{2}+2i(q_{\mathrm{sc}}q'_{\mathrm{sc}}-q_{\mathrm{vect}}q'_{\mathrm{vect}}),
+\langle \breve Q\rangle = q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2} + 2i(q_tq'_t - q'_rq_r),  \qquad \langle \breve Q\rangle_{\mathrm{ts}} = q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2} + 2i(q_tq'_t + q'_rq_r), 
 $$
 $$
-\langle \breve Q\rangle_{*}=q_{\mathrm{sc}}^{2}+(q'_{\mathrm{sc}})^{2}-q_{\mathrm{vect}}^{2}-(q'_{\mathrm{vect}})^{2},\qquad \langle \breve Q\rangle_{\mathrm{ts}*}=q_{\mathrm{sc}}^{2}+(q'_{\mathrm{sc}})^{2}+q_{\mathrm{vect}}^{2}+(q'_{\mathrm{vect}})^{2}.
+\langle \breve Q\rangle_* = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2},  \qquad \langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}.
 $$
 $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ take complex values in general, and their real parts are indefinite quadratic forms of inertia $(2,2)$; $\langle\cdot,\cdot\rangle_{*}$ is a real indefinite form of inertia $(2,2)$; $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is the sum of four squares, hence real, positive definite and of inertia $(4,0)$. The definiteness column is read from the signs: only $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is one-signed. The multiplicativity column is proved in the next section and in §*The Comparison of the Four Products*.
 
-**Corollary (the topological norm is $\langle\cdot\rangle_{\mathrm{ts}*}$).** The only positive-definite one of the four is $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}$, which is the square of the Euclidean norm of the four real coordinates; it is the **topological norm** of the space, and the other three are algebraic norms only.
+**Corollary (the topological norm is $\langle\cdot\rangle_{\mathrm{ts}*}$).** The only positive-definite one of the four is $\langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2}$, which is the square of the Euclidean norm of the four real coordinates; it is the **topological norm** of the space, and the other three are algebraic norms only.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*}=q_{\mathrm{sc}}^{2}+(q'_{\mathrm{sc}})^{2}+q_{\mathrm{vect}}^{2}+(q'_{\mathrm{vect}})^{2}$ is the sum of the four squares of the real coordinates, and it vanishes exactly at $\breve Q=0$; the other three vanish on nonzero elements, $\langle \breve Q\rangle$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex plane and $\langle \breve Q\rangle_{*}$ on the two real lines $|Q_{\mathrm{sc}}|^{2}=|Q_{\mathrm{vect}}|^{2}$, so none of them is positive definite.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}$ is the sum of the four squares of the real coordinates, and it vanishes exactly at $\breve Q=0$; the other three vanish on nonzero elements, $\langle \breve Q\rangle$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex plane and $\langle \breve Q\rangle_{*}$ on the two real lines $|Q_t|^{2} = |Q_r|^{2}$, so none of them is positive definite.
 
 ### The Multiplicative Norm
 
-**The only multiplicative one of the four norms is $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$, and its multiplicativity is under the multiplication; it is the reduced norm of the algebra and its invertibility criterion.**
+**The only multiplicative one of the four norms is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$, and its multiplicativity is under the multiplication; it is the reduced norm of the algebra and its invertibility criterion.**
 
 **Theorem (the tessarine bilinear norm is multiplicative).** For all $\breve Q_{1},\breve Q_{2}$,
 $$
-\boxed{\; \langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\,\langle \breve Q_{2}\rangle_{\mathrm{ts}},\qquad \langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}}) \;}.
+\boxed{ \; \langle \breve Q_1\breve Q_2\rangle_{\mathrm{ts}} = \langle \breve Q_1\rangle_{\mathrm{ts}} \, \langle \breve Q_2\rangle_{\mathrm{ts}},  \qquad \langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = (Q_t - iQ_r)(Q_t + iQ_r) \; }.
 $$
 
-*Proof.* In the idempotent coordinates $\breve Q_{1}=Q_{1\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{1\mathrm{id},-}\Pi_{\mathrm{id},-}$ and $\breve Q_{2}=Q_{2\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{2\mathrm{id},-}\Pi_{\mathrm{id},-}$, the product is componentwise (*Reduced Biquaternion Space*), so $\breve Q_{1}\breve Q_{2}$ has coordinates $\bigl(Q_{1\mathrm{id},+}Q_{2\mathrm{id},+},Q_{1\mathrm{id},-}Q_{2\mathrm{id},-}\bigr)$; the norm $\langle\cdot\rangle_{\mathrm{ts}}$ is the product of the two coordinates, which is multiplicative in the coordinates:
+*Proof.* In the idempotent coordinates $\breve Q_{1}=Q_{1+}\Pi_{\mathrm{id},++}+Q_{1-}\Pi_{\mathrm{id},--}$ and $\breve Q_{2}=Q_{2+}\Pi_{\mathrm{id},++}+Q_{2-}\Pi_{\mathrm{id},--}$, the product is componentwise (*Reduced Biquaternion Space*), so $\breve Q_{1}\breve Q_{2}$ has coordinates $\bigl(Q_{1+}Q_{2+},Q_{1-}Q_{2-}\bigr)$; the norm $\langle\cdot\rangle_{\mathrm{ts}}$ is the product of the two coordinates, which is multiplicative in the coordinates:
 $$
-Q_{1\mathrm{id},+}Q_{2\mathrm{id},+}\cdot Q_{1\mathrm{id},-}Q_{2\mathrm{id},-}=\bigl(Q_{1\mathrm{id},+}Q_{1\mathrm{id},-}\bigr)\bigl(Q_{2\mathrm{id},+}Q_{2\mathrm{id},-}\bigr)=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}.
-$$
-
-**Corollary (the reduced norm and the criterion).** $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ is the determinant of the multiplication by $\breve Q$ in the two-dimensional idempotent coordinates, it is the **reduced norm** of the algebra, and
-$$
-\boxed{\; \breve Q\ \text{is invertible}\iff \langle \breve Q\rangle_{\mathrm{ts}}\neq0,\qquad \breve Q^{-1}=\frac{Q_{\mathrm{sc}}-Q_{\mathrm{vect}}i\vec u_{\mathrm r}}{Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}}=\frac{\breve Q_{\mathrm{ts}}}{\langle \breve Q\rangle_{\mathrm{ts}}} \;}.
+Q_{1+}Q_{2+}\cdot Q_{1-}Q_{2-}=\bigl(Q_{1+}Q_{1-}\bigr)\bigl(Q_{2+}Q_{2-}\bigr)=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}.
 $$
 
-*Proof.* In the idempotent coordinates the multiplication by $\breve Q$ is $(U_1,U_2)\mapsto(Q_{\mathrm{id},+}U_1,Q_{\mathrm{id},-}U_2)$ with $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, so the determinant is $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=\langle \breve Q\rangle_{\mathrm{ts}}$; it is nonzero exactly when both coordinates are nonzero, which is the criterion of *Reduced Biquaternion Space*. The inverse is verified by $\breve Q(Q_{\mathrm{sc}}-Q_{\mathrm{vect}}i\vec u_{\mathrm r})=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=\langle \breve Q\rangle_{\mathrm{ts}}$.
+**Corollary (the reduced norm and the criterion).** $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$ is the determinant of the multiplication by $\breve Q$ in the two-dimensional idempotent coordinates, it is the **reduced norm** of the algebra, and
+$$
+\boxed{ \; \breve Q \  \text{is invertible} \iff \langle \breve Q\rangle_{\mathrm{ts}} \neq 0,  \qquad \breve Q^{-1} = \frac{Q_t - Q_r\vec u_{\mathrm r}}{Q_t^{2} + Q_r^{2}} = \frac{\breve Q_{\mathrm{ts}}}{\langle \breve Q\rangle_{\mathrm{ts}}} \; }.
+$$
 
-The three other norms are not multiplicative under their products. The failure of $\langle\cdot\rangle$ is exhibited in *Norm and Invertibility in the Algebra of the Reduced Biquaternions*: the pair $\Pi_{\mathrm{id},+}$, $\Pi_{\mathrm{id},-}$ separates the two sides, since $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ gives $\langle \Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}\rangle=0$ while $\langle \Pi_{\mathrm{id},+}\rangle\langle \Pi_{\mathrm{id},-}\rangle=\tfrac12\cdot\tfrac12=\tfrac14$. The norm $\langle\cdot\rangle_{\mathrm{ts}}$ is the reduced norm *and* the algebraic norm of the tessarine bilinear product, and the two roles coincide: it is the determinant of the multiplication in the idempotent coordinates and the diagonal of the tessarine bilinear form.
+*Proof.* In the idempotent coordinates the multiplication by $\breve Q$ is $(U_1,U_2)\mapsto(Q_+U_1,Q_-U_2)$ with $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$, so the determinant is $Q_+Q_-=\langle \breve Q\rangle_{\mathrm{ts}}$; it is nonzero exactly when both coordinates are nonzero, which is the criterion of *Reduced Biquaternion Space*. The inverse is verified by $\breve Q(Q_t - Q_r\vec u_{\mathrm r}) = Q_t^{2} + Q_r^{2} = \langle \breve Q\rangle_{\mathrm{ts}}$.
+
+The three other norms are not multiplicative under their products. The failure of $\langle\cdot\rangle$ is exhibited in *Norm and Invertibility in the Algebra of the Reduced Biquaternions*: the pair $\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}$ separates the two sides, since $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ gives $\langle \Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}\rangle=0$ while $\langle \Pi_{\mathrm{id},++}\rangle\langle \Pi_{\mathrm{id},--}\rangle=\tfrac12\cdot\tfrac12=\tfrac14$. The norm $\langle\cdot\rangle_{\mathrm{ts}}$ is the reduced norm *and* the algebraic norm of the tessarine bilinear product, and the two roles coincide: it is the determinant of the multiplication in the idempotent coordinates and the diagonal of the tessarine bilinear form.
 
 ## Relations Between the Four Products
 
@@ -150,20 +150,20 @@ $$
 
 **Theorem (the two-term relations).** The plain and the tessarine products differ by twice the axis part of the first factor times the second, and the sesquilinear products by twice the axis part of the first factor times the conjugated second:
 $$
-\breve Q_{1}\breve Q_{2}+\breve Q_{\mathrm{ts},1}\breve Q_{2}=2Q_{1\mathrm{sc}}\breve Q_{2},\qquad \breve Q_{1}\breve Q_{2}-\breve Q_{\mathrm{ts},1}\breve Q_{2}=2Q_{1\mathrm{vect}}i\vec u_{\mathrm r}\breve Q_{2},
+\breve Q_1\breve Q_2 + \breve Q_{\mathrm{ts},1}\breve Q_2 = 2Q_{1t}\breve Q_2,  \qquad \breve Q_1\breve Q_2 - \breve Q_{\mathrm{ts},1}\breve Q_2 = 2Q_{1r}\breve Q_2\vec u_{\mathrm r}, 
 $$
 $$
-\breve Q_{1}\breve Q_{2}^{*}+\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}=2Q_{1\mathrm{sc}}\breve Q_{2}^{*},\qquad \breve Q_{1}\breve Q_{2}^{*}-\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}=2Q_{1\mathrm{vect}}i\vec u_{\mathrm r}\breve Q_{2}^{*}.
+\breve Q_1\breve Q_2^{*} + \breve Q_{\mathrm{ts},1}\breve Q_2^{*} = 2Q_{1t}\breve Q_2^{*},  \qquad \breve Q_1\breve Q_2^{*} - \breve Q_{\mathrm{ts},1}\breve Q_2^{*} = 2Q_{1r}\vec u_{\mathrm r}\breve Q_2^{*}.
 $$
 
-*Proof.* Directly from $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ and $\breve Q_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}$: the sum has the $Q_{\mathrm{vect}}i\vec u_{\mathrm r}$ term cancelled and the difference the $Q_{\mathrm{sc}}$ term.
+*Proof.* Directly from $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ and $\breve Q_{\mathrm{ts}} = Q_t - Q_r\vec u_{\mathrm r}$: the sum has the $Q_r\vec u_{\mathrm r}$ term cancelled and the difference the $Q_t$ term.
 
 **Theorem (the two-term relations of the forms).** On the two arguments the forms are paired by their bilinear or sesquilinear partner:
 $$
-\langle \breve Q_{1},\breve Q_{2}\rangle+\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}}=2Q_{1\mathrm{sc}}Q_{2\mathrm{sc}},\qquad \langle \breve Q_{1},\breve Q_{2}\rangle-\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}}=2Q_{1\mathrm{vect}}Q_{2\mathrm{vect}},
+\langle \breve Q_1, \breve Q_2\rangle + \langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}} = 2Q_{1t}Q_{2t},  \qquad \langle \breve Q_1, \breve Q_2\rangle - \langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}} = -2Q_{1r}Q_{2r}, 
 $$
 $$
-\langle \breve Q_{1},\breve Q_{2}\rangle_{*}+\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=2Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}},\qquad \langle \breve Q_{1},\breve Q_{2}\rangle_{*}-\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=-2Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}.
+\langle \breve Q_1, \breve Q_2\rangle_* + \langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}*} = 2Q_{1t}\bar Q_{2t},  \qquad \langle \breve Q_1, \breve Q_2\rangle_* - \langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}*} = -2Q_{1r}\bar Q_{2r}.
 $$
 
 *Proof.* Add and subtract the displays of the definitions of the four forms.
@@ -174,10 +174,10 @@ $$
 
 | product | bilinear/sesquilinear | associative | commutative | unit | its algebraic norm | multiplicative norm |
 |---|---|---|---|---|---|---|
-| $\breve Q_{1}\breve Q_{2}$ | bilinear | **yes** | **yes** | two-sided $1$ | $\langle \breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$ | no |
-| $\breve Q_{\mathrm{ts},1}\breve Q_{2}$ | bilinear | no | no | left unit $1$ | $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | **yes** |
-| $\breve Q_{1}\breve Q_{2}^{*}$ | sesquilinear | no | no | right unit $1$ | $\langle \breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2}$ | no |
-| $\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$ | sesquilinear | no | no | none | $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$ | no |
+| $\breve Q_{1}\breve Q_{2}$ | bilinear | **yes** | **yes** | two-sided $1$ | $\langle \breve Q\rangle = Q_t^{2} - Q_r^{2}$ | no |
+| $\breve Q_{\mathrm{ts},1}\breve Q_{2}$ | bilinear | no | no | left unit $1$ | $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$ | **yes** |
+| $\breve Q_{1}\breve Q_{2}^{*}$ | sesquilinear | no | no | right unit $1$ | $\langle \breve Q\rangle_* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2}$ | no |
+| $\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$ | sesquilinear | no | no | none | $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$ | no |
 
 **Theorem (the multiplication is the associative and commutative case).** The general plain bilinear product $\breve Q_{1}\breve Q_{2}$ is the **multiplication** of the algebra; it is the only one of the four that is associative and the only one that is commutative, and it is the only one with a two-sided unit.
 
@@ -191,15 +191,15 @@ $$
 
 The reduced biquaternion space carries four general products, $\breve Q_{1}\breve Q_{2}$, $\breve Q_{\mathrm{ts},1}\breve Q_{2}$, $\breve Q_{1}\breve Q_{2}^{*}$ and $\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$, defined by which slot carries the tessarine sign and which carries the star, with the coordinate tables of §*The Four General Products*. Their scalar-part forms are
 $$
-B=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}},\qquad N=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}},\qquad H=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}},\qquad K=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}},
+B = Q_{1t}Q_{2t} - Q_{1r}Q_{2r},  \qquad N = Q_{1t}Q_{2t} + Q_{1r}Q_{2r},  \qquad H = Q_{1t}\bar Q_{2t} - Q_{1r}\bar Q_{2r},  \qquad K = Q_{1t}\bar Q_{2t} + Q_{1r}\bar Q_{2r}, 
 $$
 the first two $\mathbb{C}$-bilinear and symmetric, the last two $\mathbb{C}$-sesquilinear and Hermitian, and their Gram matrices are $\operatorname{diag}(1,1)$, $\operatorname{diag}(1,-1)$, $\operatorname{diag}(1,-1)$, $\operatorname{diag}(1,1)$ on the complex basis. Their algebraic norms are the diagonals
 $$
-\langle \breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2},\quad \langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2},\quad \langle \breve Q\rangle_{*}=|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2},\quad \langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2},
+\langle \breve Q\rangle = Q_t^{2} - Q_r^{2},  \quad \langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2},  \quad \langle \breve Q\rangle_* = |Q_t|^{2} - |Q_r|^{2},  \quad \langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2}, 
 $$
 complex-valued and indefinite of real inertia $(2,2)$ for $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$, real-valued and indefinite of inertia $(2,2)$ for $\langle\cdot,\cdot\rangle_{*}$, and real-valued positive definite of inertia $(4,0)$ for $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$.
 
-The **multiplicative** one is $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$, the reduced norm of the algebra and its invertibility criterion, $\breve Q$ invertible $\iff \langle \breve Q\rangle_{\mathrm{ts}}\neq0$; the positive-definite one is $\langle\cdot\rangle_{\mathrm{ts}*}$, the topological norm. The **algebraic norm is an element of the algebra** and is not the topological norm, and only $\langle\cdot\rangle_{\mathrm{ts}*}$ is both. The general plain bilinear product is the **multiplication**: it is the only associative and the only commutative one, with unit $1$, while the other three are neither associative nor commutative, with the one-sided units of the table; and the multiplication **has zero divisors and is not a division algebra**. The forms are linked by the relations $B+N=2Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}$, $B-N=2Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$, $H+K=2Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}$ and $H-K=-2Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$, and the four products by $\breve Q_{1}\breve Q_{2}\pm \breve Q_{\mathrm{ts},1}\breve Q_{2}=2Q_{1\mathrm{sc}}\breve Q_{2},2i\vec u_{\mathrm r}Q_{1\mathrm{vect}}\breve Q_{2}$ and $\breve Q_{1}\breve Q_{2}^{*}\pm \breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}=2Q_{1\mathrm{sc}}\breve Q_{2}^{*},2i\vec u_{\mathrm r}Q_{1\mathrm{vect}}\breve Q_{2}^{*}$.
+The **multiplicative** one is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = (Q_t - iQ_r)(Q_t + iQ_r)$, the reduced norm of the algebra and its invertibility criterion, $\breve Q$ invertible $\iff \langle \breve Q\rangle_{\mathrm{ts}}\neq0$; the positive-definite one is $\langle\cdot\rangle_{\mathrm{ts}*}$, the topological norm. The **algebraic norm is an element of the algebra** and is not the topological norm, and only $\langle\cdot\rangle_{\mathrm{ts}*}$ is both. The general plain bilinear product is the **multiplication**: it is the only associative and the only commutative one, with unit $1$, while the other three are neither associative nor commutative, with the one-sided units of the table; and the multiplication **has zero divisors and is not a division algebra**. The forms are linked by the relations $B + N = 2Q_{1t}Q_{2t}$, $B - N = -2Q_{1r}Q_{2r}$, $H + K = 2Q_{1t}\bar Q_{2t}$ and $H - K = -2Q_{1r}\bar Q_{2r}$, and the four products by $\breve Q_1\breve Q_2 \pm \breve Q_{\mathrm{ts},1}\breve Q_2 = 2Q_{1t}\breve Q_2, 2Q_{1r}\breve Q_2\vec u_{\mathrm r}$ and $\breve Q_1\breve Q_2^{*} \pm \breve Q_{\mathrm{ts},1}\breve Q_2^{*} = 2Q_{1t}\breve Q_2^{*}, 2\vec u_{\mathrm r}Q_{1r}\breve Q_2^{*}$.
 
 ## Summary of Notation
 
@@ -211,10 +211,10 @@ The **multiplicative** one is $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{
 | $\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$ | the general tessarine sesquilinear product |
 | $\langle\cdot,\cdot\rangle, \langle\cdot,\cdot\rangle_{\mathrm{ts}}, \langle\cdot,\cdot\rangle_{*}, \langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | the four scalar-part forms, with two arguments |
 | $\langle \breve Q\rangle,\langle \breve Q\rangle_{\mathrm{ts}},\langle \breve Q\rangle_{*},\langle \breve Q\rangle_{\mathrm{ts}*}$ | the four algebraic norms, the diagonals |
-| $\langle \breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$ | the plain bilinear algebraic norm, complex, not multiplicative |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | the tessarine bilinear algebraic norm, complex, **multiplicative**, the reduced norm |
-| $\langle \breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2}$ | the plain sesquilinear algebraic norm, real, indefinite |
-| $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$ | the tessarine sesquilinear algebraic norm, real, positive definite, the topological norm |
+| $\langle \breve Q\rangle = Q_t^{2} - Q_r^{2}$ | the plain bilinear algebraic norm, complex, not multiplicative |
+| $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$ | the tessarine bilinear algebraic norm, complex, **multiplicative**, the reduced norm |
+| $\langle \breve Q\rangle_* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2}$ | the plain sesquilinear algebraic norm, real, indefinite |
+| $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$ | the tessarine sesquilinear algebraic norm, real, positive definite, the topological norm |
 | $\operatorname{diag}(1,1),\operatorname{diag}(1,-1)$ | the complex Gram matrices of $B,K$ and of $N,H$ |
 | $(2,2),(4,0)$ | the real inertias of $B,N,H$ and of $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ |
 

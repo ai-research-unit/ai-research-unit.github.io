@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient: $v_\imath=(1/m)(\partial_\imath\varsigma-e A_\imath)$, $j_\imath=e\,\psi^{\natural}\psi\,v_\imath$, $\partial_\imath j_\imath=0$, and $m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\partial_\imath\Pi$ with $\Pi$ the pressure's contribution, $\partial_\imath\Pi=(1/n)\partial_\imath p$. Several species obey one rule: one flow each, one common field, one neutrality constraint.
+**Claim.** One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient: $v_\imath=(1/m)(\partial_\imath\varsigma-e A_\imath)$, $j_\imath=e\,\psi^{\natural}\psi\,v_\imath$, $\partial_\imath j_\imath=0$, and $m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\partial_\imath\mathfrak{p}$ with $\mathfrak{p}$ the pressure's contribution, $\partial_\imath\mathfrak{p}=(1/n)\partial_\imath p$. Several species obey one rule: one flow each, one common field, one neutrality constraint.
 
 The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
 
@@ -54,7 +54,7 @@ obtained by projecting $\partial_\imath T_{\imath\jmath}=e F_{\jmath\rho}j_\rho$
 | equation | the display | what it states | the flattening limit |
 |---|---|---|---|
 | continuity | $\partial_\imath j_\imath=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
-| Euler | $m v\cdot\partial v=e F\cdot v-\partial\Pi$ | momentum balance along the flow | neutral: Bernoulli |
+| Euler | $m v\cdot\partial v=e F\cdot v-\partial\mathfrak{p}$ | momentum balance along the flow | neutral: Bernoulli |
 | Maxwell | $\partial_\imath F_{\imath\jmath}=j_\jmath$ | the field is sourced by the fluid | vacuum: free waves |
 | state | $p=p(n,\epsilon)$ | the closure | dust: $p=0$ |
 
@@ -114,4 +114,4 @@ One charged fluid reads as three charts, its polar form makes the gauge coupling
 
 - The derivation from the Lagrangian, the non-relativistic expansion, the stress-tensor projection, the two-fluid-model comparison in full, the checks list, the summary of notation, the summary, and the further reading.
 
-Kept: the boxed equations with $\Pi$; the three-chart table and the map $n=\psi^{\natural}\psi$, $\vec v=(\nabla\varsigma-e\vec A)/m$; the covariant derivative, gauge invariance, flux quantum the flux quantum $1/e$ and quantum potential; continuity, Euler with the projector, Maxwell and the four-equation table; the frozen vorticity and $c_s=3.035\times10^{-3}$; the multi-fluid rule with $\omega_p^2=\sum 4\pi e^2Q_f^2n_f/m_f$, $2.216\times10^{-27}$, $3.529\times10^{-28}$ and the species table; and the London depth $4.443\times10^{26}$ and Debye length $1.703\times10^{28}$.
+Kept: the boxed equations with $\mathfrak{p}$; the three-chart table and the map $n=\psi^{\natural}\psi$, $\vec v=(\nabla\varsigma-e\vec A)/m$; the covariant derivative, gauge invariance, flux quantum the flux quantum $1/e$ and quantum potential; continuity, Euler with the projector, Maxwell and the four-equation table; the frozen vorticity and $c_s=3.035\times10^{-3}$; the multi-fluid rule with $\omega_p^2=\sum 4\pi e^2Q_f^2n_f/m_f$, $2.216\times10^{-27}$, $3.529\times10^{-28}$ and the species table; and the London depth $4.443\times10^{26}$ and Debye length $1.703\times10^{28}$.

@@ -78,7 +78,7 @@ a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Krau
 | state | $\mathcal{S}$ of the whole | state after $\mathrm{Tr}_{>1}$ | $\mathcal{S}$ of the part |
 |---|---:|---|---:|
 | the singlet $(v_{00}-v_{11})/\sqrt2$ | $0$ | $\tfrac12\mathrm{I}$ | $\ln 2 = 0.6931$ |
-| $\tilde\Pi_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ | $\ln 2 = 0.6931$ | $\tilde\Pi_{\mathrm{id},0}$ | $0$ |
+| $\tilde Q_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ | $\ln 2 = 0.6931$ | $\tilde Q_{\mathrm{id},0}$ | $0$ |
 
 The first row is the one every reader expects: the discarded mode was carrying the correlation, and what remains is maximally mixed. The second row is the one that matters: the discarded mode was carrying the *mixedness*, and what remains is pure. Discarding modes is not an operation that can only lose information, because the information may be in the part that is thrown away.
 
@@ -187,7 +187,7 @@ $$
 \mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\ln 2=0.6931$ — and it can lower it, since $\tilde\Pi_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\ln 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.
+completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\ln 2=0.6931$ — and it can lower it, since $\tilde Q_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\ln 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.
 
 The monotone that survives is relative entropy, by the data-processing inequality, and it needs no unitality. The corpus's second law is the special case of it in which the map is unital and the reference is the maximally mixed state. At a fixed point the step leaves the state invariant, so a pure fixed-point state is carried to a pure state, so the step is an isometry and **the fixed-point vacuum carries no entanglement across any cut**. That is a statement about the state, logically independent of the beta functions, and its contrapositive is a diagnostic: inter-scale entanglement is what a non-trivial flow looks like from the state's side.
 

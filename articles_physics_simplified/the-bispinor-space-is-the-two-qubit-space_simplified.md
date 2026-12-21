@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-bispinor-space-is-the-two-qubit-space.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The element of $\mathbb{B}$ carries two binary distinctions and only one is a pair of subsystems. The two *values* $S_{+}=\mathbb{B}\Pi$, $S_{-}=\mathbb{B}Q$ are two copies of the module under one diagonal action: a direct sum, $4=2+2$. The two *indices* are a left and a right action: a tensor product, $4=2\times2$. The first leaves a commutant and the second does not.
+**Claim.** The element of $\mathbb{B}$ carries two binary distinctions and only one is a pair of subsystems. The two *values* $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$, $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are two copies of the module under one diagonal action: a direct sum, $4=2+2$. The two *indices* are a left and a right action: a tensor product, $4=2\times2$. The first leaves a commutant and the second does not.
 
 ## The Load-Bearing Ideas
 

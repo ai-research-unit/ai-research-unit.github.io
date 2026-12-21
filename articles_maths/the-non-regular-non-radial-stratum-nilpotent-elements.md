@@ -8,9 +8,9 @@ $$
 N=\langle\tilde Q\rangle_{\natural}=0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2=0 .
 $$
 
-It is the intersection of the null cone and the non-radial cone, $\Sigma_{00}=\mathcal N\cap\mathcal S$, and it is the stratum on which both conditions degenerate. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+It is the intersection of the null cone and the non-radial cone, $\Sigma_{00}=\mathcal N\cap\mathcal S$, and it is the stratum on which both conditions degenerate. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Introduction to the Four Strata of Regularity and Radiality* and *The Spectrum of a Biquaternion*.
 
-The stratum is the set-theoretic intersection of the two cones. It has three descriptions, given in §*The Stratum and Its Three Descriptions*: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the stratum by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections collect the consequences.
+The stratum is the set-theoretic intersection of the two cones. It has four descriptions, given in §*The Stratum and Its Four Descriptions*: it is the non-regular non-radial stratum, it is the set of nilpotent elements, it is $\{Q_t=0,\ \vec Q^2=0\}$, and on $\Sigma_{00}\setminus\{0\}$ it is the pure stratum of the null cone, the stratum adding the origin. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the stratum by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections collect the consequences.
 
 ## Potency
 
@@ -18,7 +18,7 @@ Every element of $\Sigma_{00}$ is **nilpotent**: $\tilde Q^2=0$. The origin is t
 
 **Scope.** The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal N$ and the non-radial cone $\mathcal S$. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\alpha$.
 
-## The Stratum and Its Three Descriptions
+## The Stratum and Its Four Descriptions
 
 **Definition.** The stratum is
 
@@ -26,23 +26,25 @@ $$
 \Sigma_{00}=\{N=0,\ B^2=0\}=\{Q_t^2+B^2=0,\ B^2=0\}.
 $$
 
-**Theorem (three descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
+**Theorem (four descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
-(i) $\tilde Q\in\Sigma_{00}$;
+(i) $\tilde Q\in\Sigma_{00}$, the Non-Regular Non-Radial Stratum;
 
-(ii) $\tilde Q^2=0$;
+(ii) $\tilde Q$ is non-regular and non-radial, that is $N=0$ and $B^2=0$;
 
-(iii) $Q_t=0$ and $\vec Q^2=0$.
+(iii) $\tilde Q$ is nilpotent, that is $\tilde Q^2=0$;
 
-*Proof.* The identity
+(iv) $Q_t=0$ and $\vec Q^2=0$.
+
+*Proof.* (i) $\iff$ (ii): definition of $\Sigma_{00}$. (ii) $\iff$ (iii): by the theorem of *The Potencies of the Four Strata*, §*The Potency of Each Stratum*. For (iii) $\iff$ (iv), the identity
 
 $$
 \tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q
 $$
 
-separates the central and the vector parts, so $\tilde Q^2=0$ exactly when $Q_t^2=B^2$ and $Q_t\vec Q=0$. If $Q_t\neq0$, the second equation gives $\vec Q=0$, hence $B^2=0$, hence $Q_t^2=0$, a contradiction. Therefore $Q_t=0$, and then $B^2=0$. Conversely, $Q_t=0$ and $B^2=0$ give $\tilde Q^2=-B^2e_t=0$. This proves (ii) $\iff$ (iii). For (i), $\langle\tilde Q\rangle_{\natural}=0$ with $Q_t=0$ gives $B^2=0$; conversely $\langle\tilde Q\rangle_{\natural}=0$ with $B^2=0$ gives $Q_t^2=0$, hence $Q_t=0$.
+separates the central and the vector parts, so $\tilde Q^2=0$ exactly when $Q_t^2=B^2$ and $Q_t\vec Q=0$. If $Q_t\neq0$, the second equation gives $\vec Q=0$, hence $B^2=0$, hence $Q_t^2=0$, a contradiction. Therefore $Q_t=0$, and then $B^2=0$. Conversely, $Q_t=0$ and $B^2=0$ give $\tilde Q^2=-B^2e_t=0$. This proves (iii) $\iff$ (iv). Finally, $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$: $N=0$ and $B^2=0$ give $Q_t^2=0$, hence $Q_t=0$, and $B^2=0$ gives $\vec Q^2=-B^2e_t=0$; conversely $Q_t=0$ and $\vec Q^2=0$ give $B^2=0$ and $N=0$. Thus (ii) $\iff$ (iv).
 
-**Remark (the names of the pieces).** On $\Sigma_{00}\setminus\{0\}$ the three descriptions say: pure, square-zero, nilpotent of index two. This is exactly the **pure stratum** $\mathcal{N}_{\mathrm p}$ of the null cone of *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*. The stratum adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the stratum is that cone with its apex adjoined. Every non-zero element of the stratum is a zero divisor, non-invertible and Non-Regular; the status table and the comparison with the idempotent stratum are *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+**Remark (the names of the pieces).** On $\Sigma_{00}\setminus\{0\}$ the descriptions say: non-regular non-radial, nilpotent, square-zero, pure, nilpotent of index two. This is exactly the **pure stratum** $\mathcal{N}_{\mathrm p}$ of the null cone of *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*. The stratum adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the stratum is that cone with its apex adjoined. Every non-zero element of the stratum is a zero divisor, non-invertible and Non-Regular; the status table and the comparison with the idempotent stratum are *Introduction to the Four Strata of Regularity and Radiality*.
 
 ## The Index
 
@@ -88,15 +90,17 @@ $$
 
 the origin occurring at $r=0$. In this normalisation $r$ is the modulus of the coefficient of the nilpotent direction, and the phase of that coefficient is the rotation of the ordered pair $(\vec u,\vec u_\perp)$ within its own plane: $\alpha=re^{i\phi}$ gives $\vec u'=\cos\phi\,\vec u-\sin\phi\,\vec u_\perp$ and $\vec u'_\perp=\sin\phi\,\vec u+\cos\phi\,\vec u_\perp$.
 
-**The count.** Four real parameters: one for $r$, two for the axis $\vec u\in S^2$, and one for the position of $\vec u_\perp$ on the circle $S^1$ perpendicular to $\vec u$. This is the real dimension $4$ of §*Geometry*, the two parameters lost from $\mathbb{C}^3$ being the two real equations of $B^2=0$. This is the parametrisation of the pure stratum of *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*, with $r=0$ adjoined.
+**The count.** Four real parameters: one for $r$, two for the axis $\vec u\in S^2$, and one for the position of $\vec u_\perp$ on the circle $S^1$ perpendicular to $\vec u$. This is the real dimension $4$ of §*Geometry*, the two parameters lost from $\mathbb{C}^3$ being the two real equations of $B^2=0$. This is the parametrisation of the pure stratum of *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*, with $r=0$ adjoined.
 
 **The standard nilpotents at a declared frame.** Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it. The two mixed Peirce units of *The Peirce Index as a Pair of Weights*,
 
 $$
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
+,\qquad 
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
 $$
 
-are nilpotent, $(\vec\Pi_{\mathrm{nil},\pm})^2=0$, because the two cross terms cancel; with $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r2}=\vec e_x$ and $\vec u_{\mathrm r3}=\vec e_y$ the unit $\vec\Pi_{\mathrm{nil},+}$ is $\tfrac12(\vec e_x+i\vec e_y)$, that is, half the standard nilpotent of §*The Generators, the Eigenvalues, and the Element*.
+are nilpotent, $(\vec\Pi_{\mathrm{nil},+-})^2=0,\quad (\vec\Pi_{\mathrm{nil},-+})^2=0$, because the two cross terms cancel; with $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r2}=\vec e_x$ and $\vec u_{\mathrm r3}=\vec e_y$ the unit $\vec\Pi_{\mathrm{nil},+-}$ is $\tfrac12(\vec e_x+i\vec e_y)$, that is, half the standard nilpotent of §*The Generators, the Eigenvalues, and the Element*.
 
 **Every nilpotent is a rotation of the standard one.** A real rotation $g\in SO(3)$ carries the orthonormal pair $(\vec u,\vec u_\perp)$ to $(\vec e_x,\vec e_y)$; extended to $\mathbb{B}$ as the conjugation by the corresponding unit quaternion, it is an algebra automorphism preserving $N$ and $B^2$, and it sends $r(\vec u+i\vec u_\perp)$ to $r(\vec e_x+i\vec e_y)$. Hence
 
@@ -110,7 +114,7 @@ Modulo the rotation, the stratum is the single ray $\mathbb{R}_{>0}(\vec e_x+i\v
 
 ## The Elements
 
-Let $\tilde Q\in\Sigma_{00}$ with $\tilde Q\neq0$, so $\tilde Q=\vec\Pi_{\mathrm{nil}}$ is a pure nilpotent of index two.
+Let $\tilde Q\in\Sigma_{00}$ with $\tilde Q\neq0$, so $\tilde Q=\vec Q_{\mathrm{nil}}$ is a pure nilpotent of index two.
 
 **Annihilators.** In the plain product, the left and right annihilators
 
@@ -141,7 +145,7 @@ $$
 \mathbb{C}[\tilde Q]=\{a e_t+b\tilde Q\ :\ a,b\in\mathbb{C}\}.
 $$
 
-Indeed, an element $X=x_0e_t+\vec x$ commutes with $\tilde Q=\vec\Pi_{\mathrm{nil}}$ exactly when $\vec x\times\vec\Pi_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec\Pi_{\mathrm{nil}}$. Its only idempotents are $0$ and $e_t$: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and $\tilde Q$ admits no Peirce decomposition attached to it.
+Indeed, an element $X=x_0e_t+\vec x$ commutes with $\tilde Q=\vec Q_{\mathrm{nil}}$ exactly when $\vec x\times\vec Q_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec Q_{\mathrm{nil}}$. Its only idempotents are $0$ and $e_t$: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and $\tilde Q$ admits no Peirce decomposition attached to it.
 
 **Peirce form.** Let $e$ be an idempotent with $\tilde Q=e\tilde Q(e_t-e)$; such an idempotent exists because $\tilde Q$ generates a minimal left ideal. Then $e\tilde Q=\tilde Q$ and $\tilde Qe=0$; with $f=e_t-e$, the Peirce form is purely off-diagonal:
 
@@ -149,7 +153,7 @@ $$
 e\tilde Qe=0,\qquad e\tilde Qf=\tilde Q,\qquad f\tilde Qe=0,\qquad f\tilde Qf=0.
 $$
 
-So $\tilde Q$ lies wholly in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ of that pair. No Peirce decomposition relative to $\tilde Q$ can exist, since such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$.
+So $\tilde Q$ lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair. No Peirce decomposition relative to $\tilde Q$ can exist, since such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$.
 
 **Spectrum and minimal polynomial.** The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$: the element is defective, a single Jordan block of size two with eigenvalue $0$.
 
@@ -159,18 +163,18 @@ So $\tilde Q$ lies wholly in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ of t
 
 **Off the origin the Peirce form is purely off-diagonal and no Peirce decomposition relative to $\tilde Q$ exists. At the origin every idempotent commutes with $\tilde Q$ and the Peirce matrix is zero.**
 
-Let $\tilde Q=\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^2=0$ and $\vec\Pi_{\mathrm{nil}}\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec\Pi_{\mathrm{nil}}\}$, whose only idempotents are $0$ and $e_t$. Hence no non-trivial idempotent commutes with $\tilde Q$, and there is no Peirce decomposition relative to $\tilde Q$.
+Let $\tilde Q=\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$ and $\vec Q_{\mathrm{nil}}\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, whose only idempotents are $0$ and $e_t$. Hence no non-trivial idempotent commutes with $\tilde Q$, and there is no Peirce decomposition relative to $\tilde Q$.
 
-A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec\Pi_{\mathrm{nil}}=e\vec\Pi_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is
+A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is
 
 $$
 e\tilde Qe=0,\qquad
-e\tilde Qf=\vec\Pi_{\mathrm{nil}},\qquad
+e\tilde Qf=\vec Q_{\mathrm{nil}},\qquad
 f\tilde Qe=0,\qquad
 f\tilde Qf=0.
 $$
 
-The element lies wholly in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ of that pair; by the argument of §*The Elements* no Peirce decomposition relative to $\tilde Q$ can exist. In the corner coordinates fixed by $(e,\vec\Pi_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix is the single nilpotent block
+The element lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair; by the argument of §*The Elements* no Peirce decomposition relative to $\tilde Q$ can exist. In the corner coordinates fixed by $(e,\vec Q_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix is the single nilpotent block
 
 $$
 \begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0).
@@ -229,7 +233,7 @@ Both alternatives occur: the square of any element of the stratum is $0$, and th
 
 ## Position
 
-$\Sigma_{00}$ is the only stratum on which both questions of the arrangement — invertibility and distinctness of the eigenvalues — receive the negative answer. The finer spectral split inside the null cone is by the minimal polynomial and is recorded in *Relations between the N Norm and the Regular and Radial Strata*, §*The Chain of Invariants*.
+$\Sigma_{00}$ is the only stratum on which both questions of the arrangement — invertibility and distinctness of the eigenvalues — receive the negative answer. The finer spectral split inside the null cone is by the minimal polynomial and is recorded in *Introduction to the Four Strata of Regularity and Radiality*, §*The Chain of Invariants*.
 
 ## Consequences
 
@@ -260,10 +264,10 @@ polynomial in $\theta$; the flow is never oscillatory, and no Fourier basis is a
 For $\tilde Q\neq0$ the nilpotent generator is the element itself,
 
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil}}=\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \vec\Pi_{\mathrm{nil}}^2=0\ }
+\boxed{\ \vec Q_{\mathrm{nil}}=\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \vec Q_{\mathrm{nil}}^2=0\ }
 $$
 
-Choose an idempotent $e$ with $\tilde Q=e\tilde Q(e_t-e)$, put $f=e_t-e$, and let $\vec X$ span $f\mathbb{B}e$. The four Peirce generators of the pair $(e,f)$ are $e,\vec\Pi_{\mathrm{nil}},\vec X,f$, and the Peirce form is
+Choose an idempotent $e$ with $\tilde Q=e\tilde Q(e_t-e)$, put $f=e_t-e$, and let $\vec X$ span $f\mathbb{B}e$. The four Peirce generators of the pair $(e,f)$ are $e,\vec Q_{\mathrm{nil}},\vec X,f$, and the Peirce form is
 
 $$
 \boxed{\ e\tilde Qe=0,\qquad e\tilde Qf=\tilde Q,\qquad f\tilde Qe=0,\qquad f\tilde Qf=0\ }
@@ -275,10 +279,10 @@ $$
 \boxed{\ \lambda=0\ \text{with multiplicity }2,\qquad \langle\tilde Q\rangle_{\natural}=B^2(\tilde Q)=0\ }
 $$
 
-On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $0$, of multiplicity four. There is no eigenbasis off the origin. In the Peirce basis $(e,\vec\Pi_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
+On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $0$, of multiplicity four. There is no eigenbasis off the origin. In the Peirce basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
 
 $$
-\boxed{\ \tilde Q=0\cdot e+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+0\cdot f\ }
+\boxed{\ \tilde Q=0\cdot e+1\cdot\vec Q_{\mathrm{nil}}+0\cdot\vec X+0\cdot f\ }
 $$
 
 The only eigenvalue is $0$; the coefficient $1$ of the nilpotent is a normalisation, not an eigenvalue. The pair $(e,f)$ is not unique, but the displayed sum does not depend on the choice, because $e+f=e_t$ and $\tilde Q$ itself is the nilpotent generator. At the origin $\tilde Q=0$, and the nilpotent generator vanishes.
@@ -286,7 +290,7 @@ The only eigenvalue is $0$; the coefficient $1$ of the nilpotent is a normalisat
 **The standard nilpotent.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For
 
 $$
-\boxed{\ \tilde Q=\vec\Pi_{\mathrm{nil}}=\alpha(\vec e_x+i\vec e_y),\qquad \alpha\neq0\ }
+\boxed{\ \tilde Q=\vec Q_{\mathrm{nil}}=\alpha(\vec e_x+i\vec e_y),\qquad \alpha\neq0\ }
 $$
 
 one choice of frame group is
@@ -623,7 +627,7 @@ On $\Sigma_{00}$ one has $r_t=r_x=r_y=r_z=0$: both matrices are zero.
 | question | answer |
 |---|---|
 | definition | $\Sigma_{00}=\{N=0,\ B^2=0\}$ |
-| three descriptions | $\tilde Q^2=0$; $Q_t=0$ and $\vec Q^2=0$; the pure stratum with the origin adjoined |
+| four descriptions | non-regular and non-radial; nilpotent, that is $\tilde Q^2=0$; $Q_t=0$ and $\vec Q^2=0$; the pure stratum with the origin adjoined |
 | index | two on every non-zero element, one at the origin; $\tilde Q^3=0\iff\tilde Q^2=0$ |
 | parametrisation | $\tilde Q=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors; every nilpotent is $\alpha g(\vec e_x+i\vec e_y)$ with $g\in SO(3)$ |
 | geometry | complex cone of complex dimension $2$ and real dimension $4$; smooth off $0$, singular only at $0$ |
@@ -651,9 +655,9 @@ The stratum is the doubly degenerate stratum: the set of square-zero elements, t
 | $\mathcal{N}=\{N=0\}$ | the null cone of the quaternionic norm |
 | $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\mathcal{N}_{\mathrm p}$ | the pure stratum of the null cone, $\Sigma_{00}\setminus\{0\}$ |
-| $\vec\Pi_{\mathrm{nil}}$ | a non-zero pure vector with $\vec\Pi_{\mathrm{nil}}^2=0$ |
+| $\vec Q_{\mathrm{nil}}$ | a non-zero pure vector with $\vec Q_{\mathrm{nil}}^2=0$ |
 | $r,\vec u,\vec u_\perp$ | the parametrisation $\tilde Q=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors |
-| $\vec u_{\mathrm r}$; $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a declared real unit axis and an orthonormal pair perpendicular to it; $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ |
+| $\vec u_{\mathrm r}$; $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a declared real unit axis and an orthonormal pair perpendicular to it; $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ |
 | $\mathsf M_2(\tilde Q)$ | the defining representation $Q_tI_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication |
 | $A(\tilde Q)=\ker L_{\tilde Q}$ | the left annihilator, a right ideal |
@@ -668,16 +672,13 @@ The stratum is the doubly degenerate stratum: the set of square-zero elements, t
 
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the stratum $\Sigma_{10}$ and its Jordan part.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the quaternionic norm, the null cone and its pure and non-pure strata.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the quaternionic norm, the null cone and its pure and non-pure strata.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the stratum as a whole: the equation, the three strata, the geometry and the Jordan basis.
-- [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the mixed Peirce units $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3})$ at a declared axis.
+- [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the mixed Peirce units $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3})$ at a declared axis.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the defining representation $\mathsf M_2$ and the Pauli convention used in the matrix image of the standard nilpotent.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two cases and the degenerate cone.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the independence of the two cones, the nilpotent intersection and the four strata.
-- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the nilpotent stratum as a class of zero divisors, with the status table.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$ and the unit factor of norm one.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and their dimensions.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the place of $\langle\tilde Q\rangle_{\natural}$ among the four norms and of $B^2$ outside them.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the companion stratum $\Sigma_{01}$, the scaled idempotents and their products.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.
-- [Potency, the N Norm and the Regular and Radial Strata](potency-the-n-norm-and-the-regular-and-radial-strata.html), for the classification of every element and the place of $\Sigma_{00}$ in it.

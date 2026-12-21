@@ -71,7 +71,7 @@ $$
 a_{\mathrm{fop}},\quad b_{\mathrm{fop}},\quad a_{\mathrm{fop}}^{\dagger},\quad b_{\mathrm{fop}}^{\dagger},\quad \tilde{Ξ}_{\mathrm{fop}},\quad N_{\mathrm{fop}},\quad H_{\mathrm{fop}},\quad F_{\mathrm{fop}},\quad Ϙ_{\mathrm{fop}},\quad U_{\mathrm{fop}} .
 $$
 
-The label says exactly one thing — the glyph is not an element, it is an operator on the Fock space — and it is written on nothing else. It is not a general mark of operators: the momentum $\vec p=-i\,\frac{1}{2\pi}\nabla$ keeps its element glyph and never takes the label, the quadratures $x$ and $p$ of the oscillator are written $x$ and $p$, the spin $S_{\imath}=\frac{1}{4\pi}\sigma_{\imath}$ is written $S_{\imath}$, and the parity, charge-conjugation and time-reversal maps $P$, $C$ and $T$ carry no label. Where a ladder is meant as an element of the algebra it is written with the element's glyph, the truncated pair $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$, and the abstract ladder operator keeps the label, $a_{\mathrm{fop}}$.
+The label says exactly one thing — the glyph is not an element, it is an operator on the Fock space — and it is written on nothing else. It is not a general mark of operators: the momentum $\vec p=-i\,\frac{1}{2\pi}\nabla$ keeps its element glyph and never takes the label, the quadratures $x$ and $p$ of the oscillator are written $x$ and $p$, the spin $S_{\imath}=\frac{1}{4\pi}\sigma_{\imath}$ is written $S_{\imath}$, and the parity, charge-conjugation and time-reversal maps $P$, $C$ and $T$ carry no label. Where a ladder is meant as an element of the algebra it is written with the element's glyph, the truncated pair $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$, and the abstract ladder operator keeps the label, $a_{\mathrm{fop}}$.
 
 The dagger is the general adjoint, and it stands in the caret. The dagger is the general adjoint (*Operator and Calculus Conventions*, §*The Operators*) and the label marks the Fock operator, so the two occupy two slots and never compete for one: $(a_{\mathrm{fop}})^{\dagger}$, contracted to $a_{\mathrm{fop}}^{\dagger}$. The dagger alone never says that its glyph is an operator, and the label alone never says that the Fock operator is self-adjoint; the two are read together, so that $a_{\mathrm{fop}}^{\dagger}$ is the adjoint of the ladder and $N_{\mathrm{fop}}$ is written without an adjoint because it is self-adjoint.
 
@@ -101,7 +101,7 @@ The twelve algebraic structures carry no code at all. A product is written by it
 
 **The eigenvalue letter is the eta.** The spectrum is written $\eta$, $\eta_\pm$, $\eta_{1,2}$, $\eta_1\dots\eta_N$, $\eta_i$, $\eta_j$ or $\eta_n$ according to how many there are, the characteristic equation is $\eta^{2}-2Q_t\eta+N=0$, and the conjugate eigenvalue is $\bar\eta$. A dummy eigenvalue in a counting statement is $\eta$, as in "$\eta$ is an eigenvalue of $\tilde Q$ if and only if $\tilde Q-\eta e_t$ is not invertible". A spectrum written with any other letter is a residue, not a convention: it is read as $\eta$ on sight. Every other scalar these articles once wrote with η carries a letter of its own, in the table below.
 
-**The factor letter is the digamma.** A scalar that multiplies a field or an element is written $\digamma$ with a subscript that names its sense, the shape the corpus already uses for a coefficient, $\digamma_{\mathrm{kin}}$ and $\digamma_{\mathrm{blt}}$. The coefficient of a shape and its potency are the exception: they are written $\alpha$ and $\alpha^{-1}$, and are listed in the table below.
+**The factor letter is the digamma.** A scalar that multiplies a field or an element is written $\digamma$ with a subscript that names its sense, the shape the corpus already uses for a coefficient, $\digamma_{\mathrm{kin}}$ and $\digamma_{\mathrm{blt}}$. The coefficient of a shape and the rescaling scalar are the exception: they are written $\alpha$ and $\alpha^{-1}$, and are listed in the table below.
 
 - The group factor is $\digamma_{\mathrm{cph}}$: the central unit element that multiplies a field, $\tilde\Xi\mapsto\digamma_{\mathrm{cph}}\tilde\Xi$. It is the exponential of the connection angle, $\digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}})$, and the angle is written $\theta$ with a long subscript and never as the factor.
 - The rescaling factor is $\digamma_{\mathrm{cfm}}$: the conformal factor of the metric, $g_{\imath\jmath}\mapsto\digamma_{\mathrm{cfm}}^{2}g_{\imath\jmath}$; the dilation of an element, $\tilde Q\mapsto\digamma_{\mathrm{cfm}}\tilde Q$; and any free scale of a solution.
@@ -141,15 +141,15 @@ The twelve algebraic structures carry no code at all. A product is written by it
 | the eta invariant | $\varsigma_{\mathrm{aPS}}$ |
 | 't Hooft symbols | $\varsigma_{\mathrm{thf},\imath\jmath a}$ |
 | the spacetime array | $\delta_{\imath\jmath}$ |
-| the coefficient of an idempotent shape, $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha=2Q_t$; the complex amplitude of a null wave | $\alpha$ |
-| the potency, the reciprocal rescaling that returns the shape, $\alpha^{-1}$ | $\alpha^{-1}$ |
+| the coefficient of an idempotent shape, $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t$; the complex amplitude of a null wave | $\alpha$ |
+| the rescaling scalar, the reciprocal that returns the shape, $\alpha^{-1}$ | $\alpha^{-1}$ |
 | the helicity operator, $\vec u_p\cdot\vec S$ | $\digamma_{\mathrm{hlc}}$ |
 | the mass-splitting entry of a chiral family, $\mathcal{D}(\digamma_{\mathrm{mss}})$ | $\digamma_{\mathrm{mss}}$ |
 | the Yukawa coupling of a generation | $\digamma_{\mathrm{yuk},i}$ |
 | the coefficients of a Bell-basis expansion | $\digamma_{\mathrm{bll},0\dots3}$ |
 | the entries of a Lyapunov spectrum, ordered | $\varkappa_{\mathrm{lyp},1}\ge\varkappa_{\mathrm{lyp},2}\ge\cdots$ |
 | a placeholder index name in a tuple | $\upsilon_{\mathrm{idx},1\dots3}$ |
-| a family of idempotents, parameterised | $\tilde\Pi_{\mathrm{id}}(\eta)$ |
+| a family of idempotents, parameterised | $\tilde Q_{\mathrm{id}}(\eta)$ |
 
 **The indexed form of λ is gone.** Every indexed λ that named a spectrum is now η, and every λ that named a scale or an operator is now a digamma with a long subscript. The letter λ is left with the wavelength, the Gell–Mann matrices, the Wolfenstein parameter and the spinor column, and nothing else.
 
@@ -179,9 +179,9 @@ The two parts are named by their star. The Hermitian part is $\tilde Q_\Psi=\tfr
 
 An angular-momentum total takes the role subscript, and its projection the axis. A spin label is $s$ with projection $s_z$; the total of an orbital and a spin part, or of several spins, is $s_{\mathrm{tot}}$ with projection $s_{\mathrm{tot},z}$, and the operator is $\tilde S_{\Psi,\mathrm{tot},k}=\tilde L_{\imath}+\tilde S_{\Psi,k}$. The subscript $k$ is the vector index of the operator, and the three components close on $[\tilde S_{\Psi,\mathrm{tot},i},\tilde S_{\Psi,\mathrm{tot},j}]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,\mathrm{tot},k}$. The projection is not a component of the operator: it is the scalar weight, the eigenvalue of $\tilde S_{\Psi,\mathrm{tot},3}$ on the module weight vector $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}$, and it names the axis $z$ on which the measurement is made. The role is repeated in the projection so that $s_{1z}$, $s_{2z}$ and $s_{\mathrm{tot},z}$ are told apart without the context; the operator keeps the vector index $k$, and the weight never takes it. The role and the axis share one pair of braces, $s_{\mathrm{tot},z}$, with a comma between them.
 
-A sign is a subscript where the statement needs one, the member attached to $+1$ taking the subscript $+$ and the member attached to $-1$ the subscript $-$, as in $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$. In the reduced biquaternion layer the sign belongs to the idempotent pair and to its coordinates, $\Pi_{\mathrm{id},\pm}$ and $Q_{\mathrm{id},\pm}$, the two basis coordinates $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$, and a numbered element putting its number first in either case, $Q_{1\mathrm{id},+}$ and $Q_{1\mathrm{sc}}$; the element they build is $\breve Q$. The sign is read with the glyph: $\tilde Q_\pm$ names an element of the stratum $\mathbb{B}_{\Psi}$ or $\mathbb{B}_{\Phi}$, while $Q_{\mathrm{id},\pm}$ names the idempotent coordinates of $\breve Q$.
+A sign is a subscript where the statement needs one. In the biquaternion sign pair the two member labels are $+$ and $-$, and a basis unit carries the ordered pair as its corner: $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$, and, on the mixed units, $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$ where pure. The reduced and split-complex layers write only the idempotent corners present, $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$, with coordinates $Q_{++}$ and $Q_{--}$; the complex and dual layers write no sign-pair basis. In the reduced biquaternion layer the idempotent corners present are $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$, with coordinates $Q_{++}$ and $Q_{--}$, distinct from the coefficient coordinates $Q_t$ and $Q_r$, and a numbered element puts its number first, $Q_{1++}$ or $Q_{1t}$; the element they build is $\breve Q$. The sign is read with the glyph: $\tilde Q_\pm$ names an element of the stratum $\mathbb{B}_{\Psi}$ or $\mathbb{B}_{\Phi}$, while $Q_{++}$ and $Q_{--}$ name the idempotent coordinates of $\breve Q$.
 
-The kind of a potent element is the first word of its subscript, after the sector label and before the sign: $\tilde\Pi_{\mathrm{id},\Phi,\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id},+}$. The tag is part of the subscript and takes no separator, so $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ carries one subscript of four words; a site whose subscript does not begin with $\mathrm{id}$ or $\mathrm{nil}$ is either a missed site or a new one, and it is checked before it is added.
+The potency tag is an optional lowercase word on a generic element, written when the class is relevant: $\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{nil}}$, $\tilde Q_{\mathrm{sid}}$, $\tilde Q_{\mathrm{sun}}$, $\tilde Q_{\mathrm{uni}}$, $\tilde Q_{\mathrm{apo}}$. The four class tags are $\mathrm{apo}$, $\mathrm{nil}$, $\mathrm{sid}$ and $\mathrm{sun}$, and the two exact tags $\mathrm{id}$ and $\mathrm{uni}$ sit at $\alpha=1$ inside the two scaled classes; the scalar $\alpha$ is the coefficient and $\alpha^{-1}$ the rescaling scalar, not the potency. The tag is written after the sector label and before any further index, in the order **sector, potency, sign, index**, as in $\tilde Q_{\Psi,\mathrm{id}}$, and it is never a coordinate label. On a Peirce-basis unit the subscript carries the basis tag and corner instead, $\tilde\Pi_{\mathrm{id},++}$ or $\vec\Pi_{\mathrm{nil},+-}$; a bare $\Pi$ is forbidden. The rules are fixed in *Special Element Conventions*, §*Element Potencies*.
 
 The forms a subscript takes are these.
 
@@ -190,7 +190,7 @@ The forms a subscript takes are these.
 | a digit | $\tilde Q_1$, $\tilde Q_2$ |
 | a letter | $Q_{\imath}$, $Q_{\imath}$ |
 | two indices | $Q_{ab}$ |
-| a sign | $\tilde\Pi_{\mathrm{id},\pm}$ |
+| a sign | $\tilde\Pi_{\mathrm{id},++}$ |
 | an upright word | $\tilde Q_{\mathrm{f}t}$, $\tilde U_{\mathrm r}$ |
 | a grouped expression | $Q_{n+1}$ |
 
@@ -212,7 +212,7 @@ A label is written first in the subscript and an index already there follows it 
 | $\mathrm{opp}$ | The opposite algebra, written on an algebra name or on an element that names a tensor factor |
 | $\mathrm{orb}$, $\mathrm{inc}$, $\mathrm{out}$, $\mathrm{lor}$, $\mathrm{rgs}$, $\mathrm{tpl}$, $\mathrm{prm}$, $\mathrm{dfc}$, $\mathrm{obf}$, $\mathrm{adg}$ | The three-letter labels of a construction or a variant, the last six separating two spellings; the index is the mathematical *Index and Notation Conventions*, §*The Three-Letter Labels* |
 | $\tilde Q_1\tilde Q_2$, $\tilde Q_1^{\natural}\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2^{*}$ | The four general products, written by their two slots and their conjugations, never by a code; with $\bullet$ their symmetric parts and with $\wedge$ their antisymmetric parts, the class carried by the subscript |
-| $Q_{\mathrm{f}t}$, $Q_{n+1}$, $\tilde\Pi_{\mathrm{id},\pm}$, $L_{\mathrm{axf},e_{\imath}}$ | The subscript forms: a label carried with its direction in one field, a grouped expression, a sign, a label first and an index after a comma |
+| $Q_{\mathrm{f}t}$, $Q_{n+1}$, $\tilde\Pi_{\mathrm{id},++}$, $L_{\mathrm{axf},e_{\imath}}$ | The subscript forms: a label carried with its direction in one field, a grouped expression, a sign, a label first and an index after a comma |
 | $s_{\mathrm{tot}}$, $s_{\mathrm{tot},z}$, $\tilde S_{\Psi,\mathrm{tot},k}$ | Total angular-momentum label, its projection, and the operator, which carries the vector index $k$ |
 
 ## Further Reading

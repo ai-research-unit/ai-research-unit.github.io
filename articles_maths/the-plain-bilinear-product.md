@@ -281,21 +281,21 @@ so a square has scalar part $T=t^2+\lvert\vec s\rvert^2$ and vector part $i\vec 
 
 #### The Peirce Theory
 
-**Proposition (the idempotents).** The idempotents of the algebra are the solutions of $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$. Besides $0$ and $e_t$ there are the rank-one idempotents
+**Proposition (the idempotents).** The idempotents of the algebra are the solutions of $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$. Besides $0$ and $e_t$ there are the rank-one idempotents
 $$
-\tilde\Pi_{\mathrm{id}}=\tfrac12\bigl(e_t+i\vec u\bigr),\qquad \tilde\Pi_{\mathrm{id}}'=\tfrac12\bigl(e_t-i\vec u\bigr),\qquad \lvert\vec u\rvert=1,
+\tilde Q_{\mathrm{id}}=\tfrac12\bigl(e_t+i\vec u\bigr),\qquad \tilde Q_{\mathrm{id}}'=\tfrac12\bigl(e_t-i\vec u\bigr),\qquad \lvert\vec u\rvert=1,
 $$
-with $\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'=e_t$ and $\tilde\Pi_{\mathrm{id}}\bullet\tilde\Pi_{\mathrm{id}}'=0$.
+with $\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}'=e_t$ and $\tilde Q_{\mathrm{id}}\bullet\tilde Q_{\mathrm{id}}'=0$.
 
-*Proof.* The equation at $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ reads $\tfrac14(e_t+2i\vec u-\vec u^2)=\tfrac12(e_t+i\vec u)$, that is $\tfrac14(e_t+2i\vec u+e_t)=\tfrac12(e_t+i\vec u)$. The complement is computed the same way, and the product of the two is $\tfrac14(e_t^2-(i\vec u)^2)=\tfrac14(e_t-e_t)=0$.
+*Proof.* The equation at $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ reads $\tfrac14(e_t+2i\vec u-\vec u^2)=\tfrac12(e_t+i\vec u)$, that is $\tfrac14(e_t+2i\vec u+e_t)=\tfrac12(e_t+i\vec u)$. The complement is computed the same way, and the product of the two is $\tfrac14(e_t^2-(i\vec u)^2)=\tfrac14(e_t-e_t)=0$.
 
-**Theorem (the Peirce decomposition).** At $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec e_x)$ the multiplication operator $L(\tilde\Pi_{\mathrm{id}})$ has the eigenvalues $1,\tfrac12,0$ with multiplicities $1,2,1$, and
+**Theorem (the Peirce decomposition).** At $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec e_x)$ the multiplication operator $L(\tilde Q_{\mathrm{id}})$ has the eigenvalues $1,\tfrac12,0$ with multiplicities $1,2,1$, and
 $$
 \mathbb{B}=\mathbb{B}_{1}\oplus\mathbb{B}_{1/2}\oplus\mathbb{B}_{0},\qquad
-\mathbb{B}_{1}=\mathbb{C}\tilde\Pi_{\mathrm{id}},\quad \mathbb{B}_{1/2}=\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z,\quad \mathbb{B}_{0}=\mathbb{C}\tilde\Pi_{\mathrm{id}}'.
+\mathbb{B}_{1}=\mathbb{C}\tilde Q_{\mathrm{id}},\quad \mathbb{B}_{1/2}=\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z,\quad \mathbb{B}_{0}=\mathbb{C}\tilde Q_{\mathrm{id}}'.
 $$
 
-*Proof.* The matrix of $L(\tilde\Pi_{\mathrm{id}})$ in the coefficient basis has the characteristic polynomial $\lambda(\lambda-\tfrac12)^2(\lambda-1)$; the eigenspaces are computed exactly. At $\tilde\Pi_{\mathrm{id}}=e_t$ the operator is the identity and the decomposition collapses to $\mathbb{B}_1=\mathbb{B}$.
+*Proof.* The matrix of $L(\tilde Q_{\mathrm{id}})$ in the coefficient basis has the characteristic polynomial $\lambda(\lambda-\tfrac12)^2(\lambda-1)$; the eigenspaces are computed exactly. At $\tilde Q_{\mathrm{id}}=e_t$ the operator is the identity and the decomposition collapses to $\mathbb{B}_1=\mathbb{B}$.
 
 **Proposition (the Peirce rules).** The Peirce spaces multiply as
 
@@ -305,9 +305,9 @@ $$
 | $\mathbb{B}_{1/2}$ | $\mathbb{B}_{1/2}$ | $\mathbb{B}_{1}\oplus\mathbb{B}_{0}$ | $\mathbb{B}_{1/2}$ |
 | $\mathbb{B}_{0}$ | $0$ | $\mathbb{B}_{1/2}$ | $\mathbb{B}_{0}$ |
 
-*Proof.* Six inclusions, each verified on the basis of the three spaces. The vanishing of $\mathbb{B}_1\bullet\mathbb{B}_0$ is $\tilde\Pi_{\mathrm{id}}\bullet\tilde\Pi_{\mathrm{id}}'=0$; the inclusion $\mathbb{B}_{1/2}\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_1\oplus\mathbb{B}_0$ is $\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_y\bullet\vec e_z=0$.
+*Proof.* Six inclusions, each verified on the basis of the three spaces. The vanishing of $\mathbb{B}_1\bullet\mathbb{B}_0$ is $\tilde Q_{\mathrm{id}}\bullet\tilde Q_{\mathrm{id}}'=0$; the inclusion $\mathbb{B}_{1/2}\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_1\oplus\mathbb{B}_0$ is $\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_y\bullet\vec e_z=0$.
 
-**Remark (the three blocks read as population and coherence).** The decomposition carries a reading that the state language of the corpus makes plain. At $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ the block $\mathbb{B}_1=\mathbb{C}\tilde\Pi_{\mathrm{id}}$ is the line of the state, $\mathbb{B}_0=\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ is the line of the orthogonal state, and $\mathbb{B}_{1/2}$ is the plane of the remaining two directions, the ones that the idempotent moves by one half. In the matrix display the first two are the diagonal rays $\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}'$ and the third is the pair of off-diagonal lines. So $\mathbb{B}_1$ and $\mathbb{B}_0$ are the **populations** of the state and of its complement, and $\mathbb{B}_{1/2}$ is the **coherence plane**. Two of the six Peirce rules are then the algebraic content of decoherence: $\mathbb{B}_{1/2}\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_1\oplus\mathbb{B}_0$ says that a coherence squares into populations, and $\mathbb{B}_1\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_{1/2}$ says that a population never creates one. A map that annihilates $\mathbb{B}_{1/2}$ therefore carries the algebra onto $\mathbb{B}_1\oplus\mathbb{B}_0\cong\mathbb{R}^2$, a two-dimensional Jordan algebra; that image is the classical shadow of the cut, and the channel that produces it is the dephasing map. The eigenvalue $\tfrac12$ of $L(\tilde\Pi_{\mathrm{id}})$ on the middle block is the reason the middle block is the one a dephasing channel scales: the annihilating map and the idempotent agree on $\mathbb{B}_1$ and $\mathbb{B}_0$ and differ on $\mathbb{B}_{1/2}$ alone. Multiplicities, rules and the decoherence reading were checked on the basis of the three blocks, the middle-block square landing in $\mathbb{B}_1\oplus\mathbb{B}_0$ to $8.9\times10^{-16}$.
+**Remark (the three blocks read as population and coherence).** The decomposition carries a reading that the state language of the corpus makes plain. At $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ the block $\mathbb{B}_1=\mathbb{C}\tilde Q_{\mathrm{id}}$ is the line of the state, $\mathbb{B}_0=\mathbb{C}\tilde Q_{\mathrm{id}}'$ is the line of the orthogonal state, and $\mathbb{B}_{1/2}$ is the plane of the remaining two directions, the ones that the idempotent moves by one half. In the matrix display the first two are the diagonal rays $\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}'$ and the third is the pair of off-diagonal lines. So $\mathbb{B}_1$ and $\mathbb{B}_0$ are the **populations** of the state and of its complement, and $\mathbb{B}_{1/2}$ is the **coherence plane**. Two of the six Peirce rules are then the algebraic content of decoherence: $\mathbb{B}_{1/2}\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_1\oplus\mathbb{B}_0$ says that a coherence squares into populations, and $\mathbb{B}_1\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_{1/2}$ says that a population never creates one. A map that annihilates $\mathbb{B}_{1/2}$ therefore carries the algebra onto $\mathbb{B}_1\oplus\mathbb{B}_0\cong\mathbb{R}^2$, a two-dimensional Jordan algebra; that image is the classical shadow of the cut, and the channel that produces it is the dephasing map. The eigenvalue $\tfrac12$ of $L(\tilde Q_{\mathrm{id}})$ on the middle block is the reason the middle block is the one a dephasing channel scales: the annihilating map and the idempotent agree on $\mathbb{B}_1$ and $\mathbb{B}_0$ and differ on $\mathbb{B}_{1/2}$ alone. Multiplicities, rules and the decoherence reading were checked on the basis of the three blocks, the middle-block square landing in $\mathbb{B}_1\oplus\mathbb{B}_0$ to $8.9\times10^{-16}$.
 
 **Proposition (degree two).** Every Hermitian element $\tilde H=te_t+i\vec s$ satisfies the quadratic equation
 $$
@@ -319,7 +319,7 @@ so the algebra has degree two, with trace $2t$ and determinant $t^2-\lvert\vec s
 
 **Remark (the determinant and the cone).** The cone of squares is the set where the trace is nonnegative and the determinant is nonnegative, which is the standard description of the positive cone of a formally real Jordan algebra of degree two. The two open conditions $t>0$ and $t^2>\lvert\vec s\rvert^2$ define its interior, and the boundary is the zero set of the determinant inside the closed half-space of nonnegative trace.
 
-**Remark (what the decomposition says).** The algebra is a Jordan algebra of degree two in the classical sense: at a rank-one idempotent, the space splits into the line of the idempotent, the two-dimensional part that the idempotent moves by one half, and the line of the complement. The two-dimensional part is $\mathbb{B}_{1/2}$ and it is not the vector subspace: the vector subspace is $\mathbb{B}_{1/2}\oplus\mathbb{C}\vec e_x$, and $\vec e_x=i(\tilde\Pi_{\mathrm{id}}-\tilde\Pi_{\mathrm{id}}')$ lies in $\mathbb{B}_1\oplus\mathbb{B}_0$. The Peirce theory of the biquaternion algebra as a whole is [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html).
+**Remark (what the decomposition says).** The algebra is a Jordan algebra of degree two in the classical sense: at a rank-one idempotent, the space splits into the line of the idempotent, the two-dimensional part that the idempotent moves by one half, and the line of the complement. The two-dimensional part is $\mathbb{B}_{1/2}$ and it is not the vector subspace: the vector subspace is $\mathbb{B}_{1/2}\oplus\mathbb{C}\vec e_x$, and $\vec e_x=i(\tilde Q_{\mathrm{id}}-\tilde Q_{\mathrm{id}}')$ lies in $\mathbb{B}_1\oplus\mathbb{B}_0$. The Peirce theory of the biquaternion algebra as a whole is [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html).
 
 #### The Operators
 
@@ -649,39 +649,45 @@ with $\vec v$ along $\vec s$ returns the element. Verified on one hundred elemen
 
 *Proof.* The state space is the base of the cone, cut by the hyperplane $2\mathrm{Sc}=1$. A point of a base is extreme exactly when the ray through it is an extreme ray of the cone, which is the elementary part of the Choquet theory of *Cones, Extremal Rays and the Choquet Theory*. The extreme rays of the cone of squares of $H_2(\mathbb{C})$ are the rays of the rank-one positive semidefinite matrices, because a positive semidefinite matrix of rank at least two is a sum of two non-proportional positive semidefinite matrices. The rank-one elements of trace one are therefore the extreme points, and those are $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$: the idempotents of $H_2(\mathbb{C})$ are $0$, $e_t$ and the rank-one elements, and a rank-one idempotent of trace one has that form. Verified on one hundred unit vectors, the idempotency residual being $1.1\times10^{-16}$ and the trace one.
 
-**The defect of an idempotent candidate is a scalar.** For $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert$ not one,
+**The defect of an idempotent candidate is a scalar.** For $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert$ not one,
 $$
-\tilde\Pi_{\mathrm{id}}^{2}-\tilde\Pi_{\mathrm{id}}=\tfrac14\bigl(\lvert\vec u\rvert^{2}-1\bigr)e_t ,
+\tilde Q_{\mathrm{id}}^{2}-\tilde Q_{\mathrm{id}}=\tfrac14\bigl(\lvert\vec u\rvert^{2}-1\bigr)e_t ,
 $$
 verified on one hundred vectors to $6.7\times10^{-16}$, so the failure of idempotency is a central scalar and the sphere $\lvert\vec u\rvert=1$ is exactly the idempotent locus.
 
-**The Born weight is a positive functional.** For a pure state $\tilde\Pi_{\mathrm{id}}$ and a state $\tilde\rho$ the number $2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde\rho)$ is the pairing at a pair of elements of the cone, hence non-negative and at most one by the normalisations. The reading of that number as a probability is the programme's step and not a theorem of the algebra; the algebra supplies the positive functional and the extreme point, which is what the reading needs.
+**The Born weight is a positive functional.** For a pure state $\tilde Q_{\mathrm{id}}$ and a state $\tilde\rho$ the number $2\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde\rho)$ is the pairing at a pair of elements of the cone, hence non-negative and at most one by the normalisations. The reading of that number as a probability is the programme's step and not a theorem of the algebra; the algebra supplies the positive functional and the extreme point, which is what the reading needs.
 
 ### The Functional Calculus
 
 **The spectrum is closed form because the degree is two.** For $\tilde Q=te_t+i\vec s$ put
 $$
-\lambda_\pm=t\pm\lvert\vec s\rvert ,
+\lambda_+=t+\lvert\vec s\rvert ,
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}=\frac{\tilde Q-\lambda_\mp e_t}{\lambda_+ -\lambda_-},
+\tilde\Pi_{\mathrm{id},++}=\frac{\tilde Q-\lambda_- e_t}{\lambda_+ -\lambda_-},
+,\qquad 
+\lambda_-=t-\lvert\vec s\rvert ,
+\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{\tilde Q-\lambda_+ e_t}{\lambda_+ -\lambda_-},
 $$
 the second display being a definition for $\lvert\vec s\rvert\neq0$.
 
-**Proposition.** $\tilde\Pi_{\mathrm{id},\pm}$ are Hermitian idempotents with $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$, $\tilde\Pi_{\mathrm{id},+}\bullet\tilde\Pi_{\mathrm{id},-}=0$, and $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+} + \lambda_-\tilde\Pi_{\mathrm{id},-}$. They are the rank-one idempotents
+**Proposition.** $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ are Hermitian idempotents with $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = e_t$, $\tilde\Pi_{\mathrm{id},++}\bullet\tilde\Pi_{\mathrm{id},--}=0$, and $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++} + \lambda_-\tilde\Pi_{\mathrm{id},--}$. They are the rank-one idempotents
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\Bigl(e_t\pm i\,\frac{\vec s}{\lvert\vec s\rvert}\Bigr),
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\Bigl(e_t+ i\,\frac{\vec s}{\lvert\vec s\rvert}\Bigr),
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\Bigl(e_t- i\,\frac{\vec s}{\lvert\vec s\rvert}\Bigr),
 $$
 and they are the spectral projectors of the matrix display.
 
-*Proof.* Both are polynomials in $\tilde Q$, so they commute with it and multiply as $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ by the Cayley–Hamilton identity $\tilde Q^2-2t\tilde Q+\bigl(t^2-\lvert\vec s\rvert^2\bigr)e_t=0$ of *The Jordan Structure of the Symmetric Plain Product*, §*The Peirce Theory*. The second display is the expansion of the first, and it is Hermitian because $\vec s/\lvert\vec s\rvert$ is real. Verified on one hundred elements, the largest residuals being $2.2\times10^{-16}$ for idempotency, $2.2\times10^{-16}$ for the sum against $e_t$ and $6.7\times10^{-16}$ for the resolution.
+*Proof.* Both are polynomials in $\tilde Q$, so they commute with it and multiply as $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ by the Cayley–Hamilton identity $\tilde Q^2-2t\tilde Q+\bigl(t^2-\lvert\vec s\rvert^2\bigr)e_t=0$ of *The Jordan Structure of the Symmetric Plain Product*, §*The Peirce Theory*. The second display is the expansion of the first, and it is Hermitian because $\vec s/\lvert\vec s\rvert$ is real. Verified on one hundred elements, the largest residuals being $2.2\times10^{-16}$ for idempotency, $2.2\times10^{-16}$ for the sum against $e_t$ and $6.7\times10^{-16}$ for the resolution.
 
 **Consequence (the functional calculus).** For any function $f$ defined on the two-point spectrum,
 $$
-f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+} + f(\lambda_-)\tilde\Pi_{\mathrm{id},-} ,
+f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},++} + f(\lambda_-)\tilde\Pi_{\mathrm{id},--} ,
 $$
-which is the holomorphic functional calculus of the algebra, closed because there are only two points to interpolate. Three cases carry the corpus's work. The modulus is $\lvert\tilde Q\rvert=\lvert\lambda_+\rvert\tilde\Pi_{\mathrm{id},+} + \lvert\lambda_-\rvert\tilde\Pi_{\mathrm{id},-}$, non-negative in the order, and it carries the same order-unit norm as $\tilde Q$, since $\lVert\tilde Q\rVert_u=\max(\lvert\lambda_+\rvert,\lvert\lambda_-\rvert)$ is already a spectral maximum. The sign is $\operatorname{sgn}\tilde Q=\operatorname{sgn}(\lambda_+)\tilde\Pi_{\mathrm{id},+} + \operatorname{sgn}(\lambda_-)\tilde\Pi_{\mathrm{id},-}$, a symmetry of the algebra, and the pair reconstructs the element, $\tilde Q=\lvert\tilde Q\rvert\operatorname{sgn}\tilde Q$, verified to $8.9\times10^{-16}$; the special case in which the two eigenvalues straddle zero is the one in which the sign is the reflection $\tilde\Pi_{\mathrm{id},+} - \tilde\Pi_{\mathrm{id},-}$. And the cone reads spectrally: $\tilde Q\in C$ exactly when both eigenvalues are non-negative, so $C$ is the set of elements with non-negative spectrum, which is the general statement that the cone of squares of a formally real algebra is its spectral non-negative set.
+which is the holomorphic functional calculus of the algebra, closed because there are only two points to interpolate. Three cases carry the corpus's work. The modulus is $\lvert\tilde Q\rvert=\lvert\lambda_+\rvert\tilde\Pi_{\mathrm{id},++} + \lvert\lambda_-\rvert\tilde\Pi_{\mathrm{id},--}$, non-negative in the order, and it carries the same order-unit norm as $\tilde Q$, since $\lVert\tilde Q\rVert_u=\max(\lvert\lambda_+\rvert,\lvert\lambda_-\rvert)$ is already a spectral maximum. The sign is $\operatorname{sgn}\tilde Q=\operatorname{sgn}(\lambda_+)\tilde\Pi_{\mathrm{id},++} + \operatorname{sgn}(\lambda_-)\tilde\Pi_{\mathrm{id},--}$, a symmetry of the algebra, and the pair reconstructs the element, $\tilde Q=\lvert\tilde Q\rvert\operatorname{sgn}\tilde Q$, verified to $8.9\times10^{-16}$; the special case in which the two eigenvalues straddle zero is the one in which the sign is the reflection $\tilde\Pi_{\mathrm{id},++} - \tilde\Pi_{\mathrm{id},--}$. And the cone reads spectrally: $\tilde Q\in C$ exactly when both eigenvalues are non-negative, so $C$ is the set of elements with non-negative spectrum, which is the general statement that the cone of squares of a formally real algebra is its spectral non-negative set.
 
-**The corpus's spectral theorem is this display.** *The Biquaternion Eigenvalue Decomposition* reaches the same two projectors from the Clifford grading, by way of the pure root and the normality criterion, and its Hermitian projectors $\tfrac12(1\pm\vec Z)$ are $\tilde\Pi_{\mathrm{id},\pm}$ at $\vec Z=i\vec s/\lvert\vec s\rvert$. The two derivations agree because the degree is two: a unital algebra of degree two has a spectral theorem that is an affine formula, and the Clifford machinery is doing the interpolation implicitly. What the Jordan reading adds is the converse half, that the formula belongs to the algebra and not to the display, so it survives every change of representation of the four-dimensional algebra.
+**The corpus's spectral theorem is this display.** *The Biquaternion Eigenvalue Decomposition* reaches the same two projectors from the Clifford grading, by way of the pure root and the normality criterion, and its Hermitian projectors $\tfrac12(1\pm\vec Z)$ are $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ at $\vec Z=i\vec s/\lvert\vec s\rvert$. The two derivations agree because the degree is two: a unital algebra of degree two has a spectral theorem that is an affine formula, and the Clifford machinery is doing the interpolation implicitly. What the Jordan reading adds is the converse half, that the formula belongs to the algebra and not to the display, so it survives every change of representation of the four-dimensional algebra.
 
 ### The Three Axioms
 
@@ -715,7 +721,7 @@ Completeness is automatic in dimension four. The three inequalities were also ch
 
 **The self-adjoint part is the JB-algebra of the previous section**, which is the general relation between the two classes and not a coincidence of this example.
 
-**The Euclidean norm is not a JB\*-norm.** The corpus's topological norm is $\lVert\tilde Q\rVert=\sqrt{H(\tilde Q)}$, and with it the axiom fails. At $\tilde Q=e_t+i\vec u$ with $\lvert\vec u\rvert=1$ the display has eigenvalues $2$ and $0$, so its cube is $8\tilde\Pi_{\mathrm{id}}$ at the rank-one idempotent $\tilde\Pi_{\mathrm{id}}$; then $H(\tilde Q)=2$ and $H\bigl(U_{\tilde Q}\tilde Q^{*}\bigr)=H(8\tilde\Pi_{\mathrm{id}})=32$, so $\sqrt{H\bigl(U_{\tilde Q}\tilde Q^{*}\bigr)}=4\sqrt2$ against $\bigl(\sqrt{H(\tilde Q)}\bigr)^{3}=2\sqrt2$. The axiom was also checked on one hundred random elements, failing in every case. The star is an isometry for the Euclidean norm, so that condition holds; the product inequality does not, and it fails on random pairs, the largest excess over two thousand trials being $2.7$. The Euclidean norm is the square root of a quadratic form on the coefficient space, and it is not a norm of the algebra: it lacks the spectral character that ties the norm to the cone.
+**The Euclidean norm is not a JB\*-norm.** The corpus's topological norm is $\lVert\tilde Q\rVert=\sqrt{H(\tilde Q)}$, and with it the axiom fails. At $\tilde Q=e_t+i\vec u$ with $\lvert\vec u\rvert=1$ the display has eigenvalues $2$ and $0$, so its cube is $8\tilde Q_{\mathrm{id}}$ at the rank-one idempotent $\tilde Q_{\mathrm{id}}$; then $H(\tilde Q)=2$ and $H\bigl(U_{\tilde Q}\tilde Q^{*}\bigr)=H(8\tilde Q_{\mathrm{id}})=32$, so $\sqrt{H\bigl(U_{\tilde Q}\tilde Q^{*}\bigr)}=4\sqrt2$ against $\bigl(\sqrt{H(\tilde Q)}\bigr)^{3}=2\sqrt2$. The axiom was also checked on one hundred random elements, failing in every case. The star is an isometry for the Euclidean norm, so that condition holds; the product inequality does not, and it fails on random pairs, the largest excess over two thousand trials being $2.7$. The Euclidean norm is the square root of a quadratic form on the coefficient space, and it is not a norm of the algebra: it lacks the spectral character that ties the norm to the cone.
 
 **The consequence for the corpus.** No statement of the corpus that uses $\lVert\cdot\rVert$ as the Euclidean norm is a statement about the JB-algebra, and no statement about the JB-algebra may be read in the Euclidean norm. The two norms are different objects on the same space, and the sections above use the order-unit norm while saying so.
 

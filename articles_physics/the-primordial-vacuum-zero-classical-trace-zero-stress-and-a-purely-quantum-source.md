@@ -39,11 +39,11 @@ The word is used for three different objects in this corpus, and the physics of 
 
 | sense | object | where it lives | what it is the vacuum of |
 | --- | --- | --- | --- |
-| algebraic | the minimal idempotent $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$, $\lvert\vec u\rvert=1$ | the algebra $\mathbb{B}$ | one fermionic mode |
+| algebraic | the minimal idempotent $\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$, $\lvert\vec u\rvert=1$ | the algebra $\mathbb{B}$ | one fermionic mode |
 | field-theoretic | the expectation $\langle\Xi\rangle$ | the scalar field's configuration space | the primordial scalar |
 | quantised | the Fock module vector $v_0$, with $a(\vec p)v_0=0$ | the Fock space | the quantised field |
 
-The algebraic vacuum is not the field vacuum, and the difference is not a matter of taste. The idempotent $\tilde\Pi_{\mathrm{id}}(\vec u)$ is a rank-one projector, a zero divisor on the light cone, and a pure state of one fermionic mode; it is established in [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html). It is not an element of the scalar's configuration space and it is not the value of $\Xi$. A reader who carries the idempotent into this article will look for a nonzero matrix where the answer is the zero matrix.
+The algebraic vacuum is not the field vacuum, and the difference is not a matter of taste. The idempotent $\tilde Q_{\mathrm{id}}(\vec u)$ is a rank-one projector, a zero divisor on the light cone, and a pure state of one fermionic mode; it is established in [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html). It is not an element of the scalar's configuration space and it is not the value of $\Xi$. A reader who carries the idempotent into this article will look for a nonzero matrix where the answer is the zero matrix.
 
 The axis is a unit vector and not a coordinate axis. The corpus's canonical frame writes the idempotent along $\vec e_z$, as $\tfrac12(e_t+i\vec e_z)$; that display is one point of an $S^{2}$ orbit and it breaks the symmetry under the permutations of $x,y,z$ that the rest of the algebra keeps. Nothing in the idempotent's definition distinguishes $z$: for every unit $\vec u$ the element $\tfrac12(e_t+i\vec u)$ is idempotent, and $\vec e_z$ is only the axis of the frame the conventions article happens to write. So this article writes the general $\vec u$, and reads every statement about "the" idempotent — including those in [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) — as a statement about the orbit. Pick any unit $\vec u$ and every such statement holds; none of them is a statement about $z$ in particular.
 
@@ -307,7 +307,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -338,7 +338,7 @@ The sharp difference from the broken vacuum is the classical source, not the ano
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the anti-Hermitian generator direction, $\operatorname{tr}D^{2}=12$ |
 | $b_{0}$ | the one-loop coefficient $34/3$ |
 | $\alpha_{4}$ | the primordial coupling, $0.058$ at $M_{\mathrm{VR}}$ |
-| $\tilde\Pi_{\mathrm{id}}(\vec u)$ | the algebraic one-mode vacuum, $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$; the canonical frame's $\vec e_z$ is one axis of the orbit |
+| $\tilde Q_{\mathrm{id}}(\vec u)$ | the algebraic one-mode vacuum, $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$; the canonical frame's $\vec e_z$ is one axis of the orbit |
 
 ## Further Reading
 

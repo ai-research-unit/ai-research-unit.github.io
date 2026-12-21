@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The Lanczos feedback makes the mass a number, the Einstein–Mayer promotion makes it a biquaternion operator acting from the right whose eigenvalues are the doublet's two mass-squareds, Petiau's third equation makes that mass field a dynamical field and so closes the system at the price of linearity — and the resulting quartic Hamiltonian $H=C_0\mu^{4}k^{2}$ is compared with Barut's leptonic formula, which is an empirical fit the algebra does not derive.
 
-**Symbols:** $\tilde Q_1,\tilde Q_2$ the Lanczos spin-$\frac{1}{2}$ fields, $\tilde Q_3$ the Einstein–Mayer spin-0 field; $\tilde\nabla_\Phi$ the gradient, $\Box_\Phi$ the d'Alembertian; $m=2\pi\nu_m$ the mass in inverse-length units, $\tilde m_{\mathrm{fld}}$ the mass biquaternion, $\natural$ the quaternion norm/conjugate pairing, $\tilde\Pi_{\mathrm{id}}$ a Hermitian idempotent; $G$ a $*$-unitary biquaternion; $k$ the elliptic modulus, $\mu$ the proper mass, $C_0$ a constant; $H$ the Hamiltonian; $M(N)$ Barut's mass, $M_e$ the electron mass, $2\pi\alpha_u$ the fine-structure constant, $N=0,1,2,\dots$ the lepton-chain quantum number, $M_u$ the up-quark mass.
+**Symbols:** $\tilde Q_1,\tilde Q_2$ the Lanczos spin-$\frac{1}{2}$ fields, $\tilde Q_3$ the Einstein–Mayer spin-0 field; $\tilde\nabla_\Phi$ the gradient, $\Box_\Phi$ the d'Alembertian; $m=2\pi\nu_m$ the mass in inverse-length units, $\tilde m_{\mathrm{fld}}$ the mass biquaternion, $\natural$ the quaternion norm/conjugate pairing, $\tilde Q_{\mathrm{id}}$ a Hermitian idempotent; $G$ a $*$-unitary biquaternion; $k$ the elliptic modulus, $\mu$ the proper mass, $C_0$ a constant; $H$ the Hamiltonian; $M(N)$ Barut's mass, $M_e$ the electron mass, $2\pi\alpha_u$ the fine-structure constant, $N=0,1,2,\dots$ the lepton-chain quantum number, $M_u$ the up-quark mass.
 
 ## The Load-Bearing Ideas
 
@@ -18,7 +18,7 @@ Maxwell's source-free equation is $\tilde\nabla_\Phi\tilde F=0$; Lanczos's syste
 | mass field $\tilde m_{\mathrm{fld}}$ | $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}$ | mass-squareds | reading |
 | --- | --- | --- | --- |
 | real scalar $se_t$ | $s^{2}e_t$ | $s^{2}$, $s^{2}$ | degenerate doublet |
-| Hermitian idempotent $\tilde\Pi_{\mathrm{id}}$ | $\tilde\Pi_{\mathrm{id}}$ | $1$, $0$ | split doublet |
+| Hermitian idempotent $\tilde Q_{\mathrm{id}}$ | $\tilde Q_{\mathrm{id}}$ | $1$, $0$ | split doublet |
 | singular, $\langle\tilde m_{\mathrm{fld}}\rangle_\natural=0$ | rank-deficient | $\eta$, $0$ | one massless mode |
 | general | Hermitian, positive | $m_1^{2}$, $m_2^{2}$ | a massive doublet |
 
@@ -50,7 +50,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
 

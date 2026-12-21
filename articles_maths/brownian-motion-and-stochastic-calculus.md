@@ -45,7 +45,7 @@ The theorem is the precise statement of the roughness of the Brownian path: the 
 
 ### Quadratic Variation
 
-**Definition.** For a partition $\Pi = \{0 = t_0 < t_1 < \dots < t_n = t\}$ of $[0,t]$ the **quadratic variation** of a process $X$ along $\Pi$ is $V_\Pi(X)_t = \sum_{i}(X_{t_{i+1}}-X_{t_i})^2$, and the process has finite quadratic variation if the sums converge in probability as the mesh of the partition tends to $0$.
+**Definition.** For a partition $\mathcal{P} = \{0 = t_0 < t_1 < \dots < t_n = t\}$ of $[0,t]$ the **quadratic variation** of a process $X$ along $\mathcal{P}$ is $V_\mathcal{P}(X)_t = \sum_{i}(X_{t_{i+1}}-X_{t_i})^2$, and the process has finite quadratic variation if the sums converge in probability as the mesh of the partition tends to $0$.
 
 **Theorem (quadratic variation of Brownian motion).** The quadratic variation of Brownian motion exists and equals the elapsed time:
 
@@ -55,7 +55,7 @@ $$
 
 as the mesh of the partition tends to $0$. In particular the total variation of the path is infinite a.s. on every interval.
 
-*Proof.* The expectation of the sum is $t$ and the variance is $2\sum_i(t_{i+1}-t_i)^2 \leq 2\,t\,|\Pi|$, which tends to $0$; the $L^2$ convergence follows, and the almost-sure statement from a subsequence and a Borel–Cantelli argument.
+*Proof.* The expectation of the sum is $t$ and the variance is $2\sum_i(t_{i+1}-t_i)^2 \leq 2\,t\,|\mathcal{P}|$, which tends to $0$; the $L^2$ convergence follows, and the almost-sure statement from a subsequence and a Borel–Cantelli argument.
 
 The quadratic variation is the central object of the stochastic calculus: it is the reason the Itô formula has a second-order term, the reason the stochastic integral is not the Stieltjes integral along the path, and the quantity that characterises Brownian motion among the continuous martingales by Lévy's theorem below.
 
@@ -273,7 +273,7 @@ The Itô integral is defined for simple predictable integrands by the left-endpo
 | $B_t$, $\{B_t\}_{t\ge0}$ | Standard Brownian motion in $\mathbb{R}^d$ |
 | $\mathbb{W}$ | Wiener measure on $C([0,\infty),\mathbb{R}^d)$ |
 | $\mathbb{P}^x$, $\mathbb{E}^x$ | Law and expectation of the motion started at $x$ |
-| $V_\Pi(X)_t$ | Quadratic variation along a partition; $\langle X\rangle_t$ its limit |
+| $V_\mathcal{P}(X)_t$ | Quadratic variation along a partition; $\langle X\rangle_t$ its limit |
 | $p_t(x,y)$ | Brownian transition density, the Gaussian heat kernel |
 | $P_t$, $\Delta$, $L$ | Transition semigroup $\exp(t\Delta/2)$, Laplacian, generator $\frac12\Delta$ |
 | $\int_0^tH_s\,dB_s$ | Itô integral; Itô isometry $\mathbb{E}(\int H\,dB)^2=\mathbb{E}\int H^2ds$ |

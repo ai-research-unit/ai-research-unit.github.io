@@ -17,7 +17,7 @@ so the equation $\langle\tilde{Q}\rangle_{\natural} = 0$ is exactly the equation
 
 Three threads are developed below.
 
-- **The algebraic criterion.** A nonzero biquaternion has vanishing biquaternion norm if and only if it is a zero divisor, and the zero divisors split into two families — the **nilpotents**, whose scalar part vanishes and whose square is zero, written $\tilde\Pi_{\mathrm{nil}}$ where the nilpotency is the point (§*The Nilpotent Convention* of *Special Element Conventions*), and the **idempotent multiples**, whose scalar part does not. The cone of the material sector is made of the second family, and that is the family that generates the algebra's minimal ideals.
+- **The algebraic criterion.** A nonzero biquaternion has vanishing biquaternion norm if and only if it is a zero divisor, and the zero divisors split into two families — the **nilpotents**, whose scalar part vanishes and whose square is zero, written $\tilde Q_{\mathrm{nil}}$ where the nilpotency is the point (§*The Nilpotent Convention* of *Special Element Conventions*), and the **idempotent multiples**, whose scalar part does not. The cone of the material sector is made of the second family, and that is the family that generates the algebra's minimal ideals.
 - **The cone in the remarkable subspaces.** The complex scalar line and the real-quaternion subspace are division algebras and contain no zero divisors. The two Hermitian-type subspaces $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ each contain a cone, and the $\mathbb{B}_{\Phi}$ cone is the physical light cone.
 - **The cone as the locus of propagation.** The d'Alembertian is the biquaternion norm of the gradient, $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and a four-wavevector $\tilde P_{\Phi}$ is null exactly when $\langle\tilde P_{\Phi}\rangle_{\natural} = \langle\tilde P_{\Phi},\tilde P_{\Phi}\rangle_{\natural} = 0$. For such a $\tilde P_{\Phi}$ every function of the phase $\mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = \langle\tilde P_{\Phi},\tilde{Q}\rangle_{\natural}$ solves the wave equation, so the null directions are the directions in which the algebra propagates without dispersion. The light cone is where the biquaternion norm degenerates, the wave operator factorizes, and signals travel on the same cone.
 
@@ -39,7 +39,7 @@ $$
 
 
 
-The cone carries the two zero-divisor names of the algebra, and in the potency vocabulary it is the scaled idempotent stratum together with the nilpotent one: an element with $Q_t\neq0$ is $\alpha\tilde\Pi_{\mathrm{id}}$, $\alpha=2Q_t$, and one with $Q_t=0$ is nilpotent. The two strata are separated by $Q_t$, which is the scalar part, and the apex belongs to the second. Since the form is isotropic, the algebra is split by it, and the elements of $\mathcal{Z}$ are exactly the **zero divisors**: a nonzero $\tilde{Q}$ has $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = 0$ if and only if there is a nonzero $\tilde Q_2$ with $\tilde{Q}\tilde Q_2 = 0$ (or with $\tilde Q_2\tilde{Q} = 0$).
+The cone carries the two zero-divisor names of the algebra, and in the potency vocabulary it is the scaled idempotent stratum together with the nilpotent one: an element with $Q_t\neq0$ is $\alpha\tilde Q_{\mathrm{id}}$, $\alpha=2Q_t$, and one with $Q_t=0$ is nilpotent. The two strata are separated by $Q_t$, which is the scalar part, and the apex belongs to the second. Since the form is isotropic, the algebra is split by it, and the elements of $\mathcal{Z}$ are exactly the **zero divisors**: a nonzero $\tilde{Q}$ has $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = 0$ if and only if there is a nonzero $\tilde Q_2$ with $\tilde{Q}\tilde Q_2 = 0$ (or with $\tilde Q_2\tilde{Q} = 0$).
 
 On the **real material slice**, writing $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ with $(r'_t,r_x,r_y,r_z)\in\mathbb{R}^4$, the form becomes
 
@@ -90,24 +90,24 @@ using $e_t^2 = e_t$, the cross term $2\vec w$, and $\vec w^2 = +e_t$. Hence a no
 $$
 \boxed{\; \tilde{Q}^2 = 2Q_t\,\tilde{Q} \;}
 \qquad\Longleftrightarrow\qquad
-\tilde\Pi_{\mathrm{id}} := \frac{\tilde{Q}}{2Q_t}\ \text{ is idempotent, }\ \tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}},\quad \tilde\Pi_{\mathrm{id}}\neq 0 .
+\tilde Q_{\mathrm{id}} := \frac{\tilde{Q}}{2Q_t}\ \text{ is idempotent, }\ \tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}},\quad \tilde Q_{\mathrm{id}}\neq 0 .
 $$
 
 The nonzero complex multiples of idempotents are therefore exactly the non-pure zero divisors. The standard idempotent is
 
 $$
-\tilde\Pi_{\mathrm{id}}(\vec u) = \tfrac12\left(e_t + i\vec u\right),
+\tilde Q_{\mathrm{id}}(\vec u) = \tfrac12\left(e_t + i\vec u\right),
 \qquad
 \vec u = u_x\vec e_x + u_y\vec e_y + u_z\vec e_z,\quad \vec u\cdot\vec u = 1 ,
 $$
 
-for which $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural} = \tfrac14(1 - (i\vec u)^2) = \tfrac14(1 - \vec u\cdot\vec u) = 0$ and $\tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}$, using $(i\vec u)^2 = +\vec u\cdot\vec u$ and $\vec u\cdot\vec u=1$. The verification is one line in explicit quaternion arithmetic:
+for which $\langle\tilde Q_{\mathrm{id}}\rangle_{\natural} = \tfrac14(1 - (i\vec u)^2) = \tfrac14(1 - \vec u\cdot\vec u) = 0$ and $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$, using $(i\vec u)^2 = +\vec u\cdot\vec u$ and $\vec u\cdot\vec u=1$. The verification is one line in explicit quaternion arithmetic:
 
 $$
-\tilde\Pi_{\mathrm{id}}^2 = \tfrac14\left(e_t + 2i\vec u + (i\vec u)^2\right)
+\tilde Q_{\mathrm{id}}^2 = \tfrac14\left(e_t + 2i\vec u + (i\vec u)^2\right)
 = \tfrac14\left(e_t + 2i\vec u - \vec u\vec u\right)
 = \tfrac14\left(e_t + 2i\vec u + e_t\right)
-= \tilde\Pi_{\mathrm{id}} .
+= \tilde Q_{\mathrm{id}} .
 $$
 
 The two families are disjoint, because the vanishing of the scalar part is what separates them, and they exhaust the zero divisors. The set $\mathcal{Z}$ is the union of the nilpotent cone and the cone of idempotent multiples — a single complex cone of complex dimension three, stratified by the vanishing of $Q_t$.
@@ -145,9 +145,9 @@ $$
 The vanishing locus is the light cone of Minkowski space. For a nonzero null element with $r'_t\neq 0$, writing $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z = r'_t\vec u_x$ with $\vec u_x$ a real unit vector gives
 
 $$
-\tilde R_\Phi = i r'_t\left(e_t - i\vec u_x\right) = 2i r'_t\,\tilde\Pi_{\mathrm{id}}(-\vec u_x),
+\tilde R_\Phi = i r'_t\left(e_t - i\vec u_x\right) = 2i r'_t\,\tilde Q_{\mathrm{id}}(-\vec u_x),
 \qquad
-\tilde\Pi_{\mathrm{id}}(-\vec u_x) = \tfrac12\left(e_t - i\vec u_x\right),
+\tilde Q_{\mathrm{id}}(-\vec u_x) = \tfrac12\left(e_t - i\vec u_x\right),
 $$
 
 so every future (or past) null point of the real material slice is a real multiple of an idempotent: the material cone is the non-pure family, realized over the reals. The apex $\tilde R_\Phi = 0$ is excluded from $\mathcal{Z}$ by the definition, since it is not a zero divisor. The real pure case would require $\langle r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\rangle_{\natural} =r_x^2+r_y^2+r_z^2 = 0$ with $(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\neq 0$ and real, which is impossible; the nilpotent family on the material cone therefore needs complex spatial components, and the real cone is entirely of the idempotent type.
@@ -199,7 +199,7 @@ $$
 \langle\tilde P_{\Phi}\rangle_{\natural} = 0 .
 $$
 
-A four-wavevector supports a dispersionless wave precisely when it is null, and the null condition is the zero-divisor condition: $\tilde P_{\Phi}\in\mathcal{Z}$. The wave is null because $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ reads $\omega = |2\pi\vec\nu_\Phi|$, and it is the biquaternion norm of the wavevector, not a separate postulate, that fixes the propagation speed at one. Equivalently, the lightlike $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ with $\omega = |2\pi\vec\nu_\Phi|$ has the form $i\omega(e_t - i\vec u_\Phi) = 2i\omega\,\tilde\Pi_{\mathrm{id}}(-\vec u_\Phi)$, an idempotent multiple, so the null wavevectors are exactly the non-pure zero divisors of the material sector, in parallel with the null positions of the previous section.
+A four-wavevector supports a dispersionless wave precisely when it is null, and the null condition is the zero-divisor condition: $\tilde P_{\Phi}\in\mathcal{Z}$. The wave is null because $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ reads $\omega = |2\pi\vec\nu_\Phi|$, and it is the biquaternion norm of the wavevector, not a separate postulate, that fixes the propagation speed at one. Equivalently, the lightlike $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ with $\omega = |2\pi\vec\nu_\Phi|$ has the form $i\omega(e_t - i\vec u_\Phi) = 2i\omega\,\tilde Q_{\mathrm{id}}(-\vec u_\Phi)$, an idempotent multiple, so the null wavevectors are exactly the non-pure zero divisors of the material sector, in parallel with the null positions of the previous section.
 
 A superposition of three such modes checks the cancellation explicitly. Let
 $$
@@ -293,7 +293,7 @@ The conventions of the construction are those of the following companion article
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null generator of the cone, and the projection read is the side of the cone. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm; the generator through $\vec u_{\mathrm r}$ is the ray $\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},-}$ and the opposite generator is $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},+}$, so the side of the cone read below is the choice of ray. The identity of the two rays with the two projectors is the multiplication by $i$ written above.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null generator of the cone, and the projection read is the side of the cone. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the generator through $\vec u_{\mathrm r}$ is the ray $\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$ and the opposite generator is $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}$, so the side of the cone read below is the choice of ray. The identity of the two rays with the two projectors is the multiplication by $i$ written above.
 
 ### The Oriented Orthonormal Basis
 
@@ -303,7 +303,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -331,7 +331,7 @@ $$
 \langle\tilde R_\Phi\rangle_{\natural} = -{r'_{t}}^2 +r_x^2+r_y^2+r_z^2 ,
 $$
 
-so $\mathcal{Z}$ meets the material sector exactly in the light cone $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = |r'_t|$, and every nonzero real null point is a real multiple of an idempotent $\tilde\Pi_{\mathrm{id}}(-\vec u_x) = \tfrac12(e_t - i\vec u_x)$. The division subalgebras $\mathbb{B}_{C}$ and $\mathbb{B}_{H}$ contain no zero divisors; the cones in the two Hermitian-type sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the two real faces of $\mathcal{Z}$, of which the material one is the physical light cone.
+so $\mathcal{Z}$ meets the material sector exactly in the light cone $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = |r'_t|$, and every nonzero real null point is a real multiple of an idempotent $\tilde Q_{\mathrm{id}}(-\vec u_x) = \tfrac12(e_t - i\vec u_x)$. The division subalgebras $\mathbb{B}_{C}$ and $\mathbb{B}_{H}$ contain no zero divisors; the cones in the two Hermitian-type sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the two real faces of $\mathcal{Z}$, of which the material one is the physical light cone.
 
 The cone is also the locus of propagation. Because $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is the biquaternion norm of the gradient, a four-wavevector $\tilde P_{\Phi}$ satisfies $\Box_\Phi f(\mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural})) = \langle\tilde P_{\Phi}\rangle_{\natural}\frac{d^2f}{ds^2}$ for every smooth $f$; the wave equation holds for every such phase precisely when $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$, which is $\omega = |2\pi\vec\nu_\Phi|$ and the zero-divisor condition on $\tilde P_{\Phi}$. The cone is invariant under rotor conjugation because the biquaternion norm is multiplicative, and its three physical guises — the massless shell in momentum space, the null field in field space, and the dispersionless wavevector in wave space — are one algebraic locus.
 
@@ -349,7 +349,7 @@ The light cone is the set on which elements of the biquaternion algebra cease to
 | $\mathbb{B}_{C}, \mathbb{B}_{H}$ | Division subalgebras: complex scalar line (centre); real quaternions |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate, $\mathbb{B}_{\Phi}$ |
 | $\langle\tilde{Q}\rangle_{\natural} = -{r'_{t}}^2 +r_x^2+r_y^2+r_z^2$ | Interval; zero set is the light cone |
-| $\tilde\Pi_{\mathrm{id}}(\vec u) = \tfrac12(e_t + i\vec u)$ | Idempotent; $N=0$, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ |
+| $\tilde Q_{\mathrm{id}}(\vec u) = \tfrac12(e_t + i\vec u)$ | Idempotent; $N=0$, $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ |
 | $\tilde{Q}^2 = 2Q_t\tilde{Q}$ | Non-pure zero-divisor identity |
 | $\tilde\nabla_\Phi, (\tilde\nabla_\Phi)^{\natural}$, $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | Gradient, conjugate gradient, d'Alembertian |
 | $\tilde P_{\Phi} = i\omega e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, $\mathbb{B}_{\Phi}$ |

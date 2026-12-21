@@ -29,7 +29,7 @@ and the middle two terms are of different kinds even though they look alike: the
 | transport | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\partial_{t'}\mathcal Q\,u_{\imath})$ | the quantity's rate carried by the flow; at the matrix rung the commutator |
 | product rule | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\,\partial_{t'}u_{\imath})$ | the flow's own variation times the quantity; at the matrix rung $\Omega_{kl}\partial_{\imath}q_{kl}$ |
 
-The acceleration term is the only one that makes the equation second order, so a term that is not second order in the quantity is not the acceleration. The transport term is genuinely dynamical: it vanishes when the quantity's rate is uniform in space but not when the flow is uniform, because the flow's *carrying* is what it records — and at the matrix rung it is the commutator $[\Omega,\Pi]$, the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian, the flow carrying the momentum and rotating it as it carries. The product-rule term is named by its origin rather than its appearance: its size is set by how fast the flow's own derivative changes, multiplied by the quantity; where that derivative is uniform the term is a total derivative and integrates away, and where it is not the term is nonzero and carries no dynamical information about $\mathcal Q$ at all. The two derivatives that matter are the partial $\partial_{t'}$ (at fixed position) and the material derivative $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ (along the flow); the convective term $\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ is their difference, and it is where the second kind of term is born.
+The acceleration term is the only one that makes the equation second order, so a term that is not second order in the quantity is not the acceleration. The transport term is genuinely dynamical: it vanishes when the quantity's rate is uniform in space but not when the flow is uniform, because the flow's *carrying* is what it records — and at the matrix rung it is the commutator $[\Omega,\mathsf{P}]$, the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian, the flow carrying the momentum and rotating it as it carries. The product-rule term is named by its origin rather than its appearance: its size is set by how fast the flow's own derivative changes, multiplied by the quantity; where that derivative is uniform the term is a total derivative and integrates away, and where it is not the term is nonzero and carries no dynamical information about $\mathcal Q$ at all. The two derivatives that matter are the partial $\partial_{t'}$ (at fixed position) and the material derivative $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ (along the flow); the convective term $\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ is their difference, and it is where the second kind of term is born.
 
 ### 2. Three tests, and only three
 
@@ -46,19 +46,19 @@ The natural fourth test — gauge invariance — does not discriminate, and the 
 The corpus's sharpest case is the matrix rung, with the balance
 
 $$
-\partial_{\jmath}\Pi_{\imath,kl}+[\Omega_{\jmath},\Pi_{\imath}]_{kl}+\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}=-[U_{\mathrm{frm}}D_{\jmath}D_{\imath}\Xi\,U_{\mathrm{frm}}^{\dagger}]_{kl},
+\partial_{\jmath}\mathsf{P}_{\imath,kl}+[\Omega_{\jmath},\mathsf{P}_{\imath}]_{kl}+\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}=-[U_{\mathrm{frm}}D_{\jmath}D_{\imath}\Xi\,U_{\mathrm{frm}}^{\dagger}]_{kl},
 $$
 
-where $\Pi$ (the pair momentum $M_{kl}$ in the notation of the conventions) is carried, $\Omega_{\imath,kl}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ is the internal velocity, and $q_{kl}$ is the inertia:
+where $\mathsf{P}$ (the pair momentum $M_{kl}$ in the notation of the conventions) is carried, $\Omega_{\imath,kl}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ is the internal velocity, and $q_{kl}$ is the inertia:
 
 | the term | its kind | the test it passes |
 |---|---|---|
-| $\partial_{\jmath}\Pi_{\imath,kl}$ | acceleration | second order in the pair momentum; survives uniform inertia and uniform flow |
-| $[\Omega_{\jmath},\Pi_{\imath}]_{kl}$ | transport | first order; survives uniform flow; vanishes when the momentum commutes with the connection |
+| $\partial_{\jmath}\mathsf{P}_{\imath,kl}$ | acceleration | second order in the pair momentum; survives uniform inertia and uniform flow |
+| $[\Omega_{\jmath},\mathsf{P}_{\imath}]_{kl}$ | transport | first order; survives uniform flow; vanishes when the momentum commutes with the connection |
 | $\Omega_{\jmath,kl}\partial_{\imath}q_{kl}$ | product rule | vanishes at uniform inertia |
 | $-[U_{\mathrm{frm}}D_{\jmath}D_{\imath}\Xi U_{\mathrm{frm}}^{\dagger}]_{kl}$ | force | vanishes when the field's second covariant derivative vanishes |
 
-The correspondence is exact — the three kinds at the matrix rung are the three kinds of the scalar law under $\mathcal Q\to\Pi$, $u\to\Omega$, $\partial\to D$ — so the classification is not a scalar-only device. The commutator is the general form of the transport: in an abelian chart it vanishes and the transport reduces to the scalar $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})$, so the scalar case is its abelian limit. The force term is the only one built from the field rather than from the pair: it vanishes when the field is covariantly constant, it carries the field's curvature, and setting the field flat leaves the other three terms and removes it.
+The correspondence is exact — the three kinds at the matrix rung are the three kinds of the scalar law under $\mathcal Q\to\mathsf{P}$, $u\to\Omega$, $\partial\to D$ — so the classification is not a scalar-only device. The commutator is the general form of the transport: in an abelian chart it vanishes and the transport reduces to the scalar $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})$, so the scalar case is its abelian limit. The force term is the only one built from the field rather than from the pair: it vanishes when the field is covariantly constant, it carries the field's curvature, and setting the field flat leaves the other three terms and removes it.
 
 ### 4. The corpus's error, and why it looked right
 

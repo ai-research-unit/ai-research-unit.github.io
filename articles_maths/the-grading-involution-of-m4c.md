@@ -85,15 +85,15 @@ Relative to the decomposition $\mathbb{C}^4=\mathbb{C}^2_+\oplus\mathbb{C}^2_-$,
 
 $$
 A=\begin{pmatrix}
-A_{\mathrm{id},+}&A_{\mathrm{nil},+}\\
-A_{\mathrm{nil},-}&A_{\mathrm{id},-}
+A_{++}&A_{+-}\\
+A_{-+}&A_{--}
 \end{pmatrix},
 \qquad
-A_{\mathrm{id},+}\in M_2(\mathbb{C}),\quad
-A_{\mathrm{id},-}\in M_2(\mathbb{C}),
+A_{++}\in M_2(\mathbb{C}),\quad
+A_{--}\in M_2(\mathbb{C}),
 $$
 
-with $A_{\mathrm{nil},+}:\mathbb{C}^2_-\to\mathbb{C}^2_+$ and $A_{\mathrm{nil},-}:\mathbb{C}^2_+\to\mathbb{C}^2_-$. Define the four **graded corners**
+with $A_{+-}:\mathbb{C}^2_-\to\mathbb{C}^2_+$ and $A_{-+}:\mathbb{C}^2_+\to\mathbb{C}^2_-$. Define the four **graded corners**
 
 $$
 \mathcal{A}=P_+M_4P_+,\qquad
@@ -159,16 +159,16 @@ is the **mass block**. It is four-dimensional, and its elements are the maps fro
 **The traces.** The trace of $A$ is the sum of the traces of the diagonal blocks:
 
 $$
-\operatorname{tr}A=\operatorname{tr}A_{\mathrm{id},+}+\operatorname{tr}A_{\mathrm{id},-}.
+\operatorname{tr}A=\operatorname{tr}A_{++}+\operatorname{tr}A_{--}.
 $$
 
 The off-diagonal blocks are traceless as blocks: they contribute nothing to the trace. The determinant is the determinant of the full $4\times4$ block matrix; on an invertible $A$ the Schur complement formula gives
 
 $$
-\det A=\det(A_{\mathrm{id},+}-A_{\mathrm{nil},+}A_{\mathrm{id},-}^{-1}A_{\mathrm{nil},-})\det A_{\mathrm{id},-}.
+\det A=\det(A_{++}-A_{+-}A_{--}^{-1}A_{-+})\det A_{--}.
 $$
 
-The formula shows that the mass block enters the determinant through the combination $A_{\mathrm{nil},+}A_{\mathrm{id},-}^{-1}A_{\mathrm{nil},-}$.
+The formula shows that the mass block enters the determinant through the combination $A_{+-}A_{--}^{-1}A_{-+}$.
 
 ## The Even and Odd Parts
 
@@ -207,12 +207,12 @@ $$
 **Proof.** Write $X$ in block form. The condition $\Gamma X=X\Gamma$ with $\Gamma=\operatorname{diag}(I_2,-I_2)$ reads
 
 $$
-\begin{pmatrix}X_{\mathrm{id},+}&-X_{\mathrm{nil},+}\\-X_{\mathrm{nil},-}&X_{\mathrm{id},-}\end{pmatrix}
+\begin{pmatrix}X_{++}&-X_{+-}\\-X_{-+}&X_{--}\end{pmatrix}
 =
-\begin{pmatrix}X_{\mathrm{id},+}&X_{\mathrm{nil},+}\\X_{\mathrm{nil},-}&X_{\mathrm{id},-}\end{pmatrix},
+\begin{pmatrix}X_{++}&X_{+-}\\X_{-+}&X_{--}\end{pmatrix},
 $$
 
-so $X_{\mathrm{nil},+}=X_{\mathrm{nil},-}=0$. The condition $\Gamma X=-X\Gamma$ gives $X_{\mathrm{id},+}=X_{\mathrm{id},-}=0$.
+so $X_{+-}=X_{-+}=0$. The condition $\Gamma X=-X\Gamma$ gives $X_{++}=X_{--}=0$.
 
 **The relation to the $\mathbb{Z}/4$ grading.** Recall
 

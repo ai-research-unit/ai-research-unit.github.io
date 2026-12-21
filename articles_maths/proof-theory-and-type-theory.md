@@ -75,7 +75,7 @@ A second formulation, more symmetric than natural deduction, is Gentzen's **sequ
 **Definition.** A **sequent** is an expression $\Gamma \vdash \Delta$ in which $\Gamma$ and $\Delta$ are finite multisets of formulas. Its intended meaning is that the conjunction of $\Gamma$ implies the disjunction of $\Delta$. The **sequent calculus LK** has the following rules, in addition to the **initial sequents** $\digamma_{\mathrm{fml}} \vdash \digamma_{\mathrm{fml}}$ and $\bot \vdash$.
 
 $$
-\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Pi \vdash \Lambda}{\Gamma, \Pi \vdash \Delta, \Lambda} \ \text{cut}
+\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Theta \vdash \Lambda}{\Gamma, \Theta \vdash \Delta, \Lambda} \ \text{cut}
 \qquad
 \frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \Gamma \vdash \Delta, \digamma_{\mathrm{fml}}}{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \wedge \digamma_{\mathrm{fml}}} \wedge R
 \qquad
@@ -85,7 +85,7 @@ $$
 $$
 \frac{\digamma_{\mathrm{fml}}, \Gamma \vdash \Delta, \digamma_{\mathrm{fml}}}{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \to \digamma_{\mathrm{fml}}} \to R
 \qquad
-\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Pi \vdash \Lambda}{\digamma_{\mathrm{fml}} \to \digamma_{\mathrm{fml}}, \Gamma, \Pi \vdash \Delta, \Lambda} \to L
+\frac{\Gamma \vdash \Delta, \digamma_{\mathrm{fml}} \qquad \digamma_{\mathrm{fml}}, \Theta \vdash \Lambda}{\digamma_{\mathrm{fml}} \to \digamma_{\mathrm{fml}}, \Gamma, \Theta \vdash \Delta, \Lambda} \to L
 $$
 
 $$
@@ -214,7 +214,7 @@ The correspondence is a dictionary in which formulas are types, derivations are 
 | $\digamma_{\mathrm{fml}} \vee \digamma_{\mathrm{fml}}$ | Sum type $A + B$ |
 | $\bot$ | Empty type $\mathbf{0}$ |
 | $\top$ | Unit type $\mathbf{1}$ |
-| $\forall x\,\digamma_{\mathrm{fml}}$ | Dependent function type $\Pi x : A.\,B(x)$ |
+| $\forall x\,\digamma_{\mathrm{fml}}$ | Dependent function type $\Theta x : A.\,B(x)$ |
 | $\exists x\,\digamma_{\mathrm{fml}}$ | Dependent sum type $\Sigma x : A.\,B(x)$ |
 
 **Theorem (Curry–Howard, for implication).** The derivations of the implicational fragment of intuitionistic propositional logic from assumptions $\digamma_{\mathrm{fml},1},\ldots,\digamma_{\mathrm{fml},n}$ correspond exactly to the terms of the simply typed lambda calculus in context $x_1 : \digamma_{\mathrm{fml},1}, \ldots, x_n : \digamma_{\mathrm{fml},n}$, with
@@ -253,9 +253,9 @@ $$
 
 and the corresponding $\beta$-reduction $(\Lambda X.M)B \to M[X:=B]$. System F is strongly normalising and its definable functions on the Church numerals are exactly the ones provably total in **second-order arithmetic**, which is the proof-theoretic strength of the system. The impredicativity of $\forall X$ is what gives it that strength: a type may be quantified over all types, including itself.
 
-**Definition.** A **dependent type theory** adds types depending on terms. If $A$ is a type and $B(x)$ a type for $x : A$, then $\Pi x : A.\,B(x)$ is the type of functions taking $x$ to a term of $B(x)$, and $\Sigma x : A.\,B(x)$ is the type of pairs $(a,b)$ with $a : A$ and $b : B(a)$. The **lambda cube** arranges the systems obtained by allowing, independently, terms to depend on types ($\lambda_\to$ and its extension to polymorphism), types to depend on types (type operators) and types to depend on terms (dependency); its eight vertices include $\lambda_\to$, System F, and the **calculus of constructions**, the type theory of the Coq proof assistant.
+**Definition.** A **dependent type theory** adds types depending on terms. If $A$ is a type and $B(x)$ a type for $x : A$, then $\Theta x : A.\,B(x)$ is the type of functions taking $x$ to a term of $B(x)$, and $\Sigma x : A.\,B(x)$ is the type of pairs $(a,b)$ with $a : A$ and $b : B(a)$. The **lambda cube** arranges the systems obtained by allowing, independently, terms to depend on types ($\lambda_\to$ and its extension to polymorphism), types to depend on types (type operators) and types to depend on terms (dependency); its eight vertices include $\lambda_\to$, System F, and the **calculus of constructions**, the type theory of the Coq proof assistant.
 
-**Definition.** **Martin-Löf type theory** is a dependent type theory with $\Pi$, $\Sigma$, a type of natural numbers, and **identity types** $\mathrm{Id}_A(a,b)$, whose elements are witnesses that $a$ and $b$ are equal. Its **propositions-as-types** reading strengthens the Curry–Howard correspondence: a proposition is a type, a proof is an element, and the equality of two proofs is itself a type. The identity types are the origin of **homotopy type theory**, in which a type is read as a space and its identity types as path spaces; that reading requires the topological language of Part II and is not developed here.
+**Definition.** **Martin-Löf type theory** is a dependent type theory with $\Theta$, $\Sigma$, a type of natural numbers, and **identity types** $\mathrm{Id}_A(a,b)$, whose elements are witnesses that $a$ and $b$ are equal. Its **propositions-as-types** reading strengthens the Curry–Howard correspondence: a proposition is a type, a proof is an element, and the equality of two proofs is itself a type. The identity types are the origin of **homotopy type theory**, in which a type is read as a space and its identity types as path spaces; that reading requires the topological language of Part II and is not developed here.
 
 **Remark.** The correspondence between proofs and terms means that a **proof assistant** is a type checker: a formal proof is a term whose type is the theorem, and the correctness of the proof is the correctness of the typing derivation. The strong normalisation of the underlying type theory is what guarantees that a checked proof cannot be circular, and the impossibility of typing the fixed-point combinator is what forbids a proof from referring to itself. The corpus returns to these systems, where the categorical semantics of the typed calculi — the interpretation of types as objects and terms as morphisms — is available.
 
@@ -286,7 +286,7 @@ The Curry–Howard correspondence identifies propositions with types, derivation
 | $\bar n$ | Church numeral |
 | $Y$, $\Omega$ | Fixed-point combinator; the looping term $(\lambda x.xx)(\lambda x.xx)$ |
 | $A \to B$, $A \times B$, $A + B$ | Function, product and sum types |
-| $\Pi x : A.\,B(x)$, $\Sigma x : A.\,B(x)$ | Dependent function and sum types |
+| $\Theta x : A.\,B(x)$, $\Sigma x : A.\,B(x)$ | Dependent function and sum types |
 | $\mathrm{Id}_A(a,b)$ | Identity type |
 | $\lambda_\to$, System F | Simply typed and polymorphic lambda calculus |
 | $\varepsilon_0$ | Proof-theoretic ordinal of arithmetic |

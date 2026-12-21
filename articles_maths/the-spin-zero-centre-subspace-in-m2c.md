@@ -82,7 +82,7 @@ of real dimension one: the imaginary scalar line. This is the only overlap the c
 
 **The corners.** For a rank-one projection $P$ the four corners $PM_2P$, $PM_2P_{\perp}$, $P_{\perp}M_2P$, $P_{\perp}M_2P_{\perp}$ each have complex dimension one, hence real dimension two.
 
-**The difference.** A corner is a space of products $\Pi X\Pi'$, and the centre is a space of fixed points. A corner contains elements with non-central products; every element of the centre has a central product. The dimensions agree, and the constructions do not: the algebra has eight real dimensions and the two rules cut it differently.
+**The difference.** A corner is a space of products $Q_{\mathrm{id}}XQ_{\mathrm{id}}'$, and the centre is a space of fixed points. A corner contains elements with non-central products; every element of the centre has a central product. The dimensions agree, and the constructions do not: the algebra has eight real dimensions and the two rules cut it differently.
 
 ## Worked Example
 

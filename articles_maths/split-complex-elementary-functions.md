@@ -21,17 +21,17 @@ The spectral data are those of *Eigenvalue Decomposition and Eigenbasis of a Spl
 | Quantity | Value |
 |---|---|
 | Spectrum | $\sigma(Q)=\{\lambda_+,\lambda_-\}$ |
-| Eigenvalues | $\lambda_+=q+q'=Q_{\mathrm{id},+}$, $\lambda_-=q-q'=Q_{\mathrm{id},-}$ |
-| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm j)$, primitive, orthogonal, complete, central |
-| Eigenvalue decomposition | $Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
+| Eigenvalues | $\lambda_+=q+q'=Q_+$, $\lambda_-=q-q'=Q_-$ |
+| Eigenprojections | $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$, primitive, orthogonal, complete, central |
+| Eigenvalue decomposition | $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ |
 | Characteristic polynomial | $p_Q(X)=(X-\lambda_+)(X-\lambda_-)$ |
 | Distinctness | $\lambda_+\neq\lambda_-$ exactly when $q'\neq0$ |
 | Norm | $\langle Q\rangle_{*}=q^2-q'{}^2=\lambda_+\lambda_-$ |
 | Unit criterion | $Q$ is invertible exactly when $\lambda_+\lambda_-\neq0$ |
-| Polynomial calculus | $f(Q)=f(\lambda_+)\Pi_++f(\lambda_-)\Pi_-$ for every polynomial $f$ |
+| Polynomial calculus | $f(Q)=f(\lambda_+)\Pi_{\mathrm{id},++}+f(\lambda_-)\Pi_{\mathrm{id},--}$ for every polynomial $f$ |
 | Lattice | trivial, $\ker\exp=\{0\}$: the exponential is injective |
 
-The idempotent coordinates and the eigenvalues are the same two numbers; this article writes $\lambda_\pm$ whenever the number is read as a value at an idempotent. The pair $(\Pi_+,\Pi_-)$ is the only nontrivial pair of complementary orthogonal idempotents, and both members are primitive and central because the algebra is commutative.
+The idempotent coordinates and the eigenvalues are the same two numbers; this article writes $\lambda_\pm$ whenever the number is read as a value at an idempotent. The pair $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$ is the only nontrivial pair of complementary orthogonal idempotents, and both members are primitive and central because the algebra is commutative.
 
 ### The Regimes
 
@@ -52,18 +52,18 @@ Every elementary function of this article, and every higher special function of 
 **Theorem (Idempotent Principle).** Let $\digamma_{\mathrm{fun}}(x)=\sum_{n\geq0}c_nx^n$ be a real power series with radius of convergence $\rho$, and let $Q\in\mathbb{C}_{\mathrm{spl}}$ have eigenvalues $\lambda_\pm$ with $\lvert\lambda_\pm\rvert<\rho$. Then the series $\sum c_nQ^n$ converges and
 
 $$
-\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-.
+\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}.
 $$
 
 For a function defined by an integral, an inverse or another real formula, the same display is the definition of its split-complex extension: the formula is applied to the two eigenvalues, and the value is defined exactly when the real formula is defined at both $\lambda_\pm$.
 
-**Proof.** *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*Powers, Polynomial Calculus, and the Group of Invertibles*, gives $Q^n=\lambda_+^n\Pi_++\lambda_-^n\Pi_-$ for every $n\geq0$, with $\Pi_\pm$ orthogonal idempotents and $\Pi_++\Pi_-=1$. Summing termwise,
+**Proof.** *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*Powers, Polynomial Calculus, and the Group of Invertibles*, gives $Q^n=\lambda_+^n\Pi_{\mathrm{id},++}+\lambda_-^n\Pi_{\mathrm{id},--}$ for every $n\geq0$, with $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ orthogonal idempotents and $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$. Summing termwise,
 
 $$
 \sum_{n\geq0}c_nQ^n
-=\sum_{n\geq0}c_n\bigl(\lambda_+^n\Pi_++\lambda_-^n\Pi_-\bigr)
-=\Bigl(\sum_{n\geq0}c_n\lambda_+^n\Bigr)\Pi_+
-+\Bigl(\sum_{n\geq0}c_n\lambda_-^n\Bigr)\Pi_-,
+=\sum_{n\geq0}c_n\bigl(\lambda_+^n\Pi_{\mathrm{id},++}+\lambda_-^n\Pi_{\mathrm{id},--}\bigr)
+=\Bigl(\sum_{n\geq0}c_n\lambda_+^n\Bigr)\Pi_{\mathrm{id},++}
++\Bigl(\sum_{n\geq0}c_n\lambda_-^n\Bigr)\Pi_{\mathrm{id},--},
 $$
 
 and the rearrangement is legitimate because the series converges absolutely in each component. This proves the first statement; the second is the definition of the componentwise extension.
@@ -91,7 +91,7 @@ $$
 By the Idempotent Principle applied to the exponential series,
 
 $$
-\boxed{\exp(Q)=\exp(\lambda_+)\Pi_++\exp(\lambda_-)\Pi_-
+\boxed{\exp(Q)=\exp(\lambda_+)\Pi_{\mathrm{id},++}+\exp(\lambda_-)\Pi_{\mathrm{id},--}
 =\exp(q)\bigl(\cosh q'+j\sinh q'\bigr)}.
 $$
 
@@ -181,7 +181,7 @@ $$
 and in the idempotent basis it is the single line
 
 $$
-\log Q=\log(\lambda_+)\Pi_++\log(\lambda_-)\Pi_-.
+\log Q=\log(\lambda_+)\Pi_{\mathrm{id},++}+\log(\lambda_-)\Pi_{\mathrm{id},--}.
 $$
 
 ### The Coordinates of a Logarithm
@@ -237,7 +237,7 @@ whenever both sides are defined, because both sides have the same exponential, $
 On this algebra the principal logarithm is the logarithm: the exponential is injective, so a point of $F$ has exactly one logarithm and no branch is selected. The principal value is the formula of §*The Eigenvalue Formula*,
 
 $$
-\log Q=\log(\lambda_+)\Pi_++\log(\lambda_-)\Pi_-,
+\log Q=\log(\lambda_+)\Pi_{\mathrm{id},++}+\log(\lambda_-)\Pi_{\mathrm{id},--},
 $$
 
 with the ordinary real logarithm at each positive eigenvalue. It is real-analytic on $F$ and tends to $-\infty$ on the boundary. There is no cut to choose, because the boundary is the null cone and no point of $F$ lies on it; this is the sharpest difference from the reduced biquaternion and biquaternion cases, where the logarithm has a branch lattice and cut walls.
@@ -290,10 +290,10 @@ $$
 
 The global inverse is $\log$, so this holds on the future cone.
 
-**Idempotent check.** Since $\log Q=\log(\lambda_+)\Pi_++\log(\lambda_-)\Pi_-$ and differentiation is componentwise,
+**Idempotent check.** Since $\log Q=\log(\lambda_+)\Pi_{\mathrm{id},++}+\log(\lambda_-)\Pi_{\mathrm{id},--}$ and differentiation is componentwise,
 
 $$
-\frac{d}{dQ}\log Q=\frac{1}{\lambda_+}\Pi_++\frac{1}{\lambda_-}\Pi_-=\frac{1}{Q}.
+\frac{d}{dQ}\log Q=\frac{1}{\lambda_+}\Pi_{\mathrm{id},++}+\frac{1}{\lambda_-}\Pi_{\mathrm{id},--}=\frac{1}{Q}.
 $$
 
 The last equality is the inverse formula of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*Powers, Polynomial Calculus, and the Group of Invertibles*. Both eigenvalues are positive on the future cone, so no exceptional point occurs inside the domain.
@@ -302,7 +302,7 @@ The last equality is the inverse formula of *Eigenvalue Decomposition and Eigenb
 
 | Case | A logarithm | Principal logarithm | Fibre |
 |---|---|---|---|
-| Future cone, $q>\lvert q'\rvert$ | $\log\lambda_+\Pi_++\log\lambda_-\Pi_-$, unique | the same | one point |
+| Future cone, $q>\lvert q'\rvert$ | $\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$, unique | the same | one point |
 | Past cone, $q<-\lvert q'\rvert$ | none | none | empty |
 | Spacelike wedges, $\lvert q'\rvert>\lvert q\rvert$ | none | none | empty |
 | Null cone, $q=\pm q'$ | none | none | empty |
@@ -320,7 +320,7 @@ $$
 This is single-valued, because $\log Q$ is unique. In the eigenvalue coordinates it is
 
 $$
-Q^P=\lambda_+^P\Pi_++\lambda_-^P\Pi_-,
+Q^P=\lambda_+^P\Pi_{\mathrm{id},++}+\lambda_-^P\Pi_{\mathrm{id},--},
 \qquad
 \lambda_\pm^P=\exp(P\log\lambda_\pm),
 $$
@@ -360,7 +360,7 @@ For $n\geq1$, a **root** of $Q$ is an element $R$ with $R^n=Q$.
 | $n$ even | $\lambda_+=\lambda_-=0$ | $1$ |
 | $n$ even | at least one eigenvalue $<0$ | $0$ |
 
-For odd $n$ the unique root is $R=\lambda_+^{1/n}\Pi_++\lambda_-^{1/n}\Pi_-$, with the real $n$-th roots. For even $n$ the roots are $R=\epsilon_+\lambda_+^{1/n}\Pi_++\epsilon_-\lambda_-^{1/n}\Pi_-$ with $\epsilon_\pm\in\{\pm1\}$ allowed exactly where the corresponding eigenvalue is positive. For example $R^2=1$ has the four roots $\pm1,\pm j$, while $R^2=j$ has none, because the eigenvalue $\lambda_-=-1$ has no real square root; and $R^3=j$ has the unique root $j$.
+For odd $n$ the unique root is $R=\lambda_+^{1/n}\Pi_{\mathrm{id},++}+\lambda_-^{1/n}\Pi_{\mathrm{id},--}$, with the real $n$-th roots. For even $n$ the roots are $R=\epsilon_+\lambda_+^{1/n}\Pi_{\mathrm{id},++}+\epsilon_-\lambda_-^{1/n}\Pi_{\mathrm{id},--}$ with $\epsilon_\pm\in\{\pm1\}$ allowed exactly where the corresponding eigenvalue is positive. For example $R^2=1$ has the four roots $\pm1,\pm j$, while $R^2=j$ has none, because the eigenvalue $\lambda_-=-1$ has no real square root; and $R^3=j$ has the unique root $j$.
 
 ## The Trigonometric and Hyperbolic Functions
 
@@ -397,25 +397,25 @@ and the circular pair satisfies the identities of the complex case with the sign
 By the Idempotent Principle applied to the power series,
 
 $$
-\sin Q=\sin(\lambda_+)\Pi_++\sin(\lambda_-)\Pi_-,
+\sin Q=\sin(\lambda_+)\Pi_{\mathrm{id},++}+\sin(\lambda_-)\Pi_{\mathrm{id},--},
 \qquad
-\cos Q=\cos(\lambda_+)\Pi_++\cos(\lambda_-)\Pi_-,
+\cos Q=\cos(\lambda_+)\Pi_{\mathrm{id},++}+\cos(\lambda_-)\Pi_{\mathrm{id},--},
 $$
 
 $$
-\sinh Q=\sinh(\lambda_+)\Pi_++\sinh(\lambda_-)\Pi_-,
+\sinh Q=\sinh(\lambda_+)\Pi_{\mathrm{id},++}+\sinh(\lambda_-)\Pi_{\mathrm{id},--},
 \qquad
-\cosh Q=\cosh(\lambda_+)\Pi_++\cosh(\lambda_-)\Pi_-.
+\cosh Q=\cosh(\lambda_+)\Pi_{\mathrm{id},++}+\cosh(\lambda_-)\Pi_{\mathrm{id},--}.
 $$
 
 In the basis $1,j$ the same values are the following.
 
 | Function | Spectral form | Coefficient form |
 |---|---|---|
-| $\sin Q$ | $\sin(\lambda_+)\Pi_++\sin(\lambda_-)\Pi_-$ | $\sin q\cos q'+j\cos q\sin q'$ |
-| $\cos Q$ | $\cos(\lambda_+)\Pi_++\cos(\lambda_-)\Pi_-$ | $\cos q\cos q'-j\sin q\sin q'$ |
-| $\sinh Q$ | $\sinh(\lambda_+)\Pi_++\sinh(\lambda_-)\Pi_-$ | $\sinh q\cosh q'+j\cosh q\sinh q'$ |
-| $\cosh Q$ | $\cosh(\lambda_+)\Pi_++\cosh(\lambda_-)\Pi_-$ | $\cosh q\cosh q'+j\sinh q\sinh q'$ |
+| $\sin Q$ | $\sin(\lambda_+)\Pi_{\mathrm{id},++}+\sin(\lambda_-)\Pi_{\mathrm{id},--}$ | $\sin q\cos q'+j\cos q\sin q'$ |
+| $\cos Q$ | $\cos(\lambda_+)\Pi_{\mathrm{id},++}+\cos(\lambda_-)\Pi_{\mathrm{id},--}$ | $\cos q\cos q'-j\sin q\sin q'$ |
+| $\sinh Q$ | $\sinh(\lambda_+)\Pi_{\mathrm{id},++}+\sinh(\lambda_-)\Pi_{\mathrm{id},--}$ | $\sinh q\cosh q'+j\cosh q\sinh q'$ |
+| $\cosh Q$ | $\cosh(\lambda_+)\Pi_{\mathrm{id},++}+\cosh(\lambda_-)\Pi_{\mathrm{id},--}$ | $\cosh q\cosh q'+j\sinh q\sinh q'$ |
 
 The hyperbolic rows are the intrinsic reading: they pair the real hyperbolic functions of $q$ with those of $q'$. The circular rows pair the real trigonometric functions of the two coordinates; they are the ordinary circular pair of the algebra, not the exponential of a multiple of $j$.
 
@@ -497,7 +497,7 @@ The restriction is the diagonal of the pair of real functions, and it is the rea
 
 ### The Complex Case
 
-The complex case is not a subalgebra of $\mathbb{C}_{\mathrm{spl}}$: the complexification $\mathbb{C}_{\mathrm{spl}}\otimes\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is the algebra of the reduced biquaternions, where the same spectral formulas are read with two complex eigenvalues (*Reduced Biquaternion Elementary Functions*, §*Relations to the Neighbouring Cases*). The exponential, the logarithm, the powers and the four functions have the same eigenvalue formulas there; the difference is that the two eigenvalues are independent complex numbers, so the logarithm acquires the lattice $2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)$ and the powers acquire the matching ambiguity.
+The complex case is not a subalgebra of $\mathbb{C}_{\mathrm{spl}}$: the complexification $\mathbb{C}_{\mathrm{spl}}\otimes\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is the algebra of the reduced biquaternions, where the same spectral formulas are read with two complex eigenvalues (*Reduced Biquaternion Elementary Functions*, §*Relations to the Neighbouring Cases*). The exponential, the logarithm, the powers and the four functions have the same eigenvalue formulas there; the difference is that the two eigenvalues are independent complex numbers, so the logarithm acquires the lattice $2\pi i(\mathbb{Z}\Pi_{\mathrm{id},++}\oplus\mathbb{Z}\Pi_{\mathrm{id},--})$ and the powers acquire the matching ambiguity.
 
 ### The Relation Between the Two
 
@@ -513,18 +513,18 @@ Every elementary function of a split-complex variable is a pair of ordinary real
 |---|---|
 | Regimes | distinct unit, zero divisor, scalar; the algebra is reduced, so there is no nilpotent regime |
 | Spectrum | $\sigma(Q)=\{\lambda_+,\lambda_-\}=\{q+q',q-q'\}$ |
-| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm j)$ |
-| Idempotent Principle | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-$ for every real power series |
-| Exponential | $\exp Q=\exp(\lambda_+)\Pi_++\exp(\lambda_-)\Pi_-=\exp q(\cosh q'+j\sinh q')$ |
+| Eigenprojections | $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ |
+| Idempotent Principle | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}$ for every real power series |
+| Exponential | $\exp Q=\exp(\lambda_+)\Pi_{\mathrm{id},++}+\exp(\lambda_-)\Pi_{\mathrm{id},--}=\exp q(\cosh q'+j\sinh q')$ |
 | Kernel and image | $\ker\exp=\{0\}$; $\operatorname{im}\exp=F=\{q>\lvert q'\rvert\}$ |
-| Logarithm | $\log Q=\log(\lambda_+)\Pi_++\log(\lambda_-)\Pi_-$ on $F$, unique |
+| Logarithm | $\log Q=\log(\lambda_+)\Pi_{\mathrm{id},++}+\log(\lambda_-)\Pi_{\mathrm{id},--}$ on $F$, unique |
 | Principal domain | $F=\{q>\lvert q'\rvert\}$: the domain of $\log$, and $\exp$ maps onto $F$ |
 | Fibre | one point over each point of $F$ |
 | Derivative of the logarithm | $d\log_Q(H)=H/Q$ |
-| Powers | $Q^P=\lambda_+^P\Pi_++\lambda_-^P\Pi_-$ on $F$, for $P\in\mathbb{R}$ |
+| Powers | $Q^P=\lambda_+^P\Pi_{\mathrm{id},++}+\lambda_-^P\Pi_{\mathrm{id},--}$ on $F$, for $P\in\mathbb{R}$ |
 | Roots | $1$ for odd $n$; $0$, $1$, $2$ or $4$ for even $n$, by the signs of $\lambda_\pm$ |
-| Trigonometric functions | $\sin Q=\sin(\lambda_+)\Pi_++\sin(\lambda_-)\Pi_-$; $\cos Q=\cos(\lambda_+)\Pi_++\cos(\lambda_-)\Pi_-$ |
-| Hyperbolic functions | $\sinh Q=\sinh(\lambda_+)\Pi_++\sinh(\lambda_-)\Pi_-$; $\cosh Q=\cosh(\lambda_+)\Pi_++\cosh(\lambda_-)\Pi_-$ |
+| Trigonometric functions | $\sin Q=\sin(\lambda_+)\Pi_{\mathrm{id},++}+\sin(\lambda_-)\Pi_{\mathrm{id},--}$; $\cos Q=\cos(\lambda_+)\Pi_{\mathrm{id},++}+\cos(\lambda_-)\Pi_{\mathrm{id},--}$ |
+| Hyperbolic functions | $\sinh Q=\sinh(\lambda_+)\Pi_{\mathrm{id},++}+\sinh(\lambda_-)\Pi_{\mathrm{id},--}$; $\cosh Q=\cosh(\lambda_+)\Pi_{\mathrm{id},++}+\cosh(\lambda_-)\Pi_{\mathrm{id},--}$ |
 | Identities | $\sin^2Q+\cos^2Q=1$, $\cosh^2Q-\sinh^2Q=1$, the addition and double-angle formulas |
 | Periods | $\sin,\cos$: $\pi\mathbb{Z}(1+j)\oplus\pi\mathbb{Z}(1-j)$; $\sinh,\cosh$: none |
 | Inverse functions | $\operatorname{arsinh}$, $\operatorname{arcosh}$, $\operatorname{artanh}$, read at $\lambda_\pm$ |
@@ -555,18 +555,18 @@ The table compares the elementary functions across the three algebras; in the bi
 | Feature | Split-complex | Reduced biquaternion | Biquaternion |
 |---|---|---|---|
 | Algebra | $\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ |
-| Element | $Q=q+jq'$ | $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | $\tilde Q=Q_te_t+\vec Q$ |
-| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_1=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $\lambda_2=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | $\lambda_\pm=Q_t\pm iB$ |
-| Spectral calculus | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-$ | $f(\breve Q)=f(\lambda_1)\Pi_++f(\lambda_2)\Pi_-$ | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+}+f(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ if $B\neq0$; truncated if $B=0$ |
-| Exponential | $\exp q(\cosh q'+j\sinh q')$ | $\exp Q_{\mathrm{sc}}(\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{vect}})$ | $\exp Q_t(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp Q_t(e_t+\vec Q)$ if $B=0$ |
-| Kernel | $\{0\}$ | $2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)$ | diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup |
+| Element | $Q=q+jq'$ | $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ | $\tilde Q=Q_te_t+\vec Q$ |
+| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_1 = Q_t - iQ_r$, $\lambda_2 = Q_t + iQ_r$ | $\lambda_\pm=Q_t\pm iB$ |
+| Spectral calculus | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}$ | $f(\breve Q)=f(\lambda_1)\Pi_{\mathrm{id},++}+f(\lambda_2)\Pi_{\mathrm{id},--}$ | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},++}+f(\lambda_-)\tilde\Pi_{\mathrm{id},--}$ if $B\neq0$; truncated if $B=0$ |
+| Exponential | $\exp q(\cosh q'+j\sinh q')$ | $\exp Q_t(\cos Q_r + \vec u_{\mathrm r}\sin Q_r)$ | $\exp Q_t(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp Q_t(e_t+\vec Q)$ if $B=0$ |
+| Kernel | $\{0\}$ | $2\pi i(\mathbb{Z}\Pi_{\mathrm{id},++}\oplus\mathbb{Z}\Pi_{\mathrm{id},--})$ | diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup |
 | Image | $F=\{\lambda_\pm>0\}$ | $\{\lambda_1\lambda_2\neq0\}$ | $\{\langle\tilde Q\rangle_{\natural}\neq0\}$ |
 | Logarithm domain | $q>\lvert q'\rvert$ | $\lambda_1\lambda_2\neq0$ | $\langle\tilde Q\rangle_{\natural}\neq0$ |
-| Logarithm | $\log\lambda_+\Pi_++\log\lambda_-\Pi_-$ | $\log\lambda_1\Pi_++\log\lambda_2\Pi_-$ | $\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; Jordan formula if $B=0$ |
-| Powers | $Q^P=\lambda_+^P\Pi_++\lambda_-^P\Pi_-$, $P\in\mathbb{R}$, single-valued | $\breve Q^s=\lambda_1^s\Pi_++\lambda_2^s\Pi_-$, multivalued for non-integer $s$ | $\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$, multivalued; continuous families on the scalar axis |
+| Logarithm | $\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$ | $\log\lambda_1\Pi_{\mathrm{id},++}+\log\lambda_2\Pi_{\mathrm{id},--}$ | $\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; Jordan formula if $B=0$ |
+| Powers | $Q^P=\lambda_+^P\Pi_{\mathrm{id},++}+\lambda_-^P\Pi_{\mathrm{id},--}$, $P\in\mathbb{R}$, single-valued | $\breve Q^s=\lambda_1^s\Pi_{\mathrm{id},++}+\lambda_2^s\Pi_{\mathrm{id},--}$, multivalued for non-integer $s$ | $\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$, multivalued; continuous families on the scalar axis |
 | Square roots | $4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$ | $4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$ | $4$ for a generic unit, $2$ for a zero divisor or a Jordan unit, none for a nonzero nilpotent, a continuous family in the scalar case |
-| Trigonometric | $\sin q\cos q'+j\cos q\sin q'$ | $\sin Q_{\mathrm{sc}}\cos Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cos Q_{\mathrm{sc}}\sin Q_{\mathrm{vect}}$ | $\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$ |
-| Hyperbolic | $\sinh q\cosh q'+j\cosh q\sinh q'$ | $\sinh Q_{\mathrm{sc}}\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cosh Q_{\mathrm{sc}}\sinh Q_{\mathrm{vect}}$ | $\sinh Q_t\cos B\,e_t+\cosh Q_t\sin B\,\vec U$ |
+| Trigonometric | $\sin q\cos q'+j\cos q\sin q'$ | $\sin Q_t\cosh Q_r + \vec u_{\mathrm r}\cos Q_t\sinh Q_r$ | $\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$ |
+| Hyperbolic | $\sinh q\cosh q'+j\cosh q\sinh q'$ | $\sinh Q_t\cos Q_r + \vec u_{\mathrm r}\cosh Q_t\sin Q_r$ | $\sinh Q_t\cos B\,e_t+\cosh Q_t\sin B\,\vec U$ |
 
 ## Summary of Notation
 
@@ -575,8 +575,8 @@ The table compares the elementary functions across the three algebras; in the bi
 | $\mathbb{C}_{\mathrm{spl}}$ | Split-complex algebra |
 | $j$ | Split imaginary unit, $j^2=+1$ |
 | $Q=q+jq'$ | General split-complex number, $q=\operatorname{Re}Q$, $q'=\operatorname{Im}Q$ |
-| $\lambda_\pm=q\pm q'=Q_{\mathrm{id},\pm}$ | Eigenvalues, equal to the idempotent coordinates |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | Eigenprojections, the standard idempotents |
+| $\lambda_\pm=q\pm q'=Q_{\pm}$ | Eigenvalues, equal to the idempotent coordinates |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | Eigenprojections, the standard idempotents |
 | $\langle Q\rangle_{*}=q^2-q'{}^2=\lambda_+\lambda_-$ | Norm |
 | $\exp(Q), \log Q$ | Split-complex exponential, logarithm |
 | $Q_{\log}=q_{\log}+jq'_{\log}$ | A logarithm of $Q$, with $q_{\log}=\tfrac12\ln(\lambda_+\lambda_-)$ and $q'_{\log}=\tfrac12\ln(\lambda_+/\lambda_-)$ |
@@ -587,8 +587,8 @@ The table compares the elementary functions across the three algebras; in the bi
 | $\sinh Q, \cosh Q, \tanh Q, \coth Q$ | Split hyperbolic functions |
 | $\operatorname{sech}Q, \operatorname{csch}Q$ | Split reciprocal hyperbolic functions |
 | $\operatorname{arsinh}Q, \operatorname{arcosh}Q, \operatorname{artanh}Q$ | Split inverse hyperbolic functions |
-| $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-$ | Idempotent Principle for a real power series $\digamma_{\mathrm{fun}}$ |
-| $Q=\lambda_+\Pi_++\lambda_-\Pi_-$ | Eigenvalue decomposition |
+| $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}$ | Idempotent Principle for a real power series $\digamma_{\mathrm{fun}}$ |
+| $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ | Eigenvalue decomposition |
 | $\pi\mathbb{Z}(1+j)\oplus\pi\mathbb{Z}(1-j)$ | Period lattice of $\sin$ and $\cos$ |
 
 ## Further Reading

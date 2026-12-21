@@ -41,16 +41,16 @@ Equality is approached by a quasistatic protocol. This is the finite-dimensional
 
 Let
 $$
-H=\omega\widetilde\Pi_{\mathrm{id},-},\qquad \widetilde\Pi_{\mathrm{id},-}=\frac12(e_t-i\vec e_z),
+H=\omega\widetilde\Pi_{\mathrm{id},--},\qquad \widetilde\Pi_{\mathrm{id},--}=\frac12(e_t-i\vec e_z),
 $$
 and take a state
 $$
-\tilde\rho=p\widetilde\Pi_{\mathrm{id},+} +(1-p)\widetilde\Pi_{\mathrm{id},-},
+\tilde\rho=p\widetilde\Pi_{\mathrm{id},++} +(1-p)\widetilde\Pi_{\mathrm{id},--},
 \qquad p\in[0,1].
 $$
 Its mean energy is $(1-p)\omega$, so its free energy is $F_\beta(\tilde\rho)=(1-p)\omega-\beta^{-1}h_{\mathrm{nat}}(p)$.
 
-**Erasure to the ground projection $\widetilde\Pi_{\mathrm{id},+}$.** Since $F_\beta(\widetilde\Pi_{\mathrm{id},+})=0$,
+**Erasure to the ground projection $\widetilde\Pi_{\mathrm{id},++}$.** Since $F_\beta(\widetilde\Pi_{\mathrm{id},++})=0$,
 $$
 W_{\mathrm{cost}}\ge -F_\beta(\tilde\rho)
  =-(1-p)\omega+\frac1\beta h_{\mathrm{nat}}(p).
@@ -67,7 +67,7 @@ The state has $0.811278$ bits of entropy, and the cost is correspondingly $0.811
 
 ## The Szilard Engine and the Demon
 
-**The cycle.** A single maximally mixed two-level state represents a particle in a two-cell box, one cell per Peirce projection $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$, with the two cells of equal volume. A measurement in the Peirce basis gives one classical bit $X$ telling which cell contains the particle. The feedback protocol then couples the occupied half-box to the reservoir at temperature $T=\beta^{-1}$ and lets it expand isothermally to the full box, extracting
+**The cycle.** A single maximally mixed two-level state represents a particle in a two-cell box, one cell per Peirce projection $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$, with the two cells of equal volume. A measurement in the Peirce basis gives one classical bit $X$ telling which cell contains the particle. The feedback protocol then couples the occupied half-box to the reservoir at temperature $T=\beta^{-1}$ and lets it expand isothermally to the full box, extracting
 $$
 W_{\mathrm{ext}}=\int_{V/2}^{V}\frac{T}{V'}\,dV'=T\ln2=\beta^{-1}\ln2.
 $$

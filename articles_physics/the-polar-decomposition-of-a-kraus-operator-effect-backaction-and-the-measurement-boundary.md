@@ -17,7 +17,7 @@ This article is the pilot of the polar programme in the physics corpus: the obje
 
 The conventions are those of the companion articles. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^{2}=-e_t$, and central scalar imaginary $i$. The Hermitian conjugation is ${}^{*}$, the Hermitian subspace is $\mathbb{B}_{\Psi}$, the anti-Hermitian subspace is $\mathbb{B}_{\Phi}$. A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}\in\mathbb{R}^{3}$ and $|\vec s_{\Psi}|\leq1$. The positive factor of the polar decomposition is written $\tilde M_{\mathrm{kraus},H}$ and the partial isometry $\tilde M_{\mathrm{kraus},0}$; they are the $\tilde M_{\mathrm{kraus},H}$ and $\tilde M_{\mathrm{kraus},0}$ of the generalized Cartan pairing, and the subscripts keep them apart from the Hamiltonian $\tilde{H}_{\Psi,\mathrm{ham},R}$ and the $*$-unitary element $\tilde M_{\mathrm{kraus},0}$ of a channel. The doubled scalar part is $2\,\mathrm{S}\tilde Q=2\operatorname{S}\tilde Q=2Q_t$, read at normalisation.
 
-The projections are idempotents, and in the potency vocabulary a non-trivial one is an element of the scaled idempotent stratum $\Sigma_{01}$ with coefficient $\alpha=1$; a scaled effect $\lambda\tilde\Pi$ with $\lambda\neq1$ is the same idempotent with $\alpha=1/(2Q_t)=\lambda$, that is, at potency $\alpha^{-1}=1/\lambda$.
+The projections are idempotents, and in the potency vocabulary a non-trivial one is an element of the scaled idempotent stratum $\Sigma_{01}$ with coefficient $\alpha=1$; a scaled effect $\lambda\tilde Q_{\mathrm{id}}$ with $\lambda\neq1$ is the same idempotent with $\alpha=1/(2Q_t)=\lambda$, that is, at potency $\alpha^{-1}=1/\lambda$.
 
 ## The Results It Uses
 
@@ -25,8 +25,8 @@ The projections are idempotents, and in the potency vocabulary a non-trivial one
 |---|---|---|
 | the generalized Cartan pairing on all of $\mathbb{B}$ | [*The Polar Decomposition of a Biquaternion*](../articles_maths/the-polar-decomposition-of-a-biquaternion.html), §*The Isometry Factor* | $\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$, $\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}}$, $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},+,H}\tilde M_{\mathrm{kraus}}$ |
 | the Cartan pairing off the null cone | **The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions**, §*The Statement* | the invertible case, where $\tilde M_{\mathrm{kraus},0}$ is $*$-unitary |
-| the rank-one Hermitian idempotents | [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), §*The Classification of the Idempotents* | the sharp outcome $\tilde M_{\mathrm{kraus}}=\tilde\Pi_{\mathrm{id}}$ and the Bloch form of its projections |
-| the zero-divisor cone | [*Regularity and Non-Regularity in the Biquaternion Algebra*](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), §*The Zero Divisor Set* | the boundary where the amplitude loses rank |
+| the rank-one Hermitian idempotents | [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), §*The Classification of the Idempotents* | the sharp outcome $\tilde M_{\mathrm{kraus}}=\tilde Q_{\mathrm{id}}$ and the Bloch form of its projections |
+| the zero-divisor cone | [*Introduction to the Four Strata of Regularity and Radiality*](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), §*The Zero Divisor Set* | the boundary where the amplitude loses rank |
 | the Kraus representation and the channel dichotomy | [*Quantum Channels and the Reversible/Irreversible Dichotomy*](quantum-channels-and-the-reversible-irreversible-dichotomy.html), §*The Kraus Representation* | the instrument and channel context |
 | the effect as a Kraus square | [*POVMs and the Positive Cone in Biquaternionic Form*](povms-and-the-positive-cone-in-biquaternionic-form.html), §*The post-measurement state* | $\tilde{\mathcal E}_{\Psi}=\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}$ and the Born weight |
 
@@ -280,14 +280,14 @@ The four cases of the amplitude are the four rows of the table. The rank is the 
 Take the rank-one Hermitian idempotent
 
 $$
-\tilde M_{\mathrm{kraus}}=\tilde\Pi_{\mathrm{id}}=\tfrac12\left(e_t+i\vec u\right),\qquad \vec u^{2}=-e_t.
+\tilde M_{\mathrm{kraus}}=\tilde Q_{\mathrm{id}}=\tfrac12\left(e_t+i\vec u\right),\qquad \vec u^{2}=-e_t.
 $$
 
-It satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}=\tilde\Pi_{\mathrm{id}}^{*}$ and $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$, so it is a zero divisor. Its polar factors are $\tilde M_{\mathrm{kraus},H}=\tilde M_{\mathrm{kraus},0}=\tilde\Pi_{\mathrm{id}}$, because $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id}}$. The effect is $\tilde{\mathcal E}_{\Psi}=\tilde\Pi_{\mathrm{id}}$, and the two projections of the partial isometry are both $\tilde\Pi_{\mathrm{id}}$. The outcome probability for a state $\tilde{Ϛ}_{\Psi}$ is $p=2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}})$, and the post-measurement state is $\tilde\Pi_{\mathrm{id}}$.
+It satisfies $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}=\tilde Q_{\mathrm{id}}^{*}$ and $\langle\tilde Q_{\mathrm{id}}\rangle_{\natural}=0$, so it is a zero divisor. Its polar factors are $\tilde M_{\mathrm{kraus},H}=\tilde M_{\mathrm{kraus},0}=\tilde Q_{\mathrm{id}}$, because $\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id},++}=\tilde Q_{\mathrm{id}}$. The effect is $\tilde{\mathcal E}_{\Psi}=\tilde Q_{\mathrm{id}}$, and the two projections of the partial isometry are both $\tilde Q_{\mathrm{id}}$. The outcome probability for a state $\tilde{Ϛ}_{\Psi}$ is $p=2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde Q_{\mathrm{id}})$, and the post-measurement state is $\tilde Q_{\mathrm{id}}$.
 
 The sharp outcome therefore sits exactly on the null cone, and its amplitude is a partial isometry, not a $*$-unitary. The "collapse" is the rank drop: the amplitude has rank one, the effect has rank one, and the post-measurement state is a pure state. The mathematical pairing that covers it is the generalized Cartan pairing; the Cartan pairing on $\langle\tilde M_{\mathrm{kraus}}\rangle_{\natural}\neq0$ does not.
 
-A projective measurement of a two-level system is the pair $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ with $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$. Both Kraus operators are null; both effects are idempotent; the instrument is sharp. The resolution of the identity is the statement $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, not a statement about either factor alone.
+A projective measurement of a two-level system is the pair $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ with $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$. Both Kraus operators are null; both effects are idempotent; the instrument is sharp. The resolution of the identity is the statement $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$, not a statement about either factor alone.
 
 ## Weak Measurement and Backaction
 
@@ -347,10 +347,10 @@ A channel is reversible exactly when it has a one-term Kraus representation, and
 The dephasing channel of *Quantum Channels and the Reversible/Irreversible Dichotomy* leaves the populations and scales the coherences by $1-p$. In the pointer basis it is
 
 $$
-Ξ_p(\tilde{Ϛ}_{\Psi})=(1-p)\tilde{Ϛ}_{\Psi}+p\left(\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-}\right).
+Ξ_p(\tilde{Ϛ}_{\Psi})=(1-p)\tilde{Ϛ}_{\Psi}+p\left(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},--}\right).
 $$
 
-The companion article displays the three-term representation $\tilde M_{\mathrm{kraus},0}=\sqrt{1-p}e_t$, $\tilde M_{\mathrm{kraus},1,2}=\sqrt p\tilde\Pi_{\mathrm{id},\pm}$. That representation is not minimal: because $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$, the same channel has the two-term form
+The companion article displays the three-term representation $\tilde M_{\mathrm{kraus},0}=\sqrt{1-p}e_t$, $\tilde M_{\mathrm{kraus},1,2}=\sqrt p\tilde\Pi_{\mathrm{id},++},\quad \tilde M_{\mathrm{kraus},1,2}=\sqrt p\tilde\Pi_{\mathrm{id},--}$. That representation is not minimal: because $e_t=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}$, the same channel has the two-term form
 
 $$
 \tilde M_{\mathrm{kraus},0}=\sqrt{1-\tfrac p2}\,e_t,\qquad
@@ -393,8 +393,8 @@ The channel-level statement is the correction that the polar programme makes to 
 | four factors | $\tilde M_{\mathrm{kraus}}=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, $\tilde M_{\mathrm{kraus},H}=\varrho\tilde U_{\Psi,\mathrm b}$, $\tilde M_{\mathrm{kraus},0}=e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$ |
 | effect in the word | eigenvalues $\varrho^{2}e^{\pm\theta_{\mathrm{rap},w}}$; admissible iff $\varrho^{2}e^{\theta_{\mathrm{rap},w}}\le1$ |
 | one-Kraus channel | $\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}=e_t$ iff $\tilde M_{\mathrm{kraus},H}=e_t$ and $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus}}$ $*$-unitary |
-| sharp outcome | $\tilde M_{\mathrm{kraus}}=\tilde\Pi_{\mathrm{id}}$: $\tilde M_{\mathrm{kraus},H}=\tilde M_{\mathrm{kraus},0}=\tilde\Pi_{\mathrm{id}}$, $\tilde{\mathcal E}_{\Psi}=\tilde\Pi_{\mathrm{id}}$, on the null cone |
-| soft rank-one outcome | $\tilde M_{\mathrm{kraus}}=\sigma\tilde\Pi_{\mathrm{id}}$: $\tilde M_{\mathrm{kraus},H}=\sigma\tilde\Pi_{\mathrm{id}}$, $\tilde M_{\mathrm{kraus},0}=\tilde\Pi_{\mathrm{id}}$, $\tilde{\mathcal E}_{\Psi}=\sigma^{2}\tilde\Pi_{\mathrm{id}}$ |
+| sharp outcome | $\tilde M_{\mathrm{kraus}}=\tilde Q_{\mathrm{id}}$: $\tilde M_{\mathrm{kraus},H}=\tilde M_{\mathrm{kraus},0}=\tilde Q_{\mathrm{id}}$, $\tilde{\mathcal E}_{\Psi}=\tilde Q_{\mathrm{id}}$, on the null cone |
+| soft rank-one outcome | $\tilde M_{\mathrm{kraus}}=\sigma\tilde Q_{\mathrm{id}}$: $\tilde M_{\mathrm{kraus},H}=\sigma\tilde Q_{\mathrm{id}}$, $\tilde M_{\mathrm{kraus},0}=\tilde Q_{\mathrm{id}}$, $\tilde{\mathcal E}_{\Psi}=\sigma^{2}\tilde Q_{\mathrm{id}}$ |
 | unsharp outcome | $\tilde M_{\mathrm{kraus}}$ invertible: $\tilde M_{\mathrm{kraus},H}>0$, $\tilde M_{\mathrm{kraus},0}$ $*$-unitary, $\tilde{\mathcal E}_{\Psi}>0$ |
 | channel | $\sum_l\tilde U_{\mathrm{p},l}^{*}\tilde H_{\Psi,\mathrm{pos},l}^{2}\tilde U_{\mathrm{p},l}=e_t$; reversible iff minimal Kraus rank one |
 | dephasing | two scalar strengths and two $*$-unitary backactions, minimal Kraus rank two, irreversible for $p>0$ |
@@ -413,7 +413,7 @@ The channel-level statement is the correction that the polar programme makes to 
 | $\tilde{\mathcal E}_{\Psi}=\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},H}^{2}\tilde M_{\mathrm{kraus},0}$ | effect of the outcome |
 | $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap},w},\theta_{\mathrm{rot}}$ | scale, central phase, word rapidity, rotor angle |
 | $\tilde U_{\Psi,\mathrm b},\tilde u_{\mathrm r}$ | positive Hermitian boost, unit real quaternion rotor |
-| $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ | rank-one Hermitian idempotent, $\vec u$ a real unit vector |
+| $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ | rank-one Hermitian idempotent, $\vec u$ a real unit vector |
 | $\tilde\Pi_{\mathrm{id},\mathrm i}=\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},0}$, $\tilde\Pi_{\mathrm{id},\mathrm f}=\tilde M_{\mathrm{kraus},0}\tilde M_{\mathrm{kraus},0}^{*}$ | initial and final projections of $\tilde M_{\mathrm{kraus},0}$ |
 | $\sigma_i$ | singular values of $\tilde M_{\mathrm{kraus}}$, eigenvalues of $\tilde M_{\mathrm{kraus},H}$ |
 | $Ξ(\tilde{Ϛ}_{\Psi})=\sum_l\tilde M_{\mathrm{kraus},l}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},l}^{*}$ | channel |
@@ -427,7 +427,7 @@ The channel-level statement is the correction that the polar programme makes to 
 - *The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions*, for the pairing off the null cone and the $*$-unitary factor.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the four-factor word and the action of each factor on the two sectors.
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the rank-one idempotents and the Bloch sphere.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the null cone and its singular locus.
+- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for the null cone and its singular locus.
 - [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the Kraus representation, the channel dichotomy, and the dephasing channel.
 - [POVMs and the Positive Cone in Biquaternionic Form](povms-and-the-positive-cone-in-biquaternionic-form.html), for effects, the effect body, and the Born rule.
 - [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html), for the selection problem and the $*$-unitary-versus-idempotent acting element.

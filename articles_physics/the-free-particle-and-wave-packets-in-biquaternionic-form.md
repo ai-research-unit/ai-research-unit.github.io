@@ -73,7 +73,7 @@ $$
 
 Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-with $\tilde{Ξ}$ a field on space taking values in the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$. The Hamiltonian is central. Writing $H = h_t e_t$ with $h_t = -\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi$, the equation reads
+with $\tilde{Ξ}$ a field on space taking values in the state module $\mathbb{B}\tilde Q_{\mathrm{id}}$. The Hamiltonian is central. Writing $H = h_t e_t$ with $h_t = -\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi$, the equation reads
 
 $$i\,\frac{1}{2\pi}\partial/\partial r'_t \tilde{Ξ} = h_t e_t \tilde{Ξ} = h_t \tilde{Ξ},
 $$
@@ -95,7 +95,7 @@ Take the plane-wave ansatz
 $$
 \tilde{Ξ}_{\vec\jmath_\Phi}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \xi\, \exp(-i\theta_{\mathrm{pwp}}),
 \qquad
-\xi \in \mathbb{B}\tilde\Pi_{\mathrm{id}} \ \text{constant}, \qquad \vec\nu_\Phi \in \mathbb{R}^3,
+\xi \in \mathbb{B}\tilde Q_{\mathrm{id}} \ \text{constant}, \qquad \vec\nu_\Phi \in \mathbb{R}^3,
 $$
 
 so that $\vec\nu_\Phi = \nu_{\Phi x} \vec e_x + \nu_{\Phi y} \vec e_y + \nu_{\Phi z} \vec e_z$ is a real quaternion. The exponential is a central element of $\mathbb{B}$, because its exponent is a purely imaginary scalar. Substitution gives
@@ -200,7 +200,7 @@ $$
 which is real and positive definite, being the Hermitian norm of the spinor taken at the normalisation $2\,\mathrm{Sc}(\xi^\dagger\xi)=1$. The **biquaternion norm** $\langle \tilde{Ξ}\rangle_{\natural} = \tilde{Ξ}\tilde{Ξ}^{\natural}$ is a different object. For a spinor in a left ideal it vanishes identically, because a state-module element is a zero divisor of $\mathbb{B}$:
 
 $$
-\boxed{\;\tilde{Ξ} \in \mathbb{B}\tilde\Pi_{\mathrm{id}},\ \tilde{Ξ} \neq 0
+\boxed{\;\tilde{Ξ} \in \mathbb{B}\tilde Q_{\mathrm{id}},\ \tilde{Ξ} \neq 0
 \qquad\Longrightarrow\qquad
 \langle \tilde{Ξ}\rangle_{\natural} = \tilde{Ξ}\tilde{Ξ}^{\natural} = 0\;}.
 $$
@@ -216,7 +216,7 @@ The free equation is linear over $\mathbb{C}$, and its coefficients are central,
 $$
 \tilde{Ξ}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \int d^{3}\nu_{\Phi}\;\tilde{Ξ}_{0}(2\pi\vec\nu_\Phi)\,\exp(\,i(2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega(2\pi\vec\nu_\Phi) r'_t)),
 \qquad
-\tilde{Ξ}_{0}(2\pi\vec\nu_\Phi) \in \mathbb{B}\tilde\Pi_{\mathrm{id}} .
+\tilde{Ξ}_{0}(2\pi\vec\nu_\Phi) \in \mathbb{B}\tilde Q_{\mathrm{id}} .
 $$
 
 The amplitudes $\tilde{Ξ}_{0}(\vec\nu_\Phi)$ may depend on $\vec\nu_\Phi$ and may be general module elements, so in principle the spinor orientation could vary with momentum. The free evolution does not act on that orientation:
@@ -394,7 +394,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 
 The free problem displays the subcategory's central convention most clearly, so it is worth stating in full.
 
-The framework's state module $\mathbb{B}\tilde\Pi_{\mathrm{id}} \cong \mathbb{C}^2$ is the algebra's generic two-state module. The free Hamiltonian is central, so the free dynamics acts on it as the identity; the two components are exactly degenerate and no relative phase accumulates. For a spin-0 problem the module factor can therefore be fixed once and for all, and the physical content is carried by the scalar envelope. The vector-slot elements $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, which the companion articles on angular momentum and on the hydrogen atom use as the algebra's spin operators, are conserved by the free evolution and generate no motion; a spin orientation, if one is attached to the module, is a spectator of the free dynamics. The genuinely spinorial effects — precession in a magnetic field, Stern–Gerlach splitting, resonance — require a Hamiltonian that is **not** central, and they belong to the sibling spin subcategories, not here.
+The framework's state module $\mathbb{B}\tilde Q_{\mathrm{id}} \cong \mathbb{C}^2$ is the algebra's generic two-state module. The free Hamiltonian is central, so the free dynamics acts on it as the identity; the two components are exactly degenerate and no relative phase accumulates. For a spin-0 problem the module factor can therefore be fixed once and for all, and the physical content is carried by the scalar envelope. The vector-slot elements $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, which the companion articles on angular momentum and on the hydrogen atom use as the algebra's spin operators, are conserved by the free evolution and generate no motion; a spin orientation, if one is attached to the module, is a spectator of the free dynamics. The genuinely spinorial effects — precession in a magnetic field, Stern–Gerlach splitting, resonance — require a Hamiltonian that is **not** central, and they belong to the sibling spin subcategories, not here.
 
 Two further structural points belong to this section.
 
@@ -443,7 +443,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -479,13 +479,13 @@ is central, is a complex scalar times $e_t$, and satisfies the composition law, 
 | $\mathbb{B}_{C} = \operatorname{span}_\mathbb{R}\{e_t, ie_t\}$ | Centre of $\mathbb{B}$; home of the free Hamiltonian and phase |
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) sector; observables and the kinetic term |
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian (material) sector; generator and current |
-| $\mathbb{B}\tilde\Pi_{\mathrm{id}} \cong \mathbb{C}^2$ | State module, $\tilde\Pi_{\mathrm{id}} = \tfrac12(e_t + i\vec u)$ |
+| $\mathbb{B}\tilde Q_{\mathrm{id}} \cong \mathbb{C}^2$ | State module, $\tilde Q_{\mathrm{id}} = \tfrac12(e_t + i\vec u)$ |
 | $\tilde p = -i\,\frac{1}{2\pi}\vec\nabla_\Phi  = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath}$ | Momentum operator; Hermitian, $\tilde p \in \mathbb{B}_{\Psi}$ |
 | $p_{\imath} = -i\,\frac{1}{2\pi}\partial/\partial R_{\imath}$ | Momentum component |
 | $\tilde p^2 = -p^{2} e_t$, $\tilde p\tilde p^{\natural} = p^{2} e_t$ | Quaternion square and biquaternion norm of the momentum |
 | $H = p^{2} e_t/2m$ | Free Hamiltonian; central |
 | $T = -\tilde p^{2}/(2\,m) = \tilde p\tilde p^{\natural}/2m$ | Kinetic energy as a biquaternion norm |
-| $\tilde{Ξ}_{2\pi\vec\jmath_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ | Plane wave; $\xi \in \mathbb{B}\tilde\Pi_{\mathrm{id}}$ constant |
+| $\tilde{Ξ}_{2\pi\vec\jmath_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ | Plane wave; $\xi \in \mathbb{B}\tilde Q_{\mathrm{id}}$ constant |
 | $\omega(\vec\nu_\Phi) =\frac{\nu_{\Phi}^{2}}{4\pi \,m}$ | Dispersion relation |
 | $\vec v_g = \partial\omega/\partial2\pi\vec\nu_\Phi =\frac{\vec\nu_\Phi}{2\pi m}$ | Group velocity; classical velocity |
 | $\tilde\Upsilon_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ | Wave four-vector in $\mathbb{B}_{\Phi}$ |

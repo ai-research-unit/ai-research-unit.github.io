@@ -9,7 +9,7 @@
 
 ### 1. The state space, and the biquaternion norm as depth inside the cone
 
-A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})\in\mathbb{B}_{\Psi}$ with $\vec s_{\Psi}=r_1\vec e_x+r_2\vec e_y+r_3\vec e_z\in\mathbb{R}^{3}$ the Bloch vector ($e_t$ the algebra's unit); its scalar part is real, its vector part purely imaginary, and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$. Positivity is exactly the closed unit ball, $\tilde{Ϛ}_{\Psi}\ge0\Leftrightarrow\lvert\vec s_{\Psi}\rvert\le1$, so the states form the Bloch ball, whose boundary sphere is the pure states, the idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$, $\lvert\vec u\rvert=1$, $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$, with $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$.
+A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})\in\mathbb{B}_{\Psi}$ with $\vec s_{\Psi}=r_1\vec e_x+r_2\vec e_y+r_3\vec e_z\in\mathbb{R}^{3}$ the Bloch vector ($e_t$ the algebra's unit); its scalar part is real, its vector part purely imaginary, and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$. Positivity is exactly the closed unit ball, $\tilde{Ϛ}_{\Psi}\ge0\Leftrightarrow\lvert\vec s_{\Psi}\rvert\le1$, so the states form the Bloch ball, whose boundary sphere is the pure states, the idempotents $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t- i\vec u)$, $\lvert\vec u\rvert=1$, $\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--}$, with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$.
 
 The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath}Q_{\imath}^{2}$ evaluates on a state to a scalar multiple of the identity:
 
@@ -26,16 +26,16 @@ The logarithm exists exactly on the invertibles $\mathbb{B}^{\times}=\{\tilde Q:
 In its own basis, with $\vec u_s=\vec s_{\Psi}/\lvert\vec s_{\Psi}\rvert$,
 
 $$
-\tilde{Ϛ}_{\Psi}=\eta_{+}\tilde\Pi_{\mathrm{id},+}(\vec u_s)+\eta_{-}\tilde\Pi_{\mathrm{id},-}(\vec u_s),\qquad \eta_{\pm}=\tfrac12(1\pm\lvert\vec s_{\Psi}\rvert),
+\tilde{Ϛ}_{\Psi}=\eta_{+}\tilde\Pi_{\mathrm{id},++}(\vec u_s)+\eta_{-}\tilde\Pi_{\mathrm{id},--}(\vec u_s),\qquad \eta_{\pm}=\tfrac12(1\pm\lvert\vec s_{\Psi}\rvert),
 $$
 
-the classical probabilities of the two pointer outcomes, non-negative and summing to one; $\log\tilde{Ϛ}_{\Psi}=(\log\eta_{+})\tilde\Pi_{\mathrm{id},+}+(\log\eta_{-})\tilde\Pi_{\mathrm{id},-}$ is the principal branch, and with $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm})=\tfrac12$,
+the classical probabilities of the two pointer outcomes, non-negative and summing to one; $\log\tilde{Ϛ}_{\Psi}=(\log\eta_{+})\tilde\Pi_{\mathrm{id},++}+(\log\eta_{-})\tilde\Pi_{\mathrm{id},--}$ is the principal branch, and with $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++})=\tfrac12,\quad \mathrm{Sc}(\tilde\Pi_{\mathrm{id},--})=\tfrac12$,
 
 $$
 \mathcal{S}(\tilde{Ϛ}_{\Psi})=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=-\eta_{+}\log\eta_{+}-\eta_{-}\log\eta_{-}=h(\lvert\vec s_{\Psi}\rvert),\qquad h(r_x)=-\tfrac{1+r_x}{2}\log\tfrac{1+r_x}{2}-\tfrac{1-r_x}{2}\log\tfrac{1-r_x}{2},
 $$
 
-with $h(0)=\log2$ and $h(1)=0$. A real number, computed from the algebra's product, logarithm and trace — the classical Shannon entropy of the two-outcome distribution. Checked on the interior superposition $\tilde{Ϛ}_{\Psi}=\tfrac12(\tilde\Pi_{\mathrm{id},+}(\vec e_x)+\tilde\Pi_{\mathrm{id},+}(\vec e_y))$, where $\lvert\vec s_{\Psi}\rvert=1/\sqrt2$ and both routes give
+with $h(0)=\log2$ and $h(1)=0$. A real number, computed from the algebra's product, logarithm and trace — the classical Shannon entropy of the two-outcome distribution. Checked on the interior superposition $\tilde{Ϛ}_{\Psi}=\tfrac12(\tilde\Pi_{\mathrm{id},++}(\vec e_x)+\tilde\Pi_{\mathrm{id},++}(\vec e_y))$, where $\lvert\vec s_{\Psi}\rvert=1/\sqrt2$ and both routes give
 
 $$
 \mathcal{S}=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=0.4164955307\ldots,
@@ -59,10 +59,10 @@ The entropy of a state is a function of its biquaternion norm and of nothing els
 
 A coarse-graining is a map $\Xi:\mathbb{B}_{\Psi}\to\mathbb{B}_{\Psi}$ with four conditions, each operational: linearity (a coarse-graining of a mixture is the mixture of coarse-grainings, the description acting on the preparation); complete positivity (positivity preserved jointly with any reference system, which distinguishes a physical operation); preservation of the scalar part, $2\,\mathrm{Sc}(\Xi(\tilde{Ϛ}_{\Psi}))=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, equivalently $\Xi^{*}(e_t)=e_t$, so a state goes to a state; and idempotency and unitality, $\Xi\circ\Xi=\Xi$ (discarding a distinction twice is discarding it once) and $\Xi(e_t)=e_t$ (the maximally mixed state is already as coarse as possible).
 
-Such a map is a conditional expectation: it projects the state space onto the states of a commutative subalgebra — the quantities the description retains. For a single qubit the commutative subalgebras are two-dimensional, generated by a pair of orthogonal idempotents, and the expectation onto the one generated by $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ is the fully dephasing map
+Such a map is a conditional expectation: it projects the state space onto the states of a commutative subalgebra — the quantities the description retains. For a single qubit the commutative subalgebras are two-dimensional, generated by a pair of orthogonal idempotents, and the expectation onto the one generated by $\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)$ is the fully dephasing map
 
 $$
-\Xi_{\vec u}(\tilde{Ϛ}_{\Psi})=\tilde\Pi_{\mathrm{id},+}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+}(\vec u)+\tilde\Pi_{\mathrm{id},-}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-}(\vec u),
+\Xi_{\vec u}(\tilde{Ϛ}_{\Psi})=\tilde\Pi_{\mathrm{id},++}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},--}(\vec u),
 $$
 
 which on the Bloch vector acts by $\vec s_{\Psi}\mapsto(\vec u\cdot\vec s_{\Psi})\vec u$, annihilating the transverse component and retaining the axial one; the image is the diameter of the ball along $\vec u$, the classical bit retained.
@@ -113,7 +113,7 @@ Reversible flow preserves the fine-grained entropy. A reversible evolution is a 
 
 Coarse-graining produces the increase. Applying a fixed $\Xi$ to the reversible flow gives $\mathcal{S}_{\mathrm{cg}}(r'_t)\ge\mathcal{S}(\tilde{Ϛ}_{\Psi}(0))$ at every instant, but it need not grow: the rotor can carry the transverse component onto the axis and back, so the coarse-grained entropy oscillates with no trend, and a single application raises it once and then leaves it fixed ($\Xi$ idempotent). Neither a reversible flow nor a fixed coarse-graining produces a monotone increase alone; what does is a one-parameter family of contractions applied along the flow — the dephasing semigroup being the canonical example, and for it the entropy rises monotonically. Both are needed for the inequality to bite, and the second law of the sector is a statement about the pair, exactly the classical structure of the Gibbs and Boltzmann entropies in the algebra's own instruments. Quantitatively, the fine-grained value is the conserved reference, the rate is as above, and the total production over infinite time is $h(\lvert\vec u\cdot\vec s_{\Psi}(0)\rvert)-h(\lvert\vec s_{\Psi}(0)\rvert)$, the retained bit's entropy less the state's.
 
-Why the fine-grained value is the right reference: for a preparation $\tilde{Ϛ}_{\Psi}=\sum_a w_a\tilde\Pi_{\mathrm{id}}(\vec u_a)$ with weights $w_a$, the standard theorem gives $\mathcal{S}(\tilde{Ϛ}_{\Psi})\le H(w)=-\sum_a w_a\log w_a$, with equality exactly for the spectral ensemble — so the fine-grained entropy is the minimum over preparations, the least coarse description the state admits. Verified on the three-point ensemble $w=(0.5,0.3,0.2)$, $\vec u=(\vec e_x,\vec e_y,-\vec e_z)$: $\lvert\vec s_{\Psi}\rvert=0.6164414$, $\mathcal{S}=0.4887927$, $H=1.0296530$. Merging the first two into one basis operator of weight $0.8$ gives the ensemble $\{\vec e_x,\vec e_y\}\mid\{-\vec e_z\}$ assembling a *different* state, radius $\sqrt{0.68}=0.8246211$ and entropy $0.2971592$, against which the merged $H=0.5004024>0.2971592$ — merging lowers $H$ (from $1.0296530$ to $0.5004024$) and moves the assembled state outward, so both ends change; the bound holds at either level, and what it does not license is reading the merged $H$ against the entropy of the unmerged state.
+Why the fine-grained value is the right reference: for a preparation $\tilde{Ϛ}_{\Psi}=\sum_a w_a\tilde Q_{\mathrm{id}}(\vec u_a)$ with weights $w_a$, the standard theorem gives $\mathcal{S}(\tilde{Ϛ}_{\Psi})\le H(w)=-\sum_a w_a\log w_a$, with equality exactly for the spectral ensemble — so the fine-grained entropy is the minimum over preparations, the least coarse description the state admits. Verified on the three-point ensemble $w=(0.5,0.3,0.2)$, $\vec u=(\vec e_x,\vec e_y,-\vec e_z)$: $\lvert\vec s_{\Psi}\rvert=0.6164414$, $\mathcal{S}=0.4887927$, $H=1.0296530$. Merging the first two into one basis operator of weight $0.8$ gives the ensemble $\{\vec e_x,\vec e_y\}\mid\{-\vec e_z\}$ assembling a *different* state, radius $\sqrt{0.68}=0.8246211$ and entropy $0.2971592$, against which the merged $H=0.5004024>0.2971592$ — merging lowers $H$ (from $1.0296530$ to $0.5004024$) and moves the assembled state outward, so both ends change; the bound holds at either level, and what it does not license is reading the merged $H$ against the entropy of the unmerged state.
 
 ## What the Article Does Not Claim
 
@@ -153,6 +153,6 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ are a basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ are a basis: squares zero, mixed products the two projectors, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$ their sum. They give the ideals, the $2+2$, the spinor plane and the creation/annihilation pair. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

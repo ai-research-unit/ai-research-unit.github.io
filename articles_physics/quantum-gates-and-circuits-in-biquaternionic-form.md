@@ -31,7 +31,7 @@ Second, the word "rotor conjugation" is used for the gate action, and it must be
 
 The article is organised as follows. The gate group and its structure are described first. Then the standard single-qubit gate set is exhibited in biquaternion form. Then composition is treated as the algebra product, including the Clifford group. Then multi-qubit gates are built in the tensor-product arena, with the controlled gate, CNOT, CZ, and SWAP. Then a simple circuit — the preparation of a Bell state — is worked through algebraically. Then the reversible gates are contrasted with the irreversible channels of the read list. The article closes with what the reformulation does and does not claim, and with open questions.
 
-The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$; the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$ and $\vec e_{\imath} \vec e_{\jmath}=\epsilon_{\imath\jmath k}\vec e_{\imath}$ for distinct ${\imath},\jmath$, with $\upsilon$ the remaining index; the scalar imaginary is $i$, central and with $i^2 = -1$; the fixed-point subspaces are $\mathbb{B}_{C}$ (the complex subspace, the centre), $\mathbb{B}_{H}$ (the real-quaternion subspace), $\mathbb{B}_{\Psi}$ (Hermitian), and $\mathbb{B}_{\Phi}$ (anti-Hermitian). The doubled scalar part is $2\,\mathrm{Sc}(\tilde{Q}) = 2\,\mathrm{Sc}(\tilde{Q})$, and the reduction formula $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_{\mathrm{Had}})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*}) = 2\langle\tilde\Pi_{\mathrm{id}},\tilde Q_{\mathrm{Had}}\rangle_{*}$ is the Born rule; the star is inert on $\mathbb{B}_{\Psi}$ and the unstarred trace is real, and non-negative when $\tilde Q_{\mathrm{Had}}\ge0$. The isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$ is the one fixed by the companion article on quantum physics,
+The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$; the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$ and $\vec e_{\imath} \vec e_{\jmath}=\epsilon_{\imath\jmath k}\vec e_{\imath}$ for distinct ${\imath},\jmath$, with $\upsilon$ the remaining index; the scalar imaginary is $i$, central and with $i^2 = -1$; the fixed-point subspaces are $\mathbb{B}_{C}$ (the complex subspace, the centre), $\mathbb{B}_{H}$ (the real-quaternion subspace), $\mathbb{B}_{\Psi}$ (Hermitian), and $\mathbb{B}_{\Phi}$ (anti-Hermitian). The doubled scalar part is $2\,\mathrm{Sc}(\tilde{Q}) = 2\,\mathrm{Sc}(\tilde{Q})$, and the reduction formula $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*})=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{Had}})=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*}) = 2\langle\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{Had}}\rangle_{*}$ is the Born rule; the star is inert on $\mathbb{B}_{\Psi}$ and the unstarred trace is real, and non-negative when $\tilde Q_{\mathrm{Had}}\ge0$. The isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$ is the one fixed by the companion article on quantum physics,
 
 $$
 e_t \mapsto I_2, \qquad \vec e_x \mapsto -i\sigma_1, \qquad \vec e_y \mapsto -i\sigma_2, \qquad \vec e_z \mapsto -i\sigma_3, \qquad i \mapsto i I_2 ,
@@ -306,38 +306,38 @@ The status of the tensor product is the open question inherited from [The Inform
 
 ### Controlled Gates
 
-A **controlled gate** is built from the two fundamental objects of the framework: an idempotent on the control factor and a gate on the target factor. Along the control axis $\vec u_{\mathrm r}$, let $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}) = \tfrac{1}{2}(e_t \pm i\vec u_{\mathrm r})$ be the complementary idempotents, and let $\tilde Q$ be any single-qubit gate. Define
+A **controlled gate** is built from the two fundamental objects of the framework: an idempotent on the control factor and a gate on the target factor. Along the control axis $\vec u_{\mathrm r}$, let $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) = \tfrac{1}{2}(e_t + i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}) = \tfrac{1}{2}(e_t - i\vec u_{\mathrm r})$ be the complementary idempotents, and let $\tilde Q$ be any single-qubit gate. Define
 
 $$
-\tilde{Q}_{\tilde Q} = \tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})\otimes \tilde Q \;\in\; \mathbb{B}\otimes\mathbb{B}.
+\tilde{Q}_{\tilde Q} = \tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\otimes e_t + \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\otimes \tilde Q \;\in\; \mathbb{B}\otimes\mathbb{B}.
 $$
 
 This is a single element of the two-qubit algebra, and it is $*$-unitary:
 
 $$
 \tilde{Q}_{\tilde Q}\tilde{Q}_{\tilde Q}^{*}
-= \tilde\Pi_{\mathrm{id},+}^2\otimes e_t + \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\otimes\tilde Q^{*} + \tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}\otimes\tilde Q + \tilde\Pi_{\mathrm{id},-}^2\otimes\tilde Q\tilde Q^{*}
-= (\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-})\otimes e_t = e_t\otimes e_t ,
+= \tilde\Pi_{\mathrm{id},++}^2\otimes e_t + \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}\otimes\tilde Q^{*} + \tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}\otimes\tilde Q + \tilde\Pi_{\mathrm{id},--}^2\otimes\tilde Q\tilde Q^{*}
+= (\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--})\otimes e_t = e_t\otimes e_t ,
 $$
 
-where the cross terms vanish because $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-} = 0$ and the last step uses the resolution of the identity $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$ together with $\tilde Q\tilde Q^{*} = e_t$. The same computation with a general single-qubit $\tilde Q$ shows that **any** $*$-unitary target operation is admitted, so the construction defines $\tilde{Q}_{\tilde Q}$ for every gate $\tilde Q$.
+where the cross terms vanish because $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--} = 0$ and the last step uses the resolution of the identity $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = e_t$ together with $\tilde Q\tilde Q^{*} = e_t$. The same computation with a general single-qubit $\tilde Q$ shows that **any** $*$-unitary target operation is admitted, so the construction defines $\tilde{Q}_{\tilde Q}$ for every gate $\tilde Q$.
 
 The unitarity of the controlled gate uses exactly two properties: the idempotents are complementary and orthogonal, and the target element is $*$-unitary. It is worth pausing on this, because the same idempotents, used differently, are the operators of an irreversible measurement. The controlled gate is the **coherent** use of an idempotent: the two outcomes are kept, paired with two different target operations, and added inside a single $*$-unitary element. The measurement channel, in contrast, adds the two *conjugated states*,
 
 $$
-\tilde{Ϛ}_{\Psi} \;\longmapsto\; \tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-} ,
+\tilde{Ϛ}_{\Psi} \;\longmapsto\; \tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},--} ,
 $$
 
 which is a sum of conjugations and not a single conjugation. This is the algebraic distinction between a reversible gate and an irreversible measurement, and it is taken up again in the section on channels.
 
 ### CNOT, CZ, and SWAP
 
-With the control axis $\vec u_z$, the control basis is the pair of complementary idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u_z)$; the standard gates are:
+With the control axis $\vec u_z$, the control basis is the pair of complementary idempotents $\tilde\Pi_{\mathrm{id},++}(\vec u_z),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_z)$; the standard gates are:
 
 | Gate | Biquaternion representative in $\mathbb{B}\otimes\mathbb{B}$ | Matrix image |
 |---|---|---|
-| $\mathrm{CNOT}$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_x)$ | $\widetilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes I_2 + \widetilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes\sigma_1$ |
-| $\mathrm{CZ}$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_z)$ | $\widetilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes I_2 + \widetilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes\sigma_3$ |
+| $\mathrm{CNOT}$ | $\tilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},--}(\vec u_z)\otimes (i \vec e_x)$ | $\widetilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes I_2 + \widetilde\Pi_{\mathrm{id},--}(\vec u_z)\otimes\sigma_1$ |
+| $\mathrm{CZ}$ | $\tilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},--}(\vec u_z)\otimes (i \vec e_z)$ | $\widetilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes I_2 + \widetilde\Pi_{\mathrm{id},--}(\vec u_z)\otimes\sigma_3$ |
 | $\mathrm{SWAP}$ | $\dfrac{1}{2}\left(e_t\otimes e_t - \vec e_x\otimes \vec e_x - \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z\right)$ | $\tfrac{1}{2}\left(I_4 + \sum_{\imath\in\{x,y,z\}} \sigma_{\imath}\otimes\sigma_{\imath}\right)$ |
 
 All three were verified to be $*$-unitary, Hermitian, and involutive. The CNOT is the controlled-$X$; the CZ is the controlled-$Z$. The SWAP form follows from the standard identity $\mathrm{SWAP} = \tfrac{1}{2}(I\otimes I + \sum_{\imath\in\{x,y,z\}}\sigma_{\imath}\otimes\sigma_{\imath})$ together with $\vec e_{\imath}\otimes \vec e_{\imath} = -(i\vec e_{\imath})\otimes(i\vec e_{\imath}) = -\sigma_{\imath}\otimes\sigma_{\imath}$ under the isomorphism. The SWAP is not a controlled gate but a permutation of the two factors, and it satisfies the standard factor-exchange relation
@@ -363,13 +363,13 @@ The first is the three-CNOT decomposition of the swap. The second is the conjuga
 The composition law is best seen in a circuit that produces something the algebra names. Consider two qubits prepared in the pure state
 
 $$
-\tilde{Ϛ}_{\Psi,0} = \tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes\tilde\Pi_{\mathrm{id},+}(\vec u_z) ,
+\tilde{Ϛ}_{\Psi,0} = \tilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes\tilde\Pi_{\mathrm{id},++}(\vec u_z) ,
 $$
 
 the product-state idempotent corresponding to the computational basis vector $e_{00}$. Apply the Hadamard to the first qubit and then the CNOT with the first qubit as control. As a circuit, the operation is the product
 
 $$
-\tilde Q_{\mathrm{cir}} = \tilde{Q}_{\tilde Q_x}(\tilde Q_{\mathrm{Had}}\otimes e_t), \qquad \tilde{Q}_{\tilde Q_x} = \tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_x),
+\tilde Q_{\mathrm{cir}} = \tilde{Q}_{\tilde Q_x}(\tilde Q_{\mathrm{Had}}\otimes e_t), \qquad \tilde{Q}_{\tilde Q_x} = \tilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},--}(\vec u_z)\otimes (i \vec e_x),
 $$
 
 and the output state is $\tilde Q_{\mathrm{cir}}\tilde{Ϛ}_{\Psi,0}\tilde Q_{\mathrm{cir}}^{*}$, a single conjugation because $\tilde Q_{\mathrm{cir}}$ is a single gate.
@@ -377,36 +377,36 @@ and the output state is $\tilde Q_{\mathrm{cir}}\tilde{Ϛ}_{\Psi,0}\tilde Q_{\ma
 **Step one: the Hadamard.** Since $\tilde Q_{\mathrm{Had}}$ is Hermitian and $\tilde Q_{\mathrm{Had}}^2 = e_t$, the conjugation of the first factor gives
 
 $$
-\tilde Q_{\mathrm{Had}}\,\tilde\Pi_{\mathrm{id},+}(\vec u_z)\,\tilde Q_{\mathrm{Had}} = \tilde\Pi_{\mathrm{id},+}(\vec u_x),
+\tilde Q_{\mathrm{Had}}\,\tilde\Pi_{\mathrm{id},++}(\vec u_z)\,\tilde Q_{\mathrm{Had}} = \tilde\Pi_{\mathrm{id},++}(\vec u_x),
 $$
 
 computed directly from the quaternion product. So after the Hadamard the state is
 
 $$
-\left(\tilde Q_{\mathrm{Had}}\otimes e_t\right)\tilde{Ϛ}_{\Psi,0}\left(\tilde Q_{\mathrm{Had}}\otimes e_t\right) = \tilde\Pi_{\mathrm{id},+}(\vec u_x)\otimes\tilde\Pi_{\mathrm{id},+}(\vec u_z),
+\left(\tilde Q_{\mathrm{Had}}\otimes e_t\right)\tilde{Ϛ}_{\Psi,0}\left(\tilde Q_{\mathrm{Had}}\otimes e_t\right) = \tilde\Pi_{\mathrm{id},++}(\vec u_x)\otimes\tilde\Pi_{\mathrm{id},++}(\vec u_z),
 $$
 
-the product state $\tilde\Pi_{\mathrm{id},+}(\vec u_x)\otimes\tilde\Pi_{\mathrm{id},+}(\vec u_z)$.
+the product state $\tilde\Pi_{\mathrm{id},++}(\vec u_x)\otimes\tilde\Pi_{\mathrm{id},++}(\vec u_z)$.
 
-**Step two: the CNOT.** Write $\tilde\Pi_{\mathrm{id},\mathrm x} = \tilde\Pi_{\mathrm{id},+}(\vec u_x)$ for the control state and $\tilde\Pi_{\mathrm{id},\mathrm z} = \tilde\Pi_{\mathrm{id},+}(\vec u_z)$ for the target state, with $\tilde\Pi_{\mathrm{id},\pm} = \tilde\Pi_{\mathrm{id},\pm}(\vec u_z)$ the control idempotents; set $\tilde{Q}_{12} = \tilde{Q}_{\tilde Q_x}$. Since $\tilde{Q}_{12} = \tilde{Q}_{12}^{*}$ and $\tilde{Q}_{12}^2 = e_t\otimes e_t$, conjugation by $\tilde{Q}_{12}$ expands into four terms:
+**Step two: the CNOT.** Write $\tilde\Pi_{\mathrm{id},\mathrm x} = \tilde\Pi_{\mathrm{id},++}(\vec u_x)$ for the control state and $\tilde\Pi_{\mathrm{id},\mathrm z} = \tilde\Pi_{\mathrm{id},++}(\vec u_z)$ for the target state, with $\tilde\Pi_{\mathrm{id},++} = \tilde\Pi_{\mathrm{id},++}(\vec u_z),\quad \tilde\Pi_{\mathrm{id},--} = \tilde\Pi_{\mathrm{id},--}(\vec u_z)$ the control idempotents; set $\tilde{Q}_{12} = \tilde{Q}_{\tilde Q_x}$. Since $\tilde{Q}_{12} = \tilde{Q}_{12}^{*}$ and $\tilde{Q}_{12}^2 = e_t\otimes e_t$, conjugation by $\tilde{Q}_{12}$ expands into four terms:
 
 $$
 \tilde{Q}_{12}(\tilde\Pi_{\mathrm{id},\mathrm x}\otimes\tilde\Pi_{\mathrm{id},\mathrm z})\tilde{Q}_{12}
-= \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},+} \otimes \tilde\Pi_{\mathrm{id},\mathrm z}
-+ \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},-} \otimes \tilde\Pi_{\mathrm{id},\mathrm z}\,(i\vec e_x)
-+ \tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},+} \otimes (i\vec e_x)\,\tilde\Pi_{\mathrm{id},\mathrm z}
-+ \tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},-} \otimes (i\vec e_x)\,\tilde\Pi_{\mathrm{id},\mathrm z}\,(i\vec e_x).
+= \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},++} \otimes \tilde\Pi_{\mathrm{id},\mathrm z}
++ \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},--} \otimes \tilde\Pi_{\mathrm{id},\mathrm z}\,(i\vec e_x)
++ \tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},++} \otimes (i\vec e_x)\,\tilde\Pi_{\mathrm{id},\mathrm z}
++ \tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},--} \otimes (i\vec e_x)\,\tilde\Pi_{\mathrm{id},\mathrm z}\,(i\vec e_x).
 $$
 
-The four idempotents evaluate, using $\tilde\Pi_{\mathrm{id},\pm}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}\tilde\Pi_{\mathrm{id},\pm}$ (the transition probability $\tfrac{1}{2}(1 + \vec u_z\cdot\vec u_x) = \tfrac12$) and the Peirce components
+The four idempotents evaluate, using $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}\tilde\Pi_{\mathrm{id},--}$ (the transition probability $\tfrac{1}{2}(1 + \vec u_z\cdot\vec u_x) = \tfrac12$) and the Peirce components
 
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},-} = \tfrac{1}{4}\left(i\vec e_x - \vec e_y\right),
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{4}\left(i\vec e_x - \vec e_y\right),
 \qquad
-\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},+} = \tfrac{1}{4}\left(i\vec e_x + \vec e_y\right),
+\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},\mathrm x}\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{4}\left(i\vec e_x + \vec e_y\right),
 $$
 
-while the target products are $\tilde\Pi_{\mathrm{id},\mathrm z}(i\vec e_x) = \tfrac12(i\vec e_x - \vec e_y)$ and $(i\vec e_x)\tilde\Pi_{\mathrm{id},\mathrm z} = \tfrac12(i\vec e_x + \vec e_y)$, and $(i\vec e_x)\tilde\Pi_{\mathrm{id},\mathrm z}(i\vec e_x) = \tilde\Pi_{\mathrm{id},-}$. Substituting,
+while the target products are $\tilde\Pi_{\mathrm{id},\mathrm z}(i\vec e_x) = \tfrac12(i\vec e_x - \vec e_y)$ and $(i\vec e_x)\tilde\Pi_{\mathrm{id},\mathrm z} = \tfrac12(i\vec e_x + \vec e_y)$, and $(i\vec e_x)\tilde\Pi_{\mathrm{id},\mathrm z}(i\vec e_x) = \tilde\Pi_{\mathrm{id},--}$. Substituting,
 
 $$
 \tilde{Q}_{12}(\tilde\Pi_{\mathrm{id},\mathrm r_x}\otimes\tilde\Pi_{\mathrm{id},\mathrm r_z})\tilde{Q}_{12}
@@ -418,7 +418,7 @@ The right-hand side is the **Bell idempotent** $\tilde\Pi_{\mathrm{id},\epsilon}
 The whole circuit is thus the single element $\tilde Q_{\mathrm{cir}} = \tilde{Q}_{\tilde Q_x}(\tilde Q_{\mathrm{Had}}\otimes e_t)$ of $\mathbb{B}\otimes\mathbb{B}$, and its output is
 
 $$
-\boxed{\;\tilde Q_{\mathrm{cir}}\left[\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes\tilde\Pi_{\mathrm{id},+}(\vec u_z)\right]\tilde Q_{\mathrm{cir}}^{*}
+\boxed{\;\tilde Q_{\mathrm{cir}}\left[\tilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes\tilde\Pi_{\mathrm{id},++}(\vec u_z)\right]\tilde Q_{\mathrm{cir}}^{*}
 = \tfrac{1}{4}\left[e_t\otimes e_t - \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z\right]\;}.
 $$
 
@@ -441,7 +441,7 @@ Equivalently, a channel is a gate if and only if it preserves purity, and if and
 **Irreversibility is a sum.** A channel is irreversible precisely when its Kraus rank is at least two, i.e. when it is a *sum* of conjugations rather than one conjugation. The canonical example is **dephasing** along $\vec u_{\mathrm r}$,
 
 $$
-Ξ_{\mathrm{deph},p}(\tilde{Ϛ}_{\Psi}) = (1-p)\tilde{Ϛ}_{\Psi} + p\left(\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-}\right),
+Ξ_{\mathrm{deph},p}(\tilde{Ϛ}_{\Psi}) = (1-p)\tilde{Ϛ}_{\Psi} + p\left(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},--}\right),
 $$
 
 which acts on the Bloch vector as $\vec s_{\Psi}\mapsto(1-p)\vec s_{\Psi} + p(\vec u_{\mathrm r}\cdot\vec s_{\Psi})\vec u_{\mathrm r}$. Its Bloch matrix is $\operatorname{diag}(1-p,1-p,1)$ in the eigenbasis of $\vec u_{\mathrm r}$, of determinant $(1-p)^2$. A gate acts by a rotation, whose Bloch matrix has determinant $+1$ and is orthogonal; hence for $0<p\leq 1$ the dephasing map **is not a gate**, and no representative of it is a single $*$-unitary conjugation. It is the canonical irreversible channel, and the companion article on decoherence analyses its effect on idempotency in detail.
@@ -449,9 +449,9 @@ which acts on the Bloch vector as $\vec s_{\Psi}\mapsto(1-p)\vec s_{\Psi} + p(\v
 **The same idempotents, used coherently and incoherently.** The sharpest contrast is between two objects built from the same complementary idempotents:
 
 $$
-\tilde{Q}_{\tilde Q} = \tilde\Pi_{\mathrm{id},+}\otimes e_t + \tilde\Pi_{\mathrm{id},-}\otimes\tilde Q \quad\text{(a gate)},
+\tilde{Q}_{\tilde Q} = \tilde\Pi_{\mathrm{id},++}\otimes e_t + \tilde\Pi_{\mathrm{id},--}\otimes\tilde Q \quad\text{(a gate)},
 \qquad
-Ξ(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-} \quad\text{(a channel)}.
+Ξ(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},--} \quad\text{(a channel)}.
 $$
 
 In the first, the idempotents sit inside a **single $*$-unitary element** and the sum is over the two control branches; both branches survive, the coherence between them is retained, and the result is reversible. In the second, the state itself is replaced by the sum of its two projected pieces; the coherence between the branches is discarded, the map contracts the Bloch ball, and the result is irreversible. This is the algebraic content of the familiar statement that a controlled gate is a measurement made coherent: the difference is not in the idempotents but in whether the sum is taken inside one element or between two conjugated states. It is the same reversible/irreversible dichotomy the framework already expresses as $*$-unitary versus idempotent acting elements.
@@ -503,7 +503,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -515,7 +515,7 @@ The standard single-qubit gate set has explicit representatives: the Pauli gates
 
 **Composition** is the algebra product: applying $\tilde Q_{\mathrm{gate},1}$ then $\tilde Q_{\mathrm{gate},2}$ gives $\tilde Q_{\mathrm{gate},2}\tilde Q_{\mathrm{gate},1}$, and the whole circuit is a single element whose action is a single conjugation. The Pauli group is the sixteen-element set $\{\pm e_t,\pm ie_t,\pm \vec e_{\imath},\pm i\vec e_{\imath}\}$, and the Clifford group is its normaliser in the gate group; $H$ and $S$ generate it, and its image in $PU(2)$ is the octahedral rotation group of order $24$.
 
-In the **multi-qubit** arena $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, the controlled gate is $\tilde{Q}_{\tilde Q} = \tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})\otimes\tilde Q$, $*$-unitary by the complementarity of the idempotents and the unitarity of $\tilde Q$. The CNOT, CZ, and SWAP gates have explicit representatives, and the standard circuit identities hold as algebra identities. A worked circuit — Hadamard then CNOT on two qubits — produces the Bell idempotent $\tfrac14(e_t\otimes e_t - \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z)$ from a product state by a single conjugation.
+In the **multi-qubit** arena $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, the controlled gate is $\tilde{Q}_{\tilde Q} = \tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\otimes e_t + \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\otimes\tilde Q$, $*$-unitary by the complementarity of the idempotents and the unitarity of $\tilde Q$. The CNOT, CZ, and SWAP gates have explicit representatives, and the standard circuit identities hold as algebra identities. A worked circuit — Hadamard then CNOT on two qubits — produces the Bell idempotent $\tfrac14(e_t\otimes e_t - \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z)$ from a product state by a single conjugation.
 
 The **contrast with the irreversible channels** is the Kraus-rank dichotomy. A circuit of gates is a gate, hence reversible; inserting a measurement or a dephasing step makes it a channel of Kraus rank at least two, represented by a *sum* of conjugations rather than one. The controlled gate and the measurement channel use the same idempotents; the difference is whether the sum over the outcomes is taken inside a single $*$-unitary element (coherent, reversible) or between conjugated states (incoherent, irreversible). The reformulation is standard quantum information theory in biquaternion notation: it makes the algebraic location of each circuit ingredient explicit without adding physical content.
 
@@ -531,18 +531,18 @@ The **contrast with the irreversible channels** is the Kraus-rank dichotomy. A c
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$ | Quaternion basis, $\vec e_{\imath}^2=-e_t$ |
 | $i$ | Scalar imaginary, $i^2=-1$ |
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | State of a qubit |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | Complementary idempotents |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})=\tfrac12(e_t- i\vec u_{\mathrm r})$ | Complementary idempotents |
 | $\tilde Q\tilde Q^{*}=e_t$ | Gate (matrix-unitary element); $\mathrm{U}(2)$ |
 | $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t$ | Lorentz rotor (unit norm); $SL(2,\mathbb{C})$, not a gate |
 | $Ξ_{\tilde Q}(\tilde{Ϛ}_{\Psi})=\tilde Q\tilde{Ϛ}_{\Psi}\tilde Q^{*}$ | Rotor conjugation (gate action) |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_{\mathrm{Had}})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*}) = 2\langle\tilde\Pi_{\mathrm{id}},\tilde Q_{\mathrm{Had}}\rangle_{*}$ | Scalar-part reading at normalisation (Born rule) |
+| $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*})=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{Had}})=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{Had}}^{*}) = 2\langle\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{Had}}\rangle_{*}$ | Scalar-part reading at normalisation (Born rule) |
 | $\tilde Q_x=i\vec e_x,\ \tilde Q_y=i\vec e_y,\ \tilde Q_z=i\vec e_z$ | Pauli gates |
 | $\tilde Q_{\mathrm{Had}}=\tfrac{i}{\sqrt2}(\vec e_x+\vec e_z)$ | Hadamard gate |
 | $\tilde Q_{\mathrm{ph}}=\tfrac{1}{\sqrt2}(e_t+\vec e_z),\ \tilde Q_{T}=\cos\tfrac{\pi}{8}e_t+\sin\tfrac{\pi}{8}\vec e_z$ | Phase and $T$ gates |
 | $\tilde u_{\mathrm r}(\theta_{\mathrm{rot}})=\cos\tfrac{\theta_{\mathrm{rot}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | General rotation gate |
 | $\mathcal{P}=\{\pm e_t,\pm ie_t,\pm \vec e_{\imath},\pm i\vec e_{\imath}\}$ | Pauli group (16 elements) |
-| $\tilde{Q}_{\tilde Q}=\tilde\Pi_{\mathrm{id},+}\otimes e_t+\tilde\Pi_{\mathrm{id},-}\otimes\tilde Q$ | Controlled gate |
-| $\mathrm{CNOT}=\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t+\tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes(i\vec e_x)$ | Controlled-$X$ |
+| $\tilde{Q}_{\tilde Q}=\tilde\Pi_{\mathrm{id},++}\otimes e_t+\tilde\Pi_{\mathrm{id},--}\otimes\tilde Q$ | Controlled gate |
+| $\mathrm{CNOT}=\tilde\Pi_{\mathrm{id},++}(\vec u_z)\otimes e_t+\tilde\Pi_{\mathrm{id},--}(\vec u_z)\otimes(i\vec e_x)$ | Controlled-$X$ |
 | $\mathrm{SWAP}=\tfrac12(e_t\otimes e_t-\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath})$ | Swap gate |
 | $Ξ(\tilde{Ϛ}_{\Psi})=\sum_l\tilde M_{\mathrm{kraus},l}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},l}^{*}$ | Kraus representation of a channel |
 | $Ξ_{\mathrm{deph},p}$ | Dephasing channel (irreversible, not a gate) |

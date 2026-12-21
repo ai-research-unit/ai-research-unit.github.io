@@ -207,14 +207,14 @@ The split-complex numbers $\mathbb{C}_{\mathrm{spl}}$, $Q=q+jq'$, $j^2=+1$.
 
 The two brackets exchange their inertias with the sign of the square of the coefficient unit: $i^2=-1$ makes the real part of the plain norm indefinite and the star norm definite, while $j^2=+1$ does the reverse. Definite and multiplicative are split across the two brackets, and no single bracket is both, since $(1+j)(1-j)=0$ with $1\pm j\neq0$. The topological norm is $\sqrt{\operatorname{Re}\langle Q\rangle}$, with no modulus sign; the scale of the polar factor is $\sqrt{\lvert\langle Q\rangle_{*}\rvert}$ and is not a norm. Over the dual numbers $\mathbb{C}_{\mathrm{dln}}$ both brackets realify to the rank-one form $q^2$; the algebraic norm is degenerate, and the topology is the Euclidean form $q^2+q'{}^2$ of the coefficient plane, which is not one of the brackets.
 
-The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$, $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with complex $Q_{\mathrm{sc}},Q_{\mathrm{vect}}$ and declared axis $\vec u_{\mathrm r}^{2}=-1$; the marks are the bar and the tessarine sign ${}_{\mathrm{ts}}$, and ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
+The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$, $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with complex $Q_t, Q_r$ and declared axis $\vec u_{\mathrm r}^{2}=-1$; the marks are the bar and the tessarine sign ${}_{\mathrm{ts}}$, and ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
 
 | bracket | form | algebraic norm | value | role |
 |---|---|---|---|---|
-| $\langle\breve Q_1,\breve Q_2\rangle=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$ | plain | $\langle\breve Q\rangle=Q_{\mathrm{sc}}^2+Q_{\mathrm{vect}}^2$ | complex | — |
-| $\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}}=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$ | tessarine | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ | complex | multiplicative; invertibility; zero divisors |
-| $\langle\breve Q_1,\breve Q_2\rangle_{*}=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$ | Hermitian | $\langle\breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^2-\lvert Q_{\mathrm{vect}}\rvert^2$ | real, $(2,2)$ | indefinite |
-| $\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}*}=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$ | tessarine-Hermitian | $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^2+\lvert Q_{\mathrm{vect}}\rvert^2$ | real, $(4,0)$ | definite; topology |
+| $\langle \breve Q_1, \breve Q_2\rangle = Q_{1t}Q_{2t} - Q_{1r}Q_{2r}$ | plain | $\langle \breve Q\rangle = Q_t^{2} - Q_r^{2}$ | complex | — |
+| $\langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}} = Q_{1t}Q_{2t} + Q_{1r}Q_{2r}$ | tessarine | $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$ | complex | multiplicative; invertibility; zero divisors |
+| $\langle \breve Q_1, \breve Q_2\rangle_* = Q_{1t}\bar Q_{2t} - Q_{1r}\bar Q_{2r}$ | Hermitian | $\langle \breve Q\rangle_* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2}$ | real, $(2,2)$ | indefinite |
+| $\langle \breve Q_1, \breve Q_2\rangle_{\mathrm{ts}*} = Q_{1t}\bar Q_{2t} + Q_{1r}\bar Q_{2r}$ | tessarine-Hermitian | $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$ | real, $(4,0)$ | definite; topology |
 
 The tessarine bracket carries the algebra and the tessarine-Hermitian bracket carries the topology. The tessarine norm is the reduced norm, multiplicative and vanishing exactly on the zero divisors, so it decides invertibility. The fourth bracket is definite, so it is not a Krein form.
 

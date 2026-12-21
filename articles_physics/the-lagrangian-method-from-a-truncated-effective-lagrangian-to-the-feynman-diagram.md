@@ -230,7 +230,7 @@ so there is no inverse and no propagator. The statement is not numerical: the ke
 The repair is a fixing condition, and the price is two new sectors. Adding $-\frac{1}{2\zeta}(\partial\cdot A)^{2}$ makes the kernel invertible, and the Faddeev–Popov identity supplies the ghost determinant that keeps unitarity. The resulting propagator is the $R_{\xi}$ family,
 
 $$
-\frac{P}{\Pi-M^{2}}+\frac{\zeta L}{\Pi-\zeta M^{2}},
+\frac{P}{p^{2}-M^{2}}+\frac{\zeta L}{p^{2}-\zeta M^{2}},
 $$
 
 with $\zeta=1$ the Feynman–'t Hooft choice, $\zeta=0$ the Landau choice and $\zeta\to\infty$ the Proca propagator. [Fixing the Representative in the Electroweak Theory](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html) states the three and the $\zeta$-pole that the Goldstone and the ghost share; [The Connection Path Integral](the-connection-path-integral-in-biquaternionic-form.html) states the identity; [BRST Symmetry](brst-symmetry-in-biquaternionic-form.html) states why the ghost's minus sign preserves unitarity.
@@ -239,8 +239,8 @@ The boundary is structural and it is not the algebra's. The kernel is singular b
 
 | the parameter | the propagator | what it is |
 |---|---|---|
-| $\zeta=1$ | $\delta_{\imath\jmath}/(\Pi-M^{2})$ | Feynman–'t Hooft, the pole at the physical mass |
-| $\zeta=0$ | $P/(\Pi-M^{2})$ | Landau, the transverse part alone |
+| $\zeta=1$ | $\delta_{\imath\jmath}/(p^{2}-M^{2})$ | Feynman–'t Hooft, the pole at the physical mass |
+| $\zeta=0$ | $P/(p^{2}-M^{2})$ | Landau, the transverse part alone |
 | $\zeta\to\infty$ | the Proca form | the unitary gauge, the Goldstones removed |
 
 ## The Second Boundary: The Series Is Asymptotic
@@ -321,7 +321,7 @@ All three are properties of the method and not of the algebra. The corpus's cont
 | $g_i(\Lambda)$ | the coefficient of $\mathcal O_i$ at the label $\Lambda$, the Wilson coefficient |
 | $\mathcal O_i[\Xi]$ | an operator built from the fields and their derivatives |
 | $\zeta$ | the gauge-fixing parameter, $\xi$ in the older literature |
-| $M$, $\Pi$ | the mass and the positive momentum invariant of the $R_{\xi}$ propagator |
+| $M$, $p^{2}$ | the mass and the positive momentum invariant of the $R_{\xi}$ propagator |
 | $P$, $L$ | the transverse and longitudinal projectors |
 | $a_{k}$ | the $k$-th coefficient of the toy integral's expansion |
 | $g$ | a coupling, the expansion parameter |

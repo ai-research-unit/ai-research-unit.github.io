@@ -45,11 +45,11 @@ $$
 \tilde{U}\bigl(v_\Xi\otimes e_0\bigr) = v_\Xi\otimes v_\Xi
 \qquad \text{for every normalized } v_\Xi\in S ,
 \qquad\text{equivalently}\qquad
-\tilde{U}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\otimes\tilde\Pi_{\mathrm{id},0}\bigr)\tilde{U}^{*}
-= \tilde\Pi_{\mathrm{id}}(\tilde\Xi)\otimes\tilde\Pi_{\mathrm{id}}(\tilde\Xi),
+\tilde{U}\bigl(\tilde Q_{\mathrm{id}}(\tilde\Xi)\otimes\tilde Q_{\mathrm{id},0}\bigr)\tilde{U}^{*}
+= \tilde Q_{\mathrm{id}}(\tilde\Xi)\otimes\tilde Q_{\mathrm{id}}(\tilde\Xi),
 $$
 
-with $\tilde Q\tilde Q^{*} = \tilde Q^{*}\tilde Q = e_t\otimes e_t$. The blank $e_0$ is a fixed unit vector of the second factor, with idempotent $\tilde\Pi_{\mathrm{id},0}=e_0e_0^{*}$, and $v_\Xi\in S$ is the auxiliary module vector representing the input ray, and the requirement is that the same $\tilde Q$ clones every input. This is the form in which the obstruction is transparent.
+with $\tilde Q\tilde Q^{*} = \tilde Q^{*}\tilde Q = e_t\otimes e_t$. The blank $e_0$ is a fixed unit vector of the second factor, with idempotent $\tilde Q_{\mathrm{id},0}=e_0e_0^{*}$, and $v_\Xi\in S$ is the auxiliary module vector representing the input ray, and the requirement is that the same $\tilde Q$ clones every input. This is the form in which the obstruction is transparent.
 
 ## The Algebraic Obstruction
 
@@ -77,10 +77,10 @@ $$
 Equating the two evaluations gives $\langle v_\Xi,v_{\mathrm{alt}}\rangle=\langle v_\Xi,v_{\mathrm{alt}}\rangle^2$, so $\langle v_\Xi,v_{\mathrm{alt}}\rangle\in\{0,1\}$. In terms of the **normalised Hermitian form of the idempotents**, read in the scalar part — the modulus squared of the inner product —
 
 $$
-\boxed{\;2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)
-= \Bigl(2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\Bigr)^{2}
+\boxed{\;2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)
+= \Bigl(2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\Bigr)^{2}
 \qquad\Longrightarrow\qquad
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\in\{0,1\}\;}.
+2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\in\{0,1\}\;}.
 $$
 
 The pairing is $1$ only for $\tilde{Ξ}=\xi_{\mathrm{alt}}$ up to phase, and $0$ only for orthogonal states.
@@ -104,11 +104,11 @@ v_\Xi = e_0, \qquad v_{\mathrm{alt}} = \tfrac{1}{\sqrt2}\bigl(e_0 + e_1\bigr),
 \bigl|\langle v_\Xi,v_{\mathrm{alt}}\rangle\bigr|^2 = \tfrac12 .
 $$
 
-The normalised Hermitian form, read through the scalar part, is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \tfrac12$, strictly inside $(0,1)$. A cloning $*$-unitary would have to send both $v_\Xi\otimes e_0\mapsto v_\Xi\otimes v_\Xi$ and $v_{\mathrm{alt}}\otimes e_0\mapsto v_{\mathrm{alt}}\otimes v_{\mathrm{alt}}$, preserving the overlap $\tfrac{1}{\sqrt2}$ while the two-copy overlap would be $\tfrac12$; the unitarity would demand $\tfrac{1}{\sqrt2} = \tfrac12$, which is false. In the idempotent form, it would demand $\tfrac12 = \tfrac14$. Hence no $*$-unitary clones even this elementary pair. This computation was verified directly: the two-copy overlap was computed as $1/2$ against the one-copy overlap $1/\sqrt2\approx 0.7071$, and they differ.
+The normalised Hermitian form, read through the scalar part, is $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \tfrac12$, strictly inside $(0,1)$. A cloning $*$-unitary would have to send both $v_\Xi\otimes e_0\mapsto v_\Xi\otimes v_\Xi$ and $v_{\mathrm{alt}}\otimes e_0\mapsto v_{\mathrm{alt}}\otimes v_{\mathrm{alt}}$, preserving the overlap $\tfrac{1}{\sqrt2}$ while the two-copy overlap would be $\tfrac12$; the unitarity would demand $\tfrac{1}{\sqrt2} = \tfrac12$, which is false. In the idempotent form, it would demand $\tfrac12 = \tfrac14$. Hence no $*$-unitary clones even this elementary pair. This computation was verified directly: the two-copy overlap was computed as $1/2$ against the one-copy overlap $1/\sqrt2\approx 0.7071$, and they differ.
 
 ### Cloning versus copying
 
-For an orthogonal family — for instance the two states of any idempotent basis $\{\tilde\Pi_{\mathrm{id},+}(\vec u),\tilde\Pi_{\mathrm{id},-}(\vec u)\}$ — cloning is possible: the $*$-unitary that copies in that basis, $\tilde Q(e_0\otimes e_0)=e_0\otimes e_0$, $\tilde Q(e_1\otimes e_0)=e_1\otimes e_1$, does the job. This is not quantum cloning but classical copying in a known basis, and it uses no information about the state beyond the bit that distinguishes the two orthogonal alternatives. The theorem's content is that the ability to copy in one basis confers no ability to copy in any other.
+For an orthogonal family — for instance the two states of any idempotent basis $\{\tilde\Pi_{\mathrm{id},++}(\vec u),\tilde\Pi_{\mathrm{id},--}(\vec u)\}$ — cloning is possible: the $*$-unitary that copies in that basis, $\tilde Q(e_0\otimes e_0)=e_0\otimes e_0$, $\tilde Q(e_1\otimes e_0)=e_1\otimes e_1$, does the job. This is not quantum cloning but classical copying in a known basis, and it uses no information about the state beyond the bit that distinguishes the two orthogonal alternatives. The theorem's content is that the ability to copy in one basis confers no ability to copy in any other.
 
 ## The Obstruction is Linearity
 
@@ -137,7 +137,7 @@ whenever the cross terms do not cancel, i.e. whenever the states are not orthogo
 The obstruction is absolute for perfect cloning, so the useful question is how well one can do. For the qubit the optimal universal cloner is known: it takes one copy of an arbitrary state and produces two, each with fidelity
 
 $$
-\boxed{\;F = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde{Ϛ}_{\Psi,\text{out},1}\bigr) = \frac{5}{6} = 0.8333\ldots\;} ,
+\boxed{\;F = 2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde\Xi)\tilde{Ϛ}_{\Psi,\text{out},1}\bigr) = \frac{5}{6} = 0.8333\ldots\;} ,
 $$
 
 uniformly in $v_\Xi$, and no cloner does better. This is the **Bužek–Hillery bound**, and the machine that attains it is the Bužek–Hillery cloner.
@@ -163,7 +163,7 @@ $$
 v_\Xi(\theta,\theta_{\mathrm{azm}}) = \cos\tfrac{\theta}{2}\,e_0 + \exp(i\theta_{\mathrm{azm}})\sin\tfrac{\theta}{2}\,e_1 ,
 $$
 
-gives $2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde{Ϛ}_{\Psi,\text{out},1}\bigr) = 5/6$ for every $\theta$ and $\theta_{\mathrm{azm}}$, to machine precision. This was verified numerically on a sample of twenty superpositions; the fidelity was constant at $0.833333$.
+gives $2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde\Xi)\tilde{Ϛ}_{\Psi,\text{out},1}\bigr) = 5/6$ for every $\theta$ and $\theta_{\mathrm{azm}}$, to machine precision. This was verified numerically on a sample of twenty superpositions; the fidelity was constant at $0.833333$.
 
 ### Comparison with measurement and preparation
 
@@ -171,10 +171,10 @@ A classical strategy is to measure the input and prepare two copies of the best 
 
 ### The fidelity as the normalised Hermitian form, read through the scalar part
 
-The fidelity is the normalised Hermitian form, read through the scalar part: for a pure target state $\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})$ and an output state $\tilde{Ϛ}_{\Psi,\text{out}}$,
+The fidelity is the normalised Hermitian form, read through the scalar part: for a pure target state $\tilde Q_{\mathrm{id}}(\tilde{Ξ})$ and an output state $\tilde{Ϛ}_{\Psi,\text{out}}$,
 
 $$
-F = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\,\tilde{Ϛ}_{\Psi,\text{out}}\bigr),
+F = 2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde\Xi)\,\tilde{Ϛ}_{\Psi,\text{out}}\bigr),
 $$
 
 the same pairing that gives the Born rule. The no-cloning obstruction and its approximate version are therefore both statements about this pairing: perfect cloning would require the pairing of input and clone to attain its maximum $1$ for every input, while the optimal cloner attains $5/6$ uniformly.
@@ -235,7 +235,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -244,20 +244,20 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 The no-cloning theorem states that no physical process copies an unknown quantum state. In the biquaternion framework the distinguishability of two rays is the normalised Hermitian form of their idempotents, read in the scalar part,
 
 $$
-\bigl|\langle v_\Xi,v_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) \in [0,1],
+\bigl|\langle v_\Xi,v_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde\Xi)\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) \in [0,1],
 $$
 
 and a cloning $*$-unitary would have to preserve this pairing, because it is an overlap, while the pairing of two independent copies is its square. Equating the two requires
 
 $$
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) = \Bigl(2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\Bigr)^{2},
+2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) = \Bigl(2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\Bigr)^{2},
 \qquad\text{hence}\qquad
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\in\{0,1\}.
+2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\in\{0,1\}.
 $$
 
 Perfect universal cloning is therefore possible exactly for pairwise orthogonal families, where the states are classical alternatives; for any two non-orthogonal rays of the defining module it is impossible. Equivalently, the cloning target $\tilde{Ϛ}_{\Psi}\mapsto\tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi}$ is quadratic while every physical evolution is affine on the cone slice of $\mathbb{B}_{\Psi}$, and the mismatch is the obstruction.
 
-Approximate cloning quantifies the failure. The optimal universal qubit cloner — the Bužek–Hillery machine, transcribed into the tensor-product algebra and verified here — clones every state with fidelity $5/6$, above the best measurement-and-preparation fidelity $2/3$; the fidelity is the normalised Hermitian form, read through the scalar part $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde{Ϛ}_{\Psi,\text{out}}^{*})$ of input and output. The companion no-go theorems (no-deleting, no-broadcasting) are the same obstruction in the mirror or in the mixed-state setting.
+Approximate cloning quantifies the failure. The optimal universal qubit cloner — the Bužek–Hillery machine, transcribed into the tensor-product algebra and verified here — clones every state with fidelity $5/6$, above the best measurement-and-preparation fidelity $2/3$; the fidelity is the normalised Hermitian form, read through the scalar part $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde{Ϛ}_{\Psi,\text{out}}^{*})$ of input and output. The companion no-go theorems (no-deleting, no-broadcasting) are the same obstruction in the mirror or in the mixed-state setting.
 
 ## Summary of Notation
 
@@ -266,13 +266,13 @@ Approximate cloning quantifies the failure. The optimal universal qubit cloner �
 | $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$ | Two-qubit algebra (input and blank) |
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (states) |
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$; $i$ | Quaternion units; central imaginary |
-| $\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})$ | Rank-one idempotent of a pure state |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \lvert\langle v_\Xi,v_{\mathrm{alt}}\rangle\rvert^2$ | The Hermitian form, read in the scalar part (distinguishability) |
+| $\tilde Q_{\mathrm{id}}(\tilde{Ξ})$ | Rank-one idempotent of a pure state |
+| $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \lvert\langle v_\Xi,v_{\mathrm{alt}}\rangle\rvert^2$ | The Hermitian form, read in the scalar part (distinguishability) |
 | $\tilde Q$ | Cloning $*$-unitary, $\tilde Q\tilde Q^{*} = e_t\otimes e_t$ |
 | $Ξ$ | Cloning channel, completely positive and scalar-part preserving |
 | $Ξ(\tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi,0}) = \tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi}$ | Cloning requirement |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = (2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}))^2$ | Algebraic obstruction |
-| $F = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde{Ϛ}_{\Psi,\text{out}}^{*})$ | Cloning fidelity |
+| $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = (2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde Q_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}))^2$ | Algebraic obstruction |
+| $F = 2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}(\tilde{Ξ})\tilde{Ϛ}_{\Psi,\text{out}}^{*})$ | Cloning fidelity |
 | $F = 5/6$ | Bužek–Hillery optimal universal fidelity |
 | $F = 2/3$ | Measurement-and-preparation fidelity |
 | $v_\Xi(\theta,\theta_{\mathrm{azm}})$ | Test superposition family |

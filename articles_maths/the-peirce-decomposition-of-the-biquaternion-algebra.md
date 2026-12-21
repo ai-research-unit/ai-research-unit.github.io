@@ -2,12 +2,16 @@
 
 ## Introduction
 
-The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has complex dimension four. A complete orthogonal family of two nonzero idempotents, an element pair $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ with
+The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has complex dimension four. A complete orthogonal family of two nonzero idempotents, an element pair $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ with
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,\qquad
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t},
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t},
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t},
 $$
 
 cuts $\mathbb{B}$ into four complex lines
@@ -24,31 +28,35 @@ The article defines the family and the four lines, proves that each line is one-
 
 ## The Family
 
-**Definition.** A family $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ is **complete, orthogonal and idempotent** when
+**Definition.** A family $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ is **complete, orthogonal and idempotent** when
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,\qquad
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t}.
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t}.
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t}.
 $$
 
-It is **nondegenerate** when $\tilde\Pi_{\mathrm{id},\pm}\ne0$. The signs $+$ and $-$ are the two labels of the pair; exchanging them exchanges the two indices everywhere and leaves the unordered family unchanged.
+It is **nondegenerate** when $\tilde\Pi_{\mathrm{id},++}\ne0,\quad \tilde\Pi_{\mathrm{id},--}\ne0$. The signs $+$ and $-$ are the two labels of the pair; exchanging them exchanges the two indices everywhere and leaves the unordered family unchanged.
 
 **The family is not canonical.** The algebra carries no preferred family. Different families give different cuts of the same algebra.
 
 ## From One Idempotent to Its Complement
 
-**Proposition.** Let $\tilde\Pi_{\mathrm{id}}\in\mathbb{B}$ be an idempotent with $\tilde\Pi_{\mathrm{id}}\ne0$ and $\tilde\Pi_{\mathrm{id}}\ne e_{t}$. Put $\tilde\Pi_{\mathrm{id}}'=e_{t}-\tilde\Pi_{\mathrm{id}}$. Then $\tilde\Pi_{\mathrm{id}}'$ is idempotent, nonzero, orthogonal to $\tilde\Pi_{\mathrm{id}}$, and $\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'=e_{t}$. Conversely every nondegenerate complete family of two idempotents is obtained in this way from either of its members.
+**Proposition.** Let $\tilde Q_{\mathrm{id}}\in\mathbb{B}$ be an idempotent with $\tilde Q_{\mathrm{id}}\ne0$ and $\tilde Q_{\mathrm{id}}\ne e_{t}$. Put $\tilde Q_{\mathrm{id}}'=e_{t}-\tilde Q_{\mathrm{id}}$. Then $\tilde Q_{\mathrm{id}}'$ is idempotent, nonzero, orthogonal to $\tilde Q_{\mathrm{id}}$, and $\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}'=e_{t}$. Conversely every nondegenerate complete family of two idempotents is obtained in this way from either of its members.
 
-**Proof.** $(\tilde\Pi_{\mathrm{id}}')^{2}=e_{t}-2\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}^{2}=e_{t}-\tilde\Pi_{\mathrm{id}}=\tilde\Pi_{\mathrm{id}}'$, and $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=\tilde\Pi_{\mathrm{id}}-\tilde\Pi_{\mathrm{id}}^{2}=0=\tilde\Pi_{\mathrm{id}}'\tilde\Pi_{\mathrm{id}}$. The member $\tilde\Pi_{\mathrm{id}}'$ is nonzero because $\tilde\Pi_{\mathrm{id}}\ne e_{t}$, and $\tilde\Pi_{\mathrm{id}}$ is nonzero by hypothesis. The converse is the computation $e_{t}-\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},-}$ and $e_{t}-\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},+}$.
+**Proof.** $(\tilde Q_{\mathrm{id}}')^{2}=e_{t}-2\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}^{2}=e_{t}-\tilde Q_{\mathrm{id}}=\tilde Q_{\mathrm{id}}'$, and $\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{id}}'=\tilde Q_{\mathrm{id}}-\tilde Q_{\mathrm{id}}^{2}=0=\tilde Q_{\mathrm{id}}'\tilde Q_{\mathrm{id}}$. The member $\tilde Q_{\mathrm{id}}'$ is nonzero because $\tilde Q_{\mathrm{id}}\ne e_{t}$, and $\tilde Q_{\mathrm{id}}$ is nonzero by hypothesis. The converse is the computation $e_{t}-\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},--}$ and $e_{t}-\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},++}$.
 
 The proposition says that the family is the same data as a nontrivial idempotent, together with the choice of which member carries the label $+$. The Peirce corners of the pair are
 
 $$
-\mathbb{B}_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}},\qquad
-\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}',\qquad
-\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id}}'\mathbb{B}\tilde\Pi_{\mathrm{id}},\qquad
-\mathbb{B}_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id}}'\mathbb{B}\tilde\Pi_{\mathrm{id}}'.
+\mathbb{B}_{++}=\tilde Q_{\mathrm{id}}\mathbb{B}\tilde Q_{\mathrm{id}},\qquad
+\mathbb{B}_{+-}=\tilde Q_{\mathrm{id}}\mathbb{B}\tilde Q_{\mathrm{id}}',\qquad
+\mathbb{B}_{-+}=\tilde Q_{\mathrm{id}}'\mathbb{B}\tilde Q_{\mathrm{id}},\qquad
+\mathbb{B}_{--}=\tilde Q_{\mathrm{id}}'\mathbb{B}\tilde Q_{\mathrm{id}}'.
 $$
 
 ## The Peirce Decompositions
@@ -62,13 +70,13 @@ $$
 **Theorem.** Each $\mathbb{B}_{st}$ is a complex line, and
 
 $$
-\mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-}.
+\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--}.
 $$
 
 **Proof.** The sum is direct: if $\sum_{s,t}Q_{st}=0$ with $Q_{st}\in\mathbb{B}_{st}$, then multiplying on the left by $\tilde\Pi_{\mathrm{id},s}$ and on the right by $\tilde\Pi_{\mathrm{id},t}$ gives $Q_{st}=0$. It is all of $\mathbb{B}$ because
 
 $$
-\tilde Q=(\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-})\tilde Q(\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-})
+\tilde Q=(\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--})\tilde Q(\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--})
 =\sum_{s,t}\tilde\Pi_{\mathrm{id},s}\tilde Q\tilde\Pi_{\mathrm{id},t}
 $$
 
@@ -79,11 +87,11 @@ for every $\tilde Q\in\mathbb{B}$. Each corner is nonzero: the diagonal corner c
 The four lines are the whole content of the cut. The diagonal lines are
 
 $$
-\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
-\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++},\qquad
+\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},--},
 $$
 
-and the two mixed lines are nilpotent lines: every element of $\mathbb{B}_{\mathrm{nil},+}$ or of $\mathbb{B}_{\mathrm{nil},-}$ squares to zero. The idempotents $\tilde\Pi_{\mathrm{id},\pm}$ are primitive, because their corners are lines. The coarse split by the single idempotent $\tilde\Pi_{\mathrm{id},+}$ and the fine split by the pair have the same four corners.
+and the two mixed lines are nilpotent lines: every element of $\mathbb{B}_{+-}$ or of $\mathbb{B}_{-+}$ squares to zero. The idempotents $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ are primitive, because their corners are lines. The coarse split by the single idempotent $\tilde\Pi_{\mathrm{id},++}$ and the fine split by the pair have the same four corners.
 
 **The family has four real parameters.** Under the matrix model $\mathbb{B}\cong M_{2}(\mathbb{C})$, a nontrivial idempotent is a rank-one projection: its image is a line in $\mathbb{C}^{2}$ and its kernel is a complementary line. The image is a point of $\mathbb{P}^{1}$, of one complex parameter, and the kernel is a point of $\mathbb{P}^{1}$ different from the image, of one complex parameter. The family therefore has complex dimension two, that is real dimension four. The labels $+$ and $-$ are discrete and do not change the dimension.
 
@@ -123,43 +131,43 @@ $$
 
 | Corner | Left index | Right index |
 |---|---|---|
-| $\mathbb{B}_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},+}$ |
-| $\mathbb{B}_{\mathrm{nil},+}$ | $\tilde\Pi_{\mathrm{id},+}$ | $\tilde\Pi_{\mathrm{id},-}$ |
-| $\mathbb{B}_{\mathrm{nil},-}$ | $\tilde\Pi_{\mathrm{id},-}$ | $\tilde\Pi_{\mathrm{id},+}$ |
-| $\mathbb{B}_{\mathrm{id},-}$ | $\tilde\Pi_{\mathrm{id},-}$ | $\tilde\Pi_{\mathrm{id},-}$ |
+| $\mathbb{B}_{++}$ | $\tilde\Pi_{\mathrm{id},++}$ | $\tilde\Pi_{\mathrm{id},++}$ |
+| $\mathbb{B}_{+-}$ | $\tilde\Pi_{\mathrm{id},++}$ | $\tilde\Pi_{\mathrm{id},--}$ |
+| $\mathbb{B}_{-+}$ | $\tilde\Pi_{\mathrm{id},--}$ | $\tilde\Pi_{\mathrm{id},++}$ |
+| $\mathbb{B}_{--}$ | $\tilde\Pi_{\mathrm{id},--}$ | $\tilde\Pi_{\mathrm{id},--}$ |
 
 The diagonal lines have equal indices and the mixed lines have different indices. The two indices are the Peirce indices.
 
 ## The Two Mixed Components
 
-**Proposition.** Let $u\in\mathbb{B}_{\mathrm{nil},+}$ be nonzero. Left multiplication by $u$ is an isomorphism from $\mathbb{B}_{\mathrm{nil},-}$ onto $\mathbb{B}_{\mathrm{id},+}$, maps $\mathbb{B}_{\mathrm{id},-}$ onto $\mathbb{B}_{\mathrm{nil},+}$, and kills $\mathbb{B}_{\mathrm{id},+}$ and $\mathbb{B}_{\mathrm{nil},+}$. Let $v\in\mathbb{B}_{\mathrm{nil},-}$ be nonzero. Left multiplication by $v$ is an isomorphism from $\mathbb{B}_{\mathrm{id},+}$ onto $\mathbb{B}_{\mathrm{nil},-}$, maps $\mathbb{B}_{\mathrm{nil},+}$ onto $\mathbb{B}_{\mathrm{id},-}$, and kills $\mathbb{B}_{\mathrm{nil},-}$ and $\mathbb{B}_{\mathrm{id},-}$.
+**Proposition.** Let $u\in\mathbb{B}_{+-}$ be nonzero. Left multiplication by $u$ is an isomorphism from $\mathbb{B}_{-+}$ onto $\mathbb{B}_{++}$, maps $\mathbb{B}_{--}$ onto $\mathbb{B}_{+-}$, and kills $\mathbb{B}_{++}$ and $\mathbb{B}_{+-}$. Let $v\in\mathbb{B}_{-+}$ be nonzero. Left multiplication by $v$ is an isomorphism from $\mathbb{B}_{++}$ onto $\mathbb{B}_{-+}$, maps $\mathbb{B}_{+-}$ onto $\mathbb{B}_{--}$, and kills $\mathbb{B}_{-+}$ and $\mathbb{B}_{--}$.
 
-**Proof.** The corner rule gives $u\mathbb{B}_{\mathrm{nil},-}\subseteq\mathbb{B}_{\mathrm{id},+}$, $u\mathbb{B}_{\mathrm{id},+}=0$, $u\mathbb{B}_{\mathrm{id},-}\subseteq\mathbb{B}_{\mathrm{nil},+}$ with $u\tilde\Pi_{\mathrm{id},-}=u\ne0$, and $u\mathbb{B}_{\mathrm{nil},+}=0$. The product $\mathbb{B}_{\mathrm{nil},+}\mathbb{B}_{\mathrm{nil},-}$ is nonzero by the lemma of §*The Peirce Decompositions*, and $\mathbb{B}_{\mathrm{nil},-}$ is a line, so $u\mathbb{B}_{\mathrm{nil},-}\ne0$ for every nonzero $u$. A nonzero linear map between two lines is an isomorphism. The same argument with the signs exchanged gives the statement for $v$, and $v\tilde\Pi_{\mathrm{id},+}=v\ne0$ is the direct witness.
+**Proof.** The corner rule gives $u\mathbb{B}_{-+}\subseteq\mathbb{B}_{++}$, $u\mathbb{B}_{++}=0$, $u\mathbb{B}_{--}\subseteq\mathbb{B}_{+-}$ with $u\tilde\Pi_{\mathrm{id},--}=u\ne0$, and $u\mathbb{B}_{+-}=0$. The product $\mathbb{B}_{+-}\mathbb{B}_{-+}$ is nonzero by the lemma of §*The Peirce Decompositions*, and $\mathbb{B}_{-+}$ is a line, so $u\mathbb{B}_{-+}\ne0$ for every nonzero $u$. A nonzero linear map between two lines is an isomorphism. The same argument with the signs exchanged gives the statement for $v$, and $v\tilde\Pi_{\mathrm{id},++}=v\ne0$ is the direct witness.
 
-The two isomorphisms are inverse up to the normalization of the pair. If $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},-}$ satisfy
+The two isomorphisms are inverse up to the normalization of the pair. If $\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+}$ satisfy
 
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},
 $$
 
-then left multiplication by $\vec\Pi_{\mathrm{nil},-}$ is the inverse of left multiplication by $\vec\Pi_{\mathrm{nil},+}$ on $\mathbb{B}_{\mathrm{nil},-}$, and the two maps are inverse isomorphisms between $\mathbb{B}_{\mathrm{nil},-}$ and $\mathbb{B}_{\mathrm{id},+}$. Without the normalization, the pair is defined only up to reciprocal scale, and that scale is the frame group treated in *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. No basis of either line is fixed by the family.
+then left multiplication by $\vec\Pi_{\mathrm{nil},-+}$ is the inverse of left multiplication by $\vec\Pi_{\mathrm{nil},+-}$ on $\mathbb{B}_{-+}$, and the two maps are inverse isomorphisms between $\mathbb{B}_{-+}$ and $\mathbb{B}_{++}$. Without the normalization, the pair is defined only up to reciprocal scale, and that scale is the frame group treated in *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. No basis of either line is fixed by the family.
 
 ## The Hermitian Halves of a Mixed Corner
 
 **A nilpotent splits into one element of each half.**
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,i\vec u_{\mathrm r3}\qquad(\text{Hermitian}),\qquad
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr)=\tfrac12\,\vec u_{\mathrm r2}\qquad(\text{anti-Hermitian}).
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}\bigr)=\tfrac12\,i\vec u_{\mathrm r3}\qquad(\text{Hermitian}),\qquad
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr)=\tfrac12\,\vec u_{\mathrm r2}\qquad(\text{anti-Hermitian}).
 $$
 
 The first is Hermitian because $i\vec u_{\mathrm r3}$ is a real axis dressed by the central $i$; the second is anti-Hermitian because a real pure element is. This is the mirror relation $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$ inside a single corner: one corner element, two halves, one in each sector. The map is invertible,
 
 $$
-\vec\Pi_{\mathrm{nil},+}=\Phi_3+\Phi_2,\qquad \vec\Pi_{\mathrm{nil},-}=\Phi_3-\Phi_2,
+\vec\Pi_{\mathrm{nil},+-}=\Phi_3+\Phi_2,\qquad \vec\Pi_{\mathrm{nil},-+}=\Phi_3-\Phi_2,
 \qquad
-\Phi_3:=\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}\bigr),\quad \Phi_2:=\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr),
+\Phi_3:=\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}+\vec\Pi_{\mathrm{nil},-+}\bigr),\quad \Phi_2:=\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr),
 $$
 
 so the two halves are a change of coordinates on the same two real dimensions: no freedom is removed and none is added. What they change is **type** — $\Phi_3$ is Hermitian and $\Phi_2$ anti-Hermitian — and that is the only reason the pair looks more natural than the nilpotents themselves.
@@ -167,8 +175,8 @@ so the two halves are a change of coordinates on the same two real dimensions: n
 **The anti-Hermitian half exchanges the idempotents.**
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr)\,\tilde\Pi_{\mathrm{id},+}
-=\tilde\Pi_{\mathrm{id},-}\,\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-}\bigr).
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr)\,\tilde\Pi_{\mathrm{id},++}
+=\tilde\Pi_{\mathrm{id},--}\,\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},-+}\bigr).
 $$
 
 So the operation that carries one value of an element into the other is the anti-Hermitian half of a nilpotent, and its direction is a real transverse axis: the generator is transverse, the transverse plane is two-dimensional, and every direction in it is an equally good generator. Which one is used is a choice of frame and not a property of the algebra.
@@ -176,7 +184,9 @@ So the operation that carries one value of an element into the other is the anti
 **Both halves are transverse.** Neither $\vec u_{\mathrm r2}$ nor $\vec u_{\mathrm r3}$ has a component along $\vec u_{\mathrm r}$; both lie in $\vec u_{\mathrm r}^{\perp}$. The nilpotents carry nothing about the axis itself, only about the plane perpendicular to it. The whole of the axis is in the idempotents, which is also why
 
 $$
-\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},\pm}=\tilde\Pi_{\mathrm{id},\pm}\vec u_{\mathrm r}=\mp i\tilde\Pi_{\mathrm{id},\pm},
+\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},++}\vec u_{\mathrm r}=- i\tilde\Pi_{\mathrm{id},++},
+,\qquad 
+\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\vec u_{\mathrm r}=+ i\tilde\Pi_{\mathrm{id},--},
 $$
 
 so that the idempotents are the eigenlines of the axis.
@@ -184,15 +194,15 @@ so that the idempotents are the eigenlines of the axis.
 **Under a rotation of the transverse frame the halves rotate with it.** With $\vec u_{\mathrm r2}'=\cos\varphi\,\vec u_{\mathrm r2}+\sin\varphi\,\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r3}'=-\sin\varphi\,\vec u_{\mathrm r2}+\cos\varphi\,\vec u_{\mathrm r3}$,
 
 $$
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'+\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,i\vec u_{\mathrm r3}',
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}'+\vec\Pi_{\mathrm{nil},-+}'\bigr)=\tfrac12\,i\vec u_{\mathrm r3}',
 \qquad
-\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+}'-\vec\Pi_{\mathrm{nil},-}'\bigr)=\tfrac12\,\vec u_{\mathrm r2}',
+\tfrac12\bigl(\vec\Pi_{\mathrm{nil},+-}'-\vec\Pi_{\mathrm{nil},-+}'\bigr)=\tfrac12\,\vec u_{\mathrm r2}',
 $$
 
-*Proof.* The primed nilpotents are $e^{\mp i\varphi}\vec\Pi_{\mathrm{nil},\pm}$, so
+*Proof.* The primed nilpotents are $e^{- i\varphi}\vec\Pi_{\mathrm{nil},+-},\quad e^{+ i\varphi}\vec\Pi_{\mathrm{nil},-+}$, so
 
 $$
-\tfrac12\bigl(e^{-i\varphi}\vec\Pi_{\mathrm{nil},+}+e^{i\varphi}\vec\Pi_{\mathrm{nil},-}\bigr)
+\tfrac12\bigl(e^{-i\varphi}\vec\Pi_{\mathrm{nil},+-}+e^{i\varphi}\vec\Pi_{\mathrm{nil},-+}\bigr)
 =\tfrac14\Bigl[\vec u_{\mathrm r2}\bigl(e^{-i\varphi}-e^{i\varphi}\bigr)+i\vec u_{\mathrm r3}\bigl(e^{-i\varphi}+e^{i\varphi}\bigr)\Bigr]
 =\tfrac12\bigl(-i\sin\varphi\,\vec u_{\mathrm r2}+i\cos\varphi\,\vec u_{\mathrm r3}\bigr)=\tfrac12\,i\vec u_{\mathrm r3}',
 $$
@@ -206,8 +216,8 @@ So the Hermitian half of the corner is canonical up to a sign of the axis $\vec 
 **The diagonal lines form a subalgebra, and the mixed part is stable under it on both sides.** Put
 
 $$
-A_{0}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-},\qquad
-A_{1}=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}.
+A_{0}=\mathbb{B}_{++}\oplus\mathbb{B}_{--},\qquad
+A_{1}=\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}.
 $$
 
 The product rule reads
@@ -219,7 +229,7 @@ A_{1}A_{0}\subseteq A_{1},\qquad
 A_{1}A_{1}\subseteq A_{0}.
 $$
 
-Here $A_{0}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$ is the commutative algebra $\mathbb{C}\times\mathbb{C}$ with unit $e_{t}$, and $A_{1}$ is the sum of the two mixed lines. The parity of a corner $\mathbb{B}_{st}$ is the product $st$, which is $+1$ on the diagonal and $-1$ on the mixed lines. The parity is a consequence of the two-term family; it is not an extra input.
+Here $A_{0}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$ is the commutative algebra $\mathbb{C}\times\mathbb{C}$ with unit $e_{t}$, and $A_{1}$ is the sum of the two mixed lines. The parity of a corner $\mathbb{B}_{st}$ is the product $st$, which is $+1$ on the diagonal and $-1$ on the mixed lines. The parity is a consequence of the two-term family; it is not an extra input.
 
 **The corners are eigenspaces, and the index is a weight.** The corners are not only the blocks of the product rule. Each is the joint eigenspace of the two multipliers by the imaginary axis,
 
@@ -242,37 +252,37 @@ The family gives the four lines and their multiplication. It gives no element of
 The standard family is
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\frac{e_{t}+i\vec e_{z}}{2},\qquad
-\tilde\Pi_{\mathrm{id},-}=\frac{e_{t}-i\vec e_{z}}{2}.
+\tilde\Pi_{\mathrm{id},++}=\frac{e_{t}+i\vec e_{z}}{2},\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{e_{t}-i\vec e_{z}}{2}.
 $$
 
 It is complete, orthogonal and idempotent: the two squares are the two idempotents, the product is zero, and the sum is $e_{t}$. The four lines are spanned by
 
 $$
-\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},+}=\frac{i\vec e_{x}-\vec e_{y}}{2},\qquad
-\vec\Pi_{\mathrm{nil},-}=\frac{i\vec e_{x}+\vec e_{y}}{2},\qquad
-\tilde\Pi_{\mathrm{id},-},
+\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},+-}=\frac{i\vec e_{x}-\vec e_{y}}{2},\qquad
+\vec\Pi_{\mathrm{nil},-+}=\frac{i\vec e_{x}+\vec e_{y}}{2},\qquad
+\tilde\Pi_{\mathrm{id},--},
 $$
 
-with $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},-}$. The products are
+with $\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+}$. The products are
 
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+},
+\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},++},
 $$
 
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},+}^{2}=\vec\Pi_{\mathrm{nil},-}^{2}=0,
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}^{2}=\vec\Pi_{\mathrm{nil},-+}^{2}=0,
 $$
 
 and the other four products vanish. The standard family is Hermitian; it is one family among the four-real-parameter family of nontrivial idempotents, not a preferred one.
 
 ## Summary
 
-A nondegenerate complete family $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ of two idempotents gives the four complex lines $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$, each of dimension one, with the product rule $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$. The diagonal lines are spanned by the idempotents and the mixed lines are nilpotent lines. The left and right Peirce indices are the two idempotents acting as the identity, and the mixed lines have different indices. The diagonal part is the subalgebra $\mathbb{C}\times\mathbb{C}$ and the two mixed lines are stable under multiplication by it on both sides; the cut carries a parity. The family has four real parameters and is not canonical. It fixes the four lines but no element inside a mixed line, no basis and no frame freedom. One family gives one Peirce decomposition, and the algebra carries one for each family it carries.
+A nondegenerate complete family $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ of two idempotents gives the four complex lines $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$, each of dimension one, with the product rule $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$. The diagonal lines are spanned by the idempotents and the mixed lines are nilpotent lines. The left and right Peirce indices are the two idempotents acting as the identity, and the mixed lines have different indices. The diagonal part is the subalgebra $\mathbb{C}\times\mathbb{C}$ and the two mixed lines are stable under multiplication by it on both sides; the cut carries a parity. The family has four real parameters and is not canonical. It fixes the four lines but no element inside a mixed line, no basis and no frame freedom. One family gives one Peirce decomposition, and the algebra carries one for each family it carries.
 
 ## Summary of Notation
 
@@ -280,9 +290,9 @@ A nondegenerate complete family $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id
 |---|---|
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | The biquaternion algebra |
 | $e_{t},\vec e_{x},\vec e_{y},\vec e_{z}$ | The quaternion units |
-| $\tilde\Pi_{\mathrm{id},\pm}$ | The two idempotents of the family |
+| $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | The two idempotents of the family |
 | $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | A Peirce line |
-| $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ | Nonzero elements of the mixed lines |
+| $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | Nonzero elements of the mixed lines |
 | $A_{0},A_{1}$ | The diagonal and mixed parts |
 
 ## Further Reading

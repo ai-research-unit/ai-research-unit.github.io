@@ -126,7 +126,7 @@ The phrase *the unit circle meets the real axis at $\pm1$* might suggest that th
 | $\mathbb{C}_{\mathrm{spl}}$ | $t^2-b^2$, indefinite | $b^2$ | non-empty | 4 |
 | $\mathbb{B}$ | $Q_t^2+B^2$, complex | $B^2$ | non-empty | 4 |
 
-*Proof.* In $\mathbb{R}$ the regular matrix is $(t)$, so the spectrum is $\{t\}$ and the spectral condition never holds. In $\mathbb{C}$ the criterion is this article. In $\mathbb{H}$ the eigenvalues of the regular representation are $t\pm i\lvert\vec v\rvert$, each twice, so the condition is $\vec v\neq0$ and the norm is definite. In $\mathbb{C}_{\mathrm{spl}}$ the norm is $t^2-b^2$, zero on the lines $t=\pm b$, and the spectral condition is $b\neq0$; the point $1+j$ has norm $0$ and $b=1$. In $\mathbb{B}$ the norm is $Q_t^2+B^2$, zero on non-zero elements, and the spectral condition is $B^2\neq0$; the details are *Relations between the N Norm and the Regular and Radial Strata*.
+*Proof.* In $\mathbb{R}$ the regular matrix is $(t)$, so the spectrum is $\{t\}$ and the spectral condition never holds. In $\mathbb{C}$ the criterion is this article. In $\mathbb{H}$ the eigenvalues of the regular representation are $t\pm i\lvert\vec v\rvert$, each twice, so the condition is $\vec v\neq0$ and the norm is definite. In $\mathbb{C}_{\mathrm{spl}}$ the norm is $t^2-b^2$, zero on the lines $t=\pm b$, and the spectral condition is $b\neq0$; the point $1+j$ has norm $0$ and $b=1$. In $\mathbb{B}$ the norm is $Q_t^2+B^2$, zero on non-zero elements, and the spectral condition is $B^2\neq0$; the details are *Introduction to the Four Strata of Regularity and Radiality*.
 
 **Corollary (the meaning of the empty sector).** A definite modulus forces $\Sigma_{01}$ to be empty; an indefinite or complex-valued modulus allows it to be non-empty. The complex algebra is definite, so it has three strata, and it is the first definite algebra in which the spectral condition is not automatic.
 
@@ -165,4 +165,4 @@ The characteristic polynomial $X^2-2tX+M$ separates the three strata; the minima
 - [Complex Norm and Invertibility](complex-norm-and-invertibility.html), for the modulus, multiplicativity, the inverse and the three-way classification.
 - [Complex Algebra](complex-algebra.html), for the algebra and its real and imaginary subspaces.
 - [Modulus–Unit Polar Decomposition of Complex Numbers](modulus-unit-polar-decomposition-of-complex-numbers.html), for the unit circle and the polar form.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four-stratum case in the biquaternion algebra.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the four-stratum case in the biquaternion algebra.

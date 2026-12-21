@@ -95,7 +95,7 @@ $$
 \tilde Q_0\tilde Q_0^{*}\tilde Q_0=\tilde Q_0 .
 $$
 
-The product $\tilde Q_0\tilde Q_0^{*}$ is then a Hermitian idempotent, the **final projection**, and $\tilde Q_0^{*}\tilde Q_0$ is a Hermitian idempotent, the **initial projection**; conversely, if both products are idempotent the identity holds. An **orthogonal projection** is a Hermitian idempotent $\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}=\tilde\Pi_{\mathrm{id}}^{*}$.
+The product $\tilde Q_0\tilde Q_0^{*}$ is then a Hermitian idempotent, the **final projection**, and $\tilde Q_0^{*}\tilde Q_0$ is a Hermitian idempotent, the **initial projection**; conversely, if both products are idempotent the identity holds. An **orthogonal projection** is a Hermitian idempotent $\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}=\tilde Q_{\mathrm{id}}^{*}$.
 
 **The two ideals of an element.** For $\tilde X\in\mathbb{B}$ the set $\tilde X\mathbb{B}=\{\tilde X\tilde Y:\tilde Y\in\mathbb{B}\}$ is a right ideal and $\mathbb{B}\tilde X=\{\tilde Y\tilde X:\tilde Y\in\mathbb{B}\}$ is a left ideal (*Peirce Decompositions of the Biquaternion Algebra*). Each carries an orthogonal projection, which is a Hermitian idempotent generating it:
 
@@ -252,9 +252,9 @@ $$
 
 *Proof.* The first equation is $\tilde Q_H\tilde Q_H^{+}\tilde Q=\tilde Q_H\tilde Q_H^{+}\tilde Q_H\tilde Q_0=\tilde Q_H\tilde Q_0=\tilde Q$, using the Penrose equation $\tilde Q_H\tilde Q_H^{+}\tilde Q_H=\tilde Q_H$.
 
-For the final projection, $\tilde Q_0\mathbb{B}=\tilde Q_H^{+}\tilde Q\mathbb{B}$. Since $\tilde Q_H$ is Hermitian, $\tilde Q_H^{+}\tilde Q_H=\tilde Q_H\tilde Q_H^{+}=\tilde\Pi_{\mathrm{id}}$; the element $\tilde\Pi_{\mathrm{id}}$ is a Hermitian idempotent, $\tilde\Pi_{\mathrm{id}}\tilde Q_H=\tilde Q_H$ by the Penrose equation, and $\tilde\Pi_{\mathrm{id}}=\tilde Q_H\tilde Q_H^{+}\in\tilde Q_H\mathbb{B}$, so $\tilde\Pi_{\mathrm{id}}$ is the projection onto $\tilde Q_H\mathbb{B}$. Hence $\tilde Q_0\mathbb{B}\subseteq\tilde\Pi_{\mathrm{id}}\mathbb{B}$.
+For the final projection, $\tilde Q_0\mathbb{B}=\tilde Q_H^{+}\tilde Q\mathbb{B}$. Since $\tilde Q_H$ is Hermitian, $\tilde Q_H^{+}\tilde Q_H=\tilde Q_H\tilde Q_H^{+}=\tilde Q_{\mathrm{id}}$; the element $\tilde Q_{\mathrm{id}}$ is a Hermitian idempotent, $\tilde Q_{\mathrm{id}}\tilde Q_H=\tilde Q_H$ by the Penrose equation, and $\tilde Q_{\mathrm{id}}=\tilde Q_H\tilde Q_H^{+}\in\tilde Q_H\mathbb{B}$, so $\tilde Q_{\mathrm{id}}$ is the projection onto $\tilde Q_H\mathbb{B}$. Hence $\tilde Q_0\mathbb{B}\subseteq\tilde Q_{\mathrm{id}}\mathbb{B}$.
 
-Conversely $\tilde Q=\tilde Q_H\tilde Q_0\in\tilde Q_0\mathbb{B}$, so $\tilde\Pi_{\mathrm{id}}\mathbb{B}=\tilde Q_H\mathbb{B}=\tilde Q\mathbb{B}\subseteq\tilde Q_0\mathbb{B}$ by the lemma. The two right ideals are equal, and the projection onto a right ideal is unique, so $\tilde Q_0\tilde Q_0^{*}=\tilde\Pi_{\mathrm{id}}=\tilde\Pi_{\mathrm{id},\mathrm f}(\tilde Q)$.
+Conversely $\tilde Q=\tilde Q_H\tilde Q_0\in\tilde Q_0\mathbb{B}$, so $\tilde Q_{\mathrm{id}}\mathbb{B}=\tilde Q_H\mathbb{B}=\tilde Q\mathbb{B}\subseteq\tilde Q_0\mathbb{B}$ by the lemma. The two right ideals are equal, and the projection onto a right ideal is unique, so $\tilde Q_0\tilde Q_0^{*}=\tilde Q_{\mathrm{id}}=\tilde\Pi_{\mathrm{id},\mathrm f}(\tilde Q)$.
 
 The idempotence of $\tilde Q_0\tilde Q_0^{*}$ makes $\tilde Q_0$ a partial isometry: from $(\tilde Q_0\tilde Q_0^{*})^{2}=\tilde Q_0\tilde Q_0^{*}$ one gets $(\tilde Q_0^{*}\tilde Q_0)^{3}=(\tilde Q_0^{*}\tilde Q_0)^{2}$, so $\tilde Q_0^{*}\tilde Q_0$, which is Hermitian, is idempotent, and $\tilde Q_0\tilde Q_0^{*}\tilde Q_0=\tilde Q_0$. Then $\tilde Q_0^{*}\tilde Q_0$ is the projection onto the left ideal $\mathbb{B}\tilde Q_0$. The inclusion $\mathbb{B}\tilde Q_0\subseteq\mathbb{B}\tilde Q$ follows from $\tilde Q_0=\tilde Q_H^{+}\tilde Q$, and $\mathbb{B}\tilde Q\subseteq\mathbb{B}\tilde Q_0$ from $\tilde Q=\tilde Q_H\tilde Q_0$; the left ideals are equal, so $\tilde Q_0^{*}\tilde Q_0=\tilde\Pi_{\mathrm{id},\mathrm i}(\tilde Q)$.
 
@@ -307,7 +307,7 @@ the middle equality by condition 3 and the last by the partial-isometry identity
 
 **Remark (the two redundant conditions).** The natural statement has six conditions; two are consequences.
 
-- Condition 3 implies that $\tilde Q_0$ is a partial isometry. If $\tilde Q_0\tilde Q_0^{*}=\tilde\Pi_{\mathrm{id}}$ is idempotent then $(\tilde Q_0^{*}\tilde Q_0)^{3}=(\tilde Q_0^{*}\tilde Q_0)^{2}$, so $\tilde Q_0^{*}\tilde Q_0$, which is Hermitian, has spectral values in $\{0,1\}$ and is idempotent; hence $\tilde Q_0\tilde Q_0^{*}\tilde Q_0=\tilde Q_0$.
+- Condition 3 implies that $\tilde Q_0$ is a partial isometry. If $\tilde Q_0\tilde Q_0^{*}=\tilde Q_{\mathrm{id}}$ is idempotent then $(\tilde Q_0^{*}\tilde Q_0)^{3}=(\tilde Q_0^{*}\tilde Q_0)^{2}$, so $\tilde Q_0^{*}\tilde Q_0$, which is Hermitian, has spectral values in $\{0,1\}$ and is idempotent; hence $\tilde Q_0\tilde Q_0^{*}\tilde Q_0=\tilde Q_0$.
 - The initial projection is a consequence of the other four. The uniqueness proof identifies every pair satisfying conditions 1–4 with the canonical pair; for that pair $\tilde Q_0=\tilde Q_H^{+}\tilde Q$ gives $\mathbb{B}\tilde Q_0\subseteq\mathbb{B}\tilde Q$, and $\tilde Q=\tilde Q_H\tilde Q_0$ gives $\mathbb{B}\tilde Q\subseteq\mathbb{B}\tilde Q_0$. The two left ideals are equal, so the initial projection is $\tilde\Pi_{\mathrm{id},\mathrm i}(\tilde Q)$.
 
 Conditions 3 and 4 are therefore independent of the others, and the two omitted conditions are not independent data.
@@ -483,7 +483,7 @@ The three statements to carry away are these. The formulas $\tilde Q_H=(\tilde Q
 
 ## Further Reading
 
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the zero-divisor cone and the group of invertibles.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the zero-divisor cone and the group of invertibles.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral values of a Hermitian element and the characteristic polynomial.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the left and right ideals generated by an element.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the Hermitian idempotents $\tfrac12(e_t+i\vec u)$.

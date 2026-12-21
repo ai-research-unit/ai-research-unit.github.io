@@ -24,20 +24,20 @@ The origin is the only square-zero element that is not a nilpotent (the word is 
 Off the origin
 
 $$
-\vec\Pi_{\mathrm{nil}}=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_x^{2}+Q_y^{2}+Q_z^{2}=0,\qquad \vec\Pi_{\mathrm{nil}}^{2}=0,
+\vec Q_{\mathrm{nil}}=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_x^{2}+Q_y^{2}+Q_z^{2}=0,\qquad \vec Q_{\mathrm{nil}}^{2}=0,
 $$
 
 with spectrum $\{0\}$ and minimal polynomial $X^{2}$: a minimal polynomial of degree two over a one-point spectrum is the definition of a defect — one Jordan block of size two, an eigenspace that does not span, no eigenbasis. Its centraliser is the dual numbers,
 
 $$
-\mathbb{C}[\vec\Pi_{\mathrm{nil}}]=\{a\,e_t+b\,\vec\Pi_{\mathrm{nil}}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2}),
+\mathbb{C}[\vec Q_{\mathrm{nil}}]=\{a\,e_t+b\,\vec Q_{\mathrm{nil}}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2}),
 $$
 
 so its only idempotents are $0$ and $e_t$ and no non-trivial idempotent commutes with it — the sharpest contrast with the massless stratum, whose centraliser was $\mathbb{C}\oplus\mathbb{C}$ and carried four idempotents.
 
 ### 3. Everything fails at once, and what survives
 
-Invertibility, eigenbasis, the corner decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail, and they fail for the one reason. The algebra keeps working; it is the element that has collapsed. What survives is a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, a Jordan block, a flow and two annihilators.
+Invertibility, eigenbasis, the corner decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail, and they fail for the one reason. The algebra keeps working; it is the element that has collapsed. What survives is a flag $0\subset\mathbb{C}\vec Q_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, a Jordan block, a flow and two annihilators.
 
 $$
 L_{\tilde Q}^{2}=R_{\tilde Q}^{2}=0,\qquad \operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=2,\qquad \operatorname{im}L_{\tilde Q}=\ker L_{\tilde Q},
@@ -54,7 +54,7 @@ The origin is scalar, central, semisimple, of rank zero, with minimal polynomial
 ### 4. The flow is a shear, and no nilpotent is an exponential
 
 $$
-e^{\theta\tilde Q}=e_t+\theta\tilde Q,\qquad N\bigl(e^{\theta\tilde Q}\bigr)=1,\qquad \bigl\langle e^{\theta\tilde Q}\bigr\rangle_{*}=1+\theta^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2},
+e^{\theta\tilde Q}=e_t+\theta\tilde Q,\qquad N\bigl(e^{\theta\tilde Q}\bigr)=1,\qquad \bigl\langle e^{\theta\tilde Q}\bigr\rangle_{*}=1+\theta^{2}\lVert\vec Q_{\mathrm{nil}}\rVert^{2},
 $$
 
 the exponential truncating after one term. The matrix is unipotent — every eigenvalue $1$, determinant $1$, not the identity — so the flow is a shear and not a rotation, invertible at every parameter, and the Hermitian norm grows without bound polynomially, never exponentially. No nilpotent is an exponential: every exponential has norm $e^{2X_t}$ and every element of the stratum has norm zero, so the stratum is disjoint from the image of the exponential and no nilpotent has a logarithm.
@@ -62,7 +62,7 @@ the exponential truncating after one term. The matrix is unipotent — every eig
 ### 5. Products: null always, light-ray almost always
 
 $$
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},-}\cdot\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},-}\times\vec\Pi_{\mathrm{nil}},\qquad \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
+\vec\Pi_{\mathrm{nil},-+}\vec Q_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},-+}\cdot\vec Q_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},-+}\times\vec Q_{\mathrm{nil}},\qquad \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
 $$
 
 The right-hand side is the nilpotent stratum $\Sigma_{00}$ together with the scaled idempotent stratum $\Sigma_{01}$: the product is zero exactly when the two isotropic vectors are proportional and otherwise a light-ray element; its scalar part is minus the bilinear pairing and its vector square minus the square of that pairing. So the product of two nilpotents is null in every case and Non-Radial in none but the proportional case — the stratum is not closed under multiplication.
@@ -72,13 +72,13 @@ The right-hand side is the nilpotent stratum $\Sigma_{00}$ together with the sca
 A single nilpotent is a direction and not yet a state, and the direction is the particular spatial direction $\vec u_{\mathrm r}$ — the axis the state is prepared on, supplied by the state and not by the algebra — with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$:
 
 $$
-\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\bigr),\qquad \{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t,
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad \vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\bigr),\qquad \{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t,
 $$
 
 with the anticommutator exact. Their products are the two rungs,
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad \tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr),
+\tilde\Pi_{\mathrm{id},++}=\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad \tilde\Pi_{\mathrm{id},--}=\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr),
 $$
 
 (Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame; nothing above depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. The completion is $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$.)
@@ -158,6 +158,6 @@ The stratum where mass and the eigenbasis fail together is the square-zero cone,
 
 - The Jordan-basis construction and the Peirce data, the detailed flag and annihilator derivations, the Scalar Line section, the readings I.10.as to I.10.bd, the Summary of Notation and Further Reading.
 
-Kept: the three descriptions with the $\tilde Q^{2}$ identity; the dimension, smoothness, base and fibre; the apex and the definition of nilpotent; the element, its spectrum, minimal polynomial, Jordan block, and dual-number centraliser with the contrast to the massless stratum; the failure list and the surviving flag; the two multiplication ranks and image-equals-kernel with the plane contrast; both annihilators and their conjugation; the origin's five properties and its closure in every stratum; the truncated exponential with $N=1$ and $1+\theta^{2}\lVert\vec\Pi\rVert^{2}$; the shear reading and the polynomial growth; the no-exponential argument; the product formula with both outcomes; the ladder pair, its anticommutator, both rungs, their idempotence and vector square, and the two-rung theorem; the field with both invariants, the $4.0\times10^{-15}$ check, the nullness equivalence, the hundred-pair check, the bijection, the worked member, the $1+2+1$ count, the amplitude factor $2\epsilon$, the duality rotation with its $4.4\times10^{-16}$ check, and the stratum-straddling; the readings table with the material-share proof and the hundred-element check; the ideal intersections; the adjoint and left-multiplication spin readings and the transitivity.
+Kept: the three descriptions with the $\tilde Q^{2}$ identity; the dimension, smoothness, base and fibre; the apex and the definition of nilpotent; the element, its spectrum, minimal polynomial, Jordan block, and dual-number centraliser with the contrast to the massless stratum; the failure list and the surviving flag; the two multiplication ranks and image-equals-kernel with the plane contrast; both annihilators and their conjugation; the origin's five properties and its closure in every stratum; the truncated exponential with $N=1$ and $1+\theta^{2}\lVert\vec Q_{\mathrm{nil}}\rVert^{2}$; the shear reading and the polynomial growth; the no-exponential argument; the product formula with both outcomes; the ladder pair, its anticommutator, both rungs, their idempotence and vector square, and the two-rung theorem; the field with both invariants, the $4.0\times10^{-15}$ check, the nullness equivalence, the hundred-pair check, the bijection, the worked member, the $1+2+1$ count, the amplitude factor $2\epsilon$, the duality rotation with its $4.4\times10^{-16}$ check, and the stratum-straddling; the readings table with the material-share proof and the hundred-element check; the ideal intersections; the adjoint and left-multiplication spin readings and the transitivity.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*

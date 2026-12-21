@@ -10,7 +10,7 @@ $$
 
 The map $\mathsf{M}_2$ is an injective $R$-algebra homomorphism onto the subalgebra of **upper-triangular Toeplitz** matrices, of dimension two inside the four of $M_2(R)$.
 
-**The non-semisimple algebras.** Most categories of the part are semisimple, being a field, a product of fields, or a full matrix algebra over one of them: the complex numbers, the split-complex numbers, the quaternions, the split-quaternions, the reduced biquaternions, the biquaternions and the split-biquaternions are all of that kind. The dual numbers are the exceptional commutative algebra, and the whole article is the reading of one fact, that the maximal ideal is a nonzero nilpotent ideal. The duo-complex algebra is also not semisimple: its nilradical is the nonzero square-zero line $\mathbb C\Pi_{\mathrm{nil}}$, and its quotient is $\mathbb C\Pi_{\mathrm{id}}\cong\mathbb C$; it is a noncommutative nonunital case, treated in *The Ideals and the Nilradical of the Duo-Complex Algebra*. The consequences for the dual numbers, each proved below:
+**The non-semisimple algebras.** Most categories of the part are semisimple, being a field, a product of fields, or a full matrix algebra over one of them: the complex numbers, the split-complex numbers, the quaternions, the split-quaternions, the reduced biquaternions, the biquaternions and the split-biquaternions are all of that kind. The dual numbers are the exceptional commutative algebra, and the whole article is the reading of one fact, that the maximal ideal is a nonzero nilpotent ideal. The duo-complex algebra is also not semisimple: its nilradical is the nonzero square-zero line $\mathbb CQ_{\mathrm{nil}}$, and its quotient is $\mathbb CQ_{\mathrm{id}}\cong\mathbb C$; it is a noncommutative nonunital case, treated in *The Ideals and the Nilradical of the Duo-Complex Algebra*. The consequences for the dual numbers, each proved below:
 
 - the regular module is a non-split extension of $R$ by $R$, so the carrier carries one flag and the matrix is triangular;
 - there is no idempotent but $0$ and $1$ in any base extension, hence no Peirce frame, no corners, and no decomposition of an element into orthogonal pieces;
@@ -287,7 +287,7 @@ $$
 and the algebra has no idempotent but the two trivial ones. Hence there is no Peirce frame, no corner, no system of matrix units, and no decomposition of an element into parts supported on orthogonal idempotents. The Lagrange formula for a projector,
 
 $$
-\Pi_{\pm}=\frac{Q-\lambda_{\mp}}{\lambda_{\pm}-\lambda_{\mp}},
+\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}=\frac{Q-\lambda_{\mp}}{\lambda_{\pm}-\lambda_{\mp}},
 $$
 
 has a vanishing denominator and no limit, because the two roots have coalesced; the formula is not merely inconvenient here, it has no value, and the object it would produce does not exist.

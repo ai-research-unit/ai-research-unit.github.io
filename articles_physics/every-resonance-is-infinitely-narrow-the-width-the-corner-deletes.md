@@ -48,9 +48,9 @@ of the forty-nine carries one.
 A width needs an imaginary part in the propagator, and an imaginary part needs an on-shell intermediate state.
 
 **The spectral function.** For a carrier of mass $M$ the propagator is
-$\Delta(s)=1/(s-M^{2}+\Pi(s))$. A stable carrier has $\mathrm{Im}\,\Pi=0$ below its first threshold, so the
+$\Delta(s)=1/(s-M^{2}+\Sigma(s))$. A stable carrier has $\mathrm{Im}\,\Sigma=0$ below its first threshold, so the
 spectral density is $\delta(s-M^{2})$: one sharp line. An unstable carrier has
-$\Pi(M^{2})=M^{2}-iM\Gamma$, and the line becomes a Breit–Wigner of width $\Gamma$.
+$\Sigma(M^{2})=M^{2}-iM\Gamma$, and the line becomes a Breit–Wigner of width $\Gamma$.
 
 **What supplies the imaginary part.** A vertex. The imaginary part of a self-energy is the phase space integral of
 the decay amplitude, and the amplitude is a vertex times the fields it joins. Delete every vertex and the phase space
@@ -215,7 +215,7 @@ distinction, with the correction to the stronger claim stated explicitly.
 |---|---|
 | $\Gamma$ | the total width of a resonance |
 | $M$ | the resonance's mass |
-| $\Pi(s)$ | the self-energy as a function of the invariant mass squared |
+| $\Sigma(s)$ | the self-energy as a function of the invariant mass squared |
 | $\mathcal L_{\mathrm{free}}$ | the de-gauged layer, twenty-nine rows and no vertex |
 | $\Gamma/M$ | the narrow-width ratio, a reading and not a knob |
 

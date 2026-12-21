@@ -35,7 +35,7 @@ Nothing below is a model of a particle. The four regimes are cut on the algebra 
 | --- | --- |
 | the two predicates, the four strata, the independence of the two cones, the nilpotent intersection and the tangency, the comparison of the sectors, the chain of invariants, the two decompositions, the two operator loci | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
 | the product of two unipotent elements, its characteristic polynomial, the criterion, the three regular types, the two computed cases, the image theorem | [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html) |
-| the multiplicative norm, the null cone, its two strata, the norm-one group | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the multiplicative norm, the null cone, its two strata, the norm-one group | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the spectral criterion, the characteristic polynomial, the eigenvalues, the non-radial cone, the similarity classification | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the doubly regular sector | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html) |
 | the scalar line and the Jordan part | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
@@ -152,7 +152,7 @@ $\Sigma_{10}$ is the set of invertibles whose two eigenvalues have merged. The g
 
 The scalar line is the semisimple face. The element is $Q_te_t$: one eigenvalue, repeated, and every basis is an eigenbasis. On the material slice this is the rest frame, the only frame in which the momentum is purely temporal.
 
-The Jordan part is the defective face. The element is $Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a non-zero pure nilpotent: one eigenvalue, one eigendirection, a single Jordan block, and no eigenbasis at all. Its reading is the exceptional point of a non-Hermitian operator, where two eigenvalues and two eigendirections have coalesced.
+The Jordan part is the defective face. The element is $Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}$ a non-zero pure nilpotent: one eigenvalue, one eigendirection, a single Jordan block, and no eigenbasis at all. Its reading is the exceptional point of a non-Hermitian operator, where two eigenvalues and two eigendirections have coalesced.
 
 The two faces have the same norm and the same characteristic polynomial. They differ in the minimal polynomial, which is $X-Q_t$ on the line and $(X-Q_t)^{2}$ on the Jordan part. That is the sharpest statement in the entry: no function of the spectrum separates them.
 
@@ -161,10 +161,10 @@ The two faces have the same norm and the same characteristic polynomial. They di
 $\Sigma_{01}$ is the set of null elements with two distinct eigenvalues. The gradient of $N$ does not vanish there, so the regime is a manifold of real dimension six, and the element is a non-zero multiple of a non-trivial idempotent.
 
 $$
-N(\tilde Q)=0,\quad B^{2}\neq0\quad\Longrightarrow\quad \tilde Q=\alpha\tilde\Pi_{\mathrm{id}},\qquad \alpha=2Q_t\neq0,\qquad \tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}} .
+N(\tilde Q)=0,\quad B^{2}\neq0\quad\Longrightarrow\quad \tilde Q=\alpha\tilde Q_{\mathrm{id}},\qquad \alpha=2Q_t\neq0,\qquad \tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}} .
 $$
 
-The spectrum is $\{\alpha,0\}$ and one eigenvalue is zero. So the element has a unique two-term decomposition with one coefficient zero, an eigenbasis, no inverse, and no polar decomposition: a modulus would need a square root of zero. The potency is the reciprocal, $\alpha^{-1}=1/(2Q_t)$, and it is the one scalar that turns the element into the idempotent itself.
+The spectrum is $\{\alpha,0\}$ and one eigenvalue is zero. So the element has a unique two-term decomposition with one coefficient zero, an eigenbasis, no inverse, and no polar decomposition: a modulus would need a square root of zero. The rescaling scalar is $\alpha^{-1}=1/(2Q_t)$, and it is the one scalar that turns the element into the idempotent itself.
 
 The physical name is the light ray. On the material slice the regime is the light cone without its apex, and the element is a massless momentum: one light-cone eigenvalue vanishes and the other is twice the energy.
 
@@ -173,7 +173,7 @@ The physical name is the light ray. On the material slice the regime is the ligh
 $\Sigma_{00}$ is the set of square-zero elements, and it is the common boundary of the other three.
 
 $$
-\tilde Q^{2}=0\iff \tilde Q\in\Sigma_{00},\qquad \Sigma_{00}=\{0\}\cup\{\vec\Pi_{\mathrm{nil}}:\vec\Pi_{\mathrm{nil}}\neq0,\ \vec\Pi_{\mathrm{nil}}^{2}=0\}.
+\tilde Q^{2}=0\iff \tilde Q\in\Sigma_{00},\qquad \Sigma_{00}=\{0\}\cup\{\vec Q_{\mathrm{nil}}:\vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^{2}=0\}.
 $$
 
 Off the origin the element is a pure nilpotent, and the origin is the only semisimple point. The minimal polynomial is $X^{2}$ off the origin and $X$ at it, and the two share the norm, the trace and the characteristic polynomial.
@@ -297,7 +297,7 @@ Read downward, information is lost and lost irreversibly. The norm forgets the s
 | characteristic polynomial | $4$ | the four regimes | the two faces of $\Sigma_{10}$ and of $\Sigma_{00}$ |
 | minimal polynomial | $6$ | the six strata | nothing |
 
-The failure of the norm is a theorem and not an oversight. For $Q_t\neq0$ and a non-zero pure nilpotent $\vec\Pi_{\mathrm{nil}}$, the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm $Q_t^{2}$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^{2}$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^{2}$.
+The failure of the norm is a theorem and not an oversight. For $Q_t\neq0$ and a non-zero pure nilpotent $\vec Q_{\mathrm{nil}}$, the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec Q_{\mathrm{nil}}$ have the same norm $Q_t^{2}$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^{2}$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^{2}$.
 
 The same computation at the origin gives the second pair. The origin and every non-zero nilpotent have norm zero, trace zero and characteristic polynomial $X^{2}$. Their minimal polynomials are $X$ and $X^{2}$.
 
@@ -324,10 +324,12 @@ The two failures sit in opposite mixed regimes. The Jordan part is invertible wi
 
 **The spectral decomposition follows the discriminant and the polar decomposition follows the norm.**
 
-The spectral side. On $\Sigma_{11}$ and on $\Sigma_{01}$ there is a unique writing $\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},+}+\eta_{-}\tilde\Pi_{\mathrm{id},-}$ with orthogonal idempotents summing to $e_t$, and the idempotents are
+The spectral side. On $\Sigma_{11}$ and on $\Sigma_{01}$ there is a unique writing $\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},++}+\eta_{-}\tilde\Pi_{\mathrm{id},--}$ with orthogonal idempotents summing to $e_t$, and the idempotents are
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\frac{\tilde Q-\eta_\mp e_t}{\eta_{\pm}-\eta_\mp}.
+\tilde\Pi_{\mathrm{id},++}=\frac{\tilde Q-\eta_- e_t}{\eta_{+}-\eta_-}.
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\frac{\tilde Q-\eta_+ e_t}{\eta_{-}-\eta_+}.
 $$
 
 On the punctured scalar line the writing collapses to one term. On the Jordan part no non-trivial idempotent commutes with the element, so no two-term writing exists. On the non-zero nilpotents the same failure occurs, and at the origin the trivial one-term writing $0=0\cdot e_t$ exists.
@@ -430,7 +432,7 @@ The boundary. Typicality in the algebra is not typicality in nature. A physical 
 
 Read: the two witnesses $e_t+i\vec e_x$ and $e_t+\vec e_x+i\vec e_y$, one in each mixed regime.
 
-One element is null and has a full eigenbasis; the other is invertible and has none. The first is $2\tilde\Pi_{\mathrm{id}}$ for a non-trivial idempotent, so its spectrum is $\{2,0\}$ and its spectral decomposition is unique. The second satisfies $(\tilde Q-e_t)^{2}=0$ with $\tilde Q\neq e_t$, so its minimal polynomial has degree two and no non-trivial idempotent commutes with it.
+One element is null and has a full eigenbasis; the other is invertible and has none. The first is $2\tilde Q_{\mathrm{id}}$ for a non-trivial idempotent, so its spectrum is $\{2,0\}$ and its spectral decomposition is unique. The second satisfies $(\tilde Q-e_t)^{2}=0$ with $\tilde Q\neq e_t$, so its minimal polynomial has degree two and no non-trivial idempotent commutes with it.
 
 The physical interpretation is that having a mass and having a mode basis are different achievements. A massless element can be perfectly resolvable into two modes, and a massive element can be a single defective block. Neither property is a consequence of the other, and neither is a proxy for the other.
 
@@ -452,7 +454,7 @@ The boundary. The statement is first order. At second order the two invariants s
 
 ### I.10.f — The Norm Is Blind to the Defect
 
-Read: $Q_te_t$ and $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm, the same trace and the same characteristic polynomial, and different minimal polynomials.
+Read: $Q_te_t$ and $Q_te_t+\vec Q_{\mathrm{nil}}$ have the same norm, the same trace and the same characteristic polynomial, and different minimal polynomials.
 
 The two elements are indistinguishable by any function of the spectrum. They differ in one bit: whether the element is a scalar or a single Jordan block. That bit is not in the norm and not in the characteristic polynomial.
 
@@ -506,7 +508,7 @@ The boundary. The identity is algebraic and it says nothing about a dynamics. Th
 
 ### I.10.j — Two One-Mode Motions Compose into a Two-Mode One
 
-Read: $U_+U_-$ with $U_{\pm}=e_t+\vec\Pi_{\mathrm{nil},\pm}$, both defective, and $B^{2}(U_+U_-)=s(2-s)$.
+Read: $U_+U_-$ with $U_{+}=e_t+\vec\Pi_{\mathrm{nil},+-},\quad U_{-}=e_t+\vec\Pi_{\mathrm{nil},-+}$, both defective, and $B^{2}(U_+U_-)=s(2-s)$.
 
 The defect is not inherited. Two elements of the spectral wall compose into an element off it whenever $s\notin\{0,2\}$, and the product is invertible with two distinct eigenvalues.
 
@@ -570,7 +572,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -613,9 +615,9 @@ The three statements to carry away are these. The partition is by two independen
 | $\mathcal S=\{B^{2}=0\}$ | the non-radial cone, the wall of separation |
 | $\Sigma_{ij}$ | the regime with $N\neq0$ iff $i=1$ and $B^{2}\neq0$ iff $j=1$ |
 | $\Sigma_{\mathrm{s},10}$, $\Sigma_{\mathrm{J},10}$ | the scalar line and the Jordan part |
-| $\vec\Pi_{\mathrm{nil}}$ | a non-zero pure nilpotent, $\vec\Pi_{\mathrm{nil}}^{2}=0$ |
-| $U=e_t+\vec\Pi_{\mathrm{nil}}$ | a unipotent: a unit of norm one with the double eigenvalue $1$ |
-| $s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-}$ | the pairing of two nilpotent parts, with $t=-2s$ |
+| $\vec Q_{\mathrm{nil}}$ | a non-zero pure nilpotent, $\vec Q_{\mathrm{nil}}^{2}=0$ |
+| $U=e_t+\vec Q_{\mathrm{nil}}$ | a unipotent: a unit of norm one with the double eigenvalue $1$ |
+| $s=\vec\Pi_{\mathrm{nil},+-}\cdot\vec\Pi_{\mathrm{nil},-+}$ | the pairing of two nilpotent parts, with $t=-2s$ |
 | $L_{\tilde Q}$ | left multiplication, of rank $4$, $2$ or $0$ |
 | $\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}$ | the sandwich, singular exactly on $\mathcal N$ |
 | $\mathrm{ad}_{\tilde Q}$ | the inner derivation, nilpotent exactly on $\mathcal S$ |

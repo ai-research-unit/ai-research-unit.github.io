@@ -42,7 +42,7 @@ $$
 \mathrm{Sc}_1(a\otimes b)=b\,\mathrm{Sc}(a),
 $$
 
-extended linearly; the reductions are $2\,\mathrm{Sc}_2$ and $2\,\mathrm{Sc}_1$, one factor of $2$ for the collapsed two-level factor. The Hermitian elements of $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$ are the observables and states of the two-qubit system; in particular, a **pure state** is an idempotent of $\mathbb{B}\otimes\mathbb{B}$ that is Hermitian and of unit weight, $4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}})=1$.
+extended linearly; the reductions are $2\,\mathrm{Sc}_2$ and $2\,\mathrm{Sc}_1$, one factor of $2$ for the collapsed two-level factor. The Hermitian elements of $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$ are the observables and states of the two-qubit system; in particular, a **pure state** is an idempotent of $\mathbb{B}\otimes\mathbb{B}$ that is Hermitian and of unit weight, $4\,\mathrm{Sc}(\tilde Q_{\mathrm{id}})=1$.
 
 Throughout, the isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$ is the one fixed by the companion article on quantum physics,
 
@@ -291,10 +291,10 @@ The four Bell states are the standard examples of maximally entangled states. Th
 
 ### Maximal entanglement as a reduction condition
 
-A pure two-qubit state $\tilde\Pi_{\mathrm{id}}$ is **maximally entangled** if tracing out either subsystem leaves the maximally mixed single-qubit state. In the framework, with the reductions recalled in the second section, the condition is
+A pure two-qubit state $\tilde Q_{\mathrm{id}}$ is **maximally entangled** if tracing out either subsystem leaves the maximally mixed single-qubit state. In the framework, with the reductions recalled in the second section, the condition is
 
 $$
-2\,\mathrm{Sc}_2(\tilde\Pi_{\mathrm{id}})=2\,\mathrm{Sc}_1(\tilde\Pi_{\mathrm{id}})=\tfrac{1}{2}e_t .
+2\,\mathrm{Sc}_2(\tilde Q_{\mathrm{id}})=2\,\mathrm{Sc}_1(\tilde Q_{\mathrm{id}})=\tfrac{1}{2}e_t .
 $$
 
 The Bell idempotents satisfy this, as we compute in the next section. This is the algebraic definition of maximal entanglement in the framework, and it is a condition on the reduction, not an additional postulate.
@@ -318,20 +318,20 @@ There are no cross terms $e_{\imath}\otimes e_{\jmath}$ with ${\imath}\neq\jmath
 A natural question is how many idempotents of this diagonal form **of unit weight** there are. Let
 
 $$
-\tilde\Pi_{\mathrm{id}}=\tfrac{1}{4}\left(\digamma_{\mathrm{bll},0}\,e_t\otimes e_t+\digamma_{\mathrm{bll},1}\,\vec e_x\otimes \vec e_x+\digamma_{\mathrm{bll},2}\,\vec e_y\otimes \vec e_y+\digamma_{\mathrm{bll},3}\,\vec e_z\otimes \vec e_z\right).
+\tilde Q_{\mathrm{id}}=\tfrac{1}{4}\left(\digamma_{\mathrm{bll},0}\,e_t\otimes e_t+\digamma_{\mathrm{bll},1}\,\vec e_x\otimes \vec e_x+\digamma_{\mathrm{bll},2}\,\vec e_y\otimes \vec e_y+\digamma_{\mathrm{bll},3}\,\vec e_z\otimes \vec e_z\right).
 $$
 
-Imposing $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and $4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}})=1$ determines the coefficients completely. The scalar part gives $\digamma_{\mathrm{bll},0}=1$. The coefficient of $e_t\otimes e_t$ in $\tilde\Pi_{\mathrm{id}}^2$ is $\tfrac{1}{16}\sum_{\imath}\digamma_{\mathrm{bll},\imath}^2$, which must equal $\tfrac14\digamma_{\mathrm{bll},0}=\tfrac14$, so $\sum_{\imath}\digamma_{\mathrm{bll},\imath}^2=4$. The coefficient of $\vec e_{\imath}\otimes \vec e_{\imath}$ (for $\upsilon\in\{x,y,z\}$, where $\{\jmath,\imath,\upsilon\}=\{x,y,z\}$) is $\tfrac{1}{16}\left(2\digamma_{\mathrm{bll},\imath}+2\digamma_{\mathrm{bll},\jmath}\digamma_{\mathrm{bll},\imath}\right)$, which must equal $\tfrac14\digamma_{\mathrm{bll},\imath}$, so $\digamma_{\mathrm{bll},\jmath}\digamma_{\mathrm{bll},\imath}=\digamma_{\mathrm{bll},\imath}$. Multiplying the three relations by $\digamma_{\mathrm{bll},1},\digamma_{\mathrm{bll},2},\digamma_{\mathrm{bll},3}$ respectively gives $\digamma_{\mathrm{bll},1}^2=\digamma_{\mathrm{bll},2}^2=\digamma_{\mathrm{bll},3}^2=\digamma_{\mathrm{bll},1}\digamma_{\mathrm{bll},2}\digamma_{\mathrm{bll},3}$; combined with $\digamma_{\mathrm{bll},0}=1$ and $\sum_{\imath}\digamma_{\mathrm{bll},\imath}^2=4$ this yields $\digamma_{\mathrm{bll},1}^2=\digamma_{\mathrm{bll},2}^2=\digamma_{\mathrm{bll},3}^2=1$. Hence each $\digamma_{\mathrm{bll},\imath}=\pm1$ and $\digamma_{\mathrm{bll},1}\digamma_{\mathrm{bll},2}\digamma_{\mathrm{bll},3}=+1$. (For the four sign patterns, the direct verification of idempotency is the computation in the Bell-basis computation.) So there are exactly **four** diagonal-form idempotents **of unit weight**, and they are the four Bell idempotents. No other diagonal idempotent of unit weight exists.
+Imposing $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ and $4\,\mathrm{Sc}(\tilde Q_{\mathrm{id}})=1$ determines the coefficients completely. The scalar part gives $\digamma_{\mathrm{bll},0}=1$. The coefficient of $e_t\otimes e_t$ in $\tilde Q_{\mathrm{id}}^2$ is $\tfrac{1}{16}\sum_{\imath}\digamma_{\mathrm{bll},\imath}^2$, which must equal $\tfrac14\digamma_{\mathrm{bll},0}=\tfrac14$, so $\sum_{\imath}\digamma_{\mathrm{bll},\imath}^2=4$. The coefficient of $\vec e_{\imath}\otimes \vec e_{\imath}$ (for $\upsilon\in\{x,y,z\}$, where $\{\jmath,\imath,\upsilon\}=\{x,y,z\}$) is $\tfrac{1}{16}\left(2\digamma_{\mathrm{bll},\imath}+2\digamma_{\mathrm{bll},\jmath}\digamma_{\mathrm{bll},\imath}\right)$, which must equal $\tfrac14\digamma_{\mathrm{bll},\imath}$, so $\digamma_{\mathrm{bll},\jmath}\digamma_{\mathrm{bll},\imath}=\digamma_{\mathrm{bll},\imath}$. Multiplying the three relations by $\digamma_{\mathrm{bll},1},\digamma_{\mathrm{bll},2},\digamma_{\mathrm{bll},3}$ respectively gives $\digamma_{\mathrm{bll},1}^2=\digamma_{\mathrm{bll},2}^2=\digamma_{\mathrm{bll},3}^2=\digamma_{\mathrm{bll},1}\digamma_{\mathrm{bll},2}\digamma_{\mathrm{bll},3}$; combined with $\digamma_{\mathrm{bll},0}=1$ and $\sum_{\imath}\digamma_{\mathrm{bll},\imath}^2=4$ this yields $\digamma_{\mathrm{bll},1}^2=\digamma_{\mathrm{bll},2}^2=\digamma_{\mathrm{bll},3}^2=1$. Hence each $\digamma_{\mathrm{bll},\imath}=\pm1$ and $\digamma_{\mathrm{bll},1}\digamma_{\mathrm{bll},2}\digamma_{\mathrm{bll},3}=+1$. (For the four sign patterns, the direct verification of idempotency is the computation in the Bell-basis computation.) So there are exactly **four** diagonal-form idempotents **of unit weight**, and they are the four Bell idempotents. No other diagonal idempotent of unit weight exists.
 
 ### The Bell idempotents inside the continuum of maximally entangled states
 
 The diagonal-form condition is genuinely restrictive. The maximally entangled pure states of two qubits form a continuum: for any $*$-unitary element $\tilde Q$ of $\mathbb{B}$ with $\tilde Q\tilde Q^{*}=e_t$, acting on the first factor,
 
 $$
-\tilde\Pi_{\mathrm{id}}\;=\;(\tilde U\otimes e_t)\,\tilde\Pi_{\mathrm{id},Ξ_{+}}\,(\tilde U^{*}\otimes e_t)
+\tilde Q_{\mathrm{id}}\;=\;(\tilde U\otimes e_t)\,\tilde\Pi_{\mathrm{id},Ξ_{+}}\,(\tilde U^{*}\otimes e_t)
 $$
 
-is again a rank-one idempotent, and its reductions are still $\tfrac{1}{2}e_t$, because $2\,\mathrm{Sc}_2(\tilde\Pi_{\mathrm{id}})=U(\tfrac12 e_t)U^{*}=\tfrac12 e_t$ with the central scalar $\tfrac12 e_t$ invariant. A generic such $\tilde\Pi_{\mathrm{id}}$ is **not** diagonal in the tensor basis.
+is again a rank-one idempotent, and its reductions are still $\tfrac{1}{2}e_t$, because $2\,\mathrm{Sc}_2(\tilde Q_{\mathrm{id}})=U(\tfrac12 e_t)U^{*}=\tfrac12 e_t$ with the central scalar $\tfrac12 e_t$ invariant. A generic such $\tilde Q_{\mathrm{id}}$ is **not** diagonal in the tensor basis.
 
 A concrete example makes the point. Take $\tilde U=\tfrac{3}{5}e_t+\tfrac{4}{5}\vec e_x$, a unit real quaternion. The resulting rank-one idempotent has reduction $\tfrac{1}{2}e_t$ and is therefore maximally entangled, but its tensor expansion contains the off-diagonal terms
 
@@ -390,7 +390,7 @@ $$
 
 has $C=1$ and is of none of the twelve forms: its relative phase lies outside the discrete set. **Corollary 1 is therefore false as stated.** The twelve patterns are a proper subset of the maximally entangled states, namely the part admitted by the extra quotient assumption. (The source itself remarks that there are "uncountably many" such states, so the corollary can only be read as an exhaustiveness claim; that interpretation is what fails.)
 
-**Why no finite list can work.** The point is dimensional and independent of the source's conventions. The pure states of two qubits are the rays of $\mathbb{C}P^3$, a real manifold of dimension six; the condition that a pure state be maximally entangled, $2\,\mathrm{Sc}_2(\tilde\Pi_{\mathrm{id}})=\tfrac12 e_t$, places three independent real conditions on those rays, so the maximally entangled rays form a set of real dimension three. No finite union of one-parameter families — and the twelve patterns amount to that, with the overall complex phase free — can cover a three-dimensional set.
+**Why no finite list can work.** The point is dimensional and independent of the source's conventions. The pure states of two qubits are the rays of $\mathbb{C}P^3$, a real manifold of dimension six; the condition that a pure state be maximally entangled, $2\,\mathrm{Sc}_2(\tilde Q_{\mathrm{id}})=\tfrac12 e_t$, places three independent real conditions on those rays, so the maximally entangled rays form a set of real dimension three. No finite union of one-parameter families — and the twelve patterns amount to that, with the overall complex phase free — can cover a three-dimensional set.
 
 **What remains.** None of this touches the patterns as constructions: each is a maximally entangled state, and their totality is a legitimate partial catalogue, with the Bell states among them. What fails is the exhaustiveness claim, and with it the use of the concurrence criterion as a complete classification. The corpus's own statement is the correct one: the maximally entangled pure states are a continuum, singled out by the reduction condition, and any discrete family among them — the Bell basis included — must be selected by additional structure. For the Bell basis that structure is the diagonal tensor form; for the source's patterns it is the quotient rule.
 

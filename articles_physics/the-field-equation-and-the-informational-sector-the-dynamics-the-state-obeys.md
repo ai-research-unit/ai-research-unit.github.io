@@ -58,10 +58,10 @@ For a quadratic kinetic term the equation is a wave equation with a mass term; f
 **From the field equation to the Hamiltonian.** The canonical Hamiltonian is
 
 $$
-H[\Phi,\Pi]=\int d^3x\left(\Pi\,\dot\Phi-\mathcal L\right),
+H[\Phi,\mathsf{P}]=\int d^3x\left(\mathsf{P}\,\dot\Phi-\mathcal L\right),
 $$
 
-with $\Pi$ the momentum conjugate to $\Phi$. The Hamiltonian generates classical evolution by the Poisson bracket and, after promotion, by the commutator. The promoted Hamiltonian $\hat H$ is the operator that appears in the state equation.
+with $\mathsf{P}$ the momentum conjugate to $\Phi$. The Hamiltonian generates classical evolution by the Poisson bracket and, after promotion, by the commutator. The promoted Hamiltonian $\hat H$ is the operator that appears in the state equation.
 
 **From the promoted Hamiltonian to the state equation.** On a density element the unitary flow is
 

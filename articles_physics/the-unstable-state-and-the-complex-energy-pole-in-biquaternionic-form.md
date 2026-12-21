@@ -30,17 +30,17 @@ The convention for the resolvent follows *The Resolvent Operator*, which writes 
 
 ### The survival amplitude and the survival probability
 
-Let $\tilde\Pi_{\mathrm{id},0}\in\mathbb{B}_{\Psi}$ be the idempotent of the state prepared at $r'_t=0$, and let $\tilde{Ϛ}_{\Psi}(r'_t)=\tilde Q(r'_t)\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t)^{*}$ be its evolution. The probability that the system is found in the initial state at time $r'_t$ is the pairing of the evolved state with the initial idempotent,
+Let $\tilde Q_{\Psi,\mathrm{id}}\in\mathbb{B}_{\Psi}$ be the idempotent of the state prepared at $r'_t=0$, and let $\tilde{Ϛ}_{\Psi}(r'_t)=\tilde Q(r'_t)\tilde Q_{\Psi,\mathrm{id}}\tilde Q(r'_t)^{*}$ be its evolution. The probability that the system is found in the initial state at time $r'_t$ is the pairing of the evolved state with the initial idempotent,
 
 $$
-P(r'_t) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde{Ϛ}_{\Psi}(r'_t)\bigr)
-= 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)^{*}\bigr).
+P(r'_t) = 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\,\tilde{Ϛ}_{\Psi}(r'_t)\bigr)
+= 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\,\tilde Q(r'_t)\,\tilde Q_{\Psi,\mathrm{id}}\,\tilde Q(r'_t)^{*}\bigr).
 $$
 
-Because $\tilde\Pi_{\mathrm{id},0}$ has rank one, $\tilde\Pi_{\mathrm{id},0}\tilde Q\tilde\Pi_{\mathrm{id},0} = A(r'_t)\,\tilde\Pi_{\mathrm{id},0}$ with
+Because $\tilde Q_{\Psi,\mathrm{id}}$ has rank one, $\tilde Q_{\Psi,\mathrm{id}}\tilde Q\tilde Q_{\Psi,\mathrm{id}} = A(r'_t)\,\tilde Q_{\Psi,\mathrm{id}}$ with
 
 $$
-A(r'_t) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)\bigr) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\exp(-i\theta_{\mathrm{evo}})\bigr),
+A(r'_t) = 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\,\tilde Q(r'_t)\bigr) = 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\,\exp(-i\theta_{\mathrm{evo}})\bigr),
 $$
 
 and the survival probability is the squared modulus of the **survival amplitude**,
@@ -62,7 +62,7 @@ which is the norm-preservation theorem of *Unitarity from Centrality: The Biquat
 The expansion of the exponential to second order gives the exact start of the survival probability. Writing the variance of the Hamiltonian in the initial state,
 
 $$
-(\delta\tilde H_{\Psi,\mathrm{ham}})^{2} = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde H_{\Psi,\mathrm{ham}}^{2}\bigr) - \Bigl(2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde H_{\Psi,\mathrm{ham}}^{*}\bigr)\Bigr)^{2} \ge 0,
+(\delta\tilde H_{\Psi,\mathrm{ham}})^{2} = 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\tilde H_{\Psi,\mathrm{ham}}^{2}\bigr) - \Bigl(2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\tilde H_{\Psi,\mathrm{ham}}^{*}\bigr)\Bigr)^{2} \ge 0,
 $$
 
 one has
@@ -99,10 +99,10 @@ which is the matrix form of the reflective symmetry of the resolvent in the real
 
 ### The self-energy
 
-Split the Hamiltonian into a solvable part and a coupling, $\tilde H_{\Psi,\mathrm{ham}}=\tilde{H}_{\Psi,\mathrm{ham},0}+\tilde V_{\Phi}$, and let $\tilde\Pi_{\mathrm{id},0}$ project on the state of interest with $\tilde{H}_{\Psi,\mathrm{ham},0}\tilde\Pi_{\mathrm{id},0}=E_0\tilde\Pi_{\mathrm{id},0}$. Write $\tilde\Pi_{\mathrm{id},\perp}=e_t-\tilde\Pi_{\mathrm{id},0}$ for the complementary projection and $\tilde\Pi_{\mathrm{id},\perp}\tilde H_{\Psi,\mathrm{ham}}\tilde\Pi_{\mathrm{id},\perp}$ for the Hamiltonian restricted to it. The scalar Green's function of the distinguished state is the **reduced resolvent**
+Split the Hamiltonian into a solvable part and a coupling, $\tilde H_{\Psi,\mathrm{ham}}=\tilde{H}_{\Psi,\mathrm{ham},0}+\tilde V_{\Phi}$, and let $\tilde Q_{\Psi,\mathrm{id}}$ project on the state of interest with $\tilde{H}_{\Psi,\mathrm{ham},0}\tilde Q_{\Psi,\mathrm{id}}=E_0\tilde Q_{\Psi,\mathrm{id}}$. Write $\tilde Q_{\Psi,\mathrm{id}}'=e_t-\tilde Q_{\Psi,\mathrm{id}}$ for the complementary projection and $\tilde Q_{\Psi,\mathrm{id}}'\tilde H_{\Psi,\mathrm{ham}}\tilde Q_{\Psi,\mathrm{id}}'$ for the Hamiltonian restricted to it. The scalar Green's function of the distinguished state is the **reduced resolvent**
 
 $$
-G_{00}(z) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,G(z)\bigr) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,G(z)\,\tilde\Pi_{\mathrm{id},0}\bigr),
+G_{00}(z) = 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\,G(z)\bigr) = 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\,G(z)\,\tilde Q_{\Psi,\mathrm{id}}\bigr),
 $$
 
 and the block identity of *The Resolvent Operator* gives it the closed form
@@ -110,8 +110,8 @@ and the block identity of *The Resolvent Operator* gives it the closed form
 $$
 G_{00}(z) = \frac{1}{z-E_0-\Sigma(z)},
 \qquad
-\Sigma(z) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde V_{\Phi}\tilde\Pi_{\mathrm{id},0}\bigr)
-+ 2\,\mathrm{S}\Bigl(\tilde\Pi_{\mathrm{id},0}\tilde V_{\Phi}\,\tilde\Pi_{\mathrm{id},\perp}\frac{1}{z-\tilde\Pi_{\mathrm{id},\perp}\tilde H_{\Psi,\mathrm{ham}}\tilde\Pi_{\mathrm{id},\perp}}\tilde\Pi_{\mathrm{id},\perp}\,\tilde V_{\Phi}\tilde\Pi_{\mathrm{id},0}\Bigr).
+\Sigma(z) = 2\,\mathrm{S}\bigl(\tilde Q_{\Psi,\mathrm{id}}\tilde V_{\Phi}\tilde Q_{\Psi,\mathrm{id}}\bigr)
++ 2\,\mathrm{S}\Bigl(\tilde Q_{\Psi,\mathrm{id}}\tilde V_{\Phi}\,\tilde Q_{\Psi,\mathrm{id}}'\frac{1}{z-\tilde Q_{\Psi,\mathrm{id}}'\tilde H_{\Psi,\mathrm{ham}}\tilde Q_{\Psi,\mathrm{id}}'}\tilde Q_{\Psi,\mathrm{id}}'\,\tilde V_{\Phi}\tilde Q_{\Psi,\mathrm{id}}\Bigr).
 $$
 
 The quantity $\Sigma(z)$ is the **self-energy**. It is a scalar function of the central variable $z$ — a complex number of the centre — and it collects the entire effect of the coupling on the distinguished state. To second order in $\tilde V_{\Phi}$, with $v_0$ the state and $v_n$ a complete set spanning the complement, it is
@@ -239,7 +239,7 @@ The damping is the Hermitian part and the energy is the anti-Hermitian part. A s
 
 ### The reduction
 
-The state module splits into two orthogonal summands, and a Hamiltonian that couples them can be written in the corresponding block form. Let $\tilde\Pi_{\mathrm{id}}$ be the idempotent of one summand and $S=S_1\oplus S_2$ the splitting $S_1=\tilde\Pi_{\mathrm{id}} S$, $S_2=(e_t-\tilde\Pi_{\mathrm{id}})S$. In the module basis, with $\tilde H_{\Psi,\mathrm{ham}}$ Hermitian, the matrix image of the Hamiltonian is
+The state module splits into two orthogonal summands, and a Hamiltonian that couples them can be written in the corresponding block form. Let $\tilde Q_{\mathrm{id}}$ be the idempotent of one summand and $S=S_1\oplus S_2$ the splitting $S_1=\tilde Q_{\mathrm{id}} S$, $S_2=(e_t-\tilde Q_{\mathrm{id}})S$. In the module basis, with $\tilde H_{\Psi,\mathrm{ham}}$ Hermitian, the matrix image of the Hamiltonian is
 
 $$
 H = \begin{pmatrix} H_{\mathrm{c}} & V \\ V^{*} & H_{\mathrm{n}}\end{pmatrix},
@@ -352,13 +352,13 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
-The unstable state is the state that is not an eigenstate of the Hamiltonian. Its survival amplitude is the scalar reduction of the evolution, $A(r'_t)=2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t))$, and its survival probability is $P(r'_t)=\lvert A(r'_t)\rvert^{2}$, unitarity bounding it by one. The exact short-time law is $P(r'_t)=1-(\delta\tilde H_{\Psi,\mathrm{ham}})^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$, with the variance of the Hamiltonian in the initial state as coefficient, and no pure exponential satisfies it.
+The unstable state is the state that is not an eigenstate of the Hamiltonian. Its survival amplitude is the scalar reduction of the evolution, $A(r'_t)=2\,\mathrm{S}(\tilde Q_{\Psi,\mathrm{id}}\tilde Q(r'_t))$, and its survival probability is $P(r'_t)=\lvert A(r'_t)\rvert^{2}$, unitarity bounding it by one. The exact short-time law is $P(r'_t)=1-(\delta\tilde H_{\Psi,\mathrm{ham}})^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$, with the variance of the Hamiltonian in the initial state as coefficient, and no pure exponential satisfies it.
 
 The coupling of the state to a continuum displaces the pole of the reduced resolvent, $G_{00}(z)=[z-E_0-\Sigma(z)]^{-1}$, where the self-energy is $\Sigma(z)=\langle v_0,\tilde V_{\Phi}v_0\rangle+\sum_{n\neq0}\lvert V_{0n}\rvert^{2}/(z-E_n)+\cdots$ to second order. Its boundary value from above is $\mathcal{E}_{\mathrm{shift}}(E)-\tfrac{i}{2}\Gamma(E)$, with the level shift $\mathcal{E}_{\mathrm{shift}}$ real and the width non-negative, $\Gamma(E)=2\pi\lvert V_0(E)\rvert^{2}\rho(E)$ at the Golden Rule. The pole is at $z_\star=E_0+\mathcal{E}_{\mathrm{shift}}-\tfrac{i}{2}\Gamma$, and it lies on the second sheet, reached by continuing across the cut that the continuum opens, with the jump $\Sigma(E+i0^{+})-\Sigma(E-i0^{+})=-i\Gamma$; the first sheet carries no complex zero, only the real eigenvalues and the cut.
 
@@ -377,9 +377,9 @@ What the algebra adds is that the pole is central, that a non-central coupling r
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra; centre $\mathbb{B}_{C}=\mathbb{C}e_t$ |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | Hermitian and anti-Hermitian subspaces |
 | $\tilde H_{\Psi,\mathrm{ham}}=h_t\,e_t+i\vec h_\Psi$ | Hamiltonian, Hermitian, $h_t\in\mathbb{R}$, $\vec h_\Psi\in\mathbb{R}^3$ |
-| $\tilde\Pi_{\mathrm{id},0}$ | Idempotent of the initial state, rank one, $2\,\mathrm{S}=1$ |
+| $\tilde Q_{\Psi,\mathrm{id}}$ | Idempotent of the initial state, rank one, $2\,\mathrm{S}=1$ |
 | $\tilde Q(r'_t)=\exp(-i\theta_{\mathrm{evo}})$ | $*$-Unitary evolution, $\tilde Q\tilde Q^{*}=e_t$ |
-| $A(r'_t)=2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t))$ | Survival amplitude; $P(r'_t)=\lvert A(r'_t)\rvert^{2}$ |
+| $A(r'_t)=2\,\mathrm{S}(\tilde Q_{\Psi,\mathrm{id}}\tilde Q(r'_t))$ | Survival amplitude; $P(r'_t)=\lvert A(r'_t)\rvert^{2}$ |
 | $(\delta\tilde H_{\Psi,\mathrm{ham}})^{2}$ | Variance of $\tilde H_{\Psi,\mathrm{ham}}$ in the initial state |
 | $G(z)=(z-\tilde H_{\Psi,\mathrm{ham}})^{-1}$ | Green's function; $G(z)^{\dagger}=G(\bar z)$ |
 | $G_{00}(z)=[z-E_0-\Sigma(z)]^{-1}$ | Reduced resolvent of the distinguished state |

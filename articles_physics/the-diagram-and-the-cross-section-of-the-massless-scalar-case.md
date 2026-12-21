@@ -119,14 +119,14 @@ from $g_{4}$; the fermion loop from $y$ and $y'$; and — this is the case's own
 from the scalar one, because the trace is one of the sixteen.
 
 $$
-\Pi_{ab}(p)=\Pi^{(\Xi)}_{ab}(p)+\Pi^{(A)}_{ab}(p)+\Pi^{(\xi)}_{ab}(p).
+\Sigma_{ab}(p)=\Sigma^{(\Xi)}_{ab}(p)+\Sigma^{(A)}_{ab}(p)+\Sigma^{(\xi)}_{ab}(p).
 $$
 
 **At $p=0$.** The self-energy is the second derivative of the effective potential at the background. At $\Xi=0$ it
 is a constant plus a logarithm:
 
 $$
-\Pi_{ab}(0)=\delta_{ab}\Bigl(\frac{\digamma_2}{16\pi^{2}}\Lambda^{2}+\digamma_0\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr),
+\Sigma_{ab}(0)=\delta_{ab}\Bigl(\frac{\digamma_2}{16\pi^{2}}\Lambda^{2}+\digamma_0\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr),
 $$
 
 with $\digamma_2$ proportional to the supertrace of the mass-squared matrix, $\operatorname{STr}M^{2}$, and $\digamma_0$ the
@@ -240,7 +240,7 @@ whose logarithm is the condensate's transmutation exponent.
 | --- | --- |
 | $s_{a}$ | the sixteen canonically normalised real components |
 | $\mathcal M_{0}$ | the tree $2\to2$ amplitude, the four quartics' contact terms |
-| $\Pi_{ab}(p)$ | the one-loop scalar self-energy |
+| $\Sigma_{ab}(p)$ | the one-loop scalar self-energy |
 | $h_{j}\xi^{2}$ | the exchanged mode's mass at a displaced background |
 
 ## Further Reading

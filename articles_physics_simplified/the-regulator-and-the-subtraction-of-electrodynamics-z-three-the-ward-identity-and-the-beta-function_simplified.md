@@ -18,21 +18,21 @@ per unit-charge Dirac fermion, with $\bar\epsilon$ the dimensional-regularisatio
 
 ### 1. The one divergence and its coefficient
 
-The photon's self-energy is transverse, $\Pi_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Pi(k^{2})$, the transversality being the Ward identity, which forbids the mass term $m_\gamma^{2}\delta_{\imath\jmath}$. The one-loop diagram is a fermion loop with two photon legs,
+The photon's self-energy is transverse, $\Sigma_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Sigma(k^{2})$, the transversality being the Ward identity, which forbids the mass term $m_\gamma^{2}\delta_{\imath\jmath}$. The one-loop diagram is a fermion loop with two photon legs,
 $$
-i\Pi_{\imath\jmath}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
+i\Sigma_{\imath\jmath}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
 \operatorname{tr}\left[\mathbf{g}_\imath\frac{i(\mathbf{g}_\imath(q_\imath+k_\imath)+m)}{(q+k)^{2}-m^{2}}
 \mathbf{g}_\jmath\frac{i(\mathbf{g}_\imath q_\imath+m)}{q^{2}-m^{2}}\right],
 $$
 and it is finite except for one pole:
 $$
-\Pi(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
+\Sigma(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
 \left[\frac{1}{\bar\epsilon}
 +\ln\frac{m^{2}-x(1-x)k^{2}}{\mu^{2}}\right]+\text{finite},
 \qquad
 \int_0^1\mathrm dx\,x(1-x)=\frac16 .
 $$
-The integral of $x(1-x)$ is the whole coefficient: $1/6$ times $4e^{2}$ gives $2e^{2}/3$, the $Z_3$ of the box, and with $e^{2}=\alpha_u=1/861.023$ the same number is $2e^{2}/3=4\pi2\pi\alpha_u/(12\pi^{2})=2\pi\alpha_u/(3\pi)$. The divergence has a quadratic piece, a photon mass forbidden by gauge invariance, and a logarithmic one, the field renormalisation; the regulator preserves the gauge symmetry, so only the logarithm survives as the pole $1/\bar\epsilon$. Power counting confirms it: $D=2$, since four loop powers meet two propagators, so a quadratic divergence would need a dimension-two counterterm — only a photon mass, removed by gauge invariance — and the $D=0$ logarithm is $Z_3$. The fermion self-energy has $D=1$ with no linear divergence in the gauge-invariant regulator, its logarithm splitting between $Z_2$ and $\delta m$; the vertex has $D=0$, and the Ward identity makes the two logarithms equal. At large $k^{2}$ the finite part is $\Pi\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$, the $5/3$ from $\int_0^1x(1-x)\ln(x(1-x))\mathrm dx=-5/18$.
+The integral of $x(1-x)$ is the whole coefficient: $1/6$ times $4e^{2}$ gives $2e^{2}/3$, the $Z_3$ of the box, and with $e^{2}=\alpha_u=1/861.023$ the same number is $2e^{2}/3=4\pi2\pi\alpha_u/(12\pi^{2})=2\pi\alpha_u/(3\pi)$. The divergence has a quadratic piece, a photon mass forbidden by gauge invariance, and a logarithmic one, the field renormalisation; the regulator preserves the gauge symmetry, so only the logarithm survives as the pole $1/\bar\epsilon$. Power counting confirms it: $D=2$, since four loop powers meet two propagators, so a quadratic divergence would need a dimension-two counterterm — only a photon mass, removed by gauge invariance — and the $D=0$ logarithm is $Z_3$. The fermion self-energy has $D=1$ with no linear divergence in the gauge-invariant regulator, its logarithm splitting between $Z_2$ and $\delta m$; the vertex has $D=0$, and the Ward identity makes the two logarithms equal. At large $k^{2}$ the finite part is $\Sigma\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$, the $5/3$ from $\int_0^1x(1-x)\ln(x(1-x))\mathrm dx=-5/18$.
 
 ### 2. The Ward identity and $Z_1=Z_2$
 
@@ -74,7 +74,7 @@ $$
 \qquad
 \beta(\alpha_u)=\frac{4}{3}\alpha_u^{2}\sum_fQ_f^{2}=\frac{56\alpha_u^{2}}{9},
 $$
-and in the $1/(2\pi\alpha_u)$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$, so the inverse fine-structure constant falls by one unit per $\Delta\ln\mu=1.01$. The sign is positive — the charge grows with the scale — and it is the sign of the positivity of the spectral density, $\mathrm{Im}\,\Pi(k^{2})>0$, not a choice: the vacuum polarisation screens. The one-loop coefficient is scheme-independent: $e'=e(1+ae^{2}+\cdots)$ changes only the two-loop term. The pole is where $1/e^{2}(\mu)=1/e^{2}(\mu_0)-\frac{4}{3}\ln(\mu/\mu_0)$ vanishes, at $\mu=\mu_0\exp(3/(4e^{2}))$ with $3/(4e^{2})=3/(4\alpha_u)=645.7$, so $\mu\approx10^{280}\mu_0$; the $280$ is $645.7/\ln10$, and the number is "unreachable", not a scale.
+and in the $1/(2\pi\alpha_u)$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$, so the inverse fine-structure constant falls by one unit per $\Delta\ln\mu=1.01$. The sign is positive — the charge grows with the scale — and it is the sign of the positivity of the spectral density, $\mathrm{Im}\,\Sigma(k^{2})>0$, not a choice: the vacuum polarisation screens. The one-loop coefficient is scheme-independent: $e'=e(1+ae^{2}+\cdots)$ changes only the two-loop term. The pole is where $1/e^{2}(\mu)=1/e^{2}(\mu_0)-\frac{4}{3}\ln(\mu/\mu_0)$ vanishes, at $\mu=\mu_0\exp(3/(4e^{2}))$ with $3/(4e^{2})=3/(4\alpha_u)=645.7$, so $\mu\approx10^{280}\mu_0$; the $280$ is $645.7/\ln10$, and the number is "unreachable", not a scale.
 
 ### 5. Which regulator
 

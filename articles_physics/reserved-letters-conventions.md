@@ -83,7 +83,7 @@ The exception is the inertia pair. The symbols $\mathrm{Cl}_{n,m}$ and $O(n,m)$ 
 
 ## Reserved Element Glyphs
 
-Four families carry the objects, and each is spent once. The generic element is the $Q$ family, the generic field is the $\xi$ family, a root is $Ζ$, and the idempotent and the nilpotent are the $\Pi$ family. No letter outside the four stands for an element or a field: a letter that is not in them names a specific object, or an element bound where it is introduced. The four are fixed in *Algebra and Element Conventions* and in *Special Element Conventions*, and they are gathered here so that the whole reservation is read in one place.
+Four families carry the objects, and each is spent once. The generic element is the $Q$ family, the generic field is the $\xi$ family, a root is $Ζ$, and the Peirce-basis units are the $\Pi$ family. An arbitrary idempotent or nilpotent is written with the $Q$ family and an optional potency tag, not with $\Pi$. No letter outside the four stands for an element or a field: a letter that is not in them names a specific object, or an element bound where it is introduced. The four are fixed in *Algebra and Element Conventions* and in *Special Element Conventions*, and they are gathered here so that the whole reservation is read in one place.
 
 ### Generic Elements: $Q$
 
@@ -109,17 +109,15 @@ The glyph $Ζ$ is a root of the algebra and nothing else. A root of $1$ is an el
 
 The case rule splits the glyph, as it does for the elements. The plain capital $Ζ$ is a root of the complex, split-complex or dual layer; $Ζ_\pm$ is a root of the reduced biquaternion layer; $\tilde\zeta$ is a root of a quaternion or split-quaternion layer; and $\tilde{Ζ}$ is a root of a biquaternion or split-biquaternion layer. A pure root carries the arrow and no tilde, $\vec{Ζ}$ or $\vec\zeta$.
 
-The root carries no tag and stands outside the potent family. Its subscript is numeric when it counts and a role label when it names, so three roots are $\tilde{Ζ}_1, \tilde{Ζ}_2, \tilde{Ζ}_3$. The glyph never doubles as an eigenvalue: the spectrum is $\eta$.
+The root carries no tag and stands outside the potency classes. Its subscript is numeric when it counts and a role label when it names, so three roots are $\tilde{Ζ}_1, \tilde{Ζ}_2, \tilde{Ζ}_3$. The glyph never doubles as an eigenvalue: the spectrum is $\eta$.
 
-### Potents: $\Pi$
+### Peirce Basis: $\Pi$
 
-The glyph $\Pi$ is an idempotent or a nilpotent and nothing else. An idempotent is $\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, and a nilpotent is $\tilde\Pi_{\mathrm{nil}}$ with $\tilde\Pi_{\mathrm{nil}}^2=0$. The kind is the first word of the subscript, so the tag is what makes the glyph a potent, and the subscript reads sector, kind, sign, index.
+**The glyph $\Pi$ is the Peirce-basis glyph and nothing else.** It denotes the members of a complete orthogonal idempotent family and their mixed off-diagonal units: in the biquaternion sign pair $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$, and $\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}$ where pure, with the basis tag and the sign-pair corner; in a general family $\Pi_{n,ab}$ with the family label and the ordered pair of member labels. The glyph is not an arbitrary idempotent or nilpotent, not a pure state, not an operator projection and not the frame-change matrix. A bare $\Pi$ is forbidden. The lower-case $\pi$ is the number $3.14159\ldots$ and nothing else.
 
-The case names the layer. The biquaternion and split-biquaternion layers carry the tilde, $\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{nil}}$; the quaternion and split-quaternion layers carry the lower-case tilde, $\tilde\pi_{\mathrm{id}}$ and $\tilde\pi_{\mathrm{nil}}$; the complex, split-complex and dual layers carry the plain capital, $\Pi_{\mathrm{id}}$ and $\Pi_{\mathrm{nil}}$; and the reduced biquaternion layer writes the plain capital with the sign pair, $\Pi_{\mathrm{id},\pm}$.
+**Generic elements carry the potency tag.** An arbitrary idempotent or nilpotent is written with the generic glyph and the optional tag: $\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{nil}}$, $\tilde Q_{\mathrm{sid}}$, $\tilde Q_{\mathrm{sun}}$, $\tilde Q_{\mathrm{uni}}$, $\tilde Q_{\mathrm{apo}}$. The case names the layer: the biquaternion and split-biquaternion layers carry the tilde, the quaternion and split-quaternion layers the lower-case tilde, the complex, split-complex and dual layers the plain capital, and the reduced biquaternion layer the breve. A potency tag is never written on a coordinate; the sign-pair coordinates are $Q_{++},Q_{+-},Q_{-+},Q_{--}$.
 
-The bare glyph is forbidden, with one exception. The glyph of the $\Pi$ shape carries nothing on its own. A potent always carries $\mathrm{id}$ or $\mathrm{nil}$ as the first word of its subscript, a projection carries its sign, $\Pi_\pm$, and the reduced idempotent pair is $\Pi_{\mathrm{id},\pm}$; a bare $\Pi$ is allowed for none of them. The one exception is the number, and the lowercase is spent on it and on nothing else: $\pi=3.14159\ldots$, the ratio of a circumference to its diameter.
-
-The pure nilpotent carries the arrow. A pure nilpotent is $\vec\Pi_{\mathrm{nil}}$ or $\vec\pi_{\mathrm{nil}}$, with the arrow and no tilde. An idempotent has no pure form, and no arrowed idempotent exists.
+**The pure nilpotent carries the arrow.** A pure nilpotent is $\vec Q_{\mathrm{nil}}$ or $\vec q_{\mathrm{nil}}$, with the arrow and no tilde; a pure basis mixed unit is $\vec\Pi_{\mathrm{nil},+-}$ or $\vec\Pi_{\mathrm{nil},-+}$. A basis idempotent has no arrow.
 
 ## Summary
 
@@ -131,7 +129,7 @@ Every other scalar takes $\digamma$ with a subscript that names its sense. None 
 
 The angle is the one letter whose case needs a rule of its own. It is real, and the imaginary argument of a boost is written $i\theta_{\mathrm{rap}}/2$ at the point of use, so that a rotation and a boost are one formula at two values of the slot. The roles that once shared the letter have glyphs of their own, $\mathrm{J}$, $\Omega$, $\mathrm{Sd}$, $\mathrm{H}_{\mathrm{hvs}}$ and $\vartheta_{\mathrm{cng}}$.
 
-Four families carry the objects, and each is spent once. The generic element is the Q family, $q$, $Q$, $\breve Q$, $\tilde q$ and $\tilde Q$, with the case and the accent naming the layer and the coefficients carrying the same letter; the generic field is the $\xi$ family, $\xi$, $Ξ$, $\tilde\xi$ and $\tilde{Ξ}$, with the case carrying the coefficient and the tilde the vector part; a root is $Ζ$, split by the case rule into $Ζ$, $Ζ_\pm$, $\tilde\zeta$ and $\tilde{Ζ}$; and the idempotent and the nilpotent are the $\Pi$ family, with $\mathrm{id}$ or $\mathrm{nil}$ as the first word of the subscript and the case naming the layer.
+Four families carry the objects, and each is spent once. The generic element is the Q family, $q$, $Q$, $\breve Q$, $\tilde q$ and $\tilde Q$, with the case and the accent naming the layer and the coefficients carrying the same letter; the generic field is the $\xi$ family, $\xi$, $Ξ$, $\tilde\xi$ and $\tilde{Ξ}$, with the case carrying the coefficient and the tilde the vector part; a root is $Ζ$, split by the case rule into $Ζ$, $Ζ_\pm$, $\tilde\zeta$ and $\tilde{Ζ}$; and the Peirce-basis units are the $\Pi$ family, with the basis tag $\mathrm{id}$ or $\mathrm{nil}$ and a sign-pair corner in the biquaternion sign pair, or $\Pi_{n,ab}$ in a general family. Generic elements carry the optional potency tags $\mathrm{apo}$, $\mathrm{nil}$, $\mathrm{sid}$, $\mathrm{sun}$, $\mathrm{id}$ and $\mathrm{uni}$.
 
 ## Summary of Notation
 
@@ -150,13 +148,13 @@ Four families carry the objects, and each is spent once. The generic element is 
 | $\beta$; $\theta_{\mathrm{rap}}$ | The inverse temperature, a length, and never a velocity ratio; the kinematic ratio is $\tanh\theta_{\mathrm{rap}}$ and the vector reading $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ (§*Angles: $\theta$*), the direction on the angle's own subscript |
 | $\xi$; $Ξ$, $\tilde\xi$, $\tilde{Ξ}$ | The generic field — $\xi$ real, $Ξ$ complex, the tilde marking a vector part; the majuscule is the glyph `Ξ` and never the command; a named field is the caret, $\xi_{\mathrm{neu}}$, $\tilde{Ξ}_{\mathrm{fop}}$ (§*Generic Fields*) |
 | $Q$; $\tilde Q$, $\tilde q$, $\breve Q$, $q$ | The generic element, the case and the accent naming the layer; the coefficients are $Q_\mu$ and the pure part $\vec Q$ (§*Generic Elements*) |
-| $Ζ$; $Ζ_\pm$, $\tilde\zeta$, $\tilde{Ζ}$ | A root of the algebra, $\tilde{Ζ}^2=Q_te_t$; the case names the layer; outside the potent family and never a tag (§*Roots*) |
-| $\Pi$; $\tilde\Pi_{\mathrm{id}}$, $\tilde\pi_{\mathrm{nil}}$, $\Pi_{\mathrm{id},\pm}$ | An idempotent or a nilpotent, the tag $\mathrm{id}$ or $\mathrm{nil}$ first in the subscript; a projection is $\Pi_\pm$; a bare $\Pi$ is forbidden, and the bare $\pi$ is the number $3.14159\ldots$ and nothing else (§*Potents*) |
+| $Ζ$; $Ζ_\pm$, $\tilde\zeta$, $\tilde{Ζ}$ | A root of the algebra, $\tilde{Ζ}^2=Q_te_t$; the case names the layer; outside the potency classes and never a tag (§*Roots*) |
+| $\Pi$; $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$, $\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}$; $\Pi_{n,ab}$ | The Peirce-basis glyph: a basis tag and sign-pair corner in the biquaternion sign pair, or a family label and ordered member pair in a general family; a bare $\Pi$ is forbidden, and the bare $\pi$ is the number $3.14159\ldots$ and nothing else (§*Peirce Basis*) |
 
 ## Further Reading
 
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the base these letters qualify: the element, its coefficients, the remarkable subspaces and the conjugations.
-- [Special Element Conventions](special-element-conventions.html), for the root glyph, the potent tag and the case table of the element families.
+- [Special Element Conventions](special-element-conventions.html), for the root glyph, the potency tags and the case table of the element families.
 - [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the units of the three wave numbers and the three wavelengths, and the cautions on $\lambda$ and $\nu$.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the labels, which name which angle and which scale, and for the rules of the subscript.
 - Nicolas Bourbaki, *Éléments de mathématique* (Hermann, then Springer). The model for a notation fixed once and used without variation.

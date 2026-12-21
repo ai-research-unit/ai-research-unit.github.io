@@ -27,7 +27,7 @@ $$
 \qquad \tilde U_{\mathrm{lor}}\in SL(2,\mathbb{C}),\quad \tilde{Ξ}\in S\;}.
 $$
 
-This is the **spinor representation** of the Lorentz group. Its carrier $S$ is the unique simple module of the algebra $\mathbb{B}\cong M_2(\mathbb{C})$, realized inside $\mathbb{B}$ as the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, which is closed under left multiplication because $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ is primitive; the detailed construction, together with the bilinear pairings on $S$, belongs to the companion article on the spinor module and is used here without repetition. Here $i\vec u_{\mathrm r}$ is a root of $+1$, $(i\vec u_{\mathrm r})^2=e_t$, and $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are its two associated idempotents; the axis is the particular spatial direction, the state's own Bloch vector, supplied by the state and not by the algebra, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example.
+This is the **spinor representation** of the Lorentz group. Its carrier $S$ is the unique simple module of the algebra $\mathbb{B}\cong M_2(\mathbb{C})$, realized inside $\mathbb{B}$ as the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$, which is closed under left multiplication because $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec u_{\mathrm r})$ is primitive; the detailed construction, together with the bilinear pairings on $S$, belongs to the companion article on the spinor module and is used here without repetition. Here $i\vec u_{\mathrm r}$ is a root of $+1$, $(i\vec u_{\mathrm r})^2=e_t$, and $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are its two associated idempotents; the axis is the particular spatial direction, the state's own Bloch vector, supplied by the state and not by the algebra, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example.
 
 Three properties of the representation are worth stating at once, because they distinguish it from the representations a physics reader meets first.
 
@@ -79,7 +79,7 @@ One of the two $\mathrm{SU}(2)$ halves acts as spin $\tfrac12$ on $S$ and trivia
 
 A dimension count confirms that the two values exhaust the elementary cases. An irreducible representation labelled $(s,s_2)$ has complex dimension $(2s+1)(2s_2+1)$. Setting this equal to $2$ forces either $s=0,s_2=\tfrac12$ or $s=\tfrac12,s_2=0$. So $(0,\tfrac12)$ and $(\tfrac12,0)$ are the only two-dimensional irreducible representations, and every fundamental representation of the Lorentz group is one of the two values.
 
-Two cautions belong here, and both are developed in the companion on the spinor module. First, the two values are **not** the two minimal left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$: because $\mathbb{B}$ is simple, both ideals are isomorphic to $S$, and left multiplication acts by the *same* representation on each. Second, the right-handed chirality is **not** obtained by right multiplication either: as a right module $\mathbb{B}\cong S^{*}\oplus S^{*}$, and the dual of the defining representation is equivalent to it, $S^{*}\cong S$, via the invariant tensor $\epsilon$ ($g^{T}\epsilon g=\epsilon$ for $\det g=1$). The chirality distinction is therefore invisible to the complex algebra and requires the real structure — complex conjugation — to be seen. The **Dirac spinor** is the direct sum of the two halves, $\mathcal{S}_{\mathrm{rep}}=S\oplus\bar{S}=(\tfrac12,0)\oplus(0,\tfrac12)$, of complex dimension $4$.
+Two cautions belong here, and both are developed in the companion on the spinor module. First, the two values are **not** the two minimal left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $\mathbb{B}\tilde\Pi_{\mathrm{id},--}$: because $\mathbb{B}$ is simple, both ideals are isomorphic to $S$, and left multiplication acts by the *same* representation on each. Second, the right-handed chirality is **not** obtained by right multiplication either: as a right module $\mathbb{B}\cong S^{*}\oplus S^{*}$, and the dual of the defining representation is equivalent to it, $S^{*}\cong S$, via the invariant tensor $\epsilon$ ($g^{T}\epsilon g=\epsilon$ for $\det g=1$). The chirality distinction is therefore invisible to the complex algebra and requires the real structure — complex conjugation — to be seen. The **Dirac spinor** is the direct sum of the two halves, $\mathcal{S}_{\mathrm{rep}}=S\oplus\bar{S}=(\tfrac12,0)\oplus(0,\tfrac12)$, of complex dimension $4$.
 
 ## The Vector Representation Is the Tensor Product of the two values
 
@@ -140,7 +140,7 @@ with the **diagonal** action of the group on the tensor product, $\tilde{Ξ}\map
 | Representation | $\dim_{\mathbb{C}}$ | Object | Carrier |
 |---|---|---|---|
 | $(0,0)$ | $1$ | scalar | $\mathbb{C}$ |
-| $(\tfrac12,0)$ | $2$ | left-handed Weyl spinor | $S=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ |
+| $(\tfrac12,0)$ | $2$ | left-handed Weyl spinor | $S=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ |
 | $(0,\tfrac12)$ | $2$ | right-handed Weyl spinor | $\bar{S}$ |
 | $(\tfrac12,\tfrac12)$ | $4$ | four-vector | $\mathbb{B}$ (conjugation) |
 | $(1,0)$ | $3$ | self-dual 2-form | $\operatorname{sym}^2(S)$ |
@@ -234,7 +234,7 @@ The higher representations are $(s,s_2)=V_s\boxtimes V_{s_2}$, $\dim=(2s+1)(2s_2
 | $\mathbb{B}_{H}$, $\mathbb{B}_{C}$ | Real-quaternion and scalar subspaces |
 | $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$ | Matrix isomorphism, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\mathsf{M}_2(i)=iI_2$ |
 | $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\det\mathsf{M}_2(\tilde{Q})$ | Biquaternion norm |
-| $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u_{\mathrm r})$ | Primitive idempotent at the declared axis ($\vec u_{\mathrm r}=\vec e_z$ is the worked example); $\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong S$ |
+| $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec u_{\mathrm r})$ | Primitive idempotent at the declared axis ($\vec u_{\mathrm r}=\vec e_z$ is the worked example); $\mathbb{B}\tilde\Pi_{\mathrm{id},++}\cong S$ |
 | $S=\mathbb{C}^2$ | Spinor module, the defining representation $(\tfrac12,0)$ |
 | $\bar{S}$ | Conjugate spinor module, the right-handed chirality $(0,\tfrac12)$ |
 | $\mathcal{S}_{\mathrm{rep}}=S\oplus\bar{S}$ | Dirac spinor module, $\dim_{\mathbb{C}}=4$ |

@@ -7,7 +7,7 @@
 
 The measurement structure of the framework is an effect algebra: the effects of $\mathbb{B}_{\Psi}$ are the elements between $0$ and $e_t$, and the sharp effects are the projections. The projection lattice is orthomodular. The question this article answers is what Gleason's theorem says on that lattice: for dimension $d\ge3$ every finitely additive probability on the projections is the Born weight of a state; in dimension $d=2$ the theorem fails, and in the two-qubit algebra $M_4(\mathbb{C})$ the Peres–Mermin magic square turns the failure of a value assignment into the Kochen–Specker obstruction.
 
-**Statement.** Let $\mathcal E(\mathbb{B}_{\Psi})$ be the effect algebra of the Hermitian sector: elements $\tilde E$ with $0\le\tilde E\le e_t$, partial sum $\tilde E\oplus\tilde F=\tilde E+\tilde F$ defined when $\tilde E+\tilde F\le e_t$, complement $e_t-\tilde E$. The projections $\tilde\Pi^2=\tilde\Pi$ form an orthomodular lattice. Gleason: if $d=\dim_{\mathbb{C}}\ge3$, every probability measure $\mu$ on the projections with $\mu(e_t)=1$ and $\mu(\sum_i \tilde\Pi_i)=\sum_i\mu(\tilde\Pi_i)$ for orthogonal families is $\mu(\tilde\Pi)=2\,\mathrm{Sc}(\tilde\rho_{\Psi}\tilde\Pi)$ for a unique state $\tilde\rho_{\Psi}$. The $d=2$ case has finitely additive probability measures not of this form.
+**Statement.** Let $\mathcal E(\mathbb{B}_{\Psi})$ be the effect algebra of the Hermitian sector: elements $\tilde E$ with $0\le\tilde E\le e_t$, partial sum $\tilde E\oplus\tilde F=\tilde E+\tilde F$ defined when $\tilde E+\tilde F\le e_t$, complement $e_t-\tilde E$. The projections $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ form an orthomodular lattice. Gleason: if $d=\dim_{\mathbb{C}}\ge3$, every probability measure $\mu$ on the projections with $\mu(e_t)=1$ and $\mu(\sum_i \tilde Q_{\mathrm{id},i})=\sum_i\mu(\tilde Q_{\mathrm{id},i})$ for orthogonal families is $\mu(\tilde Q_{\mathrm{id}})=2\,\mathrm{Sc}(\tilde\rho_{\Psi}\tilde Q_{\mathrm{id}})$ for a unique state $\tilde\rho_{\Psi}$. The $d=2$ case has finitely additive probability measures not of this form.
 
 **Status.** Standard finite-dimensional functional analysis and quantum foundations, transcribed. The framework's own content is the identification of the effect algebra with the Hermitian sector and the reading of the scalar part as the probability weight.
 
@@ -15,9 +15,9 @@ The measurement structure of the framework is an effect algebra: the effects of 
 
 **Effects.** An effect is a Hermitian $\tilde E$ with $0\le\tilde E\le e_t$ in the cone order. Positivity and $e_t-\tilde E\ge0$ are the two biquaternion-norm inequalities $\langle\tilde E\rangle_{\natural}\ge0$ and $\langle e_t-\tilde E\rangle_{\natural}\ge0$ on the slice. An effect's probability in a state is $2\,\mathrm{Sc}(\tilde\rho_{\Psi}\tilde E)$; the map $\tilde E\mapsto p$ is additive on orthogonal families and is bounded by $1$.
 
-**Sharp effects.** An effect is sharp iff it is an idempotent, $\tilde\Pi^2=\tilde\Pi$. Its spectrum is $\{0,1\}$; it is a projection. In the qubit these are the rank-one idempotents $\tfrac12(e_t\pm i\vec u\cdot\vec e)$ and $0,e_t$, labelled by the Bloch sphere.
+**Sharp effects.** An effect is sharp iff it is an idempotent, $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$. Its spectrum is $\{0,1\}$; it is a projection. In the qubit these are the rank-one idempotents $\tfrac12(e_t\pm i\vec u\cdot\vec e)$ and $0,e_t$, labelled by the Bloch sphere.
 
-**The lattice.** The projections with the order $\tilde\Pi\le\tilde\Pi'$ iff $\tilde\Pi'-\tilde\Pi$ is positive form an orthomodular lattice: meet and join exist, the complement $\tilde\Pi^\perp=e_t-\tilde\Pi$ is an orthocomplementation, and $\tilde\Pi\le\tilde\Pi'$ implies $\tilde\Pi'=\tilde\Pi+(\tilde\Pi'\wedge\tilde\Pi^\perp)$. In $d=2$ the lattice consists of $0$, $e_t$ and the rank-one projections parametrised by the Bloch sphere; it is orthomodular (and modular, being finite-dimensional).
+**The lattice.** The projections with the order $\tilde Q_{\mathrm{id}}\le\tilde Q_{\mathrm{id}}'$ iff $\tilde Q_{\mathrm{id}}'-\tilde Q_{\mathrm{id}}$ is positive form an orthomodular lattice: meet and join exist, the complement $\tilde Q_{\mathrm{id}}^\perp=e_t-\tilde Q_{\mathrm{id}}$ is an orthocomplementation, and $\tilde Q_{\mathrm{id}}\le\tilde Q_{\mathrm{id}}'$ implies $\tilde Q_{\mathrm{id}}'=\tilde Q_{\mathrm{id}}+(\tilde Q_{\mathrm{id}}'\wedge\tilde Q_{\mathrm{id}}^\perp)$. In $d=2$ the lattice consists of $0$, $e_t$ and the rank-one projections parametrised by the Bloch sphere; it is orthomodular (and modular, being finite-dimensional).
 
 **States as weights.** A state is an additive probability on the effect algebra with value $1$ at $e_t$; the scalar-part pairing gives one for every state, and Gleason says that for $d\ge3$ these are all.
 
@@ -51,10 +51,10 @@ The Peres–Mermin magic square is a $3\times3$ array of two-qubit observables: 
 | Symbol | Meaning |
 |---|---|
 | $\tilde E$ effect | Hermitian, $0\le\tilde E\le e_t$ |
-| $\tilde\Pi$ projection | Hermitian idempotent, $\tilde\Pi^2=\tilde\Pi$ |
+| $\tilde Q_{\mathrm{id}}$ projection | Hermitian idempotent, $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ |
 | $\tilde E\oplus\tilde F$ | partial sum, defined when $\tilde E+\tilde F\le e_t$ |
-| $\mu(\tilde\Pi)$ | additive probability weight |
-| $\tilde\rho_{\Psi}$ | state, $\mu(\tilde\Pi)=2\,\mathrm{Sc}(\tilde\rho_{\Psi}\tilde\Pi)$ |
+| $\mu(\tilde Q_{\mathrm{id}})$ | additive probability weight |
+| $\tilde\rho_{\Psi}$ | state, $\mu(\tilde Q_{\mathrm{id}})=2\,\mathrm{Sc}(\tilde\rho_{\Psi}\tilde Q_{\mathrm{id}})$ |
 
 ## Further Reading
 

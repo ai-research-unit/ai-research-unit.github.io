@@ -93,7 +93,7 @@ The eight algebras carry a ladder of involution groups: the trivial group for $\
 | $\alpha$ | the principal involution of $\mathbb{H}_{\mathrm{spl}}$ |
 | $\rho$ | the reversal of $\mathbb{H}_{\mathrm{spl}}$, $\bar{\cdot}=\alpha\rho$ |
 | $\mathbb{R}_{\mathbb{C}},i\mathbb{R}_{\mathbb{C}}$ | real and imaginary subspaces of $\mathbb{C}$ |
-| $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}},j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}},\mathbb{R}\Pi_{1,2}$ | real, split imaginary and idempotent lines of $\mathbb{C}_{\mathrm{spl}}$ |
+| $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}},j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}},\mathbb{R}\Pi_{\mathrm{id},++},\quad \mathbb{R}_{\mathbb{C}_{\mathrm{spl}}},j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}},\mathbb{R}\Pi_{\mathrm{id},--}$ | real, split imaginary and idempotent lines of $\mathbb{C}_{\mathrm{spl}}$ |
 | $\mathbb{R}_{\mathbb{C}_{\mathrm{dln}}},\varepsilon\mathbb{R}_{\mathbb{C}_{\mathrm{dln}}},\mathrm{M}$ | real and infinitesimal submodules of $\mathbb{C}_{\mathrm{dln}}$ and its maximal ideal |
 | $\mathbb{R}_{\mathbb{H}},\operatorname{Im}\mathbb{H}$ | scalar and vector subspaces of $\mathbb{H}$ |
 | $S,V,\mathbb{C}_{\mathrm{spl},2},\mathbb{C}_{\mathrm{spl},3}$ | scalar, vector and split-complex subspaces of $\mathbb{H}_{\mathrm{spl}}$ |

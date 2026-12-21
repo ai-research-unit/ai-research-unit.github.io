@@ -56,19 +56,19 @@ and the longitudinal poles of the massive vector propagators sit at the same val
 
 ## The Five Propagator Types
 
-With $\Pi\equiv-\sum_i p_i p_i$ and projectors $P_{ij}=\delta_{ij}+p_ip_j/\Pi$, $L_{ij}=-p_ip_j/\Pi$, one formula covers the family:
+With $p^{2}\equiv-\sum_i p_i p_i$ and projectors $P_{ij}=\delta_{ij}+p_ip_j/p^{2}$, $L_{ij}=-p_ip_j/p^{2}$, one formula covers the family:
 
 $$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\zeta L_{ij}}{\Pi-\zeta M^2}.
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\zeta L_{ij}}{p^{2}-\zeta M^2}.
 $$
 
 | Type | Propagator | Pole | Realisation |
 |---|---|---|---|
-| massive vector | $P/(\Pi-M^2)+\zeta L/(\Pi-\zeta M^2)$ | $M^2,\ \zeta M^2$ | $W_{+},W_{-},Z$ |
-| photon | $P/\Pi+\zeta_A L/\Pi$ | $0$ | $A$ |
-| Goldstone | $1/(\Pi-\zeta M^2)$ | $\zeta M^2$ | $G_{\pm},G_{0}$ |
-| ghost | $1/(\Pi-\zeta M^2)$ | $\zeta M^2$ | four ghost pairs |
-| physical scalar | $1/(\Pi-m_h^2)$ | $m_h^2$ | $h$ |
+| massive vector | $P/(p^{2}-M^2)+\zeta L/(p^{2}-\zeta M^2)$ | $M^2,\ \zeta M^2$ | $W_{+},W_{-},Z$ |
+| photon | $P/p^{2}+\zeta_A L/p^{2}$ | $0$ | $A$ |
+| Goldstone | $1/(p^{2}-\zeta M^2)$ | $\zeta M^2$ | $G_{\pm},G_{0}$ |
+| ghost | $1/(p^{2}-\zeta M^2)$ | $\zeta M^2$ | four ghost pairs |
+| physical scalar | $1/(p^{2}-m_h^2)$ | $m_h^2$ | $h$ |
 
 The massive vector type is realised three times, the Goldstone three times, the ghost four times, and the scalar once. The physical count is $12$; the Goldstones and ghosts are unphysical.
 
@@ -98,7 +98,7 @@ The photon ghost is massless because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken. 
 | $\zeta\to0$ | transverse only | massless | Landau, ultraviolet |
 | $\zeta\to\infty$ | Proca form | decouple | unitary, tree-level spectrum |
 
-The unitary limit is exact at tree level because $p_ip_j=-\Pi L_{ij}$; the deviation at finite $\zeta$ is of order $1/\zeta$ and not a physical effect. The Goldstone equivalence theorem relates longitudinal $W,Z$ amplitudes to Goldstone amplitudes up to corrections of order $M/E$.
+The unitary limit is exact at tree level because $p_ip_j=-p^{2} L_{ij}$; the deviation at finite $\zeta$ is of order $1/\zeta$ and not a physical effect. The Goldstone equivalence theorem relates longitudinal $W,Z$ amplitudes to Goldstone amplitudes up to corrections of order $M/E$.
 
 ## What Is Absent
 
@@ -123,18 +123,18 @@ The ghost fields are Grassmann-valued Lorentz scalars in the adjoint representat
 
 After symmetry breaking the free fields are expanded in plane waves with the appropriate polarisation vectors. The massive vectors $W_{\pm}$ and $Z$ have three polarisations each, the photon has two transverse polarisations, and the Higgs has one real scalar mode. The Goldstone fields $G_{\pm},G_{0}$ are kept in a general $R_\xi$ gauge and have masses $\xi M_W^2$ and $\xi M_Z^2$; they are unphysical because they are the would-be Nambu–Goldstone modes of the broken gauge symmetry. The total number of physical polarisations is $3+3+3+2+1=12$, matching the symmetric-phase count.
 
-The quadratic action in the broken basis gives five propagator types. Writing $\Pi=-p^2=-p_0^2+\mathbf p^2$ for the positive momentum invariant and the projectors
+The quadratic action in the broken basis gives five propagator types. Writing $p^{2}=-p^2=-p_0^2+\mathbf p^2$ for the positive momentum invariant and the projectors
 
 $$
-P_{ij}=\delta_{ij}+\frac{p_ip_j}{\Pi},
+P_{ij}=\delta_{ij}+\frac{p_ip_j}{p^{2}},
 \qquad
-L_{ij}=-\frac{p_ip_j}{\Pi},
+L_{ij}=-\frac{p_ip_j}{p^{2}},
 $$
 
 the propagator for a massive vector of mass $M$ is
 
 $$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\zeta L_{ij}}{\Pi-\zeta M^2}
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\zeta L_{ij}}{p^{2}-\zeta M^2}
 $$
 
 in the spatial-components notation; the covariant form is
@@ -211,7 +211,7 @@ The physical spectrum is $12$ degrees of freedom, the same as in the classical b
 | $\zeta$ | $R_\xi$ gauge parameter |
 | $G_{\pm},G_{0}$ | Goldstone fields |
 | $c_{\pm},c_{Z},c_{A}$ | Ghost fields |
-| $\Pi$ | Positive momentum invariant |
+| $p^{2}$ | Positive momentum invariant |
 | $P,L$ | Transverse and longitudinal projectors |
 
 ## Further Reading

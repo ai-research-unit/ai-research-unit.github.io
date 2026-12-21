@@ -33,7 +33,7 @@ The algebra carries four maps that permute the coordinates: the identity, the qu
 | the two conjugations, the Klein four-group, the three splittings and the orbits | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks and the three decompositions | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the restriction of the general products, forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
-| the multiplicative norm and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the multiplicative norm and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the square of an element, its nilpotent and idempotent strata | [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html) |
 
 ## The Slice as a Real Form
@@ -176,7 +176,7 @@ where $\vec s_{\mathrm B}$ is the Bloch vector and the vector coefficient of the
 
 So the quaternionic norm is the purity ledger: it vanishes exactly on the pure states and takes its maximum at the centre. The inversion $N\mapsto-N$ exchanges the two sectors' readings of the same function: on the material slice $N=0$ is the light cone and $N<0$ is the mass shell (with the sign convention of *Relativity*); on the informational slice $N=0$ is the pure boundary and $N>0$ is the interior.
 
-**Idempotents.** The pure states are the rank-one idempotents $\tilde\Pi_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n)$ with $\lvert\vec n\rvert=1$: indeed $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ and $N(\tilde\Pi_{\mathrm{id}})=0$. The slice therefore contains non-zero idempotents, unlike the material slice. It contains no non-zero square-zero element: the square of a Hermitian element is Hermitian, and if $\tilde Q_\Psi^{2}=0$ then its image $M$ is a Hermitian matrix with $M^{2}=0$, which forces $M=0$ since a Hermitian matrix is diagonalisable with real eigenvalues. This is the nilpotent-stratum contrast with the material side.
+**Idempotents.** The pure states are the rank-one idempotents $\tilde Q_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n)$ with $\lvert\vec n\rvert=1$: indeed $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $N(\tilde Q_{\mathrm{id}})=0$. The slice therefore contains non-zero idempotents, unlike the material slice. It contains no non-zero square-zero element: the square of a Hermitian element is Hermitian, and if $\tilde Q_\Psi^{2}=0$ then its image $M$ is a Hermitian matrix with $M^{2}=0$, which forces $M=0$ since a Hermitian matrix is diagonalisable with real eigenvalues. This is the nilpotent-stratum contrast with the material side.
 
 **The product and the anticommutator.** For two Hermitian elements the product is not Hermitian in general: its commutator is anti-Hermitian,
 
@@ -244,7 +244,7 @@ The additive ledger is $2\,\mathrm{Sc}(\tilde Q_\Psi)=2s_0$, the trace of the ma
 
 ### I.17.d — The Positivity Cone Is the Bloch Ball and the Pure States Are Its Zero-Divisor Boundary
 
-Inside the slice the positive Hermitian elements are $s_0\ge0$ and $N\ge0$, which in the matrix image is the pair of eigenvalues $s_0\pm\lvert\vec s\rvert\ge0$. On the trace-one slice $2s_0=1$ this is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$. The boundary $\lvert\vec s_{\mathrm B}\rvert=1$ is exactly the zero set of $N$, the rank-one idempotents $\tilde\Pi_{\mathrm{id}}(\vec n)$. So the zero-divisor cone of the algebra cuts the state slice in the pure-state sphere: the boundary of the ball is the set of states of unit purity.
+Inside the slice the positive Hermitian elements are $s_0\ge0$ and $N\ge0$, which in the matrix image is the pair of eigenvalues $s_0\pm\lvert\vec s\rvert\ge0$. On the trace-one slice $2s_0=1$ this is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$. The boundary $\lvert\vec s_{\mathrm B}\rvert=1$ is exactly the zero set of $N$, the rank-one idempotents $\tilde Q_{\mathrm{id}}(\vec n)$. So the zero-divisor cone of the algebra cuts the state slice in the pure-state sphere: the boundary of the ball is the set of states of unit purity.
 
 ### I.17.e — On the Informational Slice the Four Forms Collapse With Plus Signs
 
@@ -286,7 +286,7 @@ The intersection of the informational slice with the real line $\mathbb{R}e_t$ i
 | $A_1,A_2,B_1,B_2$ | the real blocks $\mathbb{R}e_t$, $\mathbb{R}(ie_t)$, the real vector triple, the imaginary vector triple |
 | $N=s_0^{2}-\lvert\vec s\rvert^{2}$ | the quaternionic norm, the determinant |
 | $\tilde\rho_\Psi=\tfrac12(e_t+i\vec s_{\mathrm B})$ | the state element with $2\,\mathrm{Sc}(\tilde\rho_\Psi)=1$ |
-| $\tilde\Pi_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n)$ | the rank-one idempotent, a pure state |
+| $\tilde Q_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n)$ | the rank-one idempotent, a pure state |
 | $\operatorname{Orb}$ | the set of images under the Klein group |
 
 ## Further Reading

@@ -23,16 +23,16 @@ Four self-energy functions, each with a value and a slope at zero momentum, give
 The definitions are these.
 
 $$
-S=\frac{4s_W^2c_W^2}{2\pi\alpha_u}\left[\Pi'_{ZZ}(0)-\frac{c_W^2-s_W^2}{s_Wc_W}\Pi'_{Z\gamma}(0)-\Pi'_{\gamma\gamma}(0)\right] ,
+S=\frac{4s_W^2c_W^2}{2\pi\alpha_u}\left[\Sigma'_{ZZ}(0)-\frac{c_W^2-s_W^2}{s_Wc_W}\Sigma'_{Z\gamma}(0)-\Sigma'_{\gamma\gamma}(0)\right] ,
 $$
 
 $$
-T=\frac{1}{2\pi\alpha_u}\left[\frac{\Pi_{WW}(0)}{M_W^2}-\frac{\Pi_{ZZ}(0)}{M_Z^2}\right] ,
+T=\frac{1}{2\pi\alpha_u}\left[\frac{\Sigma_{WW}(0)}{M_W^2}-\frac{\Sigma_{ZZ}(0)}{M_Z^2}\right] ,
 \qquad
-U=\frac{4s_W^2}{2\pi\alpha_u}\left[\Pi'_{WW}(0)-c_W^2\Pi'_{ZZ}(0)-2s_Wc_W\Pi'_{Z\gamma}(0)-s_W^2\Pi'_{\gamma\gamma}(0)\right] ,
+U=\frac{4s_W^2}{2\pi\alpha_u}\left[\Sigma'_{WW}(0)-c_W^2\Sigma'_{ZZ}(0)-2s_Wc_W\Sigma'_{Z\gamma}(0)-s_W^2\Sigma'_{\gamma\gamma}(0)\right] ,
 $$
 
-with $\Pi_{VV'}(q^2)$ the transverse part of the self-energy and the prime the derivative in $q^2$. All three are shifts: they are defined with the Standard Model of some reference top mass and reference Higgs mass subtracted, and that subtraction is the subject of §*The Scheme, Stated Once*.
+with $\Sigma_{VV'}(q^2)$ the transverse part of the self-energy and the prime the derivative in $q^2$. All three are shifts: they are defined with the Standard Model of some reference top mass and reference Higgs mass subtracted, and that subtraction is the subject of §*The Scheme, Stated Once*.
 
 Each measures one part of the custodial relation. $S$ measures the slope of the part of the self-energy that breaks weak isospin without breaking the custodial symmetry. $T$ measures the value of the part that breaks custodial symmetry, and it is the $\rho$ parameter written as a deviation. $U$ measures the slope of the part that breaks custodial symmetry, and it is the one the data constrain least, which is why the literature writes "$S$, $T$" more often than "$S$, $T$, $U$".
 
@@ -53,25 +53,25 @@ $\rho$ appears elsewhere as the tree-level number $1$ and as the custodial invar
 The one-particle-irreducible two-point function of two connections, in momentum space, carries two Lorentz indices and is written
 
 $$
-i\Pi_{VV',\imath\jmath}(q)=i\left(\delta_{\imath\jmath}-\frac{q_{\imath} q_{\jmath}}{q^2}\right)\Pi_{VV'}(q^2)+\text{(terms proportional to }q_{\imath}\text{ or }q_{\jmath}\text{)} .
+i\Sigma_{VV',\imath\jmath}(q)=i\left(\delta_{\imath\jmath}-\frac{q_{\imath} q_{\jmath}}{q^2}\right)\Sigma_{VV'}(q^2)+\text{(terms proportional to }q_{\imath}\text{ or }q_{\jmath}\text{)} .
 $$
 
-The second piece never contributes to a physical amplitude: a conserved external current annihilates it. What matters is the transverse function $\Pi_{VV'}(q^2)$.
+The second piece never contributes to a physical amplitude: a conserved external current annihilates it. What matters is the transverse function $\Sigma_{VV'}(q^2)$.
 
-For the photon the transverse structure is forced. Electromagnetic local invariance requires $\sum_{\imath} q_{\imath}\Pi_{\gamma\gamma,\imath\jmath}=0$. With the projectors
+For the photon the transverse structure is forced. Electromagnetic local invariance requires $\sum_{\imath} q_{\imath}\Sigma_{\gamma\gamma,\imath\jmath}=0$. With the projectors
 
 $$
-P_{\imath\jmath}=\delta_{\imath\jmath}+\frac{q_{\imath} q_{\jmath}}{\Pi} ,
+P_{\imath\jmath}=\delta_{\imath\jmath}+\frac{q_{\imath} q_{\jmath}}{\Sigma} ,
 \qquad
-L_{\imath\jmath}=-\frac{q_{\imath} q_{\jmath}}{\Pi} ,
+L_{\imath\jmath}=-\frac{q_{\imath} q_{\jmath}}{\Sigma} ,
 \qquad
-\Pi\equiv-\sum_{\imath} q_{\imath} q_{\imath} ,
+\Sigma\equiv-\sum_{\imath} q_{\imath} q_{\imath} ,
 $$
 
 the only symmetric tensor built from $\delta$ and $q$ that is annihilated by $q_{\imath}$ is $P_{\imath\jmath}$, since $\sum_{\imath} q_{\imath} P_{\imath\jmath}=0$ and $\sum_{\imath} q_{\imath} L_{\imath\jmath}=-q_{\jmath}$. So
 
 $$
-\Pi_{\gamma\gamma,\imath\jmath}(q)=P_{\imath\jmath}\,\Pi_{\gamma\gamma}(q^2) ,
+\Sigma_{\gamma\gamma,\imath\jmath}(q)=P_{\imath\jmath}\,\Sigma_{\gamma\gamma}(q^2) ,
 $$
 
 and the longitudinal projector is absent identically. "The photon self-energy is transverse" and "the longitudinal projector is invisible to a conserved current" are the same statement, and both are the Ward identity.
@@ -80,17 +80,17 @@ There are four functions: the three neutral pairs among $\gamma$ and $Z$, and th
 
 | Function | External legs | Vanishes at $q^2=0$? |
 |---|---|---|
-| $\Pi_{\gamma\gamma}$ | $\gamma\gamma$ | yes, and its value is zero |
-| $\Pi_{Z\gamma}$ | $Z\gamma$ | yes, and its value is zero |
-| $\Pi_{ZZ}$ | $ZZ$ | no |
-| $\Pi_{WW}$ | $WW$ | no |
+| $\Sigma_{\gamma\gamma}$ | $\gamma\gamma$ | yes, and its value is zero |
+| $\Sigma_{Z\gamma}$ | $Z\gamma$ | yes, and its value is zero |
+| $\Sigma_{ZZ}$ | $ZZ$ | no |
+| $\Sigma_{WW}$ | $WW$ | no |
 
-Two values are zero and two are not. The two that vanish do so by electromagnetic local invariance: a massless photon cannot mix with anything at zero momentum, because a mixing would give it a mass. The two that do not vanish are the masses themselves: $\Pi_{ZZ}(0)=M_Z^2$ and $\Pi_{WW}(0)=M_W^2$ in the reference theory, so the two non-zero values are not free but are fixed by the two measured masses.
+Two values are zero and two are not. The two that vanish do so by electromagnetic local invariance: a massless photon cannot mix with anything at zero momentum, because a mixing would give it a mass. The two that do not vanish are the masses themselves: $\Sigma_{ZZ}(0)=M_Z^2$ and $\Sigma_{WW}(0)=M_W^2$ in the reference theory, so the two non-zero values are not free but are fixed by the two measured masses.
 
 Each function is expanded about $q^2=0$,
 
 $$
-\Pi_{VV'}(q^2)=\Pi_{VV'}(0)+q^2\,\Pi'_{VV'}(0)+\tfrac12 q^4\,\Pi''_{VV'}(0)+\cdots ,
+\Sigma_{VV'}(q^2)=\Sigma_{VV'}(0)+q^2\,\Sigma'_{VV'}(0)+\tfrac12 q^4\,\Sigma''_{VV'}(0)+\cdots ,
 $$
 
 and the three parameters retain the first two terms only. That truncation is the definition of "oblique": the new physics is assumed heavy compared with $M_Z$, so that its contribution is a polynomial in $q^2/M^2$ of low order, and the terms beyond the first derivative are dropped.
@@ -104,7 +104,7 @@ Eight numbers, less two, less three.
 | Step | Removed | Reason |
 |---|---|---|
 | four functions, value and slope | $8$ remain | definition |
-| $\Pi_{\gamma\gamma}(0)=0$ and $\Pi_{Z\gamma}(0)=0$ | $6$ remain | electromagnetic local invariance |
+| $\Sigma_{\gamma\gamma}(0)=0$ and $\Sigma_{Z\gamma}(0)=0$ | $6$ remain | electromagnetic local invariance |
 | $\alpha_u$, $G_F$, $M_Z$ as inputs | $3$ remain | they fix three normalisations |
 | the survivors | $S$, $T$, $U$ | by definition |
 
@@ -114,17 +114,17 @@ $2\pi\alpha_u$ and $G_F$ together predict $M_W$ in the reference theory, and $M_
 
 The count is not a convention. A different set of three inputs would give a different basis for the same three-dimensional space, in the way that a different choice of axes gives different coordinates for the same vector. The dimension is invariant, and the invariance is the content of the statement "three parameters". A reader who doubts the count should try to construct a fourth: any addition would have to be a combination of the eight already counted, so it cannot be independent.
 
-$\Pi_{WW}$ appears with both its value and its slope, and both are used: the value in $T$, the slope in $U$. The reason the $W$ enters two parameters and the $Z$ enters three is that the $Z$ mixes with the photon and the $W$ does not.
+$\Sigma_{WW}$ appears with both its value and its slope, and both are used: the value in $T$, the slope in $U$. The reason the $W$ enters two parameters and the $Z$ enters three is that the $Z$ mixes with the photon and the $W$ does not.
 
 ## What Each of the Three Measures
 
 A sector that respects the custodial symmetry has the same two-point function in its charged direction and in the neutral direction of the same isospin multiplet,
 
 $$
-\Pi_{WW}(q^2)=\Pi_{W_3W_3}(q^2)\qquad\text{for all }q^2 ,
+\Sigma_{WW}(q^2)=\Sigma_{W_3W_3}(q^2)\qquad\text{for all }q^2 ,
 $$
 
-each side being written in the mass eigenstates. At $q^2=0$ the photon pieces vanish and the relation reads $\Pi_{WW}(0)=c_W^2\Pi_{ZZ}(0)$, which is $M_W^2=M_Z^2c_W^2$. One relation, evaluated and differentiated, produces the zeros of $T$ and $U$.
+each side being written in the mass eigenstates. At $q^2=0$ the photon pieces vanish and the relation reads $\Sigma_{WW}(0)=c_W^2\Sigma_{ZZ}(0)$, which is $M_W^2=M_Z^2c_W^2$. One relation, evaluated and differentiated, produces the zeros of $T$ and $U$.
 
 The multiplet structure behind the relation is the display of $SU(2)$ — the compact factor, which in this algebra is $\mathrm{SU}(2)=\mathrm{Spin}(3)$: the left-handed fields take values in one minimal left ideal, the right-handed in the conjugate, and the hypercharge is a circle inside the right action. The custodial group is then the diagonal rotor acting by the Hermitian pair, which is the spatial rotation, so the three oblique parameters have a one-line reading and no formula changes:
 
@@ -150,7 +150,7 @@ $$
 
 The verification is direct: $\rho-1$ is the mismatch of the two normalisations, and $T$ is that mismatch divided by $2\pi\alpha_u$ so as to be dimensionless and of order one for a typical heavy sector. $T$ is the oblique parameter of $\rho$, and $\rho$ is the tree-level value of $T$'s numerator. For the measured $T=0.05$, $\rho-1=3.6\times10^{-4}$: the custodial relation holds to four parts in ten thousand.
 
-Written in the neutral self-energies the combination is a difference of slopes, and the subtraction is what removes the piece a pure isospin sector would contribute; what is left is the $W_3$–$B$ mixing. But $S$ is not the $W_3$–$B$ function alone. In the definition it appears with the coefficient $-(c_W^2-s_W^2)/(s_Wc_W)$ against $\Pi'_{Z\gamma}$ and with $-1$ against $\Pi'_{\gamma\gamma}$, so a sector whose $\Pi_{3Y}$ vanishes still contributes through $\Pi'_{ZZ}-\Pi'_{\gamma\gamma}$, which is proportional to $\Pi'_{33}-\Pi'_{YY}$. A vector-like singlet or doublet has equal left and right couplings, so those weights cancel and $S=0$; a chiral doublet does not, and it keeps $S=N_c/(6\pi)$ even when its two members are exactly degenerate. That number, $0.053$ for a lepton doublet and $0.16$ for a quark one, is the whole reason a fourth chiral generation is excluded, and it is the value at degeneracy, not away from it. What degeneracy removes is $\Pi_{3Y}$ — the trace $\sum_iT_{3,i}Y_i$ vanishes for any doublet with a common hypercharge — and with it the $Z\gamma$ mixing, not $S$.
+Written in the neutral self-energies the combination is a difference of slopes, and the subtraction is what removes the piece a pure isospin sector would contribute; what is left is the $W_3$–$B$ mixing. But $S$ is not the $W_3$–$B$ function alone. In the definition it appears with the coefficient $-(c_W^2-s_W^2)/(s_Wc_W)$ against $\Sigma'_{Z\gamma}$ and with $-1$ against $\Sigma'_{\gamma\gamma}$, so a sector whose $\Sigma_{3Y}$ vanishes still contributes through $\Sigma'_{ZZ}-\Sigma'_{\gamma\gamma}$, which is proportional to $\Sigma'_{33}-\Sigma'_{YY}$. A vector-like singlet or doublet has equal left and right couplings, so those weights cancel and $S=0$; a chiral doublet does not, and it keeps $S=N_c/(6\pi)$ even when its two members are exactly degenerate. That number, $0.053$ for a lepton doublet and $0.16$ for a quark one, is the whole reason a fourth chiral generation is excluded, and it is the value at degeneracy, not away from it. What degeneracy removes is $\Sigma_{3Y}$ — the trace $\sum_iT_{3,i}Y_i$ vanishes for any doublet with a common hypercharge — and with it the $Z\gamma$ mixing, not $S$.
 
 $U$ is the same kind of difference, taken in the derivative. For a heavy sector it is suppressed relative to $S$ by $M_Z^2/M^2$, because the difference of the derivatives brings down a factor of the inverse mass squared. That is why the pairing $S$–$T$ carries nearly all the information and $U$ is quoted last, with the largest relative uncertainty.
 
@@ -301,7 +301,7 @@ What the algebra supplies and what is imported:
 | Transversality of the self-energy from the Ward identity | the algebra's, via the fixing the representative article's projector |
 | The projector algebra $P^2=P$, $L^2=L$, $P+L=\delta$ | from the fixing the representative article |
 | The count $8-2-3=3$ | linear algebra; available to any framework |
-| The custodial relation $\Pi_{WW}=\Pi_{W_3W_3}$ and its $q^2=0$ case | the algebra's group, the tree-level masses |
+| The custodial relation $\Sigma_{WW}=\Sigma_{W_3W_3}$ and its $q^2=0$ case | the algebra's group, the tree-level masses |
 | The definitions of $S$, $T$, $U$ | imported, Peskin–Takeuchi |
 | The measured values | imported, PDG |
 | The one-loop Veltman bracket, and the estimate $N_c/(6\pi)$ for a degenerate chiral doublet | imported |
@@ -314,7 +314,7 @@ Two things the algebra contributes are not transcription.
 
 What the algebra does not contribute is the numerical values, and the *existence* of the three parameters as measurements. The framework can say why three combinations survive; it cannot say what they are worth, because their worth is set by the particle content, and the particle content has no framework route.
 
-Those two statements are what make the article consistent with the fixing the representative article rather than merely adjacent to it: the same $P$ and $L$, the same Ward identity, the same $\Pi$.
+Those two statements are what make the article consistent with the fixing the representative article rather than merely adjacent to it: the same $P$ and $L$, the same Ward identity, the same $\Sigma$.
 
 The oblique parameters are a *summary* of heavy physics, not a theory of it. Nothing in the framework or in the algebra produces the heavy sector to be summarised, so the article's subject is what the Standard Model's precision data say about the absence of such a sector, and it is silent on what such a sector would be.
 
@@ -322,7 +322,7 @@ The oblique parameters are a *summary* of heavy physics, not a theory of it. Not
 
 Three numbers summarise heavy new physics in the sector, and their number is forced: four self-energy functions with value and slope give eight numbers, two vanish by electromagnetic local invariance, three are absorbed by the measured inputs $2\pi\alpha_u$, $G_F$ and $M_Z$, and three survive. The count is $8-2-3=3$ and it is a dimension, not a convention.
 
-$T$ is the $\rho$ parameter written as a deviation, $(2\pi\alpha_u)T=\rho-1$; with $T=0.05$ the custodial relation holds to $3.6\times10^{-4}$. $S$ is what survives the subtraction in the neutral sector — the $W_3$–$B$ mixing together with the difference $\Pi'_{ZZ}-\Pi'_{\gamma\gamma}$ — and it is largest for a degenerate chiral doublet, at $N_c/(6\pi)$; $U$ is the same kind of difference taken in the derivative, which is why $U$ is the smallest and the least measured. A custodially invariant sector has $T=U=0$ exactly, and the statement is the value and the derivative of one relation, $\Pi_{WW}(q^2)=\Pi_{W_3W_3}(q^2)$, whose $q^2=0$ case is $M_W=M_Zc_W$.
+$T$ is the $\rho$ parameter written as a deviation, $(2\pi\alpha_u)T=\rho-1$; with $T=0.05$ the custodial relation holds to $3.6\times10^{-4}$. $S$ is what survives the subtraction in the neutral sector — the $W_3$–$B$ mixing together with the difference $\Sigma'_{ZZ}-\Sigma'_{\gamma\gamma}$ — and it is largest for a degenerate chiral doublet, at $N_c/(6\pi)$; $U$ is the same kind of difference taken in the derivative, which is why $U$ is the smallest and the least measured. A custodially invariant sector has $T=U=0$ exactly, and the statement is the value and the derivative of one relation, $\Sigma_{WW}(q^2)=\Sigma_{W_3W_3}(q^2)$, whose $q^2=0$ case is $M_W=M_Zc_W$.
 
 The measured values are $S=0.00\pm0.07$, $T=0.05\pm0.06$ and $U=0.02\pm0.06$, with an $S$–$T$ correlation near $+0.9$. The strong correlation is not a detail: it means the two uncertainties cannot be combined in quadrature and that a sector moving along the ellipse is less constrained than either bound suggests.
 
@@ -336,14 +336,14 @@ The framework supplies the transversality of the self-energy through the fixing 
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi_{VV'}(q^2)$ | Transverse part of the $VV'$ self-energy |
-| $\Pi'_{VV'}(0)$ | Its derivative in $q^2$ at zero momentum |
+| $\Sigma_{VV'}(q^2)$ | Transverse part of the $VV'$ self-energy |
+| $\Sigma'_{VV'}(0)$ | Its derivative in $q^2$ at zero momentum |
 | $P_{\imath\jmath}$, $L_{\imath\jmath}$ | The transverse and longitudinal projectors |
-| $\Pi$ | $-\sum_{\imath} q_{\imath} q_{\imath}$, the positive momentum invariant |
+| $\Sigma$ | $-\sum_{\imath} q_{\imath} q_{\imath}$, the positive momentum invariant |
 | $s_W$, $c_W$ | $\sin\theta_W$, $\cos\theta_W$ |
 | $\alpha_u$ | $\alpha_u(0)=1/861.023$ inside $S$, $T$ and $U$ — the definitions' normalisation; $\alpha_u(M_Z)=1/803.934$ elsewhere in the corpus |
 | $\rho$ | $M_W^2/(M_Z^2c_W^2)$, equal to $1+(2\pi\alpha_u)T$ at leading order |
-| $\Pi_{33}$, $\Pi_{3Y}$, $\Pi_{YY}$ | The $W_3W_3$, $W_3B$ and $BB$ self-energies, in terms of which $\Pi_{ZZ}$, $\Pi_{Z\gamma}$ and $\Pi_{\gamma\gamma}$ are written |
+| $\Sigma_{33}$, $\Sigma_{3Y}$, $\Sigma_{YY}$ | The $W_3W_3$, $W_3B$ and $BB$ self-energies, in terms of which $\Sigma_{ZZ}$, $\Sigma_{Z\gamma}$ and $\Sigma_{\gamma\gamma}$ are written |
 | $q^2$ | The momentum transfer squared of the self-energy |
 | $M_W$, $M_Z$ | $2.6264\times10^{-18}$ and $2.9797\times10^{-18}$ |
 | $G_F$ | $1.0924\times10^{34}$ |

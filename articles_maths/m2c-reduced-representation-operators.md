@@ -4,7 +4,7 @@
 
 **The carrier is a commutative semisimple algebra of complex dimension two, and every operator of the pair is a single multiplication, so the whole operator theory of this category is the theory of a two-dimensional subspace of a four-dimensional ambient.**
 
-**The three facts that shape the article.** First, left and right multiplication coincide, so the envelope $\mathbb{B}_{\mathrm{red}}\otimes_{\mathbb{C}}\mathbb{B}_{\mathrm{red}}$ acts through the product and its image is the **algebra itself**, a two-dimensional linear subspace of $\mathrm{End}_{\mathbb{C}}(\mathbb{B}_{\mathrm{red}})=M_{2}(\mathbb{C})$ and not a cone: the family of two-sided operators is closed under sums. Second, the model is symmetric, $L_{\breve Q}^{\mathsf T}=L_{\breve Q}$, so the transpose leaves the family pointwise fixed and all three adjoints of the article — the transpose one, the Frobenius one and the $J$-conjugated one — stay inside it. Third, the algebra is reduced, so the family contains no nilpotent but zero, and the two-sided operator is injective.
+**The three facts that shape the article.** First, left and right multiplication coincide, so the envelope $\mathbb{B}_{\mathrm{red}}\otimes_{\mathbb{C}}\mathbb{B}_{\mathrm{red}}$ acts through the product and its image is the **algebra itself**, a two-dimensional linear subspace of $\mathrm{End}_{\mathbb{C}}(\mathbb{B}_{\mathrm{red}})=M_{2}(\mathbb{C})$ and not a cone: the family of two-sided operators is closed under sums. Second, the transpose of the model is the model of the tessarine conjugate, $L_{\breve Q}^{\mathsf T}=L_{\breve Q_{\mathrm{ts}}}$, and the two conjugate-linear involutions act inside the family, so all three adjoints of the article — the transpose one, the Frobenius one and the $J$-conjugated one — stay inside it. Third, the algebra is reduced, so the family contains no nilpotent but zero, and the two-sided operator is injective.
 
 **What follows and what fails.** There is no length ladder beyond one: $\ell\in\{0,1\}$ inside the family, and no length outside it, because sums of multiplications are multiplications. There is no Kronecker support beyond a two-block pattern: the Kronecker display is $M_{2}(\mathbb{C})^{\mathsf T}\otimes M_{2}(\mathbb{C})$ of rank in $\{0,1,2,4\}$, so the second rank is not vacuous even though the first is. There is no derivation and no nonzero anti-self-adjoint member for the transpose form; the isometry groups are the torus $T^{2}$ for the Frobenius form and the four-group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ for the transpose form; and the normaliser of the family in $GL_{2}(\mathbb{C})$ induces only the identity and the tessarine sign, so the outer automorphism group is $\mathbb{Z}_{2}$.
 
@@ -20,7 +20,7 @@ $$
 $$
 and the realification doubles both numbers. The family of one-sided operators is
 $$
-L(\mathbb{B}_{\mathrm{red}})=\{L_{\breve Q}:\breve Q\in\mathbb{B}_{\mathrm{red}}\}=\mathsf M(\mathbb{B}_{\mathrm{red}})=\mathbb{C}\{\mathrm I_{2},\sigma_{1}\},
+L(\mathbb{B}_{\mathrm{red}})=\{L_{\breve Q}:\breve Q\in\mathbb{B}_{\mathrm{red}}\}=\mathsf M(\mathbb{B}_{\mathrm{red}})=\mathbb{C}\{\mathrm I_{2},\Omega\},
 $$
 of complex dimension two: half of the ambient over $\mathbb{C}$ and half of it over $\mathbb{R}$, so the deficit is proportionally the same in the two readings and is larger in absolute terms over $\mathbb{R}$.
 
@@ -52,53 +52,53 @@ so the image is a commutative subalgebra of the ambient. Its centraliser in $M_{
 
 ## The One-Sided Operator and Its Three Adjoints
 
-**The model is symmetric, so the transpose fixes the family; and the two conjugate-linear involutions of the algebra act inside the family, so all three adjoints remain inside it.**
+**The transpose, the Frobenius and the $J$-adjoint all act inside the family; they realise the tessarine sign, the bar and the identity.**
 
-**The transpose.** Since $L_{\breve Q}$ is represented by the symmetric matrix $\mathsf M(\breve Q)$,
+**The transpose.** Since $L_{\breve Q}$ is represented by $\mathsf M(\breve Q)^{\mathsf T}=\mathsf M(\breve Q_{\mathrm{ts}})$,
 $$
-L_{\breve Q}^{\mathsf T}=L_{\breve Q},
+L_{\breve Q}^{\mathsf T}=L_{\breve Q_{\mathrm{ts}}},
 $$
-so every member of the family is self-adjoint for the bilinear form $\langle X,Y\rangle=\operatorname{tr}(X^{\mathsf T}Y)$, and the transpose induces the identity on the algebra. That is a strong degeneracy: the operator $X\mapsto \mathsf M(\breve Q)^{\mathsf T}X$ is the operator $X\mapsto \mathsf M(\breve Q)X$ itself.
+so the adjoint for the bilinear form $\langle X,Y\rangle=\operatorname{tr}(X^{\mathsf T}Y)$ is the multiplication by the tessarine conjugate, and the transpose induces the tessarine sign on the algebra.
 
-**Why the transpose is trivial here and not in the dual-number category.** The transpose of the model is the model of the element conjugated by the **intrinsic** conjugation of the trace form, and the trace form of this algebra is nondegenerate, so the conjugation it defines is an involution of the algebra. In the dual-number category the trace form was degenerate, $\operatorname{diag}(2,0)$, and the transpose of the upper triangular model was lower triangular and therefore not a multiplication: the transpose was an involution *leaving* the family. So the two facts are one: the trace form is nondegenerate exactly when the algebra is semisimple, and the transpose preserves the family exactly then.
+**Why the transpose stays in the family here and not in the dual-number category.** The transpose of the model is the model of an element of the algebra, because the trace form is nondegenerate and the intrinsic conjugation it defines is the tessarine sign. In the dual-number category the trace form was degenerate, $\operatorname{diag}(2,0)$, and the transpose of the upper triangular model was lower triangular and therefore not a multiplication: the transpose was an involution *leaving* the family. So the two facts are one: the trace form is nondegenerate exactly when the algebra is semisimple, and the transpose preserves the family exactly then.
 
 **The Frobenius adjoint.** For the Hermitian form $\langle X,Y\rangle_{\mathrm{F}}=\operatorname{tr}(X^{\dagger}Y)$, the adjoint of $L_{\breve Q}$ is the multiplication by the bar-conjugate,
 $$
 L_{\breve Q}^{*}=L_{\bar{\breve Q}},\qquad \mathsf M(\breve Q)^{\dagger}=\mathsf M(\bar{\breve Q}),
 $$
-which belongs to the family: the entrywise conjugate of a matrix of the image is a matrix of the image. So the model is a **$*$-representation**,
+which belongs to the family: the conjugate transpose of a matrix of the image is a matrix of the image. So the model is a **$*$-representation** for the bar involution,
 $$
-\mathsf M(\bar{\breve Q})=\mathsf M(\breve Q)^{\dagger},\qquad \mathsf M(\bar{\breve Q}\breve P)=\mathsf M(\bar{\breve Q})\mathsf M(\bar{\breve P}),
+\mathsf M(\bar{\breve Q})=\mathsf M(\breve Q)^{\dagger},\qquad \mathsf M(\overline{\breve Q\breve P})=\mathsf M(\bar{\breve Q})\mathsf M(\bar{\breve P}),
 $$
-the second identity being the multiplicativity of the bar. In the dual-number category this failed, and the failure was the reason the category had no $*$-representation; here the bar is an automorphism of the algebra, of the same kind as the quaternion conjugation, and the model carries it.
+the second identity being the multiplicativity of the bar. In the dual-number category this failed, and the failure was the reason the category had no $*$-representation; here the bar is an automorphism of the algebra, and the model carries it.
 
-**The $J$-adjoint.** For the form $\langle X,Y\rangle_{\mathrm{ts}}=\operatorname{tr}(JX^{\mathsf T}JY)$ with $J=\operatorname{diag}(1,-1)$, the adjoint is the multiplication by the tessarine conjugate,
+**The $J$-adjoint.** For the form $\langle X,Y\rangle_{\mathrm{ts}}=\operatorname{tr}(JX^{\mathsf T}JY)$ with $J=\operatorname{diag}(1,-1)$, the adjoint is the multiplication by $\breve Q$ itself,
 $$
-L_{\breve Q}^{\star}=L_{\breve Q_{\mathrm{ts}}},\qquad J\mathsf M(\breve Q)^{\mathsf T}J=\mathsf M(\breve Q_{\mathrm{ts}}),
+L_{\breve Q}^{\star}=L_{\breve Q},\qquad J\mathsf M(\breve Q)^{\mathsf T}J=\mathsf M(\breve Q),
 $$
-again inside the family, because the tessarine sign is $\mathbb{C}$-linear and multiplicative.
+again inside the family, because the tessarine sign is $\mathbb{C}$-linear and multiplicative and the conjugation by $J$ reverses it.
 
 **The table of the three adjoints.**
 
 | form on the ambient | adjoint of $L_{\breve Q}$ | involution of the algebra | inside the family |
 |---|---|---|---|
-| $\operatorname{tr}(X^{\mathsf T}Y)$ | $L_{\breve Q}$ | identity | yes, pointwise |
+| $\operatorname{tr}(X^{\mathsf T}Y)$ | $L_{\breve Q_{\mathrm{ts}}}$ | tessarine sign, $\mathbb{C}$-linear | yes |
 | $\operatorname{tr}(X^{\dagger}Y)$ | $L_{\bar{\breve Q}}$ | bar, $\mathbb{C}$-antilinear | yes |
-| $\operatorname{tr}(JX^{\mathsf T}JY)$ | $L_{\breve Q_{\mathrm{ts}}}$ | tessarine sign, $\mathbb{C}$-linear | yes |
+| $\operatorname{tr}(JX^{\mathsf T}JY)$ | $L_{\breve Q}$ | identity | yes, pointwise |
 
-So the family is closed under all three adjoints, and the three involutions of the algebra of *The Two Involutions and the Group of Involutions of the Reduced Biquaternions* are exactly the three adjoint operations, the fourth element of the Klein group being the composite. There is no adjoint of the family that leaves it, which is the precise sense in which this category, unlike the dual-number one, is a good category for Hilbert-space methods.
+So the family is closed under all three adjoints; they realise the tessarine sign, the bar and the identity, while the star is the entrywise conjugation and the fourth element of the Klein group is the composite. There is no adjoint of the family that leaves it, which is the precise sense in which this category, unlike the dual-number one, is a good category for Hilbert-space methods.
 
-**The self-adjoint, the anti-self-adjoint and the normal members.** For the transpose form every member is self-adjoint and the anti-self-adjoint sector is $\{0\}$. For the Frobenius form the self-adjoint members are those with $\bar{\breve Q}=\breve Q$, that is the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; the anti-self-adjoint ones those with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}$ purely imaginary, that is the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; and every member is normal, because every member is normal as a symmetric matrix, $L_{\breve Q}^{\dagger}L_{\breve Q}=\bar{\mathsf M}\mathsf M=\mathsf M\mathsf M^{\dagger}=L_{\breve Q}L_{\breve Q}^{\dagger}$. So the family is a commutative $*$-algebra of normal operators, the smallest nontrivial one of the block, and it is the reason the spectral theory of the algebra is diagonal.
+**The self-adjoint, the anti-self-adjoint and the normal members.** For the transpose form the self-adjoint members are the fixed plane of the tessarine sign, $\mathbb{C}$, and the anti-self-adjoint sector is the plane $\mathbb{R}\vec u_{\mathrm r}\oplus\mathbb{R}i\vec u_{\mathrm r}$. For the Frobenius form the self-adjoint members are those with $\bar{\breve Q}=\breve Q$, that is the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; the anti-self-adjoint ones those with $Q_t, Q_r$ purely imaginary, that is the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; and every member is normal, because the algebra is commutative and $M(\breve Q)^{\dagger}=M(\bar{\breve Q})$, so $L_{\breve Q}^{\dagger}L_{\breve Q}=L_{\bar{\breve Q}\breve Q}=L_{\breve Q\bar{\breve Q}}=L_{\breve Q}L_{\breve Q}^{\dagger}$. So the family is a commutative $*$-algebra of normal operators, the smallest nontrivial one of the block, and it is the reason the spectral theory of the algebra is diagonal.
 
 **The isometries.** For the Frobenius form,
 $$
-L_{\breve Q}^{*}L_{\breve Q}=\mathrm I\iff |Q_{\mathrm{id},+}|=|Q_{\mathrm{id},-}|=1,
+L_{\breve Q}^{*}L_{\breve Q}=\mathrm I\iff |Q_+|=|Q_-|=1,
 $$
 so the isometry group of the family is the **two-torus** $T^{2}$, of real dimension two, contained in the group of invertibles $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ as its compact retract. For the transpose form,
 $$
-L_{\breve Q}^{\mathsf T}L_{\breve Q}=\mathrm I\iff Q_{\mathrm{sc}}Q_{\mathrm{vect}}=0,\ Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}=1,
+L_{\breve Q}^{\mathsf T}L_{\breve Q} = \mathrm I \iff Q_t^{2} + Q_r^{2} = 1,
 $$
-so the orthogonal group of the family is the **four-group** $\{\pm1,\pm i\vec u_{\mathrm r}\}$, of four elements. The two answers differ by the same amount as the transpose and the adjoint differ, and they are the two extremes of the block: a continuous group for the unitary reading and a finite one for the orthogonal reading.
+so the orthogonal group of the family is the smooth complex curve $Q_t^{2}+Q_r^{2}=1$, of real dimension two. The two answers differ by the same amount as the transpose and the adjoint differ, and they are the two extremes of the block: a compact torus for the unitary reading and a complex curve for the orthogonal reading.
 
 **The polar word in the model.** Every element has the modulus–unit form
 $$
@@ -108,19 +108,19 @@ with $\breve r=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathr
 $$
 \mathsf M(\breve Q)=\varrho\,\mathsf M(\breve r)\,\mathsf M(\breve u).
 $$
-The three factors are read off in the frame. The modulus $\varrho$ is the scalar. The boost factor is the **symmetric positive definite** matrix
+The three factors are read off in the frame. The modulus $\varrho$ is the scalar. The boost factor is the **Hermitian positive definite** matrix
 $$
-\mathsf M(\breve r)=\begin{pmatrix}\cosh\theta_{\mathrm{bst}}&\sinh\theta_{\mathrm{bst}}\\ \sinh\theta_{\mathrm{bst}}&\cosh\theta_{\mathrm{bst}}\end{pmatrix},\qquad \text{eigenvalues } e^{\theta_{\mathrm{bst}}},e^{-\theta_{\mathrm{bst}}},
+\mathsf M(\breve r)=\begin{pmatrix}\cosh\theta_{\mathrm{bst}}&-i\sinh\theta_{\mathrm{bst}}\\ i\sinh\theta_{\mathrm{bst}}&\cosh\theta_{\mathrm{bst}}\end{pmatrix},\qquad \text{eigenvalues } e^{\theta_{\mathrm{bst}}},e^{-\theta_{\mathrm{bst}}},
 $$
 and the unit factor is the **unitary** matrix
 $$
 \mathsf M(\breve u)\ \text{of eigenvalues}\ e^{i(\theta_{\mathrm{pha}}+\theta_{\mathrm{phb}})}\ \text{and}\ e^{i(\theta_{\mathrm{pha}}-\theta_{\mathrm{phb}})},
 $$
-so the two circular components of the unit are the sum and the difference of the two phases. The display is the polar decomposition of the matrix, realised inside the family and not by a theorem about general matrices: the symmetric positive factor and the unitary factor are the models of two elements, and their product is the model of the product.
+so the two circular components of the unit are the sum and the difference of the two phases. The display is the polar decomposition of the matrix, realised inside the family and not by a theorem about general matrices: the Hermitian positive factor and the unitary factor are the models of two elements, and their product is the model of the product.
 
 **The full boost and the absent half-angle.** The eigenvalues of $\mathsf M(\breve r)$ are $e^{\pm\theta_{\mathrm{bst}}}$ and not $e^{\pm\theta_{\mathrm{bst}}/2}$, so the model carries the boost with the **full** rapidity. That is not a convention: the map $\breve Q\mapsto\mathsf M(\breve Q)$ is faithful, so there is no sign ambiguity, no kernel $\{\pm\mathrm I_{2}\}$, and no double cover. The contrast is with the Lorentz spinor of the biquaternion category, where the element of $SL_{2}(\mathbb{C})$ carried the half-angle and the map to the proper orthochronous Lorentz group had the kernel $\{\pm\mathrm I_{2}\}$: here there is no spin, and the matrix models the transformation and not its two-fold cover. This is the operator form of the sentence that the category has an idempotent frame and a matrix model and no spin.
 
-**The cancelled phases.** The modulus $\varrho$ absorbs the product of the two circular components, $|Q_{\mathrm{id},+}||Q_{\mathrm{id},-}|=\varrho^{2}$, and the boost absorbs their ratio, $|Q_{\mathrm{id},+}|/|Q_{\mathrm{id},-}|=e^{2\theta_{\mathrm{bst}}}$. So the two moduli carry one scale and one boost and no more, and the four real parameters of the reduced element are the scale, the boost and the two phases. In the model the two phases are the arguments of $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$, that is the two diagonal entries of the frame, and the boost and the scale are their moduli: the polar word is the polar decomposition of the diagonal matrix, read back in the basis $(1,\vec u_{\mathrm r})$.
+**The cancelled phases.** The modulus $\varrho$ absorbs the product of the two circular components, $|Q_+||Q_-|=\varrho^{2}$, and the boost absorbs their ratio, $|Q_+|/|Q_-|=e^{2\theta_{\mathrm{bst}}}$. So the two moduli carry one scale and one boost and no more, and the four real parameters of the reduced element are the scale, the boost and the two phases. In the model the two phases are the arguments of $Q_+$ and $Q_-$, that is the two diagonal entries of the frame, and the boost and the scale are their moduli: the polar word is the polar decomposition of the diagonal matrix, read back in the basis $(1,\vec u_{\mathrm r})$.
 
 ## The Two-Sided Operator and the Kernel of the Two-Sided Operator
 
@@ -138,17 +138,17 @@ and the first arrow is surjective. So the image of $\beta$ is the image of $L$, 
 
 **The zero operator.** The multiplication is not injective, so the zero operator is attained by pairs of nonzero parameters:
 $$
-L_{\Pi_{\mathrm{id},+}}R_{\Pi_{\mathrm{id},-}}=0,\qquad L_{\Pi_{\mathrm{id},-}}R_{\Pi_{\mathrm{id},+}}=0,
+L_{\Pi_{\mathrm{id},++}}R_{\Pi_{\mathrm{id},--}}=0,\qquad L_{\Pi_{\mathrm{id},--}}R_{\Pi_{\mathrm{id},++}}=0,
 $$
 and more generally $L_{\breve Q}R_{\breve P}=0$ exactly when
 $$
-Q_{\mathrm{id},+}P_{+}=0\quad\text{and}\quad Q_{\mathrm{id},-}P_{-}=0 .
+Q_+P_{+}=0\quad\text{and}\quad Q_-P_{-}=0 .
 $$
 In each idempotent slot one of the two factors must vanish, and the two slots are independent, so the zero set of $\beta$ is the union of four pieces,
 $$
-\{Q_{\mathrm{id},+}P_{+}=0\}\cap\{Q_{\mathrm{id},-}P_{-}=0\}=\bigcup_{i,j}\bigl(\{Q_{\mathrm{id},+}=0\}\ \text{or}\ \{P_{+}=0\}\bigr)\cap\bigl(\{Q_{\mathrm{id},-}=0\}\ \text{or}\ \{P_{-}=0\}\bigr),
+\{Q_+P_{+}=0\}\cap\{Q_-P_{-}=0\}=\bigcup_{i,j}\bigl(\{Q_+=0\}\ \text{or}\ \{P_{+}=0\}\bigr)\cap\bigl(\{Q_-=0\}\ \text{or}\ \{P_{-}=0\}\bigr),
 $$
-each of complex dimension two, one hyperplane taken from each factor: $\{Q=0\}$, $\{P=0\}$, and the two pieces $\{Q_{\mathrm{id},+}=0,\ P_{-}=0\}$ and $\{P_{+}=0,\ Q_{\mathrm{id},-}=0\}$. This is the operator-theoretic face of the fact that the algebra is a product: the annihilator of the left ideal $\mathbb{C}\Pi_{\mathrm{id},+}$ is the right ideal $\mathbb{C}\Pi_{\mathrm{id},-}$, and the pair straddles the two.
+each of complex dimension two, one hyperplane taken from each factor: $\{Q=0\}$, $\{P=0\}$, and the two pieces $\{Q_+=0,\ P_{-}=0\}$ and $\{P_{+}=0,\ Q_-=0\}$. This is the operator-theoretic face of the fact that the algebra is a product: the annihilator of the left ideal $\mathbb{C}\Pi_{\mathrm{id},++}$ is the right ideal $\mathbb{C}\Pi_{\mathrm{id},--}$, and the pair straddles the two.
 
 **The fibres.** The fibre of $\beta$ over a nonzero element $\breve R$ is
 $$
@@ -158,13 +158,13 @@ which is a torsor over the group of invertibles: if $(\breve Q_{0},\breve P_{0})
 $$
 4=\dim_{\mathbb{C}}\bigl(\mathbb{B}_{\mathrm{red}}\times\mathbb{B}_{\mathrm{red}}\bigr)=\dim_{\mathbb{C}}\operatorname{im}\beta+\dim_{\mathbb{C}}\text{fibre}=2+2,
 $$
-so the parameter space of dimension four maps onto a two-dimensional family with two-dimensional fibres. Over a zero divisor the fibre is larger and reducible, because the equation $Q_{\mathrm{id},+}P_{+}=0$ in one slot is satisfied by a pair of lines rather than by a single point, and the fibre then contains a piece of dimension three.
+so the parameter space of dimension four maps onto a two-dimensional family with two-dimensional fibres. Over a zero divisor the fibre is larger and reducible, because the equation $Q_+P_{+}=0$ in one slot is satisfied by a pair of lines rather than by a single point, and the fibre then contains a piece of dimension three.
 
 **The spectrum of the pair.** The eigenvalues of $L_{\breve Q}R_{\breve P}$ are the two products of the idempotent coordinates,
 $$
-\operatorname{spec}L_{\breve Q}R_{\breve P}=\{Q_{\mathrm{id},+}P_{+},\ Q_{\mathrm{id},-}P_{-}\},
+\operatorname{spec}L_{\breve Q}R_{\breve P}=\{Q_+P_{+},\ Q_-P_{-}\},
 $$
-the two entries of the diagonal form in the frame, so the spectral theory of the two-sided operator is the spectral theory of the product. There is no cross term, and that absence is the multiplicative form of the identity $Q_{\mathrm{id},+}P_{+}$ in the first slot and $Q_{\mathrm{id},-}P_{-}$ in the second.
+the two entries of the diagonal form in the frame, so the spectral theory of the two-sided operator is the spectral theory of the product. There is no cross term, and that absence is the multiplicative form of the identity $Q_+P_{+}$ in the first slot and $Q_-P_{-}$ in the second.
 
 **The composition.** The two-sided operators compose by
 $$
@@ -186,7 +186,7 @@ with equality when $\breve Q'\breve P'$ is invertible; so the rank is nonincreas
 $$
 \mathrm{Sd}_{\breve Q}(\breve X)=\breve Q\breve X\breve Q=\breve Q^{2}\breve X=L_{\breve Q^{2}}(\breve X),
 $$
-so the two-sided operators are exactly the left multiplications by the squares, and the map $\breve Q\mapsto\mathrm{Sd}_{\breve Q}$ is the composition of the squaring map with the model. Its **kernel is trivial**: $\mathrm{Sd}_{\breve Q}=0$ means $Q_{\mathrm{id},+}^{2}=Q_{\mathrm{id},-}^{2}=0$ means $\breve Q=0$. It is **not injective**, because the squaring map is not: $\mathrm{Sd}_{\breve Q}=\mathrm{Sd}_{\breve Q'}$ exactly when $\breve Q'{}^{2}=\breve Q^{2}$, that is when $Q'_{\mathrm{id},\pm}=\pm Q_{\mathrm{id},\pm}$ with the two signs independent, so the fibre is the four-element group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ acting by multiplication and the two-sided operator of an invertible element has four preimages. In the dual-number category the kernel was trivial for the same reason, $q^{2}=0$ implying $q=0$ over a field of characteristic zero, and there the fibre was the pair $\pm Q$.
+so the two-sided operators are exactly the left multiplications by the squares, and the map $\breve Q\mapsto\mathrm{Sd}_{\breve Q}$ is the composition of the squaring map with the model. Its **kernel is trivial**: $\mathrm{Sd}_{\breve Q}=0$ means $Q_+^{2}=Q_-^{2}=0$ means $\breve Q=0$. It is **not injective**, because the squaring map is not: $\mathrm{Sd}_{\breve Q}=\mathrm{Sd}_{\breve Q'}$ exactly when $\breve Q'{}^{2}=\breve Q^{2}$, that is when $Q'_{\pm}=\pm Q_{\pm}$ with the two signs independent, so the fibre is the four-element group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ acting by multiplication and the two-sided operator of an invertible element has four preimages. In the dual-number category the kernel was trivial for the same reason, $q^{2}=0$ implying $q=0$ over a field of characteristic zero, and there the fibre was the pair $\pm Q$.
 
 **The image of the plain two-sided operator.** The set $\{\mathrm{Sd}_{\breve Q}\}$ is $\{L_{\breve R}:\breve R\text{ a square}\}$, which is not a linear subspace: the squares of an algebra of the form $\mathbb{C}\times\mathbb{C}$ are the elements with both idempotent coordinates... every element is a square, because every complex number has a square root, so the squaring map is **surjective** and the image of the plain two-sided operator is the whole family. This is the semisimple face of the same fact that made the two-sided operator of the dual-number category a strict family: there $q^{2}$ could not reach the elements with a prescribed linear term.
 
@@ -194,13 +194,13 @@ so the two-sided operators are exactly the left multiplications by the squares, 
 $$
 \digamma_{\mathrm{rep},\breve Q}(\breve X)=\breve Q\breve X\bar{\breve Q}
 $$
-is the operator behind the modulus–unit polar decomposition. The element $\breve Q\bar{\breve Q}$ has the two idempotent coordinates $|Q_{\mathrm{id},+}|^{2}$ and $|Q_{\mathrm{id},-}|^{2}$, because the bar conjugates the two coordinates coefficientwise, so in the frame
+is the operator behind the modulus–unit polar decomposition. The element $\breve Q\bar{\breve Q}$ has the two idempotent coordinates $|Q_+|^{2}$ and $|Q_-|^{2}$, because the bar conjugates the two coordinates coefficientwise, so in the frame
 $$
-\digamma_{\mathrm{rep},\breve Q}=L_{\breve Q\bar{\breve Q}}=\operatorname{diag}\bigl(|Q_{\mathrm{id},+}|^{2},|Q_{\mathrm{id},-}|^{2}\bigr),
+\digamma_{\mathrm{rep},\breve Q}=L_{\breve Q\bar{\breve Q}}=\operatorname{diag}\bigl(|Q_+|^{2},|Q_-|^{2}\bigr),
 $$
 which is a **positive** diagonal matrix in the frame, that is a self-adjoint member of the family with nonnegative eigenvalues. As a map of parameters it is two coordinates of modulus, so
 $$
-\digamma_{\mathrm{rep},\breve Q}=\digamma_{\mathrm{rep},\breve Q'}\iff |Q_{\mathrm{id},\pm}|=|Q'_{\mathrm{id},\pm}|,
+\digamma_{\mathrm{rep},\breve Q}=\digamma_{\mathrm{rep},\breve Q'}\iff |Q_{\pm}|=|Q'_{\pm}|,
 $$
 its kernel is the torus $T^{2}$ of the two phases, and its image is the **quadrant** of the two nonnegative reals in the frame, of real dimension two with a two-dimensional fibre: $4=2+2$ again. It is not a ray, as in the dual-number category, where the image of the analogous map was $q^{2}\in[0,\infty)$ and the parameter was killed only up to sign, but a genuine quadrant, and the parameter is recovered from the operator up to the two phases.
 
@@ -216,11 +216,11 @@ its kernel is the torus $T^{2}$ of the two phases, and its image is the **quadra
 $$
 \mathsf K(\breve Q,\breve P)=\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q),
 $$
-which is the Kronecker product of two matrices of the image. Since each factor is symmetric, the transpose is immaterial, and the display is the honest Kronecker product.
+which is the Kronecker product of two matrices of the image. The transpose of the second factor is the model of the tessarine conjugate, so the display is the honest Kronecker product $\mathsf K(\breve Q,\breve P)=\mathsf M(\breve P_{\mathrm{ts}})\otimes\mathsf M(\breve Q)$.
 
-**The invariants.** With $\mathsf M(\breve Q)=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}$ and the same for $\breve P$,
+**The invariants.** With $\mathsf M(\breve Q)=\begin{pmatrix}Q_t&-Q_r\\ Q_r&Q_t\end{pmatrix}$ and the same for $\breve P$,
 $$
-\operatorname{tr}\mathsf K=4Q_{\mathrm{sc}}P_{\mathrm{sc}},\qquad \det\mathsf K=\bigl(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}}\bigr)^{2},\qquad \operatorname{rank}\mathsf K\in\{0,1,2,4\},
+\operatorname{tr}\mathsf K = 4Q_tP_t,  \qquad \det\mathsf K = \langle \breve Q\rangle_{\mathrm{ts}}^{2}\langle \breve P\rangle_{\mathrm{ts}}^{2},  \qquad \operatorname{rank}\mathsf K \in \{0, 1, 2, 4\}, 
 $$
 the trace being the product of the two traces, the determinant the square of the product of the two determinants because the Kronecker product of two $2\times2$ matrices has determinant $\det^{2}\det^{2}$, and the rank the product of the two ranks. The rank $4$ is attained exactly when the two parameters are invertible, the rank $1$ when both are on zero divisors, and the intermediate values $2$ when one is invertible and the other is not: four values, so the second rank of the article is not vacuous.
 
@@ -230,25 +230,25 @@ $$
 $$
 and it is faithful on the pair, so the four-dimensional display encodes both parameters while the two-dimensional two-sided operator encodes only their product. That is the exact measure of what the Kronecker display adds: the product $\breve Q\breve P$ is one complex pair, the pair $(\breve Q,\breve P)$ is two, and the display is the faithful record of the second.
 
-**The coefficient matrix.** Let $e_{1}=1$, $e_{2}=i\vec u_{\mathrm r}$ be the basis of the carrier, and let
+**The coefficient matrix.** Let $e_{1}=1$, $e_{2}=\vec u_{\mathrm r}$ be the basis of the carrier, and let
 $$
 L_{e_{\mu}}R_{e_{\nu}},\qquad \mu,\nu\in\{1,2\},
 $$
-be the four basis products. The multiplication table of the basis, $e_{1}e_{1}=e_{1}$, $e_{1}e_{2}=e_{2}$, $e_{2}e_{1}=e_{2}$, $e_{2}e_{2}=e_{1}$, gives
+be the four basis products. The multiplication table of the basis, $e_{1}e_{1}=e_{1}$, $e_{1}e_{2}=e_{2}$, $e_{2}e_{1}=e_{2}$, $e_{2}e_{2}=-e_{1}$, gives
 $$
-L_{e_1}R_{e_1}=L_{e_2}R_{e_2}=\mathrm I_{2},\qquad L_{e_1}R_{e_2}=L_{e_2}R_{e_1}=\sigma_{1},
+L_{e_1}R_{e_1}=\mathrm I_{2},\qquad L_{e_2}R_{e_2}=-\mathrm I_{2},\qquad L_{e_1}R_{e_2}=L_{e_2}R_{e_1}=\Omega,
 $$
 so the four basis operators span the two-dimensional family and satisfy two linear relations. The **coefficient matrix** of an operator is the array $c$ of its coordinates in the basis $L_{e_{\mu}}R_{e_{\nu}}$, and it is defined only up to the two-dimensional space of relations, which is
 $$
-\ker c=\left\{\begin{pmatrix}\alpha&\beta\\ \gamma&\delta\end{pmatrix}:\alpha+\delta=0,\ \beta+\gamma=0\right\}=\left\{\begin{pmatrix}\alpha&\beta\\ -\beta&-\alpha\end{pmatrix}\right\},
+\ker c=\left\{\begin{pmatrix}\alpha&\beta\\ \gamma&\delta\end{pmatrix}:\alpha-\delta=0,\ \beta+\gamma=0\right\}=\left\{\begin{pmatrix}\alpha&\beta\\ -\beta&\alpha\end{pmatrix}\right\},
 $$
 a two-dimensional subspace of the four-dimensional $M_{2}(\mathbb{C})$. So the dictionary operator $\leftrightarrow$ coefficient matrix is two-to-one in the strong sense: two arrays give the same operator exactly when their difference is of that form.
 
-**The criterion.** An operator of the ambient is a two-sided operator exactly when it is a multiple combination of $L_{e_1}R_{e_1}$ and $L_{e_1}R_{e_2}$, that is exactly when its coefficient array is at most one step away from the relation space, which in coordinates is the pair of linear conditions $a=d$ and $b=c$ of the general article. The criterion is **linear** and not determinantal, and this is the reason the family is a subspace: the coefficient array of a pair is a rank-one array $qp^{\mathsf T}$, and the quotient of the four-dimensional array space by the two-dimensional relation space is two-dimensional, so the rank-one locus maps onto the whole family and the determinantal criterion of the biquaternion category has nothing to test here.
+**The criterion.** An operator of the ambient is a two-sided operator exactly when it is a multiple combination of $L_{e_1}R_{e_1}$ and $L_{e_1}R_{e_2}$, that is exactly when its coefficient array is at most one step away from the relation space, which in coordinates is the pair of linear conditions $a=d$ and $b=-c$ of the general article. The criterion is **linear** and not determinantal, and this is the reason the family is a subspace: the coefficient array of a pair is a rank-one array $qp^{\mathsf T}$, and the quotient of the four-dimensional array space by the two-dimensional relation space is two-dimensional, so the rank-one locus maps onto the whole family and the determinantal criterion of the biquaternion category has nothing to test here.
 
 **The array of the pair.** For the pair $(\breve Q,\breve P)$ the coefficient array is the rank-one matrix
 $$
-c=q\,p^{\mathsf T},\qquad q=(Q_{\mathrm{sc}},Q_{\mathrm{vect}}),\quad p=(P_{\mathrm{sc}},P_{\mathrm{vect}}),
+c = q \, p^{\mathsf T},  \qquad q = (Q_t, Q_r),  \quad p = (P_t, P_r), 
 $$
 of rank one unless one of the two parameters vanishes, in which case it is zero. So the coefficient array of a two-sided operator is **always of rank at most one**, its rank is one on the complement of the four pieces of the zero set of the previous section, and the operator rank and the coefficient rank are as unrelated here as they are in the biquaternion category: the coefficient rank is one on the whole family except the zero operator, while the operator rank takes the three values $2,1,0$.
 
@@ -277,10 +277,10 @@ Hence the length takes the two values $0$ and $1$ on the family and has no value
 | operator | operator rank | Kronecker rank of the pair | length |
 |---|---|---|---|
 | $0$ | $0$ | $0$ | $0$ |
-| $L_{\Pi_{\mathrm{id},+}}$, $L_{\Pi_{\mathrm{id},-}}$, and their scalar multiples | $1$ | $1$ inside | $1$ |
+| $L_{\Pi_{\mathrm{id},++}}$, $L_{\Pi_{\mathrm{id},--}}$, and their scalar multiples | $1$ | $1$ inside | $1$ |
 | $L_{\breve Q}$ with $\breve Q$ an invertible element | $2$ | $4$ | $1$ |
 | $\sigma_{3}$, the scalar-free diagonal | — | — | no length |
-| $i\sigma_{2}$, the quarter turn | — | — | no length |
+| $\sigma_{1}$, $\sigma_{3}$, the traceless symmetric directions | — | — | no length |
 
 So the two ranks are proportional and not unrelated, which is the opposite of the quaternion category, where the operator rank was one or four and the coefficient rank ranged over $0,\dots,4$ independently. The proportionality is the semisimplicity again: the model is a direct sum of two scalar blocks, so every rank is a count of blocks.
 
@@ -312,21 +312,21 @@ so a derivation of the ambient that preserves the family is a commutator with an
 
 ## The Ambient Against the Image
 
-**The ambient splits into three pieces: the family, the traceless symmetric line and the antisymmetric line, and each carries one of the three structures of the article.**
+**The ambient splits into the family and the two-dimensional space of traceless symmetric matrices, and the frame is a fixed unitary change of basis.**
 
-**The decomposition.** Every matrix of $M_{2}(\mathbb{C})$ is the sum of a symmetric and an antisymmetric part, and the symmetric part is the sum of a scalar multiple of the identity and an element of the image and a traceless symmetric matrix. Precisely,
+**The decomposition.** Every matrix of $M_{2}(\mathbb{C})$ is the sum of a matrix in the family $\mathbb{C}\{\mathrm I_2,\Omega\}$ and a traceless symmetric matrix. Precisely,
 $$
-M_{2}(\mathbb{C})=\underbrace{\mathbb{C}\{\mathrm I_{2},\sigma_{1}\}}_{\text{the family}}\ \oplus\ \underbrace{\mathbb{C}\sigma_{3}}_{\text{traceless symmetric}}\ \oplus\ \underbrace{\mathbb{C}\,i\sigma_{2}}_{\text{antisymmetric}},
+M_{2}(\mathbb{C})=\underbrace{\mathbb{C}\{\mathrm I_{2},\Omega\}}_{\text{the family}}\ \oplus\ \underbrace{\mathbb{C}\sigma_{1}}_{\text{traceless symmetric}}\ \oplus\ \underbrace{\mathbb{C}\sigma_{3}}_{\text{traceless symmetric}},
 $$
-of dimensions $2+1+1=4$. The family is the image of the model; $\sigma_{3}$ realises the tessarine sign by conjugation; $i\sigma_{2}$ is the quarter turn, the unique antisymmetric direction, and it is the element that the transpose leaves out.
+of dimensions $2+1+1=4$. The family is the image of the model; $\sigma_{3}=J$ realises the tessarine sign by conjugation, and $\sigma_{1}$ differs from $\sigma_{3}$ by an element of the family and realises the same sign.
 
-**The frame as an orthogonal change of basis.** The matrix $P$ of the general article satisfies $P^{\mathsf T}P=2\,\mathrm I_{2}$, so $P/\sqrt2$ is a real orthogonal matrix and
+**The frame as a unitary change of basis.** The matrix $P$ of the general article satisfies $P^{\dagger}P=2\,\mathrm I_{2}$, so $P/\sqrt2$ is a unitary matrix and
 $$
-\tfrac12P^{\mathsf T}\mathsf M(\breve Q)P=\operatorname{diag}(Q_{\mathrm{id},+},Q_{\mathrm{id},-}),
+\tfrac12P^{\dagger}\mathsf M(\breve Q)P=\operatorname{diag}(Q_+,Q_-),
 $$
-that is, the family is carried by an **orthogonal** change of basis to the diagonal subalgebra of $M_{2}(\mathbb{C})$. So the image is unitarily conjugate to the prototype of $\mathbb{C}\times\mathbb{C}$, and the whole operator theory of the category is the operator theory of the diagonal matrices read in a fixed rotated basis. The reader who knows the diagonal subalgebra knows this article; the content is that the diagonal form is reached by a fixed orthogonal matrix and not by a spectral theorem that depends on the element.
+that is, the family is carried by a **unitary** change of basis to the diagonal subalgebra of $M_{2}(\mathbb{C})$. So the image is unitarily conjugate to the prototype of $\mathbb{C}\times\mathbb{C}$, and the whole operator theory of the category is the operator theory of the diagonal matrices read in a fixed rotated basis. The reader who knows the diagonal subalgebra knows this article; the content is that the diagonal form is reached by a fixed unitary matrix and not by a spectral theorem that depends on the element.
 
-**The three slots.** The three pieces of the decomposition carry the three questions of the article. The family carries the two-sided operator and the length, and it is closed and commutative. The traceless symmetric line carries the automorphism, because $\sigma_{3}$ is the conjugating element of the tessarine sign. The antisymmetric line carries the failure of the transpose, because $i\sigma_{2}$ is the only direction the transpose sends out of the symmetric part. Nothing else exists: there is no nilpotent corner, no radical, no residue and no derivation, and the deficit of the ambient is exactly two lines.
+**The three slots.** The family carries the two-sided operator and the length, and it is closed and commutative. The two traceless symmetric directions form the complement of the family and realise the outer automorphism by conjugation. Nothing else exists: there is no nilpotent corner, no radical, no residue and no derivation, and the deficit of the ambient is exactly two lines.
 
 **The double centraliser.** Two computations close the structure. The centraliser of the family is the family, and the double centraliser is the family again,
 $$
@@ -357,16 +357,16 @@ so the bicommutant theorem holds for a reason that has nothing to do with finite
 
 ## Summary
 
-1. The carrier is two-dimensional over $\mathbb{C}$ and the ambient four-dimensional; the family of one-sided operators is the two-dimensional subspace $\mathbb{C}\{\mathrm I_{2},\sigma_{1}\}$, a maximal commutative unital subalgebra, and the carrier is an algebra but not the matrix algebra of the ambient.
+1. The carrier is two-dimensional over $\mathbb{C}$ and the ambient four-dimensional; the family of one-sided operators is the two-dimensional subspace $\mathbb{C}\{\mathrm I_{2},\Omega\}$, a maximal commutative unital subalgebra, and the carrier is an algebra but not the matrix algebra of the ambient.
 2. The two-sided operator is $L_{\breve Q}R_{\breve P}=L_{\breve Q\breve P}$, so the image of the envelope is the algebra itself: a **subspace** and not a cone, closed under sums, with commutator zero and no nilpotent but zero.
-3. The model is symmetric, so the transpose is the identity on the family and every member is self-adjoint for $\operatorname{tr}(X^{\mathsf T}Y)$; the Frobenius adjoint is the multiplication by the bar-conjugate and the $J$-adjoint the multiplication by the tessarine conjugate, so all three adjoints stay inside and the model is a $*$-representation.
-4. The isometries are the torus $T^{2}$ for the Frobenius form and the four-group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ for the transpose form; every member is normal.
-5. The zero operator is attained by pairs of nonzero parameters, $L_{\Pi_{\mathrm{id},+}}R_{\Pi_{\mathrm{id},-}}=0$, the zero set of $\beta$ is a union of four pieces, and the fibre over a nonzero element is a torsor over $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ retracting onto $T^{2}$.
+3. The transpose of the model is the model of the tessarine conjugate, so the transpose realises the tessarine sign on the family; the Frobenius adjoint is the multiplication by the bar-conjugate and the $J$-adjoint is the identity, so all three adjoints stay inside and the model is a $*$-representation for the bar.
+4. The isometries are the torus $T^{2}$ for the Frobenius form and the complex curve $Q_t^2+Q_r^2=1$ for the transpose form; every member is normal.
+5. The zero operator is attained by pairs of nonzero parameters, $L_{\Pi_{\mathrm{id},++}}R_{\Pi_{\mathrm{id},--}}=0$, the zero set of $\beta$ is a union of four pieces, and the fibre over a nonzero element is a torsor over $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ retracting onto $T^{2}$.
 6. The plain two-sided operator has trivial kernel and four-element fibres, the squaring map is surjective because the algebra is a product of two fields, and the modulus two-sided operator is onto a **quadrant** with the torus $T^{2}$ as fibre, the only cone of operators of the category.
-7. The Kronecker display is $\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q)$, with trace $4Q_{\mathrm{sc}}P_{\mathrm{sc}}$, determinant $(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}})^{2}$ and rank in $\{0,1,2,4\}$: the four values are all attained, so the second rank is not vacuous.
+7. The Kronecker display is $\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q)$, with trace $4Q_tP_t$, determinant $(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}})^{2}$ and rank in $\{0,1,2,4\}$: the four values are all attained, so the second rank is not vacuous.
 8. The coefficient array in the basis $L_{e_{\mu}}R_{e_{\nu}}$ is defined only modulo a two-dimensional space of relations, $L_{e_1}R_{e_1}=L_{e_2}R_{e_2}$ and $L_{e_1}R_{e_2}=L_{e_2}R_{e_1}$, and the array of a pair is always of rank at most one.
 9. The length is $0$ or $1$ on the family and undefined outside it, because the family is a subspace: the ladder of the biquaternion category collapses, and the collapse is the operator-theoretic content of semisimplicity.
-10. The automorphism group is $\mathbb{Z}_{2}$, realised by the conjugation with $\sigma_{3}$, which is outer in the algebra and inner in the ambient; there is no derivation; the ambient splits into the family, the traceless symmetric line and the anti-Hermitian line, and the frame is an orthogonal change of basis carrying the family to the diagonal subalgebra.
+10. The automorphism group is $\mathbb{Z}_{2}$, realised by the conjugation with $\sigma_{3}=J$, which is outer in the algebra and inner in the ambient; there is no derivation; the ambient splits into the family $\mathbb{C}\{\mathrm I_2,\Omega\}$ and the two traceless symmetric lines $\mathbb{C}\sigma_1\oplus\mathbb{C}\sigma_3$, and the frame is a fixed unitary change of basis carrying the family to the diagonal subalgebra.
 
 ## Summary of Notation
 
@@ -378,10 +378,10 @@ so the bicommutant theorem holds for a reason that has nothing to do with finite
 | $L_{e_{\mu}}R_{e_{\nu}}$ | the four basis products, with $L_{e_1}R_{e_1}=L_{e_2}R_{e_2}$ and $L_{e_1}R_{e_2}=L_{e_2}R_{e_1}$ | this article |
 | $\mathsf K(\breve Q,\breve P)$ | the Kronecker display $\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q)$ | this article |
 | $\mathrm{Sd}_{\breve Q}$ | the plain two-sided operator, $=L_{\breve Q^{2}}$ | this article |
-| $\digamma_{\mathrm{rep},\breve Q}$ | the modulus two-sided operator, $=\operatorname{diag}(\lvert Q_{\mathrm{id},+}\rvert^{2},\lvert Q_{\mathrm{id},-}\rvert^{2})$ in the frame | this article |
+| $\digamma_{\mathrm{rep},\breve Q}$ | the modulus two-sided operator, $=\operatorname{diag}(\lvert Q_+\rvert^{2},\lvert Q_-\rvert^{2})$ in the frame | this article |
 | $\ell$ | the length, in $\{0,1\}$ inside the family and undefined outside | this article |
 | $J=\operatorname{diag}(1,-1)$ | the conjugating element realising the tessarine sign | *$M_{2}(\mathbb{C})$ Reduced Representation* |
-| $\sigma_{3},i\sigma_{2}$ | the traceless symmetric and antisymmetric directions of the ambient | this article |
+| $\sigma_{1},\sigma_{3}$ | the traceless symmetric directions of the ambient | this article |
 
 ## Further Reading
 
@@ -389,4 +389,4 @@ so the bicommutant theorem holds for a reason that has nothing to do with finite
 - Paul R. Halmos, *Finite-Dimensional Vector Spaces* (Springer, 1974), for the diagonal subalgebra of $M_{2}(\mathbb{C})$, its normaliser, and the bicommutant of a maximal commutative subalgebra.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (Cambridge University Press, 2013), for the Kronecker product, its trace, its determinant and the multiplicativity of its rank.
 - Willi-Hans Steeb, *Kronecker Product of Matrices and Applications* (BI-Verlag, 1991), for the operator reading of the Kronecker display and its use in the two-sided product.
-- F. R. Gantmacher, *The Theory of Matrices* (Chelsea, 1959), for the orthogonal diagonalisation of a commuting family and the orthogonal change of basis into the diagonal form.
+- F. R. Gantmacher, *The Theory of Matrices* (Chelsea, 1959), for the unitary diagonalisation of a commuting family and the unitary change of basis into the diagonal form.

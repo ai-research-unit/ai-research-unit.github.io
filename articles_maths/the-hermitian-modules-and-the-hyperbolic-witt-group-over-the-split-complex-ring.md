@@ -18,9 +18,9 @@ The form $H(A,C)=A\bar C$ on the ring as a module over itself is the basic examp
 
 ### The Conjugation Exchanges the Two Components
 
-**Proposition.** $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$; the conjugation exchanges the two components of every element, $Q_{\mathrm{id},+}\mapsto Q_{\mathrm{id},-}$.
+**Proposition.** $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$ and $\overline{\Pi_{\mathrm{id},--}}=\Pi_{\mathrm{id},++}$; the conjugation exchanges the two components of every element, $Q_+\mapsto Q_-$.
 
-**Proof.** $\bar j=-j$, so $\overline{\Pi_+}=\tfrac12(1-j)=\Pi_-$, and the conjugation is $\mathbb{R}$-linear and involutive.
+**Proof.** $\bar j=-j$, so $\overline{\Pi_{\mathrm{id},++}}=\tfrac12(1-j)=\Pi_{\mathrm{id},--}$, and the conjugation is $\mathbb{R}$-linear and involutive.
 
 So the conjugation is not the identity on either component and does not act inside a component: it is the exchange. This is the fact that decides everything below, and it is where the product structure of the ring stops being a product of two independent halves.
 
@@ -32,7 +32,7 @@ $$
 \digamma_{\mathrm{hrm}}{}_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \digamma_{\mathrm{hrm}}{}_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
 $$
 
-**Proof.** Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}{}_-(x,y))$, so $\digamma_{\mathrm{hrm}}{}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}{}_+(x,y)=\digamma_{\mathrm{hrm}}{}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}{}_-$ as the transpose.
+**Proof.** Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_{\mathrm{id},++}$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}{}_-(x,y))$, so $\digamma_{\mathrm{hrm}}{}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}{}_+(x,y)=\digamma_{\mathrm{hrm}}{}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}{}_-$ as the transpose.
 
 The form is therefore not a pair of forms on the two components but a single pairing between them. The description "a pair of real forms" names the pair $(\beta,\beta^{\mathsf T})$, and the two members of that pair are one datum.
 
@@ -86,9 +86,9 @@ The naive column is what a product of two fields with the identity involution gi
 
 ### The Standard Form Is Metabolic
 
-**Theorem.** The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_+$ is totally isotropic and of real dimension one, half of the dimension two.
+**Theorem.** The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ is totally isotropic and of real dimension one, half of the dimension two.
 
-**Proof.** $H(\lambda\Pi_+,\mu\Pi_+)=\lambda\mu\Pi_+\Pi_-=0$, so $S_+$ is totally isotropic, and its real dimension is one, which is half of $2$.
+**Proof.** $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $S_+$ is totally isotropic, and its real dimension is one, which is half of $2$.
 
 A **metabolic** form is one with a totally isotropic submodule of half the dimension; a **hyperbolic** form is one isometric to a sum of the standard forms. By the classification the two notions coincide here, and every non-degenerate form is hyperbolic.
 
@@ -148,7 +148,7 @@ Over $\mathbb{C}$ the inertia survives and the Witt group is $\mathbb{Z}$; over 
 | $\beta\mapsto P_+^{\mathsf T}\beta P_-$ | The isometry, two-sided equivalence |
 | $n=\mathrm{rank}\,\beta$ | The complete invariant |
 | $(n,n)$ | The realified inertia of every non-degenerate form |
-| $S_+=\mathbb{R}\Pi_+$ | A Lagrangian, the isotropic submodule |
+| $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ | A Lagrangian, the isotropic submodule |
 | $\langle1\rangle$ | The standard form $H(A,C)=A\bar C$, metabolic |
 | $W(\mathbb{C}_{\mathrm{spl}},\bar\cdot)=0$ | The Witt group |
 

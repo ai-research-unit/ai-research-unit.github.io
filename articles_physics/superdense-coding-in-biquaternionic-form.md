@@ -44,7 +44,7 @@ The state $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ has the following properties, all use
 
 - it is **pure**, $\tilde\Pi_{\mathrm{id},Ξ_{+}}^2 = \tilde\Pi_{\mathrm{id},Ξ_{+}}$, and positive, with trace one;
 - it is **maximally entangled**: its partial traces are both maximally mixed, $\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}} = \mathrm{Tr}_A \tilde\Pi_{\mathrm{id},Ξ_{+}} = \tfrac12 e_t$;
-- it is a **maximal-uncertainty** state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\vec u)\,\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}}\bigr) = \tfrac12$ for every direction $\vec u$.
+- it is a **maximal-uncertainty** state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\vec u)\,\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}}\bigr) = \tfrac12$ for every direction $\vec u$.
 
 The last property is what makes the protocol worth performing: **Alice's half, on its own, contains no information about anything**, so all the transmitted information must be created by her local operation and revealed only by Bob's joint measurement. This is the operational meaning of maximal entanglement in the algebra.
 
@@ -94,9 +94,9 @@ and likewise among all pairs, with the diagonal equal to one. Orthogonal states 
 **Why conjugation preserves the idempotent structure.** The operation $\vec e_{\imath}\otimes e_t$ is $*$-unitary and, on each factor, multiplicative; conjugating an idempotent by a $*$-unitary returns an idempotent of the same rank, because
 
 $$
-\bigl(U\tilde\Pi_{\mathrm{id}} U^{*}\bigr)^2 = U\tilde\Pi_{\mathrm{id}} U^{*} U\tilde\Pi_{\mathrm{id}} U^{*} = U\tilde\Pi_{\mathrm{id}}^2U^\dagger = U\tilde\Pi_{\mathrm{id}} U^{*},
+\bigl(U\tilde Q_{\mathrm{id}} U^{*}\bigr)^2 = U\tilde Q_{\mathrm{id}} U^{*} U\tilde Q_{\mathrm{id}} U^{*} = U\tilde Q_{\mathrm{id}}^2U^\dagger = U\tilde Q_{\mathrm{id}} U^{*},
 \qquad
-4\,\mathrm{Sc}\bigl(U\tilde\Pi_{\mathrm{id}} U^{*}\bigr) = 4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}) = 1 .
+4\,\mathrm{Sc}\bigl(U\tilde Q_{\mathrm{id}} U^{*}\bigr) = 4\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}) = 1 .
 $$
 
 Hence the image of $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ is again a rank-one idempotent, i.e. again a pure state, and since the local $*$-unitary preserves the algebra it maps the Bell basis into itself. The four images $\vec e_{\imath}\otimes e_t$ acting on the resource exhaust the Bell idempotents because the conjugation action of the group $Q_8/\{\pm e_t\}\cong\mathbb{Z}_2\times\mathbb{Z}_2$ on the four-element Bell basis is transitive: the stabilizer of any Bell idempotent in this action is trivial, so the orbit has four elements, one for each coset. This is the algebraic reason no fifth codeword is available and no third bit can be sent: the orbit of the resource under the local group has exactly four elements.
@@ -232,7 +232,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 

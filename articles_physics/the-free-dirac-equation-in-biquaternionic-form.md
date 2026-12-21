@@ -411,23 +411,27 @@ This interpretation is the origin of the *triality construction* recorded in the
 **The four elements.**
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+ i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t- i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2}\bigr),
 $$
 
 | element | form | square | product |
 |---|---|---|---|
-| $\tilde\Pi_{\mathrm{id},+}$ | $\tfrac12(e_t+i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},+}$ | $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $\tfrac12(e_t-i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},-}$ | $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\tfrac12(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ | $0$ | |
-| $\vec\Pi_{\mathrm{nil},-}$ | $\tfrac12(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ | $0$ | |
+| $\tilde\Pi_{\mathrm{id},++}$ | $\tfrac12(e_t+i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},++}$ | $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}$ |
+| $\tilde\Pi_{\mathrm{id},--}$ | $\tfrac12(e_t-i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},--}$ | $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ |
+| $\vec\Pi_{\mathrm{nil},+-}$ | $\tfrac12(\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ | $0$ | |
+| $\vec\Pi_{\mathrm{nil},-+}$ | $\tfrac12(-\vec u_{\mathrm r1}+i\vec u_{\mathrm r2})$ | $0$ | |
 
-with $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$, which is the sum of the two mixed products and not a fifth entry beside them: four entries and their sum, at residual $0$, and no matrix is printed to check them.
+with $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$, which is the sum of the two mixed products and not a fifth entry beside them: four entries and their sum, at residual $0$, and no matrix is printed to check them.
 
-**The ideals and the two spaces.** Right multiplication by the projectors cuts $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, the two minimal left ideals of real dimension $4$, and $\mathbb{B}=S_+\oplus S_-$ is the $2+2$: the two values are the two summands. The plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space of one value; the algebra as a pair of ideals is the bispinor space. The axis alone fixes the projectors, the corners and the split; the orientation bit fixes the two nilpotents, and that is the sense in which this basis costs more than the value test.
+**The ideals and the two spaces.** Right multiplication by the projectors cuts $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, the two minimal left ideals of real dimension $4$, and $\mathbb{B}=S_+\oplus S_-$ is the $2+2$: the two values are the two summands. The plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space of one value; the algebra as a pair of ideals is the bispinor space. The axis alone fixes the projectors, the corners and the split; the orientation bit fixes the two nilpotents, and that is the sense in which this basis costs more than the value test.
 
-**Creation and annihilation.** On $V=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ the pair raises and lowers a single mode, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ is the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ the projector onto the empty one, and nilpotence caps the ladder at one particle. The algebra of the module is §*The Consequences* of *The Particular Spatial Direction*; this section states the reading.
+**Creation and annihilation.** On $V=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ the pair raises and lowers a single mode, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ is the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}$ the projector onto the empty one, and nilpotence caps the ladder at one particle. The algebra of the module is §*The Consequences* of *The Particular Spatial Direction*; this section states the reading.
 
 **No five-operator display is printed here.** The chirality basis operator of §*The Value, and the Side It Is Read From* is the only place this article names one, and the display itself stays refused, in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The nilpotents, not that display, are the pair that creates and annihilates.
 
@@ -435,7 +439,7 @@ with $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$, which is the s
 
 ## The Letters Are Not Defined by Idempotents
 
-**The claim to be refuted.** A recurring reading says the letters $L$ and $R$ are defined by choosing an idempotent $\tilde\Pi_{\mathrm{id}}$, a square root of $e_t$, or another element of the algebra. The claim is false, and it fails twice over. The letters have two uses, the side of an operator and the value of an element, and neither is an idempotent construction. An idempotent exists in the second case, and there it is derived.
+**The claim to be refuted.** A recurring reading says the letters $L$ and $R$ are defined by choosing an idempotent $\tilde Q_{\mathrm{id}}$, a square root of $e_t$, or another element of the algebra. The claim is false, and it fails twice over. The letters have two uses, the side of an operator and the value of an element, and neither is an idempotent construction. An idempotent exists in the second case, and there it is derived.
 
 **The side is a membership, and nothing is chosen.** Multiplication defines two maps,
 $$
@@ -468,7 +472,7 @@ R_{\vec e_z}\tilde X_L=-i\tilde X_L,\qquad R_{\vec e_z}\tilde X_R=+i\tilde X_R ,
 $$
 which is the test of §*The Value Is a Rule* written as an eigenvalue problem. No idempotent is chosen here either, and the halves belong to the unit: a different third direction splits the same element differently. What the value costs is the frame, declared once for the whole article; what it does not cost is an idempotent.
 
-**The idempotent is derived, and the direction of the derivation is the point.** With $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ one has $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, and right multiplication by $\tilde\Pi_{\mathrm{id},\pm}$ returns the two parts, $\tilde X\tilde\Pi_{\mathrm{id},+}=\tilde X_L$ and $\tilde X\tilde\Pi_{\mathrm{id},-}=\tilde X_R$. The idempotent reproduces the split exactly, and it is a polynomial in the unit: the unit is the datum, the idempotent is derived from it. Read as a definition, "the split is made by an idempotent" inverts that order. **A derived idempotent also cuts a subspace**, $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, and that subspace is the carrier of the value; §*The Approaches the Equation Does Not Need* states what the carrier adds to the letter, and [The Spin-Half Spaces](the-spin-half-spaces.html) proves it.
+**The idempotent is derived, and the direction of the derivation is the point.** With $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ one has $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$, and right multiplication by $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ returns the two parts, $\tilde X\tilde\Pi_{\mathrm{id},++}=\tilde X_L$ and $\tilde X\tilde\Pi_{\mathrm{id},--}=\tilde X_R$. The idempotent reproduces the split exactly, and it is a polynomial in the unit: the unit is the datum, the idempotent is derived from it. Read as a definition, "the split is made by an idempotent" inverts that order. **A derived idempotent also cuts a subspace**, $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, and that subspace is the carrier of the value; §*The Approaches the Equation Does Not Need* states what the carrier adds to the letter, and [The Spin-Half Spaces](the-spin-half-spaces.html) proves it.
 
 **The category error.** Operator chirality is a membership in a subspace of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, of complex dimension sixteen. An idempotent is an element of $\mathbb{B}$, of complex dimension four. A membership in a subspace of operators cannot be read off a chosen element, and the four cases are fixed before any element is named. The confusion merges the third row of the table below with the first two.
 
@@ -479,7 +483,7 @@ which is the test of §*The Value Is a Rule* written as an eigenvalue problem. N
 | Object | Why it is not the label |
 | --- | --- |
 | a square root of $e_t$ | the label uses no element |
-| an idempotent $\tilde\Pi_{\mathrm{id}}$ | a condition on an element, not on an operator |
+| an idempotent $\tilde Q_{\mathrm{id}}$ | a condition on an element, not on an operator |
 | a Peirce decomposition | four lines of $\mathbb{B}$, not four cases on the operator space |
 | a Peirce basis | a display; the images exist before one is declared |
 | a spectrum $\{+1,+1,-1,-1\}$ | a consequence of a basis operator that was chosen |
@@ -494,7 +498,7 @@ which is the test of §*The Value Is a Rule* written as an eigenvalue problem. N
 | --- | --- | --- | --- |
 | the side: $L(\mathbb{B})$, $R(\mathbb{B})$, both, neither | $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, $16$ | no | no |
 | the swap $\sigma$ | $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, $16$ | no | no |
-| the value, $\tilde X=\tilde X_L+\tilde X_R$ | $\mathbb{B}$, $4$ | yes, the frame's $\vec e_z$ | no; $\tilde\Pi_{\mathrm{id},\pm}$ is derived |
+| the value, $\tilde X=\tilde X_L+\tilde X_R$ | $\mathbb{B}$, $4$ | yes, the frame's $\vec e_z$ | no; $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ is derived |
 
 **The statement.** As sides, $L$ and $R$ are the two images of the regular representation, fixed by the multiplication. As values, they are the two eigenspaces of the right multiplier by the frame's third unit. Neither is fixed by an idempotent, and the second is not fixed by one even though an idempotent exists that reproduces it. A text that grounds the letters in an idempotent has merged a membership in $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ with a choice of element in $\mathbb{B}$.
 
@@ -520,15 +524,19 @@ which is the test of §*The Value Is a Rule* written as an eigenvalue problem. N
 
 **No separate state space, and no space of spinors.** The phrase "the Dirac equation acts on a spinor" survives because a bispinor is a spinor in the older vocabulary, and the field of this article is a bispinor in that sense. What does not survive is the inference drawn from the phrase, that the equation needs a space of spinors to act on. The operator is an element of the algebra, the field is an element of the algebra, and the multiplication is the algebra's own: nothing is adjoined, and nothing has to be.
 
-**The minimal left ideal, derived and kept.** The ideal is not on the list above, because it is not a construction that pays a choice: $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ is a polynomial in the frame's third unit, which the value test of §*The Value Is a Rule* already declares. A derived idempotent costs nothing beyond the frame, so the subspace it cuts is free, and the two subspaces it cuts are the two values written as subspaces:
+**The minimal left ideal, derived and kept.** The ideal is not on the list above, because it is not a construction that pays a choice: $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ is a polynomial in the frame's third unit, which the value test of §*The Value Is a Rule* already declares. A derived idempotent costs nothing beyond the frame, so the subspace it cuts is free, and the two subspaces it cuts are the two values written as subspaces:
 
 $$
-S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm},
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},
 \qquad
-\tilde X\tilde\Pi_{\mathrm{id},\pm}=\tilde X_{L,R}\iff\tilde X\in S_\pm,
+\tilde X\tilde\Pi_{\mathrm{id},++}=\tilde X_{L,R}\iff\tilde X\in S_+,
+,\qquad 
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--},
+\qquad
+\tilde X\tilde\Pi_{\mathrm{id},--}=\tilde X_{L,R}\iff\tilde X\in S_-,
 $$
 
-the second form checked against the value test on two hundred random elements of each value, with no exception. **What the ideal adds to the letter is a closure statement.** The test says which part of an element is which; the ideal says what happens to a part under left multiplication by an *arbitrary* element $\tilde G$, namely $\tilde G(\tilde X\tilde\Pi_{\mathrm{id},\pm})=(\tilde G\tilde X)\tilde\Pi_{\mathrm{id},\pm}$, so the part survives any left multiplier and the carrier absorbs an arbitrary coupling or local transformation. It adds a negative theorem as well: no non-zero subspace of the material sector is a left ideal, so a spin-half field cannot be confined to matter. Both statements are proved in [The Spin-Half Spaces](the-spin-half-spaces.html).
+the second form checked against the value test on two hundred random elements of each value, with no exception. **What the ideal adds to the letter is a closure statement.** The test says which part of an element is which; the ideal says what happens to a part under left multiplication by an *arbitrary* element $\tilde G$, namely $\tilde G(\tilde X\tilde\Pi_{\mathrm{id},++})=(\tilde G\tilde X)\tilde\Pi_{\mathrm{id},++},\quad \tilde G(\tilde X\tilde\Pi_{\mathrm{id},--})=(\tilde G\tilde X)\tilde\Pi_{\mathrm{id},--}$, so the part survives any left multiplier and the carrier absorbs an arbitrary coupling or local transformation. It adds a negative theorem as well: no non-zero subspace of the material sector is a left ideal, so a spin-half field cannot be confined to matter. Both statements are proved in [The Spin-Half Spaces](the-spin-half-spaces.html).
 
 **What is still rejected is the free idempotent and the confined field.** A point of a projective line chosen independently of the frame would be a choice the equation does not make; the idempotent used here is a function of $\vec e_z$, so the choice was made once, when the frame was declared for the value test, and it is not made again. And the field is not confined to one ideal: each value is one ideal and the field is their sum, which is the whole algebra. **So the earlier statement stands as it was written and no longer says what it seemed to say**: the letters are not *defined* by an idempotent — the idempotent is derived from the unit that does define the values — and the derived idempotent is the carrier of each value.
 
@@ -538,7 +546,7 @@ the second form checked against the value test on two hundred random elements of
 
 **No second-order equation.** The product of the operator with its quaternion conjugate is the wave operator, $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Box_\Phi$, so each part of the field obeys $\Box_\Phi\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$. That is a consequence, used in §*The Biquaternionic Dirac Equation* to check the pair, and not a starting point: nothing is squared in order to reach the first-order equation, and no matrix square is taken.
 
-**The criterion.** One test separates the two families of approach. If a construction needs an object chosen that the equation does not otherwise use — a basis for a column, a frame for an array, an inertia for a Clifford algebra, a free idempotent for an ideal — then the object belongs to the display and not to the equation, and whatever physics is attached to it is attached to the choice. **The idempotent of the previous paragraph passes the test and a free idempotent fails it**, and the difference between the two is the whole of the distinction: $\tilde\Pi_{\mathrm{id},\pm}$ is a function of $\vec e_z$, and the frame is used by the equation. The equation of this article needs the algebra, the field, and the frame that supplies $\vec e_z$ in the test. It needs nothing else.
+**The criterion.** One test separates the two families of approach. If a construction needs an object chosen that the equation does not otherwise use — a basis for a column, a frame for an array, an inertia for a Clifford algebra, a free idempotent for an ideal — then the object belongs to the display and not to the equation, and whatever physics is attached to it is attached to the choice. **The idempotent of the previous paragraph passes the test and a free idempotent fails it**, and the difference between the two is the whole of the distinction: $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ is a function of $\vec e_z$, and the frame is used by the equation. The equation of this article needs the algebra, the field, and the frame that supplies $\vec e_z$ in the test. It needs nothing else.
 
 ## Open Questions
 
@@ -588,7 +596,7 @@ The biquaternion framework provides a compact and unified language for the Maxwe
 | $\tilde{Q}_L$, $\tilde{Q}_R$ | A part of the pair, named by the letter of its component; the value is read from the element by the chirality test, and only the zero element carries both values |
 | $L_a$, $R_b$ | The left and right multipliers, $L_a(\tilde X)=a\tilde X$ and $R_b(\tilde X)=\tilde Xb$; the images $L(\mathbb{B})$ and $R(\mathbb{B})$ are what an operator's side is a membership in |
 | $\sigma$ | The swap, $\sigma(L_aR_b)=L_bR_a$ and $\sigma(L_a)=R_a$; the flip of the two tensor factors of $a\otimes b\mapsto L_aR_b$, intrinsic, an anti-automorphism, not inner |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ | The idempotents derived from the frame's third unit; right multiplication by them returns the two parts, and they are not what defines the letters |
+| $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ | The idempotents derived from the frame's third unit; right multiplication by them returns the two parts, and they are not what defines the letters |
 | $\mathsf{V}_{\mathrm{vol}}$ | The fifth basis operator of the frame, the chirality basis operator; its array is printed in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* |
 | $\vec v$ | Particle three-velocity |
 | $\gamma = 1/\sqrt{1 - \vec v^2} = \cosh\theta_{\mathrm{rap}}$ | Lorentz factor, the reading of the rapidity |

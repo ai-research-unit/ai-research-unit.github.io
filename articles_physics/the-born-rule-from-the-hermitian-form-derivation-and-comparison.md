@@ -63,16 +63,25 @@ Four properties follow immediately from the algebra and are the whole derivation
 
 4. **The spectral law.** Let $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ and set $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$. The rank-one idempotents are
 $$
-\widetilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
+\widetilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12\bigl(e_t+ i\vec u\bigr),
 \qquad
-\tilde H_\Psi=\eta_+\widetilde\Pi_{\mathrm{id},+}(\vec u)+\eta_-\widetilde\Pi_{\mathrm{id},-}(\vec u),
+\tilde H_\Psi=\eta_+\widetilde\Pi_{\mathrm{id},++}(\vec u)+\eta_-\widetilde\Pi_{\mathrm{id},--}(\vec u),
 \qquad
-\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert.
+\eta_+=h_t+\lvert\vec h_\Psi\rvert.
+,\qquad 
+\widetilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12\bigl(e_t- i\vec u\bigr),
+\qquad
+\tilde H_\Psi=\eta_+\widetilde\Pi_{\mathrm{id},++}(\vec u)+\eta_-\widetilde\Pi_{\mathrm{id},--}(\vec u),
+\qquad
+\eta_-=h_t-\lvert\vec h_\Psi\rvert.
 $$
 The two weights are
 $$
-p_\pm=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},\pm}(\vec u)\bigr)
-=\tfrac12\bigl(1\pm\vec u\cdot\vec s_\Psi\bigr),
+p_+=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},++}(\vec u)\bigr)
+=\tfrac12\bigl(1+\vec u\cdot\vec s_\Psi\bigr),
+,\qquad 
+p_-=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},--}(\vec u)\bigr)
+=\tfrac12\bigl(1-\vec u\cdot\vec s_\Psi\bigr),
 $$
 so $p_++p_-=1$ and
 $$
@@ -80,9 +89,9 @@ p_+\eta_++p_-\eta_-=h_t+\vec s_\Psi\cdot\vec h_\Psi=2\,\mathrm{Sc}\bigl(\tilde\v
 $$
 Thus the spectral decomposition and the pairing reproduce the expectation value.
 
-**Pure states and the overlap law.** If $\tilde\varrho_\Psi=\widetilde\Pi_{\mathrm{id}}(\vec s)$ is a pure idempotent and $\widetilde\Pi_{\mathrm{id}}(\vec u)$ is a sharp effect, then
+**Pure states and the overlap law.** If $\tilde\varrho_\Psi=\widetilde Q_{\mathrm{id}}(\vec s)$ is a pure idempotent and $\widetilde Q_{\mathrm{id}}(\vec u)$ is a sharp effect, then
 $$
-p_+=2\,\mathrm{Sc}\bigl(\widetilde\Pi_{\mathrm{id}}(\vec s)\widetilde\Pi_{\mathrm{id}}(\vec u)\bigr)
+p_+=2\,\mathrm{Sc}\bigl(\widetilde Q_{\mathrm{id}}(\vec s)\widetilde Q_{\mathrm{id}}(\vec u)\bigr)
 =\tfrac12\bigl(1+\vec s\cdot\vec u\bigr).
 $$
 In the $2\times2$ image, with unit vectors $v_s,v_u\in\mathbb C^{2}$ representing the two idempotents, this is $\lvert\langle v_u,v_s\rangle\rvert^{2}$. The overall phase of either representative cancels between the two idempotents, so the weight depends on the rays and not on the representatives.
@@ -128,7 +137,7 @@ The differences are structural, not numerical.
 
 Three points of the comparison are worth separating.
 
-**The phase.** A Hilbert-space pure state is a ray because $\lvert\psi\rangle$ and $e^{i\varphi}\lvert\psi\rangle$ give the same projector. In the biquaternion framework the pure state is already the idempotent $\widetilde\Pi_{\mathrm{id}}$; the central phase has already been quotiented out, and no representative is needed for the weight. The idempotent is an element of the algebra, not a vector in a module.
+**The phase.** A Hilbert-space pure state is a ray because $\lvert\psi\rangle$ and $e^{i\varphi}\lvert\psi\rangle$ give the same projector. In the biquaternion framework the pure state is already the idempotent $\widetilde Q_{\mathrm{id}}$; the central phase has already been quotiented out, and no representative is needed for the weight. The idempotent is an element of the algebra, not a vector in a module.
 
 **The trace.** The number $2\,\mathrm{Sc}(\tilde\varrho\tilde E)$ is the matrix trace of the images, but it is computed without choosing a matrix representation: the Hermitian form with star and the scalar part are defined in the algebra. The factor $2$ is the dimension of the image, not a free normalisation; the conventions of [Product and Form Conventions](product-and-form-conventions.html) fix the order in which the form, the star, the scalar part and the trace are read.
 
@@ -168,7 +177,7 @@ Three points of the comparison are worth separating.
 | $\mathbb B_\Psi$ | Hermitian sector, real dimension four |
 | $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ | observable |
 | $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ | state, $\lvert\vec s_\Psi\rvert\le1$ |
-| $\widetilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ | rank-one idempotents along $\vec u$ |
+| $\widetilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+ i\vec u),\quad \widetilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t- i\vec u)$ | rank-one idempotents along $\vec u$ |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ | Hermitian form |
 | $p=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde E_\Psi)$ | Born weight |
 | $p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$ | sharp-outcome weights |

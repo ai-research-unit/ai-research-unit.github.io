@@ -106,7 +106,7 @@ where $\Delta_i$ is computed from the heavy fields' contribution to the two-poin
 **The constant for a heavy scalar multiplet, computed.** Take a complex scalar multiplet of mass $M$ in a representation with index $T(R)$, coupled to a gauge boson of coupling $g$. The loop gives, with denominators $(k^2-M^2)((k+q)^2-M^2)$ and the seagull diagram included,
 
 $$
-i\Pi^{\mu\nu}(q)=\frac{i\,g^2T(R)}{16\pi^2}\left(q^2g^{\mu\nu}-q^\mu q^\nu\right)\left[\tfrac13\ln\frac{M^2}{\mu^2}-\tfrac13 P\right]+O(q^4),
+i\Sigma^{\mu\nu}(q)=\frac{i\,g^2T(R)}{16\pi^2}\left(q^2g^{\mu\nu}-q^\mu q^\nu\right)\left[\tfrac13\ln\frac{M^2}{\mu^2}-\tfrac13 P\right]+O(q^4),
 \qquad P\equiv\tfrac1\epsilon-\gamma+\ln4\pi .
 $$
 

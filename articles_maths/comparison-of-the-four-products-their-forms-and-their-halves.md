@@ -65,7 +65,7 @@ The four symmetric halves are compared in the next table. The plain column is $\
 | commutative | yes | yes | no, conjugate | no, conjugate |
 | Jordan identity | yes | no | no | no |
 | Jordan defect | $0$ | $1$ | $1$ | $4$ |
-| idempotents | $\tilde\Pi_{\mathrm{id}}$ of rank one | $0,e_t$ | $0,e_t$ | $\tilde\Pi_{\mathrm{id}}$ of rank one |
+| idempotents | $\tilde Q_{\mathrm{id}}$ of rank one | $0,e_t$ | $0,e_t$ | $\tilde Q_{\mathrm{id}}$ of rank one |
 | cone of squares in $\mathbb{B}_{\Psi}$ | $t\geq\lvert\vec s\rvert$ | $\mathbb{R}e_t$ | $\mathbb{R}_{\geq0}e_t$ | $\mathbb{R}e_t$ |
 | spectrum of $L(e_t)$ | $1,1,1,1$ | $1,0,0,0$ | $1,0,0,0$ | $1,-1,-1,-1$ |
 

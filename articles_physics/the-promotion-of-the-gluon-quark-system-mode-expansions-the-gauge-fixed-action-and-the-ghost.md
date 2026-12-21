@@ -295,8 +295,8 @@ check that the measure's story and the diagram's story are the same story.
 
 ## Checks
 
-**The commutator check.** $[G_{a,\imath}(\vec x),\Pi_{b,\jmath}(\vec y)]=i\delta_{ab}\delta_{\imath\jmath} \delta^{(3)}(\vec x-\vec y)$
-with $\Pi$ the canonical momentum, which the gauge-fixed action produces. The check is
+**The commutator check.** $[G_{a,\imath}(\vec x),\mathsf{P}_{b,\jmath}(\vec y)]=i\delta_{ab}\delta_{\imath\jmath} \delta^{(3)}(\vec x-\vec y)$
+with $\mathsf{P}$ the canonical momentum, which the gauge-fixed action produces. The check is
 that the interaction does not change the equal-time bracket, which it does not because it contains no time derivatives
 of the connection.
 

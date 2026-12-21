@@ -59,7 +59,7 @@ $$
 
 **Corollary (the algebra of square tensors).** The square tensors of order $2m$, with the same modes on both sides, form a unital associative algebra over $\mathbb{B}_{\mathrm{red}}$, free of rank $N^{2}$ with $N=n_{1}\cdots n_{m}$, and the matricisation is an isomorphism onto $M_{N}(\mathbb{B}_{\mathrm{red}})$. The algebra is not commutative for $N\ge2$, and it is not a division algebra for any $N$, the algebra $\mathbb{B}_{\mathrm{red}}$ itself having zero divisors.
 
-*Proof.* The bijection carries the product to the matrix product and the unit tensor to the identity matrix, so it is an isomorphism; the rank is that of the matrix algebra. The matrix units $E_{12}$ and $E_{21}$ do not commute, and $E_{11}E_{22}=0$, so the algebra is not commutative for $N\ge2$ and not a division algebra for $N\ge2$; for $N=1$ it is $\mathbb{B}_{\mathrm{red}}$, which has the zero divisors $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$.
+*Proof.* The bijection carries the product to the matrix product and the unit tensor to the identity matrix, so it is an isomorphism; the rank is that of the matrix algebra. The matrix units $E_{12}$ and $E_{21}$ do not commute, and $E_{11}E_{22}=0$, so the algebra is not commutative for $N\ge2$ and not a division algebra for $N\ge2$; for $N=1$ it is $\mathbb{B}_{\mathrm{red}}$, which has the zero divisors $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$.
 
 ## Invertibles and Zero Divisors
 
@@ -109,8 +109,8 @@ The **Einstein product** of an order-$m+n$ tensor and an order-$n+s$ tensor is t
 | $\mathrm I$ | the unit tensor of the square case, $\mathrm I_{LQ}=\delta_{LQ}$ |
 | $\mathrm{mat}(A)$ | the matricisation, the array read as a matrix in row-major order |
 | $A_{0},A_{1},A_{2},A_{3}$ | the four real coefficient tensors |
-| $A_{(1)},A_{(2)}$ | the two complex coordinate tensors, $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$ |
-| $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ | the idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
+| $A_{(1)},A_{(2)}$ | the two complex coordinate tensors, $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$ |
+| $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | the idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | $N=n_{1}\cdots n_{m}$ | the side of the matrix algebra of the square case |
 
 ## Further Reading

@@ -8,13 +8,13 @@ $$
 N=\langle\tilde Q\rangle_{\natural}=0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2\neq0 .
 $$
 
-It is the difference of the null cone and the non-radial cone, $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and it is one of the two mixed strata. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+It is the difference of the null cone and the non-radial cone, $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and it is one of the two mixed strata. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Introduction to the Four Strata of Regularity and Radiality* and *The Spectrum of a Biquaternion*.
 
 Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$ and the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$; the product is the plain product. The null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$.
 
 ## Potency
 
-Every element of $\Sigma_{01}$ is a **scaled idempotent**: it is $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$. The word *non-trivial* excludes the scalar multiples of $e_t$. The coefficient is $\alpha=2Q_t$ and the rescaling scalar is $\alpha^{-1}=1/(2Q_t)$, unique to the element. The general notion of potency, and the proof of the potency of this stratum, are in *The Potencies of the Four Strata*.
+Every element of $\Sigma_{01}$ is a **scaled idempotent**: it is $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent, $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}\notin\{0,e_t\}$. The word *non-trivial* excludes the scalar multiples of $e_t$. The coefficient is $\alpha=2Q_t$ and the rescaling scalar is $\alpha^{-1}=1/(2Q_t)$, unique to the element. The general notion of potency, and the proof of the potency of this stratum, are in *The Potencies of the Four Strata*.
 
 ## Definition and Characterisation
 
@@ -24,33 +24,37 @@ $$
 \Sigma_{01}=\{N=0,\ B^2\neq0\}=\{Q_t^2+B^2=0,\ B^2\neq0\}.
 $$
 
-**Theorem (five descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
+**Theorem (seven descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
-(i) $\tilde Q\in\Sigma_{01}$;
+(i) $\tilde Q\in\Sigma_{01}$, the Non-Regular Radial Stratum;
 
-(ii) $\langle\tilde Q\rangle_{\natural}=0$ and $Q_t\neq0$;
+(ii) $\tilde Q$ is non-regular and radial, that is $N=0$ and $B^2\neq0$;
 
-(iii) $\tilde Q^2=2Q_t\tilde Q$ with $Q_t\neq0$;
+(iii) $\tilde Q$ is a scaled idempotent;
 
-(iv) $\tilde Q=\alpha\,\tilde\Pi_{\mathrm{id}}$ with $\alpha\in\mathbb{C}^\times$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent;
+(iv) $\langle\tilde Q\rangle_{\natural}=0$ and $Q_t\neq0$;
 
-(v) the spectrum of $\tilde Q$ is $\{\lambda,0\}$ with $\lambda\neq0$.
+(v) $\tilde Q^2=2Q_t\tilde Q$ with $Q_t\neq0$;
 
-*Proof.* (i) $\iff$ (ii): on $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2=0$, one has $B^2=-Q_t^2$, so $B^2\neq0$ exactly when $Q_t\neq0$.
+(vi) $\tilde Q=\alpha\,\tilde Q_{\mathrm{id}}$ with $\alpha\in\mathbb{C}^\times$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent;
 
-(ii) $\iff$ (iii): the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$, with $B^2=-Q_t^2$, gives $\tilde Q^2=2Q_t^2e_t+2Q_t\vec Q=2Q_t\tilde Q$. Conversely, $\tilde Q^2=2Q_t\tilde Q$ with $Q_t\neq0$ compares central parts and gives $Q_t^2-B^2=2Q_t^2$, hence $B^2=-Q_t^2\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$.
+(vii) the spectrum of $\tilde Q$ is $\{\lambda,0\}$ with $\lambda\neq0$.
 
-(ii) $\iff$ (iv): put $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$; then $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ is (iii), and $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$ because $\tilde Q\neq0$ and $B^2\neq0$. Conversely, a non-trivial idempotent has scalar part $\tfrac12$: writing $\tilde\Pi_{\mathrm{id}}=p e_t+\vec\Pi$ with $\vec\Pi\neq0$, the equation $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ gives $2p\vec\Pi=\vec\Pi$, hence $p=\tfrac12$; then $B^2(\tilde\Pi_{\mathrm{id}})=-\tfrac14$ and $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$. So $\alpha\tilde\Pi_{\mathrm{id}}$ has $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=-\alpha^2/4\neq0$.
+*Proof.* (i) $\iff$ (ii): definition of $\Sigma_{01}$. (ii) $\iff$ (iii): by the theorem of *The Potencies of the Four Strata*, §*The Potency of Each Stratum*. (ii) $\iff$ (iv): on $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2=0$, one has $B^2=-Q_t^2$, so $B^2\neq0$ exactly when $Q_t\neq0$.
 
-(ii) $\iff$ (v): the characteristic polynomial is $X^2-2Q_tX+N$. When $\langle\tilde Q\rangle_{\natural}=0$ it is $X(X-2Q_t)$, so the spectrum is $\{0,2Q_t\}$, and exactly one eigenvalue is zero exactly when $Q_t\neq0$.
+(iv) $\iff$ (v): the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$, with $B^2=-Q_t^2$, gives $\tilde Q^2=2Q_t^2e_t+2Q_t\vec Q=2Q_t\tilde Q$. Conversely, $\tilde Q^2=2Q_t\tilde Q$ with $Q_t\neq0$ compares central parts and gives $Q_t^2-B^2=2Q_t^2$, hence $B^2=-Q_t^2\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$.
+
+(iv) $\iff$ (vi): put $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$; then $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ by (v), and $\tilde Q_{\mathrm{id}}\notin\{0,e_t\}$ because $\tilde Q\neq0$ and $B^2\neq0$. Conversely, a non-trivial idempotent has scalar part $\tfrac12$: writing $\tilde Q_{\mathrm{id}}=p e_t+\vec Q$ with $\vec Q\neq0$, the equation $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ gives $2p\vec Q=\vec Q$, hence $p=\tfrac12$; then $B^2(\tilde Q_{\mathrm{id}})=-\tfrac14$ and $\langle\tilde Q_{\mathrm{id}}\rangle_{\natural}=0$. So $\alpha\tilde Q_{\mathrm{id}}$ has $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=-\alpha^2/4\neq0$.
+
+(iv) $\iff$ (vii): the characteristic polynomial is $X^2-2Q_tX+N$. When $\langle\tilde Q\rangle_{\natural}=0$ it is $X(X-2Q_t)$, so the spectrum is $\{0,2Q_t\}$, and exactly one eigenvalue is zero exactly when $Q_t\neq0$.
 
 **Corollary (a positive characterisation).** The stratum is the set of non-zero complex multiples of non-trivial idempotents:
 
 $$
-\Sigma_{01}=\{\alpha\,\tilde\Pi_{\mathrm{id}}\ :\ \alpha\in\mathbb{C}^\times,\ \tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},\ \tilde\Pi_{\mathrm{id}}\neq0,e_t\}.
+\Sigma_{01}=\{\alpha\,\tilde Q_{\mathrm{id}}\ :\ \alpha\in\mathbb{C}^\times,\ \tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}},\ \tilde Q_{\mathrm{id}}\neq0,e_t\}.
 $$
 
-The scalar is fixed by the element: $\alpha=2Q_t$ and $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$. So the description is a bijection, not merely a parametrisation.
+The scalar is fixed by the element: $\alpha=2Q_t$ and $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$. So the description is a bijection, not merely a parametrisation.
 
 **Corollary (spectral character).** The stratum is characterised by the spectrum alone: it is the set of elements whose spectrum is $\{\lambda,0\}$ with $\lambda\neq0$.
 
@@ -59,18 +63,18 @@ The scalar is fixed by the element: $\alpha=2Q_t$ and $\tilde\Pi_{\mathrm{id}}=\
 **The unique coefficient and the normal form.** For $\tilde Q\in\Sigma_{01}$ put
 
 $$
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad \alpha=2Q_t\in\mathbb{C}^\times,
+\tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad \alpha=2Q_t\in\mathbb{C}^\times,
 $$
 
-and the definitions give $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ from $\tilde Q^2=2Q_t\tilde Q$, with scalar part $\tfrac12$. The coefficient of the shape is therefore fixed by the element and equals twice the scalar part:
+and the definitions give $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ from $\tilde Q^2=2Q_t\tilde Q$, with scalar part $\tfrac12$. The coefficient of the shape is therefore fixed by the element and equals twice the scalar part:
 
 $$
-\boxed{\ \tilde Q=\alpha\,\tilde\Pi_{\mathrm{id}}=(2Q_t)\,\tilde\Pi_{\mathrm{id}},\qquad \alpha=2Q_t\in\mathbb{C}^\times,\qquad \tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{\alpha},\ }
+\boxed{\ \tilde Q=\alpha\,\tilde Q_{\mathrm{id}}=(2Q_t)\,\tilde Q_{\mathrm{id}},\qquad \alpha=2Q_t\in\mathbb{C}^\times,\qquad \tilde Q_{\mathrm{id}}=\frac{\tilde Q}{\alpha},\ }
 $$
 
-so that $(\alpha,\tilde\Pi_{\mathrm{id}})\mapsto\alpha\tilde\Pi_{\mathrm{id}}$ is a bijection $\mathbb{C}^\times\times\{\text{non-trivial idempotents}\}\to\Sigma_{01}$, not merely a parametrisation.
+so that $(\alpha,\tilde Q_{\mathrm{id}})\mapsto\alpha\tilde Q_{\mathrm{id}}$ is a bijection $\mathbb{C}^\times\times\{\text{non-trivial idempotents}\}\to\Sigma_{01}$, not merely a parametrisation.
 
-**Remark (coefficient against potency).** The reciprocal $\alpha^{-1}=1/(2Q_t)$ is the *potency*, the scalar at which $\tilde Q$ equals its own idempotent; it is not the coefficient. The coefficient of the shape is $\alpha=2Q_t$, and it is the one written $\alpha$ throughout this article. Both are read off the element, and neither is free.
+**Remark (coefficient against rescaling scalar).** The reciprocal $\alpha^{-1}=1/(2Q_t)$ is the **rescaling scalar**, the scalar at which $\tilde Q$ equals its own idempotent; it is not the coefficient. The coefficient of the shape is $\alpha=2Q_t$, and it is the one written $\alpha$ throughout this article. Both are read off the element, and neither is free.
 
 ## Geometry
 
@@ -87,10 +91,10 @@ so that $(\alpha,\tilde\Pi_{\mathrm{id}})\mapsto\alpha\tilde\Pi_{\mathrm{id}}$ i
 **The general parametrisation.** The map
 
 $$
-\mathbb{C}^\times\times\{\text{non-trivial idempotents}\}\longrightarrow\Sigma_{01},\qquad (\alpha,\tilde\Pi_{\mathrm{id}})\mapsto \alpha\,\tilde\Pi_{\mathrm{id}}
+\mathbb{C}^\times\times\{\text{non-trivial idempotents}\}\longrightarrow\Sigma_{01},\qquad (\alpha,\tilde Q_{\mathrm{id}})\mapsto \alpha\,\tilde Q_{\mathrm{id}}
 $$
 
-is a bijection. The non-trivial idempotents are $\tilde\Pi_{\mathrm{id}}=(e_t+\tilde{Ζ})/2$ with $\tilde{Ζ}^2=e_t$ and $\tilde{Ζ}\neq\pm e_t$; writing $\tilde{Ζ}=\zeta\vec e$ for $\zeta\in\mathbb{C}^3$, the root equation is
+is a bijection. The non-trivial idempotents are $\tilde Q_{\mathrm{id}}=(e_t+\tilde{Ζ})/2$ with $\tilde{Ζ}^2=e_t$ and $\tilde{Ζ}\neq\pm e_t$; writing $\tilde{Ζ}=\zeta\vec e$ for $\zeta\in\mathbb{C}^3$, the root equation is
 
 $$
 \zeta_x^2+\zeta_y^2+\zeta_z^2=1,
@@ -113,7 +117,7 @@ $$
 and the idempotent is
 
 $$
-\tilde\Pi_{\mathrm{id}}=\tfrac12\bigl(e_t+\vec w\bigr),
+\tilde Q_{\mathrm{id}}=\tfrac12\bigl(e_t+\vec w\bigr),
 $$
 
 the halving map applied to the root of $+1$. The coefficient is the scalar part doubled, $\alpha=2Q_t$, and it is unique.
@@ -124,7 +128,7 @@ $$
 \boxed{\ \tilde Q=Q_t\bigl(e_t+i\vec u\bigr)=\frac{\alpha}{2}\bigl(e_t+i\vec u\bigr),\qquad \alpha=2Q_t\in\mathbb{C}^\times,\quad \vec u\in S^2.\ }
 $$
 
-These are the Hermitian idempotents rescaled: the idempotent $\tfrac12(e_t+i\vec u)$ is the member $\tilde\Pi_{\mathrm{id},+}$ of the standard pair of the imaginary root $\vec{Ζ}=i\vec u$ of *The Square Roots of One and the Idempotents of the Biquaternion Algebra*. The unit quaternions act on $\vec u$ through $SO(3)$, so the family is a single orbit up to the coefficient. Two real parameters from $Q_t$ and two from the axis $\vec u$, hence **real dimension $4$**: a codimension-two subset of the stratum. When $Q_t\in\mathbb{R}^\times$, the family lies in the Hermitian subspace $\mathbb{B}_{\Psi}=q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$; for general $Q_t\in\mathbb{C}^\times$ the scalar part is complex and the vector part is $iQ_t\vec u$, so it need not lie in $\mathbb{B}_{\Psi}$.
+These are the Hermitian idempotents rescaled: the idempotent $\tfrac12(e_t+i\vec u)$ is the member $\tilde\Pi_{\mathrm{id},++}$ of the standard pair of the imaginary root $\vec{Ζ}=i\vec u$ of *The Square Roots of One and the Idempotents of the Biquaternion Algebra*. The unit quaternions act on $\vec u$ through $SO(3)$, so the family is a single orbit up to the coefficient. Two real parameters from $Q_t$ and two from the axis $\vec u$, hence **real dimension $4$**: a codimension-two subset of the stratum. When $Q_t\in\mathbb{R}^\times$, the family lies in the Hermitian subspace $\mathbb{B}_{\Psi}=q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$; for general $Q_t\in\mathbb{C}^\times$ the scalar part is complex and the vector part is $iQ_t\vec u$, so it need not lie in $\mathbb{B}_{\Psi}$.
 
 **The non-Hermitian family.** Write the root as $\vec w=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$. Then
 
@@ -150,12 +154,12 @@ Two real parameters from the coefficient, three from $\vec\zeta$ and one from $\
 
 ## The Elements
 
-Let $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}\in\Sigma_{01}$, with $\alpha=2Q_t\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent.
+Let $\tilde Q=\alpha\tilde Q_{\mathrm{id}}\in\Sigma_{01}$, with $\alpha=2Q_t\neq0$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent.
 
 **Spectrum and minimal polynomial.** The spectrum is $\{\alpha,0\}$, with distinct roots, and the minimal polynomial is $X(X-\alpha)$. The element is semisimple: its two spectral idempotents are
 
 $$
-e_+=\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad e_-=e_t-\tilde\Pi_{\mathrm{id}},
+e_+=\tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad e_-=e_t-\tilde Q_{\mathrm{id}},
 $$
 
 with $\tilde Qe_+=\alpha\,e_+$, $\tilde Qe_-=0$, $e_+^2=e_+$, $e_-^2=e_-$, $e_+e_-=0$, $e_++e_-=e_t$.
@@ -173,39 +177,39 @@ The decomposition is a two-term writing with one coefficient zero, not a one-ter
 
 **The spectral decomposition.** The eigenvalues are $\lambda_+=\alpha=2Q_t$ and $\lambda_-=0$, distinct, and
 $$
-\tilde Q=\alpha\,e_++0\cdot e_-,\qquad e_+=\tilde\Pi_{\mathrm{id}},\quad e_-=\tilde\Pi_{\mathrm{id}}'.
+\tilde Q=\alpha\,e_++0\cdot e_-,\qquad e_+=\tilde Q_{\mathrm{id}},\quad e_-=\tilde Q_{\mathrm{id}}'.
 $$
 The writing has two terms with one coefficient vanishing: it is not the one-term writing $\alpha\,e_+$, because $e_-$ is present and non-trivial. It is unique. An eigenbasis exists, since $B^2\neq0$; the construction in full generality is in *The Eigenbasis of a Radial Biquaternion*, §*The Eigenbasis*, and its specialisation to $\Sigma_{11}$ is in *The Regular Radial Stratum: Apotent Elements*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners*.
 
-**Powers.** For $n\geq1$, $\tilde Q^n=\alpha^n e_+$, and the polynomial calculus reads $f(\tilde Q)=f(\alpha)e_++f(0)e_-=f(\alpha)\tilde\Pi_{\mathrm{id}}+f(0)\tilde\Pi_{\mathrm{id}}'$. There is no inverse, since $\langle\tilde Q\rangle_{\natural}=0$; the image of the eigenvalue map on the stratum is the set of pairs $(\alpha,0)$ with $\alpha\neq0$, so it is not surjective onto $\mathbb{C}^\times\times\mathbb{C}^\times$.
+**Powers.** For $n\geq1$, $\tilde Q^n=\alpha^n e_+$, and the polynomial calculus reads $f(\tilde Q)=f(\alpha)e_++f(0)e_-=f(\alpha)\tilde Q_{\mathrm{id}}+f(0)\tilde Q_{\mathrm{id}}'$. There is no inverse, since $\langle\tilde Q\rangle_{\natural}=0$; the image of the eigenvalue map on the stratum is the set of pairs $(\alpha,0)$ with $\alpha\neq0$, so it is not surjective onto $\mathbb{C}^\times\times\mathbb{C}^\times$.
 
 **Centraliser.** The centraliser is the plane
 
 $$
-\mathbb{C}[\tilde Q]=\mathbb{C}[\tilde\Pi_{\mathrm{id}}]=\{a\tilde\Pi_{\mathrm{id}}+b\tilde\Pi_{\mathrm{id}}'\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}\oplus\mathbb{C},
+\mathbb{C}[\tilde Q]=\mathbb{C}[\tilde Q_{\mathrm{id}}]=\{a\tilde Q_{\mathrm{id}}+b\tilde Q_{\mathrm{id}}'\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}\oplus\mathbb{C},
 $$
 
-with $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$. Its idempotents are exactly $0$, $e_t$, $\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}'$: an element $a e_t+b\tilde\Pi_{\mathrm{id}}$ is idempotent when $a^2=a$ and $2ab+b^2=b$, which gives $(a,b)=(0,0)$, $(1,0)$, $(0,1)$ or $(1,-1)$.
+with $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$. Its idempotents are exactly $0$, $e_t$, $\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}'$: an element $a e_t+b\tilde Q_{\mathrm{id}}$ is idempotent when $a^2=a$ and $2ab+b^2=b$, which gives $(a,b)=(0,0)$, $(1,0)$, $(0,1)$ or $(1,-1)$.
 
-**Annihilators.** Let $A(\tilde Q)=\ker L_{\tilde Q}$ and $B(\tilde Q)=\ker R_{\tilde Q}$ be the left and right annihilators. Since $\tilde Q\tilde X=\alpha\,\tilde\Pi_{\mathrm{id}}\tilde X$, the left annihilator is
+**Annihilators.** Let $A(\tilde Q)=\ker L_{\tilde Q}$ and $B(\tilde Q)=\ker R_{\tilde Q}$ be the left and right annihilators. Since $\tilde Q\tilde X=\alpha\,\tilde Q_{\mathrm{id}}\tilde X$, the left annihilator is
 
 $$
-A(\tilde Q)=\{\tilde X:\tilde\Pi_{\mathrm{id}}\tilde X=0\}=\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-},
+A(\tilde Q)=\{\tilde X:\tilde Q_{\mathrm{id}}\tilde X=0\}=\mathbb{B}_{-+}\oplus\mathbb{B}_{--},
 $$
 
 and the right annihilator is
 
 $$
-B(\tilde Q)=\{\tilde X:\tilde X\tilde\Pi_{\mathrm{id}}=0\}=\mathbb{B}_{\mathrm{id},-}\oplus\mathbb{B}_{\mathrm{nil},+},
+B(\tilde Q)=\{\tilde X:\tilde X\tilde Q_{\mathrm{id}}=0\}=\mathbb{B}_{--}\oplus\mathbb{B}_{+-},
 $$
 
-where the corners are taken relative to $(\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}')$. Each is a complex plane, and they meet in
+where the corners are taken relative to $(\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}')$. Each is a complex plane, and they meet in
 
 $$
-A(\tilde Q)\cap B(\tilde Q)=\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id}}',
+A(\tilde Q)\cap B(\tilde Q)=\mathbb{B}_{--}=\mathbb{C}\tilde Q_{\mathrm{id}}',
 $$
 
-the line of the **kernel projector** $e_-=\tilde\Pi_{\mathrm{id}}'$, which is the eigenspace of the eigenvalue $0$ and satisfies $e_-\tilde Q=\tilde Qe_-=0$. The line of $\tilde Q$ lies in neither annihilator, since $\tilde Q^2=\alpha\tilde Q\neq0$. In this stratum the annihilators are built from the Peirce lines of the spectral decomposition; in $\Sigma_{00}$ they are the two planes through $\tilde Q$ itself.
+the line of the **kernel projector** $e_-=\tilde Q_{\mathrm{id}}'$, which is the eigenspace of the eigenvalue $0$ and satisfies $e_-\tilde Q=\tilde Qe_-=0$. The line of $\tilde Q$ lies in neither annihilator, since $\tilde Q^2=\alpha\tilde Q\neq0$. In this stratum the annihilators are built from the Peirce lines of the spectral decomposition; in $\Sigma_{00}$ they are the two planes through $\tilde Q$ itself.
 
 **Conjugation.** From $\tilde X\tilde Q=0\iff\tilde Q^{\natural}\tilde X^{\natural}=0$,
 
@@ -213,21 +217,21 @@ $$
 A(\tilde Q)^{\natural}=B(\tilde Q^{\natural}).
 $$
 
-When $\tilde Q^{\natural}$ is proportional to $\tilde Q$ — in particular when $\tilde\Pi_{\mathrm{id}}$ is Hermitian, so that $\tilde Q^{\natural}=\bar \alpha\,\tilde\Pi_{\mathrm{id}}$ — the conjugation exchanges the two annihilators. For a non-Hermitian idempotent it exchanges the annihilator of $\tilde Q$ with that of a different element of the stratum.
+When $\tilde Q^{\natural}$ is proportional to $\tilde Q$ — in particular when $\tilde Q_{\mathrm{id}}$ is Hermitian, so that $\tilde Q^{\natural}=\bar \alpha\,\tilde Q_{\mathrm{id}}$ — the conjugation exchanges the two annihilators. For a non-Hermitian idempotent it exchanges the annihilator of $\tilde Q$ with that of a different element of the stratum.
 
-**One-sided multiplication.** Left multiplication is $L_{\tilde Q}=\alpha\,L_{\tilde\Pi_{\mathrm{id}}}$, and $L_{\tilde\Pi_{\mathrm{id}}}$ is a projection, $L_{\tilde\Pi_{\mathrm{id}}}^2=L_{\tilde\Pi_{\mathrm{id}}}$. Hence
+**One-sided multiplication.** Left multiplication is $L_{\tilde Q}=\alpha\,L_{\tilde Q_{\mathrm{id}}}$, and $L_{\tilde Q_{\mathrm{id}}}$ is a projection, $L_{\tilde Q_{\mathrm{id}}}^2=L_{\tilde Q_{\mathrm{id}}}$. Hence
 
 $$
 L_{\tilde Q}^2=\alpha\,L_{\tilde Q}=2Q_tL_{\tilde Q},\qquad R_{\tilde Q}^2=2Q_tR_{\tilde Q}.
 $$
 
-Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, and kernels the two annihilator planes. They are **not** square-zero, in contrast with $\Sigma_{00}$: the element is a zero divisor, but its multiplication is a projection up to scale, not a nilpotent operator.
+Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}\mathbb{B}$, and kernels the two annihilator planes. They are **not** square-zero, in contrast with $\Sigma_{00}$: the element is a zero divisor, but its multiplication is a projection up to scale, not a nilpotent operator.
 
 ## Peirce Data
 
 **The Peirce decomposition relative to $\tilde Q$ exists and is unique. It has two non-trivial idempotents and one vanishing coefficient: the $2\times2$ Peirce matrix of $\tilde Q$ on the two idempotents is $\operatorname{diag}(\alpha,0)$.**
 
-Let $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha=2Q_t\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent, and put $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$. The spectral idempotents are $e_+=\tilde\Pi_{\mathrm{id}}$ and $e_-=\tilde\Pi_{\mathrm{id}}'$. The four corners $\mathbb{B}_{st}=e_s\mathbb{B}e_t$ are one-dimensional lines, and the Peirce form is
+Let $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t\neq0$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent, and put $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$. The spectral idempotents are $e_+=\tilde Q_{\mathrm{id}}$ and $e_-=\tilde Q_{\mathrm{id}}'$. The four corners $\mathbb{B}_{st}=e_s\mathbb{B}e_t$ are one-dimensional lines, and the Peirce form is
 
 $$
 e_+\tilde Qe_+=\alpha\,e_+,\qquad
@@ -236,7 +240,7 @@ e_-\tilde Qe_+=0,\qquad
 e_-\tilde Qe_-=0.
 $$
 
-In the Peirce basis $(\tilde\Pi_{\mathrm{id}},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id}}')$, with the nilpotents normalised by $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id}}'$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id}}$, the $2\times2$ Peirce matrix on the two idempotents is
+In the Peirce basis $(\tilde Q_{\mathrm{id}},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde Q_{\mathrm{id}}')$, with the nilpotents normalised by $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde Q_{\mathrm{id}}'$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde Q_{\mathrm{id}}$, the $2\times2$ Peirce matrix on the two idempotents is
 
 $$
 \begin{pmatrix}\alpha&0\\0&0\end{pmatrix}.
@@ -244,26 +248,26 @@ $$
 
 The zero coefficient is the only trace of the norm degeneracy in the Peirce data. The idempotent $e_-$ is present and non-trivial, and the decomposition is genuinely two-term: the vanishing coefficient is a value, not a missing idempotent. Both mixed corners are non-zero, so both nilpotents exist.
 
-**The eigenbasis.** Since $B^2\neq0$, the root $\vec{Ζ}=-i\vec Q/B$ and the pair $(\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-})$ are defined, and the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ exists. The pair is the pair $\{\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}'\}$, with the labels fixed by the chosen square root; the construction in full generality is in *The Eigenbasis of a Radial Biquaternion*, §*The Eigenbasis*, and its specialisation to $\Sigma_{11}$ is in *The Regular Radial Stratum: Apotent Elements*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners*. With the branch $B=-iQ_t$ one has $\lambda_+=\alpha=2Q_t$, and the left action in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ has the diagonal values $(\alpha,\alpha,0,0)$. The other branch exchanges the labels and gives $(0,0,\alpha,\alpha)$. The zero eigenvalue is carried by the two basis vectors of the $\lambda_-$-eigenspace $\tilde\Pi_{\mathrm{id},-}\mathbb{B}$, namely $\vec\Pi_{\mathrm{nil},+}$ and $\tilde\Pi_{\mathrm{id},-}$; the spectral decomposition, by contrast, has one zero coefficient.
+**The eigenbasis.** Since $B^2\neq0$, the root $\vec{Ζ}=-i\vec Q/B$ and the pair $(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ are defined, and the eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ exists. The pair is the pair $\{\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}'\}$, with the labels fixed by the chosen square root; the construction in full generality is in *The Eigenbasis of a Radial Biquaternion*, §*The Eigenbasis*, and its specialisation to $\Sigma_{11}$ is in *The Regular Radial Stratum: Apotent Elements*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners*. With the branch $B=-iQ_t$ one has $\lambda_+=\alpha=2Q_t$, and the left action in the basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ has the diagonal values $(\alpha,\alpha,0,0)$. The other branch exchanges the labels and gives $(0,0,\alpha,\alpha)$. The zero eigenvalue is carried by the two basis vectors of the $\lambda_-$-eigenspace $\tilde\Pi_{\mathrm{id},--}\mathbb{B}$, namely $\vec\Pi_{\mathrm{nil},-+}$ and $\tilde\Pi_{\mathrm{id},--}$; the spectral decomposition, by contrast, has one zero coefficient.
 
 ### Peirce coordinates at a declared axis
 
 Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write the vector part as $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. Then the element is
 
 $$
-\tilde Q=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-},
+\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},++}+Q_{+-}\vec\Pi_{\mathrm{nil},+-}+Q_{-+}\vec\Pi_{\mathrm{nil},-+}+Q_{--}\tilde\Pi_{\mathrm{id},--},
 $$
 
 with the scalar part split evenly over the two diagonal slots and the vector part in the table of *The Peirce Coordinates of the Vector Part*:
 
 $$
-Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r},\qquad Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}.
+Q_{++}=Q_t-iq_{\mathrm r},\qquad Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{--}=Q_t+iq_{\mathrm r}.
 $$
 
-**The two conditions in the frame.** Inverting the table, $Q_t=(Q_{\mathrm{id},+}+Q_{\mathrm{id},-})/2$, $q_{\mathrm r}=i(Q_{\mathrm{id},+}-Q_{\mathrm{id},-})/2$, $q_{\mathrm r2}=(Q_{\mathrm{nil},+}-Q_{\mathrm{nil},-})/2$ and $q_{\mathrm r3}=i(Q_{\mathrm{nil},+}+Q_{\mathrm{nil},-})/2$, so the norm reads off the diagonal and mixed slots as
+**The two conditions in the frame.** Inverting the table, $Q_t=(Q_{++}+Q_{--})/2$, $q_{\mathrm r}=i(Q_{++}-Q_{--})/2$, $q_{\mathrm r2}=(Q_{+-}-Q_{-+})/2$ and $q_{\mathrm r3}=i(Q_{+-}+Q_{-+})/2$, so the norm reads off the diagonal and mixed slots as
 
 $$
-N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}-Q_{\mathrm{nil},+}Q_{\mathrm{nil},-},
+N=Q_{++}Q_{--}-Q_{+-}Q_{-+},
 $$
 
 and the stratum is
@@ -274,13 +278,13 @@ $$
 
 The three vector coordinates thus lie on the complex isotropic cone of $\mathbb{C}^3$ and not at its apex, and the scalar part is forced by $Q_t^2=-(q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2)\neq0$. The diagonal entries are $Q_t\mp iq_{\mathrm r}$, the mixed ones $q_{\mathrm r2}-iq_{\mathrm r3}$ and $-q_{\mathrm r2}-iq_{\mathrm r3}$; a stratum element is one whose transverse triple is isotropic and non-zero.
 
-**The corner it occupies.** In the Peirce frame of its own pair $(\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}')$ — the pair is *not* the declared frame above, whose idempotents are $\tfrac12(e_t\pm i\vec u_{\mathrm r})$; the two agree only for the Hermitian elements with $\vec w=\pm i\vec u_{\mathrm r}$ — the Peirce form is purely diagonal:
+**The corner it occupies.** In the Peirce frame of its own pair $(\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}')$ — the pair is *not* the declared frame above, whose idempotents are $\tfrac12(e_t\pm i\vec u_{\mathrm r})$; the two agree only for the Hermitian elements with $\vec w=\pm i\vec u_{\mathrm r}$ — the Peirce form is purely diagonal:
 
 $$
-\tilde\Pi_{\mathrm{id}}\tilde Q\tilde\Pi_{\mathrm{id}}=\alpha\tilde\Pi_{\mathrm{id}},\qquad
-\tilde\Pi_{\mathrm{id}}\tilde Q\tilde\Pi_{\mathrm{id}}'=0,\qquad
-\tilde\Pi_{\mathrm{id}}'\tilde Q\tilde\Pi_{\mathrm{id}}=0,\qquad
-\tilde\Pi_{\mathrm{id}}'\tilde Q\tilde\Pi_{\mathrm{id}}'=0.
+\tilde Q_{\mathrm{id}}\tilde Q\tilde Q_{\mathrm{id}}=\alpha\tilde Q_{\mathrm{id}},\qquad
+\tilde Q_{\mathrm{id}}\tilde Q\tilde Q_{\mathrm{id}}'=0,\qquad
+\tilde Q_{\mathrm{id}}'\tilde Q\tilde Q_{\mathrm{id}}=0,\qquad
+\tilde Q_{\mathrm{id}}'\tilde Q\tilde Q_{\mathrm{id}}'=0.
 $$
 
 A scaled idempotent lies wholly in the $++$ corner of its own pair, with the other three corners zero. The corner is the structural statement of semisimplicity: the element is its own spectral projection up to the coefficient.
@@ -291,9 +295,9 @@ A scaled idempotent lies wholly in the $++$ corner of its own pair, with the oth
 
 The two spinor spaces are
 $$
-S_+=\mathbb{B}e_+=\mathbb{C}e_+\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},
+S_+=\mathbb{B}e_+=\mathbb{C}e_+\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-},
 \qquad
-S_-=\mathbb{B}e_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}e_-,
+S_-=\mathbb{B}e_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}e_-,
 \qquad
 \mathbb{B}=S_+\oplus S_-,
 $$
@@ -303,14 +307,14 @@ each of complex dimension two. A **spinor of the first Peirce copy** is an eleme
 
 Write a general element in the eigenbasis as
 $$
-\tilde Q_2=Q_{2,11}e_++Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}e_-,
+\tilde Q_2=Q_{2,11}e_++Q_{2,12}\vec\Pi_{\mathrm{nil},-+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}e_-,
 \qquad Q_{2,ij}\in\mathbb{C}.
 $$
 A spinor of the first Peirce copy is
 $$
-\zeta_+=Q_{2,11}e_++Q_{2,21}\vec\Pi_{\mathrm{nil},+},
+\zeta_+=Q_{2,11}e_++Q_{2,21}\vec\Pi_{\mathrm{nil},+-},
 $$
-with coordinates $(Q_{2,11},Q_{2,21})$ in the basis $(e_+,\vec\Pi_{\mathrm{nil},+})$. Since $e_+\in\mathbb{B}_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, left multiplication by $\tilde Q=\alpha\,e_+$ gives
+with coordinates $(Q_{2,11},Q_{2,21})$ in the basis $(e_+,\vec\Pi_{\mathrm{nil},-+})$. Since $e_+\in\mathbb{B}_{++}$ and $\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+}$, left multiplication by $\tilde Q=\alpha\,e_+$ gives
 $$
 \tilde Q\zeta_+=\alpha\,Q_{2,11}e_+,
 \qquad
@@ -318,11 +322,11 @@ $$
 $$
 A spinor of the second Peirce copy is
 $$
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}e_-,
+\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}e_-,
 $$
-with coordinates $(Q_{2,12},Q_{2,22})$ in the basis $(\vec\Pi_{\mathrm{nil},-},e_-)$. Since $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ and $e_-\in\mathbb{B}_{\mathrm{id},-}$,
+with coordinates $(Q_{2,12},Q_{2,22})$ in the basis $(\vec\Pi_{\mathrm{nil},+-},e_-)$. Since $\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-}$ and $e_-\in\mathbb{B}_{--}$,
 $$
-\tilde Q\zeta_-=\alpha\,Q_{2,12}\vec\Pi_{\mathrm{nil},-},
+\tilde Q\zeta_-=\alpha\,Q_{2,12}\vec\Pi_{\mathrm{nil},-+},
 \qquad
 (Q_{2,12},Q_{2,22})\longmapsto(\alpha\,Q_{2,12},0).
 $$
@@ -344,7 +348,7 @@ because $e_+$ acts as the identity on the right of $S_+$ and $S_-e_+=0$. The Pei
 $$
 S_-=\ker R_{\tilde Q}=B(\tilde Q),
 $$
-while the left annihilator $A(\tilde Q)=\ker L_{\tilde Q}$ is the other plane, spanned by $\vec\Pi_{\mathrm{nil},+}$ and $e_-$, which is the $\lambda_-$-eigenspace of $L_{\tilde Q}$.
+while the left annihilator $A(\tilde Q)=\ker L_{\tilde Q}$ is the other plane, spanned by $\vec\Pi_{\mathrm{nil},-+}$ and $e_-$, which is the $\lambda_-$-eigenspace of $L_{\tilde Q}$.
 
 The spinor spaces and the eigenspaces of $L_{\tilde Q}$ are transverse: each spinor space contains one vector of each eigenspace, and each eigenspace contains one vector of each spinor space. A Peirce copy is therefore not an eigenspace of $L_{\tilde Q}$.
 
@@ -353,8 +357,8 @@ The spinor spaces and the eigenspaces of $L_{\tilde Q}$ are transverse: each spi
 Under the assignment
 $$
 e_+\mapsto E_{11},\qquad
-\vec\Pi_{\mathrm{nil},-}\mapsto E_{12},\qquad
-\vec\Pi_{\mathrm{nil},+}\mapsto E_{21},\qquad
+\vec\Pi_{\mathrm{nil},-+}\mapsto E_{12},\qquad
+\vec\Pi_{\mathrm{nil},+-}\mapsto E_{21},\qquad
 e_-\mapsto E_{22},
 $$
 a general element is represented by
@@ -385,22 +389,22 @@ $$
 
 and the product of two elements of the stratum can lie in $\Sigma_{01}$, can be $0$, and can be a non-zero element of $\Sigma_{00}$.
 
-*Witnesses.* Take the standard pair of a root, $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\tilde{Ζ})/2$, and the Peirce element of the mixed corner,
+*Witnesses.* Take the standard pair of a root, $\tilde\Pi_{\mathrm{id},++}=(e_t+\tilde{Ζ})/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t-\tilde{Ζ})/2$, and the Peirce element of the mixed corner,
 
 $$
-\tilde\Pi_{\mathrm{id},+}=\frac{e_t+i\vec e_z}{2},\qquad
-\tilde\Pi_{\mathrm{id},-}=\frac{e_t-i\vec e_z}{2},\qquad
+\tilde\Pi_{\mathrm{id},++}=\frac{e_t+i\vec e_z}{2},\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{e_t-i\vec e_z}{2},\qquad
 E_{12}=\frac{\vec e_x+i\vec e_y}{2},
 $$
 
-which satisfy $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $E_{12}^2=0$, and $\tilde\Pi_{\mathrm{id},+}E_{12}=E_{12}=E_{12}\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}E_{12}=0=E_{12}\tilde\Pi_{\mathrm{id},+}$. Then:
+which satisfy $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$, $E_{12}^2=0$, and $\tilde\Pi_{\mathrm{id},++}E_{12}=E_{12}=E_{12}\tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},--}E_{12}=0=E_{12}\tilde\Pi_{\mathrm{id},++}$. Then:
 
-- $\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+}\in\Sigma_{01}$: the product stays in the stratum.
-- $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$: the product is the origin.
-- with $\tilde\Pi_{\mathrm{id}}'=\tilde\Pi_{\mathrm{id},-}+bE_{12}$ for $b\neq0$, the element $\tilde\Pi_{\mathrm{id}}'$ is a non-trivial idempotent, hence lies in $\Sigma_{01}$, and
+- $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++}\in\Sigma_{01}$: the product stays in the stratum.
+- $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$: the product is the origin.
+- with $\tilde Q_{\mathrm{id}}'=\tilde\Pi_{\mathrm{id},--}+bE_{12}$ for $b\neq0$, the element $\tilde Q_{\mathrm{id}}'$ is a non-trivial idempotent, hence lies in $\Sigma_{01}$, and
 
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id}}'=bE_{12}=\frac{b}{2}(\vec e_x+i\vec e_y)
+\tilde\Pi_{\mathrm{id},++}\tilde Q_{\mathrm{id}}'=bE_{12}=\frac{b}{2}(\vec e_x+i\vec e_y)
 $$
 
 is a non-zero nilpotent of index two, hence lies in $\Sigma_{00}\setminus\{0\}$.
@@ -442,7 +446,7 @@ $$
 \Sigma_{01}\cap\mathbb{B}_{\Phi}=\bigl\{iq'_te_t+\vec q\ :\ (q'_t)^2=|\vec q|^2,\ q'_t\neq0\bigr\},
 $$
 
-the light cone of each slice with its apex removed: real dimension $3$, two sheets, and on it $B^2=-q_t^2\neq0$ in $\Psi$ and $B^2=|\vec q|^2=(q'_t)^2\neq0$ in $\Phi$. These are the **lightlike elements**; the coefficient is $\alpha=2Q_t$, equal to $2q_t$ on the Hermitian slice and to $2iq'_t$ on the anti-Hermitian one, which is why the Hermitian idempotents $\tfrac12(e_t+i\vec u)$ lie in $\mathbb{B}_{\Psi}$ while $\mathbb{B}_{\Phi}$ contains no non-zero idempotent: an anti-Hermitian idempotent would have $2p\vec\Pi=\vec\Pi$ with $p$ imaginary, which forces $\vec\Pi=0$ and then $p\in\{0,1\}$, both real. The contrast with $\Sigma_{00}$ is total: the nilpotent stratum meets every real slice in the origin alone, while the scaled idempotents meet the two indefinite slices in whole cones.
+the light cone of each slice with its apex removed: real dimension $3$, two sheets, and on it $B^2=-q_t^2\neq0$ in $\Psi$ and $B^2=|\vec q|^2=(q'_t)^2\neq0$ in $\Phi$. These are the **lightlike elements**; the coefficient is $\alpha=2Q_t$, equal to $2q_t$ on the Hermitian slice and to $2iq'_t$ on the anti-Hermitian one, which is why the Hermitian idempotents $\tfrac12(e_t+i\vec u)$ lie in $\mathbb{B}_{\Psi}$ while $\mathbb{B}_{\Phi}$ contains no non-zero idempotent: an anti-Hermitian idempotent would have $2p\vec Q=\vec Q$ with $p$ imaginary, which forces $\vec Q=0$ and then $p\in\{0,1\}$, both real. The contrast with $\Sigma_{00}$ is total: the nilpotent stratum meets every real slice in the origin alone, while the scaled idempotents meet the two indefinite slices in whole cones.
 
 **Independence witness.** Every element of the stratum is **Non-Regular ($N=0$)** and **non-invertible**, with **distinct eigenvalues**: $\langle\tilde Q\rangle_{\natural}=0$, so it is a zero divisor of the plain product, while $B^2=-Q_t^2\neq0$, so its two eigenvalues $0$ and $2Q_t$ are separated. The standard example is
 
@@ -450,11 +454,11 @@ $$
 \tilde Q=e_t+i\vec e_x,\qquad N=0,\qquad B^2=-1,\qquad \tilde Q^2=2\tilde Q,
 $$
 
-with spectral idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_x)/2$, spectrum $\{2,0\}$ and Peirce form $2\tilde\Pi_{\mathrm{id},+} + 0\cdot\tilde\Pi_{\mathrm{id},-}$ relative to $\tilde Q$. This is the element that prevents the null cone from being identified with the non-radial cone.
+with spectral idempotents $\tilde\Pi_{\mathrm{id},++}=(e_t+ i\vec e_x)/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t- i\vec e_x)/2$, spectrum $\{2,0\}$ and Peirce form $2\tilde\Pi_{\mathrm{id},++} + 0\cdot\tilde\Pi_{\mathrm{id},--}$ relative to $\tilde Q$. This is the element that prevents the null cone from being identified with the non-radial cone.
 
 ## Position
 
-Stratum $01$ is the **scaled idempotent stratum** of the null cone: the elements $\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent. It is the stratum on which the norm vanishes while the spectrum stays separated. Every element of it is a zero divisor, non-invertible and in the null cone; the membership and the status table are *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+Stratum $01$ is the **scaled idempotent stratum** of the null cone: the elements $\alpha\tilde Q_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent. It is the stratum on which the norm vanishes while the spectrum stays separated. Every element of it is a zero divisor, non-invertible and in the null cone; the membership and the status table are *Introduction to the Four Strata of Regularity and Radiality*.
 
 ## Consequences
 
@@ -475,10 +479,10 @@ with equality exactly when the element is normal: $\tilde Q\tilde Q^*=\tilde Q^*
 **The exponential in closed form.** Since $\tilde Q^2=2Q_t\tilde Q$, the powers collapse, $\tilde Q^k=(2Q_t)^{k-1}\tilde Q$ for $k\ge1$, and the series sums in closed form:
 
 $$
-\boxed{\ e^{\theta\tilde Q}=e_t+\bigl(e^{\theta\alpha}-1\bigr)\tilde\Pi_{\mathrm{id}},\qquad \alpha=2Q_t.\ }
+\boxed{\ e^{\theta\tilde Q}=e_t+\bigl(e^{\theta\alpha}-1\bigr)\tilde Q_{\mathrm{id}},\qquad \alpha=2Q_t.\ }
 $$
 
-This is the specialisation of the Fourier-kernel identity above to $B^2=-Q_t^2$, with $\cos(B\theta)=\cosh(Q_t\theta)$ and $e^{\theta Q_t}$ combining into the single exponential $e^{2\theta Q_t}$. Every exponential is a unit, so the flow leaves the stratum at once: on it $N=e^{\theta\alpha}$, never zero, and $B^2=-(e^{\theta\alpha}-1)^2/4$, zero exactly at $e^{\theta\alpha}=1$. Away from those points the trajectory lies in $\Sigma_{11}$, leaving the scalar line $\mathbb{C}e_t$ of $\Sigma_{10}$ and approaching the complex line $\mathbb{C}\tilde\Pi_{\mathrm{id}}$ of the stratum as $\Re\theta\to\infty$ without ever meeting it. The generator is a zero divisor; its one-parameter group is a curve of units. The exponential carries $\Sigma_{01}$ into $\Sigma_{11}$, and no exponential lands in $\Sigma_{01}$: the inclusion is one-way, and the zero eigenvalue of the generator is what forbids the return.
+This is the specialisation of the Fourier-kernel identity above to $B^2=-Q_t^2$, with $\cos(B\theta)=\cosh(Q_t\theta)$ and $e^{\theta Q_t}$ combining into the single exponential $e^{2\theta Q_t}$. Every exponential is a unit, so the flow leaves the stratum at once: on it $N=e^{\theta\alpha}$, never zero, and $B^2=-(e^{\theta\alpha}-1)^2/4$, zero exactly at $e^{\theta\alpha}=1$. Away from those points the trajectory lies in $\Sigma_{11}$, leaving the scalar line $\mathbb{C}e_t$ of $\Sigma_{10}$ and approaching the complex line $\mathbb{C}\tilde Q_{\mathrm{id}}$ of the stratum as $\Re\theta\to\infty$ without ever meeting it. The generator is a zero divisor; its one-parameter group is a curve of units. The exponential carries $\Sigma_{01}$ into $\Sigma_{11}$, and no exponential lands in $\Sigma_{01}$: the inclusion is one-way, and the zero eigenvalue of the generator is what forbids the return.
 
 **Polar decomposition.** The modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$, so the modulus–unit polar decomposition of *The Complete Polar Decomposition of a Regular Biquaternion* has no value on the stratum. The failure is caused by the norm, not by the spectrum.
 
@@ -491,28 +495,28 @@ This is the specialisation of the Fourier-kernel identity above to $B^2=-Q_t^2$,
 **The two idempotents and the root.**
 
 $$
-\boxed{\ e_+=\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac12 e_t+\frac{Q_x}{2Q_t}\vec e_x+\frac{Q_y}{2Q_t}\vec e_y+\frac{Q_z}{2Q_t}\vec e_z\ }
+\boxed{\ e_+=\tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac12 e_t+\frac{Q_x}{2Q_t}\vec e_x+\frac{Q_y}{2Q_t}\vec e_y+\frac{Q_z}{2Q_t}\vec e_z\ }
 $$
 
 $$
-\boxed{\ e_-=\tilde\Pi_{\mathrm{id}}'=e_t-\frac{\tilde Q}{2Q_t}=\frac12 e_t-\frac{Q_x}{2Q_t}\vec e_x-\frac{Q_y}{2Q_t}\vec e_y-\frac{Q_z}{2Q_t}\vec e_z\ }
+\boxed{\ e_-=\tilde Q_{\mathrm{id}}'=e_t-\frac{\tilde Q}{2Q_t}=\frac12 e_t-\frac{Q_x}{2Q_t}\vec e_x-\frac{Q_y}{2Q_t}\vec e_y-\frac{Q_z}{2Q_t}\vec e_z\ }
 $$
 
 $$
-\boxed{\ \vec{Ζ}=2\tilde\Pi_{\mathrm{id}}-e_t=\frac{\vec Q}{Q_t}=\frac{Q_x}{Q_t}\vec e_x+\frac{Q_y}{Q_t}\vec e_y+\frac{Q_z}{Q_t}\vec e_z,\qquad \vec{Ζ}^2=e_t\ }
+\boxed{\ \vec{Ζ}=2\tilde Q_{\mathrm{id}}-e_t=\frac{\vec Q}{Q_t}=\frac{Q_x}{Q_t}\vec e_x+\frac{Q_y}{Q_t}\vec e_y+\frac{Q_z}{Q_t}\vec e_z,\qquad \vec{Ζ}^2=e_t\ }
 $$
 
 **The two nilpotents.** They are the closed form of *The Eigenbasis of a Radial Biquaternion*, §*The Transverse-Vector Construction*, read with $B=-iQ_t$, the branch that puts $\lambda_+=2Q_t$; the other branch exchanges the two labels. With $\vec w=\vec e_x+\vec e_y+\vec e_z$ and $\Sigma=Q_x+Q_y+Q_z$,
 
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil},+}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}},\qquad B=-iQ_t\ }
+\boxed{\ \vec\Pi_{\mathrm{nil},+-}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q+\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}},\qquad B=-iQ_t\ }
 $$
 
 $$
-\boxed{\ \vec\Pi_{\mathrm{nil},-}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}},\qquad B=-iQ_t\ }
+\boxed{\ \vec\Pi_{\mathrm{nil},-+}=\frac{B\,\vec w-\dfrac{\Sigma}{B}\,\vec Q-\dfrac{i}{2}\,[\vec Q,\vec w]}{2\sqrt{\Sigma^2-3B^2}},\qquad B=-iQ_t\ }
 $$
 
-with the normalisation $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=e_-$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=e_+$ for one fixed branch of the square root; on the exceptional cone the axis charts replace the symmetric formula.
+with the normalisation $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=e_-$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=e_+$ for one fixed branch of the square root; on the exceptional cone the axis charts replace the symmetric formula.
 
 **The two eigenvalues.**
 
@@ -526,14 +530,14 @@ $$
 
 The other branch, $B=+iQ_t$, gives $\lambda_+=0$ and $\lambda_-=2Q_t$ and exchanges the two labels; the unordered spectrum is unchanged.
 
-**The element.** In the eigenbasis $(e_+,\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},e_-)$,
+**The element.** In the eigenbasis $(e_+,\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},e_-)$,
 
 $$
-\boxed{\ \tilde Q=2Q_t\,e_++0\cdot\vec\Pi_{\mathrm{nil},-}+0\cdot\vec\Pi_{\mathrm{nil},+}+0\cdot e_-\ }
+\boxed{\ \tilde Q=2Q_t\,e_++0\cdot\vec\Pi_{\mathrm{nil},-+}+0\cdot\vec\Pi_{\mathrm{nil},+-}+0\cdot e_-\ }
 $$
 
 $$
-\boxed{\ \tilde Q=2Q_t\,e_++0\cdot e_-=2Q_t\,\tilde\Pi_{\mathrm{id}}\ }
+\boxed{\ \tilde Q=2Q_t\,e_++0\cdot e_-=2Q_t\,\tilde Q_{\mathrm{id}}\ }
 $$
 
 In this basis $L_{\tilde Q}$ has the values $(2Q_t,2Q_t,0,0)$ and $R_{\tilde Q}$ the values $(2Q_t,0,2Q_t,0)$. In the fixed basis,
@@ -583,9 +587,9 @@ $$
 The parameters are one non-zero real number $q_t$ and two real coordinates on $S^2$: the intersection has real dimension $3$. It has two components, $q_t>0$ and $q_t<0$. Its invariants are $B^2=-q_t^2\neq0$ and $N=0$. The normal form is
 
 $$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2q_t\in\mathbb{R}^{\times},\qquad
-\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u),$$
-with $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2q_t,0\}$, the minimal polynomial is $X(X-2q_t)$, and $B^2=-q_t^2$.
+\tilde Q=c\,\tilde Q_{\mathrm{id}},\qquad c=2q_t\in\mathbb{R}^{\times},\qquad
+\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u),$$
+with $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ Hermitian. The spectrum is $\{2q_t,0\}$, the minimal polynomial is $X(X-2q_t)$, and $B^2=-q_t^2$.
 
 Multiplication by $i$ sends $q_t(e_t+i\vec u)$ to $q_t(ie_t-\vec u)=q'_t(ie_t+\vec u')$ with $q'_t=q_t$ and $\vec u'=-\vec u$, an element of the anti-Hermitian family below.
 
@@ -607,11 +611,11 @@ $$
 Again there are three real parameters and two components. The invariants are $B^2=q'_t{}^2\neq0$ and $N=0$. The normal form is
 
 $$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2iq'_t\in i\mathbb{R}^{\times},\qquad
-\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec u),
+\tilde Q=c\,\tilde Q_{\mathrm{id}},\qquad c=2iq'_t\in i\mathbb{R}^{\times},\qquad
+\tilde Q_{\mathrm{id}}=\tfrac12(e_t-i\vec u),
 $$
 
-with $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2iq'_t,0\}$, the minimal polynomial is $X(X-2iq'_t)$, and $B^2=q'_t{}^2$.
+with $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ Hermitian. The spectrum is $\{2iq'_t,0\}$, the minimal polynomial is $X(X-2iq'_t)$, and $B^2=q'_t{}^2$.
 
 ## The Centre Subspace and the Vector Subspace
 
@@ -723,7 +727,7 @@ w_z&-w_y&w_x&1
 \qquad M^2=2M,
 $$
 
-so that $M/2=L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id}})$ and $\mathrm I_4-M/2$ are complementary projectors in the algebra generated by $L_{\mathrm{axf}}(\tilde Q)$.
+so that $M/2=L_{\mathrm{axf}}(\tilde Q_{\mathrm{id}})$ and $\mathrm I_4-M/2$ are complementary projectors in the algebra generated by $L_{\mathrm{axf}}(\tilde Q)$.
 
 ### The $M_2(\mathbb{C})$ Pauli Representation
 
@@ -915,8 +919,8 @@ The anti-quaternion subspace contains no point of $\Sigma_{01}$.
 | question | answer |
 |---|---|
 | definition | $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ |
-| descriptions | $\mathcal{N}\setminus\mathcal S$; $Q_t\neq0$ on $\mathcal{N}$; $\tilde Q^2=2Q_t\tilde Q$; $\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; spectrum $\{\alpha,0\}$ |
-| normal form | $\tilde Q=Q_t(e_t+\vec w)$ with $Q_t\in\mathbb{C}^\times$ and $\vec w^2=e_t$; $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec w)$ |
+| descriptions | $\mathcal{N}\setminus\mathcal S$, i.e. non-regular and radial; scaled idempotent; $Q_t\neq0$ on $\mathcal{N}$; $\tilde Q^2=2Q_t\tilde Q$; $\alpha\tilde Q_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent; spectrum $\{\alpha,0\}$ |
+| normal form | $\tilde Q=Q_t(e_t+\vec w)$ with $Q_t\in\mathbb{C}^\times$ and $\vec w^2=e_t$; $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+\vec w)$ |
 | scalar part | $Q_t=\alpha/2\neq0$; the coefficient is $\alpha=2Q_t$, unique |
 | vector square | $B^2=-Q_t^2=-\alpha^2/4\neq0$ |
 | families | Hermitian $Q_t(e_t+i\vec u)$, $\vec u\in S^2$: real dimension $4$, inside $\mathbb{B}_{\Psi}$; non-Hermitian $\tfrac{\alpha}{2}(e_t+\vec\zeta+i\vec\zeta')$ with $\lvert\vec\zeta'\rvert^2=\lvert\vec\zeta\rvert^2+1$ and $\vec\zeta\perp\vec\zeta'$: real dimension $6$ |
@@ -925,11 +929,11 @@ The anti-quaternion subspace contains no point of $\Sigma_{01}$.
 | geometry | Zariski-open and dense in $\mathcal{N}$; complex cone of complex dimension $3$ and real dimension $6$; smooth, connected; apex removed |
 | elements | semisimple zero divisors; minimal polynomial $X(X-\alpha)$ |
 | Peirce decomposition | exists, unique, diagonal on $(e_+,e_-)$; the element occupies the $++$ corner of its own pair |
-| Peirce coordinates | $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}-Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}$ |
+| Peirce coordinates | $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{--}=Q_t+iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{++}Q_{--}-Q_{+-}Q_{-+}$ |
 | eigenbasis | normalised Peirce basis; unique with the normalisation fixed |
 | spinors | $S_\pm=\mathbb{B}e_\pm$, Peirce carriers (minimal left ideals here); $L_{\tilde Q}=\operatorname{diag}(\alpha,0)$ on each, $R_{\tilde Q}=\alpha$ on $S_+$ and $0$ on $S_-$ |
-| centraliser | $\mathbb{C}[\tilde\Pi_{\mathrm{id}}]\cong\mathbb{C}\oplus\mathbb{C}$, with the four idempotents $0,e_t,\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}'$ |
-| annihilators | two distinct planes meeting in $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$, the kernel projector; $\tilde Q$ lies in neither |
+| centraliser | $\mathbb{C}[\tilde Q_{\mathrm{id}}]\cong\mathbb{C}\oplus\mathbb{C}$, with the four idempotents $0,e_t,\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}'$ |
+| annihilators | two distinct planes meeting in $\mathbb{C}\tilde Q_{\mathrm{id}}'$, the kernel projector; $\tilde Q$ lies in neither |
 | multiplication | $\Sigma_{01}\cdot\Sigma_{01}\subseteq\mathcal{N}$, with $\Sigma_{01}$, $0$ and $\Sigma_{00}\setminus\{0\}$ all attained |
 | relation to the cones | $\Sigma_{01}=\mathcal{N}\setminus\mathcal S$; disjoint from $\mathcal S$; gradients independent on the stratum; intersection and tangency only on $\Sigma_{00}$ |
 | place in the arrangement | the zero-divisor stratum: non-invertibility with full Radiality |
@@ -939,11 +943,11 @@ The stratum is the scaled idempotent stratum. It is the set of non-zero scalar m
 **In one line.**
 
 $$
-\boxed{\ \Sigma_{01}=\{\alpha\tilde\Pi_{\mathrm{id}}:\ \alpha\in\mathbb{C}^\times,\ \tilde\Pi_{\mathrm{id}}\ \text{non-trivial}\}=\{Q_t(e_t+\vec w):\ Q_t\in\mathbb{C}^\times,\ \vec w^2=e_t\}\ }
+\boxed{\ \Sigma_{01}=\{\alpha\tilde Q_{\mathrm{id}}:\ \alpha\in\mathbb{C}^\times,\ \tilde Q_{\mathrm{id}}\ \text{non-trivial}\}=\{Q_t(e_t+\vec w):\ Q_t\in\mathbb{C}^\times,\ \vec w^2=e_t\}\ }
 $$
 
 $$
-\boxed{\ \Sigma_{01}=\{N=0,\ B^2\neq0\},\qquad \alpha=2Q_t,\qquad \tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec w)\ }
+\boxed{\ \Sigma_{01}=\{N=0,\ B^2\neq0\},\qquad \alpha=2Q_t,\qquad \tilde Q_{\mathrm{id}}=\tfrac12(e_t+\vec w)\ }
 $$
 
 A scaled idempotent has scalar part $Q_t=\alpha/2\neq0$, vector square $B^2=-Q_t^2$, norm $0$, spectrum $\{\alpha,0\}$ distinct, minimal polynomial $X(X-\alpha)$ squarefree. It is Non-Regular Radial, semisimple, a zero divisor and non-invertible, and it lies wholly in the $++$ corner of its own Peirce pair. Its two families are the Hermitian $Q_t(e_t+i\vec u)$ and the generic $\tfrac{\alpha}{2}(e_t+\vec\zeta+i\vec\zeta')$ with $|\vec\zeta'|^2=|\vec\zeta|^2+1$ and $\vec\zeta\perp\vec\zeta'$. It is the **non-pure stratum** of the null cone, complementary to the nilpotents, which are the pure stratum.
@@ -958,14 +962,14 @@ A scaled idempotent has scalar part $Q_t=\alpha/2\neq0$, vector square $B^2=-Q_t
 | $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\mathcal{N}_{\mathrm{np}}=\Sigma_{01}$ | the non-pure stratum of the null cone |
 | $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | the vector subspace, the quaternion subspace, the Hermitian and anti-Hermitian subspaces |
-| $\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$ | a non-trivial idempotent and its complement |
-| $\vec{Ζ}=2\tilde\Pi_{\mathrm{id}}-e_t$ | the pure root of $+1$ attached to the idempotent, $\vec{Ζ}^2=e_t$ |
+| $\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$ | a non-trivial idempotent and its complement |
+| $\vec{Ζ}=2\tilde Q_{\mathrm{id}}-e_t$ | the pure root of $+1$ attached to the idempotent, $\vec{Ζ}^2=e_t$ |
 | $\vec w=\vec{Ζ}=\vec Q/Q_t$ | the root in the normal form $\tilde Q=Q_t(e_t+\vec w)$, with $\vec w\cdot\vec w=-1$ |
 | $\vec\zeta,\vec\zeta'$ | the real and imaginary parts of the root, $\vec w=\vec\zeta+i\vec\zeta'$; the generic family has $\lvert\vec\zeta'\rvert^2=\lvert\vec\zeta\rvert^2+1$ and $\vec\zeta\perp\vec\zeta'$ |
 | $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$ | the components of $\vec Q$ on the declared frame $(\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3})$ |
-| $Q_{\mathrm{id},+},Q_{\mathrm{nil},+},Q_{\mathrm{nil},-},Q_{\mathrm{id},-}$ | the Peirce coordinates of the element, $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$ and so on |
-| $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$ | the standard pair of a root |
-| $E_{12}=(\vec e_x+i\vec e_y)/2$ | the nilpotent of the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ |
+| $Q_{++},Q_{+-},Q_{-+},Q_{--}$ | the Peirce coordinates of the element, $Q_{++}=Q_t-iq_{\mathrm r}$ and so on |
+| $\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t-\vec{Ζ})/2$ | the standard pair of a root |
+| $E_{12}=(\vec e_x+i\vec e_y)/2$ | the nilpotent of the mixed corner $\mathbb{B}_{+-}$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, with $L_{\tilde Q}^2=2Q_tL_{\tilde Q}$ |
 | $A(\tilde Q)=\ker L_{\tilde Q}$ | the left annihilator, a right ideal |
 | $B(\tilde Q)=\ker R_{\tilde Q}$ | the right annihilator, a left ideal; equal to $S_-$ |
@@ -985,12 +989,9 @@ A scaled idempotent has scalar part $Q_t=\alpha/2\neq0$, vector square $B^2=-Q_t
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the partner mixed stratum $\Sigma_{10}$, the scaled unipotents and the scalar line.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the construction in full generality, the normalisation, the expansion of an arbitrary biquaternion and the spinor reading.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the opposite corner $\Sigma_{00}$, the nilpotents and the origin.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the null cone and its two strata.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the null cone and its two strata.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion and the non-radial cone.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the comparison of the two cones.
-- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the idempotent stratum as a class of zero divisors, with the status table.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and the nilpotents $E_{ij}$.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the root variety $\tilde{Ζ}^2=e_t$ and the idempotent manifold.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and its failure at $\langle\tilde Q\rangle_{\natural}=0$.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.
-- [Potency, the N Norm and the Regular and Radial Strata](potency-the-n-norm-and-the-regular-and-radial-strata.html), for the classification of every element and the place of $\Sigma_{01}$ in it.

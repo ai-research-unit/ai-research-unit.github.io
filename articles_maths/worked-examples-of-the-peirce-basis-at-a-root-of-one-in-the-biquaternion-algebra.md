@@ -15,36 +15,44 @@
 **At a purely imaginary root.** For $\tilde{Ζ}=i\vec u$ with $\vec u$ a real unit vector, choose a real unit vector $\vec v$ orthogonal to $\vec u$ and put $\vec w=\vec u\times\vec v$. Then
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u),\qquad
-\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec v-\vec w),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec v+\vec w).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec v-\vec w),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec v+\vec w).
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec v-\vec w),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec v+\vec w).
 $$
 
 **At a non-Hermitian root.** For $\tilde{Ζ}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta\ne0$ and the two real conditions, put $r=\lvert\vec\zeta\rvert$, $s=\lvert\vec\zeta'\rvert$, $\vec e_3=\vec\zeta/r$, $\vec e_2=\vec\zeta'/s$, $\vec e_1=\vec e_2\times\vec e_3$, and $\tilde B=\cosh t\,\vec e_3+i\sinh t\,\vec e_2$ with $t=\operatorname{arsinh}r$. Then
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ}),\qquad
-\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_1+\tilde B),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_1-\tilde B).
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Ζ}),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_1+\tilde B),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_1-\tilde B).
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Ζ}),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_1+\tilde B),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_1-\tilde B).
 $$
 
 **The convention that is easy to lose.** The root carries $\sinh t$ on $\vec e_3$ and $\cosh t$ on $\vec e_2$; $\tilde B$ carries them the other way, $\cosh t$ on $\vec e_3$ and $\sinh t$ on $\vec e_2$. Both assignments are used below and they are not interchangeable: a root squares to $+e_t$ and $\tilde B$ to $-e_t$, and exchanging the two leaves a residual of $2$.
 
 ## The Checks
 
-**The twenty-two conditions.** For each root the four elements $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}$ are tested on the following list. The first eighteen are residual identities, written as differences that must vanish; the last four are the non-vanishing of the four basis elements.
+**The twenty-two conditions.** For each root the four elements $\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--}$ are tested on the following list. The first eighteen are residual identities, written as differences that must vanish; the last four are the non-vanishing of the four basis elements.
 
 | # | Condition |
 |---|---|
 | 1 | $\tilde{Ζ}^{2}-e_t$ |
-| 2, 3 | $\tilde\Pi_{\mathrm{id},\pm}^{2}-\tilde\Pi_{\mathrm{id},\pm}$ |
-| 4, 5 | $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}$ |
-| 6 | $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}-e_t$ |
-| 7, 8 | $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}-\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}-\tilde\Pi_{\mathrm{id},-}$ |
-| 9, 10 | $\vec\Pi_{\mathrm{nil},+}^{2}$, $\vec\Pi_{\mathrm{nil},-}^{2}$ |
-| 11–14 | $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}-\vec\Pi_{\mathrm{nil},+}$, $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}-\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}-\vec\Pi_{\mathrm{nil},-}$ |
-| 15–18 | $\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}$ |
-| 19–22 | $\lvert\tilde\Pi_{\mathrm{id},+}\rvert$, $\lvert\vec\Pi_{\mathrm{nil},+}\rvert$, $\lvert\vec\Pi_{\mathrm{nil},-}\rvert$, $\lvert\tilde\Pi_{\mathrm{id},-}\rvert$ are nonzero |
+| 2, 3 | $\tilde\Pi_{\mathrm{id},++}^{2}-\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{2}-\tilde\Pi_{\mathrm{id},--}$ |
+| 4, 5 | $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}$ |
+| 6 | $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}-e_t$ |
+| 7, 8 | $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}-\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}-\tilde\Pi_{\mathrm{id},--}$ |
+| 9, 10 | $\vec\Pi_{\mathrm{nil},+-}^{2}$, $\vec\Pi_{\mathrm{nil},-+}^{2}$ |
+| 11–14 | $\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},+-}-\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},--}-\vec\Pi_{\mathrm{nil},+-}$, $\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},-+}-\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},++}-\vec\Pi_{\mathrm{nil},-+}$ |
+| 15–18 | $\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},--}$ |
+| 19–22 | $\lvert\tilde\Pi_{\mathrm{id},++}\rvert$, $\lvert\vec\Pi_{\mathrm{nil},+-}\rvert$, $\lvert\vec\Pi_{\mathrm{nil},-+}\rvert$, $\lvert\tilde\Pi_{\mathrm{id},--}\rvert$ are nonzero |
 
 **The arithmetic and the threshold.** All arithmetic is double-precision complex, on the four coefficients $Q_t,Q_x,Q_y,Q_z$ with $\vec e_x\vec e_y=\vec e_z$. A residual below $10^{-10}$ counts as zero; the numbers reported are the largest coefficient of the residual, in absolute value, and not a norm.
 
@@ -79,9 +87,9 @@ The columns are the root, the normal frame $\vec e_3,\vec e_2,\vec e_1$, and the
 
 ## Their Peirce Data
 
-The two mixed units of the eleven roots, computed from the two closed forms. In each row $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$.
+The two mixed units of the eleven roots, computed from the two closed forms. In each row $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$.
 
-| $\tilde{Ζ}$ | $\vec\Pi_{\mathrm{nil},+}$ | $\vec\Pi_{\mathrm{nil},-}$ |
+| $\tilde{Ζ}$ | $\vec\Pi_{\mathrm{nil},+-}$ | $\vec\Pi_{\mathrm{nil},-+}$ |
 |---|---|---|
 | $i\vec e_x$ | $\tfrac12(i\vec e_y-\vec e_z)$ | $\tfrac12(i\vec e_y+\vec e_z)$ |
 | $i\vec e_y$ | $\tfrac12(i\vec e_z-\vec e_x)$ | $\tfrac12(i\vec e_z+\vec e_x)$ |
@@ -95,17 +103,17 @@ The two mixed units of the eleven roots, computed from the two closed forms. In 
 | $3\vec e_x+i\sqrt{10}\,\vec e_y$ | $\tfrac12(\sqrt{10}\,\vec e_x+3i\vec e_y-i\vec e_z)$ | $\tfrac12(-\sqrt{10}\,\vec e_x-3i\vec e_y-i\vec e_z)$ |
 | $\frac{3}{\sqrt2}(\vec e_x+\vec e_y)+i\sqrt{10}\,\vec e_z$ | $\tfrac12\bigl[\frac{i}{\sqrt2}(\vec e_y-\vec e_x)+\sqrt5(\vec e_x+\vec e_y)+3i\vec e_z\bigr]$ | $\tfrac12\bigl[\frac{i}{\sqrt2}(\vec e_y-\vec e_x)-\sqrt5(\vec e_x+\vec e_y)-3i\vec e_z\bigr]$ |
 
-**The first six rows are the axis form and the last five the normal-frame form.** In each of the last five rows the two units share the term $\tfrac12 i\vec e_1$ and differ in the sign of $\tfrac12\tilde B$, which is the content of $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\tilde A\pm\tilde B)$. The number of coordinate terms of $\tilde B$ is two in rows $7$, $8$ and $10$, where $\vec e_2$ and $\vec e_3$ are coordinate directions, and four in row $9$, where both are oblique. Row $11$ is between the two regimes: $\vec e_3$ is oblique and $\vec e_2$ is a coordinate direction, so $\tilde B$ has three coordinate terms.
+**The first six rows are the axis form and the last five the normal-frame form.** In each of the last five rows the two units share the term $\tfrac12 i\vec e_1$ and differ in the sign of $\tfrac12\tilde B$, which is the content of $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\tilde A+\tilde B),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(\tilde A-\tilde B)$. The number of coordinate terms of $\tilde B$ is two in rows $7$, $8$ and $10$, where $\vec e_2$ and $\vec e_3$ are coordinate directions, and four in row $9$, where both are oblique. Row $11$ is between the two regimes: $\vec e_3$ is oblique and $\vec e_2$ is a coordinate direction, so $\tilde B$ has three coordinate terms.
 
 ## Three Roots in Full
 
-**The elementary purely imaginary root.** For $\tilde{Ζ}=i\vec e_z$ the pair is $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ and the units are $\tfrac12(i\vec e_x-\vec e_y)$ and $\tfrac12(i\vec e_x+\vec e_y)$. Then
+**The elementary purely imaginary root.** For $\tilde{Ζ}=i\vec e_z$ the pair is $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ and the units are $\tfrac12(i\vec e_x-\vec e_y)$ and $\tfrac12(i\vec e_x+\vec e_y)$. Then
 
 $$
 (i\vec e_x-\vec e_y)(i\vec e_x+\vec e_y)=-\vec e_x^{2}+i\vec e_x\vec e_y-i\vec e_y\vec e_x-\vec e_y^{2}=e_t+i\vec e_z+i\vec e_z+e_t=2(e_t+i\vec e_z),
 $$
 
-so the product of the units is $2\tilde\Pi_{\mathrm{id},+}$ before the factor $\tfrac14$, and the product in the other order gives $2\tilde\Pi_{\mathrm{id},-}$. Each unit is nilpotent:
+so the product of the units is $2\tilde\Pi_{\mathrm{id},++}$ before the factor $\tfrac14$, and the product in the other order gives $2\tilde\Pi_{\mathrm{id},--}$. Each unit is nilpotent:
 
 $$
 (i\vec e_x\mp\vec e_y)^{2}=-\vec e_x^{2}\mp i(\vec e_x\vec e_y+\vec e_y\vec e_x)+\vec e_y^{2}=e_t-e_t=0,
@@ -116,8 +124,8 @@ the cross term vanishing because distinct pure units anticommute. The four eleme
 **The smallest non-Hermitian root.** For $\tilde{Ζ}=\vec e_x+i\sqrt2\,\vec e_y$ the normal frame is $\vec e_3=\vec e_x$, $\vec e_2=\vec e_y$, $\vec e_1=-\vec e_z$, with $t=\operatorname{arsinh}1$. The theorem gives $\tilde A=-i\vec e_z$ and $\tilde B=\sqrt2\,\vec e_x+i\vec e_y$, hence
 
 $$
-\vec\Pi_{\mathrm{nil},+}=\tfrac12(\sqrt2\,\vec e_x+i\vec e_y-i\vec e_z),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12(-\sqrt2\,\vec e_x-i\vec e_y-i\vec e_z).
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\sqrt2\,\vec e_x+i\vec e_y-i\vec e_z),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\sqrt2\,\vec e_x-i\vec e_y-i\vec e_z).
 $$
 
 The hypotheses are read on the two elements: $\tilde A^{2}=i^{2}\vec e_z^{2}=e_t$; $\tilde B^{2}=2\vec e_x^{2}+(i\vec e_y)^{2}=-2+1=-1$; and
@@ -137,7 +145,7 @@ $$
 because each real combination has square $-2$ and the symmetrised cross term vanishes, and $\{\tilde A,\tilde B\}=0$ because $\tilde B$ is supported on $\vec e_x,\vec e_y$. The theorem gives
 
 $$
-\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl[i\vec e_z+\sqrt{\tfrac32}(\vec e_x+\vec e_y)+i(\vec e_x-\vec e_y)\bigr],
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl[i\vec e_z+\sqrt{\tfrac32}(\vec e_x+\vec e_y)+i(\vec e_x-\vec e_y)\bigr],
 $$
 
 with the two signs reversed in the partner. The root is neither axis-aligned nor purely imaginary, and the basis is still read off the coefficients.

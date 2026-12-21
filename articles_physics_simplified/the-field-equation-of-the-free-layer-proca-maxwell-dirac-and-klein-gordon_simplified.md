@@ -70,7 +70,7 @@ $\tilde\Xi_L=(i/2\pi\nu_m)\tilde\Upsilon_\Phi\tilde\Xi_R$. The exchange of two v
 $i\vec v$, and the boxed pair leaves that right factor implicit. At $\nu_m=0$ the pair decouples into two one-sided
 equations, and the member written $R$ is identical in form to the source-free Maxwell equation: the operator is
 shared, the object is not. In the frame aligned with the momentum the value is the helicity, and that is derived from
-$\tilde\Upsilon_\Phi=2i\nu_t'\tilde\Pi_{\mathrm{id},-}$ and not assumed.
+$\tilde\Upsilon_\Phi=2i\nu_t'\tilde\Pi_{\mathrm{id},--}$ and not assumed.
 
 ### 6. Klein–Gordon: the operator is a norm, the carrier is one number
 

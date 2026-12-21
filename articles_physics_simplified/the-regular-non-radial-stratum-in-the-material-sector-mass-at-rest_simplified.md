@@ -5,7 +5,7 @@
 
 **Claim.** The cell $\Sigma_{10}$ on the material slice is the punctured scalar line $\{i p_0e_t:p_0\neq0\}$, real dimension $1$, with double eigenvalue $ip_0$; its physical reading is the rest frame and its mass shell meets it at $\pm im e_t$.
 
-**Symbols:** $N=-p_0^{2}$, $B^{2}=0$, $\eta_{\pm}=ip_0$, $\vec\Pi_{\mathrm{nil}}$ a complex nilpotent.
+**Symbols:** $N=-p_0^{2}$, $B^{2}=0$, $\eta_{\pm}=ip_0$, $\vec Q_{\mathrm{nil}}$ a complex nilpotent.
 
 ## The Load-Bearing Ideas
 

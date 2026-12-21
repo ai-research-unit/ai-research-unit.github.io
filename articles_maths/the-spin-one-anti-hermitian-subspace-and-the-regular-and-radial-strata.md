@@ -17,7 +17,7 @@ geometric. The two predicates on the closure are two real quadratic forms on fou
 $B^{2}=\lvert\vec v\rvert^{2}$, and each cuts the closure in a cone; the four strata are the four combinations of side and side the two cones produce,
 and in the orbit space of the two labels they are the four answers read off a half-plane.
 
-The predicates, the strata and the strata are defined in *Relations between the N Norm and the Regular and Radial Strata*, and the definitions
+The predicates, the strata and the strata are defined in *Introduction to the Four Strata of Regularity and Radiality*, and the definitions
 are repeated below. The spaces themselves are *Introduction to the Spin-One Anti-Hermitian Subspace*. The two predicates taken one at a time are *The
 Spin-One Anti-Hermitian Subspace and Invertibility* and *The Spin-One Anti-Hermitian Subspace and the Radial Split*.
 
@@ -59,8 +59,8 @@ and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
 | $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | doubly degenerate |
 
 **Definition (the strata of $\Sigma_{10}$).** The stratum $\Sigma_{10}$ splits into the **scalar stratum**
-$\Sigma_{10}^{\mathrm{s}}=\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ and the **Jordan stratum**, whose elements are $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with
-$\vec\Pi_{\mathrm{nil}}$ a nonzero pure nilpotent.
+$\Sigma_{10}^{\mathrm{s}}=\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ and the **Jordan stratum**, whose elements are $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with
+$\vec Q_{\mathrm{nil}}$ a nonzero pure nilpotent.
 
 **Definition (the two spaces).** The carrier is
 
@@ -394,7 +394,7 @@ it.
 the inertia $(3,1)$ and the null cone.
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the second
 predicate alone, the purely imaginary spectrum and the degenerate line.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html),
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html),
 for the two predicates, the four strata and the strata.
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the stratum that contains the carrier.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the stratum that contains the null cone of the

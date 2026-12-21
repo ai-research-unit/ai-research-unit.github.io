@@ -21,7 +21,7 @@ An informational element is a Hermitian biquaternion $\tilde Q_\Psi=s_0e_t+i\vec
 | the restriction of the four forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the four general products, their symmetries and their relations | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the norm defined by a form | [The Norm Defined by a Form](../articles_maths/the-norm-defined-by-a-form.html) |
-| the multiplicative norm, Invertibility and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the multiplicative norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the Krein partition and the indefinite geometry | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
 | the sense in which $N$ is and is not a norm | [Comparison of Norms and Invertibility](../articles_maths/comparison-of-norms-and-invertibility.html) |
 
@@ -224,7 +224,7 @@ An informational element is positive when $s_0\ge0$ and $N\ge0$; in the matrix i
 | $N=s_0^{2}-\lvert\vec s\rvert^{2}$ | the quaternionic norm, the determinant |
 | $\mathrm{Kr}=-N$, $P=H$ | the Krein and plain forms on the slice |
 | $\mathcal N_\Psi$ | the zero-divisor cone $\{N=0\}$ |
-| $\tilde\Pi_{\mathrm{id}}(\vec n)$ | the rank-one idempotent, a pure state |
+| $\tilde Q_{\mathrm{id}}(\vec n)$ | the rank-one idempotent, a pure state |
 
 ## Further Reading
 

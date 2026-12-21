@@ -13,7 +13,7 @@
 
 Here $N=Q_t^{2}+B^{2}$ (the norm) vanishes and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ (the vector square) does not, and the two answers are opposite. On the null cone the first predicate in fact decides the second: $N=0\Rightarrow B^{2}=-Q_t^{2}$, so on $\mathcal N$ one has $B^{2}\neq0\iff Q_t\neq0$. The eigenvalue sum is $2Q_t$ and the eigenvalue product is $N=0$, so one number does both jobs — the non-zero scalar part keeps the two eigenvalues apart and puts the product on the cone; were $Q_t$ zero both would vanish and the spectrum would be $\{0\}$. In the discriminant, $\Delta_\Phi=4Q_t^{2}-4N=4Q_t^{2}\neq0$: the stratum is the locus of vanishing norm and non-vanishing discriminant, which in the $2\times2$ images reads *determinant zero and discriminant not* — the exact opposite of the previous stratum. The two gradients $\vec\nabla_\Phi N=2(Q_t,\vec Q)$ and $\vec\nabla_\Phi B^{2}=2(0,\vec Q)$ are proportional only if $Q_t=0$ or $\vec Q=0$, neither of which holds here, so the null cone and the spectral cone cross transversally along the whole stratum and the doubly degenerate stratum is nowhere dense in the null cone there.
 
-The stratum is $\mathcal N\setminus\mathcal S$ with $\mathcal N=\Sigma_{01}\sqcup\Sigma_{00}$, of complex dimension three and real dimension six — the same as the spectral stratum and one less than the open stratum in each count — Zariski-open and dense in the null cone, smooth, connected, and a cone with its apex removed; its boundary inside the cone is exactly the locus on which its own parametrisation fails, the nilpotent directions. Over sixty random null elements built as $Q_t(e_t+\vec\zeta)$ with $\vec\zeta^{2}=e_t$, the norm vanished to $5.2\times10^{-14}$ and the idempotent below satisfied $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ to $2.0\times10^{-15}$.
+The stratum is $\mathcal N\setminus\mathcal S$ with $\mathcal N=\Sigma_{01}\sqcup\Sigma_{00}$, of complex dimension three and real dimension six — the same as the spectral stratum and one less than the open stratum in each count — Zariski-open and dense in the null cone, smooth, connected, and a cone with its apex removed; its boundary inside the cone is exactly the locus on which its own parametrisation fails, the nilpotent directions. Over sixty random null elements built as $Q_t(e_t+\vec\zeta)$ with $\vec\zeta^{2}=e_t$, the norm vanished to $5.2\times10^{-14}$ and the idempotent below satisfied $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ to $2.0\times10^{-15}$.
 
 ### 2. Five descriptions of one condition
 
@@ -22,34 +22,34 @@ The stratum is $\mathcal N\setminus\mathcal S$ with $\mathcal N=\Sigma_{01}\sqcu
 | predicate | $N=0$, $B^{2}\neq0$ | the two invariants |
 | cone difference | $\mathcal N\setminus\mathcal S$ | the position among the strata |
 | scalar part | $Q_t\neq0$ on $\mathcal N$ | the eigenvalue sum, half of it |
-| idempotent form | $\alpha\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}\neq0,e_t$ | the direction and the scale |
+| idempotent form | $\alpha\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}\neq0,e_t$ | the direction and the scale |
 | spectrum | $\{\alpha,0\}$, $\alpha\neq0$ | the spectral type |
 
-The descriptions are equivalent and each names a different datum; the pair $(\alpha,\tilde\Pi_{\mathrm{id}})$ is determined by the element and the element by the pair, so the correspondence is a bijection and not a parametrisation with a kernel — there is no redundancy in the decomposition of a null element. An element of the stratum is a scaled projector, and the projection is *primitive*: not a sum of two non-zero orthogonal idempotents. Everything that survives below is a consequence of primitivity, and everything that fails is a consequence of the scale being the scale of a null object.
+The descriptions are equivalent and each names a different datum; the pair $(\alpha,\tilde Q_{\mathrm{id}})$ is determined by the element and the element by the pair, so the correspondence is a bijection and not a parametrisation with a kernel — there is no redundancy in the decomposition of a null element. An element of the stratum is a scaled projector, and the projection is *primitive*: not a sum of two non-zero orthogonal idempotents. Everything that survives below is a consequence of primitivity, and everything that fails is a consequence of the scale being the scale of a null object.
 
 ### 3. The element is a scale times a direction, and the direction is a root of $+1$
 
 $$
-\tilde Q=\alpha\,\tilde\Pi_{\mathrm{id}},\qquad \alpha=2Q_t,\qquad \tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac12\bigl(e_t+\vec\zeta\bigr),\qquad \vec\zeta=\frac{\vec Q}{Q_t},\qquad \vec\zeta^{2}=e_t ,
+\tilde Q=\alpha\,\tilde Q_{\mathrm{id}},\qquad \alpha=2Q_t,\qquad \tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac12\bigl(e_t+\vec\zeta\bigr),\qquad \vec\zeta=\frac{\vec Q}{Q_t},\qquad \vec\zeta^{2}=e_t ,
 $$
 
-the identity $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ becoming $\tilde Q^{2}=2Q_t\tilde Q$ after $B^{2}=-Q_t^{2}$, and division by $4Q_t^{2}$ giving idempotence. The idempotent has $\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12$, $N(\tilde\Pi_{\mathrm{id}})=0$ and $B^{2}(\tilde\Pi_{\mathrm{id}})=-\tfrac14$ — trace one and determinant zero in the matrix model.
+the identity $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ becoming $\tilde Q^{2}=2Q_t\tilde Q$ after $B^{2}=-Q_t^{2}$, and division by $4Q_t^{2}$ giving idempotence. The idempotent has $\operatorname{Sc}\tilde Q_{\mathrm{id}}=\tfrac12$, $N(\tilde Q_{\mathrm{id}})=0$ and $B^{2}(\tilde Q_{\mathrm{id}})=-\tfrac14$ — trace one and determinant zero in the matrix model.
 
 The direction is a root of $+1$ and *not* an isotropic vector: $\vec\zeta$ has $\zeta_x^{2}+\zeta_y^{2}+\zeta_z^{2}=-1$, so its vector square is $-1$ and not zero — the opposite of the previous stratum, where the vector part was isotropic and the scalar part arbitrary. The two mixed strata divide the null directions of the algebra between them: one carries the isotropic vectors, the other the roots of $+1$.
 
-Each null line contains exactly one idempotent, because $(\alpha\tilde\Pi_{\mathrm{id}})^{2}=\alpha\tilde\Pi_{\mathrm{id}}$ reduces to $\alpha^{2}=\alpha$, whose solutions are $0$ and $1$; computed, $\alpha=2$ misses idempotence by $1.55$ and $\alpha=i$ by $1.10$. So the stratum carries a *canonical* section of its own projectivisation, $[\tilde Q]\mapsto\tilde Q/(2Q_t)$ — canonical because $Q_t$ is determined by the element and not chosen: the trace normalises what the modulus cannot.
+Each null line contains exactly one idempotent, because $(\alpha\tilde Q_{\mathrm{id}})^{2}=\alpha\tilde Q_{\mathrm{id}}$ reduces to $\alpha^{2}=\alpha$, whose solutions are $0$ and $1$; computed, $\alpha=2$ misses idempotence by $1.55$ and $\alpha=i$ by $1.10$. So the stratum carries a *canonical* section of its own projectivisation, $[\tilde Q]\mapsto\tilde Q/(2Q_t)$ — canonical because $Q_t$ is determined by the element and not chosen: the trace normalises what the modulus cannot.
 
-Geometrically the stratum is a $\mathbb{C}^{\times}$-bundle over the primitive idempotents, a smooth affine quadric with two points removed — the quadric $\zeta_x^{2}+\zeta_y^{2}+\zeta_z^{2}=-1$ of complex dimension two, minus the two central roots $\vec\zeta=\pm e_t$, which give $\tilde\Pi_{\mathrm{id}}=e_t$ and $0$; after removing them and multiplying by $\mathbb{C}^{\times}$ the count is $2+1=3$ complex and $4+2=6$ real. The base is the complexified celestial sphere: the Hermitian idempotents are $\vec\zeta=i\vec n$ with $\vec n\in S^{2}$, a two-sphere inside the quadric since $(i\vec n)^{2}=e_t$ for every real unit $\vec n$. The stratum is connected and homogeneous, a single orbit of $\mathbb{C}^{\times}\times\mathbb{B}^{\times}$ acting by scaling and inner automorphisms, so no element is distinguished from another except by the value of $\alpha$, which is fixed by the element; and it lies on the boundary of the group of invertibles, being what a massive element becomes when its mass goes to zero without its momentum going to zero.
+Geometrically the stratum is a $\mathbb{C}^{\times}$-bundle over the primitive idempotents, a smooth affine quadric with two points removed — the quadric $\zeta_x^{2}+\zeta_y^{2}+\zeta_z^{2}=-1$ of complex dimension two, minus the two central roots $\vec\zeta=\pm e_t$, which give $\tilde Q_{\mathrm{id}}=e_t$ and $0$; after removing them and multiplying by $\mathbb{C}^{\times}$ the count is $2+1=3$ complex and $4+2=6$ real. The base is the complexified celestial sphere: the Hermitian idempotents are $\vec\zeta=i\vec n$ with $\vec n\in S^{2}$, a two-sphere inside the quadric since $(i\vec n)^{2}=e_t$ for every real unit $\vec n$. The stratum is connected and homogeneous, a single orbit of $\mathbb{C}^{\times}\times\mathbb{B}^{\times}$ acting by scaling and inner automorphisms, so no element is distinguished from another except by the value of $\alpha$, which is fixed by the element; and it lies on the boundary of the group of invertibles, being what a massive element becomes when its mass goes to zero without its momentum going to zero.
 
 ### 4. What survives: the spectral description in full
 
 The spectrum is $\{\alpha,0\}$ with distinct roots, so every spectral object exists and is unique:
 
 $$
-p_{\tilde Q}(X)=X(X-\alpha),\qquad e_{+}=\tilde\Pi_{\mathrm{id}},\qquad e_{-}=e_t-\tilde\Pi_{\mathrm{id}},\qquad \tilde Q=\alpha\,e_{+}+0\cdot e_{-}.
+p_{\tilde Q}(X)=X(X-\alpha),\qquad e_{+}=\tilde Q_{\mathrm{id}},\qquad e_{-}=e_t-\tilde Q_{\mathrm{id}},\qquad \tilde Q=\alpha\,e_{+}+0\cdot e_{-}.
 $$
 
-Both spectral idempotents are in the stratum and are orthogonal, so the identity decomposes into two null idempotents, $e_t=\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'$ with $N=1$ and $N(\tilde\Pi_{\mathrm{id}})=N(\tilde\Pi_{\mathrm{id}}')=0$. The powers are linear in the element,
+Both spectral idempotents are in the stratum and are orthogonal, so the identity decomposes into two null idempotents, $e_t=\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}'$ with $N=1$ and $N(\tilde Q_{\mathrm{id}})=N(\tilde Q_{\mathrm{id}}')=0$. The powers are linear in the element,
 
 $$
 \tilde Q^{n}=\alpha^{\,n-1}\tilde Q,\qquad n\geq1,
@@ -84,7 +84,7 @@ $$
 and the two kernels are *different* planes meeting in one line:
 
 $$
-\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad \ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}' ;
+\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}',\qquad \ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}',\qquad \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde Q_{\mathrm{id}}' ;
 $$
 
 in the idempotent basis $L_{\tilde Q}/\alpha=\operatorname{diag}(1,1,0,0)$ and $R_{\tilde Q}/\alpha=\operatorname{diag}(1,0,1,0)$. Computed, both ranks are two, the two kernels sum to a three-dimensional space and meet in a line. The element annihilates information, and the two one-sided readings annihilate *different* information; the shared line is the frozen mode.
@@ -99,7 +99,7 @@ $$
 \Sigma_{01}\cap\mathbb{B}_\Phi=\Bigl\{iE\bigl(e_t+\vec n\bigr):\ E\neq0,\ \lvert\vec n\rvert=1\Bigr\},
 $$
 
-a cone of real dimension three inside a stratum of real dimension six — one dimension for the energy and two for the direction, with the apex $\vec p=0$, $E=0$ excluded and belonging to the doubly degenerate stratum. A momentum costs one real equation because its norm is real on the material slice; a general element costs two, because its norm is complex, so nullness of a momentum is one condition inside the stratum and nullness of a field is the intersection of two. The idempotent is the Hermitian projector along the direction, $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ with $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, so the material idempotents are a two-sphere inside the complex quadric: the celestial sphere of the momentum.
+a cone of real dimension three inside a stratum of real dimension six — one dimension for the energy and two for the direction, with the apex $\vec p=0$, $E=0$ excluded and belonging to the doubly degenerate stratum. A momentum costs one real equation because its norm is real on the material slice; a general element costs two, because its norm is complex, so nullness of a momentum is one condition inside the stratum and nullness of a field is the intersection of two. The idempotent is the Hermitian projector along the direction, $\tilde Q_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ with $\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$, so the material idempotents are a two-sphere inside the complex quadric: the celestial sphere of the momentum.
 
 The momentum is one spinor times its conjugate: in the matrix model the null momentum is rank one and anti-Hermitian, so $-i\tilde P_\Phi$ is positive rank one and factors as
 
@@ -192,7 +192,7 @@ What is *not* claimed is that the biquaternion group is the four-dimensional con
 
 ## The Two Halves of the Stratum
 
-**Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t(e_t+i\vec u)$ with $q_t\neq0$, $|\vec u|=1$: a non-zero real multiple of the Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$. Spectrum $\{2q_t,0\}$, $N=0$, $B^2=-q_t^2\neq0$. Informational reading: the pure state, with the scale $2q_t$ as its weight.
+**Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t(e_t+i\vec u)$ with $q_t\neq0$, $|\vec u|=1$: a non-zero real multiple of the Hermitian idempotent $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$. Spectrum $\{2q_t,0\}$, $N=0$, $B^2=-q_t^2\neq0$. Informational reading: the pure state, with the scale $2q_t$ as its weight.
 
 **Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=q_t(i e_t-\vec u)$: the $i$-image, with $B^2=|\vec q|^2>0$.
 
@@ -226,14 +226,14 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Five-Sentence Summary
 
 1. On the null cone the norm's vanishing forces $B^{2}=-Q_t^{2}$, so a non-zero scalar part is exactly what keeps the two eigenvalues distinct and the stratum transversal to the spectral cone.
-2. Every element is a non-zero multiple of a primitive idempotent, $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha=2Q_t$, and since each null line holds exactly one idempotent, the trace supplies the normalisation the modulus cannot.
+2. Every element is a non-zero multiple of a primitive idempotent, $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t$, and since each null line holds exactly one idempotent, the trace supplies the normalisation the modulus cannot.
 3. The spectral description survives entire — distinct eigenvalues $\{\alpha,0\}$, two orthogonal null idempotents summing to the identity, and powers linear in the element.
 4. The polar description fails entire — zero modulus, no inverse, no logarithm, and a flow that leaves the cone at once as $e^{2\theta Q_t}$.
 5. The two one-sided operators are rank-two projections with different kernels meeting in one frozen line, and on the material slice the stratum is the light cone minus its apex, where two null momenta sum to a mass $m^{2}=2E_1E_2(1-\cos\theta)$ belonging to neither.

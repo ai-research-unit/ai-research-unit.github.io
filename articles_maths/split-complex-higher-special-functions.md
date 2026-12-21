@@ -7,10 +7,10 @@ This article defines the split-complex higher special functions: the Gamma and B
 The article stands on *Split-Complex Elementary Functions*, which owns the exponential, the logarithm, the split-complex powers and the hyperbolic functions, and which states the Idempotent Principle. The algebra, its basis and its conjugation are those of *Split-Complex Algebra*; the norm and the group of invertibles are those of *Norm and Invertibility in the General Split-Complex Algebra*; and the idempotents are those of *Square Roots of One and the Idempotents of the Split-Complex Algebra*. The spectral data are those of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*: the eigenvalues
 
 $$
-\lambda_+=q+q'=Q_{\mathrm{id},+}, \qquad \lambda_-=q-q'=Q_{\mathrm{id},-},
+\lambda_+=q+q'=Q_+, \qquad \lambda_-=q-q'=Q_-,
 $$
 
-the eigenprojections $\Pi_\pm=\tfrac12(1\pm j)$, the decomposition $Q=\lambda_+\Pi_++\lambda_-\Pi_-$, and the polynomial calculus $f(Q)=f(\lambda_+)\Pi_++f(\lambda_-)\Pi_-$ of §*Powers, Polynomial Calculus, and the Group of Invertibles*. That article owns these results, and they are used here without proof. The idempotent coordinates and the eigenvalues are the same two numbers; this article writes $\lambda_\pm$ whenever the number is read as a value at an idempotent.
+the eigenprojections $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$, the decomposition $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$, and the polynomial calculus $f(Q)=f(\lambda_+)\Pi_{\mathrm{id},++}+f(\lambda_-)\Pi_{\mathrm{id},--}$ of §*Powers, Polynomial Calculus, and the Group of Invertibles*. That article owns these results, and they are used here without proof. The idempotent coordinates and the eigenvalues are the same two numbers; this article writes $\lambda_\pm$ whenever the number is read as a value at an idempotent.
 
 This article owns the higher special functions. Each is the componentwise extension of a real special function: the value is the pair of ordinary real values at $\lambda_+$ and $\lambda_-$, written in the idempotent basis. The extension is a theorem for power series and a definition for integrals, inverses and other real formulas (§*The Extension Principle*). The domain is the set of elements whose two eigenvalues lie in the domain of the real formula used; on its boundary the function is undefined, and the boundary is a union of eigenvalue conditions rather than a single curve.
 
@@ -23,7 +23,7 @@ The rule is the Idempotent Principle of *Split-Complex Elementary Functions*, §
 **Theorem (Idempotent Principle).** Let $\digamma_{\mathrm{fun}}(x)=\sum_{n\geq0}c_nx^n$ be a real power series with radius of convergence $\rho$, and let $Q\in\mathbb{C}_{\mathrm{spl}}$ have eigenvalues $\lambda_\pm$ with $\lvert\lambda_\pm\rvert<\rho$. Then the series $\sum c_nQ^n$ converges and
 
 $$
-\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-.
+\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}.
 $$
 
 For a function defined by an integral, an inverse or another real formula, the same display is the definition of its split-complex extension: the formula is applied to the two eigenvalues, and the value is defined exactly when the real formula is defined at both $\lambda_\pm$. The proof is in *Split-Complex Elementary Functions*, §*The Idempotent Principle*, and is not repeated.
@@ -43,7 +43,7 @@ $$
 where the integral is along the positive real axis and $t^{Q-1}$ is the split-complex power of *Split-Complex Elementary Functions*, §*The Power Function*. The integral is read componentwise, so by the Idempotent Principle
 
 $$
-\boxed{\; \Gamma(Q) = \Gamma(\lambda_+) \Pi_+ + \Gamma(\lambda_-) \Pi_- \;}.
+\boxed{\; \Gamma(Q) = \Gamma(\lambda_+) \Pi_{\mathrm{id},++} + \Gamma(\lambda_-) \Pi_{\mathrm{id},--} \;}.
 $$
 
 So the split-complex gamma function is the pair of ordinary real gamma functions at the two eigenvalues.
@@ -67,7 +67,7 @@ for non-negative integers $n$. The scalar $n+1$ has both eigenvalues equal to $n
 ### Reflection Formula
 
 $$
-\boxed{\; \Gamma(Q)\Gamma(1-Q)=\frac{\pi}{\sin(\pi\lambda_+)}\Pi_++\frac{\pi}{\sin(\pi\lambda_-)}\Pi_- \;},
+\boxed{\; \Gamma(Q)\Gamma(1-Q)=\frac{\pi}{\sin(\pi\lambda_+)}\Pi_{\mathrm{id},++}+\frac{\pi}{\sin(\pi\lambda_-)}\Pi_{\mathrm{id},--} \;},
 $$
 
 with the ordinary real sine at each eigenvalue. The formula is read on $0<\lambda_\pm<1$, where both Gamma factors are defined by the integral.
@@ -85,7 +85,7 @@ $$
 By the Idempotent Principle,
 
 $$
-B(Q_1,Q_2) = B(\lambda_{1+},\lambda_{2+}) \Pi_+ + B(\lambda_{1-},\lambda_{2-}) \Pi_-.
+B(Q_1,Q_2) = B(\lambda_{1+},\lambda_{2+}) \Pi_{\mathrm{id},++} + B(\lambda_{1-},\lambda_{2-}) \Pi_{\mathrm{id},--}.
 $$
 
 ### Relation to the Gamma Function
@@ -109,7 +109,7 @@ $$
 The **split-complex error function** is defined by the spectral formula
 
 $$
-\operatorname{erf}(Q) = \operatorname{erf}(\lambda_+) \Pi_+ + \operatorname{erf}(\lambda_-) \Pi_-,
+\operatorname{erf}(Q) = \operatorname{erf}(\lambda_+) \Pi_{\mathrm{id},++} + \operatorname{erf}(\lambda_-) \Pi_{\mathrm{id},--},
 $$
 
 where $\operatorname{erf}$ on the right is the real error function. Equivalently,
@@ -147,7 +147,7 @@ By the Idempotent Principle, this is the ordinary real complementary error funct
 The **split-complex Airy function** is defined by the spectral formula
 
 $$
-\operatorname{Ai}(Q) = \operatorname{Ai}(\lambda_+) \Pi_+ + \operatorname{Ai}(\lambda_-) \Pi_-,
+\operatorname{Ai}(Q) = \operatorname{Ai}(\lambda_+) \Pi_{\mathrm{id},++} + \operatorname{Ai}(\lambda_-) \Pi_{\mathrm{id},--},
 $$
 
 where $\operatorname{Ai}$ on the right is the real Airy function. Equivalently, in each eigenvalue coordinate it is the real Airy function, whose integral representation is
@@ -189,7 +189,7 @@ The same asymptotics hold for $\lambda_-$.
 The **split-complex Bessel function** of the first kind of real order $\nu$ is defined by the spectral formula
 
 $$
-J_\nu(Q) = J_\nu(\lambda_+) \Pi_+ + J_\nu(\lambda_-) \Pi_-,
+J_\nu(Q) = J_\nu(\lambda_+) \Pi_{\mathrm{id},++} + J_\nu(\lambda_-) \Pi_{\mathrm{id},--},
 $$
 
 where $J_\nu$ on the right is the real Bessel function; for non-integer $\nu$ the eigenvalues are taken positive. Equivalently, at each eigenvalue it is the real series
@@ -213,7 +213,7 @@ This is Bessel's equation in each eigenvalue coordinate.
 The **split-complex modified Bessel function** of the first kind is defined by the spectral formula
 
 $$
-I_\nu(Q) = I_\nu(\lambda_+) \Pi_+ + I_\nu(\lambda_-) \Pi_-,
+I_\nu(Q) = I_\nu(\lambda_+) \Pi_{\mathrm{id},++} + I_\nu(\lambda_-) \Pi_{\mathrm{id},--},
 $$
 
 where $I_\nu$ on the right is the real modified Bessel function; for non-integer $\nu$ the eigenvalues are taken positive. At each eigenvalue it is the real series
@@ -237,7 +237,7 @@ $$
 where $(a)_n=a(a+1)\cdots(a+n-1)$ is the Pochhammer symbol and the power is split-complex. By the Idempotent Principle,
 
 $$
-{}_2F_1(a, b; c; Q) = {}_2F_1(a, b; c; \lambda_+) \Pi_+ + {}_2F_1(a, b; c; \lambda_-) \Pi_-.
+{}_2F_1(a, b; c; Q) = {}_2F_1(a, b; c; \lambda_+) \Pi_{\mathrm{id},++} + {}_2F_1(a, b; c; \lambda_-) \Pi_{\mathrm{id},--}.
 $$
 
 So the split-complex hypergeometric function is the pair of ordinary real hypergeometric functions at the two eigenvalues.
@@ -263,7 +263,7 @@ $$
 
 $$
 {}_2F_1\left(\frac{1}{2}, \frac{1}{2}; \frac{3}{2}; Q^2\right)
-=\frac{\arcsin\lambda_+}{\lambda_+}\Pi_++\frac{\arcsin\lambda_-}{\lambda_-}\Pi_-,
+=\frac{\arcsin\lambda_+}{\lambda_+}\Pi_{\mathrm{id},++}+\frac{\arcsin\lambda_-}{\lambda_-}\Pi_{\mathrm{id},--},
 \qquad \lambda_\pm\neq0,
 $$
 
@@ -296,7 +296,7 @@ $$
 By the Idempotent Principle,
 
 $$
-\boxed{\; W(Q) = W(\lambda_+) \Pi_+ + W(\lambda_-) \Pi_- \;},
+\boxed{\; W(Q) = W(\lambda_+) \Pi_{\mathrm{id},++} + W(\lambda_-) \Pi_{\mathrm{id},--} \;},
 $$
 
 where $W$ on the right is the ordinary real Lambert W function, with a choice of branch at each eigenvalue.
@@ -318,21 +318,21 @@ The split-complex Lambert W function is defined at each eigenvalue, so it inheri
 The higher special functions of a split-complex variable are the componentwise extensions of the real special functions to the two eigenvalues. The Gamma function is
 
 $$
-\Gamma(Q)=\Gamma(\lambda_+)\Pi_++\Gamma(\lambda_-)\Pi_-,
+\Gamma(Q)=\Gamma(\lambda_+)\Pi_{\mathrm{id},++}+\Gamma(\lambda_-)\Pi_{\mathrm{id},--},
 $$
 
-defined on the elements with $\lambda_\pm>0$ by the integral; it satisfies $\Gamma(Q+1)=Q\Gamma(Q)$ and the reflection formula with the ordinary real sine at each eigenvalue. The Beta function is $B(Q_1,Q_2)=B(\lambda_{1+},\lambda_{2+})\Pi_++B(\lambda_{1-},\lambda_{2-})\Pi_-$, and $B(Q_1,Q_2)=\Gamma(Q_1)\Gamma(Q_2)/\Gamma(Q_1+Q_2)$.
+defined on the elements with $\lambda_\pm>0$ by the integral; it satisfies $\Gamma(Q+1)=Q\Gamma(Q)$ and the reflection formula with the ordinary real sine at each eigenvalue. The Beta function is $B(Q_1,Q_2)=B(\lambda_{1+},\lambda_{2+})\Pi_{\mathrm{id},++}+B(\lambda_{1-},\lambda_{2-})\Pi_{\mathrm{id},--}$, and $B(Q_1,Q_2)=\Gamma(Q_1)\Gamma(Q_2)/\Gamma(Q_1+Q_2)$.
 
 The error function, the Airy function, the Bessel functions and the hypergeometric function are the pairs of their real prototypes at $\lambda_+$ and $\lambda_-$:
 
 $$
-\operatorname{erf}(Q)=\operatorname{erf}(\lambda_+)\Pi_++\operatorname{erf}(\lambda_-)\Pi_-,\qquad
-\operatorname{Ai}(Q)=\operatorname{Ai}(\lambda_+)\Pi_++\operatorname{Ai}(\lambda_-)\Pi_-,
+\operatorname{erf}(Q)=\operatorname{erf}(\lambda_+)\Pi_{\mathrm{id},++}+\operatorname{erf}(\lambda_-)\Pi_{\mathrm{id},--},\qquad
+\operatorname{Ai}(Q)=\operatorname{Ai}(\lambda_+)\Pi_{\mathrm{id},++}+\operatorname{Ai}(\lambda_-)\Pi_{\mathrm{id},--},
 $$
 
 $$
-J_\nu(Q)=J_\nu(\lambda_+)\Pi_++J_\nu(\lambda_-)\Pi_-,\qquad
-{}_2F_1(a,b;c;Q)={}_2F_1(a,b;c;\lambda_+)\Pi_++{}_2F_1(a,b;c;\lambda_-)\Pi_-.
+J_\nu(Q)=J_\nu(\lambda_+)\Pi_{\mathrm{id},++}+J_\nu(\lambda_-)\Pi_{\mathrm{id},--},\qquad
+{}_2F_1(a,b;c;Q)={}_2F_1(a,b;c;\lambda_+)\Pi_{\mathrm{id},++}+{}_2F_1(a,b;c;\lambda_-)\Pi_{\mathrm{id},--}.
 $$
 
 The Airy, Bessel and hypergeometric functions satisfy their differential equations in each eigenvalue coordinate, and the modified Bessel and generalized hypergeometric functions follow by the same rule. The Lambert $W$ function is defined by the equation $W(Q)\exp(W(Q))=Q$ and is the pair of real branches at the two eigenvalues; its branches are the four combinations of $W_0$ and $W_{-1}$ at $\lambda_+$ and $\lambda_-$.
@@ -346,9 +346,9 @@ The common rule is the Idempotent Principle of *Split-Complex Elementary Functio
 | $\mathbb{C}_{\mathrm{spl}}$ | Split-complex algebra |
 | $j$ | Split imaginary unit, $j^2=+1$ |
 | $Q=q+jq'$ | General split-complex number, $q=\operatorname{Re}Q$, $q'=\operatorname{Im}Q$ |
-| $\lambda_\pm=q\pm q'=Q_{\mathrm{id},\pm}$ | Eigenvalues, equal to the idempotent coordinates |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | Eigenprojections, the standard idempotents |
-| $\Gamma(Q)=\Gamma(\lambda_+)\Pi_++\Gamma(\lambda_-)\Pi_-$ | Split-complex gamma function |
+| $\lambda_\pm=q\pm q'=Q_{\pm}$ | Eigenvalues, equal to the idempotent coordinates |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | Eigenprojections, the standard idempotents |
+| $\Gamma(Q)=\Gamma(\lambda_+)\Pi_{\mathrm{id},++}+\Gamma(\lambda_-)\Pi_{\mathrm{id},--}$ | Split-complex gamma function |
 | $B(Q_1,Q_2)$ | Split-complex beta function |
 | $\operatorname{erf}(Q), \operatorname{erfc}(Q)$ | Split error function, complementary error function |
 | $\operatorname{Ai}(Q)$ | Split Airy function |
@@ -356,7 +356,7 @@ The common rule is the Idempotent Principle of *Split-Complex Elementary Functio
 | ${}_2F_1(a,b;c;Q),\; {}_pF_q$ | Split hypergeometric and generalized hypergeometric functions |
 | $(a)_n=a(a+1)\cdots(a+n-1)$ | Pochhammer symbol |
 | $W(Q)$ | Split Lambert $W$ function |
-| $Q=\lambda_+\Pi_++\lambda_-\Pi_-$ | Eigenvalue decomposition |
+| $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ | Eigenvalue decomposition |
 
 ## Further Reading
 

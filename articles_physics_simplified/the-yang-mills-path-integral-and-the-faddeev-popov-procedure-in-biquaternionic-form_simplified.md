@@ -35,10 +35,10 @@ Collecting the pieces gives $S=S_{\mathrm{YM}}+S_{\mathrm{gf}}+S_{\mathrm{gh}}$ 
 
 ### 3. The propagator, and independence of $\zeta$
 
-At quadratic order $S^{(2)}=\tfrac12\int d^4r\sum_{\imath,\jmath,a}\mathcal{A}_{\imath a}\bigl(\delta_{\imath\jmath}\Box_\Phi-(1-\frac1\zeta)\partial^2/\partial R_{\imath}\partial R_{\jmath}\bigr)\mathcal{A}_{\jmath a}$, and inverting it gives, in momentum space with $\Pi\equiv-\sum_{\imath}p_{\imath}p_{\imath}$,
+At quadratic order $S^{(2)}=\tfrac12\int d^4r\sum_{\imath,\jmath,a}\mathcal{A}_{\imath a}\bigl(\delta_{\imath\jmath}\Box_\Phi-(1-\frac1\zeta)\partial^2/\partial R_{\imath}\partial R_{\jmath}\bigr)\mathcal{A}_{\jmath a}$, and inverting it gives, in momentum space with $p^{2}\equiv-\sum_{\imath}p_{\imath}p_{\imath}$,
 
 $$
-D_{\imath\jmath}(p)=\frac{1}{\Pi}\left(\delta_{\imath\jmath}+(1-\zeta)\frac{p_{\imath}p_{\jmath}}{\Pi}\right),
+D_{\imath\jmath}(p)=\frac{1}{p^{2}}\left(\delta_{\imath\jmath}+(1-\zeta)\frac{p_{\imath}p_{\jmath}}{p^{2}}\right),
 $$
 
 and $\bigl(D(\zeta)-D(\zeta_2)\bigr)_{\imath\jmath}j_{\jmath}=0$, so physical amplitudes are parameter-independent.

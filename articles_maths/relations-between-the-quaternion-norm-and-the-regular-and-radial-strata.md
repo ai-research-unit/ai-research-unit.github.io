@@ -152,5 +152,5 @@ has one strict implication, whose failure is $\mathbb R^\times$.
 - [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html), for the partition, dimensions and closures.
 - [Comparison of Norms and Invertibility](comparison-of-norms-and-invertibility.html), for the norms and inertias of the eight algebras.
 - [Comparison of the Algebras](comparison-of-the-algebras.html), for the master table of the eight.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the biquaternion norm, its null cone and the four strata.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the biquaternion norm, its null cone and the four strata.
 - [Split-Quaternion Norm and Invertibility](split-quaternion-norm-and-invertibility.html), for the indefinite norm and its null cone.

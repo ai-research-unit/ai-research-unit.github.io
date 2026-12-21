@@ -5,7 +5,7 @@
 
 **Claim.** In the informational sector $\mathbb{B}_\Psi$ the state and the observable are both Hermitian elements, and the Born weight is their normalised Hermitian pairing, $p=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi)=h_t+\vec s_\Psi\cdot\vec h_\Psi$. Reality, positivity, normalisation and the spectral law follow from the positive cone, the form and the idempotents; the identification of the numbers with observed frequencies remains empirical.
 
-**Symbols:** $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ the state, $\lvert\vec s_\Psi\rvert\le1$; $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ the observable; $\widetilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ the sharp idempotents; $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ the Hermitian form; $2\,\mathrm{Sc}$ the matrix trace in the $\mathsf M_2(\mathbb C)$ image.
+**Symbols:** $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ the state, $\lvert\vec s_\Psi\rvert\le1$; $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ the observable; $\widetilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \widetilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$ the sharp idempotents; $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ the Hermitian form; $2\,\mathrm{Sc}$ the matrix trace in the $\mathsf M_2(\mathbb C)$ image.
 
 ## The Load-Bearing Ideas
 
@@ -24,14 +24,19 @@ It is real because the scalar part is cyclic on Hermitian elements; non-negative
 
 ### 3. The spectral law
 
-With $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ and $\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$, the idempotents $\widetilde\Pi_{\mathrm{id},\pm}(\vec u)$ give
+With $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ and $\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$, the idempotents $\widetilde\Pi_{\mathrm{id},++}(\vec u),\quad \widetilde\Pi_{\mathrm{id},--}(\vec u)$ give
 $$
-p_\pm=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},\pm}(\vec u)\bigr)
-=\tfrac12(1\pm\vec u\cdot\vec s_\Psi),
+p_+=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},++}(\vec u)\bigr)
+=\tfrac12(1+\vec u\cdot\vec s_\Psi),
+\qquad
+p_+\eta_++p_-\eta_-=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi).
+,\qquad 
+p_-=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},--}(\vec u)\bigr)
+=\tfrac12(1-\vec u\cdot\vec s_\Psi),
 \qquad
 p_+\eta_++p_-\eta_-=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi).
 $$
-For a pure state $\widetilde\Pi(\vec s)$ the pure-state overlap is $\tfrac12(1+\vec s\cdot\vec u)$; in the matrix image it is the squared modulus of the Hilbert-space overlap, with the overall phase cancelling between idempotents.
+For a pure state $\widetilde Q_{\Psi,\mathrm{id}}(\vec s)$ the pure-state overlap is $\tfrac12(1+\vec s\cdot\vec u)$; in the matrix image it is the squared modulus of the Hilbert-space overlap, with the overall phase cancelling between idempotents.
 
 ### 4. Comparison with the Hilbert-space rule
 

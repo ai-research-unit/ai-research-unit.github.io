@@ -18,9 +18,9 @@ d_{\min}=\min_{\substack{x\ne y\\x,y\in\mathcal C}}d_H(x,y),
 $$
 where $d_H$ is Hamming distance. A code is an $(n,M,d)$ code if its minimum distance is at least $d$.
 
-The alphabet is identified with the Peirce idempotent outcomes $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$: a codeword $x\in\{0,1\}^n$ is the outcome string of the diagonal idempotent
+The alphabet is identified with the Peirce idempotent outcomes $\widetilde\Pi_{\mathrm{id},--},\widetilde\Pi_{\mathrm{id},++}$: a codeword $x\in\{0,1\}^n$ is the outcome string of the diagonal idempotent
 $$
-\widetilde\Pi_{\mathrm{id},x_1}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},x_n}.
+\widetilde\Pi_{\mathrm{id},\sigma(x_1)}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},\sigma(x_n)},\qquad \sigma(0)=--,\quad \sigma(1)=++.
 $$
 
 **Definition (relative distance).** The **relative distance** is $\delta=d/n$; the asymptotic rate is $R=\log_2M/n$ in the limit $n\to\infty$ with $\delta$ fixed.
@@ -151,13 +151,13 @@ C_H=\max_p\chi(\{p_x,\tilde\rho_x\}).
 $$
 It is an upper bound on the classical capacity of the channel: any coding protocol that transmits classical messages through the cq channel has rate at most $C_H$. For a cq channel the Holevo–Schumacher–Westmoreland theorem identifies the classical capacity with $C_H$ under the standard finite-dimensional conditions; that achievability theorem is stated here and not proved.
 
-**Orthogonal ensemble check.** Let $\mathcal X=\{0,1\}$ and let $\tilde\rho_0,\tilde\rho_1$ be orthogonal pure states, $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},0}$, $\tilde\rho_1=\widetilde\Pi_{\mathrm{id},1}$ in a Peirce basis. Take $p_0=p_1=1/2$. Then $S(\tilde\rho_x)=0$, $\tilde\rho_{\mathrm{avg}}=\frac12 e_t$, and
+**Orthogonal ensemble check.** Let $\mathcal X=\{0,1\}$ and let $\tilde\rho_0,\tilde\rho_1$ be orthogonal pure states, $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},--}$, $\tilde\rho_1=\widetilde\Pi_{\mathrm{id},++}$ in a Peirce basis. Take $p_0=p_1=1/2$. Then $S(\tilde\rho_x)=0$, $\tilde\rho_{\mathrm{avg}}=\frac12 e_t$, and
 $$
 \chi=S(e_t/2)=\ln2\ \text{nats}=1\ \text{bit}.
 $$
 A projective measurement in the Peirce basis distinguishes the two states perfectly, so the accessible information equals $\chi=1$ bit and the Holevo bound is tight for this orthogonal ensemble.
 
-**Nonorthogonal check.** Take $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},0}$ and $\tilde\rho_1=\widetilde\Pi_{\mathrm{plus}}$ with $\widetilde\Pi_{\mathrm{plus}}=\frac12(e_t+i\vec e_x)$, equally likely. Then $\tilde\rho_{\mathrm{avg}}=\frac12(\widetilde\Pi_{\mathrm{id},0}+\widetilde\Pi_{\mathrm{plus}})$ has matrix $\begin{pmatrix}3/4&1/4\\1/4&1/4\end{pmatrix}$ with entropy $0.600876$ bits (using eigenvalues $(1\pm1/\sqrt2)/2$). Both states are pure, so
+**Nonorthogonal check.** Take $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},--}$ and $\tilde\rho_1=\tilde Q_{\mathrm{plus}}$ with $\tilde Q_{\mathrm{plus}}=\frac12(e_t+i\vec e_x)$, equally likely. Then $\tilde\rho_{\mathrm{avg}}=\frac12(\widetilde\Pi_{\mathrm{id},--}+\tilde Q_{\mathrm{plus}})$ has matrix $\begin{pmatrix}3/4&1/4\\1/4&1/4\end{pmatrix}$ with entropy $0.600876$ bits (using eigenvalues $(1\pm1/\sqrt2)/2$). Both states are pure, so
 $$
 \chi=0.600876\ \text{bits}.
 $$

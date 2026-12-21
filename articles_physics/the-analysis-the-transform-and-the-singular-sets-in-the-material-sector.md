@@ -81,17 +81,17 @@ W(t,\omega)=\exp(-2\pi i\tilde Z\omega t)=\cos\theta\,e_t-i\sin\theta\,\tilde Z,
 \qquad \theta=2\pi\omega t,
 $$
 
-closed into cosine plus sine because $\tilde Z^{2}=e_t$. In the idempotent basis $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$ it is diagonal:
+closed into cosine plus sine because $\tilde Z^{2}=e_t$. In the idempotent basis $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde Z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde Z)$ it is diagonal:
 
 $$
-W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},+}+e^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},-},
+W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},++}+e^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},--},
 $$
 
 a pair of conjugate unit complex numbers on the two minimal ideals. It is invertible at every root and every phase, with inverse $W(-\omega)$, and its norm is $N(W)=1$ at every root: the kernel is never a zero divisor.
 
 **Inversion is unconditional.** The inversion formula reproduces the function at every root and for every sequence, including sequences whose samples are zero divisors; the identity holds in the algebra, with no hypothesis on the values.
 
-**Plancherel is conditional.** The transform is an isometry of $L^{2}$ exactly at the Hermitian roots. At a non-Hermitian root it preserves the positive form $\lVert\tilde\Pi_{\mathrm{id},+}f\rVert^{2}+\lVert\tilde\Pi_{\mathrm{id},-}f\rVert^{2}$ instead, and the excess is measured by $\lVert\tilde Z\rVert^{2}=1+2\lVert\vec p\rVert^{2}$ for a pure root written $\tilde Z=\vec p+i\vec q$ with real $\vec p,\vec q$. Away from the Hermitian roots the projections are oblique, and the norm deficit is the amount by which a change of description fails to be a change of basis. No Hermitian root lies in the material slice: the isometric roots are the central pair $\pm e_t$ and the informational directions $i\vec u$. For every non-Hermitian root the transform of a material field is invertible and non-isometric: it is a change of description with a deficit, and the deficit has to be carried as a factor in every read-back.
+**Plancherel is conditional.** The transform is an isometry of $L^{2}$ exactly at the Hermitian roots. At a non-Hermitian root it preserves the positive form $\lVert\tilde\Pi_{\mathrm{id},++}f\rVert^{2}+\lVert\tilde\Pi_{\mathrm{id},--}f\rVert^{2}$ instead, and the excess is measured by $\lVert\tilde Z\rVert^{2}=1+2\lVert\vec p\rVert^{2}$ for a pure root written $\tilde Z=\vec p+i\vec q$ with real $\vec p,\vec q$. Away from the Hermitian roots the projections are oblique, and the norm deficit is the amount by which a change of description fails to be a change of basis. No Hermitian root lies in the material slice: the isometric roots are the central pair $\pm e_t$ and the informational directions $i\vec u$. For every non-Hermitian root the transform of a material field is invertible and non-isometric: it is a change of description with a deficit, and the deficit has to be carried as a factor in every read-back.
 
 **Factorization.** In the diagonal form the kernel acts by a scalar on each minimal ideal, the two scalars being conjugate unit complex numbers at opposite frequencies. So one biquaternion transform is four scalar complex transforms, two on each ideal, and the discrete transform takes the usual $O(N\log N)$ cost. This is the precise sense in which the biquaternion transform is the complex Fourier transform written more than once: it is the complex transform at two opposite frequencies on each of two ideals, with the same root controlling both.
 
@@ -117,7 +117,7 @@ $$
 
 the light cone together with the spin-one carrier $\mathfrak{k}=\{p_0=0\}$. The determinant vanishes for two different reasons: on the light cone because $N=0$ (the parameter is a zero divisor), on the carrier because $Q_t=0$ (the parameter is pure). The two pieces meet at the origin.
 
-**The kernel at a critical point.** At a non-zero lightlike parameter $\tilde Q=2ip_0\tilde\Pi_{-}(\vec n)$ the differential on the slice has a one-dimensional kernel, spanned by the reflected null element $i\tilde\Pi_{+}(\vec n)$: $\tilde Q\,\tilde\Pi_{+}+\tilde\Pi_{+}\tilde Q=0$ because $\tilde\Pi_{-}\tilde\Pi_{+}=0$. At a non-zero point of the carrier, $\tilde Q=\vec p$ with $p_0=0$, the kernel on the slice is the plane perpendicular to $\vec p$ (real dimension $2$). So the two pieces of the critical set are distinguished by the dimension of the kernel: $1$ on the light cone, $2$ on the carrier.
+**The kernel at a critical point.** At a non-zero lightlike parameter $\tilde Q=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$ the differential on the slice has a one-dimensional kernel, spanned by the reflected null element $i\tilde\Pi_{\mathrm{id},++}(\vec n)$: $\tilde Q\,\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},++}\tilde Q=0$ because $\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0$. At a non-zero point of the carrier, $\tilde Q=\vec p$ with $p_0=0$, the kernel on the slice is the plane perpendicular to $\vec p$ (real dimension $2$). So the two pieces of the critical set are distinguished by the dimension of the kernel: $1$ on the light cone, $2$ on the carrier.
 
 **The one-way valve.** The square maps the material slice into the informational slice: for $\tilde Q=i p_0e_t+\vec p$,
 
@@ -152,7 +152,7 @@ while $\dim_{\mathbb{R}}\mathbb{B}_\Phi=4$ is half of $\dim_{\mathbb{R}}\mathbb{
 - The characteristic set, the zero-divisor cone and the light cone are the same set only under the identification of the covector with the four-momentum; the algebraic statement is about the symbol and is independent of that identification.
 - The transform is treated on the algebra; the statement that the material field transform uses a root outside the material slice is a statement about the real slices, not about the transform's validity.
 - Inversion is unconditional as an algebraic identity; convergence of the continuous transform, the Riemann–Lebesgue lemma, sampling and periodization have their own hypotheses and are not restated here.
-- Plancherel at a non-Hermitian root holds for the positive form $\lVert\Pi_+ f\rVert^{2}+\lVert\Pi_- f\rVert^{2}$, not for the Euclidean norm of the samples; the deficit $\lVert\tilde Z\rVert^{2}$ is computed for the root, not for the field.
+- Plancherel at a non-Hermitian root holds for the positive form $\lVert\tilde\Pi_{\mathrm{id},++} f\rVert^{2}+\lVert\tilde\Pi_{\mathrm{id},--} f\rVert^{2}$, not for the Euclidean norm of the samples; the deficit $\lVert\tilde Z\rVert^{2}$ is computed for the root, not for the field.
 - The quadratic map has a critical set consisting of two pieces in the slice; only the light cone piece is a zero-divisor phenomenon. The map is not a flow, and its orbits are not physical trajectories.
 - The symplectic form lives on the eight-dimensional phase-space biquaternion; the material slice is a Lagrangian subspace of it, not a symplectic space in its own right. The physical identification of $\omega$ with a canonical form is an assumption of the phase-space reading.
 

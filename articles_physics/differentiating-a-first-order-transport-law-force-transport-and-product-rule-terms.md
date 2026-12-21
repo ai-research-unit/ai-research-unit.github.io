@@ -54,7 +54,7 @@ and the middle two terms are of different kinds even though they look alike.
 
 The acceleration term is the one that makes the equation second order, and it is the only one that does. It is the second derivative of the transported quantity, so it is the term that turns a first-order transport law into a second-order equation. Nothing else in the display is second order in $\mathcal Q$, and that is the first thing to check when classifying: a term that is not second order in the quantity is not the acceleration.
 
-The transport term is the flow carrying the quantity, and it is a genuine dynamical term. It vanishes when the quantity's rate is uniform in space, and it does not vanish when the flow is uniform — because the flow's *carrying* is what the term records. At the matrix rung it is the commutator $[\Omega,\Pi]$, and the commutator is the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian: the flow carries the momentum and rotates it as it carries, and the rotation is the commutator.
+The transport term is the flow carrying the quantity, and it is a genuine dynamical term. It vanishes when the quantity's rate is uniform in space, and it does not vanish when the flow is uniform — because the flow's *carrying* is what the term records. At the matrix rung it is the commutator $[\Omega,\mathsf{P}]$, and the commutator is the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian: the flow carries the momentum and rotates it as it carries, and the rotation is the commutator.
 
 The product-rule term is the one that must be named carefully, and the article names it by its origin rather than by its appearance. It arises because the differentiation was applied to $\mathcal Q\,\partial_{t'}u_{\imath}$ — a product of two factors — and both factors vary. Its size is set by how fast the flow's own derivative changes, multiplied by the quantity being carried. In a chart where the flow's derivative is uniform, the term is a total derivative and integrates away; in a chart where it is not, the term is nonzero and carries no dynamical information about $\mathcal Q$ at all.
 
@@ -82,7 +82,7 @@ Why this test is the definitional one. The product-rule term is, by construction
 
 Set the flow uniform — constant in space and time — and ask whether the term survives. In a chart with a uniform flow, the convective term vanishes and the product-rule term vanishes with it, because both are built from derivatives of $u$. A force term does not vanish in a uniform flow: a charged particle in a uniform electric field accelerates, and the field is as uniform as the flow.
 
-The test distinguishes the transport term from the force as well, and that is its second use. The transport term $[\Omega,\Pi]$ does not vanish in a uniform flow — the flow carries and rotates — while the convective part of the acceleration does. So the test separates the three kinds pairwise: acceleration (survives uniform flow, is second order in $\mathcal Q$), transport (survives uniform flow, is first order), product rule (vanishes in uniform flow).
+The test distinguishes the transport term from the force as well, and that is its second use. The transport term $[\Omega,\mathsf{P}]$ does not vanish in a uniform flow — the flow carries and rotates — while the convective part of the acceleration does. So the test separates the three kinds pairwise: acceleration (survives uniform flow, is second order in $\mathcal Q$), transport (survives uniform flow, is first order), product rule (vanishes in uniform flow).
 
 ### What a Fourth Test Would Fail to Do, and Why the Article Does Not Give One
 
@@ -95,8 +95,8 @@ The article states this because a reader will expect a fourth test and will be r
 The corpus's sharpest case is the matrix rung, and the three kinds appear there with names that a reader of the literature will recognize. The balance is
 
 $$
-\partial_{\jmath}\Pi_{\imath,kl}
-+\bigl[\Omega_{\jmath},\Pi_{\imath}\bigr]_{kl}
+\partial_{\jmath}\mathsf{P}_{\imath,kl}
++\bigl[\Omega_{\jmath},\mathsf{P}_{\imath}\bigr]_{kl}
 +\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}
 =-\bigl[U_{\mathrm{frm}}\,D_{\jmath}D_{\imath}\Xi\,U_{\mathrm{frm}}^{\dagger}\bigr]_{kl},
 $$
@@ -105,8 +105,8 @@ and each term is one of the three kinds.
 
 | the term | its kind | the test it passes |
 | --- | --- | --- |
-| $\partial_{\jmath}\Pi_{\imath,kl}$ | the acceleration | second order in the pair momentum; survives uniform inertia and uniform flow |
-| $[\Omega_{\jmath},\Pi_{\imath}]_{kl}$ | the transport | first order; survives uniform flow; vanishes when the momentum commutes with the connection |
+| $\partial_{\jmath}\mathsf{P}_{\imath,kl}$ | the acceleration | second order in the pair momentum; survives uniform inertia and uniform flow |
+| $[\Omega_{\jmath},\mathsf{P}_{\imath}]_{kl}$ | the transport | first order; survives uniform flow; vanishes when the momentum commutes with the connection |
 | $\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}$ | the product rule | vanishes at uniform inertia |
 | $-[U D_{\jmath}D_{\imath}\Xi U^{\dagger}]_{kl}$ | the force | vanishes when the field's second covariant derivative vanishes |
 
@@ -116,7 +116,7 @@ The product-rule term's form, $\Omega_{\jmath,kl}\partial_{\imath}q_{kl}$, is th
 
 The force term, $-[\dots]$, is the field's second covariant derivative in the frame's basis. It vanishes when the field is covariantly constant, it carries the field's curvature, and it is the only term in the display built from the field rather than from the pair. That is the vanishing test's statement at this rung: set the field flat, and three of the four terms remain and the fourth does not.
 
-Why this table is the article's centrepiece. Because the correspondence is exact — the three kinds at the matrix rung are the three kinds of the scalar transport law under the replacements $\mathcal Q\to\Pi$, $u\to\Omega$, and $\partial\to D$ — and because it shows the classification is not a scalar-only device. A reader who wants to know whether a display's term is a force term can find its rung in the table and read the verdict off.
+Why this table is the article's centrepiece. Because the correspondence is exact — the three kinds at the matrix rung are the three kinds of the scalar transport law under the replacements $\mathcal Q\to\mathsf{P}$, $u\to\Omega$, and $\partial\to D$ — and because it shows the classification is not a scalar-only device. A reader who wants to know whether a display's term is a force term can find its rung in the table and read the verdict off.
 
 ## The Corpus's Case, and What Went Wrong
 
@@ -154,7 +154,7 @@ The three kinds are the kinds a transport law of the divergence form produces, a
 
 A transport law with a source produces a source term under differentiation, and the source term is a fourth kind. Differentiating $\partial_{t'}\mathcal Q+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})=\mathcal S$ gives $\partial_{t'}\mathcal S$ on the right, and that term is neither acceleration, transport nor product rule: it is the rate of the source. The corpus's rungs with sources — the massive rungs' eigenvalues, the coupled rungs — therefore have four kinds and not three, and the article's table should be read as the sourceless case.
 
-A transport law that is nonlinear in the flow produces a term of mixed kind. If the flow's own equation is nonlinear, the term $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\partial_{t'}u_{\imath})$ contains the flow's nonlinearity as well as its variation, and the term is neither purely transport nor purely product rule. The corpus's non-abelian rungs are of this kind, and the commutator is how the mixing appears: $[\Omega,\Pi]$ carries both the carrying and the rotating.
+A transport law that is nonlinear in the flow produces a term of mixed kind. If the flow's own equation is nonlinear, the term $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\partial_{t'}u_{\imath})$ contains the flow's nonlinearity as well as its variation, and the term is neither purely transport nor purely product rule. The corpus's non-abelian rungs are of this kind, and the commutator is how the mixing appears: $[\Omega,\mathsf{P}]$ carries both the carrying and the rotating.
 
 A constrained flow produces no new kind but a different equation for the flow, and the differentiation must use the constraint rather than the unconstrained equation. The corpus's Proca rung is the case, and its Euler equation is obtained by projecting the constrained equation rather than by differentiating an unconstrained transport. The classification survives — three kinds still appear — but the differentiation is a projection, which is [the spare derivative's](the-spare-derivative-in-the-polar-chart.html) subject.
 
@@ -186,7 +186,7 @@ Is there a rung where the product-rule term is the only term? That would be a co
 
 ## What This Article Adds and What It Relabels
 
-**Adds.** The **three kinds of term** named by origin rather than by appearance, with the table of what each is and what it is not; the **three tests** — vanishing, uniform inertia, uniform flow — with the explicit statement that a fourth, gauge invariance, does *not* discriminate and the verification that shows why; the **matrix-rung correspondence**, exact under $\mathcal Q\to\Pi$, $u\to\Omega$, $\partial\to D$, with the commutator as the transport term's general form and the scalar case as its abelian limit; the **corpus's error recounted** with what made it invisible and what caught it; the **five-line checklist**, of which the fifth — state the kind, not only the position — is the methodological rule; and the **boundary** of the classification, with the source's rate named as a fourth kind outside it.
+**Adds.** The **three kinds of term** named by origin rather than by appearance, with the table of what each is and what it is not; the **three tests** — vanishing, uniform inertia, uniform flow — with the explicit statement that a fourth, gauge invariance, does *not* discriminate and the verification that shows why; the **matrix-rung correspondence**, exact under $\mathcal Q\to\mathsf{P}$, $u\to\Omega$, $\partial\to D$, with the commutator as the transport term's general form and the scalar case as its abelian limit; the **corpus's error recounted** with what made it invisible and what caught it; the **five-line checklist**, of which the fifth — state the kind, not only the position — is the methodological rule; and the **boundary** of the classification, with the source's rate named as a fourth kind outside it.
 
 **Repeats, and says so.** The table of the three kinds appears twice in the corpus: here, and in [The Spare Derivative in the Polar Chart](the-spare-derivative-in-the-polar-chart.html), where it is a step in the manufacturing rather than a subject. **The repetition is deliberate** — a reader who meets the prohibition while learning the manufacturing should not have to follow a link to learn why it is a prohibition — and the two statements must not diverge: if either article's table changes, the other's changes with it. What is this article's and not the other's is the tests, the checklist and the corpus's case.
 
@@ -212,7 +212,7 @@ The classification is a claim about kinds, and a claim about kinds is testable i
 | $u_{\imath}$, $\Omega_{\imath}$ | the flow velocity: base-valued, or the internal connection |
 | $\mathcal S$ | the transport law's source |
 | $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}$ | the material derivative |
-| $\Pi_{\imath,kl}$, $M_{kl}$, $q_{kl}$ | the matrix rung's momentum flux, pair momentum and inertia |
+| $\mathsf{P}_{\imath,kl}$, $M_{kl}$, $q_{kl}$ | the matrix rung's momentum flux, pair momentum and inertia |
 | acceleration / transport / product rule | the three kinds; second order in $\mathcal Q$, first order, and the inertia's variation |
 | the vanishing test | set the source to zero |
 | the uniform-inertia test | set $\partial q=0$ |

@@ -10,7 +10,7 @@
 ### 1. Two diagrams, one amplitude
 
 $$
-i\Pi_{\imath\jmath,ab}=\int d^{d}k\,\frac{\left[ig(2k+q)_{\imath}t_{a}\right]\left[ig(2k+q)_{\jmath}t_{b}\right]}{k^{2}(k+q)^{2}}+\int d^{d}k\,\frac{2ig^{2}\delta_{\imath\jmath}T_R\delta_{ab}}{k^{2}} .
+i\Sigma_{\imath\jmath,ab}=\int d^{d}k\,\frac{\left[ig(2k+q)_{\imath}t_{a}\right]\left[ig(2k+q)_{\jmath}t_{b}\right]}{k^{2}(k+q)^{2}}+\int d^{d}k\,\frac{2ig^{2}\delta_{\imath\jmath}T_R\delta_{ab}}{k^{2}} .
 $$
 
 The loop's $(ig)^{2}=-g^{2}$ and there is no closed-loop minus: the prefactor is the fermion's, so the coefficients differ only by the numerator.
@@ -32,8 +32,8 @@ and the $q_{\imath}q_{\jmath}$ term dies under $P_{\imath\jmath}$ because $P_{\i
 ### 4. The result
 
 $$
-P_{\imath\jmath}i\Pi_{\imath\jmath}=i\Pi(d-1)q^{4}\quad\Longrightarrow\quad
-\Pi\Big|_{\text{pole}}=\frac{4}{3d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+P_{\imath\jmath}i\Sigma_{\imath\jmath}=i\Sigma(d-1)q^{4}\quad\Longrightarrow\quad
+\Sigma\Big|_{\text{pole}}=\frac{4}{3d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \;\xrightarrow{d=4}\;\frac13\,T_R .
 $$
 

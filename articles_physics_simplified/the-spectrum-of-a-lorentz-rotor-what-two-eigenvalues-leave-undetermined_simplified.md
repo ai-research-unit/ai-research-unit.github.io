@@ -29,12 +29,12 @@ The counterexample is two boosts of the same rapidity along distinct axes: $\til
 
 ### 4. What must be added
 
-The spectrum plus the two eigenprojectors $\Pi_\pm$ fixes the element completely, $\tilde U=\mu_+\Pi_++\mu_-\Pi_-$ with $\Pi_\pm^{2}=\Pi_\pm$, $\Pi_\pm^{*}=\Pi_\pm$, $\operatorname{tr}\Pi_\pm=1$, $\Pi_+\Pi_-=0$. A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\vec u_n\cdot\vec\sigma)$ in matrix language — so the projectors carry two real parameters, and two plus two is four, the dimension of the normal elements. Physically $\Pi_+$ is the state the boost stretches and $\Pi_-$ the state it squeezes; for a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$ — "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
+The spectrum plus the two eigenprojectors $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ fixes the element completely, $\tilde U=\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$ with $\Pi_\pm^{2}=\Pi_\pm$, $\Pi_\pm^{*}=\Pi_\pm$, $\operatorname{tr}\Pi_\pm=1$, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$. A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\vec u_n\cdot\vec\sigma)$ in matrix language — so the projectors carry two real parameters, and two plus two is four, the dimension of the normal elements. Physically $\tilde\Pi_{\mathrm{id},++}$ is the state the boost stretches and $\tilde\Pi_{\mathrm{id},--}$ the state it squeezes; for a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$ — "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
 
 | data | real parameters | what it fixes |
 |---|---|---|
 | spectrum $\{\mu,\mu^{-1}\}$ | $2$ | the boost magnitude and the rotation angle |
-| eigenprojectors $\{\Pi_+,\Pi_-\}$ | $2$ | the axis |
+| eigenprojectors $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$ | $2$ | the axis |
 | order | $1$ bit | which eigenvalue is associated with which projector |
 | sheet | $1$ bit | the sign of the rotor, invisible to the Lorentz transformation |
 | total | $4$ continuous | a normal element |

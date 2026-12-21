@@ -19,13 +19,13 @@ The article is the $\mathbb{C}_{\mathrm{spl}}$ instance of the quadratic family.
 **Definition.** The **split-complex algebra** is $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[j]$ with $j^2 = +1$. A general element is $z = a + ja'$ with $a, a' \in \mathbb{R}$; the **conjugation** is $\bar z = a - ja'$; the **norm** is $\langle z\rangle_{*} = z\bar z = a^2 - a'{}^2$, an indefinite form of inertia $(1,1)$; and the **idempotents** are
 
 $$
-\Pi_+ = \frac{1+j}{2}, \qquad \Pi_- = \frac{1-j}{2}, \qquad \Pi_\pm^2 = \Pi_\pm, \quad \Pi_+\Pi_- = 0, \quad \Pi_+ + \Pi_- = 1 .
+\Pi_{\mathrm{id},++} = \frac{1+j}{2}, \qquad \Pi_{\mathrm{id},--} = \frac{1-j}{2}, \qquad \Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}^2 = \Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}, \quad \Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--} = 0, \quad \Pi_{\mathrm{id},++} + \Pi_{\mathrm{id},--} = 1 .
 $$
 
 Every element decomposes uniquely as
 
 $$
-z = z_+\Pi_+ + z_-\Pi_-, \qquad z_+ = a+a', \quad z_- = a-a' ,
+z = z_+\Pi_{\mathrm{id},++} + z_-\Pi_{\mathrm{id},--}, \qquad z_+ = a+a', \quad z_- = a-a' ,
 $$
 
 and the **idempotent coordinates** $z_+, z_-$ are the values of $z$ under the two algebra homomorphisms $\mathbb{C}_{\mathrm{spl}} \to \mathbb{R}$ sending $j$ to $+1$ and to $-1$.
@@ -38,7 +38,7 @@ $$
 
 is an isomorphism of real vector spaces and of rings, with the product of $\mathbb{R}^2$ taken componentwise; its inverse is $\digamma_{\mathrm{map}}^{-1}(u,v) = \frac{u+v}{2} + j\,\frac{u-v}{2}$. The conjugation corresponds to the exchange of the two coordinates, $\digamma_{\mathrm{map}}(\bar z) = (z_-, z_+)$, and the norm corresponds to the product, $\langle z\rangle_{*} = z_+z_-$.
 
-**Proof.** The idempotents are the standard projections onto the two coordinates; linearity of $\digamma_{\mathrm{map}}$ is clear, and multiplicativity is the computation $\digamma_{\mathrm{map}}(zw) = (z_+w_+, z_-w_-)$, since $\Pi_+^2 = \Pi_+$, $\Pi_-^2 = \Pi_-$ and $\Pi_+\Pi_- = 0$. The inverse is verified by $z = z_+\Pi_+ + z_-\Pi_-$, and the conjugation is $\bar z = z_-\Pi_+ + z_+\Pi_-$, the exchange of the two coordinates. Finally $\langle z\rangle_{*} = z\bar z = z_+z_-$, by expanding $(z_+\Pi_+ + z_-\Pi_-)(z_-\Pi_+ + z_+\Pi_-)$ and using $\Pi_+^2 = \Pi_+$, $\Pi_-^2 = \Pi_-$, $\Pi_+\Pi_- = 0$, $\Pi_++\Pi_- = 1$.
+**Proof.** The idempotents are the standard projections onto the two coordinates; linearity of $\digamma_{\mathrm{map}}$ is clear, and multiplicativity is the computation $\digamma_{\mathrm{map}}(zw) = (z_+w_+, z_-w_-)$, since $\Pi_{\mathrm{id},++}^2 = \Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^2 = \Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--} = 0$. The inverse is verified by $z = z_+\Pi_{\mathrm{id},++} + z_-\Pi_{\mathrm{id},--}$, and the conjugation is $\bar z = z_-\Pi_{\mathrm{id},++} + z_+\Pi_{\mathrm{id},--}$, the exchange of the two coordinates. Finally $\langle z\rangle_{*} = z\bar z = z_+z_-$, by expanding $(z_+\Pi_{\mathrm{id},++} + z_-\Pi_{\mathrm{id},--})(z_-\Pi_{\mathrm{id},++} + z_+\Pi_{\mathrm{id},--})$ and using $\Pi_{\mathrm{id},++}^2 = \Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^2 = \Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--} = 0$, $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--} = 1$.
 
 ### The Quadratic Map on the Pair
 
@@ -66,7 +66,7 @@ and the orbit of $z$ under $f_c$ is bounded if and only if both orbits $g_+^n(z_
 
 ### The Norm and the Null Cone
 
-**Definition.** The **null cone** of $\mathbb{C}_{\mathrm{spl}}$ is the zero set of the norm, $\mathcal{N} = \{z : \langle z\rangle_{*} = 0\} = \mathbb{R}\Pi_+ \cup \mathbb{R}\Pi_-$, the union of the two **null lines** $z_- = 0$ and $z_+ = 0$; its elements other than $0$ are the zero divisors of the algebra.
+**Definition.** The **null cone** of $\mathbb{C}_{\mathrm{spl}}$ is the zero set of the norm, $\mathcal{N} = \{z : \langle z\rangle_{*} = 0\} = \mathbb{R}\Pi_{\mathrm{id},++} \cup \mathbb{R}\Pi_{\mathrm{id},--}$, the union of the two **null lines** $z_- = 0$ and $z_+ = 0$; its elements other than $0$ are the zero divisors of the algebra.
 
 **Theorem (the failure of the norm as an escape radius).** The norm is indefinite: there are nonzero $z$ with $\langle z\rangle_{*} = 0$, and along the null lines the norm vanishes while the orbit of $f_c$ may be unbounded. Hence no condition of the form $\langle z\rangle_{*} > R$ detects the escape, and there is no single radius in the norm that plays the role of the escape radius of the complex case.
 
@@ -134,7 +134,7 @@ so $\langle\cdot\rangle_{*}$ vanishes at the $n$-th step exactly when one of the
 
 ## Summary
 
-The split-complex quadratic family $f_c(z) = z^2+c$ on $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[j]$ is, through the idempotent decomposition $\digamma_{\mathrm{map}}(z) = (z_+,z_-) = (a+a',a-a')$, the pair of real quadratic maps $u \mapsto u^2+c_+$ and $v \mapsto v^2+c_-$ acting on the two coordinates. The critical set is the null cone $\mathcal{N}$ — the derivative is the multiplication by $2z$, singular exactly where $2z$ is a zero divisor — and the critical value of the point $0$ is $c$; the other critical points $t\Pi_\pm$ have the images $t^2\Pi_\pm+c$, and the orbit of $0$ is the pair of the two real critical orbits and is the orbit that defines the connectedness locus. The orbit of a point is bounded exactly when both coordinate orbits are bounded. The norm $N = a^2-a'{}^2 = z_+z_-$ is indefinite and vanishes on the two null lines; it cannot serve as an escape radius, and the escape is decided by the two real radii $R_\pm = \frac12(1+\sqrt{1+4|c_\pm|})$ separately, not by a single radius.
+The split-complex quadratic family $f_c(z) = z^2+c$ on $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[j]$ is, through the idempotent decomposition $\digamma_{\mathrm{map}}(z) = (z_+,z_-) = (a+a',a-a')$, the pair of real quadratic maps $u \mapsto u^2+c_+$ and $v \mapsto v^2+c_-$ acting on the two coordinates. The critical set is the null cone $\mathcal{N}$ — the derivative is the multiplication by $2z$, singular exactly where $2z$ is a zero divisor — and the critical value of the point $0$ is $c$; the other critical points $t\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ have the images $t^2\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}+c$, and the orbit of $0$ is the pair of the two real critical orbits and is the orbit that defines the connectedness locus. The orbit of a point is bounded exactly when both coordinate orbits are bounded. The norm $N = a^2-a'{}^2 = z_+z_-$ is indefinite and vanishes on the two null lines; it cannot serve as an escape radius, and the escape is decided by the two real radii $R_\pm = \frac12(1+\sqrt{1+4|c_\pm|})$ separately, not by a single radius.
 
 The connectedness locus is the square $\digamma_{\mathrm{map}}^{-1}([-2,\frac14]\times[-2,\frac14])$, the product of the two real Mandelbrot intervals, with vertices $\frac14$, $-\frac78\pm j\frac98$, $-2$, centre $-\frac78$ and side $\frac{9\sqrt2}{8}$; on the real axis it is the interval $[-2,\frac14]$ of the real quadratic family. The fractal content of the complex parameter plane — the Mandelbrot set and its hyperbolic components — is replaced here by the convex square, and the fractal content of the split family is carried by the Julia sets of the individual parameters, treated in *The Split-Complex Julia Sets*. The algebra, the idempotents and the null cone are those of *Split-Complex Algebra*, *Square Roots of One and the Idempotents of the Split-Complex Algebra* and *Split-Complex Null Quadric and Projective Geometry*; the real quadratic theory that the pair inherits is that of *The Mandelbrot Set and the Quadratic Family* and *The Escape Radius and the Green's Function*.
 
@@ -146,13 +146,13 @@ The connectedness locus is the square $\digamma_{\mathrm{map}}^{-1}([-2,\frac14]
 | $z = a + ja'$ | General element, $a, a'\in\mathbb{R}$ |
 | $\bar z = a-ja'$ | Conjugation |
 | $\langle z\rangle_{*} = a^2-a'{}^2 = z_+z_-$ | Norm, inertia $(1,1)$ |
-| $\Pi_\pm = \tfrac12(1\pm j)$ | Idempotents |
+| $\Pi_{\mathrm{id},++} = \tfrac12(1+j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1-j)$ | Idempotents |
 | $z_\pm = a\pm a'$ | Idempotent coordinates |
 | $\digamma_{\mathrm{map}}(z) = (z_+,z_-)$ | Isomorphism $\mathbb{C}_{\mathrm{spl}}\to\mathbb{R}^2$ |
 | $f_c(z) = z^2+c$ | The split-complex quadratic family |
 | $c_\pm = \gamma\pm\gamma'$ | Idempotent coordinates of $c = \gamma+j\gamma'$ |
 | $g_\pm$ | The two real quadratic maps $u\mapsto u^2+c_\pm$ |
-| $\mathcal{N} = \mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$ | Null cone, the two null lines |
+| $\mathcal{N} = \mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | Null cone, the two null lines |
 | $R_\pm = \tfrac12(1+\sqrt{1+4\lvert c_\pm\rvert})$ | The two real escape radii |
 | $M_{\mathbb{C}_{\mathrm{spl}}}$ | Connectedness locus, the square $\digamma_{\mathrm{map}}^{-1}([-2,\tfrac14]^2)$ |
 

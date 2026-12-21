@@ -85,7 +85,7 @@ A displacement, a squeeze or a Weyl element is an exponential of a generator. Th
 
 | # | Article | The exponential as written | What the exponent carries | What a single $\theta$ needs |
 | --- | --- | --- | --- | --- |
-| 1 | [Bogoliubov Transformations in Biquaternionic Form](../articles_physics/bogoliubov-transformations-in-biquaternionic-form.html) | $\exp(i\vartheta_{\mathrm{par}})$, $\exp(-i\vartheta_{\mathrm{par}}\tilde\Pi_{\mathrm{id},-})$ | the pairing angle and its action on the negative projector | none: a projector in the exponent |
+| 1 | [Bogoliubov Transformations in Biquaternionic Form](../articles_physics/bogoliubov-transformations-in-biquaternionic-form.html) | $\exp(i\vartheta_{\mathrm{par}})$, $\exp(-i\vartheta_{\mathrm{par}}\tilde\Pi_{\mathrm{id},--})$ | the pairing angle and its action on the negative projector | none: a projector in the exponent |
 | 2 | [Spin Squeezing and the Tavis–Cummings Model in Biquaternionic Form](../articles_physics/spin-squeezing-and-the-tavis-cummings-model-in-biquaternionic-form.html) | $\exp(-i\theta_{\mathrm{sqz}}\tilde{S}_{\Psi,\mathrm{tot},3}^{2}/\frac{1}{4\pi^{2}})$, $\exp(i\theta_{\mathrm{azm}})$ | the squeezing operator, quadratic in the spin | none: an operator in the exponent |
 | 3 | [Squeezing Beyond the Biquaternion Algebra](../articles_physics/squeezing-beyond-the-biquaternion-algebra.html) | $\exp(\,i\theta_{\mathrm{rat}}\sigma_1/2)$, $\exp(\,i\theta_{\mathrm{sqz}})$ | the squeezing generator outside the algebra | none: an operator in the exponent |
 | 4 | [The Biquaternion Framework and the Canonical Commutation Relation: An Independent Axiom](../articles_physics/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html) | $\exp(i\theta_{\mathrm{wyl},Q} Q)$, $\exp(-i\theta_{\mathrm{wyl}})$ | the Weyl displacement and its commutation phase | none: a displacement operator |
@@ -268,7 +268,7 @@ A new symbol takes a three-letter abbreviation of the quantity and is added to t
 
 ### What the register does not cover
 
-The fourteen articles of this file keep a generator in the exponent: $\tilde H_{\Psi,\mathrm{ham}}$, $\tilde H_{\mathrm{modular}}$, $\tilde S_{\Psi}$, $H$, $\sigma_i$, $\tilde\Pi_{\mathrm{id},-}$, $Q$ and the Moyal operator. A generator is not an angle, and no subscript replaces it. The register lists the angle beside the generator.
+The fourteen articles of this file keep a generator in the exponent: $\tilde H_{\Psi,\mathrm{ham}}$, $\tilde H_{\mathrm{modular}}$, $\tilde S_{\Psi}$, $H$, $\sigma_i$, $\tilde\Pi_{\mathrm{id},--}$, $Q$ and the Moyal operator. A generator is not an angle, and no subscript replaces it. The register lists the angle beside the generator.
 
 ## Part 4 — The Corpus in Numbers
 

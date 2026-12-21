@@ -74,7 +74,7 @@ J^2=1,\qquad J\Delta J=\Delta^{-1},\qquad \Delta^{it}\tilde A\,\Delta^{-it}=\sig
 $$
 with $\sigma_t^{\tilde\rho}(\tilde A)=\tilde\rho^{it}\tilde A\tilde\rho^{-it}$. The last identity is the modular theorem in this finite-dimensional form: the modular flow is the conjugation by the unitary $\tilde\rho^{it}$, and it is an inner automorphism of the algebra.
 
-For a qubit state $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$ with spectral decomposition $p_+\widetilde\Pi_{\mathrm{id},+}+p_-\widetilde\Pi_{\mathrm{id},-}$, the Hilbert–Schmidt space is four-dimensional over $\mathbb C$, and $S$ acts on matrix units by sending the $\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ block to its adjoint with the weight $\sqrt{p_m/p_n}$. The modular operator has eigenvalues $p_m/p_n$ on the corresponding off-diagonal blocks; $\Delta^{it}$ multiplies the $(m,n)$ block by $(p_m/p_n)^{it}$. Thus the modular flow rotates the matrix units by the log population ratio, which is the statement made in Bloch coordinates in the main text. The modular conjugation $J$ exchanges the two factors of the matrix algebra in the standard basis and leaves the diagonal block structure invariant; it depends on the choice of standard form, while the product $J\Delta^{1/2}=S$ and the automorphism group $\Delta^{it}(\cdot)\Delta^{-it}$ are intrinsic.
+For a qubit state $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$ with spectral decomposition $p_+\widetilde\Pi_{\mathrm{id},++}+p_-\widetilde\Pi_{\mathrm{id},--}$, the Hilbert–Schmidt space is four-dimensional over $\mathbb C$, and $S$ acts on matrix units by sending the $\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ block to its adjoint with the weight $\sqrt{p_m/p_n}$. The modular operator has eigenvalues $p_m/p_n$ on the corresponding off-diagonal blocks; $\Delta^{it}$ multiplies the $(m,n)$ block by $(p_m/p_n)^{it}$. Thus the modular flow rotates the matrix units by the log population ratio, which is the statement made in Bloch coordinates in the main text. The modular conjugation $J$ exchanges the two factors of the matrix algebra in the standard basis and leaves the diagonal block structure invariant; it depends on the choice of standard form, while the product $J\Delta^{1/2}=S$ and the automorphism group $\Delta^{it}(\cdot)\Delta^{-it}$ are intrinsic.
 
 **Comparison with the field-level theorem.** In a local von Neumann algebra the Tomita–Takesaki theorem is the assertion that the modular conjugation and modular operator attached to a cyclic separating vector generate the modular automorphism group. The finite-dimensional algebra is a type-I factor with a finite trace; every faithful state is represented by a positive invertible matrix, and the theorem reduces to the polar decomposition of the matrix involution. The field-level article owns the infinite-dimensional statement, the domain issues, the relation to local regions and the geometric modular Hamiltonian of special states. The finite-dimensional version is useful as a check: any proposed field-level identity must reduce to the matrix identity above on a finite mode truncation.
 
@@ -100,16 +100,16 @@ The shift reverses the operator order; it is not ordinary periodicity of the fix
 
 Take the shifted Hamiltonian
 $$
-\tilde H_{\Psi,\mathrm{ham}}=\omega\,\widetilde\Pi_{\mathrm{id},-},\qquad
-\widetilde\Pi_{\mathrm{id},-}=\frac12(e_t-i\vec e_z),\qquad \omega>0,
+\tilde H_{\Psi,\mathrm{ham}}=\omega\,\widetilde\Pi_{\mathrm{id},--},\qquad
+\widetilde\Pi_{\mathrm{id},--}=\frac12(e_t-i\vec e_z),\qquad \omega>0,
 $$
 with ground energy $0$ and excited energy $\omega$. Let $x=e^{-\beta\omega}$. Then
 $$
-\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},+}+x\widetilde\Pi_{\mathrm{id},-}}{1+x},
+\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},++}+x\widetilde\Pi_{\mathrm{id},--}}{1+x},
 \qquad
 p_0=\frac{1}{1+x},\qquad p_1=\frac{x}{1+x},
 $$
-and the thermal flow multiplies the corner unit $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$ by $e^{-it\omega}$ and the opposite corner $L^*$ by $e^{it\omega}$. In the Peirce matrix units,
+and the thermal flow multiplies the corner unit $L\in\widetilde\Pi_{\mathrm{id},++}\mathbb B\widetilde\Pi_{\mathrm{id},--}$ by $e^{-it\omega}$ and the opposite corner $L^*$ by $e^{it\omega}$. In the Peirce matrix units,
 $$
 \sigma_t(L)=e^{-it\omega}L,\qquad \sigma_t(L^*)=e^{it\omega}L^*.
 $$
@@ -120,17 +120,17 @@ $$
 =e^{\beta\omega}p_1=p_0
 =\omega_\beta(LL^*),
 $$
-where $L^*L=\widetilde\Pi_{\mathrm{id},-}$ and $LL^*=\widetilde\Pi_{\mathrm{id},+}$. The identity is exact and uses only $p_0/p_1=e^{\beta\omega}$.
+where $L^*L=\widetilde\Pi_{\mathrm{id},--}$ and $LL^*=\widetilde\Pi_{\mathrm{id},++}$. The identity is exact and uses only $p_0/p_1=e^{\beta\omega}$.
 
 At $\beta\omega=\log3$ we have $x=1/3$, $p_0=3/4$, $p_1=1/4$. The diagonal boundary check gives
 $$
-\omega_\beta(\widetilde\Pi_{\mathrm{id},-})=p_1=\frac14,
+\omega_\beta(\widetilde\Pi_{\mathrm{id},--})=p_1=\frac14,
 \qquad
-\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-}))=\frac14,
+\omega_\beta(\widetilde\Pi_{\mathrm{id},--}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},--}))=\frac14,
 $$
 and the off-diagonal check gives $e^{\beta\omega}p_1=3\cdot\frac14=\frac34=p_0$. The ratio $p_0/p_1=3$ is the Boltzmann factor for the gap. For the maximally mixed reference state at the same $\beta$, the modular flow would be generated by a central operator and no nontrivial KMS boundary survives; the thermal state is the nontrivial KMS state precisely because its weights are not equal.
 
-**A second check with an off-diagonal observable.** Let $\tilde A=L+L^*$, with $L$ the same corner unit; then $\tilde A^2=e_t$ and $\tilde A$ has eigenvalues $\pm1$. Since $\sigma_t(\tilde A)=e^{-it\omega}L+e^{it\omega}L^*$ and $LL^*=\widetilde\Pi_{\mathrm{id},+}$, $L^*L=\widetilde\Pi_{\mathrm{id},-}$, the two-point function is
+**A second check with an off-diagonal observable.** Let $\tilde A=L+L^*$, with $L$ the same corner unit; then $\tilde A^2=e_t$ and $\tilde A$ has eigenvalues $\pm1$. Since $\sigma_t(\tilde A)=e^{-it\omega}L+e^{it\omega}L^*$ and $LL^*=\widetilde\Pi_{\mathrm{id},++}$, $L^*L=\widetilde\Pi_{\mathrm{id},--}$, the two-point function is
 $$
 F_{\tilde A,\tilde A}(t)
 =\omega_\beta\!\left(\tilde A\,\sigma_t(\tilde A)\right)
@@ -172,7 +172,7 @@ is the quantitative form of the same statement. A non-Gibbs state has a positive
 
 ## Numerical Table of the Two-Level KMS Checks
 
-For the shifted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $x=e^{-\beta\omega}$, the weights and the detailed-balance ratio are:
+For the shifted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},--}$ and $x=e^{-\beta\omega}$, the weights and the detailed-balance ratio are:
 
 | $t=\beta\omega$ | $p_0$ | $p_1$ | $p_0/p_1=e^t$ |
 |---:|---:|---:|---:|
@@ -184,7 +184,7 @@ For the shifted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\
 | $5$ | $0.993307$ | $0.006693$ | $148.413159$ |
 | $10$ | $0.999955$ | $0.000045$ | $22026.465795$ |
 
-The exact entries at $t=\log3$ are $p_0=3/4$ and $p_1=1/4$. The table can be read as a check of the boundary relation in three ways. First, the diagonal boundary at $t=0$ gives $\omega_\beta(\widetilde\Pi_{\mathrm{id},-})=\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-}))=p_1$; the column $p_1$ is that value. Second, the off-diagonal boundary with the corner unit gives $e^tp_1=p_0$; the last column is exactly the ratio of the first two columns. Third, the two-point function $F_{\tilde A,\tilde A}(t)=p_0e^{it\omega}+p_1e^{-it\omega}$ for $\tilde A=L+L^*$ has at $t+i\beta$ the value
+The exact entries at $t=\log3$ are $p_0=3/4$ and $p_1=1/4$. The table can be read as a check of the boundary relation in three ways. First, the diagonal boundary at $t=0$ gives $\omega_\beta(\widetilde\Pi_{\mathrm{id},--})=\omega_\beta(\widetilde\Pi_{\mathrm{id},--}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},--}))=p_1$; the column $p_1$ is that value. Second, the off-diagonal boundary with the corner unit gives $e^tp_1=p_0$; the last column is exactly the ratio of the first two columns. Third, the two-point function $F_{\tilde A,\tilde A}(t)=p_0e^{it\omega}+p_1e^{-it\omega}$ for $\tilde A=L+L^*$ has at $t+i\beta$ the value
 $$
 p_0e^{-\beta\omega}+p_1e^{\beta\omega}=1,
 $$
@@ -199,7 +199,7 @@ $$
 \tilde\rho=\frac12\bigl(e_t+i\vec s\cdot\vec e\bigr),
 \qquad |\vec s|\le1.
 $$
-Choose the Hamiltonian axis as the third axis, $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$, and write the Gibbs state as $\tilde\rho_\beta=\tfrac12(e_t+i s_0\vec e_z)$ with
+Choose the Hamiltonian axis as the third axis, $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},--}$, and write the Gibbs state as $\tilde\rho_\beta=\tfrac12(e_t+i s_0\vec e_z)$ with
 $$
 s_0=\frac{p_0-p_1}{p_0+p_1}=\tanh\frac{\beta\omega}{2}\in(-1,1).
 $$
@@ -208,8 +208,8 @@ The thermal flow acts on an observable by $\sigma_t(\tilde A)=e^{itH}\tilde A e^
 **The non-Gibbs case.** For a general faithful state $\tilde\rho$ with Bloch vector $\vec s$, the modular Hamiltonian is
 $$
 \tilde K=-\log\tilde\rho
-=-\log\!\left(\frac{1+|\vec s|}{2}\right)\widetilde\Pi_{\mathrm{id},+}(\vec n)
--\log\!\left(\frac{1-|\vec s|}{2}\right)\widetilde\Pi_{\mathrm{id},-}(\vec n),
+=-\log\!\left(\frac{1+|\vec s|}{2}\right)\widetilde\Pi_{\mathrm{id},++}(\vec n)
+-\log\!\left(\frac{1-|\vec s|}{2}\right)\widetilde\Pi_{\mathrm{id},--}(\vec n),
 $$
 where $\vec n=\vec s/|\vec s|$ and the projectors are along $\vec n$. The modular flow rotates about $\vec n$ with angular frequency
 $$
@@ -240,7 +240,7 @@ If each factor is KMS at the same $\beta$, the product is KMS at $\beta$. If the
 
 ## Explicit Two-by-Two Check of the KMS Conditions
 
-In the energy idempotent basis $(\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-})$, the shifted qubit data are
+In the energy idempotent basis $(\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--})$, the shifted qubit data are
 $$
 \tilde H_{\Psi,\mathrm{ham}}=\begin{pmatrix}0&0\\0&\omega\end{pmatrix},
 \qquad
@@ -251,7 +251,7 @@ p_1=\frac{e^{-\beta\omega}}{1+e^{-\beta\omega}}.
 $$
 The corner units are
 $$
-L=\widetilde\Pi_{\mathrm{id},+}L\widetilde\Pi_{\mathrm{id},-}
+L=\widetilde\Pi_{\mathrm{id},++}L\widetilde\Pi_{\mathrm{id},--}
 =\begin{pmatrix}0&1\\0&0\end{pmatrix},
 \qquad
 L^*=\begin{pmatrix}0&0\\1&0\end{pmatrix}.
@@ -264,19 +264,19 @@ e^{it\tilde H_{\Psi,\mathrm{ham}}}=\begin{pmatrix}1&0\\0&e^{it\omega}\end{pmatri
 \qquad
 \sigma_t(L^*)=\begin{pmatrix}0&0\\e^{it\omega}&0\end{pmatrix}.
 $$
-The two diagonal products are $L^*L=\operatorname{diag}(0,1)=\widetilde\Pi_{\mathrm{id},-}$ and $LL^*=\operatorname{diag}(1,0)=\widetilde\Pi_{\mathrm{id},+}$. At $t=0$ the KMS boundary for $a=L^*$, $b=L$ reads
+The two diagonal products are $L^*L=\operatorname{diag}(0,1)=\widetilde\Pi_{\mathrm{id},--}$ and $LL^*=\operatorname{diag}(1,0)=\widetilde\Pi_{\mathrm{id},++}$. At $t=0$ the KMS boundary for $a=L^*$, $b=L$ reads
 $$
 2\,\mathrm{Sc}\!\left(\tilde\rho_\beta L^*\sigma_{i\beta}(L)\right)
 =2\,\mathrm{Sc}\!\left(\tilde\rho_\beta L^*e^{\beta\omega}L\right)
 =e^{\beta\omega}p_1=p_0
 =2\,\mathrm{Sc}(\tilde\rho_\beta L L^*).
 $$
-In matrix entries the left side is $e^{\beta\omega}\cdot p_1$ and the right side is $p_0$; the identity follows directly from $p_0/p_1=e^{\beta\omega}$. The off-diagonal boundary check is equally transparent: for $a=\widetilde\Pi_{\mathrm{id},+}$, $b=L$,
+In matrix entries the left side is $e^{\beta\omega}\cdot p_1$ and the right side is $p_0$; the identity follows directly from $p_0/p_1=e^{\beta\omega}$. The off-diagonal boundary check is equally transparent: for $a=\widetilde\Pi_{\mathrm{id},++}$, $b=L$,
 $$
-2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\widetilde\Pi_{\mathrm{id},+}\sigma_{i\beta}(L)\right)
-=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\widetilde\Pi_{\mathrm{id},+}e^{\beta\omega}L\right)=0,
+2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\widetilde\Pi_{\mathrm{id},++}\sigma_{i\beta}(L)\right)
+=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\widetilde\Pi_{\mathrm{id},++}e^{\beta\omega}L\right)=0,
 $$
-because the product $\widetilde\Pi_{\mathrm{id},+}L$ has a zero column; and on the other side $2\,\mathrm{Sc}(\tilde\rho_\beta L\widetilde\Pi_{\mathrm{id},+})=0$. The zero off-diagonal components of the Gibbs state are exactly the statement that the boundary condition has no inhomogeneous solution at finite $\beta$.
+because the product $\widetilde\Pi_{\mathrm{id},++}L$ has a zero column; and on the other side $2\,\mathrm{Sc}(\tilde\rho_\beta L\widetilde\Pi_{\mathrm{id},++})=0$. The zero off-diagonal components of the Gibbs state are exactly the statement that the boundary condition has no inhomogeneous solution at finite $\beta$.
 
 **The general matrix element.** For arbitrary $2\times2$ matrices $A,B$, the two-point function is
 $$

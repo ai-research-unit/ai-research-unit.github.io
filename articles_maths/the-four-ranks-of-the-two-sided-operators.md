@@ -6,7 +6,7 @@
 
 **The order of the article.** The rank of a product comes first, then the strata on the cone, then the same count for the one-sided families. The general order follows, and the failure of the rank to separate points closes the article.
 
-**It assumes** *The Two-Sided Operators and the Segre Cone*, *The Left Ideals and the Image of a Left Multiplication* and *Regularity and Non-Regularity in the Biquaternion Algebra*. **The row of the elements is** where invertibility is decided by the norm; here the same decision is read as the rank of an operator.
+**It assumes** *The Two-Sided Operators and the Segre Cone*, *The Left Ideals and the Image of a Left Multiplication* and *Introduction to the Four Strata of Regularity and Radiality*. **The row of the elements is** where invertibility is decided by the norm; here the same decision is read as the rank of an operator.
 
 **The result in one line.** The rank of a two-sided operator takes the value four on the invertible pairs, two on the products with exactly one degenerate factor, one on the products of two degenerate factors, and zero at the vertex; the value three never occurs.
 
@@ -121,7 +121,7 @@ so the rank of a two-sided operator takes the four values of the table.
 ## Further Reading
 
 - [The Two-Sided Operators and the Segre Cone](the-two-sided-operators-and-the-segre-cone.html), for the cone on which the strata are cut.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the criterion of invertibility.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the criterion of invertibility.
 - [The Length and the Two Ranks](the-length-and-the-two-ranks.html), for the second invariant.
 - [The Spin-Zero Carrier and the Rank Strata](the-spin-zero-carrier-and-the-rank-strata.html), for the rank restricted to the scalar line.
 - [The Left Ideals and the Image of a Left Multiplication](the-left-ideals-and-the-image-of-a-left-multiplication.html), for the images of the one-sided families.

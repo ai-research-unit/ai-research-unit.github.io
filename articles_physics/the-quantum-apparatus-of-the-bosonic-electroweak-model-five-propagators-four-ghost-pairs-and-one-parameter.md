@@ -24,10 +24,10 @@ The five types are massive vector, photon, Goldstone, ghost and physical scalar.
 
 ## The Five Propagator Types
 
-For a field with mass $M$ and the projectors $P_{ij}=\delta_{ij}+p_ip_j/\Pi$, $L_{ij}=-p_ip_j/\Pi$ ($\Pi=-p_ip_i$),
+For a field with mass $M$ and the projectors $P_{ij}=\delta_{ij}+p_ip_j/p^{2}$, $L_{ij}=-p_ip_j/p^{2}$ ($p^{2}=-p_ip_i$),
 
 $$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\zeta L_{ij}}{\Pi-\zeta M^2}.
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\zeta L_{ij}}{p^{2}-\zeta M^2}.
 $$
 
 | Type | Realisation | Multiplicity | Pole |
@@ -38,7 +38,7 @@ $$
 | ghost | charged pair, neutral, photon | $4$ pairs | $\zeta M^2$ or $0$ |
 | physical scalar | $h$ | $1$ | $m_h^2$ |
 
-The photon is the $M=0$ case of the massive-vector formula, with the $\zeta$-pole absent because there is no mass to create it. The physical residue at $\Pi=M^2$ is $P_{ij}$ and carries no $\zeta$. The scalar pole at $\Pi=m_h^2$ is physical.
+The photon is the $M=0$ case of the massive-vector formula, with the $\zeta$-pole absent because there is no mass to create it. The physical residue at $p^{2}=M^2$ is $P_{ij}$ and carries no $\zeta$. The scalar pole at $p^{2}=m_h^2$ is physical.
 
 ## The Four Ghost Pairs
 
@@ -68,7 +68,7 @@ The parameter $\zeta$ appears in three places: the Goldstone mass, the ghost mas
 - $\zeta\to0$: Landau gauge, Goldstones and ghosts massless, transverse vector propagator;
 - $\zeta\to\infty$: unitary gauge, ghosts and Goldstones decouple, Proca propagator.
 
-The unitary propagator is the $\zeta\to\infty$ limit because $p_ip_j=-\Pi L_{ij}$. The Goldstone equivalence theorem relates the longitudinal vector polarisation to the Goldstone amplitude up to $M/E$ corrections.
+The unitary propagator is the $\zeta\to\infty$ limit because $p_ip_j=-p^{2} L_{ij}$. The Goldstone equivalence theorem relates the longitudinal vector polarisation to the Goldstone amplitude up to $M/E$ corrections.
 
 ## The Physical Count
 
@@ -120,10 +120,10 @@ D_{\imath\jmath}(p)
 \frac{p_\imath p_\jmath}{p^2}\left(1-\xi\right).
 $$
 
-The first term is transverse and has the physical pole at $p^2=M^2$; the second term is longitudinal and has the gauge-dependent pole at $p^2=\xi M^2$. The Residue of the physical pole is independent of $\xi$; the longitudinal pole is cancelled by the Goldstone and ghost propagators in loops and is absent from physical amplitudes. In the spatial-transverse/longitudinal projector notation with $\Pi=-p^2$ and $P_{ij}=\delta_{ij}+p_ip_j/\Pi$, $L_{ij}=-p_ip_j/\Pi$, the same formula reads
+The first term is transverse and has the physical pole at $p^2=M^2$; the second term is longitudinal and has the gauge-dependent pole at $p^2=\xi M^2$. The Residue of the physical pole is independent of $\xi$; the longitudinal pole is cancelled by the Goldstone and ghost propagators in loops and is absent from physical amplitudes. In the spatial-transverse/longitudinal projector notation with $p^{2}=-p^2$ and $P_{ij}=\delta_{ij}+p_ip_j/p^{2}$, $L_{ij}=-p_ip_j/p^{2}$, the same formula reads
 
 $$
-D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\xi L_{ij}}{\Pi-\xi M^2}.
+D_{ij}(p)=\frac{P_{ij}}{p^{2}-M^2}+\frac{\xi L_{ij}}{p^{2}-\xi M^2}.
 $$
 
 The Goldstone propagator is $i/(p^2-\xi M^2+i\varepsilon)$ for each of the three Goldstones; the ghost propagator is $i/(p^2-\xi M^2+i\varepsilon)$ with the Grassmann minus sign at loops; the photon propagator is the $M=0$ limit of the vector formula,
@@ -181,7 +181,7 @@ The apparatus contains no spin-half propagator, no Yukawa ghost, no colour ghost
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi$ | Positive momentum invariant |
+| $p^{2}$ | Positive momentum invariant |
 | $P,L$ | Transverse and longitudinal projectors |
 | $\zeta$ | $R_\xi$ gauge parameter |
 | $G_{\pm},G_{0}$ | Goldstones |

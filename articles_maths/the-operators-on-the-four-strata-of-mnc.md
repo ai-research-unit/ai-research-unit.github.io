@@ -55,7 +55,7 @@ $$
 
 ## Where the Norm Enters
 
-**The biquaternion case.** In $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ the reduced norm is $N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, which is the determinant, and the "eigenvalues" are the two component values $Q_{\mathrm{id},\pm}$. The two predicates are $N\neq0$ and $Q_{\mathrm{id},+}\neq Q_{\mathrm{id},-}$, and the strata are the complement of three lines, the two punctured hyperplanes, the punctured central line and the origin.
+**The biquaternion case.** In $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ the reduced norm is $N=Q_+Q_-$, which is the determinant, and the "eigenvalues" are the two component values $Q_{\pm}$. The two predicates are $N\neq0$ and $Q_+\neq Q_-$, and the strata are the complement of three lines, the two punctured hyperplanes, the punctured central line and the origin.
 
 **Why the shapes differ.** The algebra $\mathbb{B}_{\mathrm{red}}$ is commutative and reduced, of complex dimension two. $M_n$ is noncommutative and not reduced for $n\ge2$: it contains nilpotents. The nilpotents of $M_n$ lie in $\Sigma_{00}$ whenever $n\ge2$, and they form a cone of dimension $n^2-n$, which at $n=2$ is a quadric cone of dimension two, not a point.
 

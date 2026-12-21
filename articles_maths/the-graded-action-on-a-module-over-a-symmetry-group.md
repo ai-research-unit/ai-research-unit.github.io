@@ -59,17 +59,17 @@ $$
 \rho\circ\alpha : g \longmapsto \rho\bigl(\alpha(g)\bigr) = \rho\bigl(\varepsilon(g)\bigr)\,\rho(g),
 $$
 
-equal to $\rho(g)$ on the even part and to $\rho(z)\rho(g)$ on the odd part; when the central sign element acts on the module by the parity operator, $\rho(z) = \Pi$, this reads
+equal to $\rho(g)$ on the even part and to $\rho(z)\rho(g)$ on the odd part; when the central sign element acts on the module by the parity operator, $\rho(z) = \mathsf{P}$, this reads
 
 $$
-\boxed{\;\rho\bigl(\alpha(g)\bigr) = \Pi^{\,|g|}\,\rho(g), \qquad g \in G\;},
+\boxed{\;\rho\bigl(\alpha(g)\bigr) = \mathsf{P}^{\,|g|}\,\rho(g), \qquad g \in G\;},
 $$
 
 so that the twist by the grade involution is the identity on the even coset and the parity operator on the odd one. The map $\rho\circ\alpha$ is again a graded action, with the same even part and the opposite odd part, and it is the module-level **parity-reversed action**.
 
-**Proof.** By the definition of α, $\alpha(g) = \varepsilon(g)g$ with $\varepsilon(g) \in \{e,z\}$, so $\rho(\alpha(g)) = \rho(\varepsilon(g))\rho(g)$, and $\rho(\varepsilon(g))$ is $\rho(e) = \mathrm{id}$ on the even coset and $\rho(z)$ on the odd one. If $\rho(z) = \Pi$ then $\rho(\alpha(g)) = \Pi^{|g|}\rho(g)$, which is the displayed form. Multiplicativity and the parity condition for $\rho\circ\alpha$ are inherited from $\rho$ and $\alpha$, so it is a graded action.
+**Proof.** By the definition of α, $\alpha(g) = \varepsilon(g)g$ with $\varepsilon(g) \in \{e,z\}$, so $\rho(\alpha(g)) = \rho(\varepsilon(g))\rho(g)$, and $\rho(\varepsilon(g))$ is $\rho(e) = \mathrm{id}$ on the even coset and $\rho(z)$ on the odd one. If $\rho(z) = \mathsf{P}$ then $\rho(\alpha(g)) = \mathsf{P}^{|g|}\rho(g)$, which is the displayed form. Multiplicativity and the parity condition for $\rho\circ\alpha$ are inherited from $\rho$ and $\alpha$, so it is a graded action.
 
-**Remark.** The identity is the module form of the parity sign of *The Signed Two-Sided Operator on a Symmetry Group*: the central sign element $z$ of the group acts on the module by the parity operator, $\rho(z) = \Pi$, and the grade involution of the group and the parity of the module are then the same sign read on the two sides. The twisted action $\rho\circ\alpha$ is what the signed operators of the preceding articles induce on a module.
+**Remark.** The identity is the module form of the parity sign of *The Signed Two-Sided Operator on a Symmetry Group*: the central sign element $z$ of the group acts on the module by the parity operator, $\rho(z) = \mathsf{P}$, and the grade involution of the group and the parity of the module are then the same sign read on the two sides. The twisted action $\rho\circ\alpha$ is what the signed operators of the preceding articles induce on a module.
 
 ## The Sign Rule
 
@@ -125,7 +125,7 @@ and the rule is the sign rule of the odd part of the action.
 
 ## Summary
 
-A module over a symmetry group is a linear space with a linear action, equivalently a module over the group algebra; the geometric instances are the functions of the space, the exterior algebra of a quadratic space and the Clifford module. When the group is graded and the module is graded, the **graded action** is the action with $\rho(g)M_i \subseteq M_{i+|g|}$: even elements preserve the parity and odd elements reverse it, and the decomposition $\rho = \rho_0\oplus\rho_1$ separates the parity-preserving part of the even subgroup from the parity-reversing isomorphisms of the odd coset. The grade involution twists the action to $\rho(\alpha(g)) = \rho(\varepsilon(g))\rho(g) = \Pi^{\,|g|}\rho(g)$, the identity on the even coset and the parity operator on the odd one; the central sign element acts as the parity operator. The **sign rule** is the Koszul sign $(-1)^{|m||n|}$, appearing in the equivariance of the flip $\tau(m\otimes n) = (-1)^{|m||n|}n\otimes m$ for the diagonal action and in the graded Leibniz rule $D(mn) = (Dm)n + (-1)^{|D||m|}m(Dn)$ of an odd derivation; it is the parity of the graded structure and not an independent axiom. The fixed space of the even subgroup is graded; a fixed vector of an odd element need not be homogeneous, its two parities being exchanged by the element, and the fixed submodule of the full group is graded exactly when the odd part moves no invariant. No adjoint is taken; the adjoint action on the endomorphism module is the group `- * Operator Theory`.
+A module over a symmetry group is a linear space with a linear action, equivalently a module over the group algebra; the geometric instances are the functions of the space, the exterior algebra of a quadratic space and the Clifford module. When the group is graded and the module is graded, the **graded action** is the action with $\rho(g)M_i \subseteq M_{i+|g|}$: even elements preserve the parity and odd elements reverse it, and the decomposition $\rho = \rho_0\oplus\rho_1$ separates the parity-preserving part of the even subgroup from the parity-reversing isomorphisms of the odd coset. The grade involution twists the action to $\rho(\alpha(g)) = \rho(\varepsilon(g))\rho(g) = \mathsf{P}^{\,|g|}\rho(g)$, the identity on the even coset and the parity operator on the odd one; the central sign element acts as the parity operator. The **sign rule** is the Koszul sign $(-1)^{|m||n|}$, appearing in the equivariance of the flip $\tau(m\otimes n) = (-1)^{|m||n|}n\otimes m$ for the diagonal action and in the graded Leibniz rule $D(mn) = (Dm)n + (-1)^{|D||m|}m(Dn)$ of an odd derivation; it is the parity of the graded structure and not an independent axiom. The fixed space of the even subgroup is graded; a fixed vector of an odd element need not be homogeneous, its two parities being exchanged by the element, and the fixed submodule of the full group is graded exactly when the odd part moves no invariant. No adjoint is taken; the adjoint action on the endomorphism module is the group `- * Operator Theory`.
 
 ## Summary of Notation
 
@@ -135,8 +135,8 @@ A module over a symmetry group is a linear space with a linear action, equivalen
 | $\rho : G \to GL(M)$ | the action; the graded action when $\rho(g)M_i\subseteq M_{i+|g|}$ |
 | $|g|$, $|m|$ | the parity of a homogeneous element |
 | $kG$ | the group algebra, a graded algebra |
-| $\Pi$ | the parity operator, $+1$ on $M_0$ and $-1$ on $M_1$ |
-| $\rho(\alpha(g)) = \Pi^{\,|g|}\rho(g)$ | the action twisted by the grade involution |
+| $\mathsf{P}$ | the parity operator, $+1$ on $M_0$ and $-1$ on $M_1$ |
+| $\rho(\alpha(g)) = \mathsf{P}^{\,|g|}\rho(g)$ | the action twisted by the grade involution |
 | $\tau(m\otimes n) = (-1)^{|m||n|}n\otimes m$ | the Koszul flip; the sign rule |
 | $D(mn) = (Dm)n + (-1)^{|D||m|}m(Dn)$ | the graded Leibniz rule |
 | $M^G$, $M_G$ | fixed submodule and coinvariants |

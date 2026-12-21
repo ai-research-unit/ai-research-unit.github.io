@@ -45,7 +45,7 @@ $$
 $$
 
 **Where the coefficient comes from.** The vacuum polarisation's finite part is
-$\Pi(k^{2})=\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$. The renormalised charge is the
+$\Sigma(k^{2})=\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$. The renormalised charge is the
 propagator's residue at zero momentum, and the residue's scale dependence is the derivative of that logarithm. One
 species of unit charge therefore contributes $\frac{2}{3\pi}$ to $\beta/\alpha_u^{2}$; the factor two is the one that
 distinguishes the photon self-energy's coefficient $\frac{2\pi\alpha_u}{3\pi}$ from the running's $\frac{4\pi\alpha_u}{3\pi}$, and

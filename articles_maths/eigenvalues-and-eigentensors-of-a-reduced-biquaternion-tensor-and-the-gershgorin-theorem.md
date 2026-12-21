@@ -18,35 +18,35 @@ The article defines the problem, proves the reduction to the two complex coordin
 
 **Remark (the two sides).** The algebra is commutative, so the eigenvalue may be written on either side of $X$, $AX=\lambda X=X\lambda$; there is no asymmetric spectrum as in the quaternion case.
 
-**Theorem (the coordinate reduction).** Write $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$, $X=X_{(1)}\Pi_{\mathrm{id},+}+X_{(2)}\Pi_{\mathrm{id},-}$ and $\lambda=\lambda_{(1)}\Pi_{\mathrm{id},+}+\lambda_{(2)}\Pi_{\mathrm{id},-}$. Then $AX=\lambda X$ if and only if
+**Theorem (the coordinate reduction).** Write $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$, $X=X_{(1)}\Pi_{\mathrm{id},++}+X_{(2)}\Pi_{\mathrm{id},--}$ and $\lambda=\lambda_{(1)}\Pi_{\mathrm{id},++}+\lambda_{(2)}\Pi_{\mathrm{id},--}$. Then $AX=\lambda X$ if and only if
 $$
 A_{(1)}X_{(1)}=\lambda_{(1)}X_{(1)},\qquad A_{(2)}X_{(2)}=\lambda_{(2)}X_{(2)}.
 $$
 
-*Proof.* The idempotents are orthogonal and idempotent, $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ and $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$, and the algebra is commutative, so $AX=A_{(1)}X_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}X_{(2)}\Pi_{\mathrm{id},-}$ and $\lambda X=\lambda_{(1)}X_{(1)}\Pi_{\mathrm{id},+}+\lambda_{(2)}X_{(2)}\Pi_{\mathrm{id},-}$; the two sides are equal exactly when the two coordinates are equal.
+*Proof.* The idempotents are orthogonal and idempotent, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ and $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$, and the algebra is commutative, so $AX=A_{(1)}X_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}X_{(2)}\Pi_{\mathrm{id},--}$ and $\lambda X=\lambda_{(1)}X_{(1)}\Pi_{\mathrm{id},++}+\lambda_{(2)}X_{(2)}\Pi_{\mathrm{id},--}$; the two sides are equal exactly when the two coordinates are equal.
 
 ## The Spectrum as the Union of the Two Coordinate Spectra
 
 **Theorem (the spectrum is the union of the two coordinate spectra).**
 $$
 \boxed{\;
-\sigma(A)=\bigl\{\lambda_{(1)}\Pi_{\mathrm{id},+}+\lambda_{(2)}\Pi_{\mathrm{id},-}:\lambda_{(1)}\in\sigma(A_{(1)})\ \text{or}\ \lambda_{(2)}\in\sigma(A_{(2)})\bigr\}
+\sigma(A)=\bigl\{\lambda_{(1)}\Pi_{\mathrm{id},++}+\lambda_{(2)}\Pi_{\mathrm{id},--}:\lambda_{(1)}\in\sigma(A_{(1)})\ \text{or}\ \lambda_{(2)}\in\sigma(A_{(2)})\bigr\}
 \;}.
 $$
 
-*Proof.* If $\lambda$ is an eigenvalue with eigentensor $X$, then $X\neq0$, so at least one coordinate $X_{(i)}$ is nonzero, and the coordinate equation of the reduction makes $\lambda_{(i)}$ an eigenvalue of $A_{(i)}$. Conversely, if $\lambda_{(1)}\in\sigma(A_{(1)})$ with eigentensor $Y\neq0$, the tensor $X=Y\Pi_{\mathrm{id},+}$ is nonzero and $AX=\lambda X$ for every $\lambda_{(2)}$, because the second coordinate of $X$ vanishes; symmetrically for the second coordinate.
+*Proof.* If $\lambda$ is an eigenvalue with eigentensor $X$, then $X\neq0$, so at least one coordinate $X_{(i)}$ is nonzero, and the coordinate equation of the reduction makes $\lambda_{(i)}$ an eigenvalue of $A_{(i)}$. Conversely, if $\lambda_{(1)}\in\sigma(A_{(1)})$ with eigentensor $Y\neq0$, the tensor $X=Y\Pi_{\mathrm{id},++}$ is nonzero and $AX=\lambda X$ for every $\lambda_{(2)}$, because the second coordinate of $X$ vanishes; symmetrically for the second coordinate.
 
 **Corollary (the source's pairing theorem).** An eigenvalue $\lambda$ has an eigentensor with both coordinates nonzero if and only if $\lambda_{(1)}\in\sigma(A_{(1)})$ and $\lambda_{(2)}\in\sigma(A_{(2)})$. The source writes the two complex tensors $B_{1}$ and $B_{2}$; they are $A_{(1)}$ and $A_{(2)}$ here.
 
-*Proof.* If $X$ has both coordinates nonzero, the two coordinate equations hold with $X_{(i)}\neq0$, so each $\lambda_{(i)}$ is an eigenvalue of $A_{(i)}$. Conversely, given nonzero eigentensors $Y_{1}$ of $A_{(1)}$ and $Y_{2}$ of $A_{(2)}$, the tensor $X=Y_{1}\Pi_{\mathrm{id},+}+Y_{2}\Pi_{\mathrm{id},-}$ has $X_{(1)}=Y_{1}$ and $X_{(2)}=Y_{2}$, both nonzero, and $AX=A_{(1)}Y_{1}\Pi_{\mathrm{id},+}+A_{(2)}Y_{2}\Pi_{\mathrm{id},-}=\lambda_{(1)}Y_{1}\Pi_{\mathrm{id},+}+\lambda_{(2)}Y_{2}\Pi_{\mathrm{id},-}=\lambda X$.
+*Proof.* If $X$ has both coordinates nonzero, the two coordinate equations hold with $X_{(i)}\neq0$, so each $\lambda_{(i)}$ is an eigenvalue of $A_{(i)}$. Conversely, given nonzero eigentensors $Y_{1}$ of $A_{(1)}$ and $Y_{2}$ of $A_{(2)}$, the tensor $X=Y_{1}\Pi_{\mathrm{id},++}+Y_{2}\Pi_{\mathrm{id},--}$ has $X_{(1)}=Y_{1}$ and $X_{(2)}=Y_{2}$, both nonzero, and $AX=A_{(1)}Y_{1}\Pi_{\mathrm{id},++}+A_{(2)}Y_{2}\Pi_{\mathrm{id},--}=\lambda_{(1)}Y_{1}\Pi_{\mathrm{id},++}+\lambda_{(2)}Y_{2}\Pi_{\mathrm{id},--}=\lambda X$.
 
-**Remark (the labels of the source).** The source labels its idempotents $e_{1}=\tfrac12(1-i\vec u_{\mathrm r})$ and $e_{2}=\tfrac12(1+i\vec u_{\mathrm r})$, the reverse of $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$. Its display $q=(a+b)e_{1}+(a-b)e_{2}$ gives $a-bi\vec u_{\mathrm r}$, so the labels are interchanged in that display; with the labels read the other way, its $B_{1}$, the sum of its two complex tensors, is the $\Pi_{\mathrm{id},+}$ coordinate $A_{(1)}$ and its $B_{2}$, their difference, is $A_{(2)}$.
+**Remark (the labels of the source).** The source labels its idempotents $e_{1}=\tfrac12(1-i\vec u_{\mathrm r})$ and $e_{2}=\tfrac12(1+i\vec u_{\mathrm r})$, the reverse of $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$. Its display $q=(a+b)e_{1}+(a-b)e_{2}$ gives $a-bi\vec u_{\mathrm r}$, so the labels are interchanged in that display; with the labels read the other way, its $B_{1}$, the sum of its two complex tensors, is the $\Pi_{\mathrm{id},++}$ coordinate $A_{(1)}$ and its $B_{2}$, their difference, is $A_{(2)}$.
 
-**Remark (the hypothesis of the source).** The source states the equivalence for an arbitrary eigentensor, and the "only if" direction then fails when one idempotent coordinate of the eigentensor vanishes: for $A=\mathrm I$ of order two and $\lambda=\Pi_{\mathrm{id},+}+100\Pi_{\mathrm{id},-}$, the tensor $X$ with the entry $\Pi_{\mathrm{id},+}$ at the first row and first column and zeros elsewhere has $X_{(2)}=0$ and $AX=\lambda X$; the source writes $X=X_{1}+X_{2}i\vec u_{\mathrm r}$, so its second condition would require $X_{1}-X_{2}=X_{(2)}$ to be a nonzero eigentensor of $B_{2}$, and it is the zero tensor; the zero tensor is not an eigentensor, so the condition fails and $\lambda_{(2)}$ is not made an eigenvalue, while the left-hand side holds. The restriction to the eigentensors with both coordinates nonzero is what the equivalence needs.
+**Remark (the hypothesis of the source).** The source states the equivalence for an arbitrary eigentensor, and the "only if" direction then fails when one idempotent coordinate of the eigentensor vanishes: for $A=\mathrm I$ of order two and $\lambda=\Pi_{\mathrm{id},++}+100\Pi_{\mathrm{id},--}$, the tensor $X$ with the entry $\Pi_{\mathrm{id},++}$ at the first row and first column and zeros elsewhere has $X_{(2)}=0$ and $AX=\lambda X$; the source writes $X=X_{1}+X_{2}i\vec u_{\mathrm r}$, so its second condition would require $X_{1}-X_{2}=X_{(2)}$ to be a nonzero eigentensor of $B_{2}$, and it is the zero tensor; the zero tensor is not an eigentensor, so the condition fails and $\lambda_{(2)}$ is not made an eigenvalue, while the left-hand side holds. The restriction to the eigentensors with both coordinates nonzero is what the equivalence needs.
 
 **Corollary (the spectrum is nonempty and unbounded).** For positive sizes each coordinate tensor has an eigenvalue, and through each one passes a complex line of eigenvalues of $A$; consequently $\sigma(A)$ is nonempty and unbounded.
 
-*Proof.* A square complex tensor of order $2m$ has an eigenvalue, being the eigenvalue problem of its matricisation over $\mathbb{C}$; if $\lambda_{(1)}\in\sigma(A_{(1)})$, the proof of the theorem gives the eigenvalue $\lambda_{(1)}\Pi_{\mathrm{id},+}+\lambda_{(2)}\Pi_{\mathrm{id},-}$ for every $\lambda_{(2)}\in\mathbb{C}$, a complex line.
+*Proof.* A square complex tensor of order $2m$ has an eigenvalue, being the eigenvalue problem of its matricisation over $\mathbb{C}$; if $\lambda_{(1)}\in\sigma(A_{(1)})$, the proof of the theorem gives the eigenvalue $\lambda_{(1)}\Pi_{\mathrm{id},++}+\lambda_{(2)}\Pi_{\mathrm{id},--}$ for every $\lambda_{(2)}\in\mathbb{C}$, a complex line.
 
 ## The Gershgorin Theorem
 
@@ -62,7 +62,7 @@ $$
 **Theorem (the Gershgorin theorem for reduced biquaternion tensors).**
 $$
 \boxed{\;
-\sigma(A)\subseteq\bigl\{\lambda_{(1)}\Pi_{\mathrm{id},+}+\lambda_{(2)}\Pi_{\mathrm{id},-}:\lambda_{(1)}\in\Gamma(A_{(1)})\ \text{or}\ \lambda_{(2)}\in\Gamma(A_{(2)})\bigr\}
+\sigma(A)\subseteq\bigl\{\lambda_{(1)}\Pi_{\mathrm{id},++}+\lambda_{(2)}\Pi_{\mathrm{id},--}:\lambda_{(1)}\in\Gamma(A_{(1)})\ \text{or}\ \lambda_{(2)}\in\Gamma(A_{(2)})\bigr\}
 \;}.
 $$
 
@@ -72,7 +72,7 @@ $$
 $$
 \lVert\lambda\rVert=\bigl\lvert\lambda\bar\lambda\lambda_{\mathrm{ts}}\lambda^{*}\bigr\rvert^{1/4}=\lvert\lambda_{(1)}\lambda_{(2)}\rvert^{1/2}=\lvert\langle\lambda\rangle_{\mathrm{ts}}\rvert^{1/2},
 $$
-where $\lambda\bar\lambda\lambda_{\mathrm{ts}}\lambda^{*}=\langle\lambda\rangle_{\mathrm{ts}}\overline{\langle\lambda\rangle_{\mathrm{ts}}}$ and $\langle\lambda\rangle_{\mathrm{ts}}=\lambda_{(1)}\lambda_{(2)}$; it states the inclusion with this modulus. That expression is not a norm on the algebra. It vanishes on the nonzero zero divisors, $\lVert\Pi_{\mathrm{id},+}\rVert=\lVert\Pi_{\mathrm{id},-}\rVert=0$, so the division by the modulus of the maximal entry of $X$, which is the last step of the source's proof, is a division by zero when that entry is a zero divisor; and it fails the triangle inequality, $\lVert\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}\rVert=1$ while $\lVert\Pi_{\mathrm{id},+}\rVert+\lVert\Pi_{\mathrm{id},-}\rVert=0$, so the bound of the modulus of a sum by the sum of the moduli, which is the step before, does not follow. **The inclusion of the source itself fails**: for $A=\begin{smallmatrix}0&1\\1&0\end{smallmatrix}$ and $\lambda=\Pi_{\mathrm{id},+}+100\Pi_{\mathrm{id},-}$, the tensor whose first column is $(\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},+})^{\mathsf T}$ and whose second column is zero is an eigentensor of $\lambda$, while $\lVert\lambda\rVert=\sqrt{\lvert1\cdot100\rvert}=10$ and the radius is $1$ at each of the two diagonal indices. The coordinate form above is the correct statement, and the maximal-entry argument over $\mathbb{C}$ proves it.
+where $\lambda\bar\lambda\lambda_{\mathrm{ts}}\lambda^{*}=\langle\lambda\rangle_{\mathrm{ts}}\overline{\langle\lambda\rangle_{\mathrm{ts}}}$ and $\langle\lambda\rangle_{\mathrm{ts}}=\lambda_{(1)}\lambda_{(2)}$; it states the inclusion with this modulus. That expression is not a norm on the algebra. It vanishes on the nonzero zero divisors, $\lVert\Pi_{\mathrm{id},++}\rVert=\lVert\Pi_{\mathrm{id},--}\rVert=0$, so the division by the modulus of the maximal entry of $X$, which is the last step of the source's proof, is a division by zero when that entry is a zero divisor; and it fails the triangle inequality, $\lVert\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}\rVert=1$ while $\lVert\Pi_{\mathrm{id},++}\rVert+\lVert\Pi_{\mathrm{id},--}\rVert=0$, so the bound of the modulus of a sum by the sum of the moduli, which is the step before, does not follow. **The inclusion of the source itself fails**: for $A=\begin{smallmatrix}0&1\\1&0\end{smallmatrix}$ and $\lambda=\Pi_{\mathrm{id},++}+100\Pi_{\mathrm{id},--}$, the tensor whose first column is $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},++})^{\mathsf T}$ and whose second column is zero is an eigentensor of $\lambda$, while $\lVert\lambda\rVert=\sqrt{\lvert1\cdot100\rvert}=10$ and the radius is $1$ at each of the two diagonal indices. The coordinate form above is the correct statement, and the maximal-entry argument over $\mathbb{C}$ proves it.
 
 **Remark (the shape of the bound).** The containing set of the theorem is $\Gamma(A_{(1)})\times\mathbb{C}\cup\mathbb{C}\times\Gamma(A_{(2)})$ in the two coordinates: a union of two cylinders over the complex plane, each with the other coordinate as its axis. It constrains one coordinate only and is unbounded, unlike a classical Gershgorin disc, and it can be strictly larger than the spectrum.
 
@@ -80,7 +80,7 @@ where $\lambda\bar\lambda\lambda_{\mathrm{ts}}\lambda^{*}=\langle\lambda\rangle_
 
 **Theorem (the eigenvalues of a power).** Let $A^{n}=a\mathrm I$ for a positive integer $n$ and an element $a$, and let $\lambda$ be an eigenvalue of $A$ with eigentensor $X$. Then $\lambda_{(i)}^{n}=a_{(i)}$ for each coordinate $i$ with $X_{(i)}\neq0$. In particular
 $$
-\sigma(A)\subseteq\bigl\{\lambda_{(1)}\Pi_{\mathrm{id},+}+\lambda_{(2)}\Pi_{\mathrm{id},-}:\lambda_{(1)}^{n}=a_{(1)}\ \text{or}\ \lambda_{(2)}^{n}=a_{(2)}\bigr\}.
+\sigma(A)\subseteq\bigl\{\lambda_{(1)}\Pi_{\mathrm{id},++}+\lambda_{(2)}\Pi_{\mathrm{id},--}:\lambda_{(1)}^{n}=a_{(1)}\ \text{or}\ \lambda_{(2)}^{n}=a_{(2)}\bigr\}.
 $$
 
 *Proof.* By induction $A^{n}X=\lambda^{n}X$, and $A^{n}=a\mathrm I$ gives $\lambda^{n}X=aX$. In the coordinate $i$ with $X_{(i)}\neq0$ this is $(\lambda_{(i)}^{n}-a_{(i)})X_{(i)}=0$, and $X_{(i)}$ has a nonzero entry, so $\lambda_{(i)}^{n}=a_{(i)}$. The inclusion follows because some coordinate of $X$ is nonzero.
@@ -88,14 +88,14 @@ $$
 **Corollary (the roots).** With $a$ an invertible element, so that $a_{(1)},a_{(2)}\neq0$, and $a_{(k)}=r_{k}e^{i\theta_{k}}$, $0\le\theta_{k}<2\pi$, the roots of $\lambda^{n}=a$ are
 $$
 \boxed{\;
-\lambda_{s,t}=(\sqrt[n]{a_{(1)}})_{s}\Pi_{\mathrm{id},+}+(\sqrt[n]{a_{(2)}})_{t}\Pi_{\mathrm{id},-},\qquad (\sqrt[n]{z})_{s}=r^{1/n}e^{i(\theta+2\pi s)/n}
+\lambda_{s,t}=(\sqrt[n]{a_{(1)}})_{s}\Pi_{\mathrm{id},++}+(\sqrt[n]{a_{(2)}})_{t}\Pi_{\mathrm{id},--},\qquad (\sqrt[n]{z})_{s}=r^{1/n}e^{i(\theta+2\pi s)/n}
 \;},
 $$
 with $s,t=0,\dots,n-1$.
 
 *Proof.* The equation $\lambda^{n}=a$ is the pair of the two coordinate equations $\lambda_{(i)}^{n}=a_{(i)}$, and the $n$-th roots of a nonzero complex number are the displayed $n$ values.
 
-**Remark (the list of the source).** The source writes the $n^{2}$ values $\lambda_{s,t}$ as the set of eigenvalues, and deduces $\lambda^{n}=a$ from $\lambda^{n}X=aX$ by cancelling $X$; the cancellation is invalid when $\lambda^{n}-a$ is a nonzero zero divisor, and then one coordinate of $X$ is zero. The values are neither the spectrum, nor a subset of it, nor a superset of it: for $A=\mathrm I$ and $n=2$, the value $\lambda=(-1)\Pi_{\mathrm{id},+}+(-1)\Pi_{\mathrm{id},-}$ is one of the four and is not an eigenvalue of $\mathrm I$, since $\lambda-1=-2$ and $-2X\neq0$ for $X\neq0$; and $\lambda=(1)\Pi_{\mathrm{id},+}+(5)\Pi_{\mathrm{id},-}$ is an eigenvalue of $\mathrm I$, with the eigentensor whose first entry is $\Pi_{\mathrm{id},+}$ and whose other entries are zero, and is not one of the four. The $n^{2}$ values are the points whose two coordinates are both roots of the corresponding coordinates of $a$, and the exact statement is the union of the two coordinate spectra, each coordinate spectrum a subset of the $n$-th roots of the corresponding coordinate of $a$.
+**Remark (the list of the source).** The source writes the $n^{2}$ values $\lambda_{s,t}$ as the set of eigenvalues, and deduces $\lambda^{n}=a$ from $\lambda^{n}X=aX$ by cancelling $X$; the cancellation is invalid when $\lambda^{n}-a$ is a nonzero zero divisor, and then one coordinate of $X$ is zero. The values are neither the spectrum, nor a subset of it, nor a superset of it: for $A=\mathrm I$ and $n=2$, the value $\lambda=(-1)\Pi_{\mathrm{id},++}+(-1)\Pi_{\mathrm{id},--}$ is one of the four and is not an eigenvalue of $\mathrm I$, since $\lambda-1=-2$ and $-2X\neq0$ for $X\neq0$; and $\lambda=(1)\Pi_{\mathrm{id},++}+(5)\Pi_{\mathrm{id},--}$ is an eigenvalue of $\mathrm I$, with the eigentensor whose first entry is $\Pi_{\mathrm{id},++}$ and whose other entries are zero, and is not one of the four. The $n^{2}$ values are the points whose two coordinates are both roots of the corresponding coordinates of $a$, and the exact statement is the union of the two coordinate spectra, each coordinate spectrum a subset of the $n$-th roots of the corresponding coordinate of $a$.
 
 ## Verification
 
@@ -103,11 +103,11 @@ The statements were checked by recomputation on random order-four tensors with m
 
 - The union theorem: an eigentensor of one coordinate tensor, its other coordinate zero, is an eigentensor of $A$ at every value of the free coordinate of $\lambda$.
 - The maximal-entry step of the Gershgorin lemma, on a constructed eigenpair.
-- The restriction in the pairing theorem: for $A=\mathrm I$ and $\lambda=\Pi_{\mathrm{id},+}+100\Pi_{\mathrm{id},-}$, the eigentensor with $X_{(2)}=0$ satisfies $AX=\lambda X$, while $100$ is not an eigenvalue of the second coordinate tensor.
-- The counterexample to the source's inclusion: for $A=\begin{smallmatrix}0&1\\1&0\end{smallmatrix}$ and $\lambda=\Pi_{\mathrm{id},+}+100\Pi_{\mathrm{id},-}$ the modulus is $10$ and the radius is $1$.
-- The two counterexamples of the roots: for $A=\mathrm I$ and $n=2$, the value $(-1)\Pi_{\mathrm{id},+}+(-1)\Pi_{\mathrm{id},-}$ is not an eigenvalue, and $(1)\Pi_{\mathrm{id},+}+(5)\Pi_{\mathrm{id},-}$ is.
-- The clause of the power theorem: for $A=2\mathrm I$ and $n=2$, the eigenvalue $2\Pi_{\mathrm{id},+}+3\Pi_{\mathrm{id},-}$ has $\lambda_{(2)}^{2}=9\neq4=a_{(2)}$, and its eigentensor has zero second coordinate.
-- The relaxed hypothesis of the power theorem: for $A=\mathrm I\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$ with $A_{(2)}^{2}=0$ and $a=\Pi_{\mathrm{id},+}$, the eigenvalue $\Pi_{\mathrm{id},+}+5\Pi_{\mathrm{id},-}$ has $\lambda_{(2)}^{2}=25\neq0=a_{(2)}$, and its eigentensor has zero second coordinate.
+- The restriction in the pairing theorem: for $A=\mathrm I$ and $\lambda=\Pi_{\mathrm{id},++}+100\Pi_{\mathrm{id},--}$, the eigentensor with $X_{(2)}=0$ satisfies $AX=\lambda X$, while $100$ is not an eigenvalue of the second coordinate tensor.
+- The counterexample to the source's inclusion: for $A=\begin{smallmatrix}0&1\\1&0\end{smallmatrix}$ and $\lambda=\Pi_{\mathrm{id},++}+100\Pi_{\mathrm{id},--}$ the modulus is $10$ and the radius is $1$.
+- The two counterexamples of the roots: for $A=\mathrm I$ and $n=2$, the value $(-1)\Pi_{\mathrm{id},++}+(-1)\Pi_{\mathrm{id},--}$ is not an eigenvalue, and $(1)\Pi_{\mathrm{id},++}+(5)\Pi_{\mathrm{id},--}$ is.
+- The clause of the power theorem: for $A=2\mathrm I$ and $n=2$, the eigenvalue $2\Pi_{\mathrm{id},++}+3\Pi_{\mathrm{id},--}$ has $\lambda_{(2)}^{2}=9\neq4=a_{(2)}$, and its eigentensor has zero second coordinate.
+- The relaxed hypothesis of the power theorem: for $A=\mathrm I\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$ with $A_{(2)}^{2}=0$ and $a=\Pi_{\mathrm{id},++}$, the eigenvalue $\Pi_{\mathrm{id},++}+5\Pi_{\mathrm{id},--}$ has $\lambda_{(2)}^{2}=25\neq0=a_{(2)}$, and its eigentensor has zero second coordinate.
 
 ## Summary
 
@@ -121,9 +121,9 @@ A square tensor of order $2m$ acts on the tensors of order $m$ by the Einstein p
 | $X$ | an eigentensor, a tensor of order $m$ |
 | $\lambda$ | an eigenvalue, an element of the algebra |
 | $\sigma(A)$ | the spectrum, the set of eigenvalues |
-| $A_{(1)},A_{(2)}$ | the two complex coordinate tensors, $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$ |
+| $A_{(1)},A_{(2)}$ | the two complex coordinate tensors, $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$ |
 | $\lambda_{(1)},\lambda_{(2)}$ | the idempotent coordinates of $\lambda$ |
-| $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ | the idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
+| $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | the idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | $\mathrm I$ | the unit tensor of the square case, $\mathrm I_{PL}=\delta_{PL}$ |
 | $\langle\lambda\rangle_{\mathrm{ts}}$ | the algebraic norm of an element, $\lambda_{(1)}\lambda_{(2)}$ |
 | $\Gamma(M)$ | the Gershgorin set of a square complex tensor $M$ |

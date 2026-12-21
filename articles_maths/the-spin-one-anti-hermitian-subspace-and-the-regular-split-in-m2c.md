@@ -16,7 +16,7 @@
 
 **A note on the signs.** The eigenvalues of $v\cdot\sigma$ are $\pm|v|$, so the eigenvalues of $A$ are $i(\lambda\mp|v|)$ and the determinant is $|v|^2-\lambda^2$, verified. The form is real on the whole skew space, which is why the inertia can be read off.
 
-**Boundaries.** The space is [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html). The two halves of the algebra are [The Symmetric and Antisymmetric Parts of the Operator Space at $n=2$](the-symmetric-and-antisymmetric-parts-of-the-operator-space-at-n-2.html). The norm in general is [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The space is [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html). The two halves of the algebra are [The Symmetric and Antisymmetric Parts of the Operator Space at $n=2$](the-symmetric-and-antisymmetric-parts-of-the-operator-space-at-n-2.html). The norm in general is [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $\lambda$ the real centre coordinate, $v$ the real vector coordinates, $E_k$ the generators, $U$ a unitary element.
 
@@ -123,5 +123,5 @@ The carrier is positive definite and therefore Regular at every point except the
 - [The Spin-One Anti-Hermitian Subspace and the Regular Split](the-spin-one-anti-hermitian-subspace-and-the-regular-split.html), for the source's inertia argument.
 - [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html), for the space and its action.
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html), for the discriminant on the same space.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the norm and its zero locus.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the norm and its zero locus.
 - [The Topology of the Zero Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the cone as a union of null lines.

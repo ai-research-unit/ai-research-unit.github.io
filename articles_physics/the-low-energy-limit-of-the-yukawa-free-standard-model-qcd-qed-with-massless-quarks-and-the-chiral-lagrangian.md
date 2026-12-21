@@ -18,7 +18,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{low}}=\mathcal L_{\mathrm{QCD+QED}}(m_q=m_\ell=0)
 +\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\imath U^\dagger\partial_{\imath} U)+\mathcal L_{\mathrm{WZW}}+\cdots,
-\qquad U=e^{2i\Pi/f_\pi}.\;}
+\qquad U=e^{2i\boldsymbol{\pi}/f_\pi}.\;}
 $$
 
 ## QCD+QED with Massless Quarks
@@ -69,7 +69,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{low}}=\mathcal L_{\mathrm{QCD+QED}}(m_q=m_\ell=0)
 +\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\imath U^\dagger\partial_{\imath} U)+\mathcal L_{\mathrm{WZW}}+\cdots,
-\qquad U=e^{2i\Pi/f_\pi}.\;}
+\qquad U=e^{2i\boldsymbol{\pi}/f_\pi}.\;}
 $$
 
 In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.

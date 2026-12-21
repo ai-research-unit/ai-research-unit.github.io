@@ -75,7 +75,7 @@ $$
 **There is exactly one simple module up to isomorphism, and it is two complex dimensions.**
 
 $$
-S=\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}^2,\qquad \operatorname{End}_{\mathbb{B}}(S)=\mathbb{C},\qquad \dim_{\mathbb{C}}S=2 .
+S=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\cong\mathbb{C}^2,\qquad \operatorname{End}_{\mathbb{B}}(S)=\mathbb{C},\qquad \dim_{\mathbb{C}}S=2 .
 $$
 
 
@@ -110,30 +110,30 @@ The module theory of the algebra is the linear algebra of the complex field, wit
 
 ### The Polarized Module
 
-With $\tilde\Pi_{\mathrm{id},\pm}$ a complete orthogonal pair of primitive idempotents, the two spinor spaces are
+With $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ a complete orthogonal pair of primitive idempotents, the two spinor spaces are
 
 $$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+},\qquad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-},\qquad \mathbb{B}=S_+\oplus S_-,\qquad \dim_{\mathbb{C}}S_\pm=2 .
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\qquad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--},\qquad \mathbb{B}=S_+\oplus S_-,\qquad \dim_{\mathbb{C}}S_\pm=2 .
 $$
 
 Each spinor space splits canonically into a diagonal line and a mixed line.
 
 $$
-S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},-},\qquad S_-=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{B}_{-+},\qquad S_-=\mathbb{B}_{+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--},
 $$
 
 so every positive spinor has a unique intrinsic form
 
 $$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\jmath_+,\qquad a\in\mathbb{C},\quad \jmath_+\in\mathbb{B}_{\mathrm{nil},-},
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},++}+\jmath_+,\qquad a\in\mathbb{C},\quad \jmath_+\in\mathbb{B}_{-+},
 $$
 
-and every negative spinor the mirror form $Ξ_{\mathrm{wfn},-}=\jmath_-+d\tilde\Pi_{\mathrm{id},-}$. The coefficient $a$ is the diagonal part and ${\jmath}_+$ is the nilpotent part; both are intrinsic, and the coordinate $\digamma_{\mathrm{nil},-}$ of ${\jmath}_+$ in a chosen basis is not.
+and every negative spinor the mirror form $Ξ_{\mathrm{wfn},-}=\jmath_-+d\tilde\Pi_{\mathrm{id},--}$. The coefficient $a$ is the diagonal part and ${\jmath}_+$ is the nilpotent part; both are intrinsic, and the coordinate $\digamma_{-+}$ of ${\jmath}_+$ in a chosen basis is not.
 
 The ladder has two rungs.
 
 $$
-\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\digamma_{\mathrm{nil},-}\,\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-},
+\vec\Pi_{\mathrm{nil},+-}Ξ_{\mathrm{wfn},+}=\digamma_{-+}\,\tilde\Pi_{\mathrm{id},++},\qquad \vec\Pi_{\mathrm{nil},-+}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-+},
 $$
 
 so left multiplication by one nilpotent keeps the mixed part and kills the diagonal part, and the other does the reverse. Both maps are square-zero, and the two composites are the projections onto the two lines.
@@ -141,18 +141,18 @@ so left multiplication by one nilpotent keeps the mixed part and kills the diago
 The representative acts on the coordinates and not on the element.
 
 $$
-a'=a,\qquad \digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-},\qquad b'=tb,\qquad d'=d,\qquad t\in\mathbb{C}^{\times}.
+a'=a,\qquad \digamma_{-+}'=t^{-1}\digamma_{-+},\qquad b'=tb,\qquad d'=d,\qquad t\in\mathbb{C}^{\times}.
 $$
 
 The diagonal coefficients are invariant and the mixed ones carry reciprocal factors. The Hermitian norm, when the family is Hermitian and $|t|=1$, is
 
 $$
-\operatorname{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\tfrac12\bigl(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2}\bigr).
+\operatorname{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\tfrac12\bigl(|a|^{2}+|\digamma_{-+}|^{2}\bigr).
 $$
 
-Right multiplication is the other action, and it does not respect the split. Right multiplication by $\tilde Q$ preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$; the two mixed units exchange $S_+$ and $S_-$, each being square-zero and the two being inverse to one another.
+Right multiplication is the other action, and it does not respect the split. Right multiplication by $\tilde Q$ preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},--}=0$; the two mixed units exchange $S_+$ and $S_-$, each being square-zero and the two being inverse to one another.
 
-**The star does not exchange the two spinor spaces.** If the family is Hermitian then $S_+^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the right row, which is not $S_-$. The value belongs to the left grouping; the star groups by the right index.
+**The star does not exchange the two spinor spaces.** If the family is Hermitian then $S_+^{*}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}$, the right row, which is not $S_-$. The value belongs to the left grouping; the star groups by the right index.
 
 ### The Pauli Module
 
@@ -216,7 +216,7 @@ $$
 
 the middle layer being a projective line of pairwise incomparable ideals, each minimal and maximal.
 
-**The parameter is the kernel line, not the image line.** The left ideals are indexed by $\ker\tilde\Pi_{\mathrm{id}}$ and the right ideals by $\operatorname{im}\tilde\Pi_{\mathrm{id}}$, and applying the image criterion to the left family is the standard error.
+**The parameter is the kernel line, not the image line.** The left ideals are indexed by $\ker\tilde Q_{\mathrm{id}}$ and the right ideals by $\operatorname{im}\tilde Q_{\mathrm{id}}$, and applying the image criterion to the left family is the standard error.
 
 The invertibles act on the line by Möbius transformations.
 
@@ -224,7 +224,7 @@ $$
 \tilde Q\cdot[\zeta]=[P\zeta],\qquad z'=\frac{az+b}{cz+d},\qquad \mathbb{B}^{\times}/\mathbb{C}^{\times}e_t\cong PGL_2(\mathbb{C})\cong\operatorname{Aut}_{\mathbb{C}}(\mathbb{B}).
 $$
 
-The action is transitive, and simply transitive on ordered triples of distinct points. In the chart of the standard family, $\tilde\Pi_{\mathrm{id},+}$ sits at $z=0$ and $\tilde\Pi_{\mathrm{id},-}$ at $z=\infty$, and the stabiliser of a point is a Borel subgroup of complex dimension two.
+The action is transitive, and simply transitive on ordered triples of distinct points. In the chart of the standard family, $\tilde\Pi_{\mathrm{id},++}$ sits at $z=0$ and $\tilde\Pi_{\mathrm{id},--}$ at $z=\infty$, and the stabiliser of a point is a Borel subgroup of complex dimension two.
 
 Coefficient conjugation has no fixed point on the family. It acts by $t\mapsto-1/\bar t$, which has no fixed point, so no minimal left ideal is stable under the real structure; on the real subfamily $\mathbb{P}^{1}(\mathbb{R})$ it acts as the antipodal map.
 
@@ -304,7 +304,7 @@ $$
 
 of rank one, with the nilpotent direction as its radical. So the form cannot separate the two basis spinors and cannot produce a norm on the carrier.
 
-The two forms therefore close the carrier in two different ways. The module complement is $\mathbb{B}(e_t-\tilde\Pi_{\mathrm{id}})$ and the Hilbert complement is $\mathbb{B}(e_t-\tilde\Pi_{\mathrm{id}}^{*})$, and they coincide exactly when the vacuum idempotent is Hermitian.
+The two forms therefore close the carrier in two different ways. The module complement is $\mathbb{B}(e_t-\tilde Q_{\mathrm{id}})$ and the Hilbert complement is $\mathbb{B}(e_t-\tilde Q_{\mathrm{id}}^{*})$, and they coincide exactly when the vacuum idempotent is Hermitian.
 
 The Hermitian form does the job, and it is a second structure. With $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ the Gram matrix on the adapted basis is $\tfrac12 I_2$: the two basis spinors are orthogonal and of equal norm, and the carrier is a two-dimensional Hilbert space with the standard metric.
 
@@ -333,7 +333,7 @@ The swap has no $\pm1$ multiplicative character, so it cannot be the sign of a m
 Read: the two companion nilpotents act on a spinor as two steps, each square-zero, and the composite of the two is a projection.
 
 $$
-\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\digamma_{\mathrm{nil},-}\,\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-},\qquad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-} .
+\vec\Pi_{\mathrm{nil},+-}Ξ_{\mathrm{wfn},+}=\digamma_{-+}\,\tilde\Pi_{\mathrm{id},++},\qquad \vec\Pi_{\mathrm{nil},-+}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-+},\qquad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--} .
 $$
 
 The two steps are not inverses, and that is the point. The first keeps the mixed part and kills the diagonal part; the second keeps the diagonal part and kills the mixed part. Applying either twice gives zero, and applying them in the two orders gives two different projections.
@@ -346,19 +346,19 @@ This is the kinematics of the ladder and not the dynamics. It does not say when 
 
 ### I.4.i — The Amplitude Is One Complex Number and a Direction
 
-Read: a spinor has an intrinsic form $a\tilde\Pi_{\mathrm{id},+}+\jmath_+$ and the coordinate description $(a,\digamma_{\mathrm{nil},-})$ is not intrinsic. Only the diagonal coefficient and the nilpotent element are.
+Read: a spinor has an intrinsic form $a\tilde\Pi_{\mathrm{id},++}+\jmath_+$ and the coordinate description $(a,\digamma_{-+})$ is not intrinsic. Only the diagonal coefficient and the nilpotent element are.
 
 The representative makes the difference exact.
 
 $$
-a'=a,\qquad \digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-} ,
+a'=a,\qquad \digamma_{-+}'=t^{-1}\digamma_{-+} ,
 $$
 
-so $a$ is invariant and $\digamma_{\mathrm{nil},-}$ is not; the vanishing of $\digamma_{\mathrm{nil},-}$ is invariant, since $\digamma_{\mathrm{nil},-}=0$ exactly when ${\jmath}_+=0$, but the value of a nonzero $\digamma_{\mathrm{nil},-}$ is not. Reading the pair $(a,\digamma_{\mathrm{nil},-})$ as two amplitudes is therefore reading a coordinate.
+so $a$ is invariant and $\digamma_{-+}$ is not; the vanishing of $\digamma_{-+}$ is invariant, since $\digamma_{-+}=0$ exactly when ${\jmath}_+=0$, but the value of a nonzero $\digamma_{-+}$ is not. Reading the pair $(a,\digamma_{-+})$ as two amplitudes is therefore reading a coordinate.
 
 The physical reading is that a state has one invariant magnitude and one dirigible part. The diagonal coefficient is a complex number attached to the idempotent; the mixed part is an element of a line, which is a direction with a magnitude that the representative can absorb. What is invariant is the magnitude of $a$ and the ray of ${\jmath}_+$, not the two numbers of a column.
 
-The probabilities are invariant only after the fixing condition is cut. The Hermitian norm $\tfrac12(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2})$ is invariant under the circle $|t|=1$ and not under the full $\mathbb{C}^{\times}$. So the two entries of a column carry the two probabilities in the Hermitian representative, and in that representative only. The modulus of the fixing condition is not a symmetry of the norm, and a computation that uses the full representative and the norm together is inconsistent.
+The probabilities are invariant only after the fixing condition is cut. The Hermitian norm $\tfrac12(|a|^{2}+|\digamma_{-+}|^{2})$ is invariant under the circle $|t|=1$ and not under the full $\mathbb{C}^{\times}$. So the two entries of a column carry the two probabilities in the Hermitian representative, and in that representative only. The modulus of the fixing condition is not a symmetry of the norm, and a computation that uses the full representative and the norm together is inconsistent.
 
 The Hermitian representative is available when the family and the basis are Hermitian, and that is one case of the section and not the general one. In the general case there is no invariant norm and no probability, and the entry says so.
 
@@ -418,7 +418,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -432,7 +432,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 - A splitting of the regular module is an unordered pair of distinct points of a projective line, and no pair is canonical.
 - The idempotent pair and the tensor split of the Pauli display are one splitting, written as ideals and as a tensor index.
 - The two slots of the display are copies of $S$; chirality is the pair $(S,S_{\mathrm{c}})$, graded by $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$, and it is a real structure.
-- The star does not exchange the two spinor spaces: it maps $S_+$ to the right row $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$.
+- The star does not exchange the two spinor spaces: it maps $S_+$ to the right row $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$.
 - A spinor has an intrinsic diagonal coefficient and an intrinsic nilpotent part; the mixed coordinate is representative-dependent.
 - The two nilpotents are two square-zero steps, and the ladder has two rungs because the carrier has two lines.
 - The module carries an indefinite bilinear form and a canonical swap, and no positivity: the Hermitian form is a second structure.
@@ -444,14 +444,14 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | Symbol | Meaning |
 | --- | --- |
 | ${}_{\mathbb{B}}\mathbb{B}$, $\mathbb{B}_{\mathbb{B}}$, ${}_{\mathbb{B}}\mathbb{B}_{\mathbb{B}}$ | the left, right and two-sided regular modules |
-| $S=\mathbb{B}\tilde\Pi_{\mathrm{id}}$ | the simple module, $\dim_{\mathbb{C}}S=2$ |
-| $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two spinor spaces of a polarized module |
+| $S=\mathbb{B}\tilde Q_{\mathrm{id}}$ | the simple module, $\dim_{\mathbb{C}}S=2$ |
+| $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | the two spinor spaces of a polarized module |
 | $S_{\mathrm{c}}$ | the conjugate module |
 | $V=\mathbb{B}$ | the carrier of the regular module |
 | $L(\tilde Q)$, $R(\tilde Q)$ | left and right multiplication by $\tilde Q$ |
 | $\Pi_u=\tfrac12(e_t+iu\cdot\vec e)$ | the rank-one idempotent at $u\in\mathbb{C}^{3}$, $u\cdot u=1$ |
-| $Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\jmath_+$ | the intrinsic form of a positive spinor |
-| $a,\digamma_{\mathrm{nil},-},b,d$ | corner coordinates of the two spinors |
+| $Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},++}+\jmath_+$ | the intrinsic form of a positive spinor |
+| $a,\digamma_{-+},b,d$ | corner coordinates of the two spinors |
 | $t\in\mathbb{C}^{\times}$ | the parameter of a idempotent basis |
 | $\beta(\tilde X,\tilde Y)=\operatorname{Sc}(\tilde X\tilde Y)$ | the trace form on the carrier |
 | $\sigma(L_aR_b)=L_bR_a$ | the swap |

@@ -46,7 +46,7 @@ $$
 \tilde{Ξ}_{p}=\tilde Q_1\sigma+\tilde Q_2^{*}\bar{\sigma}, \qquad \tilde{Ξ}_{n}=\left(\tilde Q_1\bar{\sigma}-\tilde Q_2^{*}\sigma\right)i\vec{\tau},
 $$
 
-with $\sigma=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm{ls}})$ and $\bar\sigma=\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm{ls}})=e_t-\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm{ls}})$ the two complementary states along the unit direction $\vec u_{\mathrm{ls}}$, of zero product, $\sigma\bar\sigma=0$, and $\vec{\tau}$ a unit direction orthogonal to $\vec u_{\mathrm{ls}}$.
+with $\sigma=\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm{ls}})$ and $\bar\sigma=\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm{ls}})=e_t-\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm{ls}})$ the two complementary states along the unit direction $\vec u_{\mathrm{ls}}$, of zero product, $\sigma\bar\sigma=0$, and $\vec{\tau}$ a unit direction orthogonal to $\vec u_{\mathrm{ls}}$.
 
 The group that preserves both forms is Nishijima's two-parameter group $G_N=\sigma\exp(i\theta_{\mathrm{cen}})+\bar\sigma\exp(i\theta_{\mathrm{axi}})$, acting by right multiplication. Because the two states are complementary and of zero product, each term picks up its own phase and the other term dies,
 
@@ -78,7 +78,7 @@ $$
 b \;=\; \tfrac{q_L+q_R}{2}\,e_t+\tfrac{i}{2}\left(q_L-q_R\right)\vec e_z \;\in\; \mathbb{B}_{\Psi} ,
 $$
 
-a derived form: $b=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two value states at the axis of the previous section. The element $b$ is Hermitian; it is central only in the vector-like case $q_L=q_R$, where the action is also a left multiplication. That is why the parent's left-multiplied connection arises exactly for a vector-like fermion. The covariant derivative and its curvature carry the same element,
+a derived form: $b=q_L\tilde\Pi_{\mathrm{id},++}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},--}(\vec e_z)$, the two value states at the axis of the previous section. The element $b$ is Hermitian; it is central only in the vector-like case $q_L=q_R$, where the action is also a left multiplication. That is why the parent's left-multiplied connection arises exactly for a vector-like fermion. The covariant derivative and its curvature carry the same element,
 
 $$
 D_{\imath}\tilde{Ξ}=\frac{\partial\tilde{Ξ}}{\partial R_{\imath}}+2\pi iA_{\imath}\,\tilde{Ξ} b,
@@ -149,7 +149,7 @@ The article's finding is best stated as a ledger, in the manner of the electron 
 |---|---|---|
 | Spin-$\tfrac12$ representation content (generic) | Derived (framework), not neutron-specific | the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$; the left multiplications act on each part with weights $\pm\tfrac12$ |
 | Free Dirac kinematics, mass-shell relation | Derived (framework) | biquaternion Dirac equation, one-sided chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_n}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_n}\tilde{Ξ}_{R}$ |
-| Neutrality constraint $\tilde{Ξ} b=0$ and its kernel | Derived (framework) | the charge $b=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$; no nonzero neutral element unless one charge vanishes |
+| Neutrality constraint $\tilde{Ξ} b=0$ and its kernel | Derived (framework) | the charge $b=q_L\tilde\Pi_{\mathrm{id},++}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},--}(\vec e_z)$; no nonzero neutral element unless one charge vanishes |
 | Mass value $m_n$ | Represented | parameter of the equation; not derived |
 | Charge value $0$ | Represented | a constraint/parameter; not derived from quark charges |
 | The identification "*this* field is the neutron" | Represented | the inserted mass and charge |
@@ -177,7 +177,7 @@ The neutron is an electrically neutral spin-$\tfrac12$ baryon, and in the biquat
 
 That representation is generic: the algebra carries any structureless spin-$\tfrac12$ field by the same two values, and the spin-$\tfrac12$ it supplies is a representation, not a construction from constituents.
 
-The charge multiplies the two values by $q_L$ and $q_R$; the two rules are one right multiplication by the element $b=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)\in\mathbb{B}_{\Psi}$. The neutrality constraint $\tilde{Ξ} b=0$ has a nonzero solution only if one value is uncoupled ($q_L=0$ or $q_R=0$), and, apart from the trivially uncoupled case $q_L=q_R=0$, the neutral element carries one value alone; the massive pair then forces it to vanish, so it is massless in the Dirac pair, and whether it can carry a mass depends on a Majorana-type coupling on the algebra's real structure $\flat$, whose interpretation is open.
+The charge multiplies the two values by $q_L$ and $q_R$; the two rules are one right multiplication by the element $b=q_L\tilde\Pi_{\mathrm{id},++}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},--}(\vec e_z)\in\mathbb{B}_{\Psi}$. The neutrality constraint $\tilde{Ξ} b=0$ has a nonzero solution only if one value is uncoupled ($q_L=0$ or $q_R=0$), and, apart from the trivially uncoupled case $q_L=q_R=0$, the neutral element carries one value alone; the massive pair then forces it to vanish, so it is massless in the Dirac pair, and whether it can carry a mass depends on a Majorana-type coupling on the algebra's real structure $\flat$, whose interpretation is open.
 
 The framework does have a Fock space, so a neutral many-particle **state** is not ruled out in principle. But no neutral **bound composite** is expressible: there is no strong group, no confinement, no binding, and no selection rule fixing three constituents. The neutrality is therefore stateable as a constraint on unfixed charges but not derived, and manufacturing it from the standard quark charges would be an import.
 
@@ -196,11 +196,11 @@ The neutron's composite character is not reached. The framework has no strong gr
 | $\Box_\Phi$ | The d'Alembertian in the material reading, the quaternionic norm of the gradient |
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The field, an element of $\mathbb{B}$; $\tilde{Ξ}_{L}$ the value L, $\tilde{Ξ}_{R}$ the value R, at the axis $\vec e_z$ |
 | $\tilde{Ξ}^{\flat} = -\tilde{Ξ}^*$ | The algebra's real structure |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec e_z)$ | The two states at the axis; $\tilde\Pi_{\mathrm{id},+}$ the L state, $\tilde\Pi_{\mathrm{id},-}$ the R state |
-| $b=q_L\tilde\Pi_{\mathrm{id},+}+q_R\tilde\Pi_{\mathrm{id},-}=\tfrac{q_L+q_R}{2}e_t+\tfrac{i}{2}(q_L-q_R)\vec e_z$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by $b$ |
+| $\tilde\Pi_{\mathrm{id},++}(\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}(\vec e_z)$ | The two states at the axis; $\tilde\Pi_{\mathrm{id},++}$ the L state, $\tilde\Pi_{\mathrm{id},--}$ the R state |
+| $b=q_L\tilde\Pi_{\mathrm{id},++}+q_R\tilde\Pi_{\mathrm{id},--}=\tfrac{q_L+q_R}{2}e_t+\tfrac{i}{2}(q_L-q_R)\vec e_z$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by $b$ |
 | $D_{\imath}\tilde{Ξ}=\partial\tilde{Ξ}/\partial R_{\imath}+2\pi iA_{\imath}\tilde{Ξ} b$ | Covariant derivative of the chiral charge; the curvature is $2\pi iF_{\imath\jmath}\tilde{Ξ} b$ |
 | $\tilde{Ξ} b=0$ | Neutrality constraint; no nonzero solution unless $q_L=0$ or $q_R=0$ |
-| $G_N = \sigma\exp(i\theta_{\mathrm{cen}})+\bar{\sigma}\exp(i\theta_{\mathrm{axi}})$, $\sigma=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm{ls}})$ | Nishijima's two-parameter group of the doubled Lanczos system |
+| $G_N = \sigma\exp(i\theta_{\mathrm{cen}})+\bar{\sigma}\exp(i\theta_{\mathrm{axi}})$, $\sigma=\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm{ls}})$ | Nishijima's two-parameter group of the doubled Lanczos system |
 | $\mathrm{U}(2)=\mathrm{U}(1)\oplus\mathrm{SU}(2)$ | Maximal compact algebra in $\mathbb{B}$; dimension $4$ |
 | $m_n$, $\mu_n = -1.9130427\,\mu_N$ | Neutron mass (input) and measured magnetic moment (outside) |
 | $SU(3)$, quark | Standard-model notation, not framework objects |

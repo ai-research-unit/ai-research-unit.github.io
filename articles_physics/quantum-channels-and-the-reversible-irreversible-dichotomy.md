@@ -21,7 +21,7 @@ The conventions are those of the companion articles: the quaternion basis $e_t =
 
 ## The State Space and the Plain Form
 
-A state of the informational sector is an element $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ of $\mathbb{B}_{\Psi}$ with $\vec s_{\Psi} \in \mathbb{R}^3$, positive if and only if $|\vec s_{\Psi}| \leq 1$. The states form the Bloch ball, whose boundary is the set of pure states; these are exactly the idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}(e_t \pm i\vec u)$, with $\vec u$ a unit pure real quaternion. Every state is normalised by the Hermitian form, $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12\langle e_t\rangle_{*}$, that is $\mathrm{S}(\tilde{Ϛ}_{\Psi})=\tfrac12$.
+A state of the informational sector is an element $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ of $\mathbb{B}_{\Psi}$ with $\vec s_{\Psi} \in \mathbb{R}^3$, positive if and only if $|\vec s_{\Psi}| \leq 1$. The states form the Bloch ball, whose boundary is the set of pure states; these are exactly the idempotents $\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}(e_t + i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}(e_t - i\vec u)$, with $\vec u$ a unit pure real quaternion. Every state is normalised by the Hermitian form, $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12\langle e_t\rangle_{*}$, that is $\mathrm{S}(\tilde{Ϛ}_{\Psi})=\tfrac12$.
 
 An observable is a general Hermitian element $\tilde H_\Psi= h_t e_t + i\vec h_\Psi$, and the **Hermitian form**
 
@@ -194,28 +194,28 @@ wiwith $\tilde Q_\Psi\in \mathbb{B}_{\Psi}$ Hermitian, the jump operators $\tild
 
 ### Definition and Kraus Form
 
-Dephasing destroys the phase coherence between the two eigenstates of a chosen direction without changing their populations. Let $\vec u$ be a unit pure real quaternion and $\tilde\Pi_{\mathrm{id},+}(\vec u) = \tfrac{1}{2}(e_t + i\vec u)$, $\tilde\Pi_{\mathrm{id},-}(\vec u) = \tfrac{1}{2}(e_t - i\vec u)$ the complementary idempotents along $\vec u$. For $p \in [0,1]$, the **dephasing channel** along $\vec u$ is
+Dephasing destroys the phase coherence between the two eigenstates of a chosen direction without changing their populations. Let $\vec u$ be a unit pure real quaternion and $\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}(e_t + i\vec u)$, $\tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}(e_t - i\vec u)$ the complementary idempotents along $\vec u$. For $p \in [0,1]$, the **dephasing channel** along $\vec u$ is
 
 $$
 \boxed{\;Ξ_{\mathrm{deph},p}(\tilde{Ϛ}_{\Psi})
 = (1-p)\,\tilde{Ϛ}_{\Psi}
-+ p\left(\tilde\Pi_{\mathrm{id},+}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},-}\right)\;}.
++ p\left(\tilde\Pi_{\mathrm{id},++}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},--}\right)\;}.
 $$
 
-It is completely positive and trace preserving with the three Kraus operators $\tilde M_{\mathrm{kraus},0} = \sqrt{1-p}\,e_t$, $\tilde M_{\mathrm{kraus},1} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},+}(\vec u)$, $\tilde M_{\mathrm{kraus},2} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},-}(\vec u)$: because the idempotents are Hermitian, $\tilde M_{\mathrm{kraus},1}^{*}\tilde M_{\mathrm{kraus},1} + \tilde M_{\mathrm{kraus},2}^{*}\tilde M_{\mathrm{kraus},2} = p(\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}) = p\,e_t$, and the normalization sums to $(1-p)e_t + p\,e_t = e_t$.
+It is completely positive and trace preserving with the three Kraus operators $\tilde M_{\mathrm{kraus},0} = \sqrt{1-p}\,e_t$, $\tilde M_{\mathrm{kraus},1} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},++}(\vec u)$, $\tilde M_{\mathrm{kraus},2} = \sqrt{p}\,\tilde\Pi_{\mathrm{id},--}(\vec u)$: because the idempotents are Hermitian, $\tilde M_{\mathrm{kraus},1}^{*}\tilde M_{\mathrm{kraus},1} + \tilde M_{\mathrm{kraus},2}^{*}\tilde M_{\mathrm{kraus},2} = p(\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}) = p\,e_t$, and the normalization sums to $(1-p)e_t + p\,e_t = e_t$.
 
 ### The Bloch Vector Formula
 
-Put $\alpha = i\vec u$, so that $\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}(e_t \pm \alpha)$ with $\alpha^{*} = \alpha$ and $\alpha^2 = e_t$. A direct expansion gives
+Put $\alpha = i\vec u$, so that $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(e_t + \alpha),\quad \tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(e_t - \alpha)$ with $\alpha^{*} = \alpha$ and $\alpha^2 = e_t$. A direct expansion gives
 
 $$
-\tilde\Pi_{\mathrm{id},+}\,\tilde{Q}\,\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\,\tilde{Q}\,\tilde\Pi_{\mathrm{id},-} = \tfrac{1}{2}\left(\tilde{Q} + \alpha\,\tilde{Q}\,\alpha\right),
+\tilde\Pi_{\mathrm{id},++}\,\tilde{Q}\,\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\,\tilde{Q}\,\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}\left(\tilde{Q} + \alpha\,\tilde{Q}\,\alpha\right),
 $$
 
 since the cross terms cancel between the two idempotents. For a state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$, the elementary products are $\alpha\,e_t\,\alpha = \alpha^2 = e_t$ and $\alpha\,(i\vec s_{\Psi})\,\alpha = -i\,\vec u\,\vec s_{\Psi}\,\vec u = -i(\vec s_{\Psi} - 2(\vec u\cdot\vec s_{\Psi})\vec u)$, using $\vec u\,\vec s_{\Psi}\,\vec u = \vec s_{\Psi} - 2(\vec u\cdot\vec s_{\Psi})\vec u$. Combining,
 
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},-}
+\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},--}
 = \tfrac{1}{2}\left(e_t + i(\vec u\cdot\vec s_{\Psi})\,\vec u\right),
 $$
 
@@ -234,9 +234,13 @@ The transverse components of the Bloch vector are multiplied by $1-p$, while the
 At $p = 0$ the channel is the identity, a reversible $*$-unitary evolution. At $p = 1$ it is **full dephasing**, $Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}) = \tfrac{1}{2}(e_t + i(\vec u\cdot\vec s_{\Psi})\vec u)$, whose image is the diameter of the Bloch ball along $\vec u$; it is idempotent, $(Ξ_{\mathrm{deph},1})^2 = Ξ_{\mathrm{deph},1}$, and non-$*$-unitary. Full dephasing is **measure-and-forget**: measuring $\alpha = i\vec u$ and discarding the outcome leaves the average state
 
 $$
-p_+\,\tilde\Pi_{\mathrm{id},+} + p_-\,\tilde\Pi_{\mathrm{id},-} = Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}),
+p_+\,\tilde\Pi_{\mathrm{id},++} + p_-\,\tilde\Pi_{\mathrm{id},--} = Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}),
 \qquad
-p_\pm = \frac{2\langle\tilde\Pi_{\mathrm{id},\pm},\tilde{Ϛ}_{\Psi}\rangle_{*}}{2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}} = \frac{2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},\pm}\tilde{Ϛ}_{\Psi})}{2\,\mathrm{S}(\tilde{Ϛ}_{\Psi})} = \tfrac{1}{2}\left(1 \pm \vec u\cdot\vec s_{\Psi}\right),
+p_+ = \frac{2\langle\tilde\Pi_{\mathrm{id},++},\tilde{Ϛ}_{\Psi}\rangle_{*}}{2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}} = \frac{2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi})}{2\,\mathrm{S}(\tilde{Ϛ}_{\Psi})} = \tfrac{1}{2}\left(1 + \vec u\cdot\vec s_{\Psi}\right),
+,\qquad 
+p_+\,\tilde\Pi_{\mathrm{id},++} + p_-\,\tilde\Pi_{\mathrm{id},--} = Ξ_{\mathrm{deph},1}(\tilde{Ϛ}_{\Psi}),
+\qquad
+p_- = \frac{2\langle\tilde\Pi_{\mathrm{id},--},\tilde{Ϛ}_{\Psi}\rangle_{*}}{2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}} = \frac{2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi})}{2\,\mathrm{S}(\tilde{Ϛ}_{\Psi})} = \tfrac{1}{2}\left(1 - \vec u\cdot\vec s_{\Psi}\right),
 $$
 
 as a direct computation confirms. The star is inert on $\mathbb{B}_{\Psi}$, and the scalar part of the product is real and non-negative there, so $p_\pm\in[0,1]$. The three-Kraus form shows that $Ξ_{\mathrm{deph},p}$ is a convex mixture, with weight $p$, of this measurement channel and the identity; since the identity is reversible and full dephasing is not, the channel set is convex with its reversible elements among its extreme points.
@@ -312,7 +316,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -340,7 +344,7 @@ The relation of the split to the two subspaces is asymmetric. States and observa
 | $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ | State of the informational sector |
 | $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | Observable |
 | $\tilde H_{\Psi,\mathrm{ham}}$ | Hamiltonian, the generator of the reversible part |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}(e_t \pm i\vec u)$ | Idempotents (pure states) |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac{1}{2}(e_t + i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac{1}{2}(e_t - i\vec u)$ | Idempotents (pure states) |
 | $2\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*} = 2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$ | Born weight at normalisation |
 | $\tilde\Xi(\tilde{Ϛ}_{\Psi}) = \sum_l \tilde M_{\mathrm{kraus},l}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},l}^{*}$ | Kraus representation of a channel |
 | $\sum_l \tilde M_{\mathrm{kraus},l}^{*}\tilde M_{\mathrm{kraus},l} = e_t$ | Trace-preservation condition |

@@ -119,5 +119,5 @@ It is a non-zero scalar plus a square-zero operator, and it is semisimple only w
 - [The Spin-$\tfrac32$ Carrier and the Rank Strata](the-spin-three-halves-carrier-and-the-rank-strata.html), for the coarser invariant and the two values it takes
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and their coincidences
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals.html), for the ideals that the strata cut
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the cone of the degenerate norm
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the cone of the degenerate norm
 - [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](the-fierz-kofink-identities-and-the-classification-of-the-operators.html), for the five classes of the whole operator space

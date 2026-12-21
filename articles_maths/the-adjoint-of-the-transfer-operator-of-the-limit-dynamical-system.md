@@ -94,7 +94,7 @@ $$
 $$
 and when the spectral gap of *The Transfer Operator of the Limit Dynamical System* holds the decay is exponential, $|C_n(f,g)|\le C\varrho^n$, for $f$ and $g$ in the H\"older class.
 
-*Proof.* The first identity is the definition of the correlation and the duality $\langle L_\theta^{\,n}f,g\rangle=\langle f,U_\theta^{\,n}g\rangle$ of the adjoint; the decay is the spectral gap applied to the shifted operator $L_\theta-\Pi$ with $\Pi f=\langle f,1\rangle$ the rank-one projection on the invariant function, whose powers decay by $\varrho^n$. The central limit theorem follows from the same gap by the standard argument of *The Transfer Operator*.
+*Proof.* The first identity is the definition of the correlation and the duality $\langle L_\theta^{\,n}f,g\rangle=\langle f,U_\theta^{\,n}g\rangle$ of the adjoint; the decay is the spectral gap applied to the shifted operator $L_\theta-\mathsf{E}$ with $\mathsf{E} f=\langle f,1\rangle$ the rank-one projection on the invariant function, whose powers decay by $\varrho^n$. The central limit theorem follows from the same gap by the standard argument of *The Transfer Operator*.
 
 ## The Two-Sided Limit
 

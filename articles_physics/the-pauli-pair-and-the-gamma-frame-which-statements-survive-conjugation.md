@@ -40,13 +40,16 @@ the condition is $a_x^2+a_y^2+a_z^2=-1$, one complex equation in three unknowns:
 The standard root is $\vec\Xi=i\vec e_z$ — the root at the particular spatial direction $\vec u_{\mathrm r}$, and here the *worked example* of it: the algebra singles out none of the six coordinate roots or of the four-real-dimensional family above, and this article's subject is exactly which statements are the algebra's and which the frame's. The root at an arbitrary axis is $\vec\Xi=i\vec u_{\mathrm r}$, with
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_{\mathrm r}\bigr),\qquad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12\bigl(i\vec u_{\mathrm r1}\pm\vec u_{\mathrm r2}\bigr),
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+ i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}\bigr),
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t- i\vec u_{\mathrm r}\bigr),\qquad
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),
 $$
 
 and the display below is printed at $\vec u_{\mathrm r}=\vec e_z$, $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$.
 
-and the order $\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$.
+and the order $\mathcal{P}=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$.
 
 In that frame the sixteen matrices are monomial, unitary, of determinant one, with entries in $\mathbb{Z}[i]$. The display is a tensor product,
 
@@ -124,7 +127,7 @@ $$
 One matrix carries the Peirce frame onto the axis-free one.
 
 $$
-C_{\Pi}=\bigl(\tilde\Pi_{\mathrm{id},+}\ \ \vec\Pi_{\mathrm{nil},+}\ \ \vec\Pi_{\mathrm{nil},-}\ \ \tilde\Pi_{\mathrm{id},-}\bigr)
+C_{\Pi}=\bigl(\tilde\Pi_{\mathrm{id},++}\ \ \vec\Pi_{\mathrm{nil},-+}\ \ \vec\Pi_{\mathrm{nil},+-}\ \ \tilde\Pi_{\mathrm{id},--}\bigr)
 =\frac12
 \begin{pmatrix}
 1&0&0&1\\
@@ -136,7 +139,7 @@ i&0&0&-i
 L_{\mathrm{pau}}(\tilde Q)=C_{\Pi}^{-1}L_{\mathrm{axf}}(\tilde Q)\,C_{\Pi},
 $$
 
-with $\det C_{\Pi}=-\tfrac14$ and $C_{\Pi}^{-1}=2C_{\Pi}^{\dagger}$. The switch is two independent $2\times2$ Hadamard blocks and it mixes no direction: one block joins $\{e_t,\vec e_z\}$ to $\{\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\}$, the other joins $\{\vec e_x,\vec e_y\}$ to $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}$.
+with $\det C_{\Pi}=-\tfrac14$ and $C_{\Pi}^{-1}=2C_{\Pi}^{\dagger}$. The switch is two independent $2\times2$ Hadamard blocks and it mixes no direction: one block joins $\{e_t,\vec e_z\}$ to $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$, the other joins $\{\vec e_x,\vec e_y\}$ to $\{\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-}\}$.
 
 Every invariant survives the change. Products, anticommutators, traces, determinants, spectra, ranks and the eigenvalue count are the same on both sides, which is why the correspondence between two articles written in different displays is a sentence and not a computation.
 
@@ -232,7 +235,7 @@ $$
 J=i\vec e_x,\qquad J^{2}=e_t,\qquad \mathsf M_2(J)=\sigma_1,\qquad R_J(\tilde Q)=\tilde QJ ,
 $$
 
-and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the columns: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},+}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.
+and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the columns: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},-+}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.
 
 The boundary. The statement is structural: it says which kind of action can couple the two columns, and it says that the coupling element must be off the cone. It does not give the coupling a value, and it does not produce a mass spectrum. The magnitude of the mass is an input, and the algebra is scale-free.
 
@@ -350,8 +353,8 @@ The gamma section is a dictionary and not a derivation. The five operators are i
 | $\mathsf M_2(\tilde Q)$ | the compressed image in $M_2(\mathbb{C})$ |
 | $L(\tilde Q)$, $R(\tilde Q)$ | the left and right matrices in the Peirce frame, in $M_4(\mathbb{C})$ |
 | $\vec Z$, $\vec\Xi$ | a root of the unit, $\vec Z^2=e_t$; and the standard root $i\vec e_z$ |
-| $\tilde\Pi_{\mathrm{id},\pm}$, $\vec\Pi_{\mathrm{nil},\pm}$ | the idempotents and the nilpotents of the root |
-| $\mathcal{P}$ | the Peirce order $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ |
+| $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$ | the idempotents and the nilpotents of the root |
+| $\mathcal{P}$ | the Peirce order $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ |
 | $\mathsf P$ | the swap matrix of the stitch, $\mathsf P^2=\mathrm I_4$ |
 | $\sigma_1,\sigma_2,\sigma_3$ | the Pauli matrices |
 | $\varepsilon=i\sigma_2$ | the conjugating matrix of the transpose at size two |

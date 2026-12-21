@@ -10,7 +10,7 @@ The answer is the extreme one, and it is the opposite of the answer for the spin
 
 Two qualifications keep the result from being misread, and both are treated below. A double eigenvalue is not a defect of the element: the element satisfies a relation of degree one, so there is nothing to separate, and the multiplicity is the multiplicity of the space and not a failure. And the centre is not the whole of the degenerate cone: the cone contains noncentral elements, and the centre is the part of the cone on which the vector part vanishes.
 
-The companion article is *The Spin-Zero Centre Subspace and the Regular Split*, where the first predicate is computed and the answer is the opposite: the norm separates the points of the centre and vanishes only at the origin. The subspace itself is *Introduction to the Spin-Zero Centre Subspace*. The predicates and the four strata are defined in *Relations between the N Norm and the Regular and Radial Strata*.
+The companion article is *The Spin-Zero Centre Subspace and the Regular Split*, where the first predicate is computed and the answer is the opposite: the norm separates the points of the centre and vanishes only at the origin. The subspace itself is *Introduction to the Spin-Zero Centre Subspace*. The predicates and the four strata are defined in *Introduction to the Four Strata of Regularity and Radiality*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$.
 
@@ -166,7 +166,7 @@ Every element of the centre is Non-Radial: its vector part vanishes, $B^{2}=0$, 
 
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the line, the closure and the action on it
 - [The Spin-Zero Centre Subspace and the Regular Split](the-spin-zero-centre-subspace-and-the-regular-split.html), for the other predicate on the same space
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the definitions of the two predicates and the four strata
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial and the two eigenvalues of an element
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the sector in which the centre away from the origin lies
 - [Centre, Invertibles, Zero Divisors and Division Algebras](centre-invertibles-zero-divisors-and-division-algebras.html), for the centre as a division algebra inside the algebra

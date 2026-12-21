@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The objects, in one paragraph.** The biquaternion algebra $\mathbb{B}$ is the complexification of the quaternions, eight real dimensions with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$ and $\vec e_{\imath}^{2}=-e_t$. Hermitian conjugation ${}^{*}$ conjugates every coefficient and negates the three vector units; its two eigenspaces are $\mathbb{B}_{\Psi}$ (Hermitian, the informational sector) and $\mathbb{B}_{\Phi}$ (anti-Hermitian, the material sector), four real dimensions each. A **root** is an element with $\tilde Z^{2}=\pm e_t$; an **idempotent** is an element with $\tilde\Pi^{2}=\tilde\Pi$, and a root of $+e_t$ produces the pair $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$. The **Peirce corners** of that pair are the four subspaces $A_{ij}=\tilde\Pi_{\mathrm{id},i}\mathbb{B}\tilde\Pi_{\mathrm{id},j}$. The **switch** is multiplication by the central imaginary $i$, the map that carries $\mathbb{B}_{\Phi}$ to $\mathbb{B}_{\Psi}$.
+**The objects, in one paragraph.** The biquaternion algebra $\mathbb{B}$ is the complexification of the quaternions, eight real dimensions with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$ and $\vec e_{\imath}^{2}=-e_t$. Hermitian conjugation ${}^{*}$ conjugates every coefficient and negates the three vector units; its two eigenspaces are $\mathbb{B}_{\Psi}$ (Hermitian, the informational sector) and $\mathbb{B}_{\Phi}$ (anti-Hermitian, the material sector), four real dimensions each. A **root** is an element with $\tilde Z^{2}=\pm e_t$; an **idempotent** is an element with $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, and a root of $+e_t$ produces the pair $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde Z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde Z)$. The **Peirce corners** of that pair are the four subspaces $A_{ij}=\tilde\Pi_{\mathrm{id},i}\mathbb{B}\tilde\Pi_{\mathrm{id},j}$. The **switch** is multiplication by the central imaginary $i$, the map that carries $\mathbb{B}_{\Phi}$ to $\mathbb{B}_{\Psi}$.
 
 **The claim.** The algebra is cut twice. The first cut is the sector split into the eigenspaces of Hermitian conjugation, four real dimensions against four. The second cut is a Peirce split by an idempotent and its complement, four corners of two real dimensions each. Each cut is standard and each is owned by an article. **What no article owns is the pair: the two cuts are not independent, and their intersection is fixed.**
 
@@ -53,7 +53,7 @@ $$
 **and at the axis $\vec u=\vec e_z$ the four corners are the four matrix units:**
 
 $$
-\tilde\Pi_{\mathrm{id},+}\mapsto\begin{pmatrix}1&0\\0&0\end{pmatrix}=\mathsf E_{11},\qquad \tilde\Pi_{\mathrm{id},-}\mapsto\begin{pmatrix}0&0\\0&1\end{pmatrix}=\mathsf E_{22},
+\tilde\Pi_{\mathrm{id},++}\mapsto\begin{pmatrix}1&0\\0&0\end{pmatrix}=\mathsf E_{11},\qquad \tilde\Pi_{\mathrm{id},--}\mapsto\begin{pmatrix}0&0\\0&1\end{pmatrix}=\mathsf E_{22},
 $$
 
 $$
@@ -67,7 +67,7 @@ all four verified with residual $0$. **The whole corner theorem is now one line:
 | symbol | what it indexes | how it is written |
 | --- | --- | --- |
 | $\mathbb{B}_{\Psi},\ \mathbb{B}_{\Phi}$ | **which sector** an element belongs to, by the sign of its adjoint | Greek glyph, subscripted to $\mathbb{B}$ |
-| $\tilde\Pi_{\mathrm{id},\pm},\ \mathrm{pr}_{\Psi},\ \mathrm{pr}_{\Phi}$ | **which member of a pair**: the $+$ idempotent against the $-$ one; the projection onto the $\Psi$ sector against the projection onto $\Phi$ | sign subscript for the pair, glyph subscript for the projection |
+| $\tilde\Pi_{\mathrm{id},++},\ \mathrm{pr}_{\Psi},\ \mathrm{pr}_{\Phi},\quad \tilde\Pi_{\mathrm{id},--},\ \mathrm{pr}_{\Psi},\ \mathrm{pr}_{\Phi}$ | **which member of a pair**: the $+$ idempotent against the $-$ one; the projection onto the $\Psi$ sector against the projection onto $\Phi$ | sign subscript for the pair, glyph subscript for the projection |
 | $A_{11},\ A_{10},\ A_{01},\ A_{00}$ | **which corner**: the pair of idempotent indices $\tilde\Pi_{\mathrm{id},i}\,\mathbb{B}\,\tilde\Pi_{\mathrm{id},j}$ written $ij$ | two binary digits |
 
 **The digits of $A_{ij}$ are not signs.** $A_{10}$ means "index $1$ on the left, index $0$ on the right", where $1$ is the $+$ idempotent; it is not "$+$ then $-$". The four corners are unordered labels for the four blocks, and the only structure the labels carry is that ${}^{*}$ exchanges $10$ with $01$ and fixes $11$, $00$.
@@ -91,7 +91,9 @@ $$
 **The second cut is a Peirce split**, by an idempotent and its complement. Take a root $\tilde Z$ of $+1$ and halve it:
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t-\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,
 $$
 
 $$
@@ -102,7 +104,7 @@ $$
 
 ## The Corner Is a Complex Line, and the Switch Is Its Quarter Turn
 
-**Every corner is stable under multiplication by $i$.** The reason is one line: $i$ is central and $\tilde\Pi_{\mathrm{id},\pm}$ are algebra elements, so
+**Every corner is stable under multiplication by $i$.** The reason is one line: $i$ is central and $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ are algebra elements, so
 
 $$
 \tilde\Pi_{\mathrm{id},i}(i\tilde X)\tilde\Pi_{\mathrm{id},j}=i\,\tilde\Pi_{\mathrm{id},i}\tilde X\tilde\Pi_{\mathrm{id},j}\in A_{ij}\qquad\text{whenever }\tilde X\in A_{ij}.
@@ -112,16 +114,16 @@ $$
 
 | corner | real dimension | stable under $\cdot\,i$ | what $i$ does there |
 | --- | --- | --- | --- |
-| $A_{11}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $2$ | yes | quarter turn of the corner |
-| $A_{10}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | $2$ | yes | quarter turn of the corner |
-| $A_{01}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | $2$ | yes | quarter turn of the corner |
-| $A_{00}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | $2$ | yes | quarter turn of the corner |
+| $A_{11}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ | $2$ | yes | quarter turn of the corner |
+| $A_{10}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | $2$ | yes | quarter turn of the corner |
+| $A_{01}=\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ | $2$ | yes | quarter turn of the corner |
+| $A_{00}=\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | $2$ | yes | quarter turn of the corner |
 
 **Verification.** At $\vec u=\vec e_x$ the rank of the images of the eight basis elements is $2$ in every corner, and $i\tilde X\in A_{ij}$ for all $\tilde X\in A_{ij}$ to $0$ residual, with $i^{2}\tilde X=-\tilde X$ exact. **Four blocks, each a quarter turn: that is the whole of the switch's action on the corner decomposition**, and everything that follows concerns what the sector split does with the same four blocks.
 
 **The quarter turn and the swap are different maps, and the difference is what generates the split.** One is central — it commutes with everything and therefore cannot move an element between corners: it is a *complex structure*, the same $i$ in all four blocks. The other is an involution, and it *does* move elements between the two mixed corners. **A sector is the fixed space of a map of the second kind, so testing $\tilde X$ for sector membership puts the corner label and the sector label in conflict exactly at $A_{10}$ and $A_{01}$.** That conflict, and not anything about the sizes of the four blocks, is the content of the next section.
 
-**What Hermitian conjugation does to the corners.** The involution ${}^{*}$ fixes the idempotents ($\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ for the Hermitian ones) and therefore fixes the two diagonal corners setwise and **exchanges the two off-diagonal corners**:
+**What Hermitian conjugation does to the corners.** The involution ${}^{*}$ fixes the idempotents ($\tilde\Pi_{\mathrm{id},++}^{*}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--}$ for the Hermitian ones) and therefore fixes the two diagonal corners setwise and **exchanges the two off-diagonal corners**:
 
 $$
 {}^{*}:A_{11}\to A_{11},\qquad A_{00}\to A_{00},\qquad A_{10}\to A_{01},\qquad A_{01}\to A_{10}.
@@ -133,15 +135,15 @@ Verified: $\tilde X\in A_{10}$ implies $\tilde X^{*}\in A_{01}$ and not $\tilde 
 
 ## The Sector Split Cuts Two Corners and Misses Two
 
-**The diagonal corners are cut into two real lines, one per sector.** Take the Hermitian idempotent $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec u)$. Then
+**The diagonal corners are cut into two real lines, one per sector.** Take the Hermitian idempotent $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec u)$. Then
 
 $$
-\mathbb{B}_{\Psi}\cap A_{11}=\mathrm{span}_{\mathbb{R}}\{\tilde\Pi_{\mathrm{id},+}\},\qquad
-\mathbb{B}_{\Phi}\cap A_{11}=\mathrm{span}_{\mathbb{R}}\{i\tilde\Pi_{\mathrm{id},+}\},\qquad
+\mathbb{B}_{\Psi}\cap A_{11}=\mathrm{span}_{\mathbb{R}}\{\tilde\Pi_{\mathrm{id},++}\},\qquad
+\mathbb{B}_{\Phi}\cap A_{11}=\mathrm{span}_{\mathbb{R}}\{i\tilde\Pi_{\mathrm{id},++}\},\qquad
 \mathbb{B}_{\Psi}\cap A_{11}\cap\mathbb{B}_{\Phi}\cap A_{11}=\{0\},
 $$
 
-so the two sectors meet the corner in two distinct real lines and the corner is their real direct sum. **Verified**: $\tilde\Pi_{\mathrm{id},+}$ is Hermitian, $i\tilde\Pi_{\mathrm{id},+}$ is anti-Hermitian, and the two lines have no element in common but $0$. The same statement holds at $A_{00}$ with $\tilde\Pi_{\mathrm{id},-}$.
+so the two sectors meet the corner in two distinct real lines and the corner is their real direct sum. **Verified**: $\tilde\Pi_{\mathrm{id},++}$ is Hermitian, $i\tilde\Pi_{\mathrm{id},++}$ is anti-Hermitian, and the two lines have no element in common but $0$. The same statement holds at $A_{00}$ with $\tilde\Pi_{\mathrm{id},--}$.
 
 **The off-diagonal corners are not cut at all, and this is the load-bearing sentence.**
 
@@ -151,7 +153,7 @@ $$
 
 **Proof.** Suppose $\tilde X\in A_{10}$ and $\tilde X^{*}=\tilde X$. Then $\tilde X=\tilde X^{*}\in A_{01}$, so $\tilde X\in A_{10}\cap A_{01}=\{0\}$. The anti-Hermitian case is the same with a sign. ∎
 
-**Verified numerically**: for $\tilde X=\tilde\Pi_{\mathrm{id},+}(i\vec w)\tilde\Pi_{\mathrm{id},-}$ with $\vec w\perp\vec u$ and $\vec w\neq0$, neither $\tilde X$ nor $i\tilde X$ is Hermitian, to $10^{-12}$. **So a coherence between two outcome sectors is neither a material nor an informational element**; it is a third thing, and the sector split has nothing to say about it.
+**Verified numerically**: for $\tilde X=\tilde\Pi_{\mathrm{id},++}(i\vec w)\tilde\Pi_{\mathrm{id},--}$ with $\vec w\perp\vec u$ and $\vec w\neq0$, neither $\tilde X$ nor $i\tilde X$ is Hermitian, to $10^{-12}$. **So a coherence between two outcome sectors is neither a material nor an informational element**; it is a third thing, and the sector split has nothing to say about it.
 
 **The projections are nevertheless onto.** Write $\mathrm{pr}_{\Psi}(\tilde X)=\tfrac12(\tilde X+\tilde X^{*})$ and $\mathrm{pr}_{\Phi}(\tilde X)=\tfrac12(\tilde X-\tilde X^{*})$. The images have dimensions $1,1,2,2$ in the four corners, and for the mixed ones the image is the whole transverse plane:
 
@@ -170,7 +172,7 @@ the two images again coinciding, since $\mathrm{pr}_{\Phi}(\tilde X^{*})=-\mathr
 **The identity that makes the image explicit.**
 
 $$
-\boxed{\;\tilde\Pi_{\mathrm{id},+}(i\vec w)\tilde\Pi_{\mathrm{id},-}=\tfrac12\bigl(i\vec w+\vec u\times\vec w\bigr)\qquad\text{for }\vec w\perp\vec u\;}
+\boxed{\;\tilde\Pi_{\mathrm{id},++}(i\vec w)\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(i\vec w+\vec u\times\vec w\bigr)\qquad\text{for }\vec w\perp\vec u\;}
 $$
 
 so that the Hermitian part of a coherence is exactly half of $i\vec w$. **Verified** to $5.6\times10^{-17}$ on ten random roots and transverse vectors.
@@ -226,35 +228,37 @@ $$
 **The equator is where the idempotents are.** The roots with $h_t=0$ are $\tilde Z=i\vec u$ with $\lvert\vec u\rvert=1$ — a two-sphere — and they give the non-trivial Hermitian idempotents. The two poles $\pm e_t$ give the trivial pair $e_t$ and $0$. So the halving map is defined on the $\Psi$ sphere, and **written on a material direction it necessarily contains the switch**:
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),\qquad \vec u\in\mathbb{B}_{\Phi},\ \ \vec u^{2}=-e_t .
+\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12\bigl(e_t+ i\vec u\bigr),\qquad \vec u\in\mathbb{B}_{\Phi},\ \ \vec u^{2}=-e_t .
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12\bigl(e_t- i\vec u\bigr),\qquad \vec u\in\mathbb{B}_{\Phi},\ \ \vec u^{2}=-e_t .
 $$
 
-**This is the precise relation between a material element and a measurement basis, and it is forced rather than chosen.** A projector is Hermitian, so it must be of the form $\tilde\Pi=ae_t+i\vec v$ with $a$ and $\vec v$ real. Squaring it, and using $(i\vec v)^{2}=+\lvert\vec v\rvert^{2}e_t$,
+**This is the precise relation between a material element and a measurement basis, and it is forced rather than chosen.** A projector is Hermitian, so it must be of the form $\tilde Q_{\mathrm{id}}=ae_t+i\vec v$ with $a$ and $\vec v$ real. Squaring it, and using $(i\vec v)^{2}=+\lvert\vec v\rvert^{2}e_t$,
 
 $$
-\tilde\Pi^{2}=a^{2}e_t+2a\,i\vec v+\lvert\vec v\rvert^{2}e_t=\tilde\Pi \iff a^{2}+\lvert\vec v\rvert^{2}=a\ \ \text{and}\ \ 2a\vec v=\vec v ,
+\tilde Q_{\mathrm{id}}^{2}=a^{2}e_t+2a\,i\vec v+\lvert\vec v\rvert^{2}e_t=\tilde Q_{\mathrm{id}} \iff a^{2}+\lvert\vec v\rvert^{2}=a\ \ \text{and}\ \ 2a\vec v=\vec v ,
 $$
 
-and the second equation gives either $\vec v=0$ — the trivial pair $e_t,0$ — or $a=\tfrac12$, in which case the first gives $\lvert\vec v\rvert=\tfrac12$. **There is no third possibility**, so every non-trivial projector in the algebra is $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t+i\vec u\bigr)$ with $\vec u=2\vec v$ a unit vector, and $i\vec u\in\mathbb{B}_{\Psi}$ forces $\vec u\in\mathbb{B}_{\Phi}$.
+and the second equation gives either $\vec v=0$ — the trivial pair $e_t,0$ — or $a=\tfrac12$, in which case the first gives $\lvert\vec v\rvert=\tfrac12$. **There is no third possibility**, so every non-trivial projector in the algebra is $\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+i\vec u\bigr),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t+i\vec u\bigr)$ with $\vec u=2\vec v$ a unit vector, and $i\vec u\in\mathbb{B}_{\Psi}$ forces $\vec u\in\mathbb{B}_{\Phi}$.
 
 **So the direction is material because the algebra has no other place to put it.** The axis $\vec u$ is a root of $-e_t$ — one real unit direction of the material sector, where roots of $-e_t$ live and nowhere else — and the projector is its switched, halved image. **The material sector supplies the direction; the informational sector supplies the pair; the switch is the passage; and none of the four steps is a choice, only which $\vec u$ is.** That is the sense in which the sector split is not decorative for measurement: the object that indexes a basis cannot be chosen inside the informational sector at all.
 
-**The mirror of a projector is a twist and not an idempotent.** Put $\tilde A=-i\tilde\Pi_{\mathrm{id},+}$. Then
+**The mirror of a projector is a twist and not an idempotent.** Put $\tilde A=-i\tilde\Pi_{\mathrm{id},++}$. Then
 
 $$
-\tilde A^{2}=(-\tilde\Pi_{\mathrm{id},+})^{2}=-\tilde\Pi_{\mathrm{id},+}=-i\tilde A,\qquad \tilde A^{2}-\tilde A=-2\tilde\Pi_{\mathrm{id},+},
+\tilde A^{2}=(-\tilde\Pi_{\mathrm{id},++})^{2}=-\tilde\Pi_{\mathrm{id},++}=-i\tilde A,\qquad \tilde A^{2}-\tilde A=-2\tilde\Pi_{\mathrm{id},++},
 $$
 
-so $\tilde A^{2}=-i\tilde A$ to $0$ residual while $\tilde A^{2}=\tilde A$ fails by $\lVert2\tilde\Pi_{\mathrm{id},+}\rVert=1/\sqrt2$ at $\vec u=\vec e_x$. **The material image of a projector is "idempotent up to the central root"**, and no scalar repair turns it into one: the defect is the same $i$ that makes the map non-multiplicative.
+so $\tilde A^{2}=-i\tilde A$ to $0$ residual while $\tilde A^{2}=\tilde A$ fails by $\lVert2\tilde\Pi_{\mathrm{id},++}\rVert=1/\sqrt2$ at $\vec u=\vec e_x$. **The material image of a projector is "idempotent up to the central root"**, and no scalar repair turns it into one: the defect is the same $i$ that makes the map non-multiplicative.
 
 **A caution.** The non-Hermitian idempotents — $\tilde Q^{2}=\tilde Q$ with $\tilde Q^{*}\neq\tilde Q$ — exist, but they lie in **neither** sector, because a non-Hermitian idempotent has complex coefficients in all four slots. Checked on $\tilde Q=\tfrac12\bigl(e_t+i\vec e_x-\vec e_y+i\vec e_z\bigr)$: $\tilde Q^{2}=\tilde Q$ to $0$ residual, $\tilde Q^{*}\neq\tilde Q$, and $\tilde Q$ is in neither sector. **So the sector split is a partition of the eight dimensions, and the idempotents of $\mathbb{B}$ are not partitioned by it**: the Hermitian ones fall in $\mathbb{B}_{\Psi}\cup\{0,e_t\}$, and the non-Hermitian ones fall in neither summand.
 
 ## The Observable in a Peirce Basis
 
-**The expansion.** Fix a root $\vec u$ of $-e_t$ in $\mathbb{B}_{\Phi}$ and write $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$, $h_\parallel=\vec h\cdot\vec u$ and $\vec h_\perp=\vec h-h_\parallel\vec u$. For $\tilde H_\Psi=h_te_t+i\vec h_\Psi$,
+**The expansion.** Fix a root $\vec u$ of $-e_t$ in $\mathbb{B}_{\Phi}$ and write $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$, $h_\parallel=\vec h\cdot\vec u$ and $\vec h_\perp=\vec h-h_\parallel\vec u$. For $\tilde H_\Psi=h_te_t+i\vec h_\Psi$,
 
 $$
-\boxed{\;\tilde H_\Psi=\bigl(h_t+h_\parallel\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(h_t-h_\parallel\bigr)\tilde\Pi_{\mathrm{id},-}+\tilde\Pi_{\mathrm{id},+}\bigl(i\vec h_\perp\bigr)\tilde\Pi_{\mathrm{id},-}+\tilde\Pi_{\mathrm{id},-}\bigl(i\vec h_\perp\bigr)\tilde\Pi_{\mathrm{id},+}\;}
+\boxed{\;\tilde H_\Psi=\bigl(h_t+h_\parallel\bigr)\tilde\Pi_{\mathrm{id},++}+\bigl(h_t-h_\parallel\bigr)\tilde\Pi_{\mathrm{id},--}+\tilde\Pi_{\mathrm{id},++}\bigl(i\vec h_\perp\bigr)\tilde\Pi_{\mathrm{id},--}+\tilde\Pi_{\mathrm{id},--}\bigl(i\vec h_\perp\bigr)\tilde\Pi_{\mathrm{id},++}\;}
 $$
 
 **The four terms are the four corners.** The two diagonal coefficients are the *populations* of the observable in that basis; the two mixed terms are its *coherences*, and they carry the part of $\vec h_\Psi$ transverse to the declared axis. **Verified** to $4.4\times10^{-16}$ over twenty random roots and random observables.
@@ -291,13 +295,13 @@ They agree exactly when $\cos^{2}\theta=1$ — when the root is the observable's
 **The same expansion, with the state's own numbers.** For $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s)$, $\vec s_\perp=\vec s-(\vec s\cdot\vec u)\vec u$,
 
 $$
-\tilde\varrho_\Psi=\frac{1+\vec s\cdot\vec u}{2}\,\tilde\Pi_{\mathrm{id},+}+\frac{1-\vec s\cdot\vec u}{2}\,\tilde\Pi_{\mathrm{id},-}+\tfrac12\Bigl(\tilde\Pi_{\mathrm{id},+}(i\vec s_\perp)\tilde\Pi_{\mathrm{id},-}+\tilde\Pi_{\mathrm{id},-}(i\vec s_\perp)\tilde\Pi_{\mathrm{id},+}\Bigr),
+\tilde\varrho_\Psi=\frac{1+\vec s\cdot\vec u}{2}\,\tilde\Pi_{\mathrm{id},++}+\frac{1-\vec s\cdot\vec u}{2}\,\tilde\Pi_{\mathrm{id},--}+\tfrac12\Bigl(\tilde\Pi_{\mathrm{id},++}(i\vec s_\perp)\tilde\Pi_{\mathrm{id},--}+\tilde\Pi_{\mathrm{id},--}(i\vec s_\perp)\tilde\Pi_{\mathrm{id},++}\Bigr),
 $$
 
 **and the two diagonal entries are the two outcome weights.** They are the Born weights of the pair, computed from the pairing rather than assumed:
 
 $$
-p_+=\frac{\mathrm{Sc}\bigl(\tilde\varrho_\Psi\tilde\Pi_{\mathrm{id},+}\bigr)}{\mathrm{Sc}\tilde\varrho_\Psi}=\frac{1+\vec s\cdot\vec u}{2},\qquad p_-=\frac{1-\vec s\cdot\vec u}{2},\qquad p_++p_-=1 .
+p_+=\frac{\mathrm{Sc}\bigl(\tilde\varrho_\Psi\tilde\Pi_{\mathrm{id},++}\bigr)}{\mathrm{Sc}\tilde\varrho_\Psi}=\frac{1+\vec s\cdot\vec u}{2},\qquad p_-=\frac{1-\vec s\cdot\vec u}{2},\qquad p_++p_-=1 .
 $$
 
 **The off-diagonal entries are the coherences and they are not probabilities.** They lie in a corner where no element is Hermitian, so they cannot be read by the trace pairing at all.
@@ -328,7 +332,7 @@ $$
 
 so the product of the images is $i$ times the image of the product. **No scalar can repair this**, because the repair would have to be an element $c$ with $c^{2}=-1$ commuting with everything, which is only $\pm i$ and gives the same defect back. This is the reason the map is a *reading* and not an *isomorphism*, and it is why the two sectors cannot be identified with two copies of one algebra.
 
-**It is not a transport of idempotents.** The Peirce data of a material root is obtained by switching the root and halving — not by switching the pair. A pair switched becomes $\{i\tilde\Pi_{\mathrm{id},+},i\tilde\Pi_{\mathrm{id},-}\}$, which sums to $ie_t$ and does not consist of idempotents; the correct object on the material side is the root $\vec u$ itself.
+**It is not a transport of idempotents.** The Peirce data of a material root is obtained by switching the root and halving — not by switching the pair. A pair switched becomes $\{i\tilde\Pi_{\mathrm{id},++},i\tilde\Pi_{\mathrm{id},--}\}$, which sums to $ie_t$ and does not consist of idempotents; the correct object on the material side is the root $\vec u$ itself.
 
 **It is not a change of root.** A change of root moves the corners and leaves the sector split fixed. The two cuts are of different kinds: one is an involution's eigenspaces, the other is a choice of idempotent. **This is why the operator content of the algebra is root-independent while a measurement basis is not** — the point of [Biquaternion Physical Interpretation of Operator Chirality](biquaternion-physical-interpretation-of-operator-chirality.html), which is the same statement read on the side of the operators.
 
@@ -346,10 +350,10 @@ so the product of the images is $i$ times the image of the product. **No scalar 
 | $\langle\cdot\rangle_{*}$ | preserved | $\langle i\tilde Q\rangle_{*}=\langle\tilde Q\rangle_{*}$ |
 | the interval / null cone | setwise preserved, halves exchanged | $N$ changes sign, $N=0$ does not move |
 | the corners of a Peirce basis | **each preserved** | $i\tilde X\in A_{ij}$ for $\tilde X\in A_{ij}$ |
-| the two diagonal corners, as sector lines | $\mathbb{B}_{\Psi}$-line $\leftrightarrow$ $\mathbb{B}_{\Phi}$-line | $\tilde\Pi_{\mathrm{id},\pm}\mapsto i\tilde\Pi_{\mathrm{id},\pm}\in\mathbb{B}_{\Phi}$ |
+| the two diagonal corners, as sector lines | $\mathbb{B}_{\Psi}$-line $\leftrightarrow$ $\mathbb{B}_{\Phi}$-line | $\tilde\Pi_{\mathrm{id},++}\mapsto i\tilde\Pi_{\mathrm{id},++}\in\mathbb{B}_{\Phi},\quad \tilde\Pi_{\mathrm{id},--}\mapsto i\tilde\Pi_{\mathrm{id},--}\in\mathbb{B}_{\Phi}$ |
 | the off-diagonal corners | preserved as corners, **emptied of sectors** | $\mathbb{B}_{\Psi}\cap A_{10}=\{0\}$ |
 | the roots | **sphere onto sphere** | $\{\tilde Z^{2}=-e_t\}\cap\mathbb{B}_{\Phi}\ \longrightarrow\ \{\tilde Z^{2}=e_t\}\cap\mathbb{B}_{\Psi}$ |
-| the idempotents | **destroyed** | $\tilde A=-i\tilde\Pi_{\mathrm{id},+}$ obeys $\tilde A^{2}=-i\tilde A$, not $\tilde A^{2}=\tilde A$ |
+| the idempotents | **destroyed** | $\tilde A=-i\tilde\Pi_{\mathrm{id},++}$ obeys $\tilde A^{2}=-i\tilde A$, not $\tilde A^{2}=\tilde A$ |
 
 **Read the two forms' rows together with the last.** The switch preserves the Hermitian form and reverses the quaternionic norm; it preserves the product only up to the central unit; and it destroys the one property that defines a measurement. **So it is an isometry of $\langle\cdot\rangle_{*}$, a reflection of $N$, and neither a homomorphism nor a transport of idempotents** — three different verdicts on one map, and the last two are the reason the sectors are readings of one algebra rather than two algebras.
 
@@ -365,7 +369,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -378,8 +382,8 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 - The sector split cuts a diagonal corner into two real lines — the projector and its $i$ image — and **misses the mixed corners entirely**: no nonzero element of $A_{10}$ is Hermitian or anti-Hermitian.
 - The projections are nevertheless onto: each sector is $\mathrm{pr}(A_{11})\oplus\mathrm{pr}(A_{00})\oplus\mathrm{pr}(A_{10})$, of dimensions $1+1+2=4$.
 - Roots of $+1$ exist only in $\mathbb{B}_{\Psi}$ and roots of $-1$ only in $\mathbb{B}_{\Phi}$; each set is a unit sphere and the switch maps one onto the other.
-- Hence a measurement axis is a material element and its projector is the switched, halved image: $\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ with $\vec u^{2}=-e_t$.
-- The form is **forced**: a Hermitian $\tilde\Pi=ae_t+i\vec v$ with $\tilde\Pi^{2}=\tilde\Pi$ has $a^{2}+\lvert\vec v\rvert^{2}=a$ and $2a\vec v=\vec v$, whose only solutions are $(0,0)$, $(1,0)$ and $(\tfrac12,\tfrac12)$, so there is no projector whose axis is chosen inside the informational sector.
+- Hence a measurement axis is a material element and its projector is the switched, halved image: $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t- i\vec u)$ with $\vec u^{2}=-e_t$.
+- The form is **forced**: a Hermitian $\tilde Q_{\mathrm{id}}=ae_t+i\vec v$ with $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ has $a^{2}+\lvert\vec v\rvert^{2}=a$ and $2a\vec v=\vec v$, whose only solutions are $(0,0)$, $(1,0)$ and $(\tfrac12,\tfrac12)$, so there is no projector whose axis is chosen inside the informational sector.
 - In a Peirce basis an observable splits into two populations $h_t\pm h_\parallel$ and two coherences carrying $i\vec h_\perp$; the populations equal the eigenvalues only when the root is the observable's axis.
 
 ## Summary of Notation
@@ -388,7 +392,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | --- | --- |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | the Hermitian and the anti-Hermitian sectors, four real dimensions each |
 | $\tilde Z$ | a root: an element with $\tilde Z^{2}=\pm e_t$ |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ | the Hermitian idempotent pair at the axis $\vec u$, with $\vec u^{2}=-e_t$ |
+| $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$ | the Hermitian idempotent pair at the axis $\vec u$, with $\vec u^{2}=-e_t$ |
 | $A_{ij}=\tilde\Pi_{\mathrm{id},i}\mathbb{B}\tilde\Pi_{\mathrm{id},j}$ | the four Peirce corners, two real dimensions each |
 | $h_\parallel=\vec h_\Psi\cdot\vec u$, $\vec h_\perp=\vec h_\Psi-h_\parallel\vec u$ | the population and coherence parts of an observable |
 | $\vec s_\perp=\vec s-(\vec s\cdot\vec u)\vec u$ | the coherence part of a state's radius |

@@ -94,18 +94,18 @@ with the fifteen ghosts free. Nilpotency is immediate: $s^{2}A_{a,\imath}=\parti
 **The identity.** For each label, transversality of the two-point function:
 
 $$
-k_{\imath}\,\Pi_{\imath\jmath,ab}(k)=0 .
+k_{\imath}\,\Sigma_{\imath\jmath,ab}(k)=0 .
 $$
 
 **The case's polarisation is zero, not merely transverse.** The polarisation is a loop of charged fields with two connection legs. At the value there is no such loop, because a connection leg carries $g_{4}$, so
 
 $$
-\Pi_{\imath\jmath,ab}(k)=0\quad\text{for every }a,b .
+\Sigma_{\imath\jmath,ab}(k)=0\quad\text{for every }a,b .
 $$
 
 **Why the identity is satisfied in the strongest possible way.** A transverse tensor is annihilated by $k_{\imath}$; the zero tensor is annihilated by everything. So the identity is not a constraint the case's polarisation happens to obey — it is vacuous in the technical sense, and the vacuity is a computation and not a guess.
 
-**What follows for the field strength's normalisation.** With $\Pi=0$ the renormalisation constant $Z_{3}$ is exactly one, so the field strength is not renormalised and no charge renormalisation occurs. In the parent $Z_{3}\ne1$ and the charge's running is partly the field's rescaling; the case has neither, and the beta function's zero has this as its two-point face.
+**What follows for the field strength's normalisation.** With $\Sigma=0$ the renormalisation constant $Z_{3}$ is exactly one, so the field strength is not renormalised and no charge renormalisation occurs. In the parent $Z_{3}\ne1$ and the charge's running is partly the field's rescaling; the case has neither, and the beta function's zero has this as its two-point face.
 
 **The contrast worth stating.** A reader who knows that Ward identities force the vertex and self-energy renormalisations to coincide may expect an analogue here. The case's version is degenerate: the vertex has no object to renormalise (there is no vertex), the fermion self-energy has none either (no fermion–connection coupling), and $Z_{3}=1$ exactly. Three equalities, all of them $1=1$.
 

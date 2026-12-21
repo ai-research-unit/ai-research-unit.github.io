@@ -72,7 +72,7 @@ Interpretation, marked as such in the articles that offer it: that the corpus ha
 1. The full stress — whether a sixteen-component stress can be one or two elements of $\mathbb{B}$; an element has eight real components and the stress sixteen, so one cannot hold it, and the pair is marked as the natural next attempt and not constructed.
 2. The spin connection's equation — the rotor's equation holds once $\vec\Omega_{\imath}$ is given, and the equation for $\vec\Omega_{\imath}$ is a specific field's dynamics; the general one is not written.
 3. The averaged Frenkel condition — whether a fluid's averaged polarization satisfies $\mathcal{F}$ in every frame, not only the frame of averaging; the single-element statement is automatic, the many-element one is not.
-4. The relaxation times and $\beta$ — whether $\tau_q$, $\tau_\pi$ and $\tau_\Pi$ are functions of the imaginary-time circumference, and in what combination, is not established, and the causal article declines to speculate.
+4. The relaxation times and $\beta$ — whether $\tau_q$, $\tau_\pi$ and $\tau_\mathcal{B}$ are functions of the imaginary-time circumference, and in what combination, is not established, and the causal article declines to speculate.
 5. The transport coefficients from the field — $\zeta$, $\digamma_{\mathrm{vis}}$ and $\kappa_{\mathrm{th}}$ are not computed; the mechanisms are named, not the values.
 6. The nodal solutions' dynamics — existence, stability and interaction are open; the kinematic statements are proved, the dynamical ones left.
 7. The type of the field algebra — the finite model is type I$_2$, the field's type is not settled, and without it the modular flow's outer character and with it the Hawking route are not available.

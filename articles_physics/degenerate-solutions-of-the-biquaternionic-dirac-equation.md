@@ -19,7 +19,7 @@ The third is that at $\nu_m=0$ the two lines of the pair decouple, and every non
 
 **A warning about letters.** Three different objects are called $L$ and $R$ in the corpus, and one of them cannot be substituted into the pair. The next section separates the three. The separation is not pedantry: the substitution that looks most natural makes both lines of the pair vanish, so a reader who takes it writes an article about the zero field.
 
-The sector the article works on, $\Sigma_{01}$, is the **scaled idempotent** sector: its elements are $\tilde Q=2Q_t\tilde\Pi_{\mathrm{id}}$, idempotent there and at no other coefficient, at the potency $\alpha^{-1}=1/(2Q_t)$.
+The sector the article works on, $\Sigma_{01}$, is the **scaled idempotent** sector: its elements are $\tilde Q=2Q_t\tilde Q_{\mathrm{id}}$, idempotent there and at no other coefficient, at the potency $\alpha^{-1}=1/(2Q_t)$.
 
 ## The Equation and the Field
 
@@ -45,7 +45,7 @@ $$
 
 **Definition.** A solution is **degenerate** at a point when $N\bigl(\tilde\Xi\bigr)=0$ there. It is degenerate when the condition holds at every point of its domain.
 
-The norm here is the quaternionic norm $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$, the corpus's $\langle\cdot\rangle_{\natural}$, which is the determinant of the matrix model and is multiplicative (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Quaternionic Norm*). Its value is $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and its zero set is the cone $\mathcal N$, of real dimension six inside the algebra's eight, singular at the apex and smooth elsewhere.
+The norm here is the quaternionic norm $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$, the corpus's $\langle\cdot\rangle_{\natural}$, which is the determinant of the matrix model and is multiplicative (*Introduction to the Four Strata of Regularity and Radiality*, §*The Quaternionic Norm*). Its value is $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and its zero set is the cone $\mathcal N$, of real dimension six inside the algebra's eight, singular at the apex and smooth elsewhere.
 
 Two facts about the cone are used throughout, and both are proved in the companion. On the cone the scalar part decides the spectral type: with $\tilde Q=Q_te_t+\vec Q$ and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, the identity $N=Q_t^{2}+B^{2}$ makes $Q_t\neq0$ equivalent to $B^{2}\neq0$. And on the cone the non-zero elements fall into the two sectors
 
@@ -69,7 +69,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -205,14 +205,14 @@ This asymmetry belongs to the sign convention of the pair and not to the physics
 
 ### The Condition and Its Form
 
-The first sector is $\Sigma_{01}=\{\tilde\Xi^{2}=\eta\tilde\Xi,\ \eta\neq0\}$. Its spectrum is $\{\eta,0\}$, the two eigenvalues are distinct, and the minimal polynomial $X(X-\eta)$ is squarefree. The element is $\eta$ times a non-trivial idempotent, and the idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde\Xi/\eta$.
+The first sector is $\Sigma_{01}=\{\tilde\Xi^{2}=\eta\tilde\Xi,\ \eta\neq0\}$. Its spectrum is $\{\eta,0\}$, the two eigenvalues are distinct, and the minimal polynomial $X(X-\eta)$ is squarefree. The element is $\eta$ times a non-trivial idempotent, and the idempotent is $\tilde Q_{\mathrm{id}}=\tilde\Xi/\eta$.
 
 **In components.** With $\vec Z=\vec Q/Q_t$ the element is
 
 $$
-\tilde\Xi=Q_t\bigl(e_t+\vec Z\bigr)=2Q_t\,\tilde\Pi_{\mathrm{id}},
+\tilde\Xi=Q_t\bigl(e_t+\vec Z\bigr)=2Q_t\,\tilde Q_{\mathrm{id}},
 \qquad
-\tilde\Pi_{\mathrm{id}}=\tfrac12\bigl(e_t+\vec Z\bigr),
+\tilde Q_{\mathrm{id}}=\tfrac12\bigl(e_t+\vec Z\bigr),
 \qquad
 \langle\vec Z\rangle_{\natural}=-1,
 $$
@@ -237,7 +237,7 @@ $$
 A^{-1}=\tfrac12\bigl(e_t+i\sqrt3\,\vec u_{\mathrm r}\bigr),
 $$
 
-and the polarization $\tilde\Xi_{0}=\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u_{\mathrm r})$ gives
+and the polarization $\tilde\Xi_{0}=\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u_{\mathrm r})$ gives
 
 $$
 \tilde\Xi_{0,R}=\frac{1+\sqrt3}{4}\bigl(e_t+i\vec u_{\mathrm r}\bigr),
@@ -251,7 +251,7 @@ Both components are real multiples of the same idempotent, both have vanishing n
 
 ### What Survives and What Does Not
 
-**The word fails and the state does not.** The polar word of the field is $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, and its scale is read from the norm, $N=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ with $\rho_{\mathrm{num}}=\varrho^{2}$. On the cone $N=0$, so $\varrho=0$ and the word has no value. What survives is the pair's own data: the idempotent $\tilde\Pi_{\mathrm{id}}$ and the weight $\eta$. The idempotent carries a direction and the weight carries a complex number, and neither is read by the word.
+**The word fails and the state does not.** The polar word of the field is $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, and its scale is read from the norm, $N=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ with $\rho_{\mathrm{num}}=\varrho^{2}$. On the cone $N=0$, so $\varrho=0$ and the word has no value. What survives is the pair's own data: the idempotent $\tilde Q_{\mathrm{id}}$ and the weight $\eta$. The idempotent carries a direction and the weight carries a complex number, and neither is read by the word.
 
 Here $\theta_{\mathrm{pha}}$ is the phase of the polar form: it is the argument of the central complex scalar, a real angle taken modulo a full turn, and the exponential that carries it is $\exp(i\theta_{\mathrm{pha}})$.
 
@@ -267,10 +267,10 @@ The polar companion's density is $\rho_{\mathrm{num}}=\varrho^{2}$, a quadratic 
 
 ### The Physical Interpretation
 
-A non-trivial idempotent is a ray. The Hermitian members of the sector, $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ with $\vec u$ a real unit vector, are the members with real $Q_t$ and imaginary $\vec Z$, and the corpus reads them as the pure states of the spin direction $\vec u$. A null momentum is one of them up to a weight: for a real unit vector $\vec n$ and a real $\kappa$,
+A non-trivial idempotent is a ray. The Hermitian members of the sector, $\tilde Q_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ with $\vec u$ a real unit vector, are the members with real $Q_t$ and imaginary $\vec Z$, and the corpus reads them as the pure states of the spin direction $\vec u$. A null momentum is one of them up to a weight: for a real unit vector $\vec n$ and a real $\kappa$,
 
 $$
-i\kappa\,e_t+\kappa\,\vec n=2i\kappa\,\tilde\Pi_{\mathrm{id}}(-\vec n),
+i\kappa\,e_t+\kappa\,\vec n=2i\kappa\,\tilde Q_{\mathrm{id}}(-\vec n),
 $$
 
 so the massless momentum itself sits in this sector, with $\kappa$ its wave number and $\alpha=2i\kappa$ the coefficient of the idempotent in it.
@@ -440,7 +440,7 @@ The letters $L$ and $R$ are the pair's two components and are fixed by the equat
 | $\mathcal N=\{N=0\}$ | The cone of zero divisors |
 | $\Sigma_{01}$, $\Sigma_{00}$ | The two non-zero sectors of the cone |
 | $\eta=2Q_t$ | The non-zero eigenvalue of a $\Sigma_{01}$ element; the companion's letter |
-| $\tilde\Pi_{\mathrm{id}}=\tilde\Xi/\eta$ | The idempotent of a $\Sigma_{01}$ element |
+| $\tilde Q_{\mathrm{id}}=\tilde\Xi/\eta$ | The idempotent of a $\Sigma_{01}$ element |
 | $A=e_t+(i/\nu_m)\tilde\Upsilon_{\Phi}$ | The momentum factor; $\tilde\Xi_{0}=A\tilde\Xi_{0,R}$ |
 | $u$, $R_u$ | A declared scalar-free unit with $u^{2}=-e_t$, and its right multiplier |
 

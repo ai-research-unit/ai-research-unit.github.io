@@ -20,11 +20,11 @@ the sign of the square of the generator being the whole difference from the comp
 
 That last point is what makes this category the cleanest comparison in the block. The complex and split-complex models are the same map, $qI_2+q'J$, with $J^{2}=\pm I_2$; so the two articles can be read side by side, entry against entry, and the sign is the only parameter.
 
-**A correction to the received picture, recorded here.** It is often said that at a zero divisor the two spectral projectors coalesce and the matrix is no longer diagonalisable. Both halves are false in this algebra, and the falsehood is instructive. The algebra is reduced, $x^{2}-1$ has distinct roots, so every element is semisimple and every matrix of the image is diagonalisable over $\mathbb{R}$, zero divisor or not. The projectors $\rho_\pm$ are the *fixed* matrices $\mathsf{M}_2(\Pi_\pm)$, independent of $Q$, and they never coalesce. What a zero divisor loses is the inverse, the modulus and the polar word — not the diagonalisation. The confusion comes from the nilpotent case, which belongs to the dual numbers and to the biquaternions and not here; the correct statement is made in the section on the spectral projectors.
+**A correction to the received picture, recorded here.** It is often said that at a zero divisor the two spectral projectors coalesce and the matrix is no longer diagonalisable. Both halves are false in this algebra, and the falsehood is instructive. The algebra is reduced, $x^{2}-1$ has distinct roots, so every element is semisimple and every matrix of the image is diagonalisable over $\mathbb{R}$, zero divisor or not. The projectors $\rho_+,\rho_-$ are the *fixed* matrices $\mathsf{M}_2(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$, independent of $Q$, and they never coalesce. What a zero divisor loses is the inverse, the modulus and the polar word — not the diagonalisation. The confusion comes from the nilpotent case, which belongs to the dual numbers and to the biquaternions and not here; the correct statement is made in the section on the spectral projectors.
 
 **Boundaries.** The algebra, its idempotents, its ideals and the general representation theory are *Split-Complex Linear Representations*, *Ideals and Peirce Decomposition of the Split-Complex Algebra* and *Split-Complex Two-Component Element Representation*; the norm, the unit criterion and the null cone are *Norm and Invertibility in the Split-Complex Algebra*; the spectrum and the eigenbasis are *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number* and *Relations between the Split Norm and the Regular and Radial Strata*; the polar decomposition is *Modulus–Unit Polar Decomposition of Split-Complex Numbers* and *Polar Decomposition of Split-Complex Numbers*. The operators of this model are *$M_2(\mathbb{R})$ Hyperbolic Representation : Operators*.
 
-**Conventions.** The basis is $(1,j)$ with $j^{2}=+1$; the element is $Q=q+jq'$; the conjugate is $\bar Q=q-jq'$; the norm is $\langle Q\rangle_{*}=Q\bar Q=q^{2}-q'{}^{2}$. The idempotents are $\Pi_\pm=\tfrac12(1\pm j)$ and the idempotent coordinates are $\lambda_\pm=q\pm q'$. The generator of the image is $J$ and the split form is $g=\operatorname{diag}(1,-1)$. The transpose is written $^{\mathsf T}$.
+**Conventions.** The basis is $(1,j)$ with $j^{2}=+1$; the element is $Q=q+jq'$; the conjugate is $\bar Q=q-jq'$; the norm is $\langle Q\rangle_{*}=Q\bar Q=q^{2}-q'{}^{2}$. The idempotents are $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ and the idempotent coordinates are $\lambda_\pm=q\pm q'$. The generator of the image is $J$ and the split form is $g=\operatorname{diag}(1,-1)$. The transpose is written $^{\mathsf T}$.
 
 ## The Frame
 
@@ -64,14 +64,14 @@ so the centraliser of $J$ in $M_2(\mathbb{R})$ is the image, of dimension two.
 
 **Proof.** $CJ=\begin{pmatrix}n&p\\ t&s\end{pmatrix}$ and $JC=\begin{pmatrix}s&t\\ p&n\end{pmatrix}$; equality gives the two conditions.
 
-**The Peirce frame, and the change that reaches it.** The idempotents of the algebra are $\Pi_\pm=\tfrac12(1\pm j)$, and their images are the two rank-one projectors
+**The Peirce frame, and the change that reaches it.** The idempotents of the algebra are $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$, and their images are the two rank-one projectors
 
 $$
-\rho_+=\mathsf{M}_2(\Pi_+)=\frac12\begin{pmatrix}1&1\\ 1&1\end{pmatrix},\qquad
-\rho_-=\mathsf{M}_2(\Pi_-)=\frac12\begin{pmatrix}1&-1\\ -1&1\end{pmatrix}.
+\rho_+=\mathsf{M}_2(\Pi_{\mathrm{id},++})=\frac12\begin{pmatrix}1&1\\ 1&1\end{pmatrix},\qquad
+\rho_-=\mathsf{M}_2(\Pi_{\mathrm{id},--})=\frac12\begin{pmatrix}1&-1\\ -1&1\end{pmatrix}.
 $$
 
-The change of basis from $(1,j)$ to $(\Pi_+,\Pi_-)$ is the Hadamard matrix
+The change of basis from $(1,j)$ to $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$ is the Hadamard matrix
 
 $$
 H=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\ 1&-1\end{pmatrix},\qquad H^{2}=I_2,\qquad H^{\mathsf T}=H,\qquad \det H=-1,
@@ -89,7 +89,7 @@ $$
 - The congruence sends the split form to the generator: $HgH=J$, so the Peirce frame is the frame in which the norm's matrix becomes the algebra's own generator. The two null lines of $g$ become the two coordinate axes, which is what a Peirce frame is.
 - The matrix $H$ is **orthogonal**, hence an isometry of the Euclidean plane, and it is **not** in the image: its diagonal entries are $\pm1/\sqrt2$, unequal. So the Peirce frame is not reached by a conformal map of the split form; it is reached by a Euclidean reflection. The reflection axis is the line at $\pi/8$, half of the quarter turn between the frame and the null lines. That is the only place in the category where a half angle appears, and it is an angle of the plane and not a weight of a representation.
 
-**The two readings of the frame.** The basis $(1,j)$ is the **element frame**: its coordinates are the coefficients of $Q$, and the matrix in it is the Cayley matrix. The basis $(\Pi_+,\Pi_-)$ is the **spectral frame**: its coordinates are the idempotent coordinates $\lambda_\pm$, and the matrix in it is diagonal. The first frame is the same for every element, and so is the second: the algebra is commutative, so the two frames do not depend on $Q$. This is the sharpest operational difference from the matrix algebras of the block, where the spectral frame moves with the element.
+**The two readings of the frame.** The basis $(1,j)$ is the **element frame**: its coordinates are the coefficients of $Q$, and the matrix in it is the Cayley matrix. The basis $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$ is the **spectral frame**: its coordinates are the idempotent coordinates $\lambda_\pm$, and the matrix in it is diagonal. The first frame is the same for every element, and so is the second: the algebra is commutative, so the two frames do not depend on $Q$. This is the sharpest operational difference from the matrix algebras of the block, where the spectral frame moves with the element.
 
 **The complexified model of size four, as a closing subsection.** Extending scalars to $\mathbb{C}$ gives $\mathbb{C}_{\mathrm{spl},\mathbb{C}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}_{\mathrm{spl}}\cong\mathbb{C}[j]/(j^{2}-1)\cong\mathbb{C}\times\mathbb{C}$, of real dimension four, and its real regular representation in the basis $1,i,j,ij$ is
 
@@ -151,10 +151,10 @@ $$
 
 **The image is closed** under products, sums and real scalars, contains $I_2$, is two-dimensional, commutative and semisimple, and is not a field.
 
-**The Peirce arithmetic in the image.** With $\rho_\pm=\mathsf{M}_2(\Pi_\pm)$,
+**The Peirce arithmetic in the image.** With $\rho_+=\mathsf{M}_2(\Pi_{\mathrm{id},++}),\quad \rho_-=\mathsf{M}_2(\Pi_{\mathrm{id},--})$,
 
 $$
-\rho_+^{2}=\rho_+,\qquad \rho_-^{2}=\rho_-,\qquad \rho_+\rho_-=0,\qquad \rho_++\rho_-=I_2,\qquad \rho_\pm^{\mathsf T}=\rho_\pm,
+\rho_+^{2}=\rho_+,\qquad \rho_-^{2}=\rho_-,\qquad \rho_+\rho_-=0,\qquad \rho_++\rho_-=I_2,\qquad \rho_+,\rho_-^{\mathsf T}=\rho_+,\rho_-,
 $$
 
 and for every element
@@ -229,7 +229,7 @@ $$
 **The four consequences.**
 
 - **Inertia.** The determinant form on the algebra has Gram matrix $g=\operatorname{diag}(1,-1)$ and inertia $(1,1)$: it is the Minkowski form of the plane, and the algebra is a Lorentzian plane with the two null lines for light rays.
-- **Rank drop.** On the null lines the matrix has rank one, not zero: a null element $Q=\lambda_+\Pi_+$ gives $\mathsf{M}_2(Q)=\lambda_+\rho_+$, of image the line $\mathbb{R}\Pi_+$ and kernel the line $\mathbb{R}\Pi_-$. So the image of the model contains matrices of rank two, one and zero, and the rank is one exactly on the null cone.
+- **Rank drop.** On the null lines the matrix has rank one, not zero: a null element $Q=\lambda_+\Pi_{\mathrm{id},++}$ gives $\mathsf{M}_2(Q)=\lambda_+\rho_+$, of image the line $\mathbb{R}\Pi_{\mathrm{id},++}$ and kernel the line $\mathbb{R}\Pi_{\mathrm{id},--}$. So the image of the model contains matrices of rank two, one and zero, and the rank is one exactly on the null cone.
 - **Unit criterion.** $Q$ is invertible $\iff\langle Q\rangle_{*}\neq0\iff\det\mathsf{M}_2(Q)\neq0\iff\mathsf{M}_2(Q)$ is invertible. As in the complex case all four statements coincide; what changes is that the first set is now the complement of two lines rather than of a point.
 - **Multiplicativity.** $\det(\mathsf{M}_2(Q)\mathsf{M}_2(P))=\langle Q\rangle_{*}\langle P\rangle_{*}=\langle QP\rangle_{*}$, without correction.
 
@@ -269,10 +269,10 @@ $$
 
 So the image is, up to conjugation by the Euclidean reflection $H$, the diagonal subalgebra of $M_2(\mathbb{R})$. The Peirce frame, the diagonal matrix units and the spectral projectors are here one object in three notations, and this is the first category in which that identification is exact and complete.
 
-**The zero divisor case, stated correctly.** Let $Q\neq0$ be null, say $Q=\lambda_+\Pi_+$ with $\lambda_+\neq0$. Then
+**The zero divisor case, stated correctly.** Let $Q\neq0$ be null, say $Q=\lambda_+\Pi_{\mathrm{id},++}$ with $\lambda_+\neq0$. Then
 
 $$
-\mathsf{M}_2(Q)=\lambda_+\rho_+,\qquad \operatorname{rank}=1,\qquad \operatorname{im}=\mathbb{R}\Pi_+,\qquad \ker=\mathbb{R}\Pi_-,
+\mathsf{M}_2(Q)=\lambda_+\rho_+,\qquad \operatorname{rank}=1,\qquad \operatorname{im}=\mathbb{R}\Pi_{\mathrm{id},++},\qquad \ker=\mathbb{R}\Pi_{\mathrm{id},--},
 $$
 
 the eigenvalues are $\lambda_+$ and $0$, they are **distinct**, and the matrix is **diagonalisable**, with the same fixed projectors as every other element. The claim that the projectors coalesce or that the matrix is not diagonalisable is false: there is no nilpotent in the image, and the Jordan form is diagonal at every element. What the zero divisor loses is the inverse, the modulus and the polar decomposition; it does not lose the eigenbasis. The nilpotent case belongs to the dual numbers, where $j^{2}=0$ and the discriminant vanishes identically.
@@ -288,7 +288,7 @@ the two null directions, orthonormal for the Euclidean trace form and both null 
 **The two spinor lines.** The two eigenspaces are the two minimal ideals
 
 $$
-S_+=\mathbb{C}_{\mathrm{spl}}\Pi_+=\mathbb{R}\Pi_+,\qquad S_-=\mathbb{C}_{\mathrm{spl}}\Pi_-=\mathbb{R}\Pi_-,\qquad \mathbb{C}_{\mathrm{spl}}=S_+\oplus S_-\cong\mathbb{R}\oplus\mathbb{R},
+S_+=\mathbb{C}_{\mathrm{spl}}\Pi_{\mathrm{id},++}=\mathbb{R}\Pi_{\mathrm{id},++},\qquad S_-=\mathbb{C}_{\mathrm{spl}}\Pi_{\mathrm{id},--}=\mathbb{R}\Pi_{\mathrm{id},--},\qquad \mathbb{C}_{\mathrm{spl}}=S_+\oplus S_-\cong\mathbb{R}\oplus\mathbb{R},
 $$
 
 each of dimension one, and the algebra is the direct sum of them. In the model they are the two coordinate axes of the spectral frame, and they are also the two null lines of the split form. So the algebraic decomposition and the geometric null structure are the same pair of lines, which is the identity that the whole split-complex story rests on.
@@ -412,7 +412,7 @@ of dimensions $2+1+1$, and the three summands are the conformal part, the norm a
 3. The left and right multiplications coincide, the centraliser of the image is the image, and the image is a maximal commutative subalgebra of $M_2(\mathbb{R})$.
 4. The trace is $2q$, the four entries are the two coefficients, and the trace form is the Euclidean form $2I_2$; the determinant is the split norm and the determinant form is Minkowski, so the two forms exchange roles against the complex category.
 5. The determinant is $q^{2}-q'{}^{2}$, indefinite, with zero set the two null lines; on those lines the rank is one, and they are exactly the zero divisors.
-6. The image contains the complete pair of orthogonal rank-one projectors $\rho_\pm=\mathsf{M}_2(\Pi_\pm)$, and every element is $\lambda_+\rho_++\lambda_-\rho_-$; the spectral frame is fixed and independent of $Q$.
+6. The image contains the complete pair of orthogonal rank-one projectors $\rho_+=\mathsf{M}_2(\Pi_{\mathrm{id},++}),\quad \rho_-=\mathsf{M}_2(\Pi_{\mathrm{id},--})$, and every element is $\lambda_+\rho_++\lambda_-\rho_-$; the spectral frame is fixed and independent of $Q$.
 7. The diagonalising matrix is the orthogonal reflection $H$ of determinant $-1$, which is at once a similarity and a congruence, sends the split form to $J$ and does not belong to the image.
 8. Every element is diagonalisable, including the zero divisors; there are no nilpotents; the projectors never coalesce; the claim that a zero divisor breaks the diagonalisation is false.
 9. The adjugate is the signed transpose $gM^{\mathsf T}g$, so the image is conformal for the split form, $M^{\mathsf T}gM=\langle Q\rangle_{*}g$, and the units map onto $O(1,1)$ with four components.
@@ -426,12 +426,12 @@ of dimensions $2+1+1$, and the three summands are the conformal part, the norm a
 | $J$ | $\mathsf{M}_2(j)=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $J^{2}=I_2$ | this article |
 | $Q=q+jq'$ | a split-complex number, conjugate $\bar Q=q-jq'$ | *Split-Complex Linear Representations* |
 | $\langle Q\rangle_{*}=q^{2}-q'{}^{2}$ | the split norm, equal to $\det\mathsf{M}_2(Q)$ | *Norm and Invertibility in the Split-Complex Algebra* |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | the two idempotents | *Ideals and Peirce Decomposition of the Split-Complex Algebra* |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | the two idempotents | *Ideals and Peirce Decomposition of the Split-Complex Algebra* |
 | $\lambda_\pm=q\pm q'$ | the idempotent coordinates, the eigenvalues | *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number* |
-| $\rho_\pm=\mathsf{M}_2(\Pi_\pm)$ | the two spectral projectors, of rank one | this article |
+| $\rho_+=\mathsf{M}_2(\Pi_{\mathrm{id},++}),\quad \rho_-=\mathsf{M}_2(\Pi_{\mathrm{id},--})$ | the two spectral projectors, of rank one | this article |
 | $H=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ | the diagonalising reflection, $HM_QH=\operatorname{diag}(\lambda_+,\lambda_-)$ | this article |
 | $g=\operatorname{diag}(1,-1)$ | the split form; $\operatorname{adj}M=gM^{\mathsf T}g$ | this article |
-| $S_\pm=\mathbb{R}\Pi_\pm$ | the two minimal ideals, the two null lines | this article |
+| $S_+=\mathbb{R}\Pi_{\mathrm{id},++},\quad S_-=\mathbb{R}\Pi_{\mathrm{id},--}$ | the two minimal ideals, the two null lines | this article |
 | $SO^{+}(1,1)$ | the boost group, the identity component of the invertibles | *Modulus–Unit Polar Decomposition of Split-Complex Numbers* |
 | $\mathsf{M}_4$ | the regular matrix of the complexification in the basis $1,i,j,ij$ | this article |
 

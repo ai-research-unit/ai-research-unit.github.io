@@ -125,10 +125,10 @@ for every $m$, and the entropy rate is $0$. Nevertheless, a block of $2k+1$ cons
 
 ## A Classical Markov Chain
 
-Take two Peirce projections $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$ at each site, and let $X_1,\dots,X_n$ be a stationary binary Markov chain represented by the diagonal register state
+Take the two Peirce projections $\widetilde\Pi_{\mathrm{id},--},\widetilde\Pi_{\mathrm{id},++}$ at each site, and let $X_1,\dots,X_n$ be a stationary binary Markov chain represented by the diagonal register state
 $$
 \tilde\rho_n=\sum_{x_1,\dots,x_n}p(x_1,\dots,x_n)\,
- \widetilde\Pi_{\mathrm{id},x_1}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},x_n}.
+ \widetilde\Pi_{\mathrm{id},\sigma(x_1)}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},\sigma(x_n)},\qquad \sigma(0)=--,\quad \sigma(1)=++.
 $$
 The entropy is the classical Shannon entropy of the chain, and the marginal of the first $k$ symbols gives the block entropy.
 

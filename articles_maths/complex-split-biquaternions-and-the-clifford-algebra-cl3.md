@@ -13,7 +13,7 @@ $$
 $$
 each copy isomorphic to the biquaternion algebra. Where $\mathrm{Cl}(2)$ is simple, $\mathrm{Cl}(3)$ is not; where $\mathrm{Cl}(2)$ has a single family of minimal left ideals, $\mathrm{Cl}(3)$ has two, and the two are interchanged by the parity automorphism $\vec e_\mu\mapsto -\vec e_\mu$ and distinguished by the sign of the volume element. That pair is the algebraic content of the two **chiralities** of the four-dimensional spinor representation, and it is the reason the algebra is relevant to the left-right symmetric extension of the Standard Model, treated in *Left-Right Symmetric Fermions from Complex Split Biquaternions and Bioctonions*.
 
-The article is the Clifford entry of the split biquaternion system, the higher rung of the pair whose lower rung is *Biquaternion Versors and the Orthogonal Group*. The split biquaternion algebra, its conjugations, its idempotents $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$ and its isomorphism $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ are *Split-Biquaternion Algebra* and *Split-Biquaternion Ideals and Peirce Decomposition*; the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, its idempotents and its off-diagonal elements are *The Plain Bilinear Product* and *Peirce Decompositions of the Biquaternion Algebra*, and its minimal left ideals are *The Polarized Module of the Biquaternion Algebra*; the complex Clifford algebra $\mathrm{Cl}(2)\cong\mathbb{C}\mathrm{l}_2\cong\mathbb{B}$, its volume element and its grade structure are *Biquaternion Versors and the Orthogonal Group*; and the maximal totally isotropic subspace, the ladder operators and the charge operator are *Peirce Carriers and Inner Conjugation*.
+The article is the Clifford entry of the split biquaternion system, the higher rung of the pair whose lower rung is *Biquaternion Versors and the Orthogonal Group*. The split biquaternion algebra, its conjugations, its idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1+ j),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(1- j)$ and its isomorphism $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ are *Split-Biquaternion Algebra* and *Split-Biquaternion Ideals and Peirce Decomposition*; the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, its idempotents and its off-diagonal elements are *The Plain Bilinear Product* and *Peirce Decompositions of the Biquaternion Algebra*, and its minimal left ideals are *The Polarized Module of the Biquaternion Algebra*; the complex Clifford algebra $\mathrm{Cl}(2)\cong\mathbb{C}\mathrm{l}_2\cong\mathbb{B}$, its volume element and its grade structure are *Biquaternion Versors and the Orthogonal Group*; and the maximal totally isotropic subspace, the ladder operators and the charge operator are *Peirce Carriers and Inner Conjugation*.
 
 ## The Algebra and Its Generators
 
@@ -80,7 +80,9 @@ $$
 $$
 is a decomposition of $\mathrm{Cl}(3)$ into the direct sum of two proper nonzero two-sided ideals, each of complex dimension $4$, and each isomorphic to the biquaternion algebra:
 $$
-\mathrm{Cl}(3)\Pi_{1,2} \cong \mathrm{Cl}(2) \cong \mathbb{C}\mathrm{l}_2 \cong \mathbb{B} \cong M_2(\mathbb{C}).
+\mathrm{Cl}(3)\Pi_{\mathrm{id},++} \cong \mathrm{Cl}(2) \cong \mathbb{C}\mathrm{l}_2 \cong \mathbb{B} \cong M_2(\mathbb{C}).
+,\qquad 
+\mathrm{Cl}(3)\Pi_{\mathrm{id},--} \cong \mathrm{Cl}(2) \cong \mathbb{C}\mathrm{l}_2 \cong \mathbb{B} \cong M_2(\mathbb{C}).
 $$
 
 *Proof.* Orthogonality, idempotency and completeness are the algebra $\omega^2=1$: for instance $\Pi_x\Pi_y=\tfrac14(1-\omega^2)=0$ and $\Pi_x^2=\tfrac14(1+2\omega+\omega^2)=\tfrac12(1+\omega)=\Pi_x$. Centrality is centrality of $\omega$. The direct sum is the decomposition of a module by a complete family of orthogonal central idempotents. Each ideal has complex dimension $4$, since left multiplication by $\Pi_x$ is a rank-$4$ projector of the $8$-dimensional space; and a four-dimensional complex algebra that is a full matrix algebra is $M_2(\mathbb{C})$, which is $\mathbb{C}\mathrm{l}_2\cong\mathbb{B}$ by *The Plain Bilinear Product*. The dimension of each ideal was computed to be $4$ on the eight monomials.
@@ -90,16 +92,16 @@ $$
 0 \subset \mathrm{Cl}(3)\Pi_x,\ \mathrm{Cl}(3)\Pi_y \subset \mathrm{Cl}(3).
 $$
 
-*Proof.* Because $\Pi_{1,2}$ are central, the left, right and two-sided ideals they generate agree; the summands are simple matrix algebras and have no proper nonzero ideal, so no further ideals occur. The lattice is then the diamond, as in *Split-Biquaternion Ideals and Peirce Decomposition*.
+*Proof.* Because $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ are central, the left, right and two-sided ideals they generate agree; the summands are simple matrix algebras and have no proper nonzero ideal, so no further ideals occur. The lattice is then the diamond, as in *Split-Biquaternion Ideals and Peirce Decomposition*.
 
-**Theorem (the two summands are the two halves).** The idempotents $\Pi_{1,2}$ of $\mathrm{Cl}(3)$ coincide, with the indices reversed, with the split biquaternion idempotents $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\mp j)$ of $\mathbb{B}_{\mathrm{spl}}$ promoted to the complexification, and the central splitting is the complexification of the splitting of the split biquaternion algebra:
+**Theorem (the two summands are the two halves).** The idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ of $\mathrm{Cl}(3)$ coincide, with the indices reversed, with the split biquaternion idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1- j),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(1+ j)$ of $\mathbb{B}_{\mathrm{spl}}$ promoted to the complexification, and the central splitting is the complexification of the splitting of the split biquaternion algebra:
 $$
 \boxed{\;
-\mathrm{Cl}(3) = \mathbb{C}\otimes_{\mathbb{R}}\bigl(\mathbb{H}\tilde\Pi_{\mathrm{id},1}\bigr) \oplus \mathbb{C}\otimes_{\mathbb{R}}\bigl(\mathbb{H}\tilde\Pi_{\mathrm{id},2}\bigr) \cong \mathbb{B}\oplus\mathbb{B}
+\mathrm{Cl}(3) = \mathbb{C}\otimes_{\mathbb{R}}\bigl(\mathbb{H}\tilde\Pi_{\mathrm{id},++}\bigr) \oplus \mathbb{C}\otimes_{\mathbb{R}}\bigl(\mathbb{H}\tilde\Pi_{\mathrm{id},--}\bigr) \cong \mathbb{B}\oplus\mathbb{B}
 \;}.
 $$
 
-*Proof.* With $\omega=-j$ one has $\Pi_x=\tfrac12(1-j)=\tilde\Pi_{\mathrm{id},2}$ and $\Pi_y=\tfrac12(1+j)=\tilde\Pi_{\mathrm{id},1}$. The two-sided ideals $\mathbb{H}\tilde\Pi_{\mathrm{id},1,2}\cong\mathbb{H}$ of *Split-Biquaternion Ideals and Peirce Decomposition* complexify to $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$.
+*Proof.* With $\omega=-j$ one has $\Pi_x=\tfrac12(1-j)=\tilde\Pi_{\mathrm{id},--}$ and $\Pi_y=\tfrac12(1+j)=\tilde\Pi_{\mathrm{id},++}$. The two-sided ideals $\mathbb{H}\tilde\Pi_{\mathrm{id},++}\cong\mathbb{H},\quad \mathbb{H}\tilde\Pi_{\mathrm{id},--}\cong\mathbb{H}$ of *Split-Biquaternion Ideals and Peirce Decomposition* complexify to $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$.
 
 **Theorem (the parity automorphism).** The map
 $$
@@ -113,7 +115,7 @@ $$
 $$
 The two summands are the two **pinor representations** of $\mathrm{Cl}(3)$: the two simple modules of $M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, inequivalent and distinguished by the eigenvalue $\pm1$ of the central volume element $\omega$.
 
-*Proof.* Sending every generator to its negative preserves the quadratic relations $E_\mu^2=-1$, $E_\mu E_\nu=-E_\nu E_\mu$, and is invertible, so it is an automorphism; it is the grading automorphism of the Clifford algebra, equal to $+1$ on the even subalgebra and $-1$ on the odd part. On the volume element the three sign flips give $\sigma(\omega)=(-1)^3\omega=-\omega$, and the action on $\Pi_{1,2}$ follows. A central element of a product of two simple algebras acts as a scalar on each simple module; the idempotents $\Pi_{1,2}$ act as the two projections and their distinct images are the two non-isomorphic simple modules.
+*Proof.* Sending every generator to its negative preserves the quadratic relations $E_\mu^2=-1$, $E_\mu E_\nu=-E_\nu E_\mu$, and is invertible, so it is an automorphism; it is the grading automorphism of the Clifford algebra, equal to $+1$ on the even subalgebra and $-1$ on the odd part. On the volume element the three sign flips give $\sigma(\omega)=(-1)^3\omega=-\omega$, and the action on $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ follows. A central element of a product of two simple algebras acts as a scalar on each simple module; the idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ act as the two projections and their distinct images are the two non-isomorphic simple modules.
 
 ## The Ladder Structure and the Minimal Left Ideal
 
@@ -193,7 +195,7 @@ $$
 \mathrm{Cl}(3) = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{B}_{\mathrm{spl}} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}
 \cong \mathrm{Cl}_3(\mathbb{C}),
 $$
-of complex dimension $8$. Its generators $E_\mu=j\vec e_\mu$ satisfy $\{E_\mu,E_\nu\}=-2\delta_{\mu\nu}$, and its volume element $\omega=E_1E_2E_3$ is central, self-adjoint and an involution, $\omega^2=1$. The centrality gives the complete family of orthogonal central idempotents $\Pi_{1,2}=\tfrac12(1\pm\omega)$ and the splitting
+of complex dimension $8$. Its generators $E_\mu=j\vec e_\mu$ satisfy $\{E_\mu,E_\nu\}=-2\delta_{\mu\nu}$, and its volume element $\omega=E_1E_2E_3$ is central, self-adjoint and an involution, $\omega^2=1$. The centrality gives the complete family of orthogonal central idempotents $\Pi_{\mathrm{id},++}=\tfrac12(1+\omega),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-\omega)$ and the splitting
 $$
 \mathrm{Cl}(3) = \mathrm{Cl}(3)\Pi_x \oplus \mathrm{Cl}(3)\Pi_y \cong \mathbb{B}\oplus\mathbb{B} \cong M_2(\mathbb{C})\oplus M_2(\mathbb{C}),
 $$
@@ -212,8 +214,8 @@ into two copies of the biquaternion algebra, each of complex dimension $4$, so t
 | $iE_\mu$ | Hermitian rescaled generators, $(iE_\mu)^{\dagger}=iE_\mu$, $\{iE_\mu,iE_\nu\}=2\delta_{\mu\nu}$ |
 | $\dagger$ | Hermitian adjoint, $E_\mu^{\dagger}=-E_\mu$, $i^{\dagger}=-i$ |
 | $\omega=E_1E_2E_3=-j$ | Volume element, central, self-adjoint, $\omega^2=1$ |
-| $\Pi_x = \tilde\Pi_{\mathrm{id},2} = \tfrac12(1+\omega)$, $\Pi_y = \tilde\Pi_{\mathrm{id},1} = \tfrac12(1-\omega)$ | Central idempotents, complete and orthogonal |
-| $\mathrm{Cl}(3)\Pi_{1,2}$ | The two simple summands, each ${}\cong\mathbb{B}\cong M_2(\mathbb{C})$ |
+| $\Pi_x = \tilde\Pi_{\mathrm{id},--} = \tfrac12(1+\omega)$, $\Pi_y = \tilde\Pi_{\mathrm{id},++} = \tfrac12(1-\omega)$ | Central idempotents, complete and orthogonal |
+| $\mathrm{Cl}(3)\Pi_{\mathrm{id},++},\quad \mathrm{Cl}(3)\Pi_{\mathrm{id},--}$ | The two simple summands, each ${}\cong\mathbb{B}\cong M_2(\mathbb{C})$ |
 | $\sigma:E_\mu\mapsto-E_\mu$ | Parity (grading) automorphism, interchanges the summands |
 | $\alpha=\tfrac12(E_1+iE_2)$ | Isotropic (ladder) element, $\alpha^2=0$ |
 | $N=\alpha^{\dagger}\alpha$, $P=\alpha\alpha^{\dagger}$ | Number operator and its complementary projector, $P+N=1$ |

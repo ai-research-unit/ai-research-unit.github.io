@@ -33,7 +33,7 @@ What the article does not do is decide any physics. It does not say whether the 
 
 ## The Value Needs an Axis
 
-**The value, said as a choice of direction.** The corpus's chiral field keeps one of the two Weyl values of the Dirac field. Said algebraically the Dirac field is a $2\times2$ matrix whose two columns are its two values; said geometrically, keeping one value cuts the four-complex-dimensional fibre to a two-complex-dimensional piece. The pieces the corpus uses are not arbitrary: each is the image of $\tilde\Pi=\tfrac12(e_{t}+i\vec u)$ with $\vec u$ a unit spacelike vector, so the choice at a point is a **unit spacelike direction**, and the whole family of choices is the unit sphere of the spacelike three-plane.
+**The value, said as a choice of direction.** The corpus's chiral field keeps one of the two Weyl values of the Dirac field. Said algebraically the Dirac field is a $2\times2$ matrix whose two columns are its two values; said geometrically, keeping one value cuts the four-complex-dimensional fibre to a two-complex-dimensional piece. The pieces the corpus uses are not arbitrary: each is the image of $\tilde Q_{\mathrm{id}}=\tfrac12(e_{t}+i\vec u)$ with $\vec u$ a unit spacelike vector, so the choice at a point is a **unit spacelike direction**, and the whole family of choices is the unit sphere of the spacelike three-plane.
 
 **The family is two-dimensional and the direction is its parameter.** An arbitrary two-complex-dimensional subspace of a four-dimensional space has four real parameters; the values the corpus uses have two, because the direction fixes the half. So a value is a point of $S^{2}$ and not a point of a Grassmannian, and a **global** value is a unit vector field on the spacelike three-plane bundle $E\subset TM$ — the orthogonal complement of the time direction, an oriented Euclidean rank-three bundle. With the frame in place the gluing of $E$'s sphere bundle is the frame's $\mathrm{SO}(3)$ and not the full Lorentz group, because $E$ is what the frame defines; without a frame the same family of values is a $\mathbb{C}P^{1}$-bundle associated by the Möbius action, and the two agree only after the reduction.
 
@@ -114,8 +114,8 @@ Neither obstruction occurs on any base the series names, and the reason is struc
 | $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ | the algebra bundle, gluing by $Q\mapsto\Lambda Q\Lambda^{-1}$ |
 | $\tilde P\times_{\mathrm{SL}(2,\mathbb{C})}\mathbb{B}$ | the bundle of one-sided fields, gluing by $Q\mapsto\Lambda Q$ |
 | $w_{2}(TM)\in H^{2}(M;\mathbb{Z}/2)$ | the obstruction to a spin structure, hence to the one-sided field |
-| $\tilde\Pi(x)$ | the chiral projector, a point of the fibre's $S^{2}$ at each $x$ |
-| $\tilde\Pi=\tfrac12(e_t+i\vec u)$ | the idempotent, a point of $S^{2}$ |
+| $\tilde Q_{\mathrm{id}}(x)$ | the chiral projector, a point of the fibre's $S^{2}$ at each $x$ |
+| $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ | the idempotent, a point of $S^{2}$ |
 | $\mathcal{S}^{2}=P\times_{\mathrm{SO}_{+}(1,3)}S^{2}$ | the bundle of chiral axes, the unit sphere bundle of $E$ |
 | $E\subset TM$ | the spacelike three-plane bundle, the orthogonal complement of the time direction |
 | $e(E)\in H^{3}(M;\mathbb{Z})$ | the Euler class, the obstruction to a nowhere-zero section of $E$ |

@@ -44,46 +44,46 @@ $$
 
 $$
 \digamma_{\mathrm{map}} : \mathbb{C}_{\mathrm{spl}} \longrightarrow \mathbb{R}\oplus\mathbb{R}, \qquad
-\digamma_{\mathrm{map}}(q+jq') = (q+q',\, q-q') = (Q_{\mathrm{id},+}, Q_{\mathrm{id},-}),
+\digamma_{\mathrm{map}}(q+jq') = (q+q',\, q-q') = (Q_+, Q_-),
 $$
 
 is an isomorphism of $\mathbb{R}$-algebras onto the product ring with componentwise operations. Its inverse sends $(u,v)$ to $\tfrac{u+v}{2} + j\,\tfrac{u-v}{2}$.
 
 **Proof.** The map is $\mathbb{R}$-linear and bijective because its matrix in the basis $\{1,j\}$ is $\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$, of determinant $-2 \neq 0$. It is multiplicative because $(q+q')(c+c') = (qc+q'c') + (qc'+q'c)$ is the first coordinate of the product and $(q-q')(c-c') = (qc+q'c') - (qc'+q'c)$ its second; so $\digamma_{\mathrm{map}}(QB) = \digamma_{\mathrm{map}}(Q)\digamma_{\mathrm{map}}(B)$ with the componentwise product, and $\digamma_{\mathrm{map}}(1) = (1,1)$.
 
-The isomorphism is the ring property behind every specificity below. It transports the two field copies to the two **idempotent lines** $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$, where
+The isomorphism is the ring property behind every specificity below. It transports the two field copies to the two **idempotent lines** $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$, where
 
 $$
-\Pi_+ = \digamma_{\mathrm{map}}^{-1}(1,0) = \tfrac12(1+j), \qquad \Pi_- = \digamma_{\mathrm{map}}^{-1}(0,1) = \tfrac12(1-j),
+\Pi_{\mathrm{id},++} = \digamma_{\mathrm{map}}^{-1}(1,0) = \tfrac12(1+j), \qquad \Pi_{\mathrm{id},--} = \digamma_{\mathrm{map}}^{-1}(0,1) = \tfrac12(1-j),
 $$
 
-and it reads the multiplication as $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$ with $Q_{\mathrm{id},\pm} = q \pm q'$.
+and it reads the multiplication as $Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--}$ with $Q_{\pm} = q \pm q'$.
 
 ## The Idempotents and the Split Invertibles
 
-**Theorem.** The idempotents of $\mathbb{C}_{\mathrm{spl}}$ are exactly $0$, $1$, $\Pi_+$ and $\Pi_-$. The two nontrivial ones satisfy
+**Theorem.** The idempotents of $\mathbb{C}_{\mathrm{spl}}$ are exactly $0$, $1$, $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$. The two nontrivial ones satisfy
 
 $$
-\Pi_+^2 = \Pi_+, \qquad \Pi_-^2 = \Pi_-, \qquad \Pi_+\Pi_- = 0, \qquad \Pi_+ + \Pi_- = 1 ,
+\Pi_{\mathrm{id},++}^2 = \Pi_{\mathrm{id},++}, \qquad \Pi_{\mathrm{id},--}^2 = \Pi_{\mathrm{id},--}, \qquad \Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--} = 0, \qquad \Pi_{\mathrm{id},++} + \Pi_{\mathrm{id},--} = 1 ,
 $$
 
 and they are central.
 
 **Proof.** The image under $\digamma_{\mathrm{map}}$ of an idempotent is an idempotent pair $(u,v)$ of $\mathbb{R}\oplus\mathbb{R}$, and an idempotent of a field is $0$ or $1$, so $u,v \in \{0,1\}$ and the four pairs give the four elements listed. The relations are read coordinatewise from the definition of $\digamma_{\mathrm{map}}$, and centrality is commutativity.
 
-So the algebra has exactly two nontrivial idempotents, orthogonal and complete. This is the property that a field can never have: a field has only the two trivial idempotents, because an idempotent $e$ satisfies $e(e-1) = 0$ and a field is an integral domain. The complex field therefore has no nontrivial idempotent, and its analogue of the split decomposition is the single field copy. The idempotents are also the primitive zero divisors, $\Pi_\pm^2 = \Pi_\pm$, and each annihilates the opposite line; the full description is *Square Roots of One and the Idempotents of the Split-Complex Algebra*, and *Zero Divisors of the Split-Complex Algebra*.
+So the algebra has exactly two nontrivial idempotents, orthogonal and complete. This is the property that a field can never have: a field has only the two trivial idempotents, because an idempotent $e$ satisfies $e(e-1) = 0$ and a field is an integral domain. The complex field therefore has no nontrivial idempotent, and its analogue of the split decomposition is the single field copy. The idempotents are also the primitive zero divisors, $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}^2 = \Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, and each annihilates the opposite line; the full description is *Square Roots of One and the Idempotents of the Split-Complex Algebra*, and *Zero Divisors of the Split-Complex Algebra*.
 
 **Corollary (the invertibles).** An element is invertible exactly when both idempotent coordinates are nonzero,
 
 $$
-\boxed{\;{\mathbb{C}_{\mathrm{spl}}}^\times = \{Q : Q_{\mathrm{id},+} \neq 0,\; Q_{\mathrm{id},-} \neq 0\} \;\cong\; \mathbb{R}^\times \times \mathbb{R}^\times\;},
+\boxed{\;{\mathbb{C}_{\mathrm{spl}}}^\times = \{Q : Q_+ \neq 0,\; Q_- \neq 0\} \;\cong\; \mathbb{R}^\times \times \mathbb{R}^\times\;},
 $$
 
-and the inverse is componentwise, $Q^{-1} = Q_{\mathrm{id},+}^{-1}\Pi_+ + Q_{\mathrm{id},-}^{-1}\Pi_-$.
+and the inverse is componentwise, $Q^{-1} = Q_+^{-1}\Pi_{\mathrm{id},++} + Q_-^{-1}\Pi_{\mathrm{id},--}$.
 
-**Proof.** The element $Q$ is invertible iff $\digamma_{\mathrm{map}}(Q) = (Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is invertible in $\mathbb{R}\oplus\mathbb{R}$, and a pair is invertible iff both of its coordinates are nonzero.
+**Proof.** The element $Q$ is invertible iff $\digamma_{\mathrm{map}}(Q) = (Q_+,Q_-)$ is invertible in $\mathbb{R}\oplus\mathbb{R}$, and a pair is invertible iff both of its coordinates are nonzero.
 
-The group of invertibles is thus a direct product of two copies of the multiplicative group of the base. In the field $\mathbb{C}$ the group of invertibles is $\mathbb{C}^\times$, connected; in $\mathbb{C}_{\mathrm{spl}}$ it is $\mathbb{R}^\times\times\mathbb{R}^\times$, which has four connected components, indexed by the signs of $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$. The norm, the criterion $\langle Q\rangle_{*} \neq 0$ and the components are *Norm and Invertibility in the General Split-Complex Algebra*, where the group of invertibles is treated as a Lie group.
+The group of invertibles is thus a direct product of two copies of the multiplicative group of the base. In the field $\mathbb{C}$ the group of invertibles is $\mathbb{C}^\times$, connected; in $\mathbb{C}_{\mathrm{spl}}$ it is $\mathbb{R}^\times\times\mathbb{R}^\times$, which has four connected components, indexed by the signs of $Q_+$ and $Q_-$. The norm, the criterion $\langle Q\rangle_{*} \neq 0$ and the components are *Norm and Invertibility in the General Split-Complex Algebra*, where the group of invertibles is treated as a Lie group.
 
 ## Reduced, Not a Field
 
@@ -91,19 +91,19 @@ Two multiplicative properties sit side by side and pull in opposite directions: 
 
 **Theorem (reduced).** There is no nonzero nilpotent in $\mathbb{C}_{\mathrm{spl}}$; the only square-zero element is $0$, and the nilradical vanishes.
 
-**Proof.** Under $\digamma_{\mathrm{map}}$ a power becomes the pair of powers, $\digamma_{\mathrm{map}}(Q^n) = (Q_{\mathrm{id},+}^n, Q_{\mathrm{id},-}^n)$, so $Q^n = 0$ iff $Q_{\mathrm{id},+}^n = 0$ and $Q_{\mathrm{id},-}^n = 0$, which forces $Q_{\mathrm{id},+} = Q_{\mathrm{id},-} = 0$ over the field $\mathbb{R}$; hence $Q = 0$.
+**Proof.** Under $\digamma_{\mathrm{map}}$ a power becomes the pair of powers, $\digamma_{\mathrm{map}}(Q^n) = (Q_+^n, Q_-^n)$, so $Q^n = 0$ iff $Q_+^n = 0$ and $Q_-^n = 0$, which forces $Q_+ = Q_- = 0$ over the field $\mathbb{R}$; hence $Q = 0$.
 
-**Theorem (not a field).** $\mathbb{C}_{\mathrm{spl}}$ is not an integral domain and not a field: it has zero divisors, $\Pi_+\Pi_- = 0$ with both factors nonzero, and the nonzero non-invertibles are exactly its zero divisors.
+**Theorem (not a field).** $\mathbb{C}_{\mathrm{spl}}$ is not an integral domain and not a field: it has zero divisors, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--} = 0$ with both factors nonzero, and the nonzero non-invertibles are exactly its zero divisors.
 
-**Proof.** The product $\Pi_+\Pi_- = 0$ is the displayed relation, with $\Pi_+,\Pi_- \neq 0$, so $\mathbb{C}_{\mathrm{spl}}$ has zero divisors. In a commutative ring every nonzero non-invertible of a finite-dimensional algebra over a field is a zero divisor, since multiplication by it is a singular $\mathbb{R}$-linear map with nonzero kernel; and conversely a zero divisor is not invertible. The criterion in idempotent coordinates is that $Q$ is a non-invertible iff $Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 0$, that is iff it lies on the null cone $\mathcal{N} = \mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$, which is *Zero Divisors of the Split-Complex Algebra*.
+**Proof.** The product $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--} = 0$ is the displayed relation, with $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--} \neq 0$, so $\mathbb{C}_{\mathrm{spl}}$ has zero divisors. In a commutative ring every nonzero non-invertible of a finite-dimensional algebra over a field is a zero divisor, since multiplication by it is a singular $\mathbb{R}$-linear map with nonzero kernel; and conversely a zero divisor is not invertible. The criterion in idempotent coordinates is that $Q$ is a non-invertible iff $Q_+Q_- = 0$, that is iff it lies on the null cone $\mathcal{N} = \mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$, which is *Zero Divisors of the Split-Complex Algebra*.
 
 So the non-invertibles of $\mathbb{C}_{\mathrm{spl}}$ are precisely the null cone, origin included: the two lines through the origin. The pair of theorems is the whole distance between the split-complex algebra and a field: reducedness says that the failure of invertibility is never caused by nilpotence, and the zero divisors say that it is caused instead by the splitting of the algebra into two field copies, each of which can be switched off independently.
 
 ## Semisimple, Not Simple
 
-**Theorem (not simple).** The only two-sided ideals of $\mathbb{C}_{\mathrm{spl}}$ are $\{0\}$, $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ and $\mathbb{C}_{\mathrm{spl}}$. The two nontrivial proper ideals are minimal and maximal, and they are the two idempotent lines.
+**Theorem (not simple).** The only two-sided ideals of $\mathbb{C}_{\mathrm{spl}}$ are $\{0\}$, $\mathbb{R}\Pi_{\mathrm{id},++}$, $\mathbb{R}\Pi_{\mathrm{id},--}$ and $\mathbb{C}_{\mathrm{spl}}$. The two nontrivial proper ideals are minimal and maximal, and they are the two idempotent lines.
 
-**Proof.** The classification is *Ideals and Peirce Decomposition of the Split-Complex Algebra*: each of $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$ is an ideal because $Q(\lambda\Pi_+) = \lambda Q_{\mathrm{id},+}\Pi_+$, and any nonzero ideal containing an element with both coordinates nonzero contains a unit and is the whole ring, while an ideal supported on one coordinate is contained in the corresponding line. The proof is by the criterion of invertibility above.
+**Proof.** The classification is *Ideals and Peirce Decomposition of the Split-Complex Algebra*: each of $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$ is an ideal because $Q(\lambda\Pi_{\mathrm{id},++}) = \lambda Q_+\Pi_{\mathrm{id},++}$, and any nonzero ideal containing an element with both coordinates nonzero contains a unit and is the whole ring, while an ideal supported on one coordinate is contained in the corresponding line. The proof is by the criterion of invertibility above.
 
 **Theorem (semisimple).** $\mathbb{C}_{\mathrm{spl}}$ is Artinian and semisimple; its Jacobson radical, nilradical and prime radical all vanish.
 
@@ -115,8 +115,8 @@ The two theorems are the exact statement that $\mathbb{C}_{\mathrm{spl}}$ is **t
 
 The specificities just proved are the reason the classes of element of $\mathbb{C}_{\mathrm{spl}}$ differ from those of the field and the matrix algebra. The classes are the subject of *The Classes of Element of the Split-Complex Algebra*; here only the consequences are named.
 
-- **The zero divisors are non-empty.** A field has none; $\mathbb{C}_{\mathrm{spl}}$ has the null cone $\mathbb{R}^\times\Pi_+\cup\mathbb{R}^\times\Pi_-$. The reason is the reducibility of $x^2-1$: the splitting into two field copies makes it possible for an element to be supported on only one of them, and such an element annihilates the other copy.
-- **The idempotents are non-trivial.** A field has only $0$ and $1$; $\mathbb{C}_{\mathrm{spl}}$ has the two additional ones $\Pi_\pm$. The reason is the same splitting, each summand of the product supplying its own identity.
+- **The zero divisors are non-empty.** A field has none; $\mathbb{C}_{\mathrm{spl}}$ has the null cone $\mathbb{R}^\times\Pi_{\mathrm{id},++}\cup\mathbb{R}^\times\Pi_{\mathrm{id},--}$. The reason is the reducibility of $x^2-1$: the splitting into two field copies makes it possible for an element to be supported on only one of them, and such an element annihilates the other copy.
+- **The idempotents are non-trivial.** A field has only $0$ and $1$; $\mathbb{C}_{\mathrm{spl}}$ has the two additional ones $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. The reason is the same splitting, each summand of the product supplying its own identity.
 - **The nilpotents and the square-zero elements stay trivial.** A product of fields is reduced, so there is no nonzero nilpotent and the only square-zero element of the plain product is $0$, exactly as in a field. In this respect $\mathbb{C}_{\mathrm{spl}}$ is *not* more complicated than $\mathbb{C}$: it is the zero divisors and the idempotents, not the nilpotents, that the splitting creates.
 - **The square roots of the central values change in number.** The value $+1$ gains the two non-scalar roots $\pm j$, because $j$ is a square root of $1$ in a ring where the generator squares to $+1$; the value $-1$ loses its roots, because a split square has non-negative real part. The two effects are collected in *The Classes of Element of the Split-Complex Algebra*.
 
@@ -142,10 +142,10 @@ the determinant and the trace of the regular element, the determinant being the 
 **Proposition (degeneracy).** The image $\mathsf{M}_2(\mathbb{C}_{\mathrm{spl}})$ is a commutative two-dimensional subalgebra of $M_2(\mathbb{R})$ equal to its own commutant, and a single change of basis diagonalises all of its elements at once:
 
 $$
-\boxed{\;\mathsf{M}_2(Q) \;\sim\; \begin{pmatrix} Q_{\mathrm{id},+} & 0 \\ 0 & Q_{\mathrm{id},-} \end{pmatrix}, \qquad Q_{\mathrm{id},\pm} = q\pm q'\;}.
+\boxed{\;\mathsf{M}_2(Q) \;\sim\; \begin{pmatrix} Q_+ & 0 \\ 0 & Q_- \end{pmatrix}, \qquad Q_{\pm} = q\pm q'\;}.
 $$
 
-**Proof.** The image is commutative because $\mathbb{C}_{\mathrm{spl}}$ is, and an $\mathbb{R}$-linear map $\mathsf{M}_2(B)$ commuting with every $\mathsf{M}_2(Q)$ commutes in particular with $\mathsf{M}_2(j) = \left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ and with $\mathsf{M}_2(1) = I$, which forces $B$ to have the same shape, so the commutant is the image. The conjugating basis is the idempotent basis $\{\Pi_+,\Pi_-\}$: in it the matrices are diagonal with entries $Q_{\mathrm{id},\pm}$, since $Q\Pi_+ = Q_{\mathrm{id},+}\Pi_+$ and $Q\Pi_- = Q_{\mathrm{id},-}\Pi_-$.
+**Proof.** The image is commutative because $\mathbb{C}_{\mathrm{spl}}$ is, and an $\mathbb{R}$-linear map $\mathsf{M}_2(B)$ commuting with every $\mathsf{M}_2(Q)$ commutes in particular with $\mathsf{M}_2(j) = \left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ and with $\mathsf{M}_2(1) = I$, which forces $B$ to have the same shape, so the commutant is the image. The conjugating basis is the idempotent basis $\{\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\}$: in it the matrices are diagonal with entries $Q_{\pm}$, since $Q\Pi_{\mathrm{id},++} = Q_+\Pi_{\mathrm{id},++}$ and $Q\Pi_{\mathrm{id},--} = Q_-\Pi_{\mathrm{id},--}$.
 
 **Corollary.** The matrix model $\mathsf{M}_2$ is the algebra $\mathbb{R}\oplus\mathbb{R}$ in disguise: in the idempotent basis it is the diagonal subalgebra of $M_2(\mathbb{R})$, its centre is itself, and the image carries no idempotent other than the four diagonal projections and no nilpotent other than $0$.
 
@@ -153,9 +153,9 @@ The degeneracy is the matrix form of commutativity: the split-complex model is a
 
 ## Summary
 
-The split-complex algebra $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[x]/(x^2-1)$ is the two-dimensional commutative associative unital $\mathbb{R}$-algebra generated by an element of square $+1$. Its defining polynomial splits, and by the Chinese remainder theorem it is the product of two copies of its base, $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\oplus\mathbb{R}$, the isomorphism being $Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ with $Q_{\mathrm{id},\pm} = q\pm q'$.
+The split-complex algebra $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[x]/(x^2-1)$ is the two-dimensional commutative associative unital $\mathbb{R}$-algebra generated by an element of square $+1$. Its defining polynomial splits, and by the Chinese remainder theorem it is the product of two copies of its base, $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\oplus\mathbb{R}$, the isomorphism being $Q\mapsto(Q_+,Q_-)$ with $Q_{\pm} = q\pm q'$.
 
-Four properties single it out. It is **reduced**: it has no nonzero nilpotent, and $0$ is its only square-zero element. It is **not a field**: its nonzero non-invertibles are its zero divisors, the null cone $\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$. It has exactly **two nontrivial idempotents** $\Pi_\pm$, central, orthogonal and complete, which a field cannot have. And it is **semisimple and not simple**: its only two-sided ideals are $\{0\}$, the two lines $\mathbb{R}\Pi_\pm$ and $\mathbb{C}_{\mathrm{spl}}$, and its radical vanishes.
+Four properties single it out. It is **reduced**: it has no nonzero nilpotent, and $0$ is its only square-zero element. It is **not a field**: its nonzero non-invertibles are its zero divisors, the null cone $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$. It has exactly **two nontrivial idempotents** $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, central, orthogonal and complete, which a field cannot have. And it is **semisimple and not simple**: its only two-sided ideals are $\{0\}$, the two lines $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ and $\mathbb{C}_{\mathrm{spl}}$, and its radical vanishes.
 
 The consequences for the classes of element are that the positively defined classes grow and the negatively defined ones do not: the zero divisors are present and the idempotents are non-trivial because of the splitting, while the nilpotents and the square-zero elements of the plain product remain the single element $0$, and the roots of $+1$ gain the non-scalar pair $\pm j$ while the roots of $-1$ vanish. The regular representation degenerates to the commutative subalgebra $\left\{\begin{pmatrix}q&q'\\q'&q\end{pmatrix}\right\}$ of $M_2(\mathbb{R})$, isomorphic to the diagonal subalgebra, with determinant $q^2-q'{}^2$ and trace $2q$: a commutative algebra equal to its own commutant, and the $4\times4$ model adds nothing. Against the complex field, a field and simple with no idempotent but the trivial ones, the split-complex algebra is the product-of-fields case, the minimal one in which the zero divisors and the non-trivial idempotents of the family appear.
 
@@ -166,11 +166,11 @@ The consequences for the classes of element are that the positively defined clas
 | $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[x]/(x^2-1)$ | Split-complex algebra |
 | $Q = q + jq'$ | General split-complex number |
 | $\digamma_{\mathrm{map}}(Q) = (q+q', q-q')$ | Isomorphism $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\oplus\mathbb{R}$ |
-| $Q_{\mathrm{id},\pm} = q\pm q'$ | Idempotent coordinates |
-| $\Pi_\pm = \tfrac12(1\pm j)$ | The two nontrivial idempotents |
-| $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ | The two idempotent lines, the only nontrivial ideals |
-| ${\mathbb{C}_{\mathrm{spl}}}^\times = \{Q_{\mathrm{id},+} \neq 0, Q_{\mathrm{id},-} \neq 0\}$ | Group of invertibles, $\cong\mathbb{R}^\times\times\mathbb{R}^\times$ |
-| $\mathcal{N} = \{Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 0\}$ | Null cone, the set of nonzero non-invertibles |
+| $Q_{\pm} = q\pm q'$ | Idempotent coordinates |
+| $\Pi_{\mathrm{id},++} = \tfrac12(1+j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1-j)$ | The two nontrivial idempotents |
+| $\mathbb{R}\Pi_{\mathrm{id},++}$, $\mathbb{R}\Pi_{\mathrm{id},--}$ | The two idempotent lines, the only nontrivial ideals |
+| ${\mathbb{C}_{\mathrm{spl}}}^\times = \{Q_+ \neq 0, Q_- \neq 0\}$ | Group of invertibles, $\cong\mathbb{R}^\times\times\mathbb{R}^\times$ |
+| $\mathcal{N} = \{Q_+Q_- = 0\}$ | Null cone, the set of nonzero non-invertibles |
 | $\mathsf{M}_2(Q) = \begin{pmatrix} q & q' \\ q' & q \end{pmatrix}$ | Regular matrix of $Q$, of determinant $\langle Q\rangle_{*}$ and trace $2q$ |
 | $\dim_\mathbb{R}\mathbb{C}_{\mathrm{spl}} = 2$ | Dimension of the algebra over its base |
 

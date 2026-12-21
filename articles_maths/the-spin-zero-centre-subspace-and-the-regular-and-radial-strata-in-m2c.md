@@ -12,7 +12,7 @@
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$; $Q_t=\tfrac12\operatorname{tr}A=\tfrac12\tau$; $N=\det A$; $B^2=\det A-\tfrac14\tau^2$; $\Delta=\tau^2-4\det A=-4B^2$. The stratum $\Sigma_{ij}$ is given by $\det\neq0$ for $i=1$ and $\Delta\neq0$ for $j=1$.
 
-**Boundaries.** The subspace is [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html). The definitions of the strata are [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html). The dictionary is [The Pauli Representation : Operators](m2c-pauli-representation-operators.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html).
+**Boundaries.** The subspace is [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html). The definitions of the strata are [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html). The dictionary is [The Pauli Representation : Operators](m2c-pauli-representation-operators.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html).
 
 **Letters.** $A$ a matrix, $\tau$ its trace, $\lambda=\tau/2$ the scalar coordinate, $N$ a nilpotent matrix, $P$ a rank-one projection.
 

@@ -27,8 +27,8 @@ The carrier and its closure are two different objects:
 
 | object | set | real dimension | spin | action |
 |---|---|---:|---:|---|
-| the carrier | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$ | $2$ | $\tfrac12$ | left multiplication by the circle about $\vec u$ |
-| its closure | $S_+=\mathbb{B}\tilde\Pi(\vec u)$ | $4$ | — | the spinor space |
+| the carrier | $\Sigma(\vec u)=\mathbb{C}\tilde Q_{\mathrm{id}}(\vec u)$ | $2$ | $\tfrac12$ | left multiplication by the circle about $\vec u$ |
+| its closure | $S_+=\mathbb{B}\tilde Q_{\mathrm{id}}(\vec u)$ | $4$ | — | the spinor space |
 | the next closure | the algebra itself | $8$ | — | the pair of ideals |
 
 The carrier dimension is $2$, and $2s+1=2$ at $s=\tfrac12$. The closure is the smallest real subspace containing the plane that is closed under left multiplication by the whole algebra, and it is not the carrier: the plane is two real dimensions, the spinor space is four, and the algebra is eight. A statement about the plane and a statement about the ideal are different statements.
@@ -42,10 +42,10 @@ The action is left multiplication by the circle about the plane's own axis, $\ti
 The idempotent
 
 $$
-\tilde\Pi(\vec u)=\tfrac12\left(e_t+i\vec u\right)
+\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12\left(e_t+i\vec u\right)
 $$
 
-satisfies $\tilde\Pi^{2}=\tilde\Pi$, and the left ideal $\mathbb{B}\tilde\Pi$ is four real dimensions, two complex. The idempotent is not a property of the algebra alone: it carries the axis $\vec u$, and a different axis gives a different idempotent and a different plane. Conjugation by a rotor sends the ideal to a different ideal of the same dimension, and the span of the two is the whole algebra. So the ideal is a property of the algebra together with a chosen axis; the axis is a frame and not a datum.
+satisfies $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, and the left ideal $\mathbb{B}\tilde Q_{\mathrm{id}}$ is four real dimensions, two complex. The idempotent is not a property of the algebra alone: it carries the axis $\vec u$, and a different axis gives a different idempotent and a different plane. Conjugation by a rotor sends the ideal to a different ideal of the same dimension, and the span of the two is the whole algebra. So the ideal is a property of the algebra together with a chosen axis; the axis is a frame and not a datum.
 
 The plane itself is the carrier, and the ideal is its closure. The carrier is named by the idempotent, and the idempotent costs one choice. The line and the vector part cost no choice; the plane costs one. That cost is the reason the three carriers are ordered as they are in [Particle Spins in the Biquaternion Algebra](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html).
 

@@ -103,7 +103,7 @@ $$
 
 with $\vec a=(-0.335401,-0.447202,0.223601)$ — the direction deliberately neither a basis axis nor the thermal direction. For this state the KMS relation was evaluated at several real $t'$ with generic operators: $F_{AB}(t'+i)$ agrees with $\omega(\sigma_{-t'}(B)A)$ and with $F_{BA}(-t')$ to machine precision, as do the flow identities.
 
-The physical case ties it to the parent: for the single fermionic mode with $\tilde H_{\Psi,\mathrm{ham}}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis, and
+The physical case ties it to the parent: for the single fermionic mode with $\tilde H_{\Psi,\mathrm{ham}}=\omega\tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis, and
 
 $$
 \tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.292368,1.372368)=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t,

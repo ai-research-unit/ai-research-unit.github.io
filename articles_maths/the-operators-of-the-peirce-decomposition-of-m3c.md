@@ -284,7 +284,7 @@ $$
 
 is the inner automorphism $\digamma_{\mathrm{cnj},a}$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners; it permutes the spectral lines only when $a$ is diagonal in the frame.
 
-**The two-sided operator and the coarse Peirce table.** For the rank-two split with $\Pi=Q$, the two-sided operator with block-diagonal $a,b$ preserves the four corners; the two-sided operator with off-diagonal $a$ or $b$ mixes the corners. The mass block $uv$ is carried to the corner determined by the row of $a$ and the column of $b$.
+**The two-sided operator and the coarse Peirce table.** For the rank-two split with the rank-two idempotent $P$, the two-sided operator with block-diagonal $a,b$ preserves the four corners; the two-sided operator with off-diagonal $a$ or $b$ mixes the corners. The mass block $uv$ is carried to the corner determined by the row of $a$ and the column of $b$.
 
 **The operators span the endomorphisms.** The two-sided operators $L_{a}R_{b}$ span the space of linear maps $X\mapsto aXb$: the nine-by-nine matrix $a\otimes b^{\mathsf T}$ ranges over a space of dimension $81$, which is the whole $\operatorname{End}(M_3)$. The left and right multiplications alone span the subspace of maps that move only one index, of dimension $18$; the two-sided operators add the mixed moves.
 

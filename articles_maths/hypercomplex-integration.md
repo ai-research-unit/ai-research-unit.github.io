@@ -133,7 +133,7 @@ $$
 
 the $i$-th summand vanishing by the divergence theorem in the subalgebra $A_i$; in the split complex case the two summands vanish because $f_+$ is independent of $\zeta_+$ and $f_-$ is independent of $\zeta_-$.
 
-**Example (the split complex numbers).** With $\Pi_{1,2} = \tfrac12(1\pm j)$ and $\zeta_\pm = x_t \pm x_1$ one has $d\zeta = \Pi_1d\zeta_+ + \Pi_2d\zeta_-$ and
+**Example (the split complex numbers).** With $\Pi_{\mathrm{id},++} = \tfrac12(1+ j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1- j)$ and $\zeta_\pm = x_t \pm x_1$ one has $d\zeta = \Pi_1d\zeta_+ + \Pi_2d\zeta_-$ and
 
 $$
 \int_\gamma f\,d\zeta = \Pi_1\int_{\gamma_+}f_+\,d\zeta_+ + \Pi_2\int_{\gamma_-}f_-\,d\zeta_-,
@@ -278,7 +278,7 @@ When $A$ has a complete set of orthogonal central idempotents the integral **spl
 | $\mathcal{C}^\pm$ | Inside and outside boundary values of the transform |
 | $f\,d\zeta$ | Hypercomplex differential $1$-form |
 | $e_i$, $A_i = e_iA = Ae_i$ | Complete orthogonal central idempotents and the split components of $A$ |
-| $\Pi_{1,2} = \tfrac12(1\pm j)$, $\zeta_\pm = x_t \pm x_1$ | Idempotents and characteristic coordinates of $\mathbb{C}_{\mathrm{spl}}$ |
+| $\Pi_{\mathrm{id},++} = \tfrac12(1+ j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1- j)$, $\zeta_\pm = x_t \pm x_1$ | Idempotents and characteristic coordinates of $\mathbb{C}_{\mathrm{spl}}$ |
 
 
 ## Further Reading

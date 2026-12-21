@@ -33,7 +33,7 @@ The algebra carries four maps that permute the coordinates: the identity, the qu
 | the two conjugations, the Klein four-group, the three splittings and the orbits | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks and the three decompositions | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the restriction of the general products, forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
-| the multiplicative norm and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the multiplicative norm and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the square of an element, its nilpotent and idempotent strata | [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html) |
 
 ## The Slice as a Real Form
@@ -196,7 +196,7 @@ $$
 
 The vector part is $2ip_0\vec p=0$, so $p_0=0$ or $\vec p=0$. If $p_0=0$ the scalar part is $-\lvert\vec p\rvert^{2}=0$ and $\vec p=0$; if $\vec p=0$ the scalar part is $-p_0^{2}=0$ and $p_0=0$. In both cases $\tilde P_\Phi=0$. So there is no non-zero nilpotent of index two on the material slice.
 
-**The contrast with the complex algebra.** On the complex algebra there are non-zero idempotents (the rank-one projectors $\tilde\Pi_{\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$ for a unit real axis $\vec u$), non-zero square-zero elements (the nilpotents of the minimal ideals) and a nilpotent stratum of real dimension four. None of them is material. The reason is the definite vector square: the idempotent equation has no solution on the slice because ${}^{*}$ acts as $-\mathrm{id}$ there, and the nilpotent equation has only the origin because $B^{2}=\lvert\vec p\rvert^{2}$ is a sum of real squares. Both obstructions are algebraic, not physical.
+**The contrast with the complex algebra.** On the complex algebra there are non-zero idempotents (the rank-one projectors $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+i\vec u)$ and $\tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t-i\vec u)$ for a unit real axis $\vec u$), non-zero square-zero elements (the nilpotents of the minimal ideals) and a nilpotent stratum of real dimension four. None of them is material. The reason is the definite vector square: the idempotent equation has no solution on the slice because ${}^{*}$ acts as $-\mathrm{id}$ there, and the nilpotent equation has only the origin because $B^{2}=\lvert\vec p\rvert^{2}$ is a sum of real squares. Both obstructions are algebraic, not physical.
 
 ## The Slice Among the Six Subspaces
 

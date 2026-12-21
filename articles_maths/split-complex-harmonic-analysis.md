@@ -62,13 +62,13 @@ where $dQ$ is Lebesgue measure on $\mathbb{C}_{\mathrm{spl}} \cong \mathbb{R}^2$
 In the idempotent basis, the split complex Fourier transform decomposes as
 
 $$
-\boxed{\; (\mathcal F f)(\zeta) = \mathcal F f_+(\zeta_+) \Pi_+ + \mathcal F f_-(\zeta_-) \Pi_- \;},
+\boxed{\; (\mathcal F f)(\zeta) = \mathcal F f_+(\zeta_+) \Pi_{\mathrm{id},++} + \mathcal F f_-(\zeta_-) \Pi_{\mathrm{id},--} \;},
 $$
 
 where
 
 $$
-\mathcal F f_\pm(\zeta_\pm) = \int_{\mathbb{R}} f_\pm(Q_{\mathrm{id},\pm}) \exp(\mp \zeta_\pm Q_{\mathrm{id},\pm}) \, dQ_{\mathrm{id},\pm}.
+\mathcal F f_\pm(\zeta_\pm) = \int_{\mathbb{R}} f_\pm(Q_{\pm}) \exp(\mp \zeta_\pm Q_{\pm}) \, dQ_{\pm}.
 $$
 
 The two integrals are **Laplace transforms**, one for each idempotent component. The first integral converges for $\zeta_+ > 0$ and the second for $\zeta_- < 0$. So the split complex Fourier transform is the pair of Laplace transforms on the two null directions.
@@ -98,7 +98,7 @@ whenever the integral converges. For $f$ of exponential growth, the transform co
 The split complex Fourier transform on the positive null direction is the Laplace transform:
 
 $$
-\mathcal F f_+(\zeta_+) = \int_0^\infty f_+(Q_{\mathrm{id},+}) \exp(-\zeta_+ Q_{\mathrm{id},+}) \, dQ_{\mathrm{id},+} = \mathcal{L} f_+(\zeta_+).
+\mathcal F f_+(\zeta_+) = \int_0^\infty f_+(Q_+) \exp(-\zeta_+ Q_+) \, dQ_+ = \mathcal{L} f_+(\zeta_+).
 $$
 
 So the split complex Fourier transform is the pair of Laplace transforms on the two null directions. This is not an analogy; it is an identity.
@@ -200,7 +200,7 @@ It satisfies $\delta * f = f$ for every function $f$, and its split complex Four
 In the idempotent basis,
 
 $$
-\delta = \delta_+ \Pi_+ + \delta_- \Pi_-,
+\delta = \delta_+ \Pi_{\mathrm{id},++} + \delta_- \Pi_{\mathrm{id},--},
 $$
 
 where $\delta_+$ and $\delta_-$ are the ordinary real delta distributions on the two null directions.
@@ -222,7 +222,7 @@ where p.v. denotes the Cauchy principal value. This is the ordinary real Hilbert
 For $f : \mathbb{C}_{\mathrm{spl}} \to \mathbb{C}_{\mathrm{spl}}$, the split complex Hilbert transform is defined by
 
 $$
-Hf(Q) = Hf_+(Q_{\mathrm{id},+}) \Pi_+ + Hf_-(Q_{\mathrm{id},-}) \Pi_-.
+Hf(Q) = Hf_+(Q_+) \Pi_{\mathrm{id},++} + Hf_-(Q_-) \Pi_{\mathrm{id},--}.
 $$
 
 So the split complex Hilbert transform is the pair of ordinary real Hilbert transforms.
@@ -320,7 +320,7 @@ $$
 where the power is the split complex power. In the idempotent basis,
 
 $$
-\mathcal{M} f(s) = \mathcal{M} f_+(s_+) \Pi_+ + \mathcal{M} f_-(s_-) \Pi_-,
+\mathcal{M} f(s) = \mathcal{M} f_+(s_+) \Pi_{\mathrm{id},++} + \mathcal{M} f_-(s_-) \Pi_{\mathrm{id},--},
 $$
 
 where $\mathcal{M}$ on the right is the ordinary real Mellin transform.
@@ -446,8 +446,8 @@ The split complex Fourier transform is defined with a kernel built from the spli
 | $\mathcal{M} f$ | Split complex Mellin transform |
 | $Rf$ | Split complex Radon transform |
 | $W_\gamma f$ | Split complex wavelet transform |
-| $\Pi_+ = (1 + j)/2$ | Positive idempotent |
-| $\Pi_- = (1 - j)/2$ | Negative idempotent |
+| $\Pi_{\mathrm{id},++} = (1 + j)/2$ | Positive idempotent |
+| $\Pi_{\mathrm{id},--} = (1 - j)/2$ | Negative idempotent |
 
 ## Further Reading
 

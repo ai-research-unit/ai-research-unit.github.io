@@ -122,9 +122,9 @@ A single mode has an infinite-dimensional state space, and $\mathbb{B}\cong M_2(
 The part that is, is the two-level truncation. Restrict the mode to the span of its two lowest levels, and replace the ladder operators by their finite-dimensional images, written at the mode's own axis — the particular spatial direction $\vec u_{\mathrm r}$ on which the oscillator is prepared, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the algebra privileges no direction, so this one is declared and not derived:
 
 $$
-\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}),\qquad
-\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12(e_t-i\vec u_{\mathrm r}).
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\qquad
+\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}),\qquad
+\tilde\Pi_{\mathrm{id},--}=\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tfrac12(e_t-i\vec u_{\mathrm r}).
 $$
 
 Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame; nothing above depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. The worked example $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$, $\vec u_{\mathrm r}=\vec e_z$ gives $\tfrac12(i\vec e_x\mp\vec e_y)$ and $\tfrac12(e_t-i\vec e_z)$, the form in which the parents print them.
@@ -134,13 +134,13 @@ These are the ladder operators and the lower-state idempotent of the parent arti
 The truncation is not faithful to the oscillator, and the failures are diagnostic. The commutator is
 
 $$
-\boxed{\;[\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}]=\sigma_3=i\vec e_z\neq e_t\;},
+\boxed{\;[\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}]=\sigma_3=i\vec e_z\neq e_t\;},
 $$
 
 so the canonical relation fails by the boundary terms of the truncation. The number operator is an idempotent, not an operator with an integer spectrum. And the squeeze generator,
 
 $$
-\vec\Pi_{\mathrm{nil},+}^{\dagger 2}-\vec\Pi_{\mathrm{nil},+}^2=0,
+\vec\Pi_{\mathrm{nil},+-}^{\dagger 2}-\vec\Pi_{\mathrm{nil},+-}^2=0,
 $$
 
 vanishes identically, because a two-level truncation cannot represent a two-photon process. So the one operation that most clearly distinguishes an oscillator from a two-state system, squeezing, is invisible in the biquaternion truncation. Whatever "the biquaternion form of the harmonic oscillator" means, it cannot mean two oscillators in the two sectors; at two levels, it cannot mean even one squeezed oscillator.
@@ -150,17 +150,17 @@ vanishes identically, because a two-level truncation cannot represent a two-phot
 If the sectors do not carry two oscillators, they do carry the oscillator's raising and lowering structure in a precise sense. Consider the truncation ladder operators above. Their Hermitian and anti-Hermitian parts are
 
 $$
-\vec\Pi_{\mathrm{nil},+}=\underbrace{\tfrac12 i\vec e_x}_{\in\,\mathbb{B}_{\Psi}}\;\underbrace{-\tfrac12 \vec e_y}_{\in\,\mathbb{B}_{\Phi}},\qquad
-\vec\Pi_{\mathrm{nil},-}=\underbrace{\tfrac12 i\vec e_x}_{\in\,\mathbb{B}_{\Psi}}\;\underbrace{+\tfrac12 \vec e_y}_{\in\,\mathbb{B}_{\Phi}}.
+\vec\Pi_{\mathrm{nil},+-}=\underbrace{\tfrac12 i\vec e_x}_{\in\,\mathbb{B}_{\Psi}}\;\underbrace{-\tfrac12 \vec e_y}_{\in\,\mathbb{B}_{\Phi}},\qquad
+\vec\Pi_{\mathrm{nil},-+}=\underbrace{\tfrac12 i\vec e_x}_{\in\,\mathbb{B}_{\Psi}}\;\underbrace{+\tfrac12 \vec e_y}_{\in\,\mathbb{B}_{\Phi}}.
 $$
 
 Each of these ladder operators is the sum of one $\mathbb{B}_{\Psi}$ element and one $\mathbb{B}_{\Phi}$ element of equal magnitude, and conjugation flips the sign of the $\mathbb{B}_{\Phi}$ part while leaving the $\mathbb{B}_{\Psi}$ part fixed. The general complex amplitude has the same shape, though not necessarily the same weights: $a=\tilde{Q}_1+i\tilde{Q}_2$ has $\mathbb{B}_{\Psi}$ part $\tilde{Q}_1$ and $\mathbb{B}_{\Phi}$ part $i\tilde{Q}_2$, and $a^\dagger=\tilde{Q}_1-i\tilde{Q}_2$ differs from $a$ only in the sign of the $\mathbb{B}_{\Phi}$ part. Raising and lowering operators are therefore, exactly, the elements with both sector components nonzero: they sit off the sector axis, and the ladder sits at equal distance from both sectors. This is the precise version of the claim that the raising and lowering structure "lives between" the sectors, and it is correct.
 
-Two further properties are inherited from the algebra and worth recording. First, the ladder operators are nilpotent and null, $\vec\Pi_{\mathrm{nil},+}^2=0$ and $\langle \vec\Pi_{\mathrm{nil},+}\rangle_{\natural}=\vec\Pi_{\mathrm{nil},+} a^{\natural}_{\mathrm{tr}}=0$, so they lie on the biquaternion-norm cone; this is the same zero-divisor cone that is the light cone of $\mathbb{B}_{\Phi}$ and the boundary of the state space in $\mathbb{B}_{\Psi}$, and it is established for the ladder operators in the angular-momentum article, so we do not rederive it. Second, the $\mathbb{B}_{\Phi}$ part of the amplitude is a generator, not an observable: it is $i$ times the Hermitian quadrature $\tilde{Q}_2$, and the factor of $i$ that turns $\tilde{Q}_2$ into a generator is the same factor that exchanges the sectors.
+Two further properties are inherited from the algebra and worth recording. First, the ladder operators are nilpotent and null, $\vec\Pi_{\mathrm{nil},+-}^2=0$ and $\langle \vec\Pi_{\mathrm{nil},+-}\rangle_{\natural}=\vec\Pi_{\mathrm{nil},+-} a^{\natural}_{\mathrm{tr}}=0$, so they lie on the biquaternion-norm cone; this is the same zero-divisor cone that is the light cone of $\mathbb{B}_{\Phi}$ and the boundary of the state space in $\mathbb{B}_{\Psi}$, and it is established for the ladder operators in the angular-momentum article, so we do not rederive it. Second, the $\mathbb{B}_{\Phi}$ part of the amplitude is a generator, not an observable: it is $i$ times the Hermitian quadrature $\tilde{Q}_2$, and the factor of $i$ that turns $\tilde{Q}_2$ into a generator is the same factor that exchanges the sectors.
 
 ## The Phase Is the Sector Exchange
 
-The oscillator's phase, the $\mathrm{U}(1)$ that multiplies the amplitude by $\exp(-i\theta_{\mathrm{cen}})$, is generated by the number operator. In the truncation, $[\tilde\Pi_{\mathrm{id},-},\vec\Pi_{\mathrm{nil},+}]=-\vec\Pi_{\mathrm{nil},+}$, so the phase acts as $\vec\Pi_{\mathrm{nil},+}\mapsto \exp(-i\theta_{\mathrm{cen}})\vec\Pi_{\mathrm{nil},+}$. The generator of the phase is $i\tilde\Pi_{\mathrm{id},-}$, which is $i$ times an $\mathbb{B}_{\Psi}$ element and hence lies in $\mathbb{B}_{\Phi}$; the global phase is generated by $ie_t$, also in $\mathbb{B}_{\Phi}$.
+The oscillator's phase, the $\mathrm{U}(1)$ that multiplies the amplitude by $\exp(-i\theta_{\mathrm{cen}})$, is generated by the number operator. In the truncation, $[\tilde\Pi_{\mathrm{id},--},\vec\Pi_{\mathrm{nil},+-}]=-\vec\Pi_{\mathrm{nil},+-}$, so the phase acts as $\vec\Pi_{\mathrm{nil},+-}\mapsto \exp(-i\theta_{\mathrm{cen}})\vec\Pi_{\mathrm{nil},+-}$. The generator of the phase is $i\tilde\Pi_{\mathrm{id},--}$, which is $i$ times an $\mathbb{B}_{\Psi}$ element and hence lies in $\mathbb{B}_{\Phi}$; the global phase is generated by $ie_t$, also in $\mathbb{B}_{\Phi}$.
 
 Here $\theta_{\mathrm{cen}}$ is the central phase: it is the argument of a unit complex number, so it is real.
 
@@ -203,7 +203,7 @@ Two cautions belong with this result. First, the boost acts on $\mathbb{B}_{\Phi
 
 The exercise settles the two-sector claim and separates what the algebra adds from what it merely restates.
 
-**Familiar, rewritten.** The oscillator's ladder, quadratures, number operator, and energy are the standard ones. The finite-dimensional part that lives in $\mathbb{B}$ is the two-level truncation, which is the two-state system of the parent articles; its dynamics is the standard $*$-unitary precession, its Born rule is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ for a state $\tilde\Pi_{\mathrm{id}}$, and its canonical commutator fails by boundary terms as it does in any finite truncation. None of this is new.
+**Familiar, rewritten.** The oscillator's ladder, quadratures, number operator, and energy are the standard ones. The finite-dimensional part that lives in $\mathbb{B}$ is the two-level truncation, which is the two-state system of the parent articles; its dynamics is the standard $*$-unitary precession, its Born rule is $2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ for a state $\tilde Q_{\mathrm{id}}$, and its canonical commutator fails by boundary terms as it does in any finite truncation. None of this is new.
 
 **Structurally new or newly visible.**
 
@@ -227,7 +227,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -253,10 +253,10 @@ The two-sector interpretation of the oscillator is therefore formal, not a pair 
 | $a,a^\dagger$ | Ladder operators, straddling $\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ |
 | $a^\dagger a$ | Number operator |
 | $\tilde{Q}_{\mathrm{osc},1},\tilde{Q}_{\mathrm{osc},2},\tilde{Q}_{\mathrm{osc},3}$ | Quadratic generators (squeezes and phase), $[\tilde{Q}_{\mathrm{osc},1},\tilde{Q}_{\mathrm{osc},2}]=2i\tilde{Q}_{\mathrm{osc},3}$ |
-| $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$ | Truncated lowering operator |
-| $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ | Truncated number operator (idempotent) at the declared axis |
+| $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y)$ | Truncated lowering operator |
+| $\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-i\vec u_{\mathrm r})$ | Truncated number operator (idempotent) at the declared axis |
 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}$ | Boost rotor in $\mathbb{B}_{\Psi}$ |
-| $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ | Idempotent (pure state) |
+| $\tilde Q_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ | Idempotent (pure state) |
 | $i\,\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$ | Sector exchange by the scalar imaginary |
 
 ## Further Reading

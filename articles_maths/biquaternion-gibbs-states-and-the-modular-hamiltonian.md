@@ -123,17 +123,17 @@ and the multiplicative partition function $Z_{12}=Z_1Z_2$.
 
 Let the Hamiltonian be
 $$
-H=\omega\,\widetilde\Pi_{\mathrm{id},-},
+H=\omega\,\widetilde\Pi_{\mathrm{id},--},
 \qquad
-\widetilde\Pi_{\mathrm{id},-}=\frac12\bigl(e_t-i\vec e_z\bigr),
+\widetilde\Pi_{\mathrm{id},--}=\frac12\bigl(e_t-i\vec e_z\bigr),
 \qquad\omega>0.
 $$
-The projections $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$ are orthogonal rank-one idempotents and $\widetilde\Pi_{\mathrm{id},+}+\widetilde\Pi_{\mathrm{id},-}=e_t$. Thus $H$ has eigenvalues $0$ and $\omega$.
+The projections $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ are orthogonal rank-one idempotents and $\widetilde\Pi_{\mathrm{id},++}+\widetilde\Pi_{\mathrm{id},--}=e_t$. Thus $H$ has eigenvalues $0$ and $\omega$.
 
 **The Gibbs state.** Put $x=e^{-\beta\omega}\in(0,1)$. Then
 $$
 Z=1+x,\qquad
-\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},+} +x\widetilde\Pi_{\mathrm{id},-}}{1+x},
+\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},++} +x\widetilde\Pi_{\mathrm{id},--}}{1+x},
 $$
 with spectral weights
 $$
@@ -150,11 +150,11 @@ S=h_{\mathrm{nat}}(p_0,p_1)
 $$
 The free energy is $F=-\beta^{-1}\ln(1+x)$, and the modular Hamiltonian is
 $$
-K_\beta=\beta\omega\widetilde\Pi_{\mathrm{id},-}+\ln(1+x)\,e_t.
+K_\beta=\beta\omega\widetilde\Pi_{\mathrm{id},--}+\ln(1+x)\,e_t.
 $$
 
 **Limits.**
-- As $\beta\to\infty$, $x\to0$, $p_1\to0$, $\tilde\rho_\beta\to\widetilde\Pi_{\mathrm{id},+}$, $S\to0$, and $\langle H\rangle\to0$.
+- As $\beta\to\infty$, $x\to0$, $p_1\to0$, $\tilde\rho_\beta\to\widetilde\Pi_{\mathrm{id},++}$, $S\to0$, and $\langle H\rangle\to0$.
 - As $\beta\to0$, $x\to1$, $p_0=p_1=1/2$, $\tilde\rho_\beta\to e_t/2$, $S\to\ln2$, and $\langle H\rangle\to\omega/2$.
 
 **A numerical check.** Take $\beta\omega=\ln3$, so $x=1/3$ and $Z=4/3$. Then
@@ -187,7 +187,7 @@ in agreement with the direct relative entropy, as the variational identity requi
 | partition function | $Z=2\,\mathrm{Sc}(e^{-\beta H})$ | $1+x$ |
 | Gibbs state | $\tilde\rho_\beta=e^{-\beta H}/Z$ | $(p_0,p_1)=(1/(1+x),x/(1+x))$ |
 | free energy | $F=-\beta^{-1}\ln Z$ | $-\beta^{-1}\ln(1+x)$ |
-| modular Hamiltonian | $K=-\log\tilde\rho_\beta$ | $\beta\omega\widetilde\Pi_{\mathrm{id},-}+\ln(1+x)e_t$ |
+| modular Hamiltonian | $K=-\log\tilde\rho_\beta$ | $\beta\omega\widetilde\Pi_{\mathrm{id},--}+\ln(1+x)e_t$ |
 | variational identity | $S(\tilde\rho\|\tilde\rho_\beta)=\beta(\mathcal F_\beta(\tilde\rho)-F)$ | checked above |
 
 ## Further Reading

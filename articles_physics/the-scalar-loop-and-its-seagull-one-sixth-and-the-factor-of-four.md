@@ -18,7 +18,7 @@
 **The amplitude, both diagrams.**
 
 $$
-i\Pi_{\imath\jmath,ab}(q)=\underbrace{\int d^{d}k\,\frac{\left[ig(2k+q)_{\imath}t_{a}\right]\left[ig(2k+q)_{\jmath}t_{b}\right]}{k^{2}(k+q)^{2}}}_{\text{loop}}
+i\Sigma_{\imath\jmath,ab}(q)=\underbrace{\int d^{d}k\,\frac{\left[ig(2k+q)_{\imath}t_{a}\right]\left[ig(2k+q)_{\jmath}t_{b}\right]}{k^{2}(k+q)^{2}}}_{\text{loop}}
 +\underbrace{\int d^{d}k\,\frac{2ig^{2}\delta_{\imath\jmath}\,T_R\delta_{ab}}{k^{2}}}_{\text{seagull}} .
 $$
 
@@ -46,17 +46,17 @@ the last step using $\ell^{2}\to-2\Delta=-2x(1-x)q^{2}$ at the pole.
 
 ## The Result
 
-**Dividing by the projection.** $P_{\imath\jmath}i\Pi_{\imath\jmath}=i\Pi(d-1)q^{4}$ again, so
+**Dividing by the projection.** $P_{\imath\jmath}i\Sigma_{\imath\jmath}=i\Sigma(d-1)q^{4}$ again, so
 
 $$
-\Pi(q^{2})\Big|_{\text{pole}}=-\frac{1}{(d-1)q^{4}}\cdot g^{2}T_R\int_{0}^{1}dx\left(-8x(1-x)q^{4}\frac{d-1}{d}\right)\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\Sigma(q^{2})\Big|_{\text{pole}}=-\frac{1}{(d-1)q^{4}}\cdot g^{2}T_R\int_{0}^{1}dx\left(-8x(1-x)q^{4}\frac{d-1}{d}\right)\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon}
 =\frac{4}{3d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 $$
 
 and at $d=4$
 
 $$
-\boxed{\;\Pi_{\text{complex scalar}}\Big|_{\text{pole}}=+\frac{1}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\boxed{\;\Sigma_{\text{complex scalar}}\Big|_{\text{pole}}=+\frac{1}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \qquad\text{that is}\qquad
 \frac{1}{6}\ \text{per real scalar}\;}
 $$

@@ -76,22 +76,22 @@ Here $\circ$ denotes the product in $\mathbb{B}\otimes\mathbb{B}$. This is the t
 The phenomenon of EPR steering — that measuring one particle's spin determines the conditional state of the other — has a particularly clean form in the biquaternion language. Suppose Alice measures particle 1 along $\vec u_a$ and obtains the outcome $+$. The unnormalized post-measurement joint state is
 
 $$
-\bigl(\tilde\Pi_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr)\circ \tilde\Pi_{\mathrm{id,singlet}}\circ\bigl(\tilde\Pi_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr),
+\bigl(\tilde Q_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr)\circ \tilde\Pi_{\mathrm{id,singlet}}\circ\bigl(\tilde Q_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr),
 $$
 
-where $\tilde\Pi_{\mathrm{id}}(\vec u_a) = \tfrac{1}{2}(e_t + i\vec u_a)$. Computing directly, using $\tilde\Pi_{\mathrm{id}}(\vec u_a)\,\vec e_{\imath}\,\tilde\Pi_{\mathrm{id}}(\vec u_a) = \tfrac{1}{2}a_{\imath}(\vec u_a - ie_t)$ for $\mu\in\{x,y,z\}$ and $\vec u_a - ie_t = -2i\tilde\Pi_{\mathrm{id}}(\vec u_a)$, gives
+where $\tilde Q_{\mathrm{id}}(\vec u_a) = \tfrac{1}{2}(e_t + i\vec u_a)$. Computing directly, using $\tilde Q_{\mathrm{id}}(\vec u_a)\,\vec e_{\imath}\,\tilde Q_{\mathrm{id}}(\vec u_a) = \tfrac{1}{2}a_{\imath}(\vec u_a - ie_t)$ for $\mu\in\{x,y,z\}$ and $\vec u_a - ie_t = -2i\tilde Q_{\mathrm{id}}(\vec u_a)$, gives
 
 $$
-\boxed{\;\bigl(\tilde\Pi_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr)\circ \tilde\Pi_{\mathrm{id,singlet}}\circ\bigl(\tilde\Pi_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr) = \tfrac{1}{2}\,\tilde\Pi_{\mathrm{id}}(\vec u_a)\otimes \tilde\Pi_{\mathrm{id}}(-\vec u_a)\;},
+\boxed{\;\bigl(\tilde Q_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr)\circ \tilde\Pi_{\mathrm{id,singlet}}\circ\bigl(\tilde Q_{\mathrm{id}}(\vec u_a)\otimes e_t\bigr) = \tfrac{1}{2}\,\tilde Q_{\mathrm{id}}(\vec u_a)\otimes \tilde Q_{\mathrm{id}}(-\vec u_a)\;},
 $$
 
-where $\tilde\Pi_{\mathrm{id}}(-\vec u_a) = \tfrac{1}{2}(e_t - i\vec u_a)$. The normalized post-measurement state is therefore the product state
+where $\tilde Q_{\mathrm{id}}(-\vec u_a) = \tfrac{1}{2}(e_t - i\vec u_a)$. The normalized post-measurement state is therefore the product state
 
 $$
-\tilde\Pi_{\mathrm{id}}(\vec u_a)\otimes \tilde\Pi_{\mathrm{id}}(-\vec u_a).
+\tilde Q_{\mathrm{id}}(\vec u_a)\otimes \tilde Q_{\mathrm{id}}(-\vec u_a).
 $$
 
-The joint state is now a product: particle 1 is in the pure idempotent $\tilde\Pi_{\mathrm{id}}(\vec u_a)$, and particle 2 is in the pure idempotent $\tilde\Pi_{\mathrm{id}}(-\vec u_a)$ — spin-down along the direction Alice chose to measure, irrespective of any distance between the particles.
+The joint state is now a product: particle 1 is in the pure idempotent $\tilde Q_{\mathrm{id}}(\vec u_a)$, and particle 2 is in the pure idempotent $\tilde Q_{\mathrm{id}}(-\vec u_a)$ — spin-down along the direction Alice chose to measure, irrespective of any distance between the particles.
 
 This is the biquaternion expression of EPR steering. The collapse of the joint state under a local projector factorizes the joint idempotent into a product of idempotents, one on each factor. The "spooky" character is that the direction $\vec u_a$ chosen by Alice appears in the conditional state of particle 2; the "non-spooky" character is that this is a *conditional* statement, not a signal, because the unconditional reduced state of particle 2 is unchanged.
 
@@ -138,7 +138,7 @@ The measurement problem is the fact that standard quantum physics has two kinds 
 The biquaternion framework has something structural to offer here. In standard quantum physics, $*$-unitary evolution and projective collapse are different postulates, governing different types of process. In the biquaternion framework, both are properties of *acting elements* of the algebra:
 
 - **$*$-Unitary elements** $\tilde Q$ satisfy $\tilde Q\tilde Q^{*} = e_t$ and generate reversible evolution by rotor conjugation.
-- **Idempotent elements** $\tilde\Pi_{\mathrm{id}}$ satisfy $\tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}$ and generate irreversible projection by the two-sided operation.
+- **Idempotent elements** $\tilde Q_{\mathrm{id}}$ satisfy $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$ and generate irreversible projection by the two-sided operation.
 
 The reversible/irreversible dichotomy is not an additional postulate; it is the algebraic dichotomy between two classes of elements of one algebra. This is a genuine reframing: the measurement problem is no longer "two incompatible dynamics glued together" but "one algebra with two classes of elements."
 
@@ -185,7 +185,7 @@ Collecting the observations above, the biquaternion framework makes the followin
 
 **3. The reduced state's mixedness is the algebraic shadow of entanglement.** The reduction of the singlet produces $\tfrac{1}{2}e_t$, which is not idempotent. The mixedness of the reduced state is the algebraic residue of the entanglement of the joint state.
 
-**4. Steering is a factorization of the joint idempotent.** A local projector applied to the singlet produces a product state $\tilde\Pi_{\mathrm{id}}(\vec u_a)\otimes \tilde\Pi_{\mathrm{id}}(-\vec u_a)$, with the second factor determined by Alice's choice of direction. This is the biquaternion form of EPR steering.
+**4. Steering is a factorization of the joint idempotent.** A local projector applied to the singlet produces a product state $\tilde Q_{\mathrm{id}}(\vec u_a)\otimes \tilde Q_{\mathrm{id}}(-\vec u_a)$, with the second factor determined by Alice's choice of direction. This is the biquaternion form of EPR steering.
 
 **5. No-signaling is cyclicity of the scalar part.** The invariance of the reduced state under local unitaries is the cyclicity of the scalar part applied to the reduction.
 
@@ -264,12 +264,12 @@ The honest position is this. The framework makes certain structural features of 
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\tilde\Pi_{\mathrm{id,singlet}} = \tfrac{1}{4}(e_t\otimes e_t + \sum_{\imath} \vec e_{\imath}\otimes \vec e_{\imath})$ | Singlet idempotent |
-| $\tilde\Pi_{\mathrm{id}}(\pm\vec u_a) = \tfrac{1}{2}(e_t \pm i\vec u_a)$ | Single-qubit idempotents along $\vec u_a$ |
+| $\tilde Q_{\mathrm{id}}(\pm\vec u_a) = \tfrac{1}{2}(e_t \pm i\vec u_a)$ | Single-qubit idempotents along $\vec u_a$ |
 | $\mathrm{Sc}_2(a\otimes b) = a\,\mathrm{Sc}(b)$ | Partial scalar part over the second factor; the reduction is $2\,\mathrm{Sc}_2$ |
 | $\tilde{Ϛ}_{\Psi,1} = 2\,\mathrm{Sc}_2(\tilde\Pi_{\mathrm{id,singlet}}) = \tfrac{1}{2}e_t$ | Reduced state of particle 1 |
 | $E(\vec u_a, \vec u_b) = \langle\tilde\Pi_{\mathrm{id,singlet}},(i\vec u_a)\otimes(i\vec u_b)\rangle_{*}/\langle\tilde\Pi_{\mathrm{id,singlet}},e_t\otimes e_t\rangle_{*} = 4\,\mathrm{Sc}(\cdots)$ | Correlation function (scalar part at normalisation) |
 | $\tilde Q\tilde Q^{*} = e_t$ | $*$-Unitary element (reversible evolution) |
-| $\tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}$ | Idempotent element (irreversible projection) |
+| $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$ | Idempotent element (irreversible projection) |
 | $\mathrm{Sc}(x\otimes y) = \mathrm{Sc}(x)\cdot\mathrm{Sc}(y)$ | Tensor-product scalar part; a contraction pays $4$ |
 | $2\sqrt{2}$ | Tsirelson bound for the CHSH combination |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |

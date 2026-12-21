@@ -34,11 +34,11 @@ five types, one table, and a tree-level part that is the sourced field equations
 
 | type | field | propagator's denominator | pole |
 |---|---|---|---|
-| massive vector | $W_{\pm}$, $Z$ | $\Pi-M^{2}$ on the transverse part | $\Pi=M_{W}^{2},M_{Z}^{2}$ |
-| photon | $A$ | $\Pi$ on the transverse part | $\Pi=0$ |
-| Goldstone | $\xi_{\pm}$, $\xi_{0}$ | $\Pi-\zeta M^{2}$ | $\Pi=\zeta M^{2}$ |
-| ghost | $c$, $\bar c$ | $\Pi-\zeta M^{2}$ | $\Pi=\zeta M^{2}$ |
-| physical scalar | $h$ | $\Pi-m_{h}^{2}$ | $\Pi=m_{h}^{2}$ |
+| massive vector | $W_{\pm}$, $Z$ | $p^{2}-M^{2}$ on the transverse part | $p^{2}=M_{W}^{2},M_{Z}^{2}$ |
+| photon | $A$ | $p^{2}$ on the transverse part | $p^{2}=0$ |
+| Goldstone | $\xi_{\pm}$, $\xi_{0}$ | $p^{2}-\zeta M^{2}$ | $p^{2}=\zeta M^{2}$ |
+| ghost | $c$, $\bar c$ | $p^{2}-\zeta M^{2}$ | $p^{2}=\zeta M^{2}$ |
+| physical scalar | $h$ | $p^{2}-m_{h}^{2}$ | $p^{2}=m_{h}^{2}$ |
 
 **Why the table is five and not three.** A reader who counts only the physical particles counts two — the massive vectors and the scalar — and loses the Goldstones because they are "eaten" and the ghosts because they are "unphysical". In $Z$ they are neither: they are fields with propagators, their poles are at $\zeta M^{2}$, and the cancellation that makes them invisible in an amplitude is a cancellation between them and not an absence.
 
@@ -98,7 +98,7 @@ with $\Gamma$ the one-particle-irreducible vertex and $\Gamma_{\xi\jmath}$ the G
 
 **Three tree-level statements worth carrying.**
 
-- **The $s$-channel pole is the physical mass.** The residue at $\Pi=M_{Z}^{2}$ is the $Z$'s coupling to the external currents, and the $\zeta$-dependent part of the propagator does not contribute because the pole is transverse there. This is the amplitude-level shadow of the Ward identity.
+- **The $s$-channel pole is the physical mass.** The residue at $p^{2}=M_{Z}^{2}$ is the $Z$'s coupling to the external currents, and the $\zeta$-dependent part of the propagator does not contribute because the pole is transverse there. This is the amplitude-level shadow of the Ward identity.
 - **The four-fermion amplitude is one exchange.** At energies below $M_{W}$, the $W$ exchange is a contact interaction with coefficient $g^{2}/8M_{W}^{2}=G_{F}/\sqrt2$, and the identity is the statement that $G_{F}$ is not a new parameter but $v$'s.
 - **The Higgs amplitude is the potential's third derivative.** The $hHH$ and $hhhh$ vertices are read from $V$, and the couplings are $\lambda v$ and $\lambda$, so a measurement of the triple-Higgs coupling is a measurement of $\lambda$ and not of a new number.
 
@@ -133,9 +133,9 @@ with $\Gamma$ the one-particle-irreducible vertex and $\Gamma_{\xi\jmath}$ the G
 $$
 \mathcal{M}=\mathcal{M}_{\gamma}+\mathcal{M}_{Z},
 \qquad
-\mathcal{M}_{\gamma}=\frac{e^{2}}{\Pi}\,j_{\mathrm{em},\imath}j_{\imath,\mathrm{em}},
+\mathcal{M}_{\gamma}=\frac{e^{2}}{p^{2}}\,j_{\mathrm{em},\imath}j_{\imath,\mathrm{em}},
 \qquad
-\mathcal{M}_{Z}=\frac{g^{2}/4}{\Pi-M_{Z}^{2}}\,\frac{1}{1-\tfrac{\zeta M_{Z}^{2}}{\Pi}}\,j_{\imath,Z}j_{\imath,Z},
+\mathcal{M}_{Z}=\frac{g^{2}/4}{p^{2}-M_{Z}^{2}}\,\frac{1}{1-\tfrac{\zeta M_{Z}^{2}}{p^{2}}}\,j_{\imath,Z}j_{\imath,Z},
 $$
 
 with the $\zeta$-dependent factor written on the $Z$'s longitudinal part. The photon's denominator has no $\zeta$ and no mass; the $Z$'s has both, and the second factor is the one that must not survive.
@@ -149,15 +149,15 @@ with the $\zeta$-dependent factor written on the $Z$'s longitudinal part. The ph
 
 **What the amplitude shows about the four types.** The massive vector appears as $\mathcal{M}_{Z}$, the photon as $\mathcal{M}_{\gamma}$; the Goldstone and the ghost appear only inside the $\zeta$-dependent factor that cancels; and the physical scalar does not appear at all, because no external Higgs is emitted. Four of the five types are present in one process, and the fifth's absence is a statement about the process and not about the table.
 
-**The check the process offers.** The propagator's low-energy limit is a contact term, and its coefficient must be the Fermi constant. For the $W$ the reduction needs no angle: at $\Pi\ll M_W$ the propagator gives $\hat g^2/(8M_W^2)=G_F/\sqrt2$, which is the definition of $v$, $1/v^{2}=\sqrt2\,G_F$, read backwards. For the $Z$ the same reduction gives $(g^{2}+g'^{2})/8M_Z^{2}$, and that this equals the $W$'s is not an identity of the group: it is $\rho=1$, the tree-level relation $M_W=M_Z\cos\theta_W$. A computation whose low-energy limit misses $G_F/\sqrt2$ has a coupling wrong; one that reaches $G_F/\sqrt2$ from the $Z$ alone has used $\rho=1$ and should say so.
+**The check the process offers.** The propagator's low-energy limit is a contact term, and its coefficient must be the Fermi constant. For the $W$ the reduction needs no angle: at $p^{2}\ll M_W$ the propagator gives $\hat g^2/(8M_W^2)=G_F/\sqrt2$, which is the definition of $v$, $1/v^{2}=\sqrt2\,G_F$, read backwards. For the $Z$ the same reduction gives $(g^{2}+g'^{2})/8M_Z^{2}$, and that this equals the $W$'s is not an identity of the group: it is $\rho=1$, the tree-level relation $M_W=M_Z\cos\theta_W$. A computation whose low-energy limit misses $G_F/\sqrt2$ has a coupling wrong; one that reaches $G_F/\sqrt2$ from the $Z$ alone has used $\rho=1$ and should say so.
 
 ## Checks
 
-1. **Five types, five denominators.** Massive vector $\Pi-M^{2}$, photon $\Pi$, Goldstone $\Pi-\zeta M^{2}$, ghost $\Pi-\zeta M^{2}$, scalar $\Pi-m_{h}^{2}$; the last two share the pole by construction. $\checkmark$
+1. **Five types, five denominators.** Massive vector $p^{2}-M^{2}$, photon $p^{2}$, Goldstone $p^{2}-\zeta M^{2}$, ghost $p^{2}-\zeta M^{2}$, scalar $p^{2}-m_{h}^{2}$; the last two share the pole by construction. $\checkmark$
 2. **The neutral mixing has one massless eigenvalue.** $\det(M^{2})=0$ in the neutral block, so the photon is massless and its eigenvector is the weak rotation of $(W_{3},B)$. $\checkmark$
 3. **The Ward identity is about $Z$.** $\langle\delta\mathcal{O}\rangle+\langle\mathcal{O}\,\delta S\rangle=0$, linear in $Z$; the logarithm turns it into a relation among $W$'s derivatives with a source term. $\checkmark$
 4. **$G_{F}$ is $v$'s.** $g^{2}/8M_{W}^{2}=1/(2v^{2})=G_{F}/\sqrt2$, so $G_{F}$ carries no parameter of its own. $\checkmark$
-5. **The equivalence theorem is a cancellation at the pole.** Both $\zeta$-dependent pieces are in $K^{-1}$'s longitudinal part; the contact term does not contribute at $\Pi=M^{2}$. $\checkmark$
+5. **The equivalence theorem is a cancellation at the pole.** Both $\zeta$-dependent pieces are in $K^{-1}$'s longitudinal part; the contact term does not contribute at $p^{2}=M^{2}$. $\checkmark$
 
 ## Summary
 

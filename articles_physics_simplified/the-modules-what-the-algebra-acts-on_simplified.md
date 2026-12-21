@@ -37,7 +37,7 @@ $$
 There is exactly one simple module up to isomorphism, and it is two complex dimensions.
 
 $$
-S=\mathbb{B}\tilde\Pi_{\mathrm{id},+}\cong\mathbb{C}^{2},\qquad \operatorname{End}_{\mathbb{B}}(S)=\mathbb{C},\qquad \dim_{\mathbb{C}}S=2,\qquad
+S=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\cong\mathbb{C}^{2},\qquad \operatorname{End}_{\mathbb{B}}(S)=\mathbb{C},\qquad \dim_{\mathbb{C}}S=2,\qquad
 M\cong S^{\oplus k},\qquad \dim_{\mathbb{C}}M=2k,\qquad {}_{\mathbb{B}}\mathbb{B}\cong S\oplus S .
 $$
 
@@ -57,33 +57,33 @@ with the algebra recovered as $\operatorname{End}_{\mathbb{C}}(S)$: the module t
 
 ### 3. The polarized module: spinor spaces, their split, and the two-rung ladder
 
-With $\tilde\Pi_{\mathrm{id},\pm}$ a complete orthogonal pair of primitive idempotents, the two spinor spaces are $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, with $\mathbb{B}=S_+\oplus S_-$ and $\dim_{\mathbb{C}}S_\pm=2$. Each splits canonically into a diagonal line and a mixed line,
+With $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ a complete orthogonal pair of primitive idempotents, the two spinor spaces are $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, with $\mathbb{B}=S_+\oplus S_-$ and $\dim_{\mathbb{C}}S_\pm=2$. Each splits canonically into a diagonal line and a mixed line,
 
 $$
-S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},-},\qquad S_-=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{B}_{-+},\qquad S_-=\mathbb{B}_{+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--},
 $$
 
 so every positive spinor has a unique intrinsic form
 
 $$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\jmath_+,\qquad a\in\mathbb{C},\quad \jmath_+\in\mathbb{B}_{\mathrm{nil},-},
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},++}+\jmath_+,\qquad a\in\mathbb{C},\quad \jmath_+\in\mathbb{B}_{-+},
 $$
 
-and every negative spinor the mirror form; $a$ is the diagonal part and $\jmath_+$ the nilpotent part, both intrinsic, while the coordinate $\digamma_{\mathrm{nil},-}$ of $\jmath_+$ in a chosen basis is not. The ladder has two rungs:
+and every negative spinor the mirror form; $a$ is the diagonal part and $\jmath_+$ the nilpotent part, both intrinsic, while the coordinate $\digamma_{-+}$ of $\jmath_+$ in a chosen basis is not. The ladder has two rungs:
 
 $$
-\vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\digamma_{\mathrm{nil},-}\,\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},-}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-},
+\vec\Pi_{\mathrm{nil},+-}Ξ_{\mathrm{wfn},+}=\digamma_{-+}\,\tilde\Pi_{\mathrm{id},++},\qquad \vec\Pi_{\mathrm{nil},-+}Ξ_{\mathrm{wfn},+}=a\,\vec\Pi_{\mathrm{nil},-+},
 $$
 
 so one nilpotent keeps the mixed part and kills the diagonal part, the other does the reverse; both are square-zero and the two composites are the projections onto the two lines. Why the cap is two is module-theoretic: a spinor space is two complex lines, a rung is a map between two lines, so there are two steps and a third would have to leave the carrier.
 
-The representative acts on coordinates, not on the element: $a'=a$, $\digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-}$, $b'=tb$, $d'=d$ for $t\in\mathbb{C}^{\times}$. The Hermitian norm, when the family is Hermitian and $|t|=1$, is
+The representative acts on coordinates, not on the element: $a'=a$, $\digamma_{-+}'=t^{-1}\digamma_{-+}$, $b'=tb$, $d'=d$ for $t\in\mathbb{C}^{\times}$. The Hermitian norm, when the family is Hermitian and $|t|=1$, is
 
 $$
-\operatorname{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\tfrac12\bigl(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2}\bigr),
+\operatorname{Sc}(Ξ_{\mathrm{wfn},+}Ξ_{\mathrm{wfn},+}^{*})=\tfrac12\bigl(|a|^{2}+|\digamma_{-+}|^{2}\bigr),
 $$
 
-and it is invariant under the circle $|t|=1$ and not under the full $\mathbb{C}^{\times}$ — so the two entries of a column carry the two probabilities in the Hermitian representative, and in that representative only; in the general case there is no invariant norm and no probability. Right multiplication is the other action and does not respect the split (it preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$), and the star does not exchange the two spinor spaces: if the family is Hermitian, $S_+^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the right row, which is not $S_-$ — the chirality operator belongs to the left grouping, the star groups by the right index.
+and it is invariant under the circle $|t|=1$ and not under the full $\mathbb{C}^{\times}$ — so the two entries of a column carry the two probabilities in the Hermitian representative, and in that representative only; in the general case there is no invariant norm and no probability. Right multiplication is the other action and does not respect the split (it preserves $S_+$ exactly when $\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},--}=0$), and the star does not exchange the two spinor spaces: if the family is Hermitian, $S_+^{*}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}$, the right row, which is not $S_-$ — the chirality operator belongs to the left grouping, the star groups by the right index.
 
 ### 4. The Pauli module: an invisible splitting is a frame splitting
 
@@ -113,7 +113,7 @@ The form is symmetric, non-degenerate and indefinite, splitting the endomorphism
 
 ### 6. The category: one projective line, Möbius action, no real chirality operator
 
-The lattice is $0\subset\{\text{minimal left ideals}\}\subset\mathbb{B}$, the middle layer a projective line of pairwise incomparable ideals each minimal and maximal. The parameter is the kernel line, not the image line — left ideals are indexed by $\ker\tilde\Pi_{\mathrm{id}}$ and right ideals by $\operatorname{im}\tilde\Pi_{\mathrm{id}}$, and applying the image criterion to the left family is the standard error.
+The lattice is $0\subset\{\text{minimal left ideals}\}\subset\mathbb{B}$, the middle layer a projective line of pairwise incomparable ideals each minimal and maximal. The parameter is the kernel line, not the image line — left ideals are indexed by $\ker\tilde Q_{\mathrm{id}}$ and right ideals by $\operatorname{im}\tilde Q_{\mathrm{id}}$, and applying the image criterion to the left family is the standard error.
 
 The invertibles act on the line by Möbius transformations:
 
@@ -121,7 +121,7 @@ $$
 \tilde Q\cdot[\zeta]=[P\zeta],\qquad z'=\frac{az+b}{cz+d},\qquad \mathbb{B}^{\times}/\mathbb{C}^{\times}e_t\cong PGL_2(\mathbb{C})\cong\operatorname{Aut}_{\mathbb{C}}(\mathbb{B})\cong SO_{+}(1,3),
 $$
 
-transitively, and simply transitively on ordered triples of distinct points; in the chart of the standard family $\tilde\Pi_{\mathrm{id},+}$ sits at $z=0$ and $\tilde\Pi_{\mathrm{id},-}$ at $z=\infty$, and the stabiliser of a point is a Borel subgroup of complex dimension two. Coefficient conjugation has no fixed point on the family: it acts by $t\mapsto-1/\bar t$, so no minimal left ideal is stable under the real structure, and on the real subfamily $\mathbb{P}^{1}(\mathbb{R})$ it acts as the antipodal map — there is no real chirality operator in this algebra.
+transitively, and simply transitively on ordered triples of distinct points; in the chart of the standard family $\tilde\Pi_{\mathrm{id},++}$ sits at $z=0$ and $\tilde\Pi_{\mathrm{id},--}$ at $z=\infty$, and the stabiliser of a point is a Borel subgroup of complex dimension two. Coefficient conjugation has no fixed point on the family: it acts by $t\mapsto-1/\bar t$, so no minimal left ideal is stable under the real structure, and on the real subfamily $\mathbb{P}^{1}(\mathbb{R})$ it acts as the antipodal map — there is no real chirality operator in this algebra.
 
 Two readings of this: a polarization is a null direction, since a Lorentz transformation moves the line of a minimal left ideal by a Möbius map, so the family of spin frames is the whole celestial sphere and not a discrete set, with the stabiliser the little group of the choice; and there is no Hilbert space outside the algebra, because the regular module is faithful — every element is a distinct operator on the carrier and every element of the carrier is a vector the algebra acts on, so there is nowhere else for either to live. The archive's "two components" is exactly the multiplicity: two copies of one simple module, exchangeable by an isomorphism that changes no physics.
 
@@ -149,7 +149,7 @@ The algebra acting on itself gives one simple two-complex-dimensional module rep
 
 - The readings I.4.f (composition and probability as two structures), I.4.g (the operator acts on one side), I.4.i's coordinate discussion and I.4.k in full; the detailed $\beta|_S$ matrix; the Summary of Notation and Further Reading.
 
-Kept: the regular-module table with Artinian, semisimple, simple and length; the endomorphism and bimodule-endomorphism statements; the ideal lattice with the real-dimension-four minimal ideals; the base-field-independence argument; the annihilator statement for nilpotent and non-nilpotent zero divisors; the simple module with $\dim_{\mathbb{C}}S=2$, the free-iff-even parity, the real-structure criterion and the Morita equivalence with doubled dimensions; the spinor split, the intrinsic form, the two rungs with their cap reason, the representative action with $a'=a$, $\digamma_{\mathrm{nil},-}'=t^{-1}\digamma_{\mathrm{nil},-}$ and the norm $\tfrac12(|a|^{2}+|\digamma_{\mathrm{nil},-}|^{2})$ under $|t|=1$; the star's right-index grouping; the invisible Pauli splitting with the $\vec n$ test and the grading $-iR_{\vec e_z}$; the unpolarized form, Gram matrix, $10+6$ split and swap; and the projective-line category with its Möbius action, Borel stabiliser, the $t\mapsto-1/\bar t$ no-fixed-point result and the celestial-sphere boundary.
+Kept: the regular-module table with Artinian, semisimple, simple and length; the endomorphism and bimodule-endomorphism statements; the ideal lattice with the real-dimension-four minimal ideals; the base-field-independence argument; the annihilator statement for nilpotent and non-nilpotent zero divisors; the simple module with $\dim_{\mathbb{C}}S=2$, the free-iff-even parity, the real-structure criterion and the Morita equivalence with doubled dimensions; the spinor split, the intrinsic form, the two rungs with their cap reason, the representative action with $a'=a$, $\digamma_{-+}'=t^{-1}\digamma_{-+}$ and the norm $\tfrac12(|a|^{2}+|\digamma_{-+}|^{2})$ under $|t|=1$; the star's right-index grouping; the invisible Pauli splitting with the $\vec n$ test and the grading $-iR_{\vec e_z}$; the unpolarized form, Gram matrix, $10+6$ split and swap; and the projective-line category with its Möbius action, Borel stabiliser, the $t\mapsto-1/\bar t$ no-fixed-point result and the celestial-sphere boundary.
 
 ## Situation in Case of a Particular Spatial Direction
 
@@ -163,6 +163,6 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

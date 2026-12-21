@@ -86,12 +86,12 @@ of dimension $(n^2-1)^2$. The one-sided span carries the traceless part of one s
 
 **Proposition (the projection).** The orthogonal projection of $\operatorname{End}(A)$ onto $\mathfrak{a}$ is
 $$
-\Pi(Y)=\frac1n\,(\operatorname{tr}_2Y)\otimes\mathrm I+\frac1n\,\mathrm I\otimes(\operatorname{tr}_1Y)-\frac1{n^2}(\operatorname{tr}Y)\,\mathrm I\otimes\mathrm I .
+\mathcal{E}(Y)=\frac1n\,(\operatorname{tr}_2Y)\otimes\mathrm I+\frac1n\,\mathrm I\otimes(\operatorname{tr}_1Y)-\frac1{n^2}(\operatorname{tr}Y)\,\mathrm I\otimes\mathrm I .
 $$
 
-*Proof.* Read in the index pair, $\Pi(Y)[(i,k),(j,l)]=\frac1n(\operatorname{tr}_2Y)_{ij}\delta_{kl}+\frac1n\delta_{ij}(\operatorname{tr}_1Y)_{kl}-\frac1{n^2}(\operatorname{tr}Y)\delta_{ij}\delta_{kl}$. On $L_A=\mathrm I\otimes A$ one has $\operatorname{tr}_2Y=(\operatorname{tr}A)\mathrm I$ and $\operatorname{tr}_1Y=nA$, so the first and third terms cancel and $\Pi(L_A)=L_A$; similarly $\Pi(R_B)=R_B$. On a generator of $\mathfrak{a}^{\perp}$ both partial traces vanish, so $\Pi$ kills $\mathfrak{a}^{\perp}$. A projection onto $\mathfrak{a}$ with kernel $\mathfrak{a}^{\perp}$ is orthogonal, because the two subspaces are orthogonal complements.
+*Proof.* Read in the index pair, $\mathcal{E}(Y)[(i,k),(j,l)]=\frac1n(\operatorname{tr}_2Y)_{ij}\delta_{kl}+\frac1n\delta_{ij}(\operatorname{tr}_1Y)_{kl}-\frac1{n^2}(\operatorname{tr}Y)\delta_{ij}\delta_{kl}$. On $L_A=\mathrm I\otimes A$ one has $\operatorname{tr}_2Y=(\operatorname{tr}A)\mathrm I$ and $\operatorname{tr}_1Y=nA$, so the first and third terms cancel and $\mathcal{E}(L_A)=L_A$; similarly $\mathcal{E}(R_B)=R_B$. On a generator of $\mathfrak{a}^{\perp}$ both partial traces vanish, so $\mathcal{E}$ kills $\mathfrak{a}^{\perp}$. A projection onto $\mathfrak{a}$ with kernel $\mathfrak{a}^{\perp}$ is orthogonal, because the two subspaces are orthogonal complements.
 
-**The corollary.** $\Pi(T_{A,B})=T_{A,B}$ exactly when $A$ or $B$ is a scalar, which is the statement that the projection removes the genuine two-sided part.
+**The corollary.** $\mathcal{E}(T_{A,B})=T_{A,B}$ exactly when $A$ or $B$ is a scalar, which is the statement that the projection removes the genuine two-sided part.
 
 **The three terms.** The first term records the slot-one trace, the second the slot-two trace, and the third the correction for the double count of the scalar line. The dimension count $n^2+n^2-1=2n^2-1$ is the dimension of the image.
 
@@ -110,7 +110,7 @@ The rank of $\mathfrak{a}^{\perp}$ was obtained as the nullity of the $2n^2\time
 
 The commutant of $L(A)$ was computed as the kernel of the linear system $TL_a-L_aT=0$ over all $a$ in a basis: its dimension is $n^2$ for each $n$, matching $R(A)$, namely $4,9,16,25$.
 
-The projection $\Pi$ was checked to be idempotent to $10^{-16}$, to be self-adjoint in the sense $\langle\Pi Y,Z\rangle=\langle Y,\Pi Z\rangle$ to $10^{-15}$, to fix $L_A$ and $R_B$ to $10^{-16}$, and to send a random product $T_{A,B}$ with scalar $B$ to itself. For a product with both parameters non-scalar the distance $\lVert\Pi(T_{A,B})-T_{A,B}\rVert$ is $2.94,17.8,34.3,58.2$ at $n=2,3,4,5$, so the removed part is large.
+The projection $\mathcal{E}$ was checked to be idempotent to $10^{-16}$, to be self-adjoint in the sense $\langle\mathcal{E} Y,Z\rangle=\langle Y,\mathcal{E} Z\rangle$ to $10^{-15}$, to fix $L_A$ and $R_B$ to $10^{-16}$, and to send a random product $T_{A,B}$ with scalar $B$ to itself. For a product with both parameters non-scalar the distance $\lVert\mathcal{E}(T_{A,B})-T_{A,B}\rVert$ is $2.94,17.8,34.3,58.2$ at $n=2,3,4,5$, so the removed part is large.
 
 ## The Double Centraliser
 

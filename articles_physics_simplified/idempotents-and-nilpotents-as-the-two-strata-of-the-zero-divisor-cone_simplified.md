@@ -9,7 +9,7 @@
 
 - Every non-trivial idempotent and every non-zero nilpotent has $N=0$: both are zero divisors.
 - The idempotent has $B^2=-\tfrac14$; the nilpotent has $B^2=0$.
-- The Hermitian sector holds the projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$; neither pure sector holds a non-zero nilpotent.
+- The Hermitian sector holds the projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$; neither pure sector holds a non-zero nilpotent.
 - The null field $\tilde F=i\vec E-\vec B$ is the field reading of the nilpotent stratum.
 
 ## Summary

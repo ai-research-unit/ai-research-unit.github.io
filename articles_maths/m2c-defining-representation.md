@@ -73,7 +73,7 @@ $$
 
 **Complex structure.** By definition $J(u)=iu$, so on $V$ it is the scalar matrix $J=iI_2$ and $J^{2}=-I_2$ (*The Complex Two-Dimensional Space*). Every complex-linear map commutes with $J$, and conversely; the centraliser of $J$ is all of $M_2(\mathbb{C})$.
 
-**No product.** No bilinear multiplication $V\times V\to V$ is part of the structure of the space. The product that makes the carrier a two-dimensional algebra is the duo-complex product of *Duo-Complex Numbers*, with the Peirce basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$; the commutative product $\mathbb{C}[j]/(j^{2}-1)$ belongs to *Reduced Biquaternions*. Neither is assumed here, and the basis of this article is the standard complex basis $e_1,e_2$, not a Peirce basis.
+**No product.** No bilinear multiplication $V\times V\to V$ is part of the structure of the space. The product that makes the carrier a two-dimensional algebra is the duo-complex product of *Duo-Complex Numbers*, with the Peirce basis $Q_{\mathrm{id}},Q_{\mathrm{nil}}$; the commutative product $\mathbb{C}[j]/(j^{2}-1)$ belongs to *Reduced Biquaternions*. Neither is assumed here, and the basis of this article is the standard complex basis $e_1,e_2$, not a Peirce basis.
 
 **Norm and Hermitian form.** The Hermitian form is
 $$

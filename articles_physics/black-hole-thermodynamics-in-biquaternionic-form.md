@@ -189,16 +189,16 @@ It is important not to conflate this entropy with the framework's own entropy fu
 
 The horizon is a null surface, and in the polar chart of the boost it is the locus where the chart's scale collapses. This is the geometric reading behind the area law, and it is worth isolating because it says exactly what the area is the measure of.
 
-**The collapse.** A static observer near a non-extremal Killing horizon is, in the near-horizon Rindler chart, related to the horizon's generator by a boost whose rapidity diverges as the horizon is approached. Write the rotor on the two idempotents of its axis, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$, with $\theta_{\mathrm{rap}}$ the rapidity of the boost:
+**The collapse.** A static observer near a non-extremal Killing horizon is, in the near-horizon Rindler chart, related to the horizon's generator by a boost whose rapidity diverges as the horizon is approached. Write the rotor on the two idempotents of its axis, $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_\zeta),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_\zeta)$, with $\theta_{\mathrm{rap}}$ the rapidity of the boost:
 
 $$
-\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=e^{\theta_{\mathrm{rap}}/2}\,\tilde\Pi_{\mathrm{id},+} + e^{-\tilde{Ξ}/2}\,\tilde\Pi_{\mathrm{id},-} .
+\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=e^{\theta_{\mathrm{rap}}/2}\,\tilde\Pi_{\mathrm{id},++} + e^{-\tilde{Ξ}/2}\,\tilde\Pi_{\mathrm{id},--} .
 $$
 
-The component along $\tilde\Pi_{\mathrm{id},-}$ vanishes and the component along $\tilde\Pi_{\mathrm{id},+}$ diverges, so the rotor has no limit. The renormalised rotor does:
+The component along $\tilde\Pi_{\mathrm{id},--}$ vanishes and the component along $\tilde\Pi_{\mathrm{id},++}$ diverges, so the rotor has no limit. The renormalised rotor does:
 
 $$
-e^{-\tilde{Ξ}/2}\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\longrightarrow\tilde\Pi_{\mathrm{id},+},
+e^{-\tilde{Ξ}/2}\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})\longrightarrow\tilde\Pi_{\mathrm{id},++},
 \qquad \tilde{Ξ}\to\infty,
 $$
 
@@ -439,7 +439,7 @@ Substituting these, $M-2TS+2PV$ reduces identically to zero; and independently, 
 - The sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, the quaternion subspace $\mathbb{B}_{H}$, the complex scalars $\mathbb{B}_{C}$, the biquaternion norm $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$, and the plain form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$, read as the bilinear pairing $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$.
 - The intrinsic imaginary time $i r'_t$ of $\mathbb{B}_{\Phi}$, whose compactification period is the inverse temperature, and the KMS condition of the parent.
 - The modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ of the horizon flow as a Hermitian element of $\mathbb{B}_{\Psi}$.
-- The boost word in the two-term form $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=e^{\theta_{\mathrm{rap}}/2}\tilde\Pi_{\mathrm{id},+} + e^{-\tilde{Ξ}/2}\tilde\Pi_{\mathrm{id},-}$, whose renormalised limit $\tilde{Ξ}\to\infty$ is the null idempotent $\tilde\Pi_{\mathrm{id},+}$.
+- The boost word in the two-term form $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=e^{\theta_{\mathrm{rap}}/2}\tilde\Pi_{\mathrm{id},++} + e^{-\tilde{Ξ}/2}\tilde\Pi_{\mathrm{id},--}$, whose renormalised limit $\tilde{Ξ}\to\infty$ is the null idempotent $\tilde\Pi_{\mathrm{id},++}$.
 - The charges $(M,J,Ϙ)$ as material-sector Noether quantities: energy–momentum is an $\mathbb{B}_{\Phi}$ four-vector, angular momentum the associated bivector, and charge the time component of the conserved current.
 
 **Interpretation.**
@@ -475,7 +475,7 @@ Substituting these, $M-2TS+2PV$ reduces identically to zero; and independently, 
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the horizon's normal, which is null, and the projection read is the side of the horizon. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm; the Killing field that generates the horizon is null on it and its spatial part is the declared axis, so the future null normal is one of the two rays, and the side of the horizon read below is the choice of ray. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the horizon's normal, which is null, and the projection read is the side of the horizon. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the Killing field that generates the horizon is null on it and its spatial part is the declared axis, so the future null normal is one of the two rays, and the side of the horizon read below is the choice of ray. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Oriented Orthonormal Basis
 
@@ -485,7 +485,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -524,13 +524,13 @@ The biquaternion framework houses the thermodynamics — the material sector $\m
 | $T=\kappa/4\pi^{2}$ | Hawking temperature (from the parent) |
 | $S=\pi A/(2G)$ | Bekenstein–Hawking entropy |
 | $\beta=1/(2\pi T)=2\pi/\kappa$ | Inverse temperature, Euclidean period |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$, $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=e^{\theta_{\mathrm{rap}}/2}\tilde\Pi_{\mathrm{id},+} + e^{-\tilde{Ξ}/2}\tilde\Pi_{\mathrm{id},-}$ | Idempotents of the boost axis and the boost rotor; the horizon limit of the renormalised rotor is $\tilde\Pi_{\mathrm{id},+}$ |
+| $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_\zeta),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_\zeta)$, $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=e^{\theta_{\mathrm{rap}}/2}\tilde\Pi_{\mathrm{id},++} + e^{-\tilde{Ξ}/2}\tilde\Pi_{\mathrm{id},--}$ | Idempotents of the boost axis and the boost rotor; the horizon limit of the renormalised rotor is $\tilde\Pi_{\mathrm{id},++}$ |
 | $dM=(\kappa/8\pi G)\,dA+\Omega\,dJ+Ξ\,dϘ$ | First law (Planck ratios) |
 | $M=2TS+2\Omega J+Ξ Ϙ$ | Smarr relation |
 | $\Lambda$, $P=-\Lambda/(8\pi G)$, $V$ | Cosmological constant, pressure, thermodynamic volume |
 | $M=2TS+2\Omega J+Ξ Ϙ-2PV$ | Smarr relation with a cosmological constant |
 | $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ | Modular Hamiltonian (Hermitian, in $\mathbb{B}_{\Psi}$) |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$ | Idempotents of the horizon-generating boost; the renormalised rotor tends to $\tilde\Pi_{\mathrm{id},+}$ |
+| $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_\zeta),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_\zeta)$ | Idempotents of the horizon-generating boost; the renormalised rotor tends to $\tilde\Pi_{\mathrm{id},++}$ |
 | $(\beta,A)$ | Boundary datum: Euclidean period and horizon area |
 
 ## Further Reading

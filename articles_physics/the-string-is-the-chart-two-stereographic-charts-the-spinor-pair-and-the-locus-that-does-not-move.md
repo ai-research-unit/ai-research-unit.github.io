@@ -128,10 +128,14 @@ The four Hermitian units $e_t,i\vec u_z,i\vec u_x,i\vec u_y$ are a complex basis
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_z)$ are idempotent, Hermitian and of vanishing norm, and their imaginary multiples are the two future rays along the chart's axis,
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_z)$ are idempotent, Hermitian and of vanishing norm, and their imaginary multiples are the two future rays along the chart's axis,
 $$
-\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(i e_t\mp\vec u_z\bigr),
+\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(i e_t-\vec u_z\bigr),
 \qquad
-\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_{\natural}=0.
+\langle\tilde{\mathcal L}_{\Phi,+}\rangle_{\natural}=0.
+,\qquad 
+\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(i e_t+\vec u_z\bigr),
+\qquad
+\langle\tilde{\mathcal L}_{\Phi,-}\rangle_{\natural}=0.
 $$
 Neither ray is the string. The string is the point $-\vec u_z$, the value the direction field takes on the negative axis and the point at which $G\to\infty$; a change of chart moves the string to the other pole and leaves the field and the locus $r=0$ fixed. The identities are stated in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html); this section is their instance here.

@@ -36,7 +36,7 @@ The rows are the entry's order. The two equations come first, then the ideals th
 **An idempotent is an element of square equal to itself.**
 
 $$
-\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}} .
+\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}} .
 $$
 
 The two trivial idempotents are $0$ and $e_t$. Two idempotents are **orthogonal** when their two products vanish, and a family is **complete** when in addition its members sum to $e_t$. An idempotent is **primitive** when it is not a sum of two nonzero orthogonal idempotents.
@@ -44,7 +44,9 @@ The two trivial idempotents are $0$ and $e_t$. Two idempotents are **orthogonal*
 Every root of $+1$ carries a complete orthogonal pair, and the root is their difference.
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}(\tilde Z)=\tfrac12\bigl(e_t\pm\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad \tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=\tilde Z,\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0 .
+\tilde\Pi_{\mathrm{id},++}(\tilde Z)=\tfrac12\bigl(e_t+\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,\qquad \tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}=\tilde Z,\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0 .
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}(\tilde Z)=\tfrac12\bigl(e_t-\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,\qquad \tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}=\tilde Z,\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0 .
 $$
 
 The halving map is a bijection between the roots of $+1$ and the idempotents. Every idempotent is the image of exactly one root, so the two vocabularies are one vocabulary.
@@ -64,7 +66,7 @@ The standard pair is the one at an axis. At $\vec u=\vec e_z$ the two idempotent
 **A nilpotent is an element of vanishing square, and it is necessarily pure and isotropic.**
 
 $$
-\tilde\Pi_{\mathrm{nil}}^{2}=0\iff Q_t=0\ \text{and}\ (\vec Q,\vec Q)=0 .
+\tilde Q_{\mathrm{nil}}^{2}=0\iff Q_t=0\ \text{and}\ (\vec Q,\vec Q)=0 .
 $$
 
 The index is two and there is no other. A vanishing cube already forces a vanishing square, so the powers of a nilpotent stop at the second.
@@ -72,7 +74,7 @@ The index is two and there is no other. A vanishing cube already forces a vanish
 The nilpotents are a real four-dimensional cone in the vector subspace.
 
 $$
-\tilde\Pi_{\mathrm{nil}}=r\bigl(\vec u_p+i\vec u_{p'}\bigr),\qquad r>0,\qquad \vec u_p\cdot\vec u_p=\vec u_{p'}\cdot\vec u_{p'}=1,\qquad \vec u_p\cdot\vec u_{p'}=0 .
+\tilde Q_{\mathrm{nil}}=r\bigl(\vec u_p+i\vec u_{p'}\bigr),\qquad r>0,\qquad \vec u_p\cdot\vec u_p=\vec u_{p'}\cdot\vec u_{p'}=1,\qquad \vec u_p\cdot\vec u_{p'}=0 .
 $$
 
 The two real parts of a nilpotent are orthogonal and of equal length. That is the whole content of the complex isotropy condition $(\vec Q,\vec Q)=0$, written in real coordinates.
@@ -84,7 +86,9 @@ Every nilpotent is a zero divisor, and the star and the quaternion conjugation p
 An idempotent generates a left ideal.
 
 $$
-S_{\pm}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-}\bigr\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},-},\ \vec\Pi_{\mathrm{nil},+}\bigr\} .
+S_{+}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},++}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},-+}\bigr\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},--},\ \vec\Pi_{\mathrm{nil},+-}\bigr\} .
+,\qquad 
+S_{-}(\vec u)=\mathbb{B}\,\tilde\Pi_{\mathrm{id},--}(\vec u),\qquad S_{+}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},-+}\bigr\},\qquad S_{-}=\operatorname{span}_{\mathbb{C}}\bigl\{\tilde\Pi_{\mathrm{id},--},\ \vec\Pi_{\mathrm{nil},+-}\bigr\} .
 $$
 
 Each is four real dimensions, two complex, and minimal. It has no left subideal other than $0$ and itself, and every one of its nonzero elements generates it.
@@ -106,7 +110,7 @@ All minimal left ideals have one type. The unit real quaternions act transitivel
 A complete orthogonal pair cuts the algebra into four corners.
 
 $$
-\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-} .
+\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--} .
 $$
 
 Each corner is a complex line, and the diagonal ones carry canonical vectors, the two idempotents.
@@ -119,7 +123,7 @@ $$
 
 The right index of the first factor must equal the left index of the second. The mixed corners are square-zero and the diagonal ones are the two idempotent lines.
 
-The four lines are graded by parity. With $A_0=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$ and $A_1=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}$,
+The four lines are graded by parity. With $A_0=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$ and $A_1=\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}$,
 
 $$
 A_0A_0\subseteq A_0,\qquad A_0A_1\subseteq A_1,\qquad A_1A_0\subseteq A_1,\qquad A_1A_1\subseteq A_0 ,
@@ -134,7 +138,7 @@ The decomposition gives the lines and nothing else. It gives no element of a mix
 One point in each mixed line completes the cut to a basis.
 
 $$
-\mathcal{B}(\vec u)=\bigl(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-}\bigr),\qquad \vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad \vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec a-\vec b\bigr) ,
+\mathcal{B}(\vec u)=\bigl(\tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},-+},\ \vec\Pi_{\mathrm{nil},+-},\ \tilde\Pi_{\mathrm{id},--}\bigr),\qquad \vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(i\vec a+\vec b\bigr),\qquad \vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(i\vec a-\vec b\bigr) ,
 $$
 
 with $\vec a,\vec b$ unit real vectors completing $\vec u$ to a right-handed orthonormal triple.
@@ -142,7 +146,7 @@ with $\vec a,\vec b$ unit real vectors completing $\vec u$ to a right-handed ort
 The four relations.
 
 $$
-\vec\Pi_{\mathrm{nil},-}^{2}=\vec\Pi_{\mathrm{nil},+}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+} .
+\vec\Pi_{\mathrm{nil},-+}^{2}=\vec\Pi_{\mathrm{nil},+-}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad \vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++} .
 $$
 
 The whole basis has vanishing norm. All four elements are rank-one in the matrix model, the norm is the determinant, so the idempotent basis lies entirely on the isotropic cone.
@@ -150,7 +154,7 @@ The whole basis has vanishing norm. All four elements are rank-one in the matrix
 The bases of one family form a torsor under a one-parameter complex representative.
 
 $$
-\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times} ,
+\vec Q_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec Q_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times} ,
 $$
 
 two real parameters, and no basis of the family is distinguished.
@@ -160,7 +164,7 @@ two real parameters, and no basis of the family is distinguished.
 Every element has a unique corner expansion. At the axis $\vec e_z$,
 
 $$
-\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},-} .
+\tilde Q=\bigl(Q_t-iQ_z\bigr)\tilde\Pi_{\mathrm{id},++}+\bigl(-iQ_x+Q_y\bigr)\vec\Pi_{\mathrm{nil},-+}+\bigl(-iQ_x-Q_y\bigr)\vec\Pi_{\mathrm{nil},+-}+\bigl(Q_t+iQ_z\bigr)\tilde\Pi_{\mathrm{id},--} .
 $$
 
 The diagonal corners see the scalar part and the axial component; the mixed corners see the two transverse components.
@@ -168,7 +172,7 @@ The diagonal corners see the scalar part and the axial component; the mixed corn
 **The diagonal functional is the diagonal coefficient.**
 
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}=\varsigma_{\mathrm{prc}}(\tilde Q)\,\tilde\Pi_{\mathrm{id},+},\qquad \varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z .
+\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},++}=\varsigma_{\mathrm{prc}}(\tilde Q)\,\tilde\Pi_{\mathrm{id},++},\qquad \varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z .
 $$
 
 It is complex-linear and it is not multiplicative.
@@ -182,7 +186,7 @@ The failure is forced: a multiplicative functional onto $\mathbb{C}$ would have 
 The product inside a corner ideal is governed by the functional alone.
 
 $$
-a\tilde\Pi_{\mathrm{id}}\cdot b\tilde\Pi_{\mathrm{id}}=\varsigma_{\mathrm{prc}}(b)\,a\tilde\Pi_{\mathrm{id}},\qquad [a\tilde\Pi_{\mathrm{id}},b\tilde\Pi_{\mathrm{id}}]=\bigl(\varsigma_{\mathrm{prc}}(b)a-\varsigma_{\mathrm{prc}}(a)b\bigr)\tilde\Pi_{\mathrm{id}} .
+a\tilde Q_{\mathrm{id}}\cdot b\tilde Q_{\mathrm{id}}=\varsigma_{\mathrm{prc}}(b)\,a\tilde Q_{\mathrm{id}},\qquad [a\tilde Q_{\mathrm{id}},b\tilde Q_{\mathrm{id}}]=\bigl(\varsigma_{\mathrm{prc}}(b)a-\varsigma_{\mathrm{prc}}(a)b\bigr)\tilde Q_{\mathrm{id}} .
 $$
 
 ### The Special Decomposition
@@ -195,26 +199,26 @@ $$
 
 The middle factor is diagonal in the idempotent basis of the root, with coefficients $r+s$ and $r-s$, which are the two singular values of $\tilde Q$.
 
-The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},+}+e^{i\theta_-}\tilde\Pi_{\mathrm{id},-}$; for $r=s>0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.
+The numbers are intrinsic and the presentation is a choice. For $r>s>0$ the two unitaries are unique up to the simultaneous right multiplication by $e^{i\theta_+}\tilde\Pi_{\mathrm{id},++}+e^{i\theta_-}\tilde\Pi_{\mathrm{id},--}$; for $r=s>0$ the freedom is larger. The root, the idempotent basis and its representative are all presentation.
 
 ## The Interpretations
 
 ### I.3.a — An Idempotent Is a Question Already Answered
 
-Read: $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ says that applying the thing to itself returns the thing. That is the algebraic shape of a settled answer: a proposition that, once affirmed, is affirmed again by the same affirmation.
+Read: $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ says that applying the thing to itself returns the thing. That is the algebraic shape of a settled answer: a proposition that, once affirmed, is affirmed again by the same affirmation.
 
 In the matrix image the reading is exact. An idempotent is a rank-one projection, so it is a pure state and a projector of that state at once. The two roles are not analogous; they are the same element seen from the two sides of the module.
 
 The three faces of minimality are one face. A rank-one matrix, a minimal left ideal, and a corner decomposition with four lines of dimension one are three descriptions of the same cut. A reader who needs one of them can use whichever is convenient, and the entry does not choose between them.
 
-The boundary. The equation $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ is relative to the plain product. With another of the four general products the same equation has a different solution set, and its idempotents are other objects. The entry uses the plain product throughout and says so where it matters.
+The boundary. The equation $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ is relative to the plain product. With another of the four general products the same equation has a different solution set, and its idempotents are other objects. The entry uses the plain product throughout and says so where it matters.
 
 ### I.3.b — A Two-Outcome Measurement Is a Root of $+1$
 
 Read: a Hermitian root of $+1$ is an observable with two eigenvalues, $+1$ and $-1$, and its halving map gives the two outcome states.
 
 $$
-\tilde Z\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\tilde Z=\tilde\Pi_{\mathrm{id},+},\qquad \tilde Z\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde Z=-\tilde\Pi_{\mathrm{id},-},\qquad \tilde Z=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-} .
+\tilde Z\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},++}\tilde Z=\tilde\Pi_{\mathrm{id},++},\qquad \tilde Z\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde Z=-\tilde\Pi_{\mathrm{id},--},\qquad \tilde Z=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--} .
 $$
 
 The observable, its two eigenvalues and its two outcomes are one object. The root is the observable, the pair is the two outcomes, the difference of the pair is the root again. The halving map is a bijection, so nothing is lost in either direction: a measurement and its possible results determine one another.
@@ -227,7 +231,7 @@ The boundary. Not every observable is a root of $+1$. A general Hermitian elemen
 
 Read: the state reading is confined to one of the three families, and the confinement is exact.
 
-The Hermitian non-trivial idempotents are the pure states. They are the Bloch sphere: $\tfrac12(e_t+i\vec u)$ over the real unit vectors, normalised by $2\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=1$ and lying on the boundary of the positive cone. The mixed states are the interior of the ball and are not idempotent at all.
+The Hermitian non-trivial idempotents are the pure states. They are the Bloch sphere: $\tfrac12(e_t+i\vec u)$ over the real unit vectors, normalised by $2\operatorname{Sc}\tilde Q_{\mathrm{id}}=1$ and lying on the boundary of the positive cone. The mixed states are the interior of the ball and are not idempotent at all.
 
 The non-Hermitian idempotents are not states and lie in no remarkable subspace. They are a four-real-parameter family with no orthogonality and no positivity, and their only role is that they classify the non-pure zero divisors: every non-pure zero divisor is a complex multiple of one of them.
 
@@ -239,15 +243,15 @@ The boundary. The identification of idempotents with states uses the star, so it
 
 Read: a pure state has vanishing norm, and it is a zero divisor. That is one fact in three vocabularies.
 
-The computation is one line. For $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ with $\vec u$ a real unit vector, the vector part is $\tfrac12i\vec u$, and since $(\vec u,\vec u)=\lvert\vec u\rvert^{2}=1$ for a real unit vector,
+The computation is one line. For $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ with $\vec u$ a real unit vector, the vector part is $\tfrac12i\vec u$, and since $(\vec u,\vec u)=\lvert\vec u\rvert^{2}=1$ for a real unit vector,
 
 $$
-B^2=\bigl(\tfrac12i\vec u,\tfrac12i\vec u\bigr)=\tfrac14i^{2}(\vec u,\vec u)=-\tfrac14,\qquad N(\tilde\Pi_{\mathrm{id}})=\tfrac14-\tfrac14=0 .
+B^2=\bigl(\tfrac12i\vec u,\tfrac12i\vec u\bigr)=\tfrac14i^{2}(\vec u,\vec u)=-\tfrac14,\qquad N(\tilde Q_{\mathrm{id}})=\tfrac14-\tfrac14=0 .
 $$
 
 So the pure states sit exactly on the $N$-cone, and the mixed states are the interior where $N>0$.
 
-The four words then coincide. A pure state, a zero-entropy state, a zero-divisor state and a perfectly resolvable state are four names for one element. The von Neumann entropy is a monotone function of $\operatorname{Sc}(\tilde\Pi_{\mathrm{id}}^{2}-\tilde\Pi_{\mathrm{id}})$, which vanishes exactly on the idempotents, and the Fisher information with respect to the Bloch radius diverges there.
+The four words then coincide. A pure state, a zero-entropy state, a zero-divisor state and a perfectly resolvable state are four names for one element. The von Neumann entropy is a monotone function of $\operatorname{Sc}(\tilde Q_{\mathrm{id}}^{2}-\tilde Q_{\mathrm{id}})$, which vanishes exactly on the idempotents, and the Fisher information with respect to the Bloch radius diverges there.
 
 The same is true of the nilpotents, one level down. A nilpotent is on the cone too, and it is the extreme case: a pure state is on the cone but is not nilpotent, while a nilpotent is on the cone and is annihilated by its own product.
 
@@ -258,7 +262,9 @@ The boundary. Being on the cone is necessary for purity and not sufficient for s
 Read: a minimal left ideal is an eigenspace of the chirality operator at a chosen axis; the chirality itself is the side on which that operator multiplies, and the pair of ideals is the algebra.
 
 $$
-\mathbb{B}=S_+\oplus S_-,\qquad S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm} .
+\mathbb{B}=S_+\oplus S_-,\qquad S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},++} .
+,\qquad 
+\mathbb{B}=S_+\oplus S_-,\qquad S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--} .
 $$
 
 Each ideal is closed under left multiplication and irreducible under it. That is what makes it a module: an element acting on it cannot produce a smaller invariant subspace. In the matrix model the two ideals are the two columns, so the module is literally the space of spinors of one handedness. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
@@ -287,10 +293,10 @@ Read: cutting by one idempotent splits the algebra into two sides, and cutting b
 
 | corner | what it holds | the matrix image |
 | --- | --- | --- |
-| $\mathbb{B}_{\mathrm{id},+}$ | the part that is $\tilde\Pi_{\mathrm{id},+}$ on both sides | the upper-left entry |
-| $\mathbb{B}_{\mathrm{id},-}$ | the part that is $\tilde\Pi_{\mathrm{id},-}$ on both sides | the lower-right entry |
-| $\mathbb{B}_{\mathrm{nil},+}$ | the part that is $\tilde\Pi_{\mathrm{id},+}$ on the left and $\tilde\Pi_{\mathrm{id},-}$ on the right | the upper-right entry |
-| $\mathbb{B}_{\mathrm{nil},-}$ | the part that is $\tilde\Pi_{\mathrm{id},-}$ on the left and $\tilde\Pi_{\mathrm{id},+}$ on the right | the lower-left entry |
+| $\mathbb{B}_{++}$ | the part that is $\tilde\Pi_{\mathrm{id},++}$ on both sides | the upper-left entry |
+| $\mathbb{B}_{--}$ | the part that is $\tilde\Pi_{\mathrm{id},--}$ on both sides | the lower-right entry |
+| $\mathbb{B}_{+-}$ | the part that is $\tilde\Pi_{\mathrm{id},++}$ on the left and $\tilde\Pi_{\mathrm{id},--}$ on the right | the upper-right entry |
+| $\mathbb{B}_{-+}$ | the part that is $\tilde\Pi_{\mathrm{id},--}$ on the left and $\tilde\Pi_{\mathrm{id},++}$ on the right | the lower-left entry |
 
 The two indices are the two answers. The left index says which side the element is on when it acts; the right index says which side it is on when it is acted upon. An element of a diagonal corner has the same answer twice; an element of a mixed corner has two different answers.
 
@@ -305,7 +311,7 @@ The boundary. The four corners are four complex lines of the algebra and not fou
 Read: inside one ideal the product collapses to a scalar.
 
 $$
-a\tilde\Pi_{\mathrm{id}}\cdot b\tilde\Pi_{\mathrm{id}}=\varsigma_{\mathrm{prc}}(b)\,a\tilde\Pi_{\mathrm{id}},\qquad \varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z .
+a\tilde Q_{\mathrm{id}}\cdot b\tilde Q_{\mathrm{id}}=\varsigma_{\mathrm{prc}}(b)\,a\tilde Q_{\mathrm{id}},\qquad \varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z .
 $$
 
 So the ideal is not a subalgebra and has no invertible element of its own. The unit of the algebra does not lie in either ideal; the closest thing is the idempotent, which is invertible only for the elements already in the ideal's own corner. Composing two elements of one value does not produce a third element of that chirality in any general way: it produces a multiple of the first, with the multiple fixed by the second.
@@ -321,10 +327,10 @@ The boundary. $\varsigma_{\mathrm{prc}}$ is complex-linear and it is a legitimat
 Read: completing the cut to a basis needs one point in each mixed line, and the choice is free up to a complex parameter.
 
 $$
-\vec\Pi_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+},\qquad \vec\Pi_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-},\qquad t\in\mathbb{C}^{\times} .
+\vec Q_{\mathrm{nil}}'{}_{+}=t^{-1}\vec\Pi_{\mathrm{nil},+-},\qquad \vec Q_{\mathrm{nil}}'{}_{-}=t\,\vec\Pi_{\mathrm{nil},-+},\qquad t\in\mathbb{C}^{\times} .
 $$
 
-Two real parameters, of which one is a phase and one is a scale. The modulus of $t$ rescales the two nilpotent directions reciprocally; the argument rotates them. The product normalisation $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ fixes the product of the two scalings and leaves their ratio free.
+Two real parameters, of which one is a phase and one is a scale. The modulus of $t$ rescales the two nilpotent directions reciprocally; the argument rotates them. The product normalisation $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ fixes the product of the two scalings and leaves their ratio free.
 
 The physical reading is the ray freedom. A module vector is defined up to a complex multiple, and here the multiple has a home: it is the freedom of the basis used to present the cut. The phase is unobservable because the basis is a choice, and the scale is unobservable because the normalisation is a convention.
 
@@ -336,7 +342,7 @@ The boundary. This is one complex parameter and not the whole unitary freedom of
 
 Read: a nilpotent is pure and isotropic, so it has no scalar part and no length. It cannot be a frame, a scale or a mass.
 
-The two real parts are orthogonal and of equal length. That is the whole geometry: a nilpotent is a pair of real vectors of the same length at right angles, $\tilde\Pi_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$. Such a pair has no invariant direction singled out, and the isotropic condition is exactly the statement that no rest frame can be erected on it.
+The two real parts are orthogonal and of equal length. That is the whole geometry: a nilpotent is a pair of real vectors of the same length at right angles, $\tilde Q_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$. Such a pair has no invariant direction singled out, and the isotropic condition is exactly the statement that no rest frame can be erected on it.
 
 The physical reading is the massless mode. A nilpotent squares to zero, so it is annihilated by its own action; it cannot mediate a mass, because a mass is a bijection between the two values and a nilpotent is a one-way map. The mode is the object that a mass term is not.
 
@@ -351,7 +357,7 @@ The boundary. The mode reading gives the nilpotent no dynamics. It says that a s
 Read: all four elements of a idempotent basis have vanishing norm.
 
 $$
-N(\tilde\Pi_{\mathrm{id},+})=N(\tilde\Pi_{\mathrm{id},-})=N(\vec\Pi_{\mathrm{nil},-})=N(\vec\Pi_{\mathrm{nil},+})=0 .
+N(\tilde\Pi_{\mathrm{id},++})=N(\tilde\Pi_{\mathrm{id},--})=N(\vec\Pi_{\mathrm{nil},-+})=N(\vec\Pi_{\mathrm{nil},+-})=0 .
 $$
 
 The reason is that each is rank one in the matrix image, and the norm is the determinant. So the basis of a measurement is a basis of the null cone: four lightlike vectors that together span the algebra.
@@ -392,7 +398,7 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 
 ## Summary
 
-- Two equations govern the section: $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{nil}}^{2}=0$.
+- Two equations govern the section: $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{nil}}^{2}=0$.
 - Every idempotent is one root of $+1$ halved, and the halving map is a bijection, so root and idempotent are one vocabulary.
 - There are three families of idempotents: the trivial pair, the Hermitian ones over $S^{2}$, and a four-real-parameter non-Hermitian family.
 - A nilpotent is pure and isotropic, of index two, and the nilpotents form a real four-dimensional cone.
@@ -410,13 +416,13 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde\Pi_{\mathrm{id}}$ | an idempotent, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ |
-| $\tilde\Pi_{\mathrm{nil}}$ | a nilpotent, $\tilde\Pi_{\mathrm{nil}}^{2}=0$ |
+| $\tilde Q_{\mathrm{id}}$ | an idempotent, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ |
+| $\tilde Q_{\mathrm{nil}}$ | a nilpotent, $\tilde Q_{\mathrm{nil}}^{2}=0$ |
 | $\tilde Z$ | a root of $+1$, $\tilde Z^{2}=e_t$ |
-| $\tilde\Pi_{\mathrm{id},\pm}(\tilde Z)=\tfrac12(e_t\pm\tilde Z)$ | the idempotent pair of a root |
+| $\tilde\Pi_{\mathrm{id},++}(\tilde Z)=\tfrac12(e_t+\tilde Z),\quad \tilde\Pi_{\mathrm{id},--}(\tilde Z)=\tfrac12(e_t-\tilde Z)$ | the idempotent pair of a root |
 | $\vec u,\vec a,\vec b$ | real unit vectors, with $\vec u$ the axis and $\vec a,\vec b$ completing it |
-| $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec a+\vec b)$, $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec a-\vec b)$ | the companion nilpotents |
-| $S_{\pm}(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ | the minimal left ideals at the axis |
+| $\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec a+\vec b)$, $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec a-\vec b)$ | the companion nilpotents |
+| $S_{+}(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u),\quad S_{-}(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u)$ | the minimal left ideals at the axis |
 | $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | the four corners |
 | $\mathcal{B}(\vec u)$ | the idempotent basis at the axis |
 | $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ | the diagonal functional |

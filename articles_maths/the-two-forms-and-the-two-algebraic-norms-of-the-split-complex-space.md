@@ -75,7 +75,7 @@ since $\operatorname{Re}H(1,1)=1$, $\operatorname{Re}H(1,j)=0$ and $\operatornam
 **Theorem.** The isotropic set of $H$ is the pair of null lines,
 
 $$
-\{A : H(A,A)=0\}=\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_- .
+\{A : H(A,A)=0\}=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--} .
 $$
 
 **Proof.** $H(A,A)=a^2-b^2$ vanishes exactly when $a^2=b^2$, that is $a=\pm b$, which is the union of the two lines spanned by $1+j$ and $1-j$.
@@ -153,7 +153,7 @@ Over $\mathbb{C}$ the norm $A\bar A$ is definite and gives the modulus, and the 
 
 The space carries two forms, the plain $P(A,C)=AC$ and the Hermitian $H(A,C)=A\bar C$, one for each product and no third. Both have the Gram matrix $[1]$ over the free module of rank one and are separated by symmetry, $P$ being symmetric and $H$ conjugate-symmetric.
 
-$P$ realifies with inertia $(2,0)$ and is positive definite, so its positive set is the whole plane; the image of its diagonal is the forward cone, because the square map is not onto. $H$ realifies with inertia $(1,1)$ and is indefinite, with isotropic set the pair of null lines $\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$, which is the set of zero divisors with the origin adjoined.
+$P$ realifies with inertia $(2,0)$ and is positive definite, so its positive set is the whole plane; the image of its diagonal is the forward cone, because the square map is not onto. $H$ realifies with inertia $(1,1)$ and is indefinite, with isotropic set the pair of null lines $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$, which is the set of zero divisors with the origin adjoined.
 
 The two algebraic norms are $P(A)=A^2$, $\mathbb{C}_{\mathrm{spl}}$-valued and anisotropic, and $H(A)=A\bar A=a^2-b^2$, real and indefinite, and both are multiplicative. Over the complex field the two forms exchange their inertias and $H$ has the origin alone for its isotropic set; the reversal is caused by the sign of the square of the generator, which makes $J$ preserve $P$ and reverse $H$ here and the other way round over $\mathbb{C}$.
 
@@ -167,7 +167,7 @@ The two algebraic norms are $P(A)=A^2$, $\mathbb{C}_{\mathrm{spl}}$-valued and a
 | $H(A)=A\bar A=a^2-b^2$ | The Hermitian algebraic norm, real, indefinite |
 | $\operatorname{Re}P$, $\operatorname{Re}H$ | The realifications, with Gram matrices $\mathrm{diag}(1,1)$ and $\mathrm{diag}(1,-1)$ |
 | $g(A,C)=ac-bd$ | The polar form of $N$, of inertia $(1,1)$ |
-| $\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$ | The isotropic set of $H$ |
+| $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | The isotropic set of $H$ |
 | $J$ | The multiplication by $j$, preserving $P$ and reversing $H$ |
 
 ## Further Reading

@@ -139,34 +139,39 @@ $$
 **The roots are weights of idempotents, not numbers read off a matrix.** The algebraic accident $(i\vec u)^{2}=e_t$ for a unit $\vec u$ — the proof of the spectral theorem in *States, Observables and the Born Weight* — gives two Hermitian idempotents per axis:
 
 $$
-\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),\qquad
-\tilde\Pi_{\mathrm{id},1,2}^{2}=\tilde\Pi_{\mathrm{id},1,2},\qquad
-\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=0,\qquad
-\tilde\Pi_{\mathrm{id},1+}\tilde\Pi_{\mathrm{id},2}=e_t .
+\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12\bigl(e_t+ i\vec u\bigr),\qquad
+\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t .
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12\bigl(e_t- i\vec u\bigr),\qquad
+\tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t .
 $$
 
 **The state is one axis and two weights, and the weights are the eigenvalues.** Take the axis of the state's own vector part:
 
 $$
 \vec u_{\vec s}=\frac{\vec s_\Psi}{\lvert\vec s_\Psi\rvert},\qquad
-\tilde{Ϛ}_\Psi=\tfrac12\bigl(1+\lvert\vec s_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},1}(\vec u_{\vec s})
-+\tfrac12\bigl(1-\lvert\vec s_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},2}(\vec u_{\vec s}),
+\tilde{Ϛ}_\Psi=\tfrac12\bigl(1+\lvert\vec s_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},++}(\vec u_{\vec s})
++\tfrac12\bigl(1-\lvert\vec s_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},--}(\vec u_{\vec s}),
 $$
 
-so the coefficient of $\tilde\Pi_{\mathrm{id},1}$ is $\lambda_+$ and the coefficient of $\tilde\Pi_{\mathrm{id},2}$ is $\lambda_-$. The formula is the state's own spectral decomposition, and it is the whole of the state: one direction and two numbers.
+so the coefficient of $\tilde\Pi_{\mathrm{id},++}$ is $\lambda_+$ and the coefficient of $\tilde\Pi_{\mathrm{id},--}$ is $\lambda_-$. The formula is the state's own spectral decomposition, and it is the whole of the state: one direction and two numbers.
 
-**Each weight is one scalar part, so the eigenvalues are Born pairings with the state's own idempotents.** Because $\tilde\Pi_{\mathrm{id},1,2}^{2}=\tilde\Pi_{\mathrm{id},1,2}$,
+**Each weight is one scalar part, so the eigenvalues are Born pairings with the state's own idempotents.** Because $\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--}$,
 
 $$
-2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1}(\vec u_{\vec s})\bigr)=\tfrac12\bigl(1+\lvert\vec s_\Psi\rvert\bigr)=\lambda_+,\qquad
-2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},2}(\vec u_{\vec s})\bigr)=\tfrac12\bigl(1-\lvert\vec s_\Psi\rvert\bigr)=\lambda_- .
+2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},++}(\vec u_{\vec s})\bigr)=\tfrac12\bigl(1+\lvert\vec s_\Psi\rvert\bigr)=\lambda_+,\qquad
+2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},--}(\vec u_{\vec s})\bigr)=\tfrac12\bigl(1-\lvert\vec s_\Psi\rvert\bigr)=\lambda_- .
 $$
 
-**The reading is that the larger eigenvalue is the probability the state gives to its own axis.** The Born weight of the outcome along $\vec u$ is $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1}(\vec u))$, so the spectrum of a state is the pair of weights it assigns to the two outcomes of the measurement along its own axis. The larger member exceeds one half by exactly half the radius, which is why the radius and the spectrum carry the same information.
+**The reading is that the larger eigenvalue is the probability the state gives to its own axis.** The Born weight of the outcome along $\vec u$ is $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},++}(\vec u))$, so the spectrum of a state is the pair of weights it assigns to the two outcomes of the measurement along its own axis. The larger member exceeds one half by exactly half the radius, which is why the radius and the spectrum carry the same information.
 
-**One consequence is that the state determines its idempotents, and the converse fails.** For $\lvert\vec s_\Psi\rvert\neq0$ the axis is the direction of the vector part and the pair $\{\tilde\Pi_{\mathrm{id},1}(\vec u),\tilde\Pi_{\mathrm{id},2}(\vec u)\}$ is fixed, because $\tilde\Pi_{\mathrm{id},2}(\vec u)=\tilde\Pi_{\mathrm{id},1}(-\vec u)$ names the same pair. So a mixed state sits on exactly one pair of idempotents, with both weights strictly between zero and one. The pure state is the case where one weight is one and the other is zero, and then the state is the idempotent itself.
+**One consequence is that the state determines its idempotents, and the converse fails.** For $\lvert\vec s_\Psi\rvert\neq0$ the axis is the direction of the vector part and the pair $\{\tilde\Pi_{\mathrm{id},++}(\vec u),\tilde\Pi_{\mathrm{id},--}(\vec u)\}$ is fixed, because $\tilde\Pi_{\mathrm{id},--}(\vec u)=\tilde\Pi_{\mathrm{id},++}(-\vec u)$ names the same pair. So a mixed state sits on exactly one pair of idempotents, with both weights strictly between zero and one. The pure state is the case where one weight is one and the other is zero, and then the state is the idempotent itself.
 
-**The general observable is the same construction with the normalisation released.** For $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ the identical argument gives $\lambda_\pm=h_t\pm\lvert\vec h_\Psi\rvert$ and $\tilde H_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},1}(\vec u_{\vec h})+\lambda_-\tilde\Pi_{\mathrm{id},2}(\vec u_{\vec h})$. A state is that formula at $h_t=\tfrac12$ and $\lvert\vec h_\Psi\rvert=\tfrac12\lvert\vec s_\Psi\rvert$, so the state's spectrum is an observable's spectrum with the sum of the roots pinned to one.
+**The general observable is the same construction with the normalisation released.** For $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ the identical argument gives $\lambda_\pm=h_t\pm\lvert\vec h_\Psi\rvert$ and $\tilde H_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},++}(\vec u_{\vec h})+\lambda_-\tilde\Pi_{\mathrm{id},--}(\vec u_{\vec h})$. A state is that formula at $h_t=\tfrac12$ and $\lvert\vec h_\Psi\rvert=\tfrac12\lvert\vec s_\Psi\rvert$, so the state's spectrum is an observable's spectrum with the sum of the roots pinned to one.
 
 ### The Reading in the Older Coordinates
 
@@ -178,32 +183,32 @@ $$
 
 four complex lines: the diagonal lines spanned by the idempotents, and the two mixed lines nilpotent, every element of $\mathbb{B}_{12}$ or of $\mathbb{B}_{21}$ squaring to zero.
 
-**The corners are joint eigenspaces of the two multiplications, and that is a different spectrum.** Left multiplication by $\tilde\Pi_{\mathrm{id},1}$ is $+1$ on $\mathbb{B}_{11}\oplus\mathbb{B}_{12}$ and $0$ on the other two; right multiplication is $+1$ on $\mathbb{B}_{11}\oplus\mathbb{B}_{21}$ and $0$ on the other two. Those spectra are $\{1,0\}$ for every idempotent and every element. The state's two eigenvalues are not those: they are the weights the state puts on the two diagonal corners.
+**The corners are joint eigenspaces of the two multiplications, and that is a different spectrum.** Left multiplication by $\tilde\Pi_{\mathrm{id},++}$ is $+1$ on $\mathbb{B}_{11}\oplus\mathbb{B}_{12}$ and $0$ on the other two; right multiplication is $+1$ on $\mathbb{B}_{11}\oplus\mathbb{B}_{21}$ and $0$ on the other two. Those spectra are $\{1,0\}$ for every idempotent and every element. The state's two eigenvalues are not those: they are the weights the state puts on the two diagonal corners.
 
 **The state lies wholly in its two diagonal corners.** On its own axis the mixed components vanish, because $\tilde{Ϛ}_\Psi$ and the two idempotents are all Hermitian:
 
 $$
-\tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},2}=0,\qquad \tilde\Pi_{\mathrm{id},2}\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1}=0 .
+\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},--}=0,\qquad \tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},++}=0 .
 $$
 
-The state's corner decomposition is therefore $\tilde{Ϛ}_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},1+}\lambda_-\tilde\Pi_{\mathrm{id},2}$ with the two mixed terms absent, and the two eigenvalues are exactly the two diagonal coordinates.
+The state's corner decomposition is therefore $\tilde{Ϛ}_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}$ with the two mixed terms absent, and the two eigenvalues are exactly the two diagonal coordinates.
 
-**In any other axis the mixed terms are present, and they are nilpotents.** For a second axis $\vec u'$ with its pair $\tilde\Pi_{\mathrm{id}}'{}_{1,2}$, put
+**In any other axis the mixed terms are present, and they are nilpotents.** For a second axis $\vec u'$ with its pair $\tilde Q_{\mathrm{id}}'{}_{1,2}$, put
 
 $$
-\tilde n=\tilde\Pi_{\mathrm{id}}'{}_1\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id}}'{}_2,\qquad
-\tilde n^{\natural}=\tilde\Pi_{\mathrm{id}}'{}_2\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id}}'{}_1,
+\tilde n=\tilde Q_{\mathrm{id}}'{}_1\tilde{Ϛ}_\Psi\tilde Q_{\mathrm{id}}'{}_2,\qquad
+\tilde n^{\natural}=\tilde Q_{\mathrm{id}}'{}_2\tilde{Ϛ}_\Psi\tilde Q_{\mathrm{id}}'{}_1,
 $$
 
 so that $\tilde n^{2}=0$ and
 
 $$
-\tilde{Ϛ}_\Psi=\tilde\Pi_{\mathrm{id}}'{}_1\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id}}'{}_1+\tilde\Pi_{\mathrm{id}}'{}_2\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id}}'{}_2+\tilde n+\tilde n^{\natural}.
+\tilde{Ϛ}_\Psi=\tilde Q_{\mathrm{id}}'{}_1\tilde{Ϛ}_\Psi\tilde Q_{\mathrm{id}}'{}_1+\tilde Q_{\mathrm{id}}'{}_2\tilde{Ϛ}_\Psi\tilde Q_{\mathrm{id}}'{}_2+\tilde n+\tilde n^{\natural}.
 $$
 
 The two diagonal terms are the classical part of the state in that axis and the two mixed terms are the coherences. **The full dephasing channel of *Decoherence as Idempotent Projection* is exactly the deletion of $\tilde n+\tilde n^{\natural}$**, which is why that channel moves a state toward an axis rather than toward the centre, keeps the normalisation, and is a projection only at full strength.
 
-**The purity sees the diagonal part and nothing else.** Cross terms vanish because $\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=0$, so
+**The purity sees the diagonal part and nothing else.** Cross terms vanish because $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$, so
 
 $$
 2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi^{2}=\lambda_+^{2}+\lambda_-^{2}=\tfrac12\bigl(1+\lvert\vec s_\Psi\rvert^{2}\bigr).
@@ -211,14 +216,14 @@ $$
 
 A nilpotent contributes nothing to the scalar part of a square, which is the algebraic reason a coherence leaves the purity untouched and shows up only in interference with a third element.
 
-**The two limits are the two degenerate readings of one cut.** At $\lvert\vec s_\Psi\rvert=1$ one weight vanishes and $\tilde{Ϛ}_\Psi=\tilde\Pi_{\mathrm{id},1}(\vec u_{\vec s})$: the state is the idempotent, one corner carries all the weight, and the state is a zero divisor of the algebra. At $\lvert\vec s_\Psi\rvert=0$ the two weights meet at $\tfrac12$ and $\tilde{Ϛ}_\Psi=\tfrac12 e_t$ is central: the axis is not determined, hence neither are the two idempotents.
+**The two limits are the two degenerate readings of one cut.** At $\lvert\vec s_\Psi\rvert=1$ one weight vanishes and $\tilde{Ϛ}_\Psi=\tilde\Pi_{\mathrm{id},++}(\vec u_{\vec s})$: the state is the idempotent, one corner carries all the weight, and the state is a zero divisor of the algebra. At $\lvert\vec s_\Psi\rvert=0$ the two weights meet at $\tfrac12$ and $\tilde{Ϛ}_\Psi=\tfrac12 e_t$ is central: the axis is not determined, hence neither are the two idempotents.
 
 **A degenerate state is a diabolic point and never an exceptional one.** *Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum* proves that an exceptional point needs a complex, non-Hermitian vector part, and that no Hermitian element has one. So the degenerate state has no Jordan block: its centraliser is the whole algebra, every axis serves equally, and the two idempotents are free rather than missing.
 
 **The failure of idempotency is central, and it is the product of the eigenvalues.** Subtracting the square from the element, with $a=\lambda_+$, $b=\lambda_-$, $1-a=b$ and $1-b=a$,
 
 $$
-\tilde{Ϛ}_\Psi-\tilde{Ϛ}_\Psi^{2}=a(1-a)\tilde\Pi_{\mathrm{id},1+b}(1-b)\tilde\Pi_{\mathrm{id},2}=ab\,e_t=N\,e_t .
+\tilde{Ϛ}_\Psi-\tilde{Ϛ}_\Psi^{2}=a(1-a)\tilde\Pi_{\mathrm{id},1+b}(1-b)\tilde\Pi_{\mathrm{id},--}=ab\,e_t=N\,e_t .
 $$
 
 So the element's distance from being an idempotent is a multiple of the unit, the multiple is the product of its eigenvalues. **The defect from idempotency is central, and its size is the product of the roots.**
@@ -317,7 +322,7 @@ $$
 **A single measurement returns a coin, and the coin is a projection of the point.** For a unit axis $\vec u$,
 
 $$
-p(\vec u)=2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1}(\vec u)\bigr)=\tfrac12\bigl(1+\vec s_\Psi\cdot\vec u\bigr).
+p(\vec u)=2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},++}(\vec u)\bigr)=\tfrac12\bigl(1+\vec s_\Psi\cdot\vec u\bigr).
 $$
 
 The first equality is the Born weight of *States, Observables and the Born Weight*. The second is its value on the slice, at $h_t=\tfrac12$ and $\vec h_\Psi=\tfrac12\vec u$.
@@ -438,7 +443,9 @@ That is absorption, and it is exact.
 **It is not closed under addition, and the article's own pair of idempotents shows it.** For every unit $\vec u$,
 
 $$
-\tilde\Pi_{\mathrm{id},1}(\vec u)+\tilde\Pi_{\mathrm{id},2}(\vec u)=e_t,\qquad N\bigl(\tilde\Pi_{\mathrm{id},1,2}(\vec u)\bigr)=0,\qquad N(e_t)=1 .
+\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t,\qquad N\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u)\bigr)=0,\qquad N(e_t)=1 .
+,\qquad 
+\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t,\qquad N\bigl(\tilde\Pi_{\mathrm{id},--}(\vec u)\bigr)=0,\qquad N(e_t)=1 .
 $$
 
 The sum of two null elements is the unit. A set closed under multiplication by any element and not closed under addition is an absorbing multiplicative semigroup, and not an ideal. A sentence that calls the cone an ideal in the ring sense is false. A sentence that calls it an ideal in the limiting sense is the subject of this section.
@@ -507,7 +514,7 @@ which moves the state inward at every $p>0$ and freezes it at $p=0$. So the inwa
 
 **The third is whether the two entry fees are one quantity read twice.** Mass on the material side and rapidity on the informational side both measure the distance from the boundary, and both cost an infinity to remove. Whether they are the same number in different letters is a question of the programme, not of this audit.
 
-**Checked, on one hundred draws each.** Multiplicative absorption, worst error $3.2\times10^{-15}$; the congruence identity with multiplier $\lvert N(U)\rvert^{2}$, worst error $5.5\times10^{-15}$ and no sign crossing; $N(\tilde\Pi_{\mathrm{id},1+}\tilde\Pi_{\mathrm{id},2})=1$ against $N(\tilde\Pi_{\mathrm{id},1,2})=0$; the on-shell invariant at every rapidity, worst error $9.1\times10^{-13}$; and the identity $1-r'=(1-r)(1-t)/(1+rt)$ to $2.0\times10^{-16}$. The depolarising radius law $r\mapsto(1-p)r$, worst error $1.1\times10^{-16}$; the dephasing channel never increasing the radius, worst increase $0$; and amplitude damping raising it by up to $1.13$, which is the objection of §*What the Reading Adds* in numbers. Above rapidity about nineteen, floating point rounds $\tanh\theta$ to one and a numerical test reports the boundary as reached; the identity is the warrant, not the sample.
+**Checked, on one hundred draws each.** Multiplicative absorption, worst error $3.2\times10^{-15}$; the congruence identity with multiplier $\lvert N(U)\rvert^{2}$, worst error $5.5\times10^{-15}$ and no sign crossing; $N(\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--})=1$ against $N(\tilde\Pi_{\mathrm{id},++})=0,\quad N(\tilde\Pi_{\mathrm{id},--})=0$; the on-shell invariant at every rapidity, worst error $9.1\times10^{-13}$; and the identity $1-r'=(1-r)(1-t)/(1+rt)$ to $2.0\times10^{-16}$. The depolarising radius law $r\mapsto(1-p)r$, worst error $1.1\times10^{-16}$; the dephasing channel never increasing the radius, worst increase $0$; and amplitude damping raising it by up to $1.13$, which is the objection of §*What the Reading Adds* in numbers. Above rapidity about nineteen, floating point rounds $\tanh\theta$ to one and a numerical test reports the boundary as reached; the identity is the warrant, not the sample.
 
 ## The Thermodynamic Reading
 
@@ -763,13 +770,13 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 
 **The fourth.** Multiplication by $i$ reverses the sign of $N$ and exchanges the two inertias. This is $i^{2}=-1$ and the centrality of $i$.
 
-**The fifth.** On the slice the Born weight along a unit axis is linear in the state's vector, $p(\vec u)=\tfrac12\bigl(1+\vec s_\Psi\cdot\vec u\bigr)$. This is $\tilde\Pi_{\mathrm{id},1}(\vec u)=\tfrac12(e_t+i\vec u)$ and one scalar part.
+**The fifth.** On the slice the Born weight along a unit axis is linear in the state's vector, $p(\vec u)=\tfrac12\bigl(1+\vec s_\Psi\cdot\vec u\bigr)$. This is $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+i\vec u)$ and one scalar part.
 
 **The sixth.** The largest bias over the axes is the radius, $b_{\max}=\lvert\vec s_\Psi\rvert$. This is the Cauchy–Schwarz inequality for the real three-vector, and it is what makes the entropy a function of a measured number.
 
 **The seventh.** The null set is closed under multiplication by any element on both sides, so it absorbs. This is multiplicativity read at zero.
 
-**The eighth.** It is not closed under addition: $\tilde\Pi_{\mathrm{id},1}(\vec u)+\tilde\Pi_{\mathrm{id},2}(\vec u)=e_t$ is a sum of two null elements with norm one. So the cone is a multiplicative semigroup and not an ideal, and the word *ideal* applies to it only as a limit.
+**The eighth.** It is not closed under addition: $\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t$ is a sum of two null elements with norm one. So the cone is a multiplicative semigroup and not an ideal, and the word *ideal* applies to it only as a limit.
 
 **The ninth.** No reversible motion follows the thermal path. A congruence with $\lvert N(U)\rvert=1$ preserves $N$, and $N=1/(4\cosh^{2}x)$ varies along the Gibbs path, so the path is not an orbit and thermalisation is necessarily non-invertible.
 
@@ -856,8 +863,8 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | $N(i\tilde Q)=-N(\tilde Q)$ | the switch between the sectors |
 | $\tilde{Ϛ}_\Psi=\tfrac12\bigl(e_t+i\vec s_\Psi\bigr)$ | a state; the Bloch vector $\vec s_\Psi$, $\lvert\vec s_\Psi\rvert\le1$; $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ |
 | $N=\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)=\lambda_+\lambda_-$ | the impurity on the slice |
-| $\lambda_\pm=\tfrac12\bigl(1\pm\lvert\vec s_\Psi\rvert\bigr)$ | the spectrum; also the two weights $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1,2})$ along the state's own axis |
-| $\tilde{Ϛ}_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},1}(\vec u_{\vec s})+\lambda_-\tilde\Pi_{\mathrm{id},2}(\vec u_{\vec s})$ | the state as one axis and two weights |
+| $\lambda_\pm=\tfrac12\bigl(1\pm\lvert\vec s_\Psi\rvert\bigr)$ | the spectrum; also the two weights $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},++}),\quad 2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},--})$ along the state's own axis |
+| $\tilde{Ϛ}_\Psi=\lambda_+\tilde\Pi_{\mathrm{id},++}(\vec u_{\vec s})+\lambda_-\tilde\Pi_{\mathrm{id},--}(\vec u_{\vec s})$ | the state as one axis and two weights |
 | $\tilde{Ϛ}_\Psi-\tilde{Ϛ}_\Psi^{2}=N e_t$ | the defect from idempotency; central, and the product of the eigenvalues |
 | $\mathcal H=\tfrac14\bigl(1+\lvert\vec s_\Psi\rvert^{2}\bigr)$ | the Hermitian form on the slice; twice it is the purity $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi^{2}$ |
 | $S_{\mathrm{lin}}=2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi-\tilde{Ϛ}_\Psi^{2})=2N$ | the linear entropy |
@@ -865,7 +872,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | $\mathcal C=2\sqrt N$ | the concurrence of a reduced state of a pure pair |
 | $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ | the Gibbs state; $N=1/(4\cosh^{2}\beta\lvert\vec h_\Psi\rvert)$ |
 | $N/(\mathrm{Sc}\,\tilde{Ϛ}_\Psi)^{2}$ | the scale-free impurity, valid off the slice |
-| $p(\vec u)=2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1}(\vec u)\bigr)=\tfrac12\bigl(1+\vec s_\Psi\cdot\vec u\bigr)$ | the Born weight of the outcome along the unit axis $\vec u$; one projection of the state's vector |
+| $p(\vec u)=2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},++}(\vec u)\bigr)=\tfrac12\bigl(1+\vec s_\Psi\cdot\vec u\bigr)$ | the Born weight of the outcome along the unit axis $\vec u$; one projection of the state's vector |
 | $b_{\max}=\max_{\vec u}\bigl(2p(\vec u)-1\bigr)=\lvert\vec s_\Psi\rvert$ | the largest bias any axis gives; $S_{\mathrm{lin}}=\tfrac12\bigl(1-b_{\max}^{2}\bigr)$ |
 | $\vec s_\Psi=\sum_i\bigl(2p(\vec u_i)-1\bigr)\vec u_i$ | the reconstruction of the state from three orthogonal axes |
 | $r=\lvert\vec s_\Psi\rvert=\tanh\rho$, $\gamma=\cosh\rho$ | the radius as a speed; $N=1/(4\gamma^{2})$, $S_{\mathrm{lin}}=1/(2\gamma^{2})$ |
@@ -874,7 +881,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | $N\bigl(U\tilde QU^{*}\bigr)=\lvert N(U)\rvert^{2}N(\tilde Q)$ | the sign of $N$ as a congruence invariant; unity when $N(U)=1$ |
 | $N(AB)=0$ for $N(A)=0$ | absorption: the null set is closed under multiplication on both sides |
 | $\lvert N(U)\rvert=1\Rightarrow N\bigl(U\tilde{Ϛ}_\Psi U^{*}\bigr)=N(\tilde{Ϛ}_\Psi)$ | reversible motion preserves $N$; the Gibbs path changes it, so no congruence follows that path |
-| $\tilde\Pi_{\mathrm{id},1}(\vec u)+\tilde\Pi_{\mathrm{id},2}(\vec u)=e_t$ | the null set is not closed under addition; the cone is not an ideal |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t$ | the null set is not closed under addition; the cone is not an ideal |
 | $\mathsf M_2(\tilde Q)=Q_tI_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ | the $2\times2$ image; $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$, stated once in *Matrix Representations Conventions* |
 
 ## Proposed Articles

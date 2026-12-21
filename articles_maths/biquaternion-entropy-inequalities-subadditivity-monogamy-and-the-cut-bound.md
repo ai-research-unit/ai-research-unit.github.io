@@ -96,7 +96,7 @@ which rearranges to $S(ABC)+S(B)\le S(AB)+S(BC)$. The monotonicity of relative e
 
 ### Balanced Two-Term Idempotent
 
-Let $\widetilde\Pi_{\mathrm{bal},3}$ be the pure rank-one Hermitian idempotent whose computational coefficient representative has equal amplitudes on $000$ and $111$. Then $S(ABC)=0$, and each single-factor reduction is $e_t/2$ with $S=\ln2$. Each two-factor reduction has eigenvalues $(1/2,1/2,0,0)$, so $S(AB)=S(BC)=\ln2$. Hence
+Let $\tilde Q_{\mathrm{bal},3}$ be the pure rank-one Hermitian idempotent whose computational coefficient representative has equal amplitudes on $000$ and $111$. Then $S(ABC)=0$, and each single-factor reduction is $e_t/2$ with $S=\ln2$. Each two-factor reduction has eigenvalues $(1/2,1/2,0,0)$, so $S(AB)=S(BC)=\ln2$. Hence
 $$
 I(A:C|B)=\ln2+\ln2-0-\ln2=\ln2\ \text{nats}.
 $$
@@ -104,7 +104,7 @@ Strong subadditivity is strict by exactly one bit, and the deficit is saturated 
 
 ### Three-Term One-Excitation Idempotent
 
-Let $\widetilde\Pi_{\mathrm{exc},3}$ be the pure rank-one Hermitian idempotent whose computational coefficient representative has equal amplitudes on $001$, $010$ and $100$. The single-factor and two-factor reductions have the same entropic spectrum: $\tilde\rho_A$ has eigenvalues $(2/3,1/3)$, so
+Let $\tilde Q_{\mathrm{exc},3}$ be the pure rank-one Hermitian idempotent whose computational coefficient representative has equal amplitudes on $001$, $010$ and $100$. The single-factor and two-factor reductions have the same entropic spectrum: $\tilde\rho_A$ has eigenvalues $(2/3,1/3)$, so
 $$
 S(A)=S(AB)=S(BC)=h_{\mathrm{nat}}(2/3)\approx0.636514\ \text{nats},
 $$

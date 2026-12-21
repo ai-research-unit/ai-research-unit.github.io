@@ -29,7 +29,7 @@ The order follows the dependence. The family letters come first, because the nam
 
 **The letters are actions, not slots.** $L$ names left multiplication and $R$ names right multiplication. The same two letters name the two copies of the algebra in *Matrix Representations Conventions*, §*The 4×4 Regular Representation*, and the convention there holds here: the letter names the action, and a change of frame does not exchange the two actions even where it exchanges the two tensor slots.
 
-**One operator outside the four families carries two glyphs.** The exchange, the involution that fixes $\tilde\Pi_{\mathrm{id},\pm}$ and swaps $\vec\Pi_{\mathrm{nil},\pm}$, is written $S$ in *Operators Acting on One Side* and $\mathsf P$ in *Matrix Representations Conventions* and in the three matrix operator articles. The two glyphs name the same operator: $S$ where it is read as an operator of the carrier, $\mathsf P$ where it is read as a matrix. A sentence that meets both writes $S=\mathsf P$ and moves on.
+**One operator outside the four families carries two glyphs.** The exchange, the involution that fixes $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ and swaps $\vec\Pi_{\mathrm{nil},+-},\quad \vec\Pi_{\mathrm{nil},-+}$, is written $S$ in *Operators Acting on One Side* and $\mathsf P$ in *Matrix Representations Conventions* and in the three matrix operator articles. The two glyphs name the same operator: $S$ where it is read as an operator of the carrier, $\mathsf P$ where it is read as a matrix. A sentence that meets both writes $S=\mathsf P$ and moves on.
 
 **No fifth letter is implied.** An involution, a change of frame and a derivation also occur in the operator articles, and each carries the letter that its own article gives it. The four marks are the vocabulary of the four families assembled from the multiplication; they do not assert that every operator belongs to one of the four.
 
@@ -140,7 +140,7 @@ The matrix of an operator $F$ in a basis $\mathcal{B}$ is written $[F]_{\mathcal
 
 ### The Change $C_{\Pi}$
 
-The change from the Peirce frame to the coefficient frame is written $C_{\Pi}$. Its columns are the four Peirce elements read in coefficient coordinates; it carries a coordinate column from the Peirce frame to the coefficient frame, and its inverse carries the other way. A display that uses the change writes it with its inverse, $C_{\Pi}[\cdot]C_{\Pi}^{-1}$ or $C_{\Pi}^{-1}[\cdot]C_{\Pi}$, and the side of the inverse is the side of the frame being left. The subscript $\Pi_{\mathrm{id}}$ records the Peirce frame and is not an index.
+The change from the Peirce frame to the coefficient frame is written $C_{\Pi}$. Its columns are the four Peirce elements read in coefficient coordinates; it carries a coordinate column from the Peirce frame to the coefficient frame, and its inverse carries the other way. A display that uses the change writes it with its inverse, $C_{\Pi}[\cdot]C_{\Pi}^{-1}$ or $C_{\Pi}^{-1}[\cdot]C_{\Pi}$, and the side of the inverse is the side of the frame being left. The subscript $Q_{\mathrm{id}}$ records the Peirce frame and is not an index.
 
 **Every display declares its frame.** The coefficient basis and the Peirce frame are both used in the operator articles, and no display inherits a frame from another display or from another article. An entry is read only with the frame that produced it.
 
@@ -172,7 +172,7 @@ In every stratum name and slug the Regular word comes first and the Radial word 
 
 The first bit records the norm $N$ of *Product and Form Conventions* and the second the square $B^2$ of the vector part, each bit being $1$ when the quantity is non-zero and $0$ when it vanishes. The label is read from left to right in that order.
 
-**The potency names.** Each stratum has a second name, the one that records what its elements are as powers: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent (the elements $\alpha\tilde\Pi_{\mathrm{id}}$, $\alpha=2Q_t$), $\Sigma_{10}$ scaled unipotent (the elements $Q_tu$), and $\Sigma_{00}$ nilpotent. The definitions are in *The Potencies of the Four Strata*, and the conventions of the two scaled glyphs in *Special Element and Peirce Conventions*, §*The Potent Tag*.
+**The potency class of each stratum.** Each stratum has a second name, the tag of its class: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent (the elements $\alpha\tilde Q_{\mathrm{id}}$, $\alpha=2Q_t$), $\Sigma_{10}$ scaled unipotent (the elements $Q_tu$), and $\Sigma_{00}$ nilpotent. These are the four class potencies; the exact tags $\mathrm{id}$ and $\mathrm{uni}$ sit at $\alpha=1$ inside the two scaled classes, and there is no scaled-nilpotent tag. The definitions are in *The Potencies of the Four Strata*, and the conventions of the glyphs and the optional tag in *Special Element and Peirce Conventions*, §*Element Potencies*. The scalar $\alpha$ is the coefficient and $\alpha^{-1}$ the rescaling scalar, not the potency.
 
 **The label is not an algebra.** No arithmetic is done on the two bits: $\Sigma_{11}$ is not the sum of $\Sigma_{10}$ and $\Sigma_{01}$, and the subscripts are not exponents. A stratum is a name for a domain on which an operator is read, and it is not an index of the operator.
 
@@ -240,7 +240,7 @@ Four families, $L$, $R$, $LR$ and $\Theta$: left multiplication, right multiplic
 | $C_{\Pi}$ | The change from the Peirce frame to the coefficient frame |
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | The units of the algebra; $e_t$ is its identity |
 | $E_{ij}$, $\mathrm{I}_4$, $\mathrm{I}_2$ | The matrix units and the two identities |
-| $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ | The four strata, norm bit first; the potency names apotent, scaled unipotent, scaled idempotent and nilpotent in that order |
+| $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ | The four strata, norm bit first; the potency class tags apotent, scaled unipotent, scaled idempotent and nilpotent in that order |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | The two halves, fixed and anti-fixed under the star |
 | $\operatorname{rank}$, $\ell$, $\dim_{\mathbb{C}}$, $\dim_{\mathbb{R}}$ | Rank, length and dimension with its field |
 | $\{\lambda\,\mathrm{I}_4:\lambda\geq0\}$ | The closed ray of the identity |

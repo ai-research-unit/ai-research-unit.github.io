@@ -56,12 +56,16 @@ $$
 The spectral idempotents are the Lagrange idempotents and are unique:
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec Z}{2}=\frac{\tilde Q-\eta_\mp e_t}{\eta_{\pm}-\eta_\mp},\qquad
-\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm},\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,\qquad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
-\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},+}+\eta_{-}\tilde\Pi_{\mathrm{id},-}.
+\tilde\Pi_{\mathrm{id},++}=\frac{e_t+\vec Z}{2}=\frac{\tilde Q-\eta_- e_t}{\eta_{+}-\eta_-},\qquad
+\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,\qquad \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,\qquad
+\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},++}+\eta_{-}\tilde\Pi_{\mathrm{id},--}.
+,\qquad 
+\tilde\Pi_{\mathrm{id},--}=\frac{e_t-\vec Z}{2}=\frac{\tilde Q-\eta_+ e_t}{\eta_{-}-\eta_+},\qquad
+\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--},\qquad \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0,\qquad \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,\qquad
+\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},++}+\eta_{-}\tilde\Pi_{\mathrm{id},--}.
 $$
 
-The eigenspaces of $L_{\tilde Q}$ are the right ideals $\ker(L_{\tilde Q}-\eta_{\pm})=\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}$, of complex dimension two, and an eigenbasis is one vector in each corner, in which both actions are diagonal: $L_{\tilde Q}=\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$ and $R_{\tilde Q}=\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$. The pair of nilpotents is fixed only up to a reciprocal rescaling $(\mu\vec\Pi_{\mathrm{nil},+},\mu^{-1}\vec\Pi_{\mathrm{nil},-})$.
+The eigenspaces of $L_{\tilde Q}$ are the right ideals $\ker(L_{\tilde Q}-\eta_{+})=\tilde\Pi_{\mathrm{id},++}\mathbb{B},\quad \ker(L_{\tilde Q}-\eta_{-})=\tilde\Pi_{\mathrm{id},--}\mathbb{B}$, of complex dimension two, and an eigenbasis is one vector in each corner, in which both actions are diagonal: $L_{\tilde Q}=\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$ and $R_{\tilde Q}=\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$. The pair of nilpotents is fixed only up to a reciprocal rescaling $(\mu\vec\Pi_{\mathrm{nil},+-},\mu^{-1}\vec\Pi_{\mathrm{nil},-+})$.
 
 The basis is attached to the direction, not to the element: for $\tilde Q'=a\tilde Q+be_t$ one has $\vec Z'=\vec Z$, $\mathcal{B}(\tilde Q')=\mathcal{B}(\tilde Q)$, $\eta_{\pm}'=a\eta_{\pm}+b$ — the element projects to $[\vec Q]$, and on the fibre $\{a\tilde Q+be_t\}$ the basis is constant while the spectrum is affine. Only the pencil $\operatorname{span}\{e_t,\tilde Q\}$ is diagonalised by that basis.
 
@@ -72,7 +76,7 @@ The centraliser — the elements commuting with $\tilde Q$ — has three cases: 
 Every element splits uniquely as a semisimple part plus a commuting nilpotent part, both polynomials in the element:
 
 $$
-\tilde Q=\tilde Q_s+\vec\Pi_{\mathrm{nil}},\qquad \tilde Q_s\vec\Pi_{\mathrm{nil}}=\vec\Pi_{\mathrm{nil}}\tilde Q_s,\qquad \tilde Q_s,\vec\Pi_{\mathrm{nil}}\in\mathbb{C}[\tilde Q],
+\tilde Q=\tilde Q_s+\vec Q_{\mathrm{nil}},\qquad \tilde Q_s\vec Q_{\mathrm{nil}}=\vec Q_{\mathrm{nil}}\tilde Q_s,\qquad \tilde Q_s,\vec Q_{\mathrm{nil}}\in\mathbb{C}[\tilde Q],
 $$
 
 and the four spectral types are the four positions of the pair.
@@ -149,6 +153,6 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this section is its instance in the present article and cites it rather than re-deriving it.

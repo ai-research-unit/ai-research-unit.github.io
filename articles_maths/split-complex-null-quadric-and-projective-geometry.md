@@ -26,12 +26,12 @@ The form is **indefinite** and **split**: its discriminant is $\operatorname{dis
 **Theorem.** The isotropic cone is the union of the two **null lines**
 
 $$
-\boxed{\; \mathcal{N}=\{q=q'\}\cup\{q=-q'\}=\mathbb{R}(1+j)\ \cup\ \mathbb{R}(1-j)=\mathbb{R}\Pi_+\ \cup\ \mathbb{R}\Pi_- \;},
+\boxed{\; \mathcal{N}=\{q=q'\}\cup\{q=-q'\}=\mathbb{R}(1+j)\ \cup\ \mathbb{R}(1-j)=\mathbb{R}\Pi_{\mathrm{id},++}\ \cup\ \mathbb{R}\Pi_{\mathrm{id},--} \;},
 $$
 
 each a maximal totally isotropic subspace of $(\mathbb{C}_{\mathrm{spl}},N)$; the two lines are the eigenspaces of the conjugation and are interchanged by it. There are no other isotropic vectors.
 
-**Proof.** $\langle Q\rangle_{*}=q^2-q'{}^2=(q-q')(q+q')$, so $\langle Q\rangle_{*}=0$ iff $q=q'$ or $q=-q'$, which are the two lines displayed. On either line the restricted form vanishes identically, so each is totally isotropic; a two-dimensional space of inertia $(1,1)$ has totally isotropic subspaces only of dimension $1$, so each is maximal. The idempotents $\Pi_\pm=\tfrac12(1\pm j)$ span the two lines, and $\bar \Pi_+ = \Pi_-$.
+**Proof.** $\langle Q\rangle_{*}=q^2-q'{}^2=(q-q')(q+q')$, so $\langle Q\rangle_{*}=0$ iff $q=q'$ or $q=-q'$, which are the two lines displayed. On either line the restricted form vanishes identically, so each is totally isotropic; a two-dimensional space of inertia $(1,1)$ has totally isotropic subspaces only of dimension $1$, so each is maximal. The idempotents $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ span the two lines, and $\bar \Pi_{\mathrm{id},++} = \Pi_{\mathrm{id},--}$.
 
 So the null cone is a **degenerate quadric**: two lines meeting at the apex, rather than the nonsingular cone of a definite form. It contains the zero divisors of the algebra together with $0$, and the two lines are exactly the two isotropic directions of the Lorentzian plane.
 
@@ -48,7 +48,7 @@ with a point written $[q:q']$ for the line spanned by $q+j q'$; the affine coord
 **Theorem (the projective null quadric).** The projectivised isotropic cone is the two-point set
 
 $$
-\boxed{\; Q^0=\mathbb{P}(\mathcal{N})=\{[1:1],\ [1:-1]\}=\{[\mathbb{R}\Pi_+],\ [\mathbb{R}\Pi_-]\}\cong 2\ \text{points} \;},
+\boxed{\; Q^0=\mathbb{P}(\mathcal{N})=\{[1:1],\ [1:-1]\}=\{[\mathbb{R}\Pi_{\mathrm{id},++}],\ [\mathbb{R}\Pi_{\mathrm{id},--}]\}\cong 2\ \text{points} \;},
 $$
 
 the **two points at infinity** of the hyperbolic plane; in the affine coordinate they are $t=+1$ and $t=-1$.
@@ -135,7 +135,7 @@ The hyperbolic one-parameter group $\{\exp(js)\}$ acts on the projective line by
 | $B(Q,B) = q b - q' b'$ | Polar form, Lorentzian inner product |
 | $\mathbf{G} = \operatorname{diag}(1,-1)$ | Gram matrix of $\langle\cdot,\cdot\rangle_{*}$ |
 | $\mathcal{N}$ | Isotropic cone; the two null lines $q = \pm q'$ |
-| $\Pi_\pm = \tfrac12(1\pm j)$ | Idempotents, spanning the null lines |
+| $\Pi_{\mathrm{id},++} = \tfrac12(1+j),\quad \Pi_{\mathrm{id},--} = \tfrac12(1-j)$ | Idempotents, spanning the null lines |
 | $\mathbb{P}(\mathbb{C}_{\mathrm{spl}})\cong\mathbb{RP}^1$ | Real projective line; $[q:q']$, affine coordinate $t = q'/q$ |
 | $Q^0 = \{[1:1],[1:-1]\}$ | Projective null quadric; the two points at infinity |
 | $t = \pm1$ | The two isotropic points in the affine coordinate |

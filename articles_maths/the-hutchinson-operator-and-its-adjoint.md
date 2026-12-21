@@ -107,10 +107,10 @@ which is $\frac16$ for $n=0$, $\frac1{18}$ for $n=1$ and $\frac1{54}$ for $n=2$,
 
 ## The Duality and Its Consequences
 
-**Theorem (the address map).** Let $\Sigma = \{1,\dots,N\}^{\mathbb{N}}$ be the full shift of *Symbolic Dynamics*, with the Bernoulli measure $\mathbf{p}$ of the weights, and let $\Pi(\omega) = \lim_{n\to\infty} f_{\omega_1}\circ\cdots\circ f_{\omega_n}(x_0)$ be the address map, well defined on the whole of $\Sigma$ and continuous. Then $\Pi$ is onto $K$, it is injective at the points with a unique address, the ambiguity being confined to the overlaps $f_i(K)\cap f_j(K)$, and
+**Theorem (the address map).** Let $\Sigma = \{1,\dots,N\}^{\mathbb{N}}$ be the full shift of *Symbolic Dynamics*, with the Bernoulli measure $\mathbf{p}$ of the weights, and let $\varphi(\omega) = \lim_{n\to\infty} f_{\omega_1}\circ\cdots\circ f_{\omega_n}(x_0)$ be the address map, well defined on the whole of $\Sigma$ and continuous. Then $\varphi$ is onto $K$, it is injective at the points with a unique address, the ambiguity being confined to the overlaps $f_i(K)\cap f_j(K)$, and
 
 $$
-\mu = \Pi_\# \mathbf{p} .
+\mu = \varphi_\# \mathbf{p} .
 $$
 
 **Proof sketch.** The compositions $f_{\omega_1}\circ\cdots\circ f_{\omega_n}$ are contractions of ratio $r^n$, so the sets $f_{\omega_1}\circ\cdots\circ f_{\omega_n}(X)$ are nested and have diameter at most $r^n\operatorname{diam}X$; their intersection is a single point, which does not depend on $x_0$, so the limit exists and the convergence is uniform in $\omega$. The surjectivity is the definition of the attractor as the closure of the set of the fixed points of the finite compositions, and the continuity is the uniform contraction; the identity of the measures is the invariance of $\mathbf p$ under the shift and the fixed-point property of $\mu$. These are the coding statements of the lead article and of *Symbolic Dynamics*; they are recorded here because they identify the measure fixed point with the pushforward of the Bernoulli measure, which is the operator content of the duality.
@@ -127,7 +127,7 @@ the ratio of the entropy of the weights to the Lyapunov exponent of the system, 
 
 ## Summary
 
-The Hutchinson operator of an iterated function system is the map $F(A) = \bigcup_i f_i(A)$ on the nonempty compact subsets with the Hausdorff metric; it is a contraction of ratio $r = \max r_i$ on a complete space, and its unique fixed point is the attractor, the fixed-point equation $K = \bigcup_i f_i(K)$ being the self-similarity. The operator is nonlinear but union-additive and monotone, and the collage theorem measures the distance to the attractor by the invariance defect. The adjoint of the transfer operator $T\digamma_{\mathrm{map}} = \sum p_i \digamma_{\mathrm{map}}\circ f_i$ is the pushforward $L\mu = \sum p_i (f_i)_\#\mu$, a contraction of ratio $r$ in the Wasserstein metric whose unique fixed point is the self-similar measure, supported on the attractor; the attractor and the measure are the two faces of the same operator system, linked by the support map and by the address map $\mu = \Pi_\#\mathbf p$. The dimension of the self-similar measure is the ratio of the entropy to the Lyapunov exponent, equal to the similarity dimension for the natural weights. The iteration systems, the attractor and the similarity dimension are those of *Fractal Geometry*, the self-similar measure and the spectrum are those of *Fractal Analysis*, the Hausdorff and Wasserstein metrics are those of *Metric Geometry* and *Measure Theory and Integration*, and the symmetric case is treated in the two articles on the involution. No physics is invoked.
+The Hutchinson operator of an iterated function system is the map $F(A) = \bigcup_i f_i(A)$ on the nonempty compact subsets with the Hausdorff metric; it is a contraction of ratio $r = \max r_i$ on a complete space, and its unique fixed point is the attractor, the fixed-point equation $K = \bigcup_i f_i(K)$ being the self-similarity. The operator is nonlinear but union-additive and monotone, and the collage theorem measures the distance to the attractor by the invariance defect. The adjoint of the transfer operator $T\digamma_{\mathrm{map}} = \sum p_i \digamma_{\mathrm{map}}\circ f_i$ is the pushforward $L\mu = \sum p_i (f_i)_\#\mu$, a contraction of ratio $r$ in the Wasserstein metric whose unique fixed point is the self-similar measure, supported on the attractor; the attractor and the measure are the two faces of the same operator system, linked by the support map and by the address map $\mu = \varphi_\#\mathbf p$. The dimension of the self-similar measure is the ratio of the entropy to the Lyapunov exponent, equal to the similarity dimension for the natural weights. The iteration systems, the attractor and the similarity dimension are those of *Fractal Geometry*, the self-similar measure and the spectrum are those of *Fractal Analysis*, the Hausdorff and Wasserstein metrics are those of *Metric Geometry* and *Measure Theory and Integration*, and the symmetric case is treated in the two articles on the involution. No physics is invoked.
 
 ## Summary of Notation
 
@@ -140,7 +140,7 @@ The Hutchinson operator of an iterated function system is the map $F(A) = \bigcu
 | $p_i$, $\mu$ | Weights with $\sum p_i=1$; self-similar measure, the fixed point of $L$ |
 | $T$, $L=T^*$ | Transfer operator on the functions; its adjoint on the measures |
 | $W_1$ | Wasserstein metric, in which $L$ is a contraction of ratio $r$ |
-| $\Pi$, $\Sigma$, $\mathbf p$ | Address map; shift space; Bernoulli measure, with $\mu=\Pi_\#\mathbf p$ |
+| $\varphi$, $\Sigma$, $\mathbf p$ | Address map; shift space; Bernoulli measure, with $\mu=\varphi_\#\mathbf p$ |
 | $C_n$ | Level-$n$ approximation of the middle-thirds Cantor set |
 | $\operatorname{supp}\mu = K$ | The support of the self-similar measure is the attractor |
 

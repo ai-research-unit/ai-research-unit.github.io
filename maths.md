@@ -7042,7 +7042,7 @@
 <!-- the four general products on the coordinates, the forms they carry and the algebraic norms they define; the relations and the comparison between them. -->
 
 <a href="articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a>
-<!-- The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}+i\vec u_{\mathrm r}(q_{\mathrm{vect}}+iq'_{\mathrm{vect}})$ is declared non-negative when all four of its coordinates are non-negative, and the set of the non-negative elements is the coordinatewise cone -->
+<!-- The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_t+iq'_t+\vec u_{\mathrm r}(q_r+iq'_r)$ is declared non-negative when all four of its coordinates are non-negative, and the set of the non-negative elements is the coordinatewise cone -->
 
 #### The Products and the Classes
 
@@ -7203,7 +7203,7 @@
 <!-- This article computes the polar decomposition of eight reduced biquaternions, one after another. It is the computational companion of *Polar Decomposition of Reduced Biquaternions*. The decomposition, its existence and uniqueness in the principal diamond, and the two factors are established there and in *Reduced Biquaternion Elementary Functions*; the proofs are not repeated. -->
 
 <a href="articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Relations between Polar Decomposition and Eigenbasis of a Reduced Biquaternion</a>
-<!-- A reduced biquaternion carries two decompositions of the same element. The eigenvalue decomposition of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ as -->
+<!-- A reduced biquaternion carries two decompositions of the same element. The eigenvalue decomposition of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_t+Q_r\vec u_{\mathrm r}$ as -->
 
 <a href="articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions</a>
 <!-- the eight reduced biquaternions of the polar worked examples read in the eigenbasis $(\Pi_+,\Pi_-)$: the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, the basis matrices $[L_1]$, $[L_{\vec u_{\mathrm r}}]$, $[L_i]$, $[L_{i\vec u_{\mathrm r}}]$, $[L_{\Pi_\pm}]$, the two spinors $\xi_+=A_1\Pi_+$ and $\xi_-=A_2\Pi_-$, and the diagonal matrix $\operatorname{diag}(C_+,C_-)$ in each case -->
@@ -7644,7 +7644,7 @@
 
 #### The Four Strata of Regularity and Radiality
 <a href="articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>
-<!-- The two quadratic conditions $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, the null and non-radial cones, the partition into the four strata, the geometry of the arrangement, and the relation to potency. -->
+<!-- The two quadratic conditions $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, the null and non-radial cones, the partition into the four strata, and the geometry of the arrangement. -->
 
 <a href="articles_maths/the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>
 <!-- Potency in general: the shapes, the idempotents, the nilpotents, the unipotents, their scaled versions and the apotent elements, and the proof of the potency of each of the four strata. -->
@@ -7751,18 +7751,6 @@
 
 #### Algebra with the N Norm
 
-<a href="articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html">Regularity and Non-Regularity in the Biquaternion Algebra</a>
-<!-- The biquaternion algebra carries one multiplicative norm, the quaternionic norm, the diagonal of the general quaternionic bilinear form. It alone decides invertibility. This article defines it, proves its multiplicative law, and separates the elements of $\mathbb{B}$ into the two cases of its value: the invertible case of non-zero norm, whose elements are the invertibles of the algebra and form a group, and the non-invertible case of zero norm, the null cone. This article is the study of this one norm and of its two cases. -->
-
-<a href="articles_maths/zero-divisors-in-the-algebraic-structures-over-the-biquaternion-c-space.html">Zero Divisors in the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</a>
-<!-- Let $\star$ be a product on the biquaternion algebra $\mathbb{B}$. A nonzero $\tilde Q_2\in\mathbb{B}$ is a zero divisor of $\star$ when it kills a nonzero partner: when $\tilde Q_2\star\tilde Q_1=0$ or $\tilde Q_1\star\tilde Q_2=0$ for some nonzero $\tilde Q_1$. The first case makes it a left zero divisor, the second a right zero divisor, and an element of both kinds a two-sided zero divisor. -->
-
-<a href="articles_maths/the-regular-stratum.html">The Regular stratum</a>
-<!-- the non-zero half of the norm partition: the group of invertibles $\mathbb{B}^{\times}=\{N\neq0\}$, open and dense of real dimension eight, the matrix model $GL_2(\mathbb{C})$, the determinant sequence and the norm-one group $SL_2(\mathbb{C})$, the polar retraction onto $\mathrm{U}(2)$, and the two spectral cells inside the sector -->
-
-<a href="articles_maths/the-non-regular-stratum.html">The Non-Regular stratum</a>
-<!-- the zero half of the norm partition: the null cone $\mathcal{N}=\{N=0\}$, real dimension six and real codimension two, the origin, the pure nilpotents and the non-pure idempotent multiples, the link $S^2\times S^3$, the rank-one matrix model, the degenerate polar decomposition, and the coincidence of the algebraic and spectral splits on the cone -->
-
 <a href="articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>
 <!-- The names. The article works on $\Sigma_{11}\cup\Sigma_{10}$, the apotent and the scaled unipotent stratums, the two on which the element is invertible. The general polar decomposition writes every biquaternion as a Hermitian positive factor times a partial isometry, and it is the subject of *The Polar Decomposition of a Biquaternion*: -->
 
@@ -7786,32 +7774,6 @@
 
 <a href="articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html">The Polar Decomposition of a Non-Regular Biquaternion</a>
 <!-- the polar decomposition on the null cone $N(\tilde Q)=0$, where the modulus vanishes and the modulus–unit form and the four-factor word do not exist: the surviving two-factor decomposition $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H$ Hermitian positive semidefinite of rank at most one and $\tilde Q_0$ a partial isometry; the closed formulas $\tilde Q_H=a e_t+i\vec W/(2a)$, $\tilde Q_H^{+}=\tilde Q_H/(4a^{2})$ and $\tilde Q_0=\tilde Q_H\tilde Q/(4a^{2})$ with $a=\sqrt{\langle\tilde Q\rangle_{*}/2}$ and $\lvert\vec W\rvert=2a^{2}$; the two strata $\Sigma_{01}$ and $\Sigma_{00}$, the latter split into the origin and the nilpotents; and the four worked examples. -->
-
-#### The Spectral Strata and the N Norm
-
-<a href="articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata</a>
-<!-- The biquaternion algebra carries many quadratic conditions on one element; this article compares two of them. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, is multiplicative; it vanishes exactly on the non-invertibles, and its zero locus is the null cone $\mathcal{N}$. The square of the vector part $B^2$ carries no scalar term and is not multiplicative; it vanishes exactly when the two eigenvalues of $\tilde Q$ coincide, and its zero locus is the non-radial cone $\mathcal S$. -->
-
-<a href="articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
-<!-- This is stratum $11$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
-
-<a href="articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
-<!-- This is stratum $10$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
-
-<a href="articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
-<!-- This is stratum $01$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; Radial means $B^2\neq0$. -->
-
-<a href="articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
-<!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the non-radial cone $\mathcal S$. -->
-
-<a href="articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>
-<!-- Two element classes produce the zero divisors of the biquaternion algebra: the non-trivial idempotents and the non-zero nilpotents. They look unrelated, one satisfying $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and the other $\tilde\Pi_{\mathrm{nil}}^2=0$. This article shows that they are the two strata of one cone and that they are separated by one spectral condition. -->
-
-<a href="articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum</a>
-<!-- The unipotent elements of the biquaternion algebra are the elements $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$; the element is non-trivial when $\vec\Pi_{\mathrm{nil}}\neq0$. They are units of norm one, their spectrum is the double eigenvalue $1$, and the non-trivial ones have minimal polynomial $(X-1)^2$. The product of two non-trivial unipotents is again a unit of norm one, but it is not usually unipotent. This article computes its spectrum and shows that one complex number decides it. -->
-
-<a href="articles_maths/potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata</a>
-<!-- Every element of the biquaternion algebra is exactly one of four things. It is apotent, or a non-zero multiple of a non-trivial idempotent, or a non-zero multiple of a unipotent, or it is square-zero — nilpotent, the origin included. The four classes are disjoint, and their union is the algebra. -->
 
 #### Algebra with the K Norm
 

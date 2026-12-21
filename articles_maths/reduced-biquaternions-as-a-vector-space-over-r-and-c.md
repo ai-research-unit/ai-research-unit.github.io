@@ -4,9 +4,9 @@
 
 This article reads the reduced biquaternion space with its two scalar systems. Over the complex numbers it is a **two-dimensional** vector space on the basis $1,\vec u_{\mathrm r}$, and an element is a pair of complex coordinates; over the real numbers it is a **four-dimensional** space on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and an element is a quadruple of real coordinates. The two readings are the same set, and the passage from one to the other is the **change of scalars**: the complex reading is the real reading together with a distinguished real-linear operator $J$, the multiplication by the central imaginary $i$, of square $-\mathrm{id}$, and the real space is the realification of the complex one.
 
-The article keeps the space and drops the product. Addition, the two scalar actions, the coordinate systems and the linear or antilinear character of the conjugations are what it fixes; the product is *Introduction to the Algebra of the Reduced Biquaternions*, and the four general products and the forms they carry are *The Four Products, Their Forms and Their Algebraic Norms*. The glyphs and the element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ are those of *Algebra and Element Conventions*, §*The Elements and their Coefficients*, and of *Reduced Biquaternion Space*, above this article in this category.
+The article keeps the space and drops the product. Addition, the two scalar actions, the coordinate systems and the linear or antilinear character of the conjugations are what it fixes; the product is *Introduction to the Algebra of the Reduced Biquaternions*, and the four general products and the forms they carry are *The Four Products, Their Forms and Their Algebraic Norms*. The glyphs and the element $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ are those of *Algebra and Element Conventions*, §*The Elements and their Coefficients*, and of *Reduced Biquaternion Space*, above this article in this category.
 
-**The results.** Over $\mathbb{C}$ the space has dimension two on the basis $1,\vec u_{\mathrm r}$, with the scalar action $\lambda(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\lambda Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\lambda Q_{\mathrm{vect}}$; the two coordinates $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$ are the **scalar part** and the **axis part**, the coefficients of $1$ and of $i\vec u_{\mathrm r}$. Over $\mathbb{R}$ the space has dimension four on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and the multiplication by $i$ is a real-linear operator $J$ with $J^{2}=-\mathrm{id}$ whose existence is what makes the complex reading possible. The realification multiplies the dimension by two, and the restriction of scalars halves it; the real reading carries two commuting square roots of $-\mathrm{id}$ behaving as diagonalisable-simultaneously operators only through the idempotent basis, and it carries the hyperbolic involution of the multiplication by $i\vec u_{\mathrm r}$. Of the four conjugations, the **tessarine sign** is complex-linear and the **bar**, the **star** and the **flat** are complex-antilinear; this is the clause that separates the first slot of the four products from the second.
+**The results.** Over $\mathbb{C}$ the space has dimension two on the basis $1,\vec u_{\mathrm r}$, with the scalar action $\lambda(Q_t + Q_r\vec u_{\mathrm r}) = \lambda Q_t + \vec u_{\mathrm r}\lambda Q_r$; the two coordinates $Q_t$ and $Q_r$ are the **scalar part** and the **axis part**, the coefficients of $1$ and of $i\vec u_{\mathrm r}$. Over $\mathbb{R}$ the space has dimension four on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and the multiplication by $i$ is a real-linear operator $J$ with $J^{2}=-\mathrm{id}$ whose existence is what makes the complex reading possible. The realification multiplies the dimension by two, and the restriction of scalars halves it; the real reading carries two commuting square roots of $-\mathrm{id}$ behaving as diagonalisable-simultaneously operators only through the idempotent basis, and it carries the hyperbolic involution of the multiplication by $i\vec u_{\mathrm r}$. Of the four conjugations, the **tessarine sign** is complex-linear and the **bar**, the **star** and the **flat** are complex-antilinear; this is the clause that separates the first slot of the four products from the second.
 
 ## The Complex Vector Space
 
@@ -16,33 +16,33 @@ The article keeps the space and drops the product. Addition, the two scalar acti
 
 **Definition.** The reduced biquaternion space, read over the complex scalars, is the set
 $$
-\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}=\{\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}:Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}\},
+\mathbb{B}_{\mathrm{red}} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{C} = \{\breve Q = Q_t + Q_r\vec u_{\mathrm r}: Q_t, Q_r \in \mathbb{C}\}, 
 $$
 with the addition of the algebra and the scalar action
 $$
-\lambda(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\lambda Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\lambda Q_{\mathrm{vect}},\qquad\lambda\in\mathbb{C}.
+\lambda(Q_t + Q_r\vec u_{\mathrm r}) = \lambda Q_t + \vec u_{\mathrm r}\lambda Q_r,  \qquad \lambda \in \mathbb{C}.
 $$
 
 The space is **two-dimensional** over $\mathbb{C}$: the basis $\{1,i\vec u_{\mathrm r}\}$ is complex-linearly independent, and every element is a unique complex combination of its two members. The scalar action is the multiplication by the central imaginary $i$ extended by $\mathbb{C}$-linearity, and it is compatible with the product of the algebra, which is $\mathbb{C}$-bilinear.
 
-**Proposition (the complex coordinates).** Every element has a unique expression $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$; the pair $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ is the **complex coordinate pair**, $Q_{\mathrm{sc}}$ is the **$\mathbb{C}$ scalar part** and $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the **axis part**; the algebra carries the one declared vector axis $\vec u_{\mathrm r}$, not the full three-direction vector sector.
+**Proposition (the complex coordinates).** Every element has a unique expression $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$; the pair $(Q_t, Q_r)$ is the **complex coordinate pair**, $Q_t$ is the **$\mathbb{C}$ scalar part** and $Q_r\vec u_{\mathrm r}$ the **axis part**; the algebra carries the one declared vector axis $\vec u_{\mathrm r}$, not the full three-direction vector sector.
 
-*Proof.* Uniqueness is the linear independence of $1$ and $i\vec u_{\mathrm r}$ over $\mathbb{C}$: if $Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}=0$ then, applying the tessarine sign of *The Two Involutions and the Group of Involutions*, $Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}=0$, and adding the two gives $2Q_{\mathrm{sc}}=0$ and subtracting them gives $2i\vec u_{\mathrm r}Q_{\mathrm{vect}}=0$, so $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=0$. Existence is the definition of the space, and the naming of the two coordinates is that of *Algebra and Element Conventions*.
+*Proof.* Uniqueness is the linear independence of $1$ and $i\vec u_{\mathrm r}$ over $\mathbb{C}$: if $Q_t + Q_r\vec u_{\mathrm r} = 0$ then, applying the tessarine sign of *The Two Involutions and the Group of Involutions*, $Q_t - Q_r\vec u_{\mathrm r} = 0$, and adding the two gives $2Q_t = 0$ and subtracting them gives $2Q_r\vec u_{\mathrm r} = 0$, so $Q_t = Q_r = 0$. Existence is the definition of the space, and the naming of the two coordinates is that of *Algebra and Element Conventions*.
 
 ### The Idempotent Reading
 
 **The same complex space is the direct sum of its two idempotent lines, and the idempotent coordinates are a second complex coordinate system on it.**
 
-Because $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$ and $\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-}=i\vec u_{\mathrm r}$ (*Reduced Biquaternion Space*), the basis $\{1,i\vec u_{\mathrm r}\}$ and the basis $\{\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$ of the complex space are related by the invertible complex-linear change
+Because $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$ and $\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--}=i\vec u_{\mathrm r}$ (*Reduced Biquaternion Space*), the basis $\{1,i\vec u_{\mathrm r}\}$ and the basis $\{\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\}$ of the complex space are related by the invertible complex-linear change
 $$
-1=\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-},\qquad i\vec u_{\mathrm r}=\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-},\qquad
-\Pi_{\mathrm{id},+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id},-}=\tfrac12(1-i\vec u_{\mathrm r}).
+1=\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--},\qquad i\vec u_{\mathrm r}=\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--},\qquad
+\Pi_{\mathrm{id},++}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id},--}=\tfrac12(1-i\vec u_{\mathrm r}).
 $$
-In the idempotent basis the element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ is
+In the idempotent basis the element $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ is
 $$
-\boxed{\; \breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-},\qquad Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\qquad Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}} \;},
+\boxed{ \; \breve Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--},  \qquad Q_+ = Q_t - iQ_r,  \qquad Q_- = Q_t + iQ_r \; }, 
 $$
-and the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is the **idempotent coordinate pair**. Both pairs are complex coordinate systems on the same two-dimensional complex space; they are exchanged by the invertible matrix $\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$, and the choice between them is a choice of basis and not of structure. The two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ are complex lines of complex dimension one and real dimension two; they are the components of the direct product $\mathbb{C}\oplus\mathbb{C}$ of *Reduced Biquaternion Space*.
+and the pair $(Q_+,Q_-)$ is the **idempotent coordinate pair**. Both pairs are complex coordinate systems on the same two-dimensional complex space; they are exchanged by the invertible matrix $\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$, and the choice between them is a choice of basis and not of structure. The two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$ are complex lines of complex dimension one and real dimension two; they are the components of the direct product $\mathbb{C}\oplus\mathbb{C}$ of *Reduced Biquaternion Space*.
 
 ## The Real Vector Space
 
@@ -52,17 +52,17 @@ and the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is the **idempotent coordin
 
 **Definition.** The reduced biquaternion space, read over the real scalars, is the set
 $$
-\mathbb{B}_{\mathrm{red}}=\{q_{\mathrm{sc}}+q'_{\mathrm{sc}}i+q_{\mathrm{vect}}i\vec u_{\mathrm r}+q'_{\mathrm{vect}}(-\vec u_{\mathrm r}):q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}}\in\mathbb{R}\},
+\mathbb{B}_{\mathrm{red}} = \{q_t - q_r(-\vec u_{\mathrm r}) + iq'_t + iq'_r\vec u_{\mathrm r}: q_t, q'_t, q_r, q'_r \in \mathbb{R}\}, 
 $$
-with the addition of the algebra and the scalar action $\lambda(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\lambda Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\lambda Q_{\mathrm{vect}}$ for $\lambda\in\mathbb{R}$.
+with the addition of the algebra and the scalar action $\lambda(Q_t + Q_r\vec u_{\mathrm r}) = \lambda Q_t + \vec u_{\mathrm r}\lambda Q_r$ for $\lambda\in\mathbb{R}$.
 
 **Proposition (the real coordinates).** Every element is a unique real combination of $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$,
 $$
-\breve Q=q_{\mathrm{sc}}+q'_{\mathrm{sc}}i+q_{\mathrm{vect}}i\vec u_{\mathrm r}+q'_{\mathrm{vect}}(-\vec u_{\mathrm r}),\qquad q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}}\in\mathbb{R},
+\breve Q = q_t - q_r(-\vec u_{\mathrm r}) + iq'_t + iq'_r\vec u_{\mathrm r},  \qquad q_t, q'_t, q_r, q'_r \in \mathbb{R}, 
 $$
-and the quadruple $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ is the **real coordinate quadruple**, which is the four-vector representation of *The Four-Vector Element Representation of the Reduced Biquaternions*.
+and the quadruple $(q_t, q'_t, q_r, q'_r)$ is the **real coordinate quadruple**, which is the four-vector representation of *The Four-Vector Element Representation of the Reduced Biquaternions*.
 
-*Proof.* The four elements $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ are real-linearly independent, since a real relation among them gives, in the complex coordinates, $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}=0$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}=0$, hence the four reals vanish; and they span, because $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$ are complex. The dimension is therefore four over $\mathbb{R}$.
+*Proof.* The four elements $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ are real-linearly independent, since a real relation among them gives, in the complex coordinates, $Q_t = q_t + iq'_t = 0$ and $Q_r = q_r + iq'_r = 0$, hence the four reals vanish; and they span, because $Q_t$ and $Q_r$ are complex. The dimension is therefore four over $\mathbb{R}$.
 
 ### The Complex Structure
 
@@ -70,7 +70,7 @@ and the quadruple $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\math
 
 **Definition.** Let $J$ be the multiplication by $i$,
 $$
-J(\breve Q)=i\breve Q=iQ_{\mathrm{sc}}-\vec u_{\mathrm r}Q_{\mathrm{vect}}.
+-iJ(\breve Q) = \breve Q = iQ_t + iQ_r\vec u_{\mathrm r}.
 $$
 
 **Proposition.** $J$ is $\mathbb{R}$-linear, it is $\mathbb{C}$-linear as well — it is the scalar action of $i$ itself and no new operator over $\mathbb{C}$ — and
@@ -84,9 +84,9 @@ The real space carries a second square root of $-\mathrm{id}$ that is not the sc
 
 ### The Hyperbolic Involution
 
-**The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution of square $+\mathrm{id}$, and its fixed and anti-fixed spaces are the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$.**
+**The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution of square $+\mathrm{id}$, and its fixed and anti-fixed spaces are the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$.**
 
-**Proposition.** Let $S$ be the multiplication by $i\vec u_{\mathrm r}$, $S(\breve Q)=i\vec u_{\mathrm r}\breve Q=i\vec u_{\mathrm r}Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$. Then $S$ is $\mathbb{R}$-linear, $S^{2}=+\mathrm{id}$, and $S$ is the multiplication itself by the unit $i\vec u_{\mathrm r}$.
+**Proposition.** Let $S$ be the multiplication by $i\vec u_{\mathrm r}$, $S(\breve Q) = i\breve Q\vec u_{\mathrm r} = iQ_t\vec u_{\mathrm r} - iQ_r$. Then $S$ is $\mathbb{R}$-linear, $S^{2}=+\mathrm{id}$, and $S$ is the multiplication itself by the unit $i\vec u_{\mathrm r}$.
 
 *Proof.* $S^{2}(\breve Q)=i\vec u_{\mathrm r}(i\vec u_{\mathrm r}\breve Q)=(i\vec u_{\mathrm r})^{2}\breve Q=\breve Q$. The operator is the restriction to the space of the left multiplication of *The Multiplication Operators of the Algebra of the Reduced Biquaternions*, below this article in this category, at the element $i\vec u_{\mathrm r}$.
 
@@ -102,9 +102,9 @@ The involution $S$ is **not** a conjugation in the sense of the four marks of th
 $$
 \boxed{\; \dim_{\mathbb{R}}\mathbb{B}_{\mathrm{red}}=2\dim_{\mathbb{C}}\mathbb{B}_{\mathrm{red}}=4 \;},
 $$
-and the passage is exactly the reading of the complex basis $\{1,i\vec u_{\mathrm r}\}$ on the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$, namely $1=1$ and $i\vec u_{\mathrm r}=i\vec u_{\mathrm r}$ with the two complex scalar coordinates split into four real ones by $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$.
+and the passage is exactly the reading of the complex basis $\{1,i\vec u_{\mathrm r}\}$ on the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$, namely $1=1$ and $i\vec u_{\mathrm r}=i\vec u_{\mathrm r}$ with the two complex scalar coordinates split into four real ones by $Q_t = q_t + iq'_t$ and $Q_r = q_r + iq'_r$.
 
-*Proof.* The real basis is obtained from the complex one by replacing each complex basis element by its real and imaginary parts: $1$ is already real, and $i\vec u_{\mathrm r}$ gives $i\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$. The two complex coordinates $Q_{\mathrm{sc}},Q_{\mathrm{vect}}$ give the four real coordinates $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ of the proposition on the real coordinates. The inverse passage is the insertion of $J$, which reads two real directions as one complex one.
+*Proof.* The real basis is obtained from the complex one by replacing each complex basis element by its real and imaginary parts: $1$ is already real, and $i\vec u_{\mathrm r}$ gives $i\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$. The two complex coordinates $Q_t, Q_r$ give the four real coordinates $(q_t, q'_t, q_r, q'_r)$ of the proposition on the real coordinates. The inverse passage is the insertion of $J$, which reads two real directions as one complex one.
 
 **Remark (the ring-based readings are not this).** The realification and the complexification are passages between the two **field-based** readings of the same set. The set read as a module over the ring $\mathbb{B}_{\mathrm{red}}$ itself, with the scalar action the multiplication of the algebra, is a different object, and it is not part of this article. The warning is the one of the introduction, and the distinction is the same as in the biquaternion category between the complex vector space and the module over the algebra.
 
@@ -114,9 +114,9 @@ and the passage is exactly the reading of the complex basis $\{1,i\vec u_{\mathr
 
 | reading | basis | count | scalars | coordinates of $\breve Q$ |
 |---|---|---|---|---|
-| real | $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ | $4$ | $\mathbb{R}$ | $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ |
-| complex | $1,\vec u_{\mathrm r}$ | $2$ | $\mathbb{C}$ | $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ |
-| idempotent | $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ | $2$ | $\mathbb{C}$ | $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ |
+| real | $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ | $4$ | $\mathbb{R}$ | $(q_t, q'_t, q_r, q'_r)$ |
+| complex | $1,\vec u_{\mathrm r}$ | $2$ | $\mathbb{C}$ | $(Q_t, Q_r)$ |
+| idempotent | $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | $2$ | $\mathbb{C}$ | $(Q_+,Q_-)$ |
 
 The first and the third are real- or complex-based readings of the same four real coordinates; the second and the third are two complex bases of the same two-dimensional complex space. The table is the reduced biquaternion instance of the coordinate table of *The Plain Bilinear Product*, with the quaternionic coordinate system absent because the algebra has no quaternionic factor.
 
@@ -124,7 +124,7 @@ The first and the third are real- or complex-based readings of the same four rea
 
 **Of the four conjugations the tessarine sign is $\mathbb{C}$-linear and the bar, the star and the flat are $\mathbb{C}$-antilinear, and this is the clause that decides which slot of a product carries a conjugation.**
 
-The conjugations are defined in *The Two Involutions and the Group of Involutions*; here only their action on the scalars is recorded. For $\lambda\in\mathbb{C}$ and $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$:
+The conjugations are defined in *The Two Involutions and the Group of Involutions*; here only their action on the scalars is recorded. For $\lambda\in\mathbb{C}$ and $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$:
 $$
 \overline{\lambda \breve Q}=\bar\lambda\,\overline{\breve Q},\qquad
 (\lambda \breve Q)_{\mathrm{ts}}=\lambda\,\breve Q_{\mathrm{ts}},\qquad
@@ -132,7 +132,7 @@ $$
 (\lambda \breve Q)^{\flat}=\bar\lambda\,\breve Q^{\flat}.
 $$
 
-**Proof.** The bar conjugates the two complex coordinates, and the conjugate of a product of complex numbers is the product of the conjugates, so it is antilinear; the tessarine sign negates the second coordinate and leaves the first, $(\lambda Q_{\mathrm{sc}})-(\lambda Q_{\mathrm{vect}})i\vec u_{\mathrm r}=\lambda(Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}})$, so it is linear; the star is the composite of the bar and the tessarine sign and is antilinear as the composite of an antilinear and a linear map; and the flat is $-{}^{*}$, which is antilinear as well since $-1$ is real.
+**Proof.** The bar conjugates the two complex coordinates, and the conjugate of a product of complex numbers is the product of the conjugates, so it is antilinear; the tessarine sign negates the second coordinate and leaves the first, $(\lambda Q_t) - i(-i\lambda Q_r)\vec u_{\mathrm r} = \lambda(Q_t - Q_r\vec u_{\mathrm r})$, so it is linear; the star is the composite of the bar and the tessarine sign and is antilinear as the composite of an antilinear and a linear map; and the flat is $-{}^{*}$, which is antilinear as well since $-1$ is real.
 
 **Corollary (which slot carries which conjugation).** A product whose first slot carries the tessarine sign and whose second slot carries the star,
 $$
@@ -156,28 +156,28 @@ The six fixed and anti-fixed spaces of the bar, the tessarine sign and the star 
 
 ## Summary
 
-Read over the complex scalars the reduced biquaternion space is two-dimensional on the basis $1,\vec u_{\mathrm r}$, with the scalar action $\lambda(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\lambda Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\lambda Q_{\mathrm{vect}}$, and an element is the complex coordinate pair $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ whose members are the scalar part $Q_{\mathrm{sc}}$ and the axis part $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$. Read over the real scalars it is four-dimensional on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and an element is the real quadruple $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$. The two readings are the same set: the complex one is the real one together with the complex structure
+Read over the complex scalars the reduced biquaternion space is two-dimensional on the basis $1,\vec u_{\mathrm r}$, with the scalar action $\lambda(Q_t + Q_r\vec u_{\mathrm r}) = \lambda Q_t + \vec u_{\mathrm r}\lambda Q_r$, and an element is the complex coordinate pair $(Q_t, Q_r)$ whose members are the scalar part $Q_t$ and the axis part $Q_r\vec u_{\mathrm r}$. Read over the real scalars it is four-dimensional on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and an element is the real quadruple $(q_t, q'_t, q_r, q'_r)$. The two readings are the same set: the complex one is the real one together with the complex structure
 $$
 J(\breve Q)=i\breve Q,\qquad J^{2}=-\mathrm{id},
 $$
-and the passage between them is the realification and the restriction of scalars, which double and halve the dimension. The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution $S$, $S^{2}=+\mathrm{id}$, with the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ as fixed and anti-fixed space; and the multiplication by $-\vec u_{\mathrm r}$ is a second non-scalar square root of $-\mathrm{id}$ commuting with $J$.
+and the passage between them is the realification and the restriction of scalars, which double and halve the dimension. The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution $S$, $S^{2}=+\mathrm{id}$, with the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$ as fixed and anti-fixed space; and the multiplication by $-\vec u_{\mathrm r}$ is a second non-scalar square root of $-\mathrm{id}$ commuting with $J$.
 
-A second complex coordinate system is the idempotent one, $(\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-})$, in which $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ and the space is the direct sum of the two complex idempotent lines. Of the four conjugations the **tessarine sign** is $\mathbb{C}$-linear and the **bar**, the **star** and the **flat** are $\mathbb{C}$-antilinear, and this is the clause that decides which slot of each of the four general products carries a conjugation. The remarkable subspaces are named and not developed; the scalar line $\mathbb{C}$ plays in this category the role the centre $\mathbb{C}e_t$ plays in the biquaternion category, the algebra being commutative.
+A second complex coordinate system is the idempotent one, $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$, in which $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ and the space is the direct sum of the two complex idempotent lines. Of the four conjugations the **tessarine sign** is $\mathbb{C}$-linear and the **bar**, the **star** and the **flat** are $\mathbb{C}$-antilinear, and this is the clause that decides which slot of each of the four general products carries a conjugation. The remarkable subspaces are named and not developed; the scalar line $\mathbb{C}$ plays in this category the role the centre $\mathbb{C}e_t$ plays in the biquaternion category, the algebra being commutative.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | an element in the complex reading, $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$ |
-| $\lambda(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\lambda Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\lambda Q_{\mathrm{vect}}$ | the complex scalar action |
-| $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ | the complex coordinate pair |
+| $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ | an element in the complex reading, $Q_t, Q_r \in \mathbb{C}$ |
+| $\lambda(Q_t + Q_r\vec u_{\mathrm r}) = \lambda Q_t + \vec u_{\mathrm r}\lambda Q_r$ | the complex scalar action |
+| $(Q_t, Q_r)$ | the complex coordinate pair |
 | $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ | the real basis |
-| $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ | the real coordinate quadruple, $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$ |
+| $(q_t, q'_t, q_r, q'_r)$ | the real coordinate quadruple, $Q_t = q_t + iq'_t$, $Q_r = q_r + iq'_r$ |
 | $J$ | the multiplication by $i$, the complex structure, $J^{2}=-\mathrm{id}$ |
 | $S$ | the multiplication by $i\vec u_{\mathrm r}$, the hyperbolic involution, $S^{2}=+\mathrm{id}$ |
 | $J_{-\vec u_{\mathrm r}}$ | the multiplication by $-\vec u_{\mathrm r}$, a non-scalar complex structure, $J_{-\vec u_{\mathrm r}}^{2}=-\mathrm{id}$ |
-| $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the idempotent basis, with $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ |
-| $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ | the idempotent coordinate pair |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$ | the idempotent basis, with $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ |
+| $(Q_+,Q_-)$ | the idempotent coordinate pair |
 | linear / antilinear | the action of the tessarine sign against that of the bar, the star and the flat |
 | $\mathbb{C}$ | the scalar line, fixed space of the tessarine sign |
 

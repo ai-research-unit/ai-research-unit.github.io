@@ -57,7 +57,7 @@ the two branches of the timelike hyperbola and the two branches of the spacelike
 At $c=0$ the level set degenerates into the pair of lines
 
 $$
-\Sigma_0=\{a^2=b^2\}=\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_- ,
+\Sigma_0=\{a^2=b^2\}=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--} ,
 $$
 
 the two isotropic lines of the form. They are the asymptotes of every hyperbola of the family, and the level sets of both signs approach them as $\lvert c\rvert\to0$.
@@ -116,9 +116,9 @@ The parameter $t$ of the identity component is the hyperbolic angle, and it is a
 
 The norm is invariant under the group, and off zero it is a complete invariant: two elements of the same non-zero norm are in the same orbit. At zero it is not complete, and the refinement is the whole of the singular structure.
 
-**Proposition.** The orbits of the group are the level sets $\Sigma_c$ for $c\neq0$, the two punctured null lines $\mathbb{R}^\times\Pi_+$ and $\mathbb{R}^\times\Pi_-$, and the origin.
+**Proposition.** The orbits of the group are the level sets $\Sigma_c$ for $c\neq0$, the two punctured null lines $\mathbb{R}^\times\Pi_{\mathrm{id},++}$ and $\mathbb{R}^\times\Pi_{\mathrm{id},--}$, and the origin.
 
-**Proof.** Transitivity on a level set of non-zero value gives the first family. On the null set, $u\cdot t\Pi_+=(u_+t)\Pi_+$ and $u_+$ runs over $\mathbb{R}^\times$, so the orbit of $t\Pi_+$ is the whole punctured line; the two lines are not in one orbit, because a product of two null elements of different lines is zero; and the origin is fixed.
+**Proof.** Transitivity on a level set of non-zero value gives the first family. On the null set, $u\cdot t\Pi_{\mathrm{id},++}=(u_+t)\Pi_{\mathrm{id},++}$ and $u_+$ runs over $\mathbb{R}^\times$, so the orbit of $t\Pi_{\mathrm{id},++}$ is the whole punctured line; the two lines are not in one orbit, because a product of two null elements of different lines is zero; and the origin is fixed.
 
 ### The Quotient
 
@@ -154,7 +154,7 @@ Over $\mathbb{C}$ the level sets are circles, compact, connected, one per value,
 |---|---|
 | $\Sigma_c=\{N=c\}$ | The level set of the split norm at the value $c$ |
 | $a^2-b^2=c$ | The hyperbola, with the two null lines as asymptotes |
-| $\Sigma_0=\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$ | The null level, the common asymptotic boundary |
+| $\Sigma_0=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | The null level, the common asymptotic boundary |
 | $c>0$, two branches | The timelike hyperbola, right and left |
 | $c<0$, two branches | The spacelike hyperbola, upper and lower |
 | four components | The two branches of $N=c$ and of $N=-c$ |

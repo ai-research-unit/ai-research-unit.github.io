@@ -14,7 +14,7 @@ centre is a Jordan element and no element of the centre has a minimal polynomial
 conditions are as far apart as they can be, because the difference of the conditions is the square of the scalar part, and on a central element the
 scalar part is the whole element.
 
-The predicates, the strata and the strata are defined in *Relations between the N Norm and the Regular and Radial Strata*, and the definitions
+The predicates, the strata and the strata are defined in *Introduction to the Four Strata of Regularity and Radiality*, and the definitions
 are repeated below so that the article stands alone. The subspace itself is *Introduction to the Spin-Zero Centre Subspace*. The two predicates taken
 one at a time are *The Spin-Zero Centre Subspace and the Regular Split* and *The Spin-Zero Centre Subspace and the Radial Split*, and this article
 is the two of them read together and against the strata.
@@ -57,7 +57,7 @@ and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$. The four strata partition
 
 **Definition (the strata of $\Sigma_{10}$).** The stratum $\Sigma_{10}$ splits into the **scalar stratum**
 $\Sigma_{10}^{\mathrm{s}}=\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ and the **Jordan stratum**
-$\Sigma_{10}^{\mathrm{J}}=\{Q_t(e_t+\vec\Pi_{\mathrm{nil}}):Q_t\in\mathbb{C}^{\times},\ \vec\Pi_{\mathrm{nil}}\neq0,\ \vec\Pi_{\mathrm{nil}}^{2}=0\}$. The two strata are
+$\Sigma_{10}^{\mathrm{J}}=\{Q_t(e_t+\vec Q_{\mathrm{nil}}):Q_t\in\mathbb{C}^{\times},\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^{2}=0\}$. The two strata are
 separated by the minimal polynomial, which is $X-Q_t$ on the first and $(X-Q_t)^{2}$ on the second.
 
 ## The Centre and the Two Predicates
@@ -208,7 +208,7 @@ zero, and the difference between them is the larger of the two.
 | carrier | $Q_t$ | $N$ | $B^{2}$ | $N-B^{2}$ |
 |---|---|---|---|---|
 | centre $\mathbb{C}e_t$ | $\lambda$ | $\lambda^{2}$ | $0$ | $\lambda^{2}$ |
-| plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | $\lambda/2$ | $0$ | $-\lambda^{2}/4$ | $\lambda^{2}/4$ |
+| plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ | $\lambda/2$ | $0$ | $-\lambda^{2}/4$ | $\lambda^{2}/4$ |
 | vector part $\mathfrak{k}$ | $0$ | $\lvert\vec v\rvert^{2}$ | $\lvert\vec v\rvert^{2}$ | $0$ |
 
 **Corollary (the difference measures the distance of the two predicates).** On the centre the two predicates share no common factor, in the sense
@@ -248,7 +248,7 @@ element is therefore a property of the element alone, and no representative can 
 | carrier | strata met | the part in $\Sigma_{11}$ | in $\Sigma_{10}$ | the part in $\Sigma_{01}$ | in $\Sigma_{00}$ |
 |---|---|---|---|---|---|
 | centre $\mathbb{C}e_t$ | two | $\varnothing$ | $\mathbb{C}^{\times}e_t$ | $\varnothing$ | $\{0\}$ |
-| plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | two | $\varnothing$ | $\varnothing$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $\{0\}$ |
+| plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ | two | $\varnothing$ | $\varnothing$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},++}$ | $\{0\}$ |
 | vector part $\mathfrak{k}$ | two | $\mathfrak{k}\setminus\{0\}$ | $\varnothing$ | $\varnothing$ | $\{0\}$ |
 
 **Remark (the pattern of the three).** Each carrier meets exactly two strata. The three regular strata receive one carrier each, so no two carriers
@@ -308,7 +308,7 @@ three meet only in the origin of $\Sigma_{00}$.
 | $\Sigma_{10}^{\mathrm{s}},\Sigma_{10}^{\mathrm{J}}$ | the scalar and the Jordan strata of $\Sigma_{10}$ |
 | $\mathbb{C}e_t$ | the centre, the closure of the carrier, real dimension $2$ |
 | $\mathbb{R}e_t$ | the carrier of spin $0$, real dimension $1$ |
-| $\vec\Pi_{\mathrm{nil}}$ | a nonzero pure nilpotent, $\vec\Pi_{\mathrm{nil}}^{2}=0$ |
+| $\vec Q_{\mathrm{nil}}$ | a nonzero pure nilpotent, $\vec Q_{\mathrm{nil}}^{2}=0$ |
 | $u$ | a unitary element, $uu^{*}=e_t$ |
 
 ## Further Reading
@@ -318,7 +318,7 @@ three meet only in the origin of $\Sigma_{00}$.
 real forms and the polar form.
 - [The Spin-Zero Centre Subspace and the Radial Split](the-spin-zero-centre-subspace-and-the-radial-split.html), for the second predicate
 alone, the double eigenvalue and the degenerate cone.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html),
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html),
 for the two predicates, the four strata and the strata.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the stratum that contains the punctured centre
 and its scalar stratum.

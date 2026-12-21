@@ -32,7 +32,7 @@ This is the single state with Bloch vector $\vec s=0$: the centre of the Bloch b
 
 **The name.** *Maximally mixed* is a reading on the state slice: the state has equal weights and no direction. The full cell is the line of scalar multiples; only one of its points is a state. On the full slice the line also contains elements with $h_t<0$ and non-unit trace; those are not states.
 
-**The exceptional point is not on the line.** The full complex stratum $\Sigma_{10}$ has a Jordan face of elements $c(e_t+\vec\Pi_{\mathrm{nil}})$ with non-zero complex nilpotent $\vec\Pi_{\mathrm{nil}}$. That face does not meet the Hermitian slice: $B^{2}=-\lvert\vec h\rvert^{2}=0$ forces $\vec h=0$, and then there is no nilpotent part. The exceptional point of the mixed-state regime is reached only after complexifying; the maximally mixed state is a Hermitian point, not an exceptional point.
+**The exceptional point is not on the line.** The full complex stratum $\Sigma_{10}$ has a Jordan face of elements $c(e_t+\vec Q_{\mathrm{nil}})$ with non-zero complex nilpotent $\vec Q_{\mathrm{nil}}$. That face does not meet the Hermitian slice: $B^{2}=-\lvert\vec h\rvert^{2}=0$ forces $\vec h=0$, and then there is no nilpotent part. The exceptional point of the mixed-state regime is reached only after complexifying; the maximally mixed state is a Hermitian point, not an exceptional point.
 
 ## The Source Table
 
@@ -178,7 +178,7 @@ The centre is a state in the state slice and a point of the line in the full sli
 | $N=h_t^{2}$ | the norm on the line |
 | $B^{2}=0$ | the vanishing vector square |
 | $\tfrac12e_t$ | the maximally mixed state, the centre |
-| $\vec\Pi_{\mathrm{nil}}$ | a complex nilpotent, absent from the slice |
+| $\vec Q_{\mathrm{nil}}$ | a complex nilpotent, absent from the slice |
 
 ## Further Reading
 

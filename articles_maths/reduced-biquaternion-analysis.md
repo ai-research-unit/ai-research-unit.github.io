@@ -24,11 +24,11 @@ f_{1}=\lambda_+\circ f,\qquad f_{2}=\lambda_-\circ f
 $$
 are continuous at $\breve Q_{0}$ as complex-valued functions of $\breve Q$. The two coordinate projections $\lambda_+,\lambda_-$ are continuous algebra homomorphisms.
 
-*Proof.* The homeomorphism $\breve Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ of *The Euclidean Topology of the Reduced Biquaternion Algebra* identifies the metric space with $\mathbb{C}\times\mathbb{C}$ with the product of the Euclidean metrics up to a constant; convergence in the product is convergence of the two coordinates; and the coordinate projections are the characters, which are ring homomorphisms continuous for the topology.
+*Proof.* The homeomorphism $\breve Q\mapsto(Q_+,Q_-)$ of *The Euclidean Topology of the Reduced Biquaternion Algebra* identifies the metric space with $\mathbb{C}\times\mathbb{C}$ with the product of the Euclidean metrics up to a constant; convergence in the product is convergence of the two coordinates; and the coordinate projections are the characters, which are ring homomorphisms continuous for the topology.
 
-**Corollary (the algebra of continuous functions).** The continuous functions form a commutative algebra over $\mathbb{R}$ under the pointwise operations, closed under the three conjugations; the subalgebra of functions depending only on $Q_{\mathrm{id},+}$, or only on $Q_{\mathrm{id},-}$, is a copy of the continuous complex functions of one complex variable.
+**Corollary (the algebra of continuous functions).** The continuous functions form a commutative algebra over $\mathbb{R}$ under the pointwise operations, closed under the three conjugations; the subalgebra of functions depending only on $Q_+$, or only on $Q_-$, is a copy of the continuous complex functions of one complex variable.
 
-*Proof.* Pointwise sums and products of continuous functions are continuous, and the conjugations are continuous isometries; a function of $Q_{\mathrm{id},+}$ alone is the composition of the continuous $\breve Q\mapsto Q_{\mathrm{id},+}$ with a continuous complex function.
+*Proof.* Pointwise sums and products of continuous functions are continuous, and the conjugations are continuous isometries; a function of $Q_+$ alone is the composition of the continuous $\breve Q\mapsto Q_+$ with a continuous complex function.
 
 ## The Problem of Differentiability
 
@@ -62,21 +62,21 @@ as $\breve Q_{H}\to0$, the inner sum being a polynomial in $\breve Q_{H}$.
 
 **Theorem (the reduction).** Let $\Omega$ be a domain and $f:\Omega\to\mathbb{B}_{\mathrm{red}}$ differentiable in the sense above at every point, with the derivative continuous. Then, writing
 $$
-f(\breve Q)=g_{1}(\breve Q)\,\Pi_{\mathrm{id},+}+g_{2}(\breve Q)\,\Pi_{\mathrm{id},-},
+f(\breve Q)=g_{1}(\breve Q)\,\Pi_{\mathrm{id},++}+g_{2}(\breve Q)\,\Pi_{\mathrm{id},--},
 $$
-the function $g_{1}$ depends only on $Q_{\mathrm{id},+}$ and the function $g_{2}$ only on $Q_{\mathrm{id},-}$, and each is holomorphic: there are holomorphic functions $G_{1}$ and $G_{2}$ of one complex variable with
+the function $g_{1}$ depends only on $Q_+$ and the function $g_{2}$ only on $Q_-$, and each is holomorphic: there are holomorphic functions $G_{1}$ and $G_{2}$ of one complex variable with
 $$
 \boxed{\;
-f(\breve Q)=G_{1}(Q_{\mathrm{id},+})\,\Pi_{\mathrm{id},+}+G_{2}(Q_{\mathrm{id},-})\,\Pi_{\mathrm{id},-},\qquad f'(\breve Q)=G_{1}'(Q_{\mathrm{id},+})\,\Pi_{\mathrm{id},+}+G_{2}'(Q_{\mathrm{id},-})\,\Pi_{\mathrm{id},-}
+f(\breve Q)=G_{1}(Q_+)\,\Pi_{\mathrm{id},++}+G_{2}(Q_-)\,\Pi_{\mathrm{id},--},\qquad f'(\breve Q)=G_{1}'(Q_+)\,\Pi_{\mathrm{id},++}+G_{2}'(Q_-)\,\Pi_{\mathrm{id},--}
 \;}.
 $$
 
-*Proof.* In the idempotent basis the algebra is the direct product and the multiplication is componentwise, so differentiating is componentwise: $f'(\breve Q)=g_{1}'(\breve Q)\Pi_{\mathrm{id},+}+g_{2}'(\breve Q)\Pi_{\mathrm{id},-}$, and the componentwise derivative of $g_{1}$ at $\breve Q$ along increments $\breve Q_{H}=m\Pi_{\mathrm{id},+}+n\Pi_{\mathrm{id},-}$ is the derivative in the coordinate $Q_{\mathrm{id},+}$ alone, since the product $\breve Q^{n}$ depends on $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$ separately; the limit defining $g_{1}'$ uses only $m$, so $g_{1}$ has no dependence on $Q_{\mathrm{id},-}$, and likewise $g_{2}$ has none on $Q_{\mathrm{id},+}$. Each is then a complex function with a complex derivative, that is holomorphic, and the derivative rule is the chain rule in each coordinate.
+*Proof.* In the idempotent basis the algebra is the direct product and the multiplication is componentwise, so differentiating is componentwise: $f'(\breve Q)=g_{1}'(\breve Q)\Pi_{\mathrm{id},++}+g_{2}'(\breve Q)\Pi_{\mathrm{id},--}$, and the componentwise derivative of $g_{1}$ at $\breve Q$ along increments $\breve Q_{H}=m\Pi_{\mathrm{id},++}+n\Pi_{\mathrm{id},--}$ is the derivative in the coordinate $Q_+$ alone, since the product $\breve Q^{n}$ depends on $Q_+$ and $Q_-$ separately; the limit defining $g_{1}'$ uses only $m$, so $g_{1}$ has no dependence on $Q_-$, and likewise $g_{2}$ has none on $Q_+$. Each is then a complex function with a complex derivative, that is holomorphic, and the derivative rule is the chain rule in each coordinate.
 
 **Corollary (the system decouples).** The reduced Cauchy–Riemann system is the pair of complex equations
 $$
 \boxed{\;
-\frac{\partial g_{1}}{\partial\bar Q_{\mathrm{id},+}}=0,\qquad \frac{\partial g_{2}}{\partial\bar Q_{\mathrm{id},-}}=0
+\frac{\partial g_{1}}{\partial\bar Q_+}=0,\qquad \frac{\partial g_{2}}{\partial\bar Q_-}=0
 \;},
 $$
 so the theory of differentiable reduced biquaternion functions is the product of two copies of the theory of holomorphic functions of one complex variable. There is no single complex analysis over the four-dimensional algebra, because the algebra is **not a division algebra**.
@@ -87,33 +87,28 @@ so the theory of differentiable reduced biquaternion functions is the product of
 
 **The Wirtinger derivatives of the two coordinates give the differential operators of the theory.**
 
-**Definition.** On the four real coordinates, or on the complex coordinates $Q_{\mathrm{sc}},Q_{\mathrm{vect}}$, define the **Wirtinger derivatives**
+**Definition.** On the four real coordinates, or on the complex coordinates $Q_t, Q_r$, define the **Wirtinger derivatives**
 $$
-\partial/\partial Q_{\mathrm{id},+}=\tfrac12\bigl(\partial/\partial Q_{\mathrm{sc}}+\partial/\partial Q_{\mathrm{vect}}\bigr),\quad
-\partial/\partial\bar Q_{\mathrm{id},+}=\tfrac12\bigl(\partial/\partial\bar Q_{\mathrm{sc}}+\partial/\partial\bar Q_{\mathrm{vect}}\bigr),\quad
-\partial/\partial Q_{\mathrm{id},-}=\tfrac12\bigl(\partial/\partial Q_{\mathrm{sc}}-\partial/\partial Q_{\mathrm{vect}}\bigr),\quad
-\partial/\partial\bar Q_{\mathrm{id},-}=\tfrac12\bigl(\partial/\partial\bar Q_{\mathrm{sc}}-\partial/\partial\bar Q_{\mathrm{vect}}\bigr).
+\partial/\partial Q_+ = \frac{1}{2}\bigl(\partial/\partial Q_t + i\partial/\partial Q_r\bigr),  \quad \partial/\partial\bar Q_+ = \frac{1}{2}\bigl(\partial/\partial\bar Q_t - i\partial/\partial\bar Q_r\bigr),  \quad \partial/\partial Q_- = \frac{1}{2}\bigl(\partial/\partial Q_t - i\partial/\partial Q_r\bigr),  \quad \partial/\partial\bar Q_- = \frac{1}{2}\bigl(\partial/\partial\bar Q_t + i\partial/\partial\bar Q_r\bigr).
 $$
 
 **Theorem (the Laplacian).** The Euclidean Laplacian in the four real coordinates is
 $$
-\Delta=\partial^2/\partial q_{\mathrm{sc}}^2+\partial^2/\partial q'{}^2_{\mathrm{sc}}+\partial^2/\partial q_{\mathrm{vect}}^2+\partial^2/\partial q'{}^2_{\mathrm{vect}}
-=4\bigl(\partial^2/\partial Q_{\mathrm{sc}}\partial\bar Q_{\mathrm{sc}}+\partial^2/\partial Q_{\mathrm{vect}}\partial\bar Q_{\mathrm{vect}}\bigr)
-=8\bigl(\partial^2/\partial Q_{\mathrm{id},+}\partial\bar Q_{\mathrm{id},+}+\partial^2/\partial Q_{\mathrm{id},-}\partial\bar Q_{\mathrm{id},-}\bigr).
+\Delta = \partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t^{2} + \partial^{2}/\partial q'_r^{2} + \partial^{2}/\partial q_r^{2} = 4\bigl(\partial^{2}/\partial Q_t\partial \bar Q_t + \partial^{2}/\partial Q_r\partial \bar Q_r\bigr) = 8\bigl(\partial^{2}/\partial Q_+\partial \bar Q_+ + \partial^{2}/\partial Q_-\partial \bar Q_-\bigr).
 $$
-As a check, $\Delta K=8$ and $\Delta Q_{\mathrm{id},+}=\Delta Q_{\mathrm{id},-}=0$.
+As a check, $\Delta K=8$ and $\Delta Q_+=\Delta Q_-=0$.
 
-*Proof.* For a complex variable $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ one has $\partial/\partial q_{\mathrm{sc}}=\partial/\partial Q_{\mathrm{sc}}+\partial/\partial\bar Q_{\mathrm{sc}}$ and $\partial/\partial q'_{\mathrm{sc}}=i(\partial/\partial Q_{\mathrm{sc}}-\partial/\partial\bar Q_{\mathrm{sc}})$, so $\partial^2/\partial q_{\mathrm{sc}}^2+\partial^2/\partial q'{}^2_{\mathrm{sc}}=4\partial^2/\partial Q_{\mathrm{sc}}\partial\bar Q_{\mathrm{sc}}$, and likewise for $Q_{\mathrm{vect}}$; this gives the middle expression. The change of variables $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ gives $\partial/\partial Q_{\mathrm{sc}}=\partial/\partial Q_{\mathrm{id},+}+\partial/\partial Q_{\mathrm{id},-}$ and $\partial/\partial Q_{\mathrm{vect}}=\partial/\partial Q_{\mathrm{id},+}-\partial/\partial Q_{\mathrm{id},-}$, whence $\partial^2/\partial Q_{\mathrm{sc}}\partial\bar Q_{\mathrm{sc}}+\partial^2/\partial Q_{\mathrm{vect}}\partial\bar Q_{\mathrm{vect}}=2(\partial^2/\partial Q_{\mathrm{id},+}\partial\bar Q_{\mathrm{id},+}+\partial^2/\partial Q_{\mathrm{id},-}\partial\bar Q_{\mathrm{id},-})$, the last expression. For the check: $K=\tfrac12(\lvert Q_{\mathrm{id},+}\rvert^{2}+\lvert Q_{\mathrm{id},-}\rvert^{2})$ and $\partial^2/\partial Q_{\mathrm{id},+}\partial\bar Q_{\mathrm{id},+}\lvert Q_{\mathrm{id},+}\rvert^{2}=1$, so $8(\tfrac12+\tfrac12)=8$; and the holomorphic coordinates are annihilated by the conjugate derivations.
+*Proof.* For a complex variable $Q_t = q_t + iq'_t$ one has $\partial/\partial q_t = \partial/\partial Q_t + \partial/\partial\bar Q_t$ and $\partial/\partial q'_t = (i\partial/\partial Q_t - i\partial/\partial\bar Q_t)$, so $\partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t^{2} = 4\partial^{2}/\partial Q_t\partial \bar Q_t$, and likewise for $Q_r$; this gives the middle expression. The change of variables $Q_+ = Q_t - iQ_r$, $Q_- = Q_t + iQ_r$ gives $\partial/\partial Q_t = \partial/\partial Q_+ + \partial/\partial Q_-$ and $\partial/\partial Q_r = -i\partial/\partial Q_+ + i\partial/\partial Q_-$, whence $\partial^{2}/\partial Q_t\partial \bar Q_t + \partial^{2}/\partial Q_r\partial \bar Q_r = 2(\partial^{2}/\partial Q_+\partial \bar Q_+ + \partial^{2}/\partial Q_-\partial \bar Q_-)$, the last expression. For the check: $K=\tfrac12(\lvert Q_+\rvert^{2}+\lvert Q_-\rvert^{2})$ and $\partial^2/\partial Q_+\partial\bar Q_+\lvert Q_+\rvert^{2}=1$, so $8(\tfrac12+\tfrac12)=8$; and the holomorphic coordinates are annihilated by the conjugate derivations.
 
-**Corollary (the differentiable functions are harmonic).** A differentiable reduced biquaternion function $f(\breve Q)=G_{1}(Q_{\mathrm{id},+})\Pi_{\mathrm{id},+}+G_{2}(Q_{\mathrm{id},-})\Pi_{\mathrm{id},-}$ satisfies
+**Corollary (the differentiable functions are harmonic).** A differentiable reduced biquaternion function $f(\breve Q)=G_{1}(Q_+)\Pi_{\mathrm{id},++}+G_{2}(Q_-)\Pi_{\mathrm{id},--}$ satisfies
 $$
 \boxed{\;
 \Delta f=0
 \;},
 $$
-each component being annihilated by the conjugate derivative of its own coordinate, $\partial/\partial\bar Q_{\mathrm{id},+}G_{1}=0$ and $\partial/\partial\bar Q_{\mathrm{id},-}G_{2}=0$.
+each component being annihilated by the conjugate derivative of its own coordinate, $\partial/\partial\bar Q_+G_{1}=0$ and $\partial/\partial\bar Q_-G_{2}=0$.
 
-*Proof.* A holomorphic function of one complex variable has harmonic real and imaginary parts, the Cauchy–Riemann equations giving $\partial^2/\partial q_{\mathrm{sc}}^2+\partial^2/\partial q'{}^2_{\mathrm{sc}}$ applied to each part equal to zero; the components are decoupled and the total Laplacian is the sum of the two-dimensional Laplacians of the two components, up to the factor of the change of variables.
+*Proof.* A holomorphic function of one complex variable has harmonic real and imaginary parts, the Cauchy–Riemann equations giving $\partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t^{2}$ applied to each part equal to zero; the components are decoupled and the total Laplacian is the sum of the two-dimensional Laplacians of the two components, up to the factor of the change of variables.
 
 ## Functions on a Subspace
 
@@ -136,7 +131,7 @@ The quaternion variable admits the Fueter class of regular functions, driven by 
 
 ## Summary
 
-Reduced biquaternion analysis works on a domain of the Euclidean space with metric $d(\breve Q_{1},\breve Q_{2})=\sqrt{\langle\breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$. Limits and continuity are coordinatewise for the two idempotent coordinates, and the continuous functions form a commutative algebra closed under the three conjugations. The difference quotient requires a division by the increment, and the increments that are zero divisors cannot divide; the quotient is defined on the dense set of invertible increments, the polynomials in $\breve Q$ are differentiable with the formal derivative, and the conjugation $\bar{\breve Q}$ is not differentiable, the quotient depending on the direction. Differentiable functions decouple into the two idempotent coordinates, $f(\breve Q)=G_{1}(Q_{\mathrm{id},+})\Pi_{\mathrm{id},+}+G_{2}(Q_{\mathrm{id},-})\Pi_{\mathrm{id},-}$ with $G_{1}$ and $G_{2}$ holomorphic, and the reduced Cauchy–Riemann system is the pair of complex equations $\partial/\partial\bar Q_{\mathrm{id},+}g_{1}=0$ and $\partial/\partial\bar Q_{\mathrm{id},-}g_{2}=0$. The differential operators are the Wirtinger derivatives of the two coordinates, with Laplacian $\Delta=8(\partial^2/\partial Q_{\mathrm{id},+}\partial\bar Q_{\mathrm{id},+}+\partial^2/\partial Q_{\mathrm{id},-}\partial\bar Q_{\mathrm{id},-})$ and components harmonic. On a two-dimensional subspace the analysis is the complex or the split-complex analysis of one variable, and the Fueter theory of the quaternions is replaced by the operator theory of *Fueter Theory for Reduced Biquaternions*. The multiplication is **commutative**, **has zero divisors** and is **not a division algebra**, which is why the analysis is a pair of complex analyses and not a single four-dimensional one.
+Reduced biquaternion analysis works on a domain of the Euclidean space with metric $d(\breve Q_{1},\breve Q_{2})=\sqrt{\langle\breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$. Limits and continuity are coordinatewise for the two idempotent coordinates, and the continuous functions form a commutative algebra closed under the three conjugations. The difference quotient requires a division by the increment, and the increments that are zero divisors cannot divide; the quotient is defined on the dense set of invertible increments, the polynomials in $\breve Q$ are differentiable with the formal derivative, and the conjugation $\bar{\breve Q}$ is not differentiable, the quotient depending on the direction. Differentiable functions decouple into the two idempotent coordinates, $f(\breve Q)=G_{1}(Q_+)\Pi_{\mathrm{id},++}+G_{2}(Q_-)\Pi_{\mathrm{id},--}$ with $G_{1}$ and $G_{2}$ holomorphic, and the reduced Cauchy–Riemann system is the pair of complex equations $\partial/\partial\bar Q_+g_{1}=0$ and $\partial/\partial\bar Q_-g_{2}=0$. The differential operators are the Wirtinger derivatives of the two coordinates, with Laplacian $\Delta=8(\partial^2/\partial Q_+\partial\bar Q_++\partial^2/\partial Q_-\partial\bar Q_-)$ and components harmonic. On a two-dimensional subspace the analysis is the complex or the split-complex analysis of one variable, and the Fueter theory of the quaternions is replaced by the operator theory of *Fueter Theory for Reduced Biquaternions*. The multiplication is **commutative**, **has zero divisors** and is **not a division algebra**, which is why the analysis is a pair of complex analyses and not a single four-dimensional one.
 
 ## Summary of Notation
 
@@ -145,9 +140,9 @@ Reduced biquaternion analysis works on a domain of the Euclidean space with metr
 | $\Omega$ | a domain, an open connected set |
 | $f_{1}=\lambda_+\circ f$, $f_{2}=\lambda_-\circ f$ | the two idempotent-coordinate functions |
 | $\frac{f(\breve Q+\breve Q_{H})-f(\breve Q)}{\breve Q_{H}}$ | the difference quotient, for $\breve Q_{H}$ invertible |
-| $f(\breve Q)=G_{1}(Q_{\mathrm{id},+})\Pi_{\mathrm{id},+}+G_{2}(Q_{\mathrm{id},-})\Pi_{\mathrm{id},-}$ | a differentiable function, with $G_{1},G_{2}$ holomorphic |
-| $\partial/\partial Q_{\mathrm{id},+},\partial/\partial\bar Q_{\mathrm{id},+},\partial/\partial Q_{\mathrm{id},-},\partial/\partial\bar Q_{\mathrm{id},-}$ | the Wirtinger derivatives of the two coordinates |
-| $\Delta=8(\partial^2/\partial Q_{\mathrm{id},+}\partial\bar Q_{\mathrm{id},+}+\partial^2/\partial Q_{\mathrm{id},-}\partial\bar Q_{\mathrm{id},-})$ | the Euclidean Laplacian |
+| $f(\breve Q)=G_{1}(Q_+)\Pi_{\mathrm{id},++}+G_{2}(Q_-)\Pi_{\mathrm{id},--}$ | a differentiable function, with $G_{1},G_{2}$ holomorphic |
+| $\partial/\partial Q_+,\partial/\partial\bar Q_+,\partial/\partial Q_-,\partial/\partial\bar Q_-$ | the Wirtinger derivatives of the two coordinates |
+| $\Delta=8(\partial^2/\partial Q_+\partial\bar Q_++\partial^2/\partial Q_-\partial\bar Q_-)$ | the Euclidean Laplacian |
 
 ## Further Reading
 

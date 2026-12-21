@@ -24,10 +24,10 @@ $$
 \tilde P_{\Phi}=i p_0\left(e_t-i\vec n\right),\qquad \lvert\vec n\rvert=1.
 $$
 
-The spectrum is $\{2ip_0,0\}$, and the element is $\tilde P_{\Phi}=2ip_0\,\tilde\Pi_{\mathrm{id}}$ with
+The spectrum is $\{2ip_0,0\}$, and the element is $\tilde P_{\Phi}=2ip_0\,\tilde Q_{\mathrm{id}}$ with
 
 $$
-\tilde\Pi_{\mathrm{id}}=\tfrac12\left(e_t-i\vec n\right).
+\tilde Q_{\mathrm{id}}=\tfrac12\left(e_t-i\vec n\right).
 $$
 
 The idempotent is Hermitian and lies in the informational sector, not in the material one. The material element is a scaled copy of it with imaginary scale $2ip_0$. This is the material face of the scaled-idempotent stratum.
@@ -65,11 +65,11 @@ $$
 One eigenvalue vanishes and the other is twice the scalar part. The spectral projection onto the non-zero eigenvalue is
 
 $$
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde P_{\Phi}}{2ip_0}
+\tilde Q_{\mathrm{id}}=\frac{\tilde P_{\Phi}}{2ip_0}
 =\tfrac12\left(e_t-i\vec n\right),
 $$
 
-which is Hermitian and satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$. It lies in $\mathbb{B}_{\Psi}$, the informational sector. The material element is $2ip_0\tilde\Pi_{\mathrm{id}}$: the coefficient is imaginary and the idempotent is informational. The same idempotent is a pure state; here it is the shape attached to a lightlike momentum, not a state of the material slice.
+which is Hermitian and satisfies $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$. It lies in $\mathbb{B}_{\Psi}$, the informational sector. The material element is $2ip_0\tilde Q_{\mathrm{id}}$: the coefficient is imaginary and the idempotent is informational. The same idempotent is a pure state; here it is the shape attached to a lightlike momentum, not a state of the material slice.
 
 ## The Null Momentum and the Null Field
 
@@ -99,7 +99,7 @@ The cell has three real coordinates: the energy $p_0$ and the unit direction $\v
 
 ### I.15.r — The Projector of a Light Ray Is Hermitian and Informational
 
-The shape attached to a null momentum is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$, a Hermitian idempotent in $\mathbb{B}_{\Psi}$. The material element is its scaled copy with imaginary scale $2ip_0$. The purity of the projector is an informational property; the momentum is material.
+The shape attached to a null momentum is $\tilde Q_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$, a Hermitian idempotent in $\mathbb{B}_{\Psi}$. The material element is its scaled copy with imaginary scale $2ip_0$. The purity of the projector is an informational property; the momentum is material.
 
 ### I.15.s — A Light Ray Is One Line Inside the Cell
 
@@ -125,7 +125,7 @@ The cell is not a radiation field: a null four-momentum is a momentum, and a nul
 | $\Sigma_{01}$ | the cell $N=0$, $B^{2}\neq0$ |
 | $\vec n$ | a real unit vector, the direction |
 | $p_0$ | the energy parameter, non-zero |
-| $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ | the Hermitian idempotent attached to the momentum |
+| $\tilde Q_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ | the Hermitian idempotent attached to the momentum |
 | $\eta_{\pm}=\{2ip_0,0\}$ | the two eigenvalues |
 
 ## Further Reading

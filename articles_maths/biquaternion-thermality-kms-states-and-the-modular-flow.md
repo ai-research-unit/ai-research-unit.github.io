@@ -136,30 +136,30 @@ The reflection law follows by reinserting the trace and changing variables.
 
 Take
 $$
-H=\omega\widetilde\Pi_{\mathrm{id},-},\qquad \widetilde\Pi_{\mathrm{id},-}=\frac12(e_t-i\vec e_z),\qquad \omega>0,
+H=\omega\widetilde\Pi_{\mathrm{id},--},\qquad \widetilde\Pi_{\mathrm{id},--}=\frac12(e_t-i\vec e_z),\qquad \omega>0,
 $$
 and let $x=e^{-\beta\omega}$. The Gibbs state is
 $$
-\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},+} +x\widetilde\Pi_{\mathrm{id},-}}{1+x},
+\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},++} +x\widetilde\Pi_{\mathrm{id},--}}{1+x},
 \qquad
 p_0=\frac1{1+x},\quad p_1=\frac{x}{1+x}.
 $$
 The flow is
 $$
-\sigma_t(a)=e^{it\omega\widetilde\Pi_{\mathrm{id},-}}ae^{-it\omega\widetilde\Pi_{\mathrm{id},-}}
- =\widetilde\Pi_{\mathrm{id},+}a\widetilde\Pi_{\mathrm{id},+} +\widetilde\Pi_{\mathrm{id},-}a\widetilde\Pi_{\mathrm{id},-} +e^{it\omega}\widetilde\Pi_{\mathrm{id},-}a\widetilde\Pi_{\mathrm{id},+} +e^{-it\omega}\widetilde\Pi_{\mathrm{id},+}a\widetilde\Pi_{\mathrm{id},-}.
+\sigma_t(a)=e^{it\omega\widetilde\Pi_{\mathrm{id},--}}ae^{-it\omega\widetilde\Pi_{\mathrm{id},--}}
+ =\widetilde\Pi_{\mathrm{id},++}a\widetilde\Pi_{\mathrm{id},++} +\widetilde\Pi_{\mathrm{id},--}a\widetilde\Pi_{\mathrm{id},--} +e^{it\omega}\widetilde\Pi_{\mathrm{id},--}a\widetilde\Pi_{\mathrm{id},++} +e^{-it\omega}\widetilde\Pi_{\mathrm{id},++}a\widetilde\Pi_{\mathrm{id},--}.
 $$
 The only time-dependent terms multiply the off-diagonal Peirce blocks by $e^{\pm it\omega}$.
 
-**Boundary check, $a=b=\widetilde\Pi_{\mathrm{id},-}$.** Since $\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-})=e^{-\beta\omega\widetilde\Pi_{\mathrm{id},-}}\widetilde\Pi_{\mathrm{id},-}e^{\beta\omega\widetilde\Pi_{\mathrm{id},-}}=\widetilde\Pi_{\mathrm{id},-}$ (because $\widetilde\Pi_{\mathrm{id},-}$ commutes with $H$),
+**Boundary check, $a=b=\widetilde\Pi_{\mathrm{id},--}$.** Since $\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},--})=e^{-\beta\omega\widetilde\Pi_{\mathrm{id},--}}\widetilde\Pi_{\mathrm{id},--}e^{\beta\omega\widetilde\Pi_{\mathrm{id},--}}=\widetilde\Pi_{\mathrm{id},--}$ (because $\widetilde\Pi_{\mathrm{id},--}$ commutes with $H$),
 $$
-\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-}))=\omega_\beta(\widetilde\Pi_{\mathrm{id},-})=p_1
- =\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\widetilde\Pi_{\mathrm{id},-}). \qquad\checkmark
+\omega_\beta(\widetilde\Pi_{\mathrm{id},--}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},--}))=\omega_\beta(\widetilde\Pi_{\mathrm{id},--})=p_1
+ =\omega_\beta(\widetilde\Pi_{\mathrm{id},--}\widetilde\Pi_{\mathrm{id},--}). \qquad\checkmark
 $$
 
-**Boundary check, off-diagonal.** In the Peirce-basis matrix units, let $L$ be a nonzero corner unit; thus $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$, and $L^*$ belongs to the opposite corner, with
+**Boundary check, off-diagonal.** In the Peirce-basis matrix units, let $L$ be a nonzero corner unit; thus $L\in\widetilde\Pi_{\mathrm{id},++}\mathbb B\widetilde\Pi_{\mathrm{id},--}$, and $L^*$ belongs to the opposite corner, with
 $$
-L^*L=\widetilde\Pi_{\mathrm{id},-},\qquad LL^*=\widetilde\Pi_{\mathrm{id},+}.
+L^*L=\widetilde\Pi_{\mathrm{id},--},\qquad LL^*=\widetilde\Pi_{\mathrm{id},++}.
 $$
 Because $E_+=0$ and $E_-=\omega$,
 $$
@@ -173,7 +173,7 @@ $$
 $$
 while the opposite ordering is
 $$
-\omega_\beta\bigl(LL^*\bigr)=\omega_\beta(\widetilde\Pi_{\mathrm{id},+})=p_0.
+\omega_\beta\bigl(LL^*\bigr)=\omega_\beta(\widetilde\Pi_{\mathrm{id},++})=p_0.
 $$
 Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal content of the KMS condition.
 

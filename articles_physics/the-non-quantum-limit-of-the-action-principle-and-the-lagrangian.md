@@ -346,13 +346,13 @@ so that the two vector parts separate as configuration and momentum while the tw
 The phase-space biquaternion $\tilde Q_3=\tilde q+i\tilde p$ packages the **configuration** with the **momentum**. There is a second packaging, and it is the covariant one: the Hamiltonian with the canonical momentum in the same biquaternion. Gsponer and Hurni call it the **four-Hamiltonian**
 
 $$
-\Pi = \left[H(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\vec\pi)\,;\,-i\vec\pi(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\right],
+\mathsf{P}_{\mathrm{tot}} = \left[H(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\vec\pi)\,;\,-i\vec\pi(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\right],
 $$
 
 a bireal — that is, Hermitian — biquaternion whose scalar part is the Hamiltonian and whose vector part carries the canonical momentum. For $n$ point particles in a time-independent external field it is assembled from the four-momenta and the potential,
 
 $$
-\Pi = \sum_n P_n + q_n A(X_n), \qquad P_n = [E_n\,;\,-i\vec p_n], \qquad A = [\xi_{\mathrm{scp}}\,;\,-i\vec A],
+\mathsf{P}_{\mathrm{tot}} = \sum_n P_n + q_n A(X_n), \qquad P_n = [E_n\,;\,-i\vec p_n], \qquad A = [\xi_{\mathrm{scp}}\,;\,-i\vec A],
 $$
 
 in the source's notation, with $q_n$ the charge of the $n$-th particle and $A$ the four-potential; the scalar part is the Hamiltonian $H=E+q\xi_{\mathrm{scp}}$ and the vector part the canonical momentum $\vec\pi=\vec p-q\vec A$. Up to the central factor $-i$ — the corpus's placement of the time component in the scalar slot — the four-momenta here are the corpus's four-momentum $\tilde P_{\Phi}$, and the source's mass-shell statement $|P|^2=m^{2}$ is the corpus's $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2$.
@@ -360,18 +360,18 @@ in the source's notation, with $q_n$ the charge of the $n$-th particle and $A$ t
 The reason to introduce the object is the action. The source's **action postulate** is
 
 $$
-\tilde\nabla_\Phi S = i\Pi ,
+\tilde\nabla_\Phi S = i\mathsf{P}_{\mathrm{tot}} ,
 $$
 
-that is, the four-Hamiltonian derives from a single invariant scalar $S$, the action. In the corpus's vocabulary the content of the postulate is that $\Pi$ is, up to the central factor $-i$, a gradient: the components satisfy $\partial/\partial R_{\imath}\Pi_{\jmath}=\partial/\partial R_{\jmath}\Pi_{\imath}$, which is the statement that the one-form $\Pi$ is **closed** and therefore locally exact. The source writes the same condition as $\tilde\nabla_\Phi\wedge\Pi=0$, and reads it as $d\Pi$ being a total differential, equivalently
+that is, the four-Hamiltonian derives from a single invariant scalar $S$, the action. In the corpus's vocabulary the content of the postulate is that $\mathsf{P}_{\mathrm{tot}}$ is, up to the central factor $-i$, a gradient: the components satisfy $\partial/\partial R_{\imath}\mathsf{P}_{\mathrm{tot}}_{\jmath}=\partial/\partial R_{\jmath}\mathsf{P}_{\mathrm{tot}}_{\imath}$, which is the statement that the one-form $\mathsf{P}_{\mathrm{tot}}$ is **closed** and therefore locally exact. The source writes the same condition as $\tilde\nabla_\Phi\wedge\mathsf{P}_{\mathrm{tot}}=0$, and reads it as $d\mathsf{P}_{\mathrm{tot}}$ being a total differential, equivalently
 
 $$
-\oint dX\circ\Pi = 0 ,
+\oint dX\circ\mathsf{P}_{\mathrm{tot}} = 0 ,
 $$
 
-which for two fixed endpoints is Hamilton's principle, $\delta\int_{X_1}^{X_2} dX\circ\Pi = 0$. Hamilton's principle is thus, in this formulation, the **exactness of the four-Hamiltonian one-form**; and for a Hamiltonian with no explicit time dependence the same condition is equivalent to Hamilton's equations $d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dt'=d H/d\vec\pi$, $d\vec\pi/dt'=-d H/d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$.
+which for two fixed endpoints is Hamilton's principle, $\delta\int_{X_1}^{X_2} dX\circ\mathsf{P}_{\mathrm{tot}} = 0$. Hamilton's principle is thus, in this formulation, the **exactness of the four-Hamiltonian one-form**; and for a Hamiltonian with no explicit time dependence the same condition is equivalent to Hamilton's equations $d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dt'=d H/d\vec\pi$, $d\vec\pi/dt'=-d H/d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$.
 
-**Two packagings, two sectors.** The contrast with the previous section is exact. The phase-space biquaternion $\tilde Q_3$ pairs a material part with an informational part; the four-Hamiltonian $\Pi$ lies **entirely** in the Hermitian (informational) sector, its two halves being the Hamiltonian and the momentum rather than a position and a momentum. The corpus has both objects: $\tilde Q_3$ for the configuration–momentum split and $\Pi$ for the covariant energy–momentum-plus-potential object whose potential is the action.
+**Two packagings, two sectors.** The contrast with the previous section is exact. The phase-space biquaternion $\tilde Q_3$ pairs a material part with an informational part; the four-Hamiltonian $\mathsf{P}_{\mathrm{tot}}$ lies **entirely** in the Hermitian (informational) sector, its two halves being the Hamiltonian and the momentum rather than a position and a momentum. The corpus has both objects: $\tilde Q_3$ for the configuration–momentum split and $\mathsf{P}_{\mathrm{tot}}$ for the covariant energy–momentum-plus-potential object whose potential is the action.
 
 **The Hamilton–Jacobi rewriting.** With the four-Hamiltonian in hand the relativistic mass-shell identity converts the action postulate into the **relativistic Hamilton–Jacobi equation** for a charged particle in an electromagnetic field: the source's form sets the quaternion square of $i\tilde\nabla_\Phi S+q\tilde A_{\Phi}$ equal to $m^2$, the sign of the $q\tilde A_{\Phi}$ term following the charge-sign convention. The non-relativistic Hamilton–Jacobi equation and its biquaternion-norm interpretation are the subject of the companion article *The Schrödinger Equation in the Non-Quantum Limit*; the four-Hamiltonian is the covariant object beneath that equation, and the corpus records it here.
 
@@ -902,7 +902,7 @@ The biquaternion algebra supplies a central-valued action, so the phase is well 
 - Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for the geometric-algebra treatment of rotors, rigid bodies, and mechanics.
 - David Hestenes, *New Foundations for Classical Mechanics* (Reidel, 1986), for a treatment of classical mechanics in a real Clifford algebra closely related to the quaternion one.
 - [Hamiltonian Field Theory in Biquaternionic Form](hamiltonian-field-theory-in-biquaternionic-form.html), companion article, for the extension of the Legendre transform, the bracket and the conservation law to a field, where the conjugate momentum is a field and the density and flux are one Hermitian biquaternion.
-- A. Gsponer and J.-P. Hurni, "The physical heritage of Sir W. R. Hamilton," arXiv:math-ph/0201058, §5, for the four-Hamiltonian $\Pi=[H;-i\vec\pi]$, the action postulate $\tilde\nabla_\Phi S=i\Pi$, and the interpretation of Hamilton's principle as the exactness of the one-form $dX\circ\Pi$.
+- A. Gsponer and J.-P. Hurni, "The physical heritage of Sir W. R. Hamilton," arXiv:math-ph/0201058, §5, for the four-Hamiltonian $\mathsf{P}_{\mathrm{tot}}=[H;-i\vec\pi]$, the action postulate $\tilde\nabla_\Phi S=i\mathsf{P}_{\mathrm{tot}}$, and the interpretation of Hamilton's principle as the exactness of the one-form $dX\circ\mathsf{P}_{\mathrm{tot}}$.
 - W. R. Hamilton, *Elements of Quaternions*, Vol. II, art. 419 (2nd ed., enlarged by C. J. Joly, 1899–1901), for the quaternion resolution of the Kepler problem and the conservation of the angular-momentum and Runge–Lenz vectors.
 - W. R. Hamilton, "On a General Method in Dynamics," *Philosophical Transactions of the Royal Society*, Part II (1834) 247–308 and Part I (1835) 95–144, for the original statement of the principle.
 - G. Herglotz, *Berührungstransformationen* (Lectures, University of Göttingen, 1930), for the original state-dependent variational principle for non-conservative systems.

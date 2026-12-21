@@ -16,45 +16,45 @@ This article computes both in the Peirce basis, their kernels, their ranges, the
 
 **Theorem (the formulas).** For all $Q,R\in\mathcal{D}$,
 $$
-L_Q(R)=R_{\mathrm{id}}Q,\qquad R_Q(R)=Q_{\mathrm{id}}R.
+L_Q(R)=R_+Q,\qquad R_Q(R)=Q_+R.
 $$
 
 *Proof.* The product formula gives
 $$
-QR=Q_{\mathrm{id}}R_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}R_{\mathrm{id}}\Pi_{\mathrm{nil}}
-=R_{\mathrm{id}}Q,
+QR=Q_+R_+Q_{\mathrm{id}}+Q_-R_+Q_{\mathrm{nil}}
+=R_+Q,
 $$
 and
 $$
-RQ=R_{\mathrm{id}}Q_{\mathrm{id}}\Pi_{\mathrm{id}}+R_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{nil}}
-=Q_{\mathrm{id}}R. \qquad∎
+RQ=R_+Q_+Q_{\mathrm{id}}+R_-Q_+Q_{\mathrm{nil}}
+=Q_+R. \qquad∎
 $$
 
-**Consequences.** The right multiplication $R_Q=Q_{\mathrm{id}}I$ is a scalar multiple of the identity; in particular all the right multiplications commute with one another and with every left multiplication. The left multiplication $L_Q$ depends only on the line $\mathbb{C}Q$ and on the coordinate functional $R\mapsto R_{\mathrm{id}}$; it is zero if and only if $Q=0$.
+**Consequences.** The right multiplication $R_Q=Q_+I$ is a scalar multiple of the identity; in particular all the right multiplications commute with one another and with every left multiplication. The left multiplication $L_Q$ depends only on the line $\mathbb{C}Q$ and on the coordinate functional $R\mapsto R_+$; it is zero if and only if $Q=0$.
 
 ## The Matrices
 
-**In the basis $(\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$ the two operators are triangular.**
+**In the basis $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$ the two operators are triangular.**
 
-**Theorem (the matrices).** Let $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$. In the basis $(\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$,
+**Theorem (the matrices).** Let $Q=Q_+Q_{\mathrm{id}}+Q_-Q_{\mathrm{nil}}$. In the basis $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$,
 $$
-[L_Q]=\begin{pmatrix}Q_{\mathrm{id}}&0\\ Q_{\mathrm{nil}}&0\end{pmatrix},
+[L_Q]=\begin{pmatrix}Q_+&0\\ Q_-&0\end{pmatrix},
 \qquad
-[R_Q]=\begin{pmatrix}Q_{\mathrm{id}}&0\\0&Q_{\mathrm{id}}\end{pmatrix}=Q_{\mathrm{id}}I_2.
+[R_Q]=\begin{pmatrix}Q_+&0\\0&Q_+\end{pmatrix}=Q_+I_2.
 $$
 
-*Proof.* Using $L_Q(\Pi_{\mathrm{id}})=Q$, $L_Q(\Pi_{\mathrm{nil}})=0$, $R_Q(\Pi_{\mathrm{id}})=Q_{\mathrm{id}}\Pi_{\mathrm{id}}$ and $R_Q(\Pi_{\mathrm{nil}})=Q_{\mathrm{id}}\Pi_{\mathrm{nil}}$, read the columns. ∎
+*Proof.* Using $L_Q(Q_{\mathrm{id}})=Q$, $L_Q(Q_{\mathrm{nil}})=0$, $R_Q(Q_{\mathrm{id}})=Q_+Q_{\mathrm{id}}$ and $R_Q(Q_{\mathrm{nil}})=Q_+Q_{\mathrm{nil}}$, read the columns. ∎
 
 **The trace and the determinant.** For every $Q$,
 $$
-\operatorname{tr}L_Q=Q_{\mathrm{id}},\qquad
+\operatorname{tr}L_Q=Q_+,\qquad
 \det L_Q=0,\qquad
-\operatorname{tr}R_Q=\det R_Q=2Q_{\mathrm{id}}
+\operatorname{tr}R_Q=\det R_Q=2Q_+
 $$
 and the characteristic polynomials are
 $$
-\chi_{L_Q}(t)=t(t-Q_{\mathrm{id}}),\qquad
-\chi_{R_Q}(t)=(t-Q_{\mathrm{id}})^{2}.
+\chi_{L_Q}(t)=t(t-Q_+),\qquad
+\chi_{R_Q}(t)=(t-Q_+)^{2}.
 $$
 
 ## The Kernels and the Ranges
@@ -65,20 +65,20 @@ $$
 
 1. If $Q\neq0$, then
 $$
-\ker L_Q=\mathbb{C}\Pi_{\mathrm{nil}},\qquad
+\ker L_Q=\mathbb{C}Q_{\mathrm{nil}},\qquad
 \ker R_Q=0,
 $$
 and
 $$
 \operatorname{im}L_Q=\mathbb{C}Q,\qquad
-\operatorname{im}R_Q=\mathcal{D}\ \text{if }Q_{\mathrm{id}}\neq0.
+\operatorname{im}R_Q=\mathcal{D}\ \text{if }Q_+\neq0.
 $$
-2. If $Q_{\mathrm{id}}=0$ and $Q\neq0$ (that is $Q$ is a nonzero nilpotent), then $R_Q=0$, $L_Q\neq0$, with $\ker L_Q=\mathbb{C}\Pi_{\mathrm{nil}}$ and $\operatorname{im}L_Q=\mathbb{C}\Pi_{\mathrm{nil}}$.
+2. If $Q_+=0$ and $Q\neq0$ (that is $Q$ is a nonzero nilpotent), then $R_Q=0$, $L_Q\neq0$, with $\ker L_Q=\mathbb{C}Q_{\mathrm{nil}}$ and $\operatorname{im}L_Q=\mathbb{C}Q_{\mathrm{nil}}$.
 3. If $Q=0$, both operators are zero.
 
-*Proof.* The left multiplication is $L_Q(R)=R_{\mathrm{id}}Q$, which vanishes exactly when $R_{\mathrm{id}}=0$, that is $R\in\mathbb{C}\Pi_{\mathrm{nil}}$, and has image the line $\mathbb{C}Q$. The right multiplication is $R_Q(R)=Q_{\mathrm{id}}R$, which is zero when $Q_{\mathrm{id}}=0$ and bijective when $Q_{\mathrm{id}}\neq0$. ∎
+*Proof.* The left multiplication is $L_Q(R)=R_+Q$, which vanishes exactly when $R_+=0$, that is $R\in\mathbb{C}Q_{\mathrm{nil}}$, and has image the line $\mathbb{C}Q$. The right multiplication is $R_Q(R)=Q_+R$, which is zero when $Q_+=0$ and bijective when $Q_+\neq0$. ∎
 
-**The eigenvalues.** The operator $L_Q$ has the eigenvalues $Q_{\mathrm{id}}$ and $0$; an eigenvector for $Q_{\mathrm{id}}$ is $\Pi_{\mathrm{id}}$, and the eigenspace for $0$ is $\mathbb{C}\Pi_{\mathrm{nil}}$. The operator $R_Q$ is the scalar $Q_{\mathrm{id}}$ and has the single eigenvalue $Q_{\mathrm{id}}$ with eigenspace $\mathcal{D}$. **The only element with $L_Q$ diagonalisable in the Peirce basis and distinct eigenvalues is one with $Q_{\mathrm{id}}\neq0$.**
+**The eigenvalues.** The operator $L_Q$ has the eigenvalues $Q_+$ and $0$; an eigenvector for $Q_+$ is $Q_{\mathrm{id}}$, and the eigenspace for $0$ is $\mathbb{C}Q_{\mathrm{nil}}$. The operator $R_Q$ is the scalar $Q_+$ and has the single eigenvalue $Q_+$ with eigenspace $\mathcal{D}$. **The only element with $L_Q$ diagonalisable in the Peirce basis and distinct eigenvalues is one with $Q_+\neq0$.**
 
 ## The Composition and the Commutator
 
@@ -101,7 +101,7 @@ $$
 
 *Proof.* The first is the commutation identity above; the second is the associativity of the product and the definition of the commutator in $\mathcal{D}$. ∎
 
-**The commutator of two left multiplications is the left multiplication by the commutator, which is a multiple of $\Pi_{\mathrm{nil}}$; hence the commutator of the left multiplication operators is a multiple of $L_{\Pi_{\mathrm{nil}}}$.**
+**The commutator of two left multiplications is the left multiplication by the commutator, which is a multiple of $Q_{\mathrm{nil}}$; hence the commutator of the left multiplication operators is a multiple of $L_{Q_{\mathrm{nil}}}$.**
 
 ## The Enveloping Operator Algebra
 
@@ -114,28 +114,28 @@ $$
 $$
 of complex dimension three.
 
-*Proof.* From $Q=\Pi_{\mathrm{id}}$ and $Q=\Pi_{\mathrm{nil}}$ in the formulas:
+*Proof.* From $Q=Q_{\mathrm{id}}$ and $Q=Q_{\mathrm{nil}}$ in the formulas:
 $$
-L_{\Pi_{\mathrm{id}}}=\begin{pmatrix}1&0\\0&0\end{pmatrix}=E_{11},\qquad
-L_{\Pi_{\mathrm{nil}}}=\begin{pmatrix}0&0\\1&0\end{pmatrix}=E_{21},\qquad
-R_{\Pi_{\mathrm{id}}}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I_2.
+L_{Q_{\mathrm{id}}}=\begin{pmatrix}1&0\\0&0\end{pmatrix}=E_{11},\qquad
+L_{Q_{\mathrm{nil}}}=\begin{pmatrix}0&0\\1&0\end{pmatrix}=E_{21},\qquad
+R_{Q_{\mathrm{id}}}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I_2.
 $$
 The three matrices are linearly independent and span the displayed algebra; the products of these matrices stay in the span (they are the relations of $T_2(\mathbb{C})$), so the generated algebra is the span. ∎
 
-**Corollary.** The algebra generated by the left multiplications alone is the two-dimensional algebra of matrices with second column zero, namely the image of $\mathcal{D}$ itself; adding the right multiplications adds the identity and gives the unitisation. The center of $\mathcal{E}$ is the line of scalar matrices $R_{Q}$ with $Q_{\mathrm{id}}\in\mathbb{C}$.
+**Corollary.** The algebra generated by the left multiplications alone is the two-dimensional algebra of matrices with second column zero, namely the image of $\mathcal{D}$ itself; adding the right multiplications adds the identity and gives the unitisation. The center of $\mathcal{E}$ is the line of scalar matrices $R_{Q}$ with $Q_+\in\mathbb{C}$.
 
 ## Summary
 
-For $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ the left and right multiplications are
+For $Q=Q_+Q_{\mathrm{id}}+Q_-Q_{\mathrm{nil}}$ the left and right multiplications are
 $$
-L_Q(R)=R_{\mathrm{id}}Q,\qquad R_Q(R)=Q_{\mathrm{id}}R.
+L_Q(R)=R_+Q,\qquad R_Q(R)=Q_+R.
 $$
-In the basis $(\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$ they are the matrices
+In the basis $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$ they are the matrices
 $$
-L_Q=\begin{pmatrix}Q_{\mathrm{id}}&0\\ Q_{\mathrm{nil}}&0\end{pmatrix},\qquad
-R_Q=\begin{pmatrix}Q_{\mathrm{id}}&0\\0&Q_{\mathrm{id}}\end{pmatrix}.
+L_Q=\begin{pmatrix}Q_+&0\\ Q_-&0\end{pmatrix},\qquad
+R_Q=\begin{pmatrix}Q_+&0\\0&Q_+\end{pmatrix}.
 $$
-The eigenvalues of $L_Q$ are $Q_{\mathrm{id}}$ and $0$; the kernel of $L_Q$ is $\mathbb{C}\Pi_{\mathrm{nil}}$ and its image is $\mathbb{C}Q$; $R_Q$ is the scalar action of the character, with kernel $0$ and image $\mathcal{D}$ when $Q_{\mathrm{id}}\neq0$. The algebra generated by all $L_Q$ and $R_Q$ is the lower triangular matrix algebra $T_2(\mathbb{C})$, of complex dimension three.
+The eigenvalues of $L_Q$ are $Q_+$ and $0$; the kernel of $L_Q$ is $\mathbb{C}Q_{\mathrm{nil}}$ and its image is $\mathbb{C}Q$; $R_Q$ is the scalar action of the character, with kernel $0$ and image $\mathcal{D}$ when $Q_+\neq0$. The algebra generated by all $L_Q$ and $R_Q$ is the lower triangular matrix algebra $T_2(\mathbb{C})$, of complex dimension three.
 
 ## Summary of Notation
 
@@ -143,10 +143,10 @@ The eigenvalues of $L_Q$ are $Q_{\mathrm{id}}$ and $0$; the kernel of $L_Q$ is $
 |---|---|
 | $L_Q(R)=QR$ | the left multiplication |
 | $R_Q(R)=RQ$ | the right multiplication |
-| $L_Q(R)=R_{\mathrm{id}}Q$ | the formula for the left multiplication |
-| $R_Q=Q_{\mathrm{id}}I$ | the formula for the right multiplication |
-| $[L_Q]=\begin{pmatrix}Q_{\mathrm{id}}&0\\ Q_{\mathrm{nil}}&0\end{pmatrix}$ | the matrix of the left multiplication |
-| $\ker L_Q=\mathbb{C}\Pi_{\mathrm{nil}}$, $\operatorname{im}L_Q=\mathbb{C}Q$ | kernel and image for $Q\neq0$ |
+| $L_Q(R)=R_+Q$ | the formula for the left multiplication |
+| $R_Q=Q_+I$ | the formula for the right multiplication |
+| $[L_Q]=\begin{pmatrix}Q_+&0\\ Q_-&0\end{pmatrix}$ | the matrix of the left multiplication |
+| $\ker L_Q=\mathbb{C}Q_{\mathrm{nil}}$, $\operatorname{im}L_Q=\mathbb{C}Q$ | kernel and image for $Q\neq0$ |
 | $\mathcal{E}\cong T_2(\mathbb{C})$ | the enveloping operator algebra |
 
 ## Further Reading

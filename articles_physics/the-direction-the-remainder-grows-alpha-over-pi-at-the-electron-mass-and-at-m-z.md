@@ -84,7 +84,7 @@ two is not a second loop; it is the difference between a correction to a coeffic
 half of one. The remainder is quoted as $2\alpha_u$ because a remainder is a correction to a coefficient.
 
 **The vacuum polarisation.** The photon self-energy contributes
-$\Pi(k^{2})=\frac{2\pi\alpha_u}{3\pi}\bigl(\ln(k^{2}/m^{2})-\frac53\bigr)$ at large $k^{2}$. Its coefficient is
+$\Sigma(k^{2})=\frac{2\pi\alpha_u}{3\pi}\bigl(\ln(k^{2}/m^{2})-\frac53\bigr)$ at large $k^{2}$. Its coefficient is
 $2\pi\alpha_u/3\pi$, a third of the magnetic coefficient, and its logarithm is the piece that runs. The corner deletes
 both structures at once, because both need the loop.
 

@@ -262,13 +262,13 @@ and the two diagonal terms are positive. Hence the sum of the squares of the cor
 
 ### The split-complex algebra
 
-Let $A=\mathbb{R}[j]/(j^2-1)$ and $\Pi_\pm=\tfrac12(1\pm j)$. Then $\Pi_+^2=\Pi_+$, $\Pi_-^2=\Pi_-$, $\Pi_+\Pi_-=0$ and $\Pi_++\Pi_-=1_A$; the pair is a complete orthogonal family, and it is central because $A$ is commutative. The corners are
+Let $A=\mathbb{R}[j]/(j^2-1)$ and $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$. Then $\Pi_{\mathrm{id},++}^2=\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^2=\Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ and $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1_A$; the pair is a complete orthogonal family, and it is central because $A$ is commutative. The corners are
 
 $$
-A_{\mathrm{id},+}=\mathbb{R}\Pi_+,\qquad A_{\mathrm{id},-}=\mathbb{R}\Pi_-,\qquad A_{\mathrm{nil},+}=A_{\mathrm{nil},-}=0,
+A_{++}=\mathbb{R}\Pi_{\mathrm{id},++},\qquad A_{--}=\mathbb{R}\Pi_{\mathrm{id},--},\qquad A_{+-}=A_{-+}=0,
 $$
 
-and the canonical map is the isomorphism $A\cong\mathbb{R}\times\mathbb{R}$, $a+bj\mapsto(a+b,a-b)$. The Boolean algebra $B(A)$ has the four elements $0,\Pi_+,\Pi_-,1_A$. This is the smallest nontrivial central family; the comparison with $\mathbb{C}$, which has only $0$ and $1$, is *The Number Systems as Algebras with and without Nontrivial Idempotents*.
+and the canonical map is the isomorphism $A\cong\mathbb{R}\times\mathbb{R}$, $a+bj\mapsto(a+b,a-b)$. The Boolean algebra $B(A)$ has the four elements $0,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--},1_A$. This is the smallest nontrivial central family; the comparison with $\mathbb{C}$, which has only $0$ and $1$, is *The Number Systems as Algebras with and without Nontrivial Idempotents*.
 
 ### The upper triangular algebra
 
@@ -315,23 +315,23 @@ with the entries read as the corresponding corner algebras and bimodules.
 
 The four corners are a decomposition of the algebra. The carrier is a smaller object: two of the four corners, taken on the side on which the idempotent acts as the identity.
 
-**Definition.** Let $e$ be an idempotent and $f=1_A-e$. The **Peirce carrier** of $e$ is $C(e)=Ae$. The **companion corner** is $A_{\mathrm{nil},-}=fAe$, and a **companion nilpotent** is a nonzero element of it.
+**Definition.** Let $e$ be an idempotent and $f=1_A-e$. The **Peirce carrier** of $e$ is $C(e)=Ae$. The **companion corner** is $A_{-+}=fAe$, and a **companion nilpotent** is a nonzero element of it.
 
-**Proposition.** $C(e)=\{\,x\in A:xe=x\,\}=A_{\mathrm{id},+}\oplus A_{\mathrm{nil},-}$, and left multiplication by any $a\in A$ maps $C(e)$ into itself. The companion corner is square-zero, $A_{\mathrm{nil},-}^2=0$.
+**Proposition.** $C(e)=\{\,x\in A:xe=x\,\}=A_{++}\oplus A_{-+}$, and left multiplication by any $a\in A$ maps $C(e)$ into itself. The companion corner is square-zero, $A_{-+}^2=0$.
 
-*Proof.* $xe=x$ is equivalent to $x=xe$, which is $x\in Ae$. The Peirce expansion of an element of $Ae$ has only the corners with right index $+$, namely $A_{\mathrm{id},+}$ and $A_{\mathrm{nil},-}$. If $xe=x$ then $(ax)e=a(xe)=ax$. Finally $A_{\mathrm{nil},-}^2=fAe\,fAe=fA(ef)Ae=0$.
+*Proof.* $xe=x$ is equivalent to $x=xe$, which is $x\in Ae$. The Peirce expansion of an element of $Ae$ has only the corners with right index $+$, namely $A_{++}$ and $A_{-+}$. If $xe=x$ then $(ax)e=a(xe)=ax$. Finally $A_{-+}^2=fAe\,fAe=fA(ef)Ae=0$.
 
-**Proposition (the coordinates).** Let $(\nu_1,\dots,\nu_s)$ generate $A_{\mathrm{nil},-}$ over $D=A_{\mathrm{id},+}$. Every element of $C(e)$ is
+**Proposition (the coordinates).** Let $(\nu_1,\dots,\nu_s)$ generate $A_{-+}$ over $D=A_{++}$. Every element of $C(e)$ is
 
 $$
 \zeta=d_0+\nu_1d_1+\dots+\nu_sd_s,\qquad d_i\in D,
 $$
 
-and the coordinate vector $(d_0;d_1,\dots,d_s)$ has $1+s$ entries. The number $s$ is the least number of generators of $A_{\mathrm{nil},-}$ over $D$. In $M_N(k)$ with an idempotent of rank $r$, $s=\lceil N/r\rceil-1$; for a primitive idempotent, $s=N-1$.
+and the coordinate vector $(d_0;d_1,\dots,d_s)$ has $1+s$ entries. The number $s$ is the least number of generators of $A_{-+}$ over $D$. In $M_N(k)$ with an idempotent of rank $r$, $s=\lceil N/r\rceil-1$; for a primitive idempotent, $s=N-1$.
 
-*Proof.* The sum $A_{\mathrm{id},+}+A_{\mathrm{nil},-}$ is direct, and the expansion of an element of $A_{\mathrm{nil},-}$ in the generators gives the companion coordinates. The count is *Peirce Coordinates and Companion Nilpotents*, §*The Count in a Matrix Algebra*.
+*Proof.* The sum $A_{++}+A_{-+}$ is direct, and the expansion of an element of $A_{-+}$ in the generators gives the companion coordinates. The count is *Peirce Coordinates and Companion Nilpotents*, §*The Count in a Matrix Algebra*.
 
-**Remark.** The expansion is a basis exactly when $A_{\mathrm{nil},-}$ is free over $D$, which holds when $D$ is a division ring, in particular when $A$ is semisimple and $e$ is primitive. In general the same expression is a presentation: the generators exist, but the coefficients are not unique.
+**Remark.** The expansion is a basis exactly when $A_{-+}$ is free over $D$, which holds when $D$ is a division ring, in particular when $A$ is semisimple and $e$ is primitive. In general the same expression is a presentation: the generators exist, but the coefficients are not unique.
 
 **Remark (two corners, not four).** The four-corner decomposition and the two-corner carrier are different objects. The first is two-sided and describes the whole algebra; the second is one-sided and describes the module on which the algebra acts by left multiplication. The relation between them is the product rule: the carrier is the sum of the corners with right index $+$, and left multiplication preserves it because $A_{st}A_{uv}$ vanishes unless $t=u$.
 
@@ -362,8 +362,8 @@ Splitting a member refines the decomposition, and the refinement is the relative
 | $Z(A)$ | The centre of $A$ |
 | $r$ | The number of members of the family; the number of corners is $r^2$ |
 | $n_i$ | In $M_n(k)$, the dimension of the $i$-th summand of $V$; $\dim A_{ij}=n_in_j$ |
-| $C(e)=Ae$ | The Peirce carrier of an idempotent, $A_{\mathrm{id},+}\oplus A_{\mathrm{nil},-}$ |
-| $s$ | The least number of generators of $A_{\mathrm{nil},-}$ over $A_{\mathrm{id},+}$ |
+| $C(e)=Ae$ | The Peirce carrier of an idempotent, $A_{++}\oplus A_{-+}$ |
+| $s$ | The least number of generators of $A_{-+}$ over $A_{++}$ |
 | $\delta_{jk}$ | The Kronecker delta |
 
 ## Further Reading

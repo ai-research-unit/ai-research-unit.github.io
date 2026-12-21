@@ -34,10 +34,10 @@ $$
 \mathcal{C}_+=\{a\ge\lvert b\rvert\}, \qquad \mathcal{C}_-=\{a\le-\lvert b\rvert\} ,
 $$
 
-the **forward** and the **backward** cone. In idempotent coordinates the two components are the two sets where the coordinates have a common sign, since $N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$:
+the **forward** and the **backward** cone. In idempotent coordinates the two components are the two sets where the coordinates have a common sign, since $N=Q_+Q_-$:
 
 $$
-\mathcal{C}_+=\{Q_{\mathrm{id},+}\ge0,\ Q_{\mathrm{id},-}\ge0\}, \qquad \mathcal{C}_-=\{Q_{\mathrm{id},+}\le0,\ Q_{\mathrm{id},-}\le0\} .
+\mathcal{C}_+=\{Q_+\ge0,\ Q_-\ge0\}, \qquad \mathcal{C}_-=\{Q_+\le0,\ Q_-\le0\} .
 $$
 
 Each component is closed, convex, closed under addition and under multiplication by non-negative scalars, and pointed: $\mathcal{C}_+\cap(-\mathcal{C}_+)=\{0\}$.
@@ -46,7 +46,7 @@ Each component is closed, convex, closed under addition and under multiplication
 
 **Theorem.** The interior of the cone is the set of invertibles of positive norm, and its boundary is the set of zero divisors with the origin adjoined.
 
-**Proof.** An element is interior to $\mathcal{C}$ when $N(Q)>0$, and $N(Q)\neq0$ is the criterion of invertibility. The boundary is the set where $N(Q)=0$, which is the union of the two null lines; those lines are the union of the two families $\mathbb{R}^\times\Pi_\pm$ of zero divisors and the origin (*Zero Divisors of the Split-Complex Algebra*).
+**Proof.** An element is interior to $\mathcal{C}$ when $N(Q)>0$, and $N(Q)\neq0$ is the criterion of invertibility. The boundary is the set where $N(Q)=0$, which is the union of the two null lines; those lines are the union of the two families $\mathbb{R}^\times\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ of zero divisors and the origin (*Zero Divisors of the Split-Complex Algebra*).
 
 So the cone is a picture of the ring's classification: the two open regions inside it are the timelike units, its boundary is the singular set, and its exterior is the set of the elements of negative norm, which are invertible too, on the spacelike side. The group of invertibles is therefore the interior together with the exterior, and the cone alone is not it. The double cone is not the set of invertibles and its complement is not the set of zero divisors; the boundary is.
 
@@ -57,12 +57,12 @@ So the cone is a picture of the ring's classification: the two open regions insi
 **Theorem.** $H$ vanishes on each of the two idempotent lines,
 
 $$
-H(\lambda\Pi_+,\mu\Pi_+)=0, \qquad H(\lambda\Pi_-,\mu\Pi_-)=0 \qquad(\lambda,\mu\in\mathbb{R}),
+H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=0, \qquad H(\lambda\Pi_{\mathrm{id},--},\mu\Pi_{\mathrm{id},--})=0 \qquad(\lambda,\mu\in\mathbb{R}),
 $$
 
 so both lines are **totally isotropic**.
 
-**Proof.** $\overline{\Pi_+}=\Pi_-$ and $\Pi_+\Pi_-=0$ give $H(\lambda\Pi_+,\mu\Pi_+)=\lambda\mu\Pi_+\Pi_-=0$, and the other line is the same computation.
+**Proof.** $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ give $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, and the other line is the same computation.
 
 A line is totally isotropic when the form vanishes on it, not merely when some vector of it is isotropic. The two idempotent lines are the extreme case: every vector of each is isotropic, and the form vanishes on every pair of them. The two isotropic lines are the two components of the boundary of the cone, which is why the boundary is a pair of straight lines and not a curve.
 
@@ -72,7 +72,7 @@ A line is totally isotropic when the form vanishes on it, not merely when some v
 
 **Theorem.** $\mathbb{C}_{\mathrm{spl}}$ with $H$ satisfies the adjoint axiom and fails the positivity, so it is not a Hilbert algebra.
 
-**Proof.** $H(QX,Y)=QX\bar Y$ and $H(X,\bar QY)=X\overline{\bar QY}=XQ\bar Y$, so the axiom holds with $Q^{\dagger}=\bar Q$. The form is not positive definite, since $H(\Pi_+,\Pi_+)=0$ with $\Pi_+\neq0$, and it is not even positive semi-definite, since $H$ takes both signs.
+**Proof.** $H(QX,Y)=QX\bar Y$ and $H(X,\bar QY)=X\overline{\bar QY}=XQ\bar Y$, so the axiom holds with $Q^{\dagger}=\bar Q$. The form is not positive definite, since $H(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},++})=0$ with $\Pi_{\mathrm{id},++}\neq0$, and it is not even positive semi-definite, since $H$ takes both signs.
 
 The adjoint axiom is satisfied, so the algebra is a **$\ast$-algebra with a Hermitian form** and not a Hilbert algebra. The gap is positivity, and positivity is exactly what the two isotropic lines destroy. Over the complex field the same construction is a Hilbert algebra: $A\bar C$ is definite there and the adjoint axiom holds.
 
@@ -138,7 +138,7 @@ The inequality points the other way from the ordinary triangle inequality: the s
 
 ### The Failure Across Components
 
-The inequality fails when the two elements lie in opposite components. On $A=\Pi_+$ and $C=-\Pi_-$ both norms vanish and $A+C=j$ has norm $-1$, so the right side is $0$ and the left is not defined. Even the weaker statement fails: $\sqrt{N(A+C)}$ is not real there. The reversed inequality is a statement about one component, and it must be stated as such.
+The inequality fails when the two elements lie in opposite components. On $A=\Pi_{\mathrm{id},++}$ and $C=-\Pi_{\mathrm{id},--}$ both norms vanish and $A+C=j$ has norm $-1$, so the right side is $0$ and the left is not defined. Even the weaker statement fails: $\sqrt{N(A+C)}$ is not real there. The reversed inequality is a statement about one component, and it must be stated as such.
 
 ## The Order the Cone Defines
 
@@ -156,7 +156,7 @@ $$
 
 ### Partial, Not Total
 
-The order is not total. The two idempotents are incomparable: $\Pi_+-\Pi_-=j$ has norm $-1$ and $\Pi_--\Pi_+$ has norm $-1$, so neither difference lies in the cone. So there are pairs of elements of which neither is above the other, and the order is a partial order in the strict sense.
+The order is not total. The two idempotents are incomparable: $\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--}=j$ has norm $-1$ and $\Pi_{\mathrm{id},--}-\Pi_{\mathrm{id},++}$ has norm $-1$, so neither difference lies in the cone. So there are pairs of elements of which neither is above the other, and the order is a partial order in the strict sense.
 
 The double cone alone does not give an order: it is not convex, since the sum of a vector of one component and a vector of the other can leave the cone, and it is not pointed, since $\mathcal{C}\cap(-\mathcal{C})=\mathcal{C}$. The order comes from one component, and the choice of the forward one is the choice of a time direction.
 
@@ -226,8 +226,8 @@ The unitary group of rank one is the group of norm-one elements, isomorphic to $
 | $\mathcal{C}=\{N\ge0\}$ | The double cone, the cone of $H$-positivity |
 | $\mathcal{C}_\pm$ | The forward and the backward cone, the two components |
 | $g(A,C)=ac-bd$ | The polar form, the real part of $H$ |
-| $N(Q)=Q_{\mathrm{id},+}Q_{\mathrm{id},-}=a^2-b^2$ | The split norm |
-| $\mathbb{R}\Pi_\pm$ | The two totally isotropic lines, the boundary of the cone |
+| $N(Q)=Q_+Q_-=a^2-b^2$ | The split norm |
+| $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | The two totally isotropic lines, the boundary of the cone |
 | $\succeq$ | The order $A-C\in\mathcal{C}_+$ |
 | $U_1=\{N=1\}$ | The unitary group of rank one, $\cong\mathbb{R}^\times$ |
 | $\{\pm\mathrm{id},\pm\bar\cdot\}$ | The compact part of the isometry group of $g$ |

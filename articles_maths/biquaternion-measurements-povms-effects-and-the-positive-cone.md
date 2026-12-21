@@ -62,15 +62,17 @@ Each nonzero projection has rank at least one, so $m\le2$.
 
 **Corollary.** There is no sharp three-outcome measurement in the single-factor biquaternion algebra. A three-outcome POVM exists, but it is necessarily unsharp. This is a dimension obstruction, not a statement about the positive cone.
 
-**Example (Peirce-basis projective measurement).** Let $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis, for instance
+**Example (Peirce-basis projective measurement).** Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis, for instance
 $$
-\widetilde\Pi_{\mathrm{id},\pm}=\frac12\bigl(e_t\pm i\vec e_z\bigr).
+\widetilde\Pi_{\mathrm{id},++}=\frac12\bigl(e_t+ i\vec e_z\bigr).
+,\qquad 
+\widetilde\Pi_{\mathrm{id},--}=\frac12\bigl(e_t- i\vec e_z\bigr).
 $$
-Then $\{\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}\}$ is a sharp measurement. On a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
+Then $\{\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}\}$ is a sharp measurement. On a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
 $$
 p_+(\tilde\rho)=\frac{1+r_z}{2},\qquad p_-(\tilde\rho)=\frac{1-r_z}{2}.
 $$
-Indeed $2\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},\pm}\tilde\rho)=(1\pm r_z)/2$.
+Indeed $2\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},++}\tilde\rho)=(1+ r_z)/2,\quad 2\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},--}\tilde\rho)=(1- r_z)/2$.
 
 ## Naimark Dilation
 
@@ -185,7 +187,7 @@ $$
 $$
 This is the generalized polar decomposition of the biquaternion algebra; existence, uniqueness and the projection conditions are proved in *The Polar Decomposition of a Biquaternion* and *The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion*.
 
-The Born probability sees only the effect, hence the squares of the strengths. The post-measurement state sees the backaction as well: two amplitudes with the same singular values but different $\tilde M_0$ have the same probability and different aftermath. For a one-Kraus trace-preserving channel $\tilde M^*\tilde M=e_t$, one has $\tilde M\tilde M^*=e_t$ and $\tilde M_H=e_t$, so $\tilde M$ is $*$-unitary. A sharp rank-one outcome has a rank-one amplitude on the null cone, with $\tilde M=\widetilde\Pi_{\mathrm{id}}$ and $\tilde M_H=\tilde M_0=\widetilde\Pi_{\mathrm{id}}$. The reversibility of a channel is its Kraus rank, not the strength or backaction of any single term; a sum of scalar strengths with unitary backactions can still be irreversible.
+The Born probability sees only the effect, hence the squares of the strengths. The post-measurement state sees the backaction as well: two amplitudes with the same singular values but different $\tilde M_0$ have the same probability and different aftermath. For a one-Kraus trace-preserving channel $\tilde M^*\tilde M=e_t$, one has $\tilde M\tilde M^*=e_t$ and $\tilde M_H=e_t$, so $\tilde M$ is $*$-unitary. A sharp rank-one outcome has a rank-one amplitude on the null cone, with $\tilde M=\widetilde Q_{\mathrm{id}}$ and $\tilde M_H=\tilde M_0=\widetilde Q_{\mathrm{id}}$. The reversibility of a channel is its Kraus rank, not the strength or backaction of any single term; a sum of scalar strengths with unitary backactions can still be irreversible.
 
 ## Contextuality and the Kochen–Specker Obstruction
 
@@ -195,7 +197,7 @@ v(e_t)=1,\qquad
 v(\tilde A+\tilde B)=v(\tilde A)+v(\tilde B),\qquad
 v(\tilde A\tilde B)=v(\tilde A)v(\tilde B)
 $$
-whenever $\tilde A,\tilde B$ commute, and $v(\widetilde\Pi_{\mathrm{id}})\in\{0,1\}$ on idempotents.
+whenever $\tilde A,\tilde B$ commute, and $v(\widetilde Q_{\mathrm{id}})\in\{0,1\}$ on idempotents.
 
 In $\mathbb B\cong M_2(\mathbb C)$ the defining module has complex dimension two, and the obstruction is empty. A rank-one idempotent has a unique orthogonal complement, so the rank-one idempotents split into orthogonal pairs; choosing one member of each pair with value $1$ and the other with value $0$ gives a consistent noncontextual assignment.
 

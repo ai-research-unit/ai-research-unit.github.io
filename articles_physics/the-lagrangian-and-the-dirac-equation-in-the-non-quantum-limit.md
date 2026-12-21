@@ -125,13 +125,13 @@ The mass term breaks the local invariance of the field it multiplies, so the con
 What the section does not claim. It does not build the Dirac bracket and it does not assert a Gauss law: the connection is fixed in this limit, so no constraint arrives from its equation, and the variation section states the same fact from the other side.
 
 ## The Structural Consequence: The Mass Term and the Fixed Direction
-With $\tilde\Xi_L=\tilde\Xi\Pi_+$ and $\tilde\Xi_R=\tilde\Xi\Pi_-$,
+With $\tilde\Xi_L=\tilde\Xi\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Xi_R=\tilde\Xi\tilde\Pi_{\mathrm{id},--}$,
 
 $$
-\mathrm{Sc}\bigl[\tilde\Xi_L^{*}\tilde\Xi_R\bigr]=\mathrm{Sc}\bigl[\Pi_+\tilde\Xi^{*}\tilde\Xi\Pi_-\bigr]=\mathrm{Sc}\bigl[\Pi_-\Pi_+\tilde\Xi^{*}\tilde\Xi\bigr]=0 ,
+\mathrm{Sc}\bigl[\tilde\Xi_L^{*}\tilde\Xi_R\bigr]=\mathrm{Sc}\bigl[\tilde\Pi_{\mathrm{id},++}\tilde\Xi^{*}\tilde\Xi\tilde\Pi_{\mathrm{id},--}\bigr]=\mathrm{Sc}\bigl[\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}\tilde\Xi^{*}\tilde\Xi\bigr]=0 ,
 $$
 
-using $\Pi_+^{*}=\Pi_+$, the cyclicity of $\mathrm{Sc}$, and $\Pi_-\Pi_+=0$. No assumption enters, so the vanishing needs no sample.
+using $\tilde\Pi_{\mathrm{id},++}^{*}=\tilde\Pi_{\mathrm{id},++}$, the cyclicity of $\mathrm{Sc}$, and $\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0$. No assumption enters, so the vanishing needs no sample.
 
 Right multiplication by $i\vec v$ with $\vec v$ a fixed unit spatial direction reverses the value, since $\vec v\vec e_z=-\vec e_z\vec v$ for $\vec v\perp\vec e_z$. So $\mathrm{Sc}[\tilde\Xi_L^{*}\tilde\Xi_R\,i\vec v]\neq0$ for $\vec v\perp\vec e_z$ and zero for $\vec v\parallel\vec e_z$: **only the directions that reverse the value give a mass, and they are the ones transverse to the frame's third direction.**
 
@@ -232,7 +232,7 @@ Every occurrence of a velocity in the Lagrangian is linear: $\dot\theta_{\mathrm
 
 The Lagrangian contains no $\dot \varrho$, no $\dot\theta_{\mathrm{rap}}$ and no rate of the boost's axis, so the three conjugate momenta vanish identically. The check is an inspection and it is exact.
 
-The trace computation uses only $\Pi_+^{*}=\Pi_+$, cyclicity, and $\Pi_-\Pi_+=0$, so it holds for every element and not only for the word.
+The trace computation uses only $\tilde\Pi_{\mathrm{id},++}^{*}=\tilde\Pi_{\mathrm{id},++}$, cyclicity, and $\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0$, so it holds for every element and not only for the word.
 
 For $\vec v\perp\vec e_z$ the value reverses and the bilinear is non-zero; for $\vec v\parallel\vec e_z$ it does not and the bilinear vanishes. Both cases were checked on the frame's own units.
 

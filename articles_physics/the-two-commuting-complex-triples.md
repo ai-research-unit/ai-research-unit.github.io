@@ -154,7 +154,7 @@ which satisfies $\star^{2}=-1$ on real bivectors. The sign of the square is the 
 With $\star^{2}=-1$ the operators
 
 $$
-\Pi_{\pm}=\tfrac12\bigl(1\mp i\star\bigr)
+\mathsf{P}_{\pm}=\tfrac12\bigl(1\mp i\star\bigr)
 $$
 
 are complementary projectors, and they split the complexified bivector space into the $\pm i$ eigenspaces of the star. Applied to the generators:
@@ -236,7 +236,7 @@ The two triples $\vec J_\pm=\tfrac12(\vec J\pm i\vec K)$ each close with structu
 | $J_{+k}$, $J_{-k}$ | their components |
 | $M_{\imath\jmath}$ | the bivector generators, $M_{0i}=K_i$, $M_{ij}=\epsilon_{\imath\jmath\ell}J_{\imath}$ |
 | $\star$ | the Hodge star on bivectors, $\star^{2}=-1$ |
-| $\Pi_\pm=\tfrac12(1\mp i\star)$ | the self-dual and anti-self-dual projectors |
+| $\mathsf{P}_\pm=\tfrac12(1\mp i\star)$ | the self-dual and anti-self-dual projectors |
 | $(m,n)$ | the pair of half-integers labelling a representation |
 | $\mathfrak{so}(4)$, $\mathfrak{so}(2,2)$ | the compact and split real forms of the same complex algebra |
 

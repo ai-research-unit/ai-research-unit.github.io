@@ -16,7 +16,7 @@ The corpus studies, for each algebra of the ladder, the classes of element singl
 
 This article does not restate the proofs of those articles. It records the **relations among the classes**, which no single article owns, and the order cone of squares, which is the image of the square map and the order that the algebra carries.
 
-**The results.** The elements of $\mathbb{C}_{\mathrm{spl}}$ fall into the three disjoint classes: the invertibles, the zero element, and the zero divisors. The idempotents are the four elements $0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$; the nontrivial ones are the primitive zero divisors, and $0$ is an idempotent but not a zero divisor. There are no nonzero nilpotents, so the nilpotent class is empty; the square-zero elements are exactly $\{0\}$, which is the root of $0$ and is not a nilpotent under the corpus convention. The roots of $+1$ are the four elements $\pm1,\pm j$, all units; the roots of $-1$ are empty; the roots of a general element exist exactly on the forward cone $\mathcal{C}=\{q\ge|q'|\}$, with four, two, one or no roots according to the position in the cone. The forward cone is a pointed closed convex cone, the image of the square map, and the order it defines is compatible with addition and with multiplication by elements of the cone.
+**The results.** The elements of $\mathbb{C}_{\mathrm{spl}}$ fall into the three disjoint classes: the invertibles, the zero element, and the zero divisors. The idempotents are the four elements $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; the nontrivial ones are the primitive zero divisors, and $0$ is an idempotent but not a zero divisor. There are no nonzero nilpotents, so the nilpotent class is empty; the square-zero elements are exactly $\{0\}$, which is the root of $0$ and is not a nilpotent under the corpus convention. The roots of $+1$ are the four elements $\pm1,\pm j$, all units; the roots of $-1$ are empty; the roots of a general element exist exactly on the forward cone $\mathcal{C}=\{q\ge|q'|\}$, with four, two, one or no roots according to the position in the cone. The forward cone is a pointed closed convex cone, the image of the square map, and the order it defines is compatible with addition and with multiplication by elements of the cone.
 
 ## The Classes and Their Articles
 
@@ -24,16 +24,16 @@ This article does not restate the proofs of those articles. It records the **rel
 
 | class | defining equation or condition | set in $\mathbb{C}_{\mathrm{spl}}$ | article |
 |---|---|---|---|
-| units | $QB=1$ soluble | $\{Q_{\mathrm{id},+}Q_{\mathrm{id},-}\neq0\}$ | *Norm and Invertibility in the General Split-Complex Algebra* |
-| zero divisors | $Q\neq0$, $QB=0$ with $B\neq0$ | $\mathbb{R}^{\times}\Pi_{\mathrm{id},+}\cup\mathbb{R}^{\times}\Pi_{\mathrm{id},-}$ | *Zero Divisors of the Split-Complex Algebra* |
+| units | $QB=1$ soluble | $\{Q_+Q_-\neq0\}$ | *Norm and Invertibility in the General Split-Complex Algebra* |
+| zero divisors | $Q\neq0$, $QB=0$ with $B\neq0$ | $\mathbb{R}^{\times}\Pi_{\mathrm{id},++}\cup\mathbb{R}^{\times}\Pi_{\mathrm{id},--}$ | *Zero Divisors of the Split-Complex Algebra* |
 | annihilators | $\{B:QB=0\}$ | $\{0\}$ off $\mathcal{N}$, the opposite line on $\mathcal{N}\setminus\{0\}$, and $\mathbb{C}_{\mathrm{spl}}$ at $0$ | *Annihilators of the Split-Complex Algebra* |
-| idempotents | $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$ | $\{0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$ | *Square Roots of One and the Idempotents of the Split-Complex Algebra* |
+| idempotents | $Q_{\mathrm{id}}^{2}=Q_{\mathrm{id}}$ | $\{0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\}$ | *Square Roots of One and the Idempotents of the Split-Complex Algebra* |
 | roots of $+1$ | $Ζ^{2}=1$ | $\{1,-1,j,-j\}$ | *Square Roots of One and the Idempotents of the Split-Complex Algebra* |
 | roots of $0$ | $Ζ^{2}=0$ | $\{0\}$ | *Square Roots of Zero and the Nilpotents of the Split-Complex Algebra* |
-| nilpotents | $\Pi_{\mathrm{nil}}\neq0$, $\Pi_{\mathrm{nil}}^{n}=0$ | $\varnothing$ | *Square Roots of Zero and the Nilpotents of the Split-Complex Algebra* |
+| nilpotents | $Q_{\mathrm{nil}}\neq0$, $Q_{\mathrm{nil}}^{n}=0$ | $\varnothing$ | *Square Roots of Zero and the Nilpotents of the Split-Complex Algebra* |
 | roots of $-1$ | $Ζ^{2}=-1$ | $\varnothing$ | *Square Roots of One and the Idempotents of the Split-Complex Algebra* |
-| roots of a general $Q$ | $Ζ^{2}=Q$ | $\varepsilon_{+}\sqrt{Q_{\mathrm{id},+}}\Pi_{\mathrm{id},+}+\varepsilon_{-}\sqrt{Q_{\mathrm{id},-}}\Pi_{\mathrm{id},-}$ over the real signs; nonempty exactly when $Q_{\mathrm{id},+},Q_{\mathrm{id},-}\ge0$ | *Square Roots of a General Element in the Split-Complex Algebra* |
-| ideals | additive subgroups closed under multiplication | $0$, $\mathbb{R}\Pi_{\mathrm{id},+}$, $\mathbb{R}\Pi_{\mathrm{id},-}$, $\mathbb{C}_{\mathrm{spl}}$ | *Ideals and Peirce Decomposition of the Split-Complex Algebra* |
+| roots of a general $Q$ | $Ζ^{2}=Q$ | $\varepsilon_{+}\sqrt{Q_+}\Pi_{\mathrm{id},++}+\varepsilon_{-}\sqrt{Q_-}\Pi_{\mathrm{id},--}$ over the real signs; nonempty exactly when $Q_+,Q_-\ge0$ | *Square Roots of a General Element in the Split-Complex Algebra* |
+| ideals | additive subgroups closed under multiplication | $0$, $\mathbb{R}\Pi_{\mathrm{id},++}$, $\mathbb{R}\Pi_{\mathrm{id},--}$, $\mathbb{C}_{\mathrm{spl}}$ | *Ideals and Peirce Decomposition of the Split-Complex Algebra* |
 
 ## The Inclusions and the Disjointness
 
@@ -43,21 +43,21 @@ This article does not restate the proofs of those articles. It records the **rel
 
 For $Q\in\mathbb{C}_{\mathrm{spl}}$ exactly one of the following holds:
 
-1. $Q$ is invertible: $Q_{\mathrm{id},+}Q_{\mathrm{id},-}\neq0$;
+1. $Q$ is invertible: $Q_+Q_-\neq0$;
 2. $Q=0$;
-3. $Q$ is a zero divisor: $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=0$ and $Q\neq0$.
+3. $Q$ is a zero divisor: $Q_+Q_-=0$ and $Q\neq0$.
 
 **Proof.** This is the three-way classification of *Norm and Invertibility in the General Split-Complex Algebra*, read in the idempotent coordinates.
 
-So the invertibles and the zero divisors do not meet, and the origin is neither. The non-invertibles are the origin and the zero divisors; they do not form an ideal, because $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$.
+So the invertibles and the zero divisors do not meet, and the origin is neither. The non-invertibles are the origin and the zero divisors; they do not form an ideal, because $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$.
 
 ### The Idempotents
 
-The idempotents are $0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$. Their intersections with the three classes are:
+The idempotents are $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. Their intersections with the three classes are:
 
 - $1$ is invertible;
 - $0$ is the zero element;
-- $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$ are zero divisors.
+- $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are zero divisors.
 
 The two nontrivial idempotents are the **primitive** zero divisors: every zero divisor is a nonzero real multiple of one of them. The origin is an idempotent, because $0^{2}=0$, and it is not a zero divisor, because the definition excludes it.
 
@@ -74,7 +74,7 @@ The roots of $+1$ are the four elements $\pm1,\pm j$, all units; the roots of $0
 The roots of $Ζ^{2}=Q$ exist exactly on the forward cone
 
 $$
-\boxed{\;\mathcal{C}=\{Q:Q_{\mathrm{id},+}\ge0,\ Q_{\mathrm{id},-}\ge0\}=\{Q:q\ge|q'|\}\;}.
+\boxed{\;\mathcal{C}=\{Q:Q_+\ge0,\ Q_-\ge0\}=\{Q:q\ge|q'|\}\;}.
 $$
 
 On the interior of the cone there are four roots; on the boundary minus the origin there are two; at the origin there is one; outside there are none. A root of an invertible element is invertible, a root of a nonzero zero divisor is a zero divisor, and the root of $0$ is $0$. The classification is *Square Roots of a General Element in the Split-Complex Algebra*.
@@ -86,26 +86,26 @@ The two algebraic norms see different classes, and the difference is the source 
 | norm | value | vanishing set | class it decides |
 |---|---|---|---|
 | $\langle Q\rangle=Q^{2}$ | $\mathbb{C}_{\mathrm{spl}}$-valued | $\{0\}$ | none; it does not decide invertibility |
-| $\langle Q\rangle_{*}=Q\bar Q$ | real, inertia $(1,1)$ | $\mathcal{N}=\mathbb{R}\Pi_{\mathrm{id},+}\cup\mathbb{R}\Pi_{\mathrm{id},-}$ | the invertibles (value $\neq0$) and the null cone (value $0$); the zero divisors are the punctured cone |
+| $\langle Q\rangle_{*}=Q\bar Q$ | real, inertia $(1,1)$ | $\mathcal{N}=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | the invertibles (value $\neq0$) and the null cone (value $0$); the zero divisors are the punctured cone |
 
 The first norm is anisotropic and sees only the origin; the second is indefinite and sees the null cone. The zero divisors are $\mathcal{N}\setminus\{0\}$, the invertibles are the complement of $\mathcal{N}$, and the origin is the only element that lies on neither side of the dichotomy.
 
 ## The Order Cone of Squares
 
-**The image of the square map is the forward cone $\mathcal{C}=\{Q:Q_{\mathrm{id},+}\ge0,Q_{\mathrm{id},-}\ge0\}=\{Q:q\ge|q'|\}$, a pointed closed convex cone; it defines a partial order on $\mathbb{C}_{\mathrm{spl}}$ compatible with addition and with multiplication by elements of the cone, and a radicand has a square root exactly when it lies in $\mathcal{C}$.**
+**The image of the square map is the forward cone $\mathcal{C}=\{Q:Q_+\ge0,Q_-\ge0\}=\{Q:q\ge|q'|\}$, a pointed closed convex cone; it defines a partial order on $\mathbb{C}_{\mathrm{spl}}$ compatible with addition and with multiplication by elements of the cone, and a radicand has a square root exactly when it lies in $\mathcal{C}$.**
 
 ### The Image of the Square
 
-For $Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ one has
+For $Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ one has
 
 $$
-Q^{2}=Q_{\mathrm{id},+}^{2}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}^{2}\Pi_{\mathrm{id},-}.
+Q^{2}=Q_+^{2}\Pi_{\mathrm{id},++}+Q_-^{2}\Pi_{\mathrm{id},--}.
 $$
 
-The two coordinates of a square are squares of real numbers, hence non-negative, and every non-negative pair is attained by choosing $Q_{\mathrm{id},\pm}=\pm\sqrt{\cdot}$. Therefore
+The two coordinates of a square are squares of real numbers, hence non-negative, and every non-negative pair is attained by choosing $Q_{\pm}=\pm\sqrt{\cdot}$. Therefore
 
 $$
-\boxed{\;\operatorname{Im}(\square)=\{Q:Q_{\mathrm{id},+}\ge0,\ Q_{\mathrm{id},-}\ge0\}\;}.
+\boxed{\;\operatorname{Im}(\square)=\{Q:Q_+\ge0,\ Q_-\ge0\}\;}.
 $$
 
 In the basis $1,j$ the inequalities are $q+q'\ge0$ and $q-q'\ge0$, that is
@@ -114,13 +114,13 @@ $$
 q\ge|q'| .
 $$
 
-The set is the closed cone of angle $90^{\circ}$ between the two null lines $\mathbb{R}\Pi_{\mathrm{id},+}$ and $\mathbb{R}\Pi_{\mathrm{id},-}$, containing the positive real axis. It is the **forward cone** of the split-complex plane.
+The set is the closed cone of angle $90^{\circ}$ between the two null lines $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$, containing the positive real axis. It is the **forward cone** of the split-complex plane.
 
 ### The Cone Is Pointed, Convex and Closed
 
 **Proposition.** The set $\mathcal{C}$ is a closed convex cone with apex $0$, and it is **pointed**: $\mathcal{C}\cap(-\mathcal{C})=\{0\}$.
 
-**Proof.** It is the image of the closed positive quadrant $\mathbb{R}_{\ge0}^{2}$ under the linear isomorphism $Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$, hence closed and convex; it is invariant under multiplication by non-negative scalars, hence a cone. A point in $\mathcal{C}\cap(-\mathcal{C})$ has both coordinates non-negative and non-positive, hence both zero.
+**Proof.** It is the image of the closed positive quadrant $\mathbb{R}_{\ge0}^{2}$ under the linear isomorphism $Q\mapsto(Q_+,Q_-)$, hence closed and convex; it is invariant under multiplication by non-negative scalars, hence a cone. A point in $\mathcal{C}\cap(-\mathcal{C})$ has both coordinates non-negative and non-positive, hence both zero.
 
 The cone is **not** the whole plane and **not** a half-plane: it has nonempty interior, the set $q>|q'|$, and two boundary rays, the non-negative halves of the two null lines.
 
@@ -129,22 +129,22 @@ The cone is **not** the whole plane and **not** a half-plane: it has nonempty in
 The cone defines a partial order on $\mathbb{C}_{\mathrm{spl}}$ by
 
 $$
-Q\succeq B\iff Q-B\in\mathcal{C}\iff Q_{\mathrm{id},+}\ge B_{+}\text{ and }Q_{\mathrm{id},-}\ge B_{-} .
+Q\succeq B\iff Q-B\in\mathcal{C}\iff Q_+\ge B_{+}\text{ and }Q_-\ge B_{-} .
 $$
 
 **Proposition.** The relation $\preceq$ is a partial order, it is compatible with addition, and it is compatible with multiplication by non-negative real scalars. It is also compatible with multiplication by elements of $\mathcal{C}$: if $Q\succeq Q'$ and $B\succeq0$ then $QB\succeq Q'B$.
 
 **Proof.** The order is the componentwise order of $\mathbb{R}^{2}$ transported by the isomorphism $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\oplus\mathbb{R}$, so the first two properties are the componentwise order of the plane. For the third, the idempotent coordinates of a product are the products of the coordinates, and the product of two non-negative reals is non-negative.
 
-The order is not total: $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$ are incomparable, since their difference $j$ has coordinates $(1,-1)$ and neither $j$ nor $-j$ lies in $\mathcal{C}$.
+The order is not total: $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are incomparable, since their difference $j$ has coordinates $(1,-1)$ and neither $j$ nor $-j$ lies in $\mathcal{C}$.
 
 ### The Square and the Order
 
 **Proposition.** The square map is monotone on $\mathcal{C}$: if $0\preceq Q\preceq B$ then $Q^{2}\preceq B^{2}$.
 
-**Proof.** In the idempotent coordinates, $0\le Q_{\mathrm{id},\pm}\le B_{\pm}$ gives $Q_{\mathrm{id},\pm}^{2}\le B_{\pm}^{2}$.
+**Proof.** In the idempotent coordinates, $0\le Q_{\pm}\le B_{\pm}$ gives $Q_{\pm}^{2}\le B_{\pm}^{2}$.
 
-**Corollary.** A radicand $Q$ has a square root exactly when $Q\succeq0$; the square root is unique in $\mathcal{C}$, namely $\sqrt{Q_{\mathrm{id},+}}\,\Pi_{\mathrm{id},+}+\sqrt{Q_{\mathrm{id},-}}\,\Pi_{\mathrm{id},-}$, and the four roots of an interior radicand are the independent sign choices in the two idempotent coordinates.
+**Corollary.** A radicand $Q$ has a square root exactly when $Q\succeq0$; the square root is unique in $\mathcal{C}$, namely $\sqrt{Q_+}\,\Pi_{\mathrm{id},++}+\sqrt{Q_-}\,\Pi_{\mathrm{id},--}$, and the four roots of an interior radicand are the independent sign choices in the two idempotent coordinates.
 
 The order cone is therefore the exact domain of the square-root problem: the forward cone is the image of the square, the set of radicands that have a root, and the order that the algebra carries. The boundary of the cone is the non-negative part of the null cone of the zero divisors, and the interior is the set of invertibles that are squares.
 
@@ -173,12 +173,12 @@ The value $+1$ has the four roots because the non-central unit $j$ is a root of 
 
 ## Summary
 
-The classes of element of the split-complex algebra are indexed by the articles of the block: the invertibles and the criterion of invertibility by the general norm article, the plain norm by the other, the annihilators by the annihilator article, the roots and the idempotents by the two central-value articles, the general roots by the square-root article, and the ideals by the Peirce article. The invertibles, the zero element and the zero divisors are the three disjoint classes of the plain product; the idempotents are $0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$, with the two nontrivial ones the primitive zero divisors; there are no nonzero nilpotents and the square-zero elements are $\{0\}$; the roots of $+1$ are the four units $\pm1,\pm j$; the roots of $-1$ are empty.
+The classes of element of the split-complex algebra are indexed by the articles of the block: the invertibles and the criterion of invertibility by the general norm article, the plain norm by the other, the annihilators by the annihilator article, the roots and the idempotents by the two central-value articles, the general roots by the square-root article, and the ideals by the Peirce article. The invertibles, the zero element and the zero divisors are the three disjoint classes of the plain product; the idempotents are $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, with the two nontrivial ones the primitive zero divisors; there are no nonzero nilpotents and the square-zero elements are $\{0\}$; the roots of $+1$ are the four units $\pm1,\pm j$; the roots of $-1$ are empty.
 
 The order cone of squares is the forward cone
 
 $$
-\mathcal{C}=\{Q:Q_{\mathrm{id},+}\ge0,Q_{\mathrm{id},-}\ge0\}=\{Q:q\ge|q'|\},
+\mathcal{C}=\{Q:Q_+\ge0,Q_-\ge0\}=\{Q:q\ge|q'|\},
 $$
 
 the image of the square map, a pointed closed convex cone. It defines the componentwise partial order of the algebra, compatible with addition and with multiplication by elements of the cone, and it is the exact domain of the square-root problem: four roots in its interior, two on its boundary minus the apex, one at the apex, none outside. Its boundary is the non-negative part of the null cone of the zero divisors, and its interior is the set of invertibles that are squares.
@@ -189,13 +189,13 @@ the image of the square map, a pointed closed convex cone. It defines the compon
 |---|---|
 | $\mathbb{C}_{\mathrm{spl}}$ | Split complex algebra |
 | $Q=q+jq'$ | General split complex number |
-| $Q_{\mathrm{id},\pm}=q\pm q'$ | Idempotent coordinates |
-| $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm j)$ | Idempotents |
-| $\mathcal{N}=\mathbb{R}\Pi_{\mathrm{id},+}\cup\mathbb{R}\Pi_{\mathrm{id},-}$ | Null cone |
+| $Q_{\pm}=q\pm q'$ | Idempotent coordinates |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+ j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- j)$ | Idempotents |
+| $\mathcal{N}=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | Null cone |
 | $\mathcal{Z}=\mathcal{N}\setminus\{0\}$ | Zero-divisor set |
-| $\mathcal{C}=\{Q:Q_{\mathrm{id},+}\ge0,Q_{\mathrm{id},-}\ge0\}=\{q\ge|q'|\}$ | Forward cone, the image of the square |
+| $\mathcal{C}=\{Q:Q_+\ge0,Q_-\ge0\}=\{q\ge|q'|\}$ | Forward cone, the image of the square |
 | $Q\succeq B\iff Q-B\in\mathcal{C}$ | The order of the forward cone |
-| $Ζ_{\pm}=\pm\sqrt{Q_{\mathrm{id},\pm}}$ | The roots in the interior of $\mathcal{C}$ |
+| $Ζ_{\pm}=\pm\sqrt{Q_{\pm}}$ | The roots in the interior of $\mathcal{C}$ |
 
 ## Further Reading
 

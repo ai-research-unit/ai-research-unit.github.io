@@ -39,7 +39,7 @@ The parent's balance separates into a force-shaped piece and a precession-shaped
 With both terms zero the pair-momentum balance becomes a conservation statement.
 
 $$
-\frac{d\Pi_{\imath}}{d\tau}=0 .
+\frac{d\mathsf{P}_{\imath}}{d\tau}=0 .
 $$
 
 **Three readings, and they are one statement.** The worldline is straight, because the momentum that would bend it is conserved. The momentum is conserved, because no term remains to change it. And the trajectory is the free one, because the balance is the free balance. A reader who wants a "nearly straight" line will not find one: there is no small parameter left to make the bending small.
@@ -88,17 +88,17 @@ The parent's balance is a matrix equation, and at the value it becomes fifteen s
 **The parent's entry.** For a pair $k\ne l$ the off-diagonal entry of the pair-momentum balance reads
 
 $$
-\frac{d\Pi_{\imath,kl}}{d\tau}
+\frac{d\mathsf{P}_{\imath,kl}}{d\tau}
 =\underbrace{\bigl(\partial_{\imath}P\bigr)_{kl}}_{\text{the density's gradient}}
 +\underbrace{[\Omega_{\imath},P]_{kl}}_{\text{the frame's rotation}}
--\underbrace{g_{4}f_{abc}A_{b,\imath}\,\Pi_{c,kl}}_{\text{the exchange}}
-+\underbrace{g_{4}\bigl(A_{a,\imath}\Pi_{kl}\bigr)}_{\text{the transport of the label}} .
+-\underbrace{g_{4}f_{abc}A_{b,\imath}\,\mathsf{P}_{c,kl}}_{\text{the exchange}}
++\underbrace{g_{4}\bigl(A_{a,\imath}\mathsf{P}_{kl}\bigr)}_{\text{the transport of the label}} .
 $$
 
 **Which terms die and which do not.** The first two carry no coupling and stand: the density's gradient and the frame's rotation are the centrifugal block's contents, and the fluid article counts them as the drive. The third and fourth carry $g_{4}$, and the third carries $f_{abc}$ as well. So at the value the balance is the first two terms against nothing:
 
 $$
-\frac{d\Pi_{\imath,kl}}{d\tau}=\bigl(\partial_{\imath}P\bigr)_{kl}+[\Omega_{\imath},P]_{kl},
+\frac{d\mathsf{P}_{\imath,kl}}{d\tau}=\bigl(\partial_{\imath}P\bigr)_{kl}+[\Omega_{\imath},P]_{kl},
 $$
 
 which is a *kinematic* identity rather than an equation of motion — it says how the momentum changes when the frame turns, and not what makes it turn.
@@ -145,7 +145,7 @@ The most common misreading of the case is to see a non-zero field strength and i
 
 **A trajectory exists only where a flow exists.** The guidance equation determines the off-diagonal flow $\Omega_{\imath,kl}=M_{\imath,kl}/(\rho_{l}-\rho_{k})$ from the field, and the flow is the case's only notion of motion. The solutions article's shells are the configurations in which the densities and the frame are given; the trajectory here is what the flow does in one of them.
 
-**On a non-degenerate shell the flow is constant.** With the potential's gradient and the frame's rotation the only terms in the balance, the flow's rate of change is fixed by the field's own profile and not by any transport. A shell whose profile is stationary therefore carries a flow that does not accelerate: the trajectory is a straight line in the frame's chart, and the straightness is the statement $\dot\Pi=0$ read geometrically.
+**On a non-degenerate shell the flow is constant.** With the potential's gradient and the frame's rotation the only terms in the balance, the flow's rate of change is fixed by the field's own profile and not by any transport. A shell whose profile is stationary therefore carries a flow that does not accelerate: the trajectory is a straight line in the frame's chart, and the straightness is the statement $\dot\mathsf{P}=0$ read geometrically.
 
 **On a degenerate shell nothing moves at all.** If a pair is degenerate the guidance equation is singular and the flow is undetermined, which the parent's article calls the case's most symmetric configuration. The vacuum $\Xi=0$ is the extreme instance: all six pairs degenerate, every frame parameter left to the constraint, no flow anywhere. A straight line needs a line to be straight along, and the vacuum supplies none.
 
@@ -177,7 +177,7 @@ Both of the parent's Wong terms carry the connection, so at $g_{4}=0$ both vanis
 
 | symbol | meaning |
 | --- | --- |
-| $\Pi_{\imath,kl}$ | the pair momentum, a matrix entry |
+| $\mathsf{P}_{\imath,kl}$ | the pair momentum, a matrix entry |
 | $q_{kl}=\rho_{k}-\rho_{l}$ | the density splitting, the pair's inertia |
 | $\Omega_{\imath}=U^{\dagger}\partial_{\imath}U$ | the frame's pure Maurer–Cartan rotation |
 | $U_{\mathrm{frm}}$ | the frame, transported by the covariant derivative |

@@ -44,7 +44,7 @@ $$
 
 **Theorem.** The idempotents of the extension are exactly $0$, $u$, $v$ and $1\otimes1$.
 
-*Proof.* In the product $\mathbb{C}\oplus\mathbb{C}$ an idempotent is a pair of idempotents of $\mathbb{C}$, and a field has only $0$ and $1$ as idempotents, since $\Pi^{2}=\Pi$ reads $\Pi(\Pi-1)=0$ and a field has no zero divisor. There are therefore $2\cdot2=4$ idempotents, and the proposition identifies two of the four as $u$ and $v$.
+*Proof.* In the product $\mathbb{C}\oplus\mathbb{C}$ an idempotent is a pair of idempotents of $\mathbb{C}$, and a field has only $0$ and $1$ as idempotents, since $Q_{\mathrm{id}}^{2}=Q_{\mathrm{id}}$ reads $Q_{\mathrm{id}}(Q_{\mathrm{id}}-1)=0$ and a field has no zero divisor. There are therefore $2\cdot2=4$ idempotents, and the proposition identifies two of the four as $u$ and $v$.
 
 ## The Two Projections
 
@@ -80,9 +80,9 @@ with $v\mathbb{C}^{\mathrm{e}}v=\mathbb{C}v$, $(1-v)\mathbb{C}^{\mathrm{e}}(1-v)
 
 ## Why the Extension Carries Them and the Algebra Does Not
 
-**Proposition.** The algebra has no non-trivial idempotent: the only $\Pi$ with $\Pi^{2}=\Pi$ are $0$ and $1$.
+**Proposition.** The algebra has no non-trivial idempotent: the only $Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}^{2}=Q_{\mathrm{id}}$ are $0$ and $1$.
 
-*Proof.* $\Pi^{2}=\Pi$ is $\Pi(\Pi-1)=0$, and the field has no zero divisor.
+*Proof.* $Q_{\mathrm{id}}^{2}=Q_{\mathrm{id}}$ is $Q_{\mathrm{id}}(Q_{\mathrm{id}}-1)=0$, and the field has no zero divisor.
 
 **Proposition.** The extension has two non-trivial idempotents, $u$ and $v$.
 

@@ -293,11 +293,11 @@ Four rule sets are collected in the corpus, and they stop at different places.
 | QED | the action and its two classical equations; it states in as many words that it has no propagator and no vertex | [QED](the-lagrangian-and-the-electroweak-theory.html) |
 | QCD | the quark, gluon and ghost propagators; the three- and four-gluon vertices and the ghost–gluon vertex | [QCD](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) |
 | $\mathrm{SU}(4)$ | the sixteen's propagators and the full vertex list: $120$ entries, $48+12$ per half | [the $\mathrm{SU}(4)$ rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html) |
-| electroweak | the five propagators and the $R_{\xi}$ family, $\frac{P}{\Pi-M^{2}}+\frac{\zeta L}{\Pi-\zeta M^{2}}$, with the $\zeta$-cancellation | [$R_{\xi}$](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html) |
+| electroweak | the five propagators and the $R_{\xi}$ family, $\frac{P}{p^{2}-M^{2}}+\frac{\zeta L}{p^{2}-\zeta M^{2}}$, with the $\zeta$-cancellation | [$R_{\xi}$](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html) |
 
 Only the QCD and $\mathrm{SU}(4)$ articles carry vertex lists, and the table says so rather than pretending otherwise. The QED article stops at the classical action; the $R_{\xi}$ article's subject is the propagator family and why the $\zeta$-dependent parts cancel, and its vertices appear only where the Ward identity needs them.
 
-The electroweak row is the one that shows the rules' dependence on stage $0$. Its propagator is not the inverse of one operator but of a family, because the fixing term's parameter $\zeta$ is a choice; the physical answers do not depend on it, and the $\zeta$-dependent parts cancel between the Goldstone and the ghost because their poles coincide at $\Pi=\zeta M^{2}$. That is a statement about pole positions and it is [the $R_{\xi}$ article's](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html), not this one's.
+The electroweak row is the one that shows the rules' dependence on stage $0$. Its propagator is not the inverse of one operator but of a family, because the fixing term's parameter $\zeta$ is a choice; the physical answers do not depend on it, and the $\zeta$-dependent parts cancel between the Goldstone and the ghost because their poles coincide at $p^{2}=\zeta M^{2}$. That is a statement about pole positions and it is [the $R_{\xi}$ article's](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html), not this one's.
 
 This section does not re-derive any of the four. Each article transcribes a standard rule set into the corpus's notation with the imported half marked, and the QED article stops earlier and says so. A reader who needs a vertex checks it in the rule article, not here.
 
@@ -367,7 +367,7 @@ Amputation and the shell make the amplitude. Multiplication by $\mathcal M$ retu
 | $\Lambda$ | a momentum cutoff |
 | $Z$ | the wave-function renormalisation, the residue at the pole |
 | $P$, $L$ | the transverse and longitudinal projectors of the $R_{\xi}$ propagator |
-| $\Pi$ | the positive momentum invariant |
+| $p^{2}$ | the positive momentum invariant |
 
 ## Further Reading
 

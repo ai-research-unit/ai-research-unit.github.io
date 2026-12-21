@@ -5,7 +5,7 @@
 
 The group of invertibles $\mathbb{B}^\times$ of the biquaternion algebra is the invertible set, the set of invertible elements, an open subset of the algebra, hence a manifold, and it carries both a group structure and the topology of that manifold. This article reads the two together: the invertibles as the complement of the null cone, the centre, the determinant and the matrix model of the general linear group, the compact subgroups, and the homotopy type of the group. The polar decomposition, the retractions onto the compact subgroups and the homotopy groups that follow are proved in *The Unitary Group of the Biquaternion Algebra*; they are quoted here for the algebraic group, and not reproved.
 
-The article is one of the three the boundary draws out of the former joint treatment of the Lie theory: the Lie algebra is *Symmetric and Antisymmetric Decomposition of the Four General Products* in Algebra, the Lie-group theory and the exponential are *Biquaternion Lie Group and Exponential Structure* in Analysis, and this article owns the algebraic group of invertibles together with the topological statements that can be read from the group alone. The topology of the group is *The Unitary Group of the Biquaternion Algebra*; the Euclidean ambient space is *The Euclidean Topology of the Biquaternion Algebra*; the zero divisors and their cone are *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*; and the invertibility criterion and the distribution of the units over the remarkable subspaces are *Regularity and Non-Regularity in the Biquaternion Algebra*.
+The article is one of the three the boundary draws out of the former joint treatment of the Lie theory: the Lie algebra is *Symmetric and Antisymmetric Decomposition of the Four General Products* in Algebra, the Lie-group theory and the exponential are *Biquaternion Lie Group and Exponential Structure* in Analysis, and this article owns the algebraic group of invertibles together with the topological statements that can be read from the group alone. The topology of the group is *The Unitary Group of the Biquaternion Algebra*; the Euclidean ambient space is *The Euclidean Topology of the Biquaternion Algebra*; the zero divisors and their cone are *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*; and the invertibility criterion and the distribution of the units over the remarkable subspaces are *Introduction to the Four Strata of Regularity and Radiality*.
 
 ## The Group of Invertibles
 
@@ -15,7 +15,7 @@ $$
 \mathbb{B}^\times = \{\tilde{Q} \in \mathbb{B} : \tilde{Q}\ \text{is invertible}\} = \{\tilde{Q}\in\mathbb{B}:\langle\tilde{Q}\rangle_{\natural}\neq0\},
 $$
 
-a group under multiplication with identity $e_t$, the inverse of an invertible element being a rational function of its coefficients (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Criterion*).
+a group under multiplication with identity $e_t$, the inverse of an invertible element being a rational function of its coefficients (*Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*).
 
 **Dimension.** $\mathbb{B}^\times$ has complex dimension $4$ and real dimension $8$; the invertibles are exactly the invertible elements, so the non-invertible elements are the null cone, the origin together with the zero divisors, and the cone is exactly the complement of the group.
 
@@ -48,6 +48,8 @@ and the real dimension of the group is the sum $6+2=8$.
 *Proof.* Multiplicativity of the determinant makes $\det$ a homomorphism, and its kernel is by definition the determinant-one group; surjectivity holds because $\det\mathsf{M}_2(Ae_t)=A^{2}$ and every nonzero complex number is a square, so the image is all of $\mathbb{C}^\times$. The determinant has nonzero gradient off the null cone, and the dimension count $6+2=8$ follows from the level set of a submersion on the complement of the critical locus.
 
 **Remark (no splitting along the centre).** The sequence does not split by the central circle: the restriction of $\det$ to $\mathbb{C}^\times e_t$ is the squaring map $A\mapsto A^{2}$, which is two-to-one, and not an isomorphism. A splitting is supplied instead by the real directions.
+
+**Remark (homogeneity of the level sets).** The special orthogonal group $\mathrm{SO}(4,\mathbb{C})$ of the norm acts transitively on each level set $\{N=c\}$ with $c\neq0$, and on the punctured null cone $\mathcal N\setminus\{0\}$. Two non-zero vectors of the same norm are carried one to the other by an isometry, by Witt's theorem; the isometry may be taken of determinant one because a reflection in a non-isotropic vector orthogonal to the target has determinant minus one and fixes the target. The statement does not make the group of units transitive: under conjugation by $\mathbb{B}^{\times}$ the level sets split into similarity classes, and the punctured null cone splits into the pure stratum and the idempotent multiples. The isometry group is much larger than the similarity group.
 
 **Proposition (the matrix identifications).** Under the isomorphism $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$ of *$M_2(\mathbb{C})$ Pauli Representation* the determinant gives
 
@@ -162,7 +164,7 @@ The group of invertibles $\mathbb{B}^\times$ is the invertible set, the compleme
 
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for the polar decomposition, the retractions, the homotopy groups and the universal cover
 - [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html), for the Euclidean sphere and the contractibility of the ambient space
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the invertibility criterion, the inverse formula and the distribution of the invertibles
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the invertibility criterion, the inverse formula and the distribution of the invertibles
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the zero divisors and their cone as the topological boundary of the group of invertibles
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the matrix model and the determinant
 - Brian C. Hall, *Lie Groups, Lie Algebras, and Representations: An Elementary Introduction* (Springer, 2nd ed. 2015).

@@ -27,7 +27,7 @@ Three of the four collapse as in the complex category, and the reason is the sam
 
 **Boundaries.** The model, the frame, the trace, the determinant, the projectors, the adjugate, the norms and the subspaces are *$M_2(\mathbb{R})$ Hyperbolic Representation*. The polar decomposition of the algebra is *Modulus–Unit Polar Decomposition of Split-Complex Numbers* and *Polar Decomposition of Split-Complex Numbers*; the one-sided operators in the abstract setting are *One-Sided Operators on a Clifford Algebra* and *Operators Acting on Two Sides*, and the commutative complex companion of this article is *Operators on the Reduced Biquaternions*.
 
-**Conventions.** The carrier has the basis $(1,j)$; a column of two real numbers is read as $x+jx'$. The operator $M_Q$ is multiplication by $Q$, with matrix $\mathsf{M}_2(Q)=qI_2+q'J$, $J=\begin{pmatrix}0&1\\1&0\end{pmatrix}$; $M_Q=L_Q=R_Q$. The two-sided operator is $L_{Q}R_{P}(X)=QXP$ on the carrier and $K_{Q,P}$ on the ambient. The split form is $g=\operatorname{diag}(1,-1)$; the idempotents are $\Pi_\pm$, with rank-one spectral matrices $\rho_\pm=\mathsf{M}_2(\Pi_\pm)$; the coordinates are $\lambda_\pm=q\pm q'$.
+**Conventions.** The carrier has the basis $(1,j)$; a column of two real numbers is read as $x+jx'$. The operator $M_Q$ is multiplication by $Q$, with matrix $\mathsf{M}_2(Q)=qI_2+q'J$, $J=\begin{pmatrix}0&1\\1&0\end{pmatrix}$; $M_Q=L_Q=R_Q$. The two-sided operator is $L_{Q}R_{P}(X)=QXP$ on the carrier and $K_{Q,P}$ on the ambient. The split form is $g=\operatorname{diag}(1,-1)$; the idempotents are $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$, with rank-one spectral matrices $\rho_+=\mathsf{M}_2(\Pi_{\mathrm{id},++})$ and $\rho_-=\mathsf{M}_2(\Pi_{\mathrm{id},--})$; the coordinates are $\lambda_\pm=q\pm q'$.
 
 ## The One-Sided Operators
 
@@ -50,8 +50,8 @@ and the three cases are exhaustive:
 | $Q$ | $\langle Q\rangle_{*}$ | rank $M_Q$ | kernel | image |
 |---|---|---|---|---|
 | $0$ | $0$ | $0$ | $\mathbb{C}_{\mathrm{spl}}$ | $0$ |
-| $\lambda_+\Pi_+$, $\lambda_+\neq0$ | $0$ | $1$ | $S_-$ | $S_+$ |
-| $\lambda_-\Pi_-$, $\lambda_-\neq0$ | $0$ | $1$ | $S_+$ | $S_-$ |
+| $\lambda_+\Pi_{\mathrm{id},++}$, $\lambda_+\neq0$ | $0$ | $1$ | $S_-$ | $S_+$ |
+| $\lambda_-\Pi_{\mathrm{id},--}$, $\lambda_-\neq0$ | $0$ | $1$ | $S_+$ | $S_-$ |
 | unit | $\neq0$ | $2$ | $0$ | $\mathbb{C}_{\mathrm{spl}}$ |
 
 **The reading.** The rank takes the three values $2,1,0$ and drops to one exactly on the two null lines. This is the first category of the block in which the one-sided operator has an intermediate rank, and it is the operator-level statement that the algebra has zero divisors.
@@ -208,7 +208,7 @@ with the one-sided operator the faithful end, which is the inverted order of the
 
 **The reading.** Both operators are conformal, for $g$ on the carrier and for $g\otimes g$ on the ambient; both have determinants that are squares; and both have a rank ladder. The ladder of the display is $\{0,1,2,4\}$ and the value $3$ is missing — a rank-three product of two rank-$\le2$ factors is impossible.
 
-**The zero-divisor case in full.** Let $Q$ be null and nonzero, $Q=\lambda_+\Pi_+$, and let $P$ be an invertible element. Then
+**The zero-divisor case in full.** Let $Q$ be null and nonzero, $Q=\lambda_+\Pi_{\mathrm{id},++}$, and let $P$ be an invertible element. Then
 
 $$
 M_Q=\lambda_+\rho_+,\qquad \operatorname{rank}=1,\qquad M_{QP}=\lambda_+\lambda_+(P)\,\rho_+,

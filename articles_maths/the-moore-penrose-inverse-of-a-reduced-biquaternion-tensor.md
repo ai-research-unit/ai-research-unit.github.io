@@ -20,7 +20,7 @@ These are the four **Penrose equations**, written with the t-product and the con
 
 **Theorem (existence and uniqueness).** Every $A\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$ has exactly one Moore-Penrose inverse.
 
-*Proof.* Write $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$. The product, the conjugate transpose and the idempotents act coordinatewise, so the four equations are equivalent to the two complex t-product Penrose systems
+*Proof.* Write $A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--}$. The product, the conjugate transpose and the idempotents act coordinatewise, so the four equations are equivalent to the two complex t-product Penrose systems
 
 $$
 A_{(i)}\ast X_{(i)}\ast A_{(i)}=A_{(i)},\quad
@@ -44,7 +44,7 @@ $$
 with $r=\min(n_1,n_2)$ and the elementwise Moore-Penrose inverse
 
 $$
-s^\dagger=s_{(1)}^\dagger\Pi_{\mathrm{id},+}+s_{(2)}^\dagger\Pi_{\mathrm{id},-},\qquad
+s^\dagger=s_{(1)}^\dagger\Pi_{\mathrm{id},++}+s_{(2)}^\dagger\Pi_{\mathrm{id},--},\qquad
 z^\dagger=\begin{cases}1/z,&z\neq0,\\0,&z=0,\end{cases}
 $$
 
@@ -78,7 +78,7 @@ The theorem of the first section can be read as a statement about the two idempo
 
 $$
 \boxed{\;
-A^\dagger=A_{(1)}^\dagger\Pi_{\mathrm{id},+}+A_{(2)}^\dagger\Pi_{\mathrm{id},-}
+A^\dagger=A_{(1)}^\dagger\Pi_{\mathrm{id},++}+A_{(2)}^\dagger\Pi_{\mathrm{id},--}
 \;},
 $$
 

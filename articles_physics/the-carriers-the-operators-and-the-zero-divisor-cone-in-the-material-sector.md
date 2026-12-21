@@ -24,7 +24,7 @@ Three things are collected in this article, and they are the three that decide h
 | the two-sided operators, their composition, adjoint and isometries | [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html) |
 | the one-sided operators and their adjoints | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
 | the zero divisors, the annihilators and the invertibles | [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |
-| the norm, Invertibility and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the involution group and the block decomposition | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 
 ## The Three Carriers and the Carrier of the Material Sector
@@ -113,24 +113,24 @@ For $N(\tilde Q)=0$ with $\tilde Q\ne0$ the map is singular; for $\tilde Q=0$ it
 **The rank drop at a null parameter.** Take a non-zero lightlike $\tilde Q=ip_0e_t+\vec p$ with $p_0=\lvert\vec p\rvert>0$ (the other sheet is the sign of $p_0$). Write $\vec p=p_0\vec n$ with $\lvert\vec n\rvert=1$. Then
 
 $$
-\tilde Q=i p_0(e_t+\vec n)=2i p_0\,\tilde\Pi_{-}(\vec n),\qquad \tilde\Pi_{-}(\vec n)=\tfrac12(e_t-i\vec n),
+\tilde Q=i p_0(e_t+\vec n)=2i p_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n),
 $$
 
-and $\tilde\Pi_{-}(\vec n)$ is a rank-one Hermitian idempotent: $\tilde\Pi^2=\tilde\Pi$, $\tilde\Pi^{*}=\tilde\Pi$, $N(\tilde\Pi)=0$. Since $\tilde Q^{*}=-2i p_0\tilde\Pi_{-}$,
+and $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent: $\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--}$, $N(\tilde\Pi_{\mathrm{id},--})=0$. Since $\tilde Q^{*}=-2i p_0\tilde\Pi_{\mathrm{id},--}$,
 
 $$
-\mathrm{Sd}_{\tilde Q}(X)=4p_0^{2}\,\tilde\Pi_{-}X\tilde\Pi_{-}.
+\mathrm{Sd}_{\tilde Q}(X)=4p_0^{2}\,\tilde\Pi_{\mathrm{id},--}X\tilde\Pi_{\mathrm{id},--}.
 $$
 
-The image is the real line $\mathbb{R}(i\tilde\Pi_{-})$ of the pure-state projector: for any $X$, the product $\tilde\Pi_{-}X\tilde\Pi_{-}$ is a scalar multiple of the rank-one matrix $\tilde\Pi_{-}$, and the scalar is $\mathrm{tr}(\tilde\Pi_{-}X)$, which for $X$ anti-Hermitian is purely imaginary. So the rank of $\mathrm{Sd}_{\tilde Q}$ on $\mathbb{B}_\Phi$ is $1$ and its kernel has real dimension $3$.
+The image is the real line $\mathbb{R}(i\tilde\Pi_{\mathrm{id},--})$ of the pure-state projector: for any $X$, the product $\tilde\Pi_{\mathrm{id},--}X\tilde\Pi_{\mathrm{id},--}$ is a scalar multiple of the rank-one matrix $\tilde\Pi_{\mathrm{id},--}$, and the scalar is $\mathrm{tr}(\tilde\Pi_{\mathrm{id},--}X)$, which for $X$ anti-Hermitian is purely imaginary. So the rank of $\mathrm{Sd}_{\tilde Q}$ on $\mathbb{B}_\Phi$ is $1$ and its kernel has real dimension $3$.
 
-**Example.** Take $\vec n=\vec e_x$ and $p_0=1$, so $\tilde Q=ie_t+\vec e_x=2i\tilde\Pi_{-}(\vec e_x)$, $\tilde\Pi_{-}(\vec e_x)=\tfrac12(e_t-i\vec e_x)$. Then
+**Example.** Take $\vec n=\vec e_x$ and $p_0=1$, so $\tilde Q=ie_t+\vec e_x=2i\tilde\Pi_{\mathrm{id},--}(\vec e_x)$, $\tilde\Pi_{\mathrm{id},--}(\vec e_x)=\tfrac12(e_t-i\vec e_x)$. Then
 
 $$
-\mathrm{Sd}_{\tilde Q}(\vec e_x)=4\,\tilde\Pi_{-}\vec e_x\tilde\Pi_{-}=4i\tilde\Pi_{-}=2\tilde Q,
+\mathrm{Sd}_{\tilde Q}(\vec e_x)=4\,\tilde\Pi_{\mathrm{id},--}\vec e_x\tilde\Pi_{\mathrm{id},--}=4i\tilde\Pi_{\mathrm{id},--}=2\tilde Q,
 $$
 
-a lightlike vector; and $\mathrm{Sd}_{\tilde Q}(ie_t-\vec e_x)=\mathrm{Sd}_{\tilde Q}(2i\tilde\Pi_{+}(\vec e_x))=0$. The map sends one direction to a null ray and annihilates the complementary null direction. The kernel is $\{X:\tilde\Pi_{-}X\tilde\Pi_{-}=0\}$, the three-dimensional space of anti-Hermitian elements whose projection on the rank-one line is zero.
+a lightlike vector; and $\mathrm{Sd}_{\tilde Q}(ie_t-\vec e_x)=\mathrm{Sd}_{\tilde Q}(2i\tilde\Pi_{\mathrm{id},++}(\vec e_x))=0$. The map sends one direction to a null ray and annihilates the complementary null direction. The kernel is $\{X:\tilde\Pi_{\mathrm{id},--}X\tilde\Pi_{\mathrm{id},--}=0\}$, the three-dimensional space of anti-Hermitian elements whose projection on the rank-one line is zero.
 
 **The cone is the singular set.** Combining the two paragraphs: the parameters $\tilde Q$ for which $\mathrm{Sd}_{\tilde Q}$ fails to be invertible are $0$ and the non-zero elements with $N(\tilde Q)=0$. On the material slice that is exactly the light cone $\mathcal N_\Phi$ together with the origin. So the zero-divisor cone of the algebra is, in this operator reading, the singular locus of the frame-change family. The same fact has a form-level reading — the characteristic set of the d'Alembertian — and an algebra-level reading — the non-invertible elements. All three are the same cone.
 
@@ -166,13 +166,13 @@ and every non-zero point of the material light cone lies in the non-pure stratum
 **Every lightlike four-momentum is an imaginary multiple of a pure-state projector.** This is the constructive form of the previous paragraph. For a non-zero lightlike element, write $p_0=\pm\lvert\vec p\rvert$ and $\vec n=\vec p/\lvert\vec p\rvert$ if $\vec p\ne0$ (if $\vec p=0$ then $p_0=0$ and the element is $0$). Then
 
 $$
-\tilde Q=i p_0e_t+\vec p=i p_0(e_t+\vec n)=2i p_0\,\tilde\Pi_{-}(\vec n),
-\qquad \tilde\Pi_{-}(\vec n)=\tfrac12(e_t-i\vec n).
+\tilde Q=i p_0e_t+\vec p=i p_0(e_t+\vec n)=2i p_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),
+\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n).
 $$
 
-The element $\tilde\Pi_{-}(\vec n)$ is a rank-one Hermitian idempotent, the pure-state projector of the informational sector, with $N(\tilde\Pi_{-})=0$ and $\tilde\Pi_{-}^{*}=\tilde\Pi_{-}$. Thus:
+The element $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent, the pure-state projector of the informational sector, with $N(\tilde\Pi_{\mathrm{id},--})=0$ and $\tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--}$. Thus:
 
-- the material light cone, minus the origin, is the set $\{2i p_0\tilde\Pi_{-}(\vec n): p_0\in\mathbb{R}\setminus\{0\},\ \lvert\vec n\rvert=1\}$;
+- the material light cone, minus the origin, is the set $\{2i p_0\tilde\Pi_{\mathrm{id},--}(\vec n): p_0\in\mathbb{R}\setminus\{0\},\ \lvert\vec n\rvert=1\}$;
 - the two sheets $p_0>0$ and $p_0<0$ are the two signs of the factor;
 - the null cone is the imaginary-scaled pure-state sphere, and the map $\tilde Q\mapsto-i\tilde Q$ carries a lightlike four-momentum to a positive multiple of a pure-state projector (up to orientation).
 
@@ -210,7 +210,7 @@ $\mathrm{Sd}_{\tilde Q}$ is invertible exactly when $N(\tilde Q)\ne0$. On the ma
 
 ### I.15.an — Every Lightlike Four-Momentum Is an Imaginary Multiple of a Pure-State Projector
 
-A non-zero lightlike $\tilde Q=ip_0e_t+p_0\vec n$ factorizes as $\tilde Q=2i p_0\tilde\Pi_{-}(\vec n)$ with $\tilde\Pi_{-}(\vec n)=\tfrac12(e_t-i\vec n)$ a rank-one Hermitian idempotent. So the material light cone is the imaginary-scaled pure-state sphere: multiplication by $i$ carries the pure states of the informational sector onto the rays of the material light cone (with the sign of $p_0$ giving the two sheets). The two sectors meet at this set, and only through the algebra's complex structure.
+A non-zero lightlike $\tilde Q=ip_0e_t+p_0\vec n$ factorizes as $\tilde Q=2i p_0\tilde\Pi_{\mathrm{id},--}(\vec n)$ with $\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n)$ a rank-one Hermitian idempotent. So the material light cone is the imaginary-scaled pure-state sphere: multiplication by $i$ carries the pure states of the informational sector onto the rays of the material light cone (with the sign of $p_0$ giving the two sheets). The two sectors meet at this set, and only through the algebra's complex structure.
 
 ### I.15.ao — The Nilpotent Stratum Misses the Material Slice
 
@@ -223,7 +223,7 @@ The zero-divisor cone splits into the pure stratum $Q_t=0$ (square-zero elements
 - The one-sided multiplications do not preserve $\mathbb{B}_\Phi$ except the real central multiples; the congruence $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ preserves it for every $\tilde Q$.
 - $N(\tilde Q)=\pm1$ congruences preserve $N$ and give the Lorentz action ($N=1$: $\mathrm{SL}(2,\mathbb{C})$, kernel $\pm1$); unitary congruences preserve $H$.
 - $\mathrm{Sd}_{\tilde Q}$ is invertible iff $N(\tilde Q)\ne0$; at a nonzero lightlike parameter the rank is $1$ and the kernel has dimension $3$.
-- The zero-divisor cone meets $\mathbb{B}_\Phi$ in the light cone; every non-zero lightlike element is $2ip_0\tilde\Pi_{-}(\vec n)$, an imaginary multiple of a pure-state projector; the nilpotent stratum meets the slice only at $0$.
+- The zero-divisor cone meets $\mathbb{B}_\Phi$ in the light cone; every non-zero lightlike element is $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$, an imaginary multiple of a pure-state projector; the nilpotent stratum meets the slice only at $0$.
 
 ## Summary of Notation
 
@@ -234,7 +234,7 @@ The zero-divisor cone splits into the pure stratum $Q_t=0$ (square-zero elements
 | $L_{\tilde Q},R_{\tilde Q_2}$ | the one-sided multiplications |
 | $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ | the congruence, the frame change |
 | $\mathcal N_\Phi$ | the light cone, $\{N=0\}\cap\mathbb{B}_\Phi$ |
-| $\tilde\Pi_{\pm}(\vec n)=\tfrac12(e_t\pm i\vec n)$ | the rank-one Hermitian idempotents (pure-state projectors) |
+| $\tilde\Pi_{\mathrm{id},++}(\vec n)=\tfrac12(e_t+i\vec n)$, $\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n)$ | the rank-one Hermitian idempotents (pure-state projectors) |
 | $N(\tilde Q)=\pm1$ | the $N$-unit congruence group, Lorentz on the slice |
 
 ## Further Reading

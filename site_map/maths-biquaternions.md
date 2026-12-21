@@ -171,14 +171,6 @@
 
 #### Algebra with the N Norm
 
-<a href="../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html">Regularity and Non-Regularity in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/zero-divisors-in-the-algebraic-structures-over-the-biquaternion-c-space.html">Zero Divisors in the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</a>
-
-<a href="../articles_maths/the-regular-stratum.html">The Regular stratum</a>
-
-<a href="../articles_maths/the-non-regular-stratum.html">The Non-Regular stratum</a>
-
 <a href="../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>
 
 <a href="../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</a>
@@ -194,24 +186,6 @@
 <a href="../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion</a>
 
 <a href="../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html">The Polar Decomposition of a Non-Regular Biquaternion</a>
-
-#### The Spectral Strata and the N Norm
-
-<a href="../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata</a>
-
-<a href="../articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
-
-<a href="../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
-
-<a href="../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
-
-<a href="../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
-
-<a href="../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum</a>
-
-<a href="../articles_maths/potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata</a>
 
 #### Algebra with the K Norm
 

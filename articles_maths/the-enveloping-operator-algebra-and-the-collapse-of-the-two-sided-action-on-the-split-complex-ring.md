@@ -29,12 +29,12 @@ The four summands are the four lines $\mathbb{R}(\Pi_i\otimes\Pi_j)$, and each i
 **Proposition.** The elements
 
 $$
-\Pi_+\otimes\Pi_+, \quad \Pi_+\otimes\Pi_-, \quad \Pi_-\otimes\Pi_+, \quad \Pi_-\otimes\Pi_-
+\Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},++}, \quad \Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},--}, \quad \Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},++}, \quad \Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},--}
 $$
 
 are orthogonal idempotents summing to $1\otimes1$, and they are $\tfrac14(1\pm j)\otimes(1\pm j)$.
 
-**Proof.** $(\Pi_i\otimes\Pi_j)^2=\Pi_i^2\otimes\Pi_j^2=\Pi_i\otimes\Pi_j$, and the products of distinct pairs vanish componentwise; the sum of the four is $(\Pi_++\Pi_-)\otimes(\Pi_++\Pi_-)=1\otimes1$. The displayed form is the expansion of $\tfrac14(1\pm j)(1\pm j)$.
+**Proof.** $(\Pi_i\otimes\Pi_j)^2=\Pi_i^2\otimes\Pi_j^2=\Pi_i\otimes\Pi_j$, and the products of distinct pairs vanish componentwise; the sum of the four is $(\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--})\otimes(\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--})=1\otimes1$. The displayed form is the expansion of $\tfrac14(1\pm j)(1\pm j)$.
 
 So $E$ is the product of four copies of $\mathbb{R}$, and its identity is $1\otimes1$, not $1$. The distinction matters for the action: the idempotent $1\otimes1$ acts as the identity operator, while each of the four small idempotents acts as a multiplication by an idempotent of the ring.
 
@@ -68,7 +68,7 @@ Every two-sided operator is therefore a one-sided one: it is the multiplication 
 
 **Proof.** The map factors as $E\to\mathbb{C}_{\mathrm{spl}}\to\operatorname{End}_{\mathbb{R}}(\mathbb{C}_{\mathrm{spl}})$, the first arrow the multiplication $m$ and the second the multiplication operator $L_Q$. The second is injective and its image has dimension two; the first is onto and its kernel has dimension $4-2=2$.
 
-In the four idempotents the kernel is spanned by the two off-diagonal ones, $\Pi_+\otimes\Pi_-$ and $\Pi_-\otimes\Pi_+$: their products $B_+C_-$ and $B_-C_+$ vanish, so they act by zero. The action sees the two diagonal coefficients of the tensor and ignores the two off-diagonal ones; the algebra $E$ is four-dimensional, the operator algebra it generates is two-dimensional, and the loss is exactly the two idempotents that mix the components.
+In the four idempotents the kernel is spanned by the two off-diagonal ones, $\Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},++}$: their products $B_+C_-$ and $B_-C_+$ vanish, so they act by zero. The action sees the two diagonal coefficients of the tensor and ignores the two off-diagonal ones; the algebra $E$ is four-dimensional, the operator algebra it generates is two-dimensional, and the loss is exactly the two idempotents that mix the components.
 
 ### The Non-Faithfulness
 
@@ -118,7 +118,7 @@ The collapse has one cause and one measure. **The cause** is the identity $BXC=X
 
 The enveloping algebra of the split ring over $\mathbb{R}$ is $\mathbb{R}^4$, with the four orthogonal idempotents $\Pi_i\otimes\Pi_j$ summing to $1\otimes1$. Its action on the ring by $\sum B_i\otimes C_i:X\mapsto\sum B_iXC_i$ collapses to $X\mapsto X\sum_iB_iC_i$, so every two-sided operator is the multiplication by a single element.
 
-The image of the action has real dimension two and its kernel has real dimension two, spanned by the two off-diagonal idempotents $\Pi_+\otimes\Pi_-$ and $\Pi_-\otimes\Pi_+$; the action is not faithful, and the two-sided operators add nothing to the one-sided ones. The composition of the operators is the multiplication of the parameters, and the image is a copy of the ring inside the endomorphism algebra.
+The image of the action has real dimension two and its kernel has real dimension two, spanned by the two off-diagonal idempotents $\Pi_{\mathrm{id},++}\otimes\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},--}\otimes\Pi_{\mathrm{id},++}$; the action is not faithful, and the two-sided operators add nothing to the one-sided ones. The composition of the operators is the multiplication of the parameters, and the image is a copy of the ring inside the endomorphism algebra.
 
 The collapse is commutativity. Over $\mathbb{C}$ it happens as well, the enveloping algebra over $\mathbb{R}$ being $\mathbb{C}\oplus\mathbb{C}$ with two of its four real parameters surviving; in a non-commutative ring it does not happen, because the left and right multiplications differ and the two-sided operators form a strictly larger family.
 

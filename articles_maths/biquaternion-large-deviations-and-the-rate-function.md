@@ -107,7 +107,7 @@ Let $X_i\in\{0,1\}$ with $\mathbb P(X_i=1)=p$, and let $q$ be a candidate empiri
 $$
 D(q\|p)=q\ln\frac{q}{p}+(1-q)\ln\frac{1-q}{1-p}.
 $$
-Equivalently, in the biquaternion diagonal model with $\tilde\rho=p\widetilde\Pi_{\mathrm{id},1}+(1-p)\widetilde\Pi_{\mathrm{id},0}$, the same number is $S(\sigma_q\|\tilde\rho)$.
+Equivalently, in the biquaternion diagonal model with $\tilde\rho=p\widetilde\Pi_{\mathrm{id},++}+(1-p)\widetilde\Pi_{\mathrm{id},--}$, the same number is $S(\sigma_q\|\tilde\rho)$.
 
 **Checks.**
 

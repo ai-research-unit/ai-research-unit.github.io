@@ -18,7 +18,7 @@ of real dimensions $2,4,8$, and the two predicates are $\det A$ and $\Delta=-4B^
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$; the spin generators are $S_k=\tfrac12 iE_k=\tfrac12\sigma_k$, Hermitian, and the axis generator is $S\cdot n=\tfrac12n\cdot\sigma$. The projection is $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$ and $P_{\perp}=\mathrm I_2-P$. $N=\det$, $B^2=\det-\tfrac14\tau^2$, $\Delta=-4B^2$.
 
-**Boundaries.** The predicates and the sectors are defined in [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The predicates and the sectors are defined in [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $P$ a rank-one projection, $\lambda$ a complex number, $\nu$ the companion nilpotent, $X_\pm$ the two parts of a Dirac spinor, $M$ the multiplier of an exchange.
 
@@ -44,7 +44,7 @@ of real dimensions $2,4,8$, and the two predicates are $\det A$ and $\Delta=-4B^
 $$
 (S\cdot n)P=+\tfrac12P,\qquad (S\cdot n)P_{\perp}=-\tfrac12P_{\perp},
 $$
-verified exactly. This is the matrix form of $\vec u\tilde\Pi_{\mathrm{id},\pm}=\mp i\tilde\Pi_{\mathrm{id},\pm}$, because $S\cdot n$ times $i$ is $\tfrac i2n\cdot\sigma$ and $n\cdot\sigma P=P$.
+verified exactly. This is the matrix form of $\vec u\tilde\Pi_{\mathrm{id},++}=- i\tilde\Pi_{\mathrm{id},++},\quad \vec u\tilde\Pi_{\mathrm{id},--}=+ i\tilde\Pi_{\mathrm{id},--}$, because $S\cdot n$ times $i$ is $\tfrac i2n\cdot\sigma$ and $n\cdot\sigma P=P$.
 
 **The companion nilpotent.** In the corner $P_{\perp}M_2P$,
 $$

@@ -2,15 +2,15 @@
 
 ## Introduction
 
-This article reads the roots of zero and the nilpotents of the multiplication and of the four general products. For the **multiplication** the result is an **absence**: the only element with $\breve Q^{2}=0$ is $\breve Q=0$, and there is **no nonzero nilpotent**, because the algebra is reduced. The algebra is the direct product $\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$ of two fields and has no nilpotent elements beyond $0$; its radical is trivial.
+This article reads the roots of zero and the nilpotents of the multiplication and of the four general products. For the **multiplication** the result is an **absence**: the only element with $\breve Q^{2}=0$ is $\breve Q=0$, and there is **no nonzero nilpotent**, because the algebra is reduced. The algebra is the direct product $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$ of two fields and has no nilpotent elements beyond $0$; its radical is trivial.
 
 The higher products are read **product by product**, because the roots of zero of a product depend on the product and not on the space. The results are:
 $$
 \breve Q_{1}\breve Q_{2}=0\ \text{on}\ \breve Q_{1}=\breve Q_{2} \iff \breve Q_{1}=0,\qquad
-\breve Q_{\mathrm{ts}}\breve Q=0 \iff \breve Q\in\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-},
+\breve Q_{\mathrm{ts}}\breve Q=0 \iff \breve Q\in\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--},
 $$
 $$
-\breve Q \breve Q^{*}=0 \iff \breve Q\in\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-},\qquad
+\breve Q \breve Q^{*}=0 \iff \breve Q\in\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--},\qquad
 \breve Q_{\mathrm{ts}}\breve Q^{*}=0 \iff \breve Q=0 .
 $$
 The two **bilinear** products split: the general plain bilinear product has no nonzero square-zero element, and the general tessarine bilinear product has the two idempotent lines. The two **sesquilinear** products split the other way: the general plain sesquilinear product has the two lines, and the general tessarine sesquilinear product has none. The two lines are the **same** set for every one of the three products that have a nonzero square-zero element, namely the null cone of the reduced norm.
@@ -25,9 +25,9 @@ The two **bilinear** products split: the general plain bilinear product has no n
 
 **Theorem (the roots of zero).** The solutions of $\breve Q^{2}=0$ in the multiplication are the single element $\breve Q=0$.
 
-*Proof.* In the idempotent coordinates $\breve Q=(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ the product is componentwise, so $\breve Q^{2}=(Q_{\mathrm{id},+}^{2},Q_{\mathrm{id},-}^{2})$ (*Introduction to the Algebra of the Reduced Biquaternions*). The equation $\breve Q^{2}=0$ is the pair $Q_{\mathrm{id},+}^{2}=0$, $Q_{\mathrm{id},-}^{2}=0$; a complex number of square zero is $0$, so $Q_{\mathrm{id},+}=Q_{\mathrm{id},-}=0$ and $\breve Q=0$.
+*Proof.* In the idempotent coordinates $\breve Q=(Q_+,Q_-)$ the product is componentwise, so $\breve Q^{2}=(Q_+^{2},Q_-^{2})$ (*Introduction to the Algebra of the Reduced Biquaternions*). The equation $\breve Q^{2}=0$ is the pair $Q_+^{2}=0$, $Q_-^{2}=0$; a complex number of square zero is $0$, so $Q_+=Q_-=0$ and $\breve Q=0$.
 
-**Corollary (the two lines are not roots of zero of the multiplication).** The nonzero elements of the two idempotent lines are zero divisors, $Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}\cdot\Pi_{\mathrm{id},-}=Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}\cdot\Pi_{\mathrm{id},+}=0$, but they are not square-zero: $(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+})^{2}=Q_{\mathrm{id},+}^{2}\Pi_{\mathrm{id},+}\neq0$ for $Q_{\mathrm{id},+}\neq0$, and $(Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})^{2}=Q_{\mathrm{id},-}^{2}\Pi_{\mathrm{id},-}\neq0$ for $Q_{\mathrm{id},-}\neq0$.
+**Corollary (the two lines are not roots of zero of the multiplication).** The nonzero elements of the two idempotent lines are zero divisors, $Q_+\Pi_{\mathrm{id},++}\cdot\Pi_{\mathrm{id},--}=Q_-\Pi_{\mathrm{id},--}\cdot\Pi_{\mathrm{id},++}=0$, but they are not square-zero: $(Q_+\Pi_{\mathrm{id},++})^{2}=Q_+^{2}\Pi_{\mathrm{id},++}\neq0$ for $Q_+\neq0$, and $(Q_-\Pi_{\mathrm{id},--})^{2}=Q_-^{2}\Pi_{\mathrm{id},--}\neq0$ for $Q_-\neq0$.
 
 ### The Algebra Is Reduced
 
@@ -37,7 +37,7 @@ The two **bilinear** products split: the general plain bilinear product has no n
 
 **Theorem (the algebra is reduced and semisimple).** The multiplication has no nonzero nilpotent; the nilradical is $\{0\}$ and the Jacobson radical is $\{0\}$; the algebra is semisimple, being a direct product of two fields.
 
-*Proof.* The multiplication is commutative and associative, and the algebra is the direct product $\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$ of two fields (*Reduced Biquaternion Space*); in a direct product of fields an element is nilpotent iff both coordinates are nilpotent, and a field has no nonzero nilpotent, so the coordinates vanish and the element is $0$. A commutative algebra that is a direct product of fields is semisimple, and its Jacobson radical is the intersection of the maximal ideals, which is $\mathbb{C}\Pi_{\mathrm{id},+}\cap\mathbb{C}\Pi_{\mathrm{id},-}=\{0\}$ (*Zero Divisors of the Algebra of the Reduced Biquaternions*, §*The Maximal Ideals*).
+*Proof.* The multiplication is commutative and associative, and the algebra is the direct product $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$ of two fields (*Reduced Biquaternion Space*); in a direct product of fields an element is nilpotent iff both coordinates are nilpotent, and a field has no nonzero nilpotent, so the coordinates vanish and the element is $0$. A commutative algebra that is a direct product of fields is semisimple, and its Jacobson radical is the intersection of the maximal ideals, which is $\mathbb{C}\Pi_{\mathrm{id},++}\cap\mathbb{C}\Pi_{\mathrm{id},--}=\{0\}$ (*Zero Divisors of the Algebra of the Reduced Biquaternions*, §*The Maximal Ideals*).
 
 **Remark (the reduction is the structure).** The absence of nilpotents is not an accident of the coefficients: the algebra is a direct product of two copies of the field $\mathbb{C}$, hence reduced for every coefficient field, and the two squares of a general element are read componentwise. The idempotent coordinates are the reason: squaring is squaring in each coordinate, and $\mathbb{C}$ has no nilpotent.
 
@@ -52,29 +52,29 @@ For a product $\star$ the **square-zero set** is $\{\breve Q:\breve Q\star \brev
 | product | square-zero set | nilpotent set | nilpotency index |
 |---|---|---|---|
 | general plain bilinear ($\breve Q_{1}\breve Q_{2}$) | $\{0\}$ | $\{0\}$ | none |
-| general tessarine bilinear ($\breve Q_{\mathrm{ts},1}\breve Q_{2}$) | $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$ | $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$ | $2$ |
-| general plain sesquilinear ($\breve Q_{1}\breve Q_{2}^{*}$) | $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$ | $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$ | $2$ |
-| general tessarine sesquilinear ($\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$) | $\{0\}$ | $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$ | $3$ |
+| general tessarine bilinear ($\breve Q_{\mathrm{ts},1}\breve Q_{2}$) | $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$ | $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$ | $2$ |
+| general plain sesquilinear ($\breve Q_{1}\breve Q_{2}^{*}$) | $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$ | $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$ | $2$ |
+| general tessarine sesquilinear ($\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$) | $\{0\}$ | $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$ | $3$ |
 
 **Theorem (the plain bilinear product and the tessarine sesquilinear product).** The multiplication $\breve Q_{1}\breve Q_{2}$ has square-zero set $\{0\}$, and the tessarine sesquilinear product $\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$ has square-zero set $\{0\}$ as well.
 
 *Proof.* The multiplication is the theorem of the previous section. For the tessarine sesquilinear product, the diagonal is
 $$
-\breve Q_{\mathrm{ts}}\breve Q^{*}=(|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2})-\bigl(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{sc}}\bigr)i\vec u_{\mathrm r},
+\breve Q_{\mathrm{ts}}\breve Q^{*} = (|Q_t|^{2} + |Q_r|^{2}) - \bigl(-Q_t\bar Q_r + Q_r\bar Q_t\bigr)\vec u_{\mathrm r}, 
 $$
-so $\breve Q_{\mathrm{ts}}\breve Q^{*}=0$ requires $|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}=0$, which forces $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=0$; hence $\breve Q=0$.
+so $\breve Q_{\mathrm{ts}}\breve Q^{*}=0$ requires $|Q_t|^{2} + |Q_r|^{2} = 0$, which forces $Q_t = Q_r = 0$; hence $\breve Q=0$.
 
 **Theorem (the tessarine bilinear product and the plain sesquilinear product).** The tessarine bilinear product $\breve Q_{\mathrm{ts},1}\breve Q_{2}$ and the plain sesquilinear product $\breve Q_{1}\breve Q_{2}^{*}$ have the same nonzero square-zero set, the two idempotent lines
 $$
-\boxed{\; \bigl\{\breve Q\neq0:\breve Q_{\mathrm{ts}}\breve Q=0\bigr\}=\mathbb{C}^{\times}\Pi_{\mathrm{id},+}\cup\mathbb{C}^{\times}\Pi_{\mathrm{id},-}=\bigl\{\breve Q\neq0:\breve Q \breve Q^{*}=0\bigr\}=\mathcal{N} \;},
+\boxed{\; \bigl\{\breve Q\neq0:\breve Q_{\mathrm{ts}}\breve Q=0\bigr\}=\mathbb{C}^{\times}\Pi_{\mathrm{id},++}\cup\mathbb{C}^{\times}\Pi_{\mathrm{id},--}=\bigl\{\breve Q\neq0:\breve Q \breve Q^{*}=0\bigr\}=\mathcal{N} \;},
 $$
 the null cone of the reduced norm.
 
-*Proof.* $\breve Q_{\mathrm{ts}}\breve Q=(Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2})+0\cdot i\vec u_{\mathrm r}$, a scalar, so $\breve Q_{\mathrm{ts}}\breve Q=0$ iff $Q_{\mathrm{sc}}^{2}=Q_{\mathrm{vect}}^{2}$, which is the null cone $\mathcal{N}$ (*Zero Divisors of the Algebra of the Reduced Biquaternions*). For the plain sesquilinear product,
+*Proof.* $\breve Q_{\mathrm{ts}}\breve Q = (Q_t^{2} + Q_r^{2})$, a scalar, so $\breve Q_{\mathrm{ts}}\breve Q=0$ iff $Q_t^{2} = -Q_r^{2}$, which is the null cone $\mathcal{N}$ (*Zero Divisors of the Algebra of the Reduced Biquaternions*). For the plain sesquilinear product,
 $$
-\breve Q \breve Q^{*}=(|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2})+\bigl(-Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{sc}}\bigr)i\vec u_{\mathrm r},
+\breve Q\breve Q^{*} = (|Q_t|^{2} - |Q_r|^{2}) + \bigl(Q_t\bar Q_r + Q_r\bar Q_t\bigr)\vec u_{\mathrm r}, 
 $$
-and this vanishes iff $|Q_{\mathrm{sc}}|^{2}=|Q_{\mathrm{vect}}|^{2}$ and $Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}}=Q_{\mathrm{vect}}\bar Q_{\mathrm{sc}}$. The two conditions force $Q_{\mathrm{vect}}=\pm Q_{\mathrm{sc}}$: writing $Q_{\mathrm{sc}}=|Q_{\mathrm{sc}}|\exp(i\theta_{\mathrm{pha}})$ and $Q_{\mathrm{vect}}=|Q_{\mathrm{vect}}|\exp(i\theta_{\mathrm{phb}})$, the first gives $|Q_{\mathrm{sc}}|=|Q_{\mathrm{vect}}|$ and the second gives $\exp(i(\theta_{\mathrm{pha}}-\theta_{\mathrm{phb}}))=\pm1$, that is $Q_{\mathrm{vect}}=\pm Q_{\mathrm{sc}}$, which is the null cone $\mathcal{N}$ again. Conversely $Q_{\mathrm{vect}}=Q_{\mathrm{sc}}$ gives $|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{sc}}|^{2}=0$ and $-Q_{\mathrm{sc}}\bar Q_{\mathrm{sc}}+Q_{\mathrm{sc}}\bar Q_{\mathrm{sc}}=0$, and $Q_{\mathrm{vect}}=-Q_{\mathrm{sc}}$ gives $-Q_{\mathrm{sc}}(-\bar Q_{\mathrm{sc}})+(-Q_{\mathrm{sc}})\bar Q_{\mathrm{sc}}=0$, so both lines are square-zero.
+and this vanishes iff $|Q_t|^{2} = |Q_r|^{2}$ and $iQ_t\bar Q_r = -iQ_r\bar Q_t$. The two conditions force $Q_r = \pm iQ_t$: writing $Q_t = |Q_t|\exp(i\theta_{\mathrm{pha}})$ and $Q_r = i|Q_r|\exp(i\theta_{\mathrm{phb}})$, the first gives $|Q_t| = |Q_r|$ and the second gives $\exp(i(\theta_{\mathrm{pha}}-\theta_{\mathrm{phb}}))=\pm1$, that is $Q_r = \pm iQ_t$, which is the null cone $\mathcal{N}$ again. Conversely $-iQ_r = Q_t$ gives $0 = 0$ and $0 = 0$, and $-iQ_r = -Q_t$ gives $-Q_t(-\bar Q_t) + (-Q_t)\bar Q_t = 0$, so both lines are square-zero.
 
 ### The Two Products Split Differently
 
@@ -88,7 +88,7 @@ and this vanishes iff $|Q_{\mathrm{sc}}|^{2}=|Q_{\mathrm{vect}}|^{2}$ and $Q_{\m
 
 **The multiplication has no nonzero nilpotent: its nilpotent set is $\{0\}$.**
 
-*Proof.* An element is nilpotent in the multiplication iff some $\breve Q^{n}=0$; in the idempotent coordinates $\breve Q^{n}=(Q_{\mathrm{id},+}^{n},Q_{\mathrm{id},-}^{n})$, and $Q_{\mathrm{id},+}^{n}=Q_{\mathrm{id},-}^{n}=0$ iff $Q_{\mathrm{id},+}=Q_{\mathrm{id},-}=0$; so the only nilpotent is $0$. The statement is the one of §*The Algebra Is Reduced*, and it is repeated here because the article reads the nilpotents of all four products.
+*Proof.* An element is nilpotent in the multiplication iff some $\breve Q^{n}=0$; in the idempotent coordinates $\breve Q^{n}=(Q_+^{n},Q_-^{n})$, and $Q_+^{n}=Q_-^{n}=0$ iff $Q_+=Q_-=0$; so the only nilpotent is $0$. The statement is the one of §*The Algebra Is Reduced*, and it is repeated here because the article reads the nilpotents of all four products.
 
 ### The Nilpotents of the Non-Associative Products
 
@@ -102,21 +102,21 @@ so the tessarine bilinear product and the plain sesquilinear product are nilpote
 
 *Proof.* Both square-zero sets are the cone by the theorems above; an element whose square vanishes has every left-nested higher power vanishing as well, so the index is two.
 
-**Theorem (index three of the tessarine sesquilinear product).** For $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}$ with $Q_{\mathrm{id},+}\neq0$,
+**Theorem (index three of the tessarine sesquilinear product).** For $\breve Q=Q_+\Pi_{\mathrm{id},++}$ with $Q_+\neq0$,
 $$
 \breve Q_{\mathrm{ts}}\breve Q^{*}\neq0,\qquad (\breve Q_{\mathrm{ts}}\breve Q^{*})_{\mathrm{ts}}\breve Q^{*}=0,
 $$
-and likewise for $\breve Q=Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$; the tessarine sesquilinear product has nilpotency index three on the two lines and no nilpotent outside them.
+and likewise for $\breve Q=Q_-\Pi_{\mathrm{id},--}$; the tessarine sesquilinear product has nilpotency index three on the two lines and no nilpotent outside them.
 
-*Proof.* Write $\breve Q=Q_{\mathrm{sc}}(1+i\vec u_{\mathrm r})=2Q_{\mathrm{sc}}\Pi_{\mathrm{id},+}=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}$. Then $\breve Q_{\mathrm{ts}}=Q_{\mathrm{sc}}(1-i\vec u_{\mathrm r})=2Q_{\mathrm{sc}}\Pi_{\mathrm{id},-}$ and $\breve Q^{*}=\bar Q_{\mathrm{sc}}(1-i\vec u_{\mathrm r})=2\bar Q_{\mathrm{sc}}\Pi_{\mathrm{id},-}$, so
+*Proof.* Write $\breve Q = Q_t(1 + i\vec u_{\mathrm r}) = 2Q_t\Pi_{\mathrm{id},++} = Q_+\Pi_{\mathrm{id},++}$. Then $\breve Q_{\mathrm{ts}} = Q_t(1 - i\vec u_{\mathrm r}) = 2Q_t\Pi_{\mathrm{id},--}$ and $\breve Q^{*} = \bar Q_t(1 - i\vec u_{\mathrm r}) = 2\bar Q_t\Pi_{\mathrm{id},--}$, so
 $$
-\breve Q_{\mathrm{ts}}\breve Q^{*}=Q_{\mathrm{sc}}(1-i\vec u_{\mathrm r})\bar Q_{\mathrm{sc}}(1-i\vec u_{\mathrm r})=|Q_{\mathrm{sc}}|^{2}(1-i\vec u_{\mathrm r})^{2}=2|Q_{\mathrm{sc}}|^{2}(1-i\vec u_{\mathrm r})\neq0,
+\breve Q_{\mathrm{ts}}\breve Q^{*} = Q_t(1 - i\vec u_{\mathrm r})\bar Q_t(1 - i\vec u_{\mathrm r}) = |Q_t|^{2}(1 - i\vec u_{\mathrm r})^{2} = 2|Q_t|^{2}(1 - i\vec u_{\mathrm r}) \neq 0, 
 $$
-a nonzero element of the second idempotent line. The next power is $(\breve Q_{\mathrm{ts}}\breve Q^{*})_{\mathrm{ts}}\breve Q^{*}$: the tessarine sign of $2|Q_{\mathrm{sc}}|^{2}(1-i\vec u_{\mathrm r})$ is $2|Q_{\mathrm{sc}}|^{2}(1+i\vec u_{\mathrm r})$, and its product with $\breve Q^{*}=\bar Q_{\mathrm{sc}}(1-i\vec u_{\mathrm r})$ is $2|Q_{\mathrm{sc}}|^{2}\bar Q_{\mathrm{sc}}(1+i\vec u_{\mathrm r})(1-i\vec u_{\mathrm r})=2|Q_{\mathrm{sc}}|^{2}\bar Q_{\mathrm{sc}}(1-(i\vec u_{\mathrm r})^{2})=0$. So the index is three. Outside the two lines both idempotent coordinates $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ are nonzero, and in the idempotent coordinates the product reads $(x_{1},x_{2})\star(w_{1},w_{2})=(x_{2}\bar w_{2},\,x_{1}\bar w_{1})$, so the left-nested powers obey $x_{n+1}=y_{n}\bar Q_{\mathrm{id},-}$ and $y_{n+1}=x_{n}\bar Q_{\mathrm{id},+}$; every coordinate of $\breve Q^{\star n}$ is a product of a power of $Q_{\mathrm{id},+}$ or $Q_{\mathrm{id},-}$ with a conjugate power, hence nonzero, and no power vanishes.
+a nonzero element of the second idempotent line. The next power is $(\breve Q_{\mathrm{ts}}\breve Q^{*})_{\mathrm{ts}}\breve Q^{*}$: the tessarine sign of $2|Q_t|^{2}(1 - i\vec u_{\mathrm r})$ is $2|Q_t|^{2}(1 + i\vec u_{\mathrm r})$, and its product with $\breve Q^{*} = \bar Q_t(1 - i\vec u_{\mathrm r})$ is $2|Q_t|^{2}\bar Q_t(1 + i\vec u_{\mathrm r})(1 - i\vec u_{\mathrm r}) = 2|Q_t|^{2}\bar Q_t(1 + \vec u_{\mathrm r}^{2}) = 0$. So the index is three. Outside the two lines both idempotent coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ are nonzero, and in the idempotent coordinates the product reads $(x_{1},x_{2})\star(w_{1},w_{2})=(x_{2}\bar w_{2},\,x_{1}\bar w_{1})$, so the left-nested powers obey $x_{n+1}=y_{n}\bar Q_-$ and $y_{n+1}=x_{n}\bar Q_+$; every coordinate of $\breve Q^{\star n}$ is a product of a power of $Q_+$ or $Q_-$ with a conjugate power, hence nonzero, and no power vanishes.
 
-**Corollary (the nilpotent set of every product is the two lines).** For the three products that have a nonzero nilpotent, the nilpotent set is the null cone $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$, and the nilpotency index is the one of the table; the multiplication has no nonzero nilpotent.
+**Corollary (the nilpotent set of every product is the two lines).** For the three products that have a nonzero nilpotent, the nilpotent set is the null cone $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$, and the nilpotency index is the one of the table; the multiplication has no nonzero nilpotent.
 
-**Remark (the glyph).** The nilpotents of the reduced biquaternion layer carry, in the convention of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, the plain capital and **no tilde**, $\Pi_{\mathrm{nil}}$; but the only nilpotents here lie on the two idempotent lines and are already named by the idempotents, so this article names none of them and reads them as the cone.
+**Remark (the glyph).** The nilpotents of the reduced biquaternion layer carry, in the convention of *Special Element and Peirce Conventions*, §*The Nilpotent Convention*, the plain capital and **no tilde**, $Q_{\mathrm{nil}}$; but the only nilpotents here lie on the two idempotent lines and are already named by the idempotents, so this article names none of them and reads them as the cone.
 
 ## The Radical
 
@@ -134,7 +134,7 @@ and the algebra is semisimple and Artinian.
 
 ## Summary
 
-The roots of zero of the multiplication are the single element $\breve Q=0$; the multiplication has **no nonzero nilpotent**, the algebra is **reduced**, its nilradical and its Jacobson radical are $\{0\}$, and it is semisimple, being the direct product $\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$ of two fields. Read product by product, the four general products give:
+The roots of zero of the multiplication are the single element $\breve Q=0$; the multiplication has **no nonzero nilpotent**, the algebra is **reduced**, its nilradical and its Jacobson radical are $\{0\}$, and it is semisimple, being the direct product $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$ of two fields. Read product by product, the four general products give:
 
 | product | square-zero set | nilpotent set | index |
 |---|---|---|---|
@@ -143,17 +143,17 @@ The roots of zero of the multiplication are the single element $\breve Q=0$; the
 | general plain sesquilinear ($\breve Q_{1}\breve Q_{2}^{*}$) | the two lines | the two lines | $2$ |
 | general tessarine sesquilinear ($\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*}$) | $\{0\}$ | the two lines | $3$ |
 
-The two **bilinear** products split in opposite ways — the plain one has no nonzero square-zero element, $\breve Q_{\mathrm{ts}}\breve Q=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ being a scalar vanishing only on the cone, and the tessarine one has the cone — and the two **sesquilinear** products split the other way — the plain one has the cone, $\breve Q \breve Q^{*}=(|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2})+(-Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{sc}})i\vec u_{\mathrm r}$ vanishing only at $Q_{\mathrm{vect}}=\pm Q_{\mathrm{sc}}$, and the tessarine one has none, since $\breve Q_{\mathrm{ts}}\breve Q^{*}$ has scalar part $|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}$. Every nonzero nilpotent of every product lies on the null cone $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$, at index two for the tessarine bilinear and the plain sesquilinear products and at index three for the tessarine sesquilinear product.
+The two **bilinear** products split in opposite ways — the plain one has no nonzero square-zero element, $\breve Q_{\mathrm{ts}}\breve Q = Q_t^{2} + Q_r^{2}$ being a scalar vanishing only on the cone, and the tessarine one has the cone — and the two **sesquilinear** products split the other way — the plain one has the cone, $\breve Q\breve Q^{*} = (|Q_t|^{2} - |Q_r|^{2}) + (Q_t\bar Q_r + Q_r\bar Q_t)\vec u_{\mathrm r}$ vanishing only at $Q_r = \pm iQ_t$, and the tessarine one has none, since $\breve Q_{\mathrm{ts}}\breve Q^{*}$ has scalar part $|Q_t|^{2} + |Q_r|^{2}$. Every nonzero nilpotent of every product lies on the null cone $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$, at index two for the tessarine bilinear and the plain sesquilinear products and at index three for the tessarine sesquilinear product.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\breve Q^{2}=0$ | the root-of-zero equation of the multiplication, with the single solution $\breve Q=0$ |
-| $\breve Q_{\mathrm{ts}}\breve Q=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | the diagonal of the tessarine bilinear product, vanishing on the two lines |
-| $\breve Q \breve Q^{*}=(\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2})+(-Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{sc}})i\vec u_{\mathrm r}$ | the diagonal of the plain sesquilinear product, vanishing on the two lines |
-| $\breve Q_{\mathrm{ts}}\breve Q^{*}=(\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2})-(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{sc}})i\vec u_{\mathrm r}$ | the diagonal of the tessarine sesquilinear product, vanishing only at $0$ |
-| $\mathbb{C}\Pi_{\mathrm{id},+}\cup\mathbb{C}\Pi_{\mathrm{id},-}$ | the nilpotent set of every product that has one, the null cone |
+| $\breve Q_{\mathrm{ts}}\breve Q = Q_t^{2} + Q_r^{2}$ | the diagonal of the tessarine bilinear product, vanishing on the two lines |
+| $\breve Q\breve Q^{*} = (\lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2}) + (Q_t\bar Q_r + Q_r\bar Q_t)\vec u_{\mathrm r}$ | the diagonal of the plain sesquilinear product, vanishing on the two lines |
+| $\breve Q_{\mathrm{ts}}\breve Q^{*} = (\lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}) - (-Q_t\bar Q_r + Q_r\bar Q_t)\vec u_{\mathrm r}$ | the diagonal of the tessarine sesquilinear product, vanishing only at $0$ |
+| $\mathbb{C}\Pi_{\mathrm{id},++}\cup\mathbb{C}\Pi_{\mathrm{id},--}$ | the nilpotent set of every product that has one, the null cone |
 | index $2$, index $3$ | the nilpotency index of the non-associative products |
 | $\operatorname{rad}\mathbb{B}_{\mathrm{red}}=\{0\}$ | the trivial radical, the semisimplicity |
 

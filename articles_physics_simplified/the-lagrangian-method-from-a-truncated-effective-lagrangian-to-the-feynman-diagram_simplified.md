@@ -84,7 +84,7 @@ It is not a derivation of the quantisation (the promotion is a postulate, stated
 First, the quadratic part may not be invertible. For the connection the unfixed kernel is $p^{2}\delta_{\imath\jmath}-p_{\imath}p_{\jmath}$, which annihilates the momentum itself: $(p^{2}\delta_{\imath\jmath}-p_{\imath}p_{\jmath})p_{\jmath}=p^{2}p_{\imath}-p_{\imath}p^{2}=0$, so there is no inverse and no propagator. The statement is not numerical — the spectrum is $\{p^{2},p^{2},0\}$ exactly, since $p^{2}p_{\imath}-p_{\imath}(p\cdot p)=0$ identically, so $p$ is a zero eigenvector for every momentum. Adding $M^{2}\delta_{\imath\jmath}$ moves that eigenvalue to $M^{2}$ and leaves the other two at $p^{2}+M^{2}$, so the deformed kernel is invertible with smallest eigenvalue $M^{2}$. The zero mode is the orbit of the local symmetry seen at the level of the free theory. The repair is a fixing condition at the price of two new sectors: adding $-\tfrac{1}{2\zeta}(\partial\cdot A)^{2}$ makes the kernel invertible and the Faddeev–Popov identity supplies the ghost determinant that keeps unitarity, giving the $R_{\xi}$ family
 
 $$
-\frac{P}{\Pi-M^{2}}+\frac{\zeta L}{\Pi-\zeta M^{2}},
+\frac{P}{p^{2}-M^{2}}+\frac{\zeta L}{p^{2}-\zeta M^{2}},
 $$
 
 with $\zeta=1$ the Feynman–'t Hooft choice (pole at the physical mass), $\zeta=0$ the Landau choice (transverse part alone) and $\zeta\to\infty$ the Proca propagator (unitary gauge, Goldstones removed). The boundary is structural, not the algebra's: the kernel is singular because the density is invariant under a local transformation, a property of any transcription; what the algebra adds is the axis of the deformation, not the existence of the zero mode.

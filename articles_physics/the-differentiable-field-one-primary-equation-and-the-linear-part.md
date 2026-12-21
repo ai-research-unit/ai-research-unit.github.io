@@ -122,7 +122,7 @@ The step from a fixed amplitude to a **discrete** charge is the programme's, and
 
 ### Singularities That Carry the Particle Data
 
-The singular locus of a solution is the branch set of the generating function, $d\Pi/dG=0$, and it is simultaneously the singularity of the semi-derivative, of the electromagnetic field and of the effective geometry — one locus, three readings, which is the programme's answer to why a particle's charge, its field and its gravitational effect share an origin. The coincidence is derived there rather than assumed; what belongs here is that this route produces it.
+The singular locus of a solution is the branch set of the generating function, $d\mathcal{F}/dG=0$, and it is simultaneously the singularity of the semi-derivative, of the electromagnetic field and of the effective geometry — one locus, three readings, which is the programme's answer to why a particle's charge, its field and its gravitational effect share an origin. The coincidence is derived there rather than assumed; what belongs here is that this route produces it.
 
 ## What It Costs
 
@@ -213,7 +213,7 @@ The last is the fork. Conjugation first gives the two strata and the corpus's qu
 | $L$, $R$ | The left and right semi-derivatives in $dF=L\,dZ\,R$ |
 | $Ξ$ | The left semi-derivative in the spinor splitting $d\digamma_{\mathrm{frm}}=Ξ\,dZ\,\zeta$ |
 | $\digamma_{\mathrm{frm}}$, $\zeta$ | The two $SL(2,\mathbb{C})$-spinors of that splitting |
-| $\Pi$, $G$ | The generating function and the projective coordinate it resolves |
+| $\mathcal{F}$, $G$ | The generating function and the projective coordinate it resolves |
 | $F_{\imath\jmath}$, $A_{\imath}$ | The field tensor and the potential the condition carries |
 | $q$ | The electric charge, $q=N/4$ in the programme's units, $N$ the winding number and not the norm |
 | $\sigma$ | The automorphism invariant $z_1^2+z_2^2+z_3^2$ of the complex three-vector |

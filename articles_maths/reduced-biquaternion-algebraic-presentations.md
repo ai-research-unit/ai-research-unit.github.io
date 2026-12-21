@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Beside the four-vector, the matrix and the polar readings, the reduced biquaternion element is written in three algebraic presentations that name its structure rather than its numbers: the **Clifford identification**, which builds the algebra from the two two-dimensional real Clifford algebras; the **idempotent-coordinate representation**, which sends the element to the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ of complex numbers; and the **quotient presentation**, which reads the algebra as a quotient of a polynomial ring. To these this article adds the **array representation**, which sends a matrix of reduced biquaternions to a pair of complex matrices. The four are stated, their relations are recorded, and the choices they involve are named. The multiplication is **commutative**, so all four presentations are commutative; it **has zero divisors**, so none of them is a division ring; and the algebra is **not a division algebra**.
+Beside the four-vector, the matrix and the polar readings, the reduced biquaternion element is written in three algebraic presentations that name its structure rather than its numbers: the **Clifford identification**, which builds the algebra from the two two-dimensional real Clifford algebras; the **idempotent-coordinate representation**, which sends the element to the pair $(Q_+,Q_-)$ of complex numbers; and the **quotient presentation**, which reads the algebra as a quotient of a polynomial ring. To these this article adds the **array representation**, which sends a matrix of reduced biquaternions to a pair of complex matrices. The four are stated, their relations are recorded, and the choices they involve are named. The multiplication is **commutative**, so all four presentations are commutative; it **has zero divisors**, so none of them is a division ring; and the algebra is **not a division algebra**.
 
 ## The Clifford Identification
 
@@ -55,17 +55,17 @@ It places the reduced biquaternions in the Clifford family as the commutative sq
 
 **Definition.** The **idempotent-coordinate representation** is
 $$
-\operatorname{idem}(\breve Q)=(Q_{\mathrm{id},+},Q_{\mathrm{id},-}),\qquad \breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-},
+\operatorname{idem}(\breve Q)=(Q_+,Q_-),\qquad \breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--},
 $$
 a map $\mathbb{B}_{\mathrm{red}}\to\mathbb{C}\times\mathbb{C}$.
 
-**Theorem.** $\operatorname{idem}$ is an isomorphism of $\mathbb{C}$-algebras onto $\mathbb{C}\times\mathbb{C}$: it is $\mathbb{C}$-linear, bijective, $\operatorname{idem}(1)=(1,1)$, and $\operatorname{idem}(\breve Q_{1}\breve Q_{2})=(Q_{1\mathrm{id},+}Q_{2\mathrm{id},+},\,Q_{1\mathrm{id},-}Q_{2\mathrm{id},-})=\operatorname{idem}(\breve Q_{1})\operatorname{idem}(\breve Q_{2})$, where $Q_{i\mathrm{id},+}$ and $Q_{i\mathrm{id},-}$ are the two coordinates of $\breve Q_{i}$.
+**Theorem.** $\operatorname{idem}$ is an isomorphism of $\mathbb{C}$-algebras onto $\mathbb{C}\times\mathbb{C}$: it is $\mathbb{C}$-linear, bijective, $\operatorname{idem}(1)=(1,1)$, and $\operatorname{idem}(\breve Q_{1}\breve Q_{2})=(Q_{1+}Q_{2+},\,Q_{1-}Q_{2-})=\operatorname{idem}(\breve Q_{1})\operatorname{idem}(\breve Q_{2})$, where $Q_{i+}$ and $Q_{i-}$ are the two coordinates of $\breve Q_{i}$.
 
-*Proof.* The map is linear; it is bijective because every pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is the image of $\breve Q=\tfrac12\bigl((Q_{\mathrm{id},+}+Q_{\mathrm{id},-})+(Q_{\mathrm{id},+}-Q_{\mathrm{id},-})i\vec u_{\mathrm r}\bigr)$; and the product is componentwise because the idempotents satisfy $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ and $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$.
+*Proof.* The map is linear; it is bijective because every pair $(Q_+,Q_-)$ is the image of $\breve Q=\tfrac12\bigl((Q_++Q_-)+(Q_+-Q_-)i\vec u_{\mathrm r}\bigr)$; and the product is componentwise because the idempotents satisfy $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ and $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$.
 
-**Corollary (the two characters are its coordinates).** The two coordinates of $\operatorname{idem}$ are the two characters $\lambda_+(\breve Q)=Q_{\mathrm{id},+}$ and $\lambda_-(\breve Q)=Q_{\mathrm{id},-}$ of *Introduction to Reduced Biquaternion Element Representations*; the idempotent-coordinate representation is the representation in which the algebra is the visible direct product, and every other representation of the block is this one in another alphabet.
+**Corollary (the two characters are its coordinates).** The two coordinates of $\operatorname{idem}$ are the two characters $\lambda_+(\breve Q)=Q_+$ and $\lambda_-(\breve Q)=Q_-$ of *Introduction to Reduced Biquaternion Element Representations*; the idempotent-coordinate representation is the representation in which the algebra is the visible direct product, and every other representation of the block is this one in another alphabet.
 
-*Proof.* The coordinate maps are exactly the two characters, and the remaining representations read the same pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ as a quadruple, a matrix, a Clifford element or a polar pair.
+*Proof.* The coordinate maps are exactly the two characters, and the remaining representations read the same pair $(Q_+,Q_-)$ as a quadruple, a matrix, a Clifford element or a polar pair.
 
 ## The Quotient Presentation
 
@@ -109,9 +109,9 @@ is a **real structure**, $(J_{1}J_{2})^{2}=+\mathrm{id}$, the multiplication by 
 
 *Proof.* $i^{2}=-1$ and $\vec u_{\mathrm r}^{2}=i^{2}(i\vec u_{\mathrm r})^{2}=-1$, so the multiplications by $i$ and by $-\vec u_{\mathrm r}$ square to $-\mathrm{id}$; they commute because the algebra is commutative. The product is the multiplication by $i\cdot(-\vec u_{\mathrm r})=i^{2}i\vec u_{\mathrm r}=-i\vec u_{\mathrm r}$, and $(i\vec u_{\mathrm r})^{2}=+1$, so the product squares to $+\mathrm{id}$: it is a real structure, not a third complex structure. The complex structures among the signed units are $\pm i$ and $\mp \vec u_{\mathrm r}$, and the real structures are $\pm i\vec u_{\mathrm r}$ and $\pm1$.
 
-**Corollary (the tensor is not a field).** $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is a product of two fields, not a field: it has zero divisors, and the two factors are the two coordinate copies $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$. This is the algebraic content of the fact that the reduced biquaternions are a split algebra, against the complex numbers, which are a field.
+**Corollary (the tensor is not a field).** $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is a product of two fields, not a field: it has zero divisors, and the two factors are the two coordinate copies $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$. This is the algebraic content of the fact that the reduced biquaternions are a split algebra, against the complex numbers, which are a field.
 
-*Proof.* $\mathbb{C}$ is two-dimensional over $\mathbb{R}$ and a field, but the tensor product of two copies over $\mathbb{R}$ is $\mathbb{C}\times\mathbb{C}$, which is not a field; a product of rings has the idempotents $(1,0)$ and $(0,1)$, whose images are $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$.
+*Proof.* $\mathbb{C}$ is two-dimensional over $\mathbb{R}$ and a field, but the tensor product of two copies over $\mathbb{R}$ is $\mathbb{C}\times\mathbb{C}$, which is not a field; a product of rings has the idempotents $(1,0)$ and $(0,1)$, whose images are $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$.
 
 ## Matrices of Several Elements
 
@@ -121,7 +121,7 @@ is a **real structure**, $(J_{1}J_{2})^{2}=+\mathrm{id}$, the multiplication by 
 $$
 M\mapsto\bigl(\operatorname{idem}(M_{rs})\bigr)=\bigl(M^{+},M^{-}\bigr),\qquad (M^{\pm})_{rs}=\lambda_{\pm}\bigl((\breve Q)_{rs}\bigr),
 $$
-sending the array to a pair of $n\times n$ complex matrices, the $Q_{\mathrm{id},+}$-part and the $Q_{\mathrm{id},-}$-part.
+sending the array to a pair of $n\times n$ complex matrices, the $Q_+$-part and the $Q_-$-part.
 
 **Theorem (the array ring).** The array representation is an isomorphism of rings
 $$
@@ -133,7 +133,7 @@ it is compatible with the product, with the identity, and with the determinant i
 
 *Proof.* The entries of $\mathbb{B}_{\mathrm{red}}$ are pairs of complex numbers and the operations are componentwise, so $M_{n}(\mathbb{B}_{\mathrm{red}})\cong M_{n}(\mathbb{C}\times\mathbb{C})\cong M_{n}(\mathbb{C})\times M_{n}(\mathbb{C})$; the determinant over the commutative ring $\mathbb{C}\times\mathbb{C}$ computes componentwise, whence the pair of determinants and the invertibility criterion.
 
-**Corollary (the repeated-block form).** Through the regular representation each entry becomes a $2\times2$ complex matrix, so the array becomes a $2n\times2n$ complex matrix with the $\begin{smallmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{smallmatrix}$ blocks; the array representation by the pair $(M^{+},M^{-})$ is the diagonalised form of that matrix, the passage being the simultaneous change of basis of every entry of *Introduction to the $2\times2$ Matrix Element Representation of Reduced Biquaternions*.
+**Corollary (the repeated-block form).** Through the regular representation each entry becomes a $2\times2$ complex matrix, so the array becomes a $2n\times2n$ complex matrix with the $\begin{smallmatrix}Q_t&-Q_r\\ Q_r&Q_t\end{smallmatrix}$ blocks; the array representation by the pair $(M^{+},M^{-})$ is the diagonalised form of that matrix, the passage being the simultaneous change of basis of every entry of *Introduction to the $2\times2$ Matrix Element Representation of Reduced Biquaternions*.
 
 *Proof.* Substituting the matrix of each entry in the array gives the $2n\times2n$ matrix; block-diagonalising each $2\times2$ block by the common change $P$ gives the pair of $n\times n$ complex matrices.
 
@@ -144,11 +144,11 @@ it is compatible with the product, with the identity, and with the determinant i
 | presentation | the element read as | dimension over $\mathbb{C}$ | coordinate ring |
 |---|---|---|---|
 | Clifford | $Cl_{1,0}\otimes Cl_{0,1}$ element | $2$ | $\mathbb{R}[f,e]/(f^{2}-1,e^{2}+1)$ |
-| idempotent coordinates | the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ | $2$ | $\mathbb{C}\times\mathbb{C}$ |
+| idempotent coordinates | the pair $(Q_+,Q_-)$ | $2$ | $\mathbb{C}\times\mathbb{C}$ |
 | quotient | a class in $\mathbb{R}[x,y]/(x^{2}+1,y^{2}-1)$ | $2$ | $\mathbb{R}[x,y]/(x^{2}+1,y^{2}-1)$ |
 | array | a pair $(M^{+},M^{-})$ of matrices | $2n^{2}$ | $M_{n}(\mathbb{C})\times M_{n}(\mathbb{C})$ |
 
-**Theorem (they agree).** The four presentations agree on every element: the Clifford element, the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$, the quotient class and the array all carry the same $Q_{\mathrm{id},+}$ and the same $Q_{\mathrm{id},-}$, and the maps between them are the identity on those two coordinates.
+**Theorem (they agree).** The four presentations agree on every element: the Clifford element, the pair $(Q_+,Q_-)$, the quotient class and the array all carry the same $Q_+$ and the same $Q_-$, and the maps between them are the identity on those two coordinates.
 
 *Proof.* Each presentation assigns to $\breve Q$ the pair of evaluations of its two coordinates; the Clifford identification evaluates on the two factors $\mathbb{R}\times\mathbb{R}$ of $Cl_{1,0}$, the idempotent-coordinate representation names the pair, the quotient evaluates $x$ and $y$, and the array applies the pair entrywise.
 
@@ -160,7 +160,7 @@ The Clifford identification chooses which generator squares to $+1$ and which to
 
 ## Summary
 
-The reduced biquaternions carry three algebraic presentations beside the four-vector, the matrix and the polar readings: the **Clifford identification** $\mathbb{B}_{\mathrm{red}}\cong Cl_{1,0}\otimes_{\mathbb{R}}Cl_{0,1}$, with $Cl_{1,0}\cong\mathbb{R}\times\mathbb{R}$ split and $Cl_{0,1}\cong\mathbb{C}$ definite; the **idempotent-coordinate representation** $\breve Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$, the algebra isomorphism onto $\mathbb{C}\times\mathbb{C}$ whose two coordinates are the two characters; and the **quotient presentation** $\mathbb{R}[x,y]/(x^{2}+1,y^{2}-1)\cong\mathbb{C}\times\mathbb{C}$. To these the **array representation** adds $M_{n}(\mathbb{B}_{\mathrm{red}})\cong M_{n}(\mathbb{C})\times M_{n}(\mathbb{C})$, with $\det M=(\det M^{+},\det M^{-})$ and the invertibility read on the two complex matrices. The four agree on the two coordinates $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$; they involve only the choice of naming the two generators, which does not change the algebra, and the multiplication is **commutative**, **has zero divisors** and is **not a division algebra** in every presentation.
+The reduced biquaternions carry three algebraic presentations beside the four-vector, the matrix and the polar readings: the **Clifford identification** $\mathbb{B}_{\mathrm{red}}\cong Cl_{1,0}\otimes_{\mathbb{R}}Cl_{0,1}$, with $Cl_{1,0}\cong\mathbb{R}\times\mathbb{R}$ split and $Cl_{0,1}\cong\mathbb{C}$ definite; the **idempotent-coordinate representation** $\breve Q\mapsto(Q_+,Q_-)$, the algebra isomorphism onto $\mathbb{C}\times\mathbb{C}$ whose two coordinates are the two characters; and the **quotient presentation** $\mathbb{R}[x,y]/(x^{2}+1,y^{2}-1)\cong\mathbb{C}\times\mathbb{C}$. To these the **array representation** adds $M_{n}(\mathbb{B}_{\mathrm{red}})\cong M_{n}(\mathbb{C})\times M_{n}(\mathbb{C})$, with $\det M=(\det M^{+},\det M^{-})$ and the invertibility read on the two complex matrices. The four agree on the two coordinates $Q_+$ and $Q_-$; they involve only the choice of naming the two generators, which does not change the algebra, and the multiplication is **commutative**, **has zero divisors** and is **not a division algebra** in every presentation.
 
 ## Summary of Notation
 
@@ -168,7 +168,7 @@ The reduced biquaternions carry three algebraic presentations beside the four-ve
 |---|---|
 | $Cl_{1,0}$, $Cl_{0,1}$ | the split-complex and the complex Clifford algebras, generated by $f$ and $e$ |
 | $f\otimes1$, $1\otimes e$ | the Clifford generators identified with $i\vec u_{\mathrm r}$ and $i$ |
-| $\operatorname{idem}(\breve Q)=(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ | the idempotent-coordinate representation |
+| $\operatorname{idem}(\breve Q)=(Q_+,Q_-)$ | the idempotent-coordinate representation |
 | $\mathbb{R}[x,y]/(x^{2}+1,y^{2}-1)$ | the quotient presentation |
 | $J_{1},J_{2}$ | the two commuting complex structures, the multiplications by $i$ and by $-\vec u_{\mathrm r}$ |
 | $M^{+},M^{-}$ | the pair of complex matrices of an array |

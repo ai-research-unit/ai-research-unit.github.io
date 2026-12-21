@@ -62,7 +62,7 @@ with the neutral entries written in $(W_{1},W_{2},W_{3},B)$ as $\partial\cdot W_
 **What the two gauges do to the determinants.**
 
 - **Unitary gauge** removes the Goldstone and ghost determinants entirely, at the price of a propagator that grows like $p^{2}/M^{2}$ at high momentum — which makes a loop integral at this rung non-renormalisable by power counting and forces the computation into a different gauge.
-- **$R_{\xi}$** keeps the Goldstones and the ghosts, keeps every propagator falling like $1/\Pi$, and moves the $\zeta$-dependence into a pole at $\Pi=\zeta M^{2}$ shared by the Goldstone and the ghost. At $\zeta=1$ that pole coincides with the physical one, and the cancellation of the $\zeta$-dependence is a cancellation of residues.
+- **$R_{\xi}$** keeps the Goldstones and the ghosts, keeps every propagator falling like $1/p^{2}$, and moves the $\zeta$-dependence into a pole at $p^{2}=\zeta M^{2}$ shared by the Goldstone and the ghost. At $\zeta=1$ that pole coincides with the physical one, and the cancellation of the $\zeta$-dependence is a cancellation of residues.
 
 **The choice, stated as a choice.** Unitary gauge is a statement about external states and $R_{\xi}$ is a statement about loops; a computation that mixes them without saying so is computing in one gauge and reading in another. The corpus's fixing article makes the choice explicit, and this article inherits it: the integral is written in $R_{\xi}$ with one common $\zeta$, and the four parameters $\zeta_{W},\zeta_{Z},\zeta_{A},\zeta_{g}$ are available where a computation needs them separately.
 

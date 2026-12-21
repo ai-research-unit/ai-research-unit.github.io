@@ -12,12 +12,12 @@ This article carries the experiment into the biquaternion algebra $\mathbb{B} = 
 The findings are stated here in advance, so that the reader can hold them against the text.
 
 1. **The field coupling is a Hermitian element of $\mathbb{B}_{\Psi}$.** The magnetic Hamiltonian $\tilde H_{\Psi,\mathrm{ham}} = -\gamma B_z\,\tilde{S}_{\Psi,3}$ is an element of the Hermitian subspace, as are the force operator and the observable whose measurement the apparatus performs. The field does not couple to the material sector directly; it couples to the informational sector, and the material sector carries only the resulting centre-of-mass motion.
-2. **The two beams are the two idempotents of $\tilde{S}_{\Psi,3}$.** The spin part of the apparatus performs the spectral decomposition $\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})$, and the two outgoing beams are the two idempotents, correlated with the two spatial directions of deflection. The force eigenvalues are the eigenvalues of $\tilde{S}_{\Psi,3}$, which is the algebraic content of space quantisation.
-3. **The beam intensities are the Born pair.** For an incident state $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$, the two intensities are $\langle\tilde\Pi_{\mathrm{id},\pm},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12(1\pm r_3)$, the star being inert on $\mathbb{B}_{\Psi}$ and the scalar part of the product real and non-negative.
+2. **The two beams are the two idempotents of $\tilde{S}_{\Psi,3}$.** The spin part of the apparatus performs the spectral decomposition $\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$, and the two outgoing beams are the two idempotents, correlated with the two spatial directions of deflection. The force eigenvalues are the eigenvalues of $\tilde{S}_{\Psi,3}$, which is the algebraic content of space quantisation.
+3. **The beam intensities are the Born pair.** For an incident state $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$, the two intensities are $\langle\tilde\Pi_{\mathrm{id},++},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12(1+ r_3),\quad \langle\tilde\Pi_{\mathrm{id},--},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12(1- r_3)$, the star being inert on $\mathbb{B}_{\Psi}$ and the scalar part of the product real and non-negative.
 4. **The measurement destroys the transverse coherence.** The Stern–Gerlach apparatus entangles the spin with the centre-of-mass coordinate; tracing the position out leaves the spin state with its off-diagonal (transverse) Bloch components erased, $\vec s_{\Psi} = (0,0,r_3)$. The coherence that survives is exactly the component along the field, and the lost components are the ones the apparatus cannot read.
 5. **A rotated apparatus gives the $\cos^2(\theta/2)$ law**, and the rotation that carries one analyser direction into another is a rotor in the real-quaternion subspace $\mathbb{B}_{H}$ acting by conjugation.
 
-The article uses the read-list notation throughout. Throughout, the algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ and $\vec e_{\imath}^2 = -e_t$, the scalar imaginary is $i$, the Hermitian and anti-Hermitian subspaces are $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, the observables are $\tilde H_\Psi= h_t e_t + i\vec h_\Psi\in \mathbb{B}_{\Psi}$, the pure states are the two value projectors $\tfrac12(e_t \pm i\vec u)$ for a unit pure real quaternion $\vec u$, and the Born weight is $2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$, with $2\,\mathrm{Sc}(e_t) = 2$.
+The article uses the read-list notation throughout. Throughout, the algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ and $\vec e_{\imath}^2 = -e_t$, the scalar imaginary is $i$, the Hermitian and anti-Hermitian subspaces are $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, the observables are $\tilde H_\Psi= h_t e_t + i\vec h_\Psi\in \mathbb{B}_{\Psi}$, the pure states are the two value projectors $\tfrac12(e_t \pm i\vec u)$ for a unit pure real quaternion $\vec u$, and the Born weight is $2\langle\tilde Q_{\mathrm{id}},\tilde H_\Psi\rangle_{*}=2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$, with $2\,\mathrm{Sc}(e_t) = 2$.
 
 The companion articles supply the pieces:
 - Companion article *Spin-1/2 Quantum Physics in Biquaternionic Form*, for the spin operators, the idempotents and the Born rule.
@@ -72,7 +72,7 @@ so the two beams are separated by $\frac{\gamma\,B\,L^{2}}{4\pi \,m\,z\,v^{2}}$.
 
 ### Two Remarks on the Classical Limit
 
-Two remarks on the classical limit clarify what is and is not quantum about the experiment. First, the force formula $F_z = \gamma (dB/dz) S_z$ is classical in form; only the spectrum of $S_z$ is quantum. Second, the separation of the two spots is proportional to $\frac{1}{2\pi}$, so the two beams coalesce in the formal limit $\varepsilon_{\mathrm{cls}}\to0$, when the quantum of action disappears. In the biquaternion framework this is the statement that the two idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, whose difference produces the splitting, are constructed from the algebra's complex structure: the $\frac{1}{2\pi}$ enters only in the scale of the observable $\tilde{S}_{\Psi,3} =\frac{1}{4\pi} i \vec e_z$, and it is supplied to the framework from outside.
+Two remarks on the classical limit clarify what is and is not quantum about the experiment. First, the force formula $F_z = \gamma (dB/dz) S_z$ is classical in form; only the spectrum of $S_z$ is quantum. Second, the separation of the two spots is proportional to $\frac{1}{2\pi}$, so the two beams coalesce in the formal limit $\varepsilon_{\mathrm{cls}}\to0$, when the quantum of action disappears. In the biquaternion framework this is the statement that the two idempotents $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$, whose difference produces the splitting, are constructed from the algebra's complex structure: the $\frac{1}{2\pi}$ enters only in the scale of the observable $\tilde{S}_{\Psi,3} =\frac{1}{4\pi} i \vec e_z$, and it is supplied to the framework from outside.
 
 ## The Field Coupling in the Informational Sector
 
@@ -103,7 +103,7 @@ $$
 So the force is $\gamma (dB/dz)$ times the spin observable, exactly as in the standard account, and it is again a Hermitian element of $\mathbb{B}_{\Psi}$. Its spectral decomposition is inherited from that of $\tilde{S}_{\Psi,3}$:
 
 $$
-\tilde{F}_3 = \gamma (dB/dz)\,\tilde{S}_{\Psi,3} =\frac{\gamma B}{4\pi\,z}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) -\frac{\gamma B}{4\pi\,z}\,\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r}).
+\tilde{F}_3 = \gamma (dB/dz)\,\tilde{S}_{\Psi,3} =\frac{\gamma B}{4\pi\,z}\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) -\frac{\gamma B}{4\pi\,z}\,\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}).
 $$
 
 Each of the two eigenspaces is one-dimensional (the two idempotents are rank one and complementary), so each atom emerges in one of the two beams with a definite deflection. This is the algebraic content of the two-spot pattern: the number of beams is the number of terms in the spectral decomposition, and their deflections are the eigenvalues.
@@ -113,21 +113,25 @@ Each of the two eigenspaces is one-dimensional (the two idempotents are rank one
 The direction is the apparatus's: the field is $\vec B=B(z)\vec e_z$, so the article's axis is $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame, and nothing below depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. The observable $\tilde{S}_{\Psi,3} =\frac{1}{4\pi}i \vec e_z$ has the spectral decomposition
 
 $$
-\boxed{\;\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r}),
+\boxed{\;\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}),
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}) = \tfrac12\left(e_t \pm  i \vec e_z\right)\;}.
+\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) = \tfrac12\left(e_t +  i \vec e_z\right)\;}.
+,\qquad 
+\boxed{\;\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}),
+\qquad
+\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}) = \tfrac12\left(e_t -  i \vec e_z\right)\;}.
 $$
 
 The verification is a direct multiplication. Using $\vec e_z^2 = -e_t$,
 
 $$
-\tilde{S}_{\Psi,3}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) =\frac{1}{8\pi}\,i \vec e_z\left(e_t + i \vec e_z\right)
+\tilde{S}_{\Psi,3}\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) =\frac{1}{8\pi}\,i \vec e_z\left(e_t + i \vec e_z\right)
 =\frac{1}{8\pi}\left(i \vec e_z - \vec e_z^2\right)
 =\frac{1}{8\pi}\left(i \vec e_z + e_t\right)
-=\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+=\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),
 $$
 
-and the same computation with $\vec e_z \to -\vec e_z$ gives $\tilde{S}_{\Psi,3}\tilde\Pi_{\mathrm{id},-} = -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},-}$. The idempotents are Hermitian, idempotent, and of trace one, as required of pure-state idempotents; their sum is $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$ and their product vanishes, so they are the two complementary outcomes of the measurement.
+and the same computation with $\vec e_z \to -\vec e_z$ gives $\tilde{S}_{\Psi,3}\tilde\Pi_{\mathrm{id},--} = -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},--}$. The idempotents are Hermitian, idempotent, and of trace one, as required of pure-state idempotents; their sum is $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = e_t$ and their product vanishes, so they are the two complementary outcomes of the measurement.
 
 ### The General State and Its Resolution
 
@@ -140,28 +144,34 @@ $$
 with $\vec s_{\Psi}$ the Bloch vector. The probabilities of the two outcomes are the normalised Hermitian form,
 
 $$
-\boxed{\;p_\pm = \frac{\langle\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}),\tilde{Ϛ}_{\Psi}\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}
-= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi}^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
-= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
-= \frac{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi})}{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
-= \tfrac12\left(1 \pm r_3\right)\;},
+\boxed{\;p_+ = \frac{\langle\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\tilde{Ϛ}_{\Psi}\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}
+= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi}^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
+= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
+= \frac{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi})}{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
+= \tfrac12\left(1 + r_3\right)\;},
+,\qquad 
+\boxed{\;p_- = \frac{\langle\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}),\tilde{Ϛ}_{\Psi}\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}
+= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi}^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
+= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
+= \frac{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi})}{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
+= \tfrac12\left(1 - r_3\right)\;},
 $$
 
-since $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})\,\tilde{Ϛ}_{\Psi} = \tfrac14(e_t \pm i \vec e_z)(e_t + i\vec s_{\Psi})$ has scalar part $\tfrac14(1 \pm r_3)$ — using $\mathrm{Sc}(\vec e_z\vec s_{\Psi}) = -\vec s_{\Psi}\cdot\vec u_{\mathrm r} = -r_3$ — and the doubled value $2\,\mathrm{Sc}(\cdot)$ is the matrix trace of the image. The two intensities sum to one, $p_+ + p_- = 1$, and they are equal for a beam polarised transversely to the field, as they must be by symmetry.
+since $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\,\tilde{Ϛ}_{\Psi} = \tfrac14(e_t + i \vec e_z)(e_t + i\vec s_{\Psi}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\,\tilde{Ϛ}_{\Psi} = \tfrac14(e_t - i \vec e_z)(e_t + i\vec s_{\Psi})$ has scalar part $\tfrac14(1 \pm r_3)$ — using $\mathrm{Sc}(\vec e_z\vec s_{\Psi}) = -\vec s_{\Psi}\cdot\vec u_{\mathrm r} = -r_3$ — and the doubled value $2\,\mathrm{Sc}(\cdot)$ is the matrix trace of the image. The two intensities sum to one, $p_+ + p_- = 1$, and they are equal for a beam polarised transversely to the field, as they must be by symmetry.
 
 ### Why the Resolution Is Not a Mixture
 
-It is important to state what the spectral decomposition does **not** say. Writing $\tilde{Ϛ}_{\Psi} = p_+ \tilde\Pi_{\mathrm{id},+} + p_- \tilde\Pi_{\mathrm{id},-}$ is a decomposition of the *probabilities*, not of the *state*: the identity
+It is important to state what the spectral decomposition does **not** say. Writing $\tilde{Ϛ}_{\Psi} = p_+ \tilde\Pi_{\mathrm{id},++} + p_- \tilde\Pi_{\mathrm{id},--}$ is a decomposition of the *probabilities*, not of the *state*: the identity
 
 $$
 \tfrac12\left(e_t + i\vec s_{\Psi}\right)
-= \tfrac{1+r_3}{2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) + \tfrac{1-r_3}{2}\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})
+= \tfrac{1+r_3}{2}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) + \tfrac{1-r_3}{2}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})
 $$
 
 holds **if and only if** $r_1 = r_2 = 0$. For a state with a transverse Bloch component, the right-hand side is not equal to $\tilde{Ϛ}_{\Psi}$: it is the diagonal part of $\tilde{Ϛ}_{\Psi}$ in the $\vec u_{\mathrm r}$ basis, and the difference
 
 $$
-\tilde{Ϛ}_{\Psi} - \left[p_+\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) + p_-\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})\right] = \tfrac12 i\left(r_1 \vec e_x + r_2 \vec e_y\right)
+\tilde{Ϛ}_{\Psi} - \left[p_+\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) + p_-\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\right] = \tfrac12 i\left(r_1 \vec e_x + r_2 \vec e_y\right)
 $$
 
 is the **coherence**. The apparatus separates the two diagonal components into two spatially distinct beams and makes no further use of the coherence; that is the physical meaning of the off-diagonal terms, and the next section states their fate precisely.
@@ -185,7 +195,7 @@ with $v_{\xi_{\mathrm{alt}},\pm}$ wavepackets centred on the two deflections $\d
 If the two beams are separated and only one is retained (or if the position is simply discarded), the spin state is obtained by reducing over the spatial factor. Because the two wavepackets are orthogonal, $v_{\xi_{\mathrm{alt}},+}^{\dagger}v_{\xi_{\mathrm{alt}},-} = 0$, the cross terms drop and the reduced state is
 
 $$
-\boxed{\;\tilde{Ϛ}_{\Psi,\mathrm{spin}} = |c_+|^2 \tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) + |c_-|^2 \tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r})
+\boxed{\;\tilde{Ϛ}_{\Psi,\mathrm{spin}} = |c_+|^2 \tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) + |c_-|^2 \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})
 = \tfrac12\left(e_t + i\,r_3 \vec e_z\right)\;},
 \qquad r_3 = |c_+|^2 - |c_-|^2 .
 $$
@@ -197,10 +207,10 @@ In biquaternion form the transverse components of the Bloch vector are erased, $
 If instead the apparatus is read and one outcome is selected — say the upper beam — the spin state is updated by the projective rule
 
 $$
-\tilde{Ϛ}_{\Psi,2} = \frac{\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})}{2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi}\right)} = \tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+\tilde{Ϛ}_{\Psi,2} = \frac{\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})}{2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\tilde{Ϛ}_{\Psi}\right)} = \tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),
 $$
 
-where the last equality uses $\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},+} = p_+\tilde\Pi_{\mathrm{id},+}$ for a rank-one idempotent, with $p_+ = \langle\tilde\Pi_{\mathrm{id},+},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, read through the trace only at normalisation. The post-measurement state is the idempotent itself. The Stern–Gerlach apparatus is therefore a physical realisation of the projective measurement rule of the informational sector: a Hermitian observable is resolved into its idempotents, and each outcome prepares the corresponding idempotent.
+where the last equality uses $\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},++} = p_+\tilde\Pi_{\mathrm{id},++}$ for a rank-one idempotent, with $p_+ = \langle\tilde\Pi_{\mathrm{id},++},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, read through the trace only at normalisation. The post-measurement state is the idempotent itself. The Stern–Gerlach apparatus is therefore a physical realisation of the projective measurement rule of the informational sector: a Hermitian observable is resolved into its idempotents, and each outcome prepares the corresponding idempotent.
 
 ## Sequential Stern–Gerlach and the Rotation of the Analyser
 
@@ -215,7 +225,9 @@ $$
 The observable measured by the rotated analyser is $\tilde{S}_{\Psi}(\vec u) = \sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde{S}_{\Psi,k} =\frac{1}{4\pi} i\vec u$, whose eigenstates are the two value projectors $\tfrac12(e_t \pm i\vec u)$:
 
 $$
-\tilde{S}_{\Psi}(\vec u)\,\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \pm\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},\pm}(\vec u).
+\tilde{S}_{\Psi}(\vec u)\,\tilde\Pi_{\mathrm{id},++}(\vec u) = +\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},++}(\vec u).
+,\qquad 
+\tilde{S}_{\Psi}(\vec u)\,\tilde\Pi_{\mathrm{id},--}(\vec u) = -\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},--}(\vec u).
 $$
 
 The rotation that carries the $z$-direction into $\vec u$ is the real-quaternion rotor
@@ -232,23 +244,23 @@ $$
 = \tilde{S}_{\Psi}(\vec u),
 $$
 
-and correspondingly $\tilde u\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\tilde u^{*} = \tilde\Pi_{\mathrm{id},+}(\vec u)$. So the rotation of the analyser is an $SU(2)$ rotor conjugation, and the space of analyser directions is the sphere of unit vectors $\vec u\in S^2$, which is the Bloch sphere of the idempotents.
+and correspondingly $\tilde u\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\tilde u^{*} = \tilde\Pi_{\mathrm{id},++}(\vec u)$. So the rotation of the analyser is an $SU(2)$ rotor conjugation, and the space of analyser directions is the sphere of unit vectors $\vec u\in S^2$, which is the Bloch sphere of the idempotents.
 
 ### The $\cos^2(\theta/2)$ Law
 
 An atom prepared spin-up along $z$ and passed through an analyser at angle $\theta$ is found spin-up along $\vec u$ with probability
 
 $$
-p_+ = \frac{\langle\tilde\Pi_{\mathrm{id},+}(\vec u),\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),e_t\rangle_{*}}
-= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u)\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))}{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))}
-= \frac{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u)\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))}{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}))}
-= 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},+}(\vec u)\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\right).
+p_+ = \frac{\langle\tilde\Pi_{\mathrm{id},++}(\vec u),\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),e_t\rangle_{*}}
+= \frac{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u)\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}))}{\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}))}
+= \frac{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u)\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}))}{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}))}
+= 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},++}(\vec u)\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\right).
 $$
 
 Computing the product with $\vec u = \sin\theta\, \vec e_x + \cos\theta\, \vec e_z$, $\vec e_x \vec e_z = -\vec e_y$, $\vec e_z^2 = -e_t$,
 
 $$
-\tilde\Pi_{\mathrm{id},+}(\vec u)\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})
+\tilde\Pi_{\mathrm{id},++}(\vec u)\,\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})
 = \tfrac14\left(e_t + i\vec u\right)\left(e_t + i\vec e_z\right)
 = \tfrac14\left[e_t + i\vec e_z + i\vec u - \vec u \vec e_z\right]
 = \tfrac14\left[(1+\cos\theta)e_t + i\vec e_z + i\vec u + \sin\theta\, \vec e_y\right],
@@ -267,11 +279,11 @@ in agreement with the companion exercise *Exercise: Measuring Spin Along an Arbi
 The classic sequence $z$–$x$–$z$ shows the difference between a measurement and a rotation. With the middle analyser in place, the joint probability of "up" at both the first and the last stage is
 
 $$
-p(+,+) = 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},+}(\vec u_x)\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\right)\cdot 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\tilde\Pi_{\mathrm{id},+}(\vec u_x)\right)
+p(+,+) = 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},++}(\vec u_x)\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\right)\cdot 2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\tilde\Pi_{\mathrm{id},++}(\vec u_x)\right)
 = \tfrac12\cdot\tfrac12 = \tfrac14,
 $$
 
-so the last analyser finds "up" and "down" with equal probability: the intermediate $x$-measurement has scrambled the $z$-information. If the middle analyser is removed, the sequence is a single rotation, the two $z$-stages are perfectly correlated, and the joint probability is $1$. In the algebra the difference is the insertion of the idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_x)$, which projects and destroys the coherence, versus the insertion of a rotor $\tilde u$, which does not. This is the same contrast the companion exercises draw between measurement and evolution; the Stern–Gerlach arrangement is its physical realisation.
+so the last analyser finds "up" and "down" with equal probability: the intermediate $x$-measurement has scrambled the $z$-information. If the middle analyser is removed, the sequence is a single rotation, the two $z$-stages are perfectly correlated, and the joint probability is $1$. In the algebra the difference is the insertion of the idempotent $\tilde\Pi_{\mathrm{id},++}(\vec u_x)$, which projects and destroys the coherence, versus the insertion of a rotor $\tilde u$, which does not. This is the same contrast the companion exercises draw between measurement and evolution; the Stern–Gerlach arrangement is its physical realisation.
 
 ## What the Algebra Adds and What It Does Not
 
@@ -310,7 +322,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -319,9 +331,13 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 The Stern–Gerlach experiment passes a beam of spin-1/2 atoms through an inhomogeneous magnetic field and finds it split into two. In the biquaternion framework the magnetic coupling is the Hermitian element $\tilde H_{\Psi,\mathrm{ham}} = -\gamma B(z)\tilde{S}_{\Psi,3} \in \mathbb{B}_{\Psi}$, with $\tilde{S}_{\Psi,3} =\frac{1}{4\pi}i\vec e_z$; the force is $\tilde{F}_3 = \gamma (dB/dz)\tilde{S}_{\Psi,3}$; and the two beams are the two idempotents in the spectral decomposition
 
 $$
-\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},-}(\vec u_{\mathrm r}),
+\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}),
 \qquad
-\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}) = \tfrac12\left(e_t \pm  i\vec e_z\right).
+\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) = \tfrac12\left(e_t +  i\vec e_z\right).
+,\qquad 
+\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}),
+\qquad
+\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}) = \tfrac12\left(e_t -  i\vec e_z\right).
 $$
 
 The deflection of each beam is the corresponding eigenvalue, $\pm\frac{\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}}$, so the number of beams and their separation are the spectral data of a Hermitian element of the informational sector. For an incident state $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$ the intensities are the plain-form readings $p_\pm = \tfrac12(1\pm r_3)$, and the two intensities sum to one.
@@ -343,10 +359,10 @@ A rotated analyser measures $\tilde{S}_{\Psi}(\vec u) =\frac{1}{4\pi}i\vec u$ fo
 | $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$ | Spin observable along $\vec e_{\imath}$ |
 | $\tilde H_{\Psi,\mathrm{ham}} = -\gamma B(z)\tilde{S}_{\Psi,3}$ | Magnetic Hamiltonian in the field $\vec B = B\vec u_{\mathrm r}$ |
 | $\tilde{F}_3 = \gamma (dB/dz)\tilde{S}_{\Psi,3}$ | Stern–Gerlach force operator |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac12(e_t \pm i\vec u)$ | Pure-state idempotent |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u) = \tfrac12(e_t + i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u) = \tfrac12(e_t - i\vec u)$ | Pure-state idempotent |
 | $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ | General (mixed) spin state; $\vec s_{\Psi}$ the Bloch vector |
-| $p_\pm = 2\langle\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}),\tilde{Ϛ}_{\Psi}\rangle_{*} = \tfrac12(1\pm r_3)$ | Beam intensities (Born rule) |
-|| $2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Born weight |
+| $p_+ = 2\langle\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\tilde{Ϛ}_{\Psi}\rangle_{*} = \tfrac12(1+ r_3),\quad p_- = 2\langle\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}),\tilde{Ϛ}_{\Psi}\rangle_{*} = \tfrac12(1- r_3)$ | Beam intensities (Born rule) |
+|| $2\langle\tilde Q_{\mathrm{id}},\tilde H_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde Q_{\mathrm{id}}\tilde H_\Psi^{*})$ | Born weight |
  $\vec u = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$ | Rotated analyser direction |
 | $\tilde u(\theta) = \exp(\tfrac{\theta}{2}\vec e_y)$ | Rotor carrying $\vec u_{\mathrm r}$ to $\vec u$ |
 | $\delta z_\pm = \pm\frac{\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}}$ | Deflections of the two beams |

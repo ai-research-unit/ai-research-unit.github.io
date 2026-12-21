@@ -31,7 +31,7 @@ Goldstone's theorem gives $N_f^2-1$ massless pseudoscalars. In the chiral Lagran
 
 $$
 \mathcal L_{\chi}=\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\imath U^\dagger\partial_{\imath} U)+\cdots,
-\qquad U=e^{2i\Pi/f_\pi},
+\qquad U=e^{2i\boldsymbol{\pi}/f_\pi},
 $$
 
 the Goldstones are massless because no mass term breaks the axial symmetry. If small quark masses are added, $m_\pi^2\propto(m_u+m_d)$; in this category they are exactly zero. No axion is introduced; the strong CP phase is removed by rephasing.

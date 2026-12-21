@@ -2,8 +2,8 @@
 
 ## Introduction
 
-The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $2$. Its two closures
-are the ideals $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$, of real dimension $4$, and their sum, the algebra,
+The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$, of real dimension $2$. Its two closures
+are the ideals $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\quad S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$, of real dimension $4$, and their sum, the algebra,
 which as a set is the whole algebra.
 
 This article places all three levels in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. The three levels answer differently,
@@ -16,7 +16,7 @@ The case of the whole algebra supplies the sharpest statement of the article. In
 $N(X_++X_-)=2B(X_+,X_-)$, so the first index of the stratum is decided by whether the two components pair at all, and the second index is decided by
 $B^{2}$ separately. The two indices therefore come from two different places, which is why the four combinations all occur.
 
-The predicates, the strata and the strata are defined in *Relations between the N Norm and the Regular and Radial Strata*, and the definitions
+The predicates, the strata and the strata are defined in *Introduction to the Four Strata of Regularity and Radiality*, and the definitions
 are repeated below. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The two predicates taken one at a time are *The
 Spin-Half Biquaternion Space and Invertibility* and *The Spin-Half Biquaternion Space and the Radial Split*.
 
@@ -68,10 +68,10 @@ The lemma settles the plane and the ideals at one stroke, since both lie in $\ma
 
 ## The Carrier: The Plane and the Strata
 
-**The plane and its coordinates.** The idempotent of the axis is $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(e_t+i\vec u_{\mathrm r})$, and the plane is
+**The plane and its coordinates.** The idempotent of the axis is $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+i\vec u_{\mathrm r})$, and the plane is
 
 $$
-\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\{\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}):\lambda\in\mathbb{C}\},
+\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\{\lambda\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}):\lambda\in\mathbb{C}\},
 $$
 
 of real dimension $2$. Its scalar coordinate is $Q_t=\lambda/2$.
@@ -79,7 +79,7 @@ of real dimension $2$. Its scalar coordinate is $Q_t=\lambda/2$.
 **Theorem (the norm vanishes on the plane).** For every complex $\lambda$,
 
 $$
-N\bigl(\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=\lambda^{2}N\bigl(\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=0 .
+N\bigl(\lambda\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=\lambda^{2}N\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=0 .
 $$
 
 *Proof.* The norm is multiplicative and the idempotent has norm $\tfrac14(1-\lvert\vec u_{\mathrm r}\rvert^{2})=0$, the axis being of unit length.
@@ -87,7 +87,7 @@ $$
 **Theorem (the square of the vector part on the plane).** For every complex $\lambda$,
 
 $$
-B^{2}\bigl(\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=-\tfrac14\lambda^{2}=-Q_t^{2}.
+B^{2}\bigl(\lambda\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=-\tfrac14\lambda^{2}=-Q_t^{2}.
 $$
 
 *Proof.* The coordinates are $Q_t=\tfrac12\lambda$ and $Q_k=\tfrac i2\lambda u_k$, so the sum of the vector squares is $-\tfrac14\lambda^{2}$ times
@@ -114,7 +114,7 @@ vanishes misses both. The plane misses the whole of the regular part of the alge
 **Theorem.** The intersection with the stratum is the plane minus its origin:
 
 $$
-\Sigma(\vec u_{\mathrm r})\cap\Sigma_{01}=\{\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}):\lambda\neq0\}.
+\Sigma(\vec u_{\mathrm r})\cap\Sigma_{01}=\{\lambda\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}):\lambda\neq0\}.
 $$
 
 *Proof.* On the plane $N=0$, so the first index is $0$ and the stratum is decided by the second. The value is $B^{2}=-\lambda^{2}/4$, which vanishes
@@ -142,16 +142,16 @@ the non-radial cone. The two cones meet the plane in a line and in a point, and 
 |---|---|---|---|
 | $\Sigma_{11}$ | impossible, $N=0$ | $\varnothing$ | — |
 | $\Sigma_{10}$ | impossible, $N=0$ | $\varnothing$ | — |
-| $\Sigma_{01}$ | $\lambda\neq0$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $2$ |
+| $\Sigma_{01}$ | $\lambda\neq0$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},++}$ | $2$ |
 | $\Sigma_{00}$ | $\lambda=0$ | $\{0\}$ | $0$ |
 
 ## The First Closure: The Ideal and the Strata
 
-**The space and its coordinates.** The ideal is $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$,
-with the complex basis $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$. An element is
+**The space and its coordinates.** The ideal is $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$, of real dimension $4$,
+with the complex basis $\tilde\Pi_{\mathrm{id},++}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}$. An element is
 
 $$
-Y=\alpha\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})+\beta\,\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),
+Y=\alpha\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})+\beta\,\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),
 $$
 
 with $\alpha,\beta$ complex, and its scalar coordinate is $Q_t(Y)=\alpha/2$. The second ideal $S_-(\vec u_{\mathrm r})$ is the same space at the
@@ -163,7 +163,7 @@ $$
 N(Y)=0,\qquad B^{2}(Y)=-Q_t(Y)^{2}.
 $$
 
-*Proof.* The space is $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, the norm is multiplicative and $N(\tilde\Pi_{\mathrm{id},+})=0$, so the norm vanishes. For the second display, the two
+*Proof.* The space is $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$, the norm is multiplicative and $N(\tilde\Pi_{\mathrm{id},++})=0$, so the norm vanishes. For the second display, the two
 eigenvalues have product $N(Y)=0$ and sum $2Q_t(Y)$, so they are $0$ and $2Q_t(Y)$; the discriminant identity
 $(\lambda_1-\lambda_2)^{2}=-4B^{2}$ then reads $4Q_t(Y)^{2}=-4B^{2}(Y)$, whence $B^{2}=-Q_t^{2}$.
 
@@ -196,7 +196,7 @@ $$
 
 *Proof.* On the ideal $N=0$ and $B^{2}=-Q_t^{2}$, so the second index is $1$ exactly when $Q_t\neq0$.
 
-**Corollary (what the stratum adds).** The part of the ideal in $\Sigma_{01}$ is the complement of the complex line $\mathbb{C}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$,
+**Corollary (what the stratum adds).** The part of the ideal in $\Sigma_{01}$ is the complement of the complex line $\mathbb{C}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}$,
 which is a real plane, and it is non-empty and open in the ideal.
 
 ### The stratum $\Sigma_{00}$
@@ -207,11 +207,11 @@ $$
 S_+(\vec u_{\mathrm r})\cap\Sigma_{00}=\mathbb{C}\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr),
 $$
 
-of real dimension $2$. The basis element $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ equals $\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, so its complex
+of real dimension $2$. The basis element $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$ equals $\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, so its complex
 multiples are the complex multiples of $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$.
 
 *Proof.* By the display of the previous theorem the intersection is the set $Q_t=0$, that is $\alpha=0$. And the second basis element satisfies
-$\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, whose scalar coordinate is zero, so the complex multiples of that
+$\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, whose scalar coordinate is zero, so the complex multiples of that
 element are exactly the set.
 
 **Theorem (the degenerate part is the square-zero part).** For an element $Y$ of the ideal,
@@ -283,7 +283,7 @@ It is of real dimension $6$, and it consists of invertible elements with a repea
 *Proof.* The first index is $1$ and the second is $0$ by the two conditions, and $N\neq0$ is the invertibility condition. On $B^{2}=0$ the two eigenvalues
 coincide, by the criterion of the spectral predicate.
 
-**Witness.** The identity $e_t$ has $N=1$ and $B^{2}=0$, and its components are the two idempotents, which pair to $\tfrac12$. So $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$
+**Witness.** The identity $e_t$ has $N=1$ and $B^{2}=0$, and its components are the two idempotents, which pair to $\tfrac12$. So $e_t=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}$
 is the simplest element of the stratum, and it is the element on which the first index survives and the second fails.
 
 ### The stratum $\Sigma_{01}$
@@ -298,7 +298,7 @@ It is of real dimension $6$ and it contains the punctured plane and the two idea
 
 *Proof.* The first index is $0$ by the vanishing of the pairing and the second is $1$ by the non-vanishing of $B^{2}$.
 
-**Witness.** The idempotent $\tilde\Pi_{\mathrm{id},+}$ has $N=0$ and $B^{2}=-\tfrac14$, so it lies in the stratum, and it is one of its two pure components.
+**Witness.** The idempotent $\tilde\Pi_{\mathrm{id},++}$ has $N=0$ and $B^{2}=-\tfrac14$, so it lies in the stratum, and it is one of its two pure components.
 
 ### The stratum $\Sigma_{00}$
 
@@ -330,11 +330,11 @@ generator of the degenerate plane of the ideal and a member of the stratum of th
 the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four strata.
 
 **Why the pairing alone is not enough.** A reader might expect the norm to decide the stratum, since it decides invertibility. It decides one of the
-two indices only, and the other is free. The elements $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ have the same first index, both being null, and
+two indices only, and the other is free. The elements $\tilde\Pi_{\mathrm{id},++}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ have the same first index, both being null, and
 different second indices, $-\tfrac14$ and $0$. The elements $e_t$ and $e_t+2\vec e_x$ have the same first index, both being invertible, and different
 second indices, $0$ and $4$. Neither index is a function of the other.
 
-**The pairing at the carrier.** On the plane the two components are $\lambda\tilde\Pi_{\mathrm{id},+}$ and $0$, so the pairing vanishes and the norm vanishes with
+**The pairing at the carrier.** On the plane the two components are $\lambda\tilde\Pi_{\mathrm{id},++}$ and $0$, so the pairing vanishes and the norm vanishes with
 it. The plane is the case in which one of the two components is absent, and the reading on the whole algebra is the case in which both are present.
 
 ## The Axis Does Not Matter
@@ -343,8 +343,11 @@ it. The plane is the case in which one of the two components is absent, and the 
 $\operatorname{Ad}_u(\vec u_{\mathrm r})=\vec u_{\mathrm r}'$. Then
 
 $$
-\operatorname{Ad}_u\bigl(\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})\bigr)=\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}'),\qquad
-\operatorname{Ad}_u\bigl(S_\pm(\vec u_{\mathrm r})\bigr)=S_\pm(\vec u_{\mathrm r}'),
+\operatorname{Ad}_u\bigl(\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})\bigr)=\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}'),\qquad
+\operatorname{Ad}_u\bigl(S_+(\vec u_{\mathrm r})\bigr)=S_+(\vec u_{\mathrm r}'),
+,\qquad 
+\operatorname{Ad}_u\bigl(\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})\bigr)=\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r}'),\qquad
+\operatorname{Ad}_u\bigl(S_-(\vec u_{\mathrm r})\bigr)=S_-(\vec u_{\mathrm r}'),
 $$
 
 and $\operatorname{Ad}_u$ carries each of the four intersections of this article to the corresponding intersection at the axis $\vec u_{\mathrm r}'$.
@@ -364,7 +367,7 @@ first closure exists.
 
 | level | dimension over $\mathbb{R}$ | strata met | $\Sigma_{11}$ | $\Sigma_{10}$ | $\Sigma_{01}$ | $\Sigma_{00}$ |
 |---|---|---|---|---|---|---|
-| plane $\Sigma$ | $2$ | two | $\varnothing$ | $\varnothing$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $\{0\}$ |
+| plane $\Sigma$ | $2$ | two | $\varnothing$ | $\varnothing$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},++}$ | $\{0\}$ |
 | ideal $S_+$ | $4$ | two | $\varnothing$ | $\varnothing$ | $Q_t\neq0$ | $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ |
 | the algebra $\mathbb{B}$ | $8$ | four | open dense | $B^{2}=0$, pairing nonzero | null minus apex | nilpotent cone |
 
@@ -416,9 +419,9 @@ axis.
 | $\mathcal N$, $\mathcal S$ | the null cone and the non-radial cone |
 | $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\vec u_{\mathrm r}$, $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis |
-| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$ |
-| $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the ideals, real dimension $4$ |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})=\tfrac12(e_t- i\vec u_{\mathrm r})$ | the two idempotents of the axis |
+| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$ |
+| $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\quad S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$ | the ideals, real dimension $4$ |
 | $\mathbb{B}=S_+\oplus S_-$ | the algebra, real dimension $8$ |
 | $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the degenerate plane of the ideal |
 | $\alpha,\beta$ | the coordinates of an element of the ideal |
@@ -431,7 +434,7 @@ splittings of the algebra.
 of the ideals, and the pairing of the two halves.
 - [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html), for the spectrum
 $\{0,\lambda\}$ of the plane and the degenerate plane inside an ideal.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html),
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html),
 for the two predicates, the four strata and the strata.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the stratum that contains the punctured plane.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the stratum that contains the square-zero

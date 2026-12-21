@@ -183,7 +183,7 @@ The transcriptions are 6, 13, 14 and 21 — one in the state layer and three in 
 
 3. The averaged Frenkel condition. Whether a fluid's averaged polarization satisfies $\mathcal{F}$ in every frame, and not only in the frame in which the average was taken, is open. The algebra's single-element statement is automatic; the many-element statement is not.
 
-4. The relaxation times and $\beta$. Whether $\tau_q$, $\tau_\pi$ and $\tau_\Pi$ are functions of the imaginary-time circumference, and in what combination, is not established. [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html) declines to speculate and says so.
+4. The relaxation times and $\beta$. Whether $\tau_q$, $\tau_\pi$ and $\tau_\mathcal{B}$ are functions of the imaginary-time circumference, and in what combination, is not established. [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html) declines to speculate and says so.
 
 5. The transport coefficients from the field. $\zeta$, $\digamma_{\mathrm{vis}}$ and $\kappa_{\mathrm{th}}$ are not computed from the field in the category. The two-fluid and spin articles name the mechanisms — friction, shear, spin diffusion — and not the values.
 
@@ -248,7 +248,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\tilde\Upsilon$, $\tilde H_{\Psi,\mathrm{modular}}$ | Modular Hamiltonian |
 | $\omega_{\mathrm{vrt},\imath\jmath}$ | Vorticity |
 | $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$ | Causal front speed |
-| $\tau_q$, $\tau_\pi$, $\tau_\Pi$ | Relaxation times |
+| $\tau_q$, $\tau_\pi$, $\tau_\mathcal{B}$ | Relaxation times |
 | $\tanh\theta_{\mathrm{rap}}=\vec v$, $\gamma$ | Velocity and boost factor |
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $\mathrm{Sc}$, $\langle\ \rangle_{\natural}$ | Scalar part, quaternionic norm |

@@ -44,7 +44,7 @@ In $\mathbb{B}$ no such bound exists in the Euclidean norm, because the biquater
 
 **Proof.** A pure vector $\vec Q=\sum_{k=1}^3Q_k\vec e_k$ has $\vec Q^2=-(\sum_kQ_k^2)e_t$, so $\vec Q^2=0$ exactly when $\sum_kQ_k^2=0$; the element $\tilde Q=\vec e_x+i\vec e_y$ satisfies this, and $\lambda\tilde Q$ does too for every $\lambda\in\mathbb{C}$. The norm of $\lambda\tilde Q$ is $|\lambda|\sqrt2$, unbounded, while its square is zero.
 
-The failure is not a defect of the Euclidean norm alone. The biquaternion norm $\langle\cdot\rangle_{\natural}$ is multiplicative but complex-valued and vanishes on the zero divisors, and its modulus $r=\sqrt{|N|}$ vanishes on the same set; neither can serve as a size. The unique real multiplicative semi-norm of the algebra is $r$ itself, and a semi-norm that vanishes off the origin cannot decide escape (*Regularity and Non-Regularity in the Biquaternion Algebra*). **The escape-time algorithm exists in $\mathbb{B}$ only off the zero-divisor cone.**
+The failure is not a defect of the Euclidean norm alone. The biquaternion norm $\langle\cdot\rangle_{\natural}$ is multiplicative but complex-valued and vanishes on the zero divisors, and its modulus $r=\sqrt{|N|}$ vanishes on the same set; neither can serve as a size. The unique real multiplicative semi-norm of the algebra is $r$ itself, and a semi-norm that vanishes off the origin cannot decide escape (*Introduction to the Four Strata of Regularity and Radiality*). **The escape-time algorithm exists in $\mathbb{B}$ only off the zero-divisor cone.**
 
 What survives is a conditional bound, phrased through the singular values of the matrix model.
 
@@ -96,13 +96,13 @@ the complex Mandelbrot set.
 
 The reduction is not special to the centre: every two-dimensional commutative subalgebra cut out by an idempotent gives the same phenomenon, with two independent complex parameters.
 
-**Theorem (the idempotent plane).** Let $\tilde\Pi_{\mathrm{id}}$ be a primitive idempotent of $\mathbb{B}$ and let $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$ be its complement, so that $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=\tilde\Pi_{\mathrm{id}}'\tilde\Pi_{\mathrm{id}}=0$ and $\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'=e_t$. The plane
+**Theorem (the idempotent plane).** Let $\tilde Q_{\mathrm{id}}$ be a primitive idempotent of $\mathbb{B}$ and let $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$ be its complement, so that $\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{id}}'=\tilde Q_{\mathrm{id}}'\tilde Q_{\mathrm{id}}=0$ and $\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}'=e_t$. The plane
 
 $$
-W_{\tilde\Pi_{\mathrm{id}}}=\mathbb{C}\tilde\Pi_{\mathrm{id}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'
+W_{\tilde Q_{\mathrm{id}}}=\mathbb{C}\tilde Q_{\mathrm{id}}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}'
 $$
 
-is a commutative subalgebra isomorphic to $\mathbb{C}\oplus\mathbb{C}$ by $A\tilde\Pi_{\mathrm{id}}+B\tilde\Pi_{\mathrm{id}}'\mapsto(A,B)$; the product there is coordinatewise, and for a parameter $\tilde Q_2=C_1\tilde\Pi_{\mathrm{id}}+C_2\tilde\Pi_{\mathrm{id}}'$ the restriction of $F_{\tilde Q_2}$ to $W_{\tilde\Pi_{\mathrm{id}}}$ is the pair of commuting complex quadratic maps
+is a commutative subalgebra isomorphic to $\mathbb{C}\oplus\mathbb{C}$ by $A\tilde Q_{\mathrm{id}}+B\tilde Q_{\mathrm{id}}'\mapsto(A,B)$; the product there is coordinatewise, and for a parameter $\tilde Q_2=C_1\tilde Q_{\mathrm{id}}+C_2\tilde Q_{\mathrm{id}}'$ the restriction of $F_{\tilde Q_2}$ to $W_{\tilde Q_{\mathrm{id}}}$ is the pair of commuting complex quadratic maps
 
 $$
 (A,B)\longmapsto(A^2+C_1,\;B^2+C_2).
@@ -111,12 +111,12 @@ $$
 Hence
 
 $$
-\boxed{\;W_{\tilde\Pi_{\mathrm{id}}}\cap\mathcal K_{\tilde Q_2}=K_{C_1}\times K_{C_2}, \qquad W_{\tilde\Pi_{\mathrm{id}}}\cap\mathcal C=\{C_1\in\mathcal M\}\times\{C_2\in\mathcal M\}\;},
+\boxed{\;W_{\tilde Q_{\mathrm{id}}}\cap\mathcal K_{\tilde Q_2}=K_{C_1}\times K_{C_2}, \qquad W_{\tilde Q_{\mathrm{id}}}\cap\mathcal C=\{C_1\in\mathcal M\}\times\{C_2\in\mathcal M\}\;},
 $$
 
 and the critical-orbit locus of the plane is the product $\mathcal M\times\mathcal M$. The general plain bilinear product therefore gives the **intersection** of the two conditions, not their union.
 
-**Proof.** $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}'{}^2=\tilde\Pi_{\mathrm{id}}'$ and $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}'=0$ give $(A\tilde\Pi_{\mathrm{id}}+B\tilde\Pi_{\mathrm{id}}')^2=A^2\tilde\Pi_{\mathrm{id}}+B^2\tilde\Pi_{\mathrm{id}}'$, and the parameter splits the same way; the two coordinates do not interact, so the orbit is the pair of complex orbits and both must be bounded.
+**Proof.** $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}'{}^2=\tilde Q_{\mathrm{id}}'$ and $\tilde Q_{\mathrm{id}}\tilde Q_{\mathrm{id}}'=0$ give $(A\tilde Q_{\mathrm{id}}+B\tilde Q_{\mathrm{id}}')^2=A^2\tilde Q_{\mathrm{id}}+B^2\tilde Q_{\mathrm{id}}'$, and the parameter splits the same way; the two coordinates do not interact, so the orbit is the pair of complex orbits and both must be bounded.
 
 **Remark (the choice of product and the shape of the locus).** On the diagonal subalgebra the complex bilinear product has no cross term, so the locus is a product; a product that mixes the two coordinates would couple the two iterations, and the locus would be neither a product nor a union but a genuinely two-variable object. **The phrase "intersection or union of two lower-dimensional loci" is exact only where the algebra splits; where it does not, no such description holds.** The comparison of the four general products is *The Relations of the Four Products*.
 
@@ -156,8 +156,8 @@ The connectedness locus $\mathcal B$ and the critical-orbit locus $\mathcal C$ a
 | $\sigma_1\ge\sigma_2$ | the singular values of $\mathsf{M}_2(\tilde Q)$; $\delta=\sigma_2/\sigma_1$ |
 | $R_\delta$ | the conditional escape radius at condition $\delta$ |
 | $\|\cdot\|$, $\langle \cdot\rangle_*^{1/2}$ | the Euclidean norm on $\mathbb{B}$ and the Frobenius norm on $M_2(\mathbb{C})$ |
-| $\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$ | a primitive idempotent and its complement |
-| $W_{\tilde\Pi_{\mathrm{id}}}=\mathbb{C}\tilde\Pi_{\mathrm{id}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ | the commutative idempotent plane |
+| $\tilde Q_{\mathrm{id}}$, $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$ | a primitive idempotent and its complement |
+| $W_{\tilde Q_{\mathrm{id}}}=\mathbb{C}\tilde Q_{\mathrm{id}}\oplus\mathbb{C}\tilde Q_{\mathrm{id}}'$ | the commutative idempotent plane |
 | $G$ | the group of involutions |
 
 ## Further Reading

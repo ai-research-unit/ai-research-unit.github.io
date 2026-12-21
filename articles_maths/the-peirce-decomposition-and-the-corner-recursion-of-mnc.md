@@ -66,13 +66,13 @@ This is the matrix product written in the spectral basis. The diagonal corners $
 
 ## The Coarse Split
 
-**A single idempotent of rank $p$ cuts the algebra into four blocks.** Let $\Pi\in M_n(\mathbb{C})$ be an idempotent of rank $p$, $1\le p\le n-1$, and put $Q=I-\Pi$. The Peirce decomposition relative to $\Pi$ is
+**A single idempotent of rank $p$ cuts the algebra into four blocks.** Let $Q_{\mathrm{id}}\in M_n(\mathbb{C})$ be an idempotent of rank $p$, $1\le p\le n-1$, and put $F=I-Q_{\mathrm{id}}$. The Peirce decomposition relative to $Q_{\mathrm{id}}$ is
 
 $$
-M_n(\mathbb{C})=\Pi M\Pi\oplus\Pi MQ\oplus QM\Pi\oplus QMQ.
+M_n(\mathbb{C})=Q_{\mathrm{id}} MQ_{\mathrm{id}}\oplus Q_{\mathrm{id}} MF\oplus FMQ_{\mathrm{id}}\oplus FMF.
 $$
 
-Write the four corners as $A=\Pi M\Pi$, $B=\Pi MQ$, $C=QM\Pi$, $D=QMQ$. Their complex dimensions are
+Write the four corners as $A=Q_{\mathrm{id}} MQ_{\mathrm{id}}$, $B=Q_{\mathrm{id}} MF$, $C=FMQ_{\mathrm{id}}$, $D=FMF$. Their complex dimensions are
 
 $$
 \dim A=p^{2},\qquad \dim B=p(n-p),\qquad \dim C=(n-p)p,\qquad \dim D=(n-p)^{2},
@@ -89,36 +89,36 @@ $$
 \begin{pmatrix}AA'+BC'&AB'+BD'\\CA'+DC'&CB'+DD'\end{pmatrix}.
 $$
 
-The diagonal blocks are subalgebras with units $\Pi$ and $Q$; the off-diagonal blocks are bimodules. The table shows that the cross terms can return to the diagonal: $BC'\subseteq A$ and $CB'\subseteq D$. This is why the split is not a direct sum of algebras.
+The diagonal blocks are subalgebras with units $Q_{\mathrm{id}}$ and $F$; the off-diagonal blocks are bimodules. The table shows that the cross terms can return to the diagonal: $BC'\subseteq A$ and $CB'\subseteq D$. This is why the split is not a direct sum of algebras.
 
 **The split is not a decomposition into ideals.** The algebra $M_n(\mathbb{C})$ is simple, so its only two-sided ideals are $0$ and the algebra. The four corners are subspaces, and the block-diagonal part $A\oplus D$ is a subalgebra, not an ideal. The decomposition is a decomposition of the vector space together with a graded multiplication; it is not a decomposition of the algebra as a direct sum of ideals. When the categories say that $M_5$ "contains" $M_2\oplus M_3$, the word means the block-diagonal subalgebra, not an ideal.
 
 ## The Corner Isomorphisms
 
-**Each diagonal corner is a full matrix algebra.** Choose a basis $u_1,\dots,u_p$ of $\operatorname{im}\Pi$ and a basis $w_1,\dots,w_{n-p}$ of $\operatorname{im}Q$. In the basis $(u,w)$ of $\mathbb{C}^{n}$,
+**Each diagonal corner is a full matrix algebra.** Choose a basis $u_1,\dots,u_p$ of $\operatorname{im}Q_{\mathrm{id}}$ and a basis $w_1,\dots,w_{n-p}$ of $\operatorname{im}F$. In the basis $(u,w)$ of $\mathbb{C}^{n}$,
 
 $$
-\Pi=\begin{pmatrix}I_p&0\\0&0\end{pmatrix},\qquad
-Q=\begin{pmatrix}0&0\\0&I_{n-p}\end{pmatrix},
+Q_{\mathrm{id}}=\begin{pmatrix}I_p&0\\0&0\end{pmatrix},\qquad
+F=\begin{pmatrix}0&0\\0&I_{n-p}\end{pmatrix},
 $$
 
 and the four corners are the four blocks of the block matrix. The map that deletes the zero rows and columns gives isomorphisms of algebras
 
 $$
-\Pi M_n\Pi\cong M_p(\mathbb{C}),\qquad QM_nQ\cong M_{n-p}(\mathbb{C}),
+Q_{\mathrm{id}} M_nQ_{\mathrm{id}}\cong M_p(\mathbb{C}),\qquad FM_nF\cong M_{n-p}(\mathbb{C}),
 $$
 
-unital for the invertibles $\Pi$ and $Q$ respectively. The off-diagonal corners are
+unital for the invertibles $Q_{\mathrm{id}}$ and $F$ respectively. The off-diagonal corners are
 
 $$
-\Pi M_nQ\cong\operatorname{Hom}(\operatorname{im}Q,\operatorname{im}\Pi)\cong M_{p,n-p}(\mathbb{C}),
+Q_{\mathrm{id}} M_nF\cong\operatorname{Hom}(\operatorname{im}F,\operatorname{im}Q_{\mathrm{id}})\cong M_{p,n-p}(\mathbb{C}),
 $$
 
-and $QM_n\Pi\cong M_{n-p,p}(\mathbb{C})$. The isomorphisms depend on the choice of bases, but the dimensions do not.
+and $FM_nQ_{\mathrm{id}}\cong M_{n-p,p}(\mathbb{C})$. The isomorphisms depend on the choice of bases, but the dimensions do not.
 
-**The diagonal corner is a matrix algebra with a compressed unit.** The unit of $A=\Pi M\Pi$ is $\Pi$, not $I$; the trace of $A$ as a matrix algebra is the compression $\operatorname{tr}(\Pi X\Pi)$, not $\operatorname{tr}X$. The complement $\mathbb{C}(I-\Pi)$ is not part of $A$. This is the precise sense in which $A$ is a matrix algebra and not a unital subalgebra of $M_n$ with the unit $I$.
+**The diagonal corner is a matrix algebra with a compressed unit.** The unit of $A=Q_{\mathrm{id}} MQ_{\mathrm{id}}$ is $Q_{\mathrm{id}}$, not $I$; the trace of $A$ as a matrix algebra is the compression $\operatorname{tr}(Q_{\mathrm{id}} XQ_{\mathrm{id}})$, not $\operatorname{tr}X$. The complement $\mathbb{C}(I-Q_{\mathrm{id}})$ is not part of $A$. This is the precise sense in which $A$ is a matrix algebra and not a unital subalgebra of $M_n$ with the unit $I$.
 
-**The corner is a $*$-algebra only for a projection.** If $\Pi^{*}=\Pi$ then the compression $X\mapsto\Pi X^{*}\Pi$ is an involution of $A$, and $A$ is a $*$-subalgebra of $M_n$. If $\Pi$ is merely idempotent and not Hermitian, the compression of the involution does not land in $A$ in general, and $A$ is only an algebra. The distinction matters in the biquaternion case, where the natural idempotents need not be Hermitian for the coefficient conjugation.
+**The corner is a $*$-algebra only for a projection.** If $Q_{\mathrm{id}}^{*}=Q_{\mathrm{id}}$ then the compression $X\mapsto Q_{\mathrm{id}} X^{*}Q_{\mathrm{id}}$ is an involution of $A$, and $A$ is a $*$-subalgebra of $M_n$. If $Q_{\mathrm{id}}$ is merely idempotent and not Hermitian, the compression of the involution does not land in $A$ in general, and $A$ is only an algebra. The distinction matters in the biquaternion case, where the natural idempotents need not be Hermitian for the coefficient conjugation.
 
 ## The Corner Recursion
 
@@ -183,8 +183,8 @@ A root with simple spectrum gives a complete flag, and the Peirce corners $A_{kl
 | $V_k=\operatorname{im}P_k$ | the $k$-th spectral line |
 | $F_k$ | the partial sum $V_1\oplus\cdots\oplus V_k$ |
 | $A_{kl}=P_kM_nP_l$ | the Peirce corner, a line |
-| $\Pi$, $Q=I-\Pi$ | a coarse idempotent of rank $p$ and its complement |
-| $A,B,C,D$ | the four coarse corners $\Pi M\Pi$, $\Pi MQ$, $QM\Pi$, $QMQ$ |
+| $Q_{\mathrm{id}}$, $F=I-Q_{\mathrm{id}}$ | a coarse idempotent of rank $p$ and its complement |
+| $A,B,C,D$ | the four coarse corners $Q_{\mathrm{id}} MQ_{\mathrm{id}}$, $Q_{\mathrm{id}} MF$, $FMQ_{\mathrm{id}}$, $FMF$ |
 | $M_{p,n-p}$ | the space of $p\times(n-p)$ matrices |
 
 ## Further Reading

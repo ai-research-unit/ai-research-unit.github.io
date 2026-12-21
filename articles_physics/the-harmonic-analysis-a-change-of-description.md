@@ -29,7 +29,7 @@ The second objection is that a change of description which is invertible says no
 
 The third objection is that the physical readings are imported. They are, and every one of them is labelled and archived: the kernel as a clock, the frequency as a rate, the poles as the degenerate set, the placements as conventions, the modular flow as the thermal clock of a state. What the entry adds is the arrangement and the boundary of each reading, and the boundary is stated with the reading. Where the archive holds the reading at length, the entry links to it and does not restate it.
 
-The letters. The algebra is $\mathbb{B}$, the root is $\tilde{Z}$ with $\tilde{Z}^{2}=e_t$, and the two idempotents of the root are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$. The kernel is $W$, its argument is the product of a frequency $\omega$ and a time $t$, and the two are conjugate. The transform of a function is written with a capital, $F$ or $\mathcal{F}[f]$, and the transform of a sequence carries a bracket, $F[\ell]$. The symbol of an operator is $\Sigma(\omega)$, its zero set is the degenerate set, and the reciprocal $\Sigma^{-1}=\bar\Sigma/N(\Sigma)$ is the adjugate over the norm. The two placements of the second root are $R'=\pm R$, and the plane of the root is $C(R)$.
+The letters. The algebra is $\mathbb{B}$, the root is $\tilde{Z}$ with $\tilde{Z}^{2}=e_t$, and the two idempotents of the root are $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde Z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde Z)$. The kernel is $W$, its argument is the product of a frequency $\omega$ and a time $t$, and the two are conjugate. The transform of a function is written with a capital, $F$ or $\mathcal{F}[f]$, and the transform of a sequence carries a bracket, $F[\ell]$. The symbol of an operator is $\Sigma(\omega)$, its zero set is the degenerate set, and the reciprocal $\Sigma^{-1}=\bar\Sigma/N(\Sigma)$ is the adjugate over the norm. The two placements of the second root are $R'=\pm R$, and the plane of the root is $C(R)$.
 
 Boundaries. The algebra, the conjugations and the norms are *The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers*; the derivative and the symbol are *The Derivative, the Field and the Transform*; the wave-particle reading of the transform is the companion entry *Wave–Particle Duality and the Fourier Transform*. This entry states the transform theory and its readings. It does not derive a dynamics, it does not select a root, and it does not claim that the root is fixed by anything inside the algebra.
 
@@ -56,7 +56,7 @@ The root. An element with $\tilde{Z}^{2}=e_t$ is central, $\pm e_t$, or pure wit
 
 The kernel. $W(t,\omega)=\exp(-2\pi i\tilde{Z}\omega t)=\cos\theta\,e_t-i\sin\theta\,\tilde{Z}$ with $\theta=2\pi\omega t$. It is invertible at every root and every phase, with inverse $W(-\omega)$, and its norm is the unit at every root. What fails at the central roots is the identification of the inverse with the conjugation, not invertibility.
 
-The diagonal form. $W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},+}+e^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},-}$, a pair of conjugate unit complex numbers on the two minimal ideals. The kernel is never a zero divisor, because both coordinates are non-zero scalars.
+The diagonal form. $W=e^{-2\pi i\omega t}\tilde\Pi_{\mathrm{id},++}+e^{+2\pi i\omega t}\tilde\Pi_{\mathrm{id},--}$, a pair of conjugate unit complex numbers on the two minimal ideals. The kernel is never a zero divisor, because both coordinates are non-zero scalars.
 
 Inversion. Unconditional: the inverse formula reproduces the function at every root, for every sequence and every integrable function, with no hypothesis on the values. A sample that is a zero divisor is recovered exactly.
 
@@ -82,7 +82,7 @@ $$
 
 a family of real dimension four, which contains the purely imaginary unit vectors $i\vec u$ over the real unit vectors $\vec u$. The dichotomy is disjoint and exhaustive, so every statement about the kernel has two cases and no third.
 
-The pair attached to a root is a complete family of orthogonal idempotents. With $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Z})$ one has $\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, and the root is recovered as $\tilde{Z}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$. The passage between root and pair is the halving map of the idempotent theory, and it is the reason a root is the right object for a kernel: a root is an idempotent read in another coordinate. The two members of the pair are exchanged by the sign of the root and by nothing else.
+The pair attached to a root is a complete family of orthogonal idempotents. With $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Z}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Z})$ one has $\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$, and the root is recovered as $\tilde{Z}=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$. The passage between root and pair is the halving map of the idempotent theory, and it is the reason a root is the right object for a kernel: a root is an idempotent read in another coordinate. The two members of the pair are exchanged by the sign of the root and by nothing else.
 
 The conjugation decides what the kernel is worth. A root is **Hermitian** when $\tilde{Z}^{*}=\tilde{Z}$, and the Hermitian roots are the central pair and the purely imaginary unit vectors. At a Hermitian root the pair consists of two Hermitian idempotents, that is of two pure states, and it is exactly this condition under which the transform becomes an isometry. The word *pure* therefore enters at two levels and they coincide: a pure root and a pure state are the same hypothesis.
 
@@ -100,10 +100,10 @@ the even part of the series being the cosine and the odd part the sine. Both fac
 
 At a pure root the quaternion conjugation reverses the vector part, so $W^{\natural}=W^{-1}$ and the natural norm of the kernel is the unit. At the central roots this fails: the kernel is the complex scalar $e^{\mp2\pi i\omega t}e_t$, which the quaternion conjugation fixes rather than inverts, while the inverse is the coefficient conjugate. The natural norm there is $W^{2}$, an invertible element and not $e_t$. The distinction affects only that pair, and every statement below that uses the conjugation of the kernel is stated for a pure root.
 
-Substituting $\tilde{Z}=\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}$,
+Substituting $\tilde{Z}=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$,
 
 $$
-W(t,\omega)=e^{-2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},+} + e^{+2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},-} .
+W(t,\omega)=e^{-2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},++} + e^{+2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},--} .
 $$
 
 The kernel is a pair of conjugate unit complex numbers, one on each minimal left ideal. Three consequences follow at once. The kernel commutes with both idempotents, so it acts on each ideal by a scalar. The two scalars are conjugate, so the two ideals carry opposite phases. And neither scalar vanishes, so the kernel is never a zero divisor at any root and any phase, which is the statement of the previous paragraph in the coordinates of the ideals.
@@ -152,7 +152,7 @@ The continuous pair has the same shape with different hypotheses. Inversion hold
 
 ### Four Scalar Transforms
 
-**Every biquaternion transform is four scalar complex transforms.** The two minimal ideals $\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}$ are complementary complex planes, and each has complex dimension two. A sequence splits canonically into its two ideal components, the kernel acts on each by a scalar, and the sum separates:
+**Every biquaternion transform is four scalar complex transforms.** The two minimal ideals $\tilde\Pi_{\mathrm{id},++}\mathbb{B},\quad \tilde\Pi_{\mathrm{id},--}\mathbb{B}$ are complementary complex planes, and each has complex dimension two. A sequence splits canonically into its two ideal components, the kernel acts on each by a scalar, and the sum separates:
 
 $$
 F[\ell]=F_+[\ell]+F_-[\ell],\qquad F_\pm[\ell]=\sum_{n}e^{\mp2\pi in\ell/N}f_\pm[n].
@@ -160,7 +160,7 @@ $$
 
 Writing each component in a complex basis of its plane turns each of the two transforms into two scalar transforms, so the count is four, independent of the root and with no case distinction. The factorization is therefore also an algorithm: four complex fast transforms of length $N$, so $O(N\log N)$ against $O(N^{2})$ for the naive evaluation. Everything non-trivial is in the root, which supplies the pair of planes.
 
-The check is exact and it is a check of the whole construction. For a sequence of sixteen random biquaternions, the sum of the two ideal transforms reproduces the direct transform at $5.2\times10^{-14}$, and the two idempotents satisfy $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ to machine precision.
+The check is exact and it is a check of the whole construction. For a sequence of sixteen random biquaternions, the sum of the two ideal transforms reproduces the direct transform at $5.2\times10^{-14}$, and the two idempotents satisfy $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ to machine precision.
 
 The factorization is where a physical reading is possible or impossible. A transform that is four scalar transforms carries four independent phases, and a physical state that is one element of the algebra uses all four at once. The two ideals are the two signs of the frequency, and a state confined to one ideal has a definite sign; a general element has both, and the interference between them is the biquaternionic content of the description.
 
@@ -208,7 +208,7 @@ The check is a single substitution. At a frequency with $\omega_0=\lvert\vec\ome
 
 The zero set of the symbol is the degenerate set of the transform problem. Inversion of an operator equation by the transform is division by $\Sigma(\omega)$, and the division is available exactly where $\Sigma(\omega)$ is invertible. The set where it is not invertible is where the norm vanishes, that is the intersection of the symbol's range with the null cone; the mathematics calls it the degenerate set and computes the rank of left multiplication there. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
-The rank drop is by two, and the projector shows it. Left multiplication by a unit element is an invertible map of the four complex dimensions of the algebra; left multiplication by the idempotent $\tilde\Pi_{\mathrm{id},+}$ has rank two and determinant zero. The check is direct: $\operatorname{rank}L_{\tilde\Pi_{\mathrm{id},+}}=2$ with $\det L_{\tilde\Pi_{\mathrm{id},+}}=0$, $\operatorname{rank}L_{\tilde{Z}}=4$, and $\operatorname{rank}L_{e_t+i\vec e_y}=2$. The last element is a zero divisor and the first is a projector, and both sit at rank two.
+The rank drop is by two, and the projector shows it. Left multiplication by a unit element is an invertible map of the four complex dimensions of the algebra; left multiplication by the idempotent $\tilde\Pi_{\mathrm{id},++}$ has rank two and determinant zero. The check is direct: $\operatorname{rank}L_{\tilde\Pi_{\mathrm{id},++}}=2$ with $\det L_{\tilde\Pi_{\mathrm{id},++}}=0$, $\operatorname{rank}L_{\tilde{Z}}=4$, and $\operatorname{rank}L_{e_t+i\vec e_y}=2$. The last element is a zero divisor and the first is a projector, and both sit at rank two.
 
 The adjugate is the reciprocal, and it survives the degenerate set. Since $\tilde{Q}\bar{\tilde{Q}}=N(\tilde{Q})e_t$ with $N$ central, the reciprocal is $\Sigma^{-1}=\bar\Sigma/N(\Sigma)$ off the zero set, and $\det L_\Sigma=\lvert N(\Sigma)\rvert^{4}$. The adjugate $\lvert N\rvert^{2}\overline{N(\Sigma)}L_{\bar\Sigma}$ is defined everywhere, so the algebra supplies a generalised inverse in the cases where the ordinary one does not exist. That is the subject of the sixth row of the source table, and it is where a propagator on the cone has to be read.
 
@@ -230,7 +230,7 @@ $$
 
 an identity that uses no commutation, since its only products are powers of the root. A contour integral of $\Sigma^{-1}\overline{W}$ is therefore a sum of two scalar integrals, each closing in the half-plane where its own exponential decays, and each picking up the residues of its own projection.
 
-The consequence is that a kernel in one variable is two-sided even when all its poles lie in one half-plane. The same pole contributes through $\tilde\Pi_{\mathrm{id},+}$ on one side of the time axis and through $\tilde\Pi_{\mathrm{id},-}$ on the other, so there is no single contour and no single residue. The two sides are governed by different projections of the same residues, and the type of the kernel is a pair of numbers. Only in the plane case does one contribution vanish, which is why the plane case looks like a single scalar calculus. The mathematics verifies the expansion on a symbol that does not commute with the root: a direct numerical integration agrees with the residue expansion to $1.5\times10^{-7}$ relative at three times over $\lvert\omega\rvert\le60$, and to $1.4\times10^{-10}$ when the truncation and the point count are pushed out together.
+The consequence is that a kernel in one variable is two-sided even when all its poles lie in one half-plane. The same pole contributes through $\tilde\Pi_{\mathrm{id},++}$ on one side of the time axis and through $\tilde\Pi_{\mathrm{id},--}$ on the other, so there is no single contour and no single residue. The two sides are governed by different projections of the same residues, and the type of the kernel is a pair of numbers. Only in the plane case does one contribution vanish, which is why the plane case looks like a single scalar calculus. The mathematics verifies the expansion on a symbol that does not commute with the root: a direct numerical integration agrees with the residue expansion to $1.5\times10^{-7}$ relative at three times over $\lvert\omega\rvert\le60$, and to $1.4\times10^{-10}$ when the truncation and the point count are pushed out together.
 
 The two-sidedness is not an artefact of the algebra. It is the statement that the algebra has two ideals, and an integral that resolves the kernel resolves them separately. A one-sided reading of a two-sided kernel is the error that the placements are about to make precise.
 
@@ -291,7 +291,7 @@ A placement is a convention because the algebra does not choose it. The left and
 
 **The reciprocal of a symbol is its adjugate over its norm.** For every $\tilde{Q}$, $\tilde{Q}\bar{\tilde{Q}}=\bar{\tilde{Q}}\tilde{Q}=N(\tilde{Q})e_t$ with $N$ central and complex-valued, so off the zero set $\Sigma^{-1}=\bar\Sigma/N(\Sigma)$. In the regular representation the same identity reads $L_\Sigma^{-1}=N(\Sigma)^{-1}L_{\bar\Sigma}$, and $\det L_\Sigma=\lvert N(\Sigma)\rvert^{4}$.
 
-The identity is the reason the degenerate set is a set and not an accident. The determinant of the left multiplication vanishes exactly where the norm of the element does, which is a complex quadric, and the rank falls by at least two at a simple null point. An element at rank two is a zero divisor; the projector $\tilde\Pi_{\mathrm{id},+}$ is the model, and every null element is conjugate to a projector or is nilpotent.
+The identity is the reason the degenerate set is a set and not an accident. The determinant of the left multiplication vanishes exactly where the norm of the element does, which is a complex quadric, and the rank falls by at least two at a simple null point. An element at rank two is a zero divisor; the projector $\tilde\Pi_{\mathrm{id},++}$ is the model, and every null element is conjugate to a projector or is nilpotent.
 
 ### Two Generalised Inverses
 
@@ -379,7 +379,7 @@ The warrant. The identity is one line, because $\bar\chi_\omega\chi_\varsigma{}_
 
 The reading. Bochner's theorem needs a positive-definite function, and positivity needs a definite form. This algebra has one and it is not the norm: the norm is a signed weight, and the sign is the sign of the sector. A density read through the norm is therefore not a probability density but a charge-like weight, and a probability is read through the star pairing, which is positive by construction and not multiplicative. The archive's probability articles are the positive half of this statement; what this entry adds is the negative half, which is that no theorem of Bochner type can be stated in the norm and that the failure needs neither a zero divisor nor an exceptional value.
 
-The limit. The repair by the Euclidean pairing costs multiplicativity: $\lVert ZW\rVert\neq\lVert Z\rVert\lVert W\rVert$ in general, with $\lVert\tilde\Pi_{\mathrm{id}}^{2}\rVert=\tfrac12$ against $\lVert\tilde\Pi_{\mathrm{id}}\rVert^{2}=\tfrac14$ for the Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec e_x)$. Positivity and multiplicativity are two properties and the algebra supplies them from two different pairings.
+The limit. The repair by the Euclidean pairing costs multiplicativity: $\lVert ZW\rVert\neq\lVert Z\rVert\lVert W\rVert$ in general, with $\lVert\tilde Q_{\mathrm{id}}^{2}\rVert=\tfrac12$ against $\lVert\tilde Q_{\mathrm{id}}\rVert^{2}=\tfrac14$ for the Hermitian idempotent $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec e_x)$. Positivity and multiplicativity are two properties and the algebra supplies them from two different pairings.
 
 ### III.2.g — The Tail Is the Decay, and the Pole on the Axis Is the Stable Case
 
@@ -427,7 +427,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -455,7 +455,7 @@ Eight readings, each with a boundary. The kernel is the clock, the frequency its
 | --- | --- | --- |
 | the algebra | $\mathbb{B}$ | biquaternions $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ |
 | the root of one | $\tilde{Z}$ | $\tilde{Z}^{2}=e_t$; central $\pm e_t$ or pure with $(\vec{Z},\vec{Z})=-1$ |
-| the idempotents of the root | $\tilde\Pi_{\mathrm{id},\pm}$ | $\tfrac12(e_t\pm\tilde{Z})$, orthogonal, summing to $e_t$ |
+| the idempotents of the root | $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | $\tfrac12(e_t\pm\tilde{Z})$, orthogonal, summing to $e_t$ |
 | the kernel | $W(t,\omega)$ | $\exp(-2\pi i\tilde{Z}\omega t)=\cos\theta\,e_t-i\sin\theta\,\tilde{Z}$ |
 | the phase | $\theta$ | $2\pi\omega t$ |
 | the transform | $F,\ \mathcal{F}[f]$ | kernel against the value, left placement unless stated |

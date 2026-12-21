@@ -44,7 +44,7 @@ that. The resummation of the leading logs and the generation of the scale are on
 ### 6. The self-energy is not a mass
 
 $$
-\Pi_{ab}(0)=\delta_{ab}\Bigl(\,\Lambda^{2}+d\ln\frac{\Lambda}{\mu}+\dots\Bigr):
+\Sigma_{ab}(0)=\delta_{ab}\Bigl(\,\Lambda^{2}+d\ln\frac{\Lambda}{\mu}+\dots\Bigr):
 $$
 
 the quadratic piece is removed by a counterterm the case does not need, because $\mu_{\Xi}=0$ is radiatively
@@ -72,7 +72,7 @@ four-scalar operator — the same number as the potential's logarithm, seen from
 2. Fifteen $i/k^{2}$, trace $i/(k^{2}-4\mu_{s})$, no tree-level mixing.
 3. Soft and collinear divergences with universal residues.
 4. Finite cross sections only for infrared-safe observables.
-5. $\Pi(0)$ is a constant plus a logarithm, not a mass.
+5. $\Sigma(0)$ is a constant plus a logarithm, not a mass.
 
 ## One-Sentence Version
 

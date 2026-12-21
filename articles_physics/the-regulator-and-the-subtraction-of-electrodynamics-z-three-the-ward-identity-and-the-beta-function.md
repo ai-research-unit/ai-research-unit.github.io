@@ -38,7 +38,7 @@ that the pole is not the whole integral.
 The photon's self-energy is transverse,
 
 $$
-\Pi_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Pi(k^{2}),
+\Sigma_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Sigma(k^{2}),
 $$
 
 and its divergent part is a constant times the transverse projector. The transversality is not an accident of the
@@ -49,7 +49,7 @@ non-transverse polarisation would generate.
 and the fermion propagator of the rules article,
 
 $$
-i\Pi_{\imath\jmath}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
+i\Sigma_{\imath\jmath}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
 \operatorname{tr}\left[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\frac{i(i\sum_{\imath}(q+k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{(q+k)^{2}-m^{2}}
 iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\frac{i(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{q^{2}-m^{2}}\right].
 $$
@@ -58,7 +58,7 @@ The two propagators are combined with Feynman parameters, the loop momentum is s
 four-vector identities of the tree article. The result is finite except for one pole:
 
 $$
-\Pi(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
+\Sigma(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
 \left[\frac{1}{\bar\epsilon}
 +\ln\frac{m^{2}-x(1-x)k^{2}}{\mu^{2}}\right]+\text{finite},
 \qquad
@@ -74,7 +74,7 @@ $$
 Z_3=1-\frac{2\pi\alpha_u}{3\pi}\frac{1}{\bar\epsilon}.
 $$
 
-**What the divergence is.** $\Pi(k^{2})$ has a quadratic divergence and a logarithmic one. The quadratic one is a
+**What the divergence is.** $\Sigma(k^{2})$ has a quadratic divergence and a logarithmic one. The quadratic one is a
 photon mass, forbidden by gauge invariance; the logarithmic one is the field renormalisation. The regulator preserves
 the gauge symmetry, so the quadratic piece cancels and only the logarithm survives. Dimensional regularisation makes
 the statement literal: a power divergence is set to zero by the integration measure, and the logarithm is the pole
@@ -96,7 +96,7 @@ cancels against the fermion self-energy's by the Ward identity.
 **The finite part.** At large $k^{2}$ the logarithm dominates,
 
 $$
-\Pi(k^{2})\to\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\Sigma(k^{2})\to\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
 $$
 
 and the constant $5/3$ comes from
@@ -277,7 +277,7 @@ puts virtual pairs between the probe and the charge, and at short distance the s
 effective charge is larger. The sign is the same sign as the positivity of the spectral density,
 
 $$
-\mathrm{Im}\,\Pi(k^{2})=\frac{2\pi\alpha_u}{3}\left(1+\frac{2m^{2}}{k^{2}}\right)
+\mathrm{Im}\,\Sigma(k^{2})=\frac{2\pi\alpha_u}{3}\left(1+\frac{2m^{2}}{k^{2}}\right)
 \sqrt{1-\frac{4m^{2}}{k^{2}}}\;\theta(k^{2}-4m^{2})>0,
 $$
 
@@ -363,7 +363,7 @@ difference, $1.7\times10^{-6}$, is the two-loop and hadronic series, and it is f
 1. The divergent object. The photon self-energy, transverse; one $Z_3$.
 2. The pole's coefficient. $\int_0^1x(1-x)\mathrm dx=1/6$; $1/6\times4e^{2}=2e^{2}/3$.
 3. The $2\pi\alpha_u$ form. $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$; $2e^{2}/3=2\pi\alpha_u/(3\pi)$.
-4. The large-$k^{2}$ part. $\Pi\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$.
+4. The large-$k^{2}$ part. $\Sigma\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$.
 5. The constants. $Z_1=Z_2=1-\alpha_u/2\bar\epsilon)$ in Feynman gauge; ratio $1$ exactly.
 6. The beta. $\beta(e)=2e^{3}/3$; $\beta(\alpha_u)=4\alpha_u^{2}/3$ per species.
 7. The weight. $b=2/3$ per species in $\mathrm d(2\pi\alpha_u)/\mathrm d\ln\mu=b\alpha_u^{2}/\pi$.
@@ -408,7 +408,7 @@ twice.
 | $Z_3$ | the photon field's renormalisation constant |
 | $Z_1,Z_2$ | the vertex and fermion field constants, equal by the Ward identity |
 | $\bar\epsilon$ | the dimensional-regularisation pole |
-| $\Pi_{\imath\jmath}(k)$ | the vacuum polarisation, transverse |
+| $\Sigma_{\imath\jmath}(k)$ | the vacuum polarisation, transverse |
 | $\beta(e)$ | $\mu\,\mathrm de/\mathrm d\mu$ |
 | $\delta Z_3$ | the counterterm coefficient, $-2e^{2}/(3\bar\epsilon)$ |
 | $\mu$ | the subtraction scale |

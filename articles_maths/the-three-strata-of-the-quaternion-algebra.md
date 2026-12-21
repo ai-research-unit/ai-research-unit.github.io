@@ -105,7 +105,7 @@ $$\mathbb H^\times=\mathbb H\setminus\{0\}=\Sigma_{11}\cup\Sigma_{10}.$$
 
 **Corollary (the strata are exhaustive).** The three nonempty strata are exactly the combinations that the positive definite norm permits; the fourth is forbidden. The table of the previous section is therefore complete.
 
-**Remark (the contrast with the biquaternion algebra).** In $\mathbb B$ all four strata are nonempty: the stratum $\Sigma_{01}$ that is empty in $\mathbb H$ is present there, and its nonzero points are zero divisors. In $\mathbb H$ that stratum is empty because the norm is definite. The comparison is in [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html).
+**Remark (the contrast with the biquaternion algebra).** In $\mathbb B$ all four strata are nonempty: the stratum $\Sigma_{01}$ that is empty in $\mathbb H$ is present there, and its nonzero points are zero divisors. In $\mathbb H$ that stratum is empty because the norm is definite. The comparison is in [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html).
 
 **Remark (the two names).** The potency names collapse as they do in $\mathbb{C}$. $\Sigma_{01}$ is empty, because a definite norm admits no non-trivial idempotent, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and $\Sigma_{10}$ is the real axis of scaled unipotents. Two members remain of the tetrad: apotent and scaled unipotent.
 
@@ -140,5 +140,5 @@ Every element is semisimple, so there is no defective element and no defective s
 - [Eigenvalue Decomposition and Eigenbasis of a Quaternion](eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html), for the eigenbasis of the non-real stratum.
 - [Relations between the Quaternion Norm and the Regular and Radial Strata](relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html), for the two forms and the chain of invariants.
 - [Comparison of Norms and Invertibility](comparison-of-norms-and-invertibility.html), for the norms of the eight algebras.
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata of $\mathbb B$ and their comparison with $\mathbb H$.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the four strata of $\mathbb B$ and their comparison with $\mathbb H$.
 - [The Eight Algebras Compared](the-eight-algebras-compared.html), for the place of $\mathbb H$ among the eight.

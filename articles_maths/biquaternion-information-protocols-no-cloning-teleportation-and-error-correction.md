@@ -4,12 +4,12 @@
 
 This article treats four protocols in the biquaternion register: the no-cloning theorem, teleportation, superdense coding and the three-factor bit-flip code. They use only the objects fixed in the preceding articles: states in $\mathbb B_\Psi$, channels in Kraus form, projective and POVM measurements, the four Bell idempotents of $\mathbb B\otimes_{\mathbb C}\mathbb B$, and the partial trace.
 
-All registers are complex tensor powers $\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$. States are elements of the Hermitian slice of the register algebra, not vectors in an auxiliary module. The module $S=\mathbb C^2$ appears only through a basis $(f_0,f_1)$ and coefficient matrices; its vectors are auxiliary amplitude representatives, and the state itself is the rank-one Hermitian idempotent $vv^*/(v^*v)$ in the algebra, unchanged by a central phase. The two computational idempotents are written $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$; the Bell idempotents are the four positive sign elements $\widetilde\Pi_{\mathrm{id},\epsilon}$ of *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*. For readability, the four Bell members are abbreviated $\widetilde\Pi_{\mathrm{bell}}^{(+)}$, $\widetilde\Pi_{\mathrm{bell}}^{(-)}$, $\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip})}$ and $\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ according to the correction they require: explicitly,
+All registers are complex tensor powers $\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$. States are elements of the Hermitian slice of the register algebra, not vectors in an auxiliary module. The module $S=\mathbb C^2$ appears only through a basis $(f_0,f_1)$ and coefficient matrices; its vectors are auxiliary amplitude representatives, and the state itself is the rank-one Hermitian idempotent $vv^*/(v^*v)$ in the algebra, unchanged by a central phase. The two computational idempotents are written $\widetilde\Pi_{\mathrm{id},--},\widetilde\Pi_{\mathrm{id},++}$; the Bell idempotents are the four positive sign elements $\tilde Q_{\mathrm{id},\epsilon}$ of *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*. For readability, the four Bell members are abbreviated $\tilde Q_{\mathrm{bell}}^{(+)}$, $\tilde Q_{\mathrm{bell}}^{(-)}$, $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip})}$ and $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ according to the correction they require: explicitly,
 $$
-\widetilde\Pi_{\mathrm{bell}}^{(+)}=\widetilde\Pi_{\mathrm{id},(+,-,-)},\quad
-\widetilde\Pi_{\mathrm{bell}}^{(-)}=\widetilde\Pi_{\mathrm{id},(-,+,-)},\quad
-\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip})}=\widetilde\Pi_{\mathrm{id},(+,+,+)},\quad
-\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip\,ph})}=\widetilde\Pi_{\mathrm{id},(-,-,+)},
+\tilde Q_{\mathrm{bell}}^{(+)}=\tilde Q_{\mathrm{id},(+,-,-)},\quad
+\tilde Q_{\mathrm{bell}}^{(-)}=\tilde Q_{\mathrm{id},(-,+,-)},\quad
+\tilde Q_{\mathrm{bell}}^{(\mathrm{flip})}=\tilde Q_{\mathrm{id},(+,+,+)},\quad
+\tilde Q_{\mathrm{bell}}^{(\mathrm{flip\,ph})}=\tilde Q_{\mathrm{id},(-,-,+)},
 $$
 with a site pair in the subscript when the idempotent is embedded in a register.
 
@@ -21,7 +21,7 @@ $$
 $$
 such that for every pure state $\tilde\rho$ of $\mathbb B$,
 $$
-\mathcal C\bigl(\tilde\rho\otimes\widetilde\Pi_{\mathrm{id},0}\bigr)
+\mathcal C\bigl(\tilde\rho\otimes\tilde Q_{\mathrm{id},0}\bigr)
  =\tilde\rho\otimes\tilde\rho.
 $$
 
@@ -59,9 +59,9 @@ The induced map on rank-one idempotents is conjugation by the corresponding $*$-
 
 ## Teleportation
 
-**Protocol.** Alice holds an unknown pure state $\tilde\rho_\psi$ of the first factor and shares a Bell idempotent on factors two and three, for instance $\widetilde\Pi_{\mathrm{id},(+,-,-)}$ in a chosen sign ordering. The initial three-factor state is
+**Protocol.** Alice holds an unknown pure state $\tilde\rho_\psi$ of the first factor and shares a Bell idempotent on factors two and three, for instance $\tilde Q_{\mathrm{id},(+,-,-)}$ in a chosen sign ordering. The initial three-factor state is
 $$
-\tilde\rho_{123}=\tilde\rho_{\psi,1}\otimes\widetilde\Pi_{\mathrm{bell},23}^{(+)}.
+\tilde\rho_{123}=\tilde\rho_{\psi,1}\otimes\tilde Q_{\mathrm{bell},23}^{(+)}.
 $$
 Alice performs the four-outcome Bell measurement on factors $1$ and $2$ in the complete family of Bell idempotents. She sends the two classical bits naming the outcome to Bob. Bob applies the corresponding unitary to factor $3$.
 
@@ -78,10 +78,10 @@ Each Bell outcome occurs with probability $1/4$, independent of the coefficients
 
 | Alice outcome | Bob's correction | state on factor 3 |
 | --- | --- | --- |
-| $\widetilde\Pi_{\mathrm{bell}}^{(+)}$ | $e_t$ | $\tilde\rho_\psi$ |
-| $\widetilde\Pi_{\mathrm{bell}}^{(-)}$ | $\widetilde U_{\mathrm{ph}}$ | $\tilde\rho_\psi$ |
-| $\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip})}$ | $\widetilde U_{\mathrm{flip}}$ | $\tilde\rho_\psi$ |
-| $\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ | $\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ (up to central sign) | $\tilde\rho_\psi$ |
+| $\tilde Q_{\mathrm{bell}}^{(+)}$ | $e_t$ | $\tilde\rho_\psi$ |
+| $\tilde Q_{\mathrm{bell}}^{(-)}$ | $\widetilde U_{\mathrm{ph}}$ | $\tilde\rho_\psi$ |
+| $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip})}$ | $\widetilde U_{\mathrm{flip}}$ | $\tilde\rho_\psi$ |
+| $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ | $\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ (up to central sign) | $\tilde\rho_\psi$ |
 
 **Proposition (perfect transmission).** For every pure input state and every Bell outcome, after the correction Bob's state is exactly $\tilde\rho_\psi$. Before correction, each unconditional reduced state of Bob is the maximally mixed state $e_t/2$.
 
@@ -99,7 +99,7 @@ to her factor of the Bell idempotent, then sends that factor to Bob. Bob now hol
 
 **Proposition.** The four encoded states are the four orthogonal Bell idempotents, so the Bell measurement identifies $(b_1,b_2)$ with probability one.
 
-*Proof.* Applying $e_t,\widetilde U_{\mathrm{flip}},\widetilde U_{\mathrm{ph}},\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ to the first factor of $\widetilde\Pi_{\mathrm{bell}}^{(+)}$ produces, in some order, the four mutually orthogonal Bell idempotents. A projective measurement in that complete family distinguishes them perfectly.
+*Proof.* Applying $e_t,\widetilde U_{\mathrm{flip}},\widetilde U_{\mathrm{ph}},\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ to the first factor of $\tilde Q_{\mathrm{bell}}^{(+)}$ produces, in some order, the four mutually orthogonal Bell idempotents. A projective measurement in that complete family distinguishes them perfectly.
 
 **Accounting.** One factor is sent and two classical bits are received, but the protocol uses one pre-shared Bell idempotent. The two bits are not extracted from a single unassisted factor: the Holevo bound for a single factor without prior entanglement limits accessible classical information to one bit. The extra bit is supplied by the shared entangled element and the prior communication that established it. This is the resource statement behind superdense coding.
 

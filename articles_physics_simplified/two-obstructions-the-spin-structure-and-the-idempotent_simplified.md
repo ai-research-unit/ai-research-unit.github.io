@@ -5,7 +5,7 @@
 
 **Claim.** The algebra bundle needs no spin structure, but the corpus's two sentences about $w_{2}$ are right: the Dirac field transforms by left multiplication, that action does not descend to $\mathrm{SO}_{+}(1,3)$, and its bundle exists exactly when $w_{2}(TM)=0$. A chiral field needs one more thing — a chiral axis at each point, equivalently a field of idempotents — obstructed by the Euler class of the spacelike three-plane bundle in $H^{3}$, which vanishes on $\mathbb{R}\times\Sigma$.
 
-**Symbols:** $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde P$ a lift of $P$ to $\mathrm{SL}(2,\mathbb{C})$; $w_{2}\in H^{2}(M;\mathbb{Z}/2)$; $\tilde\Pi=\tfrac12(e_t+i\vec u)$ the idempotent that cuts out a chiral value, a point of $S^{2}$; $E\subset TM$ the spacelike three-plane bundle; $e(E)\in H^{3}(M;\mathbb{Z})$ its Euler class.
+**Symbols:** $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde P$ a lift of $P$ to $\mathrm{SL}(2,\mathbb{C})$; $w_{2}\in H^{2}(M;\mathbb{Z}/2)$; $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ the idempotent that cuts out a chiral value, a point of $S^{2}$; $E\subset TM$ the spacelike three-plane bundle; $e(E)\in H^{3}(M;\mathbb{Z})$ its Euler class.
 
 ## The Load-Bearing Ideas
 

@@ -186,18 +186,23 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ are idempotent, Hermitian and of vanishing norm. Their imaginary multiples are the material null elements
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ are idempotent, Hermitian and of vanishing norm. Their imaginary multiples are the material null elements
 
 $$
-\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}
-=\tfrac12\bigl(i e_t\mp\vec u_{\mathrm r}\bigr),
+\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}
+=\tfrac12\bigl(i e_t-\vec u_{\mathrm r}\bigr),
 \qquad
-\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_{\natural}=0,
+\langle\tilde{\mathcal L}_{\Phi,+}\rangle_{\natural}=0,
+,\qquad 
+\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}
+=\tfrac12\bigl(i e_t+\vec u_{\mathrm r}\bigr),
+\qquad
+\langle\tilde{\mathcal L}_{\Phi,-}\rangle_{\natural}=0,
 $$
 
 the future ray along the declared axis and the future ray against it. So the declared axis of the Peirce chain and the principal null direction of the field are one datum read in the two sectors, and the passage between them is multiplication by $i$. The arc through the declared direction, and the sign that puts the example on the inward ray, are stated once and in order in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
-**Which of the two rays is the field's.** The example's direction is $\vec u_t-\vec u_{\mathrm r}$, whose material four-vector is future and along $-\vec u_{\mathrm r}$: that is $i\tilde\Pi_{\mathrm{id},+}$ with the axis $\vec u_{\mathrm r}$, the projector whose remaining index is the inward one. The choice $\beta=r'_t-r$ replaces the advanced null coordinate by the retarded one and exchanges the two projectors. The sign of the flow and the choice of idempotent are therefore the same choice, which is why the article fixes one sign and carries it through the density, the flux and the direction.
+**Which of the two rays is the field's.** The example's direction is $\vec u_t-\vec u_{\mathrm r}$, whose material four-vector is future and along $-\vec u_{\mathrm r}$: that is $i\tilde\Pi_{\mathrm{id},++}$ with the axis $\vec u_{\mathrm r}$, the projector whose remaining index is the inward one. The choice $\beta=r'_t-r$ replaces the advanced null coordinate by the retarded one and exchanges the two projectors. The sign of the flow and the choice of idempotent are therefore the same choice, which is why the article fixes one sign and carries it through the density, the flux and the direction.
 
 ## Summary
 
@@ -235,7 +240,7 @@ The worked example, $C=dG\wedge d\beta$ with $G$ the stereographic coordinate an
 - [Exercise: Duality Rotation and the Riemann–Silberstein Vector](exercise-duality-rotation-and-the-riemann-silberstein-vector.html), for the duality rotation and the Lorentz transformation of the field strength.
 - [The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane](the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html), for the two halves of a complexified two-form, the projectors and the naming of the two signs.
 - [The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations, and the Two That Force Geodesy and Shear-Freeness](the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness.html), for the four complex Maxwell equations in the null tetrad, the derivation of the two products $\kappa\digamma_{\mathrm{mxw},2}=0$ and $\sigma\digamma_{\mathrm{mxw},2}=0$, and the plane-wave and radial checks of the theorem quoted here.
-- [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html), for the declared direction read as a null ray, the idempotents $i\tilde\Pi_{\mathrm{id},\pm}=\tilde{\mathcal L}_{\Phi,\pm}$ with vanishing natural norm, and the dictionary between the eikonal chart and the Bloch sphere.
+- [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html), for the declared direction read as a null ray, the idempotents $i\tilde\Pi_{\mathrm{id},++}=\tilde{\mathcal L}_{\Phi,+},\quad i\tilde\Pi_{\mathrm{id},--}=\tilde{\mathcal L}_{\Phi,-}$ with vanishing natural norm, and the dictionary between the eikonal chart and the Bloch sphere.
 - [The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray](the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray.html), for $\rho=1/r$, the divergence-free flux, and the cutoff integral that locates the divergence at the string.
 - [The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move](the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move.html), for the two charts and their two strings, and the comparison with the branch locus of the complex-displaced solution.
 - [Nullness Is Not Radiation: A Static Null Field, Its Divergence-Free Flux, and the Source Radiation Needs](nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs.html), for the distinction between the pointwise algebra and the process, and for the energy budget of the static example.

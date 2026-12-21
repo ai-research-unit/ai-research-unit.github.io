@@ -18,11 +18,11 @@ $$
 \mathcal{T}_{a,b} : A \to A, \quad \mathcal{T}_{a,b}(x) = a\,x^{*}\,b , \qquad\qquad L_{a}R_{b} : A \to A, \quad L_{a}R_{b}(x) = a\,x\,b .
 $$
 
-The definition is that of *The Sesquilinear Two-Sided Operator*, §*The Two-Sided Operator*, and it is recalled here because the operators are the subject; in the standard example of a unital involutive algebra with the derived operation $x \star y = xy^{*}$ the two-sided operator is the triple product $\mathcal{T}_{a,b}(x) = \{a,x,b\}$ of *Sesqualgebras*, §*The Ternary Product*.
+The definition is that of *The Sesquilinear Two-Sided Operator*, §*The Two Operator Loci*, and it is recalled here because the operators are the subject; in the standard example of a unital involutive algebra with the derived operation $x \star y = xy^{*}$ the two-sided operator is the triple product $\mathcal{T}_{a,b}(x) = \{a,x,b\}$ of *Sesqualgebras*, §*The Ternary Product*.
 
 **Proposition (the parities).** The two-sided operator $\mathcal{T}_{a,b}$ is additive and $\varsigma$-semilinear, $\mathcal{T}_{a,b}(\lambda x) = \varsigma(\lambda)\mathcal{T}_{a,b}(x)$, so it lies in $B^{\varsigma}(A)$; the two-sided multiplication $L_{a}R_{b}$ is additive and $\mathbb{K}$-linear, so it lies in $B(A)$.
 
-*Proof.* The parities are those of *The Sesquilinear Two-Sided Operator*, §*The Two-Sided Operator*, read in the operator classes of *Bounded Operators on a Sesqualgebra*: the variable enters through the middle slot of the triple product, which is the $\varsigma$-semilinear one, while the two-sided multiplication is linear in the variable.
+*Proof.* The parities are those of *The Sesquilinear Two-Sided Operator*, §*The Two Operator Loci*, read in the operator classes of *Bounded Operators on a Sesqualgebra*: the variable enters through the middle slot of the triple product, which is the $\varsigma$-semilinear one, while the two-sided multiplication is linear in the variable.
 
 ### The Norm and the Involution
 

@@ -137,7 +137,7 @@ spectrum empty of thresholds, which is the masslessness's statement.
 
 ## The Checks the Calculation Must Pass
 
-**Transversality.** The vacuum polarisation must have the form $(q^{2}g_{\imath\jmath}-q_{\imath}q_{\jmath}) \Pi(q^{2})$,
+**Transversality.** The vacuum polarisation must have the form $(q^{2}g_{\imath\jmath}-q_{\imath}q_{\jmath}) \Sigma(q^{2})$,
 with no longitudinal term. The check is the Ward identity's at one loop: the gauge and ghost
 diagrams' longitudinal parts cancel, and the fermion loop's is transverse by the current's conservation.
 

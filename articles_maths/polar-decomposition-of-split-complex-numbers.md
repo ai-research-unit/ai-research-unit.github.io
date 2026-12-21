@@ -309,7 +309,7 @@ This is the central difference from the complex case. There every nonzero elemen
 
 ## The Group Law
 
-The product of two decompositions is the decomposition of the product. With $Q_i=\epsilon_i\exp(Q_{i\log})$, the commutativity of $\mathbb{C}_{\mathrm{spl}}$ gives
+The product of two decompositions is the decomposition of the product. With $Q_1=\epsilon_1\exp(Q_{1\log})$ and $Q_2=\epsilon_2\exp(Q_{2\log})$, the commutativity of $\mathbb{C}_{\mathrm{spl}}$ gives
 
 $$
 Q_1Q_2=(\epsilon_1\epsilon_2)\exp(Q_{1\log}+Q_{2\log}),

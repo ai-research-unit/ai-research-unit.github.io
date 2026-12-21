@@ -67,7 +67,7 @@ The random vector $X=(X_1,\dots,X_n)$ of outcomes has this law. All the type, Sh
 **Important distinction.** The Shannon entropy $H(X)$ of the measured outcomes is not generally equal to the biquaternion von Neumann entropy $S(\tilde\rho_n)$ of the state. Equality holds when $\tilde\rho_n$ is diagonal in the product Peirce basis of the chosen projective measurement and no information is lost:
 $$
 \tilde\rho_n=\sum_{x_1,\dots,x_n}p(x_1,\dots,x_n)\,
- \widetilde\Pi_{\mathrm{id},x_1}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},x_n}.
+ \widetilde\Pi_{\mathrm{id},\sigma(x_1)}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},\sigma(x_n)},\qquad \sigma(0)=--,\quad \sigma(1)=++.
 $$
 For a noncommuting state and a fixed measurement, Shearer's inequality applies to $H(X)$ and gives a bound on measured information, not directly on $S(\tilde\rho_n)$. An inequality of Shearer type for von Neumann entropies requires an additional argument (typically strong subadditivity) and is not the same statement.
 

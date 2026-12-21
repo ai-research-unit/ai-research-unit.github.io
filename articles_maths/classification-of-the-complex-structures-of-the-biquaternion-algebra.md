@@ -67,31 +67,31 @@ for the two embeddings of the complex form. They are the inclusions of the two s
 **The two idempotents.** Write
 
 $$
-\Pi_1=(I,0),\qquad \Pi_2=(0,I).
+\Pi_{\mathrm{id},++}=(I,0),\qquad \Pi_{\mathrm{id},--}=(0,I).
 $$
 
-The notation of the corpus is used here: $e$ carries the base, $e_t$ and $\vec e_x,\vec e_y,\vec e_z$, and $e_1,e_2$ are the basis of $\mathbb{C}^2$ and of the reduced biquaternion layer, so the two central idempotents take the idempotent glyph $\Pi$ with the numeric Peirce subscripts of [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html).
+The notation of the corpus is used here: $e$ carries the base, $e_t$ and $\vec e_x,\vec e_y,\vec e_z$, and $e_1,e_2$ are the basis of $\mathbb{C}^2$ and of the reduced biquaternion layer, so the two central idempotents take the Peirce-basis glyph $\Pi$ with the two idempotent corners $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ of [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html).
 
-**Proposition (the two idempotents).** The elements $\Pi_1$ and $\Pi_2$ are idempotent, orthogonal, sum to the identity, are central, and are the only nonzero central idempotents of $\mathbb{B}^{\oplus 2}_{\mathbb{C}}$.
+**Proposition (the two idempotents).** The elements $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are idempotent, orthogonal, sum to the identity, are central, and are the only nonzero central idempotents of $\mathbb{B}^{\oplus 2}_{\mathbb{C}}$.
 
-*Proof.* The products are computed slot by slot: $\Pi_1^2=(I^2,0)=\Pi_1$, $\Pi_2^2=\Pi_2$, and $\Pi_1\Pi_2=(I\cdot0,0\cdot I)=0=\Pi_2\Pi_1$. The sum is $(I,I)$, the identity of the direct sum. For centrality, let $(M,N)$ be any element; then
-
-$$
-\Pi_1(M,N)=(M,0)=(M,N)\Pi_1,\qquad \Pi_2(M,N)=(0,N)=(M,N)\Pi_2 .
-$$
-
-For uniqueness, let $P=(P_1,P_2)$ be a central idempotent. Centrality gives $P_1\in Z(\mathbb{B})=\mathbb{C}I$ and $P_2\in\mathbb{C}I$, and idempotence gives $P_k^2=P_k$ in $\mathbb{C}$, so each $P_k$ is $0$ or $I$. The four choices are $0$, $\Pi_1$, $\Pi_2$ and $(I,I)$, and $\Pi_1$ and $\Pi_2$ are the two that are neither. ∎
-
-**The Peirce decomposition.** Relative to the family $\Pi_1,\Pi_2$, the Peirce components are $A_{ij}=\Pi_i A\Pi_j$ with $A=\mathbb{B}^{\oplus 2}_{\mathbb{C}}$, and
+*Proof.* The products are computed slot by slot: $\Pi_{\mathrm{id},++}^2=(I^2,0)=\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^2=\Pi_{\mathrm{id},--}$, and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=(I\cdot0,0\cdot I)=0=\Pi_{\mathrm{id},--}\Pi_{\mathrm{id},++}$. The sum is $(I,I)$, the identity of the direct sum. For centrality, let $(M,N)$ be any element; then
 
 $$
-A=\Pi_1A\Pi_1\oplus\Pi_1A\Pi_2\oplus\Pi_2A\Pi_1\oplus\Pi_2A\Pi_2 .
+\Pi_{\mathrm{id},++}(M,N)=(M,0)=(M,N)\Pi_{\mathrm{id},++},\qquad \Pi_{\mathrm{id},--}(M,N)=(0,N)=(M,N)\Pi_{\mathrm{id},--} .
+$$
+
+For uniqueness, let $P=(P_1,P_2)$ be a central idempotent. Centrality gives $P_1\in Z(\mathbb{B})=\mathbb{C}I$ and $P_2\in\mathbb{C}I$, and idempotence gives $P_k^2=P_k$ in $\mathbb{C}$, so each $P_k$ is $0$ or $I$. The four choices are $0$, $\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}$ and $(I,I)$, and $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are the two that are neither. ∎
+
+**The Peirce decomposition.** Relative to the family $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, the Peirce components are $A_{ij}=\Pi_{\mathrm{id},ii} A\Pi_{\mathrm{id},jj}$ with $A=\mathbb{B}^{\oplus 2}_{\mathbb{C}}$, and
+
+$$
+A=\Pi_{\mathrm{id},++}A\Pi_{\mathrm{id},++}\oplus\Pi_{\mathrm{id},++}A\Pi_{\mathrm{id},--}\oplus\Pi_{\mathrm{id},--}A\Pi_{\mathrm{id},++}\oplus\Pi_{\mathrm{id},--}A\Pi_{\mathrm{id},--} .
 $$
 
 **Proposition (the off-diagonal components vanish).** For every $(M,N)$,
 
 $$
-\Pi_1(M,N)\Pi_2=(0,0)=\Pi_2(M,N)\Pi_1 ,
+\Pi_{\mathrm{id},++}(M,N)\Pi_{\mathrm{id},--}=(0,0)=\Pi_{\mathrm{id},--}(M,N)\Pi_{\mathrm{id},++} ,
 $$
 
 so $A_{12}=A_{21}=0$ and the decomposition reads
@@ -100,15 +100,15 @@ $$
 \mathbb{B}^{\oplus 2}_{\mathbb{C}}=A_{11}\oplus A_{22},\qquad A_{11}=\mathbb{B}\oplus 0=\iota_1(\mathbb{B}),\qquad A_{22}=0\oplus\mathbb{B}=\iota_2(\mathbb{B}).
 $$
 
-*Proof.* The first display is the product of a general element with the two idempotents, computed slot by slot: $\Pi_1(M,N)\Pi_2=(M,0)(0,N)=(M\cdot0,0\cdot N)=(0,0)$, and symmetrically. The diagonal components are $\Pi_1(M,N)\Pi_1=(M,0)$ and $\Pi_2(M,N)\Pi_2=(0,N)$, which run over the two summands as $(M,N)$ runs over the algebra. ∎
+*Proof.* The first display is the product of a general element with the two idempotents, computed slot by slot: $\Pi_{\mathrm{id},++}(M,N)\Pi_{\mathrm{id},--}=(M,0)(0,N)=(M\cdot0,0\cdot N)=(0,0)$, and symmetrically. The diagonal components are $\Pi_{\mathrm{id},++}(M,N)\Pi_{\mathrm{id},++}=(M,0)$ and $\Pi_{\mathrm{id},--}(M,N)\Pi_{\mathrm{id},--}=(0,N)$, which run over the two summands as $(M,N)$ runs over the algebra. ∎
 
-**Remark (a Peirce decomposition without off-diagonal lines).** A Peirce decomposition is trivial in the technical sense when its off-diagonal components vanish, and this one is trivial for one reason: the family is central. The general Peirce cut of the corpus is the cut of a **non-central** pair, and inside each factor such a pair exists. The standard pair of $\mathbb{B}$ is $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$, and it gives the four lines
+**Remark (a Peirce decomposition without off-diagonal lines).** A Peirce decomposition is trivial in the technical sense when its off-diagonal components vanish, and this one is trivial for one reason: the family is central. The general Peirce cut of the corpus is the cut of a **non-central** pair, and inside each factor such a pair exists. The standard pair of $\mathbb{B}$ is $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$, and it gives the four lines
 
 $$
-\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad s,t\in\{+,-\},
+\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},ss}\mathbb{B}\tilde\Pi_{\mathrm{id},tt},\qquad s,t\in\{+,-\},
 $$
 
-each a complex line, with the mixed lines spanned by $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$ and $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$ and the products $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. That decomposition is [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), and it is repeated in each factor of the complexification. The contrast is the point of this section: the central pair cuts the algebra into two blocks and nothing more, while a non-central pair cuts one factor into four lines.
+each a complex line, with the mixed lines spanned by $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec e_x-\vec e_y)$ and $\vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec e_x+\vec e_y)$ and the products $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$. That decomposition is [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), and it is repeated in each factor of the complexification. The contrast is the point of this section: the central pair cuts the algebra into two blocks and nothing more, while a non-central pair cuts one factor into four lines.
 
 **Warning (why the vanishing of the off-diagonal components creates the new families).** The vanishing of $A_{12}$ and $A_{21}$ does not mean that a subalgebra of the complexification is a product of one subalgebra of each factor. It means only that the *algebra* is such a product. A subalgebra $S$ carries two projections $p_1(S)\subset\mathbb{B}$ and $p_2(S)\subset\mathbb{B}$, and it need not contain the pair of them: it may hold only the pairs $(u,v)$ that satisfy a relation. Whether the relation is trivial, an isomorphism, or a quotient map is decided in the fourth section, and that decision is the classification.
 
@@ -165,18 +165,18 @@ $$
 F=\{(A,B)\in\mathfrak{b}_0\oplus\mathfrak{b}_0:\ A-B\in\mathbb{C}N\},\qquad N=E_{12},
 $$
 
-is a unital subalgebra of dimension four. It contains neither $\Pi_1$ nor $\Pi_2$, and it is neither a product nor a graph.
+is a unital subalgebra of dimension four. It contains neither $\Pi_{\mathrm{id},++}$ nor $\Pi_{\mathrm{id},--}$, and it is neither a product nor a graph.
 
-*Proof.* Closure: write $A=B+\lambda N$ and $A'=B'+\lambda'N$ with $B,B'\in\mathfrak{b}_0$; then $AA'=BB'+\lambda BN+\lambda'NB+\lambda\lambda'NN$, and $BN$, $NB$ and $NN$ lie in the ideal $\mathbb{C}N$ of $\mathfrak{b}_0$, so $AA'-BB'\in\mathbb{C}N$. Dimension: the condition is $A_{11}=B_{11}$ and $A_{22}=B_{22}$, two linear conditions on a six-dimensional space. The identity $(I,I)$ satisfies them. Neither $\Pi_1$ nor $\Pi_2$ lies in $F$, because $I\notin\mathbb{C}N$; a product of unital subalgebras contains both, so $F$ is not a product. A graph contains no element with a zero slot and no element with the other slot zero, while $F$ contains $(N,0)$ and $(0,N)$; so $F$ is not a graph. ∎
+*Proof.* Closure: write $A=B+\lambda N$ and $A'=B'+\lambda'N$ with $B,B'\in\mathfrak{b}_0$; then $AA'=BB'+\lambda BN+\lambda'NB+\lambda\lambda'NN$, and $BN$, $NB$ and $NN$ lie in the ideal $\mathbb{C}N$ of $\mathfrak{b}_0$, so $AA'-BB'\in\mathbb{C}N$. Dimension: the condition is $A_{11}=B_{11}$ and $A_{22}=B_{22}$, two linear conditions on a six-dimensional space. The identity $(I,I)$ satisfies them. Neither $\Pi_{\mathrm{id},++}$ nor $\Pi_{\mathrm{id},--}$ lies in $F$, because $I\notin\mathbb{C}N$; a product of unital subalgebras contains both, so $F$ is not a product. A graph contains no element with a zero slot and no element with the other slot zero, while $F$ contains $(N,0)$ and $(0,N)$; so $F$ is not a graph. ∎
 
 **The table of the associative layer.** The rows give the families and their subfamilies, one witness each, its dimension, and the criterion that places the witness.
 
 | family | witness | $\dim_{\mathbb{C}}$ | criterion |
 |---|---|---|---|
-| product | $\mathfrak{b}_0\oplus\mathbb{C}I$ | $4$ | contains $\Pi_1$ and $\Pi_2$ |
+| product | $\mathfrak{b}_0\oplus\mathbb{C}I$ | $4$ | contains $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ |
 | diagonal | $\{(M,M)\}\cong M_2(\mathbb{C})$ | $4$ | graph of the identity |
 | graph across types | $\mathbb{C}(N,H)$ | $1$ | graph, not conjugate to a diagonal |
-| fibre product | $\{(A,B)\in\mathfrak{b}_0^2:A-B\in\mathbb{C}N\}$ | $4$ | no $\Pi_1$, no $\Pi_2$, not a graph |
+| fibre product | $\{(A,B)\in\mathfrak{b}_0^2:A-B\in\mathbb{C}N\}$ | $4$ | no $\Pi_{\mathrm{id},++}$, no $\Pi_{\mathrm{id},--}$, not a graph |
 
 **Remark (the non-unital subalgebras are not classified here).** A subalgebra without identity escapes the Goursat theorem as stated, because the projections need not be onto algebras with identity. Examples are $\mathbb{C}N\oplus0$ inside $\mathfrak{b}_0\oplus\mathfrak{b}_0$, the nilpotent radical of one factor; the graph of the zero map $\mathbb{C}N\to0$; and the strictly upper triangular line of one factor. Their classification is a separate problem, it is not needed below, and it is not undertaken here.
 
@@ -184,7 +184,7 @@ is a unital subalgebra of dimension four. It contains neither $\Pi_1$ nor $\Pi_2
 
 ## Lie Subalgebras of the Complexification
 
-**The Lie algebra.** The commutator turns $\mathbb{B}^{\oplus 2}_{\mathbb{C}}$ into a complex Lie algebra $\mathfrak{gl}(2,\mathbb{C})\oplus\mathfrak{gl}(2,\mathbb{C})$ of complex dimension eight. Its centre is $\mathbb{C}\Pi_1\oplus\mathbb{C}\Pi_2$, of dimension two, and its derived algebra is $\mathfrak{sl}(2,\mathbb{C})\oplus\mathfrak{sl}(2,\mathbb{C})$, of dimension six. The algebra is neither simple nor semisimple: it is the direct sum of two simple ideals, and the centre is the two-dimensional abelian algebra of scalars.
+**The Lie algebra.** The commutator turns $\mathbb{B}^{\oplus 2}_{\mathbb{C}}$ into a complex Lie algebra $\mathfrak{gl}(2,\mathbb{C})\oplus\mathfrak{gl}(2,\mathbb{C})$ of complex dimension eight. Its centre is $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$, of dimension two, and its derived algebra is $\mathfrak{sl}(2,\mathbb{C})\oplus\mathfrak{sl}(2,\mathbb{C})$, of dimension six. The algebra is neither simple nor semisimple: it is the direct sum of two simple ideals, and the centre is the two-dimensional abelian algebra of scalars.
 
 **Theorem (Goursat, for Lie algebras).** Let $\mathfrak a_1,\mathfrak a_2$ be Lie algebras over $\mathbb{C}$, let $\mathfrak s\subset\mathfrak a_1\oplus\mathfrak a_2$ be a Lie subalgebra, and put $\mathfrak s_i=p_i(\mathfrak s)$, $\mathfrak j_1=\{x\in\mathfrak s_1:(x,0)\in\mathfrak s\}$ and $\mathfrak j_2=\{y\in\mathfrak s_2:(0,y)\in\mathfrak s\}$. Then $\mathfrak j_i$ is an ideal of $\mathfrak s_i$, the quotients are isomorphic, and $\mathfrak s$ is the fibre product of the $\mathfrak s_i$ over them.
 
@@ -211,22 +211,22 @@ is a unital subalgebra of dimension four. It contains neither $\Pi_1$ nor $\Pi_2
 **Remark (the blocks in the biquaternion base).** The dictionary turns the standard matrices into corpus elements:
 
 $$
-H=\operatorname{diag}(1,-1)=i\vec e_z,\qquad E_{12}=\tfrac12(i\vec e_x-\vec e_y)=\vec\Pi_{\mathrm{nil},+},\qquad E_{21}=\tfrac12(i\vec e_x+\vec e_y)=\vec\Pi_{\mathrm{nil},-},\qquad E_{12}+E_{21}=i\vec e_x .
+H=\operatorname{diag}(1,-1)=i\vec e_z,\qquad E_{12}=\tfrac12(i\vec e_x-\vec e_y)=\vec\Pi_{\mathrm{nil},+-},\qquad E_{21}=\tfrac12(i\vec e_x+\vec e_y)=\vec\Pi_{\mathrm{nil},-+},\qquad E_{12}+E_{21}=i\vec e_x .
 $$
 
 Hence
 
 $$
-\mathfrak b_0=\operatorname{span}_{\mathbb{C}}\{e_t,\ i\vec e_z,\ \vec\Pi_{\mathrm{nil},+}\},\qquad \mathfrak{sl}_2(\mathbb{C})=\operatorname{span}_{\mathbb{C}}\{i\vec e_z,\ \vec\Pi_{\mathrm{nil},+},\ \vec\Pi_{\mathrm{nil},-}\},
+\mathfrak b_0=\operatorname{span}_{\mathbb{C}}\{e_t,\ i\vec e_z,\ \vec\Pi_{\mathrm{nil},+-}\},\qquad \mathfrak{sl}_2(\mathbb{C})=\operatorname{span}_{\mathbb{C}}\{i\vec e_z,\ \vec\Pi_{\mathrm{nil},+-},\ \vec\Pi_{\mathrm{nil},-+}\},
 $$
 
-and the Cartan subalgebra is the line $\mathbb{C}\,i\vec e_z$. The three elements $(i\vec e_z,\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-})$ are the standard triple:
+and the Cartan subalgebra is the line $\mathbb{C}\,i\vec e_z$. The three elements $(i\vec e_z,\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+})$ are the standard triple:
 
 $$
-[i\vec e_z,\vec\Pi_{\mathrm{nil},+}]=2\vec\Pi_{\mathrm{nil},+},\qquad [i\vec e_z,\vec\Pi_{\mathrm{nil},-}]=-2\vec\Pi_{\mathrm{nil},-},\qquad [\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}]=i\vec e_z .
+[i\vec e_z,\vec\Pi_{\mathrm{nil},+-}]=2\vec\Pi_{\mathrm{nil},+-},\qquad [i\vec e_z,\vec\Pi_{\mathrm{nil},-+}]=-2\vec\Pi_{\mathrm{nil},-+},\qquad [\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}]=i\vec e_z .
 $$
 
-The Cartan direction is one of the Hermitian units, and the two nilpotent directions are the two mixed Peirce lines, $\vec\Pi_{\mathrm{nil},+}$ spanning $\mathbb{B}_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$ spanning $\mathbb{B}_{\mathrm{nil},-}$ in the Peirce decomposition of [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), where $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. So the abstract triple $(H,E,F)$ is, in this algebra, the diagonal unit and the two off-diagonal Peirce lines, and the Borel is spanned by the identity, the diagonal unit and one of the two off-diagonal lines. The same reading holds on the real side: all three elements have real matrices, so $\mathfrak b_0$ and $\mathfrak{sl}_2(\mathbb{C})$ are the complexifications of the real upper triangular and traceless matrices.
+The Cartan direction is one of the Hermitian units, and the two nilpotent directions are the two mixed Peirce lines, $\vec\Pi_{\mathrm{nil},+-}$ spanning $\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},-+}$ spanning $\mathbb{B}_{-+}$ in the Peirce decomposition of [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), where $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$. So the abstract triple $(H,E,F)$ is, in this algebra, the diagonal unit and the two off-diagonal Peirce lines, and the Borel is spanned by the identity, the diagonal unit and one of the two off-diagonal lines. The same reading holds on the real side: all three elements have real matrices, so $\mathfrak b_0$ and $\mathfrak{sl}_2(\mathbb{C})$ are the complexifications of the real upper triangular and traceless matrices.
 
 **Remark (why the complex algebra carries both real forms at once).** The two real forms are the traceless parts of the two real forms of $\mathbb{B}$: the compact form $\mathbb{H}$ has scalar-free part $\mathfrak{su}(2)=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, and the split form has traceless part $\operatorname{span}_{\mathbb{R}}\{i\vec e_x,\vec e_y,i\vec e_z\}=\mathfrak{sl}(2,\mathbb{R})$. Because the three units $\vec e_x,\vec e_y,\vec e_z$ are already a $\mathbb{C}$-basis of the traceless part, the complex algebra is the complex span of each: the equations
 
@@ -258,7 +258,7 @@ $$
 
 is a Lie subalgebra of dimension seven, and it is neither a product nor a graph.
 
-*Proof.* For closure, $\operatorname{tr}[A,A']=0$ for every pair, so both traces of a bracket vanish and the difference of the two traces stays zero. The dimension is eight minus one. Neither $\Pi_1$ nor $\Pi_2$ lies in $F$, so $F$ is not a product of unital subalgebras. A graph of an isomorphism $\mathfrak s_1\to\mathfrak s_2$ has dimension $\dim\mathfrak s_1=\dim\mathfrak s_2$, while both projections of $F$ are onto $\mathfrak{gl}(2,\mathbb{C})$, of dimension four, and $\dim F=7$; so $F$ is not a graph. ∎
+*Proof.* For closure, $\operatorname{tr}[A,A']=0$ for every pair, so both traces of a bracket vanish and the difference of the two traces stays zero. The dimension is eight minus one. Neither $\Pi_{\mathrm{id},++}$ nor $\Pi_{\mathrm{id},--}$ lies in $F$, so $F$ is not a product of unital subalgebras. A graph of an isomorphism $\mathfrak s_1\to\mathfrak s_2$ has dimension $\dim\mathfrak s_1=\dim\mathfrak s_2$, while both projections of $F$ are onto $\mathfrak{gl}(2,\mathbb{C})$, of dimension four, and $\dim F=7$; so $F$ is not a graph. ∎
 
 **Remark (a Lie subalgebra is not an associative subalgebra).** The two lattices are different, and one example shows it: the diagonal matrices $\mathbb{C}\operatorname{diag}(1,0)$ are a Lie subalgebra and not an associative one, while $\mathfrak b_0$ is both. The companion article makes the same warning for the real case, and it holds here without change.
 
@@ -294,7 +294,7 @@ $$
 \Bigl(\sum_k u_k\vec e_k\Bigr)\Bigl(\sum_k v_k\vec e_k\Bigr)+\Bigl(\sum_k v_k\vec e_k\Bigr)\Bigl(\sum_k u_k\vec e_k\Bigr)=-2\langle u,v\rangle e_t,\qquad \operatorname{tr}(UV)=-2\langle u,v\rangle ,
 $$
 
-because distinct units anticommute and each unit squares to $-e_t$. So the lemma $U_1U_2+U_2U_1=\operatorname{tr}(U_1U_2)I$ on the traceless part says, in the biquaternion base, that the traceless part is Euclidean three-space and that the Jordan product of two of its elements is minus their scalar product, times the identity. The proof above uses the basis $i\vec e_z,i\vec e_x,\vec\Pi_{\mathrm{nil},+}$, which is the biquaternion form of $H,S,N$. The form $q$ of the theorem is the complexification of minus that Euclidean form, so a complex line on which $q$ vanishes is a complex line isotropic for the Euclidean form in the complex sense, as $\vec e_x+i\vec e_y$ is: $(\vec e_x+i\vec e_y)^2=-e_t+i\vec e_z-i\vec e_z+e_t=0$, of trace zero. The six Jordan types are the complex subspaces of a three-dimensional space, classified by dimension and by the rank of the restriction of $q$.
+because distinct units anticommute and each unit squares to $-e_t$. So the lemma $U_1U_2+U_2U_1=\operatorname{tr}(U_1U_2)I$ on the traceless part says, in the biquaternion base, that the traceless part is Euclidean three-space and that the Jordan product of two of its elements is minus their scalar product, times the identity. The proof above uses the basis $i\vec e_z,i\vec e_x,\vec\Pi_{\mathrm{nil},+-}$, which is the biquaternion form of $H,S,N$. The form $q$ of the theorem is the complexification of minus that Euclidean form, so a complex line on which $q$ vanishes is a complex line isotropic for the Euclidean form in the complex sense, as $\vec e_x+i\vec e_y$ is: $(\vec e_x+i\vec e_y)^2=-e_t+i\vec e_z-i\vec e_z+e_t=0$, of trace zero. The six Jordan types are the complex subspaces of a three-dimensional space, classified by dimension and by the rank of the restriction of $q$.
 
 **Theorem (the six Jordan types).** The unital Jordan subalgebras of $\mathbb{B}^{+}=M_2(\mathbb{C})^{+}$ are exactly the spaces $\mathbb{C}I\oplus V$ with $V$ a complex subspace of the traceless part $\mathfrak{sl}_2(\mathbb{C})$. Two of them are conjugate if and only if the restrictions of the trace form $q(U_1,U_2)=\operatorname{tr}(U_1U_2)$ to $V$ are equivalent, and the possible types are six.
 
@@ -321,7 +321,7 @@ $$
 F=\{(x,y)\in\mathbb{C}[\epsilon]^2:\ x_0=y_0\},
 $$
 
-where $x_0$ is the scalar part of $x$, of dimension three over $\mathbb{C}$, which is a Jordan subalgebra because the scalar part of a Jordan product is the product of the scalar parts, and which contains neither $\Pi_1$ nor $\Pi_2$. In the Jordan layer the fibre products are fewer than in the associative layer, because most of the six types are simple: the scalar type, the split type, the symmetric type and the whole algebra have no proper ideals, the dual numbers have the ideal $\mathbb{C}N$, and the degenerate type has the radical $\mathbb{C}N$. Only the last two types admit a proper quotient, and the fibre products over them are the only ones beyond the diagonal and the product families.
+where $x_0$ is the scalar part of $x$, of dimension three over $\mathbb{C}$, which is a Jordan subalgebra because the scalar part of a Jordan product is the product of the scalar parts, and which contains neither $\Pi_{\mathrm{id},++}$ nor $\Pi_{\mathrm{id},--}$. In the Jordan layer the fibre products are fewer than in the associative layer, because most of the six types are simple: the scalar type, the split type, the symmetric type and the whole algebra have no proper ideals, the dual numbers have the ideal $\mathbb{C}N$, and the degenerate type has the radical $\mathbb{C}N$. Only the last two types admit a proper quotient, and the fibre products over them are the only ones beyond the diagonal and the product families.
 
 **Warning (a Jordan subalgebra is not an associative one).** The symmetric matrices $\operatorname{Sym}_2(\mathbb{C})$ are a Jordan subalgebra of $M_2(\mathbb{C})^{+}$ and not an associative one, since the product of two symmetric matrices need not be symmetric. The converse inclusion holds: every associative subalgebra is a Jordan subalgebra. The two lattices therefore stand in a strict inclusion, and the Jordan lattice is the coarser of the two.
 
@@ -353,7 +353,7 @@ On the anti-fixed space $\mathbb{B}_{\Phi}=\mathfrak u(2)$ the form vanishes on 
 | $\mathfrak{sl}(2,\mathbb{C})$ | $3$ | $0$ | $3$ | itself |
 | $\mathfrak b_0$ | $3$ | $\mathbb{C}I\oplus\mathbb{C}N$ | $1$ | $K(H,H)=4$, not $8$ |
 | abelian plane $\mathbb{C}I\oplus\mathbb{C}H$ | $2$ | $\mathbb{C}I$ | $1$ | zero |
-| $\mathfrak{gl}\oplus\mathfrak{gl}$ | $8$ | $\mathbb{C}\Pi_1\oplus\mathbb{C}\Pi_2$ | $6$ | itself |
+| $\mathfrak{gl}\oplus\mathfrak{gl}$ | $8$ | $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$ | $6$ | itself |
 | $\mathfrak{sl}\oplus\mathfrak{sl}$ | $6$ | $0$ | $6$ | itself |
 
 **Remark (the ambient form is not the intrinsic one on the Borel).** The two forms agree on $\mathfrak{gl}_2$ and on $\mathfrak{sl}_2$, because $\mathfrak{sl}_2$ is an ideal of $\mathfrak{gl}_2$ and the adjoint action on the extra scalar direction is zero, but they differ on the Borel by a factor two: the ambient adjoint action of $H$ has the eigenvalues $0,0,2,-2$ on $\mathfrak{gl}_2$ and only $0,0,2$ on $\mathfrak b_0$, so $K(H,H)$ is $8$ in the first case and $4$ in the second. The ranks and radicals agree, and every statement above uses the ambient form.
@@ -363,7 +363,7 @@ On the anti-fixed space $\mathbb{B}_{\Phi}=\mathfrak u(2)$ the form vanishes on 
 **Remark (the Killing form as a test of semisimplicity).** The criterion of Cartan holds over $\mathbb{C}$: a Lie algebra is semisimple if and only if its Killing form is nondegenerate. On the complexification the form is degenerate, with radical the two-dimensional centre, and the derived algebra $\mathfrak{sl}\oplus\mathfrak{sl}$ is the semisimple part. The decomposition
 
 $$
-\mathfrak{gl}\oplus\mathfrak{gl}=\mathfrak{sl}\oplus\mathfrak{sl}\oplus\mathbb{C}\Pi_1\oplus\mathbb{C}\Pi_2
+\mathfrak{gl}\oplus\mathfrak{gl}=\mathfrak{sl}\oplus\mathfrak{sl}\oplus\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}
 $$
 
 is the decomposition into the semisimple part and the radical, and it is read off the Killing form as its nondegenerate part and its radical.
@@ -407,7 +407,7 @@ so the two mixed structures are conjugate and give isomorphic algebras. The dist
 
 **Remark (the correspondence is diagonal, not bijective).** The two real forms of $\mathbb{B}$ give two of the five real structures of the complexification, and they give them twice: once inside their own pair form and once inside the slanted form, which contains both. The mixed pair form is not the image of anything in $\mathbb{B}$: it is the complexification of the two real forms used separately, and it has no counterpart in the classification of the real structures of $\mathbb{B}$. The direction of the correspondence is therefore one-way: every real form of $\mathbb{B}$ gives a real form of the complexification, and not every real form of the complexification comes from one.
 
-**Remark (the algebras of the four types).** The four real algebras are pairwise non-isomorphic, and two invariants separate them. The algebra $M_2(\mathbb{C})_{\mathbb{R}}$ is simple over $\mathbb{R}$, while the other three are sums of two simple ideals; among the sums, the number of summands isomorphic to $\mathbb{H}$ is $0$, $1$ or $2$, and $\mathbb{H}$ is the only division algebra of the four. The count of idempotents shows the same separation from a different side: $\mathbb{H}\oplus\mathbb{H}$ has the four idempotents $0$, $\Pi_1$, $\Pi_2$ and the identity and no other, $\mathbb{H}\oplus M_2(\mathbb{R})$ has a circle of them in its second slot, and the two last algebras have a surface of them.
+**Remark (the algebras of the four types).** The four real algebras are pairwise non-isomorphic, and two invariants separate them. The algebra $M_2(\mathbb{C})_{\mathbb{R}}$ is simple over $\mathbb{R}$, while the other three are sums of two simple ideals; among the sums, the number of summands isomorphic to $\mathbb{H}$ is $0$, $1$ or $2$, and $\mathbb{H}$ is the only division algebra of the four. The count of idempotents shows the same separation from a different side: $\mathbb{H}\oplus\mathbb{H}$ has the four idempotents $0$, $\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}$ and the identity and no other, $\mathbb{H}\oplus M_2(\mathbb{R})$ has a circle of them in its second slot, and the two last algebras have a surface of them.
 
 ## The Involutions and the Six Remarkable Subspaces
 
@@ -519,7 +519,7 @@ is a surjective homomorphism onto $GL(2,\mathbb{C})$: every invertible matrix is
 |---|---|---|
 | the algebra | $M_2(\mathbb{R})$ and $\mathbb{H}$ | $M_2(\mathbb{C})\oplus M_2(\mathbb{C})$ |
 | dimension | $4$ over $\mathbb{R}$ each | $8$ over $\mathbb{C}$, $16$ over $\mathbb{R}$ |
-| centre | $\mathbb{R}e_t$ | $\mathbb{C}\Pi_1\oplus\mathbb{C}\Pi_2$ |
+| centre | $\mathbb{R}e_t$ | $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$ |
 | simplicity | simple, both | two simple ideals |
 | idempotents | the compact form has none beyond $0$ and $1$ | four central ones |
 | associative unital types | six and four | five per factor, three families in the sum |
@@ -540,7 +540,7 @@ is a surjective homomorphism onto $GL(2,\mathbb{C})$: every invertible matrix is
 
 **What it determines.** The complex algebra $M_2(\mathbb{C})\oplus M_2(\mathbb{C})$ determines the following, and the computations above show each one.
 
-- The two simple ideals, as the minimal two-sided ideals, and hence the two central idempotents $\Pi_1$ and $\Pi_2$, as their identities.
+- The two simple ideals, as the minimal two-sided ideals, and hence the two central idempotents $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$, as their identities.
 - The centre, as the centre, and its dimension.
 - The subalgebra lattice of each factor, in the three layers, up to conjugacy.
 - The three families of subalgebras of the sum, as a description: every subalgebra is a product, a graph or a fibre product.
@@ -569,13 +569,13 @@ is a surjective homomorphism onto $GL(2,\mathbb{C})$: every invertible matrix is
 
 ## Summary
 
-**The complex form and the complexification.** The complex form of $\mathbb{B}_{\mathbb{R}}$ is $\mathbb{B}=M_2(\mathbb{C})$, of complex dimension four; the complexification is $\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}=M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, of complex dimension eight, identified with the direct sum by $\digamma_{\mathrm{map}}(x\otimes1)=(x,\bar x)$ and $\digamma_{\mathrm{map}}(x\otimes i)=(ix,i\bar x)$. The image of the real algebra itself is the slanted copy $\{(x,\bar x)\}$ and not a summand. The complex form is simple; the complexification has the four ideals $0$, $\Pi_1$, $\Pi_2$ and the whole, and the two middle ones are simple.
+**The complex form and the complexification.** The complex form of $\mathbb{B}_{\mathbb{R}}$ is $\mathbb{B}=M_2(\mathbb{C})$, of complex dimension four; the complexification is $\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}=M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, of complex dimension eight, identified with the direct sum by $\digamma_{\mathrm{map}}(x\otimes1)=(x,\bar x)$ and $\digamma_{\mathrm{map}}(x\otimes i)=(ix,i\bar x)$. The image of the real algebra itself is the slanted copy $\{(x,\bar x)\}$ and not a summand. The complex form is simple; the complexification has the four ideals $0$, $\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}$ and the whole, and the two middle ones are simple.
 
-**The two central idempotents.** $\Pi_1=(I,0)$ and $\Pi_2=(0,I)$ are idempotent, orthogonal, central, sum to the identity, and are the only nonzero central idempotents. The Peirce decomposition relative to them has vanishing off-diagonal components, because the pair is central, so the algebra splits into the two blocks and nothing more; the non-central Peirce cut of each factor is the four-line decomposition of the companion article, and the contrast between the two cuts is the source of everything that follows.
+**The two central idempotents.** $\Pi_{\mathrm{id},++}=(I,0)$ and $\Pi_{\mathrm{id},--}=(0,I)$ are idempotent, orthogonal, central, sum to the identity, and are the only nonzero central idempotents. The Peirce decomposition relative to them has vanishing off-diagonal components, because the pair is central, so the algebra splits into the two blocks and nothing more; the non-central Peirce cut of each factor is the four-line decomposition of the companion article, and the contrast between the two cuts is the source of everything that follows.
 
 **The associative layer.** Goursat's theorem for algebras states that a unital subalgebra $S$ of $A_1\oplus A_2$ is the fibre product of its two projections over isomorphic quotients, and the corollary gives the three families, product, graph and fibre product. The blocks of one factor are five up to conjugacy, $\mathbb{C}I$, $\mathbb{C}\oplus\mathbb{C}$, $\mathbb{C}[\epsilon]$, $\mathfrak b_0$ and $M_2(\mathbb{C})$, against six in the real case, and the three continuous families of the real case collapse because $\mathbb{C}$ is closed under square roots. Every graph of an isomorphism between conjugate blocks is a diagonal, so the new families are the graphs across types and the fibre products; the example is the four-dimensional fibre product over the nilpotent ideal of the Borel, which contains neither central idempotent.
 
-**The Lie layer.** The algebra is $\mathfrak{gl}(2,\mathbb{C})\oplus\mathfrak{gl}(2,\mathbb{C})$, with a two-dimensional centre and a six-dimensional semisimple part. Goursat's theorem holds verbatim, the blocks of one factor are the four projective types of a line, the three types of a plane, the Borel, the traceless part and the whole algebra, and the graphs of isomorphisms between conjugate blocks are diagonals. The ideals are the spaces $\mathfrak j\oplus\Lambda$ with $\mathfrak j$ one of the four ideals of the semisimple part and $\Lambda$ an arbitrary subspace of the centre, so the lines of the centre form a projective line of ideals; the fibre product by the trace is a seven-dimensional subalgebra that is neither a product nor a graph. In the biquaternion base the Cartan direction is the Hermitian unit $i\vec e_z$ and the two nilpotent directions are the mixed Peirce lines $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$, the two real forms are the traceless parts of $\mathbb{H}$ and of the split form, and the inertia of the Killing form is invisible over $\mathbb{C}$ because the star that would produce it is conjugate-linear.
+**The Lie layer.** The algebra is $\mathfrak{gl}(2,\mathbb{C})\oplus\mathfrak{gl}(2,\mathbb{C})$, with a two-dimensional centre and a six-dimensional semisimple part. Goursat's theorem holds verbatim, the blocks of one factor are the four projective types of a line, the three types of a plane, the Borel, the traceless part and the whole algebra, and the graphs of isomorphisms between conjugate blocks are diagonals. The ideals are the spaces $\mathfrak j\oplus\Lambda$ with $\mathfrak j$ one of the four ideals of the semisimple part and $\Lambda$ an arbitrary subspace of the centre, so the lines of the centre form a projective line of ideals; the fibre product by the trace is a seven-dimensional subalgebra that is neither a product nor a graph. In the biquaternion base the Cartan direction is the Hermitian unit $i\vec e_z$ and the two nilpotent directions are the mixed Peirce lines $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$, the two real forms are the traceless parts of $\mathbb{H}$ and of the split form, and the inertia of the Killing form is invisible over $\mathbb{C}$ because the star that would produce it is conjugate-linear.
 
 **The Jordan layer.** The symmetrisation turns the complexification into the sum of two copies of $M_2(\mathbb{C})^{+}$. The identity $U_1U_2+U_2U_1=\operatorname{tr}(U_1U_2)I$ for traceless matrices makes the traceless part Jordan-nilpotent, so every space $\mathbb{C}I\oplus V$ with $V$ traceless is a Jordan subalgebra, and the types are six, indexed by the dimension of $V$ and the rank of the trace form on it: scalar, dual numbers, split, symmetric, degenerate, whole. The count is six against eight in the real case, and the reason is again that only the rank survives over $\mathbb{C}$.
 
@@ -598,8 +598,8 @@ is a surjective homomorphism onto $GL(2,\mathbb{C})$: every invertible matrix is
 | $\mathbb{B}^{\oplus 2}_{\mathbb{C}}$ | the complexification, $\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}$ |
 | $\digamma_{\mathrm{map}}$ | the isomorphism onto $\mathbb{B}\oplus\mathbb{B}$ |
 | $\iota_1,\iota_2$ | the two inclusions of the complex form |
-| $\Pi_1,\Pi_2$ | the two central idempotents $(I,0)$ and $(0,I)$ |
-| $A_{ij}$ | the Peirce components $\Pi_iA\Pi_j$ |
+| $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | the two central idempotents $(I,0)$ and $(0,I)$ |
+| $A_{ij}$ | the Peirce components $\Pi_{\mathrm{id},ii}A\Pi_{\mathrm{id},jj}$ |
 | $\sigma_1,\sigma_{\mathrm{split}}$ | the coefficient conjugation, written $\bar{}$ in the ninth section, and its inner twist |
 | $\tau$ | the exchange $(u,v)\mapsto(v,u)$ |
 | $\bar{}$ | the coefficient conjugation |

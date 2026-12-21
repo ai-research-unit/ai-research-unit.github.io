@@ -262,15 +262,15 @@ with $E=x_u\cdot x_u$, $F=x_u\cdot x_v$, $G=x_v\cdot x_v$, and $A_1B_2-A_2B_1=\s
 **Definition.** The **second fundamental form** is
 
 $$
-\Pi:=-\,\mathrm Dv_3\cdot\mathrm dx=-\,\mathrm Dv_3\cdot(\omega_1v_1+\omega_2v_2),
+\mathrm{II}:=-\,\mathrm Dv_3\cdot\mathrm dx=-\,\mathrm Dv_3\cdot(\omega_1v_1+\omega_2v_2),
 $$
 
 the scalar product of the covariant differential of the normal with the displacement.
 
-**Theorem.** $\Pi$ is a symmetric bilinear form in the two directions, the differential of the normal has no component along the normal itself because $v_3$ has constant length, and
+**Theorem.** $\mathrm{II}$ is a symmetric bilinear form in the two directions, the differential of the normal has no component along the normal itself because $v_3$ has constant length, and
 
 $$
-\Pi=L_{11}\omega_1^2+L_{22}\omega_2^2+2L_{12}\omega_1\omega_2 ,
+\mathrm{II}=L_{11}\omega_1^2+L_{22}\omega_2^2+2L_{12}\omega_1\omega_2 ,
 $$
 
 the coefficients being the **second fundamental form in the frame**, the classical $L,M,N$ of the Gauss map,
@@ -284,7 +284,7 @@ $$
 
 where $\iota_1=a_1\mathrm du+a_2\mathrm dv$ and $\iota_2=b_1\mathrm du+b_2\mathrm dv$ are the first two components of the connection.
 
-**Proof.** Put $k=3$ in the components of the covariant differential: $\mathrm Dv_3=i(\iota_2\vec e_x-\iota_1\vec e_y)$, a tangent vector, so the normal has no component along itself in $\mathrm dv_3$ and the tangent components are $b=b_1\mathrm du+b_2\mathrm dv$ along $v_1$ and $-a$ along $v_2$. With $\mathrm dx=\omega_1v_1+\omega_2v_2$, the interior product gives $\Pi=-\iota_2\omega_1+\iota_1\omega_2$. Setting $\iota_2=-L_{11}\omega_1-L_{12}\omega_2$ and $\iota_1=L_{21}\omega_1+L_{22}\omega_2$, which is what a symmetric $\Pi$ means, and solving the two linear systems for $L_{11},L_{12}$ and $L_{21},L_{22}$ gives the coefficients, and $L_{12}=L_{21}$ is the integrability condition of the next section.
+**Proof.** Put $k=3$ in the components of the covariant differential: $\mathrm Dv_3=i(\iota_2\vec e_x-\iota_1\vec e_y)$, a tangent vector, so the normal has no component along itself in $\mathrm dv_3$ and the tangent components are $b=b_1\mathrm du+b_2\mathrm dv$ along $v_1$ and $-a$ along $v_2$. With $\mathrm dx=\omega_1v_1+\omega_2v_2$, the interior product gives $\mathrm{II}=-\iota_2\omega_1+\iota_1\omega_2$. Setting $\iota_2=-L_{11}\omega_1-L_{12}\omega_2$ and $\iota_1=L_{21}\omega_1+L_{22}\omega_2$, which is what a symmetric $\mathrm{II}$ means, and solving the two linear systems for $L_{11},L_{12}$ and $L_{21},L_{22}$ gives the coefficients, and $L_{12}=L_{21}$ is the integrability condition of the next section.
 
 ### The Gaussian and the Mean Curvature
 
@@ -405,7 +405,7 @@ $$
 
 the second term being the differential of the angle of the curve with the first frame vector, which is the statement that the geodesic curvature is the rate of turn of the tangent in the *surface's* frame in excess of the turn forced by the connection.
 
-**Proof.** For the curvature lines, substituting the rotated coefficients in $\Pi$ shows that the cross term vanishes exactly when $\tan2\theta_{\mathrm{tnp}}=2L_{12}/(L_{11}-L_{22})$, and at an umbilic all directions give the same value because $L_{12}=0$ and $L_{11}=L_{22}$. For the asymptotic lines, put $\rho_n=0$ in the normal curvature written in the direction angle $\theta_{\mathrm{tnp}}$ and divide by $\cos^2\theta_{\mathrm{tnp}}$, which gives a quadratic in $\tan\theta_{\mathrm{tnp}}$ whose discriminant is $4(L_{12}^2-L_{11}L_{22})$. For the geodesics, a curve whose unit tangent makes the angle $\theta_{\mathrm{tnp}}=\arctan(\omega_2/\omega_1)$ with the first frame vector turns in the surface at the rate $\mathrm d\theta_{\mathrm{drb}}/\mathrm ds+\iota_3/\mathrm ds$, the first term being the turn of the tangent within the tangent plane and the second the connection's own turn about the normal; the geodesic curvature is that rate, and its vanishing is the displayed condition.
+**Proof.** For the curvature lines, substituting the rotated coefficients in $\mathrm{II}$ shows that the cross term vanishes exactly when $\tan2\theta_{\mathrm{tnp}}=2L_{12}/(L_{11}-L_{22})$, and at an umbilic all directions give the same value because $L_{12}=0$ and $L_{11}=L_{22}$. For the asymptotic lines, put $\rho_n=0$ in the normal curvature written in the direction angle $\theta_{\mathrm{tnp}}$ and divide by $\cos^2\theta_{\mathrm{tnp}}$, which gives a quadratic in $\tan\theta_{\mathrm{tnp}}$ whose discriminant is $4(L_{12}^2-L_{11}L_{22})$. For the geodesics, a curve whose unit tangent makes the angle $\theta_{\mathrm{tnp}}=\arctan(\omega_2/\omega_1)$ with the first frame vector turns in the surface at the rate $\mathrm d\theta_{\mathrm{drb}}/\mathrm ds+\iota_3/\mathrm ds$, the first term being the turn of the tangent within the tangent plane and the second the connection's own turn about the normal; the geodesic curvature is that rate, and its vanishing is the displayed condition.
 
 **Remark (the second form or the first).** The curvature lines and the asymptotic lines are distinguished by the **second** fundamental form — the directions that diagonalise it, and the directions in which it vanishes — while the geodesics are distinguished by the **first** alone, being the curves whose geodesic curvature, which is read from the connection and the metric, vanishes. This is why the two families through a non-umbilic point always exist, why a pair of asymptotic directions exists only where $K\le0$, and why a geodesic exists through every point in every direction.
 
@@ -449,7 +449,7 @@ with the three components $\mathrm Dv_1=i(\iota_3\vec e_y-\iota_2\vec e_z)$, $\m
 
 For a **curve**, the Frenet frame is the frame with $\mathrm dx=\mathrm ds\,v_1$ and $\iota_2=0$; its connection is $\mathrm d\iota_F=\tau\,\mathrm ds\,\vec e_x+\rho\,\mathrm ds\,\vec e_z$, the frame equations being the Frenet equations, and the two invariants are read from the derivatives as $\rho=|dx/dt\wedge\,d^2x/dt^2|/|dx/dt|^3$ and $\tau=i\langle\,dx/dt d^2x/dt^2 d^3x/dt^3\rangle_3/(dx/dt\wedge\,d^2x/dt^2)^2$ in the sign of the exterior product fixed here. The circular helix of curvature $2/5$ and torsion $1/5$ is the worked case.
 
-For a **surface**, the frame has $v_3$ normal, the coframe $\omega_1,\omega_2$ gives the first fundamental form $\mathrm ds^2=\omega_1^2+\omega_2^2$, and the second fundamental form is $\Pi=-\mathrm Dv_3\cdot\mathrm dx=L_{11}\omega_1^2+2L_{12}\omega_1\omega_2+L_{22}\omega_2^2$, whose coefficients are the $a$'s and $b$'s of the connection. Its determinant and its half-trace are the Gaussian and the mean curvature, $K=L_{11}L_{22}-L_{12}^2$, $H=\tfrac12(L_{11}+L_{22})$, and the Gaussian curvature is the ratio of the determinants of the connection and of the coframe, $K=(a_1b_2-a_2b_1)/(A_1B_2-A_2B_1)$, a function of the first fundamental form alone: this is the theorema egregium in the moving frame.
+For a **surface**, the frame has $v_3$ normal, the coframe $\omega_1,\omega_2$ gives the first fundamental form $\mathrm ds^2=\omega_1^2+\omega_2^2$, and the second fundamental form is $\mathrm{II}=-\mathrm Dv_3\cdot\mathrm dx=L_{11}\omega_1^2+2L_{12}\omega_1\omega_2+L_{22}\omega_2^2$, whose coefficients are the $a$'s and $b$'s of the connection. Its determinant and its half-trace are the Gaussian and the mean curvature, $K=L_{11}L_{22}-L_{12}^2$, $H=\tfrac12(L_{11}+L_{22})$, and the Gaussian curvature is the ratio of the determinants of the connection and of the coframe, $K=(a_1b_2-a_2b_1)/(A_1B_2-A_2B_1)$, a function of the first fundamental form alone: this is the theorema egregium in the moving frame.
 
 Along a curve on the surface the frame is the Darboux frame, whose three components are the relative torsion, the normal curvature and the geodesic curvature, $\iota_1=\tau_r\mathrm ds$, $\iota_2=-\rho_n\mathrm ds$, $\iota_3=\rho_g\mathrm ds$, related to the Frenet invariants by $\rho_n=-\rho\sin\theta_{\mathrm{drb}}$, $\rho_g=\rho\cos\theta_{\mathrm{drb}}$ and $\tau_r=\tau+\mathrm d\theta_{\mathrm{drb}}/\mathrm ds$. The frame is integrable exactly when the structure equation $\partial/\partial v\,\iota_1-\partial/\partial u\,\iota_2=\iota_1\wedge\iota_2$ and the symmetry $L_{12}=L_{21}$ hold, the Gauss and Codazzi–Mainardi equations of the classical theory. The curvature lines are the directions making the second fundamental form diagonal, $\tan2\theta_{\mathrm{tnp}}=2L_{12}/(L_{11}-L_{22})$; the asymptotic lines are the directions of vanishing normal curvature, real exactly where $K\le0$; and the geodesics are the curves whose geodesic curvature vanishes, $\iota_3+\mathrm d\arctan(\omega_2/\omega_1)=0$. On the sphere of radius $R$ the frame, the connection and the curvatures are computed explicitly, $K=1/R^2$ and $H=-1/R$, the surface is umbilic, and a latitude circle has geodesic curvature $\cot\theta_0$.
 
@@ -480,8 +480,8 @@ Along a curve on the surface the frame is the Darboux frame, whose three compone
 | $\omega_1,\omega_2$ | Coframe of a surface, $\omega_1^2+\omega_2^2=\mathrm ds^2$ |
 | $A_1,B_1,A_2,B_2$, $\Delta_0$ | Coefficients of the coframe and their determinant |
 | $L_{11},L_{12},L_{22}$ | Second fundamental form in the frame |
-| $\Pi=-\mathrm Dv_3\cdot\mathrm dx$ | Second fundamental form |
-| $K_1,K_2$ | Principal curvatures, the eigenvalues of $\Pi$ |
+| $\mathrm{II}=-\mathrm Dv_3\cdot\mathrm dx$ | Second fundamental form |
+| $K_1,K_2$ | Principal curvatures, the eigenvalues of $\mathrm{II}$ |
 | $K=L_{11}L_{22}-L_{12}^2$, $H=\tfrac12(L_{11}+L_{22})$ | Gaussian and mean curvature |
 | $K=(a_1b_2-a_2b_1)/(A_1B_2-A_2B_1)$ | Gauss, in the frame |
 | $\tau_r,\rho_n,\rho_g$ | Relative torsion, normal curvature, geodesic curvature |

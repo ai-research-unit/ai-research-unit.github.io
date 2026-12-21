@@ -21,14 +21,14 @@ The catalogue, from the companion article on tensor products. The three carriers
 
 $$
 \mathbb{R}e_t\subset\mathbb{C}e_t,\qquad
-\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)\subset S_+=\mathbb{B}\tilde\Pi,\qquad
+\Sigma(\vec u)=\mathbb{C}\tilde Q_{\mathrm{id}}(\vec u)\subset S_+=\mathbb{B}\tilde Q_{\mathrm{id}},\qquad
 \mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z\subset\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}.
 $$
 
 | Carrier | Set | Carrier dim | Closure | Closure dim | Action | Spin |
 |---|---|---|---|---|---|---|
 | line | $\mathbb{R}e_t$ | $1$ | $\mathbb{C}e_t$ (centre) | $2$ | conjugation; fixed | $0$ |
-| plane | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$ | $2$ | $S_+=\mathbb{B}\tilde\Pi$ (spinor space) | $4$ | left multiplication | $\tfrac12$ |
+| plane | $\Sigma(\vec u)=\mathbb{C}\tilde Q_{\mathrm{id}}(\vec u)$ | $2$ | $S_+=\mathbb{B}\tilde Q_{\mathrm{id}}$ (spinor space) | $4$ | left multiplication | $\tfrac12$ |
 | vector part | $\mathfrak{k}$ | $3$ | $\mathbb{B}_{\Phi}$ (material sector) | $4$ | conjugation | $1$ on $\mathfrak{k}$ |
 
 **The criterion.** Ask of each carrier how much must be chosen before it and its closure can be named.
@@ -72,10 +72,10 @@ The generators are the same three units. The inner derivation $\mathrm{ad}_{\vec
 **The construction.** Let
 
 $$
-\tilde\Pi=\tfrac12\left(e_t+i\vec u\right),\qquad \vec u\cdot\vec u=1 ,
+\tilde Q_{\mathrm{id}}=\tfrac12\left(e_t+i\vec u\right),\qquad \vec u\cdot\vec u=1 ,
 $$
 
-with the axis taken along $\vec e_z$ for the check. It is idempotent, $\tilde\Pi^{2}=\tilde\Pi$, and the left ideal $\mathbb{B}\tilde\Pi$ is four real dimensions, two complex. **Left multiplication acts on it irreducibly**: the operators of left multiplication by the eight basis elements, written on a basis of the ideal, have a commutant of one complex dimension and no invariant subspace. That is the whole content of the spin-$\tfrac12$ carrier; the ideal is its closure, and the plane is the carrier. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+with the axis taken along $\vec e_z$ for the check. It is idempotent, $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, and the left ideal $\mathbb{B}\tilde Q_{\mathrm{id}}$ is four real dimensions, two complex. **Left multiplication acts on it irreducibly**: the operators of left multiplication by the eight basis elements, written on a basis of the ideal, have a commutant of one complex dimension and no invariant subspace. That is the whole content of the spin-$\tfrac12$ carrier; the ideal is its closure, and the plane is the carrier. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 The carrier has $2\cdot\tfrac12+1=2$ states, and its module is four real dimensions; the even dimension is the reason there is no spin-one module. Every finite-dimensional module of $\mathbb{B}\cong M_2(\mathbb{C})$ is a direct sum of copies of the defining module, so its complex dimension is even. A three-dimensional module would need a unital algebra map $M_2(\mathbb{C})\to M_3(\mathbb{C})$; its image would be a unital simple subalgebra of $M_3(\mathbb{C})$, and the only one is $M_3(\mathbb{C})$ itself, of complex dimension nine. The counting argument the companion article gives — $1+2+3>4$ — is the same obstruction stated on the weights.
 
@@ -95,13 +95,13 @@ What the physics does with it. The vacuum value of the corpus's scalar sector is
 
 ## The Multiplicity Is the Price of the Frame
 
-**The three carriers differ in number, not only in cost.** The traceless Hermitian part $V=\ker\operatorname{tr}$ is **one** subspace; the centre $\mathbb{C}e_t$ is **one** line; the spinor carrier is a **plane** $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$, whose closure is $S_+=\mathbb{B}\tilde\Pi(\vec u)$, and there is **one of each for every idempotent** — a two-sphere's worth, one per frame. So the catalogue is not three objects of one kind:
+**The three carriers differ in number, not only in cost.** The traceless Hermitian part $V=\ker\operatorname{tr}$ is **one** subspace; the centre $\mathbb{C}e_t$ is **one** line; the spinor carrier is a **plane** $\Sigma(\vec u)=\mathbb{C}\tilde Q_{\mathrm{id}}(\vec u)$, whose closure is $S_+=\mathbb{B}\tilde Q_{\mathrm{id}}(\vec u)$, and there is **one of each for every idempotent** — a two-sphere's worth, one per frame. So the catalogue is not three objects of one kind:
 
 | carrier | spin | how many | what it costs |
 |---|---|---|---|
 | $V=\ker\operatorname{tr}$ | $1$ | **one** | nothing |
 | $\mathbb{C}e_t$ | $0$ | **one** | nothing (and it is trivial) |
-| $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$ | $\tfrac12$ | **a sphere of them** | one idempotent, i.e. an axis |
+| $\Sigma(\vec u)=\mathbb{C}\tilde Q_{\mathrm{id}}(\vec u)$ | $\tfrac12$ | **a sphere of them** | one idempotent, i.e. an axis |
 
 **The inverse relation.** **What costs nothing is unique; what costs a frame comes in a sphere of copies.** The vector part is canonical — no parameter enters its definition — and there is exactly one. The ideal needs an axis, and the axis is a point of $S^2$, so there are as many spinor carriers as there are frames. **The two facts are the same fact**: an object picked out by the algebra alone is a single object, and an object picked out up to a choice carries the choice as a parameter.
 
@@ -111,7 +111,7 @@ What the physics does with it. The vacuum value of the corpus's scalar sector is
 
 **Where the ladder stops being algebraic.** The multiplet's raising and lowering operators are inner derivations and therefore elements of the algebra; the mode operators of a quantised integer-spin field are not. Whether some completion makes the two the same kind of object is open, and the question is stated at the end of this article rather than answered here.
 
-**The sphere of frames is the sphere of states.** The idempotent is $\tilde\Pi(\vec u)=\tfrac12(e_t+i\vec u)$ and $\tilde\Pi(-\vec u)=\tfrac12(e_t-i\vec u)$ is the other one about the same axis, so the two planes over one axis are the two eigenstates of the spin about that axis, and they are antipodal points of the sphere. A general state is a point of the same sphere, which for light is the **Poincaré sphere** and whose antipodal pair are the two circular polarizations; the Jones vector of polarized light is a point of it once phase and normalisation are divided out, and the plane over that point is the state this algebra writes — which is why a photon, whose field is vector-valued, has polarization states that behave like spin-half states. **The sphere of frames of the previous paragraph is the sphere of polarizations**, and the identification is not a similarity of pictures: it is the same two-sphere, read once as the axes of idempotents and once as the states.
+**The sphere of frames is the sphere of states.** The idempotent is $\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$ and $\tilde Q_{\mathrm{id}}(-\vec u)=\tfrac12(e_t-i\vec u)$ is the other one about the same axis, so the two planes over one axis are the two eigenstates of the spin about that axis, and they are antipodal points of the sphere. A general state is a point of the same sphere, which for light is the **Poincaré sphere** and whose antipodal pair are the two circular polarizations; the Jones vector of polarized light is a point of it once phase and normalisation are divided out, and the plane over that point is the state this algebra writes — which is why a photon, whose field is vector-valued, has polarization states that behave like spin-half states. **The sphere of frames of the previous paragraph is the sphere of polarizations**, and the identification is not a similarity of pictures: it is the same two-sphere, read once as the axes of idempotents and once as the states.
 
 **The plane is what makes it work, and the plane is null.** A plane-valued element has zero norm at every point of it, so it carries no rest frame and cannot hold a mass shell; that is the definition of a massless field, and it is why the object whose states are the polarizations is a plane and not the vector part. **"The plane is null" and "light has two polarizations" are one statement read twice.** A field with a mass cannot be carried by a plane, which is the physical content of the closure chain: the electron's carrier closes twice because the norm it needs exists only at the second level, and the photon's polarization states need no closure because they need no norm to be states.
 
@@ -151,7 +151,7 @@ so the expectation is a vector of length $\frac{1}{2\pi}s$ while the Casimir's l
 
 | structure | carriers | dimensions | spins |
 |---|---|---|---|
-| left multiplication (an algebra homomorphism) | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | $2+2$ | $\tfrac12$ |
+| left multiplication (an algebra homomorphism) | $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | $2+2$ | $\tfrac12$ |
 | conjugation (a Lie-algebra action, differential of the adjoint) | $Z=\mathbb{C}e_t$, $V=\ker\operatorname{tr}$ | $1$, $3$ | $0$, $1$ |
 
 Left multiplication is a homomorphism and gives the defining action — the structure of a **matter field**. Conjugation is not a homomorphism; its differential is the Lie bracket, and it gives the adjoint — the structure of a **vector field**. **A single action cannot contain both**, and the reason is arithmetic rather than interpretive:
@@ -164,7 +164,7 @@ Left multiplication is a homomorphism and gives the defining action — the stru
 
 ## The Order Is a Dependency, Stated in One Place
 
-The ideal presupposes an element, and an element presupposes the decomposition. $\tilde\Pi$ is an element of $\mathbb{B}$; naming it requires the algebra, and the algebra is understood through the conjugacy decomposition into centre and vector part. An axis is a direction in $\mathfrak{k}$, so the choice that produces the ideal is a choice made on the spin-one carrier.
+The ideal presupposes an element, and an element presupposes the decomposition. $\tilde Q_{\mathrm{id}}$ is an element of $\mathbb{B}$; naming it requires the algebra, and the algebra is understood through the conjugacy decomposition into centre and vector part. An axis is a direction in $\mathfrak{k}$, so the choice that produces the ideal is a choice made on the spin-one carrier.
 
 The centre presupposes the action. It is defined as the commutant, that is, as the set of elements the adjoint action leaves alone. Its definition quotes the action of the first carrier.
 
@@ -260,8 +260,8 @@ The order is a cost and not a rank. The thinnest band in the menu is the one tha
 | $\mathbb{B}_{C}=\mathbb{C}e_t$ | the centre, two real dimensions |
 | $\mathfrak{k}\subset\mathbb{B}_{V}$ | the real vector part, three real dimensions, the spin-one carrier |
 | $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ | the material sector, four real dimensions |
-| $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the minimal left ideals, four real dimensions each |
-| $\tilde\Pi$ | an idempotent, the frame the ideal is built on |
+| $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | the minimal left ideals, four real dimensions each |
+| $\tilde Q_{\mathrm{id}}$ | an idempotent, the frame the ideal is built on |
 | $\tilde u$ | a unit rotor, $\cos\frac{\theta}{2}e_t+\sin\frac{\theta}{2}\vec u$ |
 | $\mathrm{ad}_{\vec e_{\imath}}$ | the inner derivation $[\vec e_{\imath},\cdot\,]$ |
 

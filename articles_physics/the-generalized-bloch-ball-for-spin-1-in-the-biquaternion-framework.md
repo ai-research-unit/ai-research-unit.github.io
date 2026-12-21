@@ -163,7 +163,7 @@ s_2=\sqrt{\tfrac{2}{3}}\left(b_2+b_7\right),\qquad
 s_3=\tfrac{1}{\sqrt3}b_3+b_8 .
 $$
 
-The remaining combinations of the eight coordinates describe the quadrupole (alignment) of the state, which has no counterpart for the qubit. Two three-level states can have the same spin vector and different quadrupole, and the geometry of the state space cannot be reconstructed from the spin vector alone. A concrete illustration: the pure state $\widetilde\Pi_v$ with module vector $v=\tfrac{1}{\sqrt2}(e_{1,1}+e_{1,-1})$ lies on the boundary $|\vec b|=1$, yet its spin vector vanishes, $\langle\vec F\rangle=0$; it is a pure state with no polarization along any axis.
+The remaining combinations of the eight coordinates describe the quadrupole (alignment) of the state, which has no counterpart for the qubit. Two three-level states can have the same spin vector and different quadrupole, and the geometry of the state space cannot be reconstructed from the spin vector alone. A concrete illustration: the pure state $\tilde Q_{\mathrm{id},v}$ with module vector $v=\tfrac{1}{\sqrt2}(e_{1,1}+e_{1,-1})$ lies on the boundary $|\vec b|=1$, yet its spin vector vanishes, $\langle\vec F\rangle=0$; it is a pure state with no polarization along any axis.
 
 ## The Inscribed Ball: The Generalized Bloch Ball
 
@@ -236,12 +236,12 @@ which is verified to be the projector onto the rotated highest-weight state for 
 
 The coherent states have three equivalent descriptions, and the equivalence is the content of this subsection:
 
-- they are the orbit of the highest-weight idempotent under the adjoint action of the unit quaternions, $\tilde\Pi_{\mathrm{id}}\mapsto\tilde u \tilde\Pi_{\mathrm{id}} \tilde u^{*}$;
+- they are the orbit of the highest-weight idempotent under the adjoint action of the unit quaternions, $\tilde Q_{\mathrm{id}}\mapsto\tilde u \tilde Q_{\mathrm{id}} \tilde u^{*}$;
 - they are the **symmetrised products of two fundamental idempotents**,
 $$
-  \rho_{\mathrm{coh}}(\vec u)=\tilde\Pi_{\mathrm{id,sym}}\left(\tilde\Pi_{\mathrm{id}}(\vec u)\otimes \tilde\Pi_{\mathrm{id}}(\vec u)\right)\tilde\Pi_{\mathrm{id,sym}},
+  \rho_{\mathrm{coh}}(\vec u)=\tilde\Pi_{\mathrm{id,sym}}\left(\tilde Q_{\mathrm{id}}(\vec u)\otimes \tilde Q_{\mathrm{id}}(\vec u)\right)\tilde\Pi_{\mathrm{id,sym}},
 $$
-  with $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$ the qubit idempotent of the companion article; the projection has unit trace and was verified to agree with the closed form for arbitrary directions;
+  with $\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$ the qubit idempotent of the companion article; the projection has unit trace and was verified to agree with the closed form for arbitrary directions;
 - they are the image of the degree-two Veronese embedding of the Bloch sphere in $\mathbb{CP}^2$.
 
 The last description fixes the topology: the coherent states form a two-sphere $S^2$ inside the four-dimensional pure-state manifold; the map $\vec u\mapsto\rho_{\mathrm{coh}}(\vec u)$ is one-to-one on the Bloch sphere (the phase of the module vector drops out in the projector), and its image is the degree-two Veronese surface in $\mathbb{CP}^2$. The Bloch vector of a coherent state has $|\vec b|=1$, so the coherent states lie on the pure-state sphere; but not every pure state is coherent, the obstruction being the dimension count $4>2$.
@@ -285,7 +285,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 

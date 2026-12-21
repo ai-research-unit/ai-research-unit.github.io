@@ -10,7 +10,7 @@ The answer is the extreme one, and it is the opposite of the answer for the spin
 
 The article then separates two statements that the single formula hides. The complex norm is nondegenerate on the centre, in the sense that only the origin is null. Its real part is not: read as a real quadratic form on the real plane, the real part is indefinite, of inertia $(1,1)$, and it has two isotropic lines. The lines are $\mathbb{R}(e_t+ie_t)$ and $\mathbb{R}(e_t-ie_t)$, and on each of them the complex norm is $\pm2i$ and not zero. A reader who reports from the real part alone that the centre is isotropic has reported a fact about one of the two real forms and not about the norm.
 
-The companion article is *The Spin-Zero Centre Subspace and the Radial Split*, where the second predicate is computed and the answer is the extreme one in the other direction. The subspace itself is *Introduction to the Spin-Zero Centre Subspace*. The norm and the predicate are defined in *Relations between the N Norm and the Regular and Radial Strata*.
+The companion article is *The Spin-Zero Centre Subspace and the Radial Split*, where the second predicate is computed and the answer is the extreme one in the other direction. The subspace itself is *Introduction to the Spin-Zero Centre Subspace*. The norm and the predicate are defined in *Introduction to the Four Strata of Regularity and Radiality*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ a complex combination of the pure units.
 
@@ -24,7 +24,7 @@ $$
 N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$
 
-It is a complex-valued quadratic form. It is multiplicative, $N(XY)=N(X)N(Y)$, and it vanishes exactly on the elements without an inverse. Both properties are proved in *Regularity and Non-Regularity in the Biquaternion Algebra* and are used here without proof.
+It is a complex-valued quadratic form. It is multiplicative, $N(XY)=N(X)N(Y)$, and it vanishes exactly on the elements without an inverse. Both properties are proved in *Introduction to the Four Strata of Regularity and Radiality* and are used here without proof.
 
 **Definition (the predicate).** An element is **Regular** when $N(\tilde Q)\neq0$ and **Non-Regular** when $N(\tilde Q)=0$. The zero locus is the **null cone** $\mathcal N=\{N=0\}$.
 
@@ -165,8 +165,8 @@ The norm on the centre is $N(\lambda e_t)=\lambda^{2}$. Its null locus in the ce
 
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the line, the closure and the action on it
 - [The Spin-Zero Centre Subspace and the Radial Split](the-spin-zero-centre-subspace-and-the-radial-split.html), for the other predicate on the same space
-- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the norm, its multiplicativity and its zero locus
-- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the definitions of the two predicates and the four strata
-- [The Regular stratum](the-regular-stratum.html), for the open set on which the norm does not vanish
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the norm, its multiplicativity and its zero locus
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the open set on which the norm does not vanish
 - [Centre, Invertibles, Zero Divisors and Division Algebras](centre-invertibles-zero-divisors-and-division-algebras.html), for the centre as a division algebra inside the algebra
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

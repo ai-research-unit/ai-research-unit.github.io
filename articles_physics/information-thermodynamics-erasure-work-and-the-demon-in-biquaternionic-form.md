@@ -81,7 +81,7 @@ In the matrix image this is the rank-two completely positive map whose Kraus ope
 
 The Szilard engine is the finite-dimensional demonstration that information can be converted into work without violating the second law. A particle occupies one of two cells; the cell label is a classical bit, represented in the informational sector by a diagonal state in a pointer basis,
 $$
-\tilde\rho_G=p_+\widetilde\Pi_{\mathrm{id},+}+p_-\widetilde\Pi_{\mathrm{id},-}.
+\tilde\rho_G=p_+\widetilde\Pi_{\mathrm{id},++}+p_-\widetilde\Pi_{\mathrm{id},--}.
 $$
 A measurement correlates the particle's cell with a memory $X$. In the ideal case the joint state is classically correlated with one bit of mutual information,
 $$
@@ -197,9 +197,9 @@ For a qubit with degenerate Hamiltonian, an erasure to a pure pointer state cost
 
 At $r=0$ the state is maximally mixed and the cost is the full one-bit value; at $r=1$ the state is pure and no reset cost is required. The values are symmetric under $r\mapsto-r$ and match the Shannon expression; the table is the direct numerical check of $S(\tilde\rho)=h((1+r)/2)$.
 
-**Erasure of a thermal qubit.** Take $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$, $S=0.562335$ nats. Erasing to the ground state $\widetilde\Pi_{\mathrm{id},+}$ has free-energy cost
+**Erasure of a thermal qubit.** Take $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},--}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$, $S=0.562335$ nats. Erasing to the ground state $\widetilde\Pi_{\mathrm{id},++}$ has free-energy cost
 $$
-F_\beta(\widetilde\Pi_{\mathrm{id},+})-F_\beta(\tilde\rho_\beta)
+F_\beta(\widetilde\Pi_{\mathrm{id},++})-F_\beta(\tilde\rho_\beta)
 =0-\bigl(\omega/4-\beta^{-1}0.562335\bigr)
 =0.26198\,\omega.
 $$
@@ -245,7 +245,7 @@ where $W_{\mathrm{rev}}=F_\beta(\tilde\sigma)-F_\beta(\tilde\rho)$ is the revers
 
 ## Summary of Finite-Dimensional Checks
 
-- Two-level system: $\tilde\rho_\beta$ populations $(1+e^{-\beta\omega})^{-1}$ and $e^{-\beta\omega}(1+e^{-\beta\omega})^{-1}$; the erasure cost from $\tilde\rho_\beta$ to the ground state is the free-energy difference $F_\beta(\widetilde\Pi_{\mathrm{id},+})-F_\beta(\tilde\rho_\beta)$. At $\beta\omega=\log3$ this is $0.26198\,\omega$; in a degenerate Hamiltonian it reduces to the entropy-only value $\beta^{-1}S(\tilde\rho_\beta)=0.51198\,\omega$.
+- Two-level system: $\tilde\rho_\beta$ populations $(1+e^{-\beta\omega})^{-1}$ and $e^{-\beta\omega}(1+e^{-\beta\omega})^{-1}$; the erasure cost from $\tilde\rho_\beta$ to the ground state is the free-energy difference $F_\beta(\widetilde\Pi_{\mathrm{id},++})-F_\beta(\tilde\rho_\beta)$. At $\beta\omega=\log3$ this is $0.26198\,\omega$; in a degenerate Hamiltonian it reduces to the entropy-only value $\beta^{-1}S(\tilde\rho_\beta)=0.51198\,\omega$.
 - Maximally mixed qubit in a degenerate Hamiltonian: $W_{\mathrm{erase}}=\beta^{-1}\ln2$.
 - Szilard with a maximally correlated bit and a classical reset: $I(X:S)=\ln2$ and the extractable work is $\beta^{-1}\ln2$, saturated by the ideal protocol; the subsequent ideal erasure costs the same and gives zero net work.
 - A noisy record with error $e$ yields $I=\ln2-H_2(e)$ and a strictly negative net-work bound whenever $e>0$.

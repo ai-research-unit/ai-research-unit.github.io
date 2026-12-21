@@ -29,9 +29,9 @@ $$
 In the block form of the grading decomposition,
 
 $$
-X=\begin{pmatrix}X_{\mathrm{id},+}&X_{\mathrm{nil},+}\\X_{\mathrm{nil},-}&X_{\mathrm{id},-}\end{pmatrix},
+X=\begin{pmatrix}X_{++}&X_{+-}\\X_{-+}&X_{--}\end{pmatrix},
 \qquad
-X_{\mathrm{nil},+}\in\mathcal{B},\quad X_{\mathrm{nil},-}\in\mathcal{C},
+X_{+-}\in\mathcal{B},\quad X_{-+}\in\mathcal{C},
 $$
 
 the mass block is the upper-right block. The opposite block $\mathcal{C}=P_-M_4P_+$ is the **conjugate mass block**.

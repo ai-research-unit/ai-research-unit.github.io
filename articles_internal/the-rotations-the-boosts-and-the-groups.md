@@ -894,7 +894,7 @@ The isometry group of the fourth form is $\mathrm{U}(1,3)$ of dimension sixteen,
 - [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html), for $\mathrm{U}(1,3)$, the two involutions and the symmetric space.
 - [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html), for the shells, the ball and the boundary.
 - [The Biquaternion Group of Invertibles as a Topological Group](../articles_maths/the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the topology of the group of invertibles.
-- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the group of invertibles and the norm-one slice.
+- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for the group of invertibles and the norm-one slice.
 - [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms and their isometry groups.
 - [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](../articles_physics/relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html), for the compact slice read as a symmetry group.
 - [The K Norm and the Indefinite Structure](../articles_physics/the-k-norm-and-the-indefinite-structure.html), for the physical reading of the fourth form.

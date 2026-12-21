@@ -9,16 +9,16 @@
 
 **The standing.** Standard theory in the corpus's notation. The only framework content is the notation itself and the statement that this computation, being a dimensional-regularisation computation, is not an object of the algebra — [the counterterm article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html)'s scheme paragraph applies here without change.
 
-**What is computed and what is quoted.** The transversality theorem is derived. The gauge-plus-ghost coefficient is computed in the Feynman gauge and quoted as one number, $-\frac53C_A$ in the normalisation $\Pi_{\imath\jmath}=\frac{g^{2}}{16\pi^{2}}\delta_{ab}(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath})\pi/\bar\epsilon$. The matter diagrams are [the next article](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html)'s, and the assembly is [the one after](assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html)'s. What this article refuses to do is attribute a definite fraction of the $\frac{11}{3}$ to the three-gluon loop, a definite fraction to the seagull, and a definite fraction to the ghost: those attributions move under a change of gauge and under a change of intermediate bookkeeping, and only the sum is invariant.
+**What is computed and what is quoted.** The transversality theorem is derived. The gauge-plus-ghost coefficient is computed in the Feynman gauge and quoted as one number, $-\frac53C_A$ in the normalisation $\Sigma_{\imath\jmath}=\frac{g^{2}}{16\pi^{2}}\delta_{ab}(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath})\pi/\bar\epsilon$. The matter diagrams are [the next article](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html)'s, and the assembly is [the one after](assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html)'s. What this article refuses to do is attribute a definite fraction of the $\frac{11}{3}$ to the three-gluon loop, a definite fraction to the seagull, and a definite fraction to the ghost: those attributions move under a change of gauge and under a change of intermediate bookkeeping, and only the sum is invariant.
 
 ## The Object
 
-**The two-point function.** Write the gauge field's one-loop self-energy as $\Pi_{\imath\jmath,ab}(q)$, the sum of the one-particle-irreducible diagrams with two external gauge legs, external momentum $q$, and colour indices $a,b$. The full propagator is the inverse of the tree-level operator plus this correction, so the correction's divergent part is what a field-strength counterterm must cancel.
+**The two-point function.** Write the gauge field's one-loop self-energy as $\Sigma_{\imath\jmath,ab}(q)$, the sum of the one-particle-irreducible diagrams with two external gauge legs, external momentum $q$, and colour indices $a,b$. The full propagator is the inverse of the tree-level operator plus this correction, so the correction's divergent part is what a field-strength counterterm must cancel.
 
 **The structures available.** Lorentz invariance and the conservation of the external current allow only two tensors built from $q$ and the metric, $q_{\imath}q_{\jmath}$ and $q^{2}\delta_{\imath\jmath}$; colour invariance allows only $\delta_{ab}$ for a simple group, since the only invariant two-index tensor is the Killing form. Hence
 
 $$
-\Pi_{\imath\jmath,ab}(q)=\delta_{ab}\left[\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Pi(q^{2})+q_{\imath}q_{\jmath}\,\Pi_{\mathrm{long}}(q^{2})\right],
+\Sigma_{\imath\jmath,ab}(q)=\delta_{ab}\left[\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Sigma(q^{2})+q_{\imath}q_{\jmath}\,\Sigma_{\mathrm{long}}(q^{2})\right],
 $$
 
 with two scalar functions, not eleven.
@@ -26,16 +26,16 @@ with two scalar functions, not eleven.
 **Gauge invariance fixes the second.** The Slavnov–Taylor identity — the Ward identity of the gauge symmetry, in the form that survives the gauge fixing — states
 
 $$
-q_{\imath}\Pi_{\imath\jmath,ab}(q)=0 ,
+q_{\imath}\Sigma_{\imath\jmath,ab}(q)=0 ,
 $$
 
-and applying $q_\imath$ to the decomposition gives $q_{\jmath}q^{2}\Pi_{\mathrm{long}}=0$, so $\Pi_{\mathrm{long}}=0$ for $q^{2}\neq0$. The whole one-loop self-energy is therefore one function of one variable:
+and applying $q_\imath$ to the decomposition gives $q_{\jmath}q^{2}\Sigma_{\mathrm{long}}=0$, so $\Sigma_{\mathrm{long}}=0$ for $q^{2}\neq0$. The whole one-loop self-energy is therefore one function of one variable:
 
 $$
-\boxed{\;\Pi_{\imath\jmath,ab}(q)=\delta_{ab}\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Pi(q^{2})\;}
+\boxed{\;\Sigma_{\imath\jmath,ab}(q)=\delta_{ab}\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Sigma(q^{2})\;}
 $$
 
-**What transversality means physically.** A term proportional to $q_{\imath}q_{\jmath}$ in the self-energy is, after the propagator is resummed, a shift of the gauge field's mass: the gauge field would acquire a mass term of the form $\frac12m^{2}A^{2}$ with $m^{2}\propto\Pi_{\mathrm{long}}(0)$. Transversality is the statement that the mass stays zero, and it is not automatic: it is a consequence of the symmetry, and a regulator that breaks the symmetry breaks it. That is the sharpest reason [the counterterm article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html) uses dimensional regularisation, and the sharpest reason a cutoff computation of this diagram has to restore the identity by hand before it can quote a coefficient.
+**What transversality means physically.** A term proportional to $q_{\imath}q_{\jmath}$ in the self-energy is, after the propagator is resummed, a shift of the gauge field's mass: the gauge field would acquire a mass term of the form $\frac12m^{2}A^{2}$ with $m^{2}\propto\Sigma_{\mathrm{long}}(0)$. Transversality is the statement that the mass stays zero, and it is not automatic: it is a consequence of the symmetry, and a regulator that breaks the symmetry breaks it. That is the sharpest reason [the counterterm article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html) uses dimensional regularisation, and the sharpest reason a cutoff computation of this diagram has to restore the identity by hand before it can quote a coefficient.
 
 **Why the divergence does not depend on the external momentum.** The pole is a property of the loop integral's ultraviolet region, where $k\gg q$; in that region the integrand is the same for every $q$, so the residue is $q$-independent and multiplies the transverse tensor. That is why one number, and not a function, is what a counterterm needs.
 
@@ -117,9 +117,9 @@ The self-energy's $-\frac53C_A$ and the coefficient's $+\frac{11}{3}C_A$ differ 
 
 | symbol | meaning |
 | --- | --- |
-| $\Pi_{\imath\jmath,ab}(q)$ | the one-loop gauge self-energy |
-| $\Pi(q^{2})$ | its single transverse function |
-| $\pi$ | the coefficient of $1/\bar\epsilon$ in $\Pi$, in units of $\frac{g^{2}}{16\pi^{2}}$; $Z_3=1-\pi a$ |
+| $\Sigma_{\imath\jmath,ab}(q)$ | the one-loop gauge self-energy |
+| $\Sigma(q^{2})$ | its single transverse function |
+| $\pi$ | the coefficient of $1/\bar\epsilon$ in $\Sigma$, in units of $\frac{g^{2}}{16\pi^{2}}$; $Z_3=1-\pi a$ |
 | $\pi_{3g},\pi_{\text{seagull}},\pi_{\text{ghost}}$ | the three gauge-sector pieces, scheme-dependent individually |
 | $\xi$ | the gauge parameter of $R_\xi$; $\xi=1$ is Feynman gauge |
 | $C_A$ | the adjoint Casimir, the weight of all three gauge-sector diagrams |

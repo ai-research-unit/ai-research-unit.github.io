@@ -11,11 +11,11 @@
 
 | type | denominator | pole |
 |---|---|---|
-| massive vector | $\Pi-M^{2}$ (transverse) | $M_{W}^{2},M_{Z}^{2}$ |
-| photon | $\Pi$ (transverse) | $0$ |
-| Goldstone | $\Pi-\zeta M^{2}$ | $\zeta M^{2}$ |
-| ghost | $\Pi-\zeta M^{2}$ | $\zeta M^{2}$ |
-| physical scalar | $\Pi-m_{h}^{2}$ | $m_{h}^{2}$ |
+| massive vector | $p^{2}-M^{2}$ (transverse) | $M_{W}^{2},M_{Z}^{2}$ |
+| photon | $p^{2}$ (transverse) | $0$ |
+| Goldstone | $p^{2}-\zeta M^{2}$ | $\zeta M^{2}$ |
+| ghost | $p^{2}-\zeta M^{2}$ | $\zeta M^{2}$ |
+| physical scalar | $p^{2}-m_{h}^{2}$ | $m_{h}^{2}$ |
 
 A reader who counts physical particles counts two and loses the Goldstones ("eaten") and the ghosts ("unphysical"). In $Z$ they are neither: they are fields with propagators, and the cancellation that hides them is a cancellation between them, not an absence. The Goldstone's and the ghost's poles coincide because they are the two halves of one Jacobian.
 

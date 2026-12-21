@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The material sector takes the spin-one carrier $\mathfrak{k}=\mathbb{R}^{3}$, whose closure is the anti-Hermitian slice $\mathbb{B}_\Phi$. The congruence $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ preserves the slice for every $\tilde Q$ and preserves $N$ when $N(\tilde Q)=\pm1$. The singular parameters of the congruence are the light cone, and every non-zero lightlike four-momentum is $2ip_0\tilde\Pi_{-}(\vec n)$, an imaginary multiple of a pure-state projector.
+**Claim.** The material sector takes the spin-one carrier $\mathfrak{k}=\mathbb{R}^{3}$, whose closure is the anti-Hermitian slice $\mathbb{B}_\Phi$. The congruence $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ preserves the slice for every $\tilde Q$ and preserves $N$ when $N(\tilde Q)=\pm1$. The singular parameters of the congruence are the light cone, and every non-zero lightlike four-momentum is $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$, an imaginary multiple of a pure-state projector.
 
-**Symbols:** $\mathfrak{k}=\mathbb{R}^{3}$ the vector triple; $\mathrm{Sd}_{\tilde Q}$ the congruence; $\tilde\Pi_{-}(\vec n)=\tfrac12(e_t-i\vec n)$; $\mathcal Z=\{N=0\}$ the cone.
+**Symbols:** $\mathfrak{k}=\mathbb{R}^{3}$ the vector triple; $\mathrm{Sd}_{\tilde Q}$ the congruence; $\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n)$; $\mathcal Z=\{N=0\}$ the cone.
 
 ## The Load-Bearing Ideas
 
@@ -34,16 +34,16 @@ Two groups act: $N(\tilde Q)=\pm1$ preserves $N$ and the light cone (the $N=1$ c
 $\mathrm{Sd}_{\tilde Q}$ is invertible iff $N(\tilde Q)\ne0$. A non-zero lightlike parameter factorizes as
 
 $$
-\tilde Q=ip_0e_t+p_0\vec n=2ip_0\tilde\Pi_{-}(\vec n),\qquad \tilde\Pi_{-}(\vec n)=\tfrac12(e_t-i\vec n),
+\tilde Q=ip_0e_t+p_0\vec n=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n),
 $$
 
-with $\tilde\Pi_{-}$ a rank-one Hermitian idempotent. Then
+with $\tilde\Pi_{\mathrm{id},--}$ a rank-one Hermitian idempotent. Then
 
 $$
-\mathrm{Sd}_{\tilde Q}(X)=4p_0^{2}\tilde\Pi_{-}X\tilde\Pi_{-},
+\mathrm{Sd}_{\tilde Q}(X)=4p_0^{2}\tilde\Pi_{\mathrm{id},--}X\tilde\Pi_{\mathrm{id},--},
 $$
 
-of rank $1$ on $\mathbb{B}_\Phi$: image the real null line $\mathbb{R}(i\tilde\Pi_{-})$, kernel dimension $3$. The singular locus of the frame-change family is therefore the light cone.
+of rank $1$ on $\mathbb{B}_\Phi$: image the real null line $\mathbb{R}(i\tilde\Pi_{\mathrm{id},--})$, kernel dimension $3$. The singular locus of the frame-change family is therefore the light cone.
 
 The zero-divisor cone splits by $Q_t$ into the pure square-zero stratum ($Q_t=0$) and the idempotent-type stratum ($Q_t\ne0$). On the slice $Q_t=ip_0$; the pure stratum meets the slice only at the origin, so the material light cone lies entirely in the idempotent-type part. In the matrix model the cone is the rank-one locus.
 

@@ -8,7 +8,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Propagator formula.** $D_{ij}=P_{ij}/(\Pi-M^2)+\zeta L_{ij}/(\Pi-\zeta M^2)$ for massive vectors; photon has $M=0$.
+1. **Propagator formula.** $D_{ij}=P_{ij}/(p^{2}-M^2)+\zeta L_{ij}/(p^{2}-\zeta M^2)$ for massive vectors; photon has $M=0$.
 2. **Realizations.** Massive vector three times ($W_{+},W_{-},Z$), photon once, Goldstone three times, ghost four times, physical scalar once.
 3. **Gauge-fixing functionals.** $G_a=\partial\cdot W_a-\zeta M_W\xi_a$ ($a=1,2$), $G_{Z}=\partial\cdot Z-\zeta M_Z\xi_0$, $G_{A}=\partial\cdot A$.
 4. **Masses.** $m_{G_{\pm},c_{\pm}}^2=\zeta M_W^2$, $m_{G_{0},c_{Z}}^2=\zeta M_Z^2$, photon ghost massless.

@@ -85,10 +85,10 @@ $$
 W(t,\omega)=\exp(-2\pi i\,\tilde{Z}\,\omega t),\qquad \tilde{Z}^{2}=e_t ,
 $$
 
-and it is the character pairing of the additive group with the wave-number element, with the direction of the pairing supplied by a root of one. The root is not decoration: the halving map sends it to the idempotent pair $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Z})$, the kernel factors as
+and it is the character pairing of the additive group with the wave-number element, with the direction of the pairing supplied by a root of one. The root is not decoration: the halving map sends it to the idempotent pair $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Z}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Z})$, the kernel factors as
 
 $$
-W(t,\omega)=e^{-2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},+}+e^{+2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},-},
+W(t,\omega)=e^{-2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},++}+e^{+2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},--},
 $$
 
 and the transform of an algebra-valued function is a pair of ordinary complex transforms on the two plane closures. The factorization is the abelian case of Peter–Weyl read in the coordinates the root supplies — one character per one-dimensional summand, two summands, two scalars.
@@ -224,7 +224,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -246,7 +246,7 @@ A field on spacetime with values in a carrier is a function of two groups, the t
 | $\lambda_\pi(f)$ | the scalar $d_\pi^{-1}\int_K f\overline{\chi_\pi}$ for a class function |
 | $m_{\tau,\pi\sigma}$ | the multiplicity of $\tau$ in $\pi\otimes\sigma$ |
 | $W(t,\omega)$ | the biquaternion kernel $\exp(-2\pi i\tilde{Z}\omega t)$, $\tilde{Z}^{2}=e_t$ |
-| $\tilde\Pi_{\mathrm{id},\pm}$ | the idempotent pair $\tfrac12(e_t\pm\tilde{Z})$ the kernel factors on |
+| $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | the idempotent pair $\tfrac12(e_t\pm\tilde{Z})$ the kernel factors on |
 | $\tilde\Upsilon_{\Phi}$ | the wave-number element $i\nu_t^{\prime}e_t+\vec\nu_{\Phi}$ |
 | $\nu_t^{\prime}$, $\nu_{\Phi}$, $\nu_m$ | energy, momentum and mass wave numbers |
 | $(p,q)$, $(p,q,r)$ | the highest weights of $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$ |

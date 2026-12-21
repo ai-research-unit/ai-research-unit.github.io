@@ -48,10 +48,10 @@ is the Larmor frequency. In the series convention $\tilde{S}_{\Psi,k} =\frac{1}{
 The observable $\tilde{H}_{\Psi,\mathrm{ham},Z}$ has the spectral decomposition
 
 $$
-\tilde{H}_{\Psi,\mathrm{ham},Z} = -\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},+}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},-}(\vec u),
+\tilde{H}_{\Psi,\mathrm{ham},Z} = -\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},++}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\,\tilde\Pi_{\mathrm{id},--}(\vec u),
 $$
 
-because $\sum_{\imath\in\{x,y,z\}}  u_{\imath}\tilde{S}_{\Psi,k}\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \pm\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ and $\tilde{H}_{\Psi,\mathrm{ham},Z}\propto \sum_{\imath\in\{x,y,z\}} u_{\imath}\tilde{S}_{\Psi,k}$. The two eigenvalues are
+because $\sum_{\imath\in\{x,y,z\}}  u_{\imath}\tilde{S}_{\Psi,k}\tilde\Pi_{\mathrm{id},++}(\vec u) = +\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \sum_{\imath\in\{x,y,z\}}  u_{\imath}\tilde{S}_{\Psi,k}\tilde\Pi_{\mathrm{id},--}(\vec u) = -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},--}(\vec u)$ and $\tilde{H}_{\Psi,\mathrm{ham},Z}\propto \sum_{\imath\in\{x,y,z\}} u_{\imath}\tilde{S}_{\Psi,k}$. The two eigenvalues are
 
 $$
 E_\pm = \pm\frac{f_{\mathrm{frq},L}}{2},
@@ -63,7 +63,7 @@ $$
 \boxed{\;\delta E_{\mathrm{Zeeman}} =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B\;},
 $$
 
-linear in the field and independent of its direction. The direction $\vec u$ enters only through the two eigenstates $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$: rotating the field rotates the eigenbasis on the Bloch sphere but leaves the two energy levels fixed. This is a clean algebraic statement: a scalar-free Hermitian element of $\mathbb{B}_{\Psi}$ has eigenvalues $\pm|\vec h_\Psi|$, and $|\vec h_\Psi|$ depends on the magnitude of the vector part alone.
+linear in the field and independent of its direction. The direction $\vec u$ enters only through the two eigenstates $\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)$: rotating the field rotates the eigenbasis on the Bloch sphere but leaves the two energy levels fixed. This is a clean algebraic statement: a scalar-free Hermitian element of $\mathbb{B}_{\Psi}$ has eigenvalues $\pm|\vec h_\Psi|$, and $|\vec h_\Psi|$ depends on the magnitude of the vector part alone.
 
 For an electron, $\gamma = -2\pi g_{e}\,\mu_{B}$ with $g_e\approx2.0023$; the two levels are separated by $\frac{1}{2\pi}|\omega_L| = g_e\mu_B B$. The magnitude of the splitting, and with it the numerical value of the gyromagnetic ratio, is external data: the algebra supplies the two-dimensional spectral structure and the isotropy, not the value of $\gamma$. The spin g-factor close to 2 is a relativistic (Dirac) result and belongs to the relativistic companion series; the orbital g-factor and the Landé factor for coupled $L$–$S$ systems belong to the companion article *Angular Momentum and Spin in Biquaternionic Form*.
 
@@ -126,9 +126,9 @@ $$
 \boxed{\;E_\pm = \pm\,dE\;},
 $$
 
-a **linear** Stark splitting. The eigenstates are $\tilde\Pi_{\mathrm{id},\pm}(\vec u_x)$, the equal superpositions of the two parity eigenstates, which carry opposite permanent dipole moments $\pm d$ along $\vec u_x$ and are therefore shifted linearly by the field. This is the situation of the hydrogen $n=2$ manifold, where the $2s$ and $2p$ states are degenerate and the Stark effect is linear; the degeneracy is what permits a permanent dipole moment to exist in the field direction.
+a **linear** Stark splitting. The eigenstates are $\tilde\Pi_{\mathrm{id},++}(\vec u_x),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_x)$, the equal superpositions of the two parity eigenstates, which carry opposite permanent dipole moments $\pm d$ along $\vec u_x$ and are therefore shifted linearly by the field. This is the situation of the hydrogen $n=2$ manifold, where the $2s$ and $2p$ states are degenerate and the Stark effect is linear; the degeneracy is what permits a permanent dipole moment to exist in the field direction.
 
-In the algebra the linear Stark effect is nothing but the spectral decomposition of a scalar-free Hermitian element with a vector part along the field axis: $\tilde{H}_{\Psi,\mathrm{ham},S} = -dE\,i\vec e_x = -dE\,(\tilde\Pi_{\mathrm{id},+}(\vec u_x)-\tilde\Pi_{\mathrm{id},-}(\vec u_x))$, so the two eigenvalues are $\mp dE$ and the two eigenstates are the two idempotents of the field axis. The essential input is the degeneracy; without it the two idempotents are not degenerate and the linear splitting is modified, as the next subsection shows.
+In the algebra the linear Stark effect is nothing but the spectral decomposition of a scalar-free Hermitian element with a vector part along the field axis: $\tilde{H}_{\Psi,\mathrm{ham},S} = -dE\,i\vec e_x = -dE\,(\tilde\Pi_{\mathrm{id},++}(\vec u_x)-\tilde\Pi_{\mathrm{id},--}(\vec u_x))$, so the two eigenvalues are $\mp dE$ and the two eigenstates are the two idempotents of the field axis. The essential input is the degeneracy; without it the two idempotents are not degenerate and the linear splitting is modified, as the next subsection shows.
 
 ### Quadratic Stark and the Polarizability
 
@@ -258,7 +258,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
+The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
 **Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
@@ -271,7 +271,7 @@ $$
 \qquad \omega_L = \gamma B,
 $$
 
-with the spectral decomposition $\tilde{H}_{\Psi,\mathrm{ham},Z} = -\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},+}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},-}(\vec u)$ and linear, isotropic splitting $\delta E =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B$. The field direction selects the eigenbasis $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$ and not the eigenvalues.
+with the spectral decomposition $\tilde{H}_{\Psi,\mathrm{ham},Z} = -\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},++}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},--}(\vec u)$ and linear, isotropic splitting $\delta E =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B$. The field direction selects the eigenbasis $\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)$ and not the eigenvalues.
 
 The **Stark coupling** is off-diagonal in the energy basis, $\tilde{H}_{\Psi,\mathrm{ham},S} = -E\,d\,i\vec e_x$ in a two-level truncation, and its effect depends on the degeneracy. For a degenerate pair it gives the linear Stark splitting $E_\pm = \pm Ed$, the exact spectrum of a scalar-free Hermitian element with the vector part along the field. For a non-degenerate pair with splitting $f_{\mathrm{frq},0}$ it gives $E_\pm = \pm\sqrt{(\frac{f_{\mathrm{frq},0}}{2})^2+(Ed)^2}$, whose expansion is the quadratic Stark shift
 

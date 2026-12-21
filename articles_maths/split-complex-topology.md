@@ -24,7 +24,7 @@ of $(\mathbb{C}_{\mathrm{spl}},\lVert\cdot\rVert)$ onto $\mathbb{R}^2$. So the t
 Every map into $\mathbb{C}_{\mathrm{spl}}$ is therefore null-homotopic, and by the same homotopy the distinguished lines are contractible:
 
 $$
-\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}\cong\mathbb{R},\qquad j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}\cong\mathbb{R},\qquad \mathbb{R}\Pi_+\cong\mathbb{R},\qquad \mathbb{R}\Pi_-\cong\mathbb{R}.
+\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}\cong\mathbb{R},\qquad j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}\cong\mathbb{R},\qquad \mathbb{R}\Pi_{\mathrm{id},++}\cong\mathbb{R},\qquad \mathbb{R}\Pi_{\mathrm{id},--}\cong\mathbb{R}.
 $$
 
 So none of the four lines of *The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space* carries topology beyond that of a point; the geometry of the form comes from the restricted quadratic form and not from the topology.
@@ -42,7 +42,7 @@ a closed, compact, connected $1$-manifold.
 The circle is the wrong object here. Multiplication does not preserve $\lVert\cdot\rVert$, and $S^1_E$ is not contained in the invertibles. Indeed the null cone meets the circle where $q^2=q'{}^2$ and $q^2+q'{}^2=1$, that is at the four points
 
 $$
-S^1_E\cap\mathcal{N}=\Bigl\{\pm\tfrac{1}{\sqrt2}(1+j),\ \pm\tfrac{1}{\sqrt2}(1-j)\Bigr\}=\bigl\{\pm\sqrt2\,\Pi_+,\ \pm\sqrt2\,\Pi_-\bigr\},
+S^1_E\cap\mathcal{N}=\Bigl\{\pm\tfrac{1}{\sqrt2}(1+j),\ \pm\tfrac{1}{\sqrt2}(1-j)\Bigr\}=\bigl\{\pm\sqrt2\,\Pi_{\mathrm{id},++},\ \pm\sqrt2\,\Pi_{\mathrm{id},--}\bigr\},
 $$
 
 each of which has $\lVert\cdot\rVert=1$ and $\langle Q\rangle_{*}=0$, hence is a zero divisor. So
@@ -61,7 +61,7 @@ $$
 \mathcal{N}=\{Q\in\mathbb{C}_{\mathrm{spl}}:\langle Q\rangle_{*}=0\}=\{Q:q^2=q'{}^2\}=\{q=q'\}\cup\{q=-q'\},
 $$
 
-the union of the two **null lines** $\mathbb{R}(1+j)$ and $\mathbb{R}(1-j)$, equivalently the union of the two idempotent lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$.
+the union of the two **null lines** $\mathbb{R}(1+j)$ and $\mathbb{R}(1-j)$, equivalently the union of the two idempotent lines $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$.
 
 **Theorem.** The null cone is a closed real algebraic cone with apex $0$, of real dimension $1$, with empty interior; it is the union of two distinct lines through the origin, is a real $1$-manifold away from the apex, and is singular at the apex. Its complement $\mathbb{C}_{\mathrm{spl}}\setminus\mathcal{N}={\mathbb{C}_{\mathrm{spl}}}^\times$ is dense and open.
 
@@ -117,7 +117,7 @@ $$
 \boxed{\;{\mathbb{C}_{\mathrm{spl}}}^\times\cong\mathbb{R}^\times\times\mathbb{R}^\times,\qquad \pi_0({\mathbb{C}_{\mathrm{spl}}}^\times)\cong(\mathbb{Z}/2)^2,\qquad \pi_n({\mathbb{C}_{\mathrm{spl}}}^\times)=0\ \ (n\geq 1)\;}.
 $$
 
-**Proof.** The two lines $q=\pm q'$ divide $\mathbb{R}^2$ into the four open sectors above, determined by the signs of $Q_{\mathrm{id},+}=q+q'$ and $Q_{\mathrm{id},-}=q-q'$; each sector is a convex open cone, hence homeomorphic to $\mathbb{R}^2$ and contractible. Under the idempotent coordinates ${\mathbb{C}_{\mathrm{spl}}}^\times\cong\mathbb{R}^\times\times\mathbb{R}^\times$, the four strata are the four components of the product of two two-component groups, giving the component group $(\mathbb{Z}/2)^2$. A disjoint union of contractible spaces has vanishing homotopy in positive degrees.
+**Proof.** The two lines $q=\pm q'$ divide $\mathbb{R}^2$ into the four open sectors above, determined by the signs of $Q_+=q+q'$ and $Q_-=q-q'$; each sector is a convex open cone, hence homeomorphic to $\mathbb{R}^2$ and contractible. Under the idempotent coordinates ${\mathbb{C}_{\mathrm{spl}}}^\times\cong\mathbb{R}^\times\times\mathbb{R}^\times$, the four strata are the four components of the product of two two-component groups, giving the component group $(\mathbb{Z}/2)^2$. A disjoint union of contractible spaces has vanishing homotopy in positive degrees.
 
 **Remark.** This is the sharpest topological contrast with the complex field: $\mathbb{C}^\times$ is connected, with $\pi_1(\mathbb{C}^\times)\cong\mathbb{Z}$, while ${\mathbb{C}_{\mathrm{spl}}}^\times$ has four components and all its positive homotopy groups vanish. The four components are the analogue of the four components of the same algebra over $\mathbb{R}$ seen in *Split-Complex Exponential and Lie Group Structure*, and the identity component $({\mathbb{C}_{\mathrm{spl}}}^\times)_0$ is the image of the exponential.
 
@@ -157,7 +157,7 @@ The polar parametrisation of an invertible element, $Q=\rho u$ with modulus $\rh
 
 ## Summary
 
-The split-complex algebra is $\mathbb{R}^2$, hence contractible, path-connected and simply connected; its product and inversion are continuous, so it is a topological algebra and ${\mathbb{C}_{\mathrm{spl}}}^\times$ is a topological group. The Euclidean unit circle $S^1_E$ is a compact $1$-manifold but is not contained in the invertibles: it meets the null cone in four points, so $S^1_E\not\subseteq{\mathbb{C}_{\mathrm{spl}}}^\times$. The null cone $\mathcal{N}=\{\langle Q\rangle_{*}=0\}$ is the union of the two null lines $q=\pm q'$, a closed real algebraic cone of real dimension $1$, a real $1$-manifold off the apex and singular at the apex, contractible, and with empty interior. Its link is the four-point set $\{\pm\sqrt2\,\Pi_+,\pm\sqrt2\,\Pi_-\}$, and its projectivisation is the two null directions.
+The split-complex algebra is $\mathbb{R}^2$, hence contractible, path-connected and simply connected; its product and inversion are continuous, so it is a topological algebra and ${\mathbb{C}_{\mathrm{spl}}}^\times$ is a topological group. The Euclidean unit circle $S^1_E$ is a compact $1$-manifold but is not contained in the invertibles: it meets the null cone in four points, so $S^1_E\not\subseteq{\mathbb{C}_{\mathrm{spl}}}^\times$. The null cone $\mathcal{N}=\{\langle Q\rangle_{*}=0\}$ is the union of the two null lines $q=\pm q'$, a closed real algebraic cone of real dimension $1$, a real $1$-manifold off the apex and singular at the apex, contractible, and with empty interior. Its link is the four-point set $\{\pm\sqrt2\,\Pi_{\mathrm{id},++},\pm\sqrt2\,\Pi_{\mathrm{id},--}\}$, and its projectivisation is the two null directions.
 
 The group of invertibles ${\mathbb{C}_{\mathrm{spl}}}^\times=\mathbb{C}_{\mathrm{spl}}\setminus\mathcal{N}\cong(\mathbb{R}^\times)^2$ has four contractible components, the four open sectors cut out by the null lines, so $\pi_0\cong(\mathbb{Z}/2)^2$ and $\pi_n=0$ for $n\geq1$; the complement of the null cone deformation retracts onto the unit-modulus set ${\mathbb{C}_{\mathrm{spl}}}^{(\pm1)}$, four hyperbola branches each homeomorphic to $\mathbb{R}$, so ${\mathbb{C}_{\mathrm{spl}}}^\times$ has the homotopy type of four points. The null cone is the frontier of the four components of ${\mathbb{C}_{\mathrm{spl}}}^\times$: every neighbourhood of a point of $\mathcal{N}$ meets exactly two of them. The null cone is a pair of lines, its link is four points, and the group of invertibles has four contractible components.
 
@@ -177,7 +177,7 @@ The group of invertibles ${\mathbb{C}_{\mathrm{spl}}}^\times=\mathbb{C}_{\mathrm
 | $\Sigma_+=\{q'>\lvert q\rvert\}$, $\Sigma_-=\{q'<-\lvert q\rvert\}$ | The two components of negative norm |
 | $\rho(Q)=\sqrt{\lvert \langle Q\rangle_{*}\rvert}$ | Modulus |
 | ${\mathbb{C}_{\mathrm{spl}}}^{(\pm1)}=\{\lvert \langle Q\rangle_{*}\rvert=1\}$ | Unit-modulus set; four hyperbola branches, the deformation retract |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | Idempotents, spanning the null lines |
+| $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | Idempotents, spanning the null lines |
 
 ## Further Reading
 

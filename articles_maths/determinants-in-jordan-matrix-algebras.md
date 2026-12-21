@@ -107,7 +107,7 @@ $$
 in which $(x_1,x_2,x_3,x_4)$ are the complex coordinates of $\tilde Q$ in the basis $1,\vec e_x,\vec e_y,\vec e_z$, so that $\vec e_x,\vec e_y,\vec e_z$ go to $i\sigma_3,i\sigma_2,i\sigma_1$, the quaternion units are the pure imaginary Pauli matrices and the scalar $i$ is the central imaginary unit. Three properties of this chart are used repeatedly.
 
 1. It is multiplicative: the image of a product is the product of the images.
-2. The determinant of the $2\times 2$ image of $\tilde Q$ is the complex norm, $\det\iota(\tilde Q) = \tilde Q\tilde Q^{\natural} = \sum_\mu Q_\mu^2$. This is the biquaternion norm of *Regularity and Non-Regularity in the Biquaternion Algebra* read as a determinant.
+2. The determinant of the $2\times 2$ image of $\tilde Q$ is the complex norm, $\det\iota(\tilde Q) = \tilde Q\tilde Q^{\natural} = \sum_\mu Q_\mu^2$. This is the biquaternion norm of *Introduction to the Four Strata of Regularity and Radiality* read as a determinant.
 3. The two involutions correspond to the two matrix operations that respect the chart: the image of $^{\natural}$ is the **adjugate**, $\iota(\tilde Q^{\natural}) = \operatorname{adj}\iota(\tilde Q)$, and the image of $^{*}$ is the **conjugate transpose**, $\iota(\tilde Q^{*}) = \iota(\tilde Q)^{\dagger}$.
 
 ### Hermitian matrices of biquaternions
@@ -212,7 +212,7 @@ b^{\natural} & c^{\natural} & \gamma
 \qquad \alpha,\beta,\gamma\in\mathbb{C},\; a,b,c\in\mathbb{O}_{\mathbb{C}},
 $$
 
-so that $\dim_{\mathbb{C}}C_6 = 3 + 3\cdot 8 = 27$. The element $x$ is self-adjoint, $x^{*} = x$, exactly when $\alpha,\beta,\gamma$ are real and $a,b,c$ are in $\mathbb{O}$; the self-adjoint part is the real Albert algebra $H_3(\mathbb{O})$ of *Special and Exceptional Jordan Algebras*, of real dimension $27$. The algebra $C_6$ is unital, its unit is the unit matrix, and it is of rank three, the unit being the sum of three mutually orthogonal minimal projections. Frames behave as the rank suggests: if $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2},\tilde\Pi_{\mathrm{id},3}$ and $\tilde\Pi_{\mathrm{id}}'{}_1,\tilde\Pi_{\mathrm{id}}'{}_2,\tilde\Pi_{\mathrm{id}}'{}_3$ are two triples of mutually orthogonal minimal tripotents, then the sums $\tilde\Pi_{\mathrm{id},1+}\tilde\Pi_{\mathrm{id},2+}\tilde\Pi_{\mathrm{id},3}$ and $\tilde\Pi_{\mathrm{id}}'{}_1+\tilde\Pi_{\mathrm{id}}'{}_2+\tilde\Pi_{\mathrm{id}}'{}_3$ are unitary and there is a triple automorphism $T$ of $C_6$ with $T(\tilde\Pi_{\mathrm{id},j}) = \tilde\Pi_{\mathrm{id}}'{}_j$, a Jordan \*-automorphism when all six are projections. Any triple of mutually orthogonal minimal tripotents is therefore a frame, and any two frames are exchanged by an automorphism.
+so that $\dim_{\mathbb{C}}C_6 = 3 + 3\cdot 8 = 27$. The element $x$ is self-adjoint, $x^{*} = x$, exactly when $\alpha,\beta,\gamma$ are real and $a,b,c$ are in $\mathbb{O}$; the self-adjoint part is the real Albert algebra $H_3(\mathbb{O})$ of *Special and Exceptional Jordan Algebras*, of real dimension $27$. The algebra $C_6$ is unital, its unit is the unit matrix, and it is of rank three, the unit being the sum of three mutually orthogonal minimal projections. Frames behave as the rank suggests: if $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--},\tilde\Pi_{\mathrm{id},3}$ and $\tilde Q_{\mathrm{id}}'{}_1,\tilde Q_{\mathrm{id}}'{}_2,\tilde Q_{\mathrm{id}}'{}_3$ are two triples of mutually orthogonal minimal tripotents, then the sums $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}+\tilde\Pi_{\mathrm{id},3}$ and $\tilde Q_{\mathrm{id}}'{}_1+\tilde Q_{\mathrm{id}}'{}_2+\tilde Q_{\mathrm{id}}'{}_3$ are unitary and there is a triple automorphism $T$ of $C_6$ with $T(\tilde\Pi_{\mathrm{id},j}) = \tilde Q_{\mathrm{id}}'{}_j$, a Jordan \*-automorphism when all six are projections. Any triple of mutually orthogonal minimal tripotents is therefore a frame, and any two frames are exchanged by an automorphism.
 
 ### Unitaries and their spectral decomposition
 
@@ -238,7 +238,7 @@ $$
 \boxed{\;\Delta(\tilde U) = \Delta_e(\tilde U)\cdot\Delta(e)\;}.
 $$
 
-The proof turns on the reduction theorem below and on the corresponding rule for $H_n(\mathbb{B})$. Two corollaries are used later. If $\tilde U$ is self-adjoint in the JB\*-algebra with unit $e$, then $\tilde U = \tilde\Pi_{\mathrm{id},1-}\tilde\Pi_{\mathrm{id},2}$ with $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}$ orthogonal projections below $e$ and $\tilde\Pi_{\mathrm{id},1+}\tilde\Pi_{\mathrm{id},2} = e$, so its coefficients relative to $e$ are $\pm1$ and
+The proof turns on the reduction theorem below and on the corresponding rule for $H_n(\mathbb{B})$. Two corollaries are used later. If $\tilde U$ is self-adjoint in the JB\*-algebra with unit $e$, then $\tilde U = \tilde\Pi_{\mathrm{id},1-}\tilde\Pi_{\mathrm{id},--}$ with $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ orthogonal projections below $e$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--} = e$, so its coefficients relative to $e$ are $\pm1$ and
 
 $$
 \Delta(\tilde U) = \Delta(e) \quad\text{or}\quad \Delta(\tilde U) = -\Delta(e).
@@ -313,7 +313,7 @@ The determinant has so far been defined on the unitaries of $C_6$ and, separatel
 **Theorem.** Let $x\in C_6$.
 
 1. There is a unitary $\tilde Q\in C_6$ with $x = \{\tilde Q,x,\tilde Q\}$.
-2. For such a $\tilde U$ there are real numbers $\alpha_1,\alpha_2,\alpha_3$ and mutually orthogonal minimal tripotents $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2},\tilde\Pi_{\mathrm{id},3}$ with $\tilde\Pi_{\mathrm{id},j}\leq \tilde U$ and $x = \alpha_1\tilde\Pi_{\mathrm{id},1+}\alpha_2\tilde\Pi_{\mathrm{id},2+}\alpha_3\tilde\Pi_{\mathrm{id},3}$; the triple $(\alpha_1,\alpha_2,\alpha_3)$ is unique up to reordering, and for a real number $\alpha$ the sum $\sum_{\alpha_j = \alpha}\tilde\Pi_{\mathrm{id},j}$ is determined.
+2. For such a $\tilde U$ there are real numbers $\alpha_1,\alpha_2,\alpha_3$ and mutually orthogonal minimal tripotents $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--},\tilde\Pi_{\mathrm{id},3}$ with $\tilde\Pi_{\mathrm{id},j}\leq \tilde U$ and $x = \alpha_1\tilde\Pi_{\mathrm{id},++}+\alpha_2\tilde\Pi_{\mathrm{id},--}+\alpha_3\tilde\Pi_{\mathrm{id},3}$; the triple $(\alpha_1,\alpha_2,\alpha_3)$ is unique up to reordering, and for a real number $\alpha$ the sum $\sum_{\alpha_j = \alpha}\tilde\Pi_{\mathrm{id},j}$ is determined.
 3. Setting $\Delta_{\tilde Q}(x) = \alpha_1\alpha_2\alpha_3$ gives a quantity which, when $x$ is unitary, equals the determinant of the unitary case, and which, when $x$ and $\tilde Q$ lie in $H_3(\mathbb{B})$, equals the relative determinant $\Delta_{3,\tilde Q}(x)$.
 4. The product
     $$

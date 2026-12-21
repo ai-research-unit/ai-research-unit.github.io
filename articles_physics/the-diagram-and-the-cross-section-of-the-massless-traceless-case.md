@@ -86,7 +86,7 @@ $\lambda_{3}$. Their sum is the curvature of the one-loop effective potential at
 $\Xi=0$ it is
 
 $$
-\Pi_{ab}(0)=\frac{\partial^{2}V_{\mathrm{eff}}}{\partial\chi_{a}\partial\chi_{b}}\Big|_{0}
+\Sigma_{ab}(0)=\frac{\partial^{2}V_{\mathrm{eff}}}{\partial\chi_{a}\partial\chi_{b}}\Big|_{0}
 =\delta_{ab}\,\frac{\text{(coefficient)}}{16\pi^{2}}\,\Lambda^{2}+\dots
 $$
 
@@ -203,7 +203,7 @@ minimum of the effective potential, which is the next article but one.
 | --- | --- |
 | $a,b$ | adjoint indices of the fifteen |
 | $\tau$ | the canonical trace field |
-| $\Pi_{ab}$ | the fifteen's self-energy |
+| $\Sigma_{ab}$ | the fifteen's self-energy |
 
 ## Further Reading
 

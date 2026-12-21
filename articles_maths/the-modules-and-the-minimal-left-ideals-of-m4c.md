@@ -251,10 +251,10 @@ $$
 
 with the basis $E_{i1}\leftrightarrow e_i$. The weights of $J_3$ are $\tfrac32,\tfrac12,-\tfrac12,-\tfrac32$, and the ladder coefficients are $\sqrt3,2,\sqrt3$. The Peirce carrier $C(P)$ is the dual row, on which the transposed action has the opposite weights. The **module as the carrier of the principal $\mathfrak{sl}_2$** is the column; the **Peirce carrier** is the dual row. The two are the same four-dimensional space up to the trace pairing, but the module structures are dual.
 
-**The general rank.** For a rank-one idempotent $P$, the carrier $C(P)$ has dimension $1+3=4$. For a rank-two idempotent $\Pi=P_+$, the analogous carrier is
+**The general rank.** For a rank-one idempotent $P$, the carrier $C(P)$ has dimension $1+3=4$. For a rank-two idempotent $E=P_+$, the analogous carrier is
 
 $$
-C(\Pi)=\Pi M\Pi\oplus\Pi M Q,
+C(E)=EME\oplus EMF,
 $$
 
 of dimension $4+4=8$. It is the top block-row $\mathcal{A}\oplus\mathcal{B}$, and its dual under the trace pairing is the left block-column $\mathcal{A}\oplus\mathcal{C}$, of dimension $4+4=8$. The rank-one carrier is the column-row pair of the principal $\mathfrak{sl}_2$; the rank-two carrier is the pair of block-row and block-column of the graded split.

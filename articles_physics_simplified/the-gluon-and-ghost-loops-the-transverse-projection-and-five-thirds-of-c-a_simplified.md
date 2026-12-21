@@ -22,13 +22,13 @@ Three-gluon vertex $-gf_{abc}[\dots]$; seagull $-ig^{2}[\dots]$; ghost-gluon ver
 ### 3. The ghost, computed
 
 $$
-i\Pi_{\imath\jmath,ab}=-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\imath}(k+q)_{\jmath}}{k^{2}(k+q)^{2}}
+i\Sigma_{\imath\jmath,ab}=-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\imath}(k+q)_{\jmath}}{k^{2}(k+q)^{2}}
 \quad\Longrightarrow\quad
 k_{\imath}(k+q)_{\jmath}\to\frac{2}{d}\ell^{2}\delta_{\imath\jmath}-2x(1-x)q_{\imath}q_{\jmath},
 $$
 
 $$
-\Pi\Big|_{\text{pole}}=-\frac{2}{3d}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}\;\xrightarrow{d=4}\;-\frac16C_A .
+\Sigma\Big|_{\text{pole}}=-\frac{2}{3d}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}\;\xrightarrow{d=4}\;-\frac16C_A .
 $$
 
 Half a complex adjoint scalar (which gives $+\frac13C_A$) with the sign of its statistics reversed: the numerator has one momentum per vertex instead of two, hence $\frac2d$ instead of $\frac4d$.

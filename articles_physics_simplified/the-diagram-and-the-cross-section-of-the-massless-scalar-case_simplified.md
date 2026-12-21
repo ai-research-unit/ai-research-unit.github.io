@@ -37,7 +37,7 @@ the divergences add with multiplicity sixteen. Only infrared-safe observables ha
 ### 4. The self-energy
 
 $$
-\Pi_{ab}(0)=\delta_{ab}\Bigl(\frac{\digamma_2}{16\pi^{2}}\Lambda^{2}+\digamma_0\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr).
+\Sigma_{ab}(0)=\delta_{ab}\Bigl(\frac{\digamma_2}{16\pi^{2}}\Lambda^{2}+\digamma_0\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr).
 $$
 
 $\digamma_2\propto\operatorname{STr}M^{2}=0$ in a gauge-invariant scheme, so the quadratic divergence is *absent*, not

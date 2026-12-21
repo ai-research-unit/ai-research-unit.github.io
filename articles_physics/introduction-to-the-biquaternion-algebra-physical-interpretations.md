@@ -177,7 +177,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### Algebra with the N Norm
 
-- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html)
+- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html)
 - [The Regular stratum](../articles_maths/the-regular-stratum.html)
 - [The Non-Regular stratum](../articles_maths/the-non-regular-stratum.html)
 - [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html)
@@ -387,7 +387,7 @@ The older articles are not maintained. A factual correction is made to an entry.
 | $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}$ | the N norm, the form whose vanishing is non-invertibility |
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | the material and the informational sectors, the anti-Hermitian and the Hermitian halves |
 | $\tilde{Ϛ}_{\Psi}$ | the state element, Hermitian and normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (trace one in the $2\times2$ image) |
-| $\tilde\Pi_{\mathrm{id}}$ | an idempotent; a rank-one Hermitian idempotent is a pure state |
+| $\tilde Q_{\mathrm{id}}$ | an idempotent; a rank-one Hermitian idempotent is a pure state |
 | $\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}$ | the two-sided operator, the change of frame on the unit-norm slice |
 | $W$ | a carrier: a nonzero real subspace, invariant and irreducible under one of the algebra's own actions |
 | $\mathrm{cl}(W)$ | the closure of the carrier, the real space a field takes values in |

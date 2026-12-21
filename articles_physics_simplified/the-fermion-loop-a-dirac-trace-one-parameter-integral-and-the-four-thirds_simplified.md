@@ -10,7 +10,7 @@
 ### 1. The amplitude and its three signs
 
 $$
-i\Pi_{\imath\jmath,ab}=-g^{2}T_R\delta_{ab}\int d^{d}k\,\frac{\operatorname{tr}\left[\mathbf{g}_{\imath}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}_{\jmath}\mathbf{g}_{\beta}k_{\beta}\right]}{k^{2}(k+q)^{2}},
+i\Sigma_{\imath\jmath,ab}=-g^{2}T_R\delta_{ab}\int d^{d}k\,\frac{\operatorname{tr}\left[\mathbf{g}_{\imath}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}_{\jmath}\mathbf{g}_{\beta}k_{\beta}\right]}{k^{2}(k+q)^{2}},
 $$
 
 from $(ig)^{2}=-g^{2}$ at the vertices, $(i)^{2}=-1$ from the propagators, and $-1$ from the closed loop.
@@ -44,7 +44,7 @@ $$
 ### 5. The result
 
 $$
-\Pi\Big|_{\text{pole}}=-\frac{2}{3}\,\frac{3d-4}{d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\Sigma\Big|_{\text{pole}}=-\frac{2}{3}\,\frac{3d-4}{d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \;\xrightarrow{d=4}\;-\frac43\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}.
 $$
 

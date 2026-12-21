@@ -8,9 +8,9 @@ $$
 $$
 the set of elements the multiplication by $\breve Q_{1}$ kills. The result is a **dichotomy**: the annihilator of an **invertible** is $\{0\}$, and the annihilator of a **zero divisor** is a whole idempotent line,
 $$
-\operatorname{Ann}(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+})=\mathbb{C}\Pi_{\mathrm{id},-},\qquad \operatorname{Ann}(Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})=\mathbb{C}\Pi_{\mathrm{id},+}\qquad(Q_{\mathrm{id},+},Q_{\mathrm{id},-}\neq0),
+\operatorname{Ann}(Q_+\Pi_{\mathrm{id},++})=\mathbb{C}\Pi_{\mathrm{id},--},\qquad \operatorname{Ann}(Q_-\Pi_{\mathrm{id},--})=\mathbb{C}\Pi_{\mathrm{id},++}\qquad(Q_+,Q_-\neq0),
 $$
-the **other** line, of real dimension two. The annihilator of $0$ is the whole algebra. Because the algebra is commutative, the left and the right annihilators coincide, and the annihilator of an element is a two-sided ideal; the two maximal ideals $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ are the annihilators of each other.
+the **other** line, of real dimension two. The annihilator of $0$ is the whole algebra. Because the algebra is commutative, the left and the right annihilators coincide, and the annihilator of an element is a two-sided ideal; the two maximal ideals $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$ are the annihilators of each other.
 
 The article also reads the **two-sided annihilator of the structure**, the set of elements that annihilate the algebra, and records that it is $\{0\}$ because the algebra is unital. The two results are different: the annihilators of the elements are the two lines, and the annihilator of the algebra is trivial.
 
@@ -44,16 +44,16 @@ is the **annihilator** of $\breve Q_{1}$. Since the multiplication is commutativ
 
 **The annihilator of a nonzero element of one idempotent line is the other idempotent line, a complex line of real dimension two.**
 
-**Theorem (the annihilator of a line).** For $Q_{\mathrm{id},+},Q_{\mathrm{id},-}\in\mathbb{C}^{\times}$,
+**Theorem (the annihilator of a line).** For $Q_+,Q_-\in\mathbb{C}^{\times}$,
 $$
-\boxed{\; \operatorname{Ann}(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+})=\mathbb{C}\Pi_{\mathrm{id},-},\qquad \operatorname{Ann}(Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})=\mathbb{C}\Pi_{\mathrm{id},+} \;}.
+\boxed{\; \operatorname{Ann}(Q_+\Pi_{\mathrm{id},++})=\mathbb{C}\Pi_{\mathrm{id},--},\qquad \operatorname{Ann}(Q_-\Pi_{\mathrm{id},--})=\mathbb{C}\Pi_{\mathrm{id},++} \;}.
 $$
 
-*Proof.* Write $\breve Q_{2}=Q_{2\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2\mathrm{vect}}$ and read it in the idempotent coordinates $\breve Q_{2}=Q_{2\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{2\mathrm{id},-}\Pi_{\mathrm{id},-}$, with $Q_{2\mathrm{id},+}=Q_{2\mathrm{sc}}+Q_{2\mathrm{vect}}$ and $Q_{2\mathrm{id},-}=Q_{2\mathrm{sc}}-Q_{2\mathrm{vect}}$. Then $(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+})\breve Q_{2}=Q_{\mathrm{id},+}Q_{2\mathrm{id},+}\Pi_{\mathrm{id},+}$, because $\Pi_{\mathrm{id},+}^{2}=\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ (*Zero Divisors of the Algebra of the Reduced Biquaternions*), and this is zero iff $Q_{2\mathrm{id},+}=0$, since $Q_{\mathrm{id},+}\neq0$ and a complex number has no zero divisors. The condition $Q_{2\mathrm{id},+}=0$ is $\breve Q_{2}=Q_{2\mathrm{sc}}-Q_{2\mathrm{sc}}i\vec u_{\mathrm r}=Q_{2\mathrm{sc}}(1-i\vec u_{\mathrm r})=Q_{2\mathrm{id},-}\Pi_{\mathrm{id},-}$ with $Q_{2\mathrm{id},-}=2Q_{2\mathrm{sc}}\in\mathbb{C}$, that is $\breve Q_{2}\in\mathbb{C}\Pi_{\mathrm{id},-}$. The same computation on the other line.
+*Proof.* Write $\breve Q_2 = Q_{2t} + Q_{2r}\vec u_{\mathrm r}$ and read it in the idempotent coordinates $\breve Q_{2}=Q_{2+}\Pi_{\mathrm{id},++}+Q_{2-}\Pi_{\mathrm{id},--}$, with $Q_{2+} = Q_{2t} - iQ_{2r}$ and $Q_{2-} = Q_{2t} + iQ_{2r}$. Then $(Q_+\Pi_{\mathrm{id},++})\breve Q_{2}=Q_+Q_{2+}\Pi_{\mathrm{id},++}$, because $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ (*Zero Divisors of the Algebra of the Reduced Biquaternions*), and this is zero iff $Q_{2+}=0$, since $Q_+\neq0$ and a complex number has no zero divisors. The condition $Q_{2+}=0$ is $\breve Q_2 = Q_{2t} - iQ_{2t}\vec u_{\mathrm r} = Q_{2t}(1 - i\vec u_{\mathrm r}) = Q_{2-}\Pi_{\mathrm{id},--}$ with $Q_{2-} = 2Q_{2t} \in \mathbb{C}$, that is $\breve Q_{2}\in\mathbb{C}\Pi_{\mathrm{id},--}$. The same computation on the other line.
 
 **Corollary (the two lines annihilate each other).** The two maximal ideals are the annihilators of each other,
 $$
-\boxed{\; \operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},+})=\mathbb{C}\Pi_{\mathrm{id},-},\qquad \operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},-})=\mathbb{C}\Pi_{\mathrm{id},+} \;},
+\boxed{\; \operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},++})=\mathbb{C}\Pi_{\mathrm{id},--},\qquad \operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},--})=\mathbb{C}\Pi_{\mathrm{id},++} \;},
 $$
 and each is a complex line of real dimension two.
 
@@ -65,7 +65,7 @@ and each is a complex line of real dimension two.
 
 **Theorem.** $\operatorname{Ann}(0)=\mathbb{B}_{\mathrm{red}}$, and $\operatorname{Ann}(\mathcal{N}\cup\{0\})=\{0\}$, where $\mathcal{N}$ is the null cone.
 
-*Proof.* $0\cdot \breve Q_{2}=0$ for every $\breve Q_{2}$, so the annihilator of $0$ is the whole algebra. If $\breve Q_{2}$ annihilates every zero divisor, then in particular $\breve Q_{2}\Pi_{\mathrm{id},+}=0$ and $\breve Q_{2}\Pi_{\mathrm{id},-}=0$; expanding $\breve Q_{2}=Q_{2\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{2\mathrm{id},-}\Pi_{\mathrm{id},-}$ gives $Q_{2\mathrm{id},+}=Q_{2\mathrm{id},-}=0$, so $\breve Q_{2}=0$.
+*Proof.* $0\cdot \breve Q_{2}=0$ for every $\breve Q_{2}$, so the annihilator of $0$ is the whole algebra. If $\breve Q_{2}$ annihilates every zero divisor, then in particular $\breve Q_{2}\Pi_{\mathrm{id},++}=0$ and $\breve Q_{2}\Pi_{\mathrm{id},--}=0$; expanding $\breve Q_{2}=Q_{2+}\Pi_{\mathrm{id},++}+Q_{2-}\Pi_{\mathrm{id},--}$ gives $Q_{2+}=Q_{2-}=0$, so $\breve Q_{2}=0$.
 
 ## The Two-Sided Annihilator of the Structure
 
@@ -80,7 +80,7 @@ $$
 
 *Proof.* Take $\breve Q_{1}=1$, the unit: $1\cdot \breve Q_{2}=\breve Q_{2}$, so $\breve Q_{2}$ in the annihilator satisfies $\breve Q_{2}=0$. Conversely $0$ is annihilated by everything. The triviality is exactly the existence of a two-sided unit (*Introduction to the Algebra of the Reduced Biquaternions*), and it is the reason the interesting annihilators of this article are the per-element ones and not the structure's.
 
-**Remark (the two readings of the words).** The phrase *the two-sided annihilator of the structure* has been read here as the annihilator of the ring; its value is $\{0\}$. The phrase *the annihilator of the structure* can also be read as the annihilator of the set of zero divisors, and that value is also $\{0\}$; and it can be read as the set of common annihilators of the two maximal ideals, which is $\mathbb{C}\Pi_{\mathrm{id},+}\cap\mathbb{C}\Pi_{\mathrm{id},-}=\{0\}$ as well. All three readings agree, and the single nonzero fact of the section is that the annihilators of the elements are the two lines while the annihilators of the structures are trivial.
+**Remark (the two readings of the words).** The phrase *the two-sided annihilator of the structure* has been read here as the annihilator of the ring; its value is $\{0\}$. The phrase *the annihilator of the structure* can also be read as the annihilator of the set of zero divisors, and that value is also $\{0\}$; and it can be read as the set of common annihilators of the two maximal ideals, which is $\mathbb{C}\Pi_{\mathrm{id},++}\cap\mathbb{C}\Pi_{\mathrm{id},--}=\{0\}$ as well. All three readings agree, and the single nonzero fact of the section is that the annihilators of the elements are the two lines while the annihilators of the structures are trivial.
 
 ## The Lattice of Annihilators
 
@@ -89,42 +89,42 @@ $$
 | element $\breve Q$ | $\operatorname{Ann}(\breve Q)$ | real dimension of $\operatorname{Ann}(\breve Q)$ |
 |---|---|---|
 | unit, $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$ | $\{0\}$ | $0$ |
-| $Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}$, $Q_{\mathrm{id},+}\neq0$ | $\mathbb{C}\Pi_{\mathrm{id},-}$ | $2$ |
-| $Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$, $Q_{\mathrm{id},-}\neq0$ | $\mathbb{C}\Pi_{\mathrm{id},+}$ | $2$ |
+| $Q_+\Pi_{\mathrm{id},++}$, $Q_+\neq0$ | $\mathbb{C}\Pi_{\mathrm{id},--}$ | $2$ |
+| $Q_-\Pi_{\mathrm{id},--}$, $Q_-\neq0$ | $\mathbb{C}\Pi_{\mathrm{id},++}$ | $2$ |
 | $0$ | $\mathbb{B}_{\mathrm{red}}$ | $4$ |
 
-**Theorem (the four ideals).** The set $\{\operatorname{Ann}(\breve Q):\breve Q\in\mathbb{B}_{\mathrm{red}}\}$ is $\{0,\mathbb{C}\Pi_{\mathrm{id},+},\mathbb{C}\Pi_{\mathrm{id},-},\mathbb{B}_{\mathrm{red}}\}$, which is the set of all ideals of the algebra, and it is **ordered by inclusion** as the two chains $\{0\}\subset\mathbb{C}\Pi_{\mathrm{id},+}\subset\mathbb{B}_{\mathrm{red}}$ and $\{0\}\subset\mathbb{C}\Pi_{\mathrm{id},-}\subset\mathbb{B}_{\mathrm{red}}$, which share their two ends.
+**Theorem (the four ideals).** The set $\{\operatorname{Ann}(\breve Q):\breve Q\in\mathbb{B}_{\mathrm{red}}\}$ is $\{0,\mathbb{C}\Pi_{\mathrm{id},++},\mathbb{C}\Pi_{\mathrm{id},--},\mathbb{B}_{\mathrm{red}}\}$, which is the set of all ideals of the algebra, and it is **ordered by inclusion** as the two chains $\{0\}\subset\mathbb{C}\Pi_{\mathrm{id},++}\subset\mathbb{B}_{\mathrm{red}}$ and $\{0\}\subset\mathbb{C}\Pi_{\mathrm{id},--}\subset\mathbb{B}_{\mathrm{red}}$, which share their two ends.
 
 *Proof.* The table is read from the three theorems above. The ideals of the algebra are the four displayed (*Zero Divisors of the Algebra of the Reduced Biquaternions*, §*The Maximal Ideals*). The two lines are incomparable and both contain $\{0\}$ and are contained in $\mathbb{B}_{\mathrm{red}}$.
 
-**Corollary (the annihilator of the annihilator).** $\operatorname{Ann}(\operatorname{Ann}(\breve Q))=\breve Q$ in the sense of ideals: the double annihilator of an invertible element is $\mathbb{B}_{\mathrm{red}}$, that of $Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}$ is $\mathbb{C}\Pi_{\mathrm{id},+}$, that of $Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ is $\mathbb{C}\Pi_{\mathrm{id},-}$, and that of $0$ is $\{0\}$.
+**Corollary (the annihilator of the annihilator).** $\operatorname{Ann}(\operatorname{Ann}(\breve Q))=\breve Q$ in the sense of ideals: the double annihilator of an invertible element is $\mathbb{B}_{\mathrm{red}}$, that of $Q_+\Pi_{\mathrm{id},++}$ is $\mathbb{C}\Pi_{\mathrm{id},++}$, that of $Q_-\Pi_{\mathrm{id},--}$ is $\mathbb{C}\Pi_{\mathrm{id},--}$, and that of $0$ is $\{0\}$.
 
-*Proof.* $\operatorname{Ann}(\mathbb{B}_{\mathrm{red}})=\{0\}$ and $\operatorname{Ann}(\{0\})=\mathbb{B}_{\mathrm{red}}$ by the definition; and $\operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},-})=\mathbb{C}\Pi_{\mathrm{id},+}$ and $\operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},+})=\mathbb{C}\Pi_{\mathrm{id},-}$ are the corollary above. Reading the table twice reproduces the two lines.
+*Proof.* $\operatorname{Ann}(\mathbb{B}_{\mathrm{red}})=\{0\}$ and $\operatorname{Ann}(\{0\})=\mathbb{B}_{\mathrm{red}}$ by the definition; and $\operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},--})=\mathbb{C}\Pi_{\mathrm{id},++}$ and $\operatorname{Ann}(\mathbb{C}\Pi_{\mathrm{id},++})=\mathbb{C}\Pi_{\mathrm{id},--}$ are the corollary above. Reading the table twice reproduces the two lines.
 
 ## Summary
 
 The annihilator of an element is $\operatorname{Ann}(\breve Q_{1})=\{\breve Q_{2}:\breve Q_{1}\breve Q_{2}=0\}$; the multiplication is commutative, so the left and the right annihilators coincide and the annihilator of an element is a two-sided ideal. The annihilator of a **unit** is $\{0\}$; the annihilator of a nonzero element of one **idempotent line** is the **other** line,
 $$
-\operatorname{Ann}(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+})=\mathbb{C}\Pi_{\mathrm{id},-},\qquad \operatorname{Ann}(Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})=\mathbb{C}\Pi_{\mathrm{id},+}\qquad(Q_{\mathrm{id},+},Q_{\mathrm{id},-}\neq0),
+\operatorname{Ann}(Q_+\Pi_{\mathrm{id},++})=\mathbb{C}\Pi_{\mathrm{id},--},\qquad \operatorname{Ann}(Q_-\Pi_{\mathrm{id},--})=\mathbb{C}\Pi_{\mathrm{id},++}\qquad(Q_+,Q_-\neq0),
 $$
-a complex line of real dimension two; the annihilator of $0$ is the whole algebra; and the annihilator of the set of all zero divisors is $\{0\}$. The two maximal ideals $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ are the annihilators of each other.
+a complex line of real dimension two; the annihilator of $0$ is the whole algebra; and the annihilator of the set of all zero divisors is $\{0\}$. The two maximal ideals $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$ are the annihilators of each other.
 
 The **two-sided annihilator of the structure** is trivial,
 $$
 \operatorname{Ann}(\mathbb{B}_{\mathrm{red}})=\{\breve Q_{2}:\breve Q_{1}\breve Q_{2}=0\ \text{for all }\breve Q_{1}\}=\{0\},
 $$
-because the algebra is unital; and the three readings of the phrase — the annihilator of the ring, the annihilator of the set of zero divisors and the common annihilator of the maximal ideals — all give $\{0\}$. The set of annihilators of the elements is the set of the four ideals of the algebra, $\{0,\mathbb{C}\Pi_{\mathrm{id},+},\mathbb{C}\Pi_{\mathrm{id},-},\mathbb{B}_{\mathrm{red}}\}$, ordered by inclusion with the two lines incomparable; and the double annihilator returns the line, the algebra or the zero ideal according to the table.
+because the algebra is unital; and the three readings of the phrase — the annihilator of the ring, the annihilator of the set of zero divisors and the common annihilator of the maximal ideals — all give $\{0\}$. The set of annihilators of the elements is the set of the four ideals of the algebra, $\{0,\mathbb{C}\Pi_{\mathrm{id},++},\mathbb{C}\Pi_{\mathrm{id},--},\mathbb{B}_{\mathrm{red}}\}$, ordered by inclusion with the two lines incomparable; and the double annihilator returns the line, the algebra or the zero ideal according to the table.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\operatorname{Ann}(\breve Q_{1})=\{\breve Q_{2}:\breve Q_{1}\breve Q_{2}=0\}$ | the annihilator of an element, the left and the right coinciding |
-| $\operatorname{Ann}(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+})=\mathbb{C}\Pi_{\mathrm{id},-}$ | the annihilator of a nonzero element of the first line |
-| $\operatorname{Ann}(Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})=\mathbb{C}\Pi_{\mathrm{id},+}$ | the annihilator of a nonzero element of the second line |
+| $\operatorname{Ann}(Q_+\Pi_{\mathrm{id},++})=\mathbb{C}\Pi_{\mathrm{id},--}$ | the annihilator of a nonzero element of the first line |
+| $\operatorname{Ann}(Q_-\Pi_{\mathrm{id},--})=\mathbb{C}\Pi_{\mathrm{id},++}$ | the annihilator of a nonzero element of the second line |
 | $\operatorname{Ann}(0)=\mathbb{B}_{\mathrm{red}}$ | the annihilator of zero |
 | $\operatorname{Ann}(\mathbb{B}_{\mathrm{red}})=\{0\}$ | the two-sided annihilator of the structure |
-| $\{0,\mathbb{C}\Pi_{\mathrm{id},+},\mathbb{C}\Pi_{\mathrm{id},-},\mathbb{B}_{\mathrm{red}}\}$ | the four ideals, the values of the annihilator |
+| $\{0,\mathbb{C}\Pi_{\mathrm{id},++},\mathbb{C}\Pi_{\mathrm{id},--},\mathbb{B}_{\mathrm{red}}\}$ | the four ideals, the values of the annihilator |
 
 ## Further Reading
 

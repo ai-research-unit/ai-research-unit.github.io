@@ -27,10 +27,10 @@ a polynomial map of $\mathbb{R}^2$ into itself, of degree two in each coordinate
 In the idempotent coordinates the map is a squaring in each coordinate separately:
 
 $$
-\sigma(Q)_{\mathrm{id},+}=Q_{\mathrm{id},+}^2, \qquad \sigma(Q)_{\mathrm{id},-}=Q_{\mathrm{id},-}^2 ,
+\sigma(Q)_{++}=Q_+^2, \qquad \sigma(Q)_{--}=Q_-^2 ,
 $$
 
-since $Q^2=(Q_{\mathrm{id},+}\Pi_++Q_{\mathrm{id},-}\Pi_-)^2=Q_{\mathrm{id},+}^2\Pi_++Q_{\mathrm{id},-}^2\Pi_-$. The whole geometry of the map is therefore the geometry of the map $t\mapsto t^2$ on the real line, read twice and transported back through the coordinates $Q_{\mathrm{id},\pm}=q\pm q'$.
+since $Q^2=(Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--})^2=Q_+^2\Pi_{\mathrm{id},++}+Q_-^2\Pi_{\mathrm{id},--}$. The whole geometry of the map is therefore the geometry of the map $t\mapsto t^2$ on the real line, read twice and transported back through the coordinates $Q_{\pm}=q\pm q'$.
 
 ## The Image
 
@@ -39,12 +39,12 @@ since $Q^2=(Q_{\mathrm{id},+}\Pi_++Q_{\mathrm{id},-}\Pi_-)^2=Q_{\mathrm{id},+}^2
 **Theorem.** The image of the square map is the forward cone
 
 $$
-\mathcal{C}_+=\{q+jq' : q\ge\lvert q'\rvert\}=\{Q : Q_{\mathrm{id},+}\ge0\ \text{and}\ Q_{\mathrm{id},-}\ge0\} .
+\mathcal{C}_+=\{q+jq' : q\ge\lvert q'\rvert\}=\{Q : Q_+\ge0\ \text{and}\ Q_-\ge0\} .
 $$
 
-**Proof.** A square has non-negative coordinates, $Q_{\mathrm{id},\pm}^2\ge0$, so the image lies in the set where both coordinates are non-negative, and that set is the forward cone, since $Q_{\mathrm{id},+}\ge0$ and $Q_{\mathrm{id},-}\ge0$ read $q\ge\lvert q'\rvert$. Conversely, if both coordinates are non-negative, the element $\Xi=\sqrt{Q_{\mathrm{id},+}}\,\Pi_++\sqrt{Q_{\mathrm{id},-}}\,\Pi_-$ is real, and $\Xi^2=Q$.
+**Proof.** A square has non-negative coordinates, $Q_{\pm}^2\ge0$, so the image lies in the set where both coordinates are non-negative, and that set is the forward cone, since $Q_+\ge0$ and $Q_-\ge0$ read $q\ge\lvert q'\rvert$. Conversely, if both coordinates are non-negative, the element $\Xi=\sqrt{Q_+}\,\Pi_{\mathrm{id},++}+\sqrt{Q_-}\,\Pi_{\mathrm{id},--}$ is real, and $\Xi^2=Q$.
 
-The image is closed under multiplication and under addition, it is convex, and it is pointed: it is a cone in the strict sense. Its two boundary rays are $\mathbb{R}_{\ge0}\Pi_+$ and $\mathbb{R}_{\ge0}\Pi_-$, and its apex is the origin.
+The image is closed under multiplication and under addition, it is convex, and it is pointed: it is a cone in the strict sense. Its two boundary rays are $\mathbb{R}_{\ge0}\Pi_{\mathrm{id},++}$ and $\mathbb{R}_{\ge0}\Pi_{\mathrm{id},--}$, and its apex is the origin.
 
 ### The Image Is the Cone and Not the Plane
 
@@ -52,11 +52,11 @@ The square map is not onto. The element $-1$ has no square root, since a square 
 
 ### The Counts of the Fibres
 
-The fibres are read off the idempotent coordinates at once, since $\Xi_\pm^2=Q_{\mathrm{id},\pm}$ has two solutions $\pm\sqrt{Q_{\mathrm{id},\pm}}$ when $Q_{\mathrm{id},\pm}>0$, the single solution $0$ when $Q_{\mathrm{id},\pm}=0$, and none when $Q_{\mathrm{id},\pm}<0$.
+The fibres are read off the idempotent coordinates at once, since $\Xi_\pm^2=Q_{\pm}$ has two solutions $\pm\sqrt{Q_{\pm}}$ when $Q_{\pm}>0$, the single solution $0$ when $Q_{\pm}=0$, and none when $Q_{\pm}<0$.
 
 | The value $Q$ | The fibre $\sigma^{-1}(Q)$ | The count |
 |---|---|---|
-| interior of the cone, $Q_{\mathrm{id},+}>0$ and $Q_{\mathrm{id},-}>0$ | the four sign choices $(\pm\sqrt{Q_{\mathrm{id},+}},\pm\sqrt{Q_{\mathrm{id},-}})$ | $4$ |
+| interior of the cone, $Q_+>0$ and $Q_->0$ | the four sign choices $(\pm\sqrt{Q_+},\pm\sqrt{Q_-})$ | $4$ |
 | boundary minus the origin, one coordinate zero | the two sign choices on the other coordinate | $2$ |
 | the origin | the origin | $1$ |
 | outside the cone, one coordinate negative | empty | $0$ |
@@ -91,7 +91,7 @@ $$
 J_\sigma(Q)=\det\bigl(2Q\cdot\bigr)=4(q^2-q'{}^2)=4N(Q) .
 $$
 
-**Proof.** The determinant of the displayed matrix is $4q^2-4q'{}^2$. It is also the product of the two eigenvalues $2Q_{\mathrm{id},+}$ and $2Q_{\mathrm{id},-}$ of the multiplication, that is $4Q_{\mathrm{id},+}Q_{\mathrm{id},-}=4N(Q)$.
+**Proof.** The determinant of the displayed matrix is $4q^2-4q'{}^2$. It is also the product of the two eigenvalues $2Q_+$ and $2Q_-$ of the multiplication, that is $4Q_+Q_-=4N(Q)$.
 
 The Jacobian is the split norm up to the factor four, so it is positive inside the double cone, negative outside it, and zero exactly on the pair of null lines.
 
@@ -100,12 +100,12 @@ The Jacobian is the split norm up to the factor four, so it is positive inside t
 **Theorem.** The critical set of the square map is the union of the two null lines,
 
 $$
-\{Q : J_\sigma(Q)=0\}=\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_- ,
+\{Q : J_\sigma(Q)=0\}=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--} ,
 $$
 
 and the map is a local diffeomorphism at every other point.
 
-**Proof.** $J_\sigma(Q)=4Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ vanishes exactly when one idempotent coordinate vanishes, which is $Q\in\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$. Off that set the differential is invertible and the inverse function theorem applies.
+**Proof.** $J_\sigma(Q)=4Q_+Q_-$ vanishes exactly when one idempotent coordinate vanishes, which is $Q\in\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$. Off that set the differential is invertible and the inverse function theorem applies.
 
 The critical set is the set of zero divisors with the origin adjoined, which is *Zero Divisors of the Split-Complex Algebra*; a multiplication is singular exactly at the elements that annihilate something, and the square map inherits its singular set from the multiplication.
 
@@ -121,7 +121,7 @@ $$
 
 the timelike and the spacelike region of the plane of the preimages.
 
-**Proof.** The first pair of roots has $N(\Xi)=\Xi_+\Xi_-=\sqrt{Q_{\mathrm{id},+}Q_{\mathrm{id},-}}>0$ and the second has the opposite sign, so the two pairs lie in the two regions, and the sign change keeps each pair in its region. Both regions are mapped onto the interior of the cone, since $N(\Xi^2)=N(\Xi)^2>0$ and every interior value has the two roots.
+**Proof.** The first pair of roots has $N(\Xi)=\Xi_+\Xi_-=\sqrt{Q_+Q_-}>0$ and the second has the opposite sign, so the two pairs lie in the two regions, and the sign change keeps each pair in its region. Both regions are mapped onto the interior of the cone, since $N(\Xi^2)=N(\Xi)^2>0$ and every interior value has the two roots.
 
 So the square map folds the two regions of the source onto one region of the target, two-to-one on each, and the folding is the identification of $\Xi$ with $-\Xi$.
 
@@ -133,7 +133,7 @@ Over the boundary of the cone minus the origin the map is two-to-one, the two pr
 
 **Theorem.** The image of the critical set is the pair of null rays, that is the boundary of the image cone.
 
-**Proof.** A null element is $\Xi=t\Pi_+$ or $\Xi=t\Pi_-$ with real $t$, and its square is $t^2\Pi_+$ or $t^2\Pi_-$, on the boundary. Conversely every boundary point $s\Pi_+$ with $s\ge0$ is the square of $\pm\sqrt{s}\,\Pi_+$.
+**Proof.** A null element is $\Xi=t\Pi_{\mathrm{id},++}$ or $\Xi=t\Pi_{\mathrm{id},--}$ with real $t$, and its square is $t^2\Pi_{\mathrm{id},++}$ or $t^2\Pi_{\mathrm{id},--}$, on the boundary. Conversely every boundary point $s\Pi_{\mathrm{id},++}$ with $s\ge0$ is the square of $\pm\sqrt{s}\,\Pi_{\mathrm{id},++}$.
 
 The **branch locus** of the map is therefore the boundary of the cone, and it is where the two sheets meet: the four branches collapse pairwise as the value crosses the boundary, from four to two, and to one at the apex. This is the geometric content of the table of fibres.
 
@@ -144,7 +144,7 @@ The **branch locus** of the map is therefore the boundary of the cone, and it is
 On the interior of the cone the map has four single-valued inverses, one for each sign choice:
 
 $$
-\Xi_{\epsilon_+\epsilon_-}=\epsilon_+\sqrt{Q_{\mathrm{id},+}}\,\Pi_++\epsilon_-\sqrt{Q_{\mathrm{id},-}}\,\Pi_- , \qquad \epsilon_\pm\in\{+1,-1\} .
+\Xi_{\epsilon_+\epsilon_-}=\epsilon_+\sqrt{Q_+}\,\Pi_{\mathrm{id},++}+\epsilon_-\sqrt{Q_-}\,\Pi_{\mathrm{id},--} , \qquad \epsilon_\pm\in\{+1,-1\} .
 $$
 
 Each is a smooth function of $Q$ on the interior, and the four exhaust the fibre. The interior of the cone is convex, hence simply connected, so the four-valued inverse has no monodromy: the branches are global, and there is no need of a cut plane as there is for the complex square root.
@@ -188,11 +188,11 @@ Over $\mathbb{C}$ the square is onto and its only critical point is the origin; 
 |---|---|
 | $\sigma(Q)=Q^2$ | The square map |
 | $\sigma(q,q')=(q^2+q'{}^2,2qq')$ | The square map on the coordinates |
-| $\sigma(Q)_\pm=Q_{\mathrm{id},\pm}^2$ | The square map in idempotent coordinates |
+| $\sigma(Q)_\pm=Q_{\pm}^2$ | The square map in idempotent coordinates |
 | $\mathcal{C}_+=\{q\ge\lvert q'\rvert\}$ | The forward cone, the image |
 | $D\sigma(Q)=2Q\cdot$ | The differential, the multiplication by $2Q$ |
 | $J_\sigma(Q)=4(q^2-q'{}^2)=4N(Q)$ | The Jacobian determinant |
-| $\mathbb{R}\Pi_+\cup\mathbb{R}\Pi_-$ | The critical set and the branch locus of the image |
+| $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | The critical set and the branch locus of the image |
 | $\Xi_{\epsilon_+\epsilon_-}$ | The four inverse branches |
 
 ## Further Reading

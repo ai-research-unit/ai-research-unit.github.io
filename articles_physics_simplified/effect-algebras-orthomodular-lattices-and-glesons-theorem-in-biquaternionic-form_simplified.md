@@ -5,17 +5,17 @@
 
 **Claim.** The effects $0\le\tilde E\le e_t$ of $\mathbb{B}_\Psi$ form an effect algebra; its projections form an orthomodular lattice; for $d\ge3$ every additive probability on the projections is the Born weight of a unique state (Gleason), while in $d=2$ it is not; the two-qubit algebra $M_4$ contains the magic square that forbids a dispersion-free value assignment.
 
-**Symbols:** $\tilde E$ effect, $0\le\tilde E\le e_t$; $\tilde\Pi$ projection, $\tilde\Pi^2=\tilde\Pi$; $\oplus$ partial sum; $\mu$ additive weight; $\tilde\rho_\Psi$ state.
+**Symbols:** $\tilde E$ effect, $0\le\tilde E\le e_t$; $\tilde Q_{\mathrm{id}}$ projection, $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$; $\oplus$ partial sum; $\mu$ additive weight; $\tilde\rho_\Psi$ state.
 
 ## The Load-Bearing Ideas
 
 ### 1. The effect algebra and the sharp effects
 
-Effects are the elements between $0$ and $e_t$; the probability of an effect is $2\mathrm{Sc}(\tilde\rho_\Psi\tilde E)$; the sharp effects are the idempotents. Their order is the cone order and the complement is $e_t-\tilde\Pi$: an orthomodular lattice.
+Effects are the elements between $0$ and $e_t$; the probability of an effect is $2\mathrm{Sc}(\tilde\rho_\Psi\tilde E)$; the sharp effects are the idempotents. Their order is the cone order and the complement is $e_t-\tilde Q_{\mathrm{id}}$: an orthomodular lattice.
 
 ### 2. Gleason for $d\ge3$ and the $d=2$ exception
 
-For $d\ge3$, every finitely additive probability on the projections is $\mu(\tilde\Pi)=2\mathrm{Sc}(\tilde\rho_\Psi\tilde\Pi)$ for a unique state. The qubit $d=2$ is the exception: the sphere's rank-one projections leave finitely additive weights not of Born form. The two-factor algebra $M_4(\mathbb{C})$ is the first case where the theorem applies.
+For $d\ge3$, every finitely additive probability on the projections is $\mu(\tilde Q_{\mathrm{id}})=2\mathrm{Sc}(\tilde\rho_\Psi\tilde Q_{\mathrm{id}})$ for a unique state. The qubit $d=2$ is the exception: the sphere's rank-one projections leave finitely additive weights not of Born form. The two-factor algebra $M_4(\mathbb{C})$ is the first case where the theorem applies.
 
 ### 3. Two distinct obstructions
 

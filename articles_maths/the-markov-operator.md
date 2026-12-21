@@ -89,9 +89,9 @@ The $L^2(\pi)$ case is the one used below: with respect to $\langle f,g\rangle_\
 
 ### The mean ergodic theorem
 
-**Theorem (mean ergodic theorem for the Markov operator).** Let $\pi$ be invariant and ergodic and let $\Pi$ be the orthogonal projection of $L^2(\pi)$ onto the constants, $\Pi f=\int_E f\,d\pi\,\mathbf 1$. Then for every $f\in L^2(\pi)$,
+**Theorem (mean ergodic theorem for the Markov operator).** Let $\pi$ be invariant and ergodic and let $\mathsf{E}$ be the orthogonal projection of $L^2(\pi)$ onto the constants, $\mathsf{E} f=\int_E f\,d\pi\,\mathbf 1$. Then for every $f\in L^2(\pi)$,
 $$
-\boxed{\;\frac1n\sum_{k=0}^{n-1}P^kf\longrightarrow \Pi f\qquad \text{in } L^2(\pi)\;},
+\boxed{\;\frac1n\sum_{k=0}^{n-1}P^kf\longrightarrow \mathsf{E} f\qquad \text{in } L^2(\pi)\;},
 $$
 and the convergence is dominated by $\|f\|_{L^2(\pi)}$.
 
@@ -141,7 +141,7 @@ so the chain mixes at the geometric rate of the spectral gap.
 
 **Example (the random walk on a finite cycle).** Let $E=\mathbb Z_n$ and $p(x,x\pm1)=\frac12$. The operator is $Pf(x)=\frac12(f(x+1)+f(x-1))$, with the characters $\exp(2\pi ikx/n)$ as eigenfunctions and eigenvalues $\cos(2\pi k/n)$; the invariant measure is uniform and the spectral gap is $1-\cos(2\pi/n)$. This is the finite model of the Laplacian on the circle, whose spectral theory is that of the heat semigroup in *The Transition Operator*, next in this category.
 
-**Example (the independent chain).** Let $p(x,\cdot)=\pi$ for a fixed probability $\pi$, independently of $x$. Then $Pf(x)=\int f\,d\pi$, the operator is the rank-one projection $\Pi$ onto the constants, $P^2=P$, and the chain is ergodic and mixes in one step; every bounded harmonic function is constant because the kernel has one-dimensional range.
+**Example (the independent chain).** Let $p(x,\cdot)=\pi$ for a fixed probability $\pi$, independently of $x$. Then $Pf(x)=\int f\,d\pi$, the operator is the rank-one projection $\mathsf{E}$ onto the constants, $P^2=P$, and the chain is ergodic and mixes in one step; every bounded harmonic function is constant because the kernel has one-dimensional range.
 
 **Example (a reducible chain).** Let $E=\{0,1\}$ with $p(0,0)=p(1,1)=1$. Then $P=\mathrm{id}$, every invariant probability is a fixed vector and the fixed space of the function action is all of $L^2$; the invariant measures form the whole interval of probabilities, the extreme points are the two point masses, and the chain is not ergodic. This is the degenerate case of the ergodicity criterion: the fixed space is as large as possible.
 
@@ -166,8 +166,8 @@ The Markov operator of a kernel $p$ acts on bounded functions by $Pf(x)=\int f\,
 | $P^{m+n}=P^mP^n$ | Chapman–Kolmogorov for the operator |
 | $\pi P=\pi$ | invariant measure |
 | $Ph=h$, $h(X_n)$ | harmonic function and its martingale |
-| $\Pi f=\int f\,d\pi$ | projection onto the constants in $L^2(\pi)$ |
-| $\frac1n\sum_{k<n}P^k\to\Pi$ | mean ergodic theorem |
+| $\mathsf{E} f=\int f\,d\pi$ | projection onto the constants in $L^2(\pi)$ |
+| $\frac1n\sum_{k<n}P^k\to\mathsf{E}$ | mean ergodic theorem |
 | $\sigma(P)$, $\gamma$ | spectrum and spectral gap |
 | $\tau_x^+$ | first return time, $\pi(x)=1/\mathbb E_x[\tau_x^+]$ |
 

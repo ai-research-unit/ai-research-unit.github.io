@@ -56,7 +56,7 @@ The path integral exists for all eight algebras and is built from Riemann sums w
 | $G_{\mathrm{cov}}=\tilde{Q}^{\natural}/\lVert\tilde Q\rVert^4$ | the fundamental solution of the biquaternion gradient |
 | $E_D$ | the fundamental solution of the split-quaternion vector operator |
 | $\mathrm{M}=\varepsilon\mathbb{R}$ | the maximal ideal of $\mathbb{C}_{\mathrm{dln}}$ |
-| $\Pi_{1,2}$ | the idempotents of $\mathbb{C}_{\mathrm{spl}}$ |
+| $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ | the idempotents of $\mathbb{C}_{\mathrm{spl}}$ |
 | $V$ | the four-dimensional subspace of $\mathbb{B}_{\mathrm{spl}}$ carrying the integral |
 | `—` | an empty entry, stated and never filled |
 
