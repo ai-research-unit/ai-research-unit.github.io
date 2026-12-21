@@ -7,7 +7,7 @@ This article defines the split-complex higher special functions: the Gamma and B
 The article stands on *Split-Complex Elementary Functions*, which owns the exponential, the logarithm, the split-complex powers and the hyperbolic functions, and which states the Idempotent Principle. The algebra, its basis and its conjugation are those of *Split-Complex Algebra*; the norm and the group of invertibles are those of *Norm and Invertibility in the General Split-Complex Algebra*; and the idempotents are those of *Square Roots of One and the Idempotents of the Split-Complex Algebra*. The spectral data are those of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*: the eigenvalues
 
 $$
-\lambda_+=q+q'=Q_+, \qquad \lambda_-=q-q'=Q_-,
+\lambda_+=q+q'=Q_{\mathrm{id},+}, \qquad \lambda_-=q-q'=Q_{\mathrm{id},-},
 $$
 
 the eigenprojections $\Pi_\pm=\tfrac12(1\pm j)$, the decomposition $Q=\lambda_+\Pi_++\lambda_-\Pi_-$, and the polynomial calculus $f(Q)=f(\lambda_+)\Pi_++f(\lambda_-)\Pi_-$ of §*Powers, Polynomial Calculus, and the Group of Invertibles*. That article owns these results, and they are used here without proof. The idempotent coordinates and the eigenvalues are the same two numbers; this article writes $\lambda_\pm$ whenever the number is read as a value at an idempotent.
@@ -346,7 +346,7 @@ The common rule is the Idempotent Principle of *Split-Complex Elementary Functio
 | $\mathbb{C}_{\mathrm{spl}}$ | Split-complex algebra |
 | $j$ | Split imaginary unit, $j^2=+1$ |
 | $Q=q+jq'$ | General split-complex number, $q=\operatorname{Re}Q$, $q'=\operatorname{Im}Q$ |
-| $\lambda_\pm=q\pm q'=Q_\pm$ | Eigenvalues, equal to the idempotent coordinates |
+| $\lambda_\pm=q\pm q'=Q_{\mathrm{id},\pm}$ | Eigenvalues, equal to the idempotent coordinates |
 | $\Pi_\pm=\tfrac12(1\pm j)$ | Eigenprojections, the standard idempotents |
 | $\Gamma(Q)=\Gamma(\lambda_+)\Pi_++\Gamma(\lambda_-)\Pi_-$ | Split-complex gamma function |
 | $B(Q_1,Q_2)$ | Split-complex beta function |

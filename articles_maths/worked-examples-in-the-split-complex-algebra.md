@@ -5,7 +5,7 @@
 
 This article works the structural facts of the split-complex algebra in explicit numbers. It is the computational companion of *Split-Complex Algebra*: the general theory is established in the earlier articles, and here it is exercised on named elements, so that a reader can see the involutions, the idempotents, the minimal ideals, the zero divisors and the hyperbolic and parabolic elements in full. The norm, the unit criterion and the polar decomposition are a form and a distance and belong to *Norm and Invertibility in the General Split-Complex Algebra* and to *Modulus–Unit Polar Decomposition of Split-Complex Numbers*; the examples below use only the algebra.
 
-Every computation below uses the conventions of the category: $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[x]/(x^2-1)$, basis $1$, $j$, $j^2 = +1$; general element $Q = q+jq'$ with $q = \operatorname{Re}Q$, $q' = \operatorname{Im}Q$; conjugate $\bar Q = q-jq'$; idempotents $\Pi_\pm = \tfrac12(1\pm j)$; idempotent coordinates $Q_\pm = q\pm q'$.
+Every computation below uses the conventions of the category: $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[x]/(x^2-1)$, basis $1$, $j$, $j^2 = +1$; general element $Q = q+jq'$ with $q = \operatorname{Re}Q$, $q' = \operatorname{Im}Q$; conjugate $\bar Q = q-jq'$; idempotents $\Pi_\pm = \tfrac12(1\pm j)$; idempotent coordinates $Q_{\mathrm{id},\pm} = q\pm q'$.
 
 ## The Two Involutions and Their Fixed Spaces
 
@@ -50,11 +50,11 @@ $$
 **Example.** Decompose $Q = 3+2j$ in the idempotent basis:
 
 $$
-Q_+ = q+q' = 5, \qquad Q_- = q-q' = 1, \qquad Q = 5\Pi_+ + 1\Pi_-
+Q_{\mathrm{id},+} = q+q' = 5, \qquad Q_{\mathrm{id},-} = q-q' = 1, \qquad Q = 5\Pi_+ + 1\Pi_-
 = 5\cdot\tfrac{1+j}{2} + 1\cdot\tfrac{1-j}{2} = 3 + 2j. \checkmark
 $$
 
-The two components $Q_\pm = Q\Pi_\pm$ are
+The two components $Q_{\mathrm{id},\pm} = Q\Pi_\pm$ are
 
 $$
 Q\Pi_+ = 5\Pi_+ = \tfrac{5}{2}(1+j), \qquad Q\Pi_- = 1\Pi_- = \tfrac{1}{2}(1-j).
@@ -66,7 +66,7 @@ $$
 \mathbb{R}\Pi_+ = \{(t,t) : t \in \mathbb{R}\}, \qquad \mathbb{R}\Pi_- = \{(t,-t) : t \in \mathbb{R}\},
 $$
 
-in the coordinates $(q,q')$; their product is zero, and $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$. The isomorphism with $\mathbb{R}\oplus\mathbb{R}$ is realised numerically by $\digamma_{\mathrm{map}}(3+2j) = (5, 1)$; the multiplication is componentwise, $\digamma_{\mathrm{map}}(QB) = (Q_+B_+, Q_-B_-)$.
+in the coordinates $(q,q')$; their product is zero, and $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$. The isomorphism with $\mathbb{R}\oplus\mathbb{R}$ is realised numerically by $\digamma_{\mathrm{map}}(3+2j) = (5, 1)$; the multiplication is componentwise, $\digamma_{\mathrm{map}}(QB) = (Q_{\mathrm{id},+}B_+, Q_{\mathrm{id},-}B_-)$.
 
 ## Explicit Zero-Divisor Pairs
 
@@ -98,12 +98,12 @@ so the whole family of examples is $\{\lambda \Pi_+\}\times\{\mu \Pi_-\}$; and t
 
 ## Worked Hyperbolic and Parabolic Elements
 
-An element of $\mathbb{C}_{\mathrm{spl}}$ is classified by the signs of its two idempotent coordinates: a **hyperbolic** element is invertible with $Q_+Q_- > 0$, the coordinates having the same sign; an **elliptic** element is invertible with $Q_+Q_- < 0$, the coordinates having opposite signs; a **parabolic** element is a non-zero element with $Q_+Q_- = 0$, that is, a zero divisor. The product $Q_+Q_-$ is the algebraic reading of the quadratic form of *Norm and Invertibility in the General Split-Complex Algebra*, and its sign is preserved under multiplication; the names are the hyperbolic, elliptic and parabolic classes of the group of invertibles.
+An element of $\mathbb{C}_{\mathrm{spl}}$ is classified by the signs of its two idempotent coordinates: a **hyperbolic** element is invertible with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} > 0$, the coordinates having the same sign; an **elliptic** element is invertible with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} < 0$, the coordinates having opposite signs; a **parabolic** element is a non-zero element with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 0$, that is, a zero divisor. The product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ is the algebraic reading of the quadratic form of *Norm and Invertibility in the General Split-Complex Algebra*, and its sign is preserved under multiplication; the names are the hyperbolic, elliptic and parabolic classes of the group of invertibles.
 
 **Hyperbolic example.** Let $Q = \tfrac54 + \tfrac34 j$. Its coordinates are
 
 $$
-Q_+ = q+q' = 2, \qquad Q_- = q-q' = \tfrac12, \qquad Q_+Q_- = 1 > 0,
+Q_{\mathrm{id},+} = q+q' = 2, \qquad Q_{\mathrm{id},-} = q-q' = \tfrac12, \qquad Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 1 > 0,
 $$
 
 so $Q$ is a hyperbolic unit, and indeed $Q = 2\Pi_+ + \tfrac12\Pi_-$. Its powers are computed in the idempotent basis, where multiplication is componentwise:
@@ -120,13 +120,13 @@ $$
 
 and indeed $Q Q = (\tfrac54)(\tfrac54) + (\tfrac34)(\tfrac34) + 2\cdot\tfrac54\cdot\tfrac34\,j = \tfrac{34}{16} + \tfrac{30}{16}j$, an ordinary multiplication in the basis $1, j$. $\checkmark$
 
-**Parabolic example.** Let $Q = 1+j = 2\Pi_+$, with coordinates $Q_+ = 2$, $Q_- = 0$, so $Q$ is parabolic (a zero divisor). Then
+**Parabolic example.** Let $Q = 1+j = 2\Pi_+$, with coordinates $Q_{\mathrm{id},+} = 2$, $Q_{\mathrm{id},-} = 0$, so $Q$ is parabolic (a zero divisor). Then
 
 $$
 Q^2 = (1+j)^2 = 1 + 2j + j^2 = 2 + 2j = 2Q, \qquad Q^n = 2^{n-1}Q \quad (n \geq 1),
 $$
 
-which is the same computation in the idempotent basis, $Q^n = 2^n\Pi_+ = 2^{n-1}Q$. So the powers of a parabolic element stay on its null line. The element has no inverse, because $Q_- = 0$; the algebraic unit criterion of *Split-Complex Algebra* fails at it. This is the exact algebraic analogue of the parabolic elements of the hyperbolic group, which lie on the null cone.
+which is the same computation in the idempotent basis, $Q^n = 2^n\Pi_+ = 2^{n-1}Q$. So the powers of a parabolic element stay on its null line. The element has no inverse, because $Q_{\mathrm{id},-} = 0$; the algebraic unit criterion of *Split-Complex Algebra* fails at it. This is the exact algebraic analogue of the parabolic elements of the hyperbolic group, which lie on the null cone.
 
 ## Summary
 
@@ -144,11 +144,11 @@ Explicit zero-divisor pairs were given, $Q_1 = 1+j = 2\Pi_+$ and $Q_2 = 2-2j = 4
 | $Q = (q-q')\Pi_+ + (q+q')\Pi_-$ | Idempotent conjugation; equal to $\bar Q$ |
 | $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}, j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | Fixed and anti-fixed spaces of the involution |
 | $\Pi_\pm = \tfrac12(1\pm j)$ | Idempotents |
-| $Q_\pm = q\pm q'$ | Idempotent coordinates, $Q = Q_+\Pi_+ + Q_-\Pi_-$ |
+| $Q_{\mathrm{id},\pm} = q\pm q'$ | Idempotent coordinates, $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$ |
 | $\mathbb{R}\Pi_+, \mathbb{R}\Pi_-$ | Minimal ideals / null lines |
-| $Q_+Q_-$ | Product of the idempotent coordinates; its sign classes the unit |
+| $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ | Product of the idempotent coordinates; its sign classes the unit |
 | ${\mathbb{C}_{\mathrm{spl}}}^\times$ | Group of invertibles, the elements with both coordinates nonzero |
-| hyperbolic, elliptic, parabolic | Unit with $Q_+Q_- > 0$, unit with $Q_+Q_- < 0$, zero divisor with $Q_+Q_- = 0$ |
+| hyperbolic, elliptic, parabolic | Unit with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} > 0$, unit with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} < 0$, zero divisor with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 0$ |
 
 ## Further Reading
 

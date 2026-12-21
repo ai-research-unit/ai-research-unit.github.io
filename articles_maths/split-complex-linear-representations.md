@@ -84,7 +84,7 @@ The two one-dimensional representations of $\mathbb{C}_{\mathrm{spl}}$ are:
 **The $+$ representation.** On $\mathbb{R}$, defined by
 
 $$
-\rho_+(Q) = Q_+ = q + q', \qquad Q = q + jq'.
+\rho_+(Q) = Q_{\mathrm{id},+} = q + q', \qquad Q = q + jq'.
 $$
 
 This is the representation that sends $j$ to $+1$.
@@ -92,7 +92,7 @@ This is the representation that sends $j$ to $+1$.
 **The $-$ representation.** On $\mathbb{R}$, defined by
 
 $$
-\rho_-(Q) = Q_- = q - q', \qquad Q = q + jq'.
+\rho_-(Q) = Q_{\mathrm{id},-} = q - q', \qquad Q = q + jq'.
 $$
 
 This is the representation that sends $j$ to $-1$.

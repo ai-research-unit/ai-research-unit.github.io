@@ -24,7 +24,7 @@ Consequently every inner derivation $\operatorname{ad}_Q(B) = [Q,B]$ vanishes id
 **The idempotent form.** In the idempotent basis $\{\Pi_+, \Pi_-\}$ the algebra is the direct product
 
 $$
-\mathbb{C}_{\mathrm{spl}} \;\cong\; \mathbb{R}\Pi_+ \oplus \mathbb{R}\Pi_- \;\cong\; \mathbb{R}\times\mathbb{R}, \qquad Q \longmapsto (Q_+, Q_-),
+\mathbb{C}_{\mathrm{spl}} \;\cong\; \mathbb{R}\Pi_+ \oplus \mathbb{R}\Pi_- \;\cong\; \mathbb{R}\times\mathbb{R}, \qquad Q \longmapsto (Q_{\mathrm{id},+}, Q_{\mathrm{id},-}),
 $$
 
 an isomorphism of $\mathbb{R}$-algebras, because multiplication is componentwise. This form exhibits $\mathbb{C}_{\mathrm{spl}}$ as a product of two copies of the field $\mathbb{R}$, and it is the form in which both the automorphisms and the (non-existent) derivations are most easily read.
@@ -92,7 +92,7 @@ because $2x = 2j$ generates the unit ideal of $\mathbb{C}_{\mathrm{spl}}$. The u
 **Proof (idempotent basis).** Under the isomorphism $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$ a derivation corresponds to a pair of derivations of $\mathbb{R}$, since
 
 $$
-D(Q_+, Q_-) = \bigl(D_1(Q_+), D_2(Q_-)\bigr)
+D(Q_{\mathrm{id},+}, Q_{\mathrm{id},-}) = \bigl(D_1(Q_{\mathrm{id},+}), D_2(Q_{\mathrm{id},-})\bigr)
 $$
 
 for the two components, and $\operatorname{Der}_{\mathbb{R}}(\mathbb{R}) = 0$ because a derivation of $\mathbb{R}$ vanishes on $\mathbb{Q}$ and hence, being $\mathbb{R}$-linear, on $\mathbb{R}$. So each $D_i = 0$ and $D = 0$.

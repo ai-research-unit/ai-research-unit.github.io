@@ -143,7 +143,7 @@ This is the **dual decomposition** of a dual number. It expresses $Q$ as a real 
 The dual conjugation $\bar{\cdot}$ is an involution, so it has eigenvalues $+1$ and $-1$. Its eigenspaces are the real submodule $R_{\mathbb{C}_{\mathrm{dln}}}$ (eigenvalue $+1$) and the infinitesimal submodule $\varepsilon R_{\mathbb{C}_{\mathrm{dln}}}$ (eigenvalue $-1$). Every dual number decomposes uniquely as
 
 $$
-Q = Q_+ + Q_-, \qquad Q_+ = q_r, \quad Q_- = \varepsilon q_i.
+Q = Q_{\mathrm{re}} + Q_{\mathrm{inf}}, \qquad Q_{\mathrm{re}} = q_r, \quad Q_{\mathrm{inf}} = \varepsilon q_i.
 $$
 
 This is the same decomposition as above, written in terms of the eigenspaces of the conjugation.

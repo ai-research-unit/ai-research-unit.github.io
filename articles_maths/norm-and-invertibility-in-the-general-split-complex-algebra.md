@@ -119,24 +119,24 @@ The Euclidean form is **not multiplicative**, and the Euclidean norm is not pres
 
 ## The Norm from the Halves
 
-**In the idempotent coordinates the algebraic norm is the product of the two coordinates, $\langle Q\rangle_{*}=Q_{+}Q_{-}$, and this is the reason it vanishes exactly when one idempotent coordinate vanishes.**
+**In the idempotent coordinates the algebraic norm is the product of the two coordinates, $\langle Q\rangle_{*}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, and this is the reason it vanishes exactly when one idempotent coordinate vanishes.**
 
-Write $Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-}$ with $Q_{\pm}=q\pm q'$. Since multiplication is componentwise in the idempotent basis,
+Write $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ with $Q_{\mathrm{id},\pm}=q\pm q'$. Since multiplication is componentwise in the idempotent basis,
 
 $$
-Q\bar Q=(Q_{+}\Pi_{+}+Q_{-}\Pi_{-})(Q_{+}\Pi_{-}+Q_{-}\Pi_{+})=Q_{+}Q_{-}\Pi_{+}+Q_{+}Q_{-}\Pi_{-}=Q_{+}Q_{-},
+Q\bar Q=(Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-})(Q_{\mathrm{id},+}\Pi_{-}+Q_{\mathrm{id},-}\Pi_{+})=Q_{\mathrm{id},+}Q_{\mathrm{id},-}\Pi_{+}+Q_{\mathrm{id},+}Q_{\mathrm{id},-}\Pi_{-}=Q_{\mathrm{id},+}Q_{\mathrm{id},-},
 $$
 
 using $\bar\Pi_{\pm}=\Pi_{\mp}$. The two coordinates of the norm are equal, as they must be because the norm is real. In the same coordinates,
 
 $$
-\|Q\|^{2}=q^{2}+q'{}^{2}=\tfrac12(Q_{+}^{2}+Q_{-}^{2}),
+\|Q\|^{2}=q^{2}+q'{}^{2}=\tfrac12(Q_{\mathrm{id},+}^{2}+Q_{\mathrm{id},-}^{2}),
 $$
 
 so the Euclidean norm is the root of the mean of the squares of the two idempotent coordinates, while the algebraic norm is their product. The two are related by
 
 $$
-Q_{+}^{2}+Q_{-}^{2}=2\|Q\|^{2},\qquad Q_{+}Q_{-}=\langle Q\rangle_{*} .
+Q_{\mathrm{id},+}^{2}+Q_{\mathrm{id},-}^{2}=2\|Q\|^{2},\qquad Q_{\mathrm{id},+}Q_{\mathrm{id},-}=\langle Q\rangle_{*} .
 $$
 
 ## The Norm and the Hermitian Form
@@ -267,10 +267,10 @@ $$
 the pairs with both coordinates nonzero. Each factor $\mathbb{R}^{\times}$ has two connected components, so the product has four, indexed by the signs of the two idempotent coordinates:
 
 $$
-\{Q_{+}>0,Q_{-}>0\},\quad \{Q_{+}>0,Q_{-}<0\},\quad \{Q_{+}<0,Q_{-}>0\},\quad \{Q_{+}<0,Q_{-}<0\}.
+\{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}>0\},\quad \{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}<0\},\quad \{Q_{\mathrm{id},+}<0,Q_{\mathrm{id},-}>0\},\quad \{Q_{\mathrm{id},+}<0,Q_{\mathrm{id},-}<0\}.
 $$
 
-The identity component is $\{Q_{+}>0,Q_{-}>0\}=\{\langle Q\rangle_{*}>0,\operatorname{Re}Q>0\}$, isomorphic as a Lie group to $\mathbb{R}^{2}$; it is the image of the exponential map of *Split-Complex Exponential and Lie Group Structure*.
+The identity component is $\{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}>0\}=\{\langle Q\rangle_{*}>0,\operatorname{Re}Q>0\}$, isomorphic as a Lie group to $\mathbb{R}^{2}$; it is the image of the exponential map of *Split-Complex Exponential and Lie Group Structure*.
 
 **Non-compactness.** The group ${\mathbb{C}_{\mathrm{spl}}}^{\times}$ is **not compact**: the real units $Q=t$ with $t\ge1$ form an unbounded subset in the Euclidean norm. Equivalently, the unit hyperbola $\{\langle Q\rangle_{*}=1\}$ is unbounded, in contrast with the compact unit circle of $\mathbb{C}$.
 
@@ -343,15 +343,15 @@ an abelian group with four connected components and non-compact, in contrast wit
 | $Q_1\star Q_2=Q_1\bar Q_2$ | General plain sesquilinear product |
 | $\langle Q\rangle_{*}=Q\bar Q=q^{2}-q'{}^{2}$ | Algebraic norm of $\star$, inertia $(1,1)$ |
 | $g(Q_1,Q_2)=q_1q_2-q'_1q'_2$ | Polarisation of $\langle\cdot\rangle_{*}$, the split bilinear form |
-| $Q_{\pm}=q\pm q'$ | Idempotent coordinates, $Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-}$ |
+| $Q_{\mathrm{id},\pm}=q\pm q'$ | Idempotent coordinates, $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ |
 | $\Pi_{\pm}=\tfrac12(1\pm j)$ | Idempotents |
 | $\mathcal{N}=\{\langle Q\rangle_{*}=0\}$ | Isotropic cone, the two null lines $\mathbb{R}\Pi_{\pm}$ |
-| $\varrho=\sqrt{|\langle Q\rangle_{*}|}=\sqrt{|Q_{+}Q_{-}|}$ | Modulus, multiplicative and absolutely homogeneous |
+| $\varrho=\sqrt{|\langle Q\rangle_{*}|}=\sqrt{|Q_{\mathrm{id},+}Q_{\mathrm{id},-}|}$ | Modulus, multiplicative and absolutely homogeneous |
 | $\|Q\|=\sqrt{q^{2}+q'{}^{2}}$ | Euclidean norm, the positive definite real norm |
 | $\langle Q,B\rangle_{E}=qb+q'b'$ | Euclidean inner product |
 | $H(Q_1,Q_2)=Q_1\bar Q_2=(q_1q_2-q'_1q'_2)+j(q'_1q_2-q_1q'_2)$ | Hermitian form; real part $g$, indefinite |
 | ${\mathbb{C}_{\mathrm{spl}}}^{\times}=\{\langle Q\rangle_{*}\neq0\}$ | Group of invertibles of the plain product |
-| ${\mathbb{C}_{\mathrm{spl}}}_{0}^{\times}$ | Identity component, $\{Q_{+}>0,Q_{-}>0\}$ |
+| ${\mathbb{C}_{\mathrm{spl}}}_{0}^{\times}$ | Identity component, $\{Q_{\mathrm{id},+}>0,Q_{\mathrm{id},-}>0\}$ |
 
 ## Further Reading
 

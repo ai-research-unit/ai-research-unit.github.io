@@ -111,21 +111,21 @@ which is fixed and not anti-fixed, exhibiting the failure of $i\mathbb{R}_{\math
 **The real and imaginary parts.** The eigencomponents of conjugation are
 
 $$
-Q_{1,+} = \tfrac{1}{2}(Q_1 + \bar{Q}_1) = \tfrac{1}{2}\bigl((3+4i)+(3-4i)\bigr) = 3 \in \mathbb{R}_{\mathbb{C}},
+Q_{1,\mathrm{re}} = \tfrac{1}{2}(Q_1 + \bar{Q}_1) = \tfrac{1}{2}\bigl((3+4i)+(3-4i)\bigr) = 3 \in \mathbb{R}_{\mathbb{C}},
 $$
 
-$$ \boxed{\;Q_{1,-} = \tfrac{1}{2}(Q_1 - \bar{Q}_1) = \tfrac{1}{2}\bigl((3+4i)-(3-4i)\bigr) = 4i \in i\mathbb{R}_{\mathbb{C}}\;},
+$$ \boxed{\;Q_{1,\mathrm{im}} = \tfrac{1}{2}(Q_1 - \bar{Q}_1) = \tfrac{1}{2}\bigl((3+4i)-(3-4i)\bigr) = 4i \in i\mathbb{R}_{\mathbb{C}}\;},
 $$
 
-with $Q_{1,+} + Q_{1,-} = 3+4i = Q_1$. For $Q_2$ the same computation gives $Q_{2,+} = 1$ and $Q_{2,-} = -2i$, again summing to $Q_2$. The two subspaces meet only in $0$: the element $Q_{1,+} = 3$ is not a multiple of $i$ unless $3 = 0$.
+with $Q_{1,\mathrm{re}} + Q_{1,\mathrm{im}} = 3+4i = Q_1$. For $Q_2$ the same computation gives $Q_{2,\mathrm{re}} = 1$ and $Q_{2,\mathrm{im}} = -2i$, again summing to $Q_2$. The two subspaces meet only in $0$: the element $Q_{1,\mathrm{re}} = 3$ is not a multiple of $i$ unless $3 = 0$.
 
-**The norm on the pieces.** $\langle Q_{1,+}\rangle_{*} = 3^2 = 9$ and $\langle Q_{1,-}\rangle_{*} = 4^2 = 16$, and
+**The norm on the pieces.** $\langle Q_{1,\mathrm{re}}\rangle_{*} = 3^2 = 9$ and $\langle Q_{1,\mathrm{im}}\rangle_{*} = 4^2 = 16$, and
 
 $$
-\langle Q_{1,+}\rangle_{*} + \langle Q_{1,-}\rangle_{*} = 9 + 16 = 25 = \langle Q_1\rangle_{*},
+\langle Q_{1,\mathrm{re}}\rangle_{*} + \langle Q_{1,\mathrm{im}}\rangle_{*} = 9 + 16 = 25 = \langle Q_1\rangle_{*},
 $$
 
-the Pythagorean instance of the definite decomposition; for $Q_2$, $\langle Q_{2,+}\rangle_{*} + \langle Q_{2,-}\rangle_{*} = 1 + 4 = 5 = \langle Q_2\rangle_{*}$.
+the Pythagorean instance of the definite decomposition; for $Q_2$, $\langle Q_{2,\mathrm{re}}\rangle_{*} + \langle Q_{2,\mathrm{im}}\rangle_{*} = 1 + 4 = 5 = \langle Q_2\rangle_{*}$.
 
 ## The 2×2 Matrix Model, Worked
 
@@ -178,7 +178,7 @@ and the norm is preserved, $\langle \sigma(Q_1)\rangle_{*} = 25 = \langle Q_1\ra
 
 The article exhibits the structures of the complex algebra on the elements $Q_1 = 3+4i$ and $Q_2 = 1-2i$. Their product is $Q_1Q_2 = 11-2i$ and their square norms are $\langle Q_1\rangle_{*} = 25$, $\langle Q_2\rangle_{*} = 5$, $\langle Q_1Q_2\rangle_{*} = 125$, so the norm is multiplicative on the worked pair. The identity and complex conjugation are the two involutions; conjugation sends $Q_1$ to $3-4i$ and $Q_2$ to $1+2i$, is an involution and an algebra automorphism, and fixes exactly the real axis while negating the imaginary axis.
 
-The eigencomponents of conjugation are $Q_{1,+} = 3 \in \mathbb{R}_{\mathbb{C}}$ and $Q_{1,-} = 4i \in i\mathbb{R}_{\mathbb{C}}$, with $\langle Q_{1,+}\rangle_{*}+\langle Q_{1,-}\rangle_{*} = \langle Q_1\rangle_{*}$; the product $(4i)(-2i) = 8$ is real and shows that the imaginary subspace is not closed. The unit criterion and the inverse formula belong to the topology layer and are developed, with the worked instances, in the companion article *Complex Norm and Invertibility*. The matrix model carries the same data: $\mathsf{M}_2(Q_1) = \begin{pmatrix} 3 & -4 \\ 4 & 3 \end{pmatrix}$ and $\mathsf{M}_2(Q_2) = \begin{pmatrix} 1 & 2 \\ -2 & 1 \end{pmatrix}$ multiply to $\mathsf{M}_2(Q_1Q_2)$, their determinants $25$ and $5$ are the norms of the elements, and $\mathsf{M}_2(Q_1)^{\mathsf{T}} = \mathsf{M}_2(\bar{Q}_1)$ is the transpose relation. The Galois action $\sigma = \bar{\cdot}$ preserves the product and the norm on the worked elements and is conjugate-linear over $\mathbb{C}$.
+The eigencomponents of conjugation are $Q_{1,\mathrm{re}} = 3 \in \mathbb{R}_{\mathbb{C}}$ and $Q_{1,\mathrm{im}} = 4i \in i\mathbb{R}_{\mathbb{C}}$, with $\langle Q_{1,\mathrm{re}}\rangle_{*}+\langle Q_{1,\mathrm{im}}\rangle_{*} = \langle Q_1\rangle_{*}$; the product $(4i)(-2i) = 8$ is real and shows that the imaginary subspace is not closed. The unit criterion and the inverse formula belong to the topology layer and are developed, with the worked instances, in the companion article *Complex Norm and Invertibility*. The matrix model carries the same data: $\mathsf{M}_2(Q_1) = \begin{pmatrix} 3 & -4 \\ 4 & 3 \end{pmatrix}$ and $\mathsf{M}_2(Q_2) = \begin{pmatrix} 1 & 2 \\ -2 & 1 \end{pmatrix}$ multiply to $\mathsf{M}_2(Q_1Q_2)$, their determinants $25$ and $5$ are the norms of the elements, and $\mathsf{M}_2(Q_1)^{\mathsf{T}} = \mathsf{M}_2(\bar{Q}_1)$ is the transpose relation. The Galois action $\sigma = \bar{\cdot}$ preserves the product and the norm on the worked elements and is conjugate-linear over $\mathbb{C}$.
 
 ## Summary of Notation
 
@@ -188,7 +188,7 @@ The eigencomponents of conjugation are $Q_{1,+} = 3 \in \mathbb{R}_{\mathbb{C}}$
 | $Q_1 = 3+4i$, $Q_2 = 1-2i$ | the two worked elements |
 | $\operatorname{id}, \bar{\cdot}$ | the identity and complex conjugation |
 | $\sigma = \bar{\cdot}$ | the nontrivial $\mathbb{R}$-automorphism, the Galois action |
-| $Q_{1,\pm} = \tfrac12(Q_1 \pm \bar{Q}_1)$ | the eigencomponents of conjugation |
+| $Q_{1,\mathrm{re}},Q_{1,\mathrm{im}} = \tfrac12(Q_1 \pm \bar{Q}_1)$ | the eigencomponents of conjugation |
 | $\mathbb{R}_{\mathbb{C}}, i\mathbb{R}_{\mathbb{C}}$ | the real and imaginary subspaces |
 | $\langle Q\rangle_{*} = Q\bar{Q} = q^2+q'{}^2$ | the norm |
 | $\mathsf{M}_2(Q) = qI + q'J$ | the Cayley matrix of multiplication by $Q$, the $2\times2$ matrix model |

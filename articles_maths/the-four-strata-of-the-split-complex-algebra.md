@@ -48,13 +48,13 @@ It is open and dense, and it has exactly six connected components, the six open 
 
 *Proof.* The conditions defining $\Sigma_{11}$ exclude exactly the points with $b=0$ or $t^2=b^2$, that is the three lines. Their complement is open. Three distinct lines through the origin divide the plane into six open angular strata; each is convex and therefore connected, and two different strata are separated by a removed line. Hence there are six components.
 
-The open quadrants of positive norm are $Q_+=\{t>|b|\}$ and $Q_-=\{t<-|b|\}$. Each is convex, but the removed real axis cuts $Q_+$ into the components $b>0$ and $b<0$, and cuts $Q_-$ similarly. The negative-norm region $|t|<|b|$ contributes the components $b>|t|$ and $b<-|t|$. Hence four components have positive norm and two have negative norm.
+The open quadrants of positive norm are $\{t>|b|\}$ and $\{t<-|b|\}$. Each is convex, but the removed real axis cuts the first into the components $b>0$ and $b<0$, and cuts the second similarly. The negative-norm region $|t|<|b|$ contributes the components $b>|t|$ and $b<-|t|$. Hence four components have positive norm and two have negative norm.
 
 **Proposition (the elements of $\Sigma_{11}$).** Every element of $\Sigma_{11}$ is invertible with two distinct real eigenvalues $t+b$ and $t-b$, and spectral decomposition $q=(t+b)e_+ +(t-b)e_-$.
 
 *Proof.* The element is not scalar because $b\neq0$, so the eigenvalues are distinct. The norm is non-zero, so the element is invertible, with inverse $\bar q/(q\bar q)$. The idempotent expansion is the spectral decomposition.
 
-The two open quadrants $Q_+\cup Q_-$ are not the whole stratum: after $b=0$ is removed each splits in two, and with the two negative-norm strata the total is six.
+The two open quadrants are not the whole stratum: after $b=0$ is removed each splits in two, and with the two negative-norm strata the total is six.
 
 ## The stratum $\Sigma_{01}$
 

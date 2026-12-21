@@ -66,9 +66,9 @@ For $Q=q+jq'$, the spectrum is
 $$
 \sigma(Q)=\{\lambda_+,\lambda_-\},
 \qquad
-\lambda_+=q+q'=Q_+,
+\lambda_+=q+q'=Q_{\mathrm{id},+},
 \quad
-\lambda_-=q-q'=Q_-.
+\lambda_-=q-q'=Q_{\mathrm{id},-}.
 $$
 
 The eigenvalues are real, and they are distinct exactly when $q'\neq0$. In that case

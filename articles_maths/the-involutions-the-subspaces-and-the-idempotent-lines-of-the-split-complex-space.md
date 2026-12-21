@@ -47,14 +47,14 @@ $$
 
 **Proof.** $\bar Q=Q$ reads $q-jq'=q+jq'$, hence $q'=0$; $\bar Q=-Q$ reads $q-jq'=-q-jq'$, hence $q=0$.
 
-Both spaces are one-dimensional, and the algebra is their direct sum. The conjugation is also the exchange of the idempotent coordinates, $\overline{Q_+}=Q_-$ and $\overline{Q_-}=Q_+$, and it exchanges the two idempotents, $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$. The exchange of coordinates is the reason the bar can be read on the spectrum as the transposition of the two points, which is *The Spectrum and the Two-Point Structure of $\mathbb{C}^{\mathrm{spl}}$ over $\mathbb{R}$*.
+Both spaces are one-dimensional, and the algebra is their direct sum. The conjugation is also the exchange of the idempotent coordinates, $\overline{Q_{\mathrm{id},+}}=Q_{\mathrm{id},-}$ and $\overline{Q_{\mathrm{id},-}}=Q_{\mathrm{id},+}$, and it exchanges the two idempotents, $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$. The exchange of coordinates is the reason the bar can be read on the spectrum as the transposition of the two points, which is *The Spectrum and the Two-Point Structure of $\mathbb{C}^{\mathrm{spl}}$ over $\mathbb{R}$*.
 
 ### The Conjugation and the Two Other Marks
 
 Three descriptions of the involution occur in the corpus, and on $\mathbb{C}_{\mathrm{spl}}$ two of them coincide while the third is the identity.
 
 - The **conjugation** of the ring, $j\mapsto-j$, is the involution above.
-- The **exchange of the idempotent coordinates**, $Q_+\leftrightarrow Q_-$, is the same map, since $\overline{q\pm q'}=q\mp q'$.
+- The **exchange of the idempotent coordinates**, $Q_{\mathrm{id},+}\leftrightarrow Q_{\mathrm{id},-}$, is the same map, since $\overline{q\pm q'}=q\mp q'$.
 - The **intrinsic conjugation** ${}^{\natural}$, which reverses the sign of the vector part, is the identity here: there is no vector part to reverse.
 
 A non-commutative algebra with a vector part carries more marks than this one; here the marks act as two maps, the identity and the bar, and the group is $V_2$. The short list has two causes and no third: the ring is commutative, so no involution can be an anti-automorphism without being an automorphism, and the element has no vector part, so the intrinsic conjugation has no carrier.

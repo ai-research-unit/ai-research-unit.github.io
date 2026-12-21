@@ -41,19 +41,19 @@ The formula is defined but acts trivially. The effective frame group is the triv
 Every element is
 
 $$
-Q=Q_{+}E_{\mathrm{id},+}+Q_{-}E_{\mathrm{id},-},\qquad Q_{\pm}=q\pm q'.
+Q=Q_{\mathrm{id},+}E_{\mathrm{id},+}+Q_{\mathrm{id},-}E_{\mathrm{id},-},\qquad Q_{\mathrm{id},\pm}=q\pm q'.
 $$
 
 The coordinate array is diagonal:
 
 $$
-\begin{pmatrix}Q_{+}&0\\0&Q_{-}\end{pmatrix}.
+\begin{pmatrix}Q_{\mathrm{id},+}&0\\0&Q_{\mathrm{id},-}\end{pmatrix}.
 $$
 
 The product is the componentwise product,
 
 $$
-(Q_{+},Q_{-})(R_{+},R_{-})=(Q_{+}R_{+},Q_{-}R_{-}),
+(Q_{\mathrm{id},+},Q_{\mathrm{id},-})(R_{+},R_{-})=(Q_{\mathrm{id},+}R_{+},Q_{\mathrm{id},-}R_{-}),
 $$
 
 which is the matrix product of the diagonal arrays. The coordinates are the idempotent coordinates of the algebra, and no choice entered their definition.
@@ -82,7 +82,7 @@ The basis is not a second decomposition. The lines are the decomposition; the tw
 
 ## Summary
 
-The Peirce basis of the split-complex algebra is the pair $\{\Pi_{+},\Pi_{-}\}$, and it is unique. Every element is $Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-}$ with $Q_{\pm}=q\pm q'$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $j\mapsto-j$, which swaps the two lines.
+The Peirce basis of the split-complex algebra is the pair $\{\Pi_{+},\Pi_{-}\}$, and it is unique. Every element is $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ with $Q_{\mathrm{id},\pm}=q\pm q'$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $j\mapsto-j$, which swaps the two lines.
 
 ## Summary of Notation
 
@@ -90,7 +90,7 @@ The Peirce basis of the split-complex algebra is the pair $\{\Pi_{+},\Pi_{-}\}$,
 |---|---|
 | $\Pi_{\pm}=\tfrac12(1\pm j)$ | The two idempotents |
 | $E_{\mathrm{id},+}=\Pi_{+}$, $E_{\mathrm{id},-}=\Pi_{-}$ | The Peirce basis |
-| $Q_{\pm}=q\pm q'$ | The coordinates |
+| $Q_{\mathrm{id},\pm}=q\pm q'$ | The coordinates |
 | $\varsigma(j)=-j$ | The nontrivial automorphism |
 
 ## Further Reading

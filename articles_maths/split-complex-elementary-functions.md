@@ -21,7 +21,7 @@ The spectral data are those of *Eigenvalue Decomposition and Eigenbasis of a Spl
 | Quantity | Value |
 |---|---|
 | Spectrum | $\sigma(Q)=\{\lambda_+,\lambda_-\}$ |
-| Eigenvalues | $\lambda_+=q+q'=Q_+$, $\lambda_-=q-q'=Q_-$ |
+| Eigenvalues | $\lambda_+=q+q'=Q_{\mathrm{id},+}$, $\lambda_-=q-q'=Q_{\mathrm{id},-}$ |
 | Eigenprojections | $\Pi_\pm=\tfrac12(1\pm j)$, primitive, orthogonal, complete, central |
 | Eigenvalue decomposition | $Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
 | Characteristic polynomial | $p_Q(X)=(X-\lambda_+)(X-\lambda_-)$ |
@@ -575,7 +575,7 @@ The table compares the elementary functions across the three algebras; in the bi
 | $\mathbb{C}_{\mathrm{spl}}$ | Split-complex algebra |
 | $j$ | Split imaginary unit, $j^2=+1$ |
 | $Q=q+jq'$ | General split-complex number, $q=\operatorname{Re}Q$, $q'=\operatorname{Im}Q$ |
-| $\lambda_\pm=q\pm q'=Q_\pm$ | Eigenvalues, equal to the idempotent coordinates |
+| $\lambda_\pm=q\pm q'=Q_{\mathrm{id},\pm}$ | Eigenvalues, equal to the idempotent coordinates |
 | $\Pi_\pm=\tfrac12(1\pm j)$ | Eigenprojections, the standard idempotents |
 | $\langle Q\rangle_{*}=q^2-q'{}^2=\lambda_+\lambda_-$ | Norm |
 | $\exp(Q), \log Q$ | Split-complex exponential, logarithm |

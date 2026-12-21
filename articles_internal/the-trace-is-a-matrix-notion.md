@@ -122,7 +122,7 @@ $$
 
 **A representative factor.** $\operatorname{Tr}_R(T_{a}T_{b})=T(R)\delta_{ab}$ is a trace in a representation, its value is the Dynkin index, and it sets the normalisation of $\operatorname{Tr}(F\wedge F)$. Lattice connection theory is written entirely in this trace, and the lattice article keeps all of its $30$ sites for that reason, each one now written on the explicit $2\times2$ image $\mathsf{M}_2(\cdot)$.
 
-**A regular representation.** In the reduced biquaternion articles the trace of an element is the trace of its left multiplication operator, $\operatorname{tr}L_{\breve Q}=Q_{+}+Q_{-}=2Q_{\mathrm{sc}}$. The symbol is correct there and the carrier was missing, so the pass kept the trace and named $L$.
+**A regular representation.** In the reduced biquaternion articles the trace of an element is the trace of its left multiplication operator, $\operatorname{tr}L_{\breve Q}=Q_{\mathrm{id},+}+Q_{\mathrm{id},-}=2Q_{\mathrm{sc}}$. The symbol is correct there and the carrier was missing, so the pass kept the trace and named $L$.
 
 **An operator or a transfer matrix.** $Z=\operatorname{Tr}\exp(-\beta H)$ on a Hilbert space whose $H$ is an operator, and $Z=\operatorname{Tr}T^{N_t}$ on a lattice transfer matrix, are matrix statements of the usual kind; they carry their matrix in the argument. The biquaternion case is not of this kind, because there $H$ is an element and the reading is $2\,\mathrm{Sc}\exp(-\beta H)$.
 

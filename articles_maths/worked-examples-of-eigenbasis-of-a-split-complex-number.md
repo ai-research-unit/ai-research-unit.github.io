@@ -34,9 +34,9 @@ The eight cases cover the four open components, the discrete unit, the two scala
 For $Q=q+jq'$ the two real coordinates are $q$ and $q'$. The two eigenvalues are the idempotent coordinates
 
 $$
-\lambda_+=q+q'=Q_+,
+\lambda_+=q+q'=Q_{\mathrm{id},+},
 \qquad
-\lambda_-=q-q'=Q_-.
+\lambda_-=q-q'=Q_{\mathrm{id},-}.
 $$
 
 Their sum and product are

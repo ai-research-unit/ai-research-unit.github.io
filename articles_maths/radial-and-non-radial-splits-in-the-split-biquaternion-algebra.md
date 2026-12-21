@@ -2,32 +2,32 @@
 
 ## Introduction
 
-The split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$ is a product of two copies of the quaternion division algebra. Its spectrum is therefore not a single quaternionic spectrum but the union of two of them: the spectrum of $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$ is the union of the spectra of the halves $Q_+$ and $Q_-$. This article proves the formula and separates the two spectral cases: **regular**, with simple roots, and **degenerate**, with a repeated root.
+The split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$ is a product of two copies of the quaternion division algebra. Its spectrum is therefore not a single quaternionic spectrum but the union of two of them: the spectrum of $\tilde Q=\tilde Q_{+}\tilde\Pi_{\mathrm{id},1}+\tilde Q_{-}\tilde\Pi_{\mathrm{id},2}$ is the union of the spectra of the halves $\tilde Q_{+}$ and $\tilde Q_{-}$. This article proves the formula and separates the two spectral cases: **regular**, with simple roots, and **degenerate**, with a repeated root.
 
 The main results are these. The reduced characteristic polynomial is $p_{\tilde Q}=p_+p_-$, with $p_\pm(\lambda)=(\lambda-t_\pm)^2+|\vec q_\pm|^2$. A repeated root occurs exactly when one half is scalar or the half-spectra meet. Every element is semisimple, because each half lies in the division algebra $\mathbb{H}$; there is no defect. The contrast with the biquaternion algebra is sharp: there a complex isotropic vector exists and the spectral cone is defective off the scalar line; here the vector parts are real, their squared norms are sums of squares, and the product of two division algebras removes the defect.
 
 **Conventions.** The split complex unit is $j$, with $j^2=1$, and it is central. The idempotents are $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$. An element is written
 
 $$
-\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2},\qquad Q_\pm\in\mathbb{H},
+\tilde Q=\tilde Q_{+}\tilde\Pi_{\mathrm{id},1}+\tilde Q_{-}\tilde\Pi_{\mathrm{id},2},\qquad \tilde Q_{\pm}\in\mathbb{H},
 $$
 
 with
 
 $$
-Q_\pm=t_\pm+\vec q_\pm,\qquad t_\pm\in\mathbb{R},\qquad
+\tilde Q_{\pm}=t_\pm+\vec q_\pm,\qquad t_\pm\in\mathbb{R},\qquad
 \vec q_\pm=\sum_{k=x,y,z}q_{\pm k}\vec e_k,\qquad
 |\vec q_\pm|^2=\sum_{k=x,y,z}q_{\pm k}^2,
 $$
 
-and quaternion norm $|Q_\pm|^2=t_\pm^2+|\vec q_\pm|^2$. The split-biquaternion norm is
+and quaternion norm $|\tilde Q_{\pm}|^2=t_\pm^2+|\vec q_\pm|^2$. The split-biquaternion norm is
 
 $$
-\langle\tilde Q\rangle_{\natural}=|Q_+|^2\tilde\Pi_{\mathrm{id},1+}|Q_-|^2\tilde\Pi_{\mathrm{id},2}
+\langle\tilde Q\rangle_{\natural}=|\tilde Q_{+}|^2\tilde\Pi_{\mathrm{id},1+}|\tilde Q_{-}|^2\tilde\Pi_{\mathrm{id},2}
 =\sum_{\mu=t,x,y,z}Q_\mu^2,
 $$
 
-and the reduced norm is $\Delta=|Q_+|^2|Q_-|^2=\langle\tilde Q\rangle_{\natural}\langle\tilde Q\rangle_{\natural}^{*}$. The algebra and idempotents are *[Split-Biquaternion Algebra](split-biquaternion-algebra.html)* and *[Split-Biquaternion Idempotents and Projections](split-biquaternion-idempotents-and-projections.html)*; the norm is *[Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html)*; the spectrum is *[Split-Biquaternion Spectral Theory](split-biquaternion-spectral-theory.html)*. The companion articles are *[The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra](the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html)* and *[The three strata of the Split-Biquaternion Algebra](the-three-strata-of-the-split-biquaternion-algebra.html)*.
+and the reduced norm is $\Delta=|\tilde Q_{+}|^2|\tilde Q_{-}|^2=\langle\tilde Q\rangle_{\natural}\langle\tilde Q\rangle_{\natural}^{*}$. The algebra and idempotents are *[Split-Biquaternion Algebra](split-biquaternion-algebra.html)* and *[Split-Biquaternion Idempotents and Projections](split-biquaternion-idempotents-and-projections.html)*; the norm is *[Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html)*; the spectrum is *[Split-Biquaternion Spectral Theory](split-biquaternion-spectral-theory.html)*. The companion articles are *[The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra](the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html)* and *[The three strata of the Split-Biquaternion Algebra](the-three-strata-of-the-split-biquaternion-algebra.html)*.
 
 ## The Spectrum as the Union of the Two Half-Spectra
 
@@ -49,7 +49,7 @@ each value occurring with multiplicity two. If $\vec q=0$, then $\sigma(Q)=\{t\}
 
 **Definition (the spectrum).** The **spectrum** of $\tilde Q$ is the spectrum of the real operator $L_{\tilde Q}$ on $\mathbb{B}_{\mathrm{spl}}$, complexified.
 
-**Theorem (the union formula).** For $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$,
+**Theorem (the union formula).** For $\tilde Q=\tilde Q_{+}\tilde\Pi_{\mathrm{id},1}+\tilde Q_{-}\tilde\Pi_{\mathrm{id},2}$,
 
 $$
 \sigma(\tilde Q)
@@ -63,10 +63,10 @@ Each value contributed by a half occurs twice in the characteristic polynomial o
 *Proof.* The idempotents $\tilde\Pi_{\mathrm{id},1,2}$ are central, so for $X=X_+\tilde\Pi_{\mathrm{id},1}+X_{-}\tilde\Pi_{\mathrm{id},2}$ one has
 
 $$
-\tilde QX=(Q_+X_+)\tilde\Pi_{\mathrm{id},1+}(Q_-X_-)\tilde\Pi_{\mathrm{id},2}.
+\tilde QX=(\tilde Q_{+}X_+)\tilde\Pi_{\mathrm{id},1+}(\tilde Q_{-}X_-)\tilde\Pi_{\mathrm{id},2}.
 $$
 
-Hence $L_{\tilde Q}$ is the block diagonal operator $\mathrm{diag}(L_{Q_+},L_{Q_-})$ on the two copies of $\mathbb{H}$. The spectrum is the union of the two block spectra, with multiplicities added. The lemma gives the two displayed values and the multiplicities.
+Hence $L_{\tilde Q}$ is the block diagonal operator $\mathrm{diag}(L_{\tilde Q_{+}},L_{\tilde Q_{-}})$ on the two copies of $\mathbb{H}$. The spectrum is the union of the two block spectra, with multiplicities added. The lemma gives the two displayed values and the multiplicities.
 
 **Corollary (the full characteristic polynomial).** Let
 
@@ -80,7 +80,7 @@ $$
 \chi_{\tilde Q}(\lambda)=p_+(\lambda)^2p_-(\lambda)^2.
 $$
 
-*Proof.* By the lemma, the characteristic polynomial of $L_{Q_\pm}$ is $p_\pm^2$: for a non-scalar half the two roots of $p_\pm$ each occur twice, and for a scalar half $p_\pm=(\lambda-t_\pm)^2$ and its square is $(\lambda-t_\pm)^4$. The block diagonal characteristic polynomial is the product.
+*Proof.* By the lemma, the characteristic polynomial of $L_{\tilde Q_{\pm}}$ is $p_\pm^2$: for a non-scalar half the two roots of $p_\pm$ each occur twice, and for a scalar half $p_\pm=(\lambda-t_\pm)^2$ and its square is $(\lambda-t_\pm)^4$. The block diagonal characteristic polynomial is the product.
 
 ### The Reduced Characteristic Polynomial
 
@@ -132,7 +132,7 @@ The cases overlap at the origin and in the both-scalar part of case 3.
 
 **Theorem (every split biquaternion is semisimple).** Every element of $\mathbb{B}_{\mathrm{spl}}$ is semisimple. Consequently there is no defective element and no defective stratum.
 
-*Proof.* The two halves $Q_\pm$ lie in $\mathbb{H}$, which is a division algebra, so each is semisimple by the lemma. In the direct sum $\mathbb{H}\oplus\mathbb{H}$, the minimal polynomial of $(Q_+,Q_-)$ is the least common multiple of the minimal polynomials of the two halves. A least common multiple of squarefree polynomials is squarefree, so $\tilde Q$ is semisimple.
+*Proof.* The two halves $\tilde Q_{\pm}$ lie in $\mathbb{H}$, which is a division algebra, so each is semisimple by the lemma. In the direct sum $\mathbb{H}\oplus\mathbb{H}$, the minimal polynomial of $(\tilde Q_{+},\tilde Q_{-})$ is the least common multiple of the minimal polynomials of the two halves. A least common multiple of squarefree polynomials is squarefree, so $\tilde Q$ is semisimple.
 
 **Corollary (repetition is not defect).** A repeated root of $p_{\tilde Q}$ does not make $\tilde Q$ defective. A scalar half has a linear minimal polynomial, not the repeated quadratic $p_\pm$; a shared value occurs in two different summands and is recorded once. In both cases the minimal polynomial remains squarefree.
 
@@ -207,11 +207,11 @@ Every element is semisimple, because each half lies in $\mathbb{H}$ and a direct
 |---|---|
 | $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$ | Split-biquaternion algebra |
 | $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$ | Central idempotents |
-| $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$ | Idempotent decomposition into two quaternion halves |
-| $Q_\pm=t_\pm+\vec q_\pm$ | A half, with real scalar part and real vector part |
-| $\lvert Q_\pm\rvert^2=t_\pm^2+\lvert\vec q_\pm\rvert^2$ | Quaternion norm of a half |
-| $\langle\tilde Q\rangle_{\natural}=\lvert Q_+\rvert^2\tilde\Pi_{\mathrm{id},1+}\lvert Q_-\rvert^2\tilde\Pi_{\mathrm{id},2}$ | Split-biquaternion norm |
-| $\Delta=\lvert Q_+\rvert^2\lvert Q_-\rvert^2$ | Reduced norm |
+| $\tilde Q=\tilde Q_{+}\tilde\Pi_{\mathrm{id},1}+\tilde Q_{-}\tilde\Pi_{\mathrm{id},2}$ | Idempotent decomposition into two quaternion halves |
+| $\tilde Q_{\pm}=t_\pm+\vec q_\pm$ | A half, with real scalar part and real vector part |
+| $\lvert \tilde Q_{\pm}\rvert^2=t_\pm^2+\lvert\vec q_\pm\rvert^2$ | Quaternion norm of a half |
+| $\langle\tilde Q\rangle_{\natural}=\lvert \tilde Q_{+}\rvert^2\tilde\Pi_{\mathrm{id},1+}\lvert \tilde Q_{-}\rvert^2\tilde\Pi_{\mathrm{id},2}$ | Split-biquaternion norm |
+| $\Delta=\lvert \tilde Q_{+}\rvert^2\lvert \tilde Q_{-}\rvert^2$ | Reduced norm |
 | $p_\pm(\lambda)=(\lambda-t_\pm)^2+\lvert\vec q_\pm\rvert^2$ | Reduced characteristic polynomial of a half |
 | $p_{\tilde Q}=p_+p_-$ | Reduced characteristic polynomial of the element |
 | $\chi_{\tilde Q}=p_{\tilde Q}^2$ | Characteristic polynomial of $L_{\tilde Q}$ |

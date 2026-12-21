@@ -33,10 +33,10 @@ The family is complete, orthogonal and idempotent. It is also central: $j\Pi_{\p
 **The coordinates in the family.** Every element has the unique expansion
 
 $$
-Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-},\qquad Q_{\pm}=q\pm q'.
+Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-},\qquad Q_{\mathrm{id},\pm}=q\pm q'.
 $$
 
-The map $Q\mapsto(Q_{+},Q_{-})$ is an isomorphism of $\mathbb{R}$-algebras from $\mathbb{C}_{\mathrm{spl}}$ to $\mathbb{R}\times\mathbb{R}$.
+The map $Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is an isomorphism of $\mathbb{R}$-algebras from $\mathbb{C}_{\mathrm{spl}}$ to $\mathbb{R}\times\mathbb{R}$.
 
 ## The Peirce Lines
 
@@ -88,7 +88,7 @@ $$
 In coordinates the product is componentwise:
 
 $$
-(Q_{+}\Pi_{+}+Q_{-}\Pi_{-})(R_{+}\Pi_{+}+R_{-}\Pi_{-})=(Q_{+}R_{+})\Pi_{+}+(Q_{-}R_{-})\Pi_{-}.
+(Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-})(R_{+}\Pi_{+}+R_{-}\Pi_{-})=(Q_{\mathrm{id},+}R_{+})\Pi_{+}+(Q_{\mathrm{id},-}R_{-})\Pi_{-}.
 $$
 
 ## The Root of $1$
@@ -118,7 +118,7 @@ The two roots give the same unordered family: the root $j$ attaches $\Pi_{+}$ to
 Because $\Pi_{\pm}$ is central, the decomposition $\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ is a decomposition into two algebras, each with unit $\Pi_{\pm}$, and the algebra is the direct product of them:
 
 $$
-\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\Pi_{+}\times\mathbb{R}\Pi_{-},\qquad Q\longmapsto(Q_{+},Q_{-}).
+\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\Pi_{+}\times\mathbb{R}\Pi_{-},\qquad Q\longmapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-}).
 $$
 
 This is the structural reason for the vanishing of the mixed lines. In a general Peirce decomposition the mixed line $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$ need not vanish; it vanishes exactly when $\Pi_{+}$ is central, because then $\Pi_{+}\mathbb{C}_{\mathrm{spl}}\Pi_{-}=\Pi_{+}\Pi_{-}\mathbb{C}_{\mathrm{spl}}=0$.
@@ -144,7 +144,7 @@ The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^{2}=1$, 
 | $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^{2}=1$ | The split-complex algebra |
 | $Q=q+jq'$ | A general element |
 | $\Pi_{\pm}=\tfrac12(1\pm j)$ | The two idempotents |
-| $Q_{\pm}=q\pm q'$ | The idempotent coordinates |
+| $Q_{\mathrm{id},\pm}=q\pm q'$ | The idempotent coordinates |
 | $\mathbb{C}_{\mathrm{spl},\sigma\tau}=\Pi_{\sigma}\mathbb{C}_{\mathrm{spl}}\Pi_{\tau}$ | A Peirce component |
 
 ## Further Reading

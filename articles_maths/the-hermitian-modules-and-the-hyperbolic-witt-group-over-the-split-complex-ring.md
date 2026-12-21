@@ -18,7 +18,7 @@ The form $H(A,C)=A\bar C$ on the ring as a module over itself is the basic examp
 
 ### The Conjugation Exchanges the Two Components
 
-**Proposition.** $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$; the conjugation exchanges the two components of every element, $Q_+\mapsto Q_-$.
+**Proposition.** $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$; the conjugation exchanges the two components of every element, $Q_{\mathrm{id},+}\mapsto Q_{\mathrm{id},-}$.
 
 **Proof.** $\bar j=-j$, so $\overline{\Pi_+}=\tfrac12(1-j)=\Pi_-$, and the conjugation is $\mathbb{R}$-linear and involutive.
 

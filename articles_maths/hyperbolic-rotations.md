@@ -34,10 +34,10 @@ $$
 it is non-degenerate of inertia $(1,1)$, and its null set is the **null cone**
 
 $$
-\{Q : \langle Q\rangle_{*} = 0\} = \{Q : Q_+ = 0 \text{ or } Q_- = 0\}.
+\{Q : \langle Q\rangle_{*} = 0\} = \{Q : Q_{\mathrm{id},+} = 0 \text{ or } Q_{\mathrm{id},-} = 0\}.
 $$
 
-**Proof.** Bilinearity and symmetry follow from the definition through $\langle\cdot,\cdot\rangle_{*}$ and from the explicit formula $qb - q'b'$. The matrix is read off from $g(1,1) = 1$, $g(1,j) = 0$, $g(j,j) = -1$, and $\det G = -1 \neq 0$, so the form is non-degenerate with one positive and one negative square, that is, inertia $(1,1)$. Since $\langle Q\rangle_{*} = Q_+Q_-$, the null set is the union of the two lines $Q_+ = 0$ and $Q_- = 0$.
+**Proof.** Bilinearity and symmetry follow from the definition through $\langle\cdot,\cdot\rangle_{*}$ and from the explicit formula $qb - q'b'$. The matrix is read off from $g(1,1) = 1$, $g(1,j) = 0$, $g(j,j) = -1$, and $\det G = -1 \neq 0$, so the form is non-degenerate with one positive and one negative square, that is, inertia $(1,1)$. Since $\langle Q\rangle_{*} = Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, the null set is the union of the two lines $Q_{\mathrm{id},+} = 0$ and $Q_{\mathrm{id},-} = 0$.
 
 The two null lines are the real spans of $\Pi_+$ and of $\Pi_-$ respectively. They are the lines on which the form vanishes, and equivalently the lines of zero divisors of the ring: a non-zero element is a zero divisor exactly when it lies on the cone.
 
@@ -119,13 +119,13 @@ $$
 {\mathbb{C}_{\mathrm{spl}}}^\times \cong \mathbb{R}_{>0} \times \mathbb{R} \times (\mathbb{Z}/2\mathbb{Z})^2
 $$
 
-as a group, with the isomorphism sending $Q$ to $(\rho, \theta_{\mathrm{hpa}}, \sigma_+, \sigma_-)$ where $\rho = \sqrt{|\langle Q\rangle_{*}|}$, $\sigma_\pm = \operatorname{sgn} Q_\pm \in \{\pm 1\}$ and
+as a group, with the isomorphism sending $Q$ to $(\rho, \theta_{\mathrm{hpa}}, \sigma_+, \sigma_-)$ where $\rho = \sqrt{|\langle Q\rangle_{*}|}$, $\sigma_\pm = \operatorname{sgn} Q_{\mathrm{id},\pm} \in \{\pm 1\}$ and
 
 $$
 Q = \rho\,\big(\sigma_+ \Pi_+ + \sigma_- \Pi_-\big)\exp(\theta_{\mathrm{hpa}} j).
 $$
 
-**Proof.** The map $Q \mapsto (Q_+, Q_-)$ is a ring isomorphism $\mathbb{C}_{\mathrm{spl}} \to \mathbb{R} \times \mathbb{R}$, hence restricts to an isomorphism of groups of invertibles, and $(Q^{-1})_\pm = Q_\pm^{-1}$. Each factor $\mathbb{R}^\times$ is $\mathbb{R}_{>0} \times \{\pm1\}$ through $t \mapsto (|t|, t/|t|)$. Hence ${\mathbb{C}_{\mathrm{spl}}}^\times \cong \mathbb{R}_{>0}^2 \times (\mathbb{Z}/2)^2$, which has four components and is isomorphic to $\mathbb{R}_{>0} \times \mathbb{R} \times (\mathbb{Z}/2)^2$ because $\mathbb{R}_{>0}^2 \cong \mathbb{R}_{>0} \times \mathbb{R}_{>0}$ and $\mathbb{R}_{>0} \cong \mathbb{R}$ by the logarithm. In the coordinates $(Q_+, Q_-)$ the identity component is $Q_+ > 0$, $Q_- > 0$, and the norm there is positive; transporting back through $\exp(\theta_{\mathrm{hpa}} j)$ gives the stated form. The factors of the isomorphism are the two moduli $\lvert Q_+ \rvert, \lvert Q_- \rvert$, written as the geometric mean $\rho$ and the ratio $\exp(2\theta_{\mathrm{hpa}})$, and the two signs $\sigma_\pm$.
+**Proof.** The map $Q \mapsto (Q_{\mathrm{id},+}, Q_{\mathrm{id},-})$ is a ring isomorphism $\mathbb{C}_{\mathrm{spl}} \to \mathbb{R} \times \mathbb{R}$, hence restricts to an isomorphism of groups of invertibles, and $(Q^{-1})_\pm = Q_{\mathrm{id},\pm}^{-1}$. Each factor $\mathbb{R}^\times$ is $\mathbb{R}_{>0} \times \{\pm1\}$ through $t \mapsto (|t|, t/|t|)$. Hence ${\mathbb{C}_{\mathrm{spl}}}^\times \cong \mathbb{R}_{>0}^2 \times (\mathbb{Z}/2)^2$, which has four components and is isomorphic to $\mathbb{R}_{>0} \times \mathbb{R} \times (\mathbb{Z}/2)^2$ because $\mathbb{R}_{>0}^2 \cong \mathbb{R}_{>0} \times \mathbb{R}_{>0}$ and $\mathbb{R}_{>0} \cong \mathbb{R}$ by the logarithm. In the coordinates $(Q_{\mathrm{id},+}, Q_{\mathrm{id},-})$ the identity component is $Q_{\mathrm{id},+} > 0$, $Q_{\mathrm{id},-} > 0$, and the norm there is positive; transporting back through $\exp(\theta_{\mathrm{hpa}} j)$ gives the stated form. The factors of the isomorphism are the two moduli $\lvert Q_{\mathrm{id},+} \rvert, \lvert Q_{\mathrm{id},-} \rvert$, written as the geometric mean $\rho$ and the ratio $\exp(2\theta_{\mathrm{hpa}})$, and the two signs $\sigma_\pm$.
 
 For non-zero $Q$, the factorisation $Q = \rho u$ with $\rho > 0$ and $\langle u\rangle_{*} = \pm 1$ is the **polar decomposition** of a split complex number, the analogue of $Q = \sqrt{\langle Q\rangle_{*}}\,u$ in the complex case, with the circle replaced by the union of the two hyperbolas $N = 1$ and $N = -1$. The group of invertibles is not compact, because the branch $\mathcal{H}^+$ is a hyperbola, and it is abelian, as the multiplicative group of a commutative ring must be.
 
@@ -185,15 +185,15 @@ The angle is the group coordinate of the identity component: it identifies $SO^+
 
 The idempotent decomposition gives the simplest description of a hyperbolic rotation.
 
-**Theorem.** Let $u = \exp(\theta_{\mathrm{hpa}} j) \in \mathcal{H}^+$. In the idempotent coordinates $Q = Q_+\Pi_+ + Q_-\Pi_-$ the rotation $R_u$ acts diagonally:
+**Theorem.** Let $u = \exp(\theta_{\mathrm{hpa}} j) \in \mathcal{H}^+$. In the idempotent coordinates $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$ the rotation $R_u$ acts diagonally:
 
 $$
-R_u : \ (Q_+, Q_-) \longmapsto (\exp(\theta_{\mathrm{hpa}})Q_+, \ \exp(-\theta_{\mathrm{hpa}})Q_-), \qquad u = \exp(\theta_{\mathrm{hpa}})\Pi_+ + \exp(-\theta_{\mathrm{hpa}})\Pi_-.
+R_u : \ (Q_{\mathrm{id},+}, Q_{\mathrm{id},-}) \longmapsto (\exp(\theta_{\mathrm{hpa}})Q_{\mathrm{id},+}, \ \exp(-\theta_{\mathrm{hpa}})Q_{\mathrm{id},-}), \qquad u = \exp(\theta_{\mathrm{hpa}})\Pi_+ + \exp(-\theta_{\mathrm{hpa}})\Pi_-.
 $$
 
-Equivalently, $R_u$ fixes each null line and scales the two primitive idempotents by reciprocal positive factors, and it preserves the product $\langle Q\rangle_{*} = Q_+Q_-$.
+Equivalently, $R_u$ fixes each null line and scales the two primitive idempotents by reciprocal positive factors, and it preserves the product $\langle Q\rangle_{*} = Q_{\mathrm{id},+}Q_{\mathrm{id},-}$.
 
-**Proof.** Since $\Pi_+ j = \Pi_+$ and $\Pi_- j = -\Pi_-$, one has $\exp(\theta_{\mathrm{hpa}} j) = \exp(\theta_{\mathrm{hpa}})\Pi_+ + \exp(-\theta_{\mathrm{hpa}})\Pi_-$. Multiplying a split complex number in the idempotent basis is componentwise, so the action is as stated. The product $Q_+Q_-$ is multiplied by $\exp(\theta_{\mathrm{hpa}})\exp(-\theta_{\mathrm{hpa}}) = 1$; the two null lines $Q_- = 0$ and $Q_+ = 0$ are preserved.
+**Proof.** Since $\Pi_+ j = \Pi_+$ and $\Pi_- j = -\Pi_-$, one has $\exp(\theta_{\mathrm{hpa}} j) = \exp(\theta_{\mathrm{hpa}})\Pi_+ + \exp(-\theta_{\mathrm{hpa}})\Pi_-$. Multiplying a split complex number in the idempotent basis is componentwise, so the action is as stated. The product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ is multiplied by $\exp(\theta_{\mathrm{hpa}})\exp(-\theta_{\mathrm{hpa}}) = 1$; the two null lines $Q_{\mathrm{id},-} = 0$ and $Q_{\mathrm{id},+} = 0$ are preserved.
 
 **Remark.** The name *hyperbolic rotation* records the action on the hyperbola, not a rotation of the Euclidean plane. In the Euclidean coordinates $q, q'$ the map is a squeeze: the lines $q' = \pm q$ are fixed and the hyperbolas $N = \text{const}$ are traced out, with the point $(1,0)$ moving along the branch to $(\cosh\theta_{\mathrm{hpa}}, \sinh\theta_{\mathrm{hpa}})$. Euclidean angles are not preserved; the invariant is the indefinite form $\langle\cdot,\cdot\rangle_{*}$.
 
@@ -311,13 +311,13 @@ $$
 
 whose generator has norm $-1$. These are the two eigenspaces of $S_u$, with eigenvalues $+1$ and $-1$; the norm of a generator, not the norm of an arbitrary element, is what is meant here, the norm varying along each line.
 
-**Proof.** In the idempotent coordinates $u = \exp(\theta_{\mathrm{hpa}})\Pi_+ + \exp(-\theta_{\mathrm{hpa}})\Pi_-$ and $\bar Q = Q_-\Pi_+ + Q_+\Pi_-$, so
+**Proof.** In the idempotent coordinates $u = \exp(\theta_{\mathrm{hpa}})\Pi_+ + \exp(-\theta_{\mathrm{hpa}})\Pi_-$ and $\bar Q = Q_{\mathrm{id},-}\Pi_+ + Q_{\mathrm{id},+}\Pi_-$, so
 
 $$
-S_u(Q) = \exp(\theta_{\mathrm{hpa}})Q_-\, \Pi_+ + \exp(-\theta_{\mathrm{hpa}})Q_+\, \Pi_-.
+S_u(Q) = \exp(\theta_{\mathrm{hpa}})Q_{\mathrm{id},-}\, \Pi_+ + \exp(-\theta_{\mathrm{hpa}})Q_{\mathrm{id},+}\, \Pi_-.
 $$
 
-The fixed condition $S_u(Q) = Q$ is therefore $Q_+ = \exp(\theta_{\mathrm{hpa}})Q_-$, a line in the $(Q_+,Q_-)$-plane; transporting a direction $Q_+ = \exp(\theta_{\mathrm{hpa}})t$, $Q_- = t$ to the coordinates $q = (Q_++Q_-)/2$, $q' = (Q_+-Q_-)/2$ gives $(q,q') = t\,\exp(\theta_{\mathrm{hpa}}/2)(\cosh(\theta_{\mathrm{hpa}}/2),\sinh(\theta_{\mathrm{hpa}}/2))$, which is $L_+$, with norm $t^2\exp(\theta_{\mathrm{hpa}})$ vanishing nowhere on $L_+ \setminus \{0\}$. Because $S_u$ preserves $g$, it preserves the $g$-orthogonal complement $L_+^\perp$, which is one-dimensional and spanned by $(\sinh(\theta_{\mathrm{hpa}}/2),\cosh(\theta_{\mathrm{hpa}}/2))$, a vector of norm $-1$; indeed the two generators are $g$-orthogonal because $\cosh(\theta_{\mathrm{hpa}}/2)\sinh(\theta_{\mathrm{hpa}}/2) - \sinh(\theta_{\mathrm{hpa}}/2)\cosh(\theta_{\mathrm{hpa}}/2) = 0$. The eigenvalues of $S_u$ are the roots of $\lambda^2 - (\operatorname{tr} S_u)\lambda + \det S_u = \lambda^2 - 1$, namely $\pm 1$, so $S_u$ acts on $L_+^\perp$, which the fixed line does not meet, by the eigenvalue $-1$.
+The fixed condition $S_u(Q) = Q$ is therefore $Q_{\mathrm{id},+} = \exp(\theta_{\mathrm{hpa}})Q_{\mathrm{id},-}$, a line in the $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$-plane; transporting a direction $Q_{\mathrm{id},+} = \exp(\theta_{\mathrm{hpa}})t$, $Q_{\mathrm{id},-} = t$ to the coordinates $q = (Q_{\mathrm{id},+}+Q_{\mathrm{id},-})/2$, $q' = (Q_{\mathrm{id},+}-Q_{\mathrm{id},-})/2$ gives $(q,q') = t\,\exp(\theta_{\mathrm{hpa}}/2)(\cosh(\theta_{\mathrm{hpa}}/2),\sinh(\theta_{\mathrm{hpa}}/2))$, which is $L_+$, with norm $t^2\exp(\theta_{\mathrm{hpa}})$ vanishing nowhere on $L_+ \setminus \{0\}$. Because $S_u$ preserves $g$, it preserves the $g$-orthogonal complement $L_+^\perp$, which is one-dimensional and spanned by $(\sinh(\theta_{\mathrm{hpa}}/2),\cosh(\theta_{\mathrm{hpa}}/2))$, a vector of norm $-1$; indeed the two generators are $g$-orthogonal because $\cosh(\theta_{\mathrm{hpa}}/2)\sinh(\theta_{\mathrm{hpa}}/2) - \sinh(\theta_{\mathrm{hpa}}/2)\cosh(\theta_{\mathrm{hpa}}/2) = 0$. The eigenvalues of $S_u$ are the roots of $\lambda^2 - (\operatorname{tr} S_u)\lambda + \det S_u = \lambda^2 - 1$, namely $\pm 1$, so $S_u$ acts on $L_+^\perp$, which the fixed line does not meet, by the eigenvalue $-1$.
 
 **Example.** For $u = 1$ (angle $\theta_{\mathrm{hpa}} = 0$) the reflection is plain conjugation: it fixes the real axis and negates the $j$-axis. For $u = -1$ the reflection is $Q \mapsto -\bar Q$, and direct computation shows that it fixes the imaginary axis $\mathbb{R}j$ and negates the real axis. For $u = \exp(\theta_{\mathrm{hpa}} j)$ with $\theta_{\mathrm{hpa}} \neq 0$, the fixed line is the tilted line $L_+$ above, which is neither of the coordinate axes. In general, for $u = \epsilon \exp(\theta_{\mathrm{hpa}} j)$ with $\epsilon = \pm 1$, the fixed line has a generator of norm $\epsilon$ and the negated line a generator of norm $-\epsilon$; the sign of $u$ exchanges the roles of the two eigenspaces.
 
@@ -420,7 +420,7 @@ So the rotation subgroup is normal and its complement is a single coset, the ext
 
 **Proposition.** The null cone $\{\langle Q\rangle_{*} = 0\}$ is the union of the two lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$; its non-zero elements are exactly the zero divisors of $\mathbb{C}_{\mathrm{spl}}$, and $\Pi_+$ and $\Pi_-$ are the primitive idempotents.
 
-**Proof.** $\langle Q\rangle_{*} = Q_+Q_-$, which vanishes exactly when $Q_+ = 0$ or $Q_- = 0$; these are the lines spanned by $\Pi_-$ and $\Pi_+$ respectively. An element $B$ is a zero divisor exactly when it is not invertible, that is, when $\langle B\rangle_{*} = 0$, by the unit criterion.
+**Proof.** $\langle Q\rangle_{*} = Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, which vanishes exactly when $Q_{\mathrm{id},+} = 0$ or $Q_{\mathrm{id},-} = 0$; these are the lines spanned by $\Pi_-$ and $\Pi_+$ respectively. An element $B$ is a zero divisor exactly when it is not invertible, that is, when $\langle B\rangle_{*} = 0$, by the unit criterion.
 
 The cone is therefore at once the zero-divisor set, the complement of the group of invertibles, the obstruction to the Cauchy integral formula. It is the locus common to the algebra, the analysis and the group theory of the plane.
 
@@ -429,14 +429,14 @@ The cone is therefore at once the zero-divisor set, the complement of the group 
 **Definition.** The four **sectors** of the split plane are the connected components of the complement of the null cone, namely
 
 $$
-\{Q : Q_+ > 0, Q_- > 0\}, \quad \{Q : Q_+ > 0, Q_- < 0\}, \quad \{Q : Q_+ < 0, Q_- > 0\}, \quad \{Q : Q_+ < 0, Q_- < 0\}.
+\{Q : Q_{\mathrm{id},+} > 0, Q_{\mathrm{id},-} > 0\}, \quad \{Q : Q_{\mathrm{id},+} > 0, Q_{\mathrm{id},-} < 0\}, \quad \{Q : Q_{\mathrm{id},+} < 0, Q_{\mathrm{id},-} > 0\}, \quad \{Q : Q_{\mathrm{id},+} < 0, Q_{\mathrm{id},-} < 0\}.
 $$
 
-They are indexed by the pair of signs $(\operatorname{sgn} Q_+, \operatorname{sgn} Q_-)$, and $\langle\cdot,\cdot\rangle_{*}$ has the sign of the product.
+They are indexed by the pair of signs $(\operatorname{sgn} Q_{\mathrm{id},+}, \operatorname{sgn} Q_{\mathrm{id},-})$, and $\langle\cdot,\cdot\rangle_{*}$ has the sign of the product.
 
-**Theorem.** Every hyperbolic rotation $R_u$ preserves each of the four strata. A reflection $S_u$ with $u \in \mathcal{H}^+$ preserves the two sectors in which $Q_+$ and $Q_-$ have the same sign and interchanges the two in which they have opposite signs. Every isometry of $\langle\cdot,\cdot\rangle_{*}$ preserves the value of $\langle\cdot,\cdot\rangle_{*}$, hence its sign, and the sign of $\langle\cdot,\cdot\rangle_{*}$ is positive exactly on the two sectors with $Q_+Q_- > 0$.
+**Theorem.** Every hyperbolic rotation $R_u$ preserves each of the four strata. A reflection $S_u$ with $u \in \mathcal{H}^+$ preserves the two sectors in which $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$ have the same sign and interchanges the two in which they have opposite signs. Every isometry of $\langle\cdot,\cdot\rangle_{*}$ preserves the value of $\langle\cdot,\cdot\rangle_{*}$, hence its sign, and the sign of $\langle\cdot,\cdot\rangle_{*}$ is positive exactly on the two sectors with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} > 0$.
 
-**Proof.** $R_u$ multiplies $Q_+$ by $\exp(\theta_{\mathrm{hpa}}) > 0$ and $Q_-$ by $\exp(-\theta_{\mathrm{hpa}}) > 0$, so both signs are unchanged and $\langle Q\rangle_{*} = Q_+Q_-$ is unchanged in value. The conjugation $\bar\cdot$ interchanges $Q_+$ and $Q_-$, so it interchanges the two signs; multiplying by $u \in \mathcal{H}^+$ changes neither sign, and $u_+u_- = \langle u\rangle_{*} = 1$, so $S_u$ maps the sign pair $(s_+, s_-)$ to $(s_-, s_+)$ and leaves the product $Q_+Q_-$ unchanged. Hence the equal-sign sectors are preserved and the opposite-sign sectors are swapped. All isometries preserve $\langle\cdot,\cdot\rangle_{*}$ by definition of $O(1,1)$.
+**Proof.** $R_u$ multiplies $Q_{\mathrm{id},+}$ by $\exp(\theta_{\mathrm{hpa}}) > 0$ and $Q_{\mathrm{id},-}$ by $\exp(-\theta_{\mathrm{hpa}}) > 0$, so both signs are unchanged and $\langle Q\rangle_{*} = Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ is unchanged in value. The conjugation $\bar\cdot$ interchanges $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$, so it interchanges the two signs; multiplying by $u \in \mathcal{H}^+$ changes neither sign, and $u_+u_- = \langle u\rangle_{*} = 1$, so $S_u$ maps the sign pair $(s_+, s_-)$ to $(s_-, s_+)$ and leaves the product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ unchanged. Hence the equal-sign sectors are preserved and the opposite-sign sectors are swapped. All isometries preserve $\langle\cdot,\cdot\rangle_{*}$ by definition of $O(1,1)$.
 
 So the identity component of the isometry group acts on the four strata trivially at the level of the discrete invariant, while the reflection coset acts by the swap on the two mixed-sign sectors, and the group of components of $O(1,1)$ is $(\mathbb{Z}/2\mathbb{Z})^2$, one factor for the branch of $u$ and one for the determinant.
 
@@ -469,7 +469,7 @@ The complex rotation group is compact and the angle is periodic, so a rotation i
 
 The split plane carries the indefinite **norm** $\langle q+jq'\rangle_{*} = q^2 - q'{}^2$ of inertia $(1,1)$ and its **polar form** $g(Q,B) = qb - q'b'$. The **isometries** of $\langle\cdot,\cdot\rangle_{*}$ are exactly the maps $Q \mapsto uQ$ and $Q \mapsto u\bar Q$ with $\langle u\rangle_{*} = 1$; the first family is the rotation subgroup with determinant $1$ and the second the reflection coset with determinant $-1$. The **group of invertibles** ${\mathbb{C}_{\mathrm{spl}}}^\times$ is the complement of the null cone, with four components and polar decomposition $Q = \rho u$, $\rho > 0$, $\langle u\rangle_{*} = \pm 1$.
 
-The **unit hyperbola** $\mathcal{H} = \{\langle Q\rangle_{*} = 1\}$ has two branches, parametrised by the **hyperbolic angle** through $u = \exp(\theta_{\mathrm{hpa}} j) = \cosh\theta_{\mathrm{hpa}} + j\sinh\theta_{\mathrm{hpa}}$, and $\mathcal{H}^+ \cong \mathbb{R}$ via the additive angle. The **hyperbolic rotation** $R_u(Q) = uQ$ is an isometry, realises $\mathcal{H}$ as $SO(1,1)$ through $u \mapsto R_u$, and in the idempotent coordinates is the diagonal map $(Q_+, Q_-) \mapsto (\exp(\theta_{\mathrm{hpa}})Q_+, \exp(-\theta_{\mathrm{hpa}})Q_-)$, a squeeze that preserves the product $Q_+Q_-$ and hence the form. The composition law is the addition of angles, $SO^+(1,1) \cong (\mathbb{R},+)$, and the group law transported to the interval $(-1,1)$ by $s = \tanh\theta_{\mathrm{hpa}}$ is $s \star t = (s+t)/(1+st)$. The Lie algebra is $\mathrm{SO}(1,1) = \mathbb{R}J$ with $J^2 = I$, and the exponential is a bijection onto the identity component.
+The **unit hyperbola** $\mathcal{H} = \{\langle Q\rangle_{*} = 1\}$ has two branches, parametrised by the **hyperbolic angle** through $u = \exp(\theta_{\mathrm{hpa}} j) = \cosh\theta_{\mathrm{hpa}} + j\sinh\theta_{\mathrm{hpa}}$, and $\mathcal{H}^+ \cong \mathbb{R}$ via the additive angle. The **hyperbolic rotation** $R_u(Q) = uQ$ is an isometry, realises $\mathcal{H}$ as $SO(1,1)$ through $u \mapsto R_u$, and in the idempotent coordinates is the diagonal map $(Q_{\mathrm{id},+}, Q_{\mathrm{id},-}) \mapsto (\exp(\theta_{\mathrm{hpa}})Q_{\mathrm{id},+}, \exp(-\theta_{\mathrm{hpa}})Q_{\mathrm{id},-})$, a squeeze that preserves the product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ and hence the form. The composition law is the addition of angles, $SO^+(1,1) \cong (\mathbb{R},+)$, and the group law transported to the interval $(-1,1)$ by $s = \tanh\theta_{\mathrm{hpa}}$ is $s \star t = (s+t)/(1+st)$. The Lie algebra is $\mathrm{SO}(1,1) = \mathbb{R}J$ with $J^2 = I$, and the exponential is a bijection onto the identity component.
 
 The **reflection** $S_u(Q) = u\bar Q$ has determinant $-1$, is an involution, fixes a line pointwise and negates the $g$-orthogonal line, interchanges the two null lines, and satisfies $S_uS_v = R_{u\bar v}$: the composition of two reflections is the rotation whose angle is the difference of their angles. Every element of $O(1,1)$ is a product of at most two reflections, since $R_u = S_uS_1$, and the reflections form exactly two conjugacy classes, one for each branch of $\mathcal{H}$, because conjugation sends $S_u$ to $S_{B^2u}$ or to $S_{B^2\bar u}$ and $B^2$ always lies in $\mathcal{H}^+$. The orthogonal group has **four components**, $O(1,1) \cong SO(1,1) \rtimes \mathbb{Z}/2$ with $SO(1,1) \cong \mathbb{R} \times \mathbb{Z}/2$, its centre is $\{\pm I\}$, and the null cone, which is the zero-divisor set, divides the plane into four strata that the rotations preserve and the reflections swap.
 
@@ -485,7 +485,7 @@ The **reflection** $S_u(Q) = u\bar Q$ has determinant $-1$, is an involution, fi
 | $G = \operatorname{diag}(1,-1)$ | Matrix of $g$ in the basis $\{1,j\}$ |
 | $\{\langle Q\rangle_{*} = 0\}$ | Null cone, the zero-divisor set |
 | $\Pi_+ = \tfrac12(1+j), \ \Pi_- = \tfrac12(1-j)$ | Idempotents, $\Pi_\pm^2 = \Pi_\pm$, $\Pi_+\Pi_- = 0$ |
-| $Q = Q_+\Pi_+ + Q_-\Pi_-$, $Q_+ = q+q'$, $Q_- = q-q'$ | Idempotent decomposition and coordinates |
+| $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$, $Q_{\mathrm{id},+} = q+q'$, $Q_{\mathrm{id},-} = q-q'$ | Idempotent decomposition and coordinates |
 | ${\mathbb{C}_{\mathrm{spl}}}^\times$, $\mathbb{R}^\times$ | Groups of invertibles of $\mathbb{C}_{\mathrm{spl}}$ and of $\mathbb{R}$; $\mathbb{R}_{>0}$ the positive reals |
 | $\mathbb{Z}/2\mathbb{Z}$, $\rtimes$ | The two-element group, and the semidirect product |
 | $O(1,1)$ | Orthogonal group of $\langle\cdot,\cdot\rangle_{*}$ |
@@ -493,7 +493,7 @@ The **reflection** $S_u(Q) = u\bar Q$ has determinant $-1$, is an involution, fi
 | $\mathcal{H} = \{\langle Q\rangle_{*} = 1\}$, $\mathcal{H}^\pm$ | Unit hyperbola and its two branches |
 | $\theta_{\mathrm{hpa}}$ | Hyperbolic angle (the rapidity), defined on all of $\mathcal{H}$ |
 | $\epsilon = \pm 1$ | Branch sign of an invertible element, $u = \epsilon\, \exp(\theta_{\mathrm{hpa}} j)$; a second unit's sign is written $\eta$ |
-| $\sigma_\pm = \operatorname{sgn} Q_\pm$ | Signs of the idempotent coordinates of an invertible element |
+| $\sigma_\pm = \operatorname{sgn} Q_{\mathrm{id},\pm}$ | Signs of the idempotent coordinates of an invertible element |
 | $\exp(\theta_{\mathrm{hpa}} j) = \cosh\theta_{\mathrm{hpa}} + j\sinh\theta_{\mathrm{hpa}}$ | Split exponential of an angle |
 | $R_u(Q) = uQ$ | Hyperbolic rotation determined by $u$ |
 | $M_{\mathrm{hpa},\theta} = \begin{pmatrix}\cosh\theta_{\mathrm{hpa}} & \sinh\theta_{\mathrm{hpa}}\\ \sinh\theta_{\mathrm{hpa}} & \cosh\theta_{\mathrm{hpa}}\end{pmatrix}$ | Matrix of $R_{\exp(\theta_{\mathrm{hpa}} j)}$ |

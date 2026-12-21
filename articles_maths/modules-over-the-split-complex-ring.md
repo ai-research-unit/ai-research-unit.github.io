@@ -24,7 +24,7 @@ orthogonal, $\Pi_+\Pi_-=0$, and summing to $1$. The idempotent $\Pi_+$ is not $0
 
 **Theorem.** $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$ as a direct sum of two ideals, and each ideal is isomorphic to $\mathbb{R}$ as a ring, with $\Pi_\pm$ as its unit.
 
-**Proof.** Every element is $Q=Q_+\Pi_++Q_-\Pi_-$ with $Q_\pm\in\mathbb{R}$, uniquely, and the product is componentwise, $QR=(Q_+R_+)\Pi_++(Q_-R_-)\Pi_-$. The map $Q\mapsto Q_+$ is a ring homomorphism onto $\mathbb{R}$, and the map $Q\mapsto(Q_+,Q_-)$ is an isomorphism onto $\mathbb{R}\times\mathbb{R}$.
+**Proof.** Every element is $Q=Q_{\mathrm{id},+}\Pi_++Q_{\mathrm{id},-}\Pi_-$ with $Q_{\mathrm{id},\pm}\in\mathbb{R}$, uniquely, and the product is componentwise, $QR=(Q_{\mathrm{id},+}R_+)\Pi_++(Q_{\mathrm{id},-}R_-)\Pi_-$. The map $Q\mapsto Q_{\mathrm{id},+}$ is a ring homomorphism onto $\mathbb{R}$, and the map $Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is an isomorphism onto $\mathbb{R}\times\mathbb{R}$.
 
 ### The Two Homomorphisms
 
@@ -37,10 +37,10 @@ The two projections are the two ring homomorphisms of $\mathbb{C}_{\mathrm{spl}}
 **Theorem.** A finitely generated module over $\mathbb{C}_{\mathrm{spl}}$ is a pair $(V_+,V_-)$ of real vector spaces, and the module structure is
 
 $$
-Q\cdot(x_+,x_-)=(Q_+x_+,Q_-x_-) .
+Q\cdot(x_+,x_-)=(Q_{\mathrm{id},+}x_+,Q_{\mathrm{id},-}x_-) .
 $$
 
-**Proof.** Evaluation at $\Pi_+$ and at $\Pi_-$ gives two real vector spaces $V_\pm=\Pi_\pm M$, and $M=V_+\oplus V_-$ because $\Pi_++\Pi_-=1$ and $\Pi_+\Pi_-=0$. The action of $Q$ on $V_+$ is the multiplication by the scalar $Q_+$, and on $V_-$ by $Q_-$.
+**Proof.** Evaluation at $\Pi_+$ and at $\Pi_-$ gives two real vector spaces $V_\pm=\Pi_\pm M$, and $M=V_+\oplus V_-$ because $\Pi_++\Pi_-=1$ and $\Pi_+\Pi_-=0$. The action of $Q$ on $V_+$ is the multiplication by the scalar $Q_{\mathrm{id},+}$, and on $V_-$ by $Q_{\mathrm{id},-}$.
 
 ### The Equivalence of Categories
 
@@ -134,7 +134,7 @@ Over a field every module is free, so every module is a direct sum of copies of 
 
 ### The Two Types
 
-Over $\mathbb{C}_{\mathrm{spl}}$ the module $S_+$ is the type of the modules that are not free, and it has no counterpart over a field. It is one-dimensional over $\mathbb{R}$, it is the image of an idempotent, and it is the module of the projection $Q\mapsto Q_+$. The theory of the ring is the theory of these modules: what the Peirce decomposition does to the algebra, the same decomposition does to the modules.
+Over $\mathbb{C}_{\mathrm{spl}}$ the module $S_+$ is the type of the modules that are not free, and it has no counterpart over a field. It is one-dimensional over $\mathbb{R}$, it is the image of an idempotent, and it is the module of the projection $Q\mapsto Q_{\mathrm{id},+}$. The theory of the ring is the theory of these modules: what the Peirce decomposition does to the algebra, the same decomposition does to the modules.
 
 ## Summary
 
@@ -153,7 +153,7 @@ The linear algebra that carries over is the linear algebra of pairs: matrices ar
 | $S_\pm=\mathbb{R}\Pi_\pm$ | The two simple modules |
 | $(V_+,V_-)$ | A finitely generated module, a pair of real spaces |
 | $(\dim V_+,\dim V_-)$ | The rank pair, the complete invariant |
-| $Q\cdot(x_+,x_-)=(Q_+x_+,Q_-x_-)$ | The action, diagonal |
+| $Q\cdot(x_+,x_-)=(Q_{\mathrm{id},+}x_+,Q_{\mathrm{id},-}x_-)$ | The action, diagonal |
 | $\mathrm{rank}(n,n)$ | The free modules |
 | $\mathrm{projective}$ | All modules, by semisimplicity |
 

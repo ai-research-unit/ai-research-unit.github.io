@@ -4,7 +4,7 @@
 
 The split-complex ring is the product of two copies of its base, and its spectrum is therefore a set of two points. This article reads the algebra through that set: the two characters, which are the two idempotent coordinates; the spectrum with its topology; the étale structure of rank two that makes the algebra a product and not a field; the exchange of the two points, which is the only automorphism; and the form the Galois correspondence takes when the base is not extended but split.
 
-The algebra is $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^2=1$, with $\Pi_\pm=\tfrac12(1\pm j)$ and the idempotent coordinates $Q_\pm=q\pm q'$. The algebra and the idempotents are *Split-Complex Algebra* and *Square Roots of One and the Idempotents of the Split-Complex Algebra*; the involution is *The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space*; the ideals are *Ideals and Peirce Decomposition of the Split-Complex Algebra*. The comparison throughout is with *Galois Theory of $\mathbb{C}/\mathbb{R}$*, of which this article is the split counterpart.
+The algebra is $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^2=1$, with $\Pi_\pm=\tfrac12(1\pm j)$ and the idempotent coordinates $Q_{\mathrm{id},\pm}=q\pm q'$. The algebra and the idempotents are *Split-Complex Algebra* and *Square Roots of One and the Idempotents of the Split-Complex Algebra*; the involution is *The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space*; the ideals are *Ideals and Peirce Decomposition of the Split-Complex Algebra*. The comparison throughout is with *Galois Theory of $\mathbb{C}/\mathbb{R}$*, of which this article is the split counterpart.
 
 ## The Characters
 

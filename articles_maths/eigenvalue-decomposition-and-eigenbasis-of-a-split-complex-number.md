@@ -7,9 +7,9 @@ The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[x]/(x^2-1)=\math
 $$
 Q=\lambda_+\Pi_+ + \lambda_-\Pi_-,
 \qquad
-\lambda_+=q+q'=Q_+,
+\lambda_+=q+q'=Q_{\mathrm{id},+},
 \quad
-\lambda_-=q-q'=Q_-,
+\lambda_-=q-q'=Q_{\mathrm{id},-},
 $$
 
 Here the coefficients $\lambda_\pm$ are the eigenvalues and the idempotents $\Pi_\pm$ are the eigenprojections. The eigenvalues are therefore the idempotent coordinates, and their values are displayed with them throughout. The article is the two-dimensional commutative counterpart of *The Biquaternion Eigenvalue Decomposition* and the real analogue of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*. The general definition, the existence theorem and the uniqueness theorem are those of *The Eigenvalue Decomposition of an Element*. The split-complex content is that, in the distinct case, the eigenprojections are the standard idempotents $\Pi_\pm$, that these idempotents are central, and that the Peirce decomposition relative to either of them is the decomposition of the whole algebra. There is no vector part, the generator $j$ is part of the presentation rather than a root extracted from the element, and there is no continuous family of idempotents: the algebra has exactly four idempotents, and the nontrivial pair is unique.
@@ -31,7 +31,7 @@ Here the coefficients $\lambda_\pm$ are the eigenvalues and the idempotents $\Pi
 | Spinor spaces | $S_\pm=\mathbb{R}\Pi_\pm$, two real lines; one real spinor coordinate per Peirce copy |
 | Group of invertibles | ${\mathbb{C}_{\mathrm{spl}}}^\times\cong\mathbb{R}^\times\times\mathbb{R}^\times$ |
 
-**Conventions.** The notation is fixed in *Algebra and Element Conventions*: the algebra is $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[x]/(x^2-1)$, with basis $1,j$, $j^2=+1$, general element $Q=q+jq'$ with $q=\operatorname{Re}Q$ and $q'=\operatorname{Im}Q$, conjugate $\bar Q=q-jq'$, idempotents $\Pi_\pm=\tfrac12(1\pm j)$ and idempotent coordinates $Q_\pm=q\pm q'$, so that $Q=Q_+\Pi_+ + Q_-\Pi_-$. The norm is $\langle Q\rangle_{*}=Q\bar Q=q^2-q'{}^2$. The eigenvalues are written $\lambda_\pm=Q_\pm=q\pm q'$; a test scalar in the definition of an eigenvalue is written $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues. The two spinor spaces are $S_\pm=\mathbb{R}\Pi_\pm$, with real spinor coordinates $a_1,a_2$, the two diagonal entries of the matrix in the eigenbasis; after complexification the coefficients are complex. The base is $\mathbb{R}$, as throughout the category.
+**Conventions.** The notation is fixed in *Algebra and Element Conventions*: the algebra is $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[x]/(x^2-1)$, with basis $1,j$, $j^2=+1$, general element $Q=q+jq'$ with $q=\operatorname{Re}Q$ and $q'=\operatorname{Im}Q$, conjugate $\bar Q=q-jq'$, idempotents $\Pi_\pm=\tfrac12(1\pm j)$ and idempotent coordinates $Q_{\mathrm{id},\pm}=q\pm q'$, so that $Q=Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$. The norm is $\langle Q\rangle_{*}=Q\bar Q=q^2-q'{}^2$. The eigenvalues are written $\lambda_\pm=Q_{\mathrm{id},\pm}=q\pm q'$; a test scalar in the definition of an eigenvalue is written $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues. The two spinor spaces are $S_\pm=\mathbb{R}\Pi_\pm$, with real spinor coordinates $a_1,a_2$, the two diagonal entries of the matrix in the eigenbasis; after complexification the coefficients are complex. The base is $\mathbb{R}$, as throughout the category.
 
 **Boundaries.** The complex case is the subject of *Eigenvalues and Diagonalisation*; the reduced biquaternion case is *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; the biquaternion case is *The Biquaternion Eigenvalue Decomposition*; the Peirce and ideal theory is *Ideals and Peirce Decomposition of the Split-Complex Algebra*; the exponential and the logarithm built on the decomposition are those of *Split-Complex Exponential and Lie Group Structure*; and the polar forms are those of *Modulus–Unit Polar Decomposition of Split-Complex Numbers* and *Polar Decomposition of Split-Complex Numbers*. The general definition, existence and uniqueness of the eigenvalue decomposition are those of *The Eigenvalue Decomposition of an Element* and are not restated.
 
@@ -39,16 +39,16 @@ Here the coefficients $\lambda_\pm$ are the eigenvalues and the idempotents $\Pi
 
 **Definition.** Let $Q\in\mathbb{C}_{\mathrm{spl}}$. A real number $\mu$ is an **eigenvalue** of $Q$ if $Q-\mu$ is not invertible in $\mathbb{C}_{\mathrm{spl}}$; the set of eigenvalues is the **spectrum** $\sigma(Q)$. This is the definition of *The Eigenvalue Decomposition of an Element*, §*The Eigenvalues of an Element*.
 
-**Notation.** The two eigenvalues are written $\lambda_\pm=q\pm q'$ when their values are exhibited, and $Q_\pm$ when they are read as idempotent coordinates. The test scalar of the definition is $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues.
+**Notation.** The two eigenvalues are written $\lambda_\pm=q\pm q'$ when their values are exhibited, and $Q_{\mathrm{id},\pm}$ when they are read as idempotent coordinates. The test scalar of the definition is $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues.
 
 **Theorem.** The spectrum of $Q=q+jq'$ is
 
 $$
 \boxed{\;\sigma(Q)=\{\lambda_+,\lambda_-\},
 \qquad
-\lambda_+=q+q'=Q_+,
+\lambda_+=q+q'=Q_{\mathrm{id},+},
 \qquad
-\lambda_-=q-q'=Q_-\;}.
+\lambda_-=q-q'=Q_{\mathrm{id},-}\;}.
 $$
 
 Thus the two eigenvalues are the two idempotent coordinates, and their sum and product are
@@ -710,9 +710,9 @@ $$
 The eigenvalues are the two values
 
 $$
-\lambda_+=q+q'=Q_+,
+\lambda_+=q+q'=Q_{\mathrm{id},+},
 \qquad
-\lambda_-=q-q'=Q_-,
+\lambda_-=q-q'=Q_{\mathrm{id},-},
 $$
 
 which are real; they are distinct exactly when $q'\neq0$. In that case the idempotents are primitive, orthogonal, complete and central, and they are the eigenprojections. The decomposition is then unique up to the exchange of the two labels.
@@ -782,7 +782,7 @@ Read down a column for one algebra and across a row for one concept. The rows do
 | $\langle Q\rangle_{*}=Q\bar Q=q^2-q'{}^2=\lambda_+\lambda_-$ | Norm, inertia $(1,1)$ |
 | $2q=\lambda_++\lambda_-$ | Doubled real part |
 | $\Pi_\pm=\tfrac12(1\pm j)$ | Standard idempotents; the eigenprojections when $q'\neq0$ |
-| $Q_\pm=q\pm q'$ | Idempotent coordinates, equal to the eigenvalues: $Q_\pm=\lambda_\pm$ |
+| $Q_{\mathrm{id},\pm}=q\pm q'$ | Idempotent coordinates, equal to the eigenvalues: $Q_{\mathrm{id},\pm}=\lambda_\pm$ |
 | $\lambda_\pm=q\pm q'$ | Eigenvalues, with $\lambda_+=q+q'$ and $\lambda_-=q-q'$ |
 | $\sigma(Q)=\{\lambda_+,\lambda_-\}=\{q+q',q-q'\}$ | Spectrum |
 | $p_Q(X)=X^2-2qX+\langle Q\rangle_{*}=(X-\lambda_+)(X-\lambda_-)$ | Characteristic polynomial |

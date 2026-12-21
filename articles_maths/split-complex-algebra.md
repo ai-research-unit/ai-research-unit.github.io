@@ -233,13 +233,13 @@ This is the **split complex decomposition** of a split complex number. It expres
 The idempotent decomposition is the second natural decomposition of $\mathbb{C}_{\mathrm{spl}}$, and it is not the eigenspace decomposition of an involution:
 
 $$
-Q = Q_+ \Pi_+ + Q_- \Pi_-, \qquad Q_+ = q + q', \quad Q_- = q - q'.
+Q = Q_{\mathrm{id},+} \Pi_+ + Q_{\mathrm{id},-} \Pi_-, \qquad Q_{\mathrm{id},+} = q + q', \quad Q_{\mathrm{id},-} = q - q'.
 $$
 
 The two components are obtained from the idempotents:
 
 $$
-Q_+ = Q \Pi_+, \qquad Q_- = Q \Pi_-,
+Q_{\mathrm{id},+} = Q \Pi_+, \qquad Q_{\mathrm{id},-} = Q \Pi_-,
 $$
 
 which, since $\mathbb{C}_{\mathrm{spl}}$ is commutative, is unambiguous.
@@ -255,7 +255,7 @@ where $\mathbb{C}_{\mathrm{spl}} \Pi_+$ and $\mathbb{C}_{\mathrm{spl}} \Pi_-$ ar
 The idempotent decomposition and the split complex decomposition are related by
 
 $$
-Q_+ = Q_r + Q_i, \qquad Q_- = Q_r - Q_i.
+Q_{\mathrm{id},+} = Q_r + Q_i, \qquad Q_{\mathrm{id},-} = Q_r - Q_i.
 $$
 
 So the idempotent components are the sum and difference of the real and imaginary parts.
@@ -276,13 +276,13 @@ $$
 
 so $1+j$ and $1-j$ are non-zero elements with zero product, and $\mathbb{C}_{\mathrm{spl}}$ is not a domain.
 
-**Proposition.** Write $Q = Q_+\Pi_+ + Q_-\Pi_-$ in the idempotent basis, with $Q$ not both coordinates zero. Then $Q$ is a zero divisor if and only if one of $Q_+, Q_-$ vanishes; if both are nonzero then $Q$ is invertible, with inverse
+**Proposition.** Write $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$ in the idempotent basis, with $Q$ not both coordinates zero. Then $Q$ is a zero divisor if and only if one of $Q_{\mathrm{id},+}, Q_{\mathrm{id},-}$ vanishes; if both are nonzero then $Q$ is invertible, with inverse
 
 $$
-\boxed{\; Q^{-1} = Q_+^{-1}\Pi_+ + Q_-^{-1}\Pi_- \;}.
+\boxed{\; Q^{-1} = Q_{\mathrm{id},+}^{-1}\Pi_+ + Q_{\mathrm{id},-}^{-1}\Pi_- \;}.
 $$
 
-**Proof.** In the idempotent basis multiplication is componentwise, $QB = Q_+B_+\Pi_+ + Q_-B_-\Pi_-$. If $Q_+ = 0$ then $Q\Pi_+ = Q_-\Pi_-\Pi_+ = 0$ with $\Pi_+ \neq 0$, so $Q$ is a zero divisor, and symmetrically for $Q_- = 0$. If both coordinates are nonzero, the displayed formula gives $Q Q^{-1} = \Pi_+ + \Pi_- = 1$, so $Q$ is invertible, and an invertible element is never a zero divisor.
+**Proof.** In the idempotent basis multiplication is componentwise, $QB = Q_{\mathrm{id},+}B_+\Pi_+ + Q_{\mathrm{id},-}B_-\Pi_-$. If $Q_{\mathrm{id},+} = 0$ then $Q\Pi_+ = Q_{\mathrm{id},-}\Pi_-\Pi_+ = 0$ with $\Pi_+ \neq 0$, so $Q$ is a zero divisor, and symmetrically for $Q_{\mathrm{id},-} = 0$. If both coordinates are nonzero, the displayed formula gives $Q Q^{-1} = \Pi_+ + \Pi_- = 1$, so $Q$ is invertible, and an invertible element is never a zero divisor.
 
 So the zero divisors are exactly the non-zero elements of the two idempotent lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$, and the non-invertibles of $\mathbb{C}_{\mathrm{spl}}$ are $0$ together with the zero divisors. The classification of the zero-divisor set, its two families and its relation to the isotropic cone are the subject of *Zero Divisors of the Split-Complex Algebra*; the criterion by the norm belongs to *Norm and Invertibility in the General Split-Complex Algebra*, where the norm, the Hermitian form and the inner product — a form and a distance — are treated.
 
@@ -290,9 +290,9 @@ So the zero divisors are exactly the non-zero elements of the two idempotent lin
 
 The split complex algebra $\mathbb{C}_{\mathrm{spl}}$ is the two-dimensional real algebra with basis $1$, $j$ and the relation $j^2 = +1$. It is commutative, associative and unital, and it is not a field: it has zero divisors. A general element is written $Q = q + j q'$, and the algebra is $\mathbb{R}[x]/(x^2-1)$.
 
-Split complex conjugation sends $q + j q'$ to $q - j q'$; it is the unique non-trivial involution, and the idempotent conjugation coincides with it, so the conjugation group is $\mathbb{Z}/2$. Its fixed points form the real subspace $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ and its anti-fixed points the split imaginary subspace $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$; these are the eigenspaces for the eigenvalues $+1$ and $-1$, and every split complex number decomposes uniquely as a real part plus an imaginary part. The algebra carries a second natural decomposition, which the complex case does not have: the idempotent decomposition $Q = Q_+\Pi_+ + Q_-\Pi_-$, where $\Pi_\pm = (1 \pm j)/2$ are the two nontrivial idempotents and $Q_\pm = q \pm q'$. The two components are independent ring homomorphisms, so $\mathbb{C}_{\mathrm{spl}}$ is the direct sum $\mathbb{R} \oplus \mathbb{R}$.
+Split complex conjugation sends $q + j q'$ to $q - j q'$; it is the unique non-trivial involution, and the idempotent conjugation coincides with it, so the conjugation group is $\mathbb{Z}/2$. Its fixed points form the real subspace $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ and its anti-fixed points the split imaginary subspace $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$; these are the eigenspaces for the eigenvalues $+1$ and $-1$, and every split complex number decomposes uniquely as a real part plus an imaginary part. The algebra carries a second natural decomposition, which the complex case does not have: the idempotent decomposition $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$, where $\Pi_\pm = (1 \pm j)/2$ are the two nontrivial idempotents and $Q_{\mathrm{id},\pm} = q \pm q'$. The two components are independent ring homomorphisms, so $\mathbb{C}_{\mathrm{spl}}$ is the direct sum $\mathbb{R} \oplus \mathbb{R}$.
 
-The algebra has zero divisors: $(1+j)(1-j) = 0$, and in the idempotent basis a non-zero element $Q = Q_+\Pi_+ + Q_-\Pi_-$ is a zero divisor exactly when one of its two coordinates vanishes, while it is invertible with $Q^{-1} = Q_+^{-1}\Pi_+ + Q_-^{-1}\Pi_-$ exactly when both are nonzero. The zero divisors are therefore the non-zero elements of the two idempotent lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$, classified in *Zero Divisors of the Split-Complex Algebra*. The norm, the Hermitian form and the inner product are a form and a distance and belong to *Norm and Invertibility in the General Split-Complex Algebra*.
+The algebra has zero divisors: $(1+j)(1-j) = 0$, and in the idempotent basis a non-zero element $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$ is a zero divisor exactly when one of its two coordinates vanishes, while it is invertible with $Q^{-1} = Q_{\mathrm{id},+}^{-1}\Pi_+ + Q_{\mathrm{id},-}^{-1}\Pi_-$ exactly when both are nonzero. The zero divisors are therefore the non-zero elements of the two idempotent lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$, classified in *Zero Divisors of the Split-Complex Algebra*. The norm, the Hermitian form and the inner product are a form and a distance and belong to *Norm and Invertibility in the General Split-Complex Algebra*.
 
 ## Summary of Notation
 
@@ -308,7 +308,7 @@ The algebra has zero divisors: $(1+j)(1-j) = 0$, and in the idempotent basis a n
 | $\tilde{Q} = \bar{Q}$ | Idempotent conjugate; equal to $\bar{Q}$ |
 | $\Pi_+ = (1 + j)/2$ | Positive idempotent |
 | $\Pi_- = (1 - j)/2$ | Negative idempotent |
-| $Q = Q_+ \Pi_+ + Q_- \Pi_-$ | Idempotent decomposition, $Q_\pm = q \pm q'$ |
+| $Q = Q_{\mathrm{id},+} \Pi_+ + Q_{\mathrm{id},-} \Pi_-$ | Idempotent decomposition, $Q_{\mathrm{id},\pm} = q \pm q'$ |
 | $\operatorname{ann}(Q)$ | Annihilator, the ideal $\{B : QB = 0\}$ |
 | $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | Real subspace, fixed-point set of $\bar{\cdot}$ |
 | $j \mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | Split imaginary subspace, $-1$ eigenspace of $\bar{\cdot}$ |

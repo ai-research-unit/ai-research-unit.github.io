@@ -2,9 +2,9 @@
 
 ## Introduction
 
-Two predicates cut the split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ into four strata: the reduced norm $\Delta=|Q_+|^2|Q_-|^2$ is zero or non-zero, and the reduced characteristic polynomial $p_{\tilde Q}=p_+p_-$ has a repeated root or not. The four strata are the **strata** $\Sigma_{ij}$, with $i=1$ for $\Delta\neq0$ and $j=1$ for Radiality. Three of them are non-empty; the fourth, $\Sigma_{01}$, is empty. This article defines the strata, proves that three are non-empty and one is empty, and describes each one with its dimension and closure. The spectral criterion is *[Radial and Non-Radial Splits in the Split-Biquaternion Algebra](radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html)*; the comparison is *[The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra](the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html)*.
+Two predicates cut the split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ into four strata: the reduced norm $\Delta=|\tilde Q_{+}|^2|\tilde Q_{-}|^2$ is zero or non-zero, and the reduced characteristic polynomial $p_{\tilde Q}=p_+p_-$ has a repeated root or not. The four strata are the **strata** $\Sigma_{ij}$, with $i=1$ for $\Delta\neq0$ and $j=1$ for Radiality. Three of them are non-empty; the fourth, $\Sigma_{01}$, is empty. This article defines the strata, proves that three are non-empty and one is empty, and describes each one with its dimension and closure. The spectral criterion is *[Radial and Non-Radial Splits in the Split-Biquaternion Algebra](radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html)*; the comparison is *[The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra](the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html)*.
 
-**Conventions.** The split complex unit is $j$, with $j^2=1$, and $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$. An element is $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$ with $Q_\pm=t_\pm+\vec q_\pm$, $t_\pm\in\mathbb{R}$, $\vec q_\pm=\sum_k q_{\pm k}\vec e_k$, $|\vec q_\pm|^2=\sum_k q_{\pm k}^2$, and $|Q_\pm|^2=t_\pm^2+|\vec q_\pm|^2$. The reduced norm is $\Delta=|Q_+|^2|Q_-|^2$. The spectrum is $\{t_+\pm i|\vec q_+|\}\cup\{t_-\pm i|\vec q_-|\}$, and a repeated root occurs exactly when $\vec q_+=0$, or $\vec q_-=0$, or $t_+=t_-$ and $|\vec q_+|=|\vec q_-|$. The algebra is *[Split-Biquaternion Algebra](split-biquaternion-algebra.html)*; the norm and zero divisors are *[Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html)* and *[Split-Biquaternion Zero Divisors](split-biquaternion-zero-divisors.html)*.
+**Conventions.** The split complex unit is $j$, with $j^2=1$, and $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$. An element is $\tilde Q=\tilde Q_{+}\tilde\Pi_{\mathrm{id},1}+\tilde Q_{-}\tilde\Pi_{\mathrm{id},2}$ with $\tilde Q_{\pm}=t_\pm+\vec q_\pm$, $t_\pm\in\mathbb{R}$, $\vec q_\pm=\sum_k q_{\pm k}\vec e_k$, $|\vec q_\pm|^2=\sum_k q_{\pm k}^2$, and $|\tilde Q_{\pm}|^2=t_\pm^2+|\vec q_\pm|^2$. The reduced norm is $\Delta=|\tilde Q_{+}|^2|\tilde Q_{-}|^2$. The spectrum is $\{t_+\pm i|\vec q_+|\}\cup\{t_-\pm i|\vec q_-|\}$, and a repeated root occurs exactly when $\vec q_+=0$, or $\vec q_-=0$, or $t_+=t_-$ and $|\vec q_+|=|\vec q_-|$. The algebra is *[Split-Biquaternion Algebra](split-biquaternion-algebra.html)*; the norm and zero divisors are *[Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html)* and *[Split-Biquaternion Zero Divisors](split-biquaternion-zero-divisors.html)*.
 
 ## The Strata
 
@@ -53,11 +53,11 @@ $$
 
 *Proof.* Three witnesses and one theorem.
 
-- **$\Sigma_{11}$.** Take $Q_+=\vec e_x$ and $Q_-=2\vec e_z$. Then $\Delta=1\cdot4=4$. The plus spectrum is $\{i,-i\}$ and the minus spectrum is $\{2i,-2i\}$; they are disjoint, so the element is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$).
-- **$\Sigma_{10}$.** Take $Q_+=1$ and $Q_-=\vec e_z$. Then $\Delta=1$. The plus half is scalar, so $p_+=(\lambda-1)^2$ has the repeated root $1$; the element is Non-Radial ($B^2=0$).
-- **$\Sigma_{00}$.** Take $Q_+=0$ and $Q_-=1$. Then $\Delta=0$; the element is a zero divisor, hence Non-Radial.
+- **$\Sigma_{11}$.** Take $\tilde Q_{+}=\vec e_x$ and $\tilde Q_{-}=2\vec e_z$. Then $\Delta=1\cdot4=4$. The plus spectrum is $\{i,-i\}$ and the minus spectrum is $\{2i,-2i\}$; they are disjoint, so the element is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$).
+- **$\Sigma_{10}$.** Take $\tilde Q_{+}=1$ and $\tilde Q_{-}=\vec e_z$. Then $\Delta=1$. The plus half is scalar, so $p_+=(\lambda-1)^2$ has the repeated root $1$; the element is Non-Radial ($B^2=0$).
+- **$\Sigma_{00}$.** Take $\tilde Q_{+}=0$ and $\tilde Q_{-}=1$. Then $\Delta=0$; the element is a zero divisor, hence Non-Radial.
 
-For $\Sigma_{01}$, suppose $\Delta=0$. By the zero criterion, $Q_+=0$ or $Q_-=0$. A zero half is the zero scalar, so $\vec q_+=0$ or $\vec q_-=0$; by the repeated-root criterion, $p_{\tilde Q}$ has a repeated root. Hence no element of $\{\Delta=0\}$ is Radial, and $\Sigma_{01}=\varnothing$.
+For $\Sigma_{01}$, suppose $\Delta=0$. By the zero criterion, $\tilde Q_{+}=0$ or $\tilde Q_{-}=0$. A zero half is the zero scalar, so $\vec q_+=0$ or $\vec q_-=0$; by the repeated-root criterion, $p_{\tilde Q}$ has a repeated root. Hence no element of $\{\Delta=0\}$ is Radial, and $\Sigma_{01}=\varnothing$.
 
 **Corollary (three strata).** The algebra is the disjoint union of the three non-empty strata
 
@@ -83,11 +83,11 @@ The first two sets are linear subspaces of dimension $5$. The third contains a $
 
 **Proposition (inverse closure).** If $\tilde Q\in\Sigma_{11}$, then $\tilde Q^{-1}\in\Sigma_{11}$.
 
-*Proof.* The halves of the inverse are $Q_\pm^{-1}$, both non-zero. A quaternion is scalar exactly when its inverse is scalar, so both inverse halves are non-scalar. The spectrum of $Q_\pm^{-1}$ is the image of the spectrum of $Q_\pm$ under $z\mapsto z^{-1}$; since inversion is injective, disjointness is preserved. Finally $\Delta(\tilde Q^{-1})=\Delta(\tilde Q)^{-1}\neq0$.
+*Proof.* The halves of the inverse are $\tilde Q_{\pm}^{-1}$, both non-zero. A quaternion is scalar exactly when its inverse is scalar, so both inverse halves are non-scalar. The spectrum of $\tilde Q_{\pm}^{-1}$ is the image of the spectrum of $\tilde Q_{\pm}$ under $z\mapsto z^{-1}$; since inversion is injective, disjointness is preserved. Finally $\Delta(\tilde Q^{-1})=\Delta(\tilde Q)^{-1}\neq0$.
 
 **Proposition (not product closed).** The product of two elements of $\Sigma_{11}$ need not lie in $\Sigma_{11}$.
 
-*Proof.* Take $Q_+=\vec e_x$ and $Q_-=2\vec e_z$, an element of $\Sigma_{11}$. Its square has halves $\vec e_x^2=-1$ and $(2\vec e_z)^2=-4$, both non-zero real scalars. It is invertible with a repeated root, hence lies in $\Sigma_{10}$.
+*Proof.* Take $\tilde Q_{+}=\vec e_x$ and $\tilde Q_{-}=2\vec e_z$, an element of $\Sigma_{11}$. Its square has halves $\vec e_x^2=-1$ and $(2\vec e_z)^2=-4$, both non-zero real scalars. It is invertible with a repeated root, hence lies in $\Sigma_{10}$.
 
 ## The stratum $\Sigma_{10}$: Reduced-Regular Non-Radial
 
@@ -96,8 +96,8 @@ The first two sets are linear subspaces of dimension $5$. The third contains a $
 **Definition (the three pieces).** Put
 
 $$
-\Sigma_{10}^{+}=\{\vec q_+=0,\ t_+\neq0,\ Q_-\neq0\},\qquad
-\Sigma_{10}^{-}=\{\vec q_-=0,\ t_-\neq0,\ Q_+\neq0\},
+\Sigma_{10}^{+}=\{\vec q_+=0,\ t_+\neq0,\ \tilde Q_{-}\neq0\},\qquad
+\Sigma_{10}^{-}=\{\vec q_-=0,\ t_-\neq0,\ \tilde Q_{+}\neq0\},
 $$
 
 $$
@@ -127,20 +127,20 @@ It is neither open nor closed.
 **Description.** $\Sigma_{00}$ consists of the zero divisors together with the origin. It is the union of the two four-dimensional subspaces
 
 $$
-Z_+=\{Q_+=0\},\qquad Z_-=\{Q_-=0\},
+Z_+=\{\tilde Q_{+}=0\},\qquad Z_-=\{\tilde Q_{-}=0\},
 $$
 
 which meet only at $0$.
 
 **Theorem (dimension, closure and nilpotents).** $\Sigma_{00}$ is closed, has real dimension $4$, and is the union of two $4$-planes that meet at the origin. It contains no non-zero nilpotent. Every element of $\Sigma_{00}$ is semisimple.
 
-*Proof.* The condition $Q_+=0$ is four real linear equations, so $Z_+$ has dimension $4$; likewise $Z_-$. Their intersection is $Q_+=Q_-=0$, the origin. The set $\Sigma_{00}=Z_+\cup Z_-$ is closed, and its dimension is $4$. If $\tilde Q^2=0$, then $Q_+^2=0$ and $Q_-^2=0$; a division algebra has no non-zero nilpotent, so $Q_+=Q_-=0$ and $\tilde Q=0$. Semisimplicity is the general theorem for all elements of $\mathbb{B}_{\mathrm{spl}}$.
+*Proof.* The condition $\tilde Q_{+}=0$ is four real linear equations, so $Z_+$ has dimension $4$; likewise $Z_-$. Their intersection is $\tilde Q_{+}=\tilde Q_{-}=0$, the origin. The set $\Sigma_{00}=Z_+\cup Z_-$ is closed, and its dimension is $4$. If $\tilde Q^2=0$, then $\tilde Q_{+}^2=0$ and $\tilde Q_{-}^2=0$; a division algebra has no non-zero nilpotent, so $\tilde Q_{+}=\tilde Q_{-}=0$ and $\tilde Q=0$. Semisimplicity is the general theorem for all elements of $\mathbb{B}_{\mathrm{spl}}$.
 
-**Proposition (spectrum).** Every element of $\Sigma_{00}$ is Non-Radial. If $Q_+=0$ and $Q_-\neq0$, the spectrum is $\{0\}\cup\{t_-\pm i|\vec q_-|\}$, and the value $0$ is repeated; the same holds with the halves exchanged.
+**Proposition (spectrum).** Every element of $\Sigma_{00}$ is Non-Radial. If $\tilde Q_{+}=0$ and $\tilde Q_{-}\neq0$, the spectrum is $\{0\}\cup\{t_-\pm i|\vec q_-|\}$, and the value $0$ is repeated; the same holds with the halves exchanged.
 
 *Proof.* The zero half has $t=0$ and $\vec q=0$, so its reduced polynomial is $\lambda^2$; the repeated-root criterion applies. The displayed spectrum is the union formula of the spectral article.
 
-**Remark (the defining equation).** The set $\Sigma_{00}$ is not the zero set of the split-biquaternion norm: that norm is anisotropic and vanishes only at $0$. It is the zero set of the reduced norm $\Delta$, a real quartic that factors as $|Q_+|^2|Q_-|^2$.
+**Remark (the defining equation).** The set $\Sigma_{00}$ is not the zero set of the split-biquaternion norm: that norm is anisotropic and vanishes only at $0$. It is the zero set of the reduced norm $\Delta$, a real quartic that factors as $|\tilde Q_{+}|^2|\tilde Q_{-}|^2$.
 
 ## The Absence of a Defective Stratum
 
@@ -176,16 +176,16 @@ The dimensions are $8$, $6$ and $4$. $\Sigma_{11}$ is open and dense; $\Sigma_{1
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ | Split-biquaternion algebra |
-| $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$ | Idempotent decomposition |
-| $Q_\pm=t_\pm+\vec q_\pm$ | A half |
-| $\Delta=\lvert Q_+\rvert^2\lvert Q_-\rvert^2$ | Reduced norm |
+| $\tilde Q=\tilde Q_{+}\tilde\Pi_{\mathrm{id},1}+\tilde Q_{-}\tilde\Pi_{\mathrm{id},2}$ | Idempotent decomposition |
+| $\tilde Q_{\pm}=t_\pm+\vec q_\pm$ | A half |
+| $\Delta=\lvert \tilde Q_{+}\rvert^2\lvert \tilde Q_{-}\rvert^2$ | Reduced norm |
 | $\Sigma_{ij}$ | Stratum with reduced-norm index $i$ and spectral index $j$ |
 | $\Sigma_{11}$ | Reduced-norm regular, Radial |
 | $\Sigma_{10}$ | Reduced-norm regular, Non-Radial |
 | $\Sigma_{00}$ | Reduced-norm degenerate, Non-Radial |
 | $\Sigma_{01}$ | Reduced-norm degenerate, Radial; empty |
 | $S=\Sigma_{10}\cup\Sigma_{00}$ | Complement of $\Sigma_{11}$ and closure of $\Sigma_{10}$ |
-| $Z_\pm=\{Q_\pm=0\}$ | The two $4$-planes of $\Sigma_{00}$ |
+| $Z_\pm=\{\tilde Q_{\pm}=0\}$ | The two $4$-planes of $\Sigma_{00}$ |
 
 ## Further Reading
 

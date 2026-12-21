@@ -160,7 +160,7 @@ $$
 Q\longmapsto\mathsf{M}(Q)=\begin{pmatrix}q&q'\\q'&q\end{pmatrix},
 $$
 
-the square-zero elements are the matrices with $\mathsf{M}(Q)^{2}=0$. The matrix is symmetric, with eigenvalues $Q_{+}=q+q'$ and $Q_{-}=q-q'$; a symmetric matrix is nilpotent exactly when it is zero, because it is diagonalisable over $\mathbb{R}$ and its eigenvalues must vanish. The square-zero elements of the model are therefore the zero matrix alone, in contrast with the full matrix algebra $M_2(\mathbb{R})$, which has the nonzero square-zero matrix $\begin{pmatrix}0&1\\0&0\end{pmatrix}$. The model is a commutative subalgebra and does not contain that matrix; the absence of nilpotents is the absence of the off-diagonal directions.
+the square-zero elements are the matrices with $\mathsf{M}(Q)^{2}=0$. The matrix is symmetric, with eigenvalues $Q_{\mathrm{id},+}=q+q'$ and $Q_{\mathrm{id},-}=q-q'$; a symmetric matrix is nilpotent exactly when it is zero, because it is diagonalisable over $\mathbb{R}$ and its eigenvalues must vanish. The square-zero elements of the model are therefore the zero matrix alone, in contrast with the full matrix algebra $M_2(\mathbb{R})$, which has the nonzero square-zero matrix $\begin{pmatrix}0&1\\0&0\end{pmatrix}$. The model is a commutative subalgebra and does not contain that matrix; the absence of nilpotents is the absence of the off-diagonal directions.
 
 ### The Nilpotents and the Ideals
 

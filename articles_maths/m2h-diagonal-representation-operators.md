@@ -322,7 +322,7 @@ because one index can serve both blocks, and this is why the bound is four and n
 | $L$ versus $R$ | equal | independent | independent |
 | the two-sided family | a subspace | a product of two cones | a cone |
 | the trace | central-ish, $2Q_{\mathrm{sc}}$ | a quaternion, non-central | a complex number |
-| the determinant of the image | $Q_{+}Q_{-}$ | $N(\tilde Q_{+})N(\tilde Q_{-})$ | a complex number |
+| the determinant of the image | $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ | $N(\tilde Q_{+})N(\tilde Q_{-})$ | a complex number |
 | the adjugate | a conjugation | not a conjugation | a conjugation |
 | the length | $\{0,1\}$ | $\{0,1,2,3,4\}$ | $1,4,7,16$ |
 | the two-sided operator kernel | the torus $T^{2}$ | the four-group $\{\pm1,\pm j\}$ | a three-sphere |

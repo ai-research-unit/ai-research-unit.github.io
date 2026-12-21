@@ -34,10 +34,10 @@ $$
 \mathcal{C}_+=\{a\ge\lvert b\rvert\}, \qquad \mathcal{C}_-=\{a\le-\lvert b\rvert\} ,
 $$
 
-the **forward** and the **backward** cone. In idempotent coordinates the two components are the two sets where the coordinates have a common sign, since $N=Q_+Q_-$:
+the **forward** and the **backward** cone. In idempotent coordinates the two components are the two sets where the coordinates have a common sign, since $N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$:
 
 $$
-\mathcal{C}_+=\{Q_+\ge0,\ Q_-\ge0\}, \qquad \mathcal{C}_-=\{Q_+\le0,\ Q_-\le0\} .
+\mathcal{C}_+=\{Q_{\mathrm{id},+}\ge0,\ Q_{\mathrm{id},-}\ge0\}, \qquad \mathcal{C}_-=\{Q_{\mathrm{id},+}\le0,\ Q_{\mathrm{id},-}\le0\} .
 $$
 
 Each component is closed, convex, closed under addition and under multiplication by non-negative scalars, and pointed: $\mathcal{C}_+\cap(-\mathcal{C}_+)=\{0\}$.
@@ -226,7 +226,7 @@ The unitary group of rank one is the group of norm-one elements, isomorphic to $
 | $\mathcal{C}=\{N\ge0\}$ | The double cone, the cone of $H$-positivity |
 | $\mathcal{C}_\pm$ | The forward and the backward cone, the two components |
 | $g(A,C)=ac-bd$ | The polar form, the real part of $H$ |
-| $N(Q)=Q_+Q_-=a^2-b^2$ | The split norm |
+| $N(Q)=Q_{\mathrm{id},+}Q_{\mathrm{id},-}=a^2-b^2$ | The split norm |
 | $\mathbb{R}\Pi_\pm$ | The two totally isotropic lines, the boundary of the cone |
 | $\succeq$ | The order $A-C\in\mathcal{C}_+$ |
 | $U_1=\{N=1\}$ | The unitary group of rank one, $\cong\mathbb{R}^\times$ |

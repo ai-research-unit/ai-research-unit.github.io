@@ -258,7 +258,7 @@ They satisfy $\Pi_+^2 = \Pi_+$, $\Pi_-^2 = \Pi_-$, $\Pi_+ \Pi_- = 0$, and $\Pi_+
 Every split complex number decomposes uniquely as
 
 $$
-Q = Q_+ \Pi_+ + Q_- \Pi_-, \qquad Q_+ = q + q', \quad Q_- = q - q'.
+Q = Q_{\mathrm{id},+} \Pi_+ + Q_{\mathrm{id},-} \Pi_-, \qquad Q_{\mathrm{id},+} = q + q', \quad Q_{\mathrm{id},-} = q - q'.
 $$
 
 ### Differentiability in the Idempotent Basis
@@ -266,7 +266,7 @@ $$
 Write $f(Q) = f_+(Q) \Pi_+ + f_-(Q) \Pi_-$, where $f_+$ and $f_-$ are real-valued functions. Then
 
 $$
-f \text{ is split complex differentiable} \iff f_+ \text{ is differentiable in } Q_+ \text{ and } f_- \text{ is differentiable in } Q_-.
+f \text{ is split complex differentiable} \iff f_+ \text{ is differentiable in } Q_{\mathrm{id},+} \text{ and } f_- \text{ is differentiable in } Q_{\mathrm{id},-}.
 $$
 
 **Proof.** In the idempotent basis, the split complex algebra is $\mathbb{R} \oplus \mathbb{R}$, and the multiplication is componentwise. So a function $f$ is differentiable iff each component is differentiable with respect to its own variable.
@@ -322,7 +322,7 @@ There is **no** general Cauchy integral formula in split complex analysis. The r
 However, if the function is written in the idempotent basis, each component has its own Cauchy integral formula:
 
 $$
-f_+(Q_+) = \frac{1}{2\pi i} \oint \frac{f_+(\omega_+)}{\omega_+ - Q_+} \, d\omega_+,
+f_+(Q_{\mathrm{id},+}) = \frac{1}{2\pi i} \oint \frac{f_+(\omega_+)}{\omega_+ - Q_{\mathrm{id},+}} \, d\omega_+,
 $$
 
 and similarly for $f_-$. But these are complex formulas applied to real functions, and they require complexification of the components. They are not split complex formulas.
@@ -340,7 +340,7 @@ $$
 In the idempotent basis $c_n = c_{n,+} \Pi_+ + c_{n,-} \Pi_-$, and the series is the pair of real power series
 
 $$
-\sum_{n=0}^\infty c_{n,+} (Q - Q_0)_+^n \Pi_+ + \sum_{n=0}^\infty c_{n,-} (Q - Q_0)_-^n \Pi_-.
+\sum_{n=0}^\infty c_{n,+} (Q - Q_0)_{\mathrm{id},+}^n \Pi_+ + \sum_{n=0}^\infty c_{n,-} (Q - Q_0)_{\mathrm{id},-}^n \Pi_-.
 $$
 
 The **radii of convergence** are the pair of real numbers
@@ -351,9 +351,9 @@ $$
 
 with the conventions $R_\pm = 0$ if the limsup is $\infty$ and $R_\pm = \infty$ if the limsup is $0$.
 
-**Theorem.** The series converges absolutely for $|Q_+ - Q_{0+}| < R_+$ and $|Q_- - Q_{0-}| < R_-$, and diverges if $|Q_+ - Q_{0+}| > R_+$ or $|Q_- - Q_{0-}| > R_-$. Where both inequalities hold it converges uniformly on compact subsets.
+**Theorem.** The series converges absolutely for $|Q_{\mathrm{id},+} - Q_{0\mathrm{id},+}| < R_+$ and $|Q_{\mathrm{id},-} - Q_{0\mathrm{id},-}| < R_-$, and diverges if $|Q_{\mathrm{id},+} - Q_{0\mathrm{id},+}| > R_+$ or $|Q_{\mathrm{id},-} - Q_{0\mathrm{id},-}| > R_-$. Where both inequalities hold it converges uniformly on compact subsets.
 
-**Theorem.** A power series is split complex differentiable on the region $|Q_+ - Q_{0+}| < R_+$ and $|Q_- - Q_{0-}| < R_-$, and its derivative is obtained by term-by-term differentiation:
+**Theorem.** A power series is split complex differentiable on the region $|Q_{\mathrm{id},+} - Q_{0\mathrm{id},+}| < R_+$ and $|Q_{\mathrm{id},-} - Q_{0\mathrm{id},-}| < R_-$, and its derivative is obtained by term-by-term differentiation:
 
 $$
 \frac{d}{dQ} \sum_{n=0}^\infty c_n (Q - Q_0)^n = \sum_{n=1}^\infty n c_n (Q - Q_0)^{n-1}.
@@ -389,7 +389,7 @@ Let $f$ be split complex differentiable on a punctured disk $0 < \|Q - Q_0\| < R
 
 **Essential singularity.** $Q_0$ is an essential singularity if it is neither removable nor a pole.
 
-**Caution.** The classification is empty under this hypothesis. The component $f_+$ is a function of $Q_+$ alone, and differentiating $f$ at a point with $Q_+ = Q_{0+}$ and $Q_- \neq Q_{0-}$ (such points lie in the punctured disk) gives a derivative of $f_+$ across $Q_{0+}$, and dually for $f_-$. So $f$ extends to $Q_0$: every singularity in the sense above is removable, and there are no isolated poles or essential singularities. In particular a point that is a pole for one component is a pole for the function, since $\|f\|^2 = (f_+^2 + f_-^2)/2$.
+**Caution.** The classification is empty under this hypothesis. The component $f_+$ is a function of $Q_{\mathrm{id},+}$ alone, and differentiating $f$ at a point with $Q_{\mathrm{id},+} = Q_{0\mathrm{id},+}$ and $Q_{\mathrm{id},-} \neq Q_{0\mathrm{id},-}$ (such points lie in the punctured disk) gives a derivative of $f_+$ across $Q_{0\mathrm{id},+}$, and dually for $f_-$. So $f$ extends to $Q_0$: every singularity in the sense above is removable, and there are no isolated poles or essential singularities. In particular a point that is a pole for one component is a pole for the function, since $\|f\|^2 = (f_+^2 + f_-^2)/2$.
 
 ### Residues
 
@@ -439,7 +439,7 @@ The article develops the subject in that basis: contour integrals along paths, p
 | $\partial/\partial Q, \partial/\partial \bar{Q}$ | Split Wirtinger derivatives |
 | $\Pi_+ = (1 + j)/2$ | Positive idempotent |
 | $\Pi_- = (1 - j)/2$ | Negative idempotent |
-| $Q = Q_+ \Pi_+ + Q_- \Pi_-$ | Idempotent decomposition |
+| $Q = Q_{\mathrm{id},+} \Pi_+ + Q_{\mathrm{id},-} \Pi_-$ | Idempotent decomposition |
 | $\int_\gamma f(Q) \, dQ$ | Contour integral |
 | $\Box_\Phi = \partial^2/\partial q^2 - \partial^2/\partial q'{}^2$ | d'Alembertian |
 

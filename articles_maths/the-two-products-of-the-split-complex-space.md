@@ -54,7 +54,7 @@ The second rule is the conjugation of the scalar and it is the reason the produc
 
 ### The Idempotent Coordinates: the Second Product Componentwise
 
-In the idempotent coordinates $Q_\pm=q\pm q'$ the two products are diagonal, and the second one exchanges the index:
+In the idempotent coordinates $Q_{\mathrm{id},\pm}=q\pm q'$ the two products are diagonal, and the second one exchanges the index:
 
 $$
 (AC)_\pm=A_\pm C_\pm, \qquad (A\bar C)_\pm=A_\pm C_\mp .

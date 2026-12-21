@@ -429,8 +429,8 @@ the same on the left and on the right because the algebra is commutative.
 For the standard pair the projections are the projections onto the two idempotent lines,
 
 $$
-P_{+}:Q\longmapsto Q\Pi_{+}=Q_{+}\Pi_{+},\qquad
-P_{-}:Q\longmapsto Q\Pi_{-}=Q_{-}\Pi_{-},
+P_{+}:Q\longmapsto Q\Pi_{+}=Q_{\mathrm{id},+}\Pi_{+},\qquad
+P_{-}:Q\longmapsto Q\Pi_{-}=Q_{\mathrm{id},-}\Pi_{-},
 $$
 
 with
@@ -552,7 +552,7 @@ The idempotents are exactly $0,1,\Pi_{+}=\tfrac12(1+j),\Pi_{-}=\tfrac12(1-j)$. T
 | $Ζ=\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$ | The root as the difference of its pair |
 | $H(Ζ)=\tfrac12(1+Ζ)$ | The halving map from the roots of $+1$ to the idempotents |
 | $H^{-1}(\Pi)=2\Pi-1$ | The inverse halving map |
-| $P_{\pm}:Q\mapsto Q\Pi_{\pm}=Q_{\pm}\Pi_{\pm}$ | The two complementary projections |
+| $P_{\pm}:Q\mapsto Q\Pi_{\pm}=Q_{\mathrm{id},\pm}\Pi_{\pm}$ | The two complementary projections |
 | $\mathbb{C}_{\mathrm{spl}}\Pi_{\pm}=\mathbb{R}\Pi_{\pm}$ | The two minimal ideals |
 
 ## Further Reading

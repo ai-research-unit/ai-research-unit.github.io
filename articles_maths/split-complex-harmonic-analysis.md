@@ -68,7 +68,7 @@ $$
 where
 
 $$
-\mathcal F f_\pm(\zeta_\pm) = \int_{\mathbb{R}} f_\pm(Q_\pm) \exp(\mp \zeta_\pm Q_\pm) \, dQ_\pm.
+\mathcal F f_\pm(\zeta_\pm) = \int_{\mathbb{R}} f_\pm(Q_{\mathrm{id},\pm}) \exp(\mp \zeta_\pm Q_{\mathrm{id},\pm}) \, dQ_{\mathrm{id},\pm}.
 $$
 
 The two integrals are **Laplace transforms**, one for each idempotent component. The first integral converges for $\zeta_+ > 0$ and the second for $\zeta_- < 0$. So the split complex Fourier transform is the pair of Laplace transforms on the two null directions.
@@ -98,7 +98,7 @@ whenever the integral converges. For $f$ of exponential growth, the transform co
 The split complex Fourier transform on the positive null direction is the Laplace transform:
 
 $$
-\mathcal F f_+(\zeta_+) = \int_0^\infty f_+(Q_+) \exp(-\zeta_+ Q_+) \, dQ_+ = \mathcal{L} f_+(\zeta_+).
+\mathcal F f_+(\zeta_+) = \int_0^\infty f_+(Q_{\mathrm{id},+}) \exp(-\zeta_+ Q_{\mathrm{id},+}) \, dQ_{\mathrm{id},+} = \mathcal{L} f_+(\zeta_+).
 $$
 
 So the split complex Fourier transform is the pair of Laplace transforms on the two null directions. This is not an analogy; it is an identity.
@@ -222,7 +222,7 @@ where p.v. denotes the Cauchy principal value. This is the ordinary real Hilbert
 For $f : \mathbb{C}_{\mathrm{spl}} \to \mathbb{C}_{\mathrm{spl}}$, the split complex Hilbert transform is defined by
 
 $$
-Hf(Q) = Hf_+(Q_+) \Pi_+ + Hf_-(Q_-) \Pi_-.
+Hf(Q) = Hf_+(Q_{\mathrm{id},+}) \Pi_+ + Hf_-(Q_{\mathrm{id},-}) \Pi_-.
 $$
 
 So the split complex Hilbert transform is the pair of ordinary real Hilbert transforms.

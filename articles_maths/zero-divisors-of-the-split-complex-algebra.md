@@ -10,7 +10,7 @@ A divisor is relative to a product. The definition is stated once for a general 
 
 Every claim is proved or stated as a definition, no physics is invoked and no examples are given. The algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$, $j^{2}=+1$, its conjugation and its idempotents are assumed from *Split-Complex Algebra* and *Square Roots of One and the Idempotents of the Split-Complex Algebra*, and the criterion of invertibility from *Norm and Invertibility in the General Split-Complex Algebra*. The annihilators are *Annihilators of the Split-Complex Algebra*, and the ideals are *Ideals and Peirce Decomposition of the Split-Complex Algebra*.
 
-Throughout this article, a general element is $Q=q+jq'$ with $q,q'\in\mathbb{R}$, the conjugate is $\bar Q=q-jq'$, and the idempotents are $\Pi_{\pm}=\tfrac12(1\pm j)$, with idempotent coordinates $Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-}$ and $Q_{\pm}=q\pm q'$. The **null cone** is
+Throughout this article, a general element is $Q=q+jq'$ with $q,q'\in\mathbb{R}$, the conjugate is $\bar Q=q-jq'$, and the idempotents are $\Pi_{\pm}=\tfrac12(1\pm j)$, with idempotent coordinates $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ and $Q_{\mathrm{id},\pm}=q\pm q'$. The **null cone** is
 
 $$
 \mathcal{N}=\{Q:Q\bar Q=0\}=\{Q:q^{2}=q'{}^{2}\}=\mathbb{R}\Pi_{+}\cup\mathbb{R}\Pi_{-},
@@ -43,22 +43,22 @@ The general definition is *Definitions for the Study of the Algebraic Structures
 **Theorem (the criterion).** For $Q\in\mathbb{C}_{\mathrm{spl}}$ with $Q\neq0$ the following are equivalent:
 
 1. $Q$ is a zero divisor of the plain product;
-2. $Q_{+}Q_{-}=0$;
+2. $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=0$;
 3. $q^{2}=q'{}^{2}$;
 4. $Q\bar Q=0$.
 
-**Proof.** In the idempotent coordinates, $Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-}$ and $B=B_{+}\Pi_{+}+B_{-}\Pi_{-}$, and the product is componentwise,
+**Proof.** In the idempotent coordinates, $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ and $B=B_{+}\Pi_{+}+B_{-}\Pi_{-}$, and the product is componentwise,
 
 $$
-QB=Q_{+}B_{+}\Pi_{+}+Q_{-}B_{-}\Pi_{-}.
+QB=Q_{\mathrm{id},+}B_{+}\Pi_{+}+Q_{\mathrm{id},-}B_{-}\Pi_{-}.
 $$
 
-So $QB=0$ exactly when $Q_{+}B_{+}=0$ and $Q_{-}B_{-}=0$. If $Q$ is a zero divisor, choose $B\neq0$; at least one of $B_{+},B_{-}$ is nonzero. If $B_{+}\neq0$ then $Q_{+}=0$, and if $B_{-}\neq0$ then $Q_{-}=0$; in either case $Q_{+}Q_{-}=0$. Conversely, if $Q_{+}Q_{-}=0$ and $Q\neq0$, one coordinate vanishes and the other does not; if $Q_{+}=0$ then $Q=Q_{-}\Pi_{-}\neq0$ and $Q\Pi_{+}=0$ with $\Pi_{+}\neq0$, so $Q$ is a zero divisor, and the case $Q_{-}=0$ is symmetric. The equivalence with $q^{2}=q'{}^{2}$ is $Q_{+}Q_{-}=(q+q')(q-q')=q^{2}-q'{}^{2}$, and the equivalence with $Q\bar Q=0$ is the definition of the norm.
+So $QB=0$ exactly when $Q_{\mathrm{id},+}B_{+}=0$ and $Q_{\mathrm{id},-}B_{-}=0$. If $Q$ is a zero divisor, choose $B\neq0$; at least one of $B_{+},B_{-}$ is nonzero. If $B_{+}\neq0$ then $Q_{\mathrm{id},+}=0$, and if $B_{-}\neq0$ then $Q_{\mathrm{id},-}=0$; in either case $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=0$. Conversely, if $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=0$ and $Q\neq0$, one coordinate vanishes and the other does not; if $Q_{\mathrm{id},+}=0$ then $Q=Q_{\mathrm{id},-}\Pi_{-}\neq0$ and $Q\Pi_{+}=0$ with $\Pi_{+}\neq0$, so $Q$ is a zero divisor, and the case $Q_{\mathrm{id},-}=0$ is symmetric. The equivalence with $q^{2}=q'{}^{2}$ is $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=(q+q')(q-q')=q^{2}-q'{}^{2}$, and the equivalence with $Q\bar Q=0$ is the definition of the norm.
 
 **Corollary.** The zero-divisor set is exactly the nonzero part of the null cone,
 
 $$
-\boxed{\;\mathcal{Z}=\{Q\neq0:q^{2}=q'{}^{2}\}=\{Q:Q_{+}=0\text{ or }Q_{-}=0,\ Q\neq0\}\;}.
+\boxed{\;\mathcal{Z}=\{Q\neq0:q^{2}=q'{}^{2}\}=\{Q:Q_{\mathrm{id},+}=0\text{ or }Q_{\mathrm{id},-}=0,\ Q\neq0\}\;}.
 $$
 
 **Remark (no norm of the plain product is used).** The criterion is expressed by the idempotent coordinates and by the norm $\langle Q\rangle_{*}=Q\bar Q$; it is **not** expressed by the algebraic norm of the plain product, $\langle Q\rangle=Q^{2}$, whose vanishing set is the origin (*Norm and Invertibility in the Split-Complex Algebra*). The two algebraic norms are different objects, and the zero divisors are the vanishing set of the second.
@@ -77,9 +77,9 @@ $$
 
 | condition | class | idempotent coordinates | norm |
 |---|---|---|---|
-| $Q_{+}Q_{-}\neq0$ | invertible | both nonzero | $\langle Q\rangle_{*}\neq0$ |
+| $Q_{\mathrm{id},+}Q_{\mathrm{id},-}\neq0$ | invertible | both nonzero | $\langle Q\rangle_{*}\neq0$ |
 | $Q=0$ | zero | both zero | $0$ |
-| $Q_{+}Q_{-}=0$, $Q\neq0$ | zero divisor | exactly one zero | $0$ |
+| $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=0$, $Q\neq0$ | zero divisor | exactly one zero | $0$ |
 
 **Corollary (the non-invertibles).** The non-invertibles of $\mathbb{C}_{\mathrm{spl}}$ are the zero element and the zero divisors. They do not form an ideal: $\Pi_{+}+\Pi_{-}=1$ is invertible, so the sum of two non-invertibles can be an invertible element. The algebra is therefore not a local ring, and it has no unique maximal ideal of non-invertibles.
 
@@ -97,7 +97,7 @@ exhibits two nonzero elements with zero product. The algebra is commutative, ass
 
 **Proposition.** The plain product is associative, commutative, unital and **reduced**: it has no nonzero nilpotent element. It has zero divisors, so it is not a domain; it is a product of two copies of $\mathbb{R}$, and it is not a field.
 
-**Proof.** The algebra is $\mathbb{R}[j]/(j^{2}-1)\cong\mathbb{R}\times\mathbb{R}$ by $Q\mapsto(Q_{+},Q_{-})$, a product of two fields; a product of two fields has the idempotents $(1,0)$ and $(0,1)$, hence zero divisors, and has no nonzero nilpotent because a nilpotent has both coordinates nilpotent and $\mathbb{R}$ is reduced. The field statement follows because a field has no zero divisors.
+**Proof.** The algebra is $\mathbb{R}[j]/(j^{2}-1)\cong\mathbb{R}\times\mathbb{R}$ by $Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$, a product of two fields; a product of two fields has the idempotents $(1,0)$ and $(0,1)$, hence zero divisors, and has no nonzero nilpotent because a nilpotent has both coordinates nilpotent and $\mathbb{R}$ is reduced. The field statement follows because a field has no zero divisors.
 
 The zero divisors are therefore not a defect of a failed inversion formula but the visible form of the decomposition $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\oplus\mathbb{R}$. The two components are the two minimal ideals, and a zero divisor is an element supported on exactly one of them.
 
@@ -169,7 +169,7 @@ $$
 \{t\Pi_{+}:t>0\},\quad \{t\Pi_{+}:t<0\},\quad \{t\Pi_{-}:t>0\},\quad \{t\Pi_{-}:t<0\}.
 $$
 
-They are also the four sign classes of the pair of idempotent coordinates on the zero-divisor set: on $\mathcal{Z}_{+}$ one has $Q_{+}=t$ and $Q_{-}=0$, so the sign of $Q_{+}$ separates the two rays; on $\mathcal{Z}_{-}$ the sign of $Q_{-}$ does the same. Off the null cone the pair of signs $(\operatorname{sgn}Q_{+},\operatorname{sgn}Q_{-})$ separates the complement into four sign classes, and each zero-divisor ray is a boundary between two of them.
+They are also the four sign classes of the pair of idempotent coordinates on the zero-divisor set: on $\mathcal{Z}_{+}$ one has $Q_{\mathrm{id},+}=t$ and $Q_{\mathrm{id},-}=0$, so the sign of $Q_{\mathrm{id},+}$ separates the two rays; on $\mathcal{Z}_{-}$ the sign of $Q_{\mathrm{id},-}$ does the same. Off the null cone the pair of signs $(\operatorname{sgn}Q_{\mathrm{id},+},\operatorname{sgn}Q_{\mathrm{id},-})$ separates the complement into four sign classes, and each zero-divisor ray is a boundary between two of them.
 
 ## The Zero-Divisor Set and the Distinguished Subspaces
 
@@ -179,15 +179,15 @@ The distinguished one-dimensional subspaces are the real line $\mathbb{R}_{\math
 
 ### The Real Subspace $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$
 
-On $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ one has $Q=q$, $Q_{+}=Q_{-}=q$, and $Q\bar Q=q^{2}$, which vanishes only at $q=0$. Every nonzero real number is invertible; there is no zero divisor.
+On $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ one has $Q=q$, $Q_{\mathrm{id},+}=Q_{\mathrm{id},-}=q$, and $Q\bar Q=q^{2}$, which vanishes only at $q=0$. Every nonzero real number is invertible; there is no zero divisor.
 
 ### The Split Imaginary Subspace $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$
 
-On $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ one has $Q=jq'$, $Q_{+}=q'$, $Q_{-}=-q'$, and $Q\bar Q=-q'{}^{2}$, which vanishes only at $q'=0$. Every nonzero element is invertible; there is no zero divisor.
+On $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ one has $Q=jq'$, $Q_{\mathrm{id},+}=q'$, $Q_{\mathrm{id},-}=-q'$, and $Q\bar Q=-q'{}^{2}$, which vanishes only at $q'=0$. Every nonzero element is invertible; there is no zero divisor.
 
 ### The Idempotent Lines
 
-On $\mathbb{R}\Pi_{+}$ one has $Q=t\Pi_{+}$, so $Q_{+}=t$ and $Q_{-}=0$; the norm vanishes identically, and every nonzero point is a zero divisor, with annihilator $\mathbb{R}\Pi_{-}$. On $\mathbb{R}\Pi_{-}$ the roles are exchanged: every nonzero point is a zero divisor, with annihilator $\mathbb{R}\Pi_{+}$. The two lines are the two minimal ideals.
+On $\mathbb{R}\Pi_{+}$ one has $Q=t\Pi_{+}$, so $Q_{\mathrm{id},+}=t$ and $Q_{\mathrm{id},-}=0$; the norm vanishes identically, and every nonzero point is a zero divisor, with annihilator $\mathbb{R}\Pi_{-}$. On $\mathbb{R}\Pi_{-}$ the roles are exchanged: every nonzero point is a zero divisor, with annihilator $\mathbb{R}\Pi_{+}$. The two lines are the two minimal ideals.
 
 ### Summary of the Distribution
 
@@ -207,13 +207,13 @@ So the zero divisors are exactly the nonzero points of the two idempotent lines,
 In the idempotent basis,
 
 $$
-Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-},
+Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-},
 $$
 
 so $Q$ is a zero divisor exactly when one coordinate vanishes and the other does not:
 
 $$
-\mathcal{Z}=\{Q:Q_{+}=0,\ Q_{-}\neq0\}\cup\{Q:Q_{-}=0,\ Q_{+}\neq0\}.
+\mathcal{Z}=\{Q:Q_{\mathrm{id},+}=0,\ Q_{\mathrm{id},-}\neq0\}\cup\{Q:Q_{\mathrm{id},-}=0,\ Q_{\mathrm{id},+}\neq0\}.
 $$
 
 The two families are the two coordinate lines $\mathbb{R}\Pi_{\pm}$ with the origin removed. The idempotents $\Pi_{\pm}$ are the primitive zero divisors, and every other zero divisor is a real multiple of one of them. The conjugation exchanges the two families, $\overline{\Pi_{+}}=\Pi_{-}$, and preserves each norm, so it maps a zero divisor to a zero divisor on the opposite line.
@@ -246,7 +246,7 @@ The elements fall into the three classes invertible, zero and zero divisor; the 
 | $Q=q+jq'$ | General split complex number |
 | $\bar Q=q-jq'$ | Conjugation, exchanging the two families |
 | $\Pi_{\pm}=\tfrac12(1\pm j)$ | Idempotents, the primitive zero divisors |
-| $Q_{\pm}=q\pm q'$ | Idempotent coordinates, $Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-}$ |
+| $Q_{\mathrm{id},\pm}=q\pm q'$ | Idempotent coordinates, $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ |
 | $\mathcal{N}=\{Q:Q\bar Q=0\}=\mathbb{R}\Pi_{+}\cup\mathbb{R}\Pi_{-}$ | Null cone |
 | $\mathcal{Z}=\mathcal{N}\setminus\{0\}$ | Zero-divisor set |
 | $\mathcal{Z}_{\pm}=\mathbb{R}^{\times}\Pi_{\pm}$ | The two families of zero divisors |

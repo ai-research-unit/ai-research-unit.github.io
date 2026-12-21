@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In the split-complex algebra the Peirce coordinates are the two idempotent coordinates $Q_{+}$ and $Q_{-}$. A column of the coordinate array has one nonzero entry, because the mixed Peirce lines vanish. A spinor is therefore a single real scalar, and it carries no frame freedom, no chirality and no half-angle.
+In the split-complex algebra the Peirce coordinates are the two idempotent coordinates $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$. A column of the coordinate array has one nonzero entry, because the mixed Peirce lines vanish. A spinor is therefore a single real scalar, and it carries no frame freedom, no chirality and no half-angle.
 
 This article states the coordinates, the columns and the degenerate spinor. It assumes *The Peirce Decomposition of the Split-Complex Algebra* and *The Peirce Basis of the Split-Complex Algebra*.
 
@@ -11,13 +11,13 @@ This article states the coordinates, the columns and the degenerate spinor. It a
 Every element is
 
 $$
-Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-},\qquad Q_{\pm}=q\pm q'.
+Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-},\qquad Q_{\mathrm{id},\pm}=q\pm q'.
 $$
 
 The coordinate array is diagonal, and the two columns are
 
 $$
-Ξ_{\mathrm{wfn}}^{(+)}=(Q_{+},0),\qquad Ξ_{\mathrm{wfn}}^{(-)}=(0,Q_{-}).
+Ξ_{\mathrm{wfn}}^{(+)}=(Q_{\mathrm{id},+},0),\qquad Ξ_{\mathrm{wfn}}^{(-)}=(0,Q_{\mathrm{id},-}).
 $$
 
 Each column has one nonzero entry. The vanishing of the other entry is not a choice: it is the vanishing of the mixed Peirce component $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}=0$.
@@ -27,20 +27,20 @@ Each column has one nonzero entry. The vanishing of the other entry is not a cho
 **Definition.** A **spinor** is the tuple of the two coordinates of one column. In this algebra it is
 
 $$
-(Q_{+},0)\quad\text{or}\quad(0,Q_{-}),
+(Q_{\mathrm{id},+},0)\quad\text{or}\quad(0,Q_{\mathrm{id},-}),
 $$
 
-equivalently the single nonzero scalar $Q_{+}$ or $Q_{-}$.
+equivalently the single nonzero scalar $Q_{\mathrm{id},+}$ or $Q_{\mathrm{id},-}$.
 
 **There is no frame freedom.** The basis $\{\Pi_{+},\Pi_{-}\}$ is canonical, so the coordinates are determined by the element and no rescaling is available. The overall factor of a column is not a frame parameter here; it is simply the value of the scalar. The spinor is the coordinate itself, not a projective class.
 
-**The two columns are the two factors.** The column of index $+$ is the coordinate on $\mathbb{R}\Pi_{+}$, and the column of index $-$ is the coordinate on $\mathbb{R}\Pi_{-}$. The pair $(Q_{+},Q_{-})$ is the element $Q$; a column is one of its two coordinates.
+**The two columns are the two factors.** The column of index $+$ is the coordinate on $\mathbb{R}\Pi_{+}$, and the column of index $-$ is the coordinate on $\mathbb{R}\Pi_{-}$. The pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is the element $Q$; a column is one of its two coordinates.
 
 ## No Chirality
 
 A graded split of a column requires two entries of the same column, one for each sign of a grading. Here each column has only one nonzero entry, so there is nothing to split. The two columns belong to the two factors of $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$; they are not two graded halves of one spinor.
 
-**The element is not a two-component spinor.** The pair $(Q_{+},Q_{-})$ has two components, but it is the element of the algebra, not a column. Calling it a spinor would identify the element with one of its columns, which the decomposition does not do.
+**The element is not a two-component spinor.** The pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ has two components, but it is the element of the algebra, not a column. Calling it a spinor would identify the element with one of its columns, which the decomposition does not do.
 
 ## No Half-Angle
 
@@ -52,13 +52,13 @@ A spinor is not an element of $\mathbb{C}_{\mathrm{spl}}$; the element is the pa
 
 ## Summary
 
-The Peirce coordinates of the split-complex algebra are $Q_{\pm}=q\pm q'$, and the two columns are $(Q_{+},0)$ and $(0,Q_{-})$. A spinor is one of these columns, equivalently the single scalar $Q_{+}$ or $Q_{-}$. The basis is canonical, the frame group is trivial, there is no graded split and no half-angle. The pair $(Q_{+},Q_{-})$ is the element, not a spinor.
+The Peirce coordinates of the split-complex algebra are $Q_{\mathrm{id},\pm}=q\pm q'$, and the two columns are $(Q_{\mathrm{id},+},0)$ and $(0,Q_{\mathrm{id},-})$. A spinor is one of these columns, equivalently the single scalar $Q_{\mathrm{id},+}$ or $Q_{\mathrm{id},-}$. The basis is canonical, the frame group is trivial, there is no graded split and no half-angle. The pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is the element, not a spinor.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $Q_{\pm}=q\pm q'$ | The Peirce coordinates |
+| $Q_{\mathrm{id},\pm}=q\pm q'$ | The Peirce coordinates |
 | $Ξ_{\mathrm{wfn}}^{(\pm)}$ | The column of index $\pm$ |
 | $\Pi_{\pm}$ | The idempotents, the basis units |
 

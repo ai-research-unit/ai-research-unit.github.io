@@ -186,7 +186,7 @@ with equality when $\breve Q'\breve P'$ is invertible; so the rank is nonincreas
 $$
 \mathrm{Sd}_{\breve Q}(\breve X)=\breve Q\breve X\breve Q=\breve Q^{2}\breve X=L_{\breve Q^{2}}(\breve X),
 $$
-so the two-sided operators are exactly the left multiplications by the squares, and the map $\breve Q\mapsto\mathrm{Sd}_{\breve Q}$ is the composition of the squaring map with the model. Its **kernel is trivial**: $\mathrm{Sd}_{\breve Q}=0$ means $Q_{\mathrm{id},+}^{2}=Q_{\mathrm{id},-}^{2}=0$ means $\breve Q=0$. It is **not injective**, because the squaring map is not: $\mathrm{Sd}_{\breve Q}=\mathrm{Sd}_{\breve Q'}$ exactly when $\breve Q'{}^{2}=\breve Q^{2}$, that is when $Q'_{\pm}=\pm Q_{\mathrm{id},\pm}$ with the two signs independent, so the fibre is the four-element group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ acting by multiplication and the two-sided operator of an invertible element has four preimages. In the dual-number category the kernel was trivial for the same reason, $q^{2}=0$ implying $q=0$ over a field of characteristic zero, and there the fibre was the pair $\pm Q$.
+so the two-sided operators are exactly the left multiplications by the squares, and the map $\breve Q\mapsto\mathrm{Sd}_{\breve Q}$ is the composition of the squaring map with the model. Its **kernel is trivial**: $\mathrm{Sd}_{\breve Q}=0$ means $Q_{\mathrm{id},+}^{2}=Q_{\mathrm{id},-}^{2}=0$ means $\breve Q=0$. It is **not injective**, because the squaring map is not: $\mathrm{Sd}_{\breve Q}=\mathrm{Sd}_{\breve Q'}$ exactly when $\breve Q'{}^{2}=\breve Q^{2}$, that is when $Q'_{\mathrm{id},\pm}=\pm Q_{\mathrm{id},\pm}$ with the two signs independent, so the fibre is the four-element group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ acting by multiplication and the two-sided operator of an invertible element has four preimages. In the dual-number category the kernel was trivial for the same reason, $q^{2}=0$ implying $q=0$ over a field of characteristic zero, and there the fibre was the pair $\pm Q$.
 
 **The image of the plain two-sided operator.** The set $\{\mathrm{Sd}_{\breve Q}\}$ is $\{L_{\breve R}:\breve R\text{ a square}\}$, which is not a linear subspace: the squares of an algebra of the form $\mathbb{C}\times\mathbb{C}$ are the elements with both idempotent coordinates... every element is a square, because every complex number has a square root, so the squaring map is **surjective** and the image of the plain two-sided operator is the whole family. This is the semisimple face of the same fact that made the two-sided operator of the dual-number category a strict family: there $q^{2}$ could not reach the elements with a prescribed linear term.
 
@@ -200,7 +200,7 @@ $$
 $$
 which is a **positive** diagonal matrix in the frame, that is a self-adjoint member of the family with nonnegative eigenvalues. As a map of parameters it is two coordinates of modulus, so
 $$
-\digamma_{\mathrm{rep},\breve Q}=\digamma_{\mathrm{rep},\breve Q'}\iff |Q_{\mathrm{id},\pm}|=|Q'_{\pm}|,
+\digamma_{\mathrm{rep},\breve Q}=\digamma_{\mathrm{rep},\breve Q'}\iff |Q_{\mathrm{id},\pm}|=|Q'_{\mathrm{id},\pm}|,
 $$
 its kernel is the torus $T^{2}$ of the two phases, and its image is the **quadrant** of the two nonnegative reals in the frame, of real dimension two with a two-dimensional fibre: $4=2+2$ again. It is not a ray, as in the dual-number category, where the image of the analogous map was $q^{2}\in[0,\infty)$ and the parameter was killed only up to sign, but a genuine quadrant, and the parameter is recovered from the operator up to the two phases.
 
