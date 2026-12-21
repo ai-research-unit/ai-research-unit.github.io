@@ -268,8 +268,8 @@ $$</p>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>$N=0$, $B^2\neq0$</td>
-<td>$\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$</td>
-<td>$\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent</td>
+<td>$\{\alpha,0\}$, $\alpha\neq0$</td>
+<td>$\alpha\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent</td>
 <td>$0$</td>
 <td>$p_{\tilde Q}$, squarefree</td>
 </tr>
@@ -290,7 +290,7 @@ $$</p>
 <p><strong>Corollary (the norm does not see the strata).</strong> At fixed $Q_t$ the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm, and the origin and every non-zero nilpotent have norm $0$. The norm therefore cannot distinguish the scalar line from the Jordan part, nor the origin from the non-zero nilpotents.</p>
 <h2 id="the-four-names">The Four Names</h2>
 <p>The sectors carry two sets of names: the invariant names, <em>Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$)</em> or <em>Non-Regular ($N=0$)</em> and <em>Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$)</em> or <em>Non-Radial ($B^2=0$)</em>, and the potency names, <strong>nilpotent</strong>, <strong>idempotent</strong>, <strong>unipotent</strong> and <strong>apotent</strong>. The two sets are the same partition read from two sides.</p>
-<p><strong>Definition (potency).</strong> A non-zero complex scalar $\digamma_{\mathrm{ptc}}$ is a <strong>potency</strong> of $\tilde Q$ when $\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent, idempotent or unipotent. The element is <strong>potent</strong> when it has a potency and <strong>apotent</strong> when it has none.</p>
+<p><strong>Definition (potency).</strong> A non-zero complex scalar $\alpha^{-1}$ is a <strong>potency</strong> of $\tilde Q$ when $\alpha^{-1}\tilde Q$ is nilpotent, idempotent or unipotent. The element is <strong>potent</strong> when it has a potency and <strong>apotent</strong> when it has none.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -314,21 +314,21 @@ $$</p>
 <td>$N\neq0$, $B^2=0$</td>
 <td>unipotent</td>
 <td>$(\tilde Q/Q_t-e_t)^2=0$</td>
-<td>$\digamma_{\mathrm{ptc}}=1/Q_t$, unique</td>
+<td>$\alpha^{-1}=1/Q_t$, unique</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>$N=0$, $B^2\neq0$</td>
 <td>idempotent</td>
 <td>$(\tilde Q/(2Q_t))^2=\tilde Q/(2Q_t)$</td>
-<td>$\digamma_{\mathrm{ptc}}=1/(2Q_t)$, unique</td>
+<td>$\alpha^{-1}=1/(2Q_t)$, unique</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}$</td>
 <td>$N=0$, $B^2=0$</td>
 <td>nilpotent</td>
 <td>$\tilde Q^2=0$</td>
-<td>every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$</td>
+<td>every $\alpha^{-1}\in\mathbb{C}^\times$</td>
 </tr>
 </tbody>
 </table></div>
@@ -336,7 +336,7 @@ $$</p>
 <p>$$
 \mathbb{B}=\underbrace{\mathcal N\cup\mathcal S}_{\text{potent}}\ \sqcup\ \underbrace{\Sigma_{11}}_{\text{apotent}} .
 $$</p>
-<p><em>Proof.</em> The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ shows that a nilpotent or unipotent multiple forces $B^2=0$, and that an idempotent multiple forces $N=0$ or $B^2=0$; conversely the rescaling $1/Q_t$ on $\Sigma_{10}$ and $1/(2Q_t)$ on $\Sigma_{01}$ produces the shape. The computation is in <em>The Regular Radial Stratum: Apotent Elements</em>, §<em>The Name: Potent and Apotent</em>.</p>
+<p><em>Proof.</em> The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ shows that a nilpotent or unipotent multiple forces $B^2=0$, and that an idempotent multiple forces $N=0$ or $B^2=0$; conversely the rescaling $1/Q_t$ on $\Sigma_{10}$ and $1/(2Q_t)$ on $\Sigma_{01}$ produces the shape. The computation is in <em>The Potencies of the Four Strata</em>.</p>
 <p><strong>Remark (the names are exact only up to scale).</strong> $\Sigma_{00}$ is the nilpotent cone entire, so its name is literal. On $\Sigma_{10}$ and $\Sigma_{01}$ the name abbreviates the statement "a non-zero multiple is unipotent, resp. idempotent", and the scale that does it is the normal form already in use in the table above. $\Sigma_{11}$ admits no such scale, and the name records the absence: neither cone is met, the element is invertible with two distinct eigenvalues, and the sector is the apotent one.</p>
 <p><strong>The synthesis.</strong> The four names as a partition of the algebra, each with its normal form, its scale and its spectrum, are <em>Potency, the N Norm and the Regular and Radial Strata</em>.</p>
 <h2 id="the-chain-of-invariants">The Chain of Invariants</h2>
@@ -562,7 +562,7 @@ $$</p>
 </tr>
 <tr>
 <td>potent, apotent</td>
-<td>an element is <strong>potent</strong> when some $\digamma_{\mathrm{ptc}}\tilde Q$, $\digamma_{\mathrm{ptc}}\neq0$, is nilpotent, idempotent or unipotent, and <strong>apotent</strong> when none is; the potent set is $\mathcal N\cup\mathcal S$ and the apotent set is $\Sigma_{11}$</td>
+<td>an element is <strong>potent</strong> when some $\alpha^{-1}\tilde Q$, $\alpha^{-1}\neq0$, is nilpotent, idempotent or unipotent, and <strong>apotent</strong> when none is; the potent set is $\mathcal N\cup\mathcal S$ and the apotent set is $\Sigma_{11}$</td>
 </tr>
 <tr>
 <td>$\varrho\,e^{i\theta_{\mathrm{pha}}},\tilde U$</td>

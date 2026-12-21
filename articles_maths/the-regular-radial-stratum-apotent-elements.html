@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Regular Radial Stratum: Apotent Elements — Biquaternion Universe</title>
-  <meta name="description" content="This is stratum of the four-stratum arrangement of the two quadratic conditions">
+  <meta name="description" content="This article treats the stratum, the regular radial stratum: the elements with">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,16 +73,12 @@
       <div class="article-body">
         <h1 id="the-regular-radial-stratum-apotent-elements"><strong>The Regular Radial Stratum: Apotent Elements</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This is stratum $11$ of the four-stratum arrangement of the two quadratic conditions</p>
+<p>This article treats the stratum $\Sigma_{11}$, the <strong>regular radial stratum</strong>: the elements $\tilde Q$ with</p>
 <p>$$
-\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
+N=\langle\tilde Q\rangle_{\natural}\neq0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2\neq0 .
 $$</p>
-<p>the stratum on which neither vanishes. It is the complement of the union of the two cones,</p>
-<p>$$
-\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),
-$$</p>
-<p>and it is the <strong>generic</strong> stratum: the open dense stratum in which both problems of the arrangement receive the positive answer. The other three strata are the mixed strata $\Sigma_{10}=\mathcal S\setminus\mathcal N$ and $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and the doubly degenerate stratum $\Sigma_{00}=\mathcal N\cap\mathcal S$, treated in <em>The Regular Non-Radial Stratum: Scaled Unipotent Elements</em>, <em>The Non-Regular Radial Stratum: Scaled Idempotent Elements</em> and <em>The Non-Regular Non-Radial Stratum: Nilpotent Elements</em>. The vocabulary, the two cones and the naming convention are those of <em>Regularity and Non-Regularity in the Biquaternion Algebra</em> and <em>The Spectrum of a Biquaternion</em>.</p>
-<p>Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; <strong>regular</strong> means non-zero: $\langle\tilde Q\rangle_{\natural}\neq0$ for the norm, $B^2\neq0$ for the spectrum.</p>
+<p>It is the complement of the union of the two cones, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, and it is the <strong>generic</strong> stratum. The arrangement of the four strata, the two cones and the partition are <em>Introduction to the Four Strata of Regularity and Radiality</em>; the two conditions are <em>Regularity and Non-Regularity in the Biquaternion Algebra</em> and <em>The Spectrum of a Biquaternion</em>. On this stratum the element is apotent; potency in general and the proof of the potency of each stratum are in <em>The Potencies of the Four Strata</em>.</p>
+<p>Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$ and the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$; the product is the plain product. The null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$.</p>
 <h2 id="definition-and-characterisation">Definition and Characterisation</h2>
 <p><strong>Definition.</strong> The stratum $\Sigma_{11}$ is</p>
 <p>$$
@@ -120,91 +116,8 @@ N=\lambda_+\lambda_-.
 $$</p>
 <p>The two invariants are therefore the two elementary symmetric functions of the spectrum: $\langle\tilde Q\rangle_{\natural}$ is the product, and $B^2$ is minus a quarter of the squared difference.</p>
 <p><strong>Corollary (complement of a hypersurface).</strong> $\Sigma_{11}$ is the complement of the hypersurface $\langle\tilde Q\rangle_{\natural}\,B^2=0$, the union of the two cones. It is Zariski-open and dense in $\mathbb{B}$.</p>
-<h2 id="the-name-potent-and-apotent">The Name: Potent and Apotent</h2>
-<p>The four strata are named after one property, read at the level of the three shapes a two-dimensional element can take. The shapes are the nilpotent, the idempotent and the unipotent, and the property is the freedom to reach one of them by rescaling.</p>
-<p><strong>Definition (potency).</strong> A non-zero complex scalar $\digamma_{\mathrm{ptc}}$ is a <strong>potency</strong> of $\tilde Q$ when $\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent, idempotent or unipotent. The element $\tilde Q$ is <strong>potent</strong> when it has a potency, and <strong>apotent</strong> when it has none. The origin is potent at every scale, being at once the trivial nilpotent and the trivial idempotent; the identity $e_t$ is potent at $\digamma_{\mathrm{ptc}}=1$, being the trivial unipotent.</p>
-<p><strong>Theorem (the potency dichotomy).</strong> $\tilde Q$ is apotent if and only if $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2\neq0$. Hence the algebra splits into the potent set and the apotent set,</p>
-<p>$$
-\mathbb{B}=\underbrace{\mathcal N\cup\mathcal S}_{\text{potent}}\ \sqcup\ \underbrace{\Sigma_{11}}_{\text{apotent}},
-$$</p>
-<p>and the apotent set is the open dense complement of the union of the two cones.</p>
-<p><em>Proof.</em> The whole proof rests on one identity, valid for every element,</p>
-<p>$$
-\tilde Q^2=2Q_t\tilde Q-\langle\tilde Q\rangle_{\natural}e_t ,
-$$</p>
-<p>which is the Cayley–Hamilton identity of the characteristic polynomial $X^2-2Q_tX+\langle\tilde Q\rangle_{\natural}$.</p>
-<p><em>A multiple cannot be nilpotent unless $B^2=0$.</em> If $(\digamma_{\mathrm{ptc}}\tilde Q)^2=0$ then $\tilde Q^2=0$, so $Q_t\vec Q=0$ and $Q_t^2=B^2$. If $Q_t\neq0$ then $\vec Q=0$, and then $B^2=0$; if $Q_t=0$ then $B^2=0$ directly. So nilpotency of a multiple forces $B^2=0$.</p>
-<p><em>A multiple cannot be idempotent unless $\langle\tilde Q\rangle_{\natural}=0$ or $B^2=0$.</em> From $\digamma_{\mathrm{ptc}}^2\tilde Q^2=\digamma_{\mathrm{ptc}}\tilde Q$ and the identity, $(2\digamma_{\mathrm{ptc}}Q_t-1)\tilde Q=\digamma_{\mathrm{ptc}}\langle\tilde Q\rangle_{\natural}e_t$. If $\langle\tilde Q\rangle_{\natural}\neq0$ and $2\digamma_{\mathrm{ptc}}Q_t=1$ the right side is non-zero and the left vanishes, which is impossible; otherwise $\tilde Q$ is a scalar multiple of $e_t$, so $\vec Q=0$ and $B^2=0$.</p>
-<p><em>A multiple cannot be unipotent unless $B^2=0$.</em> From $(\digamma_{\mathrm{ptc}}\tilde Q-e_t)^2=0$ and the identity,</p>
-<p>$$
-(2\digamma_{\mathrm{ptc}}^2Q_t-2\digamma_{\mathrm{ptc}})\tilde Q+(1-\digamma_{\mathrm{ptc}}^2\langle\tilde Q\rangle_{\natural})e_t=0 .
-$$</p>
-<p>If $\vec Q=0$ then $B^2=0$. Otherwise $\tilde Q$ and $e_t$ are independent, both coefficients vanish, $\digamma_{\mathrm{ptc}}Q_t=1$ and $\digamma_{\mathrm{ptc}}^2\langle\tilde Q\rangle_{\natural}=1$, whence $\langle\tilde Q\rangle_{\natural}=Q_t^2$ and $B^2=Q_t^2-\langle\tilde Q\rangle_{\natural}=0$.</p>
-<p>So every potency forces $B^2=0$ or $\langle\tilde Q\rangle_{\natural}=0$, which proves that $\Sigma_{11}$ is apotent. Conversely each of the other three strata is potent, at the potency written in the table below: on $\Sigma_{00}$ the element is already nilpotent; on $\Sigma_{01}$ one has $\tilde Q^2=2Q_t\tilde Q$ with $Q_t^2=-B^2\neq0$, so $\digamma_{\mathrm{ptc}}=1/(2Q_t)$ makes $\digamma_{\mathrm{ptc}}\tilde Q$ idempotent; on $\Sigma_{10}$ one has $\vec Q^2=-B^2e_t=0$, so $(\tilde Q-Q_te_t)^2=0$ and $\digamma_{\mathrm{ptc}}=1/Q_t$ makes $\digamma_{\mathrm{ptc}}\tilde Q$ unipotent, the scalar $Q_t$ being non-zero because $Q_t^2=\langle\tilde Q\rangle_{\natural}\neq0$.</p>
-<p><strong>Definition (the three shape classes).</strong> The three scaled classes are</p>
-<p>$$
-\mathcal{N}_{\mathrm{nil}}=\{\tilde Q\in\mathbb{B}:\tilde Q^2=0\},
-$$</p>
-<p>$$
-\mathcal{N}_{\mathrm{sid}}=\{\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}:\ \digamma_{\mathrm{scl}}\in\mathbb{C}^{\times},\ \tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},\ \tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}\},
-$$</p>
-<p>$$
-\mathcal{N}_{\mathrm{suni}}=\{Q_tu:\ Q_t\in\mathbb{C}^{\times},\ u\in\mathbb{B},\ (u-e_t)^2=0\},
-$$</p>
-<p>and the fourth class is the apotent set $\mathcal{N}_{\mathrm{apo}}=\{\tilde Q:\text{no }\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}\text{ makes }\digamma_{\mathrm{ptc}}\tilde Q\text{ nilpotent, idempotent or unipotent}\}$. The partition is</p>
-<p>$$
-\boxed{\ \mathbb{B}=\mathcal{N}_{\mathrm{apo}}\ \sqcup\ \mathcal{N}_{\mathrm{sid}}\ \sqcup\ \mathcal{N}_{\mathrm{suni}}\ \sqcup\ \mathcal{N}_{\mathrm{nil}},}
-$$</p>
-<p>with $\mathcal{N}_{\mathrm{apo}}=\Sigma_{11}$, $\mathcal{N}_{\mathrm{sid}}=\Sigma_{01}$, $\mathcal{N}_{\mathrm{suni}}=\Sigma_{10}$ and $\mathcal{N}_{\mathrm{nil}}=\Sigma_{00}$; the four quadrants of the vanishing of $N$ and $B^2$ are the table below.</p>
-<p><strong>The potency table.</strong></p>
-<div class="table-scroll"><table>
-<thead>
-<tr>
-<th>stratum</th>
-<th>conditions</th>
-<th>shape</th>
-<th>potency</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>$\Sigma_{00}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$</td>
-<td>nilpotent</td>
-<td>every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$</td>
-</tr>
-<tr>
-<td>$\Sigma_{01}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$</td>
-<td>idempotent</td>
-<td>$\digamma_{\mathrm{ptc}}=1/(2Q_t)$, unique</td>
-</tr>
-<tr>
-<td>$\Sigma_{10}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$</td>
-<td>unipotent</td>
-<td>$\digamma_{\mathrm{ptc}}=1/Q_t$, unique</td>
-</tr>
-<tr>
-<td>$\Sigma_{11}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$</td>
-<td>none</td>
-<td>—</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Remark (the same fact read on the spectrum).</strong> The name is a statement about eigenvalues, and the statement is one line. The three shapes are coincidences of eigenvalues: $\{0,0\}$ for the nilpotent, $\{1,0\}$ for the non-trivial idempotent, $\{1,1\}$ for the unipotent — a repeated value, or a vanishing one, or both. The spectrum of $\digamma_{\mathrm{scl}}\tilde Q$ is $\{\digamma_{\mathrm{scl}}\lambda_+,\digamma_{\mathrm{scl}}\lambda_-\}$, and since $\digamma_{\mathrm{scl}}\neq0$ and $\lambda_+\neq\lambda_-$ the two values stay <strong>distinct</strong>, while their product $\digamma_{\mathrm{scl}}^2N\neq0$ keeps <strong>neither</strong> of them zero. So no scale produces a coincidence, and no scale produces a zero. Apotency is Radiality and invertibility read as a statement about the orbit $\mathbb{C}^\times\tilde Q$: the orbit misses all three shapes because the projective point $[\lambda_+:\lambda_-]$ is neither $[0:1]$, nor $[1:0]$, nor $[1:1]$.</p>
-<p><strong>Remark (the name is exact only up to one potency).</strong> On the two mixed strata the potency is single: one scalar and one only produces the shape. That scalar is exactly the normalisation the strata articles use, $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ on $\Sigma_{01}$ and $u=\tilde Q/Q_t$ on $\Sigma_{10}$. The elements of those strata are therefore <em>of idempotent type</em> and <em>of unipotent type</em>, not idempotent and unipotent outright; the qualifier is carried by the potency $\digamma_{\mathrm{ptc}}$, and the stratum names abbreviate it. The coefficient is its reciprocal and is the scalar part: $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$ and $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$. On $\Sigma_{00}$ the abbreviation costs nothing, since the stratum is the nilpotent cone entire, and the name is literal. Apotency is a scale-invariant property, so on $\Sigma_{11}$ there is nothing left to normalise.</p>
-<p><strong>Remark (the two parts of the abbreviation, named).</strong> The abbreviation can be spelled out, and then the qualification leaves the statement of the partition. Call a <strong>scaled idempotent</strong> a non-zero complex multiple of a non-trivial idempotent, and a <strong>scaled unipotent</strong> a non-zero complex multiple of a unipotent. Then</p>
-<p>$$
-\Sigma_{01}=\{\text{scaled idempotents}\},\qquad \Sigma_{10}=\{\text{scaled unipotents}\},
-$$</p>
-<p>and the partition reads: every element of $\mathbb{B}$ is apotent, a scaled idempotent, a scaled unipotent or a nilpotent (square-zero), with no qualifier left over. The word <em>non-trivial</em> is not a decoration. The scalar multiples $\digamma_{\mathrm{scl}}e_t$ are scaled idempotents and scaled unipotents at once, and they lie in $\Sigma_{10}$; $0$ is a multiple of every idempotent and lies in $\Sigma_{00}$. Admit the trivial idempotent and the three sets meet, and the partition fails. The nilpotent needs no such word, because its stratum is a cone and the shape fills the whole orbit: that is why only two of the four names carry the prefix. Each mixed stratum is a $\mathbb{C}^\times$-bundle over its shapes, $\tilde Q\mapsto\tilde Q/(2Q_t)$ and $\tilde Q\mapsto\tilde Q/Q_t$, both onto because $Q_t=\tfrac12$ on a non-trivial idempotent and $Q_t=1$ on a unipotent; the four names without the prefix are the names of the bases.</p>
-<p><strong>Remark (where the trivial elements fall).</strong> The two trivial idempotents sit in different strata, and neither in the scaled idempotent stratum: $0$ is in $\Sigma_{00}$, where it is the trivial nilpotent, and $e_t$ is in $\Sigma_{10}$, where it is the trivial unipotent. This is why the scaled idempotent stratum is the <em>non-trivial</em> idempotents up to scale, and why the Regular Non-Radial Stratum contains the scalar half of the group and not only the defective elements.</p>
-<p><strong>Remark (the older descriptions).</strong> Apotency is the same condition as <em>doubly regular</em> and as <em>regular semisimple unit</em>, read from the side of the shapes rather than from the side of the invariants: invertible with two distinct eigenvalues. The three names agree because all three say that neither cone is met. The advantage of the new one is that it names the stratum by the same grammar as the other three — the shape its elements refuse — and so completes the tetrad: nilpotent, idempotent, unipotent, apotent.</p>
-<p><strong>Remark (why not <em>potent</em>, and why the privative is still right).</strong> The name has an obvious rival and the rival fails twice. In semigroup theory <strong>potent</strong> means $a^{n+1}=a^{n}$ for some $n\ge1$, and in that sense every nilpotent, every idempotent and the identity are potent while a generic element of $\Sigma_{11}$ is never potent, since $\lambda^{n+1}=\lambda^{n}$ and $\mu^{n+1}=\mu^{n}$ with $\lambda,\mu\neq0$ and $\lambda\neq\mu$ is impossible. <em>Potent</em> is therefore the property the two cones share, which is exactly the meaning of the corpus's potent family, and it cannot name their complement. The weaker reading, <em>some power is idempotent</em>, names the elements with $\lambda/\mu$ a root of unity — $\lambda=i$, $\mu=-i$ gives $Q^{4}=e_t$ — so it cuts the stratum by an arithmetic condition rather than naming it. The privative is the honest form, and it follows the convention of <em>non-singular</em> and <em>non-degenerate</em>: the word names the generic case by what it is free of, and what is absent is a degeneracy of the power, not a capability.</p>
-<p><strong>Remark (the potent family of the conventions, and this word).</strong> The corpus already uses <em>potent</em> for a notation roster: "the potent family is the idempotents and the nilpotents together", the two kinds that carry the tags $\mathrm{id}$ and $\mathrm{nil}$, with the root standing outside it (§<em>The Potent Tag</em> of <em>Special Element and Peirce Conventions</em>). That family is a list of tagged glyphs at scale one. The property used here is the scaling question asked of an arbitrary element, and it takes in the unipotent, which carries no tag. The two agree on their common ground: a non-zero nilpotent and an idempotent are potent in both senses. They differ on two classes: the scaled idempotents $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq1$, and the unipotents $Q_te_t+\vec\Pi_{\mathrm{nil}}$, which are potent in the sense of this section and outside the tagged family. Where the distinction is at risk of confusion the scalar is called the <em>potency</em> and the roster <em>the potent family</em>.</p>
-<p><strong>The four names as a partition.</strong> The dichotomy proved here is the two-way form of a four-way classification: every element of $\mathbb{B}$ is apotent, a non-zero multiple of a non-trivial idempotent, a non-zero multiple of a unipotent, or nilpotent, and the four classes are the four strata. The statement, the normal forms and the scales are <em>Potency, the N Norm and the Regular and Radial Strata</em>.</p>
+<h2 id="potency">Potency</h2>
+<p>Every element of $\Sigma_{11}$ is <strong>apotent</strong>: no non-zero multiple of it is nilpotent, idempotent or unipotent. The general notion of potency, and the proof of the potency of each stratum, are in <em>The Potencies of the Four Strata</em>.</p>
 <h2 id="geometry">Geometry</h2>
 <p><strong>Theorem (open dense, of full measure).</strong> $\Sigma_{11}$ is open and dense in $\mathbb{B}$, of complex dimension $4$ and real dimension $8$. Its complement $\mathcal N\cup\mathcal S$ is a complex hypersurface, of complex dimension $3$ and real dimension $6$, hence of real codimension $2$ and Lebesgue measure zero.</p>
 <p><em>Proof.</em> The functions $\langle\tilde Q\rangle_{\natural}$ and $B^2$ are non-zero polynomials in four complex variables, so each zero locus is a complex hypersurface, and so is their union; the complement is open and dense. The dimension of the complement is $4-1=3$ over $\mathbb{C}$, that of the stratum $4$ over $\mathbb{C}$ and $8$ over $\mathbb{R}$. A complex hypersurface in $\mathbb{C}^4$ has real codimension $2$ and measure zero.</p>
@@ -232,7 +145,7 @@ $$</p>
 \boxed{\ \Sigma_{11}=\{(Q_t,\vec Q)\in\mathbb{C}\times\mathbb{C}^3:\ Q_t^2+B^2\neq0,\ B^2\neq0\},\qquad B^2=Q_x^2+Q_y^2+Q_z^2,\ }
 $$</p>
 <p>the two being the null cone and the non-radial cone. It is open, dense, connected, of complex dimension $4$ and real dimension $8$, and its complement has real codimension $2$ and measure zero (§<em>Geometry</em>).</p>
-<p><strong>Remark (not a cone).</strong> The stratum is invariant under every non-zero complex scalar, since both conditions are homogeneous of degree two, but it is <strong>not</strong> a cone: the zero scalar sends every element to $0\notin\Sigma_{11}$, and there are no homogeneous equations whose common zero locus is the stratum — it is the <em>complement</em> of two cones, and complements of cones are not cones. It is a union of $\mathbb{C}^\times$-orbits: an open invariant set, not an algebraic cone. The other three strata are cones, with or without their apexes: $\Sigma_{00}$ is a cone through the origin, $\Sigma_{01}$ and $\Sigma_{10}$ are cones with the apex removed. Apotency is the one property of the arrangement that scaling can never produce, which is why its name has no shape.</p>
+<p><strong>Remark (not a cone).</strong> The stratum is invariant under every non-zero complex scalar, since both conditions are homogeneous of degree two, but it is <strong>not</strong> a cone: the zero scalar sends every element to $0\notin\Sigma_{11}$, and there are no homogeneous equations whose common zero locus is the stratum — it is the <em>complement</em> of two cones, and complements of cones are not cones. It is a union of $\mathbb{C}^\times$-orbits: an open invariant set, not an algebraic cone. Apotency is the one property of the strata that scaling can never produce.</p>
 <p><strong>The spectral form.</strong> Fix a square root $B$ of $B^2$ and write $\vec{Ζ}=-i\vec Q/B=\vec Q/(iB)$, so that $\vec{Ζ}^2=e_t$ and $\vec{Ζ}\neq\pm e_t$. Then</p>
 <p>$$
 \boxed{\ \tilde Q=\lambda_+\,\tfrac12\bigl(e_t+\vec{Ζ}\bigr)+\lambda_-\,\tfrac12\bigl(e_t-\vec{Ζ}\bigr),\qquad
@@ -391,7 +304,7 @@ $$
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
 \vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0.\ }
 $$
-<strong>The two-line normalisation.</strong> If one starts from arbitrary nonzero $u\in\mathbb{B}_{\mathrm{nil},-}$ and $v\in\mathbb{B}_{\mathrm{nil},+}$, then $uv=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},-}$ for some $\digamma_{\mathrm{scl}}\neq0$. Choose $\alpha$ with $\alpha^2=\digamma_{\mathrm{scl}}$ and set $\vec\Pi_{\mathrm{nil},+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.</p>
+<strong>The two-line normalisation.</strong> If one starts from arbitrary nonzero $u\in\mathbb{B}_{\mathrm{nil},-}$ and $v\in\mathbb{B}_{\mathrm{nil},+}$, then $uv=\alpha\tilde\Pi_{\mathrm{id},-}$ for some $\alpha\neq0$. Choose $\alpha$ with $\alpha^2=\alpha$ and set $\vec\Pi_{\mathrm{nil},+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=\alpha\tilde\Pi_{\mathrm{id},+}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.</p>
 <p>The construction from $\vec\Pi_{\mathrm{nil},+}$ alone makes one choice, the nonzero element $\vec\Pi_{\mathrm{nil},+}$ of the line $\mathbb{B}_{\mathrm{nil},-}$. That choice determines $\vec\Pi_{\mathrm{nil},-}$ uniquely. In that construction no intermediate scalar and no square root enter. A square root appears when the pair is parametrised by two arbitrary generators, as in the two-line normalisation above, or by a transverse vector, as in the closed forms below.</p>
 <p>The corners and their generators are collected in the table.</p>
 <div class="table-scroll"><table>
@@ -983,7 +896,7 @@ $$
 \begin{pmatrix}\lambda_+\gamma\\\lambda_-\delta\end{pmatrix}.
 $$
 This is the precise statement that the two spinor spaces are the two columns and that multiplication by $\tilde Q$ acts on both by the same diagonal matrix. A general element of $\mathbb{B}$ is not a spinor: its matrix has two nonzero columns, one in each spinor space.</p>
-<h2 id="what-depends-on-math853-and-what-does-not">What Depends on $\tilde Q$ and What Does Not</h2>
+<h2 id="what-depends-on-math705-and-what-does-not">What Depends on $\tilde Q$ and What Does Not</h2>
 <p>The eigenbasis data depend on $\tilde Q$ through its root. The comparison is collected in the table.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -1149,21 +1062,10 @@ $$</p>
 <h2 id="relation-to-the-two-cones">Relation to the Two Cones</h2>
 <p><strong>The stratum is the complement of both cones.</strong> As point sets,</p>
 <p>$$
-\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),\qquad
-\mathbb{B}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00}.
+\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S).
 $$</p>
 <p>It is the only stratum off both cones, and its closure is all of $\mathbb{B}$.</p>
-<p><strong>The two cones are tangent exactly on the common stratum.</strong> The defining functions satisfy the identity</p>
-<p>$$
-N-B^2=Q_t^2,
-$$</p>
-<p>so their gradients,</p>
-<p>$$
-\nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q),
-$$</p>
-<p>coincide whenever $Q_t=0$. At a common point of the two cones one has $Q_t=0$ and $B^2=0$, which is $\Sigma_{00}$; there the gradients are both $2(0,\vec Q)$, equal and non-zero off the origin. So the cones are tangent along $\Sigma_{00}\setminus\{0\}$ and both singular at the origin. On $\Sigma_{11}$ there is nothing to be tangent to: the stratum is disjoint from both cones.</p>
-<p><strong>The stratum where the answers agree.</strong> Every element of the stratum is invertible with distinct eigenvalues: both questions — is it invertible, and are its eigenvalues separated — receive the positive answer. This is the fourth corner of the $2\times2$ table and the reason the independence of the two problems is not vacuous: the doubly regular case exists, and it exists on a dense open set.</p>
-<p><strong>Independence, restated.</strong> $\Sigma_{01}$ and $\Sigma_{10}$ show that neither cone contains the other. $\Sigma_{11}$ shows that the two conditions are simultaneously satisfiable, and $\Sigma_{00}$ shows that they are simultaneously violable. The four strata together are the complete truth table of the pair of predicates $(N\neq0,\ B^2\neq0)$.</p>
+<p><strong>The answers agree here.</strong> Every element of the stratum is invertible with distinct eigenvalues: both questions of the arrangement receive the positive answer. The doubly regular case is non-empty and open, which is why the independence of the two conditions is not vacuous. The general tangency and independence of the two cones are in <em>Introduction to the Four Strata of Regularity and Radiality</em>.</p>
 <h2 id="real-slices">Real Slices</h2>
 <p>On the quaternion slice $\mathbb{B}_H$, where all four coordinates $Q_t,Q_x,Q_y,Q_z$ are real, both invariants are sums of squares, $N=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, so both conditions are statements of non-vanishing:</p>
 <p>$$
@@ -1172,55 +1074,6 @@ $$</p>
 <p>The first condition excludes the origin alone; the second excludes the time axis $\mathbb{R}e_t$. The stratum is therefore the complement, in the four-dimensional real space, of a point and a line: it is $\mathbb{R}^4$ with the origin and the whole rest frame removed, and it is connected and open, as it must be.</p>
 <p><strong>The distinguished real slice.</strong> In the real slice of the algebra the scalar part is the frequency and the vector part the momentum, and the slice is $\mathbb{B}_\Psi$. The excluded line $\mathbb{R}e_t$ is the rest frame — non-zero frequency, zero momentum, the scalar line of the scaled unipotent stratum $\Sigma_{10}$ — and the excluded cone $Q_t^2=|\vec q'|^2$ is the lightlike case. What remains is the set of <strong>massive states in motion</strong>: a non-zero momentum, and a frequency not on the light cone. This is the regime of <em>The Region of Mass in Motion</em>, and it is exactly the set on which the spectral decomposition and the polar word are both available. On the quaternion slice the same reading is carried by the complement of a point and a line, the cone having collapsed to its apex.</p>
 <p><strong>The indefinite slices.</strong> On $\mathbb{B}_\Psi$, with $Q_t\in\mathbb{R}$ and $\vec Q=i\vec q'$, $\vec q'\in\mathbb{R}^3$, the invariants are $N=Q_t^2-|\vec q'|^2$ and $B^2=-|\vec q'|^2$, so the conditions are $|\vec q'|\neq0$ and $Q_t^2\neq|\vec q'|^2$: the stratum is the complement of the time axis and of the light cone, with both the timelike and the spacelike regions included. On $\mathbb{B}_\Phi$, with $Q_t=i\omega$ and $\vec Q=\vec q$ real, the two invariants exchange roles and the two excluded sets are the same two sets. On every real slice, therefore, the stratum is open and dense and its complement is the union of a line and a cone; only on $\mathbb{B}_H$ does the norm cone collapse to the single point $0$, while the spectral cone becomes the time axis $\mathbb{R}e_t$, because $N$ and $B^2$ are then sums of squares.</p>
-<h2 id="comparison-with-the-other-three-strata">Comparison with the Other three strata</h2>
-<div class="table-scroll"><table>
-<thead>
-<tr>
-<th>stratum</th>
-<th>conditions</th>
-<th>elements</th>
-<th>spectrum</th>
-<th>Peirce decomposition</th>
-<th>product</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>doubly regular</strong> $\Sigma_{11}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$</td>
-<td>$\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero</td>
-<td>$\{\lambda_+,\lambda_-\}$, distinct and non-zero</td>
-<td>exists, unique</td>
-<td>stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$</td>
-</tr>
-<tr>
-<td><strong>Non-Regular Radial</strong> $\Sigma_{01}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$</td>
-<td>$\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents</td>
-<td>$\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$</td>
-<td>exists, unique; one term vanishes</td>
-<td>stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$</td>
-</tr>
-<tr>
-<td><strong>Regular Non-Radial</strong> $\Sigma_{10}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$</td>
-<td>$Q_tu$, $u$ unipotent; the scaled unipotents</td>
-<td>$\{Q_t\}$, repeated, $Q_t\neq0$</td>
-<td>fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$</td>
-<td>stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$</td>
-</tr>
-<tr>
-<td><strong>doubly degenerate</strong> $\Sigma_{00}$</td>
-<td>$\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$</td>
-<td>non-zero nilpotents of index two, plus the origin</td>
-<td>$\{0\}$</td>
-<td>fails off the origin</td>
-<td>lands in $0$ or $\Sigma_{01}$</td>
-</tr>
-</tbody>
-</table></div>
-<p>The four strata are exhaustive and disjoint. $\Sigma_{11}$ is the unique stratum in which both predicates hold, $\Sigma_{00}$ the unique stratum in which both fail, and the two mixed strata are the remaining two rows of the truth table.</p>
-<p><strong>Position among the four strata.</strong> Stratum $11$ is the <strong>distinct stratum</strong>: two distinct non-zero eigenvalues, a unique two-term spectral decomposition, and no point of either cone. The finer split inside the other strata is by the minimal polynomial, not by the two predicates; it is recorded in <em>Relations between the N Norm and the Regular and Radial Strata</em>, §<em>The Chain of Invariants</em>. On this stratum the two classifications coincide, because the stratum is homogeneous: every element has two distinct non-zero eigenvalues and a unique Peirce decomposition relative to $\tilde Q$.</p>
 <h2 id="consequences">Consequences</h2>
 <p><strong>Eigenbasis.</strong> It exists. The genuine two-term spectral decomposition is</p>
 <p>$$
@@ -1407,7 +1260,7 @@ $$</p>
 <p>$$
 \chi_{L_{\mathrm{axf}}}(X)=\chi_{L(\tilde Q)}(X)=\bigl(X^2-2Q_tX+N\bigr)^2,\qquad \chi_A(X)=X^2-2Q_tX+N.
 $$</p>
-<h3 id="the-math1224-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<h3 id="the-math1018-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
 <p>In the coefficient basis the left regular matrix is</p>
 <p>$$
 L_{\mathrm{axf}}(\tilde Q)=
@@ -1427,7 +1280,7 @@ $$</p>
 L_{\mathrm{axf}}(\tilde Q)=\lambda_+L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},+})+\lambda_-L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},-}).
 $$</p>
 <p>The two spectral projectors $L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},\pm})$ each have trace $2$, rank $2$, determinant $0$ and characteristic polynomial $X^2(X-1)^2$.</p>
-<h3 id="the-math1239-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
+<h3 id="the-math1033-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
 <p>The compressed Pauli image is</p>
 <p>$$
 A=\mathsf M_2(\tilde Q)=
@@ -1445,7 +1298,7 @@ $$</p>
 <p>$$
 P_\pm=\frac{A-\lambda_\mp\mathrm I_2}{\lambda_\pm-\lambda_\mp}=\mathsf M_2(\tilde\Pi_{\mathrm{id},\pm}),\qquad A=\lambda_+P_++\lambda_-P_-.
 $$</p>
-<h3 id="the-math1246-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
+<h3 id="the-math1040-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
 <p>The repeated $4\times4$ Pauli left matrix is</p>
 <p>$$
 L(\tilde Q)=\mathrm I_2\otimes A=
@@ -1629,7 +1482,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The stratum is the generic stratum. It is the set of invertibles with distinct non-zero eigenvalues, the complement of the union of the two cones, and the only stratum of the arrangement in which both questions — is the element invertible, and can its eigenvalues be told apart — receive the positive answer. It is what the algebra looks like when nothing degenerates. Its complement is the arrangement, and the three other strata are the three ways the doubly regular case can fail: by losing invertibility, by losing spectral separation, or by losing both.</p>
+<p>The stratum is the generic stratum. It is the set of invertibles with distinct non-zero eigenvalues, the complement of the union of the two cones, and the only stratum of the arrangement in which both questions — is the element invertible, and can its eigenvalues be told apart — receive the positive answer. It is what the algebra looks like when nothing degenerates. Its complement is the union of the two cones.</p>
 <p><strong>In one line.</strong></p>
 <p>$$
 \boxed{\ \Sigma_{11}=\{N\neq0,\ B^2\neq0\}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)=\{Q_te_t+B\vec U:\ \vec U^2=-e_t,\ B^2\neq0\}\ }
@@ -1723,7 +1576,13 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the construction in full generality, the normalisation, the expansion of an arbitrary biquaternion and the spinor reading.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the two conditions, the two cones and the four strata.</li>
+<li>
+<p><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, for potency in general and the proof of the potency of each stratum.</p>
+</li>
+<li>
+<p><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the construction in full generality, the normalisation, the expansion of an arbitrary biquaternion and the spinor reading.</p>
+</li>
 <li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for $\Sigma_{00}$, the nilpotents and the origin.</li>
 <li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>, for $\Sigma_{01}$, the scaled idempotents.</li>
 <li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for $\Sigma_{10}$, the unipotents and the scalar line.</li>
@@ -1734,7 +1593,7 @@ $$</p>
 <li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the Peirce corners and the minimal ideals.</li>
 <li><a href="the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>, for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and the unit factor.</li>
 <li><a href="relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html">Relations between the Biquaternion Exponential and the Fourier Kernel</a>, for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.</li>
-<li><a href="potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata</a>, for the four-way classification and the disjointness of the four names.</li>
+<li><a href="potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata</a>, for the four-way classification and its disjointness.</li>
 </ul>
       </div>
     </main>

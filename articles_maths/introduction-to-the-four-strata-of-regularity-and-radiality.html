@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Four Strata of Regularity and Radiality — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra carries two quadratic conditions on an element, each attached to one of its two structures. The quaternionic norm decides…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-four-strata-of-regularity-and-radiality"><strong>Introduction to the Four Strata of Regularity and Radiality</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries two quadratic conditions on an element, each attached to one of its two structures. The <strong>quaternionic norm</strong> $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ decides invertibility: it vanishes precisely on the zero divisors, and its zero locus is the <strong>null cone</strong> $\mathcal N$. The <strong>square of the vector part</strong> $B^2=Q_x^2+Q_y^2+Q_z^2$ decides whether the two eigenvalues of $\tilde Q$ coincide: it vanishes precisely on the non-radial elements, and its zero locus is the <strong>non-radial cone</strong> $\mathcal S$.</p>
+<p>Each condition has two values, zero or non-zero, and the two pairs of values cut the algebra into four disjoint strata. The four are indexed by $\Sigma_{ij}$, with $i=1$ when $N\neq0$ and $i=0$ when $N=0$, and $j=1$ when $B^2\neq0$ and $j=0$ when $B^2=0$:</p>
+<p>$$
+\Sigma_{11}=\{N\neq0,\ B^2\neq0\},\qquad
+\Sigma_{10}=\{N\neq0,\ B^2=0\},\qquad
+\Sigma_{01}=\{N=0,\ B^2\neq0\},\qquad
+\Sigma_{00}=\{N=0,\ B^2=0\}.
+$$</p>
+<p>The first index is regularity: <strong>Regular</strong> means $N\neq0$, <strong>Non-Regular</strong> means $N=0$. The second index is radiality: <strong>Radial</strong> means $B^2\neq0$, <strong>Non-Radial</strong> means $B^2=0$. The four stratum names spell the two predicates out: Regular Radial, Regular Non-Radial, Non-Regular Radial, Non-Regular Non-Radial.</p>
+<p>This article introduces the four strata as sets: the two conditions, the two cones they cut out, the partition, the geometry of the arrangement, and their relation to potency. Each stratum is developed in its own article: <em>The Regular Radial Stratum: Apotent Elements</em>, <em>The Regular Non-Radial Stratum: Scaled Unipotent Elements</em>, <em>The Non-Regular Radial Stratum: Scaled Idempotent Elements</em> and <em>The Non-Regular Non-Radial Stratum: Nilpotent Elements</em>. Potency in general — the shapes, their scaled versions and the apotent elements — is developed in <em>The Potencies of the Four Strata</em>, where the potency of each stratum is proved. The two individual conditions are <em>Regularity and Non-Regularity in the Biquaternion Algebra</em> and <em>The Spectrum of a Biquaternion</em>; the comparison of the two conditions, with the finer chain of invariants, is <em>Relations between the N Norm and the Regular and Radial Strata</em>.</p>
+<p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$, $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternionic conjugation is ${}^{\natural}$, the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central, and the product is the plain product unless stated otherwise.</p>
+<h2 id="the-two-conditions-and-the-two-cones">The Two Conditions and the Two Cones</h2>
+<p><strong>The two quadratic conditions.</strong> For $\tilde Q=Q_te_t+\vec Q$ put</p>
+<p>$$
+B^2=Q_x^2+Q_y^2+Q_z^2,\qquad N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2.
+$$</p>
+<p>The square of the element and its characteristic polynomial are</p>
+<p>$$
+\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q=2Q_t\tilde Q-Ne_t,\qquad
+p_{\tilde Q}(X)=X^2-2Q_tX+N.
+$$</p>
+<p>The eigenvalues are $Q_t\pm iB$, with discriminant $-4B^2$. Thus $N\neq0$ is the invertibility condition, and $B^2\neq0$ is the condition that the two eigenvalues are distinct.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>predicate</th>
+<th>zero locus</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regularity</td>
+<td>$N=\langle\tilde Q\rangle_{\natural}\neq0$</td>
+<td>the null cone $\mathcal N=\{N=0\}$</td>
+<td>invertibility</td>
+</tr>
+<tr>
+<td>Radiality</td>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2\neq0$</td>
+<td>the non-radial cone $\mathcal S=\{B^2=0\}$</td>
+<td>distinct eigenvalues</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The null cone.</strong> $\mathcal N=\{N=0\}$ is the set of non-invertibles: the zero divisors together with the origin. It is the irreducible complex hypersurface $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$, of complex dimension $3$ and real dimension $6$, smooth off the origin and singular only there, with gradient $\nabla N=2(Q_t,\vec Q)$.</p>
+<p><strong>The non-radial cone.</strong> $\mathcal S=\{B^2=0\}$ is the set on which the two eigenvalues coincide. It is the complex cone over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb P^2$, with vertex the scalar line $\mathbb{C}e_t$; it has complex dimension $3$ and real dimension $6$, and its singular locus is exactly the scalar line, where $\nabla B^2=2(0,\vec Q)$ vanishes. It is not a norm cone: $B^2$ has no scalar term and is not multiplicative.</p>
+<p><strong>The two cones are independent.</strong> Neither cone contains the other. The witnesses are</p>
+<p>$$
+\tilde Q=e_t+i\vec e_x\in\Sigma_{01}\qquad(N=0,\ B^2=-1),
+$$</p>
+<p>a zero divisor with distinct eigenvalues, and</p>
+<p>$$
+\tilde Q=e_t+\vec e_x+i\vec e_y\in\Sigma_{10}\qquad(N=1,\ B^2=0),
+$$</p>
+<p>an invertible element with repeated eigenvalue. This is the independence of the two conditions, and it is why all four strata are non-empty.</p>
+<p><strong>Intersection and tangency.</strong> The two cones meet exactly in the nilpotent stratum:</p>
+<p>$$
+\mathcal N\cap\mathcal S=\{Q_t^2+B^2=0,\ B^2=0\}=\{Q_t=0,\ \vec Q^2=0\}=\Sigma_{00}.
+$$</p>
+<p>The identity $N-B^2=Q_t^2$ gives</p>
+<p>$$
+\nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q),
+$$</p>
+<p>which coincide exactly when $Q_t=0$; on the two cones that is $\Sigma_{00}$. The cones are therefore tangent along $\Sigma_{00}\setminus\{0\}$, and both are singular at the origin. Their intersection is nowhere transverse.</p>
+<p><strong>The two cones and their strata.</strong> The null cone splits into the origin, the non-zero nilpotents and the scaled idempotents,</p>
+<p>$$
+\mathcal N=\{0\}\uplus\mathcal N_{\mathrm p}\uplus\mathcal N_{\mathrm{np}},\qquad
+\mathcal N_{\mathrm p}=\Sigma_{00}\setminus\{0\},\qquad
+\mathcal N_{\mathrm{np}}=\Sigma_{01},
+$$</p>
+<p>and the non-radial cone splits into the nilpotents and the scaled unipotents,</p>
+<p>$$
+\mathcal S=\Sigma_{00}\sqcup\Sigma_{10}.
+$$</p>
+<p>The finer splits by the minimal polynomial are in <em>Relations between the N Norm and the Regular and Radial Strata</em>, §<em>The Chain of Invariants</em>.</p>
+<h2 id="the-four-strata">The Four Strata</h2>
+<p><strong>Definition.</strong> For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$, and with $B^2\neq0$ if $j=1$ and $B^2=0$ if $j=0$.</p>
+<p><strong>Theorem (partition).</strong> The four strata are disjoint, and they exhaust the algebra:</p>
+<p>$$
+\boxed{\ \mathbb{B}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00}.\ }
+$$</p>
+<p><em>Proof.</em> Each element has exactly one truth value for each of the predicates $N\neq0$ and $B^2\neq0$, hence lies in exactly one of the four combinations.</p>
+<p>In cone notation,</p>
+<p>$$
+\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),\qquad
+\Sigma_{10}=\mathcal S\setminus\mathcal N,\qquad
+\Sigma_{01}=\mathcal N\setminus\mathcal S,\qquad
+\Sigma_{00}=\mathcal N\cap\mathcal S.
+$$</p>
+<p>Thus $\Sigma_{11}$ is the doubly regular stratum and $\Sigma_{00}$ the doubly degenerate one; $\Sigma_{10}$ and $\Sigma_{01}$ are the mixed strata.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>conditions</th>
+<th>cone expression</th>
+<th>name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>$\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$</td>
+<td>Regular Radial: Apotent Elements</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$N\neq0$, $B^2=0$</td>
+<td>$\mathcal S\setminus\mathcal N$</td>
+<td>Regular Non-Radial: Scaled Unipotent Elements</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>$\mathcal N\setminus\mathcal S$</td>
+<td>Non-Regular Radial: Scaled Idempotent Elements</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$N=0$, $B^2=0$</td>
+<td>$\mathcal N\cap\mathcal S$</td>
+<td>Non-Regular Non-Radial: Nilpotent Elements</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The four strata in one table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>complex dim</th>
+<th>real dim</th>
+<th>elements</th>
+<th>spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$4$</td>
+<td>$8$</td>
+<td>invertible semisimple with two distinct eigenvalues</td>
+<td>$\{\lambda_+,\lambda_-\}$, distinct and non-zero</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$3$</td>
+<td>$6$</td>
+<td>scaled unipotents $Q_tu$, $u$ unipotent</td>
+<td>$\{Q_t\}$, repeated, $Q_t\neq0$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$3$</td>
+<td>$6$</td>
+<td>scaled idempotents $\alpha\tilde\Pi_{\mathrm{id}}$</td>
+<td>$\{\alpha,0\}$, $\alpha\neq0$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>non-zero nilpotents of index two, and the origin</td>
+<td>$\{0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The four situations.</strong> Each stratum answers the two questions of the arrangement — can $\tilde Q$ be inverted, and can its two eigenvalues be told apart? — differently:</p>
+<ul>
+<li>$\Sigma_{11}$ is the generic stratum: invertible, with two distinct non-zero eigenvalues, a unique two-term spectral decomposition and a finite polar word. It is open and dense, and it is the only stratum on which both the spectral decomposition and the polar decomposition are available at once.</li>
+<li>$\Sigma_{10}$ is the regular non-radial stratum: invertible with a repeated non-zero eigenvalue, and no two-term eigenbasis. It is the independence witness on the invertible side.</li>
+<li>$\Sigma_{01}$ is the non-regular radial stratum: a zero divisor with distinct eigenvalues and a full eigenbasis. It is the independence witness on the non-invertible side.</li>
+<li>$\Sigma_{00}$ is the doubly degenerate stratum: the origin together with the non-zero nilpotents of index two, with repeated eigenvalue zero and no eigenbasis.</li>
+</ul>
+<p><strong>Remark (the potencies).</strong> Each stratum is the set of elements with one potency: $\Sigma_{11}$ apotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{00}$ nilpotent. Potency in general, and the proof of the potency of each stratum, are in <em>The Potencies of the Four Strata</em>.</p>
+<h2 id="the-geometry-of-the-arrangement">The Geometry of the Arrangement</h2>
+<p><strong>Dimensions and singularities.</strong> The four curves and their dimensions are in the table above. The null cone and the non-radial cone are each a complex hypersurface of complex dimension $3$; their union is the boundary of $\Sigma_{11}$, of real codimension $2$ and Lebesgue measure zero. The strata $\Sigma_{10}$ and $\Sigma_{01}$ are Zariski-open in $\mathcal S$ and in $\mathcal N$ respectively, of complex dimension $3$. The stratum $\Sigma_{00}$ is the cone over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb P^2$, of complex dimension $2$, smooth off the origin and singular only at the origin.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>geometry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>open and dense; complement of the union of the two cones</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>Zariski-open in $\mathcal S$; singular along its scalar line, which is the vertex of $\mathcal S$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>Zariski-open in $\mathcal N$; smooth throughout</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>cone over a smooth conic; smooth off the origin, singular at the origin</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The scalar line and the origin.</strong> The scalar line $\mathbb{C}e_t$ is the vertex of $\mathcal S$: every non-zero point of it is in $\Sigma_{10}$, and the origin is in $\Sigma_{00}$. The origin is the apex of both cones, and the only singular point of $\mathcal N$.</p>
+<p><strong>No stratum is closed under multiplication.</strong> Only the norm dichotomy is: $\mathcal N$ is a semigroup and $\mathbb{B}^{\times}$ is a group. The four witnesses are</p>
+<p>$$
+(e_t+\vec e_x)(e_t-\vec e_x)=2e_t\in\Sigma_{10},
+$$</p>
+<p>$$
+(e_t+i\vec e_x)(e_t-i\vec e_x)=0\in\Sigma_{00},
+$$</p>
+<p>$$
+(e_t+\vec e_x+i\vec e_y)(2e_t+\vec e_x-i\vec e_y)=3\vec e_x+i\vec e_y-2i\vec e_z\in\Sigma_{11},
+$$</p>
+<p>$$
+(\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2e_t-2i\vec e_z\in\Sigma_{01}.
+$$</p>
+<p>The first product has norm $4$ and $B^2=0$; the second vanishes; the third has norm $4$ and $B^2=4$; the fourth has norm $0$ and $B^2=-4$. So each stratum leaks into another, and the finer spectral split is not multiplicative.</p>
+<p><strong>Real slices.</strong> On the quaternion slice $\mathbb{B}_H$, where all four coordinates are real, $N=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$ are sums of squares, so $\mathcal N\cap\mathbb{B}_H=\{0\}$ and $\mathcal S\cap\mathbb{B}_H=\mathbb{R}e_t$. The four strata meet the slice in</p>
+<p>$$
+\Sigma_{00}\cap\mathbb{B}_H=\{0\},\quad
+\Sigma_{01}\cap\mathbb{B}_H=\varnothing,\quad
+\Sigma_{10}\cap\mathbb{B}_H=\mathbb{R}^{\times}e_t,\quad
+\Sigma_{11}\cap\mathbb{B}_H=\mathbb{B}_H\setminus(\{0\}\cup\mathbb{R}e_t).
+$$</p>
+<p>On the two indefinite slices $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the two conditions are independent; the intersections of each stratum with those slices are computed in the four stratum articles.</p>
+<h2 id="the-potency-of-each-stratum">The Potency of Each Stratum</h2>
+<p>Each stratum is the set of elements with one of the potencies of the algebra:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>potency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>apotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>scaled unipotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>scaled idempotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>nilpotent</td>
+</tr>
+</tbody>
+</table></div>
+<p>The general notion of potency, and the proof that every element of each of the four strata has exactly one, are in <em>The Potencies of the Four Strata</em>. The invariant names — Regular or Non-Regular, Radial or Non-Radial — and the potencies are two separate readings of the same partition, the first by the values of the two predicates and the second by the property of the element.</p>
+<h2 id="summary">Summary</h2>
+<p>The algebra is cut by the two quadratic conditions $N=\langle\tilde Q\rangle_{\natural}$ and $B^2$ into four disjoint strata:</p>
+<p>$$
+\mathbb{B}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00},
+$$</p>
+<p>the four quadrants of the pair of predicates $(N\neq0,\ B^2\neq0)$. In cone notation, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, $\Sigma_{01}=\mathcal N\setminus\mathcal S$ and $\Sigma_{00}=\mathcal N\cap\mathcal S$; the two cones are tangent along $\Sigma_{00}$, and neither contains the other. The strata are those of regularity and radiality: invertibility and distinctness of the two eigenvalues, read together.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>the biquaternion algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+</tr>
+<tr>
+<td>$N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$</td>
+<td>the quaternionic norm; $N\neq0$ is Regular</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the square of the vector part; $B^2\neq0$ is Radial</td>
+</tr>
+<tr>
+<td>$\mathcal N=\{N=0\}$</td>
+<td>the null cone</td>
+</tr>
+<tr>
+<td>$\mathcal S=\{B^2=0\}$</td>
+<td>the non-radial cone</td>
+</tr>
+<tr>
+<td>$\Sigma_{ij}$</td>
+<td>the stratum with $N\neq0$ if $i=1$, $N=0$ if $i=0$, and $B^2\neq0$ if $j=1$, $B^2=0$ if $j=0$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_H$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
+<td>the quaternion, material and informational real slices</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for $\Sigma_{11}$, the generic stratum.</li>
+<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for $\Sigma_{10}$, the scaled unipotents and the scalar line.</li>
+<li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>, for $\Sigma_{01}$, the scaled idempotents.</li>
+<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for $\Sigma_{00}$, the nilpotents and the origin.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, for potency in general and the proof of the potency of each stratum.</li>
+<li><a href="regularity-and-non-regularity-in-the-biquaternion-algebra.html">Regularity and Non-Regularity in the Biquaternion Algebra</a>, for the norm, the null cone and the group of invertibles.</li>
+<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the discriminant, the spectral criterion and the non-radial cone.</li>
+<li><a href="relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata</a>, for the comparison of the two conditions and the chain of invariants.</li>
+<li><a href="potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata</a>, for the classification of every element by its shape.</li>
+<li><a href="idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>, for the two zero-divisor classes.</li>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, for the algebra and its conventions.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
