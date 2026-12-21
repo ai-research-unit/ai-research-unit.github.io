@@ -96,15 +96,15 @@ $$</p>
 <h2 id="the-coordinates">The Coordinates</h2>
 <p>Every element is</p>
 <p>$$
-Q=Q_{+}E_{\mathrm{id},+}+Q_{-}E_{\mathrm{id},-},\qquad Q_{\pm}=q\pm q'.
+Q=Q_{\mathrm{id},+}E_{\mathrm{id},+}+Q_{\mathrm{id},-}E_{\mathrm{id},-},\qquad Q_{\mathrm{id},\pm}=q\pm q'.
 $$</p>
 <p>The coordinate array is diagonal:</p>
 <p>$$
-\begin{pmatrix}Q_{+}&amp;0\\0&amp;Q_{-}\end{pmatrix}.
+\begin{pmatrix}Q_{\mathrm{id},+}&amp;0\\0&amp;Q_{\mathrm{id},-}\end{pmatrix}.
 $$</p>
 <p>The product is the componentwise product,</p>
 <p>$$
-(Q_{+},Q_{-})(R_{+},R_{-})=(Q_{+}R_{+},Q_{-}R_{-}),
+(Q_{\mathrm{id},+},Q_{\mathrm{id},-})(R_{+},R_{-})=(Q_{\mathrm{id},+}R_{+},Q_{\mathrm{id},-}R_{-}),
 $$</p>
 <p>which is the matrix product of the diagonal arrays. The coordinates are the idempotent coordinates of the algebra, and no choice entered their definition.</p>
 <h2 id="the-dimension-count">The Dimension Count</h2>
@@ -120,7 +120,7 @@ $$</p>
 <p>The basis is not a choice. In the nondegenerate case the word <em>basis</em> names a selection inside each line, and the selection carries a frame group; here the selection is forced, and the frame group is trivial. The word is still correct, because the two units satisfy the product rule and span the algebra, but it carries no freedom.</p>
 <p>The basis is not a second decomposition. The lines are the decomposition; the two idempotents are the only nonzero elements available.</p>
 <h2 id="summary">Summary</h2>
-<p>The Peirce basis of the split-complex algebra is the pair $\{\Pi_{+},\Pi_{-}\}$, and it is unique. Every element is $Q=Q_{+}\Pi_{+}+Q_{-}\Pi_{-}$ with $Q_{\pm}=q\pm q'$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $j\mapsto-j$, which swaps the two lines.</p>
+<p>The Peirce basis of the split-complex algebra is the pair $\{\Pi_{+},\Pi_{-}\}$, and it is unique. Every element is $Q=Q_{\mathrm{id},+}\Pi_{+}+Q_{\mathrm{id},-}\Pi_{-}$ with $Q_{\mathrm{id},\pm}=q\pm q'$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $j\mapsto-j$, which swaps the two lines.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -139,7 +139,7 @@ $$</p>
 <td>The Peirce basis</td>
 </tr>
 <tr>
-<td>$Q_{\pm}=q\pm q'$</td>
+<td>$Q_{\mathrm{id},\pm}=q\pm q'$</td>
 <td>The coordinates</td>
 </tr>
 <tr>

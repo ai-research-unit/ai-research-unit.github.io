@@ -86,11 +86,11 @@ $$</p>
 <p><strong>Proof.</strong> The map sends the basis $1, j$ to the standard basis of $\mathbb{R}^2$ and is extended by linearity; it is bijective on bases. The algebra is a real vector space of dimension $2$, matched by the dimension of $\mathbb{R}^2$.</p>
 <p>The coefficient space $\mathbb{R}^2$ <strong>is</strong> the algebra itself, seen as a coordinate space, and it is also the simple module of $\mathbb{C}_{\mathrm{spl}}$: the algebra is two-dimensional, its two idempotent components are one-dimensional, and the regular module is the direct sum of the two one-dimensional simple modules. So the numbers $2$, $2$, $2$ appearing as the dimension of the algebra, the size of the regular matrix of <em>Split-Complex Regular Element Representation</em>, and the dimension of the coefficient space are the same number for the same reason.</p>
 <h3 id="coordinates-in-the-idempotent-basis">Coordinates in the Idempotent Basis</h3>
-<p>The coefficient pair $(q, q')$ in the basis $\{1, j\}$ and the idempotent pair $(Q_+, Q_-)$ in the basis $\{\Pi_+, \Pi_-\}$ are related by</p>
+<p>The coefficient pair $(q, q')$ in the basis $\{1, j\}$ and the idempotent pair $(Q_{\mathrm{id},+}, Q_{\mathrm{id},-})$ in the basis $\{\Pi_+, \Pi_-\}$ are related by</p>
 <p>$$
-Q_+ = q+q', \qquad Q_- = q-q', \qquad q = \tfrac12(Q_+ + Q_-), \qquad q' = \tfrac12(Q_+ - Q_-),
+Q_{\mathrm{id},+} = q+q', \qquad Q_{\mathrm{id},-} = q-q', \qquad q = \tfrac12(Q_{\mathrm{id},+} + Q_{\mathrm{id},-}), \qquad q' = \tfrac12(Q_{\mathrm{id},+} - Q_{\mathrm{id},-}),
 $$</p>
-<p>the change of coordinates of the plane. The pair $(Q_+, Q_-)$ is the pair of <strong>eigen-coordinates</strong> of the conjugation, since the regular representation is diagonal in that basis, and it is also the pair that makes the multiplication componentwise.</p>
+<p>the change of coordinates of the plane. The pair $(Q_{\mathrm{id},+}, Q_{\mathrm{id},-})$ is the pair of <strong>eigen-coordinates</strong> of the conjugation, since the regular representation is diagonal in that basis, and it is also the pair that makes the multiplication componentwise.</p>
 <h2 id="the-column-and-the-row">The Column and the Row</h2>
 <p><strong>Definition.</strong> The <strong>column</strong> of $Q$ is the $2\times 1$ matrix</p>
 <p>$$
@@ -181,9 +181,9 @@ $$</p>
 $$</p>
 <p>and in the idempotent coordinates</p>
 <p>$$
-\overline{(Q_+, Q_-)} = (Q_-, Q_+),
+\overline{(Q_{\mathrm{id},+}, Q_{\mathrm{id},-})} = (Q_{\mathrm{id},-}, Q_{\mathrm{id},+}),
 $$</p>
-<p>because $\bar Q = q-j q' = Q_- \Pi_+ + Q_+ \Pi_-$. So the conjugation reflects the coefficient plane across the real axis and swaps the two idempotent coordinates. It is $\mathbb{R}$-linear, of order two, and its matrix in the basis $\{1, j\}$ is</p>
+<p>because $\bar Q = q-j q' = Q_{\mathrm{id},-} \Pi_+ + Q_{\mathrm{id},+} \Pi_-$. So the conjugation reflects the coefficient plane across the real axis and swaps the two idempotent coordinates. It is $\mathbb{R}$-linear, of order two, and its matrix in the basis $\{1, j\}$ is</p>
 <p>$$
 C = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix},
 $$</p>
@@ -246,7 +246,7 @@ $$</p>
 <p>$$
 \boxed{\; \langle\cdot\rangle_{*}\big|_{\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}}(q) = q^2 \quad (\text{positive definite}), \qquad \langle\cdot\rangle_{*}\big|_{j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}}(q') = -q'{}^2 \quad (\text{negative definite}) \;},
 $$</p>
-<p>so the real axis is positive definite and the split imaginary axis negative definite. This is the coordinate statement, made in <em>Norm and Invertibility in the General Split-Complex Algebra</em>, that the null cone meets each eigenspace only at the origin. In the idempotent coordinates the same form is the product $\langle Q\rangle_{*} = Q_+Q_-$, which vanishes exactly when one coordinate vanishes.</p>
+<p>so the real axis is positive definite and the split imaginary axis negative definite. This is the coordinate statement, made in <em>Norm and Invertibility in the General Split-Complex Algebra</em>, that the null cone meets each eigenspace only at the origin. In the idempotent coordinates the same form is the product $\langle Q\rangle_{*} = Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, which vanishes exactly when one coordinate vanishes.</p>
 <p><strong>Comparison with the complex case.</strong> For $\mathbb{C}$ the norm is</p>
 <p>$$
 \langle Q\rangle_{*} = Q\bar Q = q^2 + q'{}^2,
@@ -313,7 +313,7 @@ $$</p>
 <p>The two realizations share their coefficient space, their column and row, their product's second component, and their conjugation; they differ in the sign of the first component's $q' b'$ term, and that single difference turns a field into a ring with zero divisors and a Euclidean plane into a Lorentzian one. The split-complex algebra is thus the <strong>indefinite two-component</strong> algebra, the systematic opposite of the complex field, and the comparison table is the complete statement of the difference at the level of coordinates.</p>
 <h2 id="summary">Summary</h2>
 <p>A split-complex number $Q = q+j q'$ is realized as its two-component vector $(q, q')$ in $\mathbb{R}^2$, with column $\begin{pmatrix} q \\ q' \end{pmatrix}$ and dual row $(q, q')$; the map to $\mathbb{R}^2$ is an isomorphism of real vector spaces, and the component space is the algebra itself as a coordinate space. The product in components is $(QB)_0 = q b+q' b'$, $(QB)_1 = q b'+q' b$, differing from the complex product rule in the single sign of the $q' b'$ term; the left multiplication operator is the regular matrix $\begin{pmatrix} q &amp; q' \\ q' &amp; q \end{pmatrix}$ of <em>Split-Complex Regular Element Representation</em>.</p>
-<p>The conjugation is the reflection $(q,q') \mapsto (q,-q')$, with fixed subspace the real axis and anti-fixed subspace the split imaginary axis. The norm is $q^2-q'{}^2$, indefinite of inertia $(1,1)$ with isotropic set the two lines $q = \pm q'$; restricted to the real axis it is positive definite and to the split imaginary axis negative definite. In the idempotent coordinates the same form is $Q_+Q_-$ and the conjugation swaps the two coordinates. The complex field shares the coefficient space, the conjugation, the column and row picture and the second component of the product, and differs only in the sign of the $q' b'$ term of the first component; that sign is the whole difference between the definite two-component algebra and the indefinite one, between a field and a ring with zero divisors.</p>
+<p>The conjugation is the reflection $(q,q') \mapsto (q,-q')$, with fixed subspace the real axis and anti-fixed subspace the split imaginary axis. The norm is $q^2-q'{}^2$, indefinite of inertia $(1,1)$ with isotropic set the two lines $q = \pm q'$; restricted to the real axis it is positive definite and to the split imaginary axis negative definite. In the idempotent coordinates the same form is $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ and the conjugation swaps the two coordinates. The complex field shares the coefficient space, the conjugation, the column and row picture and the second component of the product, and differs only in the sign of the $q' b'$ term of the first component; that sign is the whole difference between the definite two-component algebra and the indefinite one, between a field and a ring with zero divisors.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -376,7 +376,7 @@ $$</p>
 <td>Polarised form</td>
 </tr>
 <tr>
-<td>$(Q_+, Q_-) = (q+q', q-q')$</td>
+<td>$(Q_{\mathrm{id},+}, Q_{\mathrm{id},-}) = (q+q', q-q')$</td>
 <td>Idempotent coordinates</td>
 </tr>
 </tbody>

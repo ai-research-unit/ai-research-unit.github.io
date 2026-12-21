@@ -74,7 +74,7 @@
         <h1 id="worked-examples-in-the-split-complex-algebra"><strong>Worked Examples in the Split-Complex Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p>This article works the structural facts of the split-complex algebra in explicit numbers. It is the computational companion of <em>Split-Complex Algebra</em>: the general theory is established in the earlier articles, and here it is exercised on named elements, so that a reader can see the involutions, the idempotents, the minimal ideals, the zero divisors and the hyperbolic and parabolic elements in full. The norm, the unit criterion and the polar decomposition are a form and a distance and belong to <em>Norm and Invertibility in the General Split-Complex Algebra</em> and to <em>Modulus–Unit Polar Decomposition of Split-Complex Numbers</em>; the examples below use only the algebra.</p>
-<p>Every computation below uses the conventions of the category: $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[x]/(x^2-1)$, basis $1$, $j$, $j^2 = +1$; general element $Q = q+jq'$ with $q = \operatorname{Re}Q$, $q' = \operatorname{Im}Q$; conjugate $\bar Q = q-jq'$; idempotents $\Pi_\pm = \tfrac12(1\pm j)$; idempotent coordinates $Q_\pm = q\pm q'$.</p>
+<p>Every computation below uses the conventions of the category: $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[x]/(x^2-1)$, basis $1$, $j$, $j^2 = +1$; general element $Q = q+jq'$ with $q = \operatorname{Re}Q$, $q' = \operatorname{Im}Q$; conjugate $\bar Q = q-jq'$; idempotents $\Pi_\pm = \tfrac12(1\pm j)$; idempotent coordinates $Q_{\mathrm{id},\pm} = q\pm q'$.</p>
 <h2 id="the-two-involutions-and-their-fixed-spaces">The Two Involutions and Their Fixed Spaces</h2>
 <p>The algebra carries two involutions: the split-complex conjugation $\bar{Q}$, and the idempotent conjugation (the swap) $\tilde{Q} = (q-q')\Pi_+ + (q+q')\Pi_-$. The first computation is that on $\mathbb{C}_{\mathrm{spl}}$ they coincide.</p>
 <p><strong>Example.</strong> Take $Q = 3+2j$. Then</p>
@@ -102,10 +102,10 @@ $$</p>
 $$</p>
 <p><strong>Example.</strong> Decompose $Q = 3+2j$ in the idempotent basis:</p>
 <p>$$
-Q_+ = q+q' = 5, \qquad Q_- = q-q' = 1, \qquad Q = 5\Pi_+ + 1\Pi_-
+Q_{\mathrm{id},+} = q+q' = 5, \qquad Q_{\mathrm{id},-} = q-q' = 1, \qquad Q = 5\Pi_+ + 1\Pi_-
 = 5\cdot\tfrac{1+j}{2} + 1\cdot\tfrac{1-j}{2} = 3 + 2j. \checkmark
 $$</p>
-<p>The two components $Q_\pm = Q\Pi_\pm$ are</p>
+<p>The two components $Q_{\mathrm{id},\pm} = Q\Pi_\pm$ are</p>
 <p>$$
 Q\Pi_+ = 5\Pi_+ = \tfrac{5}{2}(1+j), \qquad Q\Pi_- = 1\Pi_- = \tfrac{1}{2}(1-j).
 $$</p>
@@ -113,7 +113,7 @@ $$</p>
 <p>$$
 \mathbb{R}\Pi_+ = \{(t,t) : t \in \mathbb{R}\}, \qquad \mathbb{R}\Pi_- = \{(t,-t) : t \in \mathbb{R}\},
 $$</p>
-<p>in the coordinates $(q,q')$; their product is zero, and $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$. The isomorphism with $\mathbb{R}\oplus\mathbb{R}$ is realised numerically by $\digamma_{\mathrm{map}}(3+2j) = (5, 1)$; the multiplication is componentwise, $\digamma_{\mathrm{map}}(QB) = (Q_+B_+, Q_-B_-)$.</p>
+<p>in the coordinates $(q,q')$; their product is zero, and $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$. The isomorphism with $\mathbb{R}\oplus\mathbb{R}$ is realised numerically by $\digamma_{\mathrm{map}}(3+2j) = (5, 1)$; the multiplication is componentwise, $\digamma_{\mathrm{map}}(QB) = (Q_{\mathrm{id},+}B_+, Q_{\mathrm{id},-}B_-)$.</p>
 <h2 id="explicit-zero-divisor-pairs">Explicit Zero-Divisor Pairs</h2>
 <p>The zero divisors are the nonzero points of the two null lines; any two elements supported on opposite idempotents annihilate.</p>
 <p><strong>Example (a pair).</strong> Take</p>
@@ -132,10 +132,10 @@ $$</p>
 $$</p>
 <p>so the whole family of examples is $\{\lambda \Pi_+\}\times\{\mu \Pi_-\}$; and the annihilator of $\lambda \Pi_+$ is the line $\mathbb{R}\Pi_-$, as established in <em>Zero Divisors of the Split-Complex Algebra</em>. There is no pair of zero divisors with $a b = 0$ in which one factor is invertible; the criterion is that each factor lies on one of the two null lines.</p>
 <h2 id="worked-hyperbolic-and-parabolic-elements">Worked Hyperbolic and Parabolic Elements</h2>
-<p>An element of $\mathbb{C}_{\mathrm{spl}}$ is classified by the signs of its two idempotent coordinates: a <strong>hyperbolic</strong> element is invertible with $Q_+Q_- &gt; 0$, the coordinates having the same sign; an <strong>elliptic</strong> element is invertible with $Q_+Q_- &lt; 0$, the coordinates having opposite signs; a <strong>parabolic</strong> element is a non-zero element with $Q_+Q_- = 0$, that is, a zero divisor. The product $Q_+Q_-$ is the algebraic reading of the quadratic form of <em>Norm and Invertibility in the General Split-Complex Algebra</em>, and its sign is preserved under multiplication; the names are the hyperbolic, elliptic and parabolic classes of the group of invertibles.</p>
+<p>An element of $\mathbb{C}_{\mathrm{spl}}$ is classified by the signs of its two idempotent coordinates: a <strong>hyperbolic</strong> element is invertible with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} &gt; 0$, the coordinates having the same sign; an <strong>elliptic</strong> element is invertible with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} &lt; 0$, the coordinates having opposite signs; a <strong>parabolic</strong> element is a non-zero element with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 0$, that is, a zero divisor. The product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ is the algebraic reading of the quadratic form of <em>Norm and Invertibility in the General Split-Complex Algebra</em>, and its sign is preserved under multiplication; the names are the hyperbolic, elliptic and parabolic classes of the group of invertibles.</p>
 <p><strong>Hyperbolic example.</strong> Let $Q = \tfrac54 + \tfrac34 j$. Its coordinates are</p>
 <p>$$
-Q_+ = q+q' = 2, \qquad Q_- = q-q' = \tfrac12, \qquad Q_+Q_- = 1 &gt; 0,
+Q_{\mathrm{id},+} = q+q' = 2, \qquad Q_{\mathrm{id},-} = q-q' = \tfrac12, \qquad Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 1 &gt; 0,
 $$</p>
 <p>so $Q$ is a hyperbolic unit, and indeed $Q = 2\Pi_+ + \tfrac12\Pi_-$. Its powers are computed in the idempotent basis, where multiplication is componentwise:</p>
 <p>$$
@@ -146,11 +146,11 @@ $$</p>
 Q^2 = \tfrac{17}{8} + \tfrac{15}{8}j,
 $$</p>
 <p>and indeed $Q Q = (\tfrac54)(\tfrac54) + (\tfrac34)(\tfrac34) + 2\cdot\tfrac54\cdot\tfrac34\,j = \tfrac{34}{16} + \tfrac{30}{16}j$, an ordinary multiplication in the basis $1, j$. $\checkmark$</p>
-<p><strong>Parabolic example.</strong> Let $Q = 1+j = 2\Pi_+$, with coordinates $Q_+ = 2$, $Q_- = 0$, so $Q$ is parabolic (a zero divisor). Then</p>
+<p><strong>Parabolic example.</strong> Let $Q = 1+j = 2\Pi_+$, with coordinates $Q_{\mathrm{id},+} = 2$, $Q_{\mathrm{id},-} = 0$, so $Q$ is parabolic (a zero divisor). Then</p>
 <p>$$
 Q^2 = (1+j)^2 = 1 + 2j + j^2 = 2 + 2j = 2Q, \qquad Q^n = 2^{n-1}Q \quad (n \geq 1),
 $$</p>
-<p>which is the same computation in the idempotent basis, $Q^n = 2^n\Pi_+ = 2^{n-1}Q$. So the powers of a parabolic element stay on its null line. The element has no inverse, because $Q_- = 0$; the algebraic unit criterion of <em>Split-Complex Algebra</em> fails at it. This is the exact algebraic analogue of the parabolic elements of the hyperbolic group, which lie on the null cone.</p>
+<p>which is the same computation in the idempotent basis, $Q^n = 2^n\Pi_+ = 2^{n-1}Q$. So the powers of a parabolic element stay on its null line. The element has no inverse, because $Q_{\mathrm{id},-} = 0$; the algebraic unit criterion of <em>Split-Complex Algebra</em> fails at it. This is the exact algebraic analogue of the parabolic elements of the hyperbolic group, which lie on the null cone.</p>
 <h2 id="summary">Summary</h2>
 <p>This article worked the algebra in explicit numbers. The two involutions of $\mathbb{C}_{\mathrm{spl}}$, the split-complex conjugation and the idempotent swap, were shown to coincide on $Q = 3+2j$ and hence throughout, with fixed space the real line $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ and anti-fixed space the split imaginary line $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$. The idempotents $\Pi_\pm$ were exhibited, the decomposition $3+2j = 5\Pi_+ + 1\Pi_-$ computed, and the minimal ideals $\mathbb{R}\Pi_\pm$ identified.</p>
 <p>Explicit zero-divisor pairs were given, $Q_1 = 1+j = 2\Pi_+$ and $Q_2 = 2-2j = 4\Pi_-$ with $Q_1Q_2 = 0$, and the general pair $(\lambda \Pi_+)(\mu \Pi_-) = 0$. Finally, the hyperbolic element $Q = \tfrac54 + \tfrac34 j$, of coordinates $(2, \tfrac12)$ and powers $Q^n = 2^n\Pi_+ + 2^{-n}\Pi_-$, was compared with the parabolic element $1+j$, of coordinates $(2,0)$, with $Q^n = 2^{n-1}Q$ and no inverse.</p>
@@ -188,15 +188,15 @@ $$</p>
 <td>Idempotents</td>
 </tr>
 <tr>
-<td>$Q_\pm = q\pm q'$</td>
-<td>Idempotent coordinates, $Q = Q_+\Pi_+ + Q_-\Pi_-$</td>
+<td>$Q_{\mathrm{id},\pm} = q\pm q'$</td>
+<td>Idempotent coordinates, $Q = Q_{\mathrm{id},+}\Pi_+ + Q_{\mathrm{id},-}\Pi_-$</td>
 </tr>
 <tr>
 <td>$\mathbb{R}\Pi_+, \mathbb{R}\Pi_-$</td>
 <td>Minimal ideals / null lines</td>
 </tr>
 <tr>
-<td>$Q_+Q_-$</td>
+<td>$Q_{\mathrm{id},+}Q_{\mathrm{id},-}$</td>
 <td>Product of the idempotent coordinates; its sign classes the unit</td>
 </tr>
 <tr>
@@ -205,7 +205,7 @@ $$</p>
 </tr>
 <tr>
 <td>hyperbolic, elliptic, parabolic</td>
-<td>Unit with $Q_+Q_- &gt; 0$, unit with $Q_+Q_- &lt; 0$, zero divisor with $Q_+Q_- = 0$</td>
+<td>Unit with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} &gt; 0$, unit with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} &lt; 0$, zero divisor with $Q_{\mathrm{id},+}Q_{\mathrm{id},-} = 0$</td>
 </tr>
 </tbody>
 </table></div>

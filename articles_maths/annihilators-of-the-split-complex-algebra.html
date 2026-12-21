@@ -138,9 +138,9 @@ $$</p>
 <p>so the annihilator has dimension $0$ off the null cone, dimension $1$ on the nonzero part of the cone, and dimension $2$ at the origin.</p>
 <p><strong>Remark (the eigenvalues and the eigenlines).</strong> The characteristic polynomial of $\mathsf{L}(Q)$ is</p>
 <p>$$
-\lambda^{2}-2q\lambda+(q^{2}-q'{}^{2})=(\lambda-Q_{+})(\lambda-Q_{-}),
+\lambda^{2}-2q\lambda+(q^{2}-q'{}^{2})=(\lambda-Q_{\mathrm{id},+})(\lambda-Q_{\mathrm{id},-}),
 $$</p>
-<p>so the eigenvalues are the idempotent coordinates $Q_{+}=q+q'$ and $Q_{-}=q-q'$, with eigenvectors $\Pi_{+}$ and $\Pi_{-}$. The operator is diagonal in the idempotent basis, $L_Q\Pi_{\pm}=Q_{\pm}\Pi_{\pm}$; it is singular exactly when one eigenvalue vanishes, and then its kernel is the eigenline of the vanishing eigenvalue. The matrix is symmetric, so $L_Q$ is self-adjoint for the Euclidean form.</p>
+<p>so the eigenvalues are the idempotent coordinates $Q_{\mathrm{id},+}=q+q'$ and $Q_{\mathrm{id},-}=q-q'$, with eigenvectors $\Pi_{+}$ and $\Pi_{-}$. The operator is diagonal in the idempotent basis, $L_Q\Pi_{\pm}=Q_{\mathrm{id},\pm}\Pi_{\pm}$; it is singular exactly when one eigenvalue vanishes, and then its kernel is the eigenline of the vanishing eigenvalue. The matrix is symmetric, so $L_Q$ is self-adjoint for the Euclidean form.</p>
 <h2 id="the-annihilator-of-an-element">The Annihilator of an Element</h2>
 <p><strong>The annihilator of a nonzero element is $\{0\}$ off the null cone and the opposite null line on the cone; the annihilator of the origin is the whole algebra.</strong></p>
 <p><strong>Theorem (the annihilator).</strong> For $Q\in\mathbb{C}_{\mathrm{spl}}$,</p>
@@ -244,7 +244,7 @@ $$</p>
 <p>$$
 \ker\mathsf{M}(Q)=A(Q).
 $$</p>
-<p>Off the null cone the determinant is nonzero and the kernel is $\{0\}$; on the nonzero part of the cone the determinant is zero and the rank is one, so the kernel is a line. The eigenvectors of $\mathsf{M}(Q)$ are $\Pi_{+}$ and $\Pi_{-}$, with eigenvalues $Q_{+}$ and $Q_{-}$; the kernel is the eigenline of the vanishing eigenvalue, which is the opposite null line. The matrix model therefore reads the annihilator as the kernel of a singular $2\times2$ matrix of rank one.</p>
+<p>Off the null cone the determinant is nonzero and the kernel is $\{0\}$; on the nonzero part of the cone the determinant is zero and the rank is one, so the kernel is a line. The eigenvectors of $\mathsf{M}(Q)$ are $\Pi_{+}$ and $\Pi_{-}$, with eigenvalues $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$; the kernel is the eigenline of the vanishing eigenvalue, which is the opposite null line. The matrix model therefore reads the annihilator as the kernel of a singular $2\times2$ matrix of rank one.</p>
 <h2 id="summary">Summary</h2>
 <p>The annihilator of an element is the set of partners that it kills. For the plain product the two sides coincide, $A(Q)=B(Q)$, and the annihilator is an ideal and the kernel of the multiplication operator $L_Q$, of matrix $\begin{pmatrix}q&amp;q'\\q'&amp;q\end{pmatrix}$, trace $2q$ and determinant $Q\bar Q$. Its rank is $2$ off the null cone, $1$ on the nonzero part of the cone, and $0$ at the origin, so the annihilator is $\{0\}$ off the cone, the opposite null line on the cone, and the whole algebra at the origin:</p>
 <p>$$
@@ -303,7 +303,7 @@ $$</p>
 <td>The double annihilator on the ideals</td>
 </tr>
 <tr>
-<td>$Q_{\pm}=q\pm q'$</td>
+<td>$Q_{\mathrm{id},\pm}=q\pm q'$</td>
 <td>Eigenvalues of $L_Q$, with eigenvectors $\Pi_{\pm}$</td>
 </tr>
 </tbody>

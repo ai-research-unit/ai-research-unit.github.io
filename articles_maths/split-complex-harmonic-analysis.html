@@ -112,7 +112,7 @@ $$</p>
 $$</p>
 <p>where</p>
 <p>$$
-\mathcal F f_\pm(\zeta_\pm) = \int_{\mathbb{R}} f_\pm(Q_\pm) \exp(\mp \zeta_\pm Q_\pm) \, dQ_\pm.
+\mathcal F f_\pm(\zeta_\pm) = \int_{\mathbb{R}} f_\pm(Q_{\mathrm{id},\pm}) \exp(\mp \zeta_\pm Q_{\mathrm{id},\pm}) \, dQ_{\mathrm{id},\pm}.
 $$</p>
 <p>The two integrals are <strong>Laplace transforms</strong>, one for each idempotent component. The first integral converges for $\zeta_+ &gt; 0$ and the second for $\zeta_- &lt; 0$. So the split complex Fourier transform is the pair of Laplace transforms on the two null directions.</p>
 <p>This is the precise sense in which split complex harmonic analysis is the Laplace transform in disguise.</p>
@@ -129,7 +129,7 @@ $$</p>
 <h3 id="relation-to-the-split-complex-fourier-transform">Relation to the Split Complex Fourier Transform</h3>
 <p>The split complex Fourier transform on the positive null direction is the Laplace transform:</p>
 <p>$$
-\mathcal F f_+(\zeta_+) = \int_0^\infty f_+(Q_+) \exp(-\zeta_+ Q_+) \, dQ_+ = \mathcal{L} f_+(\zeta_+).
+\mathcal F f_+(\zeta_+) = \int_0^\infty f_+(Q_{\mathrm{id},+}) \exp(-\zeta_+ Q_{\mathrm{id},+}) \, dQ_{\mathrm{id},+} = \mathcal{L} f_+(\zeta_+).
 $$</p>
 <p>So the split complex Fourier transform is the pair of Laplace transforms on the two null directions. This is not an analogy; it is an identity.</p>
 <h3 id="inversion">Inversion</h3>
@@ -202,7 +202,7 @@ $$</p>
 <h3 id="the-split-complex-hilbert-transform-on-math60">The Split Complex Hilbert Transform on $\mathbb{C}_{\mathrm{spl}}$</h3>
 <p>For $f : \mathbb{C}_{\mathrm{spl}} \to \mathbb{C}_{\mathrm{spl}}$, the split complex Hilbert transform is defined by</p>
 <p>$$
-Hf(Q) = Hf_+(Q_+) \Pi_+ + Hf_-(Q_-) \Pi_-.
+Hf(Q) = Hf_+(Q_{\mathrm{id},+}) \Pi_+ + Hf_-(Q_{\mathrm{id},-}) \Pi_-.
 $$</p>
 <p>So the split complex Hilbert transform is the pair of ordinary real Hilbert transforms.</p>
 <h3 id="basic-properties_1">Basic Properties</h3>
