@@ -790,6 +790,27 @@ The other three symmetrisations fail the Jordan identity, with defects of dimens
 
 **No claim about the other symmetrisations.** The three companions are excluded by their defects, and the exclusion is the whole of what this article says about them.
 
+## Matrix Readings
+
+**The three frames.** Write $A=\mathsf M_2(\tilde Q)$ for the Pauli block of *$M_2(\mathbb{C})$ Pauli Representation*, $L(\tilde Q)=\mathrm I_2\otimes A$ for the left matrix of *$M_4(\mathbb{C})$ Pauli Representation* and $L_{\mathrm{axf}}(\tilde Q)$ for the left matrix of *$M_4(\mathbb{C})$ Axis-Free Representation*.
+
+**The word of the product.** For all $\tilde Q_1,\tilde Q_2$,
+$$
+\mathsf M_2(\tilde Q_1\tilde Q_2)=A_1A_2,\qquad
+L(\tilde Q_1\tilde Q_2)=L(\tilde Q_1)L(\tilde Q_2),\qquad
+L_{\mathrm{axf}}(\tilde Q_1\tilde Q_2)=L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2),
+$$
+and on the right $R(\tilde Q_1\tilde Q_2)=R(\tilde Q_2)R(\tilde Q_1)$. The word is the plain product of the two matrices, with no companion and no congruence.
+
+**The two halves.** The exchange of the two factors exchanges the two matrices:
+$$
+\mathsf M_2(\tilde Q_1\bullet\tilde Q_2)=\tfrac12(A_1A_2+A_2A_1),\qquad
+\mathsf M_2(\tilde Q_1\wedge\tilde Q_2)=\tfrac12(A_1A_2-A_2A_1),
+$$
+and the same two words with $L_{\mathrm{axf}}$ in the axis-free frame. The symmetric part is the anticommutator and the antisymmetric part the commutator.
+
+**The trace.** $\operatorname{Tr}(A_1A_2)=2P(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)\bigr)=4P(\tilde Q_1,\tilde Q_2)$, so the plain form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices. The antisymmetric part is the block of the pure vector $\vec Q_1\times\vec Q_2$ and its trace vanishes, so the trace of the product is the trace of its symmetric part.
+
 ## Summary
 
 - The plain product is $\mathbb{C}$-bilinear, fixed on the basis by $e_t^{2}=e_t$, $\vec e_k^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclic, with the full table above.

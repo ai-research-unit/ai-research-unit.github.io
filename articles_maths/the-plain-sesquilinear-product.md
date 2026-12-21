@@ -409,6 +409,26 @@ $$
 
 **The comparison of the four products.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products).
 
+## Matrix Readings
+
+**The three frames.** Write $A=\mathsf M_2(\tilde Q)$ for the Pauli block of *$M_2(\mathbb{C})$ Pauli Representation*, $L(\tilde Q)=\mathrm I_2\otimes A$ for the left matrix of *$M_4(\mathbb{C})$ Pauli Representation* and $L_{\mathrm{axf}}(\tilde Q)$ for the left matrix of *$M_4(\mathbb{C})$ Axis-Free Representation*.
+
+**The word of the product.** For all $\tilde Q_1,\tilde Q_2$,
+$$
+\mathsf M_2(\tilde Q_1\tilde Q_2^{*})=A_1A_2^{\dagger},\qquad
+L_{\mathrm{axf}}(\tilde Q_1\tilde Q_2^{*})=L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)^{\dagger},
+$$
+the dagger being the conjugate transpose and $L_{\mathrm{axf}}(\tilde Q^{*})=L_{\mathrm{axf}}(\tilde Q)^{\dagger}$.
+
+**The two halves.** The second term of the sesquilinear exchange is the matrix of $\bar{\tilde Q}_2\tilde Q_1^{\natural}$; in the Pauli frame it is $\sigma_2\overline{A_2}A_1^{\mathsf T}\sigma_2$, with $\sigma_2=\begin{pmatrix}0&-i\\i&0\end{pmatrix}$, and in the axis-free frame $L_{\mathrm{axf}}(\bar{\tilde Q}_2)L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}$. Hence
+$$
+\mathsf M_2(\tilde Q_1\bullet_*\tilde Q_2)=\tfrac12\bigl(A_1A_2^{\dagger}+\sigma_2\overline{A_2}A_1^{\mathsf T}\sigma_2\bigr),\qquad
+\mathsf M_2(\tilde Q_1\wedge_*\tilde Q_2)=\tfrac12\bigl(A_1A_2^{\dagger}-\sigma_2\overline{A_2}A_1^{\mathsf T}\sigma_2\bigr).
+$$
+The antisymmetric part is traceless, so the trace sees the symmetric part alone.
+
+**The trace.** $\operatorname{Tr}(A_1A_2^{\dagger})=2H(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4H(\tilde Q_1,\tilde Q_2)$, so the Hermitian form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
+
 ## Summary
 
 - The plain sesquilinear product is $\tilde Q_1\tilde Q_2^{*}$: the plain product with the Hermitian conjugation in the second slot.

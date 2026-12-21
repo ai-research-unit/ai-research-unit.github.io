@@ -125,7 +125,7 @@ $$
 \Rho=\sqrt{\langle\tilde Q\rangle_{\natural}}=0,
 $$
 
-so there is no $\varrho>0$ and no unit factor of norm one — the product of the four factors would have norm zero and could not equal a nonzero element (*The Polar Decomposition of a Non-Regular Biquaternion*, §*The Vanishing of the Modulus*). What replaces it is a **two-object word**: one complex number and one idempotent,
+so there is no $\varrho>0$ and no unit factor of norm one — the product of the four factors would have norm zero and could not equal a nonzero element (*The Complete Polar Decomposition of a Non-Regular Biquaternion*, §*The Vanishing of the Modulus*). What replaces it is a **two-object word**: one complex number and one idempotent,
 
 $$
 \tilde Q=c\,\tilde Q_{\mathrm{id}} .

@@ -185,7 +185,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Regular stratum](../articles_maths/the-regular-stratum.html)
 - [The Non-Regular stratum](../articles_maths/the-non-regular-stratum.html)
 - [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html)
-- [The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html)
+- [The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html)
 
 #### The Spectral Strata and the N Norm
 

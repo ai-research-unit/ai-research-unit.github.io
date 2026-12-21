@@ -422,7 +422,7 @@ Three statements are worth separating, because they are easily run together.
 
 A two-factor decomposition survives, and it is worth a paragraph because it is often mistaken for the word's failure.
 
-Every element factors as $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ with $\tilde\Xi_{H}$ Hermitian positive semidefinite and $\tilde\Xi_{0}$ a partial isometry; off the cone the second factor is unitary and on the cone it is not. The Hermitian factor loses rank and the isometry loses unitarity, and the two statements are one statement. This is the matrix polar decomposition, and it is defined on every element (*The Polar Decomposition of a Non-Regular Biquaternion*).
+Every element factors as $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ with $\tilde\Xi_{H}$ Hermitian positive semidefinite and $\tilde\Xi_{0}$ a partial isometry; off the cone the second factor is unitary and on the cone it is not. The Hermitian factor loses rank and the isometry loses unitarity, and the two statements are one statement. This is the matrix polar decomposition, and it is defined on every element (*The Complete Polar Decomposition of a Non-Regular Biquaternion*).
 
 So the contrast is not that the word exists off the cone and nothing exists on it. It is that the two-factor decomposition is available always and the four-factor word only on the units, because the word is a parametrisation of the group of invertibles. The two answer different questions — *what is this element, as a positive factor times an isometry* against *which unit is this* — and only the second needs an invertible element.
 

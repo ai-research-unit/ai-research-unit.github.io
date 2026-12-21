@@ -22,7 +22,7 @@ $$
 \tilde Q=\tilde Q_H\tilde Q_0,\qquad \tilde Q_H=\bigl(\tilde Q\tilde Q^{*}\bigr)^{1/2},\qquad \tilde Q_0=\tilde Q_H^{+}\tilde Q,
 $$
 
-of *The Polar Decomposition of a Non-Regular Biquaternion*. The factor $\tilde Q_H$ is Hermitian positive semidefinite of rank one and $\tilde Q_0$ is a partial isometry. The main result is that the one-sided operator is a scalar multiple of a partial isometry,
+of *The Complete Polar Decomposition of a Non-Regular Biquaternion*. The factor $\tilde Q_H$ is Hermitian positive semidefinite of rank one and $\tilde Q_0$ is a partial isometry. The main result is that the one-sided operator is a scalar multiple of a partial isometry,
 
 $$
 L_{\tilde Q}=2a\,L_{\tilde Q_0},\qquad R_{\tilde Q}=2a\,R_{\tilde Q_0},
@@ -136,7 +136,7 @@ $$
 
 Finally $\tilde Q_H\tilde Q_0=2aP\tilde Q_0=2a\tilde Q_0=\tilde Q$.
 
-The pair $(\tilde Q_H,\tilde Q_0)$ is the general pair of *The Polar Decomposition of a Non-Regular Biquaternion*, specialized to the rank-one case. It is not the modulus–unit pair: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ is zero, while $\tilde Q_H$ is a non-zero rank-one element. The number $2a$ is the non-zero singular value of $\tilde Q$; it is not an eigenvalue in general (it coincides with $\alpha$ when $\kappa=1$ and $\alpha>0$).
+The pair $(\tilde Q_H,\tilde Q_0)$ is the general pair of *The Complete Polar Decomposition of a Non-Regular Biquaternion*, specialized to the rank-one case. It is not the modulus–unit pair: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ is zero, while $\tilde Q_H$ is a non-zero rank-one element. The number $2a$ is the non-zero singular value of $\tilde Q$; it is not an eigenvalue in general (it coincides with $\alpha$ when $\kappa=1$ and $\alpha>0$).
 
 ### The closed form on $\Sigma_{01}$
 
@@ -1034,6 +1034,6 @@ The norm fixes the rank and the spectral condition fixes the defect, on both str
 
 - [Two-Sided Operators on the Non-Regular stratum](two-sided-operators-on-the-non-regular-stratum.html), for the two-sided operator on the same two strata.
 - [One-Sided Operators on the Regular stratum](one-sided-operators-on-the-regular-stratum.html), §*The Exponential of the One-Sided Operator*, for the operator exponential off the null cone, where the four-factor word exists.
-- [The Polar Decomposition of a Non-Regular Biquaternion](the-polar-decomposition-of-a-non-regular-biquaternion.html), for the two-factor polar pair used throughout.
+- [The Complete Polar Decomposition of a Non-Regular Biquaternion](the-complete-polar-decomposition-of-a-non-regular-biquaternion.html), for the two-factor polar pair used throughout.
 - [Introduction to the Operators on the four strata](introduction-to-the-operators-on-the-four-strata.html), for the three operators, the doubling rule and the table of the four strata.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) and [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the element-level descriptions of $\Sigma_{01}$ and $\Sigma_{00}$.

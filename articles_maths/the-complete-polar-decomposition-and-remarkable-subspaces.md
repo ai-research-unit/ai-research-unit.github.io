@@ -12,7 +12,7 @@ $$
 
 with the positive real scale $\varrho$, the central phase $e^{i\theta_{\mathrm{pha}}}$ of modulus one on the branch $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, the Hermitian positive unit-norm boost $\tilde U_{\mathrm b}$ and the unit real quaternion rotor $\tilde u_{\mathrm r}$.
 
-The pair is defined on the whole algebra, with a Hermitian positive semidefinite factor and a partial isometry. On the elements of non-vanishing norm the partial isometry is $*$-unitary and splits into the phase and the rotor, which is the word above; on the null cone it does not split, and the pair is computed there in *The Polar Decomposition of a Non-Regular Biquaternion*.
+The pair is defined on the whole algebra, with a Hermitian positive semidefinite factor and a partial isometry. On the elements of non-vanishing norm the partial isometry is $*$-unitary and splits into the phase and the rotor, which is the word above; on the null cone it does not split, and the pair is computed there in *The Complete Polar Decomposition of a Non-Regular Biquaternion*.
 
 The algebra carries six **remarkable subspaces**, defined in *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*: the centre $\mathbb{B}_{C}$, the vector subspace $\mathbb{B}_{V}$, the quaternion and anti-quaternion subspaces $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, and the Hermitian and anti-Hermitian subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
@@ -318,7 +318,7 @@ The three subspaces on which the polar word fails only at the origin are exactly
 
 The behaviour of the word at the boundary completes the picture: along a path to the cone of $\mathbb{B}_{\Psi}$ the scale collapses and the word tends to the minimal idempotent $\tfrac{1}{2}(e_t+\vec{Ζ} i)$ with $\vec{Ζ}$ a unit real vector, Hermitian, of norm zero and idempotent. The boundary of the family of boosts is the family of minimal idempotents of the Hermitian subspace, and within $\mathbb{B}_{\Psi}$ the null cone is the cone over that family: every nonzero null element of the Hermitian half is a real multiple of a Hermitian minimal idempotent.
 
-The failure is of the four-factor word, not of the decomposition. On the cone the two-factor pair survives, with a Hermitian positive semidefinite factor and a partial isometry; the minimal idempotent above is its positive factor up to the scalar. The general statement is *The Polar Decomposition of a Biquaternion*, and the closed forms on the two sectors of the cone are *The Polar Decomposition of a Non-Regular Biquaternion*.
+The failure is of the four-factor word, not of the decomposition. On the cone the two-factor pair survives, with a Hermitian positive semidefinite factor and a partial isometry; the minimal idempotent above is its positive factor up to the scalar. The general statement is *The Polar Decomposition of a Biquaternion*, and the closed forms on the two sectors of the cone are *The Complete Polar Decomposition of a Non-Regular Biquaternion*.
 
 ## The Action on the Two Halves
 
@@ -578,7 +578,7 @@ The two products of the series are the product of two boosts, which is a boost t
 
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the four factors, their closed forms, the count $1+1+3+3$, the order of the factors and the branch of the modulus.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), for the two-factor pair on the whole algebra, its uniqueness, its continuity and its behaviour at the null cone and at the origin.
-- [The Polar Decomposition of a Non-Regular Biquaternion](the-polar-decomposition-of-a-non-regular-biquaternion.html), for the closed forms of the pair on the two sectors of the cone.
+- [The Complete Polar Decomposition of a Non-Regular Biquaternion](the-complete-polar-decomposition-of-a-non-regular-biquaternion.html), for the closed forms of the pair on the two sectors of the cone.
 - *The Polar Decomposition in Subspaces*, for the same restriction read stratum by stratum in the companion series: the norm of each subspace, the criteria for a trivial boost and a trivial rotor, and the worked examples of every sector. Its boost has rapidity $\theta_{\mathrm{bst}}$ and the sign $-i$, where the maths series has rapidity $\tfrac{\theta_{\mathrm{bst}}}{2}$ and the sign $+i$ in the same closed form, so for the same element the parameter of the maths series is twice the one used there; the sign of the imaginary unit is the orientation of the axis and carries nothing more.
 - *The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions*, for the Hermitian positive and $*$-unitary factors, and for the split of the exponents into $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ that the incidence of this article reproduces.
 - *The Hamilton Root Pairing of the Polar Decomposition of Biquaternions* and *The Quaternion Pairing of the Polar Decomposition of Biquaternions*, for the two partial pairings of the same four factors and their domains, which are the two regroupings the incidence of this article does not see.

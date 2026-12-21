@@ -19918,7 +19918,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-algebraic-norm-of-the-plain-bilinear-product.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html</loc>
@@ -19926,11 +19926,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-algebraic-norm-of-the-plain-sesquilinear-product.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-table-of-the-four-algebraic-norms.html</loc>
@@ -20081,30 +20081,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-regular-module-in-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polarized-module-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-pauli-module-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polar-decomposition-of-a-biquaternion.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -20137,7 +20113,7 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
@@ -20161,15 +20137,27 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m4c-axis-free-representation-products-forms-norms.html</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2c-pauli-representation-products-forms-norms.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-regular-module-in-the-biquaternion-algebra.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m4c-pauli-representation-products-forms-norms.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polarized-module-of-the-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-pauli-module-of-the-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
@@ -22525,6 +22513,18 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2c-pauli-representation-products-forms-norms.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m4c-axis-free-representation-products-forms-norms.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m4c-pauli-representation-products-forms-norms.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -22822,6 +22822,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polar-decomposition-of-a-non-invertible-biquaternion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>

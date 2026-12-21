@@ -404,6 +404,26 @@ $$
 
 **The comparison of the four products.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products).
 
+## Matrix Readings
+
+**The three frames.** Write $A=\mathsf M_2(\tilde Q)$ for the Pauli block of *$M_2(\mathbb{C})$ Pauli Representation*, $L(\tilde Q)=\mathrm I_2\otimes A$ for the left matrix of *$M_4(\mathbb{C})$ Pauli Representation* and $L_{\mathrm{axf}}(\tilde Q)$ for the left matrix of *$M_4(\mathbb{C})$ Axis-Free Representation*.
+
+**The word of the product.** For all $\tilde Q_1,\tilde Q_2$,
+$$
+\mathsf M_2(\tilde Q_1^{\natural}\tilde Q_2^{*})=A_1^{\natural}A_2^{\dagger}=\operatorname{adj}(A_1)\,A_2^{\dagger},\qquad
+L_{\mathrm{axf}}(\tilde Q_1^{\natural}\tilde Q_2^{*})=L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}.
+$$
+Both slots are conjugated: the first through the adjugate or the transpose, the second through the dagger.
+
+**The two halves.**
+$$
+\mathsf M_2(\tilde Q_1\bullet_{\natural*}\tilde Q_2)=\tfrac12\bigl(A_1^{\natural}A_2^{\dagger}+\overline{A_2}^{\mathsf T}A_1^{\natural}\bigr),\qquad
+\mathsf M_2(\tilde Q_1\wedge_{\natural*}\tilde Q_2)=\tfrac12\bigl(A_1^{\natural}A_2^{\dagger}-\overline{A_2}^{\mathsf T}A_1^{\natural}\bigr),
+$$
+the second term being $\mathsf M_2(\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}})=\mathsf M_2(\bar{\tilde Q}_2^{\natural}\tilde Q_1^{\natural})$, of block $\overline{A_2}^{\mathsf T}A_1^{\natural}$. The antisymmetric part is traceless.
+
+**The trace.** $\operatorname{Tr}(A_1^{\natural}A_2^{\dagger})=2\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$, so the Krein form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
+
 ## Summary
 
 - The quaternionic sesquilinear product is $\tilde Q_1^{\natural}\tilde Q_2^{*}$: the plain product with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second.

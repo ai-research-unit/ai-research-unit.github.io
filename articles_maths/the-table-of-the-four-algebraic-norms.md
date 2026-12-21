@@ -107,6 +107,19 @@ because the commutator is purely vector, $[\tilde Q_1,\tilde Q_2]=2\vec Q_1\time
 
 **The Hurwitz comparison.** In $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ and $\mathbb{O}$ the norm form is both definite and multiplicative, because there are no zero divisors; the two senses of *norm* coincide. In $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the complexification creates zero divisors, and the quaternionic norm keeps multiplicativity while the Hermitian norm keeps definiteness.
 
+## Matrix Words
+
+| Norm | Block $A=\mathsf M_2(\tilde Q)$ | Pauli $4\times4$, $L=\mathrm I_2\otimes A$ | Axis-free $M=L_{\mathrm{axf}}(\tilde Q)$ |
+|---|---|---|---|
+| $P$ | $\tfrac12\operatorname{Tr}(A^2)$ | $\tfrac14\operatorname{Tr}(L^2)$ | $\tfrac14\operatorname{Tr}(M^2)$ |
+| $N$ | $\det A=\tfrac12\operatorname{Tr}(A^{\natural}A)$ | $\tfrac14\operatorname{Tr}(L^{\mathsf T}L)$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ |
+| $H$ | $\tfrac12\operatorname{Tr}(A^{\dagger}A)$ | $\tfrac14\operatorname{Tr}(L^{\dagger}L)$ | $\tfrac14\operatorname{Tr}(M^{\dagger}M)$ |
+| $\mathrm{Kr}$ | $\tfrac12\operatorname{Tr}(A^{\natural}A^{\dagger})$ | $\tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger})$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M^{\dagger})$ |
+
+**The one collapse.** Only the quaternionic word is a scalar matrix: $A^{\natural}A=N(\tilde Q)\mathrm I_2$ and $L^{\mathsf T}L=M^{\mathsf T}M=N(\tilde Q)\mathrm I_4$. The determinants are $\det A=N(\tilde Q)$ and $\det L=\det M=N(\tilde Q)^2$: the quaternionic norm is the determinant at the element size and the square root of the determinant at the regular size.
+
+**The factor.** A trace word carries the reciprocal of the dimension of its carrier, $\tfrac12$ for the plane and $\tfrac14$ for the algebra; the determinants carry no factor because they are normalised at the identity.
+
 ## Summary
 
 The four algebraic norms of the biquaternion algebra are tabulated by name, letter, product, coordinates, Gram matrix, inertia, null set and value ring. Multiplicativity and definiteness are split: only $N$ is multiplicative and only $H$ is definite, while $P$ and $\mathrm{Kr}$ are their respective sign-flipped twins. The table answers the two questions of the algebra: $N$ decides invertibility and $H$ decides distance.

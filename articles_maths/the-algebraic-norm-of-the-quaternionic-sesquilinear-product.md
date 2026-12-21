@@ -135,6 +135,18 @@ and the sign flip carries the indefinite Krein cone into the positive definite H
 
 **Summary of the properties.** The Krein norm is real-valued, indefinite, $\mathbb{R}$-quadratic, homogeneous of complex degree two, of Gram matrix $\mathrm E$ and realification of inertia $(2,6)$, preserved by $\mathrm{U}(1,3)$; it is not multiplicative and does not decide invertibility. Its null set is the Krein cone, of real dimension $7$ and real codimension $1$, smooth off the apex, contractible, with link $S^{1}\times S^{5}$; its complement has two components homotopy equivalent to $S^{1}$ and $S^{5}$; its positive lines form $\mathbb{CH}^{3}$ and its real slice is the Lorentzian hyperboloid model of $H^{3}$.
 
+## Matrix Readings
+
+Let $A=\mathsf M_2(\tilde Q)$, $L(\tilde Q)=\mathrm I_2\otimes A$ and $M=L_{\mathrm{axf}}(\tilde Q)$. The Krein norm pairs the adjugate with the adjoint:
+$$
+\mathrm{Kr}(\tilde Q)=\tfrac12\operatorname{Tr}(A^{\natural}A^{\dagger})
+=\tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger})=\tfrac14\operatorname{Tr}(M^{\mathsf T}M^{\dagger}),
+$$
+with $A^{\natural}=\operatorname{adj}A=\sigma_2A^{\mathsf T}\sigma_2$ and $M^{\mathsf T}=L_{\mathrm{axf}}(\tilde Q^{\natural})$. It is the Hermitian word with the first slot read through the conjugation, and it is of inertia $(2,6)$. The witness of non-multiplicativity is $\tilde Q=e_t+\vec e_x$, of block
+$$
+A=\begin{pmatrix}1&-i\\-i&1\end{pmatrix},\qquad \det A=2,\qquad \mathrm{Kr}(\tilde Q)=0.
+$$
+
 ## Summary
 
 The Krein algebraic norm is the Krein form read at two equal arguments,

@@ -99,6 +99,27 @@ with $\lvert\vec Q\rvert^{2}_{\mathrm{alg}}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, and the co
 
 **Summary of the properties.** The plain norm is complex-valued, $\mathbb{C}$-quadratic, homogeneous of degree two, of Gram matrix $\mathrm E$ and realification of inertia $(4,4)$, preserved by $O_4(\mathbb{C})$; it is not multiplicative and decides neither invertibility nor zero-divisorhood; its null set is the complex cone, of complex dimension $3$ and real dimension $6$, smooth off the apex, with link $S^{2}\times S^{3}$ and real slice the Lorentzian double cone on $\mathbb{B}_{H}$.
 
+## Matrix Readings
+
+Let $A=\mathsf M_2(\tilde Q)$ be the Pauli block of *$M_2(\mathbb{C})$ Pauli Representation*, $L(\tilde Q)=\mathrm I_2\otimes A$ and $M=L_{\mathrm{axf}}(\tilde Q)$ the left matrix of *$M_4(\mathbb{C})$ Axis-Free Representation*. The plain norm is the trace word
+$$
+P(\tilde Q)=\tfrac12\operatorname{Tr}(A^2)=\tfrac14\operatorname{Tr}(L^2)=\tfrac14\operatorname{Tr}(M^2).
+$$
+
+**The square is not a scalar matrix.** With $A=Q_t\mathrm I_2-iW(\tilde Q)$ and $W(\tilde Q)^2=B^2\mathrm I_2$,
+$$
+A^2=(Q_t^2-B^2)\mathrm I_2-2iQ_tW(\tilde Q),
+$$
+so the traceless part $-2iQ_tW(\tilde Q)$ is the obstruction: $P$ is a trace and not an eigenvalue.
+
+**The norm decides neither invertibility nor rank.** The block $A$ is singular exactly when $N(\tilde Q)=0$, so the rank of the matrix is blind to $P$: the unit $e_t+\vec e_x$ has $P=0$, and the zero divisor $e_t+i\vec e_x$ has $P=2$.
+
+**The defect in matrix form.** The failure of multiplicativity reads
+$$
+\tfrac12\operatorname{Tr}\bigl((A_1A_2)^2\bigr)\neq P(\tilde Q_1)P(\tilde Q_2),
+$$
+with the difference $-2(\vec Q_1\times\vec Q_2,\vec Q_1\times\vec Q_2)-4Q_{1t}Q_{2t}(\vec Q_1,\vec Q_2)$.
+
 ## Summary
 
 The plain algebraic norm is the plain form read at two equal arguments,

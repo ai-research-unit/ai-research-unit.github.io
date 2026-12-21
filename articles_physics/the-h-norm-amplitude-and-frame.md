@@ -43,7 +43,7 @@ A second objection is that a decomposition that forgets the phase and the rotati
 | the topological norm as the square root of the Hermitian norm and its uniqueness | [The Euclidean Topology of the Biquaternion Algebra](../articles_maths/the-euclidean-topology-of-the-biquaternion-algebra.html) |
 | the restriction of the polar factors to the six remarkable subspaces | [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html) |
 | the positive definite refinement and its four factors, on the complement of the cone | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
-| the closed forms on the two sectors of the cone, where the second factor is rank one | [The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html) |
+| the closed forms on the two sectors of the cone, where the second factor is rank one | [The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html) |
 
 ## The Results in Brief
 

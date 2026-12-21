@@ -359,7 +359,7 @@ The consequence for physics is the one drawn in §*Chirality, and the declared d
 
 The polar word exists on the Regular set, the elements with $\langle\tilde\Xi\rangle_{\natural}\neq0$. The excluded set is larger than the nodal set: a part of definite value lies on the cone at every amplitude, and a one-sided plane wave has vanishing norm everywhere while the field itself is nowhere zero.
 
-What fails there is the reading and not the equation. The pair, the current and the spin are statements about the element and need no word, and the two-factor decomposition $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ into a positive semidefinite part and a partial isometry is defined on every element ([The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html)). The equation does not stop on the cone; the description of the element in eight named coordinates stops.
+What fails there is the reading and not the equation. The pair, the current and the spin are statements about the element and need no word, and the two-factor decomposition $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ into a positive semidefinite part and a partial isometry is defined on every element ([The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html)). The equation does not stop on the cone; the description of the element in eight named coordinates stops.
 
 One contrast must be stated, because it is easy to carry across from the scalar case. For the Schrödinger equation the flow is left multiplication by an element, the norm is multiplicative, so the cone is preserved and a field is invertible at every event or at none ([The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html)). The Dirac equation is not of that kind, and the reason is the one already given: the mass couples the two chiral pieces. A field with one piece alone does not keep one piece alone, and the two pieces are rank-one elements of independent profiles whose sum is generally of rank two.
 
@@ -466,7 +466,7 @@ The corpus articles, in the order in which this article uses them:
 - [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html). The parity list, and what a test would have to be.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html). The rule a concept must meet, and the concepts the corpus writes only under a declaration.
 - [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html). The word, its domain and its four factors.
-- [The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html). The two-factor decomposition that survives on the cone.
+- [The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html). The two-factor decomposition that survives on the cone.
 
 The literature:
 

@@ -210,6 +210,59 @@ of real dimensions $12$, $12$, $16$ and $16$.
 
 **The null sets are four.** The null set of $\langle\cdot,\cdot\rangle$ is the complex cone, that of $\langle\cdot,\cdot\rangle_{\natural}$ the zero-divisor cone $\mathcal N$ — the null cone —, that of $\langle\cdot,\cdot\rangle_{*}$ the origin alone, and that of $\langle\cdot,\cdot\rangle_{\natural*}$ the real cone $\mathcal K$. Three of the four are cones: the complex cone and the zero-divisor cone, of real dimension six, and the Krein cone, of real dimension seven. The two of dimension six do not agree, so the complex cone of $\langle\cdot,\cdot\rangle$ is not the null cone of $\langle\cdot,\cdot\rangle_{\natural}$; the fourth null set is the origin, so the Hermitian form is definite and has no cone.
 
+## Matrix Readings
+
+**The four forms are half-traces and quarter-traces.** With $A=\mathsf M_2(\tilde Q)$ the Pauli block, $L(\tilde Q)=\mathrm I_2\otimes A$ and $L_{\mathrm{axf}}(\tilde Q)$ the axis-free left matrix,
+$$
+P=\tfrac12\operatorname{Tr}(A_1A_2),\qquad N=\tfrac12\operatorname{Tr}(A_1^{\natural}A_2),\qquad
+H=\tfrac12\operatorname{Tr}(A_1A_2^{\dagger}),\qquad \mathrm{Kr}=\tfrac12\operatorname{Tr}(A_1^{\natural}A_2^{\dagger}),
+$$
+and the same four words with $\tfrac14\operatorname{Tr}$ in the two $4\times4$ frames, $L_1L_2$, $L_1^{\mathsf T}L_2$, $L_1L_2^{\dagger}$, $L_1^{\mathsf T}L_2^{\dagger}$. The factor is the reciprocal of the dimension of the carrier of the left action, $2$ for the plane and $4$ for the algebra.
+
+**The twelve products in the axis-free frame.** Each row is one product, its word, and its trace.
+
+| Product | Word | Trace |
+|---|---|---|
+| $\tilde Q_1\tilde Q_2$ | $L_1L_2$ | $4P$ |
+| $\tilde Q_1^{\natural}\tilde Q_2$ | $L_1^{\mathsf T}L_2$ | $4N$ |
+| $\tilde Q_1\tilde Q_2^{*}$ | $L_1L_2^{\dagger}$ | $4H$ |
+| $\tilde Q_1^{\natural}\tilde Q_2^{*}$ | $L_1^{\mathsf T}L_2^{\dagger}$ | $4\mathrm{Kr}$ |
+| $\tilde Q_1\bullet\tilde Q_2$ | $\tfrac12(L_1L_2+L_2L_1)$ | $4P$ |
+| $\tilde Q_1\bullet_{\natural}\tilde Q_2$ | $\tfrac12(L_1^{\mathsf T}L_2+L_2^{\mathsf T}L_1)=N\mathrm I_4$ | $4N$ |
+| $\tilde Q_1\bullet_*\tilde Q_2$ | $\tfrac12(L_1L_2^{\dagger}+L_2^{c}L_1^{\mathsf T})$ | $4H$ |
+| $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ | $\tfrac12(L_1^{\mathsf T}L_2^{\dagger}+(L_2^{c})^{\mathsf T}L_1^{\mathsf T})$ | $4\mathrm{Kr}$ |
+| $\tilde Q_1\wedge\tilde Q_2$ | $\tfrac12(L_1L_2-L_2L_1)$ | $0$ |
+| $\tilde Q_1\wedge_{\natural}\tilde Q_2$ | $\tfrac12(L_1^{\mathsf T}L_2-L_2^{\mathsf T}L_1)$ | $0$ |
+| $\tilde Q_1\wedge_*\tilde Q_2$ | $\tfrac12(L_1L_2^{\dagger}-L_2^{c}L_1^{\mathsf T})$ | $0$ |
+| $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ | $\tfrac12(L_1^{\mathsf T}L_2^{\dagger}-(L_2^{c})^{\mathsf T}L_1^{\mathsf T})$ | $0$ |
+
+Here $L^{c}=L_{\mathrm{axf}}(\bar{\tilde Q})$, the entrywise conjugate of $L$ in the axis-free frame, and $L^{\mathsf T}=L_{\mathrm{axf}}(\tilde Q^{\natural})$.
+
+**The other two frames.** In the Pauli frames the same twelve words carry $L_1L_2$, $L_1^{\natural}L_2$, $L_1L_2^{\dagger}$, $L_1^{\natural}L_2^{\dagger}$ at the $4\times4$ size (with $L^{\natural}=\mathrm I_2\otimes\operatorname{adj}A$) and $A_1A_2$, $A_1^{\natural}A_2$, $A_1A_2^{\dagger}$, $A_1^{\natural}A_2^{\dagger}$ at the element size, with the coefficient conjugation the congruence $\sigma_2\overline{A}\sigma_2$; the traces halve at the element size and are $4P$, $4N$, $4H$, $4\mathrm{Kr}$ at the $4\times4$ size. The symmetric quaternionic row is the only scalar matrix in every frame.
+
+**The four Gram matrices.** In the axis-free frame, on the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$,
+$$
+[P]_{\mu\nu}=\varepsilon_\mu\delta_{\mu\nu},\qquad [N]_{\mu\nu}=\delta_{\mu\nu},\qquad
+[H]_{\mu\nu}=\delta_{\mu\nu},\qquad [\mathrm{Kr}]_{\mu\nu}=\varepsilon_\mu\delta_{\mu\nu},
+$$
+with $\varepsilon_t=1$, $\varepsilon_x=\varepsilon_y=\varepsilon_z=-1$: the sign matrix $\mathrm E$ for $P$ and $\mathrm{Kr}$, the identity for $N$ and $H$.
+
+**On the plane $S_+$.** In the basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ of the Pauli frame,
+$$
+[P]_{S_+}=\begin{pmatrix}\tfrac12&0\\0&0\end{pmatrix},\qquad
+[N]_{S_+}=\begin{pmatrix}0&0\\0&0\end{pmatrix},\qquad
+[H]_{S_+}=\begin{pmatrix}\tfrac12&0\\0&\tfrac12\end{pmatrix},\qquad
+[\mathrm{Kr}]_{S_+}=\begin{pmatrix}0&0\\0&-\tfrac12\end{pmatrix}.
+$$
+Three of the four restrictions degenerate: the plain form vanishes on $\vec\Pi_{\mathrm{nil},-+}$, the quaternionic on both frame vectors, the Krein on $\tilde\Pi_{\mathrm{id},++}$; only $H$ is non-degenerate on the plane, with Gram matrix $\tfrac12\mathrm I_2$, the Hilbert–Schmidt product of the blocks divided by two.
+
+**The trace sees the symmetric part only.** For each of the four products the antisymmetric word is traceless and the symmetric word carries the trace:
+$$
+\operatorname{Tr}\mathsf M_2 f^{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=0,\qquad
+\operatorname{Tr}\mathsf M_2 f^{\mathrm{s}}(\tilde Q_1,\tilde Q_2)=\operatorname{Tr}\mathsf M_2 f(\tilde Q_1,\tilde Q_2),
+$$
+and the same in the two $4\times4$ frames. The four upper rows of the table repeat the four forms and the four lower rows carry none of them.
+
 ## Summary
 
 The four general products answer the four choices of conjugation in the two slots: the plain product, the quaternionic bilinear product, the plain sesquilinear product and the quaternionic sesquilinear product. The plain product is the only associative one, the only one with a two-sided unit, and the only one whose bracket and symmetrisation have zero defect; a conjugation in a slot destroys associativity and removes or restricts the unit, and two decorations keep neither unit. The four symmetrisations split into two with image of complex dimension $1$ and two with image of complex dimension $4$, and only the plain symmetrisation satisfies the Jordan identity. The four brackets all restrict to the cross product on the real vector subspace up to sign, and only the plain bracket satisfies the Jacobi identity and carries an invariant trace form.

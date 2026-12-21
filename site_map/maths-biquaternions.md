@@ -161,25 +161,9 @@
 
 <a href="../articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>
 
-#### The Modules in the Biquaternion Algebra
-
-<a href="../articles_maths/the-regular-module-in-the-biquaternion-algebra.html">The Regular Module in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html">The Polarized Module of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-pauli-module-of-the-biquaternion-algebra.html">The Pauli Module of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html">The Category of Modules in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html">The Unpolarized Module of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html">Hermitian Forms over the Biquaternion Algebra and the Unitary Witt Group with Hermitian Adjoint</a>
-
-#### Algebra with the H Norm
+#### Polar Decomposition of Biquaternions
 
 <a href="../articles_maths/the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>
-
-#### Algebra with the N Norm
 
 <a href="../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>
 
@@ -195,7 +179,7 @@
 
 <a href="../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion</a>
 
-<a href="../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html">The Polar Decomposition of a Non-Regular Biquaternion</a>
+<a href="../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html">The Complete Polar Decomposition of a Non-Regular Biquaternion</a>
 
 #### Algebra with the K Norm
 
@@ -211,13 +195,19 @@
 
 <a href="../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html">The Complete Polar Decomposition and Remarkable Subspaces</a>
 
-#### Matrix Representations of the Products, the Forms and the Norms
+#### The Modules in the Biquaternion Algebra
 
-<a href="../articles_maths/m4c-axis-free-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms</a>
+<a href="../articles_maths/the-regular-module-in-the-biquaternion-algebra.html">The Regular Module in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/m2c-pauli-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
+<a href="../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html">The Polarized Module of the Biquaternion Algebra</a>
 
-<a href="../articles_maths/m4c-pauli-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
+<a href="../articles_maths/the-pauli-module-of-the-biquaternion-algebra.html">The Pauli Module of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html">The Category of Modules in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html">The Unpolarized Module of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html">Hermitian Forms over the Biquaternion Algebra and the Unitary Witt Group with Hermitian Adjoint</a>
 
 #### The Structures of the Biquaternion Algebra
 

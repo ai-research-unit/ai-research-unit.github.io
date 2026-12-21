@@ -16,7 +16,7 @@ $$
 
 **What the norm decides, and what the vector form decides.** The norm decides the collapse: on the whole null cone the operator has rank one, its image is a single null line, and its kernel has dimension three. Nothing about that changes inside the stratum. The second condition $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ decides the **spectrum and the Jordan type**: on $\Sigma_{01}$ the operator has the eigenvalue $\lvert\alpha\rvert^{2}=4a^{2}\cos^{2}\theta$ and is a projection up to scale, and on $\Sigma_{00}$ the operator is square-zero, with the single eigenvalue zero, one Jordan block of size two and two further zero directions.
 
-The polar pair of *The Polar Decomposition of a Non-Regular Biquaternion* survives on both strata,
+The polar pair of *The Complete Polar Decomposition of a Non-Regular Biquaternion* survives on both strata,
 
 $$
 \tilde Q=\tilde Q_H\tilde Q_0,
@@ -159,7 +159,7 @@ $$
 \tilde Q_0^{2}=0 .
 $$
 
-The polar pair is the rank-one singular value decomposition of the nilpotent. The "$*$-unitary" factor is a nilpotent partial isometry, not a $*$-unitary; the pair is still the general pair of *The Polar Decomposition of a Non-Regular Biquaternion*, but it is as far as possible from the modulus–unit form.
+The polar pair is the rank-one singular value decomposition of the nilpotent. The "$*$-unitary" factor is a nilpotent partial isometry, not a $*$-unitary; the pair is still the general pair of *The Complete Polar Decomposition of a Non-Regular Biquaternion*, but it is as far as possible from the modulus–unit form.
 
 ### The matrix model
 
@@ -949,5 +949,5 @@ The norm fixes the rank and the image; the spectral condition fixes the eigenval
 
 - [One-Sided Operators on the Non-Regular stratum](one-sided-operators-on-the-non-regular-stratum.html), for the one-sided companion on the same two strata.
 - [Two-Sided Operators on the Regular stratum](two-sided-operators-on-the-regular-stratum.html), §*The Exponential of the Two-Sided Operator*, for the exponential of the two-sided operator off the null cone.
-- [The Polar Decomposition of a Non-Regular Biquaternion](the-polar-decomposition-of-a-non-regular-biquaternion.html), for the two-factor polar pair used here.
+- [The Complete Polar Decomposition of a Non-Regular Biquaternion](the-complete-polar-decomposition-of-a-non-regular-biquaternion.html), for the two-factor polar pair used here.
 - [Introduction to the Operators on the four strata](introduction-to-the-operators-on-the-four-strata.html), for the three operators, the doubling rule and the table of the four strata.

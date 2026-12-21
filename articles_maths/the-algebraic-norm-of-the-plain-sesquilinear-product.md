@@ -99,6 +99,19 @@ and the sign flip carries the positive definite Hermitian norm into the indefini
 
 **Summary of the properties.** The Hermitian norm is real-valued, positive definite, $\mathbb{R}$-quadratic, homogeneous of complex degree two, of Gram matrix $\mathrm I_4$ and realification of inertia $(8,0)$, preserved by the compact group $\mathrm{U}(4)$; it is the square of the Euclidean norm and carries the topology and the distance; it is not multiplicative. Its null set is the origin alone, there is no null cone, and its positive level sets are the spheres $S^{7}_{\sqrt c}$.
 
+## Matrix Readings
+
+Let $A=\mathsf M_2(\tilde Q)$, $L(\tilde Q)=\mathrm I_2\otimes A$ and $M=L_{\mathrm{axf}}(\tilde Q)$. The Hermitian norm is the Hilbert–Schmidt square:
+$$
+H(\tilde Q)=\tfrac12\operatorname{Tr}(A^{\dagger}A)=\tfrac12\lVert A\rVert^2_{\mathrm{HS}}
+=\tfrac14\operatorname{Tr}(L^{\dagger}L)=\tfrac14\lVert M\rVert^2_{\mathrm{HS}}.
+$$
+It is positive definite because $A^{\dagger}A$ is positive semidefinite and vanishes only at $A=0$; the word is not a scalar matrix, and $H$ is not multiplicative. The witness is $\tilde Q=\vec e_x+i\vec e_y$, of block
+$$
+A=\begin{pmatrix}0&-2i\\0&0\end{pmatrix},\qquad H(\tilde Q)=2,\qquad \tilde Q^2=0,
+$$
+so $H(\tilde Q^2)=0\neq4=H(\tilde Q)^2$. The norm decides nothing about invertibility: every non-zero element has $H>0$, the zero divisors included.
+
 ## Summary
 
 The Hermitian algebraic norm is the Hermitian form read at two equal arguments,
