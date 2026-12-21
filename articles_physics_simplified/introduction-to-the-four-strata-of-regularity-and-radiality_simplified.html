@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Four Strata of Regularity and Radiality (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Two quadratic conditions — (the quaternionic norm, so the element is invertible) and (the square of the vector part, so the two eigenvalues are…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-four-strata-of-regularity-and-radiality-simplified"><strong>Introduction to the Four Strata of Regularity and Radiality (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/introduction-to-the-four-strata-of-regularity-and-radiality.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Two quadratic conditions — $N\neq0$ (the quaternionic norm, so the element is invertible) and $B^{2}\neq0$ (the square of the vector part, so the two eigenvalues are distinct) — cut the algebra into four regimes $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$, and these are exactly the four degeneration patterns a quadratic can show, since the characteristic polynomial is $p_{\tilde Q}(X)=X^{2}-2Q_tX+N$ with discriminant $-4B^{2}$: the norm is the constant term and the vector square is the discriminant.
+<strong>The potency names.</strong> One per regime, in the order of the strata $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$: <strong>apotent</strong>, <strong>scaled idempotent</strong>, <strong>scaled unipotent</strong>, <strong>nilpotent</strong>.</p>
+<p><strong>The second reading.</strong> On each of the two indefinite slices the partition by the two invariants has four cells of real dimensions $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$; the first predicate is invertibility and the second is <em>having a direction</em>, which reads as momentum on the material slice and as polarisation on the state slice, so the mass is a modulus on one branch of one cell and purity is the vanishing of the same norm on the other slice. The normalized state slice is three-dimensional and carries three of the four cells, not four.
+<strong>Symbols:</strong> $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$; $N=\tilde Q\tilde Q^{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ the norm; $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ the square of the vector part; $\Sigma_{ij}$ the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$; $\mathbb{B}_{\Phi}$ the material slice $\tilde P_\Phi=i p_0e_t+\vec p$; $\mathbb{B}_{\Psi}$ the informational slice $\tilde H_\Psi=h_te_t+i\vec h$, with state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s)$; $\mathbb{B}_{H}$ the real quaternions $h_te_t+\vec v$; $\vec n$ a real unit vector; $S_{\mathrm{lin}}$ the linear entropy.</p>
+<p><strong>The third reading.</strong> The algebra is the disjoint union of its group of invertibles $\mathbb{B}^{\times}=\{\langle\tilde Q\rangle_{\natural}\neq0\}$ and its zero-divisor cone $\mathcal{N}=\{\langle\tilde Q\rangle_{\natural}=0\}$, so that invertibility is the algebraic form of reversibility, the cone is the wall at which a multiplication stops being reversible, and the orders are the discrete skeletons on which the continuous group is replaced by a finite one.</p>
+<h2 id="the-partition-and-the-four-regimes">The Partition and the Four Regimes</h2>
+<h3 id="the-load-bearing-ideas">The Load-Bearing Ideas</h3>
+<h4 id="1-the-two-predicates-and-the-four-regimes">1. The two predicates and the four regimes</h4>
+<p>$$
+\Sigma_{11}=\{N\neq0,B^{2}\neq0\},\quad \Sigma_{10}=\{N\neq0,B^{2}=0\},\quad \Sigma_{01}=\{N=0,B^{2}\neq0\},\quad \Sigma_{00}=\{N=0,B^{2}=0\},
+$$</p>
+<p>that is, with $\mathcal N=\{N=0\}$ the null cone and $\mathcal S=\{B^{2}=0\}$ the non-radial cone, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, $\Sigma_{01}=\mathcal N\setminus\mathcal S$, $\Sigma_{00}=\mathcal N\cap\mathcal S$. The partition is by truth values, so it is exhaustive by construction; what needs a theorem is that the four truth values are four degeneration patterns of one quadratic, and that the cones are arranged as stated.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Regime</th>
+<th>Conditions</th>
+<th>Spectrum</th>
+<th>The element</th>
+<th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $B^{2}\neq0$</td>
+<td>two distinct non-zero roots</td>
+<td>invertible with two modes</td>
+<td>mass in motion</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$N\neq0$, $B^{2}=0$</td>
+<td>a double non-zero root</td>
+<td>invertible with one mode</td>
+<td>the rest frame and the exceptional point</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $B^{2}\neq0$</td>
+<td>two distinct roots, one at zero</td>
+<td>a zero divisor with two modes</td>
+<td>the light ray</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$N=0$, $B^{2}=0$</td>
+<td>a double root at zero</td>
+<td>a zero divisor with one mode</td>
+<td>the vacuum and the nilpotent ladder</td>
+</tr>
+</tbody>
+</table></div>
+<p>$N=0$ is a root at zero, $B^{2}=0$ a double root, and $\eta_{\pm}=Q_t\pm iB$ are the roots.</p>
+<h4 id="2-independence-in-two-senses">2. Independence, in two senses</h4>
+<p>Neither cone contains the other, and two witnesses settle it:</p>
+<p>$$
+e_t+i\vec e_x\in\Sigma_{01}\ (N=0,\ B^{2}=-1,\ \text{eigenvalues }0,2),\qquad e_t+\vec e_x+i\vec e_y\in\Sigma_{10}\ (N=1,\ B^{2}=0,\ m=(X-1)^{2}),
+$$</p>
+<p>the first null with a full eigenbasis, the second invertible with none. The conditions are also functionally independent: with $\vec\nabla_\Phi$ the gradient in the eight real coordinates,</p>
+<p>$$
+\vec\nabla_\Phi N=2(Q_t,Q_x,Q_y,Q_z),\qquad \vec\nabla_\Phi B^{2}=2(0,Q_x,Q_y,Q_z),
+$$</p>
+<p>proportional only where $Q_t=0$ or the vector part vanishes, so $\tilde Q\mapsto(N,B^{2})$ has rank two except on the hyperplane $Q_t=0$ and on the scalar line, where it has rank one.</p>
+<p>Where the walls meet, the identification is exact in both directions:</p>
+<p>$$
+\mathcal N\cap\mathcal S=\{\tilde Q:\tilde Q^{2}=0\}=\{Q_t=0,\ \vec Q^{2}=0\},
+$$</p>
+<p>from $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$: a vanishing square with non-zero vector part forces $Q_t=0$ from the vector component and then $B^{2}=0$ from the scalar one, and with zero vector part it is a scalar of square zero, the origin. On the intersection the two cones are tangent — the gradients coincide exactly where $Q_t=0$, so away from the origin both cones are smooth with the same tangent hyperplane, and at the origin both are singular. The reading: at a square-zero element an infinitesimal displacement changes the two invariants by the same amount to first order, so no first-order measurement can tell whether the mass or the splitting has moved. The intersection is not a fifth regime; it is the doubly degenerate stratum on which the two defining equations are dependent.</p>
+<h4 id="3-the-chain-of-invariants-and-where-it-stops">3. The chain of invariants, and where it stops</h4>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Invariant</th>
+<th>Data</th>
+<th>Number of types</th>
+<th>What the types are</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>norm</td>
+<td>$N$</td>
+<td>$2$</td>
+<td>the invertibles and the null cone</td>
+</tr>
+<tr>
+<td>characteristic polynomial</td>
+<td>$(2Q_t,N)$</td>
+<td>$4$</td>
+<td>the four regimes</td>
+</tr>
+<tr>
+<td>minimal polynomial</td>
+<td>$m_{\tilde Q}$</td>
+<td>resolves conditions</td>
+<td>the conditions inside $\Sigma_{10}$ and $\Sigma_{00}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count is of strata, not of values: the norm forgets the trace, the characteristic polynomial forgets the conditions inside the strata, and the minimal polynomial forgets nothing. The four strata are cut by $N$ and $B^2$; inside $\Sigma_{10}$ the condition $\vec Q=0$ separates the scalar elements from the non-scalar elements, and inside $\Sigma_{00}$ it separates the origin from the non-zero nilpotents. These are conditions, not new strata. The chain ends because that is a theorem about polynomials of degree two.</p>
+<h4 id="4-the-two-decompositions-fail-in-opposite-regimes">4. The two decompositions fail in opposite regimes</h4>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stratum</th>
+<th>Two-term spectral decomposition</th>
+<th>Modulus–unit polar decomposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>two terms, unique</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the punctured scalar line</td>
+<td>one term</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the non-scalar part</td>
+<td>none</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>two terms, unique</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the origin</td>
+<td>one term</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the non-zero nilpotents</td>
+<td>none</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two failures sit in the opposite mixed regimes: the non-scalar part is invertible with no eigenbasis, while a null element with two modes is a zero divisor with no polar decomposition (a modulus would need a square root of zero). Neither failure implies the other.</p>
+<h4 id="5-the-two-operators-one-predicate-each">5. The two operators, one predicate each</h4>
+<p>$$
+L_{\tilde Q}(\tilde X)=\tilde Q\tilde X,\qquad \mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*},\qquad \mathrm{ad}_{\tilde Q}(\tilde X)=\tilde Q\tilde X-\tilde X\tilde Q,
+$$</p>
+<p>with $L$ the left multiplication, $\mathrm{Sd}$ the sandwich and $\mathrm{ad}$ the derivation. $L_{\tilde Q}$ is singular exactly on the null cone, of rank $2$ off the origin and $0$ at it; $\mathrm{Sd}_{\tilde Q}$ is singular exactly on the null cone, of rank $1$ off the origin and $0$ at it; $\mathrm{ad}_{\tilde Q}$ is nilpotent exactly on the non-radial cone, zero on the scalar line and of index $3$ elsewhere. The sandwich is singular exactly on the norm cone and the derivation is nilpotent exactly on the discriminant cone, so each measures one predicate and is blind to the other.</p>
+<h4 id="6-two-unipotent-motions-and-the-interval-that-decides-their-type">6. Two unipotent motions, and the interval that decides their type</h4>
+<p>The product of two unipotents leaves its regime, and its type is decided by one complex number:</p>
+<p>$$
+T=U_+U_-,\qquad U_{+}=e_t+\vec\Pi_{\mathrm{nil},+-},\qquad \vec\Pi_{\mathrm{nil},+-}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},+-}\cdot\vec\Pi_{\mathrm{nil},-+},
+,\qquad 
+T=U_+U_-,\qquad U_{-}=e_t+\vec\Pi_{\mathrm{nil},-+},\qquad \vec\Pi_{\mathrm{nil},-+}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},+-}\cdot\vec\Pi_{\mathrm{nil},-+},
+$$</p>
+<p>$$
+Q_t(T)=1-s,\qquad B^{2}(T)=1-Q_t^{2}=s(2-s),\qquad N(T)=1 .
+$$</p>
+<p>The product is regular except at $s=0$ and $s=2$: elliptic on the interval $0&lt;s&lt;2$, hyperbolic outside it, defective at the two endpoints. The sign of $s$ is not the criterion — a positive pairing gives the elliptic type on $(0,2)$ and the hyperbolic type on $(2,\infty)$. Two worked cases of the same nilpotent pairing: with $s=\tfrac12$ the product is $\tfrac12e_t-\vec e_y-\tfrac{i}{2}\vec e_z$, with $Q_t=\tfrac12$, $B^{2}=\tfrac34$ and $\eta_{\pm}=e^{\pm i\pi/3}$ (elliptic, the sixth roots of unity); with the second nilpotent negated, $s=-\tfrac12$, $Q_t=\tfrac32$, $B^{2}=-\tfrac54$ and $\eta_{\pm}=(3\pm\sqrt{5})/2$ (hyperbolic, real, reciprocal, positive). The two products differ only in the pairing, and that difference is the difference between a rotation and a boost.</p>
+<p>The image theorem: every element of the norm-one group except $-e_t$ is a product of two non-trivial unipotents, and every invertible element is a central scalar times an element of the norm-one slice. The mechanism is visible in the invariants: on the slice $B^{2}=1-Q_t^{2}$, and the product law $Q_t=1-s$, $B^{2}=s(2-s)$ is the same relation, so $s=1-Q_t$ reproduces both; the single failing value is $s=2$, that is $Q_t=-1$, where $B^{2}=0$ and the product is defective — the element that squares to $-e_t$, the full turn in the double cover. So the shear set generates the group except at one point.</p>
+<h4 id="7-what-the-material-slice-reaches">7. What the material slice reaches</h4>
+<p>The regimes are cut on the complex algebra; a real four-momentum occupies a four-dimensional slice: $\Sigma_{11}$ is a timelike or spacelike momentum with $\vec p\neq0$ ($p_0^{2}\neq\lvert\vec p\rvert^{2}$, $\vec p\neq0$); $\Sigma_{10}$ is the rest line only ($\vec p=0$, $p_0\neq0$), the scalar line being the semisimple face with every basis an eigenbasis; $\Sigma_{01}$ is the light cone without its apex ($p_0^{2}=\lvert\vec p\rvert^{2}$, $\vec p\neq0$), where the element is $\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t\neq0$ and spectrum $\{\alpha,0\}$; $\Sigma_{00}$ is the origin only. The non-scalar part of $\Sigma_{10}$ is empty for matter, since a real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, a sum of three real squares, isotropic only when it vanishes — the exceptional point is a property of the complexified algebra; and the non-zero nilpotents of $\Sigma_{00}$ are complex isotropic vectors, so no real four-momentum is one.</p>
+<h3 id="the-two-strata-of-the-zero-divisor-cone">The Two Strata of the Zero-Divisor Cone</h3>
+<p><strong>Claim.</strong> The zero-divisor cone $\mathcal{N}=\{N=0\}$ has exactly two strata: the non-trivial idempotents ($B^2=-\tfrac14\neq0$, spectrum $\{1,0\}$) and the non-zero nilpotents ($B^2=0$, spectrum $\{0\}$). One spectral condition separates them.</p>
+<ul>
+<li>Every non-trivial idempotent and every non-zero nilpotent has $N=0$: both are zero divisors.</li>
+<li>The idempotent has $B^2=-\tfrac14$; the nilpotent has $B^2=0$.</li>
+<li>The Hermitian sector holds the projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u)$; neither pure sector holds a non-zero nilpotent.</li>
+<li>The null field $\tilde F=i\vec E-\vec B$ is the field reading of the nilpotent stratum.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two strata</td>
+<td>idempotents ($B^2\neq0$) and nilpotents ($B^2=0$)</td>
+</tr>
+<tr>
+<td>the common condition</td>
+<td>$N=0$, the zero-divisor cone</td>
+</tr>
+<tr>
+<td>in the anti-Hermitian sector</td>
+<td>only the origin</td>
+</tr>
+<tr>
+<td>in the Hermitian sector</td>
+<td>the projectors $\tfrac12(e_t\pm i\vec u)$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-two-halves-of-the-four-regimes">The Two Halves of the Four Regimes</h3>
+<p><strong>Hermitian ($\mathbb{B}_{\Psi}$).</strong> $\tilde Q=q_t e_t+i\vec q'$ gives $N=q_t^2-|\vec q'|^2$ and $B^2=-|\vec q'|^2$: $\Sigma_{11}$ is $|\vec q'|\neq0$, $q_t^2\neq|\vec q'|^2$; $\Sigma_{10}$ is the scalar line $\vec q'=0$, $q_t\neq0$; $\Sigma_{01}$ is $q_t\neq0$, $|\vec q'|=|q_t|$; $\Sigma_{00}$ is the origin alone.</p>
+<p><strong>Anti-Hermitian ($\mathbb{B}_{\Phi}$).</strong> $\tilde Q=i q'_t e_t+\vec q$ gives $N=|\vec q|^2-q'_t{}^2$ and $B^2=|\vec q|^2$, with the roles exchanged.</p>
+<p>Multiplication by $i$ preserves each regime and swaps the halves, since $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$.</p>
+<p><strong>The two slices.</strong> The material slice is the anti-Hermitian half read as four-momentum; the informational slice is the Hermitian half read as a state.</p>
+<h2 id="the-two-indefinite-slices-dimensions-mass-and-purity">The Two Indefinite Slices, Dimensions, Mass and Purity</h2>
+<h3 id="the-load-bearing-ideas_1">The Load-Bearing Ideas</h3>
+<h4 id="1-two-equations-four-cells-one-identity">1. Two equations, four cells, one identity</h4>
+<p>$N$ and $B^{2}$ differ by the square of the scalar part, $N-B^{2}=Q_t^{2}$, so they are independent exactly where $Q_t\neq0$. The four combinations of their vanishing are the four strata. On $\mathbb{B}_{\Phi}$ the scalar is $Q_t=i p_0$, so $N=-p_0^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}$; on $\mathbb{B}_{\Psi}$ the scalar is real, $Q_t=h_t$, and $Q_{\imath}=i h_{\imath}$, so $N=h_t^{2}-\lvert\vec h\rvert^{2}$ and $B^{2}=-\lvert\vec h\rvert^{2}$.</p>
+<h4 id="2-the-count-falls-because-one-complex-equation-becomes-one-real-equation">2. The count falls because one complex equation becomes one real equation</h4>
+<p>On the algebra $N=0$ is one complex equation, that is two real equations, and its zero set has real dimension six. On a slice where $N$ is real it is one real equation and its zero set has real dimension three. The spectral condition trades places: $B^{2}=0$ goes from codimension two on the algebra to codimension three on the slice, because there it is one polynomial, $\lvert\vec p\rvert^{2}=0$, whose gradient vanishes wherever it vanishes, so its zero set is the single point $\vec p=0$ with the energy left free. The four cells of the material slice therefore have dimensions $4$, $3$, $1$ and $0$.</p>
+<h4 id="3-the-four-strata-of-the-material-slice">3. The four strata of the material slice</h4>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>condition</th>
+<th>set</th>
+<th>real dimension</th>
+<th>spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$\vec p\neq0$, $p_0^{2}\neq\lvert\vec p\rvert^{2}$</td>
+<td>off the cone and the rest line, open and dense</td>
+<td>$4$</td>
+<td>$\{i(p_0+\lvert\vec p\rvert),i(p_0-\lvert\vec p\rvert)\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$\vec p\neq0$, $p_0^{2}=\lvert\vec p\rvert^{2}$</td>
+<td>light cone without the apex</td>
+<td>$3$</td>
+<td>$\{2ip_0,0\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$\vec p=0$, $p_0\neq0$</td>
+<td>rest line without the origin</td>
+<td>$1$</td>
+<td>$\{ip_0,ip_0\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$\vec p=0$, $p_0=0$</td>
+<td>the origin</td>
+<td>$0$</td>
+<td>$\{0,0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The light cone without its apex is $\Sigma_{01}$: the massless four-momenta, with one coordinate for the energy and two for the direction. A ray is one half-line of it, not the stratum. The apex is the zero momentum, the only element of the slice that satisfies both conditions. The rest line is $\Sigma_{10}$. The open cell contains both the timelike branch $N&lt;0$ and the spacelike one $N&gt;0$.</p>
+<h4 id="4-the-reading-mass-is-one-branch-not-the-sector">4. The reading: mass is one branch, not the sector</h4>
+<p>On the timelike branch $N=-m^{2}$; on the spacelike branch $N=\ell^{2}$, a proper length squared. Both branches are in $\Sigma_{11}$, so <em>Regular and Radial</em> is not the word <em>massive</em>; it is <em>off the light cone and in motion</em>. The mass is the modulus of the norm on one half of one cell. The massless limit sends $m\to0$ and the element to the boundary $\Sigma_{01}$, where the momentum stops being invertible.</p>
+<h4 id="5-the-second-predicate-is-a-direction">5. The second predicate is a direction</h4>
+<p>$B^{2}\neq0$ is the non-vanishing of the vector part. On matter the vector part is the momentum, and its non-vanishing is motion. On a state the vector part is the Bloch vector, and its non-vanishing is polarisation. On both slices the spectral consequence is the same: two distinct eigenvalues. In $\Sigma_{10}$ the vector part is zero, the two eigenvalues coincide, and the element is a rest frame on one slice and a maximally mixed state on the other.</p>
+<h4 id="6-the-same-table-on-the-state-slice-purity">6. The same table on the state slice: purity</h4>
+<p>With $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s)$ and $\lvert\vec s\rvert\le1$,</p>
+<p>$$
+N=\tfrac14\left(1-\lvert\vec s\rvert^{2}\right),\qquad B^{2}=-\tfrac14\lvert\vec s\rvert^{2},\qquad S_{\mathrm{lin}}=2N .
+$$</p>
+<p>So $\Sigma_{11}$ is the interior of the Bloch ball, mixed and polarised; $\Sigma_{10}$ is its centre, the maximally mixed state with no direction; $\Sigma_{01}$ is its boundary, the pure states; and $\Sigma_{00}$ is the zero element, which the normalization removes from the state slice. The full slice $\mathbb{B}_{\Psi}$ carries all four; the state slice is the three-dimensional subset $h_t=\tfrac12$ and carries three. The norm that is minus a mass squared on one slice is half the linear entropy on the other.</p>
+<h4 id="7-one-table-two-readings">7. One table, two readings</h4>
+<p>Multiplication by $i$ exchanges the slices and flips both invariants, $N(i\tilde Q)=-N(\tilde Q)$ and $B^{2}(i\tilde Q)=-B^{2}(\tilde Q)$, leaving both zero sets alone. So the partition is one partition and the two physical columns are two readings of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$B^{2}\neq0$: a direction</th>
+<th>$B^{2}=0$: no direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N\neq0$: invertible</td>
+<td>mass in motion ($\mathbb{B}_{\Phi}$); mixed and polarised ($\tilde{Ϛ}_\Psi$)</td>
+<td>the rest frame ($\mathbb{B}_{\Phi}$); the maximally mixed state ($\tilde{Ϛ}_\Psi$)</td>
+</tr>
+<tr>
+<td>$N=0$: not invertible</td>
+<td>the light ray ($\mathbb{B}_{\Phi}$); the pure state ($\tilde{Ϛ}_\Psi$)</td>
+<td>the zero momentum ($\mathbb{B}_{\Phi}$); the zero element, outside the state slice</td>
+</tr>
+</tbody>
+</table></div>
+<p>The projector of a null momentum, $\tfrac12(e_t-i\vec n)$, is Hermitian: the light ray and the pure state are one stratum seen on the two slices.</p>
+<h4 id="8-nullness-is-not-radiation">8. Nullness is not radiation</h4>
+<p>A massless momentum is in $\Sigma_{01}$: $N=0$, $B^{2}\neq0$, spectrum $\{2ip_0,0\}$. A null field strength $\tilde F=i\vec E-\vec B$ is pure, so $N=B^{2}=\vec F\cdot\vec F$; its nullness is $\lvert\vec E\rvert=\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$, which puts it in $\Sigma_{00}$ with $\tilde F^{2}=0$ and spectrum $\{0\}$, on the complex vector part and not on the slice. A photon carries both, and they are different elements in different sectors.</p>
+<h3 id="what-the-algebra-supplies-and-what-is-standard">What the Algebra Supplies and What Is Standard</h3>
+<p>Supplied by the algebra: the two invariants and their independence, the four strata, the spectra, the restriction to the anti-Hermitian space with the dimensions $4$, $1$, $3$ and $0$, the idempotent and unipotent normal forms, and the identity $N-B^{2}=Q_t^{2}$ that turns into the exchange of the slices under multiplication by $i$. Standard physics transcribed: the four-momentum and its mass shell, the light cone, the rest frame, the Bloch ball, the linear entropy and the Gibbs state. Interpretation: reading $N$ as minus a mass squared on one branch and as half the linear entropy on the other, and reading $B^{2}$ as momentum or polarisation, is the framework's structural hypothesis. The masslessness of a momentum and the nullness of a field are inserted conditions, not consequences of the algebra.</p>
+<h3 id="the-zero-divisor-cone-and-the-light-cone">The Zero-Divisor Cone and the Light Cone</h3>
+<p><strong>Claim.</strong> The set on which the biquaternion norm vanishes is exactly the set of zero divisors, and on the real material slice that set is the light cone of Minkowski space — so the interval is not imported into the algebra and made to vanish, it <em>is</em> the algebra's own quadratic form, and its vanishing is the boundary of invertibility.</p>
+<ul>
+<li>$\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ is a nondegenerate complex quadratic form; its zero set is the complex cone $\mathcal Z$ of complex dimension three with the origin removed, and its elements are exactly the zero divisors.</li>
+<li>The zero divisors split into pure nilpotents ($Q_t=0$, $\vec Q^2=0$) and non-pure multiples of nontrivial idempotents ($Q_t\neq0$, $\tilde Q^2=2Q_t\tilde Q$).</li>
+<li>On the division slices $\mathbb{B}_C$ and $\mathbb{B}_H$ the cone meets only the origin; on $\mathbb{B}_\Phi$ its vanishing locus is the Minkowski light cone; on $\mathbb{B}_\Psi$ it is the corresponding Hermitian cone.</li>
+<li>Every future or past null point of $\mathbb{B}_\Phi$ with $r'_t\neq0$ is a real multiple of an idempotent: $\tilde R_\Phi=2ir'_t\tilde Q_{\mathrm{id}}(-\vec u_x)$.</li>
+<li>The d'Alembertian is the norm of the gradient, $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial_t^2=\Box_\Phi$; a plane wave is dispersionless iff its wavevector is null, and $\Box_\Phi\Xi\sim10^{-8}$ for the three-mode superposition check.</li>
+<li>A rotor congruence preserves the norm and therefore the cone; the cone is intrinsic.</li>
+<li>The same set appears in momentum space (massless shell), field space (null electromagnetic field), wave space (dispersionless waves) and as the boundary of the cone of squares of the Hermitian sector.</li>
+<li>$\tilde Q$ is invertible exactly when $\langle\tilde Q\rangle_{\natural}\neq0$, so the cone is the boundary of the invertible sector; a horizon reading is structural, with the scale imported rather than fixed by the algebra.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the zero set</td>
+<td>$N=0$, exactly the zero divisors</td>
+</tr>
+<tr>
+<td>the two families</td>
+<td>pure nilpotents and idempotent multiples</td>
+</tr>
+<tr>
+<td>the material slice</td>
+<td>the Minkowski light cone</td>
+</tr>
+<tr>
+<td>the division slices</td>
+<td>only the origin</td>
+</tr>
+<tr>
+<td>the wave operator</td>
+<td>$\Box_\Phi=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$</td>
+</tr>
+<tr>
+<td>the boundary</td>
+<td>cone = boundary of invertibility</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-group-of-invertibles-the-cone-and-the-orders">The Group of Invertibles, the Cone and the Orders</h2>
+<h3 id="the-load-bearing-ideas_2">The Load-Bearing Ideas</h3>
+<h4 id="1-the-criterion-and-the-three-classes">1. The criterion, and the three classes</h4>
+<p>$$
+\langle\tilde Q\rangle_{\natural}=\sum_{\imath\in\{t,x,y,z\}}Q_{\imath}^{2},\qquad \tilde Q^{-1}=\frac{\tilde Q^{\natural}}{\langle\tilde Q\rangle_{\natural}},\qquad \mathbb{B}=\mathbb{B}^{\times}\uplus\mathcal N,
+$$</p>
+<p>with the zero-divisor set the punctured cone $\mathcal N\setminus\{0\}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Condition on $\langle\tilde Q\rangle_{\natural}$</th>
+<th>Condition on $\tilde Q$</th>
+<th>Class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\neq0$</td>
+<td>automatically $\neq0$</td>
+<td>Regular; an invertible element of $\mathbb{B}^{\times}$</td>
+</tr>
+<tr>
+<td>$=0$</td>
+<td>$\tilde Q=0$</td>
+<td>Non-Regular; the origin, neither invertible nor a zero divisor</td>
+</tr>
+<tr>
+<td>$=0$</td>
+<td>$\tilde Q\neq0$</td>
+<td>Non-Regular; a zero divisor, a point of $\mathcal N\setminus\{0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>An invertible element is a reversible operation: multiplication by it is a bijection with inverse multiplication by its inverse, the norm is the scale of the operation and the norm-one slice $\mathbb{B}^{\times}_{1}=\{\langle\tilde Q\rangle_{\natural}=1\}$ is its shape, a general unit being a complex scale times a norm-one element (two-to-one on the central line). A zero divisor is an operation that forgets: a nonzero $\tilde Q$ with zero norm has a nonzero annihilator $\tilde Q_2$ with $\tilde Q\tilde Q_2=0$ or $\tilde Q_2\tilde Q=0$, and in the matrix model its image has rank one, so it kills a direction. The apex is no operation: the origin is the zero map, which has no inverse, and it is excluded from the zero-divisor set by the convention that both factors of a zero product are nonzero — <em>the one point of the wall that is not a wall</em>.</p>
+<p>The boundary of the reading: a zero divisor is not "irreversible in time" but non-invertible as a linear map; the algebra has no arrow and no dynamics.</p>
+<h4 id="2-the-same-cone-bounds-the-pure-states-and-gives-a-divisibility-order">2. The same cone bounds the pure states, and gives a divisibility order</h4>
+<p>On the informational sector $\mathbb{B}_\Psi$ the unit-weight slice of the positive cone is the Bloch ball, its boundary the pure states, and every pure state is a zero divisor, the pure-state idempotents satisfying $\langle\tilde Q_{\mathrm{id}}\rangle_{\natural}=0$ on the Bloch sphere; so the cone meets the positive cone in the cone over the pure states. The two readings are of one set and not of one physical object: on $\mathbb{B}_\Phi$ the cone is the light cone, on $\mathbb{B}_\Psi$ its unit-weight slice is the state boundary, and the sector cut is what decides which reading applies.</p>
+<p>Divisibility: $a$ divides $b$ when $b=ac$; an invertible element divides every element, since $b=u(u^{-1}b)$, and one dividing every element divides $e_t$, hence is invertible; a nonzero element is a zero divisor exactly when it divides $0$ with a nonzero cofactor. So</p>
+<p>$$
+\text{units}=\{\text{divisors of every element}\},\qquad \mathcal N\setminus\{0\}=\{\text{divisors of }0\},
+$$</p>
+<p>and the apex divides only $0$ and is divided by everything. The order structure is the divisibility preorder, the invertibles its top class — a preorder, not a total order, carrying no cost, so it gives the shape of a resource theory and not the theory.</p>
+<p>The monoid of processes: left multiplication $L_{\tilde Q}$ is injective in $\tilde Q$ and composes by $L_{\tilde Q_1}\circ L_{\tilde Q_2}=L_{\tilde Q_1\tilde Q_2}$, so the left multiplications form a monoid whose units are exactly the off-cone elements and whose non-invertibles are the zero divisors together with zero. Which of the two products is the physical composition is open: associativity is order-blind, the commutator $[\tilde Q_1,\tilde Q_2]$ measures order sensitivity, and the algebra supplies both orders and selects neither.</p>
+<h4 id="3-the-shape-of-the-reversible-region">3. The shape of the reversible region</h4>
+<p>$\mathbb{B}^{\times}$ is open and dense, connected, of real dimension eight, with $\partial\mathbb{B}^{\times}=\partial\mathcal N=\mathcal N$; under the matrix model it is $GL_2(\mathbb{C})$ and the norm is the determinant:</p>
+<p>$$
+1\longrightarrow\mathbb{B}^{\times}_{1}\cong SL_2(\mathbb{C})\longrightarrow\mathbb{B}^{\times}\cong GL_2(\mathbb{C})\xrightarrow{\det}\mathbb{C}^{\times}\longrightarrow1,
+$$</p>
+<p>the centre $\mathbb{C}^{\times}e_t$ of real dimension two, on which the determinant is the squaring map. The polar decomposition gives strong deformation retractions</p>
+<p>$$
+\mathbb{B}^{\times}\longrightarrow\mathrm{U}(\mathbb{B})\cong\mathrm{U}(2),\qquad \mathbb{B}^{\times}_{1}\longrightarrow S^{3},\qquad \mathbb{B}^{\times}\simeq S^{1}\times S^{3},\qquad \mathbb{B}^{\times}_{1}\simeq S^{3},
+$$</p>
+<p>with $\pi_1\cong\mathbb{Z}$, $\pi_2=0$, $\pi_3\cong\mathbb{Z}$ and universal cover homotopy equivalent to $\mathbb{R}\times S^{3}$. The kernel of the exponential is not discrete: it meets the diagonal part in the parity-matched lattice $L=\pi im\,e_t+\pi n\vec U$ with $m\equiv n\pmod 2$, but the full kernel also contains continuous families of logarithms, so it is not a covering group and its lattice part is not the fundamental group.</p>
+<p>The topology is carried by the compact form: every unit deforms to a $*$-unitary one and every norm-one unit to a unit quaternion, so the boosts and dilations are a contractible thickening and add no loops or components — a deformation, not a physical relaxation. The norm-one slice is the shape of a frame: $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO_{+}(1,3)$, the proper orthochronous Lorentz group, so a norm-one unit is a spin frame, an algebraic frame and not a laboratory.</p>
+<p>The two loops: the complement of the cone in $\mathbb{C}^{4}$ has fundamental group $\mathbb{Z}$ generated by a loop linking the cone, which in the matrix picture is a loop along which the determinant winds once; the central phase circle $Ae_t$ with $\lvert A\rvert=1$ has determinant $A^{2}$ and is therefore twice the generator, not the generator itself; the universal cover replaces the loop direction by a real line. The third homotopy group is generated by the unit quaternions. The fibre of the logarithm is a lattice coset, not $\pi_1$: for an invertible element with $B\neq0$ the logarithms differ by the parity-matched lattice $\pi im\,e_t+\pi n\vec U$ with $\vec U=\vec Q/B$; a loop is a map out of $S^{1}$ while a kernel element is a period of the exponential.</p>
+<h4 id="4-the-cone-and-its-link">4. The cone and its link</h4>
+<p>The cone is the zero set of one polynomial, smooth away from its apex, and contractible; its only topological invariant is its link</p>
+<p>$$
+L=\mathcal N\cap S^{7}_{E},
+$$</p>
+<p>the intersection with the Euclidean unit sphere: a closed connected real five-manifold, an $S^{1}$-bundle over $\mathbb{P}(\mathcal N)\cong S^{2}\times S^{2}$, nontrivial (first Chern class nonzero, the sum of the two hyperplane classes up to sign), with $L\cong S^{2}\times S^{3}$, $\pi_1(L)=0$ and $\pi_2(L)\cong\mathbb{Z}$. It is not $S^{5}$, so the apex is a genuine singularity of the cone — a wall without holes, the holes living in its link, so the radial extent of the light cone carries no topology and the directions carry it.</p>
+<p>The link is the space of complex null directions: a nonzero null element is a rank-one matrix $\mathsf{M}_2(\tilde Q)=uv^{\mathsf T}$ with $u=(\alpha,\beta)$, $v=(\gamma,\delta)$, determined up to $(u,v)\mapsto(\alpha u,\alpha^{-1}v)$, so the link is $S^{3}\times S^{3}$ by the circle acting that way — two projective spinors and a relative phase, the two $S^{2}$ factors the two celestial spheres and the $S^{1}$ fibre the little-group phase. On the real material sector the two spinors are conjugate and the pair collapses to one projective spinor, so the link becomes the ordinary $S^{2}$ of null directions. The apex is not a direction: the link of a manifold point is a sphere, the link of the apex is not, so the zero four-vector is neither a direction nor a state; the singularity is topological, not curvature.</p>
+<h4 id="5-the-orders-the-discrete-skeleton-of-the-real-sector">5. The orders: the discrete skeleton of the real sector</h4>
+<p>An order is a subring that is a free abelian group of rank four and whose $\mathbb{Q}$-span is the algebra:</p>
+<p>$$
+\mathcal L=\mathbb{Z}e_t\oplus\mathbb{Z}\vec e_x\oplus\mathbb{Z}\vec e_y\oplus\mathbb{Z}\vec e_z,\qquad \mathcal L_{\mathrm H}=\mathcal L\oplus\mathbb{Z}\omega,\qquad \omega=\tfrac12(e_t+\vec e_x+\vec e_y+\vec e_z),
+$$</p>
+<p>the Lipschitz order and the Hurwitz order, the second containing the first with index two and maximal. Their groups of invertibles are finite:</p>
+<p>$$
+\mathcal L^{\times}\cong Q_8,\qquad (\mathcal L_{\mathrm H})^{\times}\cong 2T,
+$$</p>
+<p>the quaternion group of order eight and the binary tetrahedral group of order twenty-four — unit-group index three although the lattice index is two. The finite subgroups of $Sp(1)=S^{3}$ are the cyclic groups, the binary dihedral groups and the binary polyhedral groups $2T$, $2O$, $2I$ of orders $24$, $48$, $120$; the twenty-four Hurwitz units are the vertices of the regular $24$-cell in $\mathbb{B}_H\cong\mathbb{R}^{4}$, whose symmetry group is the Weyl group $F_4$ of order $1152$, containing $B_4$ of order $384$, both strictly larger than the group of invertibles — the figure has more symmetries than the units supply. The twenty-four units give twelve distinct rotations $\tilde Q_1\mapsto v\tilde Q_1v^{*}$ of the real slice, with $2T/\{\pm e_t\}\cong A_4$, and the five families of finite subgroups are the five simply laced Dynkin types, the McKay correspondence.</p>
+<p>The finite group has no phase: it is discrete and lies in the real slice, while the continuous phase comes from the centre $\mathbb{C}^{\times}e_t$ — a finite symmetry has no clock. The Hurwitz units are the tetrahedral half of the Clifford lift: $2O$ of order $48$ lifts the one-qubit Clifford group (projective image the octahedral group of order $24$), and $2T$ of order $24$ is its index-two half, so the identification of the Hurwitz units with the single-qubit Clifford group is wrong by the index two. The complex order sees the light cone: the integral biquaternions $\mathbb{Z}[i]\otimes_{\mathbb{Z}}\mathcal L_{\mathrm H}$ have an infinite group of invertibles, since a pure null element with Gaussian-integer coefficients such as $P=\vec e_x+i\vec e_y$ ($P^{2}=0$) generates $(e_t+P)^{n}=e_t+nP$ with $\langle e_t+P\rangle_{\natural}=1$ for $n\in\mathbb{Z}$ — the real orders have finite groups because the real sector is definite and has no null direction.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<h3 id="what-the-article-does-not-claim-the-partition-and-the-four-regimes">What the Article Does Not Claim: The Partition and the Four Regimes</h3>
+<ul>
+<li>The partition is complete and is not a classification up to equivalence: the four regimes are sets, and two elements of one regime can be inequivalent in every other respect; the partition answers two questions and no more.</li>
+<li>A regime is not a phase: no order parameter, no free energy, no continuity — two regimes of different dimension cannot be connected by a path staying inside their union.</li>
+<li>The names do not extend over the complex algebra: <em>rest frame</em>, <em>light ray</em>, <em>vacuum</em> name what the material slice reaches; the non-scalar part and the nilpotent ladder are not matter.</li>
+<li>Independence is a statement about gradients, not causes: the invariants are functionally independent off the square-zero set, not statistically independent, and nothing says a process can change one without the other.</li>
+<li>The product law is not a composition law for regimes: a product of two elements of a regime can lie in another, and two null elements can multiply to zero; the partition is not a congruence of the multiplicative structure.</li>
+<li>The type of the unipotent product is an interval of the complex pairing, not a statement about real light rays, since the material slice has no non-zero nilpotent.</li>
+<li>The two operator loci are loci of linear maps; no norm or rank here is a probability and no index is a charge.</li>
+</ul>
+<h3 id="what-the-article-does-not-claim-the-group-of-invertibles-the-cone-and-the-orders">What the Article Does Not Claim: The Group of Invertibles, the Cone and the Orders</h3>
+<ul>
+<li>The partition is algebraic, not temporal: no arrow, no dynamics, and the physical arrow requires a process and a law.</li>
+<li>The two readings of the cone are not unified by the algebra: it is a light cone only after the material sector is cut out and a state boundary only after the unit-weight slice is taken.</li>
+<li>The horizon reading — where a process loses information — supplies the common set, not the thermodynamics; the area law, temperature and second law belong elsewhere, and the cone is a horizon in the sense of a boundary at which the map stops being reversible, not a metric horizon with a temperature.</li>
+<li>No resource theory in the strict sense is constructed: the algebra supplies a preorder and a composition, not a complete set of monotones.</li>
+<li>Which product is the physical composition is open; a composition law is not a dynamics.</li>
+<li>The orders are arithmetic: no lattice spacing, no dynamics, no spectrum; the infinite unit family $e_t+kP$ is not a spacetime translation, since it is invertible in the complex order and is not an element of the material sector.</li>
+<li>The winding is a property of the group, not a quantisation of a physical charge; the algebra does not say that the phase is compact in nature.</li>
+<li>The retraction is a deformation, not a physical relaxation.</li>
+<li>The McKay classification exhibits no orbifold of the algebra and no action of the finite groups on the fields.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<h3 id="five-sentence-summary-the-partition-and-the-four-regimes">Five-Sentence Summary: The Partition and the Four Regimes</h3>
+<ol>
+<li>The two predicates $N\neq0$ and $B^{2}\neq0$ give four regimes, because the characteristic polynomial has $N$ as constant term and $-4B^{2}$ as discriminant, so its four degeneration patterns are mass in motion, the rest frame and exceptional point, the light ray, and the vacuum with its nilpotent ladder.</li>
+<li>Neither cone contains the other — $e_t+i\vec e_x$ is null with two modes, $e_t+\vec e_x+i\vec e_y$ invertible with none — and the gradients show functional independence except on $Q_t=0$ and the scalar line.</li>
+<li>The two walls meet exactly on the square-zero elements and are tangent there away from the origin, so no first-order measurement separates a change of mass from a change of splitting.</li>
+<li>Three invariants give two, four and six types, the two decompositions fail in opposite mixed regimes, and the sandwich is singular exactly on the norm cone while the derivation is nilpotent exactly on the discriminant cone.</li>
+<li>A product of two unipotents has $Q_t=1-s$ and $B^{2}=s(2-s)$, elliptic for $0&lt;s&lt;2$ and hyperbolic outside, and the norm-one group is generated by such products except at the full turn $-e_t$.</li>
+</ol>
+<h3 id="five-sentence-summary-the-two-indefinite-slices-dimensions-mass-and-purity">Five-Sentence Summary: The Two Indefinite Slices, Dimensions, Mass and Purity</h3>
+<ol>
+<li>The partition restricted to the material slice has four cells of real dimensions $4$, $3$, $1$ and $0$.</li>
+<li>The first predicate is invertibility; the second is the presence of a direction, which is momentum on matter and polarisation on states.</li>
+<li>The mass is the modulus of the norm on the timelike branch only, and the spacelike branch is in the same cell.</li>
+<li>The photon's momentum is the three-dimensional stratum $\Sigma_{01}$, whose apex is the zero momentum.</li>
+<li>On the state slice the same norm is half the linear entropy, so three of the cells are the interior, the boundary and the centre of the Bloch ball and the fourth lies outside the normalization.</li>
+</ol>
+<h3 id="five-sentence-summary-the-group-of-invertibles-the-cone-and-the-orders">Five-Sentence Summary: The Group of Invertibles, the Cone and the Orders</h3>
+<ol>
+<li>The algebra splits into the invertibles $\{\langle\tilde Q\rangle_{\natural}\neq0\}$ and the zero-divisor cone, with the origin the only element of neither class, and the split reads as reversible versus forgetful operations, as the boundary of the pure states on the informational sector, and as the divisibility preorder.</li>
+<li>The group is open, dense, connected, of real dimension eight, isomorphic to $GL_2(\mathbb{C})$, retracting onto $\mathrm{U}(2)$ so that it is homotopy equivalent to $S^{1}\times S^{3}$ with $\pi_1\cong\mathbb{Z}$, $\pi_2=0$, $\pi_3\cong\mathbb{Z}$, its norm-one slice modulo the central sign being $SO_{+}(1,3)$.</li>
+<li>The fundamental group is generated by a loop linking the cone, the central phase circle being twice that generator, and the parity-matched lattice of logarithm periods is a fibre of the exponential and not the fundamental group.</li>
+<li>The cone is contractible, smooth off its apex, and its link is an $S^{1}$-bundle over $S^{2}\times S^{2}$ homeomorphic to $S^{2}\times S^{3}$ with $\pi_1=0$ and $\pi_2\cong\mathbb{Z}$ — not $S^{5}$, hence the apex is a genuine singularity.</li>
+<li>The orders are the Lipschitz and Hurwitz lattices with groups of invertibles $Q_8$ and $2T$, the twenty-four Hurwitz units being the vertices of the $24$-cell whose $F_4$ symmetry group of order $1152$ is far larger than the units, and the complex order has an infinite group of invertibles because it contains a null direction.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<h3 id="one-sentence-version-the-partition-and-the-four-regimes">One-Sentence Version: The Partition and the Four Regimes</h3>
+<p>Two quadratic conditions, invertibility and distinct eigenvalues, cut the algebra into four kinematic regimes whose walls are tangent on the square-zero set, and the whole structure is the four degeneration patterns of one quadratic.</p>
+<h3 id="one-sentence-version-the-two-indefinite-slices-dimensions-mass-and-purity">One-Sentence Version: The Two Indefinite Slices, Dimensions, Mass and Purity</h3>
+<p>The four strata of the partition, restricted to an indefinite slice, are four cells of dimensions $4$, $3$, $1$ and $0$, read as mass and motion on matter and as mixedness and purity on states.</p>
+<h3 id="one-sentence-version-the-group-of-invertibles-the-cone-and-the-orders">One-Sentence Version: The Group of Invertibles, the Cone and the Orders</h3>
+<p>Invertibility is reversibility, the zero-divisor cone is the wall where a map forgets a direction and its contractible body carries only a nontrivial link, and the orders are the finite arithmetic skeletons of the real sector.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<h3 id="what-this-simplification-omits-the-partition-and-the-four-regimes">What This Simplification Omits: The Partition and the Four Regimes</h3>
+<ul>
+<li>The four-regime table's dimension column and proofs, the readings I.10.a to I.10.l, the Summary of Notation and Further Reading, and the four-regime section's prose per regime (only the distinguishing sentences are kept).</li>
+</ul>
+<p>Kept: the four regime definitions with cone notation; the four-regime table with spectra and names; both independence witnesses with their spectra and minimal polynomial; both gradients with the rank statement; the square-zero identification with the $\tilde Q^{2}$ identity and the two-direction argument; the tangency and its first-order reading; the chain table with the three forgetting statements and the two splits; the two-decomposition table with the opposite-failure reading; the three operators with their loci and ranks; the unipotent product with $s$, the interval, the endpoint defect, the sign warning, both worked cases, and the image theorem with the $s=2$ exception; the material-slice readings with the emptiness of the non-scalar part and the nilpotent ladder; and the two idempotent and nilpotent strata of the zero-divisor cone with the null-field reading.</p>
+<h3 id="what-this-simplification-omits-the-two-indefinite-slices-dimensions-mass-and-purity">What This Simplification Omits: The Two Indefinite Slices, Dimensions, Mass and Purity</h3>
+<ul>
+<li>The proofs of the four intersections; the dimension argument in full; the thermal path through the three cells; the twelve interpretations with their boundaries; the photon's spin and helicity, which are outside the stratum; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbols; the two invariants and their identity; the mechanism of the dimension drop; the four strata with their spectra; the mass-branch correction; the state slice and $S_{\mathrm{lin}}=2N$; the exchange by $i$; the separation of null momentum from null field; the zero-divisor cone, the light cone on the material slice and the horizon reading.</p>
+<h3 id="what-this-simplification-omits-the-group-of-invertibles-the-cone-and-the-orders">What This Simplification Omits: The Group of Invertibles, the Cone and the Orders</h3>
+<ul>
+<li>The three pairings' domains table and its witnesses, the section on which composition is physical, the readings' boundaries in full, the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the criterion, the inverse formula and the three-class table; the reversible-operation, zero-divisor and apex readings with the temporal caveat; the Bloch-ball reading and the sector warning; the divisibility characterisation with the apex's position; the monoid, the order-sensitivity and the open question of composition; the openness, density, connectedness, dimension, the determinant sequence, the centre and the squaring map; the retraction, the homotopy equivalence, all four homotopy statements, the universal cover, the non-discrete kernel with the parity-matched lattice and the frame identification; the two loops, the determinant-$A^{2}$ double winding, the universal cover picture, the $\pi_3$ generator and the log-fibre distinction; the cone's contractibility, the link's bundle, its nontriviality, its homeomorphism type, its two homotopy groups, the not-$S^{5}$ conclusion and the spinor parametrisation with its material collapse; the apex discussion; both orders with $\omega$, the index, the maximality, $Q_8$ and $2T$, the unit-group index three, the finite subgroup list with orders $24,48,120$, the $24$-cell with $1152$ and $384$, the twelve rotations, $A_4$, McKay, the no-phase remark, the Clifford index-two correction, and the infinite complex-order family.</p>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<h3 id="situation-in-case-of-a-particular-spatial-direction-the-partition-and-the-four-regimes">Situation in Case of a Particular Spatial Direction: The Partition and the Four Regimes</h3>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the partition's two invariants, and the projection read is the regime.</p>
+<h4 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h4>
+<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
+<h4 id="the-peirce-basis">The Peirce Basis</h4>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction_simplified.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
+<h3 id="situation-in-case-of-a-particular-spatial-direction-the-two-indefinite-slices-dimensions-mass-and-purity">Situation in Case of a Particular Spatial Direction: The Two Indefinite Slices, Dimensions, Mass and Purity</h3>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the direction of a null momentum, and the projection read is the stratum. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the momentum is the ray $\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$ up to the energy, and the stratum is the same for both signs of the ray, because a ray and its opposite are two lines in one stratum. The identity is derived in <a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">the particular null direction</a>.</p>
+<h4 id="the-oriented-orthonormal-basis_1">The Oriented Orthonormal Basis</h4>
+<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
+<h4 id="the-peirce-basis_1">The Peirce Basis</h4>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction_simplified.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
+<h3 id="situation-in-case-of-a-particular-spatial-direction-the-group-of-invertibles-the-cone-and-the-orders">Situation in Case of a Particular Spatial Direction: The Group of Invertibles, the Cone and the Orders</h3>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the cone's own generator, which is null, and the projection read is the order. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the generator is the ray $\tilde{\mathcal L}_{\Phi,\mp}$ up to scale, and the order is the arithmetic that contains it: the complex order contains such a null element and its group of invertibles is infinite, while a real order contains no null direction and its group is finite. The identity is derived in <a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">the particular null direction</a>.</p>
+<h4 id="the-oriented-orthonormal-basis_2">The Oriented Orthonormal Basis</h4>
+<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
+<h4 id="the-peirce-basis_2">The Peirce Basis</h4>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the basis of the two projectors and the two nilpotents, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction_simplified.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classification of the Structures of the Biquaternion Algebra (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The complex biquaternion algebra has exactly two real forms: the compact quaternion division algebra and the split matrix algebra. The real algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="classification-of-the-structures-of-the-biquaternion-algebra-simplified"><strong>Classification of the Structures of the Biquaternion Algebra (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/classification-of-the-structures-of-the-biquaternion-algebra.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The complex biquaternion algebra $\mathbb B=M_2(\mathbb C)$ has exactly two real forms: the compact quaternion division algebra $\mathbb H$ and the split matrix algebra $M_2(\mathbb R)$. The real algebra has exactly one complex structure up to isomorphism, and its complexification is two copies $M_2(\mathbb C)\oplus M_2(\mathbb C)$, cut by two central idempotents. Each real form is simple; the complexification is not.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-real-forms-as-two-real-readings">1. Real forms as two real readings</h3>
+<p>A real structure is a conjugate-linear multiplicative involution. Coefficient conjugation fixes the quaternion subspace, the compact form $\mathbb H$; the twisted conjugation fixes the split form $M_2(\mathbb R)$. The two fixed sets are two real slices of the same complex multiplication, not two different algebras.</p>
+<h3 id="2-the-complexification-and-the-doubled-factors">2. The complexification and the doubled factors</h3>
+<p>$\mathbb B_{\mathbb R}\otimes_{\mathbb R}\mathbb C\cong\mathbb B\oplus\mathbb B\cong M_2(\mathbb C)\oplus M_2(\mathbb C)$. Two central idempotents give a Peirce decomposition into two commuting simple ideals with no off-diagonal pieces. The associative, Lie and Jordan subalgebra lattices of each factor are classified; the compact form carries compact groups and the split form non-compact ones, with the Killing forms recording the difference.</p>
+<h3 id="3-the-physical-reading-and-its-boundary">3. The physical reading and its boundary</h3>
+<p>The choice of real form is a choice of real coordinates or slice, and the compact/split distinction appears as compact rotations/unitary directions against non-compact boosts/real transformations. Complexification is the doubled description with two simple factors read as two complex-conjugate or chiral sectors. The classification supplies no dynamics, signature, gauge group or particle content; those require separate physical choices.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Structure means a ground-field involution or scalar action, not a form of the product.</li>
+<li>There are two real forms and one complex structure; the complexification is two copies, not a new simple algebra.</li>
+<li>The compact/split, chiral and doubled names are readings of the algebraic forms and carry their stated boundaries.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

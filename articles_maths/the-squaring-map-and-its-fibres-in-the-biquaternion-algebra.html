@@ -200,17 +200,17 @@ $$</p>
 x_\pm=\frac{Q_t\pm\sqrt N}{2}.
 $$</p>
 <p>When $N=0$ the double solution is $x=Q_t/2$.</p>
-<p><strong>Admissibility and roots.</strong> A solution $x$ contributes a root only when $x\neq0$. Each admissible $x$ has two square roots $\mathsf Z_t=\pm\sqrt x$, and each fixes $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$; the two choices give the opposite pair</p>
+<p><strong>Admissibility and roots (for $\vec Q\neq0$).</strong> A solution $x$ contributes a root only when $x\neq0$. Each admissible $x$ has two square roots $\mathsf Z_t=\pm\sqrt x$, and each fixes $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$; the two choices give the opposite pair</p>
 <p>$$
 \pm\left(\sqrt x\,e_t+\frac{\vec Q}{2\sqrt x}\right).
 $$</p>
 <p>Thus the fibre of a non-scalar radicand is finite, and its cardinality is twice the number of distinct non-zero solutions of $r_{\tilde Q}$.</p>
 <h2 id="the-four-non-scalar-fibres">The Four Non-Scalar Fibres</h2>
-<p><strong>Theorem (the non-scalar fibre table).</strong> Let $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$. An admissible $x$ is a non-zero solution of $r_{\tilde Q}(x)=0$, with $x=\mathsf Z_t^2$; each admissible $x$ contributes the opposite pair $\pm\left(\sqrt x\,e_t+\frac{\vec Q}{2\sqrt x}\right)$. The fibre $S^{-1}(\tilde Q)$ is:</p>
+<p><strong>Theorem (the fibre table).</strong> Let $\tilde Q=Q_te_t+\vec Q$. When $\vec Q\neq0$, an admissible $x$ is a non-zero solution of $r_{\tilde Q}(x)=0$, with $x=\mathsf Z_t^2$; each admissible $x$ contributes the opposite pair $\pm\left(\sqrt x\,e_t+\frac{\vec Q}{2\sqrt x}\right)$. On the scalar line $\vec Q=0$, the solution $x=0$ is retained and is admissible in this wider sense: it contributes the pure family $B^2(\vec{\mathsf Z})=-Q_t$, or the cone $\Sigma_{00}$ at $\tilde Q=0$. The fibre $S^{-1}(\tilde Q)$ over the four strata is:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Stratum of $\tilde Q$</th>
+<th>Stratum</th>
 <th>Admissible $x$</th>
 <th>Square roots $\tilde{Ζ}$</th>
 <th>Size</th>
@@ -226,10 +226,10 @@ $$</p>
 <td>apotent</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
-<td>$x=Q_t$</td>
-<td>$\pm\left(\sqrt{Q_t}\,e_t+\frac{\vec Q}{2\sqrt{Q_t}}\right)$</td>
-<td>$2$</td>
+<td>$\Sigma_{10}$</td>
+<td>$x=Q_t$ for $\vec Q\neq0$; $x=q$ (scalar pair) and $x=0$ (pure family) for $\tilde Q=qe_t$ ($q\neq0$)</td>
+<td>$\pm\left(\sqrt{Q_t}\,e_t+\frac{\vec Q}{2\sqrt{Q_t}}\right)$ for $\vec Q\neq0$; $\pm\sqrt q\,e_t$ (from $x=q$, in $\Sigma_{10}$) and $\{\vec{\mathsf Z}:B^2(\vec{\mathsf Z})=-q\}$ (from $x=0$, in $\Sigma_{11}$) for $\tilde Q=qe_t$</td>
+<td>$2$ for $\vec Q\neq0$; infinite for $\tilde Q=qe_t$</td>
 <td>scaled unipotent</td>
 </tr>
 <tr>
@@ -240,21 +240,32 @@ $$</p>
 <td>scaled idempotent</td>
 </tr>
 <tr>
-<td>$\Sigma_{00}\setminus\{0\}$</td>
-<td>none ($x=0$ is excluded)</td>
-<td>$\varnothing$</td>
-<td>$0$</td>
+<td>$\Sigma_{00}$</td>
+<td>none for $\tilde Q\neq0$ ($x=0$ is inadmissible); the reduction does not apply at $\tilde Q=0$</td>
+<td>$\varnothing$ for $\tilde Q\neq0$; $\Sigma_{00}$ for $\tilde Q=0$</td>
+<td>$0$ for $\tilde Q\neq0$; infinite for $\tilde Q=0$</td>
 <td>nilpotent</td>
 </tr>
 </tbody>
 </table></div>
+<p><em>Scope.</em> The division by $\mathsf Z_t$ used to pass from $B^2(\vec{\mathsf Z})=x-Q_t$ to the root quadratic requires $\vec Q\neq0$, which forces $\mathsf Z_t\neq0$; the exceptional scalar line $\vec Q=0$ and the zero nilpotent $\tilde Q=0$ are recorded in the fibre columns and proved in §<em>The Scalar Line</em> and in the proposition on the zero nilpotent below. The potency column is the four-sector correspondence of <em>The Potencies of the Four Strata</em>.</p>
 <p><em>Proof.</em> The discriminant $16N$ controls whether the two solutions coincide, and the constant term $-B^2$ controls whether $x=0$ is a solution. Since $\vec Q\neq0$ forces $\mathsf Z_t\neq0$, the solution $x=0$ never contributes a root.</p>
 <ul>
 <li>If $N\neq0$ and $B^2\neq0$, the two solutions are distinct, and their product $-B^2/4$ is non-zero, so both are admissible: four roots.</li>
 <li>If $N\neq0$ and $B^2=0$, the solutions are $x=0$ and $x=Q_t$; the first is excluded, and $Q_t^2=N\neq0$, so the second is admissible: two roots.</li>
 <li>If $N=0$ and $B^2\neq0$, the double solution is $x=Q_t/2$; from $Q_t^2=-B^2\neq0$ it is non-zero: two roots.</li>
-<li>If $N=0$ and $B^2=0$, then $Q_t^2=N-B^2=0$ and the quadratic is $4x^2=0$; its only solution is $x=0$, so there is no root. ∎</li>
+<li>If $N=0$ and $B^2=0$, then $Q_t^2=N-B^2=0$ and, since the theorem assumes $\vec Q\neq0$, the radicand $\tilde Q=\vec Q$ is a non-zero nilpotent; the quadratic is $4x^2=0$, whose only solution is $x=0$, and this is inadmissible because $\vec Q\neq0$ forces $\mathsf Z_t\neq0$. Hence there is no root. ∎</li>
 </ul>
+<p><strong>Proposition (the zero nilpotent).</strong> The element $0$ lies in $\Sigma_{00}$ and is a nilpotent; its fibre is the entire square-zero cone,
+$$
+S^{-1}(0)=\Sigma_{00}.
+$$
+<em>Proof.</em> Write $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$. The square formula gives
+$$
+\tilde{Ζ}^2=\bigl(\mathsf Z_t^2-B^2(\vec{\mathsf Z})\bigr)e_t+2\mathsf Z_t\vec{\mathsf Z}.
+$$
+Thus $\tilde{Ζ}^2=0$ if and only if $2\mathsf Z_t\vec{\mathsf Z}=0$ and $\mathsf Z_t^2=B^2(\vec{\mathsf Z})$. If $\mathsf Z_t\neq0$, the vector equation forces $\vec{\mathsf Z}=0$, hence $B^2(\vec{\mathsf Z})=0$ and $\mathsf Z_t^2=0$, a contradiction. Therefore $\mathsf Z_t=0$, and the scalar equation reduces to $B^2(\vec{\mathsf Z})=0$. Hence $\tilde{Ζ}=\vec{\mathsf Z}\in\Sigma_{00}$. Conversely, if $\tilde{Ζ}\in\Sigma_{00}$, then $N(\tilde{Ζ})=0$ and $B^2(\tilde{Ζ})=0$, so $\mathsf Z_t^2=N-B^2=0$ and the square formula gives $\tilde{Ζ}^2=0$. So the fibre is $\Sigma_{00}$, infinite: it contains the origin and every non-zero nilpotent. ∎</p>
+<p><strong>Remark (two behaviours inside $\Sigma_{00}$).</strong> The potency class is the same — nilpotent — but the fibre is not: the zero nilpotent has the infinite fibre $\Sigma_{00}$, whereas every non-zero nilpotent has the empty fibre (by the theorem above). The root-quadratic reduction is defined only for $\vec Q\neq0$, so its entry "none for $\tilde Q\neq0$ ($x=0$ is inadmissible)" applies to the non-zero nilpotents and not to $0$.</p>
 <p><strong>Witnesses.</strong> The four rows are realised by $e_t+\vec e_x\in\Sigma_{11}$, $e_t+\vec e_x+i\vec e_y\in\Sigma_{10}\cap\{\vec Q\neq0\}$, $e_t+i\vec e_x\in\Sigma_{01}$, and $\vec e_x+i\vec e_y\in\Sigma_{00}\setminus\{0\}$.</p>
 <p><strong>Proposition (the root stays in the stratum).</strong> For a non-scalar $\tilde Q$ and a root $\tilde{Ζ}$,</p>
 <p>$$
@@ -324,16 +335,43 @@ $$</p>
 \tilde{Ζ}=\pm\frac{1}{\sqrt2}\bigl(e_t+i\vec e_x\bigr).
 $$</p>
 <h3 id="the-fibre-over-the-non-regular-non-radial-stratum-empty-fibre">The Fibre over the Non-Regular Non-Radial Stratum: Empty Fibre</h3>
-<p>Let $\tilde Q\in\Sigma_{00}\setminus\{0\}$, so $N=0$, $B^2=0$ and $\vec Q\neq0$. Then $Q_t^2=N-B^2=0$, so $Q_t=0$ and $\tilde Q=\vec Q$ is a non-zero nilpotent. The quadratic is</p>
-<p>$$
-r_{\tilde Q}(x)=4x^2,
-$$</p>
-<p>whose only solution is $x=0$. That solution is inadmissible because $\vec Q\neq0$ forces $\mathsf Z_t\neq0$. Hence the fibre is empty.</p>
+<p>The stratum $\Sigma_{00}$ contains the zero nilpotent $0$ and the non-zero nilpotents. The zero nilpotent is exceptional: its fibre is the whole cone $\Sigma_{00}$, by the proposition of §<em>The Four Non-Scalar Fibres</em>. Every non-zero nilpotent has empty fibre, as follows.</p>
+<p>Let $\tilde Q\in\Sigma_{00}\setminus\{0\}$. Then $N=0$ and $B^2=0$, so $Q_t^2=N-B^2=0$ and hence $Q_t=0$; therefore $\tilde Q=\vec Q$ with $\vec Q\neq0$.</p>
+<p><strong>Theorem (the non-zero nilpotents have no square root).</strong> For every $\tilde Q\in\Sigma_{00}\setminus\{0\}$, the fibre $S^{-1}(\tilde Q)$ is empty.</p>
+<p><em>Proof.</em> Suppose $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ satisfies $\tilde{Ζ}^2=\tilde Q$. The square formula gives the scalar and vector equations
+$$
+2\mathsf Z_t\vec{\mathsf Z}=\vec Q,\qquad
+\mathsf Z_t^2-B^2(\vec{\mathsf Z})=Q_t=0.
+$$
+Since $\vec Q\neq0$, the vector equation forces $\mathsf Z_t\neq0$. Applying $B^2$ to $\vec Q=2\mathsf Z_t\vec{\mathsf Z}$ gives
+$$
+B^2(\vec Q)=4\mathsf Z_t^2\,B^2(\vec{\mathsf Z}),
+$$
+because $B^2$ is a quadratic form. But $B^2(\vec Q)=0$ since $\tilde Q\in\Sigma_{00}$, and $\mathsf Z_t\neq0$, so $B^2(\vec{\mathsf Z})=0$. The scalar equation then reads $\mathsf Z_t^2=0$, hence $\mathsf Z_t=0$, a contradiction. Therefore no such $\tilde{Ζ}$ exists. ∎</p>
+<p><strong>The root-quadratic reading.</strong> For a non-scalar radicand the reduction gives $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2=4x^2=0$ in $x=\mathsf Z_t^2$, with unique solution $x=0$. That solution is inadmissible: $x=0$ means $\mathsf Z_t=0$, while $2\mathsf Z_t\vec{\mathsf Z}=\vec Q\neq0$ requires $\mathsf Z_t\neq0$. This is the entry for $\Sigma_{00}$ in the table of §<em>The Four Non-Scalar Fibres</em>, and its size is $0$.</p>
 <p><strong>Alternative obstruction.</strong> Suppose $\tilde Q=\tilde{Ζ}^2$ with $\tilde Q^2=0$. Then $\tilde{Ζ}^4=0$. Under $\mathbb{B}\cong M_2(\mathbb{C})$, a $2\times2$ matrix with fourth power zero is nilpotent, and a nilpotent $2\times2$ matrix has square zero. Thus $\tilde{Ζ}^2=0$, so $\tilde Q=0$, a contradiction.</p>
-<p><strong>Example.</strong> Take $\tilde Q=\vec e_x+i\vec e_y$. Then $Q_t=0$, $B^2=1+i^2=0$, $N=0$ and $\tilde Q\neq0$. The element is a non-zero nilpotent and has no square root. The origin is exceptional: its fibre is the whole square-zero cone $\Sigma_{00}$, as <em>The Square Roots of a Complex Scalar in the Biquaternion Algebra</em>, §<em>The Case $q=0$: Roots of Zero</em>, proves.</p>
+<p><strong>Example.</strong> Take $\tilde Q=\vec e_x+i\vec e_y$. Then $Q_t=0$, $B^2=1+i^2=0$, $N=0$ and $\tilde Q\neq0$. The element is a non-zero nilpotent and has no square root. The zero nilpotent is the exception: its fibre is the whole square-zero cone $\Sigma_{00}$, by the proposition above, as <em>The Square Roots of a Complex Scalar in the Biquaternion Algebra</em>, §<em>The Case $q=0$: Roots of Zero</em>, also proves.</p>
 <h2 id="the-scalar-line">The Scalar Line</h2>
-<p>The reduction divides by $\vec Q$ and fails at $\vec Q=0$. Let $\tilde Q=qe_t$.</p>
-<p>If $q\neq0$, the vector equation $2\mathsf Z_t\vec{\mathsf Z}=0$ gives $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$. The scalar case gives $\mathsf Z_t^2=q$, hence the two scalar roots $\pm\sqrt q\,e_t$, lying in $\Sigma_{10}\cap\{\vec Q=0\}$. The pure case gives $\tilde{Ζ}=\vec{\mathsf Z}$ with $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, a four-real-parameter family lying in $\Sigma_{11}$, since $N(\tilde{Ζ})=B^2(\tilde{Ζ})=-q\neq0$. So the fibre is positive-dimensional and mixes the strata. The root quadratic $r_{\tilde Q}(x)=4x(x-q)$ has the single admissible solution $x=q$, which sees the scalar pair and misses the pure family.</p>
+<p>The reduction assumes $\vec Q\neq0$ (so that $\mathsf Z_t\neq0$) and fails at $\vec Q=0$. Let $\tilde Q=qe_t$.</p>
+<p>If $q\neq0$, then $Q_t=q$, $\vec Q=0$, $B^2(qe_t)=0$ and $N(qe_t)=q^2\neq0$, so $qe_t\in\Sigma_{10}$. The vector equation $2\mathsf Z_t\vec{\mathsf Z}=0$ gives $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$. The scalar case gives $\mathsf Z_t^2=q$, hence the two scalar roots $\pm\sqrt q\,e_t$, lying in $\Sigma_{10}\cap\{\vec Q=0\}$. For a scalar root $\pm\sqrt q\,e_t$, $Q_t=\pm\sqrt q\neq0$, $B^2=0$ and $N=q\neq0$, so it lies in $\Sigma_{10}$. The pure case gives $\tilde{Ζ}=\vec{\mathsf Z}$ with $B^2(\vec{\mathsf Z})=(\vec{\mathsf Z},\vec{\mathsf Z})=-q$; here $Q_t=0$, $B^2(\tilde{Ζ})=-q\neq0$ and $N(\tilde{Ζ})=Q_t^2+B^2=-q\neq0$, so $\tilde{Ζ}\in\Sigma_{11}$. It is a four-real-parameter family; the proposition below proves it is infinite. So the fibre is positive-dimensional and mixes the strata. The root quadratic $r_{\tilde Q}(x)=4x(x-q)$ has the two solutions $x=q$ and $x=0$: the value $x=q$ gives the scalar pair, while $x=0$ corresponds to $\mathsf Z_t=0$ and the scalar equation $B^2(\vec{\mathsf Z})=-q$, namely the pure family. The division $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$ fails at $x=0$, which is why the pure family is not obtained from the pair formula.</p>
+<p><strong>Proposition (the pure family over $qe_t$ is infinite).</strong> Let $q\neq0$ and let
+$$
+P_q=\{\vec{\mathsf Z}\in\mathbb{C}^3:\ B^2(\vec{\mathsf Z})=-q\}.
+$$
+Then $P_q$ is a non-empty complex surface of complex dimension $2$, real dimension $4$, and is infinite.</p>
+<p><em>Proof.</em> Choose $c\in\mathbb{C}$ with $c^2=-q$; then $c\neq0$ because $q\neq0$, and $\vec{\mathsf Z}=c\,\vec e_x$ satisfies
+$$
+B^2(c\vec e_x)=c^2=-q,
+$$
+so $P_q\neq\varnothing$. The defining equation $B^2(\vec{\mathsf Z})=z_x^2+z_y^2+z_z^2=-q$ is one polynomial equation in three complex variables, and its gradient $2(z_x,z_y,z_z)$ vanishes only at $0$, which is not in $P_q$ since $q\neq0$. Hence $P_q$ is a smooth complex hypersurface, of complex dimension $2$ and real dimension $4$; in particular it is infinite. Explicitly, for every $s\in(0,1)$,
+$$
+\vec{\mathsf Z}(s)=c\left(\frac{1-s^2}{1+s^2}\,\vec e_x+\frac{2s}{1+s^2}\,\vec e_y\right)
+$$
+lies in $P_q$, because
+$$
+\frac{(1-s^2)^2+4s^2}{(1+s^2)^2}=1.
+$$
+The second coordinate is $c\,\frac{2s}{1+s^2}$, which is injective on $s\in(0,1)$ since $\frac{d}{ds}\frac{2s}{1+s^2}=\frac{2(1-s^2)}{(1+s^2)^2}&gt;0$ there; hence this already produces infinitely many distinct pure roots. ∎</p>
 <p>If $q=0$, the equation is $\tilde{Ζ}^2=0$ and the fibre is the whole square-zero cone $\Sigma_{00}$, the origin together with the non-zero nilpotents. The scalar line is not a fifth stratum: its non-zero part is $\Sigma_{10}\cap\{\vec Q=0\}$, and $0$ is a point of $\Sigma_{00}$.</p>
 <h2 id="potency-and-the-two-quadratics">Potency and the Two Quadratics</h2>
 <p>For the same radicand $\tilde Q$ the characteristic quadratic and the root quadratic are</p>

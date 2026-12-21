@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Squaring Map and Its Fibres in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This entry reads the mathematics of The Squaring Map and Its Fibres in the Biquaternion Algebra and The Square Roots of a Complex Scalar in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-squaring-map-and-its-fibres-in-the-biquaternion-algebra"><strong>The Squaring Map and Its Fibres in the Biquaternion Algebra</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This entry reads the mathematics of <em>The Squaring Map and Its Fibres in the Biquaternion Algebra</em> and <em>The Square Roots of a Complex Scalar in the Biquaternion Algebra</em>. The squaring map is the first nonlinear operation of the algebra. Its coordinate formula determines the image, the square-root equation, the four non-scalar fibres and the exceptional scalar line.</p>
+<p>The physics reading is the composition of one operation with itself. <strong>Squaring is doing the same thing twice; a square root is a half-step.</strong> The four strata of regularity and radiality classify the fibres, and the scalar line is exceptional because the reduction divides by the vector part.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the squaring map $S(\tilde Q)=\tilde Q^{2}$, the square formula, its image, the central, vanishing and fixed-square equations, the root quadratic $4x^{2}-4Q_tx-B^{2}=0$ with discriminant $16N$, the four non-scalar fibres, the scalar-line exception and potency</td>
+<td><a href="../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the roots of a complex scalar $qe_t$, the scalar roots, the four-real-parameter pure family, the cases $q=+1$, $q=-1$ and $q=0$, and the bijection with the roots of $+1$</td>
+<td><a href="../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-results-in-brief">The Results in Brief</h2>
+<ul>
+<li>For $\tilde Q=Q_te_t+\vec Q$, the square is $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ with $B^{2}=\vec Q\cdot\vec Q$.</li>
+<li>The image of the squaring map and the square-root equation reduce to the root quadratic $4x^{2}-4Q_tx-B^{2}=0$; its discriminant is $16N(\tilde Q)$. The characteristic quadratic has constant term $N$ and discriminant $-4B^{2}$: the two invariants exchange roles.</li>
+<li>Over the non-scalar radicands, the fibre has four roots on the regular radial stratum, two roots on the regular non-radial stratum, two roots on the non-regular radial stratum, and is empty over the non-zero nilpotent stratum. The root and its square lie in the potency classes matched by the two quadratics.</li>
+<li>The scalar line is exceptional: for $qe_t$ every root is either scalar or pure. For $q\neq0$ the scalar roots are $\pm\sqrt q$ and there is a four-real-parameter pure family with $\vec{\mathsf Z}\cdot\vec{\mathsf Z}=-q$; for $q=0$ the fibre is the square-zero cone.</li>
+<li>The three special scalar values are the roots of one, of minus one and of zero. The roots of one are the trivial $\pm e_t$ and the pure family $\vec{\mathsf Z}^{\,2}=-1$; the roots of minus one are the pure family $\vec{\mathsf Z}^{\,2}=1$ and their scalar-line bijection with the roots of $+1$; the roots of zero are the nilpotent cone.</li>
+</ul>
+<h2 id="the-squaring-map-and-its-fibres">The Squaring Map and Its Fibres</h2>
+<p>The coordinate formula reads scalar and vector parts separately:</p>
+<p>$$
+\tilde Q^{2}=\bigl(Q_t^{2}-B^{2}\bigr)e_t+2Q_t\vec Q .
+$$</p>
+<p>For a non-scalar radicand the equation $\tilde{\mathsf Z}^{2}=\tilde Q$ reduces to a quadratic in the scalar square $x=\mathsf Z_t^{2}$, whose roots determine the four, two or zero square roots. The scalar line is not covered by the reduction because it divides by $\vec Q$; it is solved separately and is the only place where the fibre is positive-dimensional over a complex scalar.</p>
+<p>The physical statement of the fibre classification is that the number of half-steps is fixed by the two invariants. <strong>The regular radial stratum has four square roots; the walls have two or none.</strong> The two quadratics exchange constant term and discriminant, so the potency of the square and the potency of the root are read from the same pair $(N,B^{2})$.</p>
+<h2 id="physical-interpretations">Physical Interpretations</h2>
+<h3 id="s1-squaring-is-composition-of-two-identical-operations">S.1 — Squaring is composition of two identical operations</h3>
+<p>A biquaternion is read as a linear operation on a four-dimensional carrier. <strong>The square is the composition of the operation with itself: two equal boosts, two equal rotations, two equal four-vector displacements composed by the product.</strong> A square root is a half-step that produces the operation in two repeated applications.</p>
+<p>The boundary: the algebra supplies the composition law and the number of roots. It does not assert that every physical process is repeated twice, does not select a branch of the square root, and does not identify the square with a time evolution.</p>
+<h3 id="s2-roots-of-one-and-involutions">S.2 — Roots of one and involutions</h3>
+<p>The roots of $+1$ are the elements whose square is the unit: the two trivial roots $\pm e_t$ and the pure family $\vec{\mathsf Z}^{\,2}=-1$, which are the complex structures and half-turns of the carrier. <strong>In physical language they are the involutions: a transformation that is its own inverse after two applications.</strong> The roots of minus one are the square roots of the central complex structure.</p>
+<p>The boundary: the family is an algebraic set of axes; the reading does not identify a particular root with a spatial direction or with a parity operation until a frame is chosen. The bijection with the roots of one is an algebraic statement, not a physical degeneracy.</p>
+<h3 id="s3-roots-of-zero-and-the-null-field">S.3 — Roots of zero and the null field</h3>
+<p>The roots of zero are the square-zero elements, the nilpotent cone. <strong>Squaring to zero is the algebraic condition of a nilpotent operation: a nonzero direction whose second application vanishes.</strong> On the material sector it is the null-field direction and on the informational sector it is the zero mode; on the zero-divisor cone it is one of the two strata of the cone.</p>
+<p>The boundary: square-zero is not the same as the whole zero-divisor cone. The cone also contains the non-trivial idempotents, whose square is non-zero; the fibre over zero sees only the nilpotent stratum.</p>
+<h3 id="s4-four-roots-as-four-half-steps">S.4 — Four roots as four half-steps</h3>
+<p>On the regular radial open stratum a square root has four choices: the two signs of the scalar part and the two signs of the direction. <strong>The four half-steps are the two orientations of the frame times the two signs of the time/phase part.</strong> On the walls the choices collapse: two roots remain on the regular non-radial and non-regular radial strata, and the nilpotent radicands have no root.</p>
+<p>The boundary: the count is a property of the complex algebra. On a real material slice some roots are not real; the entry does not claim that all four roots are available as real four-vectors or real transformations.</p>
+<h2 id="the-limits">The Limits</h2>
+<ul>
+<li>The squaring map is algebraic composition, not a dynamical evolution; no time parameter enters the fibre count.</li>
+<li>The scalar line is exceptional: the non-scalar reduction does not apply to $qe_t$, and the scalar fibre is positive-dimensional for $q\neq0$.</li>
+<li>The fibre over the nilpotent stratum is empty; the fibre over zero is the whole square-zero cone, not the whole zero-divisor cone.</li>
+<li>The reading does not identify roots with particles, spins or field modes; it only names the algebraic square and half-step.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radial Elements in the Biquaternion Algebra (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Radiality is the spectral condition, equivalently. It is independent of the norm condition. On the material slice, so Radial means non-zero spatial…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radial-elements-in-the-biquaternion-algebra-simplified"><strong>Radial Elements in the Biquaternion Algebra (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/radial-elements-in-the-biquaternion-algebra.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Radiality is the spectral condition $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}\neq0$, equivalently $\vec Q^{2}\neq0$. It is independent of the norm condition $N\neq0$. On the material slice $B^{2}=|\vec p|^{2}$, so Radial means non-zero spatial momentum and Non-Radial means the rest frame; on the state slice $B^{2}=-|\vec s|^{2}$, so Radial means a non-zero Bloch vector. Radiality is the existence of distinct eigenvalues $Q_t\pm iB$, not reversibility and not mass.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-discriminant-of-the-vector-part">1. The discriminant of the vector part</h3>
+<p>For $\tilde Q=Q_te_t+\vec Q$,</p>
+<p>$$
+B^{2}=\vec Q\cdot\vec Q=Q_x^{2}+Q_y^{2}+Q_z^{2},\qquad \vec Q^{2}=-B^{2}e_t .
+$$</p>
+<p>The scalar part does not enter: adding $be_t$ changes neither $B^{2}$ nor radiality. The characteristic quadratic has discriminant $-4B^{2}$ and eigenvalues $Q_t\pm iB$. Radial elements are those with $B^{2}\neq0$; the Non-Radial set is the discriminant cone $\mathcal S=\{B^{2}=0\}$, which contains the scalar line and the non-scalar isotropic cone.</p>
+<h3 id="2-normal-form-and-the-two-modes">2. Normal form and the two modes</h3>
+<p>Every Radial element is $Q_te_t+B\vec\zeta$ with $\vec\zeta^{\,2}=e_t$. The two modes are the two eigenvalues; Radial means they are distinct, so the spectral idempotents and an eigenbasis exist, while Non-Radial means they have coalesced. The condition is blind to $N$: a massive rest frame is regular and non-radial, and a light ray is non-regular and radial.</p>
+<h3 id="3-physical-readings">3. Physical readings</h3>
+<p>On the material anti-Hermitian slice $\tilde P_\Phi=iEe_t+\vec p$, $B^{2}=|\vec p|^{2}$. On the Hermitian state slice $\tilde H_\Psi=s_0e_t+i\vec s$, $B^{2}=-|\vec s|^{2}$. The readings are exact on those real slices only; over complex coefficients $B^{2}$ is complex, and the real momentum magnitude or Bloch length is a slice limit, not an algebra-wide object.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Radiality is not mass and not invertibility.</li>
+<li>The complex discriminant cone is larger than the real rest set.</li>
+<li>No dynamics, metric signature or time direction enters the predicate.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

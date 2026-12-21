@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regular Elements in the Biquaternion Algebra (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Regularity is the condition, where is the quaternionic norm. It is equivalent to invertibility, to the vanishing of both annihilators, and to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="regular-elements-in-the-biquaternion-algebra-simplified"><strong>Regular Elements in the Biquaternion Algebra (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/regular-elements-in-the-biquaternion-algebra.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Regularity is the condition $N(\tilde Q)\neq0$, where $N=Q_t^{2}+B^{2}$ is the quaternionic norm. It is equivalent to invertibility, to the vanishing of both annihilators, and to the bijectivity of both one-sided multiplications. On the material slice $N=-E^{2}+|\vec p|^{2}$ is minus the mass squared; on the state slice $N$ is the determinant, whose vanishing is the pure-state boundary. Regularity is independent of Radiality.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-norm-and-the-inverse">1. The norm and the inverse</h3>
+<p>The conjugate identity is $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$, and $N$ is multiplicative. If $N\neq0$, then $\tilde Q^{-1}=\tilde Q^{\natural}/N$ is a two-sided inverse and $\tilde Q$ generates no annihilator. If $N=0$ and $\tilde Q\neq0$, then $\tilde Q^{\natural}$ is a non-zero right annihilator, so $\tilde Q$ is a zero divisor and is not invertible.</p>
+<h3 id="2-the-non-regular-wall">2. The non-regular wall</h3>
+<p>The Non-Regular set is $\{N=0\}=\{0\}\uplus\mathcal Z$: the origin plus the zero-divisor cone. The cone has real codimension two; its pure family has $Q_t=0$, and its non-pure family is the complex multiples of non-trivial idempotents. For a non-zero zero divisor both one-sided annihilators have complex dimension two and the two-sided annihilator has complex dimension one. The origin is Non-Regular but is not counted as a zero divisor.</p>
+<h3 id="3-the-group-of-invertibles-and-the-physical-readings">3. The group of invertibles and the physical readings</h3>
+<p>The Regular elements are the group $\mathbb B^{\times}$, open and dense. On the material sector $N=-E^{2}+|\vec p|^{2}$: timelike is massive, null is the massless boundary, spacelike has $N&gt;0$. On the state slice $N=\tfrac14-|\vec s|^{2}$: its zero set is the pure-state boundary of the Bloch ball. The zero-divisor cone is the algebraic wall of non-reversibility, read as the light cone on the material slice and as the state boundary on the informational slice.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>The zero-divisor cone is not only the real light cone; over $\mathbb C$ it is a codimension-two complex hypersurface.</li>
+<li>The origin is Non-Regular but not a zero divisor.</li>
+<li>Regularity is not Radiality; a rest frame is regular and non-radial.</li>
+<li>The entry supplies no dynamics, metric or quantization rule.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
