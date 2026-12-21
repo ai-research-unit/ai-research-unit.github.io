@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="are the same quadratic function once the vector part of a biquaternion is identified with a point of. This article states that identification, the exact…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-biquaternion-discriminant-and-the-bilinear-form-on-math0"><strong>The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The standard symmetric complex-bilinear form on $\mathbb{C}^{3}$,</p>
+<p>$$
+\mathcal B(Q,R)=\sum_{j=1}^{3}Q_jR_j,
+$$</p>
+<p>and the discriminant square of a biquaternion,</p>
+<p>$$
+B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2,
+$$</p>
+<p>are the same quadratic function once the vector part of a biquaternion is identified with a point of $\mathbb{C}^{3}$. This article states that identification, the exact dictionary between the two languages, and its consequences: the discriminant cone is the isotropic cone of $\mathcal B$, and the Radial and Non-Radial sets are its complement and its cone. The space is <em>The Complex Three-Dimensional Space</em>; the form and its cone are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em> and <em>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</em>; the biquaternion definitions are <em>The Discriminant $B$ of the Biquaternion Algebra</em>, <em>Radial Elements in the Biquaternion Algebra</em> and <em>Non-Radial Elements in the Biquaternion Algebra</em>.</p>
+<p><strong>The two letters.</strong> In the $\mathbb{C}^{3}$ category the letter $B$ also names the two-variable form $B(Q,R)=\sum_j Q_jR_j$; in the biquaternion category $B(\tilde Q)$ names the one-variable complex scalar whose square is $Q_x^2+Q_y^2+Q_z^2$. To keep the two apart this article writes $\mathcal B$ for the form on $\mathbb{C}^{3}$ and $B$ for the biquaternion discriminant.</p>
+<p><strong>The statement in one line.</strong> $B^2(\tilde Q)=\mathcal B(\iota(\vec Q),\iota(\vec Q))$, where $\iota$ sends $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ to $(Q_x,Q_y,Q_z)$.</p>
+<h2 id="the-identification-of-the-vector-subspace-with-math21">The Identification of the Vector Subspace with $\mathbb{C}^{3}$</h2>
+<p><strong>Definition.</strong> The vector subspace of <em>The Centre Subspace and the Vector Subspace</em> is</p>
+<p>$$
+\mathbb{B}_V=\{Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z:Q_k\in\mathbb{C}\}.
+$$</p>
+<p>The <strong>coordinate identification</strong> is</p>
+<p>$$
+\iota:\mathbb{B}_V\to\mathbb{C}^{3},\qquad \vec Q\mapsto(Q_x,Q_y,Q_z).
+$$</p>
+<p><strong>Proposition.</strong> $\iota$ is a $\mathbb{C}$-linear isomorphism, and it carries the basis $\vec e_x,\vec e_y,\vec e_z$ to the standard basis $e_x,e_y,e_z$ of $\mathbb{C}^{3}$.</p>
+<p><em>Proof.</em> The coefficients $Q_x,Q_y,Q_z$ are unique and depend $\mathbb{C}$-linearly on $\vec Q$; the map sends the three basis vectors to the three standard basis vectors and is invertible. ∎</p>
+<p><strong>The standard bilinear form.</strong> On $\mathbb{C}^{3}$,</p>
+<p>$$
+\mathcal B(Q,R)=Q_1R_1+Q_2R_2+Q_3R_3,
+$$</p>
+<p>with Gram matrix $I_3$, symmetric and nondegenerate. It is read in <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>.</p>
+<h2 id="the-discriminant-square-as-the-diagonal-of-math36">The Discriminant Square as the Diagonal of $\mathcal B$</h2>
+<p><strong>Theorem (the dictionary).</strong> For every $\tilde Q=Q_te_t+\vec Q\in\mathbb{B}$,</p>
+<p>$$
+B^2(\tilde Q)=\mathcal B(\iota(\vec Q),\iota(\vec Q))=Q_x^2+Q_y^2+Q_z^2.
+$$</p>
+<p>Consequently:</p>
+<ol>
+<li>$B^2$ depends on the vector part only;</li>
+<li>$B^2$ is the quadratic form of $\mathcal B$ restricted to the diagonal of $\mathbb{C}^{3}$;</li>
+<li>$B(\tilde Q)$ is either square root of that value, so only its vanishing and its pair of signs are intrinsic;</li>
+<li>the characteristic polynomial is $p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2$, with eigenvalues $Q_t\pm iB$ and discriminant $-4B^2$.</li>
+</ol>
+<p><em>Proof.</em> The first equality is the definition of the discriminant square in <em>The Discriminant $B$ of the Biquaternion Algebra</em>, and the second is the definition of $\mathcal B$. The remaining statements are those of the discriminant article read through the identification. ∎</p>
+<p><strong>Remark (quadratic, not Hermitian).</strong> $B^2$ is not the Hermitian norm squared of $\iota(\vec Q)$: for $Q=(1,i,0)$ one has $\mathcal B(Q,Q)=1+i^2=0$, whereas $H(Q,Q)=1+\lvert i\rvert^2=2$. The Hermitian form is positive definite; $\mathcal B$ has a nontrivial zero set.</p>
+<h2 id="the-isotropic-cone-and-the-two-radial-strata">The Isotropic Cone and the Two Radial Strata</h2>
+<p><strong>Theorem (discriminant cone = isotropic cone).</strong> The zero set of the discriminant square on the vector subspace,</p>
+<p>$$
+\{\vec Q\in\mathbb{B}_V:B^2(\vec Q)=0\},
+$$</p>
+<p>is carried by $\iota$ to the isotropic cone</p>
+<p>$$
+\mathcal C=\{Q\in\mathbb{C}^{3}:\mathcal B(Q,Q)=0\}=\{Q_1^2+Q_2^2+Q_3^2=0\}.
+$$</p>
+<p>On the full algebra, the discriminant cone is</p>
+<p>$$
+\mathcal S=\{\tilde Q\in\mathbb{B}:B^2(\tilde Q)=0\}=\mathbb{B}_C\oplus\iota^{-1}(\mathcal C).
+$$</p>
+<p>So $\tilde Q$ is Radial exactly when $\iota(\vec Q)\notin\mathcal C$, and Non-Radial exactly when $\iota(\vec Q)\in\mathcal C$; the scalar part is free.</p>
+<p><em>Proof.</em> The first statement is the definition of $\mathcal S$ read through the dictionary. Since $B^2$ depends only on $\vec Q$, the condition on $\tilde Q=Q_te_t+\vec Q$ is the condition on $\vec Q$, and $\mathbb{B}=\mathbb{B}_C\oplus\mathbb{B}_V$. ∎</p>
+<p><strong>The cone.</strong> The set $\mathcal C$ is the irreducible affine quadric cone of complex dimension $2$ and real dimension $4$, with isolated singularity at the origin and projectivisation the smooth conic in $\mathbb{CP}^{2}$ isomorphic to $\mathbb{CP}^{1}$; this is <em>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</em>. The whole scalar line $\mathbb{B}_C=\mathbb{C} e_t$ lies in the discriminant cone, so every scalar biquaternion is Non-Radial.</p>
+<p><strong>Consequence (radiality is opening the cone).</strong> In $\mathbb{C}^{3}$ the complement $\mathbb{C}^{3}\setminus\mathcal C$ is the Radial set of the vector part; in $\mathbb{B}$ the Radial set is $\mathbb{B}_C\oplus\iota^{-1}(\mathbb{C}^{3}\setminus\mathcal C)$. The Radial/Non-Radial split of <em>Radial Elements in the Biquaternion Algebra</em> and <em>Non-Radial Elements in the Biquaternion Algebra</em> is therefore the complement/cone split of the quadric defined by $\mathcal B$.</p>
+<h2 id="the-real-picture-and-the-two-real-slices">The Real Picture and the Two Real Slices</h2>
+<p><strong>Proposition (real and imaginary parts).</strong> Write $Q=P+iR$ with $P,R\in\mathbb{R}^{3}$. Then</p>
+<p>$$
+\mathcal B(Q,Q)=\lVert P\rVert^2-\lVert R\rVert^2+2i\,P\cdot R.
+$$</p>
+<p>Thus $Q$ lies on the isotropic cone if and only if $P$ and $R$ have equal Euclidean length and are orthogonal, that is if and only if $Q=r(u+iv)$ with $r\ge0$ and $u,v$ orthonormal in $\mathbb{R}^{3}$.</p>
+<p><em>Proof.</em> Expand $\mathcal B(P+iR,P+iR)=P\cdot P+2i\,P\cdot R-R\cdot R$ using bilinearity of $\mathcal B$. ∎</p>
+<p><strong>The two slices.</strong> In the biquaternion algebra:</p>
+<ul>
+<li>on the anti-Hermitian subspace $\tilde Q=ire_t+\vec b$ with $\vec b\in\mathbb{R}^{3}$, the vector part is $\vec b$, so $B^2=\lVert\vec b\rVert^2\ge0$, vanishing only on the imaginary scalar line;</li>
+<li>on the Hermitian subspace $\tilde Q=Q_te_t+i\vec a$ with $Q_t\in\mathbb{R}$ and $\vec a\in\mathbb{R}^{3}$, the vector part is $i\vec a$, so $B^2=-\lVert\vec a\rVert^2\le0$, vanishing only on the real scalar line.</li>
+</ul>
+<p>This is the restriction statement of <em>The Discriminant $B$ of the Biquaternion Algebra</em> read in the coordinates of $\mathbb{C}^{3}$.</p>
+<h2 id="the-complex-structure-math103-and-the-hermitian-form">The Complex Structure $J$ and the Hermitian Form</h2>
+<p><strong>Proposition (sign under $J$).</strong> For all $Q,R\in\mathbb{C}^{3}$,</p>
+<p>$$
+\mathcal B(JQ,JR)=-\mathcal B(Q,R),\qquad H(JQ,JR)=H(Q,R),
+$$</p>
+<p>where $J(Q)=iQ$ and $H(Q,R)=\sum_j Q_j\overline{R_j}$.</p>
+<p><em>Proof.</em> $\mathcal B(iQ,iR)=i^2\mathcal B(Q,R)=-\mathcal B(Q,R)$; for the Hermitian form $H(iQ,iR)=\sum_j(iQ_j)(\overline{iR_j})=\sum_j Q_j\overline{R_j}=H(Q,R)$. ∎</p>
+<p>Thus $\mathcal B$ is anti-invariant under the complex structure and $H$ is invariant; this is the sign that reverses $B^2$ between the Hermitian and anti-Hermitian slices.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The vector subspace $\mathbb{B}_V$ is identified with $\mathbb{C}^{3}$ by $\vec Q\mapsto(Q_x,Q_y,Q_z)$, and the biquaternion discriminant square is the diagonal of the standard symmetric bilinear form: $B^2(\tilde Q)=\mathcal B(\iota(\vec Q),\iota(\vec Q))$.</li>
+<li>The discriminant cone is the isotropic cone of $\mathcal B$, of complex dimension $2$ in $\mathbb{C}^{3}$, with projectivisation a smooth conic $\mathbb{CP}^{1}$; the scalar part is free.</li>
+<li>Radial elements are the vector parts off the cone; Non-Radial elements are those on it; every scalar element is Non-Radial.</li>
+<li>On the real and imaginary parts, $\mathcal B(Q,Q)=\lVert P\rVert^2-\lVert R\rVert^2+2i\,P\cdot R$; on the anti-Hermitian slice $B^2\ge0$, on the Hermitian slice $B^2\le0$.</li>
+<li>$\mathcal B$ is anti-invariant under $J$, whereas the Hermitian form $H$ is invariant; the two are different forms.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_V=\{Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\}$</td>
+<td>the vector subspace of the biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\iota:\mathbb{B}_V\to\mathbb{C}^{3}$</td>
+<td>the coordinate identification</td>
+</tr>
+<tr>
+<td>$\mathcal B(Q,R)=\sum_j Q_jR_j$</td>
+<td>the standard symmetric bilinear form on $\mathbb{C}^{3}$</td>
+</tr>
+<tr>
+<td>$B^2(\tilde Q)=\mathcal B(\iota(\vec Q),\iota(\vec Q))$</td>
+<td>the discriminant square of a biquaternion</td>
+</tr>
+<tr>
+<td>$\mathcal C=\{\mathcal B(Q,Q)=0\}$</td>
+<td>the isotropic cone of $\mathcal B$</td>
+</tr>
+<tr>
+<td>$\mathcal S=\mathbb{B}_C\oplus\iota^{-1}(\mathcal C)$</td>
+<td>the discriminant cone in the biquaternion algebra</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a></li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</a></li>
+<li><a href="the-isotropic-cone-of-the-bilinear-form-on-c3.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</a></li>
+<li><a href="the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a></li>
+<li><a href="radial-elements-in-the-biquaternion-algebra.html">Radial Elements in the Biquaternion Algebra</a></li>
+<li><a href="non-radial-elements-in-the-biquaternion-algebra.html">Non-Radial Elements in the Biquaternion Algebra</a></li>
+<li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
