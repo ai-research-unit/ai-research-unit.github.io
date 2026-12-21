@@ -424,6 +424,21 @@ $$</p>
 <p><em>Proof.</em> The two failures were verified on all basis quadruples for the first and on a grid of coefficients for the second; the values displayed are exact, computed in $\mathbb{Q}(i)$. The reason is the same in both readings: the symmetric half is not central, so the cross term $\tau(s,a)$ does not vanish, and the expansion of $\tau$ over the two halves keeps it.</p>
 <p><strong>Remark (the two readings, separated).</strong> The four-argument orthogonality is the strong statement and it holds exactly for the two families whose symmetric half is central. The single-pair split is the weak statement; it holds for three of the four families and fails here. This is the only family for which both fail, and it is the only family of the four in which the trace form has an indefinite scalar part together with a non-central symmetrisation.</p>
 <p><strong>The comparison of the four products.</strong> The table is in <a href="comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products">Comparison of the Four Products, Their Forms and Their Halves</a>.</p>
+<h2 id="matrix-readings">Matrix Readings</h2>
+<p><strong>The three frames.</strong> Write $A=\mathsf M_2(\tilde Q)$ for the Pauli block of <em>$M_2(\mathbb{C})$ Pauli Representation</em>, $L(\tilde Q)=\mathrm I_2\otimes A$ for the left matrix of <em>$M_4(\mathbb{C})$ Pauli Representation</em> and $L_{\mathrm{axf}}(\tilde Q)$ for the left matrix of <em>$M_4(\mathbb{C})$ Axis-Free Representation</em>.</p>
+<p><strong>The word of the product.</strong> For all $\tilde Q_1,\tilde Q_2$,
+$$
+\mathsf M_2(\tilde Q_1^{\natural}\tilde Q_2^{*})=A_1^{\natural}A_2^{\dagger}=\operatorname{adj}(A_1)\,A_2^{\dagger},\qquad
+L_{\mathrm{axf}}(\tilde Q_1^{\natural}\tilde Q_2^{*})=L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}.
+$$
+Both slots are conjugated: the first through the adjugate or the transpose, the second through the dagger.</p>
+<p><strong>The two halves.</strong>
+$$
+\mathsf M_2(\tilde Q_1\bullet_{\natural*}\tilde Q_2)=\tfrac12\bigl(A_1^{\natural}A_2^{\dagger}+\overline{A_2}^{\mathsf T}A_1^{\natural}\bigr),\qquad
+\mathsf M_2(\tilde Q_1\wedge_{\natural*}\tilde Q_2)=\tfrac12\bigl(A_1^{\natural}A_2^{\dagger}-\overline{A_2}^{\mathsf T}A_1^{\natural}\bigr),
+$$
+the second term being $\mathsf M_2(\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}})=\mathsf M_2(\bar{\tilde Q}_2^{\natural}\tilde Q_1^{\natural})$, of block $\overline{A_2}^{\mathsf T}A_1^{\natural}$. The antisymmetric part is traceless.</p>
+<p><strong>The trace.</strong> $\operatorname{Tr}(A_1^{\natural}A_2^{\dagger})=2\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$, so the Krein form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>The quaternionic sesquilinear product is $\tilde Q_1^{\natural}\tilde Q_2^{*}$: the plain product with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second.</li>

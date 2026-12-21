@@ -422,6 +422,21 @@ $$</p>
 <p><strong>Remark (the definiteness enters here).</strong> The identity above is the reason the form of this family is the one used to build the positive cone: the split of the Hermitian form over the symmetric and antisymmetric halves is exact, and the symmetric half is a scalar, so the norm of an element is the sum of two nonnegative contributions, one from the scalar product of the pair and one from the antisymmetric part. With an indefinite form the same algebra would give a split with a difference of signs and no cone.</p>
 <p><strong>Remark (the two exclusive families).</strong> The four-argument vanishing holds here and for the general quaternionic bilinear product, and it fails for the plain product and for the general quaternionic sesquilinear product. The split identity at a single pair is weaker and holds for the plain product too, so the discriminator is the four-argument statement. The proof of the general claim is in the four products.</p>
 <p><strong>The comparison of the four products.</strong> The table is in <a href="comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products">Comparison of the Four Products, Their Forms and Their Halves</a>.</p>
+<h2 id="matrix-readings">Matrix Readings</h2>
+<p><strong>The three frames.</strong> Write $A=\mathsf M_2(\tilde Q)$ for the Pauli block of <em>$M_2(\mathbb{C})$ Pauli Representation</em>, $L(\tilde Q)=\mathrm I_2\otimes A$ for the left matrix of <em>$M_4(\mathbb{C})$ Pauli Representation</em> and $L_{\mathrm{axf}}(\tilde Q)$ for the left matrix of <em>$M_4(\mathbb{C})$ Axis-Free Representation</em>.</p>
+<p><strong>The word of the product.</strong> For all $\tilde Q_1,\tilde Q_2$,
+$$
+\mathsf M_2(\tilde Q_1\tilde Q_2^{*})=A_1A_2^{\dagger},\qquad
+L_{\mathrm{axf}}(\tilde Q_1\tilde Q_2^{*})=L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)^{\dagger},
+$$
+the dagger being the conjugate transpose and $L_{\mathrm{axf}}(\tilde Q^{*})=L_{\mathrm{axf}}(\tilde Q)^{\dagger}$.</p>
+<p><strong>The two halves.</strong> The second term of the sesquilinear exchange is the matrix of $\bar{\tilde Q}_2\tilde Q_1^{\natural}$; in the Pauli frame it is $\sigma_2\overline{A_2}A_1^{\mathsf T}\sigma_2$, with $\sigma_2=\begin{pmatrix}0&amp;-i\\i&amp;0\end{pmatrix}$, and in the axis-free frame $L_{\mathrm{axf}}(\bar{\tilde Q}_2)L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}$. Hence
+$$
+\mathsf M_2(\tilde Q_1\bullet_*\tilde Q_2)=\tfrac12\bigl(A_1A_2^{\dagger}+\sigma_2\overline{A_2}A_1^{\mathsf T}\sigma_2\bigr),\qquad
+\mathsf M_2(\tilde Q_1\wedge_*\tilde Q_2)=\tfrac12\bigl(A_1A_2^{\dagger}-\sigma_2\overline{A_2}A_1^{\mathsf T}\sigma_2\bigr).
+$$
+The antisymmetric part is traceless, so the trace sees the symmetric part alone.</p>
+<p><strong>The trace.</strong> $\operatorname{Tr}(A_1A_2^{\dagger})=2H(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4H(\tilde Q_1,\tilde Q_2)$, so the Hermitian form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>The plain sesquilinear product is $\tilde Q_1\tilde Q_2^{*}$: the plain product with the Hermitian conjugation in the second slot.</li>

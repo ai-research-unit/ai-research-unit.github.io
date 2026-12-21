@@ -144,6 +144,15 @@ P(\tilde Q)=Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2},
 $$</p>
 <p>and the complex-linear substitution $(Q_t,Q_x,Q_y,Q_z)\mapsto(Q_t,iQ_x,iQ_y,iQ_z)$ exchanges the two norms and their cones. The sign alone decides multiplicativity and invertibility.</p>
 <p><strong>Summary of the properties.</strong> The quaternionic norm is complex-valued, $\mathbb{C}$-quadratic, homogeneous of degree two, of Gram matrix $\mathrm I_4$ and realification of inertia $(4,4)$, preserved by $O_4(\mathbb{C})$; it is multiplicative and is the reduced norm and the criterion of invertibility; it is not definite. Its null set is the zero-divisor cone, of complex dimension $3$ and real dimension $6$, smooth off the apex, with link $S^{2}\times S^{3}$, two strata and real slice the Lorentzian double cone on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.</p>
+<h2 id="matrix-readings">Matrix Readings</h2>
+<p>Let $A=\mathsf M_2(\tilde Q)$, $L(\tilde Q)=\mathrm I_2\otimes A$ and $M=L_{\mathrm{axf}}(\tilde Q)$. The quaternionic norm is the determinant and a trace word:
+$$
+N(\tilde Q)=\det A=\tfrac12\operatorname{Tr}(A^{\natural}A)=\tfrac14\operatorname{Tr}(L^{\mathsf T}L)=\tfrac14\operatorname{Tr}(M^{\mathsf T}M),
+$$
+where $A^{\natural}=\sigma_2A^{\mathsf T}\sigma_2=\operatorname{adj}A$ and $M^{\mathsf T}=L_{\mathrm{axf}}(\tilde Q^{\natural})$.</p>
+<p><strong>The word is a scalar matrix.</strong> $A^{\natural}A=N(\tilde Q)\mathrm I_2$ and $L^{\mathsf T}L=M^{\mathsf T}M=N(\tilde Q)\mathrm I_4$, so the quaternionic norm is the only one of the four that is an eigenvalue of its word. At the regular size $\det L=\det M=N(\tilde Q)^2$, and the square root is taken by the block.</p>
+<p><strong>Multiplicativity.</strong> $\det(A_1A_2)=\det A_1\det A_2$ gives $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, exact at the element size.</p>
+<p><strong>The singular locus.</strong> $\operatorname{rank}A=2,1,0$ according as $N\neq0$, $N=0$ with $A\neq0$, and $A=0$; $\operatorname{rank}L=\operatorname{rank}M\in\{0,2,4\}$. The null cone $N=0$ is the singular locus of all three displays.</p>
 <h2 id="summary">Summary</h2>
 <p>The quaternionic algebraic norm is the quaternionic form read at two equal arguments,
 $N(\tilde Q)=\sum_\mu Q_\mu^{2}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$.
