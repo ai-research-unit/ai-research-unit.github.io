@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces — Biquaternion Universe</title>
+  <meta name="description" content="The subject. This article reads the complete polar decomposition against the six remarkable subspaces of the algebra.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces"><strong>The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The subject.</strong> This article reads the complete polar decomposition against the six remarkable subspaces of the algebra.</p>
+<p>The four-factor word is the <strong>complete polar decomposition</strong> of <em>The Complete Polar Decomposition of a Regular Biquaternion</em>, the refinement of the two-factor pair of <em>The Polar Decomposition of a Biquaternion</em>, and it reads</p>
+<p>$$
+\tilde{Q} = \varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
+$$</p>
+<p>with the positive real scale $\varrho$, the central phase $e^{i\theta_{\mathrm{pha}}}$ of modulus one on the branch $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, the Hermitian positive unit-norm boost $\tilde U_{\mathrm b}$ and the unit real quaternion rotor $\tilde u_{\mathrm r}$.</p>
+<p>The pair is defined on the whole algebra, with a Hermitian positive semidefinite factor and a partial isometry. On the elements of non-vanishing norm the partial isometry is $*$-unitary and splits into the phase and the rotor, which is the word above; on the null cone it does not split, and the pair is computed there in <em>The Complete Polar Decomposition of a Non-Regular Biquaternion</em>.</p>
+<p>The algebra carries six <strong>remarkable subspaces</strong>, defined in <em>The Centre Subspace and the Vector Subspace</em>, <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em> and <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em>: the centre $\mathbb{B}_{C}$, the vector subspace $\mathbb{B}_{V}$, the quaternion and anti-quaternion subspaces $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, and the Hermitian and anti-Hermitian subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.</p>
+<p><strong>The approach.</strong> The article establishes four things, in this order. The four blocks and the exponent of each factor are identified. The blocks are put against the Clifford grades and against the six subspaces, which are their sums two by two. The incidence of the exponents with the subspaces is tabulated, with the polar data each subspace carries. The two products of the series — of two boosts, and of the word of a pure vector — are computed, and the domain and the conjugations of the word close the account.</p>
+<p><strong>The result, in one sentence.</strong> The four exponents of a generic complete polar decomposition lie one in each of the four coordinate blocks of the algebra, so that each exponent lies in exactly three of the six remarkable subspaces and each remarkable subspace contains exactly two of them, and the complete polar decomposition fails on a subspace exactly on the origin or its nonzero zero divisors.</p>
+<p>Four conjugations are used. The quaternion conjugation is $\tilde{Q}^{\natural} = Q_te_t-\vec Q$, the coefficientwise conjugation is $\overline{\tilde{Q}}$, the Hermitian conjugation is $\tilde{Q}^{*} = \overline{\tilde{Q}^{\natural}}$, and the reversal is $\tilde{Q}^{\flat} = -\tilde{Q}^{*}$.</p>
+<p>The norm is $\langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_\mu Q_\mu^{2} = \det\mathsf{M}_2(\tilde{Q})$, complex in general, and the domain of the complete polar decomposition is $\langle\tilde{Q},\tilde{Q}\rangle_{\natural}\neq0$.</p>
+<p>The symbols $\varrho$, $\omega$, $\theta_{\mathrm{pha}}$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$, $\varrho\,e^{i\theta_{\mathrm{pha}}} = \varrho\omega$, $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$, $\mathcal{A}$ and $N$ are those of the companion article <em>The Complete Polar Decomposition of a Regular Biquaternion</em>. The subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{C}$ are the remarkable subspaces of <em>The Centre Subspace and the Vector Subspace</em>, <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em> and <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em>, which also defines the four coordinate blocks $A_1$, $A_2$, $B_1$, $B_2$.</p>
+<p>No physics is invoked; the physical interpretation is cited where it clarifies the algebra.</p>
+<h2 id="the-four-exponents-of-the-word">The Four Exponents of the Word</h2>
+<p>Each of the four factors has a single <strong>exponent</strong>, one real parameter times one <strong>root</strong> of the algebra; the phase angle is $\theta_{\mathrm{pha}}$, and the square of the root decides the character of the factor. The four factors and their exponents are</p>
+<p>$$
+\boxed{\; \tilde{Q}=\varrho\,\omega\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},
+\qquad
+\bigl(\varrho,\omega,\tilde U_{\mathrm b},\tilde u_{\mathrm r}\bigr)
+\longleftrightarrow
+\bigl(\ln \varrho,\,i\theta_{\mathrm{pha}},\,i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b},\,\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\bigr) \;}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>factor</th>
+<th>exponent</th>
+<th>root</th>
+<th>square of the root</th>
+<th>character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varrho$</td>
+<td>$\ln \varrho$</td>
+<td>$e_t$</td>
+<td>$+e_t$</td>
+<td>hyperbolic, degenerate</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>$i\theta_{\mathrm{pha}}$</td>
+<td>$i$</td>
+<td>$-e_t$</td>
+<td>trigonometric, central</td>
+</tr>
+<tr>
+<td>$\tilde U_{\mathrm b}$</td>
+<td>$i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
+<td>$i\vec u_{\mathrm b}$</td>
+<td>$+e_t$</td>
+<td>hyperbolic</td>
+</tr>
+<tr>
+<td>$\tilde u_{\mathrm r}$</td>
+<td>$\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>
+<td>$\vec u_{\mathrm r}$</td>
+<td>$-e_t$</td>
+<td>trigonometric</td>
+</tr>
+</tbody>
+</table></div>
+<p>The scale and the boost stand on a root of $+e_t$, one of them the central $e_t$ and one of them the Hermitian pure element $i\vec u_{\mathrm b}$; the phase and the rotor stand on a root of $-e_t$, one of them the central $i$ and one of them the real pure quaternion $\vec u_{\mathrm r}$.</p>
+<p>The two axes are unit elements of the algebra as well: $\vec u_{\mathrm b}$ and $\vec u_{\mathrm r}$ are unit real pure quaternions, members of the axis sphere $\mathcal{A}$, and $i$ and $e_t$ are the two central unit elements.</p>
+<h2 id="the-four-coordinate-blocks">The Four Coordinate Blocks</h2>
+<p>The four <strong>coordinate blocks</strong> of the algebra are the pieces into which the eight real coordinates group (<em>The Centre Subspace and the Vector Subspace</em>, §<em>The Four Coordinate Blocks</em>):</p>
+<p>$$
+A_1 = \mathbb{R}e_t , \qquad A_2 = \mathbb{R}(ie_t) , \qquad B_1 = \operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\} , \qquad B_2 = \operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\} .
+$$</p>
+<p>The two scalar blocks $A_1,A_2$ have real dimension one, the two vector blocks $B_1,B_2$ have real dimension three, and the four of them add to the algebra, $A_1\oplus A_2\oplus B_1\oplus B_2 = \mathbb{B}$.</p>
+<p><strong>The four exponents occupy the four blocks, one block each.</strong> Comparing the coordinates of the four exponents with the definitions above,</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>exponent</th>
+<th>block</th>
+<th>the block</th>
+<th>factor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\ln \varrho$</td>
+<td>$A_1 = \mathbb{R}e_t$</td>
+<td>the real scalar line</td>
+<td>the scale</td>
+</tr>
+<tr>
+<td>$i\theta_{\mathrm{pha}}$</td>
+<td>$A_2 = \mathbb{R}(ie_t)$</td>
+<td>the imaginary scalar line</td>
+<td>the central phase</td>
+</tr>
+<tr>
+<td>$\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>
+<td>$B_1 = \operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$</td>
+<td>the real vector block</td>
+<td>the rotor</td>
+</tr>
+<tr>
+<td>$i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
+<td>$B_2 = \operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\}$</td>
+<td>the imaginary vector block</td>
+<td>the boost</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the block reading of the polar word).</strong> For a generic polar word, each one of the four exponents lies in exactly one of the four coordinate blocks, and every one of the four blocks carries exactly one exponent.</p>
+<p><strong>Proof.</strong> The exponent $\ln \varrho$ is a real multiple of $e_t$, hence in $A_1$; the exponent $i\theta_{\mathrm{pha}}$ is a real multiple of $ie_t$, hence in $A_2$; the exponent $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ has three real coordinates on $\vec e_x,\vec e_y,\vec e_z$ and vanishing others, hence is in $B_1$; and the exponent $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ has three real coordinates on $i\vec e_x,i\vec e_y,i\vec e_z$ and vanishing others, hence is in $B_2$. Since distinct blocks meet only at $0$ and the four exponents are nonzero, the assignment is a bijection between the four exponents and the four blocks.</p>
+<p>The additivity of the dimensions of the blocks is the block form of the count of the four factors,</p>
+<p>$$
+1+1+3+3 = 8 = \dim_{\mathbb{R}}\mathbb{B} ,
+$$</p>
+<p>and it is the same statement as the independence of the four factors in <em>The Complete Polar Decomposition of a Regular Biquaternion</em>.</p>
+<p>Because the four exponents lie in the four blocks and the four blocks add to the algebra, <strong>the four exponents of a generic polar word are linearly independent</strong>: they occupy one direction in each block, so they span a real four-dimensional subspace of $\mathbb{B}$, one dimension in each block, and the word is generated, block by block, by one scalar, one pseudoscalar, one Clifford vector and one bivector generator, in the grade notation of the next section.</p>
+<h2 id="the-blocks-and-the-four-grades">The Blocks and the Four Grades</h2>
+<p>Under the identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}$ in which $i\vec e_x,i\vec e_y,i\vec e_z$ are the three generators (<em>The Centre Subspace and the Vector Subspace</em>, §<em>The Four Coordinate Blocks</em>), the four blocks are the four Clifford grades.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>$A_1$</th>
+<th>$B_2$</th>
+<th>$B_1$</th>
+<th>$A_2$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>grade</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>basis</td>
+<td>$e_t$</td>
+<td>$i\vec e_x,i\vec e_y,i\vec e_z$</td>
+<td>$\vec e_x,\vec e_y,\vec e_z$</td>
+<td>$ie_t$</td>
+</tr>
+<tr>
+<td>exponent it carries</td>
+<td>$\ln \varrho$</td>
+<td>$i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
+<td>$\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>
+<td>$i\theta_{\mathrm{pha}}$</td>
+</tr>
+<tr>
+<td>factor</td>
+<td>the scale</td>
+<td>the boost</td>
+<td>the rotor</td>
+<td>the central phase</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The four factors of the polar word are the four Clifford grades, one factor to a grade</strong>, and the order of the grades is not the order of the word: the word is written scale, phase, boost, rotor, which is grade $0$, grade $3$, grade $1$, grade $2$.</p>
+<p>Two of the four exponents carry an axis, and the Clifford reading names the grade of each axis. The boost exponent is the Clifford vector</p>
+<p>$$
+i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b} = \tfrac{\theta_{\mathrm{bst}}}{2}\bigl(\vec u_{\mathrm b,1}\,i\vec e_x+\vec u_{\mathrm b,2}\,i\vec e_y+\vec u_{\mathrm b,3}\,i\vec e_z\bigr) ,
+$$</p>
+<p>because the three generators are $i\vec e_x,i\vec e_y,i\vec e_z$. The rotor exponent is the Clifford <strong>bivector</strong></p>
+<p>$$
+\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r} = -\tfrac{\theta_{\mathrm{rot}}}{2}\bigl(\vec u_{\mathrm r,1}\,(i\vec e_y)(i\vec e_z)+\vec u_{\mathrm r,2}\,(i\vec e_z)(i\vec e_x)+\vec u_{\mathrm r,3}\,(i\vec e_x)(i\vec e_y)\bigr) ,
+$$</p>
+<p>because $\vec e_x = -(i\vec e_y)(i\vec e_z)$, $\vec e_y = -(i\vec e_z)(i\vec e_x)$ and $\vec e_z = -(i\vec e_x)(i\vec e_y)$. The scale exponent is the scalar and the phase exponent the pseudoscalar,</p>
+<p>$$
+\ln \varrho\in\mathbb{R} , \qquad i\theta_{\mathrm{pha}} = \theta_{\mathrm{pha}}\,ie_t ,
+$$</p>
+<p>since $ie_t = (i\vec e_x)(i\vec e_y)(i\vec e_z)$ is the product of the three generators.</p>
+<p>The naming of the two vector blocks is the trap the comparison article records: the block that the algebra calls the real vector block is the grade-two block, and the block that it calls the imaginary vector block is the grade-one block. So the rotor, not the boost, is the bivector of the Clifford reading, and the boost, not the rotor, is its vector.</p>
+<p><strong>Remark.</strong> The grade reading separates the four factors by the kind of object each one is: a number (the scale), a pseudoscalar (the phase), a vector (the boost) and a bivector (the rotor). In the physical interpretation of the companion articles this is the algebraic content of the statement that a rotation is generated by a bivector and a boost by a vector.</p>
+<h2 id="the-six-subspaces-as-sums-of-the-blocks">The Six Subspaces as Sums of the Blocks</h2>
+<p>Every remarkable subspace is a sum of two of the four blocks (<em>The Centre Subspace and the Vector Subspace</em>, §<em>The Four Coordinate Blocks</em> and §<em>The Lattice of the Fixed Spaces</em>), and the sums are the following.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>defining condition</th>
+<th>blocks</th>
+<th>real dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$\tilde{Q}^{\natural} = \tilde{Q}$</td>
+<td>$A_1\oplus A_2$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>$\tilde{Q}^{\natural} = -\tilde{Q}$</td>
+<td>$B_1\oplus B_2$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>$\bar{\tilde{Q}} = \tilde{Q}$</td>
+<td>$A_1\oplus B_1$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>$\bar{\tilde{Q}} = -\tilde{Q}$</td>
+<td>$A_2\oplus B_2$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$\tilde{Q}^{*} = \tilde{Q}$</td>
+<td>$A_1\oplus B_2$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$\tilde{Q}^{*} = -\tilde{Q}$</td>
+<td>$A_2\oplus B_1$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two of the six subspaces are the two doubles of the blocks, the centre $A_1\oplus A_2$ and the vector subspace $B_1\oplus B_2$; the other four are the four mixed pairs, one scalar block with one vector block, and they are exactly the four ways of choosing one of $A_1,A_2$ and one of $B_1,B_2$. The table is the whole relation between the blocks and the subspaces.</p>
+<h2 id="the-incidence-of-the-four-exponents-and-the-six-subspaces">The Incidence of the Four Exponents and the Six Subspaces</h2>
+<p>The block reading of the word and the block reading of the subspaces give the incidence of the exponents with the subspaces, by one substitution: an exponent that lies in a block lies in every subspace that contains the block.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>exponent</th>
+<th>its block</th>
+<th>the subspaces that contain it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\ln \varrho$ (scale)</td>
+<td>$A_1$</td>
+<td>$\mathbb{B}_{C}$, $\mathbb{B}_{H}$, $\mathbb{B}_{\Psi}$</td>
+</tr>
+<tr>
+<td>$i\theta_{\mathrm{pha}}$ (phase)</td>
+<td>$A_2$</td>
+<td>$\mathbb{B}_{C}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{\Phi}$</td>
+</tr>
+<tr>
+<td>$i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ (boost)</td>
+<td>$B_2$</td>
+<td>$\mathbb{B}_{V}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{\Psi}$</td>
+</tr>
+<tr>
+<td>$\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ (rotor)</td>
+<td>$B_1$</td>
+<td>$\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{\Phi}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the incidence).</strong> For a generic polar word, each of the four exponents lies in exactly three of the six remarkable subspaces, and each of the six remarkable subspaces contains exactly two of the four exponents.</p>
+<p><strong>Proof.</strong> Each exponent lies in exactly one block, by the block reading of the word; each nonzero element of a block lies in exactly three remarkable subspaces, by the six-row table above; hence each exponent lies in exactly three of them. The dual statement is the same count read row by row of the subspace table: the centre contains $A_1$ and $A_2$, the vector subspace $B_1$ and $B_2$, the quaternion subspace $A_1$ and $B_1$, the anti-quaternion subspace $A_2$ and $B_2$, the Hermitian subspace $A_1$ and $B_2$, and the anti-Hermitian subspace $A_2$ and $B_1$. The counts agree: $4\times3 = 12 = 6\times2$.</p>
+<p>Read subspace by subspace, the incidence gives the pair of exponents each subspace carries:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>the two exponents it carries</th>
+<th>names</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$\ln \varrho$, $i\theta_{\mathrm{pha}}$</td>
+<td>the modulus</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>$i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$, $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>
+<td>the two axes</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>$\ln \varrho$, $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>
+<td>the scale and the rotor</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>$i\theta_{\mathrm{pha}}$, $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
+<td>the phase and the boost</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$\ln \varrho$, $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$</td>
+<td>the hyperbolic pair</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$i\theta_{\mathrm{pha}}$, $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>
+<td>the trigonometric pair</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three consequences follow at once.</p>
+<ul>
+<li><strong>No subspace carries all four exponents, and none carries fewer than two.</strong> The word never degenerates to a single subspace, and no subspace can explain the whole word.</li>
+<li><strong>The centre and the vector subspace carry the two pairs of the same kind.</strong> The centre carries the modulus, that is its two central exponents; the vector subspace carries the two axes, that is its two non-central ones. These are the two subspaces that are sums of the two blocks of one kind.</li>
+<li><strong>The four mixed subspaces separate the two pairs.</strong> The quaternion and anti-quaternion subspaces separate the real scalar block from the imaginary one and the two vector blocks from each other; the Hermitian and anti-Hermitian subspaces separate the blocks by the reality of their coordinates.</li>
+</ul>
+<p>The incidence also matches the Hermitian split of the exponents of <em>The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions</em>: the scale exponent and the boost exponent lie in $\mathbb{B}_{\Psi}$ and the phase exponent and the rotor exponent in $\mathbb{B}_{\Phi}$. The split separates the two exponents of each pair, the modular pair and the axial pair, and it is the reason the Cartan pairing is called Hermitian.</p>
+<h2 id="the-polar-data-carried-by-each-subspace">The Polar Data Carried by Each Subspace</h2>
+<p>The incidence says which exponents a subspace can carry. The polar data of an element of a subspace say more: which of the four factors are trivial there, and what the phase is.</p>
+<p>The behaviour of the phase is decided by the norm alone. The phase is $\theta_{\mathrm{pha}} = \tfrac{1}{2}\arg \langle\tilde{Q}\rangle_{\natural}$, so it is constant on a subspace exactly when the argument of the norm is constant there, and the six subspaces realise the possible behaviours.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>the norm $\langle\tilde{Q}\rangle_{\natural}$</th>
+<th>the phase</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$Q_t^{2}$, complex anisotropic</td>
+<td>free, $\arg Q_t$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>$(\vec Q,\vec Q)$, complex indefinite</td>
+<td>free</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>a sum of four real squares, positive definite</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>minus a sum of four real squares, negative definite</td>
+<td>$\pi/2$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$\sigma^{2}-\lvert\vec w\rvert^{2}$, real indefinite</td>
+<td>$0$ or $\pi/2$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$\lvert\vec\varrho\,e^{i\theta_{\mathrm{pha}}}\rvert^{2}-\tau^{2}$, real indefinite</td>
+<td>$0$ or $\pi/2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The coordinates of the last two rows are those of the sectors: an element of the Hermitian subspace is $\sigma e_t+i\vec w$ with $\sigma = \operatorname{Re}Q_t$ and $\vec w = w_x\vec e_x+w_y\vec e_y+w_z\vec e_z$ real, and an element of the anti-Hermitian subspace is $i\tau e_t+\vec\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $\tau = \operatorname{Im}Q_t$ and $\vec\varrho\,e^{i\theta_{\mathrm{pha}}}$ real. The two bars denote the Euclidean norm of the vector, $\lvert\vec w\rvert^{2} = w_x^{2}+w_y^{2}+w_z^{2}$ and likewise for $\vec\varrho\,e^{i\theta_{\mathrm{pha}}}$; on the vector subspace the same notation reads $(\vec Q,\vec Q) = Q_x^{2}+Q_y^{2}+Q_z^{2}$ with complex components, the complex Euclidean square.</p>
+<p><strong>The phase is a free coordinate on exactly the two subspaces whose norm is complex</strong>, the centre and the vector subspace, in the sense that it takes every value in the branch interval as the element varies; on a given element it is fixed by the norm, and it is $0$ or $\pi/2$ wherever the norm is real and nonzero, in particular on the real and imaginary lines. It is frozen on the two halves, at $0$ and at $\pi/2$, and it is a two-valued label on the two sectors, where the norm is real indefinite. The norm is complex on exactly the two subspaces that are not real forms of the algebra, which is the same pair.</p>
+<p>The two non-central factors behave as follows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>the boost</th>
+<th>the rotor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$e_t$</td>
+<td>$\pm e_t$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>a boost, or $e_t$ on the complex lines through a real direction</td>
+<td>a half turn</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>$e_t$</td>
+<td>free in $\mathrm{Sp}(1)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>$e_t$</td>
+<td>free in $\mathrm{Sp}(1)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$, $N&gt;0$</td>
+<td>the normalised element, up to sign</td>
+<td>a sign, $\pm e_t$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$, $N&lt;0$</td>
+<td>a nontrivial boost, or $e_t$ on the imaginary vector subspace</td>
+<td>a half turn</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$, $N&gt;0$</td>
+<td>a nontrivial boost, or $e_t$ on the real vector subspace</td>
+<td>a half turn</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$, $N&lt;0$</td>
+<td>the element times $-i/\varrho$</td>
+<td>a sign, $\pm e_t$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four of the rows are degenerate cases worth naming, and the derivations are those of <em>The Polar Decomposition in Subspaces</em>.</p>
+<ul>
+<li><strong>The centre.</strong> Both non-central factors are trivial, $\tilde U_{\mathrm b} = \tilde u_{\mathrm r} = e_t$, up to the sign of the rotor; a central element is its own modulus. The rotor is $+e_t$ exactly when the argument of $Q_t$ lies in the branch interval $(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, and $-e_t$ otherwise, which is the residual sign of the two branches of the square root.</li>
+<li><strong>The two halves.</strong> The boost is $e_t$ and the rotor absorbs the whole unit-norm part. On the quaternion subspace the phase is $0$ and the rotor is $\tilde Q/|\tilde Q|$; on the anti-quaternion subspace the phase is $\pi/2$ and the rotor is $\tilde Q/(i|\tilde Q|)$. The two subspaces carry the same rotor set, the same group $\mathrm{Sp}(1)$, with the phase shifted by a quarter turn.</li>
+<li><strong>The real vector block.</strong> An element of $B_1$ has a positive real norm, so the phase is $0$, the boost is $e_t$, and the rotor is the direction of the element, a half turn about it.</li>
+<li><strong>A definite Hermitian element.</strong> On $\mathbb{B}_{\Psi}$ with $N&gt;0$ the normalised element is Hermitian and definite, so it is a boost up to sign, and the rotor is a sign. The same holds on $\mathbb{B}_{\Phi}$ with $N&lt;0$, where the boost is $-i$ times the normalised element.</li>
+</ul>
+<p>The pattern of the last two rows is the symmetry of the two sectors: <strong>on each sector the sign of the norm decides which of the two non-central factors is trivial, except on the vector subspace.</strong> A definite element of a sector is a boost with a sign rotor; an indefinite element outside the vector subspace has a half-turn rotor and a genuine boost, and on the vector subspace the rotor is a half turn, with the boost trivial on the complex lines through a real direction.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>$N&gt;0$</th>
+<th>$N&lt;0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>the boost carries the element, the rotor is a sign</td>
+<td>the rotor carries a direction; the boost is genuine, or $e_t$ on the imaginary vector subspace</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>the rotor carries a direction; the boost is genuine, or $e_t$ on the real vector subspace</td>
+<td>the boost carries the element, the rotor is a sign</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two rows are exchanged row for row under the interchange $\mathbb{B}_{\Psi}\leftrightarrow\mathbb{B}_{\Phi}$ with $N\mapsto-N$, which is the central unit $i$ read on the sectors.</p>
+<p>The signs in the two sign rows are the signs of the two central coordinates of the sector: on $\mathbb{B}_{\Psi}$ with $N&gt;0$ the rotor is $\operatorname{sign}(\sigma)e_t$, and on $\mathbb{B}_{\Phi}$ with $N&lt;0$ it is $\operatorname{sign}(\tau)e_t$ with $\tau$ the scalar coordinate. Both were verified over the random samples of each branch, with the boost matching the element to $1.8\times10^{-15}$ on $\mathbb{B}_{\Psi}$ and to $7.2\times10^{-15}$ on $\mathbb{B}_{\Phi}$.</p>
+<h2 id="the-boost-family-and-math303">The Boost Family and $SU(2)$</h2>
+<p>The four factors are four subsets of the algebra, one for each of the four exponents, and three of them are groups and one is not.</p>
+<ul>
+<li>The scale runs over $\mathbb{R}_{&gt;0}$, a half-line of the real scalar block and a group under multiplication.</li>
+<li>The phase runs over $\mathrm{U}(1)$, the unit circle of the imaginary scalar block.</li>
+<li>The boost runs over the Hermitian positive definite elements of norm one, the unit sphere of the positive cone in $\mathbb{B}_{\Psi}$.</li>
+<li>The rotor runs over $\mathrm{Sp}(1)$, the unit sphere of the quaternion subspace.</li>
+</ul>
+<p>The rotor set is a <strong>group</strong>: the product of two unit real quaternions is a unit real quaternion. The phase set is a group as well, and the scale set is a group under multiplication; these three are the groups the word carries.</p>
+<p>The boost set is <strong>not</strong> a group: the product of two Hermitian positive elements is not Hermitian in general, so the product of two boosts does not stay in the boost set. The product of two boosts is a boost times a rotor,</p>
+<p>$$
+\boxed{\; \tilde U_{\mathrm b}(a,\vec u_1)\,\tilde U_{\mathrm b}(b,\vec u_2) = \tilde U_{\mathrm b}(\theta_{\mathrm{bst}},\vec u_{\mathrm b})\,\tilde u_{\mathrm r}(\theta_{\mathrm{rot}},\vec u_{\mathrm r}) \;},
+$$</p>
+<p>and the parameters are the classical ones. The rapidity of the product is fixed by the axes through their scalar and vector products,</p>
+<p>$$
+\cosh\theta_{\mathrm{bst}} = \cosh a\cosh b+\sinh a\sinh b\,(\vec u_1\cdot\vec u_2) ,
+$$</p>
+<p>and the residual rotor by</p>
+<p>$$
+\tan\frac{\theta_{\mathrm{rot}}}{2} = \frac{\sinh\frac{a}{2}\sinh\frac{b}{2}\,\lvert\vec u_1\times\vec u_2\rvert}{\cosh\frac{a}{2}\cosh\frac{b}{2}+\sinh\frac{a}{2}\sinh\frac{b}{2}\,(\vec u_1\cdot\vec u_2)} .
+$$</p>
+<p>Both identities were verified in double precision over $300$ random pairs, the first to $9.8\times10^{-13}$ and the second to $2.8\times10^{-13}$. The residual rotor is the Thomas-Wigner rotation of the companion articles, <em>The Lorentz Group in Biquaternionic Form: Structure and Representations</em>; the algebra records it as the statement that the boost set is a symmetric space and not a group, and the word records it as the escape into the rotor factor.</p>
+<p>The two axes are two directions of the vector subspace, $\vec u_{\mathrm b}$ and $\vec u_{\mathrm r}$, and the question whether they commute is the question whether the word may be reordered. With both factors nontrivial, they commute exactly when they are parallel, and then the word is a single boost-rotation about the common axis; if one factor is central, the word is already order-free. The bracket is developed in <em>The Hamilton Root Pairing of the Polar Decomposition of Biquaternions</em>, §<em>The Two Exponents</em>.</p>
+<h2 id="the-vector-subspace-is-rigid">The Vector Subspace Is Rigid</h2>
+<p>The vector subspace is the one subspace on which the polar data of every element is fixed in shape. The block table gives the reason: the vector subspace is the sum $B_1\oplus B_2$ of the two blocks that carry the two non-central exponents, and nothing else. The two central coordinates vanish, and their vanishing is a condition on the two non-central factors.</p>
+<p><strong>Proposition (the half-turn rotor of a pure vector).</strong> Let $\vec Q$ be an element of the vector subspace with $\langle\vec Q\rangle_{\natural}\neq0$, and let $\vec Q = \varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ be its polar word. Then the rotor is a half turn, $\theta_{\mathrm{rot}} = \pi$; either the boost is trivial, $\theta_{\mathrm{bst}}=0$, or its axis is orthogonal to the rotor axis.</p>
+<p><strong>Proof.</strong> Write the two non-central factors in their closed forms,</p>
+<p>$$
+\tilde U_{\mathrm b} = \cosh\tfrac{\theta_{\mathrm{bst}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b} , \qquad \tilde u_{\mathrm r} = \cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r} ,
+$$</p>
+<p>and compute the scalar part of their product. Only the scalar part is needed, and it splits into two terms, because the cross terms of a scalar factor with a pure factor have vanishing scalar part:</p>
+<p>$$
+\operatorname{Sc}\bigl(\tilde U_{\mathrm b}\tilde u_{\mathrm r}\bigr) = \cosh\tfrac{\theta_{\mathrm{bst}}}{2}\cos\tfrac{\theta_{\mathrm{rot}}}{2}+i\sinh\tfrac{\theta_{\mathrm{bst}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\operatorname{Sc}\bigl(\vec u_{\mathrm b}\vec u_{\mathrm r}\bigr) .
+$$</p>
+<p>Now $\vec u_{\mathrm b}$ and $\vec u_{\mathrm r}$ are real pure quaternions, so the scalar part of their product is minus their dot product,</p>
+<p>$$
+\operatorname{Sc}\bigl(\vec u_{\mathrm b}\vec u_{\mathrm r}\bigr) = -\,(\vec u_{\mathrm b},\vec u_{\mathrm r}) .
+$$</p>
+<p>The element $\vec Q$ is pure, so $\operatorname{Sc}(\vec Q) = 0$, and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is central, so $\operatorname{Sc}(\tilde U_{\mathrm b}\tilde u_{\mathrm r}) = 0$ as well. The right-hand side is the sum of a real number and a purely imaginary one, so both vanish:</p>
+<p>$$
+\cosh\tfrac{\theta_{\mathrm{bst}}}{2}\cos\tfrac{\theta_{\mathrm{rot}}}{2} = 0 , \qquad \sinh\tfrac{\theta_{\mathrm{bst}}}{2}\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,(\vec u_{\mathrm b},\vec u_{\mathrm r}) = 0 .
+$$</p>
+<p>The first gives $\cos\tfrac{\theta_{\mathrm{rot}}}{2} = 0$, that is $\theta_{\mathrm{rot}} = \pi$, since $\theta_{\mathrm{rot}}\in[0,2\pi]$ and the other factor is positive. The second, with $\sin\tfrac{\theta_{\mathrm{rot}}}{2} = 1$, gives either $\theta_{\mathrm{bst}} = 0$ or $(\vec u_{\mathrm b},\vec u_{\mathrm r}) = 0$: the boost is trivial or the two axes are orthogonal.</p>
+<p><strong>Corollary (the normalised piece of a pure vector is a root of $-1$).</strong> With the notation of the proposition, the unit-norm part $\vec Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ satisfies</p>
+<p>$$
+\boxed{\; \left(\frac{\vec Q}{\varrho\,e^{i\theta_{\mathrm{pha}}}}\right)^{\natural} = -\frac{\vec Q}{\varrho\,e^{i\theta_{\mathrm{pha}}}} , \qquad \left(\frac{\vec Q}{\varrho\,e^{i\theta_{\mathrm{pha}}}}\right)^{2} = -e_t \;},
+$$</p>
+<p>so it is a root of $-1$ of the algebra, pure and of unit norm. Both identities were verified over $1000$ random complex vectors, the quaternion conjugate to machine precision and the square to $3.6\times10^{-15}$, together with the two conclusions of the proposition: the scalar part of the rotor vanished to $4.4\times10^{-16}$, and the dot product of the two axes vanished to $2.6\times10^{-15}$ whenever the boost was nontrivial.</p>
+<p><strong>Converse.</strong> The argument reverses. If the rotor of the word of an element is a half turn and either the boost is trivial or its axis is orthogonal to the rotor axis, then the scalar part of $\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ vanishes, so the element with that word and any central modulus is pure. The vector subspace is therefore exactly the set of elements whose word has a half-turn rotor, with the boost trivial or its axis orthogonal to the rotor axis.</p>
+<p>The proposition is the algebra behind the reading of <em>The Polar Decomposition in Subspaces</em>, where the rotor of an element of the vector subspace is a unit vector of the plane of the two real parts; the block form of the same fact is that the vector subspace is the sum of the two non-central blocks and nothing else.</p>
+<h2 id="the-domain-read-on-the-subspaces">The Domain Read on the Subspaces</h2>
+<p>The domain of the polar decomposition is the complement of the null cone $\{\langle\tilde Q\rangle_{\natural}=0\}$, and the intersection of the null cone with a subspace is read from the norm of the subspace.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>the zeros of the norm</th>
+<th>real dimension</th>
+<th>the polar word</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$0$ alone, the norm is anisotropic</td>
+<td>$0$</td>
+<td>on the punctured centre</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>the complex isotropic cone $(\vec Q,\vec Q) = 0$</td>
+<td>$4$</td>
+<td>fails on the cone</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>$0$ alone, the norm is definite</td>
+<td>$0$</td>
+<td>on the punctured subspace</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>$0$ alone, the norm is definite</td>
+<td>$0$</td>
+<td>on the punctured subspace</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>the cone $\sigma^{2} = \lvert\vec w\rvert^{2}$</td>
+<td>$3$</td>
+<td>fails on the cone</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>the cone $\lvert\vec\varrho\,e^{i\theta_{\mathrm{pha}}}\rvert^{2} = \tau^{2}$</td>
+<td>$3$</td>
+<td>fails on the cone</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the domain on the subspaces).</strong> The polar decomposition exists on the whole of the punctured centre, punctured quaternion subspace and punctured anti-quaternion subspace, and it fails on the other three subspaces exactly on the origin and their nonzero zero divisors.</p>
+<p><strong>Proof.</strong> By the table, the norm of an element of each of the centre, $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ vanishes only at the origin: the centre is a field, the quaternion subspace is a division algebra, and the anti-quaternion subspace is its purely imaginary copy, where the norm is minus a sum of squares. On the other three subspaces the vanishing of the norm is one complex equation on the vector subspace and two real equations on each sector, defining the isotropic cone and the two null cones, and $\langle\tilde Q\rangle_{\natural}=0$ with $\tilde Q\neq0$ is exactly the zero-divisor condition.</p>
+<p>The three subspaces on which the polar word fails only at the origin are exactly the three that carry no nonzero zero divisor, which is the statement of <em>The Centre Subspace and the Vector Subspace</em>, <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em> and <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em> read through the polar decomposition. The intersection of the domain with the algebra is thus the complement of a single cone, and the trace of that cone on the subspaces is a single point on each of the centre, the quaternion subspace and the anti-quaternion subspace, the four-dimensional complex isotropic cone on the vector subspace, and a three-dimensional null cone on each sector.</p>
+<p>The behaviour of the word at the boundary completes the picture: along a path to the cone of $\mathbb{B}_{\Psi}$ the scale collapses and the word tends to the minimal idempotent $\tfrac{1}{2}(e_t+\vec{Ζ} i)$ with $\vec{Ζ}$ a unit real vector, Hermitian, of norm zero and idempotent. The boundary of the family of boosts is the family of minimal idempotents of the Hermitian subspace, and within $\mathbb{B}_{\Psi}$ the null cone is the cone over that family: every nonzero null element of the Hermitian half is a real multiple of a Hermitian minimal idempotent.</p>
+<p>The failure is of the four-factor word, not of the decomposition. On the cone the two-factor pair survives, with a Hermitian positive semidefinite factor and a partial isometry; the minimal idempotent above is its positive factor up to the scalar. The general statement is <em>The Polar Decomposition of a Biquaternion</em>, and the closed forms on the two sectors of the cone are <em>The Complete Polar Decomposition of a Non-Regular Biquaternion</em>.</p>
+<h2 id="the-action-on-the-two-halves">The Action on the Two Halves</h2>
+<p>The four factors are also an action. The <strong>two-sided operator</strong> of an invertible element is</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(\tilde Q_1)=\tilde Q\,\tilde Q_1\,\tilde Q^{*}.
+$$</p>
+<p>It is $\mathbb{C}$-linear and preserves each half, because</p>
+<p>$$
+\bigl(\tilde Q\tilde Q_1\tilde Q^{*}\bigr)^{*}=\tilde Q\tilde Q_1^{*}\tilde Q^{*}=\pm\,\tilde Q\tilde Q_1\tilde Q^{*}
+$$</p>
+<p>according as $\tilde Q_1^{*}=\pm\tilde Q_1$. Stability is a consequence of the involution, not of a norm-one hypothesis. The word factorises the action,</p>
+<p>$$
+\boxed{\; \mathrm{Sd}_{\tilde Q}=\varrho^{2}\,\mathrm{Sd}_{\tilde U_{\mathrm b}}\circ\mathrm{Sd}_{\tilde u_{\mathrm r}} \;},
+$$</p>
+<p>since the phase is central of modulus one and acts trivially, the scale multiplies every image by $\varrho^{2}$, and the two non-central factors act in the order rotor first, boost second.</p>
+<p>Stability belongs to the two-sided operator and not to multiplication: a nonzero central multiplier preserves a half only when it is real, so multiplication by a non-real central scalar moves $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ out of themselves, while the two-sided operator by any central scalar is the identity.</p>
+<h3 id="the-anti-hermitian-half-as-four-vectors">The Anti-Hermitian Half as Four-Vectors</h3>
+<p>An element of $\mathbb{B}_{\Phi}$ is written $\tilde Q_-=iq'_t\,e_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q\in\mathbb{R}^{3}$; write $a=q'_t$ and $\vec b=\vec q$ for its components. Its norm is the Lorentzian form</p>
+<p>$$
+\langle\tilde Q_-\rangle_{\natural}=-q_t'^{2}+\lvert\vec q\rvert^{2},
+$$</p>
+<p>of inertia $(3,1)$, with polarisation $g_-=-aa'+\vec b\cdot\vec b'$ and matrix $G_-=\operatorname{diag}(-1,1,1,1)$.</p>
+<p>For a norm-one element $\tilde U$, the matrix image has determinant one, so it lies in $SL(2,\mathbb{C})$, and</p>
+<p>$$
+\langle\mathrm{Sd}_{\tilde U}(\tilde Q_-)\rangle_{\natural}
+=\lvert\det\mathsf M_2(\tilde U)\rvert^{2}\langle\tilde Q_-\rangle_{\natural}
+=\langle\tilde Q_-\rangle_{\natural}.
+$$</p>
+<p>The action is a Lorentz transformation, proper and orthochronous because $SL(2,\mathbb{C})$ is connected and the map is continuous. Its kernel is $\{\pm e_t\}$ and both groups have real dimension six, so the image is all of $SO^{+}(1,3)$.</p>
+<p>The boost $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{bst}}}{2}+i\sinh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ acts by</p>
+<p>$$
+a'=a\cosh\theta_{\mathrm{bst}}-b_\parallel\sinh\theta_{\mathrm{bst}},\qquad
+b_\parallel'=b_\parallel\cosh\theta_{\mathrm{bst}}-a\sinh\theta_{\mathrm{bst}},\qquad
+\vec b_\perp'=\vec b_\perp,
+$$</p>
+<p>and the rotor fixes the time direction and applies the spatial rotation of angle $\theta_{\mathrm{rot}}$ about its axis to $\vec b$. A general norm-one element gives</p>
+<p>$$
+\Lambda_-(\theta_{\mathrm{bst}},\theta_{\mathrm{rot}})=B_-(\theta_{\mathrm{bst}},\vec u_{\mathrm b})\operatorname{diag}(1,\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})),
+$$</p>
+<p>with $B_-$ the $4\times4$ boost matrix and $\mathsf R$ the Rodrigues matrix. The rotation acts first. For a general element the action is $\varrho^{2}\Lambda_-$: a linear conformal transformation, of determinant $\varrho^{8}$, whose image is $CO^{+}(1,3)=\mathbb{R}_{&gt;0}\cdot SO^{+}(1,3)$. The Lorentz group and its double cover are in <em>Biquaternion Rotations and Lorentz Transformations</em>.</p>
+<h3 id="the-hermitian-half-as-a-congruence">The Hermitian Half as a Congruence</h3>
+<p>An element of $\mathbb{B}_{\Psi}$ is written $\tilde Q_+=q_t\,e_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^{3}$; write $a=q_t$ and $\vec b=\vec q'$ for its components. Its norm is</p>
+<p>$$
+\langle\tilde Q_+\rangle_{\natural}=q_t^{2}-\lvert\vec q'\rvert^{2},
+$$</p>
+<p>with $G_+=\operatorname{diag}(1,-1,-1,-1)=-G_-$. The two-sided operator is a congruence of the Hermitian matrix image by the invertible matrix $\mathsf M_2(\tilde Q)$. Sylvester's law of inertia applies: rank, inertia and causal type are preserved. The determinant scales,</p>
+<p>$$
+\det\mathsf M_2\bigl(\mathrm{Sd}_{\tilde Q}(\tilde Q_+)\bigr)=\varrho^{4}\langle\tilde Q_+\rangle_{\natural},
+$$</p>
+<p>and the boost acts by the same formulas with the opposite cross-term signs,</p>
+<p>$$
+a'=a\cosh\theta_{\mathrm{bst}}+b_\parallel\sinh\theta_{\mathrm{bst}},\qquad
+b_\parallel'=b_\parallel\cosh\theta_{\mathrm{bst}}+a\sinh\theta_{\mathrm{bst}}.
+$$</p>
+<p>The trace is invariant under the phase, the scale and the rotor, up to the factor $\varrho^{2}$ of the scale, and is changed by the boost. The invariant object is the pair of the determinant scaling and the inertia, not the spectrum.</p>
+<h3 id="the-two-halves-are-one-action">The Two Halves Are One Action</h3>
+<p>The central $i$ commutes with every element, so</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(i\tilde Q_+)=i\,\mathrm{Sd}_{\tilde Q}(\tilde Q_+),
+$$</p>
+<p>and multiplication by $i$ intertwines the two restrictions. The intertwiner is not an isometry: $\langle i\tilde Q_+\rangle_{\natural}=-\langle\tilde Q_+\rangle_{\natural}$, and in coordinates it is the reflection $D=\operatorname{diag}(1,-1,-1,-1)$, so the two forms are opposite. The two boost matrices satisfy</p>
+<p>$$
+B_-=D\,B_+\,D=B_+^{-1},
+$$</p>
+<p>and the rotor matrix and the scale are the same in both halves. The sign of the form is opposite, the causal type is the same, and the null cone $a^{2}=\lvert\vec b\rvert^{2}$ is common.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>image on either half</th>
+<th>kernel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}^{\times}$</td>
+<td>$CO^{+}(1,3)$</td>
+<td>$\mathrm{U}(1)=\{\omega:\lvert\omega\rvert=1\}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}^{\times}_1\cong SL(2,\mathbb{C})$</td>
+<td>$SO^{+}(1,3)$</td>
+<td>$\{\pm e_t\}$</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(\mathbb{B})\cong \mathrm{U}(2)$</td>
+<td>$SO(3)$</td>
+<td>$\mathrm{U}(1)$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-infinitesimal-split">The Infinitesimal Split</h3>
+<p>Differentiating at the identity separates the two kinds of factor. For a rotor direction $\mathcal R=\frac{1}{2}\vec u_{\mathrm r}$, real and pure, the rotor path $\tilde u(\epsilon)=e_t+\epsilon\mathcal R+O(\epsilon^{2})$ gives</p>
+<p>$$
+\mathrm{Sd}_{\tilde u(\epsilon)}(\tilde Q_1)=\tilde Q_1+\epsilon\,[\mathcal R,\tilde Q_1]+O(\epsilon^{2}),
+$$</p>
+<p>a commutator. For a boost direction $\mathcal H=\frac{i}{2}\vec u_{\mathrm b}$, imaginary and pure, the boost path $\tilde U(\epsilon)=e_t+\epsilon\mathcal H+O(\epsilon^{2})$ gives</p>
+<p>$$
+\mathrm{Sd}_{\tilde U(\epsilon)}(\tilde Q_1)=\tilde Q_1+\epsilon\,\{\mathcal H,\tilde Q_1\}+O(\epsilon^{2}),
+$$</p>
+<p>an anticommutator. The phase direction $ie_t$ gives zero. The commutator and the anticommutator are the two summands of the Cartan decomposition $\mathfrak{sl}(2,\mathbb{C})=\mathfrak{su}(2)\oplus\mathfrak{p}$, which the Cartan pairing records at the level of the element. The action therefore reproduces, infinitesimally, the same split the word exhibits algebraically.</p>
+<h2 id="which-subspaces-the-hermitian-pair-preserves">Which Subspaces the Hermitian Pair Preserves</h2>
+<p>Every two-sided operator preserves the two halves. A general two-sided operator does not preserve the other four remarkable subspaces; it does exactly when the element is a central multiple of a real unit quaternion. The table records, for a general unit and for a real unit quaternion, whether the image of a general element of the subspace lies in the same subspace.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>$\mathrm{Sd}_{\tilde Q}$, general unit $\tilde Q$</th>
+<th>$\mathrm{Sd}_{\tilde u}$, real unit quaternion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$ (centre)</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$ (vector, $6$-dimensional)</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$ (real quaternions)</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$ (antiquaternions)</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$ (Hermitian)</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$ (anti-Hermitian)</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two sectors are preserved for every element. For a general unit the other four are not preserved, and the theorem below identifies exactly when they are.</p>
+<p><strong>Theorem (which operators preserve the whole subspace structure).</strong> Let $\tilde Q$ be an invertible element with polar word $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$, where $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho\omega$ with $\varrho&gt;0$ and $\omega$ central of modulus one, $\tilde U_{\mathrm b}$ is Hermitian positive of unit norm and $\tilde u_{\mathrm r}$ is a unit real quaternion. The following are equivalent:</p>
+<ol>
+<li>the two-sided operator $\mathrm{Sd}_{\tilde Q}$ maps each of the six remarkable subspaces to itself;</li>
+<li>$\tilde U_{\mathrm b}=e_t$;</li>
+<li>$\tilde Q=A\tilde u_{\mathrm r}$ with $A$ central and $\tilde u_{\mathrm r}$ a unit real quaternion;</li>
+<li>$\tilde Q\tilde Q^{*}$ is a positive real multiple of $e_t$.</li>
+</ol>
+<p>When they hold, $\mathrm{Sd}_{\tilde Q}=\lvert A\rvert^{2}\mathrm{Sd}_{\tilde u_{\mathrm r}}$ is a dilation composed with a rotation of the vector space, and every remarkable subspace is preserved.</p>
+<p><strong>Proof.</strong> $(3)\Rightarrow(4)$: for $\tilde Q=A\tilde u_{\mathrm r}$ one has $\tilde Q\tilde Q^{*}=\lvert A\rvert^{2}\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{*}=\lvert A\rvert^{2}e_t$, since a real unit quaternion satisfies $\tilde u_{\mathrm r}^{*}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{-1}$. $(4)\Rightarrow(3)$: if $\tilde Q\tilde Q^{*}=\lambda e_t$ with $\lambda&gt;0$ then $\lvert\langle\tilde Q\rangle_{\natural}\rvert=\lambda$; the element $\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ the principal square root of $\langle\tilde Q\rangle_{\natural}$, has norm one and Hermitian square $e_t$, hence is a unit real quaternion $\tilde u_{\mathrm r}$, and $\tilde Q$ is of the form $(3)$. $(2)\Leftrightarrow(3)$ is immediate from the word. $(3)\Rightarrow(1)$: the central factor contributes the dilation, which preserves every subspace, and $\mathrm{Sd}_{\tilde u_{\mathrm r}}$ is the rotation of the vector space, which does the same. $(1)\Rightarrow(4)$: if the centre is preserved then $\tilde Q\tilde Q^{*}$ is central; that element is Hermitian positive, and a central Hermitian positive element of the algebra is a positive real multiple of $e_t$.</p>
+<p>On the unit-norm slice the operators preserving the subspace structure are those of the unit real quaternions, modulo the sign, and they form $SO(3)$, of real dimension three; with the dilations admitted they form $\mathbb{R}_{&gt;0}\times SO(3)$, of real dimension four. The rotation group sits inside the six-dimensional operator group as the rotations sit inside the Lorentz group, and the remaining three dimensions are the boosts, which move the centre, the vector subspace and the two halves.</p>
+<h2 id="the-four-conjugations-on-the-polar-data">The Four Conjugations on the Polar Data</h2>
+<p>The domain is invariant under the four conjugations, since each of them carries the norm to the norm or to its conjugate,</p>
+<p>$$
+\langle\tilde{Q}^{\natural}\rangle_{\natural} = \langle\tilde{Q}\rangle_{\natural} , \qquad \langle\overline{\tilde{Q}}\rangle_{\natural} = \overline{\langle\tilde{Q}\rangle_{\natural}} , \qquad \langle\tilde{Q}^{*}\rangle_{\natural} = \overline{\langle\tilde{Q}\rangle_{\natural}} , \qquad \langle\tilde{Q}^{\flat}\rangle_{\natural} = \overline{\langle\tilde{Q}\rangle_{\natural}} ,
+$$</p>
+<p>so a vanishing norm stays vanishing and a non-vanishing one stays non-vanishing. The factors themselves transform as follows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>conjugation</th>
+<th>the scale $\varrho$</th>
+<th>the phase angle $\theta_{\mathrm{pha}}$</th>
+<th>the boost</th>
+<th>the rotor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\overline{\tilde{Q}}$</td>
+<td>unchanged</td>
+<td>$-\theta_{\mathrm{pha}}$</td>
+<td>$\tilde U_{\mathrm b}^{\natural}$</td>
+<td>$\tilde u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\tilde{Q}^{\natural}$</td>
+<td>unchanged</td>
+<td>unchanged</td>
+<td>$\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}^{\natural}\tilde u_{\mathrm r}$</td>
+<td>$\tilde u_{\mathrm r}^{-1}$</td>
+</tr>
+<tr>
+<td>$\tilde{Q}^{*}$</td>
+<td>unchanged</td>
+<td>$-\theta_{\mathrm{pha}}$</td>
+<td>$\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$</td>
+<td>$\tilde u_{\mathrm r}^{-1}$</td>
+</tr>
+<tr>
+<td>$\tilde{Q}^{\flat}$</td>
+<td>unchanged</td>
+<td>$-\theta_{\mathrm{pha}}$</td>
+<td>$\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$</td>
+<td>$-\tilde u_{\mathrm r}^{-1}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The complex conjugation is the one that preserves the shape of the word. Its effect is the coefficientwise conjugation of each factor, and since the rotor is a real quaternion and the boost has one real and three purely imaginary coefficients,</p>
+<p>$$
+\overline{\tilde{Q}} = \varrho\,\omega^{-1}\,\tilde U_{\mathrm b}^{\natural}\,\tilde u_{\mathrm r} ,
+$$</p>
+<p>which is a polar word again: the scale is unchanged, the phase is reversed, the rotor is unchanged, and the boost is replaced by its quaternion conjugate. The quaternion conjugate of a boost is a boost — it is the inverse, with the same rapidity and the opposite axis — so the complex conjugation acts on the polar data by reversing the phase and reflecting the boost axis, and it fixes the rotor. Verified to $1.1\times10^{-14}$ over $300$ elements, together with the positivity of $\tilde U_{\mathrm b}^{\natural}$.</p>
+<p>The quaternion conjugation is the one that reverses the order of the two non-central factors. It keeps the modulus, since $\langle\tilde Q\rangle_{\natural}$ is invariant, and it gives</p>
+<p>$$
+\tilde{Q}^{\natural} = \varrho\,\omega\,\tilde u_{\mathrm r}^{-1}\,\tilde U_{\mathrm b}^{-1} ,
+$$</p>
+<p>with $\tilde U_{\mathrm b}^{-1} = \tilde U_{\mathrm b}^{\natural}$, so the word of $\tilde Q^{\natural}$ is the word of the inverse of the unit-norm part. Read in the standard order, it has the same scale and the same phase, the boost $\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}^{\natural}\tilde u_{\mathrm r}$ and the rotor $\tilde u_{\mathrm r}^{-1}$: the rapidity is unchanged, the boost axis is rotated by the rotor and reversed, and the rotation angle is reversed. Verified over $300$ elements, the word to $2.1\times10^{-14}$, its boost to $9.8\times10^{-15}$ and its rotor to $2.6\times10^{-15}$.</p>
+<p>The Hermitian conjugation and the reversal reverse the order of the two factors and negate the phase. The Hermitian conjugate of the word is</p>
+<p>$$
+\tilde{Q}^{*} = \varrho\,\omega^{-1}\,\tilde u_{\mathrm r}^{-1}\,\tilde U_{\mathrm b} ,
+$$</p>
+<p>verified to $1.1\times10^{-14}$ over $300$ elements: the scale is unchanged, the phase is reversed, and the two non-central factors appear in the reversed order, with the boost on the right. Read in the standard order, its boost is $\tilde u_{\mathrm r}^{-1}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ — the same rapidity about the rotor-rotated axis — and its rotor is $\tilde u_{\mathrm r}^{-1}$, verified to $1.7\times10^{-14}$ and $3.6\times10^{-15}$.</p>
+<p>The reversal is the Hermitian conjugate followed by the central sign, $\tilde{Q}^{\flat} = -\tilde{Q}^{*}$, and the central sign is a factor of the word: multiplying a unit-norm element by $-e_t$ leaves the scale, the phase and the boost in place, since $(-e_t)$ commutes and the Hermitian positive factor of $-\tilde Q$ is that of $\tilde Q$, and it negates the rotor. So the reversal has the same scale, the same phase and the same boost as the Hermitian conjugate, and its rotor is $-\tilde u_{\mathrm r}^{-1}$, verified to $3.6\times10^{-15}$: the same rotation read on the other sheet of the double cover, which is why the two words are the same only up to the sign of the rotor.</p>
+<h2 id="worked-examples">Worked Examples</h2>
+<p><strong>The centre.</strong> For $\tilde{Q} = 1.2-0.5i$, the norm is $1.19-1.2i$, the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}} = 1.2-0.5i$, so $\varrho = 1.3$ and $\theta_{\mathrm{pha}} = -0.394791120$, and the two non-central factors are $\tilde U_{\mathrm b} = \tilde u_{\mathrm r} = e_t$. The argument of $Q_t$ lies in the branch interval, so the rotor is $+e_t$ and not $-e_t$. The reconstruction error is $1.1\times10^{-16}$.</p>
+<p><strong>The quaternion subspace.</strong> For $\tilde q = 0.7+1.1\vec e_x-0.4\vec e_y+0.9\vec e_z$ the norm is the positive real $2.67$, so $\theta_{\mathrm{pha}} = 0$, the boost is $e_t$, and the rotor is the normalised element,</p>
+<p>$$
+\tilde u_{\mathrm r} = 0.428393043\,e_t+0.673189067\,\vec e_x-0.244796025\,\vec e_y+0.550791055\,\vec e_z ,
+$$</p>
+<p>of angle $\theta_{\mathrm{rot}} = 2.256165420$ about the axis $(0.745014008,-0.270914185,0.609556915)$, with $\varrho = 1.634013464$.</p>
+<p><strong>The anti-quaternion subspace.</strong> The same element multiplied by $i$ has norm $-2.67$, so $\theta_{\mathrm{pha}} = \pi/2$, the boost is again $e_t$, and the rotor is the same unit real quaternion; only the phase has moved, by the quarter turn.</p>
+<p><strong>The real vector block.</strong> For $\vec\varrho\,e^{i\theta_{\mathrm{pha}}} = 0.6\vec e_x-0.8\vec e_z$ the norm is $+1$, so $\varrho = 1$, $\theta_{\mathrm{pha}} = 0$, the boost is $e_t$, and the rotor is the direction $\vec\varrho\,e^{i\theta_{\mathrm{pha}}}$ itself, of angle $\pi$ about the axis $(0.6,0,-0.8)$: the half turn of the proposition, with a trivial boost. The same direction multiplied by $i$ has norm $-1$, hence $\theta_{\mathrm{pha}} = \pi/2$, the same boost and the same rotor.</p>
+<p><strong>A generic complex vector.</strong> For $\vec Q = (0.9+0.4i)\vec e_x+(0.2-0.7i)\vec e_y+0.5\vec e_z$ the norm is complex, $0.45+0.44i$, and the phase is free: $\varrho = 0.793325128$, $\theta_{\mathrm{pha}} = 0.387081341$. The boost has rapidity $\theta_{\mathrm{bst}} = 1.681781019$ about the axis $(0.428682140,0.244961223,-0.869612340)$, the rotor has angle $\theta_{\mathrm{rot}} = \pi$ about the axis $(0.902525976,-0.072463835,0.424494823)$, and the two axes are orthogonal, their dot product being $1.6\times10^{-16}$. The reconstruction error is $1.2\times10^{-16}$.</p>
+<p><strong>A definite Hermitian element.</strong> For $\tilde U_{\mathrm b} = \cosh0.9\,e_t+i\sinh0.9\,\vec u$ with $\vec u = (1,1,1)/\sqrt3$, of norm one, the half-rapidity is the $0.9$ of the element and the rapidity is $1.8$; the polar data are $\varrho = 1$, $\theta_{\mathrm{pha}} = 0$, the boost equal to the element and the rotor $e_t$: the element is its own boost, which is the row $N&gt;0$ of the Hermitian subspace. The negated element has the same boost and the rotor $-e_t$.</p>
+<p><strong>The product of two boosts.</strong> For the boost of rapidity $0.7$ about $\vec e_x$ and the boost of rapidity $0.5$ about $\vec e_y$, the product has norm one, so $\varrho = 1$ and $\theta_{\mathrm{pha}} = 0$, and its polar data are a boost of rapidity $0.882520256$ about the axis $(0.854013219,0.520251306,0)$ and a rotor of angle $0.164398032$ about $-\vec e_z$. The rapidity satisfies $\cosh\theta_{\mathrm{bst}} = \cosh0.7\cosh0.5$ to $9.8\times10^{-13}$, the two axes being orthogonal, and the rotor angle satisfies $\tan\tfrac{\theta_{\mathrm{rot}}}{2} = \sinh0.35\sinh0.25/(\cosh0.35\cosh0.25)$ to $2.8\times10^{-13}$.</p>
+<h2 id="summary">Summary</h2>
+<p>The polar decomposition of a biquaternion of non-vanishing norm is read against the six remarkable subspaces by its four exponents. For a generic word, the four exponents lie one in each of the four coordinate blocks — the scale in the real scalar block, the phase in the imaginary scalar block, the rotor in the real vector block, the boost in the imaginary vector block — and the four blocks are the four Clifford grades, of which the word uses the scalar, the pseudoscalar, the vector and the bivector. With $i\vec e_x,i\vec e_y,i\vec e_z$ as the three generators, the scale is the scalar, the phase the pseudoscalar, the boost the Clifford vector and the rotor the bivector, and the order of the word is not the order of the grades.</p>
+<p>Because each nonzero element of a block lies in exactly three of the six subspaces and each subspace is the sum of two blocks, each exponent of a generic word lies in exactly three subspaces and each subspace carries exactly two of them. The centre carries the two central exponents, the vector subspace the two axial ones, and the four mixed subspaces separate the pairs: the quaternion subspace carries the scale and the rotor, the anti-quaternion subspace the phase and the boost, the Hermitian subspace the scale and the boost, the anti-Hermitian subspace the phase and the rotor. The Hermitian split of the incidence reproduces the Hermitian split of the Cartan pairing.</p>
+<p>The polar data of an element of a subspace follow from its norm. The phase is free on exactly the two subspaces whose norm is complex, the centre and the vector subspace, frozen at $0$ and $\pi/2$ on the two halves and two-valued on the two sectors. The boost is trivial on the centre and on the two halves; the rotor is a sign on the centre and on the definite branch of each sector; and the vector subspace is rigid, every one of its non-null elements having a half-turn rotor, with the boost trivial or its axis orthogonal to the rotor axis.</p>
+<p>The two products of the series are the product of two boosts, which is a boost times a rotor with the classical rapidity and the Thomas-Wigner angle, and the word of a pure vector, whose unit-norm part is a root of $-1$ with a half-turn rotor, the boost being trivial or its axis orthogonal to the rotor axis. The domain is the complement of the null cone, and its trace on the subspaces is a single point on each of the centre, the quaternion subspace and the anti-quaternion subspace, the complex isotropic cone on the vector subspace, and the two null cones on the sectors; the polar word fails on a subspace exactly on the origin or its nonzero zero divisors. The four conjugations preserve the domain, and the complex conjugation preserves the shape of the word, reversing the phase and reflecting the boost axis while fixing the rotor. The word also acts: the two-sided operator $\mathrm{Sd}_{\tilde Q}(\tilde Q_1)=\tilde Q\tilde Q_1\tilde Q^{*}$ preserves both halves for every invertible element, factorises as $\varrho^{2}\mathrm{Sd}_{\tilde U_{\mathrm b}}\circ\mathrm{Sd}_{\tilde u_{\mathrm r}}$, sends the phase to the identity and the scale to a dilation, and reads as a proper orthochronous Lorentz transformation on the anti-Hermitian half and as a congruence on the Hermitian one. The central $i$ intertwines the two readings as an anti-isometry, the two boost matrices satisfy $B_-=DB_+D=B_+^{-1}$, and the image of the group of invertibles is $CO^{+}(1,3)$. All six remarkable subspaces are preserved exactly for the central multiples of the real unit quaternions; on the unit-norm slice those operators form $SO(3)$, and with the dilations admitted $\mathbb{R}_{&gt;0}\times SO(3)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde{Q} = \varrho \omega \tilde U_{\mathrm b}\tilde u_{\mathrm r}$</td>
+<td>the polar decomposition, four factors</td>
+</tr>
+<tr>
+<td>$\varrho$, $\omega$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$</td>
+<td>scale, central phase, Hermitian positive boost, unit real quaternion rotor</td>
+</tr>
+<tr>
+<td>$\varrho\,e^{i\theta_{\mathrm{pha}}} = \varrho\omega = \sqrt{\langle\tilde{Q}\rangle_{\natural}}$</td>
+<td>the complex modulus, $\langle\tilde{Q}\rangle_{\natural}$ the biquaternion norm</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{pha}}$</td>
+<td>the phase angle, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$</td>
+</tr>
+<tr>
+<td>$\ln \varrho$, $i\theta_{\mathrm{pha}}$, $i\tfrac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$, $\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$</td>
+<td>the four exponents of the word</td>
+</tr>
+<tr>
+<td>$A_1 = \mathbb{R}e_t$</td>
+<td>the real scalar block, home of the scale exponent</td>
+</tr>
+<tr>
+<td>$A_2 = \mathbb{R}(ie_t)$</td>
+<td>the imaginary scalar block, home of the phase exponent</td>
+</tr>
+<tr>
+<td>$B_1 = \operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$</td>
+<td>the real vector block, home of the rotor exponent</td>
+</tr>
+<tr>
+<td>$B_2 = \operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\}$</td>
+<td>the imaginary vector block, home of the boost exponent</td>
+</tr>
+<tr>
+<td>$i\vec e_x$, $i\vec e_y$, $i\vec e_z$</td>
+<td>the Clifford generators, $\mathbb{B}\cong\mathrm{Cl}_{3,0}$</td>
+</tr>
+<tr>
+<td>grade $0$, $1$, $2$, $3$</td>
+<td>the scalar, the Clifford vector, the bivector, the pseudoscalar</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{C}$, $\mathbb{B}_{V}$</td>
+<td>the centre $A_1\oplus A_2$ and the vector subspace $B_1\oplus B_2$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$, $\mathbb{B}_{iH}$</td>
+<td>the quaternion subspace $A_1\oplus B_1$ and the anti-quaternion subspace $A_2\oplus B_2$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
+<td>the Hermitian subspace $A_1\oplus B_2$ and the anti-Hermitian subspace $A_2\oplus B_1$</td>
+</tr>
+<tr>
+<td>$\sigma$, $\vec w$</td>
+<td>the scalar and the real vector of an element $\sigma e_t+i\vec w$ of the Hermitian subspace</td>
+</tr>
+<tr>
+<td>$\tau$, $\vec\varrho\,e^{i\theta_{\mathrm{pha}}}$</td>
+<td>the scalar and the real vector of an element $i\tau e_t+\vec\varrho\,e^{i\theta_{\mathrm{pha}}}$ of the anti-Hermitian subspace</td>
+</tr>
+<tr>
+<td>$\mathrm{Sp}(1)$</td>
+<td>the group of unit real quaternions, the rotor set</td>
+</tr>
+<tr>
+<td>$\mathcal{A}$</td>
+<td>the axis sphere, the unit vectors of $\mathbb{R}^3$</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{bst}}$, $\vec u_{\mathrm b}$</td>
+<td>rapidity and unit axis of the boost</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$</td>
+<td>rotation angle and unit axis of the rotor</td>
+</tr>
+<tr>
+<td>${}^{\natural}$, $\bar{\cdot}$, ${}^{*}$, ${}^{\flat}$</td>
+<td>quaternion, coefficientwise, Hermitian conjugation and reversal</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_{\tilde Q}(\tilde Q_1)=\tilde Q\tilde Q_1\tilde Q^{*}$</td>
+<td>the two-sided operator, the action of $\tilde Q$ on the algebra</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_{\tilde Q}$ preserves all six subspaces</td>
+<td>exactly for $\tilde Q=A\tilde u_{\mathrm r}$, $A$ central, $\tilde u_{\mathrm r}$ a unit real quaternion</td>
+</tr>
+<tr>
+<td>$B_\pm$, $CO^{+}(1,3)$</td>
+<td>the $4\times4$ boost matrices on the two halves and the linear conformal group</td>
+</tr>
+<tr>
+<td>$\mathsf{M}_2$</td>
+<td>the matrix model $\mathbb{B}\cong\mathsf{M}_2(\mathbb{C})$, with $\langle\tilde{Q}\rangle_{\natural} = \det\mathsf{M}_2(\tilde{Q})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>, for the four factors, their closed forms, the count $1+1+3+3$, the order of the factors and the branch of the modulus.</li>
+<li><a href="the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>, for the two-factor pair on the whole algebra, its uniqueness, its continuity and its behaviour at the null cone and at the origin.</li>
+<li><a href="the-complete-polar-decomposition-of-a-non-regular-biquaternion.html">The Complete Polar Decomposition of a Non-Regular Biquaternion</a>, for the closed forms of the pair on the two sectors of the cone.</li>
+<li><em>The Polar Decomposition in Subspaces</em>, for the same restriction read stratum by stratum in the companion series: the norm of each subspace, the criteria for a trivial boost and a trivial rotor, and the worked examples of every sector. Its boost has rapidity $\theta_{\mathrm{bst}}$ and the sign $-i$, where the maths series has rapidity $\tfrac{\theta_{\mathrm{bst}}}{2}$ and the sign $+i$ in the same closed form, so for the same element the parameter of the maths series is twice the one used there; the sign of the imaginary unit is the orientation of the axis and carries nothing more.</li>
+<li><em>The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions</em>, for the Hermitian positive and $*$-unitary factors, and for the split of the exponents into $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ that the incidence of this article reproduces.</li>
+<li><em>The Hamilton Root Pairing of the Polar Decomposition of Biquaternions</em> and <em>The Quaternion Pairing of the Polar Decomposition of Biquaternions</em>, for the two partial pairings of the same four factors and their domains, which are the two regroupings the incidence of this article does not see.</li>
+<li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, <a href="the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a> and <a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the six subspaces one by one, their bases, their dimensions, their elements and their ideals.</li>
+<li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, for the four coordinate blocks, the intersections, the lattice of the fixed spaces and the action of the conjugations on the subspaces.</li>
+<li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, <a href="the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a> and <a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the three decompositions the conjugations cut out.</li>
+<li><a href="the-plain-bilinear-product.html">The Biquaternion Algebra</a>, for the algebra, the four conjugations and the norm.</li>
+<li><a href="two-sided-operators-on-the-regular-stratum.html">Two-Sided Operators on the Regular stratum</a>, for the two-sided operator as an operator, its kernel $U(1)$, its image $CO^{+}(1,3)$ and the factor-by-factor word.</li>
+<li><a href="biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a>, for the Lorentz group, its double cover and the reflections.</li>
+<li><a href="algebra-and-element-conventions.html">Conventions in Mathematics</a>, for the symbols, the root convention and the $*$-unitary convention.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
