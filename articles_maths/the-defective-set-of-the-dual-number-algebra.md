@@ -201,13 +201,13 @@ $$
 \mathcal S=\{B^2=0\}, \qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-and it splits into three strata, exactly as in *The Jordan Basis of a Non-Radial Biquaternion*:
+and the conditions $\vec Q=0$ and $Q_t=0$ give the cases of *The Jordan Basis of a Non-Radial Biquaternion*:
 
-| stratum of $\mathcal S$ | condition | minimal polynomial | Jordan type | defect |
+| condition | stratum | minimal polynomial | Jordan type | defect |
 |---|---|---|---|---|
-| scalar | $\vec Q=0$ | $X-Q_t$ | $(1,1,1,1)$ | semisimple |
-| nilpotent | $\vec Q\neq0$, $Q_t=0$ | $X^2$ | $(2,2)$ | defective |
-| unipotent | $\vec Q\neq0$, $Q_t\neq0$ | $(X-Q_t)^2$ | $(2,2)$ | defective |
+| $\vec Q=0$, $Q_t\neq0$ | $\Sigma_{10}$ | $X-Q_t$ | $(1,1,1,1)$ | semisimple |
+| $\vec Q\neq0$, $Q_t=0$ | $\Sigma_{00}$ | $X^2$ | $(2,2)$ | defective |
+| $\vec Q\neq0$, $Q_t\neq0$ | $\Sigma_{10}$ | $(X-Q_t)^2$ | $(2,2)$ | defective |
 
 **The nilpotent cone.** The nilpotent cone in the strict sense is
 
@@ -223,7 +223,7 @@ It contains the origin, which is scalar and semisimple, and the non-zero nilpote
 
 | $\mathbb{B}$ | $\mathbb{C}_{\mathrm{dln}}$ |
 |---|---|
-| centre $\mathbb{C}e_t$, scalar stratum $\vec Q=0$ | real axis $R\cdot1$, semisimple stratum $b=0$ |
+| centre $\mathbb{C}e_t$, scalar elements $\vec Q=0$ | real axis $R\cdot1$, semisimple stratum $b=0$ |
 | nilpotent stratum $\vec Q\neq0$, $Q_t=0$ | nilpotent stratum $a=0$, $b\neq0$ |
 | unipotent stratum $\vec Q\neq0$, $Q_t\neq0$ | unipotent stratum $a\neq0$, $b\neq0$ |
 | non-radial cone $\mathcal S$, complex dimension $3$ | defective set $D$, real dimension $2$ |
@@ -233,7 +233,7 @@ It contains the origin, which is scalar and semisimple, and the non-zero nilpote
 
 **The differences.** Three differences are differences of dimension. The biquaternion defect sits inside the proper hypersurface $\mathcal S$ of a four-complex-dimensional algebra, and there are Radial biquaternions off $\mathcal S$; the dual defect is the complement of a real line in a two-real-dimensional algebra, and there are no Radial elements. The biquaternion defect has Jordan type $(2,2)$ on a four-dimensional space with a two-dimensional eigenspace; the dual defect has type $(2)$ on a two-dimensional space with a one-dimensional eigenspace. The semisimple stratum in $\mathbb{B}$ is the centre $\mathbb{C}e_t$; in $\mathbb{C}_{\mathrm{dln}}$ it is the real axis $R\cdot1$, which is not the centre because the algebra is commutative. What the cases share is the local structure: the algebra generated at a defective dual point is $R[Q]=R[X]/(X^2)$, with $Q-a=b\varepsilon$ nilpotent and non-zero, and at a defective biquaternion point it is $\mathbb{C}[\vec Q]=\mathbb{C}[X]/(X^2)$ on each of the two blocks; the defect is the single Jordan block of that local algebra.
 
-*Proof.* The biquaternion strata and Jordan types are *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*; the dual strata and types are the theorems of this article. The dimension counts are those of $\mathcal S$ (one complex equation in four complex coordinates) and of $D$ (the complement of a real line in the real plane).
+*Proof.* The biquaternion conditions and Jordan block types are *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Strata*; the dual strata and types are the theorems of this article. The dimension counts are those of $\mathcal S$ (one complex equation in four complex coordinates) and of $D$ (the complement of a real line in the real plane).
 
 ## Summary
 
@@ -241,7 +241,7 @@ The defective set of the dual-number algebra is $D=\{a+b\varepsilon:b\neq0\}=\ma
 
 Off the real axis the eigenspace is the line $R\varepsilon$, the generalized eigenspace is everything, and the operator is the single block $J_2(a)$ in the basis $(\varepsilon,b^{-1})$. There is no eigenbasis; the eigenvector line is canonical but the Jordan chain is not, the general basis being $(\lambda\varepsilon,\lambda b^{-1}+\mu\varepsilon)$ with $\lambda\neq0$. In the module picture, $M_Q$ is $R[X]/(X-a)\oplus R[X]/(X-a)$ when $b=0$ and the indecomposable $R[X]/((X-a)^2)$ when $b\neq0$; the defect is the non-splitting of $0\to R\varepsilon\to M_Q\to\mathbb{C}_{\mathrm{dln}}/R\varepsilon\to0$.
 
-The polar decomposition $Q=ru\exp(s\varepsilon)$ exposes the defect as the parabolic angle: $r=|a|$ and $u=\operatorname{sgn}(a)$ are blind to it, and $Q$ is defective exactly when $s\neq0$; it is defined on the group of invertibles and fails on the nilpotent stratum, where the scale vanishes. The biquaternion cone has the same three strata, with the origin of its nilpotent cone as the semisimple vertex; the dual algebra is the two-dimensional local model of one Jordan block, with type $(2)$ in place of $(2,2)$.
+The polar decomposition $Q=ru\exp(s\varepsilon)$ exposes the defect as the parabolic angle: $r=|a|$ and $u=\operatorname{sgn}(a)$ are blind to it, and $Q$ is defective exactly when $s\neq0$; it is defined on the group of invertibles and fails on the nilpotent stratum, where the scale vanishes. The biquaternion cone has the same conditions, with the origin of its nilpotent cone as the semisimple vertex; the dual algebra is the two-dimensional local model of one Jordan block, with type $(2)$ in place of $(2,2)$.
 
 ## Summary of Notation
 
@@ -274,7 +274,7 @@ The polar decomposition $Q=ru\exp(s\varepsilon)$ exposes the defect as the parab
 - [Dual-Numbers Linear Representations](dual-numbers-linear-representations.html), for the regular representation.
 - [Radial and Non-Radial Splits in the Dual-Number Algebra](radial-and-non-radial-splits-in-the-dual-number-algebra.html), for the characteristic polynomial, the minimal polynomial dichotomy and the one-term decomposition.
 - [Relations between the Dual Norm and Non-Radiality](relations-between-the-dual-norm-and-non-radiality.html), for the comparison of the norm and the defect.
-- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the three strata of the biquaternion non-radial cone.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the conditions inside the two Non-Radial strata.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for semisimplicity, defect and the additive decomposition.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the structure theorem behind the module picture.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (2nd edition, Cambridge University Press, 2013), for the Jordan form and the geometric multiplicity.

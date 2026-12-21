@@ -143,7 +143,7 @@ $$
 z=t\,e_+ + t\,e_-,
 $$
 
-but the two coefficients are equal: the terms are not separated by the spectrum and the splitting is not unique. The axis is the fixed algebra of the conjugation and the analogue of the scalar stratum of the biquaternion algebra. Its elements are central and semisimple, so the axis is a stratum of the spectral condition, not a failure of the algebra.
+but the two coefficients are equal: the terms are not separated by the spectrum and the splitting is not unique. The axis is the fixed algebra of the conjugation and the analogue of the scalar elements of the biquaternion algebra. Its elements are central and semisimple, so the axis is a stratum of the spectral condition, not a failure of the algebra.
 
 ## What the Spectral Condition Sees
 

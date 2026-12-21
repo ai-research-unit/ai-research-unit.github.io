@@ -40,14 +40,14 @@ No finite boost sends a state to the trace-zero plane, because the denominator n
 
 | | material | informational |
 |---|---|---|
-| the degenerate element | the Jordan part, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}=0$ with $\vec Q\neq0$ | $\tilde{Ϛ}_\Psi=\frac12e_t$ |
+| the degenerate element | the non-scalar part, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}=0$ with $\vec Q\neq0$ | $\tilde{Ϛ}_\Psi=\frac12e_t$ |
 | what degenerates | the eigenvalues and the eigenbasis | the eigenvalues only |
 | the minimal polynomial | quadratic | linear |
 | reached by | a complex isotropic momentum | nothing; it is the centre |
 | the flow there | polynomial in the parameter | the identity |
 | the physical name | an exceptional point of a generator | the maximally mixed state |
 
-On the real slice $B^{2}$ is a sum of three real squares and vanishes only at $\vec Q=0$, so a real four-momentum is on the open stratum or the rest line and never on the Jordan part; the informational point is a real element of a real three-dimensional ball that every observer can name. There the eigenvalues coalesce *and* the eigenbasis disappears (quadratic minimal polynomial, dual-number centraliser, double pole in the inverse, polynomial flow); here they coalesce and the eigenbasis becomes everything (scalar element, linear minimal polynomial, inverse a multiple of itself, identity flow). The material sector is non-compact with a complexified degenerate locus; the informational sector is compact, the ball bounded and its group $U(2)$, with a degenerate locus in the real interior. A single notion of exceptional point for both sectors does not exist, and the reason is the sign of the norm.
+On the real slice $B^{2}$ is a sum of three real squares and vanishes only at $\vec Q=0$, so a real four-momentum is on the open stratum or the rest line and never on the non-scalar part; the informational point is a real element of a real three-dimensional ball that every observer can name. There the eigenvalues coalesce *and* the eigenbasis disappears (quadratic minimal polynomial, dual-number centraliser, double pole in the inverse, polynomial flow); here they coalesce and the eigenbasis becomes everything (scalar element, linear minimal polynomial, inverse a multiple of itself, identity flow). The material sector is non-compact with a complexified degenerate locus; the informational sector is compact, the ball bounded and its group $U(2)$, with a degenerate locus in the real interior. A single notion of exceptional point for both sectors does not exist, and the reason is the sign of the norm.
 
 ## What the Article Does Not Claim
 

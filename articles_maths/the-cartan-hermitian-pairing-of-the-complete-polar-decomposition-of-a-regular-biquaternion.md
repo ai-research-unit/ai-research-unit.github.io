@@ -406,7 +406,7 @@ $$
 \mathsf M(\tilde Q)=\mathsf M(\tilde H)\,\mathsf M(\tilde V),
 $$
 
-with $\mathsf M(\tilde H)$ positive definite of determinant $\varrho^2$ and $\mathsf M(\tilde V)$ $*$-unitary. The matrix factorization is the polar decomposition of $\mathrm{GL}_2(\mathbb{C})$. It does not require diagonalizability, which is why it survives on the Jordan part.
+with $\mathsf M(\tilde H)$ positive definite of determinant $\varrho^2$ and $\mathsf M(\tilde V)$ $*$-unitary. The matrix factorization is the polar decomposition of $\mathrm{GL}_2(\mathbb{C})$. It does not require diagonalizability, which is why it survives on the non-scalar part.
 
 ### The Unipotent Product
 
@@ -434,7 +434,7 @@ $$
 
 which is $Q_t$ times a unipotent element. This is the sector condition in the pairing.
 
-**Proposition (the factors are not unipotent).** On the Jordan part, neither $\tilde H$ nor $\tilde V$ is unipotent. The positive factor has eigenvalues $\varrho e^{\pm\theta_{\mathrm{bst}}/2}$, and the $*$-unitary factor has eigenvalues $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{rot}}/2)}$. Their product has the double eigenvalue $\varepsilon$.
+**Proposition (the factors are not unipotent).** On the non-scalar part, neither $\tilde H$ nor $\tilde V$ is unipotent. The positive factor has eigenvalues $\varrho e^{\pm\theta_{\mathrm{bst}}/2}$, and the $*$-unitary factor has eigenvalues $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{rot}}/2)}$. Their product has the double eigenvalue $\varepsilon$.
 
 *Proof.* The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{bst}}/2}$ because it is positive of unit norm; the eigenvalues of $\tilde u_{\mathrm r}$ are $e^{\pm i\theta_{\mathrm{rot}}/2}$ because it is a unit real quaternion; the phase shifts them by $e^{i\theta_{\mathrm{pha}}}$. The product is $\tilde U$, whose only eigenvalue is $\varepsilon$.
 
@@ -482,7 +482,7 @@ $$
 =\bigl(\vec e_x+i\vec e_y\bigr)^2=0.
 $$
 
-The factors do not commute. Their commutator is nonzero, and its size measures the Jordan defect. The example is the smallest one in which the Cartan pairing is nontrivial: the positive factor is not scalar and the $*$-unitary factor is not central, while the product is defective.
+The factors do not commute. Their commutator is nonzero, and its size measures the defect. The example is the smallest one in which the Cartan pairing is nontrivial: the positive factor is not scalar and the $*$-unitary factor is not central, while the product is defective.
 
 ### What the Wall Changes
 
@@ -585,7 +585,7 @@ The pairing is Hermitian because the exponents of its factors lie in the two inv
 | product | $\tilde H\tilde V=Q_t(e_t+\vec Q_{\mathrm{nil}})$, unipotent up to $Q_t$ |
 | factor eigenvalues | $\varrho e^{\pm\theta_{\mathrm{bst}}/2}$ and $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{rot}}/2)}$ |
 | product eigenvalue | $\varepsilon$, double |
-| commutator | nonzero on the Jordan part |
+| commutator | nonzero on the non-scalar part |
 | availability | all of $\Sigma_{10}$ |
 
 ### What the Pairing Shows

@@ -211,7 +211,7 @@ e_-\tilde Qe_+=0,\qquad
 e_-\tilde Qe_-=\lambda_-e_-.
 $$
 
-This is the only stratum in which the Peirce decomposition relative to $\tilde Q$ has two non-zero coefficients and two non-trivial idempotents. In $\Sigma_{01}$ one coefficient vanishes; on the scalar line of $\Sigma_{10}$ the two coefficients coincide and the refinement is non-unique; in $\Sigma_{10}^{\mathrm{J}}$ and in $\Sigma_{00}\setminus\{0\}$ no Peirce decomposition relative to $\tilde Q$ exists.
+This is the only stratum in which the Peirce decomposition relative to $\tilde Q$ has two non-zero coefficients and two non-trivial idempotents. In $\Sigma_{01}$ one coefficient vanishes; on the scalar line of $\Sigma_{10}$ the two coefficients coincide and the refinement is non-unique; in $\Sigma_{10}\cap\{\vec Q\neq0\}$ and in $\Sigma_{00}\setminus\{0\}$ no Peirce decomposition relative to $\tilde Q$ exists.
 
 **The spectral decomposition.** The two-term writing
 $$
@@ -726,7 +726,7 @@ The two readings are compared in the table.
 
 ## Spinors and the Peirce Index
 
-**A spinor space of $\mathbb{B}$ is a minimal nonzero left ideal. The two spinor spaces are $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, each a complex plane, and the algebra is their direct sum.** This is the specialisation of §*Spinors and the Peirce Index* of *The Eigenbasis of a Radial Biquaternion*.
+**A spinor space of $\mathbb{B}$ is a minimal nonzero left ideal. The two spinor spaces are $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, each a complex plane, and the algebra is their direct sum.** This is the specialisation of §*Spinors and the Corner Index* of *The Eigenbasis of a Radial Biquaternion*.
 
 ### The Two Spinor Spaces
 
@@ -777,7 +777,7 @@ $$
 \longmapsto
 (\lambda_+Q_{2,12},\;\lambda_-Q_{2,22}).
 $$
-**Left versus right multiplication.** The diagonal action displayed above is the action of $L_{\tilde Q}$ on each spinor space, and it carries both eigenvalues. The space $S_+$ is not an eigenspace of $L_{\tilde Q}$; it is the $\lambda_+$-eigenspace of the right multiplication $R_{\tilde Q}$, and $S_-$ is the $\lambda_-$-eigenspace. The distinction is the side on which $\tilde Q$ multiplies: $R_{\tilde Q}$ is scalar on each $S_\pm$, while $L_{\tilde Q}$ carries the two eigenvalues on each. This is the content of §*The Eigenbasis of Left Multiplication*.
+**Left versus right multiplication.** The diagonal action displayed above is the action of $L_{\tilde Q}$ on each spinor space, and it carries both eigenvalues. The space $S_+$ is not an eigenspace of $L_{\tilde Q}$; it is the $\lambda_+$-eigenspace of the right multiplication $R_{\tilde Q}$, and $S_-$ is the $\lambda_-$-eigenspace. The distinction is the side on which $\tilde Q$ multiplies: $R_{\tilde Q}$ is scalar on each $S_\pm$, while $L_{\tilde Q}$ carries the two eigenvalues on each. This is the content of §*The Eigenspaces of Left Multiplication* in *The Spectrum of a Biquaternion*.
 
 The basis $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ is part of the definition: writing the two vectors in the other order would exchange the two diagonal values.
 
@@ -1032,7 +1032,7 @@ $$
 \tilde Q_2\tilde Q=e_t-4\vec e_x^2=5e_t,
 $$
 
-with $B^2=0$ and $\langle\tilde Q\rangle_{\natural}=25$: the product lies on the scalar line, in $\Sigma_{10}^{\mathrm{s}}$.
+with $B^2=0$ and $\langle\tilde Q\rangle_{\natural}=25$: the product lies on the scalar line, in $\Sigma_{10}\cap\{\vec Q=0\}$.
 
 **Squares.** The square of an element of the stratum has eigenvalues $\lambda_+^2,\lambda_-^2$ and
 
@@ -1044,7 +1044,7 @@ Hence
 
 $$
 \tilde Q^2\in\Sigma_{11}\ \text{if }Q_t\neq0,\qquad
-\tilde Q^2=-B^2(\tilde Q)\,e_t\in\Sigma_{10}^{\mathrm{s}}\ \text{if }Q_t=0.
+\tilde Q^2=-B^2(\tilde Q)\,e_t\in\Sigma_{10}\cap\{\vec Q=0\}\ \text{if }Q_t=0.
 $$
 
 The second case is exactly $\lambda_-=-\lambda_+$; the pure vector $\vec e_x+\vec e_y$ is the standard witness,

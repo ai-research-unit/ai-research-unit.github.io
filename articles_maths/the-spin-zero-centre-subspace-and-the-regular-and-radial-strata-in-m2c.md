@@ -6,7 +6,7 @@
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Zero Centre Subspace and the Regular and Radial Strata](the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html). There the predicates are $N\neq0$ and $B^2\neq0$; here they are $\det A\neq0$ and $\Delta\neq0$, with $N=\det A$ and $B^2=-\tfrac14\Delta$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. The identity $N-B^2=Q_t^2$, read as $\det A-\left(\det A-\tfrac14\tau^2\right)=\tfrac14\tau^2$. The four intersections of the centre with the four strata. That the intersection with $\Sigma_{10}$ is exactly the scalar stratum, so no central element is a Jordan element. The table of $N-B^2$ across the three carriers. Invariance of the strata under scaling and under unitary conjugation, and the orbit reading. The carrier table.
+**What the article proves.** In this order. The identity $N-B^2=Q_t^2$, read as $\det A-\left(\det A-\tfrac14\tau^2\right)=\tfrac14\tau^2$. The four intersections of the centre with the four strata. That the intersection with $\Sigma_{10}$ is exactly the scalar part, so no central element is a non-scalar element. The table of $N-B^2$ across the three carriers. Invariance of the strata under scaling and under unitary conjugation, and the orbit reading. The carrier table.
 
 **What the article does not do.** It does not re-derive the two predicates separately, which are [The Spin-Zero Centre Subspace and the Regular Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-regular-split-in-m2c.html) and [The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html); it does not treat the strata on the other two carriers, which are [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html) and [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata-in-m2c.html).
 
@@ -49,7 +49,7 @@ verified on a hundred random matrices to better than $10^{-14}$.
 | $\Sigma_{01}$ | $\det=0$, $\Delta\neq0$ | singular, distinct eigenvalues |
 | $\Sigma_{00}$ | $\det=0$, $\Delta=0$ | doubly degenerate |
 
-**The strata of $\Sigma_{10}$.** The **scalar stratum** is $\Sigma_{10}^{\mathrm s}=\{\lambda\mathrm I_2:\lambda\neq0\}$: minimal polynomial of degree one. The **Jordan stratum** is $\Sigma_{10}^{\mathrm J}=\{\lambda(\mathrm I_2+N):\lambda\neq0,\ N\neq0,\ N^2=0\}$: minimal polynomial $(x-\lambda)^2$.
+**The conditions inside $\Sigma_{10}$.** The condition $\vec Q=0$ is $\Sigma_{10}\cap\{\vec Q=0\}=\{\lambda\mathrm I_2:\lambda\neq0\}$: minimal polynomial of degree one. The condition $\vec Q\neq0$ is $\Sigma_{10}\cap\{\vec Q\neq0\}=\{\lambda(\mathrm I_2+N):\lambda\neq0,\ N\neq0,\ N^2=0\}$: minimal polynomial $(x-\lambda)^2$.
 
 ## The Centre and the Two Predicates
 
@@ -96,15 +96,15 @@ verified on a hundred random matrices to better than $10^{-14}$.
 
 **The names on the centre.** Only one potency name is asserted non-trivially: the centre meets the scaled unipotent stratum in the punctured line $\mathbb{C}^{\times}\mathrm I_2$, and meets the nilpotent stratum at the zero matrix alone. The apotent and the scaled idempotent names are not asserted.
 
-## The Intersection with the Scalar Stratum
+## The Intersection with the Condition $\vec Q=0$
 
-**The identity of the two sets.** $\mathbb{C}\mathrm I_2\cap\Sigma_{10}=\Sigma_{10}^{\mathrm s}$.
+**The identity of the two sets.** $\mathbb{C}\mathrm I_2\cap\Sigma_{10}=\Sigma_{10}\cap\{\vec Q=0\}$.
 
-**No Jordan element.** The Jordan stratum $\Sigma_{10}^{\mathrm J}$ is met in no point: a central matrix has no nilpotent part, and its minimal polynomial is $x-\lambda$, of degree one.
+**No non-scalar element.** The condition $\Sigma_{10}\cap\{\vec Q\neq0\}$ is met in no point: a central matrix has no nilpotent part, and its minimal polynomial is $x-\lambda$, of degree one.
 
-**The centre is the vertex of the discriminant.** The locus $\{\Delta=0\}$ is a complex hypersurface, singular exactly along $\{\tau^2=4\delta\}$ with zero traceless part, which is the scalar line. So the centre minus the origin is the smooth locus of the hypersurface along the scalar direction.
+**The centre is the vertex of the discriminant.** The locus $\{\Delta=0\}$ is a complex hypersurface, singular exactly along $\{\tau^2=4\delta\}$ with zero traceless part, which is the central line. So the centre minus the origin is the smooth locus of the hypersurface along the scalar direction.
 
-**Why the stratum and not the stratum.** The stratum $\Sigma_{10}$ has complex dimension three and two strata. The centre occupies one stratum completely and is the smallest complex subspace that does. A statement that a central matrix lies in $\Sigma_{10}$ would leave open whether it can be defective; it cannot.
+**Why the stratum and not the stratum.** The stratum $\Sigma_{10}$ has complex dimension three and two conditions. The centre occupies the condition $\vec Q=0$ completely and is the smallest complex subspace that does. A statement that a central matrix lies in $\Sigma_{10}$ would leave open whether it can be defective; it cannot.
 
 ## The Difference of the Two Conditions
 
@@ -146,7 +146,7 @@ verified on a hundred random matrices to better than $10^{-14}$.
 
 **The discriminant.** At $n=2$ the discriminant is one complex number and its zero locus is one hypersurface. At order $n$ it is the discriminant of the characteristic polynomial, and the stratum structure is stratified by the partitions of $n$.
 
-**The strata.** At $n=2$ the stratum $\Sigma_{10}$ has two strata, the scalar one and one Jordan type (a single block). At order $n$ it has $n$ Jordan types, and the scalar stratum is one of them.
+**The strata.** At $n=2$ the stratum $\Sigma_{10}$ has two conditions, $\vec Q=0$ and $\vec Q\neq0$ (a single block). At order $n$ the defective condition splits into $n$ Jordan block types, and the central condition is one of them.
 
 **What does not differ.** The identity $N-B^2=(\tau/2)^2$, the four strata, and the fact that a central element lies in $\Sigma_{10}$ away from the origin are the same at every order.
 
@@ -154,7 +154,7 @@ verified on a hundred random matrices to better than $10^{-14}$.
 
 The centre meets only two strata: the punctured line in $\Sigma_{10}$ and the origin in $\Sigma_{00}$. The determinant on the centre is $\lambda^2$ and the discriminant is zero identically, because the traceless part vanishes.
 
-The intersection with $\Sigma_{10}$ is exactly the scalar stratum: no central matrix is a Jordan matrix. In the identity $N-B^2=(\tau/2)^2$ the centre is the case where the two predicates are farthest apart, one being the whole determinant and the other zero; on the ideal they are opposite in sign, and on the vector part they coincide.
+The intersection with $\Sigma_{10}$ is exactly the condition $\vec Q=0$: no central matrix has a nontrivial Jordan block. In the identity $N-B^2=(\tau/2)^2$ the centre is the case where the two predicates are farthest apart, one being the whole determinant and the other zero; on the ideal they are opposite in sign, and on the vector part they coincide.
 
 Both predicates are homogeneous of degree two and invariant under unitary conjugation, so each stratum is a union of adjoint orbits. The adjoint orbit of a central matrix is a point.
 
@@ -166,7 +166,7 @@ Both predicates are homogeneous of degree two and invariant under unitary conjug
 | $\lambda=\tau/2$ | the scalar coordinate |
 | $\Delta=\tau^2-4\delta$ | the discriminant |
 | $\Sigma_{ij}$ | the stratum with $\det\neq0$ iff $i=1$ and $\Delta\neq0$ iff $j=1$ |
-| $\Sigma_{10}^{\mathrm s},\ \Sigma_{10}^{\mathrm J}$ | the scalar and Jordan strata |
+| $\Sigma_{10}\cap\{\vec Q=0\},\ \Sigma_{10}\cap\{\vec Q\neq0\}$ | the central and defective conditions |
 | $N$ | a nilpotent matrix, $N^2=0$ |
 
 ## Further Reading

@@ -94,7 +94,7 @@ The flow drives the ball to its boundary. For fixed $r<1$ the numerator grows li
 
 ## The Two Exceptional Points, Compared
 
-The material one requires a complex momentum; this one requires nothing. The material exceptional point is the Jordan part of the spectrum, reached when $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}=0$ with $\vec Q\neq0$. On the real slice $B^{2}$ is a sum of three real squares, so it vanishes only at $\vec Q=0$; a real four-momentum is therefore on the open stratum or on the rest line and never on the Jordan part. The informational exceptional point is $\tilde{Ϛ}_\Psi=\tfrac12 e_t$, a real element of a real three-dimensional ball, and every observer can name it.
+The material one requires a complex momentum; this one requires nothing. The material exceptional point is the non-scalar part of the spectrum, reached when $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}=0$ with $\vec Q\neq0$. On the real slice $B^{2}$ is a sum of three real squares, so it vanishes only at $\vec Q=0$; a real four-momentum is therefore on the open stratum or on the rest line and never on the non-scalar part. The informational exceptional point is $\tilde{Ϛ}_\Psi=\tfrac12 e_t$, a real element of a real three-dimensional ball, and every observer can name it.
 
 The material one is a defect; this one is not. There the two eigenvalues coalesce *and* the eigenbasis disappears: the minimal polynomial is quadratic, the centraliser is a dual-number ring, the inverse has a double pole, and the flow is polynomial. Here the two eigenvalues coalesce and the eigenbasis becomes everything: the element is a scalar, its minimal polynomial is linear, its inverse is a multiple of itself, and its flow is the identity. The two are the two ways a spectrum can degenerate, and the sectors supply one each.
 
@@ -102,7 +102,7 @@ The material sector is non-compact and its degenerate locus is complexified: the
 
 | | material | informational |
 | --- | --- | --- |
-| the degenerate element | the Jordan part, $B^{2}=0$, $\vec Q\neq0$ | $\tilde{Ϛ}_\Psi=\tfrac12 e_t$ |
+| the degenerate element | the non-scalar part, $B^{2}=0$, $\vec Q\neq0$ | $\tilde{Ϛ}_\Psi=\tfrac12 e_t$ |
 | what degenerates | the eigenvalues and the eigenbasis | the eigenvalues only |
 | the minimal polynomial | quadratic | linear |
 | reached by | a complex isotropic momentum | nothing; it is the centre |
@@ -130,4 +130,4 @@ The state's spectrum is $\tfrac12(1\pm r)$ and it degenerates only at the centre
 
 In this category. [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) fixes the state and the pairing. [The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics](the-lorentz-group-on-the-bloch-ball.html) gives the congruence, the projective action and the two metrics. [Gibbs States and the Modular Hamiltonian in Biquaternionic Form](gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html) reads the same centre as the infinite-temperature state and the same boundary as the zero-temperature one. [The Fubini–Study Geometry and the Biquaternion Norm](the-fubini-study-geometry-and-the-biquaternion-norm.html) supplies the distance whose geodesics leave the centre in every direction. For the material comparison, see Algebra's [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html).
 
-In the mathematics corpus. [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) owns the material degeneration — the Jordan part, the dual-number centraliser and the polynomial flow — that the comparison uses.
+In the mathematics corpus. [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) owns the material degeneration — the non-scalar part, the dual-number centraliser and the polynomial flow — that the comparison uses.

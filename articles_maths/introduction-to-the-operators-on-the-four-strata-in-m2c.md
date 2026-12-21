@@ -149,7 +149,7 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 |---|---|---|---|---|
 | $\Sigma_{11}$ | $4$ | $\lambda_+,\lambda_-$, each twice | $\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$ | $M_2(\mathbb{C})$ |
 | $\Sigma_{10}$, scalar line | $4$ | $Q_t$ four times, geometric $4$ | $Q_t\mathrm I_4$ | $M_2(\mathbb{C})$ |
-| $\Sigma_{10}$, Jordan part | $4$ | $Q_t$ four times, geometric $2$ | $J_2(Q_t)\oplus J_2(Q_t)$ | $M_2(\mathbb{C})$ |
+| $\Sigma_{10}$, non-scalar part | $4$ | $Q_t$ four times, geometric $2$ | $J_2(Q_t)\oplus J_2(Q_t)$ | $M_2(\mathbb{C})$ |
 | $\Sigma_{01}$ | $2$ | $\alpha,0$ with $\alpha=2Q_t$, multiplicities $2,2$ | $\operatorname{diag}(\alpha,\alpha,0,0)$ | the rank-one ideal $AM_2(\mathbb{C})$ |
 | $\Sigma_{00}$ | $2$ | $0$ four times, geometric $2$ | $J_2(0)\oplus J_2(0)$ | $\mathbb{C}A\oplus\mathbb{C}P_+=\ker L_A$ |
 
@@ -161,7 +161,7 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 |---|---|---|---|---|
 | $\Sigma_{11}$ | $4$ | $\lambda_i\bar\lambda_j$ | semisimple | $M_2(\mathbb{C})$ |
 | $\Sigma_{10}$, scalar line | $4$ | $\lvert Q_t\rvert^2$ four times, geometric $4$ | $\lvert Q_t\rvert^2\mathrm I_4$ | $M_2(\mathbb{C})$ |
-| $\Sigma_{10}$, Jordan part | $4$ | $\lvert Q_t\rvert^2$ four times, geometric $2$ | $J_3(\lvert Q_t\rvert^2)\oplus J_1(\lvert Q_t\rvert^2)$ | $M_2(\mathbb{C})$ |
+| $\Sigma_{10}$, non-scalar part | $4$ | $\lvert Q_t\rvert^2$ four times, geometric $2$ | $J_3(\lvert Q_t\rvert^2)\oplus J_1(\lvert Q_t\rvert^2)$ | $M_2(\mathbb{C})$ |
 | $\Sigma_{01}$ | $1$ | $\lvert\alpha\rvert^2,0$, multiplicities $1,3$ | $\operatorname{diag}(\lvert\alpha\rvert^2,0,0,0)$ | the line $\mathbb{C}P$, $P=AA^{\dagger}/\operatorname{tr}(AA^{\dagger})$ |
 | $\Sigma_{00}$ | $1$ | $0$ four times, geometric $3$ | $J_2(0)\oplus0\oplus0$ | the line $\mathbb{C}P_+$ |
 

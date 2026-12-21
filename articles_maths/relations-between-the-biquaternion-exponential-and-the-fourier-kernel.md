@@ -403,17 +403,17 @@ $$
 
 the right-hand side is entire in $B$ and its value at $B=0$ is $e^{\theta Q_t}(e_t+\theta\vec Q)$. The closed form therefore has a limit at the cone even though $B$ and $\tilde{Ζ}$ do not. The kernel $W(t,\omega)$ itself has no limit, because it is a function of a root that does not exist; the combination that the flow uses does.
 
-### The Three Strata
+### The Conditions inside the Non-Radial Strata
 
-The cone carries three normal forms, those of *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*, and each has its own exponential.
+The cone carries three normal forms from the conditions of *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Strata*, and each has its own exponential.
 
-| Stratum | Normal form | Exponential | Root | Eigenbasis |
+| Condition | Normal form | Exponential | Root | Eigenbasis |
 | --- | --- | --- | --- | --- |
-| scalar | $Q_te_t$ | $e^{\theta Q_t}e_t$ | none | every basis, none canonical |
-| nilpotent | $\vec N$, $\vec N^2=0$ | $e_t+\theta\vec N$ | none | none |
-| unipotent | $Q_t(e_t+\vec Q_{\mathrm{nil}})$, $\vec Q_{\mathrm{nil}}^2=0$ | $e^{\theta Q_t}(e_t+\theta Q_t\vec Q_{\mathrm{nil}})$ | none | none |
+| $\vec Q=0$ | $Q_te_t$ | $e^{\theta Q_t}e_t$ | none | every basis, none canonical |
+| $\vec Q\neq0$, $Q_t=0$ | $\vec N$, $\vec N^2=0$ | $e_t+\theta\vec N$ | none | none |
+| $\vec Q\neq0$, $Q_t\neq0$ | $Q_t(e_t+\vec Q_{\mathrm{nil}})$, $\vec Q_{\mathrm{nil}}^2=0$ | $e^{\theta Q_t}(e_t+\theta Q_t\vec Q_{\mathrm{nil}})$ | none | none |
 
-The scalar stratum is a central character with no direction. The nilpotent stratum is a null translation with no rate. The unipotent stratum is a scaled null translation: a rate and a shear, with no frequency. None of the three has a root of $1$, and none has an oscillatory character.
+A central element is a central character with no direction. A nilpotent element is a null translation with no rate. A unipotent element is a scaled null translation: a rate and a shear, with no frequency. None of the three has a root of $1$, and none has an oscillatory character.
 
 ## Global versus Element-Attached
 
@@ -425,7 +425,7 @@ The scalar stratum is a central character with no direction. The nilpotent strat
 
 **No canonical root.** A non-central root of $1$ is moved by an inner automorphism: if $U$ is invertible then $U\tilde{Ζ}U^{-1}$ is again a root of $1$, and it differs from $\tilde{Ζ}$ unless $U$ commutes with $\tilde{Ζ}$. The central roots $\pm e_t$ are fixed by every inner automorphism, but they are not pure and no regular element supplies them. The algebra therefore has no root that is both canonical and available to the dictionary.
 
-**On the cone.** The scalar line has every basis as an eigenbasis and none as a canonical one. The nilpotent and unipotent strata have no eigenbasis. The global statement is the one of the introduction: the eigenbasis exists on the open dense set $B^2\neq0$, is attached to the element, and is not canonical as a global object.
+**On the cone.** The central elements have every basis as an eigenbasis and none as a canonical one. The elements with $\vec Q\neq0$ have no eigenbasis. The global statement is the one of the introduction: the eigenbasis exists on the open dense set $B^2\neq0$, is attached to the element, and is not canonical as a global object.
 
 ## Worked Examples
 
@@ -502,7 +502,7 @@ The normality of the element, the Hermiticity of the root and the existence of a
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the eigenbasis, the normalised Peirce basis and the Fourier reading of the basis.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial and the spectral criterion.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the normality theorem and the orthogonal spectral resolution.
-- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the three strata of the cone.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the conditions inside the Non-Radial strata of the cone.
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the root glyph, the halving map and the Peirce coordinates.
 - [Idempotents](the-idempotents-of-the-biquaternion-algebra.html), for the idempotents of the biquaternion algebra and their classification.
 - [The Bochner Theorem for the Biquaternion Transform: the Hermitian Form and the Root](the-bochner-theorem-for-the-biquaternion-transform-the-hermitian-form-and-the-root.html), for the unitarity criterion of the character.

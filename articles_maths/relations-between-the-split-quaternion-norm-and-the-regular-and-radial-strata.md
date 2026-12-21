@@ -4,7 +4,7 @@
 
 **The names.** All four potency names are asserted: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$, and nilpotent $\Sigma_{00}$, the last with the non-zero nilpotents of $\vec e_x+\vec e_y$ and its multiples.
 
-The split-quaternion algebra carries two quadratic conditions on one element. The split-quaternion norm is $q\bar q=t^2-S$, and the square of the vector part is $S=\vec v^2=-q_x^2+q_y^2+q_z^2$. The first is multiplicative and detects zero divisors; the second is the spectral discriminant and detects repeated eigenvalues. The two conditions are different. Neither implies the other, and neither is a function of the other. This article compares them, proves their independence, identifies their zero sets and their intersection, and shows how the norm, the characteristic polynomial and the minimal polynomial form a chain of invariants with two, four and six types. The spectral theory itself is *Radial and Non-Radial Splits in the Split-Quaternion Algebra*; the four combinations are *The four strata of the Split-Quaternion Algebra*.
+The split-quaternion algebra carries two quadratic conditions on one element. The split-quaternion norm is $q\bar q=t^2-S$, and the square of the vector part is $S=\vec v^2=-q_x^2+q_y^2+q_z^2$. The first is multiplicative and detects zero divisors; the second is the spectral discriminant and detects repeated eigenvalues. The two conditions are different. Neither implies the other, and neither is a function of the other. This article compares them, proves their independence, identifies their zero sets and their intersection, and shows how the norm, the characteristic polynomial and the minimal polynomial form a chain of invariants with two and four strata, the minimal polynomial resolving conditions inside the four strata without creating new ones. The spectral theory itself is *Radial and Non-Radial Splits in the Split-Quaternion Algebra*; the four combinations are *The four strata of the Split-Quaternion Algebra*.
 
 **Notation.** A general element is $q=t+\vec v$, with $t\in\mathbb R$ and $\vec v=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$. The basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x^2=-e_t$, $\vec e_y^2=\vec e_z^2=+e_t$ and $\vec e_x\vec e_y=\vec e_z$. Conjugation is $\bar q=t-\vec v$, and
 
@@ -124,22 +124,22 @@ $$
 
 The index $i$ records the norm: $i=1$ on the complement of $\mathcal Z$, $i=0$ on $\mathcal Z$. The index $j$ records the spectrum: $j=1$ on the complement of $\mathcal C$, $j=0$ on $\mathcal C$. The four strata are studied in *The four strata of the Split-Quaternion Algebra*.
 
-**Theorem (the chain).** The norm, the reduced characteristic polynomial and the minimal polynomial give, respectively, two, four and six degeneration types. The chain is strict.
+**Theorem (the chain).** The norm and the reduced characteristic polynomial give, respectively, two and four degeneration strata; the minimal polynomial resolves conditions inside the four strata without creating new ones.
 
 *Proof.* The norm is either zero or non-zero, giving two types. The reduced characteristic polynomial is $p_q(\lambda)=(\lambda-t)^2-S$; its coefficient $-2t$ determines $t$, and its constant term $t^2-S$ then determines $S$, so it determines the signs of $S$ and of $t^2-S$, that is the sector. The four strata are non-empty: $2+\vec e_x\in\Sigma_{11}$, $1+\vec e_x+\vec e_y\in\Sigma_{10}$, $1+\vec e_y\in\Sigma_{01}$ and $\vec e_x+\vec e_y\in\Sigma_{00}$; so there are four types. The minimal polynomial refines the sectors as follows.
 
 | stratum | condition | minimal polynomial | characteristic polynomial | Jordan type over $\mathbb C$ |
 |---|---|---|---|---|
 | $\Sigma_{11}$ | $t^2\neq S,\ S\neq0$ | $(\lambda-t)^2-S$, squarefree | $\big((\lambda-t)^2-S\big)^2$ | $(1,1,1,1)$ |
-| $\Sigma_{10}^{\mathrm s}$ | $t\neq0,\ S=0,\ \vec v=0$ | $\lambda-t$ | $(\lambda-t)^4$ | $(1,1,1,1)$ |
-| $\Sigma_{\mathrm{dfc},10}$ | $t\neq0,\ S=0,\ \vec v\neq0$ | $(\lambda-t)^2$ | $(\lambda-t)^4$ | $(2,2)$ |
+| $\Sigma_{10}$ with $\vec v=0$ | $t\neq0,\ S=0,\ \vec v=0$ | $\lambda-t$ | $(\lambda-t)^4$ | $(1,1,1,1)$ |
+| $\Sigma_{10}$ with $\vec v\neq0$ | $t\neq0,\ S=0,\ \vec v\neq0$ | $(\lambda-t)^2$ | $(\lambda-t)^4$ | $(2,2)$ |
 | $\Sigma_{01}$ | $t^2=S\neq0$ | $\lambda(\lambda-2t)$ | $\lambda^2(\lambda-2t)^2$ | $(1,1,1,1)$ |
-| $\Sigma_{00}^{0}$ | $t=0,\ S=0,\ \vec v=0$ | $\lambda$ | $\lambda^4$ | $(1,1,1,1)$ |
-| $\Sigma_{\mathrm{nil},00}$ | $t=0,\ S=0,\ \vec v\neq0$ | $\lambda^2$ | $\lambda^4$ | $(2,2)$ |
+| $\Sigma_{00}$ at the origin | $t=0,\ S=0,\ \vec v=0$ | $\lambda$ | $\lambda^4$ | $(1,1,1,1)$ |
+| $\Sigma_{00}$ with $\vec v\neq0$ | $t=0,\ S=0,\ \vec v\neq0$ | $\lambda^2$ | $\lambda^4$ | $(2,2)$ |
 
-The rows are distinct, so the minimal polynomial separates six strata. The count is of types. The chain is strict: $2<4<6$.
+The rows are distinct, so the minimal polynomial separates conditions inside the four strata; it does not create further strata. The chain has two and four strata.
 
-**Corollary (what each invariant forgets).** The norm separates units from zero divisors but not the four strata; the characteristic polynomial separates the four strata but not the defect; the minimal polynomial separates all six strata. The norm cuts across the chain, with zero set $\Sigma_{01}\cup\Sigma_{00}$ and non-zero set $\Sigma_{11}\cup\Sigma_{10}$.
+**Corollary (what each invariant forgets).** The norm separates units from zero divisors but not the four strata; the characteristic polynomial separates the four strata but not the conditions inside them; the minimal polynomial separates all those conditions. The norm cuts across the chain, with zero set $\Sigma_{01}\cup\Sigma_{00}$ and non-zero set $\Sigma_{11}\cup\Sigma_{10}$.
 
 *Proof.* This follows from the table.
 
@@ -149,7 +149,7 @@ The norm $t^2-S$ and the spectral form $S$ are independent: $1+\vec e_y$ has nor
 
 On $\mathcal Z$ with $t\neq0$, the element is semisimple and Radial, with eigenvalues $0$ and $2t$ and $q=2t e$, where $e=q/(2t)$ is an idempotent. On $\mathcal C$, an element is invertible exactly when $t\neq0$; an invertible element is defective exactly when $\vec v\neq0$, and the scalar units are semisimple.
 
-The norm, the characteristic polynomial and the minimal polynomial form a strict chain of two, four and six types: the norm separates units from zero divisors, the characteristic polynomial separates the four strata, and the minimal polynomial separates the six strata.
+The norm, the characteristic polynomial and the minimal polynomial form a chain of two and four strata, with the minimal polynomial resolving the conditions inside $\Sigma_{10}$ and $\Sigma_{00}$: the norm separates units from zero divisors, the characteristic polynomial separates the four strata, and the minimal polynomial separates those conditions without creating further strata.
 
 ## Summary of Notation
 
@@ -165,8 +165,8 @@ The norm, the characteristic polynomial and the minimal polynomial form a strict
 | $p_q(\lambda)=(\lambda-t)^2-S$ | the reduced characteristic polynomial |
 | $m_q$ | the minimal polynomial of $L_q$ |
 | $\Sigma_{ij}$ | the sector with norm index $i$ and spectral index $j$ |
-| $\Sigma_{10}^{\mathrm s}$ | the scalar part of $\Sigma_{10}$ |
-| $\Sigma_{\mathrm{dfc},10}$ | the defective part of $\Sigma_{10}$ |
+| $\vec v=0$ in $\Sigma_{10}$ | the scalar part of $\Sigma_{10}$ |
+| $\vec v\neq0$ in $\Sigma_{10}$ | the defective part of $\Sigma_{10}$ |
 
 ## Further Reading
 

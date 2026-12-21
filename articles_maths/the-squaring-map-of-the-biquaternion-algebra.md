@@ -251,6 +251,24 @@ with $\vec u,\vec v$ orthonormal in $\mathbb{R}^3$. On this locus $B=0$ and the 
 
 The scalar coefficient $Q_t$ is the scalar part of the element. The quantity $B^2$ is read from the pure part alone, $\vec Q^2=-B^2e_t$, hence from the element and the product with no coordinate choice. All the conditions above — central square, vanishing square, fixed point, locus $B^2=0$ — are therefore intrinsic to the algebra; the sign ambiguity of $B$ does not affect any of them.
 
+## The Characteristic Quadratic of the Square
+
+The invariants of the square follow from the square formula $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$ of §*The Square Formula*: the scalar part of $\tilde Q^2$ is $Q_t^2-B^2$, and its vector part is $2Q_t\vec Q$, whose vector square is $4Q_t^2B^2$. Therefore
+
+$$
+N(\tilde Q^2)=N^2,\qquad B^2(\tilde Q^2)=4Q_t^2B^2,
+$$
+
+and the characteristic quadratic of the square is
+
+$$
+p_{\tilde Q^2}(Y)
+=Y^2-2(Q_t^2-B^2)Y+N^2
+=(Y-\lambda_+^2)(Y-\lambda_-^2),
+$$
+
+with discriminant $-16Q_t^2B^2$. Squaring preserves the vanishing of the constant term, since $N^2=0$ exactly when $N=0$, but not the vanishing of the discriminant: the discriminant of the square acquires the factor $4Q_t^2$. A pure radial element has $Q_t=0$ and $B^2\neq0$, hence $\lambda_\pm=\pm iB$ and $\lambda_+^2=\lambda_-^2=-B^2$; its square is the non-zero scalar $-B^2e_t$, which lies on the scalar line of $\Sigma_{10}$. So the squaring map is not stratum-preserving on the whole algebra, even though every non-scalar root of a non-scalar radicand lies in the stratum of its square, which is the stratum-preservation theorem of *The Fibre Classification of the Squaring Map of the Biquaternion Algebra*.
+
 ## Summary
 
 - $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$, with $B^2=Q_x^2+Q_y^2+Q_z^2=(\vec Q,\vec Q)$ and $\vec Q^2=-B^2e_t$.

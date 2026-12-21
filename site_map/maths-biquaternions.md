@@ -111,8 +111,6 @@
 
 <a href="../articles_maths/the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>
-
 <a href="../articles_maths/the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>
@@ -121,7 +119,7 @@
 
 <a href="../articles_maths/the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>
 
-<a href="../articles_maths/the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</a>
+<a href="../articles_maths/the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots</a>
 
 <a href="../articles_maths/the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>
 
@@ -157,6 +155,26 @@
 
 <a href="../articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html">The Special Decomposition of a Biquaternion under a Peirce Basis</a>
 
+#### The Biquaternion Spectral Theory
+
+<a href="../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>
+
+<a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split of a Biquaternion</a>
+
+<a href="../articles_maths/the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>
+
+<a href="../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>
+
+<a href="../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>
+
+<a href="../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
+
+<a href="../articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>
+
 #### The Modules in the Biquaternion Algebra
 
 <a href="../articles_maths/the-regular-module-in-the-biquaternion-algebra.html">The Regular Module in the Biquaternion Algebra</a>
@@ -170,20 +188,6 @@
 <a href="../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html">The Unpolarized Module of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html">Hermitian Forms over the Biquaternion Algebra and the Unitary Witt Group with Hermitian Adjoint</a>
-
-#### The Spectral Theory in the Biquaternion Algebra
-
-<a href="../articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>
-
-<a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split of a Biquaternion</a>
-
-<a href="../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>
-
-<a href="../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
-
-<a href="../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>
 
 #### Algebra with the H Norm
 

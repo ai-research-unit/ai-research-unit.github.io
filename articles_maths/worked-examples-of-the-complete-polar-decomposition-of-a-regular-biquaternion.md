@@ -20,11 +20,11 @@ $$
 
 and, on the wall, also in the normal form $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$.
 
-The two groups display the two shapes of the same word. Off the wall the cases split into the normal elements, where the two axes are parallel and the word is one exponential, and the non-normal elements, where the axes are not the eigenlines and the spectrum does not determine the rapidity and the rotor angle. On the wall the cases split into the scalar line, where the unit factor is $\pm e_t$, and the Jordan part, where it is $\pm(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}\neq0$, the two axes are orthogonal, and the rapidity is a function of the rotor angle.
+The two groups display the two shapes of the same word. Off the wall the cases split into the normal elements, where the two axes are parallel and the word is one exponential, and the non-normal elements, where the axes are not the eigenlines and the spectrum does not determine the rapidity and the rotor angle. On the wall the cases split into the scalar line, where the unit factor is $\pm e_t$, and the non-scalar part, where it is $\pm(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}\neq0$, the two axes are orthogonal, and the rapidity is a function of the rotor angle.
 
 The numbering runs from $1$ to $8$ off the wall and from $9$ to $16$ on it; every table and every defect refers to that numbering. The numbers are rounded to eight or nine significant digits, and the computations were carried to double precision.
 
-**The plan.** §*Conventions and Recipes* fixes the notation, the recipe and the checks for both groups. §§*Case 1* to *Case 8* treat the elements off the wall, grouped by their normal or non-normal character. §*On the Wall* treats the eight elements of the wall, the three of the scalar line first and the five of the Jordan part after. §*The Comparison* collects the words, the constraints, the logarithms and the defects of both groups. The summary gives the tables.
+**The plan.** §*Conventions and Recipes* fixes the notation, the recipe and the checks for both groups. §§*Case 1* to *Case 8* treat the elements off the wall, grouped by their normal or non-normal character. §*On the Wall* treats the eight elements of the wall, the three of the scalar line first and the five of the non-scalar part after. §*The Comparison* collects the words, the constraints, the logarithms and the defects of both groups. The summary gives the tables.
 
 ## Conventions and Recipes
 
@@ -75,7 +75,7 @@ $$
 \tilde Q_{\log}=\ln \varrho+i\theta_{\mathrm{pha}}+i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}+\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
-where the norm is the maximum modulus of the four coordinates. Off the wall it is zero exactly in the normal cases and positive in the non-normal ones. On the wall it is zero on the scalar line and positive on the Jordan part.
+where the norm is the maximum modulus of the four coordinates. Off the wall it is zero exactly in the normal cases and positive in the non-normal ones. On the wall it is zero on the scalar line and positive on the non-scalar part.
 
 ### The Checks
 
@@ -717,7 +717,7 @@ $$
 and the formal exponent is the same, with defect $0$.
 ## On the Wall
 
-The eight cases of this group have $B^2=0$, so every element is $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$. Cases $9$ to $11$ are the scalar line: the unit factor is $\pm e_t$, the boost is the identity and the word is central. Cases $12$ to $16$ are the Jordan part: the unit factor is $\pm(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}\neq0$, the two axes are orthogonal, and the rapidity is a function of the rotor angle.
+The eight cases of this group have $B^2=0$, so every element is $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$. Cases $9$ to $11$ are the scalar line: the unit factor is $\pm e_t$, the boost is the identity and the word is central. Cases $12$ to $16$ are the non-scalar part: the unit factor is $\pm(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}\neq0$, the two axes are orthogonal, and the rapidity is a function of the rotor angle.
 
 ### Case 9: The Identity
 
@@ -857,7 +857,7 @@ $$
 
 The element is normal.
 
-### Case 12: The Standard Jordan Element
+### Case 12: The Standard Scaled Unipotent Element
 
 #### The Element
 
@@ -941,7 +941,7 @@ $$
 
 The formal exponent is not the logarithm: the cross term $i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ is present.
 
-### Case 13: The Second Jordan Element
+### Case 13: The Second Scaled Unipotent Element
 
 #### The Element
 
@@ -1026,7 +1026,7 @@ $$
 
 The defect is larger than in case 12, because the two axes are orthogonal but the coefficients of the two exponents are different.
 
-### Case 14: A Jordan Element with a Complex Scalar
+### Case 14: A Scaled Unipotent Element with a Complex Scalar
 
 #### The Element
 
@@ -1114,7 +1114,7 @@ $$
 \delta=0.54256791.
 $$
 
-### Case 15: A Negative Jordan Element
+### Case 15: A Negative Scaled Unipotent Element
 
 #### The Element
 
@@ -1191,7 +1191,7 @@ $$
 
 The formal exponent has no scalar part, because $\ln \varrho+i\theta_{\mathrm{pha}}=0$; the true logarithm has $i\pi$, the period that the word does not see.
 
-### Case 16: A Scaled Jordan Element
+### Case 16: A Rescaled Unipotent Element
 
 #### The Element
 
@@ -1309,7 +1309,7 @@ The table is the numerical form of the spectral reading. In cases 1 to 4, 7 and 
 
 The scalar line is the normal locus of the sector. The rotor is central, the boost is the identity, and the exact logarithm is the scalar logarithm.
 
-### The Jordan Part
+### The Scaled Unipotent Part
 
 | Case | $Q_t$ | $\varepsilon$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{rot}}$ | $\vec u_{\mathrm b}$ | $\vec u_{\mathrm r}$ | $\delta$ |
 |---|---|---|---|---|---|---|---|
@@ -1319,7 +1319,7 @@ The scalar line is the normal locus of the sector. The rotor is central, the boo
 | 15| $-1$ | $-1$ | $1.762747$ | $\frac{3\pi}{2}$ | $\frac{\vec e_y+\vec e_z}{\sqrt2}$ | $-\vec e_x$ | $1.233061$ |
 | 16| $2$ | $+1$ | $1.762747$ | $\frac{\pi}{2}$ | $\frac{\vec e_y+\vec e_z}{\sqrt2}$ | $\vec e_x$ | $1.279950$ |
 
-In every Jordan case $c=0$, the axes are orthogonal, and the rapidity is a function of the angle:
+In every scaled unipotent case $c=0$, the axes are orthogonal, and the rapidity is a function of the angle:
 
 $$
 \lvert\cos\frac{\theta_{\mathrm{rot}}}{2}\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{bst}}}{2}}.
@@ -1368,7 +1368,7 @@ The exact logarithm is exact: the error is the rounding of the matrix exponentia
 | 15| $-2.356194\vec e_x+i0.623225(\vec e_y+\vec e_z)$ | $1.233061$ |
 | 16| $\ln2+\frac{\pi}{4}\vec e_x+i0.623225(\vec e_y+\vec e_z)$ | $1.279950$ |
 
-The scalar line has zero defect, because the formal exponent is a logarithm there. The Jordan part has positive defect in every case, because the cross term is nonzero.
+The scalar line has zero defect, because the formal exponent is a logarithm there. The non-scalar part has positive defect in every case, because the cross term is nonzero.
 
 ## Summary
 
@@ -1413,11 +1413,11 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 | 9| $e_t$ | $1$ | $1$ | $+1$ | scalar |
 | 10| $-2e_t$ | $4$ | $-2$ | $-1$ | scalar |
 | 11| $2ie_t$ | $-4$ | $2i$ | $+1$ | scalar |
-| 12| $e_t+\vec e_x+i\vec e_y$ | $1$ | $1$ | $+1$ | Jordan |
-| 13| $e_t+\frac{i}{\sqrt2}\vec e_x+\vec e_y+\frac{i}{\sqrt2}\vec e_z$ | $1$ | $1$ | $+1$ | Jordan |
-| 14| $(1+i)e_t+\vec e_x+i\vec e_y$ | $2i$ | $1+i$ | $+1$ | Jordan |
-| 15| $-e_t-\vec e_x-i\vec e_y$ | $1$ | $-1$ | $-1$ | Jordan |
-| 16| $2e_t+2\vec e_x+2i\vec e_y$ | $4$ | $2$ | $+1$ | Jordan |
+| 12| $e_t+\vec e_x+i\vec e_y$ | $1$ | $1$ | $+1$ | Scaled unipotent |
+| 13| $e_t+\frac{i}{\sqrt2}\vec e_x+\vec e_y+\frac{i}{\sqrt2}\vec e_z$ | $1$ | $1$ | $+1$ | Scaled unipotent |
+| 14| $(1+i)e_t+\vec e_x+i\vec e_y$ | $2i$ | $1+i$ | $+1$ | Scaled unipotent |
+| 15| $-e_t-\vec e_x-i\vec e_y$ | $1$ | $-1$ | $-1$ | Scaled unipotent |
+| 16| $2e_t+2\vec e_x+2i\vec e_y$ | $4$ | $2$ | $+1$ | Scaled unipotent |
 
 ### The Word Data on the Wall
 
@@ -1435,10 +1435,10 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 ### What the Wall Shows
 
 - Every case has $B^2=0$ and $N\neq0$, and every element is $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$.
-- The unit factor is $\pm(e_t+\vec Q_{\mathrm{nil}})$: its scalar part is $\pm1$ and its square is the identity on the scalar line, a nontrivial unipotent on the Jordan part.
-- On the Jordan part the axes are orthogonal, $c=0$, and the rapidity is tied to the rotor angle by $|\cos\frac{\theta_{\mathrm{rot}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$.
+- The unit factor is $\pm(e_t+\vec Q_{\mathrm{nil}})$: its scalar part is $\pm1$ and its square is the identity on the scalar line, a nontrivial unipotent on the non-scalar part.
+- On the non-scalar part the axes are orthogonal, $c=0$, and the rapidity is tied to the rotor angle by $|\cos\frac{\theta_{\mathrm{rot}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$.
 - The exact logarithm is $\log Q_t+\vec Q_{\mathrm{nil}}$, with no series and no correction. The scalar logarithm carries the sign and the phase; the nilpotent part is fixed.
-- The formal exponent is a logarithm on the scalar line and not on the Jordan part. The defect is the cross term $i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ plus the nonlinear terms.
+- The formal exponent is a logarithm on the scalar line and not on the non-scalar part. The defect is the cross term $i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ plus the nonlinear terms.
 - The defect scales with the element: case 16 is twice case 12, and its defect is twice as large.
 
 ## Summary of Notation
@@ -1470,7 +1470,7 @@ The scalar line has zero defect, because the formal exponent is a logarithm ther
 ## Further Reading
 
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the theorem, the proofs, the spectral reading and the rigidity of the word.
-- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the dictionary between the word and the eigenvalue data, and its collapse on the Jordan part.
+- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the dictionary between the word and the eigenvalue data, and its collapse on the non-scalar part.
 - [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion](worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html), for the same sixteen cases read in the eigenbasis and in the Jordan chain.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus–unit theorem.
 - [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the exponential and the logarithm.

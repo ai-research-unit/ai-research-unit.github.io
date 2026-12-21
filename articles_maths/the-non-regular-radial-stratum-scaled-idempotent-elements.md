@@ -301,7 +301,7 @@ S_-=\mathbb{B}e_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}e_-,
 \qquad
 \mathbb{B}=S_+\oplus S_-,
 $$
-each of complex dimension two. A **spinor of the first Peirce copy** is an element of $S_+$, a **spinor of the second Peirce copy** an element of $S_-$. The labelling is the one of §*Peirce Data*, with the branch $B=-iQ_t$, so that $\lambda_+=\alpha=2Q_t$ and $\lambda_-=0$. This is the specialisation of §*Spinors and the Peirce Index* of *The Eigenbasis of a Radial Biquaternion*.
+each of complex dimension two. A **spinor of the first Peirce copy** is an element of $S_+$, a **spinor of the second Peirce copy** an element of $S_-$. The labelling is the one of §*Peirce Data*, with the branch $B=-iQ_t$, so that $\lambda_+=\alpha=2Q_t$ and $\lambda_-=0$. This is the specialisation of §*Spinors and the Corner Index* of *The Eigenbasis of a Radial Biquaternion*.
 
 ### The Left Action
 

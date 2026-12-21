@@ -8,7 +8,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-which involves no scalar term. This condition decides whether the two eigenvalues of an element can be told apart: the characteristic polynomial is $X^2-2Q_tX+Q_t^2+B^2$, and its discriminant is $-4B^2$. This article defines the eigenvalue problem, proves the spectral criterion, and separates the elements of $\mathbb{B}$ into the two cases of the value of $B^2$: the regular case $B^2\neq0$, where the two eigenvalues are distinct and the element has a unique spectral decomposition, and the degeneracy case $B^2=0$, the non-radial cone, on which the two eigenvalues coalesce. This article is the study of this one condition and of its two cases.
+which involves no scalar term. This condition decides whether the two eigenvalues of an element can be told apart: the characteristic polynomial is $X^2-2Q_tX+Q_t^2+B^2$, and its discriminant is $-4B^2$. This article defines the eigenvalue problem, proves the spectral criterion, and organises the spectral behaviour by the four strata $\Sigma_{ij}$ cut by $N$ and $B^2$: off the non-radial cone the two eigenvalues are distinct and the element has a unique spectral decomposition; on the non-radial cone the two eigenvalues coalesce, and the conditions $\vec Q=0$ and $Q_t=0$ decide the spectral decomposition and the diagonalisability of left multiplication.
 
 **Notation.** An element is $\tilde Q=Q_te_t+\vec Q$, its quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and the product is the plain product of the algebra, associative with the two-sided unit $e_t$. The vector part is $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, and
 
@@ -16,7 +16,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t.
 $$
 
-The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The companion article *Introduction to the Four Strata of Regularity and Radiality* studies the zero-divisor set; this article studies $B^2$ and the spectral cases it defines. The matrix realization $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* appears only as a check, through the identity $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$; the criterion is proved without it. The algebra and its conventions are *The Plain Bilinear Product*; the eigenvalue decomposition, the normality criterion and the spectral theorem are *The Biquaternion Eigenvalue Decomposition*.
+The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The companion article *Introduction to the Four Strata of Regularity and Radiality* studies the zero-divisor set; this article studies $B^2$ and the spectral groups it defines. The matrix realization $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* appears only as a check, through the identity $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$; the criterion is proved without it. The algebra and its conventions are *The Plain Bilinear Product*; the eigenvalue decomposition, the normality criterion and the spectral theorem are *The Biquaternion Eigenvalue Decomposition*. In the Peirce reading of *The Spectral Bases as Peirce Bases*, the eigenbasis and the Jordan basis attached to the Radial and Non-Radial pairs are Peirce bases of two different complete orthogonal pairs.
 
 ## The Spectral Criterion
 
@@ -134,15 +134,15 @@ $$
 
 **Corollary (the complex structure and the defect).** If $B^{2}\neq0$, then $J=L_{\vec Q}/B$ satisfies $J^{2}=-\mathrm{id}$, and the eigenvalues of $L_{\vec Q}$ are $\pm iB$: the directional part is a complex structure. If $B^{2}=0$ and $\vec Q\neq0$, $L_{\vec Q}$ is nilpotent of index two. Consequently $L_{\tilde Q}$ is semisimple except on $\mathcal S\setminus\{\vec Q=0\}$, where it is defective with minimal polynomial $(X-Q_t)^{2}$ and Jordan type $(2,2)$.
 
-*Proof.* The square of $J$ is $-B^{2}\mathrm{id}/B^{2}=-\mathrm{id}$; the eigenvalues of $L_{\vec Q}$ are the roots $\pm iB$ of $X^{2}+B^{2}$. Translation by $Q_t\mathrm{id}$ preserves semisimplicity and defectivity, and it preserves the Jordan type. In the defective case the minimal polynomial becomes $(X-Q_t)^{2}$; on the scalar stratum it is $X-Q_t$.
+*Proof.* The square of $J$ is $-B^{2}\mathrm{id}/B^{2}=-\mathrm{id}$; the eigenvalues of $L_{\vec Q}$ are the roots $\pm iB$ of $X^{2}+B^{2}$. Translation by $Q_t\mathrm{id}$ preserves semisimplicity and defectivity, and it preserves the Jordan type. In the defective case the minimal polynomial becomes $(X-Q_t)^{2}$; on the scalar part it is $X-Q_t$.
 
 **Remark (the commutator form).** The same computation on commutators, $\mathrm{ad}_{\vec Q}^{\,3}=-4B^{2}\mathrm{ad}_{\vec Q}$, is the inner derivation of *Introduction to the Four Strata of Regularity and Radiality*, §*The Two Operator Loci*, where it is nilpotent exactly on $\mathcal S$.
 
 **Remark (left and right eigenvalues).** The centre of $\mathbb{B}$ is $\mathbb{C}$, so complex scalars commute with every element. A left eigenvalue, $\tilde Qv=\lambda v$, and a right eigenvalue, $\tilde Qv=v\lambda$, therefore define the same set when the scalar is required to lie in $\mathbb{C}$, and that set is $\sigma(\tilde Q)$. The distinction between the two eigenvalue problems, which is genuine over a noncommutative division ring (*Quaternion Spectral Theory*, §*The Spectrum of a Quaternion*), collapses here.
 
-## The Two Cases
+## The Four Strata
 
-**The discriminant of the characteristic polynomial is $-4B^2$, and its vanishing, and nothing else, separates the algebra into two spectral cases.**
+**The discriminant of the characteristic polynomial is $-4B^2$, and its vanishing, and nothing else, separates the algebra into two spectral groups, the Radial pair and the Non-Radial pair.**
 
 **Definition (spectral decomposition).** A **spectral decomposition** of $\tilde Q$ is either the one-term writing $\tilde Q=Q_te_t$ when $\tilde Q$ is scalar, or a two-term writing
 
@@ -167,27 +167,29 @@ The scalars $\lambda_\pm$ are the eigenvalues and the idempotents $e_\pm$ are th
 
 *Proof.* (1)$\iff$(2): the eigenvalues are $Q_t\pm iB$, and they are distinct exactly when $B\neq0$. (2)$\iff$(3): for a non-scalar element the minimal polynomial is the characteristic polynomial $(X-Q_t)^2+B^2$, of degree two, since a degree-one minimal polynomial would make the element scalar; it is squarefree exactly when its two roots are distinct. (3)$\iff$(4): the left regular representation is faithful and carries $\mathbb{C}[\tilde Q]$ isomorphically onto $\mathbb{C}[L_{\tilde Q}]$, so $\tilde Q$ and $L_{\tilde Q}$ have the same minimal polynomial, and an operator is diagonalisable exactly when that polynomial is squarefree.
 
-The two cases are collected in the table; the regular row is proved in §*The Spectral Decomposition* and §*The Eigenbasis of Left Multiplication*, the degenerate row in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*.
+The spectral condition is collected in the table; the Radial rows are proved in §*The Spectral Decomposition* and §*The Eigenspaces of Left Multiplication*, the Non-Radial rows in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Strata*.
 
-| case | condition | spectrum | spectral decomposition | eigenbasis |
+| stratum | condition | roots of $p_{\tilde Q}$ | spectral decomposition | diagonalisable |
 |---|---|---|---|---|
-| **regular** | $B^2\neq0$ | $\{\lambda_+,\lambda_-\}$, distinct | two terms, unique | exists |
-| **degenerate** | $B^2=0$ | $\{Q_t\}$ | one term iff $\vec Q=0$, none otherwise | every basis iff $\vec Q=0$, none otherwise |
+| $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | two distinct non-zero roots $\lambda_\pm=Q_t\pm iB$ | two terms, unique | yes |
+| $\Sigma_{10}$ | $N\neq0$, $B^2=0$ | double root $Q_t\neq0$ | one term iff $\vec Q=0$, none otherwise | iff $\vec Q=0$ |
+| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | two distinct roots, one zero: $0$ and $2Q_t$ | two terms, unique | yes |
+| $\Sigma_{00}$ | $N=0$, $B^2=0$ | double root $0$ | one term iff $\vec Q=0$ (the zero term), none otherwise | iff $\vec Q=0$ |
 
 ### The Four Minimal Polynomials
 
 **The characteristic polynomial has two coefficients, and the minimal polynomial separates what the characteristic polynomial does not.**
 
-| type | condition | $p_{\tilde Q}$ | $m_{\tilde Q}$ |
+| stratum | condition | $p_{\tilde Q}$ | $m_{\tilde Q}$ |
 |---|---|---|---|
-| semisimple, non-scalar | $B^2\neq0$ | $(X-Q_t)^2+B^2$ | $(X-Q_t)^2+B^2$ |
-| scalar | $B^2=0$, $\vec Q=0$ | $(X-Q_t)^2$ | $X-Q_t$ |
-| Jordan | $B^2=0$, $\vec Q\neq0$, $Q_t\neq0$ | $(X-Q_t)^2$ | $(X-Q_t)^2$ |
-| nilpotent | $B^2=0$, $\vec Q\neq0$, $Q_t=0$ | $X^2$ | $X^2$ |
+| $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | $(X-Q_t)^2+B^2$ | $(X-Q_t)^2+B^2$ |
+| $\Sigma_{10}$ | $N\neq0$, $B^2=0$ | $(X-Q_t)^2$ | $X-Q_t$ if $\vec Q=0$; $(X-Q_t)^2$ if $\vec Q\neq0$ |
+| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | $(X-Q_t)^2+B^2$ | $(X-Q_t)^2+B^2$ |
+| $\Sigma_{00}$ | $N=0$, $B^2=0$ | $X^2$ | $X$ at the origin; $X^2$ if $\vec Q\neq0$ |
 
-The first row is the Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) case. The second row is the central part of the non-radial cone, $\vec Q=0$: it is semisimple too, but its semisimplicity comes from the degree-one minimal polynomial, not from distinct roots. The last two rows form the non-central part of the cone, split by the scalar part. The table says what the two-case split does not. The characteristic polynomial cannot separate the scalar case from the Jordan case: both have $(X-Q_t)^2$, and only the minimal polynomial distinguishes them. It also cannot separate the nilpotent case from the origin: both have $X^2$. The two-case split of this article is the coarser reading by $B^2$: the regular case is the non-scalar semisimple row, and the degenerate case contains the scalar, Jordan and nilpotent rows. The classification is the one used in *The Semisimple–Nilpotent Split of a Biquaternion*.
+The rows are the four strata. In $\Sigma_{10}$ and $\Sigma_{00}$ the minimal polynomial distinguishes the condition $\vec Q=0$ from $\vec Q\neq0$; these are conditions inside the strata, not additional strata. The characteristic polynomial is coarser: it cannot separate the central elements of $\Sigma_{10}$ from the non-central ones, nor the origin of $\Sigma_{00}$ from the non-zero nilpotents. The four-strata classification is the one used in *The Semisimple–Nilpotent Split of a Biquaternion*.
 
-**Remark (the words).** Unqualified **regular** means **Radial**, $B^2\neq0$, and **degenerate** means **Non-Radial**, $B^2=0$; both words are fixed by the discriminant. Degenerate here does not mean defective: the vertex is semisimple, while the other two strata of the non-radial cone are defective.
+**Remark (the words).** **Regular** and **Non-Regular** refer to $N$, the determinant; **Radial** and **Non-Radial** refer to $B^2$, the discriminant. A repeated eigenvalue means $B^2=0$, that is the Non-Radial pair; it does not mean defective: the central elements of $\Sigma_{10}$ and the origin of $\Sigma_{00}$ are semisimple, while the elements with $\vec Q\neq0$ on the Non-Radial pair are defective.
 
 **Remark (the condition is not multiplicative).** Neither case is stable under the product. Two elements of $B^2=0$ can multiply to an element of $B^2\neq0$: both factors of
 
@@ -201,9 +203,9 @@ $$
 (e_t+\vec e_x)(e_t-\vec e_x)=2e_t
 $$
 
-have $B^2=1$, and the product has $B^2=0$. So the regular case is not a subgroup, and the spectral condition is not preserved by multiplication in either direction.
+have $B^2=1$, and the product has $B^2=0$. So the Radial pair is not a subgroup, and the spectral condition is not preserved by multiplication in either direction.
 
-## The Regular Case: Distinct Eigenvalues
+## The Radial Pair: Distinct Eigenvalues
 
 **When $B^2\neq0$ the two eigenvalues are distinct, the spectral idempotents are the Lagrange idempotents, and the decomposition is unique.**
 
@@ -212,22 +214,18 @@ have $B^2=1$, and the product has $B^2=0$. So the regular case is not a subgroup
 **Theorem (existence).** Let $B^2\neq0$ and put
 
 $$
+\lambda_+=Q_t+ iB,\qquad
+\lambda_-=Q_t- iB,\qquad
 \vec{Ζ}=-\frac{i\vec Q}{B},\qquad
 \tilde\Pi_{\mathrm{id},++}=\frac{e_t+\vec{Ζ}}{2},\qquad
-\lambda_+=Q_t+ iB.
-,\qquad 
-\vec{Ζ}=-\frac{i\vec Q}{B},\qquad
-\tilde\Pi_{\mathrm{id},--}=\frac{e_t-\vec{Ζ}}{2},\qquad
-\lambda_-=Q_t- iB.
+\tilde\Pi_{\mathrm{id},--}=\frac{e_t-\vec{Ζ}}{2}.
 $$
 
 Then $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ are non-zero idempotents with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$, and
 
 $$
 \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--},\qquad
-\tilde Q\tilde\Pi_{\mathrm{id},++}=\lambda_+\tilde\Pi_{\mathrm{id},++}.
-,\qquad 
-\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde Q\tilde\Pi_{\mathrm{id},++}=\lambda_+\tilde\Pi_{\mathrm{id},++},\qquad
 \tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}.
 $$
 
@@ -238,13 +236,13 @@ $$
 =\frac{(Q_t+iB)(e_t+\vec{Ζ})}{2}=\lambda_+\tilde\Pi_{\mathrm{id},++},
 $$
 
-and $\tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}$ the same way. Adding the two identities multiplied by the eigenvalues gives the decomposition.
+and $\tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}$ the same way. Adding the two identities gives the decomposition.
 
 **Corollary (Lagrange form).** The idempotents are the Lagrange idempotents,
 
 $$
 \tilde\Pi_{\mathrm{id},++}=\frac{\tilde Q-\lambda_- e_t}{\lambda_+-\lambda_-},
-,\qquad 
+\qquad
 \tilde\Pi_{\mathrm{id},--}=\frac{\tilde Q-\lambda_+ e_t}{\lambda_--\lambda_+},
 $$
 
@@ -254,13 +252,13 @@ and the spectral decomposition is unique.
 
 **Corollary (spectral projectors).** $L_{\tilde\Pi_{\mathrm{id},++}}$ is the projector onto the $\lambda_+$-eigenspace: it sends $X$ to $\tilde\Pi_{\mathrm{id},+X}$, with image $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ and kernel $\tilde\Pi_{\mathrm{id},--}\mathbb{B}$. The same statement holds with the two signs exchanged.
 
-### The Eigenbasis of Left Multiplication
+### The Eigenspaces of Left Multiplication
 
 **Theorem (the eigenspaces).** For $B^2\neq0$ and each sign,
 
 $$
 \ker(L_{\tilde Q}-\lambda_+)=\tilde\Pi_{\mathrm{id},++}\mathbb{B},
-,\qquad 
+\qquad
 \ker(L_{\tilde Q}-\lambda_-)=\tilde\Pi_{\mathrm{id},--}\mathbb{B},
 $$
 
@@ -268,21 +266,13 @@ a right ideal of complex dimension $2$. Each eigenvalue therefore has multiplici
 
 *Proof.* Since $\tilde Q-\lambda_+=iB(\vec{Ζ}-e_t)=-2iB\tilde\Pi_{\mathrm{id},--}$, the equation $(\tilde Q-\lambda_+)X=0$ is $\tilde\Pi_{\mathrm{id},-X}=0$, that is $X=\tilde\Pi_{\mathrm{id},+X}$, that is $X\in\tilde\Pi_{\mathrm{id},++}\mathbb{B}$. In a basis in which $\tilde\Pi_{\mathrm{id},++}=\operatorname{diag}(1,0)$, the ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ is the set of matrices whose second row vanishes, of complex dimension $2$.
 
-**Corollary (eigenbasis).** Choose non-zero $\vec\Pi_{\mathrm{nil},+-}\in\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and $\vec\Pi_{\mathrm{nil},-+}\in\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},++}$. Then
+The eigenspaces are the two right ideals of complex dimension two, each eigenvalue has multiplicity two, and the eigenbasis is constructed by normalising these eigenspaces in *The Eigenbasis of a Radial Biquaternion*.
 
-$$
-(\tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},+-},\ \vec\Pi_{\mathrm{nil},-+},\ \tilde\Pi_{\mathrm{id},--})
-$$
+**Remark (the two sides).** The minimal left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are the eigenspaces of the right multiplication $R_{\tilde Q}$, with eigenvalues $\lambda_\pm$. They are not eigenspaces of $L_{\tilde Q}$: $S_+$ contains $\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}$, with eigenvalues $\lambda_+$ and $\lambda_-$, and $S_-$ contains $\tilde\Pi_{\mathrm{id},--}$ and $\vec\Pi_{\mathrm{nil},+-}$, with eigenvalues $\lambda_-$ and $\lambda_+$. The two right ideals above are eigenspaces of $L_{\tilde Q}$, not of $R_{\tilde Q}$; the two operators share the two eigenvalues.
 
-is an eigenbasis of $L_{\tilde Q}$, with diagonal values $(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$. An eigenbasis is any pair of bases of the two eigenspaces, so it is determined only up to an invertible change of basis on each.
+**Remark (the Non-Radial side).** If $B^2=0$ and $\vec Q\neq0$, the minimal polynomial is $(X-Q_t)^2$ and the eigenspace $\ker(L_{\tilde Q}-Q_t)$ has dimension $2$. If $\vec Q=0$ the element is scalar and $L_{\tilde Q}=Q_t\,\mathrm{id}$.
 
-*Proof.* The mixed corners are one-dimensional, and $\vec\Pi_{\mathrm{nil},+-}\in\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ while $\vec\Pi_{\mathrm{nil},-+}\in\tilde\Pi_{\mathrm{id},--}\mathbb{B}$, so the four vectors form a basis of the two eigenspaces and hence of $\mathbb{B}$.
-
-**Remark (the two sides).** The minimal left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are the eigenspaces of the right multiplication $R_{\tilde Q}$, with eigenvalues $\lambda_\pm$. They are not eigenspaces of $L_{\tilde Q}$: $S_+$ contains $\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}$, with eigenvalues $\lambda_+$ and $\lambda_-$, and $S_-$ contains $\tilde\Pi_{\mathrm{id},--}$ and $\vec\Pi_{\mathrm{nil},+-}$, with eigenvalues $\lambda_-$ and $\lambda_+$. The eigenbasis above is an eigenbasis of left multiplication, not of right multiplication.
-
-**Remark (the degenerate side).** If $B^2=0$ and $\vec Q\neq0$, the minimal polynomial is $(X-Q_t)^2$, the eigenspace has dimension $2$, and no eigenbasis exists. If $\vec Q=0$ the element is scalar and $L_{\tilde Q}=Q_t\,\mathrm{id}$; every basis is then an eigenbasis.
-
-## The Degenerate Case: The Non-Radial Cone
+## The Non-Radial Pair: The Cone
 
 **On the non-radial cone $B^2=0$ the eigenvalues have coalesced, and two questions decide the spectral behaviour of a point: whether the vector part vanishes, and whether the scalar part vanishes.**
 
@@ -300,13 +290,13 @@ $$
 - **algebraic:** the vector part is square-zero, $\vec Q^2=0$, hence nilpotent of index two when it is non-zero;
 - **spectral:** the discriminant vanishes, and the two eigenvalues coalesce at $Q_t$.
 
-**Theorem (the geometry).** The non-radial cone is the product of the scalar line and the isotropic cone of the vector subspace,
+**Theorem (the geometry).** The non-radial cone is the product of the central line and the isotropic cone of the vector subspace,
 
 $$
 \mathcal S=\mathbb{C}e_t\times\{\vec Q\in\mathbb{B}_{V}:\vec Q^2=0\}.
 $$
 
-It is a complex cone of complex dimension $3$ and real dimension $6$. Its singular locus is the **vertex** $\{\vec Q=0\}$, the whole scalar line; off the vertex it is a smooth hypersurface.
+It is a complex cone of complex dimension $3$ and real dimension $6$. Its singular locus is the **vertex** $\{\vec Q=0\}$, the whole central line; off the vertex it is a smooth hypersurface.
 
 *Proof.* The equation $B^2=0$ is one complex equation in the four complex coefficients, homogeneous of degree two. Its gradient with respect to $(Q_t,Q_x,Q_y,Q_z)$ is
 
@@ -316,9 +306,9 @@ $$
 
 which vanishes exactly when $\vec Q=0$. Off the vertex the gradient is non-zero and the equation cuts a smooth hypersurface, of complex dimension $4-1=3$ and real dimension $8-2=6$. On the vertex the non-radial cone is $\mathbb{C}e_t\times C$, with $C$ the isotropic cone of $\mathbb{C}^3$, which is singular at its apex; the product is singular along the whole line.
 
-**The strata of the non-radial cone.** The non-radial cone has three pieces: the **scalar stratum** $\mathcal S^{\mathrm{s}}=\{\vec Q=0\}$, the vertex; the **nilpotent stratum** $\mathcal S^{\mathrm{n}}=\{\vec Q\neq0,\ Q_t=0\}$; and the **unipotent stratum** $\mathcal S^{\mathrm{u}}=\{\vec Q\neq0,\ Q_t\neq0\}$, with $\mathcal S=\mathcal S^{\mathrm{s}}\sqcup\mathcal S^{\mathrm{n}}\sqcup\mathcal S^{\mathrm{u}}$. The last two form the **Jordan part**, the defective part of the non-radial cone. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*; how the strata sit inside the four norm–spectrum sectors is in *Introduction to the Four Strata of Regularity and Radiality*, §*The Four Strata Compared* and §*The Two Decompositions*.
+**The conditions inside the Non-Radial pair.** On $\mathcal S=\{B^2=0\}=\Sigma_{10}\cup\Sigma_{00}$ the condition $\vec Q=0$ gives the central elements (the vertex $\mathbb{C}e_t$), and $\vec Q\neq0$ gives the defective elements; the condition $Q_t=0$ separates the nilpotent elements from the scaled unipotents. These are conditions inside the two Non-Radial strata, not new strata. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Strata*; how the four strata sit inside the norm–spectrum arrangement is in *Introduction to the Four Strata of Regularity and Radiality*, §*The Four Strata Compared* and §*The Two Decompositions*.
 
-**Warning (what the non-radial cone is not).** The equation involves only $\vec Q$: the non-radial cone is blind to the scalar part, and the whole scalar line lies on it. It is not a subspace, since $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ lie on it while their sum $2\vec e_x$ does not. It is not the set of defective elements: a point of the vertex is semisimple with minimal polynomial $X-Q_t$. The non-radial cone is exactly the set of elements with a repeated eigenvalue.
+**Warning (what the non-radial cone is not).** The equation involves only $\vec Q$: the non-radial cone is blind to the scalar part, and the whole central line lies on it. It is not a subspace, since $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ lie on it while their sum $2\vec e_x$ does not. It is not the set of defective elements: a point of the vertex is semisimple with minimal polynomial $X-Q_t$. The non-radial cone is exactly the set of elements with a repeated eigenvalue.
 
 **Remark (a zero divisor with a simple spectrum).** The spectral condition is independent of the zero-divisor condition, and the witness is the Hermitian idempotent. Let $\vec u$ be a vector with $\vec u\cdot\vec u=1$, so that $\vec u^{2}=-e_t$, and put
 
@@ -357,7 +347,7 @@ $$
 0\subset\mathbb{C}\vec Q\subset\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}\subset\mathbb{B}.
 $$
 
-A Jordan basis of $L_{\vec Q}$ needs two vectors outside $\ker L_{\vec Q}$ whose images span the kernel. The quotient $\mathbb{B}/\ker L_{\vec Q}$ is two-dimensional, but no splitting of it is determined by $\vec Q$ alone. The eigenbasis fails on the non-radial cone for this reason: the isotropic line admits no canonical complement. A canonical complement requires extra data, and the resulting Jordan basis is constructed in *The Jordan Basis of a Non-Radial Biquaternion*.
+The quotient $\mathbb{B}/\ker L_{\vec Q}$ is two-dimensional, but no splitting of it is determined by $\vec Q$ alone: the isotropic line admits no canonical complement. A canonical complement requires extra data, and the resulting Jordan basis is constructed in *The Jordan Basis of a Non-Radial Biquaternion*.
 
 ## The Similarity Classification
 
@@ -372,7 +362,7 @@ A Jordan basis of $L_{\vec Q}$ needs two vectors outside $\ker L_{\vec Q}$ whose
 
 The unordered spectrum therefore determines the similarity class off the non-radial cone, and carries no information on it beyond $Q_t$: the discriminant is what separates the central class from the non-semisimple one.
 
-## The Two Cases on the Remarkable Subspaces
+## The Strata on the Remarkable Subspaces
 
 **The condition $B^2$ depends only on the vector part, so its restriction to a remarkable subspace is read from the vector coordinates of that subspace.**
 
@@ -385,13 +375,13 @@ The unordered spectrum therefore determines the similarity class off the non-rad
 | $\mathbb{B}_{\Psi}$, the Hermitian subspace | $e_t,i\vec e_x,i\vec e_y,i\vec e_z$ | $-(a_x^2+a_y^2+a_z^2)$ | $\mathbb{R}e_t$ |
 | $\mathbb{B}_{\Phi}$, the anti-Hermitian subspace | $ie_t,\vec e_x,\vec e_y,\vec e_z$ | $a_x^2+a_y^2+a_z^2$ | $\mathbb{R}ie_t$ |
 
-**Corollary.** Every element of the centre is Non-Radial ($B^2=0$), and the centre is the only remarkable subspace contained in $\mathcal S$. On the quaternion and anti-Hermitian subspaces $B^2$ is a sum of squares, on the anti-quaternion and Hermitian subspaces it is the negative of a sum of squares; in each case the zero set is the real or the imaginary scalar line. Only on the vector subspace is the condition a genuine cone, the isotropic cone of complex dimension $2$ and real dimension $4$.
+**Corollary.** Every element of the centre is Non-Radial ($B^2=0$), and the centre is the only remarkable subspace contained in $\mathcal S$. On the quaternion and anti-Hermitian subspaces $B^2$ is a sum of squares, on the anti-quaternion and Hermitian subspaces it is the negative of a sum of squares; in each case the zero set is the real or the imaginary central line. Only on the vector subspace is the condition a genuine cone, the isotropic cone of complex dimension $2$ and real dimension $4$.
 
-*Proof.* The values are read from the displayed real bases: on the centre all three vector coefficients vanish; on $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ the coefficients $Q_k$ are real or purely imaginary; on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the scalar coefficient is real or purely imaginary and the vector coefficients are purely imaginary or real. Each non-central restriction is a sum of three squares with a sign, so its zero set is the scalar line of the subspace.
+*Proof.* The values are read from the displayed real bases: on the centre all three vector coefficients vanish; on $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ the coefficients $Q_k$ are real or purely imaginary; on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the scalar coefficient is real or purely imaginary and the vector coefficients are purely imaginary or real. Each non-central restriction is a sum of three squares with a sign, so its zero set is the central line of the subspace.
 
-**Corollary (the strata on the remarkable subspaces).** The centre and the four real-type subspaces meet only the scalar stratum; the vector subspace meets the scalar stratum at the origin and the nilpotent stratum elsewhere; the unipotent stratum meets none of the remarkable subspaces.
+**Corollary (the conditions on the remarkable subspaces).** The centre and the four real-type subspaces meet the non-radial cone only at $\vec Q=0$; the vector subspace meets it at the origin and at the non-zero nilpotent elements; no element with both $Q_t\neq0$ and $\vec Q\neq0$ lies on a remarkable subspace.
 
-*Proof.* On the centre and on the four real-type subspaces, $B^2=0$ forces $\vec Q=0$, so the point is scalar. On the vector subspace $Q_t=0$ by construction, so a point of $\mathcal S$ there is the origin or a nilpotent. The unipotent stratum requires $Q_t\neq0$ and $\vec Q\neq0$ together, and no remarkable subspace carries both coordinates.
+*Proof.* On the centre and on the four real-type subspaces, $B^2=0$ forces $\vec Q=0$, so the element is central. On the vector subspace $Q_t=0$ by construction, so a point of $\mathcal S$ there is the origin or a nilpotent. The condition $Q_t\neq0$ with $\vec Q\neq0$ requires both coordinates, and no remarkable subspace carries both.
 
 ## Summary
 
@@ -399,9 +389,9 @@ The biquaternion algebra carries many quadratic conditions; the one studied here
 
 The eigenvalue problem is stated without a module and without an acting operator: an eigenvalue is a scalar for which the left ideal $\mathbb{B}(\tilde Q-\lambda e_t)$ is proper, an eigenvector lies in the left annihilator, and a spectral idempotent is an idempotent commuting with the element. The criterion proves that $\lambda$ is an eigenvalue exactly when $\tilde Q-\lambda e_t$ is a non-invertible, exactly when $(\lambda-Q_t)^2+B^2=0$. The determinant of the matrix model is the same scalar, not the proof; the proof is the conjugate product $a a^{\natural}=(a_t^2+B^2)e_t$. The eigenspace of a non-scalar element has complex dimension $2$; Cayley–Hamilton gives the inverse whenever the determinant does not vanish. The same condition reads on the operators: $L_{\tilde Q}=Q_t\,\mathrm{id}+L_{\vec Q}$ and $R_{\tilde Q}=Q_t\,\mathrm{id}+R_{\vec Q}$, with $L_{\vec Q}^{\,2}=R_{\vec Q}^{\,2}=-B^2\,\mathrm{id}$. Off the non-radial cone the directional part is a complex structure; on the non-radial cone it is nilpotent.
 
-The regular case is $B^2\neq0$. The eigenvalues are distinct, the element is semisimple, and its left multiplication is diagonalisable. The spectral idempotents are the Lagrange idempotents $\tilde\Pi_{\mathrm{id},++}=(\tilde Q-\lambda_- e_t)/(\lambda_+-\lambda_-),\quad \tilde\Pi_{\mathrm{id},--}=(\tilde Q-\lambda_+ e_t)/(\lambda_--\lambda_+)$, which coincide with $(e_t\pm\vec{Ζ})/2$ for $\vec{Ζ}=-i\vec Q/B$; the decomposition is unique, and an eigenbasis exists with diagonal values $(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$.
+The Radial pair ($\Sigma_{11}\cup\Sigma_{01}$) is $B^2\neq0$. The eigenvalues are distinct, the element is semisimple, and its left multiplication is diagonalisable. The spectral idempotents are the Lagrange idempotents $\tilde\Pi_{\mathrm{id},++}=(\tilde Q-\lambda_- e_t)/(\lambda_+-\lambda_-),\quad \tilde\Pi_{\mathrm{id},--}=(\tilde Q-\lambda_+ e_t)/(\lambda_--\lambda_+)$, which coincide with $(e_t\pm\vec{Ζ})/2$ for $\vec{Ζ}=-i\vec Q/B$; the decomposition is unique.
 
-The degeneracy case is the non-radial cone $B^2=0$, of complex dimension $3$ and real dimension $6$, the product of the scalar line and the isotropic cone of the vector subspace, smooth off the scalar vertex. On it the two eigenvalues have coalesced at $Q_t$. The non-radial cone splits into the scalar vertex and the Jordan part, the latter carrying the nilpotent and unipotent strata; their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*. The condition is blind to the scalar part, so the whole centre is degenerate, and no case is stable under multiplication. The spectral condition and the zero-divisor condition are independent: a Hermitian idempotent has $B^2=-\tfrac14$ and is a zero divisor.
+The Non-Radial pair ($\Sigma_{10}\cup\Sigma_{00}$) is the non-radial cone $B^2=0$, of complex dimension $3$ and real dimension $6$, the product of the central line and the isotropic cone of the vector subspace, smooth off the vertex. On it the two eigenvalues have coalesced at $Q_t$. On the non-radial cone the condition $\vec Q=0$ gives the central elements and $\vec Q\neq0$ the defective elements; the condition $Q_t=0$ separates the nilpotent elements from the scaled unipotents. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Strata*. The condition is blind to the scalar part, so the whole centre lies on the non-radial cone, and no condition is stable under multiplication. The spectral condition and the zero-divisor condition are independent: a Hermitian idempotent has $B^2=-\tfrac14$ and is a zero divisor.
 
 ## Summary of Notation
 
@@ -418,7 +408,7 @@ The degeneracy case is the non-radial cone $B^2=0$, of complex dimension $3$ and
 | $\operatorname{disc}p_{\tilde Q}=-4B^2$ | the discriminant |
 | $\lambda_\pm=Q_t\pm iB$ | the eigenvalues |
 | $\mathcal S=\{B^2=0\}$ | the non-radial cone |
-| $\mathcal S^{\mathrm{s}},\ \mathcal S^{\mathrm{n}},\ \mathcal S^{\mathrm{u}}$ | the scalar, nilpotent and unipotent strata of $\mathcal S$ |
+
 | $L_{\tilde Q}(X)=\tilde QX,\ R_{\tilde Q}(X)=X\tilde Q$ | left and right multiplication |
 | $\operatorname{Ann}_{\ell}(a)=\{v:av=0\}$ | the left annihilator, a right ideal |
 | $\vec{Ζ}=-i\vec Q/B$ | the pure root, with $\vec{Ζ}^2=e_t$ |
@@ -426,13 +416,15 @@ The degeneracy case is the non-radial cone $B^2=0$, of complex dimension $3$ and
 
 ## Further Reading
 
-- [The Semisimple–Nilpotent Split](the-semisimple-nilpotent-split-of-a-biquaternion.html), for the four types as the semisimple and nilpotent split, the Peirce corner pattern and the multiplicative form.
+- [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the quadratic itself, its roots and the four strata.
+- [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the eigenbasis and the Jordan basis as Peirce bases of two complete orthogonal pairs.
+- [The Semisimple–Nilpotent Split](the-semisimple-nilpotent-split-of-a-biquaternion.html), for the four strata as the semisimple and nilpotent split, the corner form and the multiplicative form.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the construction, the normalisation, the expansion of every biquaternion and the spinor reading.
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the comparison of the null cone and the non-radial cone, the four strata, the two decompositions and the two operator loci.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the unipotent stratum inside the group of invertibles.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the nilpotent stratum and the origin.
-- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the sector as a whole: the equation, the three strata, the geometry and the Jordan basis.
-- [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the eigenvalue decomposition, the eigenprojections, the degenerate regimes, the Hermitian case and the spectral theorem.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the Non-Radial pair: the equation, the conditions inside the two strata, the geometry and the Jordan basis.
+- [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the eigenvalue decomposition, the eigenprojections, the repeated-eigenvalue regimes, the Hermitian case and the spectral theorem.
 - [The Eigenvalue Decomposition of an Element](the-eigenvalue-decomposition-of-an-element.html), for the existence and uniqueness of the spectral decomposition in the general theory.
 - [The Lagrange–Sylvester Eigenprojector Formula](the-lagrange-sylvester-eigenprojector-formula.html), for the interpolating idempotents.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the Jordan block behind the non-semisimple class.

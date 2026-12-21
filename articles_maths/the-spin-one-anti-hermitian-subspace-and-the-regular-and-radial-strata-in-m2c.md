@@ -90,7 +90,7 @@ The pair labels the unitary orbits, so the stratum is a function of the orbit.
 
 ## Two Singular Facts About the Closure
 
-**The closure meets $\Sigma_{10}$ in scalar matrices alone.** $\Sigma_{10}$ has a scalar stratum and a Jordan stratum. The Jordan stratum needs a non-zero nilpotent, and the closure has none: for $A=i\lambda\mathrm I_2+v\cdot E$,
+**The closure meets $\Sigma_{10}$ in scalar matrices alone.** $\Sigma_{10}$ has scalar elements and non-scalar elements. The non-scalar elements need a non-zero nilpotent, and the closure has none: for $A=i\lambda\mathrm I_2+v\cdot E$,
 $$
 A^2=-(\lambda^2+|v|^2)\mathrm I_2+2i\lambda\,(v\cdot E),
 $$
@@ -98,7 +98,7 @@ verified, which vanishes only when $\lambda=0$ and $v=0$. So
 $$
 \mathfrak{u}(2)\cap\Sigma_{10}=\{i\lambda\mathrm I_2:\lambda\neq0\},
 $$
-the scalar stratum only.
+the scalar elements only.
 
 **No non-zero square-zero element.** The same display: a real vector of zero length is the zero vector, and the scalar part adds a positive square. The non-zero nilpotents of $M_2(\mathbb{C})$ lie outside the skew space.
 

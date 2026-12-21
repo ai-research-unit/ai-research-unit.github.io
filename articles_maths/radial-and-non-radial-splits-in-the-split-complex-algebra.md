@@ -136,9 +136,9 @@ The eigenbasis is unique up to the order of its two vectors and a non-zero real 
 
 **The scalar case.** If $b=0$, then $q=t$ and $L_q=tI$. The eigenspace $E_t$ is all of $\mathbb{C}_{\mathrm{spl}}$, and every basis is an eigenbasis. Thus an eigenbasis exists for every element of $\mathbb{C}_{\mathrm{spl}}$. The discriminant decides its uniqueness, not its existence.
 
-## The Scalar Stratum
+## The Central Elements
 
-**Proposition (the scalar stratum).** For $q=t+bj$, the following are equivalent: $b=0$; $q=t$; $q$ is a scalar; $\sigma(q)=\{t\}$; the minimal polynomial is $X-t$.
+**Proposition (the central elements).** For $q=t+bj$, the following are equivalent: $b=0$; $q=t$; $q$ is a scalar; $\sigma(q)=\{t\}$; the minimal polynomial is $X-t$.
 
 *Proof.* The first two are the definition of the scalar part, the third is the same statement, and the last two follow from the characteristic polynomial $(X-t)^2$ and the annihilation by $X-t$.
 
@@ -162,7 +162,7 @@ has equal coefficients and is a refinement, not a spectral decomposition, which 
 
 *Proof.* In idempotent coordinates $q=ue_++ve_-$, so $q^2=u^2e_++v^2e_-$. This vanishes exactly when $u=v=0$, that is $q=0$. Equivalently, $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$ is a product of fields.
 
-In the biquaternion algebra the degenerate cone splits into a scalar stratum and two defective strata; in $\mathbb{C}_{\mathrm{spl}}$ the degenerate locus is scalar and semisimple. Degeneracy here is a coalescence of eigenvalues, not a defect.
+In the biquaternion algebra the non-radial cone carries central elements and defective elements in its two strata; in $\mathbb{C}_{\mathrm{spl}}$ the degenerate locus is central and semisimple. Degeneracy here is a coalescence of eigenvalues, not a defect.
 
 ## Contrast with the Complex, Split-Quaternion and Biquaternion Cases
 
@@ -170,7 +170,7 @@ In the biquaternion algebra the degenerate cone splits into a scalar stratum and
 
 **The split-quaternion case.** The algebra $\mathbb{H}_{\mathrm{spl}}\cong M_2(\mathbb{R})$ is non-commutative; its spectrum is taken over $\mathbb{C}$, and the discriminant is $-4\langle\vec v\rangle_{\natural}$ for the vector part $\vec v$. The degenerate locus is the cone $\langle\vec v\rangle_{\natural}=0$, where a non-zero null vector part is nilpotent and the element is defective. The locus has real dimension three; the locus in $\mathbb{C}_{\mathrm{spl}}$ is a line.
 
-**The biquaternion case.** The algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has characteristic polynomial $X^2-2Q_tX+Q_t^2+B^2$, of discriminant $-4B^2$ and eigenvalues $Q_t\pm iB$. Its degenerate locus is the cone $B^2=0$, split into a scalar stratum and two defective strata. In $\mathbb{C}_{\mathrm{spl}}$ the quadratic condition has one variable, the cone collapses to the line $b=0$, and the defective strata disappear.
+**The biquaternion case.** The algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has characteristic polynomial $X^2-2Q_tX+Q_t^2+B^2$, of discriminant $-4B^2$ and eigenvalues $Q_t\pm iB$. Its degenerate locus is the cone $B^2=0$, with central elements and defective elements in the two Non-Radial strata. In $\mathbb{C}_{\mathrm{spl}}$ the quadratic condition has one variable, the cone collapses to the line $b=0$, and the defective strata disappear.
 
 | algebra | discriminant | eigenvalues | degenerate locus | defective elements |
 |---|---|---|---|---|

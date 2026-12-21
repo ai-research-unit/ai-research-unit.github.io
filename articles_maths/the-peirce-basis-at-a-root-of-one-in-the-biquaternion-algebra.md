@@ -10,6 +10,8 @@
 
 **The names.** The corpus calls the roots $\pm i\vec u$ the *purely imaginary* roots, and the note this article comes from calls them *Hermitian*; the two words name the same family, and this article uses the corpus word, with the identification made once here. The roots $\pm e_t$ are the *trivial* roots.
 
+**The spectral roots.** Two uses of a Peirce basis at a nontrivial root are the spectral bases. The spectral root $\vec{Ζ}=-i\vec Q/B$ of a Radial biquaternion ($B^2\neq0$) carries the pair whose Peirce basis is the eigenbasis (*The Eigenbasis of a Radial Biquaternion*). For a Non-Radial element with $\vec Q^2=0$, $\vec Q\neq0$, a root compatible with the nilpotent part, $\tilde\zeta\vec Q=\vec Q$ and $\vec Q\tilde\zeta=-\vec Q$, carries the adapted pair whose Peirce basis is the Jordan basis (*The Jordan Basis of a Non-Radial Biquaternion*). The comparison is *The Spectral Bases as Peirce Bases*.
+
 **The plan.** §*The Pair of a Root* collects the data a root carries and the one exceptional family. §*The Degenerate Pair at $\pm e_t$* states the failure. §*The Criterion of the Two Elements* proves the criterion. §*The Basis at a Purely Imaginary Root* and §*The Basis at a Non-Hermitian Root* apply it. §*The Transport* conjugates one into the other. §*The Frame at a Root* counts the freedom. §*The Matrix Reading of the Peirce Pair* reads the two forms as two diagonalisations of one complex reflection. The worked examples are *Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra*.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
@@ -252,6 +254,9 @@ The basis is unique up to the frame group $\mathbb{C}^{\times}$. The non-Hermiti
 
 - [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the classification of the roots, the halving map, the hyperbolic normal form and the matrix reading of a root.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the definition of a basis, the existence theorem, the axis basis and the frame group.
+- [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the eigenbasis at the spectral root and the Jordan basis at a chosen adapted root.
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the Peirce basis at the spectral root $\vec{Ζ}=-i\vec Q/B$.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the Peirce basis at a chosen adapted root.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the family, the four corners and the corner rule.
 - [Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra](worked-examples-of-the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html), for the eleven roots in full and the numerical protocol.
 - [The Peirce Basis in $n$ Dimensions](the-peirce-basis-in-n-dimensions.html), for the coarse family that has no basis.

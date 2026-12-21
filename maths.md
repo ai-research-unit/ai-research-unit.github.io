@@ -7624,13 +7624,13 @@
 
 #### Radiality in the Biquaternion Algebra
 <a href="articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>
-<!-- The scalar $B$ whose square is $Q_x^2+Q_y^2+Q_z^2$, with its coordinate and vector forms, the identity $\vec Q^2=-B^2e_t$, the characteristic polynomial $X^2-2Q_tX+Q_t^2+B^2$ and its discriminant $-4B^2$, the eigenvalues $Q_t\pm iB$, the zero set and its parametrisation, the restrictions to the Hermitian and anti-Hermitian subspaces, and the readings in the Pauli representations. -->
+<!-- The scalar $B$ whose square is $Q_x^2+Q_y^2+Q_z^2$, with its coordinate and vector forms, the identity $\vec Q^2=-B^2e_t$, the zero set and its parametrisation, the restrictions to the six remarkable subspaces, and the readings in the Pauli representations. -->
 
 <a href="articles_maths/radial-elements-in-the-biquaternion-algebra.html">Radial Elements in the Biquaternion Algebra</a>
-<!-- The condition $B\neq0$, equivalently $Q_x^2+Q_y^2+Q_z^2\neq0$, with two distinct eigenvalues $Q_t\pm iB$, characteristic polynomial equal to the minimal polynomial, diagonalisable left multiplication, the two spectral projectors, the parametrisation $Q_te_t+B\vec\zeta$ with $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
+<!-- The condition $B\neq0$, equivalently $Q_x^2+Q_y^2+Q_z^2\neq0$, equivalently the vector part is non-zero with non-zero square, the complement of the discriminant cone, the parametrisation $Q_te_t+B\vec\zeta$ with $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$, the six remarkable subspaces, and the matrix readings. -->
 
 <a href="articles_maths/non-radial-elements-in-the-biquaternion-algebra.html">Non-Radial Elements in the Biquaternion Algebra</a>
-<!-- The condition $B=0$, equivalently $Q_x^2+Q_y^2+Q_z^2=0$, with the characteristic polynomial $(X-Q_t)^2$, the scalar line and the defective cone, the parametrisation of the isotropic cone, the minimal polynomial $X-Q_t$ or $(X-Q_t)^2$, the non-diagonalisable left multiplication off the scalar line, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
+<!-- The condition $B=0$, equivalently $Q_x^2+Q_y^2+Q_z^2=0$, equivalently the vector part has square zero, the discriminant cone, the scalar line and the non-scalar null cone, the six remarkable subspaces, and the matrix readings. -->
 
 #### Regularity in the Biquaternion Algebra
 <a href="articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
@@ -7653,7 +7653,7 @@
 <!-- The Regular Radial Stratum, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$: the apotent elements, the potency, coordinate, spectral and root parametrisations, elements and Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
 
 <a href="articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
-<!-- The Regular Non-Radial Stratum, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$: the scaled unipotents, the scalar line and the Jordan part, parametrisation, Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
+<!-- The Regular Non-Radial Stratum, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$: the scaled unipotents, the scalar and non-scalar elements, parametrisation, Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
 
 <a href="articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
 <!-- The Non-Regular Radial Stratum, $\Sigma_{01}=\{N=0,\ B^2\neq0\}$: the scaled idempotents, the idempotent line, parametrisation, elements and Peirce data, multiplication, the six subspaces, and the three matrix representations. -->
@@ -7665,9 +7665,6 @@
 
 <a href="articles_maths/the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>
 <!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula, its two parts, its image, the central square, the vanishing square and the fixed-square equation. -->
-
-<a href="articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>
-<!-- The spectral quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$: eigenvalues, constant term, discriminant and the two spectral degenerations. -->
 
 <a href="articles_maths/the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>
 <!-- The quadratic of the square-root equation, $4x^2-4Q_tx-B^2=0$ in $x=\mathsf Z_t^2$: constant term, discriminant and the degenerations of the fibre. -->
@@ -7681,8 +7678,8 @@
 <a href="articles_maths/the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>
 <!-- The $\Sigma_{01}$ fibre: the double non-zero $x=Q_t/2$, the two roots, and the proof that they remain in the stratum. -->
 
-<a href="articles_maths/the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</a>
-<!-- The $\Sigma_{10}^{\mathrm J}$ fibre: the lost $x=0$, the surviving $x=Q_t$, the two roots, and the exclusion of the scalar line. -->
+<a href="articles_maths/the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots</a>
+<!-- The $\Sigma_{10}\cap\{\vec Q\neq0\}$ fibre: the lost $x=0$, the surviving $x=Q_t$, the two roots, and the exclusion of the scalar line. -->
 
 <a href="articles_maths/the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>
 <!-- The $\Sigma_{00}\setminus\{0\}$ fibre: the empty square-root set and its proof. -->
@@ -7734,6 +7731,35 @@
 <a href="articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html">The Special Decomposition of a Biquaternion under a Peirce Basis</a>
 <!-- Every biquaternion is the product of two unitaries around a real linear combination of $e_t$ and a pure Hermitian root of $e_t$. For a chosen root $\vec{Ζ}$, the statement is The article answers four questions, in this order. What is a root of the algebra, and what Peirce data does it produce? What factorization does every element admit relative to those data? What is determined by the element, and what is a choice of presentation? What is the relation to the eigenbasis of a Radial element? -->
 
+#### The Biquaternion Spectral Theory
+
+<a href="articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>
+<!-- The spectral quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$: the constant term $N$, the discriminant $-4B^2$, the eigenvalues $Q_t\pm iB$, and the four strata as the four degeneration patterns of the quadratic; the entry point of the spectral category. -->
+
+<a href="articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>
+<!-- The spectral criterion, the operator form, the four strata and their eigenvalues, the minimal polynomials, the spectral decomposition, the similarity classification and the Radial/Non-Radial grouping; no adapted basis is discussed here. -->
+
+<a href="articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>
+<!-- The centraliser $C(\tilde Q)$ on the four strata: all of $\mathbb{B}$ at the centre, $\mathbb{C}\times\mathbb{C}$ on the Radial pair, the dual numbers on the non-central Non-Radial elements; the double centraliser and the uniqueness of the semisimple–nilpotent split. -->
+
+<a href="articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split of a Biquaternion</a>
+<!-- The unique split $\tilde Q=\tilde Q_s+\vec Q_{\mathrm{nil}}$ on the four strata: the four minimal-polynomial patterns, the corner form of the split, the multiplicative form for invertibles, and the failure of the multiplicative form on the Non-Regular strata. -->
+
+<a href="articles_maths/the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>
+<!-- The relation between the two spectral bases and Peirce theory: every complete orthogonal pair comes from a root of one; the eigenbasis is the Peirce basis of the spectral root $\vec{Ζ}=-i\vec Q/B$ and the Jordan basis is the Peirce basis of a chosen adapted root; the Peirce matrix is diagonal in the Radial case and $J_2(Q_t)$ in the Non-Radial case; the Peirce frame group and the failure at the central elements. -->
+
+<a href="articles_maths/the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>
+<!-- The Radial construction on $\Sigma_{11}\cup\Sigma_{01}$: the root $\vec{Ζ}=-i\vec Q/B$, the spectral idempotents, the spectral corners, the nilpotent pair, the normalisation, the eigenbasis, the expansion of every biquaternion, the frame attached to the direction, the spinors and the corner index. -->
+
+<a href="articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>
+<!-- The Non-Radial construction on $\Sigma_{10}\cup\Sigma_{00}$: the cone $\mathcal S=\{B^2=0\}$, the conditions $\vec Q=0$ and $\vec Q\neq0$ inside the two strata, the isotropic flag, the adapted and canonical frames, the two mixed generators, the Jordan basis, the expansion of every biquaternion, the spinors and the truncated exponential. -->
+
+<a href="articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
+<!-- Radial worked examples: five in $\Sigma_{11}$ and one scaled idempotent in $\Sigma_{01}$, computing the spectrum, the eigenprojections, the corner nilpotents, the eigenbasis, the spinors and the $2\times2$ matrix; companion to the Jordan-basis examples. -->
+
+<a href="articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>
+<!-- Non-Radial worked examples on $\Sigma_{10}$ and $\Sigma_{00}$: scaled unipotent elements with $\vec Q\neq0$, a non-zero nilpotent of $\Sigma_{00}$, and the central boundary cases $\vec Q=0$ in $\Sigma_{10}$ and the origin, computing the adapted frame, the Jordan basis, the $2\times2$ model, the spinors, the powers and the truncated exponential. -->
+
 #### The Modules in the Biquaternion Algebra
 
 <a href="articles_maths/the-regular-module-in-the-biquaternion-algebra.html">The Regular Module in the Biquaternion Algebra</a>
@@ -7753,26 +7779,6 @@
 
 <a href="articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html">Hermitian Forms over the Biquaternion Algebra and the Unitary Witt Group with Hermitian Adjoint</a>
 <!-- Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_{2}(\mathbb{C})$ be the biquaternion algebra with the Hermitian conjugation ${}^{*}$, fixed space $\mathbb{B}_{\Psi}$ and anti-fixed space $\mathbb{B}_{\Phi}$. This article is the biquaternion instance of *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint*, and the companion of *The Hermitian Pair in the Biquaternion Algebra with Hermitian Adjoint*:… -->
-
-#### The Spectral Theory in the Biquaternion Algebra
-
-<a href="articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>
-<!-- The biquaternion algebra carries many quadratic conditions; this article studies one of them, the square of the vector part, Notation. An element is $\tilde Q=Q_te_t+\vec Q$, its quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and the product is the plain product of the algebra, associative with the two-sided unit $e_t$. The vector part is $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, and -->
-
-<a href="articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>
-<!-- $C(\tilde Q)$; the three cases ordered by the discriminant, Radial first, then the Non-Radial central case (the scalar line of the cone) and the Non-Radial non-central case; $\mathbb{C}\times\mathbb{C}$ off the cone and the dual numbers on it; dimension two for every non-central element and four at the centre; the double centraliser; and the uniqueness of the semisimple–nilpotent split from the commutativity of $\mathbb{C}[\tilde Q]$. -->
-
-<a href="articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split of a Biquaternion</a>
-<!-- Every element of the biquaternion algebra is the sum of a semisimple element and a nilpotent element that commute, and the sum is unique. The split is the finest decomposition that the product alone determines: it uses no norm, no form, no pairing and no matrix. This article proves the split for $\mathbb{B}$, states it in the frame supplied by *The Centraliser in the Biquaternion Algebra* and *Peirce Decompositions of the Biquaternion Algebra*, and shows that the eigenvalue decomposition and the Jordan basis are its two frames. -->
-
-<a href="articles_maths/the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>
-<!-- The eigenbasis of a biquaternion is a basis of the algebra that depends on the biquaternion. It exists exactly when the two eigenvalues are distinct, that is when $B^2\neq0$, and it is the coordinate system in which left multiplication by the element is diagonal. The companion article *The Spectrum of a Biquaternion* proves that such a basis exists. This article constructs it, proves that the Peirce representative is unique once a normalisation is fixed, proves that every biquaternion has a unique expansion in it, and reads the spinor spaces and the Peirce index in it. -->
-
-<a href="articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
-<!-- This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of eight biquaternions, one after another. The eight elements are those of *Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion*, so that the spectral data and the polar data can be read side by side. The decomposition and the eigenprojections are those of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*; the existence of the eigenbasis is proved in *The Spectrum of a Biquaternion*;… -->
-
-<a href="articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>
-<!-- The names. $\Sigma_{10}$ is the scaled unipotent stratum: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block. The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part, -->
 
 #### Algebra with the H Norm
 
@@ -9593,7 +9599,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the determinant restricted to the centre as the fourth power, $\det(\lambda\mathrm I_4)=\lambda^{4}$; the two strata, the invertible scalars and the single singular point; the determinant as the only polynomial invariant of degree four on the carrier; the comparison with $n=2$, where the exponent is two and the quaternionic norm is the determinant; and the reading that the spin-zero carrier is where the multiplicative invariant lives and the other three carriers carry none. -->
 
 <a href="articles_maths/the-spin-zero-carrier-and-the-spectral-strata-at-n-4.html">The Spin-Zero Carrier and the Spectral Strata at $n=4$</a>
-<!-- the characteristic polynomial on the centre as $(\lambda-t)^{4}$ for $X=t\mathrm I_4$; the single eigenvalue of multiplicity four; the location of the carrier inside the discriminant locus; the comparison of the strata, the centre inside the scalar stratum of the spectral classification; the four invariant subspaces against the four strata; and the reading that the spin-zero carrier is spectrally the most degenerate point of all. -->
+<!-- the characteristic polynomial on the centre as $(\lambda-t)^{4}$ for $X=t\mathrm I_4$; the single eigenvalue of multiplicity four; the location of the carrier inside the discriminant locus; the comparison of the strata, the centre inside the scalar elements of the spectral classification; the four invariant subspaces against the four strata; and the reading that the spin-zero carrier is spectrally the most degenerate point of all. -->
 
 <a href="articles_maths/the-spin-zero-carrier-and-the-rank-strata-at-n-4.html">The Spin-Zero Carrier and the Rank Strata at $n=4$</a>
 <!-- the rank on the centre taking only the values four and zero; the carrier as the union of the two extreme rank strata; the singular point at the origin; the comparison with the carriers $V_1,V_2,V_3$, which meet the intermediate strata; the trace and the determinant as the two invariants that separate the two points; and the reading that the spin-zero carrier is the only one of the four whose rank is decided by a single nonzero scalar. -->

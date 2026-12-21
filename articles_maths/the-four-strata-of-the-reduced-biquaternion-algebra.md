@@ -85,7 +85,7 @@ which contains the origin $\Sigma_{00}$.
 
 *Proof.* The conditions $Q_+=Q_-$ and $Q_+\neq0$ give $Q_t = Q_+ \neq 0$ and $Q_r = 0$. Conversely, a nonzero scalar has $Q_+ = Q_- = Q_t \neq 0$. The reduced norm is $Q_t^{2} \neq 0$, so the element is invertible. The spectrum is the singleton $\{Q_t\}$, the characteristic polynomial is $(X - Q_t)^{2}$, and the minimal polynomial is $X - Q_t$, which is squarefree. The eigenspace is the whole algebra because $\breve Q = Q_t$ acts as the scalar $Q_t$. The closure is the full line, the origin included.
 
-**Remark (no Jordan part).** In the biquaternion algebra $\Sigma_{10}$ splits into a scalar line and a Jordan part; here the repeated eigenvalue forces the element to be scalar, so the Jordan part is empty.
+**Remark (no non-scalar part).** In the biquaternion algebra $\Sigma_{10}$ splits into a scalar line and a non-scalar part; here the repeated eigenvalue forces the element to be scalar, so the non-scalar part is empty.
 
 ## The stratum $\Sigma_{00}$: The Origin
 
@@ -124,7 +124,7 @@ $$
 
 *Proof.* On $\Sigma_{11}$ and $\Sigma_{01}$ the two eigenvalues are distinct, so the minimal polynomial is the product of two distinct linear factors, hence squarefree. On $\Sigma_{10}$ the element is scalar and the minimal polynomial is linear. On $\Sigma_{00}$ the element is zero and the minimal polynomial is $X$. In every case the minimal polynomial is squarefree, so the element is semisimple. A defective element would have a minimal polynomial with a repeated root, and none occurs.
 
-**Remark (the comparison with the biquaternion algebra).** In the biquaternion algebra the minimal polynomial refines the strata into six strata: $\Sigma_{10}$ splits into a scalar line and a Jordan part, and $\Sigma_{00}$ into the origin and the nonzero nilpotents. Those parts are empty here because $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ is reduced, while $M_2(\mathbb{C})$ is not: a nonzero nilpotent matrix exists in the matrix algebra, and no nonzero nilpotent exists in a product of fields.
+**Remark (the comparison with the biquaternion algebra).** In the biquaternion algebra the minimal polynomial is finer than the characteristic polynomial inside $\Sigma_{10}$ and $\Sigma_{00}$, but it creates no further strata. Those internal distinctions are absent here because $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ is reduced, while $M_2(\mathbb{C})$ is not: a nonzero nilpotent matrix exists in the matrix algebra, and no nonzero nilpotent exists in a product of fields.
 
 ## Summary
 
@@ -143,7 +143,7 @@ The generic stratum $\Sigma_{11}$ is the complement of the three complex lines $
 
 The dimensions are $2,1,1,0$ over $\mathbb{C}$ and $4,2,2,0$ over $\mathbb{R}$. The closures are $\overline{\Sigma_{11}}=\mathbb{B}_{\mathrm{red}}$, $\overline{\Sigma_{01}}=\Sigma_{01}\cup\Sigma_{00}$, $\overline{\Sigma_{10}}=\Sigma_{10}\cup\Sigma_{00}$ and $\overline{\Sigma_{00}}=\Sigma_{00}$; the partition is a stratification.
 
-No stratum has a defective stratum. Every element is semisimple: the minimal polynomial is a product of distinct linear factors on $\Sigma_{11}$ and $\Sigma_{01}$, linear on $\Sigma_{10}$, and $X$ at the origin. The repeated-eigenvalue stratum $\Sigma_{10}$ contains only scalars, and the only nilpotent is $0$. The defective cone and the Jordan parts of the biquaternion algebra are absent because $\mathbb{C}\times\mathbb{C}$ is reduced.
+No stratum has a defective stratum. Every element is semisimple: the minimal polynomial is a product of distinct linear factors on $\Sigma_{11}$ and $\Sigma_{01}$, linear on $\Sigma_{10}$, and $X$ at the origin. The repeated-eigenvalue stratum $\Sigma_{10}$ contains only scalars, and the only nilpotent is $0$. The defective cone and the non-scalar parts of the biquaternion algebra are absent because $\mathbb{C}\times\mathbb{C}$ is reduced.
 
 **The four names.** The idempotent name is carried by the two punctured hyperplanes $\mathbb{C}^{\times}\Pi_{\mathrm{id},++}$ and $\mathbb{C}^{\times}\Pi_{\mathrm{id},--}$, which are the scaled idempotents, and the nilpotent name only by the origin, the algebra being reduced; $\Sigma_{10}$ is the scaled unipotent line and $\Sigma_{11}$ is apotent. The tetrad is complete, with a trivial nilpotent member.
 
@@ -162,9 +162,9 @@ No stratum has a defective stratum. Every element is semisimple: the minimal pol
 
 ## Further Reading
 
-- [Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar stratum.
+- [Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar part.
 - [Relations between the Reduced Norm and the Regular and Radial Strata](relations-between-the-reduced-norm-and-the-regular-and-radial-strata.html), for the independence of the two conditions and the chain of invariants.
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html), for the reduced norm and the unit criterion.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the two punctured idempotent lines.
-- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the defective cone and the Jordan strata that are absent here.
+- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the defective cone and the conditions inside the Non-Radial strata that are absent here.
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the non-commutative four strata and the refinement by the minimal polynomial.

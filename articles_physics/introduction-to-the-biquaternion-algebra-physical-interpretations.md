@@ -145,6 +145,18 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
 - [The Special Decomposition of a Biquaternion under a Peirce Basis](../articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html)
 
+#### The Biquaternion Spectral Theory
+
+- [The Characteristic Quadratic of the Biquaternion Algebra](../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html)
+- [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html)
+- [The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html)
+- [The Semisimple–Nilpotent Split of a Biquaternion](../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html)
+- [The Spectral Bases as Peirce Bases](../articles_maths/the-spectral-bases-as-peirce-bases.html)
+- [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html)
+- [The Jordan Basis of a Non-Radial Biquaternion](../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html)
+- [Worked Examples of an Eigenbasis of a Biquaternion](../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html)
+- [Worked Examples of the Jordan Basis of a Non-Radial Biquaternion](../articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html)
+
 #### The Modules in the Biquaternion Algebra
 
 - [The Regular Module in the Biquaternion Algebra](../articles_maths/the-regular-module-in-the-biquaternion-algebra.html)
@@ -152,15 +164,6 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Pauli Module of the Biquaternion Algebra](../articles_maths/the-pauli-module-of-the-biquaternion-algebra.html)
 - [The Category of Modules in the Biquaternion Algebra](../articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html)
 - [The Unpolarized Module of the Biquaternion Algebra](../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html)
-
-#### The Spectral Theory in the Biquaternion Algebra
-
-- [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html)
-- [The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html)
-- [The Semisimple–Nilpotent Split of a Biquaternion](../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html)
-- [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html)
-- [Worked Examples of an Eigenbasis of a Biquaternion](../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html)
-- [The Jordan Basis of a Non-Radial Biquaternion](../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html)
 
 #### The Four General Products
 

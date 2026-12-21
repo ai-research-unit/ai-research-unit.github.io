@@ -144,7 +144,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t.
 $$
 
-When $B^2=0$ and $\vec Q\neq0$, the vector part is square-zero, so $L_{\vec Q}$ is nilpotent and $Q_te_t+\vec Q$ has minimal polynomial $(X-Q_t)^2$; it is defective. Thus the spectral cone $\{B^2=0\}$ has defect off its scalar line. This is *[The Spectrum](the-spectrum-of-a-biquaternion.html)*, §*The Two Cases* and §*The Degenerate Case: The Non-Radial Cone*.
+When $B^2=0$ and $\vec Q\neq0$, the vector part is square-zero, so $L_{\vec Q}$ is nilpotent and $Q_te_t+\vec Q$ has minimal polynomial $(X-Q_t)^2$; it is defective. Thus the spectral cone $\{B^2=0\}$ has defect off its scalar line. This is *[The Spectrum](the-spectrum-of-a-biquaternion.html)*, §*The Four Strata* and §*The Non-Radial Pair: The Cone*.
 
 The split algebra cannot reproduce this phenomenon. Its vector parts have real coefficients, and
 

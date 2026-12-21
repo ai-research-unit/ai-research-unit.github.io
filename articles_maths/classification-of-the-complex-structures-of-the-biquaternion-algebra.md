@@ -197,7 +197,7 @@ is a unital subalgebra of dimension four. It contains neither $\Pi_{\mathrm{id},
 | $0$ | $0$ | — |
 | $1$ | the centre | $\mathbb{C}I$ |
 | $1$ | semisimple line | $\mathbb{C}\operatorname{diag}(1,0)$ |
-| $1$ | one eigenvalue, Jordan part | $\mathbb{C}(I+\mu N)$, $\mu\ne0$ |
+| $1$ | one eigenvalue, non-scalar part | $\mathbb{C}(I+\mu N)$, $\mu\ne0$ |
 | $1$ | nilpotent line | $\mathbb{C}N$ |
 | $2$ | abelian plane, semisimple | $\mathbb{C}I\oplus\mathbb{C}\operatorname{diag}(1,0)$ |
 | $2$ | abelian plane, Jordan | $\mathbb{C}I\oplus\mathbb{C}N$ |
@@ -206,7 +206,7 @@ is a unital subalgebra of dimension four. It contains neither $\Pi_{\mathrm{id},
 | $3$ | traceless part | $\mathfrak{sl}(2,\mathbb{C})$ |
 | $4$ | the whole algebra | $\mathfrak{gl}(2,\mathbb{C})$ |
 
-**Remark (four projective types of a line).** The four one-dimensional rows are the four projective Jordan types of a matrix over $\mathbb{C}$: the scalar type, the semisimple type with two distinct eigenvalues, the type with a single eigenvalue and a nontrivial Jordan part, and the nilpotent type, which is the member $\mu=0$ of the third family. Over $\mathbb{R}$ the count is five, because the semisimple type splits into the split and the complex cases according to the sign of the discriminant; that is the list of the companion article, §*Lie Subalgebras of the Split Form*. The parameter $\mu$ carries no invariant: conjugation by $\operatorname{diag}(1,t)$ sends $I+\mu N$ to $I+t\mu N$, and the line spanned by $I+t\mu N$ is the line spanned by $(1/(t\mu))I+N$, so all $\mu\ne0$ give one class. Over $\mathbb{R}$ the same computation leaves the sign of $\mu$, which is why the real list separates the Jordan block from its negative.
+**Remark (four projective types of a line).** The four one-dimensional rows are the four projective Jordan types of a matrix over $\mathbb{C}$: the scalar type, the semisimple type with two distinct eigenvalues, the type with a single eigenvalue and a nontrivial non-scalar part, and the nilpotent type, which is the member $\mu=0$ of the third family. Over $\mathbb{R}$ the count is five, because the semisimple type splits into the split and the complex cases according to the sign of the discriminant; that is the list of the companion article, §*Lie Subalgebras of the Split Form*. The parameter $\mu$ carries no invariant: conjugation by $\operatorname{diag}(1,t)$ sends $I+\mu N$ to $I+t\mu N$, and the line spanned by $I+t\mu N$ is the line spanned by $(1/(t\mu))I+N$, so all $\mu\ne0$ give one class. Over $\mathbb{R}$ the same computation leaves the sign of $\mu$, which is why the real list separates the Jordan block from its negative.
 
 **Remark (the blocks in the biquaternion base).** The dictionary turns the standard matrices into corpus elements:
 

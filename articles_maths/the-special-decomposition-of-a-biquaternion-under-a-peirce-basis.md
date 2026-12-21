@@ -441,7 +441,7 @@ At $\tilde Q=0$ one has $r=s=0$, the middle factor vanishes, and every pair of u
 
 ## Relation to the Eigenbasis
 
-The eigenbasis of a Radial biquaternion is a different construction, and it is compared here without being merged with the special decomposition.
+The eigenbasis of a Radial biquaternion is the Peirce basis of the spectral root of the element (*The Spectral Bases as Peirce Bases*); the special decomposition is a factorisation in the Peirce basis of an arbitrary Hermitian root. The two are compared here without being merged with each other.
 
 The eigenbasis fixes the direction to the vector part of the element itself,
 
@@ -455,7 +455,7 @@ $$
 \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--},\qquad \lambda_\pm=Q_t\pm iB,
 $$
 
-is diagonal with complex coefficients, with no unitaries. The special decomposition fixes no relation between the root and the element, requires no spectral condition, uses Hermitian roots and produces a factorization with two unitaries and real non-negative coefficients.
+is diagonal with complex coefficients, with no unitaries. In Peirce terms the spectral pair is the Peirce pair of the root $\vec{Ζ}_{\mathrm{eig}}$ and the eigenbasis is its Peirce basis, while the special decomposition uses the Peirce data of an arbitrary Hermitian root. The special decomposition fixes no relation between the root and the element, requires no spectral condition, uses Hermitian roots and produces a factorization with two unitaries and real non-negative coefficients.
 
 | Aspect | Eigenbasis | Special decomposition |
 |---|---|---|
@@ -529,6 +529,7 @@ The numbers $r_+$ and $r_-$ are the singular values of the element, and $r=(r_++
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the existence of the mixed partner, the frame group and the torsor of bases.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), for the Hermitian factor and the partial isometry used in Lemma B.
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for $\mathrm{U}(\mathbb{B})\cong\mathrm{U}(2)$ and its action.
+- [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the eigenbasis as the Peirce basis of the spectral root and the comparison with the Jordan basis.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the element-dependent root compared in §*Relation to the Eigenbasis*.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the matrix check of §*The Matrix Model as a Check*.
 - [Idempotents](the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the halving map from the roots of $e_t$.

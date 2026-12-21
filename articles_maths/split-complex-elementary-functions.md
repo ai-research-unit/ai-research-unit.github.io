@@ -562,9 +562,9 @@ The table compares the elementary functions across the three algebras; in the bi
 | Kernel | $\{0\}$ | $2\pi i(\mathbb{Z}\Pi_{\mathrm{id},++}\oplus\mathbb{Z}\Pi_{\mathrm{id},--})$ | diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup |
 | Image | $F=\{\lambda_\pm>0\}$ | $\{\lambda_1\lambda_2\neq0\}$ | $\{\langle\tilde Q\rangle_{\natural}\neq0\}$ |
 | Logarithm domain | $q>\lvert q'\rvert$ | $\lambda_1\lambda_2\neq0$ | $\langle\tilde Q\rangle_{\natural}\neq0$ |
-| Logarithm | $\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$ | $\log\lambda_1\Pi_{\mathrm{id},++}+\log\lambda_2\Pi_{\mathrm{id},--}$ | $\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; Jordan formula if $B=0$ |
+| Logarithm | $\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$ | $\log\lambda_1\Pi_{\mathrm{id},++}+\log\lambda_2\Pi_{\mathrm{id},--}$ | $\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; truncated formula if $B=0$ |
 | Powers | $Q^P=\lambda_+^P\Pi_{\mathrm{id},++}+\lambda_-^P\Pi_{\mathrm{id},--}$, $P\in\mathbb{R}$, single-valued | $\breve Q^s=\lambda_1^s\Pi_{\mathrm{id},++}+\lambda_2^s\Pi_{\mathrm{id},--}$, multivalued for non-integer $s$ | $\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$, multivalued; continuous families on the scalar axis |
-| Square roots | $4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$ | $4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$ | $4$ for a generic unit, $2$ for a zero divisor or a Jordan unit, none for a nonzero nilpotent, a continuous family in the scalar case |
+| Square roots | $4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$ | $4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$ | $4$ for a generic unit, $2$ for a zero divisor or a scaled unipotent element, none for a nonzero nilpotent, a continuous family in the scalar case |
 | Trigonometric | $\sin q\cos q'+j\cos q\sin q'$ | $\sin Q_t\cosh Q_r + \vec u_{\mathrm r}\cos Q_t\sinh Q_r$ | $\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$ |
 | Hyperbolic | $\sinh q\cosh q'+j\cosh q\sinh q'$ | $\sinh Q_t\cos Q_r + \vec u_{\mathrm r}\cosh Q_t\sin Q_r$ | $\sinh Q_t\cos B\,e_t+\cosh Q_t\sin B\,\vec U$ |
 

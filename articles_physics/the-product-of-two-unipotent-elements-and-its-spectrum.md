@@ -480,7 +480,7 @@ Every element of the norm-one group except $-e_t$ is a product of two non-trivia
 
 - [The Regular stratum](../articles_maths/the-regular-stratum.html), for the norm-one group, the matrix identification $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ and the polar retraction.
 - [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for the quaternionic norm, its zero locus and the two norm cases.
-- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the Jordan part.
+- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the non-scalar part.
 - [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the group law on the sector, the product formula $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$ and the two roots $s=0$ and $s=2$.
 - [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html), for the characteristic polynomial, the discriminant, the cone and the similarity classification.
 - [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the place of the defective elements in them.

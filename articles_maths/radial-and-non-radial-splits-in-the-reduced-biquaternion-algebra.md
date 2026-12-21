@@ -135,7 +135,7 @@ $$
 $$
 It is a subalgebra isomorphic to $\mathbb{C}$, of complex dimension one and real dimension two. It is the fixed set of the involution $i\vec u_{\mathrm r}\mapsto -i\vec u_{\mathrm r}$.
 
-**Theorem (the scalar stratum is the Non-Radial set).** For $\breve Q = Q_t$,
+**Theorem (the scalar elements form the Non-Radial set).** For $\breve Q = Q_t$,
 $$
 \sigma(\breve Q) = \{Q_t\},  \qquad p_{\breve Q}(X) = (X - Q_t)^{2},  \qquad m_{\breve Q}(X) = X - Q_t.
 $$
@@ -151,7 +151,7 @@ The spectral decomposition is the one-term writing $\breve Q = Q_t$, the eigensp
 
 **The biquaternion algebra has a defective cone; the product structure removes it.**
 
-In the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$, write $\tilde Q=Q_te_t+\vec Q$ and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$. The characteristic polynomial is $(X-Q_t)^{2}+B^{2}$, with eigenvalues $Q_t\pm iB$ and discriminant $-4B^{2}$. On the cone $\mathcal{S}=\{B^{2}=0\}$ with $\vec Q\neq0$ the minimal polynomial is $(X-Q_t)^{2}$: the element is defective, the left multiplication has Jordan type $(2,2)$, and there is no eigenbasis. This is a genuine defective cone, of complex dimension three and real dimension six, minus its scalar line. The details are *The Spectrum of a Biquaternion*, §*The Two Cases*.
+In the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$, write $\tilde Q=Q_te_t+\vec Q$ and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$. The characteristic polynomial is $(X-Q_t)^{2}+B^{2}$, with eigenvalues $Q_t\pm iB$ and discriminant $-4B^{2}$. On the cone $\mathcal{S}=\{B^{2}=0\}$ with $\vec Q\neq0$ the minimal polynomial is $(X-Q_t)^{2}$: the element is defective, the left multiplication has Jordan type $(2,2)$, and there is no eigenbasis. This is a genuine defective cone, of complex dimension three and real dimension six, minus its scalar line. The details are *The Spectrum of a Biquaternion*, §*The Four Strata*.
 
 **Why the reduced algebra has none.** The algebra $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ is a product of two fields, hence **reduced**: its only nilpotent is zero, because a nilpotent has both idempotent coordinates nilpotent and a field has none. A defective element of a finite-dimensional algebra over $\mathbb{C}$ has a nonzero nilpotent part (*Nilpotent Elements and the Jordan–Chevalley Decomposition*). In $\mathbb{B}_{\mathrm{red}}$ the direct argument is shorter: a repeated eigenvalue means $Q_+=Q_-$, so $\breve Q=Q_+1$ is scalar, and a scalar is semisimple.
 

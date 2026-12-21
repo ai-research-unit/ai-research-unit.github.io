@@ -25,7 +25,7 @@ $$
 
 where $N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural}$ is the quaternionic norm and $B^2=Q_x^2+Q_y^2+Q_z^2$ is the square of the vector part.
 
-**The results.** Off the scalar line $\vec Q=0$, the fibre type is a function of the stratum alone: **four** roots over $\Sigma_{11}$, **two** roots over $\Sigma_{01}$, **two** roots over the Jordan part $\Sigma_{10}^{\mathrm J}$ of $\Sigma_{10}$, and **no** roots over the non-zero nilpotents $\Sigma_{00}\setminus\{0\}$. Each non-scalar root lies in the same stratum as its square. The scalar line is the single exception: over a non-zero complex scalar $qe_t$ the fibre is the two scalars $\pm\sqrt q\,e_t$ together with a four-real-parameter family of pure roots, and over $0$ it is the whole square-zero cone. The image of $S$ is therefore $\mathbb{B}\setminus(\Sigma_{00}\setminus\{0\})$.
+**The results.** Off the scalar line $\vec Q=0$, the fibre type is a function of the stratum alone: **four** roots over $\Sigma_{11}$, **two** roots over $\Sigma_{01}$, **two** roots over the non-scalar part $\Sigma_{10}\cap\{\vec Q\neq0\}$ of $\Sigma_{10}$, and **no** roots over the non-zero nilpotents $\Sigma_{00}\setminus\{0\}$. Each non-scalar root lies in the same stratum as its square. The scalar line is the single exception: over a non-zero complex scalar $qe_t$ the fibre is the two scalars $\pm\sqrt q\,e_t$ together with a four-real-parameter family of pure roots, and over $0$ it is the whole square-zero cone. The image of $S$ is therefore $\mathbb{B}\setminus(\Sigma_{00}\setminus\{0\})$.
 
 The article is algebraic. The reduction and the root quadratic are those of *The Root Quadratic of the Squaring Map of the Biquaternion Algebra*, the spectral invariants are those of *The Characteristic Quadratic of the Biquaternion Algebra*, and the square formula is that of *The Squaring Map of the Biquaternion Algebra*; the four fibres have one dedicated article each, and their common structure is read here. The potency side of the same classification is *Potency and Fibre Type in the Biquaternion Algebra*.
 
@@ -79,11 +79,11 @@ The scalar root $x=0$ is excluded because $\mathsf Z_t\neq0$, and each admissibl
 | Stratum of $\tilde Q$ | Condition | Solutions $x$ of $r_{\tilde Q}$ | Fibre $S^{-1}(\tilde Q)$ | Cardinality |
 |---|---|---|---|---|
 | $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | $x_+$, $x_-$ distinct and non-zero | two pairs $\pm\bigl(\sqrt{x_\pm}\,e_t+\vec Q/(2\sqrt{x_\pm})\bigr)$ | $4$ |
-| $\Sigma_{10}^{\mathrm J}$ | $N\neq0$, $B^2=0$, $\vec Q\neq0$ | $x=0$ and $x=Q_t\neq0$ | one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$ | $2$ |
+| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | $N\neq0$, $B^2=0$, $\vec Q\neq0$ | $x=0$ and $x=Q_t\neq0$ | one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$ | $2$ |
 | $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | $x=Q_t/2$ double and non-zero | one pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$ | $2$ |
 | $\Sigma_{00}\setminus\{0\}$ | $N=0$, $B^2=0$, $\tilde Q\neq0$ | $x=0$ only | $\varnothing$ | $0$ |
 
-Here $\Sigma_{10}^{\mathrm J}=\Sigma_{10}\setminus\mathbb{C}^{\times}e_t$ is the Jordan (non-scalar) part of the regular non-radial stratum.
+Here $\Sigma_{10}\cap\{\vec Q\neq0\}=\Sigma_{10}\setminus\mathbb{C}^{\times}e_t$ is the Jordan (non-scalar) part of the regular non-radial stratum.
 
 **Proof.** The reduction gives the equation $4x^2-4Q_tx-B^2=0$, whose discriminant is $16N$ and whose constant term is $-B^2$. A solution $x=0$ exists exactly when $B^2=0$; the two roots coincide exactly when $N=0$. Since $\vec Q\neq0$ forces $\mathsf Z_t\neq0$, the solution $x=0$ contributes no root, and each non-zero solution contributes the pair $\pm\tilde{Ζ}$.
 
@@ -97,7 +97,7 @@ The rows are disjoint and exhaustive for non-scalar $\tilde Q$. ∎
 **The four fibre articles.** Each row has its own article, with its proof and worked examples:
 
 - *The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots*,
-- *The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots*,
+- *The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots*,
 - *The Square Roots of a Non-Regular Radial Element: Two Square Roots*,
 - *The Square Roots of a Nonzero Nilpotent: The Empty Fibre*.
 
@@ -117,7 +117,7 @@ $$
 
 A non-scalar radicand has $\mathsf Z_t\neq0$, so the factor $4\mathsf Z_t^2$ vanishes neither. Both stabilities follow. ∎
 
-**Corollary (the squaring map preserves the three non-scalar strata).** $S$ maps each of $\Sigma_{11}$, $\Sigma_{10}^{\mathrm J}$ and $\Sigma_{01}$ into itself, and maps $\Sigma_{00}\setminus\{0\}$ to $\{0\}$.
+**Corollary (the squaring map preserves the strata $\Sigma_{11}$, $\Sigma_{10}\cap\{\vec Q\neq0\}$ and $\Sigma_{01}$).** $S$ maps each of these sets into itself, and maps $\Sigma_{00}\setminus\{0\}$ to $\{0\}$.
 
 ## The Scalar Line: the Exceptional Fibres
 
@@ -132,13 +132,13 @@ $$
 $$
 a four-real-parameter family. It is non-empty for $q\neq0$: for instance $\vec{\mathsf Z}=\sqrt{-q}\,\vec e_x$ solves it. For $q=0$ it is the pure null cone, whose non-zero elements are the non-zero nilpotents.
 
-The scalar line is the exceptional locus of the fibre classification, in three senses: the reduction divides by $\vec Q$ and fails here; the fibre has positive dimension ($4$ real parameters) instead of being finite; and the fibre is not contained in the stratum of its square. For $q\neq0$ the scalar roots lie in $\Sigma_{10}^{\mathrm s}=\{qe_t:q\neq0\}$ (where $N=q^2\neq0$, $B^2=0$) while the pure roots lie in $\Sigma_{11}$ (where $N=B^2=-q\neq0$). The stratum conditions on the square are therefore not conditions on the root here.
+The scalar line is the exceptional locus of the fibre classification, in three senses: the reduction divides by $\vec Q$ and fails here; the fibre has positive dimension ($4$ real parameters) instead of being finite; and the fibre is not contained in the stratum of its square. For $q\neq0$ the scalar roots lie in $\Sigma_{10}\cap\{\vec Q=0\}=\{qe_t:q\neq0\}$ (where $N=q^2\neq0$, $B^2=0$) while the pure roots lie in $\Sigma_{11}$ (where $N=B^2=-q\neq0$). The stratum conditions on the square are therefore not conditions on the root here.
 
 **Table of the scalar-line fibres.**
 
 | Radicand | Condition | Scalar roots | Pure roots | Total |
 |---|---|---|---|---|
-| $qe_t$, $q\neq0$ | $\tilde Q\in\Sigma_{10}^{\mathrm s}$ ($N=q^2$, $B^2=0$) | $\pm\sqrt q\,e_t$ | $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, $4$ real parameters | $2$ points plus a $4$-parameter family |
+| $qe_t$, $q\neq0$ | $\tilde Q\in\Sigma_{10}\cap\{\vec Q=0\}$ ($N=q^2$, $B^2=0$) | $\pm\sqrt q\,e_t$ | $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, $4$ real parameters | $2$ points plus a $4$-parameter family |
 | $0$ | $\tilde Q=0\in\Sigma_{00}$ | $0$ | $(\vec{\mathsf Z},\vec{\mathsf Z})=0$, the pure null cone | the square-zero cone $\Sigma_{00}$ |
 
 The two special scalar values are treated directly in *The Square Roots of One in the Biquaternion Algebra* ($q=+1$), *The Square Roots of Minus One in the Biquaternion Algebra* ($q=-1$) and *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra* ($q=0$); the general non-zero scalar is *The Square Roots of a Nonzero Complex Scalar*.
@@ -160,7 +160,7 @@ Let $S(\tilde Q)=\tilde Q^2$ and let $\tilde Q$ be non-scalar, with $N=Q_t^2+B^2
 | Stratum | Conditions | Fibre | Size |
 |---|---|---|---|
 | $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | two opposite pairs $\pm\bigl(\sqrt{x_\pm}\,e_t+\vec Q/(2\sqrt{x_\pm})\bigr)$ | $4$ |
-| $\Sigma_{10}^{\mathrm J}$ | $N\neq0$, $B^2=0$, $\vec Q\neq0$ | one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$ | $2$ |
+| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | $N\neq0$, $B^2=0$, $\vec Q\neq0$ | one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$ | $2$ |
 | $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | one pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$ | $2$ |
 | $\Sigma_{00}\setminus\{0\}$ | $N=0$, $B^2=0$, $\tilde Q\neq0$ | empty | $0$ |
 
@@ -179,7 +179,7 @@ Let $S(\tilde Q)=\tilde Q^2$ and let $\tilde Q$ be non-scalar, with $N=Q_t^2+B^2
 | $N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural}$ | Quaternionic norm |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | Vector square |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | The four strata |
-| $\Sigma_{10}^{\mathrm J},\Sigma_{10}^{\mathrm s}$ | The Jordan and scalar parts of $\Sigma_{10}$ |
+| $\Sigma_{10}\cap\{\vec Q\neq0\},\Sigma_{10}\cap\{\vec Q=0\}$ | The Jordan and scalar parts of $\Sigma_{10}$ |
 | $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ | A square root; $x=\mathsf Z_t^2$ |
 | $x_\pm=\tfrac12(Q_t\pm\sqrt N)$ | Solutions of the root quadratic |
 
@@ -189,7 +189,7 @@ Let $S(\tilde Q)=\tilde Q^2$ and let $\tilde Q$ be non-scalar, with $N=Q_t^2+B^2
 - [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html), for the reduced quadratic and its degenerations.
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the spectral quadratic and its coefficients.
 - [The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots](the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html), for the $\Sigma_{11}$ fibre.
-- [The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html), for the $\Sigma_{10}^{\mathrm J}$ fibre.
+- [The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html), for the $\Sigma_{10}\cap\{\vec Q\neq0\}$ fibre.
 - [The Square Roots of a Non-Regular Radial Element: Two Square Roots](the-square-roots-of-a-non-regular-radial-element-two-square-roots.html), for the $\Sigma_{01}$ fibre.
 - [The Square Roots of a Nonzero Nilpotent: The Empty Fibre](the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html), for the $\Sigma_{00}\setminus\{0\}$ fibre.
 - [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html), for the exceptional scalar fibres.

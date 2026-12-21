@@ -220,7 +220,7 @@ $$
 \left\{\tilde{Q} : \langle\tilde Q\rangle_{\natural}\neq0 \ \text{ and } \ \langle\vec Q,\vec Q\rangle_{\natural}\neq0\right\},
 $$
 
-which is the complement of the union of the null cone and the quadric cone $\langle\vec Q,\vec Q\rangle_{\natural} = 0$. The second condition is independent of the first: the element $1+\vec e_x+i\vec e_y$ has $\langle\tilde Q\rangle_{\natural} = 1$ and $\langle\vec Q,\vec Q\rangle_{\natural} = 1+i^2 = 0$, so it is invertible and has no Hamilton representation. It is the degenerate case $B=0$, $\vec Q\neq0$ of *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*: a single Jordan block, written $Q_te_t+N$ with $N^2=0$, which has no eigenvalue decomposition. The eigenbasis of §*The Eigenbasis and the Spinor Spaces* does not exist there, since the root $\vec{Ζ}=-i\vec U$ is undefined. The element $e_t+i\vec e_x$, on the other hand, has $\langle\vec Q,\vec Q\rangle_{\natural} = -1\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$: it has a Hamilton axis but lies on the null cone. Within its domain the representation is unique up to the period of $\Theta$ once the branches of $\varrho\,e^{i\theta_{\mathrm{pha}}}$ and $B$ are fixed.
+which is the complement of the union of the null cone and the quadric cone $\langle\vec Q,\vec Q\rangle_{\natural} = 0$. The second condition is independent of the first: the element $1+\vec e_x+i\vec e_y$ has $\langle\tilde Q\rangle_{\natural} = 1$ and $\langle\vec Q,\vec Q\rangle_{\natural} = 1+i^2 = 0$, so it is invertible and has no Hamilton representation. It is the Non-Radial case $B=0$, $\vec Q\neq0$ of *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Strata*: a single Jordan block, written $Q_te_t+N$ with $N^2=0$, which has no eigenvalue decomposition. The eigenbasis of §*The Eigenbasis and the Spinor Spaces* does not exist there, since the root $\vec{Ζ}=-i\vec U$ is undefined. The element $e_t+i\vec e_x$, on the other hand, has $\langle\vec Q,\vec Q\rangle_{\natural} = -1\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$: it has a Hamilton axis but lies on the null cone. Within its domain the representation is unique up to the period of $\Theta$ once the branches of $\varrho\,e^{i\theta_{\mathrm{pha}}}$ and $B$ are fixed.
 
 ## The Three Pairings
 
@@ -511,7 +511,7 @@ $$
 \vec Q_{\mathrm{nil}}\neq0
 $$
 
-on the Jordan part. There is no unit axis parallel to it, because its length is zero.
+on the non-scalar part. There is no unit axis parallel to it, because its length is zero.
 
 The angle fails in the same way. In the regular sector $\cos\Theta=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ and $\sin\Theta=B/(\varrho\,e^{i\theta_{\mathrm{pha}}})$; on the wall $\sin\Theta=0$ and $\cos\Theta=\pm1$, so $\Theta$ is a multiple of $\pi$ and carries no continuous information. The exponent $\vec U\Theta$ is a product of a divergent root and a vanishing angle, and its limit depends on the path.
 
@@ -578,7 +578,7 @@ The limit shows what survives and what does not. The modulus survives, the expon
 
 ### Worked Examples at the Wall
 
-#### The Standard Jordan Element
+#### The Standard Scaled Unipotent Element
 
 Take $\tilde Q=e_t+\vec e_x+i\vec e_y$. Then $Q_t=1$, $\varrho\,e^{i\theta_{\mathrm{pha}}}=1$, $\varepsilon=1$ and $\vec Q_{\mathrm{nil}}=\vec e_x+i\vec e_y$. The degenerate Hamilton form is
 
@@ -588,7 +588,7 @@ $$
 
 because the square of the exponent vanishes. The regular root does not exist: $B=0$. The single exponential is exact, and its exponent is the logarithm of the element.
 
-#### The Negative Jordan Element
+#### The Negative Scaled Unipotent Element
 
 Take $\tilde Q=-e_t-\vec e_x-i\vec e_y$. Then $Q_t=-1$, $\varrho\,e^{i\theta_{\mathrm{pha}}}=1$, $\varepsilon=-1$ and $\vec Q_{\mathrm{nil}}=\vec e_x+i\vec e_y$. The form is
 
@@ -669,7 +669,7 @@ the complex number $\frac{\theta_{\mathrm{rot}}}{2}-i\frac{\theta_{\mathrm{bst}}
 
 ### The Element with a Null Vector Part
 
-Take $\tilde{Q} = 1+\vec e_x+i\vec e_y$. Then $\langle\tilde Q\rangle_{\natural} = 1$ but $\langle\vec Q,\vec Q\rangle_{\natural} = 1+i^2 = 0$, so $B=0$ and the Hamilton axis does not exist. The element lies in the degenerate case of *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*, where the vector part $N=\vec Q$ satisfies $N^2=0$: a single Jordan block, with no eigenvalue decomposition. The four-factor word exists, and with it the quaternion and Cartan pairings of the companion articles; only the Hamilton pairing is unavailable.
+Take $\tilde{Q} = 1+\vec e_x+i\vec e_y$. Then $\langle\tilde Q\rangle_{\natural} = 1$ but $\langle\vec Q,\vec Q\rangle_{\natural} = 1+i^2 = 0$, so $B=0$ and the Hamilton axis does not exist. The element lies in the Non-Radial case of *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Strata*, where the vector part $N=\vec Q$ satisfies $N^2=0$: a single Jordan block, with no eigenvalue decomposition. The four-factor word exists, and with it the quaternion and Cartan pairings of the companion articles; only the Hamilton pairing is unavailable.
 
 ### The Element with a Vanishing Real Part
 

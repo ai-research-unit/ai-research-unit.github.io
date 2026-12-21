@@ -14,7 +14,7 @@ $$
 
 The two-sided operator of the polar decomposition is the product of the left action of $\tilde Q$ and the right action of $\tilde Q^{*}$, $\mathrm{Sd}_{\tilde Q}=R_{\tilde Q^{*}}\circ L_{\tilde Q}$, and its theory is *Two-Sided Operators on the Regular stratum*.
 
-**What the norm decides, and what the vector form decides.** Inside the Regular stratum the second condition $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ cuts one wall, and the two sides of the wall behave differently in exactly one way. Everything global is fixed by $N$ alone: both operators are invertible, both have rank four, both have the whole algebra as image and zero as kernel, and the parameter map is faithful. The wall $B^{2}=0$ changes only the **eigenvalue count and the Jordan type**: off the wall there are two distinct eigenvalues and a semisimple operator, on the wall one repeated eigenvalue, and on the Jordan part of the wall two Jordan blocks of size two. That is the whole difference, and it is the reason the wall is a part of this article and not an article of its own.
+**What the norm decides, and what the vector form decides.** Inside the Regular stratum the second condition $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ cuts one wall, and the two sides of the wall behave differently in exactly one way. Everything global is fixed by $N$ alone: both operators are invertible, both have rank four, both have the whole algebra as image and zero as kernel, and the parameter map is faithful. The wall $B^{2}=0$ changes only the **eigenvalue count and the Jordan type**: off the wall there are two distinct eigenvalues and a semisimple operator, on the wall one repeated eigenvalue, and on the non-scalar part of the wall two Jordan blocks of size two. That is the whole difference, and it is the reason the wall is a part of this article and not an article of its own.
 
 **The complete polar decomposition.** The article reads the operators through it
 
@@ -226,7 +226,7 @@ $$
 
 The two values are distinct exactly when $B\neq0$. In that case the $\lambda_+$-eigenspace is the two-dimensional right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$, with basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-})$, and the $\lambda_-$-eigenspace is $\tilde\Pi_{\mathrm{id},--}\mathbb{B}$, with basis $(\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$.
 
-When $B=0$ the construction is unavailable: there is no eigenbasis singled out by $\tilde Q$, the two nilpotents are not defined from $\tilde Q$, and $L_{\tilde Q}$ is not diagonal in any Peirce basis. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Degenerate Case: The Non-Radial Cone*.
+When $B=0$ the construction is unavailable: there is no eigenbasis singled out by $\tilde Q$, the two nilpotents are not defined from $\tilde Q$, and $L_{\tilde Q}$ is not diagonal in any Peirce basis. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Non-Radial Cone*.
 
 ### The Two Chiral Spinor Spaces
 
@@ -795,7 +795,7 @@ The following table collects the comparison. The rank is the complex rank of the
 
 The second condition $B^{2}=0$ is the wall inside the Regular stratum. Off the wall the element has two distinct eigenvalues and the operators are semisimple. On the wall the element is $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^{2}=0$, the operators are a scalar times a unipotent operator, and the Jordan type leaves the semisimple case. Nothing else changes: the operators remain invertible, of rank four, with the whole algebra as image and zero as kernel.
 
-The scalar line $\vec Q_{\mathrm{nil}}=0$ is the case $\tilde Q=Q_t e_t$. The operator is $Q_t\,\mathrm{id}$, with the single eigenvalue $Q_t$ of algebraic and geometric multiplicity four and Jordan type $1+1+1+1$; that case needs no separate treatment, and the sections below describe the Jordan part $\vec Q_{\mathrm{nil}}\neq0$.
+The scalar line $\vec Q_{\mathrm{nil}}=0$ is the case $\tilde Q=Q_t e_t$. The operator is $Q_t\,\mathrm{id}$, with the single eigenvalue $Q_t$ of algebraic and geometric multiplicity four and Jordan type $1+1+1+1$; that case needs no separate treatment, and the sections below describe the non-scalar part $\vec Q_{\mathrm{nil}}\neq0$.
 
 ### The Jordan Structure
 
@@ -1075,7 +1075,7 @@ The one-sided multiplication is a left translation of the algebra. The two-sided
 - [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the general dictionary between the spectral data and the polar angles when the axes do not commute.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the four factors, the modulus, the branch and the domain, and §*The Operator Reading: the Twist*, for the same word read on the spinor module.
 - [The Complete Polar Decomposition and Remarkable Subspaces](the-complete-polar-decomposition-and-remarkable-subspaces.html), for the four exponents read against the six remarkable subspaces and the stratum blocks, and §*The Action on the Two Halves*, for the detailed action on the two strata, the boost matrices and the infinitesimal split of the rotor and the boost.
-- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), §*The $4\times4$ Diagonalising Matrix*, for the left and right regular representations and their eigenvalues.
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), §*The Four Labels*, for the left and right actions and their eigenvalues on the eigenbasis.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), for the Lorentz group in biquaternionic form and the double cover.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), §*The Defining Representation and the Weyl Spinors*, for the Weyl spinors and the half-spin in the representation-theoretic language.
 - [$M_2(\mathbb{R})$ Hyperbolic Representation : Operators](m2r-hyperbolic-representation-operators.html), for the commutative case where $L=R$, the one-sided operator is the regular representation, and the half-angle disappears.

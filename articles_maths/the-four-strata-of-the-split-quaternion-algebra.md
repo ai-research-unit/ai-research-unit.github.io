@@ -68,8 +68,8 @@ On $\Sigma_{11}$ the norm is non-zero and $S\neq0$. The element is invertible, t
 On $\Sigma_{10}$ the norm is $t^2-S=t^2$, so the element is invertible exactly when $t\neq0$; the condition $t^2\neq S=0$ already gives $t\neq0$. Thus every element of $\Sigma_{10}$ is invertible on the spectral cone. The stratum splits into two parts:
 
 $$
-\Sigma_{10}^{\mathrm s}=\{q:t\neq0,\ \vec v=0\},\qquad
-\Sigma_{\mathrm{dfc},10}=\{q:t\neq0,\ \vec v\neq0,\ S=0\}.
+\Sigma_{10}\cap\{\vec Q=0\}=\{q:t\neq0,\ \vec v=0\},\qquad
+\vec v\neq0,\ S=0,\ t\neq0.
 $$
 
 The first is the punctured scalar line. On it $q=t$ and $L_q=t\,\mathrm{id}$; the minimal polynomial is $\lambda-t$, the Jordan type is $(1,1,1,1)$, and the element is semisimple. It has dimension $1$.
@@ -151,8 +151,8 @@ The stratum $\Sigma_{01}$ consists of zero divisors with simple spectrum $\{0,2t
 | $\mathcal Z=\{t^2=S\}$ | the zero-divisor cone |
 | $\mathcal C=\{S=0\}$ | the spectral cone |
 | $\Sigma_{ij}$ | the stratum with norm index $i$ and spectral index $j$ |
-| $\Sigma_{10}^{\mathrm s}$ | the scalar part of $\Sigma_{10}$ |
-| $\Sigma_{\mathrm{dfc},10}$ | the defective part of $\Sigma_{10}$ |
+| $\vec v=0$ in $\Sigma_{10}$ | the scalar part of $\Sigma_{10}$ |
+| $\vec v\neq0$ in $\Sigma_{10}$ | the defective part of $\Sigma_{10}$ |
 | $N_V=\{q_x^2=q_y^2+q_z^2\}$ | the nilpotent cone, equal to $\Sigma_{00}$ |
 
 ## Further Reading

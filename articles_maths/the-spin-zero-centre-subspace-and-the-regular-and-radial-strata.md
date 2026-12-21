@@ -9,8 +9,8 @@ The answer is short. The square of the vector part vanishes at every point of th
 strata collapse to two. Every nonzero element of the centre is Regular and Non-Radial, and the origin is the only element that is
 degenerate for both. The centre therefore meets $\Sigma_{10}$ and $\Sigma_{00}$, and neither of the other two strata.
 
-The article states two refinements of that list. The centre meets $\Sigma_{10}$ in exactly the scalar stratum of that stratum, so no element of the
-centre is a Jordan element and no element of the centre has a minimal polynomial of degree two. And the centre is the carrier on which the two
+The article states two refinements of that list. The centre meets $\Sigma_{10}$ in exactly the scalar part of that stratum, so no element of the
+centre is a non-scalar element and no element of the centre has a minimal polynomial of degree two. And the centre is the carrier on which the two
 conditions are as far apart as they can be, because the difference of the conditions is the square of the scalar part, and on a central element the
 scalar part is the whole element.
 
@@ -55,9 +55,9 @@ and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$. The four strata partition
 | $\Sigma_{01}$ | $N=0$, $B^{2}\neq0$ | Non-Regular Radial |
 | $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | doubly degenerate |
 
-**Definition (the strata of $\Sigma_{10}$).** The stratum $\Sigma_{10}$ splits into the **scalar stratum**
-$\Sigma_{10}^{\mathrm{s}}=\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ and the **Jordan stratum**
-$\Sigma_{10}^{\mathrm{J}}=\{Q_t(e_t+\vec Q_{\mathrm{nil}}):Q_t\in\mathbb{C}^{\times},\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^{2}=0\}$. The two strata are
+**Definition (the strata of $\Sigma_{10}$).** The stratum $\Sigma_{10}$ splits into the **scalar part**
+$\Sigma_{10}\cap\{\vec Q=0\}=\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ and the **non-scalar part**
+$\Sigma_{10}\cap\{\vec Q\neq0\}=\{Q_t(e_t+\vec Q_{\mathrm{nil}}):Q_t\in\mathbb{C}^{\times},\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^{2}=0\}$. The two strata are
 separated by the minimal polynomial, which is $X-Q_t$ on the first and $(X-Q_t)^{2}$ on the second.
 
 ## The Centre and the Two Predicates
@@ -132,7 +132,7 @@ with the punctured line in $\Sigma_{10}$ and the origin in $\Sigma_{00}$.
 
 **Remark (a subgroup inside one stratum).** The punctured centre is closed under multiplication and under inversion, and its inverse is
 $\lambda^{-1}e_t$, so it is a subgroup of the group of invertible elements. Every element of it lies in $\Sigma_{10}$, and this is the only carrier on which the
-elements of one stratum form a group. The stratum $\Sigma_{10}$ is not a group, since it also contains the Jordan stratum and the product of two Jordan
+elements of one stratum form a group. The stratum $\Sigma_{10}$ is not a group, since it also contains the non-scalar part and the product of two Jordan
 elements need not stay in it; the centre is the part of it that is.
 
 ### The stratum $\Sigma_{01}$
@@ -172,16 +172,16 @@ the three others, and it is the only element of the centre of which that can be 
 
 ## The Intersection with the Scalar Stratum
 
-**Theorem (the centre is the scalar stratum).** The two sets coincide:
+**Theorem (the centre is the scalar part).** The two sets coincide:
 
 $$
-\mathbb{C}e_t\cap\Sigma_{10}=\Sigma_{10}^{\mathrm{s}} .
+\mathbb{C}e_t\cap\Sigma_{10}=\Sigma_{10}\cap\{\vec Q=0\} .
 $$
 
-*Proof.* The scalar stratum is $\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ by definition, and that is the punctured centre, which is the intersection by
+*Proof.* The scalar part is $\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ by definition, and that is the punctured centre, which is the intersection by
 the theorem of the previous section.
 
-**Corollary (no Jordan element in the centre).** The centre meets $\Sigma_{10}^{\mathrm{J}}$ in no point, so no element of the centre has a
+**Corollary (no non-scalar element in the centre).** The centre meets $\Sigma_{10}\cap\{\vec Q\neq0\}$ in no point, so no element of the centre has a
 nilpotent part, a minimal polynomial of degree two, or a nontrivial unipotent factor.
 
 **Remark (the centre is the vertex of the cone).** The degenerate cone $\mathcal S$ is singular exactly along the scalar line, and the centre is that
@@ -266,7 +266,7 @@ vector part vanishes identically, so the four strata collapse to two: the punctu
 origin lies in $\Sigma_{00}$, and the strata $\Sigma_{11}$ and $\Sigma_{01}$ are met by no element of the centre. Every nonzero central element is
 therefore Regular and Non-Radial, and it is invertible; the origin is the only doubly degenerate element.
 
-The intersection with $\Sigma_{10}$ is exactly the scalar stratum of that stratum, so no element of the centre is a Jordan element and the minimal
+The intersection with $\Sigma_{10}$ is exactly the scalar part of that stratum, so no element of the centre is a non-scalar element and the minimal
 polynomial of a central element is always of degree one. The punctured centre is a subgroup of the group of invertible elements contained in a single stratum, which no
 other carrier supplies.
 
@@ -287,7 +287,7 @@ three meet only in the origin of $\Sigma_{00}$.
 | the second answer | The square of the vector part is never nonzero, because a central element has no vector part. |
 | the strata met | The centre without its origin lies in the stratum that is Regular and Non-Radial. The origin lies in the doubly degenerate stratum. |
 | the strata not met | No central element is doubly regular, and none is Non-Regular and Radial. |
-| the scalar stratum | The intersection just described is exactly the scalar stratum of its stratum, so a central element is never a Jordan element. |
+| the scalar part | The intersection just described is exactly the scalar part of its stratum, so a central element is never a non-scalar element. |
 | what is peculiar here | The punctured centre is a subgroup of the invertible elements lying inside a single stratum, which no other carrier supplies. |
 | how far apart the questions are | On the centre the difference between the two conditions equals the whole norm, so the two questions are as far apart as they can be. |
 | why the answer is stable | Both conditions survive scaling by a nonzero complex number and conjugation by an invertible element, so the stratum belongs to the orbit. On the centre an orbit is a single point. |
@@ -305,7 +305,7 @@ three meet only in the origin of $\Sigma_{00}$.
 | $\mathcal N=\{N=0\}$ | the null cone |
 | $\mathcal S=\{B^{2}=0\}$ | the non-radial cone |
 | $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
-| $\Sigma_{10}^{\mathrm{s}},\Sigma_{10}^{\mathrm{J}}$ | the scalar and the Jordan strata of $\Sigma_{10}$ |
+| $\Sigma_{10}\cap\{\vec Q=0\},\Sigma_{10}\cap\{\vec Q\neq0\}$ | the central and defective conditions in $\Sigma_{10}$ |
 | $\mathbb{C}e_t$ | the centre, the closure of the carrier, real dimension $2$ |
 | $\mathbb{R}e_t$ | the carrier of spin $0$, real dimension $1$ |
 | $\vec Q_{\mathrm{nil}}$ | a nonzero pure nilpotent, $\vec Q_{\mathrm{nil}}^{2}=0$ |
@@ -321,7 +321,7 @@ alone, the double eigenvalue and the degenerate cone.
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html),
 for the two predicates, the four strata and the strata.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the stratum that contains the punctured centre
-and its scalar stratum.
+and its scalar part.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the stratum that contains the origin.
 - [The Spin-Half Biquaternion Space and the Regular and Radial Strata](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html),
 for the same question answered on the plane, the ideal and the algebra.

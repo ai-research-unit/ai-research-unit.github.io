@@ -58,8 +58,8 @@ and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
 | $\Sigma_{01}$ | $N=0$, $B^{2}\neq0$ | Non-Regular Radial |
 | $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | doubly degenerate |
 
-**Definition (the strata of $\Sigma_{10}$).** The stratum $\Sigma_{10}$ splits into the **scalar stratum**
-$\Sigma_{10}^{\mathrm{s}}=\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ and the **Jordan stratum**, whose elements are $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with
+**Definition (the strata of $\Sigma_{10}$).** The stratum $\Sigma_{10}$ splits into the **scalar part**
+$\Sigma_{10}\cap\{\vec Q=0\}=\{Q_te_t:Q_t\in\mathbb{C}^{\times}\}$ and the **non-scalar part**, whose elements are $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with
 $\vec Q_{\mathrm{nil}}$ a nonzero pure nilpotent.
 
 **Definition (the two spaces).** The carrier is
@@ -196,13 +196,13 @@ $$
 
 *Proof.* The stratum requires $B^{2}=0$, which on the closure is $\vec v=0$, and $N\neq0$, which there is $-\lambda^{2}\neq0$.
 
-**Corollary (the stratum is met in the scalar stratum).** The elements of the intersection are the central elements $i\lambda e_t$, so
+**Corollary (the stratum is met in the scalar part).** The elements of the intersection are the central elements $i\lambda e_t$, so
 
 $$
-\mathbb{B}_\Phi\cap\Sigma_{10}=\Sigma_{10}^{\mathrm{s}}\cap\mathbb{B}_\Phi .
+\mathbb{B}_\Phi\cap\Sigma_{10}=\Sigma_{10}\cap\{\vec Q=0\}\cap\mathbb{B}_\Phi .
 $$
 
-The closure meets $\Sigma_{10}$ in central elements and in no Jordan element, and in this it agrees with the centre.
+The closure meets $\Sigma_{10}$ in central elements and in no non-scalar element, and in this it agrees with the centre.
 
 **Remark (the line is a copy of the spin-zero carrier).** The line $\mathbb{R}(ie_t)$ is fixed pointwise by every conjugation, so it carries the
 trivial module; its stratum is the stratum of the centre away from the origin. The two spaces are different subspaces with the same module, and the
@@ -349,7 +349,7 @@ $(\lambda,\lvert\vec v\rvert)$ that labels the orbits, and the four strata are t
 and the V $r=\lvert\lambda\rvert$ separate. All four are met: the origin in $\Sigma_{00}$, the line $\mathbb{R}(ie_t)$ minus the origin in $\Sigma_{10}$, the null cone
 minus its apex in $\Sigma_{01}$, and the rest in $\Sigma_{11}$.
 
-Two statements make the closure singular. It meets $\Sigma_{10}$ in central elements alone, since the intersection is the scalar stratum; and it
+Two statements make the closure singular. It meets $\Sigma_{10}$ in central elements alone, since the intersection is the scalar part; and it
 contains no nonzero square-zero element, because the square of $i\lambda+\vec v$ is $-(\lambda^{2}+\lvert\vec v\rvert^{2})e_t+2i\lambda\vec v$, which
 vanishes only at the origin. Of the three proper closures of the three
 carriers it is the only one that meets all four strata.
@@ -379,7 +379,7 @@ carriers it is the only one that meets all four strata.
 | $N-B^{2}=Q_t^{2}$ | the difference of the two conditions |
 | $\mathcal N$, $\mathcal S$ | the null cone and the non-radial cone |
 | $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
-| $\Sigma_{10}^{\mathrm{s}}$ | the scalar stratum of $\Sigma_{10}$ |
+| $\Sigma_{10}\cap\{\vec Q=0\}$ | the scalar part of $\Sigma_{10}$ |
 | $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ | the vector part, the carrier, real dimension $3$ |
 | $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ | the anti-Hermitian space, the closure, real dimension $4$ |
 | $i\lambda+\vec v$ | an element of the closure, with $\lambda$ and $\vec v$ real |

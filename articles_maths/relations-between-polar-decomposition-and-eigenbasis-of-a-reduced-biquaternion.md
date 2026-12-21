@@ -358,7 +358,7 @@ The spectral regimes of the eigenvalue article and the polar coordinates fit tog
 | Zero divisor | $Q_r \neq 0$, $Q_t^{2} + Q_r^{2} = 0$ | $\lambda_+\neq\lambda_-$, one zero | none: not an invertible element |
 | Scalar nonzero | $Q_r = 0$, $Q_t \neq 0$ | $\lambda_+ = \lambda_- = Q_t$ | $\varrho = \lvert Q_t\rvert$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{phb}}=0$, $\theta_{\mathrm{pha}} = \operatorname{Arg} Q_t$ |
 | Zero | $Q_t = Q_r = 0$ | $\lambda_+=\lambda_-=0$ | none |
-| Jordan | absent: the algebra is reduced | — | — |
+| Scaled unipotent | absent: the algebra is reduced | — | — |
 | Nilpotent | absent: only $\breve Q=0$ | — | — |
 
 ### The Zero-Divisor Regime
@@ -381,9 +381,9 @@ Its spectrum is distinct, and the eigenvalue decomposition exists. The polar dec
 
 For $\breve Q = Q_t$ with $Q_t \neq 0$, the two eigenvalues coincide at $Q_t$. The polar data are $\varrho = \lvert Q_t\rvert$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{phb}}=0$ and $\theta_{\mathrm{pha}} = \operatorname{Arg} Q_t$; the unit factor is $e^{i\theta_{\mathrm{pha}}}$, the complex phase of $Q_t$. The repeated eigenvalue is therefore not a repeated polar datum: the boost and the relative phase vanish, and the two-term spectral writing collapses to $\breve Q = Q_t\Pi_{\mathrm{id},++} + Q_t\Pi_{\mathrm{id},--}$, while the polar writing keeps the modulus and the single phase.
 
-### The Absence of the Jordan and Nilpotent Regimes
+### The Absence of the Defective and Nilpotent Regimes
 
-The algebra is $\mathbb{C}\times\mathbb{C}$, hence reduced. There is no nonzero nilpotent, so there is no Jordan-block regime and no nilpotent boundary. Every element is semisimple; the only Non-Radiality is the scalar case, and the only polar boundary is the zero-divisor set. This is the structural difference from the biquaternion dictionary, where the Jordan and nilpotent regimes are nonempty and the eigenprojections vary.
+The algebra is $\mathbb{C}\times\mathbb{C}$, hence reduced. There is no nonzero nilpotent, so there is no defective regime and no nilpotent boundary. Every element is semisimple; the only Non-Radiality is the scalar case, and the only polar boundary is the zero-divisor set. This is the structural difference from the biquaternion dictionary, where the defective and nilpotent regimes are nonempty and the eigenprojections vary.
 
 ## The Exponential and the Logarithm
 
@@ -617,7 +617,7 @@ The table compares the three relation articles; in the split-complex column, $\s
 | Spectral domain | all $Q$ | all $\breve Q$ | $Q_x^2+Q_y^2+Q_z^2\neq0$, or $\vec Q=0$ |
 | Zero divisors | spectral, no polar word | spectral, no polar word | spectral, no polar word |
 | Zero element | spectral, no polar word | spectral, no polar word | spectral, no polar word |
-| Jordan elements | absent | absent | polar word, no two-term spectrum |
+| non-semisimple elements | absent | absent | polar word, no two-term spectrum |
 | Nilpotent elements | absent | absent | no polar word, no spectrum |
 
 Read down a column for one algebra and across a row for one concept. The first three rows are the common pattern: two eigenvalues, two eigenprojections, a polar word. The fourth and fifth rows are the dictionary; they are explicit in the two commutative cases and obstructed in the noncommutative case by the variable eigenprojections. The last rows record the domain and the degeneracies.

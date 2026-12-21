@@ -12,7 +12,7 @@ $$
 
 the two-sided operator — the default two-sided operator of the corpus — whose right factor is the Hermitian conjugate of its left factor. It is the operator that carries the Lorentz group on the algebra: on the norm-one slice it acts on the anti-Hermitian and Hermitian subspaces by the proper orthochronous Lorentz group, and on the full group of invertibles it is that action composed with a dilation.
 
-**What the norm decides, and what the vector form decides.** The norm decides everything global, and the vector form $B^{2}$ decides only the Jordan type. On the whole Regular stratum the operator is invertible, of rank four, with the whole algebra as image and the central circle $U(1)$ as kernel. The wall $B^{2}=0$ changes the spectrum from the four products $\lambda_i\bar\lambda_j$ of two distinct eigenvalues to a single repeated eigenvalue, and on the Jordan part of the wall it changes the Jordan type from semisimple to one block of size three and one of size one. That is the whole difference, and it is the reason the wall is a part of this article.
+**What the norm decides, and what the vector form decides.** The norm decides everything global, and the vector form $B^{2}$ decides only the Jordan type. On the whole Regular stratum the operator is invertible, of rank four, with the whole algebra as image and the central circle $U(1)$ as kernel. The wall $B^{2}=0$ changes the spectrum from the four products $\lambda_i\bar\lambda_j$ of two distinct eigenvalues to a single repeated eigenvalue, and on the non-scalar part of the wall it changes the Jordan type from semisimple to one block of size three and one of size one. That is the whole difference, and it is the reason the wall is a part of this article.
 
 The complete polar decomposition writes an element of non-vanishing norm as four factors,
 
@@ -473,7 +473,7 @@ The weights add. For the rotor, $\Delta_{\mathrm{rep}}(\tilde u_{\mathrm r})$ ha
 
 For a pure non-central factor the eigenvalue $1$ occurs twice in the list; for the scale the value $\varrho^{2}$ occurs four times, and for the phase the value $1$ occurs four times.
 
-The whole section assumes $B\neq0$. When $B=0$ and $\vec Q\neq0$, $L_{\tilde Q}$ is defective, with two Jordan blocks of size two, the common eigenbasis of $L_{\tilde Q}$ and $R_{\tilde Q^{*}}$ does not exist, and the spectral formula is unavailable; the two-sided operator itself remains defined. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Degenerate Case: The Non-Radial Cone*.
+The whole section assumes $B\neq0$. When $B=0$ and $\vec Q\neq0$, $L_{\tilde Q}$ is defective, with two Jordan blocks of size two, the common eigenbasis of $L_{\tilde Q}$ and $R_{\tilde Q^{*}}$ does not exist, and the spectral formula is unavailable; the two-sided operator itself remains defined. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Non-Radial Cone*.
 
 ### The Doubling Rule
 
@@ -541,7 +541,7 @@ so the form is multiplied by $\varrho^{4}$ and the volume by $\varrho^{8}$; the 
 
 ## The Wall $B^{2}=0$: the Unipotent Case
 
-On the wall the element is $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^{2}=0$, and the operator is a positive scalar times a unipotent operator: $\mathrm{Sd}_{\tilde Q}=\lvert Q_t\rvert^{2}\,\mathrm{Sd}_{\tilde Q_0}$ with $\tilde Q_0=e_t+\vec Q_{\mathrm{nil}}$. The scalar is $\lvert Q_t\rvert^{2}$, not $Q_t^{2}$, because the operator carries the Hermitian conjugate on the right. The scalar line $\vec Q_{\mathrm{nil}}=0$ is the case $\mathrm{Sd}_{\tilde Q}=\lvert Q_t\rvert^{2}\mathrm{id}$, with geometric multiplicity four and Jordan type $1+1+1+1$; the sections below describe the Jordan part $\vec Q_{\mathrm{nil}}\neq0$.
+On the wall the element is $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^{2}=0$, and the operator is a positive scalar times a unipotent operator: $\mathrm{Sd}_{\tilde Q}=\lvert Q_t\rvert^{2}\,\mathrm{Sd}_{\tilde Q_0}$ with $\tilde Q_0=e_t+\vec Q_{\mathrm{nil}}$. The scalar is $\lvert Q_t\rvert^{2}$, not $Q_t^{2}$, because the operator carries the Hermitian conjugate on the right. The scalar line $\vec Q_{\mathrm{nil}}=0$ is the case $\mathrm{Sd}_{\tilde Q}=\lvert Q_t\rvert^{2}\mathrm{id}$, with geometric multiplicity four and Jordan type $1+1+1+1$; the sections below describe the non-scalar part $\vec Q_{\mathrm{nil}}\neq0$.
 
 ### The Unipotent Operator
 
@@ -555,7 +555,7 @@ B^2=0,
 \mathrm{Sd}_{\tilde U}=I+A+B+AB.
 $$
 
-**Proposition (the Jordan structure).** On the Jordan part, $\mathrm{Sd}_{\tilde U}$ has the single eigenvalue $1$, and its nilpotent part
+**Proposition (the Jordan structure).** On the non-scalar part, $\mathrm{Sd}_{\tilde U}$ has the single eigenvalue $1$, and its nilpotent part
 
 $$
 \mathsf N=\mathrm{Sd}_{\tilde U}-I=A+B+AB

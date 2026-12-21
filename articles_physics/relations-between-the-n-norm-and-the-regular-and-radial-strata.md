@@ -38,7 +38,7 @@ Nothing below is a model of a particle. The four regimes are cut on the algebra 
 | the multiplicative norm, the null cone, its two strata, the norm-one group | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the spectral criterion, the characteristic polynomial, the eigenvalues, the non-radial cone, the similarity classification | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the doubly regular sector | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html) |
-| the scalar line and the Jordan part | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
+| the scalar line and the non-scalar part | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
 | the scaled idempotents and the spectrum of a null element | [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html) |
 | the nilpotent cone, the origin and the ladder | [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html) |
 | the eigenbasis, the spectral idempotents and the corners | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
@@ -132,7 +132,7 @@ The four regimes are stated here as one table and one paragraph each. The proofs
 | regime | real dimension | spectrum | invertible | eigenbasis | polar word | name |
 | --- | --- | --- | --- | --- | --- | --- |
 | $\Sigma_{11}$ | $8$, open and dense | $\{\eta_{+},\eta_{-}\}$, distinct and non-zero | yes | yes, unique | yes | mass in motion |
-| $\Sigma_{10}$ | $6$ | $\{Q_t\}$, $Q_t\neq0$ | yes | on the scalar line; none on the Jordan part | yes | the rest frame and the exceptional point |
+| $\Sigma_{10}$ | $6$ | $\{Q_t\}$, $Q_t\neq0$ | yes | on the scalar line; none on the non-scalar part | yes | the rest frame and the exceptional point |
 | $\Sigma_{01}$ | $6$ | $\{2Q_t,0\}$, $2Q_t\neq0$ | no | yes, unique | no | the light ray |
 | $\Sigma_{00}$ | $4$ | $\{0\}$ | no | only at the origin, trivially | no | the vacuum and the nilpotent ladder |
 
@@ -152,9 +152,9 @@ $\Sigma_{10}$ is the set of invertibles whose two eigenvalues have merged. The g
 
 The scalar line is the semisimple face. The element is $Q_te_t$: one eigenvalue, repeated, and every basis is an eigenbasis. On the material slice this is the rest frame, the only frame in which the momentum is purely temporal.
 
-The Jordan part is the defective face. The element is $Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}$ a non-zero pure nilpotent: one eigenvalue, one eigendirection, a single Jordan block, and no eigenbasis at all. Its reading is the exceptional point of a non-Hermitian operator, where two eigenvalues and two eigendirections have coalesced.
+The non-scalar part is the defective face. The element is $Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}$ a non-zero pure nilpotent: one eigenvalue, one eigendirection, a single Jordan block, and no eigenbasis at all. Its reading is the exceptional point of a non-Hermitian operator, where two eigenvalues and two eigendirections have coalesced.
 
-The two faces have the same norm and the same characteristic polynomial. They differ in the minimal polynomial, which is $X-Q_t$ on the line and $(X-Q_t)^{2}$ on the Jordan part. That is the sharpest statement in the entry: no function of the spectrum separates them.
+The two faces have the same norm and the same characteristic polynomial. They differ in the minimal polynomial, which is $X-Q_t$ on the line and $(X-Q_t)^{2}$ on the non-scalar part. That is the sharpest statement in the entry: no function of the spectrum separates them.
 
 ### The Light Ray
 
@@ -271,33 +271,33 @@ The four regimes carry two families of names: the physical names read as kinemat
 
 ### The Chain of Invariants, in Brief
 
-Three invariants separate three different numbers of types.
+Two invariants separate the strata; the third resolves the conditions inside them.
 
 | invariant | data | number of types | what the types are |
 | --- | --- | --- | --- |
 | norm | $N$ | $2$ | the invertibles and the null cone |
 | characteristic polynomial | $(2Q_t,N)$ | $4$ | the four regimes |
-| minimal polynomial | $m_{\tilde Q}$ | $6$ | the six strata |
+| minimal polynomial | $m_{\tilde Q}$ | resolves conditions | the conditions inside $\Sigma_{10}$ and $\Sigma_{00}$ |
 
-The count is of degeneration patterns and not of values. The norm forgets the trace, the characteristic polynomial forgets the defect, and the minimal polynomial forgets nothing.
+The count is of strata and not of values. The norm forgets the trace, the characteristic polynomial forgets the conditions inside the strata, and the minimal polynomial forgets nothing.
 
-The six strata are the four regimes with two of them split. The regime $\Sigma_{10}$ splits into the punctured scalar line and the Jordan part, and the regime $\Sigma_{00}$ splits into the origin and the non-zero nilpotents.
+The four strata are cut by $N$ and $B^2$. Inside $\Sigma_{10}$ the condition $\vec Q=0$ separates the scalar elements from the non-scalar elements, and inside $\Sigma_{00}$ it separates the origin from the non-zero nilpotents; these are conditions, not new strata.
 
-Three invariants, three counts, and each is a function of the one above it.
+The invariants refine the picture, and each is a function of the one above it.
 
 $$
 N=\text{constant term of }p_{\tilde Q},\qquad p_{\tilde Q}\in\{m_{\tilde Q},\,m_{\tilde Q}^{2}\}.
 $$
 
-Read downward, information is lost and lost irreversibly. The norm forgets the sum of the eigenvalues. The characteristic polynomial forgets whether the element is scalar or Jordan. The minimal polynomial forgets nothing.
+Read downward, information is lost and lost irreversibly. The norm forgets the sum of the eigenvalues. The characteristic polynomial forgets the condition inside the stratum. The minimal polynomial forgets nothing.
 
 | invariant | number of types | separates | fails to separate |
 | --- | --- | --- | --- |
-| norm $N$ | $2$ | units from null elements | the scalar line from the Jordan part; the origin from the nilpotents |
-| characteristic polynomial | $4$ | the four regimes | the two faces of $\Sigma_{10}$ and of $\Sigma_{00}$ |
-| minimal polynomial | $6$ | the six strata | nothing |
+| norm $N$ | $2$ | units from null elements | the scalar elements from the non-scalar elements; the origin from the nilpotents |
+| characteristic polynomial | $4$ | the four strata | the conditions inside $\Sigma_{10}$ and $\Sigma_{00}$ |
+| minimal polynomial | finer inside the strata | the conditions inside $\Sigma_{10}$ and $\Sigma_{00}$ | nothing |
 
-The failure of the norm is a theorem and not an oversight. For $Q_t\neq0$ and a non-zero pure nilpotent $\vec Q_{\mathrm{nil}}$, the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec Q_{\mathrm{nil}}$ have the same norm $Q_t^{2}$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^{2}$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^{2}$.
+The failure of the norm is a theorem and not an oversight. For $Q_t\neq0$ and a non-zero pure nilpotent $\vec Q_{\mathrm{nil}}$, the scalar $Q_te_t$ and the non-scalar element $Q_te_t+\vec Q_{\mathrm{nil}}$ have the same norm $Q_t^{2}$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^{2}$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^{2}$.
 
 The same computation at the origin gives the second pair. The origin and every non-zero nilpotent have norm zero, trace zero and characteristic polynomial $X^{2}$. Their minimal polynomials are $X$ and $X^{2}$.
 
@@ -315,12 +315,12 @@ One decomposition follows the discriminant and the other follows the norm.
 | --- | --- | --- |
 | $\Sigma_{11}$ | two terms, unique | yes |
 | the punctured scalar line | one term | yes |
-| the Jordan part | none | yes |
+| the non-scalar part | none | yes |
 | $\Sigma_{01}$ | two terms, unique | no |
 | the origin | one term | no |
 | the non-zero nilpotents | none | no |
 
-The two failures sit in opposite mixed regimes. The Jordan part is invertible with no eigenbasis. A null element with two modes is a zero divisor with no polar decomposition. Neither failure implies the other.
+The two failures sit in opposite mixed regimes. The non-scalar part is invertible with no eigenbasis. A null element with two modes is a zero divisor with no polar decomposition. Neither failure implies the other.
 
 **The spectral decomposition follows the discriminant and the polar decomposition follows the norm.**
 
@@ -332,11 +332,11 @@ $$
 \tilde\Pi_{\mathrm{id},--}=\frac{\tilde Q-\eta_+ e_t}{\eta_{-}-\eta_+}.
 $$
 
-On the punctured scalar line the writing collapses to one term. On the Jordan part no non-trivial idempotent commutes with the element, so no two-term writing exists. On the non-zero nilpotents the same failure occurs, and at the origin the trivial one-term writing $0=0\cdot e_t$ exists.
+On the punctured scalar line the writing collapses to one term. On the non-scalar part no non-trivial idempotent commutes with the element, so no two-term writing exists. On the non-zero nilpotents the same failure occurs, and at the origin the trivial one-term writing $0=0\cdot e_t$ exists.
 
 The polar side. A writing $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\in\mathbb C$, $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=N(\tilde Q)$ and $N(\tilde U)=1$ exists exactly on $\Sigma_{11}\cup\Sigma_{10}$, and the modulus is a choice of square root.
 
-The two failures are in opposite mixed regimes. The Jordan part is invertible with no eigenbasis. The light-ray regime is a zero divisor with an eigenbasis. So the two descriptions fail independently, and an element can have one without the other.
+The two failures are in opposite mixed regimes. The non-scalar part is invertible with no eigenbasis. The light-ray regime is a zero divisor with an eigenbasis. So the two descriptions fail independently, and an element can have one without the other.
 
 Neither failure is a defect of the element. Each is a defect of a description relative to a condition. The element exists in both cases; what does not exist is the coordinate system that the description assumes.
 
@@ -362,7 +362,7 @@ $$
 
 Two operators read the two cones, and a third reads the strata.
 
-Left multiplication has rank four on the units, two on the non-zero null elements, and zero at the origin. So it measures invertibility and separates the origin from the null cone. It does not separate the scalar line from the Jordan part, because its rank is four on both.
+Left multiplication has rank four on the units, two on the non-zero null elements, and zero at the origin. So it measures invertibility and separates the origin from the null cone. It does not separate the scalar line from the non-scalar part, because its rank is four on both.
 
 The sandwich is singular exactly on the null cone. With $\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}$, the proof is one line: if $N=0$ then
 
@@ -378,9 +378,9 @@ $$
 \mathrm{ad}_{\vec Q}^{3}=-4B^{2}\,\mathrm{ad}_{\vec Q},
 $$
 
-so the derivation is nilpotent exactly when $B^{2}=0$. On the scalar line it is zero. On the Jordan part and on the non-zero nilpotents its index is three. On the two regular regimes it is not nilpotent, because a nilpotent operator on a four-dimensional space would satisfy $\mathrm{ad}^{4}=0$, while the identity gives $\mathrm{ad}^{4}=-4B^{2}\mathrm{ad}^{2}\neq0$.
+so the derivation is nilpotent exactly when $B^{2}=0$. On the scalar line it is zero. On the non-scalar part and on the non-zero nilpotents its index is three. On the two regular regimes it is not nilpotent, because a nilpotent operator on a four-dimensional space would satisfy $\mathrm{ad}^{4}=0$, while the identity gives $\mathrm{ad}^{4}=-4B^{2}\mathrm{ad}^{2}\neq0$.
 
-The pair of loci is therefore a second reading of the partition, and a finer one. The sandwich follows the norm and the derivation follows the discriminant. Together they separate the scalar line from the Jordan part and the origin from the non-zero nilpotents, which the norm alone cannot do.
+The pair of loci is therefore a second reading of the partition, and a finer one. The sandwich follows the norm and the derivation follows the discriminant. Together they separate the scalar line from the non-scalar part and the origin from the non-zero nilpotents, which the norm alone cannot do.
 
 The sandwich is not a new object. Its value at the identity is the weight of the previous entry,
 
@@ -478,7 +478,7 @@ The boundary. The counts two, four and six count types and not values. The chara
 
 ### I.10.h — Two Descriptions Fail in Opposite Regimes
 
-Read: the eigenbasis fails on the Jordan part, the polar decomposition fails on the null cone, and the Jordan part is invertible while a null element is not.
+Read: the eigenbasis fails on the non-scalar part, the polar decomposition fails on the null cone, and the non-scalar part is invertible while a null element is not.
 
 The two failures are independent because the two conditions are. an invertible element can fail to have an eigenbasis. A zero divisor can have one. The two descriptions are therefore not two names for one structure.
 
@@ -486,7 +486,7 @@ The physical interpretation is that non-invertibility and non-diagonalisability 
 
 The reading is a warning about descriptions. A description is a coordinate system: the eigenbasis assumes distinct eigenvalues, the polar word assumes a non-zero norm. A failure of a description is not a failure of the element, and the two failures do not coincide.
 
-The boundary. Each description has its own replacement. On the Jordan part the Jordan basis replaces the eigenbasis. On the null cone the two-factor pair replaces the polar word. This entry states the failures; the replacements belong to the entries on the Jordan basis and on the null cone.
+The boundary. Each description has its own replacement. On the non-scalar part the Jordan basis replaces the eigenbasis. On the null cone the two-factor pair replaces the polar word. This entry states the failures; the replacements belong to the entries on the Jordan basis and on the null cone.
 
 ### I.10.i — The Channel Closes Where the Mass Closes, the Shear Stops Where the Modes Merge
 
@@ -548,7 +548,7 @@ The boundary. The exception is a fact about a set of generators and not about th
 
 A regime is not a phase. There is no order parameter, no free energy and no continuity between the regimes. Two regimes of different dimension cannot be connected by a path that stays inside their union, because the higher-dimensional one would have to contain the lower.
 
-The names do not extend over the complex algebra. The words *rest frame*, *light ray* and *vacuum* name the parts of the regimes that the material slice reaches. The Jordan part and the nilpotent ladder are not matter, and a statement about them is a statement about the complexified algebra.
+The names do not extend over the complex algebra. The words *rest frame*, *light ray* and *vacuum* name the parts of the regimes that the material slice reaches. The non-scalar part and the nilpotent ladder are not matter, and a statement about them is a statement about the complexified algebra.
 
 The independence of the conditions is a statement about gradients and not about causes. The two invariants are functionally independent off the square-zero set. They are not statistically independent, and nothing in the algebra says that a process can change one without the other.
 
@@ -558,7 +558,7 @@ The type of the unipotent product is an interval of the complex pairing. It is n
 
 The two operator loci are loci of linear maps on the algebra. The singularity of the sandwich and the nilpotence of the derivation are properties of operators and not of states. No norm and no rank here is a probability, and no index here is a charge.
 
-The chain of invariants is finite and it ends. Three invariants separate the six strata, and no further invariant of this kind refines them. That the chain ends is a theorem about polynomials of degree two, and it does not claim that no other invariant exists.
+The chain of invariants is finite and it ends. The invariants separate the four strata and the conditions inside them, and no further invariant of this kind refines them. That the chain ends is a theorem about polynomials of degree two, and it does not claim that no other invariant exists.
 
 ## Situation in Case of a Particular Spatial Direction
 
@@ -614,7 +614,7 @@ The three statements to carry away are these. The partition is by two independen
 | $\mathcal N=\{N=0\}$ | the null cone, the wall of invertibility |
 | $\mathcal S=\{B^{2}=0\}$ | the non-radial cone, the wall of separation |
 | $\Sigma_{ij}$ | the regime with $N\neq0$ iff $i=1$ and $B^{2}\neq0$ iff $j=1$ |
-| $\Sigma_{\mathrm{s},10}$, $\Sigma_{\mathrm{J},10}$ | the scalar line and the Jordan part |
+| $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}$, $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}$ | the scalar line and the non-scalar part |
 | $\vec Q_{\mathrm{nil}}$ | a non-zero pure nilpotent, $\vec Q_{\mathrm{nil}}^{2}=0$ |
 | $U=e_t+\vec Q_{\mathrm{nil}}$ | a unipotent: a unit of norm one with the double eigenvalue $1$ |
 | $s=\vec\Pi_{\mathrm{nil},+-}\cdot\vec\Pi_{\mathrm{nil},-+}$ | the pairing of two nilpotent parts, with $t=-2s$ |

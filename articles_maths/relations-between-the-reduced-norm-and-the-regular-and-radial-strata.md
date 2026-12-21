@@ -146,7 +146,7 @@ p_{\breve Q}(X)=X^{2}-(Q_++Q_-)X+\nu(\breve Q),
 $$
 of discriminant $\Delta(\breve Q)=\delta(\breve Q)^{2}$. The constant term is the reduced norm, the discriminant is the square of the eigenvalue difference, and twice the scalar part is the coefficient that the pair $(\nu,\delta)$ retains only up to sign.
 
-**Remark (the minimal polynomial does not refine the chain).** The minimal polynomial is $X-Q_+$ on the scalar line $\Sigma_{10}\cup\Sigma_{00}$ and $(X-Q_+)(X-Q_-)$ on its complement $\Sigma_{11}\cup\Sigma_{01}$. It therefore separates two types, not four, and it does not split any sector. This is the effect of semisimplicity: the biquaternion algebra refines the four strata into six strata by the minimal polynomial, because its scalar line splits into a scalar and a Jordan part and its origin splits into the origin and the nonzero nilpotents (*Introduction to the Four Strata of Regularity and Radiality*, §*The Chain of Invariants*). In the reduced algebra those defective parts are empty.
+**Remark (the minimal polynomial does not refine the chain).** The minimal polynomial is $X-Q_+$ on the scalar elements $\Sigma_{10}\cup\Sigma_{00}$ and $(X-Q_+)(X-Q_-)$ on its complement $\Sigma_{11}\cup\Sigma_{01}$. It therefore separates two types, not four, and it does not split any sector. In the biquaternion algebra the minimal polynomial is finer inside $\Sigma_{10}$ and $\Sigma_{00}$ but creates no new strata (*Introduction to the Four Strata of Regularity and Radiality*, §*The Chain of Invariants*). In the reduced algebra those internal distinctions are empty.
 
 **Remark (the chain is not multiplicative).** The reduced norm is multiplicative, but the sector is not. The group of invertibles $\Sigma_{11}\cup\Sigma_{10}$ is closed under multiplication. In $\Sigma_{01}$, $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++}$ stays in the sector while $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ falls in $\Sigma_{00}$. Two elements of $\Sigma_{11}$ can multiply into $\Sigma_{10}$:
 $$
@@ -183,7 +183,7 @@ The chain runs from the element to $(\nu,\delta)$, then to the binary pair $(\nu
 
 ## Further Reading
 
-- [Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar stratum.
+- [Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar part.
 - [The four strata of the Reduced Biquaternion Algebra](the-four-strata-of-the-reduced-biquaternion-algebra.html), for the four strata, their dimensions and their closures.
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html), for the reduced norm and the unit criterion.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the two punctured idempotent lines.

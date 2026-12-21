@@ -134,11 +134,11 @@ which reproduces the values above. The eigenbasis and the polar frame agree, and
 
 ## On the Wall
 
-The wall has one eigenvalue and no eigenbasis. The spectral object is the Jordan chain of §*The Chain, the Block and the Factors*, and the spectral values are the scalar part $Q_t$ and the sign $\varepsilon$ alone. Cases $9$ to $11$ are the scalar line, where every basis is an eigenbasis; cases $12$ to $16$ are the Jordan part, where the chain is a genuine Jordan chain.
+The wall has one eigenvalue and no eigenbasis. The spectral object is the Jordan chain of §*The Chain, the Block and the Factors*, and the spectral values are the scalar part $Q_t$ and the sign $\varepsilon$ alone. Cases $9$ to $11$ are the scalar line, where every basis is admissible and none is selected; cases $12$ to $16$ are the non-scalar part, where the chain is a genuine Jordan chain.
 
 ### The Chain, the Block and the Factors
 
-On the Jordan part the matrix model is $\mathsf M(\tilde Q)=Q_t(I+N)$ with $N=\mathsf M(\vec Q_{\mathrm{nil}})$, $N^2=0$ and $N\neq0$. Choose a vector $w$ with $v=Nw\neq0$. Then $v\in\ker N$, and $(v,w)$ is a Jordan chain. In that basis,
+On the non-scalar part the matrix model is $\mathsf M(\tilde Q)=Q_t(I+N)$ with $N=\mathsf M(\vec Q_{\mathrm{nil}})$, $N^2=0$ and $N\neq0$. Choose a vector $w$ with $v=Nw\neq0$. Then $v\in\ker N$, and $(v,w)$ is a Jordan chain. In that basis,
 
 $$
 \mathsf M_{(v,w)}(\tilde Q)=Q_t
@@ -168,9 +168,9 @@ On the scalar line $\vec Q_{\mathrm{nil}}=0$ and $\tilde Q=Q_te_t$. Every basis 
 | 10 | $-2e_t$ | $-2$ | $-1$ | $-2I$ | $e_t$ | $-e_t$ |
 | 11 | $2i e_t$ | $2i$ | $+1$ | $2iI$ | $e_t$ | $e_t$ |
 
-The three cases have no Jordan defect. The unit factor is $\pm e_t$, the rapidity and the rotor angle vanish or are pure periods, and the polar factors are central.
+The three cases have no defective part. The unit factor is $\pm e_t$, the rapidity and the rotor angle vanish or are pure periods, and the polar factors are central.
 
-### The Jordan Part
+### The Scaled Unipotent Part
 
 The five cases have the same block, with different scalars and chains.
 

@@ -77,7 +77,7 @@ $$
 
 *Proof.* $M\neq0$ gives invertibility, and $B=0$ gives $b=0$, so $z=t\neq0$. The regular matrix is $tI$, so the spectrum is $\{t\}$, the minimal polynomial is $X-t$, and every vector is an eigenvector.
 
-**Remark (the scalar stratum).** $\Sigma_{10}$ is the real axis minus the origin, the analogue of the scalar stratum of the biquaternion algebra: real scalars, central and semisimple. It differs from that stratum in one point, the origin, which is here the doubly degenerate stratum. The spectral decomposition of an element of $\Sigma_{10}$ is the one-term writing $z=t\cdot1$.
+**Remark (the real stratum).** $\Sigma_{10}$ is the real axis minus the origin, the analogue of the central elements of the biquaternion algebra: real scalars, central and semisimple. It differs from that condition in one point, the origin, which is here the doubly degenerate stratum. The spectral decomposition of an element of $\Sigma_{10}$ is the one-term writing $z=t\cdot1$.
 
 ## The Doubly degenerate stratum
 
@@ -111,7 +111,7 @@ $$
 
 *Proof.* Every element of the real axis is a scalar $tI$; its minimal polynomial is $X-t$ or $X$, of degree one, hence semisimple. A nilpotent element of a field is zero, so there is no non-zero nilpotent element.
 
-**Remark (the contrast).** In the biquaternion algebra the non-radial cone splits into three strata, the scalar, the nilpotent and the unipotent, and the last two are defective. The complex case has no such splitting: the non-radial set is the real axis, all of it is scalar, and all of it is semisimple. This is why the complex algebra has three strata and no defectivity refinement, while the biquaternion algebra has four strata and six strata.
+**Remark (the contrast).** In the biquaternion algebra the non-radial cone contains central, nilpotent and unipotent elements, and the last two are defective. The complex case has no such splitting: the non-radial set is the real axis, all of it is scalar, and all of it is semisimple. This is why the complex algebra has three strata and no defectivity refinement, while the biquaternion algebra has four strata cut by the two conditions.
 
 ## Closure and Dimension
 

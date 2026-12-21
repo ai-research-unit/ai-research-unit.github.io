@@ -52,17 +52,17 @@ The pair $(Q_t,u)$ is determined by $\tilde Q$: the scalar part gives $Q_t$, and
 
 **Corollary (automatic scalar part).** Every element of the stratum has $Q_t\neq0$. The non-vanishing of the scalar part is not an extra condition: on $\mathcal S$ it is exactly the Invertibility condition. The stratum is the part of $\mathcal S$ on which the scalar part survives.
 
-**Remark (two orbits).** The unipotent variety is $\{e_t\}$ together with a single orbit of the group of invertibles: a non-zero pure nilpotent generates a minimal left ideal, and the group of invertibles is transitive on the minimal left ideals. The stratum is the union of the corresponding two orbits of $\mathbb{C}^\times\times\mathbb{B}^\times$ acting by scaling and inner automorphisms: the scalar line, and the cone over the non-trivial unipotents.
+**Remark (two orbits).** The unipotent variety is $\{e_t\}$ together with a single orbit of the group of invertibles: a non-zero pure nilpotent generates a minimal left ideal, and the group of invertibles is transitive on the minimal left ideals. The stratum is the union of the corresponding two orbits of $\mathbb{C}^\times\times\mathbb{B}^\times$ acting by scaling and inner automorphisms: the central line, and the cone over the non-trivial unipotents.
 
 ## Geometry
 
-**Theorem (the cone and its vertex).** $\mathcal S=\{B^2=0\}$ is the cone in $\mathbb{C}^4$ over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb{P}^2$, with vertex the scalar line $\mathbb{C}e_t$. Its singular locus is exactly that line. The stratum $\Sigma_{10}=\mathcal S\setminus\Sigma_{00}\subset\mathcal S$ is Zariski-open, of complex dimension $3$ and real dimension $6$, connected, and it contains the singular locus of $\mathcal S$ with the origin removed.
+**Theorem (the cone and its vertex).** $\mathcal S=\{B^2=0\}$ is the cone in $\mathbb{C}^4$ over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb{P}^2$, with vertex the central line $\mathbb{C}e_t$. Its singular locus is exactly that line. The stratum $\Sigma_{10}=\mathcal S\setminus\Sigma_{00}\subset\mathcal S$ is Zariski-open, of complex dimension $3$ and real dimension $6$, connected, and it contains the singular locus of $\mathcal S$ with the origin removed.
 
-*Proof.* The gradient of $B^2$ is $2(0,\vec Q)$, which vanishes exactly on $\vec Q=0$, the scalar line; off that line the cone is smooth, and the projection to $\mathbb{P}^2$ exhibits it as the cone over the conic. In $\mathcal S$ one has $\langle\tilde Q\rangle_{\natural}=Q_t^2$, so $\mathcal N\cap\mathcal S=\{Q_t=0,\ B^2=0\}=\Sigma_{00}$, and $\Sigma_{10}=\{Q_t\neq0\}$ is Zariski-open in $\mathcal S$. Its dimension is that of $\mathcal S$, namely $4-1=3$ over $\mathbb{C}$ and $6$ over $\mathbb{R}$. It is connected because it is $\mathbb{C}^\times$ times the punctured nilpotent cone, both factors connected.
+*Proof.* The gradient of $B^2$ is $2(0,\vec Q)$, which vanishes exactly on $\vec Q=0$, the central line; off that line the cone is smooth, and the projection to $\mathbb{P}^2$ exhibits it as the cone over the conic. In $\mathcal S$ one has $\langle\tilde Q\rangle_{\natural}=Q_t^2$, so $\mathcal N\cap\mathcal S=\{Q_t=0,\ B^2=0\}=\Sigma_{00}$, and $\Sigma_{10}=\{Q_t\neq0\}$ is Zariski-open in $\mathcal S$. Its dimension is that of $\mathcal S$, namely $4-1=3$ over $\mathbb{C}$ and $6$ over $\mathbb{R}$. It is connected because it is $\mathbb{C}^\times$ times the punctured nilpotent cone, both factors connected.
 
 **Remark (a cone with the apex removed).** The stratum is stable under every non-zero complex scalar and under no zero scalar: $0\cdot\tilde Q=0$ lies in $\Sigma_{00}$. It is a cone with its apex deleted, and the apex belongs to its closure.
 
-**Remark (two pieces, one of them singular).** The scalar line $\{\vec Q=0\}\cap\Sigma_{10}$ is the vertex of $\mathcal S$ minus its apex; it lies in the stratum and is part of its singular locus. The Jordan part $\{\vec Q\neq0\}$ is the smooth part of $\mathcal S$. This is the geometric origin of the split in the next section.
+**Remark (two pieces, one of them singular).** The scalar line $\{\vec Q=0\}\cap\Sigma_{10}$ is the vertex of $\mathcal S$ minus its apex; it lies in the stratum and is part of its singular locus. The non-scalar part $\{\vec Q\neq0\}$ is the smooth part of $\mathcal S$. This is the geometric origin of the split in the next section.
 
 ## Parametrisation
 
@@ -100,14 +100,14 @@ with $1+2+1=4$ real parameters for the nilpotent part — one for $r$, two for t
 The stratum is not homogeneous in its spectral behaviour, although it is homogeneous under the group of invertibles. It splits by the vector part:
 
 $$
-\Sigma_{10}=\Sigma_{10}^{\mathrm{s}}\sqcup\Sigma_{10}^{\mathrm{J}}.
+\Sigma_{10}=\Sigma_{10}\cap\{\vec Q=0\}\sqcup\Sigma_{10}\cap\{\vec Q\neq0\}.
 $$
 
-This split is the spectral refinement of the stratum: the scalar and Jordan strata are separated by the minimal polynomial, not by the two predicates.
+This split is the spectral refinement of the stratum: the conditions $\vec Q=0$ and $\vec Q\neq0$ are separated by the minimal polynomial, not by the two predicates.
 
 ### The scalar line
 
-**Definition.** $\Sigma_{10}^{\mathrm{s}}=\{\tilde Q=Q_te_t\ :\ Q_t\in\mathbb{C}^\times\}$.
+**Definition.** $\Sigma_{10}\cap\{\vec Q=0\}=\{\tilde Q=Q_te_t\ :\ Q_t\in\mathbb{C}^\times\}$.
 
 **Properties.** These elements are central and semisimple, with minimal polynomial $X-Q_t$, not $(X-Q_t)^2$: the eigenvalue is repeated but the element is diagonalisable. The centraliser is all of $\mathbb{B}$, and every idempotent commutes with $\tilde Q$. The spectral idempotent is $e_t$ itself, and it is unique; what is **not unique** is its refinement: every orthogonal pair $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ gives
 
@@ -119,9 +119,9 @@ with the same coefficient on both terms, and the pair is not determined by $\til
 
 This is the sharpest warning in the arrangement: $\mathcal S$ is not the locus of non-diagonalisable elements. The identity $e_t$ lies here, with $Q_t=1$, spectrum $\{1\}$ and a repeated eigenvalue, and it is invertible. The punctured scalar line is the only place in the algebra where a non-zero element admits several two-term Peirce decompositions with commuting idempotents.
 
-### The Jordan part
+### The non-scalar part
 
-**Definition.** $\Sigma_{10}^{\mathrm{J}}=\{\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}\ :\ Q_t\in\mathbb{C}^\times,\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^2=0\}$.
+**Definition.** $\Sigma_{10}\cap\{\vec Q\neq0\}=\{\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}\ :\ Q_t\in\mathbb{C}^\times,\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^2=0\}$.
 
 **Properties.** These elements are defective. From $(\tilde Q-Q_te_t)^2=\vec Q_{\mathrm{nil}}^2=0$ and $\tilde Q\neq Q_te_t$, the minimal polynomial is $(X-Q_t)^2$: a single Jordan block of size two with eigenvalue $Q_t$.
 
@@ -144,7 +144,7 @@ $$
 
 The semisimple part $Q_te_t$ is diagonal and the nilpotent part sits wholly in one mixed corner. This is the closest available structure to a spectral decomposition, and it is not one: the off-diagonal component does not vanish.
 
-**The spectral decomposition.** It exists only on the scalar line, and only in the one-term form $\tilde Q=Q_te_t$; the two-projector refinement is non-unique. On the Jordan part it fails: the only solutions of the idempotent equation in the centraliser are $0$ and $e_t$, so no pair of non-trivial potency idempotents summing to $e_t$ is attached to $\tilde Q$. There is no eigenbasis either: the eigenspace of $L_{\tilde Q}$ for $Q_t$ is the left annihilator of $\vec Q_{\mathrm{nil}}$, a complex plane of dimension $2$, and a basis of eigenvectors would need four independent vectors in it.
+**The spectral decomposition.** It exists only on the central line, and only in the one-term form $\tilde Q=Q_te_t$; the two-projector refinement is non-unique. On the non-scalar part it fails: the only solutions of the idempotent equation in the centraliser are $0$ and $e_t$, so no pair of non-trivial potency idempotents summing to $e_t$ is attached to $\tilde Q$. There is no eigenbasis either: the eigenspace of $L_{\tilde Q}$ for $Q_t$ is the left annihilator of $\vec Q_{\mathrm{nil}}$, a complex plane of dimension $2$, and a basis of eigenvectors would need four independent vectors in it.
 
 **Powers and inverse.** From $(\tilde Q-Q_te_t)^2=\vec Q_{\mathrm{nil}}^2=0$, for $n\geq1$,
 $$
@@ -169,13 +169,13 @@ which is the formula above read through the shape: inverting a scaled unipotent 
 
 ### The split
 
-$\Sigma_{10}^{\mathrm{s}}$ is a closed complex submanifold of the stratum, of complex dimension $1$; its complement $\Sigma_{10}^{\mathrm{J}}$ is open and dense, of complex dimension $3$. The scalar part is central and semisimple, the Jordan part is regular in the sense $\vec Q\neq0$ and defective. The union is the whole stratum, and the two pieces meet only in the limit: a sequence of Jordan elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the scalar line.
+$\Sigma_{10}\cap\{\vec Q=0\}$ is a closed complex submanifold of the stratum, of complex dimension $1$; its complement $\Sigma_{10}\cap\{\vec Q\neq0\}$ is open and dense, of complex dimension $3$. The scalar part is central and semisimple, the non-scalar part is regular in the sense $\vec Q\neq0$ and defective. The union is the whole stratum, and the two pieces meet only in the limit: a sequence of non-scalar elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the central line.
 
 ## Peirce Data
 
-**The stratum contains two Peirce behaviours. On the scalar line every idempotent commutes with $\tilde Q$ and the Peirce matrix is $Q_tI$. On the Jordan part no non-trivial idempotent commutes with $\tilde Q$, and the Peirce matrix relative to a nilpotent-generated idempotent is a single Jordan block.**
+**The stratum contains two Peirce behaviours. On the central line every idempotent commutes with $\tilde Q$ and the Peirce matrix is $Q_tI$. On the non-scalar part no non-trivial idempotent commutes with $\tilde Q$, and the Peirce matrix relative to a nilpotent-generated idempotent is a single Jordan block.**
 
-### Peirce data on the scalar line
+### Peirce data on the central line
 
 Let $\tilde Q=Q_te_t$ with $Q_t\neq0$. Every idempotent commutes with $\tilde Q$, so every complete pair is a Peirce pair relative to $\tilde Q$. Relative to any complete pair $(e,f)$,
 
@@ -188,7 +188,7 @@ $$
 
 and the Peirce matrix is $Q_tI$ in every Peirce basis. The spectral decomposition has one term, $\tilde Q=Q_te_t$; a two-term refinement $Q_t\tilde\Pi_{\mathrm{id},++}+Q_{t}\tilde\Pi_{\mathrm{id},--}$ exists for every orthogonal pair summing to $e_t$ and is not determined by $\tilde Q$. The Peirce data therefore see a repeated eigenvalue as a repeated diagonal entry, and the freedom of the refinement as the freedom of the Peirce pair.
 
-### Peirce data on the Jordan part
+### Peirce data on the non-scalar part
 
 Let $\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$, $\vec Q_{\mathrm{nil}}\neq0$ and $Q_t\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, the dual numbers, whose only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent. Hence no non-trivial idempotent commutes with $\tilde Q$ and there is no non-trivial Peirce decomposition attached to $\tilde Q$.
 
@@ -247,7 +247,7 @@ $$
 \Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11},
 $$
 
-and the product of two elements of the stratum can lie in $\Sigma_{10}^{\mathrm{s}}$, can lie in $\Sigma_{10}^{\mathrm{J}}$, and can lie in $\Sigma_{11}$.
+and the product of two elements of the stratum can lie in $\Sigma_{10}\cap\{\vec Q=0\}$, can lie in $\Sigma_{10}\cap\{\vec Q\neq0\}$, and can lie in $\Sigma_{11}$.
 
 *Witnesses.* Write $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$. Then
 
@@ -255,13 +255,13 @@ $$
 \tilde Q^2=Q_t^2(e_t+2\vec Q_{\mathrm{nil}}+\vec Q_{\mathrm{nil}}^2)=Q_t^2(e_t+2\vec Q_{\mathrm{nil}}),
 $$
 
-whose vector part squares to $4Q_t^2\vec Q_{\mathrm{nil}}^2=0$ and whose norm is $Q_t^4\neq0$: the square lies in $\Sigma_{10}$, and in $\Sigma_{10}^{\mathrm{J}}$ when $\vec Q_{\mathrm{nil}}\neq0$. For the scalar line, $Q_te_t\cdot Q'_te_t=QQ'_te_t\in\Sigma_{10}^{\mathrm{s}}$. For the exit to $\Sigma_{11}$, take
+whose vector part squares to $4Q_t^2\vec Q_{\mathrm{nil}}^2=0$ and whose norm is $Q_t^4\neq0$: the square lies in $\Sigma_{10}$, and in $\Sigma_{10}\cap\{\vec Q\neq0\}$ when $\vec Q_{\mathrm{nil}}\neq0$. For the central line, $Q_te_t\cdot Q'_te_t=QQ'_te_t\in\Sigma_{10}\cap\{\vec Q=0\}$. For the exit to $\Sigma_{11}$, take
 
 $$
 \tilde Q_2=e_t+\vec e_x+i\vec e_y,\qquad \tilde Q=e_t+i\vec e_x+\vec e_y,
 $$
 
-both in $\Sigma_{10}^{\mathrm{J}}$ since $1+i^2=0$ and $i^2+1=0$. Their product is
+both in $\Sigma_{10}\cap\{\vec Q\neq0\}$ since $1+i^2=0$ and $i^2+1=0$. Their product is
 
 $$
 \tilde Q_2\tilde Q=(1-2i)e_t+(1+i)\vec e_x+(1+i)\vec e_y+2\vec e_z,
@@ -277,13 +277,13 @@ $$
 =\frac{1}{Q_t}\left(e_t-\frac{\vec Q_{\mathrm{nil}}}{Q_t}\right).
 $$
 
-The element $-\vec Q_{\mathrm{nil}}$ is again nilpotent, so $\tilde Q^{-1}\in\Sigma_{10}$; it lies in the scalar line exactly when $\tilde Q$ does.
+The element $-\vec Q_{\mathrm{nil}}$ is again nilpotent, so $\tilde Q^{-1}\in\Sigma_{10}$; it lies in the central line exactly when $\tilde Q$ does.
 
-**Consequence.** The stratum is **closed under inversion and not closed under multiplication**. It is a symmetric subset of the group of invertibles, not a subgroup. The only part of it closed under both is the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$, a subgroup isomorphic to $\mathbb{C}^\times$.
+**Consequence.** The stratum is **closed under inversion and not closed under multiplication**. It is a symmetric subset of the group of invertibles, not a subgroup. The only part of it closed under both is the punctured scalar line $\Sigma_{10}\cap\{\vec Q=0\}$, a subgroup isomorphic to $\mathbb{C}^\times$.
 
 ## Products of Two Unipotents and Their Spectrum
 
-The unipotent elements are the elements $U=e_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}$ a pure nilpotent, $\vec Q_{\mathrm{nil}}^2=0$; they are the norm-one part of the Jordan part of the stratum (the non-trivial ones have $\vec Q_{\mathrm{nil}}\neq0$). They are units of norm one, their spectrum is the double eigenvalue $1$, and the non-trivial ones have minimal polynomial $(X-1)^2$. The product of two non-trivial unipotents is again a unit of norm one, but it is not usually unipotent. One complex number decides its spectrum.
+The unipotent elements are the elements $U=e_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}$ a pure nilpotent, $\vec Q_{\mathrm{nil}}^2=0$; they are the norm-one part of the non-scalar part of the stratum (the non-trivial ones have $\vec Q_{\mathrm{nil}}\neq0$). They are units of norm one, their spectrum is the double eigenvalue $1$, and the non-trivial ones have minimal polynomial $(X-1)^2$. The product of two non-trivial unipotents is again a unit of norm one, but it is not usually unipotent. One complex number decides its spectrum.
 
 **Conventions for this section.** The product is the plain product; $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and the matrix model is the $M_2(\mathbb{C})$ Pauli model, with $\det\mathsf M_2(\tilde Q)=N(\tilde Q)$ and $\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$. The norm-one group is $\mathbb{B}^{\times}_1=\{N=1\}\cong SL_2(\mathbb{C})$. The dot product is $\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}=\sum_k\upsilon_{1k}\upsilon_{2k}$, and $\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})=-\vec Q_{\mathrm{nil},1}\cdot\vec Q_{\mathrm{nil},2}$.
 
@@ -434,7 +434,7 @@ are nilpotent, and $A_- - A_+ = 2\operatorname{diag}(1,-1)$. Together with $E_{1
 
 **Corollary.** The product map from pairs of non-trivial unipotent elements to the norm-one group is surjective onto $\mathbb{B}^{\times}_1\setminus\{-e_t\}$. In particular, every regular element and every defective element of the norm-one group occurs; the only element missed is the scalar $-e_t$.
 
-**Scaling to the general stratum.** Every element of the Jordan part of the stratum is $\tilde Q_2=c\,U$ with $c\in\mathbb{C}^{\times}$, $U=e_t+\vec Q_{\mathrm{nil}}$ and $\vec Q_{\mathrm{nil}}^2=0$, $\vec Q_{\mathrm{nil}}\neq0$ (§*Definition and Characterisation*). For two such elements $\tilde Q_{2,i}=c_iU_i$,
+**Scaling to the general stratum.** Every element of the non-scalar part of the stratum is $\tilde Q_2=c\,U$ with $c\in\mathbb{C}^{\times}$, $U=e_t+\vec Q_{\mathrm{nil}}$ and $\vec Q_{\mathrm{nil}}^2=0$, $\vec Q_{\mathrm{nil}}\neq0$ (§*Definition and Characterisation*). For two such elements $\tilde Q_{2,i}=c_iU_i$,
 
 $$
 \tilde Q_{2,1}\tilde Q_{2,2}=c_1c_2\,T,
@@ -467,7 +467,7 @@ $$
 
 a single Jordan block with eigenvalue $1$, and the identity $e_t$ itself, a semisimple unit with a repeated eigenvalue and no defect at all. Neither is a zero divisor; both lie on the non-radial cone. The general independence of the two conditions is *Introduction to the Four Strata of Regularity and Radiality*.
 
-**Vertex warning.** The singular locus of $\mathcal S$ is the scalar line, and $\Sigma_{10}$ contains all of it except the origin. The scalar part is semisimple. So $\mathcal S$, and this stratum in particular, is **not** the set of non-diagonalisable elements; that set is the union of the Jordan part and the nilpotent stratum. Non-Radiality is the vanishing of the discriminant, not the failure of diagonalisability.
+**Vertex warning.** The singular locus of $\mathcal S$ is the central line, and $\Sigma_{10}$ contains all of it except the origin. The scalar part is semisimple. So $\mathcal S$, and this stratum in particular, is **not** the set of non-diagonalisable elements; that set is the set of elements with $\vec Q\neq0$. Non-Radiality is the vanishing of the discriminant, not the failure of diagonalisability.
 
 **Real slices.** On a real slice — $\mathbb{B}_{\Phi}$ with basis $ie_t,\vec e_x,\vec e_y,\vec e_z$, where the scalar part is imaginary and the vector part real, or $\mathbb{B}_{\Psi}$ with basis $e_t,i\vec e_x,i\vec e_y,i\vec e_z$, where the scalar part is real and the vector part imaginary — the vector coordinates are real up to the factor $i$, so $B^2=\pm(q_x^2+q_y^2+q_z^2)$ and it vanishes only at $\vec q=0$. The stratum meets a real slice in its scalar line alone:
 
@@ -479,19 +479,19 @@ the punctured time axis, with norm $N=-a^2$ on the first and $N=a^2$ on the seco
 
 ## Position
 
-Stratum $10$ is the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it splits into the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. The split is by the minimal polynomial and is recorded in *Introduction to the Four Strata of Regularity and Radiality*, §*The Chain of Invariants*.
+Stratum $10$ is the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it splits into the punctured scalar line $\Sigma_{10}\cap\{\vec Q=0\}$ and the non-scalar part $\Sigma_{10}\cap\{\vec Q\neq0\}$. The split is by the minimal polynomial and is recorded in *Introduction to the Four Strata of Regularity and Radiality*, §*The Chain of Invariants*.
 
 ## Consequences
 
-**Eigenbasis.** It fails on the Jordan part, where the element is a single Jordan block; it exists trivially on the scalar line, where the one-term decomposition into eigenspaces is all there is and any two-term refinement is non-unique. There is no genuine two-term spectral decomposition anywhere in the stratum.
+**Eigenbasis.** It fails on the non-scalar part, where the element is a single Jordan block; it exists trivially on the central line, where the one-term decomposition into eigenspaces is all there is and any two-term refinement is non-unique. There is no genuine two-term spectral decomposition anywhere in the stratum.
 
-**The flow.** There is no root on the stratum, and no frequency. On the Jordan part the exponential is the truncated
+**The flow.** There is no root on the stratum, and no frequency. On the non-scalar part the exponential is the truncated
 
 $$
 e^{\theta\tilde Q}=e^{\theta Q_t}\left(e_t+\theta\vec Q\right),\qquad \vec Q^2=0,
 $$
 
-and on the scalar line it is $e^{\theta Q_t}e_t$. The Hermitian norm on the Jordan part, $\langle\tilde X\rangle_*=\operatorname{Sc}(\tilde X\tilde X^*)$, is
+and on the central line it is $e^{\theta Q_t}e_t$. The Hermitian norm on the non-scalar part, $\langle\tilde X\rangle_*=\operatorname{Sc}(\tilde X\tilde X^*)$, is
 
 $$
 \langle e^{\theta\tilde Q}\rangle_*=\lvert e^{\theta Q_t}\rvert^2\left(1+\lvert\theta\rvert^2\lVert\vec Q\rVert^2\right),
@@ -525,13 +525,13 @@ $$
 \boxed{\ \lambda=Q_t\ \text{with multiplicity }2,\qquad \lambda^2=\langle\tilde Q\rangle_{\natural}\ }
 $$
 
-On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $Q_t$, of multiplicity four. There is no Q-adapted root, and no eigenbasis off the scalar line, because $B=0$. On the scalar line every basis diagonalises $L_{\tilde Q}$, but the two eigenvalues coincide and no spectral pair is singled out. In the Peirce basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
+On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $Q_t$, of multiplicity four. There is no Q-adapted root, and no eigenbasis off the central line, because $B=0$. On the central line every basis diagonalises $L_{\tilde Q}$, but the two eigenvalues coincide and no spectral pair is singled out. In the Peirce basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
 
 $$
 \boxed{\ \tilde Q=Q_t\,e+1\cdot\vec Q_{\mathrm{nil}}+0\cdot\vec X+Q_t\,f\ }
 $$
 
-The diagonal entries carry the eigenvalue $Q_t$; the nilpotent generator is the off-diagonal term, and its coefficient $1$ is a normalisation, not an eigenvalue. The pair $(e,f)$ is not unique, but the displayed sum does not depend on the choice, because $e+f=e_t$ and $\vec Q_{\mathrm{nil}}=\tilde Q-Q_t e_t$. On the scalar line $\vec Q_{\mathrm{nil}}=0$ the element is $\tilde Q=Q_te_t$, and the sum collapses to $Q_t\,e+Q_t\,f$.
+The diagonal entries carry the eigenvalue $Q_t$; the nilpotent generator is the off-diagonal term, and its coefficient $1$ is a normalisation, not an eigenvalue. The pair $(e,f)$ is not unique, but the displayed sum does not depend on the choice, because $e+f=e_t$ and $\vec Q_{\mathrm{nil}}=\tilde Q-Q_t e_t$. On the central line $\vec Q_{\mathrm{nil}}=0$ the element is $\tilde Q=Q_te_t$, and the sum collapses to $Q_t\,e+Q_t\,f$.
 
 **The standard representative.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For the standard element
 
@@ -592,7 +592,7 @@ $$
 \boxed{\ \tilde Q=q_te_t,\qquad q_t\in\mathbb{R}^{\times}.\ }
 $$
 
-There is one real parameter and the intersection has two connected components, the positive and the negative real scalar half-lines. The invariants are $B^2=0$ and $N=q_t^2>0$; the unipotent shape is $u=e_t$, the coefficient is $Q_t=q_t$, the spectrum is the single real value $\{q_t\}$ and the minimal polynomial is $X-q_t$. The element is scalar and semisimple: it is the real part of the scalar line $\Sigma_{10}^{\mathrm{s}}$ of §*The Two Regimes*.
+There is one real parameter and the intersection has two connected components, the positive and the negative real scalar half-lines. The invariants are $B^2=0$ and $N=q_t^2>0$; the unipotent shape is $u=e_t$, the coefficient is $Q_t=q_t$, the spectrum is the single real value $\{q_t\}$ and the minimal polynomial is $X-q_t$. The element is scalar and semisimple: it is the real part of the central line $\Sigma_{10}\cap\{\vec Q=0\}$ of §*The Two Regimes*.
 
 ### The Anti-Hermitian Subspace
 
@@ -635,7 +635,7 @@ $$
 \boxed{\ \tilde Q=Q_te_t,\qquad Q_t=re^{i\theta},\quad r>0,\quad \theta\in[0,2\pi).\ }
 $$
 
-The intersection has two real parameters and is the whole scalar line $\Sigma_{10}^{\mathrm{s}}$ of §*The Two Regimes*: it is the punctured vertex of the non-radial cone $\mathcal S$, and it is the singular locus of $\mathcal S$ with its apex removed. Its two real halves are $\Sigma_{10}\cap\mathbb{B}_{\Psi}$ and $\Sigma_{10}\cap\mathbb{B}_{\Phi}$; a point with $Q_t\in\mathbb{C}\setminus(\mathbb{R}\cup i\mathbb{R})$ is mixed. The spectrum is the single value $\{Q_t\}$, repeated, and the minimal polynomial is $X-Q_t$; the unipotent shape is $u=e_t$ and the scale is $Q_t$ itself.
+The intersection has two real parameters and is the whole scalar line $\Sigma_{10}\cap\{\vec Q=0\}$ of §*The Two Regimes*: it is the punctured vertex of the non-radial cone $\mathcal S$, and it is the singular locus of $\mathcal S$ with its apex removed. Its two real halves are $\Sigma_{10}\cap\mathbb{B}_{\Psi}$ and $\Sigma_{10}\cap\mathbb{B}_{\Phi}$; a point with $Q_t\in\mathbb{C}\setminus(\mathbb{R}\cup i\mathbb{R})$ is mixed. The spectrum is the single value $\{Q_t\}$, repeated, and the minimal polynomial is $X-Q_t$; the unipotent shape is $u=e_t$ and the scale is $Q_t$ itself.
 
 ### The Vector Subspace
 
@@ -678,7 +678,7 @@ $$
 
 A parametrisation is $\tilde Q=ir_te_t$ with $r_t\in\mathbb{R}^{\times}$, one real parameter. The eigenvalue is $ir_t$.
 
-**The Jordan part is invisible on the six subspaces.** On each of the six subspaces the condition $B^2=0$ forces $\vec Q=0$: on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ because $B^2$ is a signed sum of squares, on $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ for the same reason, on $\mathbb{B}_{C}$ trivially, and on $\mathbb{B}_{V}$ because there $N=B^2$ and $N\neq0$ fails. Hence every point of $\Sigma_{10}$ lying in one of the six subspaces is scalar; the Jordan part $\Sigma_{10}^{\mathrm{J}}$ lies outside all six.
+**The non-scalar part is invisible on the six subspaces.** On each of the six subspaces the condition $B^2=0$ forces $\vec Q=0$: on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ because $B^2$ is a signed sum of squares, on $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ for the same reason, on $\mathbb{B}_{C}$ trivially, and on $\mathbb{B}_{V}$ because there $N=B^2$ and $N\neq0$ fails. Hence every point of $\Sigma_{10}$ lying in one of the six subspaces is scalar; the non-scalar part $\Sigma_{10}\cap\{\vec Q\neq0\}$ lies outside all six.
 
 ## The Three Matrix Representations
 
@@ -708,7 +708,7 @@ $$
 L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I_4+L_{\mathrm{axf}}(\vec Q),\qquad L_{\mathrm{axf}}(\vec Q)^2=0.
 $$
 
-The characteristic polynomial is $(X-Q_t)^4$, the trace is $4Q_t$, the determinant is $Q_t^4\neq0$, and the matrix has rank four. On the scalar line $\vec Q=0$ it is $Q_t\mathrm I_4$, with minimal polynomial $X-Q_t$; on the Jordan part $\vec Q\neq0$ its minimal polynomial is $(X-Q_t)^2$, and the matrix is conjugate to the direct sum of two Jordan blocks of size two at $Q_t$.
+The characteristic polynomial is $(X-Q_t)^4$, the trace is $4Q_t$, the determinant is $Q_t^4\neq0$, and the matrix has rank four. On the central line $\vec Q=0$ it is $Q_t\mathrm I_4$, with minimal polynomial $X-Q_t$; on the non-scalar part $\vec Q\neq0$ its minimal polynomial is $(X-Q_t)^2$, and the matrix is conjugate to the direct sum of two Jordan blocks of size two at $Q_t$.
 
 ### The $M_2(\mathbb{C})$ Pauli Representation
 
@@ -734,7 +734,7 @@ A_n=\begin{pmatrix}
 \qquad A_n^2=0,
 $$
 
-since $A_n$ is trace-free and has determinant $B^2=n_x^2+n_y^2+n_z^2=0$. The characteristic polynomial is $(X-Q_t)^2$, the determinant is $Q_t^2\neq0$, and the rank is two. On the scalar line $A=Q_t\mathrm I_2$; on the Jordan part $A$ is conjugate to the single Jordan block $\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}$. For the standard scaled unipotent $\tilde Q=Q_te_t+r(\vec e_x+i\vec e_y)$,
+since $A_n$ is trace-free and has determinant $B^2=n_x^2+n_y^2+n_z^2=0$. The characteristic polynomial is $(X-Q_t)^2$, the determinant is $Q_t^2\neq0$, and the rank is two. On the central line $A=Q_t\mathrm I_2$; on the non-scalar part $A$ is conjugate to the single Jordan block $\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}$. For the standard scaled unipotent $\tilde Q=Q_te_t+r(\vec e_x+i\vec e_y)$,
 
 $$
 A=\begin{pmatrix}Q_t&-2ir\\0&Q_t\end{pmatrix}.
@@ -812,7 +812,7 @@ $$
 L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I_4,\qquad A=Q_t\mathrm I_2.
 $$
 
-On $\Sigma_{10}$ one has $Q_t\neq0$; these are the scalar matrices of the scalar line $\Sigma_{10}^{\mathrm{s}}$.
+On $\Sigma_{10}$ one has $Q_t\neq0$; these are the scalar matrices of the central line $\Sigma_{10}\cap\{\vec Q=0\}$.
 
 **Vector.** With $Q_t=0$ and $\vec Q\in\mathbb{C}^3$,
 
@@ -878,20 +878,20 @@ On $\Sigma_{10}$ one has $\vec r=0$ and $r_t\neq0$: both matrices reduce to $ir_
 | definition | $\Sigma_{10}=\{N\neq0,\ B^2=0\}$ |
 | descriptions | $\mathcal S\setminus\mathcal N$, i.e. regular and non-radial; scaled unipotent; $Q_t\neq0$ on $\mathcal S$; $Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$; $Q_tu$ with $u$ unipotent; unit with spectrum $\{Q_t\}$ |
 | spectrum | $\{Q_t\}$, repeated; $\eta^2-2Q_t\eta+Q_t^2=(\eta-Q_t)^2$ |
-| minimal polynomial | $(X-Q_t)^2$ on the Jordan part, $X-Q_t$ on the scalar line |
+| minimal polynomial | $(X-Q_t)^2$ on the non-scalar part, $X-Q_t$ on the central line |
 | invertibility | $\langle\tilde Q\rangle_{\natural}=Q_t^2\neq0$: invertible, never a zero divisor |
 | parametrisation | $\tilde Q=Q_te_t+n$, $Q_t\in\mathbb{C}^\times$, $n^2=0$; $\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}$; angular form $\tilde Q=Q_te_t+r(\vec u+i\vec u_\perp)$ |
 | coefficient | $\alpha=Q_t$, unique, the scalar part |
 | Peirce coordinates | $B^2=\alpha^2+\beta^2+\gamma^2$; the stratum is $\alpha^2+\beta^2+\gamma^2=0$ with $Q_t\neq0$ |
-| subspaces | $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{H}$: $\mathbb{R}^{\times}e_t$; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{iH}$: $i\mathbb{R}^{\times}e_t$; $\mathbb{B}_{C}$: $\mathbb{C}^{\times}e_t$; $\mathbb{B}_{V}$: empty; the Jordan part avoids all six |
+| subspaces | $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{H}$: $\mathbb{R}^{\times}e_t$; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{iH}$: $i\mathbb{R}^{\times}e_t$; $\mathbb{B}_{C}$: $\mathbb{C}^{\times}e_t$; $\mathbb{B}_{V}$: empty; the non-scalar part avoids all six |
 | matrix models | all matrices are scalar plus a square-zero shift; $A$ has characteristic polynomial $(X-Q_t)^2$, determinant $Q_t^2$, rank $2$; $L_{\mathrm{axf}}$ and $L$ have $(X-Q_t)^4$, determinant $Q_t^4$, rank $4$ |
 | geometry | Zariski-open in $\mathcal S$; complex cone of complex dimension $3$ and real dimension $6$; connected; contains the punctured scalar line, the singular locus of $\mathcal S$ |
-| regimes | $\Sigma_{10}^{\mathrm{s}}$: scalar, semisimple, non-unique spectral idempotents, dimension $1$, closed; $\Sigma_{10}^{\mathrm{J}}$: Jordan, defective, dual-number centraliser, dimension $3$, open dense |
-| Peirce decomposition | the spectral pair fails on the Jordan part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Non-Radial Biquaternion*); one-term and non-unique on the scalar line |
+| regimes | $\Sigma_{10}\cap\{\vec Q=0\}$: scalar, semisimple, non-unique spectral idempotents, dimension $1$, closed; $\Sigma_{10}\cap\{\vec Q\neq0\}$: Jordan, defective, dual-number centraliser, dimension $3$, open dense |
+| Peirce decomposition | the spectral pair fails on the non-scalar part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Non-Radial Biquaternion*); one-term and non-unique on the central line |
 | annihilators | both zero: the element is invertible |
 | multiplication | $\Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11}$, with all three outcomes; inverse-closed, not product-closed |
 | products of unipotents | $T=U_1U_2$ has $p_T(\lambda)=\lambda^2-(2+t)\lambda+1$, $t=2\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})=-2s$, $\Delta=t(t+4)$; defective at $t=0,-4$, regular else; every element of $\mathbb{B}^{\times}_1$ except $-e_t$ is such a product |
-| relation to the cones | $\Sigma_{10}=\mathcal S\setminus\mathcal N$; gradients independent on the Jordan part; singular on the scalar line; intersection and tangency only on $\Sigma_{00}$ |
+| relation to the cones | $\Sigma_{10}=\mathcal S\setminus\mathcal N$; gradients independent on the non-scalar part; singular on the central line; intersection and tangency only on $\Sigma_{00}$ |
 | place in the arrangement | the Jordan and scalar strata: units with a repeated eigenvalue |
 
 The stratum is the scaled unipotent stratum. It is the non-zero scalar cone over the unipotent elements, the complement of the nilpotent stratum inside the non-radial cone, and the degenerate half of the group of invertibles. Its elements are exactly the invertibles whose two eigenvalues are equal: invertibility survives, the spectral separation fails. It contains, in its scalar line, the identity and the whole singular locus of the spectral cone, and it is the sharpest reminder that Non-Radiality and non-diagonalisability are not the same property.
@@ -912,8 +912,8 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 | $\Sigma_{10}$ | the Regular Non-Radial Stratum, this article |
 | $\mathcal N=\{N=0\}$ | the null cone of the quaternionic norm |
 | $\mathcal S=\{B^2=0\}$ | the non-radial cone |
-| $\Sigma_{10}^{\mathrm{s}}=\mathbb{C}^\times e_t$ | the scalar line |
-| $\Sigma_{10}^{\mathrm{J}}$ | the Jordan part, $\vec Q_{\mathrm{nil}}\neq0$ |
+| $\Sigma_{10}\cap\{\vec Q=0\}=\mathbb{C}^\times e_t$ | the central line |
+| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | the non-scalar part, $\vec Q_{\mathrm{nil}}\neq0$ |
 | $\vec Q_{\mathrm{nil}}$ | a pure nilpotent, $\vec Q_{\mathrm{nil}}^2=0$ |
 | $n$; $\mathcal N_{\mathrm{nil}}$ | the vector part as a nilpotent, $n=\vec Q_{\mathrm{nil}}$; the nilpotent cone $\{n\in\mathbb{B}_{V}:n^2=0\}$ |
 | $r,\vec u,\vec u_\perp$ | the angular form $n=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors |
@@ -937,13 +937,13 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two conditions, the two cones and the four strata.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for potency in general and the proof of the potency of each stratum.
-- [The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html), for the non-scalar square-root fibre over $\Sigma_{10}^{\mathrm J}$, and [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html), for the scalar line.
+- [The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html), for the non-scalar square-root fibre over $\Sigma_{10}\cap\{\vec Q\neq0\}$, and [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html), for the central line.
 
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the partner mixed stratum $\Sigma_{01}$, the scaled idempotents.
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the null cone, its two strata and the group of invertibles.
-- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the stratum as a whole: the equation, the three strata, the geometry and the Jordan basis.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the Non-Radial pair as a whole: the equation, the conditions inside the two strata, the geometry and the Jordan basis.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the discriminant and the non-radial cone.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$, the unit factor and the group law $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$.

@@ -10,7 +10,7 @@ The dictionary is therefore one dictionary with two shapes. Off the wall it is a
 
 The algebra is that of *The Complete Polar Decomposition of a Regular Biquaternion* for the word and the Cartan decomposition, and that of *The Biquaternion Eigenvalue Decomposition* and *The Spectrum of a Biquaternion* for the spectral side. The Jordan chain on the wall is the one of *The Jordan Basis of a Non-Radial Biquaternion*. No proof is repeated from those articles; the Jordan chain is recalled only where the dictionary needs it. The numerical cases are in *Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion* and in *Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion*.
 
-**The plan.** The two decompositions and their common domain are set out in §*The Two Decompositions*. §*The Dictionary* gives the translation in both directions, with the wall's table as its last subsection. §*The Regimes* lists the six spectral regimes with their polar status, and §*The Jordan Reading* replaces the eigenbasis by a Jordan chain on the wall. The exponential and the logarithm are treated in §*The Exponential and the Logarithm*, the two boundaries in §*The Boundary*, and the matrix form in §*The Matrix Picture*. §*A Worked Example at the Wall* computes one defective element in both readings. The summary collects the main results, the dictionary across the three algebras, and what the example shows.
+**The plan.** The two decompositions and their common domain are set out in §*The Two Decompositions*. §*The Dictionary* gives the translation in both directions, with the wall's table as its last subsection. §*The Regimes* lists the six spectral regimes with their polar status, and §*The Defective Reading* replaces the eigenbasis by a Jordan chain on the wall. The exponential and the logarithm are treated in §*The Exponential and the Logarithm*, the two boundaries in §*The Boundary*, and the matrix form in §*The Matrix Picture*. §*A Worked Example at the Wall* computes one defective element in both readings. The summary collects the main results, the dictionary across the three algebras, and what the example shows.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
@@ -92,20 +92,20 @@ The factors are the scale $\varrho$, the central phase $e^{i\theta_{\mathrm{pha}
 The spectral decomposition exists in the distinct case $Q_x^2+Q_y^2+Q_z^2\neq0$, and in the scalar case $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q=0$, including the zero element. The polar decomposition exists on all units. The two domains overlap but neither contains the other:
 
 * a **zero divisor** with $Q_x^2+Q_y^2+Q_z^2\neq0$ and $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ has two distinct eigenvalues and a two-term spectral decomposition, but no polar word;
-* a **Jordan element** with $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$ and $Q_t\neq0$ has a repeated eigenvalue and no two-term spectral decomposition, but it is invertible and has a polar word.
+* a **non-scalar element** with $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$ and $Q_t\neq0$ has a repeated eigenvalue and no two-term spectral decomposition, but it is invertible and has a polar word.
 
-The table records the regimes of *The Spectrum of a Biquaternion*, §*The Two Cases*, with the polar status added; the zero element is separated from the scalar regime.
+The table records the regimes of *The Spectrum of a Biquaternion*, §*The Four Strata*, with the polar status added; the zero element is separated from the scalar regime.
 
 | Regime | Condition | Spectrum | Spectral decomposition | Polar decomposition |
 |---|---|---|---|---|
 | Distinct | $Q_x^2+Q_y^2+Q_z^2\neq0$, $Q_t^2+Q_x^2+Q_y^2+Q_z^2\neq0$ | two distinct nonzero | yes | yes |
 | Zero divisor | $Q_x^2+Q_y^2+Q_z^2\neq0$, $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ | two distinct, one zero | yes | no: boundary of the domain |
 | Scalar | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q=0$, $Q_t\neq0$ | one repeated nonzero | one-term, $\tilde Q=Q_t e_t$ | yes, with $\theta_{\mathrm{bst}}=0$ and $\theta_{\mathrm{rot}}\in\{0,2\pi\}$ |
-| Jordan | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$, $Q_t\neq0$ | one repeated nonzero | no two-term decomposition | yes |
+| Scaled unipotent | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$, $Q_t\neq0$ | one repeated nonzero | no two-term decomposition | yes |
 | Nilpotent | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$, $Q_t=0$ | one eigenvalue $0$ | no | no: not an invertible element |
 | Zero | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q=0$, $Q_t=0$ | the eigenvalue $0$ | one-term, $\tilde Q=0$ | no: not an invertible element |
 
-The inclusion of domains is therefore not a chain: the zero divisors and the zero element are spectral but not polar, the Jordan elements are polar but not spectral, and only the distinct and nonzero scalar cases belong to both.
+The inclusion of domains is therefore not a chain: the zero divisors and the zero element are spectral but not polar, the non-scalar elements are polar but not spectral, and only the distinct and nonzero scalar cases belong to both.
 
 ## The Dictionary
 
@@ -351,7 +351,7 @@ $$
 
 with the square-root branches chosen so that the two vectors are real and of unit length. The first radicand is real because $\operatorname{Sc}\tilde U_{\mathrm b}=\cosh(\theta_{\mathrm{bst}}/2)\ge1$; the second is real because $\operatorname{Sc}\tilde u_{\mathrm r}=\cos(\theta_{\mathrm{rot}}/2)\in[-1,1]$ and $\theta_{\mathrm{rot}}/2\in[0,\pi]$.
 
-**Step 5: what can fail.** The denominators $\sinh(\theta_{\mathrm{bst}}/2)$, $\sin(\theta_{\mathrm{rot}}/2)$ and $(\vec U\cdot\vec U)^{1/2}$ must be nonzero. When $\theta_{\mathrm{bst}}=0$, the boost is the identity and $\vec u_{\mathrm b}$ is undefined. When $\theta_{\mathrm{rot}}\in\{0,2\pi\}$, the rotor is $\pm e_t$ and $\vec u_{\mathrm r}$ is undefined. When $\vec U\cdot\vec U=0$, the eigenprojection formula fails, the two eigenvalues of $\tilde U$ coincide, and $\tilde U$ is a Jordan element. In each case the corresponding axis or eigendirection is undefined, while the other factors and the scalar factor remain defined.
+**Step 5: what can fail.** The denominators $\sinh(\theta_{\mathrm{bst}}/2)$, $\sin(\theta_{\mathrm{rot}}/2)$ and $(\vec U\cdot\vec U)^{1/2}$ must be nonzero. When $\theta_{\mathrm{bst}}=0$, the boost is the identity and $\vec u_{\mathrm b}$ is undefined. When $\theta_{\mathrm{rot}}\in\{0,2\pi\}$, the rotor is $\pm e_t$ and $\vec u_{\mathrm r}$ is undefined. When $\vec U\cdot\vec U=0$, the eigenprojection formula fails, the two eigenvalues of $\tilde U$ coincide, and $\tilde U$ is a non-scalar element. In each case the corresponding axis or eigendirection is undefined, while the other factors and the scalar factor remain defined.
 
 | Step | Input | Formula | Output |
 |---|---|---|---|
@@ -567,7 +567,7 @@ The spectral regimes and the polar status fit together as follows.
 | Distinct interior | $Q_x^2+Q_y^2+Q_z^2\neq0$, $Q_t^2+Q_x^2+Q_y^2+Q_z^2\neq0$ | $\lambda_\pm$ distinct, nonzero; $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ variable | $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\theta_{\mathrm{rot}}$, axes; unique up to degeneracies |
 | Zero divisor | $Q_x^2+Q_y^2+Q_z^2\neq0$, $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ | $\lambda_\pm$ distinct, one zero; rank one | none: boundary of the polar domain |
 | Scalar | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q=0$, $Q_t\neq0$ | $\lambda_\pm=Q_t$; one-term decomposition | $\varrho=\lvert Q_t\rvert$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{rot}}\in\{0,2\pi\}$, $\theta_{\mathrm{pha}}$ from the branch; axes undefined |
-| Jordan | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$, $Q_t\neq0$ | $\lambda_\pm=Q_t$; no two-term decomposition | exists; $\theta_{\mathrm{bst}},\theta_{\mathrm{rot}}$ and axes from the Cartan decomposition |
+| Scaled unipotent | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$, $Q_t\neq0$ | $\lambda_\pm=Q_t$; no two-term decomposition | exists; $\theta_{\mathrm{bst}},\theta_{\mathrm{rot}}$ and axes from the Cartan decomposition |
 | Nilpotent | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$, $Q_t=0$ | $\lambda_\pm=0$; no decomposition | none: not an invertible element |
 | Zero | $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q=0$, $Q_t=0$ | $\lambda_\pm=0$; the zero element | none: not an invertible element |
 
@@ -587,7 +587,7 @@ a nonzero complex multiple of a minimal idempotent. The spectral decomposition e
 
 For $\tilde Q=Q_te_t$ with $Q_t\neq0$, the two eigenvalues coincide at $Q_t$ and the element is central. The polar data are $\varrho=\lvert Q_t\rvert$, $\theta_{\mathrm{bst}}=0$, and $\theta_{\mathrm{rot}}=0$ or $2\pi$; the phase $\theta_{\mathrm{pha}}$ and the rotor are the two factors of the principal square root branch $\varrho e^{i\theta_{\mathrm{pha}}}$, with the sign ambiguity absorbed by the rotor as in *The Complete Polar Decomposition of a Regular Biquaternion*, §*Existence and Uniqueness*. The boost is the identity and the axes are undefined, as at every degenerate point of polar coordinates.
 
-### The Jordan Regime
+### The Scaled Unipotent Regime
 
 For $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$ and $Q_t\neq0$, the vector part is nilpotent, $\vec Q^2=0$, and
 
@@ -621,11 +621,11 @@ which determines a relation among $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{rot}
 
 For $Q_x^2+Q_y^2+Q_z^2=0$, $\vec Q\neq0$ and $Q_t=0$, the element is a nonzero nilpotent and $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$. It has the single eigenvalue $0$, no two-term spectral decomposition, and no polar word. It is the second stratum of the zero-divisor boundary.
 
-### The Absence of a Jordan Lattice
+### The Fibre Is Discrete
 
-In the distinct case, the fibre of the exponential is a copy of $\mathbb{Z}^2$, one integer for each eigenprojection. In the Jordan case, the two eigenvalues coincide, the eigenprojection is undefined, and the fibre is discrete: the logarithm is the scalar logarithm of $Q_t$ plus the nilpotent term $\vec Q/Q_t$, with the single ambiguity $2\pi i\mathbb{Z}$. The polar word does not remove this ambiguity: the polar parameters are a section of the word map, not of the exponential. §*The Exponential and the Logarithm* states the distinction.
+In the distinct case, the fibre of the exponential is a copy of $\mathbb{Z}^2$, one integer for each eigenprojection. In the scaled unipotent case, the two eigenvalues coincide, the eigenprojection is undefined, and the fibre is discrete: the logarithm is the scalar logarithm of $Q_t$ plus the nilpotent term $\vec Q/Q_t$, with the single ambiguity $2\pi i\mathbb{Z}$. The polar word does not remove this ambiguity: the polar parameters are a section of the word map, not of the exponential. §*The Exponential and the Logarithm* states the distinction.
 
-## The Jordan Reading
+## The Defective Reading
 
 On the wall the two eigenvalues coalesce and the eigenprojections diverge. What replaces the eigenbasis is a Jordan chain, and what replaces the eigenprojections is a flag that the unit factor preserves and the two polar factors do not. The three subsections state the replacement, prove it, and read the polar word against it.
 
@@ -649,7 +649,7 @@ $$
 
 the matrix is $Q_t$ times a single unipotent Jordan block. The eigenline is $\ker N$; it is one complex line, not a basis.
 
-The scalar line $\vec Q_{\mathrm{nil}}=0$ is the exception. There $\tilde Q=Q_te_t$ is central, every basis is an eigenbasis, and the polar word is central. The rest of the article concerns the Jordan part $\vec Q_{\mathrm{nil}}\neq0$.
+The scalar line $\vec Q_{\mathrm{nil}}=0$ is the exception. There $\tilde Q=Q_te_t$ is central, every basis is an eigenbasis, and the polar word is central. The rest of the article concerns the non-scalar part $\vec Q_{\mathrm{nil}}\neq0$.
 
 ### The Jordan Basis
 
@@ -677,7 +677,7 @@ $$
 
 The chain is not unique for the product alone. The vector $\zeta$ is determined up to a nonzero scalar, and $\eta$ is determined up to $\eta\mapsto\eta+c\zeta$. The Jordan basis is therefore a spectral object of the element, but not a canonical one from the product alone; the definite Hermitian form selects one chain, with $\zeta=\vec Q$ and $\eta=\tilde\Pi_{\mathrm{id},--}=\vec Q^*\vec Q/(2\langle\vec Q\rangle_*)$, in *The Jordan Basis of a Non-Radial Biquaternion*. It is a basis of the generalized eigenspace, not a polar frame.
 
-### The Polar Word and the Jordan Flag
+### The Polar Word and the Isotropic Flag
 
 The unit factor is a polynomial in $\tilde Q$,
 
@@ -699,9 +699,9 @@ $$
 
 The polar factors do not preserve the flag in general.
 
-**Proposition (the factors leave the flag).** On the Jordan part, the positive factor $\tilde U_{\mathrm b}$ and the rotor $\tilde u_{\mathrm r}$ do not preserve the eigenline $\mathbb{C}\zeta$ unless the element lies on the scalar line. Their product $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ does preserve it.
+**Proposition (the factors leave the flag).** On the non-scalar part, the positive factor $\tilde U_{\mathrm b}$ and the rotor $\tilde u_{\mathrm r}$ do not preserve the eigenline $\mathbb{C}\zeta$ unless the element lies on the scalar line. Their product $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ does preserve it.
 
-*Proof.* The product is $\tilde U$, which is upper triangular in the Jordan basis. If both factors preserved the flag, both would be upper triangular in that basis. The worked example below shows that they are not; the general statement follows because the polar factors are functions of $\tilde U$ and $\tilde U^{*}$, and $\tilde U^{*}$ does not preserve the flag of $\tilde U$ on the Jordan part.
+*Proof.* The product is $\tilde U$, which is upper triangular in the Jordan basis. If both factors preserved the flag, both would be upper triangular in that basis. The worked example below shows that they are not; the general statement follows because the polar factors are functions of $\tilde U$ and $\tilde U^{*}$, and $\tilde U^{*}$ does not preserve the flag of $\tilde U$ on the non-scalar part.
 
 The eigenvalues of the factors are not degenerate. The positive factor has eigenvalues $e^{\theta_{\mathrm{bst}}/2}$ and $e^{-\theta_{\mathrm{bst}}/2}$, and the rotor has eigenvalues $e^{i\theta_{\mathrm{rot}}/2}$ and $e^{-i\theta_{\mathrm{rot}}/2}$. Their product has the double eigenvalue $\varepsilon$. The polar decomposition therefore splits a defective element into two diagonalizable factors whose product is defective. The defect is carried by the off-diagonal entries, not by the spectrum.
 
@@ -715,7 +715,7 @@ The exponential of $\mathbb{B}$ is not injective. Its kernel is the set of expon
 
 * in the distinct case, the logarithms of an invertible element are $\operatorname{Log}\tilde Q+2\pi i(m\tilde\Pi_{\mathrm{id},++}+n\tilde\Pi_{\mathrm{id},--})$, a copy of $\mathbb{Z}^2$;
 * in the scalar case, the logarithms are the translate $\operatorname{Log}Q_t\,e_t+\ker\exp$ of the whole kernel by the scalar logarithm, because every kernel element may be added;
-* in the Jordan case, the logarithm is discrete, one point for each choice of the scalar logarithm;
+* in the scaled unipotent case, the logarithm is discrete, one point for each choice of the scalar logarithm;
 * on the zero-divisor and nilpotent boundary there is no logarithm.
 
 These are the statements of *Biquaternion Elementary Functions*, §*The Logarithm* and §*The Domain and the Fibre*, with the eigenprojections of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*.
@@ -833,7 +833,7 @@ The two aligned cases are exact and illustrate the parallel-axis dictionary.
 
 In the first row the element is the boost $\exp(i\ln2\,\vec e_z)=\cosh\ln2+i\sinh\ln2\,\vec e_z$; its eigenvalues are $e^{\pm\ln2}=2,1/2$, labelled by the branch $\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{1/2}=i\sinh\ln2$; the other choice of the square root exchanges the two columns. In the second row the element is the rotor $\exp(\tfrac{\pi}{6}\vec e_z)=\cos\tfrac{\pi}{6}+\sin\tfrac{\pi}{6}\vec e_z$; its eigenvalues are $e^{\pm i\pi/6}$. In both rows the axes are parallel or one of the angles vanishes, so the four factors amalgamate into one exponential; the eigenvalues determine the angles, and the axis is the remaining datum.
 
-### The Generic Jordan Element
+### The Generic Scaled Unipotent Element
 
 Take the element of *Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion*, §*Case 8*,
 
@@ -1026,15 +1026,15 @@ The eigenvalues determine the scalar factor $\varrho e^{i\theta_{\mathrm{pha}}}$
 | General axes | one real degree of freedom in $\theta_{\mathrm{bst}},\theta_{\mathrm{rot}},\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ beyond $\lambda_\pm$; the axes carry the rest |
 | Domain | polar on all units; spectral only when $Q_x^2+Q_y^2+Q_z^2\neq0$, or $\vec Q=0$ |
 | Kernel of $\exp$ | diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup |
-| Fibre of $\exp$ | $\mathbb{Z}^2$ in the distinct case; a translate of the kernel in the scalar case; discrete in the Jordan case |
+| Fibre of $\exp$ | $\mathbb{Z}^2$ in the distinct case; a translate of the kernel in the scalar case; discrete in the scaled unipotent case |
 | Zero divisors | spectral, not polar |
 | Zero element | spectral, not polar |
-| Jordan elements | polar, not spectral |
+| non-scalar elements | polar, not spectral |
 | Nilpotent elements | no polar word, no spectrum |
 | Exponential on eigenprojections | a true logarithm acts by $\lambda_+\tilde\Pi_{\mathrm{id},++},\quad \lambda_-\tilde\Pi_{\mathrm{id},--}$; the polar exponent does so when the axes commute or one angle vanishes |
 | Polar word | a section of the word map, not of the exponential |
 | spectrum, wall | one eigenvalue $Q_t$, algebraic multiplicity two, geometric multiplicity one |
-| eigenbasis, wall | none on the Jordan part; every basis on the scalar line |
+| eigenbasis, wall | none on the non-scalar part; every basis on the scalar line |
 | replacement | a Jordan chain $\zeta,\eta$ with $\vec Q_{\mathrm{nil}}\zeta=0$ and $\vec Q_{\mathrm{nil}}\eta=\zeta$ |
 | matrix form, wall | $Q_t\begin{pmatrix}1&1\\0&1\end{pmatrix}$ in the chain |
 | polar factors, wall | $\tilde U_{\mathrm b}$ and $\tilde u_{\mathrm r}$ do not preserve the chain in general |
@@ -1060,7 +1060,7 @@ The table compares the three relation articles; in the split-complex column, $\s
 | Spectral domain | all $Q$ | all $\breve Q$ | $Q_x^2+Q_y^2+Q_z^2\neq0$, or $\vec Q=0$ |
 | Zero divisors | spectral, no polar word | spectral, no polar word | spectral, no polar word |
 | Zero element | spectral, no polar word | spectral, no polar word | spectral, no polar word |
-| Jordan elements | absent | absent | polar word, no two-term spectrum |
+| non-scalar elements | absent | absent | polar word, no two-term spectrum |
 | Nilpotent elements | absent | absent | no polar word, no spectrum |
 
 Read down a column for one algebra and across a row for one concept. The first three rows are the common pattern: two eigenvalues, two eigenprojections, a polar word. The fourth and fifth rows are the dictionary: explicit in the two commutative cases, and obstructed here by the variable eigenprojections and the scalar-part formula. The last rows record the domain and the degeneracies; the biquaternion column is the only one in which the spectral and polar domains are not nested.

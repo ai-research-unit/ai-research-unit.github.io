@@ -68,7 +68,7 @@ The normal case. The two polar factors commute with $\tilde Q$ exactly when $\ti
 
 The non-normal gap. The spectrum determines $\{\varrho,\theta_{\mathrm{pha}},U_t\}$ and stops. The rapidity, the angle and the axes are three further unknowns for one complex equation, and the worked example exhibits two different words with the same spectrum.
 
-The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec Q_{\mathrm{nil}})$, the angles satisfy $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the axes are orthogonal on the Jordan part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
+The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec Q_{\mathrm{nil}})$, the angles satisfy $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the axes are orthogonal on the non-scalar part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
 
 The three pairings. Quaternion: $\tilde Q=\tilde q\exp(i\tilde\Theta)$ with $\tilde q=\varrho\tilde u_{\mathrm r}$ a real quaternion. Hamilton: $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\vec U\Theta)$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ central and $\vec U$ a root of $-e_t$. Cartan: $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$ Hermitian positive and $\tilde Q_0$ $*$-unitary.
 
@@ -143,7 +143,7 @@ The two strata are therefore two boundary values of one family. The same diverge
 
 The spectral wall is the reverse. The modulus is continuous in $N$ away from zero, the Cartan factors are continuous functions of the unit factor, so the word converges to the word of the limit point. The root $\vec Z=-i\vec Q/B$ diverges, because $\vec Q\to\vec Q_0\neq0$ while $B\to0$, so the idempotents $(e_t\pm\vec Z)/2$ are unbounded and no spectral idempotent has a finite limit. The polar decomposition crosses the wall; the spectral decomposition does not.
 
-The exception is the scalar line. At $\tilde Q_0=Q_0e_t$ the root is $0/0$ and its limit depends on the path: the family $Q_{\imath}=1+\epsilon_{\imath}\vec e_x$ has $\vec Z_{\imath}=-i\vec e_x$ for every $k$, so the idempotents converge to nonzero idempotents of the ambient algebra although the limit is scalar. The divergence of the eigenbasis is therefore a statement about the Jordan part of the wall and not about the whole of it.
+The exception is the scalar line. At $\tilde Q_0=Q_0e_t$ the root is $0/0$ and its limit depends on the path: the family $Q_{\imath}=1+\epsilon_{\imath}\vec e_x$ has $\vec Z_{\imath}=-i\vec e_x$ for every $k$, so the idempotents converge to nonzero idempotents of the ambient algebra although the limit is scalar. The divergence of the eigenbasis is therefore a statement about the non-scalar part of the wall and not about the whole of it.
 
 ## The Regular Case: The Two-Mode Flow
 
@@ -197,7 +197,7 @@ $$
 
 and the writing is unique because $Q_t$ is the scalar part. The unipotent factor has norm one and inverse $e_t-\vec Q_{\mathrm{nil}}$, so every element of the sector is invertible.
 
-The sector splits into two strata. The scalar line $\vec Q_{\mathrm{nil}}=0$ is the set of nonzero complex scalars, closed in the sector and of measure zero. The Jordan part $\vec Q_{\mathrm{nil}}\neq0$ is open and dense, with minimal polynomial $(X-Q_t)^{2}$ and geometric multiplicity one. The two strata are the two possible Jordan forms of an element with a single eigenvalue.
+The sector splits into two strata. The scalar line $\vec Q_{\mathrm{nil}}=0$ is the set of nonzero complex scalars, closed in the sector and of measure zero. The non-scalar part $\vec Q_{\mathrm{nil}}\neq0$ is open and dense, with minimal polynomial $(X-Q_t)^{2}$ and geometric multiplicity one. The two strata are the two possible Jordan forms of an element with a single eigenvalue.
 
 In the potency vocabulary $\Sigma_{10}$ is the scaled unipotent stratum and the normal form is its definition read backwards: $e_t+\vec Q_{\mathrm{nil}}$ is the unipotent $u$, $Q_t$ the scale, and $\vec Q_{\mathrm{nil}}=0$ is the trivial unipotent $e_t$. The exponential map is injective on neither stratum, because the exponential is onto the scalars only up to the period of $\theta_{\mathrm{pha}}$, and the unipotent factor is what remains single-valued.
 
@@ -221,7 +221,7 @@ $$
 
 One complex equation on the six parameters of the unit factor, which is why the unipotent set has real dimension four.
 
-The frame is orthogonal on the Jordan part. There $\theta_{\mathrm{rap}}>0$, $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$ and $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$, and the two angles are tied by
+The frame is orthogonal on the non-scalar part. There $\theta_{\mathrm{rap}}>0$, $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$ and $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$, and the two angles are tied by
 
 $$
 \Bigl\lvert\cos\frac{\theta_{\mathrm{rot}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{rap}}}{2}},\qquad

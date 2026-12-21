@@ -56,9 +56,9 @@ from $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$: a vanishing square with non-z
 |---|---|---|---|
 | norm | $N$ | $2$ | the invertibles and the null cone |
 | characteristic polynomial | $(2Q_t,N)$ | $4$ | the four regimes |
-| minimal polynomial | $m_{\tilde Q}$ | $6$ | the six strata |
+| minimal polynomial | $m_{\tilde Q}$ | resolves conditions | the conditions inside $\Sigma_{10}$ and $\Sigma_{00}$ |
 
-The count is of degeneration patterns, not of values: the norm forgets the trace, the characteristic polynomial forgets the defect, and the minimal polynomial forgets nothing. The six strata are the four regimes with two split — $\Sigma_{10}$ into the punctured scalar line and the Jordan part, $\Sigma_{00}$ into the origin and the non-zero nilpotents — and the chain ends because that is a theorem about polynomials of degree two.
+The count is of strata, not of values: the norm forgets the trace, the characteristic polynomial forgets the conditions inside the strata, and the minimal polynomial forgets nothing. The four strata are cut by $N$ and $B^2$; inside $\Sigma_{10}$ the condition $\vec Q=0$ separates the scalar elements from the non-scalar elements, and inside $\Sigma_{00}$ it separates the origin from the non-zero nilpotents. These are conditions, not new strata. The chain ends because that is a theorem about polynomials of degree two.
 
 ### 4. The two decompositions fail in opposite regimes
 
@@ -66,12 +66,12 @@ The count is of degeneration patterns, not of values: the norm forgets the trace
 |---|---|---|
 | $\Sigma_{11}$ | two terms, unique | yes |
 | the punctured scalar line | one term | yes |
-| the Jordan part | none | yes |
+| the non-scalar part | none | yes |
 | $\Sigma_{01}$ | two terms, unique | no |
 | the origin | one term | no |
 | the non-zero nilpotents | none | no |
 
-The two failures sit in the opposite mixed regimes: the Jordan part is invertible with no eigenbasis, while a null element with two modes is a zero divisor with no polar decomposition (a modulus would need a square root of zero). Neither failure implies the other.
+The two failures sit in the opposite mixed regimes: the non-scalar part is invertible with no eigenbasis, while a null element with two modes is a zero divisor with no polar decomposition (a modulus would need a square root of zero). Neither failure implies the other.
 
 ### 5. The two operators, one predicate each
 
@@ -101,7 +101,7 @@ The image theorem: every element of the norm-one group except $-e_t$ is a produc
 
 ### 7. What the material slice reaches
 
-The regimes are cut on the complex algebra; a real four-momentum occupies a four-dimensional slice: $\Sigma_{11}$ is a timelike or spacelike momentum with $\vec p\neq0$ ($p_0^{2}\neq\lvert\vec p\rvert^{2}$, $\vec p\neq0$); $\Sigma_{10}$ is the rest line only ($\vec p=0$, $p_0\neq0$), the scalar line being the semisimple face with every basis an eigenbasis; $\Sigma_{01}$ is the light cone without its apex ($p_0^{2}=\lvert\vec p\rvert^{2}$, $\vec p\neq0$), where the element is $\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t\neq0$ and spectrum $\{\alpha,0\}$; $\Sigma_{00}$ is the origin only. The Jordan part of $\Sigma_{10}$ is empty for matter, since a real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, a sum of three real squares, isotropic only when it vanishes — the exceptional point is a property of the complexified algebra; and the non-zero nilpotents of $\Sigma_{00}$ are complex isotropic vectors, so no real four-momentum is one.
+The regimes are cut on the complex algebra; a real four-momentum occupies a four-dimensional slice: $\Sigma_{11}$ is a timelike or spacelike momentum with $\vec p\neq0$ ($p_0^{2}\neq\lvert\vec p\rvert^{2}$, $\vec p\neq0$); $\Sigma_{10}$ is the rest line only ($\vec p=0$, $p_0\neq0$), the scalar line being the semisimple face with every basis an eigenbasis; $\Sigma_{01}$ is the light cone without its apex ($p_0^{2}=\lvert\vec p\rvert^{2}$, $\vec p\neq0$), where the element is $\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t\neq0$ and spectrum $\{\alpha,0\}$; $\Sigma_{00}$ is the origin only. The non-scalar part of $\Sigma_{10}$ is empty for matter, since a real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, a sum of three real squares, isotropic only when it vanishes — the exceptional point is a property of the complexified algebra; and the non-zero nilpotents of $\Sigma_{00}$ are complex isotropic vectors, so no real four-momentum is one.
 
 ## The Two Halves of the Four Regimes
 
@@ -117,7 +117,7 @@ Multiplication by $i$ preserves each regime and swaps the halves, since $N(i\til
 
 - The partition is complete and is not a classification up to equivalence: the four regimes are sets, and two elements of one regime can be inequivalent in every other respect; the partition answers two questions and no more.
 - A regime is not a phase: no order parameter, no free energy, no continuity — two regimes of different dimension cannot be connected by a path staying inside their union.
-- The names do not extend over the complex algebra: *rest frame*, *light ray*, *vacuum* name what the material slice reaches; the Jordan part and the nilpotent ladder are not matter.
+- The names do not extend over the complex algebra: *rest frame*, *light ray*, *vacuum* name what the material slice reaches; the non-scalar part and the nilpotent ladder are not matter.
 - Independence is a statement about gradients, not causes: the invariants are functionally independent off the square-zero set, not statistically independent, and nothing says a process can change one without the other.
 - The product law is not a composition law for regimes: a product of two elements of a regime can lie in another, and two null elements can multiply to zero; the partition is not a congruence of the multiplicative structure.
 - The type of the unipotent product is an interval of the complex pairing, not a statement about real light rays, since the material slice has no non-zero nilpotent.
@@ -139,7 +139,7 @@ Two quadratic conditions, invertibility and distinct eigenvalues, cut the algebr
 
 - The four-regime table's dimension column and proofs, the readings I.10.a to I.10.l, the Summary of Notation and Further Reading, and the four-regime section's prose per regime (only the distinguishing sentences are kept).
 
-Kept: the four regime definitions with cone notation; the four-regime table with spectra and names; both independence witnesses with their spectra and minimal polynomial; both gradients with the rank statement; the square-zero identification with the $\tilde Q^{2}$ identity and the two-direction argument; the tangency and its first-order reading; the chain table with the three forgetting statements and the two splits; the two-decomposition table with the opposite-failure reading; the three operators with their loci and ranks; the unipotent product with $s$, the interval, the endpoint defect, the sign warning, both worked cases, and the image theorem with the $s=2$ exception; the material-slice readings with the emptiness of the Jordan part and the nilpotent ladder.
+Kept: the four regime definitions with cone notation; the four-regime table with spectra and names; both independence witnesses with their spectra and minimal polynomial; both gradients with the rank statement; the square-zero identification with the $\tilde Q^{2}$ identity and the two-direction argument; the tangency and its first-order reading; the chain table with the three forgetting statements and the two splits; the two-decomposition table with the opposite-failure reading; the three operators with their loci and ranks; the unipotent product with $s$, the interval, the endpoint defect, the sign warning, both worked cases, and the image theorem with the $s=2$ exception; the material-slice readings with the emptiness of the non-scalar part and the nilpotent ladder.
 
 ## Situation in Case of a Particular Spatial Direction
 

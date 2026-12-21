@@ -499,14 +499,14 @@ The reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=q^2-q'{}^2=\lambda_+\l
 
 ## Degenerate Regimes
 
-An eigenvalue decomposition with distinct eigenvalues requires $Q_r \neq 0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the Jordan and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.
+An eigenvalue decomposition with distinct eigenvalues requires $Q_r \neq 0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the defective and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.
 
 | Regime | Condition | Spectrum | Eigenvalue decomposition |
 |---|---|---|---|
 | Distinct | $Q_r \neq 0$, $\lambda_+\lambda_-\neq0$ | $\{\lambda_+,\lambda_-\}$ | $\breve Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ |
 | Zero divisor | $Q_r \neq 0$, $\lambda_+\lambda_-=0$ | $\{2Q_t, 0\}$ | $\breve Q = 2Q_t\Pi_{\mathrm{id},\sigma}$ |
 | Scalar | $Q_r = 0$ | $\{Q_t\}$ | $\breve Q = Q_t \cdot $ |
-| Jordan | absent: the algebra is reduced | — | — |
+| Scaled unipotent | absent: the algebra is reduced | — | — |
 | Nilpotent | absent: only $\breve Q=0$ | — | — |
 
 ### The Scalar Regime
@@ -548,7 +548,7 @@ In either case the eigenvalues are distinct, and the displayed writing is a genu
 
 ### The Nilpotent Regime
 
-**There are no nonzero nilpotent elements, so there is no Jordan-block regime.**
+**There are no nonzero nilpotent elements, so there is no defective regime.**
 
 The algebra is $\mathbb{C}\times\mathbb{C}$, a product of fields, hence **reduced** (no nonzero nilpotents). If $\breve Q^{2}=0$, then in the idempotent coordinates $\lambda_+^{2}=\lambda_-^{2}=0$, so $\lambda_+=\lambda_-=0$ and $\breve Q=0$. Therefore the nilpotent regime of the biquaternion case has no analogue. Every element is semisimple, and the only failure of distinct eigenvalues is the scalar case $Q_r = 0$.
 
@@ -598,7 +598,7 @@ The zero-divisor row is a subcase of the distinct row, separated because one eig
 | Distinct | $Q_r \neq 0$, $\lambda_+\lambda_-\neq0$ | $\{\lambda_+,\lambda_-\}$, distinct | $(X-\lambda_+)(X-\lambda_-)$ | $\breve Q=\lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--}$ |
 | Zero divisor | $Q_r \neq 0$, $\lambda_+\lambda_-=0$ | $\{\lambda_{\sigma}, \lambda_{-\sigma}\} = \{2Q_t, 0\}$ | $X(X - 2Q_t)$ | $\breve Q = 2Q_t\Pi_{\mathrm{id},\sigma}$ |
 | Scalar | $Q_r = 0$ | $\{Q_t\}$ | $X - Q_t$ | $\breve Q = Q_t \cdot $; refinement $Q_t\Pi_{\mathrm{id},++} + Q_t\Pi_{\mathrm{id},--}$ |
-| Jordan | absent: the algebra is reduced | — | — | — |
+| Scaled unipotent | absent: the algebra is reduced | — | — | — |
 | Nilpotent | absent; only $\breve Q=0$ | — | — | — |
 
 The Peirce decomposition relative to $\Pi_{\mathrm{id},++}$ has corners $\mathbb{B}_{\sigma\tau}=\Pi_{\mathrm{id},\sigma}\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},\tau}$. Its off-diagonal corners vanish, and its diagonal part is the whole algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$. The element $\breve Q$ has the diagonal coordinates $\lambda_+,\lambda_-$ and zero mixed coordinates. The centraliser of $\breve Q$ is the whole algebra; the subalgebra $\mathbb{C}[\breve Q]$ is the whole algebra exactly when $\breve Q$ is not scalar. The polynomial calculus, the inverse and the group isomorphism ${\mathbb{B}_{\mathrm{red}}}^{\times}\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ all follow from the decomposition. There is no Jordan or nilpotent regime, because the algebra is a product of fields.

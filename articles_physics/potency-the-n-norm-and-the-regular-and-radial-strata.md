@@ -217,7 +217,7 @@ A name is a compression of a regime, and it must be recoverable from the algebra
 
 The physical interpretation is that the four regimes are the four kinematic situations of a four-momentum, extended to the complex algebra. There is no fifth situation, because a quadratic has only four degeneration patterns: two distinct non-zero roots, a double non-zero root, two distinct roots with one at zero, and a double root at zero.
 
-The extension is what makes the table worth stating. Two of the four regimes contain objects that no real momentum reaches: the Jordan part of the second and the nilpotents of the fourth. The table is the complexification of a kinematic classification, and the extra points are the price of working in an algebra that is closed under its operations.
+The extension is what makes the table worth stating. Two of the four regimes contain objects that no real momentum reaches: the non-scalar part of the second and the nilpotents of the fourth. The table is the complexification of a kinematic classification, and the extra points are the price of working in an algebra that is closed under its operations.
 
 The boundary. The names are names of regimes and not of particles. A regime is a set of elements, and nothing in the algebra counts them.
 

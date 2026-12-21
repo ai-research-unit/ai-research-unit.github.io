@@ -359,7 +359,7 @@ $$
 \sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0.
 $$
 
-On the Jordan part the second equation gives $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$, and the first gives $|\cos\frac{\theta_{\mathrm{rot}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$ with $\varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{rot}}}{2}$. The pairing reads these relations on its two factors:
+On the non-scalar part the second equation gives $\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$, and the first gives $|\cos\frac{\theta_{\mathrm{rot}}}{2}|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$ with $\varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{rot}}}{2}$. The pairing reads these relations on its two factors:
 
 | Pairing datum | Word datum | Sector condition |
 |---|---|---|
@@ -445,7 +445,7 @@ as the construction requires. The modulus and the vector part of the exponent ar
 
 | Property | Regular sector | Degenerate stratum |
 |---|---|---|
-| axes | not orthogonal in general | orthogonal on the Jordan part |
+| axes | not orthogonal in general | orthogonal on the non-scalar part |
 | modulus and exponent | no orthogonality in general | $\tilde q\perp\operatorname{Vect}\tilde{Ξ}$ |
 | scalar part of $\cos\tilde{Ξ}$ | $\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}$, arbitrary | $\cos\theta_{\mathrm{pha}}\cosh\frac{\theta_{\mathrm{bst}}}{2}$; the rigidity uses $\operatorname{Sc}\tilde u_{\mathrm r}$ |
 | construction domain | $\tilde q_r\neq0$, plus $N\neq0$ | $\tilde q_r\neq0$, plus $N\neq0$ |
@@ -549,7 +549,7 @@ Under the three conjugations complex conjugation fixes the modulus and flips the
 | modulus | $\tilde q=\varrho\tilde u_{\mathrm r}$, a real quaternion of norm $\varrho$ |
 | exponent | $\tilde{Ξ}=\theta_{\mathrm{pha}}+\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}'$, a real quaternion |
 | sector inertia | $\vec u_{\mathrm b}'\perp\vec u_{\mathrm r}$, hence $\tilde q\perp\operatorname{Vect}\tilde{Ξ}$ |
-| rigidity | $\cosh\frac{\theta_{\mathrm{bst}}}{2}\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon=\pm1$ on the Jordan part |
+| rigidity | $\cosh\frac{\theta_{\mathrm{bst}}}{2}\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon=\pm1$ on the non-scalar part |
 | construction | $\tan\tilde{Ξ}=\tilde q_r^{-1}\tilde q_i$, $\tilde q=\tilde q_r(\cos\tilde{Ξ})^{-1}$ |
 | domain | factorisation on $\Sigma_{10}$; construction where $\tilde q_r\neq0$ |
 

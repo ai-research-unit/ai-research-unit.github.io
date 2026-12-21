@@ -176,7 +176,7 @@ The split norm $q\bar q=t^2-b^2$ is the determinant of $L_q$ and the product of 
 
 The conditions are independent: $1+j$ has zero norm and eigenvalues $2,0$; $2$ has non-zero norm and repeated eigenvalue $2$. The null lines $t=\pm b$ are the zero divisors; the real axis minus the origin is the group of invertibles with repeated eigenvalue $t$; the origin is the unique element degenerate for both and is not a zero divisor.
 
-The four combinations are $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$ and $\Sigma_{00}$. The norm separates units from non-invertibles, the spectral condition regular from degenerate spectra, and the characteristic polynomial the four strata. The minimal polynomial adds nothing: it reproduces the same four types, unlike the biquaternion case, where it refines the degenerate cone into three strata. The plane is the unique algebra of the table with four non-empty sectors and no defective element.
+The four combinations are $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$ and $\Sigma_{00}$. The norm separates units from non-invertibles, the spectral condition regular from degenerate spectra, and the characteristic polynomial the four strata. The minimal polynomial adds nothing: it reproduces the same four types, while in the biquaternion case it distinguishes conditions inside $\Sigma_{10}$ and $\Sigma_{00}$ without creating new strata. The plane is the unique algebra of the table with four non-empty sectors and no defective element.
 
 ## Summary of Notation
 

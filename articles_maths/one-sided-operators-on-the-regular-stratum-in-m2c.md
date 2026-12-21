@@ -182,13 +182,13 @@ verified to $2\cdot10^{-15}$ on a random element.
 $$
 A=Q_t\left(\mathrm I_2+N\right),\qquad N^2=0,\qquad N\neq0 \text{ off the scalar line}.
 $$
-The scalar line is $N=0$; the Jordan part is $N\neq0$.
+The scalar line is $N=0$; the non-scalar part is $N\neq0$.
 
 **The operator.** $L_A=Q_t\left(\mathrm I_4+L_N\right)$ with $L_N^2=L_{N^2}=0$, so $L_A-Q_t\mathrm I_4$ is nilpotent of index two. Its ranks are $4,2,0$ for the powers $0,1,2$, that is nullities $0,2,4$, which is the Jordan type
 $$
 J_2(Q_t)\oplus J_2(Q_t).
 $$
-The computation is exact on $A=\begin{pmatrix}2+i&3\\0&2+i\end{pmatrix}$ and on a hundred random elements of the Jordan part.
+The computation is exact on $A=\begin{pmatrix}2+i&3\\0&2+i\end{pmatrix}$ and on a hundred random elements of the non-scalar part.
 
 **The shear.** Because $L_N^2=0$,
 $$

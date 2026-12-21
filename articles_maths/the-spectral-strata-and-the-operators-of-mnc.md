@@ -70,7 +70,7 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 
 **The one-sided family.** $L_A$ preserves the stratification only when $A$ is a scalar, and otherwise it does not map strata to strata in a controlled way: the multiplicity pattern of $AX$ is not determined by those of $A$ and $X$.
 
-*Proof.* $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the regular stratum to the scalar stratum.
+*Proof.* $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the regular stratum to the scalar locus.
 
 **The two-sided family.** $T_{A,B}$ has the same freedom, with $\operatorname{rank}(AXB)\le\min(\operatorname{rank}A,\operatorname{rank}B)$ and no control over the multiplicities.
 
@@ -90,7 +90,7 @@ The homogeneity and the two invariances were checked at $n=2,3,4,5$: $\Delta(tX)
 
 The orbit dimensions were computed from the rank of the conjugation map: at $n=3$ the ranks are $6,4,0$ for the patterns $1+1+1$, $2+1$, $3$, matching $n^2-\sum\mu_i^2=6,4,0$; at $n=4$ the ranks are $12,10,0$ for $1+1+1+1$, $2+1+1$, $4$, matching $12,10,0$. Adding $k$ gives the stratum dimensions in the table.
 
-The two examples were computed: $\operatorname{diag}(1,2)$ lies in the regular stratum and $\operatorname{diag}(1,1)=\operatorname{diag}(1,\tfrac12)\operatorname{diag}(1,2)$ lies in the scalar stratum, so $L_A$ crosses the stratification.
+The two examples were computed: $\operatorname{diag}(1,2)$ lies in the regular stratum and $\operatorname{diag}(1,1)=\operatorname{diag}(1,\tfrac12)\operatorname{diag}(1,2)$ lies in the scalar locus, so $L_A$ crosses the stratification.
 
 ## The Poset
 

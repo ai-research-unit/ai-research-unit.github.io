@@ -88,7 +88,7 @@ The material slice has real dimension four. $N=0$ is one real equation and cuts 
 
 ### I.15.d — The Material Slice Has No Jordan Face and No Ladder
 
-The vector square of a real spatial vector is a sum of three real squares, hence definite. It vanishes only at $\vec p=0$. So the complex isotropic vectors that carry the Jordan part of $\Sigma_{10}$ and the non-zero nilpotents of $\Sigma_{00}$ have no material representative. The exceptional point and the ladder are properties of the complexified algebra and not of a four-momentum.
+The vector square of a real spatial vector is a sum of three real squares, hence definite. It vanishes only at $\vec p=0$. So the complex isotropic vectors that carry the non-scalar part of $\Sigma_{10}$ and the non-zero nilpotents of $\Sigma_{00}$ have no material representative. The exceptional point and the ladder are properties of the complexified algebra and not of a four-momentum.
 
 ### I.15.e — Multiplication by $i$ Reads the Same Partition as a State
 

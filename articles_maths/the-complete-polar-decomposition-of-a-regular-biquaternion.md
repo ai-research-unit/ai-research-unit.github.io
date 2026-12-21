@@ -433,7 +433,7 @@ The sector has five equivalent descriptions.
 4. The element is invertible and its spectrum has two distinct points.
 5. With $\varrho\,e^{i\theta_{\mathrm{pha}}}$ the principal square root of $N$ and $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, the scalar part of $\tilde U$ is not $\pm1$.
 
-*Proof.* The characteristic polynomial is $X^2-2Q_tX+N$. Its discriminant is $4(Q_t^2-N)=-4B^2$, so it is squarefree exactly when $B^2\neq0$, and its constant term is nonzero exactly when $N\neq0$. The eigenvalues are $Q_t\pm iB$, distinct and nonzero under the same two conditions. The element is invertible because $N\neq0$. A scalar has $B^2=0$, but $B^2=0$ also allows the non-scalar Jordan elements; the spectral condition is the distinctness, not the non-scalarity. For the last item, $\operatorname{Sc}\tilde U=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, hence
+*Proof.* The characteristic polynomial is $X^2-2Q_tX+N$. Its discriminant is $4(Q_t^2-N)=-4B^2$, so it is squarefree exactly when $B^2\neq0$, and its constant term is nonzero exactly when $N\neq0$. The eigenvalues are $Q_t\pm iB$, distinct and nonzero under the same two conditions. The element is invertible because $N\neq0$. A scalar has $B^2=0$, but $B^2=0$ also allows the non-scalar non-scalar elements; the spectral condition is the distinctness, not the non-scalarity. For the last item, $\operatorname{Sc}\tilde U=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, hence
 
 $$
 \bigl(\operatorname{Sc}\tilde U\bigr)^2=\frac{Q_t^2}{N},
@@ -663,7 +663,7 @@ $$
 
 since $Q_t^{-1}=(q_t-iq'_t)/(q_t^2+q_t'{}^2)$ and $\vec Q_{\mathrm{nil}}=\vec Q\,Q_t^{-1}$.
 
-**Theorem (the word and its seven data).** On the Jordan part $a>0$, every $\tilde Q$ of the sector is
+**Theorem (the word and its seven data).** On the non-scalar part $a>0$, every $\tilde Q$ of the sector is
 
 $$
 \boxed{\;\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})=\varrho e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
@@ -1080,7 +1080,7 @@ The two equations are the whole constraint. The scalar part of the unit factor i
 
 ### The Orthogonal Frame
 
-**Theorem (the orthogonal frame).** On the Jordan part of $\Sigma_{10}$, the word has
+**Theorem (the orthogonal frame).** On the non-scalar part of $\Sigma_{10}$, the word has
 
 $$
 \theta_{\mathrm{bst}}>0,
@@ -1098,9 +1098,9 @@ $$
 \varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{rot}}}{2}.
 $$
 
-Conversely, every choice of $\theta_{\mathrm{rot}}\in(0,\pi)\cup(\pi,2\pi)$, of $\vec u_{\mathrm b}\in S^2$ and of $\vec u_{\mathrm r}$ in the great circle orthogonal to $\vec u_{\mathrm b}$, with $\theta_{\mathrm{bst}}$ defined by the displayed relation, gives a word of an element of the Jordan part.
+Conversely, every choice of $\theta_{\mathrm{rot}}\in(0,\pi)\cup(\pi,2\pi)$, of $\vec u_{\mathrm b}\in S^2$ and of $\vec u_{\mathrm r}$ in the great circle orthogonal to $\vec u_{\mathrm b}$, with $\theta_{\mathrm{bst}}$ defined by the displayed relation, gives a word of an element of the non-scalar part.
 
-*Proof.* On the Jordan part $\vec Q_{\mathrm{nil}}\neq0$, so $\tilde U\neq\varepsilon e_t$. If $\theta_{\mathrm{bst}}=0$ then $c_{\mathrm b}=1$ and the first constraint gives $c_{\mathrm r}=\pm1$, so $\theta_{\mathrm{rot}}\in\{0,2\pi\}$ and the component form is $\tilde U=\pm e_t$, a contradiction. Hence $\theta_{\mathrm{bst}}>0$ and $s_{\mathrm b}>0$. If $\theta_{\mathrm{rot}}=0$ or $2\pi$ then $s_{\mathrm r}=0$ and the component form is again scalar. If $\theta_{\mathrm{rot}}=\pi$ then $c_{\mathrm r}=0$, and the first constraint gives $0=\pm1$, impossible. Hence $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$ and $s_{\mathrm r}>0$. The second constraint then forces $c=0$. The first gives $|c_{\mathrm b}c_{\mathrm r}|=1$, which is the displayed relation, and the sign of $c_{\mathrm r}$ is the sign of $\varepsilon$. The converse is a direct substitution: with orthogonal axes and the relation, the scalar part is $\varepsilon$ and the vector part is null, so the unit factor is unipotent and the element lies in the Jordan part.
+*Proof.* On the non-scalar part $\vec Q_{\mathrm{nil}}\neq0$, so $\tilde U\neq\varepsilon e_t$. If $\theta_{\mathrm{bst}}=0$ then $c_{\mathrm b}=1$ and the first constraint gives $c_{\mathrm r}=\pm1$, so $\theta_{\mathrm{rot}}\in\{0,2\pi\}$ and the component form is $\tilde U=\pm e_t$, a contradiction. Hence $\theta_{\mathrm{bst}}>0$ and $s_{\mathrm b}>0$. If $\theta_{\mathrm{rot}}=0$ or $2\pi$ then $s_{\mathrm r}=0$ and the component form is again scalar. If $\theta_{\mathrm{rot}}=\pi$ then $c_{\mathrm r}=0$, and the first constraint gives $0=\pm1$, impossible. Hence $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$ and $s_{\mathrm r}>0$. The second constraint then forces $c=0$. The first gives $|c_{\mathrm b}c_{\mathrm r}|=1$, which is the displayed relation, and the sign of $c_{\mathrm r}$ is the sign of $\varepsilon$. The converse is a direct substitution: with orthogonal axes and the relation, the scalar part is $\varepsilon$ and the vector part is null, so the unit factor is unipotent and the element lies in the non-scalar part.
 
 The frame is therefore orthogonal, and one of the two angles is a function of the other. The independent data of the unipotent factor are one angle and a frame: $\theta_{\mathrm{rot}}$ (one real number), $\vec u_{\mathrm b}$ (two), and $\vec u_{\mathrm r}$ in the orthogonal circle (one), which is four real dimensions, the dimension of the punctured nilpotent cone.
 
@@ -1119,7 +1119,7 @@ i\tanh\frac{\theta_{\mathrm{bst}}}{2}\,\vec u_{\mathrm b}
 \;}
 $$
 
-with $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon$; on the Jordan part the two axes are orthogonal. Equivalently,
+with $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon$; on the non-scalar part the two axes are orthogonal. Equivalently,
 
 $$
 \boxed{\;
@@ -1131,7 +1131,7 @@ $$
 \;}
 $$
 
-*Proof.* The scalar part of the unit factor is $\varepsilon$, so $c_{\mathrm r}=\varepsilon/c_{\mathrm b}$. On the Jordan part $s_{\mathrm r}>0$, and $\tan\frac{\theta_{\mathrm{rot}}}{2}=s_{\mathrm r}/c_{\mathrm r}=\varepsilon c_{\mathrm b}s_{\mathrm r}$, hence $s_{\mathrm r}=\varepsilon\tan\frac{\theta_{\mathrm{rot}}}{2}/c_{\mathrm b}$. The component form then gives
+*Proof.* The scalar part of the unit factor is $\varepsilon$, so $c_{\mathrm r}=\varepsilon/c_{\mathrm b}$. On the non-scalar part $s_{\mathrm r}>0$, and $\tan\frac{\theta_{\mathrm{rot}}}{2}=s_{\mathrm r}/c_{\mathrm r}=\varepsilon c_{\mathrm b}s_{\mathrm r}$, hence $s_{\mathrm r}=\varepsilon\tan\frac{\theta_{\mathrm{rot}}}{2}/c_{\mathrm b}$. The component form then gives
 
 $$
 i s_{\mathrm b}c_{\mathrm r}
@@ -1159,7 +1159,7 @@ which vanishes by $|\cos\frac{\theta_{\mathrm{rot}}}{2}|=1/\cosh\frac{\theta_{\m
 
 ## The Two Strata
 
-The wall splits into two strata. The scalar line is the set $\vec Q_{\mathrm{nil}}=0$; the Jordan part is its complement in $\Sigma_{10}$, where $\vec Q_{\mathrm{nil}}\neq0$ and the element is defective. The word takes a different shape on each, and it degenerates on neither.
+The wall splits into two strata. The scalar line is the set $\vec Q_{\mathrm{nil}}=0$; the non-scalar part is its complement in $\Sigma_{10}$, where $\vec Q_{\mathrm{nil}}\neq0$ and the element is defective. The word takes a different shape on each, and it degenerates on neither.
 
 ### The Scalar Line
 
@@ -1182,9 +1182,9 @@ $$
 
 The sign $\varepsilon$ is fixed by the branch: if $\varrho\,e^{i\theta_{\mathrm{pha}}}=Q_t$ then $\varepsilon=+1$ and $\theta_{\mathrm{rot}}=0$; if $\varrho\,e^{i\theta_{\mathrm{pha}}}=-Q_t$ then $\varepsilon=-1$ and $\theta_{\mathrm{rot}}=2\pi$. The axes are undefined, because the boost and the rotor are central. The scalar line is the normal locus of the sector: a normal element with a single eigenvalue is a scalar, and every scalar is normal.
 
-### The Jordan Part
+### The Scaled Unipotent Part
 
-On the Jordan part $\vec Q_{\mathrm{nil}}\neq0$, the element is defective: its minimal polynomial is $(X-Q_t)^2$, its geometric multiplicity is one, and it has no eigenbasis. The word has
+On the non-scalar part $\vec Q_{\mathrm{nil}}\neq0$, the element is defective: its minimal polynomial is $(X-Q_t)^2$, its geometric multiplicity is one, and it has no eigenbasis. The word has
 
 $$
 \theta_{\mathrm{bst}}>0,
@@ -1212,7 +1212,7 @@ $$
 
 the real dimension of the sector. The rapidity and the sign are functions of the angle.
 
-The Jordan part is unbounded: as $\theta_{\mathrm{rot}}\to\pi$, $\theta_{\mathrm{bst}}\to\infty$ and $|\vec Q_{\mathrm{nil}}|\to\infty$. The value $\theta_{\mathrm{rot}}=\pi$ is not attained, because it would force $c_{\mathrm r}=0$ and violate the scalar constraint.
+The non-scalar part is unbounded: as $\theta_{\mathrm{rot}}\to\pi$, $\theta_{\mathrm{bst}}\to\infty$ and $|\vec Q_{\mathrm{nil}}|\to\infty$. The value $\theta_{\mathrm{rot}}=\pi$ is not attained, because it would force $c_{\mathrm r}=0$ and violate the scalar constraint.
 
 ### The Chart of the Wall
 
@@ -1242,7 +1242,7 @@ $$
 Q_t\Bigl(e_t+\vec Q_{\mathrm{nil}}(\theta_{\mathrm{rot}},\vec u_{\mathrm b},\vec u_{\mathrm r})\Bigr),
 $$
 
-from $\mathbb{C}^{\times}\times\bigl((0,\pi)\cup(\pi,2\pi)\bigr)\times US^2$ to the Jordan part, where $US^2=\{(\vec u_{\mathrm b},\vec u_{\mathrm r}):\lvert\vec u_{\mathrm b}\rvert=\lvert\vec u_{\mathrm r}\rvert=1,\ \vec u_{\mathrm b}\perp\vec u_{\mathrm r}\}$ is the unit tangent bundle of the sphere. It is a bijection onto the Jordan part; the scalar line is the common limit $\theta_{\mathrm{rot}}\to0$ and $\theta_{\mathrm{rot}}\to2\pi$, where the frame is free.
+from $\mathbb{C}^{\times}\times\bigl((0,\pi)\cup(\pi,2\pi)\bigr)\times US^2$ to the non-scalar part, where $US^2=\{(\vec u_{\mathrm b},\vec u_{\mathrm r}):\lvert\vec u_{\mathrm b}\rvert=\lvert\vec u_{\mathrm r}\rvert=1,\ \vec u_{\mathrm b}\perp\vec u_{\mathrm r}\}$ is the unit tangent bundle of the sphere. It is a bijection onto the non-scalar part; the scalar line is the common limit $\theta_{\mathrm{rot}}\to0$ and $\theta_{\mathrm{rot}}\to2\pi$, where the frame is free.
 
 The coordinate lines are three families:
 
@@ -1464,7 +1464,7 @@ $$
 \exp(\log Q_t+\vec Q_{\mathrm{nil}})=Q_t(e_t+\vec Q_{\mathrm{nil}})=\tilde Q.
 $$
 
-The logarithm is the sum of the scalar logarithm and the nilpotent vector part. The period $2\pi ik\,e_t$ can be added to the scalar logarithm, and no other ambiguity is present on the Jordan part: the logarithm is unique modulo the central periods, because the nilpotent part is fixed by $\tilde Q$.
+The logarithm is the sum of the scalar logarithm and the nilpotent vector part. The period $2\pi ik\,e_t$ can be added to the scalar logarithm, and no other ambiguity is present on the non-scalar part: the logarithm is unique modulo the central periods, because the nilpotent part is fixed by $\tilde Q$.
 
 The operator form of this single exponent is in §*The Exponential at the Wall* of *One-Sided Operators on the Regular stratum* and of *Two-Sided Operators on the Regular stratum*: the exponential of the left multiplication is the shear $\exp(L_{\tilde Q})=e^{Q_t}(I+Q_tL_{\vec Q_{\mathrm{nil}}})$, and the two-sided operator is the null rotation $\mathrm{Sd}_{\tilde Q}=|Q_t|^2e^{A+B}$.
 
@@ -1496,7 +1496,7 @@ $$
 
 The **defect** is the norm of $\exp(\tilde Q_{\log})-\tilde Q$, not the norm of the log defect, because the exponential is not linear. The log defect shows the three corrections: the scalar period, the nonlinear terms $\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}-\frac{\theta_{\mathrm{bst}}}{2}$ and $\varepsilon\tan\frac{\theta_{\mathrm{rot}}}{2}-\frac{\theta_{\mathrm{rot}}}{2}$, and the cross term. The numerical defect is computed in the worked examples.
 
-On the Jordan part the cross term is nonzero, because $\theta_{\mathrm{bst}}>0$, $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$ and the axes are orthogonal. The formal exponent is therefore not the logarithm. The cross term has the shape of the first correction of the Baker–Campbell–Hausdorff series,
+On the non-scalar part the cross term is nonzero, because $\theta_{\mathrm{bst}}>0$, $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$ and the axes are orthogonal. The formal exponent is therefore not the logarithm. The cross term has the shape of the first correction of the Baker–Campbell–Hausdorff series,
 
 $$
 \frac12[\tilde H,\tilde K]
@@ -1642,7 +1642,7 @@ The two scales of the matrix are $\varrho e^{\theta_{\mathrm{bst}}/2}$ and $\var
 
 ### The Picture at the Wall
 
-On the Jordan part, $\mathsf M(\vec Q_{\mathrm{nil}})$ is a nonzero nilpotent matrix, so
+On the non-scalar part, $\mathsf M(\vec Q_{\mathrm{nil}})$ is a nonzero nilpotent matrix, so
 
 $$
 \mathsf M(\tilde Q)=Q_t\bigl(I+\mathcal N\bigr),
@@ -1844,11 +1844,11 @@ $$
 
 diverge, and the spectral decomposition has no limit. The eigenvalues $\lambda_\pm=Q_t\pm iB$ coalesce, the minimal polynomial becomes a square, and the element becomes defective.
 
-**Proposition (the word survives the spectral wall, the eigenbasis does not).** Let $\tilde Q_k\in\Sigma_{11}$ converge to $\tilde Q_0\in\Sigma_{10}$ with $N_0\neq0$ and $\vec Q_0\neq0$, so that the limit lies in the Jordan part. Then $\tilde U_k\to\tilde U_0$, $\tilde U_{\mathrm b,k}\to\tilde U_{\mathrm b,0}$ and $\tilde u_{\mathrm r,k}\to\tilde u_{\mathrm r,0}$, so the word converges to the word of $\tilde Q_0$. The root $\vec{Ζ}_k$ diverges in norm, and no spectral idempotent of $\tilde Q_k$ converges to a nonzero idempotent.
+**Proposition (the word survives the spectral wall, the eigenbasis does not).** Let $\tilde Q_k\in\Sigma_{11}$ converge to $\tilde Q_0\in\Sigma_{10}$ with $N_0\neq0$ and $\vec Q_0\neq0$, so that the limit lies in the non-scalar part. Then $\tilde U_k\to\tilde U_0$, $\tilde U_{\mathrm b,k}\to\tilde U_{\mathrm b,0}$ and $\tilde u_{\mathrm r,k}\to\tilde u_{\mathrm r,0}$, so the word converges to the word of $\tilde Q_0$. The root $\vec{Ζ}_k$ diverges in norm, and no spectral idempotent of $\tilde Q_k$ converges to a nonzero idempotent.
 
 *Proof.* The modulus is continuous in $N$ away from zero, and the Cartan factors are continuous functions of $\tilde U$; this gives the convergence of the word. The root satisfies $|\vec{Ζ}_k|=|\vec Q_k|/|B_k|\to\infty$ because $\vec Q_k\to\vec Q_0\neq0$ and $B_k\to0$. An idempotent of the form $(e_t\pm\vec{Ζ}_k)/2$ is unbounded, so it has no finite limit.
 
-At the scalar line the limit is different. If $\tilde Q_0=Q_0e_t$ is a nonzero scalar, then $\vec Q_0=0$, the root is $0/0$, and its limit depends on the path: the family $Q_k=1+\epsilon_k\vec e_x$ has $\vec{Ζ}_k=-i\vec e_x$, so the idempotents converge to nonzero idempotents of the ambient algebra even though the limit is scalar. The eigenvalues coalesce, but the eigenbasis need not diverge. The proposition is therefore stated for the Jordan part, which is the part of the wall that the sector meets transversally.
+At the scalar line the limit is different. If $\tilde Q_0=Q_0e_t$ is a nonzero scalar, then $\vec Q_0=0$, the root is $0/0$, and its limit depends on the path: the family $Q_k=1+\epsilon_k\vec e_x$ has $\vec{Ζ}_k=-i\vec e_x$, so the idempotents converge to nonzero idempotents of the ambient algebra even though the limit is scalar. The eigenvalues coalesce, but the eigenbasis need not diverge. The proposition is therefore stated for the non-scalar part, which is the part of the wall that the sector meets transversally.
 
 The contrast is the exact content of the difference between the two readings. The polar decomposition is a decomposition of the group of invertibles, and it is continuous across the spectral wall. The spectral decomposition is a decomposition of the element, and it degenerates there. The stratum $\Sigma_{11}$ is the open set on which both exist; its wall $B^2=0$ is where only the polar one survives.
 
@@ -1911,7 +1911,7 @@ The complete polar decomposition of an invertible biquaternion is the modulus–
 | unit factor, wall | $\tilde U=\varepsilon(e_t+\vec Q_{\mathrm{nil}})$, $\varepsilon=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ |
 | scalar constraint | $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon$ |
 | axis constraint | $\sinh\frac{\theta_{\mathrm{bst}}}{2}\sin\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0$ |
-| Jordan part | $\theta_{\mathrm{bst}}>0$, $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$, $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$ |
+| non-scalar part | $\theta_{\mathrm{bst}}>0$, $\theta_{\mathrm{rot}}\notin\{0,\pi,2\pi\}$, $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$ |
 | angle relation | $\bigl|\cos\frac{\theta_{\mathrm{rot}}}{2}\bigr|=1/\cosh\frac{\theta_{\mathrm{bst}}}{2}$ |
 | closed form, wall | $\tilde Q=Q_t\bigl(e_t+i\tanh\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}+\tan\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}+i\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm b}\times\vec u_{\mathrm r}\bigr)$ |
 | exact logarithm | $\operatorname{Log}\tilde Q=\log Q_t+\vec Q_{\mathrm{nil}}$ |
@@ -1926,7 +1926,7 @@ The complete polar decomposition of an invertible biquaternion is the modulus–
 | factors | two idempotents | positive Hermitian times $*$-unitary |
 | coefficients | $\lambda_\pm$ | exponentials of $\theta_{\mathrm{bst}},\theta_{\mathrm{rot}}$ |
 | diagonal in the eigenbasis | always | exactly when normal |
-| survives $B^2\to0$ | no on the Jordan part | yes |
+| survives $B^2\to0$ | no on the non-scalar part | yes |
 | real dimension | $8$ | $8$ |
 | shared data | $\varrho,\theta_{\mathrm{pha}},U_t$ | $\varrho,\theta_{\mathrm{pha}},U_t$ |
 The last row is the statement of the article: the spectral reading is defined on the open sector, the polar reading is defined on the whole group of invertibles.
@@ -1940,7 +1940,7 @@ The four statements to carry away are these. On the invertible set the general p
 - Off the wall the eigenbasis exists because the two eigenvalues are distinct. It is a spectral basis, not a polar basis. The polar factors are diagonal in it exactly for the normal elements, and those are exactly the elements whose two axes are parallel and whose word is a single exponential.
 - In the non-normal case the spectrum determines the eigenvalues of the unit factor but not the rapidity, the rotor angle or the axes. The polar word carries four real data that the spectrum does not.
 - On the wall the unit factor is $\pm$unipotent: its two eigenvalues coincide, its minimal polynomial is a square, and it has no eigenbasis. The word still exists, with four real data: the scalar part, one angle and a frame.
-- On the wall the scalar part of the unit factor is $\pm1$. This one complex equation ties the two angles, $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\pm1$, and on the Jordan part it forces the two axes to be orthogonal.
+- On the wall the scalar part of the unit factor is $\pm1$. This one complex equation ties the two angles, $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\pm1$, and on the non-scalar part it forces the two axes to be orthogonal.
 - The true logarithm on the wall is exact and truncated, $\log Q_t+\vec Q_{\mathrm{nil}}$. The formal exponent is not a logarithm: the log defect is the cross term plus the nonlinear terms of the two angles.
 - The word is continuous across the spectral wall; the eigenbasis is not. This is the precise sense in which the polar decomposition is a decomposition of the group and the spectral decomposition is a decomposition of the element.
 
@@ -2011,7 +2011,7 @@ The four statements to carry away are these. On the invertible set the general p
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), §*Finite-Dimensional Representations of the Lorentz Group*, for the highest-weight-$2j$ modules and the non-unitarity, and §*The Double Covers and the Lorentz Group*, for the double cover.
 - [The Category of Modules](the-category-of-modules-in-the-biquaternion-algebra.html), for the regular modules and the bi-module structure used in §*What the Algebra Carries*.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html) and [The Polar Decomposition of a Non-Regular Biquaternion](the-polar-decomposition-of-a-non-regular-biquaternion.html), for the two-factor pair that the word refines and its behaviour on the cone.
-- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the dictionary between the word and the eigenvalue data, and its limit on the Jordan part.
+- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the dictionary between the word and the eigenvalue data, and its limit on the non-scalar part.
 - [Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion](worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the numerical cases off the wall and on it, the normal and non-normal comparison, and the defect tables.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the eigenbasis, the Peirce corners and the spinors.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the normal forms and the two strata of the wall.

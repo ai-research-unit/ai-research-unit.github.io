@@ -38,7 +38,7 @@ the complex square of the vector part; it is the negative of the scalar part of 
 - $\Sigma_{01}$: $N=0$ and $B^2\neq0$;
 - $\Sigma_{00}$: $N=0$ and $B^2=0$.
 
-The stratum $\Sigma_{10}$ contains the non-zero complex scalars, denoted $\Sigma_{10}^{\mathrm s}$, and also the non-scalar Jordan elements, denoted $\Sigma_{10}^{\mathrm J}$. These two parts behave differently under squaring, so they are kept apart in what follows.
+The stratum $\Sigma_{10}$ contains the non-zero complex scalars, denoted $\Sigma_{10}\cap\{\vec Q=0\}$, and also the non-scalar non-scalar elements, denoted $\Sigma_{10}\cap\{\vec Q\neq0\}$. These two parts behave differently under squaring, so they are kept apart in what follows.
 
 ## The Potency Side
 
@@ -75,7 +75,7 @@ These four statements are the content of the four fibre articles and of *The Fib
 | Stratum | Potency | Root quadratic in $x=\mathsf Z_t^2$ | Fibre of $S$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | apotent | two distinct non-zero solutions | four roots |
-| $\Sigma_{10}^{\mathrm J}$ | scaled unipotent | $x=0$ excluded, $x=Q_t\neq0$ remains | two roots |
+| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | scaled unipotent | $x=0$ excluded, $x=Q_t\neq0$ remains | two roots |
 | $\Sigma_{01}$ | scaled idempotent | double solution $x=Q_t/2\neq0$ | two roots |
 | $\Sigma_{00}\setminus\{0\}$ | nilpotent | only $x=0$, excluded | empty |
 
@@ -119,7 +119,7 @@ The fibre type is read from $r_{\tilde Q}$ as follows: the discriminant controls
 
 The match described so far requires the radicand to be non-scalar. On the scalar line $\vec Q=0$ the reduction fails, because the vector equation $2\mathsf Z_t\vec{\mathsf Z}=0$ factorises instead of determining $\vec{\mathsf Z}$.
 
-Over a non-zero scalar $qe_t$, the fibre is the two scalar roots $\pm\sqrt q\,e_t$ together with the pure solutions of $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, a four-real-parameter family. The radicand lies in $\Sigma_{10}^{\mathrm s}$ and is scaled unipotent, but its fibre is infinite and contains roots in $\Sigma_{11}$ as well as roots in $\Sigma_{10}^{\mathrm s}$. Thus the pair $(N\neq0,B^2=0)$ no longer determines the fibre type: a non-scalar element with the same pair has only two roots, both in $\Sigma_{10}^{\mathrm J}$, whereas the scalar has an infinite fibre mixing strata.
+Over a non-zero scalar $qe_t$, the fibre is the two scalar roots $\pm\sqrt q\,e_t$ together with the pure solutions of $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, a four-real-parameter family. The radicand lies in $\Sigma_{10}\cap\{\vec Q=0\}$ and is scaled unipotent, but its fibre is infinite and contains roots in $\Sigma_{11}$ as well as roots in $\Sigma_{10}\cap\{\vec Q=0\}$. Thus the pair $(N\neq0,B^2=0)$ no longer determines the fibre type: a non-scalar element with the same pair has only two roots, both in $\Sigma_{10}\cap\{\vec Q\neq0\}$, whereas the scalar has an infinite fibre mixing strata.
 
 At the origin the second scalar phenomenon occurs. The origin lies in $\Sigma_{00}$ and is nilpotent, but its fibre is the whole square-zero cone $\Sigma_{00}$. Every non-zero nilpotent lies in the same stratum and has the same potency, yet its fibre is empty. Thus potency does not determine the fibre on $\Sigma_{00}$ either: it must be supplemented by the distinction between the origin and the other nilpotents.
 
@@ -127,7 +127,7 @@ These two cases are the exact failures of the correspondence. The scalar line an
 
 | Locus | Potency | Fibre of $S$ |
 |---|---|---|
-| $\Sigma_{10}^{\mathrm s}=\{qe_t:q\neq0\}$ | scaled unipotent, scalar | two scalar roots plus a four-parameter pure family |
+| $\Sigma_{10}\cap\{\vec Q=0\}=\{qe_t:q\neq0\}$ | scaled unipotent, scalar | two scalar roots plus a four-parameter pure family |
 | $q=0$, the origin | nilpotent | the whole cone $\Sigma_{00}$ |
 | $\Sigma_{00}\setminus\{0\}$ | nilpotent | empty |
 
@@ -148,18 +148,18 @@ For a non-scalar biquaternion element, the potency stratum and the fibre type of
 | Stratum | Potency | Fibre of $S$ |
 |---|---|---|
 | $\Sigma_{11}$ | apotent | four roots |
-| $\Sigma_{10}^{\mathrm J}$ | scaled unipotent | two roots |
+| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | scaled unipotent | two roots |
 | $\Sigma_{01}$ | scaled idempotent | two roots |
 | $\Sigma_{00}\setminus\{0\}$ | nilpotent | empty |
 
-The mechanism is the constant–discriminant exchange: the characteristic quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$ has constant term $N$ and discriminant $-4B^2$, while the root quadratic $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2$ has constant term $-B^2$ and discriminant $16N$. The scalar line $\Sigma_{10}^{\mathrm s}$ and the origin are the exact exceptions: on the non-zero scalar line the fibre is infinite and crosses strata, and over the origin the fibre is the whole cone while every other nilpotent has empty fibre.
+The mechanism is the constant–discriminant exchange: the characteristic quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$ has constant term $N$ and discriminant $-4B^2$, while the root quadratic $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2$ has constant term $-B^2$ and discriminant $16N$. The scalar line $\Sigma_{10}\cap\{\vec Q=0\}$ and the origin are the exact exceptions: on the non-zero scalar line the fibre is infinite and crosses strata, and over the origin the fibre is the whole cone while every other nilpotent has empty fibre.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\Sigma_{ij}$ | The four strata of regularity and radiality |
-| $\Sigma_{10}^{\mathrm s},\Sigma_{10}^{\mathrm J}$ | Scalar and Jordan parts of $\Sigma_{10}$ |
+| $\Sigma_{10}\cap\{\vec Q=0\},\Sigma_{10}\cap\{\vec Q\neq0\}$ | Scalar and non-scalar parts of $\Sigma_{10}$ |
 | $N=Q_t^2+B^2$ | Quaternionic norm |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | Vector square |
 | $p_{\tilde Q}(X)=X^2-2Q_tX+N$ | Characteristic quadratic |
@@ -174,7 +174,7 @@ The mechanism is the constant–discriminant exchange: the characteristic quadra
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the spectral quadratic.
 - [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html), for the root quadratic and its comparison with the characteristic quadratic.
 - [The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots](the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html), for the $\Sigma_{11}$ fibre.
-- [The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html), for the $\Sigma_{10}^{\mathrm J}$ fibre.
+- [The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html), for the $\Sigma_{10}\cap\{\vec Q\neq0\}$ fibre.
 - [The Square Roots of a Non-Regular Radial Element: Two Square Roots](the-square-roots-of-a-non-regular-radial-element-two-square-roots.html), for the $\Sigma_{01}$ fibre.
 - [The Square Roots of a Nonzero Nilpotent: The Empty Fibre](the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html), for the $\Sigma_{00}\setminus\{0\}$ fibre.
 - [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html), for the exceptional scalar line.

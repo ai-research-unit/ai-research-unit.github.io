@@ -16,31 +16,31 @@ Here $N=Q_t^{2}+B^{2}$ (the norm) survives and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ (
 The stratum has two faces,
 
 $$
-\Sigma_{10}=\Sigma_{\mathrm{s},10}\sqcup\Sigma_{\mathrm{J},10},\qquad \Sigma_{\mathrm{s},10}=\{Q_te_t\},\qquad \Sigma_{\mathrm{J},10}=\{Q_te_t+\vec Q_{\mathrm{nil}},\ \vec Q_{\mathrm{nil}}\neq0\},
+\Sigma_{10}=\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}\sqcup\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\},\qquad \Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}=\{Q_te_t\},\qquad \Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}=\{Q_te_t+\vec Q_{\mathrm{nil}},\ \vec Q_{\mathrm{nil}}\neq0\},
 $$
 
 | regime | dimension | minimal polynomial | centraliser | spectral idempotent |
 | --- | --- | --- | --- | --- |
-| the scalar line $\Sigma_{\mathrm{s},10}$ | $1$ complex | $X-Q_t$ | all of $\mathbb{B}$ | $e_t$, unique; its refinement is not |
-| the Jordan part $\Sigma_{\mathrm{J},10}$ | $3$ complex | $(X-Q_t)^{2}$ | the dual numbers $\mathbb{C}[\tilde Q]$ | none |
+| the scalar line $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}$ | $1$ complex | $X-Q_t$ | all of $\mathbb{B}$ | $e_t$, unique; its refinement is not |
+| the non-scalar part $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}$ | $3$ complex | $(X-Q_t)^{2}$ | the dual numbers $\mathbb{C}[\tilde Q]$ | none |
 
-The split is invisible to the two predicates — both faces have $N\neq0$ and $B^{2}=0$, so no truth value separates them; what separates them is the *minimal polynomial*, linear on the scalar line and the square of a linear factor on the Jordan part. The scalar line is closed in the stratum and the Jordan part is open and dense in it: a sequence of Jordan elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the scalar line, and the limit is not in the Jordan part. A stratum is a pair of truth values and not one behaviour: this stratum contains both the element that does nothing and the element that cannot be diagonalised, and only the minimal polynomial can tell them apart.
+The split is invisible to the two predicates — both faces have $N\neq0$ and $B^{2}=0$, so no truth value separates them; what separates them is the *minimal polynomial*, linear on the scalar line and the square of a linear factor on the non-scalar part. The scalar line is closed in the stratum and the non-scalar part is open and dense in it: a sequence of non-scalar elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the scalar line, and the limit is not in the non-scalar part. A stratum is a pair of truth values and not one behaviour: this stratum contains both the element that does nothing and the element that cannot be diagonalised, and only the minimal polynomial can tell them apart.
 
 ### 2. The scalar line is the centre
 
 The semisimple face is not a slice chosen inside the centre — it *is* the centre minus the origin:
 
 $$
-\Sigma_{10}\cap\mathbb{B}_C=\mathbb{B}_C\setminus\{0\}=\Sigma_{\mathrm{s},10},\qquad \mathbb{B}_C=\mathbb{C}e_t .
+\Sigma_{10}\cap\mathbb{B}_C=\mathbb{B}_C\setminus\{0\}=\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\},\qquad \mathbb{B}_C=\mathbb{C}e_t .
 $$
 
-The identification is two-sided: every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, hence lies in the stratum, and every element of the scalar line is central; the Jordan part is disjoint from the centre because $\vec Q_{\mathrm{nil}}\neq0$ is not central.
+The identification is two-sided: every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, hence lies in the stratum, and every element of the scalar line is central; the non-scalar part is disjoint from the centre because $\vec Q_{\mathrm{nil}}\neq0$ is not central.
 
 Left multiplication on the centre is a scalar operator: for $\tilde Q=Q_te_t$ the operator $L_{\tilde Q}$ is $Q_t$ times the identity on a four-dimensional space, so its eigenspace is the whole algebra, $L_{\tilde Q}-Q_tI$ has rank zero, and in any idempotent basis the matrix is $Q_tI$. The consequence is sharp: no basis is preferred, every two-term writing is non-unique, and the frame is not a function of the element — a rest momentum selects nothing, and the writing is a choice made from outside.
 
-### 3. The Jordan part: dual numbers, a flag, no eigenbasis
+### 3. The non-scalar part: dual numbers, a flag, no eigenbasis
 
-On the Jordan part the centraliser is a plane, and it is the dual numbers:
+On the non-scalar part the centraliser is a plane, and it is the dual numbers:
 
 $$
 \mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}=\mathbb{C}[\varepsilon]/(\varepsilon^{2}),\qquad [X,\tilde Q]=0\iff\vec x\times\vec Q_{\mathrm{nil}}=0,
@@ -97,7 +97,7 @@ With $Q_t=2i$ and $\vec Q_{\mathrm{nil}}=\vec e_x+i\vec e_y$, so that $\lVert\ve
 | stratum | source of growth | form of the growth |
 | --- | --- | --- |
 | $\Sigma_{11}$, complex eigenvalue | non-normality, $\lVert\vec U\rVert^{2}>1$ | exponential in the parameter |
-| $\Sigma_{10}$, Jordan part | defect, $\vec Q_{\mathrm{nil}}\neq0$ | polynomial, quadratic in the parameter |
+| $\Sigma_{10}$, non-scalar part | defect, $\vec Q_{\mathrm{nil}}\neq0$ | polynomial, quadratic in the parameter |
 
 The first is a tilted axis and the second a coalesced one; a reader who knows only the first will misread the second, since a growing norm is usually taken as evidence of a complex eigenvalue and here the eigenvalue may be pure imaginary while the norm still grows. What distinguishes them is the *shape* of the growth in the parameter, not its presence.
 
@@ -121,13 +121,13 @@ $$
 
 and the boost that removes the motion lands exactly here: on the open stratum the rapidity $\theta_{\mathrm{rap}}=\operatorname{artanh}(\lvert\vec p\rvert/E)$ is the unique parameter at which the vector part vanishes, and the element it produces is $im\,e_t$. So the rest frame is not a separate object but the endpoint of the boost; the vertex is fixed by every rotation — rotations act on the vanishing vector part, hence fix the whole line — and is reached by exactly one boost from every timelike momentum. The material part of the stratum is at once the fixed set of the rotation group and the endpoint of the boost orbit of every timelike momentum.
 
-The Jordan part has no real representative:
+The non-scalar part has no real representative:
 
 $$
 \vec Q_{\mathrm{nil}}^{2}=0,\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}=\vec p\ \text{real}\ \Longrightarrow\ \lvert\vec p\rvert^{2}=0\ \Longrightarrow\ \vec p=0,
 $$
 
-so a defective element is a complexified momentum whose spatial part is non-zero and has vanishing square — the mass-shell equation solved off the real slice. The algebraic statement is exact: the exceptional point is reached by complexifying the momentum, not by boosting a real one; a real momentum is a point of the open stratum or of the rest line and never of the Jordan part. Hence the discipline: any physics claimed to sit on the Jordan part must exhibit a complex momentum, a complex wave vector or a complex parameter, since a construction keeping every quantity real cannot land here however it is tuned — a theorem about the algebra, not a hypothesis about the world.
+so a defective element is a complexified momentum whose spatial part is non-zero and has vanishing square — the mass-shell equation solved off the real slice. The algebraic statement is exact: the exceptional point is reached by complexifying the momentum, not by boosting a real one; a real momentum is a point of the open stratum or of the rest line and never of the non-scalar part. Hence the discipline: any physics claimed to sit on the non-scalar part must exhibit a complex momentum, a complex wave vector or a complex parameter, since a construction keeping every quantity real cannot land here however it is tuned — a theorem about the algebra, not a hypothesis about the world.
 
 ### 7. Which carriers reach the stratum
 
@@ -145,7 +145,7 @@ The stratum has the polar word and lacks the eigenbasis, the exact complement of
 
 **Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t$ with $q_t\neq0$: the real scalar line only, with the repeated eigenvalue $\{q_t\}$ and $N=q_t^2>0$. Informational reading: the scalar clock, one eigenvalue and no second mode.
 
-**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i q'_t e_t$ with $q'_t\neq0$: the imaginary scalar line, with $N=-q'_t{}^2<0$. The non-scalar Jordan part is mixed and lies in neither half.
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i q'_t e_t$ with $q'_t\neq0$: the imaginary scalar line, with $N=-q'_t{}^2<0$. The non-scalar non-scalar part is mixed and lies in neither half.
 
 Multiplication by $i$ swaps the halves and preserves the stratum: $N(i\tilde Q)=-N(\tilde Q)$, $B^2(i\tilde Q)=-B^2(\tilde Q)$.
 
@@ -162,9 +162,9 @@ Multiplication by $i$ swaps the halves and preserves the stratum: $N(i\tilde Q)=
 
 ## Five-Sentence Summary
 
-1. The stratum $\{N\neq0,B^{2}=0\}$ holds the invertibles with a repeated eigenvalue, of complex dimension three, and it splits by the minimal polynomial into a scalar line and a Jordan part that the two predicates cannot distinguish.
+1. The stratum $\{N\neq0,B^{2}=0\}$ holds the invertibles with a repeated eigenvalue, of complex dimension three, and it splits by the minimal polynomial into a scalar line and a non-scalar part that the two predicates cannot distinguish.
 2. The scalar line is exactly the centre minus the origin, so left multiplication there is a scalar operator with the whole algebra as eigenspace and the frame is not a function of the element.
-3. On the Jordan part the centraliser is the dual numbers, the only idempotents are $0$ and $e_t$, the corner block is $J_2(Q_t)$ with a flag but no basis, and no joint eigenbasis exists.
+3. On the non-scalar part the centraliser is the dual numbers, the only idempotents are $0$ and $e_t$, the corner block is $J_2(Q_t)$ with a flag but no basis, and no joint eigenbasis exists.
 4. The powers are $Q_t^{n}e_t+nQ_t^{n-1}\vec Q_{\mathrm{nil}}$, the inverse has a double pole in the scalar part, the flow is the truncated exponential $e^{\theta Q_t}(e_t+\theta\vec Q_{\mathrm{nil}})$ and its Hermitian norm grows polynomially as $1+\lvert\theta\rvert^{2}\lVert\vec Q_{\mathrm{nil}}\rVert^{2}$.
 5. The material part is the punctured real scalar line, met by the mass shell at $\pm im\,e_t$ — the rest frame as the vertex and the endpoint of one boost — while the exceptional point requires a complex isotropic momentum and has no real representative.
 
@@ -176,7 +176,7 @@ Where the norm survives and the splitting does not, invertibility and diagonalis
 
 - The source table of mathematical articles, most of the interpretation labels I.10.y–I.10.ah, the detailed Jordan-basis and annihilator constructions, and the Summary of Notation and Further Reading.
 
-Kept: the stratum definition with both predicates and the $Q_t\neq0$ reduction; all five descriptions; the dimension drop; the $196$-element check with $3.6\times10^{-15}$; the two-face split with the two-row table, the minimal-polynomial criterion, the closure of the scalar line and the density of the Jordan part; the identity of the scalar line with the punctured centre in both directions; the scalar operator with the four-dimensional eigenspace and the unfixed frame; the dual-number centraliser with the commutator criterion and the $120$/$60$ checks; the two-idempotent restriction with $(a,b)=(0,0)$ or $(1,0)$; the Peirce form with all four products and $J_2(Q_t)$, the normalisation remarks, the $5.1\times10^{-14}$ conjugation check and the flag-versus-basis statement with the two-dimensional one-sided eigenspaces; the power formula with the rung index and the $8.0\times10^{-14}$ check; the squaring identities; the inverse with the double pole, the residue, all three numerical bounds and the single-versus-double pole remark; the product law with both cases and the $480$ of $500$ and $200$-pair counts plus the $Q_t+Q'_t=0$ condition; the truncated exponential with the two-term reading and the loss of the Fourier characters; the polynomial norm with $\lVert\vec Q_{\mathrm{nil}}\rVert^{2}$, the five computed values, $1+2\theta^{2}$, the $10^{-13}$ check at $1.4\times10^{11}$ and the pure-imaginary case; the two-row growth comparison and the shape criterion; the material line with the definiteness argument, the $2000$-momentum check and the $\pm im$ mass-shell points; the dimension loss with its four-plus-one accounting; the vertex as closure, as fixed set and as boost endpoint with $\theta_{\mathrm{rap}}$; the complex-isotropy computation with the discipline; the three-carrier table with the empty ideals and the $S_++S_-$ remark; the complement statement; and all six disclaimers.
+Kept: the stratum definition with both predicates and the $Q_t\neq0$ reduction; all five descriptions; the dimension drop; the $196$-element check with $3.6\times10^{-15}$; the two-face split with the two-row table, the minimal-polynomial criterion, the closure of the scalar line and the density of the non-scalar part; the identity of the scalar line with the punctured centre in both directions; the scalar operator with the four-dimensional eigenspace and the unfixed frame; the dual-number centraliser with the commutator criterion and the $120$/$60$ checks; the two-idempotent restriction with $(a,b)=(0,0)$ or $(1,0)$; the Peirce form with all four products and $J_2(Q_t)$, the normalisation remarks, the $5.1\times10^{-14}$ conjugation check and the flag-versus-basis statement with the two-dimensional one-sided eigenspaces; the power formula with the rung index and the $8.0\times10^{-14}$ check; the squaring identities; the inverse with the double pole, the residue, all three numerical bounds and the single-versus-double pole remark; the product law with both cases and the $480$ of $500$ and $200$-pair counts plus the $Q_t+Q'_t=0$ condition; the truncated exponential with the two-term reading and the loss of the Fourier characters; the polynomial norm with $\lVert\vec Q_{\mathrm{nil}}\rVert^{2}$, the five computed values, $1+2\theta^{2}$, the $10^{-13}$ check at $1.4\times10^{11}$ and the pure-imaginary case; the two-row growth comparison and the shape criterion; the material line with the definiteness argument, the $2000$-momentum check and the $\pm im$ mass-shell points; the dimension loss with its four-plus-one accounting; the vertex as closure, as fixed set and as boost endpoint with $\theta_{\mathrm{rap}}$; the complex-isotropy computation with the discipline; the three-carrier table with the empty ideals and the $S_++S_-$ remark; the complement statement; and all six disclaimers.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*
 

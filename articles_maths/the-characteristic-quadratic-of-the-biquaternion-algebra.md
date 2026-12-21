@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The squaring map $S(\tilde Q)=\tilde Q^2$ has a spectral reading. The eigenvalues of an element $\tilde Q$ are the scalars $\lambda$ for which $\tilde Q-\lambda e_t$ is not invertible, and they are the roots of one degree-two polynomial, the **characteristic quadratic**. This article isolates that polynomial and reads from its coefficients the stratum of the element. The quadratic of the square-root equation $\tilde{Ζ}^2=\tilde Q$ is a different polynomial, in a different variable; it belongs to *The Root Quadratic of the Squaring Map of the Biquaternion Algebra*. The comparison of the two polynomials, and the match between the potency classification and the fibre classification that results from it, is the subject of *Potency and Fibre Type in the Biquaternion Algebra*.
+The eigenvalues of an element $\tilde Q$ are the scalars $\lambda$ for which $\tilde Q-\lambda e_t$ is not invertible, and they are the roots of one degree-two polynomial, the **characteristic quadratic**. This article isolates that polynomial and reads from its coefficients the stratum of the element. The quadratic of the square-root equation $\tilde{Ζ}^2=\tilde Q$ is a different polynomial, in a different variable; it belongs to *The Root Quadratic of the Squaring Map of the Biquaternion Algebra*. The comparison of the two polynomials, and the match between the potency classification and the fibre classification that results from it, is the subject of *Potency and Fibre Type in the Biquaternion Algebra*.
 
 For $\tilde Q=Q_te_t+\vec Q$ the characteristic quadratic is
 
@@ -23,7 +23,7 @@ $$
 \Sigma_{00}=\{N=0,\ B^2=0\},
 $$
 
-and $\Sigma_{10}$ is the disjoint union of its scalar line $\Sigma_{10}^{\mathrm{s}}=\{Q_te_t:Q_t\neq0\}$ and its Jordan part $\Sigma_{10}^{\mathrm{J}}=\{N\neq0,\ B^2=0,\ \vec Q\neq0\}$.
+$\Sigma_{10}$ contains the scalar line $\{Q_te_t:Q_t\neq0\}$ and the non-scalar elements $\{N\neq0,\ B^2=0,\ \vec Q\neq0\}$.
 
 ## The Spectral Criterion and the Quadratic
 
@@ -164,27 +164,9 @@ that is, by the degeneration pattern of its characteristic quadratic. The four p
 
 ## What the Characteristic Quadratic Does Not See
 
-The characteristic quadratic separates the four strata and stops there. On $\Sigma_{10}$ the polynomial is $(X-Q_t)^2$ both on the scalar line $\Sigma_{10}^{\mathrm{s}}$ and on the Jordan part $\Sigma_{10}^{\mathrm{J}}$; on $\Sigma_{00}$ it is $X^2$ both at the origin and on the non-zero nilpotents. The missing distinctions are read from the minimal polynomial: $X-Q_t$ on $\Sigma_{10}^{\mathrm{s}}$ against $(X-Q_t)^2$ on $\Sigma_{10}^{\mathrm{J}}$, and $X$ at the origin against $X^2$ on $\Sigma_{00}\setminus\{0\}$. This is the refinement of the chain of invariants of *Introduction to the Four Strata of Regularity and Radiality*, §*The Chain of Invariants*: the norm has two degeneration types, the characteristic polynomial has four (the sectors, that is the strata), and the minimal polynomial has six (the strata with the scalar/Jordan split of $\Sigma_{10}$ and the origin/nilpotent split of $\Sigma_{00}$). The four minimal polynomials are recorded in *The Spectrum of a Biquaternion*, §*The Four Minimal Polynomials*.
+The characteristic quadratic separates the four strata and stops there. Throughout $\Sigma_{10}$ the polynomial is $(X-Q_t)^2$, and throughout $\Sigma_{00}$ it is $X^2$: the polynomial does not distinguish the scalar element $Q_te_t$ from the non-scalar elements of $\Sigma_{10}$ with $\vec Q\neq0$, nor the origin from the non-zero nilpotents of $\Sigma_{00}$. Those distinctions are read from the minimal polynomial, not from a further stratum; the four strata are fixed by the pair $([N=0],[B^2=0])$. The four minimal polynomials are recorded in *The Spectrum of a Biquaternion*, §*The Four Minimal Polynomials*.
 
-In particular the characteristic quadratic is blind to the vector part of the element beyond the value of $B^2$: the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec Q_{\mathrm{nil}}$, with $\vec Q_{\mathrm{nil}}^2=0$, have the same $Q_t$ and the same $B^2=0$, hence the same $p_{\tilde Q}=(X-Q_t)^2$, and differ only in the minimal polynomial. This is the sense in which the characteristic quadratic is the invariant of the four strata rather than of the finer partition.
-
-## The Characteristic Quadratic of the Square
-
-The invariants of the square follow from the square formula $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$ of *The Squaring Map of the Biquaternion Algebra*: the scalar part of $\tilde Q^2$ is $Q_t^2-B^2$, and its vector part is $2Q_t\vec Q$, whose vector square is $4Q_t^2B^2$. Therefore
-
-$$
-N(\tilde Q^2)=N^2,\qquad B^2(\tilde Q^2)=4Q_t^2B^2,
-$$
-
-and the characteristic quadratic of the square is
-
-$$
-p_{\tilde Q^2}(Y)
-=Y^2-2(Q_t^2-B^2)Y+N^2
-=(Y-\lambda_+^2)(Y-\lambda_-^2),
-$$
-
-with discriminant $-16Q_t^2B^2$. Squaring preserves the vanishing of the constant term, since $N^2=0$ exactly when $N=0$, but not the vanishing of the discriminant: the discriminant of the square acquires the factor $4Q_t^2$. A pure radial element has $Q_t=0$ and $B^2\neq0$, hence $\lambda_\pm=\pm iB$ and $\lambda_+^2=\lambda_-^2=-B^2$; its square is the non-zero scalar $-B^2e_t$, which lies in $\Sigma_{10}^{\mathrm{s}}$. So the squaring map is not stratum-preserving on the whole algebra, even though every non-scalar root of a non-scalar radicand lies in the stratum of its square, which is the stratum-preservation theorem of *The Fibre Classification of the Squaring Map of the Biquaternion Algebra*.
+The minimal polynomial is finer than the characteristic quadratic inside a stratum, but it creates no new stratum. The quadratic is blind to the vector part of the element beyond the value of $B^2$: the scalar $Q_te_t$ and an element $Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$ and $\vec Q_{\mathrm{nil}}\neq0$ have the same $Q_t$ and the same $B^2=0$, hence the same $p_{\tilde Q}=(X-Q_t)^2$, and differ only in the minimal polynomial. This is the sense in which the characteristic quadratic is the invariant of the four strata.
 
 ## Summary
 
@@ -195,7 +177,7 @@ For $\tilde Q=Q_te_t+\vec Q$ with $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2
 - the constant term vanishes exactly when one eigenvalue is zero, that is exactly on the null cone $\mathcal N=\{N=0\}$: this is the condition of Non-Regularity;
 - the discriminant vanishes exactly when the two eigenvalues coincide, that is exactly on the non-radial cone $\mathcal S=\{B^2=0\}$: this is the condition of Non-Radiality;
 - the four strata are the four degeneration patterns of $p_{\tilde Q}$: $\Sigma_{11}$ two distinct non-zero roots (apotent), $\Sigma_{10}$ a double non-zero root (scaled unipotent), $\Sigma_{01}$ two distinct roots with one zero (scaled idempotent), $\Sigma_{00}$ a double root at zero (nilpotent);
-- the characteristic quadratic determines the potency class and no finer distinction: the scalar/Jordan split of $\Sigma_{10}$ and the origin/nilpotent split of $\Sigma_{00}$ are read from the minimal polynomial.
+- the characteristic quadratic determines the potency class and no finer distinction: the split of $\Sigma_{10}$ into scalar line and non-scalar elements and the origin/nilpotent split of $\Sigma_{00}$ are read from the minimal polynomial.
 
 ## Summary of Notation
 
@@ -210,7 +192,7 @@ For $\tilde Q=Q_te_t+\vec Q$ with $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2
 | $\mathcal N=\{N=0\}$ | The null cone, the Non-Regular locus |
 | $\mathcal S=\{B^2=0\}$ | The non-radial cone, the Non-Radial locus |
 | $\Sigma_{ij}$ | The stratum with $N\neq0$ for $i=1$, $N=0$ for $i=0$, and $B^2\neq0$ for $j=1$, $B^2=0$ for $j=0$ |
-| $\Sigma_{10}^{\mathrm{s}},\ \Sigma_{10}^{\mathrm{J}}$ | The scalar line and the Jordan part of $\Sigma_{10}$ |
+| scalar line | The elements $Q_te_t\in\Sigma_{10}$ with $\vec Q=0$ |
 
 ## Further Reading
 

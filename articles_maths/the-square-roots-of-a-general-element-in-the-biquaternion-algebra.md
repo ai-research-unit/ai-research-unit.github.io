@@ -5,7 +5,7 @@ This article has been superseded. The square-root equation $\tilde{Ζ}^2=\tilde 
 - [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html) — the non-scalar reduction and the root quadratic.
 - [The Fibre Classification of the Squaring Map of the Biquaternion Algebra](the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html) — the fibres over the four strata and the scalar line.
 - [The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots](the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html) — the $\Sigma_{11}$ fibre.
-- [The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html) — the $\Sigma_{10}^{\mathrm{J}}$ fibre.
+- [The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html) — the $\Sigma_{10}\cap\{\vec Q\neq0\}$ fibre.
 - [The Square Roots of a Non-Regular Radial Element: Two Square Roots](the-square-roots-of-a-non-regular-radial-element-two-square-roots.html) — the $\Sigma_{01}$ fibre.
 - [The Square Roots of a Nonzero Nilpotent: The Empty Fibre](the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html) — the $\Sigma_{00}\setminus\{0\}$ fibre.
 - [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html) — the scalar-line fibre.

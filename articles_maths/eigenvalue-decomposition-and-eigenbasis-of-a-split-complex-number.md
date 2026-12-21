@@ -619,14 +619,14 @@ The full modulus–unit statement is *Modulus–Unit Polar Decomposition of Spli
 
 ## Degenerate Regimes
 
-The eigenvalue decomposition with distinct eigenvalues requires $q'\neq0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the Jordan and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.
+The eigenvalue decomposition with distinct eigenvalues requires $q'\neq0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the scaled unipotent and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.
 
 | Regime | Condition | Spectrum | Eigenvalue decomposition |
 |---|---|---|---|
 | Distinct | $q'\neq0$, $\langle Q\rangle_{*}\neq0$ | $\{\lambda_+,\lambda_-\}$ | $Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$ |
 | Zero divisor | $q'\neq0$, $\langle Q\rangle_{*}=0$ | $\{2q,0\}$ | $Q=2q\Pi_\sigma$ |
 | Scalar | $q'=0$ | $\{q\}$ | $Q=q\cdot1$ |
-| Jordan | absent: the algebra is reduced | — | — |
+| Scaled unipotent | absent: the algebra is reduced | — | — |
 | Nilpotent | absent: only $Q=0$ | — | — |
 
 ### The Scalar Regime
@@ -680,7 +680,7 @@ even though it is not invertible. This is not a failure of the eigenvalue decomp
 
 ### The Nilpotent Regime
 
-**There are no nonzero nilpotent elements, so there is no Jordan-block regime.**
+**There are no nonzero nilpotent elements, so there is no defective regime.**
 
 The algebra $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$ is a product of fields, hence reduced: it has **no nonzero nilpotent elements**. Indeed, if $Q^2=0$ then $\lambda_+^2=\lambda_-^2=0$, so $\lambda_+=\lambda_-=0$ and $Q=0$. Therefore the nilpotent (Jordan-block) regime of the biquaternion case has no analogue here. Every element of $\mathbb{C}_{\mathrm{spl}}$ has a squarefree minimal polynomial and is semisimple: $p_Q=(X-\lambda_+)(X-\lambda_-)$ for $q'\neq0$ (which is $X(X-2q)$ in the zero-divisor subcase, where $\{\lambda_+,\lambda_-\}=\{2q,0\}$), and $X-q=X-\lambda_+$ for $q'=0$. The only failure of distinct eigenvalues is the scalar case $q'=0$, where $\lambda_+=\lambda_-=q$.
 
@@ -743,7 +743,7 @@ The zero-divisor row is a subcase of the distinct row, separated because one eig
 | Distinct | $q'\neq0$, $\langle Q\rangle_{*}\neq0$ | $\{\lambda_+,\lambda_-\}$, distinct | $(X-\lambda_+)(X-\lambda_-)$ | $Q=\lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--}$ |
 | Zero divisor | $q'\neq0$, $\langle Q\rangle_{*}=0$ | $\{\lambda_\sigma,\lambda_{-\sigma}\}=\{2q,0\}$ | $X(X-2q)$ | $Q=2q\Pi_\sigma + 0\cdot\Pi_{-\sigma}$ |
 | Scalar | $q'=0$ | $\{q\}$ | $X-q$ | $Q=q\cdot1$; refinement $Q=q\Pi_{\mathrm{id},++} + q\Pi_{\mathrm{id},--}$ |
-| Jordan | absent: the algebra is reduced | — | — | — |
+| Scaled unipotent | absent: the algebra is reduced | — | — | — |
 | Nilpotent | absent; only $Q=0$ | — | — | — |
 
 The Peirce decomposition relative to $\Pi_{\mathrm{id},++}$ has corners $\mathbb{C}_{\mathrm{spl},\sigma\tau}=\Pi_\sigma\mathbb{C}_{\mathrm{spl}}\Pi_\tau$. Its off-diagonal corners vanish, and its diagonal part is the whole algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--}$. The element $Q$ has the diagonal coordinates $\lambda_+=q+q'$ and $\lambda_-=q-q'$ and zero mixed coordinates. The centraliser of $Q$ is all of $\mathbb{C}_{\mathrm{spl}}$; the subalgebra $\mathbb{R}[Q]$ is all of $\mathbb{C}_{\mathrm{spl}}$ exactly when $Q$ is not scalar. The polynomial calculus, the inverse and the group isomorphism ${\mathbb{C}_{\mathrm{spl}}}^\times\cong\mathbb{R}^\times\times\mathbb{R}^\times$ all follow from the decomposition. The hyperbolic polar form gives the same data as $\lambda_\pm=\varrho \exp(\pm t)$ on the identity component.

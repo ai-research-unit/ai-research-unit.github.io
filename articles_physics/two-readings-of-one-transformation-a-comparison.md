@@ -70,7 +70,7 @@ They diverge on composition, and the divergence is a sign. The sector map revers
 
 They diverge on what a measurement is. The material reading measures an interval; the informational reading measures a weight. The two are different functionals of the same element, and no experiment measures both on one object: an interval is read from a clock and a ruler, a weight from a counting statistic.
 
-They diverge on the exceptional locus. The material degeneration — the Jordan part — needs a complex momentum and is unreachable on the real slice. The informational one is the centre of the ball, real, semi-simple and present in every frame. One sector's degenerate point is a calculation and the other's is a place.
+They diverge on the exceptional locus. The material degeneration — the non-scalar part — needs a complex momentum and is unreachable on the real slice. The informational one is the centre of the ball, real, semi-simple and present in every frame. One sector's degenerate point is a calculation and the other's is a place.
 
 **They agree on the angle.** The one quantity that both readings compute from the same element and report as the same number is the compact factor: the rotation that a product of two boosts contains. The material reading sees it as the holonomy of the velocity ball, the informational one as a unitary channel on the Bloch ball, and the matrix is the same matrix. This is the sharpest positive statement of the comparison, and it is a consequence of the intersection being non-trivial.
 

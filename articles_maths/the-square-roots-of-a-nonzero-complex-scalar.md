@@ -52,7 +52,7 @@ $$
 \tilde{Ζ}=\pm\sqrt q\,e_t.
 $$
 
-They lie on the scalar line. Both satisfy $N=(q)\neq0$ and $B^2=0$, so they belong to the scalar part $\Sigma_{10}^{\mathrm s}$ of the regular non-radial stratum.
+They lie on the scalar line. Both satisfy $N=(q)\neq0$ and $B^2=0$, so they belong to the scalar part $\Sigma_{10}\cap\{\vec Q=0\}$ of the regular non-radial stratum.
 
 ## The Pure Roots
 
@@ -101,7 +101,7 @@ $$
 N(\tilde{Ζ})=B^2(\tilde{Ζ})=(\vec{\mathsf Z},\vec{\mathsf Z})=-q\neq0,
 $$
 
-so they are regular and radial, and they are non-scalar because their vector part is non-zero. They lie in $\Sigma_{11}$. Thus the fibre over the scalar $qe_t$ mixes the strata $\Sigma_{10}^{\mathrm s}$ and $\Sigma_{11}$.
+so they are regular and radial, and they are non-scalar because their vector part is non-zero. They lie in $\Sigma_{11}$. Thus the fibre over the scalar $qe_t$ mixes the strata $\Sigma_{10}\cap\{\vec Q=0\}$ and $\Sigma_{11}$.
 
 ## The Scalar Line Is Exceptional
 
@@ -111,7 +111,7 @@ First, the non-scalar reduction fails. In that reduction the vector equation is 
 
 Second, a non-zero scalar has a positive-dimensional fibre. The scalar roots are two points, but the pure roots form a four-real-parameter family. Every non-scalar fibre is finite.
 
-Third, the fibre leaves the stratum of the radicand. The radicand $qe_t$ lies in $\Sigma_{10}^{\mathrm s}$, but the pure roots lie in $\Sigma_{11}$, and the scalar roots stay in $\Sigma_{10}^{\mathrm s}$. This is the only locus in the classification where a root does not remain in the stratum of its square.
+Third, the fibre leaves the stratum of the radicand. The radicand $qe_t$ lies in $\Sigma_{10}\cap\{\vec Q=0\}$, but the pure roots lie in $\Sigma_{11}$, and the scalar roots stay in $\Sigma_{10}\cap\{\vec Q=0\}$. This is the only locus in the classification where a root does not remain in the stratum of its square.
 
 The special values are treated separately: $q=+1$ in *The Square Roots of One in the Biquaternion Algebra*, $q=-1$ in *The Square Roots of Minus One in the Biquaternion Algebra*, and $q=0$ in *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*. At $q=0$ the scalar roots collapse to $0$, and the pure equation becomes the null-cone equation $(\vec{\mathsf Z},\vec{\mathsf Z})=0$.
 
@@ -155,7 +155,7 @@ $$
 S^{-1}(qe_t)=\{\pm\sqrt q\,e_t\}\ \cup\ \{\vec{\mathsf Z}:(\vec{\mathsf Z},\vec{\mathsf Z})=-q\}.
 $$
 
-- The scalar roots are two points in $\Sigma_{10}^{\mathrm s}$.
+- The scalar roots are two points in $\Sigma_{10}\cap\{\vec Q=0\}$.
 - The pure roots form a four-real-parameter family in $\Sigma_{11}$; the family is non-empty for every $q\neq0$.
 - The scalar line is the only locus where the roots of an element do not stay in its stratum, and the only locus where a fibre is positive-dimensional.
 - At $q=0$ the description degenerates to the origin and the pure null cone, which together are the whole square-zero cone $\Sigma_{00}$.
@@ -169,7 +169,7 @@ $$
 | $\pm\sqrt q\,e_t$ | The two scalar square roots |
 | $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ | A pure square root, with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$ |
 | $(\vec{\mathsf Z},\vec{\mathsf Z})=\mathsf Z_x^2+\mathsf Z_y^2+\mathsf Z_z^2$ | The complex square of the vector part |
-| $\Sigma_{10}^{\mathrm s}$ | The scalar part of the regular non-radial stratum |
+| $\Sigma_{10}\cap\{\vec Q=0\}$ | The scalar part of the regular non-radial stratum |
 | $\Sigma_{11}$ | The regular radial stratum |
 
 ## Further Reading

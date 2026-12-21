@@ -8,9 +8,9 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2 .
 $$
 
-The scalar $B$ is a square root of this quantity; its sign is immaterial, and its vanishing is the invariant. The discriminant decides whether the two eigenvalues of the element can be separated: the characteristic polynomial is $X^2-2Q_tX+Q_t^2+B^2$, of discriminant $-4B^2$, and the eigenvalues are $Q_t\pm iB$. Thus $B=0$ is exactly the case of a repeated eigenvalue.
+The scalar $B$ is a square root of this quantity; its sign is immaterial, and its vanishing is the invariant. It depends only on the vector part: $B=0$ exactly when $\vec Q^2=0$.
 
-This article introduces $B$, its coordinate and vector forms, its zero set and a parametrisation of that set, its restriction to the remarkable subspaces, and its reading in the Pauli representations. The two spectral classes cut by $B$ are the subject of the companion articles *Radial Elements in the Biquaternion Algebra* ($B\neq0$) and *Non-Radial Elements in the Biquaternion Algebra* ($B=0$). The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+This article introduces $B$, its coordinate and vector forms, its zero set and a parametrisation of that set, its restriction to the remarkable subspaces, and its reading in the Pauli representations. The two classes cut by $B$ are the subject of the companion articles *Radial Elements in the Biquaternion Algebra* ($B\neq0$) and *Non-Radial Elements in the Biquaternion Algebra* ($B=0$). The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 
@@ -100,13 +100,13 @@ $$
 
 So $B^2$ is the diagonal of $\mathcal B$ on the vector part, and the complex scalar $B(\tilde Q)$ is a square root of that value, defined only up to sign. The form $\mathcal B$ is complex-bilinear and is not the Hermitian form $H(Q,R)=\sum_j Q_j\overline{R_j}$, which is positive definite: for $Q=(1,i,0)$ one has $\mathcal B(Q,Q)=0$ and $H(Q,Q)=2$. The letter $B$ names the biquaternion scalar here and the bilinear form in the $\mathbb{C}^{3}$ category; the bridge article *The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$* keeps them apart as $B$ and $\mathcal B$.
 
-The zero set of $B^2$ on $\mathbb{B}_V$ is carried by $\iota$ to the isotropic cone
+The zero set of $B^2$ on $\mathbb{B}_V$ is carried by $\iota$ to the null cone
 
 $$
 \mathcal C=\{Q\in\mathbb{C}^{3}:\mathcal B(Q,Q)=0\}=\{Q_1^2+Q_2^2+Q_3^2=0\}
 $$
 
-of *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$*: an irreducible affine quadric cone of complex dimension $2$ and real dimension $4$, singular only at the origin, with projectivisation the smooth conic in $\mathbb{CP}^{2}$ isomorphic to $\mathbb{CP}^{1}$. Since $B^2$ does not depend on $Q_t$, the discriminant cone of the algebra is $\mathcal S=\mathbb{C}e_t\oplus\iota^{-1}(\mathcal C)$. Thus a biquaternion is Radial exactly when the image of its vector part lies off the isotropic cone of $\mathcal B$ in $\mathbb{C}^{3}$, and Non-Radial exactly when it lies on it; every scalar element is Non-Radial.
+of *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$*: an irreducible affine quadric cone of complex dimension $2$ and real dimension $4$, singular only at the origin, with projectivisation the smooth conic in $\mathbb{CP}^{2}$ isomorphic to $\mathbb{CP}^{1}$. Since $B^2$ does not depend on $Q_t$, the discriminant cone of the algebra is $\mathcal S=\mathbb{C}e_t\oplus\iota^{-1}(\mathcal C)$. Thus a biquaternion is Radial exactly when the image of its vector part lies off the null cone of $\mathcal B$ in $\mathbb{C}^{3}$, and Non-Radial exactly when it lies on it; every scalar element is Non-Radial.
 
 Writing $\vec Q=\vec q+i\vec q'$ with $\vec q,\vec q'\in\mathbb{R}^{3}$ gives
 
@@ -115,52 +115,6 @@ B^2=\lVert\vec q\rVert^2-\lVert\vec q'\rVert^2+2i\,\vec q\cdot\vec q',
 $$
 
 so the vector part lies on the cone exactly when $\vec q$ and $\vec q'$ have equal Euclidean length and are orthogonal. On the Hermitian subspace $\vec Q=i\vec q'$ this gives $B^2=-\lVert\vec q'\rVert^2$, and on the anti-Hermitian subspace $\vec Q=\vec q$ it gives $B^2=\lVert\vec q\rVert^2$, the restrictions computed below. Finally, $\mathcal B$ is anti-invariant under the complex structure $J$ of $\mathbb{C}^{3}$, $\mathcal B(iQ,iR)=-\mathcal B(Q,R)$; the sign reversal between the two real slices is this identity read on the diagonal.
-
-## The Spectrum and the Discriminant
-
-**Proposition (characteristic polynomial).** For every scalar $X$,
-
-$$
-(Xe_t-\tilde Q)(Xe_t-\tilde Q^{\natural})=\bigl((X-Q_t)^2+B^2\bigr)e_t .
-$$
-
-Hence the characteristic polynomial of $\tilde Q$ is
-
-$$
-p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2,
-$$
-
-with discriminant
-
-$$
-\operatorname{disc}p_{\tilde Q}=4Q_t^2-4(Q_t^2+B^2)=-4B^2 .
-$$
-
-Its roots are
-
-$$
-\lambda_\pm=Q_t\pm iB .
-$$
-
-*Proof.* Since $Xe_t$ is central,
-
-$$
-(Xe_t-\tilde Q)(Xe_t-\tilde Q^{\natural})
-=X^2e_t-X(\tilde Q+\tilde Q^{\natural})+\tilde Q\tilde Q^{\natural}
-=X^2e_t-2XQ_te_t+(Q_t^2-\vec Q^2)
-$$
-
-and $\tilde Q\tilde Q^{\natural}=Q_t^2+B^2$ by the vector form. Completing the square gives the displayed polynomial, and the quadratic formula gives the roots. ∎
-
-**Corollary (the meaning of $B$).** For every $\tilde Q\in\mathbb{B}$ the following are equivalent:
-
-1. $B=0$;
-2. $B^2=0$;
-3. $\vec Q^2=0$;
-4. the characteristic polynomial has one root, $Q_t$, of multiplicity two;
-5. the two eigenvalues $Q_t\pm iB$ coincide.
-
-The difference of the two eigenvalues is $2iB$, so $B$ measures the half-separation of the spectrum. In particular $B\neq0$ is exactly the case of two distinct eigenvalues.
 
 ## The Zero Set and Its Parametrisation
 
@@ -209,7 +163,7 @@ where the vector part vanishes exactly when $a=0$ or $s=t=0$.
 
 ## $B$ on the Six Remarkable Subspaces
 
-The six remarkable subspaces are read in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On each of the four real-dimensional subspaces the vector part is constrained to a real three-plane, so $B^2$ is a real quadratic form of definite sign; on the two complex three-dimensional subspaces the vector part is a general point of $\mathbb{C}^{3}$, so $B^2$ has a nontrivial isotropic cone.
+The six remarkable subspaces are read in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On each of the four real-dimensional subspaces the vector part is constrained to a real three-plane, so $B^2$ is a real quadratic form of definite sign; on the two complex three-dimensional subspaces the vector part is a general point of $\mathbb{C}^{3}$, so $B^2$ has a nontrivial null cone.
 
 ### The Hermitian Subspace
 
@@ -232,7 +186,7 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Psi})
 \iff \tilde Q\in\mathbb{R}e_t .
 $$
 
-On $\mathbb{B}_{\Psi}$ the discriminant is $B=\pm i\lVert\vec q'\rVert$, purely imaginary for nonzero $\vec q'$, and the two branches differ in sign. The real scalar line $\mathbb{R}e_t$ is the intersection $\mathbb{B}_{\Psi}\cap\mathcal{S}$; every non-scalar Hermitian element has $B^2<0$ and is therefore Radial. The characteristic polynomial is $X^2-2q_tX+q_t^2-\lVert\vec q'\rVert^2$, with real roots $q_t\pm\lVert\vec q'\rVert$ for $\vec q'\neq0$.
+On $\mathbb{B}_{\Psi}$ the discriminant is $B=\pm i\lVert\vec q'\rVert$, purely imaginary for nonzero $\vec q'$, and the two branches differ in sign. The real scalar line $\mathbb{R}e_t$ is the intersection $\mathbb{B}_{\Psi}\cap\mathcal{S}$; every non-scalar Hermitian element has $B^2<0$ and is therefore Radial.
 
 ### The Anti-Hermitian Subspace
 
@@ -255,7 +209,7 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Phi})
 \iff \tilde Q\in i\mathbb{R}e_t .
 $$
 
-On $\mathbb{B}_{\Phi}$ the discriminant is $B=\pm\lVert\vec q\rVert$, real for nonzero $\vec q$. The imaginary scalar line $i\mathbb{R}e_t$ is the intersection $\mathbb{B}_{\Phi}\cap\mathcal{S}$; every non-scalar anti-Hermitian element has $B^2>0$ and is therefore Radial. The characteristic polynomial is $X^2-2iq_t'X-q_t'^2+\lVert\vec q\rVert^2$, with purely imaginary roots $i(q_t'\pm\lVert\vec q\rVert)$ for $\vec q\neq0$. Thus the two real forms of Hermitian conjugation meet the discriminant cone only in their scalar lines, with opposite signs of $B^2$ on their non-scalar parts.
+On $\mathbb{B}_{\Phi}$ the discriminant is $B=\pm\lVert\vec q\rVert$, real for nonzero $\vec q$. The imaginary scalar line $i\mathbb{R}e_t$ is the intersection $\mathbb{B}_{\Phi}\cap\mathcal{S}$; every non-scalar anti-Hermitian element has $B^2>0$ and is therefore Radial. Thus the two real forms of Hermitian conjugation meet the discriminant cone only in their scalar lines, with opposite signs of $B^2$ on their non-scalar parts.
 
 ### The Centre Subspace
 
@@ -271,7 +225,7 @@ $$
 B^2(\tilde Q)=0,\qquad B(\tilde Q)=0\qquad\text{for every }\tilde Q\in\mathbb{B}_C .
 $$
 
-The whole centre lies in the discriminant cone $\mathcal{S}$, and it is the union of all complex scalar lines $\mathbb{C}e_t$. Every scalar element is Non-Radial in the sense of $B=0$; it is nevertheless semisimple, with characteristic and minimal polynomial $X-Q_t$ and single eigenvalue $Q_t$. The scalar lines cut out on the two real forms are the two real lines $\mathbb{R}e_t\subset\mathbb{B}_{\Psi}$ and $i\mathbb{R}e_t\subset\mathbb{B}_{\Phi}$.
+The whole centre lies in the discriminant cone $\mathcal{S}$, and it is the union of all complex scalar lines $\mathbb{C}e_t$. Every scalar element is Non-Radial in the sense of $B=0$. The scalar lines cut out on the two real forms are the two real lines $\mathbb{R}e_t\subset\mathbb{B}_{\Psi}$ and $i\mathbb{R}e_t\subset\mathbb{B}_{\Phi}$.
 
 ### The Vector Subspace
 
@@ -287,13 +241,13 @@ $$
 B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2=\mathcal{B}(\iota(\vec Q),\iota(\vec Q)),
 $$
 
-where $\iota(\vec Q)=(Q_x,Q_y,Q_z)\in\mathbb{C}^{3}$ and $\mathcal{B}$ is the standard symmetric bilinear form on $\mathbb{C}^{3}$; this is the reading developed in *The Reading in $\mathbb{C}^{3}$* above and in *The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$*. The discriminant square is therefore the quadratic form of $\mathcal{B}$ on $\mathbb{C}^{3}$, homogeneous of degree two in the coordinates; $B=\pm\sqrt{Q_x^2+Q_y^2+Q_z^2}$ with the branch changing sign under $\vec Q\mapsto-\vec Q$. Its zero set on $\mathbb{B}_V$ is the isotropic cone
+where $\iota(\vec Q)=(Q_x,Q_y,Q_z)\in\mathbb{C}^{3}$ and $\mathcal{B}$ is the standard symmetric bilinear form on $\mathbb{C}^{3}$; this is the reading developed in *The Reading in $\mathbb{C}^{3}$* above and in *The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$*. The discriminant square is therefore the quadratic form of $\mathcal{B}$ on $\mathbb{C}^{3}$, homogeneous of degree two in the coordinates; $B=\pm\sqrt{Q_x^2+Q_y^2+Q_z^2}$ with the branch changing sign under $\vec Q\mapsto-\vec Q$. Its zero set on $\mathbb{B}_V$ is the null cone
 
 $$
 \mathcal{S}\cap\mathbb{B}_V=\{\vec Q:Q_x^2+Q_y^2+Q_z^2=0\}=\iota^{-1}(\mathcal{C}),
 $$
 
-the union of the origin and the nonzero isotropic vectors; it has complex dimension two and projectivises to the smooth conic $\mathbb{CP}^{1}$ in $\mathbb{CP}^{2}$. Off the cone the spectrum is the pair $\pm iB$ of nonzero opposite eigenvalues; on the cone the characteristic polynomial is $X^2$, and every nonzero vector of the cone is square-zero, $\vec Q^2=-B^2e_t=0$. Thus $B$ is the obstruction to the pure vector being nilpotent.
+the union of the origin and the nonzero vectors with $\vec Q^2=0$; it has complex dimension two and projectivises to the smooth conic $\mathbb{CP}^{1}$ in $\mathbb{CP}^{2}$. Off the cone $B\neq0$ and $\vec Q^2=-B^2e_t\neq0$; on the cone $\vec Q^2=0$, so every nonzero vector of the cone is square-zero. Thus $B$ is the obstruction to a pure vector being square-zero.
 
 ### The Quaternion Subspace
 
@@ -316,7 +270,7 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_H)
 \iff \tilde Q\in\mathbb{R}e_t .
 $$
 
-Thus the discriminant cone meets $\mathbb{B}_H$ in the real scalar line; every non-scalar quaternion is Radial, with $B^2>0$ and characteristic polynomial $X^2-2q_tX+q_t^2+\lVert\vec q\rVert^2$, whose roots $q_t\pm i\lVert\vec q\rVert$ form a complex-conjugate pair. The positive definiteness over $\mathbb{R}$ is the reason the isotropic cone of $\mathbb{C}^{3}$ has no nonzero real point: $\mathcal{S}\cap\mathbb{B}_H=\mathbb{R}e_t$.
+Thus the discriminant cone meets $\mathbb{B}_H$ in the real scalar line; every non-scalar quaternion is Radial, with $B^2>0$. The positive definiteness over $\mathbb{R}$ is the reason the null cone of $\mathbb{C}^{3}$ has no nonzero real point: $\mathcal{S}\cap\mathbb{B}_H=\mathbb{R}e_t$.
 
 ### The Anti-Quaternion Subspace
 
@@ -339,17 +293,23 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{iH})
 \iff \tilde Q\in i\mathbb{R}e_t .
 $$
 
-Thus the discriminant cone meets $\mathbb{B}_{iH}$ in the imaginary scalar line; every non-scalar anti-quaternion is Radial, with $B^2<0$ and characteristic polynomial
-
-$$
-X^2-2iq_t'X-q_t'^2-\lVert\vec q'\rVert^2,
-$$
-
-whose roots $iq_t'\pm iB$ are the two distinct values $iq_t'\pm\lVert\vec q'\rVert$ (with the sign of the branch interchanging them). Together with the quaternion subspace, this gives the two opposite signs of $B^2$ on the two real three-dimensional vector parts.
+Thus the discriminant cone meets $\mathbb{B}_{iH}$ in the imaginary scalar line; every non-scalar anti-quaternion is Radial, with $B^2<0$. Together with the quaternion subspace, this gives the two opposite signs of $B^2$ on the two real three-dimensional vector parts.
 
 ## Matrix Readings
 
-Let $\mathsf M_2(\tilde Q)$ be the Pauli $2\times2$ image of the algebra. The two eigenvalues of the matrix are the roots of the characteristic polynomial, hence $Q_t\pm iB$. In the $4\times4$ Pauli representation the left and right matrices are $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$; each of the two eigenvalues $Q_t\pm iB$ occurs with multiplicity two. The vanishing of $B$ is therefore read in every faithful matrix representation as the coincidence of the two eigenvalues, and its non-vanishing as their separation. The discriminant is a coordinate invariant: it is the same in the axis-free, the compressed Pauli $2\times2$ and the Pauli $4\times4$ representations.
+Let $A=\mathsf M_2(\tilde Q)$ be the Pauli $2\times2$ image of the algebra and put
+
+$$
+M=A-\tfrac12(\operatorname{tr}A)\,\mathrm I_2 .
+$$
+
+Since $\operatorname{tr}A=2Q_t$, the matrix $M$ is the image of the vector part $\vec Q$. The identity $\vec Q^2=-B^2e_t$ therefore reads
+
+$$
+M^2=-B^2\,\mathrm I_2 .
+$$
+
+Thus $B^2=0$ exactly when $M$ is a square-zero matrix, and $B\neq0$ exactly when $M^2$ is a non-zero scalar multiple of the identity. In the $4\times4$ Pauli representation the left and right matrices are $L(\tilde Q)=\mathrm I_2\otimes A$ and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$; the same construction with the trace over four dimensions gives the matrices of $\vec Q$ and the same identity $M^2=-B^2\,\mathrm I_4$. The scalar $B^2$ is the same in the axis-free, the compressed Pauli $2\times2$ and the Pauli $4\times4$ representations.
 
 ## Summary
 
@@ -359,7 +319,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-equivalently $\vec Q^2=-B^2e_t$. It depends only on the vector part, is homogeneous of degree two, and vanishes exactly when the vector part is isotropic. The characteristic polynomial is $X^2-2Q_tX+Q_t^2+B^2$, with discriminant $-4B^2$ and eigenvalues $Q_t\pm iB$; thus $B$ is the half-separation of the spectrum and $B=0$ is the repeated-eigenvalue case. On the centre $B=0$ identically; on the vector subspace its zero set is the isotropic cone; on the Hermitian and quaternion subspaces it is the real scalar line, and on the anti-Hermitian and anti-quaternion subspaces the imaginary scalar line.
+equivalently $\vec Q^2=-B^2e_t$. It depends only on the vector part, is homogeneous of degree two, and vanishes exactly when the vector part has square zero. On the centre $B=0$ identically; on the vector subspace its zero set is the null cone; on the Hermitian and quaternion subspaces it is the real scalar line, and on the anti-Hermitian and anti-quaternion subspaces the imaginary scalar line.
 
 ## Summary of Notation
 
@@ -371,15 +331,13 @@ equivalently $\vec Q^2=-B^2e_t$. It depends only on the vector part, is homogene
 | $B$ | a complex square root of $B^2$ |
 | $\vec Q^2=-B^2e_t$ | the vector form of the discriminant |
 | $\mathcal{S}=\{B=0\}$ | the discriminant cone |
-| $Q_t\pm iB$ | the two eigenvalues |
-| $p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2$ | the characteristic polynomial |
-| $\operatorname{disc}p_{\tilde Q}=-4B^2$ | the spectral discriminant |
 
 ## Further Reading
 
 - [The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$](the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html), for the dictionary with the bilinear form on $\mathbb{C}^{3}$.
 - [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$](the-isotropic-cone-of-the-bilinear-form-on-c3.html), for the cone of $B^2$ on the vector part.
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html), for the form $\mathcal B$.
+- [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the spectrum and the characteristic quadratic, in the spectral category.
 - [Radial Elements in the Biquaternion Algebra](radial-elements-in-the-biquaternion-algebra.html), for the case $B\neq0$.
 - [Non-Radial Elements in the Biquaternion Algebra](non-radial-elements-in-the-biquaternion-algebra.html), for the case $B=0$.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the two real forms on which $B$ is purely imaginary and real.
