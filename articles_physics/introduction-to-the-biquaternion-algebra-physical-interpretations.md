@@ -206,7 +206,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 #### Remarkable Subspaces and the Forms
 
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html)
-- [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html)
+- [The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces.html)
 
 #### The Four Strata of Regularity and Radiality
 - [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html)

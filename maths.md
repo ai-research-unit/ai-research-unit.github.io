@@ -7664,19 +7664,10 @@
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
 <a href="articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>
-<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula and image, the central, vanishing and fixed-square equations, the root quadratic $4x^2-4Q_tx-B^2=0$, the non-scalar fibre table, the scalar-line exception, and the exchange of constant term and discriminant between the characteristic and root quadratics. -->
-
-<a href="articles_maths/the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>
-<!-- The fibres over the four non-scalar strata: four roots on $\Sigma_{11}$, two on $\Sigma_{10}\cap\{\vec Q\neq0\}$, two on $\Sigma_{01}$, and the empty fibre on $\Sigma_{00}\setminus\{0\}$, with stratum preservation. -->
+<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula and image, the central, vanishing and fixed-square equations, the root quadratic $4x^2-4Q_tx-B^2=0$, the non-scalar fibre table and the four detailed fibres with examples, the scalar-line exception, and the exchange of constant term and discriminant between the characteristic and root quadratics. -->
 
 <a href="articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
-<!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the case $q=-1$ with its three root families and bijection with the roots of $+1$. -->
-
-<a href="articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
-<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the relation to the idempotents. -->
-
-<a href="articles_maths/the-square-roots-of-zero-in-the-biquaternion-algebra.html">The Square Roots of Zero in the Biquaternion Algebra</a>
-<!-- The fibre over $0$: the whole square-zero cone $\Sigma_{00}$, the root-of-zero reduction, and the non-zero nilpotents. -->
+<!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the three special values $q=+1$, $q=-1$ and $q=0$ with their root families, the matrix reading and the bijection with the roots of $+1$. -->
 
 #### The Peirce Decompositions of the Biquaternion Algebra
 
@@ -9461,19 +9452,10 @@
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
 <a href="articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>
-<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula and image, the central, vanishing and fixed-square equations, the root quadratic $4x^2-4Q_tx-B^2=0$, the non-scalar fibre table, the scalar-line exception, and the exchange of constant term and discriminant between the characteristic and root quadratics. -->
-
-<a href="articles_maths/the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>
-<!-- The fibres over the four non-scalar strata: four roots on $\Sigma_{11}$, two on $\Sigma_{10}\cap\{\vec Q\neq0\}$, two on $\Sigma_{01}$, and the empty fibre on $\Sigma_{00}\setminus\{0\}$, with stratum preservation. -->
+<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula and image, the central, vanishing and fixed-square equations, the root quadratic $4x^2-4Q_tx-B^2=0$, the non-scalar fibre table and the four detailed fibres with examples, the scalar-line exception, and the exchange of constant term and discriminant between the characteristic and root quadratics. -->
 
 <a href="articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
-<!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the case $q=-1$ with its three root families and bijection with the roots of $+1$. -->
-
-<a href="articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
-<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the relation to the idempotents. -->
-
-<a href="articles_maths/the-square-roots-of-zero-in-the-biquaternion-algebra.html">The Square Roots of Zero in the Biquaternion Algebra</a>
-<!-- The fibre over $0$: the whole square-zero cone $\Sigma_{00}$, the root-of-zero reduction, and the non-zero nilpotents. -->
+<!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the three special values $q=+1$, $q=-1$ and $q=0$ with their root families, the matrix reading and the bijection with the roots of $+1$. -->
 
 #### The Peirce Decompositions of the Biquaternion Algebra
 
@@ -9490,13 +9472,10 @@
 <!-- the basis of one Peirce decomposition among the several a family can give; the four units with the matrix-unit products and the forced diagonal; existence by the nilpotent route, the idempotent as a product of two nilpotents; the frame group $G=(\mathbb{C}^{\times})^2/\mathbb{C}^{\times}$ and the torsor of bases, free and transitive; the stabiliser trivial in $G$ and the centre in the group of invertibles; coordinates, product and determinant; the Hermitian frame group as $U(1)$; the dimensions $6=4+2$ -->
 
 <a href="articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</a>
-<!-- A root of $+1$ in $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries the pair of idempotents $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$, the pair map is a bijection from the roots onto the ordered complete orthogonal pairs, and the pair cuts the algebra into the four Peirce lines $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$. The lines are *Peirce Decompositions of the Biquaternion Algebra*. This article asks the next question: does the family carried by a root admit a Peirce basis, and which elements does the basis have? -->
+<!-- A root of $+1$ in $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries the pair of idempotents $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde{Ζ})$, the pair map is a bijection from the roots onto the ordered complete orthogonal pairs, and the pair cuts the algebra into the four Peirce lines $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$. The lines are *Peirce Decompositions of the Biquaternion Algebra*. This article asks the next question: does the family carried by a root admit a Peirce basis, and which elements does the basis have? It includes the worked examples for eleven roots and the numerical protocol. -->
 
 <a href="articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html">The Peirce Basis as a Morita Context of the Biquaternion Algebra</a>
 <!-- The Peirce basis is built from a reduced-biquaternion diagonal and two duo-complex Peirce carriers, but the gluing is a Morita-context pairing, not a tensor product or a direct product of algebras. The diagonal is $D_{\mathrm{diag}}=\mathbb{C}e_+\oplus\mathbb{C}e_-\cong\mathbb{B}_{\mathrm{red}}$; the two carriers $\mathbb{B}e_+=\mathbb{C}e_+\oplus\mathbb{C}n_-$ and $\mathbb{B}e_-=\mathbb{C}e_-\oplus\mathbb{C}n_+$ are duo-complex algebras $\mathcal{D}$; the pairings $\tau(n_+\otimes n_-)=n_+n_-=e_+$ and $\sigma(n_-\otimes n_+)=n_-n_+=e_-$ make $(A_+,A_-,M,N,\tau,\sigma)$ an equivalence Morita context; and $\mathbb{B}$ is its generalized matrix algebra. The tensor product $\mathbb{B}_{\mathrm{red}}\otimes_{\mathbb{C}}\mathcal{D}\cong\mathcal{D}\times\mathcal{D}$ has vanishing mixed products and no left identity, and the direct product is not unital or not simple. The frame group $\mathbb{C}^{\times}$ is read as the group of context automorphisms fixing the diagonal pointwise. -->
-
-<a href="articles_maths/worked-examples-of-the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra</a>
-<!-- The purpose. This article computes the Peirce basis of eleven roots of $+1$ and checks the result. Six roots are purely imaginary and five are non-Hermitian, and for each the two mixed units are written in full and the twenty-two conditions of §*The Checks* are evaluated. The two closed forms are *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*, §*The Basis at a Purely Imaginary Root* and §*The Basis at a Non-Hermitian Root*. This article is the computation that accompanies them. -->
 
 <a href="articles_maths/the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a>
 <!-- The worked example at the direction $\vec e_z$: the root $i\vec e_z$, the two idempotents, the standard pair of nilpotents, the four one-dimensional Peirce corners, the two minimal left ideals $S_\pm$, and the identification of the Peirce basis with the matrix-unit basis $(E_{11},E_{21},E_{12},E_{22})$. The regular matrices in this basis are $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, the same four matrices as in *$M_4(\mathbb{C})$ Pauli Representation*; the change to the coefficient basis is the matrix $C_{\mathrm{mu}}$ and its inverse, and a worked element is carried through both. -->
@@ -9565,6 +9544,9 @@
 <a href="articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html">The Complete Polar Decomposition of a Non-Regular Biquaternion</a>
 <!-- the polar decomposition on the null cone $N(\tilde Q)=0$, where the modulus vanishes and the modulus–unit form and the four-factor word do not exist: the surviving two-factor decomposition $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H$ Hermitian positive semidefinite of rank at most one and $\tilde Q_0$ a partial isometry; the closed formulas $\tilde Q_H=a e_t+i\vec W/(2a)$, $\tilde Q_H^{+}=\tilde Q_H/(4a^{2})$ and $\tilde Q_0=\tilde Q_H\tilde Q/(4a^{2})$ with $a=\sqrt{\langle\tilde Q\rangle_{*}/2}$ and $\lvert\vec W\rvert=2a^{2}$; the two strata $\Sigma_{01}$ and $\Sigma_{00}$, the latter split into the origin and the nilpotents; and the four worked examples. -->
 
+<a href="articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces.html">The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces</a>
+<!-- The complete polar decomposition read against the six remarkable subspaces: the four exponents in the coordinate blocks, their incidence with the subspaces, the polar data each subspace carries, the action on the two halves, the conjugations, the preservation criterion and the worked examples. -->
+
 #### Algebra with the K Norm
 
 <a href="articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html">Kr-Regularity and Degeneracy in the Biquaternion Algebra</a>
@@ -9576,10 +9558,6 @@
 <a href="articles_maths/the-kr-degenerate-stratum.html">The Kr-degenerate stratum</a>
 <!-- This is the zero half of the Krein partition of the biquaternion algebra: the set on which the Krein norm vanishes, the null set It is a real cone of real codimension one, smooth off its apex, and its partner is *The Kr-regular stratum*. The two articles carry the partition of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*; the spectral condition is not used as a subdivision, and §*Why There Is No Spectral Split* of that article gives the four reasons. -->
 
-#### Remarkable Subspaces and the Forms
-
-<a href="articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html">The Complete Polar Decomposition and Remarkable Subspaces</a>
-<!-- The subject. This article reads the complete polar decomposition against the six remarkable subspaces of the algebra. The four-factor word is the complete polar decomposition of *The Complete Polar Decomposition of a Regular Biquaternion*, the refinement of the two-factor pair of *The Polar Decomposition of a Biquaternion*, and it reads -->
 
 #### The Modules in the Biquaternion Algebra
 

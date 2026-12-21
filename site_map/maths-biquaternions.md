@@ -111,13 +111,7 @@
 
 <a href="../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>
-
 <a href="../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-square-roots-of-zero-in-the-biquaternion-algebra.html">The Square Roots of Zero in the Biquaternion Algebra</a>
 
 #### The Peirce Decompositions of the Biquaternion Algebra
 
@@ -132,8 +126,6 @@
 <a href="../articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html">The Peirce Basis as a Morita Context of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/worked-examples-of-the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a>
 
@@ -181,6 +173,8 @@
 
 <a href="../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html">The Complete Polar Decomposition of a Non-Regular Biquaternion</a>
 
+<a href="../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces.html">The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces</a>
+
 #### Algebra with the K Norm
 
 <a href="../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html">Kr-Regularity and Degeneracy in the Biquaternion Algebra</a>
@@ -188,10 +182,6 @@
 <a href="../articles_maths/the-kr-regular-stratum.html">The Kr-regular stratum</a>
 
 <a href="../articles_maths/the-kr-degenerate-stratum.html">The Kr-degenerate stratum</a>
-
-#### Remarkable Subspaces and the Forms
-
-<a href="../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html">The Complete Polar Decomposition and Remarkable Subspaces</a>
 
 #### The Modules in the Biquaternion Algebra
 

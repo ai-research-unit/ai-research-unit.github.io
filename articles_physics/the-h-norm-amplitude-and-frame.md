@@ -41,7 +41,7 @@ A second objection is that a decomposition that forgets the phase and the rotati
 | the two spectral values of a Hermitian element and the criterion of positivity | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the four forms and the four algebraic norms, the Gram matrices and the definiteness of each | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](../articles_maths/the-table-of-the-four-algebraic-norms.html) |
 | the topological norm as the square root of the Hermitian norm and its uniqueness | [The Euclidean Topology of the Biquaternion Algebra](../articles_maths/the-euclidean-topology-of-the-biquaternion-algebra.html) |
-| the restriction of the polar factors to the six remarkable subspaces | [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html) |
+| the restriction of the polar factors to the six remarkable subspaces | [The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces.html) |
 | the positive definite refinement and its four factors, on the complement of the cone | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
 | the closed forms on the two sectors of the cone, where the second factor is rank one | [The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html) |
 
