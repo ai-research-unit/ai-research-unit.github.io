@@ -94,32 +94,40 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the spectral criterion, eigenvalues and eigenvectors, the characteristic and minimal polynomials, the two cases, the non-radial cone, the isotropic flag, the similarity classification, the restrictions to the six subspaces</td>
+<td>the characteristic quadratic, its constant term and discriminant, the four strata and the quadratic of the square</td>
+<td><a href="../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the spectral criterion, the eigenvalues and eigenspaces, the characteristic and minimal polynomials, the four strata, the non-radial cone, the isotropic flag, the similarity classification, the restrictions on the remarkable subspaces</td>
 <td><a href="../articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum</a></td>
 </tr>
 <tr>
-<td>the centraliser, its three cases, the double centraliser, the uniqueness of the semisimple–nilpotent split</td>
+<td>the centraliser, its type on the four strata, the double centraliser, the uniqueness of the semisimple–nilpotent split</td>
 <td><a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser</a></td>
 </tr>
 <tr>
-<td>the Jordan–Chevalley decomposition, the four types, the diagonal form, the multiplicative form, the two bases, five worked examples</td>
+<td>the Jordan–Chevalley decomposition, the four types, the corner form, the multiplicative form, five worked examples</td>
 <td><a href="../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split</a></td>
 </tr>
 <tr>
-<td>the root, the spectral idempotents, the corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the value index</td>
+<td>the root, the spectral idempotents, the spectral corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the corner index</td>
 <td><a href="../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a></td>
 </tr>
 <tr>
-<td>eight computed cases, the regimes, the eigenbasis table, the matrix table</td>
+<td>six computed cases on the two radial strata, the eigenbasis table, the matrix table</td>
 <td><a href="../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a></td>
 </tr>
 <tr>
-<td>the sector, its three strata, the obstruction, the adapted and canonical frames, the Jordan pair, the Jordan basis, the matrix model, inversion and the truncated exponential, the relation to the regular sector</td>
+<td>five computed cases on the two non-radial strata, the frames and the Jordan bases, the fixed matrices</td>
+<td><a href="../articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a></td>
+</tr>
+<tr>
+<td>the conditions inside the non-radial strata, the obstruction, the adapted and canonical frames, the two mixed generators, the Jordan basis, the matrix model, inversion and the truncated exponential, the relation to the Radial pair</td>
 <td><a href="../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a></td>
 </tr>
 </tbody>
 </table></div>
-<p>The rows are the entry's order. The criterion first, because it states the eigenvalue problem without a module; then the centraliser, which is what commutes with the element; then the split; then the two bases, one per branch; then the worked cases.</p>
+<p>The rows are the entry's order. The quadratic first, because it fixes the degeneration patterns; then the criterion, which states the eigenvalue problem without a module; then the centraliser, which is what commutes with the element; then the split; then the two bases, one per spectral group; then the worked cases.</p>
 <p>The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{00}$ nilpotent.</p>
 <h2 id="the-results-in-brief">The Results in Brief</h2>
 <h3 id="the-criterion">The Criterion</h3>
@@ -178,12 +186,12 @@ $$</p>
 (\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2i\vec e_z,\qquad (e_t+\vec e_x)(e_t-\vec e_x)=2e_t ,
 $$</p>
 <p>the first taking two cone elements off the cone and the second taking two regular elements onto it. The regular case is therefore not a subgroup, and the spectral condition is not preserved by multiplication in either direction.</p>
-<h3 id="the-four-minimal-polynomials">The Four Minimal Polynomials</h3>
+<h3 id="the-minimal-polynomial-on-the-four-strata">The Minimal Polynomial on the Four Strata</h3>
 <p>The characteristic polynomial has two coefficients; the minimal polynomial separates what it cannot.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>type</th>
+<th>strata</th>
 <th>condition</th>
 <th>$p_{\tilde Q}$</th>
 <th>$m_{\tilde Q}$</th>
@@ -191,32 +199,32 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>semisimple, non-scalar</td>
+<td>$\Sigma_{11},\Sigma_{01}$</td>
 <td>$B^2\neq0$</td>
 <td>$(X-Q_t)^2+B^2$</td>
 <td>$(X-Q_t)^2+B^2$</td>
 </tr>
 <tr>
-<td>scalar</td>
-<td>$B^2=0$, $\vec Q=0$</td>
+<td>$\Sigma_{10},\Sigma_{00}$</td>
+<td>$\vec Q=0$</td>
 <td>$(X-Q_t)^2$</td>
 <td>$X-Q_t$</td>
 </tr>
 <tr>
-<td>Jordan</td>
-<td>$B^2=0$, $\vec Q\neq0$, $Q_t\neq0$</td>
+<td>$\Sigma_{10}$</td>
+<td>$\vec Q\neq0$, $Q_t\neq0$</td>
 <td>$(X-Q_t)^2$</td>
 <td>$(X-Q_t)^2$</td>
 </tr>
 <tr>
-<td>nilpotent</td>
-<td>$B^2=0$, $\vec Q\neq0$, $Q_t=0$</td>
+<td>$\Sigma_{00}$</td>
+<td>$\vec Q\neq0$, $Q_t=0$</td>
 <td>$X^2$</td>
 <td>$X^2$</td>
 </tr>
 </tbody>
 </table></div>
-<p>Two rows share the characteristic polynomial and two share $X^2$ after translation. The scalar row and the Jordan row have the same $p$, and only the minimal polynomial separates them; the Jordan row and the nilpotent row have the same $m$ up to the scalar shift, and only the scalar part separates them. No single invariant does both jobs.</p>
+<p>The central row and the defective row with $Q_t\neq0$ have the same $p$, and only the minimal polynomial separates them; the defective row with $Q_t\neq0$ and the nilpotent row have the same $m$ up to the scalar shift, and only the scalar part separates them. No single invariant does both jobs.</p>
 <h3 id="the-operator-form">The Operator Form</h3>
 <p>The discriminant also reads on the operators, and there it decides between a complex structure and a nilpotent.</p>
 <p>$$
@@ -408,11 +416,11 @@ $$</p>
 <p>$$
 \tilde Q=\tilde Q_s+\vec Q_{\mathrm{nil}},\qquad \tilde Q_s\vec Q_{\mathrm{nil}}=\vec Q_{\mathrm{nil}}\tilde Q_s,\qquad \tilde Q_s,\vec Q_{\mathrm{nil}}\in\mathbb{C}[\tilde Q] .
 $$</p>
-<p>The four types are the four positions of the pair.</p>
+<p>The four strata are the four positions of the pair.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>type</th>
+<th>stratum</th>
 <th>$\tilde Q_s$</th>
 <th>$\vec Q_{\mathrm{nil}}$</th>
 <th>frame</th>
@@ -421,28 +429,28 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>semisimple</td>
+<td>Radial, $B^2\neq0$</td>
 <td>$\tilde Q$</td>
 <td>$0$</td>
 <td>spectral</td>
 <td>$(X-Q_t)^2+B^2$</td>
 </tr>
 <tr>
-<td>scalar</td>
+<td>central, $\vec Q=0$</td>
 <td>$\tilde Q$</td>
 <td>$0$</td>
 <td>$\{e_t\}$</td>
 <td>$X-Q_t$</td>
 </tr>
 <tr>
-<td>Jordan</td>
+<td>scaled unipotent, $\vec Q\neq0$, $Q_t\neq0$</td>
 <td>$Q_te_t$</td>
 <td>$\vec Q$</td>
 <td>defective</td>
 <td>$(X-Q_t)^2$</td>
 </tr>
 <tr>
-<td>nilpotent</td>
+<td>nilpotent, $\vec Q\neq0$, $Q_t=0$</td>
 <td>$0$</td>
 <td>$\tilde Q$</td>
 <td>defective</td>
@@ -469,13 +477,13 @@ $$</p>
 \mathcal S=\{B^2=0\}=\{\vec Q^2=0\}=\{\operatorname{disc}p_{\tilde Q}=0\} .
 $$</p>
 <p>Geometrically the vector part is isotropic; algebraically it is square-zero; spectrally the two eigenvalues have coalesced.</p>
-<p><strong>It is a cone, not a subspace, and its singular locus is the whole scalar line.</strong></p>
+<p><strong>It is a cone, not a subspace, and its singular locus is the whole central line.</strong></p>
 <p>$$
 \mathcal S=\mathbb{C}e_t\times\{\vec Q:\vec Q^2=0\},\qquad \dim_{\mathbb{C}}\mathcal S=3,\qquad \dim_{\mathbb{R}}\mathcal S=6 .
 $$</p>
-<p>It has three strata, disjoint and exhaustive.</p>
+<p>The conditions $\vec Q=0$, $\vec Q\neq0$ with $Q_t=0$, and $\vec Q\neq0$ with $Q_t\neq0$ are disjoint and exhaustive.</p>
 <p>$$
-\mathcal S_{\mathrm{s}}=\{\vec Q=0\},\qquad \mathcal S_{\mathrm{n}}=\{\vec Q\neq0,\,Q_t=0\},\qquad \mathcal S_{\mathrm{u}}=\{\vec Q\neq0,\,Q_t\neq0\} .
+\mathcal S\cap\{\vec Q=0\},\qquad \mathcal S\cap\{\vec Q\neq0,\,Q_t=0\},\qquad \mathcal S\cap\{\vec Q\neq0,\,Q_t\neq0\} .
 $$</p>
 <p>On the cone the quaternionic norm is the square of the scalar part, so the cone contains units.</p>
 <p>$$
@@ -503,7 +511,7 @@ $$</p>
 <p>$$
 \tilde Q_2=S\tilde Q_1S^{-1}\ (S\ \text{an invertible element})\quad\Longrightarrow\quad \sigma(\tilde Q_2)=\sigma(\tilde Q_1) ,
 $$</p>
-<p>and off the cone the class is determined by the unordered pair $\{\eta_{+},\eta_{-}\}$. On the cone the spectrum is the singleton $\{Q_t\}$ and carries no information beyond the scalar part: exactly two classes share it, the central class and the Jordan class.</p>
+<p>and off the cone the class is determined by the unordered pair $\{\eta_{+},\eta_{-}\}$. On the cone the spectrum is the singleton $\{Q_t\}$ and carries no information beyond the scalar part: exactly two classes share it, the central class and the non-semisimple class.</p>
 <h3 id="the-worked-cases">The Worked Cases</h3>
 <p>Eight elements, one per regime.</p>
 <div class="table-scroll"><table>
@@ -564,7 +572,7 @@ $$</p>
 <td>$0$</td>
 <td>$1$</td>
 <td>$1$</td>
-<td>Jordan</td>
+<td>Scaled unipotent</td>
 </tr>
 <tr>
 <td>7</td>
@@ -580,7 +588,7 @@ $$</p>
 <td>$0$</td>
 <td>$1+i$</td>
 <td>$1+i$</td>
-<td>Jordan</td>
+<td>Scaled unipotent</td>
 </tr>
 </tbody>
 </table></div>
@@ -589,10 +597,10 @@ $$</p>
 \tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t-i\vec e_x\bigr),\qquad \tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t+i\vec e_x\bigr),
 $$</p>
 <p>for all four, and only the diagonal values differ: $(\pm i,\pm i)$ in case 2, the pair $\frac{1\pm i}{\sqrt2}$ in case 3, the real pair $\sqrt2\mp1$ in case 4, and a complex pair in case 5.</p>
-<p>Cases 6 and 8 are the two halves of the Jordan type. Case 6 is unipotent with a real scalar part; case 8 is unipotent with a complex scalar part, and its vector part is null while its norm is not, so a null vector part does not give a degenerate norm.</p>
+<p>Cases 6 and 8 are the two scaled unipotent cases. Case 6 is unipotent with a real scalar part; case 8 is unipotent with a complex scalar part, and its vector part is null while its norm is not, so a null vector part does not give a degenerate norm.</p>
 <p>Case 4 is the warning about the root. Its $B$ is imaginary and its spectrum is real, so the root need not be real for the spectrum to be real.</p>
 <h2 id="the-interpretations">The Interpretations</h2>
-<h3 id="i5a-the-eigenvalue-is-a-complex-frequency-and-math218-is-the-half-gap">I.5.a — The Eigenvalue Is a Complex Frequency, and $B$ Is the Half-Gap</h3>
+<h3 id="i5a-the-eigenvalue-is-a-complex-frequency-and-math231-is-the-half-gap">I.5.a — The Eigenvalue Is a Complex Frequency, and $B$ Is the Half-Gap</h3>
 <p>Read: the spectrum is the pair $\eta_{\pm}=Q_t\pm iB$, so the two eigenvalues differ by $2iB$ and their product is the norm.</p>
 <p>The half-gap is $iB$, not $B$. The difference is $\eta_{+}-\eta_{-}=2iB$; the factor $i$ is the one in the characteristic polynomial and it is not decoration. Writing the eigenvalues as complex frequencies in the convention $e^{-i\eta t}$,</p>
 <p>$$
@@ -749,7 +757,7 @@ $$</p>
 <td>$\Sigma_{10}$</td>
 <td>$\neq0$</td>
 <td>$=0$</td>
-<td>the unit of the cone: scalar line and unipotents</td>
+<td>the unit of the cone: central elements and scaled unipotents</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
@@ -768,7 +776,7 @@ $$</p>
 <p>The physical reading is that reversibility and a mode basis are independent. The generic element has both; a massless element has a mode basis without being invertible; a unipotent element is invertible without a mode basis; a nilpotent has neither. The mass is a norm condition, the mode basis is a spectral condition, and no one of them implies the other.</p>
 <p>The boundary. The identification of $\Sigma_{01}$ with <em>massless</em> is a material-sector dictionary and not an algebraic theorem; the algebra states $Q_t^2+B^2=0$, and the physical word for that is supplied by the sector.</p>
 <h3 id="i5k-the-hermitian-sector-admits-only-diabolic-degeneracies">I.5.k — The Hermitian Sector Admits Only Diabolic Degeneracies</h3>
-<p>Read: on $\mathbb{B}_\Psi$ the restriction of $B^2$ is $-(a_x^2+a_y^2+a_z^2)$ with real $a_{\imath}$, so $B^2=0$ forces $\vec Q=0$. The Hermitian sector meets the cone only on the scalar line.</p>
+<p>Read: on $\mathbb{B}_\Psi$ the restriction of $B^2$ is $-(a_x^2+a_y^2+a_z^2)$ with real $a_{\imath}$, so $B^2=0$ forces $\vec Q=0$. The Hermitian sector meets the cone only on the central line.</p>
 <p>The two degeneracies are therefore different normal forms, and only one of them is available to a Hermitian element.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -853,7 +861,7 @@ $$</p>
 <li>Off the cone the spectrum determines the similarity class; on the cone it carries no information beyond the scalar part.</li>
 <li>The two eigenvalues are two modes of one element, with multiplicity two, not two particles.</li>
 <li>The spectrum is frame-blind; the frame is what it does not see, and the axis is the frame.</li>
-<li>The Hermitian sector meets the cone only on the scalar line, so it admits diabolic degeneracies and not exceptional ones.</li>
+<li>The Hermitian sector meets the cone only on the central line, so it admits diabolic degeneracies and not exceptional ones.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -901,8 +909,8 @@ $$</p>
 <td>the non-radial cone</td>
 </tr>
 <tr>
-<td>$\mathcal S_{\mathrm{s}},\mathcal S_{\mathrm{n}},\mathcal S_{\mathrm{u}}$</td>
-<td>the scalar, nilpotent and unipotent strata</td>
+<td>$\mathcal S\cap\{\vec Q=0\},\ \mathcal S\cap\{\vec Q\neq0,\,Q_t=0\},\ \mathcal S\cap\{\vec Q\neq0,\,Q_t\neq0\}$</td>
+<td>the conditions inside the Non-Radial strata</td>
 </tr>
 <tr>
 <td>$\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$</td>
@@ -927,9 +935,9 @@ $$</p>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
-<p>In the mathematics corpus. The six articles of the source table, and inside them <em>The Spectral Criterion</em>, which states the eigenvalue problem without a module, and <em>The Three Strata</em>, which is the normal-form table of the cone.</p>
+<p>In the mathematics corpus. The six articles of the source table, and inside them <em>The Spectral Criterion</em>, which states the eigenvalue problem without a module, and <em>The Conditions inside the Non-Radial Strata</em>, which is the normal-form table of the cone.</p>
 <p>In this category. <em>The Modules: What the Algebra Acts On</em> supplies the right ideals that are the eigenspaces and the two spinor spaces that are the columns. <em>The Four Forms and the Four Norms</em> supplies the norm whose vanishing is the cone $\Sigma_{01}$ and the positivity the cone lacks. <em>The H Norm</em> and <em>The N Norm</em> carry the two conditions that the sector table keeps apart.</p>
-<p>The sources of this entry. Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum is the diabolic–exceptional table and the square-root law. <a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a> is the Doppler pair and the warning that two eigenvalues are not two particles. <a href="relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html">Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders</a> is the independence of the cone from invertibility. <a href="biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html">Biorthogonal Quantum Mechanics and the Biquaternion Spectrum</a> treats the non-Hermitian projectors and the Petermann factor. The gap, the three rates and the degenerate strata are stated here.</p>
+<p>The sources of this entry. Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum is the diabolic–exceptional table and the square-root law. <a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a> is the Doppler pair and the warning that two eigenvalues are not two particles. <a href="relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html">Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders</a> is the independence of the cone from invertibility. <a href="biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html">Biorthogonal Quantum Mechanics and the Biquaternion Spectrum</a> treats the non-Hermitian projectors and the Petermann factor. The gap, the three rates and the non-radial conditions are stated here.</p>
       </div>
     </main>
   </div>

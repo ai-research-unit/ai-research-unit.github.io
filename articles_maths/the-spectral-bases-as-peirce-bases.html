@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spectral Bases as Peirce Bases — Biquaternion Universe</title>
+  <meta name="description" content="The question. The spectral theory of a biquaternion uses two bases. The eigenbasis of a Radial element is constructed in The Eigenbasis of a Radial…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spectral-bases-as-peirce-bases"><strong>The Spectral Bases as Peirce Bases</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The spectral theory of a biquaternion uses two bases. The eigenbasis of a Radial element is constructed in <em>The Eigenbasis of a Radial Biquaternion</em> on the pair $B^2\neq0$; the Jordan basis of a Non-Radial element is constructed in <em>The Jordan Basis of a Non-Radial Biquaternion</em> on $B^2=0$ with $\vec Q\neq0$. Each comes with a complete orthogonal pair of idempotents, four corner lines and two nilpotent generators. This article asks what the two constructions have in common.</p>
+<p><strong>The answer.</strong> Both are <strong>Peirce bases</strong>. A Peirce basis is defined for any nondegenerate complete orthogonal pair of idempotents of $\mathbb B$ (<em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>): the two idempotents together with two nonzero elements in the mixed corners, normalised so that their products are the idempotents. A complete orthogonal pair is the same datum as a root of $+1$: every pair is $((e_t+\tilde\zeta)/2,(e_t-\tilde\zeta)/2)$ for a unique $\tilde\zeta$ with $\tilde\zeta^2=e_t$, and a pair is nondegenerate exactly when $\tilde\zeta\neq\pm e_t$ (<em>The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</em>). The two spectral bases differ only in where the pair comes from.</p>
+<ul>
+<li><strong>Eigenbasis.</strong> The root $\vec{Ζ}=-i\vec Q/B$ of the element defines a pair in $\mathbb C[\tilde Q]$; the eigenbasis is the Peirce basis of that pair, normalised by the chart or by the frame choice.</li>
+<li><strong>Jordan basis.</strong> When $B^2=0$ and $\vec Q\neq0$ the centraliser is the dual numbers and has no non-trivial idempotent. A pair is chosen instead, adapted so that $\vec Q\in\mathbb B_{+-}$; the Jordan basis is the Peirce basis of that chosen pair, normalised by $\vec\Pi_{\mathrm{nil},+-}=\vec Q$ and selected by the canonical frame.</li>
+</ul>
+<p>On the central elements ($\vec Q=0$ in $\Sigma_{10}$, the origin in $\Sigma_{00}$) every basis is admissible and none is selected. In Peirce terms the pair attached to the scalar element is the trivial one $(e_t,0)$ or $(0,e_t)$, which is degenerate and admits no Peirce basis; this is the general failure at the two trivial roots $\pm e_t$.</p>
+<p><strong>Notation.</strong> The algebra is $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$, with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ and $\vec Q^2=-B^2e_t$, $B^2=Q_x^2+Q_y^2+Q_z^2$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, the Hermitian conjugation is $\tilde Q^*=\overline{Q_t}-\overline{\vec Q}$, and the product is the plain product with unit $e_t$. A complete orthogonal pair is written $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$, with corners $\mathbb B_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb B\tilde\Pi_{\mathrm{id},t}$.</p>
+<h2 id="the-peirce-basis-in-general">The Peirce Basis in General</h2>
+<p><strong>Definition.</strong> Let $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$ be a complete orthogonal pair: idempotents with</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t.
+$$</p>
+<p>When the pair is nondegenerate the four corners are complex lines, the diagonal ones spanned by the idempotents, and a <strong>Peirce basis</strong> is a pair of nonzero elements</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}\in\mathbb B_{+-},\qquad \vec\Pi_{\mathrm{nil},-+}\in\mathbb B_{-+},
+$$</p>
+<p>with</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}.
+$$</p>
+<p>The four basis vectors are $\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--}$; the mixed elements are square-zero, and the four multiply as the four matrix units.</p>
+<p><strong>Existence.</strong> Every nondegenerate complete orthogonal pair of $\mathbb B$ admits a Peirce basis. The diagonal elements are forced to be the idempotents, and for every nonzero $u\in\mathbb B_{+-}$ there is a unique $v\in\mathbb B_{-+}$ with $uv=\tilde\Pi_{\mathrm{id},++}$ and $vu=\tilde\Pi_{\mathrm{id},--}$. The Peirce bases of a fixed pair form a torsor under the reciprocal rescaling</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}\longmapsto\mu\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-+},\qquad
+\mu\in\mathbb C^\times.
+$$</p>
+<p>This is the frame group of the pair.</p>
+<p><strong>The pair is a root of one.</strong> Put $\tilde\zeta=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$. Then</p>
+<p>$$
+\tilde\zeta^2=e_t,\qquad
+\tilde\Pi_{\mathrm{id},++}=\frac{e_t+\tilde\zeta}{2},\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{e_t-\tilde\zeta}{2}.
+$$</p>
+<p>The map $\tilde\zeta\mapsto(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ is a bijection from the roots of $+1$ onto the ordered complete orthogonal pairs. The pair is nondegenerate exactly when $\tilde\zeta\neq\pm e_t$. At $\tilde\zeta=\pm e_t$ one idempotent is zero, two corners vanish, and no Peirce basis exists.</p>
+<h2 id="the-eigenbasis-as-a-peirce-basis">The Eigenbasis as a Peirce Basis</h2>
+<p>Let $\tilde Q$ be Radial, $B^2\neq0$. Its spectral root is</p>
+<p>$$
+\vec{Ζ}=-i\frac{\vec Q}{B},\qquad \vec{Ζ}^2=e_t,
+$$</p>
+<p>and the spectral pair is</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}=\frac{e_t+\vec{Ζ}}{2},\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{e_t-\vec{Ζ}}{2}.
+$$</p>
+<p><strong>The pair is nondegenerate.</strong> $B^2\neq0$ gives $\vec Q\neq0$; the root $\vec{Ζ}$ is pure with nonzero vector part, so $\vec{Ζ}\neq\pm e_t$. The four corners are the spectral corners of <em>The Eigenbasis of a Radial Biquaternion</em>.</p>
+<p><strong>The eigenbasis is a Peirce basis of this pair.</strong> Its two diagonal elements are the idempotents, and its two mixed elements satisfy the product normalisation of a Peirce basis. Conversely every Peirce basis of the pair is an eigenbasis of $L_{\tilde Q}$: the idempotents give the left and right eigenvalues, and the two square-zero mixed elements are eigenvectors because $\tilde Q$ commutes with the pair. The normalised representative is unique once the chart of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Transverse-Vector Construction</em>, or the frame choice of §<em>The Frame Choice from the Antisymmetric Part</em> is fixed; the remaining freedom is the frame group of the pair.</p>
+<p><strong>The pair is read on the element.</strong> Since $\tilde Q=Q_te_t+\vec Q$ and $\vec{Ζ}$ is proportional to $\vec Q$, the root and the pair commute with $\tilde Q$ and lie in $\mathbb C[\tilde Q]$. The element is diagonal in the Peirce basis: the coefficient matrix is</p>
+<p>$$
+\mathsf M_2(\tilde Q)=\operatorname{diag}(\lambda_+,\lambda_-),\qquad \lambda_\pm=Q_t\pm iB.
+$$</p>
+<p><strong>At $B^2=0$ the construction stops.</strong> If $B^2=0$ and $\vec Q\neq0$, the root $\vec{Ζ}=-i\vec Q/B$ is undefined and the centraliser is the dual numbers, whose only idempotents are $0$ and $e_t$; no nondegenerate pair commutes with $\tilde Q$. The eigenbasis has no limit at the Non-Radial pair.</p>
+<h2 id="the-jordan-basis-as-a-peirce-basis">The Jordan Basis as a Peirce Basis</h2>
+<p>Let $B^2=0$ and $\vec Q\neq0$. Then $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^2=0$. The pair used by the Jordan basis is defined ad hoc: it is a complete orthogonal pair with</p>
+<p>$$
+\vec Q\in\mathbb B_{+-},\qquad\text{equivalently}\qquad
+\tilde\Pi_{\mathrm{id},++}\vec Q=\vec Q,\quad \vec Q\tilde\Pi_{\mathrm{id},--}=\vec Q,\quad
+\tilde\Pi_{\mathrm{id},--}\vec Q=\vec Q\tilde\Pi_{\mathrm{id},++}=0.
+$$</p>
+<p>In terms of the root $\tilde\zeta=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$ the condition is</p>
+<p>$$
+\tilde\zeta^2=e_t,\qquad \tilde\zeta\vec Q=\vec Q,\qquad \vec Q\tilde\zeta=-\vec Q.
+$$</p>
+<p><strong>The pair is nondegenerate.</strong> $\tilde\Pi_{\mathrm{id},++}\vec Q=\vec Q\neq0$ forces $\tilde\Pi_{\mathrm{id},++}\neq0$, and $\vec Q\tilde\Pi_{\mathrm{id},--}=\vec Q\neq0$ forces $\tilde\Pi_{\mathrm{id},--}\neq0$. The four corners are complex lines. The pair therefore carries a Peirce basis.</p>
+<p><strong>The Jordan basis is that Peirce basis.</strong> With the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$ and with the canonical frame that selects the Hermitian pair of <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Canonical Frame</em>, the Peirce basis is the Jordan basis</p>
+<p>$$
+\mathcal J(\tilde Q)=(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--},\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}).
+$$</p>
+<p>The element reads</p>
+<p>$$
+\tilde Q=Q_t\tilde\Pi_{\mathrm{id},++}+\vec\Pi_{\mathrm{nil},+-}+Q_t\tilde\Pi_{\mathrm{id},--},
+$$</p>
+<p>so its coefficient matrix in the corner order is $J_2(Q_t)=\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}$.</p>
+<p><strong>The freedom of the pair and of the frame.</strong> The adapted pairs form the affine family</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}(b)=\tilde\Pi_{\mathrm{id},++}(0)+b\vec Q,\qquad
+\tilde\Pi_{\mathrm{id},--}(b)=\tilde\Pi_{\mathrm{id},--}(0)-b\vec Q,\qquad b\in\mathbb C,
+$$</p>
+<p>with roots $\tilde\zeta(b)=\tilde\zeta(0)+2b\vec Q$. All satisfy the compatibility conditions above. The Hermitian condition selects $b=0$ (<em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Canonical Frame</em>). For a fixed pair the Peirce bases differ by the frame group; under a reciprocal rescaling by $\mu$ the coefficient matrix becomes $\begin{pmatrix}Q_t&amp;\mu^{-1}\\0&amp;Q_t\end{pmatrix}$, similar to $J_2(Q_t)$ by the diagonal similarity $\operatorname{diag}(1,\mu)$. The parameter $b$ leaves the coefficient matrix $J_2(Q_t)$ unchanged in the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$. Neither choice changes the Jordan form.</p>
+<h2 id="the-two-specialisations-compared">The Two Specialisations Compared</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>aspect</th>
+<th>Eigenbasis</th>
+<th>Jordan basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>domain</td>
+<td>$B^2\neq0$</td>
+<td>$B^2=0$, $\vec Q\neq0$</td>
+</tr>
+<tr>
+<td>pair</td>
+<td>spectral pair of $\vec{Ζ}=-i\vec Q/B$</td>
+<td>an adapted pair, chosen</td>
+</tr>
+<tr>
+<td>root</td>
+<td>$\vec{Ζ}$, determined by $\tilde Q$</td>
+<td>$\tilde\zeta$ with $\tilde\zeta\vec Q=\vec Q$, $\vec Q\tilde\zeta=-\vec Q$, chosen</td>
+</tr>
+<tr>
+<td>pair in $\mathbb C[\tilde Q]$</td>
+<td>yes</td>
+<td>no; the centraliser is the dual numbers</td>
+</tr>
+<tr>
+<td>Peirce matrix</td>
+<td>$\operatorname{diag}(\lambda_+,\lambda_-)$</td>
+<td>$J_2(Q_t)$</td>
+</tr>
+<tr>
+<td>normalisation</td>
+<td>chart or frame choice</td>
+<td>canonical frame ($b=0$) and $\vec\Pi_{\mathrm{nil},+-}=\vec Q$</td>
+</tr>
+<tr>
+<td>remaining freedom</td>
+<td>frame group $\mathbb C^\times$</td>
+<td>pair parameter $b\in\mathbb C$ and frame group</td>
+</tr>
+<tr>
+<td>failure</td>
+<td>$B^2=0$</td>
+<td>$\vec Q=0$: trivial pair, no Peirce basis</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>One theorem, two readings.</strong> The Peirce basis theorem needs only a nondegenerate complete orthogonal pair. The eigenbasis and the Jordan basis are its two instances: the eigenvalues of the two idempotents are the two spectral readings, and the mixed generators are the same two nilpotents of the corner. The difference is that the Radial pair is determined by the element (through its root, a polynomial in $\tilde Q$), while the Non-Radial pair is not determined by the element and must be supplied as part of the data.</p>
+<h2 id="the-central-elements-and-the-trivial-roots">The Central Elements and the Trivial Roots</h2>
+<p>At a central element ($\vec Q=0$ in $\Sigma_{10}$, the origin in $\Sigma_{00}$) the element is $Q_te_t$ and commutes with every idempotent. Every basis is admissible and none is selected. In Peirce terms the pair attached to the scalar element is the trivial one $(e_t,0)$ or $(0,e_t)$, with root $\pm e_t$; it is degenerate, one idempotent vanishes, two corners vanish, and no Peirce basis exists. Nondegenerate pairs exist (the algebra is not a division algebra), but the element distinguishes none of them. This is the same failure as at the two trivial roots $\pm e_t$ in <em>The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</em>, §<em>The Degenerate Pair at $\pm e_t$</em>.</p>
+<h2 id="relation-to-the-peirce-basis-at-a-root-and-to-the-special-decomposition">Relation to the Peirce Basis at a Root and to the Special Decomposition</h2>
+<ul>
+<li><strong>The closed forms at a root.</strong> <em>The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</em> gives explicit Peirce bases at every nontrivial root, in the two pure families. At the spectral root $\vec{Ζ}$ these closed forms give one representative of the Peirce torsor of the spectral pair; the eigenbasis is another representative in the normalisation of <em>The Eigenbasis of a Radial Biquaternion</em>. The two differ by the reciprocal rescaling and the normalisation.</li>
+<li><strong>The special decomposition.</strong> <em>The Special Decomposition of a Biquaternion under a Peirce Basis</em> uses an arbitrary Hermitian root and its Peirce data to factorise every biquaternion with two unitaries and real non-negative coefficients. It is not a second construction of a spectral basis: it fixes no relation between the root and the element. The eigenbasis is the Peirce basis of the one root selected by the element, the spectral root. The two meet on the Hermitian positive semidefinite elements with $B^2\neq0$, as stated in that article's §<em>Relation to the Eigenbasis</em>.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>The eigenbasis and the Jordan basis are Peirce bases of two complete orthogonal pairs of idempotents. The pair is the root of $+1$; a pair is nondegenerate exactly when the root is not $\pm e_t$. The Radial pair is the spectral pair of $\vec{Ζ}=-i\vec Q/B$, lies in $\mathbb C[\tilde Q]$, commutes with $\tilde Q$, and yields the diagonal Peirce matrix $\operatorname{diag}(\lambda_+,\lambda_-)$. The Non-Radial pair is chosen adapted so that $\vec Q\in\mathbb B_{+-}$, equivalently $\tilde\zeta\vec Q=\vec Q$ and $\vec Q\tilde\zeta=-\vec Q$; with the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$ it yields the single Peirce matrix $J_2(Q_t)$. The Peirce frame group accounts for the reciprocal rescaling in both cases; in the Jordan case the adapted pairs also form the affine family $\tilde\Pi_{\mathrm{id},++}(b)=\tilde\Pi_{\mathrm{id},++}(0)+b\vec Q$, selected at $b=0$ by the Hermitian condition. At the central elements the pair is the trivial one and no Peirce basis exists; every basis is admissible and none is selected.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$</td>
+<td>a complete orthogonal pair of idempotents</td>
+</tr>
+<tr>
+<td>$\mathbb B_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb B\tilde\Pi_{\mathrm{id},t}$</td>
+<td>the four Peirce corners</td>
+</tr>
+<tr>
+<td>$\tilde\zeta=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$</td>
+<td>the root of $+1$ of the pair</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>the two mixed generators of a Peirce basis</td>
+</tr>
+<tr>
+<td>$\vec{Ζ}=-i\vec Q/B$</td>
+<td>the spectral root of a Radial element</td>
+</tr>
+<tr>
+<td>$b$</td>
+<td>the parameter of the affine family of adapted pairs</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the complete pair, the corners and the corner rule.</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the definition, the existence theorem, the frame group and the matrix-unit reading.</li>
+<li><a href="the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</a>, for the closed forms, the degeneracy at $\pm e_t$ and the transport.</li>
+<li><a href="the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html">The Special Decomposition of a Biquaternion under a Peirce Basis</a>, for the arbitrary Hermitian root and the unitary factorisation.</li>
+<li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the eigenbasis, the normalisation and the spectral corners.</li>
+<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the adapted frame, the canonical frame and the Jordan basis.</li>
+<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>, for the eigenvalues, the four strata and the spectral criterion.</li>
+<li><a href="the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>, for the dual numbers on the defective part and the double centraliser.</li>
+<li><a href="the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split of a Biquaternion</a>, for the split read in the corner form.</li>
+<li><a href="worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>, for the Radial computations.</li>
+<li><a href="worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>, for the Non-Radial computations.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the four strata and the two cones.</li>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995), for the identification of the biquaternion algebra with $M_2(\mathbb C)$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

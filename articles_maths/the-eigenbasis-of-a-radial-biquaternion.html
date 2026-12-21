@@ -73,13 +73,12 @@
       <div class="article-body">
         <h1 id="the-eigenbasis-of-a-radial-biquaternion"><strong>The Eigenbasis of a Radial Biquaternion</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The eigenbasis of a biquaternion is a basis of the algebra that depends on the biquaternion. It exists exactly when the two eigenvalues are distinct, that is when $B^2\neq0$, and it is the coordinate system in which left multiplication by the element is diagonal. The companion article <em>The Spectrum of a Biquaternion</em> proves that such a basis exists. This article constructs it, proves that the Peirce representative is unique once a normalisation is fixed, proves that every biquaternion has a unique expansion in it, and reads the spinor spaces and the Peirce index in it. Off the normal locus the pair is determined up to sign by the element itself; on the normal locus a chart is required.</p>
-<p><strong>Place among the Peirce decompositions.</strong> This article is the regular particular case of <em>Peirce Decompositions of the Biquaternion Algebra</em>. That article attaches a Peirce basis to any complete orthogonal pair of idempotents, and shows that the four basis vectors split into the two couples $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ and $\mathcal{C}_-=(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$, on which left multiplication acts by the same Peirce matrix. Here the pair is the spectral pair: it exists exactly when $B^2\neq0$, it commutes with $\tilde Q$, and the Peirce matrix is $\operatorname{diag}(\lambda_+,\lambda_-)$. Each couple is therefore a pair of eigenvectors, and the Peirce basis is the eigenbasis. The general theory leaves a reciprocal $\mathbb{C}^\times$ of mixed bases; the normalisations below fix it.</p>
-<p>The construction has three steps. The root $\vec{Ζ}=-i\vec Q/B$ is a pure square root of $e_t$ and carries the two spectral idempotents $\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t-\vec{Ζ})/2$. The two mixed Peirce corners are complex lines, and a generator $\vec\Pi_{\mathrm{nil},-+}$ of one of them determines a generator $\vec\Pi_{\mathrm{nil},+-}$ of the other by the product condition $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$. The pair is then determined up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},-+}\mapsto\mu\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},+-}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},+-}$. A normalisation fixes $\mu$, and with the normalisation fixed the quadruple</p>
+<p>The eigenbasis of a biquaternion is a basis of the algebra that depends on the biquaternion. It exists exactly when the two eigenvalues are distinct, that is when $B^2\neq0$, and it is the coordinate system in which left multiplication by the element is diagonal. The companion article <em>The Spectrum of a Biquaternion</em> gives the eigenvalues and the eigenspaces. This article constructs it, proves that the normalised representative is unique once a normalisation is fixed, proves that every biquaternion has a unique expansion in it, and reads the spinor spaces and the corner index in it. In the Peirce reading of <em>The Spectral Bases as Peirce Bases</em>, the eigenbasis is the Peirce basis of the spectral pair of the root $\vec{Ζ}$. Off the normal locus the pair is determined up to sign by the element itself; on the normal locus a chart is required.</p>
+<p>The construction has three steps. The root $\vec{Ζ}=-i\vec Q/B$ is a pure square root of $e_t$ and carries the two spectral idempotents $\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t-\vec{Ζ})/2$. The two mixed spectral corners are complex lines, and a generator $\vec\Pi_{\mathrm{nil},-+}$ of one of them determines a generator $\vec\Pi_{\mathrm{nil},+-}$ of the other by the product condition $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$. The pair is then determined up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},-+}\mapsto\mu\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},+-}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},+-}$. A normalisation fixes $\mu$, and with the normalisation fixed the quadruple</p>
 <p>$$
 \mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},+-},\ \vec\Pi_{\mathrm{nil},-+},\ \tilde\Pi_{\mathrm{id},--})
 $$</p>
-<p>is unique. The construction uses only $B^2\neq0$, so it covers the whole radial sector.</p>
+<p>is unique. The construction uses only $B^2\neq0$, so it covers the whole Radial pair $\Sigma_{11}\cup\Sigma_{01}$; on $\Sigma_{01}$ one eigenvalue is zero and the basis still exists.</p>
 <p>The pair is fixed by a <strong>normalisation</strong>, a rule that selects one representative of each orbit of the reciprocal rescaling. Two rules are used in this article. <strong>The chart</strong> is the transverse-vector construction with a fixed auxiliary vector; it is the rule of the displayed formulas, of the worked example and of every table. <strong>The frame choice</strong> is the antisymmetric part of the sesquilinear square,</p>
 <p>$$
 \Omega=\tfrac12\bigl(\tilde Q^*\tilde Q-\tilde Q\tilde Q^*\bigr)=\vec Q\times\overline{\vec Q},
@@ -87,17 +86,17 @@ $$</p>
 <p>which is a nonzero pure element with $i\Omega$ real and $(\Omega,\vec Q)=0$ exactly on the complement of the normal locus. There the real unit vector $n=i\Omega/|\Omega|$ gives the pair $\vec\Pi_{\mathrm{nil},-+}=-i\,\tilde\Pi_{\mathrm{id},--} n\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},+-}=-i\,\tilde\Pi_{\mathrm{id},++} n\tilde\Pi_{\mathrm{id},--}$ with no auxiliary vector, and the only remaining freedom is the sign of $n$.</p>
 <p>The two rules differ by a reciprocal rescaling, $\vec\Pi_{\mathrm{nil},\mathrm{chart},+-}=\mu\,\vec\Pi_{\mathrm{nil},\mathrm{frame},+-}$ and $\vec\Pi_{\mathrm{nil},\mathrm{chart},-+}=\mu^{-1}\vec\Pi_{\mathrm{nil},\mathrm{frame},-+}$. The two matrices are related by the diagonal similarity $\mathsf M_{\mathrm{chart}}=\operatorname{diag}(1,\mu^{-1})\,\mathsf M_{\mathrm{frame}}\operatorname{diag}(1,\mu)$, so the determinant, the trace and the spectrum do not depend on the rule. On the normal locus, which contains the Hermitian elements and has real codimension two, the frame choice does not exist, and the chart remains the only rule. Both statements are proved in §<em>The Frame Choice from the Antisymmetric Part</em>.</p>
 <p>The basis has a further property that is easy to miss: it depends on $\tilde Q$ only through the complex line spanned by the vector part. The elements $\tilde Q$ and $a\tilde Q+b e_t$, with $a\neq0$, share the same eigenbasis, while their eigenvalues move affinely. The eigenbasis is therefore attached to a point of $\mathbb{P}^2$, not to a point of $\mathbb{B}$.</p>
-<p>The second part of the article reads spinors and the Peirce index in this basis. The two minimal left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are the two Peirce copies. Each has a basis made of one idempotent and one nilpotent of $\mathcal{B}(\tilde Q)$, and left multiplication by $\tilde Q$ acts on each by the same diagonal matrix $\operatorname{diag}(\lambda_+,\lambda_-)$. Chirality is a right-multiplication label, not a left eigenvalue: the two gradings are independent, and the four basis vectors are the four basis operators of their grid.</p>
+<p>The second part of the article reads spinors and the corner index in this basis. The two minimal left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are the two spinor copies. Each has a basis made of one idempotent and one nilpotent of $\mathcal{B}(\tilde Q)$, and left multiplication by $\tilde Q$ acts on each by the same diagonal matrix $\operatorname{diag}(\lambda_+,\lambda_-)$. Chirality is a right-multiplication label, not a left eigenvalue: the two gradings are independent, and the four basis vectors are the four basis operators of their grid.</p>
 <p><strong>Notation.</strong> An element is $\tilde Q=Q_te_t+\vec Q$, with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ and $\vec Q^2=-B^2e_t$, where</p>
 <p>$$
 B^2=Q_x^2+Q_y^2+Q_z^2.
 $$</p>
-<p>The number $B$ is a fixed complex square root of $B^2$; the other root exchanges the two labels. A general element is written $\tilde Q_2=Q_{2,t}e_t+\vec Q_2$; the subscript distinguishes it from the fixed element $\tilde Q$ whose eigenbasis is constructed. The plain product is the associative product of $\mathbb{B}$, with unit $e_t$, quaternion conjugation $\tilde Q^{\natural}=Q_t-\vec Q$ and Hermitian conjugation $\tilde Q^*=\overline{Q}_t-\overline{\vec Q}$. Twice the scalar part is $2\operatorname{Sc}(\tilde Q_2)=2Q_{2,t}$, and $\langle\tilde Q_2\rangle_{\natural}=\operatorname{Sc}(\tilde Q_2^{\natural}\tilde Q_2)$ is the scalar of $\tilde Q_2^{\natural}\tilde Q_2$. The Peirce corners of a pair of idempotents are $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$. The letters $L_{\tilde Q_2}$ and $R_{\tilde Q_2}$ denote left and right multiplication by $\tilde Q_2$.</p>
+<p>The number $B$ is a fixed complex square root of $B^2$; the other root exchanges the two labels. A general element is written $\tilde Q_2=Q_{2,t}e_t+\vec Q_2$; the subscript distinguishes it from the fixed element $\tilde Q$ whose eigenbasis is constructed. The plain product is the associative product of $\mathbb{B}$, with unit $e_t$, quaternion conjugation $\tilde Q^{\natural}=Q_t-\vec Q$ and Hermitian conjugation $\tilde Q^*=\overline{Q}_t-\overline{\vec Q}$. Twice the scalar part is $2\operatorname{Sc}(\tilde Q_2)=2Q_{2,t}$, and $\langle\tilde Q_2\rangle_{\natural}=\operatorname{Sc}(\tilde Q_2^{\natural}\tilde Q_2)$ is the scalar of $\tilde Q_2^{\natural}\tilde Q_2$. The spectral corners of a pair of idempotents are $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$. The letters $L_{\tilde Q_2}$ and $R_{\tilde Q_2}$ denote left and right multiplication by $\tilde Q_2$.</p>
 <h2 id="the-spectral-condition-and-the-root">The Spectral Condition and the Root</h2>
 <p><strong>Radiality is the single hypothesis of the construction. It produces the root and the two idempotents, and nothing else is needed.</strong></p>
 <h3 id="the-radial-sector">The Radial Sector</h3>
-<p>The condition $B^2\neq0$ defines the complement of the non-radial cone $\mathcal S$. On it the two eigenvalues are distinct, the minimal polynomial is squarefree, and the spectral decomposition exists. Whether an eigenvalue vanishes is irrelevant to the construction: the formulas below treat both cases together.</p>
-<p>On $B^2=0$ the element is $Q_te_t+\vec Q$ with $\vec Q^2=0$. For $\vec Q\neq0$ its minimal polynomial is $(X-Q_t)^2$, so $L_{\tilde Q}$ has a two-dimensional eigenspace and no eigenbasis; on the scalar line $\vec Q=0$, $L_{\tilde Q}$ is scalar and every basis is an eigenbasis. At the origin every basis is an eigenbasis. The construction below therefore covers exactly $B^2\neq0$.</p>
+<p>The condition $B^2\neq0$ defines the Radial pair $\Sigma_{11}\cup\Sigma_{01}$, the complement of the non-radial cone $\mathcal S$. On it the two eigenvalues are distinct, the minimal polynomial is squarefree, and the spectral decomposition exists. Whether an eigenvalue vanishes is irrelevant to the construction: on $\Sigma_{01}$ one eigenvalue is zero and the formulas below treat both strata together.</p>
+<p>On $B^2=0$ the element is $Q_te_t+\vec Q$ with $\vec Q^2=0$. For $\vec Q\neq0$ its minimal polynomial is $(X-Q_t)^2$, so $L_{\tilde Q}$ has a two-dimensional eigenspace and no eigenbasis; on the scalar line $\vec Q=0$, $L_{\tilde Q}$ is scalar, so every basis is admissible and none is selected. At the origin the same holds. The construction below therefore covers exactly $B^2\neq0$.</p>
 <h3 id="the-root">The Root</h3>
 <p><strong>Proposition (the root).</strong> Let $B^2\neq0$ and</p>
 <p>$$
@@ -143,7 +142,7 @@ $$</p>
 <p>Replacing $B$ by $-B$ replaces $\vec{Ζ}$ by $-\vec{Ζ}$. This exchanges $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ and exchanges $\lambda_+$ and $\lambda_-$. The unordered pair of idempotents and the unordered spectrum are unchanged. The branch is therefore a labelling choice, not a second construction; throughout the article the square root is fixed by the convention of the chart, and the labels follow from it.</p>
 <h2 id="the-corners-and-the-nilpotents">The Corners and the Nilpotents</h2>
 <p><strong>The two idempotents split the algebra into four one-dimensional corners. The diagonal corners contain the idempotents; the mixed corners are the two lines on which the nilpotents live.</strong></p>
-<h3 id="the-peirce-corners">The Peirce Corners</h3>
+<h3 id="the-spectral-corners">The Spectral Corners</h3>
 <p><strong>Definition (corners).</strong> For $s,t\in\{+,-\}$ put</p>
 <p>$$
 \mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}=\{\tilde Q_2:\ \tilde\Pi_{\mathrm{id},s}\tilde Q_2=\tilde Q_2,\ \tilde Q_2\tilde\Pi_{\mathrm{id},t}=\tilde Q_2\}.
@@ -152,7 +151,7 @@ $$</p>
 <p>$$
 \mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}.
 $$</p>
-<p>Each corner is a complex line (<em>Peirce Decompositions of the Biquaternion Algebra</em>), and the direct sum is the algebra:</p>
+<p>Each corner is a complex line, and the direct sum is the algebra:</p>
 <p>$$
 \mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--}.
 $$</p>
@@ -167,6 +166,7 @@ $$</p>
 \mathbb{B}_{-+}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}.
 $$</p>
 <p>The order of the indices is fixed by $\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},--}$: the first index is the left multiplication side, the second the right multiplication side.</p>
+<p><strong>Peirce reading.</strong> The pair of idempotents together with the two mixed generators is a Peirce basis of the pair in the sense of <em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>; the spectral corners are its four corners. The pair is the Peirce pair of the root $\vec{Ζ}$ (see <em>The Spectral Bases as Peirce Bases</em>), and the reciprocal rescaling of §<em>The Normalisation of the Pair</em> is the Peirce frame group.</p>
 <h3 id="the-nilpotent-pair">The Nilpotent Pair</h3>
 <p><strong>Lemma (one generator determines the other).</strong> Let $0\neq u\in\mathbb{B}_{-+}$. Then there is a unique $v\in\mathbb{B}_{+-}$ with $uv=\tilde\Pi_{\mathrm{id},--}$. It satisfies</p>
 <p>$$
@@ -285,7 +285,7 @@ $$</p>
 \mathrm{Re}\,\vec Q\parallel\mathrm{Im}\,\vec Q\quad(\vec Q\neq0\ \text{by}\ B^2\neq0).
 $$</p>
 <p>On this locus the frame choice does not exist, and none can be built from the element: every element of the algebra generated by $\tilde Q$ and $\tilde Q^*$ lies in $\mathbb{C}[\tilde Q]$, which commutes with $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, so every mixed corner of every such element is zero.</p>
-<p><em>Proof.</em> The first equivalence is the definition. For an element with distinct eigenvalues, normality is equivalent to $\tilde Q^*$ being a polynomial in $\tilde Q$. If $\tilde Q$ is normal, $L_{\tilde Q^*}$ commutes with $L_{\tilde Q}$, hence preserves each eigenspace $E_\pm$; those are lines, one in each Peirce copy, so $\tilde Q^*$ is diagonal in the eigenbasis and lies in $\mathbb{C}[\tilde Q]$. Conversely the minimal polynomial is squarefree of degree two, so $\mathbb{C}[\tilde Q]$ is the algebra of all functions on the spectrum, and it is closed under the conjugation of the coefficients. If $\tilde Q^*=\alpha\tilde Q+\beta e_t$, every element of $\mathbb{C}[\tilde Q]$ is a linear combination of $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$, hence diagonal, and its mixed corners vanish. Finally $\Omega=-2i\,\vec A\times\vec C$, so $\Omega=0$ is $\vec A\times\vec C=0$, the collinearity of $\vec A$ and $\vec C$; with $\vec Q\neq0$ this gives $\vec Q=c\,n_0$ with $n_0$ a real unit vector.</p>
+<p><em>Proof.</em> The first equivalence is the definition. For an element with distinct eigenvalues, normality is equivalent to $\tilde Q^*$ being a polynomial in $\tilde Q$. If $\tilde Q$ is normal, $L_{\tilde Q^*}$ commutes with $L_{\tilde Q}$, hence preserves each eigenspace $E_\pm$; those are lines, one in each spinor copy, so $\tilde Q^*$ is diagonal in the eigenbasis and lies in $\mathbb{C}[\tilde Q]$. Conversely the minimal polynomial is squarefree of degree two, so $\mathbb{C}[\tilde Q]$ is the algebra of all functions on the spectrum, and it is closed under the conjugation of the coefficients. If $\tilde Q^*=\alpha\tilde Q+\beta e_t$, every element of $\mathbb{C}[\tilde Q]$ is a linear combination of $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$, hence diagonal, and its mixed corners vanish. Finally $\Omega=-2i\,\vec A\times\vec C$, so $\Omega=0$ is $\vec A\times\vec C=0$, the collinearity of $\vec A$ and $\vec C$; with $\vec Q\neq0$ this gives $\vec Q=c\,n_0$ with $n_0$ a real unit vector.</p>
 <p>The locus has real codimension two: $\vec Q=c\,n_0$ has the four real parameters of $(c,n_0)\in\mathbb{C}\times S^2$ in the six real dimensions of $\vec Q$. It contains the Hermitian elements, where $\vec A=0$ and $\vec C$ is real, and the anti-Hermitian ones, where $\vec C=0$ and $\vec A$ is real.</p>
 <p><strong>Remark (what $\mathrm{Vect}(\tilde Q\tilde Q^*)$ contains).</strong> The antisymmetric part of the plain sesquilinear product, $\tilde Q_1\wedge_{*}\tilde Q_2$, and that of the quaternionic sesquilinear product, $\tilde Q_1\wedge_{\natural*}\tilde Q_2$, are the two codes of <em>Symmetric and Antisymmetric Decomposition of the Four General Products</em> whose values at the diagonal do not vanish. At $(\tilde Q,\tilde Q)$ they are</p>
 <p>$$
@@ -362,8 +362,8 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The table is the corner rule written out. It shows that the basis is a system of matrix units, with $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ the two diagonal units and the nilpotents the two off-diagonal units.</p>
-<p><strong>Remark (in what sense the eigenbasis is unique).</strong> The uniqueness is that of the normalised Peirce representative. The operator $L_{\tilde Q}$ has two distinct eigenvalues, and each eigenspace is two-dimensional; any basis of each eigenspace is therefore an eigenbasis of $L_{\tilde Q}$, and the set of eigenbases is not unique. What is unique, with the normalisation of §<em>The Transverse-Vector Construction</em> or with the frame choice of §<em>The Frame Choice from the Antisymmetric Part</em>, is the quadruple made of the two spectral idempotents and the two normalised corner generators. Every statement of uniqueness in this article refers to that quadruple.</p>
+<p>The table is the corner rule written out. It shows that the basis is a system of matrix units, with $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ the two diagonal units and the nilpotents the two off-diagonal units. The four vectors are therefore the Peirce basis of the spectral pair, and the coefficient matrix of $\tilde Q$ is $\operatorname{diag}(\lambda_+,\lambda_-)$.</p>
+<p><strong>Remark (in what sense the eigenbasis is unique).</strong> The uniqueness is that of the normalised normalised representative. The operator $L_{\tilde Q}$ has two distinct eigenvalues, and each eigenspace is two-dimensional; any basis of each eigenspace is therefore an eigenbasis of $L_{\tilde Q}$, and the set of eigenbases is not unique. What is unique, with the normalisation of §<em>The Transverse-Vector Construction</em> or with the frame choice of §<em>The Frame Choice from the Antisymmetric Part</em>, is the quadruple made of the two spectral idempotents and the two normalised corner generators. Every statement of uniqueness in this article refers to that quadruple.</p>
 <h3 id="the-fourier-reading-of-the-basis">The Fourier Reading of the Basis</h3>
 <p>Put $\rho=i\vec{Ζ}=\vec Q/B$, a pure root of $-1$. Choose a pure $\nu$ with $\nu^2=1$ and $\nu\cdot\rho=0$, and put $\zeta=\rho\nu$; then $(e_t,\rho,\nu,\zeta)$ is the root-adapted basis of <em>Biquaternion Continuous Harmonic Analysis</em>, §<em>The Change of Basis</em>, and</p>
 <p>$$
@@ -599,11 +599,11 @@ $$</p>
 <h2 id="the-frame-attached-to-the-direction">The Frame Attached to the Direction</h2>
 <p><strong>The eigenbasis is a function of the complex line spanned by the vector part. This is the sharp form of the statement that the construction uses only $B^2\neq0$.</strong></p>
 <h3 id="dependence-on-the-line">Dependence on the Line</h3>
-<p><strong>Theorem (the basis depends on the direction).</strong> Let $\tilde Q$ be spectral regular and let $a\in\mathbb{C}^{\times}$, $b\in\mathbb{C}$. Put</p>
+<p><strong>Theorem (the basis depends on the direction).</strong> Let $\tilde Q$ be Radial and let $a\in\mathbb{C}^{\times}$, $b\in\mathbb{C}$. Put</p>
 <p>$$
 \tilde Q'=a\tilde Q+b e_t.
 $$</p>
-<p>Then $\tilde Q'$ is spectral regular. With the chart fixed, its root is the root of $\tilde Q$, its idempotents are the idempotents of $\tilde Q$, and its eigenbasis is the eigenbasis of $\tilde Q$. Its eigenvalues are</p>
+<p>Then $\tilde Q'$ is Radial. With the chart fixed, its root is the root of $\tilde Q$, its idempotents are the idempotents of $\tilde Q$, and its eigenbasis is the eigenbasis of $\tilde Q$. Its eigenvalues are</p>
 <p>$$
 \lambda_\pm'=a\lambda_\pm+b.
 $$</p>
@@ -624,35 +624,35 @@ $$</p>
 <p><em>Proof.</em> Conjugation preserves the product, the unit, the trace and the square of the vector part. It sends the root of $\tilde Q$ to the root of $\tilde Q'$, and the corners to the corners. It preserves the product normalisation, so the image of an admissible pair is admissible for $\tilde Q'$, and two admissible pairs differ by the reciprocal rescaling.</p>
 <p>The closed-form normalisation is not exactly equivariant, because the auxiliary vector $\vec w$ is fixed in the frame and is not invariant under conjugation. The equivariance is a property of the construction up to scale, not of the particular representative.</p>
 <h3 id="the-boundary">The Boundary</h3>
-<p>The basis is defined on $\{B^2\neq0\}$ and stops on the non-radial cone $\mathcal S=\{B^2=0\}$. The frame choice of §<em>The Frame Choice from the Antisymmetric Part</em> stops earlier, on the normal locus inside $\{B^2\neq0\}$. On the cone the two eigenvalues coalesce, the root $\vec{Ζ}=-i\vec Q/B$ is undefined, and the two spectral idempotents have no limit independent of the path: a sequence of radial elements converging to a point of the cone produces idempotents whose limit depends on the path. The cone is not one case but three, and each stratum has canonical data of its own.</p>
-<p><strong>The scalar stratum.</strong> $\vec Q=0$. Then $\tilde Q=Q_te_t$ and $L_{\tilde Q}=Q_t\mathrm{id}$; every basis is an eigenbasis, and the one-term writing $\tilde Q=Q_te_t$ is canonical. No refinement is canonical: every idempotent commutes with $\tilde Q$, so every complete pair $(e,f)$ gives the trivial Peirce form</p>
+<p>The basis is defined on $\{B^2\neq0\}$ and stops on the non-radial cone $\mathcal S=\{B^2=0\}$. The Non-Radial pair belongs to <em>The Jordan Basis of a Non-Radial Biquaternion</em>; the central elements of $\Sigma_{10}$ and the origin of $\Sigma_{00}$ admit every basis and select none, and on $\Sigma_{01}$ the construction still works with one eigenvalue zero. The frame choice of §<em>The Frame Choice from the Antisymmetric Part</em> stops earlier, on the normal locus inside $\{B^2\neq0\}$. On the cone the two eigenvalues coalesce, the root $\vec{Ζ}=-i\vec Q/B$ is undefined, and the two spectral idempotents have no limit independent of the path: a sequence of radial elements converging to a point of the cone produces idempotents whose limit depends on the path. The cone splits by the conditions $\vec Q=0$ and $Q_t=0$, and each condition has canonical data of its own.</p>
+<p><strong>The central condition $\vec Q=0$.</strong> Then $\tilde Q=Q_te_t$ and $L_{\tilde Q}=Q_t\mathrm{id}$; every basis is admissible and none is selected, and the one-term writing $\tilde Q=Q_te_t$ is canonical. No refinement is canonical: every idempotent commutes with $\tilde Q$, so every complete pair $(e,f)$ gives the trivial corner form</p>
 <p>$$
 e\tilde Qe=Q_te,\qquad e\tilde Qf=0,\qquad f\tilde Qe=0,\qquad f\tilde Qf=Q_tf,
 $$</p>
 <p>with both off-diagonal corners zero, and the two diagonal coefficients equal. The frame freedom is the whole idempotent variety, of complex dimension two. At the origin the eigenvalue is zero as well, and the one-term writing is $0=0\cdot e_t$.</p>
-<p><strong>The nilpotent stratum.</strong> $\vec Q\neq0$, $Q_t=0$, $\vec Q^2=0$. Write $\vec N=\vec Q$. The canonical data are the line $\mathbb{C}\vec N$, the plane $\ker L_{\vec N}=\operatorname{im}L_{\vec N}$, and the flag</p>
+<p><strong>The condition $\vec Q\neq0$, $Q_t=0$.</strong> Then $\vec Q^2=0$. Write $\vec N=\vec Q$. The canonical data are the line $\mathbb{C}\vec N$, the plane $\ker L_{\vec N}=\operatorname{im}L_{\vec N}$, and the flag</p>
 <p>$$
 0\subset\mathbb{C}\vec N\subset\ker L_{\vec N}\subset\mathbb{B}.
 $$</p>
-<p>Every idempotent $e$ with $e\vec N=\vec N$ and $\vec Ne=0$ gives the Peirce form</p>
+<p>Every idempotent $e$ with $e\vec N=\vec N$ and $\vec Ne=0$ gives the corner form</p>
 <p>$$
 e\tilde Qe=0,\qquad e\tilde Qf=\vec N,\qquad f\tilde Qe=0,\qquad f\tilde Qf=0,\qquad f=e_t-e.
 $$</p>
-<p>This is a Peirce form, not a spectral decomposition: the two diagonal coefficients are equal, and the whole defect sits in the off-diagonal corner. Those idempotents are exactly the affine line</p>
+<p>This is a corner form, not a spectral decomposition: the two diagonal coefficients are equal, and the whole defect sits in the off-diagonal corner. Those idempotents are exactly the affine line</p>
 <p>$$
 e_b=e+b\vec N,\qquad b\in\mathbb{C},
 $$</p>
-<p>and the product identity $e_b\vec Nf_b=\vec N$ holds, with $f_b=e_t-e_b$. Equivalently, $e_b$ is the unique non-zero idempotent on the complement line $\mathbb{C}e_b$ to $\mathbb{C}\vec N$ in $\ker L_{\vec N}$; the parameter $b$ is the choice of that complement. The opposite corner $f_b\mathbb{B}e_b$ is a line that moves with $b$, so the Peirce quadruple is not a function of the element <strong>for the plain product</strong>. A canonical choice of complement on the cone, hence of one quadruple, is made in <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Jordan Basis</em>. The element has no eigenbasis, because its eigenspace is $\ker L_{\vec N}$, of complex dimension two.</p>
-<p><strong>The unipotent stratum.</strong> $\vec Q\neq0$, $Q_t\neq0$. Put $\vec Q_{\mathrm{nil}}=\vec Q/Q_t$. Then $\vec Q_{\mathrm{nil}}^2=0$ and</p>
+<p>and the product identity $e_b\vec Nf_b=\vec N$ holds, with $f_b=e_t-e_b$. Equivalently, $e_b$ is the unique non-zero idempotent on the complement line $\mathbb{C}e_b$ to $\mathbb{C}\vec N$ in $\ker L_{\vec N}$; the parameter $b$ is the choice of that complement. The opposite corner $f_b\mathbb{B}e_b$ is a line that moves with $b$, so the spectral quadruple is not a function of the element <strong>for the plain product</strong>. A canonical choice of complement on the cone, hence of one quadruple, is made in <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Jordan Basis</em>. The element has no eigenbasis, because its eigenspace is $\ker L_{\vec N}$, of complex dimension two.</p>
+<p><strong>The condition $\vec Q\neq0$, $Q_t\neq0$.</strong> Put $\vec Q_{\mathrm{nil}}=\vec Q/Q_t$. Then $\vec Q_{\mathrm{nil}}^2=0$ and</p>
 <p>$$
 \tilde Q=Q_tu,\qquad u=e_t+\vec Q_{\mathrm{nil}},\qquad (u-e_t)^2=0.
 $$</p>
-<p>The element $u$ is unipotent, and $u^n=e_t+n\vec Q_{\mathrm{nil}}$ for every integer $n$; in particular $u^{-1}=e_t-\vec Q_{\mathrm{nil}}$ and $\tilde Q^{-1}=Q_t^{-1}(e_t-\vec Q_{\mathrm{nil}})$. The canonical data are those of the nilpotent stratum applied to $\vec Q$: the line, the flag, the same affine family of Peirce idempotents. The Peirce form of $\tilde Q$ relative to $e_b$ is $\operatorname{diag}(Q_t,Q_t)$ with off-diagonal $\vec Q$, and it does not depend on $b$. The scalar part is central and adds nothing to the Peirce corners but the eigenvalue $Q_t$. There is no eigenbasis, for the same reason: the eigenspace is $\ker L_{\vec Q}$, of complex dimension two.</p>
-<p><strong>The two actions.</strong> The right action does not supply a basis, on either defective stratum. The operators $L_{\vec Q}$ and $R_{\vec Q}$ commute, both have rank two, both have the single eigenvalue zero, and their common eigenspace is the line</p>
+<p>The element $u$ is unipotent, and $u^n=e_t+n\vec Q_{\mathrm{nil}}$ for every integer $n$; in particular $u^{-1}=e_t-\vec Q_{\mathrm{nil}}$ and $\tilde Q^{-1}=Q_t^{-1}(e_t-\vec Q_{\mathrm{nil}})$. The canonical data are those of the condition $Q_t=0$ applied to $\vec Q$: the line, the flag, the same affine family of frame idempotents. The corner form of $\tilde Q$ relative to $e_b$ is $\operatorname{diag}(Q_t,Q_t)$ with off-diagonal $\vec Q$, and it does not depend on $b$. The scalar part is central and adds nothing to the spectral corners but the eigenvalue $Q_t$. There is no eigenbasis, for the same reason: the eigenspace is $\ker L_{\vec Q}$, of complex dimension two.</p>
+<p><strong>The two actions.</strong> The right action does not supply a basis, under the defective condition. The operators $L_{\vec Q}$ and $R_{\vec Q}$ commute, both have rank two, both have the single eigenvalue zero, and their common eigenspace is the line</p>
 <p>$$
 \ker L_{\vec Q}\cap\ker R_{\vec Q}=\mathbb{C}\vec Q.
 $$</p>
-<p>A simultaneous eigenbasis would need four independent common eigenvectors, and there is one. In the Peirce basis $(e,\vec Q,\vec X,f)$, where $\vec X$ spans $f\mathbb{B}e$, the two nilpotent parts are</p>
+<p>A simultaneous eigenbasis would need four independent common eigenvectors, and there is one. In the eigenbasis $(e,\vec Q,\vec X,f)$, where $\vec X$ spans $f\mathbb{B}e$, the two nilpotent parts are</p>
 <p>$$
 L_{\vec Q}:\ e\mapsto0,\quad \vec Q\mapsto0,\quad \vec X\mapsto c\,e,\quad f\mapsto\vec Q,
 $$</p>
@@ -663,18 +663,18 @@ $$</p>
 <p>$$
 0\subset\mathbb{C}\vec Q\subset\ker R_{\vec Q}\subset\mathbb{B},
 $$</p>
-<p>not a second basis. Choosing the complement to $\mathbb{C}\vec Q$ in $\ker L_{\vec Q}$ fixes $e$, and then $f=e_t-e$ fixes the complement in $\ker R_{\vec Q}$; the affine family $e_b=e+b\vec Q$ is the freedom of that single choice. The scale of $\vec X$ is a second freedom. The eigenbasis of the regular case is replaced, on the defective strata, by a Jordan basis; a canonical choice of the complement removes both freedoms and selects one quadruple, constructed in <em>The Jordan Basis of a Non-Radial Biquaternion</em>.</p>
-<h2 id="spinors-and-the-peirce-index">Spinors and the Peirce Index</h2>
-<p><strong>The eigenbasis exhibits the two spinor spaces as the two columns of its matrix model. Each column is a minimal left ideal, each is a complex plane, and each carries both eigenvalues under left multiplication. The Peirce index is the right index, not the left one; it is not a chirality.</strong></p>
-<p>The general statement is in <em>The Polarized Module of the Biquaternion Algebra</em>, §<em>The Left Action on a Couple</em>: the four Peirce vectors split into the couples $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ and $\mathcal{C}_-=(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$, and left multiplication acts on each couple by the same matrix. Here that matrix is $\operatorname{diag}(\lambda_+,\lambda_-)$, so each couple is a pair of eigenvectors.</p>
+<p>not a second basis. Choosing the complement to $\mathbb{C}\vec Q$ in $\ker L_{\vec Q}$ fixes $e$, and then $f=e_t-e$ fixes the complement in $\ker R_{\vec Q}$; the affine family $e_b=e+b\vec Q$ is the freedom of that single choice. The scale of $\vec X$ is a second freedom. The eigenbasis of the Radial pair is replaced, on the defective part of the Non-Radial pair, by a Jordan basis; a canonical choice of the complement removes both freedoms and selects one quadruple, constructed in <em>The Jordan Basis of a Non-Radial Biquaternion</em>.</p>
+<h2 id="spinors-and-the-corner-index">Spinors and the Corner Index</h2>
+<p><strong>The eigenbasis exhibits the two spinor spaces as the two columns of its matrix model. Each column is a minimal left ideal, each is a complex plane, and each carries both eigenvalues under left multiplication. The corner index is the right index, not the left one; it is not a chirality.</strong></p>
+<p>The general statement is in <em>The Polarized Module of the Biquaternion Algebra</em>, §<em>The Left Action on a Couple</em>: the four basis vectors split into the couples $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ and $\mathcal{C}_-=(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$, and left multiplication acts on each couple by the same matrix. Here that matrix is $\operatorname{diag}(\lambda_+,\lambda_-)$, so each couple is a pair of eigenvectors.</p>
 <h3 id="the-two-spinor-spaces">The Two Spinor Spaces</h3>
-<p><strong>Definition (spinor space).</strong> A <strong>spinor space</strong> is a minimal non-zero left ideal of $\mathbb{B}$; it is what the corpus calls the <strong>carrier</strong> (<em>Special Element and Peirce Conventions</em>, §<em>The Spinor Convention</em>), and an <strong>elementary spinor</strong> is an element of one (<em>The Three Levels of the Spin-Half Carrier</em>). The two spinor spaces attached to $\tilde Q$ are</p>
+<p><strong>Definition (spinor space).</strong> A <strong>spinor space</strong> is a minimal non-zero left ideal of $\mathbb{B}$; it is what the corpus calls the <strong>carrier</strong>, and an <strong>elementary spinor</strong> is an element of one (<em>The Three Levels of the Spin-Half Carrier</em>). The two spinor spaces attached to $\tilde Q$ are</p>
 <p>$$
 S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+},
 \qquad
 S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}.
 $$</p>
-<p>A <strong>spinor of the first Peirce copy</strong> is an element of $S_+$, that is an elementary spinor on the carrier $S_+$; a <strong>spinor of the second Peirce copy</strong> is an element of $S_-$. Each spinor space has complex dimension two, and</p>
+<p>A <strong>spinor of the first spinor copy</strong> is an element of $S_+$, that is an elementary spinor on the carrier $S_+$; a <strong>spinor of the second spinor copy</strong> is an element of $S_-$. Each spinor space has complex dimension two, and</p>
 <p>$$
 \mathbb{B}=S_+\oplus S_-.
 $$</p>
@@ -686,7 +686,7 @@ S_-\longrightarrow S_+,\quad \zeta_-\longmapsto \zeta_-\vec\Pi_{\mathrm{nil},-+}
 $$</p>
 <p>The two maps are inverse because $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$. They are distinct subspaces of $\mathbb{B}$ nevertheless. The copy index is therefore not an invariant of the left module; it is a property of the embedding of the module in the algebra.</p>
 <h3 id="the-left-action-on-a-spinor">The Left Action on a Spinor</h3>
-<p>A spinor of the first Peirce copy is</p>
+<p>A spinor of the first spinor copy is</p>
 <p>$$
 \zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+},
 $$</p>
@@ -698,7 +698,7 @@ $$</p>
 <p>$$
 L_{\tilde Q}|_{S_+}=\operatorname{diag}(\lambda_+,\lambda_-).
 $$</p>
-<p>A spinor of the second Peirce copy is</p>
+<p>A spinor of the second spinor copy is</p>
 <p>$$
 \zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}\tilde\Pi_{\mathrm{id},--},
 $$</p>
@@ -708,24 +708,24 @@ $$</p>
 \qquad
 L_{\tilde Q}|_{S_-}=\operatorname{diag}(\lambda_+,\lambda_-).
 $$</p>
-<p>The same diagonal matrix acts on the two Peirce copies. Each Peirce copy therefore contains both eigenvalues, and the spectrum is copy-blind: knowing the Peirce copy of a spinor tells nothing about which eigenvalue a component carries.</p>
-<h3 id="the-right-action-and-the-definition-of-the-peirce-index">The Right Action and the Definition of the Peirce Index</h3>
+<p>The same diagonal matrix acts on the two spinor copies. Each spinor copy therefore contains both eigenvalues, and the spectrum is copy-blind: knowing the spinor copy of a spinor tells nothing about which eigenvalue a component carries.</p>
+<h3 id="the-right-action-and-the-definition-of-the-corner-index">The Right Action and the Definition of the Corner Index</h3>
 <p>Right multiplication by $\tilde Q$ is scalar on each spinor space:</p>
 <p>$$
 \zeta_+\tilde Q=\lambda_+\zeta_+\quad(\zeta_+\in S_+),\qquad
 \zeta_-\tilde Q=\lambda_-\zeta_-\quad(\zeta_-\in S_-).
 $$</p>
-<p>Thus $S_+$ is the $\lambda_+$-eigenspace of $R_{\tilde Q}$ and $S_-$ the $\lambda_-$-eigenspace. The Peirce index is the eigenvalue of the right multiplication, in the same way that the spectral label is the eigenvalue of the left multiplication. The two statements are different: the left action carries both eigenvalues on each Peirce copy, and the right action carries one eigenvalue on each. In particular the basis operator of the frame is $-R_{\vec{Ζ}}=-iR_{\vec u}$ with $\vec u=-i\vec{Ζ}$, so it is $-1$ on $S_+$ and $+1$ on $S_-$ (<em>Operator Chirality on the Biquaternion Algebra</em>), and the two letters $L$ and $R$ name its two values. The values separate the copies, and they are the values of a copy index: they are not a chirality of the module, because the two halves are the same module (<em>The Polarized Module of the Biquaternion Algebra</em>).</p>
+<p>Thus $S_+$ is the $\lambda_+$-eigenspace of $R_{\tilde Q}$ and $S_-$ the $\lambda_-$-eigenspace. The corner index is the eigenvalue of the right multiplication, in the same way that the spectral label is the eigenvalue of the left multiplication. The two statements are different: the left action carries both eigenvalues on each spinor copy, and the right action carries one eigenvalue on each. In particular the basis operator of the frame is $-R_{\vec{Ζ}}=-iR_{\vec u}$ with $\vec u=-i\vec{Ζ}$, so it is $-1$ on $S_+$ and $+1$ on $S_-$ (<em>Operator Chirality on the Biquaternion Algebra</em>), and the two letters $L$ and $R$ name its two values. The values separate the copies, and they are the values of a copy index: they are not a chirality of the module, because the two halves are the same module (<em>The Polarized Module of the Biquaternion Algebra</em>).</p>
 <p><strong>Proposition (the two gradings).</strong> The following two decompositions coexist:</p>
 <ul>
 <li>the left spectral decomposition $\mathbb{B}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\oplus\tilde\Pi_{\mathrm{id},--}\mathbb{B}$, the eigenspaces of $L_{\tilde Q}$;</li>
-<li>the right Peirce decomposition $\mathbb{B}=S_+\oplus S_-$, the eigenspaces of $R_{\tilde Q}$.</li>
+<li>the right corner decomposition $\mathbb{B}=S_+\oplus S_-$, the eigenspaces of $R_{\tilde Q}$.</li>
 </ul>
 <p>The four corners are the intersections:</p>
 <p>$$
 \mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\cap S_t.
 $$</p>
-<p>The four basis vectors are the four basis operators of the grid, with rows the left spectral index $s$ and columns the Peirce index $t$:</p>
+<p>The four basis vectors are the four basis operators of the grid, with rows the left spectral index $s$ and columns the corner index $t$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -753,7 +753,7 @@ $$</p>
 <p>$$
 \tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},++}+\tilde Q_2\tilde\Pi_{\mathrm{id},--},
 $$</p>
-<p>a spinor of the first Peirce copy plus a spinor of the second Peirce copy. In the matrix model the two summands are the two columns:</p>
+<p>a spinor of the first spinor copy plus a spinor of the second spinor copy. In the matrix model the two summands are the two columns:</p>
 <p>$$
 \tilde Q_2\longmapsto
 \begin{pmatrix}
@@ -773,21 +773,21 @@ Q_{2,21}&amp;0
 0&amp;Q_{2,22}
 \end{pmatrix}.
 $$</p>
-<p>A general element is therefore not an elementary spinor but a Dirac spinor: it has one elementary spinor in each Peirce copy. Left multiplication by any $\tilde Q_2\in\mathbb{B}$ acts on both columns by the same matrix $\mathsf M_2^{Q}(\tilde Q_2)$,</p>
+<p>A general element is therefore not an elementary spinor but a Dirac spinor: it has one elementary spinor in each spinor copy. Left multiplication by any $\tilde Q_2\in\mathbb{B}$ acts on both columns by the same matrix $\mathsf M_2^{Q}(\tilde Q_2)$,</p>
 <p>$$
 \tilde Q_2\,\tilde Q_2\longmapsto
 \mathsf M_2^{Q}(\tilde Q_2)\,\mathsf M_2^{Q}(\tilde Q_2),
 $$</p>
-<p>so it preserves each Peirce copy. The off-diagonal entries of $\mathsf M_2^{Q}(\tilde Q_2)$ mix the two components inside one column, that is, the two spectral components inside one Peirce copy; they do not mix the two columns.</p>
-<p><strong>Remark (what mixes the Peirce copies).</strong> A left multiplication by an element never changes the Peirce copy, because $S_\pm$ are left ideals. An operation that changes the Peirce copy has to act on the right, or be a two-sided operation. In the matrix picture, right multiplication multiplies the matrix on the right and mixes the two columns. This is the algebraic distinction behind the two kinds of operation: the left action is the action of the algebra on its left modules, and it is copy-diagonal; a copy-changing term is not a left multiplication.</p>
+<p>so it preserves each spinor copy. The off-diagonal entries of $\mathsf M_2^{Q}(\tilde Q_2)$ mix the two components inside one column, that is, the two spectral components inside one spinor copy; they do not mix the two columns.</p>
+<p><strong>Remark (what mixes the spinor copies).</strong> A left multiplication by an element never changes the spinor copy, because $S_\pm$ are left ideals. An operation that changes the spinor copy has to act on the right, or be a two-sided operation. In the matrix picture, right multiplication multiplies the matrix on the right and mixes the two columns. This is the algebraic distinction behind the two kinds of operation: the left action is the action of the algebra on its left modules, and it is copy-diagonal; a copy-changing term is not a left multiplication.</p>
 <h3 id="the-adjoint">The Adjoint</h3>
 <p>The Hermitian adjoint sends a left ideal to a right ideal:</p>
 <p>$$
 S_+^*=(\mathbb{B}\tilde\Pi_{\mathrm{id},++})^*=\tilde\Pi_{\mathrm{id},++}^*\mathbb{B}.
 $$</p>
-<p>It therefore does not act inside the Peirce decomposition: the two Peirce copies are left ideals, and their images are right ideals. A minimal left ideal of $M_2(\mathbb{C})$ is not a right ideal, so the image is not one of the two Peirce copies. The Peirce index belongs to the left-ideal decomposition, not to the matrix adjoint. The spinor adjoints and the reality conditions are treated in <em>Peirce Carriers and Inner Conjugation</em> and in the companion articles on the signed adjoints.</p>
+<p>It therefore does not act inside the corner decomposition: the two spinor copies are left ideals, and their images are right ideals. A minimal left ideal of $M_2(\mathbb{C})$ is not a right ideal, so the image is not one of the two spinor copies. The corner index belongs to the left-ideal decomposition, not to the matrix adjoint. The spinor adjoints and the reality conditions are treated in the companion articles on the signed adjoints.</p>
 <h3 id="physical-interpretation">Physical Interpretation</h3>
-<p>In the language of physics, the element whose two columns these are is a Dirac spinor: an element of one Peirce copy is an elementary spinor, and the general element is the pair. What the arithmetic above adds is the structure of that pair. The two parts are two copies of one elementary spinor and not two different ones, so the decomposition is a multiplicity and the index that separates the copies is a copy index, not a chirality (<em>The Three Levels of the Spin-Half Carrier</em>, §<em>The Pair Is a Multiplicity</em>; <em>The Polarized Module of the Biquaternion Algebra</em>). The two eigenvalues $\lambda_\pm$ play the role of two mass or energy labels inside each copy. An elementary spinor of a definite Peirce copy has both labels: it is a two-component object whose components are its $\lambda_+$ and $\lambda_-$ parts. A frame transformation is a left multiplication by an invertible element, so it preserves the Peirce copy; a copy-flip coupling, such as the right multiplication by one of the nilpotents, couples the two copies and is therefore not a left multiplication by an element. That coupling is not the chiral mass: the chiral mass pairs $S$ with the conjugate module $S^{\mathrm{c}}$, as in <em>The Unpolarized Module of the Biquaternion Algebra</em>. The off-diagonal entries of a general element mix the two spectral components inside one Peirce copy, and never the two Peirce copies.</p>
+<p>In the language of physics, the element whose two columns these are is a Dirac spinor: an element of one spinor copy is an elementary spinor, and the general element is the pair. What the arithmetic above adds is the structure of that pair. The two parts are two copies of one elementary spinor and not two different ones, so the decomposition is a multiplicity and the index that separates the copies is a copy index, not a chirality (<em>The Three Levels of the Spin-Half Carrier</em>, §<em>The Pair Is a Multiplicity</em>; <em>The Polarized Module of the Biquaternion Algebra</em>). The two eigenvalues $\lambda_\pm$ play the role of two mass or energy labels inside each copy. An elementary spinor of a definite spinor copy has both labels: it is a two-component object whose components are its $\lambda_+$ and $\lambda_-$ parts. A frame transformation is a left multiplication by an invertible element, so it preserves the spinor copy; a copy-flip coupling, such as the right multiplication by one of the nilpotents, couples the two copies and is therefore not a left multiplication by an element. That coupling is not the chiral mass: the chiral mass pairs $S$ with the conjugate module $S^{\mathrm{c}}$, as in <em>The Unpolarized Module of the Biquaternion Algebra</em>. The off-diagonal entries of a general element mix the two spectral components inside one spinor copy, and never the two spinor copies.</p>
 <h2 id="summary">Summary</h2>
 <p><strong>With $B^2\neq0$, the normalised basis $\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ is unique, and every $\tilde Q_2\in\mathbb{B}$ has the unique expansion $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}$. The two spinor spaces are its two columns.</strong></p>
 <div class="table-scroll"><table>
@@ -828,7 +828,7 @@ $$</p>
 </tr>
 <tr>
 <td>basis</td>
-<td>$(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$; the normalised Peirce basis, unique once a normalisation is fixed</td>
+<td>$(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$; the normalised eigenbasis, unique once a normalisation is fixed</td>
 </tr>
 <tr>
 <td>left action</td>
@@ -856,23 +856,23 @@ $$</p>
 </tr>
 <tr>
 <td>spinors</td>
-<td>$S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, Peirce carriers (minimal left ideals here), complex dimension two</td>
+<td>$S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, spinor carriers (minimal left ideals here), complex dimension two</td>
 </tr>
 <tr>
 <td>left action on spinors</td>
-<td>$\operatorname{diag}(\lambda_+,\lambda_-)$ on each Peirce copy</td>
+<td>$\operatorname{diag}(\lambda_+,\lambda_-)$ on each spinor copy</td>
 </tr>
 <tr>
-<td>Peirce index</td>
+<td>corner index</td>
 <td>the right index, the eigenvalue of $R_{\tilde Q}$; independent of the left spectrum</td>
 </tr>
 <tr>
 <td>boundary</td>
-<td>$\mathcal S$ has three strata: the scalar one with no attached basis, the nilpotent and unipotent ones with a flag and a two-parameter frame freedom, and no eigenbasis</td>
+<td>$\mathcal S$ has two conditions: $\vec Q=0$ with no attached basis, and $\vec Q\neq0$ with a flag, a two-parameter frame freedom and no eigenbasis</td>
 </tr>
 </tbody>
 </table></div>
-<p>The construction of the basis fails exactly on the non-radial cone, and the failure has three forms. On the scalar stratum and at the origin every basis is an eigenbasis and none is attached to the element; the one-term decomposition is canonical, and the frame freedom is the idempotent variety. On the nilpotent and unipotent strata there is no eigenbasis: the canonical data are the line, the flag, and the affine family $e_b=e+b\vec Q$ of Peirce idempotents, and the two-sided action does not repair the defect. The spectral condition is thus the exact domain of the basis, and the central scalar is not part of it. The frame choice, as a normalisation, has a second boundary inside the domain: on the normal locus the basis exists, but the pair is fixed only by the chart, and one auxiliary vector is required.</p>
+<p>The construction of the basis fails exactly on the non-radial cone, and the failure has two forms. When $\vec Q=0$ every basis is admissible and none is selected; the one-term decomposition is canonical, and the frame freedom is the idempotent variety. When $\vec Q\neq0$ there is no eigenbasis: the canonical data are the line, the flag, and the affine family $e_b=e+b\vec Q$ of frame idempotents, and the two-sided action does not repair the defect. The spectral condition is thus the exact domain of the basis, and the central scalar is not part of it. The frame choice, as a normalisation, has a second boundary inside the domain: on the normal locus the basis exists, but the pair is fixed only by the chart, and one auxiliary vector is required.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -920,7 +920,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$</td>
-<td>the Peirce corners</td>
+<td>the spectral corners</td>
 </tr>
 <tr>
 <td>$\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$</td>
@@ -931,12 +931,12 @@ $$</p>
 <td>the non-radial cone, the boundary of the construction</td>
 </tr>
 <tr>
-<td>$\vec N=\vec Q$ on the nilpotent stratum</td>
+<td>$\vec N=\vec Q$ when $Q_t=0$, $\vec Q\neq0$</td>
 <td>the nilpotent part</td>
 </tr>
 <tr>
 <td>$e_b=e+b\vec Q$</td>
-<td>the affine family of Peirce idempotents on the cone</td>
+<td>the affine family of frame idempotents on the cone</td>
 </tr>
 <tr>
 <td>$\vec X$</td>
@@ -944,7 +944,7 @@ $$</p>
 </tr>
 <tr>
 <td>$S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$</td>
-<td>the spinor spaces, the two Peirce copies</td>
+<td>the spinor spaces, the two spinor copies</td>
 </tr>
 <tr>
 <td>$L_{\tilde Q_2}$, $R_{\tilde Q_2}$</td>
@@ -966,25 +966,26 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the quadratic, its roots and the four strata.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the spectral criterion, the two eigenvalues, the cone and the existence of the eigenbasis.</li>
-<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the stratum $\Sigma_{11}$, the Peirce corners and the spinor spaces.</li>
+<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the stratum $\Sigma_{11}$, the spectral corners and the spinor spaces.</li>
 <li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>, for the stratum $\Sigma_{01}$, the scaled idempotents and the same eigenbasis with a zero eigenvalue.</li>
-<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the scalar line and the Jordan part, where the construction stops.</li>
+<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the central elements and the elements with $\vec Q\neq0$, where the construction stops.</li>
 <li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the nilpotents and the origin.</li>
-<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the sector as a whole: the equation, the three strata, the geometry and the Jordan basis.</li>
+<li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the identification of the eigenbasis as the Peirce basis of the spectral root and the comparison with the Jordan basis.</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the Peirce basis, the frame group and the matrix-unit reading.</li>
+<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the Non-Radial pair as a whole: the equation, the conditions inside the two strata, the geometry and the Jordan basis.</li>
 <li><a href="m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>, for the fixed model $\mathsf M_2$ used in the displays and for its four basis images.</li>
 <li><a href="worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>, for computed eigenbases of the standard elements.</li>
-<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the general Peirce construction, the two spinor spaces and the eigenbasis as a particular Peirce matrix.</li>
-<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the frame group of the general Peirce basis and its torsor.</li>
+<li><a href="worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>, for the Non-Radial companion in the Jordan basis.</li>
 <li><a href="the-plain-bilinear-product.html">Symmetric and Antisymmetric Decomposition of the Four General Products</a>, for the codes $\tilde Q_1\wedge_{*}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ and the values of the two sesquilinear antisymmetric parts at the diagonal.</li>
-<li><a href="peirce-carriers-and-inner-conjugation.html">Peirce Carriers and Inner Conjugation</a>, for the identification of the minimal left ideals with the spinor spaces and the two Peirce copies.</li>
 <li><a href="the-three-levels-of-the-spin-half-carrier.html">The Three Levels of the Spin-Half Carrier</a>, for the two definitions used here, the pair as a multiplicity, and the right multiplier whose axis doubles.</li>
 <li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the four strata and the comparison of the two cones.</li>
 <li><a href="relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html">Relations between the Biquaternion Exponential and the Fourier Kernel</a>, for the eigenbasis read in a root-adapted Fourier basis and the transverse cuts of the two decompositions.</li>
 <li><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a>, for the spectral decomposition in the wider theory.</li>
 <li>Roger A. Horn and Charles R. Johnson, <em>Matrix Analysis</em> (2nd edition, Cambridge University Press, 2013), for the spectral projectors, the plain pairing and the matrix models.</li>
 <li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995), for the identification of the biquaternion algebra with $M_2(\mathbb{C})$ and the spinor modules.</li>
-<li>Élie Cartan, <em>The Theory of Spinors</em> (Dover, 1981), for the classical theory of the two Peirce copies.</li>
+<li>Élie Cartan, <em>The Theory of Spinors</em> (Dover, 1981), for the classical theory of the two spinor copies.</li>
 </ul>
       </div>
     </main>

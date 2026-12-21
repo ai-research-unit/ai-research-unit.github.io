@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots — Biquaternion Universe</title>
-  <meta name="description" content="This article computes the square roots of a regular non-radial element of Jordan type. Such an element is non-scalar, has non-zero quaternionic norm, and…">
+  <title>The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the square roots of a scaled unipotent non-radial element. Such an element is non-scalar, has non-zero quaternionic norm, and has…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -71,9 +71,9 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots"><strong>The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</strong></h1>
+        <h1 id="the-square-roots-of-a-scaled-unipotent-non-radial-element-two-square-roots"><strong>The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article computes the square roots of a regular non-radial element of Jordan type. Such an element is non-scalar, has non-zero quaternionic norm, and has vector square zero. It therefore lies in the non-scalar part $\Sigma_{10}^{\mathrm J}$ of the regular non-radial stratum: it is invertible, its two eigenvalues coincide, and its minimal polynomial has a repeated root.</p>
+<p>This article computes the square roots of a scaled unipotent non-radial element. Such an element is non-scalar, has non-zero quaternionic norm, and has vector square zero. It therefore lies in the non-scalar part $\Sigma_{10}\cap\{\vec Q\neq0\}$ of the regular non-radial stratum: it is invertible, its two eigenvalues coincide, and its minimal polynomial has a repeated root.</p>
 <p>The computation again begins with the scalar–vector split of $\tilde{Ζ}^2=\tilde Q$. The vector equation determines the vector part of a root from its scalar part, and the scalar equation becomes the root quadratic in the square of that scalar part. Here the constant term of that quadratic vanishes, because it is $-B^2$. One solution is therefore $x=0$. That solution cannot come from a root, because the vector equation forces $\mathsf Z_t\neq0$ for a non-scalar radicand. The other solution is $x=Q_t$, and the non-vanishing of the norm makes it non-zero. One admissible value of $x$ gives one opposite pair.</p>
 <p>The notation and the reduction are those of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>; the stratum is described in <em>The Regular Non-Radial Stratum: Scaled Unipotent Elements</em>.</p>
 <h2 id="setting-up-the-equation">Setting Up the Equation</h2>
@@ -131,7 +131,7 @@ $$</p>
 <thead>
 <tr>
 <th>Quantity</th>
-<th>Value in $\Sigma_{10}^{\mathrm J}$</th>
+<th>Value in $\Sigma_{10}\cap\{\vec Q\neq0\}$</th>
 </tr>
 </thead>
 <tbody>
@@ -156,7 +156,7 @@ $$</p>
 <h2 id="why-there-are-two-and-not-four">Why There Are Two and Not Four</h2>
 <p>The discriminant of the root quadratic is $16N$, which is non-zero here, so the two solutions $0$ and $Q_t$ are distinct. A naive count might therefore suggest four roots. The obstruction is that the reduction parameter $x$ is the square of the scalar part of the root, and the value $x=0$ cannot occur when the radicand is non-scalar. The degeneracy of the eigenvalues of $\tilde Q$ is registered not by a repeated solution of the root quadratic, but by the presence of the solution $x=0$.</p>
 <p>This is the constant–discriminant exchange described in <em>Potency and Fibre Type in the Biquaternion Algebra</em>: the invariant $B^2$ is the discriminant of the characteristic quadratic of $\tilde Q$ and the constant term of the root quadratic. The vanishing of the eigenvalue discriminant therefore appears as the vanishing of the constant term of the root quadratic, not as the vanishing of its discriminant.</p>
-<h2 id="the-roots-stay-in-math58">The Roots Stay in $\Sigma_{10}^{\mathrm J}$</h2>
+<h2 id="the-roots-stay-in-math58">The Roots Stay in $\Sigma_{10}\cap\{\vec Q\neq0\}$</h2>
 <p>For a root $\tilde{Ζ}$, multiplicativity of the norm gives</p>
 <p>$$
 N(\tilde Q)=N(\tilde{Ζ}^2)=N(\tilde{Ζ})^2.
@@ -166,7 +166,7 @@ $$</p>
 <p>$$
 B^2(\tilde Q)=4\mathsf Z_t^2 B^2(\tilde{Ζ}).
 $$</p>
-<p>Here $B^2(\tilde Q)=0$ and $\mathsf Z_t\neq0$, so $B^2(\tilde{Ζ})=0$: the root is non-radial. Its vector part is $\vec Q/(2\mathsf Z_t)\neq0$, so it is non-scalar. Hence both roots lie in $\Sigma_{10}^{\mathrm J}$.</p>
+<p>Here $B^2(\tilde Q)=0$ and $\mathsf Z_t\neq0$, so $B^2(\tilde{Ζ})=0$: the root is non-radial. Its vector part is $\vec Q/(2\mathsf Z_t)\neq0$, so it is non-scalar. Hence both roots lie in $\Sigma_{10}\cap\{\vec Q\neq0\}$.</p>
 <h2 id="a-worked-example">A Worked Example</h2>
 <p>Take</p>
 <p>$$
@@ -176,7 +176,7 @@ $$</p>
 <p>$$
 B^2=1+i^2=0,\qquad N=Q_t^2+B^2=1\neq0,
 $$</p>
-<p>and $\vec Q\neq0$. Thus $\tilde Q\in\Sigma_{10}^{\mathrm J}$. The root quadratic is</p>
+<p>and $\vec Q\neq0$. Thus $\tilde Q\in\Sigma_{10}\cap\{\vec Q\neq0\}$. The root quadratic is</p>
 <p>$$
 4x^2-4x=4x(x-1),
 $$</p>
@@ -195,7 +195,7 @@ $$</p>
 <li>the solution $x=0$ is excluded because the non-scalar reduction forces $\mathsf Z_t\neq0$;</li>
 <li>from $N=Q_t^2\neq0$, the remaining solution $x=Q_t$ is non-zero and admissible;</li>
 <li>it gives the opposite pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$;</li>
-<li>both roots lie in $\Sigma_{10}^{\mathrm J}$.</li>
+<li>both roots lie in $\Sigma_{10}\cap\{\vec Q\neq0\}$.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -235,10 +235,10 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table and the stratum stability.</li>
-<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the stratum $\Sigma_{10}$ and its scalar and Jordan parts.</li>
+<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the stratum $\Sigma_{10}$ and its scalar and non-scalar parts.</li>
 <li><a href="the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>, for the root quadratic and the lost $x=0$.</li>
 <li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the spectral quadratic and its coefficients.</li>
-<li><a href="the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>, for the scalar part $\Sigma_{10}^{\mathrm s}$ of the same stratum.</li>
+<li><a href="the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>, for the scalar part $\Sigma_{10}\cap\{\vec Q=0\}$ of the same stratum.</li>
 </ul>
       </div>
     </main>

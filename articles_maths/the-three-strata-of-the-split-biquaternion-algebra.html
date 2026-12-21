@@ -131,22 +131,15 @@ $$</p>
 <p><em>Proof.</em> Take $\tilde Q_{+}=\vec e_x$ and $\tilde Q_{-}=2\vec e_z$, an element of $\Sigma_{11}$. Its square has halves $\vec e_x^2=-1$ and $(2\vec e_z)^2=-4$, both non-zero real scalars. It is invertible with a repeated root, hence lies in $\Sigma_{10}$.</p>
 <h2 id="the-stratum-math115-reduced-regular-non-radial">The stratum $\Sigma_{10}$: Reduced-Regular Non-Radial</h2>
 <p><strong>Description.</strong> $\Sigma_{10}$ consists of the invertibles with a repeated root. The repetition has two causes: one half is scalar, or the two non-scalar half-spectra meet.</p>
-<p><strong>Definition (the three pieces).</strong> Put</p>
-<p>$$
-\Sigma_{10}^{+}=\{\vec q_+=0,\ t_+\neq0,\ \tilde Q_{-}\neq0\},\qquad
-\Sigma_{10}^{-}=\{\vec q_-=0,\ t_-\neq0,\ \tilde Q_{+}\neq0\},
-$$</p>
-<p>$$
-\Sigma_{10}^{\mathrm{m}}=\{t_+=t_-,\ |\vec q_+|=|\vec q_-|&gt;0\}.
-$$</p>
-<p><strong>Proposition (decomposition).</strong> $\Sigma_{10}=\Sigma_{10}^{+}\cup\Sigma_{10}^{-}\cup\Sigma_{10}^{\mathrm{m}}$.</p>
-<p><em>Proof.</em> If a half is scalar and non-zero, the element lies in $\Sigma_{10}^{+}$ or $\Sigma_{10}^{-}$, and $\Delta\neq0$ exactly when the other half is non-zero. If no half is scalar and the spectra meet, both vector parts are non-zero, $t_+=t_-$, and the norms are equal, so the element lies in $\Sigma_{10}^{\mathrm{m}}$. Conversely, each of the three pieces has $\Delta\neq0$ and a repeated root.</p>
+<p><strong>Definition (the conditions).</strong> The condition on the plus half is $\vec q_+=0$, $t_+\neq0$, $\tilde Q_{-}\neq0$; the condition on the minus half is $\vec q_-=0$, $t_-\neq0$, $\tilde Q_{+}\neq0$; and the meeting condition is $t_+=t_-$, $|\vec q_+|=|\vec q_-|&gt;0$.</p>
+<p><strong>Proposition (decomposition).</strong> $\Sigma_{10}$ is the union of these three conditions.</p>
+<p><em>Proof.</em> If a half is scalar and non-zero, the element satisfies the plus or the minus condition, and $\Delta\neq0$ exactly when the other half is non-zero. If no half is scalar and the spectra meet, both vector parts are non-zero, $t_+=t_-$, and the norms are equal, so the element satisfies the meeting condition. Conversely, each of the three conditions has $\Delta\neq0$ and a repeated root.</p>
 <p><strong>Theorem (dimension and closure).</strong> $\Sigma_{10}$ has real dimension $6$, empty interior, and closure</p>
 <p>$$
 \overline{\Sigma_{10}}=\Sigma_{10}\cup\Sigma_{00}=S.
 $$</p>
 <p>It is neither open nor closed.</p>
-<p><em>Proof.</em> Each of $\Sigma_{10}^{+}$ and $\Sigma_{10}^{-}$ has dimension $1+4=5$; $\Sigma_{10}^{\mathrm{m}}$ has dimension $1+3+2=6$. The union has dimension $6$. It has empty interior because it is contained in $S$, which has dimension $6$ in $\mathbb{R}^8$. The closure of $\Sigma_{10}$ is $S$: every point of $\Sigma_{00}$ is a limit of points of $\Sigma_{10}$ obtained by perturbing its zero halves to small non-zero scalars, and every other point of $S$ lies in $\Sigma_{10}$. Since $S$ is closed and strictly larger than $\Sigma_{10}$, the stratum is not closed; since it has empty interior, it is not open.</p>
+<p><em>Proof.</em> Each of the two single-half conditions has dimension $1+4=5$; the meeting condition has dimension $1+3+2=6$. The union has dimension $6$. It has empty interior because it is contained in $S$, which has dimension $6$ in $\mathbb{R}^8$. The closure of $\Sigma_{10}$ is $S$: every point of $\Sigma_{00}$ is a limit of points of $\Sigma_{10}$ obtained by perturbing its zero halves to small non-zero scalars, and every other point of $S$ lies in $\Sigma_{10}$. Since $S$ is closed and strictly larger than $\Sigma_{10}$, the stratum is not closed; since it has empty interior, it is not open.</p>
 <p><strong>Theorem (no defect).</strong> Every element of $\Sigma_{10}$ is semisimple. The repeated root is a coalescence of eigenvalues, not a Jordan block.</p>
 <p><em>Proof.</em> This is the semisimplicity theorem of <em><a href="radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html">Radial and Non-Radial Splits in the Split-Biquaternion Algebra</a></em>: each half lies in the division algebra $\mathbb{H}$, hence is semisimple, and a direct sum of semisimple elements is semisimple. On the scalar pieces the minimal polynomial of the scalar half is linear; on the meeting piece the shared root occurs in two different summands and is recorded once.</p>
 <h2 id="the-stratum-math148-reduced-non-regular">The stratum $\Sigma_{00}$: Reduced-Non-Regular</h2>
@@ -164,7 +157,7 @@ $$</p>
 <p><strong>Definition (defective).</strong> An element is <strong>defective</strong> when it is not semisimple, equivalently when its minimal polynomial has a repeated factor.</p>
 <p><strong>Theorem (no defective stratum).</strong> Every element of $\mathbb{B}_{\mathrm{spl}}$ is semisimple. Hence no stratum contains a defective stratum.</p>
 <p><em>Proof.</em> Each half lies in the division algebra $\mathbb{H}$ and is semisimple. The minimal polynomial of the pair is the least common multiple of the two half-minimal-polynomials, and a least common multiple of squarefree polynomials is squarefree.</p>
-<p>The decomposition of $\Sigma_{10}$ into the scalar pieces and the meeting locus is therefore by the <strong>cause</strong> of the repeated root, not by defect. The biquaternion degenerate stratum has nilpotent and Jordan strata; here neither occurs, only the scalar stratum. A nilpotent in a product would have nilpotent components, and a division algebra has none.</p>
+<p>The decomposition of $\Sigma_{10}$ into the scalar pieces and the meeting locus is therefore by the <strong>cause</strong> of the repeated root, not by defect. The biquaternion degenerate stratum has nilpotent and non-scalar defective elements; here neither occurs, only scalar elements. A nilpotent in a product would have nilpotent components, and a division algebra has none.</p>
 <h2 id="the-strata-at-a-glance">The Strata at a Glance</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -206,7 +199,7 @@ $$</p>
 <p>So no stratum of this algebra takes a potency name. $\Sigma_{11}$ is apotent entire: its two halves are non-scalar, so no multiple of it is $0$, $e$ or an idempotent. $\Sigma_{10}$ holds the complex line $\mathbb{C}^{\times}e$, every element of it a scaled unipotent, and apotent elements beside it: $(t,\vec e_z)$ has a scalar half and is apotent for every $t\neq0$, though it lies in $\Sigma_{10}$. $\Sigma_{00}$ holds the two complex lines through $(1,0)$ and $(0,1)$, every element of them a scaled idempotent, and apotent elements beside them: $(0,\vec e_z)$ is apotent, though it lies in $\Sigma_{00}$, and $0$ is the trivial nilpotent. The stratum partition and the potency partition therefore cut the algebra differently, and no name is written on a stratum. The two are compared, and the case recorded, in <em>The Potencies of the Four Strata</em>. This entry states the stratum side only.</p>
 <h2 id="summary">Summary</h2>
 <p>Two predicates cut the algebra into four strata. Radiality and reduced-norm regularity are not independent: $\Sigma_{01}$ is empty, because a vanishing reduced norm forces one half to be zero, and a zero half is a repeated root at zero. The three non-empty strata are $\Sigma_{11}$, the invertibles with two non-scalar halves and disjoint spectra; $\Sigma_{10}$, the invertibles with a scalar half or meeting spectra; and $\Sigma_{00}$, the zero divisors and the origin.</p>
-<p>The dimensions are $8$, $6$ and $4$. $\Sigma_{11}$ is open and dense; $\Sigma_{10}$ has empty interior and closure $S$; $\Sigma_{00}$ is closed, the union of two $4$-planes. Every element is semisimple, so there is no defective stratum: the repeated roots are repetitions of eigenvalues, not Jordan blocks. The biquaternion algebra has a Jordan part and nilpotents; the product of two division algebras removes both.</p>
+<p>The dimensions are $8$, $6$ and $4$. $\Sigma_{11}$ is open and dense; $\Sigma_{10}$ has empty interior and closure $S$; $\Sigma_{00}$ is closed, the union of two $4$-planes. Every element is semisimple, so there is no defective stratum: the repeated roots are repetitions of eigenvalues, not Jordan blocks. The biquaternion algebra has non-scalar defective elements and nilpotents; the product of two division algebras removes both.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -269,7 +262,7 @@ $$</p>
 <li><a href="split-biquaternion-zero-divisors.html">Split-Biquaternion Zero Divisors</a>, for the two ideals $Z_+$ and $Z_-$.</li>
 <li><a href="radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html">Radial and Non-Radial Splits in the Split-Biquaternion Algebra</a>, for the union spectrum and the repeated-root criterion.</li>
 <li><a href="the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html">The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra</a>, for the empty mixed stratum and the chain of invariants.</li>
-<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the defective Jordan part and the nilpotents.</li>
+<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the defective non-scalar elements and the nilpotents.</li>
 </ul>
       </div>
     </main>

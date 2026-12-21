@@ -82,7 +82,7 @@ $$</p>
 <p>$$
 r_{\tilde Q}(x)=4x^2-4Q_tx-B^2 .
 $$</p>
-<p>Its constant term is $-B^2$ and its discriminant is $16N$, where $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$. Hence $x=0$ is a solution exactly when $B^2=0$, and the two solutions coincide exactly when $N=0$. The solution $x=0$ is inadmissible, since a root of a non-scalar radicand has $\mathsf Z_t\neq0$; the root quadratic therefore counts opposite pairs of roots, and a solution at $x=0$ is a pair that is lost rather than a root. The four strata of regularity and radiality are the four degeneration patterns of $r_{\tilde Q}$: two distinct non-zero solutions on $\Sigma_{11}$ (apotent, four roots), one admissible solution on $\Sigma_{10}^{\mathrm{J}}$ (scaled unipotent, two roots), one double admissible solution on $\Sigma_{01}$ (scaled idempotent, two roots), and none on $\Sigma_{00}\setminus\{0\}$ (nilpotent, empty fibre). On the scalar line $\vec Q=0$ the reduction fails and the fibre is positive-dimensional; those are the exceptional fibres of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>.</p>
+<p>Its constant term is $-B^2$ and its discriminant is $16N$, where $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$. Hence $x=0$ is a solution exactly when $B^2=0$, and the two solutions coincide exactly when $N=0$. The solution $x=0$ is inadmissible, since a root of a non-scalar radicand has $\mathsf Z_t\neq0$; the root quadratic therefore counts opposite pairs of roots, and a solution at $x=0$ is a pair that is lost rather than a root. The four strata of regularity and radiality are the four degeneration patterns of $r_{\tilde Q}$: two distinct non-zero solutions on $\Sigma_{11}$ (apotent, four roots), one admissible solution on the non-scalar part of $\Sigma_{10}$ (scaled unipotent, two roots), one double admissible solution on $\Sigma_{01}$ (scaled idempotent, two roots), and on $\Sigma_{00}$ (nilpotent) none at the non-zero nilpotents (empty fibre) and the whole square-zero cone over the origin, the trivial nilpotent. On the scalar line $\vec Q=0$ the reduction fails and the fibre is positive-dimensional; those are the exceptional fibres of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>.</p>
 <p>The square formula and the map are <em>The Squaring Map of the Biquaternion Algebra</em>; the master fibre table and the scalar-line fibres are <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>; the strata are <em>Introduction to the Four Strata of Regularity and Radiality</em>; the potency names are <em>The Potencies of the Four Strata</em>.</p>
 <p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$; $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ and all coordinates in $\mathbb{C}$; the quaternion conjugation is ${}^{\natural}$, $\tilde Q^{\natural}=Q_te_t-\vec Q$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q=Q_t^2+B^2$. Put $(\vec Q,\vec Q)=Q_x^2+Q_y^2+Q_z^2=B^2$ and $\vec Q^2=-B^2e_t$. The null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$. The four strata are</p>
 <p>$$
@@ -91,7 +91,7 @@ $$</p>
 \Sigma_{01}=\{N=0,\ B^2\neq0\},\quad
 \Sigma_{00}=\{N=0,\ B^2=0\},
 $$</p>
-<p>and $\Sigma_{10}$ is the disjoint union of its scalar line $\Sigma_{10}^{\mathrm{s}}=\{Q_te_t:Q_t\neq0\}$ and its Jordan part $\Sigma_{10}^{\mathrm{J}}=\{N\neq0,\ B^2=0,\ \vec Q\neq0\}$. The equation is $\tilde{Ζ}^2=\tilde Q$ with $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$; the root quadratic is an equation for $x=\mathsf Z_t^2$.</p>
+<p>$\Sigma_{10}$ contains the scalar line $\{Q_te_t:Q_t\neq0\}$ and the non-scalar elements $\{N\neq0,\ B^2=0,\ \vec Q\neq0\}$. The equation is $\tilde{Ζ}^2=\tilde Q$ with $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$; the root quadratic is an equation for $x=\mathsf Z_t^2$.</p>
 <h2 id="the-square-root-equation">The Square-Root Equation</h2>
 <p>Write the radicand and a candidate root as</p>
 <p>$$
@@ -154,59 +154,64 @@ $$</p>
 <p><em>Proof.</em> The reduction shows that every root has $\mathsf Z_t\neq0$ and $x=\mathsf Z_t^2$ solving $r_{\tilde Q}$; conversely every non-zero solution gives exactly two opposite roots. ∎</p>
 <p>The displayed set should be read with a chosen square root $\sqrt x$ of $x$. The number of distinct non-zero solutions is $2$, $1$ or $0$ according to the stratum, as the next section computes.</p>
 <h2 id="the-four-strata-read-from-the-coefficients">The Four Strata Read from the Coefficients</h2>
-<p>The constant term $-B^2$ governs the solution $x=0$, and the discriminant $16N$ governs the coincidence of the two solutions. Together with the admissibility condition $x\neq0$ these two readings give the four non-scalar cases. The scalar line is treated in the next section but one; here $\Sigma_{10}^{\mathrm{J}}$ is the non-scalar part of $\Sigma_{10}$, so $\vec Q\neq0$.</p>
+<p>The constant term $-B^2$ governs the solution $x=0$, and the discriminant $16N$ governs the coincidence of the two solutions. Together with the admissibility condition $x\neq0$ these two readings give the four cases. With $\vec Q\neq0$ the reduction applies; this holds automatically on $\Sigma_{11}$ and $\Sigma_{01}$ because $B^2\neq0$, and on $\Sigma_{10}$ it excludes only the scalar line, which is treated in §<em>The Scalar Line</em>. On $\Sigma_{00}$ it excludes the origin, which is the trivial nilpotent and is kept in the $\Sigma_{00}$ row.</p>
+<p>For each admissible solution $x\neq0$ of $r_{\tilde Q}$, the roots of $\tilde{Ζ}^2=\tilde Q$ are the opposite pair</p>
+<p>$$
+\tilde{Ζ}_\pm(x)=\pm\left(\sqrt x\,e_t+\frac{\vec Q}{2\sqrt x}\right),
+$$</p>
+<p>with $\sqrt x$ either square root of $x$. The table below spells out the roots for each stratum; the column $\tilde{Ζ}$ is the result.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>stratum</th>
-<th>potency</th>
 <th>conditions</th>
-<th>solutions $x$ of $r_{\tilde Q}$</th>
-<th>admissible</th>
-<th>fibre</th>
+<th>admissible $x$ ($r_{\tilde Q}(x)=0$, $x\neq0$)</th>
+<th>roots $\tilde{Ζ}=\pm\left(\sqrt{x}\,e_t+\dfrac{\vec Q}{2\sqrt{x}}\right)$ at each admissible $x$</th>
+<th style="text-align: right;">count</th>
+<th>potency</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>$\Sigma_{11}$</td>
-<td>apotent</td>
 <td>$N\neq0$, $B^2\neq0$</td>
-<td>two distinct solutions $x_\pm=(Q_t\pm\sqrt N)/2$, neither zero</td>
-<td>both</td>
-<td>two pairs, four roots</td>
+<td>$x_+=\dfrac{Q_t+\sqrt N}{2}$ and $x_-=\dfrac{Q_t-\sqrt N}{2}$</td>
+<td>two opposite pairs, one at $x_+$ and one at $x_-$</td>
+<td style="text-align: right;">$4$</td>
+<td>apotent</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}^{\mathrm{J}}$</td>
+<td>$\Sigma_{10}$</td>
+<td>$N\neq0$, $B^2=0$</td>
+<td>$x=Q_t$ ($x=0$ is lost)</td>
+<td>one opposite pair at $x=Q_t$</td>
+<td style="text-align: right;">$2$</td>
 <td>scaled unipotent</td>
-<td>$N\neq0$, $B^2=0$, $\vec Q\neq0$</td>
-<td>$x=0$ and $x=Q_t\neq0$</td>
-<td>$x=Q_t$ only</td>
-<td>one pair, two roots</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
-<td>scaled idempotent</td>
 <td>$N=0$, $B^2\neq0$</td>
-<td>one double solution $x=Q_t/2\neq0$</td>
-<td>the double solution</td>
-<td>one pair, two roots</td>
+<td>$x=\dfrac{Q_t}{2}$ (double)</td>
+<td>one opposite pair at $x=Q_t/2$</td>
+<td style="text-align: right;">$2$</td>
+<td>scaled idempotent</td>
 </tr>
 <tr>
-<td>$\Sigma_{00}\setminus\{0\}$</td>
+<td>$\Sigma_{00}$</td>
+<td>$N=0$, $B^2=0$</td>
+<td>none for $\vec Q\neq0$; no reduction at $\tilde Q=0$</td>
+<td>$\varnothing$ for $\vec Q\neq0$; the whole cone $\Sigma_{00}$ at $\tilde Q=0$</td>
+<td style="text-align: right;">$0$ (continuum at $\tilde Q=0$)</td>
 <td>nilpotent</td>
-<td>$N=0$, $B^2=0$, $\tilde Q\neq0$</td>
-<td>only $x=0$</td>
-<td>none</td>
-<td>empty</td>
 </tr>
 </tbody>
 </table></div>
 <p>Each row is the corresponding case of the two coefficients.</p>
 <ul>
-<li><strong>$\Sigma_{11}$.</strong> The discriminant $16N$ is non-zero, so there are two distinct solutions. Their product is $-B^2/4\neq0$, so neither is zero. Both are admissible, and each gives an opposite pair. The fibre has four roots.</li>
-<li><strong>$\Sigma_{10}^{\mathrm{J}}$.</strong> The constant term is $-B^2=0$, so $x=0$ is a solution; the other solution is the sum $Q_t$. Since $N=Q_t^2\neq0$, that other solution is non-zero. The solution $x=0$ is inadmissible, so only $x=Q_t$ contributes. The fibre has two roots. The disappearance of the pair at $x=0$ is the quadratic's reading of the degeneration of the fibre in $\Sigma_{10}$.</li>
-<li><strong>$\Sigma_{01}$.</strong> The discriminant $16N$ is zero, so the two solutions coincide at half the sum, $x=Q_t/2$. Since $Q_t^2=N-B^2=-B^2\neq0$, that double solution is non-zero and admissible. It is one solution, hence one pair. The fibre has two roots.</li>
-<li><strong>$\Sigma_{00}\setminus\{0\}$.</strong> Both coefficients vanish in the sense that $N=0$ and $B^2=0$; then $Q_t^2=N-B^2=0$, so $Q_t=0$ and $r_{\tilde Q}(x)=4x^2$. Its only solution is $x=0$, which is inadmissible. The fibre is empty.</li>
+<li><strong>$\Sigma_{11}$.</strong> The discriminant $16N$ is non-zero, so there are two distinct solutions. Their product is $-B^2/4\neq0$, so neither is zero. Both are admissible, and each gives an opposite pair: the four roots displayed.</li>
+<li><strong>$\Sigma_{10}$.</strong> The constant term is $-B^2=0$, so $x=0$ is a solution; the other solution is the sum $Q_t$. Since $N=Q_t^2\neq0$, that other solution is non-zero. The solution $x=0$ is inadmissible, so only $x=Q_t$ contributes, giving the two roots displayed. The disappearance of the pair at $x=0$ is the quadratic's reading of the degeneration of the fibre in $\Sigma_{10}$.</li>
+<li><strong>$\Sigma_{01}$.</strong> The discriminant $16N$ is zero, so the two solutions coincide at half the sum, $x=Q_t/2$. Since $Q_t^2=N-B^2=-B^2\neq0$, that double solution is non-zero and admissible. It is one admissible value, hence the two roots displayed.</li>
+<li><strong>$\Sigma_{00}$.</strong> Both coefficients vanish in the sense that $N=0$ and $B^2=0$; then $Q_t^2=N-B^2=0$, so $Q_t=0$ and $\tilde Q=\vec Q$, $r_{\tilde Q}(x)=4x^2$. Its only solution is $x=0$, which is inadmissible for $\vec Q\neq0$. For the non-zero element there is no root, and the fibre is empty; the origin is the trivial nilpotent of $\Sigma_{00}$: there $\vec Q=0$, the reduction fails, and the fibre is the whole square-zero cone $\Sigma_{00}$, as §<em>The Scalar Line</em> states.</li>
 </ul>
 <p>This is the fibre table of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>, read from the root quadratic. The potency column records the matching stratum: the degeneration of $r_{\tilde Q}$ is the same pair $([N=0],[B^2=0])$ as the degeneration of the characteristic quadratic of $\tilde Q$, where $N$ and $-B^2$ appear as constant term and discriminant in the opposite positions. The exchange is stated and used in <em>Potency and Fibre Type in the Biquaternion Algebra</em>.</p>
 <h2 id="worked-examples">Worked Examples</h2>
@@ -221,7 +226,7 @@ $$</p>
 \pm\left(\sqrt{\frac{1-\sqrt2}{2}}\,e_t+\frac{\vec e_x}{2\sqrt{(1-\sqrt2)/2}}\right).
 $$</p>
 <p>The four roots are distinct and lie in $\Sigma_{11}$, in agreement with the first row of the table.</p>
-<p><strong>The regular non-radial witness.</strong> Take $\tilde Q=e_t+\vec e_x+i\vec e_y$. Then $Q_t=1$, $B^2=1+i^2=0$ and $N=1$, and $\vec Q=\vec e_x+i\vec e_y\neq0$, so $\tilde Q\in\Sigma_{10}^{\mathrm{J}}$ and $\tilde Q$ is a scaled unipotent. The root quadratic is</p>
+<p><strong>The regular non-radial witness.</strong> Take $\tilde Q=e_t+\vec e_x+i\vec e_y$. Then $Q_t=1$, $B^2=1+i^2=0$ and $N=1$, and $\vec Q=\vec e_x+i\vec e_y\neq0$, so $\tilde Q\in\Sigma_{10}$ and $\tilde Q$ is a scaled unipotent. The root quadratic is</p>
 <p>$$
 r_{\tilde Q}(x)=4x^2-4x=4x(x-1),
 $$</p>
@@ -242,9 +247,9 @@ $$</p>
 <p><strong>A non-zero nilpotent.</strong> Take $\tilde Q=\vec e_x+i\vec e_y$. Then $Q_t=0$ and $B^2=1+i^2=0$, so $\tilde Q\in\Sigma_{00}\setminus\{0\}$ and $\tilde Q$ is nilpotent. The root quadratic is $r_{\tilde Q}(x)=4x^2$, with the single solution $x=0$, which is inadmissible. The fibre is empty, as the fourth row asserts.</p>
 <h2 id="the-scalar-line">The Scalar Line</h2>
 <p>The non-scalar reduction uses $\vec Q\neq0$ twice: to deduce $\mathsf Z_t\neq0$ from $2\mathsf Z_t\vec{\mathsf Z}=\vec Q$, and to solve for $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. On the scalar line $\vec Q=0$ it fails, and the fibre changes character. Write $\tilde Q=qe_t$.</p>
-<p>If $q\neq0$, then $\tilde Q\in\Sigma_{10}^{\mathrm{s}}$. The vector equation $2\mathsf Z_t\vec{\mathsf Z}=0$ factorises: either $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$. In the first case the scalar equation is $\mathsf Z_t^2=q$, which gives the two scalar roots $\pm\sqrt q\,e_t$. In the second case $\mathsf Z_t=0$, the scalar equation is $-(\vec{\mathsf Z},\vec{\mathsf Z})=q$; its solutions form the pure family $\{ \vec{\mathsf Z}:(\vec{\mathsf Z},\vec{\mathsf Z})=-q\}$, a complex quadric of complex dimension $2$, whose elements are pure and have $B^2(\tilde{Ζ})=-q\neq0$ and $N(\tilde{Ζ})=-q\neq0$, hence lie in $\Sigma_{11}$. So the fibre has two isolated points on the scalar line and a four-real-parameter family in the generic stratum: it is positive-dimensional and it mixes strata. The root quadratic $r_{\tilde Q}(x)=4x^2-4qx=4x(x-q)$ has the single admissible solution $x=q$, which sees only the scalar pair $\pm\sqrt q\,e_t$ and misses the pure family completely. The root quadratic is therefore a statement about the non-scalar reduction only.</p>
+<p>If $q\neq0$, then $\tilde Q$ lies on the scalar line of $\Sigma_{10}$. The vector equation $2\mathsf Z_t\vec{\mathsf Z}=0$ factorises: either $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$. In the first case the scalar equation is $\mathsf Z_t^2=q$, which gives the two scalar roots $\pm\sqrt q\,e_t$. In the second case $\mathsf Z_t=0$, the scalar equation is $-(\vec{\mathsf Z},\vec{\mathsf Z})=q$; its solutions form the pure family $\{ \vec{\mathsf Z}:(\vec{\mathsf Z},\vec{\mathsf Z})=-q\}$, a complex quadric of complex dimension $2$, whose elements are pure and have $B^2(\tilde{Ζ})=-q\neq0$ and $N(\tilde{Ζ})=-q\neq0$, hence lie in $\Sigma_{11}$. So the fibre has two isolated points on the scalar line and a four-real-parameter family in the generic stratum: it is positive-dimensional and it mixes strata. The root quadratic $r_{\tilde Q}(x)=4x^2-4qx=4x(x-q)$ has the single admissible solution $x=q$, which sees only the scalar pair $\pm\sqrt q\,e_t$ and misses the pure family completely. The root quadratic is therefore a statement about the non-scalar reduction only.</p>
 <p>If $q=0$, the radicand is the origin $0\in\Sigma_{00}$ and the equation $\tilde{Ζ}^2=0$ is the defining equation of $\Sigma_{00}$: the fibre is the whole square-zero cone, the origin together with the non-zero nilpotents. This is <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>.</p>
-<p>The scalar line is not a fifth stratum: it is the line $\Sigma_{10}^{\mathrm{s}}$ inside $\Sigma_{10}$, and the origin is a point of $\Sigma_{00}$. The full description of these exceptional fibres, including the positive-dimensional families and their strata, is <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em> and <em>The Square Roots of a Nonzero Complex Scalar</em>.</p>
+<p>The scalar line is not a fifth stratum: it is the scalar line inside $\Sigma_{10}$, and the origin is a point of $\Sigma_{00}$. The full description of these exceptional fibres, including the positive-dimensional families and their strata, is <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em> and <em>The Square Roots of a Nonzero Complex Scalar</em>.</p>
 <h2 id="the-comparison-with-the-characteristic-quadratic">The Comparison with the Characteristic Quadratic</h2>
 <p>For the same radicand $\tilde Q$ the two polynomials are</p>
 <p>$$
@@ -258,7 +263,7 @@ $$</p>
 <li>the equation $\tilde{Ζ}^2=\tilde Q$ reduces to the root quadratic $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2=0$ in $x=\mathsf Z_t^2$;</li>
 <li>its constant term is $-B^2$ and its discriminant is $16N$; its two solutions have sum $Q_t$ and product $-B^2/4$;</li>
 <li>the admissible solutions are the non-zero ones, and each gives the opposite pair $\pm(\sqrt x\,e_t+\vec Q/(2\sqrt x))$; the fibre size is twice the number of distinct non-zero solutions;</li>
-<li>the four strata are the four degeneration patterns: $\Sigma_{11}$ two distinct non-zero solutions and four roots (apotent); $\Sigma_{10}^{\mathrm{J}}$ the lost $x=0$ and one admissible $x=Q_t$, two roots (scaled unipotent); $\Sigma_{01}$ one double admissible $x=Q_t/2$, two roots (scaled idempotent); $\Sigma_{00}\setminus\{0\}$ none, empty fibre (nilpotent);</li>
+<li>the four strata are the four degeneration patterns: $\Sigma_{11}$ two distinct non-zero solutions and four roots (apotent); non-scalar $\Sigma_{10}$ the lost $x=0$ and one admissible $x=Q_t$, two roots (scaled unipotent); $\Sigma_{01}$ one double admissible $x=Q_t/2$, two roots (scaled idempotent); $\Sigma_{00}$ the whole stratum is nilpotent: none for $\vec Q\neq0$ (empty fibre) and the whole square-zero cone at the origin;</li>
 <li>on the scalar line $\vec Q=0$ the reduction fails: a non-zero scalar has two scalar roots plus a four-real-parameter pure family in $\Sigma_{11}$, and the origin has the whole square-zero cone as fibre.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -299,8 +304,8 @@ $$</p>
 <td>The root quadratic</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}^{\mathrm{s}},\ \Sigma_{10}^{\mathrm{J}}$</td>
-<td>The scalar line and the Jordan part of $\Sigma_{10}$</td>
+<td>scalar line</td>
+<td>The elements $Q_te_t\in\Sigma_{10}$ with $\vec Q=0$</td>
 </tr>
 <tr>
 <td>$\Sigma_{ij}$</td>
@@ -314,7 +319,7 @@ $$</p>
 <li><a href="the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>, for the map $S$, the square formula and the image.</li>
 <li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the master fibre table, the stratum-preservation theorem and the scalar-line exception.</li>
 <li><a href="the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html">The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</a>, for the $\Sigma_{11}$ fibre.</li>
-<li><a href="the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</a>, for the $\Sigma_{10}^{\mathrm{J}}$ fibre and the lost $x=0$.</li>
+<li><a href="the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots</a>, for the non-scalar $\Sigma_{10}$ fibre and the lost $x=0$.</li>
 <li><a href="the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>, for the $\Sigma_{01}$ fibre and the double solution.</li>
 <li><a href="the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>, for the $\Sigma_{00}\setminus\{0\}$ empty fibre.</li>
 <li><a href="the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>, for the exceptional scalar-line fibre.</li>

@@ -201,7 +201,7 @@ e_+\tilde Qe_-=0,\qquad
 e_-\tilde Qe_+=0,\qquad
 e_-\tilde Qe_-=\lambda_-e_-.
 $$</p>
-<p>This is the only stratum in which the Peirce decomposition relative to $\tilde Q$ has two non-zero coefficients and two non-trivial idempotents. In $\Sigma_{01}$ one coefficient vanishes; on the scalar line of $\Sigma_{10}$ the two coefficients coincide and the refinement is non-unique; in $\Sigma_{10}^{\mathrm{J}}$ and in $\Sigma_{00}\setminus\{0\}$ no Peirce decomposition relative to $\tilde Q$ exists.</p>
+<p>This is the only stratum in which the Peirce decomposition relative to $\tilde Q$ has two non-zero coefficients and two non-trivial idempotents. In $\Sigma_{01}$ one coefficient vanishes; on the scalar line of $\Sigma_{10}$ the two coefficients coincide and the refinement is non-unique; in $\Sigma_{10}\cap\{\vec Q\neq0\}$ and in $\Sigma_{00}\setminus\{0\}$ no Peirce decomposition relative to $\tilde Q$ exists.</p>
 <p><strong>The spectral decomposition.</strong> The two-term writing
 $$
 \tilde Q=\lambda_+e_++\lambda_-e_-,\qquad \lambda_\pm=Q_t\pm\beta,\quad \beta=iB,
@@ -779,7 +779,7 @@ The reason is the side of the multiplication: $L_{\tilde Q}$ multiplies on the l
 <p><strong>Restriction to one left ideal.</strong> On $S_+$ the operator $L_{\tilde Q}$ has the two distinct eigenvalues $\lambda_+,\lambda_-$, with eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$; on $S_-$ it has the same two eigenvalues, with eigenbasis $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$. On each, the eigenvalues are distinct, so the eigenbasis is unique up to two independent scales.</p>
 <p><strong>The eigenprojection and the projector.</strong> The element $\tilde\Pi_{\mathrm{id},++}$ is the eigenprojection of the eigenvalue decomposition. The operator $L_{\tilde\Pi_{\mathrm{id},++}}$ is the spectral projector onto the $\lambda_+$-eigenspace of $L_{\tilde Q}$: it sends $\tilde Q_2$ to $\tilde\Pi_{\mathrm{id},++}\tilde Q_2$, the first Peirce component, and its image is the two-dimensional right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$. The two objects must not be confused: $L_{\tilde\Pi_{\mathrm{id},++}}$ is an operator on the four-dimensional algebra, while the spectral projector of the multiplication map is defined on the algebra itself.</p>
 <h2 id="spinors-and-the-peirce-index">Spinors and the Peirce Index</h2>
-<p><strong>A spinor space of $\mathbb{B}$ is a minimal nonzero left ideal. The two spinor spaces are $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, each a complex plane, and the algebra is their direct sum.</strong> This is the specialisation of §<em>Spinors and the Peirce Index</em> of <em>The Eigenbasis of a Radial Biquaternion</em>.</p>
+<p><strong>A spinor space of $\mathbb{B}$ is a minimal nonzero left ideal. The two spinor spaces are $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$, each a complex plane, and the algebra is their direct sum.</strong> This is the specialisation of §<em>Spinors and the Corner Index</em> of <em>The Eigenbasis of a Radial Biquaternion</em>.</p>
 <h3 id="the-two-spinor-spaces">The Two Spinor Spaces</h3>
 <p>The two spaces are
 $$
@@ -825,7 +825,7 @@ $$
 \longmapsto
 (\lambda_+Q_{2,12},\;\lambda_-Q_{2,22}).
 $$
-<strong>Left versus right multiplication.</strong> The diagonal action displayed above is the action of $L_{\tilde Q}$ on each spinor space, and it carries both eigenvalues. The space $S_+$ is not an eigenspace of $L_{\tilde Q}$; it is the $\lambda_+$-eigenspace of the right multiplication $R_{\tilde Q}$, and $S_-$ is the $\lambda_-$-eigenspace. The distinction is the side on which $\tilde Q$ multiplies: $R_{\tilde Q}$ is scalar on each $S_\pm$, while $L_{\tilde Q}$ carries the two eigenvalues on each. This is the content of §<em>The Eigenbasis of Left Multiplication</em>.</p>
+<strong>Left versus right multiplication.</strong> The diagonal action displayed above is the action of $L_{\tilde Q}$ on each spinor space, and it carries both eigenvalues. The space $S_+$ is not an eigenspace of $L_{\tilde Q}$; it is the $\lambda_+$-eigenspace of the right multiplication $R_{\tilde Q}$, and $S_-$ is the $\lambda_-$-eigenspace. The distinction is the side on which $\tilde Q$ multiplies: $R_{\tilde Q}$ is scalar on each $S_\pm$, while $L_{\tilde Q}$ carries the two eigenvalues on each. This is the content of §<em>The Eigenspaces of Left Multiplication</em> in <em>The Spectrum of a Biquaternion</em>.</p>
 <p>The basis $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$ is part of the definition: writing the two vectors in the other order would exchange the two diagonal values.</p>
 <p>The two spinor spaces and their coordinates are collected in the table.</p>
 <div class="table-scroll"><table>
@@ -1095,7 +1095,7 @@ $$</p>
 <p>$$
 \tilde Q_2\tilde Q=e_t-4\vec e_x^2=5e_t,
 $$</p>
-<p>with $B^2=0$ and $\langle\tilde Q\rangle_{\natural}=25$: the product lies on the scalar line, in $\Sigma_{10}^{\mathrm{s}}$.</p>
+<p>with $B^2=0$ and $\langle\tilde Q\rangle_{\natural}=25$: the product lies on the scalar line, in $\Sigma_{10}\cap\{\vec Q=0\}$.</p>
 <p><strong>Squares.</strong> The square of an element of the stratum has eigenvalues $\lambda_+^2,\lambda_-^2$ and</p>
 <p>$$
 B^2(\tilde Q^2)=4Q_t^2B^2(\tilde Q).
@@ -1103,7 +1103,7 @@ $$</p>
 <p>Hence</p>
 <p>$$
 \tilde Q^2\in\Sigma_{11}\ \text{if }Q_t\neq0,\qquad
-\tilde Q^2=-B^2(\tilde Q)\,e_t\in\Sigma_{10}^{\mathrm{s}}\ \text{if }Q_t=0.
+\tilde Q^2=-B^2(\tilde Q)\,e_t\in\Sigma_{10}\cap\{\vec Q=0\}\ \text{if }Q_t=0.
 $$</p>
 <p>The second case is exactly $\lambda_-=-\lambda_+$; the pure vector $\vec e_x+\vec e_y$ is the standard witness,</p>
 <p>$$

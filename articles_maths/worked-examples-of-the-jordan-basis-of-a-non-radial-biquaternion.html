@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the canonical frame, the Jordan basis, the left and right actions, the spinors and the matrices of five biquaternions on the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion"><strong>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article computes the canonical frame, the Jordan basis, the left and right actions, the spinors and the $2\times2$ matrices of five biquaternions on the non-radial cone $B^2=0$, one after another. It is the companion of <em>Worked Examples of an Eigenbasis of a Biquaternion</em>, which treats the Radial pair $B^2\neq0$. On the non-radial cone the two eigenvalues coincide, there is no eigenbasis, and the Jordan basis of <em>The Jordan Basis of a Non-Radial Biquaternion</em> replaces it.</p>
+<p>The five cases cover three elements in $\Sigma_{10}$ — the central element $e_t$ and two scaled unipotents — and two elements in $\Sigma_{00}$ — a non-zero nilpotent and the origin. The boundary is explicit: for a central element, $\vec Q=0$, no Jordan basis is attached to the element, and every basis is admissible. The boundary is a condition inside $\Sigma_{10}$ and $\Sigma_{00}$, not a stratum.</p>
+<p>The coordinates, the frame, the Jordan basis, the actions and the matrix model are those of <em>The Jordan Basis of a Non-Radial Biquaternion</em>; the spectrum and the four strata are <em>The Spectrum of a Biquaternion</em> and <em>The Characteristic Quadratic of the Biquaternion Algebra</em>. No definition or proof is repeated. In the Peirce reading of <em>The Spectral Bases as Peirce Bases</em>, each computed Jordan basis is the Peirce basis of the chosen adapted pair, in the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$.</p>
+<p><strong>Conventions.</strong> Write $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. Put $B^2=Q_x^2+Q_y^2+Q_z^2$ and $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$. The Hermitian conjugation is ${}^{*}$, with $\vec e_k^*=-\vec e_k$; the positive form on the vector part is $\langle\vec Q\rangle_*=\sum_k\lvert Q_k\rvert^2&gt;0$ for $\vec Q\neq0$.</p>
+<h2 id="the-method">The Method</h2>
+<h3 id="the-cone-and-the-two-conditions">The Cone and the Two Conditions</h3>
+<p>On the non-radial cone $B^2=0$ the characteristic quadratic is $(X-Q_t)^2$, its discriminant vanishes, and the minimal polynomial is $X-Q_t$ when $\vec Q=0$ and $(X-Q_t)^2$ when $\vec Q\neq0$. For $\vec Q\neq0$, write $\vec Q=\vec Q_{\mathrm{nil}}$ and $\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$; the element is nilpotent when $Q_t=0$ and scaled unipotent ($Q_t\neq0$) otherwise.</p>
+<p>The element is invertible exactly when $N=Q_t^2\neq0$. On $\Sigma_{10}$ one has $Q_t\neq0$; on $\Sigma_{00}$ one has $Q_t=0$.</p>
+<h3 id="the-canonical-frame">The Canonical Frame</h3>
+<p>For $\vec Q\neq0$ put</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}=\frac{\vec Q\vec Q^*}{2\langle\vec Q\rangle_*},\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac{\vec Q^*\vec Q}{2\langle\vec Q\rangle_*},\qquad
+\vec\Pi_{\mathrm{nil},+-}=\vec Q,\qquad
+\vec\Pi_{\mathrm{nil},-+}=\frac{\vec Q^*}{2\langle\vec Q\rangle_*}.
+$$</p>
+<p>These are the support idempotents and the two mixed generators; they satisfy</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\quad
+\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--},\quad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\quad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,
+$$</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}^2=\vec\Pi_{\mathrm{nil},-+}^2=0.
+$$</p>
+<p>The pair is the adapted frame with the definite Hermitian form fixing the parameter; the arbitrary adapted frames are the affine family $\tilde\Pi_{\mathrm{id},++}(b)=\tilde\Pi_{\mathrm{id},++}+b\vec Q$. In Peirce terms these four elements are the Peirce basis of the chosen adapted pair (<em>The Spectral Bases as Peirce Bases</em>), and the coefficient matrix of $\tilde Q$ is $J_2(Q_t)$.</p>
+<h3 id="the-jordan-basis-and-the-two-actions">The Jordan Basis and the Two Actions</h3>
+<p>The <strong>Jordan basis</strong> is</p>
+<p>$$
+\mathcal{J}(\tilde Q)=(\vec\Pi_{\mathrm{nil},+-},\ \tilde\Pi_{\mathrm{id},--},\ \tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},-+}),
+$$</p>
+<p>listed chain by chain. The corner order is $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$. Put $J_2(Q_t)=\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}$. In the chain order</p>
+<p>$$
+L_{\tilde Q}=\operatorname{diag}\bigl(J_2(Q_t),J_2(Q_t)\bigr),
+\qquad
+R_{\tilde Q}=\begin{pmatrix}Q_t&amp;0&amp;1&amp;0\\0&amp;Q_t&amp;0&amp;1\\0&amp;0&amp;Q_t&amp;0\\0&amp;0&amp;0&amp;Q_t\end{pmatrix},
+$$</p>
+<p>and in the corner order the left action is the same six entries transposed. The four vectors are the matrix units, and the coordinate model sends</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}\mapsto E_{11},\quad
+\vec\Pi_{\mathrm{nil},+-}\mapsto E_{12},\quad
+\vec\Pi_{\mathrm{nil},-+}\mapsto E_{21},\quad
+\tilde\Pi_{\mathrm{id},--}\mapsto E_{22},
+$$</p>
+<p>so $\mathsf M_2^{\tilde Q}(\tilde Q)=J_2(Q_t)$.</p>
+<h3 id="powers-exponential-and-the-boundary">Powers, Exponential and the Boundary</h3>
+<p>For $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^2=0$,</p>
+<p>$$
+\tilde Q^n=Q_t^n\left(e_t+\frac{n}{Q_t}\vec Q\right)\ \ (Q_t\neq0),\qquad
+e^{\theta\tilde Q}=e^{\theta Q_t}\left(e_t+\theta\vec Q\right).
+$$</p>
+<p>For a central element, $\vec Q=0$, the minimal polynomial is $X-Q_t$, the matrix of left multiplication is $Q_t\,\mathrm{id}$, every basis is admissible, and no Jordan basis is attached to the element: the support idempotents are undefined because $\langle\vec Q\rangle_*=0$.</p>
+<h2 id="the-five-cases">The Five Cases</h2>
+<h3 id="case-1-the-central-element-math57-in-math58">Case 1: The Central Element $e_t$ in $\Sigma_{10}$</h3>
+<p><strong>Coordinates.</strong></p>
+<p>$$
+Q_t=1,
+\qquad
+Q_x=Q_y=Q_z=0,
+\qquad
+B^2=0,
+\qquad
+N=1.
+$$</p>
+<p><strong>The central boundary.</strong> Here $\vec Q=0$: the element is the scalar $1$ and commutes with everything. The minimal polynomial is $X-1$, the only eigenvalue is $1$, and $L_{\tilde Q}=\mathrm{id}$. No Jordan basis is attached: every basis is admissible, and the frame is the trivial $\{e_t\}$. The fixed matrix is</p>
+<p>$$
+\mathsf M_2(\tilde Q)=I_2,
+\qquad
+\mathrm{tr}\,\mathsf M_2(\tilde Q)=2,
+\qquad
+\det=1.
+$$</p>
+<p><strong>Consequences.</strong> $\tilde Q^2=e_t$, $\tilde Q^{-1}=e_t$, $e^{\theta\tilde Q}=e^\theta e_t$. The element is invertible but it selects no frame.</p>
+<h3 id="case-2-a-scaled-unipotent-with-a-real-scalar-part">Case 2: A Scaled Unipotent with a Real Scalar Part</h3>
+<p><strong>Coordinates.</strong> For</p>
+<p>$$
+\tilde Q=e_t+\vec e_y+\frac{i}{\sqrt2}\vec e_x+\frac{i}{\sqrt2}\vec e_z,
+$$</p>
+<p>the coordinates are</p>
+<p>$$
+Q_t=1,
+\qquad
+Q_x=\frac{i}{\sqrt2},
+\qquad
+Q_y=1,
+\qquad
+Q_z=\frac{i}{\sqrt2},
+\qquad
+B^2=0,
+\qquad
+N=1.
+$$</p>
+<p>The vector part is null:</p>
+<p>$$
+\vec Q=\vec e_y+\frac{i}{\sqrt2}\vec e_x+\frac{i}{\sqrt2}\vec e_z,
+\qquad
+\vec Q^2=-\frac12+1-\frac12=0,
+\qquad
+\langle\vec Q\rangle_*=\frac12+1+\frac12=2.
+$$</p>
+<p>The element is a scaled unipotent in $\Sigma_{10}$: $Q_t=1\neq0$ and $\vec Q\neq0$.</p>
+<p><strong>The canonical frame.</strong> With $\vec Q^*=\frac{i}{\sqrt2}\vec e_x-\vec e_y+\frac{i}{\sqrt2}\vec e_z$,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}=\frac12\left(e_t+\frac{i}{\sqrt2}(\vec e_x-\vec e_z)\right),\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac12\left(e_t-\frac{i}{\sqrt2}(\vec e_x-\vec e_z)\right),
+$$</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}=\frac{i}{\sqrt2}\vec e_x+\vec e_y+\frac{i}{\sqrt2}\vec e_z,\qquad
+\vec\Pi_{\mathrm{nil},-+}=\frac{i}{4\sqrt2}\vec e_x-\frac14\vec e_y+\frac{i}{4\sqrt2}\vec e_z.
+$$</p>
+<p>The checks are $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\tilde\Pi_{\mathrm{id},\pm\pm}^2=\tilde\Pi_{\mathrm{id},\pm\pm}$.</p>
+<p><strong>The Jordan basis.</strong> In the chain order $\mathcal{J}(\tilde Q)=(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--},\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$,</p>
+<p>$$
+L_{\tilde Q}=\operatorname{diag}\bigl(J_2(1),J_2(1)\bigr),
+\qquad
+\mathsf M_2^{\tilde Q}(\tilde Q)=J_2(1)=\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}.
+$$</p>
+<p>The expansion is $\tilde Q=\tilde\Pi_{\mathrm{id},++}+\vec\Pi_{\mathrm{nil},+-}+\tilde\Pi_{\mathrm{id},--}$. The left action is $Q_t$ on the two eigenlines $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ and $\mathbb{C}\vec\Pi_{\mathrm{nil},+-}$, and the two chains are $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ and $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$.</p>
+<p><strong>Spinors.</strong> The first spinor space is $S_+=\operatorname{span}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ and the second $S_-=\operatorname{span}\{\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}\}$; the left action is $J_2(1)$ on each. In the coordinate model the two columns of a general element are its two spinors.</p>
+<p><strong>Matrix.</strong> In the fixed model,</p>
+<p>$$
+\mathsf M_2(\tilde Q)=
+\begin{pmatrix}
+1+\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt2}-1\\[2pt]
+1+\frac{1}{\sqrt2}&amp;1-\frac{1}{\sqrt2}
+\end{pmatrix},
+\qquad
+\mathrm{tr}=2,
+\qquad
+\det=1.
+$$</p>
+<p><strong>Consequences.</strong> $\tilde Q^n=e_t+n\vec Q$, $\tilde Q^{-1}=e_t-\vec Q$, $e^{\theta\tilde Q}=e^\theta(e_t+\theta\vec Q)$. The element is invertible and of norm one, although its vector part is null.</p>
+<h3 id="case-3-a-scaled-unipotent-with-a-complex-scalar-part">Case 3: A Scaled Unipotent with a Complex Scalar Part</h3>
+<p><strong>Coordinates.</strong> For</p>
+<p>$$
+\tilde Q=(1+i)e_t+\vec e_x+i\vec e_y,
+$$</p>
+<p>the coordinates are</p>
+<p>$$
+Q_t=1+i,
+\qquad
+Q_x=1,
+\qquad
+Q_y=i,
+\qquad
+Q_z=0,
+\qquad
+B^2=0,
+\qquad
+N=2i.
+$$</p>
+<p>The vector part is null:</p>
+<p>$$
+\vec Q=\vec e_x+i\vec e_y,
+\qquad
+\vec Q^2=-e_t+e_t=0,
+\qquad
+\langle\vec Q\rangle_*=2.
+$$</p>
+<p><strong>The canonical frame.</strong> Since $\vec Q^*=-\vec e_x+i\vec e_y$,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}=\frac12(e_t+i\vec e_z),\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac12(e_t-i\vec e_z),
+$$</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}=\vec e_x+i\vec e_y,\qquad
+\vec\Pi_{\mathrm{nil},-+}=\frac14(-\vec e_x+i\vec e_y).
+$$</p>
+<p><strong>The Jordan basis.</strong> The expansion is $\tilde Q=(1+i)\tilde\Pi_{\mathrm{id},++}+\vec\Pi_{\mathrm{nil},+-}+(1+i)\tilde\Pi_{\mathrm{id},--}$, so</p>
+<p>$$
+L_{\tilde Q}=\operatorname{diag}\bigl(J_2(1+i),J_2(1+i)\bigr),
+\qquad
+\mathsf M_2^{\tilde Q}(\tilde Q)=J_2(1+i)=\begin{pmatrix}1+i&amp;1\\0&amp;1+i\end{pmatrix}.
+$$</p>
+<p><strong>Spinors.</strong> As in Case 2, $S_+$ and $S_-$ are the two minimal left ideals, and the left action is $J_2(1+i)$ on each.</p>
+<p><strong>Matrix.</strong> In the fixed model,</p>
+<p>$$
+\mathsf M_2(\tilde Q)=\begin{pmatrix}1+i&amp;-2i\\0&amp;1+i\end{pmatrix},
+\qquad
+\mathrm{tr}=2+2i,
+\qquad
+\det=2i.
+$$</p>
+<p><strong>Consequences.</strong> $\tilde Q^n=(1+i)^n\left(e_t+\frac{n}{1+i}\vec Q\right)$ and</p>
+<p>$$
+\tilde Q^{-1}=\frac{1-i}{2}e_t+\frac{i}{2}\vec e_x-\frac12\vec e_y,
+\qquad
+e^{\theta\tilde Q}=e^{\theta(1+i)}(e_t+\theta\vec Q).
+$$</p>
+<p>The vector part is null, but $N=2i\neq0$: the element is invertible. A null vector part is not a null element.</p>
+<h3 id="case-4-a-non-zero-nilpotent-in-math112">Case 4: A Non-Zero Nilpotent in $\Sigma_{00}$</h3>
+<p><strong>Coordinates.</strong></p>
+<p>$$
+\tilde Q=\vec e_x+i\vec e_y,
+\qquad
+Q_t=0,
+\qquad
+Q_x=1,
+\qquad
+Q_y=i,
+\qquad
+Q_z=0,
+\qquad
+B^2=0,
+\qquad
+N=0.
+$$</p>
+<p>The vector part is null, $\vec Q^2=0$, and the element is nilpotent: $Q_t=0$, $\vec Q\neq0$.</p>
+<p><strong>The canonical frame.</strong> The frame depends only on $\vec Q$, so it is the frame of Case 3:</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}=\frac12(e_t+i\vec e_z),\qquad
+\tilde\Pi_{\mathrm{id},--}=\frac12(e_t-i\vec e_z),
+$$</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},+-}=\vec e_x+i\vec e_y,\qquad
+\vec\Pi_{\mathrm{nil},-+}=\frac14(-\vec e_x+i\vec e_y).
+$$</p>
+<p><strong>The Jordan basis.</strong> Here $\tilde Q=\vec\Pi_{\mathrm{nil},+-}$, so</p>
+<p>$$
+L_{\tilde Q}=\operatorname{diag}\bigl(J_2(0),J_2(0)\bigr),
+\qquad
+\mathsf M_2^{\tilde Q}(\tilde Q)=J_2(0)=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}.
+$$</p>
+<p><strong>Spinors.</strong> The two spinor spaces are $S_+$ and $S_-$ as in Case 2; the left action is $J_2(0)$ on each, and the eigenline in each spinor space is the line of the idempotent.</p>
+<p><strong>Matrix.</strong> In the fixed model,</p>
+<p>$$
+\mathsf M_2(\tilde Q)=\begin{pmatrix}0&amp;-2i\\0&amp;0\end{pmatrix},
+\qquad
+\mathrm{tr}=0,
+\qquad
+\det=0.
+$$</p>
+<p><strong>Consequences.</strong> $\tilde Q^2=0$, so $\tilde Q^n=0$ for $n\ge2$, and $e^{\theta\tilde Q}=e_t+\theta\vec Q$. The element is a non-zero nilpotent of index two.</p>
+<h3 id="case-5-the-origin-the-nilpotent-boundary-in-math130">Case 5: The Origin, the Nilpotent Boundary in $\Sigma_{00}$</h3>
+<p><strong>Coordinates.</strong></p>
+<p>$$
+Q_t=Q_x=Q_y=Q_z=0,
+\qquad
+B^2=0,
+\qquad
+N=0.
+$$</p>
+<p><strong>The central boundary.</strong> Here $\vec Q=0$ and $\tilde Q=0$: the origin is central, the minimal polynomial is $X$, every basis is admissible, and no Jordan basis is attached. The frame is the trivial $\{e_t\}$ and</p>
+<p>$$
+\mathsf M_2(\tilde Q)=0_2,
+\qquad
+\mathrm{tr}=0,
+\qquad
+\det=0.
+$$</p>
+<p><strong>Consequences.</strong> $\tilde Q^n=0$ for every $n\ge1$ and $e^{\theta\tilde Q}=e_t$. The origin is the unique element that is both central and nilpotent.</p>
+<h2 id="summary">Summary</h2>
+<h3 id="main-results">Main Results</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>$\tilde Q$</th>
+<th>$Q_t$</th>
+<th>$\vec Q$</th>
+<th>$N$</th>
+<th>Stratum</th>
+<th>Jordan basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$e_t$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$\Sigma_{10}$</td>
+<td>none: every basis</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$e_t+\vec e_y+\frac{i}{\sqrt2}\vec e_x+\frac{i}{\sqrt2}\vec e_z$</td>
+<td>$1$</td>
+<td>$\frac{i}{\sqrt2}\vec e_x+\vec e_y+\frac{i}{\sqrt2}\vec e_z$</td>
+<td>$1$</td>
+<td>$\Sigma_{10}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$(1+i)e_t+\vec e_x+i\vec e_y$</td>
+<td>$1+i$</td>
+<td>$\vec e_x+i\vec e_y$</td>
+<td>$2i$</td>
+<td>$\Sigma_{10}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\vec e_x+i\vec e_y$</td>
+<td>$0$</td>
+<td>$\vec e_x+i\vec e_y$</td>
+<td>$0$</td>
+<td>$\Sigma_{00}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\Sigma_{00}$</td>
+<td>none: every basis</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-frames-and-the-jordan-bases">The Frames and the Jordan Bases</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>$\tilde\Pi_{\mathrm{id},++}$</th>
+<th>$\vec\Pi_{\mathrm{nil},-+}$</th>
+<th>$\vec\Pi_{\mathrm{nil},+-}$</th>
+<th>$\mathsf M_2^{\tilde Q}(\tilde Q)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>trivial frame</td>
+<td>—</td>
+<td>—</td>
+<td>$I_2$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\frac12\bigl(e_t+\frac{i}{\sqrt2}(\vec e_x-\vec e_z)\bigr)$</td>
+<td>$\frac{i}{4\sqrt2}\vec e_x-\frac14\vec e_y+\frac{i}{4\sqrt2}\vec e_z$</td>
+<td>$\frac{i}{\sqrt2}\vec e_x+\vec e_y+\frac{i}{\sqrt2}\vec e_z$</td>
+<td>$J_2(1)$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\frac12(e_t+i\vec e_z)$</td>
+<td>$\frac14(-\vec e_x+i\vec e_y)$</td>
+<td>$\vec e_x+i\vec e_y$</td>
+<td>$J_2(1+i)$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\frac12(e_t+i\vec e_z)$</td>
+<td>$\frac14(-\vec e_x+i\vec e_y)$</td>
+<td>$\vec e_x+i\vec e_y$</td>
+<td>$J_2(0)$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>trivial frame</td>
+<td>—</td>
+<td>—</td>
+<td>$0_2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>In every case $\tilde\Pi_{\mathrm{id},--}=e_t-\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$.</p>
+<h3 id="the-fixed-matrices">The Fixed Matrices</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>$\mathsf M_2(\tilde Q)$</th>
+<th>$\mathrm{tr}$</th>
+<th>$\det$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$I_2$</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\begin{pmatrix}1+\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt2}-1\\1+\frac{1}{\sqrt2}&amp;1-\frac{1}{\sqrt2}\end{pmatrix}$</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\begin{pmatrix}1+i&amp;-2i\\0&amp;1+i\end{pmatrix}$</td>
+<td>$2+2i$</td>
+<td>$2i$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\begin{pmatrix}0&amp;-2i\\0&amp;0\end{pmatrix}$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$0_2$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="what-the-cases-show">What the Cases Show</h3>
+<ul>
+<li>Cases 2 and 3 are the two non-central halves of $\Sigma_{10}$: both are scaled unipotents with a real and a complex scalar part, and both have the canonical frame and the Jordan basis with $J_2(Q_t)$.</li>
+<li>Cases 2 and 3 have different frames although the same construction applies: the frame depends on the vector part $\vec Q$, not on $Q_t$.</li>
+<li>Case 4 is the non-central half of $\Sigma_{00}$: the same frame as Case 3 (same $\vec Q$), with $J_2(0)$ and the truncated exponential $e_t+\theta\vec Q$.</li>
+<li>Cases 1 and 5 are the boundary: a central element has $\vec Q=0$, no Jordan basis, every basis admissible, and the matrix $Q_t\,\mathrm{id}$ and $0_2$.</li>
+<li>The invertibility is read from $Q_t$: Cases 1 to 3 lie in $\Sigma_{10}$ and are invertible, Cases 4 and 5 lie in $\Sigma_{00}$ and are not.</li>
+<li>Every computed Jordan basis is a Peirce basis of the chosen adapted pair, with the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$; a frame rescaling changes the Peirce generators but not the Jordan form.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>the biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$</td>
+<td>a biquaternion</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the square of the vector part; $B^2=0$ is the non-radial cone</td>
+</tr>
+<tr>
+<td>$N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$</td>
+<td>the norm</td>
+</tr>
+<tr>
+<td>$\langle\vec Q\rangle_*=\sum_k\lvert Q_k\rvert^2$</td>
+<td>the positive form on the vector part</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the support idempotents of the canonical frame</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},\pm\mp}$</td>
+<td>the two mixed generators, $\vec\Pi_{\mathrm{nil},+-}=\vec Q$</td>
+</tr>
+<tr>
+<td>$\mathcal{J}(\tilde Q)$</td>
+<td>the Jordan basis $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--},\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$</td>
+</tr>
+<tr>
+<td>$J_2(Q_t)=\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}$</td>
+<td>the Jordan block</td>
+</tr>
+<tr>
+<td>$L_{\tilde Q},R_{\tilde Q}$</td>
+<td>left and right multiplication by $\tilde Q$</td>
+</tr>
+<tr>
+<td>$\mathsf M_2$</td>
+<td>the fixed $2\times2$ matrix model</td>
+</tr>
+<tr>
+<td>$\mathsf M_2^{\tilde Q}$</td>
+<td>the Jordan basis matrix model</td>
+</tr>
+<tr>
+<td>$S_\pm$</td>
+<td>the two spinor spaces, the minimal left ideals</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the quadratic, its roots and the four strata.</li>
+<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>, for the spectral criterion, the four minimal polynomials and the two spectral groups.</li>
+<li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the construction that replaces the Jordan basis off the cone.</li>
+<li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the Jordan basis as the Peirce basis of a chosen adapted pair and the comparison with the eigenbasis.</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the Peirce basis and the matrix-unit reading.</li>
+<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the frame, the Jordan basis, the actions, the expansion and the exponential.</li>
+<li><a href="worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>, for the six-case Radial companion.</li>
+<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the stratum $\Sigma_{10}$.</li>
+<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the stratum $\Sigma_{00}$.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the two cones and the four strata.</li>
+<li><a href="nilpotent-elements-and-the-jordan-chevalley-decomposition.html">Nilpotent Elements and the Jordan–Chevalley Decomposition</a>, for the general Jordan–Chevalley theorem.</li>
+<li><a href="biquaternion-elementary-functions.html">Biquaternion Elementary Functions</a>, for the exponential and the logarithm.</li>
+<li><a href="algebra-and-element-conventions.html">Conventions in Mathematics</a>, for the notation used throughout.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

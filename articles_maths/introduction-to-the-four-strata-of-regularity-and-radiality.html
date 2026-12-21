@@ -211,7 +211,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Remark (why four).</strong> A monic quadratic over $\mathbb{C}$ has only four degeneration patterns: two distinct roots, both non-zero; a double non-zero root; two distinct roots, one zero; a double root at zero. There is no fifth. A finer reading, separating the punctured scalar line, the Jordan part, the origin and the non-zero nilpotents, refines $\Sigma_{10}$ and $\Sigma_{00}$ by the minimal polynomial; it does not add a stratum.</p>
+<p><strong>Remark (why four).</strong> A monic quadratic over $\mathbb{C}$ has only four degeneration patterns: two distinct roots, both non-zero; a double non-zero root; two distinct roots, one zero; a double root at zero. There is no fifth. A finer reading, separating the punctured scalar line, the non-scalar part, the origin and the non-zero nilpotents, refines $\Sigma_{10}$ and $\Sigma_{00}$ by the minimal polynomial; it does not add a stratum.</p>
 <h2 id="the-quaternionic-norm">The Quaternionic Norm</h2>
 <p><strong>Definition (the quaternionic norm).</strong> The <strong>quaternionic norm</strong>, also the <strong>general quaternionic bilinear algebraic norm</strong>, of $\tilde Q=Q_te_t+\vec Q$ is the complex scalar</p>
 <p>$$
@@ -740,7 +740,7 @@ $$</p>
 <td>$\Sigma_{10}$</td>
 <td>$N\neq0$, $B^2=0$</td>
 <td>$\{Q_t\}$, $Q_t\neq0$</td>
-<td>$Q_te_t$ on $\Sigma_{10}^{\mathrm{s}}$; $Q_tu$ with $u\neq e_t$ unipotent on $\Sigma_{10}^{\mathrm{J}}$</td>
+<td>$Q_te_t$ on $\Sigma_{10}\cap\{\vec Q=0\}$; $Q_tu$ with $u\neq e_t$ unipotent on $\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
 <td>$Q_t^2\neq0$</td>
 <td>$X-Q_t$ or $(X-Q_t)^2$</td>
 </tr>
@@ -764,9 +764,9 @@ $$</p>
 </table></div>
 <p><strong>Remark (the two degenerate rows as element classes).</strong> The row $\Sigma_{01}$ is the set of non-zero complex multiples of non-trivial idempotents; the row $\Sigma_{00}$ is the origin together with the non-zero nilpotents. Both classes are zero divisors, both are non-invertible, and both lie in the null cone. They differ in the spectral condition: $B^2\neq0$ at the idempotents, so they are Radial, and $B^2=0$ at the nilpotents, so they are Non-Radial; the status table is §<em>Zero-Divisor Status of the Two Null Strata</em> above.</p>
 <p><strong>Remark (the two mixed strata).</strong> $\Sigma_{10}$ and $\Sigma_{01}$ are the independence witnesses: $\Sigma_{10}$ is invertible with no eigenbasis, $\Sigma_{01}$ is a zero divisor with a full one. Neither cone contains the other, and these are the strata that show it.</p>
-<p><strong>Theorem (the norm does not separate the strata).</strong> Let $Q_t\neq0$ and let $\vec\Pi_{\mathrm{nil}}\neq0$ with $\vec\Pi_{\mathrm{nil}}^2=0$. The scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm $Q_t^2$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^2$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^2$. At the other degenerate stratum the same happens: the origin and a non-zero nilpotent share the norm $0$, the trace $0$ and the characteristic polynomial $X^2$, and differ in the minimal polynomial, $X$ against $X^2$.</p>
-<p><em>Proof.</em> The element $\vec\Pi_{\mathrm{nil}}$ is pure and square-zero, so $N(Q_te_t+\vec\Pi_{\mathrm{nil}})=Q_t^2$ and the scalar part is $Q_t$. The scalar satisfies $\tilde Q-Q_te_t=0$; the Jordan element satisfies $(\tilde Q-Q_te_t)^2=0$ and $\tilde Q-Q_te_t\neq0$. The nilpotent case is the same computation at $Q_t=0$.</p>
-<p><strong>Corollary (the norm does not see the strata).</strong> At fixed $Q_t$ the scalar $Q_te_t$ and the Jordan element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm, and the origin and every non-zero nilpotent have norm $0$. The norm therefore cannot distinguish the scalar line from the Jordan part, nor the origin from the non-zero nilpotents.</p>
+<p><strong>Theorem (the norm does not separate the strata).</strong> Let $Q_t\neq0$ and let $\vec\Pi_{\mathrm{nil}}\neq0$ with $\vec\Pi_{\mathrm{nil}}^2=0$. The scalar $Q_te_t$ and the non-scalar element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm $Q_t^2$, the same trace $2Q_t$, and therefore the same characteristic polynomial $(X-Q_t)^2$. Their minimal polynomials are $X-Q_t$ and $(X-Q_t)^2$. At the other degenerate stratum the same happens: the origin and a non-zero nilpotent share the norm $0$, the trace $0$ and the characteristic polynomial $X^2$, and differ in the minimal polynomial, $X$ against $X^2$.</p>
+<p><em>Proof.</em> The element $\vec\Pi_{\mathrm{nil}}$ is pure and square-zero, so $N(Q_te_t+\vec\Pi_{\mathrm{nil}})=Q_t^2$ and the scalar part is $Q_t$. The scalar satisfies $\tilde Q-Q_te_t=0$; the non-scalar element satisfies $(\tilde Q-Q_te_t)^2=0$ and $\tilde Q-Q_te_t\neq0$. The nilpotent case is the same computation at $Q_t=0$.</p>
+<p><strong>Corollary (the norm does not see the strata).</strong> At fixed $Q_t$ the scalar $Q_te_t$ and the non-scalar element $Q_te_t+\vec\Pi_{\mathrm{nil}}$ have the same norm, and the origin and every non-zero nilpotent have norm $0$. The norm therefore cannot distinguish the scalar line from the non-scalar part, nor the origin from the non-zero nilpotents.</p>
 <h3 id="the-chain-of-invariants">The Chain of Invariants</h3>
 <p><strong>Theorem (what each invariant separates).</strong></p>
 <div class="table-scroll"><table>
@@ -796,10 +796,10 @@ $$</p>
 </tbody>
 </table></div>
 <p>The count is of degeneration types, not of values: the characteristic polynomial and the minimal polynomial take infinitely many values, and the table counts the patterns into which those values fall.</p>
-<p><em>Proof.</em> The norm separates the invertibles from the non-invertibles. The characteristic polynomial determines the sector by the root pattern of the four cases above, and each of the four patterns occurs. The minimal polynomial is $p_{\tilde Q}$ on $\Sigma_{11}$ and $\Sigma_{01}$; it is $X-Q_t$ on $\Sigma_{10}^{\mathrm{s}}$, $(X-Q_t)^2$ on $\Sigma_{10}^{\mathrm{J}}$, $X$ at the origin and $X^2$ on the non-zero nilpotents.</p>
+<p><em>Proof.</em> The norm separates the invertibles from the non-invertibles. The characteristic polynomial determines the sector by the root pattern of the four cases above, and each of the four patterns occurs. The minimal polynomial is $p_{\tilde Q}$ on $\Sigma_{11}$ and $\Sigma_{01}$; it is $X-Q_t$ on $\Sigma_{10}\cap\{\vec Q=0\}$, $(X-Q_t)^2$ on $\Sigma_{10}\cap\{\vec Q\neq0\}$, $X$ at the origin and $X^2$ on the non-zero nilpotents.</p>
 <p><strong>Corollary (the sector is the type of the characteristic polynomial).</strong> The partition of $\mathbb{B}$ by the root pattern of $p_{\tilde Q}$ is the partition into the four strata; the full polynomial refines it by the values of $Q_t$ and $N$.</p>
-<p><strong>Corollary (completeness off the cone).</strong> Off $\mathcal S$ the characteristic polynomial is a complete invariant of the similarity class. On $\mathcal S$ exactly two similarity classes share each characteristic polynomial: the scalar class and the Jordan class, or the origin and the nilpotent class at $Q_t=0$. The minimal polynomial separates them.</p>
-<p><em>Proof.</em> This is <em>The Spectrum of a Biquaternion</em>, §<em>The Similarity Classification</em>. Off $\mathcal S$ the eigenvalues are distinct, so the element is diagonalisable with that spectrum. On $\mathcal S$ the scalar class is central and the Jordan class has minimal polynomial $(X-Q_t)^2$.</p>
+<p><strong>Corollary (completeness off the cone).</strong> Off $\mathcal S$ the characteristic polynomial is a complete invariant of the similarity class. On $\mathcal S$ exactly two similarity classes share each characteristic polynomial: the scalar class and the non-semisimple class, or the origin and the nilpotent class at $Q_t=0$. The minimal polynomial separates them.</p>
+<p><em>Proof.</em> This is <em>The Spectrum of a Biquaternion</em>, §<em>The Similarity Classification</em>. Off $\mathcal S$ the eigenvalues are distinct, so the element is diagonalisable with that spectrum. On $\mathcal S$ the scalar class is central and the non-semisimple class has minimal polynomial $(X-Q_t)^2$.</p>
 <p><strong>Remark (the chain).</strong> Each invariant is a function of the next: the norm is the constant term of $p_{\tilde Q}$, and $p_{\tilde Q}$ is determined by $m_{\tilde Q}$, being $m_{\tilde Q}$ when the minimal polynomial has degree two and $m_{\tilde Q}^2$ when it has degree one. Read downward, information is lost: the norm forgets the sum of the eigenvalues, the characteristic polynomial forgets the defect, the minimal polynomial forgets nothing.</p>
 <h3 id="the-two-decompositions">The Two Decompositions</h3>
 <p><strong>Definition (two-term spectral decomposition).</strong> A <strong>two-term spectral decomposition</strong> of $\tilde Q$ is a writing</p>
@@ -809,10 +809,10 @@ $$</p>
 <p>with $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ orthogonal idempotents, $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0$ and $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$.</p>
 <p><strong>Theorem (the eigenbasis follows the discriminant).</strong></p>
 <p>(i) On $\Sigma_{11}\cup\Sigma_{01}$ there is a unique two-term spectral decomposition, with non-trivial idempotents $\tilde\Pi_{\mathrm{id},++}=(\tilde Q-\lambda_- e_t)/(\lambda_+-\lambda_-),\quad \tilde\Pi_{\mathrm{id},--}=(\tilde Q-\lambda_+ e_t)/(\lambda_--\lambda_+)$.
-(ii) On $\Sigma_{10}^{\mathrm{s}}$ the element is scalar and the decomposition has one term.
-(iii) On $\Sigma_{10}^{\mathrm{J}}$ no non-trivial idempotent commutes with $\tilde Q$, so there is no two-term decomposition.
+(ii) On $\Sigma_{10}\cap\{\vec Q=0\}$ the element is scalar and the decomposition has one term.
+(iii) On $\Sigma_{10}\cap\{\vec Q\neq0\}$ no non-trivial idempotent commutes with $\tilde Q$, so there is no two-term decomposition.
 (iv) On $\Sigma_{00}$ the same holds off the origin; at the origin only the trivial one-term writing $0=0\cdot e_t$ exists.</p>
-<p><em>Proof.</em> The first two statements and the last are <em>The Spectrum of a Biquaternion</em>, §<em>The Spectral Decomposition</em>, and <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Three Strata</em>. On $\Sigma_{10}^{\mathrm{J}}$ the minimal polynomial is $(X-Q_t)^2$ and the centraliser is the algebra of dual numbers, whose only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent.</p>
+<p><em>Proof.</em> The first two statements and the last are <em>The Spectrum of a Biquaternion</em>, §<em>The Spectral Decomposition</em>, and <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Conditions inside the Non-Radial Strata</em>. On $\Sigma_{10}\cap\{\vec Q\neq0\}$ the minimal polynomial is $(X-Q_t)^2$ and the centraliser is the algebra of dual numbers, whose only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent.</p>
 <p><strong>Definition (modulus–unit polar decomposition).</strong> A <strong>modulus–unit polar decomposition</strong> of $\tilde Q$ is a writing $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\in\mathbb{C}$, $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ and $\langle\tilde U\rangle_{\natural}=1$.</p>
 <p><strong>Theorem (the polar decomposition follows the norm).</strong> A modulus–unit polar decomposition exists exactly on $\Sigma_{11}\cup\Sigma_{10}$; the modulus is a choice of square root of $\langle\tilde Q\rangle_{\natural}$.</p>
 <p><em>Proof.</em> If $N\neq0$, choose a square root $\varrho\,e^{i\theta_{\mathrm{pha}}}$ and set $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$; then $\langle\tilde U\rangle_{\natural}=1$. If $N=0$ and $\tilde Q\neq0$, no $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$ has $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=0$; at the origin the same equation forces $\varrho\,e^{i\theta_{\mathrm{pha}}}=0$. This is the modulus of <em>The Complete Polar Decomposition of a Regular Biquaternion</em>.</p>
@@ -832,12 +832,12 @@ $$</p>
 <td>yes</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}^{\mathrm{s}}$</td>
+<td>$\Sigma_{10}\cap\{\vec Q=0\}$</td>
 <td>one term</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}^{\mathrm{J}}$</td>
+<td>$\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
 <td>none</td>
 <td>yes</td>
 </tr>
@@ -858,7 +858,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Corollary (the two sharpest witnesses).</strong> $\Sigma_{10}^{\mathrm{J}}$ is invertible with a polar decomposition and no eigenbasis; $\Sigma_{01}$ is a zero divisor with an eigenbasis and no polar decomposition. The two failures are independent, and they occur in opposite mixed sectors. The comparison factor by factor is <em>Relations between Polar Decomposition and Eigenbasis of a Biquaternion</em>.</p>
+<p><strong>Corollary (the two sharpest witnesses).</strong> $\Sigma_{10}\cap\{\vec Q\neq0\}$ is invertible with a polar decomposition and no eigenbasis; $\Sigma_{01}$ is a zero divisor with an eigenbasis and no polar decomposition. The two failures are independent, and they occur in opposite mixed sectors. The comparison factor by factor is <em>Relations between Polar Decomposition and Eigenbasis of a Biquaternion</em>.</p>
 <h3 id="the-two-operator-loci">The Two Operator Loci</h3>
 <p><strong>Theorem (the rank of left multiplication).</strong> The left multiplication $L_{\tilde Q}(\tilde X)=\tilde Q\tilde X$ has complex rank $4$ on $\Sigma_{11}\cup\Sigma_{10}$, rank $2$ on $\Sigma_{01}$ and on $\Sigma_{00}\setminus\{0\}$, and rank $0$ at the origin.</p>
 <p><em>Proof.</em> If $N\neq0$ then $\tilde Q$ is invertible and $L_{\tilde Q}$ is invertible. If $N=0$ and $\tilde Q\neq0$, the rank is $2$ by <em>The Relations of the Four Products</em>, §<em>The Annihilators</em>. At the origin the map is zero.</p>
@@ -895,7 +895,7 @@ $$</p>
 <td>$\Sigma_{10}$</td>
 <td>$4$</td>
 <td>invertible</td>
-<td>nilpotent, zero on $\Sigma_{10}^{\mathrm{s}}$ and of index $3$ on $\Sigma_{10}^{\mathrm{J}}$</td>
+<td>nilpotent, zero on $\Sigma_{10}\cap\{\vec Q=0\}$ and of index $3$ on $\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
@@ -911,7 +911,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Corollary (the two operator loci).</strong> The two-sided operator is singular exactly on the null cone and the inner derivation is nilpotent exactly on the non-radial cone. The two-sided operator and the rank follow the norm and separate the origin from the non-zero nilpotents, but not the scalar line from the Jordan part. The derivation follows the discriminant and separates both pairs of strata: it is zero on the scalar line and at the origin, and of index three on the Jordan part and on the non-zero nilpotents.</p>
+<p><strong>Corollary (the two operator loci).</strong> The two-sided operator is singular exactly on the null cone and the inner derivation is nilpotent exactly on the non-radial cone. The two-sided operator and the rank follow the norm and separate the origin from the non-zero nilpotents, but not the scalar line from the non-scalar part. The derivation follows the discriminant and separates both pairs of strata: it is zero on the scalar line and at the origin, and of index three on the non-scalar part and on the non-zero nilpotents.</p>
 <h3 id="zero-divisor-status-of-the-two-null-strata">Zero-Divisor Status of the Two Null Strata</h3>
 <p><strong>Definition (the three predicates).</strong> An element is <strong>in the null cone</strong> when $N(\tilde Q)=0$; a <strong>zero divisor</strong> when it is non-zero and has a non-zero one-sided annihilator; <strong>invertible</strong> when it has a two-sided inverse.</p>
 <p>The classes are collected below. The last two rows are the unit $e_t$ and the origin, included for contrast.</p>

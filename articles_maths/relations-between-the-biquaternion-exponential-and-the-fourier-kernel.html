@@ -483,12 +483,12 @@ e^{\theta\tilde Q}
 =e^{\theta Q_t}\left(\cos(B\theta)\,e_t+\frac{\sin(B\theta)}{B}\,\vec Q\right),
 $$</p>
 <p>the right-hand side is entire in $B$ and its value at $B=0$ is $e^{\theta Q_t}(e_t+\theta\vec Q)$. The closed form therefore has a limit at the cone even though $B$ and $\tilde{Ζ}$ do not. The kernel $W(t,\omega)$ itself has no limit, because it is a function of a root that does not exist; the combination that the flow uses does.</p>
-<h3 id="the-three-strata">The Three Strata</h3>
-<p>The cone carries three normal forms, those of <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Three Strata</em>, and each has its own exponential.</p>
+<h3 id="the-conditions-inside-the-non-radial-strata">The Conditions inside the Non-Radial Strata</h3>
+<p>The cone carries three normal forms from the conditions of <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Conditions inside the Non-Radial Strata</em>, and each has its own exponential.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Stratum</th>
+<th>Condition</th>
 <th>Normal form</th>
 <th>Exponential</th>
 <th>Root</th>
@@ -497,21 +497,21 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>scalar</td>
+<td>$\vec Q=0$</td>
 <td>$Q_te_t$</td>
 <td>$e^{\theta Q_t}e_t$</td>
 <td>none</td>
 <td>every basis, none canonical</td>
 </tr>
 <tr>
-<td>nilpotent</td>
+<td>$\vec Q\neq0$, $Q_t=0$</td>
 <td>$\vec N$, $\vec N^2=0$</td>
 <td>$e_t+\theta\vec N$</td>
 <td>none</td>
 <td>none</td>
 </tr>
 <tr>
-<td>unipotent</td>
+<td>$\vec Q\neq0$, $Q_t\neq0$</td>
 <td>$Q_t(e_t+\vec Q_{\mathrm{nil}})$, $\vec Q_{\mathrm{nil}}^2=0$</td>
 <td>$e^{\theta Q_t}(e_t+\theta Q_t\vec Q_{\mathrm{nil}})$</td>
 <td>none</td>
@@ -519,13 +519,13 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The scalar stratum is a central character with no direction. The nilpotent stratum is a null translation with no rate. The unipotent stratum is a scaled null translation: a rate and a shear, with no frequency. None of the three has a root of $1$, and none has an oscillatory character.</p>
+<p>A central element is a central character with no direction. A nilpotent element is a null translation with no rate. A unipotent element is a scaled null translation: a rate and a shear, with no frequency. None of the three has a root of $1$, and none has an oscillatory character.</p>
 <h2 id="global-versus-element-attached">Global versus Element-Attached</h2>
 <p><strong>What is canonical.</strong> For a regular element, the pair of eigenspaces $\{E_+,E_-\}$ is unique, and the eigenvalues are determined up to the exchange of the two branches. The vectors inside each eigenspace are a frame group: multiplying a vector of $E_+$ by a non-zero scalar and a vector of $E_-$ by another leaves the eigenspaces unchanged. The normalised Peirce basis of <em>The Eigenbasis of a Radial Biquaternion</em> fixes that frame group; the root-adapted basis of §<em>The Eigenbasis Is a Fourier Basis</em> fixes it differently.</p>
 <p><strong>Every element expands in the basis of a given regular element.</strong> The four vectors of Proposition 2 form a basis of $\mathbb{B}$, so every biquaternion has coordinates in it; the spectral decomposition of the given element is diagonal in those coordinates. This is the sense in which a regular element supplies a frame for the whole algebra — a frame attached to the element, not a frame of the algebra.</p>
 <p><strong>No global eigenbasis.</strong> A basis that diagonalized every $L_{\tilde Q}$ would make any two left multiplications diagonal in one basis, hence would make any two of them commute; then every two elements of $\mathbb{B}$ would commute, which is false. The obstruction is the noncommutativity, not the choice of root.</p>
 <p><strong>No canonical root.</strong> A non-central root of $1$ is moved by an inner automorphism: if $U$ is invertible then $U\tilde{Ζ}U^{-1}$ is again a root of $1$, and it differs from $\tilde{Ζ}$ unless $U$ commutes with $\tilde{Ζ}$. The central roots $\pm e_t$ are fixed by every inner automorphism, but they are not pure and no regular element supplies them. The algebra therefore has no root that is both canonical and available to the dictionary.</p>
-<p><strong>On the cone.</strong> The scalar line has every basis as an eigenbasis and none as a canonical one. The nilpotent and unipotent strata have no eigenbasis. The global statement is the one of the introduction: the eigenbasis exists on the open dense set $B^2\neq0$, is attached to the element, and is not canonical as a global object.</p>
+<p><strong>On the cone.</strong> The central elements have every basis as an eigenbasis and none as a canonical one. The elements with $\vec Q\neq0$ have no eigenbasis. The global statement is the one of the introduction: the eigenbasis exists on the open dense set $B^2\neq0$, is attached to the element, and is not canonical as a global object.</p>
 <h2 id="worked-examples">Worked Examples</h2>
 <p>The table reads five elements through the dictionary. The last three columns record whether the flow is normal, $*$-unitary and self-adjoint.</p>
 <div class="table-scroll"><table>
@@ -698,7 +698,7 @@ $$</p>
 <li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the eigenbasis, the normalised Peirce basis and the Fourier reading of the basis.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the characteristic polynomial and the spectral criterion.</li>
 <li><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a>, for the normality theorem and the orthogonal spectral resolution.</li>
-<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the three strata of the cone.</li>
+<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the conditions inside the Non-Radial strata of the cone.</li>
 <li><a href="special-element-and-peirce-conventions.html">Special Element and Peirce Conventions</a>, for the root glyph, the halving map and the Peirce coordinates.</li>
 <li><a href="the-idempotents-of-the-biquaternion-algebra.html">Idempotents</a>, for the idempotents of the biquaternion algebra and their classification.</li>
 <li><a href="the-bochner-theorem-for-the-biquaternion-transform-the-hermitian-form-and-the-root.html">The Bochner Theorem for the Biquaternion Transform: the Hermitian Form and the Root</a>, for the unitarity criterion of the character.</li>

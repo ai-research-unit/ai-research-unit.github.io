@@ -789,7 +789,7 @@ $$</p>
 $$</p>
 <p>The full modulus–unit statement is <em>Modulus–Unit Polar Decomposition of Split-Complex Numbers</em>, §<em>The Two Factors</em>. On the identity component the polar form writes $Q$ as a positive scale times a unit factor, while the eigenvalue decomposition writes $Q$ as a linear combination of the two idempotents with the eigenvalues $\lambda_\pm=q\pm q'$ as coefficients. The two readings carry the same data: the scale is $r=\sqrt{\lambda_+\lambda_-}$ and the unit factor is $\exp(tj)$, whose eigenvalues are $\exp(\pm t)$.</p>
 <h2 id="degenerate-regimes">Degenerate Regimes</h2>
-<p>The eigenvalue decomposition with distinct eigenvalues requires $q'\neq0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the Jordan and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.</p>
+<p>The eigenvalue decomposition with distinct eigenvalues requires $q'\neq0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the scaled unipotent and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -819,7 +819,7 @@ $$</p>
 <td>$Q=q\cdot1$</td>
 </tr>
 <tr>
-<td>Jordan</td>
+<td>Scaled unipotent</td>
 <td>absent: the algebra is reduced</td>
 <td>—</td>
 <td>—</td>
@@ -865,7 +865,7 @@ Q=2q\,\Pi_{\mathrm{id},++} + 0\cdot\Pi_{\mathrm{id},--}=\lambda_+\Pi_{\mathrm{id
 $$</p>
 <p>even though it is not invertible. This is not a failure of the eigenvalue decomposition: it is the case in which one eigenvalue vanishes. The element is semisimple, with minimal polynomial $X(X-2q)$: this is $X(X-\lambda_+)$ for $Q=2q\Pi_{\mathrm{id},++}$ and $X(X-\lambda_-)$ for $Q=2q\Pi_{\mathrm{id},--}$.</p>
 <h3 id="the-nilpotent-regime">The Nilpotent Regime</h3>
-<p><strong>There are no nonzero nilpotent elements, so there is no Jordan-block regime.</strong></p>
+<p><strong>There are no nonzero nilpotent elements, so there is no defective regime.</strong></p>
 <p>The algebra $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$ is a product of fields, hence reduced: it has <strong>no nonzero nilpotent elements</strong>. Indeed, if $Q^2=0$ then $\lambda_+^2=\lambda_-^2=0$, so $\lambda_+=\lambda_-=0$ and $Q=0$. Therefore the nilpotent (Jordan-block) regime of the biquaternion case has no analogue here. Every element of $\mathbb{C}_{\mathrm{spl}}$ has a squarefree minimal polynomial and is semisimple: $p_Q=(X-\lambda_+)(X-\lambda_-)$ for $q'\neq0$ (which is $X(X-2q)$ in the zero-divisor subcase, where $\{\lambda_+,\lambda_-\}=\{2q,0\}$), and $X-q=X-\lambda_+$ for $q'=0$. The only failure of distinct eigenvalues is the scalar case $q'=0$, where $\lambda_+=\lambda_-=q$.</p>
 <h2 id="remarks">Remarks</h2>
 <ol>
@@ -994,7 +994,7 @@ $$</p>
 <td>$Q=q\cdot1$; refinement $Q=q\Pi_{\mathrm{id},++} + q\Pi_{\mathrm{id},--}$</td>
 </tr>
 <tr>
-<td>Jordan</td>
+<td>Scaled unipotent</td>
 <td>absent: the algebra is reduced</td>
 <td>—</td>
 <td>—</td>

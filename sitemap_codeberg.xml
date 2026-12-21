@@ -814,7 +814,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/two-readings-of-one-transformation-a-comparison.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-null-cone-read-twice-the-speed-limit-and-the-third-law.html</loc>
@@ -6042,7 +6042,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-berry-phase-and-geometric-phases-in-biquaternionic-form_simplified.html</loc>
@@ -6338,7 +6338,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html</loc>
@@ -17734,7 +17734,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-defective-set-of-the-dual-number-algebra.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/relations-between-the-dual-norm-and-non-radiality.html</loc>
@@ -19989,10 +19989,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -20077,6 +20073,42 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-spectrum-of-a-biquaternion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-centraliser-in-the-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-spectral-bases-as-peirce-bases.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-eigenbasis-of-a-radial-biquaternion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-regular-module-in-the-biquaternion-algebra.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -20098,30 +20130,6 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-spectrum-of-a-biquaternion.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-centraliser-in-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-eigenbasis-of-a-radial-biquaternion.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
@@ -21146,7 +21154,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-spectral-strata-and-the-operators-of-mnc.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_maths/the-spin-decomposition-of-mnc.html</loc>

@@ -83,9 +83,9 @@ $$</p>
 <p>The predicates are the ones the partition entry named. The norm $N$ asks whether the element has an invariant magnitude. The vector square $B^{2}$ asks whether its two eigenvalues are separated. On this stratum the first answer is yes and the second is no, and the two answers do not conflict: on the cone the second predicate fails by hypothesis, and the first then reduces to the single condition $Q_t\neq0$.</p>
 <p><strong>The potency name.</strong> The stratum is the <strong>scaled unipotent stratum</strong> $\Sigma_{10}$: every element is $\alpha u$ with $u$ unipotent and $\alpha=Q_t$.</p>
 <p>The first claim is that invertibility and spectral separation are independent. An element here is invertible — it has an inverse, it generates a flow, it admits a logarithm and a polar decomposition — and it has no second eigenvalue. Everything the algebra does with units it still does here; what fails is the one operation that needs two distinct eigenvalues, namely the eigenbasis.</p>
-<p>The second claim is that this stratum has two faces and the predicates cannot see the difference. The scalar line $\tilde Q=Q_te_t$ is semisimple: the eigenvalue is repeated and the element is diagonalisable. The Jordan part $\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^{2}=0$ is defective: the eigenvalue is repeated and the element is a single Jordan block. Both satisfy $N\neq0$ and $B^{2}=0$. The split is by the minimal polynomial, and it is the one place in the arrangement where a stratum's own interior matters more than its boundary.</p>
+<p>The second claim is that this stratum has two faces and the predicates cannot see the difference. The scalar line $\tilde Q=Q_te_t$ is semisimple: the eigenvalue is repeated and the element is diagonalisable. The non-scalar part $\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^{2}=0$ is defective: the eigenvalue is repeated and the element is a single Jordan block. Both satisfy $N\neq0$ and $B^{2}=0$. The split is by the minimal polynomial, and it is the one place in the arrangement where a stratum's own interior matters more than its boundary.</p>
 <p>The third claim is that the scalar line is exactly the centre of the algebra. The semisimple face of the stratum is the centre minus the origin, and not a slice chosen inside it. The consequence is sharp: on the scalar line left multiplication is a scalar operator with a four-dimensional eigenspace, so no basis is preferred, and the frame is not a function of the element. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
-<p>The fourth claim is that the Jordan part is the exceptional point, and that its three symptoms are three theorems. The eigenvalues have coalesced, the eigenbasis has gone, and what survives in its place is a flag. The inverse has a double pole, the exponential is truncated to a term linear in the parameter, and the defect is a direction rather than a magnitude.</p>
+<p>The fourth claim is that the non-scalar part is the exceptional point, and that its three symptoms are three theorems. The eigenvalues have coalesced, the eigenbasis has gone, and what survives in its place is a flag. The inverse has a double pole, the exponential is truncated to a term linear in the parameter, and the defect is a direction rather than a magnitude.</p>
 <p>The fifth claim is that the material share of the stratum is one real line. The vector square is a sum of three real squares on the real slice, so it is definite, so it has no non-zero isotropic vector: no real momentum has $B^{2}=0$ except the momentum at rest. The rest frame is material and the exceptional point is not, and the difference is a sign of a sum of squares.</p>
 <p>The sixth claim is that the stratum has the polar word and lacks the eigenbasis, and that this is the exact complement of the massless stratum. The two mixed strata are the two ways for the two descriptions to fail, and each fails where the other holds.</p>
 <p>The interpretation labels continue the section's sequence. The partition entry carries I.10.a to I.10.l and the mass-in-motion entry carries I.10.m to I.10.x. This entry carries I.10.y and I.10.z, and then two-letter suffixes I.10.aa onwards, so that the letters of the section are exhausted in a stated order rather than restarted in silence.</p>
@@ -171,11 +171,11 @@ $$</p>
 X^{2}-2Q_tX+N,\qquad \Delta_\Phi=4Q_t^{2}-4N=-4B^{2}.
 $$</p>
 <p><strong>So the stratum is the locus of invertible elements with vanishing discriminant.</strong> In the $2\times2$ matrix images of the algebra the same sentence reads: the determinant is non-zero and the discriminant is zero. The two invariants are not the same invariant, and the stratum is the proof: one of them is non-zero while the other vanishes.</p>
-<p>The transversality is generic on the Jordan part and undefined on the scalar line.</p>
+<p>The transversality is generic on the non-scalar part and undefined on the scalar line.</p>
 <p>$$
 \vec\nabla_\Phi N=2(Q_t,\vec Q),\qquad \vec\nabla_\Phi B^{2}=2(0,\vec Q).
 $$</p>
-<p>On the Jordan part both gradients are non-zero and they are proportional only if $Q_t=0$, which cannot happen here; so the two hypersurfaces cross transversally along $\Sigma_{\mathrm{J},10}$. On the scalar line the gradient of $B^{2}$ vanishes, the cone is singular, and the question of transversality does not arise.</p>
+<p>On the non-scalar part both gradients are non-zero and they are proportional only if $Q_t=0$, which cannot happen here; so the two hypersurfaces cross transversally along $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}$. On the scalar line the gradient of $B^{2}$ vanishes, the cone is singular, and the question of transversality does not arise.</p>
 <h3 id="five-descriptions-of-one-condition">Five Descriptions of One Condition</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -228,11 +228,11 @@ $$</p>
 $$</p>
 <p>The cone it sits in is the cone over a conic. The set $\mathcal S=\{B^{2}=0\}$ is the cone in $\mathbb{C}^{4}$ over the smooth conic $\{Q_x^{2}+Q_y^{2}+Q_z^{2}=0\}\subset\mathbb{P}^{2}$, and its vertex is the scalar line. That line is exactly the singular locus of the cone: the gradient of $B^{2}$ vanishes there and nowhere else. The stratum contains the singular locus minus the origin, since a point of the scalar line with $Q_t\neq0$ is in the stratum.</p>
 <p>The stratum is stable under every non-zero complex scalar and under no zero scalar. Multiplication by $0$ sends it to the origin, which is not in the stratum. So it is a cone whose apex has been removed, and the apex belongs to its closure: the closure of the stratum is the whole cone $\mathcal S$, and the part of the closure it does not contain is the nilpotent stratum $\Sigma_{00}$.</p>
-<p>This is where the split in §<em>The Two Regimes</em> comes from. The scalar line is the vertex of the cone and the Jordan part is the smooth part. A stratum whose interior contains a singularity has two behaviours, and this one does: the semisimple face is the vertex and the defective face is the smooth part.</p>
+<p>This is where the split in §<em>The Two Regimes</em> comes from. The scalar line is the vertex of the cone and the non-scalar part is the smooth part. A stratum whose interior contains a singularity has two behaviours, and this one does: the semisimple face is the vertex and the defective face is the smooth part.</p>
 <h3 id="the-split-the-predicates-cannot-see">The Split the Predicates Cannot See</h3>
 <p>A stratum is a pair of truth values, and a truth value is not an interior.</p>
 <p>$$
-\Sigma_{10}=\underbrace{\Sigma_{\mathrm{s},10}}_{\text{semisimple}}\ \sqcup\ \underbrace{\Sigma_{\mathrm{J},10}}_{\text{defective}},
+\Sigma_{10}=\underbrace{\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}}_{\text{semisimple}}\ \sqcup\ \underbrace{\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}}_{\text{defective}},
 \qquad
 \text{both with }N\neq0,\ B^{2}=0 .
 $$</p>
@@ -242,7 +242,7 @@ $$</p>
 <tr>
 <th>question</th>
 <th>the scalar line</th>
-<th>the Jordan part</th>
+<th>the non-scalar part</th>
 </tr>
 </thead>
 <tbody>
@@ -296,17 +296,17 @@ $$</p>
 <h3 id="the-centre-is-the-scalar-line">The Centre Is the Scalar Line</h3>
 <p>The semisimple face of the stratum is the first carrier.</p>
 <p>$$
-\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{B}_{C}\setminus\{0\}=\Sigma_{\mathrm{s},10},\qquad
+\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{B}_{C}\setminus\{0\}=\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\},\qquad
 \mathbb{B}_{C}=\mathbb{C}e_t .
 $$</p>
-<p>The identification is two-sided. Every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, so every one of them is in the stratum; and every element of the scalar line is central. The Jordan part is disjoint from the centre because $\vec Q_{\mathrm{nil}}\neq0$ is not central. So the stratum's two faces separate along the carrier, and the carrier holds the semisimple face and none of the defective one.</p>
+<p>The identification is two-sided. Every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, so every one of them is in the stratum; and every element of the scalar line is central. The non-scalar part is disjoint from the centre because $\vec Q_{\mathrm{nil}}\neq0$ is not central. So the stratum's two faces separate along the carrier, and the carrier holds the semisimple face and none of the defective one.</p>
 <p>Left multiplication on the centre is a scalar operator. For $\tilde Q=Q_te_t$ the operator $L_{\tilde Q}$ is $Q_t$ times the identity on a four-dimensional space, so its eigenspace is the whole algebra. In any idempotent basis the matrix is $Q_tI$, so $L_{\tilde Q}-Q_tI$ has rank zero and its kernel is the whole algebra.</p>
 <h3 id="the-two-regimes">The Two Regimes</h3>
 <p>The stratum splits by the vector part.</p>
 <p>$$
-\Sigma_{10}=\Sigma_{\mathrm{s},10}\sqcup\Sigma_{\mathrm{J},10},\qquad
-\Sigma_{\mathrm{s},10}=\{Q_te_t\},\qquad
-\Sigma_{\mathrm{J},10}=\{Q_te_t+\vec Q_{\mathrm{nil}},\ \vec Q_{\mathrm{nil}}\neq0\}.
+\Sigma_{10}=\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}\sqcup\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\},\qquad
+\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}=\{Q_te_t\},\qquad
+\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}=\{Q_te_t+\vec Q_{\mathrm{nil}},\ \vec Q_{\mathrm{nil}}\neq0\}.
 $$</p>
 <div class="table-scroll"><table>
 <thead>
@@ -320,14 +320,14 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the scalar line $\Sigma_{\mathrm{s},10}$</td>
+<td>the scalar line $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}$</td>
 <td>$1$ complex</td>
 <td>$X-Q_t$</td>
 <td>all of $\mathbb{B}$</td>
 <td>$e_t$, unique; its refinement is not</td>
 </tr>
 <tr>
-<td>the Jordan part $\Sigma_{\mathrm{J},10}$</td>
+<td>the non-scalar part $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}$</td>
 <td>$3$ complex</td>
 <td>$(X-Q_t)^{2}$</td>
 <td>the dual numbers $\mathbb{C}[\tilde Q]$</td>
@@ -335,8 +335,8 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The split is invisible to the two predicates.</strong> Both faces have $N\neq0$ and $B^{2}=0$, so no truth value separates them. What separates them is the minimal polynomial: for the scalar line it is linear, for the Jordan part it is the square of a linear factor.</p>
-<p>The scalar line is closed in the stratum and the Jordan part is open and dense in it. A sequence of Jordan elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the scalar line, and the limit is not in the Jordan part.</p>
+<p><strong>The split is invisible to the two predicates.</strong> Both faces have $N\neq0$ and $B^{2}=0$, so no truth value separates them. What separates them is the minimal polynomial: for the scalar line it is linear, for the non-scalar part it is the square of a linear factor.</p>
+<p>The scalar line is closed in the stratum and the non-scalar part is open and dense in it. A sequence of non-scalar elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the scalar line, and the limit is not in the non-scalar part.</p>
 <h3 id="the-element-and-what-commutes-with-it">The Element and What Commutes With It</h3>
 <p>On the scalar line the element is central and semisimple.</p>
 <p>$$
@@ -402,7 +402,7 @@ $$</p>
 <p>The $1$ is a normalisation, not an eigenvalue. It is the coefficient of $\vec Q_{\mathrm{nil}}$ in the sum $\tilde Q=Q_te+1\cdot\vec Q_{\mathrm{nil}}+0\cdot\vec X+Q_tf$, and it can be changed by rescaling the corner generator while the element stays fixed.</p>
 <p>The form is invariant and the fixing condition is real. The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$; the four products above are. Over forty random conjugations by invertibles of norm one, the transported diagonal form closed to $5.1\times10^{-14}$.</p>
 <h3 id="the-centraliser-is-the-dual-numbers">The Centraliser Is the Dual Numbers</h3>
-<p>On the Jordan part the centraliser is a plane, and it is the dual numbers.</p>
+<p>On the non-scalar part the centraliser is a plane, and it is the dual numbers.</p>
 <p>$$
 \mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}=\mathbb{C}[\varepsilon]/(\varepsilon^{2}),\qquad
 [X,\tilde Q]=0\iff \vec x\times\vec Q_{\mathrm{nil}}=0 .
@@ -419,7 +419,7 @@ p_{\tilde Q}(X)=(X-Q_t)^{2}.
 $$</p>
 <p>The minimal polynomial is the square of a linear factor and the element is not that factor. So the element is a single Jordan block of size two: one eigenvalue, one eigendirection, and no diagonal form.</p>
 <p><strong>The defect is a direction and not a magnitude.</strong> Whether the element is defective depends on one thing only, namely whether $\vec Q_{\mathrm{nil}}$ vanishes; the size of $\vec Q_{\mathrm{nil}}$ is a datum of the element and not of its type. Two elements with the same scalar part and different defects are different elements of the same spectral type, and the type is decided by a vanishing. A quantity whose type is decided by whether it vanishes is a direction: the algebra distinguishes the line and does not distinguish the points along it.</p>
-<p>The defect is not visible to the norm. $N=Q_t^{2}$ does not depend on $\vec Q_{\mathrm{nil}}$ at all. An element of the Jordan part and the scalar element with the same scalar part have the same norm, the same eigenvalue, the same inverse's norm, and different minimal polynomials.</p>
+<p>The defect is not visible to the norm. $N=Q_t^{2}$ does not depend on $\vec Q_{\mathrm{nil}}$ at all. An element of the non-scalar part and the scalar element with the same scalar part have the same norm, the same eigenvalue, the same inverse's norm, and different minimal polynomials.</p>
 <h3 id="what-commutes-with-it-the-dual-numbers">What Commutes With It: the Dual Numbers</h3>
 <p>The centraliser is the plane spanned by the element and the unit, and it is the dual numbers.</p>
 <p>$$
@@ -493,7 +493,7 @@ $$</p>
 L_{\tilde Q}\big|_{\text{basis}}=\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-}),\qquad
 R_{\tilde Q}\big|_{\text{basis}}=\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-}).
 $$</p>
-<p>On the Jordan part the eigenvalue is one number, so both operators are $Q_t$ on their common eigenspace, and that common eigenspace is one line:</p>
+<p>On the non-scalar part the eigenvalue is one number, so both operators are $Q_t$ on their common eigenspace, and that common eigenspace is one line:</p>
 <p>$$
 \dim_{\mathbb{C}}\bigl(\ker(L_{\vec Q_{\mathrm{nil}}})\cap\ker(R_{\vec Q_{\mathrm{nil}}})\bigr)=1,
 \qquad
@@ -513,7 +513,7 @@ $$</p>
 <p>$$
 e^{\theta\tilde Q}=e^{\theta Q_t}\left(e_t+\theta\vec Q_{\mathrm{nil}}\right),
 $$</p>
-<p>which is in the stratum for every $\theta$; but a product of two elements of the Jordan part with different nilpotent directions is generically in $\Sigma_{11}$.</p>
+<p>which is in the stratum for every $\theta$; but a product of two elements of the non-scalar part with different nilpotent directions is generically in $\Sigma_{11}$.</p>
 <h3 id="the-ladder-in-the-power">The Ladder in the Power</h3>
 <p>The powers are polynomial in the power and linear in the defect.</p>
 <p>$$
@@ -549,7 +549,7 @@ $$</p>
 <p>$$
 \Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11},
 $$</p>
-<p>and both alternatives occur. Over 500 random pairs of Jordan elements with independently drawn isotropic directions, 480 left the stratum and landed in $\Sigma_{11}$; over 200 pairs sharing a direction, none left. A pair sharing a direction produces the scalar line exactly when $Q_t+Q'_t=0$, which is the case in which the coefficient of the defect vanishes.</p>
+<p>and both alternatives occur. Over 500 random pairs of non-scalar elements with independently drawn isotropic directions, 480 left the stratum and landed in $\Sigma_{11}$; over 200 pairs sharing a direction, none left. A pair sharing a direction produces the scalar line exactly when $Q_t+Q'_t=0$, which is the case in which the coefficient of the defect vanishes.</p>
 <p>$$
 \tilde Q_2=e_t+\vec e_x+i\vec e_y,\qquad
 \tilde Q=e_t+i\vec e_x+\vec e_y,\qquad
@@ -603,14 +603,14 @@ $$</p>
 <td>exponential in the parameter</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}$, Jordan part</td>
+<td>$\Sigma_{10}$, non-scalar part</td>
 <td>defect, $\vec Q_{\mathrm{nil}}\neq0$</td>
 <td>polynomial, quadratic in the parameter</td>
 </tr>
 </tbody>
 </table></div>
 <p>The first is a tilted axis and the second is a coalesced one. On the open stratum the growth comes from the axis of the element not being aligned with its Hermitian adjoint's; the exponent is $\lVert\vec U\rVert^{2}$ and it is strictly greater than one. Here the axis does not exist and the growth comes from a term that is linear in the parameter, so the norm is a polynomial of degree two in $\theta$ and never exponential.</p>
-<p>A reader who knows only the first kind will misread the second. A growing norm is usually taken as evidence of a complex eigenvalue; on the Jordan part the eigenvalue may be pure imaginary and the norm still grows. What distinguishes the two is the shape of the growth in the parameter, not its presence.</p>
+<p>A reader who knows only the first kind will misread the second. A growing norm is usually taken as evidence of a complex eigenvalue; on the non-scalar part the eigenvalue may be pure imaginary and the norm still grows. What distinguishes the two is the shape of the growth in the parameter, not its presence.</p>
 <h2 id="the-polar-word-and-the-missing-eigenbasis">The Polar Word and the Missing Eigenbasis</h2>
 <p>The stratum has the polar word and lacks the eigenbasis.</p>
 <p>$$
@@ -639,7 +639,7 @@ $$</p>
 <tr>
 <td>two-term spectral writing</td>
 <td>unique</td>
-<td>one term, non-unique refinement; none on the Jordan part</td>
+<td>one term, non-unique refinement; none on the non-scalar part</td>
 <td>unique, with a zero coefficient</td>
 </tr>
 <tr>
@@ -659,13 +659,13 @@ $$</p>
 <p><strong>The two mixed strata are the two ways for a description to fail, and they fail in opposite descriptions.</strong> The massless stratum has the eigenbasis and not the modulus; this stratum has the modulus and not the eigenbasis. Neither failure is a subset of the other, which is the independence of the two predicates at the level of the descriptions rather than at the level of the element.</p>
 <p>So the stratum is the boundary of the two-mode picture in exactly one respect and not in another. It is where the two-term writing loses its uniqueness and then its existence; it is not where the algebra stops being decomposable, because the polar word survives intact.</p>
 <h2 id="the-two-regimes_1">The Two Regimes</h2>
-<p>$\Sigma_{10}$ has two regimes: the scalar line $\tilde Q=q_t e_t$, spectrally the repeated real eigenvalue, and the non-scalar Jordan part, where $B^2=0$ and the element is unipotent up to scale. The material slice meets only the scalar line.</p>
+<p>$\Sigma_{10}$ has two regimes: the scalar line $\tilde Q=q_t e_t$, spectrally the repeated real eigenvalue, and the non-scalar non-scalar part, where $B^2=0$ and the element is unipotent up to scale. The material slice meets only the scalar line.</p>
 <h2 id="comparison-with-the-other-three-strata">Comparison with the Other three strata</h2>
 <p>$\Sigma_{10}$ has real dimension $6$, against $8$ for $\Sigma_{11}$ and $4$ for $\Sigma_{00}$. It shares with $\Sigma_{11}$ the non-vanishing of $N$ and with $\Sigma_{00}$ the Non-Radiality; it is the only stratum on which the spectral decomposition exists while the polar word fails.</p>
 <h2 id="consequences">Consequences</h2>
 <p>An element of $\Sigma_{10}$ is invertible with a single repeated non-zero eigenvalue; it has no eigenbasis in the generic case, its powers grow polynomially, and its inverse exists by the truncated geometric series.</p>
 <h2 id="the-generators-the-eigenvalues-and-the-element">The Generators, the Eigenvalues, and the Element</h2>
-<p>The operators on the stratum are the scalar generators plus the nilpotent Jordan part; the eigenvalues are the repeated scalar, and the Jordan coefficient is the second datum of the element.</p>
+<p>The operators on the stratum are the scalar generators plus the nilpotent non-scalar part; the eigenvalues are the repeated scalar, and the Jordan coefficient is the second datum of the element.</p>
 <h2 id="the-hermitian-subspace">The Hermitian Subspace</h2>
 <p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
 <p>$$
@@ -700,7 +700,7 @@ $$</p>
 $$</p>
 <p>The unipotent shape is $u=e_t$, the coefficient is $Q_t=iq'_t$, the spectrum is the repeated eigenvalue $\{iq'_t\}$, and $N=-q'_t{}^2&lt;0$. Multiplication by $-i$ returns $i q'_t e_t\mapsto q'_t e_t$.</p>
 <p>The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
-<p>The non-scalar Jordan part of the stratum has $\vec Q\neq0$ and $B^2=0$; it needs at least one real and one imaginary vector component and is therefore not in either pure stratum. The two pure intersections are the real and imaginary punctured scalar axes; the remaining points of the scalar line $\mathbb{C}^{\times}e_t$, with both a real and an imaginary scalar part, are mixed.</p>
+<p>The non-scalar non-scalar part of the stratum has $\vec Q\neq0$ and $B^2=0$; it needs at least one real and one imaginary vector component and is therefore not in either pure stratum. The two pure intersections are the real and imaginary punctured scalar axes; the remaining points of the scalar line $\mathbb{C}^{\times}e_t$, with both a real and an imaginary scalar part, are mixed.</p>
 <h2 id="the-material-slice">The Material Slice</h2>
 <p>The material part of this stratum is read in <a href="the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html">The Regular Non-Radial Stratum in the Material Sector: Mass at Rest</a>.</p>
 <h2 id="the-informational-slice">The Informational Slice</h2>
@@ -760,9 +760,9 @@ $$</p>
 <p>The centre also collects the whole singular locus of the spectral cone. The vertex of the cone is where the two eigenvalues meet and where the gradient of $B^{2}$ vanishes; that vertex is this carrier. So the stratum's only singularity and its semisimple face are the same set, which is why the split into two regimes is geometric and not arithmetic.</p>
 <p>The boundary. <em>Rest frame</em> names a point of the centre only after the material chart identifies $Q_t$ with $im$; off the two real lines of the centre the element has a complex scalar part and no mass.</p>
 <h3 id="i10ab-one-mode-is-not-two-particles-of-equal-mass">I.10.ab — One Mode Is Not Two Particles of Equal Mass</h3>
-<p>Read: a repeated eigenvalue $Q_t$ of multiplicity two, with one eigendirection on the Jordan part.</p>
+<p>Read: a repeated eigenvalue $Q_t$ of multiplicity two, with one eigendirection on the non-scalar part.</p>
 <p>Counting eigenvalues counts modes of one element. On the open stratum the two eigenvalues are two null components of one element and not two objects; here there is one eigenvalue and one mode, and a count of two would require two independent data.</p>
-<p>The algebraic test is the number of coefficients, not the multiplicity of the root. The open stratum has two coefficients, tied by the trace and the norm; the scalar line has a one-term writing with a non-unique refinement; the Jordan part has none. Multiplicity counts the root, not the writing.</p>
+<p>The algebraic test is the number of coefficients, not the multiplicity of the root. The open stratum has two coefficients, tied by the trace and the norm; the scalar line has a one-term writing with a non-unique refinement; the non-scalar part has none. Multiplicity counts the root, not the writing.</p>
 <p>The reading is a warning about a common inference. A degenerate spectrum looks like two states at the same energy, and the algebra says the opposite: one state, one direction, and a defect. A degeneracy of eigenvalues in this algebra is a coalescence of eigendirections, and the number of eigendirections has gone down while the number of eigenvalues stayed at one.</p>
 <p>The boundary. The statement is about the element. A module can carry a two-dimensional degenerate subspace; the algebra constrains the operator and not the dimension of a state space.</p>
 <h3 id="i10ac-the-exceptional-point-is-where-the-eigenbasis-disappears">I.10.ac — The Exceptional Point Is Where the Eigenbasis Disappears</h3>
@@ -810,7 +810,7 @@ $$</p>
 <h2 id="the-limits">The Limits</h2>
 <p>The rest-frame reading needs the material chart. <em>Rest frame</em> is the name of a four-momentum with vanishing spatial part, and a four-momentum is a point of the material sector. In the full algebra the scalar line is the centre minus the origin, and calling it a rest frame is an identification.</p>
 <p>The exceptional-point reading is conditional on the operator reading. It says what happens to $L_{\tilde Q}$ and $R_{\tilde Q}$ when the eigenvalues coalesce. It is not a claim that a physical generator is defective, and it supplies no perturbation theory beyond the splitting law.</p>
-<p>The Jordan part is not material. A real four-momentum with $B^{2}=0$ has $\vec p=0$ and lies on the scalar line; the Jordan part needs a complex isotropic spatial vector. So the exceptional point is a complexified regime, and a construction that keeps every quantity real cannot reach it.</p>
+<p>The non-scalar part is not material. A real four-momentum with $B^{2}=0$ has $\vec p=0$ and lies on the scalar line; the non-scalar part needs a complex isotropic spatial vector. So the exceptional point is a complexified regime, and a construction that keeps every quantity real cannot reach it.</p>
 <p>The repeated eigenvalue is not a degeneracy of a state space. A repeated eigenvalue is one element with one eigenvalue and, off the scalar line, one eigendirection. It says nothing about the dimension of a module or about how many states share an energy.</p>
 <p>The growth is not amplification of a signal. The Hermitian norm is a norm on the algebra. Its polynomial growth is a statement about the size of the flow of one element, and it is not a statement about the growth of a probability, an amplitude or an instability.</p>
 <p><strong>The identity is in the stratum, so the stratum is not the locus of the defective.</strong> The element that does nothing has a repeated eigenvalue, no defect, and sits in this stratum. Any reading of <em>degenerate</em> as <em>pathological</em> is refuted by $e_t$.</p>
@@ -828,9 +828,9 @@ $$</p>
 <ul>
 <li>$\Sigma_{10}=\{N\neq0,\ B^{2}=0\}$ is the spectral cone minus the null cone: connected, of complex dimension three and real dimension six, a cone with its apex removed, not simply connected.</li>
 <li>Its elements are exactly the invertibles with a repeated eigenvalue $Q_t$, and on the cone $N=Q_t^{2}$, $\Delta_\Phi=-4B^{2}$.</li>
-<li>The stratum splits into the semisimple scalar line $\Sigma_{\mathrm{s},10}$ and the defective Jordan part $\Sigma_{\mathrm{J},10}$; the split is by the minimal polynomial and is invisible to the two predicates.</li>
+<li>The stratum splits into the semisimple scalar line $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}$ and the defective non-scalar part $\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}$; the split is by the minimal polynomial and is invisible to the two predicates.</li>
 <li>The scalar line is exactly the centre minus the origin: $L_{\tilde Q}=R_{\tilde Q}=Q_t\mathrm{id}$, the eigenspace is the whole algebra, and every two-term writing is non-unique.</li>
-<li>On the Jordan part the centraliser is the dual numbers, its only idempotents are $0$ and $e_t$, and no non-trivial corner decomposition is attached to the element.</li>
+<li>On the non-scalar part the centraliser is the dual numbers, its only idempotents are $0$ and $e_t$, and no non-trivial corner decomposition is attached to the element.</li>
 <li>A chosen idempotent gives the corner block $J_2(Q_t)$; the flag is the invariant and the splitting of the flag is the representative.</li>
 <li>The one-sided eigenspaces have dimension two each and their joint eigenspace is the line $\mathbb{C}\vec Q_{\mathrm{nil}}$: no joint eigenbasis exists.</li>
 <li>The powers are $Q_t^{n}e_t+nQ_t^{n-1}\vec Q_{\mathrm{nil}}$, the inverse is $Q_t^{-1}e_t-Q_t^{-2}\vec Q_{\mathrm{nil}}$, and the inverse has a double pole in the scalar part.</li>
@@ -858,12 +858,12 @@ $$</p>
 <td>the stratum, the third of the five parts of the section</td>
 </tr>
 <tr>
-<td>$\Sigma_{\mathrm{s},10}=\mathbb{C}^{\times}e_t$</td>
+<td>$\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}=0\}=\mathbb{C}^{\times}e_t$</td>
 <td>the scalar line, the semisimple face</td>
 </tr>
 <tr>
-<td>$\Sigma_{\mathrm{J},10}$</td>
-<td>the Jordan part, $\vec Q_{\mathrm{nil}}^{2}=0$, $\vec Q_{\mathrm{nil}}\neq0$</td>
+<td>$\Sigma_{10}\cap\{\vec Q_{\mathrm{nil}}\neq0\}$</td>
+<td>the non-scalar part, $\vec Q_{\mathrm{nil}}^{2}=0$, $\vec Q_{\mathrm{nil}}\neq0$</td>
 </tr>
 <tr>
 <td>$Q_t$</td>

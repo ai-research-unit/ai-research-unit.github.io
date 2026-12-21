@@ -716,7 +716,7 @@ $$</p>
 <p>$$
 \mathsf M(\tilde Q)=\mathsf M(\tilde H)\,\mathsf M(\tilde V),
 $$</p>
-<p>with $\mathsf M(\tilde H)$ positive definite of determinant $\varrho^2$ and $\mathsf M(\tilde V)$ $*$-unitary. The matrix factorization is the polar decomposition of $\mathrm{GL}_2(\mathbb{C})$. It does not require diagonalizability, which is why it survives on the Jordan part.</p>
+<p>with $\mathsf M(\tilde H)$ positive definite of determinant $\varrho^2$ and $\mathsf M(\tilde V)$ $*$-unitary. The matrix factorization is the polar decomposition of $\mathrm{GL}_2(\mathbb{C})$. It does not require diagonalizability, which is why it survives on the non-scalar part.</p>
 <h3 id="the-unipotent-product">The Unipotent Product</h3>
 <p>The element is unipotent up to its scalar. Let</p>
 <p>$$
@@ -735,7 +735,7 @@ $$</p>
 \tilde H\tilde V=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U=Q_t\bigl(e_t+\vec Q_{\mathrm{nil}}\bigr),
 $$</p>
 <p>which is $Q_t$ times a unipotent element. This is the sector condition in the pairing.</p>
-<p><strong>Proposition (the factors are not unipotent).</strong> On the Jordan part, neither $\tilde H$ nor $\tilde V$ is unipotent. The positive factor has eigenvalues $\varrho e^{\pm\theta_{\mathrm{bst}}/2}$, and the $*$-unitary factor has eigenvalues $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{rot}}/2)}$. Their product has the double eigenvalue $\varepsilon$.</p>
+<p><strong>Proposition (the factors are not unipotent).</strong> On the non-scalar part, neither $\tilde H$ nor $\tilde V$ is unipotent. The positive factor has eigenvalues $\varrho e^{\pm\theta_{\mathrm{bst}}/2}$, and the $*$-unitary factor has eigenvalues $e^{i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{rot}}/2)}$. Their product has the double eigenvalue $\varepsilon$.</p>
 <p><em>Proof.</em> The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{bst}}/2}$ because it is positive of unit norm; the eigenvalues of $\tilde u_{\mathrm r}$ are $e^{\pm i\theta_{\mathrm{rot}}/2}$ because it is a unit real quaternion; the phase shifts them by $e^{i\theta_{\mathrm{pha}}}$. The product is $\tilde U$, whose only eigenvalue is $\varepsilon$.</p>
 <p>The factors are diagonalizable, and the product is not. They cannot commute: if they did, their product would be normal and hence diagonalizable, contradicting the non-scalar Jordan block. The non-commutativity of $\tilde H$ and $\tilde V$ is therefore exactly the defect of the element, read in the Cartan pairing.</p>
 <h3 id="the-two-signs">The Two Signs</h3>
@@ -790,7 +790,7 @@ $$</p>
 \bigl(\tilde H\tilde V-e_t\bigr)^2
 =\bigl(\vec e_x+i\vec e_y\bigr)^2=0.
 $$</p>
-<p>The factors do not commute. Their commutator is nonzero, and its size measures the Jordan defect. The example is the smallest one in which the Cartan pairing is nontrivial: the positive factor is not scalar and the $*$-unitary factor is not central, while the product is defective.</p>
+<p>The factors do not commute. Their commutator is nonzero, and its size measures the defect. The example is the smallest one in which the Cartan pairing is nontrivial: the positive factor is not scalar and the $*$-unitary factor is not central, while the product is defective.</p>
 <h3 id="what-the-wall-changes">What the Wall Changes</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -994,7 +994,7 @@ $$</p>
 </tr>
 <tr>
 <td>commutator</td>
-<td>nonzero on the Jordan part</td>
+<td>nonzero on the non-scalar part</td>
 </tr>
 <tr>
 <td>availability</td>

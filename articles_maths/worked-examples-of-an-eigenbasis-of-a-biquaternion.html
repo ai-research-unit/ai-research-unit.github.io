@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Worked Examples of an Eigenbasis of a Biquaternion — Biquaternion Universe</title>
-  <meta name="description" content="This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of eight biquaternions, one after another. The eight…">
+  <meta name="description" content="This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of six biquaternions, one after another: five in and…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="worked-examples-of-an-eigenbasis-of-a-biquaternion"><strong>Worked Examples of an Eigenbasis of a Biquaternion</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of eight biquaternions, one after another. The eight elements are those of <em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, so that the spectral data and the polar data can be read side by side. The decomposition and the eigenprojections are those of <em>The Biquaternion Eigenvalue Decomposition</em>, §<em>The Eigenprojectors</em>; the existence of the eigenbasis is proved in <em>The Spectrum of a Biquaternion</em>; its construction and the nilpotents are those of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Corners and the Nilpotents</em> and §<em>The Eigenbasis</em>; no definition or proof is repeated.</p>
+<p>This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of six biquaternions, one after another: five in $\Sigma_{11}$ and one in $\Sigma_{01}$. The five $\Sigma_{11}$ elements are among those of <em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, so that the spectral data and the polar data can be read side by side. The Non-Radial elements have no eigenbasis and are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>. The decomposition and the eigenprojections are those of <em>The Biquaternion Eigenvalue Decomposition</em>, §<em>The Eigenprojectors</em>; the existence of the eigenbasis is proved in <em>The Spectrum of a Biquaternion</em>; its construction and the nilpotents are those of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Corners and the Nilpotents</em> and §<em>The Eigenbasis</em>; no definition or proof is repeated. In the Peirce reading of <em>The Spectral Bases as Peirce Bases</em>, each computed eigenbasis is a normalised Peirce basis of the spectral pair.</p>
 <p>Each case is read from the four complex coordinates $Q_t,Q_x,Q_y,Q_z$ of $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. Write</p>
 <p>$$
 B^2=Q_x^2+Q_y^2+Q_z^2,
@@ -90,60 +90,50 @@ $$</p>
 \qquad
 \tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}.
 $$</p>
-<p>The eight cases cover five Radial elements with $B\neq0$, two Non-Radial elements with $B=0$ and $\vec Q\neq0$, and the scalar $e_t$. In the tables, <em>distinct</em> names the Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) regime, and <em>Jordan</em> and <em>scalar</em> name the two Non-Radial ($B^2=0$) regimes. In the eigenbasis a general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}$, with the matrix $\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}$; its two columns are the two spinors.</p>
+<p>The six cases cover five elements in $\Sigma_{11}$ and one in $\Sigma_{01}$; every case has $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and therefore an eigenbasis. In the tables, <em>apotent</em> names $\Sigma_{11}$ and <em>scaled idempotent</em> names $\Sigma_{01}$. In the eigenbasis a general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}$, with the matrix $\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}$; its two columns are the two spinors.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Regime</th>
+<th>Stratum</th>
 <th>Case</th>
 <th>Spectral reading</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Distinct, vector part along $\vec e_x$</td>
+<td>$\Sigma_{11}$, vector part along $\vec e_x$</td>
 <td>$\vec e_x$</td>
 <td>$B=1$, $\lambda_\pm=\pm i$</td>
 </tr>
 <tr>
-<td>Distinct, same direction</td>
+<td>$\Sigma_{11}$, same direction</td>
 <td>$\frac{1}{\sqrt2}(e_t+\vec e_x)$</td>
 <td>$B=\frac{1}{\sqrt2}$, $\lambda_\pm=\frac{1\pm i}{\sqrt2}$</td>
 </tr>
 <tr>
-<td>Distinct, real eigenvalues</td>
+<td>$\Sigma_{11}$, real eigenvalues</td>
 <td>$\sqrt2\,e_t+i\vec e_x$</td>
 <td>$B=i$, $\lambda_+=\sqrt2-1$, $\lambda_-=\sqrt2+1$</td>
 </tr>
 <tr>
-<td>Distinct, same direction</td>
+<td>$\Sigma_{11}$, same direction</td>
 <td>$\bigl(1-\frac{i}{\sqrt2}\bigr)e_t+\bigl(1+\frac{i}{\sqrt2}\bigr)\vec e_x$</td>
 <td>$B=1+\frac{i}{\sqrt2}$, $\lambda_+=a(1+i)$, $\lambda_-=b(1-i)$</td>
 </tr>
 <tr>
-<td>Distinct, generic direction</td>
+<td>$\Sigma_{11}$, generic direction</td>
 <td>$\bigl(1-\frac{i}{2}\bigr)e_t+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z$</td>
 <td>$B=\sqrt{\frac14+i}$, $\lambda_\pm=1-\frac{i}{2}\pm iB$</td>
 </tr>
 <tr>
-<td>Scalar</td>
-<td>$e_t$</td>
-<td>$B=0$, $\lambda_\pm=1$</td>
-</tr>
-<tr>
-<td>Jordan</td>
-<td>$e_t+\vec e_y+\frac{i}{\sqrt2}\vec e_x+\frac{i}{\sqrt2}\vec e_z$</td>
-<td>$B=0$, $\lambda_\pm=1$</td>
-</tr>
-<tr>
-<td>Jordan</td>
-<td>$(1+i)e_t+\vec e_x+i\vec e_y$</td>
-<td>$B=0$, $\lambda_\pm=1+i$</td>
+<td>Scaled idempotent, $\Sigma_{01}$</td>
+<td>$e_t+i\vec e_x$</td>
+<td>$B=i$, $\lambda_+=0$, $\lambda_-=2$</td>
 </tr>
 </tbody>
 </table></div>
 <p>Here $a=1-\frac{1}{\sqrt2}$ and $b=1+\frac{1}{\sqrt2}$.</p>
-<p><strong>The plan.</strong> The method is stated once (§<em>The Method</em>). The eight cases follow (§<em>The Eight Cases</em>), each with its coordinates, its spectrum, its eigenprojections, its nilpotents when they exist, its eigenbasis and its matrix. The summary collects the results in three tables and reads the patterns across the cases (§<em>Summary</em>).</p>
+<p><strong>The plan.</strong> The method is stated once (§<em>The Method</em>). The six cases follow (§<em>The Six Cases</em>), each with its coordinates, its spectrum, its eigenprojections, its nilpotents, its eigenbasis and its matrix. The summary collects the results in three tables and reads the patterns across the cases (§<em>Summary</em>). The Non-Radial pair and the scalar line are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
 <h2 id="the-method">The Method</h2>
 <h3 id="the-coordinates-and-the-spectrum">The Coordinates and the Spectrum</h3>
 <p>For $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ the four complex coordinates are $Q_t,Q_x,Q_y,Q_z$, and the vector part is $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with square</p>
@@ -210,8 +200,8 @@ $$
 (1+i)e_t+\vec e_x+i\vec e_y+\vec e_z=(1+2i)\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}.
 $$
 The scalar-vector form confirms it: $\frac{\lambda_++\lambda_-}{2}e_t+\frac{\lambda_+-\lambda_-}{2}\vec{Ζ}=(1+i)e_t+i\vec{Ζ}=\tilde Q$.</p>
-<h3 id="the-peirce-corners-and-the-nilpotents">The Peirce Corners and the Nilpotents</h3>
-<p>The Peirce corners relative to $\tilde\Pi_{\mathrm{id},++}$ are</p>
+<h3 id="the-spectral-corners-and-the-nilpotents">The Spectral Corners and the Nilpotents</h3>
+<p>The spectral corners relative to $\tilde\Pi_{\mathrm{id},++}$ are</p>
 <p>$$
 \mathbb{B}_{++}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++},
 \qquad
@@ -281,7 +271,7 @@ $$</p>
 \mu\in\mathbb{C}^{\times}.
 $$</p>
 <p><em>The Eigenbasis of a Radial Biquaternion</em> fixes one representative uniformly, by the symmetric closed form and its axis chart. The examples with $B\neq0$ below choose the auxiliary vector $\tilde Q_1$ case by case, so their representatives differ from that one by the rescaling above. The idempotents, the spectrum and the diagonal form do not depend on the choice.</p>
-<p><strong>The shared solution for $\vec Q=Q_x\vec e_x$.</strong> For cases 2 to 5 the vector part is along $\vec e_x$, so</p>
+<p><strong>The shared solution for $\vec Q=Q_x\vec e_x$.</strong> For cases 1 to 4 the vector part is along $\vec e_x$, so</p>
 <p>$$
 \vec{Ζ}=-i\vec e_x,
 \qquad
@@ -309,6 +299,7 @@ $$</p>
 $$</p>
 <p>The pair is the same for the four elements, because it depends only on $\vec{Ζ}$, not on the eigenvalues.</p>
 <h3 id="the-eigenbasis">The Eigenbasis</h3>
+<p><strong>Peirce reading.</strong> The four elements below are the Peirce basis of the spectral pair (<em>The Spectral Bases as Peirce Bases</em>).</p>
 <p>The four elements</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},++},
@@ -333,7 +324,7 @@ $$</p>
 <p>$$
 \operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-).
 $$</p>
-<p>Because each eigenvalue occurs twice, the eigenbasis is not unique: any basis of the $\lambda_+$-eigenspace together with any basis of the $\lambda_-$-eigenspace is an eigenbasis. Write $\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ for the Peirce eigenbasis, normalised by $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$: the two idempotents are the spectral idempotents of $\tilde Q$, and the two nilpotents are an admissible pair, determined up to the reciprocal rescaling.</p>
+<p>Because each eigenvalue occurs twice, the eigenbasis is not unique: any basis of the $\lambda_+$-eigenspace together with any basis of the $\lambda_-$-eigenspace is an eigenbasis. Write $\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ for the corner eigenbasis, normalised by $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$: the two idempotents are the spectral idempotents of $\tilde Q$, and the two nilpotents are an admissible pair, determined up to the reciprocal rescaling.</p>
 <p>The two minimal left ideals are</p>
 <p>$$
 S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-+},
@@ -345,9 +336,9 @@ $$</p>
 \mathbb{B}=S_+\oplus S_-.
 $$</p>
 <p>On $S_+$ the eigenbasis is $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$, with eigenvalues $\lambda_+$ and $\lambda_-$; on $S_-$ it is $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$, with eigenvalues $\lambda_+$ and $\lambda_-$. Each is an eigenbasis with distinct eigenvalues, because $B\neq0$.</p>
-<p>The spaces $S_\pm$ are the spinor spaces, the Peirce carriers and here the minimal left ideals. They are not the eigenspaces of $L_{\tilde Q}$: the $\lambda_+$-eigenspace is the right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-}$, and the $\lambda_-$-eigenspace is $\tilde\Pi_{\mathrm{id},--}\mathbb{B}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$. The spaces $S_\pm$ are the eigenspaces of right multiplication $R_{\tilde Q}$. This basis is an eigenbasis of $L_{\tilde Q}$; on each $S_\pm$, $L_{\tilde Q}$ carries both eigenvalues, while $R_{\tilde Q}$ is scalar. The side of the multiplication is the whole difference. The labels first and second are fixed by the convention $\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2$; replacing $B$ by $-B$ exchanges them.</p>
-<h3 id="spinors-and-the-math137-model">Spinors and the $2\times2$ Model</h3>
-<p>A spinor of the first Peirce copy is an element of $S_+$,</p>
+<p>The spaces $S_\pm$ are the spinor spaces, the spinor carriers and here the minimal left ideals. They are not the eigenspaces of $L_{\tilde Q}$: the $\lambda_+$-eigenspace is the right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-}$, and the $\lambda_-$-eigenspace is $\tilde\Pi_{\mathrm{id},--}\mathbb{B}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$. The spaces $S_\pm$ are the eigenspaces of right multiplication $R_{\tilde Q}$. This basis is an eigenbasis of $L_{\tilde Q}$; on each $S_\pm$, $L_{\tilde Q}$ carries both eigenvalues, while $R_{\tilde Q}$ is scalar. The side of the multiplication is the whole difference. The labels first and second are fixed by the convention $\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2$; replacing $B$ by $-B$ exchanges them.</p>
+<h3 id="spinors-and-the-math140-model">Spinors and the $2\times2$ Model</h3>
+<p>A spinor of the first spinor copy is an element of $S_+$,</p>
 <p>$$
 \zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+},
 \qquad
@@ -357,7 +348,7 @@ $$</p>
 <p>$$
 \tilde Q\zeta_+=\lambda_+Q_{2,11}\tilde\Pi_{\mathrm{id},++}+\lambda_-Q_{2,21}\vec\Pi_{\mathrm{nil},-+}.
 $$</p>
-<p>A spinor of the second Peirce copy is an element of $S_-$,</p>
+<p>A spinor of the second spinor copy is an element of $S_-$,</p>
 <p>$$
 \zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}\tilde\Pi_{\mathrm{id},--},
 \qquad
@@ -368,7 +359,7 @@ $$</p>
 \tilde Q\zeta_-=\lambda_+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}\lambda_-Q_{2,22}\tilde\Pi_{\mathrm{id},--}.
 $$</p>
 <p>The same diagonal matrix $\operatorname{diag}(\lambda_+,\lambda_-)$ acts on the coordinates of both spinor spaces.</p>
-<p>Every element of $\mathbb{B}$ splits as $\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},++}+\tilde Q_2\tilde\Pi_{\mathrm{id},--}$, a spinor of the first Peirce copy plus a spinor of the second Peirce copy. A general element is therefore a pair of spinors, not a spinor.</p>
+<p>Every element of $\mathbb{B}$ splits as $\tilde Q_2=\tilde Q_2\tilde\Pi_{\mathrm{id},++}+\tilde Q_2\tilde\Pi_{\mathrm{id},--}$, a spinor of the first spinor copy plus a spinor of the second spinor copy. A general element is therefore a pair of spinors, not a spinor.</p>
 <p>The assignment</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},++}\longmapsto E_{11},
@@ -441,80 +432,34 @@ $$</p>
 \qquad
 \mathsf M_2(\tilde Q)=\lambda_+\rho_++\lambda_-\rho_-.
 $$</p>
-<h3 id="the-regimes">The Regimes</h3>
+<h3 id="the-two-radial-strata">The Two Radial Strata</h3>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Spectral regime</th>
-<th>Condition</th>
-<th>Spectrum</th>
-<th>Eigenbasis</th>
+<th>stratum</th>
+<th>condition</th>
+<th>spectrum</th>
+<th>eigenbasis</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Radial (distinct)</td>
-<td>$B\neq0$</td>
-<td>$\lambda_+\neq\lambda_-$</td>
-<td>the Peirce eigenbasis; unique up to the reciprocal rescaling of $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$ and the exchange from $B\mapsto-B$</td>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$</td>
+<td>$\lambda_+\neq\lambda_-$, both non-zero</td>
+<td>the corner eigenbasis; unique up to the reciprocal rescaling of $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$ and the exchange from $B\mapsto-B$</td>
 </tr>
 <tr>
-<td>Non-Radial (Jordan)</td>
-<td>$B=0$, $\vec Q\neq0$</td>
-<td>$\lambda_+= \lambda_-=Q_t$</td>
-<td>none: the eigenspace is two-dimensional</td>
-</tr>
-<tr>
-<td>Non-Radial (scalar)</td>
-<td>$B=0$, $\vec Q=0$</td>
-<td>$\lambda_+= \lambda_-=Q_t$</td>
-<td>every basis</td>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$</td>
+<td>$\lambda_+\neq\lambda_-$, one of them zero</td>
+<td>the same corner eigenbasis; the element is a zero divisor</td>
 </tr>
 </tbody>
 </table></div>
-<p>In the Jordan regime, write $\tilde Q=Q_te_t+\vec N$ with $\vec N=\vec Q$ and $\vec N^2=0$. The minimal polynomial is $(X-Q_t)^2$. When $Q_t\neq0$ the element is unipotent up to the scalar $Q_t$; when $Q_t=0$ it is nilpotent. In both subcases the eigenspace is $\ker L_{\vec N}$, of dimension two. A two-dimensional eigenspace in a four-dimensional algebra is not a basis of eigenvectors, so there is no eigenbasis. In the scalar regime the operator is $Q_t\,\mathrm{id}$, every nonzero vector is an eigenvector, and every basis is an eigenbasis; the construction of the eigenbasis does not apply because $\vec{Ζ}$ is undefined.</p>
-<h2 id="the-eight-cases">The Eight Cases</h2>
-<h3 id="case-1-the-identity">Case 1: The Identity</h3>
-<p><strong>Coordinates.</strong> For $\tilde Q=e_t$,</p>
-<p>$$
-Q_t=1,
-\qquad
-Q_x=Q_y=Q_z=0,
-\qquad
-B=0,
-\qquad
-\langle\tilde Q\rangle_{\natural}=1.
-$$</p>
-<p><strong>The scalar regime.</strong> The vector part vanishes, so the element is the scalar $1$. The two eigenvalues coincide, $\lambda_\pm=1$, and the left multiplication is the identity:</p>
-<p>$$
-L_{\tilde Q}=\mathrm{id}.
-$$</p>
-<p>Every nonzero vector is an eigenvector, every basis is an eigenbasis, and the eigenspace is the whole algebra, of dimension four. There is no eigenbasis attached to $\tilde Q$, because the root $\vec{Ζ}=-i\vec Q/B$ is undefined. The standard Peirce pair $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ is a choice; in it the matrix of $L_{\tilde Q}$ is the identity.</p>
-<p><strong>Spinors.</strong> There is no distinguished spinor pair: $B=0$, the two eigenvalues coincide, and the eigenspace is two-dimensional, so $\tilde Q$ selects no pair of complementary minimal left ideals. A general element still has two spinor components in the fixed Peirce basis. With
-$$
-\mathsf M_2(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix},
-$$
-the first column $(Q_{2,11},Q_{2,21})$ is the spinor in the first Peirce carrier and the second column $(Q_{2,12},Q_{2,22})$ is the spinor in the second. Their matrices are
-$$
-\mathsf M_2(\zeta_+)=\begin{pmatrix}Q_{2,11}&amp;0\\Q_{2,21}&amp;0\end{pmatrix},
-\qquad
-\mathsf M_2(\zeta_-)=\begin{pmatrix}0&amp;Q_{2,12}\\0&amp;Q_{2,22}\end{pmatrix}.
-$$ In the special case
-$$
-\mathsf M_2(\tilde Q)=\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix},
-$$
-the two columns are $(1,0)$ and $(0,1)$. Both columns are eigenvectors with eigenvalue $1$: every idempotent is an eigenprojection, so every pair of complementary minimal left ideals is a pair of spinor spaces.</p>
-<p><strong>Matrix.</strong> In the fixed model,</p>
-<p>$$
-\mathsf M_2(\tilde Q)=I_2,
-\qquad
-\mathrm{tr}\,\mathsf M_2(\tilde Q)=2,
-\qquad
-\det=1.
-$$</p>
-<p>The eigenprojections of the matrix are not unique: the spectral projector of the only eigenvalue is $I_2$, and every decomposition of $I_2$ into two complementary idempotents is a choice.</p>
-<p><strong>Consequences.</strong> $\tilde Q^2=e_t$ and $\tilde Q^{-1}=e_t$. The case is the trivial eigenbasis: the algebra is already diagonal, and the element does not select a basis.</p>
-<h3 id="case-2-a-pure-vector-of-the-unit-sphere">Case 2: A Pure Vector of the Unit Sphere</h3>
+<p>The Non-Radial pair $B^2=0$ has no eigenbasis: its two mixed cases and the boundary are <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
+<h2 id="the-six-cases">The Six Cases</h2>
+<h3 id="case-1-a-pure-vector-of-the-unit-sphere">Case 1: A Pure Vector of the Unit Sphere</h3>
 <p><strong>Coordinates.</strong> For $\tilde Q=\vec e_x$,</p>
 <p>$$
 Q_t=0,
@@ -652,7 +597,7 @@ $$</p>
 \qquad
 \tilde Q^4=e_t.
 $$</p>
-<h3 id="case-3-a-sum-of-the-identity-and-a-pure-vector">Case 3: A Sum of the Identity and a Pure Vector</h3>
+<h3 id="case-2-a-sum-of-the-identity-and-a-pure-vector">Case 2: A Sum of the Identity and a Pure Vector</h3>
 <p><strong>Coordinates.</strong> For $\tilde Q=\frac{1}{\sqrt2}(e_t+\vec e_x)$,</p>
 <p>$$
 Q_t=\frac{1}{\sqrt2},
@@ -671,7 +616,7 @@ $$</p>
 \qquad
 \lambda_-=\frac{1-i}{\sqrt2}.
 $$</p>
-<p><strong>Eigenprojections.</strong> The vector part is again along $\vec e_x$, so the projectors and the nilpotents are those of case 2:</p>
+<p><strong>Eigenprojections.</strong> The vector part is again along $\vec e_x$, so the projectors and the nilpotents are those of case 1:</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},++}=\frac12(e_t-i\vec e_x),
 \qquad
@@ -745,7 +690,7 @@ $$</p>
 \qquad
 \det=1.
 $$</p>
-<p>Its spectral projectors are the same $\rho_\pm$ as in case 2, and</p>
+<p>Its spectral projectors are the same $\rho_\pm$ as in case 1, and</p>
 <p>$$
 \lambda_+\rho_++\lambda_-\rho_-=
 \frac{1}{\sqrt2}
@@ -767,7 +712,7 @@ $$</p>
 \tilde Q^{-1}=\frac{e_t-\vec e_x}{\sqrt2}.
 $$</p>
 <p>The fourth power is $-e_t$. The element is a square root of $\vec e_x$.</p>
-<h3 id="case-4-a-real-spectrum-from-an-imaginary-root">Case 4: A Real Spectrum from an Imaginary Root</h3>
+<h3 id="case-3-a-real-spectrum-from-an-imaginary-root">Case 3: A Real Spectrum from an Imaginary Root</h3>
 <p><strong>Coordinates.</strong> For $\tilde Q=\sqrt2\,e_t+i\vec e_x$,</p>
 <p>$$
 Q_t=\sqrt2,
@@ -866,7 +811,7 @@ $$</p>
 <p>$$
 \tilde Q^{-1}=\sqrt2-i\vec e_x.
 $$</p>
-<h3 id="case-5-a-generic-element-on-the-same-axis">Case 5: A Generic Element on the Same Axis</h3>
+<h3 id="case-4-a-generic-element-on-the-same-axis">Case 4: A Generic Element on the Same Axis</h3>
 <p><strong>Coordinates.</strong> For</p>
 <p>$$
 \tilde Q=\left(1-\frac{i}{\sqrt2}\right)e_t+\left(1+\frac{i}{\sqrt2}\right)\vec e_x,
@@ -969,89 +914,7 @@ $$</p>
 <p>$$
 \tilde Q^{-1}=\left(1-\frac{i}{\sqrt2}\right)-\left(1+\frac{i}{\sqrt2}\right)\vec e_x.
 $$</p>
-<h3 id="case-6-orthogonal-axes-and-a-unipotent-element">Case 6: Orthogonal Axes and a Unipotent Element</h3>
-<p><strong>Coordinates.</strong> For</p>
-<p>$$
-\tilde Q=e_t+\vec e_y+\frac{i}{\sqrt2}\vec e_x+\frac{i}{\sqrt2}\vec e_z,
-$$</p>
-<p>the coordinates are</p>
-<p>$$
-Q_t=1,
-\qquad
-Q_x=\frac{i}{\sqrt2},
-\qquad
-Q_y=1,
-\qquad
-Q_z=\frac{i}{\sqrt2},
-\qquad
-B=0,
-\qquad
-\langle\tilde Q\rangle_{\natural}=1.
-$$</p>
-<p><strong>The Jordan regime.</strong> The vector part is nonzero and null:</p>
-<p>$$
-Q_x^2+Q_y^2+Q_z^2=-\frac12+1-\frac12=0.
-$$</p>
-<p>Write</p>
-<p>$$
-\tilde N=\frac{i}{\sqrt2}\vec e_x+\vec e_y+\frac{i}{\sqrt2}\vec e_z.
-$$</p>
-<p>Then</p>
-<p>$$
-\tilde N^2=-\frac12+1-\frac12=0,
-\qquad
-\tilde Q=e_t+\tilde N.
-$$</p>
-<p>The minimal polynomial is $(X-1)^2$, the only eigenvalue is $1$, and the eigenspace is</p>
-<p>$$
-\ker L_{\tilde N}=\{\tilde Q_2:\tilde N\tilde Q_2=0\},
-$$</p>
-<p>of dimension two. A two-dimensional eigenspace does not span the four-dimensional algebra, so there is no eigenbasis. The element is unipotent: it is invertible, with inverse</p>
-<p>$$
-\tilde Q^{-1}=e_t-\tilde N
-=e_t-\frac{i}{\sqrt2}\vec e_x-\vec e_y-\frac{i}{\sqrt2}\vec e_z.
-$$</p>
-<p><strong>Spinors.</strong> There is no distinguished spinor pair: $B=0$, the two eigenvalues coincide, and the eigenspace is two-dimensional, so $\tilde Q$ selects no pair of complementary minimal left ideals. A general element still has two spinor components in the fixed Peirce basis. With
-$$
-\mathsf M_2(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix},
-$$
-the first column $(Q_{2,11},Q_{2,21})$ is the spinor in the first Peirce carrier and the second column $(Q_{2,12},Q_{2,22})$ is the spinor in the second. Their matrices are
-$$
-\mathsf M_2(\zeta_+)=\begin{pmatrix}Q_{2,11}&amp;0\\Q_{2,21}&amp;0\end{pmatrix},
-\qquad
-\mathsf M_2(\zeta_-)=\begin{pmatrix}0&amp;Q_{2,12}\\0&amp;Q_{2,22}\end{pmatrix}.
-$$ In the special case
-$$
-\mathsf M_2(\tilde Q)=\begin{pmatrix}1+\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt2}-1\\[2pt]1+\frac{1}{\sqrt2}&amp;1-\frac{1}{\sqrt2}\end{pmatrix},
-$$
-the two columns are $(1+\frac{1}{\sqrt2},\,1+\frac{1}{\sqrt2})$ and $(\frac{1}{\sqrt2}-1,\,1-\frac{1}{\sqrt2})$. The first column is an eigenvector with eigenvalue $1$; the second is not. The eigenspace is one line, so there is one eigenspinor and no second one, and no spinor decomposition of $\tilde Q$.</p>
-<p><strong>Matrix.</strong> In the fixed model,</p>
-<p>$$
-\mathsf M_2(\tilde Q)=
-\begin{pmatrix}
-1+\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt2}-1\\
-1+\frac{1}{\sqrt2}&amp;1-\frac{1}{\sqrt2}
-\end{pmatrix}
-=I_2+\mathsf N,
-\qquad
-\mathsf N=
-\begin{pmatrix}
-\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt2}-1\\
-1+\frac{1}{\sqrt2}&amp;-\frac{1}{\sqrt2}
-\end{pmatrix},
-$$</p>
-<p>with $\mathsf N^2=0$. The kernel of $\mathsf N$ is the line spanned by $(1,1+\sqrt2)$, and the eigenspace of $\mathsf M_2(\tilde Q)$ is the two-dimensional space of matrices whose two columns lie on that line.</p>
-<p><strong>Consequences.</strong> The powers are</p>
-<p>$$
-\tilde Q^n=e_t+n\tilde N,
-$$</p>
-<p>so</p>
-<p>$$
-\tilde Q^2=e_t+2\tilde N
-=e_t+i\sqrt2\,\vec e_x+2\vec e_y+i\sqrt2\,\vec e_z.
-$$</p>
-<p>The element is invertible and of norm one, although its vector part is null.</p>
-<h3 id="case-7-a-generic-direction">Case 7: A Generic Direction</h3>
+<h3 id="case-5-a-generic-direction">Case 5: A Generic Direction</h3>
 <p><strong>Coordinates.</strong> For</p>
 <p>$$
 \tilde Q=\left(1-\frac{i}{2}\right)e_t+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z,
@@ -1205,84 +1068,59 @@ $$</p>
 <p>$$
 \tilde Q^{-1}=\left(1-\frac{i}{2}\right)e_t-\frac{1+i}{\sqrt2}\vec e_x-\frac{1}{\sqrt2}\vec e_y-\frac{i}{2}\vec e_z.
 $$</p>
-<h3 id="case-8-a-null-vector-part-and-a-unipotent-unit">Case 8: A Null Vector Part and a Unipotent Unit</h3>
+<h3 id="case-6-a-scaled-idempotent">Case 6: A Scaled Idempotent</h3>
 <p><strong>Coordinates.</strong> For</p>
 <p>$$
-\tilde Q=(1+i)e_t+\vec e_x+i\vec e_y,
+\tilde Q=e_t+i\vec e_x,
 $$</p>
 <p>the coordinates are</p>
 <p>$$
-Q_t=1+i,
+Q_t=1,
 \qquad
-Q_x=1,
+Q_x=i,
 \qquad
-Q_y=i,
+Q_y=Q_z=0,
 \qquad
-Q_z=0,
+B^2=-1,
 \qquad
-B=0,
+B=i,
 \qquad
-\langle\tilde Q\rangle_{\natural}=2i.
+\langle\tilde Q\rangle_{\natural}=0.
 $$</p>
-<p><strong>The Jordan regime.</strong> The vector part is nonzero and null:</p>
+<p><strong>The two eigenvalues.</strong> The discriminant is non-zero, so the two eigenvalues are distinct:</p>
 <p>$$
-Q_x^2+Q_y^2=1+i^2=0.
-$$</p>
-<p>Write</p>
-<p>$$
-\tilde N=\vec e_x+i\vec e_y.
-$$</p>
-<p>Then</p>
-<p>$$
-\tilde N^2=-e_t+0+e_t=0,
+\lambda_+=Q_t+iB=1+i\cdot i=0,
 \qquad
-\tilde Q=(1+i)e_t+\tilde N.
+\lambda_-=Q_t-iB=1-i\cdot i=2.
 $$</p>
-<p>The only eigenvalue is $1+i$, the minimal polynomial is $(X-(1+i))^2$, and the eigenspace is $\ker L_{\tilde N}$, of dimension two. There is no eigenbasis. The element is invertible, with inverse</p>
+<p>Their product is the norm $\lambda_+\lambda_-=0$, and the element is a zero divisor. The vector part is along $\vec e_x$, so the root is the shared one, $\vec{Ζ}=-i\vec e_x$.</p>
+<p><strong>Eigenprojections.</strong> The spectral idempotents are</p>
 <p>$$
-\tilde Q^{-1}=\frac{1-i}{2}e_t+\frac{i}{2}\vec e_x-\frac12\vec e_y.
-$$</p>
-<p><strong>Spinors.</strong> There is no distinguished spinor pair: $B=0$, the two eigenvalues coincide, and the eigenspace is two-dimensional, so $\tilde Q$ selects no pair of complementary minimal left ideals. A general element still has two spinor components in the fixed Peirce basis. With
-$$
-\mathsf M_2(\tilde Q_2)=\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix},
-$$
-the first column $(Q_{2,11},Q_{2,21})$ is the spinor in the first Peirce carrier and the second column $(Q_{2,12},Q_{2,22})$ is the spinor in the second. Their matrices are
-$$
-\mathsf M_2(\zeta_+)=\begin{pmatrix}Q_{2,11}&amp;0\\Q_{2,21}&amp;0\end{pmatrix},
+\tilde\Pi_{\mathrm{id},++}=\frac12(e_t-i\vec e_x),
 \qquad
-\mathsf M_2(\zeta_-)=\begin{pmatrix}0&amp;Q_{2,12}\\0&amp;Q_{2,22}\end{pmatrix}.
-$$ In the special case
-$$
-\mathsf M_2(\tilde Q)=\begin{pmatrix}1+i&amp;-2i\\0&amp;1+i\end{pmatrix},
-$$
-the two columns are $(1+i,\,0)$ and $(-2i,\,1+i)$. The first column is an eigenvector with eigenvalue $1+i$; the second is not. The eigenspace is one line, so there is one eigenspinor and no second one, and no spinor decomposition of $\tilde Q$.</p>
-<p><strong>Matrix.</strong> In the fixed model,</p>
+\tilde\Pi_{\mathrm{id},--}=\frac12(e_t+i\vec e_x).
+$$</p>
+<p>Then $\tilde Q\tilde\Pi_{\mathrm{id},++}=0=\lambda_+\tilde\Pi_{\mathrm{id},++}$ and $\tilde Q\tilde\Pi_{\mathrm{id},--}=2\tilde\Pi_{\mathrm{id},--}$, so the decomposition is</p>
 <p>$$
-\mathsf M_2(\tilde Q)=
-\begin{pmatrix}
-1+i&amp;-2i\\
-0&amp;1+i
-\end{pmatrix}
-=(1+i)I_2+\mathsf N,
+\tilde Q=0\cdot\tilde\Pi_{\mathrm{id},++}+2\cdot\tilde\Pi_{\mathrm{id},--}.
+$$</p>
+<p><strong>Nilpotents and eigenbasis.</strong> The direction is $\vec e_x$, so the shared solution of §<em>The Spectral Corners and the Nilpotents</em> applies:</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},-+}=\frac12(\vec e_z-i\vec e_y),
 \qquad
-\mathsf N=
-\begin{pmatrix}
-0&amp;-2i\\
-0&amp;0
-\end{pmatrix},
+\vec\Pi_{\mathrm{nil},+-}=\frac12(-\vec e_z-i\vec e_y).
+$$</p>
+<p>The four vectors $\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ form an eigenbasis, with diagonal values $(0,0,2,2)$. On the first spinor space $S_+$ the values are $(0,2)$; on the second $S_-$ they are $(0,2)$.</p>
+<p><strong>Matrix.</strong> In the eigenbasis model $\mathsf M_2^Q(\tilde Q)=\operatorname{diag}(0,2)$. In the fixed model,</p>
+<p>$$
+\mathsf M_2(\tilde Q)=I_2+i\begin{pmatrix}0&amp;-i\\-i&amp;0\end{pmatrix}
+=\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix},
 \qquad
-\mathsf N^2=0.
+\mathrm{tr}\,\mathsf M_2(\tilde Q)=2,
+\qquad
+\det=0.
 $$</p>
-<p>The matrix is a single Jordan block. The kernel of $\mathsf N$ is the line spanned by $(1,0)$, and the eigenspace of $\mathsf M_2(\tilde Q)$ under left multiplication is the two-dimensional space of matrices whose two columns lie on that line, that is, whose second row is zero.</p>
-<p><strong>Consequences.</strong> The square is</p>
-<p>$$
-\tilde Q^2=2i\,e_t+2(1+i)\vec e_x+2(i-1)\vec e_y,
-$$</p>
-<p>and the general power is</p>
-<p>$$
-\tilde Q^n=(1+i)^n\left(e_t+\frac{n}{1+i}\tilde N\right).
-$$</p>
-<p>The vector part is null, but the norm is $2i\neq0$: the element is invertible. A null vector part is not a null element.</p>
+<p><strong>Consequences.</strong> The square is $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q=2e_t+2i\vec e_x=2\tilde Q$, so $\tilde Q$ is scaled idempotent with $\tilde Q^n=2^{n-1}\tilde Q$ for $n\ge1$. The eigenbasis exists because the eigenvalues are distinct, and the zero eigenvalue sits in one diagonal corner: the element is a zero divisor. An eigenbasis does not imply invertibility; the constants of the eigenbasis are $Q_t$ and $B^2$, and the vanishing of $N$ is read from the eigenvalue.</p>
 <h2 id="summary">Summary</h2>
 <h3 id="main-results">Main Results</h3>
 <div class="table-scroll"><table>
@@ -1294,95 +1132,76 @@ $$</p>
 <th>$\lambda_+$</th>
 <th>$\lambda_-$</th>
 <th>$\langle\tilde Q\rangle_{\natural}$</th>
-<th>Regime</th>
+<th>Stratum</th>
 <th>Eigenbasis</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>$1$</td>
-<td>$e_t$</td>
-<td>$0$</td>
-<td>$1$</td>
-<td>$1$</td>
-<td>$1$</td>
-<td>scalar</td>
-<td>every basis</td>
-</tr>
-<tr>
-<td>$2$</td>
 <td>$\vec e_x$</td>
 <td>$1$</td>
 <td>$i$</td>
 <td>$-i$</td>
 <td>$1$</td>
-<td>distinct</td>
+<td>$\Sigma_{11}$</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>$3$</td>
+<td>$2$</td>
 <td>$\frac{1}{\sqrt2}(e_t+\vec e_x)$</td>
 <td>$\frac{1}{\sqrt2}$</td>
 <td>$\frac{1+i}{\sqrt2}$</td>
 <td>$\frac{1-i}{\sqrt2}$</td>
 <td>$1$</td>
-<td>distinct</td>
+<td>$\Sigma_{11}$</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>$4$</td>
+<td>$3$</td>
 <td>$\sqrt2\,e_t+i\vec e_x$</td>
 <td>$i$</td>
 <td>$\sqrt2-1$</td>
 <td>$\sqrt2+1$</td>
 <td>$1$</td>
-<td>distinct</td>
+<td>$\Sigma_{11}$</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>$5$</td>
+<td>$4$</td>
 <td>$\bigl(1-\frac{i}{\sqrt2}\bigr)e_t+\bigl(1+\frac{i}{\sqrt2}\bigr)\vec e_x$</td>
 <td>$1+\frac{i}{\sqrt2}$</td>
 <td>$a(1+i)$</td>
 <td>$b(1-i)$</td>
 <td>$1$</td>
-<td>distinct</td>
+<td>$\Sigma_{11}$</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>$6$</td>
-<td>$e_t+\vec e_y+\frac{i}{\sqrt2}\vec e_x+\frac{i}{\sqrt2}\vec e_z$</td>
-<td>$0$</td>
-<td>$1$</td>
-<td>$1$</td>
-<td>$1$</td>
-<td>Jordan</td>
-<td>none</td>
-</tr>
-<tr>
-<td>$7$</td>
+<td>$5$</td>
 <td>$\bigl(1-\frac{i}{2}\bigr)e_t+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z$</td>
 <td>$\sqrt{\frac14+i}$</td>
 <td>$1-\frac{i}{2}+iB$</td>
 <td>$1-\frac{i}{2}-iB$</td>
 <td>$1$</td>
-<td>distinct</td>
+<td>$\Sigma_{11}$</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>$8$</td>
-<td>$(1+i)e_t+\vec e_x+i\vec e_y$</td>
+<td>$6$</td>
+<td>$e_t+i\vec e_x$</td>
+<td>$i$</td>
 <td>$0$</td>
-<td>$1+i$</td>
-<td>$1+i$</td>
-<td>$2i$</td>
-<td>Jordan</td>
-<td>none</td>
+<td>$2$</td>
+<td>$0$</td>
+<td>$\Sigma_{01}$</td>
+<td>yes</td>
 </tr>
 </tbody>
 </table></div>
+<p>Here $a=1-\frac{1}{\sqrt2}$ and $b=1+\frac{1}{\sqrt2}$.</p>
 <h3 id="the-eigenbasis-table">The Eigenbasis Table</h3>
-<p>For the five Radial cases the Peirce eigenbasis is $\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$, and the diagonal values are $(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$.</p>
+<p>For the six cases the corner eigenbasis is $\mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$, and the diagonal values are $(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -1394,38 +1213,44 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$2$</td>
+<td>$1$</td>
 <td>$\frac12(e_t-i\vec e_x)$</td>
 <td>$\vec\Pi_{\mathrm{nil},-+}=\frac12(+\vec e_z-i\vec e_y),\quad \vec\Pi_{\mathrm{nil},+-}=\frac12(-\vec e_z-i\vec e_y)$</td>
 <td>$(i,i,-i,-i)$</td>
 </tr>
 <tr>
-<td>$3$</td>
+<td>$2$</td>
 <td>$\frac12(e_t-i\vec e_x)$</td>
 <td>$\vec\Pi_{\mathrm{nil},-+}=\frac12(+\vec e_z-i\vec e_y),\quad \vec\Pi_{\mathrm{nil},+-}=\frac12(-\vec e_z-i\vec e_y)$</td>
 <td>$\bigl(\frac{1+i}{\sqrt2},\frac{1+i}{\sqrt2},\frac{1-i}{\sqrt2},\frac{1-i}{\sqrt2}\bigr)$</td>
 </tr>
 <tr>
-<td>$4$</td>
+<td>$3$</td>
 <td>$\frac12(e_t-i\vec e_x)$</td>
 <td>$\vec\Pi_{\mathrm{nil},-+}=\frac12(+\vec e_z-i\vec e_y),\quad \vec\Pi_{\mathrm{nil},+-}=\frac12(-\vec e_z-i\vec e_y)$</td>
 <td>$(\sqrt2-1,\sqrt2-1,\sqrt2+1,\sqrt2+1)$</td>
 </tr>
 <tr>
-<td>$5$</td>
+<td>$4$</td>
 <td>$\frac12(e_t-i\vec e_x)$</td>
 <td>$\vec\Pi_{\mathrm{nil},-+}=\frac12(+\vec e_z-i\vec e_y),\quad \vec\Pi_{\mathrm{nil},+-}=\frac12(-\vec e_z-i\vec e_y)$</td>
 <td>$(a(1+i),a(1+i),b(1-i),b(1-i))$</td>
 </tr>
 <tr>
-<td>$7$</td>
+<td>$5$</td>
 <td>$\frac12(e_t+\vec{Ζ})$</td>
 <td>computed from $\tilde Q_1=i\vec e_y-\sqrt2\vec e_z$</td>
 <td>$(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$</td>
 </tr>
+<tr>
+<td>$6$</td>
+<td>$\frac12(e_t-i\vec e_x)$</td>
+<td>$\vec\Pi_{\mathrm{nil},-+}=\frac12(+\vec e_z-i\vec e_y),\quad \vec\Pi_{\mathrm{nil},+-}=\frac12(-\vec e_z-i\vec e_y)$</td>
+<td>$(0,0,2,2)$</td>
+</tr>
 </tbody>
 </table></div>
-<p>For cases 1, 6 and 8 there is no eigenbasis attached to the element: case 1 is scalar, and cases 6 and 8 are Jordan.</p>
+<p>For the Non-Radial pair $B^2=0$ there is no eigenbasis attached to the element; those cases are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
 <h3 id="the-matrices">The Matrices</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -1439,64 +1264,50 @@ $$</p>
 <tbody>
 <tr>
 <td>$1$</td>
-<td>$I_2$</td>
-<td>$2$</td>
-<td>$1$</td>
-</tr>
-<tr>
-<td>$2$</td>
 <td>$\begin{pmatrix}0&amp;-i\\-i&amp;0\end{pmatrix}$</td>
 <td>$0$</td>
 <td>$1$</td>
 </tr>
 <tr>
-<td>$3$</td>
+<td>$2$</td>
 <td>$\frac{1}{\sqrt2}\begin{pmatrix}1&amp;-i\\-i&amp;1\end{pmatrix}$</td>
 <td>$\sqrt2$</td>
 <td>$1$</td>
 </tr>
 <tr>
-<td>$4$</td>
+<td>$3$</td>
 <td>$\begin{pmatrix}\sqrt2&amp;1\\1&amp;\sqrt2\end{pmatrix}$</td>
 <td>$2\sqrt2$</td>
 <td>$1$</td>
 </tr>
 <tr>
-<td>$5$</td>
+<td>$4$</td>
 <td>$\begin{pmatrix}1-\frac{i}{\sqrt2}&amp;\frac{1}{\sqrt2}-i\\\frac{1}{\sqrt2}-i&amp;1-\frac{i}{\sqrt2}\end{pmatrix}$</td>
 <td>$2-i\sqrt2$</td>
 <td>$1$</td>
 </tr>
 <tr>
-<td>$6$</td>
-<td>$\begin{pmatrix}1+\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt2}-1\\1+\frac{1}{\sqrt2}&amp;1-\frac{1}{\sqrt2}\end{pmatrix}$</td>
-<td>$2$</td>
-<td>$1$</td>
-</tr>
-<tr>
-<td>$7$</td>
+<td>$5$</td>
 <td>$\begin{pmatrix}\frac32-\frac{i}{2}&amp;-\frac{i}{\sqrt2}\\\frac{2-i}{\sqrt2}&amp;\frac12-\frac{i}{2}\end{pmatrix}$</td>
 <td>$2-i$</td>
 <td>$1$</td>
 </tr>
 <tr>
-<td>$8$</td>
-<td>$\begin{pmatrix}1+i&amp;-2i\\0&amp;1+i\end{pmatrix}$</td>
-<td>$2+2i$</td>
-<td>$2i$</td>
+<td>$6$</td>
+<td>$\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}$</td>
+<td>$2$</td>
+<td>$0$</td>
 </tr>
 </tbody>
 </table></div>
 <h3 id="what-the-cases-show">What the Cases Show</h3>
 <ul>
-<li>Cases 2 to 5 have the same vector direction $\vec e_x$. They therefore have the same root $\vec{Ζ}=-i\vec e_x$, the same eigenprojections $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, and the same nilpotents $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$. Only the two eigenvalues change. The eigenbasis is attached to the direction of the vector part, not to its magnitude or to the scalar part. This is the biquaternion form of the statement that the eigenbasis is attached to the root.</li>
-<li>Case 4 has $B=i$ and real eigenvalues. The root need not be real for the spectrum to be real. The sign of the root exchanges the two eigenvalues and the two projectors.</li>
-<li>Case 6 is the unipotent case with a real scalar part. The vector part is null, $B=0$, and the element is $e_t$ plus a square-zero element. The eigenspace has dimension two, so there is no eigenbasis.</li>
-<li>Case 8 is the unipotent case with a complex scalar part. The vector part is again null, the norm is $2i\neq0$, and the element is invertible. A null vector part does not imply a non-invertible element.</li>
-<li>None of the eight is non-invertible. The non-invertible regime with $B\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$ is not represented, and neither is the nilpotent subcase $Q_t=0$, $B=0$. Case 8 is the closest miss: its vector part is null, but its scalar part keeps the norm nonzero.</li>
-<li>Case 1 is the scalar regime. Every basis is an eigenbasis, and the construction of the eigenbasis does not apply.</li>
-<li>Case 7 is the generic direction. The nilpotents are not aligned with the axes, and they are computed from the transverse-vector construction. The symmetric closed form of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Transverse-Vector Construction</em>, gives an admissible pair up to the reciprocal rescaling when the direction is off the exceptional cone; the transverse-vector construction is the one used here.</li>
+<li>Cases 1 to 4 have the same vector direction $\vec e_x$. They therefore have the same root $\vec{Ζ}=-i\vec e_x$, the same eigenprojections $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, and the same nilpotents $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$. Only the two eigenvalues change. The eigenbasis is attached to the direction of the vector part, not to its magnitude or to the scalar part.</li>
+<li>Case 3 has $B=i$ and real eigenvalues. The root need not be real for the spectrum to be real. The sign of the root exchanges the two eigenvalues and the two projectors.</li>
+<li>Case 5 is the generic direction. The nilpotents are not aligned with the axes, and they are computed from the transverse-vector construction. The symmetric closed form of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Transverse-Vector Construction</em>, gives an admissible pair up to the reciprocal rescaling when the direction is off the exceptional cone; the transverse-vector construction is the one used here.</li>
+<li>Case 6 is the $\Sigma_{01}$ example. The eigenvalues are distinct, so the eigenbasis exists, but the norm is zero: one diagonal corner carries the eigenvalue zero, the element is a zero divisor, and $\tilde Q^2=2\tilde Q$. An eigenbasis does not imply invertibility.</li>
 <li>In the distinct regime the eigenvalues repeat twice in the four-dimensional eigenbasis, and they are distinct on each two-dimensional spinor space. The $2\times2$ model records the two values once, one for each column.</li>
+<li>Every computed eigenbasis is a normalised Peirce basis of the spectral pair of its element; the four vectors multiply as the matrix units of <em>The Spectral Bases as Peirce Bases</em>.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -1533,19 +1344,19 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$</td>
-<td>the Peirce corners</td>
+<td>the spectral corners</td>
 </tr>
 <tr>
 <td>$\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$</td>
-<td>the nilpotents of the mixed Peirce corners, normalised by $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$</td>
+<td>the nilpotents of the mixed spectral corners, normalised by $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$</td>
 </tr>
 <tr>
 <td>$\mathcal{B}(\tilde Q)$</td>
-<td>the Peirce eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$</td>
+<td>the corner eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$</td>
 </tr>
 <tr>
 <td>$S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$</td>
-<td>the two Peirce carriers, the minimal left ideals, the spinor spaces</td>
+<td>the two spinor carriers, the minimal left ideals, the spinor spaces</td>
 </tr>
 <tr>
 <td>$\mathsf M_2$</td>
@@ -1571,19 +1382,22 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the quadratic, its roots and the four strata.</li>
 <li><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a>, §<em>The Eigenprojectors</em>, for the eigenvalue decomposition and the eigenprojections.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the spectral criterion, the two eigenvalues and the existence of the eigenbasis.</li>
+<li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the eigenbasis as a normalised Peirce basis and the comparison with the Jordan basis.</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the Peirce basis and the matrix-unit reading.</li>
 <li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the construction of the eigenbasis, the nilpotent pair and the normalisation.</li>
-<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the generic stratum $\Sigma_{11}$, the Peirce corners and the spinor spaces.</li>
-<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the scalar line and the Jordan part, where the construction stops.</li>
-<li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the fixed model, the eigenbasis model, the diagonalising matrix and the $4\times4$ regular matrices.</li>
-<li><em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, for the same eight elements read through the polar word.</li>
-<li><em>Worked Examples of Polar Decomposition with Eigenbasis of Biquaternions</em>, for the same eight cases read in the eigenbasis, with the nilpotents and the spinors.</li>
+<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the generic stratum $\Sigma_{11}$, the spectral corners and the spinor spaces.</li>
+<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the scalar line and the non-scalar part, where the construction stops.</li>
+<li><em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, for the same $\Sigma_{11}$ elements read through the polar word.</li>
+<li><em>Worked Examples of Polar Decomposition with Eigenbasis of Biquaternions</em>, for the same cases read in the eigenbasis, with the nilpotents and the spinors.</li>
+<li><a href="worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>, for the Non-Radial pair $\Sigma_{10}\cup\Sigma_{00}$ computed in the Jordan basis.</li>
+<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the stratum $\Sigma_{00}$.</li>
 <li><a href="worked-examples-of-eigenbasis-of-a-split-complex-number.html">Worked Examples of Eigenbasis of a Split-Complex Number</a>, for the two-dimensional commutative companion.</li>
 <li><a href="worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>, for the four-dimensional commutative companion.</li>
-<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the Peirce corners.</li>
 <li><a href="biquaternion-elementary-functions.html">Biquaternion Elementary Functions</a>, for the exponential and the logarithm built on the decomposition.</li>
-<li><a href="nilpotent-elements-and-the-jordan-chevalley-decomposition.html">Nilpotent Elements and the Jordan–Chevalley Decomposition</a>, for the Jordan and nilpotent regimes.</li>
+<li><a href="nilpotent-elements-and-the-jordan-chevalley-decomposition.html">Nilpotent Elements and the Jordan–Chevalley Decomposition</a>, for the defective and nilpotent regimes.</li>
 <li>Pertti Lounesto, <em>Clifford Algebras and Spinors</em> (Cambridge University Press, 2nd ed. 2001), for the algebraic structure of the biquaternion algebra.</li>
 <li><a href="algebra-and-element-conventions.html">Conventions in Mathematics</a>, for the notation used throughout.</li>
 </ul>

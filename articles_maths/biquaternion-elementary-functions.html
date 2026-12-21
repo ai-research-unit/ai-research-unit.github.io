@@ -162,7 +162,7 @@ The square root, the axis and the pure root $\vec{Ζ}=-i\vec U$ are those of <em
 <li><strong>Oscillatory regime:</strong> $B \neq 0$. The vector part is not a zero divisor, and it can be normalized to a root of $-1$. The powers of $\vec Q$ alternate, as in the quaternion case.</li>
 <li><strong>Nilpotent regime:</strong> $B = 0$. The vector part is nilpotent, and $\vec Q^2 = 0$; when $\vec Q\neq0$ it is a pure zero divisor. The powers of $\vec Q$ truncate after the first.</li>
 </ul>
-<p>These two cases cover all possibilities for the vector part; the case $\vec Q=0$ is the degenerate end of the second and is treated separately below. The elementary functions are computed separately in each case, and the formulas are different in the two regimes. The table below refines the two cases by the spectral type of the element; the spectral data of each regime are those of <em>The Spectrum of a Biquaternion</em>, §<em>The Two Cases</em>.</p>
+<p>These two cases cover all possibilities for the vector part; the case $\vec Q=0$ is the degenerate end of the second and is treated separately below. The elementary functions are computed separately in each case, and the formulas are different in the two regimes. The table below refines the two cases by the spectral type of the element; the spectral data of each regime are those of <em>The Spectrum of a Biquaternion</em>, §<em>The Four Strata</em>.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -188,7 +188,7 @@ The square root, the axis and the pure root $\vec{Ζ}=-i\vec U$ are those of <em
 <td>one complex scalar; the algebra of functions is the complex one; for $\tilde Q\neq0$ the logarithm gains the vector families</td>
 </tr>
 <tr>
-<td>Jordan</td>
+<td>Scaled unipotent</td>
 <td>$B=0$, $\vec Q\neq0$, $Q_t\neq0$</td>
 <td>invertible; $\exp$ truncates and $\log$ exists; the powers are linear in $\vec Q$</td>
 </tr>
@@ -199,7 +199,7 @@ The square root, the axis and the pure root $\vec{Ζ}=-i\vec U$ are those of <em
 </tr>
 </tbody>
 </table></div>
-<p>The distinct and non-invertible rows are the two subcases of $B\neq0$: the eigenvalues are distinct, and in the non-invertible subcase one of them is zero. The distinct invertible element is the domain of the logarithm and of general powers; the non-invertible element has an eigenvalue decomposition but no logarithm. The $B=0$ case is the nilpotent regime, named for the vector part; the element is invertible in the Jordan subcase $Q_t\neq0$ and non-invertible and a pure nilpotent in the subcase $Q_t=0$. If $\vec Q=0$, the biquaternion is a complex scalar $\tilde Q=Q_te_t$, and the elementary functions reduce to the ordinary complex elementary functions. This is a degenerate subcase of the nilpotent regime, since $B=0$ and $\vec Q=0$; it is not in the oscillatory regime. It is treated separately in each section because its centraliser is the whole algebra.</p>
+<p>The distinct and non-invertible rows are the two subcases of $B\neq0$: the eigenvalues are distinct, and in the non-invertible subcase one of them is zero. The distinct invertible element is the domain of the logarithm and of general powers; the non-invertible element has an eigenvalue decomposition but no logarithm. The $B=0$ case is the nilpotent regime, named for the vector part; the element is invertible in the scaled unipotent subcase $Q_t\neq0$ and non-invertible and a pure nilpotent in the subcase $Q_t=0$. If $\vec Q=0$, the biquaternion is a complex scalar $\tilde Q=Q_te_t$, and the elementary functions reduce to the ordinary complex elementary functions. This is a degenerate subcase of the nilpotent regime, since $B=0$ and $\vec Q=0$; it is not in the oscillatory regime. It is treated separately in each section because its centraliser is the whole algebra.</p>
 <p>In the nilpotent regime with a nonzero vector part, the element $\vec Q$ is a pure zero divisor, and its square vanishes. The elementary functions truncate, and the formulas are linear in $\vec Q$.</p>
 <p>The split-complex and reduced biquaternion cases have no nilpotent regime, because those algebras are reduced; the scalar row is their only spectral degeneration. The nilpotent row is what the biquaternion adds.</p>
 <h3 id="the-idempotent-principle">The Idempotent Principle</h3>
@@ -859,7 +859,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>Every invertible biquaternion has a logarithm, the Jordan case included. The non-invertible biquaternion has none, the zero divisor and the pure nilpotent included. The principal logarithm is single-valued and satisfies $\exp(\operatorname{Log}\tilde Q)=\tilde Q$; it is discontinuous on the walls where an eigenvalue is a negative real number, and no continuous single-valued branch exists on the whole group of invertibles. The ambiguity of the logarithm is the kernel of the exponential, constrained by the centraliser when the element is not scalar.</p>
+<p>Every invertible biquaternion has a logarithm, the scaled unipotent case included. The non-invertible biquaternion has none, the zero divisor and the pure nilpotent included. The principal logarithm is single-valued and satisfies $\exp(\operatorname{Log}\tilde Q)=\tilde Q$; it is discontinuous on the walls where an eigenvalue is a negative real number, and no continuous single-valued branch exists on the whole group of invertibles. The ambiguity of the logarithm is the kernel of the exponential, constrained by the centraliser when the element is not scalar.</p>
 <h2 id="powers-and-roots">Powers and Roots</h2>
 <h3 id="the-power-function">The Power Function</h3>
 <p>For $\tilde Q\in\mathbb B$ and $\alpha\in\mathbb C$, the <strong>power function</strong> is defined by</p>
@@ -924,7 +924,7 @@ $$</p>
 <td>multiply by $\exp(\alpha\pi i m)(\cos(\alpha\pi n)+\sin(\alpha\pi n)\vec U)$, $m\equiv n\pmod2$</td>
 </tr>
 <tr>
-<td>Jordan unit, $B=0$, $\vec Q\neq0$, $Q_t\neq0$</td>
+<td>Scaled unipotent, $B=0$, $\vec Q\neq0$, $Q_t\neq0$</td>
 <td>$Q_t^\alpha e_t+\alpha Q_t^{\alpha-1}\vec Q$</td>
 <td>multiply by $\exp(2\pi i\alpha k)$, $k\in\mathbb Z$</td>
 </tr>
@@ -1011,7 +1011,7 @@ $$</p>
 <td>$n$</td>
 </tr>
 <tr>
-<td>Jordan unit</td>
+<td>Scaled unipotent</td>
 <td>$B=0$, $\vec Q\neq0$, $Q_t\neq0$</td>
 <td>$n$</td>
 </tr>
@@ -1032,7 +1032,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>For $n=2$ the table gives the square roots: four for an oscillatory unit, two for an oscillatory zero divisor, two for a Jordan unit, none for a nonzero nilpotent, and a continuous family on the scalar axis and at $0$. In the oscillatory unit case they are $\pm R_0$ and $\pm i\vec U R_0$, where $R_0=\exp(\tfrac12\operatorname{Log}\tilde Q)$ is the principal square root; in the oscillatory zero-divisor case they are $\pm\sqrt{2Q_t}\,\tilde\Pi_{\mathrm{id},\sigma}$, the roots of the nonzero eigenvalue $2Q_t$; in the Jordan case they are $\pm R_0$; and the square roots of $e_t$ include $i\vec U$ for every root $\vec U$ of $-e_t$. The principal branch gives one of the four values in the oscillatory regime; the other three come from shifting the two eigenvalue logarithms independently by $2\pi i$, modulo the shifts that leave the root fixed. The two-branch picture of the non-real quaternion case does not survive the complexification.</p>
+<p>For $n=2$ the table gives the square roots: four for an oscillatory unit, two for an oscillatory zero divisor, two for a scaled unipotent element, none for a nonzero nilpotent, and a continuous family on the scalar axis and at $0$. In the oscillatory unit case they are $\pm R_0$ and $\pm i\vec U R_0$, where $R_0=\exp(\tfrac12\operatorname{Log}\tilde Q)$ is the principal square root; in the oscillatory zero-divisor case they are $\pm\sqrt{2Q_t}\,\tilde\Pi_{\mathrm{id},\sigma}$, the roots of the nonzero eigenvalue $2Q_t$; in the scaled unipotent case they are $\pm R_0$; and the square roots of $e_t$ include $i\vec U$ for every root $\vec U$ of $-e_t$. The principal branch gives one of the four values in the oscillatory regime; the other three come from shifting the two eigenvalue logarithms independently by $2\pi i$, modulo the shifts that leave the root fixed. The two-branch picture of the non-real quaternion case does not survive the complexification.</p>
 <p><strong>Consistency with the biquaternion norm.</strong> For a fixed compatible choice of branch, the power function satisfies</p>
 <p>$$
 \langle\tilde Q^\alpha\rangle_{\natural}
@@ -1442,7 +1442,7 @@ $$</p>
 \tilde Q_{\log}=(\operatorname{Log}Q_t+2\pi i k)e_t+\frac{\vec Q}{Q_t},
 $$</p>
 <p>and in the scalar case it is a scalar logarithm together with the vector logarithms of §<em>The Degenerate Regimes</em>; the scalar fibre is a translate of the kernel, and because the kernel is not a subgroup, two logarithms of the same scalar need not differ by a kernel element. The derivative of the logarithm is not multiplication by $\tilde Q^{-1}$: the cross terms of the eigenprojection formula survive whenever the direction does not commute with $\tilde Q$.</p>
-<p>The power function is $\tilde Q^\alpha=\exp(\alpha \tilde Q_{\log})$ for a logarithm $\tilde Q_{\log}$. On the principal branch it is given by the formulas of §<em>Powers and Roots</em>; the full set of values adds the kernel shifts, and on the scalar axis it includes continuous families. The square root is not a two-valued function in $\mathbb B$: it has four values for a generic oscillatory unit, two for a zero divisor, two for a Jordan unit, none for a nonzero nilpotent, and continuous families on the scalar axis. Because the scalar imaginary $i$ commutes with everything, it relates the trigonometric functions to the exponential and the trigonometric to the hyperbolic functions, but only for a single argument in a common plane.</p>
+<p>The power function is $\tilde Q^\alpha=\exp(\alpha \tilde Q_{\log})$ for a logarithm $\tilde Q_{\log}$. On the principal branch it is given by the formulas of §<em>Powers and Roots</em>; the full set of values adds the kernel shifts, and on the scalar axis it includes continuous families. The square root is not a two-valued function in $\mathbb B$: it has four values for a generic oscillatory unit, two for a zero divisor, two for a scaled unipotent element, none for a nonzero nilpotent, and continuous families on the scalar axis. Because the scalar imaginary $i$ commutes with everything, it relates the trigonometric functions to the exponential and the trigonometric to the hyperbolic functions, but only for a single argument in a common plane.</p>
 <p>The exponential, the trigonometric and the hyperbolic functions are defined for every $\tilde{Q} \in \mathbb{B}$; the logarithm is defined only on the group of invertibles $\langle\tilde{Q}\rangle_{\natural} \neq 0$, and the power function is defined there for every complex exponent, and on all of $\mathbb{B}$ for a non-negative integer exponent. The logarithm is many-valued, the ambiguity coming from the kernel of the exponential and, in the scalar case, from the larger centraliser. The principal branch is single-valued and discontinuous on the walls; it is the branch used by default in this article.</p>
 <h3 id="main-results">Main Results</h3>
 <div class="table-scroll"><table>
@@ -1455,7 +1455,7 @@ $$</p>
 <tbody>
 <tr>
 <td>Regimes</td>
-<td>$B\neq0$, $\langle\tilde Q\rangle_{\natural}\neq0$ (distinct), $B\neq0$, $\langle\tilde Q\rangle_{\natural}=0$ (zero divisor), $B=0,\ \vec Q=0$ (scalar), $B=0,\ \vec Q\neq0,\ Q_t\neq0$ (Jordan), $B=0,\ \vec Q\neq0,\ Q_t=0$ (nilpotent)</td>
+<td>$B\neq0$, $\langle\tilde Q\rangle_{\natural}\neq0$ (distinct), $B\neq0$, $\langle\tilde Q\rangle_{\natural}=0$ (zero divisor), $B=0,\ \vec Q=0$ (scalar), $B=0,\ \vec Q\neq0,\ Q_t\neq0$ (scaled unipotent), $B=0,\ \vec Q\neq0,\ Q_t=0$ (nilpotent)</td>
 </tr>
 <tr>
 <td>Spectrum</td>
@@ -1499,7 +1499,7 @@ $$</p>
 </tr>
 <tr>
 <td>Roots</td>
-<td>$n^{2}$ for an oscillatory unit, $n$ for an oscillatory zero divisor or a Jordan unit, none for a nonzero nilpotent, a continuous family in the scalar case and at $0$</td>
+<td>$n^{2}$ for an oscillatory unit, $n$ for an oscillatory zero divisor or a scaled unipotent element, none for a nonzero nilpotent, a continuous family in the scalar case and at $0$</td>
 </tr>
 <tr>
 <td>Trigonometric functions</td>
@@ -1671,7 +1671,7 @@ $$</p>
 <td>Logarithm</td>
 <td>$\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$</td>
 <td>$\log\lambda_1\Pi_{\mathrm{id},++}+\log\lambda_2\Pi_{\mathrm{id},--}$</td>
-<td>$\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; Jordan formula if $B=0$</td>
+<td>$\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; truncated formula if $B=0$</td>
 </tr>
 <tr>
 <td>Powers</td>
@@ -1683,7 +1683,7 @@ $$</p>
 <td>Square roots</td>
 <td>$4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$</td>
 <td>$4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$</td>
-<td>$4$ for a generic unit, $2$ for a zero divisor or a Jordan unit, none for a nonzero nilpotent, a continuous family in the scalar case</td>
+<td>$4$ for a generic unit, $2$ for a zero divisor or a scaled unipotent element, none for a nonzero nilpotent, a continuous family in the scalar case</td>
 </tr>
 <tr>
 <td>Trigonometric</td>
@@ -1786,7 +1786,7 @@ $$</p>
 </tr>
 <tr>
 <td>Nilpotent regime</td>
-<td>$B = 0$, $\vec Q \neq 0$: $\mathbb{C}[\tilde{Q}] \cong \mathbb{C}[\epsilon]/(\epsilon^2)$, $\epsilon = \vec Q$; the element is Jordan when $Q_t\neq0$ and nilpotent when $Q_t=0$</td>
+<td>$B = 0$, $\vec Q \neq 0$: $\mathbb{C}[\tilde{Q}] \cong \mathbb{C}[\epsilon]/(\epsilon^2)$, $\epsilon = \vec Q$; the element is scaled unipotent when $Q_t\neq0$ and nilpotent when $Q_t=0$</td>
 </tr>
 <tr>
 <td>Scalar case</td>
