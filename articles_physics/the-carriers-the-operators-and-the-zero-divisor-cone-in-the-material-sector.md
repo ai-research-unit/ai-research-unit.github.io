@@ -20,7 +20,7 @@ Three things are collected in this article, and they are the three that decide h
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the carrier roster, the three carriers and the closures | [From the Spin to the Carriers and the Closures](../articles_maths/from-the-spin-to-the-carriers-and-the-closures.html) |
-| the spin-one carrier, its closure and the generator | [The Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html) |
+| the spin-one carrier, its closure and the generator | [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html) |
 | the two-sided operators, their composition, adjoint and isometries | [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html) |
 | the one-sided operators and their adjoints | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
 | the zero divisors, the annihilators and the invertibles | [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |

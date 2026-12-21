@@ -1,4 +1,4 @@
-# __Fifty-Nine and One: What the Cut Removes and What It Cannot Bound__
+# __Fifty-Nine and One: What the Cut Removes and What It Cannot Bound__ (simplified)
 
 ----> <a href="../articles_physics/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

@@ -1,4 +1,4 @@
-# __The Phase Has a Screening Length After All__
+# __The Phase Has a Screening Length After All__ (simplified)
 
 ----> <a href="../articles_physics/the-phase-has-a-screening-length-after-all.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

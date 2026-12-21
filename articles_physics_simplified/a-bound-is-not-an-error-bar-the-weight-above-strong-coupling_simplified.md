@@ -1,4 +1,4 @@
-# __A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$__
+# __A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$__ (simplified)
 
 ----> <a href="../articles_physics/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

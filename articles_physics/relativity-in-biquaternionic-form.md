@@ -25,6 +25,17 @@ The interval is the biquaternion norm, $\langle\tilde R_\Phi\rangle_\natural=\ti
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The speed of light in the medium is $c=1/\sqrt{\epsilon\mu}$, and the vacuum speed is $c_0=1$; the vacuum case is written $c=1$ throughout.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the complex four-dimensional carrier and its coordinate systems | [The Complex Four-Dimensional Space of the Biquaternion Carrier](../articles_maths/the-complex-four-dimensional-space-of-the-biquaternion-carrier.html) |
+| the Hermitian and anti-Hermitian subspaces and the two real slices | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
+| the quaternionic bilinear product and its norm: the interval and its sign | [The Algebraic Norm of the Quaternionic Bilinear Product](../articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html) |
+| the standard Hermitian and bilinear forms on the carrier | [The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier](../articles_maths/the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html) |
+| the two-sided rotor action, the orbits and their invariants | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the four products, their forms and their halves | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
+
 ## The One Metric and the Imaginary Time
 
 The interval is

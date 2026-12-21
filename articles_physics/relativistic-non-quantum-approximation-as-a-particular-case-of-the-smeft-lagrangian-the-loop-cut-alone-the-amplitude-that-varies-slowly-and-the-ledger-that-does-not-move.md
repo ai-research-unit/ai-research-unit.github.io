@@ -129,7 +129,7 @@ One ledger difference does survive, and it is worth naming so it is not mistaken
 
 The category's constants are not all of one kind, and the corpus is unusually explicit about which is which.
 
-The speed is derived, and the derivation is algebraic. [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html) shows that the set on which the biquaternion norm vanishes is the light cone of the material sector, and that the propagation speed is $c$ in every inertial frame, from the multiplicativity of the norm. So $c$ is not a parameter of this category and not even a unit it assumes: it is a consequence of the algebra's norm, and it arrives with the cone.
+The speed is derived, and the derivation is algebraic. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) shows that the set on which the biquaternion norm vanishes is the light cone of the material sector, and that the propagation speed is $c$ in every inertial frame, from the multiplicativity of the norm. So $c$ is not a parameter of this category and not even a unit it assumes: it is a consequence of the algebra's norm, and it arrives with the cone.
 
 The mass is added, and the corpus says so rather than deriving it. [The Null Four-Momentum](the-null-four-momentum.html) draws the division at the outset: the cone **marks** the massless case, exactly and non-trivially, but **the cone does not choose it**. Masslessness is represented and is an input. The mass term is added to the action, and its constant is a number the framework does not produce.
 
@@ -245,6 +245,6 @@ Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is a
 
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). Why the cut is not on $\frac{1}{2\pi}$; the three rows; the criterion $\epsilon$; the partition that the limit removes.
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The specialisation this corner is not, and why the interaction survives here.
-- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html). Why $c$ is derived and not assumed.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html). Why $c$ is derived and not assumed.
 - [The Null Four-Momentum](the-null-four-momentum.html). The cone marks masslessness; the mass term is added.
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html). The relativistic side of the expansion carried out in full.

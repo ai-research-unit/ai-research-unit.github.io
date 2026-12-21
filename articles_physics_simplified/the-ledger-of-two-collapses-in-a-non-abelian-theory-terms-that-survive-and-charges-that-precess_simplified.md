@@ -1,4 +1,4 @@
-# __The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess__
+# __The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess__ (simplified)
 
 ----> <a href="../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

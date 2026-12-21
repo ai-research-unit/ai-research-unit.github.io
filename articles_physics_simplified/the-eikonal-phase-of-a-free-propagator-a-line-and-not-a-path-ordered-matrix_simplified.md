@@ -1,4 +1,4 @@
-# __The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix__
+# __The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix__ (simplified)
 
 ----> <a href="../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

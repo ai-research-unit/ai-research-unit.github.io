@@ -87,7 +87,7 @@ The triplet is three-dimensional and the singlet one-dimensional. The singlet is
 
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html), for the plane, the spinor space and the bispinor space as a chain of inclusions.
 - [Spinors as Peirce Coordinates in $n$ Dimensions](../articles_maths/spinors-as-peirce-coordinates-in-n-dimensions.html), for the coordinates of a vector in a family.
-- [The Rank-Two Split of $M_{4}(\mathbb{C})$](../articles_maths/the-rank-two-split-of-m4c.html), for the two carriers of the split read as algebraic modules.
+- [The Rank-Two Split of $M_4(\mathbb{C})$](../articles_maths/the-rank-two-split-of-m4c.html), for the two carriers of the split read as algebraic modules.
 - [The Two Commuting Complex Triples](the-two-commuting-complex-triples.html), for two commuting families in the Lorentz algebra.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the counts $3$, $15$, $9$ of the two-system state.
 - [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), for the general count of factors.

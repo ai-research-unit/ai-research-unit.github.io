@@ -1,4 +1,4 @@
-# __The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle__
+# __The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle__ (simplified)
 
 ----> <a href="../articles_physics/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

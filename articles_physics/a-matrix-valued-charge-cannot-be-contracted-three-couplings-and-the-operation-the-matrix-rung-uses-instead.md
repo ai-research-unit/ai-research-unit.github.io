@@ -29,7 +29,7 @@ What this does not say. It does not say that the lower rungs' forces are the mat
 
 The algebra is $\mathbb{B}$ with its commutator, and at the matrix rung the field is $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with $P=\mathrm{diag}(\rho_{1},\dots,\rho_{4})$ and $U_{\mathrm{frm}}\in\mathrm{SU}(4)$. The field strength is $\mathbb{F}$, a Hermitian element of the algebra — Hermitian, with real eigenvalues, in the corpus's convention, and this is stated because the sign of every subsequent difference depends on it.
 
-The conventions that matter and where they come from. [The Algebraic Vocabulary](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html) fixes the commutator and the two pairings; [The Yang–Mills Equation](the-yang-mills-equation-in-biquaternionic-form.html) fixes why the trace pairing is used there; [The Primordial Force Law](the-primordial-force-law-and-the-two-wong-terms.html) fixes the balance this article's operation appears in.
+The conventions that matter and where they come from. [The Algebraic Vocabulary](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html) fixes the commutator and the two pairings; [The Yang–Mills Equation](the-yang-mills-equation-in-biquaternionic-form.html) fixes why the trace pairing is used there; [The Primordial Force Law](the-primordial-force-law-and-the-two-wong-terms.html) fixes the balance this article's operation appears in.
 
 The pair basis, which is the article's working chart. For a diagonal $P$, the pair basis consists of the off-diagonal entries $kl$ with $k\neq l$, and in that basis a commutator with a diagonal element is diagonal:
 
@@ -215,7 +215,7 @@ The four differences from Wong form a chain — no charge, therefore no pairing,
 
 - [The Primordial Force Law and the Two Wong Terms](the-primordial-force-law-and-the-two-wong-terms.html), where the balance is derived and the four differences are first stated.
 - [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html), the trace pairing and why the informational scalar is not cyclic.
-- [The Algebraic Vocabulary](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), the commutator and the two pairings.
+- [The Algebraic Vocabulary](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html), the commutator and the two pairings.
 - [Differentiating a First-Order Transport Law](differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms.html), where the commutator is identified as the transport term's general form.
 - [Base-Valued versus Internal Flow Velocity](base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances.html), the verdict that makes the matrix rung's equation a balance and not a law.
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html), where this article's operation fills S4's force slot at the matrix rung.

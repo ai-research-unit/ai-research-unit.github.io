@@ -1,4 +1,4 @@
-# __The Baryon as $N$ Quarks: Why Only One Mass Grows__
+# __The Baryon as $N$ Quarks: Why Only One Mass Grows__ (simplified)
 
 ----> <a href="../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -78,7 +78,7 @@ The interpretation labels continue the category's sequence. The third and last e
 | the effect interval, the orthomodular lattice and the projection lattice | [Effect Algebras and Orthomodular Lattices](../articles_maths/effect-algebras-and-orthomodular-lattices.html) |
 | the extremal rays of a cone and the convex structure of a slice | [Cones, Extremal Rays and the Choquet Theory](../articles_maths/cones-extremal-rays-and-the-choquet-theory.html) |
 | the eigenvalue decomposition, the idempotents and the degenerate case | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
-| the spectrum, the centraliser and the semisimple–nilpotent split | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the spectrum, the centraliser and the semisimple–nilpotent split | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the positive square root and the polar decomposition of an element | [Positive Operators and the Square Root](../articles_maths/positive-operators-and-the-square-root.html) |
 | the completely positive maps, the Kraus form and the dilation | [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](../articles_maths/completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html) |
 | the centraliser of a generic element and its dimension | [The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html) |
@@ -971,8 +971,8 @@ The two entries of this section are one statement about one cone. A particle of 
 
 The geometry. [The Fubini–Study Geometry and the Biquaternion Norm](the-fubini-study-geometry-and-the-biquaternion-norm.html) treats the metric, the Kähler form and the distances; the ball, the purity, the entropy and the fidelity are stated here.
 
-The flow. [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html) proves the two normalisation theorems and the centrality of the unit.
-The cone of squares. [The Biquaternion Algebra as a JB-Algebra](../articles_maths/the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra) supplies the object behind the two conditions of this article: the positivity of a state is membership in the cone of squares of the symmetrised plain product, the unit-scalar condition is a hyperplane section of it, the pure states are its rank-one idempotents, and the Born weight is a positive functional normalised at the order unit.
+The flow. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) proves the two normalisation theorems and the centrality of the unit.
+The cone of squares. [The Plain Bilinear Product, §The Biquaternion Algebra as a JB-Algebra](../articles_maths/the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra) supplies the object behind the two conditions of this article: the positivity of a state is membership in the cone of squares of the symmetrised plain product, the unit-scalar condition is a hyperplane section of it, the pure states are its rank-one idempotents, and the Born weight is a positive functional normalised at the order unit.
 
 The previous entry of the section. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the material sector read as spacetime, and its §*The Lorentz Action* is the action that the last section of this entry reads on the ball.
 

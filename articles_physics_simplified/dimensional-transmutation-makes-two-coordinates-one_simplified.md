@@ -1,4 +1,4 @@
-# __Dimensional Transmutation Makes Two Coordinates One__
+# __Dimensional Transmutation Makes Two Coordinates One__ (simplified)
 
 
 ----> <a href="../articles_physics/dimensional-transmutation-makes-two-coordinates-one.html">Full version of this article</a>

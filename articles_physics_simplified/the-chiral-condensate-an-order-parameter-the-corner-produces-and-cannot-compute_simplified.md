@@ -1,4 +1,4 @@
-# __The Chiral Condensate: An Order Parameter the Corner Produces and Cannot Compute__
+# __The Chiral Condensate: An Order Parameter the Corner Produces and Cannot Compute__ (simplified)
 
 ----> <a href="../articles_physics/the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

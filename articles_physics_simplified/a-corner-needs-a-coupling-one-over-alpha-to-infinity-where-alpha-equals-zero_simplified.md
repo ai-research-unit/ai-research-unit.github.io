@@ -1,4 +1,4 @@
-# __A Corner Needs a Coupling: $1/(2\pi\alpha_u)\to\infty$ Where $2\pi\alpha_u=0$__
+# __A Corner Needs a Coupling: $1/(2\pi\alpha_u)\to\infty$ Where $2\pi\alpha_u=0$__ (simplified)
 
 **Coupling convention.** The electromagnetic coupling is $2\pi\alpha_u$ with $\alpha_u=e^{2}=1/861.023$; the strong coupling is $\alpha_s=g_s^{2}/(4\pi)=0.1181$ at $M_Z$.
 

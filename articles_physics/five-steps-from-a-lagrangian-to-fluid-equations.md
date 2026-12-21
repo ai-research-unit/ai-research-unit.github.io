@@ -29,7 +29,7 @@ What the article does not do. It does not add an equation to any rung and it doe
 
 ## Conventions
 
-The algebra, the element, the four conjugations and the six subspaces are [The Algebraic Vocabulary](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html); the two sectors and the four bridges are [The Two Sectors](the-two-sectors-the-hermitian-split-and-the-four-bridges.html). This article uses four symbols and no others.
+The algebra, the element, the four conjugations and the six subspaces are [The Algebraic Vocabulary](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html); the two sectors and the four bridges are [The Two Sectors](the-two-sectors-the-hermitian-split-and-the-four-bridges.html). This article uses four symbols and no others.
 
 The **field** is $\tilde\Xi$, an element of $\mathbb{B}$ or of a module over it, at each event of the material sector. The **gradient** is $\partial_{\imath}$, the material sector's, with $\imath\in\{t,x,y,z\}$. The **logarithmic derivative** is
 

@@ -33,6 +33,17 @@ $$
 
 with $\tilde{V}_{\Phi,\mathrm{lab}} = \gamma(i\,e_t + \vec v)$ and $\vec u_{\mathrm b} = \vec u_{\mathrm{rap}}$. This is the convention of the companion article on the Lorentz transformation, and it is used consistently below.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the inner derivations, the automorphisms and the commutator generator | [Biquaternion Automorphisms and Derivations](../articles_maths/biquaternion-automorphisms-and-derivations.html) |
+| the rotor and its two-sided action | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the one-parameter subgroups and the exponential | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the anti-Hermitian derivations as $\mathfrak{su}(2)$ | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the four conjugations | [The Four Conjugations of the Biquaternion Carrier](../articles_maths/the-four-conjugations-of-the-biquaternion-carrier.html) |
+| the complex structure and the compatible symplectic form | [The Complex Structure $J$ of the Biquaternion Carrier](../articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html) |
+
 ## The Rotor as a Group Action on the Algebra
 
 The unit-norm biquaternions form, under multiplication, the group $SL(2,\mathbb{C})$, the double cover of the proper orthochronous Lorentz group: $\mathbb{B}$ has real dimension eight, the unit-norm condition $R R^{\natural} = e_t$ is one complex equation (two real equations), and the resulting group has real dimension six. Its elements act on the algebra by

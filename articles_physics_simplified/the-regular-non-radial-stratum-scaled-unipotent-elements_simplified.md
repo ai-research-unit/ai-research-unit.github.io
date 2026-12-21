@@ -141,6 +141,21 @@ The centre is the semisimple face and not a part of it, exact in both directions
 
 The stratum has the polar word and lacks the eigenbasis, the exact complement of the massless stratum: the two mixed strata are the two ways for the two descriptions to fail, and each fails where the other holds.
 
+## The Product of Two Unipotent Elements
+
+**Claim.** The product of two unipotents $T=U_+U_-$ leaves the norm-one wall; it is regular exactly when $s=\vec\Pi_{\mathrm{nil},+-}\cdot\vec\Pi_{\mathrm{nil},-+}\notin\{0,2\}$, and its type (elliptic, hyperbolic, complex) is decided by the sign of $s(2-s)$.
+
+- $Q_t=1-s$ and $B^2=s(2-s)$; one number decides both invariants.
+- $0<s<2$ real: elliptic, a rotation; $s<0$ or $s>2$: hyperbolic, a boost; $s$ not real: a complex motion.
+- $s=0$: the identity or a shear; $s=2$: minus a shear.
+- The image theorem: every element of the norm-one group except $-e_t$ is a product of two non-trivial unipotents.
+
+| $s$ | type | physics name |
+| --- | --- | --- |
+| $0<s<2$ | elliptic | a rotation |
+| $s<0$ or $s>2$ | hyperbolic | a boost |
+| $s$ not real | neither | a complex motion |
+
 ## The Two Halves of the Stratum
 
 **Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t$ with $q_t\neq0$: the real scalar line only, with the repeated eigenvalue $\{q_t\}$ and $N=q_t^2>0$. Informational reading: the scalar clock, one eigenvalue and no second mode.
@@ -176,7 +191,7 @@ Where the norm survives and the splitting does not, invertibility and diagonalis
 
 - The source table of mathematical articles, most of the interpretation labels I.10.y–I.10.ah, the detailed Jordan-basis and annihilator constructions, and the Summary of Notation and Further Reading.
 
-Kept: the stratum definition with both predicates and the $Q_t\neq0$ reduction; all five descriptions; the dimension drop; the $196$-element check with $3.6\times10^{-15}$; the two-face split with the two-row table, the minimal-polynomial criterion, the closure of the scalar line and the density of the non-scalar part; the identity of the scalar line with the punctured centre in both directions; the scalar operator with the four-dimensional eigenspace and the unfixed frame; the dual-number centraliser with the commutator criterion and the $120$/$60$ checks; the two-idempotent restriction with $(a,b)=(0,0)$ or $(1,0)$; the Peirce form with all four products and $J_2(Q_t)$, the normalisation remarks, the $5.1\times10^{-14}$ conjugation check and the flag-versus-basis statement with the two-dimensional one-sided eigenspaces; the power formula with the rung index and the $8.0\times10^{-14}$ check; the squaring identities; the inverse with the double pole, the residue, all three numerical bounds and the single-versus-double pole remark; the product law with both cases and the $480$ of $500$ and $200$-pair counts plus the $Q_t+Q'_t=0$ condition; the truncated exponential with the two-term reading and the loss of the Fourier characters; the polynomial norm with $\lVert\vec Q_{\mathrm{nil}}\rVert^{2}$, the five computed values, $1+2\theta^{2}$, the $10^{-13}$ check at $1.4\times10^{11}$ and the pure-imaginary case; the two-row growth comparison and the shape criterion; the material line with the definiteness argument, the $2000$-momentum check and the $\pm im$ mass-shell points; the dimension loss with its four-plus-one accounting; the vertex as closure, as fixed set and as boost endpoint with $\theta_{\mathrm{rap}}$; the complex-isotropy computation with the discipline; the three-carrier table with the empty ideals and the $S_++S_-$ remark; the complement statement; and all six disclaimers.
+Kept: the stratum definition with both predicates and the $Q_t\neq0$ reduction; all five descriptions; the dimension drop; the $196$-element check with $3.6\times10^{-15}$; the two-face split with the two-row table, the minimal-polynomial criterion, the closure of the scalar line and the density of the non-scalar part; the identity of the scalar line with the punctured centre in both directions; the scalar operator with the four-dimensional eigenspace and the unfixed frame; the dual-number centraliser with the commutator criterion and the $120$/$60$ checks; the two-idempotent restriction with $(a,b)=(0,0)$ or $(1,0)$; the Peirce form with all four products and $J_2(Q_t)$, the normalisation remarks, the $5.1\times10^{-14}$ conjugation check and the flag-versus-basis statement with the two-dimensional one-sided eigenspaces; the power formula with the rung index and the $8.0\times10^{-14}$ check; the squaring identities; the inverse with the double pole, the residue, all three numerical bounds and the single-versus-double pole remark; the product law with both cases and the $480$ of $500$ and $200$-pair counts plus the $Q_t+Q'_t=0$ condition; the truncated exponential with the two-term reading and the loss of the Fourier characters; the polynomial norm with $\lVert\vec Q_{\mathrm{nil}}\rVert^{2}$, the five computed values, $1+2\theta^{2}$, the $10^{-13}$ check at $1.4\times10^{11}$ and the pure-imaginary case; the two-row growth comparison and the shape criterion; the material line with the definiteness argument, the $2000$-momentum check and the $\pm im$ mass-shell points; the dimension loss with its four-plus-one accounting; the vertex as closure, as fixed set and as boost endpoint with $\theta_{\mathrm{rap}}$; the complex-isotropy computation with the discipline; the three-carrier table with the empty ideals and the $S_++S_-$ remark; the complement statement; all six disclaimers; and the product of two unipotent elements with its criterion, worked cases, image theorem and shear-to-rotation-or-boost readings.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*
 

@@ -1,4 +1,4 @@
-# __Decoupling Without a Distance: The Corner That Became the Premise__
+# __Decoupling Without a Distance: The Corner That Became the Premise__ (simplified)
 
 ----> <a href="../articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

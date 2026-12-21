@@ -33,7 +33,7 @@ The strongest objection is that this is the standard four-vector formalism with 
 
 A second objection is that the interval has been placed in the algebra by hand, through the factor $i$ on the time coordinate. The factor is not free: the sector is defined as the fixed space of the reversal, and on that fixed space the coefficient of $e_t$ is imaginary by definition. The alternative convention, the Hermitian sector, gives the negative of the same form and the same geometry. What is not available is a real four-plane on which the norm is real and positive definite *and* indefinite somewhere else; the signs are distributed by the involution, not chosen per element.
 
-The interpretation labels continue the category's sequence. *The H Norm: Amplitude and Frame* carries I.8.a to I.8.k, *The N Norm: Mass, Angle and the Cone* carries I.9.a to I.9.l, the five entries from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder* carry I.10.a to I.10.bd, and *The K Norm and the Indefinite Structure* carries I.11.a to I.11.l. The first entry of this section, *The Two Sectors: The Hermitian Split and the Four Bridges*, is a catalogue and carries no labels. This entry carries I.12.a to I.12.l.
+The interpretation labels continue the category's sequence. *The Polar Decomposition of a Biquaternion* carries I.8.a to I.8.k, *The Complete Polar Decomposition of a Regular Biquaternion* carries I.9.a to I.9.l, the five entries from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder* carry I.10.a to I.10.bd, and *Kr-Regularity and Degeneracy in the Biquaternion Algebra* carries I.11.a to I.11.l. The first entry of this section, *The Two Sectors: The Hermitian Split and the Four Bridges*, is a catalogue and carries no labels. This entry carries I.12.a to I.12.l.
 
 The readings are readings. Every physical name below is attached to an algebraic object defined without it, and §*The Limits* states what the readings do not carry. No field equation, no dynamics, no statistics and no curved metric are supplied here.
 
@@ -44,16 +44,16 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the sector, its basis, its coordinate blocks and its position among the six subspaces | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html), [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the norm, its signs, the inverse formula, the invertibles and the zero-divisor cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the four forms, their Gram matrices and their inertia on the sector | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
-| the products, the symmetric and antisymmetric decomposition and the cross-product formula | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
+| the products, the symmetric and antisymmetric decomposition and the cross-product formula | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the bracket, the anticommutator and the Lie algebra of the sector | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
 | the rotor conjugation, the double covers, $SO_{+}(1,3)$ and $\mathrm{Spin}(1,3)$ | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
 | the exponential, the boost and rotation families and their closed forms | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
 | the eigenvalue decomposition, the eigenprojectors and the degenerate case | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
-| the spectrum, the centraliser and the semisimple–nilpotent split | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the spectrum, the centraliser and the semisimple–nilpotent split | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the K norm and the coincidence of the two null sets on this sector | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
-| the rank of the one-sided multiplications and the polar decomposition | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the rank of the one-sided multiplications and the polar decomposition | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 
-Two physics companions are quoted and not rebuilt. The reading of the eigenpair is *The Spectral Reading of a Four-Vector*. The indefinite form and the two null sets are *The K Norm and the Indefinite Structure*, the previous section of this series. The dictionary of the seven four-vectors, the interval and the Lorentz action is this entry's own. What this entry adds to those two is the position of the sector in the category: which of its properties are inherited from the algebra, which are inherited from the involution that defines it, and which are the sector's alone.
+Two physics companions are quoted and not rebuilt. The reading of the eigenpair is *The Spectral Reading of a Four-Vector*. The indefinite form and the two null sets are *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, the previous section of this series. The dictionary of the seven four-vectors, the interval and the Lorentz action is this entry's own. What this entry adds to those two is the position of the sector in the category: which of its properties are inherited from the algebra, which are inherited from the involution that defines it, and which are the sector's alone.
 
 ## The Results in Brief
 
@@ -93,7 +93,7 @@ For a momentum $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ the eigenvalues are $\eta_{\p
 
 The eigenprojectors lie in the other sector. They are $\tilde\Pi_{\mathrm{id},++}=\frac12(e_t- i\vec u_p),\quad \tilde\Pi_{\mathrm{id},--}=\frac12(e_t+ i\vec u_p)$, Hermitian idempotents, so $\tilde\Pi_{\mathrm{id},++}\in\mathbb{B}_{\Psi},\quad \tilde\Pi_{\mathrm{id},--}\in\mathbb{B}_{\Psi}$ although $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$. The decomposition of a material element is written with informational idempotents.
 
-Two null sets coincide here and nowhere else. On the sector the K norm is minus the algebraic norm, so lightlike and massless are one equation. That coincidence is *The K Norm and the Indefinite Structure*, §*The Six Restrictions*, and it is used here as a boundary rather than reproved.
+Two null sets coincide here and nowhere else. On the sector the K norm is minus the algebraic norm, so lightlike and massless are one equation. That coincidence is *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The Six Restrictions*, and it is used here as a boundary rather than reproved.
 
 ## The Sector and Its Coordinates
 
@@ -197,7 +197,7 @@ The four forms on the sector are all real, and their signs are the four combinat
 
 The identities that relate them are two. The first is $N=-\mathrm{Kr}$, which is the statement that the two indefinite forms on the sector are negatives of each other. The second is $H=-P$, which is the same statement for the two definite ones. Both hold because the star acts as minus the identity on the sector, and both fail on the informational sector, where the star acts as plus the identity and the two indefinite forms coincide with opposite orientation.
 
-The consequences of $N=-\mathrm{Kr}$ are the whole of the coincidence of the two null sets. A material element is null for one if and only if it is null for the other, so a lightlike four-vector is a zero divisor and a zero-divisor four-vector is lightlike. That is *The K Norm and the Indefinite Structure*, §*The Six Restrictions*, and the entry records it here because it is the reason a four-vector's null set has one name rather than two.
+The consequences of $N=-\mathrm{Kr}$ are the whole of the coincidence of the two null sets. A material element is null for one if and only if it is null for the other, so a lightlike four-vector is a zero divisor and a zero-divisor four-vector is lightlike. That is *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The Six Restrictions*, and the entry records it here because it is the reason a four-vector's null set has one name rather than two.
 
 The interval is multiplicative, and that is not true of the other three forms. For any two elements of the algebra, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, because the norm is the determinant of the $2\times2$ image. The K form is not multiplicative, the Hermitian form is not multiplicative, and the plain form is multiplicative only on the quaternionic layer. On the sector the multiplicativity of $N$ has a consequence that the other forms do not have: the sign of the interval of a product is the product of the signs of the factors.
 
@@ -558,7 +558,7 @@ Boundary. The rule is about the algebra's product and not about the composition 
 
 ### I.12.i — The Light Cone Is the Zero-Divisor Cone
 
-Read: the inverse formula and the null-set display of §*The Interval*, and *The K Norm and the Indefinite Structure*, §*The Six Restrictions*.
+Read: the inverse formula and the null-set display of §*The Interval*, and *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The Six Restrictions*.
 
 A null four-vector has no inverse and annihilates a non-zero element. The first statement is the failure of $\tilde Q^{-1}=\tilde Q^{\natural}/N(\tilde Q)$; the second is the definition of a zero divisor. The light cone of the sector is therefore the zero-divisor cone of the algebra, a structural identity rather than an additional assumption.
 
@@ -689,10 +689,10 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 
 ## Further Reading
 
-The indefinite form. [The K Norm and the Indefinite Structure](the-k-norm-and-the-indefinite-structure.html) is the previous entry of the series, and its §*The Six Restrictions* is where the coincidence of the two null sets is proved.
+The indefinite form. [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) is the previous entry of the series, and its §*The Six Restrictions* is where the coincidence of the two null sets is proved.
 
-The partition. [Relations between the N Norm and the Regular and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-regular-and-radial-strata.html) places the momentum among the four strata of the norm and the spectrum.
+The partition. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) places the momentum among the four strata of the norm and the spectrum.
 
-The group of invertibles. [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html) reads the complement of the cone as the set of reversible processes.
+The group of invertibles. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) reads the complement of the cone as the set of reversible processes.
 
 The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) owns the norm, the invertibles and the cone.

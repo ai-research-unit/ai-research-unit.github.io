@@ -1,3 +1,0 @@
-# __Introduction to the Regular and Radial Strata in the Material Sector (simplified)__
-
-This article has been renamed in the regular migration. It is now [Introduction to the Regular and Radial Strata in the Material Sector (simplified)](introduction-to-the-regular-and-radial-strata-in-the-material-sector_simplified.html).

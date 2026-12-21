@@ -1,4 +1,4 @@
-# __The Collapse of the Fock Space: One History in Place of a Superposition__
+# __The Collapse of the Fock Space: One History in Place of a Superposition__ (simplified)
 
 ----> <a href="../articles_physics/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

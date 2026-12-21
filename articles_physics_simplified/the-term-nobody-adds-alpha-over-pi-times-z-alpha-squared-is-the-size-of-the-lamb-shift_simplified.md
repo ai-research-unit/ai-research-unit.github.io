@@ -1,4 +1,4 @@
-# __The Term Nobody Adds: $2\alpha_u\cdot(2\pi Z\alpha_u)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__
+# __The Term Nobody Adds: $2\alpha_u\cdot(2\pi Z\alpha_u)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__ (simplified)
 
 ----> <a href="../articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

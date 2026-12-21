@@ -1,4 +1,4 @@
-# __The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$__
+# __The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$__ (simplified)
 
 ----> <a href="../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -1,4 +1,4 @@
-# __The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have__
+# __The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have__ (simplified)
 
 ----> <a href="../articles_physics/the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

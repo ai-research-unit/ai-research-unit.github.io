@@ -1,4 +1,4 @@
-# __Why There Is No Thomas Half: A Composite Corner Needs an Acceleration__
+# __Why There Is No Thomas Half: A Composite Corner Needs an Acceleration__ (simplified)
 
 ----> <a href="../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

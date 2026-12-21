@@ -1,4 +1,4 @@
-# __The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile__
+# __The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile__ (simplified)
 
 ----> <a href="../articles_physics/the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

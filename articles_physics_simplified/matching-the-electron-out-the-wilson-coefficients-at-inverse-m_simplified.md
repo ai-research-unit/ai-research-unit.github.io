@@ -1,4 +1,4 @@
-# __Matching the Electron Out: The Wilson Coefficients at $1/m$__
+# __Matching the Electron Out: The Wilson Coefficients at $1/m$__ (simplified)
 
 ----> <a href="../articles_physics/matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

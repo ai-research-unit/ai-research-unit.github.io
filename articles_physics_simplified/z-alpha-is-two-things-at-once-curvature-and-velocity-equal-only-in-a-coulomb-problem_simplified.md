@@ -1,4 +1,4 @@
-# __$2\pi Z\alpha_u$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem__
+# __$2\pi Z\alpha_u$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem__ (simplified)
 
 ----> <a href="../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

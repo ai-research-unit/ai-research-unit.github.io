@@ -1,4 +1,4 @@
-# __Static Chromo–Coulomb: Exact at Zeroth Order and Wrong at First__
+# __Static Chromo–Coulomb: Exact at Zeroth Order and Wrong at First__ (simplified)
 
 ----> <a href="../articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

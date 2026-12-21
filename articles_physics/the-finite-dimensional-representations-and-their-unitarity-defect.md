@@ -11,6 +11,17 @@ This article states the classification, gives the trace of the general represent
 
 The article assumes *The Two Commuting Complex Triples* for the two $SU(2)$ factors, *The Isomorphisms and Their Dimensions* for the complexification, and *$P$, $T$ and the Representation Labels* for the physical labels. It feeds *The Principal Series and the Complementary Series*, where the infinite-dimensional unitary representations replace these, and *Wigner's Classification: Two Casimirs, Three Orbits*, which needs the little-group labels rather than the Lorentz labels.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the finite-dimensional representations, their labels and the Clebsch–Gordan rule | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the Clebsch–Gordan decomposition of the biquaternion algebra | [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html) |
+| the *-unitary group and its structure | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
+| the Hermitian forms and the unitary Witt group | [Hermitian Forms over the Biquaternion Algebra and the Unitary Witt Group with Hermitian Adjoint](../articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html) |
+| the anti-Hermitian generators and their spectra | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the spin of a single rotor and the unitarity defect | [From the Spin Group to the Spin of a Single Rotor](../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor.html) |
+
 ## The Classification
 
 ### The Label

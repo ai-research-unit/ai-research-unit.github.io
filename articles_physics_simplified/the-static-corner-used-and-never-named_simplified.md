@@ -1,4 +1,4 @@
-# __The Static Corner, Used and Never Named__
+# __The Static Corner, Used and Never Named__ (simplified)
 
 ----> <a href="../articles_physics/the-static-corner-used-and-never-named.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

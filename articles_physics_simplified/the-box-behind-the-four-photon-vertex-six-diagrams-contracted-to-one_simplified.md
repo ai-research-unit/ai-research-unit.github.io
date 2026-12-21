@@ -1,4 +1,4 @@
-# __The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One__
+# __The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One__ (simplified)
 
 ----> <a href="../articles_physics/the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

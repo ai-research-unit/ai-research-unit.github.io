@@ -692,5 +692,5 @@ the four quadrants of the pair of predicates $(N\neq0,\ B^2\neq0)$. The first co
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four general products and their forms.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the discriminant, the spectral criterion and the non-radial cone.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for the four strata read as apotent, scaled unipotent, scaled idempotent and nilpotent.
-- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the fibre over each stratum and the comparison with the potency classification, and [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html), for the four non-scalar fibre computations.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the fibre over each stratum, the four non-scalar fibre computations, and the comparison with the potency classification.
 - [The Plain Bilinear Product](the-plain-bilinear-product.html), for the algebra and its conventions.

@@ -1,4 +1,4 @@
-# __Bohr–Sommerfeld Survives Twice: The Two Actions Whose Expansion Terminates__
+# __Bohr–Sommerfeld Survives Twice: The Two Actions Whose Expansion Terminates__ (simplified)
 
 ----> <a href="../articles_physics/bohr-sommerfeld-survives-twice-the-two-actions-whose-expansion-terminates.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

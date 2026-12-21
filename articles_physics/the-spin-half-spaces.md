@@ -44,11 +44,11 @@ Boundaries. The plane, the two closures, the infinity of the family and the corn
 | the idempotent, the plane, the action and the half angle, the failure of invariance, the two closures, the family and the corners | [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html) |
 | the nullity of the idempotent, of the plane and of the ideals, the isotropic dimension, the pairing $N=2B$ and its nondegeneracy | [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html) |
 | the square $B^{2}=-\alpha^{2}/4$ on the plane, the spectrum $\{0,\alpha\}$, the degenerate plane of the ideal and the square-zero elements | [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html) |
-| the list of three carriers, the criterion of the weight string and the four closure rules | [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
+| the list of three carriers, the criterion of the weight string and the four closure rules | [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
 | the idempotents, the minimality of the left ideals and the splitting of the algebra | [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html) |
 | the idempotent basis and the parametrisation of the family by the axis | [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html) |
 | left multiplication as a representation and the two-sided operator as its tensor square | [The One-Sided Action and the Spin Representation](../articles_maths/the-one-sided-action-and-the-spin-representation.html) |
-| the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 
 **The four rows that own the carrier.** The first three state the plane, the two predicates and the degenerate locus. The last four supply the context: the place of the carrier in the list of three, the minimality that makes the first closure canonical, the basis that parametrises the family, and the operator theory that turns left multiplication into a representation.
 

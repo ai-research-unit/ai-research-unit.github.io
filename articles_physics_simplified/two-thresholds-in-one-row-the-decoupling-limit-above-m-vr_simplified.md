@@ -1,4 +1,4 @@
-# __Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$__
+# __Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$__ (simplified)
 
 ----> <a href="../articles_physics/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -1,4 +1,4 @@
-# __Electric Screening Without Magnetic Screening: The Corner's One Classical Length__
+# __Electric Screening Without Magnetic Screening: The Corner's One Classical Length__ (simplified)
 
 ----> <a href="../articles_physics/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

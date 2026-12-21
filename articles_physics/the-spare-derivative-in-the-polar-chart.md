@@ -17,7 +17,7 @@ What this article is not. It is not a derivation of a new equation. Every object
 
 ## Conventions
 
-The algebra and the word are [The Algebraic Vocabulary](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html) and [The Two Sectors](the-two-sectors-the-hermitian-split-and-the-four-bridges.html). Three symbols recur.
+The algebra and the word are [The Algebraic Vocabulary](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html) and [The Two Sectors](the-two-sectors-the-hermitian-split-and-the-four-bridges.html). Three symbols recur.
 
 $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},

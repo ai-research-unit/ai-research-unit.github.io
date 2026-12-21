@@ -1,4 +1,4 @@
-# __Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier__
+# __Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier__ (simplified)
 
 ----> <a href="../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

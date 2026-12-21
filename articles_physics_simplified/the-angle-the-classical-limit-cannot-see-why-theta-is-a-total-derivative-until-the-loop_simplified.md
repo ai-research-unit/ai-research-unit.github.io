@@ -1,4 +1,4 @@
-# __The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop__
+# __The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop__ (simplified)
 
 ----> <a href="../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -17,6 +17,16 @@ The change of basis costs complex coefficients, and the coefficients are the who
 
 The article assumes *The Six Generators and Their Commutators* for the table and the generators, and *The Isomorphisms and Their Dimensions* for the dimensions. It hands the eigenvalues to *The Two Casimirs of the Lorentz Algebra* and the representation theory to *The Finite-Dimensional Representations and Their Unitarity Defect*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the real forms and the complexification of the Lorentz algebra | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| self-dual and anti-self-dual bivectors and the exterior square | [The Alternating Forms and the Exterior Square of the Biquaternion Carrier](../articles_maths/the-alternating-forms-and-the-exterior-square-of-the-biquaternion-carrier.html) |
+| the anti-Hermitian derivations as $\mathfrak{su}(2)$ | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the Clebsch–Gordan decomposition and the $(1,0)\oplus(0,1)$ split | [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html) |
+| Lorentz representations and the two chiralities | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+
 ## The Change of Basis
 
 ### The Definition

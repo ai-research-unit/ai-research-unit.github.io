@@ -1,4 +1,4 @@
-# __$\varepsilon_{\mathrm{ad}}$ Is $1/\sinh\theta_{\mathrm{rap}}$: The Corner That Prints Another Corner's Number__
+# __$\varepsilon_{\mathrm{ad}}$ Is $1/\sinh\theta_{\mathrm{rap}}$: The Corner That Prints Another Corner's Number__ (simplified)
 
 ----> <a href="../articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

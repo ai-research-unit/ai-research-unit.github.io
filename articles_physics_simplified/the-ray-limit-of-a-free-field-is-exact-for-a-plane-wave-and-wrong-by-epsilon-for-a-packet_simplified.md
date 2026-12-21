@@ -1,4 +1,4 @@
-# __The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet__
+# __The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet__ (simplified)
 
 ----> <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

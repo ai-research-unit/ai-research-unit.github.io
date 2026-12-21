@@ -11,6 +11,16 @@ This article separates the two questions. The root system is a property of the c
 
 The article assumes *The Six Generators and Their Commutators* for the table and the Killing form, and *The Two Commuting Complex Triples* for the split into two summands. It hands the exponential and the global decomposition to *The Exponential Map from Algebra to Group* and the finite carriers to *The Finite-Dimensional Representations and Their Unitarity Defect*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the real structures and the Cartan subalgebras | [Classification of the Real Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-real-structures-of-the-biquaternion-algebra.html) |
+| the complex structures and the root data | [Classification of the Complex Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-complex-structures-of-the-biquaternion-algebra.html) |
+| the real forms and the subgroups of the group of invertibles | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the Cartan involution and the symmetric space | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+| the anti-Hermitian derivations as $\mathfrak{su}(2)$ | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+
 ## The Cartan Subalgebra
 
 ### The Definition

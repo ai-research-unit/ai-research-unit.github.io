@@ -1,4 +1,4 @@
-# __The Lamb Log: $2\pi\alpha_u\log(m/\Delta E)$, the Scaling $(2\pi Z\alpha_u)^5$ and the Beta Inherited Unchanged__
+# __The Lamb Log: $2\pi\alpha_u\log(m/\Delta E)$, the Scaling $(2\pi Z\alpha_u)^5$ and the Beta Inherited Unchanged__ (simplified)
 
 ----> <a href="../articles_physics/the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

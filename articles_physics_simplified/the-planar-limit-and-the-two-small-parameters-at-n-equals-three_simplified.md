@@ -1,4 +1,4 @@
-# __'t Hooft's Planar Limit: The Two Small Parameters at $N=3$__
+# __'t Hooft's Planar Limit: The Two Small Parameters at $N=3$__ (simplified)
 
 ----> <a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

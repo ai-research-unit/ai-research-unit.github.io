@@ -15,13 +15,13 @@ This article reads that structure in the biquaternion algebra. The spectral deco
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| The spectrum, the eigenprojections and the two-term writing | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
+| The spectrum, the eigenprojections and the two-term writing | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | The normality criterion and the Hermitian case | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
-| Left and right eigenvalues, and the central-spectrum convention | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
+| Left and right eigenvalues, and the central-spectrum convention | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | The spectral theorem for a normal element | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | The matrix model and the determinant | [The Operators of the Algebra](the-operators-of-the-algebra.html) |
 | The Hermitian norm of the flow and the norm deficit $\lVert\rho\rVert^2-1$ | [Relations between the Biquaternion Exponential and the Fourier Kernel](../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), §*Normality, Unitarity and the Hermitian Norm of the Flow* |
-| The degenerate case and the non-semisimple class | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| The degenerate case and the non-semisimple class | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 
 ## The Two Eigenbases
 

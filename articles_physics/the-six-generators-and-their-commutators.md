@@ -11,6 +11,16 @@ The answer is that the table is a statement about the algebra and not about a re
 
 The article assumes *The Isomorphisms and Their Dimensions* for the traceless part and its dimensions, *Algebra and Element Conventions* for the star, and *The Two Actions of One Group: Adjoint and Congruence* for the congruence that the four-vector display uses. It hands the two-triple rewriting to *The Two Commuting Complex Triples* and the Casimir eigenvalues to *The Two Casimirs of the Lorentz Algebra*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the anti-Hermitian derivations as $\mathfrak{su}(2)$ and their commutators | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the Lie group structure, one-parameter subgroups and the Killing form | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| automorphisms and derivations over the reals and the complexes | [Biquaternion Automorphisms and Derivations](../articles_maths/biquaternion-automorphisms-and-derivations.html) |
+| the distinguished subspaces: the trace-free and anti-Hermitian parts | [The Distinguished Subspaces of the Biquaternion Carrier](../articles_maths/the-distinguished-subspaces-of-the-biquaternion-carrier.html) |
+| the structure constants and the real forms | [Classification of the Real Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-real-structures-of-the-biquaternion-algebra.html) |
+
 ## The Generators as Elements of the Algebra
 
 ### The Three Rotations

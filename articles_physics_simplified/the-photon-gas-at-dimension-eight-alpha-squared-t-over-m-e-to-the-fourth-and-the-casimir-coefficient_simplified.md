@@ -1,4 +1,4 @@
-# __The Photon Gas at Dimension Eight: $(2\pi\alpha_u)^{2}(T/m_e)^4$ and the Casimir Coefficient__
+# __The Photon Gas at Dimension Eight: $(2\pi\alpha_u)^{2}(T/m_e)^4$ and the Casimir Coefficient__ (simplified)
 
 ----> <a href="../articles_physics/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

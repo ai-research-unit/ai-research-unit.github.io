@@ -1,4 +1,4 @@
-# __The Factor of Two Survives and the Coefficient Does Not__
+# __The Factor of Two Survives and the Coefficient Does Not__ (simplified)
 
 ----> <a href="../articles_physics/the-factor-of-two-survives-and-the-coefficient-does-not.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

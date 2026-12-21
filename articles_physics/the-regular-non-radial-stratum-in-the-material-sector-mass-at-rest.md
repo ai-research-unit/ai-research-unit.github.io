@@ -31,8 +31,8 @@ so the two modes coincide. The element is $i p_0e_t$, a scaled copy of the unipo
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the scaled-unipotent stratum: the scalar line and the Jordan face | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the rest frame as the vertex of the mass shell | [Four-Vectors and the Interval](four-vectors-and-the-interval.html) |
 
 ## The Line and Its Spectrum
@@ -94,4 +94,4 @@ The line contains rest frames of both energy signs; the cell does not select a d
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) introduces the cell. [The Regular Radial Stratum in the Material Sector: Mass in Motion](the-regular-radial-stratum-in-the-material-sector-mass-in-motion.html) reads the timelike branch whose endpoint is this line. [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) reads the algebra of the scaled shapes. [The Exceptional Point of a Boosted State](the-exceptional-point-of-a-boosted-state.html) treats the exceptional point in the informational reading.
+[Introduction to the Four Strata of Regularity and Radiality in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) introduces the cell. [The Regular Radial Stratum in the Material Sector: Mass in Motion](the-regular-radial-stratum-in-the-material-sector-mass-in-motion.html) reads the timelike branch whose endpoint is this line. [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) reads the algebra of the scaled shapes. [The Exceptional Point of a Boosted State](the-exceptional-point-of-a-boosted-state.html) treats the exceptional point in the informational reading.

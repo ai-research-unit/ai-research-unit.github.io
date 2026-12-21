@@ -1,4 +1,4 @@
-# __Wong's Equation as the Thomas Half's Non-Abelian Twin__
+# __Wong's Equation as the Thomas Half's Non-Abelian Twin__ (simplified)
 
 ----> <a href="../articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

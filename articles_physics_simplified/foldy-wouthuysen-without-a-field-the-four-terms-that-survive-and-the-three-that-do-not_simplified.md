@@ -1,4 +1,4 @@
-# __Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not__
+# __Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not__ (simplified)
 
 ----> <a href="../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

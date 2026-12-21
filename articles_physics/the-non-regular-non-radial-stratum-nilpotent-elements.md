@@ -37,14 +37,14 @@ The readings are readings and not a model. The stratum is cut on the algebra by 
 | --- | --- |
 | the stratum, its three descriptions, the geometry, the elements, the annihilators, the corner data, the origin and the products | [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html) |
 | the canonical Jordan basis of a defective element, and the pair selected by the Hermitian form | [The Jordan Basis of a Non-Radial Biquaternion](../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html) |
-| the characteristic polynomial, the two eigenvalues and the discriminant | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
-| the two predicates, the independence of the cones and the single point where both degenerations coincide | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the characteristic polynomial, the two eigenvalues and the discriminant | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the two predicates, the independence of the cones and the single point where both degenerations coincide | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the corner rule, the off-diagonal nilpotents and the dimensions of the four corners | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
 | the quaternionic norm, the null cone, its pure stratum and the group of invertibles | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the minimal left and right ideals, the idempotents and the projective structure of the module | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
 | the exponential, its degenerate boundary and the truncation of the series | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
 | the place of $B^{2}$ outside the four norms, and the multiplicativity of the quaternionic one | [The Table of the Four Algebraic Norms](../articles_maths/the-table-of-the-four-algebraic-norms.html) |
-| the rank of the two one-sided multiplications, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
+| the rank of the two one-sided multiplications, the annihilators and the two-sided operator | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 
 The first row owns everything structural. The remaining rows supply what the entry uses and does not build: the Jordan basis, the spectral criterion, the corners, the ideal calculus of the module, and the exponential with its truncated boundary.
 
@@ -776,7 +776,7 @@ The reading is that the section's four strata do not all meet the material chart
 
 The correction does not weaken the fermionic reading; it relocates it. The ladder is a statement about the algebra's carriers and about the field that fills the stratum, and it is not a statement about a momentum chart. Once it is relocated, the reading is stronger: it no longer has to compete with the kinematics of a particle, and the two can be stated separately.
 
-The boundary. *Not material* is a statement about the four-momentum chart. It is not a statement that the stratum is unphysical, and the field reading of [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), §*The Null Field* is the counterexample.
+The boundary. *Not material* is a statement about the four-momentum chart. It is not a statement that the stratum is unphysical, and the field reading of [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), §*The Null Field* is the counterexample.
 
 ## The Limits
 
@@ -852,7 +852,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the stratum on which the eigenbasis exists and the modulus does not, and for the rungs whose operators are here.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the stratum on which the modulus exists and the eigenbasis does not.
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the open stratum and the two-mode picture.
-- [Relations between the N Norm and the Regular and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the arrangement of the four strata and the statement that the two conditions are independent.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the arrangement of the four strata and the statement that the two conditions are independent.
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html), for the reach of each carrier on each stratum.
-- [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html), for the cone whose apex is this stratum's material share.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the cone whose apex is this stratum's material share.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html), for the letters, the inertias and the two norms used throughout.

@@ -13,6 +13,17 @@ This article states that convention box first, proves it, and then asks two ques
 
 The article assumes *The Isomorphisms and Their Dimensions* for the map $\mathsf{M}_2$ and *Norm and Pairing Conventions* for the norm $N$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$. It leans on *The Lorentz Transformation as a Biquaternionic Rotation* for the physical meaning of the boost, and on *Frame and Metric Conventions* for the Hermitian slice.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the $M_2(\mathbb{C})$ Pauli representation: trace, determinant and singular values | [$M_2(\mathbb{C})$ Pauli Representation](../articles_maths/m2c-pauli-representation.html) |
+| families of matrix representations | [Families of Matrix Representations](../articles_maths/families-of-matrix-representations.html) |
+| the characteristic quadratic, the trace and the determinant | [The Characteristic Quadratic of the Biquaternion Algebra](../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
+| the spectrum of a biquaternion | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the table of the four algebraic norms | [The Table of the Four Algebraic Norms](../articles_maths/the-table-of-the-four-algebraic-norms.html) |
+| the eigenbasis of a radial biquaternion | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
+
 ## The Convention Box
 
 ### The Map

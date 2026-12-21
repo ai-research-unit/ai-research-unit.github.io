@@ -1,3 +1,0 @@
-# __Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders__
-
-This article has been renamed in the regular migration. It is now [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html).

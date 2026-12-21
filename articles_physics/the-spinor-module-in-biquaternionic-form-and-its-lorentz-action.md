@@ -27,6 +27,17 @@ The acting element is a Lorentz rotor in both displays, a biquaternion of unit n
 
 Two words are used in one sense each. **The module** is the module of the algebra, and the field is an element on which the algebra acts by left multiplication. **The value** is what the test returns, $L$ or $R$, fixed in *Matrix Representations Conventions*, §*The Subscript on an Element*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the minimal left ideals and the spinor module | [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html) |
+| the modules of the biquaternion algebra | [The Category of Modules in the Biquaternion Algebra](../articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html) |
+| the spin-half biquaternion space | [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html) |
+| the spinor representation and the Weyl spinors | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the operators acting on one side | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
+| the Pauli module | [The Pauli Module of the Biquaternion Algebra](../articles_maths/the-pauli-module-of-the-biquaternion-algebra.html) |
+
 ## The Algebra and Its Module
 
 ### The Algebra Is Simple

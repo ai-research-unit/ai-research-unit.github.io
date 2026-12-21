@@ -1,4 +1,4 @@
-# __The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts__
+# __The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts__ (simplified)
 
 ----> <a href="../articles_physics/the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

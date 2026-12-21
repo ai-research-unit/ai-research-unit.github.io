@@ -156,5 +156,5 @@ For $\tilde Q=Q_te_t+\vec Q$ with $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2
 
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the full spectral theory: the spectral criterion, the spectral idempotents, the spectral theorem and the minimal polynomials.
 - [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square formula, the root quadratic, the fibre table and the exchange of constant term and discriminant with the characteristic quadratic.
-- [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html), for the four non-scalar fibres and the preservation of the fibres.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the four non-scalar fibres and the preservation of the fibres.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the scalar-line exception.

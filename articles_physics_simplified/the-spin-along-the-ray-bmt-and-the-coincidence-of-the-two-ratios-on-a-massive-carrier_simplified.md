@@ -1,4 +1,4 @@
-# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v$ on a Massive Carrier__
+# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v$ on a Massive Carrier__ (simplified)
 
 ----> <a href="../articles_physics/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

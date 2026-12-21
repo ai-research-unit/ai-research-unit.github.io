@@ -1,4 +1,4 @@
-# __Interference Without a Force: What the Corner Deletes and What Survives It__
+# __Interference Without a Force: What the Corner Deletes and What Survives It__ (simplified)
 
 ----> <a href="../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

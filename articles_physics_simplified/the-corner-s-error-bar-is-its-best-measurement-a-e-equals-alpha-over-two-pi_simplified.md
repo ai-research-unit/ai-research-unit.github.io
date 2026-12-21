@@ -1,4 +1,4 @@
-# __The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha_u$ at $99.85\%$__
+# __The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha_u$ at $99.85\%$__ (simplified)
 
 ----> <a href="../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

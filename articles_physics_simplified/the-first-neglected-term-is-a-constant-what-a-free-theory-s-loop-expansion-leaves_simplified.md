@@ -1,4 +1,4 @@
-# __The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves__
+# __The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves__ (simplified)
 
 ----> <a href="../articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

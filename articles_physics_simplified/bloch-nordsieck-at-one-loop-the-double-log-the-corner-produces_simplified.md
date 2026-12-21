@@ -1,4 +1,4 @@
-# __Bloch–Nordsieck at One Loop: The Double Log the Corner Produces__
+# __Bloch–Nordsieck at One Loop: The Double Log the Corner Produces__ (simplified)
 
 ----> <a href="../articles_physics/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

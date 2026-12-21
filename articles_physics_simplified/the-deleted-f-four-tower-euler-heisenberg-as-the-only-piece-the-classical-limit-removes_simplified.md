@@ -1,4 +1,4 @@
-# __The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes__
+# __The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes__ (simplified)
 
 ----> <a href="../articles_physics/the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

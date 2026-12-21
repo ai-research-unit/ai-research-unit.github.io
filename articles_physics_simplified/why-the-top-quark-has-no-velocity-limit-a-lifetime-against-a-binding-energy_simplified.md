@@ -1,4 +1,4 @@
-# __Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy__
+# __Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy__ (simplified)
 
 ----> <a href="../articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

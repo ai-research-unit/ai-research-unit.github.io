@@ -1,4 +1,4 @@
-# __The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$__
+# __The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$__ (simplified)
 
 ----> <a href="../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

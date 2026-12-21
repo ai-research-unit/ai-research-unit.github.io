@@ -11,6 +11,16 @@ This article separates the two actions, proves what each preserves, computes whe
 
 The article assumes *The Group of Unit-Norm Biquaternions* for the group and its inverse, *Algebra and Element Conventions* for the star and the quaternion conjugation, *Norm and Pairing Conventions* for the norm, and *Frame and Metric Conventions* for the two Hermitian sectors. It uses *The Rotations, the Boosts and the Groups* for the automorphism question and *The Lorentz Group as Biquaternion Norm Automorphisms* for the norm-automorphism reading.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| automorphisms by conjugation and the inner derivations | [Biquaternion Automorphisms and Derivations](../articles_maths/biquaternion-automorphisms-and-derivations.html) |
+| the two-sided action of a rotor and the Lorentz group | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the Hermitian conjugate, the star and the sesquilinear product | [The Quaternionic Sesquilinear Product](../articles_maths/the-quaternionic-sesquilinear-product.html) |
+| the Hermitian and anti-Hermitian subspaces | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
+| Krein isometries, the Cartan involution and the two actions | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+
 ## The Two Actions
 
 ### The Adjoint

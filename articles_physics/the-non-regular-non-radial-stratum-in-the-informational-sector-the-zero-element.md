@@ -30,9 +30,9 @@ The informational share of the nilpotent stratum is the single origin: the zero 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the nilpotent stratum: the complex nilpotent cone and the ladder | [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
-| the nilpotents in the zero-divisor cone | [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the nilpotents in the zero-divisor cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the state reading and the Bloch ball | [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) |
 
 ## Why the Origin Is the Only Point
@@ -161,4 +161,4 @@ The apex is an algebraic element, not a state. It has zero trace, zero norm and 
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the cell and the state slice. [The Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State](the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html) reads the line whose origin is the apex; [The Non-Regular Radial Stratum in the Informational Sector: Pure States](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) reads the cone whose apex is the same point. The material counterpart is [The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html).
+[Introduction to the Four Strata of Regularity and Radiality in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the cell and the state slice. [The Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State](the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html) reads the line whose origin is the apex; [The Non-Regular Radial Stratum in the Informational Sector: Pure States](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) reads the cone whose apex is the same point. The material counterpart is [The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html).

@@ -39,10 +39,10 @@ Nothing below is a model of a particle. The region is cut on the algebra by two 
 | the corners, the special decomposition and the corner generators | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
 | the minimal left ideals, the polarized module, the two copies | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
 | the multiplicative norm, the group of invertibles and the null cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
-| the spectral criterion, the eigenvalues and the non-radial cone | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
-| the two predicates, the independence of the cones, the chain of invariants | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the spectral criterion, the eigenvalues and the non-radial cone | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the two predicates, the independence of the cones, the chain of invariants | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the modulus, the unit factor and the three pairings of the complete polar decomposition | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
-| the rank of left multiplication, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
+| the rank of left multiplication, the annihilators and the two-sided operator | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the scalar line and the non-scalar part, which are the wall $B^{2}=0$ | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
 | the scaled idempotents, which are the wall $N=0$ | [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html) |
 
@@ -1006,7 +1006,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 
 ## Further Reading
 
-In this category. [Relations between the N Norm and the Regular and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-regular-and-radial-strata.html) is the parent entry: it states the two predicates, the four strata, their dimensions and the independence of the two conditions, and this entry reads the open stratum of that table. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) reads the first predicate alone, and [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) reads the second alone.
+In this category. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) is the parent entry: it states the two predicates, the four strata, their dimensions and the independence of the two conditions, and this entry reads the open stratum of that table. [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html) reads the first predicate alone, and [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html) reads the second alone.
 
 The three walls, in the entries that follow. [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html) reads the wall $B^{2}=0$. [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) reads the wall $N=0$, and *The Vacuum and the Nilpotent Ladder* reads their intersection; those two are the entries that follow this one in the menu. They are the complements of this entry, and each of them states as a failure what this entry states as an absence. Until they are written, the archive versions named below carry the same content.
 

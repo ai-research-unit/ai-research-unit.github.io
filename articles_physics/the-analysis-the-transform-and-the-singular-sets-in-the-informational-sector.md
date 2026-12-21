@@ -24,7 +24,7 @@ which differs from the material operator by one sign, the sign that makes the sl
 | --- | --- |
 | the gradient, its conjugate, the d'Alembertian, the characteristic set | [Biquaternion Analysis](../articles_maths/biquaternion-analysis.html) |
 | the derivative, the regularity condition, the field equations | [The Derivative, the Field and the Transform](the-derivative-the-field-and-the-transform.html) |
-| the two-sided derivative, its square and the regular functions | [The Two-Sided Derivative over the Biquaternion Algebra](../articles_maths/the-two-sided-derivative-over-the-biquaternion-algebra.html) |
+| the two-sided derivative, its square and the regular functions | [The Two-Sided Derivative over the Biquaternion Algebra: Rank-One Gradients, the Complex Eikonal and the Linear Part](../articles_maths/the-two-sided-derivative-over-the-biquaternion-algebra.html) |
 | the discrete and continuous transform, the roots, inversion, Plancherel, factorization | [Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set](../articles_maths/inversion-of-the-biquaternion-fourier-transform-poles-tails-and-the-degenerate-set.html) |
 | the kernel as the exponential of a root, the diagonal form, the cone where no root exists | [Relations between the Biquaternion Exponential and the Fourier Kernel](../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html) |
 | the continuous harmonic analysis and the decomposition by carriers | [Biquaternion Continuous Harmonic Analysis](../articles_maths/biquaternion-continuous-harmonic-analysis.html) |

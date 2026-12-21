@@ -39,8 +39,8 @@ This is the single state with Bloch vector $\vec s=0$: the centre of the Bloch b
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the scaled-unipotent stratum: the scalar line and the Jordan face | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the state reading and the Bloch ball | [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) |
 | the exceptional point of a boosted state | [The Exceptional Point of a Boosted State](the-exceptional-point-of-a-boosted-state.html) |
 
@@ -182,4 +182,4 @@ The centre is a state in the state slice and a point of the line in the full sli
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the cell and the state slice. [The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States](the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html) reads the interior adjacent to the centre; [the boundary](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) reads the pure sphere. [The Exceptional Point of a Boosted State](the-exceptional-point-of-a-boosted-state.html) treats the complex exceptional point.
+[Introduction to the Four Strata of Regularity and Radiality in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the cell and the state slice. [The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States](the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html) reads the interior adjacent to the centre; [the boundary](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) reads the pure sphere. [The Exceptional Point of a Boosted State](the-exceptional-point-of-a-boosted-state.html) treats the complex exceptional point.

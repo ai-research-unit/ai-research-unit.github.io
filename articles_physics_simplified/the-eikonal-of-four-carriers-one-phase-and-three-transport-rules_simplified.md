@@ -1,4 +1,4 @@
-# __The Eikonal of Four Carriers: One Phase and Three Transport Rules__
+# __The Eikonal of Four Carriers: One Phase and Three Transport Rules__ (simplified)
 
 ----> <a href="../articles_physics/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

@@ -443,7 +443,7 @@ The angle is real and is one letter: $\theta$, with a subscript naming it, the $
 - [Common Elements Conventions](common-elements-conventions.html), for the catalogue of the tilde glyphs.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the two superscript tokens and the rules of the subscripts.
 - [Reserved Letters Conventions](reserved-letters-conventions.html), for the letters spent once and the fallback glyph of every other scalar.
-- [The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), companion article, for the relations among the subspaces defined here — their coordinate blocks, intersections, spans, gradings and biquaternion norms.
+- [The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html), companion article, for the relations among the subspaces defined here — their coordinate blocks, intersections, spans, gradings and biquaternion norms.
 - W. R. Hamilton, *Lectures on Quaternions* (Hodges and Smith, 1853), for the original quaternion algebra and its units.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for idempotents, minimal left ideals and the conjugations of a Clifford algebra.
 - F. Reese Harvey, *Spinors and Calibrations* (Academic Press, 1990), for real structures and real forms on Clifford algebras.

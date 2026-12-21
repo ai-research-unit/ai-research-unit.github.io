@@ -1,4 +1,4 @@
-# __The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$__
+# __The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$__ (simplified)
 
 ----> <a href="../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

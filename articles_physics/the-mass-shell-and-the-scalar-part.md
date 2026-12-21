@@ -21,6 +21,17 @@ The findings are stated in advance.
 
 The notation is that of the companions. An element is $\tilde Q=q_0e_t+q_1e_1+q_2e_2+q_3e_3$; the material plane is the anti-Hermitian one, with $q_0$ imaginary and $\vec q$ real; the informational plane is the Hermitian one, with $q_0$ real and $\vec q$ imaginary. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_\Psi)$; the momentum is $\tilde p_\Phi=i(E)e_t+\vec p$. The congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; $2\,\mathrm{Sc}$ is twice the $e_t$ coefficient; $\langle\cdot\rangle_{\natural}$ is the quaternionic norm.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the scalar part and the quaternionic norm, the four forms and the four algebraic norms, their Gram matrices and inertias | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
+| the characteristic quadratic, its two eigenvalues and the scalar part as half their sum | [The Characteristic Quadratic of the Biquaternion Algebra](../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
+| the quaternionic norm and its vanishing set, the two strata of the zero-divisor cone | [The Algebraic Norm of the Quaternionic Bilinear Product](../articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html) |
+| the Hermitian and the anti-Hermitian subspaces, the two planes the norm is read on | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
+| the norm-preserving two-sided action, the orbits and their invariants | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the congruence group, the cone of squares and the structure group of the cone | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra) |
+
 ## One Form on Two Planes
 
 **The two readings of $N$ are one expression.** Write $\mathcal{N}(\tilde Q)=\mathrm{Re}\sum_{k=0}^{3}q_{\imath}^{2}$. On the informational plane $q_0$ is real and $q_j=i s_j/2$, so

@@ -1,4 +1,4 @@
-# __The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory__
+# __The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory__ (simplified)
 
 
 ----> <a href="../articles_physics/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory.html">Full version of this article</a>

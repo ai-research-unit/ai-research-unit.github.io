@@ -1,4 +1,4 @@
-# __The Ledger of Two Collapses: Which Two of the Four Terms Survive__
+# __The Ledger of Two Collapses: Which Two of the Four Terms Survive__ (simplified)
 
 ----> <a href="../articles_physics/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

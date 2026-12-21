@@ -1,4 +1,4 @@
-# __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(2\pi Z\alpha_u)^2$ Error__
+# __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(2\pi Z\alpha_u)^2$ Error__ (simplified)
 
 ----> <a href="../articles_physics/the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -11,6 +11,17 @@ The group is the object the rest of the block acts with. The next two articles t
 
 The article assumes *The Isomorphisms and Their Dimensions* for the map and for the dimensions of the algebra, and *Norm and Pairing Conventions* for the norm, the modulus and the quaternion conjugation. The parametrisation of a boost and of a rotation is taken from *The Lorentz Transformation as a Biquaternionic Rotation* and is not re-derived.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the group of invertibles as a topological group | [The Biquaternion Group of Invertibles as a Topological Group](../articles_maths/the-biquaternion-group-of-invertibles-as-a-topological-group.html) |
+| the *-unitary group, the retraction onto norm one and homotopy | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
+| the spin group, the two-sided action and the restricted Lorentz group | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| subgroups, real forms and one-parameter subgroups | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| closed forms of the elementary functions | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
+| the compact part and the Cartan decomposition | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+
 ## The Group as a Set
 
 ### The Defining Condition

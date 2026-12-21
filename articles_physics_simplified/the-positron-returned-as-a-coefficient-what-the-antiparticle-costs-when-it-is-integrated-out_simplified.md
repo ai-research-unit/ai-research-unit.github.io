@@ -1,4 +1,4 @@
-# __The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out__
+# __The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out__ (simplified)
 
 ----> <a href="../articles_physics/the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

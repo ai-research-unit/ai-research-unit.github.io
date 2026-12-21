@@ -9,6 +9,16 @@ The restricted Lorentz group, written $\mathrm{SO}_{+}(1,3)$, is the group of th
 
 Every element of the group is a boost times a rotation. The same group sits inside the biquaternion algebra: its unit elements act on a four-vector by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators obtained that way are exactly the transformations of $\mathrm{SO}_{+}(1,3)$.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the unit-norm group, its double cover and the two-sided action | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the *-unitary group, its homotopy groups and the universal cover | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
+| the Cartan decomposition of the group | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+| versors, isometries and the orthogonal group | [Biquaternion Versors and the Orthogonal Group](../articles_maths/biquaternion-versors-and-the-orthogonal-group.html) |
+| the Lie group structure and the real forms | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+
 ## The Lorentz Group
 
 The interval. Write an event as $x_{\imath}=(x_0,\mathbf{x})$ with $x_0=ct$, and let

@@ -1,4 +1,4 @@
-# __Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=2\pi Z\alpha_u$ for the Electron__
+# __Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=2\pi Z\alpha_u$ for the Electron__ (simplified)
 
 ----> <a href="../articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

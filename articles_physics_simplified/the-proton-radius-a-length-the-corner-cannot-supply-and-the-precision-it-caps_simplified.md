@@ -1,4 +1,4 @@
-# __The Proton Radius: A Length the Corner Cannot Supply and the Precision It Caps__
+# __The Proton Radius: A Length the Corner Cannot Supply and the Precision It Caps__ (simplified)
 
 ----> <a href="../articles_physics/the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

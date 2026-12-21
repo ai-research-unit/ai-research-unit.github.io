@@ -22,6 +22,16 @@ $$
 $$
 and $\mathbb{B}_{H}$ is the real-quaternion subspace, the fixed-point set of complex conjugation. Throughout, $c$ denotes the speed of light in the medium, $c=1/\sqrt{\epsilon\mu}$, and $c_0$ the vacuum speed of light. The symbol $\vec v_b$ (or $\vec u_{\mathrm b}$) denotes a boost direction and $\theta_{\mathrm{rap}}$ a rapidity.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the group, its subgroups and the real forms | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| automorphisms and derivations | [Biquaternion Automorphisms and Derivations](../articles_maths/biquaternion-automorphisms-and-derivations.html) |
+| representations of the group of invertibles and the Lorentz group | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the Clebsch–Gordan decomposition of the algebra | [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html) |
+| the *-unitary group and its retractions | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
+
 ## Rotors, Boosts, and Rotations
 
 A **Lorentz rotor** $\tilde U_{\mathrm{lor}}$ is a biquaternion of unit norm,

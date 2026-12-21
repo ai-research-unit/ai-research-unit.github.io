@@ -11,6 +11,15 @@ The two numbers are $m(m+1)+n(n+1)$ and $m(m+1)-n(n+1)$. The first is symmetric 
 
 The article assumes *The Six Generators and Their Commutators* for the table and the first Casimir's normalisation, *The Two Commuting Complex Triples* for the split into two summands, and *The Isomorphisms and Their Dimensions* for the rank. It contrasts the two labels with the Poincaré labels of *Wigner's Classification: Two Casimirs, Three Orbits*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the Casimir from the spin group and its normalisation | [From the Spin Group to the Spin of a Single Rotor](../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor.html) |
+| the Clebsch–Gordan decomposition and the $(m,n)$ labels | [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html) |
+| the representations of the Lorentz group | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the real forms and the complexification | [Classification of the Complex Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-complex-structures-of-the-biquaternion-algebra.html) |
+
 ## Where a Casimir Lives
 
 ### The Universal Enveloping Algebra

@@ -1,4 +1,4 @@
-# __The Ladder and the Cancelling Log: The Eikonal as Exponentiated Exchange__
+# __The Ladder and the Cancelling Log: The Eikonal as Exponentiated Exchange__ (simplified)
 
 ----> <a href="../articles_physics/the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

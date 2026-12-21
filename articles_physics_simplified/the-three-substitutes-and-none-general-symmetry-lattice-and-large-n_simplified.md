@@ -1,4 +1,4 @@
-# __The Three Substitutes and None General: Symmetry, Lattice Spacing and Large $N$__
+# __The Three Substitutes and None General: Symmetry, Lattice Spacing and Large $N$__ (simplified)
 
 ----> <a href="../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

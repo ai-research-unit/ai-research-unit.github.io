@@ -11,6 +11,17 @@ These are not four ways of saying one thing. They are four different objects wit
 
 The article assumes the base of *Algebra and Element Conventions* and the $2\times2$ isomorphism of *Matrix Representations Conventions*, §*The $2\times2$ Pauli Representation*. It proves the four statements, it verifies the one that needs a computation, and it says what no statement depends on.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the complex four-dimensional carrier | [The Complex Four-Dimensional Space of the Biquaternion Carrier](../articles_maths/the-complex-four-dimensional-space-of-the-biquaternion-carrier.html) |
+| families of matrix representations and their kernels | [Families of Matrix Representations](../articles_maths/families-of-matrix-representations.html) |
+| the $M_2(\mathbb{C})$ Pauli representation and the isomorphism | [$M_2(\mathbb{C})$ Pauli Representation](../articles_maths/m2c-pauli-representation.html) |
+| the distinguished subspaces of the carrier | [The Distinguished Subspaces of the Biquaternion Carrier](../articles_maths/the-distinguished-subspaces-of-the-biquaternion-carrier.html) |
+| the anti-Hermitian derivations and their $\mathfrak{su}(2)$ structure | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| real forms, complexification and dimensions | [Classification of the Real Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-real-structures-of-the-biquaternion-algebra.html) |
+
 ## Three Kinds of Structure on One Vector Space
 
 ### The Vector Space

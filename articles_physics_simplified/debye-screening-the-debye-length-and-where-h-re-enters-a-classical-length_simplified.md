@@ -1,4 +1,4 @@
-# __Debye Screening: $\lambda_D$ and Where the Action Constant Re-enters a Classical Length__
+# __Debye Screening: $\lambda_D$ and Where the Action Constant Re-enters a Classical Length__ (simplified)
 
 ----> <a href="../articles_physics/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

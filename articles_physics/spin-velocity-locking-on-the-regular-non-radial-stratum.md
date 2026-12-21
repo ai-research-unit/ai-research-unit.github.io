@@ -28,7 +28,7 @@ In the potency vocabulary $\Sigma_{10}$ is the **scaled unipotent** stratum, $\t
 
 ### The Definition
 
-**The stratum is the set of elements that are invertible and Non-Radial.** In the corpus's notation $\Sigma_{10}$ is the set with $N\neq0$ and $B^{2}=0$: the norm does not vanish and the two eigenvalues coincide. [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) defines it and gives its physical reading as the defective unit, the element that is reversible without a mode basis.
+**The stratum is the set of elements that are invertible and Non-Radial.** In the corpus's notation $\Sigma_{10}$ is the set with $N\neq0$ and $B^{2}=0$: the norm does not vanish and the two eigenvalues coincide. [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html) defines it and gives its physical reading as the defective unit, the element that is reversible without a mode basis.
 
 The two conditions are independent and both are needed. $N=Q_t^{2}+B^{2}$ so a vanishing $B^{2}$ with a non-vanishing $N$ requires a non-vanishing $Q_t$: the element is invertible whose vector part is nilpotent. A vanishing $N$ with a vanishing $B^{2}$ is the origin, which is the doubly degenerate stratum and a different object.
 
@@ -224,4 +224,4 @@ The lock is a constraint on the state and not a dynamics: it ties the velocity's
 - Takehiko Takabayasi, "Relativistic hydrodynamics of the Dirac matter, Part I. General theory," *Progress of Theoretical Physics Supplement* 4 (1957) 1–80, for the spin-half fluid and the role of the spin angle.
 - David Hestenes, "Space–time structure of the Dirac theory," in *Clifford Algebras and their Applications in Mathematical Physics* (Reidel, 1986), for the rotor reading of the spin and the velocity.
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the relativistic spin fluid's kinematics.
-- The companion articles: [The Sign ε and the Rigidity Constraint on the Regular Non-Radial Stratum](the-sign-epsilon-and-the-rigidity-constraint-on-the-regular-non-radial-stratum.html), [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html), The Dirac Equation in Biquaternionic Polar Variables, [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html), [The Current Algebra](the-current-algebra.html).
+- The companion articles: [The Sign ε and the Rigidity Constraint on the Regular Non-Radial Stratum](the-sign-epsilon-and-the-rigidity-constraint-on-the-regular-non-radial-stratum.html), [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), The Dirac Equation in Biquaternionic Polar Variables, [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html), [The Current Algebra](the-current-algebra.html).

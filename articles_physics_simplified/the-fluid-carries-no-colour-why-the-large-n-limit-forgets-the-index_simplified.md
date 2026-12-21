@@ -1,4 +1,4 @@
-# __The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index__
+# __The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index__ (simplified)
 
 ----> <a href="../articles_physics/the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

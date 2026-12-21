@@ -1,4 +1,4 @@
-# __Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down__
+# __Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down__ (simplified)
 
 ----> <a href="../articles_physics/forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

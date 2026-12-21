@@ -1,4 +1,4 @@
-# __The Four-Component Spinor Without Pair Production: What $\varepsilon_{\mathrm{cls}}\to0$ Keeps and What It Only Deletes__
+# __The Four-Component Spinor Without Pair Production: What $\varepsilon_{\mathrm{cls}}\to0$ Keeps and What It Only Deletes__ (simplified)
 
 ----> <a href="../articles_physics/the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

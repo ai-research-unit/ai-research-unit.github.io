@@ -984,7 +984,7 @@ A scaled idempotent has scalar part $Q_t=\alpha/2\neq0$, vector square $B^2=-Q_t
 
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two conditions, the two cones and the four strata.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for potency in general and the proof of the potency of each stratum.
-- [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html), for the square-root fibre over $\Sigma_{01}$.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square-root fibre over $\Sigma_{01}$.
 
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the partner mixed stratum $\Sigma_{10}$, the scaled unipotents and the scalar line.
@@ -993,6 +993,6 @@ A scaled idempotent has scalar part $Q_t=\alpha/2\neq0$, vector square $B^2=-Q_t
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the null cone and its two strata.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion and the non-radial cone.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and the nilpotents $E_{ij}$.
-- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the root variety $\tilde{Ζ}^2=e_t$, and [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the idempotent manifold.
+- [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the root variety $\tilde{Ζ}^2=e_t$, and [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the idempotent manifold.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and its failure at $\langle\tilde Q\rangle_{\natural}=0$.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.

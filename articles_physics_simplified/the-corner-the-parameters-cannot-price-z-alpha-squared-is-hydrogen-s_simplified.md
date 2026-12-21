@@ -1,4 +1,4 @@
-# __The Corner the Parameters Cannot Price: $(2\pi Z\alpha_u)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density__
+# __The Corner the Parameters Cannot Price: $(2\pi Z\alpha_u)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density__ (simplified)
 
 ----> <a href="../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

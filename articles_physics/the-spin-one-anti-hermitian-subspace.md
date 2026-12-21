@@ -39,9 +39,9 @@ Boundaries. The subspace, the closure and the weights are *Introduction to the S
 | the norm $\lvert\vec v\rvert^{2}-{q'_t}^{2}$, the signs $(3,1)$, the orthogonality and the null cone | [The Spin-One Anti-Hermitian Subspace and the Regular Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html) |
 | the square $B^{2}=\lvert\vec v\rvert^{2}$, the spectrum $i(q'_t\pm\lvert\vec v\rvert)$ and the degenerate line | [The Spin-One Anti-Hermitian Subspace and the Radial Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html) |
 | the four strata inside the closure and the reach of the carrier | [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html) |
-| the list of three carriers, the criterion of the weight string and the four closure rules | [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
+| the list of three carriers, the criterion of the weight string and the four closure rules | [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
 | the bracket, the Lie algebra $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ and the abelian ideal | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
-| the commutator and the anticommutator of two pure products, and the split of the product | [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html) |
+| the commutator and the anticommutator of two pure products, and the split of the product | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the rotor, the two-to-one cover and the action on the pure part | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
 
 The four rows that own the carrier. The first three state the subspace, the two predicates and the weights. The rest supply the structure that the physics uses: the place of the carrier in the list of three, the Lie algebra that makes it the algebra of the action, the split of a product into two halves, and the rotor.
@@ -585,9 +585,9 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 - [The Spin-One Anti-Hermitian Subspace and the Regular Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html), for the interval, the signs and the cone.
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the spectrum and the degenerate line.
 - [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html), for the four regions inside the closure.
-- [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the list of three and the closure rules.
+- [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the list of three and the closure rules.
 - [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html), for the Lie algebra of the closure.
-- [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html), for the split of a product into its two halves.
+- [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html), for the split of a product into its two halves.
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html), for the rotor and the two-to-one cover.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the first of the three carriers.
 - [The Spin-Half Spaces](the-spin-half-spaces.html), for the second of the three carriers.

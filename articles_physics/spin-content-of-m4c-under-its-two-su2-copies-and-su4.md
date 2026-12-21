@@ -266,11 +266,11 @@ The numeral four is four unrelated things, and the two false sentences that merg
 
 The decomposition, from the mathematical corpus.
 
-- [The Clebsch–Gordan Decomposition of $M_4(\mathbb{C})$](../articles_maths/the-clebsch-gordan-decomposition-of-m4c.html) — $\tfrac32\otimes\tfrac32=\bigoplus_{k=0}^{3}V_k$, and the Casimir spectrum recomputed above.
+- [The Clebsch–Gordan Decomposition of $M_4(\mathbb{C})$: $\tfrac32\otimes\tfrac32=\bigoplus_{k=0}^{3}V_k$](../articles_maths/the-clebsch-gordan-decomposition-of-m4c.html) — $\tfrac32\otimes\tfrac32=\bigoplus_{k=0}^{3}V_k$, and the Casimir spectrum recomputed above.
 - [The Four Carrier Lists of One Algebra at $n=4$](../articles_maths/the-four-carrier-lists-of-one-algebra-at-n-4.html) — the four lists, and why a label without a group is meaningless.
 - [Two Numbers and Two Readings: $\tfrac32$ for the Module, $3$ for the Largest Carrier](../articles_maths/two-numbers-and-two-readings.html) — the element row against the operator row, which is the rule this article applies.
-- [The Slot and the Summand: $\tfrac12$ in $\mathbb{B}$ and $\tfrac32$ in $M_4(\mathbb{C})$](../articles_maths/the-slot-and-the-summand.html) — the two rows side by side.
-- [Integer Labels on the Algebra, a Half-Integer on the Module](../articles_maths/integer-labels-on-the-algebra-a-half-integer-on-the-module.html) and [No Half-Integer Summand at $n=4$](../articles_maths/no-half-integer-summand-at-n-4.html) — why the half-integer is a weight and not a label.
+- [The Slot and the Summand: $\tfrac12$ in $\mathbb{B}$ and $\tfrac32$ in the Operators](../articles_maths/the-slot-and-the-summand.html) — the two rows side by side.
+- [Integer Labels on the Algebra, a Half-Integer on the Module: The Carrier Condition](../articles_maths/integer-labels-on-the-algebra-a-half-integer-on-the-module.html) and [No Half-Integer Summand at $n=4$: Four Requirements Fail Together](../articles_maths/no-half-integer-summand-at-n-4.html) — why the half-integer is a weight and not a label.
 - [Introduction to the Spin-$\tfrac32$ Carrier at $n=4$](../articles_maths/introduction-to-the-spin-three-halves-carrier-at-n-4.html) — the module, the decomposition, and $V_{3/2}\otimes V_{3/2}^{*}\cong M_4(\mathbb{C})$, which is why the principal list is the field decomposition.
 - [The Anti-Hermitian Derivations of $M_4(\mathbb{C})$ as $\mathfrak{su}(4)$](../articles_maths/the-anti-hermitian-derivations-of-m4c-as-su4.html) — the fifteen, and the derivation used above.
 

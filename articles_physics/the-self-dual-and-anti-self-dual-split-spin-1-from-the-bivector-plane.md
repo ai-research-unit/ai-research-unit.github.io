@@ -34,6 +34,17 @@ The companion articles, and what each supplies, are the following.
 - *Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form*, for the explicit construction of the spin-one triplet from the adjoint action: the generators, the commutators, the Casimir and the weight basis.
 - *The Photon in Biquaternionic Form*, for the massless helicity states and the circular polarization basis.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the alternating forms, the exterior square and the self-dual split | [The Alternating Forms and the Exterior Square of the Biquaternion Carrier](../articles_maths/the-alternating-forms-and-the-exterior-square-of-the-biquaternion-carrier.html) |
+| the spin-one anti-Hermitian subspace | [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html) |
+| the Clebsch–Gordan decomposition and the $(1,0)\oplus(0,1)$ split | [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html) |
+| the anti-Hermitian derivations as $\mathfrak{su}(2)$ | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the Lorentz tensor representations and the bivector | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the spin group via $4\times4$ real matrices | [The Spin Group via $4\times4$ Real Matrices](../articles_maths/the-spin-group-via-4x4-real-matrices.html) |
+
 ## Integer Spin and the Representation It Needs
 
 The finite-dimensional irreducible representations of the Lorentz group are labelled by a pair $(s,s_2)$ of half-integers, with complex dimension $(2s+1)(2s_2+1)$, and the restriction to the rotation subgroup is by the Clebsch–Gordan rule $s\otimes s_2$. Two entries of the list are relevant before any field equation is written.
@@ -233,7 +244,7 @@ so that the antisymmetric tensor is **pure** integer spin. This is the algebraic
 
 ### The triplet in the algebra's letters
 
-The count is realised concretely, and the realisation is the one constructed in the maths article [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), §*The Anti-Hermitian Space*.
+The count is realised concretely, and the realisation is the one constructed in the maths article [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), §*The Anti-Hermitian Space*.
 
 The rotation algebra inside $\mathbb{B}$ is the real span of the three pure quaternions, $\mathfrak{g}=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, with bracket $[\vec e_{\imath},\vec e_{\jmath}]=2\epsilon_{\imath\jmath k}\vec e_{\imath}$. Its Hermitian normalisation is $\tilde S_{\imath}=\tfrac12 i\vec e_{\imath}$, with $[\tilde S_i,\tilde S_j]=i\epsilon_{\imath\jmath\ell}\tilde S_{\imath}$ and $\tilde S_{\imath}^{*}=\tilde S_{\imath}$. The factor $i$ is the only difference between the two normalisations.
 
@@ -361,11 +372,11 @@ The split is pure integer spin. The self-dual half is the symmetric square of th
 
 ## Further Reading
 
-- [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the adjoint module, the spins zero and one, the quadratic element, the nilpotent highest-weight vector, and the two real forms of the carrier in the compact and hyperbolic triples.
+- [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the adjoint module, the spins zero and one, the quadratic element, the nilpotent highest-weight vector, and the two real forms of the carrier in the compact and hyperbolic triples.
 - [The Tensor Square of $\mathbb{C}^2$](../articles_maths/the-tensor-square-of-c2.html), for $\mathrm{sym}^2\mathbb{C}^2$ as the spin-one representation of dimension three and $\Lambda^2\mathbb{C}^2$ as the scalar.
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html), for the $(m,n)$ classification, the adjoint representation $(1,0)\oplus(0,1)$, and the split of the trace-free part into compact rotation and hyperbolic boost directions.
 - [The Volume Element, Duality and the Hodge Star](../articles_maths/the-volume-element-duality-and-the-hodge-star.html), for $\star A=-iA$ in the biquaternion algebra and the split of the bivectors in the two cases.
-- [The antisymmetric subspace, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$](../articles_maths/the-antisymmetric-subspace-the-pfaffian-and-the-klein-quadric-of-m4c.html), for $\Lambda^2\mathbb{C}^4$ as the Lorentz Lie algebra and its self-dual and anti-self-dual three-spaces.
+- [The Antisymmetric Subspace, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$](../articles_maths/the-antisymmetric-subspace-the-pfaffian-and-the-klein-quadric-of-m4c.html), for $\Lambda^2\mathbb{C}^4$ as the Lorentz Lie algebra and its self-dual and anti-self-dual three-spaces.
 - Alexandre Proca, "Sur la théorie ondulatoire des électrons positifs et négatifs", *Journal de Physique et le Radium* 7 (1936) 347–353, for the original massive vector field equation and the third polarization it carries.
 - Roger Penrose and Wolfgang Rindler, *Spinors and Space-Time* (Cambridge, 1984), for the self-dual and anti-self-dual decomposition of the field tensor and the two three-dimensional complex representations of the Lorentz group.
 - Iwo Białynicki-Birula and Zofia Białynicka-Birula, "The role of the Riemann–Silberstein vector in classical and quantum theories of electromagnetism", *Journal of Physics A* 46 (2013) 053001, for the complex-vector description of the field and its duality structure.

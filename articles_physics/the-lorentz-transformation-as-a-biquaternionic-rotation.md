@@ -19,6 +19,17 @@ The article is organized as follows. First the $i r'_t$ convention and the Eucli
 
 The conventions are those of the companion articles: the biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, the scalar imaginary is $i$, and the biquaternionic gradient is $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \vec e_x\partial/\partial R_x + \vec e_y\partial/\partial R_y + \vec e_z\partial/\partial R_z$. Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ denotes the **vacuum speed of light**, $c_0 = 1$. In vacuum, $c = 1$. The symbol $\vec v_b$ (or $\vec v$) is reserved for particle and frame velocities. A pure boost is written $\tilde U_{\Psi,\mathrm b}$, the rotation factor $\tilde u_{\mathrm r}$, and the general rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; the boost formulas below are the case $\tilde u_{\mathrm r}=e_t$, and a general transformation is recovered by multiplying the boost on the right by the rotation.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the rotor, the two-sided conjugation and the Lorentz group | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the distinguished subspaces of the carrier and the four-vector space | [The Distinguished Subspaces of the Biquaternion Carrier](../articles_maths/the-distinguished-subspaces-of-the-biquaternion-carrier.html) |
+| the quaternionic bilinear product and the interval | [The Algebraic Norm of the Quaternionic Bilinear Product](../articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html) |
+| the exponential map and the one-parameter subgroups | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the matrix model: the trace and the determinant | [$M_2(\mathbb{C})$ Pauli Representation](../articles_maths/m2c-pauli-representation.html) |
+| the standard Hermitian and bilinear forms on the carrier | [The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier](../articles_maths/the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html) |
+
 ## The $i r'_t$ Convention and the Euclidean Metric
 
 The foundation of the biquaternion formulation of the Lorentz transformation is the $i r'_t$ convention. The Minkowski interval is written

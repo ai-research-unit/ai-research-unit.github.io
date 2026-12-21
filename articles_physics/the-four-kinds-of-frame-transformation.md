@@ -11,6 +11,16 @@ This article states the classification, gives the eigenvalues of each kind, says
 
 The article assumes *The Exponential Map from Algebra to Group* for the parametrisation, *Boosts and Rotations Commute on Collinear Axes: The Normal Transformations* for the normal class, *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined* for what the spectrum does and does not fix, and *Composition of Two Boosts: The Commutator Table and Non-Additivity* for the non-commutativity that produces the fourth kind.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the spectrum and the similarity classification | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the complete polar decomposition and the Cartan decomposition | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the Cartan involution and the Krein decomposition | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+| the real forms and the exponential | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the trace and the characteristic quadratic | [The Characteristic Quadratic of the Biquaternion Algebra](../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
+
 ## The Classifier
 
 ### The Trace

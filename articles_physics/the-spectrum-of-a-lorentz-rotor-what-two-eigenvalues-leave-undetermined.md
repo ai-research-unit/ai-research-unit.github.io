@@ -11,6 +11,16 @@ This article states the count, exhibits the ambiguity as a family rather than as
 
 The article assumes *The Group of Unit-Norm Biquaternions* for the group and *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation* for the factors. The normal class is identified separately in *Boosts and Rotations Commute on Collinear Axes: The Normal Transformations*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the spectrum, the characteristic polynomial and the spectral criterion | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the characteristic quadratic and its two eigenvalues | [The Characteristic Quadratic of the Biquaternion Algebra](../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
+| the eigenbasis of a radial biquaternion | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
+| the similarity classification and the ambiguity of the frame | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the spectral bases as Peirce bases | [The Spectral Bases as Peirce Bases](../articles_maths/the-spectral-bases-as-peirce-bases.html) |
+
 ## The Spectrum of a Rotor
 
 ### The Eigenvalues

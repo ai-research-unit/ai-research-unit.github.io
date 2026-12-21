@@ -1,4 +1,4 @@
-# __$\alpha_s\ln(1/x)$: The Remainder That Grows With the Energy__
+# __$\alpha_s\ln(1/x)$: The Remainder That Grows With the Energy__ (simplified)
 
 ----> <a href="../articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

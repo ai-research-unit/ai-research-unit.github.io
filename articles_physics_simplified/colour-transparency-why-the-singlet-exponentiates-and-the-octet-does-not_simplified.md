@@ -1,4 +1,4 @@
-# __Colour Transparency: Why the Singlet Exponentiates and the Octet Does Not__
+# __Colour Transparency: Why the Singlet Exponentiates and the Octet Does Not__ (simplified)
 
 ----> <a href="../articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

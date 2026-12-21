@@ -11,6 +11,17 @@ This article prints the bracket table of the six generators, proves the identity
 
 The article assumes *The Six Generators and Their Commutators* for the table's derivation and sign conventions, *Boosts and Rotations Commute on Collinear Axes: The Normal Transformations* for the case in which the rotation vanishes, and *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation* for the decomposition. It feeds *The Four Kinds of Frame Transformation* and the relativistic-velocity articles of the corpus.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the product of two boosts, the two-sided action and the Thomas–Wigner rotation | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the complete polar decomposition and the Wigner rotation | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the Cartan decomposition of a Lorentz transformation | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+| the commutator of the generators and the real forms | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the anti-Hermitian derivations and the bracket | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the hyperbolic geometry and the boost level sets | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
+
 ## The Bracket Table
 
 ### The Six Generators

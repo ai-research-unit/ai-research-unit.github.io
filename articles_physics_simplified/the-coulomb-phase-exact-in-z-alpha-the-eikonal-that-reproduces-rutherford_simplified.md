@@ -1,4 +1,4 @@
-# __The Coulomb Phase Exact in $2\pi Z\alpha_u$: The Eikonal That Reproduces Rutherford__
+# __The Coulomb Phase Exact in $2\pi Z\alpha_u$: The Eikonal That Reproduces Rutherford__ (simplified)
 
 ----> <a href="../articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

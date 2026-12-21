@@ -1,4 +1,4 @@
-# __The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else__
+# __The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else__ (simplified)
 
 ----> <a href="../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

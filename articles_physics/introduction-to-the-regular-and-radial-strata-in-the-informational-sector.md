@@ -1,4 +1,4 @@
-# __Introduction to the Regular and Radial Strata in the Informational Sector__
+# __Introduction to the Four Strata of Regularity and Radiality in the Informational Sector__
 
 ----> <a href="../articles_physics_simplified/introduction-to-the-regular-and-radial-strata-in-the-informational-sector_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -29,10 +29,10 @@ The first is the difference of two squares; the second is minus the squared leng
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the two predicates, the four strata, the independence of the two cones | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the two predicates, the four strata, the independence of the two cones | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the spin-one anti-Hermitian subspace and the four strata of $N$ and the Radial Split | [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html) |
-| the restriction of the partition to both indefinite slices, the dimensions and the two readings | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
-| the idempotents and the Hermitian projectors | [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html) |
+| the restriction of the partition to both indefinite slices, the dimensions and the two readings | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the idempotents and the Hermitian projectors | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the four sector articles, one for each shape | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html), [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html), [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html), [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html) |
 
 ## The Slice and the Two Predicates
@@ -198,4 +198,4 @@ The partition is a statement about a Hermitian element, not about a quantum syst
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) is the material counterpart. [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) places the two slices side by side. [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) owns the state reading, and [The Lorentz Group on the Bloch Ball](the-lorentz-group-on-the-bloch-ball.html) owns the action on the ball.
+[Introduction to the Four Strata of Regularity and Radiality in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) is the material counterpart. [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) places the two slices side by side. [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) owns the state reading, and [The Lorentz Group on the Bloch Ball](the-lorentz-group-on-the-bloch-ball.html) owns the action on the ball.

@@ -29,8 +29,8 @@ which is distinct and non-zero under the two predicates. On the timelike branch 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the apotent stratum: shape, spectrum, eigenbasis, products and inverses | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the eigenbasis and the characteristic polynomial | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | the four-momentum chart and the frequency pair | [Four-Vectors and the Interval](four-vectors-and-the-interval.html) |
 
@@ -156,4 +156,4 @@ The cell is not a causal class: it contains spacelike momenta, whose modulus is 
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) is the introduction to the four cells. The other three cells are read in [the rest line](the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html), [the light cone](the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html) and [the apex](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html). [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) places this cell beside its informational counterpart.
+[Introduction to the Four Strata of Regularity and Radiality in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) is the introduction to the four cells. The other three cells are read in [the rest line](the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html), [the light cone](the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html) and [the apex](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html). [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) places this cell beside its informational counterpart.

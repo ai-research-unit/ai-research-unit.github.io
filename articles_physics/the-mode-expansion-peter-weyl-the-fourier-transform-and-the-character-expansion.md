@@ -259,9 +259,9 @@ A field on spacetime with values in a carrier is a function of two groups, the t
 - [*Harmonic Analysis on Groups*](../articles_maths/harmonic-analysis-on-groups.html), for the abelian theory, the obstruction for non-abelian groups, the matrix-valued transform, and the per-system transforms of the algebra layer.
 - [*Character Theory*](../articles_maths/character-theory.html), for the finite-group case, the orthogonality of the character table and the ring of characters.
 - [*Noncommutative Harmonic Analysis*](../articles_maths/noncommutative-harmonic-analysis.html), for the operator-algebraic completion of the transform.
-- [*Biquaternion Continuous Harmonic Analysis*](../articles_maths/biquaternion-continuous-harmonic-analysis.html), for the kernel, the factorization into complex transforms, the convolution theorem and the vanishing-norm issue.
-- [*Relations between the Biquaternion Exponential and the Fourier Kernel*](../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the character the symbol multiplies.
-- [*Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set*](../articles_maths/inversion-of-the-biquaternion-fourier-transform-poles-tails-and-the-degenerate-set.html), for the degenerate set on which the inversion fails.
+- [Biquaternion Continuous Harmonic Analysis](../articles_maths/biquaternion-continuous-harmonic-analysis.html), for the kernel, the factorization into complex transforms, the convolution theorem and the vanishing-norm issue.
+- [Relations between the Biquaternion Exponential and the Fourier Kernel](../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the character the symbol multiplies.
+- [Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set](../articles_maths/inversion-of-the-biquaternion-fourier-transform-poles-tails-and-the-degenerate-set.html), for the degenerate set on which the inversion fails.
 - *Derivatives, Fields and Transforms*, for the symbol, the wave-number element and the zero set of the operator.
 - *Wave–Particle Duality and the Fourier Transform*, for the two quadratic forms and the transform as the switch between them.
 - *Wave–Particle Duality and the Count of Degrees of Freedom: The Symbol's Rank On and Off the Cone*, for the rank of the symbol read as a polarisation count.

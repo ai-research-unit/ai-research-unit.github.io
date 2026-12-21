@@ -1,4 +1,4 @@
-# __Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram__
+# __Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram__ (simplified)
 
 ----> <a href="../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

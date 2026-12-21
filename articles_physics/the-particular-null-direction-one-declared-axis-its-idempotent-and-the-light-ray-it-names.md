@@ -132,7 +132,7 @@ are the two future null rays along that direction. A null leg of a null field is
 ## Further Reading
 
 - [Null Maxwell Fields Are the Real Part of a Two-Eikonal Product: Bateman's Converse Derived Without Spin Coefficients](null-maxwell-fields-are-the-real-part-of-a-two-eikonal-product-batemans-converse-derived-without-spin-coefficients.html), for the eikonal legs read as null rays, and for the twist criterion that decides when one of the two legs can be a real ray.
-- [The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), for the Hermitian and anti-Hermitian sectors, the conjugations and the norm.
+- [The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html), for the Hermitian and anti-Hermitian sectors, the conjugations and the norm.
 - [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html), for the passage between the sectors that multiplication by $i$ performs.
 - [The Null Four-Momentum: The Cone Derives the Unit Speed, the Mass Term Is Added](the-null-four-momentum.html), for the identity $\tilde P=2iE\tilde Q_{\mathrm{id}}(-\vec u)$ and the reading of a null momentum as a scaled idempotent.
 - [The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move](the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move.html), for the two charts and the substitution the caveat above states.

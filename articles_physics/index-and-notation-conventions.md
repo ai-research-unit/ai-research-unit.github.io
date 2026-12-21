@@ -221,4 +221,4 @@ A label is written first in the subscript and an index already there follows it 
 - [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the physical units.
 - [Common Elements Conventions](common-elements-conventions.html), for the glyphs these marks qualify.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), for the operators that take the Fock mark and the derivative that is never a subscript.
-- [Conventions in Mathematics](../articles_maths/index-and-notation-conventions.html), for the same subscript rules on the mathematical corpus.
+- [Index and Notation Conventions](../articles_maths/index-and-notation-conventions.html), for the same subscript rules on the mathematical corpus.

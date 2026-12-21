@@ -309,7 +309,7 @@ No generic $E$ is written outside the matrix model, and no tilde on a pure eleme
 
 **The summary sentence.** The family gives the four components, the decomposition is canonical, the two mixed units are chosen, the frame group is their freedom, and the spinor is a pair of coordinates in one row.
 
-**The index pair is also a pair of weights.** The Peirce label is a position and a spectrum at once: on $\mathbb{B}_{\mathrm{id},++}$ the left and right multipliers by the imaginary axis have eigenvalues $(+,+)$; on $\mathbb{B}_{\mathrm{nil},+-}$ they have $(+,-)$; on $\mathbb{B}_{\mathrm{nil},-+}$ they have $(-,+)$; and on $\mathbb{B}_{\mathrm{id},--}$ they have $(-,-)$. The one-sided weights are $\lambda_L=\pm\tfrac12$ and $\lambda_R=\pm\tfrac12$, and the difference is the weight of the conjugation. No second notation is introduced: **the label carries the weight**, read on the corner. The per-unit table and the two readings are [The Peirce Index as a Pair of Weights](../articles_maths/the-peirce-index-as-a-pair-of-weights.html).
+**The index pair is also a pair of weights.** The Peirce label is a position and a spectrum at once: on $\mathbb{B}_{\mathrm{id},++}$ the left and right multipliers by the imaginary axis have eigenvalues $(+,+)$; on $\mathbb{B}_{\mathrm{nil},+-}$ they have $(+,-)$; on $\mathbb{B}_{\mathrm{nil},-+}$ they have $(-,+)$; and on $\mathbb{B}_{\mathrm{id},--}$ they have $(-,-)$. The one-sided weights are $\lambda_L=\pm\tfrac12$ and $\lambda_R=\pm\tfrac12$, and the difference is the weight of the conjugation. No second notation is introduced: **the label carries the weight**, read on the corner. The per-unit table and the two readings are [The Peirce Index as a Pair of Weights — The One-Sided and Two-Sided Readings of a Peirce Basis](../articles_maths/the-peirce-index-as-a-pair-of-weights.html).
 
 ### The Value Convention
 
@@ -404,5 +404,5 @@ An elementary spinor is an element of a module, a minimal left ideal $S_+(\vec u
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the subscript rules these glyphs use.
 - [The Operators of the Peirce Decomposition of $M_4(\mathbb{C})$](../articles_maths/the-operators-of-the-peirce-decomposition-of-m4c.html), for the Peirce family these elements generate.
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html), for the two one-sided families, the properties of the chirality basis operator, and the objects the notion does not need.
-- [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the rotation algebra, the quadratic element and the definition of spin.
+- [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the rotation algebra, the quadratic element and the definition of spin.
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html), for the two definitions, the weights and the multiplicity of the two parts.

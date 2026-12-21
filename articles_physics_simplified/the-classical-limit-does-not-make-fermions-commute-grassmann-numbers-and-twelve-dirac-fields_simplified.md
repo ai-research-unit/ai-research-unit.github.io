@@ -1,4 +1,4 @@
-# __The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields__
+# __The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields__ (simplified)
 
 ----> <a href="../articles_physics/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -1,4 +1,4 @@
-# __The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To__
+# __The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To__ (simplified)
 
 
 ----> <a href="../articles_physics/the-one-error-bar-the-phase-cannot-own.html">Full version of this article</a>

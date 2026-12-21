@@ -1,4 +1,4 @@
-# __Introduction to the Regular and Radial Strata in the Material Sector__
+# __Introduction to the Four Strata of Regularity and Radiality in the Material Sector__
 
 ----> <a href="../articles_physics_simplified/introduction-to-the-regular-and-radial-strata-in-the-material-sector_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -29,11 +29,11 @@ The first is the interval; the second is the momentum squared. The partition by 
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the two predicates, the four strata, the independence of the two cones | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction of the partition to both indefinite slices, the dimensions and the two readings | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
+| the two predicates, the four strata, the independence of the two cones | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction of the partition to both indefinite slices, the dimensions and the two readings | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the anti-Hermitian subspace and the four strata of $N$ and the Radial Split | [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html) |
 | the four sector articles, one for each shape | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html), [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html), [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html), [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html) |
-| the four names and their real-slice table | [Potency, the N Norm and the Regular and Radial Strata](../articles_maths/potency-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the four names and their real-slice table | [The Potencies of the Four Strata](../articles_maths/the-potencies-of-the-four-strata.html) |
 
 ## The Slice and the Two Predicates
 
@@ -70,7 +70,7 @@ $$
 N(i\tilde Q)=-N(\tilde Q),\qquad B^{2}(i\tilde Q)=-B^{2}(\tilde Q).
 $$
 
-Both predicates change sign and neither truth value changes. The map therefore carries each cell $\Sigma_{ij}$ onto itself, while exchanging the sign of the norm. The material timelike branch $N<0$ maps to the informational branch $N>0$, and the material spacelike branch to the informational $N<0$. The partition is one partition read twice; the two subsections differ in the reading, not in the partition. The informational counterpart of this article is [Introduction to the Regular and Radial Strata in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html).
+Both predicates change sign and neither truth value changes. The map therefore carries each cell $\Sigma_{ij}$ onto itself, while exchanging the sign of the norm. The material timelike branch $N<0$ maps to the informational branch $N>0$, and the material spacelike branch to the informational $N<0$. The partition is one partition read twice; the two subsections differ in the reading, not in the partition. The informational counterpart of this article is [Introduction to the Four Strata of Regularity and Radiality in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html).
 
 ## The Interpretations
 
@@ -120,4 +120,4 @@ The partition is a statement about an element, not about a particle. The slice d
 
 ## Further Reading
 
-[The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) is the side-by-side comparison of the material and informational slices. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) owns the four-momentum chart and the frequency pair. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) reads the first predicate alone, and [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) reads the second alone. The four companion articles read the four cells.
+[The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) is the side-by-side comparison of the material and informational slices. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) owns the four-momentum chart and the frequency pair. [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html) reads the first predicate alone, and [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html) reads the second alone. The four companion articles read the four cells.

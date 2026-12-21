@@ -44,9 +44,9 @@ The cell is the scaled-idempotent stratum on the informational slice: every elem
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the scaled-idempotent stratum: the cone, the idempotent and the scaling | [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
-| the idempotents and the Hermitian projectors | [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the idempotents and the Hermitian projectors | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the state reading and the Bloch ball | [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) |
 
 ## The Cone and Its Coordinates
@@ -190,4 +190,4 @@ The cell is a region of Hermitian elements; a pure state is its unit-trace secti
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the cell. [The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States](the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html) reads the open interior; [the centre](the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html) reads the centre. [The Non-Regular Radial Stratum in the Material Sector: Massless in Motion](the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html) reads the same Hermitian idempotent as the shape attached to a null momentum.
+[Introduction to the Four Strata of Regularity and Radiality in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the cell. [The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States](the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html) reads the open interior; [the centre](the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html) reads the centre. [The Non-Regular Radial Stratum in the Material Sector: Massless in Motion](the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html) reads the same Hermitian idempotent as the shape attached to a null momentum.

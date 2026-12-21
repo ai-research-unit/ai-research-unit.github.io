@@ -1,4 +1,4 @@
-# __Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses__
+# __Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses__ (simplified)
 
 ----> <a href="../articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

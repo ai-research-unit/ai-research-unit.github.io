@@ -1,4 +1,4 @@
-# __The Spin That Does Not Precess: BMT With No Field__
+# __The Spin That Does Not Precess: BMT With No Field__ (simplified)
 
 ----> <a href="../articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

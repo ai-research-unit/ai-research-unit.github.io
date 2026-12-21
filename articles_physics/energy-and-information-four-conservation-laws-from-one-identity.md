@@ -14,9 +14,21 @@ The algebra attaches two numbers to an element, the scalar part and the quaterni
 
 It is not an exchange, because nothing passes from one sector to the other. It is not a decomposition either, because energy is not the sum of a mass term and an information term. Nor is it a dynamics: the article fixes what the two sectors conserve, and the one place where a probability falls is a reduced description, treated in its own section and attributed to no element of either sector.
 
-The article takes the scalar part and the two norms from [Norm and Pairing Conventions](norm-and-pairing-conventions.html), the factorisation of the four-momentum from [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), and the entropy from [Biquaternion Information Theory: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html). It follows [The Temporal Dimension: Why the Temporal Unit Is the Identity](the-temporal-dimension-why-the-temporal-unit-is-the-identity.html), whose two results it uses throughout. First, the doubled scalar part is twice the temporal coefficient, so the conserved number of each sector is the coefficient of the scalar direction. Second, a boost is a unit element and not a $*$-unitary one, so a boost moves that number and fixes the norm. The identities are algebra or corpus results, and they are checked below on a hundred random elements. The identification of the two sectors with a material and an informational sector of the world is the corpus's **hypothesis**, and the candidate constant $h_0$ is a **proposal** that the article examines and does not adopt.
+The article takes the scalar part and the two norms from [Norm and Pairing Conventions](norm-and-pairing-conventions.html), the factorisation of the four-momentum from [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), and the entropy from [Biquaternion Information Theory: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html). It follows [The Temporal Dimension: Why the Temporal Unit Is the Identity](the-temporal-dimension-why-the-temporal-unit-is-the-identity.html), whose two results it uses throughout. First, the doubled scalar part is twice the temporal coefficient, so the conserved number of each sector is the coefficient of the scalar direction. Second, a boost is a unit element and not a $*$-unitary one, so a boost moves that number and fixes the norm. The identities are algebra or corpus results, and they are checked below on a hundred random elements. The identification of the two sectors with a material and an informational sector of the world is the corpus's **hypothesis**, and the candidate constant $h_0$ is a **proposal** that the article examines and does not adopt.
 
 The article runs in eight steps: the two operations, the identity and its four conservations, the dynamical vocabulary, the two sectors read in turn, the duality, the question of $h_0$, and the ledger of what is established. That last section also lists the five objections the thesis has to answer.
+
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the scalar part and the quaternionic norm, the identity $N(\tilde Q)=Q_t^2+B^2$ and its multiplicativity | [The Algebraic Norm of the Quaternionic Bilinear Product](../articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html) |
+| the four forms and the four algebraic norms, their Gram matrices and inertias | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
+| the characteristic quadratic, the trace as twice the scalar part and the determinant as the norm | [The Characteristic Quadratic of the Biquaternion Algebra](../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
+| the Hermitian and the anti-Hermitian halves, the two sectors | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
+| the matrix model: the trace and the determinant of the image | [$M_2(\mathbb{C})$ Pauli Representation](../articles_maths/m2c-pauli-representation.html) |
+| the vanishing of the norm, the zero-divisor cone and its two strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| states, entropy and relative entropy | [Biquaternion Information Theory: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html) |
 
 ## The Two Operations on One Element
 
@@ -848,13 +860,13 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 
 ## Further Reading
 
-- [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), for the factorisation, the modulus and the section *Mass, Not Energy*.
+- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the factorisation, the modulus and the section *Mass, Not Energy*.
 - [The Temporal Dimension: Why the Temporal Unit Is the Identity](the-temporal-dimension-why-the-temporal-unit-is-the-identity.html), for $e_t=1$, the scalar part as the temporal coefficient, and the boost as a unit element that is not $*$-unitary.
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for mass as the product, energy as the sum, momentum as the difference and rapidity as the ratio.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the interval and the Lorentz congruence.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the scalar part, the Born pairing and the Bloch ball.
 - [The Unstable State and the Complex Energy Pole in Biquaternionic Form](the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form.html), for the generator $G_\star=-iz_\star$ and the split into Hermitian damping and anti-Hermitian energy.
-- [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html), for the Hermitian norm and the anti-Hermitian generator of the state-vector equation.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the Hermitian norm and the anti-Hermitian generator of the state-vector equation.
 - [Quantum Channels and the Reversible–Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the Lindblad form, the flow that preserves the doubled scalar part, and the split between the reversible derivation and the jump part.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the Hermitian norm of the flow, the three quantities that fix it, and the norm deficit $\lVert\rho\rVert^2\ge1$.
 - [Biorthogonal Quantum Mechanics and the Biquaternion Spectrum](biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html), for the left and right eigenbases and the Petermann factor as the norm deficit.

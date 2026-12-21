@@ -251,7 +251,7 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 
 - [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html), for the equation, the scalar field and the centrality of $i$.
 - [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the four-factor word of a field that carries a vector part.
-- [The Meaning of Regularity and Non-Regularity](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for $N$ and the zero-divisor cone of the element-valued case.
+- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for $N$ and the zero-divisor cone of the element-valued case.
 - [The Schrödinger Equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), for the pair read as the first term of a series.
 - [The Lagrangian and the Schrödinger Equation](the-lagrangian-and-the-schrodinger-equation.html), for the action whose variation is the equation, and for the phase rotation that the pair's continuity equation carries.
 - Erwin Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* 40 (1927) 322–326, for the continuity equation and the Hamilton–Jacobi equation of a scalar wave.

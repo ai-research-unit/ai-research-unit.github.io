@@ -1,4 +1,4 @@
-# __Three Orders of One Expansion: Darwin, Spin–Orbit and the Magnetic Moment__
+# __Three Orders of One Expansion: Darwin, Spin–Orbit and the Magnetic Moment__ (simplified)
 
 ----> <a href="../articles_physics/three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

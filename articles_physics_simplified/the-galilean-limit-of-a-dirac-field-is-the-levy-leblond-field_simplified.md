@@ -1,4 +1,4 @@
-# __The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field__
+# __The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field__ (simplified)
 
 ----> <a href="../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

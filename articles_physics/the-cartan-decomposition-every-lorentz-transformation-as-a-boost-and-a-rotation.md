@@ -17,6 +17,16 @@ The word is the block's main coordinate system. It is what makes "three boost pa
 
 The article assumes *The Group of Unit-Norm Biquaternions* for the group, the compact subgroup and the exponential chart, *The Two Actions of One Group: Adjoint and Congruence* for the congruence, and *The Lorentz Transformation as a Biquaternionic Rotation* for the parametrisations of a boost and a rotation. It hands the axis-commuting case to *Boosts and Rotations Commute on Collinear Axes: The Normal Transformations* and the dimensions of the algebra to *The Isomorphisms and Their Dimensions*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the Cartan decomposition and the Krein involution | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+| the complete polar decomposition of a regular biquaternion | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the polar decomposition of a biquaternion | [The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html) |
+| the Lorentz group and the two-sided action | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the level sets and the hyperbolic ball | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
+
 ## The Product Form
 
 ### The Statement

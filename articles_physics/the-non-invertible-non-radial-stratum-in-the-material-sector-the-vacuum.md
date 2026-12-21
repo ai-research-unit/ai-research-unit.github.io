@@ -1,3 +1,0 @@
-# __The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum__
-
-This article has been renamed in the regular migration. It is now [The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html).

@@ -1,4 +1,4 @@
-# __The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops__
+# __The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops__ (simplified)
 
 ----> <a href="../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

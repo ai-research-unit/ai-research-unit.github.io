@@ -1,4 +1,4 @@
-# __Three Is Not an Approximation: The Only Count No Experiment Can Move__
+# __Three Is Not an Approximation: The Only Count No Experiment Can Move__ (simplified)
 
 ----> <a href="../articles_physics/three-is-not-an-approximation-the-only-count-no-experiment-can-move.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

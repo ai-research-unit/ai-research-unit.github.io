@@ -30,9 +30,9 @@ The material share of the nilpotent stratum is the single origin: the zero four-
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the nilpotent stratum: the complex nilpotent cone and the ladder | [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
-| the nilpotents in the zero-divisor cone | [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the nilpotents in the zero-divisor cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 
 ## Why the Apex Is the Only Point
 
@@ -108,4 +108,4 @@ The apex is an element of the algebra, not a physical state. It carries no energ
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) introduces the cell. [The Regular Non-Radial Stratum in the Material Sector: Mass at Rest](the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html) reads the line whose origin is the apex; [The Non-Regular Radial Stratum in the Material Sector: Massless in Motion](the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html) reads the cone whose apex is the same point. The informational counterpart is [The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element](the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html).
+[Introduction to the Four Strata of Regularity and Radiality in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) introduces the cell. [The Regular Non-Radial Stratum in the Material Sector: Mass at Rest](the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html) reads the line whose origin is the apex; [The Non-Regular Radial Stratum in the Material Sector: Massless in Motion](the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html) reads the cone whose apex is the same point. The informational counterpart is [The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element](the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html).

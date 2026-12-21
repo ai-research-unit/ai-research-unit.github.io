@@ -127,6 +127,6 @@ Four corners, four traces, one nuclear norm: the marginal data, reproduced twice
 
 - [The Rank-Two Split of $M_4(\mathbb{C})$](../articles_maths/the-rank-two-split-of-m4c.html). The corners and their multiplication.
 - [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The identity used in Problem 4.
-- [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence](../articles_maths/the-three-forms-on-the-square-of-two-qubits.html). Why the determinant, and not a norm, measures entanglement.
+- [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence](../articles_maths/the-three-forms-on-the-square-of-two-qubits.html). Why the determinant, and not a norm, measures entanglement.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The parent article, and the reduction's blindness.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

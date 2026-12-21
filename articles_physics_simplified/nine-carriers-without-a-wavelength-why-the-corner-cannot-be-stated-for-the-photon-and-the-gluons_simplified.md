@@ -1,4 +1,4 @@
-# __Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons__
+# __Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons__ (simplified)
 
 ----> <a href="../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

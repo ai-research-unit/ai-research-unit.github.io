@@ -124,7 +124,7 @@ The Hermitian norm is the norm of the **algebra**, not directly the norm of a st
 | the unitary group of the algebra | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
 | Hermitian forms and unitary geometry | [Hermitian Forms and Unitary Geometry](../articles_maths/hermitian-forms-and-unitary-geometry.html) |
 | the centre and its elements | [Centre, Invertibles, Zero Divisors and Division Algebras](../articles_maths/centre-invertibles-zero-divisors-and-division-algebras.html) |
-| the exponential and one-parameter groups | [The Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the exponential and one-parameter groups | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
 | roots of $-e_t$ and the complex structure | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 
 ## Summary of Notation
@@ -150,6 +150,6 @@ The Hermitian norm is the norm of the **algebra**, not directly the norm of a st
 - [Wave-Particle Duality and the Three Positions of One Zero](wave-particle-duality-and-the-three-positions-of-one-zero.html). The continuity-equation form of the same statement.
 - [The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory](the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html). Why the complex scalar is forced and how the framework answers the earlier quaternionic obstruction.
 - [What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). Obstruction O14, where the same theorem is stated as a limit.
-- The mathematics: [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html), [Hermitian Forms and Unitary Geometry](../articles_maths/hermitian-forms-and-unitary-geometry.html), and [The Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html).
+- The mathematics: [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html), [Hermitian Forms and Unitary Geometry](../articles_maths/hermitian-forms-and-unitary-geometry.html), and [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html).
 
 The standard background. S. L. Adler, *Quaternionic Quantum Mechanics and Quantum Fields* (Oxford, 1995), for the quaternionic programme and its scalar-field obstruction; M. A. Nielsen and I. L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for unitary evolution and the Hilbert-space formulation; J. C. Baez, "The octonions," *Bulletin of the American Mathematical Society* **39** (2002) 145–205, for the division-algebra context of the scalar-field question.

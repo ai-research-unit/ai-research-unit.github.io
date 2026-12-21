@@ -390,7 +390,7 @@ The biquaternion quadratic map is a discrete rule on the algebra and not a flow:
 - [The Slices of the Biquaternion Julia Sets](../articles_maths/the-slices-of-the-biquaternion-julia-sets.html), for the slice catalogue and its conjugation symmetries.
 - [The Hausdorff Dimension of the Biquaternion Julia Sets](../articles_maths/the-hausdorff-dimension-of-the-biquaternion-julia-sets.html), for the dimensions and the bound $4+2\alpha$.
 - [The Matrix Element Representation and the Biquaternion Dynamics](../articles_maths/the-matrix-element-representation-and-the-biquaternion-dynamics.html), for the entries of the square.
-- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone](../articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html), for the identification of the cone with the light cone.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the identification of the cone with the light cone.
 - [States, Observables and the Born Weight](../articles_physics/states-observables-and-the-born-weight.html), for the state space as a slice of the cone.
 - [Decoherence as Idempotent Projection](../articles_physics/decoherence-as-idempotent-projection.html), for the identification of the pure states with the idempotents.
 - [Relational Time from the Sector Exchange: The Material and Informational Clocks](../articles_physics/relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html), for the quarter turn of the central imaginary, which is a different clock.

@@ -1,4 +1,4 @@
-# __Introduction to the Regular and Radial Strata in the Material Sector (simplified)__
+# __Introduction to the Four Strata of Regularity and Radiality in the Material Sector (simplified)__
 
 ----> <a href="../articles_physics/introduction-to-the-regular-and-radial-strata-in-the-material-sector.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

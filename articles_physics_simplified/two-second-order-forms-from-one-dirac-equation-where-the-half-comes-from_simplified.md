@@ -1,4 +1,4 @@
-# __Two Second-Order Forms From One Dirac Equation: Where the Half Comes From__
+# __Two Second-Order Forms From One Dirac Equation: Where the Half Comes From__ (simplified)
 
 ----> <a href="../articles_physics/two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

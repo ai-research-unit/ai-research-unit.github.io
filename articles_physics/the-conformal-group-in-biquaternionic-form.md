@@ -22,6 +22,16 @@ The compactification is the one part of the picture the article does build, and 
 
 The conventions are those of the read-list companions: the algebra, the invertibles, the sectors, the biquaternion norm, the four forms, the gradient and its conjugate, the d'Alembertian and the trace are theirs, and none is restated here. Every derivative acting on an algebra-valued field in the article is the corpus gradient $\tilde\nabla_\Phi$ of *Operator and Calculus Conventions*, §*The Gradient*, and no other letter names it; the coordinate derivatives $\partial/\partial R_{\imath}$ are declared in the section that uses them. $\Box_\Phi$ is the quaternionic norm of the gradient in *Operator and Calculus Conventions*, and the material-sector reading of that one operator is fixed in §*The Quaternionic Bilinear Product, Its Form and Its Norm*. Throughout, $c$ is the speed of light in the medium, and the temporal coordinate of $\mathbb{B}_{\Phi}$ is the corpus's $Q_t=i q'_t$.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the Lorentz group, its tensor module and the conformal group | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the two-sided operators, their image and the conformal Lorentz group | [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html) |
+| the complete polar decomposition and the conformal transformations | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the automorphisms and the derivations | [Biquaternion Automorphisms and Derivations](../articles_maths/biquaternion-automorphisms-and-derivations.html) |
+| the real structures, including the conformal form | [Classification of the Real Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-real-structures-of-the-biquaternion-algebra.html) |
+
 ## The Conformal Group and Its Generators
 
 A **conformal transformation** of a pseudo-Riemannian manifold is a diffeomorphism whose pullback of the metric is a positive multiple of the metric,

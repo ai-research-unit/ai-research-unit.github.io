@@ -1,4 +1,4 @@
-# __Four Corners on Four Coordinates: The Only Category Without a Composite__
+# __Four Corners on Four Coordinates: The Only Category Without a Composite__ (simplified)
 
 ----> <a href="../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

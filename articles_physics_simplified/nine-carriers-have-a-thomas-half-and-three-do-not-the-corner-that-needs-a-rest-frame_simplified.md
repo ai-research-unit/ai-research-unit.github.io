@@ -1,4 +1,4 @@
-# __Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame__
+# __Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame__ (simplified)
 
 ----> <a href="../articles_physics/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

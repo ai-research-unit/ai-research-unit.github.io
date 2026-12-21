@@ -1,4 +1,4 @@
-# __Why the Angle Is a Parameter and Not a Corner__
+# __Why the Angle Is a Parameter and Not a Corner__ (simplified)
 
 ----> <a href="../articles_physics/why-the-angle-is-a-parameter-and-not-a-corner.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -1,4 +1,4 @@
-# __The Plasma Frequency: The Corner's One Collective Mode and the Radiation It Cannot Have__
+# __The Plasma Frequency: The Corner's One Collective Mode and the Radiation It Cannot Have__ (simplified)
 
 ----> <a href="../articles_physics/the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

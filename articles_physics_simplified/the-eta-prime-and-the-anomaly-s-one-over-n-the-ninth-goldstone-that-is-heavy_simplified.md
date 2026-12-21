@@ -1,4 +1,4 @@
-# __The $\eta'$ and the Anomaly's $1/N$: The Ninth Goldstone That Is Heavy__
+# __The $\eta'$ and the Anomaly's $1/N$: The Ninth Goldstone That Is Heavy__ (simplified)
 
 ----> <a href="../articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

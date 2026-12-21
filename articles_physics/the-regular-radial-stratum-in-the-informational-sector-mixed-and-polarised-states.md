@@ -39,8 +39,8 @@ The state is mixed because $\lvert\vec s\rvert<1$, and polarised because $\lvert
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the apotent stratum: shape, spectrum, eigenbasis and products | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the eigenbasis and the characteristic polynomial | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | the state reading and the Bloch ball | [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) |
 
@@ -210,4 +210,4 @@ The cell is a region of Hermitian elements; the words *mixed* and *polarised* re
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the four cells and the state slice. The other three cells are read in [the centre](the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html), [the boundary](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) and [the apex](the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html). [The Lorentz Group on the Bloch Ball](the-lorentz-group-on-the-bloch-ball.html) acts on the ball.
+[Introduction to the Four Strata of Regularity and Radiality in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) introduces the four cells and the state slice. The other three cells are read in [the centre](the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html), [the boundary](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) and [the apex](the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html). [The Lorentz Group on the Bloch Ball](the-lorentz-group-on-the-bloch-ball.html) acts on the ball.

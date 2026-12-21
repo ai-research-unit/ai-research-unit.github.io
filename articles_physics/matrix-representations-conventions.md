@@ -19,7 +19,7 @@ The article assumes the base of *Algebra and Element Conventions*, the products 
 
 ## The Rule on Pauli and Gamma Matrices
 
-**The rule.** No Pauli matrix and no gamma matrix is written in the body of an article. The two formulations are legacy, and after the migration they appear in one place only: *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, which exhibits them so that a comparison with the literature has somewhere to point.
+**The rule.** No Pauli matrix and no gamma matrix is written in the body of an article. The two formulations are legacy, and after the migration they appear in one place only: *$M_4(\mathbb{C})$ Axis-Free Representation*, §*Why the Pauli and the Gamma Displays Are Refused*, which exhibits them so that a comparison with the literature has somewhere to point.
 
 **What the rule forbids.** The arrays $\sigma_{\imath}$ and $\gamma_{\imath}$. A symbol built on them and used as an object of the algebra, such as $\gamma_5$ or $\sigma_3$. A sentence that reads a biquaternion off such an array by name.
 
@@ -122,7 +122,7 @@ A bilinear carries no $\varepsilon$ of its own; the weight appears when the bili
 
 **Checked on the corpus's own operators.** The five identities above were verified numerically on the $4\times4$ operators $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and $-iR_{\vec e_z}$ at random momenta: the Clifford relation $\{iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\}=2\varepsilon_{\mu}\delta_{\mu\nu}I_4$, the square $(\gamma\cdot p)^2=p^2I$, the determinant $\det(\gamma\cdot p-m)=(p^{2}-m^{2})^{2}$, the anticommutator $\{\gamma\cdot p,\gamma_5\}=0$, the two- and four-index traces, and $\mathrm{tr}\,\gamma_5\gamma_0\gamma_1\gamma_2\gamma_3=-4i$. The sign of every entry is the one the substitution fixes; none is chosen to fit.
 
-**Why this is a rule and not a taste.** An array carries a frame, a dimension and a sign pattern inside a symbol, and the sentence that prints it does not say so. A basis operator carries none of the three. That is the defect stated in full in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, and it is the reason the two formulations are kept as a record and not used as a language.
+**Why this is a rule and not a taste.** An array carries a frame, a dimension and a sign pattern inside a symbol, and the sentence that prints it does not say so. A basis operator carries none of the three. That is the defect stated in full in *$M_4(\mathbb{C})$ Axis-Free Representation*, §*Why the Pauli and the Gamma Displays Are Refused*, and it is the reason the two formulations are kept as a record and not used as a language.
 
 ## The Matrix Models
 
@@ -210,7 +210,7 @@ e_{\imath} e_{\jmath}=\sum_\rho\varepsilon_{\imath\jmath\rho}\,e_\rho,\qquad
 $$
 and the array $\varepsilon$ is the algebra: the table is that array written out.
 
-**Why this frame is first, and why the physics articles print it.** The construction uses the multiplication of the algebra and nothing else: no idempotent is chosen, no direction is singled out, no root is fixed. The display is therefore unique once the basis is, and the basis is the one the algebra comes with. That is why it is the first display of the article, and why a computation that must not favour an axis starts here. The physics articles of the series print it for the same reason: a formula of general physics distinguishes no spatial direction, and a display that distinguishes one would carry a datum the formula does not contain. *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* makes that argument in full.
+**Why this frame is first, and why the physics articles print it.** The construction uses the multiplication of the algebra and nothing else: no idempotent is chosen, no direction is singled out, no root is fixed. The display is therefore unique once the basis is, and the basis is the one the algebra comes with. That is why it is the first display of the article, and why a computation that must not favour an axis starts here. The physics articles of the series print it for the same reason: a formula of general physics distinguishes no spatial direction, and a display that distinguishes one would carry a datum the formula does not contain. *$M_4(\mathbb{C})$ Axis-Free Representation*, §*Why the Pauli and the Gamma Displays Are Refused* makes that argument in full.
 
 **The label.** Write $L_{\mathrm{axf}}(\tilde Q)$ and $L_{\mathrm{axf},e_{\imath}}$, and $R_{\mathrm{axf}}(\tilde Q)$ and $R_{\mathrm{axf},e_{\imath}}$. The label is a name in lowercase roman letters, like $\mathrm{opp}$ and $\mathrm{fop}$, not an exponent: $L_{\mathrm{axf},\vec e_x}$ is the left matrix of $\vec e_x$, and its square is written $(L_{\mathrm{axf},\vec e_x})^2$. The label is carried by the family and not by the entry, because the frame is a property of the carrier and the side is a property of the action.
 

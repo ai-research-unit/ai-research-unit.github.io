@@ -399,7 +399,7 @@ What the algebra adds is that the pole is central, that a non-central coupling r
 
 ## Further Reading
 
-- [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html), for the nilpotent regime and the spectral contrast with a Jordan block.
+- [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html), for the nilpotent regime and the spectral contrast with a Jordan block.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the word and the Cartan amplitude used in this section.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the amplitude as the square root of the state and the modular reading.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the compact and non-compact regimes and the complex angle.

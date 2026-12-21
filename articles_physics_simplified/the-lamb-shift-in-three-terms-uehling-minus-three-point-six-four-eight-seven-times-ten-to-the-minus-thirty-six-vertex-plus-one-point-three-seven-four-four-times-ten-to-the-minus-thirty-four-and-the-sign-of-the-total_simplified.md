@@ -1,4 +1,4 @@
-# __The Lamb Shift in Three Terms: Uehling $-3.6487\times10^{-36}$, Vertex $+1.3744\times10^{-34}$ and the Sign of the Total__
+# __The Lamb Shift in Three Terms: Uehling $-3.6487\times10^{-36}$, Vertex $+1.3744\times10^{-34}$ and the Sign of the Total__ (simplified)
 
 ----> <a href="../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

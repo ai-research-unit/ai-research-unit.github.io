@@ -180,6 +180,6 @@ Applied to the four strata: the elements of $\Sigma_{11}$ are apotent, the eleme
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the nilpotent stratum $\Sigma_{00}$.
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the norm and the null cone.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the discriminant and the non-radial cone.
-- [The Square Roots of Zero in the Biquaternion Algebra](the-square-roots-of-zero-in-the-biquaternion-algebra.html), for the nilpotent shape.
+- [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the nilpotent shape.
 - [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the idempotent shape.
-- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square-root fibres and the synthesis of potency and fibre type, and [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html), for the four non-scalar fibres.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square-root fibres, the four non-scalar fibres, and the synthesis of potency and fibre type.

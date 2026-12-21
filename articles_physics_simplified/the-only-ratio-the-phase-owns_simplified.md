@@ -1,4 +1,4 @@
-# __The Only Ratio the Phase Owns__
+# __The Only Ratio the Phase Owns__ (simplified)
 
 ----> <a href="../articles_physics/the-only-ratio-the-phase-owns.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

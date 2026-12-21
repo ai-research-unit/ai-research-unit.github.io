@@ -1,4 +1,4 @@
-# __Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure__
+# __Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure__ (simplified)
 
 ----> <a href="../articles_physics/radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

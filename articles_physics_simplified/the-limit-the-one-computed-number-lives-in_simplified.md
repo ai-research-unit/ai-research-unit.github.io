@@ -1,4 +1,4 @@
-# __The Limit the One Computed Number Lives In__
+# __The Limit the One Computed Number Lives In__ (simplified)
 
 ----> <a href="../articles_physics/the-limit-the-one-computed-number-lives-in.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

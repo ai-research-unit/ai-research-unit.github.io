@@ -1,4 +1,4 @@
-# __Ampère Without Maxwell's Addition: Infinite Signal Speed and the Equation It Changes__
+# __Ampère Without Maxwell's Addition: Infinite Signal Speed and the Equation It Changes__ (simplified)
 
 ----> <a href="../articles_physics/ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

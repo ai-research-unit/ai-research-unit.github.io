@@ -1,4 +1,4 @@
-# __The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$__
+# __The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$__ (simplified)
 
 ----> <a href="../articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

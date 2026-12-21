@@ -24,6 +24,16 @@ The notation is that of the companions. The element $\tilde U_{\vec u}$ is the b
 
 The one convention that matters is the order of the addition. $\vec u\oplus\vec v$ is the velocity, in the original frame, of a frame that moves at $\vec v$ relative to the frame that moves at $\vec u$. With that reading, two velocities along $\vec e_x$ and $\vec e_y$ of $0.6$ each compose to $(0.6,0.48,0)$, whose modulus is $0.768375$, and the component along $\vec e_y$ is the $0.6$ scaled by $1/\gamma$.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the Lorentz group, the boosts and the Wigner rotation | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the hyperbolic structure and the velocity space | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
+| the Cartan decomposition and the symmetric space | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+| the exponential and the commutator bracket | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the complete polar decomposition | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+
 ## The Failure of Associativity
 
 ### Three frame changes, two groupings

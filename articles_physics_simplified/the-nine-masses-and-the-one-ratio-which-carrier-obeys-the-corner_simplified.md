@@ -1,4 +1,4 @@
-# __The Nine Masses and the One Ratio: Which Carrier Obeys the Corner__
+# __The Nine Masses and the One Ratio: Which Carrier Obeys the Corner__ (simplified)
 
 ----> <a href="../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

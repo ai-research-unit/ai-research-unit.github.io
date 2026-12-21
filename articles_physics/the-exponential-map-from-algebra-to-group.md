@@ -18,6 +18,16 @@ The article then states something that is often asserted wrongly. The exponentia
 
 The article assumes *The Group of Unit-Norm Biquaternions* for the group and its dimension, *The Six Generators and Their Commutators* for the algebra, and *The Two Casimirs of the Lorentz Algebra* for the labels. It feeds *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation* and *The Principal Series and the Complementary Series*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the exponential map, the one-parameter subgroups and surjectivity | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the closed forms of the elementary functions | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
+| the topology of the group of invertibles and the image of the exponential | [The Biquaternion Group of Invertibles as a Topological Group](../articles_maths/the-biquaternion-group-of-invertibles-as-a-topological-group.html) |
+| the polar decomposition and its factors | [The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html) |
+| the real forms and the correspondence with the Lie algebra | [Classification of the Real Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-real-structures-of-the-biquaternion-algebra.html) |
+
 ## The Exponential of a Biquaternion
 
 ### The Series

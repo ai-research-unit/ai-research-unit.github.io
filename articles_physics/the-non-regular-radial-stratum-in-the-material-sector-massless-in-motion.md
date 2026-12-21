@@ -41,9 +41,9 @@ The idempotent is Hermitian and lies in the informational sector, not in the mat
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the scaled-idempotent stratum: the cone, the idempotent and the scaling | [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html) |
-| the definition of the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
-| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html) |
-| the idempotents and the Hermitian projectors | [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html) |
+| the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the idempotents and the Hermitian projectors | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the four-momentum chart and the null cone | [Four-Vectors and the Interval](four-vectors-and-the-interval.html) |
 
 ## The Cone and Its Coordinates
@@ -130,4 +130,4 @@ The cell is not a radiation field: a null four-momentum is a momentum, and a nul
 
 ## Further Reading
 
-[Introduction to the Regular and Radial Strata in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) introduces the cell. [The Regular Radial Stratum in the Material Sector: Mass in Motion](the-regular-radial-stratum-in-the-material-sector-mass-in-motion.html) reads the neighbouring cell off the cone; [the apex](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html) reads the origin. [The Non-Regular Radial Stratum in the Informational Sector: Pure States](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) reads the same idempotents as states.
+[Introduction to the Four Strata of Regularity and Radiality in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html) introduces the cell. [The Regular Radial Stratum in the Material Sector: Mass in Motion](the-regular-radial-stratum-in-the-material-sector-mass-in-motion.html) reads the neighbouring cell off the cone; [the apex](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html) reads the origin. [The Non-Regular Radial Stratum in the Informational Sector: Pure States](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) reads the same idempotents as states.

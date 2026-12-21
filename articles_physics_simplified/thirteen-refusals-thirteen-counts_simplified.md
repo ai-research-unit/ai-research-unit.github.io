@@ -1,4 +1,4 @@
-# __Thirteen Refusals, Thirteen Counts__
+# __Thirteen Refusals, Thirteen Counts__ (simplified)
 
 ----> <a href="../articles_physics/thirteen-refusals-thirteen-counts.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

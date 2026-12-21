@@ -1,4 +1,4 @@
-# __The Weight and the Ambiguity: The Instanton Against the Renormalon__
+# __The Weight and the Ambiguity: The Instanton Against the Renormalon__ (simplified)
 
 ----> <a href="../articles_physics/the-weight-and-the-ambiguity-the-instanton-against-the-renormalon.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

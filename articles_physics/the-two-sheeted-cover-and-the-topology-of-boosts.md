@@ -62,6 +62,16 @@ with $B_{\mathrm{right}}(\theta_{\mathrm{rap}},\vec u)=B(\theta_{\mathrm{rap}},\
 
 The material coordinate is $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$. Throughout the Original Planck Units are in force with $h=c_0=1$ and no speed of light is printed. The reduction formula is $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the universal cover, the homotopy groups and the double cover | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
+| the topology of the group of invertibles | [The Biquaternion Group of Invertibles as a Topological Group](../articles_maths/the-biquaternion-group-of-invertibles-as-a-topological-group.html) |
+| the Euclidean topology of the algebra | [The Euclidean Topology of the Biquaternion Algebra](../articles_maths/the-euclidean-topology-of-the-biquaternion-algebra.html) |
+| the level sets, the hyperbolic ball and the geometry of boosts | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
+| the rotor action and the Lorentz double cover | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+
 ## The Manifold of the Covering Group
 
 The unit-norm elements

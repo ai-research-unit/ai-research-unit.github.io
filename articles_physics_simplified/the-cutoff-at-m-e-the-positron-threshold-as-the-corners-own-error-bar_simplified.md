@@ -1,4 +1,4 @@
-# __The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar__
+# __The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar__ (simplified)
 
 ----> <a href="../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

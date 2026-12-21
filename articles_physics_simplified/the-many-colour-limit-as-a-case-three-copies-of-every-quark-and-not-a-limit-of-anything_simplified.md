@@ -1,4 +1,4 @@
-# __The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything__
+# __The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything__ (simplified)
 
 ----> <a href="../articles_physics/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

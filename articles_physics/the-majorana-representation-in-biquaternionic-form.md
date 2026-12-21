@@ -23,6 +23,17 @@ The companion articles supply the pieces:
 - Companion article *The Berry Phase and Geometric Phases in Biquaternionic Form*, for the spinor phase that the star discards.
 - Companion article *Angular Momentum and Spin in Biquaternionic Form*, for the symmetric states and the Dicke basis.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the idempotents, the minimal left ideals and the Bloch vector | [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html) |
+| the spin-half biquaternion space | [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html) |
+| the Peirce basis at a root of one | [The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra](../articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html) |
+| the eigenbasis and the spectral decomposition | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
+| the spin-zero centre subspace | [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html) |
+| the spin-one anti-Hermitian subspace | [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html) |
+
 ## The Stereographic Coordinate
 
 ### The Spinor and Its Ratio

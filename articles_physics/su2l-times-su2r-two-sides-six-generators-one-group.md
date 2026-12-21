@@ -120,7 +120,7 @@ $$
 [L(\vec e_x),L(\vec e_y)]=2L(\vec e_z),\qquad [R(\vec e_x),R(\vec e_y)]=-2R(\vec e_z).
 $$
 
-The sign difference is the mirror. The two triples obey the same table with opposite sign, so the two factors are mirror images, and that is the exact sense in which they differ — not a relabelling. The left factor rotates the self-dual planes, the right factor the anti-self-dual planes, and the Hodge star exchanges them. The derivation is in [The Lie Algebra $\mathfrak{so}(4)$](../articles_maths/the-lie-algebra-skew-4-and-so-4.html).
+The sign difference is the mirror. The two triples obey the same table with opposite sign, so the two factors are mirror images, and that is the exact sense in which they differ — not a relabelling. The left factor rotates the self-dual planes, the right factor the anti-self-dual planes, and the Hodge star exchanges them. The derivation is in [The Lie Algebra $\operatorname{Skew}_4\cong\mathfrak{so}(4)$](../articles_maths/the-lie-algebra-skew-4-and-so-4.html).
 
 So the group means this in the algebra. $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ is the rotation group of the four-dimensional carrier, split into the half that acts on the self-dual planes and the half that acts on the anti-self-dual ones. It is the two angles of a four-dimensional rotation made into two groups.
 
@@ -303,11 +303,11 @@ What is missing, and it is one thing. The tie between the operator side and the 
 - [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The frame that uses this group, where each factor comes from, and the ceiling that forces the tensor product.
 - [The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock](the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html). $\mathrm{SU}(2)\times\mathrm{U}(1)$ against the algebra's $\mathrm{U}(2)$, and the selection rule the quotient imposes.
 - [Electroweak Theory in the Biquaternion Framework: The $\mathrm{U}(2)$ Reach and the Chiral Wall](electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall.html). The wall of *One Group, Two Modules* at its four levels, and the ledger of what each level would need.
-- [The Lie Algebra $\mathfrak{so}(4)$](../articles_maths/the-lie-algebra-skew-4-and-so-4.html). $\mathfrak{so}(4)=\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$, the self-dual basis, and the identification of $L(\vec e_{\imath})$ with $-\omega_{\imath}$ and $R(\vec e_{\imath})$ with $-\tau_{\imath}$.
+- [The Lie Algebra $\operatorname{Skew}_4\cong\mathfrak{so}(4)$](../articles_maths/the-lie-algebra-skew-4-and-so-4.html). $\mathfrak{so}(4)=\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$, the self-dual basis, and the identification of $L(\vec e_{\imath})$ with $-\omega_{\imath}$ and $R(\vec e_{\imath})$ with $-\tau_{\imath}$.
 - [The Spin Group via $4\times4$ Real Matrices](../articles_maths/the-spin-group-via-4x4-real-matrices.html). The display $\rho$ computed, and the warning that the group is a three-sphere and not a set of matrices.
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html). $s=\tfrac12$ per factor and $0\oplus1$ for the pair.
 - [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html). The tie $R_{\tilde Q^{*}}$ and the twofold cover of the Lorentz group.
 - [The Transposition of the Two Sides](../articles_maths/the-transposition-of-the-two-sides.html). The conversion between the two factors, and the difference between a side and a letter.
-- [The Pauli Representation Operators](../articles_maths/m4c-pauli-representation-operators.html). $\mathbb{B}_L=\{\mathrm{I}_2\otimes A\}$ and $\mathbb{B}_R=\{B^{\mathsf T}\otimes\mathrm{I}_2\}$, the internal tensor factors of *One Group, Two Modules*.
+- [$M_4(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m4c-pauli-representation-operators.html). $\mathbb{B}_L=\{\mathrm{I}_2\otimes A\}$ and $\mathbb{B}_R=\{B^{\mathsf T}\otimes\mathrm{I}_2\}$, the internal tensor factors of *One Group, Two Modules*.
 - [Custodial Symmetry and the $\rho$ Parameter in Biquaternionic Form](custodial-symmetry-and-the-rho-parameter.html). The third role, computed.
 - [The Nonlinear Sigma Model in Biquaternionic Form](the-nonlinear-sigma-model-in-biquaternionic-form.html). The second role, and the left–right action on the pion field.

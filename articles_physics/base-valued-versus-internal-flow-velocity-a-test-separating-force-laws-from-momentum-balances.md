@@ -19,7 +19,7 @@ The step this article is. It is S5 of [Five Steps from a Lagrangian to Fluid Equ
 
 ## Conventions
 
-The base is the material sector $\mathbb{B}_{\Phi}$ with its gradient $\partial_{\imath}$, $\imath\in\{t,x,y,z\}$. The fibre is whatever the rung's word puts over the base: a phase circle at the scalar rungs, a frame at the spinor and vector rungs, an $\mathrm{SU}(4)$ frame at the matrix rung. The conventions are [The Two Sectors](the-two-sectors-the-hermitian-split-and-the-four-bridges.html) and [The Algebraic Vocabulary](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html).
+The base is the material sector $\mathbb{B}_{\Phi}$ with its gradient $\partial_{\imath}$, $\imath\in\{t,x,y,z\}$. The fibre is whatever the rung's word puts over the base: a phase circle at the scalar rungs, a frame at the spinor and vector rungs, an $\mathrm{SU}(4)$ frame at the matrix rung. The conventions are [The Two Sectors](the-two-sectors-the-hermitian-split-and-the-four-bridges.html) and [The Algebraic Vocabulary](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html).
 
 A base vector is a section of $T\mathbb{B}_{\Phi}$: at each point $x$ it assigns one element of the tangent space at $x$, and it can be differentiated along itself. An internal element is a section of a bundle whose fibre is an algebra: at each point it assigns one algebra element, and its derivative along a base direction is a covariant derivative on the fibre.
 

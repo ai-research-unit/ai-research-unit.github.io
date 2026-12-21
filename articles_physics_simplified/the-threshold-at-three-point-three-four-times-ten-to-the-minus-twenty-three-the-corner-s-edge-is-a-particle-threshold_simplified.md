@@ -1,4 +1,4 @@
-# __The Threshold at $3.34\times10^{-23}$: The Corner's Edge Is a Particle Threshold__
+# __The Threshold at $3.34\times10^{-23}$: The Corner's Edge Is a Particle Threshold__ (simplified)
 
 ----> <a href="../articles_physics/the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

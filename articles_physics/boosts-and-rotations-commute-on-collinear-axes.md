@@ -17,6 +17,16 @@ This article proves the criterion, describes the normal class, counts its dimens
 
 The article assumes *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation* for the word and its uniqueness, *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined* for the spectral counting, and *The Two Commuting Complex Triples* for the split of the algebra. It feeds *The Four Kinds of Frame Transformation*, which classifies the words the block meets.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the eigenbasis of a radial biquaternion and its normal form | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
+| the complete polar decomposition of a regular biquaternion | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the Cartan decomposition and its uniqueness | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
+| the commutator of derivations and the $\mathfrak{su}(2)$ structure | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the real forms and the compact directions | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+
 ## The Commutation Condition
 
 ### The Two Factors

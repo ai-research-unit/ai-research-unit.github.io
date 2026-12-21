@@ -1,4 +1,4 @@
-# __What the Planar Limit Does Not Do: Confinement at $N=3$__
+# __What the Planar Limit Does Not Do: Confinement at $N=3$__ (simplified)
 
 ----> <a href="../articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

@@ -1,4 +1,4 @@
-# __What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams__
+# __What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams__ (simplified)
 
 ----> <a href="../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

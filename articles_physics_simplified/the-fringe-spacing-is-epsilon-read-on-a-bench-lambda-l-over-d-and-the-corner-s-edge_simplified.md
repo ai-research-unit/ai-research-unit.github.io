@@ -1,4 +1,4 @@
-# __The Fringe Spacing Is $\varepsilon_{\mathrm{ad}}$ Read on a Bench: $\lambda L/d$ and the Corner's Edge__
+# __The Fringe Spacing Is $\varepsilon_{\mathrm{ad}}$ Read on a Bench: $\lambda L/d$ and the Corner's Edge__ (simplified)
 
 ----> <a href="../articles_physics/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->

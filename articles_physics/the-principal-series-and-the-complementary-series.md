@@ -11,6 +11,16 @@ This article states the induction picture from which both series are built, give
 
 The article assumes *The Finite-Dimensional Representations and Their Unitarity Defect* for the contrast and *$P$, $T$ and the Representation Labels* for the physical labels. The orbit picture is not needed here; it is developed in the later Relativity article *Wigner's Classification: Two Casimirs, Three Orbits*.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the principal and complementary series of the Lorentz group | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the *-unitary group and the unitary structure | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
+| the Hermitian forms and the unitary Witt group | [Hermitian Forms over the Biquaternion Algebra and the Unitary Witt Group with Hermitian Adjoint](../articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html) |
+| the Lie group structure and the real forms | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
+| the Krein level sets and the hyperbolic structure | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
+
 ## The Induction Picture
 
 ### The Borel Subgroup

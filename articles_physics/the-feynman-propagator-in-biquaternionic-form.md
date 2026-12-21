@@ -110,7 +110,7 @@ $$
 \mathcal{A}_p^2=-N(\tilde Q_{\Phi})\,\mathrm{id},\qquad N(\tilde Q_{\Phi})=-p_0^2+\vec p^2 .
 $$
 
-The body of this article is written in these actions; *The AXF Matrices: Axis-Free, Integer Entries*, §*Migrating from the Pauli Framework*, gives their standard names.
+The body of this article is written in these actions; *$M_4(\mathbb{C})$ Axis-Free Representation*, §*Migrating from the Pauli Framework*, gives their standard names.
 
 The mode operators obey
 

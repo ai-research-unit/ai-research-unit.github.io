@@ -1,4 +1,4 @@
-# __The Undamped Colour Plasmon and the Eight Directions It Oscillates In__
+# __The Undamped Colour Plasmon and the Eight Directions It Oscillates In__ (simplified)
 
 ----> <a href="../articles_physics/the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

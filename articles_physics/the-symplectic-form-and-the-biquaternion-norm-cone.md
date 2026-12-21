@@ -23,6 +23,18 @@ The companion articles are:
 - Companion article *Similitudes Between Biquaternion Rotors and Hamiltonian Flow*, for the coadjoint orbit and the Souriau form.
 - Companion article *Four-Vectors and the Interval*, for the biquaternion norm, the four-vector, and the light cone.
 
+## The Source Table
+
+| Mathematical Content | Source Mathematical Article |
+| --- | --- |
+| the complex structure of the carrier, the central $i$ as the compatible $J$, and the forms it fixes | [The Complex Structure $J$ of the Biquaternion Carrier](../articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html) |
+| the standard Hermitian and standard bilinear forms on the carrier and their comparison | [The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier](../articles_maths/the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html) |
+| the four forms, their Gram matrices, their inertias and their null sets | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
+| the general plain bilinear product, its symmetric form and the algebra as a JB-algebra | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
+| the algebraic norm of the quaternionic bilinear product, the zero-divisor cone and its level sets | [The Algebraic Norm of the Quaternionic Bilinear Product](../articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html) |
+| the Hermitian and the anti-Hermitian subspaces, the two planes and their forms | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
+| the zero-divisor cone as a topological object: apex, link, dimension, contractibility | [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html) |
+
 ## The Standard Symplectic Structure
 
 A **symplectic vector space** is a real vector space $V$ with a bilinear form $\omega$ that is antisymmetric, $\omega(Q_x,Q_y)=-\omega(Q_y,Q_x)$, and non-degenerate, $\omega(Q_x,Q_y)=0$ for all $Q_y$ implies $Q_x=0$. In canonical coordinates $(\vec q,\vec p)$ on $V=\mathbb{R}^{2n}$ the standard form is

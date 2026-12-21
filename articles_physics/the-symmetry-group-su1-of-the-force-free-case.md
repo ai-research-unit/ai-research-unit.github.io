@@ -151,4 +151,4 @@ The ladder is nested, $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\
 - [*The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$*](the-compact-subalgebra-of-the-biquaternions-is-u2.html), for the stage's compact group and the ceiling on the upper rungs.
 - [*The Lorentz Group as Biquaternion Norm Automorphisms*](the-lorentz-group-as-biquaternion-norm-automorphisms.html), for the stage's kinematic group.
 - [*The Minimal Coupling in Biquaternionic Form*](the-minimal-coupling-in-biquaternionic-form.html), for the coupling whose vanishing defines this category.
-- [*Algebra and Element Conventions*](../articles_maths/algebra-and-element-conventions.html), for the norm and the conjugation.
+- [Algebra and Element Conventions](../articles_maths/algebra-and-element-conventions.html), for the norm and the conjugation.

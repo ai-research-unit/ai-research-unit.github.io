@@ -1,4 +1,4 @@
-# __Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term__
+# __Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term__ (simplified)
 
 ----> <a href="../articles_physics/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

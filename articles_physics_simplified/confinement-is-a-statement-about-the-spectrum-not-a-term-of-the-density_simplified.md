@@ -1,4 +1,4 @@
-# __Confinement Is a Statement About the Spectrum, Not a Term of the Density__
+# __Confinement Is a Statement About the Spectrum, Not a Term of the Density__ (simplified)
 
 ----> <a href="../articles_physics/confinement-is-a-statement-about-the-spectrum-not-a-term-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
