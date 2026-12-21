@@ -103,9 +103,9 @@ The regimes are cut on the complex algebra; a real four-momentum occupies a four
 
 ## The Two Halves of the Four Regimes
 
-**Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t+i\vec q$ gives $N=q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$: $\Sigma_{11}$ is $|\vec q|\neq0$, $q_t^2\neq|\vec q|^2$; $\Sigma_{10}$ is the scalar line $\vec q=0$, $q_t\neq0$; $\Sigma_{01}$ is $q_t\neq0$, $|\vec q|=|q_t|$; $\Sigma_{00}$ is the origin alone.
+**Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t+i\vec q'$ gives $N=q_t^2-|\vec q'|^2$ and $B^2=-|\vec q'|^2$: $\Sigma_{11}$ is $|\vec q'|\neq0$, $q_t^2\neq|\vec q'|^2$; $\Sigma_{10}$ is the scalar line $\vec q'=0$, $q_t\neq0$; $\Sigma_{01}$ is $q_t\neq0$, $|\vec q'|=|q_t|$; $\Sigma_{00}$ is the origin alone.
 
-**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i r_t e_t+\vec r$ gives $N=|\vec r|^2-r_t^2$ and $B^2=|\vec r|^2$, with the roles exchanged.
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i q'_t e_t+\vec q$ gives $N=|\vec q|^2-q'_t{}^2$ and $B^2=|\vec q|^2$, with the roles exchanged.
 
 Multiplication by $i$ preserves each regime and swaps the halves, since $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$.
 

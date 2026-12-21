@@ -145,7 +145,7 @@ The stratum has the polar word and lacks the eigenbasis, the exact complement of
 
 **Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t$ with $q_t\neq0$: the real scalar line only, with the repeated eigenvalue $\{q_t\}$ and $N=q_t^2>0$. Informational reading: the scalar clock, one eigenvalue and no second mode.
 
-**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i r_t e_t$ with $r_t\neq0$: the imaginary scalar line, with $N=-r_t^2<0$. The non-scalar Jordan part is mixed and lies in neither half.
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i q'_t e_t$ with $q'_t\neq0$: the imaginary scalar line, with $N=-q'_t{}^2<0$. The non-scalar Jordan part is mixed and lies in neither half.
 
 Multiplication by $i$ swaps the halves and preserves the stratum: $N(i\tilde Q)=-N(\tilde Q)$, $B^2(i\tilde Q)=-B^2(\tilde Q)$.
 

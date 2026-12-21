@@ -60,7 +60,13 @@ The pair $(Q_t,u)$ is determined by $\tilde Q$: the scalar part gives $Q_t$, and
 
 *Proof.* The gradient of $B^2$ is $2(0,\vec Q)$, which vanishes exactly on $\vec Q=0$, the scalar line; off that line the cone is smooth, and the projection to $\mathbb{P}^2$ exhibits it as the cone over the conic. In $\mathcal S$ one has $\langle\tilde Q\rangle_{\natural}=Q_t^2$, so $\mathcal N\cap\mathcal S=\{Q_t=0,\ B^2=0\}=\Sigma_{00}$, and $\Sigma_{10}=\{Q_t\neq0\}$ is Zariski-open in $\mathcal S$. Its dimension is that of $\mathcal S$, namely $4-1=3$ over $\mathbb{C}$ and $6$ over $\mathbb{R}$. It is connected because it is $\mathbb{C}^\times$ times the punctured nilpotent cone, both factors connected.
 
-**Parametrisation.** The map
+**Remark (a cone with the apex removed).** The stratum is stable under every non-zero complex scalar and under no zero scalar: $0\cdot\tilde Q=0$ lies in $\Sigma_{00}$. It is a cone with its apex deleted, and the apex belongs to its closure.
+
+**Remark (two pieces, one of them singular).** The scalar line $\{\vec Q=0\}\cap\Sigma_{10}$ is the vertex of $\mathcal S$ minus its apex; it lies in the stratum and is part of its singular locus. The Jordan part $\{\vec Q\neq0\}$ is the smooth part of $\mathcal S$. This is the geometric origin of the split in the next section.
+
+## Parametrisation
+
+**The general parametrisation.** The map
 
 $$
 \mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}\longrightarrow\Sigma_{10},\qquad (Q_t,n)\mapsto Q_te_t+n,\qquad
@@ -88,10 +94,6 @@ $$
 $$
 
 with $1+2+1=4$ real parameters for the nilpotent part — one for $r$, two for the axis $\vec u\in S^2$, one for $\vec u_\perp$ on the circle $S^1\subset\vec u^\perp$ — and two more for $Q_t$: six in all, the real dimension of the stratum.
-
-**Remark (a cone with the apex removed).** The stratum is stable under every non-zero complex scalar and under no zero scalar: $0\cdot\tilde Q=0$ lies in $\Sigma_{00}$. It is a cone with its apex deleted, and the apex belongs to its closure.
-
-**Remark (two pieces, one of them singular).** The scalar line $\{\vec Q=0\}\cap\Sigma_{10}$ is the vertex of $\mathcal S$ minus its apex; it lies in the stratum and is part of its singular locus. The Jordan part $\{\vec Q\neq0\}$ is the smooth part of $\mathcal S$. This is the geometric origin of the split in the next section.
 
 ## The Two Regimes
 
@@ -403,61 +405,321 @@ $$
 
 reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec\Pi_{\mathrm{nil}}$, $f\tilde Qe=0$, $f\tilde Qf=Q_tf$, and $\tilde Q=Q_te+\vec\Pi_{\mathrm{nil}}+Q_tf$.
 
-## The Hermitian Subspace
+## The Hermitian Subspace and the Anti-Hermitian Subspace
 
-In $\mathbb{B}_{\Psi}$ the element has the form
-
-$$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
-$$
-
-so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec q=0$ and $q_t\neq0$. Hence
+The two subspaces are the eigenspaces of the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ for the eigenvalues $+1$ and $-1$:
 
 $$
-\Sigma_{10}\cap\mathbb{B}_{\Psi}=\mathbb{R}^{\times}e_t.
+\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{*}=\tilde Q\},\qquad
+\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}.
 $$
 
-A parametrisation is
+Each has real dimension four. On $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^3$, so
 
 $$
-\tilde Q=q_t e_t,\qquad q_t\in\mathbb{R}^{\times}.
+B^2=-|\vec q'|^2,\qquad N=q_t^2-|\vec q'|^2;
 $$
 
-The unipotent shape is $u=e_t$, the coefficient is $Q_t=q_t$, the spectrum is the repeated real eigenvalue $\{q_t\}$, and $N=q_t^2>0$.
-
-Multiplication by $i$ gives $q_t e_t\mapsto i q_t e_t$. Since
+on $\mathbb{B}_{\Phi}$ it is $\tilde Q=iq'_te_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q\in\mathbb{R}^3$, so
 
 $$
-N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+B^2=|\vec q|^2,\qquad N=|\vec q|^2-q'_t{}^2.
 $$
 
-the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{10}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four strata. The inverse move is multiplication by $-i$, since $i^2=-1$.
+In both spaces $B^2$ is, up to sign, a sum of three real squares, so $B^2=0$ forces the vector part to vanish. Multiplication by $i$ exchanges the two subspaces and negates both invariants, $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$, so it preserves every stratum and carries $\Sigma_{10}\cap\mathbb{B}_{\Psi}$ onto $\Sigma_{10}\cap\mathbb{B}_{\Phi}$.
 
-## The Anti-Hermitian Subspace
+### The Hermitian Subspace
 
-In $\mathbb{B}_{\Phi}$ the element has the form
-
-$$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
-$$
-
-so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec r=0$ and $r_t\neq0$. Hence
+In $\mathbb{B}_{\Psi}$ the conditions $B^2=0$ and $N\neq0$ read $|\vec q'|^2=0$ and $q_t^2-|\vec q'|^2\neq0$. The first forces $\vec q'=0$, and then the second is $q_t\neq0$. Hence
 
 $$
-\Sigma_{10}\cap\mathbb{B}_{\Phi}=i\mathbb{R}^{\times}e_t.
+\Sigma_{10}\cap\mathbb{B}_{\Psi}=\{q_te_t:\ q_t\in\mathbb{R}^{\times}\}=\mathbb{R}^{\times}e_t.
 $$
 
 A parametrisation is
 
 $$
-\tilde Q=i r_t e_t,\qquad r_t\in\mathbb{R}^{\times}.
+\boxed{\ \tilde Q=q_te_t,\qquad q_t\in\mathbb{R}^{\times}.\ }
 $$
 
-The unipotent shape is $u=e_t$, the coefficient is $Q_t=ir_t$, the spectrum is the repeated eigenvalue $\{ir_t\}$, and $N=-r_t^2<0$. Multiplication by $-i$ returns $i r_t e_t\mapsto r_t e_t$.
+There is one real parameter and the intersection has two connected components, the positive and the negative real scalar half-lines. The invariants are $B^2=0$ and $N=q_t^2>0$; the unipotent shape is $u=e_t$, the coefficient is $Q_t=q_t$, the spectrum is the single real value $\{q_t\}$ and the minimal polynomial is $X-q_t$. The element is scalar and semisimple: it is the real part of the scalar line $\Sigma_{10}^{\mathrm{s}}$ of §*The Two Regimes*.
 
-The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+### The Anti-Hermitian Subspace
 
-The non-scalar Jordan part of the stratum has $\vec Q\neq0$ and $B^2=0$; it needs at least one real and one imaginary vector component and is therefore not in either pure stratum. The two pure intersections are the real and imaginary punctured scalar axes; the remaining points of the scalar line $\mathbb{C}^{\times}e_t$, with both a real and an imaginary scalar part, are mixed.
+In $\mathbb{B}_{\Phi}$ the conditions $B^2=0$ and $N\neq0$ read $|\vec q|^2=0$ and $|\vec q|^2-q'_t{}^2\neq0$. They force $\vec q=0$ and then $q'_t\neq0$. Hence
+
+$$
+\Sigma_{10}\cap\mathbb{B}_{\Phi}=\{iq'_te_t:\ q'_t\in\mathbb{R}^{\times}\}=i\mathbb{R}^{\times}e_t.
+$$
+
+A parametrisation is
+
+$$
+\boxed{\ \tilde Q=iq'_te_t,\qquad q'_t\in\mathbb{R}^{\times}.\ }
+$$
+
+Again there is one real parameter and two components. The invariants are $B^2=0$ and $N=-q'_t{}^2<0$; the spectrum is the single purely imaginary value $\{iq'_t\}$ and the minimal polynomial is $X-iq'_t$. Multiplication by $i$ sends $q_te_t$ to $iq_te_t$ and $iq'_te_t$ to $-q'_te_t$.
+
+## The Centre Subspace and the Vector Subspace
+
+The two subspaces are the eigenspaces of the quaternion conjugation ${}^{\natural}$ for $+1$ and $-1$:
+
+$$
+\mathbb{B}_{C}=\{\tilde Q:\tilde Q^{\natural}=\tilde Q\}=\mathbb{C}e_t,\qquad
+\mathbb{B}_{V}=\{\tilde Q:\tilde Q^{\natural}=-\tilde Q\}=\{\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\}.
+$$
+
+On the centre $B^2=0$ and $N=Q_t^2$; on the vector subspace $Q_t=0$ and $N=B^2$.
+
+### The Centre Subspace
+
+On $\mathbb{B}_{C}$ the element is $\tilde Q=Q_te_t$ with $Q_t\in\mathbb{C}$. The vector square vanishes identically and the norm is $N=Q_t^2$, so the condition $N\neq0$ is $Q_t\neq0$. Hence
+
+$$
+\Sigma_{10}\cap\mathbb{B}_{C}=\{Q_te_t:\ Q_t\in\mathbb{C}^{\times}\}=\mathbb{C}^{\times}e_t.
+$$
+
+A parametrisation is
+
+$$
+\boxed{\ \tilde Q=Q_te_t,\qquad Q_t=re^{i\theta},\quad r>0,\quad \theta\in[0,2\pi).\ }
+$$
+
+The intersection has two real parameters and is the whole scalar line $\Sigma_{10}^{\mathrm{s}}$ of §*The Two Regimes*: it is the punctured vertex of the non-radial cone $\mathcal S$, and it is the singular locus of $\mathcal S$ with its apex removed. Its two real halves are $\Sigma_{10}\cap\mathbb{B}_{\Psi}$ and $\Sigma_{10}\cap\mathbb{B}_{\Phi}$; a point with $Q_t\in\mathbb{C}\setminus(\mathbb{R}\cup i\mathbb{R})$ is mixed. The spectrum is the single value $\{Q_t\}$, repeated, and the minimal polynomial is $X-Q_t$; the unipotent shape is $u=e_t$ and the scale is $Q_t$ itself.
+
+### The Vector Subspace
+
+On $\mathbb{B}_{V}$ the element is $\tilde Q=\vec Q$ with $\vec Q\in\mathbb{C}^3$, $Q_t=0$. Then $N=B^2$, so the two conditions $N\neq0$ and $B^2=0$ are contradictory. Hence
+
+$$
+\Sigma_{10}\cap\mathbb{B}_{V}=\varnothing.
+$$
+
+On the vector subspace the two predicates coincide, $N=B^2$, so $\mathbb{B}_{V}$ is the disjoint union of $\{\vec Q\neq0,\ B^2\neq0\}\subset\Sigma_{11}$ and the nilpotent cone $\{\vec Q:\vec Q\cdot\vec Q=0\}\subset\Sigma_{00}$. Neither mixed stratum meets it.
+
+## The Quaternion Subspace and the Anti-Quaternion Subspace
+
+The two subspaces are the fixed and anti-fixed spaces of the coefficient conjugation $\bar{\cdot}$:
+
+$$
+\mathbb{B}_{H}=\{\tilde Q:\bar{\tilde Q}=\tilde Q\},\qquad
+\mathbb{B}_{iH}=\{\tilde Q:\bar{\tilde Q}=-\tilde Q\}=i\mathbb{B}_{H}.
+$$
+
+On $\mathbb{B}_{H}$ the coordinates $q_t,q_x,q_y,q_z$ are real, so $B^2=|\vec q|^2$ and $N=q_t^2+|\vec q|^2$; on $\mathbb{B}_{iH}$ the element is $i(r_te_t+\vec r)$ with real coordinates, so $B^2=-|\vec r|^2$ and $N=-(r_t^2+|\vec r|^2)$.
+
+### The Quaternion Subspace
+
+In $\mathbb{B}_{H}$ the condition $B^2=0$ is $|\vec q|^2=0$, so $\vec q=0$; then $N=q_t^2\neq0$ is $q_t\neq0$. Hence
+
+$$
+\Sigma_{10}\cap\mathbb{B}_{H}=\{q_te_t:\ q_t\in\mathbb{R}^{\times}\}=\mathbb{R}^{\times}e_t=\Sigma_{10}\cap\mathbb{B}_{\Psi}.
+$$
+
+A parametrisation is $\tilde Q=q_te_t$ with $q_t\in\mathbb{R}^{\times}$, one real parameter. The element is scalar, with the repeated real eigenvalue $q_t$, the spectrum $\{q_t\}$ and the minimal polynomial $X-q_t$.
+
+### The Anti-Quaternion Subspace
+
+In $\mathbb{B}_{iH}$ the condition $B^2=0$ is $|\vec r|^2=0$, so $\vec r=0$; then $N=-r_t^2\neq0$ is $r_t\neq0$. Hence
+
+$$
+\Sigma_{10}\cap\mathbb{B}_{iH}=\{ir_te_t:\ r_t\in\mathbb{R}^{\times}\}=i\mathbb{R}^{\times}e_t=\Sigma_{10}\cap\mathbb{B}_{\Phi}.
+$$
+
+A parametrisation is $\tilde Q=ir_te_t$ with $r_t\in\mathbb{R}^{\times}$, one real parameter. The eigenvalue is $ir_t$.
+
+**The Jordan part is invisible on the six subspaces.** On each of the six subspaces the condition $B^2=0$ forces $\vec Q=0$: on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ because $B^2$ is a signed sum of squares, on $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ for the same reason, on $\mathbb{B}_{C}$ trivially, and on $\mathbb{B}_{V}$ because there $N=B^2$ and $N\neq0$ fails. Hence every point of $\Sigma_{10}$ lying in one of the six subspaces is scalar; the Jordan part $\Sigma_{10}^{\mathrm{J}}$ lies outside all six.
+
+## The Three Matrix Representations
+
+The three matrix models are the axis-free left regular matrix $L_{\mathrm{axf}}(\tilde Q)$ in the coefficient basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the compressed $2\times2$ Pauli image $A=\mathsf M_2(\tilde Q)$, and the repeated $4\times4$ Pauli left matrix $L(\tilde Q)=\mathrm I_2\otimes A$. The right matrices $R_{\mathrm{axf}}(\tilde Q)$ and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ have the same trace, determinant, characteristic polynomial, rank and spectrum as their left counterparts. In every model the invariants of the element are the coefficients of the characteristic polynomial: $\operatorname{tr}L_{\mathrm{axf}}=4Q_t$, $\det L_{\mathrm{axf}}=N^2$, $\operatorname{tr}A=2Q_t$, $\det A=N$, and
+
+$$
+\chi_{L_{\mathrm{axf}}}(X)=\chi_{L(\tilde Q)}(X)=\bigl(X^2-2Q_tX+N\bigr)^2,\qquad \chi_A(X)=X^2-2Q_tX+N.
+$$
+
+### The $M_4(\mathbb{C})$ Axis-Free Representation
+
+In the coefficient basis the left regular matrix is
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+Q_t&-Q_x&-Q_y&-Q_z\\
+Q_x&Q_t&-Q_z&Q_y\\
+Q_y&Q_z&Q_t&-Q_x\\
+Q_z&-Q_y&Q_x&Q_t
+\end{pmatrix}.
+$$
+
+For $\tilde Q\in\Sigma_{10}$ one has $N=Q_t^2\neq0$ and $B^2=0$. Writing $\vec Q=(n_x,n_y,n_z)$, the vector coefficients obey $n_x^2+n_y^2+n_z^2=0$ and
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I_4+L_{\mathrm{axf}}(\vec Q),\qquad L_{\mathrm{axf}}(\vec Q)^2=0.
+$$
+
+The characteristic polynomial is $(X-Q_t)^4$, the trace is $4Q_t$, the determinant is $Q_t^4\neq0$, and the matrix has rank four. On the scalar line $\vec Q=0$ it is $Q_t\mathrm I_4$, with minimal polynomial $X-Q_t$; on the Jordan part $\vec Q\neq0$ its minimal polynomial is $(X-Q_t)^2$, and the matrix is conjugate to the direct sum of two Jordan blocks of size two at $Q_t$.
+
+### The $M_2(\mathbb{C})$ Pauli Representation
+
+The compressed Pauli image is
+
+$$
+A=\mathsf M_2(\tilde Q)=
+\begin{pmatrix}
+Q_t-iQ_z&-iQ_x-Q_y\\
+-iQ_x+Q_y&Q_t+iQ_z
+\end{pmatrix},
+\qquad \det A=N,\quad \operatorname{tr}A=2Q_t.
+$$
+
+For $\tilde Q\in\Sigma_{10}$,
+
+$$
+A=Q_t\mathrm I_2+A_n,\qquad
+A_n=\begin{pmatrix}
+-in_z&-in_x-n_y\\
+-in_x+n_y&in_z
+\end{pmatrix},
+\qquad A_n^2=0,
+$$
+
+since $A_n$ is trace-free and has determinant $B^2=n_x^2+n_y^2+n_z^2=0$. The characteristic polynomial is $(X-Q_t)^2$, the determinant is $Q_t^2\neq0$, and the rank is two. On the scalar line $A=Q_t\mathrm I_2$; on the Jordan part $A$ is conjugate to the single Jordan block $\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}$. For the standard scaled unipotent $\tilde Q=Q_te_t+r(\vec e_x+i\vec e_y)$,
+
+$$
+A=\begin{pmatrix}Q_t&-2ir\\0&Q_t\end{pmatrix}.
+$$
+
+### The $M_4(\mathbb{C})$ Pauli Representation
+
+The repeated $4\times4$ Pauli left matrix is
+
+$$
+L(\tilde Q)=\mathrm I_2\otimes A=
+\begin{pmatrix}
+a&b&0&0\\
+c&d&0&0\\
+0&0&a&b\\
+0&0&c&d
+\end{pmatrix},
+\qquad
+a=Q_t-iQ_z,\quad b=-iQ_x-Q_y,\quad c=-iQ_x+Q_y,\quad d=Q_t+iQ_z.
+$$
+
+For $\tilde Q\in\Sigma_{10}$ one has $A=Q_t\mathrm I_2+A_n$ with $A_n^2=0$, hence
+
+$$
+L(\tilde Q)=Q_t\mathrm I_4+\mathrm I_2\otimes A_n,\qquad (\mathrm I_2\otimes A_n)^2=0.
+$$
+
+The characteristic polynomial is $(X-Q_t)^4$, the determinant is $Q_t^4\neq0$, and the rank is four. The right matrix $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ has the same properties, with the square-zero shift $A_n^{\mathsf T}\otimes\mathrm I_2$.
+
+### The Matrix Forms in the Subspaces
+
+Substituting the coordinates of the six subspaces into the displays above, with $\vec q'=(q'_x,q'_y,q'_z)$ and $\vec q=(q_x,q_y,q_z)$ real, gives the following forms. In every row $L(\tilde Q)=\mathrm I_2\otimes A$ and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$.
+
+**Hermitian.** With $Q_t=q_t\in\mathbb{R}$ and $Q_k=iq'_k$,
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+q_t&-iq'_x&-iq'_y&-iq'_z\\
+iq'_x&q_t&-iq'_z&iq'_y\\
+iq'_y&iq'_z&q_t&-iq'_x\\
+iq'_z&-iq'_y&iq'_x&q_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+q_t+q'_z&q'_x-iq'_y\\
+q'_x+iq'_y&q_t-q'_z
+\end{pmatrix}.
+$$
+
+On $\Sigma_{10}$ one has $\vec q'=0$ and $q_t\neq0$: both matrices reduce to $q_t\mathrm I_4$ and $q_t\mathrm I_2$.
+
+**Anti-Hermitian.** With $Q_t=iq'_t$ and $Q_k=q_k$,
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+iq'_t&-q_x&-q_y&-q_z\\
+q_x&iq'_t&-q_z&q_y\\
+q_y&q_z&iq'_t&-q_x\\
+q_z&-q_y&q_x&iq'_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+iq'_t-iq_z&-iq_x-q_y\\
+-iq_x+q_y&iq'_t+iq_z
+\end{pmatrix}.
+$$
+
+On $\Sigma_{10}$ one has $\vec q=0$ and $q'_t\neq0$: both matrices reduce to $iq'_t\mathrm I_4$ and $iq'_t\mathrm I_2$.
+
+**Centre.** With $Q_t\in\mathbb{C}$ and $\vec Q=0$,
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I_4,\qquad A=Q_t\mathrm I_2.
+$$
+
+On $\Sigma_{10}$ one has $Q_t\neq0$; these are the scalar matrices of the scalar line $\Sigma_{10}^{\mathrm{s}}$.
+
+**Vector.** With $Q_t=0$ and $\vec Q\in\mathbb{C}^3$,
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+0&-Q_x&-Q_y&-Q_z\\
+Q_x&0&-Q_z&Q_y\\
+Q_y&Q_z&0&-Q_x\\
+Q_z&-Q_y&Q_x&0
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+-iQ_z&-iQ_x-Q_y\\
+-iQ_x+Q_y&iQ_z
+\end{pmatrix}.
+$$
+
+The vector subspace contains no point of $\Sigma_{10}$.
+
+**Quaternion.** With $q_t,q_k\in\mathbb{R}$,
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+q_t&-q_x&-q_y&-q_z\\
+q_x&q_t&-q_z&q_y\\
+q_y&q_z&q_t&-q_x\\
+q_z&-q_y&q_x&q_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+q_t-iq_z&-iq_x-q_y\\
+-iq_x+q_y&q_t+iq_z
+\end{pmatrix}.
+$$
+
+On $\Sigma_{10}$ one has $\vec q=0$ and $q_t\neq0$: both matrices reduce to $q_t\mathrm I_4$ and $q_t\mathrm I_2$.
+
+**Anti-quaternion.** With $Q_t=ir_t$ and $Q_k=ir_k$,
+
+$$
+L_{\mathrm{axf}}(\tilde Q)=
+i\begin{pmatrix}
+r_t&-r_x&-r_y&-r_z\\
+r_x&r_t&-r_z&r_y\\
+r_y&r_z&r_t&-r_x\\
+r_z&-r_y&r_x&r_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+ir_t+r_z&r_x-ir_y\\
+r_x+ir_y&ir_t-r_z
+\end{pmatrix}.
+$$
+
+On $\Sigma_{10}$ one has $\vec r=0$ and $r_t\neq0$: both matrices reduce to $ir_t\mathrm I_4$ and $ir_t\mathrm I_2$.
 
 ## Summary
 
@@ -471,7 +733,8 @@ The non-scalar Jordan part of the stratum has $\vec Q\neq0$ and $B^2=0$; it need
 | parametrisation | $\tilde Q=Q_te_t+n$, $Q_t\in\mathbb{C}^\times$, $n^2=0$; $\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}$; angular form $\tilde Q=Q_te_t+r(\vec u+i\vec u_\perp)$ |
 | coefficient | $\digamma_{\mathrm{scl}}=Q_t$, unique, the scalar part |
 | Peirce coordinates | $B^2=\alpha^2+\beta^2+\gamma^2$; the stratum is $\alpha^2+\beta^2+\gamma^2=0$ with $Q_t\neq0$ |
-| real slices | $\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Psi}$, $i\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Phi}$: the punctured time axis, the rest frame |
+| subspaces | $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{H}$: $\mathbb{R}^{\times}e_t$; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{iH}$: $i\mathbb{R}^{\times}e_t$; $\mathbb{B}_{C}$: $\mathbb{C}^{\times}e_t$; $\mathbb{B}_{V}$: empty; the Jordan part avoids all six |
+| matrix models | all matrices are scalar plus a square-zero shift; $A$ has characteristic polynomial $(X-Q_t)^2$, determinant $Q_t^2$, rank $2$; $L_{\mathrm{axf}}$ and $L$ have $(X-Q_t)^4$, determinant $Q_t^4$, rank $4$ |
 | geometry | Zariski-open in $\mathcal S$; complex cone of complex dimension $3$ and real dimension $6$; connected; contains the punctured scalar line, the singular locus of $\mathcal S$ |
 | regimes | $\Sigma_{10}^{\mathrm{s}}$: scalar, semisimple, non-unique spectral idempotents, dimension $1$, closed; $\Sigma_{10}^{\mathrm{J}}$: Jordan, defective, dual-number centraliser, dimension $3$, open dense |
 | Peirce decomposition | the spectral pair fails on the Jordan part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Non-Radial Biquaternion*); one-term and non-unique on the scalar line |
@@ -509,9 +772,13 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 | $u=e_t+\vec\Pi_{\mathrm{nil}}$ | a unipotent element, $(u-e_t)^2=0$ |
 | $Q_t$ | the scalar part, non-zero on the stratum |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both invertible on the stratum |
+| $L_{\mathrm{axf}}(\tilde Q)$ | the left regular matrix in the coefficient basis |
+| $A=\mathsf M_2(\tilde Q)$ | the compressed $2\times2$ Pauli image |
+| $L(\tilde Q)=\mathrm I_2\otimes A$ | the repeated $4\times4$ Pauli left matrix |
 
 ## Further Reading
 
+- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the partner mixed stratum $\Sigma_{01}$, the scaled idempotents.
 - [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the null cone, its two strata and the group of invertibles.

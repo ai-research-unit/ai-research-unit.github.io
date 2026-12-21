@@ -517,16 +517,16 @@ The generators on the nilpotent stratum are nilpotent with the single eigenvalue
 In $\mathbb{B}_{\Psi}$ the element has the form
 
 $$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+\tilde Q=q_t e_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3,
 $$
 
-so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The condition $B^2=0$ forces $\vec q=0$, and then $N=0$ forces $q_t=0$. Hence
+so $B^2=-|\vec q'|^2$ and $N=q_t^2-|\vec q'|^2$. The condition $B^2=0$ forces $\vec q'=0$, and then $N=0$ forces $q_t=0$. Hence
 
 $$
 \Sigma_{00}\cap\mathbb{B}_{\Psi}=\{0\}.
 $$
 
-The parametrisation is the single point $q_t=0$, $\vec q=0$: the origin is the only Hermitian nilpotent. Multiplication by $i$ fixes it, $i\cdot0=0$. Since
+The parametrisation is the single point $q_t=0$, $\vec q'=0$: the origin is the only Hermitian nilpotent. Multiplication by $i$ fixes it, $i\cdot0=0$. Since
 
 $$
 N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
@@ -539,16 +539,16 @@ the vanishing and non-vanishing of both invariants is unchanged. Multiplication 
 In $\mathbb{B}_{\Phi}$ the element has the form
 
 $$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+\tilde Q=i q'_t e_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
 $$
 
-so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The condition $B^2=0$ forces $\vec r=0$, and then $N=0$ forces $r_t=0$. Hence
+so $B^2=|\vec q|^2$ and $N=|\vec q|^2-q'_t{}^2$. The condition $B^2=0$ forces $\vec q=0$, and then $N=0$ forces $q'_t=0$. Hence
 
 $$
 \Sigma_{00}\cap\mathbb{B}_{\Phi}=\{0\}.
 $$
 
-The parametrisation is again the single point $r_t=0$, $\vec r=0$: the origin is the only anti-Hermitian nilpotent. Every non-zero nilpotent therefore has both a Hermitian and an anti-Hermitian part; it is mixed. Multiplication by $-i$ also fixes the origin.
+The parametrisation is again the single point $q'_t=0$, $\vec q=0$: the origin is the only anti-Hermitian nilpotent. Every non-zero nilpotent therefore has both a Hermitian and an anti-Hermitian part; it is mixed. Multiplication by $-i$ also fixes the origin.
 
 The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
 

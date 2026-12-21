@@ -34,11 +34,11 @@ $$
 \mathbb{B}_{\Phi}=i\,\mathbb{R}e_t\oplus\mathbb{R}^{3}.
 $$
 
-**Proof.** $\mathbb{B}_{\Psi}$ is the fixed space of the star, which is real on $e_t$ and conjugates the vector coefficients, so a Hermitian element is $h_te_t+i\vec h$ with $h_t$ and $\vec h$ real; that is $\mathbb{R}e_t\oplus i\mathbb{R}^3$. The star negates $i e_t$ and negates the real vector part, so $\mathbb{B}_{\Phi}=\mathrm{span}_{\mathbb{R}}\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$. ∎
+**Proof.** $\mathbb{B}_{\Psi}$ is the fixed space of the star, which is real on $e_t$ and conjugates the vector coefficients, so a Hermitian element is $q_te_t+i\vec q'$ with $q_t$ and $\vec q'$ real; that is $\mathbb{R}e_t\oplus i\mathbb{R}^3$. The star negates $i e_t$ and negates the real vector part, so $\mathbb{B}_{\Phi}=\mathrm{span}_{\mathbb{R}}\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$. ∎
 
 **Corollary 1a (the quaternionic content of each sector).** $\mathbb{B}_{\Psi}\cap\mathbb{H}=\mathbb{R}e_t$ and $\mathbb{B}_{\Phi}\cap\mathbb{H}=\mathbb{R}^{3}$. **The Hermitian sector's quaternionic part is one real dimension — the scalar slot, which is the time slot of a four-vector and the normalisation slot of a state; the material sector's is three, the spatial part.** The two shares add to the four of $\mathbb{H}$.
 
-**Corollary 1b (the Minkowski signature is the split).** For $\tilde Q=ir'_te_t+\vec r$ the natural norm is $\langle\tilde Q\rangle_{\natural}=-{r'_t}^{2}+\lvert\vec r\rvert^{2}$, so the inertia $(1,3)$ of the algebra on the material sector is the statement that one coefficient is imaginary and three are real. **The minus of relativity is Corollary 1a read through the norm**, not an independent convention.
+**Corollary 1b (the Minkowski signature is the split).** For $\tilde Q=iq'_te_t+\vec q$ the natural norm is $\langle\tilde Q\rangle_{\natural}=-{q'_t}^{2}+\lvert\vec q\rvert^{2}$, so the inertia $(1,3)$ of the algebra on the material sector is the statement that one coefficient is imaginary and three are real. **The minus of relativity is Corollary 1a read through the norm**, not an independent convention.
 
 **Corollary 1c (no Hermitian element with a vector part is a quaternion).** A quaternion has four real coefficients; a Hermitian element has a real scalar and a purely imaginary vector. Both hold only when the vector part vanishes. **Hence $\mathbb{B}_{\Psi}\cap\mathbb{H}=\mathbb{R}e_t$: the only Hermitian elements that are genuine quaternions are the real multiples of the unit.** Symmetrically, **the anti-Hermitian elements that are genuine quaternions are exactly the real pure quaternions $\mathbb{R}^{3}$** — the rotation generators and the bivectors.
 

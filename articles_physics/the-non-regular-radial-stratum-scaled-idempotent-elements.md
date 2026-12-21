@@ -627,10 +627,10 @@ The generators act with one vanishing eigenvalue and one non-zero one; the eleme
 In $\mathbb{B}_{\Psi}$ the element has the form
 
 $$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+\tilde Q=q_t e_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3,
 $$
 
-so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $N=0$ and $B^2\neq0$ give $q_t\neq0$ and $\vec q=q_t\vec u$ with $\vec u\in S^2$. Hence
+so $B^2=-|\vec q'|^2$ and $N=q_t^2-|\vec q'|^2$. The conditions $N=0$ and $B^2\neq0$ give $q_t\neq0$ and $\vec q'=q_t\vec u$ with $\vec u\in S^2$. Hence
 
 $$
 \Sigma_{01}\cap\mathbb{B}_{\Psi}
@@ -672,33 +672,33 @@ the vanishing and non-vanishing of both invariants is unchanged. Multiplication 
 In $\mathbb{B}_{\Phi}$ the element has the form
 
 $$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+\tilde Q=i q'_t e_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
 $$
 
-so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $N=0$ and $B^2\neq0$ give $r_t\neq0$ and $\vec r=r_t\vec u$ with $\vec u\in S^2$. Hence
+so $B^2=|\vec q|^2$ and $N=|\vec q|^2-q'_t{}^2$. The conditions $N=0$ and $B^2\neq0$ give $q'_t\neq0$ and $\vec q=q'_t\vec u$ with $\vec u\in S^2$. Hence
 
 $$
 \Sigma_{01}\cap\mathbb{B}_{\Phi}
-=\{r_t(i e_t+\vec u):\ r_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
+=\{q'_t(i e_t+\vec u):\ q'_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
 $$
 
 A parametrisation is
 
 $$
-\tilde Q=r_t(i e_t+\vec u),\qquad r_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.
+\tilde Q=q'_t(i e_t+\vec u),\qquad q'_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.
 $$
 
 The normal form is
 
 $$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2ir_t\in i\mathbb{R}^{\times},\qquad
+\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2iq'_t\in i\mathbb{R}^{\times},\qquad
 \tilde\Pi_{\mathrm{id}}=\frac{1}{2}(e_t-i\vec u),\qquad
 \tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},
 $$
 
-with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2ir_t,0\}$ and $B^2=r_t^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.
+with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2iq'_t,0\}$ and $B^2=q'_t{}^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.
 
-If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian, then $i\tilde Q=(ic)\tilde\Pi_{\mathrm{id}}$: multiplication by $i$ keeps the Hermitian projector and moves the coefficient from $\mathbb{R}^{\times}$ to $i\mathbb{R}^{\times}$ (in the displayed parametrisations the axis changes sign). Equivalently, from the Hermitian parametrisation, $i q_t(e_t+i\vec u)=q_t(i e_t-\vec u)$; from the anti-Hermitian parametrisation, $i r_t(i e_t+\vec u)=-r_t(e_t-i\vec u)$. The identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian, then $i\tilde Q=(ic)\tilde\Pi_{\mathrm{id}}$: multiplication by $i$ keeps the Hermitian projector and moves the coefficient from $\mathbb{R}^{\times}$ to $i\mathbb{R}^{\times}$ (in the displayed parametrisations the axis changes sign). Equivalently, from the Hermitian parametrisation, $i q_t(e_t+i\vec u)=q_t(i e_t-\vec u)$; from the anti-Hermitian parametrisation, $i q'_t(i e_t+\vec u)=-q'_t(e_t-i\vec u)$. The identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
 ## The Material Slice
 

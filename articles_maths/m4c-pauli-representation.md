@@ -326,8 +326,8 @@ with $\tilde Q^{*}=\bar Q_te_t-\overline{\vec Q}$ the Hermitian conjugation of *
 
 **Why the adjoint is the conjugate transpose.** The adjoint identities hold for the Hermitian form $\langle X,Y\rangle_*=\operatorname{Sc}(XY^{*})$ because the four basis vectors are orthogonal and have the same norm,
 $$
-\langleF_1,F_1\rangle_*=\langleF_2,F_2\rangle_*
-=\langleF_3,F_3\rangle_*=\langleF_4,F_4\rangle_*=\tfrac12,
+\langle F_1,F_1\rangle_*=\langle F_2,F_2\rangle_*
+=\langle F_3,F_3\rangle_*=\langle F_4,F_4\rangle_*=\tfrac12,
 $$
 and all the cross products vanish. A frame orthogonal with equal norms gives the same adjoint as an orthonormal one, up to the common factor, so the adjoint in the basis is the conjugate transpose.
 

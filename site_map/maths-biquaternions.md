@@ -94,14 +94,14 @@
 
 <a href="../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors</a>
 
-#### Potency in the Biquaternion Algebra
-<a href="../articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html">Nilpotent Elements in the Biquaternion Algebra</a>
+#### The Four Strata of Regularity and Radiality
+<a href="../articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
 
-<a href="../articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html">Scaled Idempotent Elements in the Biquaternion Algebra</a>
+<a href="../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
 
-<a href="../articles_maths/scaled-unipotent-elements-in-the-biquaternion-algebra.html">Scaled Unipotent Elements in the Biquaternion Algebra</a>
+<a href="../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
 
-<a href="../articles_maths/apotent-elements-in-the-biquaternion-algebra.html">Apotent Elements in the Biquaternion Algebra</a>
+<a href="../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
 
 #### Squares and Square roots in the Biquaternion algebra
 

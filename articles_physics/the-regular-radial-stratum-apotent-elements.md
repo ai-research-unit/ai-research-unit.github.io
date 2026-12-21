@@ -626,7 +626,7 @@ $\Sigma_{11}$ is disjoint from both cones: $N\neq0$ and $B^2\neq0$. It is the co
 
 ## Real Slices
 
-On the material slice $\Sigma_{11}$ is a timelike or spacelike momentum with $\vec p\neq0$; on the informational slice it is the Hermitian element with $\vec q\neq0$ and $q_t^2\neq|\vec q|^2$. The two slices meet the same four strata with the same decoding.
+On the material slice $\Sigma_{11}$ is a timelike or spacelike momentum with $\vec p\neq0$; on the informational slice it is the Hermitian element with $\vec q'\neq0$ and $q_t^2\neq|\vec q'|^2$. The two slices meet the same four strata with the same decoding.
 
 ## Comparison with the Other three strata
 
@@ -645,20 +645,20 @@ The two-sided operator $L_{\tilde Q}R_{\tilde Q}$ and its one-sided companions a
 In $\mathbb{B}_{\Psi}$ the element has the form
 
 $$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+\tilde Q=q_t e_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3,
 $$
 
-so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The two apotency conditions read
+so $B^2=-|\vec q'|^2$ and $N=q_t^2-|\vec q'|^2$. The two apotency conditions read
 
 $$
-|\vec q|\neq0,\qquad q_t^2\neq|\vec q|^2,
+|\vec q'|\neq0,\qquad q_t^2\neq|\vec q'|^2,
 $$
 
 and therefore
 
 $$
 \Sigma_{11}\cap\mathbb{B}_{\Psi}
-=\{\tilde Q=q_t e_t+i\vec q:\ \vec q\neq0,\ q_t^2\neq|\vec q|^2\}.
+=\{\tilde Q=q_t e_t+i\vec q':\ \vec q'\neq0,\ q_t^2\neq|\vec q'|^2\}.
 $$
 
 A parametrisation is
@@ -675,7 +675,7 @@ $$
 i\tilde Q=i q_t e_t-q\vec u\in\mathbb{B}_{\Phi},
 $$
 
-an element of the anti-Hermitian half with parameters $r_t=q_t$, $r=q$ and axis $-\vec u$. Since
+an element of the anti-Hermitian half with parameters $q'_t=q_t$, $r=q$ and axis $-\vec u$. Since
 
 $$
 N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
@@ -688,37 +688,37 @@ the vanishing and non-vanishing of both invariants is unchanged. Multiplication 
 In $\mathbb{B}_{\Phi}$ the element has the form
 
 $$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+\tilde Q=i q'_t e_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
 $$
 
-so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions read
+so $B^2=|\vec q|^2$ and $N=|\vec q|^2-q'_t{}^2$. The conditions read
 
 $$
-|\vec r|\neq0,\qquad r_t^2\neq|\vec r|^2,
+|\vec q|\neq0,\qquad q'_t{}^2\neq|\vec q|^2,
 $$
 
 and therefore
 
 $$
 \Sigma_{11}\cap\mathbb{B}_{\Phi}
-=\{\tilde Q=i r_t e_t+\vec r:\ \vec r\neq0,\ r_t^2\neq|\vec r|^2\}.
+=\{\tilde Q=i q'_t e_t+\vec q:\ \vec q\neq0,\ q'_t{}^2\neq|\vec q|^2\}.
 $$
 
 A parametrisation is
 
 $$
-\tilde Q=i r_t e_t+r\vec u,\qquad r_t\in\mathbb{R},\quad r>0,\quad \vec u\in S^2,\quad r_t\neq\pm r.
+\tilde Q=i q'_t e_t+r\vec u,\qquad q'_t\in\mathbb{R},\quad r>0,\quad \vec u\in S^2,\quad q'_t\neq\pm r.
 $$
 
-The characteristic polynomial is $X^2-2ir_tX+(r^2-r_t^2)$, with roots $i(r_t\pm r)$. The two eigenvalues are purely imaginary, distinct and non-zero.
+The characteristic polynomial is $X^2-2iq'_tX+(r^2-q'_t{}^2)$, with roots $i(q'_t\pm r)$. The two eigenvalues are purely imaginary, distinct and non-zero.
 
 Multiplication by $-i$ returns the element to the Hermitian subspace,
 
 $$
--i\tilde Q=r_t e_t+i r(-\vec u),
+-i\tilde Q=q'_t e_t+i r(-\vec u),
 $$
 
-with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by $i$ carries the Hermitian half to this half. The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+with Hermitian parameters $q_t=q'_t$, $q=r$ and axis $-\vec u$. Multiplication by $i$ carries the Hermitian half to this half. The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
 
 ## The Material Slice

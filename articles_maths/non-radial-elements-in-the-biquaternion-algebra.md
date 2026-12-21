@@ -8,7 +8,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the degenerate case $B=0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the parametrisation of the discriminant cone, the split into the scalar line and the defective cone, the six remarkable subspaces, and the matrix readings.
+introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the Non-Radial case $B=0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the parametrisation of the discriminant cone, the split into the scalar line and the defective cone, the six remarkable subspaces, and the matrix readings.
 
 The complementary case is *Radial Elements in the Biquaternion Algebra*. The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
@@ -30,23 +30,26 @@ $$
 
 The condition concerns the vector part only.
 
-**Theorem (the degenerate criterion).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
+**Theorem (the Non-Radial criterion).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
-1. $B=0$;
-2. $B^2=0$;
-3. $\vec Q^2=0$;
-4. the characteristic polynomial is $p_{\tilde Q}(X)=(X-Q_t)^2$;
-5. the characteristic polynomial has discriminant zero;
-6. $Q_t$ is the only eigenvalue of $\tilde Q$ and it has multiplicity two;
-7. the minimal polynomial is $X-Q_t$ when $\vec Q=0$, and $(X-Q_t)^2$ when $\vec Q\neq0$.
+1. $\tilde Q$ is Non-Radial;
+2. $B=0$;
+3. $B^2=0$;
+4. $\vec Q^2=0$;
+5. the characteristic polynomial is $p_{\tilde Q}(X)=(X-Q_t)^2$;
+6. the characteristic polynomial has discriminant zero;
+7. $Q_t$ is the only eigenvalue of $\tilde Q$ and it has multiplicity two;
+8. the minimal polynomial is $X-Q_t$ when $\vec Q=0$, and $(X-Q_t)^2$ when $\vec Q\neq0$.
 
-*Proof.* $(1)\iff(2)\iff(3)$: $B^2=0$ is $Q_x^2+Q_y^2+Q_z^2=0$, which is $\vec Q^2=0$ by the vector form $\vec Q^2=-B^2e_t$.
+*Proof.* $(1)\iff(2)$: this is the definition of Non-Radial.
 
-$(2)\iff(4)\iff(5)$: substituting $B=0$ in $p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2$ gives $(X-Q_t)^2$; its discriminant is $-4B^2=0$. A quadratic over $\mathbb{C}$ has a double root exactly when its discriminant vanishes.
+$(2)\iff(3)\iff(4)$: $B^2=0$ is $Q_x^2+Q_y^2+Q_z^2=0$, which is $\vec Q^2=0$ by the vector form $\vec Q^2=-B^2e_t$.
 
-$(4)\iff(6)$: the roots of $(X-Q_t)^2$ are $Q_t$, counted twice.
+$(3)\iff(5)\iff(6)$: substituting $B=0$ in $p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2$ gives $(X-Q_t)^2$; its discriminant is $-4B^2=0$. A quadratic over $\mathbb{C}$ has a double root exactly when its discriminant vanishes.
 
-$(4)\iff(7)$: if $\vec Q=0$, then $\tilde Q=Q_te_t$, whose minimal polynomial is $X-Q_t$. If $\vec Q\neq0$, then $\tilde Q-Q_te_t=\vec Q\neq0$ has square $\vec Q^2=-B^2e_t=0$, so $(\tilde Q-Q_te_t)^2=0$ while $\tilde Q-Q_te_t\neq0$; the minimal polynomial is therefore $(X-Q_t)^2$. ∎
+$(5)\iff(7)$: the roots of $(X-Q_t)^2$ are $Q_t$, counted twice.
+
+$(5)\iff(8)$: if $\vec Q=0$, then $\tilde Q=Q_te_t$, whose minimal polynomial is $X-Q_t$. If $\vec Q\neq0$, then $\tilde Q-Q_te_t=\vec Q\neq0$ has square $\vec Q^2=-B^2e_t=0$, so $(\tilde Q-Q_te_t)^2=0$ while $\tilde Q-Q_te_t\neq0$; the minimal polynomial is therefore $(X-Q_t)^2$. ∎
 
 **Corollary (non-diagonalisability).** Let $B=0$. The left multiplication $L_{\tilde Q}$ is diagonalisable exactly when $\vec Q=0$. When $\vec Q\neq0$, its minimal polynomial is $(X-Q_t)^2$, so $L_{\tilde Q}$ is defective.
 
@@ -131,7 +134,7 @@ with non-zero orthogonal projectors $E_+,E_-$ summing to $e_t$.
 
 ## The Six Remarkable Subspaces
 
-The degenerate condition $B=0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On each of the four real forms the zero set reduces to the scalar line; on the centre it is the whole space; on the vector subspace it is the isotropic cone.
+The Non-Radial condition $B=0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On each of the four real forms the zero set reduces to the scalar line; on the centre it is the whole space; on the vector subspace it is the isotropic cone.
 
 ### The Hermitian Subspace
 
@@ -148,7 +151,7 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Psi})
 \iff \tilde Q\in\mathbb{R}e_t .
 $$
 
-The degenerate elements of the Hermitian subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $q_t$. The defective cone meets $\mathbb{B}_{\Psi}$ in no point: every non-radial Hermitian element has vanishing vector part.
+The Non-Radial elements of the Hermitian subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $q_t$. The defective cone meets $\mathbb{B}_{\Psi}$ in no point: every Non-Radial Hermitian element has vanishing vector part.
 
 ### The Anti-Hermitian Subspace
 
@@ -165,7 +168,7 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Phi})
 \iff \tilde Q\in i\mathbb{R}e_t .
 $$
 
-The degenerate elements of the anti-Hermitian subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $iq'_t$. Again the defective cone meets this subspace in no point: every non-radial anti-Hermitian element is scalar.
+The Non-Radial elements of the anti-Hermitian subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $iq'_t$. Again the defective cone meets this subspace in no point: every Non-Radial anti-Hermitian element is scalar.
 
 ### The Centre Subspace
 
@@ -175,7 +178,7 @@ $$
 \mathbb{B}_C=\mathbb{C}e_t=\{\tilde Q=Q_te_t:Q_t\in\mathbb{C}\}.
 $$
 
-Its vector part vanishes identically, so $B^2=0$ and $B=0$ for every element of the centre. The whole centre is therefore Non-Radial; it is the union of all complex scalar lines, and its degenerate elements are semisimple with characteristic and minimal polynomial $X-Q_t$ and single eigenvalue $Q_t$. On the centre the left multiplication is $L_{\tilde Q}=Q_t\,\mathrm{id}$, so the defective cone does not meet it either: every element is diagonalisable. The real scalar line $\mathbb{R}e_t$ and the imaginary scalar line $i\mathbb{R}e_t$ are its intersections with the two real forms of Hermitian conjugation, and also with the quaternion and anti-quaternion subspaces respectively.
+Its vector part vanishes identically, so $B^2=0$ and $B=0$ for every element of the centre. The whole centre is therefore Non-Radial; it is the union of all complex scalar lines, and its Non-Radial elements are semisimple with characteristic and minimal polynomial $X-Q_t$ and single eigenvalue $Q_t$. On the centre the left multiplication is $L_{\tilde Q}=Q_t\,\mathrm{id}$, so the defective cone does not meet it either: every element is diagonalisable. The real scalar line $\mathbb{R}e_t$ and the imaginary scalar line $i\mathbb{R}e_t$ are its intersections with the two real forms of Hermitian conjugation, and also with the quaternion and anti-quaternion subspaces respectively.
 
 ### The Vector Subspace
 
@@ -191,7 +194,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2=\mathcal{B}(\iota(\vec Q),\iota(\vec Q)),
 $$
 
-so $B=0$ exactly when $\iota(\vec Q)$ lies on the isotropic cone $\mathcal{C}$ of the standard bilinear form on $\mathbb{C}^{3}$. The degenerate set is
+so $B=0$ exactly when $\iota(\vec Q)$ lies on the isotropic cone $\mathcal{C}$ of the standard bilinear form on $\mathbb{C}^{3}$. The Non-Radial set is
 
 $$
 \mathbb{B}_V\cap\mathcal{S}=\iota^{-1}(\mathcal{C})
@@ -205,7 +208,7 @@ $$
 \qquad a,s,t\in\mathbb{C},
 $$
 
-with the origin at $a=0$ or $s=t=0$. The scalar part of every vector subspace element is zero, so there are two kinds of degenerate elements:
+with the origin at $a=0$ or $s=t=0$. The scalar part of every vector subspace element is zero, so there are two kinds of Non-Radial elements:
 
 - the origin $\vec Q=0$, which is scalar and semisimple with minimal polynomial $X$;
 - every nonzero isotropic vector $\vec Q$, for which $B=0$, $Q_t=0$ and $\vec Q^2=0$ with $\vec Q\neq0$. Its characteristic polynomial is $X^2$, its minimal polynomial is $X^2$, its only eigenvalue is $0$, and left multiplication is defective (not diagonalisable).
@@ -234,7 +237,7 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_H)
 \iff \tilde Q\in\mathbb{R}e_t .
 $$
 
-The degenerate elements of the quaternion subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $q_t$. The isotropic cone has no nonzero point in the real three-plane, so the defective cone lies entirely outside $\mathbb{B}_H$.
+The Non-Radial elements of the quaternion subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $q_t$. The isotropic cone has no nonzero point in the real three-plane, so the defective cone lies entirely outside $\mathbb{B}_H$.
 
 ### The Anti-Quaternion Subspace
 
@@ -259,9 +262,9 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{iH})
 \iff \tilde Q\in i\mathbb{R}e_t .
 $$
 
-The degenerate elements of the anti-quaternion subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $iq_t'$. The defective cone lies entirely outside $\mathbb{B}_{iH}$ as well.
+The Non-Radial elements of the anti-quaternion subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $iq_t'$. The defective cone lies entirely outside $\mathbb{B}_{iH}$ as well.
 
-Thus the defective cone meets none of the four real forms or the centre: every degenerate element of a real form or of the centre is scalar, and the defective part of the discriminant cone lies over the nonzero isotropic vectors of the vector subspace.
+Thus the defective cone meets none of the four real forms or the centre: every Non-Radial element of a real form or of the centre is scalar, and the defective part of the discriminant cone lies over the nonzero isotropic vectors of the vector subspace.
 
 ## Matrix Readings
 
@@ -281,7 +284,7 @@ $$
 \mathcal{S}=\mathbb{C}e_t\oplus\{V\in\mathbb{B}_V:V^2=0\}.
 $$
 
-On the scalar line $\vec Q=0$, the minimal polynomial is $X-Q_t$ and the element is semisimple. On the defective cone $\vec Q\neq0$, the element is $Q_t e_t+V$ with $V^2=0$, its minimal polynomial is $(X-Q_t)^2$, and left multiplication is not diagonalisable; in the Pauli models it has one $2\times2$ Jordan block in the $M_2$ representation and Jordan type $(2,2)$ in the $4\times4$ regular representations. The degenerate elements of the Hermitian and quaternion subspaces are the real scalars; those of the anti-Hermitian and anti-quaternion subspaces are the imaginary scalars; the whole centre is degenerate. The defective cone lies over the nonzero isotropic vectors of the vector subspace and meets none of the four real forms or the centre.
+On the scalar line $\vec Q=0$, the minimal polynomial is $X-Q_t$ and the element is semisimple. On the defective cone $\vec Q\neq0$, the element is $Q_t e_t+V$ with $V^2=0$, its minimal polynomial is $(X-Q_t)^2$, and left multiplication is not diagonalisable; in the Pauli models it has one $2\times2$ Jordan block in the $M_2$ representation and Jordan type $(2,2)$ in the $4\times4$ regular representations. The Non-Radial elements of the Hermitian and quaternion subspaces are the real scalars; those of the anti-Hermitian and anti-quaternion subspaces are the imaginary scalars; the whole centre is Non-Radial. The defective cone lies over the nonzero isotropic vectors of the vector subspace and meets none of the four real forms or the centre.
 
 ## Summary of Notation
 
@@ -290,7 +293,7 @@ On the scalar line $\vec Q=0$, the minimal polynomial is $X-Q_t$ and the element
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | the biquaternion algebra |
 | $\tilde Q=Q_te_t+\vec Q$ | an element |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the discriminant square |
-| $B=0$ | the non-radial condition |
+| $B=0$ | the Non-Radial condition |
 | $\mathcal{S}=\{B=0\}$ | the discriminant cone |
 | $V=\vec Q$, $V^2=0$ | the square-zero vector part on the cone |
 | $p_{\tilde Q}(X)=(X-Q_t)^2$ | the characteristic polynomial |

@@ -109,7 +109,7 @@ The centre $\mathbb{C}e_t$ has real dimension $2$ and $B^{2}=0$ at every point, 
 
 **Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t+i q\vec u$ with $q>0$, $|\vec u|=1$ and $q_t\neq\pm q$. Then $N=q_t^2-q^2\neq0$ and $B^2=-q^2\neq0$, the spectrum is the real pair $q_t\pm q$, and the element is normal. Informational reading: a pure state with a real spectrum and both populations non-zero.
 
-**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i r_t e_t+\vec r$ with $|\vec r|^2\neq0$ and $r_t^2\neq|\vec r|^2$. Together the two halves exhaust the stratum, and multiplication by $i$ swaps them while preserving the stratum, since $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$.
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i q'_t e_t+\vec q$ with $|\vec q|^2\neq0$ and $q'_t{}^2\neq|\vec q|^2$. Together the two halves exhaust the stratum, and multiplication by $i$ swaps them while preserving the stratum, since $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$.
 
 **The two slices.** The material slice is the anti-Hermitian half read as four-momentum; the informational slice is the Hermitian half read as a state.
 

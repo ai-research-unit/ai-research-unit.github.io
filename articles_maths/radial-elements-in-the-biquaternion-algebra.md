@@ -8,7 +8,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the regular case $B\neq0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the spectral decomposition, the parametrisation of the regular set, the six remarkable subspaces, and the matrix readings.
+introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the Radial case $B\neq0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the spectral decomposition, the parametrisation of the Radial set, the six remarkable subspaces, and the matrix readings.
 
 The complementary case is *Non-Radial Elements in the Biquaternion Algebra*. The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
@@ -30,29 +30,32 @@ $$
 
 The last form shows that the condition concerns the vector part only.
 
-**Theorem (the regular criterion).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
+**Theorem (the Radial criterion).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
-1. $B\neq0$;
-2. $B^2\neq0$;
-3. the characteristic polynomial $p_{\tilde Q}$ has discriminant $-4B^2\neq0$;
-4. the characteristic polynomial has two distinct roots, $Q_t+iB$ and $Q_t-iB$;
-5. the minimal polynomial of $\tilde Q$ is $p_{\tilde Q}$ and is squarefree;
-6. the left multiplication $L_{\tilde Q}$ is diagonalisable over $\mathbb{C}$;
-7. $\tilde Q$ admits a two-term spectral decomposition with distinct eigenvalues.
+1. $\tilde Q$ is Radial;
+2. $B\neq0$;
+3. $B^2\neq0$;
+4. the characteristic polynomial $p_{\tilde Q}$ has discriminant $-4B^2\neq0$;
+5. the characteristic polynomial has two distinct roots, $Q_t+iB$ and $Q_t-iB$;
+6. the minimal polynomial of $\tilde Q$ is $p_{\tilde Q}$ and is squarefree;
+7. the left multiplication $L_{\tilde Q}$ is diagonalisable over $\mathbb{C}$;
+8. $\tilde Q$ admits a two-term spectral decomposition with distinct eigenvalues.
 
-*Proof.* $(1)\iff(2)$: the complex numbers $B$ and $B^2$ vanish together.
+*Proof.* $(1)\iff(2)$: this is the definition of Radial.
 
-$(2)\iff(3)\iff(4)$: the discriminant of $p_{\tilde Q}$ is $-4B^2$, and a quadratic polynomial over $\mathbb{C}$ has distinct roots exactly when its discriminant is non-zero. Its roots are $Q_t\pm iB$, distinct exactly when $B\neq0$.
+$(2)\iff(3)$: the complex numbers $B$ and $B^2$ vanish together.
 
-$(4)\iff(5)$: $B\neq0$ makes $\vec Q\neq0$, so $\tilde Q$ is not scalar, and therefore its minimal polynomial has degree two. Since it divides the characteristic polynomial, which also has degree two, the two polynomials coincide. It is squarefree because its two roots are distinct.
+$(3)\iff(4)\iff(5)$: the discriminant of $p_{\tilde Q}$ is $-4B^2$, and a quadratic polynomial over $\mathbb{C}$ has distinct roots exactly when its discriminant is non-zero. Its roots are $Q_t\pm iB$, distinct exactly when $B\neq0$.
 
-$(5)\iff(6)$: the left regular representation is faithful, so $\tilde Q$ and $L_{\tilde Q}$ have the same minimal polynomial. A complex matrix is diagonalisable exactly when its minimal polynomial is squarefree.
+$(5)\iff(6)$: $B\neq0$ makes $\vec Q\neq0$, so $\tilde Q$ is not scalar, and therefore its minimal polynomial has degree two. Since it divides the characteristic polynomial, which also has degree two, the two polynomials coincide. It is squarefree because its two roots are distinct.
 
-$(4)\implies(7)$: the construction of the next section gives the two-term decomposition, and the two projection identities give uniqueness.
+$(6)\iff(7)$: the left regular representation is faithful, so $\tilde Q$ and $L_{\tilde Q}$ have the same minimal polynomial. A complex matrix is diagonalisable exactly when its minimal polynomial is squarefree.
 
-$(7)\implies(1)$: a decomposition $\tilde Q=\lambda_+P_++\lambda_-P_-$ with $\lambda_+\neq\lambda_-$ forces the characteristic polynomial to have the two distinct roots $\lambda_+,\lambda_-$, hence discriminant non-zero, hence $B\neq0$. ∎
+$(5)\implies(8)$: the construction of the next section gives the two-term decomposition, and the two projection identities give uniqueness.
 
-**Corollary (the vector part).** An element with $B\neq0$ has $\vec Q\neq0$ and $\vec Q^2\neq0$. Conversely a nonzero vector part with $\vec Q^2\neq0$ gives $B\neq0$. Thus the regular set is the complement in $\mathbb{B}$ of the discriminant cone $\mathcal{S}=\{B=0\}$:
+$(8)\implies(2)$: a decomposition $\tilde Q=\lambda_+P_++\lambda_-P_-$ with $\lambda_+\neq\lambda_-$ forces the characteristic polynomial to have the two distinct roots $\lambda_+,\lambda_-$, hence discriminant non-zero, hence $B\neq0$. ∎
+
+**Corollary (the vector part).** An element with $B\neq0$ has $\vec Q\neq0$ and $\vec Q^2\neq0$. Conversely a nonzero vector part with $\vec Q^2\neq0$ gives $B\neq0$. Thus the Radial set is the complement in $\mathbb{B}$ of the discriminant cone $\mathcal{S}=\{B=0\}$:
 
 $$
 \mathbb{B}\setminus\mathcal{S}=\{\tilde Q\in\mathbb{B}:B\neq0\}.
@@ -127,7 +130,7 @@ equals $P_\pm\mathbb{B}$, and it is a right ideal of complex dimension two. Thus
 
 *Proof.* Since $\tilde Q-\lambda_+=iB(Z-e_t)=-2iBP_-$, the equation $(\tilde Q-\lambda_+)X=0$ is $P_-X=0$, which is $X=P_+X$ by $P_++P_-=e_t$. Hence $X\in P_+\mathbb{B}$. The same computation with the signs exchanged gives the other eigenspace. The right ideal $P_+\mathbb{B}$ has complex dimension two because $P_+$ is a non-trivial projector. ∎
 
-## Parametrisation of the Regular Set
+## Parametrisation of the Radial Set
 
 **Theorem (scalar and direction).** Every Radial element admits a description
 
@@ -157,7 +160,7 @@ The pair $(B,Z)$ is determined up to the simultaneous sign change $(B,Z)\mapsto(
 
 ## The Six Remarkable Subspaces
 
-The regular condition $B\neq0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On the four real forms the condition reduces to non-scalarity; on the centre it is empty; on the vector subspace it is the complement of the isotropic cone.
+The Radial condition $B\neq0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On the four real forms the condition reduces to non-scalarity; on the centre it is empty; on the vector subspace it is the complement of the isotropic cone.
 
 ### The Hermitian Subspace
 
@@ -173,7 +176,7 @@ $$
 \lambda_\pm=q_t\pm\lVert\vec q'\rVert,
 $$
 
-a pair of distinct real numbers. Thus the regular Hermitian elements are the non-scalar Hermitian elements, and their two eigenvalues are real and distinct. The regular set meets $\mathbb{B}_{\Psi}$ in $\mathbb{B}_{\Psi}\setminus\mathbb{R}e_t$.
+a pair of distinct real numbers. Thus the Radial Hermitian elements are the non-scalar Hermitian elements, and their two eigenvalues are real and distinct. The Radial set meets $\mathbb{B}_{\Psi}$ in $\mathbb{B}_{\Psi}\setminus\mathbb{R}e_t$.
 
 For the branch $B=i\lVert\vec q'\rVert$ the spectral projectors are
 
@@ -198,7 +201,7 @@ $$
 \lambda_\pm=i(q'_t\pm\lVert\vec q\rVert),
 $$
 
-a pair of distinct purely imaginary numbers. Thus the regular anti-Hermitian elements are the non-scalar anti-Hermitian elements, and their two eigenvalues are purely imaginary and distinct. The regular set meets $\mathbb{B}_{\Phi}$ in $\mathbb{B}_{\Phi}\setminus i\mathbb{R}e_t$.
+a pair of distinct purely imaginary numbers. Thus the Radial anti-Hermitian elements are the non-scalar anti-Hermitian elements, and their two eigenvalues are purely imaginary and distinct. The Radial set meets $\mathbb{B}_{\Phi}$ in $\mathbb{B}_{\Phi}\setminus i\mathbb{R}e_t$.
 
 With the same branch, $Z=-i\vec q/\lVert\vec q\rVert$ satisfies $Z^2=e_t$ and the projectors $P_\pm=(e_t\pm Z)/2$ are the spectral projectors of $\tilde Q$; they lie in the Hermitian subspace $\mathbb{B}_{\Psi}$, as the spectral idempotents of an anti-Hermitian element do. Choosing the other branch replaces $Z$ by $-Z$ and interchanges the labels.
 
@@ -267,7 +270,7 @@ $$
 Z=-\frac{i\vec q}{\lVert\vec q\rVert},\qquad Z^2=e_t ,
 $$
 
-and they lie in $\mathbb{B}_{\Psi}$. The regular set meets $\mathbb{B}_H$ in $\mathbb{B}_H\setminus\mathbb{R}e_t$.
+and they lie in $\mathbb{B}_{\Psi}$. The Radial set meets $\mathbb{B}_H$ in $\mathbb{B}_H\setminus\mathbb{R}e_t$.
 
 ### The Anti-Quaternion Subspace
 
@@ -295,9 +298,9 @@ $$
 Z=-\frac{i\vec q'}{\lVert\vec q'\rVert},\qquad Z^2=e_t ,
 $$
 
-which lie in $\mathbb{B}_{\Psi}$. The regular set meets $\mathbb{B}_{iH}$ in $\mathbb{B}_{iH}\setminus i\mathbb{R}e_t$.
+which lie in $\mathbb{B}_{\Psi}$. The Radial set meets $\mathbb{B}_{iH}$ in $\mathbb{B}_{iH}\setminus i\mathbb{R}e_t$.
 
-Thus the four real forms meet the regular set in their non-scalar parts, the centre meets it in nothing, and the vector subspace meets it in the complement of the isotropic cone.
+Thus the four real forms meet the Radial set in their non-scalar parts, the centre meets it in nothing, and the vector subspace meets it in the complement of the isotropic cone.
 
 ## Matrix Readings
 
@@ -309,14 +312,14 @@ $$
 
 In the $4\times4$ Pauli representation the left matrix $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and the right matrix $R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$ each have the two distinct eigenvalues $Q_t\pm iB$, each with multiplicity two, and each is diagonalisable. The condition is invariant under the choice of representation: the axis-free representation has the same two distinct eigenvalues.
 
-## Regularity and Products
+## Radiality and Products
 
 The condition $B\neq0$ is not preserved by multiplication in either direction.
 
-- The two regular factors $e_t+\vec e_x$ and $e_t-\vec e_x$ have $B^2=1$, while their product $2e_t$ has $B^2=0$.
-- The two degenerate factors $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ have $B=0$, while their product is $-2e_t-2i\vec e_z$, with vector part $-2i\vec e_z$ and $B^2=-4\neq0$.
+- The two Radial factors $e_t+\vec e_x$ and $e_t-\vec e_x$ have $B^2=1$, while their product $2e_t$ has $B^2=0$.
+- The two Non-Radial factors $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ have $B=0$, while their product is $-2e_t-2i\vec e_z$, with vector part $-2i\vec e_z$ and $B^2=-4\neq0$.
 
-Thus the regular set is not a multiplicative subset of $\mathbb{B}$; it is a condition on the vector part of each element separately.
+Thus the Radial set is not a multiplicative subset of $\mathbb{B}$; it is a condition on the vector part of each element separately.
 
 ## Summary
 
@@ -326,7 +329,7 @@ $$
 P_\pm=\frac{e_t\pm Z}{2},\qquad Z=-\frac{i}{B}\vec Q,\qquad Z^2=e_t,
 $$
 
-and $\tilde Q=(Q_t+iB)P_++(Q_t-iB)P_-$. Every regular element is uniquely $Q_te_t+B\vec\zeta$ with $B\neq0$ and $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$. On $\mathbb{B}_{\Psi}$ regularity is non-scalarity and gives two distinct real eigenvalues; on $\mathbb{B}_{\Phi}$ it is non-scalarity and gives two distinct purely imaginary eigenvalues. The centre contains no regular element; on $\mathbb{B}_V$ the regular set is the complement of the isotropic cone, with spectrum $\pm iB$; on $\mathbb{B}_H$ and $\mathbb{B}_{iH}$ regularity is non-scalarity again, with spectra $q_t\pm i\lVert\vec q\rVert$ and $iq_t'\pm\lVert\vec q'\rVert$ respectively.
+and $\tilde Q=(Q_t+iB)P_++(Q_t-iB)P_-$. Every Radial element is uniquely $Q_te_t+B\vec\zeta$ with $B\neq0$ and $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$. On $\mathbb{B}_{\Psi}$ the Radial condition is non-scalarity and gives two distinct real eigenvalues; on $\mathbb{B}_{\Phi}$ it is non-scalarity and gives two distinct purely imaginary eigenvalues. The centre contains no Radial element; on $\mathbb{B}_V$ the Radial set is the complement of the isotropic cone, with spectrum $\pm iB$; on $\mathbb{B}_H$ and $\mathbb{B}_{iH}$ the Radial condition is non-scalarity again, with spectra $q_t\pm i\lVert\vec q\rVert$ and $iq_t'\pm\lVert\vec q'\rVert$ respectively.
 
 ## Summary of Notation
 
@@ -335,7 +338,7 @@ and $\tilde Q=(Q_t+iB)P_++(Q_t-iB)P_-$. Every regular element is uniquely $Q_te_
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | the biquaternion algebra |
 | $\tilde Q=Q_te_t+\vec Q$ | an element |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the discriminant square |
-| $B\neq0$ | the radial condition |
+| $B\neq0$ | the Radial condition |
 | $\mathcal{S}=\{B=0\}$ | the discriminant cone |
 | $\lambda_\pm=Q_t\pm iB$ | the two distinct eigenvalues |
 | $Z=-i\vec Q/B$ | the pure vector with $Z^2=e_t$ |

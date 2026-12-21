@@ -7642,18 +7642,18 @@
 <a href="articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors</a>
 <!-- The condition $N=0$, equivalently $Q_t^2+B^2=0$, with the origin and the zero divisors, the pure and non-pure families, their parametrisations, annihilators, dimensions and products, the zero cone, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
 
-#### Potency in the Biquaternion Algebra
-<a href="articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html">Nilpotent Elements in the Biquaternion Algebra</a>
-<!-- The nilpotent elements $\tilde Q^2=0$, characterised by $Q_t=0$ and $B^2=0$, equivalently $N=0$ and $B^2=0$; index two off the origin; parametrisation $r(\vec u+i\vec u_\perp)$ with real orthonormal $\vec u,\vec u_\perp$; the sole nilpotent in the Hermitian and anti-Hermitian subspaces is zero; annihilators, centraliser and products; and the three matrix representations, general and in the two subspaces. -->
+#### The Four Strata of Regularity and Radiality
+<a href="articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
+<!-- The Regular Radial Stratum, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$: the apotent elements, the name and the potency, coordinate, spectral and root parametrisations, elements and Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
 
-<a href="articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html">Scaled Idempotent Elements in the Biquaternion Algebra</a>
-<!-- The non-zero complex multiples of non-trivial idempotents, characterised by $N=0$ and $B^2\neq0$, equivalently $N=0$ and $Q_t\neq0$, with $\tilde Q^2=2Q_t\tilde Q$; normal form $Q_t(e_t+\vec w)$ with $\vec w^2=e_t$; parametrisation of $\vec w$ and its real components; Hermitian slice $q_t(e_t+i\vec u)$ and anti-Hermitian slice $r_t(i e_t+\vec u)$; normal form, eigenvalues, powers and annihilators; and the three matrix representations with their Hermitian and anti-Hermitian forms. -->
+<a href="articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
+<!-- The Regular Non-Radial Stratum, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$: the scaled unipotents, the scalar line and the Jordan part, parametrisation, Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
 
-<a href="articles_maths/scaled-unipotent-elements-in-the-biquaternion-algebra.html">Scaled Unipotent Elements in the Biquaternion Algebra</a>
-<!-- The non-zero complex multiples of unipotents, characterised by $N\neq0$ and $B^2=0$, equivalently $Q_t\neq0$ and $B^2=0$, with $\tilde Q=Q_t(e_t+n)$ and $n^2=0$; parametrisation $Q_te_t+r(\vec u+i\vec u_\perp)$; reduction to the scalar lines $q_te_t$ and $i r_te_t$ in the Hermitian and anti-Hermitian subspaces; eigenvalues, powers, inverse, centraliser and scalar-plus-square-zero shift; and the three matrix representations with their Hermitian and anti-Hermitian forms. -->
+<a href="articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
+<!-- The Non-Regular Radial Stratum, $\Sigma_{01}=\{N=0,\ B^2\neq0\}$: the scaled idempotents, the idempotent line, parametrisation, elements and Peirce data, multiplication, the six subspaces, and the three matrix representations. -->
 
-<a href="articles_maths/apotent-elements-in-the-biquaternion-algebra.html">Apotent Elements in the Biquaternion Algebra</a>
-<!-- The elements with no potency, characterised by $N\neq0$ and $B^2\neq0$; the partition of the algebra into nilpotent, scaled idempotent, scaled unipotent and apotent classes by the vanishing of $N$ and $B^2$; coordinate, eigenvalue and root parametrisations with $\tilde Q=\lambda_+\Pi_++\lambda_-\Pi_-$; Hermitian slice $q_te_t+i q\vec u$ with $q_t\neq\pm q$ and anti-Hermitian slice $i r_te_t+r\vec u$ with $r_t\neq\pm r$; eigenvalues, powers, inverse, centraliser and products; and the three matrix representations with their Hermitian and anti-Hermitian forms. -->
+<a href="articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
+<!-- The Non-Regular Non-Radial Stratum, $\Sigma_{00}=\{N=0,\ B^2=0\}$: the nilpotent elements, the index, parametrisation, elements and Peirce data, the origin, multiplication, the six subspaces, and the three matrix representations. -->
 
 #### Squares and Square roots in the Biquaternion algebra
 

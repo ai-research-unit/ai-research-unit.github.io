@@ -204,11 +204,11 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html)
 - [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html)
 
-#### Potency in the Biquaternion Algebra
-- [Nilpotent Elements in the Biquaternion Algebra](../articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html)
-- [Scaled Idempotent Elements in the Biquaternion Algebra](../articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html)
-- [Scaled Unipotent Elements in the Biquaternion Algebra](../articles_maths/scaled-unipotent-elements-in-the-biquaternion-algebra.html)
-- [Apotent Elements in the Biquaternion Algebra](../articles_maths/apotent-elements-in-the-biquaternion-algebra.html)
+#### The Four Strata of Regularity and Radiality
+- [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html)
+- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html)
+- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html)
+- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html)
 
 #### Operators of the Quaternion Algebra
 

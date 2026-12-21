@@ -669,10 +669,10 @@ The operators on the stratum are the scalar generators plus the nilpotent Jordan
 In $\mathbb{B}_{\Psi}$ the element has the form
 
 $$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+\tilde Q=q_t e_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3,
 $$
 
-so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec q=0$ and $q_t\neq0$. Hence
+so $B^2=-|\vec q'|^2$ and $N=q_t^2-|\vec q'|^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec q'=0$ and $q_t\neq0$. Hence
 
 $$
 \Sigma_{10}\cap\mathbb{B}_{\Psi}=\mathbb{R}^{\times}e_t.
@@ -699,10 +699,10 @@ the vanishing and non-vanishing of both invariants is unchanged. Multiplication 
 In $\mathbb{B}_{\Phi}$ the element has the form
 
 $$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+\tilde Q=i q'_t e_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
 $$
 
-so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec r=0$ and $r_t\neq0$. Hence
+so $B^2=|\vec q|^2$ and $N=|\vec q|^2-q'_t{}^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec q=0$ and $q'_t\neq0$. Hence
 
 $$
 \Sigma_{10}\cap\mathbb{B}_{\Phi}=i\mathbb{R}^{\times}e_t.
@@ -711,10 +711,10 @@ $$
 A parametrisation is
 
 $$
-\tilde Q=i r_t e_t,\qquad r_t\in\mathbb{R}^{\times}.
+\tilde Q=i q'_t e_t,\qquad q'_t\in\mathbb{R}^{\times}.
 $$
 
-The unipotent shape is $u=e_t$, the coefficient is $Q_t=ir_t$, the spectrum is the repeated eigenvalue $\{ir_t\}$, and $N=-r_t^2<0$. Multiplication by $-i$ returns $i r_t e_t\mapsto r_t e_t$.
+The unipotent shape is $u=e_t$, the coefficient is $Q_t=iq'_t$, the spectrum is the repeated eigenvalue $\{iq'_t\}$, and $N=-q'_t{}^2<0$. Multiplication by $-i$ returns $i q'_t e_t\mapsto q'_t e_t$.
 
 The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
