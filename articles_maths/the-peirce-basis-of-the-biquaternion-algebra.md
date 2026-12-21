@@ -444,4 +444,4 @@ A Peirce basis of a nondegenerate complete family $\tilde\Pi_{\mathrm{id},++},\t
 - [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the coordinates of the two ideals; the matrix model and the coordinate isomorphism.
 - [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html), for the general frame group $(\mathbb{C}^{\times})^{n}/\mathbb{C}^{\times}$.
 - [Biquaternion Automorphisms and Derivations](biquaternion-automorphisms-and-derivations.html), for the inner automorphisms used in §*Systems of Matrix Units*.
-- [Idempotents](the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the standard pair.
+- [Idempotents](the-two-idempotents-of-a-root-of-one.html), for the classification of the idempotents and the standard pair.

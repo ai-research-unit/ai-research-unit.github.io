@@ -18,7 +18,7 @@ $$
 
 has constant term $N$ and discriminant $-4B^2$. The two invariants $N$ and $B^2$ therefore exchange roles between the two polynomials, and this exchange is the reason the four potency classes and the four non-scalar fibre types match.
 
-The article collects the strata, the fibre theorem and the quadratic duality in one place. The characteristic quadratic is *The Characteristic Quadratic of the Biquaternion Algebra*; the strata are *Introduction to the Four Strata of Regularity and Radiality*; the potency vocabulary is *The Potencies of the Four Strata*. The detailed fibre computations and examples are *The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra*, *The Square Roots of a Complex Scalar in the Biquaternion Algebra*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, and *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*.
+The article collects the strata, the fibre theorem and the quadratic duality in one place. The characteristic quadratic is *The Characteristic Quadratic of the Biquaternion Algebra*; the strata are *Introduction to the Four Strata of Regularity and Radiality*; the potency vocabulary is *The Potencies of the Four Strata*. The detailed fibre computations and examples are *The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra*, *The Square Roots of a Complex Scalar in the Biquaternion Algebra*, *The Square Roots of One in the Biquaternion Algebra*, and *The Square Roots of Zero in the Biquaternion Algebra*.
 
 ## Conventions
 
@@ -145,7 +145,7 @@ $$
 \Bigl(Q_t=\tfrac12,\ B^2=-\tfrac14\Bigr).
 $$
 
-In the second family, writing $\vec Q=\tfrac12\vec u$ with $(\vec u,\vec u)=-1$ gives $\tilde Q=\tfrac12(e_t+\vec u)$. These are the non-trivial idempotents of *The Idempotents of the Biquaternion Algebra*, equivalently the halves $\tfrac12(e_t+\tilde{Ζ})$ of the non-trivial roots $\tilde{Ζ}^2=e_t$ of *The Square Roots of One and the Idempotents of the Biquaternion Algebra*.
+In the second family, writing $\vec Q=\tfrac12\vec u$ with $(\vec u,\vec u)=-1$ gives $\tilde Q=\tfrac12(e_t+\vec u)$. These are the non-trivial idempotents of *The Two Idempotents of a Root of One*, equivalently the halves $\tfrac12(e_t+\tilde{Ζ})$ of the non-trivial roots $\tilde{Ζ}^2=e_t$ of *The Square Roots of One in the Biquaternion Algebra*.
 
 ### The geometry of the locus $B^2=0$
 
@@ -203,14 +203,14 @@ Thus the fibre of a non-scalar radicand is finite, and its cardinality is twice 
 
 ## The Four Non-Scalar Fibres
 
-**Theorem (the non-scalar fibre table).** Let $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$. Then the fibre $S^{-1}(\tilde Q)$ is:
+**Theorem (the non-scalar fibre table).** Let $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$. An admissible $x$ is a non-zero solution of $r_{\tilde Q}(x)=0$, with $x=\mathsf Z_t^2$; each admissible $x$ contributes the opposite pair $\pm\left(\sqrt x\,e_t+\frac{\vec Q}{2\sqrt x}\right)$. The fibre $S^{-1}(\tilde Q)$ is:
 
-| Stratum of $\tilde Q$ | Condition | Admissible solutions of $r_{\tilde Q}$ | Fibre | Size | Potency |
-|---|---|---|---|---|---|
-| $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | $x_+$ and $x_-$ distinct and non-zero | two opposite pairs $\pm\bigl(\sqrt{x_\pm}\,e_t+\vec Q/(2\sqrt{x_\pm})\bigr)$ | $4$ | apotent |
-| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | $N\neq0$, $B^2=0$, $\vec Q\neq0$ | $x=Q_t\neq0$ only; $x=0$ is excluded | one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$ | $2$ | scaled unipotent |
-| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | $x=Q_t/2$ double and non-zero | one pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$ | $2$ | scaled idempotent |
-| $\Sigma_{00}\setminus\{0\}$ | $N=0$, $B^2=0$, $\tilde Q\neq0$ | only $x=0$, excluded | $\varnothing$ | $0$ | nilpotent |
+| Stratum of $\tilde Q$ | Admissible $x$ | Square roots $\tilde{Ζ}$ | Size | Potency |
+|---|---|---|---|---|
+| $\Sigma_{11}$ | $x_+$ and $x_-$, with $x_\pm=\tfrac12(Q_t\pm\sqrt N)$ | $\pm\left(\sqrt{x_+}\,e_t+\frac{\vec Q}{2\sqrt{x_+}}\right)$, $\pm\left(\sqrt{x_-}\,e_t+\frac{\vec Q}{2\sqrt{x_-}}\right)$ | $4$ | apotent |
+| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | $x=Q_t$ | $\pm\left(\sqrt{Q_t}\,e_t+\frac{\vec Q}{2\sqrt{Q_t}}\right)$ | $2$ | scaled unipotent |
+| $\Sigma_{01}$ | $x=Q_t/2$ (double) | $\pm\left(\sqrt{\frac{Q_t}{2}}\,e_t+\frac{\vec Q}{2\sqrt{Q_t/2}}\right)$ | $2$ | scaled idempotent |
+| $\Sigma_{00}\setminus\{0\}$ | none ($x=0$ is excluded) | $\varnothing$ | $0$ | nilpotent |
 
 *Proof.* The discriminant $16N$ controls whether the two solutions coincide, and the constant term $-B^2$ controls whether $x=0$ is a solution. Since $\vec Q\neq0$ forces $\mathsf Z_t\neq0$, the solution $x=0$ never contributes a root.
 
@@ -252,12 +252,12 @@ $$
 
 The characteristic quadratic has constant term $N$ and discriminant $-4B^2$: its constant term tests regularity, its discriminant tests radiality. The root quadratic has constant term $-B^2$ and discriminant $16N$: its constant term tests radiality, its discriminant tests regularity. The invariants $N$ and $B^2$ have exchanged positions, and the four sign patterns give both the four potency classes and the four non-scalar fibre types:
 
-| Stratum | Potency | Solutions of $r_{\tilde Q}$ | Fibre of $S$ |
-|---|---|---|---|
-| $\Sigma_{11}$ | apotent | two distinct non-zero | four roots |
-| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | scaled unipotent | $x=0$ excluded, $x=Q_t\neq0$ remains | two roots |
-| $\Sigma_{01}$ | scaled idempotent | one double non-zero $x=Q_t/2$ | two roots |
-| $\Sigma_{00}\setminus\{0\}$ | nilpotent | only $x=0$, excluded | empty |
+| Stratum | Potency | Admissible $x$ | Square roots | Size |
+|---|---|---|---|---|
+| $\Sigma_{11}$ | apotent | $x_+$ and $x_-$ | $\pm\left(\sqrt{x_+}\,e_t+\frac{\vec Q}{2\sqrt{x_+}}\right)$, $\pm\left(\sqrt{x_-}\,e_t+\frac{\vec Q}{2\sqrt{x_-}}\right)$ | $4$ |
+| $\Sigma_{10}\cap\{\vec Q\neq0\}$ | scaled unipotent | $x=Q_t$ | $\pm\left(\sqrt{Q_t}\,e_t+\frac{\vec Q}{2\sqrt{Q_t}}\right)$ | $2$ |
+| $\Sigma_{01}$ | scaled idempotent | $x=Q_t/2$ (double) | $\pm\left(\sqrt{\frac{Q_t}{2}}\,e_t+\frac{\vec Q}{2\sqrt{Q_t/2}}\right)$ | $2$ |
+| $\Sigma_{00}\setminus\{0\}$ | nilpotent | none ($x=0$ excluded) | $\varnothing$ | $0$ |
 
 The correspondence fails only on the scalar line: over $qe_t$ with $q\neq0$ the fibre is infinite and crosses strata, and over $0$ the fibre is the entire cone $\Sigma_{00}$ while every other nilpotent has empty fibre. The potency names are those of *The Potencies of the Four Strata*. The equality of the two classifications off the scalar line is the statement of the constant–discriminant exchange above.
 
@@ -293,8 +293,8 @@ The correspondence fails only on the scalar line: over $qe_t$ with $q\neq0$ the 
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for the potency vocabulary and the classification of the four strata.
 - [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html), for the four non-scalar fibre computations and their worked examples.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the scalar-line fibre, including $q=-1$.
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the fibre over $+1$ and the halving map.
-- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the fibre over $0$ and the nilpotent cone.
-- [The Idempotents of the Biquaternion Algebra](the-idempotents-of-the-biquaternion-algebra.html), for the non-trivial solutions of $\tilde Q^2=\tilde Q$.
+- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the fibre over $+1$ and the halving map.
+- [The Square Roots of Zero in the Biquaternion Algebra](the-square-roots-of-zero-in-the-biquaternion-algebra.html), for the fibre over $0$ and the nilpotent cone.
+- [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the non-trivial solutions of $\tilde Q^2=\tilde Q$.
 - [The Plain Bilinear Product](the-plain-bilinear-product.html), for the product and the basis.
 - [The Complex Four-Dimensional Space](the-complex-four-dimensional-space.html), for the coordinate split.

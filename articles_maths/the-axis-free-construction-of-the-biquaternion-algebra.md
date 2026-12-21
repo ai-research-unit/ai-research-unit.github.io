@@ -488,7 +488,7 @@ Two bits are left over and both are absorbed: the orientation of the three vecto
 - [The Four Conjugations](the-four-conjugations.html), for the four conjugations, their group and the three coordinate systems.
 - [Zero Divisors and Invertibles](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the annihilators, their dimension two, and the unit criterion.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the norm as a form, its conjugates and its vanishing set.
-- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square, and [The Idempotents of the Biquaternion Algebra](the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square, and [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the classification of the idempotents.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the axis-free array and the reason the coefficient basis is the one that names no direction.
 - [Biquaternion Automorphisms and Derivations](biquaternion-automorphisms-and-derivations.html), for the full automorphism group, its two connected components, the derivation algebra and the role of Skolem–Noether.
 - [Quaternion Automorphisms and Derivations](quaternion-automorphisms-and-derivations.html), for the real case of the same three objects.

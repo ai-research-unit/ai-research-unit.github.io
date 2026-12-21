@@ -7672,13 +7672,13 @@
 <a href="articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
 <!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the case $q=-1$ with its three root families and bijection with the roots of $+1$. -->
 
-<a href="articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
-<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the halving map to the idempotents. -->
+<a href="articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
+<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the relation to the idempotents. -->
 
-<a href="articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
+<a href="articles_maths/the-square-roots-of-zero-in-the-biquaternion-algebra.html">The Square Roots of Zero in the Biquaternion Algebra</a>
 <!-- The fibre over $0$: the whole square-zero cone $\Sigma_{00}$, the root-of-zero reduction, and the non-zero nilpotents. -->
 
-#### The Idempotents, the Ideals and the Peirce Decomposition
+#### The Peirce Decompositions of the Biquaternion Algebra
 
 <a href="articles_maths/ideals-and-simplicity-of-the-quaternion-algebra.html">Ideals and Simplicity of the Quaternion Algebra</a>
 <!-- ideals in a division algebra; the absence of proper one- and two-sided ideals; $\mathbb{H}$ as a central simple algebra over $\mathbb{R}$. -->
@@ -9469,16 +9469,16 @@
 <a href="articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
 <!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the case $q=-1$ with its three root families and bijection with the roots of $+1$. -->
 
-<a href="articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
-<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the halving map to the idempotents. -->
+<a href="articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
+<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the relation to the idempotents. -->
 
-<a href="articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
+<a href="articles_maths/the-square-roots-of-zero-in-the-biquaternion-algebra.html">The Square Roots of Zero in the Biquaternion Algebra</a>
 <!-- The fibre over $0$: the whole square-zero cone $\Sigma_{00}$, the root-of-zero reduction, and the non-zero nilpotents. -->
 
-#### The Idempotents, the Ideals and the Peirce Decomposition
+#### The Peirce Decompositions of the Biquaternion Algebra
 
-<a href="articles_maths/the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>
-<!-- The idempotents as the non-trivial solutions of $p^2=p$: the Hermitian and non-Hermitian families, the two idempotents of a root, their arithmetic, classification, zero divisors, involutions and remarkable subspaces. -->
+<a href="articles_maths/the-two-idempotents-of-a-root-of-one.html">The Two Idempotents of a Root of One</a>
+<!-- The two idempotents of a root of $+1$ and the classification of the idempotents of $\mathbb{B}$: the Hermitian and non-Hermitian families, the arithmetic, the zero divisors, the involutions and the remarkable subspaces. -->
 
 <a href="articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>
 <!-- An idempotent $\tilde\Pi_{\mathrm{id}}$ cuts the algebra into $\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id}}\oplus\mathbb{B}(e_t-\tilde\Pi_{\mathrm{id}})$, and the two summands are left ideals. For the biquaternion algebra the idempotents come in a sphere of pairs, one pair for each unit real axis $\vec u$, and each of the two summands is as small as a left ideal can be: it contains no nonzero proper left subideal. -->

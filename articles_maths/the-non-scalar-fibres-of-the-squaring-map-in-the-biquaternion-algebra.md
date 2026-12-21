@@ -174,7 +174,7 @@ whose only solution is $x=0$. That solution is inadmissible because $\vec Q\neq0
 
 **Alternative obstruction.** Suppose $\tilde Q=\tilde{Ζ}^2$ with $\tilde Q^2=0$. Then $\tilde{Ζ}^4=0$. Under $\mathbb{B}\cong M_2(\mathbb{C})$, a $2\times2$ matrix with fourth power zero is nilpotent, and a nilpotent $2\times2$ matrix has square zero. Thus $\tilde{Ζ}^2=0$, so $\tilde Q=0$, a contradiction.
 
-**Example.** Take $\tilde Q=\vec e_x+i\vec e_y$. Then $Q_t=0$, $B^2=1+i^2=0$, $N=0$ and $\tilde Q\neq0$. The element is a non-zero nilpotent and has no square root. The origin is exceptional: its fibre is the whole square-zero cone $\Sigma_{00}$, as *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra* proves.
+**Example.** Take $\tilde Q=\vec e_x+i\vec e_y$. Then $Q_t=0$, $B^2=1+i^2=0$, $N=0$ and $\tilde Q\neq0$. The element is a non-zero nilpotent and has no square root. The origin is exceptional: its fibre is the whole square-zero cone $\Sigma_{00}$, as *The Square Roots of Zero in the Biquaternion Algebra* proves.
 
 ## The Roots Stay in the Stratum
 
@@ -231,6 +231,6 @@ For a non-scalar radicand $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$:
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the stratum $\Sigma_{10}$ and its scalar and non-scalar parts.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the stratum $\Sigma_{00}$.
-- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the origin and the whole square-zero cone.
+- [The Square Roots of Zero in the Biquaternion Algebra](the-square-roots-of-zero-in-the-biquaternion-algebra.html), for the origin and the whole square-zero cone.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the scalar line $\vec Q=0$.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for the potency classification.

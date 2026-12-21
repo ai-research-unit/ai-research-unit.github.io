@@ -6,7 +6,7 @@
 
 **The order of the article.** The group and its presentation come first; the extraspecial structure and the commutator form second. The two types follow, then the action and its orbits, and the comparison with the continuous group closes the article.
 
-**It assumes** *The One-Sided Operators*, *The Operators of the Peirce Decomposition* and *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*. **The row of the elements is** where the eight sign units act on a four-dimensional space; here they act on the sixteen operators, and the action is by signs alone.
+**It assumes** *The One-Sided Operators*, *The Operators of the Peirce Decomposition* and *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*. **The row of the elements is** where the eight sign units act on a four-dimensional space; here they act on the sixteen operators, and the action is by signs alone.
 
 **The result in one line.** The eight sign units form the quaternion group of order eight, extraspecial with centre $\{\pm\mathrm{I}\}$ and quotient of order four carrying a nondegenerate alternating commutator form; it acts on the sixteen lines of the operator space by four sign characters, with four classes of four lines.
 
@@ -99,5 +99,5 @@ $$
 
 - [The One-Sided Operators](the-one-sided-operators-of-the-biquaternion-algebra.html), for the continuous group of the units.
 - [The Operators of the Peirce Decomposition](the-operators-of-the-peirce-decomposition.html), for the blocks on which the group acts.
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the sign units.
+- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the sign units.
 - [The Adjoint Action, the Orbits and the Flag Variety](the-adjoint-action-the-orbits-and-the-flag-variety.html), for the continuous orbits.

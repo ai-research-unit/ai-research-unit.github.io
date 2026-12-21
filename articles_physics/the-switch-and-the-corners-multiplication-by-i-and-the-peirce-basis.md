@@ -26,8 +26,8 @@ $$
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | The sector split as the eigenspaces of Hermitian conjugation, the two bases and the two dimensions | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
-| The roots of $+1$, the halving map and the classification of the idempotents | [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html) and [The Idempotents of the Biquaternion Algebra](../articles_maths/the-idempotents-of-the-biquaternion-algebra.html) |
-| The roots of $0$ and the non-Hermitian idempotents | [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html) |
+| The roots of $+1$, the halving map and the classification of the idempotents | [The Square Roots of One in the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html) and [The Two Idempotents of a Root of One](../articles_maths/the-two-idempotents-of-a-root-of-one.html) |
+| The roots of $0$ and the non-Hermitian idempotents | [The Square Roots of Zero in the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-in-the-biquaternion-algebra.html) |
 | The Peirce decomposition $A_{11}\oplus A_{10}\oplus A_{01}\oplus A_{00}$ and its corner dimensions | [The Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
 | The mixed corners as complex lines of real dimension two, and the basis as an element of one of them | [The Peirce Basis of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html) |
 | The spectral decomposition of a general element in a Peirce basis and what is intrinsic in it | [The Special Decomposition of a Biquaternion under a Peirce Basis](../articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html) |

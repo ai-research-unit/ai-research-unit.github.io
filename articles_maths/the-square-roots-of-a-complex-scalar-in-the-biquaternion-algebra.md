@@ -6,7 +6,7 @@ This article computes the square roots of a complex scalar $qe_t$ of the biquate
 
 The equation $\tilde{Ζ}^2=qe_t$ splits into two disjoint cases: a root is either scalar or pure. The scalar case gives the two square roots of $q$. The pure case gives a four-real-parameter family satisfying $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$. For $q\neq0$ the fibre is therefore positive-dimensional and mixes two strata; at $q=0$ it becomes the whole square-zero cone.
 
-The general scalar-line fibre is *The Square Roots of a Nonzero Complex Scalar*'s subject, and the special values are treated here: $q=-1$ is worked out in full, with its bijection with the roots of $+1$. The value $q=+1$ is *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, and $q=0$ is *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*.
+The general scalar-line fibre is *The Square Roots of a Nonzero Complex Scalar*'s subject, and the special values are treated here: $q=-1$ is worked out in full, with its bijection with the roots of $+1$. The value $q=+1$ is *The Square Roots of One in the Biquaternion Algebra*, and $q=0$ is *The Square Roots of Zero in the Biquaternion Algebra*.
 
 ## The Scalar-Line Equation
 
@@ -99,7 +99,7 @@ Second, for $q\neq0$ the fibre is positive-dimensional: two scalar points togeth
 
 Third, the fibre leaves the stratum of the radicand. The radicand $qe_t$ lies in $\Sigma_{10}\cap\{\vec Q=0\}$, the scalar roots stay there, and the pure roots lie in $\Sigma_{11}$. This is the only locus in the classification where a root does not remain in the stratum of its square.
 
-At $q=0$ the scalar roots collapse to $0$ and the pure equation becomes the null-cone equation $(\vec{\mathsf Z},\vec{\mathsf Z})=0$. The union is the whole square-zero cone $\Sigma_{00}$, treated in *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*.
+At $q=0$ the scalar roots collapse to $0$ and the pure equation becomes the null-cone equation $(\vec{\mathsf Z},\vec{\mathsf Z})=0$. The union is the whole square-zero cone $\Sigma_{00}$, treated in *The Square Roots of Zero in the Biquaternion Algebra*.
 
 ## The Case $q=-1$: Roots of Minus One
 
@@ -240,9 +240,9 @@ with the scalar set read as $\{0\}$ when $q=0$.
 
 - [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the scalar-line table and the comparison with the non-scalar fibres.
 - [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html), for the fibres where the reduction divides by $\vec Q$.
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the case $q=+1$.
-- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the case $q=0$.
+- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the case $q=+1$.
+- [The Square Roots of Zero in the Biquaternion Algebra](the-square-roots-of-zero-in-the-biquaternion-algebra.html), for the case $q=0$.
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the spectral quadratic and its discriminant.
-- [The Idempotents of the Biquaternion Algebra](the-idempotents-of-the-biquaternion-algebra.html), for the idempotents and the halving map.
+- [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the idempotents and the halving map.
 - S. J. Sangwine, "Biquaternion (complexified quaternion) roots of $-1$", *Advances in Applied Clifford Algebras* **16** (2006) 63–68, for the central case.
 - J. P. Ward, *Quaternions and Cayley Numbers: Algebra and Applications* (Kluwer, Dordrecht, 1997), for the algebraic properties of the biquaternions.

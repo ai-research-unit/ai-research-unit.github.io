@@ -532,4 +532,4 @@ The numbers $r_+$ and $r_-$ are the singular values of the element, and $r=(r_++
 - [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the eigenbasis as the Peirce basis of the spectral root and the comparison with the Jordan basis.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the element-dependent root compared in §*Relation to the Eigenbasis*.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the matrix check of §*The Matrix Model as a Check*.
-- [Idempotents](the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the halving map from the roots of $e_t$.
+- [Idempotents](the-two-idempotents-of-a-root-of-one.html), for the classification of the idempotents and the halving map from the roots of $e_t$.

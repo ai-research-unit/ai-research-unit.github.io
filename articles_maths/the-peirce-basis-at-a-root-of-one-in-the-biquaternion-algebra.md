@@ -28,7 +28,7 @@ and $\tilde\Pi_{\mathrm{id},++}\ne0$ exactly when $\tilde{Ζ}\ne-e_t$, $\tilde\P
 
 **Proof.** The square is $\tfrac14(e_t+2\tilde{Ζ}+\tilde{Ζ}^{2})=\tfrac14(2e_t+2\tilde{Ζ})=\tilde\Pi_{\mathrm{id},++},\quad \tfrac14(e_t-2\tilde{Ζ}+\tilde{Ζ}^{2})=\tfrac14(2e_t-2\tilde{Ζ})=\tilde\Pi_{\mathrm{id},--}$, the orthogonality is the difference of two squares, and the sum is immediate. If $\tilde\Pi_{\mathrm{id},++}=0$ then $\tilde{Ζ}=-e_t$, and conversely; the same with the signs exchanged.
 
-**Proposition (the root is read on the pair).** $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$, so the pair determines the root and the map $\tilde{Ζ}\mapsto(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ is injective; it is surjective onto the ordered complete orthogonal pairs by *The Idempotents of the Biquaternion Algebra*, §*The Correspondence with the Roots of One*.
+**Proposition (the root is read on the pair).** $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$, so the pair determines the root and the map $\tilde{Ζ}\mapsto(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ is injective; it is surjective onto the ordered complete orthogonal pairs by *The Two Idempotents of a Root of One*, §*The Correspondence with the Roots of One*.
 
 **Proof.** $\tfrac12(e_t+\tilde{Ζ})-\tfrac12(e_t-\tilde{Ζ})=\tilde{Ζ}$. The rest is the cited theorem.
 
@@ -221,7 +221,7 @@ with the idempotents unchanged.
 
 **Under $\mathsf M_2$ the pair is a projection and its complement.** With $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ the idempotents $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ go to a rank-one projection and its complement, and the two mixed units go to the two elementary matrices of a diagonalisation. The lemma's pair $\tilde A,\tilde B$ is the pair whose sum and difference are those elementary matrices, and the two closed forms are two choices of that pair.
 
-**The two forms are two diagonalisations.** At a purely imaginary root the matrices are a complex reflection $A$ with $A^{2}=I_2$, $\operatorname{tr}A=0$ and $\det A=-1$, and the Hermitian form diagonalises it by a unitary of $U(2)$. At a non-Hermitian root the same reflection is diagonalised by the image of $\tilde w$, which is a hyperbolic element of $SL_2(\mathbb{C})$ rather than a unitary. The reflection is the same in the two cases, because a root of $+1$ is a complex reflection whenever it is not central; the difference is the conjugating element, unitary on one side of the root set and hyperbolic on the other. The reading of the root itself, with the eigenvalues and the determinant, is §*The Matrix Reading of a Root* of *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*.
+**The two forms are two diagonalisations.** At a purely imaginary root the matrices are a complex reflection $A$ with $A^{2}=I_2$, $\operatorname{tr}A=0$ and $\det A=-1$, and the Hermitian form diagonalises it by a unitary of $U(2)$. At a non-Hermitian root the same reflection is diagonalised by the image of $\tilde w$, which is a hyperbolic element of $SL_2(\mathbb{C})$ rather than a unitary. The reflection is the same in the two cases, because a root of $+1$ is a complex reflection whenever it is not central; the difference is the conjugating element, unitary on one side of the root set and hyperbolic on the other. The reading of the root itself, with the eigenvalues and the determinant, is §*The Matrix Reading of a Root* of *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*.
 
 ## Summary
 
@@ -252,7 +252,7 @@ The basis is unique up to the frame group $\mathbb{C}^{\times}$. The non-Hermiti
 
 ## Further Reading
 
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the roots, the halving map, the hyperbolic normal form and the matrix reading of a root.
+- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the classification of the roots, the halving map, the hyperbolic normal form and the matrix reading of a root.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the definition of a basis, the existence theorem, the axis basis and the frame group.
 - [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the eigenbasis at the spectral root and the Jordan basis at a chosen adapted root.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the Peirce basis at the spectral root $\vec{Ζ}=-i\vec Q/B$.

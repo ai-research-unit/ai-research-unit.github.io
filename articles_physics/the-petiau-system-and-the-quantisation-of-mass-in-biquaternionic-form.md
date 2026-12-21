@@ -26,7 +26,7 @@ The framework results used here are those of the companion articles:
 - Companion article *The Dirac Equation in Biquaternionic Form*, for the biquaternionic Dirac equation, its linear mass term that pairs the two values, and the relation of the massive equation to the massless one.
 - Companion article *The Free Proca Equation in Biquaternionic Form*, for the massive spin-1 equation that the same feedback produces.
 - Companion article *Algebra and Element Conventions*, for the algebra, the conjugations, the metric and the d'Alembertian.
-- Companion article *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra* and *Comparison of the Remarkable Subspaces*, for the idempotents, the zero divisors and the conjugations.
+- Companion article *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One* and *Comparison of the Remarkable Subspaces*, for the idempotents, the zero divisors and the conjugations.
 - Companion article *The Number of Generations and the Biquaternion Algebra*, for the corpus's standing position that the algebra accommodates but does not derive the particle spectrum.
 
 ## The Mass Term as a Field

@@ -6,7 +6,7 @@
 
 The article defines the idempotents by interpolation at the two eigenvalues, proves the four identities that characterise them, exhibits the involution $\rho_{+}-\rho_{-}$ as the normalised shift of the matrix, writes the idempotents in the trace and the determinant through the discriminant, and identifies them with the spectral projectors of the resolvent. It assumes *The Elementary Symmetric Functions: $\operatorname{tr}$ and $\det$ in Dimension Two* and *The Minimal Polynomial and the Two Jordan Regimes of $M_2(\mathbb{C})$*, and it defers the general spectral theory to *The Spectrum of a $2\times2$ Matrix*.
 
-On the biquaternion side the same pair is $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Ζ})$ in *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra* and *The Peirce Basis of the Biquaternion Algebra*, and the translation is the one of *$M_2(\mathbb{C})$ Pauli Representation*.
+On the biquaternion side the same pair is $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Ζ})$ in *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One* and *The Peirce Basis of the Biquaternion Algebra*, and the translation is the one of *$M_2(\mathbb{C})$ Pauli Representation*.
 
 ## The Interpolation Problem
 

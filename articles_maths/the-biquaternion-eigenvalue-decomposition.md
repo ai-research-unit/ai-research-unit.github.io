@@ -16,7 +16,7 @@ $$
 
 with the two primitive idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(1-\vec{Ζ})$ of the pure root $\vec{Ζ}=-i\vec Q/B$. In the Clifford reading, $i$ is the volume element $\omega$, the biquaternion vector part $\vec Q$ is a bivector, the root $\vec{Ζ}$ is a unit vector, and the idempotents are the standard vector idempotents of grades $0$ and $1$. The eigenvalues are central elements of grades $0$ and $3$. The article develops this reading, records the Peirce and spinor structure that it makes visible, and treats the two degenerate regimes.
 
-The algebra and its four conjugations are from *The Plain Bilinear Product*; the spectrum and the characteristic polynomial are *The Spectrum of a Biquaternion*, §*The Spectral Criterion*; the normality criterion and the spectral theorem are §*The Hermitian Case* below; the roots of one and the idempotents are *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the eigenvalue decomposition in coordinates is §*The Eigenprojectors* below; the Clifford dictionary is *The Number Systems as Clifford Algebras*, §*The Plain Bilinear Product*; the general Clifford theory is *The Eigenvalue Decomposition in a Clifford Algebra*; and the grade decomposition is *The Geometric Product and the Grade Decomposition*.
+The algebra and its four conjugations are from *The Plain Bilinear Product*; the spectrum and the characteristic polynomial are *The Spectrum of a Biquaternion*, §*The Spectral Criterion*; the normality criterion and the spectral theorem are §*The Hermitian Case* below; the roots of one and the idempotents are *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the eigenvalue decomposition in coordinates is §*The Eigenprojectors* below; the Clifford dictionary is *The Number Systems as Clifford Algebras*, §*The Plain Bilinear Product*; the general Clifford theory is *The Eigenvalue Decomposition in a Clifford Algebra*; and the grade decomposition is *The Geometric Product and the Grade Decomposition*.
 
 ## The Clifford Dictionary
 
@@ -137,7 +137,7 @@ $$
 \tilde\Pi_{\mathrm{id},++}=\tfrac12(e_{t}+\vec{Ζ}), \qquad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_{t}-\vec{Ζ}).
 $$
 
-These are the two idempotents of the root $\vec{Ζ}$ under the halving map of *The Idempotents of the Biquaternion Algebra*, §*The Two Idempotents of a Root*. In the Clifford reading they are the **standard vector idempotents** of the unit vector $\vec{Ζ}$: they are idempotent, orthogonal and complete, and their grade support is $\{0,1\}$. They are primitive, and the pair is the complete orthogonal pair of *Peirce Decompositions of the Biquaternion Algebra*, §*Idempotents and Orthogonal Idempotents*.
+These are the two idempotents of the root $\vec{Ζ}$ under the halving map of *The Two Idempotents of a Root of One*, §*The Two Idempotents of a Root*. In the Clifford reading they are the **standard vector idempotents** of the unit vector $\vec{Ζ}$: they are idempotent, orthogonal and complete, and their grade support is $\{0,1\}$. They are primitive, and the pair is the complete orthogonal pair of *Peirce Decompositions of the Biquaternion Algebra*, §*Idempotents and Orthogonal Idempotents*.
 
 The eigenvalue relations are
 
@@ -301,7 +301,7 @@ with $\vec{Ζ}=-i\vec Q/B$ a unit vector and $B^{2}=Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2
 
 The Peirce corners of the pair are the four one-dimensional complex spaces of the matrix model; the diagonal part is $\mathbb{C}[\tilde Q]$, and the mixed part is the commutator with $\tilde\Pi_{\mathrm{id},++}$. The left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad \mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are the two Peirce carriers, and the two minimal left ideals, the spinor spaces. In the nilpotent regime $B=0$, $\vec Q\neq0$, there is no eigenvalue decomposition; in the scalar regime $\vec Q=0$, the one-term decomposition is unique but the two-projector refinement is not. In the Hermitian case the projectors are Hermitian, the root is purely imaginary, of the form $\vec{Ζ}=-i\vec u$ for a real unit vector $\vec u$, and the resolution is the spectral theorem of the biquaternion algebra.
 
-The spectrum and the similarity classification are *The Spectrum of a Biquaternion*, §*The Spectral Criterion* and §*The Similarity Classification*; the coordinate formulas and the projectors are §*The Eigenprojectors* above; the roots and idempotents are *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the Clifford dictionary is *The Number Systems as Clifford Algebras*; and the general theory is *The Eigenvalue Decomposition in a Clifford Algebra*.
+The spectrum and the similarity classification are *The Spectrum of a Biquaternion*, §*The Spectral Criterion* and §*The Similarity Classification*; the coordinate formulas and the projectors are §*The Eigenprojectors* above; the roots and idempotents are *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the Clifford dictionary is *The Number Systems as Clifford Algebras*; and the general theory is *The Eigenvalue Decomposition in a Clifford Algebra*.
 
 ## Summary of Notation
 
@@ -325,5 +325,5 @@ The spectrum and the similarity classification are *The Spectrum of a Biquaterni
 
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the identification of the biquaternions with $\mathrm{Cl}_{3,0}$ and the volume element.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2001), for the bivectors, the volume element and the spinor ideals.
-- The biquaternion articles of this corpus: *The Plain Bilinear Product*, *The Spectrum of a Biquaternion*, *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*, and *Peirce Decompositions of the Biquaternion Algebra*.
+- The biquaternion articles of this corpus: *The Plain Bilinear Product*, *The Spectrum of a Biquaternion*, *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*, and *Peirce Decompositions of the Biquaternion Algebra*.
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for the Peirce decomposition and the matrix model.

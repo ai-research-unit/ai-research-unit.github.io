@@ -135,9 +135,9 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### The Idempotents, the Ideals and the Decomposition
 
-- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html)
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html)
-- [The Idempotents of the Biquaternion Algebra](../articles_maths/the-idempotents-of-the-biquaternion-algebra.html)
+- [The Square Roots of Zero in the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-in-the-biquaternion-algebra.html)
+- [The Square Roots of One in the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html)
+- [The Two Idempotents of a Root of One](../articles_maths/the-two-idempotents-of-a-root-of-one.html)
 - [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html)
 - [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html)
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html)

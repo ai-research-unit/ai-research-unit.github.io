@@ -102,7 +102,7 @@ $$
 \tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t-\tilde Z\bigr)=\tfrac12\bigl(e_t- i\vec u\bigr).
 $$
 
-This is the halving map $\tilde Z\mapsto\tfrac12(e_t+\tilde Z)$ of *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra* read on the Hermitian root; they are the $e$ and $f$ of the previous sections, and $e+f=e_t$.
+This is the halving map $\tilde Z\mapsto\tfrac12(e_t+\tilde Z)$ of *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One* read on the Hermitian root; they are the $e$ and $f$ of the previous sections, and $e+f=e_t$.
 
 **The six properties.** Each is a statement about the pair, and each is one line.
 
@@ -189,7 +189,7 @@ $$
 (\vec u_2,\vec u_2)=(\vec u_3,\vec u_3),\qquad (\vec u_2,\vec u_3)=0 .
 $$
 
-So **the real and imaginary parts of a nilpotent are orthogonal real vectors of equal length**, and conversely any such pair gives a nilpotent. Up to scale this is $\tfrac12(\vec u_2+i\vec u_3)$, parametrised by a direction, an orientation in the plane perpendicular to it, and a length; the family is the nilpotent cone of *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*.
+So **the real and imaginary parts of a nilpotent are orthogonal real vectors of equal length**, and conversely any such pair gives a nilpotent. Up to scale this is $\tfrac12(\vec u_2+i\vec u_3)$, parametrised by a direction, an orientation in the plane perpendicular to it, and a length; the family is the nilpotent cone of *The Square Roots of Zero in the Biquaternion Algebra*.
 
 **Why equal lengths forbid both.** With $(\vec u_2,\vec u_3)=0$ and $(\vec u_2,\vec u_2)=(\vec u_3,\vec u_3)\neq0$, and with real pure elements anti-Hermitian,
 

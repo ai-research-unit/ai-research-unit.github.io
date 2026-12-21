@@ -51,10 +51,10 @@ The article takes the following results as established and does not prove them a
 | existence and uniqueness of the word on $\langle\tilde Q\rangle_{\natural}\neq0$ | *The Complete Polar Decomposition of a Regular Biquaternion*, §*Existence and Uniqueness* | the factorisation $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\vec U\Theta)$ and the uniqueness of the regrouping |
 | the eigenvalues, the axis, the pure root and the eigenprojections | *The Spectrum of a Biquaternion*, §*The Spectral Criterion*, and *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors* | the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$, the axis $\vec U=\vec Q/B$, the root $\vec{Ζ}$ and $\lambda_\pm=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\pm i\Theta)$ |
 | the closed forms of the exponential and the logarithm | *Biquaternion Elementary Functions*, §*The Closed Form* and §*The Eigenvalue Formula* | the exponential $\exp(\tilde Q)$ and the logarithm of the second factor |
-| the roots of one and their idempotents | *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*, §*The Roots of One* and §*The Two Idempotents of a Root* | the second half |
+| the roots of one and their idempotents | *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*, §*The Roots of One* and §*The Two Idempotents of a Root* | the second half |
 | the eigenbasis, its nilpotents and the spinor spaces | *Peirce Decompositions of the Biquaternion Algebra*, §*The Peirce Decompositions*, and *The Regular Radial Stratum: Apotent Elements*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners* and §*The Spinor Spaces and their Coordinates* | the eigenbasis, the diagonal action and the spinor spaces of §*The Eigenbasis and the Spinor Spaces* |
 | the hyperbolic form of a non-trivial root | *The Square Roots of One in the Biquaternion Algebra*, §*The Hyperbolic Normal Form*, and §*The Root From Its Coordinates* of this article | the two directions and the rapidity of §*The Two Pure Elements* |
-| the idempotent exponential form and the extraction $-i\tilde{Ζ}$ | §*The Idempotent Exponential Form* and §*The Bridge Between the Two Forms* of this article, on the halving map of *The Idempotents of the Biquaternion Algebra*, §*The Correspondence with the Roots of One* | §*The Idempotent Exponential Form* and §*The Bridge Between the Two Forms* |
+| the idempotent exponential form and the extraction $-i\tilde{Ζ}$ | §*The Idempotent Exponential Form* and §*The Bridge Between the Two Forms* of this article, on the halving map of *The Two Idempotents of a Root of One*, §*The Correspondence with the Roots of One* | §*The Idempotent Exponential Form* and §*The Bridge Between the Two Forms* |
 | the Peirce decomposition | *Peirce Decompositions of the Biquaternion Algebra*, §*The Peirce Decompositions* | the idempotents and the four corners |
 | the polar decomposition of the ordinary quaternions | *Modulus–Unit Polar Decomposition of Quaternions*, §*The Two Factors* | the classical limit |
 
@@ -288,7 +288,7 @@ The consistency of the second row is a consequence of $\langle\bar{\tilde Q}\ran
 
 ## The Root Reading
 
-The second half reads the same four-factor word at the elements where it closes, $\tilde{Ζ}^2=e_t$. The classification of the roots is that of *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*, and the exponential forms are read here on the polar word. The readings are collected in the table.
+The second half reads the same four-factor word at the elements where it closes, $\tilde{Ζ}^2=e_t$. The classification of the roots is that of *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*, and the exponential forms are read here on the polar word. The readings are collected in the table.
 
 | reading | object | form | what it shows |
 |---|---|---|---|
@@ -435,7 +435,7 @@ $$
 \tilde{Ζ}=\exp(i\pi\tilde\Pi_{\mathrm{id},--}),\qquad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Ζ})
 $$
 
-The identity is the idempotency of $\tilde\Pi_{\mathrm{id},--}$, and the halving is that of *The Idempotents of the Biquaternion Algebra*, §*The Correspondence with the Roots of One*. The form is a single exponential of one element where the polar word is an ordered product of four. The two ends of the halving are the trivial roots: $\tilde{Ζ}=e_t$ gives $\tilde\Pi_{\mathrm{id},--}=0$, and $\tilde{Ζ}=-e_t$ gives $\tilde\Pi_{\mathrm{id},--}=e_t$.
+The identity is the idempotency of $\tilde\Pi_{\mathrm{id},--}$, and the halving is that of *The Two Idempotents of a Root of One*, §*The Correspondence with the Roots of One*. The form is a single exponential of one element where the polar word is an ordered product of four. The two ends of the halving are the trivial roots: $\tilde{Ζ}=e_t$ gives $\tilde\Pi_{\mathrm{id},--}=0$, and $\tilde{Ζ}=-e_t$ gives $\tilde\Pi_{\mathrm{id},--}=e_t$.
 
 ### The Bridge Between the Two Forms
 
@@ -827,7 +827,7 @@ The two exponents of the word, the Hermitian $\mathcal H=i\frac{\theta_{\mathrm{
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the four factors, the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}} = \sqrt{\langle\tilde Q\rangle_{\natural}}$, the domain, and the degenerate cases against which the roots of the second half are read; §*The Algorithm* of that article, for the procedure in the coordinates of the element, the five steps, the factors and the exponents with their positions; and §*The Order of the Factors* of that article, for the exponents $i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ and $\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ of the two non-central factors and for the failing sum rule; §*The Single Exponential* above is the sharpened form, where the product is nevertheless a single exponential with a complex angle.
 - [The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion](the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the quaternion grouping, the other partial pairing, and the comparison of the two domains.
 - [The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the third grouping, $\tilde{Q} = HU$, which is not partial and has the full domain.
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the roots of one and the halving map to the idempotents.
+- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the classification of the roots of one and the halving map to the idempotents.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html) and [Hermitian Idempotents and the Peirce Decomposition](hermitian-idempotents-and-the-peirce-decomposition.html), for the Peirce pieces into which a root of one splits the algebra through its halving idempotents.
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the coordinate systems $Q_\mu = q_\mu+iq'_\mu$ used to read the coordinates of a root.
 - [Modulus–Unit Polar Decomposition of Quaternions](modulus-unit-polar-decomposition-of-quaternions.html), for the quaternion polar form that the Hamilton representation generalises on the real quaternions.
