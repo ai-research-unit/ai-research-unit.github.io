@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Potency and Fibre Type in the Biquaternion Algebra — Biquaternion Universe</title>
-  <meta name="description" content="The biquaternion algebra carries two parallel classifications. One is the potency classification of The Potencies of the Four Strata: every element…">
+  <meta name="description" content="The biquaternion algebra carries two classifications that look independent at first sight. The first is the potency classification: every element is…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,23 +73,57 @@
       <div class="article-body">
         <h1 id="potency-and-fibre-type-in-the-biquaternion-algebra"><strong>Potency and Fibre Type in the Biquaternion Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The biquaternion algebra carries two parallel classifications. One is the <strong>potency classification</strong> of <em>The Potencies of the Four Strata</em>: every element belongs to one of the four strata of regularity and radiality,</p>
+<p>The biquaternion algebra carries two classifications that look independent at first sight. The first is the potency classification: every element is apotent, a scaled unipotent, a scaled idempotent, or nilpotent, and these four classes are the four strata of regularity and radiality. The second is the fibre classification of the squaring map: over a generic element there are four square roots, over some elements two, and over others none or positive-dimensional families.</p>
+<p>This article compares the two classifications. The claim is that, away from the scalar line, they are two readings of one pair of invariants. The quaternionic norm and the square of the vector part are in dual positions in two quadratic equations attached to an element: the characteristic quadratic, whose roots are the eigenvalues, and the root quadratic, whose solutions are the squares of the scalar parts of the square roots. The first invariant is the constant term of one and the discriminant of the other; the second is the discriminant of one and the constant term of the other. The four vanishing patterns therefore match the four potency classes to the four finite or empty fibre types.</p>
+<p>The scalar line is the single exception. There the root reduction divides by the vector part of the radicand and fails, the fibre becomes positive-dimensional, and an element can have roots outside its own stratum. The origin adds a second scalar phenomenon: its fibre is the whole nilpotent cone, while every other nilpotent has empty fibre despite sharing the same potency.</p>
+<p>The article is a synthesis. The two invariants are defined in <em>Introduction to the Four Strata of Regularity and Radiality</em>; the potency shapes and their strata are developed in <em>The Potencies of the Four Strata</em> and the four stratum articles; the spectral quadratic is <em>The Characteristic Quadratic of the Biquaternion Algebra</em>, the root quadratic is <em>The Root Quadratic of the Squaring Map of the Biquaternion Algebra</em>, and the four non-scalar fibres are computed in their dedicated articles.</p>
+<h2 id="the-two-invariants">The Two Invariants</h2>
+<p>Write a general element as</p>
 <p>$$
-\Sigma_{11}=\{N\neq0,\ B^2\neq0\},\quad
-\Sigma_{10}=\{N\neq0,\ B^2=0\},\quad
-\Sigma_{01}=\{N=0,\ B^2\neq0\},\quad
-\Sigma_{00}=\{N=0,\ B^2=0\},
+\tilde Q=Q_te_t+\vec Q,\qquad
+\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z.
 $$</p>
-<p>and its potency is apotent, scaled unipotent, scaled idempotent or nilpotent accordingly. The other is the <strong>fibre classification</strong> of the squaring map $S(\tilde Q)=\tilde Q^2$ of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>: the fibre $S^{-1}(\tilde Q)$ has four, two, two or zero elements off the scalar line, according to the same four strata.</p>
-<p><strong>The thesis.</strong> The two classifications are not merely indexed by the same pair: they are two sides of one classification, with two invariants read in dual order, and with one exception, the scalar line.</p>
-<p><strong>The match.</strong> For non-scalar $\tilde Q$:</p>
+<p>The first invariant is the quaternionic norm</p>
+<p>$$
+N=Q_t^2+B^2,
+$$</p>
+<p>the scalar coefficient of $\tilde Q\tilde Q^{\natural}$. It vanishes on the zero-divisor cone and is non-zero on the invertible elements. The second invariant is</p>
+<p>$$
+B^2=Q_x^2+Q_y^2+Q_z^2,
+$$</p>
+<p>the complex square of the vector part; it is the negative of the scalar part of the square of the pure element $\vec Q$. The pair $([N\neq0],[B^2\neq0])$ defines the four strata</p>
+<ul>
+<li>$\Sigma_{11}$: $N\neq0$ and $B^2\neq0$;</li>
+<li>$\Sigma_{10}$: $N\neq0$ and $B^2=0$;</li>
+<li>$\Sigma_{01}$: $N=0$ and $B^2\neq0$;</li>
+<li>$\Sigma_{00}$: $N=0$ and $B^2=0$.</li>
+</ul>
+<p>The stratum $\Sigma_{10}$ contains the non-zero complex scalars, denoted $\Sigma_{10}^{\mathrm s}$, and also the non-scalar Jordan elements, denoted $\Sigma_{10}^{\mathrm J}$. These two parts behave differently under squaring, so they are kept apart in what follows.</p>
+<h2 id="the-potency-side">The Potency Side</h2>
+<p>The potency of an element is defined by the shape of its square. An element is nilpotent when its square is zero. It is unipotent when it has the form $e_t+\text{(square-zero element)}$, and a scaled unipotent when a non-zero scalar multiple of it is unipotent. It is idempotent in the biquaternion sense when $\tilde Q^2=\tilde Q$ and $\tilde Q\notin\{0,e_t\}$, and a scaled idempotent when a non-zero multiple of it is of that form. Finally it is apotent when no non-zero multiple of it has any of those three shapes.</p>
+<p>The terms <em>idempotent</em> and <em>unipotent</em> are used here in the biquaternion potency vocabulary, with the endpoints $0$ and $e_t$ excluded from the idempotent shape. In the ordinary ring vocabulary both $0$ and $e_t$ satisfy $p^2=p$; in the biquaternion vocabulary $0$ is nilpotent and $e_t$ is unipotent, and the word idempotent names the non-trivial solutions. This separation is part of the definitions in <em>The Potencies of the Four Strata</em>.</p>
+<p>The potency classes coincide with the four strata. The elements of $\Sigma_{11}$ are apotent. On $\Sigma_{10}$ the element is a scaled unipotent: its scalar part is non-zero, and division by that scalar brings it to a unipotent shape. On $\Sigma_{01}$ the element is a scaled idempotent; its scalar part is non-zero, and division by twice that scalar brings it to an idempotent with scalar part $\tfrac12$. On $\Sigma_{00}$ the element is nilpotent, because $N=0$ and $B^2=0$ force $\tilde Q^2=0$.</p>
+<p>The basic calculations behind these statements are short. If $\tilde Q^2=0$, then comparing scalar parts of the square gives $Q_t^2=B^2$ and comparing vector parts gives $Q_t\vec Q=0$; if $Q_t\neq0$ this would force $\vec Q=0$ and then $Q_t=0$, so $Q_t=0$ and $B^2=0$. Thus $\Sigma_{00}$ is exactly the nilpotent cone. If instead $\tilde Q\in\Sigma_{00}$ is scaled by a non-zero scalar $\alpha$, both $N$ and $B^2$ are multiplied by $\alpha^2$; the two vanishing predicates are unchanged by scaling. The shapes on the three non-apotent strata are normalised by scalar division, and the details of the normalisations are in the potency articles.</p>
+<h2 id="the-fibre-side">The Fibre Side</h2>
+<p>Let now $S(\tilde Q)=\tilde Q^2$ be the squaring map and let $\tilde Q$ be a non-scalar radicand. Writing a root as $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ gives the two equations</p>
+<p>$$
+2\mathsf Z_t\vec{\mathsf Z}=\vec Q,
+\qquad
+\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=Q_t.
+$$</p>
+<p>The vector equation forces $\mathsf Z_t\neq0$ and determines $\vec{\mathsf Z}$ in terms of $\mathsf Z_t$. Substituting into the scalar equation and putting $x=\mathsf Z_t^2$ produces the root quadratic</p>
+<p>$$
+4x^2-4Q_tx-B^2=0.
+$$</p>
+<p>Thus the fibre is controlled by the non-zero solutions of this quadratic, each solution giving the opposite pair $\pm(\sqrt x\,e_t+\vec Q/(2\sqrt x))$. The degree of the fibre is twice the number of admissible solutions.</p>
+<p>The four non-scalar cases can now be read in order. When $N\neq0$ and $B^2\neq0$, the discriminant $16N$ is non-zero and the constant term $-B^2$ is non-zero, so there are two distinct non-zero solutions and hence four roots. When $N\neq0$ and $B^2=0$ with $\vec Q\neq0$, the solutions are $x=0$ and $x=Q_t$; the first is excluded by $\mathsf Z_t\neq0$, and the second is non-zero because $Q_t^2=N$, giving two roots. When $N=0$ and $B^2\neq0$, the discriminant vanishes and the double solution is $x=Q_t/2$, which is non-zero because $Q_t^2=-B^2$, giving two roots. When $N=0$ and $B^2=0$ with $\tilde Q\neq0$, the only solution is $x=0$, which is excluded, giving no roots.</p>
+<p>These four statements are the content of the four fibre articles and of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>. The resulting match is summarised below.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Stratum</th>
 <th>Potency</th>
-<th>Characteristic quadratic</th>
-<th>Root quadratic</th>
+<th>Root quadratic in $x=\mathsf Z_t^2$</th>
 <th>Fibre of $S$</th>
 </tr>
 </thead>
@@ -97,38 +131,60 @@ $$</p>
 <tr>
 <td>$\Sigma_{11}$</td>
 <td>apotent</td>
-<td>distinct non-zero eigenvalues</td>
-<td>two distinct non-zero $x$</td>
-<td>$4$ roots</td>
+<td>two distinct non-zero solutions</td>
+<td>four roots</td>
 </tr>
 <tr>
 <td>$\Sigma_{10}^{\mathrm J}$</td>
-<td>scaled unipotent (Jordan non-scalar)</td>
-<td>repeated non-zero eigenvalue</td>
-<td>$x=0$ and $x=Q_t\neq0$</td>
-<td>$2$ roots</td>
+<td>scaled unipotent</td>
+<td>$x=0$ excluded, $x=Q_t\neq0$ remains</td>
+<td>two roots</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>scaled idempotent</td>
-<td>distinct eigenvalues, one zero</td>
-<td>double $x=Q_t/2\neq0$</td>
-<td>$2$ roots</td>
+<td>double solution $x=Q_t/2\neq0$</td>
+<td>two roots</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}\setminus\{0\}$</td>
 <td>nilpotent</td>
-<td>repeated zero eigenvalue</td>
-<td>$x=0$ only</td>
-<td>$0$ roots</td>
+<td>only $x=0$, excluded</td>
+<td>empty</td>
 </tr>
 </tbody>
 </table></div>
-<p>For the two scalar cases the row of the potency table and the row of the fibre table must be separated from the non-scalar rows:</p>
+<p>The exclusion of $x=0$ in the second and fourth rows is forced by the non-scalar condition $\vec Q\neq0$: a root of a non-scalar element cannot have zero scalar part, because its vector equation would have zero left side.</p>
+<h2 id="the-characteristic-and-root-quadratics-and-the-duality">The Characteristic and Root Quadratics and the Duality</h2>
+<p>The match is not an accident of the coefficients: it is the constant–discriminant exchange between two quadratic polynomials attached to $\tilde Q$.</p>
+<p>The first is the characteristic quadratic of $\tilde Q$. In the matrix model it is the characteristic polynomial of the matrix representing $\tilde Q$, and directly from the scalar–vector form it is</p>
+<p>$$
+p_{\tilde Q}(X)=X^2-2Q_tX+N.
+$$</p>
+<p>Its roots are the two eigenvalues of $\tilde Q$. Its constant term is $N$ and its discriminant is</p>
+<p>$$
+(-2Q_t)^2-4N=4(Q_t^2-N)=-4B^2.
+$$</p>
+<p>Thus the vanishing of the norm is the vanishing of the constant term of the characteristic quadratic, and the vanishing of the vector square is the vanishing of its discriminant. The former says that one eigenvalue is zero; the latter says that the two eigenvalues coincide.</p>
+<p>The second is the root quadratic</p>
+<p>$$
+r_{\tilde Q}(x)=4x^2-4Q_tx-B^2,
+$$</p>
+<p>which arose from the square-root equation. Its constant term is $-B^2$ and its discriminant is</p>
+<p>$$
+(-4Q_t)^2-4\cdot4\cdot(-B^2)=16(Q_t^2+B^2)=16N.
+$$</p>
+<p>The two invariants have therefore exchanged roles. In $p_{\tilde Q}$, $N$ is the constant term and $B^2$ is (up to a non-zero factor) the discriminant. In $r_{\tilde Q}$, $B^2$ is the constant term and $N$ is the discriminant. The definitions and proofs of the two polynomials are given in <em>The Characteristic Quadratic of the Biquaternion Algebra</em> and <em>The Root Quadratic of the Squaring Map of the Biquaternion Algebra</em>.</p>
+<p>The fibre type is read from $r_{\tilde Q}$ as follows: the discriminant controls whether the two solutions in $x$ coincide, and the constant term controls whether one of them is the excluded value $x=0$. The potency is read from $p_{\tilde Q}$ as follows: the constant term controls whether an eigenvalue is zero, and the discriminant controls whether the eigenvalues coincide. Because the roles of $N$ and $B^2$ are exchanged, the four strata of one classification are matched to the four fibre types of the other.</p>
+<h2 id="the-scalar-line-as-the-exception">The Scalar Line as the Exception</h2>
+<p>The match described so far requires the radicand to be non-scalar. On the scalar line $\vec Q=0$ the reduction fails, because the vector equation $2\mathsf Z_t\vec{\mathsf Z}=0$ factorises instead of determining $\vec{\mathsf Z}$.</p>
+<p>Over a non-zero scalar $qe_t$, the fibre is the two scalar roots $\pm\sqrt q\,e_t$ together with the pure solutions of $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, a four-real-parameter family. The radicand lies in $\Sigma_{10}^{\mathrm s}$ and is scaled unipotent, but its fibre is infinite and contains roots in $\Sigma_{11}$ as well as roots in $\Sigma_{10}^{\mathrm s}$. Thus the pair $(N\neq0,B^2=0)$ no longer determines the fibre type: a non-scalar element with the same pair has only two roots, both in $\Sigma_{10}^{\mathrm J}$, whereas the scalar has an infinite fibre mixing strata.</p>
+<p>At the origin the second scalar phenomenon occurs. The origin lies in $\Sigma_{00}$ and is nilpotent, but its fibre is the whole square-zero cone $\Sigma_{00}$. Every non-zero nilpotent lies in the same stratum and has the same potency, yet its fibre is empty. Thus potency does not determine the fibre on $\Sigma_{00}$ either: it must be supplemented by the distinction between the origin and the other nilpotents.</p>
+<p>These two cases are the exact failures of the correspondence. The scalar line and the origin are collected in the following table.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Stratum part</th>
+<th>Locus</th>
 <th>Potency</th>
 <th>Fibre of $S$</th>
 </tr>
@@ -137,96 +193,59 @@ $$</p>
 <tr>
 <td>$\Sigma_{10}^{\mathrm s}=\{qe_t:q\neq0\}$</td>
 <td>scaled unipotent, scalar</td>
-<td>$2$ scalar roots plus a $4$-parameter pure family</td>
+<td>two scalar roots plus a four-parameter pure family</td>
 </tr>
 <tr>
-<td>$\Sigma_{00}$ at $0$</td>
-<td>nilpotent (the origin)</td>
-<td>the whole square-zero cone $\Sigma_{00}$</td>
+<td>$q=0$, the origin</td>
+<td>nilpotent</td>
+<td>the whole cone $\Sigma_{00}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}\setminus\{0\}$</td>
+<td>nilpotent</td>
+<td>empty</td>
 </tr>
 </tbody>
 </table></div>
-<p>The two scalar pieces are the exception: the pair $(N,B^2)$ still determines the potency, but not the fibre, because the reduction of the root equation divides by $\vec Q$.</p>
-<p>The article is a synthesis. The proofs of the four non-scalar fibres are in the four fibre articles; the potency readings are proved in <em>The Potencies of the Four Strata</em> and the four stratum articles; the quadratic duality is in <em>The Two Quadratics of the Squaring Map of the Biquaternion Algebra</em>.</p>
-<p><strong>Conventions.</strong> Throughout, $\tilde Q=Q_te_t+\vec Q$, $N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural}$, $B^2=Q_x^2+Q_y^2+Q_z^2$, $S(\tilde Q)=\tilde Q^2$, and $\Sigma_{10}=\Sigma_{10}^{\mathrm s}\sqcup\Sigma_{10}^{\mathrm J}$ with $\Sigma_{10}^{\mathrm s}=\mathbb{C}^{\times}e_t$ the scalar part and $\Sigma_{10}^{\mathrm J}$ the non-scalar Jordan part.</p>
-<h2 id="the-two-sides">The Two Sides</h2>
-<p><strong>The potency side.</strong> For $\tilde Q\in\mathbb{B}$ the potency is defined by the shape of the element's square; it is constant on each stratum:</p>
-<ul>
-<li>$\Sigma_{11}$: apotent, no non-zero scalar multiple of which is nilpotent, idempotent or unipotent;</li>
-<li>$\Sigma_{10}$: scaled unipotent $\alpha u$ with $\alpha\in\mathbb{C}^{\times}$ and $(u-e_t)^2=0$; the scalar part of $u$ is $1$, and the coefficient is $\alpha=Q_t$;</li>
-<li>$\Sigma_{01}$: scaled idempotent $\alpha e$ with $\alpha\in\mathbb{C}^{\times}$ and $e^2=e$, $e\notin\{0,e_t\}$; the scalar part of $e$ is $\tfrac12$, and the coefficient is $\alpha=2Q_t$;</li>
-<li>$\Sigma_{00}$: nilpotent, $\tilde Q^2=0$.</li>
-</ul>
-<p>The details, with the precise shapes and the exclusion of the ordinary-ring endpoints, are <em>The Potencies of the Four Strata</em>. In particular the vocabulary is separated from the ordinary-ring vocabulary: in the corpus, $0$ is nilpotent and $e_t$ is unipotent, while an <strong>idempotent</strong> is a non-trivial solution of $p^2=p$, excluding $0$ and $e_t$.</p>
-<p><strong>The fibre side.</strong> The fibre $S^{-1}(\tilde Q)$ is classified in <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>: off the scalar line the four strata give four, two, two and zero roots, and the roots remain in the stratum of their square.</p>
-<h2 id="the-common-invariants">The Common Invariants</h2>
-<p><strong>Theorem (two invariants, two readings).</strong> Let $\tilde Q$ be non-scalar. The characteristic quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$ and the root quadratic $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2$ satisfy</p>
-<p>$$
-\operatorname{const}p_{\tilde Q}=N,\qquad \operatorname{disc}p_{\tilde Q}=-4B^2,
-$$</p>
-<p>$$
-\operatorname{const}r_{\tilde Q}=-B^2,\qquad \operatorname{disc}r_{\tilde Q}=16N.
-$$</p>
-<p>Hence $N$ is the constant term of the characteristic quadratic and the discriminant of the root quadratic, while $B^2$ is the discriminant of the characteristic quadratic and the negative constant term of the root quadratic. The potency stratum is the sign pair $([N\neq0],[B^2\neq0])$; the fibre type is determined by the same pair, with the roles of constant term and discriminant exchanged.</p>
-<p><strong>Proof.</strong> The identities are the constant–discriminant exchange of <em>The Two Quadratics of the Squaring Map of the Biquaternion Algebra</em>. The stratum is by definition indexed by whether $N$ and $B^2$ vanish. The fibre table is obtained by reading the discriminant and constant term of $r_{\tilde Q}$: discriminant zero ($N=0$) makes the $x$-solutions coincide; constant term zero ($B^2=0$) makes $x=0$ a solution; and the root $x=0$ is excluded for a non-scalar radicand because $\vec Q\neq0$ forces $\mathsf Z_t\neq0$. ∎</p>
-<p><strong>Corollary (the potency is a function of the fibre type off the scalar line).</strong> For non-scalar $\tilde Q$, the pair $([N\neq0],[B^2\neq0])$ — hence the potency — is determined by the fibre $S^{-1}(\tilde Q)$:</p>
-<ul>
-<li>four roots $\iff\Sigma_{11}\iff$ apotent;</li>
-<li>two roots with a double non-zero $x$ $\iff\Sigma_{01}\iff$ scaled idempotent;</li>
-<li>two roots with one lost $x=0$ $\iff\Sigma_{10}^{\mathrm J}\iff$ scaled unipotent Jordan;</li>
-<li>empty fibre $\iff\Sigma_{00}\setminus\{0\}\iff$ nilpotent.</li>
-</ul>
-<p>Conversely the fibre type is determined by the potency stratum, since the stratum determines the pair $(N,B^2)$. The correspondence is a bijection between the four non-scalar potency rows and the four non-scalar fibre types.</p>
-<p><strong>Remark (the scalar line breaks the equivalence of the tables).</strong> On $\Sigma_{10}^{\mathrm s}$ the element is scalar and the fibre is infinite (two points plus a four-parameter family); on $\Sigma_{00}$ the origin has fibre $\Sigma_{00}$ while every other nilpotent has empty fibre. The potency classification still separates these cases (the non-zero scalar is scaled unipotent; the origin and the non-zero nilpotents are all nilpotent), but the fibre classification does not: the origin and the rest of $\Sigma_{00}$ share a potency and differ in their fibre, and the non-zero scalar shares its stratum with the Jordan elements while its fibre differs in kind (positive-dimensional rather than finite). The scalar line is the exact locus where "potency = fibre type" fails.</p>
 <h2 id="what-the-correspondence-is-and-is-not">What the Correspondence Is and Is Not</h2>
-<p><strong>It is an equivalence of classification data, not of objects.</strong> The potency is a property of the element; the fibre is a property of the map over the element. The theorem says the two are functions of one another off the scalar line, because both are functions of the pair $(N,B^2)$ with the two invariants in dual positions.</p>
-<p><strong>It is not a claim of a canonical bijection between roots and elements.</strong> The fibre has $4$, $2$, $2$ or $0$ elements, and the potency is a single class. The correspondence is at the level of strata and fibre types, not a pairing of individual roots with individual elements.</p>
-<p><strong>It is not a claim that the fibres form a fibration.</strong> The cardinality and dimension jump across the two cones; the fibre classification is a stratified classification, not a bundle classification. This is why the four non-scalar rows are stated separately, and why the scalar line is separated.</p>
-<p><strong>The two bits are necessary.</strong> The four sign patterns of $(N,B^2)$ all occur, so neither bit alone determines the potency or the fibre type; the pair is minimal. The two differentials $dN=2(Q_t,\vec Q)$ and $dB^2=2(0,\vec Q)$ are linearly independent off $Q_t=0$ and $\vec Q=0$, confirming that the two invariants are independent there.</p>
+<p>The correspondence is an equivalence of classification data for non-scalar elements: both the potency stratum and the fibre type are functions of the pair $([N\neq0],[B^2\neq0])$, read through the two quadratics with the invariants in exchanged roles.</p>
+<p>It is not a bijection between individual roots and individual elements. The potency is a single class attached to an element, whereas a fibre is a set of four, two or zero elements. What matches is the type of the stratum with the type of the fibre, not a pairing of elements.</p>
+<p>It is also not a fibration statement. The cardinality and the dimension of the fibre jump as the radicand crosses the two cones, and the scalar line has positive-dimensional fibres. The classification is stratified, and the four non-scalar rows plus the scalar exceptions are the strata.</p>
+<p>Finally, both bits of the pair $(N,B^2)$ are needed. All four vanishing patterns occur, and neither invariance alone separates the four rows. The two differentials $dN=2(Q_t,\vec Q)$ and $dB^2=2(0,\vec Q)$ are independent away from $Q_t=0$ and $\vec Q=0$, so the two invariants are locally independent on the non-scalar locus.</p>
 <h2 id="summary">Summary</h2>
-<p>Let $\tilde Q$ be non-scalar, with $N=Q_t^2+B^2$ and $B^2=(\vec Q,\vec Q)$.</p>
+<p>For a non-scalar biquaternion element, the potency stratum and the fibre type of the squaring map are two readings of the same pair of invariants $N=Q_t^2+B^2$ and $B^2=(\vec Q,\vec Q)$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Stratum</th>
 <th>Potency</th>
 <th>Fibre of $S$</th>
-<th>Degeneration of $r_{\tilde Q}$</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>$\Sigma_{11}$</td>
 <td>apotent</td>
-<td>$4$ roots</td>
-<td>two distinct non-zero $x$</td>
+<td>four roots</td>
 </tr>
 <tr>
 <td>$\Sigma_{10}^{\mathrm J}$</td>
 <td>scaled unipotent</td>
-<td>$2$ roots</td>
-<td>$x=0$ lost, $x=Q_t$ kept</td>
+<td>two roots</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>scaled idempotent</td>
-<td>$2$ roots</td>
-<td>double $x=Q_t/2$</td>
+<td>two roots</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}\setminus\{0\}$</td>
 <td>nilpotent</td>
 <td>empty</td>
-<td>only $x=0$</td>
 </tr>
 </tbody>
 </table></div>
-<ul>
-<li>The characteristic quadratic $p_{\tilde Q}=X^2-2Q_tX+N$ has constant term $N$ and discriminant $-4B^2$; the root quadratic $r_{\tilde Q}=4x^2-4Q_tx-B^2$ has constant term $-B^2$ and discriminant $16N$.</li>
-<li>The two invariants are in dual positions, so the four strata of potency are matched to the four non-scalar fibre types.</li>
-<li>The scalar line $\Sigma_{10}^{\mathrm s}\cup\{0\}$ is the exact exception: there the fibre can be positive-dimensional, and over $0$ it is the whole cone while every other nilpotent has empty fibre.</li>
-<li>The correspondence is between stratum types, not between individual elements or roots, and it is not a fibration.</li>
-</ul>
+<p>The mechanism is the constant–discriminant exchange: the characteristic quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$ has constant term $N$ and discriminant $-4B^2$, while the root quadratic $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2$ has constant term $-B^2$ and discriminant $16N$. The scalar line $\Sigma_{10}^{\mathrm s}$ and the origin are the exact exceptions: on the non-zero scalar line the fibre is infinite and crosses strata, and over the origin the fibre is the whole cone while every other nilpotent has empty fibre.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -242,15 +261,15 @@ $$</p>
 </tr>
 <tr>
 <td>$\Sigma_{10}^{\mathrm s},\Sigma_{10}^{\mathrm J}$</td>
-<td>Scalar and Jordan parts of the regular non-radial stratum</td>
+<td>Scalar and Jordan parts of $\Sigma_{10}$</td>
 </tr>
 <tr>
 <td>$N=Q_t^2+B^2$</td>
-<td>Quaternionic norm; constant term of $p_{\tilde Q}$</td>
+<td>Quaternionic norm</td>
 </tr>
 <tr>
 <td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
-<td>Vector square; discriminant of $p_{\tilde Q}$</td>
+<td>Vector square</td>
 </tr>
 <tr>
 <td>$p_{\tilde Q}(X)=X^2-2Q_tX+N$</td>
@@ -271,7 +290,8 @@ $$</p>
 <li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, for the potency classification.</li>
 <li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the strata and the two invariants.</li>
 <li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table.</li>
-<li><a href="the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a>, for the constant–discriminant duality.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the spectral quadratic.</li>
+<li><a href="the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>, for the root quadratic and its comparison with the characteristic quadratic.</li>
 <li><a href="the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html">The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</a>, for the $\Sigma_{11}$ fibre.</li>
 <li><a href="the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</a>, for the $\Sigma_{10}^{\mathrm J}$ fibre.</li>
 <li><a href="the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>, for the $\Sigma_{01}$ fibre.</li>

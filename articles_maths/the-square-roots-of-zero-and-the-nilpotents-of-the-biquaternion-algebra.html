@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra — Biquaternion Universe</title>
-  <meta name="description" content="This article computes the fibre of the squaring map over the origin: the elements with">
+  <meta name="description" content="This article computes the square roots of the origin in the biquaternion algebra: the elements whose square is zero. Since the square is the plain algebra…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,114 +73,98 @@
       <div class="article-body">
         <h1 id="the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra"><strong>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article computes the fibre of the squaring map $S(\tilde Q)=\tilde Q^2$ over the <strong>origin</strong>: the elements $\tilde{Ζ}\in\mathbb{B}$ with</p>
+<p>This article computes the square roots of the origin in the biquaternion algebra: the elements $\tilde{Ζ}$ whose square is zero. Since the square is the plain algebra product, the question is the first nontrivial special value of the squaring map, namely the fibre over $0$.</p>
+<p>The calculation has a simple shape. Writing a root in scalar and vector parts splits $\tilde{Ζ}^2=0$ into a vector equation and a scalar equation. The vector equation says that the product of the scalar part with the vector part is zero, so either the root is a scalar or it is pure. In the scalar case the scalar equation forces the root to be zero. In the pure case it requires the complex square of the vector part to vanish, which is one complex equation in three complex unknowns. Its solution set is a cone of complex dimension two, or real dimension four, and its non-zero elements are exactly the nilpotents of the algebra.</p>
+<p>The article records the square-zero criterion, derives the null cone in real coordinates, and identifies the non-zero roots with the non-zero nilpotents. The fibre over $0$ is the whole cone $\Sigma_{00}$; every other point of $\Sigma_{00}$ has empty fibre, as shown in <em>The Square Roots of a Nonzero Nilpotent: The Empty Fibre</em>. The squaring map itself is <em>The Squaring Map of the Biquaternion Algebra</em>, and the stratum is <em>The Non-Regular Non-Radial Stratum: Nilpotent Elements</em>.</p>
+<h2 id="the-equation-for-a-root-of-zero">The Equation for a Root of Zero</h2>
+<p>Let a candidate square root be</p>
 <p>$$
-\tilde{Ζ}^2=0 .
+\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z},\qquad
+\vec{\mathsf Z}=\mathsf Z_x\vec e_x+\mathsf Z_y\vec e_y+\mathsf Z_z\vec e_z,
 $$</p>
-<p>The multiplication is the plain product $\tilde Q_1\tilde Q_2$ of <em>The Plain Bilinear Product</em>, and that product is the whole of the algebra.</p>
-<p><strong>The fibre reading.</strong> The origin is the scalar $qe_t$ with $q=0$ on the scalar line of <em>The Square Roots of a Nonzero Complex Scalar</em>. Its fibre is the whole square-zero cone</p>
+<p>with complex coefficients. In the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ the square is</p>
 <p>$$
-S^{-1}(0)=\Sigma_{00}=\{\tilde Q\in\mathbb{B}:\tilde Q^2=0\},
+\tilde{Ζ}^2=\bigl(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})\bigr)e_t
++2\mathsf Z_t\vec{\mathsf Z},
+\qquad
+(\vec{\mathsf Z},\vec{\mathsf Z})=\mathsf Z_x^2+\mathsf Z_y^2+\mathsf Z_z^2.
 $$</p>
-<p>the origin together with the non-zero nilpotents. This is the unique non-empty fibre over $\Sigma_{00}$: every non-zero nilpotent has empty fibre as a radicand, by <em>The Square Roots of a Nonzero Nilpotent: The Empty Fibre</em>. The same cone is the final stratum of the fibre classification, <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>.</p>
-<p><strong>The results.</strong> The roots of $0$ are the origin together with the nilpotent cone, the pure biquaternions whose complex vector part is isotropic, a four-real-parameter family. The non-zero roots are exactly the <strong>nilpotents</strong>, the non-zero elements whose square vanishes; they are pure with $Q_{1t}=0$ and $Q_{1x}^2+Q_{1y}^2+Q_{1z}^2=0$, and they form the nilpotent cone of complex dimension two and real dimension four inside the vector subspace. Every nilpotent has index two, so $\tilde Q_1^3=0$ exactly when $\tilde Q_1^2=0$; each non-zero nilpotent annihilates itself and is a two-sided zero divisor, the pure family of the zero-divisor set.</p>
-<p>The scalar $0$ is a root of itself and a nilpotent; it is not an idempotent in the biquaternion terminology, where an idempotent satisfies $p^2=p$ and $p\notin\{0,e_t\}$, and it is not a unipotent. The idempotents are <em>The Idempotents of the Biquaternion Algebra</em>.</p>
-<p><strong>The companion articles.</strong> The roots of $+1$ are <em>The Square Roots of One in the Biquaternion Algebra</em>; the roots of $-1$ are <em>The Square Roots of Minus One in the Biquaternion Algebra</em>; the general fibre is <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>; the fibre over a non-zero nilpotent is <em>The Square Roots of a Nonzero Nilpotent: The Empty Fibre</em>; and the potency reading is <em>Potency and Fibre Type in the Biquaternion Algebra</em>.</p>
-<p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, a generic element $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ and $Q_\mu\in\mathbb{C}$, and a root of a central value $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$. The complexified inner product is</p>
+<p>Setting this equal to $0$ and comparing scalar and vector parts gives</p>
 <p>$$
-(\vec Q_1,\vec Q_2)=\sum_kQ_{1k}Q_{2k},
+2\mathsf Z_t\vec{\mathsf Z}=0,
+\qquad
+\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=0.
 $$</p>
-<p>the square of a pure element is $\vec Q^2=-(\vec Q,\vec Q)e_t$, and the <strong>central square</strong> is</p>
+<p>Over the field $\mathbb{C}$, the vector equation holds exactly when $\mathsf Z_t=0$ or $\vec{\mathsf Z}=0$. These two cases are disjoint and exhaustive.</p>
+<h2 id="the-scalar-case-the-origin">The Scalar Case: the Origin</h2>
+<p>If $\vec{\mathsf Z}=0$, then $\tilde{Ζ}=\mathsf Z_te_t$ and the scalar equation is</p>
 <p>$$
-\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=C(\tilde Q)e_t,\qquad C(\tilde Q)=\sum_{\mu\in\{t,x,y,z\}}Q_\mu^2.
+\mathsf Z_t^2=0.
 $$</p>
-<p>The quaternionic conjugation is ${}^{\natural}$, the norm is $N=\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q=Q_t^2+B^2$, and the vector square is $B^2=Q_x^2+Q_y^2+Q_z^2$. The remarkable subspaces $\mathbb{B}_{C}$, $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are <em>The Centre Subspace and the Vector Subspace</em>, <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em> and <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em>. A root of a central value is written $\tilde{Ζ}$ (§<em>The Root Convention</em> of <em>Special Element and Peirce Conventions</em>), a nilpotent $\tilde Q_{\mathrm{nil}}$ (§<em>The Nilpotent Convention</em>), and a generic element $\tilde Q$.</p>
-<p>The equations name a product, so the roots and the nilpotents are relative to it. The general definition of the power, the square, the root of a central value and the nilpotent, with the index of nilpotency and the square-zero element, is <em>Definitions for the Study of the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</em>, §<em>Powers, the Square and the Roots</em>. Throughout this article the square is the one of the general plain bilinear product, the multiplication of the algebra; the other three general products carry roots of $0$ and square-zero sets of their own, and they are <em>Square Roots of Zero and the Nilpotents of the General Plain Sesqualgebra</em>, <em>Square Roots of Zero and the Nilpotents of the General Quaternionic Algebra</em> and <em>Square Roots of Zero and the Nilpotents of the General Quaternionic Sesqualgebra</em>.</p>
-<h2 id="the-roots-of-zero">The Roots of Zero</h2>
-<p><strong>The roots of $0$ are exactly the origin and the nilpotent cone, the pure biquaternions with $(\vec{Ζ},\vec{Ζ})=0$, a four-real-parameter family; the nonzero roots are the nilpotents.</strong></p>
-<p>A <strong>root of $0$</strong> is an element $\tilde{Ζ}\in\mathbb{B}$ with $\tilde{Ζ}^2=0$, the square being the one of the general plain bilinear product.</p>
-<h3 id="the-reduction">The Reduction</h3>
-<p>Write the root in scalar and vector parts,</p>
+<p>Since $\mathbb{C}$ is a field, $\mathsf Z_t=0$. The only scalar root of zero is therefore the origin:</p>
 <p>$$
-\tilde{Ζ}=Ζ_te_t+\vec{Ζ},\qquad \vec{Ζ}=Ζ_x\vec e_x+Ζ_y\vec e_y+Ζ_z\vec e_z,\qquad Ζ_k\in\mathbb{C}.
+\tilde{Ζ}=0.
 $$</p>
-<p>The square of a biquaternion is given by the product formula,</p>
+<h2 id="the-pure-case-the-null-cone">The Pure Case: the Null Cone</h2>
+<p>If $\mathsf Z_t=0$, then $\tilde{Ζ}=\vec{\mathsf Z}$ is pure and the scalar equation is</p>
 <p>$$
-\tilde{Ζ}^2=\bigl(Ζ_t^2-(\vec{Ζ},\vec{Ζ})\bigr)e_t+2Ζ_t\vec{Ζ},\qquad (\vec{Ζ},\vec{Ζ})=Ζ_x^2+Ζ_y^2+Ζ_z^2,
+(\vec{\mathsf Z},\vec{\mathsf Z})=0,
+\quad\text{that is}\quad
+\mathsf Z_x^2+\mathsf Z_y^2+\mathsf Z_z^2=0.
 $$</p>
-<p>so equating $\tilde{Ζ}^2$ to $0$ splits the equation into a vector part and a scalar part,</p>
+<p>This is one complex quadratic equation in three complex coordinates, so its complex solution set has complex dimension two. To see its real dimension, write</p>
 <p>$$
-2Ζ_t\vec{Ζ}=0,
-$$</p>
-<p>$$
-Ζ_t^2-(\vec{Ζ},\vec{Ζ})=0 .
-$$</p>
-<p>Since $\mathbb{C}$ is a field, the vector equation holds exactly when $Ζ_t=0$ or $\vec{Ζ}=0$. The roots of $0$ therefore split into two disjoint cases: the root is a complex scalar, $\vec{Ζ}=0$, or the root is pure, $Ζ_t=0$.</p>
-<h3 id="the-zero-element">The Zero Element</h3>
-<p>In the scalar case $\tilde{Ζ}=Ζ_te_t$ and the scalar equation reads $Ζ_t^2=0$; since $\mathbb{C}$ is a field, $Ζ_t=0$. The root in this case is the single element</p>
-<p>$$
-\tilde{Ζ}=0,
-$$</p>
-<p>the origin.</p>
-<h3 id="the-null-cone">The Null Cone</h3>
-<p>In the pure case $\tilde{Ζ}=\vec{Ζ}$ and the scalar equation reads</p>
-<p>$$
-(\vec{Ζ},\vec{Ζ})=Ζ_x^2+Ζ_y^2+Ζ_z^2=0 .
-$$</p>
-<p>Write the complex coefficients as $Ζ_k=\zeta_k+i\zeta'_k$ with real $\zeta_k,\zeta'_k$, so that</p>
-<p>$$
-\vec{Ζ}=\vec\zeta+i\vec\zeta',\qquad \vec\zeta=\zeta_x\vec e_x+\zeta_y\vec e_y+\zeta_z\vec e_z,\qquad \vec\zeta'=\zeta'_x\vec e_x+\zeta'_y\vec e_y+\zeta'_z\vec e_z .
+\vec{\mathsf Z}=\vec\zeta+i\vec\zeta',
+\qquad \vec\zeta,\vec\zeta'\in\mathbb{R}^3.
 $$</p>
 <p>Then</p>
 <p>$$
-(\vec{Ζ},\vec{Ζ})=\sum_k(\zeta_k+i\zeta'_k)^2=\bigl(\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2\bigr)+2i\bigl(\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z\bigr),
+(\vec{\mathsf Z},\vec{\mathsf Z})
+=(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')
++2i(\vec\zeta,\vec\zeta').
 $$</p>
-<p>so the single complex equation $(\vec{Ζ},\vec{Ζ})=0$ is the two real equations</p>
+<p>The single complex equation is therefore the pair of real equations</p>
 <p>$$
-\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=0,\qquad \zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0 .
+(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=0,
+\qquad
+(\vec\zeta,\vec\zeta')=0.
 $$</p>
-<p>Six real coefficients carry two constraints, so the roots in this case form a <strong>four-real-parameter family</strong>, the <strong>null cone</strong> of the pure subspace; equivalently its two real vector parts $\vec\zeta$ and $\vec\zeta'$ satisfy $\vec\zeta\cdot\vec\zeta'=0$ and $\vec\zeta\cdot\vec\zeta=\vec\zeta'\cdot\vec\zeta'$. Its nonzero elements are the nilpotents of the algebra.</p>
-<h3 id="statement-of-the-theorem">Statement of the Theorem</h3>
-<p><strong>Theorem.</strong> The roots of $0$ in $\mathbb{B}$ are exactly the following.</p>
-<p><strong>The origin.</strong> The element</p>
+<p>These say that the two real vectors have equal lengths and are orthogonal. Two real equations in six real variables leave four real parameters, so the solution set is a four-real-parameter cone. Its non-zero elements are the pure elements whose vector part is isotropic.</p>
+<p>Collecting the two cases, the roots of zero are the origin together with this null cone:</p>
 <p>$$
-\tilde{Ζ}=0 .
+S^{-1}(0)=\{0\}\ \cup\
+\{\vec{\mathsf Z}:\vec{\mathsf Z}\cdot\vec{\mathsf Z}=0\}.
 $$</p>
-<p><strong>The null cone.</strong> The pure biquaternions of vanishing complex square, a four-real-parameter family,</p>
-<p>$$
-\boxed{\;
-\tilde{Ζ}=Ζ_x\vec e_x+Ζ_y\vec e_y+Ζ_z\vec e_z,\qquad Ζ_x^2+Ζ_y^2+Ζ_z^2=0
-\;},
-$$</p>
-<p>that is, writing $Ζ_k=\zeta_k+i\zeta'_k$, the pair of real equations $\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=0$ and $\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0$. Its nonzero elements are the nilpotents of the algebra.</p>
-<h3 id="verification">Verification</h3>
-<p>For a pure $\tilde{Ζ}$ with $(\vec{Ζ},\vec{Ζ})=0$ the scalar part of $\tilde{Ζ}^2$ is $-(\vec{Ζ},\vec{Ζ})=0$ and the vector part is $2Ζ_t\vec{Ζ}=0$, since $Ζ_t=0$; so such an element is a root of $0$. The scalar case gives only the origin, and the two cases are exhaustive by the reduction, because the vector equation forces $Ζ_t=0$ or $\vec{Ζ}=0$.</p>
-<p>A worked instance is</p>
-<p>$$
-\tilde{Ζ}=\vec e_x+i\vec e_y,\qquad (\vec e_x+i\vec e_y)^2=\vec e_x^2+i^2\vec e_y^2+i(\vec e_x\vec e_y+\vec e_y\vec e_x)=-1+1+0=0 .
-$$</p>
-<h3 id="the-roots-of-zero-and-the-nilpotents">The Roots of Zero and the Nilpotents</h3>
-<p>The nonzero roots of $0$ are exactly the <strong>nilpotents</strong> of the algebra. This is the criterion of §<em>The Criterion</em>: an element has vanishing square exactly when it is pure with isotropic vector part, $Q_{1t}=0$ and $(\vec Q_1,\vec Q_1)=0$, which is the defining equation of the null cone above with the origin removed. The roots of $0$ are therefore the origin together with the nilpotent cone, and the remainder of this article studies that cone.</p>
-<p>The nonzero roots of $0$ are <strong>not units</strong>. A root of $0$ other than $0$ is a nilpotent, hence a square-zero element, and a square-zero element is a zero divisor: it annihilates itself, and an invertible element is never a zero divisor. The roots of the three central values and their invertibility are read value by value in <em>The Square Roots of One in the Biquaternion Algebra</em> and <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>.</p>
+<p>Conversely, both parts are roots: the origin squares to zero, and a pure element with $(\vec{\mathsf Z},\vec{\mathsf Z})=0$ has square $-(\vec{\mathsf Z},\vec{\mathsf Z})e_t=0$. The reduction above shows that there are no others.</p>
 <h2 id="the-nilpotents">The Nilpotents</h2>
-<p><strong>The non-zero roots of $0$ are exactly the nilpotents of the algebra, the non-zero elements of vanishing square.</strong></p>
-<p>The class is treated as a class, with its stratum, its spectral type, its conjugations, its matrix model and its remarkable subspaces, in <em>The Non-Regular Non-Radial Stratum: Nilpotent Elements</em> and in <em>The Potencies of the Four Strata</em>. Here it is enough to record the criterion: $\tilde Q^2=0$ if and only if $Q_t=0$ and $B^2=(\vec Q,\vec Q)=0$, so every nilpotent is pure and its vector part is isotropic; the non-zero elements of this cone are the non-zero nilpotents, and they have index two.</p>
-<p><strong>Proposition (the square-zero criterion).</strong> $\tilde Q^2=0$ if and only if $Q_t=0$ and $B^2=0$. Hence $\Sigma_{00}$ is exactly the square-zero cone, and its non-zero points are the non-zero nilpotents.</p>
-<p><strong>Proof.</strong> From $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$ we get $Q_t^2-B^2=0$ and $2Q_t\vec Q=0$. If $Q_t\neq0$ the second gives $\vec Q=0$, and the first then gives $Q_t^2=0$, a contradiction. Hence $Q_t=0$ and then $B^2=0$; conversely $Q_t=0$ and $B^2=0$ give $\tilde Q^2=0$. ∎</p>
-<p>The non-zero nilpotents are the empty-fibre locus of the squaring map: for $\tilde Q\in\Sigma_{00}\setminus\{0\}$ the equation $\tilde{Ζ}^2=\tilde Q$ has no solution, by <em>The Square Roots of a Nonzero Nilpotent: The Empty Fibre</em>. The origin is the exception: its fibre is the whole cone $\Sigma_{00}$ computed in this article.</p>
-<h2 id="summary">Summary</h2>
-<p>The square roots of $0$ are the origin together with the nilpotent cone, the pure biquaternions $\tilde{Ζ}=\mathsf Z_x\vec e_x+\mathsf Z_y\vec e_y+\mathsf Z_z\vec e_z$ with $\mathsf Z_x^2+\mathsf Z_y^2+\mathsf Z_z^2=0$, a four-real-parameter family. Writing $\mathsf Z_k=\zeta_k+i\zeta'_k$, the two real equations are</p>
+<p>The non-zero roots of zero are exactly the nilpotents of the algebra. Indeed, the calculation just made shows that a pure element has square zero exactly when its vector part is isotropic, and the scalar case gives only $0$. Thus</p>
 <p>$$
-\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=0,\qquad
-\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0,
+\tilde Q^2=0
+\quad\Longleftrightarrow\quad
+Q_t=0\ \text{and}\ (\vec Q,\vec Q)=0.
 $$</p>
-<p>and a worked instance is $\vec e_x+i\vec e_y$.</p>
-<ul>
-<li>The fibre over $0$ is the whole square-zero cone $\Sigma_{00}=\{0\}\cup(\Sigma_{00}\setminus\{0\})$; the non-zero roots are the nilpotents.</li>
-<li>Every non-zero nilpotent has empty fibre as a radicand; the origin is the unique point of $\Sigma_{00}$ with a non-empty fibre.</li>
-<li>The criterion is $Q_t=0$ and $B^2=(\vec Q,\vec Q)=0$; every nilpotent is pure with isotropic vector part, and index two is the only nilpotency index.</li>
-<li>The scalar $0$ is nilpotent; it is not an idempotent and not a unipotent.</li>
-</ul>
+<p>This is the square-zero criterion for the biquaternion algebra. Equivalently, the stratum $\Sigma_{00}$ is the square-zero cone; its non-zero points are the non-zero nilpotents.</p>
+<p>A non-zero nilpotent is a zero divisor: it annihilates itself, and a square-zero element cannot be invertible. It is not an idempotent in the biquaternion terminology, where an idempotent is a non-trivial solution of $p^2=p$ with $p\notin\{0,e_t\}$; the element $0$ satisfies $p^2=p$ but is excluded from that class, just as $e_t$ is. The idempotents of the biquaternion algebra are treated in <em>The Idempotents of the Biquaternion Algebra</em>.</p>
+<p>Every nilpotent has index two in the sense that $\tilde Q^2=0$ already holds; hence $\tilde Q^3=0$ exactly when $\tilde Q^2=0$. The non-zero nilpotents are also the empty-fibre locus of the squaring map as radicands: for $\tilde Q\in\Sigma_{00}\setminus\{0\}$ the equation $\tilde{Ζ}^2=\tilde Q$ has no solution, by <em>The Square Roots of a Nonzero Nilpotent: The Empty Fibre</em>. Thus the origin is the unique point of $\Sigma_{00}$ whose fibre is non-empty, and its fibre is the whole cone.</p>
+<h2 id="a-worked-example">A Worked Example</h2>
+<p>Take</p>
+<p>$$
+\tilde{Ζ}=\vec e_x+i\vec e_y.
+$$</p>
+<p>Then $(\vec e_x+i\vec e_y)^2=\vec e_x^2+i^2\vec e_y^2+i(\vec e_x\vec e_y+\vec e_y\vec e_x)=-1+1+0=0$. In real coordinates, $\vec\zeta=\vec e_x$ and $\vec\zeta'=\vec e_y$; these are orthogonal and of equal length, as the two real equations require. The element is a non-zero nilpotent, and every complex multiple of it is again a nilpotent.</p>
+<h2 id="summary">Summary</h2>
+<p>The square roots of $0$ in $\mathbb{B}$ are the origin together with the pure null cone:</p>
+<p>$$
+\tilde{Ζ}=\vec{\mathsf Z},\qquad
+(\vec{\mathsf Z},\vec{\mathsf Z})=0.
+$$</p>
+<p>Writing $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ with real $\vec\zeta,\vec\zeta'$, the condition is</p>
+<p>$$
+(\vec\zeta,\vec\zeta)=(\vec\zeta',\vec\zeta'),
+\qquad
+(\vec\zeta,\vec\zeta')=0.
+$$</p>
+<p>The non-zero roots are exactly the nilpotents, the non-zero square-zero elements. They form a four-real-parameter cone, are zero divisors, and have index two. The origin is the only nilpotent whose square-root fibre is non-empty; every non-zero nilpotent has empty fibre.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -191,60 +175,24 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\mathbb{B}$</td>
-<td>Biquaternion algebra, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A square root of zero</td>
 </tr>
 <tr>
-<td>$e_t=1,\vec e_x,\vec e_y,\vec e_z$</td>
-<td>Quaternion basis, $\vec e_x\vec e_y=\vec e_z$</td>
+<td>$\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$</td>
+<td>Its vector part, with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$</td>
 </tr>
 <tr>
-<td>$i$</td>
-<td>Central scalar imaginary, $i^2=-1$</td>
+<td>$(\vec{\mathsf Z},\vec{\mathsf Z})=\mathsf Z_x^2+\mathsf Z_y^2+\mathsf Z_z^2$</td>
+<td>Complex vector square</td>
 </tr>
 <tr>
-<td>$\tilde{Ζ}$</td>
-<td>A root of $0$, $\tilde{Ζ}^2=0$</td>
+<td>$\Sigma_{00}$</td>
+<td>The square-zero cone, non-regular and non-radial</td>
 </tr>
 <tr>
-<td>$\tilde{Ζ}=Ζ_te_t+\vec{Ζ}$, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$</td>
-<td>Scalar and vector parts of a root; $\vec\zeta,\vec\zeta'$ real pure</td>
-</tr>
-<tr>
-<td>$(\vec Q_1,\vec Q_2)=\sum_kQ_{1k}Q_{2k}$</td>
-<td>Complex dot product of two vector parts</td>
-</tr>
-<tr>
-<td>$C(\tilde Q_1)=\sum_\mu Q_{1\mu}^2$</td>
-<td>The central square, $\tilde Q_1\tilde Q_1^{\natural}=C(\tilde Q_1)e_t$</td>
-</tr>
-<tr>
-<td>$\tilde Q_{\mathrm{nil}}$</td>
-<td>A nilpotent, $\tilde Q_{\mathrm{nil}}^2=0$</td>
-</tr>
-<tr>
-<td>$\{\tilde Q_{\mathrm{nil}}\}$</td>
-<td>The nilpotent cone, $\{Q_{1t}=0,\ (\vec Q_1,\vec Q_1)=0\}$</td>
-</tr>
-<tr>
-<td>$\vec p,\vec p'$</td>
-<td>The two real vector parts of a nilpotent, $\tilde Q_{\mathrm{nil}}=\vec p+i\vec p'$, orthogonal and of equal sum of squares</td>
-</tr>
-<tr>
-<td>$r(\vec u_p+i\vec u_{p'})$</td>
-<td>The parametrisation of the cone over real pairs with vanishing dot product and unit square</td>
-</tr>
-<tr>
-<td>$\tilde Q$</td>
-<td>The generic element of a statement that holds for every element</td>
-</tr>
-<tr>
-<td>$\tilde Q_1$</td>
-<td>The element of the nilpotent criterion</td>
-</tr>
-<tr>
-<td>$\tilde Q_2$</td>
-<td>The free element of the annihilator sets</td>
+<td>$S^{-1}(0)$</td>
+<td>The fibre of the squaring map over $0$, equal to $\Sigma_{00}$</td>
 </tr>
 </tbody>
 </table></div>
@@ -252,16 +200,13 @@ $$</p>
 <ul>
 <li><a href="the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>, for the fibre over $+1$.</li>
 <li><a href="the-square-roots-of-minus-one-in-the-biquaternion-algebra.html">The Square Roots of Minus One in the Biquaternion Algebra</a>, for the fibre over $-1$.</li>
-<li><a href="the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>, for the idempotents, the non-trivial solutions of $p^2=p$.</li>
-<li><a href="the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>, for the non-zero nilpotents as radicands and their empty fibre.</li>
-<li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table.</li>
 <li><a href="the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>, for the scalar-line fibre of which $q=0$ is one value.</li>
-<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the nilpotent stratum as a class.</li>
-<li><a href="potency-and-fibre-type-in-the-biquaternion-algebra.html">Potency and Fibre Type in the Biquaternion Algebra</a>, for the potency classification and its match with the fibres.</li>
-<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the two families of the zero-divisor set.</li>
-<li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, for the vector subspace and the nilpotent cone.</li>
-<li>S. J. Sangwine and D. Alfsmann, "Determination of the biquaternion divisors of zero, including the idempotents and nilpotents", <em>Advances in Applied Clifford Algebras</em> <strong>20</strong> (2010) 401–416.</li>
-<li>J. P. Ward, <em>Quaternions and Cayley Numbers</em> (Kluwer, 1997), for the algebraic properties of the biquaternions.</li>
+<li><a href="the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>, for the non-zero nilpotents as radicands.</li>
+<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the stratum as a class.</li>
+<li><a href="the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>, for the non-trivial solutions of $p^2=p$.</li>
+<li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table.</li>
+<li><a href="the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>, for the quadratic of the square-root equation.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the spectral quadratic.</li>
 </ul>
       </div>
     </main>

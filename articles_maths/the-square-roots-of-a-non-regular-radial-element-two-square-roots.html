@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Square Roots of a Non-Regular Radial Element: Two Square Roots — Biquaternion Universe</title>
-  <meta name="description" content="This article computes the fibre of the squaring map over a non-regular radial element: a biquaternion with">
+  <meta name="description" content="This article computes the square roots of a non-regular radial element: a non-scalar biquaternion whose quaternionic norm vanishes while its vector square…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,46 +73,145 @@
       <div class="article-body">
         <h1 id="the-square-roots-of-a-non-regular-radial-element-two-square-roots"><strong>The Square Roots of a Non-Regular Radial Element: Two Square Roots</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article computes the fibre of the squaring map over a <strong>non-regular radial</strong> element: a biquaternion $\tilde Q$ with</p>
+<p>This article computes the square roots of a non-regular radial element: a non-scalar biquaternion whose quaternionic norm vanishes while its vector square does not. In the notation of the four strata, the element lies in $\Sigma_{01}$, so it is a zero divisor. Radial means that its two eigenvalues are distinct; non-regular means that their product vanishes. Exactly one eigenvalue is zero, and the element is non-scalar.</p>
+<p>The calculation follows the same reduction as the generic case. The vector equation still fixes the vector part of a root in terms of its scalar part, and the scalar equation still becomes a quadratic in the square of that scalar part. What changes is that the discriminant of this quadratic vanishes. The two candidate values of the squared scalar part coincide. We must check that the common value is not zero, because the reduction requires a non-zero scalar part. That check uses the non-vanishing of the vector square. Once it is done, the common value gives one pair of opposite roots.</p>
+<p>The reduction and the root quadratic are those of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>; the stratum $\Sigma_{01}$ is described in <em>The Non-Regular Radial Stratum: Scaled Idempotent Elements</em>.</p>
+<h2 id="setting-up-the-equation">Setting Up the Equation</h2>
+<p>Write the radicand and a candidate root as</p>
 <p>$$
-N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2=0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2\neq0.
+\tilde Q=Q_te_t+\vec Q,\qquad
+\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}.
 $$</p>
-<p>Such an element is a non-zero zero divisor ($N=0$) and is radial ($B^2\neq0$), so it lies in $\Sigma_{01}$; its two eigenvalues are distinct and their product is zero, so exactly one eigenvalue is zero.</p>
-<p><strong>The result.</strong> The fibre has <strong>two</strong> elements, one opposite pair:</p>
+<p>The square formula gives</p>
 <p>$$
-\boxed{\;\tilde{Ζ}=\pm\Bigl(\sqrt{\tfrac{Q_t}{2}}\,e_t+\frac{\vec Q}{2\sqrt{Q_t/2}}\Bigr)\;}
+\tilde{Ζ}^2=\bigl(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})\bigr)e_t+2\mathsf Z_t\vec{\mathsf Z}.
 $$</p>
-<p>and the pair lies in $\Sigma_{01}$.</p>
-<p><strong>The mechanism.</strong> Here $N=0$, so the discriminant $16N$ of the root quadratic vanishes and the two solutions $x$ coincide. The coincidence is at $x=Q_t/2$, and $x\neq0$ because $Q_t^2=-B^2\neq0$. Hence exactly one admissible value $x$, contributing two opposite roots. This is the degeneration registered by the vanishing of the discriminant $N$ of the root quadratic (the constant term $N$ of the characteristic quadratic).</p>
-<p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$; $\tilde Q=Q_te_t+\vec Q$, $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$, $N=Q_t^2+B^2$, $B^2=Q_x^2+Q_y^2+Q_z^2$, $x=\mathsf Z_t^2$.</p>
-<h2 id="the-theorem">The Theorem</h2>
-<p><strong>Theorem (two roots, non-regular radial).</strong> Let $\tilde Q=Q_te_t+\vec Q$ be non-scalar with $N=0$ and $B^2\neq0$. Then $Q_t\neq0$, the equation $\tilde{Ζ}^2=\tilde Q$ has exactly two roots, and they are</p>
+<p>Comparing with $\tilde Q=Q_te_t+\vec Q$ produces the system</p>
 <p>$$
-\tilde{Ζ}=\pm\Bigl(\sqrt{\tfrac{Q_t}{2}}\,e_t+\frac{\vec Q}{2\sqrt{Q_t/2}}\Bigr).
+2\mathsf Z_t\vec{\mathsf Z}=\vec Q,
+\qquad
+\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=Q_t.
 $$</p>
-<p><strong>Proof.</strong> The reduction gives $\mathsf Z_t\neq0$, $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$ and $4x^2-4Q_tx-B^2=0$, whose discriminant is $16N=0$. Hence the quadratic has a double solution, namely $x=Q_t/2$ (the sum of the solutions being $Q_t$). It is non-zero: from $N=Q_t^2+B^2$ and $N=0$ we get $Q_t^2=-B^2\neq0$. So $x=Q_t/2$ is the unique admissible solution, and it contributes the two scalar parts $\mathsf Z_t=\pm\sqrt{Q_t/2}$, hence the two opposite roots displayed. Both square to $\tilde Q$, and there are no others. ∎</p>
-<p><strong>Proposition (the roots stay in $\Sigma_{01}$).</strong> Both roots are non-regular, radial and non-scalar.</p>
-<p><strong>Proof.</strong> $N(\tilde{Ζ})^2=N(\tilde Q)=0$ gives $N(\tilde{Ζ})=0$. From $B^2(\tilde Q)=4\mathsf Z_t^2B^2(\tilde{Ζ})$ with $B^2(\tilde Q)\neq0$ and $\mathsf Z_t\neq0$, we get $B^2(\tilde{Ζ})\neq0$; the vector part $\vec Q/(2\mathsf Z_t)\neq0$, so the root is non-scalar. ∎</p>
+<p>The radicand is non-scalar, so $\vec Q\neq0$. The vector equation then forces $\mathsf Z_t\neq0$, and gives</p>
+<p>$$
+\vec{\mathsf Z}=\frac{\vec Q}{2\mathsf Z_t}.
+$$</p>
+<p>Substitution into the scalar equation yields</p>
+<p>$$
+\mathsf Z_t^2-\frac{B^2}{4\mathsf Z_t^2}=Q_t,
+$$</p>
+<p>where $B^2=(\vec Q,\vec Q)$. Putting $x=\mathsf Z_t^2$, we obtain the root quadratic</p>
+<p>$$
+4x^2-4Q_tx-B^2=0.
+$$</p>
+<p>Its discriminant is $16N$, with $N=Q_t^2+B^2$. In the stratum $\Sigma_{01}$ we have $N=0$, so the discriminant vanishes.</p>
+<h2 id="the-repeated-solution">The Repeated Solution</h2>
+<p>A quadratic with vanishing discriminant has a repeated solution, equal to minus the linear coefficient divided by twice the leading coefficient. Here that gives</p>
+<p>$$
+x=-\frac{-4Q_t}{2\cdot4}=\frac{Q_t}{2}.
+$$</p>
+<p>The two solutions of the quadratic have therefore coalesced at $x=Q_t/2$. We need to know that this value is non-zero, since the reduction divides by $\mathsf Z_t$ and only non-zero $x=\mathsf Z_t^2$ can contribute a root.</p>
+<p>From $N=Q_t^2+B^2$ and $N=0$ we get</p>
+<p>$$
+Q_t^2=-B^2.
+$$</p>
+<p>The vector square $B^2$ is non-zero in this stratum, so $Q_t^2\neq0$ and hence $Q_t\neq0$. Therefore</p>
+<p>$$
+x=\frac{Q_t}{2}\neq0.
+$$</p>
+<p>The repeated solution is admissible.</p>
+<h2 id="the-two-roots">The Two Roots</h2>
+<p>Choose a square root $\mathsf Z_t$ of $Q_t/2$. There are exactly two choices, opposite to one another:</p>
+<p>$$
+\mathsf Z_t=\pm\sqrt{\frac{Q_t}{2}}.
+$$</p>
+<p>For either choice, the vector part is fixed:</p>
+<p>$$
+\vec{\mathsf Z}=\frac{\vec Q}{2\mathsf Z_t}.
+$$</p>
+<p>Thus the two roots are</p>
+<p>$$
+\tilde{Ζ}=\pm\left(\sqrt{\frac{Q_t}{2}}\,e_t
++\frac{\vec Q}{2\sqrt{Q_t/2}}\right).
+$$</p>
+<p>They are opposite because the two choices of $\mathsf Z_t$ are opposite. To check that they square to $\tilde Q$, take the scalar part of the square:</p>
+<p>$$
+\left(\sqrt{\frac{Q_t}{2}}\right)^2
+-\left(\frac{\vec Q}{2\sqrt{Q_t/2}},\frac{\vec Q}{2\sqrt{Q_t/2}}\right)
+=\frac{Q_t}{2}-\frac{B^2}{4(Q_t/2)}.
+$$</p>
+<p>The equation $4(Q_t/2)^2-4Q_t(Q_t/2)-B^2=0$ has been used to choose $x=Q_t/2$, and it is equivalent to the displayed scalar part being $Q_t$. The vector part of the square is $\vec Q$ by construction. Hence both displayed elements are roots. No other root exists, because every root must arise from the root quadratic, whose only solution is $Q_t/2$.</p>
+<p>The count is as follows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Value in $\Sigma_{01}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Solutions of the root quadratic</td>
+<td>one double solution</td>
+</tr>
+<tr>
+<td>Is it non-zero?</td>
+<td>yes, $Q_t/2$ with $Q_t^2=-B^2\neq0$</td>
+</tr>
+<tr>
+<td>Roots per solution</td>
+<td>two, opposite</td>
+</tr>
+<tr>
+<td>Total roots</td>
+<td>two</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-roots-stay-in-math44">The Roots Stay in $\Sigma_{01}$</h2>
+<p>Let $\tilde{Ζ}$ be one of the two roots. Since $\tilde{Ζ}^2=\tilde Q$, multiplicativity of the norm gives</p>
+<p>$$
+N(\tilde Q)=N(\tilde{Ζ}^2)=N(\tilde{Ζ})^2.
+$$</p>
+<p>Because $N(\tilde Q)=0$, we have $N(\tilde{Ζ})=0$: the root is non-regular.</p>
+<p>The vector part of $\tilde Q$ is $2\mathsf Z_t\vec{\mathsf Z}$, so</p>
+<p>$$
+B^2(\tilde Q)=4\mathsf Z_t^2 B^2(\tilde{Ζ}).
+$$</p>
+<p>Here $B^2(\tilde Q)\neq0$ and $\mathsf Z_t\neq0$, so $B^2(\tilde{Ζ})\neq0$: the root is radial. Finally, the vector part of the root is $\vec Q/(2\mathsf Z_t)\neq0$, because $\vec Q\neq0$. The roots are therefore non-scalar and lie in $\Sigma_{01}$.</p>
 <h2 id="a-worked-example">A Worked Example</h2>
-<p>Take $\tilde Q=e_t+i\vec e_x$. Then $Q_t=1$ and $B^2=i^2=-1$, so</p>
+<p>Take</p>
 <p>$$
-N=Q_t^2+B^2=1-1=0,\qquad B^2=-1\neq0,
+\tilde Q=e_t+i\vec e_x.
 $$</p>
-<p>and $\tilde Q\in\Sigma_{01}$. The root quadratic is $4x^2-4x+1=(2x-1)^2$, with the double solution $x=1/2$. The two roots are</p>
+<p>Then $Q_t=1$ and $B^2=i^2=-1$, so</p>
+<p>$$
+N=Q_t^2+B^2=1-1=0,\qquad B^2=-1\neq0.
+$$</p>
+<p>Thus $\tilde Q\in\Sigma_{01}$. The root quadratic is</p>
+<p>$$
+4x^2-4x+1=(2x-1)^2,
+$$</p>
+<p>with the double solution $x=1/2$, which is non-zero. The two roots are</p>
 <p>$$
 \tilde{Ζ}=\pm\frac{1}{\sqrt2}\bigl(e_t+i\vec e_x\bigr).
 $$</p>
 <p>Indeed,</p>
 <p>$$
-\bigl(e_t+i\vec e_x\bigr)^2=e_t+2i\vec e_x+i^2\vec e_x^2=e_t+2i\vec e_x+e_t=2\bigl(e_t+i\vec e_x\bigr),
+\bigl(e_t+i\vec e_x\bigr)^2
+=e_t+2i\vec e_x+i^2\vec e_x^2
+=e_t+2i\vec e_x+e_t
+=2\bigl(e_t+i\vec e_x\bigr),
 $$</p>
-<p>so dividing by $\sqrt2$ and squaring gives $e_t+i\vec e_x=\tilde Q$.</p>
+<p>so dividing by $\sqrt2$ and squaring returns $e_t+i\vec e_x$.</p>
 <h2 id="summary">Summary</h2>
-<p>Over $\Sigma_{01}$ the squaring map has a two-element fibre. For a non-scalar $\tilde Q$ with $N=0$ and $B^2\neq0$:</p>
+<p>For a non-scalar element with $N=0$ and $B^2\neq0$:</p>
 <ul>
-<li>the root quadratic has discriminant $16N=0$, hence the double solution $x=Q_t/2$;</li>
-<li>$Q_t^2=-B^2\neq0$, so $x=Q_t/2$ is non-zero and admissible;</li>
-<li>the roots are the opposite pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$, lying in $\Sigma_{01}$.</li>
+<li>the vector equation forces $\mathsf Z_t\neq0$, and the scalar equation gives the root quadratic $4x^2-4Q_tx-B^2=0$ in $x=\mathsf Z_t^2$;</li>
+<li>the discriminant $16N$ vanishes, so the quadratic has the repeated solution $x=Q_t/2$;</li>
+<li>from $Q_t^2=-B^2\neq0$, the repeated solution is non-zero and admissible;</li>
+<li>it yields the opposite pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$;</li>
+<li>both roots lie in $\Sigma_{01}$.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -125,7 +224,7 @@ $$</p>
 <tbody>
 <tr>
 <td>$\tilde Q=Q_te_t+\vec Q$</td>
-<td>Non-regular radial radicand</td>
+<td>Non-regular radial non-scalar radicand</td>
 </tr>
 <tr>
 <td>$N=Q_t^2+B^2$</td>
@@ -136,6 +235,10 @@ $$</p>
 <td>Vector square, non-zero</td>
 </tr>
 <tr>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A square root of $\tilde Q$</td>
+</tr>
+<tr>
 <td>$x=\mathsf Z_t^2$</td>
 <td>Square of the scalar part of a root</td>
 </tr>
@@ -143,17 +246,14 @@ $$</p>
 <td>$x=Q_t/2$</td>
 <td>The double admissible solution</td>
 </tr>
-<tr>
-<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
-<td>A square root of $\tilde Q$</td>
-</tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table and the stratum stability.</li>
 <li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>, for the stratum $\Sigma_{01}$ itself.</li>
-<li><a href="the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a>, for the root quadratic and the constant–discriminant exchange.</li>
+<li><a href="the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>, for the root quadratic and the double solution.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the spectral quadratic and its coefficients.</li>
 <li><a href="the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>, for the adjacent stratum $\Sigma_{00}$, where both invariants vanish.</li>
 </ul>
       </div>
