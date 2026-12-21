@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Special Element Conventions — Biquaternion Universe</title>
+  <title>Special Element and Peirce Conventions — Biquaternion Universe</title>
   <meta name="description" content="These are the conventions of the central map and of the special elements. The central map is the restriction of multiplication by the scalar imaginary to…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,8 +71,8 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="special-element-conventions"><strong>Special Element Conventions</strong></h1>
-<p>----&gt; <a href="../articles_physics_simplified/special-element-conventions_simplified.html">Simplified version of this article</a></p>
+        <h1 id="special-element-and-peirce-conventions"><strong>Special Element and Peirce Conventions</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/special-element-and-peirce-conventions_simplified.html">Simplified version of this article</a></p>
 
 
 <h2 id="introduction">Introduction</h2>
@@ -164,7 +164,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>The idempotent shape excludes the two trivial idempotents $0$ and $e_t$. Thus $0$ is class $\mathrm{nil}$ even though $0^2=0$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$; $e_t$ is class $\mathrm{sun}$ and may be refined to $\mathrm{uni}$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$. <strong>No scaled-nilpotent tag exists</strong>: scaling preserves nilpotency, since $(\alpha\tilde Q)^2=\alpha^2\tilde Q^2=0$ for every $\alpha\in\mathbb{C}^\times$, so the nil class is already a cone. No property sense exists outside the class tags, and there is no separate roster of idempotents and nilpotents in the element vocabulary.</p>
+<p>The idempotent shape excludes the two scalar solutions $0$ and $e_t$ of $p^2=p$. Thus $0$ is class $\mathrm{nil}$ even though $0^2=0$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$; $e_t$ is class $\mathrm{sun}$ and may be refined to $\mathrm{uni}$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$. <strong>No scaled-nilpotent tag exists</strong>: scaling preserves nilpotency, since $(\alpha\tilde Q)^2=\alpha^2\tilde Q^2=0$ for every $\alpha\in\mathbb{C}^\times$, so the nil class is already a cone. No property sense exists outside the class tags, and there is no separate roster of idempotents and nilpotents in the element vocabulary.</p>
 <h4 id="the-exact-potencies">The Exact Potencies</h4>
 <p>The tags $\mathrm{id}$ and $\mathrm{uni}$ are the <strong>exact potencies</strong>: they mark the shapes at coefficient $\alpha=1$ inside the two scaled classes. They are optional refinements, not classes of their own; there are no exact-potency classes.</p>
 <div class="table-scroll"><table>
@@ -215,7 +215,7 @@ $$</p>
 $$</p>
 <p>A sign or an index written on a generic element is an ordinary sign or index of that element; it is not a Peirce corner. Peirce corners belong only to the basis glyph $\Pi$. The tag is never a coordinate label: in the tilde-free layers the coordinates are $Q_{++},Q_{+-},Q_{-+},Q_{--}$, and no coordinate is written $Q_{\mathrm{id}}$ or $Q_{\mathrm{nil}}$.</p>
 <h4 id="the-idempotent-convention">The Idempotent Convention</h4>
-<p>A plain idempotent satisfies $p^2=p$. In the potency vocabulary its class is $\mathrm{sid}$ when $p\notin\{0,e_t\}$ and its exact tag is $\mathrm{id}$ at $\alpha=1$; the trivial idempotents $0$ and $e_t$ are class $\mathrm{nil}$ and $\mathrm{sun}$ respectively. A free idempotent element is written with the generic glyph and the tag, $\tilde Q_{\mathrm{id}}$ in the biquaternion and split-biquaternion layers, $\tilde q_{\mathrm{id}}$ in the quaternion and split-quaternion layers, and $Q_{\mathrm{id}}$ in the complex, split-complex, dual and reduced-biquaternion layers. The diagonal units of the Peirce basis are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ in the sign pair; a general family writes $\Pi_{n,ab}$.</p>
+<p>A solution of $p^2=p$ has class $\mathrm{sid}$ when $p\notin\{0,e_t\}$ and its exact tag is $\mathrm{id}$ at $\alpha=1$; the excluded scalars $0$ and $e_t$ are class $\mathrm{nil}$ and $\mathrm{sun}$ respectively. A free idempotent element is written with the generic glyph and the tag, $\tilde Q_{\mathrm{id}}$ in the biquaternion and split-biquaternion layers, $\tilde q_{\mathrm{id}}$ in the quaternion and split-quaternion layers, and $Q_{\mathrm{id}}$ in the complex, split-complex, dual and reduced-biquaternion layers. The diagonal units of the Peirce basis are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ in the sign pair; a general family writes $\Pi_{n,ab}$.</p>
 <h4 id="the-nilpotent-convention">The Nilpotent Convention</h4>
 <p>A nilpotent satisfies $Q^2=0$ and is class $\mathrm{nil}$; the square is read in a named product, the algebra product unless the statement names another, so the class is relative to the product. Scaling preserves the class and there is no scaled-nilpotent tag. A free nilpotent element is written $\tilde Q_{\mathrm{nil}}$ in the biquaternion layers, $\tilde q_{\mathrm{nil}}$ in the quaternion layers, and $Q_{\mathrm{nil}}$ in the tilde-free layers; a pure nilpotent carries the arrow and no tilde, $\vec Q_{\mathrm{nil}}$ or $\vec q_{\mathrm{nil}}$. On the Peirce basis the off-diagonal mixed units are $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$ where pure; a basis idempotent has no arrow.</p>
 <h4 id="the-peirce-basis-glyph">The Peirce-Basis Glyph</h4>
@@ -353,7 +353,7 @@ $$</p>
 </tbody>
 </table></div>
 <p>$E_{ab}$ is written only when the objects are matrices. In an abstract algebra the generic letter $E$ is not used.</p>
-<p><strong>What is not a Peirce notion.</strong> A root of unity, an eigenvalue, a grading, a weight, a Cartan subalgebra. A root may produce a family, through its Lagrange idempotents; the family is then a Peirce family like any other, and the root adds nothing to the Peirce vocabulary. Nor is a chirality a Peirce notion: the chirality of an operator is the side on which it multiplies (<em>Special Element Conventions</em>, §<em>The Value Convention</em>); the Peirce sign of the third axis, $iR_{\vec e_z}$, is minus the chirality operator of the frame, a coincidence of arrays at that one root and not an identity of notions (<em>Operator Chirality on the Biquaternion Algebra</em>, §<em>What Operator Chirality Is Not</em>). Neither is an ordered or nested reading of the family: an order on the indices, a sequence of cuts, a cumulative sum of the members. When an article reads the family step by step, it says so there, and the reading is called there what it is.</p>
+<p><strong>What is not a Peirce notion.</strong> A root of unity, an eigenvalue, a grading, a weight, a Cartan subalgebra. A root may produce a family, through its Lagrange idempotents; the family is then a Peirce family like any other, and the root adds nothing to the Peirce vocabulary. Nor is a chirality a Peirce notion: the chirality of an operator is the side on which it multiplies (<em>Special Element and Peirce Conventions</em>, §<em>The Value Convention</em>); the Peirce sign of the third axis, $iR_{\vec e_z}$, is minus the chirality operator of the frame, a coincidence of arrays at that one root and not an identity of notions (<em>Operator Chirality on the Biquaternion Algebra</em>, §<em>What Operator Chirality Is Not</em>). Neither is an ordered or nested reading of the family: an order on the indices, a sequence of cuts, a cumulative sum of the members. When an article reads the family step by step, it says so there, and the reading is called there what it is.</p>
 <p><strong>Excluded vocabulary.</strong> Left ideal, right ideal, minimal left ideal, carrier, module and representation are not used at the levels of the family and of the decomposition, and are not used to define a spinor here; the one place where a spinor is defined through an ideal is §<em>The Spinor Convention</em>, and it says so. A sum $\bigoplus_bA_{ab}$ or $\bigoplus_aA_{ab}$ is a <strong>row</strong> or a <strong>column</strong> of the Peirce table, never a component and never a carrier. If another article needs an ideal, it names it there, under its own name, with an explicit pointer.</p>
 <p><strong>Symbols.</strong></p>
 <div class="table-scroll"><table>
