@@ -83,7 +83,7 @@ $$</p>
 p_{\tilde Q}(X)=X^2-2Q_tX+N
 $$</p>
 <p>has constant term $N$ and discriminant $-4B^2$. The two invariants $N$ and $B^2$ therefore exchange roles between the two polynomials, and this exchange is the reason the four potency classes and the four non-scalar fibre types match.</p>
-<p>The article collects the strata, the fibre theorem and the quadratic duality in one place. The characteristic quadratic is <em>The Characteristic Quadratic of the Biquaternion Algebra</em>; the strata are <em>Introduction to the Four Strata of Regularity and Radiality</em>; the potency vocabulary is <em>The Potencies of the Four Strata</em>. The detailed fibre computations and examples are <em>The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</em>, <em>The Square Roots of a Complex Scalar in the Biquaternion Algebra</em>, <em>The Square Roots of One and the Idempotents of the Biquaternion Algebra</em>, and <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>.</p>
+<p>The article collects the strata, the fibre theorem and the quadratic duality in one place. The characteristic quadratic is <em>The Characteristic Quadratic of the Biquaternion Algebra</em>; the strata are <em>Introduction to the Four Strata of Regularity and Radiality</em>; the potency vocabulary is <em>The Potencies of the Four Strata</em>. The detailed fibre computations and examples are <em>The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</em>, <em>The Square Roots of a Complex Scalar in the Biquaternion Algebra</em>, <em>The Square Roots of One in the Biquaternion Algebra</em>, and <em>The Square Roots of Zero in the Biquaternion Algebra</em>.</p>
 <h2 id="conventions">Conventions</h2>
 <p>Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ central and idempotent, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$, and $\vec e_x\vec e_y=\vec e_z$ cyclically. Write</p>
 <p>$$
@@ -170,7 +170,7 @@ $$</p>
 \quad\text{or}\quad
 \Bigl(Q_t=\tfrac12,\ B^2=-\tfrac14\Bigr).
 $$</p>
-<p>In the second family, writing $\vec Q=\tfrac12\vec u$ with $(\vec u,\vec u)=-1$ gives $\tilde Q=\tfrac12(e_t+\vec u)$. These are the non-trivial idempotents of <em>The Idempotents of the Biquaternion Algebra</em>, equivalently the halves $\tfrac12(e_t+\tilde{Ζ})$ of the non-trivial roots $\tilde{Ζ}^2=e_t$ of <em>The Square Roots of One and the Idempotents of the Biquaternion Algebra</em>.</p>
+<p>In the second family, writing $\vec Q=\tfrac12\vec u$ with $(\vec u,\vec u)=-1$ gives $\tilde Q=\tfrac12(e_t+\vec u)$. These are the non-trivial idempotents of <em>The Two Idempotents of a Root of One</em>, equivalently the halves $\tfrac12(e_t+\tilde{Ζ})$ of the non-trivial roots $\tilde{Ζ}^2=e_t$ of <em>The Square Roots of One in the Biquaternion Algebra</em>.</p>
 <h3 id="the-geometry-of-the-locus-math125">The geometry of the locus $B^2=0$</h3>
 <p>Writing $\vec Q=\vec q+i\vec q'$ with $\vec q,\vec q'\in\mathbb{R}^3$ gives</p>
 <p>$$
@@ -207,14 +207,13 @@ $$</p>
 $$</p>
 <p>Thus the fibre of a non-scalar radicand is finite, and its cardinality is twice the number of distinct non-zero solutions of $r_{\tilde Q}$.</p>
 <h2 id="the-four-non-scalar-fibres">The Four Non-Scalar Fibres</h2>
-<p><strong>Theorem (the non-scalar fibre table).</strong> Let $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$. Then the fibre $S^{-1}(\tilde Q)$ is:</p>
+<p><strong>Theorem (the non-scalar fibre table).</strong> Let $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$. An admissible $x$ is a non-zero solution of $r_{\tilde Q}(x)=0$, with $x=\mathsf Z_t^2$; each admissible $x$ contributes the opposite pair $\pm\left(\sqrt x\,e_t+\frac{\vec Q}{2\sqrt x}\right)$. The fibre $S^{-1}(\tilde Q)$ is:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Stratum of $\tilde Q$</th>
-<th>Condition</th>
-<th>Admissible solutions of $r_{\tilde Q}$</th>
-<th>Fibre</th>
+<th>Admissible $x$</th>
+<th>Square roots $\tilde{Ζ}$</th>
 <th>Size</th>
 <th>Potency</th>
 </tr>
@@ -222,32 +221,28 @@ $$</p>
 <tbody>
 <tr>
 <td>$\Sigma_{11}$</td>
-<td>$N\neq0$, $B^2\neq0$</td>
-<td>$x_+$ and $x_-$ distinct and non-zero</td>
-<td>two opposite pairs $\pm\bigl(\sqrt{x_\pm}\,e_t+\vec Q/(2\sqrt{x_\pm})\bigr)$</td>
+<td>$x_+$ and $x_-$, with $x_\pm=\tfrac12(Q_t\pm\sqrt N)$</td>
+<td>$\pm\left(\sqrt{x_+}\,e_t+\frac{\vec Q}{2\sqrt{x_+}}\right)$, $\pm\left(\sqrt{x_-}\,e_t+\frac{\vec Q}{2\sqrt{x_-}}\right)$</td>
 <td>$4$</td>
 <td>apotent</td>
 </tr>
 <tr>
 <td>$\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
-<td>$N\neq0$, $B^2=0$, $\vec Q\neq0$</td>
-<td>$x=Q_t\neq0$ only; $x=0$ is excluded</td>
-<td>one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$</td>
+<td>$x=Q_t$</td>
+<td>$\pm\left(\sqrt{Q_t}\,e_t+\frac{\vec Q}{2\sqrt{Q_t}}\right)$</td>
 <td>$2$</td>
 <td>scaled unipotent</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
-<td>$N=0$, $B^2\neq0$</td>
-<td>$x=Q_t/2$ double and non-zero</td>
-<td>one pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$</td>
+<td>$x=Q_t/2$ (double)</td>
+<td>$\pm\left(\sqrt{\frac{Q_t}{2}}\,e_t+\frac{\vec Q}{2\sqrt{Q_t/2}}\right)$</td>
 <td>$2$</td>
 <td>scaled idempotent</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}\setminus\{0\}$</td>
-<td>$N=0$, $B^2=0$, $\tilde Q\neq0$</td>
-<td>only $x=0$, excluded</td>
+<td>none ($x=0$ is excluded)</td>
 <td>$\varnothing$</td>
 <td>$0$</td>
 <td>nilpotent</td>
@@ -285,34 +280,39 @@ $$</p>
 <tr>
 <th>Stratum</th>
 <th>Potency</th>
-<th>Solutions of $r_{\tilde Q}$</th>
-<th>Fibre of $S$</th>
+<th>Admissible $x$</th>
+<th>Square roots</th>
+<th>Size</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>$\Sigma_{11}$</td>
 <td>apotent</td>
-<td>two distinct non-zero</td>
-<td>four roots</td>
+<td>$x_+$ and $x_-$</td>
+<td>$\pm\left(\sqrt{x_+}\,e_t+\frac{\vec Q}{2\sqrt{x_+}}\right)$, $\pm\left(\sqrt{x_-}\,e_t+\frac{\vec Q}{2\sqrt{x_-}}\right)$</td>
+<td>$4$</td>
 </tr>
 <tr>
 <td>$\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
 <td>scaled unipotent</td>
-<td>$x=0$ excluded, $x=Q_t\neq0$ remains</td>
-<td>two roots</td>
+<td>$x=Q_t$</td>
+<td>$\pm\left(\sqrt{Q_t}\,e_t+\frac{\vec Q}{2\sqrt{Q_t}}\right)$</td>
+<td>$2$</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>scaled idempotent</td>
-<td>one double non-zero $x=Q_t/2$</td>
-<td>two roots</td>
+<td>$x=Q_t/2$ (double)</td>
+<td>$\pm\left(\sqrt{\frac{Q_t}{2}}\,e_t+\frac{\vec Q}{2\sqrt{Q_t/2}}\right)$</td>
+<td>$2$</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}\setminus\{0\}$</td>
 <td>nilpotent</td>
-<td>only $x=0$, excluded</td>
-<td>empty</td>
+<td>none ($x=0$ excluded)</td>
+<td>$\varnothing$</td>
+<td>$0$</td>
 </tr>
 </tbody>
 </table></div>
@@ -385,9 +385,9 @@ $$</p>
 <li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, for the potency vocabulary and the classification of the four strata.</li>
 <li><a href="the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>, for the four non-scalar fibre computations and their worked examples.</li>
 <li><a href="the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>, for the scalar-line fibre, including $q=-1$.</li>
-<li><a href="the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>, for the fibre over $+1$ and the halving map.</li>
-<li><a href="the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>, for the fibre over $0$ and the nilpotent cone.</li>
-<li><a href="the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>, for the non-trivial solutions of $\tilde Q^2=\tilde Q$.</li>
+<li><a href="the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>, for the fibre over $+1$ and the halving map.</li>
+<li><a href="the-square-roots-of-zero-in-the-biquaternion-algebra.html">The Square Roots of Zero in the Biquaternion Algebra</a>, for the fibre over $0$ and the nilpotent cone.</li>
+<li><a href="the-two-idempotents-of-a-root-of-one.html">The Two Idempotents of a Root of One</a>, for the non-trivial solutions of $\tilde Q^2=\tilde Q$.</li>
 <li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, for the product and the basis.</li>
 <li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the coordinate split.</li>
 </ul>
