@@ -9578,9 +9578,6 @@
 
 #### Remarkable Subspaces and the Forms
 
-<a href="articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a>
-<!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries four general products, and the four are read here on the six remarkable subspaces. Each product has a scalar-part form, a function of two arguments, and each form has an algebraic norm, its value at two equal arguments. The three objects form one chain, -->
-
 <a href="articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html">The Complete Polar Decomposition and Remarkable Subspaces</a>
 <!-- The subject. This article reads the complete polar decomposition against the six remarkable subspaces of the algebra. The four-factor word is the complete polar decomposition of *The Complete Polar Decomposition of a Regular Biquaternion*, the refinement of the two-factor pair of *The Polar Decomposition of a Biquaternion*, and it reads -->
 

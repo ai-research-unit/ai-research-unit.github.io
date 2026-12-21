@@ -191,8 +191,6 @@
 
 #### Remarkable Subspaces and the Forms
 
-<a href="../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a>
-
 <a href="../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html">The Complete Polar Decomposition and Remarkable Subspaces</a>
 
 #### The Modules in the Biquaternion Algebra

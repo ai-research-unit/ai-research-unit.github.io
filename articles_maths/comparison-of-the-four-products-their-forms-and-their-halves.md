@@ -263,6 +263,208 @@ $$
 $$
 and the same in the two $4\times4$ frames. The four upper rows of the table repeat the four forms and the four lower rows carry none of them.
 
+## The Four Products on the Remarkable Subspaces
+
+Every subspace is a fixed or anti-fixed space of one of the four conjugations of *The Four Conjugations*, and the two conjugations ${}^{\natural}$ and ${}^{*}$ preserve every subspace of the list. This one observation settles the value set of the four products before any coordinate is written.
+
+### The common value set
+
+**Proposition.** For each remarkable subspace $U$ the real span of $f(\tilde Q_1,\tilde Q_2)$, as $\tilde Q_1$ and $\tilde Q_2$ run over $U$, is the same for the four general products $f$.
+
+*Proof.* Since ${}^{\natural}U=U$ and ${}^{*}U=U$ for every subspace of the list,
+
+$$
+f_{\natural}(U,U)=U^{\natural}U=U\cdot U=f_{\mathrm{pl}}(U,U),\qquad
+f_{\mathrm{pl}*}(U,U)=UU^{*}=U\cdot U,\qquad
+f_{\natural*}(U,U)=U^{\natural}U^{*}=U\cdot U,
+$$
+
+so the four products take the same set of values on $U\times U$, and their common span is the span of the general plain bilinear product. The common spans are the subspace itself for the centre and for the quaternion subspace, the whole algebra for the vector subspace, the quaternion subspace for the anti-quaternion subspace, and $\mathbb{R}e_t\oplus\mathbb{B}_{V}$ for the two Hermitian subspaces.
+
+| subspace | common span of the four products | $\dim_{\mathbb{R}}$ |
+|---|---|---|
+| $\mathbb{B}_{C}$ | $\mathbb{B}_{C}=A_1\oplus A_2$ | $2$ |
+| $\mathbb{B}_{V}$ | $\mathbb{B}$ | $8$ |
+| $\mathbb{B}_{H}$ | $\mathbb{B}_{H}=A_1\oplus B_1$ | $4$ |
+| $\mathbb{B}_{iH}$ | $\mathbb{B}_{H}$ | $4$ |
+| $\mathbb{B}_{\Psi}$ | $A_1\oplus B_1\oplus B_2$ | $7$ |
+| $\mathbb{B}_{\Phi}$ | $A_1\oplus B_1\oplus B_2$ | $7$ |
+
+The table is the first statement of the article: **the four products differ in the structure they leave on the value, not in the value set itself**. The product keeps a subspace inside itself for exactly two of the remarkable subspaces, the centre and the quaternion subspace, and for all four products at once. The vector, anti-quaternion, Hermitian and anti-Hermitian subspaces are closed under none of the four.
+
+### The product, the symmetrisation and the bracket
+
+For a product $f$ the two halves are
+
+$$
+\tilde Q_1\bullet_{f}\tilde Q_2=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)+f(\tilde Q_2,\tilde Q_1)\bigr),\qquad
+[\tilde Q_1,\tilde Q_2]_{f}=f(\tilde Q_1,\tilde Q_2)-f(\tilde Q_2,\tilde Q_1),
+$$
+
+so that $f=\bullet_{f}+\tfrac12[\cdot,\cdot]_{f}$. A subspace $U$ is a **Jordan algebra** for $f^{+}$ when the symmetrisation stays in $U$ and the Jordan identity holds there, and a **Lie algebra** for $f^{-}$ when the bracket stays in $U$ and the Jacobi identity holds there. The commutator of an associative product always satisfies Jacobi, so for the general plain bilinear product closure decides the Lie case; for the other three products Jacobi must be tested, and on the whole algebra it fails. The symmetrisation of the general plain bilinear product inherits the Jordan identity from the associative algebra, so closure decides the Jordan case for that product alone.
+
+The result of the three tests, subspace by subspace, is this.
+
+| subspace | closed under the product | Jordan algebra for | Lie algebra for |
+|---|---|---|---|
+| $\mathbb{B}_{C}$ | all four | general plain bilinear, general quaternionic bilinear | all four |
+| $\mathbb{B}_{V}$ | none | none | general plain bilinear, general quaternionic bilinear |
+| $\mathbb{B}_{H}$ | all four | general plain bilinear | general plain bilinear, general quaternionic sesquilinear |
+| $\mathbb{B}_{iH}$ | none | none | none |
+| $\mathbb{B}_{\Psi}$ | none | general plain bilinear, general plain sesquilinear | none |
+| $\mathbb{B}_{\Phi}$ | none | none | general plain bilinear, general plain sesquilinear |
+
+The table is the answer; the six sections that follow carry the formulas and the witnesses. Three features of it are worth naming now. The **centre** is the only subspace that is a Lie algebra for all four products. The **quaternion subspace** is the only four-dimensional subspace that is at once closed under the product, a Jordan algebra and a Lie algebra. The **Hermitian and anti-Hermitian subspaces** divide the two halves of the product between them: the symmetrisation survives on $\mathbb{B}_{\Psi}$ and the bracket on $\mathbb{B}_{\Phi}$, and neither survives on the other.
+
+
+## The Four Forms on the Remarkable Subspaces
+
+### The restriction of a form
+
+**Proposition (what the restriction inherits).** Let $U$ be one of the remarkable subspaces and $\digamma_{\mathrm{map}}$ one of the four forms. The restriction $\digamma_{\mathrm{map}}|_U$ is a form on the real vector space $U$ that inherits
+
+- the **plain symmetry** $\digamma_{\mathrm{map}}(\tilde Q_1,\tilde Q_2)=\digamma_{\mathrm{map}}(\tilde Q_2,\tilde Q_1)$ for the two bilinear forms, and the **conjugate symmetry** $\digamma_{\mathrm{map}}(\tilde Q_1,\tilde Q_2)=\overline{\digamma_{\mathrm{map}}(\tilde Q_2,\tilde Q_1)}$ for the two sesquilinear forms;
+- the **real scalar laws** $\digamma_{\mathrm{map}}(\lambda\tilde Q_1,\tilde Q_2)=\digamma_{\mathrm{map}}(\tilde Q_1,\lambda\tilde Q_2)=\lambda\digamma_{\mathrm{map}}(\tilde Q_1,\tilde Q_2)$ for $\lambda\in\mathbb{R}$, the conjugate-linear second slot of the two sesquilinear forms being available for complex scalars only on the two complex subspaces;
+- the **real–imaginary split** $\digamma_{\mathrm{map}}=g+i\sigma$, with $g$ a real symmetric bilinear form and $\sigma$ a real bilinear form that is symmetric for the two bilinear forms and alternating for the two sesquilinear forms;
+- the **non-degeneracy**: all twenty-four restrictions, four forms on six subspaces, are non-degenerate.
+
+*Proof.* Symmetry and conjugate symmetry are inherited because the two arguments are confined to $U$ and the ambient identity involves nothing outside it. The scalar laws are the ambient ones read on real multiples. For the split, $g=\tfrac12(\digamma_{\mathrm{map}}+\bar\digamma_{\mathrm{map}})$ and $\sigma=\tfrac{1}{2i}(\digamma_{\mathrm{map}}-\bar\digamma_{\mathrm{map}})$ with $\bar\digamma_{\mathrm{map}}(\tilde Q_1,\tilde Q_2)=\overline{\digamma_{\mathrm{map}}(\tilde Q_1,\tilde Q_2)}$. For the two bilinear forms, whose $\digamma_{\mathrm{map}}$ is symmetric, $\bar\digamma_{\mathrm{map}}$ is symmetric and so is $\sigma$. For the two sesquilinear forms, whose $\digamma_{\mathrm{map}}$ is conjugate-symmetric, $\bar\digamma_{\mathrm{map}}(\tilde Q_1,\tilde Q_2)=\digamma_{\mathrm{map}}(\tilde Q_2,\tilde Q_1)$, so $\sigma=\tfrac{1}{2i}\bigl(\digamma_{\mathrm{map}}(\tilde Q_1,\tilde Q_2)-\digamma_{\mathrm{map}}(\tilde Q_2,\tilde Q_1)\bigr)$ is alternating. Non-degeneracy is read on the Gram matrices: the test is that the $2d\times d$ real matrix $[\operatorname{Re}G;\operatorname{Im}G]$ of the Gram matrix $G$ has rank $d$, and on the twenty-four it does.
+
+**Remark (what the algebraic norm does and does not give).** For the two bilinear forms the algebraic norm determines the form, by the polarisation identity
+
+$$
+\langle\tilde Q_1,\tilde Q_2\rangle=\tfrac12\bigl(\langle\tilde Q_1+\tilde Q_2\rangle-\langle\tilde Q_1\rangle-\langle\tilde Q_2\rangle\bigr),
+$$
+
+and with it the rank. For the two sesquilinear forms the algebraic norm is real and gives only the **real part** $g$; the imaginary part is separate data which the norm does not fix. On the four real-type subspaces the imaginary part happens to vanish, which is the fact the six sections verify; on the two complex subspaces it does not, and there the complex structure ties it to the real part. So the norm is enough for everything on this page, and it is enough for a reason worth keeping: on each remarkable subspace the imaginary part is either accessible through $i$ or zero.
+
+### The two complex subspaces and the four real-type subspaces
+
+The remarkable subspaces fall into two classes, and the class decides whether the four forms have an imaginary part. The test is multiplication by the central imaginary: the two complex subspaces satisfy $iU=U$, the four others satisfy $iU\cap U=\{0\}$.
+
+| subspace | $iU=U$ | $\dim_{\mathbb{R}}$ | field of the values | imaginary part |
+|---|---|---|---|---|
+| $\mathbb{B}_{C}$ | yes | $2$ | $\mathbb{C}$ | non-zero, rank $2$ |
+| $\mathbb{B}_{V}$ | yes | $6$ | $\mathbb{C}$ | non-zero, rank $6$ |
+| $\mathbb{B}_{H}$ | no | $4$ | $\mathbb{R}$ | zero |
+| $\mathbb{B}_{iH}$ | no | $4$ | $\mathbb{R}$ | zero |
+| $\mathbb{B}_{\Psi}$ | no | $4$ | $\mathbb{R}$ | zero |
+| $\mathbb{B}_{\Phi}$ | no | $4$ | $\mathbb{R}$ | zero |
+
+On the two **complex subspaces**, the centre and the vector subspace, all four forms are complex-valued, their imaginary parts are non-zero and non-degenerate, and the multiplication by $i$ is available inside the subspace, so the alternating companion is read off the real part by the Kähler identity below. On the four **real-type subspaces**, $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, all four forms are real-valued, their imaginary parts vanish, and each form is a real symmetric bilinear form recovered from its algebraic norm.
+
+**The four forms carry a phase structure on the two complex subspaces and none on the four real-type subspaces.** The rest of the article verifies this subspace by subspace and draws its consequences.
+
+### The real and imaginary parts
+
+**Proposition (the split of a form on a subspace).** For each remarkable subspace and each of the four forms, $\digamma_{\mathrm{map}}=g+i\sigma$ with $g$ real symmetric and $\sigma$ real, symmetric for the two bilinear forms and alternating for the two sesquilinear forms. The imaginary part vanishes identically on the four real-type subspaces, and on the two complex subspaces it is non-zero and non-degenerate, of rank $2$ on the centre and of rank $6$ on the vector subspace.
+
+The proof is the proposition of $\S$*The restriction of a form* for the symmetry, the six sections for the vanishing, and the two Gram matrices of the centre and the vector subspace for the ranks.
+
+**The Kähler identity.** On the two complex subspaces the alternating part of the two sesquilinear forms is the real part composed with the complex structure,
+
+$$
+\boxed{\;\omega(\tilde Q_1,\tilde Q_2)=g(\tilde Q_1,i\tilde Q_2)\;}
+$$
+
+for all $\tilde Q_1,\tilde Q_2$ in the subspace. *Proof.* $\langle\tilde Q_1,i\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1(i\tilde Q_2)^{*})$ and $(i\tilde Q_2)^{*}=-i\tilde Q_2^{*}$, since ${}^{*}$ is the coefficientwise conjugation composed with ${}^{\natural}$ and the two commute with $i$; so $\langle\tilde Q_1,i\tilde Q_2\rangle_{*}=-i\langle\tilde Q_1,\tilde Q_2\rangle_{*}$, whose real part is the imaginary part of the Hermitian form and whose imaginary part is minus its real part. The same computation holds for the Krein form.
+
+**The companion identity for the bilinear pair.** The same computation with the second slot read without the star gives $\langle\tilde Q_1,i\tilde Q_2\rangle=i\langle\tilde Q_1,\tilde Q_2\rangle$, since a scalar pulls out of a bilinear slot without conjugation, and the real part of $i(g_{\mathrm{pl}}+i\sigma_{\mathrm{pl}})$ is $-\sigma_{\mathrm{pl}}$. Hence
+
+$$
+\boxed{\;\omega(\tilde Q_1,\tilde Q_2)=+g(\tilde Q_1,i\tilde Q_2)\ \text{for the two sesquilinear forms},\qquad
+\sigma(\tilde Q_1,\tilde Q_2)=-g(\tilde Q_1,i\tilde Q_2)\ \text{for the two bilinear forms}\;}
+$$
+
+on the two complex subspaces, and the one sign is the whole difference between the two pairs. The identity says that the alternating part is not a second independent object on top of the real part: it is the real part read through the complex structure, and it is available only where the complex structure is. On the four real-type subspaces the complex structure leaves the subspace and the identity has no content.
+
+**The two slotted conjugations and the two pairings.** The imaginary part of a form is symmetric when the form is bilinear and alternating when the form is sesquilinear, and the second slot is the slot that decides it: the star conjugates $i$ and flips the sign of the companion identity, and the conjugate symmetry of the two sesquilinear forms then forces their imaginary part to be alternating. The first slot, the quaternion conjugation, does not touch the value: it is applied before the two elements are multiplied, and no conjugation of $i$ reaches the product. The difference between the two families in the table of the imaginary part is the difference between the two second slots and nothing else.
+
+### The Alternating Forms on the Whole Space
+
+The imaginary parts of the two Hermitian forms are alternating forms on the whole algebra,
+$$
+\omega_{*}(\tilde Q_1,\tilde Q_2)=\operatorname{Im}\langle\tilde Q_1,\tilde Q_2\rangle_{*},\qquad
+\omega_{\natural*}(\tilde Q_1,\tilde Q_2)=\operatorname{Im}\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*} .
+$$
+In the real coordinates $q_\mu,q'_\mu$ each is a direct sum over the four coefficients of the standard symplectic form on the pair $(q_\mu,q'_\mu)$, with the sign $\varepsilon_\mu$ for $\omega_{\natural*}$, so both are non-degenerate and of rank $8$. The real-linear isometry group of each is the real symplectic group $Sp(8,\mathbb{R})$, of real dimension $36$; the complex-linear isometries are $\mathrm{U}(4)$ for $\omega_{*}$ and $\mathrm{U}(1,3)$ for $\omega_{\natural*}$, the $*$-unitary groups of the two Hermitian forms; and the maximal isotropic subspaces are the Lagrangian planes, of real dimension $4$.
+
+The two are **not** the scalar parts of the two antisymmetrised sesquilinear products. Those values are pure vector and their scalar part vanishes; the alternating forms are the scalar parts, divided by $2i$, of the two sesquilinear commutators,
+$$
+\omega_{*}=\tfrac{1}{2i}\operatorname{Sc}[\tilde Q_1,\tilde Q_2]_\varsigma ,
+$$
+and $\omega_{\natural*}$ is the corresponding object of the quaternionic family. The distinction is the one between a product and a form: the pure-vector value is the antisymmetrised product, whose Jacobi identity is a separate question, while the scalar part is a symplectic form, with isometry group $Sp(8,\mathbb{R})$ and Lagrangian planes.
+
+
+## The Isometry Groups of the Restrictions
+
+**Definition.** For a subspace $U$ of the remarkable subspaces the **isometry group of the restriction** is the group of real-linear maps of $U$ preserving the real part $g_{\mathrm{pl}}|_U$,
+
+$$
+\mathrm{Isom}(U,g_{\mathrm{pl}})=\{S\in GL_{\mathbb{R}}(U):g_{\mathrm{pl}}(Su,Sv)=g_{\mathrm{pl}}(u,v)\ \text{for all }u,v\in U\}.
+$$
+
+It is the real orthogonal group of the inertia of $g_{\mathrm{pl}}$ on $U$, and its real dimension is $n(n-1)/2$ for $n=\dim_{\mathbb{R}}U$. The inertias of the previous sections give the table.
+
+| subspace | inertia of $g_{\mathrm{pl}}$ | isometry group | real dimension |
+|---|---|---|---|
+| $\mathbb{B}_{C}$ | $(1,1)$ | $O(1,1)$ | $1$ |
+| $\mathbb{B}_{V}$ | $(3,3)$ | $O(3,3)$ | $15$ |
+| $\mathbb{B}_{H}$ | $(1,3)$ | $O(1,3)$ | $6$ |
+| $\mathbb{B}_{iH}$ | $(3,1)$ | $O(3,1)\cong O(1,3)$ | $6$ |
+| $\mathbb{B}_{\Psi}$ | $(4,0)$ | $O(4)$ | $6$ |
+| $\mathbb{B}_{\Phi}$ | $(0,4)$ | $O(4)$ | $6$ |
+
+The same rows with the inertias of the Hermitian, the quaternionic and the Krein forms give the isometry groups of their real parts, since each of the four forms is non-degenerate on $U$ and its group depends on the inertia alone.
+
+**Remark (the real part against the complex form).** On the two complex subspaces the group preserving the complex plain form itself is the smaller complex orthogonal group, $O_1(\mathbb{C})$ on the centre and $O_3(\mathbb{C})$ on the vector subspace, of real dimensions $0$ and $6$; the real groups $O(1,1)$ and $O(3,3)$ of the table preserve only the real part and are larger. On the four real-type subspaces the plain form is real and the two groups coincide, and the rows $O(4)$ and $O(1,3)$ are real forms of the complex orthogonal group $O_4(\mathbb{C})$ of *Comparison of the Four Products, Their Forms and Their Halves*, §*The Isometry Groups of the Four Forms*.
+
+
+## The Realified Form on the Subspaces
+
+**The maximal definite subspaces.** The real part $g_{\mathrm{pl}}$ on the whole algebra has inertia $(4,4)$, so its maximal positive definite and maximal negative definite dimensions are both $4$. The Hermitian subspace $\mathbb{B}_{\Psi}$, of real dimension $4$ and positive definite, is a **maximal positive definite subspace**, and the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ a **maximal negative definite subspace**; neither can be enlarged while remaining definite, and the two are orthogonal complements. The centre is a hyperbolic plane, its inertia $(1,1)$ being neither positive nor negative definite, and the quaternion and vector subspaces carry both signs.
+
+**The three orthogonal splittings.** Three pairs of complementary subspaces split the algebra orthogonally, the inertias adding to $(4,4)$ in each:
+
+$$
+\boxed{\;\mathbb{B}=\mathbb{B}_{C}\perp\mathbb{B}_{V},\qquad
+\mathbb{B}=\mathbb{B}_{H}\perp \mathbb{B}_{iH},\qquad
+\mathbb{B}=\mathbb{B}_{\Psi}\perp\mathbb{B}_{\Phi}\;}
+$$
+
+of inertias $(1,1)\perp(3,3)$, $(1,3)\perp(3,1)$ and $(4,0)\perp(0,4)$. Only the third splits the realified form into a positive definite and a negative definite piece; in the first two both sides carry isotropic vectors. The two restricted forms of the third split are exchanged by the central scalar, $\langle i\tilde Q_1,i\tilde Q_2\rangle=-\langle\tilde Q_1,\tilde Q_2\rangle$.
+
+**The real null cones of $g_{\mathrm{pl}}=\operatorname{Re}\langle\cdot,\cdot\rangle$.** On each of the four indefinite rows the real zeros of $g_{\mathrm{pl}}$ form a cone through the origin of real codimension one, and one null element on each row exhibits it.
+
+| subspace | inertia | null element | real null cone, real dimension |
+|---|---|---|---|
+| $\mathbb{B}_{C}$ | $(1,1)$ | $e_t+ie_t$ | $1$, the two lines $\mathbb{R}(e_t\pm ie_t)$ |
+| $\mathbb{B}_{V}$ | $(3,3)$ | $\vec e_x+i\vec e_x$ | $5$ |
+| $\mathbb{B}_{H}$ | $(1,3)$ | $e_t+\vec e_x$ | $3$ |
+| $\mathbb{B}_{iH}$ | $(3,1)$ | $ie_t+i\vec e_x$ | $3$ |
+
+Each element is null because the real part of its value vanishes, $1-1$ on the centre and on the vector and quaternion subspaces, $-1+1$ on the anti-quaternion subspace. On the centre, of real dimension two, the cone is the pair of lines $\mathbb{R}(e_t\pm ie_t)$. The two definite rows, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, contribute no null element, so the isotropic rows are four and not six. These are the real zeros of $g_{\mathrm{pl}}$, and they are distinct from the complex null sets of the table above, which are the complex zeros of the plain form: on the four real-type subspaces the two agree, because there the plain form is real-valued, while on the centre and the vector subspace they do not — the complex null set of the plain form is the origin on the centre and the complex cone of real dimension $4$ on the vector subspace, against the two real lines and the cone of real dimension $5$ found here. On the vector subspace the cone $\sum_kp_k^2=\sum_kq_k^2$ contains the totally isotropic real plane $\mathrm{span}_{\mathbb{R}}\{\vec e_x+i\vec e_x,\vec e_y+i\vec e_y\}$, and the three elements $\vec e_k+i\vec e_k$ span a totally isotropic subspace of real dimension $3$, the maximum for inertia $(3,3)$.
+
+
+## The Two Splits and the Two Interpretations
+
+The remarkable subspaces of this article are the homes of the parts of the four products under the **plain** exchange of the two arguments. The two parts of a bilinear product are read there directly, the antisymmetric parts of the two bilinear products spanning the vector subspace and the symmetric part of the quaternionic one collapsing to the centre; and the two parts of the plain sesquilinear product are the Hermitian subspace $\mathbb{B}_{\Psi}$ and the anti-Hermitian subspace $\mathbb{B}_{\Phi}$.
+
+The **exchange by the coefficientwise conjugation**, $f^{c}(\tilde Q_1,\tilde Q_2)=\overline{f(\tilde Q_2,\tilde Q_1)}$, keeps the class of the two sesquilinear products, and its two parts sit in two other subspaces of the same list. This is the **adapted** reading, against the **plain** exchange of the first paragraph. For $f_{\mathrm{pl}*}$ they are the scalar part and the vector part of the value, so they lie in the **centre** $\mathbb{B}_{C}$ and in the **vector subspace** $\mathbb{B}_{V}$ — the two subspaces that carry the parts of the general quaternionic bilinear product under the plain exchange. For $f_{\natural*}$ the antisymmetric half is the cross product $\vec Q_1\times\overline{\vec Q_2}$ of the two vectors, so it lies in the **vector subspace**, while the conjugate-symmetric half carries the Krein form in its scalar part and is not central, so it lies in no subspace of the remarkable subspaces.
+
+So three of the passages of the adapted reading land in the list — the centre and the vector subspace for $f_{\mathrm{pl}*}$, the vector subspace again for $f_{\natural*}$ — against the Hermitian and the anti-Hermitian subspace, where the plain reading of the same two products lands. The two readings are of one pair of products each and neither is the other; the twelve names of *Symmetric and Antisymmetric Decomposition of the Four General Products* belong to the **adapted** reading and not to the plain one tabulated here, and the plain reading's own four halves are the operations of *The Sesquilinear Symmetrised Product* and *The Sesquilinear Commutator*.
+
+
+## The Material Interpretation
+
+The interpretation is an interpretation and not a theorem; it is the one the corpus gives to the four forms and it is sharpened here by the remarkable subspaces.
+
+- On the **material sector** $\mathbb{B}_{\Phi}$ the four forms are real and the article adds nothing to the four algebraic norms: the interval $\langle\cdot\rangle_{\natural}$, the Euclidean square $\langle\cdot\rangle_{*}$ and their negatives $\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle$. The material sector carries no imaginary part, so it carries no phase pairing, and the null cone there is the interval's.
+- On the **two complex subspaces** the four forms carry, besides the intervals and the squares of their algebraic norms, a second real form: symmetric for the two bilinear forms and alternating for the two sesquilinear ones. The alternating companion is non-degenerate, so the centre carries one canonical pair and the vector subspace three, one to a spatial direction.
+- The alternating companion is the **phase**, or area, pairing: the object a canonical pair needs, and the one the corpus has so far read only through the imaginary part of the Hermitian form. On the centre it is the pairing of the complex line with itself, of rank $2$; on the vector subspace it is the pairing of the three complex directions, of rank $6$; on the four real-type subspaces, and in particular on the material sector, it is absent.
+
+So the corpus's four forms are, on the two complex subspaces, **four intervals and two symplectic forms**, and on the four real-type subspaces four intervals alone. The second half of that sentence is what the diagonal, the algebraic norm, records; the first half is what the two-argument form adds.
+
 ## Summary
 
 The four general products answer the four choices of conjugation in the two slots: the plain product, the quaternionic bilinear product, the plain sesquilinear product and the quaternionic sesquilinear product. The plain product is the only associative one, the only one with a two-sided unit, and the only one whose bracket and symmetrisation have zero defect; a conjugation in a slot destroys associativity and removes or restricts the unit, and two decorations keep neither unit. The four symmetrisations split into two with image of complex dimension $1$ and two with image of complex dimension $4$, and only the plain symmetrisation satisfies the Jordan identity. The four brackets all restrict to the cross product on the real vector subspace up to sign, and only the plain bracket satisfies the Jacobi identity and carries an invariant trace form.
