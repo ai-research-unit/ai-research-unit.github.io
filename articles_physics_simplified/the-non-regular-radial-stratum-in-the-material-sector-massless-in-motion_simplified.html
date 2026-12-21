@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Regular Radial Stratum in the Material Sector: Massless in Motion (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The cell on the material slice is the light cone with its apex removed, of real dimension, with spectrum; it is the massless regime, and its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion-simplified"><strong>The Non-Regular Radial Stratum in the Material Sector: Massless in Motion (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The cell $\Sigma_{01}$ on the material slice is the light cone with its apex removed, of real dimension $3$, with spectrum $\{2ip_0,0\}$; it is the massless regime, and its attached idempotent $\tfrac12(e_t-i\vec n)$ is Hermitian and informational.</p>
+<p><strong>Symbols:</strong> $\tilde P_\Phi=i p_0e_t+\vec p$; $N=-p_0^{2}+\lvert\vec p\rvert^{2}$; $B^{2}=\lvert\vec p\rvert^{2}$; $\vec n$ a real unit vector.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-cell">1. The cell</h3>
+<p>$N=0$ is $\lvert\vec p\rvert=\lvert p_0\rvert$; $B^{2}\neq0$ removes the apex. With $p_0\neq0$ and $\vec n=\vec p/p_0$,</p>
+<p>$$
+\tilde P_\Phi=i p_0\left(e_t-i\vec n\right),\qquad \lvert\vec n\rvert=1.
+$$</p>
+<p>The parameters are the energy $p_0$ and the direction $\vec n$: real dimension $3$. The cell has two components $p_0&gt;0$ and $p_0&lt;0$.</p>
+<h3 id="2-the-spectrum-and-the-idempotent">2. The spectrum and the idempotent</h3>
+<p>The roots are $\eta_{\pm}=i(p_0\pm\lvert\vec p\rvert)=\{2ip_0,0\}$. The spectral projection is</p>
+<p>$$
+\tilde\Pi_{\mathrm{id}}=\frac{\tilde P_\Phi}{2ip_0}=\tfrac12\left(e_t-i\vec n\right),
+$$</p>
+<p>a Hermitian idempotent in $\mathbb{B}_\Psi$. The material element is a scaled copy with imaginary scale $2ip_0$. The idempotent is a pure state in the informational reading.</p>
+<h3 id="3-the-massless-regime">3. The massless regime</h3>
+<p>On this cell $m^{2}=-N=0$; it is the only cell of the material slice with zero mass. No boost reaches the rest line because $N=0$ is preserved and the rest line has $N=-p_0^{2}&lt;0$. A <em>light ray</em> is a fixed direction with variable energy: a one-dimensional subfamily of this three-dimensional cell.</p>
+<h3 id="4-null-momentum-versus-null-field">4. Null momentum versus null field</h3>
+<p>A null four-momentum lies in $\Sigma_{01}$; a null electromagnetic field lies in the complex nilpotent stratum $\Sigma_{00}$ and is not material. The two nulls are different cells.</p>
+<h3 id="5-the-sum-of-two-null-momenta">5. The sum of two null momenta</h3>
+<p>$N(\tilde P_1+\tilde P_2)=-2E_1E_2(1-\cos\theta)$; the sum is massive unless the two are parallel. Parallel rays stay null, equal antiparallel rays sum to a multiple of $e_t$, all other pairs land in $\Sigma_{11}$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, I.15.p–I.15.s, the numerical checks and the detailed null-field conditions. Kept: the explicit cell and coordinates, the spectrum and idempotent, the massless statement, the light-ray subfamily, the difference from the null field and the sum formula.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

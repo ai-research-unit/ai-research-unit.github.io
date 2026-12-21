@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States — Biquaternion Universe</title>
+  <meta name="description" content="It is the complement of the scalar line and the Hermitian cone inside the four-dimensional slice. Its spectrum is">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states"><strong>The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The open stratum on the informational slice is the cell $\Sigma_{11}$:</p>
+<p>$$
+\Sigma_{11}\cap\mathbb{B}_{\Psi}
+=\left\{h_te_t+i\vec h\ :\ \vec h\neq0,\ h_t^{2}\neq\lvert\vec h\rvert^{2}\right\}.
+$$</p>
+<p>It is the complement of the scalar line $\vec h=0$ and the Hermitian cone $h_t^{2}=\lvert\vec h\rvert^{2}$ inside the four-dimensional slice. Its spectrum is</p>
+<p>$$
+\eta_{\pm}=h_t\pm\lvert\vec h\rvert,
+$$</p>
+<p>a pair of distinct non-zero real numbers. The element is Hermitian and therefore normal. The algebraic name is <strong>apotent</strong>: no non-zero multiple is an idempotent, a unipotent or a nilpotent.</p>
+<p><strong>On the state slice</strong> the cell is the interior of the Bloch ball. With $\tilde Q=\tfrac12(e_t+i\vec s)$ and $0&lt;\lvert\vec s\rvert&lt;1$,</p>
+<p>$$
+\eta_{\pm}=\tfrac12\left(1\pm\lvert\vec s\rvert\right)&gt;0,\qquad
+N=\tfrac14\left(1-\lvert\vec s\rvert^{2}\right)&gt;0,\qquad
+B^{2}=-\tfrac14\lvert\vec s\rvert^{2}&lt;0.
+$$</p>
+<p>The state is mixed because $\lvert\vec s\rvert&lt;1$, and polarised because $\lvert\vec s\rvert&gt;0$: the Bloch vector is non-zero and shorter than one. The open cell is the set of states that are neither pure nor maximally mixed.</p>
+<p><strong>The full slice also has a branch that is not a state.</strong> On $\mathbb{B}_{\Psi}$ the sign of $N$ is the sign of $h_t^{2}-\lvert\vec h\rvert^{2}$. The branch $N&gt;0$ contains the positive states and the negative elements with both eigenvalues negative; the branch $N&lt;0$ has $h_t^{2}&lt;\lvert\vec h\rvert^{2}$ and eigenvalues of opposite signs, so its elements are not positive and not states. The state slice is the positive part of the $N&gt;0$ branch with $h_t=\tfrac12$.</p>
+<p><strong>The word <em>interior</em> belongs to the state slice.</strong> The full cell has real dimension four; the state slice is its three-dimensional section at $h_t=\tfrac12$, and the interior of the ball is the three-dimensional set of mixed polarised states. The cell itself is not a ball, the state slice is.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the apotent stratum: shape, spectrum, eigenbasis and products</td>
+<td><a href="../articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a></td>
+</tr>
+<tr>
+<td>the definition of the two predicates and the four strata</td>
+<td><a href="../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata</a></td>
+</tr>
+<tr>
+<td>the restriction to the informational slice and the state slice</td>
+<td><a href="relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html">The Two Indefinite Slices, Dimensions, Mass and Purity</a></td>
+</tr>
+<tr>
+<td>the eigenbasis and the characteristic polynomial</td>
+<td><a href="../articles_maths/the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a></td>
+</tr>
+<tr>
+<td>the state reading and the Bloch ball</td>
+<td><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-set-and-the-spectrum">The Set and the Spectrum</h2>
+<p>The conditions $\vec h\neq0$ and $h_t^{2}\neq\lvert\vec h\rvert^{2}$ exclude the scalar line and the cone. Both forbidden sets are closed with empty interior, so the cell is open and dense in the slice.</p>
+<p>The characteristic polynomial is $\zeta^{2}-2h_t\zeta+N$, with discriminant $4\lvert\vec h\rvert^{2}$. The roots are $h_t\pm\lvert\vec h\rvert$. They are real, distinct and non-zero exactly on the two open conditions:</p>
+<ul>
+<li>$\vec h\neq0$ makes the discriminant non-zero, so the eigenvalues are distinct.</li>
+<li>$h_t^{2}\neq\lvert\vec h\rvert^{2}$ makes their product $N$ non-zero, so neither eigenvalue is zero.</li>
+</ul>
+<p>So the cell is the unique cell on which a Hermitian element has two distinct non-zero eigenvalues. The spectral writing has two non-zero coefficients and both eigenprojections are non-trivial; this is the exact two-mode case of the Hermitian slice.</p>
+<h2 id="the-state-slice-mixed-and-polarised">The State Slice: Mixed and Polarised</h2>
+<p>Write a state as $\tilde Q=\tfrac12(e_t+i\vec s)$ with $\lvert\vec s\rvert\le1$. Then</p>
+<p>$$
+N=\tfrac14\left(1-\lvert\vec s\rvert^{2}\right),\qquad
+B^{2}=-\tfrac14\lvert\vec s\rvert^{2}.
+$$</p>
+<p>The state lies in $\Sigma_{11}$ exactly when $0&lt;\lvert\vec s\rvert&lt;1$. The two inequalities are the two words:</p>
+<ul>
+<li>$\lvert\vec s\rvert&lt;1$ means the state is mixed: it is not a projector, its spectrum is not $\{1,0\}$, and its Bloch vector is inside the ball.</li>
+<li>$\lvert\vec s\rvert&gt;0$ means the state is polarised: its Bloch vector is non-zero, the direction $\vec s/\lvert\vec s\rvert$ is defined, and the two eigenvalues are separated.</li>
+</ul>
+<p>The state with $\lvert\vec s\rvert=0$ is the centre $\Sigma_{10}$; the states with $\lvert\vec s\rvert=1$ are the pure boundary $\Sigma_{01}$. The open cell is what remains: mixed and polarised.</p>
+<p><strong>The spectrum as weights.</strong> On the state slice the two eigenvalues are $\tfrac12(1\pm\lvert\vec s\rvert)$. They are the two weights of the state; they are positive, sum to one, and are distinct exactly when $\lvert\vec s\rvert&gt;0$. The trace is $1$ and the norm is the product of the weights, $N=\tfrac14(1-\lvert\vec s\rvert^{2})$.</p>
+<p><strong>The linear entropy.</strong> The linear entropy is</p>
+<p>$$
+S_{\mathrm{lin}}=2N=\tfrac12\left(1-\lvert\vec s\rvert^{2}\right)=1-\tfrac12\left(1+\lvert\vec s\rvert^{2}\right).
+$$</p>
+<p>It vanishes on the boundary (pure) and equals $\tfrac12$ at the centre (maximally mixed); on the open cell it lies strictly between $0$ and $\tfrac12$. It is a function of the radius alone, not of the direction.</p>
+<h2 id="the-direction-and-the-radius">The Direction and the Radius</h2>
+<p>The vector $\vec s$ has two data:</p>
+<ul>
+<li>the <strong>radius</strong> $\lvert\vec s\rvert\in(0,1)$, which fixes the spectrum and the linear entropy;</li>
+<li>the <strong>direction</strong> $\vec s/\lvert\vec s\rvert\in S^{2}$, which fixes the polarisation axis.</li>
+</ul>
+<p>The spectrum fixes the radius and nothing else. Two states with the same radius and different directions have the same eigenvalues and the same entropy; they differ by a rotation of the Bloch ball. This is the informational form of the statement that an element of the apotent cell carries a spectrum and a frame, and the two are not interchangeable.</p>
+<p>The direction is defined on the open cell because $\lvert\vec s\rvert&gt;0$. At the centre the direction is undefined (every direction is equivalent); on the boundary the radius is fixed and the direction is a point of the sphere.</p>
+<h2 id="the-eigenprojections">The Eigenprojections</h2>
+<p><strong>The spectral decomposition.</strong> For $\vec h\neq0$ let $\hat h=\vec h/\lvert\vec h\rvert$. The two eigenprojections of the Hermitian element $\tilde Q=h_te_t+i\vec h$ are</p>
+<p>$$
+\tilde\Pi_\pm=\tfrac12\left(e_t\pm i\hat h\right),
+\qquad
+\tilde\Pi_\pm^{2}=\tilde\Pi_\pm,\qquad
+\tilde\Pi_+\tilde\Pi_-=0,\qquad
+\tilde\Pi_++\tilde\Pi_-=e_t.
+$$</p>
+<p>They are Hermitian idempotents, and the element is</p>
+<p>$$
+\tilde Q=\eta_+\tilde\Pi_++\eta_-\tilde\Pi_-,
+\qquad
+\eta_\pm=h_t\pm\lvert\vec h\rvert.
+$$</p>
+<p>Both coefficients are non-zero on the open cell, so both projectors are present with non-zero weight. The cell $\Sigma_{11}$ is the unique cell where the spectral decomposition has two non-trivial terms with non-zero coefficients.</p>
+<p><strong>The two projectors as pure states.</strong> The projectors $\tilde\Pi_\pm$ are pure states: their Bloch vectors are $\pm\hat h$, antipodal points of the boundary sphere. The mixed state is the convex combination</p>
+<p>$$
+\tilde\rho=\lambda_+\tilde\Pi_++\lambda_-\tilde\Pi_-,
+\qquad
+\lambda_\pm=\eta_\pm,
+$$</p>
+<p>where the weights sum to one by the trace condition. The state is mixed because both weights are positive; it is polarised because the weights are unequal; it becomes pure when one weight vanishes, which happens only at the boundary $\lvert\vec s\rvert=1$, and maximally mixed when the two weights are equal, which happens only at the centre $\lvert\vec s\rvert=0$.</p>
+<p><strong>The weights and the radius.</strong> The larger eigenvalue is $\tfrac12(1+\lvert\vec s\rvert)$ and the smaller is $\tfrac12(1-\lvert\vec s\rvert)$. Their difference is $\lvert\vec s\rvert$, which is the degree of polarisation; their product is $N$. The spectral decomposition therefore reads the state as a biased mixture of two orthogonal pure states, with the bias equal to the radius of the Bloch vector.</p>
+<h2 id="convexity-and-the-open-ball">Convexity and the Open Ball</h2>
+<p><strong>The interior is convex.</strong> The Bloch ball is convex, and its interior is convex as well. A convex combination of two mixed polarised states, with weights in the open interval, remains in the interior unless the two states coincide or one of the weights vanishes on the boundary. The set of mixed polarised states is therefore a convex open set, and it is the relative interior of the state slice.</p>
+<p><strong>The centre is reachable from every direction.</strong> For any polarised state $\vec s\ne0$, the mixture with the antipodal state at equal weights gives the centre: $\tfrac12(\vec s)+\tfrac12(-\vec s)=0$. The maximally mixed state is in the closure of every ray from the centre to the boundary. The ray from the centre in direction $\hat s$ is the line $\vec s=r\hat s$, $0&lt;r&lt;1$, and its endpoint on the sphere is pure.</p>
+<p><strong>The boundary is not in the interior.</strong> A point with $\lvert\vec s\rvert=1$ cannot be written as a convex combination of two distinct mixed states. The boundary is the extreme boundary of the ball; the interior is the set of non-extreme states, each of which admits a decomposition into two distinct pure states with positive weights.</p>
+<p><strong>The open cell is dense.</strong> The complement of $\Sigma_{11}$ in the state slice is the centre and the boundary sphere, a set of lower dimension with empty interior. Every open neighbourhood of a mixed or pure state contains mixed polarised states. A generic state is mixed and polarised.</p>
+<h2 id="rotations-and-the-polarisation-axis">Rotations and the Polarisation Axis</h2>
+<p><strong>The orbits.</strong> The rotation group $SO(3)$ acts on the Bloch ball by $\vec s\mapsto R\vec s$. It preserves the radius and therefore the spectrum and the entropy. The orbit of a state of radius $r\in(0,1)$ is the sphere of radius $r$, a copy of $S^2$; the orbit of the centre is a point; the orbit of a boundary state is the pure sphere.</p>
+<p><strong>The stabiliser.</strong> For $r\in(0,1)$ the stabiliser of $\vec s$ is the group of rotations about the axis $\hat s$, isomorphic to $SO(2)$. The orbit has dimension two, and the state slice modulo rotations is the interval $0\le r\le1$: the radius is the only rotation-invariant datum of a state. The spectrum and the entropy are functions of that datum.</p>
+<p><strong>The axis is a frame, not a spectrum.</strong> The direction $\hat s$ is not an observable value of the spectrum; it is the orientation of the polarisation in the algebra's frame. A rotation changes the axis and leaves the radius and the spectrum unchanged. The spectrum fixes the radius and nothing else, and the axis fixes the frame and nothing spectral. This is the informational form of the split between eigenvalues and eigenbasis.</p>
+<p><strong>The invariants.</strong> The two spectral invariants are the trace $h_t$ and the norm $N=h_t^{2}-\lvert\vec h\rvert^{2}$. On the state slice the trace is fixed to one and the norm is fixed by the radius. The direction is not an invariant of the algebra; it is a frame datum. The entropy is an invariant under rotations and under any unitary congruence, and it depends on the radius alone.</p>
+<h2 id="checks">Checks</h2>
+<ul>
+<li>On $\Sigma_{11}$, $\vec h\neq0$ gives two distinct roots $h_t\pm\lvert\vec h\rvert$, and $h_t^{2}\neq\lvert\vec h\rvert^{2}$ makes their product non-zero; both are non-zero.</li>
+<li>The eigenprojections $\tilde\Pi_\pm=\tfrac12(e_t\pm i\hat h)$ are Hermitian, idempotent and orthogonal, and sum to the identity.</li>
+<li>The weights $\lambda_\pm=\tfrac12(1\pm\lvert\vec s\rvert)$ are positive and sum to one on $0&lt;\lvert\vec s\rvert&lt;1$.</li>
+<li>The linear entropy $S_{\mathrm{lin}}=\tfrac12(1-\lvert\vec s\rvert^{2})$ lies strictly between $0$ and $\tfrac12$ on the open cell.</li>
+<li>The $SO(3)$ orbit of a state of radius $r$ is a two-sphere with stabiliser $SO(2)$; the quotient by rotations is the radius interval.</li>
+<li>A convex combination of two distinct mixed states stays in the interior; every interior state is a non-trivial mixture of two pure states.</li>
+</ul>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i16f-the-interior-is-mixed-and-polarised">I.16.f — The Interior Is Mixed and Polarised</h3>
+<p>The open cell of the state slice is $0&lt;\lvert\vec s\rvert&lt;1$: not pure because the radius is below one, not maximally mixed because the radius is above zero. The two words name the two strict inequalities.</p>
+<h3 id="i16g-the-spectrum-is-two-distinct-non-zero-weights">I.16.g — The Spectrum Is Two Distinct Non-Zero Weights</h3>
+<p>On the state slice the eigenvalues $\tfrac12(1\pm\lvert\vec s\rvert)$ are the two weights of the state; they are positive, distinct and non-zero. The trace is one; the norm is their product. The open cell is the only cell of the Hermitian slice on which this holds.</p>
+<h3 id="i16h-the-radius-fixes-the-spectrum-the-direction-is-the-frame">I.16.h — The Radius Fixes the Spectrum, the Direction Is the Frame</h3>
+<p>The radius $\lvert\vec s\rvert$ fixes the eigenvalues and the linear entropy. The unit vector $\vec s/\lvert\vec s\rvert$ fixes the polarisation axis. States of the same radius and different directions are related by rotations and have the same spectrum.</p>
+<h3 id="i16i-the-linear-entropy-is-a-function-of-the-radius">I.16.i — The Linear Entropy Is a Function of the Radius</h3>
+<p>$S_{\mathrm{lin}}=2N=\tfrac12(1-\lvert\vec s\rvert^{2})$, vanishing on the pure boundary and maximal at the centre. It is insensitive to the direction. On the open cell it takes every value in $(0,\tfrac12)$.</p>
+<h3 id="i16j-the-cell-is-open-and-dense">I.16.j — The Cell Is Open and Dense</h3>
+<p>The excluded sets are the centre and the boundary sphere; both have empty interior in the three-dimensional ball. The mixed polarised states are therefore open and dense in the state slice. A generic state is mixed and polarised.</p>
+<h3 id="i16k-not-every-element-of-the-cell-is-a-state">I.16.k — Not Every Element of the Cell Is a State</h3>
+<p>The full informational cell has real dimension four and contains elements with $h_t$ arbitrary. The branch $N&lt;0$ has eigenvalues of opposite signs and is not positive; the branch $N&gt;0$ with $h_t&lt;0$ has two negative eigenvalues. The state slice selects the positive unit-trace section and costs one dimension.</p>
+<h2 id="the-limits">The Limits</h2>
+<p>The cell is a region of Hermitian elements; the words <em>mixed</em> and <em>polarised</em> require the state slice and are not properties of the full algebra. The cell supplies no dynamics and no measurement. The linear entropy is a function of the spectrum, not a complete measure of mixedness for a general state space; here it is a convenient reading of the radius.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\Sigma_{11}\cap\mathbb{B}_{\Psi}=\{h_te_t+i\vec h:\vec h\neq0,\ h_t^{2}\neq\lvert\vec h\rvert^{2}\}$, open and dense, real dimension $4$.</li>
+<li>Its spectrum is $\{h_t+\lvert\vec h\rvert,h_t-\lvert\vec h\rvert\}$, real, distinct and non-zero.</li>
+<li>On the state slice it is the interior of the Bloch ball $0&lt;\lvert\vec s\rvert&lt;1$: mixed ($\lvert\vec s\rvert&lt;1$) and polarised ($\lvert\vec s\rvert&gt;0$).</li>
+<li>The weights are $\tfrac12(1\pm\lvert\vec s\rvert)$; the linear entropy is $S_{\mathrm{lin}}=2N=\tfrac12(1-\lvert\vec s\rvert^{2})$.</li>
+<li>The radius fixes the spectrum, the direction fixes the polarisation axis.</li>
+<li>The full cell also has a non-positive branch with opposite-sign eigenvalues; it is not part of the state slice.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>the open stratum $N\neq0$, $B^{2}\neq0$</td>
+</tr>
+<tr>
+<td>$N=h_t^{2}-\lvert\vec h\rvert^{2}$</td>
+<td>the norm</td>
+</tr>
+<tr>
+<td>$B^{2}=-\lvert\vec h\rvert^{2}$</td>
+<td>the vector square</td>
+</tr>
+<tr>
+<td>$\tilde Q=\tfrac12(e_t+i\vec s)$</td>
+<td>a state, $\lvert\vec s\rvert\le1$</td>
+</tr>
+<tr>
+<td>$\lvert\vec s\rvert$</td>
+<td>the radius, the degree of polarisation</td>
+</tr>
+<tr>
+<td>$\vec s/\lvert\vec s\rvert$</td>
+<td>the polarisation direction</td>
+</tr>
+<tr>
+<td>$S_{\mathrm{lin}}$</td>
+<td>the linear entropy, $2N$ on the state slice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p><a href="introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html">Introduction to the Regular and Radial Strata in the Informational Sector</a> introduces the four cells and the state slice. The other three cells are read in <a href="the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html">the centre</a>, <a href="the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html">the boundary</a> and <a href="the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html">the apex</a>. <a href="the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball</a> acts on the ball.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

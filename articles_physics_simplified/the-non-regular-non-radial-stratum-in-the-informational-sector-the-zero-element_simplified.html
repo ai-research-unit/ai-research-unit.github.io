@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The informational share of the nilpotent stratum is the single origin:; the zero element has trace zero and is absent from the state slice, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element-simplified"><strong>The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The informational share of the nilpotent stratum is the single origin: $\Sigma_{00}\cap\mathbb{B}_\Psi=\{0\}$; the zero element has trace zero and is absent from the state slice, and no non-zero Hermitian element is nilpotent.</p>
+<p><strong>Symbols:</strong> $N=h_t^{2}-\lvert\vec h\rvert^{2}$, $B^{2}=-\lvert\vec h\rvert^{2}$, $\mathbb{B}_\Psi$ the Hermitian slice, $S_\pm$ the minimal left ideals.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-why-only-the-origin">1. Why only the origin</h3>
+<p>$B^{2}=-(h_x^{2}+h_y^{2}+h_z^{2})$ is negative definite, so $B^{2}=0$ forces $\vec h=0$. Then $N=h_t^{2}=0$ forces $h_t=0$. Hence the cell is $\{0\}$, of real dimension $0$ and spectrum $\{0,0\}$.</p>
+<h3 id="2-not-a-state">2. Not a state</h3>
+<p>A state has unit trace; the zero element has trace zero. The state slice is the ball $h_t=\tfrac12$, $\lvert\vec h\rvert\le\tfrac12$, and misses $\Sigma_{00}$ entirely. The full informational slice carries four cells; the state slice carries three.</p>
+<h3 id="3-no-non-zero-hermitian-nilpotent">3. No non-zero Hermitian nilpotent</h3>
+<p>The nilpotent equation needs a complex isotropic vector part; the Hermitian vector square is negative definite and vanishes only at zero. The non-zero nilpotents are the complex lines $\mathbb{C}(\vec e_x\mp i\vec e_y)$ in the ideals, and the ladder is not Hermitian.</p>
+<h3 id="4-the-apex-as-intersection">4. The apex as intersection</h3>
+<p>The scalar line $\Sigma_{10}$ is punctured at the origin; the cone $\Sigma_{01}$ has its apex removed. The origin is the common missing point and the only point where both predicates fail. The word <em>vacuum</em> reads this apex, not a quantum-field vacuum.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, I.16.u–I.16.x, the numerical check and the detailed complex nilpotent construction. Kept: the definiteness proof, the dimension count, the trace-zero exclusion from the state slice, the absence of non-zero Hermitian nilpotents and the intersection picture.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
