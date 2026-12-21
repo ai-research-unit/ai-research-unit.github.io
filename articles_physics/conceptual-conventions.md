@@ -61,7 +61,7 @@ The gauge entry is a rule of sense and not a refusal: the word keeps one meaning
 - [Algebra and Element Conventions](../articles_physics/algebra-and-element-conventions.html). The base, the glyphs, and the one metric of the series.
 - [Product and Form Conventions](../articles_physics/product-and-form-conventions.html). The twelve products and the four forms, which are the four choices of conjugation on the two slots.
 - [Norm and Pairing Conventions](../articles_physics/norm-and-pairing-conventions.html). The four norms, the polar word and the three pairings.
-- [Special Element Conventions](../articles_physics/special-element-conventions.html). The central map, the chirality convention, where operator chirality — the side of a basis operator — is fixed, and the spin and spinor conventions.
+- [Special Element and Peirce Conventions](../articles_physics/special-element-and-peirce-conventions.html). The central map, the chirality convention, where operator chirality — the side of a basis operator — is fixed, and the spin and spinor conventions.
 - [Frame and Metric Conventions](../articles_physics/frame-and-metric-conventions.html). The two frames, the one metric they share, the Clifford map, and the rule that a frame is declared before it is used.
 - [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html). The three displays, the Pauli form, the Clifford structure and the legacy gamma block.
 - [Operator and Calculus Conventions](../articles_physics/operator-and-calculus-conventions.html). The operator that is its element, the Fock exception and the calculus.

@@ -527,7 +527,7 @@ with $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ orthogonal id
 (iii) On $\Sigma_{10}^{\mathrm{J}}$ no non-trivial idempotent commutes with $\tilde Q$, so there is no two-term decomposition.
 (iv) On $\Sigma_{00}$ the same holds off the origin; at the origin only the trivial one-term writing $0=0\cdot e_t$ exists.
 
-*Proof.* The first two statements and the last are *The Spectrum of a Biquaternion*, §*The Spectral Decomposition*, and *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*. On $\Sigma_{10}^{\mathrm{J}}$ the minimal polynomial is $(X-Q_t)^2$ and the centraliser is the algebra of dual numbers, whose only idempotents are $0$ and $e_t$.
+*Proof.* The first two statements and the last are *The Spectrum of a Biquaternion*, §*The Spectral Decomposition*, and *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*. On $\Sigma_{10}^{\mathrm{J}}$ the minimal polynomial is $(X-Q_t)^2$ and the centraliser is the algebra of dual numbers, whose only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent.
 
 **Definition (modulus–unit polar decomposition).** A **modulus–unit polar decomposition** of $\tilde Q$ is a writing $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\in\mathbb{C}$, $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ and $\langle\tilde U\rangle_{\natural}=1$.
 

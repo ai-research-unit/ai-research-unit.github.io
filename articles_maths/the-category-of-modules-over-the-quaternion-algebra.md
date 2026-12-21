@@ -78,7 +78,7 @@ The comparison objects are the biquaternion block, where the algebra is $M_2(\ma
 
 **Remark (the carrier that does not exist).** In a full matrix algebra a minimal left ideal is a column, and its elements are the spinors of the algebra. Here there is no column and no spinor inside the algebra: **a spinor requires a minimal left ideal, a minimal left ideal requires a non-trivial idempotent, and the quaternion algebra has none.** The carriers must be lent from outside, by the matrix model $M_2(\mathbb{C})$; that loan is the subject of [The Spin Carriers of the Quaternion Algebra](the-spin-carriers-of-the-quaternion-algebra.html).
 
-**Remark (the absent polarization and the absent Peirce carrier).** A polarization is a decomposition of the regular module into two non-isomorphic halves, as the two columns of a matrix algebra give; a Peirce carrier is a submodule cut out by an idempotent. Neither exists, and both absences are the same absence: the module has one simple type and the algebra has two idempotents. The biquaternion block has both, and it has them for the same reason: $M_2(\mathbb{C})$ has two columns and four idempotents.
+**Remark (the absent polarization and the absent Peirce carrier).** A polarization is a decomposition of the regular module into two non-isomorphic halves, as the two columns of a matrix algebra give; a Peirce carrier is a submodule cut out by an idempotent. Neither exists, and both absences are the same absence: the module has one simple type and the algebra has two solutions of the idempotent equation $0$ and $1$ (no potency idempotent). The biquaternion block has both, and it has them for the same reason: $M_2(\mathbb{C})$ has two columns and four solutions of the idempotent equation.
 
 ## Semisimplicity as Division
 

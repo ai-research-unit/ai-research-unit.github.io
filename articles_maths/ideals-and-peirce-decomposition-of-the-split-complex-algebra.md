@@ -143,7 +143,7 @@ $$
 
 **Definition.** An element $e\in\mathbb{C}_{\mathrm{spl}}$ is an **idempotent** when $e^{2}=e$. Two idempotents $e,f$ are **orthogonal** when $ef=fe=0$; a family is **pairwise orthogonal** when its members are pairwise orthogonal and **complete** when in addition their sum is $1$; a nonzero idempotent is **primitive** when it is not the sum of two nonzero orthogonal idempotents.
 
-**Proposition (the four idempotents).** The idempotents of $\mathbb{C}_{\mathrm{spl}}$ are exactly $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; the nontrivial pair $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ is orthogonal and complete, and each member is primitive and central.
+**Proposition (the four solutions of the idempotent equation).** The solutions of the idempotent equation of $\mathbb{C}_{\mathrm{spl}}$ are exactly $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; the potency idempotents are the two nontrivial ones. The pair $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ is orthogonal and complete, and each member is primitive and central.
 
 **Proof.** The classification is *Square Roots of One and the Idempotents of the Split-Complex Algebra*, §*The Classification of the Idempotents*. The identities $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ and $\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}=1$ are direct computations. Centrality is commutativity. Primitivity follows from $\Pi_{\mathrm{id},++}\mathbb{C}_{\mathrm{spl}}\Pi_{\mathrm{id},++}=\mathbb{R}\Pi_{\mathrm{id},++}\cong\mathbb{R}$, a field, and the same for $\Pi_{\mathrm{id},--}$.
 
@@ -497,7 +497,7 @@ With respect to an idempotent $Q_{\mathrm{id}}$ and its complement $Q_{\mathrm{i
 ## Further Reading
 
 - [Split-Complex Algebra](split-complex-algebra.html), for the product, its unit and the element theory of the algebra.
-- [Square Roots of One and the Idempotents of the Split-Complex Algebra](square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html), for the four idempotents, the halving map and the projectors.
+- [Square Roots of One and the Idempotents of the Split-Complex Algebra](square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html), for the four solutions of the idempotent equation (two potency idempotents), the halving map and the projectors.
 - [Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html), for the two minimal ideals as the two null lines.
 - [Annihilators of the Split-Complex Algebra](annihilators-of-the-split-complex-algebra.html), for the annihilator of an ideal and the double annihilator.
 - [The Specificities of the Split-Complex Algebra](the-specificities-of-the-split-complex-algebra.html), for semisimplicity, the failure of simplicity and the reduced property.

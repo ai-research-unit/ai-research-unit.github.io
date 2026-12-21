@@ -113,7 +113,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 |---|---|
 | $p$ | An idempotent, $p^2 = p$ |
 | $\Pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + j),\quad \Pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - j)$ in $\mathbb{C}_{\mathrm{spl}}$, $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ in $\mathbb{B}_{\mathrm{spl}}$ | The idempotents of the split-complex numbers and the split-biquaternions |
-| $1$, written $e_t$ in the quaternion layers | The identity, the trivial idempotent |
+| $1$, written $e_t$ in the quaternion layers | The identity, a scalar solution of $p^2=p$ (excluded from the potency idempotents) |
 | $\tilde\Pi_{\mathrm{id},++} = E_{11}$, $\tilde\Pi_{\mathrm{id},--} = E_{22}$ | Orthogonal matrix-unit idempotents, $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = 1$ |
 | $x, y$ | The nilpotent off-diagonal elements of the Peirce corners |
 | $p_i A p_j$ | A Peirce corner of the algebra $A$ |

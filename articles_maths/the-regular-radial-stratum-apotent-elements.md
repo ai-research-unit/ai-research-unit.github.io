@@ -192,7 +192,7 @@ $$
 \mathbb{C}[\tilde Q]\cong\mathbb{C}[X]/(p)\cong\mathbb{C}\oplus\mathbb{C},
 $$
 
-of complex dimension $2$. Under the isomorphism $\mathbb{C}[\tilde Q]\cong\mathbb{C}\oplus\mathbb{C}$ the idempotents correspond to $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, so they are exactly $0$, $e_+$, $e_-$ and $e_t$.
+of complex dimension $2$. Under the isomorphism $\mathbb{C}[\tilde Q]\cong\mathbb{C}\oplus\mathbb{C}$ the solutions of the idempotent equation correspond to $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$; the potency idempotents are exactly $e_+$ and $e_-$, since $0$ and $e_t$ are excluded.
 
 **Spectral idempotents.** They are unique and given by the Lagrange formula
 

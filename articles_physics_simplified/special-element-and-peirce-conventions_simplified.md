@@ -1,6 +1,6 @@
-# __Special Element Conventions (simplified)__
+# __Special Element and Peirce Conventions (simplified)__
 
-----> <a href="../articles_physics/special-element-conventions.html">Full version of this article</a>
+----> <a href="../articles_physics/special-element-and-peirce-conventions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The central map is one $\mathbb{C}$-linear map — multiplication by the scalar imaginary $i$ — whose restrictions to the remarkable subspaces are read under four names, and the special glyphs ($\tilde{Ζ}$ for a root, $\tilde Q_{\mathrm{id}}$ for an idempotent, $\tilde Q_{\mathrm{nil}}$ or $\tilde q_{\mathrm{nil}}$ for a nilpotent, plus the chirality operator, spin and the two spinors) are notational: each records what the element is known to be at the point of use, not a different kind of object from a generic $\tilde Q$. Potency is a lowercase class tag written as an optional subscript on the generic element, never a separate element glyph.

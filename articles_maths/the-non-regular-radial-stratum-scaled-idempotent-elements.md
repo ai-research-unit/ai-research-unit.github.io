@@ -189,7 +189,7 @@ $$
 \mathbb{C}[\tilde Q]=\mathbb{C}[\tilde Q_{\mathrm{id}}]=\{a\tilde Q_{\mathrm{id}}+b\tilde Q_{\mathrm{id}}'\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}\oplus\mathbb{C},
 $$
 
-with $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$. Its idempotents are exactly $0$, $e_t$, $\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}'$: an element $a e_t+b\tilde Q_{\mathrm{id}}$ is idempotent when $a^2=a$ and $2ab+b^2=b$, which gives $(a,b)=(0,0)$, $(1,0)$, $(0,1)$ or $(1,-1)$.
+with $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$. Its solutions of the idempotent equation are exactly $0$, $e_t$, $\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}'$; the potency idempotents are the two nontrivial ones $\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}'$. An element $a e_t+b\tilde Q_{\mathrm{id}}$ is a solution of the idempotent equation when $a^2=a$ and $2ab+b^2=b$, which gives $(a,b)=(0,0)$, $(1,0)$, $(0,1)$ or $(1,-1)$.
 
 **Annihilators.** Let $A(\tilde Q)=\ker L_{\tilde Q}$ and $B(\tilde Q)=\ker R_{\tilde Q}$ be the left and right annihilators. Since $\tilde Q\tilde X=\alpha\,\tilde Q_{\mathrm{id}}\tilde X$, the left annihilator is
 
@@ -932,7 +932,7 @@ The anti-quaternion subspace contains no point of $\Sigma_{01}$.
 | Peirce coordinates | $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{--}=Q_t+iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{++}Q_{--}-Q_{+-}Q_{-+}$ |
 | eigenbasis | normalised Peirce basis; unique with the normalisation fixed |
 | spinors | $S_\pm=\mathbb{B}e_\pm$, Peirce carriers (minimal left ideals here); $L_{\tilde Q}=\operatorname{diag}(\alpha,0)$ on each, $R_{\tilde Q}=\alpha$ on $S_+$ and $0$ on $S_-$ |
-| centraliser | $\mathbb{C}[\tilde Q_{\mathrm{id}}]\cong\mathbb{C}\oplus\mathbb{C}$, with the four idempotents $0,e_t,\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}'$ |
+| centraliser | $\mathbb{C}[\tilde Q_{\mathrm{id}}]\cong\mathbb{C}\oplus\mathbb{C}$, with the four solutions of the idempotent equation $0,e_t,\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}'$, of which the two nontrivial ones are the potency idempotents |
 | annihilators | two distinct planes meeting in $\mathbb{C}\tilde Q_{\mathrm{id}}'$, the kernel projector; $\tilde Q$ lies in neither |
 | multiplication | $\Sigma_{01}\cdot\Sigma_{01}\subseteq\mathcal{N}$, with $\Sigma_{01}$, $0$ and $\Sigma_{00}\setminus\{0\}$ all attained |
 | relation to the cones | $\Sigma_{01}=\mathcal{N}\setminus\mathcal S$; disjoint from $\mathcal S$; gradients independent on the stratum; intersection and tangency only on $\Sigma_{00}$ |

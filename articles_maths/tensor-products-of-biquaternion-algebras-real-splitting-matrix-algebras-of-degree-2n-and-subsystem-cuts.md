@@ -38,7 +38,7 @@ that is, the real tensor product with the two central scalars identified. Its di
 
 **The consequences of being a full matrix algebra.** $M_4(\mathbb{C})$ is simple, so it has no two-sided ideal other than $0$ and the whole algebra; it is central, so its centre is $\mathbb{C}\mathrm I_4$, of complex dimension one; it is the endomorphism algebra of a four-dimensional complex space, unique up to isomorphism; and every automorphism is inner, so $\operatorname{Aut}(M_4)=\mathrm{PGL}_4(\mathbb{C})$.
 
-**The consequence that matters for the sectors.** A decomposition of an algebra into a direct sum of two-sided ideals is the same thing as a family of central idempotents summing to one. Since the centre of $M_4(\mathbb{C})$ is one-dimensional, its only idempotents are $0$ and $1$, so there is no such decomposition. **The complex tensor product admits no sector decomposition into two-sided ideals, at any level.**
+**The consequence that matters for the sectors.** A decomposition of an algebra into a direct sum of two-sided ideals is the same thing as a family of central idempotents summing to one. Since the centre of $M_4(\mathbb{C})$ is one-dimensional, its only solutions of $p^2=p$ are $0$ and $1$, so no potency idempotent gives a central decomposition. **The complex tensor product admits no sector decomposition into two-sided ideals, at any level.**
 
 **The explicit isomorphism.** In the Pauli model $e_t=\mathrm I_2$ and $\vec e_k=i\sigma_k$, so
 

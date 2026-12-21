@@ -123,7 +123,7 @@
 <a href="articles_physics_simplified/norm-and-pairing-conventions_simplified.html">Norm and Pairing Conventions (simplified)</a>
 <!-- the four algebraic norms read on the diagonal, one letter and two arities; the qualified regular and degenerate; the unitary convention, norm one layer by layer and the star-unitary distinction; the polar word and its four factors, and the two norms it is read against; the four objects called a boost and the factor of two; the four-momentum; the trace and the normalised state; the three pairings and their non-nested domains. no physical readings. -->
 
-<a href="articles_physics_simplified/special-element-conventions_simplified.html">Special Element Conventions (simplified)</a>
+<a href="articles_physics_simplified/special-element-and-peirce-conventions_simplified.html">Special Element and Peirce Conventions (simplified)</a>
 <!-- the central map and its four restrictions, the global phase, the duality rotation, the Wick rotation and the material–informational exchange; the special glyphs as notational, not as a different kind of object; the root, the idempotent and the nilpotent conventions; the standard Peirce pair and the arrow; the chirality convention, the slot label, the chirality cell of a frame and the subscript on an element; spin as the maximal weight of a carrier; the elementary spinor and the Dirac spinor with the two carriers of the biquaternion algebra. no physical readings. -->
 
 <a href="articles_physics_simplified/frame-and-metric-conventions_simplified.html">Frame and Metric Conventions (simplified)</a>

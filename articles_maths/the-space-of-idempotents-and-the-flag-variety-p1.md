@@ -90,7 +90,7 @@ It follows the biquaternion article *The Square Roots of One and the Idempotents
 
 **Proof.** For a fixed line the orthogonal complement is a single line, so the orthogonality condition removes one real dimension from the fibre.
 
-**Corollary.** The two trivial idempotents are Hermitian and lie outside the surface, since their rank is not one.
+**Corollary.** The two scalar solutions $0$ and $I$ of $p^2=p$ are Hermitian and lie outside the surface, since their rank is not one.
 
 **Proof.** The zero matrix and the identity have ranks zero and two, and they are Hermitian.
 

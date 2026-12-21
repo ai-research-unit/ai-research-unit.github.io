@@ -145,7 +145,7 @@ $$
 \mathbb{C}[\tilde Q]=\{a e_t+b\tilde Q\ :\ a,b\in\mathbb{C}\}.
 $$
 
-Indeed, an element $X=x_0e_t+\vec x$ commutes with $\tilde Q=\vec Q_{\mathrm{nil}}$ exactly when $\vec x\times\vec Q_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec Q_{\mathrm{nil}}$. Its only idempotents are $0$ and $e_t$: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and $\tilde Q$ admits no Peirce decomposition attached to it.
+Indeed, an element $X=x_0e_t+\vec x$ commutes with $\tilde Q=\vec Q_{\mathrm{nil}}$ exactly when $\vec x\times\vec Q_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec Q_{\mathrm{nil}}$. Its only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and $\tilde Q$ admits no Peirce decomposition attached to it.
 
 **Peirce form.** Let $e$ be an idempotent with $\tilde Q=e\tilde Q(e_t-e)$; such an idempotent exists because $\tilde Q$ generates a minimal left ideal. Then $e\tilde Q=\tilde Q$ and $\tilde Qe=0$; with $f=e_t-e$, the Peirce form is purely off-diagonal:
 
@@ -157,13 +157,13 @@ So $\tilde Q$ lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair. No
 
 **Spectrum and minimal polynomial.** The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$: the element is defective, a single Jordan block of size two with eigenvalue $0$.
 
-**The spectral decomposition.** There is none: the minimal polynomial $X^2$ is not squarefree, the only idempotents in the centraliser are $0$ and $e_t$, and the eigenspace of $L_{\tilde Q}$ for $0$ is the annihilator $A(\tilde Q)$, a complex plane, which cannot contain a basis. The powers vanish, $\tilde Q^n=0$ for $n\geq2$.
+**The spectral decomposition.** There is none: the minimal polynomial $X^2$ is not squarefree, the only solutions of the idempotent equation in the centraliser are $0$ and $e_t$, and the eigenspace of $L_{\tilde Q}$ for $0$ is the annihilator $A(\tilde Q)$, a complex plane, which cannot contain a basis. The powers vanish, $\tilde Q^n=0$ for $n\geq2$.
 
 ## Peirce Data
 
 **Off the origin the Peirce form is purely off-diagonal and no Peirce decomposition relative to $\tilde Q$ exists. At the origin every idempotent commutes with $\tilde Q$ and the Peirce matrix is zero.**
 
-Let $\tilde Q=\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$ and $\vec Q_{\mathrm{nil}}\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, whose only idempotents are $0$ and $e_t$. Hence no non-trivial idempotent commutes with $\tilde Q$, and there is no Peirce decomposition relative to $\tilde Q$.
+Let $\tilde Q=\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$ and $\vec Q_{\mathrm{nil}}\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, whose only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent. Hence no non-trivial idempotent commutes with $\tilde Q$, and there is no Peirce decomposition relative to $\tilde Q$.
 
 A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is
 
@@ -633,7 +633,7 @@ On $\Sigma_{00}$ one has $r_t=r_x=r_y=r_z=0$: both matrices are zero.
 | geometry | complex cone of complex dimension $2$ and real dimension $4$; smooth off $0$, singular only at $0$ |
 | elements | non-zero nilpotents of index two, plus the origin |
 | annihilators | two distinct planes of dimension $2$ meeting in $\mathbb{C}\tilde Q$, exchanged by the conjugation |
-| centraliser | $\mathbb{C}[\tilde Q]$, with idempotents $0$ and $e_t$ |
+| centraliser | $\mathbb{C}[\tilde Q]$, with solutions of the idempotent equation $0$ and $e_t$ and no potency idempotent |
 | Peirce form | purely off-diagonal; no Peirce decomposition relative to $\tilde Q$ off the origin |
 | spectrum | $\{0\}$, minimal polynomial $X^2$ |
 | subspaces | $\mathbb{B}_{V}$: the whole stratum, $\vec Q\cdot\vec Q=0$; $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$, $\mathbb{B}_{C}$, $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$: only the origin |

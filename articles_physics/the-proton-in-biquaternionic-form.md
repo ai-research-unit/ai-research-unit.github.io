@@ -33,7 +33,7 @@ $$
 \tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}\in\mathbb{B},
 $$
 
-whose two parts are the two eigenvalues of one basis operator, $\tilde{Ξ}_{L}$ the value L and $\tilde{Ξ}_{R}$ the value R (*Special Element Conventions*, §*The Value Convention*). The basis operator is a choice and the values are not: another scalar-free $u$ with $u^2=-e_t$ gives another basis operator with the same two values; every element of the algebra is such a field, and only the zero element has both parts zero. This article declares the axis $\vec u=\vec e_z$, the unit at which the chirality basis operator is the fifth basis operator of the material frame $\mathbb{B}_{\Phi}$. The free propagation is the biquaternion Dirac equation
+whose two parts are the two eigenvalues of one basis operator, $\tilde{Ξ}_{L}$ the value L and $\tilde{Ξ}_{R}$ the value R (*Special Element and Peirce Conventions*, §*The Value Convention*). The basis operator is a choice and the values are not: another scalar-free $u$ with $u^2=-e_t$ gives another basis operator with the same two values; every element of the algebra is such a field, and only the zero element has both parts zero. This article declares the axis $\vec u=\vec e_z$, the unit at which the chirality basis operator is the fifth basis operator of the material frame $\mathbb{B}_{\Phi}$. The free propagation is the biquaternion Dirac equation
 
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\,\tilde{Ξ}_{L},
@@ -47,7 +47,7 @@ In this section we record what is structural about placing it there and what is 
 
 The article writes the Dirac equation once, as the pair of two first-order equations, and reads it in two ways: on a pair of elements and on one element. The gradients and the mass coefficient are the same in the two readings; they differ in where the two values are carried.
 
-**The one-sided equation** is the pair displayed above, and it is the corpus's definition. Every derivative acts by left multiplication, and the mass is the pairing of the two values rather than a term inside either. The two values are read from the chirality basis operator and from nothing else; the label is not an element of the algebra, because the element that suggests itself, $i\vec e_z$, has square $+e_t$ and the split it gives is the index of the decomposition and not the chirality (*Special Element Conventions*, §*The Value Convention*, the paragraph *What the word does not name*).
+**The one-sided equation** is the pair displayed above, and it is the corpus's definition. Every derivative acts by left multiplication, and the mass is the pairing of the two values rather than a term inside either. The two values are read from the chirality basis operator and from nothing else; the label is not an element of the algebra, because the element that suggests itself, $i\vec e_z$, has square $+e_t$ and the split it gives is the index of the decomposition and not the chirality (*Special Element and Peirce Conventions*, §*The Value Convention*, the paragraph *What the word does not name*).
 
 **The reading on one element** writes the same pair on the same element. The gradient $(\tilde\nabla_\Phi)^{\natural}$ carries the L value to the R value and $\tilde\nabla_\Phi$ carries the R value to the L value,
 

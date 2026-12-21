@@ -195,7 +195,7 @@ The result is the sharp contrast with the dual numbers, where $\varepsilon^{2}=0
 
 ## Further Reading
 
-- [Square Roots of One and the Idempotents of the Split-Complex Algebra](square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html), for the companion central value $+1$ and the four idempotents.
+- [Square Roots of One and the Idempotents of the Split-Complex Algebra](square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html), for the companion central value $+1$, its four roots and the two potency idempotents (four solutions of $p^2=p$ including the excluded scalars).
 - [Square Roots of a General Element in the Split-Complex Algebra](square-roots-of-a-general-element-in-the-split-complex-algebra.html), for the roots of $Ζ^{2}=Q$.
 - [Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html), for the null cone, which contains the nilpotent cone as its apex.
 - [Norm and Invertibility in the Split-Complex Algebra](norm-and-invertibility-in-the-split-complex-algebra.html), for the plain algebraic norm, whose vanishing set is also the origin.

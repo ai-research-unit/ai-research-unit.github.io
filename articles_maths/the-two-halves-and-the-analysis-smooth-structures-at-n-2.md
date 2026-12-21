@@ -84,9 +84,9 @@ It follows the biquaternion article *The Centre Subspace and the Vector Subspace
 
 ## Smooth Submanifolds
 
-**Proposition.** The set of rank-one idempotents is a smooth submanifold of the matrix algebra of real dimension four, and the set of all idempotents is the union of that manifold with two isolated points.
+**Proposition.** The set of rank-one idempotents is a smooth submanifold of the matrix algebra of real dimension four, and the set of all solutions of $p^2=p$ is the union of that manifold with the two scalar solutions $0$ and $I$.
 
-**Proof.** The rank-one idempotents form the complement of the incidence divisor in the surface $\mathbb{P}^{1}\times\mathbb{P}^{1}$, which is smooth of complex dimension two, hence real dimension four; the two trivial idempotents are isolated.
+**Proof.** The rank-one idempotents form the complement of the incidence divisor in the surface $\mathbb{P}^{1}\times\mathbb{P}^{1}$, which is smooth of complex dimension two, hence real dimension four; the two scalar solutions $0$ and $I$ of $p^2=p$ are isolated.
 
 **Corollary.** The Hermitian idempotents form a smooth submanifold diffeomorphic to the two-sphere, of real dimension two.
 

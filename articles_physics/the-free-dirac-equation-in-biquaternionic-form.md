@@ -74,7 +74,7 @@ the Klein–Gordon operator in this normalization. The same holds for $\tilde\Xi
 
 ### The Subscript and the Two Parts
 
-The subscript that names the part, and the two letters $L$ and $R$, are fixed in *Special Element Conventions*, §*The Value Convention*; the side that reads it is *Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*. The field of this article is one element that carries both parts, and nothing is introduced to hold them.
+The subscript that names the part, and the two letters $L$ and $R$, are fixed in *Special Element and Peirce Conventions*, §*The Value Convention*; the side that reads it is *Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*. The field of this article is one element that carries both parts, and nothing is introduced to hold them.
 
 A single element of $\mathbb{B}$ carries four complex numbers, which is the count the four-component column of the matrix formulation carries. The difference is not the count but the object: there the four numbers are entries of a column that a matrix multiplies, and here they are the coefficients of one element that the algebra multiplies. No index, no column and no basis enters the statement.
 

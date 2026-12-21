@@ -148,7 +148,7 @@ $$
 q=te_+ +te_-
 $$
 
-has equal coefficients and is a refinement, not a spectral decomposition, which requires distinct eigenvalues. The algebra has exactly four idempotents, $0,1,e_+,e_-$ (solve $(t+bj)^2=t+bj$); hence $\{e_+,e_-\}$ is the only non-trivial complementary pair, and the refinement is unique.
+has equal coefficients and is a refinement, not a spectral decomposition, which requires distinct eigenvalues. The algebra has exactly four solutions of the idempotent equation, $0,1,e_+,e_-$ (solve $(t+bj)^2=t+bj$); the potency idempotents are the two nontrivial ones, hence $\{e_+,e_-\}$ is the only non-trivial complementary pair, and the refinement is unique.
 
 ## Semisimplicity and the Absence of a Defective Stratum
 

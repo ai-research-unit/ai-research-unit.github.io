@@ -23,7 +23,7 @@ $$
 \tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}\in\mathbb{B},
 $$
 
-whose two parts carry the two values of the chirality, $\tilde{Ξ}_{L}$ the value L and $\tilde{Ξ}_{R}$ the value R, at the declared axis $\vec u$ (*Special Element Conventions*, §*The Value Convention*); every element of the algebra is such a field, and only the zero element has both parts zero. This article takes the axis $\vec u=\vec e_z$, the unit that the two-sided equation below multiplies the field by on the right. The free propagation of the field is the biquaternion Dirac equation. Two objects carry that name, and the companion article keeps them apart; the neutron uses the first. The **one-sided equation** is the chiral pair
+whose two parts carry the two values of the chirality, $\tilde{Ξ}_{L}$ the value L and $\tilde{Ξ}_{R}$ the value R, at the declared axis $\vec u$ (*Special Element and Peirce Conventions*, §*The Value Convention*); every element of the algebra is such a field, and only the zero element has both parts zero. This article takes the axis $\vec u=\vec e_z$, the unit that the two-sided equation below multiplies the field by on the right. The free propagation of the field is the biquaternion Dirac equation. Two objects carry that name, and the companion article keeps them apart; the neutron uses the first. The **one-sided equation** is the chiral pair
 
 $$
 \begin{aligned}

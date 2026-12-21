@@ -82,7 +82,7 @@ $$
 
 ### The Number of Families
 
-An algebra that is a product of two fields has **two** families of zero divisors, one for each factor: a zero divisor is an element with one component zero, and it is killed by the projection onto the other factor. The dual algebra has **one** family, not two. In $\mathbb{C}_{\mathrm{dln},R}$ the only idempotents are $0$ and $1$ (by *Dual-Numbers Ideals and the Maximal Ideal*), so there is no nontrivial idempotent to produce a second family. Every zero divisor of $\mathbb{C}_{\mathrm{dln},R}$ is of the same kind: a nonzero nilpotent lying in the maximal ideal.
+An algebra that is a product of two fields has **two** families of zero divisors, one for each factor: a zero divisor is an element with one component zero, and it is killed by the projection onto the other factor. The dual algebra has **one** family, not two. In $\mathbb{C}_{\mathrm{dln},R}$ the only solutions of $Q^2=Q$ are the scalars $0$ and $1$ (by *Dual-Numbers Ideals and the Maximal Ideal*), so there is no potency idempotent to produce a second family. Every zero divisor of $\mathbb{C}_{\mathrm{dln},R}$ is of the same kind: a nonzero nilpotent lying in the maximal ideal.
 
 ### Why the Second Family Is Not Available
 

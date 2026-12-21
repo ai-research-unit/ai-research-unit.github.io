@@ -56,7 +56,7 @@ $$
 
 **Proof.** The symmetric half has dimension three and the three spaces have dimension one each, so no space can be further split; and the antisymmetric line is not contained in the symmetric half.
 
-**Corollary.** At the two trivial idempotents $0$ and $I$ the splitting degenerates to the whole space in one piece.
+**Corollary.** At the two scalar solutions $0$ and $I$ of $p^2=p$ the splitting degenerates to the whole space in one piece.
 
 **Proof.** $L_{0}$ is zero and $L_{I}$ is the identity on the symmetric half, so the only nonzero eigenspace is $V_{0}$ in the first case and $V_{2}$ in the second.
 

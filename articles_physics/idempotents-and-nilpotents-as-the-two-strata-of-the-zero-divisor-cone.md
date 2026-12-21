@@ -231,9 +231,9 @@ The qualifiers **non-trivial** and **non-zero** are not decoration.
 
 The origin $0$ is an idempotent and a nilpotent, and it lies in the null cone, but it is not a zero divisor. It is the one element that the statement "the nilpotents are zero divisors" must exclude.
 
-The unit $e_t$ is an idempotent, but it has $N=1$, so it is invertible and outside the cone. The other trivial idempotent is $0$, already counted.
+The unit $e_t$ satisfies $p^2=p$ but is excluded from the potency idempotent class; it has $N=1$, so it is invertible and outside the cone. The other excluded scalar solution is $0$, already counted.
 
-The two trivial idempotents therefore sit on opposite sides: $e_t$ is a unit, $0$ is the apex of the cone. Neither is a non-trivial idempotent, and only $0$ is a nilpotent, the trivial one. The classification of the zero divisors begins after both are removed.
+The two excluded scalar solutions therefore sit on opposite sides: $e_t$ is a unit, $0$ is the apex of the cone. Neither is a potency idempotent, and only $0$ is nilpotent. The classification of the zero divisors begins after both are removed.
 
 ## Comparison across the Normed Algebras
 

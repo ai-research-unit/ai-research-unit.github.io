@@ -88,7 +88,7 @@ This is the precise ceiling of the present construction, and it is what makes th
 
 ### The chiral-fermion issue
 
-The read-list article *Chiral Fermions in the Biquaternion Framework* establishes the following, and this article inherits it without change. The gradient, the d'Alembertian and the two first-order equations are those of *Operator and Calculus Conventions*, and the two values $L$ and $R$ are those of *Special Element Conventions*; none of the three is derived here.
+The read-list article *Chiral Fermions in the Biquaternion Framework* establishes the following, and this article inherits it without change. The gradient, the d'Alembertian and the two first-order equations are those of *Operator and Calculus Conventions*, and the two values $L$ and $R$ are those of *Special Element and Peirce Conventions*; none of the three is derived here.
 
 The field and its two values. The field is an element $\tilde{Ξ}$ of $\mathbb{B}$. It splits into two parts,
 
@@ -96,7 +96,7 @@ $$
 \tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R},
 $$
 
-the $L$ part of value $-1$ and the $R$ part of value $+1$ under the frame's chirality basis operator (*Special Element Conventions*, §*The Value Convention*), and only the zero element has both parts zero. The value is a subscript of the element: a general element, a product, an invertible element and a field all carry it. Left multiplication keeps the value, and a product takes the value of its right factor. A Lorentz action multiplies on the left, so it preserves both values.
+the $L$ part of value $-1$ and the $R$ part of value $+1$ under the frame's chirality basis operator (*Special Element and Peirce Conventions*, §*The Value Convention*), and only the zero element has both parts zero. The value is a subscript of the element: a general element, a product, an invertible element and a field all carry it. Left multiplication keeps the value, and a product takes the value of its right factor. A Lorentz action multiplies on the left, so it preserves both values.
 
 The two Dirac equations. The dynamics is the chiral pair
 
@@ -203,7 +203,7 @@ The question for this article is how much of that is a *QCD* obstacle. The answe
 
 What does bear on QCD is the missing representation of the strong group of the quark. The chiral-fermion article constructs its chiral covariant derivative for an *abelian* phase, with a charge element $Ϙ$ of values $q_L$ and $q_R$. The non-abelian article constructs a connection with values in $\mathrm{SU}(2)$ but explicitly leaves the matter representation open: its open question 3 states that for a non-abelian connection the left and right actions differ and the representation carried by the matter field must be specified, and that the non-abelian charge operator is not constructed. QCD needs the quark in the fundamental of the strong group, with the covariant derivative acting on the index. By the ceiling of §"The Strong Group", a triplet is not a $\mathbb{B}$-module, so this representation must live on an enlarged carrier. The matter representation and the strong group therefore share a single settling object: a construction, on whatever carrier is justified, of a field transforming in the fundamental of the strong group with the connection acting on the internal index.
 
-The global chiral sector of QCD is a further, distinct obstacle. Beyond the symmetry representation, the quarks carry an approximate global chiral symmetry $SU(N_f)_L\times SU(N_f)_R$ (for the light flavours), which is spontaneously broken and whose consequences — light Goldstone pions, the $\digamma_{\mathrm{mes,s}}$ mass, the axial anomaly, the $\theta$-vacuum — are central to QCD. The framework supplies the two values, so a chiral global action is available on the field: every element of $\mathbb{B}$ splits into $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$. It also records the price: the value is a subscript of the element and not a central charge of $\mathbb{B}$, so its central form exists only in the complexification (*Special Element Conventions*, §*The Value Convention*).
+The global chiral sector of QCD is a further, distinct obstacle. Beyond the symmetry representation, the quarks carry an approximate global chiral symmetry $SU(N_f)_L\times SU(N_f)_R$ (for the light flavours), which is spontaneously broken and whose consequences — light Goldstone pions, the $\digamma_{\mathrm{mes,s}}$ mass, the axial anomaly, the $\theta$-vacuum — are central to QCD. The framework supplies the two values, so a chiral global action is available on the field: every element of $\mathbb{B}$ splits into $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$. It also records the price: the value is a subscript of the element and not a central charge of $\mathbb{B}$, so its central form exists only in the complexification (*Special Element and Peirce Conventions*, §*The Value Convention*).
 
 The anomaly is now partly supplied, and the position has to be stated carefully because it has moved. The chiral-fermion article attempted no biquaternion formulation of it; the companion *Anomalies and Anomaly Cancellation: Four Conditions Become None* does. It writes the Adler–Bell–Jackiw divergence in the framework's own objects,
 
@@ -291,7 +291,7 @@ The two upstream items are a derivation (or a justified fixing) of the internal 
 | $\mathbb{B}_{H}$ | The real-quaternion subspace |
 | $\tilde\nabla_\Phi$, $\Box_\Phi$ | The biquaternionic gradient and the d'Alembertian in the material reading (*Operator and Calculus Conventions*) |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The pair as two first-order lines (*Operator and Calculus Conventions*); each line composed with its partner is $\Box_\Phi$ |
-| $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The field and its two values, $L$ of value $-1$ and $R$ of value $+1$ (*Special Element Conventions*) |
+| $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The field and its two values, $L$ of value $-1$ and $R$ of value $+1$ (*Special Element and Peirce Conventions*) |
 | $B(\tilde{Ξ})$ | The mass bilinear of the read list; odd under the exchange of the two values |
 | $j_{5\imath}$, $Ϙ$, $q_L$, $q_R$ | The axial current and the charge values on the two parts (read list) |
 | $\tilde{Ξ}^{\flat}$ | The algebra's real structure (*Algebra and Element Conventions*); the single-field equation built on it is not the mass |

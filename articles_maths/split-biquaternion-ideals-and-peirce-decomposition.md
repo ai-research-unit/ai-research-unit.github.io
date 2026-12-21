@@ -43,7 +43,7 @@ The algebra is thus semisimple but not simple, and its two simple components are
 
 ## The Idempotents Revisited
 
-The four idempotents of $\mathbb{B}_{\mathrm{spl}}$ are $0$, $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$ and $1$, and all of them are central; this is proved in *Split-Biquaternion Idempotents and Projections*. Here only the following facts are used: $\{\tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}\}$ is a **complete** family of **orthogonal**, **primitive**, **central** idempotents, with
+The four solutions of the idempotent equation of $\mathbb{B}_{\mathrm{spl}}$ are $0$, $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$ and $1$ (the potency idempotents are the two nontrivial ones), and all of them are central; this is proved in *Split-Biquaternion Idempotents and Projections*. Here only the following facts are used: $\{\tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}\}$ is a **complete** family of **orthogonal**, **primitive**, **central** idempotents, with
 
 $$
 \tilde\Pi_{\mathrm{id},++}^2 = \tilde\Pi_{\mathrm{id},++}, \qquad \tilde\Pi_{\mathrm{id},--}^2 = \tilde\Pi_{\mathrm{id},--}, \qquad \tilde\Pi_{\mathrm{id},++} \tilde\Pi_{\mathrm{id},--} = \tilde\Pi_{\mathrm{id},--} \tilde\Pi_{\mathrm{id},++} = 0, \qquad \tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = 1.

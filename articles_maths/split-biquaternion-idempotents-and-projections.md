@@ -5,11 +5,11 @@
 
 The algebra article defined the split biquaternion algebra $\mathbb{B}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{spl}} \otimes_{\mathbb{R}} \mathbb{H}$, its four conjugations and its four distinguished real subspaces. This article treats the **idempotents** of $\mathbb{B}_{\mathrm{spl}}$ — the elements satisfying $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$ — together with the direct sum decompositions they carry.
 
-The treatment is purely mathematical. Every claim is either proved or stated as a definition. No physics is invoked. The split biquaternion algebra $\mathbb{B}_{\mathrm{spl}}$ is assumed from the basic algebra article, together with its four conjugations, its four fixed-point subspaces $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$, $\mathbb{H}_{\mathbb{B}_{\mathrm{spl}}}$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ and its idempotent decomposition. The split complex algebra $\mathbb{C}_{\mathrm{spl}}$ is assumed from the article on split complex algebra, together with its idempotents $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + j)$ and $\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - j)$ and the isomorphism $\mathbb{C}_{\mathrm{spl}} \cong \mathbb{R} \oplus \mathbb{R}$. The quaternion algebra $\mathbb{H}$ is assumed to be a division algebra.
+The treatment is purely mathematical. Every claim is either proved or stated as a definition. No physics is invoked. Throughout, **idempotent** is read in the potency sense of *Special Element and Peirce Conventions*, §*Element Potencies*: the solutions $0$ and $1$ of $p^2=p$ are respectively nilpotent and unipotent and are excluded, leaving the two nontrivial idempotents. The split biquaternion algebra $\mathbb{B}_{\mathrm{spl}}$ is assumed from the basic algebra article, together with its four conjugations, its four fixed-point subspaces $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$, $\mathbb{H}_{\mathbb{B}_{\mathrm{spl}}}$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ and its idempotent decomposition. The split complex algebra $\mathbb{C}_{\mathrm{spl}}$ is assumed from the article on split complex algebra, together with its idempotents $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + j)$ and $\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - j)$ and the isomorphism $\mathbb{C}_{\mathrm{spl}} \cong \mathbb{R} \oplus \mathbb{R}$. The quaternion algebra $\mathbb{H}$ is assumed to be a division algebra.
 
 Throughout, a split biquaternion is written $\tilde{Q} = \sum_{\mu\in\{t,x,y,z\}} Q_\mu e_\mu$ with $Q_\mu = q_\mu + j q'_\mu$ and $q_\mu, q'_\mu \in \mathbb{R}$. The quaternion conjugate is $\tilde{Q}^{\natural} = Q_t e_t - \vec Q$, the split complex conjugate is $\bar{\tilde{Q}} = \bar{Q_t} e_t + \bar{\vec Q}$ with $Q_{\bar{\mu}} = q_\mu - j q'_\mu$, the Hermitian conjugate is $\tilde{Q}^{*} = \overline{\tilde{Q}^{\natural}}$, and the anti-Hermitian conjugate is $\tilde{Q}^\flat = -\tilde{Q}^{*}$. The split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q} \tilde{Q}^{\natural}$ is the form of *Split-Biquaternion Norm and Invertibility*, which this article names and does not use.
 
-The result that shapes the whole article is that $\mathbb{B}_{\mathrm{spl}}$ has **exactly four idempotents**, and that all of them are central. This is a strict contrast with the biquaternion algebra $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$, whose idempotents form a four-dimensional family in bijection with the roots of $-1$. The reason is structural: $\mathbb{B}_{\mathrm{spl}} \cong \mathbb{H} \oplus \mathbb{H}$ is a product of two division algebras, and a product of division algebras admits only the idempotents that are constant on each factor. This article records that rigidity and its consequences; the parallel study of the *ideals* of the algebra, and of the resulting Peirce decomposition and $\mathbb{H} \oplus \mathbb{H}$ splitting, is the subject of *Split-Biquaternion Ideals and Peirce Decomposition*.
+The result that shapes the whole article is that the equation $p^2=p$ has **exactly four solutions** in $\mathbb{B}_{\mathrm{spl}}$, all central, of which two are potency idempotents and two are the excluded scalars $0$ and $1$. This is a strict contrast with the biquaternion algebra $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$, whose potency idempotents form a four-dimensional family in bijection with the roots of $-1$. The reason is structural: $\mathbb{B}_{\mathrm{spl}} \cong \mathbb{H} \oplus \mathbb{H}$ is a product of two division algebras, and a product of division algebras admits only the solutions of $p^2=p$ that are constant on each factor. This article records that rigidity and its consequences; the parallel study of the *ideals* of the algebra, and of the resulting Peirce decomposition and $\mathbb{H} \oplus \mathbb{H}$ splitting, is the subject of *Split-Biquaternion Ideals and Peirce Decomposition*.
 
 ## Idempotents in an Algebra
 
@@ -25,7 +25,7 @@ $$
 e \text{ primitive} \iff Ae \text{ is a minimal left ideal} \iff eAe \text{ is a division ring}.
 $$
 
-The algebra $\mathbb{B}_{\mathrm{spl}} \cong \mathbb{H} \oplus \mathbb{H}$ is a product of two division algebras and is therefore semisimple, so the criterion applies to it. The idempotents of a product of division algebras are easy to describe: if $e = (\vec e_x, \vec e_y) \in D_1 \oplus D_2$ with $D_1, D_2$ division rings, then $e^2 = e$ forces $\vec e_x^2 = \vec e_x$ and $\vec e_y^2 = \vec e_y$, and a division ring has only the idempotents $0$ and $1$. Hence a product of two division algebras has exactly four idempotents, all central. This is the phenomenon that the rest of the article realises in $\mathbb{B}_{\mathrm{spl}}$.
+The algebra $\mathbb{B}_{\mathrm{spl}} \cong \mathbb{H} \oplus \mathbb{H}$ is a product of two division algebras and is therefore semisimple, so the criterion applies to it. The solutions of $p^2=p$ in a product of division algebras are easy to describe: if $e = (\vec e_x, \vec e_y) \in D_1 \oplus D_2$ with $D_1, D_2$ division rings, then $e^2 = e$ forces $\vec e_x^2 = \vec e_x$ and $\vec e_y^2 = \vec e_y$, and a division ring has only the scalar solutions $0$ and $1$. Hence a product of two division algebras has exactly four solutions of $p^2=p$, all central, of which two are potency idempotents. This is the phenomenon that the rest of the article realises in $\mathbb{B}_{\mathrm{spl}}$.
 
 ## The Idempotents of the Split Complex Centre
 
@@ -65,7 +65,7 @@ so the Hermitian and anti-Hermitian conjugations swap the two idempotents (up to
 
 ## The Classification of the Idempotents
 
-**Theorem.** The idempotents of $\mathbb{B}_{\mathrm{spl}}$ are exactly $0$, $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$ and $1$. There are no others.
+**Theorem.** The solutions of $p^2=p$ in $\mathbb{B}_{\mathrm{spl}}$ are exactly $0$, $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$ and $1$; the potency idempotents are the two middle ones. There are no others.
 
 **Proof.** Write an idempotent in the idempotent basis as $\tilde Q_{\mathrm{id}} = \tilde\pi_{\mathrm{id},++} \tilde\Pi_{\mathrm{id},++} + \tilde\pi_{\mathrm{id},--} \tilde\Pi_{\mathrm{id},--}$ with $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} = \tilde Q_{\mathrm{id}} \tilde\Pi_{\mathrm{id},++} \in \mathbb{H},\quad \tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} = \tilde Q_{\mathrm{id}} \tilde\Pi_{\mathrm{id},--} \in \mathbb{H}$. Since $\tilde\Pi_{\mathrm{id},++}^2 = \tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}^2 = \tilde\Pi_{\mathrm{id},--}$ and $\tilde\Pi_{\mathrm{id},++} \tilde\Pi_{\mathrm{id},--} = 0$, the square is
 
@@ -73,9 +73,9 @@ $$
 \tilde Q_{\mathrm{id}}^2 = \tilde\pi_{\mathrm{id},++}^2 \tilde\Pi_{\mathrm{id},++} + \tilde\pi_{\mathrm{id},--}^2 \tilde\Pi_{\mathrm{id},--}.
 $$
 
-Hence $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$ is equivalent to the pair of equations $\tilde\pi_{\mathrm{id},++}^2 = \tilde\pi_{\mathrm{id},++}$ and $\tilde\pi_{\mathrm{id},--}^2 = \tilde\pi_{\mathrm{id},--}$ in the quaternion algebra $\mathbb{H}$. Each $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$ is therefore an idempotent of $\mathbb{H}$.
+Hence $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$ is equivalent to the pair of equations $\tilde\pi_{\mathrm{id},++}^2 = \tilde\pi_{\mathrm{id},++}$ and $\tilde\pi_{\mathrm{id},--}^2 = \tilde\pi_{\mathrm{id},--}$ in the quaternion algebra $\mathbb{H}$. Each $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$ is therefore a solution of the idempotent equation in $\mathbb{H}$.
 
-The quaternion algebra is a division algebra, so its only idempotents are $0$ and $1$: if $\tilde q_{\mathrm{id}} = a + \vec v$ with $a \in \mathbb{R}$ and $\vec v$ pure, then $\tilde q_{\mathrm{id}}^2 = \tilde q_{\mathrm{id}}$ gives $2a\vec v = \vec v$ and $a^2 - |\vec v|^2 = a$; if $\vec v = 0$ then $a^2 = a$, so $a \in \{0, 1\}$; if $\vec v \neq 0$ then $a = 1/2$ and then $|\vec v|^2 = -1/4$, which is impossible. Hence $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} \in \{0, 1\}$, and the four combinations give
+The quaternion algebra is a division algebra, so the only solutions of $x^2=x$ are the scalars $0$ and $1$: if $\tilde q_{\mathrm{id}} = a + \vec v$ with $a \in \mathbb{R}$ and $\vec v$ pure, then $\tilde q_{\mathrm{id}}^2 = \tilde q_{\mathrm{id}}$ gives $2a\vec v = \vec v$ and $a^2 - |\vec v|^2 = a$; if $\vec v = 0$ then $a^2 = a$, so $a \in \{0, 1\}$; if $\vec v \neq 0$ then $a = 1/2$ and then $|\vec v|^2 = -1/4$, which is impossible. Hence $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} \in \{0, 1\}$, and the four combinations give
 
 $$
 \boxed{\;
@@ -83,13 +83,13 @@ $$
 \;}.
 $$
 
-These four are idempotent, and there are no others.
+These four satisfy the equation, and there are no others; the potency idempotents are the two middle ones.
 
-**Corollary.** Every idempotent of $\mathbb{B}_{\mathrm{spl}}$ is central, and every idempotent lies in the split complex subspace $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$. The set of idempotents is $\{0, \tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}, 1\}$, a discrete set of four points.
+**Corollary.** Every solution of $p^2=p$ in $\mathbb{B}_{\mathrm{spl}}$ is central and lies in the split complex subspace $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$. The solution set is $\{0, \tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}, 1\}$, a discrete set of four points, of which the two middle ones are the potency idempotents.
 
-**Proof.** The four idempotents are real combinations of $1$ and $j$, hence lie in the centre $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$.
+**Proof.** The four solutions of $p^2=p$ are real combinations of $1$ and $j$, hence lie in the centre $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$.
 
-A nonzero idempotent is primitive exactly when it cannot be written as a sum of two nonzero orthogonal idempotents. From the four idempotents, the only orthogonal pairs are $\{\tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}\}$ and $\{0, \tilde\Pi_{\mathrm{id},++}\},\quad \{0, \tilde\Pi_{\mathrm{id},--}\}$. Hence $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are **primitive**, while $0$ is excluded (it is not nonzero) and $1 = \tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}$ is **not** primitive. Thus $\{\tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}\}$ is a complete family of primitive orthogonal idempotents, and it is the only one.
+A nonzero potency idempotent is primitive exactly when it cannot be written as a sum of two nonzero orthogonal potency idempotents. The two potency idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are orthogonal, and neither decomposes into two nonzero orthogonal potency idempotents; hence both are **primitive**. The scalars $0$ and $1$ are excluded from the potency class. Thus $\{\tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}\}$ is a complete family of primitive orthogonal idempotents, and it is the only one.
 
 ## The Absence of a Bijection With the Roots of Minus One
 
@@ -169,13 +169,13 @@ The counterpart statement in the biquaternion algebra is different in kind. Ther
 
 ## The Dimension of the Set of Idempotents
 
-The set of idempotents of $\mathbb{B}_{\mathrm{spl}}$ is the four-point set $\{0, \tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}, 1\}$, of real dimension $0$. It is a discrete subset of the centre $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$, whose real dimension is $2$; the four points are its extremal points, and they are exactly the idempotents that the two-dimensional algebra $\mathbb{C}_{\mathrm{spl}} \cong \mathbb{R} \oplus \mathbb{R}$ possesses.
+The solution set of $p^2=p$ in $\mathbb{B}_{\mathrm{spl}}$ is the four-point set $\{0, \tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}, 1\}$, of real dimension $0$, of which two points are potency idempotents. It is a discrete subset of the centre $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$, whose real dimension is $2$; the four points are its extremal points, and they are exactly the solutions of $p^2=p$ in the two-dimensional algebra $\mathbb{C}_{\mathrm{spl}} \cong \mathbb{R} \oplus \mathbb{R}$.
 
-This is the sharpest form of the rigidity noted in the introduction. In $\mathbb{B}$ the non-trivial idempotents form a real four-dimensional manifold whose two-dimensional real locus is the sphere of Hermitian idempotents, inherited from the real roots of $-1$; in $\mathbb{B}_{\mathrm{spl}}$ the corresponding set has collapsed to two isolated points. The collapse is a consequence of the classification theorem: because the algebra is a product of two division algebras, its idempotent set is finite.
+This is the sharpest form of the rigidity noted in the introduction. In $\mathbb{B}$ the non-trivial idempotents form a real four-dimensional manifold whose two-dimensional real locus is the sphere of Hermitian idempotents, inherited from the real roots of $-1$; in $\mathbb{B}_{\mathrm{spl}}$ the corresponding set has collapsed to two isolated points. The collapse is a consequence of the classification theorem: because the algebra is a product of two division algebras, its solution set of $p^2=p$ is finite, and its potency idempotents are the two middle points.
 
 ## Summary
 
-An idempotent of $\mathbb{B}_{\mathrm{spl}}$ is an element $\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$. The algebra has the two nontrivial idempotents
+A solution of the idempotent equation in $\mathbb{B}_{\mathrm{spl}}$ is an element $\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$; the potency idempotents are the two middle solutions. The algebra has the two nontrivial idempotents
 
 $$
 \tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + j), \qquad \tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - j), \qquad \tilde\Pi_{\mathrm{id},++} \tilde\Pi_{\mathrm{id},--} = 0, \qquad \tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = 1,
@@ -183,18 +183,18 @@ $$
 
 which are central, lie in the split complex centre $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$, and give the idempotent decomposition $\mathbb{B}_{\mathrm{spl}} = \mathbb{H} \tilde\Pi_{\mathrm{id},++} \oplus \mathbb{H} \tilde\Pi_{\mathrm{id},--}$ into two minimal left ideals, each isomorphic to the quaternion division algebra $\mathbb{H}$.
 
-There are exactly four idempotents, namely $0, \tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}, 1$, and all of them are central; equivalently, $\mathbb{B}_{\mathrm{spl}} \cong \mathbb{H} \oplus \mathbb{H}$ is a product of two division algebras, and a product of two division algebras has a four-point idempotent set. The nontrivial idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are primitive and orthogonal, and together with $0$ and $1$ they exhaust the primitive idempotents. Because there is no bijection with the roots of $-1$ — that set is $S^2 \times S^2$, of dimension $4$ — the biquaternion correspondence between idempotents and roots of $-1$ does not transfer, and the idempotents are confined to the centre. The Hermitian conjugation interchanges $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$, so no nontrivial idempotent is Hermitian and the idempotent decomposition is not a decomposition into Hermitian idempotents. Each nontrivial idempotent is a zero divisor, with annihilator the complementary ideal: $\mathrm{Ann}(\tilde\Pi_{\mathrm{id},++}) = \mathbb{H} \tilde\Pi_{\mathrm{id},--}$ and $\mathrm{Ann}(\tilde\Pi_{\mathrm{id},--}) = \mathbb{H} \tilde\Pi_{\mathrm{id},++}$, each of real dimension $4$; the zero divisors themselves form the union of the two ideals, and are treated in *Split-Biquaternion Zero Divisors*.
+There are exactly four solutions of $p^2=p$, namely $0, \tilde\Pi_{\mathrm{id},++}, \tilde\Pi_{\mathrm{id},--}, 1$, and all of them are central; equivalently, $\mathbb{B}_{\mathrm{spl}} \cong \mathbb{H} \oplus \mathbb{H}$ is a product of two division algebras, and a product of two division algebras has a four-point solution set, of which two points are potency idempotents. The potency idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are primitive and orthogonal, and they are the only primitive potency idempotents. Because there is no bijection with the roots of $-1$ — that set is $S^2 \times S^2$, of dimension $4$ — the biquaternion correspondence between idempotents and roots of $-1$ does not transfer, and the potency idempotents are confined to the centre. The Hermitian conjugation interchanges $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$, so no nontrivial idempotent is Hermitian and the idempotent decomposition is not a decomposition into Hermitian idempotents. Each nontrivial idempotent is a zero divisor, with annihilator the complementary ideal: $\mathrm{Ann}(\tilde\Pi_{\mathrm{id},++}) = \mathbb{H} \tilde\Pi_{\mathrm{id},--}$ and $\mathrm{Ann}(\tilde\Pi_{\mathrm{id},--}) = \mathbb{H} \tilde\Pi_{\mathrm{id},++}$, each of real dimension $4$; the zero divisors themselves form the union of the two ideals, and are treated in *Split-Biquaternion Zero Divisors*.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde Q_{\mathrm{id}}$; $e, f$ | Idempotents of $\mathbb{B}_{\mathrm{spl}}$, $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$; generic idempotents of an arbitrary algebra |
+| $\tilde Q_{\mathrm{id}}$; $e, f$ | Solutions of $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$; generic idempotents of an arbitrary algebra |
 | $\tilde\Pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + j)$, $\tilde\Pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - j)$ | The two nontrivial idempotents, $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = 1$ |
 | $\mathbb{B}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{spl}} \otimes_{\mathbb{R}} \mathbb{H}$ | Split biquaternion algebra, $\cong \mathbb{H} \oplus \mathbb{H}$ |
-| $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$ | Centre, the split complex subspace; contains every idempotent |
+| $\mathbb{C}_{\mathrm{spl},\mathbb{B}_{\mathrm{spl}}}$ | Centre, the split complex subspace; contains every solution of $p^2=p$ |
 | $\mathbb{H} \tilde\Pi_{\mathrm{id},++}, \mathbb{H} \tilde\Pi_{\mathrm{id},--}$ | The two minimal left (and two-sided) ideals, each $\cong \mathbb{H}$ |
-| $\tilde\Pi_{\mathrm{id},++}^{*} = \tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},--}^{*} = \tilde\Pi_{\mathrm{id},++}$ | The Hermitian conjugation exchanges the idempotents |
+| $\tilde\Pi_{\mathrm{id},++}^{*} = \tilde\Pi_{\mathrm{id},--}$, $\tilde\Pi_{\mathrm{id},--}^{*} = \tilde\Pi_{\mathrm{id},++}$ | The Hermitian conjugation exchanges the two potency idempotents |
 | $\mathrm{Ann}(\tilde\Pi_{\mathrm{id},++}) = \mathbb{H} \tilde\Pi_{\mathrm{id},--}$, $\mathrm{Ann}(\tilde\Pi_{\mathrm{id},--}) = \mathbb{H} \tilde\Pi_{\mathrm{id},++}$ | Annihilator of an idempotent |
 | $\tilde{Ζ}$, $\mu_\pm$ | Root of $-1$; unit pure real quaternion components |
 | $S^2 \times S^2$ | The topological product form of the root set, established in *Split-Biquaternion Analysis* |

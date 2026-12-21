@@ -276,7 +276,7 @@ The two decompositions of the dual-number algebra coincide, and the worked examp
 - The **conjugate decomposition** is $\mathbb{C}_{\mathrm{dln}} = R_{\mathbb{C}_{\mathrm{dln}}} \oplus \varepsilon R_{\mathbb{C}_{\mathrm{dln}}}$, from the eigenspaces of $\bar{\cdot}$; worked for $Q = 2 + 3\varepsilon$ as $Q = 2 + 3\varepsilon$.
 - The **real–infinitesimal decomposition** is the same identity written as $Q = \operatorname{Re}(Q) + \operatorname{Inf}(Q)\varepsilon$.
 
-There is no third decomposition, and no nontrivial Peirce decomposition: the only idempotents are $0$ and $1$, so the corners of *Dual-Numbers Ideals and the Maximal Ideal* are trivial. The single relation $R_{\mathbb{C}_{\mathrm{dln}}} \cap \varepsilon R_{\mathbb{C}_{\mathrm{dln}}} = \{0\}$ is the only intersection of the two submodules, and the worked example $2 + 3\varepsilon = Q$ is its arithmetic content.
+There is no third decomposition, and no nontrivial Peirce decomposition: the only solutions of $Q^2=Q$ are the scalars $0$ and $1$ and there is no potency idempotent, so the corners of *Dual-Numbers Ideals and the Maximal Ideal* are trivial. The single relation $R_{\mathbb{C}_{\mathrm{dln}}} \cap \varepsilon R_{\mathbb{C}_{\mathrm{dln}}} = \{0\}$ is the only intersection of the two submodules, and the worked example $2 + 3\varepsilon = Q$ is its arithmetic content.
 
 ## Summary
 

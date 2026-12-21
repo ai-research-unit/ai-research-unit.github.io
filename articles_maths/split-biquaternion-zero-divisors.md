@@ -278,7 +278,7 @@ $$
 0, \qquad \tilde\Pi_{\mathrm{id},++}, \qquad \tilde\Pi_{\mathrm{id},--}, \qquad \tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--} = 1.
 $$
 
-These are the only idempotents. The two nontrivial idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are the ones associated with the two ideals $Z_-$ and $Z_+$ respectively (note the reversal: $\tilde\Pi_{\mathrm{id},++}$ is annihilated by $Z_+$, i.e., $\tilde\Pi_{\mathrm{id},++} \in Z_-$).
+These are the only potency idempotents. The two nontrivial idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are the ones associated with the two ideals $Z_-$ and $Z_+$ respectively (note the reversal: $\tilde\Pi_{\mathrm{id},++}$ is annihilated by $Z_+$, i.e., $\tilde\Pi_{\mathrm{id},++} \in Z_-$).
 
 Each of the idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ is a zero divisor, because $\tilde\Pi_{\mathrm{id},++} \tilde\Pi_{\mathrm{id},--} = 0$ with both $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ nonzero.
 
@@ -322,7 +322,7 @@ The zero divisors of the split biquaternion algebra are the nonzero elements wit
 $$
 \tilde{Q} \text{ is a zero divisor} \iff \tilde{Q} \neq 0 \text{ and } (\tilde{Q}_+ = 0 \text{ or } \tilde{Q}_- = 0).
 $$
-The condition is **linear** in the idempotent basis, and the zero divisor set is the union of the two four-dimensional real subspaces $Z_+$ and $Z_-$, which meet only at the origin. Each is a two-sided ideal of $\mathbb{B}_{\mathrm{spl}}$, and the annihilator of a nonzero element of one component is the other component on both sides. The only idempotents are $0$, $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$, and $e_t$; the two nontrivial ones are zero divisors, and there are no nonzero nilpotents.
+The condition is **linear** in the idempotent basis, and the zero divisor set is the union of the two four-dimensional real subspaces $Z_+$ and $Z_-$, which meet only at the origin. Each is a two-sided ideal of $\mathbb{B}_{\mathrm{spl}}$, and the annihilator of a nonzero element of one component is the other component on both sides. The solutions of $p^2=p$ are $0$, $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$, and $e_t$; the two nontrivial ones are the potency idempotents and are zero divisors, and there are no nonzero nilpotents.
 
 The criterion is not the vanishing of the split-biquaternion norm. The split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ is anisotropic, so it vanishes only at the origin and does not detect the zero divisors; the detecting quantity is the **reduced norm**
 $$

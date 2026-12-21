@@ -222,7 +222,7 @@ Every element is semisimple, because each half lies in $\mathbb{H}$ and a direct
 ## Further Reading
 
 - [Split-Biquaternion Algebra](split-biquaternion-algebra.html), for the algebra, its idempotents and the isomorphism $\mathbb{H}\oplus\mathbb{H}$.
-- [Split-Biquaternion Idempotents and Projections](split-biquaternion-idempotents-and-projections.html), for the four idempotents.
+- [Split-Biquaternion Idempotents and Projections](split-biquaternion-idempotents-and-projections.html), for the four solutions of the idempotent equation and the two potency idempotents.
 - [Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html), for the norm, the reduced norm and the unit criterion.
 - [Split-Biquaternion Spectral Theory](split-biquaternion-spectral-theory.html), for left multiplication and the quaternionic spectra.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the complex cone and the defective elements off the scalar line.

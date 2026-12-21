@@ -125,7 +125,7 @@ The model of the next subsection does not use the strong group at all. It uses t
 
 ### The Restricted State and the Vanishing Relative Entropy
 
-The superselection statement can be made exact without a strong group, on the framework's own state space, by using the commutant structure that any charge superselection rule produces. Let the charge along the axis $\vec u$ be the Hermitian element $\vec u\cdot\vec S$ of $\mathbb{B}_{\Psi}$, the generator of *Special Element Conventions*, with the spin measured in units of $\frac{1}{2\pi}$, so that the charge rotation is rotor conjugation,
+The superselection statement can be made exact without a strong group, on the framework's own state space, by using the commutant structure that any charge superselection rule produces. Let the charge along the axis $\vec u$ be the Hermitian element $\vec u\cdot\vec S$ of $\mathbb{B}_{\Psi}$, the generator of *Special Element and Peirce Conventions*, with the spin measured in units of $\frac{1}{2\pi}$, so that the charge rotation is rotor conjugation,
 
 $$
 \tilde{Ϛ}_{\Psi}\;\longmapsto\;U\tilde{Ϛ}_{\Psi}\,U^{*},
@@ -273,7 +273,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-with $\nu_m=m$ the mass wave number, the inverse of the mass length. Both lines act from the left, and the mass is the pairing of the two values; the subscripts are the two values of the chirality, $\tilde{Ξ}_{L}$ the $L$ value and $\tilde{Ξ}_{R}$ the $R$ value, read from the element and the declared frame and fixed in *Special Element Conventions*, §*The Value Convention*. At $m=0$ the pair decouples into one equation per value, and the second is the conjugate of the first.
+with $\nu_m=m$ the mass wave number, the inverse of the mass length. Both lines act from the left, and the mass is the pairing of the two values; the subscripts are the two values of the chirality, $\tilde{Ξ}_{L}$ the $L$ value and $\tilde{Ξ}_{R}$ the $R$ value, read from the element and the declared frame and fixed in *Special Element and Peirce Conventions*, §*The Value Convention*. At $m=0$ the pair decouples into one equation per value, and the second is the conjugate of the first.
 
 What follows is a **report of a published reduction**, not a second formulation of the equation. The bag model is posed on a four-component field, and its reduction carries that field onto the algebra through a real-linear change of variable; the framework's part in it is the function theory and the boundary-value criterion, and the equation the framework uses remains the pair above.
 

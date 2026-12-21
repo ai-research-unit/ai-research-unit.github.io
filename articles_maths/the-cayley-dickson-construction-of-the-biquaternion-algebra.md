@@ -233,7 +233,7 @@ $$
 
 This is the witness of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*, and the two accounts agree.
 
-**The division property is gone.** In $\mathbb{H}$ the only idempotents are $0$ and $e_t$, because $x^2=x$ gives $x(x-e_t)=0$ and the algebra has no zero divisors. In $\mathbb{B}$ every $\tilde\Pi_{\mathrm{id},++}$ of the family is a non-zero idempotent which is not the unit, so no such element is invertible, and the algebra is not a division algebra. The layer has kept the table and the associativity of $\mathbb{H}$ and has lost the property that made the table a division table.
+**The division property is gone.** In $\mathbb{H}$ the only solutions of $x^2=x$ are the scalars $0$ and $e_t$, and there is no potency idempotent, because $x^2=x$ gives $x(x-e_t)=0$ and the algebra has no zero divisors. In $\mathbb{B}$ every $\tilde\Pi_{\mathrm{id},++}$ of the family is a non-zero idempotent which is not the unit, so no such element is invertible, and the algebra is not a division algebra. The layer has kept the table and the associativity of $\mathbb{H}$ and has lost the property that made the table a division table.
 
 **Why the loss is unavoidable.** The square of $i$ and the square of a direction are both $-e_t$, and the two signs multiply to $+e_t$ for every direction. A central element of square $-e_t$ adjoined to an algebra that already has a direction of square $-e_t$ produces $+e_t$ squares automatically, and with them the idempotents. The loss is not a defect of the construction; it is the construction.
 

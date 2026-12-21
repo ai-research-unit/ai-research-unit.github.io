@@ -33,7 +33,7 @@ Every display below is an element, a product of elements, or a conjugation of on
 $$
 \tilde{Ξ}\longmapsto-i\,\tilde{Ξ}\,\vec e_z ,
 $$
-a pure right multiplier that squares to the identity and splits the coefficient space two and two (*Special Element Conventions*, §*The Value Convention*). The part of value $-1$ is written $\tilde{Ξ}_{L}$ and the part of value $+1$ is written $\tilde{Ξ}_{R}$; the letters are the Dirac ones, and they are a subscript on an element and not a property of a display. Two rules come with the letters, and the article uses both:
+a pure right multiplier that squares to the identity and splits the coefficient space two and two (*Special Element and Peirce Conventions*, §*The Value Convention*). The part of value $-1$ is written $\tilde{Ξ}_{L}$ and the part of value $+1$ is written $\tilde{Ξ}_{R}$; the letters are the Dirac ones, and they are a subscript on an element and not a property of a display. Two rules come with the letters, and the article uses both:
 
 - a product takes the letter of its right factor;
 - **left multiplication keeps the letter**, because $(a\tilde{Ξ})\vec e_z=a(\tilde{Ξ}\vec e_z)$ for every element $a$.

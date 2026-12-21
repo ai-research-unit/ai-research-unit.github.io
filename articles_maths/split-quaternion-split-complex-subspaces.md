@@ -36,7 +36,7 @@ The two subalgebras together with the definite plane $\mathbb{R}[\vec e_x] = \op
 
 ### Idempotents of the Subspaces
 
-Each split-complex subalgebra is isomorphic to $\mathbb{R} \oplus \mathbb{R}$ and therefore has exactly four idempotents: $0, 1$ and the two nontrivial ones $\tfrac{1}{2}(1 \pm j)$. In $\mathbb{H}_{\mathrm{spl}}$ this gives
+Each split-complex subalgebra is isomorphic to $\mathbb{R} \oplus \mathbb{R}$ and therefore has exactly four solutions of the idempotent equation: $0, 1$ and the two nontrivial ones $\tfrac{1}{2}(1 \pm j)$; in the potency vocabulary $0$ and $1$ are excluded, leaving the two nontrivial idempotents. In $\mathbb{H}_{\mathrm{spl}}$ this gives
 
 $$
 \mathbb{C}_{\mathrm{spl},2}: \quad \tilde\pi_{\mathrm{id},++} = \tfrac{1}{2}(1 + \vec e_y), \quad \tilde\pi_{\mathrm{id},--} = \tfrac{1}{2}(1 - \vec e_y),

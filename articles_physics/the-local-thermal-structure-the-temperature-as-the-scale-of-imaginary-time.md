@@ -95,7 +95,7 @@ The thermal circle and the Matsubara direction. The compactness of the imaginary
 
 The thermal structure and the framework's Euclidean continuation are two readings of one direction, and neither needs the other. This is worth stating carefully, because the thermal partition function is usually reached by a Wick rotation.
 
-**The standard route, quoted.** The usual treatment continues the real time, $\tau=it'$ with $t'=-i\tau$: the imaginary time coordinate $i c t'$ becomes the real $c\tau$, and the Euclidean formulation of thermal field theory is the theory on the compactified rotated direction with period $\beta$ (*Interpretation of the Wick Rotation in the Biquaternion Universe*). The central rotation $t'\mapsto \exp(i\theta_{\mathrm{cen}})t'$ is the same generator read on the time coordinate (*Special Element Conventions*, §*The Central Map and Its Restrictions*). This is correct and standard.
+**The standard route, quoted.** The usual treatment continues the real time, $\tau=it'$ with $t'=-i\tau$: the imaginary time coordinate $i c t'$ becomes the real $c\tau$, and the Euclidean formulation of thermal field theory is the theory on the compactified rotated direction with period $\beta$ (*Interpretation of the Wick Rotation in the Biquaternion Universe*). The central rotation $t'\mapsto \exp(i\theta_{\mathrm{cen}})t'$ is the same generator read on the time coordinate (*Special Element and Peirce Conventions*, §*The Central Map and Its Restrictions*). This is correct and standard.
 
 Here $\theta_{\mathrm{cen}}$ is the central phase: it is the argument of a unit complex number, so it is real.
 

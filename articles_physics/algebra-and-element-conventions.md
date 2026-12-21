@@ -397,7 +397,7 @@ Each of the four marks has a fixed space, and each of these is one of the **rema
 
 ## Summary
 
-The base conventions are one object read in order. The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$ satisfying $\vec e_{\imath}^2=-e_t$, over complex coefficients; the scalar unit $i$ is central, and multiplication by it is one map whose restrictions are read in *Special Element Conventions*. The element is written with its case and its tilde, and its coefficients $Q_{\imath}=q_{\imath}+iq'_{\imath}$ split it into a quaternion part and an antiquaternion part.
+The base conventions are one object read in order. The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$ satisfying $\vec e_{\imath}^2=-e_t$, over complex coefficients; the scalar unit $i$ is central, and multiplication by it is one map whose restrictions are read in *Special Element and Peirce Conventions*. The element is written with its case and its tilde, and its coefficients $Q_{\imath}=q_{\imath}+iq'_{\imath}$ split it into a quaternion part and an antiquaternion part.
 
 The conjugations cut the algebra into the remarkable subspaces, and the subspaces carry the two sector names. Multiplication by $i$ is the bijection between the two sectors, and it fixes the names of the two readings, the material reading on $\mathbb{B}_{\Phi}$ and the informational reading on $\mathbb{B}_{\Psi}$. **There is no dictionary**, because there is nothing to map: the parameters are the coordinates, $(q_t,\ i q'_t)$ on the time slot and $(q_x,q_y,q_z)$ with $(i q'_x,i q'_y,i q'_z)$ on the space slots, and the physical reading names them once, $q_t=h_t$, $q'_t=r'_t$, $q_{\imath}=r_{\imath}$, $q'_{\imath}=h'_{\imath}$. The only conversion in the scheme is $c$, between the length coordinate and the second. The pure elements — those with no scalar part — are written with the arrow and without the tilde, $\vec Q$. A point of $\mathbb{C}^2$ is written $Q=(Q_1,Q_2)$, two complex coordinates with no product; a duo-complex element is $Q=Q_+Q_{++}+Q_-Q_{--}$; and the reduced biquaternion is $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ on the same carrier, with declared axis $\vec u_{\mathrm r}$ and $\vec u_{\mathrm r}^{2}=-1$.
 
@@ -435,7 +435,7 @@ The angle is real and is one letter: $\theta$, with a subscript naming it, the $
 
 - [Conventions of the Products and the Forms](product-and-form-conventions.html), for the twelve products and the four forms.
 - [Conventions of the Norms and the Pairings](norm-and-pairing-conventions.html), for the four norms, the unitary convention, the polar word and the three pairings.
-- [Conventions of the Special Elements](special-element-conventions.html), for the central map, the root, the idempotent, the nilpotent and spin.
+- [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the central map, the root, the idempotent, the nilpotent and spin.
 - [Conventions of the Frames](frame-and-metric-conventions.html), for the $\mathbb{B}$ frame, the $\mathbb{B}_{\Phi}$ frame, the Clifford map and the one metric they share.
 - [Conventions of the Matrix Models](matrix-representations-conventions.html), for the $2\times2$ isomorphism, the $4\times4$ regular representation and the Clifford structure.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), for the operators and for the derivative marks, the gradient and the d'Alembertian.

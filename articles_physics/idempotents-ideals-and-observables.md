@@ -39,7 +39,7 @@ $$
 \tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}} .
 $$
 
-The two trivial idempotents are $0$ and $e_t$. Two idempotents are **orthogonal** when their two products vanish, and a family is **complete** when in addition its members sum to $e_t$. An idempotent is **primitive** when it is not a sum of two nonzero orthogonal idempotents.
+The two excluded scalar solutions of $p^2=p$ are $0$ and $e_t$. Two potency idempotents are **orthogonal** when their two products vanish, and a family is **complete** when in addition its members sum to $e_t$. A potency idempotent is **primitive** when it is not a sum of two nonzero orthogonal potency idempotents.
 
 Every root of $+1$ carries a complete orthogonal pair, and the root is their difference.
 

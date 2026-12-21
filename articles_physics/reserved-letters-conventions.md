@@ -9,7 +9,7 @@ dictionary. -->
 
 ## Introduction
 
-This article is the tenth and last of the conventions articles of the physics corpus. It gathers the glyphs that the corpus spends once — eleven scalar letters and four element families — together with the glyph that every other scalar takes, so that a reader who meets a scalar or an element anywhere in the series finds the rule in one place. Five of them were fixed in the first statement of the rule and are repeated here unchanged: the angle, the scale, the wave number, the wavelength and the eigenvalue. Six were added when the same rule was read on the glyphs that a reader meets most often and least uniformly: the scalar imaginary, the speed of light, the two sector letters, the proper time and the mass. The element families are reserved too, and they are not new: *Algebra and Element Conventions* fixes $Q$ as the only generic letter and $\xi$ as the only field, and *Special Element Conventions* fixes $Ζ$ for the roots and $\Pi$ for the idempotent and the nilpotent.
+This article is the tenth and last of the conventions articles of the physics corpus. It gathers the glyphs that the corpus spends once — eleven scalar letters and four element families — together with the glyph that every other scalar takes, so that a reader who meets a scalar or an element anywhere in the series finds the rule in one place. Five of them were fixed in the first statement of the rule and are repeated here unchanged: the angle, the scale, the wave number, the wavelength and the eigenvalue. Six were added when the same rule was read on the glyphs that a reader meets most often and least uniformly: the scalar imaginary, the speed of light, the two sector letters, the proper time and the mass. The element families are reserved too, and they are not new: *Algebra and Element Conventions* fixes $Q$ as the only generic letter and $\xi$ as the only field, and *Special Element and Peirce Conventions* fixes $Ζ$ for the roots and $\Pi$ for the idempotent and the nilpotent.
 
 The letters are fixed with the base. *Algebra and Element Conventions* states the algebra and its basis, the units, the element and its coefficients, the remarkable subspaces and the conjugations, and leaves the scalars that are not elements to this article. Nothing here is new: the article is a summary, restated where a reader can find it without searching a long article for it, and it adds no glyph.
 
@@ -83,7 +83,7 @@ The exception is the inertia pair. The symbols $\mathrm{Cl}_{n,m}$ and $O(n,m)$ 
 
 ## Reserved Element Glyphs
 
-Four families carry the objects, and each is spent once. The generic element is the $Q$ family, the generic field is the $\xi$ family, a root is $Ζ$, and the Peirce-basis units are the $\Pi$ family. An arbitrary idempotent or nilpotent is written with the $Q$ family and an optional potency tag, not with $\Pi$. No letter outside the four stands for an element or a field: a letter that is not in them names a specific object, or an element bound where it is introduced. The four are fixed in *Algebra and Element Conventions* and in *Special Element Conventions*, and they are gathered here so that the whole reservation is read in one place.
+Four families carry the objects, and each is spent once. The generic element is the $Q$ family, the generic field is the $\xi$ family, a root is $Ζ$, and the Peirce-basis units are the $\Pi$ family. An arbitrary idempotent or nilpotent is written with the $Q$ family and an optional potency tag, not with $\Pi$. No letter outside the four stands for an element or a field: a letter that is not in them names a specific object, or an element bound where it is introduced. The four are fixed in *Algebra and Element Conventions* and in *Special Element and Peirce Conventions*, and they are gathered here so that the whole reservation is read in one place.
 
 ### Generic Elements: $Q$
 
@@ -154,7 +154,7 @@ Four families carry the objects, and each is spent once. The generic element is 
 ## Further Reading
 
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the base these letters qualify: the element, its coefficients, the remarkable subspaces and the conjugations.
-- [Special Element Conventions](special-element-conventions.html), for the root glyph, the potency tags and the case table of the element families.
+- [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the root glyph, the potency tags and the case table of the element families.
 - [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the units of the three wave numbers and the three wavelengths, and the cautions on $\lambda$ and $\nu$.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the labels, which name which angle and which scale, and for the rules of the subscript.
 - Nicolas Bourbaki, *Éléments de mathématique* (Hermann, then Springer). The model for a notation fixed once and used without variation.

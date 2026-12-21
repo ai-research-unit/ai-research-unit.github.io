@@ -54,7 +54,7 @@
 
 <a href="../articles_physics/norm-and-pairing-conventions.html">Norm and Pairing Conventions</a>
 
-<a href="../articles_physics/special-element-conventions.html">Special Element Conventions</a>
+<a href="../articles_physics/special-element-and-peirce-conventions.html">Special Element and Peirce Conventions</a>
 
 <a href="../articles_physics/frame-and-metric-conventions.html">Frame and Metric Conventions</a>
 

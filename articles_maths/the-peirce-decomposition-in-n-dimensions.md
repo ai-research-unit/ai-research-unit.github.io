@@ -86,7 +86,7 @@ which lies in $A_{kq}$ when $l=p$ and is zero otherwise.
 
 In words: the second index of the first factor must equal the first index of the second, and the product then runs from the first index of the first factor to the second index of the second.
 
-**Corollary.** An off-diagonal line is square-zero, $A_{kl}^{2}=0$ for $k\ne l$. No element of an off-diagonal line is idempotent. The idempotents of the decomposition lie on the diagonal, and on the diagonal the only idempotents are $0$ and $P_{k}$.
+**Corollary.** An off-diagonal line is square-zero, $A_{kl}^{2}=0$ for $k\ne l$. No element of an off-diagonal line is idempotent. The idempotents of the decomposition lie on the diagonal, and on the diagonal the only solutions of $p^2=p$ are $0$ and $P_{k}$, of which $P_{k}$ is the potency idempotent.
 
 ## The Peirce Table
 

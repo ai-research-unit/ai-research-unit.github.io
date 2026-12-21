@@ -17,7 +17,7 @@ to be.
 
 The article owns the statement of the **extension problem**, the reason the centre caps it, and the two
 candidate interpretations. It owns no new theorem. The centre and its triviality are *The Centre of the Biquaternion
-Algebra as the Classical Sector*; the ceiling $\mathrm{U}(2)$ is *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*; the generator is *Special Element Conventions*, §*The Central Map and Its Restrictions*; the discrete charge the compact phase
+Algebra as the Classical Sector*; the ceiling $\mathrm{U}(2)$ is *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*; the generator is *Special Element and Peirce Conventions*, §*The Central Map and Its Restrictions*; the discrete charge the compact phase
 carries is *The Physical Interpretation of the 12 Products*; and the placement of the connection row among the products is *The Heat Map
 of the Framework: Which Physics Hangs on Which Product*.
 

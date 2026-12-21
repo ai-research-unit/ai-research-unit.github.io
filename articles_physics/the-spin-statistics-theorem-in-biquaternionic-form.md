@@ -37,7 +37,7 @@ $$
 \tilde u(\theta_{\mathrm{rat}},\vec u)=\cos\tfrac{\theta_{\mathrm{rat}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rat}}}{2}\,\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}\in\mathbb{B}_{H},\qquad \tilde u\tilde u^{*}=e_t .
 $$
 
-It is the exponential of the spin angular momentum along $\vec u$. With the spin operators $\tilde S_{\Psi,k}$ of *Special Element Conventions*,
+It is the exponential of the spin angular momentum along $\vec u$. With the spin operators $\tilde S_{\Psi,k}$ of *Special Element and Peirce Conventions*,
 
 $$
 \tilde u(\theta_{\mathrm{rat}},\vec u)=\exp\Big(-i\theta_{\mathrm{rat}}\sum_{\imath\in\{x,y,z\}}2\pi \vec u_{\imath}\,\tilde{S}_{\Psi,k}\Big)=\exp\Big(\tfrac{\theta_{\mathrm{rat}}}{2}\sum_{\imath\in\{x,y,z\}}\vec u_{\imath}\vec e_{\imath}\Big),
@@ -79,7 +79,7 @@ At the level of the operator algebra the two signs are worth distinguishing, bec
 
 The finite-dimensional algebra contains one fermionic mode, and the mode operators are the spin ladder operators. This is the finding of the Fock-space article, and it is the one place where the spin-$\tfrac12$ structure and the fermionic canonical relation are the same elements of $\mathbb{B}$ rather than two structures placed side by side.
 
-The spin operators are the elements $\tilde S_{\Psi,k}\in\mathbb{B}_{\Psi}$ of *Special Element Conventions*, with the ladder combinations $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp \vec e_y)$ written there in the coordinate frame of the convention. The Fock-space article's truncated ladder is the same pair, carried at the mode's declared axis $\vec u_{\mathrm r}$ with its ordered completion $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$, §*The Nilpotent Convention*,
+The spin operators are the elements $\tilde S_{\Psi,k}\in\mathbb{B}_{\Psi}$ of *Special Element and Peirce Conventions*, with the ladder combinations $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp \vec e_y)$ written there in the coordinate frame of the convention. The Fock-space article's truncated ladder is the same pair, carried at the mode's declared axis $\vec u_{\mathrm r}$ with its ordered completion $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$, §*The Nilpotent Convention*,
 
 $$
 \vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\qquad

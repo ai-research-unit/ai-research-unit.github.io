@@ -5,7 +5,7 @@
 
 **Claim.** Eleven scalar letters — $\theta$ (an angle), $\varrho$ (a scale), $\nu$ (a wave number), $\lambda$ (a wavelength), $\eta$ (an eigenvalue), $i$ (the scalar imaginary), $c_0$ (the vacuum speed of light), $\Phi$ and $\Psi$ (the two sectors), $\tau$ (the proper time) and $m$ (the mass) — and four element families — $Q$ (the generic element), $\Xi$ (the generic field), $Ζ$ (a root) and $\Pi$ (the Peirce-basis units) — are each spent once and carry no second sense, and every other scalar takes $\digamma$ with a subscript naming its sense.
 
-The article is the tenth and last conventions article of the physics corpus. It adds no glyph: five letters were fixed in the first statement of the rule and are repeated unchanged, six were added when the rule was read on the most frequent glyphs, and the element families are the ones *Algebra and Element Conventions* and *Special Element Conventions* already fix.
+The article is the tenth and last conventions article of the physics corpus. It adds no glyph: five letters were fixed in the first statement of the rule and are repeated unchanged, six were added when the rule was read on the most frequent glyphs, and the element families are the ones *Algebra and Element Conventions* and *Special Element and Peirce Conventions* already fix.
 
 A convention is not a description. Nothing in the algebra forces $\theta$ rather than another letter for an angle; what is not free is that one letter has one sense in one article, which is what makes a display portable between the articles of the series. Two consequences follow: an angle is real in every article, so a reader who meets $i\theta$ knows the $i$ belongs to the exponential; and a glyph read as an angle in one article is an angle in every article.
 

@@ -204,7 +204,7 @@ $$
 \;}.
 $$
 
-These are the only idempotents. The two nontrivial idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are the ones associated with the two components.
+These are the only potency idempotents. The two nontrivial idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are the ones associated with the two components.
 
 ### The Relation Between Roots and Idempotents
 

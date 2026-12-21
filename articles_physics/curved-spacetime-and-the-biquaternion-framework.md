@@ -362,7 +362,7 @@ $$
 
 where $(\tilde F_{\imath} D_{\imath})^{\natural}$ is the quaternion-conjugate operator: $\natural$ is an anti-automorphism, so it reverses the order of the factors, and the conjugate frame and the conjugate connection appear in the opposite order. It reduces to $(\tilde\nabla_\Phi)^{\natural}$ when the frame is rigid and the connection vanishes. The mass term is unchanged: it couples the two chiral parts and carries no field dependence, and the curvature enters only through the derivative. Here $\frac{1}{2\pi\nu_m}$ is the mass length.
 
-**The mass is a pairing, not a right multiplication.** The pair above multiplies the field from the left, and the mass couples the two chiral parts $\tilde{Ξ}_{R}$ and $\tilde{Ξ}_{L}$, the two parts named by the subscript that *Special Element Conventions*, §*The Value Convention*, fixes. A right multiplication would act within each chiral part, whereas the mass exchanges the two, and the exchange is what the pair does. Only the pair is constructed here.
+**The mass is a pairing, not a right multiplication.** The pair above multiplies the field from the left, and the mass couples the two chiral parts $\tilde{Ξ}_{R}$ and $\tilde{Ξ}_{L}$, the two parts named by the subscript that *Special Element and Peirce Conventions*, §*The Value Convention*, fixes. A right multiplication would act within each chiral part, whereas the mass exchanges the two, and the exchange is what the pair does. Only the pair is constructed here.
 
 ### Flat Limit and the Square
 

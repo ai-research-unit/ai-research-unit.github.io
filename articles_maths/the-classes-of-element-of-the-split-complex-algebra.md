@@ -16,7 +16,7 @@ The corpus studies, for each algebra of the ladder, the classes of element singl
 
 This article does not restate the proofs of those articles. It records the **relations among the classes**, which no single article owns, and the order cone of squares, which is the image of the square map and the order that the algebra carries.
 
-**The results.** The elements of $\mathbb{C}_{\mathrm{spl}}$ fall into the three disjoint classes: the invertibles, the zero element, and the zero divisors. The idempotents are the four elements $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; the nontrivial ones are the primitive zero divisors, and $0$ is an idempotent but not a zero divisor. There are no nonzero nilpotents, so the nilpotent class is empty; the square-zero elements are exactly $\{0\}$, which is the root of $0$ and is not a nilpotent under the corpus convention. The roots of $+1$ are the four elements $\pm1,\pm j$, all units; the roots of $-1$ are empty; the roots of a general element exist exactly on the forward cone $\mathcal{C}=\{q\ge|q'|\}$, with four, two, one or no roots according to the position in the cone. The forward cone is a pointed closed convex cone, the image of the square map, and the order it defines is compatible with addition and with multiplication by elements of the cone.
+**The results.** The elements of $\mathbb{C}_{\mathrm{spl}}$ fall into the three disjoint classes: the invertibles, the zero element, and the zero divisors. The solutions of the idempotent equation are the four elements $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; the potency idempotents are the two nontrivial ones, which are the primitive zero divisors, while $0$ is a solution of the idempotent equation but a nilpotent in the potency vocabulary and $1$ is unipotent. There are no nonzero nilpotents, so the nilpotent class is empty; the square-zero elements are exactly $\{0\}$, which is the root of $0$ and is not a nilpotent under the corpus convention. The roots of $+1$ are the four elements $\pm1,\pm j$, all units; the roots of $-1$ are empty; the roots of a general element exist exactly on the forward cone $\mathcal{C}=\{q\ge|q'|\}$, with four, two, one or no roots according to the position in the cone. The forward cone is a pointed closed convex cone, the image of the square map, and the order it defines is compatible with addition and with multiplication by elements of the cone.
 
 ## The Classes and Their Articles
 
@@ -37,7 +37,7 @@ This article does not restate the proofs of those articles. It records the **rel
 
 ## The Inclusions and the Disjointness
 
-**The invertibles, the zero element and the zero divisors are the three disjoint classes of the plain product; the idempotents meet the zero divisors in the two nontrivial idempotents and meet the invertibles in $1$; the nilpotents are empty; the roots of $+1$ are invertible; the roots of $0$ are the origin.**
+**The invertibles, the zero element and the zero divisors are the three disjoint classes of the plain product; the solutions of the idempotent equation meet the zero divisors in the two nontrivial idempotents and meet the invertibles in $1$, while the potency idempotents are the two nontrivial ones; the nilpotents are empty; the roots of $+1$ are invertible; the roots of $0$ are the origin.**
 
 ### The Partition by Invertibility
 
@@ -53,13 +53,13 @@ So the invertibles and the zero divisors do not meet, and the origin is neither.
 
 ### The Idempotents
 
-The idempotents are $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. Their intersections with the three classes are:
+The solutions of the idempotent equation are $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; the potency idempotents are the two nontrivial ones. Their intersections with the three classes are:
 
 - $1$ is invertible;
 - $0$ is the zero element;
 - $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are zero divisors.
 
-The two nontrivial idempotents are the **primitive** zero divisors: every zero divisor is a nonzero real multiple of one of them. The origin is an idempotent, because $0^{2}=0$, and it is not a zero divisor, because the definition excludes it.
+The two nontrivial idempotents are the **primitive** zero divisors: every zero divisor is a nonzero real multiple of one of them. The origin is a solution of the idempotent equation, because $0^{2}=0$, but it is nilpotent in the potency vocabulary and excluded there; it is not a zero divisor, because the definition excludes it.
 
 ### The Nilpotents and the Square-Zero Elements
 
@@ -203,7 +203,7 @@ the image of the square map, a pointed closed convex cone. It defines the compon
 - [Norm and Invertibility in the General Split-Complex Algebra](norm-and-invertibility-in-the-general-split-complex-algebra.html), for the criterion of invertibility and the three-way classification.
 - [Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html), for the null cone and its two families.
 - [Annihilators of the Split-Complex Algebra](annihilators-of-the-split-complex-algebra.html), for the annihilator of a class.
-- [Square Roots of One and the Idempotents of the Split-Complex Algebra](square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html), for the roots of $+1$ and the four idempotents.
+- [Square Roots of One and the Idempotents of the Split-Complex Algebra](square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html), for the roots of $+1$ and the two potency idempotents (four solutions of $p^2=p$).
 - [Square Roots of Zero and the Nilpotents of the Split-Complex Algebra](square-roots-of-zero-and-the-nilpotents-of-the-split-complex-algebra.html), for the roots of $0$ and the absence of nilpotents.
 - [Square Roots of a General Element in the Split-Complex Algebra](square-roots-of-a-general-element-in-the-split-complex-algebra.html), for the full classification of the roots.
 - [Ideals and Peirce Decomposition of the Split-Complex Algebra](ideals-and-peirce-decomposition-of-the-split-complex-algebra.html), for the ideals and the radical.

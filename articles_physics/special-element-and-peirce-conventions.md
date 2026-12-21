@@ -1,6 +1,6 @@
-# __Special Element Conventions__
+# __Special Element and Peirce Conventions__
 
-----> <a href="../articles_physics_simplified/special-element-conventions_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/special-element-and-peirce-conventions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -51,7 +51,7 @@ Four classes partition the algebra $\mathbb{B}$. A class potency is a four-way c
 | $\mathrm{sid}$ | scaled idempotent | $\tilde Q=\alpha p$, $\alpha\in\mathbb{C}^\times$, $p^2=p$, $p\notin\{0,e_t\}$ | $N=0$, $B^2\neq0$ | the scaled class |
 | $\mathrm{sun}$ | scaled unipotent | $\tilde Q=\alpha u$, $\alpha\in\mathbb{C}^\times$, $(u-e_t)^2=0$ | $N\neq0$, $B^2=0$ | the scaled class; includes $e_t$ at $\alpha=1$ |
 
-The idempotent shape excludes the two trivial idempotents $0$ and $e_t$. Thus $0$ is class $\mathrm{nil}$ even though $0^2=0$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$; $e_t$ is class $\mathrm{sun}$ and may be refined to $\mathrm{uni}$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$. **No scaled-nilpotent tag exists**: scaling preserves nilpotency, since $(\alpha\tilde Q)^2=\alpha^2\tilde Q^2=0$ for every $\alpha\in\mathbb{C}^\times$, so the nil class is already a cone. No property sense exists outside the class tags, and there is no separate roster of idempotents and nilpotents in the element vocabulary.
+The idempotent shape excludes the two scalar solutions $0$ and $e_t$ of $p^2=p$. Thus $0$ is class $\mathrm{nil}$ even though $0^2=0$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$; $e_t$ is class $\mathrm{sun}$ and may be refined to $\mathrm{uni}$, and it is neither $\mathrm{sid}$ nor $\mathrm{id}$. **No scaled-nilpotent tag exists**: scaling preserves nilpotency, since $(\alpha\tilde Q)^2=\alpha^2\tilde Q^2=0$ for every $\alpha\in\mathbb{C}^\times$, so the nil class is already a cone. No property sense exists outside the class tags, and there is no separate roster of idempotents and nilpotents in the element vocabulary.
 
 #### The Exact Potencies
 
@@ -91,7 +91,7 @@ A sign or an index written on a generic element is an ordinary sign or index of 
 
 #### The Idempotent Convention
 
-A plain idempotent satisfies $p^2=p$. In the potency vocabulary its class is $\mathrm{sid}$ when $p\notin\{0,e_t\}$ and its exact tag is $\mathrm{id}$ at $\alpha=1$; the trivial idempotents $0$ and $e_t$ are class $\mathrm{nil}$ and $\mathrm{sun}$ respectively. A free idempotent element is written with the generic glyph and the tag, $\tilde Q_{\mathrm{id}}$ in the biquaternion and split-biquaternion layers, $\tilde q_{\mathrm{id}}$ in the quaternion and split-quaternion layers, and $Q_{\mathrm{id}}$ in the complex, split-complex, dual and reduced-biquaternion layers. The diagonal units of the Peirce basis are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ in the sign pair; a general family writes $\Pi_{n,ab}$.
+A solution of $p^2=p$ has class $\mathrm{sid}$ when $p\notin\{0,e_t\}$ and its exact tag is $\mathrm{id}$ at $\alpha=1$; the excluded scalars $0$ and $e_t$ are class $\mathrm{nil}$ and $\mathrm{sun}$ respectively. A free idempotent element is written with the generic glyph and the tag, $\tilde Q_{\mathrm{id}}$ in the biquaternion and split-biquaternion layers, $\tilde q_{\mathrm{id}}$ in the quaternion and split-quaternion layers, and $Q_{\mathrm{id}}$ in the complex, split-complex, dual and reduced-biquaternion layers. The diagonal units of the Peirce basis are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ in the sign pair; a general family writes $\Pi_{n,ab}$.
 
 #### The Nilpotent Convention
 
@@ -212,7 +212,7 @@ When a spinor is treated as an object of its own, its entries are the coordinate
 
 $E_{ab}$ is written only when the objects are matrices. In an abstract algebra the generic letter $E$ is not used.
 
-**What is not a Peirce notion.** A root of unity, an eigenvalue, a grading, a weight, a Cartan subalgebra. A root may produce a family, through its Lagrange idempotents; the family is then a Peirce family like any other, and the root adds nothing to the Peirce vocabulary. Nor is a chirality a Peirce notion: the chirality of an operator is the side on which it multiplies (*Special Element Conventions*, §*The Value Convention*); the Peirce sign of the third axis, $iR_{\vec e_z}$, is minus the chirality operator of the frame, a coincidence of arrays at that one root and not an identity of notions (*Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*). Neither is an ordered or nested reading of the family: an order on the indices, a sequence of cuts, a cumulative sum of the members. When an article reads the family step by step, it says so there, and the reading is called there what it is.
+**What is not a Peirce notion.** A root of unity, an eigenvalue, a grading, a weight, a Cartan subalgebra. A root may produce a family, through its Lagrange idempotents; the family is then a Peirce family like any other, and the root adds nothing to the Peirce vocabulary. Nor is a chirality a Peirce notion: the chirality of an operator is the side on which it multiplies (*Special Element and Peirce Conventions*, §*The Value Convention*); the Peirce sign of the third axis, $iR_{\vec e_z}$, is minus the chirality operator of the frame, a coincidence of arrays at that one root and not an identity of notions (*Operator Chirality on the Biquaternion Algebra*, §*What Operator Chirality Is Not*). Neither is an ordered or nested reading of the family: an order on the indices, a sequence of cuts, a cumulative sum of the members. When an article reads the family step by step, it says so there, and the reading is called there what it is.
 
 **Excluded vocabulary.** Left ideal, right ideal, minimal left ideal, carrier, module and representation are not used at the levels of the family and of the decomposition, and are not used to define a spinor here; the one place where a spinor is defined through an ideal is §*The Spinor Convention*, and it says so. A sum $\bigoplus_bA_{ab}$ or $\bigoplus_aA_{ab}$ is a **row** or a **column** of the Peirce table, never a component and never a carrier. If another article needs an ideal, it names it there, under its own name, with an explicit pointer.
 

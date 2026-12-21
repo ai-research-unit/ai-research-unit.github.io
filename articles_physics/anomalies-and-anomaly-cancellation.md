@@ -21,7 +21,7 @@ The framework's contribution is structural, and is stated at the outset.
 
 **The order of the article.** A section states the anomaly as a quantum failure of a classical symmetry and fixes what the framework contributes to it and what it transcribes. A section gives the axial anomaly, its current, its density, and the identification of the density with $I_2$. A section sets out the triangle coefficient and computes the group factors. A section states the local cancellation conditions and verifies them on the Standard Model spectrum. A section proves the framework's own structure anomaly-free. A section treats the anomaly as a topological density, a section the non-abelian consistency conditions, and a section the 't Hooft vertex. A section separates the two traces the article uses from the one it does not. A table collects what the framework supplies, transcribes, and does not supply; the closing sections are the Summary, the Summary of Notation, and Further Reading.
 
-**The objects, cited and not defined.** The state is an element of $\mathbb{B}$, written $\tilde{Ξ}$. The four frame basis operators of the coordinates and the one basis operator that carries the split are the five basis operators of *Matrix Representations Conventions*; the basis operator is the one of *Special Element Conventions*, §*The Value Convention*, written $\mathsf{V}_{\mathrm{vol}}$, a pure right multiplier and hence an example of the right slot, and the two parts named by the subscript of the element are read from it, $\tilde{Ξ}_{L}$ for the value $-1$ and $\tilde{Ξ}_{R}$ for the value $+1$.
+**The objects, cited and not defined.** The state is an element of $\mathbb{B}$, written $\tilde{Ξ}$. The four frame basis operators of the coordinates and the one basis operator that carries the split are the five basis operators of *Matrix Representations Conventions*; the basis operator is the one of *Special Element and Peirce Conventions*, §*The Value Convention*, written $\mathsf{V}_{\mathrm{vol}}$, a pure right multiplier and hence an example of the right slot, and the two parts named by the subscript of the element are read from it, $\tilde{Ξ}_{L}$ for the value $-1$ and $\tilde{Ξ}_{R}$ for the value $+1$.
 
 **The one symbol kept.** The **Dirac adjoint** $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ is a pairing of two states and not a basis operator of the frame; it is the one operator symbol the displays keep, and it is kept because a pairing has no action form.
 
@@ -31,7 +31,7 @@ The framework's contribution is structural, and is stated at the outset.
 $$
 Q\ \xrightarrow{\ z\ }\ i\,\vec e_zQ\,\vec e_y\ \xrightarrow{\ y\ }\ \vec e_xQ\ \xrightarrow{\ x\ }\ -i\,Q\,\vec e_y\ \xrightarrow{\ t\ }\ -Q\,\vec e_z ,
 $$
-the arrow labelled by a coordinate being the frame basis operator of that coordinate. The composite collapses to a single right multiplication, $Q\mapsto-Q\vec e_z$, and the basis operator multiplies on the right by $-i\vec e_z$. So the basis operator is $i$ times the fifth basis operator, which is how the corpus states it (*Special Element Conventions*, §*The Value Convention*). That relation is what places the anomaly's density inside the framework rather than beside it.
+the arrow labelled by a coordinate being the frame basis operator of that coordinate. The composite collapses to a single right multiplication, $Q\mapsto-Q\vec e_z$, and the basis operator multiplies on the right by $-i\vec e_z$. So the basis operator is $i$ times the fifth basis operator, which is how the corpus states it (*Special Element and Peirce Conventions*, §*The Value Convention*). That relation is what places the anomaly's density inside the framework rather than beside it.
 
 **The field strength, in components.** For the abelian anomaly the field strength is $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_{\Phi}$ with the relative medium factors of *The Field-Strength Biquaternion and Its Invariants* equal to one. The alternating symbol has $\epsilon_{0123}=+1$, and in the real-time indices $r'_t,r_x,r_y,r_z$ the components are
 
@@ -359,7 +359,7 @@ the identity that keeps the grading-weighted trace free of an identity term, so 
 | Item | Status |
 |---|---|
 | The $\epsilon_{\imath\jmath\rho\sigma}$ of the anomaly | **Transcribed** from the standard spinor trace; written out under its gamma names in the legacy section, not re-derived |
-| The anomaly's chiral weight as an element of the algebra: $\mathsf{V}_{\mathrm{vol}}$, the basis operator the mass applies and $i$ times the fifth basis operator, with $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ | **Supplied** by the corpus's own display (*Special Element Conventions*, §*The Value Convention*); chirality is not an extra ingredient, and the vanishing trace is what makes the anomaly a total derivative |
+| The anomaly's chiral weight as an element of the algebra: $\mathsf{V}_{\mathrm{vol}}$, the basis operator the mass applies and $i$ times the fifth basis operator, with $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ | **Supplied** by the corpus's own display (*Special Element and Peirce Conventions*, §*The Value Convention*); chirality is not an extra ingredient, and the vanishing trace is what makes the anomaly a total derivative |
 | The axial anomaly density as a multiple of the framework's invariant $I_2=\vec E\cdot\vec B$ | **Supplied** (with the instanton article's normalization); the coefficient is standard, the density being $-\frac{e^2}{2\pi^2}I_2$ |
 | The exactness of the anomaly coefficient (Adler–Bardeen) | **Transcribed**; the index-theoretic reason belongs to the general connection apparatus |
 | The Standard Model's cancellation conditions and their verification | **Transcribed** and recomputed exactly |
@@ -392,7 +392,7 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $\tilde\nabla_\Phi$, $\Box_\Phi$ | Gradient and d'Alembertian in the material reading; the symbols are the conventions' (*Algebra and Element Conventions*, *Operator and Calculus Conventions*) |
 | $L_{a}R_{b}$ | The two-sided basis operator, named only where the operator itself is the subject (*Operator Family Conventions*) |
 | $Q\mapsto ie_{\imath} Q\vec e_{\mathrm{spt}(\imath)}$ | The frame basis operator of the coordinate $x_{\imath}$ by what it does; the basis operator is *Matrix Representations Conventions* |
-| $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The state and its two values under $\mathsf{V}_{\mathrm{vol}}$; *Special Element Conventions*, §*The Value Convention* |
+| $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The state and its two values under $\mathsf{V}_{\mathrm{vol}}$; *Special Element and Peirce Conventions*, §*The Value Convention* |
 | $\mathsf{V}_{\mathrm{vol}}:\ Q\mapsto-iQ\vec e_z$ | The basis operator; $i$ times the fifth basis operator |
 | $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ | Dirac adjoint; a pairing of two states, not an action |
 | $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ | The chirality-weighted trace of the identity vanishes |
