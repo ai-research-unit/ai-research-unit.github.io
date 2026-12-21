@@ -46,4 +46,5 @@ is a smooth conic in $\mathbb{CP}^{2}$.
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html), for $B$.
 - [The Complex Projective Space $\mathbb{CP}^{2}$](the-complex-projective-space-cp2.html), for the plane of the conic.
 - [The Quadrics of $\mathbb{C}^{3}$ and the Segre Embedding](the-quadrics-of-c3-and-the-segre-embedding.html), for the rank stratification.
+- [The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$](the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html), for the biquaternion reading of the cone as the discriminant cone.
 - *Quadrics*, for the general theory.

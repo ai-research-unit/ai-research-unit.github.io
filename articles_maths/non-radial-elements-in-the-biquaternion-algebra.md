@@ -8,7 +8,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the degenerate case $B=0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the parametrisation of the discriminant cone, the split into the scalar line and the defective cone, the Hermitian and anti-Hermitian slices, and the matrix readings.
+introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the degenerate case $B=0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the parametrisation of the discriminant cone, the split into the scalar line and the defective cone, the six remarkable subspaces, and the matrix readings.
 
 The complementary case is *Radial Elements in the Biquaternion Algebra*. The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
@@ -129,7 +129,9 @@ with non-zero orthogonal projectors $E_+,E_-$ summing to $e_t$.
 
 **Remark.** On the defective cone the obstruction to a spectral decomposition is not the absence of eigenvalues but their coalescence: the two roots of the characteristic polynomial meet at $Q_t$. The scalar line is the semisimple vertex of the cone; the defective cone is the rest of it.
 
-## The Hermitian and Anti-Hermitian Subspaces
+## The Six Remarkable Subspaces
+
+The degenerate condition $B=0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On each of the four real forms the zero set reduces to the scalar line; on the centre it is the whole space; on the vector subspace it is the isotropic cone.
 
 ### The Hermitian Subspace
 
@@ -146,7 +148,7 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Psi})
 \iff \tilde Q\in\mathbb{R}e_t .
 $$
 
-The degenerate elements of the Hermitian subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $Q_t$.
+The degenerate elements of the Hermitian subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $Q_t$. The defective cone meets $\mathbb{B}_{\Psi}$ in no point: every non-radial Hermitian element has vanishing vector part.
 
 ### The Anti-Hermitian Subspace
 
@@ -163,7 +165,103 @@ B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Phi})
 \iff \tilde Q\in i\mathbb{R}e_t .
 $$
 
-The degenerate elements of the anti-Hermitian subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $ir$. In particular the defective cone lies outside both real forms: every degenerate Hermitian or anti-Hermitian element is scalar.
+The degenerate elements of the anti-Hermitian subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $ir$. Again the defective cone meets this subspace in no point: every non-radial anti-Hermitian element is scalar.
+
+### The Centre Subspace
+
+The centre subspace is
+
+$$
+\mathbb{B}_C=\mathbb{C}e_t=\{\tilde Q=Q_te_t:Q_t\in\mathbb{C}\}.
+$$
+
+Its vector part vanishes identically, so $B^2=0$ and $B=0$ for every element of the centre. The whole centre is therefore Non-Radial; it is the union of all complex scalar lines, and its degenerate elements are semisimple with characteristic and minimal polynomial $X-Q_t$ and single eigenvalue $Q_t$. On the centre the left multiplication is $L_{\tilde Q}=Q_t\,\mathrm{id}$, so the defective cone does not meet it either: every element is diagonalisable. The real scalar line $\mathbb{R}e_t$ and the imaginary scalar line $i\mathbb{R}e_t$ are its intersections with the two real forms of Hermitian conjugation, and also with the quaternion and anti-quaternion subspaces respectively.
+
+### The Vector Subspace
+
+An element of the vector subspace is
+
+$$
+\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\in\mathbb{B}_V,\qquad Q_k\in\mathbb{C}.
+$$
+
+On it
+
+$$
+B^2=Q_x^2+Q_y^2+Q_z^2=\mathcal{B}(\iota(\vec Q),\iota(\vec Q)),
+$$
+
+so $B=0$ exactly when $\iota(\vec Q)$ lies on the isotropic cone $\mathcal{C}$ of the standard bilinear form on $\mathbb{C}^{3}$. The degenerate set is
+
+$$
+\mathbb{B}_V\cap\mathcal{S}=\iota^{-1}(\mathcal{C})
+=\{\vec Q\in\mathbb{B}_V:\vec Q^2=0\},
+$$
+
+the isotropic cone with vertex at the origin. In coordinates it is parametrised by
+
+$$
+\vec Q=a\bigl((s^2-t^2)\vec e_x+i(s^2+t^2)\vec e_y+2st\,\vec e_z\bigr),
+\qquad a,s,t\in\mathbb{C},
+$$
+
+with the origin at $a=0$ or $s=t=0$. The scalar part of every vector subspace element is zero, so there are two kinds of degenerate elements:
+
+- the origin $\vec Q=0$, which is scalar and semisimple with minimal polynomial $X$;
+- every nonzero isotropic vector $\vec Q$, for which $B=0$, $Q_t=0$ and $\vec Q^2=0$ with $\vec Q\neq0$. Its characteristic polynomial is $X^2$, its minimal polynomial is $X^2$, its only eigenvalue is $0$, and left multiplication is defective (not diagonalisable).
+
+Thus $\mathbb{B}_V\cap\mathcal{S}$ is the union of the vertex and the defective part of the cone, and the nonzero isotropic vectors of $\mathbb{C}^{3}$ projectivise to the smooth conic $\mathbb{CP}^{1}$ in $\mathbb{CP}^{2}$.
+
+### The Quaternion Subspace
+
+An element of the quaternion subspace is an ordinary real quaternion
+
+$$
+\tilde Q=q_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z,\qquad q_t,q_x,q_y,q_z\in\mathbb{R}.
+$$
+
+Writing $\vec q=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, its discriminant square is
+
+$$
+B^2=\lVert\vec q\rVert^2=
+q_x^2+q_y^2+q_z^2 ,
+$$
+
+a sum of squares of real numbers. Hence $B=0$ if and only if $\vec q=0$, that is
+
+$$
+B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_H)
+\iff \tilde Q\in\mathbb{R}e_t .
+$$
+
+The degenerate elements of the quaternion subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $q_t$. The isotropic cone has no nonzero point in the real three-plane, so the defective cone lies entirely outside $\mathbb{B}_H$.
+
+### The Anti-Quaternion Subspace
+
+An element of the anti-quaternion subspace is
+
+$$
+\tilde Q=i(q_t'e_t+q_x'\vec e_x+q_y'\vec e_y+q_z'\vec e_z),\qquad q_t',q_x',q_y',q_z'\in\mathbb{R}.
+$$
+
+Writing $\vec q'=q_x'\vec e_x+q_y'\vec e_y+q_z'\vec e_z$, its discriminant square is
+
+$$
+B^2=Q_x^2+Q_y^2+Q_z^2
+=-\lVert\vec q'\rVert^2
+=-(q_x'^2+q_y'^2+q_z'^2),
+$$
+
+minus a sum of squares of real numbers. Hence $B=0$ if and only if $\vec q'=0$, that is
+
+$$
+B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{iH})
+\iff \tilde Q\in i\mathbb{R}e_t .
+$$
+
+The degenerate elements of the anti-quaternion subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $iq_t'$. The defective cone lies entirely outside $\mathbb{B}_{iH}$ as well.
+
+Thus the defective cone meets none of the four real forms or the centre: every degenerate element of a real form or of the centre is scalar, and the defective part of the discriminant cone lies over the nonzero isotropic vectors of the vector subspace.
 
 ## Matrix Readings
 
@@ -183,7 +281,7 @@ $$
 \mathcal{S}=\mathbb{C}e_t\oplus\{V\in\mathbb{B}_V:V^2=0\}.
 $$
 
-On the scalar line $\vec Q=0$, the minimal polynomial is $X-Q_t$ and the element is semisimple. On the defective cone $\vec Q\neq0$, the element is $Q_t e_t+V$ with $V^2=0$, its minimal polynomial is $(X-Q_t)^2$, and left multiplication is not diagonalisable; in the Pauli models it has one $2\times2$ Jordan block in the $M_2$ representation and Jordan type $(2,2)$ in the $4\times4$ regular representations. The degenerate elements of the Hermitian subspace are the real scalars; those of the anti-Hermitian subspace are the imaginary scalars.
+On the scalar line $\vec Q=0$, the minimal polynomial is $X-Q_t$ and the element is semisimple. On the defective cone $\vec Q\neq0$, the element is $Q_t e_t+V$ with $V^2=0$, its minimal polynomial is $(X-Q_t)^2$, and left multiplication is not diagonalisable; in the Pauli models it has one $2\times2$ Jordan block in the $M_2$ representation and Jordan type $(2,2)$ in the $4\times4$ regular representations. The degenerate elements of the Hermitian and quaternion subspaces are the real scalars; those of the anti-Hermitian and anti-quaternion subspaces are the imaginary scalars; the whole centre is degenerate. The defective cone lies over the nonzero isotropic vectors of the vector subspace and meets none of the four real forms or the centre.
 
 ## Summary of Notation
 

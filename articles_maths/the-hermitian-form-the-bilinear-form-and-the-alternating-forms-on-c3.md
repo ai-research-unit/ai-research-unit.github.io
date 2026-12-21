@@ -142,3 +142,4 @@ The space $\Lambda^{2}(\mathbb{C}^{3})^{*}$ is therefore identified with $(\math
 - [The Sesquilinear Forms on $\mathbb{C}^{3}$](the-sesquilinear-forms-on-c3.html), for the general theory of sesquilinear forms.
 - [The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$](the-exterior-algebra-and-the-cross-product-on-c3.html), for the exterior algebra and the cross product.
 - [The Realification of $\mathbb{C}^{3}$](the-realification-of-c3.html), for the real and imaginary parts and the inertias.
+- [The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$](the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html), for $B$ as the diagonal of the biquaternion discriminant square.

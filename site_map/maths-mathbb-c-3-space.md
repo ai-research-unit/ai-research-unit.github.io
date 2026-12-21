@@ -68,6 +68,8 @@
 
 <a href="../articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c3.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
 
+<a href="../articles_maths/the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html">The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$</a>
+
 <a href="../articles_maths/the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>
 
 <a href="../articles_maths/the-affine-and-polynomial-automorphisms-of-c3.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$</a>

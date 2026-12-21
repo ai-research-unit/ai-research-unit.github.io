@@ -80,7 +80,7 @@
 
 <a href="../articles_maths/the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>
 
-#### Spectrality in the Biquaternion Algebra
+#### Radiality in the Biquaternion Algebra
 <a href="../articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/radial-elements-in-the-biquaternion-algebra.html">Radial Elements in the Biquaternion Algebra</a>

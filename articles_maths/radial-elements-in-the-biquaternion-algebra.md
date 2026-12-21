@@ -8,7 +8,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the regular case $B\neq0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the spectral decomposition, the parametrisation of the regular set, the Hermitian and anti-Hermitian slices, and the matrix readings.
+introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the regular case $B\neq0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the spectral decomposition, the parametrisation of the regular set, the six remarkable subspaces, and the matrix readings.
 
 The complementary case is *Non-Radial Elements in the Biquaternion Algebra*. The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
@@ -155,7 +155,9 @@ $$
 
 The pair $(B,Z)$ is determined up to the simultaneous sign change $(B,Z)\mapsto(-B,-Z)$, and $Z=-i\vec Q/B$ is the root of $e_t$ attached to the direction of $\vec Q$.
 
-## The Hermitian and Anti-Hermitian Subspaces
+## The Six Remarkable Subspaces
+
+The regular condition $B\neq0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On the four real forms the condition reduces to non-scalarity; on the centre it is empty; on the vector subspace it is the complement of the isotropic cone.
 
 ### The Hermitian Subspace
 
@@ -165,13 +167,13 @@ $$
 \tilde Q=Q_te_t+i\vec a,\qquad Q_t\in\mathbb{R},\quad \vec a\in\mathbb{R}^3 .
 $$
 
-Its discriminant square is $B^2=-\lVert\vec a\rVert^2$. Hence it is Radial exactly when $\vec a\neq0$. Choosing $B=i\lVert\vec a\rVert$, the spectrum is
+Its discriminant square is $B^2=-\lVert\vec a\rVert^2$, which is real and non-positive. Hence it is Radial exactly when $\vec a\neq0$, that is exactly when $\tilde Q$ is not a real scalar. Choosing $B=i\lVert\vec a\rVert$, the spectrum is
 
 $$
 \lambda_\pm=Q_t\pm\lVert\vec a\rVert,
 $$
 
-a pair of distinct real numbers. Thus the regular Hermitian elements are the non-scalar Hermitian elements, and their two eigenvalues are real and distinct.
+a pair of distinct real numbers. Thus the regular Hermitian elements are the non-scalar Hermitian elements, and their two eigenvalues are real and distinct. The regular set meets $\mathbb{B}_{\Psi}$ in $\mathbb{B}_{\Psi}\setminus\mathbb{R}e_t$.
 
 For the branch $B=i\lVert\vec a\rVert$ the spectral projectors are
 
@@ -180,7 +182,7 @@ Z=-\frac{i\vec a}{\lVert\vec a\rVert},\qquad
 P_\pm=\frac{e_t\pm Z}{2}\in\mathbb{B}_{\Psi},
 $$
 
-and choosing the other branch replaces $Z$ by $-Z$ and interchanges the two labels.
+and choosing the other branch replaces $Z$ by $-Z$ and interchanges the two labels. Here $Z^2=e_t$ and $Z$ lies in the imaginary vector triple of $\mathbb{B}_{\Psi}$.
 
 ### The Anti-Hermitian Subspace
 
@@ -190,15 +192,112 @@ $$
 \tilde Q=ire_t+\vec b,\qquad r\in\mathbb{R},\quad \vec b\in\mathbb{R}^3 .
 $$
 
-Its discriminant square is $B^2=\lVert\vec b\rVert^2$, so it is Radial exactly when $\vec b\neq0$. Choosing $B=\lVert\vec b\rVert$, the spectrum is
+Its discriminant square is $B^2=\lVert\vec b\rVert^2$, a real non-negative number, so it is Radial exactly when $\vec b\neq0$, again exactly when $\tilde Q$ is not a scalar element of its real form. Choosing $B=\lVert\vec b\rVert$, the spectrum is
 
 $$
 \lambda_\pm=i(r\pm\lVert\vec b\rVert),
 $$
 
-a pair of distinct purely imaginary numbers. Thus the regular anti-Hermitian elements are the non-scalar anti-Hermitian elements, and their two eigenvalues are purely imaginary and distinct.
+a pair of distinct purely imaginary numbers. Thus the regular anti-Hermitian elements are the non-scalar anti-Hermitian elements, and their two eigenvalues are purely imaginary and distinct. The regular set meets $\mathbb{B}_{\Phi}$ in $\mathbb{B}_{\Phi}\setminus i\mathbb{R}e_t$.
 
-In both real forms the condition $B\neq0$ is simply the vanishing of the vector part failing, i.e. non-scalarity. The regular set meets the Hermitian subspace in $\mathbb{B}_{\Psi}\setminus\mathbb{R}e_t$ and the anti-Hermitian subspace in $\mathbb{B}_{\Phi}\setminus i\mathbb{R}e_t$.
+With the same branch, $Z=-i\vec b/\lVert\vec b\rVert$ satisfies $Z^2=e_t$ and the projectors $P_\pm=(e_t\pm Z)/2$ are the spectral projectors of $\tilde Q$; they lie in the Hermitian subspace $\mathbb{B}_{\Psi}$, as the spectral idempotents of an anti-Hermitian element do. Choosing the other branch replaces $Z$ by $-Z$ and interchanges the labels.
+
+### The Centre Subspace
+
+The centre subspace is
+
+$$
+\mathbb{B}_C=\mathbb{C}e_t=\{\tilde Q=Q_te_t:Q_t\in\mathbb{C}\}.
+$$
+
+Its vector part vanishes, so $B^2(\tilde Q)=0$ and $B(\tilde Q)=0$ for every $\tilde Q\in\mathbb{B}_C$. The centre contains no Radial element:
+
+$$
+\mathbb{B}_C\cap\{\tilde Q\in\mathbb{B}:B\neq0\}=\varnothing .
+$$
+
+Every scalar element is semisimple with characteristic and minimal polynomial $X-Q_t$ and single eigenvalue $Q_t$; its failure to be Radial is the coalescence of a single eigenvalue with itself, not a defect of diagonalisability. In the language of the discriminant cone, the whole centre is the scalar part of $\mathcal{S}$.
+
+### The Vector Subspace
+
+An element of the vector subspace is
+
+$$
+\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\in\mathbb{B}_V,\qquad Q_k\in\mathbb{C}.
+$$
+
+On it $B^2=Q_x^2+Q_y^2+Q_z^2$ is the isotropic quadratic form of the standard bilinear form on $\mathbb{C}^{3}$ under the coordinate identification $\iota(\vec Q)=(Q_x,Q_y,Q_z)$. Hence $\tilde Q$ is Radial exactly when
+
+$$
+Q_x^2+Q_y^2+Q_z^2\neq0,
+$$
+
+that is, exactly when its image lies off the isotropic cone $\mathcal{C}$ of $\mathbb{C}^{3}$:
+
+$$
+\{\tilde Q\in\mathbb{B}_V:B\neq0\}
+=\mathbb{B}_V\setminus\iota^{-1}(\mathcal{C}).
+$$
+
+The origin lies on $\mathcal{C}$ and is Non-Radial. For a Radial vector the scalar part is zero, $B\neq0$, and the spectrum is the opposite pair $\lambda_\pm=\pm iB$. The spectral projectors are again $P_\pm=(e_t\pm Z)/2$ with $Z=-i\vec Q/B$ satisfying $Z^2=e_t$; now $Z$ is a pure vector proportional to $\vec Q$. In the direction form, every Radial pure vector is uniquely $\vec Q=B\vec\zeta$ with $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$; a Non-Radial nonzero pure vector has $\vec Q^2=0$ and is nilpotent, as in *Non-Radial Elements in the Biquaternion Algebra*.
+
+### The Quaternion Subspace
+
+An element of the quaternion subspace is an ordinary real quaternion
+
+$$
+\tilde Q=q_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z,\qquad q_t,q_x,q_y,q_z\in\mathbb{R}.
+$$
+
+Writing $\vec q=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, its discriminant square is
+
+$$
+B^2=\lVert\vec q\rVert^2\ge0 ,
+$$
+
+the positive-definite Euclidean form on the real vector part. It is Radial exactly when $\vec q\neq0$, i.e. exactly when $\tilde Q$ is not a real scalar. Choosing the non-negative branch $B=\lVert\vec q\rVert$, the spectrum is the complex-conjugate pair
+
+$$
+\lambda_\pm=q_t\pm i\lVert\vec q\rVert,
+$$
+
+which is non-real and distinct for every Radial quaternion. The spectral projectors are $P_\pm=(e_t\pm Z)/2$ with
+
+$$
+Z=-\frac{i\vec q}{\lVert\vec q\rVert},\qquad Z^2=e_t ,
+$$
+
+and they lie in $\mathbb{B}_{\Psi}$. The regular set meets $\mathbb{B}_H$ in $\mathbb{B}_H\setminus\mathbb{R}e_t$.
+
+### The Anti-Quaternion Subspace
+
+An element of the anti-quaternion subspace is
+
+$$
+\tilde Q=i(q_t'e_t+q_x'\vec e_x+q_y'\vec e_y+q_z'\vec e_z),\qquad q_t',q_x',q_y',q_z'\in\mathbb{R}.
+$$
+
+Writing $\vec q'=q_x'\vec e_x+q_y'\vec e_y+q_z'\vec e_z$, its discriminant square is
+
+$$
+B^2=-\lVert\vec q'\rVert^2\le0 ,
+$$
+
+the negative-definite form on the real vector part. It is Radial exactly when $\vec q'\neq0$, i.e. exactly when $\tilde Q$ is not an imaginary scalar. Choosing $B=i\lVert\vec q'\rVert$, the spectrum is
+
+$$
+\lambda_\pm=iq_t'\pm iB=iq_t'\mp\lVert\vec q'\rVert,
+$$
+
+that is the two values $iq_t'\pm\lVert\vec q'\rVert$; they are distinct and differ by $2\lVert\vec q'\rVert$ in the real direction, with common imaginary part $q_t'$. The spectral projectors are again $P_\pm=(e_t\pm Z)/2$ with
+
+$$
+Z=-\frac{i\vec q'}{\lVert\vec q'\rVert},\qquad Z^2=e_t ,
+$$
+
+which lie in $\mathbb{B}_{\Psi}$. The regular set meets $\mathbb{B}_{iH}$ in $\mathbb{B}_{iH}\setminus i\mathbb{R}e_t$.
+
+Thus the four real forms meet the regular set in their non-scalar parts, the centre meets it in nothing, and the vector subspace meets it in the complement of the isotropic cone.
 
 ## Matrix Readings
 
@@ -227,7 +326,7 @@ $$
 P_\pm=\frac{e_t\pm Z}{2},\qquad Z=-\frac{i}{B}\vec Q,\qquad Z^2=e_t,
 $$
 
-and $\tilde Q=(Q_t+iB)P_++(Q_t-iB)P_-$. Every regular element is uniquely $Q_te_t+B\vec\zeta$ with $B\neq0$ and $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$. On $\mathbb{B}_{\Psi}$ regularity is non-scalarity and gives two distinct real eigenvalues; on $\mathbb{B}_{\Phi}$ it is non-scalarity and gives two distinct purely imaginary eigenvalues.
+and $\tilde Q=(Q_t+iB)P_++(Q_t-iB)P_-$. Every regular element is uniquely $Q_te_t+B\vec\zeta$ with $B\neq0$ and $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$. On $\mathbb{B}_{\Psi}$ regularity is non-scalarity and gives two distinct real eigenvalues; on $\mathbb{B}_{\Phi}$ it is non-scalarity and gives two distinct purely imaginary eigenvalues. The centre contains no regular element; on $\mathbb{B}_V$ the regular set is the complement of the isotropic cone, with spectrum $\pm iB$; on $\mathbb{B}_H$ and $\mathbb{B}_{iH}$ regularity is non-scalarity again, with spectra $q_t\pm i\lVert\vec q\rVert$ and $iq_t'\pm\lVert\vec q'\rVert$ respectively.
 
 ## Summary of Notation
 

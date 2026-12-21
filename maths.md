@@ -7396,6 +7396,9 @@
 <a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c3.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
 <!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the quadric cone in $\mathbb{C}^{3}$; its image in $\mathbb{CP}^{2}$, a smooth conic $\mathbb{CP}^{1}$; the real picture; the comparison with the null quadric of the split-complex and split-quaternion algebras. -->
 
+<a href="articles_maths/the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html">The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$</a>
+<!-- the vector subspace of the biquaternion algebra identified with $\mathbb{C}^{3}$; the discriminant square $B^2$ as the diagonal of the standard bilinear form; the discriminant cone as the isotropic cone; Radial and Non-Radial as complement and cone; the real and imaginary parts; the sign under $J$ and the contrast with the Hermitian form. -->
+
 <a href="articles_maths/the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>
 <!-- the homogeneous coordinates; the charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{2}$ as the space of complex lines in $\mathbb{C}^{3}$; the Fubini–Study metric and its Kähler form. -->
 
@@ -7619,7 +7622,7 @@
 <a href="articles_maths/the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>
 <!-- the table and comparison of the four algebraic norms: the four letters and coordinate expressions, the Gram matrices, the inertias, the null sets, the fields of values, the separation of multiplicativity and definiteness, and the Hurwitz comparison. -->
 
-#### Spectrality in the Biquaternion Algebra
+#### Radiality in the Biquaternion Algebra
 <a href="articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>
 <!-- The scalar $B$ whose square is $Q_x^2+Q_y^2+Q_z^2$, with its coordinate and vector forms, the identity $\vec Q^2=-B^2e_t$, the characteristic polynomial $X^2-2Q_tX+Q_t^2+B^2$ and its discriminant $-4B^2$, the eigenvalues $Q_t\pm iB$, the zero set and its parametrisation, the restrictions to the Hermitian and anti-Hermitian subspaces, and the readings in the Pauli representations. -->
 
