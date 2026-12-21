@@ -96,7 +96,7 @@ so that $\vec e_x\wedge\vec e_y=\vec e_z$ and the structure constants are the Le
 | $\mathfrak{h}$ | Cartan subalgebra | $\mathbb{B}_C$ read over $\mathbb{R}$, basis $e_t,ie_t$; equally $\operatorname{span}\{e_t,i\vec e_z\}$ | $2$ | $(0,0,2)$ |
 | $\mathfrak{b}_0$ | Borel of $\mathfrak{sl}(2,\mathbb{R})$ | $\operatorname{span}\{i\vec e_x,\ \vec e_y+i\vec e_z\}$; the second generator is nilpotent | $2$ | $(1,0,1)$ |
 | $\mathfrak{b}$ | Borel of $\mathfrak{gl}(2,\mathbb{R})$ | $\operatorname{span}\{e_t,\ i\vec e_x,\ \vec e_y+i\vec e_z\}$ | $3$ | $(1,0,2)$ |
-| $\mathfrak{n}$ | maximal nilpotent | $\mathbb{R}(\vec e_y+i\vec e_z)$, or $\mathbb{R}(\vec e_y+i\vec e_x)$; both are Non-Invertible | $1$ | $(0,0,1)$ |
+| $\mathfrak{n}$ | maximal nilpotent | $\mathbb{R}(\vec e_y+i\vec e_z)$, or $\mathbb{R}(\vec e_y+i\vec e_x)$; both are Non-Regular | $1$ | $(0,0,1)$ |
 
 The bracket identity $[i\vec e_x,\vec e_y+i\vec e_z]=\vec e_y+i\vec e_z$ is what makes $\mathfrak{b}_0$ a Borel: the nilpotent line is the eigenspace of the semisimple generator $i\vec e_x$ with eigenvalue one.
 

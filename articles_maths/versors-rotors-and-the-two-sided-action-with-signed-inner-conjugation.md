@@ -9,7 +9,7 @@ The Clifford algebra, the fundamental relation and the parity grading are from *
 
 ## Versors
 
-### Products of Invertible Vectors
+### Products of Regular Vectors
 
 **Definition.** A **versor** is an element of $\mathrm{Cl}(V,\mathfrak{Q})$ of the form
 

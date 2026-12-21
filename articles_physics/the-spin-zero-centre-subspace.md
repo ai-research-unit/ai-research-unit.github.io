@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 This entry reads the first of the three carriers in detail: the fixed line, the centre, and the complex number that a scalar field carries at each event. The mathematics is one short article and its two companions, and it answers four questions. Which subspace is fixed by every rotation. How many real dimensions it has and how many its closure has. What the norm does on it. What its spectrum is. The answers are the smallest numbers in the whole classification, and they are also the sharpest: the carrier has one real dimension, its closure two, the norm vanishes at one point only, and the spectrum has one value with multiplicity two.
 
@@ -29,18 +29,18 @@ The third objection is that spin zero is a gap in the classification rather than
 
 The letters. The algebra is $\mathbb{B}$, real of dimension eight, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$. The central imaginary is $i$, commuting with the units and satisfying $i^{2}=-e_t$; an element is $\tilde Q=Q_te_t+\vec Q$ with $Q_{\imath}$ complex. The star is ${}^{*}$, the natural conjugation is ${}^{\natural}$, the norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and $\mathrm{Sc}$ is the scalar part. The centre is $\mathbb{B}_C=\mathbb{C}e_t$; the carrier is the real line $\mathbb{R}e_t$; the sectors are $\mathbb{B}_\Psi=\{X^{*}=X\}$ and $\mathbb{B}_\Phi=\{X^{*}=-X\}$, the second being the material sector. The group of invertibles is $G=\{u:uu^{*}=e_t\}\cong\mathrm{U}(2)$, a unit real axis is $\vec u$, the generator is $A(\vec u)=\tfrac12\vec u$, and a rotor is $\tilde u=\cos\tfrac\theta2\,e_t+\sin\tfrac\theta2\,\vec u$. A scalar field value is $\Xi_t e_t$ with $\Xi_t$ complex, and its polar form is $\Xi_t=\varrho e^{i\theta_{\mathrm{pha}}}$.
 
-Boundaries. The carrier, the closure, the character theorem, the two numbers and the multiplicity are *Introduction to the Spin-Zero Centre Subspace*; the norm, the two real forms, the isotropic lines and the polar form are *The Spin-Zero Centre Subspace and Invertibility*; the double eigenvalue, the degenerate cone and the sector placement are *The Spin-Zero Centre Subspace and the Radial Split*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the two predicates and the four strata are *Relations between the N Norm and the Invertible and Radial Strata*; the multiplicativity of the norm and its vanishing on the non-invertible elements are *Invertibility and Non-Invertibility in the Biquaternion Algebra*. The physics is read from *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module*, *The Central Scalar Field: Classical Dynamics in the Biquaternion Centre*, *The Centre of the Biquaternion Algebra as the Classical Sector*, *The Extension of the Central Phase: The Centre Bounds the Symmetry Group* and *The Higgs Mechanism in Biquaternionic Form*. The other two carriers are read in *The Spin-Half Spaces* and *Introduction to the Spin-One Anti-Hermitian Subspace*, and the doubling of the phase belongs to *The Quadratic Map and the Singular Sets*. No dynamics, no potential, no mass value and no quantum postulate appear below.
+Boundaries. The carrier, the closure, the character theorem, the two numbers and the multiplicity are *Introduction to the Spin-Zero Centre Subspace*; the norm, the two real forms, the isotropic lines and the polar form are *The Spin-Zero Centre Subspace and the Regular Split*; the double eigenvalue, the degenerate cone and the sector placement are *The Spin-Zero Centre Subspace and the Radial Split*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the two predicates and the four strata are *Relations between the N Norm and the Regular and Radial Strata*; the multiplicativity of the norm and its vanishing on the non-invertible elements are *Regularity and Non-Regularity in the Biquaternion Algebra*. The physics is read from *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module*, *The Central Scalar Field: Classical Dynamics in the Biquaternion Centre*, *The Centre of the Biquaternion Algebra as the Classical Sector*, *The Extension of the Central Phase: The Centre Bounds the Symmetry Group* and *The Higgs Mechanism in Biquaternionic Form*. The other two carriers are read in *The Spin-Half Spaces* and *Introduction to the Spin-One Anti-Hermitian Subspace*, and the doubling of the phase belongs to *The Quadratic Map and the Singular Sets*. No dynamics, no potential, no mass value and no quantum postulate appear below.
 
 ## The Source Table
 
 | mathematical content | source article |
 | --- | --- |
 | the fixed line, the two propositions on the fixed space, the character theorem, the trivial action and the two numbers, the multiplicity two, the exclusion of a corner | [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html) |
-| the norm $Q_t^{2}$ on the centre, the null locus, the two real forms of inertia $(1,1)$, the isotropic lines, the polar form $Q_t\mu$ | [The Spin-Zero Centre Subspace and Invertibility](../articles_maths/the-spin-zero-centre-subspace-and-invertibility.html) |
+| the norm $Q_t^{2}$ on the centre, the null locus, the two real forms of inertia $(1,1)$, the isotropic lines, the polar form $Q_t\mu$ | [The Spin-Zero Centre Subspace and the Regular Split](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html) |
 | the double eigenvalue, the degenerate cone, the centre as the part of the cone with vanishing vector part, the stratum $\Sigma_{10}$ | [The Spin-Zero Centre Subspace and the Radial Split](../articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html) |
 | the list of three carriers, the criterion of the weight string, the four closure rules | [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
-| the two predicates, the four strata and the placement of the carriers among them | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
-| the multiplicativity of the norm and its vanishing exactly on the elements without an inverse | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the two predicates, the four strata and the placement of the carriers among them | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the multiplicativity of the norm and its vanishing exactly on the elements without an inverse | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
 | the simple module $\mathbb{C}^{2}$, every module a sum of copies of it, the multiplicity as the complex dimension | [The Category of Modules](../articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html) |
 
 The three rows that own the carrier. The first row states the subspace and the action, the second states the first predicate, and the third states the second. The other four supply what those three use: the place of the carrier in the list of three, the sector notation that places it among the four regions, the multiplicativity that turns the vanishing of the norm into a statement about invertibility, and the classification of the modules that excludes a module of odd complex dimension.
@@ -59,7 +59,7 @@ The norm. $N(Q_te_t)=Q_t^{2}$, whose zero locus in the centre is the origin alon
 
 The spectrum predicate. $B^{2}(Q_te_t)=0$ identically, so $\eta_{\pm}=Q_t$ and the whole centre lies in the Non-Radial cone.
 
-The sector. Away from the origin the carrier lies in $\Sigma_{10}$, the scaled unipotent stratum: Invertible and Non-Radial. It meets the nilpotent stratum $\Sigma_{00}$ at the origin and meets neither the scaled idempotent stratum $\Sigma_{01}$ nor the apotent stratum $\Sigma_{11}$.
+The sector. Away from the origin the carrier lies in $\Sigma_{10}$, the scaled unipotent stratum: Regular and Non-Radial. It meets the nilpotent stratum $\Sigma_{00}$ at the origin and meets neither the scaled idempotent stratum $\Sigma_{01}$ nor the apotent stratum $\Sigma_{11}$.
 
 The polar form. $Q_t=\varrho e^{i\theta_{\mathrm{pha}}}$ gives $N=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$, so the amplitude is the square root of $\lvert N\rvert$ and the phase is half the argument of $N$.
 
@@ -117,7 +117,7 @@ Why it is not a corner. A corner of an axis is a set $\tilde\Pi_{\mathrm{id},\ep
 
 **The multiplicity.** The centre contains the carrier twice: $\mathbb{R}e_t$ and $\mathbb{R}(ie_t)$ are each fixed pointwise, and they are the real and imaginary parts of one complex line. The multiplicity belongs to the space and not to the carrier. The module is one real dimension, the space is two, and the factor of two is the price of reading a real space complexly. It is the first appearance of a number that returns twice more, in the double eigenvalue and in the two real modes of the vacuum.
 
-## Why Every Invertible Fixes It
+## Why Every Regular Fixes It
 
 The proposition. For every invertible $u$ and every real $t$,
 
@@ -193,7 +193,7 @@ and the whole centre lies in the Non-Radial cone. The element satisfies the rela
 
 Degenerate and not defective. A double eigenvalue usually invites the question of whether the element can be separated into two independent directions. For a central element the question does not arise: the element does not mix any two directions, because it does not move anything at all. The multiplicity two is the multiplicity of the two-dimensional real space over the one-dimensional complex one, the same factor of two as before.
 
-The sector. With the two predicates taken together, a nonzero central element is Invertible and Non-Radial, so the centre away from the origin lies in $\Sigma_{10}$. At the origin both predicates fail, so the origin lies in $\Sigma_{00}$, which is the one point all three carriers share. The centre meets neither $\Sigma_{01}$ nor $\Sigma_{11}$, and the reason is structural: the vector part vanishes on it, and it is the vector part that both the second predicate and the mass-in-motion sector require.
+The sector. With the two predicates taken together, a nonzero central element is Regular and Non-Radial, so the centre away from the origin lies in $\Sigma_{10}$. At the origin both predicates fail, so the origin lies in $\Sigma_{00}$, which is the one point all three carriers share. The centre meets neither $\Sigma_{01}$ nor $\Sigma_{11}$, and the reason is structural: the vector part vanishes on it, and it is the vector part that both the second predicate and the mass-in-motion sector require.
 
 **The reading. The two predicates disagree maximally on this carrier, and they agree nowhere else so sharply.** The norm separates the points of the centre; the spectrum does not separate anything. A scalar field therefore has a mass, in the sense that its norm is a nonzero function of the value, and no internal spectrum, in the sense that its value cannot be split into components. The combination is the algebraic form of the sentence that a scalar has a mass and no polarisation.
 
@@ -355,7 +355,7 @@ The scalar is material only by a declaration of phase. The centre meets each sec
 
 The algebraic norm is not the modulus. $N(\Xi_t e_t)=\Xi_t^{2}$ is complex, multiplicative and two-to-one; $\lvert\Xi_t\rvert^{2}$ is the Hermitian square, real and non-negative. The warrant is $N(-\Xi_t)=N(\Xi_t)$ and $(\Xi_t e_t)(\Xi_t e_t)^{*}=\lvert\Xi_t\rvert^{2}e_t$. The boundary is that the algebra's quadratic form is the right object for invertibility and the wrong one for probability.
 
-A scalar has a mass and no spectrum. Every nonzero central element is Invertible and Non-Radial, so the centre away from the origin is $\Sigma_{10}$. The warrant is the vanishing of the vector part. The boundary is that mass here means a nonzero norm and not a dynamical mass, which is a parameter of the equation.
+A scalar has a mass and no spectrum. Every nonzero central element is Regular and Non-Radial, so the centre away from the origin is $\Sigma_{10}$. The warrant is the vanishing of the vector part. The boundary is that mass here means a nonzero norm and not a dynamical mass, which is a parameter of the equation.
 
 A scalar is a value and not a ray of the module. The simple module of the algebra is $\mathbb{C}^{2}$ and the Lorentz action on it is irreducible, so it contains no fixed complex line, and no module of complex dimension one exists; the scalar is a value of its own carrier and never a state of the defining module. The warrant is the triviality of the common fixed space and the classification of the modules. The boundary is that a spin-zero object appears as a singlet of a tensor power and not as a ray of this module.
 
@@ -439,11 +439,11 @@ Spin zero forbids an internal vector and everything built from one: the intrinsi
 ## Further Reading
 
 - [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html), for the fixed line, the character theorem and the two numbers.
-- [The Spin-Zero Centre Subspace and Invertibility](../articles_maths/the-spin-zero-centre-subspace-and-invertibility.html), for the norm on the centre, the two real forms and the polar form.
+- [The Spin-Zero Centre Subspace and the Regular Split](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html), for the norm on the centre, the two real forms and the polar form.
 - [The Spin-Zero Centre Subspace and the Radial Split](../articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html), for the double eigenvalue and the degenerate cone.
 - [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the list of three and the four closure rules.
-- [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the placement of the carriers among them.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the multiplicativity of the norm and its vanishing on the non-invertible elements.
+- [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the placement of the carriers among them.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the multiplicativity of the norm and its vanishing on the non-invertible elements.
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html), for the article this one is the first case of.
 - [The Centre Is Picked Out Five Times, and That Is Why It Is the Classical](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the real line as the classical limit.
 - [The Extension of the Central Phase: The Centre Bounds the Symmetry Group](the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group.html), for centrality as globality and the ceiling at $\mathrm{U}(2)$.

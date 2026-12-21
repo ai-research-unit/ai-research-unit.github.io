@@ -1,3 +1,3 @@
-# __The Invertible Radial Stratum in the Material Sector: Mass in Motion__
+# __The Regular Radial Stratum in the Material Sector: Mass in Motion__
 
-This article has been renamed in the radial/invertible migration. It is now [The Invertible Radial Stratum in the Material Sector: Mass in Motion](the-invertible-radial-stratum-in-the-material-sector-mass-in-motion.html).
+This article has been renamed in the radial/invertible and regular migrations. It is now [The Regular Radial Stratum in the Material Sector: Mass in Motion](the-regular-radial-stratum-in-the-material-sector-mass-in-motion.html).

@@ -21,12 +21,12 @@ Three things are collected in this article, and they are the three that decide h
 | --- | --- |
 | the carrier roster, the three carriers and the closures | [From the Spin to the Carriers and the Closures](../articles_maths/from-the-spin-to-the-carriers-and-the-closures.html) |
 | the spin-half carrier, its plane, its closures and the two ideals | [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html) |
-| the nullity of the idempotent, the plane and the ideals | [The Spin-Half Biquaternion Space and Invertibility](../articles_maths/the-spin-half-biquaternion-space-and-invertibility.html) |
+| the nullity of the idempotent, the plane and the ideals | [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html) |
 | the spectrum of the plane and the square-zero elements | [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html) |
 | the two-sided operators, their composition, adjoint and isometries | [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html) |
 | the one-sided operators and their adjoints | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
-| the zero divisors, the annihilators and the invertibles | [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html) |
-| the norm, Invertibility and the criterion for invertibility | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the zero divisors, the annihilators and the invertibles | [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |
+| the norm, Invertibility and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
 | the involution group and the block decomposition | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 
 ## The Three Carriers and the Carrier of the Informational Sector

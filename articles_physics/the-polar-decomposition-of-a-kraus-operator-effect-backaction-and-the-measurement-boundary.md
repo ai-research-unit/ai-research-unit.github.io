@@ -26,7 +26,7 @@ The projections are idempotents, and in the potency vocabulary a non-trivial one
 | the generalized Cartan pairing on all of $\mathbb{B}$ | [*The Polar Decomposition of a Biquaternion*](../articles_maths/the-polar-decomposition-of-a-biquaternion.html), §*The Isometry Factor* | $\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$, $\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}}$, $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},+,H}\tilde M_{\mathrm{kraus}}$ |
 | the Cartan pairing off the null cone | **The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions**, §*The Statement* | the invertible case, where $\tilde M_{\mathrm{kraus},0}$ is $*$-unitary |
 | the rank-one Hermitian idempotents | [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), §*The Classification of the Idempotents* | the sharp outcome $\tilde M_{\mathrm{kraus}}=\tilde\Pi_{\mathrm{id}}$ and the Bloch form of its projections |
-| the zero-divisor cone | [*Invertibility and Non-Invertibility in the Biquaternion Algebra*](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), §*The Zero Divisor Set* | the boundary where the amplitude loses rank |
+| the zero-divisor cone | [*Regularity and Non-Regularity in the Biquaternion Algebra*](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), §*The Zero Divisor Set* | the boundary where the amplitude loses rank |
 | the Kraus representation and the channel dichotomy | [*Quantum Channels and the Reversible/Irreversible Dichotomy*](quantum-channels-and-the-reversible-irreversible-dichotomy.html), §*The Kraus Representation* | the instrument and channel context |
 | the effect as a Kraus square | [*POVMs and the Positive Cone in Biquaternionic Form*](povms-and-the-positive-cone-in-biquaternionic-form.html), §*The post-measurement state* | $\tilde{\mathcal E}_{\Psi}=\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}$ and the Born weight |
 
@@ -291,7 +291,7 @@ A projective measurement of a two-level system is the pair $\tilde\Pi_{\mathrm{i
 
 ## Weak Measurement and Backaction
 
-### The Invertible Outcome
+### The Regular Outcome
 
 An outcome is **unsharp** when $\tilde M_{\mathrm{kraus}}$ is invertible. Then $\tilde M_{\mathrm{kraus},H}$ is positive definite, $\tilde M_{\mathrm{kraus},0}$ is $*$-unitary, and the effect is positive definite. The post-measurement state is
 
@@ -427,7 +427,7 @@ The channel-level statement is the correction that the polar programme makes to 
 - *The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions*, for the pairing off the null cone and the $*$-unitary factor.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the four-factor word and the action of each factor on the two sectors.
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the rank-one idempotents and the Bloch sphere.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the null cone and its singular locus.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the null cone and its singular locus.
 - [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the Kraus representation, the channel dichotomy, and the dephasing channel.
 - [POVMs and the Positive Cone in Biquaternionic Form](povms-and-the-positive-cone-in-biquaternionic-form.html), for effects, the effect body, and the Born rule.
 - [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html), for the selection problem and the $*$-unitary-versus-idempotent acting element.

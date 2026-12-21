@@ -48,7 +48,7 @@
 
 <a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>
 
-<a href="../articles_maths/relations-between-the-modulus-and-the-invertible-and-radial-strata.html">Relations between the Modulus and the Invertible and Radial Strata</a>
+<a href="../articles_maths/relations-between-the-modulus-and-the-regular-and-radial-strata.html">Relations between the Modulus and the Regular and Radial Strata</a>
 
 <a href="../articles_maths/the-three-strata-of-the-complex-algebra.html">The three strata of the Complex Algebra</a>
 

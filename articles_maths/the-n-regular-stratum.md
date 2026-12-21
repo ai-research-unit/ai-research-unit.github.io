@@ -1,3 +1,3 @@
-# __The Invertible Stratum__
+# __The Regular Stratum__
 
-This article has been renamed in the radial/invertible migration. It is now [The Invertible Stratum](the-invertible-stratum.html).
+This article has been renamed in the radial/invertible and regular migrations. It is now [The Regular Stratum](the-regular-stratum.html).

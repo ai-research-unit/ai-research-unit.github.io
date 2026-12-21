@@ -452,7 +452,7 @@ The framework supplies the algebraic home: the horizon as the zero-divisor cone,
 ## Further Reading
 
 - W. G. Unruh, "Notes on black-hole evaporation," *Physical Review D* **14** (1976) 870–892, for the original Unruh effect.
-- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the two strata of the cone.
+- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the two strata of the cone.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the scale collapse and the two regimes of the word.
 - [Black Hole Thermodynamics in Biquaternionic Form](black-hole-thermodynamics-in-biquaternionic-form.html), for the boundary datum and the area law.
 - P. C. W. Davies, "Scalar production in Schwarzschild and Rindler metrics," *Journal of Physics A* **8** (1975) 609–616, for the independent discovery of the acceleration temperature.

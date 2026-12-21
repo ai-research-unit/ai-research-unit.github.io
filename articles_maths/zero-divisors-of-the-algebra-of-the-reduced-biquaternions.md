@@ -157,4 +157,4 @@ and it is connected, the punctured complex planes being connected.
 - [The Four Products, Their Forms and Their Algebraic Norms](the-four-products-their-forms-and-their-algebraic-norms.html), above this article, for the reduced norm, its multiplicativity and the complex quadrics of the four forms.
 - [Introduction to the Algebra of the Reduced Biquaternions](introduction-to-the-algebra-of-the-reduced-biquaternions.html), above this article, for the maximal ideals and the absence of division.
 - [Annihilators of the Algebra of the Reduced Biquaternions](annihilators-of-the-algebra-of-the-reduced-biquaternions.html), below this article, for the annihilator of an element and the two-sided annihilator of the structure.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), the non-commutative counterpart, for the same object over an algebra with more families.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), the non-commutative counterpart, for the same object over an algebra with more families.

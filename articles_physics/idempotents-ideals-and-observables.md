@@ -300,7 +300,7 @@ The physical reading is the population-and-coherence split. The diagonal corners
 
 The boundary. The four corners are four complex lines of the algebra and not four numbers of a particular state. The names population and coherence belong to the reading of one element in one basis, and a change of root mixes them.
 
-### I.3.h — The Corner Algebra Is Degenerate, and That Is Why a Value Has No Invertible
+### I.3.h — The Corner Algebra Is Degenerate, and That Is Why a Value Has No Regular
 
 Read: inside one ideal the product collapses to a scalar.
 
@@ -429,4 +429,4 @@ In the mathematics corpus. The seven articles of the source table, and *The Latt
 
 In this category. *The Modules: What the Algebra Acts On* takes the carrier that this entry constructs and asks what acts on it. *The Spectrum and the Two Modes* takes the idempotent pair of a general element, which this entry gives only for a root. *States, Observables and the Born Weight* reads the pairing that turns a pair of idempotents into a probability.
 
-The sources of this entry. [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) reads one minimal idempotent as a one-mode vacuum. [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html) is the long treatment of the nilpotent, with the ladder, the BRST complex and the excluded null momentum. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) tests how far the projection reading of a channel can be pushed, and where it fails. The observable and state readings, with their boundaries, are stated here.
+The sources of this entry. [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) reads one minimal idempotent as a one-mode vacuum. [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html) is the long treatment of the nilpotent, with the ladder, the BRST complex and the excluded null momentum. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) tests how far the projection reading of a channel can be pushed, and where it fails. The observable and state readings, with their boundaries, are stated here.

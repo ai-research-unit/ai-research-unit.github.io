@@ -939,6 +939,6 @@ The table compares the three cases; in the split-complex column, $\epsilon$ is t
 - [The Group of Invertibles of the Algebra of the Reduced Biquaternions](the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html), for the topology of the group of invertibles.
 - [Polar Decomposition of Complex Numbers](polar-decomposition-of-complex-numbers.html), for the one-coordinate exponential.
 - [Polar Decomposition of Split-Complex Numbers](polar-decomposition-of-split-complex-numbers.html), for the hyperbolic exponential.
-- *The Complete Polar Decomposition of an Invertible Biquaternion*, for the noncommutative counterpart.
+- *The Complete Polar Decomposition of a Regular Biquaternion*, for the noncommutative counterpart.
 - [Relations between Polar Decomposition and Eigenbasis of a Reduced Biquaternion](relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html), for the relation with the eigenvalue decomposition.
 - [Conventions in Mathematics](algebra-and-element-conventions.html), for the notation.

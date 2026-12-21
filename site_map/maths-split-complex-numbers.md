@@ -68,7 +68,7 @@
 
 <a href="../articles_maths/worked-examples-of-eigenbasis-of-a-split-complex-number.html">Worked Examples of Eigenbasis of a Split-Complex Number</a>
 
-<a href="../articles_maths/relations-between-the-split-norm-and-the-invertible-and-radial-strata.html">Relations between the Split Norm and the Invertible and Radial Strata</a>
+<a href="../articles_maths/relations-between-the-split-norm-and-the-regular-and-radial-strata.html">Relations between the Split Norm and the Regular and Radial Strata</a>
 
 <a href="../articles_maths/the-four-strata-of-the-split-complex-algebra.html">The four strata of the Split-Complex Algebra</a>
 

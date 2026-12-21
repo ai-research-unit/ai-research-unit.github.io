@@ -190,7 +190,7 @@ The comparison is exact. In the semisimple case the Peirce decomposition at the 
 
 **Five elements, one per type, in the order of the three cases, with the decomposition computed from the formulas.**
 
-### A Semisimple Invertible
+### A Semisimple Regular
 
 Take $\tilde Q=2e_t+\vec e_x$. Then $B^2=1$, $B=1$, and
 
@@ -286,7 +286,7 @@ For an invertible element, the additive split gives the multiplicative form $\ti
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the spectral frame, the root and the eigenbasis.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the defective set, the support idempotents and the Jordan basis.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce decomposition, the corners and the mixed generators.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the invertibles, the zero divisors and their two strata.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the invertibles, the zero divisors and their two strata.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for the general theorem, its uniqueness and the multiplicative form.
 - [The Eigenvalue Decomposition in a Jordan Algebra](the-eigenvalue-decomposition-in-a-jordan-algebra.html), for the spectral idempotents read as Peirce idempotents.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the Jordan block behind the defective case.

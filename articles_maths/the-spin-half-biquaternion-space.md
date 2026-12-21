@@ -234,7 +234,7 @@ The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\
 ## Further Reading
 
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html), for the series $\mathbb{B}\cong V_1\oplus V_0$, the two projectors and the label of the slot
-- [The Spin-Half Biquaternion Space and Invertibility](the-spin-half-biquaternion-space-and-invertibility.html), for the nullity of the plane and of the ideals, and the pairing of the two halves
+- [The Spin-Half Biquaternion Space and the Regular Split](the-spin-half-biquaternion-space-and-the-regular-split.html), for the nullity of the plane and of the ideals, and the pairing of the two halves
 - [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html), for the spectrum $\{0,\lambda\}$ of the plane and the degenerate plane inside an ideal
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers, the spin table and the four closures
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents, the minimality and the splitting of the algebra

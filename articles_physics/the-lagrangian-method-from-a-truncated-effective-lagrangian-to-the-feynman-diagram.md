@@ -217,7 +217,7 @@ It is not exact as a whole. Stage $2$ is exact and each order is exact; the sum 
 
 It is not the only route. A lattice evaluates the same integral without expanding. The method's claim is not that every question is answered by diagrams; it is that the questions it answers, it answers in one fixed order, with the errors of truncation located.
 
-## The First Boundary: The Quadratic Part Is Not Invertible
+## The First Boundary: The Quadratic Part Is Not Regular
 
 Three places, one per section, and the first is the free theory's own. A gauge field's quadratic kernel has a zero eigenvalue, and the zero mode is the orbit. For the connection, the unfixed kernel is $p^{2}\delta_{\imath\jmath}-p_{\imath}p_{\jmath}$, and it annihilates the momentum itself,
 

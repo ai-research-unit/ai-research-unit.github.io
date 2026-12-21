@@ -30,7 +30,7 @@ The modules over the algebra are [The Category of Modules over the Quaternion Al
 
 **Remark (the carrier is the whole algebra).** The reader who insists that a carrier is a left ideal that is minimal among the non-zero ones will say that $\mathbb{H}$ carries the space $\mathbb{H}$ itself, and he will be right in a sense that costs the whole construction: the spinor is then the element, the algebra acts on it faithfully and irreducibly, and the "spinor space" is four-dimensional and is the algebra. What is lost is the properness, and with the properness the whole of the Peirce calculus: there is no corner, no off-diagonal space and no pair of conjugate carriers.
 
-## The Chirality Projector Is Invertible
+## The Chirality Projector Is Regular
 
 **Proposition (the projector of the complexified block is, over $\mathbb{R}$, an automorphism).** Let $\tilde u$ be a unit vector and $\tilde e_+=\tfrac12(e_t+\vec u)$ the grading projector of the biquaternion block. Over $\mathbb{R}$ the element $\tilde e_+$ is invertible, of norm $\tfrac12$, and the left multiplication $L_{\tilde e_+}$ is an isomorphism of $\mathbb{H}$.
 

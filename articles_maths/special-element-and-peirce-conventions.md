@@ -10,18 +10,18 @@ The article assumes *Algebra and Element Conventions*, whose §*The Conjugations
 
 **No contravariant index appears in this article, and none appears anywhere in the series.** The one metric is the unit metric $\delta_{\mu\nu}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_\mu\varepsilon_\mu$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
 
-## The Two Bits: Invertible and Radial
+## The Two Bits: Regular and Radial
 
 **The names of the two bits.** The strata of the biquaternion algebra use two orthogonal names, the first the norm bit and the second the discriminant bit:
 
 | bit | condition | name | former synonym (article prose only) |
 |---|---|---|---|
-| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Invertible** | N-regular; norm-regular |
-| norm $N$ | $N=0$ | **Non-Invertible** | N-degenerate; norm-degenerate |
+| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Regular** | N-regular; norm-regular |
+| norm $N$ | $N=0$ | **Non-Regular** | N-degenerate; norm-degenerate |
 | discriminant $B^2=Q_x^2+Q_y^2+Q_z^2$ | $B^2\neq0$ | **Radial** | spectrally regular |
 | discriminant $B^2$ | $B^2=0$ | **Non-Radial** | spectrally degenerate; circular |
 
-In every stratum name and slug the invertible word comes first and the radial word second: the Invertible Radial Stratum, the Non-Invertible Radial Stratum, the Invertible Non-Radial Stratum, the Non-Invertible Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged.
+In every stratum name and slug the Regular word comes first and the Radial word second: the Regular Radial Stratum, the Non-Regular Radial Stratum, the Regular Non-Radial Stratum, the Non-Regular Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged. **Invertibility is a property of Regular biquaternions.** An element is invertible in the plain product when it has a two-sided inverse; for the plain product this holds if and only if the element is Regular, and the group of invertibles is the Regular set.
 
 ## The Special Elements: Root, Idempotent and Nilpotent
 
@@ -29,7 +29,7 @@ In every stratum name and slug the invertible word comes first and the radial wo
 
 ### The Potent Tag
 
-The idempotent and the nilpotent are the two ends of one Peirce structure, and the tag says which end. The **potent family** is the idempotents and the nilpotents together, and a member carries its kind as the first word of its subscript: $\mathrm{id}$ for the idempotent, $\mathrm{nil}$ for the nilpotent. The word is used here for that roster and not for a property of an arbitrary element: an element is **potent** in the second sense when some non-zero multiple of it is an idempotent, a nilpotent or a unipotent, and **apotent** when no multiple is, the distinction and its proof being in *The Invertible Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*. The two readings agree on the non-zero nilpotents and on the idempotents, differ on the scaled idempotents and on the unipotents, and *the potent family* names the roster. The case and the accent stay the letter's, as §*The Idempotent Convention* and §*The Nilpotent Convention* fix them: the tilde marks the quaternion and biquaternion layers and nobody else, the capital marks the algebras with a complex or quaternionic factor, and the tilde-free layers write the plain capital.
+The idempotent and the nilpotent are the two ends of one Peirce structure, and the tag says which end. The **potent family** is the idempotents and the nilpotents together, and a member carries its kind as the first word of its subscript: $\mathrm{id}$ for the idempotent, $\mathrm{nil}$ for the nilpotent. The word is used here for that roster and not for a property of an arbitrary element: an element is **potent** in the second sense when some non-zero multiple of it is an idempotent, a nilpotent or a unipotent, and **apotent** when no multiple is, the distinction and its proof being in *The Regular Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*. The two readings agree on the non-zero nilpotents and on the idempotents, differ on the scaled idempotents and on the unipotents, and *the potent family* names the roster. The case and the accent stay the letter's, as §*The Idempotent Convention* and §*The Nilpotent Convention* fix them: the tilde marks the quaternion and biquaternion layers and nobody else, the capital marks the algebras with a complex or quaternionic factor, and the tilde-free layers write the plain capital.
 
 | layer | idempotent | nilpotent |
 |---|---|---|

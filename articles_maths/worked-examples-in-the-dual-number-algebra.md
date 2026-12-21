@@ -215,7 +215,7 @@ $$
 
 matching the coordinate product worked above. The matrix is upper triangular with equal diagonal entries, and $\digamma_{\mathrm{rep}}(1 + \varepsilon) = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$.
 
-### Multiplication by an Invertible Is a Shear
+### Multiplication by a Regular Is a Shear
 
 Let $Q_1 = q_1 + \varepsilon q'_1$ be an invertible element, so $q_1 \neq 0$, and write $s = q'_1/q_1$, giving $Q_1 = q_1(1 + s\varepsilon)$. Acting on $Q_2 = q_2 + \varepsilon q'_2$,
 
@@ -249,7 +249,7 @@ a dilation by $2$ of the sheared point $(2, 8)$.
 
 ## Worked Hyperbolic Elements
 
-### The Two Factors of an Invertible
+### The Two Factors of a Regular
 
 Every unit factors as $Q = q(1 + s\varepsilon)$ with $q \neq 0$ and $s = q'/q$: the real factor $q$ is the scale and $1 + s\varepsilon$ the parabolic factor.
 

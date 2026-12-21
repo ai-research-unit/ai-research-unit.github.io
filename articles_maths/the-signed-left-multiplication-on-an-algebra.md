@@ -86,7 +86,7 @@ and $\Lambda(a)$ commutes with $L(b)$ if and only if $ba = a\alpha(b)$, that is,
 
 The corollary is the sign rule of the grading in operator form: the even left multiplications commute with the signed left multiplications up to the unsigned commutator, and the odd ones up to the anticommutator, which is the statement that $\Lambda$ is a graded map with respect to the induced grading of the operator space.
 
-### The Invertible Signed Left Multiplications
+### The Regular Signed Left Multiplications
 
 **Proposition.** Let $A$ be finite-dimensional. The signed left multiplication $\Lambda(a)$ is invertible in $\operatorname{End}_k(A)$ if and only if $a$ is invertible, and then
 

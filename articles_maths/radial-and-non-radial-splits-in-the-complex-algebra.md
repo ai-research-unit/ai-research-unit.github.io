@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
 
 The complex algebra $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$ is a field of real dimension two. It carries two quadratic conditions on one element. The **modulus squared** is
 
@@ -85,7 +85,7 @@ $$
 
 *Proof.* The equivalence of (1), (2) and (3) is immediate from $\lambda_+-\lambda_-=2ib$ and $\operatorname{disc}p_z=-4b^2$. Two eigenvalues are distinct exactly when their eigenspaces are distinct lines, which gives (4).
 
-**Definition (the Invertible and Radial Strata).** An element is **Radial** when $b\neq0$ and **Non-Radial** when $b=0$. The degenerate set is the real axis $\mathbb{R}\subset\mathbb{C}$.
+**Definition (the Regular and Radial Strata).** An element is **Radial** when $b\neq0$ and **Non-Radial** when $b=0$. The degenerate set is the real axis $\mathbb{R}\subset\mathbb{C}$.
 
 **Remark (the characteristic polynomial reads both invariants).** The constant term of $p_z$ is the modulus squared $|z|^2$, and its discriminant is $-4b^2$. The spectrum therefore carries the modulus in its product, $\lambda_+\lambda_-=|z|^2$, and the spectral condition in its separation, $(\lambda_+-\lambda_-)^2=-4b^2$. The two quadratic conditions of the introduction are the two coefficients of one polynomial.
 
@@ -157,7 +157,7 @@ but the two coefficients are equal: the terms are not separated by the spectrum 
 
 *Proof.* $b\neq0$ gives $|z|^2=t^2+b^2\geq b^2>0$. The converse fails at $z=1$, where $|z|^2=1$ and $b=0$.
 
-**Remark (the asymmetry).** The spectral condition is blind to the real part, so it cannot see the modulus; the modulus sees both coordinates. The Radial set is therefore contained in the modulus-regular set, and the inclusion is strict. The comparison is *Relations between the Modulus and the Invertible and Radial Strata*, and the count of sectors is *The three strata of the Complex Algebra*.
+**Remark (the asymmetry).** The spectral condition is blind to the real part, so it cannot see the modulus; the modulus sees both coordinates. The Radial set is therefore contained in the modulus-regular set, and the inclusion is strict. The comparison is *Relations between the Modulus and the Regular and Radial Strata*, and the count of sectors is *The three strata of the Complex Algebra*.
 
 ## Summary
 
@@ -190,7 +190,7 @@ Every element of $\mathbb{C}$ is semisimple. The minimal polynomial is $X-t$ on 
 ## Further Reading
 
 - [Eigenvalue Decomposition and Eigenbasis of a Complex Number](eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html), for the eigenbasis $(1,-i),(1,i)$, the diagonal form, the idempotents $e_\pm$ and the polar reading.
-- [Relations between the Modulus and the Invertible and Radial Strata](relations-between-the-modulus-and-the-invertible-and-radial-strata.html), for the comparison of $|z|^2$ and $b^2$, the nesting of the two regular sets and the chain of invariants.
+- [Relations between the Modulus and the Regular and Radial Strata](relations-between-the-modulus-and-the-regular-and-radial-strata.html), for the comparison of $|z|^2$ and $b^2$, the nesting of the two regular sets and the chain of invariants.
 - [The three strata of the Complex Algebra](the-three-strata-of-the-complex-algebra.html), for the partition $\Sigma_{11},\Sigma_{10},\Sigma_{00}$ and the empty stratum $\Sigma_{01}$.
 - [Complex Algebra](complex-algebra.html), for the definition, the conjugation and the real and imaginary subspaces.
 - [$M_2(\mathbb{R})$ Cayley Representation](m2r-cayley-representation.html), for the Cayley matrix, its determinant and its trace.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 The spin-one carrier is the vector part $\mathfrak{k}$ and its closure is the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$. This article computes the second predicate on the closure and on the carrier.
 
@@ -12,7 +12,7 @@ The spectrum has a shape of its own here. Both eigenvalues are purely imaginary,
 
 The article ends by comparing the degenerate loci of the three carriers. On the centre the spectrum is degenerate everywhere and the norm is regular; on the plane the norm is degenerate everywhere and the spectrum is regular; on the vector part both are regular away from the origin. On the closure the two degenerate loci are disjoint except at the origin, which is a sharper statement than the carrier comparison and is proved below.
 
-The companion article is *The Spin-One Anti-Hermitian Subspace and Invertibility*, where the first predicate is computed: the norm there is indefinite of inertia $(3,1)$ with a cone of real dimension $3$. The subspace itself is *Introduction to the Spin-One Anti-Hermitian Subspace*. The predicates and the four strata are defined in *Relations between the N Norm and the Invertible and Radial Strata*.
+The companion article is *The Spin-One Anti-Hermitian Subspace and the Regular Split*, where the first predicate is computed: the norm there is indefinite of inertia $(3,1)$ with a cone of real dimension $3$. The subspace itself is *Introduction to the Spin-One Anti-Hermitian Subspace*. The predicates and the four strata are defined in *Relations between the N Norm and the Regular and Radial Strata*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. The pure part is $\mathfrak{k}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, an element of it is written $\vec v$ with $\lvert\vec v\rvert^{2}=v_x^{2}+v_y^{2}+v_z^{2}$, and the star is the Hermitian conjugation.
 
@@ -121,9 +121,9 @@ $$
 \bigl(\mathcal N\cap\mathbb{B}_{\Phi}\bigr)\cap\bigl(\mathcal S\cap\mathbb{B}_{\Phi}\bigr)=\{0\}.
 $$
 
-*Proof.* An element of the closure is Non-Invertible when $\lvert\vec v\rvert^{2}=\lambda^{2}$ and Non-Radial when $\lvert\vec v\rvert^{2}=0$. Both hold only when $\lambda=0$ and $\vec v=0$.
+*Proof.* An element of the closure is Non-Regular when $\lvert\vec v\rvert^{2}=\lambda^{2}$ and Non-Radial when $\lvert\vec v\rvert^{2}=0$. Both hold only when $\lambda=0$ and $\vec v=0$.
 
-**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is Non-Invertible ($N=0$) and the non-radial locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
+**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is Non-Regular ($N=0$) and the non-radial locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
 
 **Remark (the four combinations inside the closure).** The closure contains elements of three of the four strata. The elements with a nonzero vector part off the null cone are in $\Sigma_{11}$; the elements of the line away from the origin are in $\Sigma_{10}$; the elements of the null cone with a nonzero vector part are in $\Sigma_{01}$; and the origin is the only element of $\Sigma_{00}$. So the closure is a space in which all four strata are represented, which is not true of any of the three carriers.
 
@@ -188,9 +188,9 @@ On the anti-Hermitian closure the square of the vector part is $\lvert\vec v\rve
 ## Further Reading
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier, the closure and the action on it
-- [The Spin-One Anti-Hermitian Subspace and Invertibility](the-spin-one-anti-hermitian-subspace-and-invertibility.html), for the other predicate on the same space
-- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the definitions of the two predicates and the four strata
+- [The Spin-One Anti-Hermitian Subspace and the Regular Split](the-spin-one-anti-hermitian-subspace-and-the-regular-split.html), for the other predicate on the same space
+- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the definitions of the two predicates and the four strata
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and the quadratic relation
-- [The Invertible Radial Stratum: Apotent Elements](the-invertible-radial-stratum-apotent-elements.html), for the sector in which the carrier away from the origin lies
-- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the sector containing the null cone of the closure
+- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the sector in which the carrier away from the origin lies
+- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the sector containing the null cone of the closure
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

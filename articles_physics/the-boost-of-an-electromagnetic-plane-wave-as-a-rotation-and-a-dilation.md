@@ -52,7 +52,7 @@ $$
 = \omega^2\left(i^2 - \vec u_\Phi\vec u_\Phi\right) = \omega^2\left(-1 + 1\right) = 0,
 $$
 
-because $\vec u_\Phi\vec u_\Phi = -e_t$. The null element is a zero divisor of $\mathbb{B}$ (*Invertibility and Non-Invertibility in the Biquaternion Algebra*, §*The Zero Divisors*, *The Light Cone as the Biquaternion Zero-Divisor Cone*), and this is the algebraic form of the statement that light has no rest frame.
+because $\vec u_\Phi\vec u_\Phi = -e_t$. The null element is a zero divisor of $\mathbb{B}$ (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*, *The Light Cone as the Biquaternion Zero-Divisor Cone*), and this is the algebraic form of the statement that light has no rest frame.
 
 ## The Null Flag and the Flagpole
 

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the massless frequency support is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the massless frequency support is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.
 
 The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. *The Proca Equation in Biquaternionic Polar Variables* decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\vec u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.
 

@@ -12,7 +12,7 @@ The groups are treated here as abstract groups of operators, by their elements, 
 
 ## The Group of Two-Sided Operators
 
-### The Invertible Two-Sided Operators
+### The Regular Two-Sided Operators
 
 **Definition.** The **group of two-sided operators** of the Clifford algebra is
 

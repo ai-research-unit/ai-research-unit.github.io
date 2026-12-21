@@ -170,7 +170,7 @@ $$
 
 **The letter of the norm.** The norm is the letter $N$ of *Norm and Unitary Conventions*, and its value at the element is written $\langle\tilde Q\rangle_{\natural}$ in the computations below, as in the three matrix articles of the group.
 
-**The criterion read on the element.** The condition $\langle\tilde Q\rangle_{\natural}\neq0$ is the invertibility criterion of the algebra, fixed in *The Table of the Four Algebraic Norms*, §*Regular and Degenerate Biquaternions*: the invertibles are exactly the elements of nonzero quaternionic norm. The operator criterion and the element criterion are one criterion, read on two objects, and the same sentence serves the two families.
+**The criterion read on the element.** The condition $\langle\tilde Q\rangle_{\natural}\neq0$ is the invertibility criterion of the algebra, fixed in *The Table of the Four Algebraic Norms*, §*The Qualified Letter Conditions*: the invertibles are exactly the elements of nonzero quaternionic norm. The operator criterion and the element criterion are one criterion, read on two objects, and the same sentence serves the two families.
 
 **The determinant reading.** In the matrix articles the determinant of each operator is $\langle\tilde Q\rangle_{\natural}^{2}$, so the criterion is also $\det L_{\tilde Q}=\det R_{\tilde Q}\neq0$. The square is not an accident: each regular matrix is the identity on one tensor factor and the $2\times2$ model on the other, and its determinant is the square of the $2\times2$ determinant.
 

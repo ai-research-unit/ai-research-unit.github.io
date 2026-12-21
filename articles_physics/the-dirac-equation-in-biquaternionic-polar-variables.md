@@ -9,9 +9,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the lightlike solutions are the elements of $\Sigma_{01}$, the scaled idempotents at $\kappa=2Q_t$, and of $\Sigma_{00}$, the nilpotents.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the lightlike solutions are the elements of $\Sigma_{01}$, the scaled idempotents at $\kappa=2Q_t$, and of $\Sigma_{00}$, the nilpotents.
 
-This article writes the biquaternionic Dirac equation in the polar variables. The word keeps all four factors: the boost and the rotor are both non-trivial, and the equation does not close to two equations. The logarithmic derivative separates into four coupled brackets — scale, phase, boost connection, rotor connection — which the equation constrains and does not close. Those four brackets are the spin-half-fluid equations — continuity, guidance, velocity transport, spin transport — and they are the biquaternionic form of the spin-half fluid of Takabayasi and Holland, not the two-equation Madelung fluid of the scalar case. What the word settles exactly is the plane-wave case: the momentum is the phase gradient, $\tilde\Upsilon_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$; the velocity is the boost, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$; the mass term is the four-vector factor, $\tilde\Xi_{0,L}=-\mathcal B_{\Psi}\tilde\Xi_{0,R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$; and the mass shell is the frame's unitarity, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\rho_{\mathrm{num}}(\frac{1}{2\pi 2})i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$: the current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the phase. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode. What the word fails on is the Non-Invertible ($N=0$) set, which is strictly larger than the nodal set. The sign $\varepsilon=\mathrm{Sc}\,\tilde\Xi/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is computed from the two angles and not chosen, and it equals $\pm1$ exactly on the Non-Radial stratum $\Sigma_{10}$, where the rigidity constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ ties them.
+This article writes the biquaternionic Dirac equation in the polar variables. The word keeps all four factors: the boost and the rotor are both non-trivial, and the equation does not close to two equations. The logarithmic derivative separates into four coupled brackets — scale, phase, boost connection, rotor connection — which the equation constrains and does not close. Those four brackets are the spin-half-fluid equations — continuity, guidance, velocity transport, spin transport — and they are the biquaternionic form of the spin-half fluid of Takabayasi and Holland, not the two-equation Madelung fluid of the scalar case. What the word settles exactly is the plane-wave case: the momentum is the phase gradient, $\tilde\Upsilon_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$; the velocity is the boost, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$; the mass term is the four-vector factor, $\tilde\Xi_{0,L}=-\mathcal B_{\Psi}\tilde\Xi_{0,R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$; and the mass shell is the frame's unitarity, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\rho_{\mathrm{num}}(\frac{1}{2\pi 2})i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$: the current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the phase. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode. What the word fails on is the Non-Regular ($N=0$) set, which is strictly larger than the nodal set. The sign $\varepsilon=\mathrm{Sc}\,\tilde\Xi/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is computed from the two angles and not chosen, and it equals $\pm1$ exactly on the Non-Radial stratum $\Sigma_{10}$, where the rigidity constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ ties them.
 
 The Dirac equation of this corpus is one element of $\mathbb{B}$ acting on another by left multiplication. *The Free Dirac Equation in Biquaternionic Form* writes it as the chiral pair  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
@@ -23,7 +23,7 @@ $$
 
 and the same article states what the pair does not need: no column, no anticommuting array, no separate state space, no idempotent decomposition, no chiral projector, no Clifford algebra, no second-order equation. The closed subspace is not on that list: the projector is a polynomial in the frame's third unit, so the field's space needs no separate definition. The field is the element, the operator is the element, and the multiplication is the algebra's own. The subscript `sp` is the corpus's caret for the spinor role, beside `scl` for the scalar role and `fop` for the field operator, as the caret table of *Algebra and Element Conventions* fixes it.
 
-This article substitutes a parametrisation of that one element into that one equation and reads what comes out. The parametrisation is the complete polar decomposition (*The Complete Polar Decomposition of an Invertible Biquaternion*), in the exponential form it takes in *The Complete Polar Decomposition of an Invertible Biquaternion*:
+This article substitutes a parametrisation of that one element into that one equation and reads what comes out. The parametrisation is the complete polar decomposition (*The Complete Polar Decomposition of a Regular Biquaternion*), in the exponential form it takes in *The Complete Polar Decomposition of a Regular Biquaternion*:
 
 $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
@@ -47,13 +47,13 @@ The scalar part is real and at least one, so the factor grows instead of turning
 
 The word has eight real parameters against the element's eight real components, and on its domain it is a bijection: it adds no object and drops no datum.
 
-**The domain is the whole of the first qualification of this article.** In the corpus's vocabulary, an element is Invertible when $N\neq0$ and Non-Invertible when $N=0$, and $N$ is the determinant (*The Meaning of Invertibility and Non-Invertibility*). The word is a parametrisation of the group of invertibles, so
+**The domain is the whole of the first qualification of this article.** In the corpus's vocabulary, an element is Regular when $N\neq0$ and Non-Regular when $N=0$, and $N$ is the determinant (*The Meaning of Regularity and Non-Regularity*). The word is a parametrisation of the group of invertibles, so
 
 $$
 \boxed{\;\text{the complete polar decomposition of }\tilde\Xi\text{ exists}\iff N(\tilde\Xi)\neq0\iff\tilde\Xi\text{ is }N\text{-regular},\;}
 $$
 
-and it fails on every Non-Invertible element. There is no third case and no extension of the word to $N=0$. Every statement of this article is therefore a statement about the Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) field, and a field that reaches the zero-divisor cone has no polar form at all. §*Where the Word Ends* says which fields those are and what survives there.
+and it fails on every Non-Regular element. There is no third case and no extension of the word to $N=0$. Every statement of this article is therefore a statement about the Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$) field, and a field that reaches the zero-divisor cone has no polar form at all. §*Where the Word Ends* says which fields those are and what survives there.
 
 Two points of discipline come first, because both are ways of losing the alignment.
 
@@ -93,7 +93,7 @@ The value is not operator chirality. Operator chirality is the side on which an 
 
 ### The Word
 
-The four factors and their types are those of *The Complete Polar Decomposition of an Invertible Biquaternion*, and this article repeats none of their theory.
+The four factors and their types are those of *The Complete Polar Decomposition of a Regular Biquaternion*, and this article repeats none of their theory.
 
 | # | factor | range | type |
 | --- | --- | --- | --- |
@@ -133,7 +133,7 @@ $$
 \boxed{\;\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos\frac{\theta_{\mathrm{rot}}}{2}=\varepsilon\;}
 $$
 
-with $\varepsilon=\pm1$ on that sector and not off it. In fluid language the constraint is a locking of velocity and spin: on $\Sigma_{10}$ the rapidity of the frame and the angle of the rotor cannot be chosen independently, so the velocity and the spin direction of the fluid are tied to one another. The general spin-fluid literature treats the two as independent variables, and this locking is a feature of the degenerate stratum that has no counterpart there. The constraint is specific to $\Sigma_{10}$ and does not hold on the general Invertible element: it says that on that sector the boost and the rotor cannot be chosen independently, and that the word of a degenerate-spectrum field is a two-angle family and not a four-angle one.
+with $\varepsilon=\pm1$ on that sector and not off it. In fluid language the constraint is a locking of velocity and spin: on $\Sigma_{10}$ the rapidity of the frame and the angle of the rotor cannot be chosen independently, so the velocity and the spin direction of the fluid are tied to one another. The general spin-fluid literature treats the two as independent variables, and this locking is a feature of the degenerate stratum that has no counterpart there. The constraint is specific to $\Sigma_{10}$ and does not hold on the general Regular element: it says that on that sector the boost and the rotor cannot be chosen independently, and that the word of a degenerate-spectrum field is a two-angle family and not a four-angle one.
 
 **The boost is the square root of the frame.** Squaring it gives
 
@@ -394,13 +394,13 @@ The angle therefore lives in exactly one place, the argument of the quaternionic
 
 ### The Cone
 
-The word exists where $\langle\tilde\Xi\rangle_{\natural}\neq0$ and nowhere else; in the qualified vocabulary of the corpus, that is the Invertible set and nothing else. The condition is one complex equation on eight real components, so its zero set has real dimension six: the word's domain is the complement of a real hypersurface of codimension two, and the excluded set is the whole of the Non-Invertible stratum.
+The word exists where $\langle\tilde\Xi\rangle_{\natural}\neq0$ and nowhere else; in the qualified vocabulary of the corpus, that is the Regular set and nothing else. The condition is one complex equation on eight real components, so its zero set has real dimension six: the word's domain is the complement of a real hypersurface of codimension two, and the excluded set is the whole of the Non-Regular stratum.
 
 On that set every factor fails together. $\rho_{\mathrm{num}}=0$, so there is no scale; the boost and the rotor are read by dividing by $\rho_{\mathrm{num}}$, so there is neither; and the angle is the argument of zero, so there is no angle. The failure is not one parameter running out. It is the chart ceasing to apply.
 
 ### The One-Sided Fields
 
-The Non-Invertible set would be a curiosity if nothing physical lay on it. Two families do, and both take one line. They are the Dirac fields for which the polar form does not exist.
+The Non-Regular set would be a curiosity if nothing physical lay on it. Two families do, and both take one line. They are the Dirac fields for which the polar form does not exist.
 
 **A part of definite value.** By the proposition of §*One Element, Two Parts*, an element with $\tilde X\vec e_z=\pm i\tilde X$ is a zero divisor and has $N=0$. A definite-value part therefore lies on the cone at every amplitude and at every point of space and time.
 
@@ -422,7 +422,7 @@ Three statements are worth separating, because they are easily run together.
 
 A two-factor decomposition survives, and it is worth a paragraph because it is often mistaken for the word's failure.
 
-Every element factors as $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ with $\tilde\Xi_{H}$ Hermitian positive semidefinite and $\tilde\Xi_{0}$ a partial isometry; off the cone the second factor is unitary and on the cone it is not. The Hermitian factor loses rank and the isometry loses unitarity, and the two statements are one statement. This is the matrix polar decomposition, and it is defined on every element (*The Polar Decomposition of a Non-Invertible Biquaternion*).
+Every element factors as $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ with $\tilde\Xi_{H}$ Hermitian positive semidefinite and $\tilde\Xi_{0}$ a partial isometry; off the cone the second factor is unitary and on the cone it is not. The Hermitian factor loses rank and the isometry loses unitarity, and the two statements are one statement. This is the matrix polar decomposition, and it is defined on every element (*The Polar Decomposition of a Non-Regular Biquaternion*).
 
 So the contrast is not that the word exists off the cone and nothing exists on it. It is that the two-factor decomposition is available always and the four-factor word only on the units, because the word is a parametrisation of the group of invertibles. The two answer different questions — *what is this element, as a positive factor times an isometry* against *which unit is this* — and only the second needs an invertible element.
 
@@ -560,11 +560,11 @@ Four things are nevertheless not a relabelling.
 
 **The count closes.** Eight slots against eight components, with a bijection and no spare parameter. A decomposition whose parameters can vary is a description of the field; one whose parameters cannot is a description of a subspace.
 
-**The equation's content is named.** The momentum is the phase gradient, the velocity is the boost, the mass term is the four-vector factor with its scale in $\nu_m$, and the mass shell is the frame's unitarity. The last is the sharpest: the solvability condition on the momentum is the statement that the boost is a boost. Each of the four is a reading of the chart and not a new equation, and the chart's domain is the Invertible field.
+**The equation's content is named.** The momentum is the phase gradient, the velocity is the boost, the mass term is the four-vector factor with its scale in $\nu_m$, and the mass shell is the frame's unitarity. The last is the sharpest: the solvability condition on the momentum is the statement that the boost is a boost. Each of the four is a reading of the chart and not a new equation, and the chart's domain is the Regular field.
 
 **The failing bilinear is explained in one line.** The algebra's $i\tilde\Xi\tilde\Xi^{*}$ is the current with its direction reversed, because the star conjugation fixes the boost and cancels the rotor. That is a fact about the two conjugations, and it is why the conserved current needs the odd element.
 
-What the polar form does **not** add is the point of this article. It adjoins no object: no column, no array, no module, no ideal, no projector, no state space, no basis. The field was one element and the word is a parametrisation of it, so the equation is exactly the parent's equation and nothing is carried in behind the four factors. The only thing the polar form adds is a qualification, and the qualification is one condition: every statement of this article holds for the Invertible field and for no other.
+What the polar form does **not** add is the point of this article. It adjoins no object: no column, no array, no module, no ideal, no projector, no state space, no basis. The field was one element and the word is a parametrisation of it, so the equation is exactly the parent's equation and nothing is carried in behind the four factors. The only thing the polar form adds is a qualification, and the qualification is one condition: every statement of this article holds for the Regular field and for no other.
 
 ## Open Questions
 
@@ -580,7 +580,7 @@ What the polar form does **not** add is the point of this article. It adjoins no
 
 ## Summary
 
-The polar form of the Dirac field of this corpus is $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$ the scale, $\theta_{\mathrm{pha}}$ the central angle, $\tilde U_{\Psi,\mathrm b}$ a Hermitian positive boost and $\tilde u_{\mathrm r}$ a real rotor. The parameters are eight and the components are eight, so the word is a bijection, and its domain is the Invertible set: the polar form exists exactly where $N\neq0$ and fails on every Non-Invertible field.
+The polar form of the Dirac field of this corpus is $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$ the scale, $\theta_{\mathrm{pha}}$ the central angle, $\tilde U_{\Psi,\mathrm b}$ a Hermitian positive boost and $\tilde u_{\mathrm r}$ a real rotor. The parameters are eight and the components are eight, so the word is a bijection, and its domain is the Regular set: the polar form exists exactly where $N\neq0$ and fails on every Non-Regular field.
 
 The field is one element and the two letters of the pair name its two parts. They are not two values, and the polar form gives the reason: an element of definite value satisfies $\tilde X(\vec e_z\pm ie_t)=0$, so it is a zero divisor and has $N=0$, which places it outside the word's domain. A split into definite-value parts would be a split into two objects on which the word is undefined.
 
@@ -594,7 +594,7 @@ The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin
 
 The coupling adds one central number per component, and the type of each bracket decides where it lands: on the phase bracket and the boost bracket, never on the scale and never on the rotor. The boost the word names is therefore the kinetic one, $\tilde\Upsilon_{\Phi}=\tilde\Upsilon_{\Phi,\mathrm{gco}}-q\tilde A_\Phi$, the covariant wavevector is the invariant, and the mass shell is the free hyperboloid at the shifted origin. The spin is not turned by the coupling, and the ratio two follows from one boost carrying both the velocity and the magnetic moment.
 
-The word fails on the zero divisors and nowhere else, that is on the Non-Invertible elements and on no others. Two families lie there: the parts of definite value, and the one-sided plane waves, each by the one line that a nonzero element annihilated by, or annihilating, a nonzero element is a zero divisor. This is not the nodal set: a one-sided plane wave is nowhere zero and has $N=0$ everywhere. Masslessness does not put the field on the cone, because the sum of two one-sided parts is generally an invertible element and the cross term carries the norm. What survives on the cone is the two-factor decomposition, not the four-factor word.
+The word fails on the zero divisors and nowhere else, that is on the Non-Regular elements and on no others. Two families lie there: the parts of definite value, and the one-sided plane waves, each by the one line that a nonzero element annihilated by, or annihilating, a nonzero element is a zero divisor. This is not the nodal set: a one-sided plane wave is nowhere zero and has $N=0$ everywhere. Masslessness does not put the field on the cone, because the sum of two one-sided parts is generally an invertible element and the cross term carries the norm. What survives on the cone is the two-factor decomposition, not the four-factor word.
 
 ## Summary of Notation
 
@@ -639,4 +639,4 @@ The word fails on the zero divisors and nowhere else, that is on the Non-Inverti
 - Walter Greiner, *Relativistic Quantum Mechanics: Wave Equations* (Springer, 1990), for the Dirac equation, its current and the structure the pair reproduces.
 - Claude Daviau, "Équations de Dirac et de Maxwell en algèbre de Clifford," *Annales de la Fondation Louis de Broglie* **39** (2014), for a field read as an element with eight real parameters, which is the count this article uses.
 
-- The companion articles: [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the same word applied to the non-relativistic equation; *The Klein–Gordon Equation in Biquaternionic Polar Variables*, for the same word applied to the scalar relativistic equation; [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html), for the coupled equation this article reads in §*The Coupled Word*; [The Coupled Dirac Equation in a Constant Potential](the-coupled-dirac-equation-in-a-constant-potential.html), for the shifted hyperboloid and its charges; [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the word; [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the exponential form, the sign $\varepsilon$ and the rigidity constraint of $\Sigma_{10}$; and [The Meaning of Invertibility and Non-Invertibility](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for $N$, the invertibles and the cone.
+- The companion articles: [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the same word applied to the non-relativistic equation; *The Klein–Gordon Equation in Biquaternionic Polar Variables*, for the same word applied to the scalar relativistic equation; [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html), for the coupled equation this article reads in §*The Coupled Word*; [The Coupled Dirac Equation in a Constant Potential](the-coupled-dirac-equation-in-a-constant-potential.html), for the shifted hyperboloid and its charges; [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the word; [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the exponential form, the sign $\varepsilon$ and the rigidity constraint of $\Sigma_{10}$; and [The Meaning of Regularity and Non-Regularity](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for $N$, the invertibles and the cone.

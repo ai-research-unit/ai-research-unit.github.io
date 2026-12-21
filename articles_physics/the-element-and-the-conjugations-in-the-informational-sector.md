@@ -33,7 +33,7 @@ The algebra carries four maps that permute the coordinates: the identity, the qu
 | the two conjugations, the Klein four-group, the three splittings and the orbits | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks and the three decompositions | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the restriction of the general products, forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
-| the multiplicative norm and the criterion for invertibility | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the multiplicative norm and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
 | the square of an element, its nilpotent and idempotent strata | [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html) |
 
 ## The Slice as a Real Form

@@ -13,9 +13,9 @@ $$
 
 The missing stratum would consist of non-zero elements of vanishing modulus, and the complex algebra has none.
 
-This article defines the strata, proves the partition and the identifications, describes each stratum, computes the closures and the dimensions, and records the absence of a defective stratum. It accompanies *Radial and Non-Radial Splits in the Complex Algebra* and *Relations between the Modulus and the Invertible and Radial Strata*.
+This article defines the strata, proves the partition and the identifications, describes each stratum, computes the closures and the dimensions, and records the absence of a defective stratum. It accompanies *Radial and Non-Radial Splits in the Complex Algebra* and *Relations between the Modulus and the Regular and Radial Strata*.
 
-**Conventions.** The algebra is $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$; the element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and $b^2$ is the square of the imaginary part. The companion articles write $Q=q+iq'$ and $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion and the characteristic polynomial are those of *Radial and Non-Radial Splits in the Complex Algebra*; the comparison of the predicates is *Relations between the Modulus and the Invertible and Radial Strata*.
+**Conventions.** The algebra is $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$; the element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and $b^2$ is the square of the imaginary part. The companion articles write $Q=q+iq'$ and $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion and the characteristic polynomial are those of *Radial and Non-Radial Splits in the Complex Algebra*; the comparison of the predicates is *Relations between the Modulus and the Regular and Radial Strata*.
 
 ## The Definition and the Partition
 
@@ -97,9 +97,9 @@ $$
 
 *Proof.* $M=0$ forces $z=0$, and $B(0)=0$; hence no element has $M=0$ and $B\neq0$.
 
-**Remark (what the empty stratum would be).** The stratum would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see *The Non-Invertible Radial Stratum: Scaled Idempotent Elements*. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.
+**Remark (what the empty stratum would be).** The stratum would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see *The Non-Regular Radial Stratum: Scaled Idempotent Elements*. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.
 
-**Remark (the two names).** The potency names collapse here. $\Sigma_{01}$ is empty, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and the elements of $\Sigma_{10}$ are the scalars $t\neq0$, which are the scaled unipotents $t e_t$. The tetrad of *The Invertible Radial Stratum: Apotent Elements* has therefore two members in $\mathbb{C}$: apotent and scaled unipotent.
+**Remark (the two names).** The potency names collapse here. $\Sigma_{01}$ is empty, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and the elements of $\Sigma_{10}$ are the scalars $t\neq0$, which are the scaled unipotents $t e_t$. The tetrad of *The Regular Radial Stratum: Apotent Elements* has therefore two members in $\mathbb{C}$: apotent and scaled unipotent.
 
 ## The Absence of a Defective Stratum
 
@@ -175,10 +175,10 @@ The closures are $\overline{\Sigma_{11}}=\mathbb{C}$, $\overline{\Sigma_{10}}=\m
 
 - [Radial and Non-Radial Splits in the Complex Algebra](radial-and-non-radial-splits-in-the-complex-algebra.html), for the spectral criterion, the discriminant and semisimplicity.
 - [Eigenvalue Decomposition and Eigenbasis of a Complex Number](eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html), for the eigenbasis and the spectral idempotents of the first stratum.
-- [Relations between the Modulus and the Invertible and Radial Strata](relations-between-the-modulus-and-the-invertible-and-radial-strata.html), for the nesting of the two predicates and the comparison of the invariants.
+- [Relations between the Modulus and the Regular and Radial Strata](relations-between-the-modulus-and-the-regular-and-radial-strata.html), for the nesting of the two predicates and the comparison of the invariants.
 - [Complex Norm and Invertibility](complex-norm-and-invertibility.html), for the modulus, the invertibles and the three-way classification.
 - [Complex Algebra](complex-algebra.html), for the algebra and the real and imaginary subspaces.
-- [The Invertible Radial Stratum: Apotent Elements](the-invertible-radial-stratum-apotent-elements.html), for the analogue of $\Sigma_{11}$ in the biquaternion algebra.
-- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), for the analogue of $\Sigma_{10}$ and its unipotent stratum.
-- [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html), for the analogue of $\Sigma_{00}$ and its nilpotent stratum.
-- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the non-empty analogue of the empty stratum $\Sigma_{01}$.
+- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the analogue of $\Sigma_{11}$ in the biquaternion algebra.
+- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the analogue of $\Sigma_{10}$ and its unipotent stratum.
+- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the analogue of $\Sigma_{00}$ and its nilpotent stratum.
+- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the non-empty analogue of the empty stratum $\Sigma_{01}$.

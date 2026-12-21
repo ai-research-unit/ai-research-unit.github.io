@@ -12,7 +12,7 @@ The article asks one question about the third layer and answers it: whether it i
 
 The rest follows from reading the third layer against the first two. It keeps the multiplication table, the associativity and the non-commutativity of the quaternion layer, it changes the centre from the real line to the complex line, and it destroys the division property. The mechanism of the last is short: every unit direction of the quaternion layer, multiplied by $i$, has square $+e_t$, so the layer carries the idempotents $\tfrac12(e_t\pm i\vec u)$ and the zero divisors $(e_t+i\vec e_x)(e_t-i\vec e_x)$.
 
-**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *The Plain Bilinear Product*, above this article in this category. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the algebraic norms are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the zero divisors and the unit criterion are *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
+**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *The Plain Bilinear Product*, above this article in this category. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the algebraic norms are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the zero divisors and the unit criterion are *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
 
 **What the construction uses.** One unit for the first rung, $\vec e_z$; one unit for the second, $\vec e_x$; one scalar for the third, $i$. The third vector direction, $\vec e_y$, is computed and not adjoined, $\vec e_y=\vec e_z\vec e_x$. The letters j and k are not used at any layer: the three directions keep the letters $x$, $y$ and $z$, and the remaining letter is the scalar $i$.
 
@@ -231,7 +231,7 @@ $$
 (e_t+i\vec e_x)(e_t-i\vec e_x)=e_t^2-(i\vec e_x)^2=e_t-e_t=0 .
 $$
 
-This is the witness of *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors*, and the two accounts agree.
+This is the witness of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*, and the two accounts agree.
 
 **The division property is gone.** In $\mathbb{H}$ the only idempotents are $0$ and $e_t$, because $x^2=x$ gives $x(x-e_t)=0$ and the algebra has no zero divisors. In $\mathbb{B}$ every $\Pi_+$ of the family is a non-zero idempotent which is not the unit, so no such element is invertible, and the algebra is not a division algebra. The layer has kept the table and the associativity of $\mathbb{H}$ and has lost the property that made the table a division table.
 
@@ -294,7 +294,7 @@ $$
 \tilde Q^{-1}=\frac{\tilde Q^{\natural}}{N(\tilde Q)} ,
 $$
 
-two-sided, because $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ by the same computation on the other side. If $N(\tilde Q)=0$ and $\tilde Q\neq0$, then $\tilde Q\tilde Q^{\natural}=0$ with $\tilde Q^{\natural}\neq0$, so $\tilde Q$ is a zero divisor. Hence **an element is invertible exactly when its norm is non-zero**, which is the criterion of *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors*, and the vanishing set of the norm is the set of the zero divisors of the layer.
+two-sided, because $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ by the same computation on the other side. If $N(\tilde Q)=0$ and $\tilde Q\neq0$, then $\tilde Q\tilde Q^{\natural}=0$ with $\tilde Q^{\natural}\neq0$, so $\tilde Q$ is a zero divisor. Hence **an element is invertible exactly when its norm is non-zero**, which is the criterion of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*, and the vanishing set of the norm is the set of the zero divisors of the layer.
 
 ## The Place of the Layer
 

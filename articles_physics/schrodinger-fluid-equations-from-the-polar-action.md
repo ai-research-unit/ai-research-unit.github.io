@@ -205,7 +205,7 @@ with no separate invariance under either factor. The involution is **anti-linear
 
 ## Open Questions
 
-**1. The reverse map and the other articles.** The word is bijective onto the non-zero complex numbers, so the reverse map is total on the field it is used for. Whether a corpus statement that took the Invertible class as its domain survives that simplification is a question about the other articles and not about this one.
+**1. The reverse map and the other articles.** The word is bijective onto the non-zero complex numbers, so the reverse map is total on the field it is used for. Whether a corpus statement that took the Regular class as its domain survives that simplification is a question about the other articles and not about this one.
 
 **2. The stress's improvement term.** The quantum stress is defined up to an improvement, and whether the fluid reading fixes the improvement by requiring the stress to be the variation of the gradient energy is open.
 

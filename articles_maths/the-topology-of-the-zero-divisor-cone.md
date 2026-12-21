@@ -12,7 +12,7 @@ $$
 
 That identification is the result of the article. It also proves that the apex is a genuine singular point: if $0$ were a manifold point of $\mathcal{N}$, its link would be a $5$-sphere, and $\pi_2(S^{2}\times S^{3})\cong\mathbb{Z}\neq0$.
 
-Nothing below is read from the four forms as forms. The cone is selected by the failure of invertibility alone, and the only metric input is the Euclidean norm of the underlying real space (*Topology in the Space of Biquaternions*). The algebraic norm and its multiplicativity are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the zero-divisor criterion and the two strata are *Invertibility and Non-Invertibility in the Biquaternion Algebra*; the ambient Euclidean structure, the sphere and the contractibility of the algebra are *The Euclidean Topology of the Biquaternion Algebra*; and the complement, with its group structure, is *The Biquaternion Group of Invertibles as a Topological Group*.
+Nothing below is read from the four forms as forms. The cone is selected by the failure of invertibility alone, and the only metric input is the Euclidean norm of the underlying real space (*Topology in the Space of Biquaternions*). The algebraic norm and its multiplicativity are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the zero-divisor criterion and the two strata are *Regularity and Non-Regularity in the Biquaternion Algebra*; the ambient Euclidean structure, the sphere and the contractibility of the algebra are *The Euclidean Topology of the Biquaternion Algebra*; and the complement, with its group structure, is *The Biquaternion Group of Invertibles as a Topological Group*.
 
 ## The Null Cone and Its Link
 
@@ -25,7 +25,7 @@ $$
 
 The set $\mathcal Z$ is the **zero-divisor set**; adding the apex gives the **null cone** $\mathcal{N}$.
 
-**Proposition (quoted).** $\mathcal{N}$ is closed, of empty interior and of real dimension $6$; it is a complex cone; and $\mathbb{B}^{\times}=\mathbb{B}\setminus\mathcal{N}$ (*Invertibility and Non-Invertibility in the Biquaternion Algebra*, §*The Group of Invertibles*, §*The Zero Divisors*).
+**Proposition (quoted).** $\mathcal{N}$ is closed, of empty interior and of real dimension $6$; it is a complex cone; and $\mathbb{B}^{\times}=\mathbb{B}\setminus\mathcal{N}$ (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Group of Invertibles*, §*The Zero Divisors*).
 
 **Definition (link).** The **link** of the cone is
 
@@ -173,7 +173,7 @@ One rule governs the letters: $\mathcal{N}$ is the null cone, and no other cone 
 - [Topology in the Space of Biquaternions](topology-in-the-space-of-biquaternions.html), for the topology and the norm used here
 - [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html), for the ambient Euclidean structure and the contractibility of the algebra
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the algebraic norm and its multiplicativity
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the criterion and the strata
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the criterion and the strata
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the complement of the cone and its group structure
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the inertias of the Lorentzian slices
 - [Quaternion Geometry](quaternion-geometry.html), for the Hopf fibration and the homogeneous sphere $S^{2}$

@@ -32,7 +32,7 @@ is the **annihilator** of $\breve Q_{1}$. Since the multiplication is commutativ
 
 *Proof.* If $\breve Q_{1}\breve Q_{2}=0$ and $\breve Q_{1}\breve Q_{3}=0$ then $\breve Q_{1}(\breve Q_{2}+\breve Q_{3})=0$; if $\breve Q_{1}\breve Q_{2}=0$ and $\breve Q_{3}$ is any element then $\breve Q_{1}(\breve Q_{3}\breve Q_{2})=(\breve Q_{1}\breve Q_{3})\breve Q_{2}=(\breve Q_{3}\breve Q_{1})\breve Q_{2}=\breve Q_{3}(\breve Q_{1}\breve Q_{2})=0$, using the associativity and the commutativity. Hence $\operatorname{Ann}(\breve Q_{1})$ is closed under addition and under multiplication by an arbitrary element, that is an ideal.
 
-### The Annihilator of an Invertible
+### The Annihilator of a Regular
 
 **The annihilator of an invertible element is $\{0\}$.**
 

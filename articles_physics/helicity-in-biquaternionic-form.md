@@ -165,7 +165,7 @@ At $m=0$ the label becomes invariant, and the reason is that a null direction ca
 
 The rest of the article is the second level, where helicity is a weight. It begins with the algebra of the null momentum, and that algebra is the zero-divisor structure of $\mathbb{B}$.
 
-A nonzero biquaternion is a zero divisor if and only if its biquaternion norm vanishes, $\langle\tilde Q\rangle_{\natural}=0$ (*Invertibility and Non-Invertibility in the Biquaternion Algebra*, §*The Zero Divisors*); since the norm is the determinant of the matrix realisation, the nonzero zero divisors are exactly the rank-one elements of $\mathsf{M}_2(\mathbb{C})$. The four-momentum is
+A nonzero biquaternion is a zero divisor if and only if its biquaternion norm vanishes, $\langle\tilde Q\rangle_{\natural}=0$ (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*); since the norm is the determinant of the matrix realisation, the nonzero zero divisors are exactly the rank-one elements of $\mathsf{M}_2(\mathbb{C})$. The four-momentum is
 
 $$
 \tilde P_{\Phi}=iE\,e_t+\vec p_\Phi\in\mathbb{B}_{\Phi},\qquad
@@ -336,7 +336,7 @@ At $m=0$ a second description opens. The null momentum is a zero divisor, hence 
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html), for the elementary spinor, the weights $\pm\tfrac12$, and the two parts of a Dirac spinor as two copies.
 - [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the definition of spin as a maximal weight and the classification of the carriers.
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html), for the chirality basis operator as a right multiplier and the two parts it separates.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the zero-divisor criterion and the pure and non-pure families.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the zero-divisor criterion and the pure and non-pure families.
 - [The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$](../articles_maths/the-forms-the-norms-and-the-singular-set-of-m4c.html), for the rank-one statement and the spinor factorisation.
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html), for the module $S$, the conjugate module and the symplectic form.
 - Zvi Bern, Lance J. Dixon and David A. Kosower, "On-shell methods in perturbative QCD," *Annals of Physics* **322** (2007) 1587–1634, for helicity amplitudes in practical calculations.

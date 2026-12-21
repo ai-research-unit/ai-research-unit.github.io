@@ -21,7 +21,7 @@ A material element is a four-momentum $\tilde P_\Phi=ip_0e_t+\vec p$ on the anti
 | the restriction of the four forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the four general products, their symmetries and their relations | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the null sets and the cones of the four forms | [The N-Norm, the Mass Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) |
-| the multiplicative norm, Invertibility and the criterion for invertibility | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the multiplicative norm, Invertibility and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
 | the sense in which $N$ is and is not a norm | [Comparison of Norms and Invertibility](../articles_maths/comparison-of-norms-and-invertibility.html) |
 
 ## The Restriction Rule
@@ -195,7 +195,7 @@ The two properties that the word "norm" can mean are carried by two different fo
 
 The equation of the shell is $N=-m^{2}$, that is $p_0^{2}-\lvert\vec p\rvert^{2}=m^{2}$. Its two sheets are $p_0=+\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$ and $p_0=-\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$; the sign of the imaginary scalar $p_0$ distinguishes them. The level $N=0$ is the light cone, the massless shell; the level $N=+s^{2}$ is the spacelike one-sheeted hyperboloid and is not a mass shell. The mass shell is non-compact, while the level sets of $H$ are compact three-spheres; the two are transverse and $(H,N)$ is a coordinate chart on the slice.
 
-### I.15.ah — The Null Cone Makes "Lightlike" and "Non-Invertible" the Same Predicate
+### I.15.ah — The Null Cone Makes "Lightlike" and "Non-Regular" the Same Predicate
 
 $N(\tilde P_\Phi)=0$ is both the zero-divisor condition of the algebra and the light-cone condition of the four-momentum. On the material slice the equivalence reads $p_0^{2}=\lvert\vec p\rvert^{2}$, and it says the non-invertible four-momenta are exactly the null ones. This is the form-level version of the statement that the characteristic set of the d'Alembertian is the zero-divisor cone; the operator reading is in [The Analysis, the Transform and the Singular Sets in the Material Sector](the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html).
 

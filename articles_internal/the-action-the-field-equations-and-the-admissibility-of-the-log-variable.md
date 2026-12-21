@@ -2,7 +2,7 @@
 
 ## The Answer
 
-**The action is the only route, and the log variable is admissible on it.** The two statements are separate and both are true. The variation of the density produces the field equations, and a substitution $\tilde\Xi\mapsto\tilde\Sigma$ with $\tilde\Xi=\exp\tilde\Sigma$ is admissible exactly when $\exp$ is a chart on the field space — that is, exactly on the Invertible locus. On that locus the equations are produced and they are written below. Off it there is no substitution to make.
+**The action is the only route, and the log variable is admissible on it.** The two statements are separate and both are true. The variation of the density produces the field equations, and a substitution $\tilde\Xi\mapsto\tilde\Sigma$ with $\tilde\Xi=\exp\tilde\Sigma$ is admissible exactly when $\exp$ is a chart on the field space — that is, exactly on the Regular locus. On that locus the equations are produced and they are written below. Off it there is no substitution to make.
 
 | question | answer | where |
 |---|---|---|
@@ -75,7 +75,7 @@ $$
 \exp:\mathbb{B}\longrightarrow \mathbb{B}^{\times}=\{\tilde Q:N(\tilde Q)\neq0\}
 $$
 
-is surjective, and its image misses exactly the null cone. Verified on four random Invertible elements: $\lVert\exp(\log\tilde Q)-\tilde Q\rVert$ at $3.1\times10^{-15}$ or better.
+is surjective, and its image misses exactly the null cone. Verified on four random Regular elements: $\lVert\exp(\log\tilde Q)-\tilde Q\rVert$ at $3.1\times10^{-15}$ or better.
 
 **The trace is the logarithm of the norm.** Since $N$ is the determinant of the matrix model, $\det\exp=\exp\operatorname{tr}$, so for $\tilde\Xi=\exp\tilde\Sigma$,
 
@@ -85,7 +85,7 @@ $$
 
 Verified: $N(\exp\tilde\Sigma)=-0.5056475608+2.1673377606i$ against $\exp(\operatorname{tr}\tilde\Sigma)=-0.5056475608+2.1673377606i$; and $\operatorname{tr}\log\tilde Q$ equal to $\log N(\tilde Q)$ on three of four random elements, the fourth differing by $2\pi i$ in the imaginary part, which is the branch.
 
-**The consequence for the domain.** $\lvert N(\exp\tilde\Sigma)\rvert=e^{\operatorname{Re}\operatorname{tr}\tilde\Sigma}\neq0$ always, so no exponential is null. The log chart is therefore defined exactly on the complement of the null cone, which is the Invertible locus — and that is the locus on which the complete polar decomposition is stated. **The log chart and the polar decomposition have the same domain and fail together.**
+**The consequence for the domain.** $\lvert N(\exp\tilde\Sigma)\rvert=e^{\operatorname{Re}\operatorname{tr}\tilde\Sigma}\neq0$ always, so no exponential is null. The log chart is therefore defined exactly on the complement of the null cone, which is the Regular locus — and that is the locus on which the complete polar decomposition is stated. **The log chart and the polar decomposition have the same domain and fail together.**
 
 **The split the trace gives.** Writing $\tilde\Sigma$ as its trace part and its traceless part is the polar decomposition of $\tilde\Xi$:
 
@@ -222,7 +222,7 @@ a linear term in the exponent and not a constant. Under the corpus's canonical q
 
 ## 10. Summary
 
-The action produces the equations, and the substitution is admissible because stationarity is invariant under a diffeomorphism of the field space. The equations in the log chart are §5: one d'Alembertian, one squared gradient, one mass. The substitution is defined exactly where the field is Invertible, which is exactly where the complete polar decomposition is defined, and it fails on the three closures for the reasons those closures already give: the centre loses only the vacuum, the real line loses half its field space, the first closure of spin one half loses everything, and the material sector keeps the field but not the variable.
+The action produces the equations, and the substitution is admissible because stationarity is invariant under a diffeomorphism of the field space. The equations in the log chart are §5: one d'Alembertian, one squared gradient, one mass. The substitution is defined exactly where the field is Regular, which is exactly where the complete polar decomposition is defined, and it fails on the three closures for the reasons those closures already give: the centre loses only the vacuum, the real line loses half its field space, the first closure of spin one half loses everything, and the material sector keeps the field but not the variable.
 
 ---
 
@@ -254,6 +254,6 @@ The action produces the equations, and the substitution is admissible because st
 
 **The competing route, recorded and not adopted here.** [The Differentiable Field: One Primary Equation and the linear part](../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-part.html) derives the wave equation from a differentiability condition with no action at all. This note uses the action, as asked; the two routes share the eikonal and differ on the wave equation.
 
-**The locus.** [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html) states the decomposition on the same locus that this note's chart occupies. [Algebra and Element Conventions](../articles_maths/algebra-and-element-conventions.html) fixes the polar word and the glyphs. [Index and Notation Conventions](../articles_maths/index-and-notation-conventions.html) fixes the role labels used above.
+**The locus.** [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) states the decomposition on the same locus that this note's chart occupies. [Algebra and Element Conventions](../articles_maths/algebra-and-element-conventions.html) fixes the polar word and the glyphs. [Index and Notation Conventions](../articles_maths/index-and-notation-conventions.html) fixes the role labels used above.
 
 **The closures.** [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) for the list of three and the closure rules; [The Spin-Zero Centre Subspace](../articles_physics/the-spin-zero-centre-subspace.html), [The Spin-Half Spaces](../articles_physics/the-spin-half-spaces.html) and [The Spin-One Anti-Hermitian Subspace](../articles_physics/the-spin-one-anti-hermitian-subspace.html) for the form of the field and the polar decomposition in each case.

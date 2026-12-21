@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$.
 
 **The question.** Three operators carry the polar word on the algebra: the left multiplication $L_A$, the right multiplication $R_A$, and the two-sided operator $\mathrm{Sd}_A=L_AR_{A^{\dagger}}$. This article states what the three have in common — their arrays, their multiplicativity, the doubling rule and the table of the four strata — and proves nothing about a single stratum.
 
@@ -10,7 +10,7 @@
 
 **What the article proves.** In this order. The three operators as arrays: $L_A=\mathrm I_2\otimes A$ and $R_A=A^{\mathsf T}\otimes\mathrm I_2$ in the matrix-unit frame, and the coefficient-frame arrays $\sum_\mu Q_\mu M_\mu$ built from three signed-permutation multiplication tables. The three multiplicativity laws with their orders. The two projectors of the trace. The doubling rule: the two-sided operator squares every modulus and kills the central phase. The two stratum indices $\det A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$. The four-stratum tables for $L_A$ and for $\mathrm{Sd}_A$.
 
-**What the article does not do.** It does not develop any stratum; that is [One-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-invertible-stratum-in-m2c.html) and its three companions. It does not treat the two-sided operator as a family, which is [The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$](the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html).
+**What the article does not do.** It does not develop any stratum; that is [One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-regular-stratum-in-m2c.html) and its three companions. It does not treat the two-sided operator as a family, which is [The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$](the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html).
 
 **Conventions.** The display is $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so that
 $$
@@ -205,7 +205,7 @@ The two-sided operator squares the scale and the singular value and kills the ce
 ## Further Reading
 
 - [Introduction to the Operators on the four strata](introduction-to-the-operators-on-the-four-strata.html), for the source's frame-free statement of the three operators and the stratum index.
-- [One-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-invertible-stratum-in-m2c.html), for the stratum $\Sigma_{11}$ and the wall in full.
-- [Two-Sided Operators on the Non-Invertible stratum in $M_2(\mathbb{C})$](two-sided-operators-on-the-non-invertible-stratum-in-m2c.html), for the two null strata and the single Jordan chain.
+- [One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-regular-stratum-in-m2c.html), for the stratum $\Sigma_{11}$ and the wall in full.
+- [Two-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$](two-sided-operators-on-the-non-regular-stratum-in-m2c.html), for the two null strata and the single Jordan chain.
 - [Operators Acting on One Side in $M_2(\mathbb{C})$](operators-acting-on-one-side-in-m2c.html), for $L_A$ and $R_A$ with their commutant and their rank trichotomy.
 - [The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$](the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html), for the two-sided operator as a family and its parameter modulo the central phase.

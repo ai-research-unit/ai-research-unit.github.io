@@ -13,7 +13,7 @@
 
 ### 1. Why the four-factor word does not apply
 
-The polar word of the scalar and spinor equations, $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, carries eight real parameters and is a bijection onto the Invertible set; the Proca potential is not a general element but a member of the four-real-dimensional anti-Hermitian sector, so substituting eight parameters into it would lose or add a condition.
+The polar word of the scalar and spinor equations, $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, carries eight real parameters and is a bijection onto the Regular set; the Proca potential is not a general element but a member of the four-real-dimensional anti-Hermitian sector, so substituting eight parameters into it would lose or add a condition.
 
 The central angle is simply absent: a real four-vector has no phase to carry one. So the word is the polar decomposition of a real four-vector, and its two branches are the two signs of the Minkowski form.
 

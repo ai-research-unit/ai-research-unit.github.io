@@ -185,7 +185,7 @@ The operators of a projective space $\mathbb{P}(V)$ are the collineations, and b
 | $K$ | Coefficient field |
 | $\mathbb{P}(V)$ | Projective space of the lines through $0$ |
 | $[v]$ | Point of $\mathbb{P}(V)$; homogeneous coordinates up to scale |
-| $GL(V)$, $SL(V)$ | Invertible and determinant-one linear maps |
+| $GL(V)$, $SL(V)$ | Regular and determinant-one linear maps |
 | $PGL(V) = GL(V)/K^\times$ | Projective general linear group, the operator group |
 | $PSL(V)$ | Projective special linear group, the image of $SL(V)$ |
 | $P\Gamma L(V) = PGL(V)\rtimes\operatorname{gal}(K)$ | Collineation group; the operators in dimension at least two |

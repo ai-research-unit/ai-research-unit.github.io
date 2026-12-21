@@ -1,3 +1,3 @@
-# __The Invertible Non-Radial Stratum: Scaled Unipotent Elements__
+# __The Regular Non-Radial Stratum: Scaled Unipotent Elements__
 
-This article has been renamed in the radial/invertible migration. It is now [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html).
+This article has been renamed in the radial/invertible and regular migrations. It is now [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html).

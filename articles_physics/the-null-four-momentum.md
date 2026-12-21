@@ -72,7 +72,7 @@ Mass squared is the negative of the norm of the four-momentum. The norm is the f
 
 ### The massless shell is the zero-divisor cone
 
-Set $m=0$ in the shell. The condition becomes $\langle\tilde{P}_{\Phi}\rangle_{\natural}=0$, which is $E=|\vec p|$, and $\langle\tilde{P}_{\Phi}\rangle_{\natural}=0$ on a nonzero element of $\mathbb{B}$ is precisely the Non-Invertible condition, which for a nonzero element is equivalent to being a zero divisor. So the massless shell is the part of the zero-divisor set that lies in the material sector, which is the light cone. This identification is the subject of *The Light Cone as the Biquaternion Zero-Divisor Cone* and *Four-Vectors and the Interval*, and it is restated here only to fix what the cone owns.
+Set $m=0$ in the shell. The condition becomes $\langle\tilde{P}_{\Phi}\rangle_{\natural}=0$, which is $E=|\vec p|$, and $\langle\tilde{P}_{\Phi}\rangle_{\natural}=0$ on a nonzero element of $\mathbb{B}$ is precisely the Non-Regular condition, which for a nonzero element is equivalent to being a zero divisor. So the massless shell is the part of the zero-divisor set that lies in the material sector, which is the light cone. This identification is the subject of *The Light Cone as the Biquaternion Zero-Divisor Cone* and *Four-Vectors and the Interval*, and it is restated here only to fix what the cone owns.
 
 What the cone adds to the bare equation $E=|\vec p|$ is that the equation is not an accident of the units but the statement that the four-momentum is not invertible in the algebra, and that the non-invertibility is the same non-invertibility that the wave operator exhibits.
 
@@ -252,7 +252,7 @@ The cone does not derive masslessness. The mass enters as a single free real sca
 
 ## Further Reading
 
-- [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html), for the spectrum, and [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) for the zero-divisor set and its two strata.
+- [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html), for the spectrum, and [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) for the zero-divisor set and its two strata.
 - Hermann Minkowski, "Space and Time" (1908), reprinted in *The Principle of Relativity* (Dover), for the light cone and the null interval.
 - Albert Einstein, "Zur Elektrodynamik bewegter Körper", *Annalen der Physik* **17** (1905) 891–921, for the independence of the propagation speed from the state of motion of the emitter.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for isotropic vectors and zero divisors in $\mathbb{C}\otimes\mathbb{H}$ and $M_2(\mathbb{C})$.

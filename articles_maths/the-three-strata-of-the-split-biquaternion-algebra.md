@@ -67,7 +67,7 @@ $$
 
 The fourth stratum is empty, so the partition has three members.
 
-## The stratum $\Sigma_{11}$: Reduced-Invertible Radial
+## The stratum $\Sigma_{11}$: Reduced-Regular Radial
 
 **Description.** $\Sigma_{11}$ consists of the invertibles whose two halves are both non-scalar and whose half-spectra are disjoint. It is the complement of the set where one half is scalar or the two spectra meet.
 
@@ -89,7 +89,7 @@ The first two sets are linear subspaces of dimension $5$. The third contains a $
 
 *Proof.* Take $Q_+=\vec e_x$ and $Q_-=2\vec e_z$, an element of $\Sigma_{11}$. Its square has halves $\vec e_x^2=-1$ and $(2\vec e_z)^2=-4$, both non-zero real scalars. It is invertible with a repeated root, hence lies in $\Sigma_{10}$.
 
-## The stratum $\Sigma_{10}$: Reduced-Invertible Non-Radial
+## The stratum $\Sigma_{10}$: Reduced-Regular Non-Radial
 
 **Description.** $\Sigma_{10}$ consists of the invertibles with a repeated root. The repetition has two causes: one half is scalar, or the two non-scalar half-spectra meet.
 
@@ -122,7 +122,7 @@ It is neither open nor closed.
 
 *Proof.* This is the semisimplicity theorem of *[Radial and Non-Radial Splits in the Split-Biquaternion Algebra](radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html)*: each half lies in the division algebra $\mathbb{H}$, hence is semisimple, and a direct sum of semisimple elements is semisimple. On the scalar pieces the minimal polynomial of the scalar half is linear; on the meeting piece the shared root occurs in two different summands and is recorded once.
 
-## The stratum $\Sigma_{00}$: Reduced-Non-Invertible
+## The stratum $\Sigma_{00}$: Reduced-Non-Regular
 
 **Description.** $\Sigma_{00}$ consists of the zero divisors together with the origin. It is the union of the two four-dimensional subspaces
 
@@ -163,7 +163,7 @@ The decomposition of $\Sigma_{10}$ into the scalar pieces and the meeting locus 
 
 The emptiness of $\Sigma_{01}$ is the first sign that the potency names do not transfer. The four names — apotent for $\Sigma_{11}$, scaled idempotent for $\Sigma_{01}$, scaled unipotent for $\Sigma_{10}$, nilpotent for $\Sigma_{00}$ — are the names of the strata of $\mathbb{B}$, and this algebra is $\mathbb{H}\oplus\mathbb{H}$, where a nilpotent is $0$ alone and a unipotent is $e$ alone. Its idempotents are the four pairs $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, so an element has a potency exactly when it is $0$ or a non-zero complex multiple of one of the last three: the two coordinate lines and the complex line through $e$. Every other element is apotent.
 
-So no stratum of this algebra takes a potency name. $\Sigma_{11}$ is apotent entire: its two halves are non-scalar, so no multiple of it is $0$, $e$ or an idempotent. $\Sigma_{10}$ holds the complex line $\mathbb{C}^{\times}e$, every element of it a scaled unipotent, and apotent elements beside it: $(t,\vec e_z)$ has a scalar half and is apotent for every $t\neq0$, though it lies in $\Sigma_{10}$. $\Sigma_{00}$ holds the two complex lines through $(1,0)$ and $(0,1)$, every element of them a scaled idempotent, and apotent elements beside them: $(0,\vec e_z)$ is apotent, though it lies in $\Sigma_{00}$, and $0$ is the trivial nilpotent. The stratum partition and the potency partition therefore cut the algebra differently, and no name is written on a stratum. The two are compared, and the case recorded, in *Potency, the N Norm and the Invertible and Radial Strata*. This entry states the stratum side only.
+So no stratum of this algebra takes a potency name. $\Sigma_{11}$ is apotent entire: its two halves are non-scalar, so no multiple of it is $0$, $e$ or an idempotent. $\Sigma_{10}$ holds the complex line $\mathbb{C}^{\times}e$, every element of it a scaled unipotent, and apotent elements beside it: $(t,\vec e_z)$ has a scalar half and is apotent for every $t\neq0$, though it lies in $\Sigma_{10}$. $\Sigma_{00}$ holds the two complex lines through $(1,0)$ and $(0,1)$, every element of them a scaled idempotent, and apotent elements beside them: $(0,\vec e_z)$ is apotent, though it lies in $\Sigma_{00}$, and $0$ is the trivial nilpotent. The stratum partition and the potency partition therefore cut the algebra differently, and no name is written on a stratum. The two are compared, and the case recorded, in *Potency, the N Norm and the Regular and Radial Strata*. This entry states the stratum side only.
 
 ## Summary
 

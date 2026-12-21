@@ -4,7 +4,7 @@
 
 The biquaternion algebra $\mathbb{B}$ is a real vector space of dimension eight, and its topology is the one its linear structure forces; every topological statement of the corpus is made in that topology. The topology and the Euclidean metric belong to the space and not to any product: there is one of each, and no product carries a metric of its own. This article develops the Euclidean structure of that space: the linear isometry onto $\mathbb{R}^{8}$ and the flat Riemannian metric; the norm, which is the one that defines the topology; the normed-algebra inequality with its sharp constant; the contractibility of the algebra and of its remarkable subspaces; and the Euclidean unit sphere $S^{7}_{E}$, which is a genuine sphere but is not a group and contains zero divisors.
 
-The topology itself — the definitions, the equivalence of norms and the uniqueness of the topology in finite dimension — is built in *Topology in the Space of Biquaternions*. The group of invertibles as a topological group is *The Biquaternion Group of Invertibles as a Topological Group*; the zero divisors and the null cone are *Invertibility and Non-Invertibility in the Biquaternion Algebra*, and the topology of the cone is *The Topology of the Zero-Divisor Cone*; and the matrix reading of the Euclidean norm is *The Matrix Element Representation and the Biquaternion Dynamics*.
+The topology itself — the definitions, the equivalence of norms and the uniqueness of the topology in finite dimension — is built in *Topology in the Space of Biquaternions*. The group of invertibles as a topological group is *The Biquaternion Group of Invertibles as a Topological Group*; the zero divisors and the null cone are *Regularity and Non-Regularity in the Biquaternion Algebra*, and the topology of the cone is *The Topology of the Zero-Divisor Cone*; and the matrix reading of the Euclidean norm is *The Matrix Element Representation and the Biquaternion Dynamics*.
 
 ## The Euclidean Norm and the Isometry onto $\mathbb{R}^{8}$
 
@@ -136,5 +136,5 @@ The Euclidean norm is $\|\tilde{Q}\|=(\sum_\mu|Q_\mu|^{2})^{1/2}$, and the coeff
 - [Topology in the Space of Biquaternions](topology-in-the-space-of-biquaternions.html), for the definitions, the equivalence of norms and the uniqueness of the topology used here
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the zero divisors, their cone and the link used here
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for the group of the $*$-unitary elements and the retraction of the group of invertibles onto it
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the invertibility criterion and the group of invertibles
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the invertibility criterion and the group of invertibles
 - John B. Conway, *A Course in Functional Analysis*, 2nd edition (Springer, 1990), for the finite-dimensional inner-product-space facts used here

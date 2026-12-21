@@ -117,7 +117,7 @@ so the signed two-sided operator by $U$ and $V$ keeps the diagonal blocks and re
 
 The parity operator $\Gamma$ is even, $\alpha(\Gamma)=\Gamma$, and the signed two-sided operator $\mathcal{T}_{I,I}$ is the grade involution $\alpha$ itself. The even part $\mathcal{T}_{I,I}=\alpha$ has eigenvalue $+1$ on the even operators and $-1$ on the odd operators, so the eigenvalues of the signed two-sided operator with the identity are the two signs of the grading, with eigenspaces the even and odd subspaces of $B(H)$.
 
-### A Non-Invertible Signed Two-Sided Operator
+### A Non-Regular Signed Two-Sided Operator
 
 For $A$ the projection onto $H^0$ and $B=I$, the two-sided operator $\mathcal{T}_{A,I}(T)=A\alpha(T)$ has nontrivial kernel: it annihilates every operator whose image lies in $H^1$. So the singular set of the previous section is not merely a set of measure zero among the two-sided operators; it is realisable by an explicit projection.
 

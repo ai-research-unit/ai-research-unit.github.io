@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Two quadratic conditions act on a split quaternion $q=t+\vec v$. The norm $q\bar q=t^2-S$ vanishes exactly on the zero-divisor cone $\mathcal Z$, and the square of the vector part $S=\vec v^2=-q_x^2+q_y^2+q_z^2$ vanishes exactly on the spectral cone $\mathcal C$. Each condition has two values, zero and non-zero, so the pair of signs divides the algebra into four strata. This article defines the strata, proves that all four are non-empty, describes each one, and computes their closures and dimensions. The spectral theory is *Radial and Non-Radial Splits in the Split-Quaternion Algebra*; the comparison of the two conditions is *Relations between the Split-Quaternion Norm and the Invertible and Radial Strata*; the norm and the zero divisors are *Split-Quaternion Norm and Invertibility* and *Split-Quaternion Zero Divisors*.
+Two quadratic conditions act on a split quaternion $q=t+\vec v$. The norm $q\bar q=t^2-S$ vanishes exactly on the zero-divisor cone $\mathcal Z$, and the square of the vector part $S=\vec v^2=-q_x^2+q_y^2+q_z^2$ vanishes exactly on the spectral cone $\mathcal C$. Each condition has two values, zero and non-zero, so the pair of signs divides the algebra into four strata. This article defines the strata, proves that all four are non-empty, describes each one, and computes their closures and dimensions. The spectral theory is *Radial and Non-Radial Splits in the Split-Quaternion Algebra*; the comparison of the two conditions is *Relations between the Split-Quaternion Norm and the Regular and Radial Strata*; the norm and the zero divisors are *Split-Quaternion Norm and Invertibility* and *Split-Quaternion Zero Divisors*.
 
 **Notation.** A general element is $q=t+\vec v$, with $t\in\mathbb R$ and $\vec v=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$. The basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x^2=-e_t$, $\vec e_y^2=\vec e_z^2=+e_t$ and $\vec e_x\vec e_y=\vec e_z$. Conjugation is $\bar q=t-\vec v$, and
 
@@ -158,7 +158,7 @@ The stratum $\Sigma_{01}$ consists of zero divisors with simple spectrum $\{0,2t
 ## Further Reading
 
 - [Radial and Non-Radial Splits in the Split-Quaternion Algebra](radial-and-non-radial-splits-in-the-split-quaternion-algebra.html), for the spectral polynomials, the spectral cone and the defective stratum.
-- [Relations between the Split-Quaternion Norm and the Invertible and Radial Strata](relations-between-the-split-quaternion-norm-and-the-invertible-and-radial-strata.html), for the independence of the two conditions and the chain of invariants.
+- [Relations between the Split-Quaternion Norm and the Regular and Radial Strata](relations-between-the-split-quaternion-norm-and-the-regular-and-radial-strata.html), for the independence of the two conditions and the chain of invariants.
 - [Split-Quaternion Norm and Invertibility](split-quaternion-norm-and-invertibility.html), for the norm, its isotropy and the unit criterion.
 - [Split-Quaternion Zero Divisors](split-quaternion-zero-divisors.html), for the zero-divisor cone, the minimal ideals and the nilpotents.
 - [Split-Quaternion Spectral Theory](split-quaternion-spectral-theory.html), for the spectrum and the eigenvalue problems.

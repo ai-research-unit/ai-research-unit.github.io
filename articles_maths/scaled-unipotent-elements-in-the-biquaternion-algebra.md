@@ -321,7 +321,7 @@ They have eigenvalue $i r_t$ and minimal polynomial $X-i r_t$. In the general an
 - [The Four Conjugations](the-four-conjugations.html), for the coordinates and the conjugations ${}^{\natural}$ and ${}^{*}$.
 - [The Square of an Element in the Biquaternion Algebra](the-square-of-an-element-in-the-biquaternion-algebra.html), for the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$.
 - [Nilpotent Elements in the Biquaternion Algebra](nilpotent-elements-in-the-biquaternion-algebra.html), for the vector nilpotents $r(\vec u+i\vec u_\perp)$ and their annihilators.
-- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html), for the inverse of an invertible element and the zero divisors.
+- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the inverse of an invertible element and the zero divisors.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the two subspaces and the matrix forms in the three models.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the three matrix models and their relations.
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the coefficient basis and the regular matrices $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$.

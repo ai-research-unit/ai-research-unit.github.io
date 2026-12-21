@@ -86,7 +86,7 @@
 
 <a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html">Eigenvalue Decomposition and Eigenbasis of a Quaternion</a>
 
-<a href="../articles_maths/relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html">Relations between the Quaternion Norm and the Invertible and Radial Strata</a>
+<a href="../articles_maths/relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Quaternion Norm and the Regular and Radial Strata</a>
 
 <a href="../articles_maths/the-three-strata-of-the-quaternion-algebra.html">The three strata of the Quaternion Algebra</a>
 

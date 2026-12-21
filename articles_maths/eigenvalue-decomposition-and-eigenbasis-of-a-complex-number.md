@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
 
 The complex algebra $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$ is a field, so an element of $\mathbb{C}$ alone cannot be split into two idempotents: the only idempotents of a field are $0$ and $1$. The splitting appears after complexification. The algebra
 
@@ -170,7 +170,7 @@ The eigenbasis diagonalises the scale and the rotation at once, and it is the sa
 
 *Proof.* $b=r\sin\theta$ and $r>0$, so $b\neq0$ is $\sin\theta\neq0$; this is $\theta\notin\pi\mathbb{Z}$, which is $u=e^{i\theta}\neq\pm1$. The eigenvalues $e^{\pm i\theta}$ coincide exactly when $e^{2i\theta}=1$, that is, at $\theta\in\pi\mathbb{Z}$.
 
-**Remark (the two real points of the unit circle).** The polar form shows that the spectral degeneration of an invertible element is exactly its coincidence with one of the two real units $\pm1$. The doubly regular points of the unit circle are the other points, on which $\theta$ is not a multiple of $\pi$ and the two eigenvalues $e^{\pm i\theta}$ are distinct. *Relations between the Modulus and the Invertible and Radial Strata* develops this comparison.
+**Remark (the two real points of the unit circle).** The polar form shows that the spectral degeneration of an invertible element is exactly its coincidence with one of the two real units $\pm1$. The doubly regular points of the unit circle are the other points, on which $\theta$ is not a multiple of $\pi$ and the two eigenvalues $e^{\pm i\theta}$ are distinct. *Relations between the Modulus and the Regular and Radial Strata* develops this comparison.
 
 ## Summary
 
@@ -210,7 +210,7 @@ The matrix $A=tI+bJ$ is normal, $A^{\mathsf{T}}A=|z|^2I$, and, for $z\neq0$, $A/
 ## Further Reading
 
 - [Radial and Non-Radial Splits in the Complex Algebra](radial-and-non-radial-splits-in-the-complex-algebra.html), for the eigenvalue criterion, the discriminant, the eigenspaces and semisimplicity.
-- [Relations between the Modulus and the Invertible and Radial Strata](relations-between-the-modulus-and-the-invertible-and-radial-strata.html), for the comparison of $|z|^2$ and $b^2$ and the place of the unit circle.
+- [Relations between the Modulus and the Regular and Radial Strata](relations-between-the-modulus-and-the-regular-and-radial-strata.html), for the comparison of $|z|^2$ and $b^2$ and the place of the unit circle.
 - [The three strata of the Complex Algebra](the-three-strata-of-the-complex-algebra.html), for the partition into $\Sigma_{11},\Sigma_{10},\Sigma_{00}$ and the empty $\Sigma_{01}$.
 - [Complex Algebra](complex-algebra.html), for the algebra, its conjugation and its two distinguished subspaces.
 - [$M_2(\mathbb{R})$ Cayley Representation](m2r-cayley-representation.html), for the Cayley matrix, its multiplicativity and its determinant.

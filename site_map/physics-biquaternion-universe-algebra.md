@@ -42,19 +42,19 @@
 
 #### The Spectral Strata and the N Norm
 
-<a href="../articles_physics/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html">Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes</a>
+<a href="../articles_physics/relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata: The Partition and the Four Regimes</a>
 
-<a href="../articles_physics/relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-two-indefinite-slices.html">Relations between the N Norm and the Invertible and Radial Strata: The Two Indefinite Slices, Dimensions, Mass and Purity</a>
+<a href="../articles_physics/relations-between-the-n-norm-and-the-regular-and-radial-strata-the-two-indefinite-slices.html">Relations between the N Norm and the Regular and Radial Strata: The Two Indefinite Slices, Dimensions, Mass and Purity</a>
 
-<a href="../articles_physics/relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html">Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders</a>
+<a href="../articles_physics/relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html">Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders</a>
 
-<a href="../articles_physics/the-invertible-radial-stratum-apotent-elements.html">The Invertible Radial Stratum: Apotent Elements</a>
+<a href="../articles_physics/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
 
-<a href="../articles_physics/the-invertible-non-radial-stratum-scaled-unipotent-elements.html">The Invertible Non-Radial Stratum: Scaled Unipotent Elements</a>
+<a href="../articles_physics/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
 
-<a href="../articles_physics/the-non-invertible-radial-stratum-scaled-idempotent-elements.html">The Non-Invertible Radial Stratum: Scaled Idempotent Elements</a>
+<a href="../articles_physics/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
 
-<a href="../articles_physics/the-non-invertible-non-radial-stratum-nilpotent-elements.html">The Non-Invertible Non-Radial Stratum: Nilpotent Elements</a>
+<a href="../articles_physics/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
 
 <a href="../articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder</a>
 
@@ -62,7 +62,7 @@
 
 <a href="../articles_physics/the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions</a>
 
-<a href="../articles_physics/potency-the-n-norm-and-the-invertible-and-radial-strata.html">Potency, the N Norm and the Invertible and Radial Strata: The Four Names and Their Physical Readings</a>
+<a href="../articles_physics/potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata: The Four Names and Their Physical Readings</a>
 
 <a href="../articles_physics/the-k-norm-and-the-indefinite-structure.html">The K Norm and the Indefinite Structure</a>
 
@@ -186,15 +186,15 @@
 
 #### The Spectral Strata and the N Norm in the Material Sector
 
-<a href="../articles_physics/introduction-to-the-invertible-and-radial-strata-in-the-material-sector.html">Introduction to the Invertible and Radial Strata in the Material Sector</a>
+<a href="../articles_physics/introduction-to-the-regular-and-radial-strata-in-the-material-sector.html">Introduction to the Regular and Radial Strata in the Material Sector</a>
 
-<a href="../articles_physics/the-invertible-radial-stratum-in-the-material-sector-mass-in-motion.html">The Invertible Radial Stratum in the Material Sector: Mass in Motion</a>
+<a href="../articles_physics/the-regular-radial-stratum-in-the-material-sector-mass-in-motion.html">The Regular Radial Stratum in the Material Sector: Mass in Motion</a>
 
-<a href="../articles_physics/the-invertible-non-radial-stratum-in-the-material-sector-mass-at-rest.html">The Invertible Non-Radial Stratum in the Material Sector: Mass at Rest</a>
+<a href="../articles_physics/the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html">The Regular Non-Radial Stratum in the Material Sector: Mass at Rest</a>
 
-<a href="../articles_physics/the-non-invertible-radial-stratum-in-the-material-sector-massless-in-motion.html">The Non-Invertible Radial Stratum in the Material Sector: Massless in Motion</a>
+<a href="../articles_physics/the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html">The Non-Regular Radial Stratum in the Material Sector: Massless in Motion</a>
 
-<a href="../articles_physics/the-non-invertible-non-radial-stratum-in-the-material-sector-the-vacuum.html">The Non-Invertible Non-Radial Stratum in the Material Sector: The Vacuum</a>
+<a href="../articles_physics/the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html">The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum</a>
 
 ### Biquaternion Universe Algebra in the Informational Sector
 
@@ -210,12 +210,12 @@
 
 #### The Spectral Strata and the N Norm in the Informational Sector
 
-<a href="../articles_physics/introduction-to-the-invertible-and-radial-strata-in-the-informational-sector.html">Introduction to the Invertible and Radial Strata in the Informational Sector</a>
+<a href="../articles_physics/introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html">Introduction to the Regular and Radial Strata in the Informational Sector</a>
 
-<a href="../articles_physics/the-invertible-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The Invertible Radial Stratum in the Informational Sector: Mixed and Polarised States</a>
+<a href="../articles_physics/the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States</a>
 
-<a href="../articles_physics/the-invertible-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The Invertible Non-Radial Stratum in the Informational Sector: The Maximally Mixed State</a>
+<a href="../articles_physics/the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State</a>
 
-<a href="../articles_physics/the-non-invertible-radial-stratum-in-the-informational-sector-pure-states.html">The Non-Invertible Radial Stratum in the Informational Sector: Pure States</a>
+<a href="../articles_physics/the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html">The Non-Regular Radial Stratum in the Informational Sector: Pure States</a>
 
-<a href="../articles_physics/the-non-invertible-non-radial-stratum-in-the-informational-sector-the-zero-element.html">The Non-Invertible Non-Radial Stratum in the Informational Sector: The Zero Element</a>
+<a href="../articles_physics/the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html">The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element</a>

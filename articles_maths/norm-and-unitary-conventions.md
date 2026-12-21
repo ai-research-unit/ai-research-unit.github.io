@@ -14,7 +14,7 @@ The order is: the norm reading of the four letters, the qualified regular and de
 
 **One letter, two arities.** The four letters $P$, $N$, $H$ and $\mathrm{Kr}$ fixed in *Product and Form Conventions* name each form with two arguments and the corresponding algebraic norm with one: $P(\tilde Q)$ is the plain norm, $N(\tilde Q)$ the quaternionic, $H(\tilde Q)$ the Hermitian and $\mathrm{Kr}(\tilde Q)$ the Krein, and the bracket of the same subscript does the same. This article reads that second arity.
 
-**The qualified regular and the qualified degenerate.** In $\mathbb{B}$, a biquaternion is **regular for a letter** of the four when the value of that letter is non-zero, and **degenerate for that letter** when the value is zero. Only $N$ decides invertibility: $\{N=0\}$ is the origin together with the zero divisors, so invertible is the group of invertibles and non-invertible the non-invertibles. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *regular* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is never omitted.
+**The qualified non-vanishing and vanishing pairs.** In $\mathbb{B}$, a biquaternion is **non-vanishing at a letter** of the four when the value of that letter is non-zero, and **vanishing at that letter** when the value is zero. Unqualified **Regular** means the norm condition $N\neq0$ and **Non-Regular** means $N=0$; by the regularity and invertibility theorem, the Regular elements are exactly the invertible elements and the Regular set is the group of invertibles, while $\{N=0\}$ is the origin together with the zero divisors. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *Radial* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is written when one of the other three norms is meant.
 
 ### The Six Layer Tables
 
@@ -139,7 +139,7 @@ and the other three norms of the layer are not unit-element conditions. Their le
 | $H$ | $\langle\tilde Q\rangle_{*}$ | $\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}=1$ | the unit sphere of the Hermitian norm | no |
 | $\mathrm{Kr}$ | $\langle\tilde Q\rangle_{\natural*}$ | $\lvert Q_t\rvert^{2}-\lvert Q_x\rvert^{2}-\lvert Q_y\rvert^{2}-\lvert Q_z\rvert^{2}=1$ | the indefinite level set of the Krein norm | no |
 
-**Only $N$ decides invertibility**, which is the reason it is the norm of the glyph: $\{N=0\}$ is the origin together with the zero divisors, while the other three degenerate sets contain units. The phrase "the norm in view" belongs to the polar decompositions, where the author names the norm in the text and takes its level set; it is not a licence to read one glyph under four norms.
+**Only $N$ decides regularity** (and, by the regularity and invertibility theorem, invertibility), which is the reason it is the norm of the glyph: $\{N=0\}$ is the origin together with the zero divisors, while the other three degenerate sets contain units. The phrase "the norm in view" belongs to the polar decompositions, where the author names the norm in the text and takes its level set; it is not a licence to read one glyph under four norms.
 
 **Unitary is not norm one.** The unitary group is
 
@@ -172,14 +172,14 @@ The reservation above is **local to the layers of the biquaternion family** — 
 Outside them the letter keeps a single shape for a single meaning, and the font carries the distinctions the layers do not need. The **unitary group** and the **universal enveloping algebra** are upright roman, $\mathrm{U}(n)$, $\mathrm{U}(H)$, $\mathrm{U}(\mathbb B)$, $\mathrm{U}(\mathfrak g)$; the **group of invertibles** of a ring is the sans-serif $\mathsf{U}(R)$, which the corpus more usually writes $R^{\times}$; a **family of sets** — an open cover, a filter, a uniformity — is the script $\mathcal U$; and the **up quark** and the **atomic mass unit** are the upright roman $\mathrm u$. The italic letters $U$ and $u$ are reserved: outside the layers they never name an open set, a flow or evolution operator, a horocycle, a Jordan quadratic representation, a dual element, an internal energy or an unknown function.
 ## Summary
 
-The four letters $P$, $N$, $H$ and $\mathrm{Kr}$ name the four algebraic norms with one argument, beside the four forms with two. Only $N$ decides invertibility, so only the $N$ pair is a partition into the invertible and the singular; *regular* and *degenerate for a letter* mean the value of that letter is non-zero or zero. The six layer tables give, for each layer, the brackets that survive on its glyph, with the algebraic norm as the diagonal of the form. Norm one is fixed layer by layer. The glyphs $u$, $\tilde u$, $U$ and $\tilde U$ mark a unit element, not a unitary one.
+The four letters $P$, $N$, $H$ and $\mathrm{Kr}$ name the four algebraic norms with one argument, beside the four forms with two. Only $N$ decides regularity, so only the $N$ pair is a partition into Regular and Non-Regular; by the theorem the Regular set is the group of invertibles. *Non-vanishing at a letter* and *vanishing at a letter* mean the value of that letter is non-zero or zero. The six layer tables give, for each layer, the brackets that survive on its glyph, with the algebraic norm as the diagonal of the form. Norm one is fixed layer by layer. The glyphs $u$, $\tilde u$, $U$ and $\tilde U$ mark a unit element, not a unitary one.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $P(\tilde Q)$, $N(\tilde Q)$, $H(\tilde Q)$, $\mathrm{Kr}(\tilde Q)$ | The plain, quaternionic, Hermitian and Krein algebraic norms, the forms with one argument |
-| regular for a letter, degenerate for a letter | the value under $P$, $N$, $H$ or $\mathrm{Kr}$ is non-zero, respectively zero |
+| non-vanishing at a letter, vanishing at a letter | the value under $P$, $N$, $H$ or $\mathrm{Kr}$ is non-zero, respectively zero; unqualified **Regular** and **Non-Regular** are the $N$ case |
 | $\operatorname{Re}\langle Q\rangle$ | The realified form, whose inertia is tabulated layer by layer |
 | $U$, $\tilde U$, $\tilde u$, $\vec u$ | A norm-one element of a layer, and its pure case; not a unitary element |
 | $\mathrm{U}(n)$ | The unitary group, upright roman, outside the layers |

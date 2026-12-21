@@ -62,7 +62,7 @@
 
 <a href="../articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>
 
-<a href="../articles_maths/relations-between-the-reduced-norm-and-the-invertible-and-radial-strata.html">Relations between the Reduced Norm and the Invertible and Radial Strata</a>
+<a href="../articles_maths/relations-between-the-reduced-norm-and-the-regular-and-radial-strata.html">Relations between the Reduced Norm and the Regular and Radial Strata</a>
 
 <a href="../articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
 

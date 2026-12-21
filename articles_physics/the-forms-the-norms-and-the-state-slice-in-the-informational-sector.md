@@ -21,7 +21,7 @@ An informational element is a Hermitian biquaternion $\tilde Q_\Psi=s_0e_t+i\vec
 | the restriction of the four forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the four general products, their symmetries and their relations | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the norm defined by a form | [The Norm Defined by a Form](../articles_maths/the-norm-defined-by-a-form.html) |
-| the multiplicative norm, Invertibility and the criterion for invertibility | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the multiplicative norm, Invertibility and the criterion for invertibility | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
 | the Krein partition and the indefinite geometry | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
 | the sense in which $N$ is and is not a norm | [Comparison of Norms and Invertibility](../articles_maths/comparison-of-norms-and-invertibility.html) |
 
@@ -189,7 +189,7 @@ The two properties that the word "norm" can mean are carried by two different fo
 
 The equation of the state slice is $2\,\mathrm{Sc}=1$, that is $s_0=\tfrac12$. It is an affine hyperplane, not a level set of the multiplicative norm; along it $N$ varies from $\tfrac14$ at the centre to $0$ on the boundary. The material mass shell is the level $N=-m^{2}$; its two sheets are distinguished by the sign of the imaginary scalar, while the state slice has a single sign $s_0=\tfrac12$. The two constructions have the same dimension and different equations: the one is a level of the additive ledger, the other a level of the multiplicative norm.
 
-### I.17.l — The Null Cone Makes "Pure" and "Non-Invertible" the Same Predicate
+### I.17.l — The Null Cone Makes "Pure" and "Non-Regular" the Same Predicate
 
 $N(\tilde\rho_\Psi)=0$ is both the zero-divisor condition of the algebra and the purity condition of the state. On the state slice the equivalence reads $\lvert\vec s_{\mathrm B}\rvert=1$, and it says the non-invertible state elements are exactly the pure ones. This is the form-level version of the statement that the characteristic set of the d'Alembertian on the informational slice is the zero-divisor cone; the operator reading is in [The Analysis, the Transform and the Singular Sets in the Informational Sector](the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html).
 
@@ -228,4 +228,4 @@ An informational element is positive when $s_0\ge0$ and $N\ge0$; in the matrix i
 
 ## Further Reading
 
-[The Four Forms and the Four Norms](the-four-forms-and-the-four-norms.html) owns the forms on the full algebra. [The H Norm: Amplitude and Frame](the-h-norm-amplitude-and-frame.html) and [The K Norm and the Indefinite Structure](the-k-norm-and-the-indefinite-structure.html) read the Hermitian and Krein norms. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) supplies the cone reading. [The Forms, the Norms and the Mass Shell in the Material Sector](the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html) gives the parallel table on the other slice. [The Spectral Strata and the N Norm in the Informational Sector](introduction-to-the-invertible-and-radial-strata-in-the-informational-sector.html) reads the four cells of the partition on this slice.
+[The Four Forms and the Four Norms](the-four-forms-and-the-four-norms.html) owns the forms on the full algebra. [The H Norm: Amplitude and Frame](the-h-norm-amplitude-and-frame.html) and [The K Norm and the Indefinite Structure](the-k-norm-and-the-indefinite-structure.html) read the Hermitian and Krein norms. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) supplies the cone reading. [The Forms, the Norms and the Mass Shell in the Material Sector](the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html) gives the parallel table on the other slice. [The Spectral Strata and the N Norm in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) reads the four cells of the partition on this slice.

@@ -121,7 +121,7 @@ $$
 
 the rotor of the half-turn about $\vec n$. Its adjoint action fixes $\vec n$ and reverses the transverse plane. So the polar factor of an element of the vector part is a rotor, and the rotation it performs is determined by the element's own direction: **the polar decomposition of a vector reads the vector as a length times the versor of the half-turn about itself.**
 
-**The contrast with the spin-half carrier element.** The element $\lambda\tilde\Pi_{\mathrm{id},+}$ of the plane is singular: $\tilde\Pi_{\mathrm{id},+}^{*}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}$, so its modulus is $\lvert\lambda\rvert\tilde\Pi_{\mathrm{id},+}$, a projection, and its polar factor is a partial isometry (*The Polar Decomposition of a Non-Invertible Biquaternion*). A nonzero element of $\mathfrak{k}$ is the opposite extreme: invertible, with a full polar factor and a modulus that is a positive scalar. **Spin $\tfrac12$ pays an axis and a partial isometry; spin $1$ pays neither.**
+**The contrast with the spin-half carrier element.** The element $\lambda\tilde\Pi_{\mathrm{id},+}$ of the plane is singular: $\tilde\Pi_{\mathrm{id},+}^{*}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}$, so its modulus is $\lvert\lambda\rvert\tilde\Pi_{\mathrm{id},+}$, a projection, and its polar factor is a partial isometry (*The Polar Decomposition of a Non-Regular Biquaternion*). A nonzero element of $\mathfrak{k}$ is the opposite extreme: invertible, with a full polar factor and a modulus that is a positive scalar. **Spin $\tfrac12$ pays an axis and a partial isometry; spin $1$ pays neither.**
 
 ## The Two Peirce Decompositions
 
@@ -202,6 +202,6 @@ The analogue for an element of the vector part of the declared axis $\vec u_{\ma
 - [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the weight reading of the same basis
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the decomposition at an arbitrary family
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for what replaces the own pair on the null cone
-- [The Polar Decomposition of a Non-Invertible Biquaternion](the-polar-decomposition-of-a-non-invertible-biquaternion.html), for the partial isometry of a singular element
-- [The Complete Polar Decomposition of an Invertible Biquaternion](the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the four-factor word and the rotor factor
+- [The Polar Decomposition of a Non-Regular Biquaternion](the-polar-decomposition-of-a-non-regular-biquaternion.html), for the partial isometry of a singular element
+- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the four-factor word and the rotor factor
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the regularity of the carrier away from the origin

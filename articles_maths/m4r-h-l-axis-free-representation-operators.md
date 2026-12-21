@@ -145,7 +145,7 @@ for every operator, and $\digamma_{\mathrm{rep}}$ is given in the two bases by t
 
 **Composition.** $L_{\tilde q}R_{\tilde p}L_{\tilde q'}R_{\tilde p'}=L_{\tilde q\tilde q'}R_{\tilde p'\tilde p}$, with the reversal in the second slot; the family is a copy of $\mathbb{H}\times\mathbb{H}_{\mathrm{opp}}$.
 
-**The invertibles.** Invertible members are the products of two non-zero elements, with inverse $L_{\tilde q^{-1}}R_{\tilde p^{-1}}$, forming the seven-dimensional group of the previous section.
+**The invertibles.** Regular members are the products of two non-zero elements, with inverse $L_{\tilde q^{-1}}R_{\tilde p^{-1}}$, forming the seven-dimensional group of the previous section.
 
 **The isometries.** A product has four equal singular values $\sqrt{N(\tilde q)N(\tilde p)}$, so it is orthogonal exactly when $N(\tilde q)N(\tilde p)=1$, a condition invariant under the scaling and therefore a six-dimensional family inside the seven-dimensional cone. The multiplicative members among them are those with $\tilde p=\tilde q^{-1}$, which is the three-dimensional group $SO(3)$. So the intersection of the pair with $O(4)$ is strictly larger than the group of automorphisms, and the excess consists of the two-sided rotations with no conjugation in them.
 

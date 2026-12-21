@@ -4,7 +4,7 @@
 
 The left regular representation $L_{\tilde q}(x)=\tilde q x$ is a faithful four-dimensional real representation. This article solves its eigenvalue problem: the characteristic polynomial is $((\lambda-q_t)^2+|\vec q|^2)^2$, the minimal polynomial is $(\lambda-q_t)^2+|\vec q|^2$ off the real axis and $\lambda-q_t$ on it, and the complex eigenvalues are $q_t\pm i|\vec q|$. The two eigenvalues are distinct exactly when $\vec q\ne0$. That condition is **Radiality**; its failure is **Non-Radiality**, and the degenerate locus is the real axis. Every element is semisimple, so there is no defective element.
 
-The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm is [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the eigenbasis is [Eigenvalue Decomposition and Eigenbasis of a Quaternion](eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html); the comparison with the norm is [Relations between the Quaternion Norm and the Invertible and Radial Strata](relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html).
+The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm is [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the eigenbasis is [Eigenvalue Decomposition and Eigenbasis of a Quaternion](eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html); the comparison with the norm is [Relations between the Quaternion Norm and the Regular and Radial Strata](relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html).
 
 **Notation.** An element is $\tilde q=q_t+\vec q=q_t e_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, with $\vec q^2=-|\vec q|^2e_t$. The conjugate is $\tilde q^{\natural}=q_t-\vec q$, the quaternion norm is $\langle\tilde q\rangle_{\natural}=\tilde q\tilde q^{\natural}=q_t^2+|\vec q|^2$, and the modulus is $|\tilde q|=\sqrt{\langle\tilde q\rangle_{\natural}}$. The letter $s=|\vec q|$ is reserved for the length of the vector part, so $|\tilde q|^2=q_t^2+s^2$. The length $|\vec q|$ and the modulus $|\tilde q|$ are different numbers.
 
@@ -75,7 +75,7 @@ a real line through the origin, closed in $\mathbb H$, of dimension one and meas
 
 **Proposition.** For $\tilde q=q_t\in\mathbb R$, $L_{\tilde q}=q_t\,\mathrm{id}$, the spectrum is $\{q_t\}$, the eigenspace is all of $\mathbb H_{\mathbb C}$, and the minimal polynomial is $\lambda-q_t$; the element is semisimple.
 
-**Remark (degeneracy is not invertibility).** The degenerate set contains every nonzero real quaternion, and every nonzero quaternion is invertible. Non-Radiality therefore does not imply non-invertibility; the comparison is in [Relations between the Quaternion Norm and the Invertible and Radial Strata](relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html).
+**Remark (degeneracy is not invertibility).** The degenerate set contains every nonzero real quaternion, and every nonzero quaternion is invertible. Non-Radiality therefore does not imply non-invertibility; the comparison is in [Relations between the Quaternion Norm and the Regular and Radial Strata](relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html).
 
 ## Semisimplicity and the Absence of Defect
 
@@ -109,7 +109,7 @@ a real line through the origin, closed in $\mathbb H$, of dimension one and meas
 
 **Corollary.** Among the three, $\mathbb H$ is the only division algebra, the only one with a definite vector form, and the only one with no defective element; its degenerate locus is the smallest possible nonempty one, a line.
 
-**Remark.** In $\mathbb B$ the spectral cone $B^2=0$ is distinct from the null cone of the norm, $Q_t^2+B^2=0$; the first is where the eigenvalues coalesce, the second where the element is a zero divisor. See [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html).
+**Remark.** In $\mathbb B$ the spectral cone $B^2=0$ is distinct from the null cone of the norm, $Q_t^2+B^2=0$; the first is where the eigenvalues coalesce, the second where the element is a zero divisor. See [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html).
 
 ## Summary
 
@@ -140,7 +140,7 @@ Every element is semisimple, because $\mathbb R[\tilde q]$ is $\mathbb R$ or $\m
 - [Quaternion Algebra](quaternion-algebra.html), for the multiplication table, the conjugation and the scalar–vector decomposition.
 - [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html), for the quaternion norm and the division property.
 - [Eigenvalue Decomposition and Eigenbasis of a Quaternion](eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html), for the centraliser, the eigenlines and the eigenbasis.
-- [Relations between the Quaternion Norm and the Invertible and Radial Strata](relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html), for the comparison of the two quadratic conditions.
+- [Relations between the Quaternion Norm and the Regular and Radial Strata](relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html), for the comparison of the two quadratic conditions.
 - [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html), for the three nonempty sectors and the empty fourth.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the biquaternion cone and its strata.
 - [Split-Quaternion Algebra](split-quaternion-algebra.html), for the split-quaternion multiplication and the element $1+\vec e_x+\vec e_y$.

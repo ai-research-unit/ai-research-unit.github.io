@@ -14,9 +14,9 @@ $$
 N(\tilde Q)=Q_t^2+B^2=0,
 $$
 
-so it is Non-Invertible, non-invertible, and a two-sided zero divisor; it therefore lies in the null cone $\mathcal{N}=\{N=0\}$. The two classes differ in the vector square. A non-trivial idempotent has $B^2=-\tfrac14\neq0$ and is Radial, with spectrum $\{1,0\}$. A non-zero nilpotent has $B^2=0$ and is Non-Radial, with spectrum $\{0\}$.
+so it is Non-Regular, non-invertible, and a two-sided zero divisor; it therefore lies in the null cone $\mathcal{N}=\{N=0\}$. The two classes differ in the vector square. A non-trivial idempotent has $B^2=-\tfrac14\neq0$ and is Radial, with spectrum $\{1,0\}$. A non-zero nilpotent has $B^2=0$ and is Non-Radial, with spectrum $\{0\}$.
 
-The article is a synthesis. It repeats the short proofs that make the membership immediate, collects the status of the two classes in one table, and points to the articles that own each object. It belongs to the spectral-strata group: the spectral condition $B^2\neq0$, the characteristic polynomial and the non-radial cone are *The Spectrum of a Biquaternion*, and the four strata $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ with the two conditions read together are *Relations between the N Norm and the Invertible and Radial Strata*. The norm criterion is *Invertibility and Non-Invertibility in the Biquaternion Algebra*; the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the nilpotents are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; and the cone is *The Non-Invertible stratum*. The two classes are also two of the four *potency* names: the four strata are named after the shape an element reaches by rescaling, the nilpotent, the scaled idempotent, the scaled unipotent and, where no rescaling reaches any of the three, the apotent; the definition and the dichotomy are in *The Invertible Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*. This article treats the two strata that lie in the null cone; the scaled unipotent stratum $\Sigma_{10}$ and the apotent stratum $\Sigma_{11}$ are outside it.
+The article is a synthesis. It repeats the short proofs that make the membership immediate, collects the status of the two classes in one table, and points to the articles that own each object. It belongs to the spectral-strata group: the spectral condition $B^2\neq0$, the characteristic polynomial and the non-radial cone are *The Spectrum of a Biquaternion*, and the four strata $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ with the two conditions read together are *Relations between the N Norm and the Regular and Radial Strata*. The norm criterion is *Regularity and Non-Regularity in the Biquaternion Algebra*; the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the nilpotents are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; and the cone is *The Non-Regular stratum*. The two classes are also two of the four *potency* names: the four strata are named after the shape an element reaches by rescaling, the nilpotent, the scaled idempotent, the scaled unipotent and, where no rescaling reaches any of the three, the apotent; the definition and the dichotomy are in *The Regular Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*. This article treats the two strata that lie in the null cone; the scaled unipotent stratum $\Sigma_{10}$ and the apotent stratum $\Sigma_{11}$ are outside it.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$, with $Q_\imath\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$. The **quaternionic norm** is
 
@@ -33,8 +33,8 @@ A **non-trivial idempotent** is an idempotent different from $0$ and $e_t$. A **
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the two strata of the zero-divisor cone and the null cone | [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html) |
-| the two sectors and the two conditions | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
-| the null cone and the group of invertibles | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the two sectors and the two conditions | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
+| the null cone and the group of invertibles | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
 
 ## The Norm Criterion
 
@@ -223,7 +223,7 @@ which is non-invertible and Radial, with the distinct eigenvalues $0$ and $2$. E
 | $\tfrac12(e_t+i\vec e_z)$ | $\tfrac12$ | $0$ | $-\tfrac14$ | $\{1,0\}$ | $\Sigma_{01}$ | zero divisor, eigenbasis |
 | $\tfrac12(\vec e_x+i\vec e_y)$ | $0$ | $0$ | $0$ | $\{0\}$ | $\Sigma_{00}$ | nilpotent, no eigenbasis |
 
-On the cone the two conditions coincide: there $Q_t=0$ exactly when $B^2=0$. Off the cone they are independent: a unit may be defective, and a zero divisor may have separated eigenvalues. This is why the idempotents can be Non-Invertible and Radial at the same time.
+On the cone the two conditions coincide: there $Q_t=0$ exactly when $B^2=0$. Off the cone they are independent: a unit may be defective, and a zero divisor may have separated eigenvalues. This is why the idempotents can be Non-Regular and Radial at the same time.
 
 ## The Trivial Cases and the Origin
 
@@ -246,7 +246,7 @@ The biquaternion case is the one where the two conditions separate. The comparis
 | $\mathbb{B}$ (over $\mathbb{C}$) | $Q_t^2+B^2$ indefinite | the punctured cone | yes | yes | non-empty |
 | $\mathbb{B}_{\mathrm{spl}}$ | $\lvert Q_+\rvert^2\lvert Q_-\rvert^2$ | a half vanishes | yes | none | empty |
 
-Over $\mathbb{C}$ and $\mathbb{H}$ read over $\mathbb{R}$, the norm is definite, so every non-zero element is a unit. The biquaternion algebra, read over $\mathbb{C}$, has an indefinite complex norm, and both classes appear. The split-biquaternion algebra is $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$, the split complex unit $j$ with $j^2=1$, an element $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_-\tilde\Pi_{\mathrm{id},2}$, and the reduced norm $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$. Its reduced norm is a product, and a vanishing factor forces a whole half to vanish, hence a scalar half and a degenerate spectrum. There the idempotents are Non-Invertible ($N=0$) and spectrally *degenerate*, so the stratum $\Sigma_{01}$ is empty. The statement is made with the *reduced* norm $\Delta$ and the *reduced* characteristic polynomial, the two invariants of $\mathbb{H}\oplus\mathbb{H}$ used in *The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra*, which also proves the emptiness; it is not a statement about the form $Q_t^2+B^2$ on the eight real coordinates, under which a half-vanishing element need not be Non-Invertible. The biquaternion algebra is the case where the norm is a sum, and that is exactly what allows a Non-Invertible Radial idempotent.
+Over $\mathbb{C}$ and $\mathbb{H}$ read over $\mathbb{R}$, the norm is definite, so every non-zero element is a unit. The biquaternion algebra, read over $\mathbb{C}$, has an indefinite complex norm, and both classes appear. The split-biquaternion algebra is $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$, the split complex unit $j$ with $j^2=1$, an element $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_-\tilde\Pi_{\mathrm{id},2}$, and the reduced norm $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$. Its reduced norm is a product, and a vanishing factor forces a whole half to vanish, hence a scalar half and a degenerate spectrum. There the idempotents are Non-Regular ($N=0$) and spectrally *degenerate*, so the stratum $\Sigma_{01}$ is empty. The statement is made with the *reduced* norm $\Delta$ and the *reduced* characteristic polynomial, the two invariants of $\mathbb{H}\oplus\mathbb{H}$ used in *The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra*, which also proves the emptiness; it is not a statement about the form $Q_t^2+B^2$ on the eight real coordinates, under which a half-vanishing element need not be Non-Regular. The biquaternion algebra is the case where the norm is a sum, and that is exactly what allows a Non-Regular Radial idempotent.
 
 ## The Null Field
 
@@ -316,11 +316,11 @@ The field straddles the two elementary sectors, which is why the stratum's readi
 
 ## The Material Slice
 
-The material parts of this sector are read in [The Non-Invertible Radial Stratum in the Material Sector: Massless in Motion](the-non-invertible-radial-stratum-in-the-material-sector-massless-in-motion.html) and in [The Non-Invertible Non-Radial Stratum in the Material Sector: The Vacuum](the-non-invertible-non-radial-stratum-in-the-material-sector-the-vacuum.html).
+The material parts of this sector are read in [The Non-Regular Radial Stratum in the Material Sector: Massless in Motion](the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html) and in [The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum](the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum.html).
 
 ## The Informational Slice
 
-The informational parts of this sector are read in [The Non-Invertible Radial Stratum in the Informational Sector: Pure States](the-non-invertible-radial-stratum-in-the-informational-sector-pure-states.html) and in [The Non-Invertible Non-Radial Stratum in the Informational Sector: The Zero Element](the-non-invertible-non-radial-stratum-in-the-informational-sector-the-zero-element.html).
+The informational parts of this sector are read in [The Non-Regular Radial Stratum in the Informational Sector: Pure States](the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html) and in [The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element](the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html).
 
 ## The Interpretations
 
@@ -328,11 +328,11 @@ The non-trivial idempotent is a rank-one projector, a pure state and a vacuum at
 
 ## Summary
 
-Every non-trivial idempotent and every non-zero nilpotent has $N=Q_t^2+B^2=0$. Each is therefore Non-Invertible, non-invertible, a two-sided zero divisor, and a point of the null cone $\mathcal{N}$.
+Every non-trivial idempotent and every non-zero nilpotent has $N=Q_t^2+B^2=0$. Each is therefore Non-Regular, non-invertible, a two-sided zero divisor, and a point of the null cone $\mathcal{N}$.
 
 The two classes are the two strata of the punctured cone. A non-trivial idempotent has $Q_t=\tfrac12$ and $B^2=-\tfrac14$; its spectrum is $\{1,0\}$ and its minimal polynomial is $X(X-1)$; it is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) and lies in $\Sigma_{01}$. A non-zero nilpotent has $Q_t=0$ and $B^2=0$; its spectrum is $\{0\}$ and its minimal polynomial is $X^2$; it is Non-Radial ($B^2=0$) and lies in $\Sigma_{00}$.
 
-The stratum split of the cone is the spectral split: the pure stratum is $\Sigma_{00}$ minus the origin, the non-pure stratum is $\Sigma_{01}$. The two cones $\mathcal{N}$ and $\mathcal{S}$ meet exactly on the square-zero elements, so the nilpotents are the doubly degenerate part and the idempotents the Non-Invertible Radial part.
+The stratum split of the cone is the spectral split: the pure stratum is $\Sigma_{00}$ minus the origin, the non-pure stratum is $\Sigma_{01}$. The two cones $\mathcal{N}$ and $\mathcal{S}$ meet exactly on the square-zero elements, so the nilpotents are the doubly degenerate part and the idempotents the Non-Regular Radial part.
 
 The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t$ is an idempotent but is a unit, of norm $1$, outside the cone. Neither is a non-trivial idempotent, and only the origin is a nilpotent, the trivial one.
 
@@ -352,24 +352,24 @@ The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t
 | $\tilde\Pi_{\mathrm{id}}$ | a non-trivial idempotent, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ |
 | $\vec{Ζ}$ | a pure root of $1$, $\vec{Ζ}^2=e_t$, $B^2=-1$, and $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec{Ζ})$ |
 | $\tilde\Pi_{\mathrm{nil}}$ | a non-zero nilpotent, $\tilde\Pi_{\mathrm{nil}}^2=0$ |
-| $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ | the Non-Invertible Radial Stratum, the scaled idempotent stratum |
+| $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ | the Non-Regular Radial Stratum, the scaled idempotent stratum |
 | $\Sigma_{00}=\{N=0,\ B^2=0\}$ | the doubly degenerate stratum, the nilpotent stratum |
 | $\Sigma_{10}=\{N\neq0,\ B^2=0\}$, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ | the scaled unipotent and apotent stratums, outside the cone |
 
 ## Further Reading
 
 - [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html), for the spectral criterion, the characteristic polynomial and the non-radial cone.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the norm, the criterion, the pure and non-pure strata.
-- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html), for the annihilators and the form-free proof of the criterion.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the norm, the criterion, the pure and non-pure strata.
+- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the annihilators and the form-free proof of the criterion.
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents.
 - [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the nilpotent cone.
-- [The Invertible Radial Stratum: Apotent Elements](the-invertible-radial-stratum-apotent-elements.html), for $\Sigma_{11}$ and the units with distinct eigenvalues.
-- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$ and the units with a repeated eigenvalue.
-- [The Non-Invertible stratum](../articles_maths/the-non-invertible-stratum.html), for the cone as a set, its geometry and its topology.
-- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$ and the scaled idempotents.
-- [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotents.
+- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$ and the units with distinct eigenvalues.
+- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$ and the units with a repeated eigenvalue.
+- [The Non-Regular stratum](../articles_maths/the-non-regular-stratum.html), for the cone as a set, its geometry and its topology.
+- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$ and the scaled idempotents.
+- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotents.
 - [The Product of Two Unipotent Elements and Its Spectrum](the-product-of-two-unipotent-elements-and-its-spectrum.html), for the unipotents $e_t+\vec\Pi_{\mathrm{nil}}$, the unit shift of the nilpotents.
-- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the chain of invariants.
+- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the chain of invariants.
 - [The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra](../articles_maths/the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html), for the contrast in the split case.
 - S. J. Sangwine and D. Alfsmann, "Determination of the biquaternion divisors of zero, including the idempotents and nilpotents", *Advances in Applied Clifford Algebras* **20** (2010) 401--416.
-- [Potency, the N Norm and the Invertible and Radial Strata](potency-the-n-norm-and-the-invertible-and-radial-strata.html), for the four-way partition in which these two strata are the two Non-Invertible classes.
+- [Potency, the N Norm and the Regular and Radial Strata](potency-the-n-norm-and-the-regular-and-radial-strata.html), for the four-way partition in which these two strata are the two Non-Regular classes.

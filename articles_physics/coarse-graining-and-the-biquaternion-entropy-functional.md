@@ -105,7 +105,7 @@ $$
 \langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac{1}{4}\left(1 - |\vec s_{\Psi}|^2\right)e_t \neq 0 \qquad (|\vec s_{\Psi}| < 1),
 $$
 
-so it is invertible and its logarithm exists. A **pure** state has $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = 0$: it is Non-Invertible, a zero divisor, the logarithm does not exist there, and the entropy is defined on the boundary by continuity. The locus where the entropy functional is analytically singular is exactly the locus of purity, and that coincidence is the geometric content of the whole subject.
+so it is invertible and its logarithm exists. A **pure** state has $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = 0$: it is Non-Regular, a zero divisor, the logarithm does not exist there, and the entropy is defined on the boundary by continuity. The locus where the entropy functional is analytically singular is exactly the locus of purity, and that coincidence is the geometric content of the whole subject.
 
 ### Definition from the Spectral Decomposition
 

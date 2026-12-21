@@ -8,18 +8,18 @@ The letters are fixed with the base. *Algebra and Element Conventions* states th
 
 A convention is not a description. Nothing in the algebra forces $\theta$ rather than another letter for an angle; what is not free is that one letter has one sense in one article.
 
-## The Two Bits: Invertible and Radial
+## The Two Bits: Regular and Radial
 
 **The names of the two bits.** The strata of the biquaternion algebra use two orthogonal names, the first the norm bit and the second the discriminant bit:
 
 | bit | condition | name | former synonym (article prose only) |
 |---|---|---|---|
-| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Invertible** | N-regular; norm-regular |
-| norm $N$ | $N=0$ | **Non-Invertible** | N-degenerate; norm-degenerate |
+| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Regular** | N-regular; norm-regular |
+| norm $N$ | $N=0$ | **Non-Regular** | N-degenerate; norm-degenerate |
 | discriminant $B^2=Q_x^2+Q_y^2+Q_z^2$ | $B^2\neq0$ | **Radial** | spectrally regular |
 | discriminant $B^2$ | $B^2=0$ | **Non-Radial** | spectrally degenerate; circular |
 
-In every stratum name and slug the invertible word comes first and the radial word second: the Invertible Radial Stratum, the Non-Invertible Radial Stratum, the Invertible Non-Radial Stratum, the Non-Invertible Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged.
+In every stratum name and slug the Regular word comes first and the Radial word second: the Regular Radial Stratum, the Non-Regular Radial Stratum, the Regular Non-Radial Stratum, the Non-Regular Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged. **Invertibility is a property of Regular biquaternions.** An element is invertible in the plain product when it has a two-sided inverse; for the plain product this holds if and only if the element is Regular, and the group of invertibles is the Regular set.
 
 ## The Reserved Letters
 
@@ -73,7 +73,7 @@ In every stratum name and slug the invertible word comes first and the radial wo
 
 **Every scalar outside the eight is $\digamma$ and a label.** The label names the sense, not the letter's own history, and it is a word of three or four letters: $\digamma_{\mathrm{map}}$ the map coefficient, $\digamma_{\mathrm{koop}}$ the Koopman generator, $\digamma_{\mathrm{wfn}}$ a wave-function coefficient, $\digamma_{\mathrm{def}}$ a deformation parameter, $\digamma_{\mathrm{tpl}}$ a topological entropy, $\digamma_{\mathrm{lvl}}$ a level of the norm, $\digamma_{\mathrm{amp}}$ an amplitude, $\digamma_{\mathrm{nil}}$ the coefficient of a nilpotent shape.
 
-**The potency pair is labelled $\mathrm{scl}$ and $\mathrm{ptc}$.** A scalar multiple of a shape is written with the **coefficient** $\digamma_{\mathrm{scl}}$, the scale factor of the shape in the element: $\tilde Q=\digamma_{\mathrm{scl}}u$ and $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, with $\digamma_{\mathrm{scl}}=Q_t$ on the scaled unipotent stratum $\Sigma_{10}$ and $\digamma_{\mathrm{scl}}=2Q_t$ on the scaled idempotent stratum $\Sigma_{01}$. The **potency** is its reciprocal, $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$, the scalar with $\digamma_{\mathrm{ptc}}\tilde Q$ equal to the shape. The two labels are the pair of *Potency, the N Norm and the Invertible and Radial Strata*, §*The Three Shapes*, and the broader corpus already writes $\digamma_{\mathrm{scl}}$ for the scale on an idempotent, $B^{2}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})$.
+**The potency pair is labelled $\mathrm{scl}$ and $\mathrm{ptc}$.** A scalar multiple of a shape is written with the **coefficient** $\digamma_{\mathrm{scl}}$, the scale factor of the shape in the element: $\tilde Q=\digamma_{\mathrm{scl}}u$ and $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, with $\digamma_{\mathrm{scl}}=Q_t$ on the scaled unipotent stratum $\Sigma_{10}$ and $\digamma_{\mathrm{scl}}=2Q_t$ on the scaled idempotent stratum $\Sigma_{01}$. The **potency** is its reciprocal, $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$, the scalar with $\digamma_{\mathrm{ptc}}\tilde Q$ equal to the shape. The two labels are the pair of *Potency, the N Norm and the Regular and Radial Strata*, §*The Three Shapes*, and the broader corpus already writes $\digamma_{\mathrm{scl}}$ for the scale on an idempotent, $B^{2}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})$.
 
 **The letter $c$ never carries a shape.** Where a shape coefficient would otherwise be written $c$, it takes the fallback with the shape's label and Peirce slot: $\digamma_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}$ and $\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}$ are the coefficients of the two companion nilpotents in *The Polarized Module of the Biquaternion Algebra*, and a doubly null line written $\digamma_{\mathrm{amp}}(e_t+i\vec u)$ has amplitude $\digamma_{\mathrm{amp}}$, its idempotent being $\tfrac12(e_t+i\vec u)$. The free letters $a$, $b$ and $d$ keep their places in the same displays, and $c$ remains the generic constant of the mathematics corpus and the speed of light of the broader corpus everywhere else.
 

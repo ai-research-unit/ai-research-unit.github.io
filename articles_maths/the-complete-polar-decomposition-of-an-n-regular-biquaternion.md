@@ -1,3 +1,3 @@
-# __The Complete Polar Decomposition of an Invertible Biquaternion__
+# __The Complete Polar Decomposition of a Regular Biquaternion__
 
-This article has been renamed in the radial/invertible migration. It is now [The Complete Polar Decomposition of an Invertible Biquaternion](the-complete-polar-decomposition-of-an-invertible-biquaternion.html).
+This article has been renamed in the radial/invertible and regular migrations. It is now [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html).

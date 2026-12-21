@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
 **The question.** The spin-half carrier is a null plane. Is it also Non-Radial ($B^2=0$), and where inside an ideal do the two eigenvalues coincide?
 
@@ -10,7 +10,7 @@
 
 **What the article proves.** In this order. That $B^2(\lambda P)=-\lambda^2/4$, so the plane is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. That the spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$. That every element of an ideal has spectrum $\{0,\tau\}$, that the degenerate elements are those of trace zero, that they form a complex line, and that they are exactly the square-zero elements. The comparison with the centre and the vector part.
 
-**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and Invertibility in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-invertibility-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html).
 
 **Conventions.** $Q_t=\tfrac12\operatorname{tr}A$, $N=\det A$, $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$, $\Delta=-4B^2$. The eigenvalues are $\lambda_\pm=\tfrac12\tau\pm\tfrac12\sqrt{\Delta}$. The basis of the ideal is $(P,E_2P)$ with $E_2=-i\sigma_2$, and $E_2P$ at the axis $e_3$ is the matrix with the single entry $i$ in position $(2,1)$.
 
@@ -130,7 +130,7 @@ Inside an ideal every element has spectrum $\{0,\tau\}$; the degenerate elements
 ## Further Reading
 
 - [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html), for the source's eigenvalue computation.
-- [The Spin-Half Biquaternion Space and Invertibility in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-invertibility-in-m2c.html), for the determinant on the same spaces.
-- [The Spin-Half Biquaternion Space and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata-in-m2c.html), for the sector table.
+- [The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html), for the determinant on the same spaces.
+- [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html), for the sector table.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic relation in the biquaternion algebra.
 - [The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html), for the opposite extreme, where the whole carrier is degenerate.

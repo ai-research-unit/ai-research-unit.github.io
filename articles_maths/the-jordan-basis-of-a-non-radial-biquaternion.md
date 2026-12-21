@@ -34,7 +34,7 @@ $$
 \mathcal S=\Sigma_{10}\sqcup\Sigma_{00},
 $$
 
-and each sector has its own article: *The Invertible Non-Radial Stratum: Scaled Unipotent Elements* for $\Sigma_{10}$ and *The Non-Invertible Non-Radial Stratum: Nilpotent Elements* for $\Sigma_{00}$. The sector articles compute the Peirce data, the generators and the comparison with the other sectors. This article treats what the two sectors have in common: the equation, the strata, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the sector sits inside the spectral partition.
+and each sector has its own article: *The Regular Non-Radial Stratum: Scaled Unipotent Elements* for $\Sigma_{10}$ and *The Non-Regular Non-Radial Stratum: Nilpotent Elements* for $\Sigma_{00}$. The sector articles compute the Peirce data, the generators and the comparison with the other sectors. This article treats what the two sectors have in common: the equation, the strata, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the sector sits inside the spectral partition.
 
 **The word degenerate refers to the spectrum only.** It says that the two eigenvalues coincide, not that the element is a zero divisor and not that the element fails to be diagonalisable. Two warnings fix the reading. The scalar line $\mathbb C e_t$ lies in the sector, and its points are central, hence semisimple; the origin is diagonalisable as well. The defective elements form the **Jordan part** $\mathcal S^{\mathrm n}\cup\mathcal S^{\mathrm u}$ of the sector, a proper subset. Conversely, an element outside the sector can be a zero divisor: the Hermitian idempotent $\tfrac12(e_t+i\vec u)$ with $\vec u\cdot\vec u=1$ has $B^2=-\tfrac14$ and $\det\mathsf{M}_2(\tilde Q)=0$. Non-Radiality and degeneracy of the product are independent conditions.
 
@@ -103,7 +103,7 @@ $$
 
 and on the sector the three conditions "$\det\mathsf{M}_2(\tilde Q)\neq0$", "$Q_t\neq0$" and "$\tilde Q$ is invertible with repeated eigenvalue" are equivalent.
 
-*Proof.* By the theorem, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. A complex square vanishes exactly when its argument does. The last equivalence is the criterion of *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors*, which identifies $\det\mathsf{M}_2(\tilde Q)\neq0$ with invertibility. ∎
+*Proof.* By the theorem, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. A complex square vanishes exactly when its argument does. The last equivalence is the criterion of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*, which identifies $\det\mathsf{M}_2(\tilde Q)\neq0$ with invertibility. ∎
 
 **Corollary (both kinds of element).** The sector contains units and zero divisors. Its unit half is $\Sigma_{10}$; its zero-divisor half is $\Sigma_{00}\setminus\{0\}$, the nilpotent stratum. Hence Non-Radiality is not a form of non-invertibility: every element of $\Sigma_{10}$ is invertible, with inverse
 
@@ -656,7 +656,7 @@ The four strata are collected in the table.
 | $\Sigma_{01}$ | $=0$ | $\neq0$ | $3$ | the zero divisor with distinct eigenvalues, one of them zero |
 | $\Sigma_{00}$ | $=0$ | $=0$ | $2$ | the nilpotents, with the origin adjoined |
 
-**Remark (density and boundary).** The sector is closed with empty interior, so every point of it is a limit of points of the Radial stratum; it is the boundary of the open set on which the eigenbasis exists. The two conditions are independent, and the strata $\Sigma_{10}$ and $\Sigma_{01}$ are the witnesses: each is a non-empty open part of one cone on which the other condition is non-zero. The comparison of the two cones is *Relations between the N Norm and the Invertible and Radial Strata*.
+**Remark (density and boundary).** The sector is closed with empty interior, so every point of it is a limit of points of the Radial stratum; it is the boundary of the open set on which the eigenbasis exists. The two conditions are independent, and the strata $\Sigma_{10}$ and $\Sigma_{01}$ are the witnesses: each is a non-empty open part of one cone on which the other condition is non-zero. The comparison of the two cones is *Relations between the N Norm and the Regular and Radial Strata*.
 
 ## Consequences
 
@@ -762,15 +762,15 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the cone, the three strata and the similarity classification
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the complementary sector and the eigenbasis construction
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the matrix reading of the eigenbasis
-- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), for the unit half as a sector, with the Peirce data and the degenerate limits of the eigenbasis
-- [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html), for the nilpotent half as a sector, with the same Peirce data
-- [Relations between the Complete Polar Decomposition and Eigenbasis of an Invertible Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-invertible-biquaternion.html), for the chain as the limit of a rescaled eigenbasis
+- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the unit half as a sector, with the Peirce data and the degenerate limits of the eigenbasis
+- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the nilpotent half as a sector, with the same Peirce data
+- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the chain as the limit of a rescaled eigenbasis
 - [Worked Examples of an Eigenbasis of a Biquaternion](worked-examples-of-an-eigenbasis-of-a-biquaternion.html), for the explicit constructions in coordinates
-- [One-Sided Operators on the Invertible stratum](one-sided-operators-on-the-invertible-stratum.html), for the degenerate operator on the two-sided module
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the norm and its partition
-- [The Invertible stratum](the-invertible-stratum.html) and [The Non-Invertible stratum](the-non-invertible-stratum.html), for the two halves of the norm partition
-- [The Polar Decomposition of a Non-Invertible Biquaternion](the-polar-decomposition-of-a-non-invertible-biquaternion.html), for the vanishing modulus and the partial isometry
-- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the independence of the two cones
+- [One-Sided Operators on the Regular stratum](one-sided-operators-on-the-regular-stratum.html), for the degenerate operator on the two-sided module
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the norm and its partition
+- [The Regular stratum](the-regular-stratum.html) and [The Non-Regular stratum](the-non-regular-stratum.html), for the two halves of the norm partition
+- [The Polar Decomposition of a Non-Regular Biquaternion](the-polar-decomposition-of-a-non-regular-biquaternion.html), for the vanishing modulus and the partial isometry
+- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the independence of the two cones
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra, its coordinates and its conjugations
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the matrix model, the determinant and the trace
 - [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the exponential and its truncated form

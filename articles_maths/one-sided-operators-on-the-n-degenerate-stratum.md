@@ -1,3 +1,3 @@
-# __One-Sided Operators on the Non-Invertible Stratum__
+# __One-Sided Operators on the Non-Regular Stratum__
 
-This article has been renamed in the radial/invertible migration. It is now [One-Sided Operators on the Non-Invertible Stratum](one-sided-operators-on-the-non-invertible-stratum.html).
+This article has been renamed in the radial/invertible and regular migrations. It is now [One-Sided Operators on the Non-Regular Stratum](one-sided-operators-on-the-non-regular-stratum.html).

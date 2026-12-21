@@ -505,7 +505,7 @@ The physical reading is that the value index is a right eigenvalue. Which column
 
 The boundary. The two spinor spaces are isomorphic as left modules and distinct as subspaces, so the copy index is a property of the embedding and not of the module. The reading is therefore about the matrix model of the element, not about an invariant of the category.
 
-### I.5.j — Degeneracy Is Not Non-Invertibility
+### I.5.j — Degeneracy Is Not Non-Regularity
 
 Read: on the cone the determinant is $Q_t^2$, so the cone contains units and the scalar part cuts it in two.
 
@@ -636,4 +636,4 @@ In the mathematics corpus. The six articles of the source table, and inside them
 
 In this category. *The Modules: What the Algebra Acts On* supplies the right ideals that are the eigenspaces and the two spinor spaces that are the columns. *The Four Forms and the Four Norms* supplies the norm whose vanishing is the cone $\Sigma_{01}$ and the positivity the cone lacks. *The H Norm* and *The N Norm* carry the two conditions that the sector table keeps apart.
 
-The sources of this entry. Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum is the diabolic–exceptional table and the square-root law. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the Doppler pair and the warning that two eigenvalues are not two particles. [Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html) is the independence of the cone from invertibility. [Biorthogonal Quantum Mechanics and the Biquaternion Spectrum](biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html) treats the non-Hermitian projectors and the Petermann factor. The gap, the three rates and the degenerate strata are stated here.
+The sources of this entry. Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum is the diabolic–exceptional table and the square-root law. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the Doppler pair and the warning that two eigenvalues are not two particles. [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html) is the independence of the cone from invertibility. [Biorthogonal Quantum Mechanics and the Biquaternion Spectrum](biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html) treats the non-Hermitian projectors and the Petermann factor. The gap, the three rates and the degenerate strata are stated here.

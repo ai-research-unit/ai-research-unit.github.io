@@ -139,7 +139,7 @@ $$
 v_{\Phi,\imath}=\frac{1}{m}\partial_{\imath} S_{\tilde\Xi},
 $$
 
-and it vanishes identically on the Invertible set, because partial derivatives commute.
+and it vanishes identically on the Regular set, because partial derivatives commute.
 
 The circulation of the momentum is quantised only by a node. For a closed loop that links no nodal line, $\oint\vec p\cdot\mathrm{d}\vec l=\oint\nabla S_{\tilde\Xi}\cdot\mathrm{d}\vec l=0$, because $S_{\tilde\Xi}$ is single-valued there. For a loop that links a nodal line the action is multivalued and the integral is $h n$. Divided by $m$ the second is $hn/m$, and that is the circulation of $\vec p/m$, the quantity *The Nodal Set and Quantized Circulation* calls the circulation quantum. It is the circulation of $\vec p/m$ and not of the three-velocity. The physical three-velocity is $\vec v=\vec p/(m\gamma)$, so $\oint\vec v\cdot\mathrm{d}\vec l=hn/(m\gamma)$ only when $\gamma$ is constant along the loop, and on a loop across which $\gamma$ varies the integral is not quantised at all. The agreement of the two formulas is therefore an agreement about $\vec p/m$, and it is an agreement and not a derivation.
 
@@ -324,7 +324,7 @@ $$
 \text{fluid}\;\longrightarrow\;\text{field}\quad(\text{total, but only solutions close}).
 $$
 
-The forward arrow is exact in all three cases, and exact for the same reason. Any nowhere-zero solution gives a density and an action by the polar substitution, and the substitution is a bijection on the Invertible set, so the fluid's data are the field's data and nothing is lost in the passage.
+The forward arrow is exact in all three cases, and exact for the same reason. Any nowhere-zero solution gives a density and an action by the polar substitution, and the substitution is a bijection on the Regular set, so the fluid's data are the field's data and nothing is lost in the passage.
 
 The reverse arrow is where the cases part. Give the fluid a positive density and an action whose gradient is its velocity, and the field is $\varrho\,e^{2\pi iS_{\tilde\Xi}}\varepsilon$. The class is the irrotational barotropic flows of the fluid layer's own articles, and the extra structure is the second-gradient stress — the Korteweg term — that the fluid must carry if a density's curvature is to produce a force. A first-order barotropic fluid cannot hold this field, and that is the content of [The Equation of State and the Barotropic Condition](the-equation-of-state-and-the-barotropic-condition.html)'s negative result.
 

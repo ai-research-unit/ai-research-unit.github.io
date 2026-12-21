@@ -6,7 +6,7 @@
 
 **The order of the article.** The first section fixes the spectrum of a pure operator. The second treats the traceless operators and the symmetric spectra. The third stratifies by multiplicity. The fourth relates the strata to the carriers and to the ideals. The fifth draws the boundary.
 
-**It assumes** *The Fierz–Kofink Identities and the Classification of the Operators at $n=4$* and *The Spin-$\tfrac32$ Carrier and the Rank Strata at $n=4$*. The row at order two is *The Spin-Half Biquaternion Space and the Invertible and Radial Strata*.
+**It assumes** *The Fierz–Kofink Identities and the Classification of the Operators at $n=4$* and *The Spin-$\tfrac32$ Carrier and the Rank Strata at $n=4$*. The row at order two is *The Spin-Half Biquaternion Space and the Regular and Radial Strata*.
 
 **The result in one line.** A pure operator has the spectrum $\{\omega(\bar\chi,Ξ_{\mathrm{wfn}}),0,0,0\}$, a traceless operator the spectrum $\{\pm\alpha,\pm\beta\}$, and a general operator an arbitrary spectrum of four values.
 
@@ -134,5 +134,5 @@ The multiplicity patterns are the five partitions of four, and they stratify the
 - [The Fierz–Kofink Identities and the Classification of the Operators at $n=4$](the-fierz-kofink-identities-and-the-classification-of-the-operators-at-n-4.html), for the Fierz identity.
 - [The Spin-$\tfrac32$ Carrier and the Rank Strata at $n=4$](the-spin-three-halves-carrier-and-the-rank-strata-at-n-4.html), for the rank.
 - [The Spin-Zero Carrier and the Spectral Strata at $n=4$](the-spin-zero-carrier-and-the-spectral-strata-at-n-4.html), for the symmetric spectra.
-- The Spin-Half Biquaternion Space and the Invertible and Radial Strata, for the row at order two.
+- The Spin-Half Biquaternion Space and the Regular and Radial Strata, for the row at order two.
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals-at-n-4.html), for the ideals.

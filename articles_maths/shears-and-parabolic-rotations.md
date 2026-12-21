@@ -83,9 +83,9 @@ $$
 
 The three norm-one sets of the three two-dimensional algebras are therefore a circle, a hyperbola and a pair of parallel lines. The degeneration is the visible form of $\varepsilon^2 = 0$: the quadratic form has lost its non-degenerate directions, and its level set is no longer a curve of curvature but a flat pair of lines.
 
-## Multiplication by an Invertible as a Shear
+## Multiplication by a Regular as a Shear
 
-### Multiplication by an Invertible as a Linear Map
+### Multiplication by a Regular as a Linear Map
 
 Multiplication by an invertible element $u \in \mathbb{C}_{\mathrm{dln}}$ is the $R$-linear map
 

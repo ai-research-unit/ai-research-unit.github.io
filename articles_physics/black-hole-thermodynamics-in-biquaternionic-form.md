@@ -538,7 +538,7 @@ The biquaternion framework houses the thermodynamics — the material sector $\m
 **Companion articles (this series).**
 
 - [Hawking Radiation in Biquaternionic Form](hawking-radiation-in-biquaternionic-form.html), the parent: the surface gravity, the Hawking temperature, the Euclidean period, and the KMS identification of the horizon flow.
-- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the null idempotent.
+- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the null idempotent.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the scale collapse and the two regimes.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html), for the imaginary-time strip, the intrinsic imaginary time of $\mathbb{B}_{\Phi}$, and the modular Hamiltonian in $\mathbb{B}_{\Psi}$.
 - [The Modular Hamiltonian in Biquaternionic Form](the-modular-hamiltonian-in-biquaternionic-form.html), for the modular generator, its spectral form, and the Gibbs structure.

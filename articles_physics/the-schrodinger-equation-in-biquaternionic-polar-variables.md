@@ -14,7 +14,7 @@ $$
 
 with $\Xi$ a complex number at each point of space, $V$ real, and $m$ the mass. This article substitutes the polar form of that one complex number into that one equation and reads what comes out: two real equations, exact and not approximate, a continuity equation for the density and a quantum Hamilton–Jacobi equation for the phase.
 
-**The polar form has two factors and not four, and the reason is that the field is a scalar.** A field that stays in the centre carries an amplitude and a phase, $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$, and nothing else. The four-factor word of the element-valued writing, a scale, a central angle, a Hermitian boost and a real rotor, is a parametrisation of a field that carries a vector part, and its extra two factors are the orientation and the boost of that part. That word belongs to the two-component case, which the article *The Complete Polar Decomposition of an Invertible Biquaternion* treats in full; it is not in this equation, and no result of this article is a special case of it.
+**The polar form has two factors and not four, and the reason is that the field is a scalar.** A field that stays in the centre carries an amplitude and a phase, $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$, and nothing else. The four-factor word of the element-valued writing, a scale, a central angle, a Hermitian boost and a real rotor, is a parametrisation of a field that carries a vector part, and its extra two factors are the orientation and the boost of that part. That word belongs to the two-component case, which the article *The Complete Polar Decomposition of a Regular Biquaternion* treats in full; it is not in this equation, and no result of this article is a special case of it.
 
 **What the article adds is a change of coordinates and not a change of equation.** Nothing here predicts anything the parent does not. The gain is that the flow becomes a statement about two real numbers at each point, a modulus and an angle, and about their two rates.
 
@@ -245,13 +245,13 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 | $Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$ | The quantum potential |
 | $E=k^{2}/(8\pi^{2}m)+V$ | The energy of a plane wave of wave number $k$ |
 
-**On the rotor.** The four-factor word $\Xi=\varrho e^{i\theta_{\mathrm{pha}}}U_{\mathrm b}u_{\mathrm r}$ does not appear in this article. It is the parametrisation of a field that carries a vector part, it is treated in *The Complete Polar Decomposition of an Invertible Biquaternion*, and its Bose-like reading of a precessing frame belongs to the two-component case.
+**On the rotor.** The four-factor word $\Xi=\varrho e^{i\theta_{\mathrm{pha}}}U_{\mathrm b}u_{\mathrm r}$ does not appear in this article. It is the parametrisation of a field that carries a vector part, it is treated in *The Complete Polar Decomposition of a Regular Biquaternion*, and its Bose-like reading of a precessing frame belongs to the two-component case.
 
 ## Further Reading
 
 - [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html), for the equation, the scalar field and the centrality of $i$.
-- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the four-factor word of a field that carries a vector part.
-- [The Meaning of Invertibility and Non-Invertibility](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for $N$ and the zero-divisor cone of the element-valued case.
+- [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the four-factor word of a field that carries a vector part.
+- [The Meaning of Regularity and Non-Regularity](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html), for $N$ and the zero-divisor cone of the element-valued case.
 - [The Schrödinger Equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), for the pair read as the first term of a series.
 - [The Lagrangian and the Schrödinger Equation](the-lagrangian-and-the-schrodinger-equation.html), for the action whose variation is the equation, and for the phase rotation that the pair's continuity equation carries.
 - Erwin Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* 40 (1927) 322–326, for the continuity equation and the Hamilton–Jacobi equation of a scalar wave.

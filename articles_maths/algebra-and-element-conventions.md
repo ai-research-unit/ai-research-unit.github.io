@@ -14,18 +14,18 @@ The order is the order of dependence. The base is read first; the products come 
 
 **No contravariant index appears in this article, and none appears anywhere in the series.** The one metric is the unit metric $\delta_{\mu\nu}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_\mu\varepsilon_\mu$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
 
-## The Two Bits: Invertible and Radial
+## The Two Bits: Regular and Radial
 
 **The names of the two bits.** The strata of the biquaternion algebra use two orthogonal names, the first the norm bit and the second the discriminant bit:
 
 | bit | condition | name | former synonym (article prose only) |
 |---|---|---|---|
-| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Invertible** | N-regular; norm-regular |
-| norm $N$ | $N=0$ | **Non-Invertible** | N-degenerate; norm-degenerate |
+| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Regular** | N-regular; norm-regular |
+| norm $N$ | $N=0$ | **Non-Regular** | N-degenerate; norm-degenerate |
 | discriminant $B^2=Q_x^2+Q_y^2+Q_z^2$ | $B^2\neq0$ | **Radial** | spectrally regular |
 | discriminant $B^2$ | $B^2=0$ | **Non-Radial** | spectrally degenerate; circular |
 
-In every stratum name and slug the invertible word comes first and the radial word second: the Invertible Radial Stratum, the Non-Invertible Radial Stratum, the Invertible Non-Radial Stratum, the Non-Invertible Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged.
+In every stratum name and slug the Regular word comes first and the Radial word second: the Regular Radial Stratum, the Non-Regular Radial Stratum, the Regular Non-Radial Stratum, the Non-Regular Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged. **Invertibility is a property of Regular biquaternions.** An element is invertible in the plain product when it has a two-sided inverse; for the plain product this holds if and only if the element is Regular, and the group of invertibles is the Regular set.
 
 ## Groups, Rings and Operations
 
@@ -341,9 +341,9 @@ $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},
 $$
 
-with the scale $\varrho>0$, the central phase $e^{i\theta_{\mathrm{pha}}}$ of modulus one on the branch $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of norm one and the unit real quaternion rotor $\tilde u_{\mathrm r}$. The plain name is kept for the pair: *the polar decomposition* is the two-factor word, and *complete* marks the refinement into four factors, one per slot, $1+1+3+3$ real parameters. The word is defined and proved in *The Complete Polar Decomposition of an Invertible Biquaternion*.
+with the scale $\varrho>0$, the central phase $e^{i\theta_{\mathrm{pha}}}$ of modulus one on the branch $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of norm one and the unit real quaternion rotor $\tilde u_{\mathrm r}$. The plain name is kept for the pair: *the polar decomposition* is the two-factor word, and *complete* marks the refinement into four factors, one per slot, $1+1+3+3$ real parameters. The word is defined and proved in *The Complete Polar Decomposition of a Regular Biquaternion*.
 
-**The word on the three closures, and the one place it fails.** The closures of *The Carriers, the Representation, the Spin and the Closure* carry the word with slots fixed by their reality conditions, and the fixed slots are the closures' dimensions read off the word. On the centre $\mathbb{C}e_t$ the boost is the identity and the rotor is a sign, so only $\varrho$ and $\theta_{\mathrm{pha}}$ are live, $1+1=2$. On the material sector $\mathbb{B}_\Phi$ the phase is confined to $\{0,\pi/2\}$ and the rotor is fixed by the element, so the boost is the only free unit, $1+3=4$. On the minimal left ideals the norm is identically zero, so no element is Invertible, the word does not exist, and the Hermitian form supplies the modulus instead; the count there is $1+1+2=4$ and the unit factor is a unit spinor rather than a boost or a rotor. The failure is total isotropy and not a defect of the chart, and it is the one closure of the three to which the algebraic word does not apply.
+**The word on the three closures, and the one place it fails.** The closures of *The Carriers, the Representation, the Spin and the Closure* carry the word with slots fixed by their reality conditions, and the fixed slots are the closures' dimensions read off the word. On the centre $\mathbb{C}e_t$ the boost is the identity and the rotor is a sign, so only $\varrho$ and $\theta_{\mathrm{pha}}$ are live, $1+1=2$. On the material sector $\mathbb{B}_\Phi$ the phase is confined to $\{0,\pi/2\}$ and the rotor is fixed by the element, so the boost is the only free unit, $1+3=4$. On the minimal left ideals the norm is identically zero, so no element is Regular, the word does not exist, and the Hermitian form supplies the modulus instead; the count there is $1+1+2=4$ and the unit factor is a unit spinor rather than a boost or a rotor. The failure is total isotropy and not a defect of the chart, and it is the one closure of the three to which the algebraic word does not apply.
 
 **A qualifier names the form the word is written in, and never the number of factors.** *Modulus–unit* names the pair with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ first; *exponential* names the logarithm form $\tilde Q=\exp(\tilde Q_{\log})$; *rational-chart* names the coordinates in which the unit factor is a ratio of polynomials, with one unit missed. The adjective *complete* is the one exception, and it counts factors.
 
@@ -380,7 +380,7 @@ The glyphs this article fixes. Standard notation that the corpus does not redefi
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | The Hermitian and anti-Hermitian subspaces |
 | $\tilde Q_\Psi$, $\tilde Q_\Phi$ | The informational and material parts, $\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi$ |
 | $P$, $N$, $H$, $\mathrm{Kr}$ | The four forms and norms of the biquaternion layer: plain, quaternionic, Hermitian, Krein; $P$ and not $B$, which is the complex modulus of the vector part |
-| regular, degenerate | For a letter, the value under $P$, $N$, $H$ or $\mathrm{Kr}$ is non-zero, respectively zero; unqualified, *regular* is spectral |
+| Regular, Non-Regular | The norm condition: $N\neq0$, respectively $N=0$; $N$ is the quaternionic norm. For a letter, the words *regular* and *degenerate* are qualified by $P$, $H$ or $\mathrm{Kr}$ |
 | $\mathfrak{Q}$, $\mathcal{Q}$ | The quadratic form of a quadratic space, in Fraktur; the Lie or null quadric, in calligraphic |
 | $\bullet$, $\wedge$ | The symmetrised and antisymmetrised products, with the slot subscripts ${}_{*}$, ${}_{\natural}$, ${}_{\natural*}$ marking the four symmetric and four antisymmetric products; $\circ$ is composition, and $\wedge$ on forms is the exterior product |
 | $\bar{\cdot}$, ${}^{\natural}$, ${}_{\mathrm{ts}}$, ${}^{*}$, ${}^{\flat}$, ${}^{\dagger}$ | The conjugations — bar, quaternion sign, tessarine sign, star, anti-Hermitian sign — and the adjoint of an operator |

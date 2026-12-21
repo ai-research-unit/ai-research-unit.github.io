@@ -183,7 +183,7 @@ where $\tilde M_H^{+}$ is the Moore–Penrose inverse. The factor $\tilde M_H$ i
 $$
 \tilde E=\tilde M_0^*\tilde M_H^2\tilde M_0.
 $$
-This is the generalized polar decomposition of the biquaternion algebra; existence, uniqueness and the projection conditions are proved in *The Polar Decomposition of a Biquaternion* and *The Cartan Hermitian Pairing of the Complete Polar Decomposition of an Invertible Biquaternion*.
+This is the generalized polar decomposition of the biquaternion algebra; existence, uniqueness and the projection conditions are proved in *The Polar Decomposition of a Biquaternion* and *The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion*.
 
 The Born probability sees only the effect, hence the squares of the strengths. The post-measurement state sees the backaction as well: two amplitudes with the same singular values but different $\tilde M_0$ have the same probability and different aftermath. For a one-Kraus trace-preserving channel $\tilde M^*\tilde M=e_t$, one has $\tilde M\tilde M^*=e_t$ and $\tilde M_H=e_t$, so $\tilde M$ is $*$-unitary. A sharp rank-one outcome has a rank-one amplitude on the null cone, with $\tilde M=\widetilde\Pi_{\mathrm{id}}$ and $\tilde M_H=\tilde M_0=\widetilde\Pi_{\mathrm{id}}$. The reversibility of a channel is its Kraus rank, not the strength or backaction of any single term; a sum of scalar strengths with unitary backactions can still be irreversible.
 
@@ -261,4 +261,4 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 - [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html). The abstract effect structure.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). Instruments and CP maps in general.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html). Existence and uniqueness of the generalized polar factors.
-- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an Invertible Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html). The pairing used in the polar form.
+- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html). The pairing used in the polar form.

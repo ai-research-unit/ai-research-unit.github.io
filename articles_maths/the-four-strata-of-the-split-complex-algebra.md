@@ -4,7 +4,7 @@
 
 The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]/(j^2-1)$ carries two quadratic conditions on $q=t+bj$: the split norm $q\bar q=t^2-b^2$, which decides invertibility, and the spectral condition $b^2$, which decides whether the eigenvalues $t\pm b$ coincide. Their vanishing loci are the two null lines $t=\pm b$ and the real axis $b=0$. The truth values of the pair cut the plane into four strata. This article defines them, proves all four non-empty, describes their geometry, and computes their closures, dimensions and components. It proves that none is a defective stratum. The stratum $\Sigma_{11}$ is the largest: because $b=0$ is removed, it has six components, not two.
 
-**Notation.** An element is $q=t+bj$, its conjugate is $\bar q=t-bj$, and the idempotents are $e_\pm=\tfrac12(1\pm j)$. The idempotent coordinates are $u=t+b$ and $v=t-b$, so that $q=ue_+ +ve_-$ and the eigenvalues are $u$ and $v$. The split norm is $q\bar q=uv=t^2-b^2$; it is indefinite and is not a length. The two conditions were compared in *[Relations between the Split Norm and the Invertible and Radial Strata](relations-between-the-split-norm-and-the-invertible-and-radial-strata.html)*.
+**Notation.** An element is $q=t+bj$, its conjugate is $\bar q=t-bj$, and the idempotents are $e_\pm=\tfrac12(1\pm j)$. The idempotent coordinates are $u=t+b$ and $v=t-b$, so that $q=ue_+ +ve_-$ and the eigenvalues are $u$ and $v$. The split norm is $q\bar q=uv=t^2-b^2$; it is indefinite and is not a length. The two conditions were compared in *[Relations between the Split Norm and the Regular and Radial Strata](relations-between-the-split-norm-and-the-regular-and-radial-strata.html)*.
 
 ## The four strata
 
@@ -154,7 +154,7 @@ The four strata are the truth-value strata of the split norm and the spectral co
 
 $\Sigma_{01}$ is the two null lines with the origin removed, of dimension one and four rays; its elements are zero divisors $2t e_\pm$ with eigenvalues $2t$ and $0$. $\Sigma_{10}$ is the real axis minus the origin, of dimension one and two half-lines; its elements are scalar units with repeated eigenvalue $t$. $\Sigma_{00}$ is the origin, of dimension zero, the only element degenerate for both and not a zero divisor.
 
-The closures are $\mathbb{C}_{\mathrm{spl}}$, the null cone, the real axis and the origin. Every element is semisimple, so no stratum is defective; the origin is not a defective nilpotent stratum. The strata are the geometry of the independence proved in *Relations between the Split Norm and the Invertible and Radial Strata*.
+The closures are $\mathbb{C}_{\mathrm{spl}}$, the null cone, the real axis and the origin. Every element is semisimple, so no stratum is defective; the origin is not a defective nilpotent stratum. The strata are the geometry of the independence proved in *Relations between the Split Norm and the Regular and Radial Strata*.
 
 **The four names.** All four potency names are asserted: $\Sigma_{11}$ is apotent, $\Sigma_{01}$ is the two punctured null lines of scaled idempotents, $\Sigma_{10}$ is the real axis of scaled unipotents, and the nilpotent name is carried by the origin alone, the algebra being reduced. The tetrad is complete and the nilpotent member is the trivial one.
 
@@ -173,7 +173,7 @@ The closures are $\mathbb{C}_{\mathrm{spl}}$, the null cone, the real axis and t
 
 ## Further Reading
 
-- [Relations between the Split Norm and the Invertible and Radial Strata](relations-between-the-split-norm-and-the-invertible-and-radial-strata.html), for the two conditions and their independence.
+- [Relations between the Split Norm and the Regular and Radial Strata](relations-between-the-split-norm-and-the-regular-and-radial-strata.html), for the two conditions and their independence.
 - [Radial and Non-Radial Splits in the Split-Complex Algebra](radial-and-non-radial-splits-in-the-split-complex-algebra.html), for the eigenvalue criterion.
 - [Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html), for the null lines and the annihilators.
 - [Split-Complex Algebra](split-complex-algebra.html), for the product and the idempotent decomposition.

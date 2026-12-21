@@ -42,7 +42,7 @@ joins every matrix to the zero matrix inside the space, so the space is contract
 
 **The space is complete, locally compact and second countable.** Since it is a Euclidean space, it is a complete metric space for the Hilbert–Schmidt distance, its closed balls are compact, and it has a countable base. The computation confirms the completeness at $n=3$ by checking that a Cauchy sequence of random matrices converges, and these properties are inherited from $\mathbb{R}^{2n^{2}}$.
 
-## The Determinant and the Open Set of Invertible Matrices
+## The Determinant and the Open Set of Regular Matrices
 
 **The determinant is continuous.** It is a polynomial in the entries of the matrix, so it is continuous in the Euclidean topology; hence
 

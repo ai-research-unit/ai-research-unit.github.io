@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 **The question.** Where on the skew-adjoint space $\mathfrak{u}(2)$, and on its carrier $\mathfrak{su}(2)$, do the two eigenvalues of a matrix coincide?
 
@@ -10,13 +10,13 @@
 
 **What the article proves.** In this order. That $B^2(i\lambda\mathrm I_2+v\cdot E)=|v|^2$, so the degenerate locus of the space is the trace line. That the spectrum is the purely imaginary pair $i(\lambda\pm|v|)$. That the carrier is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. That the degenerate and the singular loci of the space meet only at the origin. That the space meets all four strata while no carrier meets more than one. The comparison with the Hermitian half.
 
-**What the article does not do.** It does not treat the determinant on the same space, which is [The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-invertibility-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the same space, which is [The Spin-One Anti-Hermitian Subspace and the Regular Split in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-regular-split-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata-in-m2c.html).
 
 **Conventions.** $A=i\lambda\mathrm I_2+v\cdot E$, $\lambda\in\mathbb{R}$, $v\in\mathbb{R}^3$, $E_k=-i\sigma_k$, $|v|^2=v_1^2+v_2^2+v_3^2$. Then $\tau=2i\lambda$ and $B^2=\det A-\tfrac14\tau^2$.
 
 **The sign of $\Delta$.** On the skew space $\Delta=-4|v|^2\le0$: the discriminant is real and non-positive, so a repeated eigenvalue can only be a real double root.
 
-**Boundaries.** The space is [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html). The predicate in general is [The Spectrum](the-spectrum-of-a-biquaternion.html). The sectors are [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The space is [Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-in-m2c.html). The predicate in general is [The Spectrum](the-spectrum-of-a-biquaternion.html). The sectors are [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $\lambda$ the trace coordinate, $v$ the carrier coordinates, $\Delta$ the discriminant, $E_k$ the generators.
 
@@ -129,7 +129,7 @@ The singular locus $|v|=|\lambda|$ and the degenerate locus $v=0$ of the space m
 ## Further Reading
 
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the source's eigenvalue computation.
-- [The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-invertibility-in-m2c.html), for the determinant on the same space.
-- [The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata-in-m2c.html), for the sector table.
+- [The Spin-One Anti-Hermitian Subspace and the Regular Split in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-regular-split-in-m2c.html), for the determinant on the same space.
+- [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata-in-m2c.html), for the sector table.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic relation.
-- [The Invertible Radial Stratum: Apotent Elements](the-invertible-radial-stratum-apotent-elements.html), for the sector in which the carrier lies.
+- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the sector in which the carrier lies.

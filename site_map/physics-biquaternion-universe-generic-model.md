@@ -268,11 +268,11 @@
 
 <a href="../articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html">The Non-Uniqueness of the Spin-Half Fluid</a>
 
-<a href="../articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-the-invertible-non-radial-stratum.html">The Sign ε and the Rigidity Constraint on the Invertible Non-Radial Stratum</a>
+<a href="../articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-the-regular-non-radial-stratum.html">The Sign ε and the Rigidity Constraint on the Regular Non-Radial Stratum</a>
 
-<a href="../articles_physics/spin-velocity-locking-on-the-invertible-non-radial-stratum.html">Spin-Velocity Locking on the Invertible Non-Radial Stratum</a>
+<a href="../articles_physics/spin-velocity-locking-on-the-regular-non-radial-stratum.html">Spin-Velocity Locking on the Regular Non-Radial Stratum</a>
 
-<a href="../articles_physics/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html">The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone</a>
+<a href="../articles_physics/the-domain-of-the-polar-decomposition-regular-elements-and-the-zero-divisor-cone.html">The Domain of the Polar Decomposition: Regular Elements and the Zero-Divisor Cone</a>
 
 <a href="../articles_physics/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html">The Two Scales of the Field: The Proper Density and the Euclidean Size</a>
 

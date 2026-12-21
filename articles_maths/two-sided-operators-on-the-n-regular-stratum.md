@@ -1,3 +1,3 @@
-# __Two-Sided Operators on the Invertible Stratum__
+# __Two-Sided Operators on the Regular Stratum__
 
-This article has been renamed in the radial/invertible migration. It is now [Two-Sided Operators on the Invertible Stratum](two-sided-operators-on-the-invertible-stratum.html).
+This article has been renamed in the radial/invertible and regular migrations. It is now [Two-Sided Operators on the Regular Stratum](two-sided-operators-on-the-regular-stratum.html).

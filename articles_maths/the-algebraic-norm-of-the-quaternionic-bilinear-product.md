@@ -79,7 +79,7 @@ $$
 - the **pure stratum** $\{Q_t=0,\ \vec Q^{2}=0\}=\{\vec Q\neq0,\ \tilde Q^{2}=0\}$, of complex dimension $2$ and real dimension $4$, the non-zero nilpotents of index two;
 - the **non-pure stratum** $\{Q_t\neq0\}$, of complex dimension $3$ and real dimension $6$, whose elements are non-zero complex multiples of non-trivial idempotents since $\tilde Q^{2}=2Q_t\tilde Q$.
 
-The punctured cone is the zero-divisor set $\mathcal Z=\mathbb{B}\setminus(\{0\}\cup\mathbb{B}^{\times})$, and it is stable under multiplication by non-zero complex scalars (*Invertibility and Non-Invertibility in the Biquaternion Algebra*).
+The punctured cone is the zero-divisor set $\mathcal Z=\mathbb{B}\setminus(\{0\}\cup\mathbb{B}^{\times})$, and it is stable under multiplication by non-zero complex scalars (*Regularity and Non-Regularity in the Biquaternion Algebra*).
 
 **Remark (the complement).** The complement of the zero-divisor cone is the group of invertibles $\mathbb{B}^{\times}$, open and dense in the algebra; the cone has real codimension $2$ and is the support of the non-invertible elements. Because the norm is complex-valued, there is no real sign partition of the complement; the cone is a complex hypersurface, not a real wall.
 
@@ -143,6 +143,6 @@ It is not definite; no algebraic norm is both definite and multiplicative, becau
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the quaternionic form and the fourfold comparison.
 - [The Algebraic Norm of the Plain Bilinear Product](the-algebraic-norm-of-the-plain-bilinear-product.html), [The Algebraic Norm of the Plain Sesquilinear Product](the-algebraic-norm-of-the-plain-sesquilinear-product.html) and [The Algebraic Norm of the Quaternionic Sesquilinear Product](the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html), for the other three algebraic norms.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the link $S^{2}\times S^{3}$, the strata and the real slices of the cone.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the invertibility criterion read on the elements.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the invertibility criterion read on the elements.
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the group of invertibles and the determinant-one group.
 - [Zero Divisors in the Algebraic Structures over the Biquaternion C-Space](zero-divisors-in-the-algebraic-structures-over-the-biquaternion-c-space.html), for the comparison of the four null sets.

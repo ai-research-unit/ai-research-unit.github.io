@@ -104,7 +104,7 @@ A **quadratic pair** on $A$ is an involution $\sigma$ together with a semi-trace
 
 **Remark (the condition sits on the symmetrized elements).** The element $a+\sigma(a)$ is symmetric, so the constraint is imposed on $f$ at the symmetrized elements alone; a semi-trace is a map defined on the whole of $\mathrm{sym}(A,\sigma)$ whose restriction to $\mathrm{Symd}(A,\sigma)$ is prescribed by the reduced trace. The definition is therefore designed for the case in which the two submodules differ, and it is then a genuine condition on $f$; when two is invertible the two submodules agree and the condition determines $f$ outright, as the next proposition shows.
 
-### The Case of Two Invertible
+### The Case of Two Regular
 
 **Proposition.** Let two be invertible in $R$. Then
 

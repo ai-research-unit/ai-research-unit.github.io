@@ -5,7 +5,7 @@
 
 The group of invertibles $\mathbb{B}^\times$ of the biquaternion algebra is the invertible set, the set of invertible elements, an open subset of the algebra, hence a manifold, and it carries both a group structure and the topology of that manifold. This article reads the two together: the invertibles as the complement of the null cone, the centre, the determinant and the matrix model of the general linear group, the compact subgroups, and the homotopy type of the group. The polar decomposition, the retractions onto the compact subgroups and the homotopy groups that follow are proved in *The Unitary Group of the Biquaternion Algebra*; they are quoted here for the algebraic group, and not reproved.
 
-The article is one of the three the boundary draws out of the former joint treatment of the Lie theory: the Lie algebra is *Symmetric and Antisymmetric Decomposition of the Four General Products* in Algebra, the Lie-group theory and the exponential are *Biquaternion Lie Group and Exponential Structure* in Analysis, and this article owns the algebraic group of invertibles together with the topological statements that can be read from the group alone. The topology of the group is *The Unitary Group of the Biquaternion Algebra*; the Euclidean ambient space is *The Euclidean Topology of the Biquaternion Algebra*; the zero divisors and their cone are *Invertibility and Non-Invertibility in the Biquaternion Algebra*, §*The Zero Divisors*; and the invertibility criterion and the distribution of the units over the remarkable subspaces are *Invertibility and Non-Invertibility in the Biquaternion Algebra*.
+The article is one of the three the boundary draws out of the former joint treatment of the Lie theory: the Lie algebra is *Symmetric and Antisymmetric Decomposition of the Four General Products* in Algebra, the Lie-group theory and the exponential are *Biquaternion Lie Group and Exponential Structure* in Analysis, and this article owns the algebraic group of invertibles together with the topological statements that can be read from the group alone. The topology of the group is *The Unitary Group of the Biquaternion Algebra*; the Euclidean ambient space is *The Euclidean Topology of the Biquaternion Algebra*; the zero divisors and their cone are *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*; and the invertibility criterion and the distribution of the units over the remarkable subspaces are *Regularity and Non-Regularity in the Biquaternion Algebra*.
 
 ## The Group of Invertibles
 
@@ -15,7 +15,7 @@ $$
 \mathbb{B}^\times = \{\tilde{Q} \in \mathbb{B} : \tilde{Q}\ \text{is invertible}\} = \{\tilde{Q}\in\mathbb{B}:\langle\tilde{Q}\rangle_{\natural}\neq0\},
 $$
 
-a group under multiplication with identity $e_t$, the inverse of an invertible element being a rational function of its coefficients (*Invertibility and Non-Invertibility in the Biquaternion Algebra*, §*The Criterion*).
+a group under multiplication with identity $e_t$, the inverse of an invertible element being a rational function of its coefficients (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Criterion*).
 
 **Dimension.** $\mathbb{B}^\times$ has complex dimension $4$ and real dimension $8$; the invertibles are exactly the invertible elements, so the non-invertible elements are the null cone, the origin together with the zero divisors, and the cone is exactly the complement of the group.
 
@@ -162,7 +162,7 @@ The group of invertibles $\mathbb{B}^\times$ is the invertible set, the compleme
 
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for the polar decomposition, the retractions, the homotopy groups and the universal cover
 - [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html), for the Euclidean sphere and the contractibility of the ambient space
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the invertibility criterion, the inverse formula and the distribution of the invertibles
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the invertibility criterion, the inverse formula and the distribution of the invertibles
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the zero divisors and their cone as the topological boundary of the group of invertibles
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the matrix model and the determinant
 - Brian C. Hall, *Lie Groups, Lie Algebras, and Representations: An Elementary Introduction* (Springer, 2nd ed. 2015).

@@ -42,13 +42,13 @@ Boundaries. The plane, the two closures, the infinity of the family and the corn
 | mathematical content | source article |
 | --- | --- |
 | the idempotent, the plane, the action and the half angle, the failure of invariance, the two closures, the family and the corners | [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html) |
-| the nullity of the idempotent, of the plane and of the ideals, the isotropic dimension, the pairing $N=2B$ and its nondegeneracy | [The Spin-Half Biquaternion Space and Invertibility](../articles_maths/the-spin-half-biquaternion-space-and-invertibility.html) |
+| the nullity of the idempotent, of the plane and of the ideals, the isotropic dimension, the pairing $N=2B$ and its nondegeneracy | [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html) |
 | the square $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on the plane, the spectrum $\{0,\digamma_{\mathrm{scl}}\}$, the degenerate plane of the ideal and the square-zero elements | [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html) |
 | the list of three carriers, the criterion of the weight string and the four closure rules | [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
 | the idempotents, the minimality of the left ideals and the splitting of the algebra | [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html) |
 | the idempotent basis and the parametrisation of the family by the axis | [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html) |
 | left multiplication as a representation and the two-sided operator as its tensor square | [The One-Sided Action and the Spin Representation](../articles_maths/the-one-sided-action-and-the-spin-representation.html) |
-| the two predicates and the four strata | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
+| the two predicates and the four strata | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
 
 **The four rows that own the carrier.** The first three state the plane, the two predicates and the degenerate locus. The last four supply the context: the place of the carrier in the list of three, the minimality that makes the first closure canonical, the basis that parametrises the family, and the operator theory that turns left multiplication into a representation.
 
@@ -68,7 +68,7 @@ The half angle. $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathr
 
 The two numbers. The weights are $\pm\tfrac12$, the spin is $\tfrac12$, $2s+1=2$ is the dimension of the carrier, and a full turn acts as $-\mathrm{id}$, which is $(-1)^{2s}$.
 
-The norm. $N(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=0$ for every $\digamma_{\mathrm{scl}}$; the norm vanishes on the plane and on each ideal, so no element of a single the value is Invertible.
+The norm. $N(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=0$ for every $\digamma_{\mathrm{scl}}$; the norm vanishes on the plane and on each ideal, so no element of a single the value is Regular.
 
 The spectrum. $B^{2}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=-\digamma_{\mathrm{scl}}^{2}/4$, so the plane is Radial off the origin, with $\operatorname{spec}(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=\{0,\digamma_{\mathrm{scl}}\}$ and $\operatorname{spec}(\tilde\Pi_{\mathrm{id},+})=\{0,1\}$.
 
@@ -265,7 +265,7 @@ The physics of the two steps. The first closure is the Weyl spinor: a field of t
 
 ## The Polar Decomposition, and Why the Algebraic One Fails
 
-The norm is dead on the ideal. Every element of $S_+$ is null, $N(\tilde\Xi_{\mathrm{sp}})=0$, because the ideal is totally isotropic and the norm and the polar form vanish on it and on its partner. The scale $\varrho$, which is the square root of the norm, therefore does not exist on this closure, and neither does the phase that the argument of the norm supplies. The complete polar decomposition of *The Polar Words* is stated for Invertible elements, and no nonzero element of $S_+$ is Invertible.
+The norm is dead on the ideal. Every element of $S_+$ is null, $N(\tilde\Xi_{\mathrm{sp}})=0$, because the ideal is totally isotropic and the norm and the polar form vanish on it and on its partner. The scale $\varrho$, which is the square root of the norm, therefore does not exist on this closure, and neither does the phase that the argument of the norm supplies. The complete polar decomposition of *The Polar Words* is stated for Regular elements, and no nonzero element of $S_+$ is Regular.
 
 What survives. The word is available in the Hermitian form instead of the algebraic one. Writing $\langle X,X\rangle_{*}=\sum_{\imath}\lvert X_{\imath}\rvert^{2}$, which is positive definite on the whole algebra, every nonzero element of the ideal has
 
@@ -283,9 +283,9 @@ The two forms are not interchangeable. The Hermitian modulus is real and positiv
 
 ## The Two Numbers: the Norm and the Spectrum
 
-Two predicates, two failures. An element carries two independent scalar invariants. The norm $N=Q_t^{2}+\lvert\vec Q\rvert^{2}$ is multiplicative and vanishes on the elements without an inverse; the square of the vector part $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ controls whether the two eigenvalues $Q_t\pm iB$ coincide. An element is Invertible when $N\neq0$ and Radial when $B^{2}\neq0$. On the carrier the first fails everywhere and the second fails only at the origin.
+Two predicates, two failures. An element carries two independent scalar invariants. The norm $N=Q_t^{2}+\lvert\vec Q\rvert^{2}$ is multiplicative and vanishes on the elements without an inverse; the square of the vector part $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ controls whether the two eigenvalues $Q_t\pm iB$ coincide. An element is Regular when $N\neq0$ and Radial when $B^{2}\neq0$. On the carrier the first fails everywhere and the second fails only at the origin.
 
-**The norm on the plane is zero.** By multiplicativity, $N(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=\digamma_{\mathrm{scl}}^{2}N(\tilde\Pi_{\mathrm{id},+})=0$ for every complex $\digamma_{\mathrm{scl}}$; the residual over one hundred random values is $7.0\times10^{-16}$ and is round-off. The statement excludes nothing: every element of the plane, including every nonzero one, is Non-Invertible. The plane meets the null cone in its entirety.
+**The norm on the plane is zero.** By multiplicativity, $N(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+})=\digamma_{\mathrm{scl}}^{2}N(\tilde\Pi_{\mathrm{id},+})=0$ for every complex $\digamma_{\mathrm{scl}}$; the residual over one hundred random values is $7.0\times10^{-16}$ and is round-off. The statement excludes nothing: every element of the plane, including every nonzero one, is Non-Regular. The plane meets the null cone in its entirety.
 
 The norm is mixedness. Let the axis be replaced by an arbitrary real vector $\vec s_{\Psi}$ and put $S_{\vec s}=\tfrac12(e_t+i\vec s_{\Psi})$. This is the general element of the real three-dimensional ball of Hermitian elements of unit trace, which is the state slice of the informational sector. Its norm and its failure to be idempotent are the same quantity:
 
@@ -410,7 +410,7 @@ because the norm is quadratic, the cross term is twice the polar form, and the t
 
 What it says. The invariant length of a field is not a length of either half. It is the pairing of the two halves; it vanishes when either half vanishes, and it is nonzero exactly when the two halves pair nontrivially. The pairing is nondegenerate: if a fixed $X_+$ pairs to zero with every element of $S_-$, then it is zero, because $B(X_+,Y)=B(X_+,Y_-)$ for every $Y$ and $B$ is nondegenerate on the algebra. One hundred random trials found no counterexample; the proof is the argument of the source article.
 
-**The interpretation: a single value has no invariant length.** Put $X_-=0$. Then $N(X)=0$ whatever $X_+$ is, and the statement is uniform: no element of one ideal is Invertible. This is the algebraic fact behind every statement in the corpus about a mass term being odd in the value. A term built from one ideal alone cannot produce a nonzero invariant, because the invariant is the pairing and one factor is missing.
+**The interpretation: a single value has no invariant length.** Put $X_-=0$. Then $N(X)=0$ whatever $X_+$ is, and the statement is uniform: no element of one ideal is Regular. This is the algebraic fact behind every statement in the corpus about a mass term being odd in the value. A term built from one ideal alone cannot produce a nonzero invariant, because the invariant is the pairing and one factor is missing.
 
 The interpretation: the mass is the pairing. In the Dirac pair the two first-order equations relate the two value halves through a single coefficient, the mass, and that coefficient is the constant that ties the two components. The lines themselves are in *The Free Dirac Equation in Biquaternionic Form*, and what matters here is their shape. The entry's statement and the equation's statement are the same statement in two notations: the operator acts inside one ideal, since it is an element and an element is a left multiplier, and the mass is the only term that ties the two ideals together. At zero mass the pair decouples into two independent equations, one for each value, and each is consistent on its own because the operator preserves the ideal. That is why a massless fermion can be described by a two-component field and a massive one cannot.
 
@@ -430,7 +430,7 @@ Why the mass is not a fifth force and not a scalar. The mass coefficient is cent
 
 ## The Sector Question
 
-The four strata. The two predicates give four strata: $\Sigma_{11}$ for Invertible and Radial, $\Sigma_{10}$ for Invertible and Non-Radial, $\Sigma_{01}$ for Non-Invertible and Radial, and $\Sigma_{00}$ for both degenerate. The carriers of the algebra sit one per sector and the fourth is empty, and the spin-half entry is where that bookkeeping becomes interesting because its carrier and its closures sit in different places.
+The four strata. The two predicates give four strata: $\Sigma_{11}$ for Regular and Radial, $\Sigma_{10}$ for Regular and Non-Radial, $\Sigma_{01}$ for Non-Regular and Radial, and $\Sigma_{00}$ for both degenerate. The carriers of the algebra sit one per sector and the fourth is empty, and the spin-half entry is where that bookkeeping becomes interesting because its carrier and its closures sit in different places.
 
 Where the plane sits. The plane away from the origin is null and Radial, so it lies in $\Sigma_{01}$, and it is the only carrier in that sector: the centre is in $\Sigma_{10}$, the vector part in $\Sigma_{11}$, and the plane in $\Sigma_{01}$. The three carriers cover three strata, one each.
 
@@ -576,7 +576,7 @@ The two ideals are the two eigenspaces of the chirality operator: they are the e
 ## Further Reading
 
 - [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html), for the plane, the two closures, the family and the corners.
-- [The Spin-Half Biquaternion Space and Invertibility](../articles_maths/the-spin-half-biquaternion-space-and-invertibility.html), for the nullity of the idempotent, the plane and the ideals, the isotropic dimension and the pairing.
+- [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html), for the nullity of the idempotent, the plane and the ideals, the isotropic dimension and the pairing.
 - [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html), for the spectrum $\{0,\digamma_{\mathrm{scl}}\}$ and the degenerate plane of the ideal.
 - [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents, the minimality and the splitting.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html), for the basis that parametrises the family.

@@ -24,7 +24,7 @@ $$
 
 the element that carries a datum to a solution. Three questions decide what that integral means: where $\Sigma^{-1}$ fails to exist, which is the question of the poles; how $\kappa_\Sigma$ behaves at large $\lvert t\rvert$, which is the question of the type; and what the singularity contributes there, which is the question of the tail.
 
-**The status of the sections, stated at once.** §*The Adjugate Over the Norm* is proved and needs no hypothesis beyond finite dimension. §*Residues at a Simple Null Point* and §*Residues at a Repeated Null Point* are proved in one frequency variable for a symbol with values in a commutative plane of $\mathbb{B}$, the plane case, which is where a residue is a number. §*Exponential Type and the Tail* quotes Paley–Wiener and Plancherel and proves what is read off them. §*Two Contours, Not One* proves the one-variable expansion for an arbitrary symbol, commuting or not. §*The Obstacle: Real Codimension Two* proves that the method does not extend to two or more variables, and states without proof what would replace it. §*Inversion Where the Symbol Is Not Invertible* is proved in the plane case and quoted in general.
+**The status of the sections, stated at once.** §*The Adjugate Over the Norm* is proved and needs no hypothesis beyond finite dimension. §*Residues at a Simple Null Point* and §*Residues at a Repeated Null Point* are proved in one frequency variable for a symbol with values in a commutative plane of $\mathbb{B}$, the plane case, which is where a residue is a number. §*Exponential Type and the Tail* quotes Paley–Wiener and Plancherel and proves what is read off them. §*Two Contours, Not One* proves the one-variable expansion for an arbitrary symbol, commuting or not. §*The Obstacle: Real Codimension Two* proves that the method does not extend to two or more variables, and states without proof what would replace it. §*Inversion Where the Symbol Is Not Regular* is proved in the plane case and quoted in general.
 
 **What is quoted, and from where.** The Peirce frame — the idempotents $\Pi_\pm$, the ideals, the scalars — is quoted from *Biquaternion Continuous Harmonic Analysis* and is not rebuilt here, and Paley–Wiener and Plancherel are quoted from the same article. The identity $\det L_{\tilde Q}=\lvert N(\tilde Q)\rvert^{4}$, the null cone and the rank of left multiplication are quoted from *The Fourier Transform and the Symbol of a Differential Operator*. **Nothing is quoted without the hypotheses that make it true.**
 
@@ -272,7 +272,7 @@ the sums running over the poles of $\Sigma^{-1}$, each taken with its own order.
 
 **Remark (the two open points).** First, the kernel as a sum of contributions in $n\ge2$, for which the residue current is the candidate and not the answer. Second, the points where the gradient of the norm vanishes, which the null cone meets at its vertex. **Both are open, and neither is hidden.**
 
-## Inversion Where the Symbol Is Not Invertible
+## Inversion Where the Symbol Is Not Regular
 
 ### The Pointwise Problem
 

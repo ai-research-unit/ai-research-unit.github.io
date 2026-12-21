@@ -409,7 +409,7 @@ because quaternion conjugation reverses products and $(\tilde{Q}^{-1})^{\natural
 
 ### The Region of Convergence
 
-Two norms describe the size of a biquaternion, and the choice between them is the whole difficulty of the convergence question. The **Euclidean norm** $\lVert\tilde{Q}\rVert = \left(\sum_\mu \lvert Q_\mu\rvert^2\right)^{1/2}$ is the norm of the metric structure of *Biquaternion Analysis*; the **multiplicative real norm** $r(\tilde{Q}) = \sqrt{\lvert \langle\tilde{Q}\rangle_{\natural}\rvert}$ is the unique real norm that is multiplicative and normalised on the real scalars, by *Invertibility and Non-Invertibility in the Biquaternion Algebra*. Only the second reduces the question to scalars, because only the second is multiplicative:
+Two norms describe the size of a biquaternion, and the choice between them is the whole difficulty of the convergence question. The **Euclidean norm** $\lVert\tilde{Q}\rVert = \left(\sum_\mu \lvert Q_\mu\rvert^2\right)^{1/2}$ is the norm of the metric structure of *Biquaternion Analysis*; the **multiplicative real norm** $r(\tilde{Q}) = \sqrt{\lvert \langle\tilde{Q}\rangle_{\natural}\rvert}$ is the unique real norm that is multiplicative and normalised on the real scalars, by *Regularity and Non-Regularity in the Biquaternion Algebra*. Only the second reduces the question to scalars, because only the second is multiplicative:
 
 $$
 r(f_n \tilde{Q}^{-n}) = r(f_n)\,r(\tilde{Q})^{-n}.
@@ -532,7 +532,7 @@ The algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\ma
 
 The convolution theorem is the sharpest contrast with the theorem of this article. The convolution here is commutative, the kernel needs no side convention, and the product in the frequency domain is the transform of the convolution for either type; the paper reports that for the quaternion transform the corresponding identity holds only in a restricted one-side form, which is consistent with the one-sided theorem proved above for $\mathbb{B}$ and with its loss of commutativity.
 
-The price is the vanishing-norm phenomenon of the previous section, which the commutative algebra has as well: the norm is the determinant, it vanishes on two ideals, and the transform has no single magnitude to be stationary in. The applications the paper gives are to colour, where the four dimensions are matched to a three-dimensional colour space; the redundancy is removed by a **simplified polar form**, treated with the other polar forms of the family in *The Complete Polar Decomposition of an Invertible Biquaternion*.
+The price is the vanishing-norm phenomenon of the previous section, which the commutative algebra has as well: the norm is the determinant, it vanishes on two ideals, and the transform has no single magnitude to be stationary in. The applications the paper gives are to colour, where the four dimensions are matched to a three-dimensional colour space; the redundancy is removed by a **simplified polar form**, treated with the other polar forms of the family in *The Complete Polar Decomposition of a Regular Biquaternion*.
 
 
 ## Open Questions

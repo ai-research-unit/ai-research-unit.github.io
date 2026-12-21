@@ -5466,8 +5466,8 @@
 <a href="articles_maths/worked-examples-of-eigenbasis-of-a-split-complex-number.html">Worked Examples of Eigenbasis of a Split-Complex Number</a>
 <!-- This article computes the eigenvalue decomposition and the eigenbasis of eight split-complex numbers, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Split-Complex Numbers*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*; no definition or proof is repeated. -->
 
-<a href="articles_maths/relations-between-the-split-norm-and-the-invertible-and-radial-strata.html">Relations between the Split Norm and the Invertible and Radial Strata</a>
-<!-- the split norm $t^2-b^2$ and the discriminant $4b^2$; their independence; the null lines as the zero divisors with distinct eigenvalues; the real axis minus the origin as the Invertible and Non-Radial set. -->
+<a href="articles_maths/relations-between-the-split-norm-and-the-regular-and-radial-strata.html">Relations between the Split Norm and the Regular and Radial Strata</a>
+<!-- the split norm $t^2-b^2$ and the discriminant $4b^2$; their independence; the null lines as the zero divisors with distinct eigenvalues; the real axis minus the origin as the Regular and Non-Radial set. -->
 
 <a href="articles_maths/the-four-strata-of-the-split-complex-algebra.html">The four strata of the Split-Complex Algebra</a>
 <!-- the four strata cut by the two conditions; all four nonempty; the null lines, the real half-lines and the origin; the absence of a defective stratum. -->
@@ -5623,7 +5623,7 @@
 <!-- the maximal ideal minus the origin as the defective set; the real axis as the semisimple degenerate stratum; the Jordan form; the failure of an eigenbasis off the real axis. -->
 
 <a href="articles_maths/relations-between-the-dual-norm-and-non-radiality.html">Relations between the Dual Norm and Non-Radiality</a>
-<!-- the norm $a^2$ and the defect; every unit is Invertible, and a unit is defective exactly when $b\neq0$; the two conditions are independent in the only direction the algebra allows. -->
+<!-- the norm $a^2$ and the defect; every unit is Regular, and a unit is defective exactly when $b\neq0$; the two conditions are independent in the only direction the algebra allows. -->
 
 #### Element Representations
 
@@ -5925,7 +5925,7 @@
 <!-- The algebra is that of Norm and Invertibility in the Quaternion Algebra, and the form is the one of Quaternion Metrics, where it appears as the member $g=e_t$ of the one-parameter family $\mathrm{Sc}(g\tilde xg\tilde x)$. The sectors it cuts are the subject of the four following articles. -->
 
 <a href="articles_maths/the-p-regular-stratum-of-the-quaternion-algebra.html">The P-regular stratum of the Quaternion Algebra</a>
-<!-- the non-null half $\{P\neq0\}$: its two connected components, the positive one and the negative one, of real dimension four, open and dense, and the description of each by the sign of $q_t^2-|\vec q|^2$; the hyperbolic reading of each; the level set $P=\pm1$ as a two-sheeted and a one-sheeted hyperboloid and the group acting on it; the intersection with the group of invertibles, which is the whole sector; the intersection with the spectral strata; the retraction onto the level sets; and the comparison with the Invertible stratum, which is the complement of a single point where this is the complement of a cone. -->
+<!-- the non-null half $\{P\neq0\}$: its two connected components, the positive one and the negative one, of real dimension four, open and dense, and the description of each by the sign of $q_t^2-|\vec q|^2$; the hyperbolic reading of each; the level set $P=\pm1$ as a two-sheeted and a one-sheeted hyperboloid and the group acting on it; the intersection with the group of invertibles, which is the whole sector; the intersection with the spectral strata; the retraction onto the level sets; and the comparison with the Regular stratum, which is the complement of a single point where this is the complement of a cone. -->
 
 <a href="articles_maths/the-p-degenerate-stratum-of-the-quaternion-algebra.html">The P-degenerate stratum of the Quaternion Algebra</a>
 <!-- The null set of the plain algebraic norm, The article proves the dimension and the smoothness, exhibits the ruling and the parametrisation, computes the quaternion norm on the cone, and separates the two readings of the same set: as the sector between the two open halves, and as the zero level set of an indefinite form, whose induced metric is degenerate along the rulings. -->
@@ -5941,11 +5941,11 @@
 <a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html">Eigenvalue Decomposition and Eigenbasis of a Quaternion</a>
 <!-- the eigenbasis of a non-real quaternion; the centraliser as a copy of $\mathbb{C}$; the diagonal form over $\mathbb{C}$; the scalar case; worked examples. -->
 
-<a href="articles_maths/relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html">Relations between the Quaternion Norm and the Invertible and Radial Strata</a>
-<!-- the norm $t^2+|\vec q|^2$ and the discriminant $-4|\vec q|^2$; their independence; the real axis minus the origin; the origin as the only doubly degenerate point; the absence of a nonzero Non-Invertible set. -->
+<a href="articles_maths/relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Quaternion Norm and the Regular and Radial Strata</a>
+<!-- the norm $t^2+|\vec q|^2$ and the discriminant $-4|\vec q|^2$; their independence; the real axis minus the origin; the origin as the only doubly degenerate point; the absence of a nonzero Non-Regular set. -->
 
 <a href="articles_maths/the-three-strata-of-the-quaternion-algebra.html">The three strata of the Quaternion Algebra</a>
-<!-- the sectors cut by the two conditions; the non-real quaternions; the real axis minus the origin; the origin; the absence of a Non-Invertible nonzero sector and of a defective stratum. -->
+<!-- the sectors cut by the two conditions; the non-real quaternions; the real axis minus the origin; the origin; the absence of a Non-Regular nonzero sector and of a defective stratum. -->
 
 #### Remarkable Subspaces
 
@@ -6076,7 +6076,7 @@
 #### Worked Examples of Polar Decomposition of Quaternions
 
 <a href="articles_maths/worked-examples-of-polar-decomposition-of-quaternions.html">Worked Examples of Polar Decomposition of Quaternions</a>
-<!-- This article computes the polar decomposition of eight quaternions, one after another. It is the computational companion of *Polar Decomposition of Quaternions*. The decomposition, its existence and uniqueness, the logarithm and the matrix picture are established there and in *Quaternion Special Functions*; the proofs are not repeated. The layout follows *Worked Examples of the Complete Polar Decomposition of an Invertible Biquaternion*: a method section, eight cases, a boundary family, and summary tables. The differences are forced by the algebra. -->
+<!-- This article computes the polar decomposition of eight quaternions, one after another. It is the computational companion of *Polar Decomposition of Quaternions*. The decomposition, its existence and uniqueness, the logarithm and the matrix picture are established there and in *Quaternion Special Functions*; the proofs are not repeated. The layout follows *Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion*: a method section, eight cases, a boundary family, and summary tables. The differences are forced by the algebra. -->
 
 ### Geometry
 
@@ -6185,7 +6185,7 @@
 <a href="articles_maths/radial-and-non-radial-splits-in-the-split-quaternion-algebra.html">Radial and Non-Radial Splits in the Split-Quaternion Algebra</a>
 <!-- the characteristic polynomial $(\lambda-t)^2-S$ with $S=-x^2+y^2+z^2$; the eigenvalues $t\pm\sqrt S$; the non-radial cone $S=0$; defective non-scalars off the scalar line; the matrix picture and the singular locus. -->
 
-<a href="articles_maths/relations-between-the-split-quaternion-norm-and-the-invertible-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Invertible and Radial Strata</a>
+<a href="articles_maths/relations-between-the-split-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Regular and Radial Strata</a>
 <!-- the norm $t^2-S$ and the discriminant $4S$; their independence; the zero divisors with $t^2=S\neq0$ are Radial; the chain of invariants. -->
 
 <a href="articles_maths/the-four-strata-of-the-split-quaternion-algebra.html">The four strata of the Split-Quaternion Algebra</a>
@@ -6338,10 +6338,10 @@
 <!-- the componentwise characteristic polynomial $p_+p_-$ with $p_\pm=(\lambda-t_\pm)^2+|\vec q_\pm|^2$; a repeated root exactly when one half is scalar or the two spectra meet; every element semisimple; the comparison with the biquaternion cone. -->
 
 <a href="articles_maths/the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html">The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra</a>
-<!-- the reduced norm $|Q_+|^2|Q_-|^2$ and the component spectra; a reduced-Non-Invertible element has a scalar zero half, hence is Non-Radial; the absence of the mixed sector; the chain of invariants. -->
+<!-- the reduced norm $|Q_+|^2|Q_-|^2$ and the component spectra; a reduced-Non-Regular element has a scalar zero half, hence is Non-Radial; the absence of the mixed sector; the chain of invariants. -->
 
 <a href="articles_maths/the-three-strata-of-the-split-biquaternion-algebra.html">The three strata of the Split-Biquaternion Algebra</a>
-<!-- the three nonempty sectors; the reduced-Invertible and Radial stratum; the reduced-Invertible and Non-Radial stratum; the reduced-Non-Invertible and Non-Radial stratum; the empty fourth sector and its cause. -->
+<!-- the three nonempty sectors; the reduced-Regular and Radial stratum; the reduced-Regular and Non-Radial stratum; the reduced-Non-Regular and Non-Radial stratum; the empty fourth sector and its cause. -->
 
 #### Element Representations
 
@@ -6725,7 +6725,7 @@
 <a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>
 <!-- the eigenbasis of $t+bi$ for $b\neq0$; the two complex eigenvectors and the diagonal form; the scalar case $b=0$; the matrix picture; worked examples. -->
 
-<a href="articles_maths/relations-between-the-modulus-and-the-invertible-and-radial-strata.html">Relations between the Modulus and the Invertible and Radial Strata</a>
+<a href="articles_maths/relations-between-the-modulus-and-the-regular-and-radial-strata.html">Relations between the Modulus and the Regular and Radial Strata</a>
 <!-- the two invariants $|z|^2$ and $b^2$; their independence; the unit circle meeting the real axis at $\pm1$; the origin as the only doubly degenerate point; the place of the relation in the chain of invariants. -->
 
 <a href="articles_maths/the-three-strata-of-the-complex-algebra.html">The three strata of the Complex Algebra</a>
@@ -7109,8 +7109,8 @@
 <a href="articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>
 <!-- This article computes the eigenvalue decomposition and the eigenbasis of eight reduced biquaternions, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Reduced Biquaternions*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; no definition or proof is repeated. -->
 
-<a href="articles_maths/relations-between-the-reduced-norm-and-the-invertible-and-radial-strata.html">Relations between the Reduced Norm and the Invertible and Radial Strata</a>
-<!-- the reduced norm $Q_+Q_-$ and the discriminant $(Q_+-Q_-)^2$; their independence; the zero divisors $Q_+=0$ or $Q_-=0$ are Radial; the central line as the Invertible and Non-Radial set. -->
+<a href="articles_maths/relations-between-the-reduced-norm-and-the-regular-and-radial-strata.html">Relations between the Reduced Norm and the Regular and Radial Strata</a>
+<!-- the reduced norm $Q_+Q_-$ and the discriminant $(Q_+-Q_-)^2$; their independence; the zero divisors $Q_+=0$ or $Q_-=0$ are Radial; the central line as the Regular and Non-Radial set. -->
 
 <a href="articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
 <!-- the four strata in idempotent coordinates; all four nonempty; the two punctured hyperplanes, the central line and the origin; the absence of a defective stratum. -->
@@ -7636,10 +7636,10 @@
 <a href="articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 <!-- The scalar $N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, its identity $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=Ne_t$, its multiplicativity and scaling, its zero cone, the right and left annihilators, their explicit bases in all cases, their dimensions $0$ or $2$, the two-sided annihilator, and the relation between the two one-sided annihilators. -->
 
-<a href="articles_maths/invertible-elements-in-the-biquaternion-algebra.html">Invertible Elements in the Biquaternion Algebra</a>
+<a href="articles_maths/regular-elements-in-the-biquaternion-algebra.html">Regular Elements in the Biquaternion Algebra</a>
 <!-- The condition $N\neq0$, equivalently $Q_t^2+B^2\neq0$, with the invertibility criterion, the inverse $\tilde Q^{-1}=\tilde Q^{\natural}/N$, the group of invertibles, products and sums, the Hermitian and anti-Hermitian slices, and the readings in the matrix representations. -->
 
-<a href="articles_maths/non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors</a>
+<a href="articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors</a>
 <!-- The condition $N=0$, equivalently $Q_t^2+B^2=0$, with the origin and the zero divisors, the pure and non-pure families, their parametrisations, annihilators, dimensions and products, the zero cone, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
 
 #### Potency in the Biquaternion Algebra
@@ -7733,7 +7733,7 @@
 <!-- The eigenbasis of a biquaternion is a basis of the algebra that depends on the biquaternion. It exists exactly when the two eigenvalues are distinct, that is when $B^2\neq0$, and it is the coordinate system in which left multiplication by the element is diagonal. The companion article *The Spectrum of a Biquaternion* proves that such a basis exists. This article constructs it, proves that the Peirce representative is unique once a normalisation is fixed, proves that every biquaternion has a unique expansion in it, and reads the spinor spaces and the Peirce index in it. -->
 
 <a href="articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
-<!-- This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of eight biquaternions, one after another. The eight elements are those of *Worked Examples of the Complete Polar Decomposition of an Invertible Biquaternion*, so that the spectral data and the polar data can be read side by side. The decomposition and the eigenprojections are those of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*; the existence of the eigenbasis is proved in *The Spectrum of a Biquaternion*;… -->
+<!-- This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of eight biquaternions, one after another. The eight elements are those of *Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion*, so that the spectral data and the polar data can be read side by side. The decomposition and the eigenprojections are those of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*; the existence of the eigenbasis is proved in *The Spectrum of a Biquaternion*;… -->
 
 <a href="articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>
 <!-- The names. $\Sigma_{10}$ is the scaled unipotent stratum: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block. The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part, -->
@@ -7745,57 +7745,57 @@
 
 #### Algebra with the N Norm
 
-<a href="articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html">Invertibility and Non-Invertibility in the Biquaternion Algebra</a>
+<a href="articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html">Regularity and Non-Regularity in the Biquaternion Algebra</a>
 <!-- The biquaternion algebra carries one multiplicative norm, the quaternionic norm, the diagonal of the general quaternionic bilinear form. It alone decides invertibility. This article defines it, proves its multiplicative law, and separates the elements of $\mathbb{B}$ into the two cases of its value: the invertible case of non-zero norm, whose elements are the invertibles of the algebra and form a group, and the non-invertible case of zero norm, the null cone. This article is the study of this one norm and of its two cases. -->
 
 <a href="articles_maths/zero-divisors-in-the-algebraic-structures-over-the-biquaternion-c-space.html">Zero Divisors in the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</a>
 <!-- Let $\star$ be a product on the biquaternion algebra $\mathbb{B}$. A nonzero $\tilde Q_2\in\mathbb{B}$ is a zero divisor of $\star$ when it kills a nonzero partner: when $\tilde Q_2\star\tilde Q_1=0$ or $\tilde Q_1\star\tilde Q_2=0$ for some nonzero $\tilde Q_1$. The first case makes it a left zero divisor, the second a right zero divisor, and an element of both kinds a two-sided zero divisor. -->
 
-<a href="articles_maths/the-invertible-stratum.html">The Invertible stratum</a>
+<a href="articles_maths/the-regular-stratum.html">The Regular stratum</a>
 <!-- the non-zero half of the norm partition: the group of invertibles $\mathbb{B}^{\times}=\{N\neq0\}$, open and dense of real dimension eight, the matrix model $GL_2(\mathbb{C})$, the determinant sequence and the norm-one group $SL_2(\mathbb{C})$, the polar retraction onto $\mathrm{U}(2)$, and the two spectral cells inside the sector -->
 
-<a href="articles_maths/the-non-invertible-stratum.html">The Non-Invertible stratum</a>
+<a href="articles_maths/the-non-regular-stratum.html">The Non-Regular stratum</a>
 <!-- the zero half of the norm partition: the null cone $\mathcal{N}=\{N=0\}$, real dimension six and real codimension two, the origin, the pure nilpotents and the non-pure idempotent multiples, the link $S^2\times S^3$, the rank-one matrix model, the degenerate polar decomposition, and the coincidence of the algebraic and spectral splits on the cone -->
 
-<a href="articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html">The Complete Polar Decomposition of an Invertible Biquaternion</a>
+<a href="articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>
 <!-- The names. The article works on $\Sigma_{11}\cup\Sigma_{10}$, the apotent and the scaled unipotent stratums, the two on which the element is invertible. The general polar decomposition writes every biquaternion as a Hermitian positive factor times a partial isometry, and it is the subject of *The Polar Decomposition of a Biquaternion*: -->
 
-<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html">Worked Examples of the Complete Polar Decomposition of an Invertible Biquaternion</a>
+<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</a>
 <!-- sixteen cases with the recipe, the checks and the tables: off the wall the rotor, the boost, the parallel complex angle, the quarter-turn, the two non-normal elements, the phase times a rotor and the pure vector, with the true and formal logarithms and the spectral gap; on the wall the three scalar cases and the five Jordan cases, with the exact logarithms, the orthogonal frames, the constraints and the cross-term defects. -->
 
-<a href="articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html">The Quaternion Pairing of the Complete Polar Decomposition of an Invertible Biquaternion</a>
+<a href="articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
 <!-- the regrouping $\tilde Q=\tilde q\exp(i\tilde\Theta)$ with a real quaternion modulus and a real quaternion angle over the whole sector: the construction from the parts, the domain, the comparison with the other two pairings, the behaviour under the three conjugations and the two degenerate limits off the wall; at the wall the orthogonal modulus and exponent, the rigidity $\cosh\frac{\theta_{\mathrm{rap}}}{2}\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon$, the worked example and the contrast with the open sector. -->
 
-<a href="articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html">The Hamilton Root Pairing of the Complete Polar Decomposition of an Invertible Biquaternion</a>
+<a href="articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
 <!-- the regrouping $\tilde Q=\Rho\exp(\vec U\Theta)$ with the complex modulus and the root $\vec U=\vec Q/B$ over the whole sector: the domain, the correlated non-uniqueness, the comparison with the partial pairings and the roots of one; at the wall the failure of the root and its exact replacement $\tilde Q=\Rho\exp(\vec\Pi_{\mathrm{nil}}+i\pi(1-\varepsilon)/2)$, the limit from the open sector, the examples and the contrast. -->
 
-<a href="articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html">The Cartan Hermitian Pairing of the Complete Polar Decomposition of an Invertible Biquaternion</a>
+<a href="articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
 <!-- the pairing $\tilde Q=\tilde H\tilde V$ with a positive Hermitian factor and a $*$-unitary factor over the whole sector: the single equation $\tilde Q\tilde Q^{*}=\tilde H^{2}$, the exponent split, the comparison with the partial pairings and the full domain; at the wall the unipotent product, the two signs, the worked example and the contrast with the other pairings. -->
 
-<a href="articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-invertible-biquaternion.html">Relations between the Complete Polar Decomposition and Eigenbasis of an Invertible Biquaternion</a>
+<a href="articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html">Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion</a>
 <!-- the dictionary between the polar word and the eigenvalue data on the whole sector: the scalar factor and the unit-factor eigenvalues, the one-parameter freedom, the eigenprojectors, the Cartan square root, the parallel-axis case, the regimes and the boundary; and at the wall the Jordan chain, the flag, the matrix picture and the three constraints. -->
 
-<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-invertible-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an Invertible Biquaternion</a>
+<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion</a>
 <!-- the same sixteen cases in the spectral basis: off the wall $\lambda_\pm$, $\vec{Ζ}=-i\vec Q/B$, $\tilde\Pi_\pm$, the unit eigenvalues $\mu_\pm=\lambda_\pm/\Rho$, the normal factorisation and the non-normal spectral gap; on the wall the Jordan chain, the block $Q_t\begin{pmatrix}1&1\\0&1\end{pmatrix}$, the chain $v=Nw$ and the full matrices of the polar factors. -->
 
-<a href="articles_maths/the-polar-decomposition-of-a-non-invertible-biquaternion.html">The Polar Decomposition of a Non-Invertible Biquaternion</a>
+<a href="articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html">The Polar Decomposition of a Non-Regular Biquaternion</a>
 <!-- the polar decomposition on the null cone $N(\tilde Q)=0$, where the modulus vanishes and the modulus–unit form and the four-factor word do not exist: the surviving two-factor decomposition $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H$ Hermitian positive semidefinite of rank at most one and $\tilde Q_0$ a partial isometry; the closed formulas $\tilde Q_H=a e_t+i\vec W/(2a)$, $\tilde Q_H^{+}=\tilde Q_H/(4a^{2})$ and $\tilde Q_0=\tilde Q_H\tilde Q/(4a^{2})$ with $a=\sqrt{\langle\tilde Q\rangle_{*}/2}$ and $\lvert\vec W\rvert=2a^{2}$; the two strata $\Sigma_{01}$ and $\Sigma_{00}$, the latter split into the origin and the nilpotents; and the four worked examples. -->
 
 #### The Spectral Strata and the N Norm
 
-<a href="articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html">Relations between the N Norm and the Invertible and Radial Strata</a>
+<a href="articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html">Relations between the N Norm and the Regular and Radial Strata</a>
 <!-- The biquaternion algebra carries many quadratic conditions on one element; this article compares two of them. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, is multiplicative; it vanishes exactly on the non-invertibles, and its zero locus is the null cone $\mathcal{N}$. The square of the vector part $B^2$ carries no scalar term and is not multiplicative; it vanishes exactly when the two eigenvalues of $\tilde Q$ coincide, and its zero locus is the non-radial cone $\mathcal S$. -->
 
-<a href="articles_maths/the-invertible-radial-stratum-apotent-elements.html">The Invertible Radial Stratum: Apotent Elements</a>
+<a href="articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
 <!-- This is stratum $11$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
 
-<a href="articles_maths/the-invertible-non-radial-stratum-scaled-unipotent-elements.html">The Invertible Non-Radial Stratum: Scaled Unipotent Elements</a>
+<a href="articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
 <!-- This is stratum $10$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
 
-<a href="articles_maths/the-non-invertible-radial-stratum-scaled-idempotent-elements.html">The Non-Invertible Radial Stratum: Scaled Idempotent Elements</a>
+<a href="articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
 <!-- This is stratum $01$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; Radial means $B^2\neq0$. -->
 
-<a href="articles_maths/the-non-invertible-non-radial-stratum-nilpotent-elements.html">The Non-Invertible Non-Radial Stratum: Nilpotent Elements</a>
+<a href="articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
 <!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the non-radial cone $\mathcal S$. -->
 
 <a href="articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>
@@ -7804,7 +7804,7 @@
 <a href="articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum</a>
 <!-- The unipotent elements of the biquaternion algebra are the elements $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$; the element is non-trivial when $\vec\Pi_{\mathrm{nil}}\neq0$. They are units of norm one, their spectrum is the double eigenvalue $1$, and the non-trivial ones have minimal polynomial $(X-1)^2$. The product of two non-trivial unipotents is again a unit of norm one, but it is not usually unipotent. This article computes its spectrum and shows that one complex number decides it. -->
 
-<a href="articles_maths/potency-the-n-norm-and-the-invertible-and-radial-strata.html">Potency, the N Norm and the Invertible and Radial Strata</a>
+<a href="articles_maths/potency-the-n-norm-and-the-regular-and-radial-strata.html">Potency, the N Norm and the Regular and Radial Strata</a>
 <!-- Every element of the biquaternion algebra is exactly one of four things. It is apotent, or a non-zero multiple of a non-trivial idempotent, or a non-zero multiple of a unipotent, or it is square-zero — nilpotent, the origin included. The four classes are disjoint, and their union is the algebra. -->
 
 #### Algebra with the K Norm
@@ -7824,7 +7824,7 @@
 <!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries four general products, and the four are read here on the six remarkable subspaces. Each product has a scalar-part form, a function of two arguments, and each form has an algebraic norm, its value at two equal arguments. The three objects form one chain, -->
 
 <a href="articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html">The Complete Polar Decomposition and Remarkable Subspaces</a>
-<!-- The subject. This article reads the complete polar decomposition against the six remarkable subspaces of the algebra. The four-factor word is the complete polar decomposition of *The Complete Polar Decomposition of an Invertible Biquaternion*, the refinement of the two-factor pair of *The Polar Decomposition of a Biquaternion*, and it reads -->
+<!-- The subject. This article reads the complete polar decomposition against the six remarkable subspaces of the algebra. The four-factor word is the complete polar decomposition of *The Complete Polar Decomposition of a Regular Biquaternion*, the refinement of the two-factor pair of *The Polar Decomposition of a Biquaternion*, and it reads -->
 
 #### Matrix Representations of the Products, the Forms and the Norms
 
@@ -7949,18 +7949,18 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ##### Operators on the four strata
 
 <a href="articles_maths/introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
-<a href="articles_maths/one-sided-operators-on-the-invertible-stratum.html">One-Sided Operators on the Invertible stratum</a>
+<a href="articles_maths/one-sided-operators-on-the-regular-stratum.html">One-Sided Operators on the Regular stratum</a>
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
 
-<a href="articles_maths/two-sided-operators-on-the-invertible-stratum.html">Two-Sided Operators on the Invertible stratum</a>
+<a href="articles_maths/two-sided-operators-on-the-regular-stratum.html">Two-Sided Operators on the Regular stratum</a>
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
 
-<a href="articles_maths/one-sided-operators-on-the-non-invertible-stratum.html">One-Sided Operators on the Non-Invertible stratum</a>
+<a href="articles_maths/one-sided-operators-on-the-non-regular-stratum.html">One-Sided Operators on the Non-Regular stratum</a>
 <!-- The names. The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$. -->
 
-<a href="articles_maths/two-sided-operators-on-the-non-invertible-stratum.html">Two-Sided Operators on the Non-Invertible stratum</a>
+<a href="articles_maths/two-sided-operators-on-the-non-regular-stratum.html">Two-Sided Operators on the Non-Regular stratum</a>
 <!-- the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
 
 ##### Rotors, Spins, Carriers and Closures
@@ -7987,13 +7987,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>
 <!-- the smallest carrier, the real line $\mathbb{R}e_t$ of real dimension $1$; the conjugation by a unit as the action and the proof that the fixed space is exactly the centre $\mathbb{C}e_t$ of real dimension $2$; the zero generator, the spectrum $\{0\}$, the spin $0$ and the identity $2s+1=\dim_{\mathbb{R}}$ in its degenerate form; the full turn acting as $+1$; the centre as a space of multiplicity two over a one-dimensional module; the intersection $\mathbb{C}e_t\cap\mathbb{B}_\Phi=\mathbb{R}(ie_t)$; and why the centre of real dimension $2$ is not a Peirce corner. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-invertibility.html">The Spin-Zero Centre Subspace and Invertibility</a>
-<!-- the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Invertible and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html">The Spin-Zero Centre Subspace and the Regular Split</a>
+<!-- the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html">The Spin-Zero Centre Subspace and the Radial Split</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-invertible-and-radial-strata.html">The Spin-Zero Centre Subspace and the Invertible and Radial Strata</a>
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata</a>
 <!-- The spin-zero carrier is the real line $\mathbb{R}e_t$, and its closure is the centre $\mathbb{C}e_t$. This article places the centre in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
 
 ###### The Spin-Half Biquaternion Space
@@ -8007,13 +8007,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants</a>
 <!-- An element of the algebra carries, besides itself, a collection of tensor components built from it and from the Hermitian form: a scalar, a pseudoscalar, a vector, an axial vector and an antisymmetric tensor. These are the bilinear covariants, sixteen real components in all. They are not independent. They satisfy a system of quadratic relations — the Fierz–Kofink identities, also called the Fierz–Penrose–Kofink or FPK identities — which are the four-dimensional completion of the internal Fierz identity of *Bilinear Operators on the General Plain Sesqualgebra of Biquaternions*. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-invertibility.html">The Spin-Half Biquaternion Space and Invertibility</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html">The Spin-Half Biquaternion Space and the Regular Split</a>
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html">The Spin-Half Biquaternion Space and the Radial Split</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata.html">The Spin-Half Biquaternion Space and the Invertible and Radial Strata</a>
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata</a>
 <!-- The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four strata. -->
 
 <a href="articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
@@ -8024,13 +8024,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>
 <!-- The carrier of spin $1$ is the vector part of the algebra, of real dimension $3$, and its closure is the anti-Hermitian half, of real dimension $4$. This article introduces both: the triple, the action on it, the three weights, and the reason the closure is the anti-Hermitian half and not the Hermitian one. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-invertibility.html">The Spin-One Anti-Hermitian Subspace and Invertibility</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html">The Spin-One Anti-Hermitian Subspace and the Regular Split</a>
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html">The Spin-One Anti-Hermitian Subspace and the Radial Split</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata</a>
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata</a>
 <!-- The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, of real dimension $3$, and its closure is the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of real dimension $4$. This article places both in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
 
 <a href="articles_maths/the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>
@@ -9021,18 +9021,18 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ##### Operators on the four strata
 
 <a href="articles_maths/introduction-to-the-operators-on-the-four-strata-in-m2c.html">Introduction to the Operators on the four strata in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
-<a href="articles_maths/one-sided-operators-on-the-invertible-stratum-in-m2c.html">One-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/one-sided-operators-on-the-regular-stratum-in-m2c.html">One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- On the invertible locus $\det A\neq0$ the two one-sided operators $L_A(Y)=AY$ and $R_A(Y)=YA$ are bijections of $M_2(\mathbb{C})$. What are their arrays, their spectra, their behaviour on the two Hermitian sectors, and their one-parameter groups? -->
 
-<a href="articles_maths/two-sided-operators-on-the-invertible-stratum-in-m2c.html">Two-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/two-sided-operators-on-the-regular-stratum-in-m2c.html">Two-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- On the invertible locus the operator $\mathrm{Sd}_A(Y)=AYA^{\dagger}$ is a bijection of $M_2(\mathbb{C})$. What is its array, what is its spectrum, what does each factor of the polar word do to it, and what is its group of images? -->
 
-<a href="articles_maths/one-sided-operators-on-the-non-invertible-stratum-in-m2c.html">One-Sided Operators on the Non-Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/one-sided-operators-on-the-non-regular-stratum-in-m2c.html">One-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- The names. The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$. -->
 
-<a href="articles_maths/two-sided-operators-on-the-non-invertible-stratum-in-m2c.html">Two-Sided Operators on the Non-Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/two-sided-operators-on-the-non-regular-stratum-in-m2c.html">Two-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- read in the $2\times2$ display: the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
 
 ##### Rotors, Spins, Carriers and Closures
@@ -9054,13 +9054,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-zero-centre-subspace-in-m2c.html">Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$</a>
 <!-- read in the $2\times2$ display: the smallest carrier, the real line $\mathbb{R}e_t$ of real dimension $1$; the conjugation by a unit as the action and the proof that the fixed space is exactly the centre $\mathbb{C}e_t$ of real dimension $2$; the zero generator, the spectrum $\{0\}$, the spin $0$ and the identity $2s+1=\dim_{\mathbb{R}}$ in its degenerate form; the full turn acting as $+1$; the centre as a space of multiplicity two over a one-dimensional module; the intersection $\mathbb{C}e_t\cap\mathbb{B}_\Phi=\mathbb{R}(ie_t)$; and why the centre of real dimension $2$ is not a Peirce corner. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-invertibility-in-m2c.html">The Spin-Zero Centre Subspace and Invertibility in $M_2(\mathbb{C})$</a>
-<!-- read in the $2\times2$ display: the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Invertible and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-split-in-m2c.html">The Spin-Zero Centre Subspace and the Regular Split in $M_2(\mathbb{C})$</a>
+<!-- read in the $2\times2$ display: the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html">The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-invertible-and-radial-strata-in-m2c.html">The Spin-Zero Centre Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 <!-- $\mathbb{C}\mathrm I_2\cap\Sigma_{11}=\varnothing$, since $\Delta=0$ at every central matrix, the identity included. The identity of the algebra is not a generic element: it has a double eigenvalue. $\mathbb{C}\mathrm I_2\cap\Sigma_{10}=\mathbb{C}^{\times}\mathrm I_2$. -->
 
 ###### The Spin-Half Biquaternion Space
@@ -9074,13 +9074,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$</a>
 <!-- An element of the algebra here is a matrix. Which operators of the module does it see, how many real numbers do they produce, which identities do those numbers satisfy, and how many types of element do the identities allow? -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-invertibility-in-m2c.html">The Spin-Half Biquaternion Space and Invertibility in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html">The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$</a>
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-radial-split-in-m2c.html">The Spin-Half Biquaternion Space and the Radial Split in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata-in-m2c.html">The Spin-Half Biquaternion Space and the Invertible and Radial Strata in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 <!-- The first index is $\det X=2B(X_+,X_-)$ and the second is $\Delta(X)$. Three pairs of witnesses. $P$ and $3\nu$ have the same first index (zero) and different second ($1$ and $0$). $\mathrm I_2$ and $\mathrm I_2+2E_1$ have the same first index (non-zero) and different second ($0$ and $-16$). -->
 
 ###### The Spin-One Anti-Hermitian Subspace
@@ -9088,14 +9088,14 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-in-m2c.html">Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$</a>
 <!-- Which three-dimensional real subspace of $M_2(\mathbb{C})$ is carried onto itself by every unitary conjugation, which four-dimensional space contains it, and why is that space the skew-adjoint half rather than the Hermitian one? -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-invertibility-in-m2c.html">The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Regular Split in $M_2(\mathbb{C})$</a>
+<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
 <!-- On the skew space the singular locus is $|v|=|\lambda|$ and the degenerate locus is $v=0$: $$ \{|v|=|\lambda|\}\cap\{v=0\}=\{0\}. $$ The reading. The singular elements of the skew space are the rank-one skew matrices with a non-zero trace $2i\lambda$; the Non-Radial ones are the multiples of $i\mathrm I_2$. The two families meet only at the origin. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$</a>
-<!-- Which of the four strata does the carrier $\mathfrak{su}(2)$ meet, and which does its closure $\mathfrak{u}(2)$ meet? Why it is the same statement. This is the in-depth matrix reading of The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata. There the closures are $\mathfrak{k}$ and $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ with the predicates $N$ and $B^2$; here they are $\mathfrak{su}(2)$ and $\mathfrak{u}(2)$ with the predicates $\det$ and $\Delta$. The statements are the same statements, and only the writing is new. -->
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
+<!-- Which of the four strata does the carrier $\mathfrak{su}(2)$ meet, and which does its closure $\mathfrak{u}(2)$ meet? Why it is the same statement. This is the in-depth matrix reading of The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata. There the closures are $\mathfrak{k}$ and $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ with the predicates $N$ and $B^2$; here they are $\mathfrak{su}(2)$ and $\mathfrak{u}(2)$ with the predicates $\det$ and $\Delta$. The statements are the same statements, and only the writing is new. -->
 ### Topology
 
 <a href="articles_maths/the-topology-of-m2c.html">The Topology of $M_2(\mathbb{C})$</a>

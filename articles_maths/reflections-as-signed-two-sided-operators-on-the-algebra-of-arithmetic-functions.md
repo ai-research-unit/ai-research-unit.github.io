@@ -7,7 +7,7 @@ Let $\mathcal{A}$ be the algebra of arithmetic functions under Dirichlet convolu
 
 The notation is that fixed for the category. The form is the coefficient form $\langle f,g\rangle=\sum_nf(n)\overline{g(n)}$ on $\mathcal{H}=\ell^2$. The group of invertibles is $\mathcal{A}^\times=\{u:u(1)\ne0\}$, so a general unit is an arbitrary arithmetic function with $u(1)\ne0$ and infinite support. The coefficient involution is $\sigma(f)=\overline{f}$, the grade involution is $\alpha(f)=\lambda f$, and $\delta=\sigma\alpha$. Nothing here reads a distance as an object.
 
-## The Reflection of an Invertible
+## The Reflection of a Regular
 
 ### Definition
 

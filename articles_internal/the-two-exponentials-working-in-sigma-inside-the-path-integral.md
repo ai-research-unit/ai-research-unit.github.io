@@ -242,4 +242,4 @@ The expression $Z=\int\mathcal{D}\tilde\Xi\,e^{iS[\tilde\Xi]}$ with $\tilde\Xi=e
 
 **The earlier note in this series.** [The Action, the Field Equations, and the Admissibility of the Log Variable](the-action-the-field-equations-and-the-admissibility-of-the-log-variable.html) treats the same substitution at the level of the field equation rather than the integral.
 
-**The locus.** [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html) states the decomposition on the same locus the chart occupies.
+**The locus.** [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) states the decomposition on the same locus the chart occupies.

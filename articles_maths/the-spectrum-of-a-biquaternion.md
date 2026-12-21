@@ -16,7 +16,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t.
 $$
 
-The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The companion article *Invertibility and Non-Invertibility in the Biquaternion Algebra* studies the zero-divisor set; this article studies $B^2$ and the spectral cases it defines. The matrix realization $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* appears only as a check, through the identity $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$; the criterion is proved without it. The algebra and its conventions are *The Plain Bilinear Product*; the eigenvalue decomposition, the normality criterion and the spectral theorem are *The Biquaternion Eigenvalue Decomposition*.
+The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The companion article *Regularity and Non-Regularity in the Biquaternion Algebra* studies the zero-divisor set; this article studies $B^2$ and the spectral cases it defines. The matrix realization $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* appears only as a check, through the identity $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$; the criterion is proved without it. The algebra and its conventions are *The Plain Bilinear Product*; the eigenvalue decomposition, the normality criterion and the spectral theorem are *The Biquaternion Eigenvalue Decomposition*.
 
 ## The Spectral Criterion
 
@@ -136,7 +136,7 @@ $$
 
 *Proof.* The square of $J$ is $-B^{2}\mathrm{id}/B^{2}=-\mathrm{id}$; the eigenvalues of $L_{\vec Q}$ are the roots $\pm iB$ of $X^{2}+B^{2}$. Translation by $Q_t\mathrm{id}$ preserves semisimplicity and defectivity, and it preserves the Jordan type. In the defective case the minimal polynomial becomes $(X-Q_t)^{2}$; on the scalar stratum it is $X-Q_t$.
 
-**Remark (the commutator form).** The same computation on commutators, $\mathrm{ad}_{\vec Q}^{\,3}=-4B^{2}\mathrm{ad}_{\vec Q}$, is the inner derivation of *Relations between the N Norm and the Invertible and Radial Strata*, §*The Two Operator Loci*, where it is nilpotent exactly on $\mathcal S$.
+**Remark (the commutator form).** The same computation on commutators, $\mathrm{ad}_{\vec Q}^{\,3}=-4B^{2}\mathrm{ad}_{\vec Q}$, is the inner derivation of *Relations between the N Norm and the Regular and Radial Strata*, §*The Two Operator Loci*, where it is nilpotent exactly on $\mathcal S$.
 
 **Remark (left and right eigenvalues).** The centre of $\mathbb{B}$ is $\mathbb{C}$, so complex scalars commute with every element. A left eigenvalue, $\tilde Qv=\lambda v$, and a right eigenvalue, $\tilde Qv=v\lambda$, therefore define the same set when the scalar is required to lie in $\mathbb{C}$, and that set is $\sigma(\tilde Q)$. The distinction between the two eigenvalue problems, which is genuine over a noncommutative division ring (*Quaternion Spectral Theory*, §*The Spectrum of a Quaternion*), collapses here.
 
@@ -305,7 +305,7 @@ $$
 
 which vanishes exactly when $\vec Q=0$. Off the vertex the gradient is non-zero and the equation cuts a smooth hypersurface, of complex dimension $4-1=3$ and real dimension $8-2=6$. On the vertex the non-radial cone is $\mathbb{C}e_t\times C$, with $C$ the isotropic cone of $\mathbb{C}^3$, which is singular at its apex; the product is singular along the whole line.
 
-**The strata of the non-radial cone.** The non-radial cone has three pieces: the **scalar stratum** $\mathcal S^{\mathrm{s}}=\{\vec Q=0\}$, the vertex; the **nilpotent stratum** $\mathcal S^{\mathrm{n}}=\{\vec Q\neq0,\ Q_t=0\}$; and the **unipotent stratum** $\mathcal S^{\mathrm{u}}=\{\vec Q\neq0,\ Q_t\neq0\}$, with $\mathcal S=\mathcal S^{\mathrm{s}}\sqcup\mathcal S^{\mathrm{n}}\sqcup\mathcal S^{\mathrm{u}}$. The last two form the **Jordan part**, the defective part of the non-radial cone. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*; how the strata sit inside the four norm–spectrum sectors is in *Relations between the N Norm and the Invertible and Radial Strata*, §*The four strata Compared* and §*The Two Decompositions*.
+**The strata of the non-radial cone.** The non-radial cone has three pieces: the **scalar stratum** $\mathcal S^{\mathrm{s}}=\{\vec Q=0\}$, the vertex; the **nilpotent stratum** $\mathcal S^{\mathrm{n}}=\{\vec Q\neq0,\ Q_t=0\}$; and the **unipotent stratum** $\mathcal S^{\mathrm{u}}=\{\vec Q\neq0,\ Q_t\neq0\}$, with $\mathcal S=\mathcal S^{\mathrm{s}}\sqcup\mathcal S^{\mathrm{n}}\sqcup\mathcal S^{\mathrm{u}}$. The last two form the **Jordan part**, the defective part of the non-radial cone. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*; how the strata sit inside the four norm–spectrum sectors is in *Relations between the N Norm and the Regular and Radial Strata*, §*The four strata Compared* and §*The Two Decompositions*.
 
 **Warning (what the non-radial cone is not).** The equation involves only $\vec Q$: the non-radial cone is blind to the scalar part, and the whole scalar line lies on it. It is not a subspace, since $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ lie on it while their sum $2\vec e_x$ does not. It is not the set of defective elements: a point of the vertex is semisimple with minimal polynomial $X-Q_t$. The non-radial cone is exactly the set of elements with a repeated eigenvalue.
 
@@ -322,7 +322,7 @@ $$
 B^{2}(\tilde\Pi_{\mathrm{id}})=\frac{i^{2}}{4}(\vec u\cdot\vec u)=-\frac14.
 $$
 
-The spectrum is $\{1,0\}$ and the minimal polynomial is $X(X-1)$, which is squarefree: $\tilde\Pi_{\mathrm{id}}$ is a zero divisor and is Radial. The comparison of the null cone and the non-radial cone is *Relations between the N Norm and the Invertible and Radial Strata*, §*Independence of the Two Cones*.
+The spectrum is $\{1,0\}$ and the minimal polynomial is $X(X-1)$, which is squarefree: $\tilde\Pi_{\mathrm{id}}$ is a zero divisor and is Radial. The comparison of the null cone and the non-radial cone is *Relations between the N Norm and the Regular and Radial Strata*, §*Independence of the Two Cones*.
 
 ### The Isotropic Line and the Flag
 
@@ -417,9 +417,9 @@ The degeneracy case is the non-radial cone $B^2=0$, of complex dimension $3$ and
 
 - [The Semisimple–Nilpotent Split](the-semisimple-nilpotent-split-of-a-biquaternion.html), for the four types as the semisimple and nilpotent split, the Peirce corner pattern and the multiplicative form.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the construction, the normalisation, the expansion of every biquaternion and the spinor reading.
-- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the comparison of the null cone and the non-radial cone, the four strata, the two decompositions and the two operator loci.
-- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), for the unipotent stratum inside the group of invertibles.
-- [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html), for the nilpotent stratum and the origin.
+- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the comparison of the null cone and the non-radial cone, the four strata, the two decompositions and the two operator loci.
+- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the unipotent stratum inside the group of invertibles.
+- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the nilpotent stratum and the origin.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the sector as a whole: the equation, the three strata, the geometry and the Jordan basis.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the eigenvalue decomposition, the eigenprojections, the degenerate regimes, the Hermitian case and the spectral theorem.
 - [The Eigenvalue Decomposition of an Element](the-eigenvalue-decomposition-of-an-element.html), for the existence and uniqueness of the spectral decomposition in the general theory.

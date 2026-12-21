@@ -42,11 +42,11 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the fundamental symmetry $J={}^{\natural}$ and the bridge to the definite form | [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) |
 | the level sets, the complex hyperbolic ball, the real hyperbolic slice and the boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
 | the isometry group $\mathrm{U}(1,3)$, its boosts, its Cartan decomposition and its action | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
-| the multiplicative norm, the group of invertibles and the zero-divisor cone | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
-| the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
+| the multiplicative norm, the group of invertibles and the zero-divisor cone | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
+| the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) |
 | the four products and their relations, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the minimal Hermitian idempotents, the corner lines and their normal form | [Hermitian Idempotents and the Peirce Decomposition](../articles_maths/hermitian-idempotents-and-the-peirce-decomposition.html) |
-| the modulus, its branch and its failure at the algebraic null cone | [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html) |
+| the modulus, its branch and its failure at the algebraic null cone | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
 
 The first row owns the partition. The other rows supply what the entry uses and does not build: the topology of the two regions, the strata of the null set, the inertia of the form, the bridge to the definite companion, the group that preserves the value, the six restrictions, and the operator theory that follows the algebraic norm instead of the value.
 
@@ -491,7 +491,7 @@ The corpus already has the definite half, and it has it in one place. The state 
 
 The boundary. No Hilbert space is constructed here, no inner product is completed, and no dynamics is supplied. The statement is that the algebra contains one indefinite form with the right inertia and one definite form with the right positivity, and that the two are one object read through the parity. Whether a physical state space is built on them is a separate question.
 
-### I.11.c — Positive Implies Invertible: a Timelike Element Is Never Massless
+### I.11.c — Positive Implies Regular: a Timelike Element Is Never Massless
 
 Read: the theorem that a positive element is invertible, its corollary that a zero divisor has non-positive value, and the three witnesses that the converses fail.
 
@@ -725,7 +725,7 @@ The form itself. [Comparison of the Four Products, Their Forms and Their Halves]
 
 The geometry of the level sets. [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) carries the complex hyperbolic ball, its boundary and the real hyperbolic slice. [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) carries the group and its action.
 
-The algebraic partition. [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) carries the multiplicative norm and the zero-divisor cone. [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) carries the operator ranks. [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
+The algebraic partition. [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) carries the multiplicative norm and the zero-divisor cone. [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html) carries the operator ranks. [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
 
 The earlier entries of the category. *The H Norm: Amplitude and Frame* reads amplitude and frame. *The N Norm: Mass, Angle and the Cone* reads mass, angle and the cone. The partition of the tenth section is read in five entries, from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder*. This entry is the fourth and last of the four norms and it closes the norm family.
 

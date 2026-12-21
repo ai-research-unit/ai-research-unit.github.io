@@ -423,7 +423,7 @@ The sharpest case is the Jacobi failure of that bracket. It is invisible on real
 
 The boundary. The twelve are the operations of the complex space. A real form carries ten of them, and every statement of the source articles is a statement about the complex space unless it says otherwise.
 
-### I.6.m — In the Indefinite Band an Idempotent Is Invertible
+### I.6.m — In the Indefinite Band an Idempotent Is Regular
 
 Read: the equation $\tilde\Pi_{\mathrm{id}}\star\tilde\Pi_{\mathrm{id}}=\tilde\Pi_{\mathrm{id}}$ is relative to the product, so the word *idempotent* names a different set in each band; and in one of them the elements of that set are invertible.
 
@@ -527,4 +527,4 @@ In the mathematics corpus. The five articles of the source table, and inside the
 
 In this category. *The Spectrum and the Two Modes* supplies the two squares as spectral objects: the interval is the discriminant of the quaternionic square, and the mass shell is a level set of the causal value. *The Modules: What the Algebra Acts On* supplies the left multiplications that are the monoid of the composition reading. *Idempotents, Ideals and Observables* supplies the minimal Hermitian idempotents that are the pure states of the probability reading.
 
-The sources of this entry. [Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) is the no-clock theorem, the third-power cone and the geometric phase. [Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form](pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form.html) is the loop phase of the probability reading. The four labels with the $4\times3$ mnemonic table, and the eight labels with the four columns of three, are stated here.
+The sources of this entry. [Relations between the N Norm and the Regular and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-regular-and-radial-strata.html) is the no-clock theorem, the third-power cone and the geometric phase. [Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form](pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form.html) is the loop phase of the probability reading. The four labels with the $4\times3$ mnemonic table, and the eight labels with the four columns of three, are stated here.

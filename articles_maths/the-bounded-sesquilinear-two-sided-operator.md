@@ -80,7 +80,7 @@ bounded with norm at most $\lVert a\rVert^{2}\lVert b\rVert^{2}$; for a unitary 
 
 **Remark.** The reflections are the bounded two-sided operators that are also involutions of the space, and the square of an arbitrary two-sided operator is a two-sided multiplication, so the family of the reflections is the intersection of the two-sided operators with the involutions, parametrised by the unitary elements. The operator norm is exactly one, $\lVert \mathcal{T}_{u,u}\rVert = 1$, because $\mathcal{T}_{u,u}(u) = u u^{*} u = u$; what is not automatic is that $\mathcal{T}_{u,u}$ is an isometry of $A$ on the nose, and that equality, $\lVert ux^{*}u\rVert = \lVert x\rVert$ for all $x$, is the $\mathrm{C}^{*}$-condition on the norm, which is the subject of *Banach Sesqualgebras*, §*The Function Algebras*.
 
-## The Invertible Two-Sided Operators and the Group
+## The Regular Two-Sided Operators and the Group
 
 ### The Inverse
 
@@ -92,11 +92,11 @@ $$
 
 and $\lVert \mathcal{T}_{a,b}^{-1}\rVert = \lVert L_{a}R_{b}^{-1}\rVert$ is the norm of the inverse two-sided multiplication.
 
-*Proof.* $\mathcal{T}_{a,b} = L_{a}R_{b}\circ *$ is the composite of the invertible involution with $L_{a}R_{b}$, so it is invertible exactly when $L_{a}R_{b}$ is; the two-sided multiplication $L_{a}R_{b}(x) = axb$ is invertible exactly when $a$ and $b$ are invertible, since $L_{a}R_{b}L_{r}R_{s} = L_{ar}R_{sb}$ and the unit is $L_{1}R_{1}$. The formula is the inverse of *The Sesquilinear Two-Sided Operator*, §*The Invertible Two-Sided Operators*: $\mathcal{T}_{a,b}\mathcal{T}_{(b^{-1})^{*},(a^{-1})^{*}} = L_{a((a^{-1})^{*})^{*}}R_{\,((b^{-1})^{*})^{*}b} = L_{aa^{-1}}R_{\,b^{-1}b} = L_{1}R_{1} = \mathrm{id}$. The norm equality is the isometry of composition with the involution.
+*Proof.* $\mathcal{T}_{a,b} = L_{a}R_{b}\circ *$ is the composite of the invertible involution with $L_{a}R_{b}$, so it is invertible exactly when $L_{a}R_{b}$ is; the two-sided multiplication $L_{a}R_{b}(x) = axb$ is invertible exactly when $a$ and $b$ are invertible, since $L_{a}R_{b}L_{r}R_{s} = L_{ar}R_{sb}$ and the unit is $L_{1}R_{1}$. The formula is the inverse of *The Sesquilinear Two-Sided Operator*, §*The Regular Two-Sided Operators*: $\mathcal{T}_{a,b}\mathcal{T}_{(b^{-1})^{*},(a^{-1})^{*}} = L_{a((a^{-1})^{*})^{*}}R_{\,((b^{-1})^{*})^{*}b} = L_{aa^{-1}}R_{\,b^{-1}b} = L_{1}R_{1} = \mathrm{id}$. The norm equality is the isometry of composition with the involution.
 
 **Corollary (the parametrisation on the invertibles).** On the invertibles the parametrisation has kernel the group of central units, $\mathcal{T}_{ap,p^{-1}b} = \mathcal{T}_{a,b}$ for $p$ central and invertible, so the set of invertible two-sided operators is the quotient of the group $A^{\times} \times A^{\times}$ by that action.
 
-*Proof.* The identity is that of *The Sesquilinear Two-Sided Operator*, §*The Invertible Two-Sided Operators*: for central invertible $p$ the element $p$ commutes with the middle slot's involution and $\mathcal{T}_{ap,p^{-1}b}(x) = ap\,x^{*}p^{-1}b = a\,x^{*}b$. Conversely, if $\mathcal{T}_{a,b} = \mathcal{T}_{a',b'}$ then $L_{a}R_{b} = L_{a'}R_{b'}$, and evaluating at the unit and at a general element gives $ab = a'b'$ and $a x b = a' x b'$ for all $x$, whence $a'a^{-1}$ is central, so the kernel is the central units.
+*Proof.* The identity is that of *The Sesquilinear Two-Sided Operator*, §*The Regular Two-Sided Operators*: for central invertible $p$ the element $p$ commutes with the middle slot's involution and $\mathcal{T}_{ap,p^{-1}b}(x) = ap\,x^{*}p^{-1}b = a\,x^{*}b$. Conversely, if $\mathcal{T}_{a,b} = \mathcal{T}_{a',b'}$ then $L_{a}R_{b} = L_{a'}R_{b'}$, and evaluating at the unit and at a general element gives $ab = a'b'$ and $a x b = a' x b'$ for all $x$, whence $a'a^{-1}$ is central, so the kernel is the central units.
 
 ### The Group Generated
 

@@ -56,7 +56,7 @@ as real vector spaces, with the projections $\tfrac12(A+A^{\ast})$ and $\tfrac12
 
 **Proof.** The normal form of the real antisymmetric matrix.
 
-## The Components of the Invertible Halves
+## The Components of the Regular Halves
 
 **Theorem.** The invertible real symmetric matrices of order four form five connected components, indexed by the inertia $(p,q)$ with $p+q=4$.
 

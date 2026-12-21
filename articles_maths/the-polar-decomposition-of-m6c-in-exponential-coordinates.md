@@ -188,7 +188,7 @@ $$
 
 ## The Reach on the Singular Elements
 
-### The Invertible Locus
+### The Regular Locus
 
 **Theorem.** The polar decomposition exists exactly on $GL_6$.
 
@@ -346,5 +346,5 @@ In the $3+3$ graded split the mass block $M=A_{\mathrm{nil},+}\in M_3(\mathbb{C}
 - [The Mass Block and Its Polar Decomposition of $M_6(\mathbb{C})$](the-mass-block-and-its-polar-decomposition-of-m6c.html), for the graded decomposition of the $3\times3$ block.
 - [The Grading Involution of $M_6(\mathbb{C})$](the-grading-involution-of-m6c.html), for the $3+3$ split and the grading involution.
 - [The Polar Decomposition of $M_4(\mathbb{C})$ in Exponential Coordinates](the-polar-decomposition-of-m4c-in-exponential-coordinates.html), for the $2+2$ split and the $2\times2$ mass block.
-- [The Complete Polar Decomposition of an Invertible Biquaternion](the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the regular case.
+- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the regular case.
 - [The Cartan Decomposition and the Cartan Involution](the-cartan-decomposition-and-the-cartan-involution.html), for the symmetric space and the exponential form.

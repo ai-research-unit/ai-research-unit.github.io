@@ -50,7 +50,7 @@ since $L(\tilde a)=R(\tilde a)$ says $\tilde a\tilde X=\tilde X\tilde a$ for eve
 
 ## The Polar Factors, and Where They Belong
 
-**The word.** Every invertible element factors as $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ by [The Complete Polar Decomposition of an Invertible Biquaternion](the-complete-polar-decomposition-of-an-invertible-biquaternion.html): a positive real modulus, a phase, a Hermitian positive factor of norm one, and a unit real quaternion. This is a theorem about elements, and it is useful exactly because each factor is itself an element and therefore has its own three operations.
+**The word.** Every invertible element factors as $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ by [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html): a positive real modulus, a phase, a Hermitian positive factor of norm one, and a unit real quaternion. This is a theorem about elements, and it is useful exactly because each factor is itself an element and therefore has its own three operations.
 
 **Each factor has both sides.** That is the point, and it is why the factors are good objects rather than suspects. $\varrho$ is a positive real number, so $L(\varrho)=R(\varrho)$ and it sits in the intersection $\mathbb{C}e_t$; the phase is central for the same reason. $\tilde u_{\mathrm r}$ is a unit real quaternion, and it has a left action $L(\tilde u_{\mathrm r})$ and a right action $R(\tilde u_{\mathrm r})$ that are different operators; it is the compact factor, it generates $S^3$, and the label $\tfrac12$ is a label of that group and of the states it acts on. $\tilde U_{\mathrm b}$ is the Hermitian factor: it is what an indefinite form needs in order to be a form, it lies outside $S^3$, it is the datum of a frame, and it too has both a left and a right action.
 
@@ -103,6 +103,6 @@ Chirality is the side on which the rotor multiplies: $L(\tilde\Lambda)$ on the l
 
 - [Operator Chirality on the Biquaternion Algebra](operator-chirality-on-the-biquaternion-algebra.html), for the two slots, the four labels, and the dimensions.
 - [From the Spin Group to the Spin of a Single Rotor](from-the-spin-group-to-the-spin-of-a-single-rotor.html), for the reason one-sided multiplication is not multiplicative and the two-sided action is forced on space.
-- [The Complete Polar Decomposition of an Invertible Biquaternion](the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the word and its four factors.
+- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the word and its four factors.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), for the rotor as the unit element and the compact part.
 - David Hestenes, *Space-Time Algebra* (Gordon and Breach, 1966), for multiplication on one side as the action on a field.

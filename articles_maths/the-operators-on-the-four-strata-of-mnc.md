@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
 
 **The question.** The reduced biquaternion algebra splits into four strata by two binary predicates. Which of those strata exist in $M_n(\mathbb{C})$, and which of them need a real norm form to be defined?
 
@@ -16,7 +16,7 @@ and no norm is needed; the norm enters only when the strata are read over a real
 
 **Boundaries.** The stratum partition of the reduced algebra is *The four strata of the Reduced Biquaternion Algebra*; the fine stratification by eigenvalue multiplicity is *The spectral strata and the Operators of $M_n(\mathbb{C})$*; the algebra is *The Matrix Algebra $M_n(\mathbb{C})$*.
 
-**Conventions.** $\Delta(X)=\prod_{i<j}(\lambda_i-\lambda_j)^2$ is the discriminant of the characteristic polynomial, with the eigenvalues counted with multiplicity. A matrix is *Invertible* when $\det X\neq0$ and *Radial* when $\Delta(X)\neq0$.
+**Conventions.** $\Delta(X)=\prod_{i<j}(\lambda_i-\lambda_j)^2$ is the discriminant of the characteristic polynomial, with the eigenvalues counted with multiplicity. A matrix is *Regular* when $\det X\neq0$ and *Radial* when $\Delta(X)\neq0$.
 
 ## The Two Predicates
 

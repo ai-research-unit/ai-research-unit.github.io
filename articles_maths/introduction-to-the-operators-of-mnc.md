@@ -74,7 +74,7 @@ the first because the Frobenius norm of a Kronecker product is the product of th
 
 **The real Lie algebra.** The exponentials of $L_A$ and $R_B$ generate $(GL_n\times GL_n)/\mathbb{C}^{\times}$, of complex dimension $2n^2-1$. Its compact real form is $(U(n)\times U(n))/U(1)$, of real dimension $2n^2-1$.
 
-**The four strata.** With Invertible meaning invertible and Radial meaning $n$ distinct eigenvalues, the four strata have complex dimensions
+**The four strata.** With Regular meaning invertible and Radial meaning $n$ distinct eigenvalues, the four strata have complex dimensions
 $$
 n^2,\qquad n^2-1,\qquad n^2-1,\qquad n^2-2 ,
 $$
@@ -125,7 +125,7 @@ Every article of the series asks the same five questions of its family, and the 
 
 **Seven is not the operator dimension.** At $n=2$ the one-sided span has dimension $7=2n^2-1$, and the operator algebra has dimension $16=n^4$. The biquaternion series used both numbers, for different objects. Neither is the dimension of the other.
 
-**The norm split needs no real form.** Whether a matrix is invertible is a complex-algebraic condition, $\det A\neq0$. The Invertible and Non-Invertible split therefore does not depend on a choice of real form. What does depend on a real form is the *value* of a norm, and at $n\ge3$ there is no multiplicative quadratic norm on $M_n$ at all.
+**The norm split needs no real form.** Whether a matrix is invertible is a complex-algebraic condition, $\det A\neq0$. The Regular and Non-Regular split therefore does not depend on a choice of real form. What does depend on a real form is the *value* of a norm, and at $n\ge3$ there is no multiplicative quadratic norm on $M_n$ at all.
 
 ## The Finite Check
 

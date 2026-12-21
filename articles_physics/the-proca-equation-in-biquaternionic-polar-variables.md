@@ -15,7 +15,7 @@ $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 $$
 
-carries eight real parameters, and it is a bijection onto the Invertible set. The Proca potential is not a general element: it is an element of the material sector $\mathbb{B}_{\Phi}$, the anti-Hermitian sector, which has four real dimensions. Substituting the eight-parameter word into a four-dimensional carrier cannot be a bijection, and it is not. What survives is a two-branch word with four parameters on each branch, and the content of this article is that word, its two branches, and the equation read through it.
+carries eight real parameters, and it is a bijection onto the Regular set. The Proca potential is not a general element: it is an element of the material sector $\mathbb{B}_{\Phi}$, the anti-Hermitian sector, which has four real dimensions. Substituting the eight-parameter word into a four-dimensional carrier cannot be a bijection, and it is not. What survives is a two-branch word with four parameters on each branch, and the content of this article is that word, its two branches, and the equation read through it.
 
 **Three things are established.**
 
@@ -324,7 +324,7 @@ $$
 \tilde u_{\mathrm r}\bigl(\theta_{\mathrm{rot}},\vec u_{\mathrm r}\bigr),
 $$
 
-eight real components and eight parameters, with the norm $\langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ exactly for every value of the other six angles. **The Invertible set is $\varrho>0$ and nothing else**, and the two branches collapse: the free chart's split is the sign of a real norm, and a complex norm has no sign. The zero-divisor cone, which the free chart reached along a lightlike material-sector element, is now only the origin of the chart.
+eight real components and eight parameters, with the norm $\langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ exactly for every value of the other six angles. **The Regular set is $\varrho>0$ and nothing else**, and the two branches collapse: the free chart's split is the sign of a real norm, and a complex norm has no sign. The zero-divisor cone, which the free chart reached along a lightlike material-sector element, is now only the origin of the chart.
 
 **The phase is the argument of the norm, and that is why the charge exists.** For a real field the norm is real and its argument is a sign, the free chart's $\varepsilon$; for a complex field the argument is $2\theta_{\mathrm{pha}}$, a continuous coordinate. The free field's discrete sign and the coupled field's continuous phase are the same slot of the same word, and the charge is what the slot becomes when it can move.
 

@@ -431,7 +431,7 @@ It has trace $4ir_t$, determinant zero, and eigenvalues $2ir_t$ and $0$, each tw
 - [The Four Conjugations](the-four-conjugations.html), for the coordinates and the conjugations ${}^{\natural}$ and ${}^{*}$.
 - [The Square of an Element in the Biquaternion Algebra](the-square-of-an-element-in-the-biquaternion-algebra.html), for the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$.
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the idempotents $\tfrac12(e_t+\vec w)$ with $\vec w^2=e_t$.
-- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the annihilators.
+- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the annihilators.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the two subspaces and the matrix forms in the three models.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the three matrix models and their relations.
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the coefficient basis and the regular matrices $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$.

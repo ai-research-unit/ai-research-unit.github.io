@@ -4,7 +4,7 @@
 
 The algebra acts on itself by left and right multiplication. This article reads that action as a module, identifies its submodules with the ideals, and states the structure of the algebra as a module over itself: simple as an algebra, of length two as a left module, with zero radical.
 
-The article assumes the Peirce frame of *Peirce Decompositions of the Biquaternion Algebra* and the count of the zero divisors of *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors*.
+The article assumes the Peirce frame of *Peirce Decompositions of the Biquaternion Algebra* and the count of the zero divisors of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*.
 
 The distinction on which the article turns is the one between the two-sided and the one-sided reading. A two-sided ideal is a sub-bimodule, and the algebra has only the two trivial ones. A left ideal is a left submodule, and the algebra has many; the minimal ones are the spinor spaces of the next article.
 

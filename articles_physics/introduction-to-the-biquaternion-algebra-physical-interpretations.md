@@ -84,7 +84,7 @@ Eight subsections, in the order the menu gives them.
 | The idempotents, the modules and the spectra | 4 | Idempotents, Ideals and Observables; The Modules: What the Algebra Acts On; The Spectrum and the Two Modes; Biorthogonal Quantum Mechanics and the Biquaternion Spectrum |
 | The products and the forms | 5 | The Four Products: Composition, Probability, Causality and the Indefinite Form; The Four Forms and the Four Norms; The H Norm: Amplitude and Frame; The N Norm: Mass, Angle and the Cone; The K Norm and the Indefinite Structure |
 | The two ledgers | 2 | Energy and Information: Four Conservation Laws from One Identity; The Mass Shell and the Scalar Part: What a Congruence Preserves |
-| The Spectral Strata and the N Norm | 11 | Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes; Relations between the N Norm and the Invertible and Radial Strata: The Two Indefinite Slices, Dimensions, Mass and Purity; Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders; The Invertible Radial Stratum: Apotent Elements; The Invertible Non-Radial Stratum: Scaled Unipotent Elements; The Non-Invertible Radial Stratum: Scaled Idempotent Elements; The Non-Invertible Non-Radial Stratum: Nilpotent Elements; Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder; Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone; The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions; Potency, the N Norm and the Invertible and Radial Strata: The Four Names and Their Physical Readings |
+| The Spectral Strata and the N Norm | 11 | Relations between the N Norm and the Regular and Radial Strata: The Partition and the Four Regimes; Relations between the N Norm and the Regular and Radial Strata: The Two Indefinite Slices, Dimensions, Mass and Purity; Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders; The Regular Radial Stratum: Apotent Elements; The Regular Non-Radial Stratum: Scaled Unipotent Elements; The Non-Regular Radial Stratum: Scaled Idempotent Elements; The Non-Regular Non-Radial Stratum: Nilpotent Elements; Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder; Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone; The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions; Potency, the N Norm and the Regular and Radial Strata: The Four Names and Their Physical Readings |
 | The sectors and the carriers | 6 | The Two Sectors: The Hermitian Split and the Four Bridges; The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis; Introduction to the Spin-Zero Centre Subspace; The Spin-Half Spaces; Introduction to the Spin-One Anti-Hermitian Subspace; Rotor, Spin, Pair and Carrier: A Survey of the Closure Block |
 | The operators | 2 | The Operators of the Algebra; Biquaternion Physical Interpretation of Operator Chirality |
 | The analysis, the transform and the singular sets | 5 | The Derivative, the Field and the Transform; The Harmonic Analysis: The Transform as a Change of Description; The Exponential and Its Three Pairings; The Quadratic Map and the Singular Sets; The Symplectic Form and the Biquaternion Norm Cone |
@@ -96,7 +96,7 @@ The nine articles read the anti-Hermitian slice: four entries give the element, 
 | subsection | articles | the entries |
 | --- | ---: | --- |
 | The Material Sector: Element, Forms, Carriers and Analysis | 4 | The Element and the Conjugations in the Material Sector; The Forms, the Norms and the Mass Shell in the Material Sector; The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector; The Analysis, the Transform and the Singular Sets in the Material Sector |
-| The Spectral Strata and the N Norm in the Material Sector | 5 | Introduction to the Invertible and Radial Strata in the Material Sector; The Invertible Radial Stratum in the Material Sector: Mass in Motion; The Invertible Non-Radial Stratum in the Material Sector: Mass at Rest; The Non-Invertible Radial Stratum in the Material Sector: Massless in Motion; The Non-Invertible Non-Radial Stratum in the Material Sector: The Vacuum |
+| The Spectral Strata and the N Norm in the Material Sector | 5 | Introduction to the Regular and Radial Strata in the Material Sector; The Regular Radial Stratum in the Material Sector: Mass in Motion; The Regular Non-Radial Stratum in the Material Sector: Mass at Rest; The Non-Regular Radial Stratum in the Material Sector: Massless in Motion; The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum |
 
 ### Biquaternion Universe Algebra in the Informational Sector — 9 articles
 
@@ -105,7 +105,7 @@ The nine articles read the Hermitian slice: four entries give the element, the f
 | subsection | articles | the entries |
 | --- | ---: | --- |
 | The Informational Sector: Element, Forms, Carriers and Analysis | 4 | The Element and the Conjugations in the Informational Sector; The Forms, the Norms and the State Slice in the Informational Sector; The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector; The Analysis, the Transform and the Singular Sets in the Informational Sector |
-| The Spectral Strata and the N Norm in the Informational Sector | 5 | Introduction to the Invertible and Radial Strata in the Informational Sector; The Invertible Radial Stratum in the Informational Sector: Mixed and Polarised States; The Invertible Non-Radial Stratum in the Informational Sector: The Maximally Mixed State; The Non-Invertible Radial Stratum in the Informational Sector: Pure States; The Non-Invertible Non-Radial Stratum in the Informational Sector: The Zero Element |
+| The Spectral Strata and the N Norm in the Informational Sector | 5 | Introduction to the Regular and Radial Strata in the Informational Sector; The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States; The Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State; The Non-Regular Radial Stratum in the Informational Sector: Pure States; The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element |
 
 **Cross-category pointers.** Entries that an older reading of this category carried live elsewhere: *Four-Vectors and the Interval* and the material-sector Lorentz reading are in *Biquaternion Universe Relativity*; *States, Observables and the Born Weight* and *The Fubini–Study Geometry and the Biquaternion Norm* are in *Biquaternion Universe Quantum Physics*. The general Lorentz transformation is now an entry of this category, in *The Lorentz Transformation*. The cross-category pointers are cited and are not entries of this category.
 
@@ -123,7 +123,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Four Conjugations](../articles_maths/the-four-conjugations.html)
 - [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html)
 - [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html)
-- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html)
+- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html)
 - [The Square Roots of a General Element in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html)
 
 #### Matrix Representations
@@ -177,19 +177,19 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### Algebra with the N Norm
 
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html)
-- [The Invertible stratum](../articles_maths/the-invertible-stratum.html)
-- [The Non-Invertible stratum](../articles_maths/the-non-invertible-stratum.html)
-- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html)
-- [The Polar Decomposition of a Non-Invertible Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-invertible-biquaternion.html)
+- [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html)
+- [The Regular stratum](../articles_maths/the-regular-stratum.html)
+- [The Non-Regular stratum](../articles_maths/the-non-regular-stratum.html)
+- [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html)
+- [The Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-regular-biquaternion.html)
 
 #### The Spectral Strata and the N Norm
 
-- [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html)
-- [The Invertible Radial Stratum: Apotent Elements](../articles_maths/the-invertible-radial-stratum-apotent-elements.html)
-- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-invertible-non-radial-stratum-scaled-unipotent-elements.html)
-- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-invertible-radial-stratum-scaled-idempotent-elements.html)
-- [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-invertible-non-radial-stratum-nilpotent-elements.html)
+- [Relations between the N Norm and the Regular and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-regular-and-radial-strata.html)
+- [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html)
+- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html)
+- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html)
+- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html)
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html)
 - [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html)
 
@@ -253,10 +253,10 @@ The headings are the menu's headings, not this category's. Where a menu section 
 ##### Operators on the four strata
 
 - [Introduction to the Operators on the four strata](../articles_maths/introduction-to-the-operators-on-the-four-strata.html)
-- [One-Sided Operators on the Invertible stratum](../articles_maths/one-sided-operators-on-the-invertible-stratum.html)
-- [Two-Sided Operators on the Invertible stratum](../articles_maths/two-sided-operators-on-the-invertible-stratum.html)
-- [One-Sided Operators on the Non-Invertible stratum](../articles_maths/one-sided-operators-on-the-non-invertible-stratum.html)
-- [Two-Sided Operators on the Non-Invertible stratum](../articles_maths/two-sided-operators-on-the-non-invertible-stratum.html)
+- [One-Sided Operators on the Regular stratum](../articles_maths/one-sided-operators-on-the-regular-stratum.html)
+- [Two-Sided Operators on the Regular stratum](../articles_maths/two-sided-operators-on-the-regular-stratum.html)
+- [One-Sided Operators on the Non-Regular stratum](../articles_maths/one-sided-operators-on-the-non-regular-stratum.html)
+- [Two-Sided Operators on the Non-Regular stratum](../articles_maths/two-sided-operators-on-the-non-regular-stratum.html)
 
 ### Topology
 
@@ -296,17 +296,17 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Biquaternion Algebra and the Krein–von Neumann Property](../articles_maths/the-biquaternion-algebra-and-the-krein-von-neumann-property.html)
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](../articles_maths/the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html)
 
-#### The Complete Polar Decomposition of an Invertible Biquaternion
+#### The Complete Polar Decomposition of a Regular Biquaternion
 
-- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html)
-- [Worked Examples of the Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html)
-- [The Quaternion Pairing of the Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html)
-- [The Hamilton Root Pairing of the Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html)
-- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-invertible-biquaternion.html)
-- [Relations between the Complete Polar Decomposition and Eigenbasis of an Invertible Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-invertible-biquaternion.html)
-- [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an Invertible Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-invertible-biquaternion.html)
-- [One-Sided Operators on the Invertible stratum](../articles_maths/one-sided-operators-on-the-invertible-stratum.html)
-- [Two-Sided Operators on the Invertible stratum](../articles_maths/two-sided-operators-on-the-invertible-stratum.html)
+- [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html)
+- [Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
+- [The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
+- [The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
+- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
+- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html)
+- [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html)
+- [One-Sided Operators on the Regular stratum](../articles_maths/one-sided-operators-on-the-regular-stratum.html)
+- [Two-Sided Operators on the Regular stratum](../articles_maths/two-sided-operators-on-the-regular-stratum.html)
 
 ### Geometry
 
@@ -324,24 +324,24 @@ The headings are the menu's headings, not this category's. Where a menu section 
 ##### The Spin-Zero Centre Subspace
 
 - [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html)
-- [The Spin-Zero Centre Subspace and Invertibility](../articles_maths/the-spin-zero-centre-subspace-and-invertibility.html)
+- [The Spin-Zero Centre Subspace and the Regular Split](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html)
 - [The Spin-Zero Centre Subspace and the Radial Split](../articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html)
-- [The Spin-Zero Centre Subspace and the Invertible and Radial Strata](../articles_maths/the-spin-zero-centre-subspace-and-the-invertible-and-radial-strata.html)
+- [The Spin-Zero Centre Subspace and the Regular and Radial Strata](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html)
 
 ##### The Spin-Half Spaces
 
 - [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html)
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html)
-- [The Spin-Half Biquaternion Space and Invertibility](../articles_maths/the-spin-half-biquaternion-space-and-invertibility.html)
+- [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html)
 - [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html)
-- [The Spin-Half Biquaternion Space and the Invertible and Radial Strata](../articles_maths/the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata.html)
+- [The Spin-Half Biquaternion Space and the Regular and Radial Strata](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html)
 
 ##### The Spin-One Anti-Hermitian Subspace
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html)
-- [The Spin-One Anti-Hermitian Subspace and Invertibility](../articles_maths/the-spin-one-anti-hermitian-subspace-and-invertibility.html)
+- [The Spin-One Anti-Hermitian Subspace and the Regular Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html)
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html)
-- [The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata.html)
+- [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html)
 
 #### Fractal Geometry
 
@@ -360,7 +360,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 The articles that the category carried before this derivation were retired as their readings were carried into the entries. No ARCHIVE subsection remains in the menu: the menu carries the eighty-eight articles of the five sections above, this introduction included.
 
-Two articles survive whole: *The Two Sectors: The Hermitian Split and the Four Bridges*, in *The sectors and the carriers*, and *Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders*, in *The Spectral Strata and the N Norm*. This introduction is rewritten in place, because its subject is unchanged and its content is the new structure.
+Two articles survive whole: *The Two Sectors: The Hermitian Split and the Four Bridges*, in *The sectors and the carriers*, and *Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders*, in *The Spectral Strata and the N Norm*. This introduction is rewritten in place, because its subject is unchanged and its content is the new structure.
 
 ## The Limits of the Category
 

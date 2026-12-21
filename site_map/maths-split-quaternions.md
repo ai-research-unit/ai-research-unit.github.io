@@ -42,7 +42,7 @@
 
 <a href="../articles_maths/radial-and-non-radial-splits-in-the-split-quaternion-algebra.html">Radial and Non-Radial Splits in the Split-Quaternion Algebra</a>
 
-<a href="../articles_maths/relations-between-the-split-quaternion-norm-and-the-invertible-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Invertible and Radial Strata</a>
+<a href="../articles_maths/relations-between-the-split-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Regular and Radial Strata</a>
 
 <a href="../articles_maths/the-four-strata-of-the-split-quaternion-algebra.html">The four strata of the Split-Quaternion Algebra</a>
 

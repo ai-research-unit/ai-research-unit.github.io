@@ -176,13 +176,13 @@
 
 <a href="../articles_maths/introduction-to-the-operators-on-the-four-strata-in-m2c.html">Introduction to the Operators on the four strata in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/one-sided-operators-on-the-invertible-stratum-in-m2c.html">One-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/one-sided-operators-on-the-regular-stratum-in-m2c.html">One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/two-sided-operators-on-the-invertible-stratum-in-m2c.html">Two-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/two-sided-operators-on-the-regular-stratum-in-m2c.html">Two-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/one-sided-operators-on-the-non-invertible-stratum-in-m2c.html">One-Sided Operators on the Non-Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/one-sided-operators-on-the-non-regular-stratum-in-m2c.html">One-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/two-sided-operators-on-the-non-invertible-stratum-in-m2c.html">Two-Sided Operators on the Non-Invertible stratum in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/two-sided-operators-on-the-non-regular-stratum-in-m2c.html">Two-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
 
 ##### Rotors, Spins, Carriers and Closures
 
@@ -198,11 +198,11 @@
 
 <a href="../articles_maths/the-spin-zero-centre-subspace-in-m2c.html">Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-zero-centre-subspace-and-invertibility-in-m2c.html">The Spin-Zero Centre Subspace and Invertibility in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-regular-split-in-m2c.html">The Spin-Zero Centre Subspace and the Regular Split in $M_2(\mathbb{C})$</a>
 
 <a href="../articles_maths/the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html">The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-invertible-and-radial-strata-in-m2c.html">The Spin-Zero Centre Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 
 ###### The Spin-Half Biquaternion Space
 
@@ -212,21 +212,21 @@
 
 <a href="../articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-half-biquaternion-space-and-invertibility-in-m2c.html">The Spin-Half Biquaternion Space and Invertibility in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html">The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$</a>
 
 <a href="../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split-in-m2c.html">The Spin-Half Biquaternion Space and the Radial Split in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata-in-m2c.html">The Spin-Half Biquaternion Space and the Invertible and Radial Strata in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 
 ###### The Spin-One Anti-Hermitian Subspace
 
 <a href="../articles_maths/the-spin-one-anti-hermitian-subspace-in-m2c.html">Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-invertibility-in-m2c.html">The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Regular Split in $M_2(\mathbb{C})$</a>
 
 <a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 
 ### Topology
 

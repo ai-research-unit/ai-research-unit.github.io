@@ -9,7 +9,7 @@ The operator conventions are those fixed in *The Signed Two-Sided Operator on th
 
 Throughout, $\mathcal{A}$ is the algebra of random variables as fixed in the preceding article, $\mathcal{A}^\times$ is its group of invertibles, the units being the bounded random variables bounded away from zero, and $\alpha$ is the grade involution. The grading is $\mathcal{A}=\mathcal{A}_{\bar0}\oplus\mathcal{A}_{\bar1}$, the inner conjugation by $u$ is $\operatorname{conj}_u(x)=uxu^{-1}$, and the signed left multiplication is $S^\alpha_c=L_c\alpha$.
 
-## The Reflection of an Invertible
+## The Reflection of a Regular
 
 ### Definition
 

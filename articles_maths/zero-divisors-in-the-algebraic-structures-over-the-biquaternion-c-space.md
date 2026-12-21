@@ -30,7 +30,7 @@ the **generic norm** of *The Table of the Four Algebraic Norms*, after *Norm and
 
 ### The Cone Is the Complement of the Group of Invertibles
 
-The elements of $\mathbb{B}$ fall into three classes. The invertible elements of the plain product, the invertibles, are exactly those of non-vanishing norm, $\mathbb{B}^{\times}=\{\tilde Q_2:\mathrm{Norm}(\tilde Q_2)\neq0\}$ (*Invertibility and Non-Invertibility in the Biquaternion Algebra*, §*The Zero Divisors*); the origin is never a zero divisor; and the remaining elements are the zero divisors of the four general products. Hence
+The elements of $\mathbb{B}$ fall into three classes. The invertible elements of the plain product, the invertibles, are exactly those of non-vanishing norm, $\mathbb{B}^{\times}=\{\tilde Q_2:\mathrm{Norm}(\tilde Q_2)\neq0\}$ (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*); the origin is never a zero divisor; and the remaining elements are the zero divisors of the four general products. Hence
 
 $$
 \mathbb{B}=\{0\}\cup\mathbb{B}^{\times}\cup\bigl(\mathcal{N}\setminus\{0\}\bigr) .
@@ -313,7 +313,7 @@ These five statements are not about the twelve products. They are about the one 
 
 ## The One-Sided Inverse Equations
 
-Only the plain product has a two-sided unit, so the classical equivalence *zero divisor if and only if not an invertible element* is available for it alone, and there it is exact: for a nonzero $\tilde Q_1$ the statements *$\tilde Q_1$ is a zero divisor of the plain product*, *$\mathrm{Norm}(\tilde Q_1)=0$* and *$\tilde Q_1$ is not invertible* are equivalent (*Invertibility and Non-Invertibility in the Biquaternion Algebra*, §*The Zero Divisors*). The substitute for the other three products is the one-sided inverse criterion.
+Only the plain product has a two-sided unit, so the classical equivalence *zero divisor if and only if not an invertible element* is available for it alone, and there it is exact: for a nonzero $\tilde Q_1$ the statements *$\tilde Q_1$ is a zero divisor of the plain product*, *$\mathrm{Norm}(\tilde Q_1)=0$* and *$\tilde Q_1$ is not invertible* are equivalent (*Regularity and Non-Regularity in the Biquaternion Algebra*, §*The Zero Divisors*). The substitute for the other three products is the one-sided inverse criterion.
 
 **Theorem (the inverse equations).** Let $\star$ be one of the four general products and let $\tilde Q_1\neq0$. Then $\tilde Q_1$ is a zero divisor of $\star$ exactly when neither of the two equations
 
@@ -370,7 +370,7 @@ Beyond the grid the same set is one of four null sets. The bilinear form $\langl
 ## Further Reading
 
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the form $\langle\cdot,\cdot\rangle_{\natural}$ and the four algebraic norms read at the two equal arguments.
-- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the plain-product criterion, the classification of the cone's elements and the parametrisation of the pure family.
+- [Regularity and Non-Regularity in the Biquaternion Algebra](regularity-and-non-regularity-in-the-biquaternion-algebra.html), for the plain-product criterion, the classification of the cone's elements and the parametrisation of the pure family.
 - [The Relations of the Four Products](the-plain-bilinear-product.html), for the property table, the four idempotent sets, the four square-root problems and the four unit entries.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the four general products and their symmetric and antisymmetric parts.
 - [The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$](the-forms-the-norms-and-the-singular-set-of-m4c.html), for the isomorphism and the singular matrices.

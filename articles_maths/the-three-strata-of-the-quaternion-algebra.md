@@ -2,9 +2,9 @@
 
 ## Introduction
 
-Two conditions cut the quaternion algebra into four strata: the vanishing of the quaternion norm and the vanishing of the squared length of the vector part. Because the norm is positive definite, one of the four strata is empty and the other three are nonempty. The three are the **strata**: the non-real quaternions, the real axis minus the origin, and the origin. This article defines the strata, proves that exactly three are nonempty, describes each stratum, computes its dimension and closure, and records the absence of defective elements and of nonzero Non-Invertible elements. A summary table collects the four strata.
+Two conditions cut the quaternion algebra into four strata: the vanishing of the quaternion norm and the vanishing of the squared length of the vector part. Because the norm is positive definite, one of the four strata is empty and the other three are nonempty. The three are the **strata**: the non-real quaternions, the real axis minus the origin, and the origin. This article defines the strata, proves that exactly three are nonempty, describes each stratum, computes its dimension and closure, and records the absence of defective elements and of nonzero Non-Regular elements. A summary table collects the four strata.
 
-The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm is [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the spectral criterion is [Radial and Non-Radial Splits in the Quaternion Algebra](radial-and-non-radial-splits-in-the-quaternion-algebra.html); the comparison of the two conditions is [Relations between the Quaternion Norm and the Invertible and Radial Strata](relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html); the biquaternion analogue is [The Spectrum](the-spectrum-of-a-biquaternion.html).
+The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm is [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the spectral criterion is [Radial and Non-Radial Splits in the Quaternion Algebra](radial-and-non-radial-splits-in-the-quaternion-algebra.html); the comparison of the two conditions is [Relations between the Quaternion Norm and the Regular and Radial Strata](relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html); the biquaternion analogue is [The Spectrum](the-spectrum-of-a-biquaternion.html).
 
 **Notation.** $\tilde q=q_t+\vec q=q_t e_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, $\vec q^2=-|\vec q|^2e_t$, $\tilde q^{\natural}=q_t-\vec q$, $\langle\tilde q\rangle_{\natural}=q_t^2+|\vec q|^2$, $|\tilde q|=\sqrt{\langle\tilde q\rangle_{\natural}}$, $s=|\vec q|$.
 
@@ -55,7 +55,7 @@ $$(1+\vec e_x)(1-\vec e_x)=2\in\mathbb R.$$
 
 **Norm description.** $|\tilde q|^2=q_t^2>0$, the inverse is $q_t^{-1}$, and the polar angle is $\theta=0$ for $q_t>0$ and $\theta=\pi$ for $q_t<0$, with $J$ arbitrary. The positive ray is the identity component of the group.
 
-**Remark (the only coexistence).** $\Sigma_{10}$ is the only stratum whose elements are Invertible and Non-Radial. Its elements are invertible and semisimple, so the degeneracy is neither non-invertibility nor defect: it is the collapse of the two eigenvalues onto the real axis. In the split-quaternion and biquaternion algebras the corresponding stratum contains defective elements; see [Radial and Non-Radial Splits in the Quaternion Algebra](radial-and-non-radial-splits-in-the-quaternion-algebra.html).
+**Remark (the only coexistence).** $\Sigma_{10}$ is the only stratum whose elements are Regular and Non-Radial. Its elements are invertible and semisimple, so the degeneracy is neither non-invertibility nor defect: it is the collapse of the two eigenvalues onto the real axis. In the split-quaternion and biquaternion algebras the corresponding stratum contains defective elements; see [Radial and Non-Radial Splits in the Quaternion Algebra](radial-and-non-radial-splits-in-the-quaternion-algebra.html).
 
 ## The Stratum of the Origin
 
@@ -69,7 +69,7 @@ $$(1+\vec e_x)(1-\vec e_x)=2\in\mathbb R.$$
 
 *Proof.* Every neighborhood of $0$ contains nonzero real quaternions and non-real quaternions.
 
-**Remark (doubly degenerate, but not a cone).** The origin is the only element that is both Non-Invertible and Non-Radial. In the split-quaternion and biquaternion algebras the doubly degenerate set is a cone with nonzero points; here the positive definiteness of both forms collapses it to a point.
+**Remark (doubly degenerate, but not a cone).** The origin is the only element that is both Non-Regular and Non-Radial. In the split-quaternion and biquaternion algebras the doubly degenerate set is a cone with nonzero points; here the positive definiteness of both forms collapses it to a point.
 
 ## Dimensions and Closures
 
@@ -92,20 +92,20 @@ Each closure is a union of strata, so the partition satisfies the frontier condi
 
 **Corollary (the boundary).** The boundary of $\Sigma_{11}$ is $\Sigma_{10}\cup\Sigma_{00}=\mathbb R$; the boundary of $\Sigma_{10}$ is $\Sigma_{00}$; the boundary of $\Sigma_{00}$ is $\Sigma_{00}$.
 
-## Absence of Defect and of Nonzero Non-Invertible Elements
+## Absence of Defect and of Nonzero Non-Regular elements
 
 **Theorem (no defect).** Every element of every stratum is semisimple, and there is no defective element in $\mathbb H$. The minimal polynomial is $\lambda-q_t$ on $\Sigma_{10}\cup\Sigma_{00}$ and $(\lambda-q_t)^2+|\vec q|^2$ on $\Sigma_{11}$; both are squarefree.
 
 *Proof.* On the real axis $\mathbb R[\tilde q]=\mathbb R$; off it $\mathbb R[\tilde q]\cong\mathbb C$. Both are fields, and the displayed minimal polynomials have distinct roots.
 
-**Theorem (no nonzero Non-Invertible element).** The Non-Invertible set is $\Sigma_{00}=\{0\}$. It contains no zero divisor, and every nonzero quaternion is invertible:
+**Theorem (no nonzero Non-Regular element).** The Non-Regular set is $\Sigma_{00}=\{0\}$. It contains no zero divisor, and every nonzero quaternion is invertible:
 $$\mathbb H^\times=\mathbb H\setminus\{0\}=\Sigma_{11}\cup\Sigma_{10}.$$
 
 *Proof.* Positive definiteness gives the first statement; multiplicativity of the norm gives the absence of zero divisors; every nonzero element has the inverse $\tilde q^{\natural}/|\tilde q|^2$.
 
 **Corollary (the strata are exhaustive).** The three nonempty strata are exactly the combinations that the positive definite norm permits; the fourth is forbidden. The table of the previous section is therefore complete.
 
-**Remark (the contrast with the biquaternion algebra).** In $\mathbb B$ all four strata are nonempty: the stratum $\Sigma_{01}$ that is empty in $\mathbb H$ is present there, and its nonzero points are zero divisors. In $\mathbb H$ that stratum is empty because the norm is definite. The comparison is in [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html).
+**Remark (the contrast with the biquaternion algebra).** In $\mathbb B$ all four strata are nonempty: the stratum $\Sigma_{01}$ that is empty in $\mathbb H$ is present there, and its nonzero points are zero divisors. In $\mathbb H$ that stratum is empty because the norm is definite. The comparison is in [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html).
 
 **Remark (the two names).** The potency names collapse as they do in $\mathbb{C}$. $\Sigma_{01}$ is empty, because a definite norm admits no non-trivial idempotent, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and $\Sigma_{10}$ is the real axis of scaled unipotents. Two members remain of the tetrad: apotent and scaled unipotent.
 
@@ -113,9 +113,9 @@ $$\mathbb H^\times=\mathbb H\setminus\{0\}=\Sigma_{11}\cup\Sigma_{10}.$$
 
 The two conditions $|\tilde q|^2\ne0$ and $|\vec q|^2\ne0$ partition $\mathbb H$ into four strata. Because the norm is positive definite and the spectral form has radical the real axis, the strata are
 $$\Sigma_{11}=\mathbb H\setminus\mathbb R,\qquad \Sigma_{10}=\mathbb R^\times,\qquad \Sigma_{01}=\varnothing,\qquad \Sigma_{00}=\{0\}.$$
-The first is open, dense, connected and four-dimensional; the second is a one-dimensional subgroup with two components, locally closed, with closure the real axis; the third is empty; the fourth is a closed point, the only non-invertible, the only doubly degenerate element and the only element of the Non-Invertible set.
+The first is open, dense, connected and four-dimensional; the second is a one-dimensional subgroup with two components, locally closed, with closure the real axis; the third is empty; the fourth is a closed point, the only non-invertible, the only doubly degenerate element and the only element of the Non-Regular set.
 
-Every element is semisimple, so there is no defective element and no defective set. No nonzero element is Non-Invertible, so every nonzero quaternion is invertible and $\mathbb H$ has no zero divisor. The fourth stratum is empty precisely because the norm is definite; in the biquaternion algebra it is nonempty and carries zero divisors.
+Every element is semisimple, so there is no defective element and no defective set. No nonzero element is Non-Regular, so every nonzero quaternion is invertible and $\mathbb H$ has no zero divisor. The fourth stratum is empty precisely because the norm is definite; in the biquaternion algebra it is nonempty and carries zero divisors.
 
 ## Summary of Notation
 
@@ -138,7 +138,7 @@ Every element is semisimple, so there is no defective element and no defective s
 - [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html), for the norm and the group of invertibles.
 - [Radial and Non-Radial Splits in the Quaternion Algebra](radial-and-non-radial-splits-in-the-quaternion-algebra.html), for the spectral criterion.
 - [Eigenvalue Decomposition and Eigenbasis of a Quaternion](eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html), for the eigenbasis of the non-real stratum.
-- [Relations between the Quaternion Norm and the Invertible and Radial Strata](relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html), for the two forms and the chain of invariants.
+- [Relations between the Quaternion Norm and the Regular and Radial Strata](relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html), for the two forms and the chain of invariants.
 - [Comparison of Norms and Invertibility](comparison-of-norms-and-invertibility.html), for the norms of the eight algebras.
-- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata of $\mathbb B$ and their comparison with $\mathbb H$.
+- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata of $\mathbb B$ and their comparison with $\mathbb H$.
 - [The Eight Algebras Compared](the-eight-algebras-compared.html), for the place of $\mathbb H$ among the eight.

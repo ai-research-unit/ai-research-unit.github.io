@@ -77,7 +77,7 @@ so a two-sided operator is an involution exactly when $a b^{*} = 1$, equivalentl
 
 **Proof.** Write the table as $\mathcal{T}_{p,q} \circ \mathcal{T}_{r,s} = L_{p s^{*}}R_{\, r^{*} q}$. At $(p,q) = (a,b)$ and $(r,s) = (b^{*},a^{*})$ this gives $p s^{*} = a (a^{*})^{*} = a^{2}$ and $r^{*} q = (b^{*})^{*} b = b^{2}$, so the composite is $L_{a^{2}}R_{b^{2}}$. The second statement is $\mathcal{T}_{1,1}(x) = 1\,x^{*}\,1 = x^{*}$.
 
-## The Invertible Two-Sided Operators
+## The Regular Two-Sided Operators
 
 **Theorem.** The two-sided operator $\mathcal{T}_{a,b}$ is invertible if and only if $a$ and $b$ are invertible in $A$, and then
 

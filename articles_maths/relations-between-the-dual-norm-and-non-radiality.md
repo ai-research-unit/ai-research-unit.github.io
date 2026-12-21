@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
+**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
 
 The dual-number algebra $\mathbb{C}_{\mathrm{dln},R}=R[\varepsilon]/(\varepsilon^2)$ carries two invariants that are easy to confuse because both are degenerate. The **norm** is $\langle Q\rangle=Q\bar Q=a^2$; it is multiplicative, of rank one, and it vanishes exactly on the maximal ideal $\mathrm{M}=\{a=0\}$. **Non-Radiality** is the repetition of the eigenvalue; for $Q=a+b\varepsilon$ the characteristic polynomial is $(X-a)^2$, so it holds for every element and carries no information at all. The informative companion of the norm is therefore not Non-Radiality but **defect**, the failure of an eigenbasis: the minimal polynomial is $X-a$ on the real axis and $(X-a)^2$ off it, so the defective set is
 
@@ -12,7 +12,7 @@ $$
 
 This article compares the norm and the defect. The comparison has a sharp answer. An invertible element can be defective: every $a+b\varepsilon$ with $a\neq0$ and $b\neq0$ is invertible and has minimal polynomial $(X-a)^2$. The only semisimple non-invertible is the origin. Consequently the two invariants are independent only in the direction of the group of invertibles: the combination "unit and defective" is open and dense, while the combination "non-invertible and semisimple" is a single point. The sector table has three non-empty sectors and one empty one when read on the non-zero elements, the empty sector being the origin. The chain of invariants runs from the element through the minimal polynomial and the characteristic polynomial to the norm, and each step forgets something: the minimal polynomial forgets the value of the infinitesimal part, the characteristic polynomial forgets the defect, and the norm forgets the sign of the eigenvalue.
 
-**Notation and scope.** The algebra is $\mathbb{C}_{\mathrm{dln},R}$ over a real closed field $R$, with the geometric case $R=\mathbb{R}$; a general element is $Q=a+b\varepsilon$ with $a=\operatorname{Re}Q$ and $b=\operatorname{Inf}Q$, equal to $q+\varepsilon q'$ in the prime notation of *Dual-Numbers Algebra*. The norm is $\langle Q\rangle=Q\bar Q=a^2$, the conjugation is $\bar Q=a-b\varepsilon$, and $\mathrm{M}=(\varepsilon)=\{a=0\}$. The spectral theory is *Radial and Non-Radial Splits in the Dual-Number Algebra*, the defect is *The defective set of the Dual-Number Algebra*, and the norm is *Dual-Numbers Norm and Invertibility*. The four strata of the biquaternion algebra, used only for comparison at the end, are *Relations between the N Norm and the Invertible and Radial Strata*.
+**Notation and scope.** The algebra is $\mathbb{C}_{\mathrm{dln},R}$ over a real closed field $R$, with the geometric case $R=\mathbb{R}$; a general element is $Q=a+b\varepsilon$ with $a=\operatorname{Re}Q$ and $b=\operatorname{Inf}Q$, equal to $q+\varepsilon q'$ in the prime notation of *Dual-Numbers Algebra*. The norm is $\langle Q\rangle=Q\bar Q=a^2$, the conjugation is $\bar Q=a-b\varepsilon$, and $\mathrm{M}=(\varepsilon)=\{a=0\}$. The spectral theory is *Radial and Non-Radial Splits in the Dual-Number Algebra*, the defect is *The defective set of the Dual-Number Algebra*, and the norm is *Dual-Numbers Norm and Invertibility*. The four strata of the biquaternion algebra, used only for comparison at the end, are *Relations between the N Norm and the Regular and Radial Strata*.
 
 **A word on the two tables.** The **norm/spectrum** table of article 1 has two empty sectors, $\Sigma_{11}$ and $\Sigma_{01}$, because Radiality is impossible in $\mathbb{C}_{\mathrm{dln},R}$. The table of this article that has three non-empty sectors and one empty one is the **norm/defect** table, not the norm/spectrum table. The two tables are distinguished in §*The Sector Tables*.
 
@@ -126,13 +126,13 @@ The four elements have the data
 
 *Proof.* The norms are $1,1,0,0$; the minimal polynomials are those of the table; the unit criterion is $a\neq0$; the defect criterion is $b\neq0$.
 
-**Theorem (the only direction of independence).** On the non-zero elements, the norm and the defect are independent only on the Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) side. Precisely: the combination "Non-Invertible ($N=0$) and semisimple" is empty away from the origin, while the combination "Invertible and defective" is the open dense set
+**Theorem (the only direction of independence).** On the non-zero elements, the norm and the defect are independent only on the Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$) side. Precisely: the combination "Non-Regular ($N=0$) and semisimple" is empty away from the origin, while the combination "Regular and defective" is the open dense set
 
 $$
 D_1=\{a+b\varepsilon : a\neq0,\ b\neq0\}.
 $$
 
-The other two combinations, "Invertible and semisimple" and "Non-Invertible and defective", are the punctured real axis $R^\times$ and the punctured maximal ideal $\mathrm{M}\setminus\{0\}$.
+The other two combinations, "Regular and semisimple" and "Non-Regular and defective", are the punctured real axis $R^\times$ and the punctured maximal ideal $\mathrm{M}\setminus\{0\}$.
 
 *Proof.* The four combinations are the intersections of $\{a\neq0\}$ or $\{a=0\}$ with $\{b=0\}$ or $\{b\neq0\}$; they are $R^\times$, $D_1$, $\{0\}$ and $\mathrm{M}\setminus\{0\}$. The second is open and dense because it is the complement of the two axes; the third is the origin.
 
@@ -163,8 +163,8 @@ $$
 
 | norm/spectrum | Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) | Non-Radial ($B^2=0$) |
 |---|---|---|
-| **Invertible** | $\Sigma_{11}=\varnothing$ | $\Sigma_{10}=\{a\neq0\}$ |
-| **Non-Invertible** | $\Sigma_{01}=\varnothing$ | $\Sigma_{00}=\mathrm{M}$ |
+| **Regular** | $\Sigma_{11}=\varnothing$ | $\Sigma_{10}=\{a\neq0\}$ |
+| **Non-Regular** | $\Sigma_{01}=\varnothing$ | $\Sigma_{00}=\mathrm{M}$ |
 
 **Definition (the norm/defect sectors).** For $i,j\in\{0,1\}$, let $T_{ij}$ be the set of elements with the norm condition indexed by $i$ and with $Q$ semisimple if $j=1$ and defective if $j=0$.
 
@@ -181,8 +181,8 @@ $$
 
 | norm/defect | semisimple | defective |
 |---|---|---|
-| **Invertible** | $T_{11}=R^\times$ | $T_{10}=D_1$ |
-| **Non-Invertible** | $T_{01}=\{0\}$ | $T_{00}=\mathrm{M}\setminus\{0\}$ |
+| **Regular** | $T_{11}=R^\times$ | $T_{10}=D_1$ |
+| **Non-Regular** | $T_{01}=\{0\}$ | $T_{00}=\mathrm{M}\setminus\{0\}$ |
 
 **Corollary (the count).** The norm/defect table has four non-empty sectors if the origin is counted, and three non-empty sectors and one empty one when it is read on the non-zero elements. The empty sector is $T_{01}=\{0\}$, the single semisimple non-invertible. The three non-empty sectors are the punctured real axis, the open dense set of defective units, and the punctured maximal ideal. The norm/spectrum table, by contrast, has two non-empty sectors and two empty ones.
 
@@ -250,7 +250,7 @@ The count of patterns is the count of degeneration types, not of values: the cha
 
 The norm is $\langle Q\rangle=a^2$, a degenerate quadratic form of rank one, multiplicative, with radical $\mathrm{M}$, non-zero exactly on the units and blind to the infinitesimal part. The defect is the failure of an eigenbasis, decided by the minimal polynomial; the defective set is $D=\{b\neq0\}=\mathbb{C}_{\mathrm{dln}}\setminus R\cdot1$, blind to the real part and carried by the nilpotent part $b\varepsilon\in\mathrm{M}$. The punctured maximal ideal is the nilpotent stratum, not the whole defective set.
 
-The interaction is exhausted by four statements: a non-zero Non-Invertible element is defective; a non-zero semisimple element is invertible; an invertible element can be defective ($1+\varepsilon$ is the simplest witness); and the only semisimple non-invertible is the origin. Hence $\mathbb{C}_{\mathrm{dln}}=R^\times\sqcup D_1\sqcup(\mathrm{M}\setminus\{0\})\sqcup\{0\}$. The norm/spectrum table has two empty sectors, $\Sigma_{11}$ and $\Sigma_{01}$, and two non-empty sectors, $\Sigma_{10}$ and $\Sigma_{00}$. The norm/defect table has $T_{11}=R^\times$, $T_{10}=D_1$, $T_{01}=\{0\}$, $T_{00}=\mathrm{M}\setminus\{0\}$; on the non-zero elements it has three non-empty sectors and one empty one, the empty sector being the origin.
+The interaction is exhausted by four statements: a non-zero Non-Regular element is defective; a non-zero semisimple element is invertible; an invertible element can be defective ($1+\varepsilon$ is the simplest witness); and the only semisimple non-invertible is the origin. Hence $\mathbb{C}_{\mathrm{dln}}=R^\times\sqcup D_1\sqcup(\mathrm{M}\setminus\{0\})\sqcup\{0\}$. The norm/spectrum table has two empty sectors, $\Sigma_{11}$ and $\Sigma_{01}$, and two non-empty sectors, $\Sigma_{10}$ and $\Sigma_{00}$. The norm/defect table has $T_{11}=R^\times$, $T_{10}=D_1$, $T_{01}=\{0\}$, $T_{00}=\mathrm{M}\setminus\{0\}$; on the non-zero elements it has three non-empty sectors and one empty one, the empty sector being the origin.
 
 The chain is $(a,b)\mapsto m_Q\mapsto p_Q\mapsto\langle Q\rangle$. The minimal polynomial fixes the eigenvalue and the defect bit but not $b$; the characteristic polynomial is $(X-a)^2$ in both defect cases, so it loses the defect, and it has one independent coefficient because the norm is the square of half the trace; the norm loses the sign of the eigenvalue. The minimal polynomial is the first invariant that sees the defect, and the norm is the last that still sees the eigenvalue, up to sign.
 
@@ -283,7 +283,7 @@ The chain is $(a,b)\mapsto m_Q\mapsto p_Q\mapsto\langle Q\rangle$. The minimal p
 - [Dual-Numbers Zero Divisors](dual-numbers-zero-divisors.html), for the nilpotent stratum and the zero-divisor set.
 - [The defective set of the Dual-Number Algebra](the-defective-set-of-the-dual-number-algebra.html), for the defect, its two strata and the module picture.
 - [Radial and Non-Radial Splits in the Dual-Number Algebra](radial-and-non-radial-splits-in-the-dual-number-algebra.html), for the characteristic polynomial, the universal degeneracy and the norm/spectrum sectors.
-- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the chain of invariants in the biquaternion algebra.
+- [Relations between the N Norm and the Regular and Radial Strata](relations-between-the-n-norm-and-the-regular-and-radial-strata.html), for the four strata and the chain of invariants in the biquaternion algebra.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the defect on the biquaternion non-radial cone.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for semisimplicity and the additive decomposition.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the Jordan type and the module picture.

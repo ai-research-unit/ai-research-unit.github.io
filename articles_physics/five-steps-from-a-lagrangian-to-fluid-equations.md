@@ -86,7 +86,7 @@ Where the bijection fails, and the failure is part of the definition. Three loci
 
 | field | the singular set | what fails there | where it is stated |
 | --- | --- | --- | --- |
-| spinor, scalar | the zero-divisor cone $N(\tilde\Xi)=0$ | no polar decomposition exists; the field has no density | [The Domain of the Polar Decomposition](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) |
+| spinor, scalar | the zero-divisor cone $N(\tilde\Xi)=0$ | no polar decomposition exists; the field has no density | [The Domain of the Polar Decomposition](the-domain-of-the-polar-decomposition-regular-elements-and-the-zero-divisor-cone.html) |
 | scalar, Schrödinger | the nodal set $\varrho=0$ | the phase is undefined, the velocity diverges | The Nodal Set and Quantized Circulation |
 | matrix, $\mathrm{SU}(4)$ | the crossings $\rho_{k}=\rho_{l}$ | the pair's guidance entry is $0/0$ | [The SU(4) Fluid Equations](su4-fluid-equations-from-the-primordial-action.html) |
 
@@ -334,7 +334,7 @@ The three equivalences are separate. Same solutions, different warrant, smaller 
 - [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), the object the skeleton is applied to, read before any state is put on it.
 - [The Euler and Continuity Equations in Biquaternionic Form](the-euler-and-continuity-equations-in-biquaternionic-form.html), the classical layer's five data and three equations, against which the six slots are counted.
 - [The Invariant Density: Which Pairing the Action Can Integrate](the-invariant-density-which-pairing-the-action-can-integrate.html), S1's pairing and the reason it is scalar.
-- [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html), S2's singular locus at the spinor and scalar rungs.
+- [The Domain of the Polar Decomposition: Regular Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-regular-elements-and-the-zero-divisor-cone.html), S2's singular locus at the spinor and scalar rungs.
 - [Differentiating a First-Order Transport Law: Force, Transport and Product-Rule Terms](differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms.html), S4's three kinds of term, and the prohibition that the product-rule term is never a force.
 - [Base-Valued versus Internal Flow Velocity: A Test Separating Force Laws from Momentum Balances](base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances.html), S5 as its own subject.
 - [The SU(4) Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html), the matrix rung where S4 produces a balance.

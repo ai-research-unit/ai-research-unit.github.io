@@ -71,7 +71,7 @@ The interpretation labels continue the category's sequence. The third and last e
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the sector, its basis, its blocks and its position among the six subspaces | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html), [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
-| the norm, the invertibles, the zero-divisor cone and the inverse formula | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the norm, the invertibles, the zero-divisor cone and the inverse formula | [Regularity and Non-Regularity in the Biquaternion Algebra](../articles_maths/regularity-and-non-regularity-in-the-biquaternion-algebra.html) |
 | the four forms, their Gram matrices and their inertia on the sector | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the positive cone as an ordered set with its order unit | [Self-Adjoint Elements and the Positive Cone](../articles_maths/self-adjoint-elements-and-the-positive-cone.html) |
 | the states as positive functionals and their normalisation | [States and Positive Functionals on an Involutive Algebra](../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html) |
@@ -963,7 +963,7 @@ The two entries of this section are one statement about one cone. A particle of 
 
 The geometry. [The Fubini–Study Geometry and the Biquaternion Norm](the-fubini-study-geometry-and-the-biquaternion-norm.html) treats the metric, the Kähler form and the distances; the ball, the purity, the entropy and the fidelity are stated here.
 
-The flow. [Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html) proves the two normalisation theorems and the centrality of the unit.
+The flow. [Relations between the N Norm and the Regular and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-regular-and-radial-strata-the-group-of-invertibles.html) proves the two normalisation theorems and the centrality of the unit.
 The cone of squares. [The Biquaternion Algebra as a JB-Algebra](../articles_maths/the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra) supplies the object behind the two conditions of this article: the positivity of a state is membership in the cone of squares of the symmetrised plain product, the unit-scalar condition is a hyperplane section of it, the pure states are its rank-one idempotents, and the Born weight is a positive functional normalised at the order unit.
 
 The previous entry of the section. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the material sector read as spacetime, and its §*The Lorentz Action* is the action that the last section of this entry reads on the ball.

@@ -110,7 +110,7 @@ is a homomorphism of $k$-algebras onto the two-sided space.
 
 The two-sided space is therefore the image of the **enveloping algebra** $A \otimes_k A_{\mathrm{opp}}$ in $\operatorname{End}_k(A)$, and its dimension is that of $A \otimes_k A_{\mathrm{opp}}$ modulo the kernel. The kernel consists of the tensors $\sum_i a_i \otimes b_i$ whose two-sided action vanishes, that is with $\sum_i a_i x b_i = 0$ for every $x$.
 
-### The Invertible Two-Sided Operators
+### The Regular Two-Sided Operators
 
 **Theorem.** Let $A$ be finite-dimensional over $k$. The two-sided operator $L_{a}R_{b}$ is invertible in $\operatorname{End}_k(A)$ if and only if $a$ and $b$ are invertible in $A$, and then
 

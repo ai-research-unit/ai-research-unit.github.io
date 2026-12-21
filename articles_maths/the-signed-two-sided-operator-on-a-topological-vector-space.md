@@ -89,7 +89,7 @@ On a topological algebra $E$ with a jointly continuous multiplication each pair 
 | $\varepsilon_{x}$ | Sign of a homogeneous element |
 | $\mathrm{Ad}_{a} = \digamma_{\mathrm{tsd},a,a^{-1}}$ | Inner automorphism |
 | $\mathrm{Sd}^{\alpha}_{a,a^{-1}} = \mathrm{Ad}_{a}\alpha$ | Signed inner conjugation |
-| $E^{\times}$, $Z(E)$ | Invertible elements and centre |
+| $E^{\times}$, $Z(E)$ | Regular elements and centre |
 
 ## Further Reading
 
