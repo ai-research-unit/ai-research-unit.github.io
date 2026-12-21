@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Quadratics of the Squaring Map of the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The squaring map carries two quadratic polynomials. One belongs to the element and reads its spectrum; the other belongs to the equation and reads the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra"><strong>The Two Quadratics of the Squaring Map of the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The squaring map $S(\tilde Q)=\tilde Q^2$ carries two quadratic polynomials. One belongs to the element and reads its spectrum; the other belongs to the equation $\tilde{Ζ}^2=\tilde Q$ and reads the square roots. They are not the same polynomial, and the relation between them is the subject of this article: the constant term of each is the discriminant of the other.</p>
+<p><strong>The two quadratics.</strong> For $\tilde Q=Q_te_t+\vec Q$ the <strong>characteristic quadratic</strong> is</p>
+<p>$$
+p_{\tilde Q}(X)=X^2-2Q_tX+N,\qquad N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural};
+$$</p>
+<p>its discriminant is $-4B^2$. For a root $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ put $x=\mathsf Z_t^2$. For a non-scalar radicand the square-root equation reduces to the <strong>root quadratic</strong></p>
+<p>$$
+r_{\tilde Q}(x)=4x^2-4Q_tx-B^2;
+$$</p>
+<p>its constant term is $-B^2$ and its discriminant is $16N$.</p>
+<p><strong>The duality.</strong> In $p_{\tilde Q}$ the invariant $N$ is the constant term and $B^2$ is the discriminant; in $r_{\tilde Q}$ the invariant $B^2$ is the constant term and $N$ is the discriminant. The two quadratics therefore place the two invariants in opposite roles, and the two vanishings exchange meaning: $N=0$ is a repeated eigenvalue of the element and a repeated $x$-solution of the root equation; $B^2=0$ is a coincident eigenvalue pair of the element and the root solution $x=0$. The fibres of $S$ are classified by the same two bits, read in the dual order.</p>
+<p>The result is collected in the table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Characteristic quadratic $p_{\tilde Q}(X)$</th>
+<th>Root quadratic $r_{\tilde Q}(x)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variable</td>
+<td>$X$, the eigenvalue</td>
+<td>$x=\mathsf Z_t^2$</td>
+</tr>
+<tr>
+<td>Leading coefficient</td>
+<td>$1$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>Linear coefficient</td>
+<td>$-2Q_t$</td>
+<td>$-4Q_t$</td>
+</tr>
+<tr>
+<td>Constant term</td>
+<td>$N=Q_t^2+B^2$</td>
+<td>$-B^2$</td>
+</tr>
+<tr>
+<td>Discriminant</td>
+<td>$-4B^2$</td>
+<td>$16N$</td>
+</tr>
+<tr>
+<td>Vanishing of $N$</td>
+<td>—</td>
+<td>repeated $x$</td>
+</tr>
+<tr>
+<td>Vanishing of $B^2$</td>
+<td>coincident eigenvalues</td>
+<td>$x=0$ is a solution</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article is algebraic and form-free. The product, the coefficients and the scalar–vector split are those of <em>The Complex Four-Dimensional Space</em> and <em>The Plain Bilinear Product</em>. The characteristic polynomial of the $2\times2$ matrix model is $p_{\tilde Q}$; the characteristic polynomial of left multiplication on the four-dimensional complex algebra is $p_{\tilde Q}^2$, so the two readings carry the same roots with the same multiplicities doubled. The spectral theory is <em>The Spectrum of a Biquaternion</em>; the fibres are <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>.</p>
+<h2 id="the-characteristic-quadratic">The Characteristic Quadratic</h2>
+<p><strong>The characteristic quadratic of an element is $p_{\tilde Q}(X)=X^2-2Q_tX+N$, with discriminant $-4B^2$ and roots $\lambda_\pm=Q_t\pm iB$.</strong></p>
+<p>For $\tilde Q=Q_te_t+\vec Q$ the characteristic polynomial of the $2\times2$ complex matrix $\mathsf M_2(\tilde Q)$ is</p>
+<p>$$
+p_{\tilde Q}(X)=X^2-(\operatorname{tr}\mathsf M_2(\tilde Q))X+\det\mathsf M_2(\tilde Q)=X^2-2Q_tX+N,
+$$</p>
+<p>because the trace is $2Q_t$ and the determinant is the quaternionic norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$. Its discriminant is</p>
+<p>$$
+(2Q_t)^2-4N=4Q_t^2-4(Q_t^2+B^2)=-4B^2 .
+$$</p>
+<p><strong>Proposition (the roots of the characteristic quadratic).</strong> The roots of $p_{\tilde Q}$ are</p>
+<p>$$
+\lambda_\pm=Q_t\pm iB,\qquad B^2=(\vec Q,\vec Q),
+$$</p>
+<p>with $B$ a square root of $B^2$; they coincide exactly when $B^2=0$, and their product is $N$, so a zero eigenvalue occurs exactly when $N=0$.</p>
+<p><strong>Proof.</strong> The quadratic formula gives</p>
+<p>$$
+\lambda_\pm=\frac{2Q_t\pm\sqrt{-4B^2}}{2}=Q_t\pm iB .
+$$</p>
+<p>The product is $\lambda_+\lambda_-=Q_t^2-(iB)^2=Q_t^2+B^2=N$ and the difference is $2iB$, whose square is $-4B^2$, which vanishes exactly when $B^2=0$.</p>
+<p>Thus the two invariants read the two degenerations of the spectrum: $B^2=0$ makes the eigenvalues coincide, and $N=0$ puts an eigenvalue at zero. The Cayley--Hamilton identity $\tilde Q^2-2Q_t\tilde Q+Ne_t=0$ is the same statement at the level of the algebra; the two statements are compared in <em>The Spectrum of a Biquaternion</em>.</p>
+<h2 id="the-root-quadratic">The Root Quadratic</h2>
+<p><strong>For a non-scalar radicand $\tilde Q=Q_te_t+\vec Q$ the square-root equation reduces, with $x=\mathsf Z_t^2$, to $4x^2-4Q_tx-B^2=0$, whose constant term is $-B^2$ and whose discriminant is $16N$.</strong></p>
+<p>Write the root in scalar and vector parts,</p>
+<p>$$
+\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z},\qquad \vec{\mathsf Z}=\mathsf Z_x\vec e_x+\mathsf Z_y\vec e_y+\mathsf Z_z\vec e_z,
+$$</p>
+<p>with all coefficients in $\mathbb{C}$. The product formula gives</p>
+<p>$$
+\tilde{Ζ}^2=\bigl(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})\bigr)e_t+2\mathsf Z_t\vec{\mathsf Z}.
+$$</p>
+<p>Equating $\tilde{Ζ}^2$ to $\tilde Q=Q_te_t+\vec Q$ splits the equation into two:</p>
+<p>$$
+2\mathsf Z_t\vec{\mathsf Z}=\vec Q\qquad\text{(the vector part)},
+$$</p>
+<p>$$
+\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=Q_t\qquad\text{(the scalar part)} .
+$$</p>
+<p>When $\vec Q\neq0$ the vector equation forces $\mathsf Z_t\neq0$ and $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. Substituting into the scalar equation and using $(\vec Q/(2\mathsf Z_t),\vec Q/(2\mathsf Z_t))=B^2/(4\mathsf Z_t^2)$ gives</p>
+<p>$$
+\mathsf Z_t^2-\frac{B^2}{4\mathsf Z_t^2}=Q_t .
+$$</p>
+<p>Multiplying by $4x$ with $x=\mathsf Z_t^2\neq0$ gives the root quadratic</p>
+<p>$$
+\boxed{\;4x^2-4Q_tx-B^2=0\;}.
+$$</p>
+<p>Its constant term is $-B^2$, its linear coefficient is $-4Q_t$, and its discriminant is</p>
+<p>$$
+(-4Q_t)^2-4\cdot4\cdot(-B^2)=16Q_t^2+16B^2=16N .
+$$</p>
+<p>The two solutions are</p>
+<p>$$
+x_\pm=\frac{4Q_t\pm4\sqrt N}{8}=\frac{Q_t\pm\sqrt N}{2},
+$$</p>
+<p>the square root of $N$ being any one of its two square roots; the choice only exchanges $x_+$ and $x_-$. The solution $x=0$ occurs exactly when the constant term vanishes, that is $B^2=0$; the two solutions coincide exactly when the discriminant vanishes, that is $N=0$.</p>
+<p><strong>Remark (why $x$ and not $\mathsf Z_t$).</strong> The scalar equation is even in $\mathsf Z_t$ once the vector part is eliminated, so it is naturally an equation in the square $x=\mathsf Z_t^2$. Each non-zero solution $x$ gives the two scalar parts $\mathsf Z_t=\pm\sqrt x$ and hence the two opposite roots $\pm\tilde{Ζ}$; the solution $x=0$ gives no root, because a root of a non-scalar radicand has $\mathsf Z_t\neq0$. This is the mechanism by which the root quadratic counts pairs of roots, and why its lost solution at $x=0$ removes a pair.</p>
+<h2 id="the-duality">The Duality</h2>
+<p><strong>Theorem (the constant–discriminant exchange).</strong> For every $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$ the characteristic quadratic and the root quadratic are</p>
+<p>$$
+p_{\tilde Q}(X)=X^2-2Q_tX+N,\qquad r_{\tilde Q}(x)=4x^2-4Q_tx-B^2,
+$$</p>
+<p>and the two invariants occupy opposite positions:</p>
+<p>$$
+\operatorname{const}p_{\tilde Q}=N,\qquad \operatorname{disc}p_{\tilde Q}=-4B^2,
+$$</p>
+<p>$$
+\operatorname{const}r_{\tilde Q}=-B^2,\qquad \operatorname{disc}r_{\tilde Q}=16N.
+$$</p>
+<p><strong>Proof.</strong> The identities are the computations of §<em>The Characteristic Quadratic</em> and §<em>The Root Quadratic</em>.</p>
+<p><strong>Corollary (the two vanishing conditions).</strong> For a non-scalar radicand:</p>
+<ul>
+<li>$N=0$ holds exactly when the element has a zero eigenvalue ($p_{\tilde Q}$ has a zero root) and exactly when the root quadratic has a repeated solution ($r_{\tilde Q}$ has zero discriminant).</li>
+<li>$B^2=0$ holds exactly when the element has coincident eigenvalues ($p_{\tilde Q}$ has zero discriminant) and exactly when the root quadratic has $x=0$ as a solution.</li>
+</ul>
+<p>The duality is collected in the table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>In $p_{\tilde Q}$</th>
+<th>In $r_{\tilde Q}$</th>
+<th>Fibre consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N=0$</td>
+<td>a root is $0$</td>
+<td>the two $x$-solutions coincide</td>
+<td>two roots (or none if $B^2=0$)</td>
+</tr>
+<tr>
+<td>$B^2=0$</td>
+<td>the roots coincide</td>
+<td>$x=0$ is a solution</td>
+<td>one pair of roots is lost</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is the bridge between the two classifications: the spectral classification of <em>The Spectrum of a Biquaternion</em> and the fibre classification of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em> read the same pair $(N,B^2)$ with the two bits exchanged. The same bridge is the content of <em>Potency and Fibre Type in the Biquaternion Algebra</em>, where the four strata of regularity and radiality are matched to the four non-scalar fibre types.</p>
+<h2 id="summary">Summary</h2>
+<p>For $\tilde Q=Q_te_t+\vec Q$ with $N=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$:</p>
+<ul>
+<li>The characteristic quadratic is $p_{\tilde Q}(X)=X^2-2Q_tX+N$, with discriminant $-4B^2$ and roots $\lambda_\pm=Q_t\pm iB$.</li>
+<li>For $\vec Q\neq0$ the root quadratic in $x=\mathsf Z_t^2$ is $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2$, with constant term $-B^2$, discriminant $16N$ and solutions $x_\pm=(Q_t\pm\sqrt N)/2$.</li>
+<li>The constant term and discriminant are exchanged: $N$ is the constant term of $p_{\tilde Q}$ and the discriminant of $r_{\tilde Q}$; $B^2$ is the discriminant of $p_{\tilde Q}$ and the constant term of $r_{\tilde Q}$.</li>
+<li>$N=0$ is a zero eigenvalue and a repeated $x$-solution; $B^2=0$ is a pair of coincident eigenvalues and the root solution $x=0$.</li>
+<li>The scalar line $\vec Q=0$ is excluded, because the elimination $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$ divides by $\vec Q$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>Biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>Generic element and radicand</td>
+</tr>
+<tr>
+<td>$N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$</td>
+<td>Quaternionic norm; constant term of $p_{\tilde Q}$, discriminant $/16$ of $r_{\tilde Q}$</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>Vector square; discriminant $-4$ of $p_{\tilde Q}$, constant term $-1$ of $r_{\tilde Q}$</td>
+</tr>
+<tr>
+<td>$p_{\tilde Q}(X)=X^2-2Q_tX+N$</td>
+<td>Characteristic quadratic</td>
+</tr>
+<tr>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A square root of $\tilde Q$</td>
+</tr>
+<tr>
+<td>$x=\mathsf Z_t^2$</td>
+<td>Square of the scalar part of a root</td>
+</tr>
+<tr>
+<td>$r_{\tilde Q}(x)=4x^2-4Q_tx-B^2$</td>
+<td>Root quadratic, valid for $\vec Q\neq0$</td>
+</tr>
+<tr>
+<td>$x_\pm=\tfrac12(Q_t\pm\sqrt N)$</td>
+<td>Its two solutions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>, for the map and its image.</li>
+<li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the fibres read from the root quadratic.</li>
+<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>, for the characteristic quadratic and its roots.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the two invariants as the two strata conditions.</li>
+<li><a href="potency-and-fibre-type-in-the-biquaternion-algebra.html">Potency and Fibre Type in the Biquaternion Algebra</a>, for the synthesis of the two classifications.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

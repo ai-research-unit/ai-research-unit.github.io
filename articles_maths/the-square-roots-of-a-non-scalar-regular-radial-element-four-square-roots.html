@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the fibre of the squaring map over a regular radial element: a biquaternion with">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots"><strong>The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article computes the fibre of the squaring map over a <strong>regular radial</strong> element: a biquaternion $\tilde Q$ with</p>
+<p>$$
+N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2\neq0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2\neq0,
+$$</p>
+<p>and with non-vanishing vector part $\vec Q\neq0$, so that $\tilde Q$ lies in the generic part of $\Sigma_{11}$. Since $Q_t^2+B^2\neq0$ and $B^2\neq0$, the element is invertible, and it is not a scalar; the fibre is finite and has the generic cardinality.</p>
+<p><strong>The result.</strong> The fibre has <strong>four</strong> elements, in two opposite pairs:</p>
+<p>$$
+\tilde{Ζ}=\pm\Bigl(\sqrt{x_+}\,e_t+\frac{\vec Q}{2\sqrt{x_+}}\Bigr),\qquad
+\tilde{Ζ}=\pm\Bigl(\sqrt{x_-}\,e_t+\frac{\vec Q}{2\sqrt{x_-}}\Bigr),\qquad
+x_\pm=\frac{Q_t\pm\sqrt N}{2},
+$$</p>
+<p>with $x_+\neq x_-$ and $x_+,x_-\neq0$. The four roots lie in $\Sigma_{11}$.</p>
+<p>The method is the non-scalar reduction of <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>: for $\vec Q\neq0$ the vector equation is $2\mathsf Z_t\vec{\mathsf Z}=\vec Q$, so a root is $\tilde{Ζ}=\mathsf Z_te_t+\vec Q/(2\mathsf Z_t)$ with $x=\mathsf Z_t^2$ solving the root quadratic $4x^2-4Q_tx-B^2=0$.</p>
+<p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$; $\tilde Q=Q_te_t+\vec Q$, $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$, $N=Q_t^2+B^2$, $B^2=Q_x^2+Q_y^2+Q_z^2$, and $x=\mathsf Z_t^2$.</p>
+<h2 id="the-theorem">The Theorem</h2>
+<p><strong>Theorem (four roots).</strong> Let $\tilde Q=Q_te_t+\vec Q$ be non-scalar with $N\neq0$ and $B^2\neq0$. Then the equation $\tilde{Ζ}^2=\tilde Q$ has exactly four roots, namely</p>
+<p>$$
+\boxed{\;
+\tilde{Ζ}=\pm\Bigl(\sqrt{x_+}\,e_t+\frac{\vec Q}{2\sqrt{x_+}}\Bigr),\qquad
+\tilde{Ζ}=\pm\Bigl(\sqrt{x_-}\,e_t+\frac{\vec Q}{2\sqrt{x_-}}\Bigr),\qquad
+x_\pm=\frac{Q_t\pm\sqrt N}{2}
+\;}
+$$</p>
+<p>with $\sqrt N$ either square root of $N$, and $x_+$, $x_-$ the two distinct non-zero solutions of the root quadratic $4x^2-4Q_tx-B^2=0$.</p>
+<p><strong>Proof.</strong> Suppose $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ is a root. The vector equation $2\mathsf Z_t\vec{\mathsf Z}=\vec Q$ and $\vec Q\neq0$ give $\mathsf Z_t\neq0$ and $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. The scalar equation then gives</p>
+<p>$$
+\mathsf Z_t^2-\frac{B^2}{4\mathsf Z_t^2}=Q_t,
+$$</p>
+<p>which, in $x=\mathsf Z_t^2$, is $4x^2-4Q_tx-B^2=0$. The discriminant of this quadratic is $16N$, which is non-zero by hypothesis, so there are two distinct solutions; their product is $-B^2/4$, which is non-zero by hypothesis, so both are non-zero. Explicitly, $x_\pm=(Q_t\pm\sqrt N)/2$. Each non-zero solution $x$ gives two roots with $\mathsf Z_t=\pm\sqrt x$ and $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. These are the four displayed roots. Conversely, any one of them satisfies both the vector and the scalar equations by construction, so its square is $\tilde Q$. No other root exists, because every root must arise from a solution of the quadratic. ∎</p>
+<p><strong>Proposition (the roots stay in $\Sigma_{11}$).</strong> Each of the four roots is regular and radial.</p>
+<p><strong>Proof.</strong> For a root $\tilde{Ζ}$, multiplicativity of the quaternionic norm gives $N(\tilde{Ζ})^2=N(\tilde Q)\neq0$, so $N(\tilde{Ζ})\neq0$. The vector part of $\tilde Q$ is $2\mathsf Z_t\vec{\mathsf Z}$, so $B^2(\tilde Q)=4\mathsf Z_t^2B^2(\tilde{Ζ})$; since $\mathsf Z_t\neq0$ and $B^2(\tilde Q)\neq0$, also $B^2(\tilde{Ζ})\neq0$. ∎</p>
+<h2 id="the-count-of-the-roots">The Count of the Roots</h2>
+<p>The root quadratic has two distinct non-zero solutions in this stratum; each gives the pair $\pm\tilde{Ζ}$, and the two pairs are distinct because the values $x_\pm=\mathsf Z_t^2$ differ. This gives the four roots as two values of $x$ times two signs. The opposite-pair structure is forced by the evenness of the squaring map, $(-\tilde{Ζ})^2=\tilde{Ζ}^2$.</p>
+<p>The table collects the count.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Value in $\Sigma_{11}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Solutions of $r_{\tilde Q}$</td>
+<td>$2$ distinct, both non-zero</td>
+</tr>
+<tr>
+<td>Square roots per solution</td>
+<td>$2$ ($\mathsf Z_t=\pm\sqrt x$)</td>
+</tr>
+<tr>
+<td>Total roots</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>two opposite pairs</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="worked-examples">Worked Examples</h2>
+<p><strong>A pure vector radicand.</strong> Take $\tilde Q=-(2+i)\vec e_z$. Then $Q_t=0$, $\vec Q=-(2+i)\vec e_z$, so</p>
+<p>$$
+B^2=(2+i)^2=3+4i,\qquad N=Q_t^2+B^2=3+4i,
+$$</p>
+<p>both non-zero, and $\tilde Q\in\Sigma_{11}$. Since $\sqrt{3+4i}=2+i$, the two values of $x$ are</p>
+<p>$$
+x_\pm=\frac{0\pm(2+i)}{2}=\pm\frac{2+i}{2}.
+$$</p>
+<p>Both are non-zero and distinct. Taking $\sqrt{x_+}=\sqrt{(2+i)/2}=1.0291+0.2429\,i$ gives the pair</p>
+<p>$$
+\pm\bigl(1.0291+0.2429\,i\bigr)\bigl(e_t-\vec e_z\bigr),
+$$</p>
+<p>and taking $\sqrt{x_-}$ gives the pair</p>
+<p>$$
+\pm\bigl(0.2429-1.0291\,i\bigr)\bigl(e_t+\vec e_z\bigr).
+$$</p>
+<p>Squaring either pair returns $-(2+i)\vec e_z$; the four elements are distinct, and none is scalar. The second pair is the first multiplied by $-i$, with $e_t-\vec e_z$ exchanged for $e_t+\vec e_z$.</p>
+<p><strong>A scalar-plus-vector radicand.</strong> Take $\tilde Q=e_t+\vec e_x$. Then $Q_t=1$, $B^2=1$ and $N=2$, so $\tilde Q\in\Sigma_{11}$. Here $x_\pm=(1\pm\sqrt2)/2$, both non-zero and distinct, and the four roots are</p>
+<p>$$
+\tilde{Ζ}=\pm\Bigl(\sqrt{\tfrac{1+\sqrt2}{2}}\,e_t+\frac{\vec e_x}{2\sqrt{(1+\sqrt2)/2}}\Bigr),\qquad
+\tilde{Ζ}=\pm\Bigl(\sqrt{\tfrac{1-\sqrt2}{2}}\,e_t+\frac{\vec e_x}{2\sqrt{(1-\sqrt2)/2}}\Bigr).
+$$</p>
+<p>Their squares are $e_t+\vec e_x$.</p>
+<h2 id="summary">Summary</h2>
+<p>Over $\Sigma_{11}$ the squaring map has a four-element fibre. For a non-scalar $\tilde Q$ with $N\neq0$ and $B^2\neq0$:</p>
+<ul>
+<li>the root quadratic $4x^2-4Q_tx-B^2=0$ has two distinct non-zero solutions $x_\pm=(Q_t\pm\sqrt N)/2$;</li>
+<li>each solution contributes the pair $\tilde{Ζ}=\pm\bigl(\sqrt x\,e_t+\vec Q/(2\sqrt x)\bigr)$;</li>
+<li>the four roots lie in $\Sigma_{11}$ and are two opposite pairs.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>Regular radial non-scalar radicand</td>
+</tr>
+<tr>
+<td>$N=Q_t^2+B^2$</td>
+<td>Quaternionic norm, non-zero</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>Vector square, non-zero</td>
+</tr>
+<tr>
+<td>$x=\mathsf Z_t^2$</td>
+<td>Square of the scalar part of a root</td>
+</tr>
+<tr>
+<td>$x_\pm=\tfrac12(Q_t\pm\sqrt N)$</td>
+<td>The two solutions of the root quadratic</td>
+</tr>
+<tr>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A square root of $\tilde Q$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table and the stratum stability.</li>
+<li><a href="the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a>, for the root quadratic and its duality with the characteristic quadratic.</li>
+<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the stratum $\Sigma_{11}$ itself.</li>
+<li><a href="potency-and-fibre-type-in-the-biquaternion-algebra.html">Potency and Fibre Type in the Biquaternion Algebra</a>, for the match with the potency classification.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

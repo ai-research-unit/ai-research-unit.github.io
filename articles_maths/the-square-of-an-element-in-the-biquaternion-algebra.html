@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Square of an Element in the Biquaternion Algebra — Biquaternion Universe</title>
-  <meta name="description" content="The square is the first operation of the algebra that is not linear. This article computes it on the general element, in the coordinates of that element…">
+  <meta name="description" content="">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -72,125 +72,13 @@
     <main class="article">
       <div class="article-body">
         <h1 id="the-square-of-an-element-in-the-biquaternion-algebra"><strong>The Square of an Element in the Biquaternion Algebra</strong></h1>
-<h2 id="introduction">Introduction</h2>
-<p>The square is the first operation of the algebra that is not linear. This article computes it on the general element, in the coordinates of that element, and reads the two parts of the result. It then reads the square as a condition: when the square is central, when it vanishes, and when it equals the element again.</p>
-<p>The article is form-free. It uses the product, the coefficients and the scalar–vector split of <em>The Complex Four-Dimensional Space</em>, and it pairs no two different elements. No norm and no form appears.</p>
-<h2 id="the-formula">The Formula</h2>
-<p>Write the general element in the scalar–vector split,</p>
-<p>$$
-\tilde Q=Q_te_t+\vec Q,\qquad
-\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad
-Q_\mu=q_\mu+iq'_\mu,
-$$</p>
-<p>with the four complex coefficients $Q_\mu$, their real parts $q_\mu$ and their imaginary parts $q'_\mu$. The <strong>complex length</strong> of the vector part is</p>
-<p>$$
-B=\sqrt{Q_x^2+Q_y^2+Q_z^2},\qquad B^2=Q_x^2+Q_y^2+Q_z^2=(\vec Q,\vec Q),
-$$</p>
-<p>defined up to sign; this article uses the square $B^2$, which is branch-free. The square of the pure element is central,</p>
-<p>$$
-\vec Q^2=-B^2e_t,
-$$</p>
-<p>and the multiplication of the scalar and the vector part gives the square as</p>
-<p>$$
-\boxed{\;\tilde Q^2=\bigl(Q_t^2-B^2\bigr)e_t+2Q_t\vec Q\;}.
-$$</p>
-<p>In coordinates, the square has scalar part $Q_t^2-B^2$ and vector part $2Q_t\vec Q$:</p>
-<p>$$
-\tilde Q^2=\underbrace{\bigl(Q_t^2-B^2\bigr)}_{\text{scalar}}e_t+\underbrace{2Q_t\vec Q}_{\text{vector}} .
-$$</p>
-<p>The scalar part is the square of the scalar coefficient minus the square of the complex length; the vector part is the vector part of the element, multiplied by twice the scalar coefficient. The square is unchanged when the element changes sign, $(-\tilde Q)^2=\tilde Q^2$.</p>
-<p><strong>Example.</strong> For $\tilde Q=e_t+i\vec e_x$ the scalar coefficient is $1$ and $B^2=i^2=-1$, so $\tilde Q^2=2e_t+2i\vec e_x=2\tilde Q$. For $\tilde Q=i\vec e_x+\vec e_y$ the scalar coefficient is $0$ and $B^2=-1+1=0$, so $\tilde Q^2=0$.</p>
-<h2 id="the-two-parts">The Two Parts</h2>
-<p>The vector part of the square is $2Q_t\vec Q$: it is the vector part of the element, multiplied by the complex number $2Q_t$ and not turned. Three consequences are read off at once.</p>
+<p>This article has been superseded. The material is now in:</p>
 <ul>
-<li>If $Q_t\neq0$ and $\vec Q\neq0$, the square has a non-zero vector part, a complex multiple of $\vec Q$.</li>
-<li>If $Q_t=0$, the square is central, whatever the vector part.</li>
-<li>If $\vec Q=0$, the square is the central element $Q_t^2e_t$.</li>
+<li><a href="the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a> — the map $S(\tilde Q)=\tilde Q^2$, its formula, its image and its basic properties.</li>
+<li><a href="the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a> — the characteristic and root quadratics and their duality.</li>
+<li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a> — the fibres over the four strata, including the scalar line.</li>
 </ul>
-<h2 id="the-central-square">The Central Square</h2>
-<p>The square is central exactly when its vector part vanishes, $Q_t\vec Q=0$:</p>
-<p>$$
-\tilde Q^2\in\mathbb{C}e_t\iff Q_t=0\ \text{or}\ \vec Q=0 .
-$$</p>
-<p>A pure element has the central square $\vec Q^2=-B^2e_t$, and a central element has the central square $(Q_te_t)^2=Q_t^2e_t$; these are the only two ways. The alternative $\vec Q=0$ cannot be replaced by $B=0$: the complex length vanishes on a non-zero isotropic vector part, and for $Q_t\neq0$ the square then has vector part $2Q_t\vec Q\neq0$.</p>
-<h2 id="the-square-that-vanishes">The Square that Vanishes</h2>
-<p>The square vanishes when both of its parts vanish. If $Q_t\neq0$ the vector equation $2Q_t\vec Q=0$ gives $\vec Q=0$, and the scalar equation then reads $Q_t^2=0$, which is impossible. Hence $Q_t=0$; the scalar equation reduces to $B^2=0$, and the vector equation holds automatically. So</p>
-<p>$$
-\tilde Q^2=0\iff Q_t=0\ \text{and}\ B^2=0 .
-$$</p>
-<p>The elements whose square vanishes are exactly the pure elements whose complex length is zero. The non-zero elements of this set are treated in <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>.</p>
-<h2 id="the-square-that-equals-the-element">The Square that Equals the Element</h2>
-<p>The equation $\tilde Q^2=\tilde Q$ compares the two coordinate pairs. The vector equation is $2Q_t\vec Q=\vec Q$, and the scalar equation is $Q_t^2-B^2=Q_t$.</p>
-<p>If $\vec Q=0$, the vector equation holds and the scalar equation is $Q_t^2=Q_t$, so $Q_t\in\{0,1\}$. If $\vec Q\neq0$, the vector equation forces $Q_t=\tfrac12$, and the scalar equation then gives</p>
-<p>$$
-B^2=Q_t^2-Q_t=\tfrac14-\tfrac12=-\tfrac14 .
-$$</p>
-<p>Conversely, each of these cases satisfies both equations. So</p>
-<p>$$
-\tilde Q^2=\tilde Q\iff \tilde Q\in\{0,e_t\}\ \text{or}\ \Bigl(Q_t=\tfrac12,\ B^2=-\tfrac14\Bigr).
-$$</p>
-<p>The second case is the family $\tilde Q=\tfrac12(e_t+\vec u)$ with $\vec u$ a pure element of $(\vec u,\vec u)=-1$. These elements are classified in <em>The Square Roots of One and the Idempotents of the Biquaternion Algebra</em>.</p>
-<h2 id="the-isotropic-cone">The Isotropic Cone</h2>
-<p>The condition $B^2=0$ defines the <strong>isotropic cone</strong> of the vector part. Writing $\vec Q=\vec q+i\vec q'$ with $\vec q=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$ and $\vec q'=q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z$ real,</p>
-<p>$$
-B^2=(\vec q,\vec q)-(\vec q',\vec q')+2i(\vec q,\vec q'),
-$$</p>
-<p>so the cone is the pair of real equations</p>
-<p>$$
-(\vec q,\vec q)=(\vec q',\vec q'),\qquad (\vec q,\vec q')=0 .
-$$</p>
-<p>Two real equations in six real coordinates: the cone has real dimension four. It is the set of pairs of real vectors of equal length and vanishing dot product, $\vec Q=r(\vec u+i\vec v)$ with $r\ge0$ and $\vec u,\vec v$ orthonormal in $\mathbb{R}^3$. On the cone $B=0$, and the branch of the complex length disappears.</p>
-<p>The cone cuts the set of elements with vanishing square through the scalar condition $Q_t=0$: the square-zero elements are the pure points of the cone, $\tilde Q=\vec Q$ with $B^2=0$.</p>
-<h2 id="intrinsic-nature">Intrinsic Nature</h2>
-<p>The quantity $B^2$ is the scalar of the square of the pure part, $\vec Q^2=-B^2e_t$, so it is read from the element and the product alone, with no coordinate choice. The same holds for $Q_t$, the scalar part of the element. The square and its two parts are therefore intrinsic objects of the algebra, and $B$ is the complex length of the vector part, defined up to sign.</p>
-<h2 id="summary">Summary</h2>
-<ul>
-<li>$\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$, with $B^2=Q_x^2+Q_y^2+Q_z^2=(\vec Q,\vec Q)$ and $\vec Q^2=-B^2e_t$.</li>
-<li>The vector part of the square is $2Q_t\vec Q$, the vector part of the element scaled by $2Q_t$.</li>
-<li>The square is central exactly when $Q_t=0$ or $\vec Q=0$; $B=0$ alone is not enough.</li>
-<li>$\tilde Q^2=0$ iff $Q_t=0$ and $B^2=0$.</li>
-<li>$\tilde Q^2=\tilde Q$ iff $\tilde Q\in\{0,e_t\}$ or $Q_t=\tfrac12$ and $B^2=-\tfrac14$.</li>
-<li>$B^2=0$ is the isotropic cone, of real dimension four.</li>
-</ul>
-<h2 id="summary-of-notation">Summary of Notation</h2>
-<div class="table-scroll"><table>
-<thead>
-<tr>
-<th>symbol</th>
-<th>meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>$\tilde Q=Q_te_t+\vec Q$</td>
-<td>the element, with $Q_\mu=q_\mu+iq'_\mu$</td>
-</tr>
-<tr>
-<td>$B=\sqrt{Q_x^2+Q_y^2+Q_z^2}$</td>
-<td>the complex length of the vector part, up to sign</td>
-</tr>
-<tr>
-<td>$B^2=(\vec Q,\vec Q)$</td>
-<td>its square, branch-free</td>
-</tr>
-<tr>
-<td>$\vec Q^2=-B^2e_t$</td>
-<td>the square of the pure element</td>
-</tr>
-<tr>
-<td>$\vec q,\ \vec q'$</td>
-<td>the real and the imaginary vector parts of $\vec Q=\vec q+i\vec q'$</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="further-reading">Further Reading</h2>
-<ul>
-<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the split and the coefficients.</li>
-<li><a href="the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">Nilpotents</a>, for the elements whose square vanishes.</li>
-<li><a href="the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">Idempotents</a>, for the elements fixed by their square.</li>
-<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the degenerate cone.</li>
-<li><a href="the-plain-bilinear-product.html">The Biquaternion Algebra</a>, for the product and the basis.</li>
-</ul>
+<p>The old slug is kept as a redirect.</p>
       </div>
     </main>
   </div>

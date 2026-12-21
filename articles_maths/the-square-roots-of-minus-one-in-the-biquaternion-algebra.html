@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Square Roots of Minus One in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the square roots of the central value in the biquaternion algebra: the elements with">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-square-roots-of-minus-one-in-the-biquaternion-algebra"><strong>The Square Roots of Minus One in the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article computes the square roots of the central value $-1$ in the biquaternion algebra $\mathbb{B}$: the elements $\tilde{Ζ}\in\mathbb{B}$ with</p>
+<p>$$
+\tilde{Ζ}^2=-e_t .
+$$</p>
+<p>The multiplication is the plain product $\tilde Q_1\tilde Q_2$ of <em>The Plain Bilinear Product</em>, and that product is the one read throughout.</p>
+<p><strong>The fibre reading.</strong> The value $-1$ is the non-zero complex scalar $qe_t$ with $q=-1$. The fibre of the squaring map over $-e_t$ is therefore the scalar line fibre of <em>The Square Roots of a Nonzero Complex Scalar</em>: the two scalar roots $\pm i$ together with the pure solutions of $(\vec{\mathsf Z},\vec{\mathsf Z})=1$. The reduction below computes exactly this, and the result is that every non-scalar root is pure.</p>
+<p><strong>The results.</strong> The roots of $-1$ are the two <strong>central scalars</strong> $\pm i$; the <strong>real-vector roots</strong> $\vec u$ over the real vectors with $\vec u^2=-e_t$, a two-real-parameter family; and the <strong>non-Hermitian roots</strong> $\vec\zeta+i\vec\zeta'$ with $\vec\zeta'\neq0$ and the two real conditions</p>
+<p>$$
+\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=1,\qquad
+\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0,
+$$</p>
+<p>a four-real-parameter family. There are no others. The roots of $-1$ are exactly the images $i\tilde{Ζ}$ of the roots of $+1$ under the central imaginary, and conversely.</p>
+<p><strong>The companion articles.</strong> The roots of $+1$ are classified in <em>The Square Roots of One in the Biquaternion Algebra</em>; the roots of $0$ are <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>. The general fibre is <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>, and the fibre over the scalar line is <em>The Square Roots of a Nonzero Complex Scalar</em>. The idempotents of the algebra are classified in <em>The Idempotents of the Biquaternion Algebra</em>.</p>
+<p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, basis relations $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, and a root is $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$. The quaternionic conjugation is ${}^{\natural}$, the norm is $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, and the vector square is $B^2=Q_x^2+Q_y^2+Q_z^2$.</p>
+<p>The equations name a product, so the roots are relative to it. The general definition of the power, the square and the root of a central value is in <em>Definitions for the Study of the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</em>.</p>
+<h2 id="the-reduction">The Reduction</h2>
+<p><strong>For $\tilde Q=-e_t$ the equations are $2\mathsf Z_t\vec{\mathsf Z}=0$ and $\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=-1$. The first forces $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$. The scalar case gives the two central scalars $\pm i$; the pure case gives the pure solutions of $(\vec{\mathsf Z},\vec{\mathsf Z})=1$.</strong></p>
+<p>Assume $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ satisfies $\tilde{Ζ}^2=-e_t$. The square is</p>
+<p>$$
+\tilde{Ζ}^2=\bigl(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})\bigr)e_t+2\mathsf Z_t\vec{\mathsf Z},
+$$</p>
+<p>so the equation $\tilde{Ζ}^2=-e_t$ is the pair</p>
+<p>$$
+2\mathsf Z_t\vec{\mathsf Z}=0,\qquad \mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=-1 .
+$$</p>
+<ul>
+<li><strong>Scalar roots.</strong> If $\vec{\mathsf Z}=0$, then $\mathsf Z_t^2=-1$, so $\tilde{Ζ}=\pm i$, the two central scalars.</li>
+<li><strong>Pure roots.</strong> If $\mathsf Z_t=0$, then $\tilde{Ζ}=\vec{\mathsf Z}$ and $(\vec{\mathsf Z},\vec{\mathsf Z})=1$.</li>
+</ul>
+<p>Since $\mathbb{C}$ is a field, the first equation gives exactly one of the two cases, and the two cases are disjoint and exhaustive.</p>
+<h2 id="the-theorem">The Theorem</h2>
+<p><strong>Theorem (the roots of $-1$).</strong> The solutions of $\tilde{Ζ}^2=-e_t$ are exactly:</p>
+<ol>
+<li>the two central scalars $\pm i$;</li>
+<li>the pure elements $\tilde{Ζ}=\vec{\mathsf Z}$ with $(\vec{\mathsf Z},\vec{\mathsf Z})=1$.</li>
+</ol>
+<p>In real coordinates $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$, the pure roots are the solutions of the two real equations</p>
+<p>$$
+(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=1,\qquad (\vec\zeta,\vec\zeta')=0,
+$$</p>
+<p>that is,</p>
+<p>$$
+\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=1,\qquad
+\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0 .
+$$</p>
+<p>The pure family is a four-real-parameter family.</p>
+<p><strong>Proof.</strong> The reduction gives the scalar roots $\pm i$ and the equation $(\vec{\mathsf Z},\vec{\mathsf Z})=1$. For the real form, write $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$, so that</p>
+<p>$$
+(\vec{\mathsf Z},\vec{\mathsf Z})
+=(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')+2i(\vec\zeta,\vec\zeta'),
+$$</p>
+<p>and separate real and imaginary parts; six real unknowns with two real equations give a four-real-parameter set. Non-emptiness is immediate: $\vec{\mathsf Z}=\vec e_x$ satisfies $(\vec e_x,\vec e_x)=1$. Conversely, each scalar root squares to $-e_t$ and each pure element of the family satisfies $\tilde{Ζ}^2=-(\vec{\mathsf Z},\vec{\mathsf Z})e_t=-e_t$, so all displayed elements are roots. ∎</p>
+<h2 id="the-three-families">The Three Families</h2>
+<p>The pure equation $(\vec{\mathsf Z},\vec{\mathsf Z})=1$ with $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ reads</p>
+<p>$$
+(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=1,\qquad (\vec\zeta,\vec\zeta')=0 .
+$$</p>
+<p>It splits according to whether one of $\vec\zeta,\vec\zeta'$ vanishes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Condition</th>
+<th>Family</th>
+<th>Real parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec\zeta'=0$</td>
+<td>$(\vec\zeta,\vec\zeta)=1$</td>
+<td>real vectors $\vec\zeta$ with $\vec\zeta^2=-e_t$</td>
+<td>two</td>
+</tr>
+<tr>
+<td>$\vec\zeta=0$</td>
+<td>$-(\vec\zeta',\vec\zeta')=1$</td>
+<td>empty (over the real vectors)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>both non-zero</td>
+<td>$(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=1$, $(\vec\zeta,\vec\zeta')=0$</td>
+<td>non-Hermitian roots</td>
+<td>four</td>
+</tr>
+</tbody>
+</table></div>
+<p>The case $\vec\zeta'=0$ is the family $\vec u$ over the real vectors $\vec u$ with $\vec u^2=-e_t$, a two-real-parameter family (the unit sphere in the real vector space). The non-Hermitian family is written $-\vec\zeta'+i\vec\zeta$ in the notation of the roots of $+1$, with the sign of the first condition reversed; its elements have $\vec\zeta'\neq0$ (the imaginary coefficient is the one that is non-zero).</p>
+<p>The table collects the roots.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Equation</th>
+<th>Solutions</th>
+<th>Size</th>
+<th>Relation to the roots of $+1$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde{Ζ}^2=-e_t$</td>
+<td>$\pm i$; $\pm\vec u$ with $\vec u^2=-e_t$; $-\vec\zeta'+i\vec\zeta$</td>
+<td>two isolated, a two-parameter family, a four-parameter family</td>
+<td>$i\{\text{the roots of }+1\}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-bijection-with-the-roots-of-one">The Bijection with the Roots of One</h2>
+<p><strong>Proposition (the central imaginary).</strong> Multiplication by $i$ is a bijection from the roots of $+1$ onto the roots of $-1$, with inverse again multiplication by $i$ up to sign: $(i\tilde{Ζ})^2=-e_t$ when $\tilde{Ζ}^2=e_t$, and $\tilde{Ζ}\mapsto i\tilde{Ζ}$ maps the three families as follows:</p>
+<p>$$
+\pm e_t\longmapsto\pm i,\qquad
+\pm i i\vec u=\mp\vec u,\qquad
+\vec\zeta+i\vec\zeta'\longmapsto-\vec\zeta'+i\vec\zeta .
+$$</p>
+<p><strong>Proof.</strong> Since $i$ is central, $(i\tilde{Ζ})^2=i^2\tilde{Ζ}^2=-\tilde{Ζ}^2=-e_t$ when $\tilde{Ζ}^2=e_t$. Since $i$ is invertible, the map is a bijection, and the inverse is $\tilde W\mapsto -i\tilde W$ (equivalently $i\tilde W$ up to sign), because $i(-i)=1$. The images of the three families are computed term by term: the trivial roots $\pm e_t$ go to $\pm i$; the purely imaginary roots $\pm i\vec u$ go to $\mp\vec u$; and the non-Hermitian roots go to $-\vec\zeta'+i\vec\zeta$. ∎</p>
+<p><strong>The mechanism is not universal.</strong> The argument needs a central scalar of square $-1$ that can be moved past the two slots of the product. In a sesquilinear product, where the second slot conjugates, scalar multiplication cannot flip the sign this way, and the roots of $-1$ are then read from the roots of $+1$ by no such map, or are absent altogether. The roots of $-1$ are quoted here and are used nowhere in this article.</p>
+<h2 id="the-matrix-reading">The Matrix Reading</h2>
+<p><strong>Proposition (the images of the roots).</strong> Let $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ be the matrix model of $\mathbb{B}$. For a non-scalar root $\tilde W$ of $-1$,</p>
+<p>$$
+\operatorname{tr}\mathsf M_2(\tilde W)=0,\qquad \det\mathsf M_2(\tilde W)=1,\qquad \mathsf M_2(\tilde W)^2=-\mathrm I_2,
+$$</p>
+<p>and the eigenvalues of $\mathsf M_2(\tilde W)$ are $+i$ and $-i$. The two central roots $\pm i$ map to the scalar matrices $\pm i\mathrm I_2$.</p>
+<p><strong>Proof.</strong> A non-scalar root is pure, so its scalar part is $0$ and the trace is $0$. Its quaternionic norm is $N(\tilde W)=(\vec W,\vec W)=1$, which is the determinant. A $2\times2$ matrix with trace $0$ and determinant $1$ has characteristic polynomial $\lambda^2+1$, hence eigenvalues $\pm i$, and $\mathsf M_2(\tilde W)^2=-\mathrm I_2$ by Cayley--Hamilton. The scalar matrices $\pm i\mathrm I_2$ have trace $\pm2i$ and determinant $(\pm i)^2=-1$, hence eigenvalue $\pm i$ repeated; they satisfy $(\pm i\mathrm I_2)^2=-\mathrm I_2$. ∎</p>
+<h2 id="worked-examples">Worked Examples</h2>
+<p><strong>The central roots.</strong> $\tilde{Ζ}=\pm i$: indeed $i^2=-1$.</p>
+<p><strong>A real-vector root.</strong> $\tilde{Ζ}=\vec e_x$: indeed $\vec e_x^2=-e_t$, and $(\vec e_x,\vec e_x)=1$; more generally every real unit vector $\vec u$ is a root of $-1$.</p>
+<p><strong>A genuine complex root.</strong> $\tilde{Ζ}=\sqrt2\,\vec e_x+i\vec e_y$: then</p>
+<p>$$
+(\tilde{Ζ},\tilde{Ζ})=(\sqrt2)^2+i^2(1)^2=2-1=1,
+$$</p>
+<p>so $\tilde{Ζ}^2=-(\tilde{Ζ},\tilde{Ζ})e_t=-e_t$. It is neither scalar nor purely imaginary.</p>
+<h2 id="summary">Summary</h2>
+<p>The roots of $-1$ in $\mathbb{B}$ are:</p>
+<ol>
+<li>the two central scalars $\pm i$;</li>
+<li>the real vectors $\vec u$ with $\vec u^2=-e_t$, a two-real-parameter family;</li>
+<li>the non-Hermitian roots $\vec\zeta+i\vec\zeta'$ with $\vec\zeta'\neq0$ and the two real conditions $(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=1$, $(\vec\zeta,\vec\zeta')=0$, a four-real-parameter family.</li>
+</ol>
+<p>All non-scalar roots are pure. The map $\tilde{Ζ}\mapsto i\tilde{Ζ}$ is a bijection from the roots of $+1$ onto the roots of $-1$, and it transfers the three families of $+1$ into the three families above. The roots of $-1$ are the scalar roots plus the pure solutions of $(\vec{\mathsf Z},\vec{\mathsf Z})=1$ in the fibre over the scalar line $q=-1$.</p>
+<p>Unlike the roots of $+1$, the non-trivial roots of $-1$ do not correspond to idempotents under a halving map: if $\tilde{Ζ}^2=-e_t$, then $\bigl(\tfrac12(e_t+\tilde{Ζ})\bigr)^2=\tfrac12\tilde{Ζ}$, not $\tfrac12(e_t+\tilde{Ζ})$. The affine map $H(\tilde{Ζ})=\tfrac12(e_t+\tilde{Ζ})$ is specific to the roots of $+1$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>The biquaternion algebra</td>
+</tr>
+<tr>
+<td>$e_t=1,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>The quaternion basis, $\vec e_x\vec e_y=\vec e_z$</td>
+</tr>
+<tr>
+<td>$i$</td>
+<td>The central scalar imaginary, $i^2=-1$</td>
+</tr>
+<tr>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A root of $-1$, $\tilde{Ζ}^2=-e_t$</td>
+</tr>
+<tr>
+<td>$\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$</td>
+<td>Its vector part, with $\vec\zeta,\vec\zeta'$ real pure</td>
+</tr>
+<tr>
+<td>$N=Q_t^2+B^2$, $B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>Quaternionic norm and vector square</td>
+</tr>
+<tr>
+<td>$\mathsf M_2(\tilde Q)$</td>
+<td>The $2\times2$ matrix model</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>, for the roots of $+e_t$ and the halving map.</li>
+<li><a href="the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>, for the roots of $0$ and the nilpotent cone.</li>
+<li><a href="the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>, for the idempotents.</li>
+<li><a href="the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>, for the general scalar line fibre of which $q=-1$ is one value.</li>
+<li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table.</li>
+<li>S. J. Sangwine, "Biquaternion (complexified quaternion) roots of $-1$", <em>Advances in Applied Clifford Algebras</em> <strong>16</strong> (2006) 63–68, for the central case.</li>
+<li>J. P. Ward, <em>Quaternions and Cayley Numbers: Algebra and Applications</em> (Kluwer, Dordrecht, 1997), for the algebraic properties of the biquaternions.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

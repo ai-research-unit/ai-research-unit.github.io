@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Square Roots of One in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the square roots of the central value in the biquaternion algebra: the elements with">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-square-roots-of-one-in-the-biquaternion-algebra"><strong>The Square Roots of One in the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article computes the square roots of the central value $+1$ in the biquaternion algebra $\mathbb{B}$: the elements $\tilde{Ζ}\in\mathbb{B}$ with</p>
+<p>$$
+\tilde{Ζ}^2=e_t .
+$$</p>
+<p>The multiplication is the plain product $\tilde Q_1\tilde Q_2$ of <em>The Plain Bilinear Product</em>, and that product is the one read throughout.</p>
+<p><strong>The fibre reading.</strong> The value $+1$ is the non-zero complex scalar $qe_t$ with $q=1$. The fibre of the squaring map over $e_t$ is therefore the scalar line fibre of <em>The Square Roots of a Nonzero Complex Scalar</em>: the two scalar roots $\pm e_t$ together with the pure solutions of $(\vec{Ζ},\vec{Ζ})=-1$. The reduction below computes exactly this, and the result is that the non-trivial roots are the pure solutions of $(\vec{Ζ},\vec{Ζ})=-1$.</p>
+<p><strong>The results.</strong> The roots of $+1$ are the two <strong>trivial roots</strong> $\pm e_t$; the <strong>purely imaginary roots</strong> $\pm i\vec u$ over the real vectors $\vec u$ with $\vec u^2=-e_t$, a two-real-parameter family; and the <strong>non-Hermitian roots</strong> $\vec\zeta+i\vec\zeta'$ with $\vec\zeta\neq0$ and the two real conditions</p>
+<p>$$
+\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=-1,\qquad
+\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0,
+$$</p>
+<p>a four-real-parameter family. There are no others. All roots except the trivial ones are pure. The roots are invertible with $\tilde{Ζ}^{-1}=\tilde{Ζ}$, and the root set is not closed under multiplication, hence not a group.</p>
+<p><strong>The companion articles.</strong> The roots of $-1$ are <em>The Square Roots of Minus One in the Biquaternion Algebra</em>; the roots of $0$ are <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>. The general fibre is <em>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</em>, and the fibre over the scalar line is <em>The Square Roots of a Nonzero Complex Scalar</em>. The idempotents are not another family of roots: they are the image of the non-trivial roots under the halving map $H(\tilde{Ζ})=\tfrac12(e_t+\tilde{Ζ})$, and are classified in <em>The Idempotents of the Biquaternion Algebra</em>.</p>
+<p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, and a root is $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$. The quaternionic conjugation is ${}^{\natural}$, the norm is $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, and the vector square is $B^2=Q_x^2+Q_y^2+Q_z^2$. A root of a central value is written $\tilde{Ζ}$, an idempotent $\tilde Q_{\mathrm{id}}$, and the two members of a complete pair $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$, in the notation of <em>Special Element and Peirce Conventions</em>.</p>
+<p>The equations name a product, so the roots are relative to it. The general definition of the power, the square and the root of a central value, and the general definition of an idempotent with the orthogonal, complete and primitive families, are in <em>Definitions for the Study of the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</em>. The other three general products carry roots of their own, treated in <em>Square Roots of One and the Idempotents of the General Plain Sesqualgebra</em>, <em>Square Roots of One and the Idempotents of the General Quaternionic Algebra</em> and <em>Square Roots of One and the Idempotents of the General Quaternionic Sesqualgebra</em>.</p>
+<p><strong>The particular-direction reading.</strong> The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in <em>The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</em> (<a href="the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">link</a>). This article defines its object for its own sake and needs no declared direction.</p>
+<h2 id="the-roots-of-one">The Roots of One</h2>
+<p><strong>The roots of $+1$ are exactly the trivial roots $\pm e_t$, the purely imaginary roots $\pm i\vec u$, and the non-Hermitian roots $\vec\zeta+i\vec\zeta'$; there are no others.</strong></p>
+<p>A <strong>root of $+1$</strong> is an element $\tilde{Ζ}\in\mathbb{B}$ with $\tilde{Ζ}^2=e_t$, the square being the one of the general plain bilinear product.</p>
+<h3 id="the-reduction">The Reduction</h3>
+<p>Write the root in scalar and vector parts,</p>
+<p>$$
+\tilde{Ζ}=Ζ_te_t+\vec{Ζ},\qquad \vec{Ζ}=Ζ_x\vec e_x+Ζ_y\vec e_y+Ζ_z\vec e_z,\qquad Ζ_k\in\mathbb{C},
+$$</p>
+<p>and write the complex coefficients as $Ζ_k=\zeta_k+i\zeta'_k$ with real $\zeta_k,\zeta'_k$, so that the vector part splits into two real vector parts,</p>
+<p>$$
+\vec{Ζ}=\vec\zeta+i\vec\zeta',\qquad \vec\zeta=\zeta_x\vec e_x+\zeta_y\vec e_y+\zeta_z\vec e_z,\qquad \vec\zeta'=\zeta'_x\vec e_x+\zeta'_y\vec e_y+\zeta'_z\vec e_z .
+$$</p>
+<p>The square of a biquaternion is given by the product formula,</p>
+<p>$$
+\tilde{Ζ}^2=\bigl(Ζ_t^2-(\vec{Ζ},\vec{Ζ})\bigr)e_t+2Ζ_t\vec{Ζ},\qquad (\vec{Ζ},\vec{Ζ})=Ζ_x^2+Ζ_y^2+Ζ_z^2,
+$$</p>
+<p>so equating $\tilde{Ζ}^2$ to $e_t$ splits the equation into a vector part and a scalar part,</p>
+<p>$$
+2Ζ_t\vec{Ζ}=0,
+$$</p>
+<p>$$
+Ζ_t^2-(\vec{Ζ},\vec{Ζ})=1 .
+$$</p>
+<p>Since $\mathbb{C}$ is a field, the vector equation holds exactly when $Ζ_t=0$ or $\vec{Ζ}=0$. The roots of $+1$ therefore split into two disjoint cases: the root is a complex scalar, $\vec{Ζ}=0$, or the root is pure, $Ζ_t=0$. The split is collected in the table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Equation</th>
+<th>Solutions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scalar</td>
+<td>$Ζ_t^{2}=1$</td>
+<td>$\pm e_t$</td>
+</tr>
+<tr>
+<td>Pure</td>
+<td>$(\vec{Ζ},\vec{Ζ})=-1$</td>
+<td>the purely imaginary and the non-Hermitian roots</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-trivial-roots">The Trivial Roots</h3>
+<p>In the scalar case $\tilde{Ζ}=Ζ_te_t$ and the scalar equation reads $Ζ_t^2=1$, so $Ζ_t=\pm1$. The roots in this case are the two elements</p>
+<p>$$
+\tilde{Ζ}=+e_t,\qquad \tilde{Ζ}=-e_t,
+$$</p>
+<p>the <strong>trivial roots</strong> of $+1$. They are the only roots of $+1$ in the centre $\mathbb{C}e_t$, and the only ones with non-vanishing scalar part.</p>
+<h3 id="the-non-trivial-roots">The Non-Trivial Roots</h3>
+<p><strong>The non-trivial roots are the pure roots, $\tilde{Ζ}=\vec{Ζ}$ with $(\vec{Ζ},\vec{Ζ})=-1$; they split into the purely imaginary roots and the non-Hermitian roots.</strong></p>
+<p>The pure case splits by whether the vector part is $i$ times a real vector. The first family is the purely imaginary roots; the second is the non-Hermitian roots.</p>
+<h4 id="the-purely-imaginary-roots">The Purely Imaginary Roots</h4>
+<p>In the pure case $\tilde{Ζ}=\vec{Ζ}$ and the scalar equation reads</p>
+<p>$$
+(\vec{Ζ},\vec{Ζ})=Ζ_x^2+Ζ_y^2+Ζ_z^2=-1 .
+$$</p>
+<p>Take first the case in which the vector part is the central imaginary times a real vector, $\vec{Ζ}=i\vec u$ with $\vec u$ real. Since $i$ is central and $\vec u^2=-(u_x^2+u_y^2+u_z^2)e_t$, one has</p>
+<p>$$
+(i\vec u)^2=i^2\vec u^2=(-1)\bigl(-(u_x^2+u_y^2+u_z^2)e_t\bigr)=(u_x^2+u_y^2+u_z^2)e_t,
+$$</p>
+<p>so such an element is a root of $+1$ exactly when $u_x^2+u_y^2+u_z^2=1$, that is when $\vec u^2=-e_t$. The roots in this case are the elements</p>
+<p>$$
+\tilde{Ζ}=+i\vec u,\qquad \tilde{Ζ}=-i\vec u,\qquad \vec u\ \text{real with}\ \vec u^2=-e_t,
+$$</p>
+<p>a <strong>two-real-parameter family</strong>: three real coefficients of $\vec u$ carrying the single condition $u_x^2+u_y^2+u_z^2=1$. Its members are the only roots of $+1$ whose vector part is $i$ times a real vector, and each is Hermitian, $(\tilde{Ζ})^{*}=\tilde{Ζ}$.</p>
+<p><strong>The purely imaginary roots are the unit sphere of the traceless Hermitian plane.</strong> Since $\mathbb{B}_{\Psi}=\{X:X^{*}=X\}$ and $(i\vec u)^{*}=i\vec u$ for real $\vec u$, the family $\{i\vec u:\lvert\vec u\rvert=1\}$ is the unit sphere of the three-dimensional space $\{i\vec h:\vec h\in\mathbb{R}^{3}\}$ under the form $\mathrm{Sc}(X^{*}Y)$; it is the traceless part of $\mathbb{B}_{\Psi}$, not the whole of it, whose unit sphere is a three-sphere in which this two-sphere sits as the set $\mathrm{Sc}\,X=0$. The Hermitian roots are therefore the directions of the Hermitian half, and the non-Hermitian roots of §<em>The Non-Hermitian Roots</em> leave that half.</p>
+<h4 id="the-non-hermitian-roots">The Non-Hermitian Roots</h4>
+<p>Let now the vector part be genuinely complex, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'$ real pure. Then</p>
+<p>$$
+(\vec{Ζ},\vec{Ζ})=\sum_k(\zeta_k+i\zeta'_k)^2=\bigl(\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2\bigr)+2i\bigl(\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z\bigr),
+$$</p>
+<p>so the single complex equation $(\vec{Ζ},\vec{Ζ})=-1$ is the two real equations</p>
+<p>$$
+\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=-1,\qquad \zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0 .
+$$</p>
+<p>The case $\vec\zeta=0$ requires $(\zeta'_x)^2+(\zeta'_y)^2+(\zeta'_z)^2=1$ and is the two-real-parameter family of the previous paragraph. The remaining case is $\vec\zeta\neq0$: six real coefficients carrying the two constraints, hence a four-real-parameter family. Its elements are the <strong>non-Hermitian roots</strong> of $+1$, the roots that are not fixed by the star, $\tilde{Ζ}^{*}\neq\tilde{Ζ}$,</p>
+<p>$$
+\tilde{Ζ}=\vec\zeta+i\vec\zeta',\qquad \vec\zeta\neq0,
+$$</p>
+<p>$$
+\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=-1,\qquad \zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0,
+$$</p>
+<p>equivalently $\vec\zeta\vec\zeta'+\vec\zeta'\vec\zeta=0$. For such a root the imaginary part is automatically nonzero: if $\vec\zeta'=0$ the first equation would give $\zeta_x^2+\zeta_y^2+\zeta_z^2=-1$, impossible, the three squares being non-negative.</p>
+<h4 id="the-hyperbolic-normal-form">The Hyperbolic Normal Form</h4>
+<p><strong>The form.</strong> The two real vectors of a non-Hermitian root are orthogonal, and the imaginary one is the longer. The root is therefore written with one real number and one orthonormal frame.</p>
+<p><strong>Theorem (the hyperbolic normal form).</strong> Let $\tilde{Ζ}=\vec\zeta+i\vec\zeta'$ be a non-Hermitian root and put</p>
+<p>$$
+r=\lvert\vec\zeta\rvert,\quad s=\lvert\vec\zeta'\rvert,\quad
+\vec e_3=\frac{\vec\zeta}{r},\quad \vec e_2=\frac{\vec\zeta'}{s},\quad
+\vec e_1=\vec e_2\times\vec e_3,\quad t=\operatorname{arsinh}r .
+$$</p>
+<p>Then $\vec e_1,\vec e_2,\vec e_3$ is a right-handed orthonormal frame, $s=\cosh t=\sqrt{1+r^{2}}$, and</p>
+<p>$$
+\boxed{\;\tilde{Ζ}=\sinh t\,\vec e_3+i\cosh t\,\vec e_2\;}.
+$$</p>
+<p><strong>Proof.</strong> The vector $\vec\zeta$ is nonzero by hypothesis, so $r&gt;0$ and $\vec e_3$ is defined; the vector $\vec\zeta'$ is nonzero, so $s&gt;0$ and $\vec e_2$ is defined. The second condition reads $\vec\zeta\cdot\vec\zeta'=0$, so $\vec e_2$ and $\vec e_3$ are orthonormal, and $\vec e_1$ completes a right-handed frame. The first condition reads $s^{2}-r^{2}=1$, so $s=\sqrt{1+r^{2}}=\cosh t$ for $t=\operatorname{arsinh}r$, and $\sinh t=r$. Then $\vec\zeta=r\vec e_3=\sinh t\,\vec e_3$ and $\vec\zeta'=s\vec e_2=\cosh t\,\vec e_2$.</p>
+<p><strong>The parameters.</strong> The rapidity $t\ge0$ is one real parameter, the direction $\vec e_3$ of the real part is two, and the direction $\vec e_2$ of the imaginary part in the circle orthogonal to $\vec e_3$ is one; the total is the four real parameters of the family. The frame is determined by the root, and no frame is chosen in the form. The inverse is immediate: $t=\operatorname{arsinh}\lvert\vec\zeta\rvert=\operatorname{arcosh}\lvert\vec\zeta'\rvert$, $\vec e_3=\vec\zeta/\lvert\vec\zeta\rvert$ and $\vec e_2=\vec\zeta'/\lvert\vec\zeta'\rvert$.</p>
+<p><strong>The imaginary part dominates.</strong> From $s^{2}=1+r^{2}$ the inequality $s&gt;r$ is strict for every non-Hermitian root: the imaginary vector is longer than the real one, and the difference of the two squares is exactly $1$. The relative length is the rapidity, $\lvert\vec\zeta'\rvert/\lvert\vec\zeta\rvert=\coth t$, and the ratio tends to $1$ as $t\to\infty$ and to infinity as $t\to0$.</p>
+<p><strong>The boundary is the purely imaginary family.</strong> As $t\to0$ the real part tends to $0$ and the root tends to $i\vec e_2$, a purely imaginary root. The non-Hermitian family therefore approaches the purely imaginary family along the vanishing real part, and the two frames of the two families meet at the boundary: the direction $\vec e_3$ is lost in the limit, the direction $\vec e_2$ survives as $\pm\vec u$. The non-Hermitian roots are the hyperbolic interior of the complexified family whose boundary is the two-sphere of purely imaginary roots.</p>
+<p><strong>The form in the notation of the transport.</strong> The root is the conjugate of $i\vec e_2$ by $\cosh\tfrac t2-i\sinh\tfrac t2\,\vec e_1$, an element of quaternionic norm one that is not unitary; the conjugation is carried out in <em>The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</em>, §<em>The Transport</em>. The argument of <em>The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion</em>, §<em>The Root From Its Coordinates</em>, reads the two triples of the polar word from this form, $\vec e_2$ being its normal axis.</p>
+<h3 id="statement-of-the-theorem">Statement of the Theorem</h3>
+<p><strong>Theorem (the roots of $+1$).</strong> The roots of $+1$ in $\mathbb{B}$ are exactly the elements of the three following families.</p>
+<p><strong>The trivial roots.</strong> The two central elements</p>
+<p>$$
+\tilde{Ζ}=+e_t,\qquad \tilde{Ζ}=-e_t .
+$$</p>
+<p><strong>The purely imaginary roots.</strong> The two-real-parameter family</p>
+<p>$$
+\boxed{\;
+\tilde{Ζ}=+i\vec u,\qquad \tilde{Ζ}=-i\vec u,\qquad \vec u=u_x\vec e_x+u_y\vec e_y+u_z\vec e_z,\ u_k\in\mathbb{R},\ u_x^2+u_y^2+u_z^2=1
+\;},
+$$</p>
+<p>equivalently over the real vectors with $\vec u^2=-e_t$; since $i$ is central the family is also written $\tilde{Ζ}=\pm\vec u i$.</p>
+<p><strong>The non-Hermitian roots.</strong> The four-real-parameter family</p>
+<p>$$
+\tilde{Ζ}=\vec\zeta+i\vec\zeta'=\bigl(\zeta_x\vec e_x+\zeta_y\vec e_y+\zeta_z\vec e_z\bigr)+i\bigl(\zeta'_x\vec e_x+\zeta'_y\vec e_y+\zeta'_z\vec e_z\bigr),\qquad \vec\zeta\neq0,
+$$</p>
+<p>whose six real coefficients satisfy the two conditions</p>
+<p>$$
+\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=-1,\qquad \zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0,
+$$</p>
+<p>equivalently $\vec\zeta\vec\zeta'+\vec\zeta'\vec\zeta=0$.</p>
+<p>The three families are disjoint, and together they are all the roots.</p>
+<p><strong>Proof.</strong> The reduction splits the equation into $2Ζ_t\vec{Ζ}=0$ and $Ζ_t^2-(\vec{Ζ},\vec{Ζ})=1$. If $\vec{Ζ}=0$ then $Ζ_t=\pm1$, the two trivial roots. If $Ζ_t=0$ then $(\vec{Ζ},\vec{Ζ})=-1$; writing $\vec{Ζ}=\vec\zeta+i\vec\zeta'$ with real $\vec\zeta,\vec\zeta'$ turns this into the two real equations of the theorem. The case $\vec\zeta=0$ is the purely imaginary family, and the case $\vec\zeta\neq0$ is the non-Hermitian family. The cases $\vec{Ζ}=0$ and $Ζ_t=0$ are disjoint and exhaustive by the reduction, and within the pure case the two subcases are disjoint and exhaustive; hence the list is complete.</p>
+<p>The roots fall into the three following families.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Form</th>
+<th>Real parameters</th>
+<th>Size</th>
+<th>Position</th>
+<th>Fixed by the star?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trivial roots</td>
+<td>$\tilde{Ζ}=\pm e_t$</td>
+<td>none</td>
+<td>two elements</td>
+<td>the centre $\mathbb{C}e_t$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Purely imaginary roots</td>
+<td>$\tilde{Ζ}=\pm i\vec u$, with $\vec u^2=-e_t$</td>
+<td>two</td>
+<td>two-parameter family</td>
+<td>the pure subspace</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Non-Hermitian roots</td>
+<td>$\tilde{Ζ}=\vec\zeta+i\vec\zeta'$, with $\vec\zeta\neq0$ and the two real conditions</td>
+<td>four</td>
+<td>four-parameter family</td>
+<td>the pure subspace</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="verification">Verification</h3>
+<p>Each family consists of roots of $+1$.</p>
+<p><strong>Trivial roots.</strong> $(\pm e_t)^2=e_t$.</p>
+<p><strong>Purely imaginary roots.</strong> For $\vec u^2=-e_t$, $(i\vec u)^2=i^2\vec u^2=(-1)(-e_t)=e_t$.</p>
+<p><strong>Non-Hermitian roots.</strong> Expanding,</p>
+<p>$$
+\tilde{Ζ}^2=(\vec\zeta+i\vec\zeta')^2=\vec\zeta^2-(\vec\zeta')^2+i\bigl(\vec\zeta\vec\zeta'+\vec\zeta'\vec\zeta\bigr).
+$$</p>
+<p>Now $\vec\zeta^2=-\bigl(\zeta_x^2+\zeta_y^2+\zeta_z^2\bigr)e_t$, $(\vec\zeta')^2=-\bigl((\zeta'_x)^2+(\zeta'_y)^2+(\zeta'_z)^2\bigr)e_t$, and the mixed term is a central multiple,</p>
+<p>$$
+\vec\zeta\vec\zeta'+\vec\zeta'\vec\zeta=-2\bigl(\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z\bigr)e_t=0,
+$$</p>
+<p>by the second condition. Hence</p>
+<p>$$
+\tilde{Ζ}^2=-\bigl(\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2\bigr)e_t=-(-1)e_t=e_t,
+$$</p>
+<p>by the first condition.</p>
+<p>The three checks are collected in the table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Square</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trivial roots</td>
+<td>$(\pm e_t)^{2}$</td>
+<td>$e_t$</td>
+</tr>
+<tr>
+<td>Purely imaginary roots</td>
+<td>$(i\vec u)^{2}$</td>
+<td>$e_t$</td>
+</tr>
+<tr>
+<td>Non-Hermitian roots</td>
+<td>$(\vec\zeta+i\vec\zeta')^{2}$</td>
+<td>$e_t$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="status-of-the-roots">Status of the Roots</h3>
+<p><strong>Proposition (the roots are not closed under multiplication).</strong> The product of two roots of $+1$ need not be a root of $+1$: the purely imaginary roots $i\vec e_x$ and $i\vec e_y$ are roots of $+1$, but</p>
+<p>$$
+(i\vec e_x)(i\vec e_y)=i^{2}\vec e_x\vec e_y=-\vec e_z
+$$</p>
+<p>is invertible and not a root of $+1$. Hence the roots form no group.</p>
+<p><strong>Proof.</strong> $(i\vec e_x)^{2}=(i\vec e_y)^{2}=e_t$, because $i^{2}=-1$ and $\vec e_x^{2}=\vec e_y^{2}=-e_t$; their product is $-\vec e_z$, whose square is $\vec e_z^{2}=-e_t\neq e_t$, and which is invertible with inverse $\vec e_z$.</p>
+<p><strong>Proposition (the roots are invertible).</strong> Every root of $+1$ is invertible, with $\tilde{Ζ}^{-1}=\tilde{Ζ}$, and no root is a zero divisor.</p>
+<p><strong>Proof.</strong> $\tilde{Ζ}^2=e_t$ reads $\tilde{Ζ}\tilde{Ζ}=e_t$, so $\tilde{Ζ}$ is invertible with inverse $\tilde{Ζ}$. An invertible element is not a zero divisor.</p>
+<p><strong>Proposition (purity and the common element).</strong> Every root except the trivial ones is pure, and the roots of $+1$ and the idempotents are disjoint; the only common solution of $\tilde Ζ^2=e_t$ and $\tilde Ζ^2=\tilde Ζ$ is $e_t$, which is excluded from the idempotent class.</p>
+<p><strong>Proof.</strong> The reduction shows that a root is either a complex scalar, hence one of $\pm e_t$, or pure. If $\tilde{Ζ}$ is both a root of $+1$ and an idempotent, then $\tilde{Ζ}^2=e_t$ and $\tilde{Ζ}^2=\tilde{Ζ}$, hence $\tilde{Ζ}=e_t$; this scalar is unipotent and excluded from the idempotent class, so no idempotent is a root of $+1$.</p>
+<p>Counting the free real parameters: the trivial roots are two isolated elements, the purely imaginary roots are a two-real-parameter family, and the non-Hermitian roots are a four-real-parameter family.</p>
+<p>The non-trivial roots therefore lie in the six-real-dimensional vector subspace of pure biquaternions, while the trivial roots lie in the centre. The status of the roots is collected in the table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Closed under multiplication?</td>
+<td>no; $(i\vec e_x)(i\vec e_y)=-\vec e_z$ is not a root</td>
+</tr>
+<tr>
+<td>Group?</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Units?</td>
+<td>yes, $\tilde{Ζ}^{-1}=\tilde{Ζ}$</td>
+</tr>
+<tr>
+<td>Zero divisors?</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Position</td>
+<td>the trivial roots in the centre, the non-trivial roots in the pure subspace</td>
+</tr>
+<tr>
+<td>Common with the idempotents</td>
+<td>none; the only common solution of the two equations is the excluded scalar $e_t$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-matrix-reading-of-a-root">The Matrix Reading of a Root</h3>
+<p><strong>A root is a reflection.</strong> In the model $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ the image of a non-trivial root is an involution with eigenvalues $+1$ and $-1$.</p>
+<p><strong>Proposition.</strong> Let $\tilde{Ζ}$ be a root of $+1$ other than $\pm e_t$. Then</p>
+<p>$$
+\operatorname{tr}\mathsf M_2(\tilde{Ζ})=0,\qquad \det\mathsf M_2(\tilde{Ζ})=-1,\qquad \mathsf M_2(\tilde{Ζ})^{2}=\mathrm I_2,
+$$</p>
+<p>and the eigenvalues of $\mathsf M_2(\tilde{Ζ})$ are $+1$ and $-1$.</p>
+<p><strong>Proof.</strong> The trace is $2Ζ_t=0$, the root being pure. The determinant is the quaternionic norm, $\det\mathsf M_2(\tilde{Ζ})=\langle\tilde{Ζ}\rangle_{\natural}=Ζ_t^{2}+(\vec{Ζ},\vec{Ζ})=0-1=-1$. A $2\times2$ matrix with trace $0$ and determinant $-1$ has characteristic polynomial $\lambda^{2}-1$, hence eigenvalues $\pm1$, and $\mathsf M_2(\tilde{Ζ})^{2}=\mathrm I_2$ by Cayley–Hamilton.</p>
+<p><strong>The two eigenlines are the pair.</strong> Since $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Ζ})$, the image of $\tilde\Pi_{\mathrm{id},++}$ is the $+1$ eigenspace, and the image of $\tilde\Pi_{\mathrm{id},--}$ is the $-1$ eigenspace. The pair of a root is therefore the pair of eigenlines of a reflection, and the two idempotents are the two projections onto them.</p>
+<p><strong>The two families of roots are the two kinds of reflection.</strong> At a purely imaginary root $\mathsf M_2(i\vec u)=\sum_ku_k\sigma_k$ is Hermitian and unitary, so the reflection is unitary and its two eigenlines are orthogonal. At a non-Hermitian root the matrix is neither Hermitian nor unitary, the eigenlines are not orthogonal, and the reflection is diagonalised by a hyperbolic element of $SL_2(\mathbb{C})$ rather than by a unitary; the conjugating element is written in <em>The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</em>, §<em>The Transport</em>.</p>
+<p><strong>The trivial roots are the two scalars.</strong> The images of $\pm e_t$ are $\pm\mathrm I_2$, the two central involutions, and the pair they carry is degenerate. The pair $\{\tilde{Ζ},-\tilde{Ζ}\}$ goes to $\{A,-A\}$, and the product of the two matrices is $-\mathrm I_2$.</p>
+<h2 id="the-halving-map">The Halving Map</h2>
+<p><strong>The non-trivial roots of $+1$ are in bijection with the potency idempotents by $H(\tilde{Ζ})=\tfrac12(e_t+\tilde{Ζ})$, with inverse $H^{-1}(\tilde Q_{\mathrm{id}})=2\tilde Q_{\mathrm{id}}-e_t$.</strong></p>
+<p>The two trivial roots $\pm e_t$ give $e_t$ and $0$ under $H$; both satisfy $p^2=p$, but they are excluded from the idempotent class: $0$ is nilpotent and $e_t$ is unipotent. A non-trivial root carries two idempotents, not one: the halving map picks the member attached to $+1$, and the other is its value at $-\tilde{Ζ}$, with</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},++}(\tilde{Ζ})=\tfrac12(e_t+\tilde{Ζ}),\qquad
+\tilde\Pi_{\mathrm{id},--}(\tilde{Ζ})=\tfrac12(e_t-\tilde{Ζ})=\tilde\Pi_{\mathrm{id},++}(-\tilde{Ζ}).
+$$</p>
+<p>The two are a complete orthogonal pair, $\tilde\Pi_{\mathrm{id},++}(\tilde{Ζ})+\tilde\Pi_{\mathrm{id},--}(\tilde{Ζ})=e_t$ and $\tilde\Pi_{\mathrm{id},++}(\tilde{Ζ})\tilde\Pi_{\mathrm{id},--}(\tilde{Ζ})=0$, and the root is their difference, $\tilde{Ζ}=\tilde\Pi_{\mathrm{id},++}(\tilde{Ζ})-\tilde\Pi_{\mathrm{id},--}(\tilde{Ζ})$.</p>
+<p><strong>Proof.</strong> If $\tilde{Ζ}^2=e_t$ then</p>
+<p>$$
+\tfrac14(e_t+\tilde{Ζ})^2=\tfrac14(e_t+2\tilde{Ζ}+e_t)=\tfrac12(e_t+\tilde{Ζ}),
+$$</p>
+<p>and if $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$ then $(2\tilde Q_{\mathrm{id}}-e_t)^2=4\tilde Q_{\mathrm{id}}^2-4\tilde Q_{\mathrm{id}}+e_t=e_t$. The two maps are inverse on the non-trivial roots and the potency idempotents. The complete orthogonal pair and the difference identity are the computations of <em>The Idempotents of the Biquaternion Algebra</em>, §<em>The Two Idempotents of a Root</em>. ∎</p>
+<p>Every idempotent of the algebra is read through that map on the non-trivial roots of $+1$ alone, and the families of idempotents are the families of those roots read through it. The details are in <em>The Idempotents of the Biquaternion Algebra</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>The roots of $+1$ in $\mathbb{B}$ are, by the vector–scalar split and the product formula $\tilde{Ζ}^2=(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z}))e_t+2\mathsf Z_t\vec{\mathsf Z}$:</p>
+<ol>
+<li><strong>Trivial roots:</strong> $\tilde{Ζ}=\pm e_t$.</li>
+<li><strong>Purely imaginary roots:</strong> $\tilde{Ζ}=\pm i\vec u$, where $\vec u$ is real with $\vec u^2=-e_t$, a two-real-parameter family.</li>
+<li><strong>Non-Hermitian roots:</strong> $\tilde{Ζ}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta\neq0$ and the two real conditions $\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=-1$ and $\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0$, a four-real-parameter family.</li>
+</ol>
+<p>All roots except the trivial ones are pure. Every root of $+1$ is invertible, with $\tilde{Ζ}^{-1}=\tilde{Ζ}$, and the root set is not closed under multiplication, hence not a group. The roots of $-1$ are read off the roots of $+1$ by the central imaginary, $\tilde{Ζ}\mapsto i\tilde{Ζ}$, a bijection that turns the three families into the two central scalars $\pm i$, the family of pure real roots $\pm\vec u$, and the family $-\vec\zeta'+i\vec\zeta$; the mechanism needs a central scalar of square $-1$ and is not universal.</p>
+<p>The root set is the fibre over $e_t$: the two trivial roots are the scalar roots, and the non-trivial roots are the pure solutions of $(\vec{\mathsf Z},\vec{\mathsf Z})=-1$. Under the halving map $H(\tilde{Ζ})=\tfrac12(e_t+\tilde{Ζ})$ the non-trivial roots correspond to the potency idempotents, classified in <em>The Idempotents of the Biquaternion Algebra</em>.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>The biquaternion algebra</td>
+</tr>
+<tr>
+<td>$e_t=1,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>The quaternion basis, $\vec e_x\vec e_y=\vec e_z$</td>
+</tr>
+<tr>
+<td>$i$</td>
+<td>The central scalar imaginary, $i^2=-1$</td>
+</tr>
+<tr>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A root of $+1$, $\tilde{Ζ}^2=e_t$</td>
+</tr>
+<tr>
+<td>$\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$</td>
+<td>Its vector part, with $\vec\zeta,\vec\zeta'$ real pure</td>
+</tr>
+<tr>
+<td>$N=Q_t^2+B^2$, $B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>Quaternionic norm and vector square</td>
+</tr>
+<tr>
+<td>$H(\tilde{Ζ})=\tfrac12(e_t+\tilde{Ζ})$</td>
+<td>The halving map from non-trivial roots of $+1$ to the idempotents</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},++}(\tilde{Ζ}),\tilde\Pi_{\mathrm{id},--}(\tilde{Ζ})$</td>
+<td>The two idempotents carried by the root</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-square-roots-of-minus-one-in-the-biquaternion-algebra.html">The Square Roots of Minus One in the Biquaternion Algebra</a>, for the roots of $-e_t$.</li>
+<li><a href="the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>, for the roots of $0$ and the nilpotent cone.</li>
+<li><a href="the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>, for the halving map, the idempotents and their geometry.</li>
+<li><a href="the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>, for the general scalar line fibre of which $q=+1$ is one value.</li>
+<li><a href="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>, for the four-row fibre table.</li>
+<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the Peirce decomposition attached to a root of $+1$.</li>
+<li><a href="the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</a>, for the basis carried by a root.</li>
+<li>S. J. Sangwine, "Biquaternion (complexified quaternion) roots of $-1$", <em>Advances in Applied Clifford Algebras</em> <strong>16</strong> (2006) 63–68, for the central case.</li>
+<li>J. P. Ward, <em>Quaternions and Cayley Numbers: Algebra and Applications</em> (Kluwer, Dordrecht, 1997), for the algebraic properties of the biquaternions.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

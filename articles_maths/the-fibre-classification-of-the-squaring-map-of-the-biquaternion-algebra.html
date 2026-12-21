@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fibre Classification of the Squaring Map of the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="For a map, the classification of by fibres is the study of the sets as varies over the target: their cardinality, their dimension, and the loci on which…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra"><strong>The Fibre Classification of the Squaring Map of the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article classifies the fibres of the squaring map</p>
+<p>$$
+S:\mathbb{B}\longrightarrow\mathbb{B},\qquad S(\tilde Q)=\tilde Q^2 .
+$$</p>
+<p>For a map $f:X\to Y$, the classification of $f$ by fibres is the study of the sets $f^{-1}(y)$ as $y$ varies over the target: their cardinality, their dimension, and the loci on which these jump. For $f=S$ the fibre over $\tilde Q$ is the square-root set</p>
+<p>$$
+S^{-1}(\tilde Q)=\{\tilde{Ζ}\in\mathbb{B}:\tilde{Ζ}^2=\tilde Q\},
+$$</p>
+<p>and the target splits into the four strata of <em>Introduction to the Four Strata of Regularity and Radiality</em>:</p>
+<p>$$
+\Sigma_{11}=\{N\neq0,\ B^2\neq0\},\quad
+\Sigma_{10}=\{N\neq0,\ B^2=0\},\quad
+\Sigma_{01}=\{N=0,\ B^2\neq0\},\quad
+\Sigma_{00}=\{N=0,\ B^2=0\},
+$$</p>
+<p>where $N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural}$ is the quaternionic norm and $B^2=Q_x^2+Q_y^2+Q_z^2$ is the square of the vector part.</p>
+<p><strong>The results.</strong> Off the scalar line $\vec Q=0$, the fibre type is a function of the stratum alone: <strong>four</strong> roots over $\Sigma_{11}$, <strong>two</strong> roots over $\Sigma_{01}$, <strong>two</strong> roots over the Jordan part $\Sigma_{10}^{\mathrm J}$ of $\Sigma_{10}$, and <strong>no</strong> roots over the non-zero nilpotents $\Sigma_{00}\setminus\{0\}$. Each non-scalar root lies in the same stratum as its square. The scalar line is the single exception: over a non-zero complex scalar $qe_t$ the fibre is the two scalars $\pm\sqrt q\,e_t$ together with a four-real-parameter family of pure roots, and over $0$ it is the whole square-zero cone. The image of $S$ is therefore $\mathbb{B}\setminus(\Sigma_{00}\setminus\{0\})$.</p>
+<p>The article is algebraic. The reduction, the two invariants and the root quadratic are those of <em>The Two Quadratics of the Squaring Map of the Biquaternion Algebra</em> and <em>The Squaring Map of the Biquaternion Algebra</em>; the four fibres have one dedicated article each, and their common structure is read here. The potency side of the same classification is <em>Potency and Fibre Type in the Biquaternion Algebra</em>.</p>
+<p><strong>Conventions.</strong> Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, $Q_\mu\in\mathbb{C}$. A root is written $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ and $x=\mathsf Z_t^2$. The quaternionic conjugation is ${}^{\natural}$, the norm is $N=\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, and the vector square is $B^2=Q_x^2+Q_y^2+Q_z^2$.</p>
+<h2 id="the-fibres-of-a-map">The Fibres of a Map</h2>
+<p><strong>The fibre method.</strong> Let $f:X\to Y$ be a map of sets, or of spaces. The <strong>fibre</strong> over $y\in Y$ is the preimage $f^{-1}(y)$, and the programme of fibre classification has three steps:</p>
+<ol>
+<li><strong>Normal form.</strong> Reduce the equation $f(x)=y$ to a standard equation in the fibre coordinates, whose solutions are explicit.</li>
+<li><strong>Stratification of the target.</strong> Partition $Y$ into loci on which the fibre is locally constant, or on which its degeneration type is constant.</li>
+<li><strong>Degenerations.</strong> Read the fibre at each stratum and the jumps between strata; the jumps are the invariants of the map.</li>
+</ol>
+<p>A <strong>fibration</strong> is the regular case: a map that is locally trivial over each stratum, so all fibres in a stratum are isomorphic. The squaring map is not a fibration: its fibre has cardinality $4$, $2$, $0$, or the cardinality of a continuum, and its dimension is $0$ or $4$. The fibre method nevertheless applies, and in fact a map whose fibres jump is the natural object of the method: the jumps are the whole classification.</p>
+<p><strong>Two standard analogies.</strong> The method is the same in two familiar settings.</p>
+<ul>
+<li><strong>Kodaira's singular fibres.</strong> For an elliptic fibration, the fibres are elliptic curves away from a discriminant divisor; over the divisor the fibre degenerates (a nodal cubic, a cycle of lines, a cusp), and the classification of the degeneration types is the Kodaira classification. The target is stratified by the discriminant, and the fibre type is read stratum by stratum.</li>
+<li><strong>Square-root fibres in finite groups of Lie type.</strong> The map $g\mapsto g^2$ on a finite group has fibres whose structure is controlled by the Jordan decomposition: the fibre over $s$ consists of the square roots of $s$, which are counted and described by the spectral data of $s$. Again the target stratifies by degeneracy of the spectral data, and the fibre type is constant on each stratum.</li>
+</ul>
+<p>For the biquaternion squaring map the role of the discriminant divisor is played by the two cones $N=0$ and $B^2=0$; the role of the spectral data is played by the characteristic quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$; and the role of the root equation is played by the reduced quadratic $4x^2-4Q_tx-B^2=0$.</p>
+<h2 id="the-non-scalar-reduction">The Non-Scalar Reduction</h2>
+<p><strong>For a non-scalar radicand $\vec Q\neq0$, every root has $\mathsf Z_t\neq0$, and $\tilde{Ζ}$ is a root of $\tilde Q$ exactly when $x=\mathsf Z_t^2$ solves $4x^2-4Q_tx-B^2=0$ and $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. Each non-zero solution $x$ contributes the pair $\pm\tilde{Ζ}$.</strong></p>
+<p>Write $\tilde{Ζ}^2=(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z}))e_t+2\mathsf Z_t\vec{\mathsf Z}$ and equate to $Q_te_t+\vec Q$:</p>
+<p>$$
+2\mathsf Z_t\vec{\mathsf Z}=\vec Q,\qquad \mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=Q_t .
+$$</p>
+<p>If $\vec Q\neq0$ the first equation gives $\mathsf Z_t\neq0$ and $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$, and the second becomes $4x^2-4Q_tx-B^2=0$ with $x=\mathsf Z_t^2$. The solutions of this quadratic are</p>
+<p>$$
+x_\pm=\frac{Q_t\pm\sqrt N}{2},
+$$</p>
+<p>and a root is</p>
+<p>$$
+\tilde{Ζ}=\mathsf Z_te_t+\frac{\vec Q}{2\mathsf Z_t},\qquad \mathsf Z_t=\pm\sqrt x,\quad x\in\{x_+,x_-\},\quad x\neq0 .
+$$</p>
+<p>The scalar root $x=0$ is excluded because $\mathsf Z_t\neq0$, and each admissible $x$ gives two opposite roots. This is the non-scalar reduction used in all four fibre articles; it requires no Clifford algebra, no form and no choice of coordinates.</p>
+<h2 id="the-four-non-scalar-fibres">The Four Non-Scalar Fibres</h2>
+<p><strong>Theorem (the non-scalar fibre table).</strong> Let $\tilde Q$ be non-scalar ($\vec Q\neq0$). Then the fibre $S^{-1}(\tilde Q)$ is:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stratum of $\tilde Q$</th>
+<th>Condition</th>
+<th>Solutions $x$ of $r_{\tilde Q}$</th>
+<th>Fibre $S^{-1}(\tilde Q)$</th>
+<th>Cardinality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>$x_+$, $x_-$ distinct and non-zero</td>
+<td>two pairs $\pm\bigl(\sqrt{x_\pm}\,e_t+\vec Q/(2\sqrt{x_\pm})\bigr)$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}^{\mathrm J}$</td>
+<td>$N\neq0$, $B^2=0$, $\vec Q\neq0$</td>
+<td>$x=0$ and $x=Q_t\neq0$</td>
+<td>one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>$x=Q_t/2$ double and non-zero</td>
+<td>one pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}\setminus\{0\}$</td>
+<td>$N=0$, $B^2=0$, $\tilde Q\neq0$</td>
+<td>$x=0$ only</td>
+<td>$\varnothing$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Here $\Sigma_{10}^{\mathrm J}=\Sigma_{10}\setminus\mathbb{C}^{\times}e_t$ is the Jordan (non-scalar) part of the regular non-radial stratum.</p>
+<p><strong>Proof.</strong> The reduction gives the equation $4x^2-4Q_tx-B^2=0$, whose discriminant is $16N$ and whose constant term is $-B^2$. A solution $x=0$ exists exactly when $B^2=0$; the two roots coincide exactly when $N=0$. Since $\vec Q\neq0$ forces $\mathsf Z_t\neq0$, the solution $x=0$ contributes no root, and each non-zero solution contributes the pair $\pm\tilde{Ζ}$.</p>
+<ul>
+<li>If $N\neq0$ and $B^2\neq0$: the discriminant is non-zero, so there are two distinct roots; the constant term is non-zero, so neither is zero; hence two admissible $x$ and four roots.</li>
+<li>If $N\neq0$ and $B^2=0$: the constant term is zero, so $x=0$ is a root; the other root is $x=Q_t$, because the sum of the roots is $4Q_t/4=Q_t$. Since $N=Q_t^2+B^2=Q_t^2$, $Q_t\neq0$; hence exactly one admissible $x$ and two roots.</li>
+<li>If $N=0$ and $B^2\neq0$: the discriminant is zero, so the double root is $x=Q_t/2$, because the sum of the roots is $Q_t$. Since $0=N=Q_t^2+B^2$ and $B^2\neq0$, $Q_t^2=-B^2\neq0$, hence $Q_t\neq0$ and $x=Q_t/2\neq0$; exactly one admissible value and two roots.</li>
+<li>If $N=0$ and $B^2=0$: then $Q_t^2=N-B^2=0$, and the quadratic is $4x^2=0$, whose only solution is $x=0$, which is excluded; the fibre is empty.</li>
+</ul>
+<p>The rows are disjoint and exhaustive for non-scalar $\tilde Q$. ∎</p>
+<p><strong>The four fibre articles.</strong> Each row has its own article, with its proof and worked examples:</p>
+<ul>
+<li><em>The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</em>,</li>
+<li><em>The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</em>,</li>
+<li><em>The Square Roots of a Non-Regular Radial Element: Two Square Roots</em>,</li>
+<li><em>The Square Roots of a Nonzero Nilpotent: The Empty Fibre</em>.</li>
+</ul>
+<p><strong>Proposition (the fibre stays in the stratum).</strong> For a non-scalar $\tilde Q$ and any root $\tilde{Ζ}$ of $\tilde Q$:</p>
+<p>$$
+N(\tilde{Ζ})^2=N(\tilde Q),\qquad B^2(\tilde Q)=4\mathsf Z_t^2\,B^2(\tilde{Ζ}).
+$$</p>
+<p>Hence $N(\tilde{Ζ})\neq0\iff N(\tilde Q)\neq0$, and since $\mathsf Z_t\neq0$, $B^2(\tilde{Ζ})\neq0\iff B^2(\tilde Q)\neq0$. Every non-scalar root lies in the same stratum $\Sigma_{ij}$ as its square.</p>
+<p><strong>Proof.</strong> The quaternionic norm is multiplicative, $N(AB)=N(A)N(B)$, so $N(\tilde Q)=N(\tilde{Ζ}^2)=N(\tilde{Ζ})^2$. The vector part of $\tilde Q=\tilde{Ζ}^2$ is $2\mathsf Z_t\vec{\mathsf Z}$, and $2\mathsf Z_t$ is a scalar, so</p>
+<p>$$
+B^2(\tilde Q)=B^2(2\mathsf Z_t\vec{\mathsf Z})=(2\mathsf Z_t)^2B^2(\vec{\mathsf Z})=4\mathsf Z_t^2B^2(\tilde{Ζ}).
+$$</p>
+<p>A non-scalar radicand has $\mathsf Z_t\neq0$, so the factor $4\mathsf Z_t^2$ vanishes neither. Both stabilities follow. ∎</p>
+<p><strong>Corollary (the squaring map preserves the three non-scalar strata).</strong> $S$ maps each of $\Sigma_{11}$, $\Sigma_{10}^{\mathrm J}$ and $\Sigma_{01}$ into itself, and maps $\Sigma_{00}\setminus\{0\}$ to $\{0\}$.</p>
+<h2 id="the-scalar-line-the-exceptional-fibres">The Scalar Line: the Exceptional Fibres</h2>
+<p><strong>For a non-zero complex scalar $\tilde Q=qe_t$ ($q\neq0$) the fibre is the two scalars $\pm\sqrt q\,e_t$ together with the four-real-parameter family of pure $\tilde{Ζ}$ with $(\tilde{Ζ},\tilde{Ζ})=-q$; for $q=0$ the fibre is the whole square-zero cone.</strong></p>
+<p>Here $\vec Q=0$ and the vector equation is $2\mathsf Z_t\vec{\mathsf Z}=0$, which forces $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$. The two cases are disjoint and exhaustive.</p>
+<ul>
+<li><strong>Scalar roots ($\vec{\mathsf Z}=0$).</strong> Then $\mathsf Z_t^2=q$, so $\tilde{Ζ}=\pm\sqrt q\,e_t$ (one element, $0$, when $q=0$).</li>
+<li><strong>Pure roots ($\mathsf Z_t=0$).</strong> Then $\tilde{Ζ}=\vec{\mathsf Z}$ and $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$. Writing $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$, this is two real equations in six real unknowns,
+$$
+(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=-\operatorname{Re}q,\qquad (\vec\zeta,\vec\zeta')=-\tfrac12\operatorname{Im}q,
+$$
+a four-real-parameter family. It is non-empty for $q\neq0$: for instance $\vec{\mathsf Z}=\sqrt{-q}\,\vec e_x$ solves it. For $q=0$ it is the pure null cone, whose non-zero elements are the non-zero nilpotents.</li>
+</ul>
+<p>The scalar line is the exceptional locus of the fibre classification, in three senses: the reduction divides by $\vec Q$ and fails here; the fibre has positive dimension ($4$ real parameters) instead of being finite; and the fibre is not contained in the stratum of its square. For $q\neq0$ the scalar roots lie in $\Sigma_{10}^{\mathrm s}=\{qe_t:q\neq0\}$ (where $N=q^2\neq0$, $B^2=0$) while the pure roots lie in $\Sigma_{11}$ (where $N=B^2=-q\neq0$). The stratum conditions on the square are therefore not conditions on the root here.</p>
+<p><strong>Table of the scalar-line fibres.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Radicand</th>
+<th>Condition</th>
+<th>Scalar roots</th>
+<th>Pure roots</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$qe_t$, $q\neq0$</td>
+<td>$\tilde Q\in\Sigma_{10}^{\mathrm s}$ ($N=q^2$, $B^2=0$)</td>
+<td>$\pm\sqrt q\,e_t$</td>
+<td>$(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, $4$ real parameters</td>
+<td>$2$ points plus a $4$-parameter family</td>
+</tr>
+<tr>
+<td>$0$</td>
+<td>$\tilde Q=0\in\Sigma_{00}$</td>
+<td>$0$</td>
+<td>$(\vec{\mathsf Z},\vec{\mathsf Z})=0$, the pure null cone</td>
+<td>the square-zero cone $\Sigma_{00}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two special scalar values are treated directly in <em>The Square Roots of One in the Biquaternion Algebra</em> ($q=+1$), <em>The Square Roots of Minus One in the Biquaternion Algebra</em> ($q=-1$) and <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em> ($q=0$); the general non-zero scalar is <em>The Square Roots of a Nonzero Complex Scalar</em>.</p>
+<h2 id="why-the-classification-is-by-two-invariants">Why the Classification Is by Two Invariants</h2>
+<p><strong>The fibre type off the scalar line is a function of the pair $(N,B^2)$ and of nothing else, in the following precise sense: the four sign patterns of the pair are exactly the four rows of the non-scalar table.</strong></p>
+<p>The root quadratic is $4x^2-4Q_tx-B^2=0$. Its constant term is $-B^2$, so the degeneracy at $x=0$ is controlled by $B^2$; its discriminant is $16N$, so the coincidence of the $x$-solutions is controlled by $N$. The remaining data, $Q_t$ and $\vec Q$, only move the roots inside their rows: $Q_t$ positions the solutions via the sum $x_++x_-=Q_t$, and $\vec Q$ moves the vector part via $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. The number of roots, and whether a pair is lost at $x=0$, depend on $(N,B^2)$ alone.</p>
+<p>This is the fibre-side reading of the duality of <em>The Two Quadratics of the Squaring Map of the Biquaternion Algebra</em>: $N$ is the constant term of the characteristic quadratic $p_{\tilde Q}$ and the discriminant, up to the factor $16$, of the root quadratic; $B^2$ is the discriminant, up to the sign and factor $-4$, of $p_{\tilde Q}$ and the negative constant term of the root quadratic. The two bits of the spectral classification are exactly the two bits of the fibre classification.</p>
+<p>The statement fails on the scalar line: there $N$ and $B^2$ still exist, but the pair $(N,B^2)$ does not distinguish the two scalar roots from the four-parameter pure family. The next article, <em>Potency and Fibre Type in the Biquaternion Algebra</em>, states the equivalence with the potency classification and records the scalar line as its single exception.</p>
+<h2 id="summary">Summary</h2>
+<p>Let $S(\tilde Q)=\tilde Q^2$ and let $\tilde Q$ be non-scalar, with $N=Q_t^2+B^2$ and $B^2=(\vec Q,\vec Q)$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stratum</th>
+<th>Conditions</th>
+<th>Fibre</th>
+<th>Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>two opposite pairs $\pm\bigl(\sqrt{x_\pm}\,e_t+\vec Q/(2\sqrt{x_\pm})\bigr)$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}^{\mathrm J}$</td>
+<td>$N\neq0$, $B^2=0$, $\vec Q\neq0$</td>
+<td>one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>one pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}\setminus\{0\}$</td>
+<td>$N=0$, $B^2=0$, $\tilde Q\neq0$</td>
+<td>empty</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Each non-scalar root stays in the stratum of its square: $N(\tilde{Ζ})^2=N(\tilde Q)$ and $B^2(\tilde Q)=4\mathsf Z_t^2B^2(\tilde{Ζ})$.</li>
+<li>The scalar line is exceptional: over $qe_t$ with $q\neq0$ the fibre is $\pm\sqrt q\,e_t$ plus a four-real-parameter pure family, and over $0$ it is the whole square-zero cone.</li>
+<li>The image of $S$ is $\mathbb{B}\setminus(\Sigma_{00}\setminus\{0\})$.</li>
+<li>The map is not a fibration: both the cardinality and the dimension of the fibre jump across the two cones.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>Biquaternion algebra</td>
+</tr>
+<tr>
+<td>$S(\tilde Q)=\tilde Q^2$</td>
+<td>The squaring map</td>
+</tr>
+<tr>
+<td>$S^{-1}(\tilde Q)$</td>
+<td>The fibre: the set of square roots of $\tilde Q$</td>
+</tr>
+<tr>
+<td>$N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural}$</td>
+<td>Quaternionic norm</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>Vector square</td>
+</tr>
+<tr>
+<td>$\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$</td>
+<td>The four strata</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}^{\mathrm J},\Sigma_{10}^{\mathrm s}$</td>
+<td>The Jordan and scalar parts of $\Sigma_{10}$</td>
+</tr>
+<tr>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A square root; $x=\mathsf Z_t^2$</td>
+</tr>
+<tr>
+<td>$x_\pm=\tfrac12(Q_t\pm\sqrt N)$</td>
+<td>Solutions of the root quadratic</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>, for the map, its image and its basic formula.</li>
+<li><a href="the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a>, for the reduced quadratic and the constant–discriminant duality.</li>
+<li><a href="the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html">The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</a>, for the $\Sigma_{11}$ fibre.</li>
+<li><a href="the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</a>, for the $\Sigma_{10}^{\mathrm J}$ fibre.</li>
+<li><a href="the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>, for the $\Sigma_{01}$ fibre.</li>
+<li><a href="the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>, for the $\Sigma_{00}\setminus\{0\}$ fibre.</li>
+<li><a href="the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>, for the exceptional scalar fibres.</li>
+<li><a href="potency-and-fibre-type-in-the-biquaternion-algebra.html">Potency and Fibre Type in the Biquaternion Algebra</a>, for the match with the potency classification.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
