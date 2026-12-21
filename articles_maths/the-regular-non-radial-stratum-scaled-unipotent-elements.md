@@ -937,6 +937,7 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two conditions, the two cones and the four strata.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for potency in general and the proof of the potency of each stratum.
+- [The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html), for the non-scalar square-root fibre over $\Sigma_{10}^{\mathrm J}$, and [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html), for the scalar line.
 
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.

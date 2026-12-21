@@ -6,7 +6,7 @@ An idempotent $\tilde Q_{\mathrm{id}}$ cuts the algebra into $\mathbb{B}=\mathbb
 
 This article defines the idempotents at an axis, computes the two ideals they generate, proves minimality, gives the decomposition $\mathbb{B}=S_{+}\oplus S_{-}$, describes the lattice of left ideals, and draws the consequence that matters for the carriers: because the algebra is simple, a carrier of the multiplication is necessarily one-sided, and the two-sided ideals are the two trivial ones.
 
-The idempotents themselves, their classes and their Peirce decompositions are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, *Peirce Decompositions of the Biquaternion Algebra* and *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*; the nilpotent that accompanies each ideal is *The Companion Nilpotents of the Biquaternion Algebra*; the module category is *The Category of Modules in the Biquaternion Algebra*; and the carrier these ideals define is *From the Spin to the Carriers and the Closures*.
+The idempotents themselves, their classes and their Peirce decompositions are *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*, *Peirce Decompositions of the Biquaternion Algebra* and *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*; the nilpotent that accompanies each ideal is *The Companion Nilpotents of the Biquaternion Algebra*; the module category is *The Category of Modules in the Biquaternion Algebra*; and the carrier these ideals define is *From the Spin to the Carriers and the Closures*.
 
 Nothing below is a statement of physics. The elements are written $\tilde Q$ with coefficients $Q_t,Q_x,Q_y,Q_z$, the axis $\vec u$ is a unit real vector, and $\vec e_x,\vec e_y,\vec e_z$ are the pure quaternion units.
 
@@ -177,7 +177,7 @@ The algebra splits as $\mathbb{B}=S_{+}\oplus S_{-}$ into two copies of one simp
 
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the ideals as carriers and for the count of types
 - [The Companion Nilpotents of the Biquaternion Algebra](the-companion-nilpotents-of-the-biquaternion-algebra.html), for $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$, the corners and the Peirce functional
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents of the whole algebra
+- [The Idempotents of the Biquaternion Algebra](the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents of the whole algebra
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce decomposition at an idempotent
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the basis adapted to a pair of idempotents
 - [The Category of Modules in the Biquaternion Algebra](the-category-of-modules-in-the-biquaternion-algebra.html), for the simple module and the Morita equivalence

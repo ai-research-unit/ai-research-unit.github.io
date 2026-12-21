@@ -11,7 +11,7 @@ $$
 
 It is the value of $\tilde Q\tilde Q^{\natural}$ and it is multiplicative. The annihilators are the elements killed by left or right multiplication by $\tilde Q$. This article defines both, proves the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the product law for $N$, computes the two annihilators in every case, gives an explicit basis of each, identifies the two-sided annihilator, and reads $N$ and the annihilators on the six remarkable subspaces.
 
-The uses of $N$ are separated into two companion articles: *Regular Elements in the Biquaternion Algebra* treats the case $N\neq0$ and the invertibles, and *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors* treats the cone $N=0$ and the zero divisors. The algebra and its coordinates are *The Four Conjugations*; the square is *The Square of an Element in the Biquaternion Algebra*; the six remarkable subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+The uses of $N$ are separated into two companion articles: *Regular Elements in the Biquaternion Algebra* treats the case $N\neq0$ and the invertibles, and *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors* treats the cone $N=0$ and the zero divisors. The algebra and its coordinates are *The Four Conjugations*; the square is *The Squaring Map of the Biquaternion Algebra*; the six remarkable subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 
@@ -497,7 +497,7 @@ The anti-quaternion subspace has no nonzero zero divisor. Every nonzero anti-qua
 - [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the cone $N=0$ and the zero divisors.
 - [The Discriminant $B$ of the Biquaternion Algebra](the-discriminant-b-of-the-biquaternion-algebra.html), for $B$ and $B^2$.
 - [The Four Conjugations](the-four-conjugations.html), for the notation and the conjugations.
-- [The Square of an Element in the Biquaternion Algebra](the-square-of-an-element-in-the-biquaternion-algebra.html), for the square and the special square equations.
+- [The Squaring Map of the Biquaternion Algebra](the-squaring-map-of-the-biquaternion-algebra.html), for the square and the special square equations.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the two real forms on which $N$ has signatures $(1,3)$ and $(3,1)$.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the scalar line and the vector subspace.
 - [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html), for the definite forms on the real and imaginary quaternion subspaces.

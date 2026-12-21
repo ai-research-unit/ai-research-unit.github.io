@@ -167,5 +167,5 @@ The protocol extends the check to ninety-one roots, eleven explicit and eighty r
 ## Further Reading
 
 - [The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra](the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html), for the criterion, the two closed forms, the transport and the frame at a root.
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the roots and the hyperbolic normal form.
+- [The Idempotents of the Biquaternion Algebra](the-idempotents-of-the-biquaternion-algebra.html), for the classification of the roots and the hyperbolic normal form.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the definition, the existence theorem and the frame group.

@@ -102,7 +102,7 @@ $$
 \tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t-\tilde Z\bigr)=\tfrac12\bigl(e_t- i\vec u\bigr).
 $$
 
-This is the halving map $\tilde Z\mapsto\tfrac12(e_t+\tilde Z)$ of *The Square Roots of One and the Idempotents of the Biquaternion Algebra* read on the Hermitian root; they are the $e$ and $f$ of the previous sections, and $e+f=e_t$.
+This is the halving map $\tilde Z\mapsto\tfrac12(e_t+\tilde Z)$ of *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra* read on the Hermitian root; they are the $e$ and $f$ of the previous sections, and $e+f=e_t$.
 
 **The six properties.** Each is a statement about the pair, and each is one line.
 

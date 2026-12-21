@@ -7661,21 +7661,48 @@
 <a href="articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
 <!-- The Non-Regular Non-Radial Stratum, $\Sigma_{00}=\{N=0,\ B^2=0\}$: the nilpotent elements, the index, parametrisation, elements and Peirce data, the origin, multiplication, the six subspaces, and the three matrix representations. -->
 
-#### Squares and Square roots in the Biquaternion algebra
+#### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
-<a href="articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>
-<!-- the square $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$ in the coordinates of the element, with the complex length $B^2=Q_x^2+Q_y^2+Q_z^2$; its two parts, the scalar $Q_t^2-B^2$ and the vector $2Q_t\vec Q$; the central square; the vanishing square $Q_t=0$, $B^2=0$; the square equal to the element, $\tilde Q\in\{0,e_t\}$ or $Q_t=\tfrac12$, $B^2=-\tfrac14$; and the isotropic cone of real dimension four. No form is used. -->
+<a href="articles_maths/the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>
+<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula, its two parts, its image, the central square, the vanishing square and the fixed-square equation. -->
 
-<a href="articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html">The Square Roots of a General Element in the Biquaternion Algebra</a>
-<!-- This article solves the square-root problem in the biquaternion algebra $\mathbb{B}$: given $\tilde Q\in\mathbb{B}$, find every $\tilde{Ζ}\in\mathbb{B}$ with The method needs no Clifford algebra, no norm and no form. It is the same vector–scalar split that solves the three central cases $\tilde{Ζ}^2=-1,0,+1$ in *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, carried one step further:… -->
+<a href="articles_maths/the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a>
+<!-- The characteristic quadratic and the root quadratic, the constant-term and discriminant exchange, and the theorem that $N$ and $B^2$ control both degenerations. -->
+
+<a href="articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>
+<!-- The fibres of $S$ over the four strata, the master fibre table, the root-count table, the stratum-preservation theorem and the scalar-line exception. -->
+
+<a href="articles_maths/the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html">The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</a>
+<!-- The $\Sigma_{11}$ fibre: four roots in two opposite pairs, the formula $x_\pm=(Q_t\pm\sqrt N)/2$, and the proof that the roots remain in the stratum. -->
+
+<a href="articles_maths/the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>
+<!-- The $\Sigma_{01}$ fibre: the double non-zero $x=Q_t/2$, the two roots, and the proof that they remain in the stratum. -->
+
+<a href="articles_maths/the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots</a>
+<!-- The $\Sigma_{10}^{\mathrm J}$ fibre: the lost $x=0$, the surviving $x=Q_t$, the two roots, and the exclusion of the scalar line. -->
+
+<a href="articles_maths/the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>
+<!-- The $\Sigma_{00}\setminus\{0\}$ fibre: the empty square-root set and its proof. -->
+
+<a href="articles_maths/the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>
+<!-- The scalar-line fibre: two scalar roots and the four-real-parameter pure $\Sigma_{11}$ family, and the failure of the reduction. -->
 
 <a href="articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
-<!-- Of the four general products of *The Relations of the Four Products*, exactly one makes the underlying complex space of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ an associative unital $\mathbb{C}$-algebra; the algebra is *The Plain Bilinear Product*, and its multiplication is the general plain bilinear product of two biquaternions, $\tilde Q_1\tilde Q_2$, the product being the one of the algebra. That product is the one read throughout this article. -->
+<!-- The fibre over $0$: the whole square-zero cone $\Sigma_{00}$, the root-of-zero reduction, and the non-zero nilpotents. -->
 
-<a href="articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
-<!-- The multiplication of the algebra $\mathbb{B}$ is the plain product $\tilde Q_1\tilde Q_2$ of *The Plain Bilinear Product*, and that product is the one read throughout this article. The article treats two subjects, and in this order. The first is the square roots of the central value $+1$, the elements $\tilde{Ζ}\in\mathbb{B}$ with -->
+<a href="articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
+<!-- The fibre over $e_t$: the trivial roots, the purely imaginary and non-Hermitian roots, the hyperbolic normal form, and the halving map. -->
+
+<a href="articles_maths/the-square-roots-of-minus-one-in-the-biquaternion-algebra.html">The Square Roots of Minus One in the Biquaternion Algebra</a>
+<!-- The fibre over $-e_t$: the central scalar roots, the real-vector roots, the non-Hermitian roots, and the correspondence with the roots of $+1$. -->
+
+<a href="articles_maths/potency-and-fibre-type-in-the-biquaternion-algebra.html">Potency and Fibre Type in the Biquaternion Algebra</a>
+<!-- The synthesis: potency as the spectral/Jordan degeneration type of $S$, fibre type as its square-root degeneration type, and the exact equivalence table. -->
 
 #### The Idempotents, the Ideals and the Peirce Decomposition
+
+<a href="articles_maths/the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>
+<!-- The idempotents as the non-trivial solutions of $p^2=p$: the Hermitian and non-Hermitian families, the two idempotents of a root, their arithmetic, classification, zero divisors, involutions and remarkable subspaces. -->
 
 <a href="articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>
 <!-- An idempotent $\tilde\Pi_{\mathrm{id}}$ cuts the algebra into $\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id}}\oplus\mathbb{B}(e_t-\tilde\Pi_{\mathrm{id}})$, and the two summands are left ideals. For the biquaternion algebra the idempotents come in a sphere of pairs, one pair for each unit real axis $\vec u$, and each of the two summands is as small as a left ideal can be: it contains no nonzero proper left subideal. -->

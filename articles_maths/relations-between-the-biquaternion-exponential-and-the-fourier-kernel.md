@@ -504,6 +504,6 @@ The normality of the element, the Hermiticity of the root and the existence of a
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the normality theorem and the orthogonal spectral resolution.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the three strata of the cone.
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the root glyph, the halving map and the Peirce coordinates.
-- [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the idempotents of the biquaternion algebra and their classification.
+- [Idempotents](the-idempotents-of-the-biquaternion-algebra.html), for the idempotents of the biquaternion algebra and their classification.
 - [The Bochner Theorem for the Biquaternion Transform: the Hermitian Form and the Root](the-bochner-theorem-for-the-biquaternion-transform-the-hermitian-form-and-the-root.html), for the unitarity criterion of the character.
 - [Dual Numbers Harmonic Analysis](dual-numbers-harmonic-analysis.html), for the truncated character at the cone.

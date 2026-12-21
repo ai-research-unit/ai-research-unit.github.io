@@ -6,7 +6,7 @@ The centraliser of an element is the set of elements that commute with it. In th
 
 The article is the intrinsic half of the element's theory. It gives the centraliser, its type, the double centraliser and the dimension count, and it supplies the uniqueness proof of *The Semisimple–Nilpotent Split of a Biquaternion*: the two parts of the split are polynomials in the element, hence lie in a commutative centraliser, hence commute.
 
-The article is form-free. It uses the product, the coefficients and the square of *The Square of an Element in the Biquaternion Algebra*.
+The article is form-free. It uses the product, the coefficients and the square of *The Squaring Map of the Biquaternion Algebra*.
 
 ## The Definition
 

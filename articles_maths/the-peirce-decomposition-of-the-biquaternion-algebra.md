@@ -298,7 +298,7 @@ A nondegenerate complete family $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{i
 ## Further Reading
 
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the units, the product table, the centre and simplicity.
-- [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the standard pair.
+- [Idempotents](the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the standard pair.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the choice of an element in each line and the frame group.
 - [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the elements of the two ideals; the matrix form of the cut.
 - [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html), for the general family.

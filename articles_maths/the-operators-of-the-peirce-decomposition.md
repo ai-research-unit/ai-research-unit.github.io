@@ -6,11 +6,11 @@
 
 **The order of the article.** The Peirce splitting comes first, then the blocks of the operator space, then the two-sided operator in those blocks. The preserving subalgebra follows, and the variety of idempotents closes the article.
 
-**It assumes** *The Peirce Decomposition of the Biquaternion Algebra*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *Operators Acting on Two Sides*. **The row of the elements is** where the four Peirce components are computed; here they are the four pieces that an operator carries into one another.
+**It assumes** *The Peirce Decomposition of the Biquaternion Algebra*, *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra* and *Operators Acting on Two Sides*. **The row of the elements is** where the four Peirce components are computed; here they are the four pieces that an operator carries into one another.
 
 **The result in one line.** A primitive idempotent gives four one-dimensional Peirce components, the operator space becomes sixteen one-dimensional blocks, and a two-sided operator acts on the blocks by the four coordinates of each parameter.
 
-**Boundaries.** The two-sided operators outside the Peirce frame are *The Two-Sided Operators and the Segre Cone*; the adjoint action on the blocks is *The Adjoint Action, the Orbits and the Flag Variety*; the idempotents themselves are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*.
+**Boundaries.** The two-sided operators outside the Peirce frame are *The Two-Sided Operators and the Segre Cone*; the adjoint action on the blocks is *The Adjoint Action, the Orbits and the Flag Variety*; the idempotents themselves are *The Square Roots of One in the Biquaternion Algebra and The Idempotents of the Biquaternion Algebra*.
 
 ## The Peirce Splitting
 
@@ -105,7 +105,7 @@ summed over the intermediate line $k$, and each block entry is the corresponding
 
 ## Further Reading
 
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the idempotents themselves.
+- [The Idempotents of the Biquaternion Algebra](the-idempotents-of-the-biquaternion-algebra.html), for the idempotents themselves.
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html), for the products read in the blocks.
 - [The Adjoint Action, the Orbits and the Flag Variety](the-adjoint-action-the-orbits-and-the-flag-variety.html), for the action that moves the frame.
 - [The Two-Sided Operators and the Segre Cone](the-two-sided-operators-and-the-segre-cone.html), for the rank-one condition on the block table.
