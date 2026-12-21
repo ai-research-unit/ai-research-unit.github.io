@@ -289,6 +289,191 @@ $$</p>
 </table></div>
 <p><strong>The one collapse.</strong> Only the quaternionic word is a scalar matrix: $A^{\natural}A=N(\tilde Q)\mathrm I_2$ and $L^{\mathsf T}L=M^{\mathsf T}M=N(\tilde Q)\mathrm I_4$. The determinants are $\det A=N(\tilde Q)$ and $\det L=\det M=N(\tilde Q)^2$: the quaternionic norm is the determinant at the element size and the square root of the determinant at the regular size.</p>
 <p><strong>The factor.</strong> A trace word carries the reciprocal of the dimension of its carrier, $\tfrac12$ for the plane and $\tfrac14$ for the algebra; the determinants carry no factor because they are normalised at the identity.</p>
+<h2 id="the-four-algebraic-norms-on-the-remarkable-subspaces">The Four Algebraic Norms on the Remarkable Subspaces</h2>
+<p><strong>The diagonal.</strong> The restriction of an algebraic norm to a subspace $U$ is the ambient norm read on the elements of $U$, and it is the diagonal of the restricted form, $\langle\tilde Q\rangle=\digamma_{\mathrm{map}}(\tilde Q,\tilde Q)$. On the four real-type subspaces the form is real and the norm recovers it by polarisation; on the two complex subspaces the norm is complex and the polarisation recovers the bilinear forms but gives only the real part of the sesquilinear ones. The inertias below are the inertias over $\mathbb{R}$ of the real quadratic form obtained by realifying $U$; on the two complex subspaces they are the inertias of the real parts of the complex norms.</p>
+<p>The values are these, in the coordinates of each subspace.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>element</th>
+<th>plain</th>
+<th>Hermitian</th>
+<th>quaternionic</th>
+<th>Krein</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$Ae_t$</td>
+<td>$A^{2}$</td>
+<td>$\lvert A\rvert^{2}$</td>
+<td>$A^{2}$</td>
+<td>$\lvert A\rvert^{2}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>$\vec P$</td>
+<td>$-\sum_kP_k^{2}$</td>
+<td>$\sum_k\lvert P_k\rvert^{2}$</td>
+<td>$\sum_kP_k^{2}$</td>
+<td>$-\sum_k\lvert P_k\rvert^{2}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>$h$</td>
+<td>$h_t^{2}-\lvert\vec h\rvert^{2}$</td>
+<td>$\lvert h\rvert^{2}$</td>
+<td>$\lvert h\rvert^{2}$</td>
+<td>$h_t^{2}-\lvert\vec h\rvert^{2}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>$ih$</td>
+<td>$-h_t^{2}+\lvert\vec h\rvert^{2}$</td>
+<td>$\lvert h\rvert^{2}$</td>
+<td>$-\lvert h\rvert^{2}$</td>
+<td>$h_t^{2}-\lvert\vec h\rvert^{2}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$q_te_t+i\vec q'$</td>
+<td>$q_t^{2}+\lvert\vec q'\rvert^{2}$</td>
+<td>$q_t^{2}+\lvert\vec q'\rvert^{2}$</td>
+<td>$q_t^{2}-\lvert\vec q'\rvert^{2}$</td>
+<td>$q_t^{2}-\lvert\vec q'\rvert^{2}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$iq'_te_t+\vec q$</td>
+<td>$-q_t'^{2}-\lvert\vec q\rvert^{2}$</td>
+<td>$q_t'^{2}+\lvert\vec q\rvert^{2}$</td>
+<td>$-q_t'^{2}+\lvert\vec q\rvert^{2}$</td>
+<td>$q_t'^{2}-\lvert\vec q\rvert^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The inertias are these.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>plain</th>
+<th>Hermitian</th>
+<th>quaternionic</th>
+<th>Krein</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$(1,1)$</td>
+<td>$(2,0)$</td>
+<td>$(1,1)$</td>
+<td>$(2,0)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>$(3,3)$</td>
+<td>$(6,0)$</td>
+<td>$(3,3)$</td>
+<td>$(0,6)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>$(1,3)$</td>
+<td>$(4,0)$</td>
+<td>$(4,0)$</td>
+<td>$(1,3)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>$(3,1)$</td>
+<td>$(4,0)$</td>
+<td>$(0,4)$</td>
+<td>$(1,3)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$(4,0)$</td>
+<td>$(4,0)$</td>
+<td>$(1,3)$</td>
+<td>$(1,3)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$(0,4)$</td>
+<td>$(4,0)$</td>
+<td>$(3,1)$</td>
+<td>$(1,3)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The collapses.</strong> The four norms collapse on every subspace, to two functions or to two pairs of opposites, and the pattern of the collapse is the inertia pattern. On the centre $\langle\cdot\rangle=\langle\cdot\rangle_{\natural}$ and $\langle\cdot\rangle_{*}=\langle\cdot\rangle_{\natural*}$; on the quaternion subspace $\langle\cdot\rangle=\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle_{*}=\langle\cdot\rangle_{\natural}$; on the anti-quaternion subspace $\langle\cdot\rangle=-\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle_{*}=-\langle\cdot\rangle_{\natural}$; on the vector subspace $\langle\cdot\rangle=-\langle\cdot\rangle_{\natural}$ and $\langle\cdot\rangle_{*}=-\langle\cdot\rangle_{\natural*}$; on $\mathbb{B}_{\Psi}$ $\langle\cdot\rangle=\langle\cdot\rangle_{*}$ and $\langle\cdot\rangle_{\natural}=\langle\cdot\rangle_{\natural*}$; on $\mathbb{B}_{\Phi}$ $\langle\cdot\rangle=-\langle\cdot\rangle_{*}$ and $\langle\cdot\rangle_{\natural}=-\langle\cdot\rangle_{\natural*}$. The collapses are not an accident of the coordinates: they are the fixed- and anti-fixed-space conditions of the four conjugations read on the norms. The inertias are the record of the signs, and the definiteness of each norm is the record of the inertias.</p>
+<h2 id="the-null-sets-on-the-remarkable-subspaces">The Null Sets on the Remarkable Subspaces</h2>
+<p>The null set of each form on each subspace is this.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>plain</th>
+<th>Hermitian</th>
+<th>quaternionic</th>
+<th>Krein</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>the complex cone, real dimension $4$</td>
+<td>$\{0\}$</td>
+<td>the complex cone, real dimension $4$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>the null cone, real dimension $3$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+<td>the null cone, real dimension $3$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>the null cone, real dimension $3$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+<td>the null cone, real dimension $3$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+<td>the null cone, real dimension $3$</td>
+<td>the null cone, real dimension $3$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+<td>the null cone, real dimension $3$</td>
+<td>the null cone, real dimension $3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rule behind the table is one line: <strong>off the centre a form has a complex null cone on a subspace exactly when the real part of its restriction is indefinite there</strong>, and the inertia table of $\S$<em>The Four Algebraic Norms</em> says which are. On the centre the complex zeros are trivial for all four forms even though the real part of the two bilinear forms is indefinite, and it is the real zeros of the real part that form the cone there; the two kinds of zero are separated in $\S$<em>The Realified Form on the Subspaces</em>. The count of forms with a complex null cone is none on the centre, two on the vector subspace, the bilinear pair of inertia $(3,3)$, and two on each of the four real-type subspaces: the plain and the Krein forms on the quaternion subspace and on its imaginary translate, the quaternionic and the Krein forms on the two sectors.</p>
+<p>Two columns of the table are constant and are the two theorems of <em>Comparison of the Four Products, Their Forms and Their Halves</em> and <em>The Table of the Four Algebraic Norms</em> read on the remarkable subspaces: <strong>the Hermitian form is definite on all of them</strong>, so its null set is the origin in each, and <strong>it is the only form definite on all of them</strong>, so each of the other three has a cone on some subspace. The collapses pair the columns, and the inertias in the table above are the record of which pairs are definite on which subspace.</p>
+<p><strong>The ambient cones are cut by the subspaces.</strong> The ambient null sets of <em>Comparison of the Four Products, Their Forms and Their Halves</em> are the complex cone of the plain form, the zero-divisor cone of the quaternionic form and the real cone of the Krein form, of real dimensions six, six and seven. The table above is what those cones become on the remarkable subspaces, and the two are different pictures: the ambient cones have real dimension six or seven, and the cones of the table have real dimension four on the vector subspace and real dimension three on the four real-type subspaces, because the equations $\sum_kP_k^{2}=0$ in three complex unknowns and $h_t^{2}=\lvert\vec h\rvert^{2}$ in four real unknowns have those dimensions. A subspace is not a small copy of the ambient space for a cone.</p>
+<h2 id="what-the-remarkable-subspaces-separate">What the Remarkable Subspaces Separate</h2>
+<p>The remarkable subspaces separate the four algebraic norms in a way that no single one of them does on the whole algebra. On $\mathbb{B}$ no algebraic norm is both definite and multiplicative, and the Hermitian and the quaternionic norms are two different functions; on the quaternion subspace the two functions become one, and on the anti-quaternion subspace they become opposite, the one subspace being the imaginary translate of the other. The coincidence of the quaternion subspace, and its failure on the other four subspaces, is the content of the real-form caution of <em>Symmetric and Antisymmetric Decomposition of the Four General Products</em> read at the two equal arguments and on the remarkable subspaces.</p>
+<p>Three facts summarise the separation. <strong>Only the Hermitian norm is definite on every one of the remarkable subspaces</strong>; the plain norm is definite on exactly two, the two sectors, with exchanged signs; the quaternionic norm is definite on exactly two, positive on the quaternion subspace and negative on its imaginary translate; and the Krein norm is definite on exactly two, the centre and the vector subspace, where it is the positive definite form and its negative. The four algebraic norms are thus definite on the whole algebra only for the Hermitian; each of the other three is definite on a proper pair of subspaces, and the remarkable subspaces are the places where the pair is read.</p>
 <h2 id="summary">Summary</h2>
 <p>The four algebraic norms of the biquaternion algebra are tabulated by name, letter, product, coordinates, Gram matrix, inertia, null set and value ring. Multiplicativity and definiteness are split: only $N$ is multiplicative and only $H$ is definite, while $P$ and $\mathrm{Kr}$ are their respective sign-flipped twins. The table answers the two questions of the algebra: $N$ decides invertibility and $H$ decides distance.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

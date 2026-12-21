@@ -110,7 +110,7 @@ $$</p>
 =\tilde Q_2^{*}\tilde Q_1^{*}+\tilde Q_1^{*}\tilde Q_2^{*}
 =\tilde Q_2\tilde Q_1+\tilde Q_1\tilde Q_2 .
 $$</p>
-<p>The plain product is studied further in <em>Remarkable Subspaces and the Four General Products, Forms and Norms</em>.</p>
+<p>The plain product on the Hermitian subspace is studied further in <em>The Four General Products, the Four Forms and the Four Algebraic Norms</em> of this article.</p>
 <h3 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h3>
 <p><strong>Definition.</strong> The <strong>anti-Hermitian subspace</strong> is the anti-fixed space of Hermitian conjugation, and equally the fixed space of the reversal $\flat=-{}^{*}$:</p>
 <p>$$
@@ -425,6 +425,105 @@ A_{\Phi}(\tilde Q_-)=
 \begin{pmatrix}5i&amp;-3i\\-3i&amp;-3i\end{pmatrix},
 $$</p>
 <p>which is anti-Hermitian. The two blocks add to the block of $\tilde Q$, and their determinant and trace identities agree with the formulas above.</p>
+<h2 id="the-four-general-products-the-four-forms-and-the-four-algebraic-norms">The Four General Products, the Four Forms and the Four Algebraic Norms</h2>
+<h3 id="the-hermitian-subspace_1">The Hermitian Subspace</h3>
+<p><strong>The Hermitian subspace is a Jordan algebra but not a Lie algebra.</strong> Under $\bullet_{\mathrm{pl}}$ and $\bullet_{*}$, which coincide there, it is $H_{2}(\mathbb{C})=J(\mathbb{B})$, and it is <strong>no Lie algebra</strong> for any of the four brackets.</p>
+<p>A Hermitian element is $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'$ a real vector. The subspace is the fixed set of the Hermitian conjugation ${}^{*}$, has real dimension four, and in the blocks is $A_1\oplus B_2$. It is the mirror of the vector subspace — there the antisymmetric half is the richer, here the symmetric half — and it is the first subspace of the list that is a Jordan algebra but not a Lie algebra.</p>
+<h4 id="the-four-general-products">The Four General Products</h4>
+<p><strong>None of the four keeps the Hermitian subspace inside itself.</strong> The product of two Hermitian elements,</p>
+<p>$$
+(q_{1t}e_t+i\vec q'_1)(q_{2t}e_t+i\vec q'_2)=\bigl(q_{1t}q_{2t}+(\vec q'_1,\vec q'_2)\bigr)e_t-\vec q'_1\times\vec q'_2+i(q_{1t}\vec q'_2+q_{2t}\vec q'_1),
+$$</p>
+<p>has a real scalar part and a vector part that runs over the whole complex vector subspace, and the middle term $-\vec q'_1\times\vec q'_2$ is a real pure vector, which no Hermitian element has: the witness is $(i\vec e_x)(i\vec e_y)=-\vec e_z$. The four products come in two pairs on the subspace, $f_{\mathrm{pl}}=f_{\mathrm{pl}*}$ and $f_{\natural}=f_{\natural*}$, and each of the four <strong>spans $\mathbb{R}e_t\oplus\mathbb{B}_{V}$</strong>, of real dimension seven. It is the failure of the interior term that does the work: the Hermitian subspace has no real vector part, and that is precisely what the product of two of its elements supplies.</p>
+<p><strong>The symmetrisation.</strong> This is the operation that stays. <strong>All four symmetrisations keep the Hermitian subspace inside itself</strong>, the special feature of this subspace: the cross-product term is antisymmetric and cancels, and the Hermitian conjugation fixes a Hermitian element, so the general plain bilinear and the general plain sesquilinear symmetrisations agree:</p>
+<p>$$
+(q_{1t}e_t+i\vec q'_1)\bullet_{\mathrm{pl}}(q_{2t}e_t+i\vec q'_2)=(q_{1t}e_t+i\vec q'_1)\bullet_{*}(q_{2t}e_t+i\vec q'_2)=\bigl(q_{1t}q_{2t}+(\vec q'_1,\vec q'_2)\bigr)e_t+i(q_{1t}\vec q'_2+q_{2t}\vec q'_1).
+$$</p>
+<p>This is the <strong>Jordan product</strong>, and</p>
+<p>$$
+\boxed{\;(\mathbb{B}_{\Psi},\bullet_{\mathrm{pl}})\cong H_{2}(\mathbb{C})=J(\mathbb{B})\;}
+$$</p>
+<p>is the Hermitian Jordan algebra of degree two, with two orthogonal idempotents and Peirce dimensions $1+2+1$ (<em>Symmetric and Antisymmetric Decomposition of the Four General Products</em>). The two quaternionic symmetrisations also stay inside but are central,</p>
+<p>$$
+(q_{1t}e_t+i\vec q'_1)\bullet(q_{2t}e_t+i\vec q'_2)=(q_{1t}e_t+i\vec q'_1)\bullet_{\natural*}(q_{2t}e_t+i\vec q'_2)=\bigl(q_{1t}q_{2t}-(\vec q'_1,\vec q'_2)\bigr)e_t,
+$$</p>
+<p>and give <strong>no Jordan algebra</strong>, the identity failing at $x=i\vec e_x$, where $x\bullet x=e_t$ and the two sides of $(x\bullet x)\bullet(x\bullet x)=x\bullet\bigl(x\bullet(x\bullet x)\bigr)$ are $e_t$ and $0$. The Hermitian subspace is therefore a <strong>Jordan algebra for the general plain bilinear product and for the general plain sesquilinear product</strong>, which coincide there, and for neither of the two quaternionic products.</p>
+<p><strong>The bracket.</strong> <strong>No bracket keeps the Hermitian subspace inside itself.</strong> The bracket of two Hermitian elements has zero scalar part, because the scalar part of every product is symmetric and real on $\mathbb{B}_{\Psi}$, so it is a pure vector; and the values are not all imaginary, so the subspace does not close. The commutator and the general plain sesquilinear bracket fill the real vector triple, and the two quaternionic brackets the whole complex vector subspace:</p>
+<p>$$
+[\mathbb{B}_{\Psi},\mathbb{B}_{\Psi}]=B_1,\qquad
+[\mathbb{B}_{\Psi},\mathbb{B}_{\Psi}]_{\natural}=\mathbb{B}_{V},\qquad
+[\mathbb{B}_{\Psi},\mathbb{B}_{\Psi}]_*=B_1,\qquad
+[\mathbb{B}_{\Psi},\mathbb{B}_{\Psi}]_{\natural*}=\mathbb{B}_{V}.
+$$</p>
+<p>The commutator of two Hermitian elements is twice the cross product of their two imaginary vector parts, a real pure vector outside the subspace, so the Hermitian subspace is a <strong>Lie algebra for none</strong> of the four products. It is the exact counterpart of the vector subspace: there the bracket is carried and the symmetrisation is not, here the symmetrisation is carried and the bracket is not, and the two are the subspaces on which the two halves of the product each find their richest expression.</p>
+<h4 id="the-four-forms">The Four Forms</h4>
+<p>On the Hermitian subspace the four forms collapse to two, the plain with the Hermitian and the quaternionic with the Krein:</p>
+<p>$$
+\langle\tilde Q_1,\tilde Q_2\rangle=\langle\tilde Q_1,\tilde Q_2\rangle_{*}=q_{1t}q_{2t}+(\vec q'_1,\vec q'_2),\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=q_{1t}q_{2t}-(\vec q'_1,\vec q'_2).
+$$</p>
+<p>They are the <strong>Euclidean form</strong> of inertia $(4,0)$ and the <strong>Minkowski form</strong> of inertia $(1,3)$. The collapse pairs each bilinear form with the sesquilinear form of the same family, the plain with the Hermitian and the quaternionic with the Krein; on the other subspaces the pairing is crossed or carries a sign. The reason is that on the Hermitian subspace the star of the second slot acts as the identity, since the coefficients are already real in the scalar slot and purely imaginary in the vector slots. All four are real-valued, so the imaginary part vanishes identically, and the Gram matrices are $\mathrm I_4$ for the plain and the Hermitian forms and $\operatorname{diag}(1,-1,-1,-1)$ for the quaternionic and the Krein forms, both of full rank. The null sets are the origin of the Euclidean pair, the plain and the Hermitian forms, and the null cone of the Minkowski pair, the quaternionic and the Krein forms, of real dimension three.</p>
+<h4 id="the-four-algebraic-norms">The Four Algebraic Norms</h4>
+<p>The four norms are</p>
+<p>$$
+\langle\tilde Q\rangle=\langle\tilde Q\rangle_{*}=q_t^{2}+(\vec q',\vec q'),\qquad
+\langle\tilde Q\rangle_{\natural}=\langle\tilde Q\rangle_{\natural*}=q_t^{2}-(\vec q',\vec q'),
+$$</p>
+<p>of inertias $(4,0)$ and $(1,3)$ respectively. The Euclidean pair is positive definite and the Minkowski pair indefinite. These are the two classical forms of the Jordan algebra $H_{2}(\mathbb{C})$: the Euclidean norm and the Minkowski norm, and the two coincide with the corresponding forms on the subspace.</p>
+<h3 id="the-anti-hermitian-subspace_1">The Anti-Hermitian Subspace</h3>
+<p><strong>The anti-Hermitian subspace is a Lie algebra but not a Jordan algebra.</strong> Under $[\cdot,\cdot]$ and $[\cdot,\cdot]_{*}$, the latter the negative of the former, it is $\mathfrak{u}(2)\cong\mathbb{R}(ie_t)\oplus B_1$, and it is <strong>no Jordan algebra</strong> for any of the four symmetrisations.</p>
+<p>An anti-Hermitian element is $\tilde Q=iq'_te_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q$ a real vector. It is the anti-fixed set of ${}^{*}$, has real dimension four, and in the blocks is $A_2\oplus B_1$. It is the image of the Hermitian subspace under multiplication by $ie_t$, and it is the <strong>material sector</strong> of the physical interpretation.</p>
+<h4 id="the-four-general-products_1">The Four General Products</h4>
+<p><strong>None of the four keeps the anti-Hermitian subspace inside itself.</strong> The product of two anti-Hermitian elements,</p>
+<p>$$
+(iq'_{1t}e_t+\vec q_1)(iq'_{2t}e_t+\vec q_2)=\bigl(-q'_{1t}q'_{2t}-(\vec q_1,\vec q_2)\bigr)e_t+\vec q_1\times\vec q_2+i(q'_{1t}\vec q_2+q'_{2t}\vec q_1),
+$$</p>
+<p>has a real scalar part and a vector part that runs over the whole complex vector subspace, and it is the real scalar part that leaves the subspace: the witness is $(ie_t)(ie_t)=-e_t$, whereas an anti-Hermitian element has a purely imaginary scalar part. Each of the four <strong>spans $\mathbb{R}e_t\oplus\mathbb{B}_{V}$</strong>, of real dimension seven, and the subspace is closed under no product.</p>
+<p><strong>The symmetrisation.</strong> <strong>No symmetrisation keeps the anti-Hermitian subspace inside itself.</strong> The general plain bilinear symmetrisation is Hermitian-valued,</p>
+<p>$$
+(iq'_{1t}e_t+\vec q_1)\bullet_{\mathrm{pl}}(iq'_{2t}e_t+\vec q_2)=\bigl(-q'_{1t}q'_{2t}-(\vec q_1,\vec q_2)\bigr)e_t+i(q'_{1t}\vec q_2+q'_{2t}\vec q_1)\in\mathbb{B}_{\Psi},
+$$</p>
+<p>with a real scalar part and an imaginary vector part, and the general plain sesquilinear symmetrisation is its negative, since ${}^{*}$ negates an anti-Hermitian element. The two quaternionic symmetrisations are central, and are the negative of each other:</p>
+<p>$$
+(iq'_{1t}e_t+\vec q_1)\bullet(iq'_{2t}e_t+\vec q_2)=\bigl(-q'_{1t}q'_{2t}+(\vec q_1,\vec q_2)\bigr)e_t,\qquad
+(iq'_{1t}e_t+\vec q_1)\bullet_{\natural*}(iq'_{2t}e_t+\vec q_2)=\bigl(q'_{1t}q'_{2t}-(\vec q_1,\vec q_2)\bigr)e_t.
+$$</p>
+<p>The anti-Hermitian subspace is therefore a <strong>Jordan algebra for none</strong> of the four products, and the symmetrised product of two anti-Hermitian elements is never anti-Hermitian. This is the sign reversal that separates the two sectors: multiplication by the central imaginary exchanges $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, but it does not carry the symmetrisation of one to the symmetrisation of the other, and only $\mathbb{B}_{\Psi}$ is closed under it.</p>
+<p><strong>The bracket.</strong> This is the operation that stays. <strong>The commutator keeps the anti-Hermitian subspace inside itself</strong>, and gives a Lie algebra:</p>
+<p>$$
+\boxed{\;[\mathbb{B}_{\Phi},\mathbb{B}_{\Phi}]=B_1,\qquad
+(\mathbb{B}_{\Phi},[\cdot,\cdot])\cong\mathfrak{u}(2)\cong\mathbb{R}(ie_t)\oplus B_1\;},
+$$</p>
+<p>the bracket of two anti-Hermitian elements being twice the real cross product of their two real vector parts, a real pure vector. The derived subalgebra is $B_1$, which under the cross product is $\mathfrak{su}(2)$, and the line $\mathbb{R}(ie_t)$ is central; the algebra is therefore the direct sum of a central line and $\mathfrak{su}(2)$, which is the <strong>Lie algebra $\mathfrak{u}(2)$</strong> of $\mathrm{U}(2)$, the anti-Hermitian complex $2\times2$ matrices, with centre $\mathbb{R}(ie_t)$ and derived subalgebra $\mathfrak{su}(2)$. The general plain sesquilinear bracket is the negative of the commutator, since ${}^{*}$ negates an anti-Hermitian element:</p>
+<p>$$
+[\mathbb{B}_{\Phi},\mathbb{B}_{\Phi}]_{*}=-[\mathbb{B}_{\Phi},\mathbb{B}_{\Phi}],
+$$</p>
+<p>so the anti-Hermitian subspace is a <strong>Lie algebra for the general plain bilinear product and for the general plain sesquilinear product</strong>. The two quaternionic brackets leave the subspace: their values are complex pure vectors and fill the whole complex vector subspace,</p>
+<p>$$
+[\mathbb{B}_{\Phi},\mathbb{B}_{\Phi}]_{\natural}=[\mathbb{B}_{\Phi},\mathbb{B}_{\Phi}]_{\natural*}=\mathbb{B}_{V},
+$$</p>
+<p>with the witness $[ie_t,\vec e_x]_{\natural}=2i\vec e_x\notin\mathbb{B}_{\Phi}$. The anti-Hermitian subspace is therefore a <strong>Lie algebra for exactly the two products</strong> whose brackets reproduce the commutator up to sign, and a <strong>Jordan algebra for none</strong>.</p>
+<h4 id="the-four-forms_1">The Four Forms</h4>
+<p>On the anti-Hermitian subspace the four forms are four distinct functions:</p>
+<p>$$
+\langle\tilde Q_1,\tilde Q_2\rangle=-q'_{1t}q'_{2t}-(\vec q_1,\vec q_2),\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{*}=q'_{1t}q'_{2t}+(\vec q_1,\vec q_2),
+$$
+$$
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=-q'_{1t}q'_{2t}+(\vec q_1,\vec q_2),\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=q'_{1t}q'_{2t}-(\vec q_1,\vec q_2),
+$$</p>
+<p>with the two sign relations $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{\natural*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{*}$. The inertias are $(0,4)$ for the plain form, $(4,0)$ for the Hermitian, $(3,1)$ for the quaternionic and $(1,3)$ for the Krein, and the Gram matrices are $-\mathrm I_4$, $\mathrm I_4$, $\operatorname{diag}(-1,1,1,1)$ and $\operatorname{diag}(1,-1,-1,-1)$, all of full rank. All four are real-valued, so the imaginary part vanishes identically. The null sets are the origins of the plain and the Hermitian forms and the null cones of the quaternionic and the Krein forms, of real dimension three.</p>
+<p><strong>This is the material sector.</strong> The four forms here are the two sesquilinear ones with their signs, $\langle\cdot,\cdot\rangle_{*}=q'_t{}^{2}+(\vec q,\vec q)$ the <strong>Euclidean square</strong> of inertia $(4,0)$ and $\langle\cdot,\cdot\rangle_{\natural*}=q'_t{}^{2}-(\vec q,\vec q)$ of inertia $(1,3)$, against the two bilinear ones $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{\natural*}$. The interval of the corpus is the general quaternionic bilinear norm $\langle\cdot\rangle_{\natural}=-q'_t{}^{2}+(\vec q,\vec q)$, of inertia $(3,1)$, and its negative is the Krein form; the pair of the material interpretation is the interval against the Euclidean square, and the null cone of the quaternionic norm against the definite Hermitian form. These are exactly the columns of the Hermitian and the quaternionic forms of the table above.</p>
+<h4 id="the-four-algebraic-norms_1">The Four Algebraic Norms</h4>
+<p>The four norms are</p>
+<p>$$
+\langle\tilde Q\rangle=-q'_t{}^{2}-(\vec q,\vec q),\qquad
+\langle\tilde Q\rangle_{*}=q'_t{}^{2}+(\vec q,\vec q),\qquad
+\langle\tilde Q\rangle_{\natural}=-q'_t{}^{2}+(\vec q,\vec q),\qquad
+\langle\tilde Q\rangle_{\natural*}=q'_t{}^{2}-(\vec q,\vec q),
+$$</p>
+<p>with inertias $(0,4)$, $(4,0)$, $(3,1)$ and $(1,3)$ in that order. The two bilinear norms are the negatives of those on the Hermitian subspace and the two sesquilinear ones agree with it: $\langle\cdot\rangle=-\langle\cdot\rangle_{*}$, $\langle\cdot\rangle_{\natural}=-\langle\cdot\rangle_{\natural*}$, while $\langle\cdot\rangle_{*}$ and $\langle\cdot\rangle_{\natural*}$ are unchanged. The Hermitian norm is positive definite, the plain norm negative definite, and the other two indefinite. The four values are the four norms of the material sector: the interval $\langle\cdot\rangle_{\natural}$, the Euclidean square $\langle\cdot\rangle_{*}$, and their negatives $\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle$.</p>
 <h2 id="summary">Summary</h2>
 <p>The Hermitian subspace $\mathbb{B}_{\Psi}$ is the fixed space of ${}^{*}$: it has real basis $e_t,i\vec e_x,i\vec e_y,i\vec e_z$, real dimension $4$, and coordinate condition $Q_t=q_t$, $Q_k=iq'_k$ with real coordinates. The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ is its anti-fixed space, equivalently the fixed space of $\flat=-{}^{*}$: it has real basis $ie_t,\vec e_x,\vec e_y,\vec e_z$, real dimension $4$, and coordinate condition $Q_t=iq'_t$, $Q_k=q_k$. Together they give the complementary Hermitian decomposition $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ of real dimensions $4+4$, with projections $\tilde Q_\pm=\tfrac12(\tilde Q\pm\tilde Q^{*})$. The Hermitian subspace is not a subalgebra and is closed under the symmetrized product; the anti-Hermitian subspace is not a subalgebra and is a real Lie algebra under the commutator. The complex structure $J$ exchanges the two subspaces, while the four conjugations preserve both. In the axis-free $M_4(\mathbb{C})$ representation the conditions are $M=M^{\dagger}$ and $M=-M^{\dagger}$; in the $M_2(\mathbb{C})$ model they are $A=A^{\dagger}$ and $A=-A^{\dagger}$; and in the Pauli $M_4(\mathbb{C})$ representation $M=\mathrm I_2\otimes A$ with $A=A^{\dagger}$ or $A=-A^{\dagger}$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -492,7 +591,7 @@ $$</p>
 <li><a href="the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>, for the quaternion pair and the real–imaginary decomposition</li>
 <li><a href="the-four-conjugations.html">The Four Conjugations</a>, for the definitions of the conjugations, the group they generate and the three splittings.</li>
 <li><a href="the-plain-bilinear-product.html">The Biquaternion Algebra</a>, for the algebra and its basis</li>
-<li><a href="remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a>, for the algebraic products on the subspaces</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, for the general comparison of the four products, forms and norms</li>
 <li><a href="relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>, for the intersection and sum tables of the six subspaces</li>
 <li><a href="m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>, for the axis-free matrices</li>
 <li><a href="m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>, for the compressed matrices</li>

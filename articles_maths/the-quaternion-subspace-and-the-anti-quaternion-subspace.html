@@ -363,6 +363,101 @@ $$</p>
 <p>and $\tilde Q=\tilde Q_r+\tilde Q_{iH}$. Equivalently, $\tilde Q=\tilde Q_r+i\tilde Q_i$ with $\tilde Q_i=e_t+\vec e_y\in\mathbb{B}_{H}$.</p>
 <p><strong>An intersection of dimension three.</strong> The quaternion subspace meets the anti-Hermitian subspace in the real pure quaternions:
 $\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}=B_1=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, the real vector triple. In the opposite direction the anti-quaternion subspace meets the Hermitian subspace in the imaginary vector triple $B_2$.</p>
+<h2 id="the-four-general-products-the-four-forms-and-the-four-algebraic-norms">The Four General Products, the Four Forms and the Four Algebraic Norms</h2>
+<h3 id="the-quaternion-subspace_1">The Quaternion Subspace</h3>
+<p><strong>The quaternion subspace is both a Jordan algebra and a Lie algebra.</strong> Under $\bullet_{\mathrm{pl}}$ it is the symmetrised real quaternion algebra, and under $[\cdot,\cdot]$ and $[\cdot,\cdot]_{\natural*}$ it is $\mathbb{R}e_t\oplus\mathfrak{su}(2)$.</p>
+<p>A quaternion element is $h=h_te_t+h_x\vec e_x+h_y\vec e_y+h_z\vec e_z$ with all four coefficients real. The subspace is the fixed set of the coefficientwise conjugation $\bar{\cdot}$, of real dimension four, and it is the real quaternion algebra $\mathbb{H}$. In the blocks it is $A_1\oplus B_1$. It is the larger of the two subspaces closed under the product, and, with the centre, one of the two that carry all three structures at once. Unlike the centre it is non-commutative, and the three structures are spread over the four products rather than shared between them.</p>
+<h4 id="the-four-general-products">The Four General Products</h4>
+<p><strong>All four keep the quaternion subspace inside itself</strong>; on the real quaternions they read $hg$, $\bar h g$, $h\bar g$ and $\bar h\bar g=\overline{gh}$:</p>
+<p>$$
+\boxed{\;\mathbb{B}_{H}\mathbb{B}_{H}=\mathbb{B}_{H},\quad
+\mathbb{B}_{H}^{\natural}\mathbb{B}_{H}=\mathbb{B}_{H},\quad
+\mathbb{B}_{H}\mathbb{B}_{H}^{*}=\mathbb{B}_{H},\quad
+\mathbb{B}_{H}^{\natural}\mathbb{B}_{H}^{*}=\mathbb{B}_{H}\;}.
+$$</p>
+<p>It is therefore closed under all four products at once, and it is an associative subalgebra for exactly one of them, the general plain bilinear product; under that product it is the division algebra of the real quaternions, since the norm is a sum of four real squares and vanishes only at the origin. The other three products are not associative there: their counterexamples in <em>The Relations of the Four Products</em> §<em>The Failure of Associativity</em> are triples of the quaternion subspace, so each of them fails associativity inside the subspace already.</p>
+<p><strong>The symmetrisation.</strong> Only the general plain bilinear symmetrisation gives a <strong>Jordan algebra</strong>:</p>
+<p>$$
+\mathbb{B}_{H}\bullet_{\mathrm{pl}}\mathbb{B}_{H}=\mathbb{B}_{H},
+$$</p>
+<p>the symmetrisation of the real quaternion algebra, a commutative Jordan algebra of real dimension four. The other three symmetrisations stay inside the subspace but <strong>fail the Jordan identity</strong>, so the quaternion subspace, closed under all four products, is a Jordan algebra for exactly one of them. The general plain sesquilinear and the general quaternionic bilinear symmetrisations coincide there and collapse to the centre:</p>
+<p>$$
+h\bullet k=h\bullet_{*}k=\bigl(h_tk_t+(\vec h,\vec k)\bigr)e_t,
+$$</p>
+<p>the trace form of the general quaternionic bilinear product; the general quaternionic sesquilinear one is the quaternion conjugate of the Jordan product, $h\bullet_{\natural*}k=(h\bullet_{\mathrm{pl}}k)^{\natural}$. Each of the three fails the identity at $x=\vec e_x$: for the general plain sesquilinear and the general quaternionic bilinear symmetrisations $x\bullet x=e_t$, so the two sides of $(x\bullet x)\bullet(x\bullet x)=x\bullet\bigl(x\bullet(x\bullet x)\bigr)$ are $e_t$ and $0$; for the general quaternionic sesquilinear one, where $x\bullet_{\natural*}x=-e_t$, they are $e_t$ and $-e_t$.</p>
+<p><strong>The bracket.</strong> The commutator stays inside the subspace and gives a <strong>Lie algebra</strong>:</p>
+<p>$$
+\boxed{\;[\mathbb{B}_{H},\mathbb{B}_{H}]=B_1,\qquad
+(\mathbb{B}_{H},[\cdot,\cdot])\cong\mathbb{R}e_t\oplus\mathfrak{su}(2)\;},
+$$</p>
+<p>the bracket of two real quaternions being twice the real cross product of their vector parts, a pure real quaternion, which is why the subspace closes. The derived subalgebra is $B_1$, the imaginary quaternions, which under the cross product is the Lie algebra $\mathfrak{su}(2)$ of $SU(2)$; the line $\mathbb{R}e_t$ is central, because $e_t$ is central in the algebra, so the Lie algebra of the subspace is $\mathbb{R}e_t\oplus\mathfrak{su}(2)$. The general quaternionic sesquilinear bracket is the commutator itself, the two conjugations cancelling on the subspace,</p>
+<p>$$
+[\mathbb{B}_{H},\mathbb{B}_{H}]_{\natural*}=[\mathbb{B}_{H},\mathbb{B}_{H}],
+$$</p>
+<p>so the quaternion subspace is a Lie algebra for the general plain bilinear product and for the general quaternionic sesquilinear product. The general plain sesquilinear and general quaternionic bilinear brackets stay inside — their values are pure vectors — but <strong>fail the Jacobi identity</strong>, at the triple $(e_t,\vec e_x,\vec e_y)$, where the cyclic sum is $+4\vec e_z$ for the general quaternionic bilinear bracket and $-4\vec e_z$ for the general plain sesquilinear one. The quaternion subspace is thus, with the centre, one of the two subspaces that are at once closed under the product, a Jordan algebra and a Lie algebra; of the four products the general plain bilinear one carries both structures, and the general quaternionic sesquilinear one the Lie structure alone.</p>
+<h4 id="the-four-forms">The Four Forms</h4>
+<p>On the quaternion subspace the four forms collapse to two, the plain with the Krein and the quaternionic with the Hermitian:</p>
+<p>$$
+\langle\tilde Q_1,\tilde Q_2\rangle=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=h_tk_t-\sum_{j=1}^{3}h_jk_j,\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\sum_{\mu\in\{t,x,y,z\}}h_\mu k_\mu.
+$$</p>
+<p>They are the two classical real forms of the quaternion algebra: the <strong>Minkowski form</strong> $h_tk_t-(\vec h,\vec k)$ of inertia $(1,3)$ and the <strong>Euclidean form</strong> $(\vec h,\vec k)_{\mathbb{R}^4}$ of inertia $(4,0)$. All four are real-valued, so the imaginary part vanishes identically and the splitting of each form into real and imaginary parts is the form itself. The Gram matrices are the diagonal matrices $\operatorname{diag}(1,-1,-1,-1)$ for the plain and the Krein forms and $\mathrm I_4$ for the Hermitian and the quaternionic forms, both of full rank, so all four restrictions are non-degenerate.</p>
+<p><strong>The null sets are one null cone and two origins.</strong> The plain and the Krein forms vanish on the real null cone $h_t^{2}=\lvert\vec h\rvert^{2}$, of real dimension three; the Hermitian and the quaternionic forms vanish at the origin alone. This is the subspace on which the Minkowski form is the algebraic norm of the plain and the Krein forms, and the Euclidean form that of the Hermitian and the quaternionic forms.</p>
+<h4 id="the-four-algebraic-norms">The Four Algebraic Norms</h4>
+<p>The four norms are</p>
+<p>$$
+\langle\tilde Q\rangle=\langle\tilde Q\rangle_{\natural*}=h_t^{2}-\sum_{j=1}^{3}h_j^{2},\qquad
+\langle\tilde Q\rangle_{*}=\langle\tilde Q\rangle_{\natural}=\sum_{\mu\in\{t,x,y,z\}}h_\mu^{2}.
+$$</p>
+<p>The bilinear plain norm and the quaternionic sesquilinear norm coincide and are the Minkowski norm, of inertia $(1,3)$; the plain sesquilinear and quaternionic bilinear norms coincide and are the Euclidean norm, of inertia $(4,0)$. The first is indefinite and the second is positive definite; this is the one subspace on which the Euclidean algebraic norm is also the norm of a bilinear form, and the reason the quaternion subspace is the real quaternion algebra inside the biquaternion algebra.</p>
+<h3 id="the-anti-quaternion-subspace_1">The Anti-Quaternion Subspace</h3>
+<p><strong>The anti-quaternion subspace carries no algebra at all.</strong> It is neither a Jordan nor a Lie algebra, for any product, any symmetrisation or any bracket; its only structure is that of a two-sided module over the quaternion subspace.</p>
+<p>An anti-quaternion element is $ih$ with $h$ a real quaternion. The subspace equals $\mathbb{B}_{iH}$, has real dimension four, and is the anti-fixed set of the coefficientwise conjugation, $\overline{ih}=-ih$. In the blocks it is $A_2\oplus B_2$, and it is the odd part of the $\mathbb{Z}/2$-grading whose even part is the quaternion subspace.</p>
+<h4 id="the-four-general-products_1">The Four General Products</h4>
+<p><strong>None of the four keeps the anti-quaternion subspace inside itself.</strong> The four products of a pair fall back into the quaternion subspace, the two factors being odd:</p>
+<p>$$
+(ih)(ik)=-hk,\qquad
+(ih)^{\natural}(ik)=-\bar h k,\qquad
+(ih)(ik)^{*}=h\bar k,\qquad
+(ih)^{\natural}(ik)^{*}=\bar h\bar k=\overline{kh}.
+$$</p>
+<p>Each of the four <strong>spans $\mathbb{B}_{H}$</strong>, so the anti-quaternion subspace is closed under none of the four products. The product of two odd elements is even, which is the statement that $\mathbb{B}=\mathbb{B}_{H}\oplus \mathbb{B}_{iH}$ is a grading, and the anti-quaternion subspace is a two-sided module over the quaternion subspace, the module structure being the only structure it carries.</p>
+<p><strong>The symmetrisation.</strong> <strong>No symmetrisation keeps the anti-quaternion subspace inside itself</strong> either; every value is even:</p>
+<p>$$
+(ih)\bullet_{\mathrm{pl}}(ik)=-h\bullet_{\mathrm{pl}}k,\qquad
+(ih)\bullet(ik)=-\bigl(h\bullet k\bigr)\in\mathbb{R}e_t,\qquad
+(ih)\bullet_{*}(ik)=h\bullet_{*}k\in\mathbb{R}e_t,\qquad
+(ih)\bullet_{\natural*}(ik)=\bigl(h\bullet_{\mathrm{pl}}k\bigr)^{\natural}\in\mathbb{B}_{H},
+$$</p>
+<p>the first and the fourth lying in the quaternion subspace, the second and the third in the centre. The anti-quaternion subspace is therefore a <strong>Jordan algebra for none</strong> of the four products.</p>
+<p><strong>The bracket.</strong> <strong>No bracket keeps the anti-quaternion subspace inside itself</strong> either; every value is again even:</p>
+<p>$$
+[ih,ik]=-[h,k],\qquad
+[ih,ik]_{\natural}=-[h,k]_{\natural},\qquad
+[ih,ik]_{*}=[h,k]_{*},\qquad
+[ih,ik]_{\natural*}=[h,k],
+$$</p>
+<p>each lying in $B_1\subset\mathbb{B}_{H}$. The subspace has an imaginary scalar part and an imaginary vector part, and every value above is real, so nothing returns. It is a <strong>Lie algebra for none</strong> of the four products and, with the symmetrisations, the subspace carries <strong>no algebra at all</strong>: not for the product and not for either of its two halves.</p>
+<h4 id="the-four-forms_1">The Four Forms</h4>
+<p>On the anti-quaternion subspace the four forms are</p>
+<p>$$
+P(\tilde Q_1,\tilde Q_2)=-h_tk_t+\sum_{j=1}^{3}h_jk_j,\qquad
+H(\tilde Q_1,\tilde Q_2)=\sum_{\mu\in\{t,x,y,z\}}h_\mu k_\mu,
+$$
+$$
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=-\sum_{\mu\in\{t,x,y,z\}}h_\mu k_\mu,\qquad
+K(\tilde Q_1,\tilde Q_2)=h_tk_t-\sum_{j=1}^{3}h_jk_j,
+$$</p>
+<p>so that $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{\natural*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{*}$: each is the negative of the corresponding form on the quaternion subspace, the plain of the Krein and the quaternionic of the Hermitian, and the two sign changes are those of the translation by $i$. The inertias are $(3,1)$ for the plain form, $(4,0)$ for the Hermitian, $(0,4)$ for the quaternionic and $(1,3)$ for the Krein, and the Gram matrices are $\operatorname{diag}(-1,1,1,1)$, $\mathrm I_4$, $-\mathrm I_4$ and $\operatorname{diag}(1,-1,-1,-1)$, all of full rank. All four are real-valued, so the imaginary part vanishes identically. The null sets are the real null cones of the plain and the Krein forms, of real dimension three, and the origins of the Hermitian and the quaternionic forms: the same pattern as the quaternion subspace, with the roles of the two signs exchanged.</p>
+<h4 id="the-four-algebraic-norms_1">The Four Algebraic Norms</h4>
+<p>The four norms are</p>
+<p>$$
+\langle\tilde Q\rangle=-h_t^{2}+\sum_{j=1}^{3}h_j^{2},\qquad
+\langle\tilde Q\rangle_{*}=\sum_{\mu\in\{t,x,y,z\}}h_\mu^{2},\qquad
+\langle\tilde Q\rangle_{\natural}=-\sum_{\mu\in\{t,x,y,z\}}h_\mu^{2},\qquad
+\langle\tilde Q\rangle_{\natural*}=h_t^{2}-\sum_{j=1}^{3}h_j^{2},
+$$</p>
+<p>with inertias $(3,1)$, $(4,0)$, $(0,4)$ and $(1,3)$ in that order. The bilinear norms are the negatives of those on the quaternion subspace, $\langle\cdot\rangle=-\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle_{\natural}=-\langle\cdot\rangle_{*}$, while the sesquilinear ones are unchanged; the translation by $i$ changes the sign of the two bilinear norms and leaves the two sesquilinear ones. The Hermitian norm is positive definite, the quaternionic norm negative definite, and the other two indefinite.</p>
 <h2 id="summary">Summary</h2>
 <p>The quaternion subspace $\mathbb{B}_{H}$ is the fixed space of coefficient conjugation: it is the real quaternion algebra with real basis $e_t,\vec e_x,\vec e_y,\vec e_z$, real dimension $4$, a non-commutative division subalgebra. The anti-quaternion subspace $\mathbb{B}_{iH}$ is its anti-fixed space: it is $i\mathbb{B}_{H}$ with real basis $ie_t,i\vec e_x,i\vec e_y,i\vec e_z$, real dimension $4$, not a subalgebra, stable under multiplication by $\mathbb{B}_{H}$ on either side. Together they give the complementary quaternion decomposition $\mathbb{B}=\mathbb{B}_{H}\oplus\mathbb{B}_{iH}$ of real dimensions $4+4$, with projections $\tilde Q_r=\tfrac12(\tilde Q+\bar{\tilde Q})$ and $\tilde Q_{iH}=\tfrac12(\tilde Q-\bar{\tilde Q})$, equivalently $\tilde Q=\tilde Q_r+i\tilde Q_i$. In the axis-free $M_4(\mathbb{C})$ matrix representation the conditions are $M=\bar M$ and $M=-\bar M$; in the compressed $M_2(\mathbb{C})$ representation they are the two block shapes; and in the Pauli $M_4(\mathbb{C})$ representation $M=\mathrm I_2\otimes A$ with the same two block shapes. The complex structure $J$ exchanges the two subspaces, while the four conjugations preserve both.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -430,7 +525,7 @@ $\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}=B_1=\operatorname{span}_{\mathbb{R}}\{\vec 
 <li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, for the centre–vector pair and its decomposition</li>
 <li><a href="the-four-conjugations.html">The Four Conjugations</a>, for the definitions of the conjugations, the group they generate and the three splittings.</li>
 <li><a href="the-plain-bilinear-product.html">The Biquaternion Algebra</a>, for the algebra and its basis</li>
-<li><a href="remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a>, for the algebraic products on the subspaces</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, for the general comparison of the four products, forms and norms</li>
 <li><a href="relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>, for the intersection and sum tables of the six subspaces</li>
 <li><a href="m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>, for the axis-free matrices</li>
 <li><a href="m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>, for the compressed matrices</li>
