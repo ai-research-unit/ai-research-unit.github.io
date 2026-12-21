@@ -7666,8 +7666,11 @@
 <a href="articles_maths/the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>
 <!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula, its two parts, its image, the central square, the vanishing square and the fixed-square equation. -->
 
-<a href="articles_maths/the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a>
-<!-- The characteristic quadratic and the root quadratic, the constant-term and discriminant exchange, and the theorem that $N$ and $B^2$ control both degenerations. -->
+<a href="articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>
+<!-- The spectral quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$: eigenvalues, constant term, discriminant and the two spectral degenerations. -->
+
+<a href="articles_maths/the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>
+<!-- The quadratic of the square-root equation, $4x^2-4Q_tx-B^2=0$ in $x=\mathsf Z_t^2$: constant term, discriminant and the degenerations of the fibre. -->
 
 <a href="articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>
 <!-- The fibres of $S$ over the four strata, the master fibre table, the root-count table, the stratum-preservation theorem and the scalar-line exception. -->

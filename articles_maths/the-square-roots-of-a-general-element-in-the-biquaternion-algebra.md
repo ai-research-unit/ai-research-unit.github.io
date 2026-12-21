@@ -2,7 +2,7 @@
 
 This article has been superseded. The square-root equation $\tilde{Ζ}^2=\tilde Q$ is now treated in:
 
-- [The Two Quadratics of the Squaring Map of the Biquaternion Algebra](the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html) — the non-scalar reduction and the root quadratic.
+- [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html) — the non-scalar reduction and the root quadratic.
 - [The Fibre Classification of the Squaring Map of the Biquaternion Algebra](the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html) — the fibres over the four strata and the scalar line.
 - [The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots](the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html) — the $\Sigma_{11}$ fibre.
 - [The Square Roots of a Jordan Regular Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html) — the $\Sigma_{10}^{\mathrm{J}}$ fibre.

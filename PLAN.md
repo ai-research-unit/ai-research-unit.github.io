@@ -82,7 +82,25 @@ When there is an issue, explain it clearly.
 Avoid verbiage, jargon, over-engineering, complacency.
 
 
+The style is derivation-first mathematical exposition with an explicit interpretation layer. It is organized around one central question and proceeds in a fixed order: question → objects and conventions → derivation with converse → interpretation of coefficients and invariants → classification by degeneration strata → failure locus → summary, notation, and further reading.
 
+Core principles
+
+One question, answered in order. The introduction names the objects, invariants, problem, and relation to neighbouring work. Every section advances the derivation; no section merely reports status or “what this article adds.”
+
+No formula dumps. Definitions precede displays. Each display is introduced by naming what it is and why it is formed, and is followed by a sentence interpreting what it means for the objects. Reductions are run in both directions. Every quantity is used, and failure loci are named where they occur.
+
+Theorem–proof prose with bold leads. Statements use the corpus’s forms—definition, theorem, proposition, corollary, remark—followed by an italic proof ending. The claim is stated in words before its display, and standalone consequences are drawn explicitly.
+
+Fixed classification and vocabulary. Degeneration points are read through the established strata and potency vocabulary, with refinements only where needed. Special cases are treated as parts of existing strata, not as new strata. Distinct objects are kept distinct, and names are explained through the underlying theory rather than listed.
+
+Notation and terminology discipline. Fixed symbols are used consistently, conventions are stated once at the top, and aliases are avoided. Terminology is qualified where the corpus requires it. Companion items are cited by title and section.
+
+Fixed end matter. The article ends with a short bulleted summary including the failure case, a notation table pairing symbols with meaning and role, and a further-reading block with relative links and purpose clauses.
+
+Rejected style. Avoid definition–display–coefficient lists with no interpretation; tables offered as explanation; conflating distinct objects; treating a special variable as eigenvalue-like; declaring an inadmissible case a root; counting roots without the mechanism; describing a special line as an extra stratum; and article-catalogue prose.
+
+In short: question → objects and conventions → derivation with converse → interpretation → stratum-by-stratum reading → failure locus → summary, notation, further reading, with every display embedded in explanation and every degeneration tied to the established classification.
 
 
 ################################

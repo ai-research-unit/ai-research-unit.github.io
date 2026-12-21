@@ -111,7 +111,9 @@
 
 <a href="../articles_maths/the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html">The Two Quadratics of the Squaring Map of the Biquaternion Algebra</a>
+<a href="../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>
 

@@ -2,129 +2,163 @@
 
 ## Introduction
 
-This article computes the fibre of the squaring map over a **non-zero complex scalar** $\tilde Q=qe_t$ with $q\in\mathbb{C}^{\times}$. The scalar line $\vec Q=0$ is the exceptional locus of the fibre classification: the non-scalar reduction divides by $\vec Q$ and does not apply, the fibre has positive real dimension, and the roots do not all lie in the stratum of the radicand.
+This article computes the square roots of a non-zero complex scalar of the biquaternion algebra. The scalars here are the elements $qe_t$ with $q\in\mathbb{C}$ and $q\neq0$; they form the scalar line $\vec Q=0$. The scalar line is the exceptional locus of the fibre classification: the non-scalar reduction of the general fibre article divides by the vector part of the radicand, and that division is impossible here.
 
-The scalar $qe_t$ with $q\neq0$ lies in the **scalar part** $\Sigma_{10}^{\mathrm s}$ of the regular non-radial stratum, because $N=q^2\neq0$ and $B^2=0$.
+The equation to solve is $\tilde{Ζ}^2=qe_t$. After writing a root in scalar and vector parts, the vector equation takes the form $2\mathsf Z_t\vec{\mathsf Z}=0$. Over the field $\mathbb{C}$ this factors the problem into two disjoint cases: either the vector part of the root is zero, or the scalar part is zero. The first case gives the two scalar square roots of $q$. The second gives a pure root whose vector square equals $-q$; that condition is one complex equation in six real coordinates, hence a four-real-parameter family. We then check that this family is non-empty and note that its elements lie in a different stratum from the scalar roots.
 
-**The result.** The fibre is the union of two pieces:
+The general scalar-line fibre is assembled in *The Fibre Classification of the Squaring Map of the Biquaternion Algebra*; the special values $q=+1$, $q=-1$ and $q=0$ have their own articles.
 
-1. the two **scalar roots** $\pm\sqrt{q}\,e_t$;
-2. the **four-real-parameter family** of pure roots $\tilde{Ζ}=\vec{\mathsf Z}$ with
-$$
-(\vec{\mathsf Z},\vec{\mathsf Z})=\mathsf Z_x^2+\mathsf Z_y^2+\mathsf Z_z^2=-q,
-$$
-equivalently the pair of real equations
-$$
-(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=-\operatorname{Re}q,\qquad
-(\vec\zeta,\vec\zeta')=-\tfrac12\operatorname{Im}q
-$$
-for $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$.
+## The Scalar Line Equation
 
-The family is non-empty for every $q\neq0$; for instance $\vec{\mathsf Z}=\sqrt{-q}\,\vec e_x$.
-
-**The stratum split.** The scalar roots $\pm\sqrt q\,e_t$ lie in $\Sigma_{10}^{\mathrm s}$. A pure root $\tilde{Ζ}=\vec{\mathsf Z}$ has $N(\tilde{Ζ})=B^2(\tilde{Ζ})=(\vec{\mathsf Z},\vec{\mathsf Z})=-q\neq0$, so it lies in $\Sigma_{11}$. The fibre therefore mixes the two strata $\Sigma_{10}^{\mathrm s}$ and $\Sigma_{11}$, the only place in the classification where a root leaves the stratum of its square.
-
-**Conventions.** Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$; $\tilde Q=Q_te_t+\vec Q$, $N=Q_t^2+B^2$, $B^2=Q_x^2+Q_y^2+Q_z^2$, $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$.
-
-## The Reduction on the Scalar Line
-
-**For $\tilde Q=qe_t$ the vector equation is $2\mathsf Z_t\vec{\mathsf Z}=0$, which forces $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$; the two cases are disjoint and exhaustive, and they give the scalar roots and the pure roots.**
-
-Assume $\vec Q=0$ and $Q_t=q$. The two equations $\tilde{Ζ}^2=\tilde Q$ are
+Let the radicand be
 
 $$
-2\mathsf Z_t\vec{\mathsf Z}=0,\qquad \mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=q .
+\tilde Q=qe_t,\qquad q\in\mathbb{C}^{\times},
 $$
 
-Since $\mathbb{C}$ is a field, the first equation holds exactly when $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$.
-
-- If $\vec{\mathsf Z}=0$, then $\tilde{Ζ}=\mathsf Z_te_t$ is a complex scalar and the second equation is $\mathsf Z_t^2=q$, giving $\mathsf Z_t=\pm\sqrt q$ and the **two scalar roots**.
-- If $\mathsf Z_t=0$, then $\tilde{Ζ}=\vec{\mathsf Z}$ is pure and the second equation is $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, giving the **pure family**.
-
-So every root of $qe_t$ is of one of the two types, and the two types are disjoint.
-
-## The Theorem
-
-**Theorem (the fibre over a non-zero complex scalar).** Let $q\in\mathbb{C}^{\times}$. The square roots of $\tilde Q=qe_t$ are exactly
+and write a root as
 
 $$
-\tilde{Ζ}=\pm\sqrt q\,e_t
+\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}.
 $$
 
-and the pure biquaternions $\tilde{Ζ}=\vec{\mathsf Z}$ with $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$. The pure family is a four-real-parameter family and is non-empty.
+The square formula gives
 
-**Proof.** The reduction above shows the two cases and their equations; it remains to count the pure family and check non-emptiness.
+$$
+\tilde{Ζ}^2=\bigl(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})\bigr)e_t+2\mathsf Z_t\vec{\mathsf Z}.
+$$
 
-Write $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$. Then
+Comparing scalar and vector parts with $qe_t$ gives
+
+$$
+2\mathsf Z_t\vec{\mathsf Z}=0,
+\qquad
+\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=q.
+$$
+
+Because $\mathbb{C}$ is a field, the vector equation holds exactly when $\mathsf Z_t=0$ or $\vec{\mathsf Z}=0$. These two cases are disjoint and exhaustive.
+
+## The Scalar Roots
+
+In the first case $\vec{\mathsf Z}=0$, so $\tilde{Ζ}=\mathsf Z_te_t$ is again scalar. The scalar equation becomes
+
+$$
+\mathsf Z_t^2=q.
+$$
+
+Since $q\neq0$, this has the two distinct solutions $\mathsf Z_t=\pm\sqrt q$, and the corresponding roots are
+
+$$
+\tilde{Ζ}=\pm\sqrt q\,e_t.
+$$
+
+They lie on the scalar line. Both satisfy $N=(q)\neq0$ and $B^2=0$, so they belong to the scalar part $\Sigma_{10}^{\mathrm s}$ of the regular non-radial stratum.
+
+## The Pure Roots
+
+In the second case $\mathsf Z_t=0$ and the root is pure: $\tilde{Ζ}=\vec{\mathsf Z}$. The scalar equation becomes
+
+$$
+-(\vec{\mathsf Z},\vec{\mathsf Z})=q,
+\quad\text{or}\quad
+(\vec{\mathsf Z},\vec{\mathsf Z})=-q.
+$$
+
+This is one complex equation in three complex unknown coordinates $\mathsf Z_x,\mathsf Z_y,\mathsf Z_z$. To count its real dimension, write
+
+$$
+\vec{\mathsf Z}=\vec\zeta+i\vec\zeta',
+\qquad \vec\zeta,\vec\zeta'\in\mathbb{R}^3.
+$$
+
+Then
 
 $$
 (\vec{\mathsf Z},\vec{\mathsf Z})
-=(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')+2i(\vec\zeta,\vec\zeta'),
+=(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')
++2i(\vec\zeta,\vec\zeta').
 $$
 
-so the complex equation $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$ is the pair of real equations
+Separating real and imaginary parts turns $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$ into
 
 $$
-(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=-\operatorname{Re}q,\qquad
-(\vec\zeta,\vec\zeta')=-\tfrac12\operatorname{Im}q .
+(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=-\operatorname{Re}q,
+\qquad
+(\vec\zeta,\vec\zeta')=-\tfrac12\operatorname{Im}q.
 $$
 
-Six real unknowns with two real equations give a four-real-parameter set. For $q\neq0$, $\vec{\mathsf Z}=\sqrt{-q}\,\vec e_x$ satisfies $(\vec{\mathsf Z},\vec{\mathsf Z})=\mathsf Z_x^2=-q$, so the family is non-empty. Conversely, each scalar root squares to $q e_t$ and each pure element of the family satisfies $\tilde{Ζ}^2=-(\vec{\mathsf Z},\vec{\mathsf Z})e_t=qe_t$, so all displayed elements are roots. ∎
+These are two real equations in six real unknowns, so the pure roots form a four-real-parameter family. The family is non-empty for every $q\neq0$: taking $\vec{\mathsf Z}=\sqrt{-q}\,\vec e_x$ gives
 
-**Proposition (the scalar roots and the pure roots lie in different strata).** For $q\neq0$:
+$$
+(\vec{\mathsf Z},\vec{\mathsf Z})=\mathsf Z_x^2=(-q\ \text{up to sign})=-q.
+$$
 
-- $\pm\sqrt q\,e_t\in\Sigma_{10}^{\mathrm s}$;
-- every pure root $\tilde{Ζ}=\vec{\mathsf Z}$ with $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$ lies in $\Sigma_{11}$.
+Here $\sqrt{-q}$ denotes either square root of $-q$; both choices work.
 
-**Proof.** For a scalar root $r\,e_t$ with $r=\pm\sqrt q$, $N=r^2=q\neq0$ and $B^2=0$, so it is regular and non-radial and scalar: it lies in $\Sigma_{10}^{\mathrm s}$. For a pure root, $N=B^2=(\vec{\mathsf Z},\vec{\mathsf Z})=-q\neq0$, so it is regular and radial: it lies in $\Sigma_{11}$. ∎
+The pure roots have
 
-## Why the Scalar Line Is Exceptional
+$$
+N(\tilde{Ζ})=B^2(\tilde{Ζ})=(\vec{\mathsf Z},\vec{\mathsf Z})=-q\neq0,
+$$
 
-Three properties separate the scalar line from the non-scalar strata:
+so they are regular and radial, and they are non-scalar because their vector part is non-zero. They lie in $\Sigma_{11}$. Thus the fibre over the scalar $qe_t$ mixes the strata $\Sigma_{10}^{\mathrm s}$ and $\Sigma_{11}$.
 
-1. **The reduction fails.** The elimination $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$ divides by $\vec Q$, which is zero here; the vector equation factorises instead of fixing $\mathsf Z_t$.
-2. **The fibre is positive-dimensional.** The scalar roots are two points, but the pure roots form a four-real-parameter family. The non-scalar fibres are finite.
-3. **The fibre leaves the stratum.** The square root of a scalar $qe_t$ does not have to be a scalar: the pure roots are regular radial, while the radicand is regular non-radial.
+## The Scalar Line Is Exceptional
 
-The two special non-zero scalars $q=+1$ and $q=-1$ are the central values treated in *The Square Roots of One in the Biquaternion Algebra* and *The Square Roots of Minus One in the Biquaternion Algebra*; the value $q=0$ is *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*.
+The scalar line differs from the non-scalar strata in three ways.
+
+First, the non-scalar reduction fails. In that reduction the vector equation is divided by $\vec Q$ to obtain $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. Here $\vec Q=0$, and the vector equation instead factorises into the scalar and pure cases.
+
+Second, a non-zero scalar has a positive-dimensional fibre. The scalar roots are two points, but the pure roots form a four-real-parameter family. Every non-scalar fibre is finite.
+
+Third, the fibre leaves the stratum of the radicand. The radicand $qe_t$ lies in $\Sigma_{10}^{\mathrm s}$, but the pure roots lie in $\Sigma_{11}$, and the scalar roots stay in $\Sigma_{10}^{\mathrm s}$. This is the only locus in the classification where a root does not remain in the stratum of its square.
+
+The special values are treated separately: $q=+1$ in *The Square Roots of One in the Biquaternion Algebra*, $q=-1$ in *The Square Roots of Minus One in the Biquaternion Algebra*, and $q=0$ in *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*. At $q=0$ the scalar roots collapse to $0$, and the pure equation becomes the null-cone equation $(\vec{\mathsf Z},\vec{\mathsf Z})=0$.
 
 ## Worked Examples
 
-**A complex coefficient.** For $\tilde Q=-1+i$ the scalar line applies with $q=-1+i$. The scalar roots are $\pm\sqrt{-1+i}\,e_t$; since
+**A complex coefficient.** Let $q=-1+i$, so $\tilde Q=(-1+i)e_t$. The scalar roots are $\pm\sqrt{-1+i}\,e_t$. Since
 
 $$
-\sqrt{-1+i}=\sqrt{\frac{\sqrt2-1}{2}}+i\sqrt{\frac{\sqrt2+1}{2}},
+\sqrt{-1+i}
+=\sqrt{\frac{\sqrt2-1}{2}}+i\sqrt{\frac{\sqrt2+1}{2}},
 $$
 
 the isolated roots are
 
 $$
-\tilde{Ζ}=\pm\Bigl(\sqrt{\tfrac{\sqrt2-1}{2}}+i\sqrt{\tfrac{\sqrt2+1}{2}}\Bigr)e_t.
+\tilde{Ζ}=\pm\left(\sqrt{\frac{\sqrt2-1}{2}}
++i\sqrt{\frac{\sqrt2+1}{2}}\right)e_t.
 $$
 
-The pure family is $(\vec{\mathsf Z},\vec{\mathsf Z})=1-i$, that is
+The pure family is determined by $(\vec{\mathsf Z},\vec{\mathsf Z})=1-i$, that is
 
 $$
-(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=1,\qquad
-(\vec\zeta,\vec\zeta')=\tfrac12 .
+(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=1,
+\qquad
+(\vec\zeta,\vec\zeta')=\tfrac12.
 $$
 
-Squaring a displayed scalar root gives $-1+i$.
+**A real scalar.** Let $\tilde Q=2e_t$. The scalar roots are $\pm\sqrt2\,e_t$, and the pure family satisfies $(\vec{\mathsf Z},\vec{\mathsf Z})=-2$. It contains, for instance, $\vec{\mathsf Z}=\sqrt2\,\vec e_x$, since
 
-**A real scalar.** For $\tilde Q=2e_t$ the scalar roots are $\pm\sqrt2\,e_t$, and the pure family is $(\vec{\mathsf Z},\vec{\mathsf Z})=-2$, which contains $\vec{\mathsf Z}=\sqrt2\,\vec e_x$; indeed $(\sqrt2\,\vec e_x)^2=-2e_t$, so both pieces square to $2e_t$.
+$$
+(\sqrt2\,\vec e_x)^2=-2e_t.
+$$
+
+Thus both the scalar and the pure pieces square to $2e_t$.
 
 ## Summary
 
-For $q\in\mathbb{C}^{\times}$ the fibre of $\tilde Q=qe_t$ under the squaring map is
+For $q\in\mathbb{C}^{\times}$, the square roots of $qe_t$ are
 
 $$
 S^{-1}(qe_t)=\{\pm\sqrt q\,e_t\}\ \cup\ \{\vec{\mathsf Z}:(\vec{\mathsf Z},\vec{\mathsf Z})=-q\}.
 $$
 
 - The scalar roots are two points in $\Sigma_{10}^{\mathrm s}$.
-- The pure roots form a four-real-parameter family contained in $\Sigma_{11}$.
-- The scalar line is the single locus where the roots of an element do not lie in its stratum, and the single locus where the fibre is positive-dimensional.
-- At $q=0$ the same description gives the scalar root $0$ and the four-parameter pure null cone, that is the whole cone $\Sigma_{00}$; this is the roots-of-zero article.
+- The pure roots form a four-real-parameter family in $\Sigma_{11}$; the family is non-empty for every $q\neq0$.
+- The scalar line is the only locus where the roots of an element do not stay in its stratum, and the only locus where a fibre is positive-dimensional.
+- At $q=0$ the description degenerates to the origin and the pure null cone, which together are the whole square-zero cone $\Sigma_{00}$.
 
 ## Summary of Notation
 
@@ -144,4 +178,5 @@ $$
 - [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for $q=+1$.
 - [The Square Roots of Minus One in the Biquaternion Algebra](the-square-roots-of-minus-one-in-the-biquaternion-algebra.html), for $q=-1$.
 - [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for $q=0$.
-- [The Two Quadratics of the Squaring Map of the Biquaternion Algebra](the-two-quadratics-of-the-squaring-map-of-the-biquaternion-algebra.html), for the root quadratic and the duality with the characteristic quadratic.
+- [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html), for the root quadratic.
+- [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the spectral quadratic and its discriminant.

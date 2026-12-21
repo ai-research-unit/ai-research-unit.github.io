@@ -2,74 +2,133 @@
 
 ## Introduction
 
-This article computes the fibre of the squaring map over a **non-zero nilpotent**: a biquaternion $\tilde Q$ with
+This article computes the square roots of a non-zero nilpotent of the biquaternion algebra. A nilpotent here means an element whose square is zero; a non-zero nilpotent is therefore a non-zero element in the stratum $\Sigma_{00}$. It is a zero divisor, both of its eigenvalues are zero, and it is not invertible.
+
+The question is whether such an element can itself be a square. We first record the shape of the nilpotents, using the square formula, and then attempt to solve $\tilde{Ζ}^2=\tilde Q$ when $\tilde Q$ is one of them. The same reduction as in the non-scalar case will force the scalar part of a root to be non-zero and at the same time force that square to be zero. The two requirements are incompatible, so no root exists. Thus the fibre over every non-zero nilpotent is empty. The origin is the only point of $\Sigma_{00}$ with a non-empty fibre: its fibre is the whole square-zero cone, treated in *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*.
+
+The stratum itself is described in *The Non-Regular Non-Radial Stratum: Nilpotent Elements*; the reduction is that of *The Fibre Classification of the Squaring Map of the Biquaternion Algebra*.
+
+## The Shape of a Nilpotent
+
+Let
 
 $$
-N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2=0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2=0,\qquad \tilde Q\neq0.
+\tilde Q=Q_te_t+\vec Q,\qquad \vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z.
 $$
 
-Such an element lies in $\Sigma_{00}\setminus\{0\}$, the non-regular non-radial stratum minus the origin. It is a non-zero zero divisor, its two eigenvalues are both zero, and its square is zero.
-
-**The result.** The fibre is **empty**: a non-zero nilpotent has **no square root**.
+Its square is
 
 $$
-S^{-1}(\tilde Q)=\varnothing\qquad(\tilde Q\in\Sigma_{00}\setminus\{0\}).
+\tilde Q^2=\bigl(Q_t^2-(\vec Q,\vec Q)\bigr)e_t+2Q_t\vec Q,
 $$
 
-The origin is the unique point of $\Sigma_{00}$ with a non-empty fibre: $S^{-1}(0)=\Sigma_{00}$, the whole square-zero cone, treated in *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*. The non-zero nilpotents are the only elements of the algebra that have no square root.
+where $(\vec Q,\vec Q)=B^2$. For this square to vanish, the scalar and vector parts must vanish separately:
 
-**The mechanism.** The two invariants vanish, so both degenerations of the root quadratic occur at once: the quadratic is $4x^2=0$, with the only solution $x=0$. But a non-scalar radicand forces $\mathsf Z_t\neq0$, so the solution $x=0$ yields no root. The scalar equation and the vector equation are incompatible.
+$$
+Q_t^2-B^2=0,\qquad 2Q_t\vec Q=0.
+$$
 
-**Conventions.** Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$; $\tilde Q=Q_te_t+\vec Q$, $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$, $N=Q_t^2+B^2$, $B^2=Q_x^2+Q_y^2+Q_z^2$.
+If $Q_t$ were non-zero, the second equation would force $\vec Q=0$, and then the first would give $Q_t^2=0$, a contradiction. Hence $Q_t=0$. The first equation then gives $B^2=0$. Conversely, $Q_t=0$ and $B^2=0$ certainly make both components vanish. Thus
 
-## The Criterion for Nilpotence
+$$
+\tilde Q^2=0\quad\Longleftrightarrow\quad Q_t=0\ \text{and}\ B^2=0.
+$$
 
-**Proposition (the square-zero elements).** $\tilde Q^2=0$ if and only if $Q_t=0$ and $B^2=0$. Hence $\Sigma_{00}$ is exactly the set of square-zero elements, and $\Sigma_{00}\setminus\{0\}$ is the set of non-zero nilpotents.
+A non-zero nilpotent therefore has $Q_t=0$, $\vec Q\neq0$, and $(\vec Q,\vec Q)=0$: it is a pure element whose vector part is isotropic. In particular the two invariants are both zero, so $\tilde Q\in\Sigma_{00}$, and for a non-zero nilpotent we are in $\Sigma_{00}\setminus\{0\}$.
 
-**Proof.** From $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$ we get the two equations $Q_t^2-B^2=0$ and $2Q_t\vec Q=0$. If $Q_t\neq0$ the second gives $\vec Q=0$, and then the first gives $Q_t^2=0$, a contradiction. Hence $Q_t=0$, and then the first gives $B^2=0$; conversely $Q_t=0$ and $B^2=0$ give $\tilde Q^2=0$. ∎
+## Attempting a Square Root
 
-## The Theorem
+Suppose now that $\tilde Q$ is a non-zero nilpotent and that there is a root
 
-**Theorem (the fibre over a non-zero nilpotent is empty).** Let $\tilde Q\in\Sigma_{00}$ be non-zero. Then there is no $\tilde{Ζ}\in\mathbb{B}$ with $\tilde{Ζ}^2=\tilde Q$.
+$$
+\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}
+\quad\text{with}\quad
+\tilde{Ζ}^2=\tilde Q.
+$$
 
-**Proof.** Suppose $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ satisfies $\tilde{Ζ}^2=\tilde Q$. Since $\tilde Q$ is non-zero and $Q_t=0$, $\vec Q\neq0$; the vector equation gives $2\mathsf Z_t\vec{\mathsf Z}=\vec Q$, so $\mathsf Z_t\neq0$ and $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$. The scalar equation $\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=Q_t=0$ becomes, after substitution,
+The square of the root is
+
+$$
+\tilde{Ζ}^2=\bigl(\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})\bigr)e_t+2\mathsf Z_t\vec{\mathsf Z}.
+$$
+
+Equating scalar and vector parts with $\tilde Q$ gives
+
+$$
+2\mathsf Z_t\vec{\mathsf Z}=\vec Q,
+\qquad
+\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=Q_t.
+$$
+
+Here $Q_t=0$ and $\vec Q\neq0$. The vector equation forces $\mathsf Z_t\neq0$, and then determines
+
+$$
+\vec{\mathsf Z}=\frac{\vec Q}{2\mathsf Z_t}.
+$$
+
+Substituting into the scalar equation with $Q_t=0$ gives
 
 $$
 \mathsf Z_t^2-\frac{B^2}{4\mathsf Z_t^2}=0.
 $$
 
-With $x=\mathsf Z_t^2$, this is $4x^2-B^2=0$; and $B^2=0$, so $4x^2=0$ and $x=0$, against $\mathsf Z_t\neq0$. No root exists. ∎
+Since $B^2=0$, this reduces to $\mathsf Z_t^2=0$. Over the field $\mathbb{C}$ this forces $\mathsf Z_t=0$, contradicting $\mathsf Z_t\neq0$. Hence no root exists.
 
-**Alternative proof (square-zero obstruction).** If $\tilde Q=\tilde{Ζ}^2$ and $\tilde Q^2=0$, then $\tilde{Ζ}^4=0$. In the matrix model $\mathbb{B}\cong M_2(\mathbb{C})$, a $2\times2$ matrix with fourth power zero is nilpotent, and a nilpotent $2\times2$ matrix has square zero by Cayley--Hamilton; hence $\tilde{Ζ}^2=0$, that is $\tilde Q=0$, contrary to hypothesis. ∎
+Equivalently, in the language of the root quadratic, the substitution $x=\mathsf Z_t^2$ gives
 
-**Remarks.**
+$$
+4x^2-B^2=0.
+$$
 
-- The non-zero nilpotents are the only elements with an empty fibre; every other element is a square, as the image theorem of *The Squaring Map of the Biquaternion Algebra* states.
-- The failure is not that the algebra lacks square roots, but that a square is never a non-zero nilpotent: the image of the squaring map avoids $\Sigma_{00}\setminus\{0\}$.
-- In the potency vocabulary the non-zero nilpotents are the nilpotent stratum $\Sigma_{00}$ minus the origin; the origin is a nilpotent too and its fibre is the whole cone. The distinction between $0$ and the other nilpotents is exactly the difference between the only non-empty fibre over $\Sigma_{00}$ and the empty ones.
+With $B^2=0$ this is $4x^2=0$, whose only solution is $x=0$. An admissible solution must satisfy $x\neq0$, because the reduction divides by $\mathsf Z_t$. Thus the only solution of the quadratic is excluded, and the fibre is empty.
+
+## An Alternative Obstruction
+
+There is also a direct argument from powers. Suppose $\tilde Q=\tilde{Ζ}^2$ with $\tilde Q^2=0$. Then $\tilde{Ζ}^4=0$. In the matrix model $\mathbb{B}\cong M_2(\mathbb{C})$, a $2\times2$ matrix whose fourth power is zero is nilpotent; by Cayley–Hamilton a nilpotent $2\times2$ matrix has square zero. Hence $\tilde{Ζ}^2=0$, that is $\tilde Q=0$, contrary to the hypothesis that $\tilde Q$ is non-zero. This proves the same emptiness without using the scalar–vector reduction.
 
 ## An Example
 
-Take $\tilde Q=\vec e_x+i\vec e_y$. Then $Q_t=0$ and
+Take
 
 $$
-B^2=1+i^2=0,\qquad N=0,
+\tilde Q=\vec e_x+i\vec e_y.
 $$
 
-with $\tilde Q\neq0$; and indeed
+Then $Q_t=0$ and
 
 $$
-(\vec e_x+i\vec e_y)^2=\vec e_x^2+i^2\vec e_y^2+i(\vec e_x\vec e_y+\vec e_y\vec e_x)=-1+1+0=0.
+B^2=1+i^2=0,\qquad N=Q_t^2+B^2=0,
 $$
 
-So $\tilde Q$ is a non-zero nilpotent and has no square root. For comparison, the origin has the fibre $S^{-1}(0)=\Sigma_{00}$, which contains $\tilde Q$ and all its scalar multiples.
+while $\tilde Q\neq0$. Indeed,
+
+$$
+(\vec e_x+i\vec e_y)^2
+=\vec e_x^2+i^2\vec e_y^2+i(\vec e_x\vec e_y+\vec e_y\vec e_x)
+=-1+1+0=0.
+$$
+
+So $\tilde Q$ is a non-zero nilpotent and has no square root. The origin, by contrast, has the whole square-zero cone as its fibre; that cone contains $\tilde Q$ and every complex multiple of it.
+
+## The Position in the Fibre Classification
+
+The non-zero nilpotents are the only elements of $\mathbb{B}$ with empty fibre. Every element outside $\Sigma_{00}\setminus\{0\}$ is a square: the four finite cases and the scalar line exhaust the image. Equivalently, the image of the squaring map is
+
+$$
+\mathbb{B}\setminus(\Sigma_{00}\setminus\{0\}).
+$$
+
+This does not mean that the algebra lacks square roots in some general sense; it means that a square of an element of $\mathbb{B}$ is never a non-zero nilpotent. The obstruction is structural: the square-free part of a square is constrained by the root quadratic.
 
 ## Summary
 
-- $\Sigma_{00}=\{\tilde Q:\tilde Q^2=0\}$ is the square-zero cone; its non-zero points are the nilpotents.
-- For $\tilde Q\in\Sigma_{00}\setminus\{0\}$ the fibre $S^{-1}(\tilde Q)$ is empty.
-- The one non-empty fibre over $\Sigma_{00}$ is $S^{-1}(0)=\Sigma_{00}$, treated in the roots-of-zero article.
-- Equivalently, a square of an element of $\mathbb{B}$ is never a non-zero nilpotent; the image of $S$ is $\mathbb{B}\setminus(\Sigma_{00}\setminus\{0\})$.
+A non-zero nilpotent $\tilde Q$ satisfies $Q_t=0$, $\vec Q\neq0$ and $B^2=(\vec Q,\vec Q)=0$, so $N=0$ and $\tilde Q\in\Sigma_{00}\setminus\{0\}$. The equation $\tilde{Ζ}^2=\tilde Q$ has no solution:
+
+- the vector equation forces $\mathsf Z_t\neq0$;
+- the scalar equation reduces to $\mathsf Z_t^2=0$, because $Q_t=0$ and $B^2=0$;
+- this contradicts $\mathsf Z_t\neq0$.
+
+The only point of $\Sigma_{00}$ with a non-empty fibre is $0$, whose fibre is the whole nilpotent cone $\Sigma_{00}$. Thus the non-zero nilpotents form the empty-fibre locus of the squaring map.
 
 ## Summary of Notation
 
@@ -80,6 +139,7 @@ So $\tilde Q$ is a non-zero nilpotent and has no square root. For comparison, th
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | Vector square, zero |
 | $\Sigma_{00}$ | Non-regular non-radial stratum, the square-zero cone |
 | $\Sigma_{00}\setminus\{0\}$ | The non-zero nilpotents, the empty-fibre locus |
+| $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$ | A hypothetical square root |
 
 ## Further Reading
 
