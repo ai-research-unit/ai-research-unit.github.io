@@ -141,6 +141,21 @@ $$</p>
 $$</p>
 <p>If $\vec Q=0$ then $B^2=0$. Otherwise $\tilde Q$ and $e_t$ are independent, both coefficients vanish, $\digamma_{\mathrm{ptc}}Q_t=1$ and $\digamma_{\mathrm{ptc}}^2\langle\tilde Q\rangle_{\natural}=1$, whence $\langle\tilde Q\rangle_{\natural}=Q_t^2$ and $B^2=Q_t^2-\langle\tilde Q\rangle_{\natural}=0$.</p>
 <p>So every potency forces $B^2=0$ or $\langle\tilde Q\rangle_{\natural}=0$, which proves that $\Sigma_{11}$ is apotent. Conversely each of the other three strata is potent, at the potency written in the table below: on $\Sigma_{00}$ the element is already nilpotent; on $\Sigma_{01}$ one has $\tilde Q^2=2Q_t\tilde Q$ with $Q_t^2=-B^2\neq0$, so $\digamma_{\mathrm{ptc}}=1/(2Q_t)$ makes $\digamma_{\mathrm{ptc}}\tilde Q$ idempotent; on $\Sigma_{10}$ one has $\vec Q^2=-B^2e_t=0$, so $(\tilde Q-Q_te_t)^2=0$ and $\digamma_{\mathrm{ptc}}=1/Q_t$ makes $\digamma_{\mathrm{ptc}}\tilde Q$ unipotent, the scalar $Q_t$ being non-zero because $Q_t^2=\langle\tilde Q\rangle_{\natural}\neq0$.</p>
+<p><strong>Definition (the three shape classes).</strong> The three scaled classes are</p>
+<p>$$
+\mathcal{N}_{\mathrm{nil}}=\{\tilde Q\in\mathbb{B}:\tilde Q^2=0\},
+$$</p>
+<p>$$
+\mathcal{N}_{\mathrm{sid}}=\{\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}:\ \digamma_{\mathrm{scl}}\in\mathbb{C}^{\times},\ \tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},\ \tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}\},
+$$</p>
+<p>$$
+\mathcal{N}_{\mathrm{suni}}=\{Q_tu:\ Q_t\in\mathbb{C}^{\times},\ u\in\mathbb{B},\ (u-e_t)^2=0\},
+$$</p>
+<p>and the fourth class is the apotent set $\mathcal{N}_{\mathrm{apo}}=\{\tilde Q:\text{no }\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}\text{ makes }\digamma_{\mathrm{ptc}}\tilde Q\text{ nilpotent, idempotent or unipotent}\}$. The partition is</p>
+<p>$$
+\boxed{\ \mathbb{B}=\mathcal{N}_{\mathrm{apo}}\ \sqcup\ \mathcal{N}_{\mathrm{sid}}\ \sqcup\ \mathcal{N}_{\mathrm{suni}}\ \sqcup\ \mathcal{N}_{\mathrm{nil}},}
+$$</p>
+<p>with $\mathcal{N}_{\mathrm{apo}}=\Sigma_{11}$, $\mathcal{N}_{\mathrm{sid}}=\Sigma_{01}$, $\mathcal{N}_{\mathrm{suni}}=\Sigma_{10}$ and $\mathcal{N}_{\mathrm{nil}}=\Sigma_{00}$; the four quadrants of the vanishing of $N$ and $B^2$ are the table below.</p>
 <p><strong>The potency table.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -968,7 +983,7 @@ $$
 \begin{pmatrix}\lambda_+\gamma\\\lambda_-\delta\end{pmatrix}.
 $$
 This is the precise statement that the two spinor spaces are the two columns and that multiplication by $\tilde Q$ acts on both by the same diagonal matrix. A general element of $\mathbb{B}$ is not a spinor: its matrix has two nonzero columns, one in each spinor space.</p>
-<h2 id="what-depends-on-math842-and-what-does-not">What Depends on $\tilde Q$ and What Does Not</h2>
+<h2 id="what-depends-on-math853-and-what-does-not">What Depends on $\tilde Q$ and What Does Not</h2>
 <p>The eigenbasis data depend on $\tilde Q$ through its root. The comparison is collected in the table.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -1155,8 +1170,8 @@ $$</p>
 \boxed{\ \Sigma_{11}\cap\mathbb{B}_H=\{\tilde Q\neq0,\ \vec Q\neq0\}\ }
 $$</p>
 <p>The first condition excludes the origin alone; the second excludes the time axis $\mathbb{R}e_t$. The stratum is therefore the complement, in the four-dimensional real space, of a point and a line: it is $\mathbb{R}^4$ with the origin and the whole rest frame removed, and it is connected and open, as it must be.</p>
-<p><strong>The distinguished real slice.</strong> In the real slice of the algebra the scalar part is the frequency and the vector part the momentum, and the slice is $\mathbb{B}_\Psi$. The excluded line $\mathbb{R}e_t$ is the rest frame — non-zero frequency, zero momentum, the scalar line of the scaled unipotent stratum $\Sigma_{10}$ — and the excluded cone $Q_t^2=|\vec q|^2$ is the lightlike case. What remains is the set of <strong>massive states in motion</strong>: a non-zero momentum, and a frequency not on the light cone. This is the regime of <em>The Region of Mass in Motion</em>, and it is exactly the set on which the spectral decomposition and the polar word are both available. On the quaternion slice the same reading is carried by the complement of a point and a line, the cone having collapsed to its apex.</p>
-<p><strong>The indefinite slices.</strong> On $\mathbb{B}_\Psi$, with $Q_t\in\mathbb{R}$ and $\vec Q=i\vec q$, $\vec q\in\mathbb{R}^3$, the invariants are $N=Q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$, so the conditions are $|\vec q|\neq0$ and $Q_t^2\neq|\vec q|^2$: the stratum is the complement of the time axis and of the light cone, with both the timelike and the spacelike regions included. On $\mathbb{B}_\Phi$, with $Q_t=i\omega$ and $\vec Q=\vec q$ real, the two invariants exchange roles and the two excluded sets are the same two sets. On every real slice, therefore, the stratum is open and dense and its complement is the union of a line and a cone; only on $\mathbb{B}_H$ does the norm cone collapse to the single point $0$, while the spectral cone becomes the time axis $\mathbb{R}e_t$, because $N$ and $B^2$ are then sums of squares.</p>
+<p><strong>The distinguished real slice.</strong> In the real slice of the algebra the scalar part is the frequency and the vector part the momentum, and the slice is $\mathbb{B}_\Psi$. The excluded line $\mathbb{R}e_t$ is the rest frame — non-zero frequency, zero momentum, the scalar line of the scaled unipotent stratum $\Sigma_{10}$ — and the excluded cone $Q_t^2=|\vec q'|^2$ is the lightlike case. What remains is the set of <strong>massive states in motion</strong>: a non-zero momentum, and a frequency not on the light cone. This is the regime of <em>The Region of Mass in Motion</em>, and it is exactly the set on which the spectral decomposition and the polar word are both available. On the quaternion slice the same reading is carried by the complement of a point and a line, the cone having collapsed to its apex.</p>
+<p><strong>The indefinite slices.</strong> On $\mathbb{B}_\Psi$, with $Q_t\in\mathbb{R}$ and $\vec Q=i\vec q'$, $\vec q'\in\mathbb{R}^3$, the invariants are $N=Q_t^2-|\vec q'|^2$ and $B^2=-|\vec q'|^2$, so the conditions are $|\vec q'|\neq0$ and $Q_t^2\neq|\vec q'|^2$: the stratum is the complement of the time axis and of the light cone, with both the timelike and the spacelike regions included. On $\mathbb{B}_\Phi$, with $Q_t=i\omega$ and $\vec Q=\vec q$ real, the two invariants exchange roles and the two excluded sets are the same two sets. On every real slice, therefore, the stratum is open and dense and its complement is the union of a line and a cone; only on $\mathbb{B}_H$ does the norm cone collapse to the single point $0$, while the spectral cone becomes the time axis $\mathbb{R}e_t$, because $N$ and $B^2$ are then sums of squares.</p>
 <h2 id="comparison-with-the-other-three-strata">Comparison with the Other three strata</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -1262,58 +1277,279 @@ $$</p>
 =Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\ }
 $$</p>
 <p>with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_+\vec\Pi_{\mathrm{nil},-}+\lambda_-\vec\Pi_{\mathrm{nil},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.</p>
-<h2 id="the-hermitian-subspace">The Hermitian Subspace</h2>
-<p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
+<h2 id="the-hermitian-subspace-and-the-anti-hermitian-subspace">The Hermitian Subspace and the Anti-Hermitian Subspace</h2>
+<p>The two subspaces are the eigenspaces of the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ for the eigenvalues $+1$ and $-1$:</p>
 <p>$$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{*}=\tilde Q\},\qquad
+\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}.
 $$</p>
-<p>so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The two apotency conditions read</p>
+<p>Each has real dimension four. On $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^3$, so</p>
 <p>$$
-|\vec q|\neq0,\qquad q_t^2\neq|\vec q|^2,
+B^2=-|\vec q'|^2,\qquad N=q_t^2-|\vec q'|^2;
 $$</p>
-<p>and therefore</p>
+<p>on $\mathbb{B}_{\Phi}$ it is $\tilde Q=iq'_te_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q\in\mathbb{R}^3$, so</p>
+<p>$$
+B^2=|\vec q|^2,\qquad N=|\vec q|^2-q'_t{}^2.
+$$</p>
+<p>In both spaces the vector square is, up to sign, a sum of three real squares, so $B^2\neq0$ is exactly the non-vanishing of the vector part. Multiplication by $i$ exchanges the two subspaces and negates both invariants, $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$, so it preserves every stratum and carries $\Sigma_{11}\cap\mathbb{B}_{\Psi}$ onto $\Sigma_{11}\cap\mathbb{B}_{\Phi}$; the inverse move is multiplication by $-i$.</p>
+<h3 id="the-hermitian-subspace">The Hermitian Subspace</h3>
+<p>In $\mathbb{B}_{\Psi}$ the conditions $B^2\neq0$ and $N\neq0$ read</p>
+<p>$$
+|\vec q'|\neq0,\qquad q_t^2\neq|\vec q'|^2.
+$$</p>
+<p>Hence</p>
 <p>$$
 \Sigma_{11}\cap\mathbb{B}_{\Psi}
-=\{\tilde Q=q_t e_t+i\vec q:\ \vec q\neq0,\ q_t^2\neq|\vec q|^2\}.
+=\{\tilde Q=q_te_t+i\vec q':\ \vec q'\neq0,\ q_t^2\neq|\vec q'|^2\}.
 $$</p>
 <p>A parametrisation is</p>
 <p>$$
-\tilde Q=q_t e_t+i q\vec u,\qquad q_t\in\mathbb{R},\quad q&gt;0,\quad \vec u\in S^2,\quad q_t\neq\pm q.
+\boxed{\ \tilde Q=q_te_t+iq\vec u,\qquad q_t\in\mathbb{R},\quad q&gt;0,\quad \vec u\in S^2,\quad q_t\neq\pm q.\ }
 $$</p>
-<p>The characteristic polynomial is $X^2-2q_tX+(q_t^2-q^2)=(X-q_t-q)(X-q_t+q)$. The two eigenvalues are the real, distinct, non-zero numbers $q_t\pm q$, so the Hermitian half has real spectrum and is normal.</p>
-<p>Multiplication by $i$ sends this element to</p>
+<p>The parameters are one real number $q_t$, one positive real number $q$ and two real coordinates on the sphere $S^2$, so the intersection has real dimension $4$. The excluded sets are the time axis $q=0$ and the light cone $q_t^2=q^2$, so $\Sigma_{11}\cap\mathbb{B}_{\Psi}$ is the complement of a line and a cone in $\mathbb{R}^4$.</p>
+<p>The characteristic polynomial is</p>
 <p>$$
-i\tilde Q=i q_t e_t-q\vec u\in\mathbb{B}_{\Phi},
+X^2-2q_tX+(q_t^2-q^2)=(X-q_t-q)(X-q_t+q),
 $$</p>
-<p>an element of the anti-Hermitian half with parameters $r_t=q_t$, $r=q$ and axis $-\vec u$. Since</p>
+<p>with the two real, distinct, non-zero eigenvalues $\lambda_\pm=q_t\pm q$. The element is Hermitian, and the spectral idempotents</p>
 <p>$$
-N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)
 $$</p>
-<p>the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{11}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four strata. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
-<h2 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h2>
-<p>In $\mathbb{B}_{\Phi}$ the element has the form</p>
+<p>are again Hermitian and orthogonal; explicitly</p>
 <p>$$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+\tilde Q=(q_t+q)\,\tfrac12(e_t+i\vec u)+(q_t-q)\,\tfrac12(e_t-i\vec u).
 $$</p>
-<p>so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions read</p>
+<p>Thus the Hermitian slice is the normal slice: it consists of the elements with real spectrum and an orthogonal eigenbasis for the Hermitian form.</p>
+<h3 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h3>
+<p>In $\mathbb{B}_{\Phi}$ the conditions $B^2\neq0$ and $N\neq0$ read</p>
 <p>$$
-|\vec r|\neq0,\qquad r_t^2\neq|\vec r|^2,
+|\vec q|\neq0,\qquad q'_t{}^2\neq|\vec q|^2.
 $$</p>
-<p>and therefore</p>
+<p>Hence</p>
 <p>$$
 \Sigma_{11}\cap\mathbb{B}_{\Phi}
-=\{\tilde Q=i r_t e_t+\vec r:\ \vec r\neq0,\ r_t^2\neq|\vec r|^2\}.
+=\{\tilde Q=iq'_te_t+\vec q:\ \vec q\neq0,\ q'_t{}^2\neq|\vec q|^2\}.
 $$</p>
 <p>A parametrisation is</p>
 <p>$$
-\tilde Q=i r_t e_t+r\vec u,\qquad r_t\in\mathbb{R},\quad r&gt;0,\quad \vec u\in S^2,\quad r_t\neq\pm r.
+\boxed{\ \tilde Q=iq'_te_t+r\vec u,\qquad q'_t\in\mathbb{R},\quad r&gt;0,\quad \vec u\in S^2,\quad q'_t\neq\pm r.\ }
 $$</p>
-<p>The characteristic polynomial is $X^2-2ir_tX+(r^2-r_t^2)$, with roots $i(r_t\pm r)$. The two eigenvalues are purely imaginary, distinct and non-zero.</p>
-<p>Multiplication by $-i$ returns the element to the Hermitian subspace,</p>
+<p>Again there are four real parameters. The characteristic polynomial is</p>
 <p>$$
--i\tilde Q=r_t e_t+i r(-\vec u),
+X^2-2iq'_tX+(r^2-q'_t{}^2)=\bigl(X-i(q'_t+r)\bigr)\bigl(X-i(q'_t-r)\bigr),
 $$</p>
-<p>with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by $i$ carries the Hermitian half to this half. The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
+<p>with the two purely imaginary, distinct, non-zero eigenvalues $i(q'_t\pm r)$. The spectral idempotents are Hermitian,</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u),\qquad
+\tilde Q=i(q'_t+r)\,\tfrac12(e_t-i\vec u)+i(q'_t-r)\,\tfrac12(e_t+i\vec u).
+$$</p>
+<h2 id="the-centre-subspace-and-the-vector-subspace">The Centre Subspace and the Vector Subspace</h2>
+<p>The two subspaces are the eigenspaces of the quaternion conjugation ${}^{\natural}$ for $+1$ and $-1$:</p>
+<p>$$
+\mathbb{B}_{C}=\{\tilde Q:\tilde Q^{\natural}=\tilde Q\}=\mathbb{C}e_t,\qquad
+\mathbb{B}_{V}=\{\tilde Q:\tilde Q^{\natural}=-\tilde Q\}=\{\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\}.
+$$</p>
+<p>They are complementary, of real dimensions $2$ and $6$. On the centre $B^2=0$ and $N=Q_t^2$; on the vector subspace $Q_t=0$ and $N=B^2$.</p>
+<h3 id="the-centre-subspace">The Centre Subspace</h3>
+<p>On $\mathbb{B}_{C}$ the element is $\tilde Q=Q_te_t$ with $Q_t\in\mathbb{C}$, so $B^2=0$. The condition $B^2\neq0$ therefore fails everywhere, and</p>
+<p>$$
+\Sigma_{11}\cap\mathbb{B}_{C}=\varnothing.
+$$</p>
+<p>The centre meets only the two strata of the non-radial cone: $\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{C}^{\times}e_t$, the scalar line of the scaled unipotents, and $\Sigma_{00}\cap\mathbb{B}_{C}=\{0\}$. Its matrices are the scalar matrices $Q_t\mathrm I_4$ and $Q_t\mathrm I_2$.</p>
+<h3 id="the-vector-subspace">The Vector Subspace</h3>
+<p>On $\mathbb{B}_{V}$ the element is $\tilde Q=\vec Q$ with $\vec Q\in\mathbb{C}^3$, $Q_t=0$, so $N=B^2$. The two conditions reduce to the single condition $B^2=\vec Q\cdot\vec Q\neq0$, and</p>
+<p>$$
+\Sigma_{11}\cap\mathbb{B}_{V}=\{\vec Q\in\mathbb{C}^3:\ \vec Q\cdot\vec Q\neq0\}.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\boxed{\ \tilde Q=B\,\vec U,\qquad B\in\mathbb{C}^{\times},\quad \vec U\in\mathbb{C}^3,\quad \vec U\cdot\vec U=1,\ }
+$$</p>
+<p>with the twofold redundancy $(B,\vec U)\sim(-B,-\vec U)$ removed by fixing one branch of the square root of $B^2$. Equivalently, writing $\vec Q=\vec\alpha+i\vec\beta$ with $\vec\alpha,\vec\beta\in\mathbb{R}^3$,</p>
+<p>$$
+B^2=\bigl(|\vec\alpha|^2-|\vec\beta|^2\bigr)+2i\,\vec\alpha\cdot\vec\beta\neq0,
+$$</p>
+<p>so the excluded set is the complex cone $\{|\vec\alpha|=|\vec\beta|,\ \vec\alpha\perp\vec\beta\}$ of real dimension $4$. The intersection has complex dimension $3$ and real dimension $6$: the vector subspace of real dimension $6$ minus the isotropic cone of real dimension $4$.</p>
+<p>The characteristic polynomial is $X^2+B^2$, with the two distinct non-zero eigenvalues $\lambda_\pm=\pm iB$. The spectral idempotents are</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec U),
+$$</p>
+<p>and $\tilde Q=B\vec U=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$.</p>
+<h2 id="the-quaternion-subspace-and-the-anti-quaternion-subspace">The Quaternion Subspace and the Anti-Quaternion Subspace</h2>
+<p>The two subspaces are the fixed and anti-fixed spaces of the coefficient conjugation $\bar{\cdot}$:</p>
+<p>$$
+\mathbb{B}_{H}=\{\tilde Q:\bar{\tilde Q}=\tilde Q\},\qquad
+\mathbb{B}_{iH}=\{\tilde Q:\bar{\tilde Q}=-\tilde Q\}=i\mathbb{B}_{H}.
+$$</p>
+<p>Each has real dimension four. On $\mathbb{B}_{H}$ the coordinates $q_t,q_x,q_y,q_z$ are real, so $B^2=|\vec q|^2$ and $N=q_t^2+|\vec q|^2$; on $\mathbb{B}_{iH}$ the element is $i(r_te_t+\vec r)$ with real coordinates, so $B^2=-|\vec r|^2$ and $N=-(r_t^2+|\vec r|^2)$. In both spaces the two invariants are sums of squares, with a sign, so $B^2\neq0$ is the non-vanishing of the vector part and $N\neq0$ follows from it. Multiplication by $i$ exchanges the two subspaces and preserves every stratum.</p>
+<h3 id="the-quaternion-subspace">The Quaternion Subspace</h3>
+<p>In $\mathbb{B}_{H}$ the conditions $B^2\neq0$, $N\neq0$ read $|\vec q|^2\neq0$ and $q_t^2+|\vec q|^2\neq0$; the second is automatic from the first. Hence</p>
+<p>$$
+\Sigma_{11}\cap\mathbb{B}_{H}=\{\tilde Q=q_te_t+\vec q:\ q_t\in\mathbb{R},\ \vec q\in\mathbb{R}^3\setminus\{0\}\}=\mathbb{B}_{H}\setminus\mathbb{R}e_t.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\boxed{\ \tilde Q=q_te_t+r\vec u,\qquad q_t\in\mathbb{R},\quad r&gt;0,\quad \vec u\in S^2,\ }
+$$</p>
+<p>of real dimension $4$. The complement in $\mathbb{B}_{H}$ is the time axis $\mathbb{R}e_t$, which is $\Sigma_{10}\cap\mathbb{B}_{H}$: the rest frame. The characteristic polynomial is $X^2-2q_tX+(q_t^2+r^2)$, with the complex conjugate eigenvalues $q_t\pm ir$, distinct and non-zero.</p>
+<h3 id="the-anti-quaternion-subspace">The Anti-Quaternion Subspace</h3>
+<p>In $\mathbb{B}_{iH}$ the conditions read $|\vec r|^2\neq0$ and $r_t^2+|\vec r|^2\neq0$, the second again automatic. Hence</p>
+<p>$$
+\Sigma_{11}\cap\mathbb{B}_{iH}=\{i(r_te_t+\vec r):\ r_t\in\mathbb{R},\ \vec r\in\mathbb{R}^3\setminus\{0\}\}=i\mathbb{B}_{H}\setminus i\mathbb{R}e_t.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\boxed{\ \tilde Q=i(r_te_t+r\vec u),\qquad r_t\in\mathbb{R},\quad r&gt;0,\quad \vec u\in S^2,\ }
+$$</p>
+<p>of real dimension $4$. The characteristic polynomial is $X^2-2ir_tX-(r_t^2+r^2)$, with the eigenvalues $ir_t\pm r$, distinct and non-zero. The complement in $i\mathbb{B}_{H}$ is $i\mathbb{R}e_t=\Sigma_{10}\cap\mathbb{B}_{iH}$.</p>
+<h2 id="the-three-matrix-representations">The Three Matrix Representations</h2>
+<p>The three matrix models are the axis-free left regular matrix $L_{\mathrm{axf}}(\tilde Q)$ in the coefficient basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the compressed $2\times2$ Pauli image $A=\mathsf M_2(\tilde Q)$, and the repeated $4\times4$ Pauli left matrix $L(\tilde Q)=\mathrm I_2\otimes A$. The right matrices $R_{\mathrm{axf}}(\tilde Q)$ and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ have the same trace, determinant, characteristic polynomial, rank and spectrum as their left counterparts. In every model the invariants of the element are the coefficients of the characteristic polynomial: $\operatorname{tr}L_{\mathrm{axf}}=4Q_t$, $\det L_{\mathrm{axf}}=N^2$, $\operatorname{tr}A=2Q_t$, $\det A=N$, and</p>
+<p>$$
+\chi_{L_{\mathrm{axf}}}(X)=\chi_{L(\tilde Q)}(X)=\bigl(X^2-2Q_tX+N\bigr)^2,\qquad \chi_A(X)=X^2-2Q_tX+N.
+$$</p>
+<h3 id="the-math1224-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<p>In the coefficient basis the left regular matrix is</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+Q_t&amp;-Q_x&amp;-Q_y&amp;-Q_z\\
+Q_x&amp;Q_t&amp;-Q_z&amp;Q_y\\
+Q_y&amp;Q_z&amp;Q_t&amp;-Q_x\\
+Q_z&amp;-Q_y&amp;Q_x&amp;Q_t
+\end{pmatrix}.
+$$</p>
+<p>For $\tilde Q\in\Sigma_{11}$ one has $N=Q_t^2+B^2\neq0$ and $B^2\neq0$. The characteristic polynomial is</p>
+<p>$$
+(X-\lambda_+)^2(X-\lambda_-)^2,\qquad \lambda_\pm=Q_t\pm iB,
+$$</p>
+<p>the trace is $4Q_t$, the determinant is $N^2=\lambda_+^2\lambda_-^2\neq0$, and the matrix has rank four. It is semisimple, with minimal polynomial $(X-\lambda_+)(X-\lambda_-)$, and it decomposes as</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=\lambda_+L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},+})+\lambda_-L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},-}).
+$$</p>
+<p>The two spectral projectors $L_{\mathrm{axf}}(\tilde\Pi_{\mathrm{id},\pm})$ each have trace $2$, rank $2$, determinant $0$ and characteristic polynomial $X^2(X-1)^2$.</p>
+<h3 id="the-math1239-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
+<p>The compressed Pauli image is</p>
+<p>$$
+A=\mathsf M_2(\tilde Q)=
+\begin{pmatrix}
+Q_t-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;Q_t+iQ_z
+\end{pmatrix},
+\qquad \det A=N,\quad \operatorname{tr}A=2Q_t.
+$$</p>
+<p>On $\Sigma_{11}$ the characteristic polynomial is</p>
+<p>$$
+X^2-2Q_tX+N=(X-\lambda_+)(X-\lambda_-),
+$$</p>
+<p>with the two distinct non-zero roots $\lambda_\pm=Q_t\pm iB$. The matrix is invertible, of rank two, semisimple, with minimal polynomial $(X-\lambda_+)(X-\lambda_-)$; it is diagonalisable, and its spectral projectors are</p>
+<p>$$
+P_\pm=\frac{A-\lambda_\mp\mathrm I_2}{\lambda_\pm-\lambda_\mp}=\mathsf M_2(\tilde\Pi_{\mathrm{id},\pm}),\qquad A=\lambda_+P_++\lambda_-P_-.
+$$</p>
+<h3 id="the-math1246-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
+<p>The repeated $4\times4$ Pauli left matrix is</p>
+<p>$$
+L(\tilde Q)=\mathrm I_2\otimes A=
+\begin{pmatrix}
+a&amp;b&amp;0&amp;0\\
+c&amp;d&amp;0&amp;0\\
+0&amp;0&amp;a&amp;b\\
+0&amp;0&amp;c&amp;d
+\end{pmatrix},
+\qquad
+a=Q_t-iQ_z,\quad b=-iQ_x-Q_y,\quad c=-iQ_x+Q_y,\quad d=Q_t+iQ_z.
+$$</p>
+<p>For $\tilde Q\in\Sigma_{11}$ its characteristic polynomial is $(X-\lambda_+)^2(X-\lambda_-)^2$, its determinant is $N^2\neq0$, its rank is four, and</p>
+<p>$$
+L(\tilde Q)=\lambda_+(\mathrm I_2\otimes P_+)+\lambda_-(\mathrm I_2\otimes P_-).
+$$</p>
+<p>The right matrix $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ has the same properties, with the eigenvalues $\lambda_\pm$ each of multiplicity two.</p>
+<h3 id="the-matrix-forms-in-the-subspaces">The Matrix Forms in the Subspaces</h3>
+<p>Substituting the coordinates of the six subspaces into the displays above, with $\vec q'=(q'_x,q'_y,q'_z)$ and $\vec q=(q_x,q_y,q_z)$ real, gives the following forms. In every row $L(\tilde Q)=\mathrm I_2\otimes A$ and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$; $R_{\mathrm{axf}}$ is obtained from $L_{\mathrm{axf}}$ by the transpose-and-signs identity of <em>$M_4(\mathbb{C})$ Axis-Free Representation</em>.</p>
+<p><strong>Hermitian.</strong> With $Q_t=q_t\in\mathbb{R}$ and $Q_k=iq'_k$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+q_t&amp;-iq'_x&amp;-iq'_y&amp;-iq'_z\\
+iq'_x&amp;q_t&amp;-iq'_z&amp;iq'_y\\
+iq'_y&amp;iq'_z&amp;q_t&amp;-iq'_x\\
+iq'_z&amp;-iq'_y&amp;iq'_x&amp;q_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+q_t+q'_z&amp;q'_x-iq'_y\\
+q'_x+iq'_y&amp;q_t-q'_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{11}$ one has $\vec q'\neq0$ and $q_t\neq\pm|\vec q'|$; the matrix $A$ is Hermitian with the real eigenvalues $q_t\pm|\vec q'|$.</p>
+<p><strong>Anti-Hermitian.</strong> With $Q_t=iq'_t$ and $Q_k=q_k$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+iq'_t&amp;-q_x&amp;-q_y&amp;-q_z\\
+q_x&amp;iq'_t&amp;-q_z&amp;q_y\\
+q_y&amp;q_z&amp;iq'_t&amp;-q_x\\
+q_z&amp;-q_y&amp;q_x&amp;iq'_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+iq'_t-iq_z&amp;-iq_x-q_y\\
+-iq_x+q_y&amp;iq'_t+iq_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{11}$ one has $\vec q\neq0$ and $q'_t\neq\pm|\vec q|$; the matrix $A$ is anti-Hermitian with the purely imaginary eigenvalues $i(q'_t\pm|\vec q|)$.</p>
+<p><strong>Centre.</strong> With $Q_t\in\mathbb{C}$ and $\vec Q=0$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I_4,\qquad A=Q_t\mathrm I_2.
+$$</p>
+<p>The centre meets no point of $\Sigma_{11}$.</p>
+<p><strong>Vector.</strong> With $Q_t=0$ and $\vec Q\in\mathbb{C}^3$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+0&amp;-Q_x&amp;-Q_y&amp;-Q_z\\
+Q_x&amp;0&amp;-Q_z&amp;Q_y\\
+Q_y&amp;Q_z&amp;0&amp;-Q_x\\
+Q_z&amp;-Q_y&amp;Q_x&amp;0
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;iQ_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{11}$ one has $B^2\neq0$; both matrices are trace-free, with the eigenvalues $\pm iB$, and $\det L_{\mathrm{axf}}=B^4$, $\det A=B^2$.</p>
+<p><strong>Quaternion.</strong> With $q_t,q_k\in\mathbb{R}$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+q_t&amp;-q_x&amp;-q_y&amp;-q_z\\
+q_x&amp;q_t&amp;-q_z&amp;q_y\\
+q_y&amp;q_z&amp;q_t&amp;-q_x\\
+q_z&amp;-q_y&amp;q_x&amp;q_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+q_t-iq_z&amp;-iq_x-q_y\\
+-iq_x+q_y&amp;q_t+iq_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{11}$ one has $\vec q\neq0$, and $A$ splits as $q_t\mathrm I_2$ plus an anti-Hermitian traceless matrix.</p>
+<p><strong>Anti-quaternion.</strong> With $Q_t=ir_t$ and $Q_k=ir_k$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+i\begin{pmatrix}
+r_t&amp;-r_x&amp;-r_y&amp;-r_z\\
+r_x&amp;r_t&amp;-r_z&amp;r_y\\
+r_y&amp;r_z&amp;r_t&amp;-r_x\\
+r_z&amp;-r_y&amp;r_x&amp;r_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+ir_t+r_z&amp;r_x-ir_y\\
+r_x+ir_y&amp;ir_t-r_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{11}$ one has $\vec r\neq0$, and $A$ splits as $ir_t\mathrm I_2$ plus a Hermitian traceless matrix.</p>
 <h2 id="summary">Summary</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -1344,8 +1580,12 @@ $$</p>
 <td>$Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$; the conditions are $N\neq0$ and $B^2\neq0$</td>
 </tr>
 <tr>
-<td>real slices</td>
-<td>on $\mathbb{B}_H$: $\{\tilde Q\neq0,\ \vec Q\neq0\}$; on $\mathbb{B}_\Psi,\mathbb{B}_\Phi$: off the time axis and off the light cone</td>
+<td>subspaces</td>
+<td>$\mathbb{B}_{\Psi}$: $q_te_t+iq\vec u$ with $q_t\neq\pm q$; $\mathbb{B}_{\Phi}$: $iq'_te_t+r\vec u$ with $q'_t\neq\pm r$; $\mathbb{B}_{C}$: empty; $\mathbb{B}_{V}$: $B\vec U$ with $B^2\neq0$; $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$: all elements with non-zero vector part</td>
+</tr>
+<tr>
+<td>matrix models</td>
+<td>$L_{\mathrm{axf}}$ and $L=\mathrm I_2\otimes A$ have eigenvalues $\lambda_\pm$ each twice, determinant $N^2$, rank $4$; $A$ has eigenvalues $\lambda_\pm$, determinant $N$, rank $2$; all are semisimple</td>
 </tr>
 <tr>
 <td>geometry</td>
@@ -1465,7 +1705,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\vec\zeta,\vec\zeta'$</td>
-<td>the real and imaginary parts of the root, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$, with $|\vec\zeta'|^2=|\vec\zeta|^2+1$, $\vec\zeta\perp\vec\zeta'$</td>
+<td>the real and imaginary parts of the root, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$, with $\lvert\vec\zeta'\rvert^2=\lvert\vec\zeta\rvert^2+1$, $\vec\zeta\perp\vec\zeta'$</td>
 </tr>
 <tr>
 <td>$q_{\mathrm r}$; $q_{\mathrm r2},q_{\mathrm r3}$</td>
@@ -1476,8 +1716,8 @@ $$</p>
 <td>the four Peirce coordinates: $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_H$; $\mathbb{B}_\Psi$, $\mathbb{B}_\Phi$</td>
-<td>the quaternion slice of real coefficients; the Hermitian and anti-Hermitian slices</td>
+<td>$\mathbb{B}_H$, $\mathbb{B}_{iH}$; $\mathbb{B}_\Psi$, $\mathbb{B}_\Phi$; $\mathbb{B}_C$, $\mathbb{B}_V$</td>
+<td>the quaternion and anti-quaternion subspaces; the Hermitian and anti-Hermitian subspaces; the centre and vector subspaces</td>
 </tr>
 </tbody>
 </table></div>

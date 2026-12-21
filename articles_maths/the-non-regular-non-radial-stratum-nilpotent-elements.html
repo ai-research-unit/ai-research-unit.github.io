@@ -321,38 +321,230 @@ $$</p>
 \boxed{\ \vec X=\frac12(\vec e_x-i\vec e_y),\qquad \vec X\in f\mathbb{B}e,\quad \vec X^2=0\ }
 $$</p>
 <p>gives $e\tilde Qe=0$, $e\tilde Qf=\tilde Q$, $f\tilde Qe=0$, $f\tilde Qf=0$.</p>
-<p><strong>The matrix image.</strong> Under the defining representation $\mathsf M_2(\tilde Q)=Q_tI_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ of <em>Matrix Representations Conventions</em>, the standard nilpotent is</p>
+<p><strong>The matrix image.</strong> In the compressed representation of <em>Matrix Representations Conventions</em>,</p>
 <p>$$
-\mathsf M_2(\vec e_x+i\vec e_y)=-i\sigma_1+\sigma_2=\begin{pmatrix}0&amp;-2i\\0&amp;0\end{pmatrix},
+\mathsf M_2(\tilde Q)=\begin{pmatrix}Q_t-iQ_z&amp;-iQ_x-Q_y\\-iQ_x+Q_y&amp;Q_t+iQ_z\end{pmatrix},
+$$</p>
+<p>the standard nilpotent is</p>
+<p>$$
+\mathsf M_2(\vec e_x+i\vec e_y)=\begin{pmatrix}0&amp;-2i\\0&amp;0\end{pmatrix},
 \qquad
 \mathsf M_2(\tilde Q)=\begin{pmatrix}0&amp;-2i\digamma_{\mathrm{scl}}\\0&amp;0\end{pmatrix}.
 $$</p>
 <p>It is trace-free and singular, of rank one, and conjugate to $\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}=J_2(0)$; in $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices, since trace zero and determinant zero give the characteristic polynomial $X^2$ and conversely. The product of §<em>Multiplication</em> is the matrix product, $\mathsf M_2(\vec e_x+i\vec e_y)\,\mathsf M_2(\vec e_x-i\vec e_y)=\begin{pmatrix}-4&amp;0\\0&amp;0\end{pmatrix}=\mathsf M_2(-2e_t-2i\vec e_z)$.</p>
-<h2 id="the-hermitian-subspace">The Hermitian Subspace</h2>
-<p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
+<h2 id="the-hermitian-subspace-and-the-anti-hermitian-subspace">The Hermitian Subspace and the Anti-Hermitian Subspace</h2>
+<p>The two subspaces are the eigenspaces of the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ for the eigenvalues $+1$ and $-1$:</p>
 <p>$$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{*}=\tilde Q\},\qquad
+\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}.
 $$</p>
-<p>so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The condition $B^2=0$ forces $\vec q=0$, and then $N=0$ forces $q_t=0$. Hence</p>
+<p>Each has real dimension four. On $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^3$, so</p>
+<p>$$
+B^2=-|\vec q'|^2,\qquad N=q_t^2-|\vec q'|^2;
+$$</p>
+<p>on $\mathbb{B}_{\Phi}$ it is $\tilde Q=iq'_te_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q\in\mathbb{R}^3$, so</p>
+<p>$$
+B^2=|\vec q|^2,\qquad N=|\vec q|^2-q'_t{}^2.
+$$</p>
+<p>In both spaces $B^2$ is, up to sign, a sum of three real squares, so $B^2=0$ forces the vector part to vanish. Multiplication by $i$ exchanges the two subspaces and negates both invariants, $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$, so it preserves every stratum.</p>
+<h3 id="the-hermitian-subspace">The Hermitian Subspace</h3>
+<p>In $\mathbb{B}_{\Psi}$ the condition $B^2=0$ is $|\vec q'|^2=0$, so $\vec q'=0$; then $N=0$ is $q_t^2=0$, so $q_t=0$. Hence</p>
 <p>$$
 \Sigma_{00}\cap\mathbb{B}_{\Psi}=\{0\}.
 $$</p>
-<p>The parametrisation is the single point $q_t=0$, $\vec q=0$: the origin is the only Hermitian nilpotent. Multiplication by $i$ fixes it, $i\cdot0=0$. Since</p>
-<p>$$
-N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
-$$</p>
-<p>the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{00}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four strata. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
-<h2 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h2>
-<p>In $\mathbb{B}_{\Phi}$ the element has the form</p>
-<p>$$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
-$$</p>
-<p>so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The condition $B^2=0$ forces $\vec r=0$, and then $N=0$ forces $r_t=0$. Hence</p>
+<p>The origin is the only Hermitian nilpotent. Since $\tilde Q=\tilde Q^{*}$ together with $\tilde Q^2=0$ forces $\tilde Q=0$ (a Hermitian square-zero element would have $N=\tilde Q^{\natural}\tilde Q$ vanish, and on $\mathbb{B}_{\Psi}$ the norm is definite), no non-zero nilpotent lies in this subspace. Multiplication by $i$ fixes the origin.</p>
+<h3 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h3>
+<p>In $\mathbb{B}_{\Phi}$ the condition $B^2=0$ is $|\vec q|^2=0$, so $\vec q=0$; then $N=0$ is $q'_t{}^2=0$, so $q'_t=0$. Hence</p>
 <p>$$
 \Sigma_{00}\cap\mathbb{B}_{\Phi}=\{0\}.
 $$</p>
-<p>The parametrisation is again the single point $r_t=0$, $\vec r=0$: the origin is the only anti-Hermitian nilpotent. Every non-zero nilpotent therefore has both a Hermitian and an anti-Hermitian part; it is mixed. Multiplication by $-i$ also fixes the origin.</p>
-<p>The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
+<p>The origin is the only anti-Hermitian nilpotent. Every non-zero nilpotent has both a Hermitian and an anti-Hermitian part, $\tilde Q=\tfrac12(\tilde Q+\tilde Q^{*})+\tfrac12(\tilde Q-\tilde Q^{*})$, and it is mixed; neither part can vanish, for a Hermitian or anti-Hermitian nilpotent is zero.</p>
+<h2 id="the-centre-subspace-and-the-vector-subspace">The Centre Subspace and the Vector Subspace</h2>
+<p>The two subspaces are the eigenspaces of the quaternion conjugation ${}^{\natural}$ for $+1$ and $-1$:</p>
+<p>$$
+\mathbb{B}_{C}=\{\tilde Q:\tilde Q^{\natural}=\tilde Q\}=\mathbb{C}e_t,\qquad
+\mathbb{B}_{V}=\{\tilde Q:\tilde Q^{\natural}=-\tilde Q\}=\{\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\}.
+$$</p>
+<p>On the centre $B^2=0$ and $N=Q_t^2$; on the vector subspace $Q_t=0$ and $N=B^2$.</p>
+<h3 id="the-centre-subspace">The Centre Subspace</h3>
+<p>On $\mathbb{B}_{C}$ the element is $\tilde Q=Q_te_t$ with $Q_t\in\mathbb{C}$. Then $B^2=0$ and $N=Q_t^2$, so the condition $N=0$ is $Q_t=0$. Hence</p>
+<p>$$
+\Sigma_{00}\cap\mathbb{B}_{C}=\{0\}.
+$$</p>
+<p>The origin is the only nilpotent on the centre; every non-zero scalar is in $\Sigma_{10}$.</p>
+<h3 id="the-vector-subspace">The Vector Subspace</h3>
+<p>On $\mathbb{B}_{V}$ the element is $\tilde Q=\vec Q$ with $\vec Q\in\mathbb{C}^3$ and $Q_t=0$, so $N=B^2$. The two conditions $N=0$ and $B^2=0$ collapse to the single condition $B^2=0$:</p>
+<p>$$
+\Sigma_{00}\cap\mathbb{B}_{V}=\{\vec Q\in\mathbb{C}^3:\ \vec Q\cdot\vec Q=0\}.
+$$</p>
+<p>Conversely, every element of $\Sigma_{00}$ has scalar part $Q_t=0$: from $B^2=0$ and $N=Q_t^2+B^2=0$ one gets $Q_t^2=0$. Hence</p>
+<p>$$
+\boxed{\ \Sigma_{00}=\mathbb{B}_{V}\cap\{B^2=0\}=\{\vec Q\in\mathbb{C}^3:\ Q_x^2+Q_y^2+Q_z^2=0\}.\ }
+$$</p>
+<p>The nilpotent stratum <em>is</em> the isotropic cone of the vector subspace: it is contained in $\mathbb{B}_{V}$ and equals the whole fibre of $B^2=0$ there. A parametrisation is</p>
+<p>$$
+\boxed{\ \tilde Q=r(\vec u+i\vec u_\perp),\qquad r\geq0,\quad \vec u,\vec u_\perp\in S^2,\quad \vec u\perp\vec u_\perp.\ }
+$$</p>
+<p>The complex cone has complex dimension $2$ and real dimension $4$; its singular locus is the origin, because the gradient $2(0,\vec Q)$ of $B^2$ vanishes only at $\vec Q=0$. The other five subspaces meet it only at the origin.</p>
+<h2 id="the-quaternion-subspace-and-the-anti-quaternion-subspace">The Quaternion Subspace and the Anti-Quaternion Subspace</h2>
+<p>The two subspaces are the fixed and anti-fixed spaces of the coefficient conjugation $\bar{\cdot}$:</p>
+<p>$$
+\mathbb{B}_{H}=\{\tilde Q:\bar{\tilde Q}=\tilde Q\},\qquad
+\mathbb{B}_{iH}=\{\tilde Q:\bar{\tilde Q}=-\tilde Q\}=i\mathbb{B}_{H}.
+$$</p>
+<p>On $\mathbb{B}_{H}$ the coordinates $q_t,q_x,q_y,q_z$ are real, so $B^2=|\vec q|^2$ and $N=q_t^2+|\vec q|^2$; on $\mathbb{B}_{iH}$ the element is $i(r_te_t+\vec r)$ with real coordinates, so $B^2=-|\vec r|^2$ and $N=-(r_t^2+|\vec r|^2)$.</p>
+<h3 id="the-quaternion-subspace">The Quaternion Subspace</h3>
+<p>In $\mathbb{B}_{H}$ the norm is $N=q_t^2+|\vec q|^2$, a sum of four real squares, so $N=0$ forces $q_t=0$ and $\vec q=0$. Hence</p>
+<p>$$
+\Sigma_{00}\cap\mathbb{B}_{H}=\{0\}.
+$$</p>
+<p>The real quaternion algebra has no non-zero nilpotent: it is a division algebra, and the norm vanishes only at the origin.</p>
+<h3 id="the-anti-quaternion-subspace">The Anti-Quaternion Subspace</h3>
+<p>In $\mathbb{B}_{iH}$ the norm is $N=-(r_t^2+|\vec r|^2)$, a negative sum of four real squares, so $N=0$ again forces $r_t=0$ and $\vec r=0$. Hence</p>
+<p>$$
+\Sigma_{00}\cap\mathbb{B}_{iH}=\{0\}.
+$$</p>
+<p>Thus the nilpotent stratum lies entirely in the vector subspace $\mathbb{B}_{V}$; on the Hermitian, anti-Hermitian, quaternion, anti-quaternion and centre subspaces it degenerates to its apex. A non-zero nilpotent needs both a real and an imaginary vector component, of equal norm and perpendicular, and is therefore a genuinely complex object.</p>
+<h2 id="the-three-matrix-representations">The Three Matrix Representations</h2>
+<p>The three matrix models are the axis-free left regular matrix $L_{\mathrm{axf}}(\tilde Q)$ in the coefficient basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the compressed $2\times2$ Pauli image $A=\mathsf M_2(\tilde Q)$, and the repeated $4\times4$ Pauli left matrix $L(\tilde Q)=\mathrm I_2\otimes A$. The right matrices $R_{\mathrm{axf}}(\tilde Q)$ and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ have the same trace, determinant, characteristic polynomial, rank and spectrum as their left counterparts. In every model the invariants of the element are the coefficients of the characteristic polynomial: $\operatorname{tr}L_{\mathrm{axf}}=4Q_t$, $\det L_{\mathrm{axf}}=N^2$, $\operatorname{tr}A=2Q_t$, $\det A=N$, and</p>
+<p>$$
+\chi_{L_{\mathrm{axf}}}(X)=\chi_{L(\tilde Q)}(X)=\bigl(X^2-2Q_tX+N\bigr)^2,\qquad \chi_A(X)=X^2-2Q_tX+N.
+$$</p>
+<h3 id="the-math526-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<p>In the coefficient basis the left regular matrix is</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+Q_t&amp;-Q_x&amp;-Q_y&amp;-Q_z\\
+Q_x&amp;Q_t&amp;-Q_z&amp;Q_y\\
+Q_y&amp;Q_z&amp;Q_t&amp;-Q_x\\
+Q_z&amp;-Q_y&amp;Q_x&amp;Q_t
+\end{pmatrix}.
+$$</p>
+<p>For $\tilde Q\in\Sigma_{00}$ one has $Q_t=0$, $N=0$, $B^2=0$ and $\tilde Q^2=0$, so</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)^2=0.
+$$</p>
+<p>Its trace is zero, its determinant is zero, its characteristic polynomial is $X^4$, and its rank is two for $\tilde Q\neq0$ and zero at the origin. On the non-zero stratum the minimal polynomial is $X^2$; at the origin it is $X$. The two-sided ideal generated by $L_{\mathrm{axf}}(\tilde Q)$ is the left ideal $\mathbb{B}\tilde Q$ of complex dimension two.</p>
+<h3 id="the-math540-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
+<p>The compressed Pauli image is</p>
+<p>$$
+A=\mathsf M_2(\tilde Q)=
+\begin{pmatrix}
+Q_t-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;Q_t+iQ_z
+\end{pmatrix},
+\qquad \det A=N,\quad \operatorname{tr}A=2Q_t.
+$$</p>
+<p>For $\tilde Q\in\Sigma_{00}$ one has $Q_t=0$, $\det A=0$, $\operatorname{tr}A=0$, and</p>
+<p>$$
+A^2=0
+$$</p>
+<p>by Cayley–Hamilton. The characteristic polynomial is $X^2$, the matrix is singular, and its rank is one for $\tilde Q\neq0$ and zero at the origin. In $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices: trace zero and determinant zero give the characteristic polynomial $X^2$, and conversely. Every non-zero $A$ is conjugate to the Jordan block $J_2(0)=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$. For the standard nilpotent $\tilde Q=\digamma_{\mathrm{scl}}(\vec e_x+i\vec e_y)$,</p>
+<p>$$
+A=\begin{pmatrix}0&amp;-2i\digamma_{\mathrm{scl}}\\0&amp;0\end{pmatrix}.
+$$</p>
+<h3 id="the-math555-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
+<p>The repeated $4\times4$ Pauli left matrix is</p>
+<p>$$
+L(\tilde Q)=\mathrm I_2\otimes A=
+\begin{pmatrix}
+a&amp;b&amp;0&amp;0\\
+c&amp;d&amp;0&amp;0\\
+0&amp;0&amp;a&amp;b\\
+0&amp;0&amp;c&amp;d
+\end{pmatrix},
+\qquad
+a=Q_t-iQ_z,\quad b=-iQ_x-Q_y,\quad c=-iQ_x+Q_y,\quad d=Q_t+iQ_z.
+$$</p>
+<p>For $\tilde Q\in\Sigma_{00}$ one has $A^2=0$, so $L(\tilde Q)=\mathrm I_2\otimes A$ has $L(\tilde Q)^2=0$, trace zero, determinant zero, characteristic polynomial $X^4$, and rank two for $\tilde Q\neq0$, with minimal polynomial $X^2$; at the origin the rank is zero and the minimal polynomial is $X$. The right matrix $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ has the same properties.</p>
+<h3 id="the-matrix-forms-in-the-subspaces">The Matrix Forms in the Subspaces</h3>
+<p>Substituting the coordinates of the six subspaces into the displays above, with $\vec q'=(q'_x,q'_y,q'_z)$ and $\vec q=(q_x,q_y,q_z)$ real, gives the following forms. In every row $L(\tilde Q)=\mathrm I_2\otimes A$ and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$.</p>
+<p><strong>Hermitian.</strong> With $Q_t=q_t\in\mathbb{R}$ and $Q_k=iq'_k$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+q_t&amp;-iq'_x&amp;-iq'_y&amp;-iq'_z\\
+iq'_x&amp;q_t&amp;-iq'_z&amp;iq'_y\\
+iq'_y&amp;iq'_z&amp;q_t&amp;-iq'_x\\
+iq'_z&amp;-iq'_y&amp;iq'_x&amp;q_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+q_t+q'_z&amp;q'_x-iq'_y\\
+q'_x+iq'_y&amp;q_t-q'_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{00}$ one has $q_t=0$ and $\vec q'=0$: both matrices are zero.</p>
+<p><strong>Anti-Hermitian.</strong> With $Q_t=iq'_t$ and $Q_k=q_k$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+iq'_t&amp;-q_x&amp;-q_y&amp;-q_z\\
+q_x&amp;iq'_t&amp;-q_z&amp;q_y\\
+q_y&amp;q_z&amp;iq'_t&amp;-q_x\\
+q_z&amp;-q_y&amp;q_x&amp;iq'_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+iq'_t-iq_z&amp;-iq_x-q_y\\
+-iq_x+q_y&amp;iq'_t+iq_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{00}$ one has $q'_t=0$ and $\vec q=0$: both matrices are zero.</p>
+<p><strong>Centre.</strong> With $Q_t\in\mathbb{C}$ and $\vec Q=0$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I_4,\qquad A=Q_t\mathrm I_2.
+$$</p>
+<p>On $\Sigma_{00}$ one has $Q_t=0$: both matrices are zero.</p>
+<p><strong>Vector.</strong> With $Q_t=0$ and $\vec Q\in\mathbb{C}^3$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+0&amp;-Q_x&amp;-Q_y&amp;-Q_z\\
+Q_x&amp;0&amp;-Q_z&amp;Q_y\\
+Q_y&amp;Q_z&amp;0&amp;-Q_x\\
+Q_z&amp;-Q_y&amp;Q_x&amp;0
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;iQ_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{00}$ one has $\vec Q\cdot\vec Q=0$; both matrices are trace-free, $A^2=0$ and $L_{\mathrm{axf}}^2=0$, with rank one and two respectively for $\vec Q\neq0$, and zero at the origin. Since $\Sigma_{00}\subset\mathbb{B}_{V}$, these are the matrix forms of the whole stratum.</p>
+<p><strong>Quaternion.</strong> With $q_t,q_k\in\mathbb{R}$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+q_t&amp;-q_x&amp;-q_y&amp;-q_z\\
+q_x&amp;q_t&amp;-q_z&amp;q_y\\
+q_y&amp;q_z&amp;q_t&amp;-q_x\\
+q_z&amp;-q_y&amp;q_x&amp;q_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+q_t-iq_z&amp;-iq_x-q_y\\
+-iq_x+q_y&amp;q_t+iq_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{00}$ one has $q_t=q_x=q_y=q_z=0$: both matrices are zero.</p>
+<p><strong>Anti-quaternion.</strong> With $Q_t=ir_t$ and $Q_k=ir_k$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+i\begin{pmatrix}
+r_t&amp;-r_x&amp;-r_y&amp;-r_z\\
+r_x&amp;r_t&amp;-r_z&amp;r_y\\
+r_y&amp;r_z&amp;r_t&amp;-r_x\\
+r_z&amp;-r_y&amp;r_x&amp;r_t
+\end{pmatrix},
+\qquad
+A=\begin{pmatrix}
+ir_t+r_z&amp;r_x-ir_y\\
+r_x+ir_y&amp;ir_t-r_z
+\end{pmatrix}.
+$$</p>
+<p>On $\Sigma_{00}$ one has $r_t=r_x=r_y=r_z=0$: both matrices are zero.</p>
 <h2 id="summary">Summary</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -401,6 +593,14 @@ $$</p>
 <tr>
 <td>spectrum</td>
 <td>$\{0\}$, minimal polynomial $X^2$</td>
+</tr>
+<tr>
+<td>subspaces</td>
+<td>$\mathbb{B}_{V}$: the whole stratum, $\vec Q\cdot\vec Q=0$; $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$, $\mathbb{B}_{C}$, $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$: only the origin</td>
+</tr>
+<tr>
+<td>matrix models</td>
+<td>$L_{\mathrm{axf}}^2=0$ and $L^2=0$ with characteristic polynomial $X^4$, rank $2$; $A^2=0$ with characteristic polynomial $X^2$, rank $1$; all zero at the origin</td>
 </tr>
 <tr>
 <td>multiplication</td>
@@ -487,6 +687,8 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
+<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for $\Sigma_{11}$, the generic stratum that avoids both cones.</li>
+<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the stratum $\Sigma_{10}$ and its Jordan part.</li>
 <li><a href="regularity-and-non-regularity-in-the-biquaternion-algebra.html">Regularity and Non-Regularity in the Biquaternion Algebra</a>, for the quaternionic norm, the null cone and its pure and non-pure strata.</li>
 <li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the stratum as a whole: the equation, the three strata, the geometry and the Jordan basis.</li>
 <li><a href="the-peirce-index-as-a-pair-of-weights.html">The Peirce Index as a Pair of Weights</a>, for the mixed Peirce units $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3})$ at a declared axis.</li>

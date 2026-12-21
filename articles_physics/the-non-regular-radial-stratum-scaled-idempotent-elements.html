@@ -596,9 +596,9 @@ $$</p>
 <h2 id="the-hermitian-subspace">The Hermitian Subspace</h2>
 <p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
 <p>$$
-\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+\tilde Q=q_t e_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3,
 $$</p>
-<p>so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $N=0$ and $B^2\neq0$ give $q_t\neq0$ and $\vec q=q_t\vec u$ with $\vec u\in S^2$. Hence</p>
+<p>so $B^2=-|\vec q'|^2$ and $N=q_t^2-|\vec q'|^2$. The conditions $N=0$ and $B^2\neq0$ give $q_t\neq0$ and $\vec q'=q_t\vec u$ with $\vec u\in S^2$. Hence</p>
 <p>$$
 \Sigma_{01}\cap\mathbb{B}_{\Psi}
 =\{q_t(e_t+i\vec u):\ q_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
@@ -626,25 +626,25 @@ $$</p>
 <h2 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h2>
 <p>In $\mathbb{B}_{\Phi}$ the element has the form</p>
 <p>$$
-\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+\tilde Q=i q'_t e_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
 $$</p>
-<p>so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $N=0$ and $B^2\neq0$ give $r_t\neq0$ and $\vec r=r_t\vec u$ with $\vec u\in S^2$. Hence</p>
+<p>so $B^2=|\vec q|^2$ and $N=|\vec q|^2-q'_t{}^2$. The conditions $N=0$ and $B^2\neq0$ give $q'_t\neq0$ and $\vec q=q'_t\vec u$ with $\vec u\in S^2$. Hence</p>
 <p>$$
 \Sigma_{01}\cap\mathbb{B}_{\Phi}
-=\{r_t(i e_t+\vec u):\ r_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
+=\{q'_t(i e_t+\vec u):\ q'_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
 $$</p>
 <p>A parametrisation is</p>
 <p>$$
-\tilde Q=r_t(i e_t+\vec u),\qquad r_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.
+\tilde Q=q'_t(i e_t+\vec u),\qquad q'_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.
 $$</p>
 <p>The normal form is</p>
 <p>$$
-\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2ir_t\in i\mathbb{R}^{\times},\qquad
+\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2iq'_t\in i\mathbb{R}^{\times},\qquad
 \tilde\Pi_{\mathrm{id}}=\frac{1}{2}(e_t-i\vec u),\qquad
 \tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},
 $$</p>
-<p>with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2ir_t,0\}$ and $B^2=r_t^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.</p>
-<p>If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian, then $i\tilde Q=(ic)\tilde\Pi_{\mathrm{id}}$: multiplication by $i$ keeps the Hermitian projector and moves the coefficient from $\mathbb{R}^{\times}$ to $i\mathbb{R}^{\times}$ (in the displayed parametrisations the axis changes sign). Equivalently, from the Hermitian parametrisation, $i q_t(e_t+i\vec u)=q_t(i e_t-\vec u)$; from the anti-Hermitian parametrisation, $i r_t(i e_t+\vec u)=-r_t(e_t-i\vec u)$. The identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
+<p>with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2iq'_t,0\}$ and $B^2=q'_t{}^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.</p>
+<p>If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian, then $i\tilde Q=(ic)\tilde\Pi_{\mathrm{id}}$: multiplication by $i$ keeps the Hermitian projector and moves the coefficient from $\mathbb{R}^{\times}$ to $i\mathbb{R}^{\times}$ (in the displayed parametrisations the axis changes sign). Equivalently, from the Hermitian parametrisation, $i q_t(e_t+i\vec u)=q_t(i e_t-\vec u)$; from the anti-Hermitian parametrisation, $i q'_t(i e_t+\vec u)=-q'_t(e_t-i\vec u)$. The identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
 <h2 id="the-material-slice">The Material Slice</h2>
 <p>The material part of this stratum is read in <a href="the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion.html">The Non-Regular Radial Stratum in the Material Sector: Massless in Motion</a>.</p>
 <h2 id="the-informational-slice">The Informational Slice</h2>
