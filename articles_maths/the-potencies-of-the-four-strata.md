@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This article develops the notion of **potency** in the biquaternion algebra in general. An element is potent when some non-zero scalar multiple of it is one of the basic shapes of the algebra — nilpotent, idempotent or unipotent — and apotent when no multiple is. The shapes, their scaled versions and the reciprocal coefficient that produces them are introduced one at a time, in the order in which they arise from the square.
+This article develops the notion of **potency** in the biquaternion algebra in general. The shapes that give the potencies their names — the nilpotent, the idempotent and the unipotent — are introduced one at a time, in the order in which they arise from the square; the potencies themselves are then assigned to the elements.
 
-Only after the general vocabulary is in place does the article apply it to the four strata of regularity and radiality, introduced in *Introduction to the Four Strata of Regularity and Radiality*. The theorem of §*The Potency of Each Stratum* then proves which potency each stratum carries, and that every element has exactly one.
+Only after the general vocabulary is in place does the article apply it to the four strata of regularity and radiality, introduced in *Introduction to the Four Strata of Regularity and Radiality*. The theorem of §*The Potency of Each Stratum* proves that each stratum is exactly one potency class, and hence that every element has exactly one potency.
 
 The individual conditions are *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*; the comparison of the two conditions is *Relations between the N Norm and the Regular and Radial Strata*; the shapes themselves are treated in *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Product of Two Unipotent Elements and Its Spectrum*.
 
@@ -12,23 +12,29 @@ The individual conditions are *Regularity and Non-Regularity in the Biquaternion
 
 ## Potency
 
-**Definition (shapes).** Let $\tilde Q\in\mathbb{B}$. The **shapes** of the algebra are:
+**Definition (the potencies).** Let $\tilde Q\in\mathbb{B}$.
 
-- $\tilde Q$ is **nilpotent** when $\tilde Q^2=0$;
-- $\tilde Q$ is **idempotent** when $\tilde Q^2=\tilde Q$;
-- $\tilde Q$ is **unipotent** when $(\tilde Q-e_t)^2=0$.
+- **Nilpotents.** The element $\tilde Q$ is a nilpotent when $\tilde Q^2=0$.
+- **Idempotents.** The element $\tilde Q$ is an idempotent when $\tilde Q^2=\tilde Q$ and $\tilde Q\notin\{0,e_t\}$.
+- **Scaled idempotents.** The element $\tilde Q$ is a scaled idempotent when $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\in\mathbb{C}^\times$, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$.
+- **Unipotents.** The element $\tilde Q$ is a unipotent when $(\tilde Q-e_t)^2=0$.
+- **Scaled unipotents.** The element $\tilde Q$ is a scaled unipotent when $\tilde Q=\alpha u$ with $\alpha\in\mathbb{C}^\times$ and $(u-e_t)^2=0$.
+- **Apotents.** The element $\tilde Q$ is apotent when no non-zero scalar multiple of $\tilde Q$ is a nilpotent, an idempotent or a unipotent.
 
-**Definition (scaled shapes and potency).**
+**Definition (the optional subscript).** When the potency is relevant, it is written as a subscript on the generic element, in the order `nil`, `id`, `sid`, `uni`, `sun`, `apo`:
 
-- $\tilde Q$ is a **scaled idempotent** when $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\in\mathbb{C}^\times$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$;
-- $\tilde Q$ is a **scaled unipotent** when $\tilde Q=\alpha u$ with $\alpha\in\mathbb{C}^\times$ and $u$ a unipotent, $(u-e_t)^2=0$;
-- $\tilde Q$ is a **scaled nilpotent** when $\tilde Q=\alpha n$ with $\alpha\in\mathbb{C}^\times$ and $n$ nilpotent. Since $\tilde Q^2=\alpha^2n^2$, the scaled nilpotents are exactly the nilpotents: nilpotency is homogeneous.
+$$
+\tilde Q_{\mathrm{nil}},\qquad
+\tilde Q_{\mathrm{id}},\qquad
+\tilde Q_{\mathrm{sid}},\qquad
+\tilde Q_{\mathrm{uni}},\qquad
+\tilde Q_{\mathrm{sun}},\qquad
+\tilde Q_{\mathrm{apo}} .
+$$
 
-The scalar $\alpha$ is the **coefficient** of the shape in the element. It is read from the element: the next sections give $\alpha=Q_t$ on the scaled unipotent class and $\alpha=2Q_t$ on the scaled idempotent class.
+The subscript is optional: the untagged $\tilde Q$ is the same element, with the potency unasserted. The order is sector, potency, sign, index: $\tilde Q_{\Psi,\mathrm{id}}$, $\tilde Q_{\mathrm{id},\pm}$, $\tilde Q_{\mathrm{nil},ij}$.
 
-**Definition (potent and apotent).** A **potency** of $\tilde Q$ is a non-zero scalar $\alpha^{-1}$ such that $\alpha^{-1}\tilde Q$ is one of the shapes — nilpotent, idempotent or unipotent. The scalar $\alpha^{-1}$ is the **rescaling scalar**, the reciprocal of the coefficient. The element $\tilde Q$ is **potent** when it has a potency, and **apotent** when it has none, that is, when no non-zero scalar multiple of $\tilde Q$ is nilpotent, idempotent or unipotent.
-
-**Remark (the qualifiers).** The shapes in the definition are read in the plain sense, and the trivial members are assigned once. The origin is nilpotent, and it is excluded from the scaled idempotents by $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$ and from the scaled unipotents by $\alpha\neq0$ together with $u\neq0$. It is therefore nilpotent and not scaled idempotent or scaled unipotent. The identity $e_t$ is idempotent and unipotent; it is excluded from the scaled idempotents by $\tilde\Pi_{\mathrm{id}}\neq e_t$, and it is a unipotent of the unipotent class, hence a scaled unipotent at $\alpha=1$. A scalar multiple $\alpha e_t$ with $\alpha\neq0$ is a scaled unipotent. The apotent definition quantifies over all three shapes without qualifier, the trivial members $0$ and $e_t$ included.
+**The coefficient and the rescaling scalar.** The scalar $\alpha$ is the **coefficient** of the shape in the element. It is read from the element: $\alpha=Q_t$ on the scaled unipotent class and $\alpha=2Q_t$ on the scaled idempotent class. The **rescaling scalar** is $\alpha^{-1}$, the scalar with $\alpha^{-1}\tilde Q$ equal to the shape. The word *potency* names a tag, never the scalar.
 
 **Remark (the three approaches).** Nilpotency, idempotency and unipotency are not three copies of one notion: each reads the square of the element in a different way. The nilpotent reads $\tilde Q^2=0$, a repeated root at zero; the idempotent reads $\tilde Q^2=\tilde Q$, the pair $\{1,0\}$; the unipotent reads $(\tilde Q-e_t)^2=0$, the repeated pair $\{1,1\}$. Scaling the element does not disturb the first — the nilpotents form a cone — while it moves an idempotent off the pair $\{1,0\}$ and a unipotent off $\{1,1\}$, which is why the two scaled classes are introduced and the nilpotent class is not.
 
@@ -38,7 +44,7 @@ The scalar $\alpha$ is the **coefficient** of the shape in the element. It is re
 
 (i) If $\tilde Q$ is nilpotent, then $Q_t=0$ and $B^2=0$.
 
-(ii) If $\tilde\Pi_{\mathrm{id}}$ is a non-trivial idempotent, then its scalar part is $\tfrac12$ and $B^2(\tilde\Pi_{\mathrm{id}})=-\tfrac14$.
+(ii) If $\tilde\Pi_{\mathrm{id}}$ is an idempotent, then its scalar part is $\tfrac12$ and $B^2(\tilde\Pi_{\mathrm{id}})=-\tfrac14$.
 
 (iii) If $u$ is unipotent, then its scalar part is $1$ and $B^2(u)=0$.
 
@@ -66,7 +72,7 @@ Recall the four strata $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$, $\Sigma_{10}=\{N\neq
 
 (d) $\tilde Q\in\Sigma_{00}$ if and only if $\tilde Q$ is nilpotent.
 
-In particular every element of each stratum has exactly one potency.
+In particular every element of each stratum has exactly one class potency.
 
 *Proof.*
 
@@ -78,11 +84,11 @@ $$
 \tilde Q^2=2Q_t\tilde Q-Ne_t=2Q_t\tilde Q .
 $$
 
-Put $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$. Then $\tilde\Pi_{\mathrm{id}}^2=\tilde Q^2/(4Q_t^2)=\tilde Q/(2Q_t)=\tilde\Pi_{\mathrm{id}}$, and its scalar part is $\tfrac12$, so $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$. Thus $\tilde Q=(2Q_t)\tilde\Pi_{\mathrm{id}}$ is a scaled idempotent. Conversely, if $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent, then by Lemma (ii) the scalar part of $\tilde Q$ is $\alpha/2$ and $B^2(\tilde Q)=\alpha^2(-1/4)\neq0$; hence $N(\tilde Q)=(\alpha/2)^2-\alpha^2/4=0$, so $\tilde Q\in\Sigma_{01}$.
+Put $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$. Then $\tilde\Pi_{\mathrm{id}}^2=\tilde Q^2/(4Q_t^2)=\tilde Q/(2Q_t)=\tilde\Pi_{\mathrm{id}}$, and its scalar part is $\tfrac12$, so $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$. Thus $\tilde Q=(2Q_t)\tilde\Pi_{\mathrm{id}}$ is a scaled idempotent. Conversely, if $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent, then by Lemma (ii) the scalar part of $\tilde Q$ is $\alpha/2$ and $B^2(\tilde Q)=\alpha^2(-1/4)\neq0$; hence $N(\tilde Q)=(\alpha/2)^2-\alpha^2/4=0$, so $\tilde Q\in\Sigma_{01}$.
 
 **(b).** If $\tilde Q\in\Sigma_{10}$, then $N\neq0$ and $B^2=0$, so $Q_t^2=N\neq0$ and $Q_t\neq0$. Write $\tilde Q=Q_te_t+\vec Q$; then $\vec Q^2=-B^2e_t=0$. Put $u=\tilde Q/Q_t=e_t+\vec Q/Q_t$. Then $u-e_t=\vec Q/Q_t$ has square $\vec Q^2/Q_t^2=0$, so $u$ is unipotent and $\tilde Q=Q_tu$ is a scaled unipotent. Conversely, if $\tilde Q=\alpha u$ with $\alpha\neq0$ and $u$ unipotent, then by Lemma (iii) the scalar part of $\tilde Q$ is $\alpha$ and $B^2(\tilde Q)=\alpha^2B^2(u)=0$; hence $N(\tilde Q)=\alpha^2\neq0$, so $\tilde Q\in\Sigma_{10}$.
 
-**(a).** By (b), (c) and (d), every element of $\Sigma_{10}$, $\Sigma_{01}$ and $\Sigma_{00}$ is a non-zero multiple of a shape (a unipotent, an idempotent, a nilpotent), so it is potent and not apotent. If $\tilde Q\in\Sigma_{11}$, no non-zero multiple of $\tilde Q$ can lie in $\Sigma_{10}$, $\Sigma_{01}$ or $\Sigma_{00}$: multiplication by a non-zero scalar $\alpha$ multiplies $N$ and $B^2$ by $\alpha^2$, so it preserves both predicates, and every shape lies in one of those three strata by (b), (c), (d). Hence no non-zero multiple of $\tilde Q$ is nilpotent, idempotent or unipotent, and $\tilde Q$ is apotent. Conversely, if $\tilde Q$ is apotent, then it is not nilpotent, not a scaled idempotent and not a scaled unipotent, so by (b), (c), (d) it lies in none of $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$, hence in $\Sigma_{11}$. $\square$
+**(a).** By (b), (c) and (d), every element of $\Sigma_{10}$, $\Sigma_{01}$ and $\Sigma_{00}$ is a non-zero multiple of a shape (a unipotent, an idempotent, a nilpotent), so it lies in one of the three non-apotent classes. If $\tilde Q\in\Sigma_{11}$, no non-zero multiple of $\tilde Q$ can lie in $\Sigma_{10}$, $\Sigma_{01}$ or $\Sigma_{00}$: multiplication by a non-zero scalar $\alpha$ multiplies $N$ and $B^2$ by $\alpha^2$, so it preserves both predicates, and every shape lies in one of those three strata by (b), (c), (d). Hence no non-zero multiple of $\tilde Q$ is nilpotent, idempotent or unipotent, and $\tilde Q$ is apotent. Conversely, if $\tilde Q$ is apotent, then it is not nilpotent, not a scaled idempotent and not a scaled unipotent, so by (b), (c), (d) it lies in none of $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$, hence in $\Sigma_{11}$. $\square$
 
 **Corollary (the partition by potency).** The potency classes are disjoint and exhaust the algebra:
 
@@ -113,18 +119,20 @@ On $\Sigma_{10}$ one has $\alpha=Q_t\neq0$; on $\Sigma_{01}$ one has $\alpha=2Q_
 
 ## Summary
 
-The shapes of the biquaternion algebra are the nilpotents ($\tilde Q^2=0$), the idempotents ($\tilde Q^2=\tilde Q$) and the unipotents ($(\tilde Q-e_t)^2=0$). An element is potent when some non-zero multiple of it is one of them, that is, when it is a scaled idempotent, a scaled unipotent or a nilpotent; it is apotent when no multiple is.
+Every element of $\mathbb{B}$ has one potency: apotent, nilpotent, scaled idempotent or scaled unipotent; `id` and `uni` mark the idempotents and the unipotents themselves. $0$ is nilpotent only, and $e_t$ is scaled unipotent only; neither is ever idempotent in the potency sense.
 
-Applied to the four strata: the elements of $\Sigma_{11}$ are apotent, the elements of $\Sigma_{10}$ are scaled unipotent, the elements of $\Sigma_{01}$ are scaled idempotent, and the elements of $\Sigma_{00}$ are nilpotent. The four classes are disjoint and exhaust $\mathbb{B}$.
+Applied to the four strata: the elements of $\Sigma_{11}$ are apotent, the elements of $\Sigma_{10}$ are scaled unipotent, the elements of $\Sigma_{01}$ are scaled idempotent, and the elements of $\Sigma_{00}$ are nilpotent.
 
 ## Summary of Notation
 
-| symbol | meaning |
+| tag | potency |
 |---|---|
-| $\tilde Q^2=0$ | nilpotent |
-| $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$ | scaled idempotent |
-| $\tilde Q=\alpha u$, $(u-e_t)^2=0$ | scaled unipotent |
-| no non-zero scalar multiple is a shape | apotent |
+| $\mathrm{nil}$ | nilpotent |
+| $\mathrm{id}$ | idempotent |
+| $\mathrm{sid}$ | scaled idempotent |
+| $\mathrm{uni}$ | unipotent |
+| $\mathrm{sun}$ | scaled unipotent |
+| $\mathrm{apo}$ | apotent |
 | $\alpha$ | coefficient of the shape in the element |
 | $\alpha^{-1}$ | rescaling scalar |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | apotent, scaled unipotent, scaled idempotent, nilpotent classes |
