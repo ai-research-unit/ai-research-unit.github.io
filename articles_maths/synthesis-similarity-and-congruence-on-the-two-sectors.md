@@ -66,9 +66,9 @@ The following table records the functions fixed by each action:
 | $H$ | yes | in general no |
 | $\mathrm{Kr}$ | yes | yes |
 | spectrum | yes | in general no |
-| $P$ | no in general | no in general |
+| $P$ | yes | no in general (yes iff $Q^{*}=Q^{-1}$) |
 
-The preservation of $\mathrm{Kr}$ by $\mathrm{Sd}_Q$ follows from the restriction rule: $\mathrm{Kr}=N$ on $\mathbb{B}_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb{B}_\Phi$, and $\mathrm{Sd}_Q$ preserves each sector and $N$. The table is the reason the two actions are not interchangeable. A congruence can move the scalar part, $H$ and the spectrum while preserving the norm; a $*$-unitary similarity fixes the scalar part, $H$, $\mathrm{Kr}$ and the spectrum.
+The preservation of $\mathrm{Kr}$ by $\mathrm{Sd}_Q$ follows from the restriction rule: $\mathrm{Kr}=N$ on $\mathbb{B}_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb{B}_\Phi$, and $\mathrm{Sd}_Q$ preserves each sector and $N$. The entry for $P$: $\mathrm{Ad}_U$ is an algebra automorphism fixing $2\,\mathrm{Sc}$, so it preserves $P(X,Y)=2\,\mathrm{Sc}(XY)$; for $\mathrm{Sd}_Q$, $P(\mathrm{Sd}_Q X,\mathrm{Sd}_Q Y)=2\,\mathrm{Sc}(QXYQ^{*})$, which equals $P(X,Y)$ for all $X,Y$ exactly when $Q$ is unitary. The table is the reason the two actions are not interchangeable. A congruence can move the scalar part, $H$ and the spectrum while preserving the norm; a $*$-unitary similarity fixes the scalar part, $H$, $\mathrm{Kr}$, $P$ and the spectrum.
 
 ## Orbits and Frames
 

@@ -49,10 +49,10 @@ $$
 Thus
 
 $$
-\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}/\!\sim,
+\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\},
 $$
 
-where the equivalence identifies $(p_0,\vec n)$ with $(-p_0,-\vec n)$; the two sheets are $p_0>0$ and $p_0<0$. Under the central $i$,
+with the parametrisation bijective (the coordinate $p_0$ is recovered from the $e_t$-coefficient and $\vec n$ from $\vec p/p_0$); the two sheets are $p_0>0$ and $p_0<0$. Under the central $i$,
 
 $$
 J(X)=iX=-2p_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),

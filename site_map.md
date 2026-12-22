@@ -198,6 +198,8 @@
 
 #### [Material Theory](site_map/maths-material-theory.html)
 
+#### [Informational-Material Synthesis](site_map/maths-informational-material-synthesis.html)
+
 ### [PART VI : CATALOGUES](maths.html#part-vi-catalogues)
 
 #### [Catalogue of Algebra](site_map/maths-catalogue-of-algebra.html)

@@ -5015,6 +5015,84 @@
 <a href="articles_maths/the-matrix-algebras-material-sector.html">The Matrix Algebras Material Sector</a>
 <!-- $A^-=\mathfrak{so}(n)$; the determinant form on the skew matrices; the rank strata and the orbits. -->
 
+## Informational-Material Synthesis
+
+<!-- the general informational-material synthesis: the pair of sectors $A^+$ and $A^-$ of an algebra with involution compared, the exchange between the sectors, the forms and norms on the two sectors, the spectrum and symmetric functions, the invariant identity, similarity and congruence, the null cones, the idempotents and the squaring map, and what transfers between the two sector theories; the particular case is the series Informational-Material Synthesis on Biquaternions in Part VIII. The entries below are the general articles; the instance articles are listed at the end of the category. -->
+
+### The Two Sectors
+
+<a href="articles_maths/informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a>
+<!-- lead: the pair $(A^+,A^-)$ of an algebra with involution; the standing hypotheses; the comparison questions; the division of labour with Material Theory and Informational Theory; the guide to the series. -->
+
+<a href="articles_maths/the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>
+<!-- a real-linear isomorphism $J$ exchanging $A^+$ and $A^-$ and anticommuting with $\sigma$; the canonical exchange $J=L_j$ for a central anti-fixed $j$ with $j^2=-1$; the action on the sectors, the trace and the discriminant. -->
+
+<a href="articles_maths/the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>
+<!-- the lemma: if $\sigma$ is an isometry of $H$ then $A^+\perp_H A^-$ and $A=A^+\oplus_H A^-$; if $\sigma$ is an isometry of $N$ then $A^+\perp_N A^-$; the positive definiteness of the restrictions and the radical in the degenerate case. -->
+
+### Forms and Norms Compared
+
+<a href="articles_maths/the-forms-and-norms-of-the-two-sectors-compared.html">The Forms and Norms of the Two Sectors Compared</a>
+<!-- the restrictions $N^\pm$ and $H^\pm$ and their polar forms; the companions $P(x,y)=\tau(xy)$ and $\mathrm{Kr}(x,y)=H(J_0x,y)$; the collapse signs $P=\pm H$ and $\mathrm{Kr}=\pm N$ on a sector; the norms. -->
+
+<a href="articles_maths/the-inertias-and-signatures-of-the-two-sectors.html">The Inertias and Signatures of the Two Sectors</a>
+<!-- the inertias $(p_\pm,q_\pm)$ of $N^\pm$ and the positive definiteness of $H^\pm$; the relation of the two inertias to the ambient inertia; the effect of an exchange and the biquaternion signatures $(1,3)$ and $(3,1)$. -->
+
+<a href="articles_maths/the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>
+<!-- the cone $C_+=\{\sum_i a_i\sigma(a_i)\}\subseteq A^+$; reducedness and pointedness; $A^+$ as a Jordan algebra and the cone; the relation with the trace and the states; the instances. -->
+
+### Spectrum, Invariants and the One Identity
+
+<a href="articles_maths/the-spectrum-and-symmetric-functions-on-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>
+<!-- the reduced polynomial $p_x(\eta)=\eta^2-\tau(x)\eta+\nu(x)$ of a degree-two element on each sector; the two symmetric functions and the roots; the separation of the two sectors by the quadratic type; the instances. -->
+
+<a href="articles_maths/the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a>
+<!-- the identity $\tau(ux\sigma(u))=\tau(x)$ for a cyclic trace $\tau$ and $u\sigma(u)=1$; the proof and the finite-dimensional two-sidedness; the four sector readings of the pair $(\tau,N)$ and the reduced polynomial. -->
+
+<a href="articles_maths/the-discriminant-on-the-two-sectors.html">The Discriminant on the Two Sectors</a>
+<!-- the discriminant $\Delta=\tau^2-4\nu$ of the reduced polynomial on each sector; the non-radial sets; the relation of $\Delta$ across the sectors under an exchange and the sign flip $\Delta(Jx)=-\Delta(x)$. -->
+
+### Similarity and Congruence
+
+<a href="articles_maths/unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>
+<!-- the groups $U_\sigma=\{u:u\sigma(u)=1\}$ and $G_N=\{g:|N(g)|=1\}$; both act by $x\mapsto gx\sigma(g)$; the inclusion and the intersection; the preservation table; the degenerate parameters. -->
+
+<a href="articles_maths/the-orbits-of-the-two-actions-on-the-two-sectors.html">The Orbits of the Two Actions on the Two Sectors</a>
+<!-- the $U_\sigma$-orbits and the $G_N$-orbits on $A^+$ and $A^-$ and on the level sets of $N$; orthogonal transitivity; the quaternion, split-quaternion and biquaternion orbit descriptions; the stabiliser dimension formula. -->
+
+### Cones, Idempotents and Squaring
+
+<a href="articles_maths/the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
+<!-- overview: the null cones $\mathcal N^\pm=\{x\in A^\pm\setminus\{0\}:N(x)=0\}$; the squaring map $S:A^-\to A^+$; the idempotents of $A^+$ and the absence of idempotents in $A^-$; the links to the three detailed articles. -->
+
+<a href="articles_maths/the-null-cones-of-the-two-sectors.html">The Null Cones of the Two Sectors</a>
+<!-- the sets $\mathcal N^+$ and $\mathcal N^-$; the exchange and the squaring map between them; dimensions, links, components; the instances. -->
+
+<a href="articles_maths/the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a>
+<!-- $S(x)=x^2$ from $A^-$ to $A^+$: the differential $xh+hx$, the critical set, the fibres, the image cone and $-C_+$; $N(Sx)=N(x)^2$; the comparison with the exchange; the instances. -->
+
+<a href="articles_maths/the-idempotents-of-the-informational-sector-and-the-material-null-cone.html">The Idempotents of the Informational Sector and the Material Null Cone</a>
+<!-- the idempotents of $A^+$; the absence of non-zero idempotents in $A^-$; the scaled idempotents and the degree-two correspondence with the anti-fixed scalar; the rank-one parametrisation of the biquaternion null cone. -->
+
+### Transfer and Limits
+
+<a href="articles_maths/what-transfers-between-the-two-sector-theories.html">What Transfers Between the Two Sector Theories</a>
+<!-- the closing classification: statements holding on both sectors verbatim; statements changing sign or type under an exchange; structures present on one side only; what does not transfer; the biquaternion comparison. -->
+
+### Instances and Examples
+
+<a href="articles_maths/the-two-sectors-of-the-matrix-algebras.html">The Two Sectors of the Matrix Algebras</a>
+<!-- $M_n(\mathbb R)$ with the transpose: symmetric and antisymmetric halves; $M_n(\mathbb C)$ with the conjugate transpose: Hermitian and skew-Hermitian halves; the trace form and the positive definite form; the exchange $J(X)=iX$; the cone and the squaring map. -->
+
+<a href="articles_maths/the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html">The Two Sectors of the Quaternion and Split-Quaternion Algebras</a>
+<!-- the quaternions with quaternion conjugation: $A^+=\mathbb R$, $A^-=\operatorname{Im}\mathbb H$; the split quaternions: $A^+=\mathbb R I$, $A^-=\mathfrak{sl}_2(\mathbb R)$; the forms, the strata, the null cones, the squaring map and the idempotents in both cases. -->
+
+<a href="articles_maths/the-biquaternion-sectors-as-an-instance-of-the-synthesis.html">The Biquaternion Sectors as an Instance of the Synthesis</a>
+<!-- a pointer: how the general pair, exchange, forms, spectrum, identity, actions, cones and squaring read on $(\mathbb B_\Psi,\mathbb B_\Phi)$; links to the biquaternion synthesis series. -->
+
+<a href="articles_maths/examples-and-computed-tables-for-the-two-sectors.html">Examples and Computed Tables for the Two Sectors</a>
+<!-- computed examples: matrix, quaternion, split-quaternion and biquaternion elements; the reduced polynomial, the discriminant, the forms, the strata, the cones and the squaring map. -->
+
 ## PART VI : CATALOGUES
 
 ## Catalogue of Algebra
