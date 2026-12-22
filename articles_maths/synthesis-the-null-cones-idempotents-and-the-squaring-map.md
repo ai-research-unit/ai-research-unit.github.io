@@ -23,17 +23,17 @@ $$
 \mathcal{N}_\Psi=\{Q\in\mathbb{B}_\Psi:Q\ne0,\ N(Q)=0\}=\{t e_t+i\vec s:t\ne0,\ t^2=\lvert\vec s\rvert^2\},
 $$
 
-the two-sheeted light cone. On $\mathbb{B}_\Phi$ the corresponding set is
+the punctured two-sheeted light cone. On $\mathbb{B}_\Phi$ the corresponding set is
 
 $$
-\mathcal{N}_\Phi=\{X\in\mathbb{B}_\Phi:X\ne0,\ N(X)=0\}=\{ip_0e_t+\vec p:p_0^2=\lvert\vec p\rvert^2\},
+\mathcal{N}_\Phi=\{X\in\mathbb{B}_\Phi:X\ne0,\ N(X)=0\}=\{ip_0e_t+\vec p:p_0\ne0,\ p_0^2=\lvert\vec p\rvert^2\},
 $$
 
-the material null cone. Both have real dimension three, two sheets and the origin as apex; their closures include $0$.
+the material null cone. Both are punctured two-sheeted cones of real dimension three; their closures add the origin as apex.
 
 ## The Material Cone and the Rank-One Idempotents
 
-Let $X\in\mathcal{N}_\Phi$, so $p_0=\pm\lvert\vec p\rvert$. Write $\vec n=\vec p/\lvert\vec p\rvert\in S^2$ when $\vec p\ne0$, and define
+Let $X\in\mathcal{N}_\Phi$, so $p_0\ne0$ and $p_0=\pm\lvert\vec p\rvert$. Put $\vec n=\vec p/p_0\in S^2$, and define
 
 $$
 \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12\bigl(e_t-i\vec n\bigr).
@@ -81,7 +81,7 @@ $$
 =\{S\in\mathbb{B}_\Psi:t\le0,\ N(S)\ge0\}.
 $$
 
-This is the negative of the positive cone $C=\{t\ge\lvert\vec s\rvert\}$ of $\mathbb{B}_\Psi$, with the same boundary $\mathcal{N}_\Psi$ and apex $0$.
+This is the negative of the positive cone $C=\{t\ge\lvert\vec s\rvert\}$ of $\mathbb{B}_\Psi$; its boundary is the past sheet $\{t\le0,\ N=0\}$ of the null cone, and its apex is $0$.
 
 ## Fibres and the Singular Set
 
@@ -91,13 +91,13 @@ For $S=-ae_t+i\vec b$ in the image:
 - if $\vec b=0$ and $a>0$, the fibre is the sphere $\lvert\vec p\rvert=\sqrt a$ together with the two points $\pm\sqrt a\,ie_t$;
 - the fibre of $0$ is $\{0\}$.
 
-At $X\in\mathbb{B}_\Phi$ the differential of $X\mapsto X^2$ is $d(X^2)_X(H)=XH+HX$. Its determinant in the real coordinates $(p_0,p_x,p_y,p_z)$ is
+At $X\in\mathbb{B}_\Phi$ the differential of $X\mapsto X^2$ is $d(X^2)_X(H)=XH+HX$. In the real coordinates $(p_0,p_x,p_y,p_z)$ on the source and $(a,b_x,b_y,b_z)$ on the target, its determinant is
 
 $$
 \det d(X^2)_X=-16\,N(X)\,p_0^2.
 $$
 
-Hence the critical set is the union of the null cone and the vector carrier $\mathfrak{k}=\{p_0=0\}=\mathbb{R}^3$. Off this set the squaring map is a local diffeomorphism onto its image; on the null cone and the carrier it drops rank. The image cone and its boundary meet the informational positive cone along the common null cone.
+Hence the critical set is the union of the null cone and the vector carrier $\mathfrak{k}=\{p_0=0\}=\mathbb{R}^3$. Off this set the squaring map is a local diffeomorphism onto its image; on the null cone and the carrier it drops rank. The image cone is the negative component of $\{N\ge0\}$ in $\mathbb{B}_\Psi$, and the positive cone $C$ is the other component; their boundaries are the two opposite sheets of the null cone, and the cones meet only at $0$.
 
 ## The Two Maps Compared
 
@@ -116,7 +116,7 @@ The article treats the null cones, idempotents and squaring map as algebraic set
 
 ## Summary
 
-The material null cone is exactly the set of imaginary multiples of rank-one Hermitian idempotents, $X=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$, modulo the sign identification. The squaring map sends $\mathbb{B}_\Phi$ onto the negative Lorentz cone $\{t\le0,\ N\ge0\}$ in $\mathbb{B}_\Psi$, with $N(X^2)=N(X)^2$; its critical set is the union of the null cone and the vector carrier. The central $i$ gives a linear invertible exchange with $N(JX)=-N(X)$.
+The material null cone is exactly the set $\{2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}$ of imaginary multiples of rank-one Hermitian idempotents. The squaring map sends $\mathbb{B}_\Phi$ onto the negative Lorentz cone $\{t\le0,\ N\ge0\}$ in $\mathbb{B}_\Psi$, with $N(X^2)=N(X)^2$; its critical set is the union of the null cone and the vector carrier. The central $i$ gives a linear invertible exchange with $N(JX)=-N(X)$.
 
 ## Summary of Notation
 

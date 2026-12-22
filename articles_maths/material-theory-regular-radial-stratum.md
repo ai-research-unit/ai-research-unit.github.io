@@ -29,12 +29,12 @@ The equation $N(X)=-p_0^2+|\vec p|^2$ gives the three components.
 - $N=-m^2<0$ with $p_0<0$: the past sheet $p_0=-\sqrt{m^2+|\vec p|^2}$.
 - $N=s^2>0$: the one-sheeted hyperboloid $|\vec p|=\sqrt{s^2+p_0^2}$, $s>0$, connected across $p_0=0$.
 
-The level sets of $H=p_0^2+|\vec p|^2$ are the spheres $H=r^2$. The map
+The level sets of $H=p_0^2+|\vec p|^2$ are the three-spheres $H=r^2$. The map
 $$
 (p_0,\vec p)\longmapsto \bigl(H,N,\vec n,\operatorname{sgn}p_0\bigr),
 \qquad \vec n=\vec p/|\vec p|\in S^2,
 $$
-is a diffeomorphism from each component of $\Sigma_{11}$ onto a chart in $\{(H,N):H>|N|\}\times S^2\times\{\pm1\}$, with $H+N=2p_0^2$ and $H-N=2|\vec p|^2$ when $H>|N|$.
+is a diffeomorphism from the two timelike components and from each of the halves $p_0>0$ and $p_0<0$ of the spacelike component onto its image in $\{(H,N):H>|N|\}\times S^2\times\{\pm1\}$, with $H+N=2|\vec p|^2$ and $H-N=2p_0^2$ when $H>|N|$; the locus $p_0=0$ is the single two-sphere $H=N$ with $\vec n\in S^2$.
 
 ## Spectrum and Potency
 
@@ -47,13 +47,13 @@ On $\Sigma_{11}$ the two roots are distinct and non-zero: distinct because $|\ve
 The inverse is
 $$
 X^{-1}=\frac{X^{\natural}}{N(X)}
-=\frac{-ip_0e_t+\vec p}{-p_0^2+|\vec p|^2},
+=\frac{ip_0e_t-\vec p}{-p_0^2+|\vec p|^2},
 $$
 with $N(X)\neq0$ on the stratum.
 
 ## Orbits and Boundaries
 
-The congruence group $\mathrm{Sd}_Q(X)=QXQ^*$ with $|N(Q)|=1$ preserves $N$ and $H$ and permutes the components through the induced rotation of the direction $\vec n$ and the sign of $p_0$; the unitary subgroup preserves $H$. The boundary of $\Sigma_{11}$ in $\mathbb{B}_\Phi$ is the union of the null cone $\mathcal{N}_\Phi$ and the imaginary scalar line:
+The congruence group $\mathrm{Sd}_Q(X)=QXQ^*$ with $|N(Q)|=1$ preserves $N$, hence the three components and each level set of $N$; the unitary subgroup preserves $H$. The boundary of $\Sigma_{11}$ in $\mathbb{B}_\Phi$ is the union of the null cone $\mathcal{N}_\Phi$ and the imaginary scalar line:
 $$
 \partial\Sigma_{11}=(\mathcal{N}_\Phi\cup\{0\})\cup i\mathbb{R}e_t,
 \qquad
@@ -66,7 +66,7 @@ The article treats the cell as a semialgebraic subset of the real slice. It does
 
 ## Summary
 
-$\Sigma_{11}$ is the open dense complement of the null cone and the scalar line in $\mathbb{B}_\Phi$. It has dimension four and three components: the two sheets of $N=-m^2<0$ and the one-sheeted hyperboloid $N=s^2>0$, with the chart $(H,N,\vec n,\operatorname{sgn}p_0)$ on each. Its elements are invertible and apotent, with distinct non-zero eigenvalues $\eta_\pm=i(p_0\pm|\vec p|)$.
+$\Sigma_{11}$ is the open dense complement of the null cone and the scalar line in $\mathbb{B}_\Phi$. It has dimension four and three components: the two sheets of $N=-m^2<0$ and the one-sheeted hyperboloid $N=s^2>0$, with the chart $(H,N,\vec n,\operatorname{sgn}p_0)$ on each half $p_0>0$ and $p_0<0$. Its elements are invertible and apotent, with distinct non-zero eigenvalues $\eta_\pm=i(p_0\pm|\vec p|)$.
 
 ## Summary of Notation
 

@@ -49,7 +49,7 @@ which are real and non-negative, and $\vec b=2p_0\vec p$ fixes the directions. H
 $$
 \mathbb{B}_\Phi^2=\{S=-ae_t+i\vec b\in\mathbb{B}_\Psi:a\ge0,\ |\vec b|\le a\}=\{S\in\mathbb{B}_\Psi:t\le0,\ N(S)\ge0\},
 $$
-of real dimension four, with boundary the cone $N(S)=0$ and apex the origin.
+of real dimension four, with boundary the half-cone $\{t\le0,\ N(S)=0\}$ through the apex.
 
 ## The Fibres
 
@@ -65,7 +65,7 @@ The fibres are the level sets of the pair $(H,N)$ together with the direction da
 
 At $X\in\mathbb{B}_\Phi$ the differential of the squaring map is
 $$
-d(X^2)_X(H)=XH+HX,\qquad H\in\mathbb{B}_\Phi .
+d(X^2)_X(Y)=XY+YX,\qquad Y\in\mathbb{B}_\Phi .
 $$
 In the real coordinates $(p_0,p_x,p_y,p_z)$ its determinant is
 $$
@@ -91,7 +91,7 @@ The level sets of $H$ are the three-spheres $p_0^2+|\vec p|^2=r^2$ in $\mathbb{R
 $$
 p_0^2=\frac{H-N}{2},\qquad |\vec p|^2=\frac{H+N}{2},
 $$
-so on the chart $H>0$ the level sets of $(H,N)$ are the products of the two-spheres of fixed $|\vec p|$ and the pairs of signs of $p_0$; the map $(p_0,\vec p)\mapsto(H,N,\vec n,\operatorname{sgn}p_0)$, with $\vec n=\vec p/|\vec p|$, is a diffeomorphism on the regular radial stratum.
+so on the regular radial stratum with $p_0\neq0$ the level sets of $(H,N)$ are two copies of the two-sphere of fixed $|\vec p|$, one for each sign of $p_0$; the map $(p_0,\vec p)\mapsto(H,N,\vec n,\operatorname{sgn}p_0)$, with $\vec n=\vec p/|\vec p|$, is a diffeomorphism from each half $p_0>0$ and $p_0<0$ of the regular radial stratum onto its image, and $p_0=0$ is a single two-sphere over $H=N>0$.
 
 ## Limits
 

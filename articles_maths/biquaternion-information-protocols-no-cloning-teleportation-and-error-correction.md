@@ -4,7 +4,7 @@
 
 This article treats four protocols in the biquaternion register: the no-cloning theorem, teleportation, superdense coding and the three-factor bit-flip code. They use only the objects fixed in the preceding articles: states in $\mathbb B_\Psi$ (the Hermitian slice, also named the informational sector), channels in Kraus form, projective and POVM measurements, the four Bell idempotents of $\mathbb B\otimes_{\mathbb C}\mathbb B$, and the partial trace.
 
-All registers are complex tensor powers $\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$. States are elements of the Hermitian slice of the register algebra, not vectors in an auxiliary module. The module $S=\mathbb C^2$ appears only through a basis $(f_0,f_1)$ and coefficient matrices; its vectors are auxiliary amplitude representatives, and the state itself is the rank-one Hermitian idempotent $vv^*/(v^*v)$ in the algebra, unchanged by a central phase. The two computational idempotents are written $\widetilde\Pi_{\mathrm{id},--},\widetilde\Pi_{\mathrm{id},++}$; the Bell idempotents are the four positive sign elements $\tilde Q_{\mathrm{id},\epsilon}$ of *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*. For readability, the four Bell members are abbreviated $\tilde Q_{\mathrm{bell}}^{(+)}$, $\tilde Q_{\mathrm{bell}}^{(-)}$, $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip})}$ and $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ according to the correction they require: explicitly,
+All registers are complex tensor powers $\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$. States are elements of the Hermitian slice of the register algebra, not vectors in an auxiliary module. The module $S=\mathbb C^2$ appears only through a basis $(f_0,f_1)$ and coefficient matrices; its vectors are auxiliary amplitude representatives, and the state itself is the rank-one Hermitian idempotent $vv^*/(v^*v)$ in the algebra, unchanged by a central phase. The two computational idempotents are written $\widetilde\Pi_{\mathrm{id},--},\widetilde\Pi_{\mathrm{id},++}$; the Bell idempotents are the four positive sign elements $\widetilde\Pi_{\mathrm{id},\epsilon}$ (written $\tilde Q_{\mathrm{id},\epsilon}$ below) of *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*. For readability, the four Bell members are abbreviated $\tilde Q_{\mathrm{bell}}^{(+)}$, $\tilde Q_{\mathrm{bell}}^{(-)}$, $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip})}$ and $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ according to the correction they require: explicitly,
 $$
 \tilde Q_{\mathrm{bell}}^{(+)}=\tilde Q_{\mathrm{id},(+,-,-)},\quad
 \tilde Q_{\mathrm{bell}}^{(-)}=\tilde Q_{\mathrm{id},(-,+,-)},\quad
@@ -21,7 +21,7 @@ $$
 $$
 such that for every pure state $\tilde\rho$ of $\mathbb B$,
 $$
-\mathcal C\bigl(\tilde\rho\otimes\tilde Q_{\mathrm{id},0}\bigr)
+\mathcal C\bigl(\tilde\rho\otimes\widetilde\Pi_{\mathrm{id},++}\bigr)
  =\tilde\rho\otimes\tilde\rho.
 $$
 

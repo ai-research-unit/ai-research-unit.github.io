@@ -112,7 +112,7 @@ and $S(ABC)=0$, $S(B)=h_{\mathrm{nat}}(2/3)$. Therefore
 $$
 I(A:C|B)=h_{\mathrm{nat}}(2/3)\approx0.636514\ \text{nats},
 $$
-which is strictly positive but smaller than the balanced two-term value $\ln2\approx0.693147$. The inequality is strict for both states; the balanced two-term idempotent maximizes the tripartite deficit for a pure three-factor state.
+which is strictly positive but smaller than the balanced two-term value $\ln2\approx0.693147$. The inequality is strict for both states. For a pure three-factor state the maximum of $I(A:C|B)$ is $2\ln2$, attained when $A$ and $C$ form a Bell pair and $B$ is pure; the balanced two-term idempotent is not the maximizer.
 
 ## Monogamy of Concurrence
 
@@ -158,13 +158,13 @@ with equality when every crossing bond carries one Bell idempotent.
 
 *Proof.* A Bell idempotent contributes $\ln2$ to the entropy of a block that contains exactly one endpoint, and $0$ if it contains both or neither. Since the state is a product over pairs, entropy is additive. At most $|\partial A|$ pairs cross the boundary, hence the upper bound.
 
-**The bound is not universal.** For an unrestricted state of $n$ two-level factors, the trivial dimension bound is
+**The bound is not universal.** For an unrestricted state of $n$ two-level factors, the dimension bound is
 $$
-S(\tilde\rho_A)\le \min\{|A|,|A^c|\}\ln2,
+S(\tilde\rho_A)\le |A|\ln2,
 $$
-which grows with the volume of the smaller side, not with the boundary. States saturating the volume bound are the volume-law states built from arbitrary superpositions in the smaller subsystem. Thus the linear-in-boundary bound is a consequence of the assumed cut-factorization (and the finite-dimensional analogue of the gapped area law), not of the biquaternion algebra alone.
+and for a pure global state the Schmidt bound is $\min\{|A|,|A^c|\}\ln2$. These bounds grow with the volume of the subsystem, not with the boundary. The maximally mixed state on $A$ saturates the first, and a maximally entangled pure state across the cut saturates the second. Thus the linear-in-boundary bound is a consequence of the assumed cut-factorization (and the finite-dimensional analogue of the gapped area law), not of the biquaternion algebra alone.
 
-**The bound is not a parameter count.** The number of real parameters of a block of $m$ sites in an $n$-site register is $4^{\min(m,n-m)}-1$ times a factor from the discarded side, in the two-factor convention; the entropy bound $|\partial A|\ln2$ counts bits across the boundary and is linear in $n$ for a chain, while the parameter count is exponential in the block size. The two numbers answer different questions: one counts degrees of freedom, the other bounds the information that crosses a cut. This distinction is stated in *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*, where the parameter count is computed explicitly.
+**The bound is not a parameter count.** The reduced state of a block of $m$ sites has $4^m-1$ real parameters; the reduction of an $n$-site register to that block discards $4^m(4^{n-m}-1)$ real parameters in the two-factor convention. The entropy bound $|\partial A|\ln2$ counts bits across the boundary and is linear in $n$ for a chain, while the parameter counts are exponential in the block size (or in the register size for the discarded count). The two numbers answer different questions: one counts degrees of freedom, the other bounds the information that crosses a cut. This distinction is stated in *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*, where the parameter count is computed explicitly.
 
 ## Summary of Inequalities
 

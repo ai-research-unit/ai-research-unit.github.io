@@ -47,7 +47,7 @@ $$
 H(X,Y)=p_0q_0+\vec p\cdot\vec q,\qquad
 N(X,Y)=-p_0q_0+\vec p\cdot\vec q,
 $$
-and $P=-H$, $\mathrm{Kr}=-N$. The first is positive definite and the second has inertia $(3,1)$; neither is alternating. The alternating part of the plain product on the slice is the commutator pairing $2\vec p\times\vec q$ of article 1, which is not a scalar-valued form but a vector-valued bracket.
+and $P=-H$, $\mathrm{Kr}=-N$. The first is positive definite and the second has inertia $(3,1)$; neither is alternating. The alternating part of the plain product on the slice is $\vec p\times\vec q$, and its commutator is $2\vec p\times\vec q$ of article 1; it is not a scalar-valued form but a vector-valued bracket.
 
 ## The Gram Matrices and the Inertias
 
@@ -75,7 +75,7 @@ The null set of $H$ and of $P$ is the origin alone, since $H$ is positive defini
 $$
 \mathcal{N}_\Phi=\{X\in\mathbb{B}_\Phi\setminus\{0\}:N(X)=0\}=\{ip_0e_t+\vec p:p_0^2=|\vec p|^2\},
 $$
-a double cone of real dimension three with apex at the origin. The common zero set of all four forms on the slice is the origin.
+the punctured part of a double cone of real dimension three with apex at the origin. The common zero set of all four forms on the slice is the origin.
 
 ## Recovering the Coordinates
 
@@ -103,7 +103,7 @@ For the congruence $\mathrm{Sd}_Q(X)=QXQ^*$ one has $N(\mathrm{Sd}_Q(X))=|N(Q)|^
 $$
 H(QXQ^*)=\mathrm{Sc}(QXQ^*QX^*Q^*)=\mathrm{Sc}(QXX^*Q^*)=\mathrm{Sc}(XX^*)=H(X).
 $$
-The two groups differ, and the form that a given congruence preserves is the one whose group it lies in.
+The two groups differ: $G$ preserves $N$, while the unitary subgroup $U$ preserves $H$ and, being contained in $G$, also preserves $N$.
 
 ## Comparison with the Informational Slice
 

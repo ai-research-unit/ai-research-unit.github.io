@@ -198,7 +198,7 @@ and for every $\ell<n$, the fraction with $K(x)\le\ell$ is at most $2^{\ell+1-n}
 | source coding | $H(p)\le L<H(p)+1$ | $p=(1/2,1/4,1/8,1/8)$ has $L=H=1.75$ bits |
 | block coding | $\mathbb E\ell(x^n)<nH(p)+1$ | per-symbol error $<1/n$ |
 | diagonal entropy | $S_{\text{bits}}(\tilde\rho)=H(p)$ | Peirce basis |
-| Bernoulli Shtarkov | $C_2=3$ | $\log_2C_2=1.585$ |
+| Bernoulli Shtarkov | $C_2=\tfrac52$ | $\log_2C_2\approx1.322$ |
 | NML redundancy | $\log_2C_n=\frac12\log_2n+O(1)$ | $k=1$ |
 | Kolmogorov | $K(x)\le n+O(1)$, incompressible exist | counting |
 

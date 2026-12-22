@@ -114,7 +114,7 @@ $$
 
 *Proof.* Part 1 holds because $K_\beta$ commutes with $\tilde\rho_\beta=e^{-K_\beta}$. Part 2 follows from
 $$
-e^{-\beta(H_1\otimes e+e\otimes H_2)}
+e^{-\beta(H_1\otimes e_t+e_t\otimes H_2)}
  =e^{-\beta H_1}\otimes e^{-\beta H_2}
 $$
 and the multiplicative partition function $Z_{12}=Z_1Z_2$.

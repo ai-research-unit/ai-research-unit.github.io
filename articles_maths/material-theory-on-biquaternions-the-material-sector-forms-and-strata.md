@@ -68,24 +68,24 @@ The material null cone is
 $$
 \mathcal{N}_\Phi=\{X\in\mathbb{B}_\Phi\setminus\{0\}:N(X)=0\}=\{ip_0e_t+\vec p:p_0^2=|\vec p|^2\},
 $$
-a double cone of real dimension three with apex at the origin. With the regularity predicate $N$ and the radiality predicate $B^2=Q_x^2+Q_y^2+Q_z^2$, which on the slice equals $|\vec p|^2$, the slice splits into four strata:
+the punctured part of a double cone of real dimension three with apex at the origin. With the regularity predicate $N$ and the radiality predicate $B^2=Q_x^2+Q_y^2+Q_z^2$, which on the slice equals $|\vec p|^2$, the slice splits into four strata:
 
 | stratum | condition | real dimension | components |
 |---|---|---:|---|
 | $\Sigma_{11}$ regular radial | $N\neq0,\ \vec p\neq0$ | $4$ | $N<0$ with $p_0>0$, $N<0$ with $p_0<0$, and $N>0$ |
 | $\Sigma_{10}$ regular non-radial | $p_0\neq0,\ \vec p=0$ | $1$ | the two half-lines of $i\mathbb{R}e_t$ |
-| $\Sigma_{01}$ non-regular radial | $p_0^2=\lvert\vec p\rvert^2,\ \vec p\neq0$ | $3$ | the two sheets of $\mathcal{N}_\Phi\setminus\{0\}$ |
+| $\Sigma_{01}$ non-regular radial | $p_0^2=\lvert\vec p\rvert^2,\ \vec p\neq0$ | $3$ | the two sheets of $\mathcal{N}_\Phi$ |
 | $\Sigma_{00}$ non-regular non-radial | $p_0=0,\ \vec p=0$ | $0$ | the origin |
 
 Multiplication by the central $i$ maps $\mathbb{B}_\Phi$ onto $\mathbb{B}_\Psi$ and carries each stratum to the stratum of the same indices, because it negates both $N$ and $B^2$. On the cone the bridge identity is
 $$
-X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n),\qquad p_0=\pm|\vec p|,
+X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n),\qquad p_0=\pm|\vec p|,\qquad \vec n=\vec p/p_0,
 $$
 so the non-zero lightlike material elements are exactly the imaginary multiples of the rank-one Hermitian idempotents. The strata and this identity are the content of [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html).
 
 ## The Congruence Action
 
-Every $Q\in\mathbb{B}$ defines $\mathrm{Sd}_Q(X)=QXQ^*$, which maps $\mathbb{B}_\Phi$ into itself and acts by the effective group $\mathrm{PSL}_2(\mathbb{C})$, the proper orthochronous Lorentz group of the quadratic $p_0^2-|\vec p|^2$. Its norm identity is
+Every $Q\in\mathbb{B}$ defines $\mathrm{Sd}_Q(X)=QXQ^*$, which maps $\mathbb{B}_\Phi$ into itself; on invertible $Q$ the action factors through the effective group $\mathrm{PSL}_2(\mathbb{C})$, the proper orthochronous Lorentz group of the quadratic $p_0^2-|\vec p|^2$. Its norm identity is
 $$
 N(\mathrm{Sd}_Q(X))=|N(Q)|^2N(X),
 $$

@@ -23,7 +23,7 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## The Idempotent Form
 
-For $X=ip_0e_t+\vec p$ on the cone with $\vec p\neq0$, put $\vec n=\vec p/|\vec p|\in S^2$. Then $p_0=\pm|\vec p|$ and $\vec p=p_0\vec n$, so
+For $X=ip_0e_t+\vec p$ on the cone with $\vec p\neq0$, put $\vec n=\vec p/p_0\in S^2$. Then $p_0=\pm|\vec p|$ and $\vec p=p_0\vec n$, so
 $$
 X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),
 \qquad
@@ -37,7 +37,7 @@ On the full complex algebra the zero-divisor cone has a pure stratum $Q_t=0$, co
 
 ## Annihilators and Rank
 
-For $X\in\Sigma_{01}$ the left and right annihilators are distinct complex planes with two-sided intersection $\mathbb{C}X^{\natural}$. The element has rank one in the matrix image and $N(X)=0$; it is not invertible. The congruence action with $|N(Q)|=1$ carries $\vec n$ by the orthogonal transformation induced by $Q$ and preserves each sheet, so each sheet is a single orbit up to the rotation of $\vec n$, with orbit space an interval in the scale.
+For $X\in\Sigma_{01}$ the left and right annihilators are distinct complex planes with two-sided intersection $\mathbb{C}X^{\natural}$. The element has rank one in the matrix image and $N(X)=0$; it is not invertible. The congruence action with $|N(Q)|=1$ preserves each sheet and is transitive on it; the induced action on the direction sphere is the Möbius action of $\mathrm{PSL}_2(\mathbb{C})$. Thus each sheet is a single orbit.
 
 ## Limits
 

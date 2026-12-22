@@ -117,9 +117,9 @@ where each $\widetilde\Pi_{\mathrm{id},\epsilon_k}$ is one of the Bell idempoten
 $$
 S(\tilde\rho_{1\dots2m})=0
 $$
-for every $m$, and the entropy rate is $0$. Nevertheless, a block of $2k+1$ consecutive sites has entropy $\ln2$ if its boundary cuts one Bell pair, or $0$ if the block is a union of whole pairs.
+for every $m$, and the entropy rate is $0$. Nevertheless, a block of $2k+1$ consecutive sites splits exactly one Bell pair and has entropy $\ln2$.
 
-*Proof.* Each Bell idempotent is a rank-one projection, and a product of rank-one projections is a rank-one projection; its entropy is zero. For the block, each Bell pair contributes $\ln2$ to the entropy of a region containing exactly one of its sites and $0$ if it contains both or neither. In a contiguous block of a chain of disjoint adjacent pairs, at most one pair is split, hence the block entropy is at most $\ln2$; it equals $\ln2$ precisely when the block starts or ends in the middle of a pair.
+*Proof.* Each Bell idempotent is a rank-one projection, and a product of rank-one projections is a rank-one projection; its entropy is zero. For the block, each Bell pair contributes $\ln2$ to the entropy of a region containing exactly one of its sites and $0$ if it contains both or neither. A contiguous block of odd length $2k+1$ splits exactly one adjacent pair; hence its entropy is $\ln2$. A general contiguous block splits at most two pairs and has entropy $0$, $\ln2$, or $2\ln2$.
 
 **Reading.** The total entropy rate is zero: the number of independent Bell pairs grows like $n/2$, but they are pure correlations and contribute no total entropy. The cut entropy, in contrast, can equal $\ln2$ at every split boundary, which is the discrete area-law bound of *Biquaternion Entropy Inequalities* with one crossing bond. The two rates are not in conflict: $S(\tilde\rho_{1\dots n})/n$ is the entropy of the whole state per site, while the cut entropy is the entropy of a block. The former is zero and the latter is $\ln2$ at the cut.
 

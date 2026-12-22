@@ -71,7 +71,7 @@ For a non-zero element $\sigma$ with $N(\sigma)=0$ exactly one of the following 
 - $\sigma_t\neq0$ and $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}$ a non-zero idempotent of $\mathbb{B}$;
 - $\sigma_t=0$ and $\sigma^2=0$.
 
-For the wave symbol $S(\zeta)=e_t(q_0^2-|\vec q|^2)$ the symbol vanishes identically on $Z$, and the multiplier is the zero map there. For the first-order gradient symbol $\tilde K=q_0e_t-i\vec q$, a non-zero point of the cone has scalar part $q_0$, and $q_0=0$ forces $\vec q=0$; so every non-zero null gradient symbol has $q_0\neq0$ and is of idempotent type, the frequency-space form of the statement of article 6 that the material slice meets only the idempotent-type stratum of the zero-divisor cone.
+For the wave symbol $S(\zeta)=e_t(q_0^2-|\vec q|^2)$ the symbol vanishes identically on $Z$, and the multiplier is the zero map there. For the first-order gradient symbol $\tilde K=q_0e_t-i\vec q$, a non-zero point of the cone has scalar part $q_0$, and $q_0=0$ forces $\vec q=0$; so every non-zero null gradient symbol has $q_0\neq0$ and is of idempotent type, the frequency-space form of the same statement for the Hermitian slice $\mathbb{B}_\Psi$, which meets only the idempotent-type stratum of the zero-divisor cone.
 
 ## Inversion on the Degenerate Set
 
@@ -85,7 +85,7 @@ The transform is the scalar-kernel Fourier transform on the material slice; quat
 
 ## Summary
 
-On the material slice the scalar Fourier transform is coefficientwise and is an isometry for the positive form $H(X)=p_0^2+|\vec p|^2$. A biquaternion symbol $S(\zeta)$ is invertible exactly when $N(S(\zeta))\neq0$; its degenerate set is $Z=\{N(S)=0\}$, which for the wave operator is the characteristic cone. On $Z$ the rank of left multiplication drops from $8$ to $4$, the equation is solvable only on the image, and inversion uses the Moore–Penrose or Drazin element of the Peirce frame rather than a scalar reciprocal. The non-zero material symbols on the cone are of idempotent type.
+On the material slice the scalar Fourier transform is coefficientwise and is an isometry for the positive form $H(X)=p_0^2+|\vec p|^2$. A biquaternion symbol $S(\zeta)$ is invertible exactly when $N(S(\zeta))\neq0$; its degenerate set is $Z=\{N(S)=0\}$, which for the wave operator is the characteristic cone. On $Z$ the rank of left multiplication drops from $8$ to $4$ for a non-zero symbol, the equation is solvable only on the image, and inversion uses the Moore–Penrose or Drazin element of the Peirce frame rather than a scalar reciprocal. Every non-zero null gradient symbol is of idempotent type.
 
 ## Summary of Notation
 

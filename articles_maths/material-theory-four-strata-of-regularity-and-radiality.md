@@ -40,7 +40,7 @@ Define the four strata by the four combinations of $N\neq0$ and $B^2\neq0$:
 |---|---|---:|---|
 | $\Sigma_{11}$ regular radial | $N\neq0,\ \vec p\neq0$ | $4$ | $N<0$ with $p_0>0$, $N<0$ with $p_0<0$, and $N>0$ |
 | $\Sigma_{10}$ regular non-radial | $p_0\neq0,\ \vec p=0$ | $1$ | the two half-lines of $i\mathbb{R}e_t$ |
-| $\Sigma_{01}$ non-regular radial | $p_0^2=\lvert\vec p\rvert^2,\ \vec p\neq0$ | $3$ | the two sheets of $\mathcal{N}_\Phi\setminus\{0\}$ |
+| $\Sigma_{01}$ non-regular radial | $p_0^2=\lvert\vec p\rvert^2,\ \vec p\neq0$ | $3$ | the two sheets of $\mathcal{N}_\Phi$ |
 | $\Sigma_{00}$ non-regular non-radial | $p_0=0,\ \vec p=0$ | $0$ | the origin |
 
 These are the regular radial, regular non-radial, non-regular radial and non-regular non-radial cells. Each is a semialgebraic set; together they partition $\mathbb{B}_\Phi$.
@@ -54,14 +54,14 @@ These are the regular radial, regular non-radial, non-regular radial and non-reg
 
 ## Boundaries and Closures
 
-The walls between the cells are the two zero sets. The cone $\{N=0\}$ separates the timelike region $\{N<0\}$ from the spacelike region $\{N>0\}$; the scalar line $\{B^2=0\}$ separates $p_0\neq0$ from $\vec p\neq0$. The closures are
+The walls between the cells are the two zero sets. The cone $\{N=0\}$ separates the timelike region $\{N<0\}$ from the spacelike region $\{N>0\}$; the scalar line $\{B^2=0\}$ is the set $\{\vec p=0\}$, the zero wall of radiality. The closures are
 $$
 \overline{\Sigma_{11}}=\mathbb{B}_\Phi,\qquad
 \overline{\Sigma_{10}}=\Sigma_{10}\cup\{0\},\qquad
 \overline{\Sigma_{01}}=\mathcal{N}_\Phi\cup\{0\},\qquad
 \overline{\Sigma_{00}}=\{0\}.
 $$
-Every point of the scalar line is a limit of points of $\Sigma_{11}$ (perturb $\vec p\neq0$), every point of the cone is a limit of points of $\Sigma_{11}$ (perturb $p_0$), and the origin is a limit of all four cells. The partition is therefore not a manifold stratification; it is the algebraic partition of the general strata article read on the material slice.
+Every point of the scalar line is a limit of points of $\Sigma_{11}$ (perturb $\vec p\neq0$), every non-zero point of the cone is a limit of points of $\Sigma_{11}$ (perturb $p_0$ away from the cone), and the origin is a limit of all four cells. The partition is therefore not a manifold stratification; it is the algebraic partition of the general strata article read on the material slice.
 
 ## The Map by the Central i
 
@@ -95,7 +95,7 @@ X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n)=2ip_0\cdot\tfrac12(e_t-i\vec n)=ip_0
 $$
 Hence
 $$
-\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}/\!\sim ,
+\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\},
 $$
 and the non-zero lightlike material elements are exactly the imaginary multiples of the rank-one Hermitian idempotents: the two sheets are covered by $p_0>0$ and $p_0<0$ respectively. This identity is the sharpest link between the two series and is stated here rather than in the lead because it needs both the cone and the idempotent normalization.
 

@@ -24,7 +24,7 @@ The following statements are algebraic identities on $\mathbb{B}$ and hold on bo
 - the symmetric functions $\eta_++\eta_-=2\,\mathrm{Sc}\,Q$ and $\eta_+\eta_-=N(Q)$;
 - the Cayley–Hamilton identity $Q^2-2(\mathrm{Sc}\,Q)Q+N(Q)e_t=0$;
 - multiplicativity $N(AB)=N(A)N(B)$, and invertibility as $N(Q)\ne0$;
-- the norm identity $N(\mathrm{Sd}_Q(X))=\lvert N(Q)\rvert^2N(X)$ for every congruence;
+- the norm identity $N(\mathrm{Sd}_Q(X))=\lvert N(Q)\rvert^2N(X)$ for every $Q\in\mathbb{B}$;
 - the identity $2\,\mathrm{Sc}(UXU^{*})=2\,\mathrm{Sc}\,X$, $N(UXU^{*})=N(X)$ for $UU^{*}=e_t$;
 - the pair of maps $J$ and $X\mapsto X^2$, with their degrees, signs and images as stated in the synthesis.
 
@@ -39,7 +39,7 @@ The following change a sign or a type when the sectors are exchanged:
 | inertia of $N$ | $(1,3)$ | $(3,1)$ |
 | spectrum | real, $t\mp\lvert\vec s\rvert$ | purely imaginary, $i(p_0\pm\lvert\vec p\rvert)$ |
 | central exchange | $N(JX)=-N(X)$ | $N(JX)=-N(X)$ |
-| squaring image | lies in $\mathbb{B}_\Psi$ | negative Lorentz cone in $\mathbb{B}_\Psi$ |
+| squaring image | positive Lorentz cone $C$ | negative Lorentz cone $-C$ |
 
 The sign is not a symmetry of the algebra; it is the effect of the central factor $i$ and of the anti-Hermitian grading.
 
@@ -50,9 +50,12 @@ The following structures exist on one sector and have no counterpart on the othe
 - **Positive cone and order.** $\mathbb{B}_\Psi$ carries the cone $C=\{t\ge\lvert\vec s\rvert\}$, an order unit and a state space. $\mathbb{B}_\Phi$ carries no such positive cone; the square of an anti-Hermitian element leaves the sector.
 - **States and entropy.** The informational series defines positive Hermitian states and their entropy on $\mathbb{B}_\Psi$. There is no corresponding state or entropy on $\mathbb{B}_\Phi$ in this corpus.
 - **Non-zero idempotents.** $\mathbb{B}_\Psi$ has rank-one Hermitian idempotents $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$ and the material null cone is their imaginary-scaled set. $\mathbb{B}_\Phi$ has no non-zero idempotent: if $X^2=X$ and $X^{*}=-X$, then $X=-X$ and $X=0$.
-- **Non-zero square-zero elements.** Neither slice has a non-zero square-zero element; the pure nilpotent stratum of the full algebra meets each slice only at $0$.
 - **Commutator Lie algebra.** $\mathbb{B}_\Phi$ is closed under the commutator and is the real Lie algebra $\mathfrak{u}(2)$; $\mathbb{B}_\Psi$ is not closed under the commutator. The plain symmetrized product closes on $\mathbb{B}_\Psi$ (Jordan structure) and not on $\mathbb{B}_\Phi$.
 - **The forms on each side.** Both sectors have the definite form $H$; only $\mathbb{B}_\Psi$ has $P$ positive definite and $N$ with a positive cone. The material sector has the indefinite $N$ of inertia $(3,1)$ and the Krein form $-N$.
+
+## Absent from Both Sides
+
+**Non-zero square-zero elements.** Neither slice has a non-zero square-zero element; the pure nilpotent stratum of the full algebra meets each slice only at $0$.
 
 ## Does Not Transfer
 
@@ -64,7 +67,7 @@ The article is a classification of algebraic transfers. It states no physical hy
 
 ## Summary
 
-The algebra, the characteristic quadratic, the norm identities and the invariant identity transfer verbatim to both sectors. The plain and Krein forms, the inertia of $N$ and the type of the spectrum change sign or type across the sectors. The positive cone, states, entropy and non-zero idempotents exist only on the Hermitian side, while the commutator Lie algebra and the indefinite material form belong to the anti-Hermitian side. Physical conservation laws and dynamics do not transfer.
+The algebra, the characteristic quadratic, the norm identities and the invariant identity transfer verbatim to both sectors. The plain and Krein forms, the inertia of $N$ and the type of the spectrum change sign or type across the sectors. The positive cone, states, entropy and non-zero idempotents exist only on the Hermitian side, while the commutator Lie algebra and the opposite-sign material forms $P=-H$, $\mathrm{Kr}=-N$ belong to the anti-Hermitian side. Physical conservation laws and dynamics do not transfer.
 
 ## Summary of Notation
 

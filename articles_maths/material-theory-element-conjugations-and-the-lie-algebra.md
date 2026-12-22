@@ -52,7 +52,7 @@ The four conjugations of $\mathbb{B}$ are the identity, the coefficient conjugat
 | $\bar{\cdot}$ | $i p_0e_t\mapsto-i p_0e_t$ | $\vec p\mapsto\vec p$ | $(-,+)$ |
 | ${}^{*}$ | $ip_0e_t\mapsto-ip_0e_t$ | $\vec p\mapsto-\vec p$ | $(-,-)$ |
 
-The fixed spaces of the three non-identity signs are the three real intersections of the slice with the quaternion, anti-quaternion and centre subspaces: ${}^{\natural}$ fixes $i\mathbb{R}e_t$, $\bar{\cdot}$ fixes $B_1$, and ${}^{*}$ fixes only the origin.
+The fixed spaces of the three non-identity signs are the three intersections of the slice with the centre, quaternion and Hermitian subspaces: ${}^{\natural}$ fixes $i\mathbb{R}e_t$, $\bar{\cdot}$ fixes $B_1$, and ${}^{*}$ fixes only the origin.
 
 ## The Slice Among the Six Subspaces
 
@@ -67,7 +67,7 @@ The six remarkable subspaces of the algebra are the fixed and anti-fixed spaces 
 | Hermitian $\mathbb{B}_\Psi$ | $A_1\oplus B_2$ | $\{0\}$ | $0$ |
 | anti-Hermitian $\mathbb{B}_\Phi$ | $A_2\oplus B_1$ | $\mathbb{B}_\Phi$ | $4$ |
 
-A subspace containing $A_2$ meets the slice in at least $A_2$, one containing $B_1$ meets it in at least $B_1$, and the two four-dimensional subspaces are complementary: $\mathbb{B}_\Phi\cap\mathbb{B}_\Psi=\{0\}$ and $\mathbb{B}_\Phi\oplus\mathbb{B}_\Psi=\mathbb{B}$. The quaternionic norm $N$ restricted to the four four-dimensional remarkable subspaces has signatures $(4,0)$ on $\mathbb{B}_H$, $(0,4)$ on $\mathbb{B}_{iH}$, $(3,1)$ on $\mathbb{B}_\Phi$ and $(1,3)$ on $\mathbb{B}_\Psi$, so only the two Hermitian slices carry an indefinite norm.
+A subspace containing $A_2$ meets the slice in at least $A_2$, one containing $B_1$ meets it in at least $B_1$, and the two four-dimensional subspaces are complementary: $\mathbb{B}_\Phi\cap\mathbb{B}_\Psi=\{0\}$ and $\mathbb{B}_\Phi\oplus\mathbb{B}_\Psi=\mathbb{B}$. The quaternionic norm $N$ restricted to the four four-dimensional remarkable subspaces has signatures $(4,0)$ on $\mathbb{B}_H$, $(0,4)$ on $\mathbb{B}_{iH}$, $(3,1)$ on $\mathbb{B}_\Phi$ and $(1,3)$ on $\mathbb{B}_\Psi$, so only the Hermitian and anti-Hermitian subspaces carry an indefinite norm.
 
 ## The Product Leaves the Slice
 

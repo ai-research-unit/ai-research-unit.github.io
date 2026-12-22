@@ -51,13 +51,13 @@ H(T)=a\log_2\sigma(T),
 $$
 with $H(0)=-\infty$ by convention. The logarithm is base $2$, so a simple tensor has $H=0$ for every scale.
 
-**Proposition (flattening rank is a spectral point).** Let $T$ be a placement. For any bipartition $A:B$ of the index set, let $\tilde\rho_{A:B}(T)$ be the matrix rank of the flattening $T_{A:B}$. On nonzero tensors put $\sigma_{A:B}(T)=\tilde\rho_{A:B}(T)$. Then $\sigma_{A:B}$ is a spectral point.
+**Proposition (flattening rank is a spectral point).** Let $T$ be a placement. For any bipartition $A:B$ of the index set, let $\operatorname{rank}_{A:B}(T)$ be the matrix rank of the flattening $T_{A:B}$. On nonzero tensors put $\sigma_{A:B}(T)=\operatorname{rank}_{A:B}(T)$. Then $\sigma_{A:B}$ is a spectral point.
 
 *Proof.* On a nonzero simple tensor, the flattening is a nonzero rank-one matrix, so $\sigma=1$. Restriction maps act on the flattening by left/right matrix multiplication, which cannot increase rank, so monotonicity holds. The rank of a Kronecker product is the product of the ranks, so multiplicativity holds. The flattening of a block direct sum is block diagonal, so rank is additive.
 
 **Corollary (flattening spectral functional).** For $a>0$ and $T\ne0$,
 $$
-H_{A:B}(T)=a\log_2\tilde\rho_{A:B}(T)
+H_{A:B}(T)=a\log_2\operatorname{rank}_{A:B}(T)
 $$
 is the spectral functional of the flattening spectral point. On a simple tensor it is $0$; on a rank-$r$ tensor it is $a\log_2r$.
 
@@ -102,7 +102,7 @@ For a simple tensor $u\otimes v$ (rank-one matrix $uv^T$), $\sigma=1$.
 
 ### Explicit Checks in $\mathbb B\otimes\mathbb B$
 
-Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units in the computational basis of the declared display. Put $\tilde Q_{\mathrm{id},0}$ and $\tilde Q_{\mathrm{id},++}$ for the two diagonal primitive idempotents.
+Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units in the computational basis of the declared display. Put $\tilde Q_{\mathrm{id},0}=\widetilde\Pi_{\mathrm{id},++}=\frac12(e_t+i\vec e_z)$ and $\tilde Q_{\mathrm{id},1}=\widetilde\Pi_{\mathrm{id},--}=\frac12(e_t-i\vec e_z)$ for the two diagonal primitive idempotents.
 
 1. **Simple tensor.** Let
    $$
@@ -111,10 +111,10 @@ Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units i
    Its flattening rank is $1$, so $\sigma(T_1)=1$ and $H(T_1)=0$.
 2. **Rank-two diagonal tensor.** Let
    $$
-   T=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}+\tilde Q_{\mathrm{id},++}\otimes\tilde Q_{\mathrm{id},++}.
+   T=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}+\tilde Q_{\mathrm{id},1}\otimes\tilde Q_{\mathrm{id},1}.
    $$
    As a $4\times4$ matrix this is diagonal with two nonzero entries, so its flattening rank is $2$. Hence $\sigma(T)=2$ and $H(T)=a\log_22=a$.
-3. **Sum bound.** Take $T_1=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}$ and $T_2=\tilde Q_{\mathrm{id},++}\otimes\tilde Q_{\mathrm{id},++}$. Both have $\sigma=1$ and $H=0$. Their sum is $T$ from item 2, so
+3. **Sum bound.** Take $T_1=\tilde Q_{\mathrm{id},0}\otimes\tilde Q_{\mathrm{id},0}$ and $T_2=\tilde Q_{\mathrm{id},1}\otimes\tilde Q_{\mathrm{id},1}$. Both have $\sigma=1$ and $H=0$. Their sum is $T$ from item 2, so
    $$
    \sigma(T_1+T_2)=2,\qquad
    H(T_1+T_2)=a,

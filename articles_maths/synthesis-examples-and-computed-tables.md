@@ -12,6 +12,8 @@ This article supplies explicit elements in both sectors, their images under the 
 | the four forms | [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the spectrum | [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
 | the squaring map | [The Squaring Map and the Level Sets of $N$ in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html) |
+| the exchange | [The Sector Exchange by the Central $i$](synthesis-the-sector-exchange-by-the-central-i.html) |
+| the two group actions and orbits | [Similarity and Congruence on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html) |
 | the forms and norms compared | [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html) |
 
 ## Elements in the Two Sectors
@@ -57,7 +59,7 @@ The characteristic quadratic $\eta^2-2Q_t\eta+N=0$ gives:
 | $X_2=\vec e_z$ | $0$ | $1$ | $-i,i$ |
 | $X_3=ie_t+\vec e_z$ | $i$ | $1$ | $0,2i$ |
 
-The two Hermitian null examples $Q_2$ have real roots including $0$, and the material null example $X_3$ has purely imaginary roots including $0$.
+The Hermitian null example $Q_2$ has real roots including $0$, and the material null example $X_3$ has purely imaginary roots including $0$.
 
 ## The Exchange and the Square
 
@@ -74,9 +76,23 @@ For the six elements:
 
 The square of each $X_j\in\mathbb{B}_\Phi$ lies in $\mathbb{B}_\Psi$, and the exchange $J$ sends each $Q_j$ to $\mathbb{B}_\Phi$.
 
+## Orbits
+
+Under the unit-norm congruence group on $\mathbb{B}_\Phi$:
+
+- $X_1=ie_t$ has $N=-1$ and $p_0>0$; its orbit is the sheet $p_0>0$ of $p_0^2-\lvert\vec p\rvert^2=1$.
+- $X_2=\vec e_z$ has $N=1$; its orbit is the spacelike hyperboloid $\lvert\vec p\rvert^2-p_0^2=1$.
+- $X_3=ie_t+\vec e_z$ has $N=0$ and $p_0>0$; its orbit is the punctured sheet $p_0=\lvert\vec p\rvert>0$.
+
+Under the $*$-unitary group on $\mathbb{B}_\Psi$:
+
+- $Q_1=2e_t$ is fixed.
+- $Q_2$ has $t=1$ and $\lvert\vec s\rvert=1$; its orbit is the sphere $\{t=1,\lvert\vec s\rvert=1\}$.
+- $Q_3$ has $t=2$ and $\lvert\vec s\rvert=1$; its orbit is the sphere $\{t=2,\lvert\vec s\rvert=1\}$.
+
 ## A Congruence Check
 
-Let $Q=\tfrac12\sqrt2(e_t+\vec e_x)$, so $N(Q)=1$ (the quaternionic norm of $e_t+\vec e_x$ is $1^2+1^2=2$, and the scale squares to $1/2$). Then $\mathrm{Sd}_Q$ preserves $N$ by the congruence identity. For the non-central $*$-unitary element $U=\vec e_z$, we have $U^{*}=-\vec e_z$ and $UU^{*}=-\vec e_z^2=e_t$, and $\mathrm{Ad}_U(X)=\vec e_z X(-\vec e_z)$ preserves $2\,\mathrm{Sc}$ and $N$. The central phase $U=e^{i\theta e_t}$ is also $*$-unitary and acts trivially on every element because it is central.
+Let $Q=\tfrac54 e_t+\tfrac34 i\vec e_x$. Then $N(Q)=\tfrac{25}{16}-\tfrac{9}{16}=1$, while $Q^{*}=Q$ and $Q^{*}Q=Q^2=\tfrac{17}{8}e_t+\tfrac{15}{8}i\vec e_x\ne e_t$; thus $\mathrm{Sd}_Q$ preserves $N$ and $Q$ is not $*$-unitary. For the non-central $*$-unitary element $U=\vec e_z$, we have $U^{*}=-\vec e_z$ and $UU^{*}=-\vec e_z^2=e_t$, and $\mathrm{Ad}_U(X)=\vec e_z X(-\vec e_z)$ preserves $2\,\mathrm{Sc}$ and $N$. The central phase $U=\exp(i\theta)e_t$ is also $*$-unitary and acts trivially on every element because it is central.
 
 ## Limits
 
@@ -84,7 +100,7 @@ The tables are algebraic computations in the biquaternion basis. They use no phy
 
 ## Summary
 
-The six representative elements show the four restriction rules, the two types of spectrum, the exchange $J$ and the squaring map. The form table confirms $P=H$, $N=\mathrm{Kr}$ on $\mathbb{B}_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb{B}_\Phi$; the spectral table shows real roots on $\mathbb{B}_\Psi$ and imaginary roots on $\mathbb{B}_\Phi$.
+The six representative elements show the four restriction rules, the two types of spectrum, the exchange $J$, the squaring map and the orbits under the two actions; the congruence check distinguishes the two actions. The form table confirms $P=H$, $N=\mathrm{Kr}$ on $\mathbb{B}_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb{B}_\Phi$; the spectral table shows real roots on $\mathbb{B}_\Psi$ and imaginary roots on $\mathbb{B}_\Phi$.
 
 ## Summary of Notation
 

@@ -120,9 +120,9 @@ The equality case is $G=K_{d,d}$ (or a disjoint union of copies), where $i(K_{d,
    so Shearer is an equality.
 3. **A $k$-fold cover.** On the cycle $C_4$ with vertices $1,2,3,4$ and closed neighborhoods $N[1]=\{1,2,4\}$, $N[2]=\{1,2,3\}$, $N[3]=\{2,3,4\}$, $N[4]=\{1,3,4\}$, each vertex lies in $3$ of the sets. For the independent-set indicator vector, each $X_{N[v]}$ has at most $5=2^2+1$ values, so
    $$
-   H(X)\le\frac{4}{3}\log_2 5\approx3.094\text{ bits},
+   H(X)\le\frac{4}{3}\log_2 5\approx3.0959\text{ bits},
    \qquad
-   i(C_4)\le2^{3.094}\approx8.54,
+   i(C_4)\le2^{3.0959}\approx8.550,
    $$
    hence $i(C_4)\le8$; the exact value is $7$, so the bound is valid but not tight at this small size.
 4. **Kahn equality.** For $G=K_{2,2}=C_4$, $d=2$ and $n=4$. The formula gives

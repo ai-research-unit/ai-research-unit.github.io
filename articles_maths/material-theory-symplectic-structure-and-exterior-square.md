@@ -73,7 +73,7 @@ The complementary summand $\ell\wedge\mathfrak k$ has the basis $ie_t\wedge\vec 
 $$
 (X\wedge Y)_{\ell\wedge\mathfrak k}=\sum_{k=x,y,z}(p_0q_k-q_0p_k)\,(ie_t\wedge\vec e_k),
 $$
-and it vanishes exactly when $p_0\vec q=q_0\vec p$, i.e. when the two elements are proportional. The two summands separate the translational data $(p_0,\vec p)$ of a bivector $X\wedge Y$ from its spatial rotation data $\vec p\times\vec q$.
+and it vanishes exactly when $p_0\vec q=q_0\vec p$, that is, when both elements lie in $\mathfrak k$ or the two elements are proportional. The two summands separate the translational data $(p_0,\vec p)$ of a bivector $X\wedge Y$ from its spatial rotation data $\vec p\times\vec q$.
 
 ## Symplectic Forms and Nondegeneracy
 

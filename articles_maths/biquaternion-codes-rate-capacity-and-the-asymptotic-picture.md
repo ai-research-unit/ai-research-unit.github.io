@@ -157,7 +157,7 @@ $$
 $$
 A projective measurement in the Peirce basis distinguishes the two states perfectly, so the accessible information equals $\chi=1$ bit and the Holevo bound is tight for this orthogonal ensemble.
 
-**Nonorthogonal check.** Take $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},--}$ and $\tilde\rho_1=\tilde Q_{\mathrm{plus}}$ with $\tilde Q_{\mathrm{plus}}=\frac12(e_t+i\vec e_x)$, equally likely. Then $\tilde\rho_{\mathrm{avg}}=\frac12(\widetilde\Pi_{\mathrm{id},--}+\tilde Q_{\mathrm{plus}})$ has matrix $\begin{pmatrix}3/4&1/4\\1/4&1/4\end{pmatrix}$ with entropy $0.600876$ bits (using eigenvalues $(1\pm1/\sqrt2)/2$). Both states are pure, so
+**Nonorthogonal check.** Take $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},++}$ and $\tilde\rho_1=\tilde Q_{\mathrm{plus}}$ with $\tilde Q_{\mathrm{plus}}=\frac12(e_t+i\vec e_x)$, equally likely. Then $\tilde\rho_{\mathrm{avg}}=\frac12(\widetilde\Pi_{\mathrm{id},++}+\tilde Q_{\mathrm{plus}})$ has matrix $\begin{pmatrix}3/4&1/4\\1/4&1/4\end{pmatrix}$ with entropy $0.600876$ bits (using eigenvalues $(1\pm1/\sqrt2)/2$). Both states are pure, so
 $$
 \chi=0.600876\ \text{bits}.
 $$

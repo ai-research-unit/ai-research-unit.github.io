@@ -84,7 +84,7 @@ The inertias on the two sectors are:
 | $N$ | $(1,3)$ | $(3,1)$ |
 | $\mathrm{Kr}$ | $(1,3)$ | $(1,3)$ |
 
-The definite form $H$ has null set $\{0\}$ on both sectors. On $\mathbb{B}_\Psi$ the null set of $N$ (and of $\mathrm{Kr}$) is the light cone $\{t^2=\lvert\vec s\rvert^2\}$. On $\mathbb{B}_\Phi$ the null set of $N$ (and of $\mathrm{Kr}$) is the material null cone $\{p_0^2=\lvert\vec p\rvert^2\}$. Both cones contain the origin and have two non-zero sheets; the central $i$ maps one cone onto the other with a sign. The common zero set of all four forms is $\{0\}$ on both sectors.
+The definite form $H$ has null set $\{0\}$ on both sectors. On $\mathbb{B}_\Psi$ the null set of $N$ (and of $\mathrm{Kr}$) is the light cone $\{t^2=\lvert\vec s\rvert^2\}$. On $\mathbb{B}_\Phi$ the null set of $N$ (and of $\mathrm{Kr}$) is the material null cone $\{p_0^2=\lvert\vec p\rvert^2\}$. Both null sets contain the origin and have two non-zero sheets; the central $i$ maps one null set onto the other. The common zero set of all four forms is $\{0\}$ on both sectors.
 
 ## The Positive Cone
 
@@ -94,7 +94,7 @@ $$
 C=\{t e_t+i\vec s:t\ge\lvert\vec s\rvert\},
 $$
 
-with boundary the light cone and apex the origin. On $\mathbb{B}_\Phi$ there is no analogous positive cone: $N$ has inertia $(3,1)$, and the square of an anti-Hermitian element lies in $\mathbb{B}_\Psi$, so no cone of squares stays in $\mathbb{B}_\Phi$.
+with boundary the forward sheet $\{t=\lvert\vec s\rvert\}$ and apex the origin. On $\mathbb{B}_\Phi$ there is no analogous positive cone: $N$ has inertia $(3,1)$, and the square of an anti-Hermitian element lies in $\mathbb{B}_\Psi$, so no cone of squares stays in $\mathbb{B}_\Phi$.
 
 ## Limits
 

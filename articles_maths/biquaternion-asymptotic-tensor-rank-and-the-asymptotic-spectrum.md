@@ -74,18 +74,18 @@ The **flattening rank** is the matrix rank of $T_{A:B}$.
 
 **Proposition.** For every bipartition $A:B$,
 $$
-\tilde\rho_{A:B}(T)\le R(T).
+\operatorname{rank}_{A:B}(T)\le R(T).
 $$
 Consequently
 $$
-\tilde\rho_{A:B}(T^{\otimes n})=\tilde\rho_{A:B}(T)^n\le R(T^{\otimes n}),
+\operatorname{rank}_{A:B}(T^{\otimes n})=\operatorname{rank}_{A:B}(T)^n\le R(T^{\otimes n}),
 $$
 and taking $n$-th roots gives
 $$
-\tilde\rho_{A:B}(T)\le R_\infty(T).
+\operatorname{rank}_{A:B}(T)\le R_\infty(T).
 $$
 
-*Proof.* A simple tensor is sent by the flattening to a rank-one matrix, so a decomposition into $r$ simple tensors gives a matrix of rank at most $r$. The matrix rank is multiplicative under tensor products, $\tilde\rho(T^{\otimes n})=\tilde\rho(T)^n$.
+*Proof.* A simple tensor is sent by the flattening to a rank-one matrix, so a decomposition into $r$ simple tensors gives a matrix of rank at most $r$. The matrix rank is multiplicative under tensor products, $\operatorname{rank}_{A:B}(T^{\otimes n})=\operatorname{rank}_{A:B}(T)^n$.
 
 **The flattening bound is not always tight.** For $k\ge3$ the maximum of the flattening ranks can be strictly smaller than the tensor rank; the asymptotic spectrum supplies sharper multiplicative monotones.
 
@@ -99,7 +99,7 @@ $$
    I_2=e_0\otimes e_0+e_1\otimes e_1,
    $$
    has rank $2$: the flattening is the identity matrix of rank $2$, and the display is a decomposition into two simple tensors. Hence $R(I_2)=R_\infty(I_2)=2$.
-3. The $n$-fold identity tensor $\sum_{x\in\{0,1\}^n}e_x\otimes e_x$, with $e_x$ the computational basis vector, has rank $2^n$ and asymptotic rank $2$.
+3. The $n$-fold identity tensor $\sum_{x\in\{0,1\}^n}e_x\otimes e_x$, with $e_x$ the computational basis vector, has rank $2^n$ and asymptotic rank $2^n$.
 
 ### Diagonal Two-Term and Three-Term One-Excitation Tensors
 
@@ -146,7 +146,7 @@ The minimum is attained, and the spectrum is a compact Hausdorff space in the to
 *Proof sketch.* Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in *Biquaternion Spectral Points and the Restriction Order*; the finite-dimensional examples above are consistent with it.
 
 **What the spectrum contains.**
-- The flattening ranks $\tilde\rho_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
+- The flattening ranks $\operatorname{rank}_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
 - The **entropy functionals** built from the entropy of the reduced slices of a tensor, and the **support functionals**, are further spectral points; they are multiplicative and monotone.
 - The minimum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.
 

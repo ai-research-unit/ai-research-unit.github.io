@@ -85,7 +85,7 @@ $$
 where $E_i^{1/2}$ is the positive square root in $\mathbb B_\Psi$ and $S=\mathbb C^2$ is only the underlying module. Then:
 
 1. $V$ is an isometry;
-2. the orthogonal elements $P_i=e_t\otimes E^{\mathrm{(anc)}}_{ii}$ of the dilated matrix algebra $\mathbb B\otimes M_m(\mathbb C)$ form a sharp measurement;
+2. the orthogonal elements $P_i=e_t\otimes|g_i\rangle\langle g_i|$ of the dilated matrix algebra $\mathbb B\otimes M_m(\mathbb C)$ form a sharp measurement;
 3. for every state $\tilde\rho$,
 $$
 V^*P_iV=E_i,
@@ -239,7 +239,7 @@ $$
 $$
 so the three bases are pairwise mutually unbiased. The probabilities in the three bases are $p_{\pm}(\vec e_k)=\frac12(1\pm r_k)$ for a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$, hence $r_k=p_+(\vec e_k)-p_-(\vec e_k)$: the three coordinate measurements determine the state.
 
-For two factors the register algebra is $\mathbb B^{\otimes2}\cong M_4(\mathbb C)$, whose module has $d=4$. A complete set has $d+1=5$ mutually unbiased bases. The tensor products of the three single-factor bases give three mutually unbiased product bases, with overlaps $\frac12\cdot\frac12=\frac14$, but not five. The four Bell idempotents form another idempotent basis, and a Bell idempotent has overlap $0$ or $\tfrac12$ with a product idempotent, according to whether the product state is uncorrelated or maximally correlated with it; its overlap is not uniformly $\tfrac14$. Thus the Bell basis is maximally entangled and has no product-basis unbiasedness, and it cannot belong to the same complete MUB set. The general finite-dimensional facts are: at most $d+1$ mutually unbiased bases exist, and a complete set of $d+1$ exists when $d$ is a prime power; for $d=4$ the complete set has $5$ bases. The theorem belongs to finite-dimensional linear algebra and is not reproved here.
+For two factors the register algebra is $\mathbb B^{\otimes2}\cong M_4(\mathbb C)$, whose module has $d=4$. A complete set has $d+1=5$ mutually unbiased bases. The tensor products of the three single-factor bases give three mutually unbiased product bases, with overlaps $\frac12\cdot\frac12=\frac14$, but not five. The four Bell idempotents form another idempotent basis. The overlap of a Bell idempotent with a product idempotent is not fixed: it can be $0$, $\tfrac14$, or $\tfrac12$. In particular, the Bell basis is not mutually unbiased with the product bases, so it cannot be added to the three product bases to complete a MUB set. The general finite-dimensional facts are: at most $d+1$ mutually unbiased bases exist, and a complete set of $d+1$ exists when $d$ is a prime power; for $d=4$ the complete set has $5$ bases. The theorem belongs to finite-dimensional linear algebra and is not reproved here.
 
 ## The Effect Structure
 

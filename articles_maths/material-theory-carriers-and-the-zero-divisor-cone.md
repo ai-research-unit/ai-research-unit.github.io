@@ -41,7 +41,7 @@ N(\vec v)=\vec v\cdot\vec v=|\vec v|^2,
 $$
 because $\vec v^{\natural}=-\vec v$ and $\vec v^{\natural}\vec v=-\vec v^2=|\vec v|^2e_t$. It is the only carrier on which the multiplicative norm is definite, and every non-zero element of $\mathfrak{k}$ is invertible.
 
-The closure of $\mathfrak{k}$ is the anti-Hermitian slice $\mathbb{B}_\Phi=\mathfrak{k}\oplus i\mathbb{R}e_t$, obtained by adjoining the imaginary scalar line. The closure is not a subalgebra under the plain product, but it is closed under the commutator, and $[\mathbb{B}_\Phi,\mathbb{B}_\Phi]=\mathfrak{k}$; the vector square $\vec v^2=-|\vec v|^2e_t$ shows why the scalar direction must be adjoined for a representation. Under conjugation by a unitary element $\tilde U$, $\vec v\mapsto\tilde U\vec v\tilde U^*$, the generator $\frac12\vec u_{\mathrm r}$ acts by the cross product with the axis $\vec u_{\mathrm r}$; its spectrum is $\{+1,-1,0\}$, one eigenvalue $+1$ along the axis and $0$ on it, so a full turn acts as $+1$ and the carrier is spin one. The dimensions agree: $2s+1=3=\dim_{\mathbb{R}}\mathfrak{k}$.
+The closure of $\mathfrak{k}$ is the anti-Hermitian slice $\mathbb{B}_\Phi=\mathfrak{k}\oplus i\mathbb{R}e_t$, obtained by adjoining the imaginary scalar line. The closure is not a subalgebra under the plain product, but it is closed under the commutator, and $[\mathbb{B}_\Phi,\mathbb{B}_\Phi]=\mathfrak{k}$; the vector square $\vec v^2=-|\vec v|^2e_t$ shows why the scalar direction must be adjoined for a representation. Under conjugation by a unitary element $\tilde U$, $\vec v\mapsto\tilde U\vec v\tilde U^*$, the generator $\frac12\vec u_{\mathrm r}$ acts by the cross product with the axis $\vec u_{\mathrm r}$; its weights are $\{+1,-1,0\}$, with weight $0$ along the axis and weights $\pm1$ on the complexified orthogonal plane, so a full turn acts as $+1$ and the carrier is spin one. The dimensions agree: $2s+1=3=\dim_{\mathbb{R}}\mathfrak{k}$.
 
 ## The Zero-Divisor Cone in the Algebra
 
@@ -65,19 +65,19 @@ the material null cone, and the pure stratum meets the slice only at the origin.
 
 ## The Lightlike Idempotent Identity
 
-For a non-zero lightlike element $X=ip_0e_t+\vec p$, the equation $N(X)=0$ gives $p_0=\pm|\vec p|$. If $\vec p\neq0$, write $\vec n=\vec p/|\vec p|\in S^2$ and $\vec p=p_0\vec n$. Then
+For a non-zero lightlike element $X=ip_0e_t+\vec p$, the equation $N(X)=0$ gives $p_0=\pm|\vec p|$. If $\vec p\neq0$, write $\vec n=\vec p/p_0\in S^2$; then $\vec p=p_0\vec n$, and
 $$
 X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n).
 $$
 The element $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent with $N(\tilde\Pi_{\mathrm{id},--})=0$ and $\tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--}$; the other rank-one idempotent is $\tilde\Pi_{\mathrm{id},++}(\vec n)=\frac12(e_t+i\vec n)$. Thus the non-zero material null cone is the imaginary-scaled rank-one projective sphere:
 $$
-\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}/\!\sim .
+\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}.
 $$
 The two sheets differ by the sign of $p_0$. This is the sharpest sense in which the two sectors meet: not through a symmetry of one sector, but through the identity $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$, which carries the material cone onto the cone over the rank-one Hermitian idempotents.
 
 ## Annihilators
 
-For a zero divisor $Q\ne0$, the left and right annihilators $\{Z:QZ=0\}$ and $\{Z:ZQ=0\}$ are distinct complex planes whose intersection, the two-sided annihilator, is the complex line $\mathbb{C}Q^{\natural}$. For a material lightlike $X=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$, the left annihilator is the plane of the reflected projector, and the right annihilator is the plane of the projector itself; their intersection is the complex line of $X^{\natural}$. The annihilators are used in article 5 to describe the kernel of the congruence at a null parameter.
+For a zero divisor $Q\ne0$, the left and right annihilators $\{Z:QZ=0\}$ and $\{Z:ZQ=0\}$ are distinct complex planes whose intersection, the two-sided annihilator, is the complex line $\mathbb{C}Q^{\natural}$. For a material lightlike $X=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$, both annihilators are ideals of the reflected projector $\tilde\Pi_{\mathrm{id},++}(\vec n)$: the left annihilator is $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ and the right annihilator is $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$; their intersection is the complex line of $X^{\natural}$. The annihilators are attached to a null parameter; the kernel of the congruence there is the hyperplane described in article 5.
 
 ## Invertibility and the Complement of the Cone
 
@@ -97,7 +97,7 @@ The carrier roster has the line of spin $0$, the plane of spin $\frac12$ and the
 | --- | --- |
 | $\mathfrak{k}$ | the vector carrier $\mathbb{R}^3$ |
 | $\mathcal{N}$ | the zero-divisor cone $\{Q\in\mathbb{B}\setminus\{0\}:N(Q)=0\}$ |
-| $\mathcal{N}_\Phi$ | $\mathcal{N}\cap\mathbb{B}_\Phi$, the material null cone |
+| $\mathcal{N}_\Phi$ | $\mathcal{N}\cap\mathbb{B}_\Phi=\{X\in\mathbb{B}_\Phi\setminus\{0\}:N(X)=0\}$, the punctured material null cone |
 | $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$ | $\tfrac12(e_t\mp i\vec n)$, rank-one Hermitian idempotents |
 | $\operatorname{Ann}(Q)$ | the two-sided annihilator $\mathbb{C}Q^{\natural}$ |
 

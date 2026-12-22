@@ -82,7 +82,7 @@ $$
 $$
 W_{\mathrm{ext}}\le \frac{1}{\beta}I(X:S).
 $$
-The record is an auxiliary register with its own entropy; the mutual information counts the correlation that the feedback can convert into work. Erasing the record removes that correlation and pays the corresponding entropy cost. The demon is not a violation of the second law; it is a bookkeeping of the memory.
+The record is an auxiliary register with its own entropy. The mutual information bounds the work the feedback can extract. Erasing the record costs at least $\beta^{-1}H(X)$, and $H(X)\ge I(X:S)$. The demon is not a violation of the second law; it is a bookkeeping of the memory.
 
 **A biased state.** For $\tilde\rho=\frac12(e_t+i r\vec e_z)$ the outcome probabilities are $p_\pm=(1\pm r)/2$ and
 $$
@@ -97,7 +97,7 @@ for a measurement in the Peirce basis, because the measurement is a rank-one pro
 | erase $\tilde\rho$ to pure ($H=0$) | $W\ge\beta^{-1}S(\tilde\rho)$ | $S$ decreases by $S(\tilde\rho)$ |
 | erase one bit | $W\ge\beta^{-1}\ln2$ | one bit removed |
 | feedback with record $X$ | $W_{\mathrm{ext}}\le\beta^{-1}I(X:S)$ | correlation converted |
-| erase record | $W\ge\beta^{-1}I(X:S)$ | correlation removed |
+| erase record | $W\ge\beta^{-1}H(X)\ge\beta^{-1}I(X:S)$ | record entropy removed |
 | full demon cycle | $W_{\mathrm{net}}\le0$ | total entropy nondecreasing |
 
 The balance is exact in the finite-dimensional algebra. It requires no thermodynamic limit and no classical approximation; it is the variational principle for the Gibbs state applied to the system, the reservoir, and the memory together.

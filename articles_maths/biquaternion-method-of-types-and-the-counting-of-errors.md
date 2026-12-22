@@ -130,7 +130,7 @@ The binary types are $k\in\{0,1,2,3\}$ where $k$ is the number of ones.
 | $(1,0)$ | $\binom33=1$ | $0$ |
 | sum | $1+3+3+1=8=2^3$ | |
 
-There are $n+1=4$ types. The entropy approximation $2^{nH_2(P)}=2^3=8$ for the middle type overcounts the actual $3$; the polynomial prefactor is not negligible at $n=3$.
+There are $n+1=4$ types. The entropy approximation $2^{nH_2(P)}=2^{3\cdot0.918296}\approx6.75$ for the middle type overcounts the actual $3$; the polynomial prefactor is not negligible at $n=3$.
 
 ### $n=4$
 

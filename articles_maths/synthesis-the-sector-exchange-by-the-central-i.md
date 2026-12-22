@@ -23,7 +23,7 @@ J(\mathbb{B}_\Psi)=\mathbb{B}_\Phi,\qquad
 J^2=-\mathrm{id}.
 $$
 
-Thus $J$ is an invertible real-linear (indeed complex-linear) map with $J^{-1}=-J$. It is multiplication by the unit central element $ie_t$, so it is an algebra automorphism of $\mathbb{B}$.
+Thus $J$ is an invertible real-linear (indeed complex-linear) map with $J^{-1}=-J$. It is multiplication by the central element $ie_t$, so $J(XY)=J(X)Y=XJ(Y)$; it is not an algebra automorphism: $J(X)J(Y)=-XY$ and $J(e_t)=ie_t\ne e_t$. It is a complex-linear automorphism of the underlying space.
 
 For the star, using $\bar{i}=-i$ and ${}^{*}=\bar{\cdot}\circ{}^{\natural}$,
 
@@ -74,7 +74,7 @@ P(JX)=-P(X),\qquad
 N(JX)=-N(X).
 $$
 
-The signs come from the central factor: $H$ and $\mathrm{Kr}$ are insensitive to it, while $P$ and $N$ are quadratic in a complex-linear slot and change sign under $i^2=-1$. The map $J$ preserves the null sets of $N$ and of $\mathrm{Kr}$, while it interchanges the positive and negative values of $P$ and $N$.
+The signs come from the central factor: $H$ and $\mathrm{Kr}$ are insensitive to it, while $P$ and $N$ are quadratic in a complex-linear slot and change sign under $i^2=-1$. The map $J$ preserves the null sets of $N$ and of $\mathrm{Kr}$; on the sectors, where $P$ and $N$ are real, it interchanges their positive and negative values.
 
 On the polarizations the same computation gives, for $X_1,X_2\in\mathbb{B}$,
 

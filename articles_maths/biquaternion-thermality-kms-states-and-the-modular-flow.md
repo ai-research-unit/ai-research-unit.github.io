@@ -61,7 +61,7 @@ The third line is the cyclic move of the factor $e^{-\beta H}e^{itH}$ past $a,b$
 $$
 e^{-\beta(E_n-E_m)}\,\omega(E_{mn}E_{nm})=e^{-\beta(E_n-E_m)}p_m=p_n=\omega(E_{nm}E_{mn}),
 $$
-so $p_n/p_m=e^{-\beta(E_n-E_m)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Applying the boundary relation to $a=E_{mn}$ and the same corner unit in the opposite ordering, or equivalently reading the $mn$ matrix element of the state from $\omega(E_{nm}E_{mn})$, gives $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$.
+so $p_n/p_m=e^{-\beta(E_n-E_m)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Applying the boundary relation to $a=E_{mn}$ and the same corner unit in the opposite ordering, or equivalently reading the $mn$ matrix element of the state from $\omega(E_{nm}E_{mn})$, gives $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$.
 
 ## The Modular Flow
 
@@ -186,8 +186,8 @@ Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal 
 | Gibbs state | $\tilde\rho_\beta=e^{-\beta H}/Z$ | KMS at $\beta$ |
 | modular Hamiltonian | $K=-\log\tilde\rho$ | $\tilde\rho=e^{-K}$ |
 | modular flow | $\sigma_t^{\tilde\rho}(a)=\tilde\rho^{-it}a\tilde\rho^{it}$ | KMS at $1$ |
-| rescaled flow | $\sigma_{\beta t}^{\tilde\rho}$ | KMS at $\beta$ |
-| Euclidean period | $G_{a,b}(\tau+\beta)=G_{a,b}(\tau)$ | thermal circle of circumference $\beta$ |
+| rescaled flow | $\sigma_{t/\beta}^{\tilde\rho}$ | KMS at $\beta$ |
+| Euclidean shift | $G_{a,b}(\tau+\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta\,b\,a(\tau))$ | twisted shift, not fixed-order periodic |
 
 ## Further Reading
 

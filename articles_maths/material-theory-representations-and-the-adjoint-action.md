@@ -38,7 +38,7 @@ For $X=ip_0e_t+\vec p$ and $Y=iq_0e_t+\vec q$,
 $$
 \operatorname{ad}_X(Y)=[X,Y]=2\,\vec p\times\vec q .
 $$
-The scalar parts are invisible: $\operatorname{ad}_X$ depends only on $\vec p$, vanishes for $X\in\mathfrak{z}$, and preserves both $\mathfrak{z}$ and $\mathfrak{k}$. On $\mathfrak{k}$ it is the rotation operator $\vec q\mapsto2\vec p\times\vec q$, which is skew for the Euclidean form $\vec q\cdot\vec q$: $\vec p\times\vec q$ is orthogonal to $\vec q$. The adjoint orbit of a non-zero element of $\mathfrak{k}$ is the two-sphere of radius $2|\vec p|$ in the plane orthogonal to $\vec p$; the adjoint orbit of an element with $\vec p=0$ is a point.
+The scalar parts are invisible: $\operatorname{ad}_X$ depends only on $\vec p$, vanishes for $X\in\mathfrak{z}$, and preserves both $\mathfrak{z}$ and $\mathfrak{k}$. On $\mathfrak{k}$ it is the rotation operator $\vec q\mapsto2\vec p\times\vec q$, which is skew for the Euclidean form $\vec q\cdot\vec q$: $\vec p\times\vec q$ is orthogonal to $\vec q$. Under the adjoint group $U(2)$ the orbit of a non-zero element $\vec p\in\mathfrak{k}$ is the two-sphere of radius $|\vec p|$ centred at $0$; an element with $\vec p=0$ has a point orbit.
 
 ## Weights
 
@@ -50,11 +50,11 @@ $$
 $$
 On the complex combinations $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ it is diagonal:
 $$
-\operatorname{ad}_{\vec e_z}(\vec e_x+i\vec e_y)=2i(\vec e_x+i\vec e_y),\qquad
-\operatorname{ad}_{\vec e_z}(\vec e_x-i\vec e_y)=-2i(\vec e_x-i\vec e_y),\qquad
+\operatorname{ad}_{\vec e_z}(\vec e_x+i\vec e_y)=-2i(\vec e_x+i\vec e_y),\qquad
+\operatorname{ad}_{\vec e_z}(\vec e_x-i\vec e_y)=2i(\vec e_x-i\vec e_y),\qquad
 \operatorname{ad}_{\vec e_z}(\vec e_z)=0.
 $$
-The weights are $+2i$, $-2i$ and $0$; up to the factor $2$ and the central $i$ of the commutator normalisation they are the weights $+1$, $-1$, $0$ of the spin-one representation. The central line $\mathfrak{z}$ carries the zero weight only. The adjoint representation of $\mathbb{B}_\Phi$ is therefore the sum of the trivial representation on $\mathfrak{z}$ and the spin-one representation on $\mathfrak{k}$.
+The weights are $-2i$, $+2i$ and $0$; up to the factor $2$ and the central $i$ of the commutator normalisation they are the weights $-1$, $+1$, $0$ of the spin-one representation. The central line $\mathfrak{z}$ carries the zero weight only. The adjoint representation of $\mathbb{B}_\Phi$ is therefore the sum of the trivial representation on $\mathfrak{z}$ and the spin-one representation on $\mathfrak{k}$.
 
 ## The Three Carriers
 
@@ -74,7 +74,7 @@ The representations are real Lie-algebra representations of the four-dimensional
 
 ## Summary
 
-$\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\mathbb{R}e_t$ and derived algebra $\mathfrak{k}=\mathbb{R}^3$. The adjoint action vanishes on the centre and acts on $\mathfrak{k}$ by $2\vec p\times\cdot$, whose complexified weights are $+2i$, $-2i$, $0$, the spin-one weights $+1$, $-1$, $0$ up to normalisation. The adjoint representation is the trivial line plus the spin-one carrier; the spin-$\frac12$ carrier is not part of it.
+$\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\mathbb{R}e_t$ and derived algebra $\mathfrak{k}=\mathbb{R}^3$. The adjoint action vanishes on the centre and acts on $\mathfrak{k}$ by $2\vec p\times\cdot$, whose complexified weights are $-2i$, $+2i$, $0$, the spin-one weights $-1$, $+1$, $0$ up to normalisation. The adjoint representation is the trivial line plus the spin-one carrier; the spin-$\frac12$ carrier is not part of it.
 
 ## Summary of Notation
 
@@ -84,7 +84,7 @@ $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\math
 | $\mathfrak{z}=i\mathbb{R}e_t$ | the centre |
 | $\mathfrak{k}=\mathbb{R}^3$ | the derived algebra and spin-one carrier |
 | $\operatorname{ad}_X(Y)=[X,Y]$ | the adjoint action |
-| weights $+2i,-2i,0$ | eigenvalues of $\operatorname{ad}_{\vec e_z}$ on $\mathfrak{k}_{\mathbb C}$ |
+| weights $-2i,+2i,0$ | eigenvalues of $\operatorname{ad}_{\vec e_z}$ on $\mathfrak{k}_{\mathbb C}$ |
 
 ## Further Reading
 
