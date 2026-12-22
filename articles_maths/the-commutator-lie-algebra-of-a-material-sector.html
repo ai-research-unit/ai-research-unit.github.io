@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-commutator-lie-algebra-of-a-material-sector"><strong>The Commutator Lie Algebra of a Material Sector</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The material sector $A^{-}$ of an algebra with involution is closed under the commutator and therefore carries a real Lie algebra structure. This article records the bracket, the centre, the derived algebra, the ideals, the Killing form and the action of the informational sector by commutators, and lists the Lie algebras of the standard instances. The closure of the bracket is from <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>; the general Lie-theoretic vocabulary is <a href="lie-algebras-a-general-introduction.html">Lie Algebras: A General Introduction</a>.</p>
+<p>The material sector $A^{-}$ of an algebra with involution is closed under the commutator and therefore carries a real Lie algebra structure. This article records the bracket, the centre, the derived algebra, the ideals, the Killing form and the mixed commutators between the two sectors, and lists the Lie algebras of the standard instances. The closure of the bracket is from <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>; the general Lie-theoretic vocabulary is <a href="lie-algebras-a-general-introduction.html">Lie Algebras: A General Introduction</a>.</p>
 <p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, and $[x,y]=xy-yx$ is the commutator. The Lie algebra of $A^{-}$ is written $\mathfrak g^-=(A^{-},[\ ,\ ])$. The adjoint operator is $\operatorname{ad}_x(y)=[x,y]$.</p>
 <h2 id="the-bracket-and-the-centre">The Bracket and the Centre</h2>
 <p><strong>Proposition (Lie algebra).</strong> $A^{-}$ is closed under the commutator and $\mathfrak g^-$ is a real Lie algebra: the bracket is bilinear and alternating, and the Jacobi identity holds as a consequence of associativity of $A$.</p>
@@ -86,12 +86,12 @@ If $A$ is simple and $\sigma$ is nontrivial, the intersection is contained in th
 <p><em>Proof.</em> The Lie centre is by definition the set of $x\in A^{-}$ that commute with every $y\in A^{-}$; this is $A^{-}\cap Z(A)$. $\square$</p>
 <p><strong>The derived algebra.</strong> The derived algebra is $\mathfrak g^-{}^{(1)}=[A^{-},A^{-}]$, a Lie ideal of $\mathfrak g^-$. It is contained in $A^{-}$ and consists of the commutators. The lower central and derived series of $\mathfrak g^-$ are defined as usual; their termination is the solvability/nilpotency of the material Lie algebra. For $\mathbb H$ the bracket is the cross product on $\mathbb R^3$ and $\mathfrak g^-$ is semisimple; for the matrix algebra $M_n(\mathbb R)$ with transpose the derived algebra of $\mathfrak{so}(n)$ is $\mathfrak{so}(n)$ for $n\ge3$.</p>
 <p><strong>Ideals.</strong> An ideal of $\mathfrak g^-$ is a subspace $\mathfrak i\subseteq A^{-}$ with $[A^{-},\mathfrak i]\subseteq\mathfrak i$. Since $A^{-}$ is not in general an associative subalgebra, an associative two-sided ideal of $A$ contained in $A^{-}$ is a Lie ideal, but not conversely. The classification of the ideals is the classification of the Lie algebra; no general claim is made here.</p>
-<h2 id="the-action-of-the-informational-sector">The Action of the Informational Sector</h2>
-<p>By the closure table, $[A^{+},A^{-}]\subseteq A^{-}$. Hence $A^{+}$ acts on $A^{-}$ by derivations:
+<h2 id="mixed-commutators-and-the-adjoint-action">Mixed Commutators and the Adjoint Action</h2>
+<p>By the closure table, $[A^{+},A^{-}]\subseteq A^{+}$ and $[A^{-},A^{-}]\subseteq A^{-}$. Thus for $a\in A^{+}$ and $x\in A^{-}$ the commutator $[a,x]=ax-xa$ lies in $A^{+}$, not in $A^{-}$: the informational sector does not act on $A^{-}$ by commutators. The inner action on $\mathfrak g^-$ is by $A^{-}$ itself:
 $$
-D_a(x)=[a,x],\qquad a\in A^{+},\ x\in A^{-}.
+\operatorname{ad}_x(y)=[x,y],\qquad x,y\in A^{-},
 $$
-The map $a\mapsto D_a$ is a Lie algebra homomorphism from $A^{+}$ with its commutator bracket to $\mathfrak{gl}(A^{-})$; the kernel is $A^{+}\cap Z(A)$. In the biquaternion instance the informational sector acts by the two-sided action on the material sector and the decomposition into the central and the $\mathfrak{su}(2)$ parts.</p>
+and these are derivations of $\mathfrak g^-$. For $x\in A^{-}$ one also has $[x,A^{+}]\subseteq A^{+}$, so $A^{-}$ acts by commutators on $A^{+}$ as well. In the biquaternion instance $A^{-}\cong\mathfrak u(2)$ acts by inner derivations, and the central $\mathfrak u(1)$ summand acts trivially because it lies in the centre.</p>
 <h2 id="the-killing-form">The Killing Form</h2>
 <p>The <strong>Killing form</strong> of $\mathfrak g^-$ is
 $$
@@ -135,7 +135,7 @@ It is a symmetric invariant bilinear form: $K([x,y],z)=K(x,[y,z])$ for all $x,y,
 </tbody>
 </table></div>
 <h2 id="summary">Summary</h2>
-<p>The material sector $A^{-}$ is a real Lie algebra for the commutator, called the commutator Lie algebra or material Lie algebra. Its centre is $A^{-}\cap Z(A)$; its derived algebra is $[A^{-},A^{-}]$; its ideals are the Lie ideals of the bracket. The informational sector acts on $A^{-}$ by derivations $D_a(x)=[a,x]$, and the Killing form is the invariant bilinear form $K(x,y)=\operatorname{tr}(\operatorname{ad}_x\operatorname{ad}_y)$. The instances are $\mathfrak{su}(2)$, $\mathfrak{sl}_2(\mathbb R)$, $\mathfrak{so}(n)$, $\mathfrak{u}(n)$ and $\mathfrak{u}(2)$.</p>
+<p>The material sector $A^{-}$ is a real Lie algebra for the commutator, called the commutator Lie algebra or material Lie algebra. Its centre is $A^{-}\cap Z(A)$; its derived algebra is $[A^{-},A^{-}]$; its ideals are the Lie ideals of the bracket. The material sector acts on itself by inner derivations $\operatorname{ad}_x(y)=[x,y]$ and on $A^{+}$ by commutators; mixed commutators satisfy $[A^{+},A^{-}]\subseteq A^{+}$. The Killing form is the invariant bilinear form $K(x,y)=\operatorname{tr}(\operatorname{ad}_x\operatorname{ad}_y)$. The instances are $\mathfrak{su}(2)$, $\mathfrak{sl}_2(\mathbb R)$, $\mathfrak{so}(n)$, $\mathfrak{u}(n)$ and $\mathfrak{u}(2)$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
