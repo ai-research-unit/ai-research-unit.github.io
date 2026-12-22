@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Element, the Conjugations and the Lie Algebra in the Material Sector — Biquaternion Universe</title>
+  <title>The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector — Biquaternion Universe</title>
   <meta name="description" content="The material sector is the anti-Hermitian slice of the biquaternion algebra. This article fixes the element, the four conjugations and the four real…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,10 +71,10 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-element-the-conjugations-and-the-lie-algebra-in-the-material-sector"><strong>The Element, the Conjugations and the Lie Algebra in the Material Sector</strong></h1>
+        <h1 id="the-element-the-conjugations-the-lie-algebra-and-the-adjoint-action-in-the-material-sector"><strong>The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The material sector is the anti-Hermitian slice $\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\}$ of the biquaternion algebra. This article fixes the element, the four conjugations and the four real coordinate blocks, the six remarkable subspaces and their intersections with the slice, the product rules that leave and re-enter the slice, and the Lie algebra structure $\mathbb{B}_\Phi\cong\mathfrak{u}(2)$. It ends with the four strata of regularity and radiality and the scaled idempotents on the null cone: in particular the slice has no non-zero idempotent and no non-zero square-zero element, while every non-zero lightlike material element is the imaginary multiple of a rank-one Hermitian idempotent.</p>
-<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<p>The material sector is the anti-Hermitian slice $\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\}$ of the biquaternion algebra. This article fixes the element, the four conjugations and the four real coordinate blocks, the six remarkable subspaces and their intersections with the slice, the product rules that leave and re-enter the slice, the Lie algebra structure $\mathbb{B}_\Phi\cong\mathfrak{u}(2)$, and the adjoint action, the weights and the carriers of that Lie algebra. It ends with the four strata of regularity and radiality and the scaled idempotents on the null cone: in particular the slice has no non-zero idempotent and no non-zero square-zero element, while every non-zero lightlike material element is the imaginary multiple of a rank-one Hermitian idempotent.</p>
+<p>The article is the merge of the former element/conjugations article and the former representations/adjoint-action article. The representation sources are the spin-representation and carrier articles of the Biquaternions Algebra category, in particular <a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>, <a href="spin-representations-of-the-orthogonal-lie-algebra-with-inner-conjugation.html">Spin Representations of the Orthogonal Lie Algebra with Inner Conjugation</a> and <a href="from-the-spin-to-the-carriers-and-the-closures.html">From the Spin to the Carriers and the Closures</a>. The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
 <h2 id="the-source-table">The Source Table</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -305,10 +305,74 @@ $$
 The shape $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent of the informational sector; the coefficient $\alpha=2iq'_{1t}$ is purely imaginary and non-zero, and the rescaling scalar is $\alpha^{-1}=1/(2iq'_{1t})$. Thus the non-zero lightlike material elements are exactly the scaled idempotents $\alpha\tilde\Pi_{\mathrm{id},--}(\vec n)$: they form the non-regular radial stratum $\Sigma_{01}=\mathcal{N}_\Phi$, the double null cone with apex removed, with the two sheets distinguished by the sign of $q'_{1t}$.</p>
 <p>The two plain absences follow directly from the same square formula. There is no non-zero idempotent and no non-zero square-zero element in $\mathbb{B}_\Phi$: the vector part of $\tilde Q_1^2=\tilde Q_1$ forces $\vec q_1=0$ and the scalar part then gives $q'_{1t}=0$, while $\tilde Q_1^2=0$ forces $q'_{1t}=0$ and $\vec q_1=0$, so $\Sigma_{00}=\{0\}$. The idempotent shapes are not absent from the algebra; they lie in the informational sector, and their imaginary multiples are the scaled idempotents of $\Sigma_{01}$.</p>
 <p>The scalar part of every material square is non-positive, and is zero only at $\tilde Q_1=0$; this is used in the squaring map (article 3) and in the absence of a material root of $e_t$ (article 8).</p>
+<h2 id="the-lie-algebra-decomposition-and-the-adjoint-action">The Lie Algebra Decomposition and the Adjoint Action</h2>
+<p>The centre of $\mathbb{B}_\Phi$ under the commutator is the imaginary scalar line $\mathfrak{z}=\mathbb{R}(ie_t)$, since $[ie_t,\tilde Q_2]=0$ for every $\tilde Q_2$. The derived algebra is the vector carrier
+$$
+[\mathbb{B}_\Phi,\mathbb{B}_\Phi]=\mathfrak{k}=\mathbb{R}^3,
+$$
+because cross products of vector parts span $\mathbb{R}^3$. Hence
+$$
+\mathbb{B}_\Phi=\mathfrak{z}\oplus\mathfrak{k}\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)\cong\mathfrak{u}(2).
+$$
+The isomorphism $\mathfrak{k}\to\mathfrak{su}(2)$ is $\vec q_1\mapsto 2\vec q_1\times(\cdot)$ in the vector representation; the factor $2$ is the commutator normalisation. The Killing form of $\mathfrak{u}(2)$ is degenerate on $\mathfrak{z}$ and negative definite on $\mathfrak{k}$.</p>
+<h3 id="the-adjoint-action">The Adjoint Action</h3>
+<p>For $\tilde Q_1=iq'_{1t}e_t+\vec q_1$ and $\tilde Q_2=iq'_{2t}e_t+\vec q_2$,
+$$
+\operatorname{ad}_{\tilde Q}(\tilde Q_2)=[\tilde Q_1,\tilde Q_2]=2\,\vec q_1\times\vec q_2 .
+$$
+The scalar parts are invisible: $\operatorname{ad}_{\tilde Q}$ depends only on $\vec q_1$, vanishes for $\tilde Q_1\in\mathfrak{z}$, and preserves both $\mathfrak{z}$ and $\mathfrak{k}$. On $\mathfrak{k}$ it is the rotation operator $\vec q_2\mapsto2\vec q_1\times\vec q_2$, which is skew for the Euclidean form $\vec q_2\cdot\vec q_2$: $\vec q_1\times\vec q_2$ is orthogonal to $\vec q_2$. Under the adjoint group $U(2)$ the orbit of a non-zero element $\vec q_1\in\mathfrak{k}$ is the two-sphere of radius $|\vec q_1|$ centred at $0$; an element with $\vec q_1=0$ has a point orbit.</p>
+<h3 id="weights">Weights</h3>
+<p>Complexify the vector carrier, $\mathfrak{k}_{\mathbb C}=\mathbb{C}^3$, and choose a Cartan direction, say the line of $\vec e_z$ in $\mathfrak{k}$. The operator $\operatorname{ad}_{\vec e_z}$ acts on the basis $\vec e_x,\vec e_y,\vec e_z$ by
+$$
+\vec e_z\times\vec e_x=\vec e_y,\qquad
+\vec e_z\times\vec e_y=-\vec e_x,\qquad
+\vec e_z\times\vec e_z=0.
+$$
+On the complex combinations $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ it is diagonal:
+$$
+\operatorname{ad}_{\vec e_z}(\vec e_x+i\vec e_y)=-2i(\vec e_x+i\vec e_y),\qquad
+\operatorname{ad}_{\vec e_z}(\vec e_x-i\vec e_y)=2i(\vec e_x-i\vec e_y),\qquad
+\operatorname{ad}_{\vec e_z}(\vec e_z)=0.
+$$
+The weights are $-2i$, $+2i$ and $0$; up to the factor $2$ and the central $i$ of the commutator normalisation they are the weights $-1$, $+1$, $0$ of the spin-one representation. The central line $\mathfrak{z}$ carries the zero weight only. The adjoint representation of $\mathbb{B}_\Phi$ is therefore the sum of the trivial representation on $\mathfrak{z}$ and the spin-one representation on $\mathfrak{k}$.</p>
+<h3 id="the-three-carriers">The Three Carriers</h3>
+<p>The carrier roster of the algebra has dimensions $1$, $2$, $3$ for spins $0$, $\frac12$, $1$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th style="text-align: right;">dimension</th>
+<th style="text-align: right;">spin</th>
+<th>action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the line $\mathbb{R}e_t$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$0$</td>
+<td>trivial</td>
+</tr>
+<tr>
+<td>the plane $\Sigma(\vec u)$</td>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">$\frac12$</td>
+<td>left multiplication about its axis</td>
+</tr>
+<tr>
+<td>the vector part $\mathfrak{k}$</td>
+<td style="text-align: right;">$3$</td>
+<td style="text-align: right;">$1$</td>
+<td>conjugation and commutator</td>
+</tr>
+</tbody>
+</table></div>
+<p>The material slice takes the spin-one carrier $\mathfrak{k}$ and adjoins the central line $\mathfrak{z}=i\mathbb{R}e_t$; the resulting four-dimensional Lie algebra is $\mathfrak{u}(2)$. The adjoint action on $\mathbb{B}_\Phi$ uses only the spin-one block $\mathfrak{k}$; the spin-$\frac12$ carrier belongs to the spinor plane and is not a subrepresentation of the adjoint action of $\mathbb{B}_\Phi$ on itself. The identity $2s+1=\dim_{\mathbb{R}}(\text{carrier})$ holds on the carrier column and not on the closures.</p>
 <h2 id="limits">Limits</h2>
-<p>This article is algebraic: it defines the slice, the four conjugations and the Lie algebra, and it records the stratum partition and the scaled idempotents of the null cone. It does not develop the forms on the slice (article 2), the full stratum geometry (article 4) or the congruence action (article 5); the potency classification is quoted from the biquaternion category. The word "material" is the sector name and does not import any physical interpretation. The statement that the four conjugations preserve the slice is a statement about the algebra; no reading of the slice as a physical space is used or claimed.</p>
+<p>This article is algebraic: it defines the slice, the four conjugations, the product split, the Lie algebra, the adjoint action, the weights and the carriers, and it records the stratum partition and the scaled idempotents of the null cone. It does not develop the forms on the slice (the forms article), the full stratum geometry (the four-strata article) or the congruence action (the congruence-and-orbits article); the potency classification is quoted from the biquaternion category. The representations are real Lie-algebra representations of the four-dimensional real Lie algebra $\mathbb{B}_\Phi$: no quantum mechanics, no particle multiplets, no spin-statistics and no unitary or positive structure is assumed. The weights are eigenvalues of a real-linear operator after complexification and carry no probabilistic reading. The word "material" is the sector name and does not import any physical interpretation; the statement that the four conjugations preserve the slice is a statement about the algebra, and no reading of the slice as a physical space is used or claimed.</p>
 <h2 id="summary">Summary</h2>
 <p>The material sector is $A_2\oplus B_1=\{iq'_{1t}e_t+\vec q_1\}$ with basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$, and the four conjugations act by the four sign patterns $(+,+),(+,-),(-,+),(-,-)$. The product leaves the slice, the commutator closes to $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ and the anticommutator closes to $\mathbb{B}_\Psi$. The potency theorem of the four strata gives: $\Sigma_{11}$ apotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{01}$ scaled idempotent and $\Sigma_{00}=\{0\}$ nilpotent. The relevant shapes in the slice are the scaled idempotents $\tilde Q_1=2iq'_{1t}\tilde\Pi_{\mathrm{id},--}(\vec n)$ with $\vec n\in S^2$ and $\alpha=2iq'_{1t}\in i\mathbb{R}^{\times}$; there is no non-zero idempotent and no non-zero square-zero element in the slice.</p>
+<p>In the Lie-algebra structure, $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\mathbb{R}e_t$ and derived algebra $\mathfrak{k}=\mathbb{R}^3$. The adjoint action vanishes on the centre and acts on $\mathfrak{k}$ by $2\vec q_1\times\cdot$, whose complexified weights are $-2i$, $+2i$, $0$, the spin-one weights $-1$, $+1$, $0$ up to normalisation. The adjoint representation is the trivial line plus the spin-one carrier; the spin-$\frac12$ carrier is not part of it.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -346,6 +410,22 @@ The shape $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempoten
 <td>$\tilde\Pi_{\mathrm{id},--}(\vec n)$</td>
 <td>$\tfrac12(e_t-i\vec n)$, rank-one Hermitian idempotent</td>
 </tr>
+<tr>
+<td>$\mathfrak{u}(2)$</td>
+<td>the material Lie algebra under the commutator</td>
+</tr>
+<tr>
+<td>$\mathfrak{z}=i\mathbb{R}e_t$</td>
+<td>the centre</td>
+</tr>
+<tr>
+<td>$\mathfrak{k}=\mathbb{R}^3$</td>
+<td>the derived algebra and spin-one carrier</td>
+</tr>
+<tr>
+<td>$\operatorname{ad}_{\tilde Q}(\tilde Q_2)=[\tilde Q_1,\tilde Q_2]$</td>
+<td>the adjoint action</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
@@ -358,7 +438,15 @@ The shape $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempoten
 <li><a href="operators-acting-on-one-side.html">Operators Acting on One Side</a>. One-sided multiplications and their failure to preserve a slice.</li>
 <li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>. The potency classes and their match with the four strata.</li>
 <li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>. The scaled idempotents and their parametrisation.</li>
-<li><a href="material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>. The four forms on the slice.</li>
+<li>
+<p><a href="material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>. The four forms on the slice.</p>
+</li>
+<li>
+<p><a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>. The general wing whose finite-dimensional sector theory this series instantiates.</p>
+</li>
+<li><a href="material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a>. The commutator and the derived algebra.</li>
+<li><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>. The carrier roster and the spin-one carrier.</li>
+<li><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>. The group action on the slice.</li>
 </ul>
       </div>
     </main>

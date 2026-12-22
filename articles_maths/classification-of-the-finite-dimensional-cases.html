@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classification of the Finite-Dimensional Cases — Biquaternion Universe</title>
+  <meta name="description" content="This article is the general classification of the finite-dimensional algebraic structures that can carry the complex information theory of The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="classification-of-the-finite-dimensional-cases"><strong>Classification of the Finite-Dimensional Cases</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is the general classification of the finite-dimensional algebraic structures that can carry the complex information theory of <a href="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>. The answer in the complex case is short: every finite-dimensional complex $\mathrm{C}^{*}$-algebra carrying a nontrivial information structure is a direct sum of matrix algebras $M_n(\mathbb C)$ with $n\ge2$, and the complex dimension of the smallest such algebra is $4$, attained uniquely by $M_2(\mathbb C)$. The biquaternion algebra $\mathbb B\cong M_2(\mathbb C)$ is exactly this minimal case. The real-type structures — $M_n(\mathbb R)$, $M_n(\mathbb C)$ viewed as a real algebra, and $M_n(\mathbb H)$ — have weaker Hermitian sectors, and they are compared rather than classified as complex information theories. The biquaternion instance is <a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>.</p>
+<h2 id="the-requirements-in-brief">The Requirements in Brief</h2>
+<p>The ten requirements of the general article are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>label</th>
+<th>requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>finite-dimensional unital complex $*$-algebra with positive involution</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>nontrivial Hermitian decomposition $A=A^{+}\oplus A^{-}$, both summands non-zero when the theory is non-scalar</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>positive cone, order unit and order on $A^{+}$</td>
+</tr>
+<tr>
+<td>R4</td>
+<td>Euclidean Jordan structure and real spectral resolution on $A^{+}$</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>faithful positive trace and state space</td>
+</tr>
+<tr>
+<td>R6</td>
+<td>nontrivial projections: a matrix block of size at least two</td>
+</tr>
+<tr>
+<td>R7</td>
+<td>noncommutativity</td>
+</tr>
+<tr>
+<td>R8</td>
+<td>complex scalars</td>
+</tr>
+<tr>
+<td>R9</td>
+<td>matrix amplifications and complete positivity</td>
+</tr>
+<tr>
+<td>R10</td>
+<td>tensor closure</td>
+</tr>
+</tbody>
+</table></div>
+<p>The requirements are not independent in finite dimension: R1 with R6 already forces a matrix block $M_n(\mathbb C)$ with $n\ge2$, and R3–R5 follow from the finite-dimensional $\mathrm{C}^{*}$-structure. R7 and R8 exclude the commutative scalar algebras, and R9–R10 record the operational closure needed for channels and tensor powers. The detailed statement is <a href="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>.</p>
+<h2 id="the-complex-classification">The Complex Classification</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra. By the finite-dimensional Wedderburn–Artin theorem,
+$$
+A\cong\bigoplus_{i=1}^{r}M_{n_i}(\mathbb C),
+$$
+and the involution is the conjugate transpose in each block. For each block:
+$$
+A_i^{+}=\mathrm{Herm}_{n_i}(\mathbb C),\qquad
+A_i^{-}=\{X\in M_{n_i}(\mathbb C):X^{*}=-X\}\cong\mathfrak{u}(n_i),
+$$
+with real dimensions
+$$
+\dim_{\mathbb R}A_i^{+}=n_i^2,\qquad
+\dim_{\mathbb R}A_i^{-}=n_i^2.
+$$
+The positive cone of $A_i^{+}$ is the cone of positive semidefinite Hermitian matrices, the order unit is the identity $I_{n_i}$, and the trace is the matrix trace. The Jordan product is $\tfrac12(XY+YX)$, and the spectral theorem diagonalises every Hermitian matrix by a unitary.</p>
+<p>A block $M_{n_i}(\mathbb C)$ with $n_i\ge2$ contains a nontrivial projection and is noncommutative. A block with $n_i=1$ is the scalar field $\mathbb C$, whose Hermitian sector is $\mathbb R$; it carries no noncommutative information structure. A direct sum of scalar blocks, $A=\mathbb C^r$, is commutative and fails R6–R7. A direct sum containing at least one block $M_n(\mathbb C)$ with $n\ge2$ carries the complex information theory on that block; the other blocks can be present as decoupled summands and do not reduce the minimal dimension.</p>
+<p>The dimension of the smallest noncommutative block is:
+- $n=1$: $\dim_{\mathbb C}M_1(\mathbb C)=1$, but the algebra is commutative and has no nontrivial projection;
+- $n=2$: $\dim_{\mathbb C}M_2(\mathbb C)=4$, the Hermitian sector $\mathrm{Herm}_2(\mathbb C)$ has real dimension $4$;
+- $n\ge3$: $\dim_{\mathbb C}M_n(\mathbb C)=n^2\ge9$.</p>
+<p>Therefore, among complex $\mathrm{C}^{*}$-algebras satisfying R1–R10 with a nontrivial information structure, the smallest complex dimension is $4$, and the unique minimiser is $M_2(\mathbb C)$, up to isomorphism. This is the content of the classification theorem:
+$$
+\boxed{\ \text{the minimal complex case is }M_2(\mathbb C)\cong\mathbb B\ }.
+$$
+The algebra $\mathbb C\oplus\mathbb C$ has complex dimension $2$, but it is commutative and its Hermitian sector is $\mathbb R\oplus\mathbb R$ with only trivial projections; it fails the noncommutative and nontrivial-projection requirements. The commutative comparison is therefore not a counterexample to the bound.</p>
+<h2 id="the-hermitian-sector-of-the-minimal-case">The Hermitian Sector of the Minimal Case</h2>
+<p>For $A=M_2(\mathbb C)$,
+$$
+A^{+}=\mathrm{Herm}_2(\mathbb C)=\left\{\begin{pmatrix}t+z&amp;x-iy\\x+iy&amp;t-z\end{pmatrix}:t,x,y,z\in\mathbb R\right\}.
+$$
+As a real vector space it has dimension $4$, with coordinates $(t,x,y,z)$. The identity is $I_2$ and the trace is the matrix trace. The positive cone is the set of positive semidefinite matrices, described by $t\ge0$ and $t^2\ge x^2+y^2+z^2$; the state space is the Bloch ball
+$$
+\mathcal D=\{tI_2+x\sigma_x+y\sigma_y+z\sigma_z:\ t\ge0,\ t^2\ge x^2+y^2+z^2\}.
+$$
+The determinant is $t^2-x^2-y^2-z^2$, the Lorentz quadratic of the sector, and its zero set is the light cone of rank-one positive matrices, equivalently the pure states. The Pauli matrices $\sigma_x,\sigma_y,\sigma_z$ furnish the three imaginary quaternion units under the isomorphism $\mathbb B\cong M_2(\mathbb C)$; the scalar $t$ is the trace direction. Thus the minimal complex algebra has a Hermitian sector of real dimension $4$ and a state space of real dimension $3$ with boundary the Bloch sphere.</p>
+<p>The isomorphisms
+$$
+\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)
+$$
+identify the quaternion units with the Pauli matrices up to a factor of $i$. The choice of identification is not unique, but the complex algebra $M_2(\mathbb C)$ is unique up to isomorphism; the classification of the minimal case is therefore independent of the chosen matrix representation.</p>
+<h2 id="real-and-real-type-cases">Real and Real-Type Cases</h2>
+<p>When the base field is $\mathbb R$, the finite-dimensional simple real $\mathrm{C}^{*}$-algebras are
+$$
+M_n(\mathbb R),\qquad M_n(\mathbb C)\ \text{(as a real algebra)},\qquad M_n(\mathbb H).
+$$
+For each, the fixed space of the natural involution has the following real dimension:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra</th>
+<th>involution</th>
+<th>fixed space $A^{+}$</th>
+<th style="text-align: right;">$\dim_{\mathbb R}A^{+}$</th>
+<th>material sector $A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_n(\mathbb R)$</td>
+<td>transpose</td>
+<td>symmetric matrices</td>
+<td style="text-align: right;">$n(n+1)/2$</td>
+<td>skew-symmetric, $n(n-1)/2$</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb C)$</td>
+<td>conjugate transpose</td>
+<td>Hermitian matrices</td>
+<td style="text-align: right;">$n^2$</td>
+<td>anti-Hermitian, $n^2$</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb H)$</td>
+<td>quaternion conjugate transpose</td>
+<td>quaternionic Hermitian matrices</td>
+<td style="text-align: right;">$n(2n-1)$</td>
+<td>quaternionic anti-Hermitian, $n(2n-1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The smallest cases with a nontrivial Hermitian sector are $M_2(\mathbb R)$ with $\dim\mathrm{Sym}_2(\mathbb R)=3$ and $M_1(\mathbb H)=\mathbb H$ with $\dim A^{+}=1$. The algebra $M_2(\mathbb R)$ has a nontrivial material sector of dimension $1$ and is the smallest real matrix case in which both sectors are non-zero; $\mathbb H$ has $A^{+}=\mathbb R$ and is informational only at the scalar level. The complexification of each real-type algebra is a direct sum of complex matrix algebras; for example
+$$
+\mathbb C\otimes_{\mathbb R}M_n(\mathbb R)\cong M_n(\mathbb C),\qquad
+\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C).
+$$
+The complexification of the quaternion algebra is the biquaternion algebra, and the complexification of $M_2(\mathbb R)$ is also $M_2(\mathbb C)$. The real-type cases therefore have Hermitian sectors of smaller real dimension than the complex minimal case, but none of them carries the full complex information theory with complex scalars; they are real-type comparisons, not additional complex minimisers.</p>
+<h2 id="the-commutative-comparison">The Commutative Comparison</h2>
+<p>The algebra $\mathbb C\oplus\mathbb C$ is a finite-dimensional commutative $\mathrm{C}^{*}$-algebra. Its Hermitian sector is $\mathbb R\oplus\mathbb R$, its positive cone is the quadrant, its only projections are $0$ and $1$, and it has no noncommutative matrix block. It carries a classical two-point probability theory, not the complex matrix information theory of the requirements. The contrast with $M_2(\mathbb C)$ shows which requirement forces the dimension bound: noncommutativity and the existence of a nontrivial projection force a block $M_n(\mathbb C)$ with $n\ge2$, and the smallest such block is $M_2(\mathbb C)$ of complex dimension $4$.</p>
+<h2 id="why-the-minimal-case-is-not-a-scalar-field">Why the Minimal Case Is Not a Scalar Field</h2>
+<p>The scalar field $\mathbb C$ has complex dimension $1$, but its Hermitian sector is $\mathbb R$, which is one-dimensional and totally ordered. There are no nontrivial projections, no noncommutative products, no Bloch direction and no matrix amplification. It cannot carry a channel theory with complete positivity or a tensor-closed state theory of the required kind. The quaternion algebra $\mathbb H$ is noncommutative, but with quaternion conjugation its fixed space is only the scalar real line; it has no non-trivial Hermitian sector, so it cannot carry the complex states. The biquaternion algebra $\mathbb B$ combines the two: it is a complex algebra, it is noncommutative, and its Hermitian sector is the four-dimensional $\mathrm{Herm}_2(\mathbb C)$ that contains the Bloch ball. This is why the minimal complex case is $M_2(\mathbb C)$ and not $\mathbb C$ or $\mathbb H$.</p>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>The biquaternion algebra is
+$$
+\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C),
+$$
+with Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and informational sector
+$$
+\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)=\{q_t e_t+i\vec q'\}.
+$$
+The ten requirements hold at $\mathbb B$: it is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra; the Hermitian sector has real dimension $4$; the positive cone is the positive semidefinite cone; the trace is $2\,\mathrm{Sc}$; the spectral theorem is the $2\times2$ Hermitian spectral theorem; the nontrivial projections are the rank-one projectors $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$; the algebra is noncommutative; the scalars are $\mathbb C$; matrix amplifications are $\mathbb B\otimes M_k(\mathbb C)\cong M_{2k}(\mathbb C)$; and tensor powers are $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$. The verification and the minimality proof at $\mathbb B$ are <a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>.</p>
+<p>The material sector $\mathbb B_\Phi=\{iq'_t e_t+\vec q\}$ has real dimension $4$ and is $\mathfrak{u}(2)$ under the commutator. It carries no positive cone and no non-zero idempotent; its non-zero lightlike elements are the scaled idempotents $2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)$. The asymmetry between the two sectors is the concrete form of the general statement that the informational theory is rich and the material theory is small.</p>
+<h2 id="limits">Limits</h2>
+<p>The classification is finite-dimensional and algebraic. It classifies complex $\mathrm{C}^{*}$-algebras satisfying the ten requirements; it does not classify arbitrary associative algebras, nonassociative algebras, infinite-dimensional algebras or operator algebras with topology. The real-type comparison records dimensions and sectors but does not claim that the real-type cases carry the complex information theory; the complex scalar requirement of R8 is essential to the minimal case. The word "minimal" refers to the complex dimension among complex $\mathrm{C}^{*}$-algebras satisfying the requirements, not to a claim about a physical system or about nature. The identification $\mathbb B\cong M_2(\mathbb C)$ is an isomorphism of complex algebras; different choices of matrix units or Pauli identifications give the same isomorphism class.</p>
+<h2 id="summary">Summary</h2>
+<p>The finite-dimensional complex $\mathrm{C}^{*}$-algebras are direct sums of matrix algebras $M_n(\mathbb C)$. A nontrivial complex information structure requires a block with $n\ge2$; the smallest such block is $M_2(\mathbb C)$ of complex dimension $4$, with Hermitian sector $\mathrm{Herm}_2(\mathbb C)$ of real dimension $4$ and state space the Bloch ball. The commutative algebra $\mathbb C\oplus\mathbb C$ has dimension $2$ but no nontrivial projections or noncommutativity; $\mathbb C$ and $\mathbb H$ have too small a Hermitian sector to carry complex states. The real-type algebras $M_n(\mathbb R)$, $M_n(\mathbb C)$ and $M_n(\mathbb H)$ have Hermitian sectors of real dimensions $n(n+1)/2$, $n^2$ and $n(2n-1)$ respectively; they complexify to complex matrix algebras, and none is a new complex minimiser. The biquaternion algebra $\mathbb B\cong M_2(\mathbb C)$ is the minimal complex case.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_n(\mathbb C)$</td>
+<td>complex matrix algebra, complex dimension $n^2$</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb R)$</td>
+<td>real matrix algebra</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb H)$</td>
+<td>quaternionic matrix algebra</td>
+</tr>
+<tr>
+<td>$\mathrm{Herm}_n(\mathbb C)$</td>
+<td>Hermitian matrices, real dimension $n^2$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sym}_n(\mathbb R)$</td>
+<td>real symmetric matrices, real dimension $n(n+1)/2$</td>
+</tr>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>informational and material sectors</td>
+</tr>
+<tr>
+<td>$\mathbb B$</td>
+<td>biquaternion algebra $\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>. The ten requirements and their discussion.</li>
+<li><a href="the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>. The matrix cases in detail.</li>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>. The sector $A^{+}$ and the positive cone.</li>
+<li><a href="the-common-object-of-the-informational-and-material-theories.html">The Common Object of the Informational and Material Theories</a>. The common algebraic datum.</li>
+<li><a href="the-two-sectors-of-a-general-algebra-and-the-exchange.html">The Two Sectors of a General Algebra and the Exchange</a>. The sector exchange.</li>
+<li><a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>. The biquaternion verification and minimality proof.</li>
+<li><a href="the-matrix-algebras-material-sector.html">The Matrix Algebras: Material Sector</a>. The material sectors of the matrix cases.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

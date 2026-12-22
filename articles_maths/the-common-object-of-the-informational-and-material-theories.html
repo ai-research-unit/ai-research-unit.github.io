@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Common Object of the Informational and Material Theories — Biquaternion Universe</title>
+  <meta name="description" content="Informational theory and material theory are two readings of one algebraic object: a unital associative algebra over a field of characteristic not two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-common-object-of-the-informational-and-material-theories"><strong>The Common Object of the Informational and Material Theories</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Informational theory and material theory are two readings of one algebraic object: a unital associative algebra $A$ over a field of characteristic not two, equipped with an involution $\sigma$. The fixed space
+$$
+A^{+}=\{a\in A:\sigma(a)=a\}
+$$
+is the informational sector, and the anti-fixed space
+$$
+A^{-}=\{a\in A:\sigma(a)=-a\}
+$$
+is the material sector. The decomposition $A=A^{+}\oplus A^{-}$ is the common starting point. The two theories differ in how much structure they can put on their sectors: $A^{+}$ carries a positive cone, an order unit, a trace, states and entropy when $A$ is a finite-dimensional $\mathrm{C}^{*}$-algebra, while $A^{-}$ carries a Lie bracket, a product split and a borrowed spectrum, but no positive cone, no order unit and no non-zero idempotent.</p>
+<p>This article states the common object: the algebra with involution, the two sectors, the trace, the quadratic norm and the inner product when present, the positive cone of the informational sector, the closure table of products, the central or scalar exchange, and the invariance identity of the trace and the norm under $*$-unitary similarity. It is the general companion of <a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The sector definitions are <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a> and <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>; the general material wing is <a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>; the general exchange is <a href="the-two-sectors-of-a-general-algebra-and-the-exchange.html">The Two Sectors of a General Algebra and the Exchange</a>; and the finite-dimensional classification is <a href="classification-of-the-finite-dimensional-cases.html">Classification of the Finite-Dimensional Cases</a>. The biquaternion instance is <a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra</a>.</p>
+<h2 id="the-algebraic-datum">The Algebraic Datum</h2>
+<p>Let $k$ be a field with $\operatorname{char}k\neq2$, let $A$ be a unital associative $k$-algebra, and let $\sigma:A\to A$ be an involution: a $k$-linear anti-automorphism with $\sigma^{2}=\mathrm{id}_A$. In a complex $*$-algebra the involution is conjugate-linear; in a real $*$-algebra it is real-linear. The decomposition is
+$$
+a=a^{+}+a^{-},\qquad
+a^{+}=\tfrac12\bigl(a+\sigma(a)\bigr),\qquad
+a^{-}=\tfrac12\bigl(a-\sigma(a)\bigr).
+$$
+The projections are linear, their sum is the identity, and $A^{+}\cap A^{-}=\{0\}$ because $a=-a$ implies $a=0$. The only hypothesis used is that $2$ is invertible. In characteristic two the projection formula is unavailable and the decomposition can fail.</p>
+<p>When $A$ is a finite-dimensional complex $\mathrm{C}^{*}$-algebra, the finite-dimensional Wedderburn–Artin theorem gives
+$$
+A\cong\bigoplus_i M_{n_i}(\mathbb C),
+$$
+and in each block $\sigma$ is the conjugate transpose. The canonical trace is
+$$
+\tau:A\to\mathbb C,\qquad \tau(ab)=\tau(ba),\qquad \tau(a^{*}a)&gt;0\ \ (a\neq0),
+$$
+the matrix trace in the block instances. The common object uses this trace on both sectors: on $A^{+}$ it pairs with the positive cone, and on $A^{-}$ it is the additive scalar function whose products and squares are read. The normalisation is part of the datum: in the biquaternion instance $A=\mathbb B\cong M_2(\mathbb C)$ the trace is $\tau(\tilde Q)=2\,\mathrm{Sc}(\tilde Q)$ and $\tau(e_t)=2$, not $1$.</p>
+<h2 id="the-common-functions-and-forms">The Common Functions and Forms</h2>
+<p>The common object has two kinds of scalar data.</p>
+<p><strong>The additive scalar.</strong> The trace $\tau$ is linear and cyclic, $\tau(ab)=\tau(ba)$. On $A^{+}$ it is real-valued, and on $A^{-}$ it is purely imaginary in the complex case because $\sigma(a)=-a$ implies $\overline{\tau(a)}=\tau(\sigma(a))=-\tau(a)$. In the biquaternion instance this is the scalar coordinate $Q_t$: $Q_t=q_t$ on $\mathbb B_\Psi$ and $Q_t=iq'_t$ on $\mathbb B_\Phi$.</p>
+<p><strong>The multiplicative norm.</strong> When $A$ is a degree-two algebra, in particular when $A$ is the biquaternion algebra or a matrix algebra $M_2(\mathbb C)$, there is a quadratic norm $N$ with
+$$
+N(ab)=N(a)N(b),\qquad N(\sigma(a))=\overline{N(a)}.
+$$
+On $A^{+}$ and $A^{-}$ the norm has opposite inertia in the biquaternion case: $N=q_t^2-|\vec q'|^2$ on $\mathbb B_\Psi$ and $N=-q'_t{}^2+|\vec q|^2$ on $\mathbb B_\Phi$. In a general finite-dimensional algebra the multiplicative norm is not automatic; the common object records it only when the algebra carries it, and treats the general quadratic form separately. The general degree-two polynomial is the characteristic quadratic $\eta^2-\tau(a)\eta+N(a)=0$ of <a href="the-spectrum-and-symmetric-functions-on-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>.</p>
+<p><strong>The inner product.</strong> If $A$ is a real or complex $*$-algebra with a positive-definite inner product $H$ satisfying
+$$
+H(ab,c)=H(b,\sigma(a)c),\qquad H(a,b)=H(b,a)
+$$
+(or the corresponding Hermitian convention in the complex case), then $H$ is compatible with the involution and is preserved by the unitary and congruence actions. The positive definite form $H$ and the indefinite quadratic form $N$ are distinct; in the biquaternion instance $H(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$ and $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$ have the same formula read on different conjugations, with inertia $(3,1)$ on the material slice and $(1,3)$ on the informational slice.</p>
+<p><strong>The invariance identity.</strong> Let $U\in A$ satisfy $U U^{*}=1$. In finite dimension $U^{*}U=1$ as well, and
+$$
+\tau(U a U^{*})=\tau(a),\qquad N(U a U^{*})=N(a)
+$$
+for every $a\in A$. The first is cyclicity of the trace; the second is multiplicativity of $N$ and $N(U^{*})=\overline{N(U)}$. The map $\mathrm{Ad}_{U}(a)=U a U^{*}$ is a $*$-automorphism and preserves both functions. On the two sectors this gives four invariant readings: the scalar and the norm on $A^{+}$, and the scalar and the norm on $A^{-}$. In the biquaternion instance these are the four readings of <a href="synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>.</p>
+<h2 id="what-the-informational-sector-has">What the Informational Sector Has</h2>
+<p>On $A^{+}$ the common object carries strictly more structure than on $A^{-}$:</p>
+<ol>
+<li><strong>A positive cone.</strong> $C_+=\{\sum_j a_j^{*}a_j:a_j\in A\}$ is a closed convex pointed cone in $A^{+}$; in each matrix block it is the positive semidefinite cone. The order is $a\ge0$ iff $a\in C_+$.</li>
+<li><strong>An order unit.</strong> The identity $1=1^{*}1$ lies in $C_+$ and is an order unit: for every $h\in A^{+}$ there is $\lambda&gt;0$ with $-\lambda1\le h\le\lambda1$.</li>
+<li><strong>A Jordan structure.</strong> The symmetrised product $x\bullet y=\tfrac12(xy+yx)$ preserves $A^{+}$, and $A^{+}$ is a Euclidean Jordan algebra in finite dimension, a JB-algebra in the $\mathrm{C}^{*}$ case. The finite spectral theorem gives orthogonal projections $e_k\in A^{+}$ with $x=\sum_k\lambda_k e_k$ and real $\lambda_k$.</li>
+<li><strong>States and entropy.</strong> A state is a positive linear functional $\omega$ on $A^{+}$ with $\omega(1)=1$; with the trace $\tau$ the state is represented by a density element $\rho\ge0$ with $\omega_\rho(a)=\tau(\rho a)$. The von Neumann entropy $S(\rho)=-\tau(\rho\log\rho)$ and the relative entropy are defined on this cone. These are the subject of <a href="informational-theory-general-and-finite-dimensional.html">Informational Theory: General and Finite-Dimensional</a>.</li>
+</ol>
+<p>None of these objects exists on $A^{-}$ in the same sense. The material sector has no positive cone (if $x\in A^{-}$ and $x\ge0$, then $x=0$), no order unit, no non-zero idempotent and no spectral decomposition with projections in $A^{-}$.</p>
+<h2 id="what-the-material-sector-has">What the Material Sector Has</h2>
+<p>On $A^{-}$ the common object retains:</p>
+<ol>
+<li><strong>A Lie algebra.</strong> With the commutator, $A^{-}$ is a real Lie algebra in every dimension, and the closure table is
+$$
+[A^{-},A^{-}]\subseteq A^{-},\qquad
+[A^{+},A^{+}]\subseteq A^{-},\qquad
+[A^{+},A^{-}]\subseteq A^{+}.
+$$</li>
+<li><strong>A product split.</strong> With the symmetrised product,
+$$
+A^{-}\bullet A^{-}\subseteq A^{+},\qquad
+A^{+}\bullet A^{+}\subseteq A^{+},\qquad
+A^{+}\bullet A^{-}\subseteq A^{-}.
+$$
+The plain product itself closes in neither sector unless one factor is central.</li>
+<li><strong>A borrowed spectrum.</strong> For $x\in A^{-}$ the element $h=-ix$ is Hermitian in the complex case, so $\sigma(x)\subseteq i\mathbb R$; the spectral projections of $h$ lie in $A^{+}$, not in $A^{-}$. The spectrum is borrowed from the informational sector.</li>
+<li><strong>An exchange.</strong> In a complex algebra multiplication by the scalar $i$ maps $A^{+}$ onto $A^{-}$ and $A^{-}$ onto $A^{+}$ as real vector spaces. In a real algebra this exchange requires complexification or a central element $j$ with $j^2=-1$ and $\sigma(j)=-j$, as in <a href="the-two-sectors-of-a-general-algebra-and-the-exchange.html">The Two Sectors of a General Algebra and the Exchange</a>.</li>
+<li><strong>A congruence action.</strong> For invertible $g\in A$, the map $x\mapsto g x \sigma(g)$ (or $gxg^{*}$ in the $*$-notation) preserves the sector when $g$ is unitary, and the larger unit-norm group acts by similarities.</li>
+</ol>
+<p>The material sector therefore has an algebraic skeleton and a Lie structure, but not the analytic and probabilistic structure of the informational sector. That asymmetry is the content of the remark that material theory is much weaker than informational theory: the difference is not a defect of the presentation but a consequence of the absence of positivity and idempotents in the anti-fixed space.</p>
+<h2 id="the-common-object-as-a-table">The Common Object as a Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>datum</th>
+<th>on $A$</th>
+<th>on $A^{+}$ (informational)</th>
+<th>on $A^{-}$ (material)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>involution</td>
+<td>$\sigma$</td>
+<td>$\sigma=+1$</td>
+<td>$\sigma=-1$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>trace $\tau$</td>
+<td>real scalar</td>
+<td>purely imaginary scalar (complex case)</td>
+</tr>
+<tr>
+<td>norm</td>
+<td>$N(ab)=N(a)N(b)$ if degree two</td>
+<td>$N$ with one inertia</td>
+<td>$N$ with the opposite inertia</td>
+</tr>
+<tr>
+<td>inner product</td>
+<td>$H$ if compatible</td>
+<td>positive definite</td>
+<td>restriction with mixed signature</td>
+</tr>
+<tr>
+<td>product</td>
+<td>associative</td>
+<td>Jordan product $\bullet$</td>
+<td>Lie bracket $[\cdot,\cdot]$</td>
+</tr>
+<tr>
+<td>positivity</td>
+<td>—</td>
+<td>cone $C_+$, order unit $1$</td>
+<td>no positive cone, no order unit</td>
+</tr>
+<tr>
+<td>idempotents</td>
+<td>—</td>
+<td>projections $e_k$</td>
+<td>no non-zero idempotent</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>$\sigma(a)$</td>
+<td>real in the complex case</td>
+<td>purely imaginary in the complex case</td>
+</tr>
+<tr>
+<td>exchange</td>
+<td>—</td>
+<td>$iA^{+}=A^{-}$ in the complex case</td>
+<td>$iA^{-}=A^{+}$ in the complex case</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>For $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$, the involution is the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and the sectors are
+$$
+\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)=\{q_t e_t+i\vec q'\},\qquad
+\mathbb B_\Phi=\{iq'_t e_t+\vec q\}.
+$$
+The trace is $\tau=2\,\mathrm{Sc}$, so $\tau(e_t)=2$. The norm is $N(\tilde Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2$. The forms are $H=q_t^2+|\vec q'|^2$ on $\mathbb B_\Psi$, $H=q'_t{}^2+|\vec q|^2$ on $\mathbb B_\Phi$, and $N$ has inertia $(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$. The positive cone of $\mathbb B_\Psi$ is the positive semidefinite cone of $\mathrm{Herm}_2(\mathbb C)$, and the state space is the Bloch ball. On $\mathbb B_\Phi$ there is no positive cone, no non-zero idempotent and no nonzero square-zero element; the non-zero lightlike material elements are the scaled idempotents $2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n)$ with $\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n)$. The common object of the biquaternion algebra is worked out in <a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra</a>.</p>
+<h2 id="limits">Limits</h2>
+<p>The common object is an algebraic datum. It does not assume a norm, a topology, a state, a probability or a physical interpretation unless those are explicitly named; the positivity and the spectral theorem are used only in the finite-dimensional $\mathrm{C}^{*}$-algebra case. The word "material" is a sector name; it does not denote matter or momentum, and the word "informational" does not denote a physical communication system. The trace and the norm are functions on the algebra, not observables of a physical model. The exchange by $i$ is scalar multiplication in a complex algebra; in a real algebra its availability is a separate hypothesis.</p>
+<h2 id="summary">Summary</h2>
+<p>The common object of the two theories is a unital associative algebra $A$ with an involution $\sigma$, the decomposition $A=A^{+}\oplus A^{-}$, the trace $\tau$, the multiplicative norm $N$ when present, the compatible inner product $H$ when present, and the invariance of $\tau$ and $N$ under $*$-unitary similarity. The informational sector $A^{+}$ carries the positive cone, the order unit, the Jordan product, the spectral projections, the states and the entropy; the material sector $A^{-}$ carries the commutator Lie algebra, the product split, the borrowed spectrum and the exchange, but no positive cone, no order unit and no non-zero idempotent. In the complex case scalar multiplication by $i$ exchanges the sectors; in a real algebra a central element $j$ with $j^2=-1$ and $\sigma(j)=-j$ may supply the exchange. The biquaternion algebra $\mathbb B\cong M_2(\mathbb C)$ is the minimal complex instance and carries both sectors with the trace $2\,\mathrm{Sc}$ and the norm $N$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$</td>
+<td>unital associative algebra with involution</td>
+</tr>
+<tr>
+<td>$\sigma$</td>
+<td>involution of $A$</td>
+</tr>
+<tr>
+<td>$A^{+}$</td>
+<td>informational sector, the fixed space of $\sigma$</td>
+</tr>
+<tr>
+<td>$A^{-}$</td>
+<td>material sector, the anti-fixed space of $\sigma$</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>cyclic trace</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>quadratic norm when the algebra is degree two</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>compatible positive-definite inner product</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone of $A^{+}$</td>
+</tr>
+<tr>
+<td>$x\bullet y$</td>
+<td>symmetrised product $\tfrac12(xy+yx)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The common algebraic setting.</li>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>. The sector $A^{+}$ and its cone.</li>
+<li><a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>. The sector $A^{-}$ and the product split.</li>
+<li><a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>. The general material wing.</li>
+<li><a href="the-two-sectors-of-a-general-algebra-and-the-exchange.html">The Two Sectors of a General Algebra and the Exchange</a>. The exchange between the sectors.</li>
+<li><a href="classification-of-the-finite-dimensional-cases.html">Classification of the Finite-Dimensional Cases</a>. The finite-dimensional classification.</li>
+<li><a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra</a>. The biquaternion instance.</li>
+<li><a href="the-spectrum-and-symmetric-functions-on-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>. The characteristic quadratic and the shared functions.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

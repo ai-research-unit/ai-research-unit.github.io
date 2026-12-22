@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informational-Material Theory on Biquaternions: The Common Setting — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead of Informational-Material Theory on Biquaternions, the biquaternion particular case of the Part V theory at where is quaternion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="informational-material-theory-on-biquaternions-the-common-setting"><strong>Informational-Material Theory on Biquaternions: The Common Setting</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead of <strong>Informational-Material Theory on Biquaternions</strong>, the biquaternion particular case of the Part V theory at
+$$
+\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C),
+\qquad
+{}^{*}=\overline{{}^{\natural}},
+$$
+where ${}^{\natural}$ is quaternion conjugation and the bar is coefficient conjugation. The general theory is <a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory</a>. The block is the only detailed instance of the finite-dimensional theory in the corpus, and it is the biquaternion presentation of $M_2(\mathbb C)$.</p>
+<p>The block has three theory series: <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>, <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a> and <a href="synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>. This lead states the common setting they share. It adds no structure layer, defines no channel, measurement or entropy, and uses no physical model.</p>
+<p><strong>Scope.</strong> The parent heading is the biquaternion counterpart of the Part V Foundations category. The three <code>####</code> Foundations groups below this lead — The Common Object, The Two Sectors and the Exchange, and Classification of the Finite-Dimensional Cases — are the consolidated biquaternion instances of the Part V Foundations groups. The general definitions stay in Part V; the biquaternion articles verify them at $\mathbb B$ with explicit coordinates and tables.</p>
+<h2 id="the-algebra-and-the-carrier">The Algebra and the Carrier</h2>
+<p>The basis of $\mathbb B$ is $e_t,\vec e_x,\vec e_y,\vec e_z$ over $\mathbb C$, with
+$$
+e_t^2=e_t,\qquad \vec e_k^2=-e_t,\qquad \vec e_x\vec e_y=\vec e_z
+$$
+cyclically. The central imaginary $i$ satisfies $i^2=-1$ and commutes with every element. An element is written
+$$
+\tilde Q=Q_te_t+\vec Q,\qquad Q_t=Q_t^0+iQ_t^1,\qquad \vec Q\in\mathbb C^3,
+$$
+or in the four real blocks
+$$
+\tilde Q=q_te_t+q'_t\,ie_t+\vec q+i\vec q',
+\qquad q_t,q'_t\in\mathbb R,\quad \vec q,\vec q'\in\mathbb R^3.
+$$
+The algebra is $\mathbb B\cong M_2(\mathbb C)$; the Peirce basis at the direction $\vec e_z$ gives the matrix units and the Pauli representation, <a href="the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a>.</p>
+<p>The carrier is $S=\mathbb C^2$. For a primitive idempotent $\tilde\Pi_{\mathrm{id}}$, the left ideal $S=\mathbb B\tilde\Pi_{\mathrm{id}}$ is minimal and is the spinor module. The three layers are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>layer</th>
+<th>object</th>
+<th>biquaternion notation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>carrier module</td>
+<td>$\mathbb C^2$, a spinor modulo phase</td>
+<td>$S=\mathbb B\tilde\Pi_{\mathrm{id}}$</td>
+</tr>
+<tr>
+<td>operator algebra</td>
+<td>$M_2(\mathbb C)$</td>
+<td>$\mathbb B$</td>
+</tr>
+<tr>
+<td>state space</td>
+<td>positive trace-one elements of $\mathrm{Herm}_2(\mathbb C)$</td>
+<td>the state slice of $\mathbb B_\Psi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The chain $S\to\mathbb B\to\mathbb B_\Psi$ is the carrier, the operator algebra and the informational sector; the state space is the positive trace-one slice of the third. The general definitions of the sector are <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a> and <a href="the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>.</p>
+<h2 id="the-sectors-and-the-common-object">The Sectors and the Common Object</h2>
+<p>The Hermitian conjugation ${}^{*}$ cuts $\mathbb B$ into the informational sector and the material sector:
+$$
+\mathbb B_\Psi=\{\tilde Q\in\mathbb B:\tilde Q^{*}=\tilde Q\}=\{q_te_t+i\vec q':q_t\in\mathbb R,\ \vec q'\in\mathbb R^3\},
+$$
+$$
+\mathbb B_\Phi=\{\tilde Q\in\mathbb B:\tilde Q^{*}=-\tilde Q\}=\{iq'_te_t+\vec q:q'_t\in\mathbb R,\ \vec q\in\mathbb R^3\}.
+$$
+Both have real dimension four, $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$, and ${}^{*}=+\mathrm{id}$ on $\mathbb B_\Psi$ and $-\mathrm{id}$ on $\mathbb B_\Phi$. The decomposition is the averaging formula
+$$
+\tilde Q=\tfrac12(\tilde Q+\tilde Q^{*})+\tfrac12(\tilde Q-\tilde Q^{*}).
+$$
+The general closure table is <a href="the-product-split-between-the-two-sectors.html">The Product Split Between the Two Sectors</a>.</p>
+<p>The four forms are the positive definite $H$, the non-degenerate quaternionic norm $N$, and the companions $P(x,y)=\tau(xy)$ and $\mathrm{Kr}(x,y)=H(J_0x,y)$ with $J_0={}^{\natural}$. On the two sector bases their restrictions give the following Gram data:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>$\mathbb B_\Psi$</th>
+<th>$\mathbb B_\Phi$</th>
+<th>whole algebra (realified)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>$(4,0)$</td>
+<td>$(4,0)$</td>
+<td>$(8,0)$</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>$(4,0)$</td>
+<td>$(0,4)$</td>
+<td>$(4,4)$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$(1,3)$</td>
+<td>$(3,1)$</td>
+<td>$(4,4)$</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>$(1,3)$</td>
+<td>$(1,3)$</td>
+<td>$(2,6)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The restriction table is $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. The forms, their Gram matrices, the identities $H\pm N$ and the source table are in <a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>; the algebra source is <a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>.</p>
+<p>The canonical trace is $\tau=2\,\mathrm{Sc}$; it is cyclic, complex-valued on $\mathbb B$ and real on $\mathbb B_\Psi$, with $\tau(e_t)=2$ and $\tau(\tilde\Pi_{\mathrm{id}})=1$ for a rank-one Hermitian idempotent. The positive cone is
+$$
+C=\{q_te_t+i\vec q':q_t\ge|\vec q'|\}\subseteq\mathbb B_\Psi,
+$$
+with order unit $e_t$ and pointedness from the matrix model. The material sector $\mathbb B_\Phi$ has no positive cone. A state is an element of $C$ with $2\,\mathrm{Sc}(\tilde\rho)=1$, equivalently
+$$
+\tilde\rho=\tfrac12(e_t+i\vec r\cdot\mathbf e),\qquad |\vec r|\le1.
+$$
+States, entropy and channels are defined in the Informational series, <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>; this lead does not redefine them.</p>
+<h2 id="the-exchange-and-the-products">The Exchange and the Products</h2>
+<p>The central element $ie_t$ gives the exchange
+$$
+J=L_{ie_t},\qquad J(\tilde Q)=i\tilde Q,\qquad
+J(\mathbb B_\Phi)=\mathbb B_\Psi,\quad J(\mathbb B_\Psi)=\mathbb B_\Phi,\quad J^2=-\mathrm{id}.
+$$
+It is central, so $J(\tilde Q_1\tilde Q_2)=(J\tilde Q_1)\tilde Q_2=\tilde Q_1(J\tilde Q_2)$, and it anticommutes with the star: $(J\tilde Q)^{*}=-J(\tilde Q^{*})$. In coordinates $(q'_t,\vec q)\mapsto(q_t,\vec q')=(-q'_t,\vec q)$. On the forms, $H$ and $\mathrm{Kr}$ are preserved while $P$ and $N$ are negated.</p>
+<p>The product of two material elements splits as
+$$
+\tilde Q_1\tilde Q_2=\tilde Q_1\bullet\tilde Q_2+\tfrac12[\tilde Q_1,\tilde Q_2],
+\qquad \tilde Q_1\bullet\tilde Q_2\in\mathbb B_\Psi,\quad [\tilde Q_1,\tilde Q_2]\in\mathbb B_\Phi,
+$$
+with $[\tilde Q_1,\tilde Q_2]=2\vec q_1\times\vec q_2\in\mathbb B_\Phi$ and the symmetrized part in $\mathbb B_\Psi$. Consequently $\mathbb B_\Phi\cong\mathfrak u(2)$ is a Lie algebra under the commutator and not a Jordan algebra under the symmetrized product; $\mathbb B_\Psi$ is a Jordan algebra under the symmetrized product and not a Lie algebra under the commutator. Neither sector is closed under the plain product. The full statement is <a href="the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html">The Two Sectors and the Exchange on the Biquaternion Algebra</a> and, in general, <a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>.</p>
+<h2 id="the-standing-hypotheses">The Standing Hypotheses</h2>
+<p>The six standing hypotheses are stated once in <a href="the-standing-hypotheses.html">The Standing Hypotheses</a>. At $\mathbb B$ they hold as follows:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>label</th>
+<th>biquaternion verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(H-iso)</td>
+<td>$H(\tilde Q^{*},\tilde R^{*})=H(\tilde Q,\tilde R)$</td>
+</tr>
+<tr>
+<td>(N-iso)</td>
+<td>$N(\tilde Q^{*})=\overline{N(\tilde Q)}$</td>
+</tr>
+<tr>
+<td>(N-mult)</td>
+<td>$N(\tilde Q\tilde R)=N(\tilde Q)N(\tilde R)$</td>
+</tr>
+<tr>
+<td>(H-compat)</td>
+<td>$H(\tilde Q\tilde R,\tilde S)=H(\tilde R,\tilde Q^{*}\tilde S)$</td>
+</tr>
+<tr>
+<td>(trace)</td>
+<td>$\tau=2\,\mathrm{Sc}$ cyclic and real on $\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>(fs)</td>
+<td>$J_0={}^{\natural}$ is a fundamental symmetry for $H$; $\mathrm{Kr}(x,y)=H(J_0x,y)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The verifications are in <a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra</a>. A hypothesis is in force only when a statement names it; no implication among them is used.</p>
+<h2 id="the-classification">The Classification</h2>
+<p>The finite-dimensional classification is <a href="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>. Its minimal complex case is $M_2(\mathbb C)$: a complex $\mathrm C^{*}$-algebra carrying noncommutativity and the finite-dimensional information structure contains a block $M_n(\mathbb C)$ with $n\ge2$, so its complex dimension is at least $4$, and the bound is attained at $n=2$ with one block. Since $\mathbb B\cong M_2(\mathbb C)$, $\mathbb B$ is that minimal complex case. The commutative algebra $\mathbb C\oplus\mathbb C$ has complex dimension $2$ and nontrivial projections, but fails noncommutativity; dimension and projections alone do not give the bound. The real-type comparison places $M_2(\mathbb R)$ below the complex case and $\mathbb H$ at a trivial Hermitian sector $\mathbb R$. The biquaternion verification is <a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>.</p>
+<h2 id="the-three-series">The Three Series</h2>
+<p>The block has the following target tree:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th><code>####</code> group</th>
+<th><code>#####</code> groups</th>
+<th style="text-align: right;">entries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Common Object</td>
+<td>—</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>The Two Sectors and the Exchange</td>
+<td>—</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Classification of the Finite-Dimensional Cases</td>
+<td>—</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Informational Theory on Biquaternions</td>
+<td>The Informational Sector; Channels and Measurements; Composite Systems and Registers; Entropy and Information; Protocols; Thermality and Information Thermodynamics; Asymptotics and Tensor Powers</td>
+<td style="text-align: right;">19</td>
+</tr>
+<tr>
+<td>Material Theory on Biquaternions</td>
+<td>The Material Sector; Forms and Signatures; Regularity and Radiality; Congruence and Orbits; Analysis on a Material Sector</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>The Two Sectors on Biquaternions</td>
+<td>Forms and Norms Compared; Spectrum, Invariants and the One Identity; Similarity and Congruence; Cones, Idempotents and Squaring; Transfer and Limits; Instances and Examples</td>
+<td style="text-align: right;">7</td>
+</tr>
+</tbody>
+</table></div>
+<p>The informational series has no <code>Instances</code> group: its single instance article, <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>, sits in <code>The Informational Sector</code>, where the Part V group of that name lives. The material series has no <code>Instances</code> group either: the whole series is the biquaternion instance, and the Part V Material <code>Instances</code> group already lists <a href="the-biquaternion-material-sector.html">The Biquaternion Material Sector</a>. The synthesis series keeps <code>Instances and Examples</code>.</p>
+<p>There is no biquaternion Probability and Ergodic Theory series. Part V's probability wing is a general classical and operator theory; the biquaternion block has no probability content, and the classical asymptotic theorems are already represented by the lifts in the informational series.</p>
+<h2 id="limits">Limits</h2>
+<p>This lead is algebraic. It defines the algebra, the sectors, the forms, the trace, the cone, the exchange and the standing hypotheses, and it points to the series. It does not define a channel, a measurement or an entropy (those are in the Informational series), does not develop the material sector (that is the Material series), and does not compare the sectors (that is The Two Sectors series). The words <em>informational</em>, <em>material</em> and <em>sector</em> are algebraic names. Nothing here asserts a physical model, a spacetime, a dynamics or that one sector is more fundamental than the other.</p>
+<h2 id="summary">Summary</h2>
+<p>The block is the biquaternion instance of Part V at $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The sectors $\mathbb B_\Psi$ and $\mathbb B_\Phi$ are the $\pm1$-eigenspaces of the star, of real dimension four each. The four forms $H,P,N,\mathrm{Kr}$ restrict to the two sectors with the inertias of the table above; the trace is $2\,\mathrm{Sc}$; the positive cone lies in $\mathbb B_\Psi$. The central exchange $J=L_{ie_t}$ satisfies $J^2=-\mathrm{id}$ and anticommutes with the star. The six hypotheses hold at $\mathbb B$. The minimal complex case is $M_2(\mathbb C)$. The block has three series of 19, 10 and 7 entries beneath the three Foundations groups.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B$</td>
+<td>$\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>Hermitian conjugation $\bar{\cdot}\circ{}^{\natural}$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>informational and material sectors</td>
+</tr>
+<tr>
+<td>$S=\mathbb B\tilde\Pi_{\mathrm{id}}$</td>
+<td>carrier $\mathbb C^2$</td>
+</tr>
+<tr>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>algebra basis</td>
+</tr>
+<tr>
+<td>$H,P,N,\mathrm{Kr}$</td>
+<td>the four forms</td>
+</tr>
+<tr>
+<td>$J=L_{ie_t}$</td>
+<td>the central exchange</td>
+</tr>
+<tr>
+<td>$J_0={}^{\natural}$</td>
+<td>quaternion conjugation, fundamental symmetry</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>positive cone in $\mathbb B_\Psi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory</a>. The Part V lead of the general theory.</li>
+<li><a href="informational-theory-general-and-finite-dimensional.html">Informational Theory: The General and the Finite-Dimensional Cases</a>. The Part V informational category.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>. The Part V material category.</li>
+<li><a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">The Two Sectors and Their Comparison</a>. The Part V comparison category.</li>
+<li><a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>. The consolidated biquaternion common object.</li>
+<li><a href="the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html">The Two Sectors and the Exchange on the Biquaternion Algebra</a>. The consolidated biquaternion sectors and exchange.</li>
+<li><a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>. The minimality and real-type comparison.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The algebra source for the two sectors.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>. The algebra source for the forms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

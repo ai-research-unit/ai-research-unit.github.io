@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone — Biquaternion Universe</title>
+  <meta name="description" content="This is the biquaternion instance of the Part V Foundations articles The Space and the Adjoint Involution, The Forms, the Trace and the Positive Cone and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-common-object-on-the-biquaternion-algebra-space-star-forms-trace-and-cone"><strong>The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the biquaternion instance of the Part V Foundations articles <a href="the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a>, <a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a> and <a href="the-standing-hypotheses.html">The Standing Hypotheses</a>. The general definitions stay in Part V; this article verifies them on
+$$
+\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C),
+\qquad
+{}^{*}=\overline{{}^{\natural}},
+$$
+with explicit bases, Gram matrices and signatures. The sources in the Biquaternions Algebra category are the subspace, conjugation and form articles linked in the source table below. The article adds no new structure.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Hermitian and anti-Hermitian subspaces</td>
+<td><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a></td>
+</tr>
+<tr>
+<td>the four conjugations and their sign patterns</td>
+<td><a href="the-four-conjugations.html">The Four Conjugations</a></td>
+</tr>
+<tr>
+<td>the four products and their halves</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+<tr>
+<td>the four algebraic norms</td>
+<td><a href="the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a></td>
+</tr>
+<tr>
+<td>the basis and the matrix model</td>
+<td><a href="the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a></td>
+</tr>
+<tr>
+<td>the minimal left ideals</td>
+<td><a href="the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the quaternionic norm and its multiplicativity</td>
+<td><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-space-and-the-operator-algebra">The Space and the Operator Algebra</h2>
+<p>Let $S=\mathbb C^2$ with the standard Hermitian form $h$. The adjoint involution on $\operatorname{End}(S)$ is the conjugate transpose $T\mapsto T^{\dagger}$. The biquaternion algebra is
+$$
+\mathbb B\cong\operatorname{End}(S)\cong M_2(\mathbb C).
+$$
+The dictionary between the space-first and algebra-first readings of <a href="the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a> is the matrix model: the algebra-first involution ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ is the conjugate transpose on $M_2(\mathbb C)$.</p>
+<p>The carrier is the minimal left ideal $S=\mathbb B\tilde\Pi_{\mathrm{id}}\cong\mathbb C^2$ at a primitive idempotent $\tilde\Pi_{\mathrm{id}}$. The Peirce coordinates at the direction $\vec e_z$ give the matrix units $(E_{11},E_{21},E_{12},E_{22})$ and the Pauli representation; the general theory is <a href="primitive-idempotents-and-minimal-left-ideals.html">Primitive Idempotents and Minimal Left Ideals</a> and <a href="the-peirce-carrier-as-an-algebra.html">The Peirce Carrier as an Algebra</a>. In the matrix model at the primitive idempotent $Q_{\mathrm{id}}=E_{11}$ the Peirce carrier is $\mathbb C E_{11}\oplus\mathbb C E_{21}$, a nonunital algebra $\mathcal D$; it is not a $^*$-algebra with the inherited involution, because the adjoint of $E_{21}$ is $E_{12}$. The positive cone and the trace live in $\mathbb B_\Psi$ and in $\mathbb B$, not in $\mathcal D$.</p>
+<h2 id="the-star-and-the-sectors">The Star and the Sectors</h2>
+<p>Write the real coordinates of an element as
+$$
+\tilde Q=q_te_t+q'_t ie_t+\vec q+i\vec q',
+\qquad q_t,q'_t\in\mathbb R,\quad \vec q,\vec q'\in\mathbb R^3.
+$$
+On the four real blocks $A_1=\mathbb Re_t$, $A_2=i\mathbb Re_t$, $B_1=\mathbb R^3$, $B_2=i\mathbb R^3$ the star acts by
+$$
+{}^{*}:(q_t,q'_t,\vec q,\vec q')\mapsto(q_t,-q'_t,-\vec q,\vec q').
+$$
+Hence
+$$
+\mathbb B_\Psi=A_1\oplus B_2=\{q_te_t+i\vec q'\},\qquad
+\mathbb B_\Phi=A_2\oplus B_1=\{iq'_te_t+\vec q\},
+$$
+with real bases $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ and $(ie_t,\vec e_x,\vec e_y,\vec e_z)$. Both have dimension four, $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$, and ${}^{*}=+\mathrm{id}$ on $\mathbb B_\Psi$ and $-\mathrm{id}$ on $\mathbb B_\Phi$:
+$$
+\tilde Q=\underbrace{\tfrac12(\tilde Q+\tilde Q^{*})}_{\in\mathbb B_\Psi}
++\underbrace{\tfrac12(\tilde Q-\tilde Q^{*})}_{\in\mathbb B_\Phi}.
+$$
+The sectors are the fixed and anti-fixed spaces of the three non-identity involutions of the Klein group $\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$; their intersections with the six remarkable subspaces are in <a href="relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>.</p>
+<h2 id="the-four-forms">The Four Forms</h2>
+<p>The four forms are:</p>
+<ul>
+<li>$H$, positive definite: in coordinates $H(\tilde Q)=q_t^2+q'_t{}^2+|\vec q|^2+|\vec q'|^2$;</li>
+<li>$N$, the non-degenerate quaternionic norm: in coordinates $N(\tilde Q)=q_t^2+q'_t{}^2-|\vec q|^2-|\vec q'|^2$;</li>
+<li>$P(x,y)=\tau(xy)$ with $\tau=2\,\mathrm{Sc}$;</li>
+<li>$\mathrm{Kr}(x,y)=H(J_0x,y)$ with the fundamental symmetry $J_0={}^{\natural}$.</li>
+</ul>
+<p>On the two sector bases the four forms restrict as follows. The basis of $\mathbb B_\Psi$ is $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$; the basis of $\mathbb B_\Phi$ is $(ie_t,\vec e_x,\vec e_y,\vec e_z)$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>Gram matrix on $\mathbb B_\Psi$</th>
+<th>inertia</th>
+<th>Gram matrix on $\mathbb B_\Phi$</th>
+<th>inertia</th>
+<th>whole algebra (realified)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>$\mathrm{diag}(1,1,1,1)$</td>
+<td>$(4,0)$</td>
+<td>$\mathrm{diag}(1,1,1,1)$</td>
+<td>$(4,0)$</td>
+<td>$(8,0)$</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>$\mathrm{diag}(1,1,1,1)$</td>
+<td>$(4,0)$</td>
+<td>$\mathrm{diag}(-1,-1,-1,-1)$</td>
+<td>$(0,4)$</td>
+<td>$(4,4)$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$\mathrm{diag}(1,-1,-1,-1)$</td>
+<td>$(1,3)$</td>
+<td>$\mathrm{diag}(-1,1,1,1)$</td>
+<td>$(3,1)$</td>
+<td>$(4,4)$</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>$\mathrm{diag}(1,-1,-1,-1)$</td>
+<td>$(1,3)$</td>
+<td>$\mathrm{diag}(1,-1,-1,-1)$</td>
+<td>$(1,3)$</td>
+<td>$(2,6)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The restriction table is
+$$
+\begin{array}{c|cc}
+ &amp; \mathbb B_\Psi &amp; \mathbb B_\Phi\\ \hline
+P &amp; H &amp; -H\\
+N &amp; \mathrm{Kr} &amp; -\mathrm{Kr}
+\end{array}
+$$
+that is $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. The signs are the two sign patterns of the star on the blocks: $P$ is $\tau(xy)=2\,\mathrm{Sc}(xy)$, whose restriction is the positive Frobenius form on the Hermitian sector and its negative on the anti-Hermitian sector; $N$ and $\mathrm{Kr}$ are quadratic in the complex slot and differ by the fundamental symmetry $J_0={}^{\natural}$.</p>
+<p>The identities
+$$
+H(\tilde Q)+N(\tilde Q)=2\bigl(q_t^2+q'_t{}^2\bigr),\qquad
+H(\tilde Q)-N(\tilde Q)=2\bigl(|\vec q|^2+|\vec q'|^2\bigr)
+$$
+hold on the whole algebra. On $\mathbb B_\Psi$ they reduce to $H+N=2q_t^2$, $H-N=2|\vec q'|^2$; on $\mathbb B_\Phi$ to $H+N=2|\vec q|^2$, $H-N=2q'_t{}^2$. The norm $N$ is multiplicative, $N(\tilde Q\tilde R)=N(\tilde Q)N(\tilde R)$. The form $H$ is definite but not multiplicative:
+$$
+(1+ie_x)(1-ie_x)=0,\qquad H(1+ie_x)=H(1-ie_x)=2\ne H(0)=0.
+$$
+This is the zero-divisor pair of the biquaternion algebra; $H$ is the Euclidean form of the real coordinates, not an algebra norm. The algebra sources for the table are <a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a> and <a href="the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>.</p>
+<h2 id="the-trace-and-the-positive-cone">The Trace and the Positive Cone</h2>
+<p>The canonical trace is
+$$
+\tau=2\,\mathrm{Sc},\qquad \tau(\tilde Q)=2q_t.
+$$
+It is $\mathbb C$-linear, cyclic ($\tau(xy)=\tau(yx)$) and complex-valued on $\mathbb B$; it is real on $\mathbb B_\Psi$ because $q'_t$ and the vector blocks do not enter $\mathrm{Sc}$ on the Hermitian sector. Its values on the order unit and on a rank-one Hermitian idempotent are
+$$
+\tau(e_t)=2,\qquad \tau(\tilde\Pi_{\mathrm{id}})=1.
+$$
+In the matrix model it is the matrix trace, $\tau(T)=\operatorname{Tr}T$ under $\mathbb B\cong M_2(\mathbb C)$.</p>
+<p>The positive cone is
+$$
+C=\{\tilde Q\in\mathbb B_\Psi:\tilde Q\ge0\}
+ =\{q_te_t+i\vec q':q_t\ge|\vec q'|\}.
+$$
+It is a pointed closed convex cone in $\mathbb B_\Psi$, with interior $\{q_t&gt;|\vec q'|\}$, and $e_t$ is its order unit. Pointedness follows from the matrix model: $M_2(\mathbb C)$ is a finite-dimensional $\mathrm C^{*}$-algebra and is reduced, so the cone is pointed; this is the finite-dimensional case of the general condition in <a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The state slice is
+$$
+\{\tilde\rho\in C:\tau(\tilde\rho)=1\}
+ =\left\{\tfrac12(e_t+i\vec r\cdot\mathbf e):|\vec r|\le1\right\},
+$$
+the Bloch ball. The pure states are the boundary $|\vec r|=1$, the rank-one Hermitian idempotents; the maximally mixed state is $e_t/2$.</p>
+<p>The material sector has no positive cone: $C\subseteq\mathbb B_\Psi$ and $\mathbb B_\Psi\cap\mathbb B_\Phi=\{0\}$. A material element $\tilde Q=iq'_te_t+\vec q$ has square $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q\in\mathbb B_\Psi$ with scalar part $\le0$, so the only material element whose square lies in $C$ is $0$. The cone and the state theory are developed in <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>.</p>
+<h2 id="the-six-standing-hypotheses">The Six Standing Hypotheses</h2>
+<p>Following <a href="the-standing-hypotheses.html">The Standing Hypotheses</a>, a hypothesis is in force only when a statement names it; no implication among them is used. At $\mathbb B$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>label</th>
+<th>statement</th>
+<th>verification at $\mathbb B$</th>
+<th>consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(H-iso)</td>
+<td>$H(\sigma x,\sigma y)=H(x,y)$</td>
+<td>$\sigma={}^{*}$ is an isometry of the Euclidean form</td>
+<td>$H$ is invariant under the star and under $J_0={}^{\natural}$</td>
+</tr>
+<tr>
+<td>(N-iso)</td>
+<td>$N(\sigma x)=\overline{N(x)}$</td>
+<td>$N$ is real on the real form and $\overline{N}=N$; for $\sigma={}^{*}$, $N(x^{*})=\overline{N(x)}$</td>
+<td>$N$ maps the sectors to the real line with the sector sign</td>
+</tr>
+<tr>
+<td>(N-mult)</td>
+<td>$N(xy)=N(x)N(y)$</td>
+<td>determinant multiplicativity in $M_2(\mathbb C)$</td>
+<td>$N(\tilde Q^2)=N(\tilde Q)^2$; invertibility by $N\ne0$ on the regular strata</td>
+</tr>
+<tr>
+<td>(H-compat)</td>
+<td>$H(xy,z)=H(y,\sigma(x)z)$</td>
+<td>cyclicity of $\mathrm{Sc}$ and $\sigma(x)={x}^{*}$</td>
+<td>$H$ is invariant under the left action of the unitary group</td>
+</tr>
+<tr>
+<td>(trace)</td>
+<td>$\tau$ cyclic, real on $\mathbb B_\Psi$</td>
+<td>$\tau=2\,\mathrm{Sc}$, $\tau(xy)=\tau(yx)$</td>
+<td>$P(x,y)=\tau(xy)$ is a symmetric bilinear form</td>
+</tr>
+<tr>
+<td>(fs)</td>
+<td>$J_0$ is a fundamental symmetry for $H$</td>
+<td>$J_0={}^{\natural}$, $J_0^2=\mathrm{id}$, $J_0$ is $H$-orthogonal</td>
+<td>$\mathrm{Kr}(x,y)=H(J_0x,y)=H(x,J_0y)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The verifications of (H-iso), (N-iso) and (H-compat) are immediate from the coordinate form of $H$ and $N$: $H$ is the sum of squares of the four real coordinates and ${}^{*}$ only changes signs of $q'_t$ and $\vec q$; $N$ is the same sum with two signs and is real; cyclicity of $\mathrm{Sc}$ is the trace property of the regular representation. The fundamental symmetry $J_0={}^{\natural}$ acts by the quaternion conjugation on the vector blocks; the exact sign pattern is in <a href="the-four-conjugations.html">The Four Conjugations</a>, and the resulting form is the table's $\mathrm{Kr}$.</p>
+<h2 id="real-and-complex-types">Real and Complex Types</h2>
+<p>$\mathbb B$ is a finite-dimensional unital complex $\mathrm C^{*}$-algebra with the conjugate transpose; it is simple and is isomorphic to $M_2(\mathbb C)$. The real form $M_2(\mathbb R)$ is the split-quaternion algebra $\mathbb H_{\mathrm{spl}}$ with the positive involution (the transpose); its Hermitian sector $\mathrm{Sym}_2(\mathbb R)$ has real dimension $3$. The quaternion algebra $\mathbb H$ with quaternion conjugation has Hermitian sector $\mathbb R$ of dimension $1$ and is a division algebra. The complexifications satisfy
+$$
+\mathbb H\otimes_{\mathbb R}\mathbb C\cong M_2(\mathbb C)\cong\mathbb H_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb C\cong\mathbb B.
+$$
+The sector identification is
+$$
+\mathbb B_\Psi=\mathbb H^{+}\oplus i\mathbb H^{-}=\mathbb R\oplus i\operatorname{Im}\mathbb H\cong\mathrm{Herm}_2(\mathbb C),
+$$
+so the scalar part of $\mathbb H$ becomes the trace direction and the three imaginary quaternion directions become the three Bloch directions. The classification and the comparison are <a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a> and <a href="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>.</p>
+<h2 id="limits">Limits</h2>
+<p>The article is algebraic. It defines the space, the star, the sectors, the four forms, the trace and the cone, and it verifies the six standing hypotheses. It does not define a state, a channel, an entropy or a protocol (those are in the Informational series), and it does not develop the material sector's strata (that is the Material series). The forms are quadratic forms on a real vector space; the trace is a linear functional; the positive cone is the algebraic cone in $\mathbb B_\Psi$. No physical model, metric signature, time or probability interpretation is used beyond the algebraic names.</p>
+<h2 id="summary">Summary</h2>
+<p>On $\mathbb B=M_2(\mathbb C)$ the star ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ cuts the algebra into $\mathbb B_\Psi=\{q_te_t+i\vec q'\}$ and $\mathbb B_\Phi=\{iq'_te_t+\vec q\}$, each of real dimension four. The four forms $H,P,N,\mathrm{Kr}$ have the Gram matrices and inertias of the table: $H$ is positive definite on both sectors and on the whole algebra; $P$ is positive on $\mathbb B_\Psi$ and negative on $\mathbb B_\Phi$; $N$ has inertia $(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$; $\mathrm{Kr}$ has $(1,3)$ on both. The trace $\tau=2\,\mathrm{Sc}$ is cyclic, real on $\mathbb B_\Psi$, with $\tau(e_t)=2$ and $\tau(\tilde\Pi_{\mathrm{id}})=1$. The positive cone $C=\{q_t\ge|\vec q'|\}$ lies in $\mathbb B_\Psi$, is pointed with order unit $e_t$, and has the Bloch ball as its trace-one slice. The six standing hypotheses hold at $\mathbb B$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>the fixed and anti-fixed sectors of ${}^{*}$</td>
+</tr>
+<tr>
+<td>$(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$</td>
+<td>real basis of $\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>$(ie_t,\vec e_x,\vec e_y,\vec e_z)$</td>
+<td>real basis of $\mathbb B_\Phi$</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>positive definite Euclidean form</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>quaternionic norm, $N(\tilde Q)=q_t^2+q'_t{}^2-|\vec q|^2-|\vec q'|^2$</td>
+</tr>
+<tr>
+<td>$P(x,y)=\tau(xy)$</td>
+<td>companion form of the trace</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}(x,y)=H(J_0x,y)$</td>
+<td>companion form of the fundamental symmetry</td>
+</tr>
+<tr>
+<td>$\tau=2\,\mathrm{Sc}$</td>
+<td>canonical trace</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>positive cone $\{q_te_t+i\vec q':q_t\ge|\vec q'|\}$</td>
+</tr>
+<tr>
+<td>$J_0={}^{\natural}$</td>
+<td>quaternion conjugation, fundamental symmetry</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a>. The Part V space-first definition.</li>
+<li><a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>. The Part V forms, trace and cone.</li>
+<li><a href="the-standing-hypotheses.html">The Standing Hypotheses</a>. The six hypotheses stated once.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The algebra source for the sectors.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>. The algebra source for the four forms.</li>
+<li><a href="the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>. The norms and their values.</li>
+<li><a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The general cone and its pointedness.</li>
+<li><a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>. The real-type comparison.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Sectors and the Exchange on the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This is the biquaternion counterpart of the Part V Foundations groups The Two Sectors and the Exchange. It is a common-setting article: it fixes the pair…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-sectors-and-the-exchange-on-the-biquaternion-algebra"><strong>The Two Sectors and the Exchange on the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the biquaternion counterpart of the Part V Foundations groups The Two Sectors and the Exchange. It is a common-setting article: it fixes the pair $(\mathbb B_\Psi,\mathbb B_\Phi)$, the product split, the orthogonality and the central exchange $J=L_{ie_t}$. The comparison of the spectra and forms of the two sectors is the subject of The Two Sectors series, not of this article.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two sectors and their bases</td>
+<td><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a></td>
+</tr>
+<tr>
+<td>the four coordinate blocks and their intersections</td>
+<td><a href="relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the four products and their halves</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+<tr>
+<td>the Jordan and Lie identities</td>
+<td><a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a></td>
+</tr>
+<tr>
+<td>the complex structure of the carrier</td>
+<td><a href="the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a></td>
+</tr>
+<tr>
+<td>the exchange in general</td>
+<td><a href="the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a> and <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-pair-and-the-decomposition">The Pair and the Decomposition</h2>
+<p>Write the eight real coordinates in the four blocks
+$$
+A_1=\mathbb Re_t,\quad A_2=i\mathbb Re_t,\quad
+B_1=\operatorname{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\},\quad
+B_2=\operatorname{span}_{\mathbb R}\{i\vec e_x,i\vec e_y,i\vec e_z\}.
+$$
+The star ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ fixes $A_1\oplus B_2$ and negates $A_2\oplus B_1$; the sectors are
+$$
+\mathbb B_\Psi=A_1\oplus B_2=\{q_te_t+i\vec q'\},\qquad
+\mathbb B_\Phi=A_2\oplus B_1=\{iq'_te_t+\vec q\}.
+$$
+Both have real dimension four, and the averaging formula
+$$
+\tilde Q=\tfrac12(\tilde Q+\tilde Q^{*})+\tfrac12(\tilde Q-\tilde Q^{*})
+$$
+gives $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$. The star acts as $+\mathrm{id}$ on $\mathbb B_\Psi$ and $-\mathrm{id}$ on $\mathbb B_\Phi$.</p>
+<p><strong>Orthogonality.</strong> The two sectors are orthogonal for the forms $H$ and $N$. In the real basis, $\mathbb B_\Psi$ is spanned by $e_t$ and $i\vec e_k$, $\mathbb B_\Phi$ by $ie_t$ and $\vec e_k$. The Euclidean form $H$ is diagonal in the eight real coordinates, so every $H$-inner product of a $\mathbb B_\Psi$ vector with a $\mathbb B_\Phi$ vector is $0$. The norm $N$ is diagonal in the same coordinates with signs $(+,+,+,+,-,-,-,-)$ for $(q_t,q'_t,\vec q,\vec q')$, and the same argument gives $N(\mathbb B_\Psi,\mathbb B_\Phi)=0$. The general statement and its degenerate case are in <a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>. Orthogonality does not mean that the sectors are orthogonal for every bilinear form: $P$ and $\mathrm{Kr}$ restrict to the sectors with the signs of <a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra</a>, and their cross terms vanish in the same coordinate bases.</p>
+<h2 id="the-product-split">The Product Split</h2>
+<p>For $\tilde Q_1,\tilde Q_2\in\mathbb B$ write $\tilde Q_1\bullet\tilde Q_2=\tfrac12(\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1)$ and $[\tilde Q_1,\tilde Q_2]=\tilde Q_1\tilde Q_2-\tilde Q_2\tilde Q_1$. The star reverses products, so the commutator and the symmetrized product land in the sectors according to the parity of the inputs:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>inputs</th>
+<th>commutator $[\cdot,\cdot]$</th>
+<th>symmetrized product $\bullet$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Psi$</td>
+<td>$\mathbb B_\Phi$</td>
+<td>$\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Phi,\mathbb B_\Phi$</td>
+<td>$\mathbb B_\Phi$</td>
+<td>$\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>$\mathbb B_\Psi$</td>
+<td>$\mathbb B_\Phi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, for $\tilde Q_1,\tilde Q_2\in\mathbb B_\Psi$,
+$$
+[\tilde Q_1,\tilde Q_2]^{*}=[\tilde Q_2^{*},\tilde Q_1^{*}]^{*}=[\tilde Q_2,\tilde Q_1]=-[\tilde Q_1,\tilde Q_2],
+$$
+using $\sigma(\tilde Q_1\tilde Q_2)=\sigma(\tilde Q_2)\sigma(\tilde Q_1)$ and $\sigma=+\mathrm{id}$ on $\mathbb B_\Psi$. For $\tilde Q_1,\tilde Q_2\in\mathbb B_\Phi$ one gets $[\tilde Q_1,\tilde Q_2]^{*}=-[\tilde Q_1,\tilde Q_2]$, and for $\tilde Q_1\in\mathbb B_\Psi$, $\tilde Q_2\in\mathbb B_\Phi$ one gets $[\tilde Q_1,\tilde Q_2]^{*}=+[\tilde Q_1,\tilde Q_2]$. The same computation with the plus sign gives the symmetrized product.</p>
+<p>The consequence is the structural statement of <a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>:</p>
+<ul>
+<li>$\mathbb B_\Phi\cong\mathfrak u(2)$ is closed under the commutator; it is a real Lie algebra and is not closed under the symmetrized product (the symmetrized product of two material elements is informational).</li>
+<li>$\mathbb B_\Psi\cong\mathrm{Herm}_2(\mathbb C)$ is closed under the symmetrized product; it is a Euclidean Jordan algebra and is not closed under the commutator.</li>
+<li>Neither sector is closed under the plain product. For $\tilde Q_1,\tilde Q_2\in\mathbb B_\Phi$,
+  $$
+  \tilde Q_1\tilde Q_2=\tilde Q_1\bullet\tilde Q_2+\tfrac12[\tilde Q_1,\tilde Q_2],
+  $$
+  with the first term in $\mathbb B_\Psi$ and the second in $\mathbb B_\Phi$. In the vector coordinates, for pure vector elements $\tilde Q_k=\vec q_k$, the product is $\vec q_1\vec q_2=-\vec q_1\cdot\vec q_2+\vec q_1\times\vec q_2$, with the scalar part in $\mathbb B_\Psi$ and the cross product in $\mathbb B_\Phi$.</li>
+<li>The material square is purely informational,
+  $$
+  \tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q\in\mathbb B_\Psi,
+  $$
+  for $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$. This is the extreme case of the split in which only the symmetrized part is present for the one-variable product.</li>
+</ul>
+<h2 id="the-exchange-math69">The Exchange $J=L_{ie_t}$</h2>
+<p>Multiplication by the central imaginary is the canonical multiplicative exchange:
+$$
+J(\tilde Q)=i\tilde Q,\qquad J=L_{ie_t}.
+$$
+Since $i$ is central and $i^2=-1$,
+$$
+J(\mathbb B_\Phi)=\mathbb B_\Psi,\qquad
+J(\mathbb B_\Psi)=\mathbb B_\Phi,\qquad
+J^2=-\mathrm{id}.
+$$
+Thus $J$ is an invertible real-linear (indeed complex-linear) map with $J^{-1}=-J$. It is not an algebra automorphism: $J(\tilde Q_1)J(\tilde Q_2)=-\tilde Q_1\tilde Q_2$ and $J(e_t)=ie_t\ne e_t$; it is a complex-linear automorphism of the underlying complex vector space, the complex structure of the carrier <a href="the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>.</p>
+<p>For the star, using $\bar{i}=-i$ and ${}^{*}=\bar{\cdot}\circ{}^{\natural}$,
+$$
+(J\tilde Q)^{*}=(i\tilde Q)^{*}=-i\tilde Q^{*}=-J(\tilde Q^{*}).
+$$
+Hence $J$ exchanges the fixed and anti-fixed spaces: if $\tilde Q^{*}=\tilde Q$, then $(J\tilde Q)^{*}=-J\tilde Q$; if $\tilde Q^{*}=-\tilde Q$, then $(J\tilde Q)^{*}=J\tilde Q$.</p>
+<p><strong>Coordinate dictionary.</strong> Write $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$. Then
+$$
+J(\tilde Q)=i(iq'_te_t+\vec q)=-q'_te_t+i\vec q\in\mathbb B_\Psi,
+$$
+so $(q'_t,\vec q)\mapsto(q_t,\vec q')=(-q'_t,\vec q)$. Conversely, for $\tilde Q=q_te_t+i\vec q'\in\mathbb B_\Psi$,
+$$
+J(\tilde Q)=iq_te_t-\vec q'\in\mathbb B_\Phi,
+$$
+which sends $(q_t,\vec q')$ to $(q'_t,\vec q)=(q_t,-\vec q')$ in the convention $\tilde Q=iq'_te_t+\vec q$.</p>
+<p><strong>Action on the forms.</strong> The scalar part is real-linear, so from $J(\tilde Q)=-q'_te_t+i\vec q$,
+$$
+\mathrm{Sc}(J\tilde Q)=-q'_t,\qquad 2\,\mathrm{Sc}(J\tilde Q)=-2q'_t.
+$$
+On the four quadratic values, with $P=H$ on $\mathbb B_\Psi$ and $P=-H$ on $\mathbb B_\Phi$,
+$$
+H(J\tilde Q)=H(\tilde Q),\qquad
+\mathrm{Kr}(J\tilde Q)=\mathrm{Kr}(\tilde Q),\qquad
+P(J\tilde Q)=-P(\tilde Q),\qquad
+N(J\tilde Q)=-N(\tilde Q).
+$$
+The signs come from the central factor: $H$ and $\mathrm{Kr}$ are insensitive to it, while $P$ and $N$ are quadratic in a complex-linear slot and change sign under $i^2=-1$. The map $J$ preserves the null sets of $N$ and of $\mathrm{Kr}$; on the sectors, where $P$ and $N$ are real, it interchanges their positive and negative values. The same computation on the polarizations gives, for $\tilde Q_1,\tilde Q_2\in\mathbb B$,
+$$
+H(J\tilde Q_1,J\tilde Q_2)=H(\tilde Q_1,\tilde Q_2),\qquad
+\mathrm{Kr}(J\tilde Q_1,J\tilde Q_2)=\mathrm{Kr}(\tilde Q_1,\tilde Q_2),
+$$
+$$
+P(J\tilde Q_1,J\tilde Q_2)=-P(\tilde Q_1,\tilde Q_2),\qquad
+N(J\tilde Q_1,J\tilde Q_2)=-N(\tilde Q_1,\tilde Q_2).
+$$</p>
+<p><strong>The exchange on the centre.</strong> The centre is $\mathbb B_C=A_1\oplus A_2$, with coordinate $z=q_t+iq'_t$. The map $J$ is multiplication by $i$ on this plane, the quarter turn $z\mapsto iz$; its fourth power is the identity and its square is the antipodal map. The general definition and the existence criterion are <a href="the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a> and <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>; the biquaternion case is the central exchange $j=ie_t$.</p>
+<h2 id="the-six-remarkable-subspaces">The Six Remarkable Subspaces</h2>
+<p>The six remarkable subspaces are the pairwise sums of one scalar block and one vector block:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>blocks</th>
+<th>real dimension</th>
+<th>relation to the sectors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_C$</td>
+<td>$A_1\oplus A_2$</td>
+<td>$2$</td>
+<td>centre; intersects $\mathbb B_\Psi$ in $A_1$, $\mathbb B_\Phi$ in $A_2$</td>
+</tr>
+<tr>
+<td>$\mathbb B_V$</td>
+<td>$B_1\oplus B_2$</td>
+<td>$6$</td>
+<td>vector subspace; intersects $\mathbb B_\Psi$ in $B_2$, $\mathbb B_\Phi$ in $B_1$</td>
+</tr>
+<tr>
+<td>$\mathbb B_H$</td>
+<td>$A_1\oplus B_1$</td>
+<td>$4$</td>
+<td>quaternion subspace; fixed by ${}^{\natural}$</td>
+</tr>
+<tr>
+<td>$\mathbb B_{iH}$</td>
+<td>$A_2\oplus B_2$</td>
+<td>$4$</td>
+<td>anti-quaternion subspace; anti-fixed by ${}^{\natural}$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi$</td>
+<td>$A_1\oplus B_2$</td>
+<td>$4$</td>
+<td>informational sector; fixed by ${}^{*}$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Phi$</td>
+<td>$A_2\oplus B_1$</td>
+<td>$4$</td>
+<td>material sector; anti-fixed by ${}^{*}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four blocks are the four Clifford grades under $\mathbb B\cong\mathrm{Cl}_{3,0}(\mathbb R)$, and the full intersection and sum tables are in <a href="relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>. The exchange $J$ fixes the centre blockwise as the quarter turn and interchanges the two diagonal decompositions $A_1\oplus B_2$ and $A_2\oplus B_1$.</p>
+<h2 id="the-idempotent-bridge">The Idempotent Bridge</h2>
+<p>The null cone of $\mathbb B_\Phi$ meets the rank-one idempotents of $\mathbb B_\Psi$ through the parametrisation
+$$
+\tilde Q=2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad |\vec n|=1,
+$$
+where $\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n\cdot\mathbf e)$ is the rank-one Hermitian idempotent of the opposite orientation. The identity is proved in the material and synthesis articles; this common-setting article only records it and points to <a href="synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, Idempotents and the Squaring Map</a> and to <a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>. The squaring map sends $\mathbb B_\Phi$ to $\mathbb B_\Psi$ with image the negative cone, and the null cone is precisely the set where the square vanishes; the full computation is not repeated here.</p>
+<h2 id="limits">Limits</h2>
+<p>The article is pure algebra. It introduces no physical frame, no state, no probability and no dynamics. The exchange $J$ is a real-linear map on the algebra, not a time evolution; the complex structure it defines is an algebraic complex structure on the real vector space $\mathbb B$. The words <em>informational</em> and <em>material</em> name the two sectors and assert no hierarchy between them.</p>
+<h2 id="summary">Summary</h2>
+<p>The star splits $\mathbb B$ into $\mathbb B_\Psi=\{q_te_t+i\vec q'\}$ and $\mathbb B_\Phi=\{iq'_te_t+\vec q\}$, of real dimension four each, orthogonal for $H$ and $N$. The product split puts the commutator of two informational elements in $\mathbb B_\Phi$ and the symmetrized product in $\mathbb B_\Psi$; $\mathbb B_\Phi$ is a Lie algebra under the commutator and $\mathbb B_\Psi$ a Jordan algebra under the symmetrized product, and neither is closed under the plain product. The central map $J=L_{ie_t}$ exchanges the sectors, satisfies $J^2=-\mathrm{id}$ and $(J\tilde Q)^{*}=-J(\tilde Q^{*})$, sends $(q'_t,\vec q)$ to $(-q'_t,\vec q)$, preserves $H$ and $\mathrm{Kr}$, and negates $P$ and $N$. The six remarkable subspaces are the sums of one scalar block and one vector block.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_1,A_2,B_1,B_2$</td>
+<td>the four real coordinate blocks</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>informational and material sectors</td>
+</tr>
+<tr>
+<td>$J=L_{ie_t}$</td>
+<td>the central exchange</td>
+</tr>
+<tr>
+<td>$(q_t,\vec q')$, $(q'_t,\vec q)$</td>
+<td>coordinates on $\mathbb B_\Psi$ and $\mathbb B_\Phi$</td>
+</tr>
+<tr>
+<td>$H,P,N,\mathrm{Kr}$</td>
+<td>the four forms</td>
+</tr>
+<tr>
+<td>$\mathbb B_C,\mathbb B_V,\mathbb B_H,\mathbb B_{iH}$</td>
+<td>centre, vector, quaternion and anti-quaternion subspaces</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The two sectors and their bases.</li>
+<li><a href="relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>. The six subspaces and the four blocks.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>. The four products.</li>
+<li><a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>. The Jordan and Lie structures of the sectors.</li>
+<li><a href="the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>. The general linear exchange.</li>
+<li><a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>. The general multiplicative exchange.</li>
+<li><a href="synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, Idempotents and the Squaring Map</a>. The idempotent bridge.</li>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>. The material strata.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
