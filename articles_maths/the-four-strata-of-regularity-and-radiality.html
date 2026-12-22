@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four Strata of Regularity and Radiality — Biquaternion Universe</title>
+  <meta name="description" content="Two quadratic conditions cut a material sector into four cells. The first is regularity, the non-vanishing of the norm; when is an algebra norm this is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-four-strata-of-regularity-and-radiality"><strong>The Four Strata of Regularity and Radiality</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Two quadratic conditions cut a material sector into four cells. The first is <strong>regularity</strong>, the non-vanishing of the norm $N$; when $N$ is an algebra norm this is equivalent to invertibility. The second is <strong>radiality</strong>, the distinctness of the roots of the reduced polynomial; in the degree-two case the reduced polynomial is quadratic and radiality is the non-vanishing of its discriminant $\Delta$. This article introduces the two definitions, forms the four strata $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$, states their elementary topological properties and their dependence on the algebra and the signature, and records the biquaternion and quaternion instances. The second-wave article <a href="regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a> develops the independence, the discriminant identity and further examples; it does not introduce the definitions.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, and $N$ is a non-degenerate quadratic form on $A$ which is an algebra norm when multiplicativity is used. Each element $x\in A^{-}$ is read through its <strong>reduced polynomial</strong> $p_x$: in the degree-two case it is the quadratic minimal/reduced polynomial, and in the matrix case it is the characteristic polynomial of the matrix. The reduced polynomial is not the characteristic polynomial of the left multiplication $L_x$, which repeats it with the multiplicities of the regular representation. When $x$ is quadratic,
+$$
+p_x(\eta)=\eta^{2}-\tau(x)\eta+\nu(x),
+$$
+and its discriminant is $\Delta(x)=\tau(x)^{2}-4\nu(x)$.</p>
+<h2 id="regularity">Regularity</h2>
+<p><strong>Definition.</strong> An element $x\in A^{-}$ is <strong>regular</strong> when $N(x)\neq0$. It is <strong>non-regular</strong> when $N(x)=0$.</p>
+<p><strong>Proposition (invertibility).</strong> If $N$ is an algebra norm with $N(x)=0$ exactly on the non-invertible elements of $A$, then $x\in A^{-}$ is regular if and only if $x$ is invertible in $A$.</p>
+<p><em>Proof.</em> The equivalence is the defining property of the norm. In the classical composition algebras (the complex numbers, quaternions, split quaternions and biquaternions) the statement is <a href="quadratic-forms-over-algebras-and-norms.html">Quadratic Forms over Algebras and Norms</a>, §<em>The Norm and Invertibility</em>. $\square$</p>
+<p>The set of non-regular elements is the zero set of the quadratic form $N$; after removing the origin it is the null cone of <a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>.</p>
+<h2 id="radiality">Radiality</h2>
+<p><strong>Definition.</strong> An element $x\in A^{-}$ is <strong>radial</strong> when its reduced polynomial $p_x$ has distinct roots in $\mathbb C$; it is <strong>non-radial</strong> when $p_x$ has a repeated root.</p>
+<p><strong>Proposition (the quadratic case).</strong> If $p_x$ is quadratic as above, then $x$ is radial if and only if $\Delta(x)\neq0$. In that case the roots of $p_x$ are $\tfrac12(\tau(x)\pm\sqrt{\Delta(x)})$.</p>
+<p><em>Proof.</em> A quadratic polynomial has a repeated root exactly when its discriminant vanishes, and the displayed roots are the classical formula. $\square$</p>
+<p><strong>Warning (which polynomial).</strong> The invariant is the reduced polynomial of $x$ (the quadratic minimal/reduced polynomial in the degree-two case, the characteristic polynomial of the matrix in the matrix case). It is not the characteristic polynomial of the left multiplication $L_x$ on $A$. In the biquaternion instance the characteristic polynomial of $L_x$ is a power of the quadratic factor and its discriminant vanishes identically through the repeated multiplicities of the regular representation; the biquaternion radiality is $\Delta=-4B^{2}$, where $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ is the vector square of the reduced polynomial. The general definition above is the one used throughout Material Theory; the matrix case is <a href="the-discriminant-and-the-non-radial-cone.html">The Discriminant and the Non-Radial Cone</a>.</p>
+<h2 id="the-four-strata">The Four Strata</h2>
+<p><strong>Definition.</strong> The <strong>four strata</strong> of the material sector are
+$$
+\Sigma_{11}=\{x\in A^{-}:N(x)\neq0,\ \Delta(x)\neq0\},\qquad
+\Sigma_{10}=\{x\in A^{-}:N(x)\neq0,\ \Delta(x)=0\},
+$$
+$$
+\Sigma_{01}=\{x\in A^{-}:N(x)=0,\ \Delta(x)\neq0\},\qquad
+\Sigma_{00}=\{x\in A^{-}:N(x)=0,\ \Delta(x)=0\}.
+$$
+The first index is regularity ($1$ for $N\neq0$), the second is radiality ($1$ for $\Delta\neq0$). Their names are regular radial ($\Sigma_{11}$), regular non-radial ($\Sigma_{10}$), non-regular radial ($\Sigma_{01}$) and non-regular non-radial ($\Sigma_{00}$).</p>
+<p><strong>Proposition (the partition).</strong> The four strata are pairwise disjoint and their union is $A^{-}$.</p>
+<p><em>Proof.</em> For each $x\in A^{-}$ each of the two predicates $N(x)\neq0$ and $\Delta(x)\neq0$ is either true or false, giving exactly one of the four combinations. $\square$</p>
+<p>When the discriminant function $\Delta$ is polynomial in the coordinates (as in the degree-2 case and in matrix algebras), the four strata are semialgebraic: $\Sigma_{11}$ is open, $\Sigma_{10}$ and $\Sigma_{01}$ are relatively open in the zero sets of one of the two functions, and the boundaries lie in the union of the two zero sets. The closures, the dimensions and the component counts are not fixed by the involution alone; they depend on the algebra and on the signature of $N$.</p>
+<p><strong>Remark (non-emptiness).</strong> In the biquaternion material sector all four strata are non-empty. In the quaternion material sector $A^{-}=\operatorname{Im}\mathbb H$ the norm is positive definite and the reduced polynomial is $\eta^{2}+q^{2}$ with discriminant $-4q^{2}$. For $q\neq0$ the discriminant is non-zero; at $q=0$ the polynomial is $\eta^{2}$ and $\Delta=0$. Thus $\Sigma_{11}=A^{-}\setminus\{0\}$ and $\Sigma_{00}=\{0\}$, while $\Sigma_{10}$ and $\Sigma_{01}$ are empty. In an algebra with a positive definite norm and a non-radial non-zero element, $\Sigma_{10}$ is non-empty and $\Sigma_{01}$ is empty. The definitions are general; the list of non-empty cells is a property of the instance.</p>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>For $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, $\sigma={}^{*}$ and $X=ip_0e_t+\vec p\in\mathbb B_\Phi$,
+$$
+N(X)=-p_0^{2}+|\vec p|^{2},\qquad
+\mu_X(\eta)=\eta^{2}-2\,\mathrm{Sc}(X)\eta+N(X),\qquad
+\Delta(X)=-4|\vec p|^{2}=-4B^{2}.
+$$
+Thus regularity is $N\neq0$ and radiality is $\vec p\neq0$. The four strata have real dimensions $4,1,3,0$ and the components listed in <a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>; the general construction reads on $\mathbb B_\Phi$ through the reduced quadratic polynomial, not through the characteristic polynomial of $L_X$.</p>
+<h2 id="the-quaternion-and-matrix-instances">The Quaternion and Matrix Instances</h2>
+<ul>
+<li><strong>Quaternions.</strong> $A^{-}=\operatorname{Im}\mathbb H\cong\mathfrak{su}(2)$, $N(x)=|x|^{2}&gt;0$ for $x\neq0$, and $\Delta(x)=-4|x|^{2}$. The strata are $\Sigma_{11}=A^{-}\setminus\{0\}$ and $\Sigma_{00}=\{0\}$.</li>
+<li><strong>Matrices.</strong> For $A=M_n(\mathbb R)$ with $\sigma(X)=X^{\mathsf T}$, $A^{-}$ is the space of antisymmetric matrices. The characteristic polynomial of a matrix has distinct roots exactly when the matrix has simple spectrum; $\Sigma_{11}$ is the open set of regular matrices with simple spectrum, and the discriminant is the discriminant of the characteristic polynomial, as in <a href="the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a>. This is the general simple-spectrum form of radiality; for $n=2$ it is the quadratic discriminant above.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>Regularity is $N(x)\neq0$ (invertibility when $N$ is the algebra norm); radiality is the distinctness of the roots of the reduced polynomial, and in the degree-two case it is $\Delta=\tau^{2}-4\nu\neq0$. The four strata $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ are the four combinations of the two predicates and partition $A^{-}$. Their non-emptiness, dimensions and closures depend on the instance: in the biquaternion material sector all four are non-empty of dimensions $4,1,3,0$, while in the quaternion material sector only $\Sigma_{11}$ and $\Sigma_{00}$ are non-empty. The radiality invariant is the discriminant of the minimal/reduced polynomial, not of the characteristic polynomial of the left multiplication $L_x$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>norm on $A$, restricted to $A^{-}$</td>
+</tr>
+<tr>
+<td>$p_x$</td>
+<td>reduced polynomial of $x$</td>
+</tr>
+<tr>
+<td>$\tau(x),\nu(x)$</td>
+<td>coefficients of the quadratic reduced polynomial</td>
+</tr>
+<tr>
+<td>$\Delta(x)$</td>
+<td>discriminant $\tau^{2}-4\nu$</td>
+</tr>
+<tr>
+<td>$\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$</td>
+<td>the four strata</td>
+</tr>
+<tr>
+<td>$B^{2}$</td>
+<td>vector square in the biquaternion instance; $\Delta=-4B^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a>. Independence, the discriminant identity and further examples.</li>
+<li><a href="the-discriminant-and-the-non-radial-cone.html">The Discriminant and the Non-Radial Cone</a>. The non-radial cone and the matrix case.</li>
+<li><a href="potency-classes-and-the-four-strata.html">Potency Classes and the Four Strata</a>. The classification by nilpotent, idempotent and unipotent shapes.</li>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The zero set of $N$.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>. The biquaternion four strata.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

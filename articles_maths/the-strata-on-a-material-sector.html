@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Strata on a Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The four strata of regularity and radiality are defined on an algebra with involution; this article restricts them to a material sector, records which…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-strata-on-a-material-sector"><strong>The Strata on a Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The four strata of regularity and radiality are defined on an algebra with involution; this article restricts them to a material sector, records which strata can be non-empty, gives the quaternion, split-quaternion and biquaternion instances, and states the central-exchange relation between the strata of the material and informational sectors. The general definitions are <a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>; the biquaternion tables are <a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata in the Biquaternion Algebra</a>.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A=A^{+}\oplus A^{-}$, $N$ is the algebra norm, and for $x\in A^{-}$ the reduced quadratic polynomial (in the degree-two case) is $\eta^{2}-\tau(x)\eta+\nu(x)$ with discriminant $\Delta=\tau^{2}-4\nu$. The four strata of $A^{-}$ are
+$$
+\Sigma_{11}^{-}=\{x\in A^{-}:N(x)\neq0,\ \Delta(x)\neq0\},\quad
+\Sigma_{10}^{-}=\{x\in A^{-}:N(x)\neq0,\ \Delta(x)=0\},
+$$
+$$
+\Sigma_{01}^{-}=\{x\in A^{-}:N(x)=0,\ \Delta(x)\neq0\},\quad
+\Sigma_{00}^{-}=\{x\in A^{-}:N(x)=0,\ \Delta(x)=0\}.
+$$</p>
+<h2 id="restrictions-and-non-emptiness">Restrictions and Non-Emptiness</h2>
+<p>The strata are simply the intersections of the four global strata with $A^{-}$. Three structural facts hold in any algebra with involution.</p>
+<ul>
+<li><strong>No non-zero idempotent.</strong> $A^{-}$ contains no non-zero idempotent (proved in <a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>). Consequently a scaled idempotent in $A^{-}$ is not an idempotent of $A^{-}$; its idempotent shape $e=\alpha^{-1}x$ lies in $A$ but not in $A^{-}$ unless $\alpha$ is real. In the biquaternion algebra the scalar $\alpha$ is complex, and the shape is outside the sector.</li>
+<li><strong>Nilpotents may occur but need not.</strong> A square-zero element $x\in A^{-}$ lies in $\Sigma_{00}^{-}$. The biquaternion material sector has only $0$ in $\Sigma_{00}^{-}$; the symplectic $M_2(\mathbb R)$ material sector $\mathfrak{sl}_2(\mathbb R)$ has non-zero square-zero elements. So $\Sigma_{00}^{-}$ can be trivial or non-trivial.</li>
+<li><strong>The regular-radial stratum is open.</strong> $\Sigma_{11}^{-}$ is the complement of the union of the two closed cones $\{N=0\}$ and $\{\Delta=0\}$; it is open in $A^{-}$ and dense when neither cone is all of $A^{-}$. It is the generic stratum.</li>
+</ul>
+<p>When $N$ is positive definite on $A^{-}$ and $\Delta$ has no non-zero zero in $A^{-}$, only $\Sigma_{11}^{-}$ meets $A^{-}$ away from $0$, and $0\in\Sigma_{00}^{-}$. This is the quaternion case.</p>
+<h2 id="examples">Examples</h2>
+<p><strong>Quaternion material sector.</strong> $A^{-}=\operatorname{Im}\mathbb H$ with $\sigma$ the quaternion conjugation, $N(x)=|x|^{2}&gt;0$ for $x\neq0$, and the reduced polynomial has discriminant $\Delta(x)=-4|x|^{2}$, which vanishes only at $0$. Hence $\Sigma_{11}^{-}=\operatorname{Im}\mathbb H\setminus\{0\}$, $\Sigma_{00}^{-}=\{0\}$, and $\Sigma_{10}^{-}=\Sigma_{01}^{-}=\varnothing$.</p>
+<p><strong>Split-quaternion material sector.</strong> For $A=M_2(\mathbb R)$ with the symplectic involution, $A^{-}=\mathfrak{sl}_2(\mathbb R)$ has dimension three and $N=\det$ has signature $(1,2)$. Since $\operatorname{tr}X=0$ on $A^{-}$, the discriminant is $\Delta(X)=\operatorname{tr}(X)^{2}-4\det X=-4N(X)$, so $N=0$ if and only if $\Delta=0$. Hence only $\Sigma_{11}^{-}$ and $\Sigma_{00}^{-}$ are non-empty; $\Sigma_{00}^{-}$ is the null cone and contains the non-zero square-zero matrices.</p>
+<p><strong>Biquaternion material sector.</strong> $A^{-}=\mathbb B_\Phi$ of dimension four, $N=-p_0^{2}+|\vec p|^{2}$ of signature $(3,1)$, $\Delta=-4|\vec p|^{2}$. The four strata are non-empty:
+- $\Sigma_{11}^{-}$: $p_0^{2}\neq|\vec p|^{2}$ and $\vec p\neq0$;
+- $\Sigma_{10}^{-}$: $\vec p=0$, $p_0\neq0$ (the line $\mathbb R\,ie_t$ minus the origin);
+- $\Sigma_{01}^{-}$: $p_0^{2}=|\vec p|^{2}$ and $\vec p\neq0$ (the light cone minus the origin);
+- $\Sigma_{00}^{-}$: $p_0=0$ and $\vec p=0$ (the origin).</p>
+<p>This is the biquaternion table of <a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, restricted to the material sector.</p>
+<h2 id="the-central-exchange-and-the-two-sectors">The Central Exchange and the Two Sectors</h2>
+<p>Let $j\in Z(A)$ satisfy $j^{2}=-1$ and $\sigma(j)=-j$, as in the biquaternion algebra with $j=i e_t$. Then left multiplication $L_j$ maps $A^{-}$ isomorphically onto $A^{+}$ and $A^{+}$ onto $A^{-}$. For $x\in A^{-}$ and $y=L_jx\in A^{+}$, write $p_x(\eta)=\eta^{2}-\tau(x)\eta+N(x)$. Since $j^{2}=-1$ and $x=-jy$, one obtains $y^{2}=\tau(x)jy+N(x)$, so the reduced polynomial of $y$ is $\eta^{2}-(j\tau(x))\eta-N(x)$. Hence
+$$
+N(y)=-N(x),\qquad \Delta(y)=-\Delta(x).
+$$
+In the biquaternion algebra $j=ie_t$ gives the same signs directly: $N(j)=-1$ and $\Delta(jx)=-\Delta(x)$. The vanishing of $N$ and of $\Delta$ is therefore preserved, and the exchange carries the strata of $A^{-}$ to the strata of $A^{+}$ with the labels preserved. The exchange is a linear isomorphism, not an algebra isomorphism, so it does not identify the products or the associativity of the two sectors. The details are <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>.</p>
+<h2 id="the-general-picture">The General Picture</h2>
+<p>The four strata of a material sector are the four possible combinations of the vanishing of two quadratic conditions: the norm cone and the discriminant cone. Their non-emptiness is governed by the signature of $N$ and by the zero set of $\Delta$; the material sector has no non-zero idempotents, may or may not have non-zero nilpotents, and its generic stratum is the open regular-radial set. The central exchange identifies the stratum pattern of $A^{-}$ with that of $A^{+}$ when a central anti-fixed square root of $-1$ exists with $|N(j)|=1$.</p>
+<h2 id="summary">Summary</h2>
+<p>On a material sector $A^{-}$ the four strata are the intersections of $A^{-}$ with the global strata. $\Sigma_{11}^{-}$ is open and generically non-empty; $\Sigma_{00}^{-}$ contains $0$ and may be larger; $A^{-}$ has no non-zero idempotent but may have non-zero nilpotents. The quaternion material sector has only $\Sigma_{11}^{-}$ and $\Sigma_{00}^{-}=\{0\}$; the biquaternion material sector has all four, with $\Sigma_{10}^{-}$ the punctured line $\mathbb R\,ie_t$, $\Sigma_{01}^{-}$ the punctured light cone, and $\Sigma_{00}^{-}=\{0\}$. A central anti-fixed $j$ with $j^{2}=-1$ and $|N(j)|=1$ exchanges the material and informational sectors and preserves the stratum labels.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{ij}^{-}$</td>
+<td>the four strata restricted to $A^{-}$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>algebra norm; $\mathcal N^{-}=\{N=0\}$</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>discriminant; $\mathcal D^{-}=\{\Delta=0\}$</td>
+</tr>
+<tr>
+<td>$j$</td>
+<td>central element with $j^{2}=-1$, $\sigma(j)=-j$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>. The definitions and the partition.</li>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata in the Biquaternion Algebra</a>. The complete biquaternion table.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>. The shape classification.</li>
+<li><a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>. No idempotent in $A^{-}$.</li>
+<li><a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>. The exchange $x\mapsto jx$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

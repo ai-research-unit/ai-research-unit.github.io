@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Biquaternion Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra with Hermitian conjugation is the principal instance of the material-sector theory. Its material sector has real dimension four…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-biquaternion-material-sector"><strong>The Biquaternion Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ with Hermitian conjugation is the principal instance of the material-sector theory. Its material sector $\mathbb B_\Phi$ has real dimension four; the algebra norm restricts to an indefinite quadratic form of signature $(3,1)$, and the discriminant restricts to a degenerate quadratic form whose zero set is a real line. All four strata are non-empty, all four potency classes occur, and the product of two material elements has components in both sectors. This article records the definitions, the forms, the strata and the products.</p>
+<p><strong>Conventions.</strong> Write $X=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb C$, $Q_\mu=q_\mu+iq'_\mu$, and $\vec Q=Q_xe_x+Q_ye_y+Q_ze_z$. The quaternion conjugation is $X^{\natural}=Q_te_t-\vec Q$; the Hermitian conjugation is $X^{*}=\bar Q_te_t-\overline{\vec Q}$. The algebra norm is
+$$
+N(X)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},
+$$
+and the scalar part is $\mathrm{Sc}(X)=Q_t$. The material sector is the anti-Hermitian subspace
+$$
+\mathbb B_\Phi=\{X\in\mathbb B:X^{*}=-X\}=\{ip_0e_t+\vec p:p_0\in\mathbb R,\ \vec p\in\mathbb R^3\},
+$$
+and the informational sector is the Hermitian subspace
+$$
+\mathbb B_\Psi=\{X\in\mathbb B:X^{*}=X\}=\{te_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\}.
+$$</p>
+<h2 id="the-forms">The Forms</h2>
+<p>On $\mathbb B_\Phi$ the four forms restrict as
+$$
+H(X)=p_0^{2}+|\vec p|^{2},\qquad
+P(X)=-H(X),\qquad
+N(X)=-p_0^{2}+|\vec p|^{2},\qquad
+\mathrm{Kr}(X)=p_0^{2}-|\vec p|^{2}=-N(X).
+$$
+Thus $N$ has signature $(3,1)$ (three positive spatial directions and one negative time direction), and the Krein form is its negative. The Krein form is the companion of $H$ under the fundamental symmetry ${}^{\natural}$, not under the sector involution ${}^{*}$; the construction is <a href="the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>.</p>
+<h2 id="the-reduced-polynomial-and-the-discriminant">The Reduced Polynomial and the Discriminant</h2>
+<p>For $X=ip_0e_t+\vec p\in\mathbb B_\Phi$,
+$$
+\mathrm{Sc}(X)=ip_0,\qquad N(X)=-p_0^{2}+|\vec p|^{2},
+$$
+so the reduced quadratic polynomial is
+$$
+p_X(\eta)=\eta^{2}-2\mathrm{Sc}(X)\eta+N(X)
+=\eta^{2}-2ip_0\eta-p_0^{2}+|\vec p|^{2}.
+$$
+Equivalently $X^{2}-2ip_0X+N(X)e_t=0$. The discriminant is
+$$
+\Delta(X)=(2ip_0)^{2}-4(-p_0^{2}+|\vec p|^{2})
+=-4p_0^{2}+4p_0^{2}-4|\vec p|^{2}
+=-4|\vec p|^{2}.
+$$
+The square of $X$ is
+$$
+X^{2}=-H(X)e_t+2ip_0\vec p,\qquad H(X)=p_0^{2}+|\vec p|^{2},
+$$
+which has scalar part $-H(X)$ and vector part $2ip_0\vec p$; indeed $X^{2}=-N(X)e_t+2ip_0X$ and $N(X^{2})=N(X)^{2}$.</p>
+<h2 id="the-four-strata">The Four Strata</h2>
+<p>With $B^{2}=|\vec p|^{2}=-\Delta/4$, the four strata are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>conditions</th>
+<th>representative</th>
+<th>potency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $\vec p\neq0$</td>
+<td>$2ie_t+e_x$</td>
+<td>apotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$N\neq0$, $\vec p=0$</td>
+<td>$ie_t$</td>
+<td>scaled unipotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $\vec p\neq0$</td>
+<td>$ie_t+e_x$</td>
+<td>scaled idempotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$N=0$, $\vec p=0$</td>
+<td>$0$</td>
+<td>nilpotent</td>
+</tr>
+</tbody>
+</table></div>
+<p>Explicitly:
+- $\Sigma_{11}$: $p_0^{2}\neq|\vec p|^{2}$ and $\vec p\neq0$; the generic open stratum.
+- $\Sigma_{10}$: $\vec p=0$ and $p_0\neq0$; the punctured real line $\mathbb R\,ie_t\setminus\{0\}$.
+- $\Sigma_{01}$: $p_0^{2}=|\vec p|^{2}$ and $\vec p\neq0$; the light cone minus the origin.
+- $\Sigma_{00}$: $p_0=0$ and $\vec p=0$; the origin only.</p>
+<p>The two cones are the null cone $N=0$ and the non-radial cone $\Delta=0=\mathbb R\,ie_t$. Their intersection is the origin. The detailed biquaternion potency computations are <a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>; the general strata are <a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>.</p>
+<h2 id="products-and-squares">Products and Squares</h2>
+<p>The product of two material elements $X=ip_0e_t+\vec p$, $Y=iq_0e_t+\vec q$ is
+$$
+XY=(-p_0q_0-\vec p\cdot\vec q)e_t+\vec p\times\vec q+i(p_0\vec q+q_0\vec p).
+$$
+Its informational part is $(-p_0q_0-\vec p\cdot\vec q)e_t+i(p_0\vec q+q_0\vec p)\in\mathbb B_\Psi$, and its material part is the real vector $\vec p\times\vec q\in\mathbb B_\Phi$. Thus the product of two material elements has components in both sectors and is generally neither material nor informational; in particular $\mathbb B_\Phi$ is not a subalgebra. The full decomposition of products is <a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>.</p>
+<h2 id="no-idempotents-and-no-nilpotents">No Idempotents and No Nilpotents</h2>
+<p>The material sector contains no non-zero idempotent, by the general corollary <a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>. It contains no non-zero square-zero element: if $X^{2}=0$, then $N(X)=0$ and $2ip_0\vec p=0$, so either $p_0=0$ and then $|\vec p|^{2}=0$ (giving $X=0$), or $\vec p=0$ and then $N=-p_0^{2}=0$ (again $X=0$). Thus $\Sigma_{00}=\{0\}$.</p>
+<p>The scaled idempotents of $\Sigma_{01}$ are not idempotents of $\mathbb B_\Phi$: for $X\in\Sigma_{01}$ one has $Q_t=ip_0\neq0$ and $e=X/(2Q_t)$ is an idempotent of $\mathbb B$; when $p_0\neq0$ the scalar $1/(2Q_t)=-i/(2p_0)$ is not real, so $e\notin\mathbb B_\Phi$.</p>
+<h2 id="the-central-exchange">The Central Exchange</h2>
+<p>The central element $j=ie_t$ satisfies $j^{2}=-1$, $j^{*}=-j$, and $N(j)=-1$. Left multiplication $X\mapsto jX$ maps $\mathbb B_\Phi$ onto $\mathbb B_\Psi$:
+$$
+j(ip_0e_t+\vec p)=-p_0e_t+i\vec p.
+$$
+If $X\in\mathbb B_\Phi$ and $Y=jX\in\mathbb B_\Psi$, then $N(Y)=N(j)N(X)=-N(X)$ and $\Delta(Y)=-\Delta(X)$; the vanishing loci are preserved, so the strata correspond with their labels. The exchange is a real-linear isomorphism, not an algebra isomorphism. The details are <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>For $\mathbb B$ with Hermitian conjugation, $A^{+}=\mathbb B_\Psi$ and $A^{-}=\mathbb B_\Phi$ are the Hermitian and anti-Hermitian subspaces of real dimension $4$ each. On $\mathbb B_\Phi$, $N=-p_0^{2}+|\vec p|^{2}$ has signature $(3,1)$, $\Delta=-4|\vec p|^{2}$, and the four strata are $\Sigma_{11}$ generic, $\Sigma_{10}$ the punctured real line $\mathbb R\,ie_t$, $\Sigma_{01}$ the punctured light cone, and $\Sigma_{00}=\{0\}$. The product of two material elements has an informational and a material part; the material sector is not a subalgebra. There are no non-zero idempotents and no non-zero nilpotents in $\mathbb B_\Phi$. Left multiplication by $j=ie_t$ exchanges the two sectors, changes the signs of $N$ and $\Delta$, and preserves the stratum labels.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B$</td>
+<td>$\mathbb C\otimes_{\mathbb R}\mathbb H$</td>
+</tr>
+<tr>
+<td>$^{*}$</td>
+<td>Hermitian conjugation</td>
+</tr>
+<tr>
+<td>${}^{\natural}$</td>
+<td>quaternion conjugation</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Phi$</td>
+<td>material sector $\{ip_0e_t+\vec p\}$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi$</td>
+<td>informational sector $\{te_t+i\vec s\}$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>quaternion norm extended to $\mathbb B$</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>reduced discriminant, $\Delta=-4|\vec p|^{2}$ on $\mathbb B_\Phi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-four-forms-and-their-algebraic-norms.html">The Four Forms and Their Algebraic Norms</a>. The four forms on $\mathbb B$.</li>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata in the Biquaternion Algebra</a>. The complete biquaternion strata.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>. The biquaternion potency classification.</li>
+<li><a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>. Products of material elements.</li>
+<li><a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>. The map $X\mapsto iX$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

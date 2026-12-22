@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Matrix Algebras Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="For with the transpose involution, the material sector is the space of skew-symmetric matrices and the informational sector is the space of symmetric…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-matrix-algebras-material-sector"><strong>The Matrix Algebras Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For $A=M_n(\mathbb R)$ with the transpose involution, the material sector is the space $\mathfrak{so}(n)$ of skew-symmetric matrices and the informational sector is the space $\mathrm{Sym}_n$ of symmetric matrices. The algebra norm is the determinant (degree $n$), the reduced polynomial is the characteristic polynomial, and the discriminant is the discriminant of the characteristic polynomial. This article records the two sectors, the spectral interpretation of the discriminant for skew-symmetric matrices, the strata for small $n$, and the general pattern. It is the matrix companion of the quadratic-algebra instances such as <a href="the-split-quaternion-material-sector.html">The Split-Quaternion Material Sector</a>.</p>
+<p><strong>Conventions.</strong> $A=M_n(\mathbb R)$, $\sigma(X)=X^{\mathsf T}$. Then
+$$
+A^{+}=\{X:X^{\mathsf T}=X\}=\mathrm{Sym}_n,\qquad
+A^{-}=\{X:X^{\mathsf T}=-X\}=\mathfrak{so}(n),
+$$
+of dimensions $n(n+1)/2$ and $n(n-1)/2$. The algebra norm is $N(X)=\det X$. The reduced polynomial is the characteristic polynomial $\chi_X(\eta)=\det(\eta I-X)$ of degree $n$, and $\Delta_M(X)$ is its discriminant (the product of squared differences of the complex roots, counted with multiplicity). Regularity is $\det X\neq0$; radiality is $\Delta_M(X)\neq0$.</p>
+<h2 id="the-spectral-form-of-a-skew-symmetric-matrix">The Spectral Form of a Skew-Symmetric Matrix</h2>
+<p>A real skew-symmetric matrix is normal and has purely imaginary eigenvalues. Over $\mathbb C$ it is orthogonally diagonalisable in $2\times2$ rotation blocks: for $n=2k$ there are real numbers $\mu_1,\dots,\mu_k\ge0$ with
+$$
+\chi_X(\eta)=\prod_{j=1}^{k}(\eta^{2}+\mu_j^{2}),
+$$
+and for $n=2k+1$ there is in addition one zero eigenvalue,
+$$
+\chi_X(\eta)=\eta\prod_{j=1}^{k}(\eta^{2}+\mu_j^{2}).
+$$
+The determinant is
+$$
+\det X=
+\begin{cases}
+\displaystyle\prod_{j=1}^{k}\mu_j^{2}, &amp; n=2k,\\[2mm]
+0, &amp; n=2k+1.
+\end{cases}
+$$
+The discriminant $\Delta_M(X)$ vanishes exactly when $\chi_X$ has a repeated root. For both parities this is equivalent to one of: some $\mu_j=0$, or $\mu_j=\mu_l$ for some $j\neq l$. Thus $\Delta_M(X)\neq0$ if and only if all $\mu_j&gt;0$ and pairwise distinct.</p>
+<h2 id="the-strata-for-small-n">The Strata for Small n</h2>
+<p><strong>n=2.</strong> $A^{-}=\mathfrak{so}(2)=\left\{\begin{pmatrix}0&amp;a\\-a&amp;0\end{pmatrix}:a\in\mathbb R\right\}$, dimension $1$. Here $\chi_X(\eta)=\eta^{2}+a^{2}$, $\det X=a^{2}$, $\Delta_M(X)=-4a^{2}$. Hence
+$$
+\Sigma_{11}^{-}=\mathfrak{so}(2)\setminus\{0\},\qquad
+\Sigma_{00}^{-}=\{0\},\qquad
+\Sigma_{10}^{-}=\Sigma_{01}^{-}=\varnothing.
+$$
+This is the same pattern as <a href="the-quaternion-material-sector.html">The Quaternion Material Sector</a>.</p>
+<p><strong>n=3.</strong> $A^{-}=\mathfrak{so}(3)$ has dimension $3$ and is isomorphic to $\mathbb R^3$ with the cross product as bracket; every skew matrix has $\det X=0$. With $\mu_1=|\vec v|$, $\chi_X(\eta)=\eta(\eta^{2}+\mu_1^{2})$ has roots $0,\pm i\mu_1$, which are distinct for $\mu_1&gt;0$ and coincide at $\mu_1=0$. Hence
+$$
+\Sigma_{01}^{-}=\mathfrak{so}(3)\setminus\{0\},\qquad
+\Sigma_{00}^{-}=\{0\},\qquad
+\Sigma_{11}^{-}=\Sigma_{10}^{-}=\varnothing.
+$$
+This is the pattern opposite to the quaternion case: every non-zero skew matrix is non-regular but radial, and only $0$ is non-radial.</p>
+<p><strong>n=4.</strong> $A^{-}=\mathfrak{so}(4)$ has dimension $6$ and parameters $\mu_1,\mu_2\ge0$. Here $\det X=\mu_1^{2}\mu_2^{2}$ and $\chi_X=(\eta^{2}+\mu_1^{2})(\eta^{2}+\mu_2^{2})$. The strata are:
+- $\Sigma_{11}^{-}$: $\mu_1,\mu_2&gt;0$ and $\mu_1\neq\mu_2$;
+- $\Sigma_{10}^{-}$: $\mu_1=\mu_2&gt;0$ (invertible, repeated eigenvalues $\pm i\mu$);
+- $\Sigma_{01}^{-}$: empty (if $\det X=0$ then some $\mu_j=0$, which is a repeated root);
+- $\Sigma_{00}^{-}$: $\det X=0$, i.e. some $\mu_j=0$; this contains non-zero matrices, for example a single non-zero rotation block and a zero block.</p>
+<p>Thus for $n=4$ the strata $\Sigma_{11}^{-},\Sigma_{10}^{-},\Sigma_{00}^{-}$ are non-empty and $\Sigma_{01}^{-}$ is empty.</p>
+<h2 id="the-general-pattern">The General Pattern</h2>
+<ul>
+<li>For odd $n$, every skew-symmetric matrix is singular, so $N=0$ on all of $A^{-}$. Therefore $\Sigma_{11}^{-}=\Sigma_{10}^{-}=\varnothing$, and the two non-regular strata $\Sigma_{01}^{-}$ and $\Sigma_{00}^{-}$ partition $A^{-}$. For $n=3$ only $0$ lies in $\Sigma_{00}^{-}$; for odd $n\ge5$ the condition $\Delta_M=0$ is non-trivial (some $\mu_j=0$ or two $\mu_j$ equal), so $\Sigma_{00}^{-}$ is larger than $\{0\}$.</li>
+<li>For even $n=2k$, $\det X=\prod\mu_j^{2}$ can be non-zero. Then $\Sigma_{01}^{-}$ is empty (singularity forces some $\mu_j=0$, hence a repeated root and $\Delta_M=0$), while $\Sigma_{11}^{-}$, $\Sigma_{10}^{-}$ and $\Sigma_{00}^{-}$ are non-empty for $k\ge2$; for $k=1$ ($n=2$) the stratum $\Sigma_{10}^{-}$ is empty because there is only one $\mu$.</li>
+<li>The material sector contains no non-zero idempotent, by the general corollary <a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>. It contains no non-zero nilpotent: a skew-symmetric matrix is normal over $\mathbb C$ with purely imaginary eigenvalues, so $X^{m}=0$ forces $X=0$. Nevertheless $\Sigma_{00}^{-}$ can contain non-zero elements that are not nilpotent (for even $n\ge4$ with $\det X=0$, or for odd $n\ge5$ with repeated non-zero $\mu_j$); outside the degree-two case the non-regular non-radial stratum is not the nilpotent cone.</li>
+</ul>
+<h2 id="norm-discriminant-and-the-quadratic-case">Norm, Discriminant and the Quadratic Case</h2>
+<p>For $n\ge3$ the determinant is a homogeneous polynomial of degree $n$, not a quadratic form, and the discriminant $\Delta_M$ is a homogeneous polynomial of degree $n(n-1)$ in the entries. The four strata are still defined by the two predicates $N=\det\neq0$ and $\Delta_M\neq0$; the quadratic-form language of inertia and null cone applies only at $n=2$, where $\det$ is a quadratic form of inertia $(2,2)$ on $M_2(\mathbb R)$ and restricts to the positive definite form $a^{2}$ on $\mathfrak{so}(2)$. The general matrix discriminant and its spectral strata are <a href="the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a>; the matrix forms and their inertias are <a href="the-four-forms-and-their-algebraic-norms-over-r.html">The Four Forms and Their Algebraic Norms over R</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>For $A=M_n(\mathbb R)$ with the transpose involution, $A^{+}=\mathrm{Sym}_n$ and $A^{-}=\mathfrak{so}(n)$. The norm is $N=\det$ and the reduced polynomial is the characteristic polynomial; radiality is the non-vanishing of its discriminant. A skew-symmetric matrix has purely imaginary eigenvalues $\pm i\mu_j$ (and $0$ if $n$ is odd). For odd $n$, $\det=0$ identically, so only the two non-regular strata occur; for $n=3$, $\Sigma_{01}^{-}=\mathfrak{so}(3)\setminus\{0\}$ and $\Sigma_{00}^{-}=\{0\}$. For even $n$, $\Sigma_{01}^{-}$ is empty; for $n=4$ the strata $\Sigma_{11}^{-},\Sigma_{10}^{-},\Sigma_{00}^{-}$ are non-empty. There are no non-zero idempotents and no non-zero nilpotents in $\mathfrak{so}(n)$, but $\Sigma_{00}^{-}$ can contain non-nilpotent elements for $n\ge4$ (even) or $n\ge5$ (odd).</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{-}=\mathfrak{so}(n)$</td>
+<td>skew-symmetric matrices</td>
+</tr>
+<tr>
+<td>$A^{+}=\mathrm{Sym}_n$</td>
+<td>symmetric matrices</td>
+</tr>
+<tr>
+<td>$N=\det$</td>
+<td>algebra norm</td>
+</tr>
+<tr>
+<td>$\chi_X$</td>
+<td>characteristic polynomial</td>
+</tr>
+<tr>
+<td>$\Delta_M$</td>
+<td>discriminant of $\chi_X$</td>
+</tr>
+<tr>
+<td>$\mu_j$</td>
+<td>rotation-block parameters, eigenvalues $\pm i\mu_j$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a>. The matrix discriminant and repeated eigenvalues.</li>
+<li><a href="the-four-forms-and-their-algebraic-norms-over-r.html">The Four Forms and Their Algebraic Norms over R</a>. The matrix forms and their inertias.</li>
+<li><a href="the-split-quaternion-material-sector.html">The Split-Quaternion Material Sector</a>. The case $n=2$ with a different involution.</li>
+<li><a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>. No idempotent in $A^{-}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

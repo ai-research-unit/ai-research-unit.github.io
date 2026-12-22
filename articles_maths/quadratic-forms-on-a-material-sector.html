@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quadratic Forms on a Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The forms of the general theory are the restrictions to the material sector of the quadratic forms and carried by the algebra. This article defines the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quadratic-forms-on-a-material-sector"><strong>Quadratic Forms on a Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The forms of the general theory are the restrictions to the material sector $A^{-}$ of the quadratic forms $N$ and $H$ carried by the algebra. This article defines the restrictions and their polar forms, describes the radical and the non-degeneracy of each, records the signature rules, and states the identities that hold when $N$ and $H$ are tied to the algebra's product. It introduces no third form: in the biquaternion instance the four forms of the algebra collapse on the material sector to $H$ and $N$ and their signs, and the general theory treats only the two independent quadratics.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution. $N$ is a non-degenerate quadratic form on $A$ and $H$ is a positive definite quadratic form on $A$. Their restrictions to $A^{-}$ are written $N^{-}$ and $H^{-}$; when no confusion is possible the superscript is omitted. The polar form of a quadratic form $q$ is $b_q(x,y)=\tfrac12(q(x+y)-q(x)-q(y))$.</p>
+<h2 id="restrictions-and-polar-forms">Restrictions and Polar Forms</h2>
+<p><strong>Definition.</strong> The <strong>material norm</strong> and the <strong>material definite form</strong> are the restrictions
+$$
+N^{-}=N|_{A^{-}},\qquad H^{-}=H|_{A^{-}},
+$$
+with polar forms $b_{N^{-}}$ and $b_{H^{-}}$ obtained by restricting the polar forms of $N$ and $H$.</p>
+<p><strong>Proposition.</strong> The polar form of a restriction is the restriction of the polar form: $b_{N^{-}}(x,y)=b_N(x,y)$ for $x,y\in A^{-}$, and similarly for $H$. If $2$ is invertible in $\mathbb R$, the quadratic map $q\mapsto b_q$ is a bijection between the quadratic forms on $A^{-}$ and the symmetric bilinear forms on $A^{-}$.</p>
+<p><em>Proof.</em> The polarisation formula uses only the vector-space structure and the restriction, so it commutes with restriction; the bijection is <a href="quadratic-forms-and-polarisation.html">Quadratic Forms and Polarisation</a>, §<em>The Polar Form</em>. $\square$</p>
+<p><strong>The radical.</strong> The radical of $N^{-}$ is
+$$
+\operatorname{rad}(N^{-})=\{x\in A^{-}:b_N(x,y)=0\ \text{for all}\ y\in A^{-}\}=A^{-}\cap (A^{-})^{\perp_N}.
+$$
+$N^{-}$ is non-degenerate exactly when this intersection is zero. $H^{-}$ is non-degenerate because $H$ is positive definite. The radical of $N^{-}$ may be non-zero even when $N$ is non-degenerate on $A$: non-degeneracy of the ambient form does not pass to a subspace unless the subspace is non-degenerate for the polar form.</p>
+<p><strong>The orthogonality.</strong> The $N$-orthogonal complement of $A^{-}$ in $A$ is $(A^{-})^{\perp_N}$; if $A^{-}$ is non-degenerate, then $A=A^{-}\oplus(A^{-})^{\perp_N}$. The complement need not be $A^{+}$ unless the involution is compatible with $N$ in the sense that $A^{+}$ and $A^{-}$ are $N$-orthogonal. In the biquaternion instance they are $N$-orthogonal.</p>
+<h2 id="signatures-and-the-orthogonal-decomposition">Signatures and the Orthogonal Decomposition</h2>
+<p>Let $m=\dim_{\mathbb R}A^{-}$ and let $r=\dim\operatorname{rad}(N^{-})$. By Sylvester's law of inertia, on a complement of the radical with an $N^{-}$-orthogonal basis,
+$$
+N^{-}(x)=\sum_{i=1}^{p}x_i^{2}-\sum_{j=1}^{q}x_j^{2},\qquad p+q=m-r,
+$$
+with $(p,q)$ the inertia of $N^{-}$. The signature is $p-q$. The definite form $H^{-}$ has inertia $(m,0)$. The orthogonal decomposition, the hyperbolic planes, the Witt index and the classification of the real forms are in <a href="the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>.</p>
+<p><strong>The two forms together.</strong> When both forms are non-degenerate, the operator $(H^{-})^{-1}N^{-}$ is $H^{-}$-self-adjoint, so the pair is simultaneously diagonalisable over $\mathbb R$ in an $H$-orthogonal basis; the single orthogonal decomposition is the one adapted to $H$. The general identities that recover coordinates from $H$ and $N$ hold only in the presence of a chosen decomposition of $A^{-}$ compatible with the algebra; the biquaternion identities $H(X)=p_0^{2}+|\vec p|^{2}$, $N(X)=-p_0^{2}+|\vec p|^{2}$ and $H\pm N=2|\vec p|^{2},2p_0^{2}$ are instances of that situation.</p>
+<h2 id="the-four-forms-of-the-biquaternion-instance">The Four Forms of the Biquaternion Instance</h2>
+<p>On $A=\mathbb B$ and $\sigma={}^{*}$, the four forms of the algebra restrict to $A^{-}$ as
+$$
+H(X)=p_0^{2}+|\vec p|^{2},\qquad
+P(X)=-H(X),\qquad
+N(X)=-p_0^{2}+|\vec p|^{2},\qquad
+\mathrm{Kr}(X)=-N(X).
+$$
+Thus $P=-H$ and $\mathrm{Kr}=-N$ on the material sector. The general theory does not assume the existence of $P$ or $\mathrm{Kr}$: it starts with $N$ and $H$, and the collapse of the fourth form to $\pm N$ is a property of the biquaternion (and more generally of a quadratic algebra with a second involution). The general discussion of the Krein companion is <a href="the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>.</p>
+<h2 id="multiplicativity-and-definiteness">Multiplicativity and Definiteness</h2>
+<p>When $N$ is an algebra norm, it is multiplicative, $N(xy)=N(x)N(y)$, and its zero set on $A$ is the set of non-invertible elements. Its restriction $N^{-}$ is then the criterion of regularity used in the strata: $x\in A^{-}$ is regular exactly when $N^{-}(x)\neq0$. The definite form $H$ is not in general multiplicative; it carries the Euclidean topology and the norm but not the invertibility criterion. The separation of the two roles is stated in the lead and developed in <a href="the-definite-and-indefinite-forms-of-a-material-sector.html">The Definite and Indefinite Forms of a Material Sector</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>The material forms are the restrictions $N^{-}=N|_{A^{-}}$ and $H^{-}=H|_{A^{-}}$ with their restricted polar forms. $H^{-}$ is positive definite and non-degenerate; $N^{-}$ may be degenerate, with radical $A^{-}\cap (A^{-})^{\perp_N}$. In an orthogonal basis $N^{-}$ has inertia $(p,q)$ and $H^{-}$ has inertia $(m,0)$. On the biquaternion material sector the four forms collapse to $H$, $P=-H$, $N$ and $\mathrm{Kr}=-N$; the general theory uses only the two independent quadratics $N$ and $H$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N^{-},H^{-}$</td>
+<td>restrictions of $N,H$ to $A^{-}$</td>
+</tr>
+<tr>
+<td>$b_q$</td>
+<td>polar form of the quadratic form $q$</td>
+</tr>
+<tr>
+<td>$\operatorname{rad}(N^{-})$</td>
+<td>radical of $N^{-}$ on $A^{-}$</td>
+</tr>
+<tr>
+<td>$(p,q)$</td>
+<td>inertia of $N^{-}$ in an orthogonal basis</td>
+</tr>
+<tr>
+<td>$P,\mathrm{Kr}$</td>
+<td>the plain and Krein forms of the biquaternion instance</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="quadratic-forms-and-polarisation.html">Quadratic Forms and Polarisation</a>. Quadratic forms, polar forms, diagonalisation and Sylvester's law.</li>
+<li><a href="bilinear-forms.html">Bilinear Forms</a>. Bilinear forms, Gram matrices and radicals.</li>
+<li><a href="the-indefinite-case-and-the-signature.html">The Indefinite Case and the Signature</a>. Indefinite forms, signature and the biquaternion caution.</li>
+<li><a href="the-definite-and-indefinite-forms-of-a-material-sector.html">The Definite and Indefinite Forms of a Material Sector</a>. The pair $(H^{-},N^{-})$ and its sign table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

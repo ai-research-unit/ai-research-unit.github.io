@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Split-Quaternion Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The split-quaternion algebra is with the symplectic involution. Its material sector is of dimension three, on which the algebra norm is the determinant of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-split-quaternion-material-sector"><strong>The Split-Quaternion Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The split-quaternion algebra is $M_2(\mathbb R)$ with the symplectic involution. Its material sector is $\mathfrak{sl}_2(\mathbb R)$ of dimension three, on which the algebra norm is the determinant of inertia $(1,2)$. Because the trace vanishes on the material sector, the discriminant is proportional to the norm, so the regularity and radiality conditions coincide on $A^{-}$: only two of the four strata are non-empty, and the non-regular stratum is the null cone with non-zero nilpotents. This is the contrast with the quaternion case and the biquaternion case.</p>
+<p><strong>Conventions.</strong> $A=M_2(\mathbb R)$, $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$, and $\sigma(X)=JX^{\mathsf T}J^{-1}$. The algebra norm is $N(X)=\det X$. Recall that for a central simple algebra the reduced norm is the determinant and the reduced trace is the trace.</p>
+<h2 id="the-two-sectors">The Two Sectors</h2>
+<p>Write $X=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}$. A direct computation gives
+$$
+\sigma(X)=\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}.
+$$
+Hence
+$$
+A^{+}=\{aI:a\in\mathbb R\},\qquad
+A^{-}=\left\{\begin{pmatrix}a&amp;b\\c&amp;-a\end{pmatrix}:a,b,c\in\mathbb R\right\}=\mathfrak{sl}_2(\mathbb R).
+$$
+Both sectors have the expected dimensions $1$ and $3$. The material sector is the trace-zero matrices; the informational sector is the scalar line.</p>
+<h2 id="the-norm-and-the-strata">The Norm and the Strata</h2>
+<p>On $A^{-}$,
+$$
+N(X)=\det X=-a^{2}-bc,
+$$
+a non-degenerate quadratic form of inertia $(1,2)$ (one positive and two negative directions). Since $\operatorname{tr}X=0$, the characteristic polynomial is
+$$
+\chi_X(\eta)=\eta^{2}+\det X=\eta^{2}-a^{2}-bc,
+$$
+and its discriminant is
+$$
+\Delta(X)=0^{2}-4\det X=-4\det X=-4N(X).
+$$
+Thus $N(X)=0$ if and only if $\Delta(X)=0$. Consequently
+$$
+\Sigma_{11}^{-}=\{X\in\mathfrak{sl}_2(\mathbb R):\det X\neq0\},\qquad
+\Sigma_{00}^{-}=\{X\in\mathfrak{sl}_2(\mathbb R):\det X=0\},\qquad
+\Sigma_{10}^{-}=\Sigma_{01}^{-}=\varnothing.
+$$
+The non-regular stratum $\Sigma_{00}^{-}$ is the null cone of $\det$. If $X\in\Sigma_{00}^{-}$, then $\chi_X(\eta)=\eta^{2}$, so $X^{2}=0$ by Cayley–Hamilton; conversely every non-zero square-zero matrix has $\det X=0$. Hence $\Sigma_{00}^{-}$ is exactly the nilpotent cone (including $0$), and every non-zero element of it is square-zero. In particular $E_{12}=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$ lies in $\Sigma_{00}^{-}$. If $X\in\Sigma_{11}^{-}$, then $\chi_X(\eta)=\eta^{2}+\det X$ has two distinct roots (their product is $\det X\neq0$), so $X$ is apotent. The classification of the four strata therefore reduces to two non-empty strata: $\Sigma_{11}^{-}$ apotent and $\Sigma_{00}^{-}$ nilpotent; the classes of scaled unipotent and scaled idempotent do not occur.</p>
+<p>The material idempotent corollary is visible: $\mathfrak{sl}_2(\mathbb R)$ contains no non-zero idempotent, because the trace of a rank-one idempotent is $1$ and the trace of $0$ is $0$, while every element of $A^{-}$ has trace zero. The scaled idempotents are absent because $\Sigma_{01}^{-}$ is empty.</p>
+<h2 id="products-and-the-lie-algebra">Products and the Lie Algebra</h2>
+<p>The product of two trace-zero matrices need not be trace-zero: for $X,Y\in\mathfrak{sl}_2(\mathbb R)$,
+$$
+XY=\tfrac12[X,Y]+\tfrac12(XY+YX),
+$$
+where $[X,Y]$ is again trace-zero and the Jordan product satisfies $XY+YX=\operatorname{tr}(XY)I$. Thus the scalar part of the product lies in $A^{+}$, and the commutator lies in $A^{-}$. The Lie algebra $\mathfrak{sl}_2(\mathbb R)$ is the material sector itself; its Killing form is proportional to the trace form $\operatorname{tr}(XY)$, which is non-degenerate of signature $(2,1)$ and is not the determinant norm. The two quadratic forms $N=\det$ and the trace form are different: $N$ is the algebra norm, while the trace form is the Killing-type form of the Lie algebra.</p>
+<h2 id="the-forms">The Forms</h2>
+<p>The positive definite form $H$ of the algebra restricts to a positive definite form on $A^{-}$; for example the trace form $\operatorname{tr}(X^{\mathsf T}X)=2a^{2}+b^{2}+c^{2}$ is positive definite. The norm $N=\det$ is indefinite of inertia $(1,2)$. The opposite forms are $P=-H$ and $-N=-4\det$; the discriminant is $\Delta=-4N$. There is no central imaginary unit in $M_2(\mathbb R)$ (the centre is $\mathbb R$), so no central exchange and no fourth Krein form from the algebra's centre. The indefinite trace form $\operatorname{tr}(XY)$ is compatible with the multiplication and is distinct from the algebra norm; it is the subject of the matrix and sesqualgebra articles.</p>
+<h2 id="summary">Summary</h2>
+<p>For $A=M_2(\mathbb R)$ with the symplectic involution, $A^{+}=\mathbb R I$ and $A^{-}=\mathfrak{sl}_2(\mathbb R)$. On $A^{-}$ the algebra norm is $N=\det$, of inertia $(1,2)$, and the discriminant is $\Delta=-4N$; hence $N=0$ iff $\Delta=0$. Only $\Sigma_{11}^{-}$ (invertible trace-zero matrices) and $\Sigma_{00}^{-}$ (the nilpotent cone, including $0$) are non-empty. Every non-zero element of $\Sigma_{00}^{-}$ is square-zero. The product of two material elements has a scalar part in $A^{+}$ and a commutator part in $A^{-}$; the commutator gives the Lie algebra $\mathfrak{sl}_2(\mathbb R)$ with its own trace form, distinct from the algebra norm.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J$</td>
+<td>$\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$</td>
+</tr>
+<tr>
+<td>$\sigma(X)$</td>
+<td>$JX^{\mathsf T}J^{-1}$</td>
+</tr>
+<tr>
+<td>$A^{-}$</td>
+<td>$\mathfrak{sl}_2(\mathbb R)$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$\det$, inertia $(1,2)$</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>$-4\det$ on $A^{-}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="split-quaternion-algebra.html">Split-Quaternion Algebra</a>. The algebra and its matrix model.</li>
+<li><a href="the-quaternion-material-sector.html">The Quaternion Material Sector</a>. The definite companion.</li>
+<li><a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>. The general definitions.</li>
+<li><a href="the-matrix-algebras-material-sector.html">The Matrix Algebras Material Sector</a>. The $M_n(\mathbb R)$ family.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

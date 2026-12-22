@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fourier Transform and Plancherel on a Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="On a material sector with the positive definite form, the Fourier transform is the ordinary Euclidean Fourier transform in -orthonormal coordinates…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fourier-transform-and-plancherel-on-a-material-sector"><strong>The Fourier Transform and Plancherel on a Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On a material sector $V=A^{-}$ with the positive definite form $H$, the Fourier transform is the ordinary Euclidean Fourier transform in $H$-orthonormal coordinates; Plancherel holds for $H$. The quadratic form $N$, diagonalised in the same coordinates, is the symbol of the second-order wave operator, and its zero set is the degenerate set where the multiplier is not invertible. This article states the transform, Plancherel, the symbol calculus, the degenerate set and the algebra-valued case. The biquaternion instance is <a href="material-theory-fourier-transform-and-plancherel.html">Material Theory: Fourier Transform and Plancherel</a>, and the operator side is <a href="the-derivative-and-the-wave-operator-on-a-material-sector.html">The Derivative and the Wave Operator on a Material Sector</a>.</p>
+<p><strong>Conventions.</strong> $V$ has dimension $m$, the positive definite form $H$ has orthonormal coordinates $x=(x_1,\dots,x_m)$ with Lebesgue measure $dx$, and $N(x)=\sum_{i=1}^{m}\varepsilon_i x_i^{2}$ with $p$ plus signs and $q$ minus signs. For a function $f:V\to W$ with values in a finite-dimensional real or complex inner product space $W$ (or in the algebra $A$ with the Hilbert-space structure of $H$), the <strong>Fourier transform</strong> is
+$$
+\widehat f(\xi)=\mathcal F f(\xi)=(2\pi)^{-m/2}\int_V f(x)\,e^{-i\,x\cdot\xi}\,dx,
+$$
+where $x\cdot\xi=\sum_i x_i\xi_i$ is the $H$-pairing and the integral is taken in the $L^{2}$ sense when $f\in L^{2}(V,W)$.</p>
+<h2 id="inversion-and-plancherel">Inversion and Plancherel</h2>
+<p><strong>Inversion.</strong> For $f$ in the Schwartz class (or in the appropriate Sobolev space),
+$$
+f(x)=(2\pi)^{-m/2}\int_V \widehat f(\xi)\,e^{i\,x\cdot\xi}\,d\xi.
+$$</p>
+<p><strong>Plancherel.</strong> The transform extends uniquely to a unitary isomorphism
+$$
+\mathcal F:L^{2}(V,W;dx)\longrightarrow L^{2}(V,W;d\xi),
+$$
+that is,
+$$
+\int_V |f(x)|_{H}^{2}\,dx=\int_V |\widehat f(\xi)|_{H}^{2}\,d\xi.
+$$
+The inner product on $W$ is the one induced by $H$; for $W=A$ it is the Hilbert-space inner product of $H$. The measure is the Euclidean measure of the $H$-orthonormal coordinates, not a measure adapted to $N$; the indefinite form $N$ is not used to define Plancherel.</p>
+<p><strong>Parseval and convolution.</strong> For $f,g\in L^{2}$,
+$$
+\int_V f(x)\overline{g(x)}\,dx=\int_V \widehat f(\xi)\overline{\widehat g(\xi)}\,d\xi,
+$$
+and the convolution $(f*g)(x)=\int_V f(x-y)g(y)\,dy$ (when defined) satisfies
+$$
+\widehat{f*g}=(2\pi)^{m/2}\,\widehat f\,\widehat g
+$$
+with the normalization above. For algebra-valued functions the product in the convolution is the algebra product, and the pointwise product of symbols is the algebra product; it need not be commutative, so the order of factors is retained.</p>
+<h2 id="the-symbol-of-the-wave-operator-and-the-degenerate-set">The Symbol of the Wave Operator and the Degenerate Set</h2>
+<p>Under the Fourier transform, $\partial/\partial x_i$ acts as multiplication by $i\xi_i$, so the wave operator $\Box_N=\sum_i\varepsilon_i\partial_i^{2}$ acts as
+$$
+\widehat{\Box_N f}(\xi)=-N(\xi)\,\widehat f(\xi).
+$$
+Thus $-\Box_N$ is the Fourier multiplier by the quadratic function $N(\xi)$; the <strong>symbol</strong> is $N(\xi)$ up to the conventional sign. The <strong>degenerate set</strong> of the multiplier is the zero set of the symbol,
+$$
+\Sigma_N=\{\xi\in V:N(\xi)=0\}=\mathcal N_{\mathrm{dual}},
+$$
+the dual null cone. If $N$ is definite, $\Sigma_N=\{0\}$; if $N$ is indefinite, $\Sigma_N$ is a cone of dimension $m-1$ and has measure zero in $V$, so $1/N(\xi)$ is defined almost everywhere but is unbounded near $\Sigma_N$ and the multiplier $N(\xi)$ has no bounded inverse on $L^{2}$.</p>
+<p><strong>Inversion along the degenerate set.</strong> Solving $N(\xi)\widehat f(\xi)=\widehat g(\xi)$ for $\widehat f$ requires:
+- the equation is solvable in $L^{2}$ exactly when $\widehat g/N\in L^{2}$; the zero set has measure zero, so there is no pointwise compatibility condition in $L^{2}$, but the range of multiplication by $N$ is not closed, and for a smooth solution a smooth $\widehat g$ must vanish on $\Sigma_N$;
+- a choice of extension of $\widehat g/N$ across $\Sigma_N$, or a regularization (a small imaginary shift $N(\xi)+i0$, a cutoff, or a decomposition into characteristic and non-characteristic parts);
+- in the hyperbolic case, the choice of a fundamental solution of $\Box_N$, whose Fourier transform is a distribution singular on $\Sigma_N$ (for the d'Alembertian, a principal-value distribution across the null cone); the wave kernel propagates along the null cone.</p>
+<p>The characteristic set of the differential operator is the same set in the cotangent variables, <a href="regular-functions-and-the-characteristic-set.html">Regular Functions and the Characteristic Set</a>; the geometry of $\Sigma_N$ is <a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a> and <a href="the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>.</p>
+<h2 id="algebra-valued-symbols">Algebra-Valued Symbols</h2>
+<p>When the symbol $S(\xi)$ is an element of the algebra $A$ (or of its tensor product with the carrier of a representation), the Fourier multiplier $\widehat f\mapsto S(\xi)\widehat f$ is invertible at $\xi$ exactly when $S(\xi)$ is invertible in $A$. In the division and central simple cases this means $N(S(\xi))\neq0$, so the <strong>degenerate set of the symbol</strong> is
+$$
+\Sigma_S=\{\xi:N(S(\xi))=0\},
+$$
+which contains the zero set of the scalar symbol when $S(\xi)$ is a scalar multiple of $1$. In the biquaternion algebra, where $A\cong M_2(\mathbb C)$ is not a division algebra, invertibility of $S(\xi)$ is equivalent to $\det_{\mathbb C}S(\xi)=N(S(\xi))\neq0$, and on the degenerate set one inverts using the Peirce idempotents (the carrier decomposition) rather than a scalar reciprocal. In the split-biquaternion algebra the norm is anisotropic but the algebra has zero divisors, so the criterion is invertibility in $\mathbb H\oplus\mathbb H$, not $N(S)\neq0$.</p>
+<p>For a vector-valued or spinor-valued Fourier transform, Plancherel holds componentwise with the positive form on the carrier; the algebra structure enters only in the multiplication of symbols and in the degeneracy criterion.</p>
+<h2 id="summary">Summary</h2>
+<p>On $V=A^{-}$ with the positive form $H$, the Fourier transform is the Euclidean transform in $H$-orthonormal coordinates and is unitary on $L^{2}$ (Plancherel). The quadratic form $N$ is the symbol of $-\Box_N$; its zero set is the degenerate set $\{N(\xi)=0\}$, which is a genuine cone in the indefinite case and the origin in the definite case. The multiplier by $N$ is injective on the appropriate quotient but not boundedly invertible on $L^{2}$; inversion requires compatibility and a regularization or a choice of fundamental solution supported on the dual null cone. For algebra-valued symbols, the pointwise inverse exists exactly on the complement of the zero-divisor locus of the symbol; in the biquaternion algebra this locus is $N(S(\xi))=0$, where a carrier or Peirce decomposition replaces scalar inversion.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal F$</td>
+<td>Fourier transform</td>
+</tr>
+<tr>
+<td>$x\cdot\xi$</td>
+<td>$H$-pairing</td>
+</tr>
+<tr>
+<td>$N(\xi)$</td>
+<td>symbol of $-\Box_N$</td>
+</tr>
+<tr>
+<td>$\Sigma_N=\{N=0\}$</td>
+<td>degenerate set of the multiplier</td>
+</tr>
+<tr>
+<td>$\Sigma_S$</td>
+<td>degenerate set of an algebra-valued symbol</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-derivative-and-the-wave-operator-on-a-material-sector.html">The Derivative and the Wave Operator on a Material Sector</a>. The operator whose symbol is $N$.</li>
+<li><a href="regular-functions-and-the-characteristic-set.html">Regular Functions and the Characteristic Set</a>. The characteristic set in the cotangent variables.</li>
+<li><a href="material-theory-fourier-transform-and-plancherel.html">Material Theory: Fourier Transform and Plancherel</a>. The biquaternion instance and the Peirce inversion.</li>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The geometry of $\{N=0\}$.</li>
+<li><a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>. The group preserving $N$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

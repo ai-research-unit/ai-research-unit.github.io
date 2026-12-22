@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Topology of the Null Cone — Biquaternion Universe</title>
+  <meta name="description" content="Let be the material sector and a non-degenerate quadratic form of signature. The null cone is a cone, singular at the origin, and its topology is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-topology-of-the-null-cone"><strong>The Topology of the Null Cone</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $V=A^{-}$ be the material sector and $N$ a non-degenerate quadratic form of signature $(p,q)$. The null cone
+$$
+\mathcal N=\{x\in V:N(x)=0\}
+$$
+is a cone, singular at the origin, and its topology is determined by $p$ and $q$. This article computes the punctured cone, its link, its singular locus and the complement, and records the quaternion, biquaternion and matrix instances. The level sets and their equations are <a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>; the orthogonal action is <a href="the-orthogonal-group-and-the-orbits-on-the-level-sets.html">The Orthogonal Group and the Orbits on the Level Sets</a>.</p>
+<p><strong>Conventions.</strong> Choose coordinates $x=(x_+,x_-)\in\mathbb R^{p}\oplus\mathbb R^{q}$ with
+$$
+N(x)=|x_+|^{2}-|x_-|^{2}.
+$$
+The <strong>link</strong> of the cone is the intersection with the ellipsoid $H=1$, equivalently $|x_+|^{2}+|x_-|^{2}=1$. The cone is invariant under $x\mapsto\lambda x$ for $\lambda&gt;0$ and under $\lambda\in\mathbb R$; it is homogeneous under the dilation group.</p>
+<h2 id="the-non-zero-null-cone-and-its-link">The Non-Zero Null Cone and its Link</h2>
+<p>Assume $p,q&gt;0$. Then $N(x)=0$ with $x\neq0$ means $|x_+|=|x_-|=r&gt;0$. Writing $x_+=r u$, $x_-=r v$ with $u\in S^{p-1}$, $v\in S^{q-1}$ gives a diffeomorphism
+$$
+\mathcal N\setminus\{0\}\ \cong\ S^{p-1}\times S^{q-1}\times(0,\infty).
+$$
+The <strong>link</strong> at the apex is
+$$
+\mathcal N\cap\{H^{-}=1\}\cong S^{p-1}\times S^{q-1}.
+$$
+Consequences:
+- the punctured cone is connected if $p,q\ge2$; it has two components if exactly one of $p,q$ equals $1$; it has four components if $p=q=1$;
+- the link has reduced cohomology $\widetilde H^{\,p-1}(S^{p-1}\times S^{q-1})\neq0$ and $\widetilde H^{\,q-1}\neq0$ (with the diagonal class in degree $p+q-2$), and no other reduced cohomology;
+- the cone $\mathcal N$ is contractible, since it is star-shaped about $0$; the nontrivial topology sits in the punctured cone and the link.</p>
+<p>If one of $p,q$ is zero, then $N$ is definite and $\mathcal N=\{0\}$; the punctured cone and the link are empty.</p>
+<h2 id="the-singular-locus">The Singular Locus</h2>
+<p>For the non-degenerate form, $\nabla N(x)=2b(x,\cdot)$ vanishes only at $x=0$; hence
+$$
+\operatorname{Sing}\mathcal N=\{0\},\qquad
+\mathcal N\setminus\{0\}\ \text{is a smooth manifold of dimension }m-1.
+$$
+More generally, if $N$ is degenerate with radical $R=\ker b$, then $N$ descends to a non-degenerate form $\bar N$ on $V/R$, and
+$$
+\mathcal N=\pi^{-1}(\bar{\mathcal N}),
+$$
+where $\pi:V\to V/R$. The singular locus of $\mathcal N$ is $R$ (including the case $R=V$, where $\mathcal N=V$ and every point is singular); the smooth part is the preimage of the smooth part of $\bar{\mathcal N}$.</p>
+<h2 id="the-complement-of-the-null-cone">The Complement of the Null Cone</h2>
+<p>Assume $p,q&gt;0$. The complement has two sign regions, $\{N&gt;0\}$ and $\{N&lt;0\}$.</p>
+<ul>
+<li>$\{N&gt;0\}$: $x_+\in\mathbb R^{p}\setminus\{0\}$ with $|x_-|&lt;|x_+|$. Its components are the components of $\mathbb R^{p}\setminus\{0\}$ (one if $p\ge2$, two if $p=1$), since the fibre over $x_+$ is an open ball in $\mathbb R^{q}$.</li>
+<li>$\{N&lt;0\}$: $x_-\in\mathbb R^{q}\setminus\{0\}$ with $|x_+|&lt;|x_-|$. Its components are the components of $\mathbb R^{q}\setminus\{0\}$ (one if $q\ge2$, two if $q=1$).</li>
+</ul>
+<p>Hence the complement $V\setminus\mathcal N$ has:
+- two components if $p,q\ge2$;
+- three components if exactly one of $p,q$ equals $1$;
+- four components if $p=q=1$.</p>
+<p>For the Lorentzian signature $(3,1)$ relevant to the biquaternion material sector, the space-like region $\{N&gt;0\}$ is connected and the time-like region $\{N&lt;0\}$ has two components (future and past), so the complement has three components. The punctured null cone has two components, the two light-cone sheets, each of topology $S^{2}\times\mathbb R_{&gt;0}\cong\mathbb R^{3}\setminus\{0\}$; adjoining the apex to each sheet gives two copies of $\mathbb R^{3}$ meeting at the origin.</p>
+<h2 id="the-quaternion-biquaternion-and-matrix-instances">The Quaternion, Biquaternion and Matrix Instances</h2>
+<ul>
+<li><strong>Quaternion algebra.</strong> On $A^{-}=\operatorname{Im}\mathbb H$, $N$ is positive definite of signature $(3,0)$. The null cone is $\{0\}$.</li>
+<li><strong>Split quaternion algebra.</strong> On $\mathfrak{sl}_2(\mathbb R)$, $N=\det$ has signature $(1,2)$ (one positive and two negative directions). The null cone is the cone of singular trace-zero matrices, with $p=1$, $q=2$: the punctured cone has two components and the link is $S^{0}\times S^{1}$, two circles; the complement has three components.</li>
+<li><strong>Biquaternion algebra.</strong> On $\mathbb B_\Phi$, $N=-p_0^{2}+|\vec p|^{2}$ has signature $(3,1)$. The null cone is the light cone $p_0^{2}=|\vec p|^{2}$; its link is $S^{2}\times S^{0}$, two 2-spheres; the punctured cone has two components (future and past); the complement has three components (space-like, future time-like, past time-like).</li>
+<li><strong>Matrix algebra $M_2(\mathbb R)$.</strong> On $A^{-}=\mathfrak{so}(2)$, $N=a^{2}$ is positive definite of signature $(1,0)$; the null cone is $\{0\}$.</li>
+<li><strong>Matrix algebra $M_n(\mathbb R)$ for $n\ge3$.</strong> The determinant is not a quadratic form, so the topology of the zero-divisor cone is the rank stratification of <a href="the-carriers-and-the-zero-divisor-cone.html">The Carriers and the Zero-Divisor Cone</a>, not the quadratic cone described here; on $\mathfrak{so}(n)$ the determinant vanishes identically for odd $n$, and the radial condition is the discriminant.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>For a non-degenerate $N$ of signature $(p,q)$, the null cone is $\{0\}$ if $p=0$ or $q=0$; otherwise $\mathcal N\setminus\{0\}\cong S^{p-1}\times S^{q-1}\times\mathbb R_{&gt;0}$, with link $S^{p-1}\times S^{q-1}$. The cone is smooth away from the origin and contractible. The complement has two, three or four components according as $p,q\ge2$, exactly one equals $1$, or $p=q=1$. For the Lorentzian case $(3,1)$, the punctured cone has two components with link two 2-spheres and the complement has three components. Degenerate forms add the radical as singular locus.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal N$</td>
+<td>null cone $\{N=0\}$</td>
+</tr>
+<tr>
+<td>$p,q$</td>
+<td>inertia of $N$</td>
+</tr>
+<tr>
+<td>$S^{p-1}\times S^{q-1}$</td>
+<td>link of the cone</td>
+</tr>
+<tr>
+<td>$R$</td>
+<td>radical of a degenerate form</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The level sets and their equations.</li>
+<li><a href="the-orthogonal-group-and-the-orbits-on-the-level-sets.html">The Orthogonal Group and the Orbits on the Level Sets</a>. Transitivity on the cone and hyperboloids.</li>
+<li><a href="the-biquaternion-material-sector.html">The Biquaternion Material Sector</a>. The Lorentzian instance.</li>
+<li><a href="the-carriers-and-the-zero-divisor-cone.html">The Carriers and the Zero-Divisor Cone</a>. The non-quadratic matrix cone.</li>
+<li><a href="material-theory-topology-of-the-null-cone.html">Material Theory: The Topology of the Null Cone</a>. The biquaternion detailed topology.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

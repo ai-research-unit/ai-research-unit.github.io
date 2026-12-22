@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Squaring Map and its Singularities — Biquaternion Universe</title>
+  <meta name="description" content="For a material sector of an algebra with involution, the squaring map lands in the fixed sector, because for. It is equivariant under scaling of degree…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-squaring-map-and-its-singularities"><strong>The Squaring Map and its Singularities</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a material sector $A^{-}$ of an algebra with involution, the squaring map $S(x)=x^{2}$ lands in the fixed sector $A^{+}$, because $\sigma(x^{2})=\sigma(x)^{2}=x^{2}$ for $x\in A^{-}$. It is equivariant under scaling of degree two and satisfies $N(Sx)=N(x)^{2}$ when $N$ is multiplicative. This article develops the differential, the critical set, the fibres, the image and the singularities, with the biquaternion and split-quaternion instances. The level sets of $N$ are <a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>; the biquaternion computations are <a href="material-theory-squaring-map-and-level-sets-of-n.html">Material Theory: The Squaring Map and the Level Sets of N</a>.</p>
+<p><strong>Conventions.</strong> $A$ is a finite-dimensional real algebra with involution $\sigma$ and algebra norm $N$, and $V=A^{-}$ is the material sector. The squaring map is
+$$
+S:V=A^{-}\longrightarrow A^{+},\qquad S(x)=x^{2}.
+$$
+If $\dim A^{+}\neq\dim A^{-}$, the derivative is a map between spaces of different dimensions; the critical set is the set where $\operatorname{rank}dS_x&lt;\min(\dim A^{-},\dim A^{+})$.</p>
+<h2 id="general-properties">General Properties</h2>
+<ul>
+<li><strong>Landing in $A^{+}$.</strong> $\sigma(S(x))=\sigma(x^{2})=\sigma(x)\sigma(x)=(-x)(-x)=x^{2}=S(x)$.</li>
+<li><strong>Homogeneity.</strong> $S(\lambda x)=\lambda^{2}S(x)$ for $\lambda\in\mathbb R$; the map is even, $S(-x)=S(x)$, and commutes with the central scaling by $-1$. In particular it factors through the quotient $V/\{\pm1\}$ away from $0$.</li>
+<li><strong>Norm.</strong> If $N$ is multiplicative then $N(Sx)=N(x^{2})=N(x)^{2}$; in the degree-two real-valued case this is $\ge0$, and the image of $S$ lies in $\{y\in A^{+}:N(y)\ge0\}$. For complex-valued $N$ the algebraic identity $N(y)=N(x)^{2}$ is the statement, with no order.</li>
+<li><strong>Invariance.</strong> Under an algebra automorphism $\alpha$ preserving $\sigma$ and $N$, one has $S(\alpha x)=\alpha(Sx)$; the congruence action does not in general commute with $S$, because $(gx\sigma(g))^{2}=gx\sigma(g)gx\sigma(g)$ is not the congruence of $x^{2}$ unless $\sigma(g)g$ is central.</li>
+<li><strong>Reduced polynomial.</strong> In the degree-two case $x^{2}-\tau(x)x+N(x)e=0$ with $\tau(x)=2\mathrm{Sc}(x)$; for $x\in A^{-}$, $\tau(x)$ lies in the central or informational part of $A$, and $x^{2}=\tau(x)x-N(x)e$. This expresses $S$ as a quadratic polynomial in $x$ with scalar coefficient.</li>
+</ul>
+<h2 id="the-differential-and-the-critical-set">The Differential and the Critical Set</h2>
+<p>For $h\in T_xV=V$,
+$$
+dS_x(h)=xh+hx.
+$$
+This is the anticommutator (Jordan product) with $x$. Its kernel is
+$$
+\ker dS_x=\{h\in A^{-}:xh+hx=0\},
+$$
+and its image lies in $A^{+}$.</p>
+<ul>
+<li>At $x=0$, $dS_0=0$, so $0$ is critical and is the vertex of the cone.</li>
+<li>In a quadratic algebra of degree two, $dS_x(h)=2x\circ h$ is twice the Jordan product with $x$, computed from the product split and the reduced polynomial.</li>
+<li>In the matrix algebra $A=M_n(\mathbb R)$ with $V=\mathfrak{so}(n)$, $S(X)=X^{2}$ is symmetric, and $dS_X(H)=XH+HX$; the kernel is the space of $H\in\mathfrak{so}(n)$ anticommuting with $X$.</li>
+<li>In a general algebra the critical set is the rank-drop locus $\operatorname{rank}dS_x&lt;\min(\dim A^{-},\dim A^{+})$; it need not contain the null cone when $\dim A^{+}&lt;\dim A^{-}$ (as for the split quaternions), while in the biquaternion case it contains the null cone and the pure-vector plane. A kernel of $dS_x$ is not by itself a criticality condition when the target is lower-dimensional.</li>
+</ul>
+<h2 id="the-fibres-and-the-image">The Fibres and the Image</h2>
+<p>The fibre of $S$ over $y$ is the set of square roots of $y$ in $A^{-}$:
+$$
+S^{-1}(y)=\{x\in A^{-}:x^{2}=y\}.
+$$
+- $S^{-1}(0)$ is the set of square-zero elements of $A^{-}$. In the degree-two division-and-central-simple cases it is $\{0\}$; in general it is the nilpotent part of $\Sigma_{00}$.
+- If $x\neq0$ and $y=S(x)\neq0$, the fibre contains $x$ and $-x$. Further preimages occur when $y$ lies in the discriminant locus or on invariant rays where the derivative drops rank; the fibre is then a level set of lower-dimensional invariants (a sphere or a hyperboloid) rather than a discrete set.
+- The image is the cone
+$$
+\operatorname{Im}S=\{x^{2}:x\in A^{-}\},
+$$
+a semialgebraic cone in $A^{+}$; it is contained in $\{N\ge0\}$ and is invariant under positive scaling. The boundary of the image is contained in the image of the critical set; in the biquaternion degree-two case the boundary is the image of the null cone $\{N=0\}$ (the cone surface), while the ray of negative scalar elements lies inside the image and is a critical value.</p>
+<p><strong>Singularities.</strong> A point $y=S(x)$ is a critical value if $dS$ fails to be surjective at some $x\in S^{-1}(y)$. The singular locus of the image is the subset of critical values where the image fails to be a manifold. In the biquaternion case the critical values are the boundary cone together with the ray of negative scalar elements, and the image fails to be a manifold on the boundary and at the apex; in the matrix case it is the rank stratification of the determinant cone.</p>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>For $X=ip_0e_t+\vec p\in\mathbb B_\Phi$ and $H(X)=p_0^{2}+|\vec p|^{2}$,
+$$
+S(X)=X^{2}=-H(X)e_t+2ip_0\vec p\in\mathbb B_\Psi,
+$$
+and $N(S(X))=N(X)^{2}$. Writing $Y=-He_t+i\vec s\in\mathbb B_\Psi$ with $H&gt;0$ and $\vec s\in\mathbb R^{3}$, the image is
+$$
+\operatorname{Im}S=\{-He_t+i\vec s:H\ge0,\ |\vec s|\le H\},
+$$
+the closed half-cone $\{t\le0,\ |\vec s|\le -t\}$ including the apex $0$.</p>
+<p>The differential is
+$$
+dS_X(iq_0e_t+\vec q)
+=2(-p_0q_0-\vec p\cdot\vec q)e_t+2i(p_0\vec q+q_0\vec p).
+$$
+Its kernel is:
+- $\{0\}$ if $p_0\neq0$ and $N(X)\neq0$;
+- the line $\{q_0(ie_t-\vec p/p_0):q_0\in\mathbb R\}$ if $p_0\neq0$ and $N(X)=0$ (the null cone, $X\neq0$);
+- the plane $\{i\cdot0+\vec q:\vec p\cdot\vec q=0\}$ of dimension $2$ if $p_0=0$ (the pure-vector plane);
+- all of $\mathbb B_\Phi$ if $X=0$.</p>
+<p>Hence the critical set of $S$ is
+$$
+\operatorname{Crit}S=\{p_0=0\}\cup\{N=0\}\cup\{0\}=\{p_0=0\}\cup\{N=0\},
+$$
+the union of the spacelike plane $p_0=0$ and the light cone $N=0$. On the open set $p_0\neq0$, $N\neq0$ the map is a local diffeomorphism; it is four-to-one over the interior of the half-cone with $\vec s\neq0$ (the two signs of the two roots of $u^{2}-Hu+|\vec s|^{2}/4=0$), two-to-one over the boundary $N(Y)=0$ ($H=|\vec s|$), and over the ray $\vec s=0$, $H&gt;0$ the fibre is the sphere $\{|\vec p|^{2}=H,\ p_0=0\}$ together with the two points $\pm i\sqrt{H}e_t$. The fibre over $0$ is $\{0\}$.</p>
+<h2 id="the-split-quaternion-instance">The Split-Quaternion Instance</h2>
+<p>For $X\in\mathfrak{sl}_2(\mathbb R)$, $X^{2}=-\det X\,I=-N(X)I\in\mathbb R I\subset A^{+}$; the image is the whole line $\mathbb R I$, since $N$ is indefinite and takes every real value. The differential is the scalar functional $dS_X(h)=-dN_X(h)I$, which vanishes only at $X=0$; for $X\neq0$ it has rank $1=\dim A^{+}$ and is a submersion. The critical set is therefore $\{0\}$, while every non-zero fibre over $-cI$ is the level set $\{N(X)=c\}$, a smooth quadric surface away from the null value $c=0$ (for $c\neq0$ it is a smooth hyperboloid; at $c=0$ the fibre is the null cone including $0$, whose smooth part is the cone away from $0$).</p>
+<h2 id="summary">Summary</h2>
+<p>The squaring map $S:A^{-}\to A^{+}$, $S(x)=x^{2}$, is even, homogeneous of degree two and satisfies $N(Sx)=N(x)^{2}$ for multiplicative $N$. Its derivative is the anticommutator $h\mapsto xh+hx$. In the biquaternion case the critical set contains $0$, the null cone and the pure-vector plane; in the split-quaternion case it is only $\{0\}$. The image is a semialgebraic cone in $A^{+}$ contained in $\{N\ge0\}$; its boundary lies in the image of the critical set. In the biquaternion case the image is the closed half light-cone in $\mathbb B_\Psi$, the map is generically four-to-one, two-to-one on the boundary, and has a sphere-plus-two-points fibre over the negative scalar ray. In the split-quaternion case the image is the whole center line and the only critical point is $0$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S(x)=x^{2}$</td>
+<td>squaring map $A^{-}\to A^{+}$</td>
+</tr>
+<tr>
+<td>$dS_x(h)=xh+hx$</td>
+<td>differential</td>
+</tr>
+<tr>
+<td>$\operatorname{Crit}S$</td>
+<td>critical set</td>
+</tr>
+<tr>
+<td>$H(X)=p_0^{2}+|\vec p|^{2}$</td>
+<td>Euclidean form in the biquaternion case</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-squaring-map-and-level-sets-of-n.html">Material Theory: The Squaring Map and the Level Sets of N</a>. The biquaternion computations.</li>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The level sets.</li>
+<li><a href="the-biquaternion-material-sector.html">The Biquaternion Material Sector</a>. The biquaternion square and its forms.</li>
+<li><a href="the-split-quaternion-material-sector.html">The Split-Quaternion Material Sector</a>. The degenerate image case.</li>
+<li><a href="the-strata-on-a-material-sector.html">The Strata on a Material Sector</a>. The critical set and the strata.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

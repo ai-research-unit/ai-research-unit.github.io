@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sector Exchange by a Central Element — Biquaternion Universe</title>
+  <meta name="description" content="A central element with and exchanges the two sectors: multiplication by sends to and to. The anti-fixedness is essential; centrality and alone give a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-sector-exchange-by-a-central-element"><strong>The Sector Exchange by a Central Element</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A central element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the two sectors: multiplication by $j$ sends $A^{-}$ to $A^{+}$ and $A^{+}$ to $A^{-}$. The anti-fixedness is essential; centrality and $j^{2}=-1$ alone give a one-sided inclusion. This article states the exchange, the sign change of the forms, and the biquaternion instance $j=i$.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution. The element $j\in A$ is central, $j^{2}=-1$ and $\sigma(j)=-j$.</p>
+<h2 id="the-exchange">The Exchange</h2>
+<p><strong>Proposition (the sectors are exchanged).</strong> For every $x\in A$,
+$$
+\sigma(jx)=-jx\ \text{when}\ \sigma(x)=x,\qquad
+\sigma(jx)=jx\ \text{when}\ \sigma(x)=-x.
+$$
+Hence $jA^{+}\subseteq A^{-}$ and $jA^{-}\subseteq A^{+}$. Since $j^{2}=-1$, $j$ is invertible with $j^{-1}=-j$, so the inclusions are equalities:
+$$
+jA^{+}=A^{-},\qquad jA^{-}=A^{+}.
+$$</p>
+<p><em>Proof.</em> Since $j$ is central and $\sigma$ is an anti-automorphism,
+$$
+\sigma(jx)=\sigma(x)\sigma(j)=-\sigma(x)j=-j\sigma(x).
+$$
+If $\sigma(x)=x$, this is $-jx$; if $\sigma(x)=-x$, this is $jx$. The equalities follow by applying $j$ again and using $j^{2}=-1$. $\square$</p>
+<p><strong>The necessity of anti-fixedness.</strong> If $j$ is central with $j^{2}=-1$ but $\sigma(j)=j$, then $\sigma(jx)=\sigma(x)j=j\sigma(x)$, so multiplication by $j$ preserves each sector instead of exchanging them: $jA^{-}\subseteq A^{-}$ and $jA^{+}\subseteq A^{+}$. Thus the sign in $\sigma(j)=\pm j$ decides whether $j$ preserves or exchanges the sectors.</p>
+<h2 id="the-forms-under-the-exchange">The Forms under the Exchange</h2>
+<p>Assume $N$ is a multiplicative quadratic form on $A$ and $H$ is a positive definite form compatible with $\sigma$. Then
+$$
+N(jx)=N(j)N(x).
+$$
+Since $N(j)^{2}=N(j^{2})=N(-1)=(-1)^{2}=1$, the scalar $N(j)$ is $\pm1$, and the sign
+$$
+\epsilon_j=N(j)\in\{\pm1\}
+$$
+records whether $N$ is preserved or negated by the exchange. For $H$: because $\sigma(j)=-j$ and $j^{2}=-1$, we have $j\sigma(j)=j(-j)=-j^{2}=1$, so $j$ lies in the unitary subgroup $U_\sigma$ of <a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>. When $H$ is compatible with $\sigma$, left multiplication by the unitary central element $j$ preserves $H$:
+$$
+H(jx)=H(x),\qquad x\in A.
+$$
+Thus the exchange preserves the definite form and either preserves or negates the norm according to $N(j)=\pm1$; it is an isometry for $H$ and a similitude of $N$ with multiplier $N(j)$.</p>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>Let $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, $\sigma={}^{*}$, and $j=i\,e_t$ (the complex unit $i$ times the identity). Then $j$ is central, $j^{2}=-1$ and $j^{*}=-j$. The sectors are
+$$
+A^{-}=\mathbb B_\Phi=\{ip_0e_t+\vec p\},\qquad
+A^{+}=\mathbb B_\Psi=\{te_t+i\vec s\},
+$$
+Indeed, for $X=ip_0e_t+\vec p\in\mathbb B_\Phi$,
+$$
+jX=i\cdot ip_0e_t+i\vec p=-p_0e_t+i\vec p\in\mathbb B_\Psi.
+$$
+The norm and the definite form satisfy
+$$
+N(jX)=-N(X),\qquad H(jX)=H(X),
+$$
+because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchange is not a real scalar. Since $|N(j)|=1$, the element $j$ lies in $G_N$ and acts by the congruence $C_j(X)=jXj^{*}=-X$; left multiplication by $j$ is the sector exchange, while the congruence by $j$ is minus the identity on both sectors. The two actions are distinct.</p>
+<h2 id="summary">Summary</h2>
+<p>A central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the sectors, $jA^{+}=A^{-}$ and $jA^{-}=A^{+}$; centrality with $\sigma(j)=j$ would preserve them. If $N$ is multiplicative, $N(jx)=\epsilon_j N(x)$ with $\epsilon_j=N(j)\in\{\pm1\}$, and a compatible positive definite $H$ is preserved by multiplication by $j$. In the biquaternion instance $j=i$ exchanges $\mathbb B_\Phi$ and $\mathbb B_\Psi$, negates $N$ and preserves $H$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$j$</td>
+<td>central element with $j^{2}=-1$ and $\sigma(j)=-j$</td>
+</tr>
+<tr>
+<td>$\epsilon_j=N(j)$</td>
+<td>sign of the norm under $j$</td>
+</tr>
+<tr>
+<td>$jA^{\pm}$</td>
+<td>exchanged sectors</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>. The sectors.</li>
+<li><a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>. The unitary subgroup containing $j$.</li>
+<li><a href="the-four-forms-and-their-algebraic-norms.html">The Four Forms of a Biquaternion Algebra</a>. The forms on $\mathbb B$.</li>
+<li><a href="material-theory-the-material-sector-forms-and-strata.html">The Biquaternion Material Sector</a>. The instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

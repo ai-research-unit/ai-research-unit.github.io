@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Potency Classes and the Four Strata — Biquaternion Universe</title>
+  <meta name="description" content="The four strata of regularity and radiality are related to the shape of an element under squaring: nilpotent, idempotent or unipotent. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="potency-classes-and-the-four-strata"><strong>Potency Classes and the Four Strata</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The four strata of regularity and radiality are related to the shape of an element under squaring: nilpotent, idempotent or unipotent. This article defines the potency classes on an algebra with involution, proves the classification where the reduced polynomial is quadratic with constant term the norm, and records the biquaternion and quaternion instances. The biquaternion classification is <a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>; the present article states the general version.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, $N$ is the algebra norm, and $Z(A)$ is the centre. In the degree-two case the reduced polynomial of $x\in A^{-}$ is $p_x(\eta)=\eta^{2}-\tau(x)\eta+\nu(x)$ with $\nu(x)=N(x)$; its discriminant is $\Delta(x)=\tau(x)^{2}-4N(x)$.</p>
+<h2 id="the-potency-classes">The Potency Classes</h2>
+<p><strong>Definition.</strong> Let $x\in A$.</p>
+<ul>
+<li>$x$ is <strong>nilpotent</strong> when $x^{n}=0$ for some $n\ge1$ (in the degree-two case, $x^{2}=0$).</li>
+<li>$x$ is <strong>idempotent</strong> when $x^{2}=x$, with $x\notin\{0,1\}$ when the trivial idempotents are excluded.</li>
+<li>$x$ is a <strong>scaled idempotent</strong> when $x=\alpha e$ with $\alpha\in Z(A)^{\times}$ and $e$ a non-trivial idempotent.</li>
+<li>$x$ is <strong>unipotent</strong> when $(x-1)^{2}=0$.</li>
+<li>$x$ is a <strong>scaled unipotent</strong> when $x=\alpha u$ with $\alpha\in Z(A)^{\times}$ and $u$ a unipotent.</li>
+<li>$x$ is <strong>apotent</strong> when no non-zero central scalar multiple of $x$ is nilpotent, idempotent or unipotent.</li>
+</ul>
+<p>The rescaling scalar $\alpha$ lies in the centre; in the biquaternion algebra the centre is $\mathbb C$, so complex scalars are allowed. The idempotent or unipotent shape itself need not lie in $A^{-}$; the element $x\in A^{-}$ is a central multiple of a shape in $A$.</p>
+<h2 id="the-classification-in-the-degree-two-case">The Classification in the Degree-Two Case</h2>
+<p><strong>Theorem (strata and potency).</strong> Assume every $x\in A^{-}$ has reduced polynomial $p_x(\eta)=\eta^{2}-\tau(x)\eta+N(x)$ and that $\tau(x)$ lies in the centre and is a central scalar (as in the quaternion, split-quaternion and biquaternion algebras; the split-biquaternion algebra has a quartic norm and is not in this list). Then, with the four strata of <a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a> defined by $N$ and $\Delta=\tau^{2}-4N$:</p>
+<ul>
+<li>(a) $x\in\Sigma_{11}$ (regular radial) if and only if $x$ is apotent.</li>
+<li>(b) $x\in\Sigma_{10}$ (regular non-radial) if and only if $x$ is a scaled unipotent.</li>
+<li>(c) $x\in\Sigma_{01}$ (non-regular radial) if and only if $x$ is a scaled idempotent.</li>
+<li>(d) $x\in\Sigma_{00}$ (non-regular non-radial) if and only if $x$ is nilpotent.</li>
+</ul>
+<p><em>Proof.</em> Write $p_x(\eta)=\eta^{2}-\tau\eta+N$.
+- If $N=0$ and $\tau=0$, then $p_x(\eta)=\eta^{2}$ and $x^{2}=0$; conversely $x^{2}=0$ gives $N=0$ and $\tau=0$ (the constant term and the linear coefficient vanish). This is (d).
+- If $N=0$ and $\tau\neq0$, then $x^{2}=\tau x$, so $e=\tau^{-1}x$ satisfies $e^{2}=e$. Since $\tau\in Z(A)^{\times}$ (central and non-zero), $x=\tau e$ is a scaled idempotent; conversely a scaled idempotent has $N=0$ and $\tau\neq0$ after computing the reduced polynomial of $\alpha e$. This is (c).
+- If $N\neq0$ and $\Delta=\tau^{2}-4N=0$, then $p_x(\eta)=(\eta-\tau/2)^{2}$, so $(x-\tau/2)^{2}=0$. Put $u=1+2\tau^{-1}(x-\tau/2)$; then $(u-1)^{2}=0$, so $u$ is unipotent and $x=(\tau/2)u$ is a scaled unipotent. Conversely a scaled unipotent has $N\neq0$ and $\Delta=0$. This is (b).
+- If $N\neq0$ and $\Delta\neq0$, the two roots of $p_x$ are distinct and neither is $0$ (their product is $N\neq0$). No non-zero central multiple can have the root pair $\{0,1\}$ (which would give a scaled idempotent) or a repeated root (which would give a scaled unipotent or a nilpotent). Thus $x$ is apotent; the converse follows from the exhaustion of the other three classes. This is (a). $\square$</p>
+<p><strong>Remark (hypotheses).</strong> The theorem uses the identification of the constant term of the reduced polynomial with $N$ and the centrality of $\tau$; both hold in the quadratic algebras of the list. In a general algebra with a non-quadratic reduced polynomial the four strata and the potency classes need not coincide, and the classification is not asserted.</p>
+<h2 id="consequences">Consequences</h2>
+<p><strong>Corollary (no material idempotent).</strong> $A^{-}$ contains no non-zero idempotent.</p>
+<p><em>Proof.</em> If $e\in A^{-}$ and $e^{2}=e$, then $\sigma(e)=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e$, while $\sigma(e)=-e$; hence $e=0$. This is <a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>, §<em>Idempotents and Nilpotents</em>. $\square$</p>
+<p>Thus the scaled idempotents of $\Sigma_{01}$ are not idempotents in $A^{-}$; they are central multiples of idempotents in $A$. For example in $\mathbb B_\Phi$ a non-regular radial element $X$ has $Q_t\neq0$ and $e=X/(2Q_t)$ is an idempotent of $\mathbb B$ with $e\notin\mathbb B_\Phi$ when $\mathrm{Im}(Q_t)\neq0$.</p>
+<p><strong>Nilpotents.</strong> In the biquaternion material sector $\Sigma_{00}=\{0\}$, so the only nilpotent is $0$ and the nilpotent class is trivial; in an algebra where $A^{-}$ contains a non-zero square-zero element (the symplectic $M_2(\mathbb R)$ example), $\Sigma_{00}$ is non-trivial. The general statement is the theorem above; the non-emptiness of each class is a property of the instance.</p>
+<h2 id="the-biquaternion-table">The Biquaternion Table</h2>
+<p>For $A=\mathbb B$, $\sigma={}^{*}$ and $X\in\mathbb B_\Phi$,
+$$
+N(X)=-p_0^{2}+|\vec p|^{2},\qquad \Delta(X)=-4B^{2}=-4|\vec p|^{2},
+$$
+and the classification reads:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>conditions</th>
+<th>potency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $|\vec p|\neq0$</td>
+<td>apotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$N\neq0$, $\vec p=0$</td>
+<td>scaled unipotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $\vec p\neq0$</td>
+<td>scaled idempotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$N=0$, $\vec p=0$</td>
+<td>nilpotent (only $0$)</td>
+</tr>
+</tbody>
+</table></div>
+<p>This is the general classification with $\Delta=-4B^{2}$; the detailed biquaternion computation is <a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>The potency classes are nilpotent, idempotent, scaled idempotent, unipotent, scaled unipotent and apotent. In the degree-two case where the reduced polynomial is $\eta^{2}-\tau\eta+N$ with central $\tau$, the four strata are exactly the potency classes: $\Sigma_{11}$ apotent, $\Sigma_{10}$ scaled unipotent, $\Sigma_{01}$ scaled idempotent, $\Sigma_{00}$ nilpotent. The material sector contains no non-zero idempotent in any algebra with involution; scalar multiples of idempotents may lie in it. The biquaternion table is the instance with $\Delta=-4B^{2}$ and $\Sigma_{00}=\{0\}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nilpotent</td>
+<td>$x^{n}=0$</td>
+</tr>
+<tr>
+<td>idempotent</td>
+<td>$x^{2}=x$</td>
+</tr>
+<tr>
+<td>scaled idempotent</td>
+<td>central multiple of an idempotent</td>
+</tr>
+<tr>
+<td>unipotent</td>
+<td>$(x-1)^{2}=0$</td>
+</tr>
+<tr>
+<td>apotent</td>
+<td>no non-zero central multiple is a nilpotent, idempotent or unipotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{ij}$</td>
+<td>the four strata</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>. The four strata.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>. The biquaternion classification.</li>
+<li><a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>. Idempotents and nilpotents in $A^{-}$.</li>
+<li><a href="the-squaring-map-and-its-singularities.html">The Squaring Map and its Singularities</a>. The map $x\mapsto x^{2}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

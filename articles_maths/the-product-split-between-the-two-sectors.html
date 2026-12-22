@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Product Split between the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="The product of two elements of the material sector has a symmetric part in the informational sector and an alternating part in the material sector. This…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-product-split-between-the-two-sectors"><strong>The Product Split between the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The product of two elements of the material sector has a symmetric part in the informational sector and an alternating part in the material sector. This article writes the split explicitly, states when the product lands entirely in one sector, and discusses the existence of idempotents and nilpotents in $A^{-}$. The idempotent statement is general; the nilpotent statement is not: $A^{-}$ can contain square-zero elements, and the standard biquaternion absence is a property of that instance.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $x\bullet y=\tfrac12(xy+yx)$ and $[x,y]=xy-yx$. The sectors are $A^{+}$ and $A^{-}$.</p>
+<h2 id="the-product-decomposition">The Product Decomposition</h2>
+<p><strong>Proposition (symmetric and alternating parts).</strong> For $x,y\in A^{-}$,
+$$
+xy=x\bullet y+\tfrac12[x,y],\qquad x\bullet y\in A^{+},\quad [x,y]\in A^{-}.
+$$
+Thus the product of two material elements is the sum of an informational symmetric part and a material alternating part.</p>
+<p><em>Proof.</em> The identities are the definitions of the symmetrised product and the commutator. The sector memberships are the closure table of <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>: $A^{-}\bullet A^{-}\subseteq A^{+}$ and $[A^{-},A^{-}]\subseteq A^{-}$. $\square$</p>
+<p><strong>Corollary (when the product stays in a sector).</strong>
+- $A^{-}\cdot A^{-}\subseteq A^{-}$ if and only if $x\bullet y=0$ for all $x,y\in A^{-}$, that is, if and only if the material elements anticommute pairwise in the symmetrised sense.
+- $A^{-}\cdot A^{-}\subseteq A^{+}$ if and only if $[x,y]=0$ for all $x,y\in A^{-}$, that is, if and only if $A^{-}$ is an abelian Lie algebra.</p>
+<p><em>Proof.</em> The two components of $xy$ lie in the direct sum $A^{+}\oplus A^{-}$; one component vanishes exactly under the stated condition. $\square$</p>
+<p>The mixed products are governed by the same table:
+$$
+A^{+}\cdot A^{-}=\{ab:a\in A^{+},b\in A^{-}\}\subseteq A^{-}\oplus A^{+},
+\qquad
+A^{+}\bullet A^{-}\subseteq A^{-},\quad [A^{+},A^{-}]\subseteq A^{+}.
+$$</p>
+<h2 id="idempotents-and-nilpotents">Idempotents and Nilpotents</h2>
+<p><strong>Proposition (no material idempotents).</strong> $A^{-}$ contains no non-zero idempotent.</p>
+<p><em>Proof.</em> Let $e\in A^{-}$ with $e^{2}=e$. Since $\sigma$ is an anti-automorphism and $\sigma(e)=-e$,
+$$
+e=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e,
+$$
+and also $\sigma(e^{2})=\sigma(e)=-e$. Hence $e=-e$ in a real vector space, so $e=0$. $\square$</p>
+<p>The statement uses only the involution and characteristic not two. It is not a biquaternion peculiarity.</p>
+<p><strong>Nilpotents may exist.</strong> The analogous statement for nilpotents is false in general. If $x\in A^{-}$ satisfies $x^{2}=0$, then $\sigma(x^{2})=(-x)^{2}=x^{2}=0$, so no contradiction arises. For a concrete example, let $A=M_2(\mathbb R)$ and let $\sigma(X)=JX^{\mathsf T}J^{-1}$ with $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$. Then
+$$
+A^{-}=\left\{\begin{pmatrix}a&amp;b\\c&amp;-a\end{pmatrix}\right\}\cong\mathfrak{sl}_2(\mathbb R),
+$$
+and the matrix $\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$ lies in $A^{-}$ and has square zero. Thus $A^{-}$ may contain non-zero nilpotents. In the biquaternion material sector $\mathbb B_\Phi$ there are no non-zero square-zero elements; that absence is proved in the biquaternion series and is not a general theorem. The relation between nilpotents and the strata is <a href="potency-classes-and-the-four-strata.html">Potency Classes and the Four Strata</a>.</p>
+<h2 id="the-squaring-map">The Squaring Map</h2>
+<p>For $x\in A^{-}$,
+$$
+x^{2}=x\bullet x\in A^{+}.
+$$
+The square never has a material component; it is the informational symmetric square. The map $x\mapsto x^{2}$ from $A^{-}$ to $A^{+}$ is the object of <a href="the-squaring-map-and-its-singularities.html">The Squaring Map and its Singularities</a>. On the biquaternion material sector the square is $(ip_0+\vec p)^{2}=-p_0^{2}+|\vec p|^{2}+2ip_0\vec p$, which is the sum of the real scalar $N(X)$ and the informational imaginary vector $2ip_0\vec p$.</p>
+<h2 id="summary">Summary</h2>
+<p>For $x,y\in A^{-}$, the product splits as $xy=x\bullet y+\tfrac12[x,y]$ with $x\bullet y\in A^{+}$ and $[x,y]\in A^{-}$. The product stays in $A^{-}$ exactly when the symmetric part vanishes, and in $A^{+}$ exactly when the commutator vanishes. $A^{-}$ contains no non-zero idempotent for any involution, while it may contain nilpotents: the symplectic involution on $M_2(\mathbb R)$ gives $A^{-}\cong\mathfrak{sl}_2(\mathbb R)$, which contains square-zero matrices. The absence of nilpotents in $\mathbb B_\Phi$ is particular to the biquaternion instance.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$x\bullet y$</td>
+<td>$\tfrac12(xy+yx)$</td>
+</tr>
+<tr>
+<td>$[x,y]$</td>
+<td>$xy-yx$</td>
+</tr>
+<tr>
+<td>$A^{-}\cdot A^{-}$</td>
+<td>product set of the material sector</td>
+</tr>
+<tr>
+<td>nilpotent</td>
+<td>$x^{2}=0$ (or some power zero)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>. The closure table.</li>
+<li><a href="potency-classes-and-the-four-strata.html">Potency Classes and the Four Strata</a>. Nilpotents, idempotents, unipotents and the strata.</li>
+<li><a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>. The central element $j$ and the exchange of the sectors.</li>
+<li><a href="the-squaring-map-and-its-singularities.html">The Squaring Map and its Singularities</a>. The map $x\mapsto x^{2}$ on $A^{-}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regularity and Radiality: The Two Quadratic Conditions — Biquaternion Universe</title>
+  <meta name="description" content="The four strata are defined by two predicates, regularity and radiality. This article develops the two predicates as quadratic conditions: their values on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="regularity-and-radiality-the-two-quadratic-conditions"><strong>Regularity and Radiality: The Two Quadratic Conditions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The four strata are defined by two predicates, regularity $N(x)\neq0$ and radiality $\Delta(x)\neq0$. This article develops the two predicates as quadratic conditions: their values on scalar multiples, their independence, the discriminant identity in the biquaternion instance, and the examples that show neither implies the other. The definitions themselves are in <a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>; the present article assumes them and does not restate the partition.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, $N$ is the algebra norm (non-degenerate quadratic form), and $p_x$ is the reduced polynomial of $x\in A^{-}$. In the degree-two case $p_x(\eta)=\eta^{2}-\tau(x)\eta+\nu(x)$ and $\Delta(x)=\tau(x)^{2}-4\nu(x)$.</p>
+<h2 id="scaling">Scaling</h2>
+<p><strong>Proposition (homogeneity).</strong> For $x\in A^{-}$ and $\lambda\in\mathbb R$, $N(\lambda x)=\lambda^{2}N(x)$ and, in the degree-two case, $\Delta(\lambda x)=\lambda^{2}\Delta(x)$. Hence both $N\neq0$ and $\Delta\neq0$ are invariant under multiplication by $\lambda\neq0$.</p>
+<p><em>Proof.</em> The first identity is the quadratic homogeneity of $N$. For the second, $(\lambda x)^{2}-\tau(\lambda x)(\lambda x)+\nu(\lambda x)=0$; the coefficients of the reduced polynomial of $\lambda x$ are $\tau(\lambda x)=\lambda\tau(x)$ and $\nu(\lambda x)=\lambda^{2}\nu(x)$ when the reduced polynomial is obtained by scaling the quadratic relation, so $\Delta(\lambda x)=\lambda^{2}\tau(x)^{2}-4\lambda^{2}\nu(x)=\lambda^{2}\Delta(x)$. $\square$</p>
+<p>Consequently $\Sigma_{11}$ and $\Sigma_{00}$ are unions of rays through the origin, and $\Sigma_{10},\Sigma_{01}$ are unions of punctured rays. In the biquaternion instance this is the homogeneity of $N$ and $B^{2}$.</p>
+<h2 id="independence">Independence</h2>
+<p>The two conditions are logically independent: in the biquaternion material sector all four combinations occur. For $X=ip_0e_t+\vec p\in\mathbb B_\Phi$ one has $N(X)=-p_0^{2}+|\vec p|^{2}$ and $B^{2}(X)=|\vec p|^{2}=-\Delta(X)/4$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>representative in $\mathbb B_\Phi$</th>
+<th>$N$</th>
+<th>$B^{2}=-\Delta/4$</th>
+<th>stratum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2ie_t+e_x$</td>
+<td>$-4+1=-3\neq0$</td>
+<td>$1\neq0$</td>
+<td>$\Sigma_{11}$</td>
+</tr>
+<tr>
+<td>$ie_t$</td>
+<td>$-1\neq0$</td>
+<td>$0$</td>
+<td>$\Sigma_{10}$</td>
+</tr>
+<tr>
+<td>$ie_t+e_x$</td>
+<td>$-1+1=0$</td>
+<td>$1\neq0$</td>
+<td>$\Sigma_{01}$</td>
+</tr>
+<tr>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\Sigma_{00}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Thus the regular-radial stratum is the generic open set; the regular-non-radial stratum is the non-zero real line $\mathbb R\,ie_t$ (where $\vec p=0$); the non-regular-radial stratum is the light cone minus the origin; the non-regular-non-radial stratum is $\{0\}$. No implication holds: $N\neq0$ does not force $\Delta\neq0$ (the element $ie_t$), and $\Delta\neq0$ does not force $N\neq0$ (the element $ie_t+e_x$).</p>
+<p>In an algebra with a positive definite norm and no non-radial non-zero elements, such as the quaternion material sector, the regular-non-radial and non-regular-radial strata may be empty; this is a property of the instance, not of the definitions.</p>
+<h2 id="the-discriminant-identity-in-the-biquaternion-instance">The Discriminant Identity in the Biquaternion Instance</h2>
+<p>For $X=ip_0e_t+\vec p\in\mathbb B_\Phi$, the reduced quadratic polynomial is
+$$
+p_X(\eta)=\eta^{2}-2\,\mathrm{Sc}(X)\eta+N(X)=\eta^{2}-2ip_0\eta-p_0^{2}+|\vec p|^{2},
+$$
+and its discriminant is
+$$
+\Delta(X)=(2ip_0)^{2}-4(-p_0^{2}+|\vec p|^{2})=-4p_0^{2}+4p_0^{2}-4|\vec p|^{2}=-4|\vec p|^{2}=-4B^{2}.
+$$
+Thus radiality is $\vec p\neq0$, and the non-radial set is the real line $\mathbb R\,ie_t$ (with the origin included). On the full biquaternion algebra the identity reads $\Delta(X)=-4B^{2}$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, a complex quadratic form whose zero set is the complex non-radial cone of <a href="the-discriminant-and-the-non-radial-cone.html">The Discriminant and the Non-Radial Cone</a>.</p>
+<p>The identity is the biquaternion instance of the general statement that $\Delta$ is the discriminant of the quadratic reduced polynomial; the coefficient $\tau(X)=2\,\mathrm{Sc}(X)$ is complex in this instance because the reduced polynomial is taken over the complex coefficient field of $\mathbb B$, not over $\mathbb R$. The general theory over $\mathbb R$ treats the coefficients as real in the degree-two case; the biquaternion coefficient $\mathrm{Sc}(X)$ lies in $\mathbb C$ and is the specific feature of the complexified algebra.</p>
+<h2 id="the-two-quadratic-conditions">The Two Quadratic Conditions</h2>
+<p>Regularity is the non-vanishing of a quadratic form $N$: it is a non-degenerate quadric condition with null cone $\{N=0\}$. Radiality is the non-vanishing of the discriminant of the reduced polynomial: in the degree-two case it is the discriminant of a quadratic polynomial, hence a quadratic in the coefficients (though not a quadratic form on $A$ in general). The two are not proportional and not functionally related in general. The pair $(N,\Delta)$ is the complete list of quadratic predicates used in the four-strata partition.</p>
+<h2 id="summary">Summary</h2>
+<p>Regularity $N(x)\neq0$ and radiality $\Delta(x)\neq0$ are homogeneous of degree two under real scaling and independent in general. In the biquaternion material sector the four combinations occur: $\Sigma_{11}$ generic, $\Sigma_{10}$ the non-zero real line $\mathbb R ie_t$, $\Sigma_{01}$ the light cone minus the origin, and $\Sigma_{00}=\{0\}$. The identity $\Delta=-4B^{2}$ expresses radiality as the non-vanishing of the vector square; the reduced polynomial is the quadratic polynomial over $\mathbb C$ in that instance. The definitions are those of <a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>; this article develops independence, scaling and the discriminant identity.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>algebra norm on $A$, restricted to $A^{-}$</td>
+</tr>
+<tr>
+<td>$\tau,\nu$</td>
+<td>coefficients of the reduced quadratic polynomial</td>
+</tr>
+<tr>
+<td>$\Delta=\tau^{2}-4\nu$</td>
+<td>discriminant</td>
+</tr>
+<tr>
+<td>$B^{2}$</td>
+<td>vector square; $\Delta=-4B^{2}$ on $\mathbb B$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>. The definitions and the partition.</li>
+<li><a href="the-discriminant-and-the-non-radial-cone.html">The Discriminant and the Non-Radial Cone</a>. The non-radial set and the matrix case.</li>
+<li><a href="the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a>. The matrix discriminant.</li>
+<li><a href="potency-classes-and-the-four-strata.html">Potency Classes and the Four Strata</a>. The classification by shapes.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

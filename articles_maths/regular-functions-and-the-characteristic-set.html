@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regular Functions and the Characteristic Set — Biquaternion Universe</title>
+  <meta name="description" content="On a material sector with its quadratic form of inertia, the first-order Dirac-type operator and its scalar square define the regularity pair; regular…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="regular-functions-and-the-characteristic-set"><strong>Regular Functions and the Characteristic Set</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On a material sector $V=A^{-}$ with its quadratic form $N$ of inertia $(p,q)$, the first-order Dirac-type operator and its scalar square define the regularity pair; regular functions satisfy a first-order system and hence a second-order wave or Laplace equation, while the characteristic set of the second-order operator is the null cone of $N$ in the dual variables. This article states the operators, the regularity pair, the analyticity and harmonicity statements, and the characteristic set. The biquaternion instance is <a href="biquaternion-regular-functions.html">Biquaternion Regular Functions</a> and the operator construction is <a href="the-derivative-and-the-wave-operator-on-a-material-sector.html">The Derivative and the Wave Operator on a Material Sector</a>.</p>
+<p><strong>Conventions.</strong> Let $V$ be a real vector space of dimension $m$ with non-degenerate quadratic form $N$ of inertia $(p,q)$, polar form $b$, and coordinates $x=(x_1,\dots,x_m)$ adapted to an $N$-orthonormal basis $e_i$ with $N(e_i)=\varepsilon_i\in\{\pm1\}$, $p$ plus signs and $q$ minus signs. The partial derivatives are $\partial_i=\partial/\partial x_i$. The scalar <strong>wave operator</strong> is
+$$
+\Box_{N}=\sum_{i=1}^{m}\varepsilon_i\,\partial_i^{2},
+$$
+whose principal symbol is $N(\xi)=\sum_i\varepsilon_i\xi_i^{2}$.</p>
+<h2 id="the-first-order-operator-and-the-regularity-pair">The First-Order Operator and the Regularity Pair</h2>
+<p>Assume given a real or complex representation $\rho$ of the Clifford algebra $\mathrm{Cl}(V,N)$ on a carrier space $W$, so that $\rho(v)^{2}=N(v)\,\mathrm{id}_W$ and $\rho(v)\rho(w)+\rho(w)\rho(v)=2b(v,w)\,\mathrm{id}_W$. In the $N$-orthonormal basis set $\gamma_i=\rho(e_i)$; then $\gamma_i^{2}=\varepsilon_i$ and $\gamma_i\gamma_j+\gamma_j\gamma_i=2\varepsilon_i\delta_{ij}$.</p>
+<p>The <strong>Dirac-type operator</strong> (the first-order regularity operator) is
+$$
+D=\sum_{i=1}^{m}\gamma_i\,\partial_i.
+$$
+With respect to the positive form $H$, its formal adjoint is $D^{*}=D$ when the $\gamma_i$ are $H$-skew-adjoint and $D^{*}=-D$ when they are $H$-self-adjoint; with the Clifford relations,
+$$
+D^{2}=\sum_{i=1}^{m}\gamma_i^{2}\partial_i^{2}
++\sum_{i&lt;j}(\gamma_i\gamma_j+\gamma_j\gamma_i)\partial_i\partial_j
+=\sum_{i=1}^{m}\varepsilon_i\,\partial_i^{2}
+=\Box_{N}.
+$$
+When the representation is definite ($q=0$ or $p=0$), the sign can be adjusted so that $D^{*}D=\Box_{N}$ is positive or negative elliptic; in the indefinite case $D$ is a hyperbolic Dirac-type operator.</p>
+<p><strong>Definition (regular).</strong> Let $\Omega\subseteq V$ be open and let $f:\Omega\to W$ be continuously differentiable. Then $f$ is <strong>left-regular</strong> (or <strong>monogenic</strong>) if
+$$
+Df=\sum_{i=1}^{m}\gamma_i\,\partial_i f=0
+$$
+on $\Omega$; it is <strong>right-regular</strong> if $\sum_i\partial_i f\,\gamma_i=0$. In this series regular without qualification means left-regular. The pair $(D,\Box_N)$ with $\Box_N=D^{2}$ is the <strong>regularity pair</strong>; the first-order equation $Df=0$ is the regularity equation and the second-order equation $\Box_N f=0$ is its scalar consequence.</p>
+<h2 id="analyticity-and-harmonicity">Analyticity and Harmonicity</h2>
+<ul>
+<li><strong>Harmonicity.</strong> Every regular function is harmonic for $\Box_N$: if $Df=0$, then $\Box_N f=D^{2}f=0$. Conversely, a solution of $\Box_N f=0$ need not satisfy $Df=0$; the first-order system is a strict refinement of the second-order equation (it is a Hodge-type or Cauchy–Riemann-type system whose compatibility operator is $\Box_N$).</li>
+<li><strong>Analyticity in the definite case.</strong> If $N$ is definite, $D$ is elliptic; by elliptic regularity, every smooth (or distributional) solution of $Df=0$ is real analytic, and the Cauchy data on a non-characteristic hypersurface determine the solution locally. There are no non-trivial compactly supported regular functions.</li>
+<li><strong>Non-analyticity in the indefinite case.</strong> If $p,q&gt;0$, $D$ is hyperbolic and $\Box_N$ is a wave operator. Smooth regular functions need not be real analytic; they satisfy finite propagation of singularities and admit characteristic Cauchy problems along null hypersurfaces. The characteristic set is computed below.</li>
+<li><strong>Plane waves.</strong> For $\xi\in V$ with $N(\xi)=0$ and a constant spinor $w\in W$ with $\rho(\xi)w=0$ (when such a $w$ exists), the plane wave $f(x)=e^{i\,b(x,\xi)}w$ is regular, since $Df=i\rho(\xi)f=0$. The existence of the spinor $w$ depends on the representation; the null condition $N(\xi)=0$ is necessary for a scalar exponential to solve $\Box_N$.</li>
+</ul>
+<h2 id="the-characteristic-set">The Characteristic Set</h2>
+<p>The characteristic set of the second-order operator $\Box_N$ is
+$$
+\operatorname{Char}(\Box_N)
+=\{(x,\xi)\in T^{*}V:\ N(\xi)=0\}
+=T^{*}V\times_{V}\mathcal N,
+$$
+where $\mathcal N=\{N=0\}\subseteq V$ is the null cone in the dual variables. Equivalently, the characteristic covectors at every point are the null covectors of $N$; the principal symbol is $N(\xi)=|\xi_+|^{2}-|\xi_-|^{2}$.</p>
+<ul>
+<li>If $N$ is definite, the only characteristic covector is $\xi=0$; the operator is elliptic and its characteristic set is the zero section.</li>
+<li>If $N$ is indefinite, the characteristic set is the cone of null covectors, a real algebraic hypersurface of dimension $m-1$ in each fibre; it is the dual null cone, identified with $\mathcal N$ using the non-degenerate polar form $b$.</li>
+<li>The characteristic set of $D$ is the same cone: for a Clifford representation the determinant of the principal symbol $\sum_i\gamma_i\xi_i$ vanishes exactly when $N(\xi)=0$ (the Clifford symbol squares to $N(\xi)\mathrm{id}_W$).</li>
+<li>The bicharacteristics of $\Box_N$ are the null geodesics of the pseudo-Riemannian metric $N$; the propagation of singularities of a regular function follows them.</li>
+</ul>
+<p>The topology and components of the null cone are <a href="the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>; the wave operator on the biquaternion sector is <a href="the-derivative-and-the-wave-operator-on-a-material-sector.html">The Derivative and the Wave Operator on a Material Sector</a>; the Fourier transform and the symbol are <a href="the-fourier-transform-and-plancherel-on-a-material-sector.html">The Fourier Transform and Plancherel on a Material Sector</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>Given a Clifford representation $\rho$ of $(V,N)$, the Dirac-type operator $D=\sum_i\gamma_i\partial_i$ satisfies $D^{2}=\Box_N=\sum_i\varepsilon_i\partial_i^{2}$. Regular functions ($Df=0$) are harmonic ($\Box_N f=0$) but not conversely. In the definite case $D$ is elliptic and regular functions are analytic; in the indefinite case $D$ is hyperbolic and smooth regular functions need not be analytic. The characteristic set of $\Box_N$ is the null cone of $N$ in the dual variables, $\{N(\xi)=0\}$, which for definite $N$ is only the zero section and for indefinite $N$ is a genuine cone of dimension $m-1$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D$</td>
+<td>Dirac-type first-order operator</td>
+</tr>
+<tr>
+<td>$\Box_N$</td>
+<td>wave/Laplace operator with symbol $N$</td>
+</tr>
+<tr>
+<td>$\gamma_i=\rho(e_i)$</td>
+<td>Clifford generators</td>
+</tr>
+<tr>
+<td>$\operatorname{Char}(\Box_N)$</td>
+<td>characteristic set $\{N(\xi)=0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-derivative-and-the-wave-operator-on-a-material-sector.html">The Derivative and the Wave Operator on a Material Sector</a>. The first-order derivative and the d'Alembertian.</li>
+<li><a href="biquaternion-regular-functions.html">Biquaternion Regular Functions</a>. The biquaternion instance.</li>
+<li><a href="the-fourier-transform-and-plancherel-on-a-material-sector.html">The Fourier Transform and Plancherel on a Material Sector</a>. The symbol and the Fourier transform.</li>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The geometry of $N=0$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

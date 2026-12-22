@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Discriminant and the Non-Radial Cone — Biquaternion Universe</title>
+  <meta name="description" content="The non-radial set of the material sector is the zero set of the discriminant of the reduced polynomial. In the degree-two case the discriminant is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-discriminant-and-the-non-radial-cone"><strong>The Discriminant and the Non-Radial Cone</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The non-radial set of the material sector is the zero set of the discriminant of the reduced polynomial. In the degree-two case the discriminant is a quadratic function, so its zero set is a cone; this article describes that cone, its degenerate and non-degenerate cases, the biquaternion instance, and the matrix case where the discriminant of the characteristic polynomial replaces the quadratic one. The four strata are <a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>; the independence of the two conditions is <a href="regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a>.</p>
+<p><strong>Conventions.</strong> $A^{-}$ is the material sector of $(A,\sigma)$, and $\Delta(x)$ is the discriminant of the reduced polynomial of $x$. The <strong>non-radial set</strong> is
+$$
+\mathcal D=\{x\in A^{-}:\Delta(x)=0\};
+$$
+its complement is the radial set. The <strong>non-radial cone</strong> is $\mathcal D$ when the reduced polynomial is quadratic, so that $\Delta$ is homogeneous of degree two.</p>
+<h2 id="the-degree-two-case">The Degree-Two Case</h2>
+<p>Let $p_x(\eta)=\eta^{2}-\tau(x)\eta+\nu(x)$ with $\tau,\nu$ homogeneous of degrees one and two. Then
+$$
+\Delta(x)=\tau(x)^{2}-4\nu(x)
+$$
+is homogeneous of degree two, and $\mathcal D$ is a cone: $\lambda\in\mathbb R$, $x\in\mathcal D$ imply $\lambda x\in\mathcal D$. Depending on the algebra, $\mathcal D$ can be:</p>
+<ul>
+<li><strong>the whole sector</strong>, when $\Delta$ vanishes identically (for example when the algebra is a direct sum of copies and every element has a repeated root);</li>
+<li><strong>a linear subspace</strong>, when $\Delta$ is a square or a sum of squares with a common factor; in the biquaternion material sector $\Delta=-4|\vec p|^{2}$, so $\mathcal D=\mathbb R\,ie_t$ is a line through the origin;</li>
+<li><strong>a quadratic cone</strong> of the usual type, with a non-empty isotropic part, when $\Delta$ is an indefinite quadratic form;</li>
+<li><strong>the origin</strong>, when $\Delta$ is definite and vanishes only at $0$.</li>
+</ul>
+<p><strong>Degenerate and non-degenerate cones.</strong> If $\Delta$ has a non-zero radical (as a quadratic form in the coordinates), then $\mathcal D$ contains the radical and the cone is degenerate; otherwise it is a quadric cone with isolated vertex at the origin. In the biquaternion material sector the form $-4|\vec p|^{2}$ is degenerate on the $(p_0,\vec p)$ coordinates because it does not involve $p_0$; the cone is the union of the $p_0$-axis and the origin, which is the line $\mathbb R\,ie_t$.</p>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>For $X=ip_0e_t+\vec p$,
+$$
+\Delta(X)=-4B^{2}=-4|\vec p|^{2},\qquad \mathcal D_\Phi=\{X:\vec p=0\}=\mathbb R\,ie_t.
+$$
+On the full biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$,
+$$
+\Delta(X)=-4(Q_x^{2}+Q_y^{2}+Q_z^{2})=-4B^{2},
+$$
+a complex quadratic form in the four complex coordinates; its zero set is the complex non-radial cone $\{B^{2}=0\}$. In three complex variables $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$ is an irreducible quadric cone; its real form restricted to the material sector is the line $\mathbb R\,ie_t$ because the vector components there are real. The full complex cone has complex dimension three and complex codimension one; its real points in $\mathbb B$ include the material line and the informational line (see <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>).</p>
+<h2 id="the-matrix-case">The Matrix Case</h2>
+<p>For $A=M_n(\mathbb R)$ with an involution and $A^{-}$ the corresponding (skew-)symmetric or symplectic subspace, the reduced polynomial is the characteristic polynomial $\chi_x(\eta)$ and its discriminant $\Delta_M(x)$ is a homogeneous polynomial of degree $n(n-1)$ in the entries of $x$; on symmetric matrices it has degree $n(n-1)$ as well. The non-radial set is the set of matrices with a repeated eigenvalue. For $n=2$, $\Delta_M=\tau^{2}-4\det$ is quadratic and the cone statements above apply; for $n\ge3$ the zero set is the discriminant hypersurface of repeated eigenvalues; it is conical (because the discriminant of $\lambda x$ scales by $\lambda^{n(n-1)}$) but is a higher-degree hypersurface, not a quadratic cone. The spectral reading of $\Delta_M$ is <a href="the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a>.</p>
+<h2 id="the-non-radial-set-and-the-stratification">The Non-Radial Set and the Stratification</h2>
+<p>The non-radial set is the zero set of $\Delta$; the non-regular set is the zero set of $N$. Their four intersections are the four strata:
+- $\Sigma_{11}=A^{-}\setminus(\mathcal N^{-}\cup\mathcal D)$,
+- $\Sigma_{10}=(\mathcal N^{-})^{c}\cap\mathcal D$,
+- $\Sigma_{01}=\mathcal N^{-}\cap\mathcal D^{c}$,
+- $\Sigma_{00}=\mathcal N^{-}\cap\mathcal D$.</p>
+<p>The two zero sets meet in the non-regular non-radial stratum; in the biquaternion material sector this intersection is the origin. In general the intersection can be larger; the two cones need not be transverse.</p>
+<h2 id="summary">Summary</h2>
+<p>In the degree-two case the discriminant $\Delta=\tau^{2}-4\nu$ is homogeneous of degree two and its zero set is the non-radial cone. The cone can be the whole sector, a linear subspace, a quadratic cone or the origin; in the biquaternion material sector it is the real line $\mathbb R\,ie_t$, while on the full biquaternion algebra it is the complex quadric cone $B^{2}=0$. In the matrix case with $n\ge3$ the discriminant is the higher-degree discriminant of the characteristic polynomial and its zero set is the repeated-eigenvalue hypersurface. The non-radial and non-regular cones intersect in $\Sigma_{00}$; in the biquaternion material sector that intersection is the origin.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Delta$</td>
+<td>discriminant of the reduced polynomial</td>
+</tr>
+<tr>
+<td>$\mathcal D$</td>
+<td>non-radial set $\{\Delta=0\}$</td>
+</tr>
+<tr>
+<td>$\mathcal N^{-}$</td>
+<td>null cone $\{N=0\}$ on the material sector</td>
+</tr>
+<tr>
+<td>$\Delta_M$</td>
+<td>discriminant of the characteristic polynomial in the matrix case</td>
+</tr>
+<tr>
+<td>$B^{2}$</td>
+<td>$Q_x^{2}+Q_y^{2}+Q_z^{2}$; $\Delta=-4B^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>. The strata defined by the two cones.</li>
+<li><a href="regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a>. Independence and homogeneity.</li>
+<li><a href="the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a>. The matrix discriminant and repeated eigenvalues.</li>
+<li><a href="quadratic-forms-on-a-material-sector.html">Quadratic Forms on a Material Sector</a>. The null cone of $N$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

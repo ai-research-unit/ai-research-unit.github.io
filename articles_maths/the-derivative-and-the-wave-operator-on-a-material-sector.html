@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Derivative and the Wave Operator on a Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The analysis of a material sector uses the quadratic form as its principal symbol. This article fixes the derivative, the first-order regularity operator…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-derivative-and-the-wave-operator-on-a-material-sector"><strong>The Derivative and the Wave Operator on a Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The analysis of a material sector uses the quadratic form $N$ as its principal symbol. This article fixes the derivative, the first-order regularity operator when the sector is a Clifford module, and the second-order wave operator of signature $(p,q)$. It shows that the principal symbol of the wave operator is $N$ (in the dual variables), that its characteristic set is the null cone of <a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>, and that every solution of the first-order equation is a solution of the second-order equation. No physical wave equation is assumed: the operators are the real analysis of the quadratic form.</p>
+<p><strong>Conventions.</strong> $V=A^{-}$ is the material sector with non-degenerate $N$ of signature $(p,q)$. Choose an $N$-orthogonal basis $e_1,\ldots,e_m$ with
+$$
+N\Bigl(\sum x_i e_i\Bigr)=\sum_{i=1}^{p}x_i^{2}-\sum_{j=p+1}^{m}x_j^{2}=\sum_{i=1}^{m}\epsilon_i x_i^{2},\qquad \epsilon_i=\begin{cases}+1,&amp;i\le p,\\-1,&amp;i&gt;p.\end{cases}
+$$
+The derivative $\partial_i=\partial/\partial x_i$ is the ordinary partial derivative in the real coordinates $x_i$.</p>
+<h2 id="the-wave-operator-and-its-symbol">The Wave Operator and Its Symbol</h2>
+<p><strong>Definition.</strong> The <strong>wave operator</strong> (or d'Alembertian) of $(V,N)$ is
+$$
+\Box_N=\sum_{i=1}^{m}\epsilon_i\partial_i^{2}.
+$$
+It is the Laplace–Beltrami operator of the flat metric $N$ up to the overall sign convention $\Box_N=-\sum_i\partial_i^{2}$ in the definite case. It is independent of the choice of the $N$-orthogonal basis up to an orthogonal change of coordinates.</p>
+<p><strong>Proposition (principal symbol).</strong> The principal symbol of $\Box_N$ is the quadratic form
+$$
+\sigma(\Box_N)(\xi)=\sum_{i=1}^{m}\epsilon_i\xi_i^{2}=N(\xi)
+$$
+on the dual space $V^{*}$, under the identification of $\xi$ with the coordinates of the covector in the dual orthogonal basis.</p>
+<p><em>Proof.</em> Under the standard symbol convention $\partial_i\mapsto\xi_i$, the principal symbol is $\sum_i\epsilon_i\xi_i^{2}=N(\xi)$. In the Fourier multiplier convention $\partial_i\mapsto i\xi_i$ it is $-N(\xi)$; the two conventions differ by the overall sign and have the same zero set. $\square$</p>
+<p><strong>The characteristic set.</strong> The characteristic set of $\Box_N$ is
+$$
+\operatorname{Char}(\Box_N)=\{\xi\in V^{*}\setminus\{0\}:N(\xi)=0\}=\mathcal N^{-}_{*},
+$$
+the null cone in the dual variables. In the definite case it is empty and the operator is elliptic; in the indefinite case it is the cone of the dual signature.</p>
+<h2 id="the-first-order-operator-and-regularity">The First-Order Operator and Regularity</h2>
+<p>When $V$ is a module for the Clifford algebra $\mathrm{Cl}(V,N)$ (equivalently, when the material sector carries a representation $c:V\to\operatorname{End}(S)$ satisfying $c(u)c(v)+c(v)c(u)=2b_N(u,v)\operatorname{id}_S$), the <strong>Dirac operator</strong> on smooth $S$-valued functions is
+$$
+D=\sum_{i=1}^{m}\epsilon_i\,c(e_i)\,\partial_i,
+\qquad
+D^{2}=\sum_{i=1}^{m}\epsilon_i\partial_i^{2}=\Box_N
+$$
+in the convention $c(e_i)^{2}=\epsilon_i\operatorname{id}$. For the opposite convention $c(e_i)^{2}=-\epsilon_i$, replace $\epsilon_i$ by $-\epsilon_i$; the characteristic set is still the null cone. A function $f$ is <strong>regular</strong> (or monogenic) when $Df=0$. Then $\Box_N f=D^{2}f=0$, so every regular function is harmonic for the wave operator.</p>
+<p>In the biquaternion instance the algebra itself supplies the Clifford module: left multiplication by the orthonormal basis of $\mathbb B_\Phi$ gives the Cauchy–Riemann operator and the second-order d'Alembertian; the computation is <a href="material-theory-derivative-regularity-and-the-dalembertian.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>. In a general material sector the existence of $D$ requires the Clifford-module structure; the second-order operator $\Box_N$ exists for every $(V,N)$ and is the canonical one. The regularity equations and the characteristic set are developed in <a href="regular-functions-and-the-characteristic-set.html">Regular Functions and the Characteristic Set</a>.</p>
+<h2 id="the-signature-cases">The Signature Cases</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>signature $(p,q)$</th>
+<th>$N$</th>
+<th>$\Box_N$</th>
+<th>characteristic set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>definite $(m,0)$ or $(0,m)$</td>
+<td>definite</td>
+<td>elliptic Laplacian (up to sign)</td>
+<td>empty</td>
+</tr>
+<tr>
+<td>Lorentzian $(m-1,1)$ or $(1,m-1)$</td>
+<td>indefinite</td>
+<td>wave operator</td>
+<td>the double cone</td>
+</tr>
+<tr>
+<td>split $(p,q)$ with $p,q\ge1$</td>
+<td>indefinite</td>
+<td>ultrahyperbolic operator</td>
+<td>the cone with link $S^{p-1}\times S^{q-1}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The inertia of $N$ on the material sector is that of <a href="the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>.</p>
+<h2 id="limits">Limits</h2>
+<p>The article treats the differential operators as operators on functions on the real vector space $V$ with the quadratic form $N$. No physical field equation, no mass parameter, no dispersion relation and no spacetime are assumed. The symbol and the characteristic set are algebraic objects of the dual quadratic form; the name d'Alembertian is the name of $\Box_N$ in the Lorentzian signature, not a postulate.</p>
+<h2 id="summary">Summary</h2>
+<p>For an $N$-orthogonal basis of signature $(p,q)$, the wave operator is $\Box_N=\sum_i\epsilon_i\partial_i^{2}$, its principal symbol is $N(\xi)=\sum_i\epsilon_i\xi_i^{2}$ in the dual variables, and its characteristic set is the dual null cone (empty in the definite case). When the material sector is a Clifford module, the first-order Dirac operator $D=\sum_i\epsilon_i c(e_i)\partial_i$ satisfies $D^{2}=\Box_N$ and its kernel is the regularity equation; every regular function is harmonic for $\Box_N$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e_i,\epsilon_i$</td>
+<td>$N$-orthogonal basis and signs</td>
+</tr>
+<tr>
+<td>$\Box_N$</td>
+<td>$\sum_i\epsilon_i\partial_i^{2}$</td>
+</tr>
+<tr>
+<td>$N(\xi)$</td>
+<td>principal symbol in the dual variables</td>
+</tr>
+<tr>
+<td>$\operatorname{Char}(\Box_N)$</td>
+<td>dual null cone</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>first-order Dirac operator on a Clifford module</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The dual cone.</li>
+<li><a href="regular-functions-and-the-characteristic-set.html">Regular Functions and the Characteristic Set</a>. The regularity equation and its analytic properties.</li>
+<li><a href="clifford-analysis.html">Clifford Analysis</a>. Dirac operators and monogenic functions.</li>
+<li><a href="material-theory-derivative-regularity-and-the-dalembertian.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>. The biquaternion instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

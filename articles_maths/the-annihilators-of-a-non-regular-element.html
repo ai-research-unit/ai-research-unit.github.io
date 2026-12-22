@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Annihilators of a Non-Regular Element — Biquaternion Universe</title>
+  <meta name="description" content="For a non-regular element of a finite-dimensional real algebra with involution, the left and right annihilators are the kernels of the two multiplication…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-annihilators-of-a-non-regular-element"><strong>The Annihilators of a Non-Regular Element</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a non-regular element $x$ of a finite-dimensional real algebra $A$ with involution, the left and right annihilators are the kernels of the two multiplication maps and measure the failure of invertibility. This article defines them, proves their ideal properties and their relation with the involution, computes them for matrix algebras, and records the cases of the quaternion, biquaternion and split-biquaternion algebras. The role of annihilators in the geometry of the zero-divisor cone is <a href="the-carriers-and-the-zero-divisor-cone.html">The Carriers and the Zero-Divisor Cone</a>.</p>
+<p><strong>Conventions.</strong> $A$ is a finite-dimensional unital associative real algebra with involution $\sigma$ and algebra norm $N$. For $x\in A$,
+$$
+\operatorname{Ann}_L(x)=\{y\in A:yx=0\},\qquad
+\operatorname{Ann}_R(x)=\{y\in A:xy=0\},\qquad
+\operatorname{Ann}(x)=\operatorname{Ann}_L(x)\cap\operatorname{Ann}_R(x).
+$$
+The maps $L_x(y)=xy$ and $R_x(y)=yx$ are the left and right multiplication operators; $\operatorname{Ann}_R(x)=\ker L_x$ and $\operatorname{Ann}_L(x)=\ker R_x$.</p>
+<h2 id="ideal-properties">Ideal Properties</h2>
+<ul>
+<li>$\operatorname{Ann}_L(x)$ is a <strong>left ideal</strong>: if $yx=0$ and $a\in A$, then $(ay)x=a(yx)=0$.</li>
+<li>$\operatorname{Ann}_R(x)$ is a <strong>right ideal</strong>: if $xy=0$ and $a\in A$, then $x(ya)=(xy)a=0$.</li>
+<li>$\operatorname{Ann}(x)$ is a subspace, but it need not be a left or right ideal.</li>
+<li>For an idempotent $e$, $\operatorname{Ann}_R(e)=(1-e)A$ and $\operatorname{Ann}_L(e)=A(1-e)$; these are the model annihilators of a direct-summand idempotent.</li>
+</ul>
+<p><strong>Invertibility.</strong> For finite-dimensional $A$, the following are equivalent: $x$ is invertible; $\operatorname{Ann}_R(x)=\{0\}$; $\operatorname{Ann}_L(x)=\{0\}$; $\dim\operatorname{Ann}_R(x)=0$; $\dim\operatorname{Ann}_L(x)=0$. Indeed $L_x$ is injective iff surjective, and $R_x$ likewise; a non-zero annihilator therefore means $x$ is a zero divisor on both sides. The null set of $N$ is contained in the set of elements with non-zero annihilator when $N$ is multiplicative, and equals it in the central simple and division cases.</p>
+<h2 id="dimensions">Dimensions</h2>
+<p>The rank-nullity theorem gives
+$$
+\dim\operatorname{Ann}_R(x)=\dim A-\operatorname{rank}L_x,\qquad
+\dim\operatorname{Ann}_L(x)=\dim A-\operatorname{rank}R_x.
+$$
+For $x$ in a general finite-dimensional algebra, $\operatorname{rank}L_x=\operatorname{rank}R_x$ need not hold. The involution gives an isomorphism $\sigma:\operatorname{Ann}_L(x)\to\operatorname{Ann}_R(\sigma(x))$ and $\sigma:\operatorname{Ann}_R(x)\to\operatorname{Ann}_L(\sigma(x))$. In particular for $x\in A^{-}$ (so $\sigma(x)=-x$) the two annihilators are isomorphic and have equal dimensions; for $x\in A^{+}$ the same is true after replacing $x$ by $\sigma(x)=x$, again giving equal dimensions. Thus on both sectors of a symmetric algebra the left and right annihilator dimensions agree.</p>
+<p><strong>Matrix algebra.</strong> For $x\in M_n(F)$ of rank $r$, with $x$ equivalent to $\operatorname{diag}(I_r,0)$, one has
+$$
+\dim_F\operatorname{Ann}_R(x)=n(n-r),\qquad
+\dim_F\operatorname{Ann}_L(x)=n(n-r),\qquad
+\dim_F\operatorname{Ann}(x)=(n-r)^{2}.
+$$
+The two-sided annihilator consists of the matrices supported in the kernel and cokernel blocks: in the block form adapted to $x=\operatorname{diag}(I_r,0)$, the matrices in $\operatorname{Ann}(x)$ are $\begin{pmatrix}0&amp;0\\0&amp;D\end{pmatrix}$ with $D\in M_{n-r}(F)$.</p>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><strong>Quaternion algebra $\mathbb H$.</strong> $N$ is positive definite, so the only non-regular element is $0$, and $\operatorname{Ann}_L(0)=\operatorname{Ann}_R(0)=\mathbb H$.</li>
+<li><strong>Matrix algebra $M_2(\mathbb R)$ and split quaternions.</strong> For a non-zero singular matrix of rank $1$, $\dim\operatorname{Ann}_R=\dim\operatorname{Ann}_L=1$ and $\dim\operatorname{Ann}=1$. For the nilpotent $E_{12}=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$ and $y=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}$, one has $yE_{12}=\begin{pmatrix}0&amp;a\\0&amp;c\end{pmatrix}$, so $\operatorname{Ann}_L(E_{12})=\operatorname{span}\{E_{12},E_{22}\}$. Similarly $E_{12}y=\begin{pmatrix}c&amp;d\\0&amp;0\end{pmatrix}$, so $\operatorname{Ann}_R(E_{12})=\operatorname{span}\{E_{11},E_{12}\}$. The intersection is $\mathbb R E_{12}$.</li>
+<li><strong>Biquaternion algebra $\mathbb B\cong M_2(\mathbb C)$.</strong> Over $\mathbb C$ the algebra is $M_2(\mathbb C)$; a non-zero null element has complex rank $1$, so its complex annihilator dimensions are $2$ on each side and $1$ for the intersection, i.e. real dimensions $4$ and $2$. The material sector $\mathbb B_\Phi$ is the anti-Hermitian subspace; for $X\in\mathbb B_\Phi$ with $N(X)=0$ and $X\neq0$, the involution $\sigma={}^{*}$ maps $\operatorname{Ann}_L(X)$ isomorphically to $\operatorname{Ann}_R(X)$.</li>
+<li><strong>Split-biquaternion algebra $\mathbb H\oplus\mathbb H$.</strong> For $x=(x_+,x_-)$, left and right annihilators are computed componentwise:
+$$
+\operatorname{Ann}_L(x)=\{(y_+,y_-):y_+x_+=0,\ y_-x_-=0\},
+$$
+and similarly for the right. If $x_+\neq0$ and $x_-\neq0$ (both invertible in $\mathbb H$), $x$ is invertible and both annihilators are zero. If $x_+ =0$ and $x_-\neq0$, then $\operatorname{Ann}_L(x)=\{(y_+,y_-):y_+\cdot0=0,\ y_-x_-=0\}=\mathbb H\oplus\{0\}$, while the right annihilator is $\{0\}\oplus\mathbb H$. Thus a zero divisor supported in one carrier has annihilator the other carrier.</li>
+</ul>
+<h2 id="relation-to-the-zero-divisor-cone-and-the-singular-locus">Relation to the Zero-Divisor Cone and the Singular Locus</h2>
+<p>The set $\mathcal Z=\{x:\operatorname{Ann}_R(x)\neq0\}$ is the zero-divisor cone. The generic point of $\mathcal Z$ (in the matrix algebra, rank $n-1$; in a biquaternion algebra, rank one) has minimal annihilator dimension; the singular points of $\mathcal Z$ are those where the annihilator dimension jumps, i.e. where the corank is at least two. Thus the rank strata are the strata of constant annihilator dimension, and the singular locus is the union of the strata where $\dim\operatorname{Ann}_R$ exceeds its minimal non-zero value. The involution maps the left and right annihilator strata to one another and preserves the dimensions on each sector.</p>
+<h2 id="summary">Summary</h2>
+<p>For a finite-dimensional unital algebra, $\operatorname{Ann}_L(x)$ is a left ideal, $\operatorname{Ann}_R(x)$ is a right ideal, and $x$ is invertible if and only if both annihilators vanish. Their dimensions are the nullities of $R_x$ and $L_x$. For $M_n(F)$ of rank $r$ they are $n(n-r)$ on each side and $(n-r)^{2}$ for the intersection. On either sector of an algebra with involution the two dimensions agree, by the isomorphism induced by $\sigma$. The generic non-regular matrix has one-dimensional annihilators; the singular locus of the zero-divisor cone is exactly the set where the annihilator dimension jumps. The quaternion, biquaternion and split-biquaternion instances give the division, central simple and product cases respectively.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Ann}_L(x)$</td>
+<td>left annihilator $\{y:yx=0\}$</td>
+</tr>
+<tr>
+<td>$\operatorname{Ann}_R(x)$</td>
+<td>right annihilator $\{y:xy=0\}$</td>
+</tr>
+<tr>
+<td>$\operatorname{Ann}(x)$</td>
+<td>two-sided annihilator</td>
+</tr>
+<tr>
+<td>$L_x,R_x$</td>
+<td>left and right multiplication by $x$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-carriers-and-the-zero-divisor-cone.html">The Carriers and the Zero-Divisor Cone</a>. The cone, its singular locus and rank strata.</li>
+<li><a href="the-strata-on-a-material-sector.html">The Strata on a Material Sector</a>. Regularity and radiality.</li>
+<li><a href="the-biquaternion-material-sector.html">The Biquaternion Material Sector</a>. The biquaternion instance.</li>
+<li><a href="the-split-biquaternion-material-sector.html">The Split-Biquaternion Material Sector</a>. The product algebra instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Definite and Indefinite Forms of a Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The material sector carries two quadratic forms of different character: the definite form and the norm, which is definite or indefinite according to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-definite-and-indefinite-forms-of-a-material-sector"><strong>The Definite and Indefinite Forms of a Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material sector carries two quadratic forms of different character: the definite form $H^{-}$ and the norm $N^{-}$, which is definite or indefinite according to the signature. This article fixes the sign conventions, writes the opposite forms $P=-H^{-}$ and $-N^{-}$, gives the common sign table, and states what the combinations $H\pm N$ do and do not recover. The general statements use only the two forms; the biquaternion identities are recorded as an instance.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector of dimension $m$, $H$ is positive definite on $A$, and $N$ is a non-degenerate quadratic form. The restrictions are $H^{-}$ and $N^{-}$; they are abbreviated $H$ and $N$ when the sector is clear.</p>
+<h2 id="the-four-forms-on-the-sector">The Four Forms on the Sector</h2>
+<p>On $A^{-}$ the two basic forms give four quadratic functions:
+$$
+H,\qquad P=-H,\qquad N,\qquad -N.
+$$
+$H$ is positive definite; $P=-H$ is negative definite; $N$ has inertia $(p,q)$ on the non-degenerate part and $-N$ has inertia $(q,p)$. There is no further independent form in the general theory. The forms $P$ and $-N$ are obtained by the sign flip and are not new primitives; the names $P$ (plain form) and the biquaternion Krein form $\mathrm{Kr}$ are used when an algebra carries a second involution that identifies them with a fourth product form. On the biquaternion material sector $P=-H$ and $\mathrm{Kr}=-N$; the general construction is <a href="the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>.</p>
+<h2 id="the-sign-table">The Sign Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value on a generic element</th>
+<th>inertia</th>
+<th>null set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>positive definite</td>
+<td>$(m,0)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$P=-H$</td>
+<td>negative definite</td>
+<td>$(0,m)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>indefinite or definite</td>
+<td>$(p,q)$</td>
+<td>null cone $\mathcal N^{-}$</td>
+</tr>
+<tr>
+<td>$-N$</td>
+<td>opposite indefinite or definite</td>
+<td>$(q,p)$</td>
+<td>same null cone</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the biquaternion instance the four forms of the full algebra restrict to $\mathbb B_\Phi$ as
+$$
+H(X)=p_0^{2}+|\vec p|^{2},\quad
+P(X)=-(p_0^{2}+|\vec p|^{2}),\quad
+N(X)=-p_0^{2}+|\vec p|^{2},\quad
+\mathrm{Kr}(X)=p_0^{2}-|\vec p|^{2}=-N(X).
+$$
+Thus the definite pair $(H,P)$ and the indefinite pair $(N,\mathrm{Kr})$ differ by a single sign on the sector. The sign is not an identity on the full algebra: on $\mathbb B_\Psi$ one has $\mathrm{Kr}=N$ and $H=P$, as computed in <a href="the-four-forms-and-their-algebraic-norms.html">The Four Forms and Their Algebraic Norms</a>.</p>
+<h2 id="the-combinations-h-n">The Combinations H ± N</h2>
+<p>The combinations $H+N$ and $H-N$ are quadratic forms on $A^{-}$. If $N$ is a scalar multiple of $H$, say $N=cH$ with $c&gt;0$, then $H+N=(1+c)H$ is positive definite for every $c&gt;0$, while $H-N=(1-c)H$ is positive definite for $c&lt;1$, negative definite for $c&gt;1$, and degenerates at $c=1$. In the indefinite case, $H+N$ and $H-N$ need not have a definite sign and do not in general recover coordinates.</p>
+<p>When $H$ and $N$ are simultaneously diagonalisable with respect to the $H$-inner product, in an orthogonal basis in which both are diagonal,
+$$
+H(x)=\sum x_i^{2},\qquad N(x)=\sum \lambda_i x_i^{2},
+$$
+one has $H+N=\sum(1+\lambda_i)x_i^{2}$ and $H-N=\sum(1-\lambda_i)x_i^{2}$; the eigenspaces of the $H$-self-adjoint operator $T=H^{-1}N$ are the common diagonal blocks, and the two combinations isolate the signs of $1\pm\lambda_i$ rather than the coordinates themselves. To recover individual coordinates one needs a further splitting of the eigenspaces, which is additional data.</p>
+<p>In the biquaternion material sector the forms $H$ and $N$ are already diagonal in the coordinates $(p_0,\vec p)$:
+$$
+H+N=2|\vec p|^{2},\qquad H-N=2p_0^{2}.
+$$
+Thus $H+N$ recovers the vector part and $H-N$ the scalar part up to the factor $2$ and the square; the square roots give $|\vec p|$ and $|p_0|$ with their signs lost. This is the coordinate recovery special to that decomposition, not a general identity. The biquaternion formulas are in <a href="material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>.</p>
+<h2 id="definable-and-indefinite-cases">Definable and Indefinite Cases</h2>
+<ul>
+<li><strong>Positive definite norm.</strong> If $N$ is positive definite on $A^{-}$, then $H$ and $N$ are both positive definite; the null cone is empty; every non-zero element is regular; in the quaternion case only $\Sigma_{11}$ and $\Sigma_{00}$ are non-empty.</li>
+<li><strong>Indefinite norm.</strong> If $N$ has signature $(p,q)$ with $p,q&gt;0$, the null cone is the cone of <a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>, and the two level sets have the hyperboloid topology described there.</li>
+<li><strong>Degenerate restriction.</strong> If $N$ has a non-zero radical on $A^{-}$, replace $A^{-}$ by $A^{-}/\operatorname{rad}(N^{-})$ for the signature statements; the radical is the totally isotropic part and the induced form is non-degenerate.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>On a material sector the two basic forms produce $H$ (positive definite), $P=-H$ (negative definite), $N$ (inertia $(p,q)$) and $-N$ (inertia $(q,p)$). They are sign companions, not four independent structures. The combinations $H\pm N$ recover the positive and negative directions of $N$ relative to $H$ only when the two forms are simultaneously diagonalisable with additional spectral decomposition; in the biquaternion material sector they give $2|\vec p|^{2}$ and $2p_0^{2}$. The definite case has empty null cone; the indefinite case has the hyperboloid level sets and the cone.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>positive definite form on $A^{-}$</td>
+</tr>
+<tr>
+<td>$P=-H$</td>
+<td>negative definite companion</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>norm of inertia $(p,q)$</td>
+</tr>
+<tr>
+<td>$H\pm N$</td>
+<td>combinations; diagonal only in special decompositions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="quadratic-forms-on-a-material-sector.html">Quadratic Forms on a Material Sector</a>. The restrictions and polar forms.</li>
+<li><a href="the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>. Inertia and Sylvester's law.</li>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The level sets of $N$.</li>
+<li><a href="the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>. The indefinite companion and its symmetry.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

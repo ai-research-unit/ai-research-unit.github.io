@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quaternion Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The quaternion algebra with quaternion conjugation is the smallest case of the material-sector theory. Its material sector is the imaginary quaternions, a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quaternion-material-sector"><strong>The Quaternion Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The quaternion algebra $\mathbb H$ with quaternion conjugation is the smallest case of the material-sector theory. Its material sector is the imaginary quaternions, a three-dimensional space on which the algebra norm is positive definite and the reduced polynomial has no non-zero real root; consequently the four strata collapse to two, with no non-zero nilpotents and no non-trivial idempotents. This article records the instance and the explicit products.</p>
+<p><strong>Conventions.</strong> $\mathbb H=\mathbb R e_t+\mathbb R e_x+\mathbb R e_y+\mathbb R e_z$ with $e_x^{2}=e_y^{2}=e_z^{2}=-e_t$ and $e_xe_y=e_z$ cyclically. The involution $\sigma$ is quaternion conjugation $\tilde Q\mapsto\tilde Q^{\natural}=q_te_t-q_xe_x-q_ye_y-q_ze_z$. The algebra norm is $N(\tilde Q)=q_t^{2}+q_x^{2}+q_y^{2}+q_z^{2}$.</p>
+<h2 id="the-two-sectors">The Two Sectors</h2>
+<p>The fixed and anti-fixed subspaces of $\sigma$ are
+$$
+\mathbb H^{+}=\mathbb R e_t,\qquad \mathbb H^{-}=\mathbb R e_x+\mathbb R e_y+\mathbb R e_z=\operatorname{Im}\mathbb H.
+$$
+Thus $A^{+}$ is the scalar line and $A^{-}$ the imaginary vectors, each of dimension $1$ and $3$. The plain product of two imaginary quaternions is
+$$
+xy=-\langle x,y\rangle e_t+x\times y,
+$$
+with scalar part $-\langle x,y\rangle$ and vector part the cross product $x\times y$. For $x\in A^{-}$ the square is
+$$
+x^{2}=-|x|^{2}e_t.
+$$</p>
+<h2 id="the-forms-and-the-strata">The Forms and the Strata</h2>
+<p>On $A^{-}$ one has
+$$
+N(x)=|x|^{2}&gt;0\quad(x\neq0),\qquad P(x)=-|x|^{2}=-N(x),\qquad \tau(x)=0,\qquad \Delta(x)=-4|x|^{2}.
+$$
+Hence the strata are
+$$
+\Sigma_{11}^{-}=\operatorname{Im}\mathbb H\setminus\{0\},\qquad
+\Sigma_{00}^{-}=\{0\},\qquad
+\Sigma_{10}^{-}=\Sigma_{01}^{-}=\varnothing.
+$$
+Every non-zero element of $A^{-}$ is apotent: no central scalar multiple can be nilpotent, idempotent or unipotent, because the roots of $\eta^{2}+|x|^{2}$ are $\pm i|x|$ with non-zero imaginary part. There are no non-zero nilpotents and no non-zero idempotents in $A^{-}$. Since $\mathbb H$ is a division algebra, its only idempotents are $0$ and $e_t$, both fixed by $\sigma$ and hence in $A^{+}$; no scalar multiple of a non-trivial idempotent is anti-fixed, so there are no scaled idempotents in $A^{-}$ either.</p>
+<p>The definite form $H$ restricted to $\operatorname{Im}\mathbb H$ is the Euclidean square $|x|^{2}=N(x)$; the two forms $H$ and $N$ coincide on this sector, and the opposite form is $P=-H=-N$. The Krein companion of $H$ and quaternion conjugation exists already on $\mathbb H$ and has signature $(1,3)$ on the full algebra, but on the material sector it restricts to $-H=-N$ and adds no independent geometry; the biquaternion case of the same construction is <a href="the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>.</p>
+<h2 id="comparison-with-the-biquaternion-material-sector">Comparison with the Biquaternion Material Sector</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>feature</th>
+<th>quaternion $\mathbb H^{-}$</th>
+<th>biquaternion $\mathbb B_\Phi$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real dimension</td>
+<td>$3$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>positive definite</td>
+<td>indefinite signature $(3,1)$</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>$-4|x|^{2}$</td>
+<td>$-4|\vec p|^{2}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$\operatorname{Im}\mathbb H\setminus\{0\}$</td>
+<td>generic open set</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>empty</td>
+<td>punctured line $\mathbb R\,ie_t$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>empty</td>
+<td>punctured light cone</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$\{0\}$</td>
+<td>$\{0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The quaternion case is the definite instance of the general definitions; the biquaternion case is the indefinite one with all four strata. The detailed biquaternion table is <a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata in the Biquaternion Algebra</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>For $\mathbb H$ with quaternion conjugation, $A^{+}=\mathbb R e_t$ and $A^{-}=\operatorname{Im}\mathbb H$. On $A^{-}$, $N=|x|^{2}$, $\Delta=-4|x|^{2}$, and the strata are $\Sigma_{11}^{-}=\operatorname{Im}\mathbb H\setminus\{0\}$, $\Sigma_{00}^{-}=\{0\}$, with the other two empty. The product of two imaginary quaternions is $-\langle x,y\rangle+x\times y$; there are no non-zero idempotents, no non-zero nilpotents, and every non-zero element is apotent.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb H$</td>
+<td>quaternion algebra</td>
+</tr>
+<tr>
+<td>$\mathbb H^{-}$</td>
+<td>imaginary quaternions</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>quaternion norm</td>
+</tr>
+<tr>
+<td>$\Delta=-4|x|^{2}$</td>
+<td>discriminant on the material sector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="quaternion-algebra.html">Quaternion Algebra</a>. The algebra and its product.</li>
+<li><a href="the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>. The general definitions.</li>
+<li><a href="the-strata-on-a-material-sector.html">The Strata on a Material Sector</a>. Restrictions and non-emptiness.</li>
+<li><a href="the-biquaternion-material-sector.html">The Biquaternion Material Sector</a>. The indefinite companion.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

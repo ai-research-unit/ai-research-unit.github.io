@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Signature and the Orthogonal Decomposition — Biquaternion Universe</title>
+  <meta name="description" content="The signature of the norm on the material sector, the orthogonal decomposition of the sector, the hyperbolic planes and the Witt index are the classical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-signature-and-the-orthogonal-decomposition"><strong>The Signature and the Orthogonal Decomposition</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The signature of the norm $N^{-}$ on the material sector, the orthogonal decomposition of the sector, the hyperbolic planes and the Witt index are the classical invariants of the quadratic form. This article collects the statements for $N^{-}$ and their relation to the definite form $H^{-}$, with the standard references in the corpus. It assumes $N^{-}$ non-degenerate; the radical case is reduced by passing to the quotient.</p>
+<p><strong>Conventions.</strong> $V=A^{-}$, $\dim_{\mathbb R}V=m$, and $N$ is a non-degenerate quadratic form on $V$ with polar form $b_N$. An orthogonal basis is a basis $e_i$ with $b_N(e_i,e_j)=0$ for $i\neq j$. The orthogonal complement of a subspace $W$ is $W^{\perp}=\{v\in V:b_N(v,w)=0\ \text{for all}\ w\in W\}$.</p>
+<h2 id="inertia-and-signature">Inertia and Signature</h2>
+<p><strong>Theorem (Sylvester's law of inertia).</strong> There is an orthogonal basis of $V$ in which
+$$
+N(x)=\sum_{i=1}^{p}x_i^{2}-\sum_{j=p+1}^{m}x_j^{2},
+\qquad p+q=m.
+$$
+The pair $(p,q)$ does not depend on the basis; it is the <strong>inertia</strong> of $N$, and $p-q$ is the <strong>signature</strong>. Equivalently, $p$ is the maximal dimension of a subspace on which $N$ is positive definite, and $q$ the maximal dimension on which it is negative definite.</p>
+<p>The inertia of $H^{-}$ is $(m,0)$ because $H$ is positive definite. The inertia of $N^{-}$ is the restriction of the algebra norm to the sector; in the biquaternion instance it is $(3,1)$.</p>
+<h2 id="orthogonal-decomposition">Orthogonal Decomposition</h2>
+<p><strong>Proposition (non-degenerate subspaces).</strong> If $W\subseteq V$ is non-degenerate for $b_N$, then $V=W\oplus W^{\perp}$ and $W^{\perp}$ is non-degenerate. If $W$ is degenerate, then $W\cap W^{\perp}=\operatorname{rad}(W)$ is non-zero and $V\neq W\oplus W^{\perp}$.</p>
+<p>The decomposition into the positive and negative definite parts is not canonical as a pair of subspaces: Sylvester's theorem gives the existence of a decomposition $V=V_{+}\oplus V_{-}$ with $N$ positive on $V_{+}$ and negative on $V_{-}$ of dimensions $p,q$, but the subspaces are not unique. The two numbers $p,q$ are the invariants.</p>
+<p><strong>The hyperbolic plane.</strong> A two-dimensional non-degenerate subspace of signature $(1,1)$ is a <strong>hyperbolic plane</strong>. In a hyperbolic basis $u,v$ with $N(u)=N(v)=0$ and $b_N(u,v)\neq0$, the form is a non-zero multiple of $x_1x_2$. Every non-degenerate real quadratic form of signature $(p,q)$ is an orthogonal sum of $\min(p,q)$ hyperbolic planes and $|p-q|$ definite lines; equivalently, it can also be written as $p$ positive lines and $q$ negative lines. The hyperbolic form and its Witt index are <a href="the-hyperbolic-form-and-the-witt-index.html">The Hyperbolic Form and the Witt Index</a>.</p>
+<h2 id="the-witt-index">The Witt Index</h2>
+<p>A <strong>totally isotropic</strong> subspace is a subspace $W$ with $N|_W=0$ (equivalently $b_N|_W=0$). The <strong>Witt index</strong> of $V$ is the maximal dimension of a totally isotropic subspace. For a non-degenerate real quadratic form of signature $(p,q)$,
+$$
+\operatorname{Wit}(V,N)=\min(p,q).
+$$
+The isotropic cone $\{N=0\}$ is the union of the maximal isotropic subspaces; its topology is <a href="the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>.</p>
+<p><strong>Witt's theorem.</strong> Two isometric subspaces of a non-degenerate quadratic space are carried to each other by an isometry of the whole space; the isometry group is transitive on the maximal isotropic subspaces and on the non-degenerate subspaces of a given type. The orthogonal group and the orbits are <a href="the-orthogonal-group-and-the-orbits-on-the-level-sets.html">The Orthogonal Group and the Orbits on the Level Sets</a>.</p>
+<h2 id="the-two-forms-together">The Two Forms Together</h2>
+<p>The pair $(N^{-},H^{-})$ with $H^{-}$ positive definite defines an $H$-self-adjoint operator $T=(H^{-})^{-1}N^{-}$ when $N^{-}$ is represented by its Gram matrix relative to $H^{-}$. Its eigenvalues are real and its eigenvectors are $H$-orthogonal; the inertia of $N^{-}$ is the number of positive and negative eigenvalues of $T$. Since $T$ is self-adjoint for the positive definite form $H$, the pair is simultaneously diagonalisable over $\mathbb R$ in an $H$-orthogonal basis. The relation of $T$ to the two quadratics and to the sectors is <a href="the-definite-and-indefinite-forms-of-a-material-sector.html">The Definite and Indefinite Forms of a Material Sector</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>A non-degenerate quadratic form $N$ on the material sector has an inertia $(p,q)$ independent of the orthogonal basis; $N$ has signature $p-q$ and is definite exactly when $pq=0$. $H^{-}$ has inertia $(m,0)$. A non-degenerate subspace splits its orthogonal complement; a hyperbolic plane has signature $(1,1)$; the Witt index of a real form of signature $(p,q)$ is $\min(p,q)$. The pair $(N,H)$ defines the $H$-self-adjoint operator $T=H^{-1}N$ whose positive and negative eigenvalues count the inertia.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(p,q)$</td>
+<td>inertia of $N$</td>
+</tr>
+<tr>
+<td>$p-q$</td>
+<td>signature</td>
+</tr>
+<tr>
+<td>$W^{\perp}$</td>
+<td>orthogonal complement for $b_N$</td>
+</tr>
+<tr>
+<td>$\operatorname{Wit}(V,N)$</td>
+<td>Witt index</td>
+</tr>
+<tr>
+<td>$T=H^{-1}N$</td>
+<td>$H$-self-adjoint operator of the pair</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="real-forms-and-the-signature.html">Real Forms and the Signature</a>. Classification of real forms by inertia.</li>
+<li><a href="the-hyperbolic-form-and-the-witt-index.html">The Hyperbolic Form and the Witt Index</a>. Hyperbolic planes and Witt index.</li>
+<li><a href="quadratic-forms-on-a-material-sector.html">Quadratic Forms on a Material Sector</a>. Restrictions and radicals.</li>
+<li><a href="the-orthogonal-group-and-the-orbits-on-the-level-sets.html">The Orthogonal Group and the Orbits on the Level Sets</a>. Witt's theorem and the orbits.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Orthogonal Group and the Orbits on the Level Sets — Biquaternion Universe</title>
+  <meta name="description" content="For a non-degenerate quadratic form on the material sector of signature, the group of linear isometries acts on the level sets of. Witt&#x27;s theorem…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-orthogonal-group-and-the-orbits-on-the-level-sets"><strong>The Orthogonal Group and the Orbits on the Level Sets</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a non-degenerate quadratic form $N$ on the material sector $A^{-}$ of signature $(p,q)$, the group of linear isometries acts on the level sets of $N$. Witt's theorem classifies the orbits: on the non-zero null cone there is one orbit, and on each non-zero hyperboloid $N=c$ there is one orbit. This article collects the group, the reflection theorem, the orbits and the relation to hyperbolic pairs; it complements <a href="the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a> and <a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>.</p>
+<p><strong>Conventions.</strong> $V=A^{-}$, $\dim_{\mathbb R}V=m$, $N$ a non-degenerate quadratic form of inertia $(p,q)$ with polar form $b$. The <strong>orthogonal group</strong> is
+$$
+\mathrm O(V,N)=\{g\in\mathrm{GL}(V):N(gx)=N(x)\ \text{for all}\ x\in V\}.
+$$
+The positive definite form $H^{-}$ has its own orthogonal group $\mathrm O(V,H)$, compact of dimension $m(m-1)/2$; the two groups are distinct unless $N$ is proportional to $H^{-}$.</p>
+<h2 id="reflections-and-generation">Reflections and Generation</h2>
+<p>For $v\in V$ with $N(v)\neq0$, the <strong>reflection</strong> in the hyperplane $v^{\perp}$ is
+$$
+s_v(x)=x-\frac{2b(x,v)}{N(v)}v.
+$$
+It is an isometry of $N$ with $\det s_v=-1$ and $s_v^{2}=1$.</p>
+<p><strong>Theorem (Cartan–Dieudonné).</strong> Every isometry $g\in\mathrm O(V,N)$ is a product of at most $m$ reflections $s_v$ with $N(v)\neq0$.</p>
+<p><strong>Corollary (components).</strong> The determinant $\det:\mathrm O(V,N)\to\{\pm1\}$ is a homomorphism onto $\{\pm1\}$. The identity component is
+$$
+\mathrm O^{0}(V,N)=\mathrm{SO}(V,N)=\{g\in\mathrm O(V,N):\det g=1\}.
+$$
+If $N$ is definite, $\mathrm O(V,N)$ has two connected components. If $N$ is indefinite with $p,q&gt;0$, then $\mathrm O(V,N)$ has four connected components, distinguished by $\det g$ and by the sign of the action on the two isotropic flags; the identity component is the connected group $\mathrm{SO}^{0}(p,q)$.</p>
+<h2 id="witts-theorem-and-the-orbits">Witt's Theorem and the Orbits</h2>
+<p><strong>Theorem (Witt).</strong> Let $U,W\subseteq V$ be subspaces and let $\phi:U\to W$ be a linear isomorphism with $N(\phi(x))=N(x)$ for all $x\in U$. Then $\phi$ extends to an isometry $g\in\mathrm O(V,N)$.</p>
+<p><strong>Corollary (orbits on vectors).</strong> Let $S_{c}=\{x\in V:N(x)=c\}$ for $c\in\mathbb R$.</p>
+<ul>
+<li>If $c\neq0$, then $\mathrm O(V,N)$ acts transitively on $S_c$; more precisely, for any $x,y$ with $N(x)=N(y)\neq0$ there is $g\in\mathrm O(V,N)$ with $gx=y$. The stabiliser of a non-isotropic vector is isomorphic to $\mathrm O(V\cap x^{\perp})$, of inertia $(p-1,q)$ if $x$ is positive and $(p,q-1)$ if $x$ is negative.</li>
+<li>If $c=0$ and $x,y\neq0$, then $\mathrm O(V,N)$ acts transitively on the non-zero null cone $\mathcal N\setminus\{0\}$. The stabiliser of a null vector is the parabolic subgroup preserving the isotropic line $\mathbb R x$.</li>
+<li>If $c=0$, the origin is a fixed point; the orbits on $\mathcal N$ are $\{0\}$ and $\mathcal N\setminus\{0\}$.</li>
+</ul>
+<p><strong>Hyperbolic pairs.</strong> A pair $(u,v)$ with $N(u)=N(v)=0$ and $b(u,v)\neq0$ is a <strong>hyperbolic pair</strong>. Witt's theorem implies that $\mathrm O(V,N)$ acts transitively on the hyperbolic pairs with a fixed value of $b(u,v)$, and that every maximal totally isotropic subspace of dimension $r=\min(p,q)$ is carried to every other. The orthogonal complement of a maximal isotropic subspace is a maximal isotropic subspace paired with it; the resulting decomposition $V=U\oplus U'\oplus W$ with $U,U'$ maximal isotropic and $W$ anisotropic of dimension $|p-q|$ is the <strong>Witt decomposition</strong>. The hyperbolic form and the Witt index are <a href="the-hyperbolic-form-and-the-witt-index.html">The Hyperbolic Form and the Witt Index</a>.</p>
+<h2 id="the-level-sets-and-their-topology">The Level Sets and their Topology</h2>
+<p>The non-zero level sets are the hyperboloids:
+- $S_c$ for $c&gt;0$ is diffeomorphic to $S^{p-1}\times\mathbb R^{q}$ when $p&gt;0$, and is empty when $p=0$;
+- $S_c$ for $c&lt;0$ is diffeomorphic to $S^{q-1}\times\mathbb R^{p}$ when $q&gt;0$, and is empty when $q=0$;
+- $S_0\setminus\{0\}$ is diffeomorphic to $S^{p-1}\times S^{q-1}\times\mathbb R_{&gt;0}$ when $p,q&gt;0$, and is empty otherwise.</p>
+<p>The topology of the null cone and its link are <a href="the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>. The action of the orthogonal group on these level sets is the standard action of $\mathrm O(p,q)$ on the hyperboloids; the orbits coincide with the connected level sets only for the definite case, while for the indefinite case the connected components of a hyperboloid are the orbits of the identity component $\mathrm{SO}^{0}(p,q)$.</p>
+<h2 id="the-orthogonal-group-and-the-congruence-group">The Orthogonal Group and the Congruence Group</h2>
+<p>The congruence action of <a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a> is $x\mapsto gx\sigma(g)$ with $g$ invertible and $|N(g)|=1$; it acts on $A$ by algebra congruences and preserves $N$ if $N$ is multiplicative. The orthogonal group of this article is the group of linear maps $x\mapsto gx$ that preserve the quadratic form $N$ on the vector space $A^{-}$; it need not come from algebra congruences. For a multiplicative $N$, every congruence with $|N(g)|=1$ restricts to an isometry of $N$ on $A^{-}$, giving a homomorphism $G_N\to\mathrm O(A^{-},N)$; its image is the algebraic subgroup of <a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>, generally strictly smaller than the full orthogonal group.</p>
+<h2 id="summary">Summary</h2>
+<p>For a non-degenerate $N$ of inertia $(p,q)$ on the material sector, $\mathrm O(V,N)$ is generated by reflections and has two components when $N$ is definite and four when $N$ is indefinite with $p,q&gt;0$. Witt's theorem gives transitivity on each non-zero level set $N=c$ and on the non-zero null cone; the stabilisers are the orthogonal groups of the orthogonal complements. The action is transitive on maximal isotropic subspaces and on hyperbolic pairs of fixed pairing. The level sets are hyperboloids (spheres times affine spaces), and the non-zero null cone is $S^{p-1}\times S^{q-1}\times\mathbb R_{&gt;0}$ when $p,q&gt;0$. The orthogonal group of the vector space is generally larger than the image of the algebra's congruence group.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm O(V,N)$</td>
+<td>linear isometries of $N$</td>
+</tr>
+<tr>
+<td>$\mathrm{SO}(V,N)$</td>
+<td>determinant-one subgroup</td>
+</tr>
+<tr>
+<td>$s_v$</td>
+<td>reflection in $v^{\perp}$</td>
+</tr>
+<tr>
+<td>$S_c$</td>
+<td>level set $\{N=c\}$</td>
+</tr>
+<tr>
+<td>$\mathcal N$</td>
+<td>null cone $\{N=0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>. Inertia, Witt index and hyperbolic planes.</li>
+<li><a href="the-hyperbolic-form-and-the-witt-index.html">The Hyperbolic Form and the Witt Index</a>. Hyperbolic pairs and maximal isotropic subspaces.</li>
+<li><a href="the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>. The level sets and their components.</li>
+<li><a href="the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>. The cone and its link.</li>
+<li><a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>. The algebraic subgroup.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
