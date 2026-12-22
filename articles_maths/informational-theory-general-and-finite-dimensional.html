@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informational Theory: The General and the Finite-Dimensional Cases — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead of the category Informational Theory in Part V. The category has two wings. The general wing is the classical Shannon/asymptotic theory…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="informational-theory-the-general-and-the-finite-dimensional-cases"><strong>Informational Theory: The General and the Finite-Dimensional Cases</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead of the category <strong>Informational Theory</strong> in Part V. The category has two wings. The <strong>general wing</strong> is the classical Shannon/asymptotic theory of finite alphabets, probability spaces and measure-preserving systems; its lead is <a href="information-theory-entropy-rate-and-capacity.html">Classical Information Theory: Entropy, Rate and Capacity</a>. The <strong>finite-dimensional wing</strong> is the theory of the informational sector $A^{+}$ of a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ with the canonical positive trace $\tau$; its lead is <a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>.</p>
+<p><strong>Scope and division of labour.</strong> The first wing is Shannon's theory and its asymptotic refinements. The second is the algebraic core — states, effects, channels, registers, entropy, protocols — stated for $A$ and specialised to the matrix, quaternion and biquaternion instances. Neither wing imports physics: no physical Born rule, Hamiltonian, dynamics or spacetime enters as a hypothesis. The general-dimension theorem articles (Schmidt decomposition, MUB/Kochen–Specker, no-cloning/no-deleting in general dimension, Bell operator bounds) are physics-owned and are cited only. The sibling categories of Part V are <a href="material-theory-the-material-sector-forms-and-strata.html">Material Theory: The Material Sector, Forms and Strata</a>, which treats the anti-fixed sector $A^{-}$, and <a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a>, which treats the pair $(A^{+},A^{-})$; neither defines a state, a channel or an entropy.</p>
+<h2 id="the-two-generalities">The Two Generalities</h2>
+<p><strong>General-classical.</strong> The object is a finite alphabet, a probability space or a measure-preserving system. The quantities are Shannon entropy, mutual information and capacity; the theorems are source coding, the noisy-channel coding theorem, large deviations and the entropy methods. The articles under <em>General Theory</em> are this wing.</p>
+<p><strong>General-finite-dimensional.</strong> The object is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$, equivalently a finite-dimensional semisimple complex $*$-algebra with a positive involution. By the finite-dimensional Wedderburn–Artin theorem
+$$
+A\cong\bigoplus_i M_{n_i}(\mathbb C).
+$$
+Write
+$$
+A^{+}=\{a\in A:a^{*}=a\},\qquad
+C_+=\Bigl\{\sum_j a_j^{*}a_j\Bigr\}\subset A^{+},
+$$
+for the <strong>informational sector</strong> and its positive cone, and fix the canonical positive trace $\tau:A\to\mathbb C$, $\tau(ab)=\tau(ba)$, $\tau(a^{*}a)&gt;0$ for $a\neq0$. A <strong>state</strong> is $\rho\in A^{+}$ with $\tau(\rho)=1$; the <strong>entropy</strong> is $S(\rho)=-\tau(\rho\log\rho)$, with $0\log0=0$. The standing hypothesis of the quantum layer is that $A$ contains a block $M_n(\mathbb C)$ with $n\ge2$; the commutative case is the classical wing. The real-type variants allow blocks $M_n(\mathbb R)$, $M_n(\mathbb C)$ as a real algebra, or $M_n(\mathbb H)$.</p>
+<p><strong>Conventions.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Convention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entropy base</td>
+<td>Nats in the finite-dimensional wing; bits are $S/\ln2$; every display names the base when it is not the article's default</td>
+</tr>
+<tr>
+<td>State</td>
+<td>Positive element $\rho\in A^{+}$ with $\tau(\rho)=1$</td>
+</tr>
+<tr>
+<td>Trace</td>
+<td>Canonical positive trace $\tau$; the matrix trace in the matrix instances, $2\,\mathrm{Sc}$ in the biquaternion instance</td>
+</tr>
+<tr>
+<td>Channel</td>
+<td>Completely positive trace-preserving map $\mathcal E$ between finite-dimensional $\mathrm{C}^{*}$-algebras</td>
+</tr>
+<tr>
+<td>Relative entropy</td>
+<td>Umegaki form $D(\rho\|\sigma)=\tau\bigl(\rho(\log\rho-\log\sigma)\bigr)$</td>
+</tr>
+<tr>
+<td>Informational sector</td>
+<td>$A^{+}$, the fixed space of the involution</td>
+</tr>
+<tr>
+<td>Classical case</td>
+<td>A commutative algebra of functions on a finite set; Shannon entropy in bits</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-finite-dimensional-wing">The Finite-Dimensional Wing</h2>
+<p>The wing has eight subheadings in the menu. <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a> defines $A^{+}$, the Hermitian decomposition, the positive cone, the order unit and the spectral resolution. <a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a> treats states, purity, the extreme points and the rank-one projections. <a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a> and <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a> treat effects, POVMs, Naimark dilation, completely positive maps, Kraus forms, Choi rank and Stinespring dilation. <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a> treats tensor powers, partial trace, reduced states and entanglement. <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>, <a href="entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a> and <a href="accessible-information-the-holevo-bound-and-discord.html">Accessible Information: The Holevo Bound and Discord</a> treat entropy, the inequalities, the Holevo bound and discord. <a href="information-protocols-no-cloning-teleportation-and-error-correction.html">Information Protocols: No-Cloning, Teleportation and Error Correction</a> treats the algebraic protocols. <a href="information-thermodynamics-erasure-work-and-the-demon.html">Information Thermodynamics: Erasure, Work and the Demon</a> treats erasure, work and the record ledger. <a href="entropy-rates-and-tensor-powers-on-an-informational-sector.html">Entropy Rates and Tensor Powers on an Informational Sector</a> and <a href="finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html">The Finite-Dimensional Lifts of the Classical Asymptotic Theorems</a> treat the asymptotic side. The instances are <a href="the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>, <a href="the-informational-sector-of-the-quaternions-and-split-quaternions.html">The Informational Sector of the Quaternions and Split Quaternions</a> and <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>.</p>
+<p><strong>Relation to Part VIII.</strong> The biquaternion series <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a> is the instance at
+$$
+A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C),\qquad
+A^{+}=\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C),\qquad
+\tau=2\,\mathrm{Sc}.
+$$
+Every finite-dimensional general article above has the biquaternion article as its specialisation; the biquaternion series is the minimal complex instance.</p>
+<h2 id="summary">Summary</h2>
+<p>The category has a classical wing and a finite-dimensional algebraic wing. The classical wing is Shannon/asymptotic; the finite-dimensional wing is the theory of $A^{+}$ inside a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ with its canonical trace, in the quantum case with a block $M_n(\mathbb C)$, $n\ge2$. The biquaternion series is the instance $\mathbb B=M_2(\mathbb C)$.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="information-theory-entropy-rate-and-capacity.html">Classical Information Theory: Entropy, Rate and Capacity</a>. The classical lead, in bits.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>. The finite-dimensional lead.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>, <a href="states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a>. The algebraic prerequisites.</li>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The biquaternion instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

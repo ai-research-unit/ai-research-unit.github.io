@@ -82,7 +82,7 @@ T:\mathbb B_\Psi\longrightarrow\mathbb B_\Psi
 $$
 that is trace preserving,
 $$
-2\,\mathrm{Sc}\bigl(T(Q)\bigr)=2\,\mathrm{Sc}(Q)\qquad(Q\in\mathbb B_\Psi),
+2\,\mathrm{Sc}\bigl(T(\tilde Q)\bigr)=2\,\mathrm{Sc}(\tilde Q)\qquad(\tilde Q\in\mathbb B_\Psi),
 $$
 and is the restriction to $\mathbb B_\Psi$ of a completely positive map of the ambient algebra: its unique complex-linear extension
 $$
@@ -90,7 +90,7 @@ $$
 \mathcal E(A+iC)=T(A)+iT(C)\quad(A,C\in\mathbb B_\Psi),
 $$
 is completely positive, that is, for every $m\ge1$, $\mathcal E\otimes\mathrm{id}_{M_m(\mathbb C)}$ maps positive elements of $\mathbb B\otimes M_m(\mathbb C)$ to positive elements.</p>
-<p><strong>The extension is unique and $*$-preserving.</strong> Since $\mathbb B=\mathbb B_\Psi\oplus i\mathbb B_\Psi$, every element of $\mathbb B$ is uniquely $A+iC$ with $A,C\in\mathbb B_\Psi$. The map $\mathcal E$ above is the unique complex-linear extension of $T$; it commutes with ${}^{*}$, maps $\mathbb B_\Psi$ into itself and $\mathbb B_\Phi=i\mathbb B_\Psi$ into itself, and is trace preserving on all of $\mathbb B$. The Kraus, Choi and Stinespring theorems below are statements about this extension, with Kraus operators $M_l\in\mathbb B$. Positivity on $\mathbb B_\Psi$ alone is not enough: in the declared matrix display the transpose $T(Q)=Q^{\mathsf T}$ on $\mathbb B_\Psi$ is positive and trace preserving, but its complex-linear extension is the transpose map on $\mathbb B\cong M_2(\mathbb C)$, which is not completely positive.</p>
+<p><strong>The extension is unique and $*$-preserving.</strong> Since $\mathbb B=\mathbb B_\Psi\oplus i\mathbb B_\Psi$, every element of $\mathbb B$ is uniquely $A+iC$ with $A,C\in\mathbb B_\Psi$. The map $\mathcal E$ above is the unique complex-linear extension of $T$; it commutes with ${}^{*}$, maps $\mathbb B_\Psi$ into itself and $\mathbb B_\Phi=i\mathbb B_\Psi$ into itself, and is trace preserving on all of $\mathbb B$. The Kraus, Choi and Stinespring theorems below are statements about this extension, with Kraus operators $M_l\in\mathbb B$. Positivity on $\mathbb B_\Psi$ alone is not enough: in the declared matrix display the transpose $T(\tilde Q)=\tilde Q^{\mathsf T}$ on $\mathbb B_\Psi$ is positive and trace preserving, but its complex-linear extension is the transpose map on $\mathbb B\cong M_2(\mathbb C)$, which is not completely positive.</p>
 <p><strong>Proposition.</strong> A channel sends states to states. Moreover,
 $$
 \mathcal E(e_t)=e_t
@@ -131,7 +131,7 @@ so $V$ is an isometry. Tracing the environment gives $\sum_lM_l\tilde QM_l^*=\ma
 <p><strong>Theorem.</strong> The following are equivalent:</p>
 <ol>
 <li>$\mathcal E$ has Kraus rank one;</li>
-<li>$\mathcal E(\tilde Q)=U\tilde QU^*$ for a $*$-unitary $U\in\mathbb B$;</li>
+<li>$\mathcal E(\tilde Q)=\tilde U\tilde Q\tilde U^*$ for a $*$-unitary $\tilde U\in\mathbb B$;</li>
 <li>$\mathcal E$ is a $*$-automorphism of $\mathbb B$;</li>
 <li>$\mathcal E$ preserves purity, spectrum and entropy for every state.</li>
 </ol>
@@ -148,14 +148,14 @@ $$
 E_N(\tilde Q)=\tilde Q\quad(\tilde Q\in N),\qquad E_N(e_t)=e_t,\qquad E_N(E_N(\tilde Q))=E_N(\tilde Q).
 $$
 It is unital and idempotent.</p>
-<p><strong>Example (pinching).</strong> Let $P\in\mathbb B_\Psi$ be a projection and $Q=e_t-P$. Then
+<p><strong>Example (pinching).</strong> Let $\tilde Q\in\mathbb B_\Psi$ be a projection and $\tilde Q_1=e_t-\tilde Q$. Then
 $$
-\Delta_P(\tilde Q)=P\tilde QP+Q\tilde QQ
+\Delta_{\tilde Q}(\tilde Q_2)=\tilde Q\tilde Q_2\tilde Q+\tilde Q_1\tilde Q_2\tilde Q_1
 $$
-is the <strong>pinching</strong> onto $\{P,Q\}$. It is the conditional expectation onto the commutative algebra $\mathbb C P\oplus\mathbb C Q$, a channel of Kraus rank at most two, and it is unital. For a rank-one $P$ in the Peirce basis it is the dephasing channel in the direction of $P$.</p>
+is the <strong>pinching</strong> onto $\{\tilde Q,\tilde Q_1\}$. It is the conditional expectation onto the commutative algebra $\mathbb C P\oplus\mathbb C \tilde Q$, a channel of Kraus rank at most two, and it is unital. For a rank-one $\tilde Q$ in the Peirce basis it is the dephasing channel in the direction of $P$.</p>
 <p><strong>Example (reset channel).</strong> Fix a rank-one Hermitian idempotent $P_0$. Put
 $$
-\mathcal R_{P_0}(\tilde Q)=P_0\,2\,\mathrm{Sc}(\tilde Q).
+\mathcal R_{\tilde Q_0}(\tilde Q_2)=\tilde Q_0\,2\,\mathrm{Sc}(\tilde Q_2).
 $$
 Let $P_1$ be an orthogonal rank-one Hermitian idempotent and let $U_{01}\in P_0\mathbb B P_1$ be a corner unit with $U_{01}U_{01}^*=P_0$ and $U_{01}^*U_{01}=P_1$. The Kraus operators are
 $$
@@ -186,22 +186,22 @@ $$
 $$
 For $t=1$ the rank is one and $\mathcal D_1=\mathrm{id}$ is unitary. For $0\le t&lt;1$ all four eigenvalues are positive, so the Kraus rank is four. At $t=1/2$ the eigenvalues are $5/4$ and $1/4$ (three times), all positive.</p>
 <h3 id="dephasing-or-pinching-channel">Dephasing or Pinching Channel</h3>
-<p>Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis and put
+<p>Let $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis and put
 $$
-\Delta(\tilde Q)=\widetilde\Pi_{\mathrm{id},++}\tilde Q\widetilde\Pi_{\mathrm{id},++} +\widetilde\Pi_{\mathrm{id},--}\tilde Q\widetilde\Pi_{\mathrm{id},--}.
+\Delta(\tilde Q)=\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},++} +\tilde\Pi_{\mathrm{id},--}\tilde Q\tilde\Pi_{\mathrm{id},--}.
 $$
-Its Kraus operators are $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$, so its Kraus rank is two. It is unital and idempotent, and it is a conditional expectation. In Bloch coordinates it maps
+Its Kraus operators are $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$, so its Kraus rank is two. It is unital and idempotent, and it is a conditional expectation. In Bloch coordinates it maps
 $$
 \frac12(e_t+i\vec r\cdot\mathbf e)\longmapsto
 \frac12\bigl(e_t+i(\vec r\cdot\vec n)\,\vec n\cdot\mathbf e\bigr),
 $$
 where $\vec n$ is the direction of the Peirce basis: the transverse components are erased.</p>
 <h3 id="partial-dephasing-and-the-loss-of-idempotency">Partial Dephasing and the Loss of Idempotency</h3>
-<p>Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be an orthogonal pair of rank-one Hermitian idempotents with $\widetilde\Pi_{\mathrm{id},++}+\widetilde\Pi_{\mathrm{id},--}=e_t$, and let $\Delta$ be the pinching of the preceding subsection. For $0\le p\le1$ define
+<p>Let $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ be an orthogonal pair of rank-one Hermitian idempotents with $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$, and let $\Delta$ be the pinching of the preceding subsection. For $0\le p\le1$ define
 $$
 \Xi_p=(1-p)\,\mathrm{id}+p\,\Delta.
 $$
-It is a channel, being a convex combination of channels, with Kraus operators $\sqrt{1-p}\,e_t$, $\sqrt p\,\widetilde\Pi_{\mathrm{id},++}$ and $\sqrt p\,\widetilde\Pi_{\mathrm{id},--}$. In Bloch coordinates along the axis of the pair it keeps the longitudinal component and multiplies the transverse component by $1-p$:
+It is a channel, being a convex combination of channels, with Kraus operators $\sqrt{1-p}\,e_t$, $\sqrt p\,\tilde\Pi_{\mathrm{id},++}$ and $\sqrt p\,\tilde\Pi_{\mathrm{id},--}$. In Bloch coordinates along the axis of the pair it keeps the longitudinal component and multiplies the transverse component by $1-p$:
 $$
 \frac12(e_t+i\vec r\cdot\mathbf e)\longmapsto
 \frac12\bigl(e_t+i((1-p)\vec r_\perp+\vec r_\parallel)\cdot\mathbf e\bigr).
@@ -214,14 +214,14 @@ because $(1-p)^2=1-(2p-p^2)$ and $\Delta^2=\Delta$. Hence $\Xi_p$ is idempotent 
 <h3 id="covariant-channels-and-the-mixture-family">Covariant Channels and the Mixture Family</h3>
 <p>A channel $\mathcal E$ is <strong>covariant</strong> under $*$-unitary conjugation when
 $$
-\mathcal E(U\tilde QU^*)=U\mathcal E(\tilde Q)U^*
-\qquad(U^*U=UU^*=e_t).
+\mathcal E(\tilde U\tilde Q\tilde U^*)=\tilde U\mathcal E(\tilde Q)\tilde U^*
+\qquad(\tilde U^*\tilde U=\tilde U\tilde U^*=e_t).
 $$
 For real $f$ define
 $$
 \mathcal E_f(\tilde Q)=(1-f)\tilde Q+f\,\operatorname{Sc}(\tilde Q)e_t.
 $$
-It is trace preserving, unital, and covariant, because $\operatorname{Sc}(U\tilde QU^*)=\operatorname{Sc}(\tilde Q)$. On a normalised state it is the mixture with the maximally mixed state:
+It is trace preserving, unital, and covariant, because $\operatorname{Sc}(\tilde U\tilde Q\tilde U^*)=\operatorname{Sc}(\tilde Q)$. On a normalised state it is the mixture with the maximally mixed state:
 $$
 \mathcal E_f(\tilde\rho)=(1-f)\tilde\rho+f\,\frac{e_t}{2}.
 $$
@@ -235,7 +235,7 @@ Therefore:
 - the mixture reading holds for $0\le f\le1$.</p>
 <p>The Choi rank is $1$ at $f=0$ and $4$ for every $0&lt;f&lt;\tfrac43$ with $f\ne1$; at $f=1$ the Choi matrix is $\tfrac12 I_4$ and the rank is $4$, and at the complete-positivity boundary $f=\tfrac43$ it is $3$. The channel leaves the reversible class at the first step and does not interpolate in rank. The covariance argument selects the family; complete positivity, positivity and the mixture reading cut it to the three nested segments above.</p>
 <h3 id="what-is-conserved">What Is Conserved</h3>
-<p>A unitary channel $\mathcal U(\tilde\rho)=U\tilde\rho U^*$ preserves the spectrum, hence purity, the biquaternion norm and the von Neumann entropy of every state. An arbitrary CPTP channel preserves neither purity nor entropy: the reset channel sends every state to a pure state and the pinching can raise entropy on some states and leave it unchanged on others. The monotone quantity under every channel is the relative entropy of <em>Informational Theory on Biquaternions: States, Entropy and Relative Entropy</em>, not the Shannon or von Neumann entropy. Thus "conservation of information" in the biquaternion setting means invariance of the spectrum and norm under $*$-unitary conjugation; it is not conservation of entropy under general channels.</p>
+<p>A unitary channel $\mathcal U(\tilde\rho)=\tilde U\tilde\rho\tilde U^*$ preserves the spectrum, hence purity, the biquaternion norm and the von Neumann entropy of every state. An arbitrary CPTP channel preserves neither purity nor entropy: the reset channel sends every state to a pure state and the pinching can raise entropy on some states and leave it unchanged on others. The monotone quantity under every channel is the relative entropy of <em>Informational Theory on Biquaternions: States, Entropy and Relative Entropy</em>, not the Shannon or von Neumann entropy. Thus "conservation of information" in the biquaternion setting means invariance of the spectrum and norm under $*$-unitary conjugation; it is not conservation of entropy under general channels.</p>
 <h3 id="reset-channel">Reset Channel</h3>
 <p>For $P_0$ as above, $\mathcal R_{P_0}$ has Kraus rank two and Choi eigenvalues $1$ and $1$ (its Kraus operators are two corner matrix units in a declared Peirce basis). It is non-unital and sends every state to $P_0$.</p>
 <h2 id="the-operational-staterecord-divide">The Operational State–Record Divide</h2>
@@ -259,7 +259,7 @@ Therefore:
 </thead>
 <tbody>
 <tr>
-<td>unitary $U \tilde Q U^*$</td>
+<td>unitary $\tilde U \tilde Q \tilde U^*$</td>
 <td style="text-align: right;">$1$</td>
 <td>yes</td>
 <td>one eigenvalue $2$</td>
@@ -291,6 +291,7 @@ Therefore:
 <li><a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>. The general CP-map theory behind Kraus and Choi.</li>
 <li><a href="the-conditional-expectation-operator.html">The Conditional Expectation Operator</a>. Unital idempotent maps.</li>
 <li><a href="the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra">The Biquaternion Algebra as a JB-Algebra</a>. Positive cone and spectral normal form.</li>
+<li><a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>. The general finite-dimensional upstream.</li>
 </ul>
       </div>
     </main>

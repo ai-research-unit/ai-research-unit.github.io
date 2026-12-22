@@ -169,19 +169,12 @@ $$</p>
 e_+=\tilde Q_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad e_-=e_t-\tilde Q_{\mathrm{id}},
 $$</p>
 <p>with $\tilde Qe_+=\alpha\,e_+$, $\tilde Qe_-=0$, $e_+^2=e_+$, $e_-^2=e_-$, $e_+e_-=0$, $e_++e_-=e_t$.</p>
-<p><strong>Adapted Peirce decomposition.</strong> Relative to the pair $(e_+,e_-)$ the Peirce form is diagonal:</p>
-<p>$$
-e_+\tilde Qe_+=\alpha\,e_+,\qquad
-e_+\tilde Qe_-=0,\qquad
-e_-\tilde Qe_+=0,\qquad
-e_-\tilde Qe_-=0.
-$$</p>
-<p>The decomposition is a two-term writing with one coefficient zero, not a one-term writing: $e_-$ is present and non-trivial, although its coefficient vanishes. It is unique, because the spectral idempotents of an element with distinct eigenvalues are unique. This is the exact contrast with $\Sigma_{00}\setminus\{0\}$, where no Peirce decomposition relative to $\tilde Q$ exists.</p>
+<p><strong>The spectral pair.</strong> The spectral idempotents $e_+=\tilde Q_{\mathrm{id}}$, $e_-=\tilde Q_{\mathrm{id}}'$ are non-trivial, and the coefficients $(\alpha,0)$ are distinct.</p>
 <p><strong>The spectral decomposition.</strong> The eigenvalues are $\lambda_+=\alpha=2Q_t$ and $\lambda_-=0$, distinct, and
 $$
 \tilde Q=\alpha\,e_++0\cdot e_-,\qquad e_+=\tilde Q_{\mathrm{id}},\quad e_-=\tilde Q_{\mathrm{id}}'.
 $$
-The writing has two terms with one coefficient vanishing: it is not the one-term writing $\alpha\,e_+$, because $e_-$ is present and non-trivial. It is unique. An eigenbasis exists, since $B^2\neq0$; the construction in full generality is in <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Eigenbasis</em>, and its specialisation to $\Sigma_{11}$ is in <em>The Regular Radial Stratum: Apotent Elements</em>, §<em>The Eigenbasis, the Nilpotents, and the Peirce Corners</em>.</p>
+The writing has two terms with one coefficient vanishing: it is not the one-term writing $\alpha\,e_+$, because $e_-$ is present and non-trivial. It is unique. An eigenbasis exists, since $B^2\neq0$; the construction in full generality is in <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Eigenbasis</em>.</p>
 <p><strong>Powers.</strong> For $n\geq1$, $\tilde Q^n=\alpha^n e_+$, and the polynomial calculus reads $f(\tilde Q)=f(\alpha)e_++f(0)e_-=f(\alpha)\tilde Q_{\mathrm{id}}+f(0)\tilde Q_{\mathrm{id}}'$. There is no inverse, since $\langle\tilde Q\rangle_{\natural}=0$; the image of the eigenvalue map on the stratum is the set of pairs $(\alpha,0)$ with $\alpha\neq0$, so it is not surjective onto $\mathbb{C}^\times\times\mathbb{C}^\times$.</p>
 <p><strong>Centraliser.</strong> The centraliser is the plane</p>
 <p>$$
@@ -200,7 +193,7 @@ $$</p>
 <p>$$
 A(\tilde Q)\cap B(\tilde Q)=\mathbb{B}_{--}=\mathbb{C}\tilde Q_{\mathrm{id}}',
 $$</p>
-<p>the line of the <strong>kernel projector</strong> $e_-=\tilde Q_{\mathrm{id}}'$, which is the eigenspace of the eigenvalue $0$ and satisfies $e_-\tilde Q=\tilde Qe_-=0$. The line of $\tilde Q$ lies in neither annihilator, since $\tilde Q^2=\alpha\tilde Q\neq0$. In this stratum the annihilators are built from the Peirce lines of the spectral decomposition; in $\Sigma_{00}$ they are the two planes through $\tilde Q$ itself.</p>
+<p>the line of the <strong>kernel projector</strong> $e_-=\tilde Q_{\mathrm{id}}'$, which is the eigenspace of the eigenvalue $0$ and satisfies $e_-\tilde Q=\tilde Qe_-=0$. The line of $\tilde Q$ lies in neither annihilator, since $\tilde Q^2=\alpha\tilde Q\neq0$. In this stratum the annihilators are built from the corners of the spectral decomposition; in $\Sigma_{00}$ they are the two planes through $\tilde Q$ itself.</p>
 <p><strong>Conjugation.</strong> From $\tilde X\tilde Q=0\iff\tilde Q^{\natural}\tilde X^{\natural}=0$,</p>
 <p>$$
 A(\tilde Q)^{\natural}=B(\tilde Q^{\natural}).
@@ -211,119 +204,8 @@ $$</p>
 L_{\tilde Q}^2=\alpha\,L_{\tilde Q}=2Q_tL_{\tilde Q},\qquad R_{\tilde Q}^2=2Q_tR_{\tilde Q}.
 $$</p>
 <p>Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}\mathbb{B}$, and kernels the two annihilator planes. They are <strong>not</strong> square-zero, in contrast with $\Sigma_{00}$: the element is a zero divisor, but its multiplication is a projection up to scale, not a nilpotent operator.</p>
-<h2 id="peirce-data">Peirce Data</h2>
-<p><strong>The Peirce decomposition relative to $\tilde Q$ exists and is unique. It has two non-trivial idempotents and one vanishing coefficient: the $2\times2$ Peirce matrix of $\tilde Q$ on the two idempotents is $\operatorname{diag}(\alpha,0)$.</strong></p>
-<p>Let $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha=2Q_t\neq0$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent, and put $\tilde Q_{\mathrm{id}}'=e_t-\tilde Q_{\mathrm{id}}$. The spectral idempotents are $e_+=\tilde Q_{\mathrm{id}}$ and $e_-=\tilde Q_{\mathrm{id}}'$. The four corners $\mathbb{B}_{st}=e_s\mathbb{B}e_t$ are one-dimensional lines, and the Peirce form is</p>
-<p>$$
-e_+\tilde Qe_+=\alpha\,e_+,\qquad
-e_+\tilde Qe_-=0,\qquad
-e_-\tilde Qe_+=0,\qquad
-e_-\tilde Qe_-=0.
-$$</p>
-<p>In the Peirce basis $(\tilde Q_{\mathrm{id}},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde Q_{\mathrm{id}}')$, with the nilpotents normalised by $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde Q_{\mathrm{id}}'$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde Q_{\mathrm{id}}$, the $2\times2$ Peirce matrix on the two idempotents is</p>
-<p>$$
-\begin{pmatrix}\alpha&amp;0\\0&amp;0\end{pmatrix}.
-$$</p>
-<p>The zero coefficient is the only trace of the norm degeneracy in the Peirce data. The idempotent $e_-$ is present and non-trivial, and the decomposition is genuinely two-term: the vanishing coefficient is a value, not a missing idempotent. Both mixed corners are non-zero, so both nilpotents exist.</p>
-<p><strong>The eigenbasis.</strong> Since $B^2\neq0$, the root $\vec{Ζ}=-i\vec Q/B$ and the pair $(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ are defined, and the eigenbasis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ exists. The pair is the pair $\{\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}'\}$, with the labels fixed by the chosen square root; the construction in full generality is in <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Eigenbasis</em>, and its specialisation to $\Sigma_{11}$ is in <em>The Regular Radial Stratum: Apotent Elements</em>, §<em>The Eigenbasis, the Nilpotents, and the Peirce Corners</em>. With the branch $B=-iQ_t$ one has $\lambda_+=\alpha=2Q_t$, and the left action in the basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ has the diagonal values $(\alpha,\alpha,0,0)$. The other branch exchanges the labels and gives $(0,0,\alpha,\alpha)$. The zero eigenvalue is carried by the two basis vectors of the $\lambda_-$-eigenspace $\tilde\Pi_{\mathrm{id},--}\mathbb{B}$, namely $\vec\Pi_{\mathrm{nil},-+}$ and $\tilde\Pi_{\mathrm{id},--}$; the spectral decomposition, by contrast, has one zero coefficient.</p>
-<h3 id="peirce-coordinates-at-a-declared-axis">Peirce coordinates at a declared axis</h3>
-<p>Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write the vector part as $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. Then the element is</p>
-<p>$$
-\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},++}+Q_{+-}\vec\Pi_{\mathrm{nil},+-}+Q_{-+}\vec\Pi_{\mathrm{nil},-+}+Q_{--}\tilde\Pi_{\mathrm{id},--},
-$$</p>
-<p>with the scalar part split evenly over the two diagonal slots and the vector part in the table of <em>The Peirce Coordinates of the Vector Part</em>:</p>
-<p>$$
-Q_{++}=Q_t-iq_{\mathrm r},\qquad Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{--}=Q_t+iq_{\mathrm r}.
-$$</p>
-<p><strong>The two conditions in the frame.</strong> Inverting the table, $Q_t=(Q_{++}+Q_{--})/2$, $q_{\mathrm r}=i(Q_{++}-Q_{--})/2$, $q_{\mathrm r2}=(Q_{+-}-Q_{-+})/2$ and $q_{\mathrm r3}=i(Q_{+-}+Q_{-+})/2$, so the norm reads off the diagonal and mixed slots as</p>
-<p>$$
-N=Q_{++}Q_{--}-Q_{+-}Q_{-+},
-$$</p>
-<p>and the stratum is</p>
-<p>$$
-N=Q_t^2+q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2=0,\qquad B^2=q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0.
-$$</p>
-<p>The three vector coordinates thus lie on the complex isotropic cone of $\mathbb{C}^3$ and not at its apex, and the scalar part is forced by $Q_t^2=-(q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2)\neq0$. The diagonal entries are $Q_t\mp iq_{\mathrm r}$, the mixed ones $q_{\mathrm r2}-iq_{\mathrm r3}$ and $-q_{\mathrm r2}-iq_{\mathrm r3}$; a stratum element is one whose transverse triple is isotropic and non-zero.</p>
-<p><strong>The corner it occupies.</strong> In the Peirce frame of its own pair $(\tilde Q_{\mathrm{id}},\tilde Q_{\mathrm{id}}')$ — the pair is <em>not</em> the declared frame above, whose idempotents are $\tfrac12(e_t\pm i\vec u_{\mathrm r})$; the two agree only for the Hermitian elements with $\vec w=\pm i\vec u_{\mathrm r}$ — the Peirce form is purely diagonal:</p>
-<p>$$
-\tilde Q_{\mathrm{id}}\tilde Q\tilde Q_{\mathrm{id}}=\alpha\tilde Q_{\mathrm{id}},\qquad
-\tilde Q_{\mathrm{id}}\tilde Q\tilde Q_{\mathrm{id}}'=0,\qquad
-\tilde Q_{\mathrm{id}}'\tilde Q\tilde Q_{\mathrm{id}}=0,\qquad
-\tilde Q_{\mathrm{id}}'\tilde Q\tilde Q_{\mathrm{id}}'=0.
-$$</p>
-<p>A scaled idempotent lies wholly in the $++$ corner of its own pair, with the other three corners zero. The corner is the structural statement of semisimplicity: the element is its own spectral projection up to the coefficient.</p>
-<h2 id="spinors-and-the-peirce-index">Spinors and the Peirce Index</h2>
-<p><strong>Each spinor space is a Peirce carrier, a complex plane with a basis made of one idempotent and one nilpotent; in this stratum it is also a minimal left ideal. In this stratum one eigenvalue is zero, so left multiplication acts on each Peirce copy as $\operatorname{diag}(\alpha,0)$, and the second Peirce copy is the right annihilator.</strong></p>
-<p>The two spinor spaces are
-$$
-S_+=\mathbb{B}e_+=\mathbb{C}e_+\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-},
-\qquad
-S_-=\mathbb{B}e_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}e_-,
-\qquad
-\mathbb{B}=S_+\oplus S_-,
-$$
-each of complex dimension two. A <strong>spinor of the first Peirce copy</strong> is an element of $S_+$, a <strong>spinor of the second Peirce copy</strong> an element of $S_-$. The labelling is the one of §<em>Peirce Data</em>, with the branch $B=-iQ_t$, so that $\lambda_+=\alpha=2Q_t$ and $\lambda_-=0$. This is the specialisation of §<em>Spinors and the Corner Index</em> of <em>The Eigenbasis of a Radial Biquaternion</em>.</p>
-<h3 id="the-left-action">The Left Action</h3>
-<p>Write a general element in the eigenbasis as
-$$
-\tilde Q_2=Q_{2,11}e_++Q_{2,12}\vec\Pi_{\mathrm{nil},-+}+Q_{2,21}\vec\Pi_{\mathrm{nil},+-}+Q_{2,22}e_-,
-\qquad Q_{2,ij}\in\mathbb{C}.
-$$
-A spinor of the first Peirce copy is
-$$
-\zeta_+=Q_{2,11}e_++Q_{2,21}\vec\Pi_{\mathrm{nil},+-},
-$$
-with coordinates $(Q_{2,11},Q_{2,21})$ in the basis $(e_+,\vec\Pi_{\mathrm{nil},-+})$. Since $e_+\in\mathbb{B}_{++}$ and $\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+}$, left multiplication by $\tilde Q=\alpha\,e_+$ gives
-$$
-\tilde Q\zeta_+=\alpha\,Q_{2,11}e_+,
-\qquad
-(Q_{2,11},Q_{2,21})\longmapsto(\alpha\,Q_{2,11},0).
-$$
-A spinor of the second Peirce copy is
-$$
-\zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}e_-,
-$$
-with coordinates $(Q_{2,12},Q_{2,22})$ in the basis $(\vec\Pi_{\mathrm{nil},+-},e_-)$. Since $\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-}$ and $e_-\in\mathbb{B}_{--}$,
-$$
-\tilde Q\zeta_-=\alpha\,Q_{2,12}\vec\Pi_{\mathrm{nil},-+},
-\qquad
-(Q_{2,12},Q_{2,22})\longmapsto(\alpha\,Q_{2,12},0).
-$$
-Thus
-$$
-L_{\tilde Q}|_{S_+}=L_{\tilde Q}|_{S_-}=\operatorname{diag}(\alpha,0).
-$$
-Each Peirce copy carries both eigenvalues, and one component of each is annihilated. This is the spinorial form of the Peirce matrix $\operatorname{diag}(\alpha,0)$: the zero coefficient is a value on a component, not a missing direction.</p>
-<h3 id="the-right-action-and-the-peirce-index">The Right Action and the Peirce Index</h3>
-<p>Right multiplication by $\tilde Q=\alpha\,e_+$ is
-$$
-\zeta_+\tilde Q=\alpha\,\zeta_+\quad(\zeta_+\in S_+),
-\qquad
-\zeta_-\tilde Q=0\quad(\zeta_-\in S_-),
-$$
-because $e_+$ acts as the identity on the right of $S_+$ and $S_-e_+=0$. The Peirce index is the right eigenvalue, as in the general article: here $R_{\tilde Q}$ is $\alpha$ on $S_+$ and $0$ on $S_-$. The second Peirce copy is therefore the right annihilator,
-$$
-S_-=\ker R_{\tilde Q}=B(\tilde Q),
-$$
-while the left annihilator $A(\tilde Q)=\ker L_{\tilde Q}$ is the other plane, spanned by $\vec\Pi_{\mathrm{nil},-+}$ and $e_-$, which is the $\lambda_-$-eigenspace of $L_{\tilde Q}$.</p>
-<p>The spinor spaces and the eigenspaces of $L_{\tilde Q}$ are transverse: each spinor space contains one vector of each eigenspace, and each eigenspace contains one vector of each spinor space. A Peirce copy is therefore not an eigenspace of $L_{\tilde Q}$.</p>
-<h3 id="the-matrix-picture">The Matrix Picture</h3>
-<p>Under the assignment
-$$
-e_+\mapsto E_{11},\qquad
-\vec\Pi_{\mathrm{nil},-+}\mapsto E_{12},\qquad
-\vec\Pi_{\mathrm{nil},+-}\mapsto E_{21},\qquad
-e_-\mapsto E_{22},
-$$
-a general element is represented by
-$$
-\mathsf M_2^{Q}(\tilde Q_2)=
-\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix},
-\qquad
-\mathsf M_2^{Q}(\tilde Q)=
-\begin{pmatrix}\alpha&amp;0\\0&amp;0\end{pmatrix}.
-$$
-The first column is $S_+$, the second is $S_-$, and the two rows are the two spectral eigenspaces of $L_{\tilde Q}$. A general element is a pair of spinors, one of each Peirce copy, and is not itself a spinor.</p>
+<h2 id="the-stratum-data">The Stratum Data</h2>
+<p>The spinor spaces and the index are in <a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>.</p>
 <h2 id="multiplication">Multiplication</h2>
 <p><strong>Products stay on the null cone.</strong> The norm is multiplicative, so for $\tilde Q,\tilde Q_2\in\Sigma_{01}$,</p>
 <p>$$
@@ -335,7 +217,7 @@ $$</p>
 \Sigma_{01}\cdot\Sigma_{01}\subseteq\mathcal{N},
 $$</p>
 <p>and the product of two elements of the stratum can lie in $\Sigma_{01}$, can be $0$, and can be a non-zero element of $\Sigma_{00}$.</p>
-<p><em>Witnesses.</em> Take the standard pair of a root, $\tilde\Pi_{\mathrm{id},++}=(e_t+\tilde{Ζ})/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t-\tilde{Ζ})/2$, and the Peirce element of the mixed corner,</p>
+<p><em>Witnesses.</em> Take the standard pair of a root, $\tilde\Pi_{\mathrm{id},++}=(e_t+\tilde{Ζ})/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t-\tilde{Ζ})/2$, and the element of the mixed corner,</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},++}=\frac{e_t+i\vec e_z}{2},\qquad
 \tilde\Pi_{\mathrm{id},--}=\frac{e_t-i\vec e_z}{2},\qquad
@@ -356,7 +238,7 @@ $$</p>
 <p>$$
 (\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2e_t-2i\vec e_z
 $$</p>
-<p>lies in $\Sigma_{01}$. That is the $\Sigma_{00}\times\Sigma_{00}\to\Sigma_{01}$ witness, not the reverse. The correct $\Sigma_{01}\times\Sigma_{01}\to\Sigma_{00}$ witness is the Peirce product above.</p>
+<p>lies in $\Sigma_{01}$. That is the $\Sigma_{00}\times\Sigma_{00}\to\Sigma_{01}$ witness, not the reverse. The correct $\Sigma_{01}\times\Sigma_{01}\to\Sigma_{00}$ witness is the corner product above.</p>
 <p><strong>Products of squares.</strong> For $\tilde Q\in\Sigma_{01}$,</p>
 <p>$$
 \tilde Q^2=2Q_t\tilde Q,\qquad B^2(\tilde Q^2)=4Q_t^2B^2(\tilde Q)\neq0,
@@ -380,11 +262,11 @@ $$</p>
 <p>$$
 \tilde Q=e_t+i\vec e_x,\qquad N=0,\qquad B^2=-1,\qquad \tilde Q^2=2\tilde Q,
 $$</p>
-<p>with spectral idempotents $\tilde\Pi_{\mathrm{id},++}=(e_t+ i\vec e_x)/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t- i\vec e_x)/2$, spectrum $\{2,0\}$ and Peirce form $2\tilde\Pi_{\mathrm{id},++} + 0\cdot\tilde\Pi_{\mathrm{id},--}$ relative to $\tilde Q$. This is the element that prevents the null cone from being identified with the non-radial cone.</p>
+<p>with spectral idempotents $\tilde\Pi_{\mathrm{id},++}=(e_t+ i\vec e_x)/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t- i\vec e_x)/2$, spectrum $\{2,0\}$ and spectral form $2\tilde\Pi_{\mathrm{id},++} + 0\cdot\tilde\Pi_{\mathrm{id},--}$ relative to $\tilde Q$. This is the element that prevents the null cone from being identified with the non-radial cone.</p>
 <h2 id="position">Position</h2>
 <p>Stratum $01$ is the <strong>scaled idempotent stratum</strong> of the null cone: the elements $\alpha\tilde Q_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde Q_{\mathrm{id}}$ a non-trivial idempotent. It is the stratum on which the norm vanishes while the spectrum stays separated. Every element of it is a zero divisor, non-invertible and in the null cone; the membership and the status table are <em>Introduction to the Four Strata of Regularity and Radiality</em>.</p>
 <h2 id="consequences">Consequences</h2>
-<p><strong>Eigenbasis.</strong> It exists. The spectral idempotents are $e_+=\tilde Q/(2Q_t)$ and $e_-=e_t-e_+$, and they are unique. The normalised Peirce eigenbasis is unique with the normalisation fixed. The Peirce decomposition relative to $\tilde Q$ is the only one.</p>
+<p><strong>Eigenbasis.</strong> It exists. The spectral idempotents are $e_+=\tilde Q/(2Q_t)$ and $e_-=e_t-e_+$, and they are unique. The normalised eigenbasis is unique with the normalisation fixed.</p>
 <p><strong>The flow.</strong> The root $\vec U=\vec Q/B$ exists and is pure, and $e^{\theta\tilde Q}=e^{\theta Q_t}W(-\theta,B/2\pi)$, with $W$ the Fourier kernel of <em>Biquaternion Continuous Harmonic Analysis</em>, §<em>The Fourier Kernel</em>. This holds even though $\langle\tilde Q\rangle_{\natural}=0$ and the element is a zero divisor. The exponential is invertible, like every exponential. The Hermitian norm, $\langle\tilde X\rangle_*=\operatorname{Sc}(\tilde X\tilde X^*)$, is</p>
 <p>$$
 \langle e^{\theta\tilde Q}\rangle_*
@@ -401,7 +283,7 @@ $$</p>
 <p>This is the specialisation of the Fourier-kernel identity above to $B^2=-Q_t^2$, with $\cos(B\theta)=\cosh(Q_t\theta)$ and $e^{\theta Q_t}$ combining into the single exponential $e^{2\theta Q_t}$. Every exponential is a unit, so the flow leaves the stratum at once: on it $N=e^{\theta\alpha}$, never zero, and $B^2=-(e^{\theta\alpha}-1)^2/4$, zero exactly at $e^{\theta\alpha}=1$. Away from those points the trajectory lies in $\Sigma_{11}$, leaving the scalar line $\mathbb{C}e_t$ of $\Sigma_{10}$ and approaching the complex line $\mathbb{C}\tilde Q_{\mathrm{id}}$ of the stratum as $\Re\theta\to\infty$ without ever meeting it. The generator is a zero divisor; its one-parameter group is a curve of units. The exponential carries $\Sigma_{01}$ into $\Sigma_{11}$, and no exponential lands in $\Sigma_{01}$: the inclusion is one-way, and the zero eigenvalue of the generator is what forbids the return.</p>
 <p><strong>Polar decomposition.</strong> The modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$, so the modulus–unit polar decomposition of <em>The Complete Polar Decomposition of a Regular Biquaternion</em> has no value on the stratum. The failure is caused by the norm, not by the spectrum.</p>
 <p><strong>One-sided operators.</strong> Rank $2$, equal to $2Q_t$ times a projection, with kernel the corresponding annihilator plane. Neither multiplication is invertible on either side.</p>
-<p><strong>The "clean degenerate" stratum.</strong> It is the stratum in which invertibility fails and nothing else does: the eigenvalues are separated, the Peirce decomposition relative to $\tilde Q$ exists and is unique, the annihilators are the two Peirce planes, and the only pathology is the zero eigenvalue, which is exactly the norm condition.</p>
+<p><strong>The "clean degenerate" stratum.</strong> It is the stratum in which invertibility fails and nothing else does: the eigenvalues are separated, the spectral decomposition is unique, the annihilators are the two corner planes, and the only pathology is the zero eigenvalue, which is exactly the norm condition.</p>
 <h2 id="the-generators-the-eigenvalues-and-the-element">The Generators, the Eigenvalues, and the Element</h2>
 <p><strong>The two idempotents and the root.</strong></p>
 <p>$$
@@ -530,7 +412,7 @@ $$</p>
 <p>$$
 \chi_{L_{\mathrm{axf}}}(X)=\chi_{L(\tilde Q)}(X)=\bigl(X^2-2Q_tX+N\bigr)^2,\qquad \chi_A(X)=X^2-2Q_tX+N.
 $$</p>
-<h3 id="the-math650-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<h3 id="the-math545-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
 <p>In the coefficient basis the left regular matrix is</p>
 <p>$$
 L_{\mathrm{axf}}(\tilde Q)=
@@ -562,7 +444,7 @@ w_z&amp;-w_y&amp;w_x&amp;1
 \qquad M^2=2M,
 $$</p>
 <p>so that $M/2=L_{\mathrm{axf}}(\tilde Q_{\mathrm{id}})$ and $\mathrm I_4-M/2$ are complementary projectors in the algebra generated by $L_{\mathrm{axf}}(\tilde Q)$.</p>
-<h3 id="the-math665-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
+<h3 id="the-math560-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
 <p>The compressed Pauli image is</p>
 <p>$$
 A=\mathsf M_2(\tilde Q)=
@@ -582,7 +464,7 @@ A=Q_t\bigl(\mathrm I_2+\mathsf M_2(\vec w)\bigr),\qquad
 \end{pmatrix},
 $$</p>
 <p>with $\mathsf M_2(\vec w)^2=\mathrm I_2$ and $\det\mathsf M_2(\vec w)=-1$.</p>
-<h3 id="the-math678-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
+<h3 id="the-math573-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
 <p>The repeated $4\times4$ Pauli left matrix is</p>
 <p>$$
 L(\tilde Q)=\mathrm I_2\otimes A=
@@ -763,20 +645,20 @@ $$</p>
 <td>semisimple zero divisors; minimal polynomial $X(X-\alpha)$</td>
 </tr>
 <tr>
-<td>Peirce decomposition</td>
-<td>exists, unique, diagonal on $(e_+,e_-)$; the element occupies the $++$ corner of its own pair</td>
+<td>stratum data</td>
+<td>the spectral pair, the form $\operatorname{diag}(\alpha,0)$ and the $++$ corner</td>
 </tr>
 <tr>
-<td>Peirce coordinates</td>
-<td>$Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{--}=Q_t+iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{++}Q_{--}-Q_{+-}Q_{-+}$</td>
+<td>coordinates</td>
+<td>in the spectral frame</td>
 </tr>
 <tr>
 <td>eigenbasis</td>
-<td>normalised Peirce basis; unique with the normalisation fixed</td>
+<td>normalised; unique with the normalisation fixed</td>
 </tr>
 <tr>
 <td>spinors</td>
-<td>$S_\pm=\mathbb{B}e_\pm$, Peirce carriers (minimal left ideals here); $L_{\tilde Q}=\operatorname{diag}(\alpha,0)$ on each, $R_{\tilde Q}=\alpha$ on $S_+$ and $0$ on $S_-$</td>
+<td>$S_\pm=\mathbb{B}e_\pm$, the two minimal left ideals (the spinor spaces here); $L_{\tilde Q}=\operatorname{diag}(\alpha,0)$ on each, $R_{\tilde Q}=\alpha$ on $S_+$ and $0$ on $S_-$</td>
 </tr>
 <tr>
 <td>centraliser</td>
@@ -808,7 +690,7 @@ $$</p>
 <p>$$
 \boxed{\ \Sigma_{01}=\{N=0,\ B^2\neq0\},\qquad \alpha=2Q_t,\qquad \tilde Q_{\mathrm{id}}=\tfrac12(e_t+\vec w)\ }
 $$</p>
-<p>A scaled idempotent has scalar part $Q_t=\alpha/2\neq0$, vector square $B^2=-Q_t^2$, norm $0$, spectrum $\{\alpha,0\}$ distinct, minimal polynomial $X(X-\alpha)$ squarefree. It is Non-Regular Radial, semisimple, a zero divisor and non-invertible, and it lies wholly in the $++$ corner of its own Peirce pair. Its two families are the Hermitian $Q_t(e_t+i\vec u)$ and the generic $\tfrac{\alpha}{2}(e_t+\vec\zeta+i\vec\zeta')$ with $|\vec\zeta'|^2=|\vec\zeta|^2+1$ and $\vec\zeta\perp\vec\zeta'$. It is the <strong>non-pure stratum</strong> of the null cone, complementary to the nilpotents, which are the pure stratum.</p>
+<p>A scaled idempotent has scalar part $Q_t=\alpha/2\neq0$, vector square $B^2=-Q_t^2$, norm $0$, spectrum $\{\alpha,0\}$ distinct, minimal polynomial $X(X-\alpha)$ squarefree. It is Non-Regular Radial, semisimple, a zero divisor and non-invertible, and it lies wholly in the $++$ corner of its own spectral pair. Its two families are the Hermitian $Q_t(e_t+i\vec u)$ and the generic $\tfrac{\alpha}{2}(e_t+\vec\zeta+i\vec\zeta')$ with $|\vec\zeta'|^2=|\vec\zeta|^2+1$ and $\vec\zeta\perp\vec\zeta'$. It is the <strong>non-pure stratum</strong> of the null cone, complementary to the nilpotents, which are the pure stratum.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -864,7 +746,7 @@ $$</p>
 </tr>
 <tr>
 <td>$Q_{++},Q_{+-},Q_{-+},Q_{--}$</td>
-<td>the Peirce coordinates of the element, $Q_{++}=Q_t-iq_{\mathrm r}$ and so on</td>
+<td>the four coordinates of the element</td>
 </tr>
 <tr>
 <td>$\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2,\quad \tilde\Pi_{\mathrm{id},--}=(e_t-\vec{Ζ})/2$</td>
@@ -888,7 +770,7 @@ $$</p>
 </tr>
 <tr>
 <td>$S_\pm=\mathbb{B}e_\pm$</td>
-<td>the spinor spaces, the two Peirce copies</td>
+<td>the spinor spaces, the two ideals</td>
 </tr>
 <tr>
 <td>$Q_{2,ij}$</td>
@@ -927,7 +809,6 @@ $$</p>
 <li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the opposite corner $\Sigma_{00}$, the nilpotents and the origin.</li>
 <li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the null cone and its two strata.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the spectral criterion and the non-radial cone.</li>
-<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the Peirce corners and the nilpotents $E_{ij}$.</li>
 <li><a href="the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>, for the root variety $\tilde{Ζ}^2=e_t$, and <a href="the-two-idempotents-of-a-root-of-one.html">The Two Idempotents of a Root of One</a>, for the idempotent manifold.</li>
 <li><a href="the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>, for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ and its failure at $\langle\tilde Q\rangle_{\natural}=0$.</li>
 <li><a href="relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html">Relations between the Biquaternion Exponential and the Fourier Kernel</a>, for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.</li>

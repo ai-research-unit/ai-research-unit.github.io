@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector of the Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="This article is the instance of the finite-dimensional theory at the biquaternion algebra. It records the isomorphism, the sector, the trace and the state…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-of-the-biquaternions"><strong>The Informational Sector of the Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is the instance of the finite-dimensional theory at the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$. It records the isomorphism $\mathbb B\cong M_2(\mathbb C)$, the sector $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$, the trace $2\,\mathrm{Sc}$ and the state space, and it points to the twenty-article Informational Theory on Biquaternions series, of which this article is the general-theory upstream. The general definitions are in <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a> and <a href="the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>.</p>
+<h2 id="the-algebra-and-its-sector">The Algebra and Its Sector</h2>
+<p>The biquaternion algebra is
+$$
+\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C),
+$$
+with the Hermitian conjugation ${}^{*}=\overline{{}^{\natural}}$ (quaternion conjugation composed with coefficient conjugation). Its informational sector is the Hermitian slice
+$$
+\mathbb B_\Psi=\{\tilde Q\in\mathbb B:\tilde Q^{*}=\tilde Q\}
+ =\{q_t e_t+i\vec q':q_t\in\mathbb R,\ \vec q'\in\mathbb R^3\}
+ \cong\mathrm{Herm}_2(\mathbb C),
+\qquad \dim_{\mathbb R}\mathbb B_\Psi=4.
+$$
+The positive cone is the Lorentz cone
+$$
+C=\{\tilde Q\in\mathbb B_\Psi:\tilde Q\ge0\}=\{q_te_t+i\vec q':q_t\ge|\vec q'|\},
+$$
+the order unit is $e_t$, and the canonical trace is $\tau(\tilde Q)=2\,\mathrm{Sc}(\tilde Q)$, which equals the matrix trace of $M_2(\mathbb C)$; $\tau(e_t)=2$ and $\tau(e)=1$ for every rank-one Hermitian idempotent. A state is an element $\tilde\rho\in C$ with $2\,\mathrm{Sc}(\tilde\rho)=1$, equivalently
+$$
+\tilde\rho=\frac12\bigl(e_t+i\vec r\cdot\mathbf e\bigr),\qquad \vec r\in\mathbb R^3,\quad |\vec r|\le1.
+$$
+The pure states are the rank-one Hermitian idempotents ($|\vec r|=1$, the Bloch sphere) and the maximally mixed state is $e_t/2$. The entropy is $S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ with $0\le S\le\log2$.</p>
+<p>The general definitions, the state space and the entropy are specialised from <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>, <a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a> and <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>.</p>
+<h2 id="minimality">Minimality</h2>
+<p>Among the finite-dimensional unital complex $\mathrm{C}^{*}$-algebras, the simple algebras are $M_n(\mathbb C)$; the quantum layer requires $n\ge2$. The smallest such algebra is $M_2(\mathbb C)$, and $\mathbb B\cong M_2(\mathbb C)$ is exactly this minimal complex case. Among the real-type algebras, the smallest with a nontrivial Hermitian sector is $M_2(\mathbb R)$ (the split-quaternion algebra with its positive involution), with a three-dimensional sector. The quaternion algebra $\mathbb H=M_1(\mathbb H)$ has a one-dimensional Hermitian sector and a trivial information theory. The biquaternion algebra therefore is the minimal complex case with a nontrivial informational sector.</p>
+<h2 id="the-biquaternion-series">The Biquaternion Series</h2>
+<p>The twenty articles of the biquaternion informational series are the specialisation of the general finite-dimensional articles at $\mathbb B\cong M_2(\mathbb C)$:</p>
+<ul>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a> — the lead article of the series.</li>
+<li><a href="biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a> — from <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>.</li>
+<li><a href="biquaternion-measurements-povms-effects-and-the-positive-cone.html">Biquaternion Measurements: POVMs, Effects and the Positive Cone</a> — from <a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a>.</li>
+<li><a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a> — from <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>.</li>
+<li><a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a> — from <a href="entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>.</li>
+<li><a href="biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a> — from <a href="accessible-information-the-holevo-bound-and-discord.html">Accessible Information: The Holevo Bound and Discord</a>.</li>
+<li><a href="biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a> — from <a href="information-protocols-no-cloning-teleportation-and-error-correction.html">Information Protocols: No-Cloning, Teleportation and Error Correction</a>.</li>
+<li><a href="biquaternion-information-thermodynamics-erasure-work-and-the-demon.html">Biquaternion Information Thermodynamics: Erasure, Work and the Demon</a> — from <a href="information-thermodynamics-erasure-work-and-the-demon.html">Information Thermodynamics: Erasure, Work and the Demon</a>.</li>
+<li><a href="biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a> — from <a href="entropy-rates-and-tensor-powers-on-an-informational-sector.html">Entropy Rates and Tensor Powers on an Informational Sector</a>.</li>
+<li>The thermality articles (<a href="biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>, <a href="biquaternion-thermality-kms-states-and-the-modular-flow.html">Biquaternion Thermality: KMS States and the Modular Flow</a>, <a href="biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>) are instances of the general thermality articles.</li>
+<li>The nine asymptotic articles are the instances of the finite-dimensional lifts of the classical asymptotic theorems: <a href="biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>, <a href="biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</a>, <a href="biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>, <a href="biquaternion-description-length-and-prefix-codes.html">Biquaternion Description Length and Prefix Codes</a>, <a href="biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>, <a href="biquaternion-method-of-types-and-the-counting-of-errors.html">Biquaternion Method of Types and the Counting of Errors</a>, <a href="biquaternion-shearers-inequality-and-the-entropy-method.html">Biquaternion Shearer's Inequality and the Entropy Method</a> and <a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>, together with the entropy-rates article above.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$</td>
+<td>the biquaternion algebra, $\cong M_2(\mathbb C)$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi$</td>
+<td>the informational sector, $\cong\mathrm{Herm}_2(\mathbb C)$</td>
+</tr>
+<tr>
+<td>$e_t$</td>
+<td>the order unit $1$</td>
+</tr>
+<tr>
+<td>$\tau=2\,\mathrm{Sc}$</td>
+<td>the canonical trace, the matrix trace</td>
+</tr>
+<tr>
+<td>$\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$</td>
+<td>a state, $|\vec r|\le1$</td>
+</tr>
+<tr>
+<td>$S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$</td>
+<td>the entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The lead of the biquaternion series.</li>
+<li><a href="the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>. The general matrix instance.</li>
+<li><a href="the-informational-sector-of-the-quaternions-and-split-quaternions.html">The Informational Sector of the Quaternions and Split Quaternions</a>. The real algebras that complexify to $\mathbb B$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

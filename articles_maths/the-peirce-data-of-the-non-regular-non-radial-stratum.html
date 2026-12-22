@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Peirce Data of the Non-Regular Non-Radial Stratum — Biquaternion Universe</title>
+  <meta name="description" content="This article records the Peirce data of the Non-Regular Non-Radial Stratum, the nilpotents and the origin. The general construction is in Peirce…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-peirce-data-of-the-non-regular-non-radial-stratum"><strong>The Peirce Data of the Non-Regular Non-Radial Stratum</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article records the Peirce data of the Non-Regular Non-Radial Stratum $\Sigma_{00}=\{N=0,\ B^2=0\}$, the nilpotents and the origin. The general construction is in <a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, the non-radial basis in <a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, and the comparison in <a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>. The stratum itself is <a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>.</p>
+<h2 id="off-the-origin">Off the Origin</h2>
+<p>Let $\tilde Q=\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$ and $\vec Q_{\mathrm{nil}}\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, whose only solutions of the idempotent equation are $0$ and $e_t$. Hence no non-trivial idempotent commutes with $\tilde Q$, and there is no Peirce decomposition relative to $\tilde Q$.</p>
+<p>A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is purely off-diagonal:
+$$
+e\tilde Qe=0,\qquad
+e\tilde Qf=\vec Q_{\mathrm{nil}},\qquad
+f\tilde Qe=0,\qquad
+f\tilde Qf=0.
+$$
+The element lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair. No Peirce decomposition relative to $\tilde Q$ can exist, because such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$. In the corner coordinates fixed by $(e,\vec Q_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix is the nilpotent block
+$$
+\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}=J_2(0).
+$$</p>
+<p>There is no eigenbasis: $B=0$ and the root $\vec{Ζ}=-i\vec Q/B$ is undefined. The canonical Jordan basis of <a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a> exists; what fails is the eigenbasis.</p>
+<h2 id="the-origin">The Origin</h2>
+<p>At $\tilde Q=0$ every idempotent commutes with $\tilde Q$. The spectral decomposition is the one-term writing $0=0\cdot e_t$, and the Peirce matrix is zero in every Peirce basis. The origin is the only element of the stratum for which a spectral decomposition exists, and the only diagonalisable element of the stratum.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value on $\Sigma_{00}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>non-zero nilpotents</td>
+<td>no idempotent commutes with $\tilde Q$; no Peirce decomposition relative to $\tilde Q$</td>
+</tr>
+<tr>
+<td>Peirce form</td>
+<td>purely off-diagonal, relative to an idempotent splitting $\tilde Q$</td>
+</tr>
+<tr>
+<td>occupied corner</td>
+<td>the mixed corner $\mathbb{B}_{+-}$ of that pair</td>
+</tr>
+<tr>
+<td>Peirce matrix</td>
+<td>$J_2(0)$</td>
+</tr>
+<tr>
+<td>eigenbasis</td>
+<td>none; root undefined</td>
+</tr>
+<tr>
+<td>origin</td>
+<td>every idempotent commutes; Peirce matrix zero in every Peirce basis</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the stratum.</li>
+<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the Jordan basis and the nilpotent case.</li>
+<li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the Jordan case.</li>
+<li><a href="the-peirce-data-of-the-regular-non-radial-stratum.html">The Peirce Data of the Regular Non-Radial Stratum</a>, for the unipotent case.</li>
+<li><a href="the-companion-nilpotents-of-the-biquaternion-algebra.html">The Companion Nilpotents of the Biquaternion Algebra</a>, for the normalisation of the nilpotent pair.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

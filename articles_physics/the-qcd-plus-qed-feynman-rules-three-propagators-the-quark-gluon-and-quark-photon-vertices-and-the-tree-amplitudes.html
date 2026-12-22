@@ -82,21 +82,21 @@
 <h2 id="propagators">Propagators</h2>
 <p><strong>Gluon.</strong> In covariant gauge with parameter $\xi$,
 $$
-D_{ab,\imath\jmath}(k)=\frac{-i\,\delta_{ab}}{k^2+i0}\left(g_{\imath\jmath}-(1-\xi)\frac{k_\imath k_\jmath}{k^2+i0}\right).
+D_{ab,\imath\jmath}(k)=\frac{-i\,\delta_{ab}}{k^2+i0}\left(g_{\imath\jmath}-(1-\xi)\frac{k_{\imath} k_{\jmath}}{k^2+i0}\right).
 $$
 The colour factor is $\delta_{ab}$; the eight species of internal line are a consequence of the adjoint representation.</p>
 <p><strong>Photon.</strong> In covariant gauge with parameter $\zeta$,
 $$
-D_{\imath\jmath}(k)=\frac{-i}{k^2+i0}\left(g_{\imath\jmath}-(1-\zeta)\frac{k_\imath k_\jmath}{k^2+i0}\right).
+D_{\imath\jmath}(k)=\frac{-i}{k^2+i0}\left(g_{\imath\jmath}-(1-\zeta)\frac{k_{\imath} k_{\jmath}}{k^2+i0}\right).
 $$
 Same tensor structure, no colour delta.</p>
 <p><strong>Fermion.</strong> For a quark of flavour $f$ and colour $i$,
 $$
-S_{f,ij}(p)=\frac{i\,(\mathbf{g}_\imath p_\imath+m_f)\delta_{ij}}{p^2-m_f^2+i0},
+S_{f,ij}(p)=\frac{i\,(\mathbf{g}_{\imath} p_{\imath}+m_f)\delta_{ij}}{p^2-m_f^2+i0},
 $$
 and for a charged lepton $2\pi\alpha_u$,
 $$
-S_\alpha(p)=\frac{i\,(\mathbf{g}_\imath p_\imath+m_\alpha)}{p^2-m_\alpha^{2}+i0}.
+S_\alpha(p)=\frac{i\,(\mathbf{g}_{\imath} p_{\imath}+m_\alpha)}{p^2-m_\alpha^{2}+i0}.
 $$
 All nine species have the same Dirac numerator; only the mass and internal index differ.</p>
 <p><strong>Ghost.</strong> For completeness, the colour ghost propagator is
@@ -107,26 +107,26 @@ with two adjoint Grassmann lines and no physical external states. The photon has
 <h2 id="vertices">Vertices</h2>
 <p><strong>Quark–gluon.</strong> For a quark of flavour $f$, colour $i$ incoming and $j$ outgoing, gluon colour $a$ and Lorentz index $\mu$:
 $$
-V_{q\bar q g,a,\imath ij}=-i g_s\,\mathbf{g}_\imath\,T_{a,ij}.
+V_{q\bar q g,a,\imath ij}=-i g_s\,\mathbf{g}_{\imath}\,T_{a,ij}.
 $$
 The factor $T_{a,ij}$ carries the colour.</p>
 <p><strong>Quark–photon.</strong> For the same quark line with a photon of Lorentz index $\mu$ and charge $Q_f$:
 $$
-V_{q\bar q\gamma,\imath ij}=-i e\,\mathbf{g}_\imath\,Q_f\,\delta_{ij}.
+V_{q\bar q\gamma,\imath ij}=-i e\,\mathbf{g}_{\imath}\,Q_f\,\delta_{ij}.
 $$
 The charge is proportional to the identity in colour, so colour is conserved along the fermion line.</p>
 <p><strong>Charged-lepton–photon.</strong> Same form, colour singlet:
 $$
-V_{\ell\bar\ell\gamma,\imath}=-i e\,\mathbf{g}_\imath\,Q_\alpha,\qquad Q_\alpha=-1.
+V_{\ell\bar\ell\gamma,\imath}=-i e\,\mathbf{g}_{\imath}\,Q_\alpha,\qquad Q_\alpha=-1.
 $$</p>
 <p><strong>Three-gluon.</strong> With all momenta incoming, legs $(a,\mu),(b,\nu),(c,\rho)$:
 $$
-g_s f_{abc}\Big[(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_\imath\delta_{\jmath\rho}+(p_3-p_1)_\jmath\delta_{\rho\imath}\Big].
+g_s f_{abc}\Big[(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_{\imath}\delta_{\jmath\rho}+(p_3-p_1)_{\jmath}\delta_{\rho\imath}\Big].
 $$
 <strong>Four-gluon.</strong> The expression from <a href="the-gauge-self-interactions-of-qcd-plus-qed-the-gluon-triple-and-quartic-vertices-and-no-photon-self-coupling.html">The Gauge Self-Interactions of QCD+QED</a>, proportional to $g_s^2$ with three $ff$ pairings.</p>
 <p><strong>Ghost–gluon.</strong> From $\mathcal L_{\mathrm{gh}}$:
 $$
--g_s f_{abc}\,p_\imath
+-g_s f_{abc}\,p_{\imath}
 $$
 for a ghost momentum $p$ entering the ghost–gluon–antighost vertex, with $f_{abc}$ the colour tensor.</p>
 <p><strong>Vertices that are absent.</strong> No three-photon or four-photon vertex; no mixed $G_{a}AG_{b}$, $G_{a}A^2$ or $G_{a}F$ vertex; no scalar–fermion or scalar–gauge vertex; no weak vertex; no four-fermion vertex at dimension four.</p>
@@ -142,22 +142,22 @@ for a ghost momentum $p$ entering the ghost–gluon–antighost vertex, with $f_
 <h2 id="tree-amplitudes">Tree Amplitudes</h2>
 <p><strong>Quark–antiquark annihilation to a photon.</strong> $q_f(p_1)+\bar q_f(p_2)\to\gamma(k)$:
 $$
-\mathcal M=i(-ieQ_f)\,\sum_\imath\varepsilon_\imath\bar v(p_2)\mathbf{g}_\imath u(p_1)\,\epsilon_\imath(k),
+\mathcal M=i(-ieQ_f)\,\sum_{\imath}\varepsilon_{\imath}\bar v(p_2)\mathbf{g}_{\imath} u(p_1)\,\epsilon_{\imath}(k),
 $$
 with colour $\delta_{ij}$ inherited from the quark line. The amplitude is proportional to $eQ_f$ and not to $g_s$.</p>
 <p><strong>Quark–antiquark annihilation to a gluon.</strong> $q_f+\bar q_f\to g(k,a)$:
 $$
-\mathcal M=-i g_s\,T_{a,ij}\,\sum_\imath\varepsilon_\imath\bar v(p_2)\mathbf{g}_\imath u(p_1)\,\epsilon_{a,\imath}^{*}(k),
+\mathcal M=-i g_s\,T_{a,ij}\,\sum_{\imath}\varepsilon_{\imath}\bar v(p_2)\mathbf{g}_{\imath} u(p_1)\,\epsilon_{a,\imath}^{*}(k),
 $$
 with the opposite sign convention for the anti-quark vertex absorbed in the definition of the spinor.</p>
 <p><strong>Quark–antiquark annihilation to a gluon and a photon.</strong> $q_f+\bar q_f\to g(k,a)+\gamma(k')$ proceeds through two tree diagrams exchanging a quark in the $t$ and $u$ channels (there is no mixed vertex). The amplitude is proportional to $g_s e Q_f T_{a,ij}$ times the colour/charge-stripped QED-like Compton amplitude. The colour factor of the squared amplitude, summed over final colours and averaged over initial colours, is $\mathrm{Tr}(T_{a}T_{a})/N_c=C_F=\tfrac43$, with the charge factor $e^2Q_f^2$.</p>
 <p><strong>Quark–quark scattering.</strong> $q_f q_{f'}\to q_f q_{f'}$ receives a one-gluon exchange and a one-photon exchange in the $t$ channel:
 $$
-\mathcal M\sim \frac{g_s^2\,T_{a,i'i}T_{a,j'j}}{t}\,\sum_\imath\varepsilon_\imath\bar u\mathbf{g}_\imath u\,\bar u\mathbf{g}_\imath u
-+\frac{e^2Q_fQ_{f'}\,\delta_{i'i}\delta_{j'j}}{t}\,\sum_\imath\varepsilon_\imath\bar u\mathbf{g}_\imath u\,\bar u\mathbf{g}_\imath u.
+\mathcal M\sim \frac{g_s^2\,T_{a,i'i}T_{a,j'j}}{t}\,\sum_{\imath}\varepsilon_{\imath}\bar u\mathbf{g}_{\imath} u\,\bar u\mathbf{g}_{\imath} u
++\frac{e^2Q_fQ_{f'}\,\delta_{i'i}\delta_{j'j}}{t}\,\sum_{\imath}\varepsilon_{\imath}\bar u\mathbf{g}_{\imath} u\,\bar u\mathbf{g}_{\imath} u.
 $$
 The two terms add coherently; the relative strength is set by $g_s^2$ versus $e^2Q_fQ_{f'}$ and by the different colour tensors.</p>
-<p><strong>Electron–muon scattering.</strong> $e_{-}\mu_{-}\to e_{-}\mu_{-}$ has only the photon $t$-channel diagram, with amplitude $\propto e^2Q_eQ_\imath$; no gluon diagram exists because leptons are colour singlets.</p>
+<p><strong>Electron–muon scattering.</strong> $e_{-}\mu_{-}\to e_{-}\mu_{-}$ has only the photon $t$-channel diagram, with amplitude $\propto e^2Q_eQ_{\imath}$; no gluon diagram exists because leptons are colour singlets.</p>
 <p><strong>Compton-like processes.</strong> $q_f g\to q_f g$ and $q_f\gamma\to q_f\gamma$ each have $s$ and $u$ quark-exchange diagrams; the QCD amplitude has the colour factor $(T_{a}T_{b})_{ij}$ in $s$ and $(T_{b}T_{a})_{ij}$ in $u$; the QED amplitude carries $Q_f^2 e^2$.</p>
 <p><strong>What no tree amplitude contains.</strong> No $W_{\pm}$ or $Z$ exchange, no scalar exchange, no neutrino leg, no CKM factor, no four-fermion contact term. Any diagram with a photon self-vertex or a mixed photon–gluon vertex is absent.</p>
 <h2 id="checks">Checks</h2>
@@ -175,7 +175,7 @@ The two terms add coherently; the relative strength is set by $g_s^2$ versus $e^
 <p>The renormalisation program is most transparent in a mass-independent subtraction scheme. Divergences are local polynomials in external momenta and masses, so they are absorbed into the twelve parameters and the field normalisations. The Ward identity for the abelian current keeps the electric charge unrenormalised in the on-shell sense, while the non-abelian Slavnov–Taylor identity relates the gluon and ghost self-energies and the quark–gluon vertex. At one loop the beta coefficients are $b_0=7$ with all six quark flavours active and $b_{\mathrm{em}}=32/3$ with all nine charged species active; at thresholds the active content changes and the coefficients step. The signs are opposite in physics: asymptotic freedom in the colour sector, screening in the electromagnetic sector. No scalar, weak-boson, or neutrino loop contributes because those fields are not present.</p>
 <p>The loop expansion is organised by the number of closed loops and by the power of the two couplings. Because the photon has no self-interaction, the electromagnetic sector is abelian and its Ward identity holds at every order; because the gluon has a self-interaction, the colour sector requires ghosts and the Slavnov–Taylor identity. The two identities play the same role for their respective gauge groups: they protect gauge invariance, relate vertices and self-energies, and constrain the counterterm list. The mixed sector obeys both identities simultaneously. A calculation that treats the two gauge fields as if they were independent but forgets the quark's two couplings will violate one of the two identities, usually through a longitudinal term in a mixed vertex.</p>
 <p>Renormalisability follows from power counting and gauge invariance. The propagators fall as $1/p^2$ (or $1/p$ for fermions), the vertices are dimension four or less, and the gauge-fixing terms are quadratic; the superficial degree of divergence is bounded as in Yang–Mills and QED. The only allowed counterterms are the twelve parameters, the field normalisations, and the gauge-fixing/ghost terms. The theta term is not renormalised multiplicatively in perturbation theory because it is a total derivative; it can be shifted by a chiral rotation only when the corresponding anomaly is included. The article's quantum checks verify this finite list and do not introduce a new counterterm for the mixed sector.</p>
-<p>The gluon propagator is $(-i)\delta_{ab}[g_{\imath\jmath}-(1-\zeta)k_\imath k_\jmath/k^2]/(k^2+i\epsilon)$ in a covariant gauge; the photon propagator is $(-i)\delta_{\imath\jmath}[g_{\imath\jmath}-(1-\xi)k_\imath k_\jmath/k^2]/(k^2+i\epsilon)$; the fermion propagator is $i\bigl(i\sum_\imath p_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}+m\bigr)/(p^2-m^2+i\epsilon)$ for each of the nine species. The quark–gluon vertex is $ig_s\mathbf{g}_\imath T_{a}$ (sign fixed by $D_\imath=\partial_\imath-ig_sG$), the quark–photon vertex is $ieQ_f\mathbf{g}_\imath$, and the lepton–photon vertex is $ieQ_\alpha\mathbf{g}_\imath$. The three-gluon vertex is $g_s f_{abc}$ times a momentum-space tensor with three Lorentz indices and antisymmetry under leg exchange; the four-gluon vertex is $g_s^2$ times a sum of products of two structure constants. The ghost–gluon vertex is proportional to $g_s f_{abc}$ times the momentum of the ghost line. There is no photon self-vertex, no mixed photon–gluon vertex, and no lepton–gluon vertex. The tree amplitudes are assembled by drawing all diagrams with the required external legs, assigning the vertex and propagator factors, summing over colours with the trace normalisation, and imposing momentum conservation and on-shell conditions. The relative signs between diagrams are fixed by the Faddeev–Popov ghost contributions in the gauge sector and by Fermi statistics for fermion exchange.</p>
+<p>The gluon propagator is $(-i)\delta_{ab}[g_{\imath\jmath}-(1-\zeta)k_{\imath} k_{\jmath}/k^2]/(k^2+i\epsilon)$ in a covariant gauge; the photon propagator is $(-i)\delta_{\imath\jmath}[g_{\imath\jmath}-(1-\xi)k_{\imath} k_{\jmath}/k^2]/(k^2+i\epsilon)$; the fermion propagator is $i\bigl(i\sum_{\imath} p_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m\bigr)/(p^2-m^2+i\epsilon)$ for each of the nine species. The quark–gluon vertex is $ig_s\mathbf{g}_{\imath} T_{a}$ (sign fixed by $D_{\imath}=\partial_{\imath}-ig_sG$), the quark–photon vertex is $ieQ_f\mathbf{g}_{\imath}$, and the lepton–photon vertex is $ieQ_\alpha\mathbf{g}_{\imath}$. The three-gluon vertex is $g_s f_{abc}$ times a momentum-space tensor with three Lorentz indices and antisymmetry under leg exchange; the four-gluon vertex is $g_s^2$ times a sum of products of two structure constants. The ghost–gluon vertex is proportional to $g_s f_{abc}$ times the momentum of the ghost line. There is no photon self-vertex, no mixed photon–gluon vertex, and no lepton–gluon vertex. The tree amplitudes are assembled by drawing all diagrams with the required external legs, assigning the vertex and propagator factors, summing over colours with the trace normalisation, and imposing momentum conservation and on-shell conditions. The relative signs between diagrams are fixed by the Faddeev–Popov ghost contributions in the gauge sector and by Fermi statistics for fermion exchange.</p>
 <h3 id="consistency-audit">Consistency Audit</h3>
 <div class="table-scroll"><table>
 <thead>

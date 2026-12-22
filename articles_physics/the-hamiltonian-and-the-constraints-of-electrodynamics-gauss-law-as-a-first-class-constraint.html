@@ -122,7 +122,7 @@ $$</p>
 <p>and the second term is the interesting one. $A_0$ multiplies $G$ and appears nowhere else, so it is a Lagrange
 multiplier whose equation of motion <em>is</em> the constraint. The Hamiltonian is</p>
 <p>$$
-H=\int\mathrm d^{3}r\,\Bigl[\tfrac12\bigl(\vec\mathsf{P}^{2}+\vec B^{2}\bigr)-A_0\,G\Bigr],
+H=\int\mathrm d^{3}r\,\Bigl[\tfrac12\bigl(\vec{\mathsf{P}}^{2}+\vec B^{2}\bigr)-A_0\,G\Bigr],
 $$</p>
 <p>and varying with respect to $A_0$ gives $G=0$.</p>
 <p><strong>The fermion's momenta.</strong> For the Dirac field the density is first order in $\partial_0\tilde{Ξ}_{\mathrm{sp}}$, so
@@ -135,18 +135,18 @@ promotion slot.</p>
 from $=$ is the whole of the Dirac–Bergmann algorithm.</p>
 <p><strong>Secondary.</strong> The primary constraint must be preserved in time:</p>
 <p>$$
-\dot\mathsf{P}_0=\{\mathsf{P}_0,H\}=\partial_i\mathsf{P}_i-j_0=G\approx0 .
+\dot{\mathsf{P}}_0=\{\mathsf{P}_0,H\}=\partial_i\mathsf{P}_i-j_0=G\approx0 .
 $$</p>
 <p>So Gauss's law is not put in by hand; it is forced by the requirement that $\mathsf{P}_0$ stay zero. This is the precise
 sense in which "the equation of motion of $A_0$ is Gauss's law": $A_0$'s equation is the statement that the primary
 constraint is preserved.</p>
 <p><strong>Tertiary: none.</strong> Check $\dot G$:</p>
 <p>$$
-\dot G=\partial_i\dot\mathsf{P}_i-\dot j_0
+\dot G=\partial_i\dot{\mathsf{P}}_i-\dot j_0
 =\partial_i\bigl(\partial_jF_{ji}+j_i\bigr)-\dot j_0
 =-\partial_i j_i-\partial_0j_0=0,
 $$</p>
-<p>where the first equality uses $\dot\mathsf{P}_i=\partial_jF_{ji}+j_i$ (the spatial field equation) and the last uses current
+<p>where the first equality uses $\dot{\mathsf{P}}_i=\partial_jF_{ji}+j_i$ (the spatial field equation) and the last uses current
 conservation. So the chain terminates: no new constraint, and the two constraints are the whole story. The termination
 is not automatic — in a theory with a non-conserved current it would produce a third constraint or an inconsistency —
 and here it is current conservation that closes the chain, which is the same identity the Noether article derived.</p>
@@ -213,7 +213,7 @@ constraint $G$ is what removes it. The count in this gauge is manifest: $\vec A$
 $A_0$ is determined. Two degrees of freedom, no more.</p>
 <p><strong>The Hamiltonian in this gauge.</strong> Substituting $A_0$ back gives</p>
 <p>$$
-H=\int\mathrm d^{3}r\,\tfrac12\bigl(\vec\mathsf{P}^{2}+\vec B^{2}\bigr)
+H=\int\mathrm d^{3}r\,\tfrac12\bigl(\vec{\mathsf{P}}^{2}+\vec B^{2}\bigr)
 +\frac12\int\mathrm d^{3}r\,\mathrm d^{3}r'\,\frac{j_0(\vec r)j_0(\vec r')}{4\pi\lvert\vec r-\vec r'\rvert},
 $$</p>
 <p>the transverse radiation Hamiltonian plus the instantaneous Coulomb energy. The second term is the constraint's
@@ -222,7 +222,7 @@ where the Coulomb force lives in a theory of radiation has found it: it lives in
 Hamiltonian when the constraint is solved.</p>
 <h2 id="the-energy-is-the-stress-tensors-component">The Energy Is the Stress Tensor's Component</h2>
 <p><strong>The identification.</strong> The Hamiltonian above is $\int\mathrm d^{3}r\,\mathcal H$ with
-$\mathcal H=\tfrac12(\vec\mathsf{P}^{2}+\vec B^{2})-A_0G$, and on the constraint surface the last term drops. Comparing with
+$\mathcal H=\tfrac12(\vec{\mathsf{P}}^{2}+\vec B^{2})-A_0G$, and on the constraint surface the last term drops. Comparing with
 the stress tensor of <a href="the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html">The Noether Current and the Traceless Stress Tensor</a>,</p>
 <p>$$
 T_{00}=\tfrac12\bigl(\vec E^{2}+\vec B^{2}\bigr)-\sum_{\imath}\bar{\tilde{Ξ}}_{\mathrm{sp}}\,\vec e_{i}\,(\partial_{i}\tilde{Ξ}_{\mathrm{sp}})\,\vec e_{\mathrm{spt}(i)} ,
@@ -303,7 +303,7 @@ the transverse ones, and the two that do not are the scalar and the longitudinal
 <ol>
 <li>The momenta. $\mathsf{P}_i=-F_{0i}=E_i$; $\mathsf{P}_0=0$.</li>
 <li>The primary constraint. $\mathsf{P}_0\approx0$; $A_0$ has no velocity in the density.</li>
-<li>The secondary. $\dot\mathsf{P}_0=\partial_i\mathsf{P}_i-j_0=G$.</li>
+<li>The secondary. $\dot{\mathsf{P}}_0=\partial_i\mathsf{P}_i-j_0=G$.</li>
 <li>The termination. $\dot G=-\partial_i j_i-\partial_0j_0=0$ by current conservation.</li>
 <li>First class. All three brackets vanish on the surface.</li>
 <li>The count. $(2\cdot4-2\cdot2)/2=2$.</li>

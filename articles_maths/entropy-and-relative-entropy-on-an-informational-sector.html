@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entropy and Relative Entropy on an Informational Sector — Biquaternion Universe</title>
+  <meta name="description" content="Let be a finite-dimensional unital complex -algebra with the canonical positive trace. For a state of the von Neumann entropy is and the Umegaki relative…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entropy-and-relative-entropy-on-an-informational-sector"><strong>Entropy and Relative Entropy on an Informational Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with the canonical positive trace $\tau$. For a state $\rho$ of $A$ the <strong>von Neumann entropy</strong> is $S(\rho)=-\tau(\rho\log\rho)$ and the <strong>Umegaki relative entropy</strong> of two states is $D(\rho\|\sigma)=\tau(\rho(\log\rho-\log\sigma))$. This article defines the two quantities, proves nonnegativity and the elementary identities, and records the data-processing inequality and its consequences. The state space is <a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>; the channels are <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>; the biquaternion instance is <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>.</p>
+<h2 id="definition-and-first-properties">Definition and First Properties</h2>
+<p><strong>Definition.</strong> The <strong>von Neumann entropy</strong> of a state $\rho$ is
+$$
+S(\rho)=-\tau(\rho\log\rho),
+$$
+with the convention $0\log0=0$, computed by the spectral resolution $\rho=\sum_k\lambda_ke_k$ as $S(\rho)=-\sum_k\lambda_k\tau(e_k)\log\lambda_k$. The <strong>Umegaki relative entropy</strong> of states $\rho,\sigma$, with $\sigma$ faithful on the support of $\rho$, is
+$$
+D(\rho\|\sigma)=\tau\bigl(\rho(\log\rho-\log\sigma)\bigr);
+$$
+if $\sigma$ vanishes on a spectral projection of $\rho$ with positive trace, $D(\rho\|\sigma)=+\infty$.</p>
+<p><strong>Proposition (range and purity).</strong> $S(\rho)\ge0$, and $S(\rho)=0$ if and only if $\rho$ is pure.</p>
+<p><em>Proof.</em> In the spectral resolution each nonzero spectral projection $e_k$ has $\tau(e_k)\ge1$ (its rank in a matrix block is at least one), and $\lambda_k\tau(e_k)\le\tau(\rho)=1$, so $0\le\lambda_k\le1$. Thus $-\lambda_k\log\lambda_k\ge0$, and each term vanishes exactly when $\lambda_k\in\{0,1\}$. If several projections are nonzero, the corresponding terms are strictly positive and $S(\rho)&gt;0$. $\square$</p>
+<p><strong>Proposition (identity with the maximally mixed state).</strong> Put $d=\tau(1)$. Then $d^{-1}1$ is a state, and for every state $\rho$
+$$
+S(\rho)=\log d-D\bigl(\rho\,\|\,d^{-1}1\bigr).
+$$</p>
+<p><em>Proof.</em> $\tau(d^{-1}1)=1$; $\log(d^{-1}1)=-\log d\cdot1$; hence $D(\rho\|d^{-1}1)=\tau(\rho\log\rho)+\log d=-S(\rho)+\log d$. $\square$</p>
+<p><strong>Proposition (chain rule for blocks).</strong> Let $A=\bigoplus_iM_{n_i}(\mathbb C)$ with $\tau=\sum_i\operatorname{tr}_i$, a state $\rho=\bigoplus_ip_i\rho_i$ with $p_i\ge0$, $\rho_i$ states and $\sum_ip_i=1$. Then
+$$
+S(\rho)=H(p)+\sum_ip_iS(\rho_i),
+$$
+where $H(p)=-\sum_ip_i\log p_i$.</p>
+<p><em>Proof.</em> $\log\rho=\bigoplus_i(\log p_i\cdot1_i+\log\rho_i)$, and $\tau$ is the sum of the block traces. $\square$</p>
+<p><strong>Proposition (commutative case).</strong> If $A=\mathbb C^{m}$ (a commutative $\mathrm{C}^{*}$-algebra) with the counting trace, then $A^{+}=A$, states are probability vectors $p$ and $S(p)=-\sum_jp_j\log p_j$, the Shannon entropy in nats.</p>
+<p><em>Proof.</em> The trace is the sum of coordinates and $\log$ is the coordinatewise logarithm. $\square$</p>
+<h2 id="relative-entropy">Relative Entropy</h2>
+<p><strong>Theorem (nonnegativity).</strong> For states $\rho,\sigma$,
+$$
+D(\rho\|\sigma)\ge0,
+$$
+with equality if and only if $\rho=\sigma$.</p>
+<p><em>Proof.</em> In each matrix block the trace inequality $\operatorname{tr}(A(\log A-\log B))\ge0$ holds for positive matrices (Klein's inequality), with equality iff $A=B$ on the block; summing over the blocks gives the result. For a state with support in a proper subspace, the infinite value is nonnegative. $\square$</p>
+<p><strong>Theorem (data processing).</strong> For a completely positive trace-preserving map $\mathcal E:A\to B$,
+$$
+D(\mathcal E\rho\|\mathcal E\sigma)\le D(\rho\|\sigma).
+$$</p>
+<p><em>Proof.</em> This is the monotonicity of the Umegaki relative entropy under completely positive trace-preserving maps (Lieb–Ruskai); it follows from the joint convexity of $D$ and the Stinespring dilation of $\mathcal E$. The biquaternion instance is proved in <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. $\square$</p>
+<p><strong>Corollary (monotonicity of entropy).</strong> If $\mathcal E$ is a unital channel, then $S(\mathcal E\rho)\ge S(\rho)$.</p>
+<p><em>Proof.</em> Using the identity with the maximally mixed state, $S(\mathcal E\rho)=\log d-D(\mathcal E\rho\|d^{-1}1)\ge\log d-D(\rho\|d^{-1}1)=S(\rho)$. $\square$</p>
+<p><strong>Proposition (joint convexity).</strong> The map $(\rho,\sigma)\mapsto D(\rho\|\sigma)$ is jointly convex: for a convex combination of pairs of states,
+$$
+D\Bigl(\sum_i\lambda_i\rho_i\,\Big\|\,\sum_i\lambda_i\sigma_i\Bigr)\le\sum_i\lambda_iD(\rho_i\|\sigma_i).
+$$</p>
+<p><em>Proof.</em> Operator convexity of $t\log t$ and the definition; the proof is the same as in the matrix case. $\square$</p>
+<p><strong>Corollary (concavity of entropy).</strong> $S$ is concave on the state set:
+$$
+S\Bigl(\sum_i\lambda_i\rho_i\Bigr)\ge\sum_i\lambda_iS(\rho_i).
+$$</p>
+<p><em>Proof.</em> Apply the identity $S(\rho)=\log d-D(\rho\|d^{-1}1)$ and joint convexity of $D$. $\square$</p>
+<h2 id="base-conversion-and-units">Base Conversion and Units</h2>
+<p>All formulas above are in <strong>nats</strong>. In <strong>bits</strong> replace $S$ by $S/\ln2$ and $D$ by $D/\ln2$, because $1$ bit $=\ln2$ nats. Every display in the corpus names the base when it is not the article's default.</p>
+<h2 id="summary">Summary</h2>
+<p>For a state $\rho$ of a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ with its canonical trace $\tau$, $S(\rho)=-\tau(\rho\log\rho)$ and $D(\rho\|\sigma)=\tau(\rho(\log\rho-\log\sigma))$. The entropy is nonnegative and vanishes exactly on pure states; $D$ is nonnegative, jointly convex, and nonincreasing under every CPTP map; $S$ is concave and nondecreasing under unital channels. On commutative algebras the theory reduces to Shannon entropy in nats.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S(\rho)$</td>
+<td>von Neumann entropy, in nats</td>
+</tr>
+<tr>
+<td>$D(\rho\|\sigma)$</td>
+<td>Umegaki relative entropy</td>
+</tr>
+<tr>
+<td>$d=\tau(1)$</td>
+<td>trace of the order unit</td>
+</tr>
+<tr>
+<td>$H(p)$</td>
+<td>Shannon entropy in nats</td>
+</tr>
+<tr>
+<td>$\mathcal E$</td>
+<td>CPTP map</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy, Rate and Capacity</a>. The classical Shannon theory.</li>
+<li><a href="states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a>. The positive functionals.</li>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>. The instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

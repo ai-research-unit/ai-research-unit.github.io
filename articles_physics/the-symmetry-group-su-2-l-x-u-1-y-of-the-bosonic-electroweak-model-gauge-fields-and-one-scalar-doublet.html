@@ -90,7 +90,7 @@ $$</p>
 <p>The group has dimension $3+1=4$. Three generators are broken by the vacuum and one unbroken combination survives, the photon's $\mathrm{U}(1)_{\mathrm{em}}$.</p>
 <h2 id="the-group-and-the-representations">The Group and the Representations</h2>
 <p><strong>The gauge algebra.</strong> $\mathfrak{su}(2)\oplus\mathfrak u(1)$ has dimension $4$. The three $\mathrm{SU}(2)_L$ generators $\tau_a=\tfrac12\sigma_a$ obey $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$; the hypercharge generator $Y$ commutes with them.</p>
-<p><strong>The fields.</strong> The gauge fields are the four connections $W_{a,\imath}$ ($a=1,2,3$) and $B_\imath$, with couplings $g$ and $g_{\mathrm Y}$. The scalar is one complex doublet</p>
+<p><strong>The fields.</strong> The gauge fields are the four connections $W_{a,\imath}$ ($a=1,2,3$) and $B_{\imath}$, with couplings $g$ and $g_{\mathrm Y}$. The scalar is one complex doublet</p>
 <p>$$
 H=\begin{pmatrix}H_{+}\\ H_{0}\end{pmatrix},
 \qquad
@@ -101,7 +101,7 @@ $$</p>
 <p><strong>Why the hypercharge is $\tfrac12$.</strong> The normalization is fixed in the Standard Model by the observed charges and by the requirement that the neutral component acquire a vacuum expectation value without breaking electromagnetism. In this category the assignment is an input; the anomaly conditions that constrain it in the parent are empty because there are no chiral spin-half fields.</p>
 <h2 id="the-covariant-derivative">The Covariant Derivative</h2>
 <p>$$
-D_\imath H=\partial_\imath H+i g\,\tau_aW_{a,\imath} H+i g_{\mathrm Y}Y_{\mathrm{hch}}B_\imath H.
+D_{\imath} H=\partial_{\imath} H+i g\,\tau_aW_{a,\imath} H+i g_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath} H.
 $$</p>
 <p>On the neutral vacuum direction $H_0=(0,v/\sqrt2)^T$, $Q H_0=(T_3+Y)H_0=0$, while the orthogonal three generators act nontrivially. That alignment is the whole breaking pattern.</p>
 <h2 id="the-four-connections-and-their-curvatures">The Four Connections and Their Curvatures</h2>
@@ -118,13 +118,13 @@ $$</p>
 <tr>
 <td>$W_{1,\imath},W_{2,\imath},W_{3,\imath}$</td>
 <td>$\tau_a=\tfrac12\sigma_a$</td>
-<td>$F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$</td>
+<td>$F_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$</td>
 <td style="text-align: right;">$g$</td>
 </tr>
 <tr>
-<td>$B_\imath$</td>
+<td>$B_{\imath}$</td>
 <td>$Y$</td>
-<td>$B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$</td>
+<td>$B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$</td>
 <td style="text-align: right;">$g_{\mathrm Y}$</td>
 </tr>
 </tbody>
@@ -133,16 +133,16 @@ $$</p>
 <h2 id="the-broken-basis">The Broken Basis</h2>
 <p>After symmetry breaking the neutral connections mix by the Weinberg angle,</p>
 <p>$$
-\begin{pmatrix}Z_\imath\\ A_\imath\end{pmatrix}
+\begin{pmatrix}Z_{\imath}\\ A_{\imath}\end{pmatrix}
 =
 \begin{pmatrix}\cos\theta_W &amp; -\sin\theta_W\\ \sin\theta_W &amp; \cos\theta_W\end{pmatrix}
-\begin{pmatrix}W_{3,\imath}\\ B_\imath\end{pmatrix},
+\begin{pmatrix}W_{3,\imath}\\ B_{\imath}\end{pmatrix},
 \quad
 \cos\theta_W=\frac{g}{\sqrt{g^2+g_{\mathrm Y}^2}},
 \quad
 \sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}}.
 $$</p>
-<p>The charged combinations are $W_{\pm,\imath}=(W_{1,\imath}\mp iW_{2,\imath})/\sqrt2$. The surviving massless field is $A_\imath$ with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the massive neutral field is $Z_\imath$. The four connections are the same four fields before and after the rotation.</p>
+<p>The charged combinations are $W_{\pm,\imath}=(W_{1,\imath}\mp iW_{2,\imath})/\sqrt2$. The surviving massless field is $A_{\imath}$ with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the massive neutral field is $Z_{\imath}$. The four connections are the same four fields before and after the rotation.</p>
 <h2 id="no-colour-and-no-spin-half-content">No Colour and No Spin-Half Content</h2>
 <p>The group has no $\mathrm{SU}(3)_c$ factor, no gluon and no colour index. Its representations are the adjoint of $\mathrm{SU}(2)_L$, the singlet of $\mathrm{U}(1)_Y$, and the doublet $H$. There is no spin-half representation, so no chiral gauge anomaly sum exists; the anomaly condition is empty.</p>
 <h2 id="the-algebra-normalisations-and-transformation-laws">The Algebra, Normalisations and Transformation Laws</h2>
@@ -152,16 +152,16 @@ U(x)=\exp\!\bigl(i\alpha_a(x)\tau_a+i\beta(x)Y\bigr),
 \qquad
 H(x)\to U(x)H(x).
 $$</p>
-<p>The connection transforms as $W_{a,\imath}\tau_a\to U W_{a,\imath}\tau_a U^{-1}+\frac{i}{g}(\partial_\imath U)U^{-1}$ in the fundamental representation, and $B_\imath\to B_\imath-\frac{1}{g_{\mathrm Y}}\partial_\imath\beta$. The curvature tensors</p>
+<p>The connection transforms as $W_{a,\imath}\tau_a\to U W_{a,\imath}\tau_a U^{-1}+\frac{i}{g}(\partial_{\imath} U)U^{-1}$ in the fundamental representation, and $B_{\imath}\to B_{\imath}-\frac{1}{g_{\mathrm Y}}\partial_{\imath}\beta$. The curvature tensors</p>
 <p>$$
-F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
+F_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath
+B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}
 $$</p>
-<p>transform homogeneously, $F_{a,\imath\jmath}\tau_a\to U F_{a,\imath\jmath}\tau_a U^{-1}$ and $B_{\imath\jmath}\to B_{\imath\jmath}$. The covariant derivative $D_\imath=\partial_\imath+i g\tau_aW_{a,\imath}+i g_{\mathrm Y}Y B_\imath$ transforms as $D_\imath\to U D_\imath U^{-1}$ on the doublet, so $(D_\imath H)^\dagger D_{\imath} H$ is invariant. These transformation laws are the definition of the gauge symmetry in the category and fix the relative sign and normalisation of the couplings.</p>
+<p>transform homogeneously, $F_{a,\imath\jmath}\tau_a\to U F_{a,\imath\jmath}\tau_a U^{-1}$ and $B_{\imath\jmath}\to B_{\imath\jmath}$. The covariant derivative $D_{\imath}=\partial_{\imath}+i g\tau_aW_{a,\imath}+i g_{\mathrm Y}Y B_{\imath}$ transforms as $D_{\imath}\to U D_{\imath} U^{-1}$ on the doublet, so $(D_{\imath} H)^\dagger D_{\imath} H$ is invariant. These transformation laws are the definition of the gauge symmetry in the category and fix the relative sign and normalisation of the couplings.</p>
 <p>The group is non-abelian because of the $\mathrm{SU}(2)_L$ factor; its structure constants are $\epsilon_{abc}$, and the curvature contains the quadratic term $g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$. The $\mathrm{U}(1)_Y$ factor is abelian, so $B_{\imath\jmath}$ has no self-interaction. The direct product is a product because $Y$ commutes with $\tau_a$; there is no mixed structure constant and no mixed curvature term. The absence of a mixed term is a consequence of the group, not of a choice of parameters.</p>
 <h2 id="representations-hypercharge-and-electric-charge">Representations, Hypercharge and Electric Charge</h2>
-<p>The field representations are the adjoint $\mathbf3$ for $W_{a,\imath}$ (hypercharge zero), the singlet $\mathbf1$ for $B_\imath$ (hypercharge zero), and the fundamental $\mathbf2$ with $Y_{\mathrm{hch}}=\tfrac12$ for the scalar doublet. The scalar components are</p>
+<p>The field representations are the adjoint $\mathbf3$ for $W_{a,\imath}$ (hypercharge zero), the singlet $\mathbf1$ for $B_{\imath}$ (hypercharge zero), and the fundamental $\mathbf2$ with $Y_{\mathrm{hch}}=\tfrac12$ for the scalar doublet. The scalar components are</p>
 <p>$$
 H=\begin{pmatrix}H_{+}\\ H_{0}\end{pmatrix},
 \qquad
@@ -172,12 +172,12 @@ $$</p>
 <p>Thus $Q(H_{+})=\tfrac12+\tfrac12=+1$ and $Q(H_{0})=-\tfrac12+\tfrac12=0$. The conjugate fields have the opposite charges: $Q(H_{-})=-1$, $Q(H^{0*})=0$. The neutral component $H_{0}$ is the only component that can acquire a real vacuum expectation value without breaking electric charge; a vacuum expectation value in $H_{+}$ would break $\mathrm{U}(1)_{\mathrm{em}}$ and give the photon a mass. The choice $v\ne0$ in the neutral direction therefore defines the residual symmetry.</p>
 <p>The hypercharge assignment is an input of this category. In the parent Standard Model it is selected together with the chiral fermion representations by anomaly cancellation and by the known electric charges of the matter fields. Here there are no chiral spin-half fields, so the anomaly sums vanish identically and do not constrain $Y_{\mathrm{hch}}$. The normalisation $Y_{\mathrm{hch}}=\tfrac12$ is nevertheless the one that gives the observed quark and lepton charges in the parent and gives integer charges to the scalar components through $Q=T_3+Y$; changing it would change the photon coupling and the relation between $e$, $g$ and $g_{\mathrm Y}$. In the category it is part of the definition of the particular case.</p>
 <h2 id="curvatures-signs-and-the-free-limit">Curvatures, Signs and the Free Limit</h2>
-<p>The sign conventions in $D_\imath$ and $F_{a,\imath\jmath}$ are tied together. With $D_\imath=\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}YB_\imath$, one finds</p>
+<p>The sign conventions in $D_{\imath}$ and $F_{a,\imath\jmath}$ are tied together. With $D_{\imath}=\partial_{\imath}+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}YB_{\imath}$, one finds</p>
 <p>$$
-[D_\imath,D_\jmath]H=ig\tau_aF_{a,\imath\jmath}H+ig_{\mathrm Y}Y B_{\imath\jmath}H,
+[D_{\imath},D_{\jmath}]H=ig\tau_aF_{a,\imath\jmath}H+ig_{\mathrm Y}Y B_{\imath\jmath}H,
 $$</p>
 <p>so the curvature defined above is the one that appears in the commutator. Under $g\to0$ and $g_{\mathrm Y}\to0$, the four connections become four independent abelian Maxwell fields; the covariant derivative becomes the ordinary derivative, the curvature becomes the abelian field strength, and the scalar kinetic term becomes the free kinetic term of four real massless scalars. The gauge symmetry is then absent, and the four connections have no self-interaction. At nonzero couplings the non-abelian curvature produces the two triple and four quartic gauge vertices; the abelian curvature produces no self-vertex. The gauge boson part of the action is therefore the standard Yang–Mills action for $\mathrm{SU}(2)_L$ plus Maxwell for $\mathrm{U}(1)_Y$.</p>
-<p>The scalar kinetic term contains the interactions between the connections and the doublet. Writing $H=(\phi_1+i\phi_2,\phi_3+i\phi_4)^T/\sqrt2$ and expanding $(D_\imath H)^\dagger D_{\imath} H$ gives quadratic terms in the connections multiplied by $\phi_i\phi_j$ and linear terms in $W_{a,\imath}$ multiplied by $\phi_i\partial_{\imath}\phi_j$. The latter are the Goldstone–vector mixing terms that vanish in unitary gauge after the Goldstone fields are eaten; the former become the vector mass matrix after $\phi_3=v$. No independent gauge-scalar coupling appears, because the entire interaction is generated by the covariant derivative.</p>
+<p>The scalar kinetic term contains the interactions between the connections and the doublet. Writing $H=(\phi_1+i\phi_2,\phi_3+i\phi_4)^T/\sqrt2$ and expanding $(D_{\imath} H)^\dagger D_{\imath} H$ gives quadratic terms in the connections multiplied by $\phi_i\phi_j$ and linear terms in $W_{a,\imath}$ multiplied by $\phi_i\partial_{\imath}\phi_j$. The latter are the Goldstone–vector mixing terms that vanish in unitary gauge after the Goldstone fields are eaten; the former become the vector mass matrix after $\phi_3=v$. No independent gauge-scalar coupling appears, because the entire interaction is generated by the covariant derivative.</p>
 <h2 id="the-broken-basis-and-the-residual-group">The Broken Basis and the Residual Group</h2>
 <p>After the neutral component acquires $v$, the mass matrix for the neutral connections is</p>
 <p>$$
@@ -189,13 +189,13 @@ g^2 &amp; -g g_{\mathrm Y}\\
 $$</p>
 <p>in the $(W_{3},B)$ basis. It has eigenvalues $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is</p>
 <p>$$
-A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,
+A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath},
 \qquad
 \sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}},
 $$</p>
 <p>and the massive eigenvector is</p>
 <p>$$
-Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,
+Z_{\imath}=\cos\theta_W W_{3,\imath}-\sin\theta_W B_{\imath},
 \qquad
 M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}.
 $$</p>
@@ -210,7 +210,7 @@ $$</p>
 <p>The category has no $\mathrm{SU}(3)_c$ factor: there are no colour generators, no colour-indexed connection, no colour curvature and no colour ghost. The only non-abelian structure is $\mathrm{SU}(2)_L$, with its three generators and its adjoint connection. The absence of colour also means there is no strong CP angle and no colour contribution to any beta function or thermal potential. These are not extra assumptions; they follow from the stated field content and gauge group, and they distinguish the model sharply from the parent Standard Model and from QCD.</p>
 <h2 id="additional-structural-notes">Additional Structural Notes</h2>
 <h2 id="normalisation-and-consistency-remarks">Normalisation and Consistency Remarks</h2>
-<p>The generator conventions used throughout the category are fixed so that the Pauli matrices $\tau_{a}$ obey $\tau_{a}\tau_{b}=\delta_{ab}+i\epsilon_{abc}\tau_{c}$ and $\operatorname{Tr}(\tau_{a}\tau_{b})=2\delta_{ab}$, with the $\mathrm{SU}(2)_L$ generators in the fundamental representation equal to $\tau_{a}/2$ and the covariant derivative $D_\imath=\partial_\imath+ig(\tau_{a}/2)W_{a,\imath}+ig_{\mathrm Y}YB_\imath$. The scalar doublet has hypercharge $Y=1/2$, so its electric charge matrix is $Q=T^3+Y=\operatorname{diag}(1,0)$ in the convention where the upper component is the charged field and the lower component is neutral in the vacuum. The gauge couplings $g,g_{\mathrm Y}$ and the vacuum expectation value $v$ define the tree-level masses $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, and the electromagnetic coupling is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.</p>
+<p>The generator conventions used throughout the category are fixed so that the Pauli matrices $\tau_{a}$ obey $\tau_{a}\tau_{b}=\delta_{ab}+i\epsilon_{abc}\tau_{c}$ and $\operatorname{Tr}(\tau_{a}\tau_{b})=2\delta_{ab}$, with the $\mathrm{SU}(2)_L$ generators in the fundamental representation equal to $\tau_{a}/2$ and the covariant derivative $D_{\imath}=\partial_{\imath}+ig(\tau_{a}/2)W_{a,\imath}+ig_{\mathrm Y}YB_{\imath}$. The scalar doublet has hypercharge $Y=1/2$, so its electric charge matrix is $Q=T^3+Y=\operatorname{diag}(1,0)$ in the convention where the upper component is the charged field and the lower component is neutral in the vacuum. The gauge couplings $g,g_{\mathrm Y}$ and the vacuum expectation value $v$ define the tree-level masses $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, and the electromagnetic coupling is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.</p>
 <p>Because the bosonic content has no chiral spin-half fields, all triangle anomaly coefficients are identically zero: there are no fermion lines to trace and no left-right hypercharge asymmetry. The only fields in loops are the gauge connections, the ghosts and the scalar doublet, and the scalar is a real representation of the gauge group in the sense that its contribution to the gauge anomaly vanishes. The theory is therefore consistent without any anomaly-cancellation condition; the price is the absence of the fermion and Yukawa sectors that the Standard Model parent supplies.</p>
 <h2 id="standing">Standing</h2>
 <p>This is the Standard Model's electroweak group with the color factor and spin-half content deleted. The parent treatment is <a href="the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html">The Symmetry Group SU(2)_L × U(1)_Y of the Electroweak Force</a> and <a href="the-electroweak-symmetry-group-and-the-hypercharge-assignment.html">The Electroweak Symmetry Group and the Hypercharge Assignment</a>.</p>
@@ -249,7 +249,7 @@ $$</p>
 <td>Electric charge</td>
 </tr>
 <tr>
-<td>$W_{a,\imath}$, $B_\imath$</td>
+<td>$W_{a,\imath}$, $B_{\imath}$</td>
 <td>The four connections</td>
 </tr>
 <tr>

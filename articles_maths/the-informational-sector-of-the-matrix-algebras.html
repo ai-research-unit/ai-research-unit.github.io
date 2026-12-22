@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector of the Matrix Algebras — Biquaternion Universe</title>
+  <meta name="description" content="This article is the instance of the finite-dimensional theory at the matrix algebras, and. It records the informational sector, the positive cone, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-of-the-matrix-algebras"><strong>The Informational Sector of the Matrix Algebras</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is the instance of the finite-dimensional theory at the matrix algebras $M_n(\mathbb C)$, $M_n(\mathbb R)$ and $M_n(\mathbb H)$. It records the informational sector, the positive cone, the trace and the state space in each case and points to the matrix-algebra articles of the corpus. The general definitions are in <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a> and <a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>.</p>
+<h2 id="the-complex-matrix-algebra">The Complex Matrix Algebra</h2>
+<p>Let $A=M_n(\mathbb C)$ with the conjugate-transpose involution $a^{*}=a^{\dagger}$. Then
+$$
+A^{+}=\mathrm{Herm}_n(\mathbb C),\qquad \dim_{\mathbb R}A^{+}=n^{2},\qquad \dim_{\mathbb C}A=n^{2},
+$$
+the positive cone $C_+$ is the cone of positive semidefinite Hermitian matrices, and the canonical trace is $\tau(a)=\operatorname{tr}(a)$, with $\tau(1)=n$. A state is a <strong>density matrix</strong>: $\rho\in\mathrm{Herm}_n(\mathbb C)$, $\rho\ge0$, $\operatorname{tr}\rho=1$. The pure states are the rank-one projections $|\psi\rangle\langle\psi|$; the minimal projections are all rank-one projections, and $\tau(e)=1$ for each. The spectral theorem is the unitary diagonalisation of Hermitian matrices. The entropy is $S(\rho)=-\operatorname{tr}(\rho\log\rho)$ with $0\le S(\rho)\le\log n$. The quantum layer is present for $n\ge2$.</p>
+<p><strong>Tensor products.</strong> $M_n(\mathbb C)\otimes_{\mathbb C}M_m(\mathbb C)\cong M_{nm}(\mathbb C)$, and the Hermitian slice of the complex tensor product is the real tensor product of the Hermitian slices: $\mathrm{Herm}_{nm}(\mathbb C)=\mathrm{Herm}_n(\mathbb C)\otimes_{\mathbb R}\mathrm{Herm}_m(\mathbb C)$.</p>
+<h2 id="the-real-matrix-algebra">The Real Matrix Algebra</h2>
+<p>Let $A=M_n(\mathbb R)$ with the transpose involution $a^{*}=a^{\mathsf T}$. Then
+$$
+A^{+}=\mathrm{Sym}_n(\mathbb R),\qquad \dim_{\mathbb R}A^{+}=\frac{n(n+1)}2,
+$$
+$C_+$ is the cone of positive semidefinite real symmetric matrices, and the canonical trace is the matrix trace, with $\tau(1)=n$. A state is a real symmetric positive semidefinite matrix of trace one; the pure states are $vv^{\mathsf T}$ for unit vectors $v\in\mathbb R^{n}$. The entropy is $S(\rho)=-\operatorname{tr}(\rho\log\rho)$, with $0\le S(\rho)\le\log n$. The quantum layer is present for $n\ge2$, the smallest case being $M_2(\mathbb R)$, the split-quaternion algebra with its positive involution (see <a href="the-informational-sector-of-the-quaternions-and-split-quaternions.html">The Informational Sector of the Quaternions and Split Quaternions</a>).</p>
+<p><strong>Tensor products.</strong> $M_n(\mathbb R)\otimes_{\mathbb R}M_m(\mathbb R)\cong M_{nm}(\mathbb R)$. The Hermitian slice of a real tensor product is not the tensor product of the slices:
+$$
+(A\otimes_{\mathbb R}B)^{+}=(A^{+}\otimes_{\mathbb R}B^{+})\oplus(A^{-}\otimes_{\mathbb R}B^{-}),
+$$
+because the involution of the product is $\sigma\otimes\sigma$ and not $\sigma\otimes\operatorname{id}$.</p>
+<h2 id="the-quaternionic-matrix-algebra">The Quaternionic Matrix Algebra</h2>
+<p>Let $A=M_n(\mathbb H)$ with the conjugate-transpose involution $a^{*}=a^{\dagger}$ (quaternionic conjugation of the entries). As a real algebra, $M_n(\mathbb H)$ is a simple finite-dimensional real $\mathrm{C}^{*}$-algebra with one irreducible module $\mathbb H^{n}$. Then
+$$
+A^{+}=\mathrm{Herm}_n(\mathbb H),\qquad \dim_{\mathbb R}A^{+}=n(2n-1),
+$$
+the positive cone is the cone of quaternionic Hermitian positive semidefinite matrices, and the canonical trace is $\tau(a)=\sum_i\operatorname{Re}(a_{ii})$, with $\tau(1)=n$ and $\tau(e)=1$ for every minimal projection (a rank-one quaternionic projection). A state is a quaternionic Hermitian positive semidefinite matrix of trace one. The spectral theorem holds for quaternionic Hermitian matrices (the eigenvalues are real and may be taken in a canonical form; the diagonalisation uses unitary quaternionic matrices). The entropy is $-\tau(\rho\log\rho)$ with $0\le S(\rho)\le\log n$.</p>
+<p><strong>Complexification.</strong> $M_n(\mathbb H)\otimes_{\mathbb R}\mathbb C\cong M_{2n}(\mathbb C)$ as complex algebras. The involution complexifies as well and is a positive involution on $M_{2n}(\mathbb C)$, conjugate to the conjugate-transpose involution; its fixed space is the complexification of $\mathrm{Herm}_n(\mathbb H)$ (of complex dimension $n(2n-1)$) and is not $\mathrm{Herm}_{2n}(\mathbb C)$.</p>
+<h2 id="the-minimal-case">The Minimal Case</h2>
+<p>Among the complex matrix algebras, $M_2(\mathbb C)$ is the smallest with the quantum layer ($n\ge2$). Its informational sector $\mathrm{Herm}_2(\mathbb C)$ has real dimension $4$ and is the sector of the biquaternion algebra; see <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Algebra</th>
+<th>Involution</th>
+<th>$A^{+}$</th>
+<th>$\dim_{\mathbb R}A^{+}$</th>
+<th>Trace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_n(\mathbb C)$</td>
+<td>conjugate transpose</td>
+<td>$\mathrm{Herm}_n(\mathbb C)$</td>
+<td>$n^{2}$</td>
+<td>matrix trace</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb R)$</td>
+<td>transpose</td>
+<td>$\mathrm{Sym}_n(\mathbb R)$</td>
+<td>$n(n+1)/2$</td>
+<td>matrix trace</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb H)$</td>
+<td>quaternionic conjugate transpose</td>
+<td>$\mathrm{Herm}_n(\mathbb H)$</td>
+<td>$n(2n-1)$</td>
+<td>real part of the matrix trace</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>. The general definitions.</li>
+<li><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. The case $n=2$.</li>
+<li><a href="the-informational-sector-of-the-quaternions-and-split-quaternions.html">The Informational Sector of the Quaternions and Split Quaternions</a>. The cases $\mathbb H$ and $\mathbb H_{\mathrm{spl}}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

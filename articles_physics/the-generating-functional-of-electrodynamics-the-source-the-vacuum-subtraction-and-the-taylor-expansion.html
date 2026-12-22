@@ -103,11 +103,11 @@ $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, fo
 external: $J$ is a commuting vector, $\bar\eta$ and $\eta$ are Grassmann, and none of them is integrated over.</p>
 <p><strong>Why two sources.</strong> One per independent field: the photon's and the fermion's. The scalar, if kept, adds a third
 commuting source. The count is the content's, and it is the same count the chain slot gives.</p>
-<p><strong>The source is the current.</strong> Varying the exponent with respect to $A_\imath$ before integrating gives the
+<p><strong>The source is the current.</strong> Varying the exponent with respect to $A_{\imath}$ before integrating gives the
 inhomogeneous Maxwell equation with the source on the right,
-$\sum_\jmath\varepsilon_\jmath\partial_\jmath F_{\jmath\imath}=J_\imath$, so the photon's source is the external current the field
-responds to. A shift $A_\imath\mapsto A_\imath+\partial_\imath\alpha$ moves the source term by
-$-\int\alpha\sum_\imath\varepsilon_\imath\partial_\imath J_\imath$, and the integral can be invariant only if the divergence
+$\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$, so the photon's source is the external current the field
+responds to. A shift $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\alpha$ moves the source term by
+$-\int\alpha\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}$, and the integral can be invariant only if the divergence
 vanishes: conservation is the condition for the source to couple to the connection at all, and not an added
 assumption about it. The same shift is the zero mode of the free quadratic form, and it is why the Gaussian of the
 free case needs the gauge fixing of
@@ -136,7 +136,7 @@ no-external-point piece only; the products that survive are the logarithm's busi
 <h2 id="the-taylor-expansion">The Taylor Expansion</h2>
 <p>The functional derivatives bring down the fields:</p>
 <p>$$
-\frac{\delta}{\delta J_\imath(x)}Z=2\pi i\langle A_\imath(x)\rangle Z,
+\frac{\delta}{\delta J_{\imath}(x)}Z=2\pi i\langle A_{\imath}(x)\rangle Z,
 \qquad
 \frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar{\tilde{Ξ}}(x)\rangle Z .
 $$</p>
@@ -206,9 +206,9 @@ diagrams split into two clusters then $Z=Z_AZ_B$ and $W=W_A+W_B$. The subtractio
 $W$ start at one external point.</p>
 <p><strong>The derivatives.</strong></p>
 <p>$$
-\frac{\delta W}{\delta J_\imath(x)}=\langle A_\imath(x)\rangle,
+\frac{\delta W}{\delta J_{\imath}(x)}=\langle A_{\imath}(x)\rangle,
 \qquad
-\frac{\delta^{2}W}{\delta J_\imath(x)\,\delta J_\jmath(y)}=D_{\imath\jmath}(x-y),
+\frac{\delta^{2}W}{\delta J_{\imath}(x)\,\delta J_{\jmath}(y)}=D_{\imath\jmath}(x-y),
 $$</p>
 <p>the one-point function and the propagator; the third derivative is the connected three-point function, which is the
 vertex, and the fourth is the connected scattering amplitude.</p>
@@ -260,7 +260,7 @@ about the same integral.</p>
 <p>The free integral is Gaussian:</p>
 <p>$$
 Z_0[J,\bar\eta,\eta]
-=\exp\Bigl[-\frac{i}{2}\int J_\imath D_{\imath\jmath}J_\jmath
+=\exp\Bigl[-\frac{i}{2}\int J_{\imath} D_{\imath\jmath}J_{\jmath}
 -i\int\bar\eta\,S\,\eta\Bigr],
 $$</p>
 <p>with $D$ the photon propagator and $S$ the Dirac propagator. The two quadratic forms are the inverses of the free
@@ -270,7 +270,7 @@ free action is quadratic. The photon's quadratic form is $D^{-1}$, the fermion's
 their inverses. Completing the square shifts $A$ by the kernel acting on $J$, and $\tilde{Ξ}$ by $S\eta$; the shift is a
 change of integration variable, so the measure is unchanged and what remains is the source-free integral times the
 exponent above.</p>
-<p><strong>The photon's determinant needs the gauge.</strong> The unfixed operator $k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath$ has one zero
+<p><strong>The photon's determinant needs the gauge.</strong> The unfixed operator $k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}$ has one zero
 eigenvalue at every $k$ — the longitudinal direction — so its determinant vanishes and the free functional does not
 exist as written. The fixing replaces that eigenvalue by $k^{2}/\xi$, the determinant becomes $(k^{2})^{4}/\xi$ per
 mode, and the $1/\xi$ is source-independent, so it cancels in $Z/Z[0]$. What survives in the ratio is the $\xi$ of the
@@ -295,7 +295,7 @@ convention, and the amplitudes' independence of it is the amputation's statement
 <ol>
 <li>The integral. Three field variables, two sources; a third source if the scalar is kept.</li>
 <li>The exponent. $2\pi$ times the action and the same $2\pi$ times the source pairing; one normalisation and not two.</li>
-<li>The source. $\sum_\jmath\varepsilon_\jmath\partial_\jmath F_{\jmath\imath}=J_\imath$; gauge invariance forces $\sum_\imath\varepsilon_\imath\partial_\imath J_\imath=0$.</li>
+<li>The source. $\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$; gauge invariance forces $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}=0$.</li>
 <li>The division. $Z/Z[0]$ keeps the diagrams with at least one external point.</li>
 <li>The logarithm. $Z_{A\cup B}=Z_AZ_B$ gives $W_{A\cup B}=W_A+W_B$, so $W$ is the connected sum.</li>
 <li>The Taylor coefficient. One factor $2\pi i$ per external field.</li>
@@ -334,7 +334,7 @@ term are fixed.</p>
 <td>the generating functional</td>
 </tr>
 <tr>
-<td>$J_\imath$</td>
+<td>$J_{\imath}$</td>
 <td>the photon source, the external current</td>
 </tr>
 <tr>

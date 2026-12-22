@@ -93,8 +93,8 @@ with the compact integrand of the density article:</p>
 <p>$$
 \begin{aligned}
 \mathcal L_{1}&amp;=-\tfrac14\sum_a\sum_{\imath\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath},\\
-\mathcal L_{1/2}&amp;=\sum_f\sum_\imath\bar\psi_f\,\mathbf D\psi_f,\\
-\mathcal L_{0}&amp;=\sum_\imath(D_\imath H)^\dagger(D_\imath H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1/2}&amp;=\sum_f\sum_{\imath}\bar\psi_f\,\mathbf D\psi_f,\\
+\mathcal L_{0}&amp;=\sum_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&amp;=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
 \mathcal L_{1,\mathrm{top}}&amp;=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
@@ -117,7 +117,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathcal L_{1/2}$</td>
-<td>fermion kinetic with gauge interactions inside $D_\imath$</td>
+<td>fermion kinetic with gauge interactions inside $D_{\imath}$</td>
 <td>$S_{1/2}$</td>
 </tr>
 <tr>
@@ -153,7 +153,7 @@ $$</p>
 <p>A functional rather than a function: $\mathcal{L}(r)$ depends on the fields and their first derivatives at one point, while $S$ depends on the field configuration over the whole region, so two configurations agreeing at a point and differing elsewhere have the same density there and different actions.</p>
 <p>A variational principle: the equations of motion are the stationarity conditions of $S$ under variations vanishing on the boundary,</p>
 <p>$$
-\frac{\delta S}{\delta\tilde{\Xi}(r)}=\frac{\partial\mathcal{L}}{\partial\tilde{\Xi}}-\sum_\imath\varepsilon_\imath\frac{\partial}{\partial r_\imath}\frac{\partial\mathcal{L}}{\partial\bigl(\partial\tilde{\Xi}/\partial r_\imath\bigr)}=0,
+\frac{\delta S}{\delta\tilde{\Xi}(r)}=\frac{\partial\mathcal{L}}{\partial\tilde{\Xi}}-\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\frac{\partial\mathcal{L}}{\partial\bigl(\partial\tilde{\Xi}/\partial r_{\imath}\bigr)}=0,
 $$</p>
 <p>so only the action states what is held fixed at the boundary and why the boundary term may be dropped.</p>
 <p>A coupling to the phase: the action is what the path integral exponentiates, and $2\pi S$ must be an angle. A global object with boundary data: two Lagrangians differing by a total derivative give the same equations of motion and different actions on a region with a boundary.</p>
@@ -161,7 +161,7 @@ $$</p>
 <h3 id="4-boundary-terms-and-the-parameter-outside-the-blocks">4. Boundary terms and the parameter outside the blocks</h3>
 <p>A total derivative integrates to a surface term,</p>
 <p>$$
-\int_\Omega d^{4}r_\Phi\sum_\imath\varepsilon_\imath\frac{\partial V_\imath}{\partial r_\imath}=\oint_{\partial\Omega}\sum_\imath\varepsilon_\imath\,d\Sigma_\imath V_\imath,
+\int_\Omega d^{4}r_\Phi\sum_{\imath}\varepsilon_{\imath}\frac{\partial V_{\imath}}{\partial r_{\imath}}=\oint_{\partial\Omega}\sum_{\imath}\varepsilon_{\imath}\,d\Sigma_{\imath} V_{\imath},
 $$</p>
 <p>so such a term contributes nothing to the equations of motion in the interior and a boundary term to the action. The density is truncated at dimension four and counts no total derivative as a separate block.</p>
 <p>The vacuum angle multiplies the topological density, which is a total derivative. It is absent as a separate local term and present as a parameter. Its integral need not vanish: on a finite-action configuration</p>
@@ -197,7 +197,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathcal L_{1/2}$</td>
-<td>fermion kinetic inside $D_\imath$</td>
+<td>fermion kinetic inside $D_{\imath}$</td>
 <td>$S_{1/2}$</td>
 <td>the covariant derivative is untouched</td>
 </tr>

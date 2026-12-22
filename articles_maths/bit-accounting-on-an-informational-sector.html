@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bit Accounting on an Informational Sector: Congruence, Dyadic Approximation and Bit Loss — Biquaternion Universe</title>
+  <meta name="description" content="Let be a finite-dimensional unital complex -algebra with canonical positive trace. Fix a complex basis of; the algebra is then identified with, where and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="bit-accounting-on-an-informational-sector-congruence-dyadic-approximation-and-bit-loss"><strong>Bit Accounting on an Informational Sector: Congruence, Dyadic Approximation and Bit Loss</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with canonical positive trace $\tau$. Fix a complex basis of $A$; the algebra is then identified with $\mathbb C^d$, where
+$$
+d=\dim_{\mathbb C}A=\sum_i n_i^2
+\qquad\text{for }A\cong\bigoplus_iM_{n_i}(\mathbb C),
+$$
+and with $\mathbb R^{2d}$ as a real vector space. An element $a\in A$ has $d$ complex coordinates and $2d$ real coordinates. No coordinate ambiguity is left unspecified once the basis is chosen.</p>
+<p>This is a finite-precision bit-accounting article. The bits counted are bits of the coordinates of $a$ in a dyadic lattice and in a congruence class modulo $2^q$. They are not a von Neumann entropy and not an entanglement measure; the relation to <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a> and <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a> is by analogy of bit budgets, not by identification of the two quantities. <strong>Scope.</strong> The lattice below is on the full $2d$-real-coordinate algebra $A$. This is an encoding note, not a state-space article; the Hermitian slice $A^+$, which carries $d$ real coordinates in a compatible real basis, has its own version of the count in the section <em>The Hermitian Slice</em>.</p>
+<h2 id="the-lattice-and-congruence">The Lattice and Congruence</h2>
+<p><strong>Definition (dyadic lattice).</strong> Put
+$$
+\Lambda_0=\mathbb Z[i]^d\subset\mathbb C^d
+\cong\mathbb Z^{2d}\subset\mathbb R^{2d},
+$$
+where $\mathbb Z[i]=\{m+in:m,n\in\mathbb Z\}$. For an integer $b\ge0$, define
+$$
+\Lambda_b=2^{-b}\Lambda_0.
+$$
+Thus a point of $\Lambda_b$ has each real coordinate of the form $k\,2^{-b}$ with $k\in\mathbb Z$, and each complex coordinate of the form $(k+i\ell)2^{-b}$.</p>
+<p><strong>Definition (congruence modulo $2^q$).</strong> For $a,a_1\in\Lambda_b$ and an integer $q\ge0$, write
+$$
+a\equiv a_1\pmod{2^q}
+\quad\Longleftrightarrow\quad
+a-a_1\in2^q\Lambda_0.
+$$
+Entrywise this means:
+- in $\mathbb C^d$: each of the $d$ complex coordinates differs by an element of $2^q\mathbb Z[i]$;
+- in $\mathbb R^{2d}$: each of the $2d$ real coordinates differs by an integer multiple of $2^q$.</p>
+<p>The congruence is in the chosen coordinate basis. If a congruence is imposed entrywise in a matrix representation $M_n(\mathbb C)$, that must be stated separately, because a basis change does not preserve entrywise integrality in general.</p>
+<p><strong>Bit count per coordinate in $\Lambda_0$.</strong> An element of $\Lambda_0=\mathbb Z[i]^d$ modulo $2^q$ has:
+- for each real coordinate: a residue class in $\mathbb Z/2^q\mathbb Z$, hence $q$ bits;
+- for each complex coordinate (two real coordinates): a residue class in $(\mathbb Z/2^q\mathbb Z)^2$, hence $2q$ bits;
+- for a full element of $A$ ($d$ complex, $2d$ real coordinates): $2dq$ bits.</p>
+<p>Equivalently, the number of residue classes in $\Lambda_0/2^q\Lambda_0$ is
+$$
+(2^{2q})^d=2^{2dq}.
+$$</p>
+<h2 id="packing-and-rounding">Packing and Rounding</h2>
+<p><strong>Proposition (rounding).</strong> For every real vector $x\in\mathbb R^{2d}$, there is a point $a\in\Lambda_b$ such that in every real coordinate
+$$
+|x_j-a_j|\le 2^{-b-1}.
+$$
+Consequently the Euclidean rounding error is at most
+$$
+\|x-a\|_2\le\sqrt{2d}\,2^{-b-1}=2^{(1/2)\log_2(2d)-b-1}.
+$$</p>
+<p><em>Proof.</em> Each real coordinate is rounded to the nearest element of $2^{-b}\mathbb Z$; the spacing is $2^{-b}$, so the error is at most half the spacing. Summing the squares of $2d$ coordinate errors gives the Euclidean bound.</p>
+<p><strong>Density reduction by congruence.</strong> At dyadic resolution $b$, taking a congruence class modulo $2^q$ fixes $q$ bits per real coordinate out of the $b+q$ bits that specify a dyadic value together with its congruence class. Equivalently:
+- per real coordinate, the admissible set is a fraction $2^{-q}$ of the unrestricted choices; the bit count retained is $b$, the bit loss in the congruence sector is $q$;
+- per complex coordinate, the fraction is $2^{-2q}$ and the loss is $2q$ bits;
+- per full element of $A$, the fraction is $2^{-2dq}$ and the loss is $2dq$ bits.</p>
+<p>This is the exact coordinatewise accounting; the logarithm base $2$ of the number of allowed lifts in the dyadic sector is $b$ per real coordinate, and the congruence restriction reduces the unrestricted count by the corresponding power of $2$. For a general dyadic resolution $b$, the quotient $\Lambda_b/2^q\Lambda_0$ has $2^{2d(b+q)}$ classes. The congruence-sector count $2^{2dq}$ listed in the tables counts the residue choices modulo $2^q$ alone.</p>
+<h2 id="the-congruence-fraction">The Congruence Fraction</h2>
+<p>Let $b,q\ge0$ with $b+q&gt;0$. In a real coordinate the dyadic precision contributes $b$ bits and the congruence class contributes $q$ bits. The <strong>congruence fraction</strong> is
+$$
+\beta=\frac{b}{b+q}.
+$$
+It is the fraction of the total per-coordinate bit budget that is carried by the dyadic precision; the remaining fraction
+$$
+1-\beta=\frac{q}{b+q}
+$$
+is carried by the congruence class.</p>
+<p><strong>Limits.</strong>
+- $b=q$: $\beta=1/2$; the dyadic and congruence bits are equal.
+- $b\gg q$: $\beta\to1$; dyadic precision dominates and the congruence accounts for a vanishing fraction.
+- $b\ll q$: $\beta\to0$; the congruence class dominates.
+- $q=0$: $\beta=1$; pure dyadic lattice $\Lambda_b$ with no congruence.
+- $b=0$: $\beta=0$; pure congruence in $\Lambda_0=\mathbb Z[i]^d$.</p>
+<h2 id="worked-examples">Worked Examples</h2>
+<h3 id="one-real-coordinate">One Real Coordinate</h3>
+<p>Let $x\in\mathbb R$ and $a\in2^{-b}\mathbb Z$. Then:
+- dyadic precision: $b$ bits; rounding error $\le2^{-b-1}$;
+- congruence modulo $2^q$: $q$ bits, corresponding to one of $2^q$ residue classes;
+- total: $b+q$ bits; congruence fraction $\beta=b/(b+q)$.</p>
+<p>For $b=3$, $q=2$: total $5$ bits ($3$ dyadic $+2$ congruence), $\beta=3/5=0.6$, rounding error at most $2^{-4}=1/16$, and $2^2=4$ residue classes. For $b=2$, $q=1$: $3$ bits, $\beta=2/3$, error at most $1/8$, two residue classes.</p>
+<h3 id="one-complex-coordinate">One Complex Coordinate</h3>
+<p>Let $z=x+iy\in\mathbb C$, with precision $b$. Then:
+- dyadic precision: $2b$ bits (real and imaginary parts), coordinatewise error $\le2^{-b-1}$ in each part; Euclidean error $\le\sqrt2\,2^{-b-1}$;
+- congruence modulo $2^q$: $2q$ bits, hence $2^{2q}$ congruence residue classes;
+- total: $2(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.</p>
+<p>For $b=3$, $q=2$: $10$ bits total ($6$ dyadic $+4$ congruence), $\beta=0.6$, $16$ congruence residue classes, error at most $1/16$ per real part and at most $\sqrt2/16\approx0.0884$ in the complex plane.</p>
+<h3 id="one-full-element-of-math134">One Full Element of $A$</h3>
+<p>An element $a\in A$ has $d$ complex coordinates, hence $2d$ real coordinates. Then:
+- dyadic precision: $2db$ bits, with each real coordinate error at most $2^{-b-1}$ and Euclidean error at most $\sqrt{2d}\,2^{-b-1}$;
+- congruence modulo $2^q$: $2dq$ bits, hence $2^{2dq}$ residue classes;
+- total: $2d(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.</p>
+<p><strong>Examples for matrix blocks.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra</th>
+<th style="text-align: right;">$d=\dim_{\mathbb C}A$</th>
+<th style="text-align: right;">real coordinates</th>
+<th style="text-align: right;">bits at precision $b$</th>
+<th style="text-align: right;">congruence bits at modulus $q$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_2(\mathbb C)$</td>
+<td style="text-align: right;">$4$</td>
+<td style="text-align: right;">$8$</td>
+<td style="text-align: right;">$8b$</td>
+<td style="text-align: right;">$8q$</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb C)$</td>
+<td style="text-align: right;">$n^2$</td>
+<td style="text-align: right;">$2n^2$</td>
+<td style="text-align: right;">$2n^2b$</td>
+<td style="text-align: right;">$2n^2q$</td>
+</tr>
+<tr>
+<td>$\mathbb C$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">$2b$</td>
+<td style="text-align: right;">$2q$</td>
+</tr>
+</tbody>
+</table></div>
+<p>For $A=M_n(\mathbb C)$ at $b=3$, $q=2$: dyadic $6n^2$ bits, congruence $4n^2$ bits, total $10n^2$ bits, $\beta=3/5$.</p>
+<h3 id="the-hermitian-slice">The Hermitian Slice</h3>
+<p>An element of the Hermitian slice $A^+$ has $d$ real coordinates in a compatible real basis (for a single matrix block $M_n(\mathbb C)$, the $n^2$ real coordinates of an $n\times n$ Hermitian matrix: $n$ real diagonal entries and $n(n-1)/2$ complex off-diagonal entries, hence $n+2\cdot n(n-1)/2=n^2$ real coordinates). With the lattice $\Lambda_0^+=\mathbb Z^d$ in these coordinates and $\Lambda_b^+=2^{-b}\Lambda_0^+$:
+- dyadic precision: $db$ bits, each real coordinate error at most $2^{-b-1}$, Euclidean error at most $\sqrt d\,2^{-b-1}$;
+- congruence modulo $2^q$: $dq$ bits, hence $2^{dq}$ residue classes;
+- total: $d(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.</p>
+<p>For $A=M_2(\mathbb C)$, $d=4$: the Hermitian slice has $4$ real coordinates, dyadic $4b$ bits and congruence $4q$ bits, half the coordinate count of the full algebra. For $A=M_n(\mathbb C)$, $d=n^2$, the Hermitian slice has $n^2$ real coordinates against $2n^2$ real coordinates for the full algebra.</p>
+<h2 id="residue-class-checks">Residue Class Checks</h2>
+<ol>
+<li><strong>Full algebra modulo $2^q$.</strong> The quotient $\Lambda_0/2^q\Lambda_0$ has $2^{2dq}$ elements. For $A=M_2(\mathbb C)$ and $q=2$, this is $2^{16}=65536$; the Hermitian slice has $2^{4\cdot2}=2^8=256$ classes.</li>
+<li><strong>One complex coordinate modulo $2^q$.</strong> The quotient is $(\mathbb Z/2^q\mathbb Z)^2$ of size $2^{2q}$; for $q=3$, $64$ classes.</li>
+<li><strong>Packing consistency.</strong> The number of dyadic points in a fundamental cube of side $1$ at resolution $b$ is $2^{2db}$; the congruence class fixes $2dq$ binary choices, and the total number of labelled classes at resolution $b$ is $2^{2d(b+q)}$.</li>
+<li><strong>Hermitian slice.</strong> The real dimension of $A^+$ equals the complex dimension of $A$ when $A$ is a full matrix algebra; for a general finite-dimensional complex $\mathrm{C}^{*}$-algebra it equals $\dim_{\mathbb C}A=\sum_i n_i^2$. This is the dimension identity $\dim_{\mathbb R}A^+=\dim_{\mathbb C}A$ proved in <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>.</li>
+</ol>
+<h2 id="scope-and-distinctions">Scope and Distinctions</h2>
+<ol>
+<li><strong>Coordinate bits are not entropy.</strong> The count $2d(b+q)$ is a raw coordinate budget; the von Neumann entropy of a state is a different quantity computed from the eigenvalues and the trace.</li>
+<li><strong>Basis dependence.</strong> The lattice $\Lambda_0$ depends on the chosen complex basis of $A$. A change of basis by a matrix with non-integral entries does not preserve the lattice or the entrywise congruence; claims about bit loss must specify the basis.</li>
+<li><strong>Congruence versus precision.</strong> The dyadic precision $b$ is the number of fractional binary digits retained; the modulus $q$ is the number of binary digits discarded in each coordinate by the congruence. The fraction $\beta=b/(b+q)$ is their ratio per coordinate, not a state-dependent information quantity.</li>
+<li><strong>No physical dimension.</strong> The count is an algebraic encoding count; no spacetime, dynamics or physical bit is introduced.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>general formula</th>
+<th>$A=M_n(\mathbb C)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>complex dimension $d$</td>
+<td>$\sum_i n_i^2$</td>
+<td>$n^2$</td>
+</tr>
+<tr>
+<td>real dimension</td>
+<td>$2d$</td>
+<td>$2n^2$</td>
+</tr>
+<tr>
+<td>Hermitian dimension</td>
+<td>$d$</td>
+<td>$n^2$</td>
+</tr>
+<tr>
+<td>dyadic bits at precision $b$</td>
+<td>$2db$</td>
+<td>$2n^2b$</td>
+</tr>
+<tr>
+<td>congruence bits at modulus $q$</td>
+<td>$2dq$</td>
+<td>$2n^2q$</td>
+</tr>
+<tr>
+<td>total bits</td>
+<td>$2d(b+q)$</td>
+<td>$2n^2(b+q)$</td>
+</tr>
+<tr>
+<td>congruence classes mod $2^q$</td>
+<td>$2^{2dq}$</td>
+<td>$2^{2n^2q}$</td>
+</tr>
+<tr>
+<td>congruence fraction</td>
+<td>$\beta=b/(b+q)$</td>
+<td>$b/(b+q)$</td>
+</tr>
+<tr>
+<td>rounding error</td>
+<td>$\le\sqrt{2d}\,2^{-b-1}$</td>
+<td>$\le\sqrt{2}\,n\,2^{-b-1}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>. The Hermitian slice and the dimension identity $\dim_{\mathbb R}A^+=\dim_{\mathbb C}A$.</li>
+<li><a href="the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>. The dimension count for $M_n(\mathbb C)$, $M_n(\mathbb R)$ and $M_n(\mathbb H)$.</li>
+<li><a href="congruence-dyadic-approximation-and-bit-loss.html">Congruence, Dyadic Approximation and Bit Loss</a>. The classical Part III treatment of congruence and dyadic approximation.</li>
+<li><a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>. The entropy, distinguished from coordinate bit counts.</li>
+<li><a href="finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html">The Finite-Dimensional Lifts of the Classical Asymptotic Theorems</a>. The overview of the lifts.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

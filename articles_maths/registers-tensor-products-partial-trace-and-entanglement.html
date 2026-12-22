@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registers: Tensor Products, Partial Trace and Entanglement — Biquaternion Universe</title>
+  <meta name="description" content="Let be finite-dimensional unital complex -algebras with canonical positive traces. A register of factors is the tensor product with the tensor-product…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="registers-tensor-products-partial-trace-and-entanglement"><strong>Registers: Tensor Products, Partial Trace and Entanglement</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A_1,\dots,A_n$ be finite-dimensional unital complex $\mathrm{C}^{*}$-algebras with canonical positive traces $\tau_i$. A <strong>register</strong> of $n$ factors is the tensor product
+$$
+A_1\otimes\cdots\otimes A_n,
+$$
+with the tensor-product involution and the trace $\tau=\tau_1\otimes\cdots\otimes\tau_n$. This article defines the register algebra, tensor powers, the partial trace, reduced states, product and entangled states, and purifications. The measurement and channel theory is <a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a> and <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>; the general-dimension Schmidt decomposition is the physics-owned <a href="../articles_physics/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement, Schmidt Decomposition and Reduced States</a>, cited only; the biquaternion instance is <a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>.</p>
+<h2 id="the-register-algebra">The Register Algebra</h2>
+<p><strong>Definition.</strong> The algebra of a register of $n$ factors is the $n$-fold tensor product
+$$
+A^{\otimes n}=A_1\otimes_{\mathbb C}\cdots\otimes_{\mathbb C}A_n,
+$$
+where each tensor product is the algebraic tensor product completed by the unique $\mathrm{C}^{*}$-norm; since the algebras are finite-dimensional it is the algebraic tensor product. For $A=M_d(\mathbb C)$,
+$$
+A^{\otimes n}\cong M_{d^{n}}(\mathbb C);
+$$
+more generally, if $A_i\cong\bigoplus_jM_{d_{ij}}(\mathbb C)$, the tensor product is the direct sum of the matrix algebras of the products of the block sizes.</p>
+<p><strong>Proposition.</strong> $A^{\otimes n}$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with the involution
+$$
+(a_1\otimes\cdots\otimes a_n)^{*}=a_1^{*}\otimes\cdots\otimes a_n^{*}
+$$
+and the canonical trace $\tau=\tau_1\otimes\cdots\otimes\tau_n$; the tensor product of canonical traces is canonical.</p>
+<p><em>Proof.</em> The algebraic tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras is a $\mathrm{C}^{*}$-algebra under the spatial (unique) norm, the involution is an anti-automorphism, and positivity of the trace factors gives $\tau(a^{*}a)=\tau_1\otimes\cdots\otimes\tau_n(a^{*}a)&gt;0$ for $a\ne0$ by positivity of the GNS inner product on each factor. $\square$</p>
+<p><strong>Conventions.</strong> A <strong>state of the register</strong> is a state of $A^{\otimes n}$ in the sense of <a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>. The factor $A_i$ sits in $A^{\otimes n}$ as the subalgebra $A_i\otimes1\otimes\cdots\otimes1$; its projections and its trace are extended by tensoring with the other order units. The $n$-fold tensor power of a single algebra $A$ is written $A^{\otimes n}$.</p>
+<h2 id="the-partial-trace">The Partial Trace</h2>
+<p><strong>Definition.</strong> Let $A,B$ be finite-dimensional unital complex $\mathrm{C}^{*}$-algebras with their canonical traces $\tau_A,\tau_B$. The <strong>partial trace</strong> over $B$ is the linear map
+$$
+\tau_B:A\otimes B\to A,\qquad \tau_B(a\otimes b)=\tau_B(b)\,a.
+$$</p>
+<p><strong>Proposition.</strong> The map $\tau_B$ is well defined, linear, and satisfies
+$$
+\tau_A\bigl(\tau_B(z)\bigr)=\tau_{A\otimes B}(z),\qquad z\in A\otimes B.
+$$
+It is the unique map with these properties.</p>
+<p><em>Proof.</em> The elements $a\otimes b$ span $A\otimes B$ over $\mathbb C$ and are linearly independent in the tensor basis, so the formula defines a linear map. On a simple tensor the identity reads $\tau_A(a)\tau_B(b)=\tau_{A\otimes B}(a\otimes b)$, and linearity extends it. Uniqueness holds because the trace functional is non-degenerate on the product basis (or because $\tau_A$ is faithful). $\square$</p>
+<p><strong>Proposition (reduced state).</strong> If $\rho$ is a state of $A\otimes B$, then
+$$
+\rho_A=\tau_B(\rho)
+$$
+is a state of $A$.</p>
+<p><em>Proof.</em> Positivity: for $a\in A^{+}$, $\tau_A(a\,\tau_B(\rho))=\tau_{A\otimes B}((a\otimes1)\rho)\ge0$ since $\rho\ge0$ and $a\otimes1\ge0$; as $\tau_A$ is faithful and $a$ varies over $A^{+}$, $\tau_B(\rho)\ge0$. Normalisation: $\tau_A(\tau_B(\rho))=\tau_{A\otimes B}(\rho)=1$. $\square$</p>
+<p><strong>Convention.</strong> For a register of $n$ factors and a subset $S$ of the factors, $\rho_S$ denotes the partial trace over the complementary factors. For $S=\{i\}$ it is the <strong>reduced state</strong> of factor $i$.</p>
+<h2 id="product-separable-and-entangled-states">Product, Separable and Entangled States</h2>
+<p><strong>Definition.</strong> A state $\rho$ of $A\otimes B$ is <strong>product</strong> if $\rho=\rho_A\otimes\rho_B$ for states $\rho_A,\rho_B$; it is <strong>separable</strong> if it is a convex combination of product states; and it is <strong>entangled</strong> if it is not separable.</p>
+<p><strong>Proposition.</strong> A state $\rho$ of $A\otimes B$ is product if and only if $\rho_{AB}=\rho_A\otimes\rho_B$ where $\rho_A,\rho_B$ are its partial traces; equivalently, if and only if it has no correlations in the algebraic sense: $\tau_{AB}(\rho(a\otimes b))=\tau_A(\rho_Aa)\tau_B(\rho_Bb)$ for all $a,b$.</p>
+<p><em>Proof.</em> The forward implication is the multiplicativity of the tensor trace. Conversely, if the displayed factorisation holds for all $a,b$, the two states agree on the spanning set of pure tensors, hence on $A\otimes B$. $\square$</p>
+<p><strong>Proposition (pure product criterion).</strong> Let $\rho$ be a pure state of $A\otimes B$. Then $\rho$ is product if and only if its reduced state $\rho_A$ is pure.</p>
+<p><em>Proof.</em> If $\rho=\rho_A\otimes\rho_B$ with $\rho$ pure, both factors are pure. Conversely, let $\rho_A$ be pure with projection $p$, so $\rho_A=p$. Then
+$$
+0=\tau_{AB}\bigl(((1-p)\otimes1)\rho\bigr)=\tau_A\bigl((1-p)\rho_A\bigr)=\tau_A((1-p)p)=0.
+$$
+Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rho=0$, so $\rho=(p\otimes1)\rho(p\otimes1)=p\otimes\rho_B$ with $\rho_B=\tau_A(\rho)$ a state. $\square$</p>
+<p><strong>Remark.</strong> For a general pure bipartite state the reduced states $\rho_A$ and $\rho_B$ have the same nonzero spectrum; this is the Schmidt decomposition, which is stated and proved in the physics-owned article and is used here only as a citation. The <strong>entanglement entropy</strong> of a pure state is $S(\rho_A)$; the criterion above says that it vanishes exactly on product states.</p>
+<h2 id="purification">Purification</h2>
+<p><strong>Proposition (purification).</strong> Let $\rho$ be a state of $A$. There are a finite-dimensional $\mathrm{C}^{*}$-algebra $B$ and a pure state $|\Psi\rangle\langle\Psi|$ of $A\otimes B$ with reduced state $\rho$ on $A$.</p>
+<p><em>Proof.</em> Write the spectral resolution $\rho=\sum_{k=1}^{r}p_ke_k$ with $e_k$ orthogonal minimal projections. Take $B=M_r(\mathbb C)$ with its matrix trace and
+$$
+\Psi=\sum_{k=1}^{r}\sqrt{p_k}\,e_k\otimes|k\rangle\in A\otimes B.
+$$
+Then $\Psi$ is a unit vector in a representation where each $e_k$ is rank one, the projection $\rho_{AB}=|\Psi\rangle\langle\Psi|$ is pure, and tracing out $B$ gives $\sum_kp_ke_k=\rho$. $\square$</p>
+<p><strong>Corollary.</strong> Every state of every finite-dimensional $\mathrm{C}^{*}$-algebra has a purification, and the purifying algebra can be chosen to be a matrix algebra $M_r(\mathbb C)$ with $r$ at most the number of spectral terms of $\rho$.</p>
+<h2 id="summary">Summary</h2>
+<p>A register is a tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras with the tensor-product trace. The partial trace $\tau_B$ is the unique linear map with $\tau_B(a\otimes b)=\tau_B(b)a$, and it sends states to states. Product, separable and entangled states are defined by the convex structure of the state set; a pure bipartite state is product if and only if its reduced state is pure. Every state has a purification on $A\otimes M_r(\mathbb C)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{\otimes n}$</td>
+<td>$n$-fold tensor power</td>
+</tr>
+<tr>
+<td>$\tau_B$</td>
+<td>partial trace over $B$</td>
+</tr>
+<tr>
+<td>$\rho_A=\tau_B(\rho)$</td>
+<td>reduced state</td>
+</tr>
+<tr>
+<td>$\rho\otimes\sigma$</td>
+<td>product state</td>
+</tr>
+<tr>
+<td>$|\Psi\rangle\langle\Psi|$</td>
+<td>pure state</td>
+</tr>
+<tr>
+<td>$S(\rho_A)$</td>
+<td>entanglement entropy of a pure state</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement, Schmidt Decomposition and Reduced States</a>. The general-dimension Schmidt theorem, physics-owned and cited only.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>. The order of the factors.</li>
+<li><a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>. The instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

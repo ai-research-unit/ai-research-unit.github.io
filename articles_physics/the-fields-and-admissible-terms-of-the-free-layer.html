@@ -153,7 +153,7 @@ roster, the representations, the admissible terms and the ledger.</p>
 <td>colour and flavour</td>
 <td>2 each</td>
 <td>$m_f$</td>
-<td>$-\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}$</td>
+<td>$-\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}$</td>
 </tr>
 <tr>
 <td>0</td>
@@ -161,7 +161,7 @@ roster, the representations, the admissible terms and the ledger.</p>
 <td>none</td>
 <td>1</td>
 <td>$m_h$</td>
-<td>$\tfrac12\partial_\imath h\,\partial_\imath h$</td>
+<td>$\tfrac12\partial_{\imath} h\,\partial_{\imath} h$</td>
 </tr>
 </tbody>
 </table></div>
@@ -180,13 +180,13 @@ $$</p>
 three polarisations and not two.</p>
 <h2 id="the-representations">The Representations</h2>
 <p>The free layer's fields sit in Lorentz representations, and the representations fix the kinetic terms.</p>
-<p><strong>Spin 1.</strong> The vector representation. The field is $A_\imath$, the curvature is $F_{\imath\jmath}=\partial_\imath A_\jmath- \partial_\jmath A_\imath$,
-and the kinetic term is $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$. The mass term is $\tfrac12m^2A_\imath A_\imath$
+<p><strong>Spin 1.</strong> The vector representation. The field is $A_{\imath}$, the curvature is $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}- \partial_{\jmath} A_{\imath}$,
+and the kinetic term is $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$. The mass term is $\tfrac12m^2A_{\imath} A_{\imath}$
 for a real vector, or $m^2W_{+,\imath} W_{-,\imath}$ for a complex one.</p>
-<p><strong>Spin 1/2.</strong> The Dirac representation. The field is $\tilde{Ξ}$, the kinetic term is $-\sum_\imath\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$,
+<p><strong>Spin 1/2.</strong> The Dirac representation. The field is $\tilde{Ξ}$, the kinetic term is $-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$,
 and the mass term is $-m\bar{\tilde{Ξ}}\tilde{Ξ}$. The representation is reducible into two Weyl representations, and the mass
 couples them.</p>
-<p><strong>Spin 0.</strong> The scalar representation. The field is $h$, the kinetic term is $\tfrac12\partial_\imath h\,\partial_\imath h$,
+<p><strong>Spin 0.</strong> The scalar representation. The field is $h$, the kinetic term is $\tfrac12\partial_{\imath} h\,\partial_{\imath} h$,
 and the mass term is $-\tfrac12m_h^2h^2$.</p>
 <p>The gauge labels are not representations of the free layer's symmetry. With no vertex, no generator acts on the
 fields; the labels $\mathrm{SU}(3)_c$, $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ remain as addresses, and the only
@@ -272,19 +272,19 @@ $$</p>
 the generators, and the relative $\tfrac12$ of the $W$ term is the complex-field normalisation.</p>
 <p><strong>Vector mass.</strong></p>
 <p>$$
-M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath.
+M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_{\imath} Z_{\imath}.
 $$</p>
 <p>Each term has dimension two in the field and dimension two in the mass, so the total is four. The terms are quadratic
 and carry no derivative.</p>
 <p><strong>Fermion kinetic and mass.</strong></p>
 <p>$$
--\sum_f\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f.
+-\sum_f\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f.
 $$</p>
 <p>The kinetic term has dimension four; the mass term has dimension three in the field and one in the mass. Both are
 quadratic.</p>
 <p><strong>Scalar kinetic and mass.</strong></p>
 <p>$$
-\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2.
+\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2.
 $$</p>
 <p>The kinetic term has dimension four; the mass term has dimension two in the field and two in the mass.</p>
 <p>Every admissible term is quadratic. The quadraticity is the algebraic statement of the deletion: a cubic or quartic
@@ -401,8 +401,8 @@ changing the density.</p>
 <h2 id="the-flavour-sums">The Flavour Sums</h2>
 <p>The fermion line is a sum over the twelve Dirac fields:</p>
 <p>$$
--\sum_f\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-=-\sum_{f=1}^{12}\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_{f=1}^{12} m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
+-\sum_f\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
+=-\sum_{f=1}^{12}\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_{f=1}^{12} m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
 $$</p>
 <p>The sum is complete: the free layer does not restrict the flavour list. The restriction is a different operation, used
 by the one-generation and two-generation cases, and it is not the free layer's. The free layer keeps all twelve

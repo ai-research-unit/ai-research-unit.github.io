@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entropy Rates and Tensor Powers on an Informational Sector — Biquaternion Universe</title>
+  <meta name="description" content="Let be a finite-dimensional unital complex -algebra with its canonical trace, and consider states of. This article defines the tensor power, the entropy…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entropy-rates-and-tensor-powers-on-an-informational-sector"><strong>Entropy Rates and Tensor Powers on an Informational Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with its canonical trace $\tau$, and consider states $\rho_n$ of $A^{\otimes n}$. This article defines the tensor power, the entropy rate and the relative-entropy rate, and proves additivity, subadditivity across a cut and the existence of the entropy-rate limit. The entropy is <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>, the tensor products are <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>, the classical source is <a href="entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>, and the biquaternion instance is <a href="biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>.</p>
+<h2 id="tensor-powers-and-additivity">Tensor Powers and Additivity</h2>
+<p><strong>Definition.</strong> For a state $\rho$ of $A$, the <strong>$n$-fold tensor power</strong> is the state $\rho^{\otimes n}$ of $A^{\otimes n}$. For a sequence $\rho_n$ of states of $A^{\otimes n}$, the <strong>entropy rate</strong> is the limit
+$$
+h(\rho)=\lim_{n\to\infty}\frac{S(\rho_n)}{n}
+$$
+when the limit exists; its existence is proved below for every subadditive sequence.</p>
+<p><strong>Theorem (additivity).</strong> For states $\rho_1,\dots,\rho_n$ on finite-dimensional $\mathrm{C}^{*}$-algebras,
+$$
+S(\rho_1\otimes\cdots\otimes\rho_n)=\sum_{i=1}^{n}S(\rho_i).
+$$</p>
+<p><em>Proof.</em> It suffices to treat two factors. By functional calculus $\log(\rho_1\otimes\rho_2)=\log\rho_1\otimes1+1\otimes\log\rho_2$; taking the trace against $\rho_1\otimes\rho_2$ and using $\tau(\rho_1\otimes\rho_2)=\tau(\rho_1)\tau(\rho_2)=1$ gives the identity. Induction gives $n$ factors. $\square$</p>
+<p><strong>Corollary.</strong> For a tensor power, $S(\rho^{\otimes n})=n\,S(\rho)$ and the entropy rate is $S(\rho)$.</p>
+<h2 id="consistent-sequences-and-the-rate-limit">Consistent Sequences and the Rate Limit</h2>
+<p><strong>Definition.</strong> A sequence $\rho_n$ on $A^{\otimes n}$ is <strong>subadditive</strong> if
+$$
+S(\rho_{n+m})\le S(\rho_n)+S(\rho_m)\qquad(n,m\ge1),
+$$
+and <strong>consistent</strong> if the partial trace over the last factor,
+$$
+\operatorname{Tr}_{n}:\ A^{\otimes n}\to A^{\otimes (n-1)},
+$$
+sends $\rho_n$ to $\rho_{n-1}$ for every $n\ge2$. A <strong>stationary</strong> sequence is consistent and has the state of every block of length $m$ independent of the position of the block.</p>
+<p><strong>Proposition (stationary sequences are subadditive).</strong> For a stationary sequence put $a_n=S(\rho_{1\ldots n})$. Then
+$$
+a_{n+m}\le a_n+a_m,\qquad n,m\ge1.
+$$</p>
+<p><em>Proof.</em> Split the block of length $n+m$ into the first $n$ and the last $m$ sites. Subadditivity across this cut gives $S(\rho_{1\ldots n+m})\le S(\rho_{1\ldots n})+S(\rho_{n+1\ldots n+m})$, and stationarity identifies the second term with $S(\rho_{1\ldots m})=a_m$. $\square$</p>
+<p><strong>Lemma (Fekete).</strong> If $(a_n)$ satisfies $a_{n+m}\le a_n+a_m$, then the limit $\lim_{n\to\infty}a_n/n$ exists and equals $\inf_n a_n/n$.</p>
+<p><em>Proof.</em> Put $c=\inf_na_n/n$. Fix $m$ and write $n=qm+r$ with $0\le r&lt;m$; subadditivity gives $a_n\le qa_m+a_r$, hence
+$$
+\limsup_{n\to\infty}\frac{a_n}{n}\le\frac{a_m}{m}+\frac{a_r}{n}.
+$$
+Letting $n\to\infty$ and then $m\to\infty$ gives $\limsup a_n/n\le c$; since $c\le\liminf$, the limit exists and equals $c$. $\square$</p>
+<p><strong>Corollary.</strong> Every subadditive sequence has an entropy rate,
+$$
+h(\rho)=\lim_{n\to\infty}\frac{S(\rho_n)}{n}=\inf_{n}\frac{S(\rho_n)}{n}\ge0.
+$$
+For a product sequence $\rho_n=\rho^{\otimes n}$, $h(\rho)=S(\rho)$.</p>
+<h2 id="relative-entropy-rate">Relative Entropy Rate</h2>
+<p><strong>Proposition (product sequences).</strong> For product sequences $\rho_n=\rho^{\otimes n}$ and $\sigma_n=\sigma^{\otimes n}$ with $\sigma$ faithful,
+$$
+\frac{1}{n}D(\rho^{\otimes n}\|\sigma^{\otimes n})=D(\rho\|\sigma)
+$$
+for every $n$, so the <strong>relative-entropy rate</strong> is $D(\rho\|\sigma)$.</p>
+<p><em>Proof.</em> Additivity of $D$ on tensor products follows from $\log(\rho\otimes\rho')=\log\rho\otimes1+1\otimes\log\rho'$; iterating gives the identity. $\square$</p>
+<p><strong>Remark.</strong> For non-product sequences the limit of $D(\rho_n\|\sigma_n)/n$ requires an additional subadditivity hypothesis on the pair of sequences (a boundary term); the statement is not asserted here in the general case.</p>
+<h2 id="the-classical-specialization">The Classical Specialization</h2>
+<p>When $A=\mathbb C^{d}$ is commutative with the counting trace, the algebra $A^{\otimes n}$ is $\mathbb C^{d^{n}}$, a state $\rho_n$ is a probability distribution on $n$ coordinates, and the entropy rate is the classical entropy rate of a stationary source. The Shannon–McMillan–Breiman theorem and the source-coding interpretation are in <a href="entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>; they are the classical wing and are not reproved here.</p>
+<h2 id="summary">Summary</h2>
+<p>For a state $\rho$ of $A$ the tensor power has $S(\rho^{\otimes n})=nS(\rho)$. For any stationary sequence of states on $A^{\otimes n}$ (or any sequence whose block entropies are subadditive) the block entropies satisfy $a_{n+m}\le a_n+a_m$, so the entropy rate $h=\lim S(\rho_n)/n=\inf S(\rho_n)/n$ exists and is nonnegative. The relative-entropy rate exists and equals $D(\rho\|\sigma)$ on product sequences. The commutative case is the classical entropy-rate theorem.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{\otimes n}$</td>
+<td>$n$-fold tensor power</td>
+</tr>
+<tr>
+<td>$\rho_n$</td>
+<td>state of the register</td>
+</tr>
+<tr>
+<td>$a_n=S(\rho_n)$</td>
+<td>block entropy</td>
+</tr>
+<tr>
+<td>$h(\rho)$</td>
+<td>entropy rate</td>
+</tr>
+<tr>
+<td>$\operatorname{Tr}_n$</td>
+<td>partial trace over the last factor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>. The classical entropy rate.</li>
+<li><a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>. The tensor powers and partial traces.</li>
+<li><a href="biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>. The instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

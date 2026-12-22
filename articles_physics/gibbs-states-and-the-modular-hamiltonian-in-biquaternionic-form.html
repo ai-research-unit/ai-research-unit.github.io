@@ -104,24 +104,24 @@ $$</p>
 <h2 id="spectral-decomposition-and-the-partition-function">Spectral Decomposition and the Partition Function</h2>
 <p>Write the Hermitian Hamiltonian in its spectral form,
 $$
-\tilde H_{\Psi,\mathrm{ham}}=\sum_a \epsilon_a\,\widetilde Q_{\mathrm{id}}_{\mathrm{id},a},
+\tilde H_{\Psi,\mathrm{ham}}=\sum_a \epsilon_a\,\widetilde Q_{\mathrm{id},a},
 \qquad
-\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}\widetilde Q_{\mathrm{id}}_{\mathrm{id},b}=\delta_{ab}\widetilde Q_{\mathrm{id}}_{\mathrm{id},a},
+\widetilde Q_{\mathrm{id},a}\widetilde Q_{\mathrm{id},b}=\delta_{ab}\widetilde Q_{\mathrm{id},a},
 \qquad
-\sum_a\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}=e_t,
+\sum_a\widetilde Q_{\mathrm{id},a}=e_t,
 $$
 where the projectors are taken rank one; a degenerate eigenvalue is written as several equal $\epsilon_a$ and its projectors are summed. The spectral calculus defines the exponential by the same projectors,
 $$
-e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}=\sum_a e^{-\beta\epsilon_a}\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}.
+e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}=\sum_a e^{-\beta\epsilon_a}\widetilde Q_{\mathrm{id},a}.
 $$
-The doubled scalar part is linear, and every rank-one idempotent in the informational sector has $2\,\mathrm{Sc}(\widetilde Q_{\mathrm{id}}_{\mathrm{id},a})=1$. Hence
+The doubled scalar part is linear, and every rank-one idempotent in the informational sector has $2\,\mathrm{Sc}(\widetilde Q_{\mathrm{id},a})=1$. Hence
 $$
 Z(\beta)=2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}\right)
 =\sum_a e^{-\beta\epsilon_a}
 $$
 and, with $\tilde\rho_\beta=Z^{-1}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$,
 $$
-\tilde\rho_\beta=\sum_a p_a\,\widetilde Q_{\mathrm{id}}_{\mathrm{id},a},
+\tilde\rho_\beta=\sum_a p_a\,\widetilde Q_{\mathrm{id},a},
 \qquad
 p_a=\frac{e^{-\beta\epsilon_a}}{Z},\qquad
 \sum_a p_a=1,\qquad p_a&gt;0.
@@ -170,7 +170,7 @@ the variance of the Hamiltonian in the Gibbs state. This is the finite-dimension
 $$
 \tilde H_{\Psi,\mathrm{ham}}=\frac{\omega}{2}\,i\vec e_z,\qquad \omega&gt;0,
 $$
-with $\widetilde Q_{\mathrm{id}}_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \widetilde Q_{\mathrm{id}}_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ and eigenvalues $\pm\omega/2$. Put $t=\beta\omega$. Then
+with $\widetilde Q_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \widetilde Q_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ and eigenvalues $\pm\omega/2$. Put $t=\beta\omega$. Then
 $$
 Z=2\cosh\frac t2,\qquad
 p_+=\frac{e^{-t/2}}{2\cosh(t/2)}=\frac{1}{1+e^t},\qquad
@@ -299,7 +299,7 @@ $$
 $$
 agrees with it exactly. The check is useful in both directions: it tests the normalisation of $F$, the sign of the relative entropy and the convention $2\,\mathrm{Sc}(e_t)=2$ at once.</p>
 <h2 id="the-maximum-entropy-derivation">The Maximum-Entropy Derivation</h2>
-<p>The Gibbs state can be obtained without the variational inequality, by maximising the entropy subject to the mean energy. Let $\tilde\rho=\sum_a p_a\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}$ be diagonal in the energy idempotent family, or more generally let the spectral measures be varied. The constrained functional is
+<p>The Gibbs state can be obtained without the variational inequality, by maximising the entropy subject to the mean energy. Let $\tilde\rho=\sum_a p_a\widetilde Q_{\mathrm{id},a}$ be diagonal in the energy idempotent family, or more generally let the spectral measures be varied. The constrained functional is
 $$
 \Phi(\tilde\rho)
 =S(\tilde\rho)-\lambda\bigl(2\,\mathrm{Sc}(\tilde\rho)-1\bigr)
@@ -445,9 +445,9 @@ with $\vec s$ real. The trace on the two-by-two matrix image is $2\,\mathrm{Sc}$
 <p><strong>Where the factor $2\,\mathrm{Sc}$ enters.</strong> In the partition function $Z=2\,\mathrm{Sc}(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}})$, in the mean energy $2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi,\mathrm{ham}})$, in the entropy $-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ and in the relative entropy $2\,\mathrm{Sc}(\tilde\rho(\log\tilde\rho-\log\tilde\sigma))$. If one instead uses the matrix trace $\operatorname{Tr}$ in the named matrix image, $2\,\mathrm{Sc}$ equals $\operatorname{Tr}$ on that image; the two notations are interchangeable. The only common error is to mix them: using $2\,\mathrm{Sc}$ for the state normalisation and $\operatorname{Tr}$ for the entropy without the corresponding factor changes the entropy by an additive constant and breaks the free-energy identity. The numerical checks at $t=\log3$ are included to catch exactly this kind of convention error.</p>
 <p><strong>Tensor products and the doubled trace.</strong> For two qubits the trace on the joint matrix image is the product of the factor traces, so the state normalisation is $2\,\mathrm{Sc}(\tilde\rho_{12})=1$ with the joint $2\,\mathrm{Sc}$ defined as the product trace. The tensor product state of two normalized factors is normalized by multiplicativity, and the product Gibbs state has $Z_{12}=Z_1Z_2$. The joint modular Hamiltonian is additive, and the joint entropy is additive for the product state. For an interacting Hamiltonian the partition function does not factorise, but the joint trace convention does; the formulas above remain valid with the same $2\,\mathrm{Sc}$. This is the operator-algebraic content of extensivity in the finite-dimensional setting.</p>
 <h2 id="a-general-finite-dimensional-remark">A General Finite-Dimensional Remark</h2>
-<p>The formulas do not depend on the qubit carrier. For a tensor power of the biquaternion algebra, or more generally for a finite-dimensional complex matrix algebra $M_n(\mathbb C)$ in the named image, a Hamiltonian is a Hermitian $n\times n$ matrix with spectral decomposition $\tilde H=\sum_{a=1}^n E_a\widetilde Q_{\mathrm{id}}_a$ (with repeated energies allowed). The Gibbs state is
+<p>The formulas do not depend on the qubit carrier. For a tensor power of the biquaternion algebra, or more generally for a finite-dimensional complex matrix algebra $M_n(\mathbb C)$ in the named image, a Hamiltonian is a Hermitian $n\times n$ matrix with spectral decomposition $\tilde H=\sum_{a=1}^n E_a\widetilde Q_{\mathrm{id},a}$ (with repeated energies allowed). The Gibbs state is
 $$
-\tilde\rho_\beta=\frac{1}{Z}\sum_{a=1}^n e^{-\beta E_a}\widetilde Q_{\mathrm{id}}_a,
+\tilde\rho_\beta=\frac{1}{Z}\sum_{a=1}^n e^{-\beta E_a}\widetilde Q_{\mathrm{id},a},
 \qquad
 Z=\sum_{a=1}^n e^{-\beta E_a},
 $$

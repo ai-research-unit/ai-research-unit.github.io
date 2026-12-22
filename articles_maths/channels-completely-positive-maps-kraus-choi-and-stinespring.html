@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation — Biquaternion Universe</title>
+  <meta name="description" content="Let be finite-dimensional unital complex -algebras with canonical positive traces. A channel is a completely positive trace-preserving map. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="channels-completely-positive-maps-kraus-operators-choi-rank-and-stinespring-dilation"><strong>Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A,B$ be finite-dimensional unital complex $\mathrm{C}^{*}$-algebras with canonical positive traces $\tau_A,\tau_B$. A <strong>channel</strong> is a completely positive trace-preserving map $A\to B$. This article states the definition, the Kraus representation, the Choi matrix and its rank, the Stinespring dilation and the reversible–irreversible dichotomy. The completely positive maps and their positivity are <a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>; the biquaternion instance is <a href="biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>.</p>
+<h2 id="definition-and-first-consequences">Definition and First Consequences</h2>
+<p><strong>Definition.</strong> A linear map $\mathcal E:A\to B$ is <strong>positive</strong> if $\mathcal E(A^{+})\subset B^{+}$, and <strong>completely positive</strong> if for every $k\ge1$ the map
+$$
+\mathcal E\otimes\operatorname{id}_{M_k(\mathbb C)}:A\otimes M_k(\mathbb C)\to B\otimes M_k(\mathbb C)
+$$
+is positive. A channel is a completely positive map with
+$$
+\tau_B\circ\mathcal E=\tau_A.
+$$</p>
+<p><strong>Proposition.</strong> A channel sends states to states.</p>
+<p><em>Proof.</em> If $\rho\in A^{+}$ and $\tau_A(\rho)=1$, then $\mathcal E(\rho)\ge0$ by positivity and $\tau_B(\mathcal E(\rho))=\tau_A(\rho)=1$. $\square$</p>
+<p><strong>Definition.</strong> A channel is <strong>unital</strong> if $\mathcal E(1_A)=1_B$, and <strong>trace preserving</strong> if $\tau_B\circ\mathcal E=\tau_A$. The two conditions are independent: a channel is trace preserving by definition, and it is unital exactly when its adjoint is trace preserving.</p>
+<h2 id="kraus-representation-and-the-choi-matrix">Kraus Representation and the Choi Matrix</h2>
+<p><strong>Theorem (Kraus).</strong> Let $A=M_n(\mathbb C)$, $B=M_m(\mathbb C)$ and let $\mathcal E:A\to B$ be completely positive. Then there are finitely many matrices $K_\alpha\in M_{m\times n}(\mathbb C)$ with
+$$
+\mathcal E(a)=\sum_{\alpha=1}^{r}K_\alpha aK_\alpha^{*}.
+$$
+The map is trace preserving if and only if $\sum_\alpha K_\alpha^{*}K_\alpha=1_n$; it is unital if and only if $\sum_\alpha K_\alpha K_\alpha^{*}=1_m$.</p>
+<p><em>Proof.</em> This is Choi's theorem; for a completely positive map the Choi matrix is positive and admits a decomposition in rank-one operators, whose factors give the $K_\alpha$. The trace conditions follow by expanding $\operatorname{tr}(\mathcal E(a))$. $\square$</p>
+<p><strong>Definition.</strong> The <strong>Choi matrix</strong> of $\mathcal E:M_n(\mathbb C)\to M_m(\mathbb C)$ is
+$$
+J(\mathcal E)=(\mathcal E\otimes\operatorname{id}_{M_n})(|\Omega\rangle\langle\Omega|)\in M_n(\mathbb C)\otimes M_m(\mathbb C),
+\qquad
+|\Omega\rangle=\sum_{j=1}^{n}|j\rangle\otimes|j\rangle.
+$$
+The <strong>Choi rank</strong> is $\operatorname{rank}J(\mathcal E)$; it equals the minimal number of Kraus operators.</p>
+<p><strong>Proposition (Choi rank is intrinsic).</strong> $\operatorname{rank}J(\mathcal E)$ does not depend on the Kraus presentation and equals the minimal number of Kraus operators.</p>
+<p><em>Proof.</em> $J(\mathcal E)=\sum_\alpha \operatorname{vec}(K_\alpha)\operatorname{vec}(K_\alpha)^{*}$; the rank of the sum of the rank-one terms equals the dimension of the span of the $\operatorname{vec}(K_\alpha)$, which is the minimal Kraus length. $\square$</p>
+<p><strong>Proposition (Stinespring dilation).</strong> Let $A=M_n(\mathbb C)$, $B=M_m(\mathbb C)$ and let $\mathcal E$ be completely positive with Kraus length $r$. There are a Hilbert space $K=\mathbb C^{m}\otimes\mathbb C^{r}$, a unital $*$-homomorphism $\pi(a)=a\otimes1_r$ and an isometry $V:\mathbb C^{n}\to K$ such that
+$$
+\mathcal E(a)=V^{*}\pi(a)V.
+$$
+Equivalently, $\mathcal E(a)=V^{*}(a\otimes1_r)V$ under the identification $M_m(\mathbb C)\otimes M_r(\mathbb C)\cong M_{mr}(\mathbb C)$.</p>
+<p><em>Proof.</em> Put $V|j\rangle=\sum_\alpha K_\alpha|j\rangle\otimes|e_\alpha\rangle$. Then $V^{*}V=\sum_\alpha K_\alpha^{*}K_\alpha=1$ when the map is trace preserving, and $V^{*}(a\otimes1_r)V=\sum_\alpha K_\alpha a K_\alpha^{*}$. $\square$</p>
+<p>For a general finite-dimensional $\mathrm{C}^{*}$-algebra the statement is blockwise; for a map between different blocks the dilation uses a representation of $A$ on a Hilbert space carrying the trace.</p>
+<h2 id="the-reversibleirreversible-dichotomy">The Reversible–Irreversible Dichotomy</h2>
+<p><strong>Theorem.</strong> A channel $\mathcal E:A\to A$ is invertible by a channel if and only if it is a $*$-automorphism. For a simple matrix algebra $A=M_n(\mathbb C)$, this means
+$$
+\mathcal E(a)=UaU^{*}
+$$
+with $U$ unitary. For a direct sum, a $*$-automorphism is a permutation of isometric blocks composed with a unitary conjugation in each block.</p>
+<p><em>Proof.</em> If $\mathcal E$ is a $*$-automorphism then $\mathcal E^{-1}$ is a $*$-automorphism and hence a channel. Conversely, if $\mathcal E$ has a CPTP inverse, both $\mathcal E$ and its inverse preserve pure states and hence map rank-one projections bijectively onto rank-one projections; a linear map of a finite-dimensional $\mathrm{C}^{*}$-algebra that realises such a bijection is a $*$-automorphism (Choi's theorem on positive maps). The description of the automorphism on a direct sum follows from the uniqueness of the minimal ideals. $\square$</p>
+<p><strong>Proposition (no inverse unless an automorphism).</strong> If a channel on a simple matrix algebra has Kraus rank at least two, there is no channel $\mathcal F$ with $\mathcal F\circ\mathcal E=\mathcal E\circ\mathcal F=\operatorname{id}$.</p>
+<p><em>Proof.</em> A rank-one Kraus form $\mathcal E(a)=KaK^{*}$ with $K^{*}K=1$ in square dimension forces $K$ to be unitary, hence $\mathcal E$ is an automorphism. $\square$</p>
+<p><strong>Proposition (monotonicity).</strong> Every channel satisfies $D(\mathcal E\rho\|\mathcal E\sigma)\le D(\rho\|\sigma)$; a unital channel satisfies $S(\mathcal E\rho)\ge S(\rho)$.</p>
+<p><em>Proof.</em> This is the data-processing inequality, from <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>. $\square$</p>
+<p><strong>Definition.</strong> A convex combination of unitary conjugations is a <strong>mixed-unitary</strong> channel. Not every channel is mixed-unitary; the Choi rank is a measure of the non-unitary part of the map.</p>
+<h2 id="standard-examples">Standard Examples</h2>
+<p><strong>Depolarizing.</strong> On $A=M_n(\mathbb C)$ with its trace,
+$$
+\mathcal E_p(a)=p\,a+(1-p)\frac{\operatorname{tr}(a)}{n}\,1,\qquad 0\le p\le1,
+$$
+is a unital channel; its Choi rank is $1$ when $p\in\{0,1\}$ and $n^{2}$ for $0&lt;p&lt;1$ (the case $p=1$ is the identity channel).</p>
+<p><strong>Pinching.</strong> For a complete family of orthogonal projections $\{P_i\}$ with $\sum_iP_i=1$,
+$$
+\mathcal E(a)=\sum_iP_i a P_i
+$$
+is a unital channel with $\mathcal E^{2}=\mathcal E$; it is a conditional expectation onto the diagonal subalgebra.</p>
+<p><strong>Reset.</strong> For a fixed state $\sigma$ of $B$ and the trace $\tau$, the map
+$$
+\mathcal E(a)=\tau(a)\,\sigma
+$$
+is a channel (it is trace preserving and completely positive) with Kraus rank one and image the line spanned by $\sigma$.</p>
+<p><strong>Conditional expectation.</strong> A unital idempotent channel $\mathcal E:A\to A$ is a conditional expectation: its image is a $*$-subalgebra of $A$ and $\mathcal E$ fixes that subalgebra pointwise.</p>
+<h2 id="summary">Summary</h2>
+<p>A channel is a completely positive trace-preserving map between finite-dimensional $\mathrm{C}^{*}$-algebras. Every completely positive map on matrix algebras has a Kraus form $\mathcal E(a)=\sum_\alpha K_\alpha aK_\alpha^{*}$; the minimal length is the Choi rank, the rank of the Choi matrix. The Stinespring dilation realises the map as the compression of a $*$-homomorphism. A channel is invertible by a channel exactly when it is a unitary conjugation; otherwise it is irreversible. Depolarizing, pinching, reset and conditional expectations are the standard examples.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal E$</td>
+<td>channel, a CPTP map</td>
+</tr>
+<tr>
+<td>$K_\alpha$</td>
+<td>Kraus operators</td>
+</tr>
+<tr>
+<td>$r$</td>
+<td>Choi rank, minimal Kraus length</td>
+</tr>
+<tr>
+<td>$J(\mathcal E)$</td>
+<td>Choi matrix</td>
+</tr>
+<tr>
+<td>$V$</td>
+<td>Stinespring isometry</td>
+</tr>
+<tr>
+<td>$\tau_A,\tau_B$</td>
+<td>canonical positive traces</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>. The completely positive maps.</li>
+<li><a href="operator-algebras.html">Operator Algebras</a>. The operator-algebraic background.</li>
+<li><a href="biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>. The instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -112,109 +112,117 @@ q'_r&amp;q_r&amp;q'_t&amp;q_t
 \qquad
 A_t=\begin{pmatrix}q_t&amp;-q'_t\\ q'_t&amp;q_t\end{pmatrix},\quad A_r=\begin{pmatrix}q_r&amp;-q'_r\\ q'_r&amp;q_r\end{pmatrix}\;
 },
-where $A_t$ and $A_r$ are the real $2\times2$ matrices of the multiplication by the complex numbers $Q_t$ and $Q_r$.
-
-*Proof.* Apply $L_{\breve Q}$ to the four basis elements and read the columns: on $1$, $\breve Q$ gives $(q_t,q'_t,q_r,q'_r)$; on $i$, $i\breve Q=(-q'_t+iq_t)+(-q'_r+iq_r)\vec u_{\mathrm r}$ gives $(-q'_t,q_t,-q'_r,q_r)$; on $\vec u_{\mathrm r}$, $\breve Q\vec u_{\mathrm r}=-Q_r+Q_t\vec u_{\mathrm r}$ gives $(-q_r,-q'_r,q_t,q'_t)$; on $i\vec u_{\mathrm r}$, $i\breve Q\vec u_{\mathrm r}=-iQ_r+iQ_t\vec u_{\mathrm r}$ gives $(q'_r,-q_r,-q'_t,q_t)$. The block form follows: the diagonal blocks are $A_t$ and the off-diagonal blocks are $\mp A_r$, since right multiplication by $Q_r$ is represented by $A_r$.
-
-**Corollary (the trace and the determinant).** The real matrix has trace $4q_t = 2\operatorname{Re}(Q_+ + Q_-)$ and determinant
+$$
+where $A_t$ and $A_r$ are the real $2\times2$ matrices of the multiplication by the complex numbers $Q_t$ and $Q_r$.</p>
+<p><em>Proof.</em> Apply $L_{\breve Q}$ to the four basis elements and read the columns: on $1$, $\breve Q$ gives $(q_t,q'_t,q_r,q'_r)$; on $i$, $i\breve Q=(-q'_t+iq_t)+(-q'_r+iq_r)\vec u_{\mathrm r}$ gives $(-q'_t,q_t,-q'_r,q_r)$; on $\vec u_{\mathrm r}$, $\breve Q\vec u_{\mathrm r}=-Q_r+Q_t\vec u_{\mathrm r}$ gives $(-q_r,-q'_r,q_t,q'_t)$; on $i\vec u_{\mathrm r}$, $i\breve Q\vec u_{\mathrm r}=-iQ_r+iQ_t\vec u_{\mathrm r}$ gives $(q'_r,-q_r,-q'_t,q_t)$. The block form follows: the diagonal blocks are $A_t$ and the off-diagonal blocks are $\mp A_r$, since right multiplication by $Q_r$ is represented by $A_r$.</p>
+<p><strong>Corollary (the trace and the determinant).</strong> The real matrix has trace $4q_t = 2\operatorname{Re}(Q_+ + Q_-)$ and determinant
 $$
 \boxed{ \; \det L_{\breve Q} = \bigl|Q_t^{2} + Q_r^{2}\bigr|^{2} = \lvert \langle \breve Q\rangle_{\mathrm{ts}}\rvert^{2} = \lvert Q_+\rvert^{2}\lvert Q_-\rvert^{2} \; }, 
 $$
-so the element is invertible exactly when the real matrix of its multiplication is invertible, and the zero divisors are exactly the non-zero elements whose matrix is singular. The complex matrix $\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$ has trace $2Q_t$ and determinant $\langle \breve Q\rangle_{\mathrm{ts}}=Q_+Q_-$.
-
-*Proof.* The trace is the sum of the four diagonal entries $4q_t$. The real matrix is the realification of the complex matrix $\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$, so its determinant is the squared modulus, $\lvert Q_t^{2}+Q_r^{2}\rvert^{2}=\lvert Q_+\rvert^{2}\lvert Q_-\rvert^{2}$. The complex matrix has trace $2Q_t$ and determinant $Q_t^{2} + Q_r^{2} = \langle \breve Q\rangle_{\mathrm{ts}} = Q_+Q_-$. The unit and zero-divisor readings are the criterion $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$ of *Norm and Invertibility in the Algebra of the Reduced Biquaternions*.
-
-**Corollary (multiplicativity).** The four-vector matrices multiply, $L_{\breve Q_{1}}L_{\breve Q_{2}}=L_{\breve Q_{1}\breve Q_{2}}$, so the map $\breve Q\mapsto L_{\breve Q}$ is a faithful representation of the algebra by real $4\times4$ matrices with the block structure $\begin{smallmatrix}A_t&amp;-A_r\\ A_r&amp;A_t\end{smallmatrix}$; the map $\breve Q\mapsto\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$ is the same representation over $\mathbb{C}$.
-
-*Proof.* $L_{\breve Q_{1}}L_{\breve Q_{2}}=L_{\breve Q_{1}\breve Q_{2}}$ is the associativity of the multiplication, and the injectivity is the theorem of *Introduction to Reduced Biquaternion Element Representations*.
-
-### The Multiplication Table of the Basis
-
-**The products of the four basis elements are the table below.**
-
-| $\cdot$ | $1$ | $i$ | $\vec u_{\mathrm r}$ | $i\vec u_{\mathrm r}$ |
-|---|---|---|---|---|
-| $1$ | $1$ | $i$ | $\vec u_{\mathrm r}$ | $i\vec u_{\mathrm r}$ |
-| $i$ | $i$ | $-1$ | $i\vec u_{\mathrm r}$ | $-\vec u_{\mathrm r}$ |
-| $\vec u_{\mathrm r}$ | $\vec u_{\mathrm r}$ | $i\vec u_{\mathrm r}$ | $-1$ | $-i$ |
-| $i\vec u_{\mathrm r}$ | $i\vec u_{\mathrm r}$ | $-\vec u_{\mathrm r}$ | $-i$ | $1$ |
-
-**Theorem (the table).** The table is symmetric, the multiplication being commutative, and its diagonal is $1,-1,-1,+1$, the three entries past the corner being $i^{2}=-1$, $\vec u_{\mathrm r}^{2}=-1$ and $(i\vec u_{\mathrm r})^{2}=+1$, the two products $i\cdot\vec u_{\mathrm r}=i\vec u_{\mathrm r}$ and $i\cdot i\vec u_{\mathrm r}=-\vec u_{\mathrm r}$ following from $(i\vec u_{\mathrm r})^{2}=+1$ and $i^{2}=-1$.
-
-*Proof.* Each entry is the product of two basis elements computed from the relations; the symmetry is the commutativity $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and the equalities read in the table, and the three diagonal entries are the displayed squares.
-
-## The Conjugations in Coordinates
-
-**The three conjugations act on the quadruple by independent sign flips, and the flat is the negative of the star.**
-
-**Theorem (the coordinates of the conjugations).** For $\breve Q = q_t + q_r\vec u_{\mathrm r} + iq'_t + iq'_r\vec u_{\mathrm r}$,
+so the element is invertible exactly when the real matrix of its multiplication is invertible, and the zero divisors are exactly the non-zero elements whose matrix is singular. The complex matrix $\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$ has trace $2Q_t$ and determinant $\langle \breve Q\rangle_{\mathrm{ts}}=Q_+Q_-$.</p>
+<p><em>Proof.</em> The trace is the sum of the four diagonal entries $4q_t$. The real matrix is the realification of the complex matrix $\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$, so its determinant is the squared modulus, $\lvert Q_t^{2}+Q_r^{2}\rvert^{2}=\lvert Q_+\rvert^{2}\lvert Q_-\rvert^{2}$. The complex matrix has trace $2Q_t$ and determinant $Q_t^{2} + Q_r^{2} = \langle \breve Q\rangle_{\mathrm{ts}} = Q_+Q_-$. The unit and zero-divisor readings are the criterion $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$ of <em>Norm and Invertibility in the Algebra of the Reduced Biquaternions</em>.</p>
+<p><strong>Corollary (multiplicativity).</strong> The four-vector matrices multiply, $L_{\breve Q_{1}}L_{\breve Q_{2}}=L_{\breve Q_{1}\breve Q_{2}}$, so the map $\breve Q\mapsto L_{\breve Q}$ is a faithful representation of the algebra by real $4\times4$ matrices with the block structure $\begin{smallmatrix}A_t&amp;-A_r\\ A_r&amp;A_t\end{smallmatrix}$; the map $\breve Q\mapsto\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$ is the same representation over $\mathbb{C}$.</p>
+<p><em>Proof.</em> $L_{\breve Q_{1}}L_{\breve Q_{2}}=L_{\breve Q_{1}\breve Q_{2}}$ is the associativity of the multiplication, and the injectivity is the theorem of <em>Introduction to Reduced Biquaternion Element Representations</em>.</p>
+<h3 id="the-multiplication-table-of-the-basis">The Multiplication Table of the Basis</h3>
+<p><strong>The products of the four basis elements are the table below.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\cdot$</th>
+<th>$1$</th>
+<th>$i$</th>
+<th>$\vec u_{\mathrm r}$</th>
+<th>$i\vec u_{\mathrm r}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$1$</td>
+<td>$i$</td>
+<td>$\vec u_{\mathrm r}$</td>
+<td>$i\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$i$</td>
+<td>$i$</td>
+<td>$-1$</td>
+<td>$i\vec u_{\mathrm r}$</td>
+<td>$-\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>$\vec u_{\mathrm r}$</td>
+<td>$i\vec u_{\mathrm r}$</td>
+<td>$-1$</td>
+<td>$-i$</td>
+</tr>
+<tr>
+<td>$i\vec u_{\mathrm r}$</td>
+<td>$i\vec u_{\mathrm r}$</td>
+<td>$-\vec u_{\mathrm r}$</td>
+<td>$-i$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the table).</strong> The table is symmetric, the multiplication being commutative, and its diagonal is $1,-1,-1,+1$, the three entries past the corner being $i^{2}=-1$, $\vec u_{\mathrm r}^{2}=-1$ and $(i\vec u_{\mathrm r})^{2}=+1$, the two products $i\cdot\vec u_{\mathrm r}=i\vec u_{\mathrm r}$ and $i\cdot i\vec u_{\mathrm r}=-\vec u_{\mathrm r}$ following from $(i\vec u_{\mathrm r})^{2}=+1$ and $i^{2}=-1$.</p>
+<p><em>Proof.</em> Each entry is the product of two basis elements computed from the relations; the symmetry is the commutativity $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and the equalities read in the table, and the three diagonal entries are the displayed squares.</p>
+<h2 id="the-conjugations-in-coordinates">The Conjugations in Coordinates</h2>
+<p><strong>The three conjugations act on the quadruple by independent sign flips, and the flat is the negative of the star.</strong></p>
+<p><strong>Theorem (the coordinates of the conjugations).</strong> For $\breve Q = q_t + q_r\vec u_{\mathrm r} + iq'_t + iq'_r\vec u_{\mathrm r}$,
 $$
-\bar \breve Q = q_t - q_r\vec u_{\mathrm r} - iq'_t + iq'<em _mathrm r>r\vec u</em> = (q_t, -q'<em _mathrm r>t, -q_r, q'<em _mathrm_ts>r),
-$$
-$$
-\breve Q</em> = q_t - q_r\vec u}</em> + iq'_t - iq'<em _mathrm r>r\vec u</em> = (q_t, q'_t, -q_r, -q'<em _mathrm r>r),
-$$
-$$
-\breve Q^{*} = q_t + q_r\vec u</em> - iq'_t - iq'<em _mathrm r>r\vec u</em> = (q_t, -q'_t, q_r, -q'_r),
-$$
-and $\breve Q^{\flat} = -\breve Q^{*} = (-q_t, q'_t, -q_r, q'_r)$.
-
-*Proof.* The bar conjugates the central $i$ and fixes $i\vec u_{\mathrm r}$, so $\bar{\breve Q}=\bar Q_t-\bar Q_r\vec u_{\mathrm r}$; the tessarine sign sends $Q_t + Q_r\vec u_{\mathrm r}$ to $Q_t - Q_r\vec u_{\mathrm r}$, negating $Q_r$; the star is the composite ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, so $\breve Q^{*}=\bar Q_t+\bar Q_r\vec u_{\mathrm r}$; the flat is the negative of the star. Reading on the basis gives the quadruples.
-
-**Corollary (the three flips).** The bar flips the second and the third coordinates, the tessarine sign the third and the fourth, and the star the second and the fourth; the three flips are the three ways of choosing a pair of the three non-scalar coordinates, and their product is the identity on the scalar coordinate. This is the coordinate form of the Klein group of *The Two Involutions and the Group of Involutions*.
-
-*Proof.* Read the three displays: the first coordinate $q_t$ is fixed by all three, and each of the three remaining coordinates is negated by exactly two of the three maps, the pairs being those displayed.
-
-## The Remarkable Subspaces
-
-**The coordinate planes of the four-vector representation are the remarkable subspaces.**
-
-The fixed and anti-fixed spaces of the three conjugations are the coordinate planes of the real basis: the complex line $\mathbb{C}=\mathbb{R}\{1,i\}$ and its companion $\mathbb{C}\vec u_{\mathrm r}=\mathbb{R}\{\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ of the tessarine sign, the planes $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and $\mathbb{R}\{i,\vec u_{\mathrm r}\}$ of the bar, and the planes $\mathbb{R}\{1,\vec u_{\mathrm r}\}$ and $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ of the star. Their defining equations, bases, dimensions and closure under the multiplication are the tables of *Introduction to the Remarkable Subspaces of the Reduced Biquaternions* and *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*, and the four lines $\mathbb{R}$, $\mathbb{R}i$, $\mathbb{R}\vec u_{\mathrm r}$ and $\mathbb{R}i\vec u_{\mathrm r}$ are the **atoms** of the quadruple, the common eigenlines of the two involutions.
-
-## The Algebraic Norms in Coordinates
-
-**The four algebraic norms are the four quadratic forms of the quadruple below.**
-
-**Theorem (the norms on the quadruple).** For $\breve Q = Q_t + Q_r\vec u_{\mathrm r} = q_t + q_r\vec u_{\mathrm r} + iq'_t + iq'_r\vec u_{\mathrm r}$,
-$$
-\langle \breve Q\rangle = Q_t^{2} - Q_r^{2} = \bigl(q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2}\bigr) + 2i\bigl(q_tq'_t - q'<em _mathrm_ts>rq_r\bigr), 
+\bar{\breve Q} = q_t - q_r\vec u_{\mathrm r} - iq'_t + iq'_r\vec u_{\mathrm r} = (q_t, -q'_t, -q_r, q'_r),
 $$
 $$
-\langle \breve Q\rangle</em>\bigr) + 2i\bigl(q_tq'}} = Q_t^{2} + Q_r^{2} = \bigl(q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2<em>t + q'<em>rq_r\bigr), 
+\breve Q_{\mathrm{ts}} = q_t - q_r\vec u_{\mathrm r} + iq'_t - iq'_r\vec u_{\mathrm r} = (q_t, q'_t, -q_r, -q'_r),
 $$
 $$
-\langle \breve Q\rangle</em>* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2} = q_t^{2} + q'<em>t^{2} - q'<em _mathrm_ts>r^{2} - q_r^{2}, 
+\breve Q^{*} = q_t + q_r\vec u_{\mathrm r} - iq'_t - iq'_r\vec u_{\mathrm r} = (q_t, -q'_t, q_r, -q'_r),
+$$
+and $\breve Q^{\flat} = -\breve Q^{*} = (-q_t, q'_t, -q_r, q'_r)$.</p>
+<p><em>Proof.</em> The bar conjugates the central $i$ and fixes $i\vec u_{\mathrm r}$, so $\bar{\breve Q}=\bar Q_t-\bar Q_r\vec u_{\mathrm r}$; the tessarine sign sends $Q_t + Q_r\vec u_{\mathrm r}$ to $Q_t - Q_r\vec u_{\mathrm r}$, negating $Q_r$; the star is the composite ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, so $\breve Q^{*}=\bar Q_t+\bar Q_r\vec u_{\mathrm r}$; the flat is the negative of the star. Reading on the basis gives the quadruples.</p>
+<p><strong>Corollary (the three flips).</strong> The bar flips the second and the third coordinates, the tessarine sign the third and the fourth, and the star the second and the fourth; the three flips are the three ways of choosing a pair of the three non-scalar coordinates, and their product is the identity on the scalar coordinate. This is the coordinate form of the Klein group of <em>The Two Involutions and the Group of Involutions</em>.</p>
+<p><em>Proof.</em> Read the three displays: the first coordinate $q_t$ is fixed by all three, and each of the three remaining coordinates is negated by exactly two of the three maps, the pairs being those displayed.</p>
+<h2 id="the-remarkable-subspaces">The Remarkable Subspaces</h2>
+<p><strong>The coordinate planes of the four-vector representation are the remarkable subspaces.</strong></p>
+<p>The fixed and anti-fixed spaces of the three conjugations are the coordinate planes of the real basis: the complex line $\mathbb{C}=\mathbb{R}\{1,i\}$ and its companion $\mathbb{C}\vec u_{\mathrm r}=\mathbb{R}\{\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ of the tessarine sign, the planes $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and $\mathbb{R}\{i,\vec u_{\mathrm r}\}$ of the bar, and the planes $\mathbb{R}\{1,\vec u_{\mathrm r}\}$ and $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ of the star. Their defining equations, bases, dimensions and closure under the multiplication are the tables of <em>Introduction to the Remarkable Subspaces of the Reduced Biquaternions</em> and <em>The Centre Subspace and the Vector Subspace</em>, <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em> and <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em>, and the four lines $\mathbb{R}$, $\mathbb{R}i$, $\mathbb{R}\vec u_{\mathrm r}$ and $\mathbb{R}i\vec u_{\mathrm r}$ are the <strong>atoms</strong> of the quadruple, the common eigenlines of the two involutions.</p>
+<h2 id="the-algebraic-norms-in-coordinates">The Algebraic Norms in Coordinates</h2>
+<p><strong>The four algebraic norms are the four quadratic forms of the quadruple below.</strong></p>
+<p><strong>Theorem (the norms on the quadruple).</strong> For $\breve Q = Q_t + Q_r\vec u_{\mathrm r} = q_t + q_r\vec u_{\mathrm r} + iq'_t + iq'_r\vec u_{\mathrm r}$,
+$$
+\langle \breve Q\rangle = Q_t^{2} - Q_r^{2} = \bigl(q_t^{2} - q'_t{}^{2} + q'_r{}^{2} - q_r^{2}\bigr) + 2i\bigl(q_tq'_t - q'_rq_r\bigr), 
 $$
 $$
-\langle \breve Q\rangle</em> + q'}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2} = q_t^{2<em>t^{2} + q'<em _mathrm_ts>r^{2} + q_r^{2}.
+\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = \bigl(q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2}\bigr) + 2i\bigl(q_tq'_t + q'_rq_r\bigr), 
 $$
-
-*Proof.* Expand $Q_t^{2} = (q_t + iq'_t)^{2} = q_t^{2} - q'_t^{2} + 2iq_tq'_t$ and $-Q_r^{2} = (q'_r - iq_r)^{2} = q'_r^{2} - q_r^{2} - 2iq'_rq_r$; their sum is $\langle \breve Q\rangle$ and their difference is $\langle \breve Q\rangle_{\mathrm{ts}}$. The two sesquilinear norms are the sums of the squared real coordinates with the signs of the two complex coordinates, $\langle\cdot\rangle_{*}$ subtracting the $Q_r$-block and $\langle\cdot\rangle_{\mathrm{ts}*}$ adding it.
-
-**Corollary (the multiplicative one).** Only $\langle\cdot\rangle_{\mathrm{ts}}$ is multiplicative, $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}$, and its vanishing set is the set of zero divisors; the two coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ give the factored form
 $$
-\langle \breve Q\rangle</em> = Q}</em>+Q</em>-,  \qquad \lvert Q</em>+\rvert^{2} = (q_t + q'_r)^{2} + (q'<em>t - q_r)^{2},  \qquad \lvert Q</em>-\rvert^{2} = (q_t - q'<em _mathrm_id>r)^{2} + (q'<em>t + q_r)^{2}.
+\langle \breve Q\rangle_* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2} = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2}, 
 $$
-The complex-valued $\langle\cdot\rangle$ and $\langle\cdot\rangle_{\mathrm{ts}}$ are the bilinear pair, the real-valued $\langle\cdot\rangle_{*}$ and $\langle\cdot\rangle_{\mathrm{ts}*}$ the sesquilinear pair; $\langle\cdot\rangle_{\mathrm{ts}*}$ is the sum of the four squared coordinates, and $\langle\cdot\rangle_{*}$ is the same sum with the last two negated. The metrical reading of $\langle\cdot\rangle_{\mathrm{ts}*}$ — its square root as the Euclidean norm and the metric it defines — belongs to *Topology and Metric for Each of the Operations* and *The Euclidean Topology of the Reduced Biquaternion Algebra*, and is not taken here.
-
-*Proof.* The multiplicativity $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}$ is *The Four Products, Their Forms and Their Algebraic Norms*; $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = (Q_t - iQ_r)(Q_t + iQ_r) = Q_+Q_-$; and the two moduli are the sums of the two squared coordinates of $Q_+$ and of $Q_-$. The vanishing of $\langle\cdot\rangle_{\mathrm{ts}}$ with $\breve Q\neq0$ is the zero-divisor condition of *Zero Divisors of the Algebra of the Reduced Biquaternions*.
-
-### The Invertibility Criterion in Coordinates
-
-**The element is invertible exactly when both idempotent coordinates are non-zero, and the two conditions are read on the quadruple.**
-
-**Theorem (the invertibility criterion).** $\breve Q$ is invertible if and only if $\langle \breve Q\rangle_{\mathrm{ts}}=Q_+Q_-\neq0$, equivalently
 $$
-(q_t + q'<em _mathrm_id>r, q'<em>t - q_r) \neq (0, 0) \quad \text{and} \quad (q_t - q'<em _mathrm_ts>r, q'<em _mathrm r>t + q_r) \neq (0, 0), 
+\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}.
+$$</p>
+<p><em>Proof.</em> Expand $Q_t^{2} = (q_t + iq'_t)^{2} = q_t^{2} - q'_t{}^{2} + 2iq_tq'_t$ and $-Q_r^{2} = (q'_r - iq_r)^{2} = q'_r{}^{2} - q_r^{2} - 2iq'_rq_r$; their sum is $\langle \breve Q\rangle$ and their difference is $\langle \breve Q\rangle_{\mathrm{ts}}$. The two sesquilinear norms are the sums of the squared real coordinates with the signs of the two complex coordinates, $\langle\cdot\rangle_{*}$ subtracting the $Q_r$-block and $\langle\cdot\rangle_{\mathrm{ts}*}$ adding it.</p>
+<p><strong>Corollary (the multiplicative one).</strong> Only $\langle\cdot\rangle_{\mathrm{ts}}$ is multiplicative, $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}$, and its vanishing set is the set of zero divisors; the two coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ give the factored form
+$$
+\langle \breve Q\rangle_{\mathrm{ts}} = Q_+Q_-,  \qquad \lvert Q_+\rvert^{2} = (q_t + q'_r)^{2} + (q'_t - q_r)^{2},  \qquad \lvert Q_-\rvert^{2} = (q_t - q'_r)^{2} + (q'_t + q_r)^{2}.
+$$
+The complex-valued $\langle\cdot\rangle$ and $\langle\cdot\rangle_{\mathrm{ts}}$ are the bilinear pair, the real-valued $\langle\cdot\rangle_{*}$ and $\langle\cdot\rangle_{\mathrm{ts}*}$ the sesquilinear pair; $\langle\cdot\rangle_{\mathrm{ts}*}$ is the sum of the four squared coordinates, and $\langle\cdot\rangle_{*}$ is the same sum with the last two negated. The metrical reading of $\langle\cdot\rangle_{\mathrm{ts}*}$ — its square root as the Euclidean norm and the metric it defines — belongs to <em>Topology and Metric for Each of the Operations</em> and <em>The Euclidean Topology of the Reduced Biquaternion Algebra</em>, and is not taken here.</p>
+<p><em>Proof.</em> The multiplicativity $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}$ is <em>The Four Products, Their Forms and Their Algebraic Norms</em>; $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = (Q_t - iQ_r)(Q_t + iQ_r) = Q_+Q_-$; and the two moduli are the sums of the two squared coordinates of $Q_+$ and of $Q_-$. The vanishing of $\langle\cdot\rangle_{\mathrm{ts}}$ with $\breve Q\neq0$ is the zero-divisor condition of <em>Zero Divisors of the Algebra of the Reduced Biquaternions</em>.</p>
+<h3 id="the-invertibility-criterion-in-coordinates">The Invertibility Criterion in Coordinates</h3>
+<p><strong>The element is invertible exactly when both idempotent coordinates are non-zero, and the two conditions are read on the quadruple.</strong></p>
+<p><strong>Theorem (the invertibility criterion).</strong> $\breve Q$ is invertible if and only if $\langle \breve Q\rangle_{\mathrm{ts}}=Q_+Q_-\neq0$, equivalently
+$$
+(q_t + q'_r, q'_t - q_r) \neq (0, 0) \quad \text{and} \quad (q_t - q'_r, q'_t + q_r) \neq (0, 0), 
 $$
 that is $\lvert Q_+\rvert^{2}\neq0$ and $\lvert Q_-\rvert^{2}\neq0$; the two failure conditions are the two idempotent lines, $\lvert Q_+\rvert^{2}=0$ and $\lvert Q_-\rvert^{2}=0$, whose union is the zero-divisor set. The inverse in coordinates is
 $$
-\boxed{ \; \breve Q^{-1} = \frac{Q_t - Q_r\vec u</em>{\langle \breve Q\rangle}</em> = Q}}</em>+^{-1}\Pi</em> + Q},++</em>-^{-1}\Pi</em>, 
+\boxed{ \; \breve Q^{-1} = \frac{Q_t - Q_r\vec u_{\mathrm r}}{\langle \breve Q\rangle_{\mathrm{ts}}} = Q_+^{-1}\Pi_{\mathrm{id},++} + Q_-^{-1}\Pi_{\mathrm{id},--} \; }, 
 $$
-with $Q_+^{-1}$ and $Q_-^{-1}$ the complex inverses.},--} \; </p>
+with $Q_+^{-1}$ and $Q_-^{-1}$ the complex inverses.</p>
 <p><em>Proof.</em> The criterion $Q_+Q_-\neq0$ is that of <em>Norm and Invertibility in the Algebra of the Reduced Biquaternions</em>; the two factors are $Q_+ = Q_t - iQ_r = (q_t + q'_r) + (iq'_t - iq_r)$ and $Q_- = Q_t + iQ_r = (q_t - q'_r) + (iq'_t + iq_r)$, whose moduli are the displayed sums of two squares, and a complex number vanishes exactly when its two real coordinates do. The inverse is the idempotent inverse of <em>The Group of Invertibles of the Algebra of the Reduced Biquaternions</em>, read in the two coordinates.</p>
 <h2 id="summary">Summary</h2>
-<p>The reduced biquaternion element is a real quadruple $\breve Q = (q_t, q'_t, q_r, q'_r)$ on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and a complex pair $\breve Q = (Q_t, Q_r)$ on the basis $1,\vec u_{\mathrm r}$, with $Q_t = q_t + iq'_t$ and $Q_r = q_r + iq'_r$. The left multiplication is the real $4\times4$ matrix with the $\begin{smallmatrix}A_t&amp;-A_r\\ A_r&amp;A_t\end{smallmatrix}$ block structure and the complex $2\times2$ matrix $\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$; the <strong>multiplication is commutative</strong>, so the row and the column readings coincide, and the trace and determinant of the matrix are $4q_t$ and $\lvert \langle \breve Q\rangle_{\mathrm{ts}}\rvert^{2}$ in the real model, $2Q_t$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex one. The basis table is symmetric, with the squares $-1,-1,+1$ on the diagonal. The bar flips the second and third coordinates, the tessarine sign the third and fourth, and the star the second and fourth. The remarkable subspaces are the coordinate planes, and the four algebraic norms on the quadruple are $\langle \breve Q\rangle = \bigl(q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2}\bigr) + 2i(q_tq'_t - q'_rq_r)$, $\langle \breve Q\rangle_{\mathrm{ts}} = \bigl(q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2}\bigr) + 2i(q_tq'_t + q'_rq_r)$, $\langle \breve Q\rangle_* = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2}$ and $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}$. The element is invertible exactly when both idempotent coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ are non-zero; the multiplication <strong>has zero divisors</strong>, the two idempotent lines, and is <strong>not a division algebra</strong>.</p>
+<p>The reduced biquaternion element is a real quadruple $\breve Q = (q_t, q'_t, q_r, q'_r)$ on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and a complex pair $\breve Q = (Q_t, Q_r)$ on the basis $1,\vec u_{\mathrm r}$, with $Q_t = q_t + iq'_t$ and $Q_r = q_r + iq'_r$. The left multiplication is the real $4\times4$ matrix with the $\begin{smallmatrix}A_t&amp;-A_r\\ A_r&amp;A_t\end{smallmatrix}$ block structure and the complex $2\times2$ matrix $\begin{smallmatrix}Q_t&amp;-Q_r\\ Q_r&amp;Q_t\end{smallmatrix}$; the <strong>multiplication is commutative</strong>, so the row and the column readings coincide, and the trace and determinant of the matrix are $4q_t$ and $\lvert \langle \breve Q\rangle_{\mathrm{ts}}\rvert^{2}$ in the real model, $2Q_t$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex one. The basis table is symmetric, with the squares $-1,-1,+1$ on the diagonal. The bar flips the second and third coordinates, the tessarine sign the third and fourth, and the star the second and fourth. The remarkable subspaces are the coordinate planes, and the four algebraic norms on the quadruple are $\langle \breve Q\rangle = \bigl(q_t^{2} - q'_t{}^{2} + q'_r{}^{2} - q_r^{2}\bigr) + 2i(q_tq'_t - q'_rq_r)$, $\langle \breve Q\rangle_{\mathrm{ts}} = \bigl(q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2}\bigr) + 2i(q_tq'_t + q'_rq_r)$, $\langle \breve Q\rangle_* = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2}$ and $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}$. The element is invertible exactly when both idempotent coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ are non-zero; the multiplication <strong>has zero divisors</strong>, the two idempotent lines, and is <strong>not a division algebra</strong>.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>

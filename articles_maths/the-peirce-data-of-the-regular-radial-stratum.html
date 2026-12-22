@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Peirce Data of the Regular Radial Stratum — Biquaternion Universe</title>
+  <meta name="description" content="This article records the Peirce data of the Regular Radial Stratum relative to the spectral pair of each element. The general construction is in Peirce…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-peirce-data-of-the-regular-radial-stratum"><strong>The Peirce Data of the Regular Radial Stratum</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article records the Peirce data of the Regular Radial Stratum $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ relative to the spectral pair of each element. The general construction is in <a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, the construction of the pair and the eigenbasis in <a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, and the normalisation of the nilpotent pair in <a href="the-companion-nilpotents-of-the-biquaternion-algebra.html">The Companion Nilpotents of the Biquaternion Algebra</a>. The stratum itself is <a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>.</p>
+<h2 id="the-spectral-pair">The Spectral Pair</h2>
+<p>Let $\tilde Q\in\Sigma_{11}$, with $\beta=iB$ and a fixed square root $B$ of $B^2$. Define
+$$
+\vec{Ζ}=-\frac{i\vec Q}{B},\qquad
+\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2},\qquad
+\lambda_\pm=Q_t\pm\beta.
+$$
+Then $\vec{Ζ}^2=e_t$ and
+$$
+\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,
+$$
+and $\tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},++}+\lambda_-\tilde\Pi_{\mathrm{id},--}$. Both $\lambda_\pm$ are non-zero and distinct, and both idempotents are non-trivial. The pair is unique up to the exchange of its two members by the choice of the square root.</p>
+<h2 id="the-peirce-form-and-the-matrix">The Peirce Form and the Matrix</h2>
+<p>The four corners $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ are complex lines, and relative to the spectral pair the Peirce form of $\tilde Q$ is diagonal:
+$$
+\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},++}=\lambda_+\tilde\Pi_{\mathrm{id},++},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde Q\tilde\Pi_{\mathrm{id},--}=0,\qquad
+\tilde\Pi_{\mathrm{id},--}\tilde Q\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},--}\tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}.
+$$
+In the Peirce basis $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$ the $2\times2$ Peirce matrix on the two idempotents is
+$$
+\begin{pmatrix}\lambda_+&amp;0\\0&amp;\lambda_-\end{pmatrix}.
+$$
+The element is diagonal in its own Peirce basis: $\tilde Q$ acts on the left by $\lambda_\pm$ on the $\pm$ corner rows, so the eigenbasis of $L_{\tilde Q}$ is the Peirce basis with diagonal values $(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$. This is the only stratum in which the Peirce matrix has two non-zero diagonal entries and both idempotents are non-trivial.</p>
+<h2 id="the-corners-and-the-nilpotents">The Corners and the Nilpotents</h2>
+<p>Both mixed corners are non-zero, so both companion nilpotents exist and are determined up to the reciprocal rescaling. With
+$$
+\vec\Pi_{\mathrm{nil},-+}\in\mathbb{B}_{-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}\in\mathbb{B}_{+-},
+$$
+normalised so that
+$$
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}^2=\vec\Pi_{\mathrm{nil},+-}^2=0,
+$$
+the four elements form a basis of $\mathbb{B}$. The diagonal corners are the lines of the idempotents. The explicit generators are in <a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>.</p>
+<h2 id="the-peirce-coordinates">The Peirce Coordinates</h2>
+<p>Fix a real unit axis $\vec u_{\mathrm r}$ with an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. Then
+$$
+\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},++}+Q_{+-}\vec\Pi_{\mathrm{nil},+-}+Q_{-+}\vec\Pi_{\mathrm{nil},-+}+Q_{--}\tilde\Pi_{\mathrm{id},--},
+$$
+with
+$$
+Q_{++}=Q_t-iq_{\mathrm r},\qquad
+Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad
+Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad
+Q_{--}=Q_t+iq_{\mathrm r}.
+$$
+The apotent conditions are
+$$
+N=Q_{++}Q_{--}-Q_{+-}Q_{-+}\neq0,\qquad
+B^2=q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0.
+$$
+In these coordinates the stratum is the complement of the two hypersurfaces: the null cone, on which the diagonal product cancels the mixed product, and the spectral cone, on which the mixed product vanishes.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value on $\Sigma_{11}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spectral pair</td>
+<td>$\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, $\vec{Ζ}=-i\vec Q/B$, both non-trivial</td>
+</tr>
+<tr>
+<td>eigenvalues</td>
+<td>$\lambda_\pm=Q_t\pm iB$, distinct and non-zero</td>
+</tr>
+<tr>
+<td>Peirce form</td>
+<td>diagonal, both diagonal entries non-zero</td>
+</tr>
+<tr>
+<td>Peirce matrix</td>
+<td>$\operatorname{diag}(\lambda_+,\lambda_-)$</td>
+</tr>
+<tr>
+<td>mixed corners</td>
+<td>both non-zero; both nilpotents exist</td>
+</tr>
+<tr>
+<td>Peirce basis</td>
+<td>the eigenbasis of $L_{\tilde Q}$, diagonal values $(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$</td>
+</tr>
+<tr>
+<td>exceptions</td>
+<td>none: unique spectral pair with both coefficients non-zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the stratum.</li>
+<li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the pair and the eigenbasis in full generality.</li>
+<li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the comparison of the spectral and Jordan bases.</li>
+<li><a href="the-peirce-data-of-the-regular-non-radial-stratum.html">The Peirce Data of the Regular Non-Radial Stratum</a>, for the neighbouring stratum.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

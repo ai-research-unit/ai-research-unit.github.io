@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Large Deviations on an Informational Sector — Biquaternion Universe</title>
+  <meta name="description" content="Let be a finite-dimensional unital complex -algebra with canonical positive trace. Large deviations assign an exponential rate to the probability of an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="large-deviations-on-an-informational-sector"><strong>Large Deviations on an Informational Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with canonical positive trace $\tau$. Large deviations assign an exponential rate to the probability of an empirical fluctuation away from its mean. In the finite-dimensional informational theory the simplest setting is a finite POVM $\{E_a\}_{a=1}^{r}$ whose outcome probabilities are $p_a=\tau(E_a\rho)$ on i.i.d. copies of a state $\rho$; the empirical frequency of outcome $a$ fluctuates, and the probability that it lies near a candidate distribution $q$ decays like $e^{-nD(q\|p)}$. This article states the Cramér and Gärtner–Ellis theorems, proves the finite-alphabet Sanov theorem, identifies the relative entropy of a diagonal state as the rate for a projective measurement, and records the Bernoulli example.</p>
+<p>The entropy and relative-entropy conventions are those of <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>; the measurement conventions are those of <a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a>; the tensor-power conventions are those of <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a> and <a href="entropy-rates-and-tensor-powers-on-an-informational-sector.html">Entropy Rates and Tensor Powers on an Informational Sector</a>.</p>
+<h2 id="cramer-and-gartnerellis">Cramér and Gärtner–Ellis</h2>
+<p><strong>Definition.</strong> Let $X_1,\dots,X_n$ be i.i.d. real random variables with law $P$ and mean $\mu$. The <strong>logarithmic moment generating function</strong> is
+$$
+\Lambda(t)=\ln\mathbb E_P[e^{tX_1}],
+$$
+finite on a neighborhood of $0$. The <strong>rate function</strong> is the Legendre transform
+$$
+I(x)=\sup_{t\in\mathbb R}\bigl(tx-\Lambda(t)\bigr).
+$$
+It is convex, nonnegative and $I(\mu)=0$.</p>
+<p><strong>Theorem (Cramér).</strong> For every closed set $F\subseteq\mathbb R$,
+$$
+\limsup_{n\to\infty}\frac1n\ln\mathbb P\left(\frac1n\sum_{i=1}^nX_i\in F\right)
+ \le-\inf_{x\in F}I(x),
+$$
+and for every open set $G$,
+$$
+\liminf_{n\to\infty}\frac1n\ln\mathbb P\left(\frac1n\sum_{i=1}^nX_i\in G\right)
+ \ge-\inf_{x\in G}I(x).
+$$
+Thus the empirical mean satisfies a large-deviation principle with rate $I$.</p>
+<p><strong>Theorem (Gärtner–Ellis, finite-dimensional).</strong> Let $X_i$ take values in $\mathbb R^d$, put
+$$
+\Lambda(t)=\ln\mathbb E[e^{\langle t,X_1\rangle}],
+\qquad t\in\mathbb R^d,
+$$
+and assume $\Lambda$ is finite and differentiable on $\mathbb R^d$ with a steep gradient (automatic when the support is bounded). Then the empirical mean satisfies the large-deviation principle with rate
+$$
+I(x)=\sup_{t\in\mathbb R^d}\bigl(\langle t,x\rangle-\Lambda(t)\bigr).
+$$
+At a differentiability point, $x=\nabla\Lambda(t)$ and $I(x)=\langle t,x\rangle-\Lambda(t)$.</p>
+<p><strong>The exponential tilting identity.</strong> For any $t$, let $P_t$ be the tilted law with density proportional to $e^{\langle t,X\rangle}$. For a sample $x_1,\dots,x_n$,
+$$
+\frac{dP_t^{\otimes n}}{dP^{\otimes n}}(x_1,\dots,x_n)
+ =\exp\left(\left\langle t,\sum_{i=1}^nX_i\right\rangle-n\Lambda(t)\right).
+$$
+Under $P_t$, the mean of $X$ is $\nabla\Lambda(t)$. This identity converts an upper bound into Markov's inequality and gives the Cramér upper bound; the lower bound is obtained by tilting to a point where the mean equals the candidate value and applying the law of large numbers under $P_t$.</p>
+<h2 id="sanovs-theorem-for-a-finite-alphabet">Sanov's Theorem for a Finite Alphabet</h2>
+<p><strong>Definition.</strong> Let $p=(p_1,\dots,p_r)$ be a probability vector on a finite alphabet $\mathsf A=\{1,\dots,r\}$, and let $X_1,\dots,X_n$ be i.i.d. with law $p$. The <strong>type</strong> or empirical distribution is
+$$
+\hat p_n(a)=\frac1n\sum_{i=1}^n\mathbf 1_{\{X_i=a\}}.
+$$</p>
+<p><strong>Theorem (Sanov, finite alphabet).</strong> For every set $G$ of probability vectors whose interior and closure are measurable, the empirical distribution satisfies the large-deviation principle with rate
+$$
+D(q\|p)=\sum_{a=1}^r q(a)\ln\frac{q(a)}{p(a)}.
+$$
+In particular, for a single $q$ in the interior of the simplex,
+$$
+\mathbb P\bigl(\hat p_n\approx q\bigr)
+ =\exp\bigl(-nD(q\|p)+o(n)\bigr).
+$$</p>
+<p><em>Proof sketch.</em> The type class of a rational empirical distribution $q$ with denominator $n$ has size
+$$
+\frac{n!}{\prod_a(nq(a))!}.
+$$
+By Stirling's formula this is $\exp(nH(q)+o(n))$, where $H(q)=-\sum_aq(a)\ln q(a)$. The probability of any sequence of type $q$ is $\prod_a p(a)^{nq(a)}=\exp(-nD(q\|p)-nH(q))$. Multiplying by the size of the type class gives $\exp(-nD(q\|p)+o(n))$; the general statement follows by summing over the types in $G$ and using the smoothness of $D(\cdot\|p)$ on the simplex.</p>
+<p><strong>The rate is nonnegative.</strong> By Gibbs' inequality, $D(q\|p)\ge0$ with equality iff $q=p$. Thus the typical type has rate zero and all other types have exponentially small probability.</p>
+<h2 id="measurement-statistics">Measurement Statistics</h2>
+<p>Let $\{E_a\}_{a=1}^{r}$ be a finite POVM of $A$ and let $\rho$ be a state of $A$. On $n$ identical copies, the outcome probability of a sequence $x_1,\dots,x_n$ is
+$$
+\prod_{i=1}^n p_{x_i},
+\qquad p_a=\tau(E_a\rho).
+$$
+The empirical outcome frequency is therefore an i.i.d. finite-alphabet model with law $p$.</p>
+<p><strong>Theorem (measurement Sanov).</strong> The empirical outcome frequencies satisfy the large-deviation principle with rate
+$$
+D(q\|p)=\sum_a q(a)\ln\frac{q(a)}{\tau(E_a\rho)}.
+$$</p>
+<p><em>Proof.</em> This is Sanov's theorem applied to the finite alphabet of outcomes.</p>
+<p><strong>Proposition (projective case and relative entropy).</strong> Suppose $\{e_a\}$ is a finite orthogonal family of projections in $A$ with $\sum_a e_a=1$, let
+$$
+\rho=\sum_a p_a e_a,\qquad p_a=\tau(e_a\rho),
+$$
+and let
+$$
+\sigma_q=\sum_a q(a)e_a.
+$$
+Then the relative entropy is
+$$
+S(\sigma_q\|\rho)=\sum_a q(a)\ln\frac{q(a)}{p_a}=D(q\|p).
+$$
+Thus for a state diagonal in a projective measurement, the Sanov rate is exactly the relative entropy. For a general POVM the rate is the <strong>measured relative entropy</strong> of the candidate diagonal state; it is at most the full relative entropy, by data processing.</p>
+<p><em>Proof of the diagonal identity.</em> Apply $\tau(\sigma_q(\log\sigma_q-\log\rho))$ in the common projection basis. The weights are $q(a)$ and $p_a$, giving the displayed sum. Data processing for the measurement channel gives the inequality in the general case.</p>
+<h2 id="the-bernoulli-example">The Bernoulli Example</h2>
+<p>Let $X_i\in\{0,1\}$ with $\mathbb P(X_i=1)=p$, and let $q$ be a candidate empirical frequency. The rate is
+$$
+D(q\|p)=q\ln\frac{q}{p}+(1-q)\ln\frac{1-q}{1-p}.
+$$
+In the finite-dimensional model take a projection $e$ with $0&lt;e&lt;1$ and the diagonal states $\rho=p e+(1-p)(1-e)$ and $\sigma_q=q e+(1-q)(1-e)$; the same number is $S(\sigma_q\|\rho)$.</p>
+<p><strong>Checks.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">$q$</th>
+<th style="text-align: right;">$p$</th>
+<th style="text-align: right;">$D(q\|p)$ nats</th>
+<th style="text-align: right;">$D(q\|p)$ bits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">$1/4$</td>
+<td style="text-align: right;">$1/2$</td>
+<td style="text-align: right;">$0.130812$</td>
+<td style="text-align: right;">$0.188722$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$1/2$</td>
+<td style="text-align: right;">$1/4$</td>
+<td style="text-align: right;">$0.143841$</td>
+<td style="text-align: right;">$0.207519$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$1/4$</td>
+<td style="text-align: right;">$3/4$</td>
+<td style="text-align: right;">$0.549306$</td>
+<td style="text-align: right;">$0.792481$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$3/4$</td>
+<td style="text-align: right;">$1/4$</td>
+<td style="text-align: right;">$0.549306$</td>
+<td style="text-align: right;">$0.792481$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$p$</td>
+<td style="text-align: right;">$p$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first two rows differ, showing asymmetry of relative entropy. The typical value $q=p$ has zero rate; the anti-typical value has rate $D(1-p\|p)$, which for $p=1/4$ is $0.549306$ nats.</p>
+<p><strong>Cramér specialization.</strong> For the observable $Z=2X-1\in\{\pm1\}$ with mean $\mu=2p-1$, an empirical mean $m=\bar Z$ corresponds to the empirical frequency $\hat q=(1+m)/2$. The rate is
+$$
+I(m)=D\!\left(\frac{1+m}{2}\Big\|\frac{1+\mu}{2}\right)
+ =D(\hat q\|p),
+$$
+in nats.</p>
+<h2 id="the-rate-function-and-the-relative-entropy-rate">The Rate Function and the Relative-Entropy Rate</h2>
+<p>For a product state $\rho^{\otimes n}$ and a candidate diagonal product state $\sigma^{\otimes n}$ with diagonal weights $q$ and $p$,
+$$
+S(\rho^{\otimes n}\|\sigma^{\otimes n})=nS(\rho\|\sigma)=nD(q\|p).
+$$
+The <strong>relative-entropy rate</strong> is therefore the Sanov rate:
+$$
+\lim_{n\to\infty}\frac1nS(\rho^{\otimes n}\|\sigma^{\otimes n})
+ =S(\rho\|\sigma)=D(q\|p).
+$$
+This is the link between the finite-dimensional relative entropy, the tensor-power rate of <em>Entropy Rates and Tensor Powers on an Informational Sector</em>, and the exponential decay rate of atypical measurement statistics. For noncommuting states the general quantum Sanov statement is not the classical one on the full state space; the statement above concerns the measured distribution of a fixed POVM.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cramér rate</td>
+<td>$I(x)=\sup_t(tx-\Lambda(t))$</td>
+</tr>
+<tr>
+<td>finite-alphabet Sanov rate</td>
+<td>$D(q\|p)=\sum_a q(a)\ln(q(a)/p(a))$</td>
+</tr>
+<tr>
+<td>measurement probabilities</td>
+<td>$p_a=\tau(E_a\rho)$</td>
+</tr>
+<tr>
+<td>diagonal relative entropy</td>
+<td>$S(\sigma_q\|\rho)=D(q\|p)$</td>
+</tr>
+<tr>
+<td>relative-entropy rate</td>
+<td>$\lim_n \frac1n S(\rho^{\otimes n}\|\sigma^{\otimes n})=S(\rho\|\sigma)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>. The relative entropy and data processing.</li>
+<li><a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>. Tensor powers and product states.</li>
+<li><a href="entropy-rates-and-tensor-powers-on-an-informational-sector.html">Entropy Rates and Tensor Powers on an Informational Sector</a>. The relative-entropy rate.</li>
+<li><a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a>. Outcome probabilities and POVMs.</li>
+<li><a href="large-deviations-and-the-rate-function.html">Large Deviations and the Rate Function</a>. The classical Part III treatment of Cramér and Sanov.</li>
+<li><a href="finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html">The Finite-Dimensional Lifts of the Classical Asymptotic Theorems</a>. The overview of the lifts.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

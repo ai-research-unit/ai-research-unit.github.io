@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shearer&#x27;s Inequality on an Informational Sector — Biquaternion Universe</title>
+  <meta name="description" content="Let be a finite-dimensional unital complex -algebra with canonical positive trace. Shearer&#x27;s inequality bounds the entropy of a random vector by the sum…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="shearers-inequality-on-an-informational-sector"><strong>Shearer's Inequality on an Informational Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with canonical positive trace $\tau$. Shearer's inequality bounds the entropy of a random vector by the sum of the entropies of its coordinates on members of a covering family of subsets. On a finite-dimensional register the random vector is obtained by choosing a finite POVM or projective measurement on each tensor factor and recording the outcomes. The entropy in Shearer's inequality is then the classical Shannon entropy of that joint outcome distribution. The entropy method applies this inequality to count combinatorial objects such as independent sets; Kahn's bound for a $d$-regular graph is the standard example. This article states and proves Shearer's inequality, makes the measurement realization precise, derives the sum/cover bound, and states Kahn's bound with its hypotheses and equality cases. It also distinguishes Shearer's classical inequality from strong subadditivity of the finite-dimensional entropy.</p>
+<p>All entropies in this article are classical Shannon entropies of measured outcomes. The state enters only through the probabilities $\tau(E_{x|x'}\rho)$ of the measurement.</p>
+<h2 id="shearers-inequality">Shearer's Inequality</h2>
+<p><strong>Definition (covering family).</strong> Let $X=(X_1,\dots,X_m)$ be a random vector and let $\mathcal F$ be a family of subsets of $\{1,\dots,m\}$. Write $X_F=(X_i)_{i\in F}$. The family $\mathcal F$ <strong>covers</strong> $\{1,\dots,m\}$ if every coordinate $i$ belongs to at least one $F\in\mathcal F$. It is a <strong>$k$-fold cover</strong> if every coordinate belongs to at least $k$ members of $\mathcal F$.</p>
+<p><strong>Theorem (Shearer's inequality).</strong> Let $\mathcal F$ be a covering family of subsets of $\{1,\dots,m\}$. Then
+$$
+H(X_1,\dots,X_m)\le\sum_{F\in\mathcal F}H(X_F).
+$$
+More generally, if each coordinate belongs to at least $k$ members of $\mathcal F$, then
+$$
+H(X_1,\dots,X_m)\le\frac1k\sum_{F\in\mathcal F}H(X_F).
+$$</p>
+<p><em>Proof of the basic inequality.</em> Order the family as $F_1,\dots,F_r$ and put $U_j=\bigcup_{i\le j}F_i$. The chain rule for conditional entropy gives
+$$
+H(X)=H(X_{U_r})
+ =\sum_{j=1}^rH\bigl(X_{F_j\setminus U_{j-1}}\mid X_{U_{j-1}}\bigr).
+$$
+Dropping the conditioning can only increase entropy, so each term is at most $H(X_{F_j\setminus U_{j-1}})\le H(X_{F_j})$. Since the family covers all coordinates, $U_r=\{1,\dots,m\}$, and summing gives $H(X)\le\sum_jH(X_{F_j})$.</p>
+<p><em>The $k$-fold and fractional forms.</em> The $k$-fold version follows by applying the basic inequality to several copies and using submodularity, or directly from the fractional cover version. For the fractional form, a nonnegative weighting $w_F$ with $\sum_{F\ni i}w_F\ge1$ gives $H(X)\le\sum_Fw_FH(X_F)$; the $k$-fold form is the special case of equal weights $1/k$. The submodularity identity used in the proof is
+$$
+H(X_A)+H(X_B)-H(X_{A\cup B})-H(X_{A\cap B})
+ =I(X_{A\setminus B}:X_{B\setminus A}\mid X_{A\cap B})\ge0.
+$$</p>
+<p><strong>Equality when the cover is a partition.</strong> If $\mathcal F$ is a partition of $\{1,\dots,m\}$ into disjoint sets, then
+$$
+H(X)=\sum_{F\in\mathcal F}H(X_F)
+ \iff
+\text{the blocks }X_F\text{ are mutually independent}.
+$$
+In general the Shearer inequality is strict when the blocks share information.</p>
+<p><strong>Fractional form.</strong> If weights $w_F\ge0$ satisfy $\sum_{F\ni i}w_F\ge1$ for every coordinate $i$, then
+$$
+H(X)\le\sum_{F\in\mathcal F}w_FH(X_F).
+$$
+This is the form used in entropy-method arguments with nonuniform covering weights.</p>
+<h2 id="realization-on-a-register">Realization on a Register</h2>
+<p>Let
+$$
+\rho_n\in A^{\otimes n}
+$$
+be an $n$-site state. Choose on each site $j$ a finite POVM
+$$
+\{E_{x_j}^{(j)}\}_{x_j\in\mathcal A_j},\qquad
+\sum_{x_j}E_{x_j}^{(j)}=1,
+$$
+and write the joint outcome probability
+$$
+p(x_1,\dots,x_n)
+ =\tau^{\otimes n}\bigl((E_{x_1}^{(1)}\otimes\cdots\otimes E_{x_n}^{(n)})\rho_n\bigr).
+$$
+The random vector $X=(X_1,\dots,X_n)$ of outcomes has this law. All the type, Shearer and entropy-method statements below are statements about $X$.</p>
+<p><strong>Important distinction.</strong> The Shannon entropy $H(X)$ of the measured outcomes is not generally equal to the von Neumann entropy $S(\rho_n)$ of the state. Equality holds when $\rho_n$ is diagonal in the product projection basis of the chosen projective measurement and no information is lost:
+$$
+\rho_n=\sum_{x_1,\dots,x_n}p(x_1,\dots,x_n)\,e_{x_1}\otimes\cdots\otimes e_{x_n}.
+$$
+For a noncommuting state and a fixed measurement, Shearer's inequality applies to $H(X)$ and gives a bound on measured information, not directly on $S(\rho_n)$. An inequality of Shearer type for von Neumann entropies requires an additional argument (typically strong subadditivity) and is not the same statement.</p>
+<p><strong>A local example.</strong> Suppose the state is diagonal in a product projection basis with classical distribution $p(x_1,\dots,x_n)$. Then the measurement outcomes reproduce $p$ exactly, and Shearer's inequality becomes a classical inequality for the register's diagonal distribution. In particular, for a Markov chain on the register, the entropy rate bound $H(X_1,\dots,X_n)\le H(X_1)+H(X_2|X_1)+\cdots$ is an instance of the chain rule rather than Shearer.</p>
+<h2 id="independent-set-counting-and-the-entropy-method">Independent-Set Counting and the Entropy Method</h2>
+<p><strong>The coloring/independent-set setup.</strong> Let $G=(V,E)$ be a finite graph on $n$ vertices. An <strong>independent set</strong> is a subset $I\subseteq V$ containing no edge of $G$. Let $i(G)$ be the number of independent sets. We apply Shearer to the indicator vector $X_v=\mathbf 1_{\{v\in I\}}$ of a uniformly random independent set $I$:
+$$
+H(X)=\log_2i(G).
+$$</p>
+<p><strong>Kahn's bound.</strong> Let $G$ be a $d$-regular graph on $n$ vertices with $d\ge1$. Then
+$$
+i(G)\le\bigl(2^{d+1}-1\bigr)^{n/(2d)}.
+$$
+The bound is equality for a disjoint union of complete bipartite graphs $K_{d,d}$ (and in particular for $d=1$, where $G$ is a disjoint union of edges and $i(G)=3^{n/2}$).</p>
+<p><strong>Sketch of the entropy-method proof.</strong> For each vertex $v$, let $N(v)$ be its open neighborhood of size $d$, and let $N[v]=\{v\}\cup N(v)$ be its closed neighborhood of size $d+1$. In a $d$-regular graph each vertex belongs to $d+1$ closed neighborhoods, so Shearer in its $k$-fold form with $k=d+1$ gives
+$$
+H(X)\le\frac1{d+1}\sum_{v\in V}H\bigl(X_{N[v]}\bigr).
+$$
+For an independent set, the restriction of $X$ to $N[v]$ has at most $2^d+1$ possible values: if $v$ is in the set, all its $d$ neighbors are excluded (one configuration); if $v$ is not in the set, the neighbors may form any subset (at most $2^d$ configurations). Hence
+$$
+H(X_{N[v]})\le\log_2(2^d+1),
+$$
+and
+$$
+\log_2i(G)=H(X)\le\frac{n}{d+1}\log_2(2^d+1).
+$$
+This is a valid Shearer bound, but it is slightly weaker than Kahn's sharp constant. Kahn's sharp bound uses a refinement of the covering weights together with entropy submodularity; the resulting bound is
+$$
+\log_2i(G)\le\frac{n}{2d}\log_2(2^{d+1}-1).
+$$
+The equality case is $G=K_{d,d}$ (or a disjoint union of copies), where $i(K_{d,d})=2^{d+1}-1$ and the exponent is $n/(2d)=1$ for one copy.</p>
+<p><strong>Graph/covering hypotheses.</strong> The statement is for finite $d$-regular graphs with $d\ge1$; no planarity, bipartiteness or expansion hypothesis is needed. The bound is sometimes stated for bipartite $d$-regular graphs, where the sharp fractional cover is easiest; the general $d$-regular form follows by the entropy method under the same regularity hypothesis. The entropy family must cover every vertex coordinate; sets with zero coverage would leave a free bit and violate Shearer.</p>
+<h2 id="worked-checks">Worked Checks</h2>
+<ol>
+<li><strong>A covering family.</strong> Let $m=3$ and $\mathcal F=\{\{1,2\},\{2,3\}\}$. Every coordinate is covered. Shearer gives
+   $$
+   H(X_1,X_2,X_3)\le H(X_1,X_2)+H(X_2,X_3).
+   $$
+   Indeed the difference between the right and left sides is $H(X_2)+I(X_1:X_3\mid X_2)\ge0$.</li>
+<li><strong>Equality on a partition.</strong> Let $\mathcal F=\{\{1,2\},\{3,4\}\}$ and suppose the pairs $(X_1,X_2)$ and $(X_3,X_4)$ are independent. Then
+   $$
+   H(X_1,X_2,X_3,X_4)=H(X_1,X_2)+H(X_3,X_4),
+   $$
+   so Shearer is an equality.</li>
+<li><strong>A $k$-fold cover.</strong> On the cycle $C_4$ with vertices $1,2,3,4$ and closed neighborhoods $N[1]=\{1,2,4\}$, $N[2]=\{1,2,3\}$, $N[3]=\{2,3,4\}$, $N[4]=\{1,3,4\}$, each vertex lies in $3$ of the sets. For the independent-set indicator vector, each $X_{N[v]}$ has at most $5=2^2+1$ values, so
+   $$
+   H(X)\le\frac{4}{3}\log_2 5\approx3.0959\text{ bits},
+   \qquad
+   i(C_4)\le2^{3.0959}\approx8.550,
+   $$
+   hence $i(C_4)\le8$; the exact value is $7$, so the bound is valid but not tight at this small size.</li>
+<li><strong>Kahn equality.</strong> For $G=K_{2,2}=C_4$, $d=2$ and $n=4$. The formula gives
+   $$
+   i(C_4)\le(2^3-1)^{4/4}=7,
+   $$
+   and the exact number of independent sets of $C_4$ is $7$: the empty set, four singletons, and two opposite pairs. Thus equality holds.</li>
+<li><strong>Kahn at $d=1$.</strong> For two disjoint edges, $n=4$, $d=1$: $i(G)=3^2=9$ and the formula gives $(2^2-1)^{4/2}=9$.</li>
+<li><strong>Local-degree bound.</strong> The entropy-method bound is determined by local degrees $d$ and the number $n$ of coordinates through the exponent $n/(2d)$; for fixed $d$ it is exponential in $n$, and for growing $d$ the base $2^{d+1}-1$ grows exponentially while the exponent $n/(2d)$ shrinks.</li>
+</ol>
+<h2 id="shearer-versus-strong-subadditivity">Shearer versus Strong Subadditivity</h2>
+<p>Shearer's inequality is a classical inequality for a joint random vector:
+$$
+H(A,B,C)\le H(A,B)+H(B,C)
+\quad\text{or}\quad
+H(X)\le\sum_{F}H(X_F)
+$$
+on a covering family. Strong subadditivity for a state of a finite-dimensional algebra is the different inequality
+$$
+S(AB)+S(BC)\ge S(ABC)+S(B),
+$$
+where $S$ is the von Neumann entropy. For a diagonal state and a projective measurement, the two reduce to the same classical inequality; for a noncommuting state, strong subadditivity is the state statement and Shearer's measured inequality is weaker. Neither is a substitute for the other:
+- Shearer controls classical measured entropies on overlapping coordinate families.
+- Strong subadditivity controls von Neumann entropies and implies monotonicity under partial trace and strong subadditivity of conditional entropies.
+An analogue of Shearer can be derived for commuting or selected measurements, but a general Shearer-type inequality for entropies is not automatically implied by the classical one and is not asserted here.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>statement</th>
+<th>note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shearer inequality</td>
+<td>$H(X)\le\sum_{F\in\mathcal F}H(X_F)$</td>
+<td>$\mathcal F$ covers all coordinates</td>
+</tr>
+<tr>
+<td>$k$-fold form</td>
+<td>$H(X)\le\frac1k\sum_FH(X_F)$</td>
+<td>each coordinate in at least $k$ sets</td>
+</tr>
+<tr>
+<td>fractional form</td>
+<td>$H(X)\le\sum_Fw_FH(X_F)$</td>
+<td>$\sum_{F\ni i}w_F\ge1$</td>
+</tr>
+<tr>
+<td>measurement realization</td>
+<td>outcome vector $X$ from fixed local POVMs</td>
+<td>classical $H(X)$, not $S(\rho_n)$ in general</td>
+</tr>
+<tr>
+<td>Kahn bound</td>
+<td>$i(G)\le(2^{d+1}-1)^{n/(2d)}$</td>
+<td>$d$-regular graph, $d\ge1$</td>
+</tr>
+<tr>
+<td>equality</td>
+<td>disjoint unions of $K_{d,d}$</td>
+<td>$i(K_{d,d})=2^{d+1}-1$</td>
+</tr>
+<tr>
+<td>entropy comparison</td>
+<td>strong subadditivity $S(AB)+S(BC)\ge S(ABC)+S(B)$</td>
+<td>different inequality</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="shearers-inequality-and-the-entropy-method.html">Shearer's Inequality and the Entropy Method</a>. The classical Part III article.</li>
+<li><a href="entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>. Strong subadditivity and the cut bound.</li>
+<li><a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>. Tensor factors and partial trace.</li>
+<li><a href="description-length-on-an-informational-sector.html">Description Length on an Informational Sector</a>. Entropy and counting for binary outcomes.</li>
+<li><a href="finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html">The Finite-Dimensional Lifts of the Classical Asymptotic Theorems</a>. The overview of the lifts.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

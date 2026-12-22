@@ -78,7 +78,7 @@
 <p>Every claim is either proved or stated as a definition. Complex analysis is assumed: holomorphic functions, power series, the complex exponential and logarithm, and the branch structure of the argument are used throughout.</p>
 <p><strong>Plan.</strong> The spectral setting is recalled first, with the two regimes and the Idempotent Principle (§<em>The Spectral Setting</em>). The exponential and the logarithm follow, with their kernels, images and fibres (§<em>The Exponential</em>, §<em>The Logarithm</em>); the powers and roots follow from the logarithm (§<em>Powers and Roots</em>); the trigonometric and hyperbolic functions and their inverses follow (§<em>The Trigonometric and Hyperbolic Functions</em>); the relations to the complex line and the split-complex plane close the theory (§<em>Relations to the Neighbouring Cases</em>). The results are collected in tables in §<em>Summary</em>, including the comparison with the split-complex and biquaternion cases.</p>
 <p>Every numerical value displayed below was recomputed in double precision.</p>
-<p><strong>Notation.</strong> A reduced biquaternion is written $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$ and $(i\vec u_{\mathrm r})^{2}=1$. The bar is $\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the norm is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$.</p>
+<p><strong>Notation.</strong> A reduced biquaternion is written $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$ and $(i\vec u_{\mathrm r})^{2}=1$. The bar is $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the norm is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$.</p>
 <h2 id="the-spectral-setting">The Spectral Setting</h2>
 <h3 id="the-eigenvalue-data">The Eigenvalue Data</h3>
 <p>The spectral data are those of <em>Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</em>, §<em>The Spectrum and the Characteristic Polynomial</em>, §<em>The Eigenprojections</em> and §<em>Powers, Polynomial Calculus, and the Group of Invertibles</em>. The definitions, the decomposition and their proofs are there; this article uses them and does not repeat them. The table collects the results in the form used below.</p>
@@ -137,7 +137,7 @@ $$
 \bigl(Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}\bigr)\bigl(Q_{2+}\Pi_{\mathrm{id},++}+Q_{2-}\Pi_{\mathrm{id},--}\bigr)
 =Q_+Q_{2+}\Pi_{\mathrm{id},++}+Q_-Q_{2-}\Pi_{\mathrm{id},--},
 $$
-and the reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_1\lambda_2$. The bar is $\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the squared Euclidean norm is $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$.</p>
+and the reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_1\lambda_2$. The bar is $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the squared Euclidean norm is $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$.</p>
 <h3 id="the-regimes">The Regimes</h3>
 <p>The characteristic polynomial is $(X-\lambda_1)(X-\lambda_2)$, and the algebra has two spectral regimes; the distinct regime splits into the invertibles and the zero divisors. The table gives what each regime changes for the functions below; the spectral data of each regime are those of <em>Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</em>, §<em>Degenerate Regimes</em>.</p>
 <div class="table-scroll"><table>
@@ -835,11 +835,11 @@ $$</p>
 $$</p>
 <p>On the future cone $q_t &gt; \lvert q'_r\rvert$ both eigenvalues are positive, and the principal logarithm is the split-complex logarithm</p>
 <p>$$
-\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r^{2}) + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
+\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r{}^{2}) + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
 $$</p>
 <p>Outside the future cone the reduced biquaternion logarithm still exists as long as the element is invertible, but it is complex-valued and is not the split-complex real logarithm; on the past cone both eigenvalues are negative and the principal logarithm is</p>
 <p>$$
-\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r^{2}) + i\pi + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
+\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r{}^{2}) + i\pi + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
 $$</p>
 <p>The trigonometric functions on the split-complex plane remain trigonometric in both real variables, and the hyperbolic functions remain hyperbolic:</p>
 <p>$$
@@ -1157,7 +1157,7 @@ for the principal branch. The fibre is a coset of the kernel, so the logarithm i
 <td>the eigenvalues, $\lambda_1=Q_+$, $\lambda_2=Q_-$</td>
 </tr>
 <tr>
-<td>$\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$</td>
+<td>$\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$</td>
 <td>the bar</td>
 </tr>
 <tr>

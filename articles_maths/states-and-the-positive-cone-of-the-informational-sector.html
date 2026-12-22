@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>States and the Positive Cone of the Informational Sector — Biquaternion Universe</title>
+  <meta name="description" content="A state of a finite-dimensional unital complex -algebra is a positive element of the informational sector of trace one. This article defines the states…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="states-and-the-positive-cone-of-the-informational-sector"><strong>States and the Positive Cone of the Informational Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A state of a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ is a positive element of the informational sector $A^{+}$ of trace one. This article defines the states, the purity and the extreme points, and reads the state space block by block. The positive cone is <a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a> and the sector is <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>; the biquaternion instance is <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>.</p>
+<h2 id="states">States</h2>
+<p>Fix the canonical positive trace $\tau:A\to\mathbb C$ with $\tau(ab)=\tau(ba)$ and $\tau(a^{*}a)&gt;0$ for $a\ne0$; write $\tau$ as the matrix trace in the matrix instances and $2\,\mathrm{Sc}$ in the biquaternion instance.</p>
+<p><strong>Definition.</strong> A <strong>state</strong> is an element $\rho\in A^{+}$ with $\rho\ge0$ and $\tau(\rho)=1$. The set of states is written $\mathcal S(A)$.</p>
+<p><strong>Proposition.</strong> $\mathcal S(A)$ is a closed convex subset of the affine hyperplane $\{\tau(\rho)=1\}$ in $A^{+}$. It is compact when $A^{+}$ is finite-dimensional.</p>
+<p><em>Proof.</em> The cone $C_+$ is closed and convex; the trace condition is affine; the set is bounded because $\tau$ is a norm on the finite-dimensional space $A^{+}$ and $\rho\ge0$ gives $\lVert\rho\rVert\le\tau(\rho)=1$ up to a constant. $\square$</p>
+<p><strong>Equivalent functional description.</strong> For $\rho\in A^{+}$ define $\omega_\rho(a)=\tau(\rho a)$. Then $\omega_\rho$ is a positive linear functional: $\omega_\rho(a^{*}a)=\tau(\rho a^{*}a)\ge0$ since $\rho\ge0$; and $\omega_\rho(1)=\tau(\rho)=1$. Conversely, every positive linear functional $\omega$ on $A$ with $\omega(1)=1$ is of this form, because the pairing $(a,b)\mapsto\tau(ab)$ is non-degenerate on $A$ and $\tau$ is faithful. Thus states and normalised positive functionals are the same object.</p>
+<h2 id="purity-and-extremal-states">Purity and Extremal States</h2>
+<p><strong>Definition.</strong> The <strong>purity</strong> of a state $\rho$ is $\tau(\rho^{2})$. A state is <strong>pure</strong> when it is an extreme point of $\mathcal S(A)$.</p>
+<p><strong>Proposition.</strong> A state $\rho$ is pure if and only if $\tau(\rho^{2})=1$; equivalently, if and only if $\rho$ is a minimal projection with $\tau(\rho)=1$.</p>
+<p><em>Proof.</em> Write the spectral resolution $\rho=\sum_k p_k e_k$ with $e_k$ orthogonal projections and $p_k\ge0$, $\sum_k p_k\,\tau(e_k)=1$. If $\rho$ is a single normalised minimal projection then $\rho^{2}=\rho$ and $\tau(\rho^{2})=1$. If two summands with positive coefficients occur, split the coefficient and obtain a nontrivial convex representation, so $\rho$ is not extremal and $\tau(\rho^{2})&lt;1$. In each matrix block this is the rank-one criterion. $\square$</p>
+<p><strong>Proposition (extremal decomposition).</strong> Every state is a convex combination of normalised minimal projections.</p>
+<p><em>Proof.</em> Diagonalise $\rho$ block by block and normalise the spectral projections. $\square$</p>
+<h2 id="the-matrix-case">The Matrix Case</h2>
+<p>For $A=M_n(\mathbb C)$ with $\tau=\operatorname{tr}$, the states are the density matrices: $\rho\ge0$, $\operatorname{tr}\rho=1$. A pure state is a rank-one projection $|\psi\rangle\langle\psi|$; a state of rank $r$ is a convex combination of at most $r$ pure states. The state space is the convex hull of the rank-one projections and its extreme points are exactly these projections. The maximally mixed state is $\rho=1/n$. More generally, in a block $M_{n_i}(\mathbb C)$ of a direct-sum algebra, a state restricts to a weighted density matrix $p_i\rho_i$ with $p_i\ge0$, $\sum_i p_i\,\operatorname{tr}(1_{n_i})=1$ when $\tau=\sum_i\operatorname{tr}_i$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal S(A)$</td>
+<td>the state set</td>
+</tr>
+<tr>
+<td>$\rho,\sigma$</td>
+<td>states</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>canonical positive trace</td>
+</tr>
+<tr>
+<td>$\tau(\rho^{2})$</td>
+<td>purity</td>
+</tr>
+<tr>
+<td>$e_k$</td>
+<td>spectral projections</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a>. The functionals and the GNS construction.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>. The cone and the order.</li>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The instance $\mathbb B_\Psi$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

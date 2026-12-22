@@ -100,33 +100,33 @@ $$
 $$
 so $e\in A^{+}$. Conversely $\sigma(\lambda e)=\sigma(e)\sigma(\lambda)=-\lambda e$ puts $x$ in $A^{-}$, and $x^{2}=\lambda^{2}e=\lambda x$; the reduced polynomial of $x=\lambda e$ is $\eta^{2}-\lambda\eta$ when $e$ is non-trivial. $\square$</p>
 <h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
-<p>Let $A=\mathbb B$ with $\sigma={}^{*}$. The informational sector is $\mathbb B_\Psi=\{t e_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^{3}\}$; the idempotents are the Hermitian matrices of the matrix image satisfying $E^{2}=E$, that is the orthogonal projections. The rank-one idempotents are
+<p>Let $A=\mathbb B$ with $\sigma={}^{*}$. The informational sector is $\mathbb B_\Psi=\{q_te_t+i\vec q':q_t\in\mathbb R,\ \vec q'\in\mathbb R^{3}\}$; the idempotents are the Hermitian matrices of the matrix image satisfying $E^{2}=E$, that is the orthogonal projections. The rank-one idempotents are
 $$
-\tilde\Pi(\vec n)=\frac12\bigl(e_t-i\vec n\bigr),\qquad \vec n\in S^{2},
+\tilde Q_{\mathrm{id}}(\vec n)=\frac12\bigl(e_t-i\vec n\bigr),\qquad \vec n\in S^{2},
 $$
-in the basis of the quaternion units; $\tilde\Pi(\vec n)^{2}=\tilde\Pi(\vec n)$, $\tilde\Pi(\vec n)^{*}=\tilde\Pi(\vec n)$, and $\tilde\Pi(-\vec n)=e_t-\tilde\Pi(\vec n)$ is the complementary rank-one idempotent. The set of rank-one Hermitian idempotents is a two-sphere, parametrised bijectively by $\vec n\in S^{2}$.</p>
+in the basis of the quaternion units; $\tilde Q_{\mathrm{id}}(\vec n)^{2}=\tilde Q_{\mathrm{id}}(\vec n)$, $\tilde Q_{\mathrm{id}}(\vec n)^{*}=\tilde Q_{\mathrm{id}}(\vec n)$, and $\tilde Q_{\mathrm{id}}(-\vec n)=e_t-\tilde Q_{\mathrm{id}}(\vec n)$ is the complementary rank-one idempotent. The set of rank-one Hermitian idempotents is a two-sphere, parametrised bijectively by $\vec n\in S^{2}$.</p>
 <p><strong>The material null cone.</strong> The elements of $\mathcal N^{-}$ are exactly
 $$
-X=2ip_{0}\,\tilde\Pi(\vec n),\qquad p_{0}\in\mathbb R^{\times},\quad \vec n\in S^{2}.
+\tilde Q=2iq'_t\,\tilde Q_{\mathrm{id}}(\vec n),\qquad q'_t\in\mathbb R^{\times},\quad \vec n\in S^{2}.
 $$
-In coordinates $X=ip_{0}e_t+\vec p$ the parametrisation is equivalent to $|p_{0}|=|\vec p|$ and
+In coordinates $\tilde Q=iq'_te_t+\vec q$ the parametrisation is equivalent to $|q'_t|=|\vec q|$ and
 $$
-\tilde\Pi=\frac12\bigl(e_t-i\,\vec p/p_{0}\bigr),
+\tilde Q_{\mathrm{id}}=\frac12\bigl(e_t-i\,\vec q/q'_t\bigr),
 $$
-so the coordinates $(p_{0},\vec n)$ with $\vec n=\vec p/p_{0}$ are unique on $\mathcal N^{-}$; there is no sign identification. The two sheets $p_{0}&gt;0$ and $p_{0}&lt;0$ are each of the form $\mathbb R_{&gt;0}\times S^{2}$, and the projection $X=2ip_{0}\tilde\Pi\mapsto\tilde\Pi$ is a trivial fibre bundle over the two-sphere of rank-one idempotents with fibre $\mathbb R^{\times}$.</p>
-<p><em>Proof.</em> If $X=ip_{0}e_t+\vec p$ satisfies $N(X)=-p_{0}^{2}+|\vec p|^{2}=0$ and $X\ne0$, then $p_{0}\ne0$ (else $\vec p=0$), and $\vec n=\vec p/p_{0}$ is a unit vector. Conversely every pair $(p_{0},\vec n)\in\mathbb R^{\times}\times S^{2}$ gives such an $X$, with
+so the coordinates $(q'_t,\vec n)$ with $\vec n=\vec q/q'_t$ are unique on $\mathcal N^{-}$; there is no sign identification. The two sheets $q'_t&gt;0$ and $q'_t&lt;0$ are each of the form $\mathbb R_{&gt;0}\times S^{2}$, and the projection $\tilde Q=2iq'_t\tilde Q_{\mathrm{id}}\mapsto\tilde Q_{\mathrm{id}}$ is a trivial fibre bundle over the two-sphere of rank-one idempotents with fibre $\mathbb R^{\times}$.</p>
+<p><em>Proof.</em> If $\tilde Q=iq'_te_t+\vec q$ satisfies $N(\tilde Q)=-q'_t{}^{2}+|\vec q|^{2}=0$ and $\tilde Q\ne0$, then $q'_t\ne0$ (else $\vec q=0$), and $\vec n=\vec q/q'_t$ is a unit vector. Conversely every pair $(q'_t,\vec n)\in\mathbb R^{\times}\times S^{2}$ gives such a $\tilde Q$, with
 $$
-X^{2}=-(p_{0}^{2}+|\vec p|^{2})e_t+2ip_{0}\vec p=-2p_{0}^{2}e_t+2ip_{0}^{2}\vec n,
+\tilde Q^{2}=-(q'_t{}^{2}+|\vec q|^{2})e_t+2iq'_t\vec q=-2q'_t{}^{2}e_t+2iq'_t{}^{2}\vec n,
 $$
-and $X=2ip_{0}\tilde\Pi(\vec n)$ since $2ip_{0}\cdot\tfrac12(e_t-i\vec n)=ip_{0}e_t+p_{0}\vec n=ip_{0}e_t+\vec p$. The coordinates are recovered from $X$ by $p_{0}$ on $e_t$ and $\vec n=\vec p/p_{0}$, so the parametrisation is bijective. $\square$</p>
-<p><strong>The squaring map and the sphere fibres.</strong> For $X=ip_{0}e_t+\vec p$ with $|\vec p|=|p_{0}|$,
+and $\tilde Q=2iq'_t\tilde Q_{\mathrm{id}}(\vec n)$ since $2iq'_t\cdot\tfrac12(e_t-i\vec n)=iq'_te_t+q'_t\vec n=iq'_te_t+\vec q$. The coordinates are recovered from $\tilde Q$ by $q'_t$ on $e_t$ and $\vec n=\vec q/q'_t$, so the parametrisation is bijective. $\square$</p>
+<p><strong>The squaring map and the sphere fibres.</strong> For $\tilde Q=iq'_te_t+\vec q$ with $|\vec q|=|q'_t|$,
 $$
-X^{2}=-2p_{0}^{2}e_t+2ip_{0}\vec p=-2p_{0}^{2}\bigl(e_t-i\,\vec p/p_{0}\bigr)=-4p_{0}^{2}\,\tilde\Pi,
+\tilde Q^{2}=-2q'_t{}^{2}e_t+2iq'_t\vec q=-2q'_t{}^{2}\bigl(e_t-i\,\vec q/q'_t\bigr)=-4q'_t{}^{2}\,\tilde Q_{\mathrm{id}},
 $$
-which lies on the light cone of $\mathbb B_\Psi$ (in its sheet $t&lt;0$) and is a scalar multiple of a rank-one Hermitian idempotent. On the null cone the squaring map is two-to-one onto the sheet $t&lt;0$, with fibre $\{X,-X\}$; over the scalar ray $-a e_t$ with $a&gt;0$ the fibre in $\mathbb B_\Phi$ is the sphere $|\vec p|=\sqrt a$ together with the two points $\pm\sqrt a\,i e_t$, as recorded in <a href="the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a>.</p>
-<p><strong>The central exchange.</strong> The central $i$ maps $X=2ip_{0}\tilde\Pi$ to $J(X)=iX=-2p_{0}\tilde\Pi$, a real multiple of a rank-one Hermitian idempotent; this is the precise sense in which the central $i$ carries the material null cone onto the cone over the rank-one idempotents in $\mathbb B_\Psi$. The cone over the rank-one idempotents is the closure of the ray of rank-one positive elements, not the whole positive cone.</p>
+which lies on the light cone of $\mathbb B_\Psi$ (in its sheet $q_t&lt;0$) and is a scalar multiple of a rank-one Hermitian idempotent. On the null cone the squaring map is two-to-one onto the sheet $q_t&lt;0$, with fibre $\{\tilde Q,-\tilde Q\}$; over the scalar ray $-a e_t$ with $a&gt;0$ the fibre in $\mathbb B_\Phi$ is the sphere $|\vec q|=\sqrt a$ together with the two points $\pm\sqrt a\,i e_t$, as recorded in <a href="the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a>.</p>
+<p><strong>The central exchange.</strong> The central $i$ maps $\tilde Q=2iq'_t\tilde Q_{\mathrm{id}}$ to $J(\tilde Q)=i\tilde Q=-2q'_t\tilde Q_{\mathrm{id}}$, a real multiple of a rank-one Hermitian idempotent; this is the precise sense in which the central $i$ carries the material null cone onto the cone over the rank-one idempotents in $\mathbb B_\Psi$. The cone over the rank-one idempotents is the closure of the ray of rank-one positive elements, not the whole positive cone.</p>
 <h2 id="summary">Summary</h2>
-<p>The material sector contains no non-zero idempotent, while $A^{+}$ contains $0$, $1$ and possibly non-trivial idempotents. A scaled idempotent $u\in A^{-}$ with $u^{2}=\lambda u$ exists only for an anti-fixed central scalar $\lambda$ (in the real setting it collapses to $u=0$ or a nilpotent); then $u=\lambda e$ for a unique idempotent $e\in A^{+}$. Degree-two material elements with $\nu=0$, central anti-fixed non-zero $\tau$ and $x^{2}=\tau x$ give idempotents $e=x/\tau$. In the biquaternion instance the material null cone is $X=2ip_{0}\tilde\Pi(\vec n)$ with $p_{0}\in\mathbb R^{\times}$ and $\vec n\in S^{2}$, a bundle over the two-sphere of rank-one Hermitian idempotents with fibre $\mathbb R^{\times}$ and two sheets.</p>
+<p>The material sector contains no non-zero idempotent, while $A^{+}$ contains $0$, $1$ and possibly non-trivial idempotents. A scaled idempotent $u\in A^{-}$ with $u^{2}=\lambda u$ exists only for an anti-fixed central scalar $\lambda$ (in the real setting it collapses to $u=0$ or a nilpotent); then $u=\lambda e$ for a unique idempotent $e\in A^{+}$. Degree-two material elements with $\nu=0$, central anti-fixed non-zero $\tau$ and $x^{2}=\tau x$ give idempotents $e=x/\tau$. In the biquaternion instance the material null cone is $\tilde Q=2iq'_t\tilde Q_{\mathrm{id}}(\vec n)$ with $q'_t\in\mathbb R^{\times}$ and $\vec n\in S^{2}$, a bundle over the two-sphere of rank-one Hermitian idempotents with fibre $\mathbb R^{\times}$ and two sheets.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -149,11 +149,11 @@ which lies on the light cone of $\mathbb B_\Psi$ (in its sheet $t&lt;0$) and is 
 <td>central anti-fixed scalar</td>
 </tr>
 <tr>
-<td>$\tilde\Pi(\vec n)=\tfrac12(e_t-i\vec n)$</td>
+<td>$\tilde Q_{\mathrm{id}}(\vec n)=\tfrac12(e_t-i\vec n)$</td>
 <td>rank-one Hermitian idempotent of $\mathbb B_\Psi$</td>
 </tr>
 <tr>
-<td>$X=2ip_{0}\tilde\Pi(\vec n)$</td>
+<td>$\tilde Q=2iq'_t\tilde Q_{\mathrm{id}}(\vec n)$</td>
 <td>material null cone parametrisation</td>
 </tr>
 </tbody>

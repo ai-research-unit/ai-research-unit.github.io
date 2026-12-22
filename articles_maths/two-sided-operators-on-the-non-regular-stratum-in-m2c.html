@@ -104,11 +104,11 @@ one complex linear condition, hence of complex dimension three. Verified on both
 <h2 id="the-stratum-math64">The Stratum $\Sigma_{01}$</h2>
 <p><strong>The projection form.</strong> With $A=\alpha Q_{\mathrm{id}}$ and $Q_{\mathrm{id}}^2=Q_{\mathrm{id}}$,
 $$
-\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_Q_{\mathrm{id}},\qquad \mathrm{Sd}_Q_{\mathrm{id}}^2=\mathrm{Sd}_Q_{\mathrm{id}},\qquad \mathrm{Sd}_A^2=|\alpha|^2\mathrm{Sd}_A .
+\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_{Q_{\mathrm{id}}},\qquad \mathrm{Sd}_{Q_{\mathrm{id}}}^2=\mathrm{Sd}_{Q_{\mathrm{id}}},\qquad \mathrm{Sd}_A^2=|\alpha|^2\mathrm{Sd}_A .
 $$
-Verified: the idempotence of $\mathrm{Sd}_Q_{\mathrm{id}}$ to $7\cdot10^{-16}$ and the second identity to $1.4\cdot10^{-14}$.</p>
+Verified: the idempotence of $\mathrm{Sd}_{Q_{\mathrm{id}}}$ to $7\cdot10^{-16}$ and the second identity to $1.4\cdot10^{-14}$.</p>
 <p><strong>The spectrum.</strong> The four eigenvalues are $|\alpha|^2,0,0,0$, with algebraic multiplicities $1$ and $3$ and the same geometric multiplicities, so the operator is diagonalizable with minimal polynomial $X(X-|\alpha|^2)$; verified on a non-Hermitian idempotent. The eigenvalue $|\alpha|^2=4a^2\cos^2\theta$ is the square of the singular value times the squared overlap.</p>
-<p><strong>The projection is oblique.</strong> $\mathrm{Sd}_Q_{\mathrm{id}}$ is a projection but not an orthogonal projection unless $Q_{\mathrm{id}}$ is Hermitian: its adjoint is $\mathrm{Sd}_{Q_{\mathrm{id}}^{\dagger}}$, and $Q_{\mathrm{id}}^{\dagger}\neq Q_{\mathrm{id}}$ exactly when the two slots are not parallel, that is $\kappa&gt;1$.</p>
+<p><strong>The projection is oblique.</strong> $\mathrm{Sd}_{Q_{\mathrm{id}}}$ is a projection but not an orthogonal projection unless $Q_{\mathrm{id}}$ is Hermitian: its adjoint is $\mathrm{Sd}_{Q_{\mathrm{id}}^{\dagger}}$, and $Q_{\mathrm{id}}^{\dagger}\neq Q_{\mathrm{id}}$ exactly when the two slots are not parallel, that is $\kappa&gt;1$.</p>
 <p><strong>The image.</strong> The image line is $\mathbb{C}P$ with $P=uu^{\dagger}$, which is a rank-one projection, hence an idempotent of determinant zero:
 $$
 P^2=P,\qquad P^{\dagger}=P,\qquad \det P=0 .
@@ -136,9 +136,9 @@ so $\mathrm{Sd}_A^{*}=\mathrm{Sd}_{A^{\dagger}}$. The operator is self-adjoint e
 <p><strong>The positivity.</strong> On $\Sigma_{01}$ with $A$ Hermitian, $\mathrm{Sd}_A$ is a non-negative multiple of an orthogonal projection of rank one, so it is positive semidefinite of rank one. On $\Sigma_{00}$ it is never self-adjoint, since a non-zero square-zero map cannot be self-adjoint.</p>
 <p><strong>The composition.</strong> $\mathrm{Sd}_{AA'}=\mathrm{Sd}_A\mathrm{Sd}_{A'}$ holds at every point, so the map $A\mapsto\mathrm{Sd}_A$ is a representation even where it is not invertible.</p>
 <h2 id="the-exponential">The Exponential</h2>
-<p><strong>On $\Sigma_{01}$.</strong> Because $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_Q_{\mathrm{id}}$ with $\mathrm{Sd}_Q_{\mathrm{id}}^2=\mathrm{Sd}_Q_{\mathrm{id}}$,
+<p><strong>On $\Sigma_{01}$.</strong> Because $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_{Q_{\mathrm{id}}}$ with $\mathrm{Sd}_{Q_{\mathrm{id}}}^2=\mathrm{Sd}_{Q_{\mathrm{id}}}$,
 $$
-\exp\left(t\,\mathrm{Sd}_A\right)=\mathrm I_4+\left(e^{t|\alpha|^2}-1\right)\mathrm{Sd}_Q_{\mathrm{id}},
+\exp\left(t\,\mathrm{Sd}_A\right)=\mathrm I_4+\left(e^{t|\alpha|^2}-1\right)\mathrm{Sd}_{Q_{\mathrm{id}}},
 $$
 verified to $7\cdot10^{-15}$.</p>
 <p><strong>On $\Sigma_{00}$.</strong> Because $\mathrm{Sd}_A^2=0$,
@@ -151,7 +151,7 @@ verified exactly.</p>
 <p><strong>A Hermitian idempotent.</strong> $A=\operatorname{diag}(2,0)$: $u=v=(1,0)$, $a=1$, $P=\operatorname{diag}(1,0)$, and $\mathrm{Sd}_A(Y)=4Y_{11}E_{11}$, of rank one, trace $4$ and square $4\,\mathrm{Sd}_A$.</p>
 <p><strong>A non-Hermitian idempotent.</strong> The idempotent with $\kappa=2.07721$ has $|\alpha|^2=6.25$, $\operatorname{tr}\mathrm{Sd}_A=6.25$, and the eigenvalue $6.25$ with geometric multiplicity one.</p>
 <p><strong>The standard nilpotent.</strong> $A=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$: $\mathrm{Sd}_A(Y)=(Y_{22})\,E_{11}$, of rank one and square zero, with type $2+1+1$.</p>
-<p><strong>A complex scalar multiple.</strong> $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ Hermitian: $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_Q_{\mathrm{id}}$, an orthogonal projection up to the positive scale $|\alpha|^2$.</p>
+<p><strong>A complex scalar multiple.</strong> $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ Hermitian: $\mathrm{Sd}_A=|\alpha|^2\mathrm{Sd}_{Q_{\mathrm{id}}}$, an orthogonal projection up to the positive scale $|\alpha|^2$.</p>
 <h2 id="where-math138-differs">Where $n=2$ Differs</h2>
 <p><strong>The rank.</strong> At $n=2$ a non-zero singular matrix has rank one, so the two-sided operator has rank one and its image is a line. At order $n$ a singular matrix of rank $r$ gives an operator of rank $r^2$ and an image of dimension $r^2$.</p>
 <p><strong>The kernel.</strong> At $n=2$ the kernel is $\{Y:v^{\dagger}Yv=0\}$, of dimension three. At order $n$ it is $\{Y:V^{\dagger}YV=0\}$ for the right slot matrix $V$, of dimension $n^2-1$ when $r=1$.</p>
@@ -163,7 +163,7 @@ $$
 \mathrm{Sd}_A(Y)=4a^2\left(v^{\dagger}Yv\right)uu^{\dagger},
 $$
 of rank one, image the line $\mathbb{C}uu^{\dagger}$ and kernel $\{Y:v^{\dagger}Yv=0\}$ of dimension three; verified to $2\cdot10^{-14}$. Its trace is $|\alpha|^2=4a^2\cos^2\theta$, and its determinant is zero.</p>
-<p>On $\Sigma_{01}$ it is $|\alpha|^2$ times the idempotent $\mathrm{Sd}_Q_{\mathrm{id}}$ of the idempotent $Q_{\mathrm{id}}$, with spectrum $\{|\alpha|^2,0,0,0\}$ and geometric multiplicities $1,3$. On $\Sigma_{00}$ it is square-zero, with Jordan type $J_2(0)\oplus0\oplus0$. The adjoint is $\mathrm{Sd}_{A^{\dagger}}$, both strata preserve the Hermitian and the skew subspaces, and the exponentials are $\mathrm I_4+(e^{t|\alpha|^2}-1)\mathrm{Sd}_Q_{\mathrm{id}}$ and $\mathrm I_4+t\mathrm{Sd}_A$.</p>
+<p>On $\Sigma_{01}$ it is $|\alpha|^2$ times the idempotent $\mathrm{Sd}_{Q_{\mathrm{id}}}$ of the idempotent $Q_{\mathrm{id}}$, with spectrum $\{|\alpha|^2,0,0,0\}$ and geometric multiplicities $1,3$. On $\Sigma_{00}$ it is square-zero, with Jordan type $J_2(0)\oplus0\oplus0$. The adjoint is $\mathrm{Sd}_{A^{\dagger}}$, both strata preserve the Hermitian and the skew subspaces, and the exponentials are $\mathrm I_4+(e^{t|\alpha|^2}-1)\mathrm{Sd}_{Q_{\mathrm{id}}}$ and $\mathrm I_4+t\mathrm{Sd}_A$.</p>
 <p>The image line is the rank-one projection $uu^{\dagger}$: an idempotent of determinant zero, the matrix form of an idempotent of norm zero.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>

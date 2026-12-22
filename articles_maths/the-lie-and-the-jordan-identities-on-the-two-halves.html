@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lie and the Jordan Identities on the Two Halves — Biquaternion Universe</title>
+  <meta name="description" content="The reference product of the biquaternion algebra is the plain product of The Plain Bilinear Product. It splits under the interchange of its two arguments…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lie-and-the-jordan-identities-on-the-two-halves"><strong>The Lie and the Jordan Identities on the Two Halves</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reference product of the biquaternion algebra $\mathbb{B}$ is the plain product $\tilde Q_1\tilde Q_2$ of <a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>. It splits under the interchange of its two arguments into a symmetric half and an antisymmetric half,
+$$
+\tilde Q_1\bullet\tilde Q_2=\tfrac12\bigl(\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1\bigr),\qquad
+\tilde Q_1\wedge\tilde Q_2=\tfrac12\bigl(\tilde Q_1\tilde Q_2-\tilde Q_2\tilde Q_1\bigr),
+$$
+and the two halves add back to the product, $\tilde Q_1\tilde Q_2=\tilde Q_1\bullet\tilde Q_2+\tilde Q_1\wedge\tilde Q_2$; the split and the exchange are <em>Introduction to the Products, Their Forms and Their Halves</em>, §<em>The Exchange and the Two Halves</em>. The words <strong>symmetric</strong> and <strong>antisymmetric</strong> describe the exchange alone: the symmetric half is fixed by it and the antisymmetric half is negated, and neither word asserts an identity. Two identities make the halves into the two standard structures of algebra. The <strong>Jacobi identity</strong> on the antisymmetric half makes it a <strong>Lie bracket</strong>, and the <strong>Jordan identity</strong> on the symmetric half makes it a <strong>Jordan product</strong>. The general theories are <a href="lie-algebras-a-general-introduction.html">Lie Algebras: A General Introduction</a> and <a href="jordan-algebras.html">Jordan Algebras</a>; the two admissibility conditions, their independence and the passage from an associative algebra to its two halves are <a href="the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html">The Symmetric and Antisymmetric Parts of an Algebra Product</a>, and the version of the construction for a product conjugate-linear in one slot is <a href="the-symmetric-and-antisymmetric-parts-of-a-sesqualgebra-product.html">The Symmetric and Antisymmetric Parts of a Sesqualgebra Product</a>. This article builds the two halves of the plain product, states the two axioms and their admissibility conditions, and reads them on the four products of the section.</p>
+<p><strong>The results.</strong></p>
+<ul>
+<li>The plain product splits into the symmetric plain product $\tilde Q_1\bullet\tilde Q_2$ and the antisymmetric plain product $\tilde Q_1\wedge\tilde Q_2$, the Jordan half and the Lie half of the reference product. §<em>The Two Halves of the Plain Product</em>.</li>
+<li>A <strong>Lie algebra</strong> is a vector space with a bilinear, antisymmetric bracket satisfying the Jacobi identity, and a <strong>Jordan algebra</strong> is a vector space with a commutative bilinear product satisfying the Jordan identity. §<em>The Lie Algebra Axioms</em>, §<em>The Jordan Algebra Axioms</em>.</li>
+<li>The antisymmetric half of an associative algebra is a Lie bracket and the symmetric half is a Jordan product. The two conditions are independent: neither implies the other, neither implies associativity, and both together do not imply associativity. §<em>The Two Conditions Compared</em>.</li>
+<li>Of the four products of the biquaternion algebra only the plain product is associative, and only it is Lie-admissible and Jordan-admissible at once. The three products with a conjugation in a slot fail both identities, with Jacobi defects $3,3,3$ and Jordan defects $1,1,4$ in the order quaternionic bilinear, plain sesquilinear, quaternionic sesquilinear. §<em>The Four Products of the Biquaternion Algebra</em>.</li>
+<li>The two halves close on the two subspaces: the bracket closes on the anti-Hermitian subspace, which is the Lie algebra $\mathfrak{u}(2)$, and the symmetrisation closes on the Hermitian subspace, which is the Jordan algebra $H_2(\mathbb{C})$; neither half closes on the other subspace. §<em>The Two Subspaces and the Two Halves</em>.</li>
+</ul>
+<p>The article is algebraic. The words <em>Lie</em> and <em>Jordan</em> name the two admissibility conditions and import no interpretation.</p>
+<h2 id="the-two-halves-of-the-plain-product">The Two Halves of the Plain Product</h2>
+<p><strong>Definition (the two halves).</strong> The plain product $\tilde Q_1\tilde Q_2$ is the reference product of $\mathbb{B}$. Its <strong>symmetric plain product</strong> and <strong>antisymmetric plain product</strong> are
+$$
+\tilde Q_1\bullet\tilde Q_2=\tfrac12\bigl(\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1\bigr),\qquad
+\tilde Q_1\wedge\tilde Q_2=\tfrac12\bigl(\tilde Q_1\tilde Q_2-\tilde Q_2\tilde Q_1\bigr).
+$$
+The first is the <strong>Jordan half</strong> and the second the <strong>Lie half</strong> of the reference product, once the identities of §§<em>The Lie Algebra Axioms</em> and <em>The Jordan Algebra Axioms</em> are imposed; the definitions are <em>The Plain Bilinear Product</em>, §<em>The Two Halves of This Product</em>.</p>
+<p><strong>Theorem (the reconstruction and the two coordinate rules).</strong> For all $\tilde Q_1,\tilde Q_2\in\mathbb{B}$,
+$$
+\boxed{\;\tilde Q_1\tilde Q_2=\tilde Q_1\bullet\tilde Q_2+\tilde Q_1\wedge\tilde Q_2\;}
+$$
+with
+$$
+\tilde Q_1\bullet\tilde Q_2=\bigl(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2)\bigr)+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1,\qquad
+\tilde Q_1\wedge\tilde Q_2=\vec Q_1\times\vec Q_2 .
+$$
+<em>Proof.</em> Adding and subtracting the two orders of the plain product, whose scalar parts and mixed terms agree and whose cross terms are opposite. Verified on general elements.</p>
+<p><strong>Remark (what each half carries).</strong> The symmetric half carries the scalar–scalar product, the vector inner product and the two mixed terms, and it is commutative and unital with $e_t$ on both sides. The antisymmetric half carries the cross term alone, it is alternating, it has zero diagonal, it has no unit, and it lands in the vector subspace. The two halves of the other three products are defined by the same exchange, applied with the conjugation of a slot where there is one; their properties and their comparison with these two are <a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>.</p>
+<p><strong>Remark (an example in the coordinates).</strong> For the two basis pairs $(\vec e_x,\vec e_y)$ and $(e_t,\vec e_x)$,
+$$
+\vec e_x\bullet\vec e_y=0,\qquad \vec e_x\wedge\vec e_y=\vec e_z;\qquad
+e_t\bullet\vec e_x=\vec e_x,\qquad e_t\wedge\vec e_x=0 .
+$$
+The symmetric half of the first pair vanishes and its antisymmetric half does not; the two halves of the second pair are carried by the unit and the bracket on it vanishes. Every statement of this article about the plain halves can be read on these two pairs.</p>
+<h2 id="the-lie-algebra-axioms">The Lie Algebra Axioms</h2>
+<p><strong>Definition (Lie algebra).</strong> A <strong>Lie algebra</strong> over $\mathbb{C}$ is a complex vector space $\mathrm{G}$ with a bilinear product $[\cdot,\cdot]:\mathrm{G}\times\mathrm{G}\to\mathrm{G}$ that is <strong>antisymmetric</strong>,
+$$
+[u,v]=-[v,u],
+$$
+and satisfies the <strong>Jacobi identity</strong>
+$$
+\boxed{\;[u,[v,w]]+[v,[w,u]]+[w,[u,v]]=0\;}
+$$
+for all $u,v,w\in\mathrm{G}$. The product is the <strong>Lie bracket</strong>. Antisymmetry gives $[u,u]=0$, because $2$ is invertible over $\mathbb{C}$. The definition is <a href="lie-algebras-a-general-introduction.html">Lie Algebras: A General Introduction</a>, §<em>The Definition</em>. The identity has three equivalent readings: the cyclic sum written above, the statement that the adjoint action $\mathrm{ad}_u(v)=[u,v]$ is a derivation of the bracket, and the representation statement $\mathrm{ad}_{[u,v]}=[\mathrm{ad}_u,\mathrm{ad}_v]$; the last two are §<em>Why the Jacobi Identity?</em> of that article.</p>
+<p><strong>Remark (the bracket of an antisymmetric half).</strong> The antisymmetric half of a product $f$ is written $f^{\mathrm a}$; on the biquaternion space the wedge $\wedge$ and its subscript name the half, $\tilde Q_1\wedge\tilde Q_2=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)-f(\tilde Q_2,\tilde Q_1)\bigr)$ in the bilinear case and with the conjugate-symmetric exchange in the sesquilinear one. The commutator is twice the wedge, $[x,y]=xy-yx=2(x\wedge y)$. The commutator and the wedge have the same vanishing Jacobi sum, since the cyclic sum of the commutator is four times the wedge sum; the definitions below are stated for the wedge and are unchanged for the commutator.</p>
+<p><strong>Definition (Lie-admissible).</strong> An algebra $A$ is <strong>Lie-admissible</strong> if its antisymmetric half is a Lie bracket, that is if the wedge is antisymmetric, which it always is, and satisfies the Jacobi identity. The algebra $A^{\wedge}$, the same space with the wedge product, is then a <strong>Lie algebra</strong>, the <strong>antisymmetrised algebra</strong> of $A$.</p>
+<p><strong>Proposition (associativity is sufficient).</strong> Every associative algebra is Lie-admissible.</p>
+<p><em>Proof.</em> Write the commutator $[x,y]=xy-yx$ and expand the first term of the cyclic sum in the associative product,
+$$
+[[x,y],z]=(xy)z-(yx)z-z(xy)+z(yx)=xyz-yxz-zxy+zyx,
+$$
+with cyclic companions $yzx-zyx-xyz+xzy$ and $zxy-xzy-yzx+yxz$. The twelve terms cancel in pairs, $xyz$ against $-xyz$ and so on, so the sum is zero and the bracket satisfies the Jacobi identity. Verified on the complex basis and on one hundred random triples.</p>
+<p><strong>Remark (the converse fails).</strong> Lie-admissibility does not imply associativity, and it is not a disguised form of associativity: a commutative algebra is Lie-admissible because its commutator vanishes, and the general article exhibits a non-associative algebra whose antisymmetric half is a Lie bracket. What associativity contributes to the Jacobi identity is measured exactly by the associator criterion of <a href="the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html">The Symmetric and Antisymmetric Parts of an Algebra Product</a>, §<em>The Associator Criterion</em>.</p>
+<h2 id="the-jordan-algebra-axioms">The Jordan Algebra Axioms</h2>
+<p><strong>Definition (Jordan algebra).</strong> A <strong>Jordan algebra</strong> over $\mathbb{C}$ is a complex vector space $J$ with a bilinear product $\bullet$ that is <strong>commutative</strong>,
+$$
+x\bullet y=y\bullet x,
+$$
+and satisfies the <strong>Jordan identity</strong>
+$$
+\boxed{\;x^2\bullet(y\bullet x)=(x^2\bullet y)\bullet x\;}
+$$
+for all $x,y\in J$, where $x^2=x\bullet x$. The product is the <strong>Jordan product</strong>. No coefficient such as $\tfrac12$ appears in the axioms, whereas the symmetrisation of this corpus is written with $\tfrac12$, $x\bullet y=\tfrac12(xy+yx)$; the two conventions differ by the invertible scalar $2$. The definition is <a href="jordan-algebras.html">Jordan Algebras</a>, §<em>The Jordan Product</em>, where the linearised form, power associativity and the decomposition into the idempotent spaces are developed.</p>
+<p><strong>Remark (the operator form).</strong> With the multiplication operator $L_x(y)=x\bullet y$, the identity reads $[L_x,L_{x^2}]=0$: the two multiplication operators of $x$ and $x^2$ commute. The operator reading is <a href="the-jordan-multiplication-operators.html">The Jordan Multiplication Operators</a>, §<em>The Jordan Identity in Operator Form</em>, and is not used here.</p>
+<p><strong>Definition (Jordan-admissible).</strong> An algebra $A$ is <strong>Jordan-admissible</strong> if its symmetric half is a Jordan product, that is if the symmetrisation satisfies the Jordan identity; commutativity is automatic for a symmetrisation. The algebra $A^{\bullet}$, the same space with the symmetric product, is then a <strong>Jordan algebra</strong>, the <strong>symmetrised algebra</strong> of $A$.</p>
+<p><strong>Proposition (associativity is sufficient).</strong> Every associative algebra is Jordan-admissible.</p>
+<p><em>Proof.</em> Write the symmetrisation $x\bullet y=\tfrac12(xy+yx)$, so that the square in the symmetrisation is the associative square, $x\bullet x=x\cdot x$. The left side of the identity is
+$$
+x^2\bullet(y\bullet x)=\tfrac12\Bigl(x^2\tfrac12(yx+xy)+\tfrac12(yx+xy)x^2\Bigr)=\tfrac14\bigl(x^2yx+x^3y+yx^3+xyx^2\bigr),
+$$
+and the right side is
+$$
+(x^2\bullet y)\bullet x=\tfrac12\Bigl(\tfrac12(x^2y+yx^2)x+x\tfrac12(x^2y+yx^2)\Bigr)=\tfrac14\bigl(x^2yx+yx^3+x^3y+xyx^2\bigr).
+$$
+The two sides are the same four terms in a different order, so the identity holds. Verified on the complex basis and on one hundred random pairs.</p>
+<p><strong>Remark (the square).</strong> The symmetrisation is the only half that the square map sees. Polarisation gives $(x+y)^2-x^2-y^2=xy+yx=2(x\bullet y)$, so the squares determine the symmetrisation, while the antisymmetric half is invisible to them: a product and its opposite have the same squares and differ in the sign of the antisymmetric half. The identity is §<em>What the Squares See</em> of <a href="the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html">The Symmetric and Antisymmetric Parts of an Algebra Product</a>.</p>
+<h2 id="the-two-conditions-compared">The Two Conditions Compared</h2>
+<p><strong>The halves are independent.</strong> For any symmetric $s$ and any antisymmetric $t$ the product $m=s+t$ has symmetric half $s$ and antisymmetric half $t$. A condition on one half therefore places no condition on the other, and the classes of Lie-admissible and of Jordan-admissible algebras overlap without containing one another: there is a Lie-admissible algebra that is not Jordan-admissible and a Jordan-admissible algebra that is not Lie-admissible. The witnesses are §<em>The Two Conditions Are Independent</em> of <a href="the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html">The Symmetric and Antisymmetric Parts of an Algebra Product</a>.</p>
+<p><strong>Both conditions are weaker than associativity.</strong> An algebra can be Lie-admissible and Jordan-admissible and still not associative; the same section gives the witness. Admissibility of both halves is therefore strictly weaker than associativity, and the two conditions do not imply one another either.</p>
+<p><strong>The derivation identity is a third condition.</strong> In an associative algebra the commutator is a derivation of the symmetrisation,
+$$
+[x,y\bullet z]=[x,y]\bullet z+y\bullet[x,z],
+$$
+an identity with one argument in each half. It is not a consequence of the two admissibility conditions, and it is the compatibility of the two halves; the general account is §<em>Where the Corpus Uses the Split</em> of <a href="the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html">The Symmetric and Antisymmetric Parts of an Algebra Product</a>, and the biquaternion instance is <a href="the-lie-jordan-decomposition-of-a-bilinear-product-and-the-jordan-triple-system.html">The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System</a>, which also treats the ternary product that the symmetrisation generates.</p>
+<p><strong>Remark (the two identities on a subspace).</strong> A subspace $U$ is a <strong>Lie algebra</strong> for the bracket when the bracket stays in $U$ and the Jacobi identity holds there, and a <strong>Jordan algebra</strong> for the symmetrisation when the symmetrisation stays in $U$ and the Jordan identity holds there. For the plain product closure decides both cases, because the bracket of an associative product satisfies Jacobi and the symmetrisation inherits the Jordan identity from the associative algebra. For the other three products the identity fails on the whole algebra, and a subspace must be tested in each case. The test is <a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, §<em>The product, the symmetrisation and the bracket</em>.</p>
+<h2 id="the-four-products-of-the-biquaternion-algebra">The Four Products of the Biquaternion Algebra</h2>
+<p><strong>Definition (the defect).</strong> Let $I$ be an identity in a product on a finite-dimensional complex space, and let $I(x_1,\dots,x_r)$ be its left side. The <strong>defect</strong> of the identity is the complex dimension of the span of the values of $I$ over all $r$-tuples of the space. The identity holds exactly when the defect is zero. The <strong>Jacobi defect</strong> of a bracket is the defect of
+$$
+J(x,y,z)=(x\wedge y)\wedge z+(y\wedge z)\wedge x+(z\wedge x)\wedge y,
+$$
+and the <strong>Jordan defect</strong> of a symmetrisation is the defect of
+$$
+D(x,y)=x^2\bullet(y\bullet x)-(x^2\bullet y)\bullet x,\qquad x^2=x\bullet x .
+$$
+A zero defect is the identity; a nonzero defect is the dimension of the span of the values that fail.</p>
+<p><strong>Theorem (the two identities on the four products).</strong> The plain product is the only one of the four that is Lie-admissible and Jordan-admissible. In the order plain, quaternionic bilinear, plain sesquilinear, quaternionic sesquilinear, the Jacobi defects of the four brackets are $0,3,3,3$ and the Jordan defects of the four symmetrisations are $0,1,1,4$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$\tilde Q_1\tilde Q_2$</th>
+<th>$\tilde Q_1^{\natural}\tilde Q_2$</th>
+<th>$\tilde Q_1\tilde Q_2^{*}$</th>
+<th>$\tilde Q_1^{\natural}\tilde Q_2^{*}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>associative</td>
+<td>yes</td>
+<td>no</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Jacobi defect of the bracket</td>
+<td>$0$</td>
+<td>$3$</td>
+<td>$3$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>Jordan defect of the symmetrisation</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The plain product is associative, so its antisymmetric half is a commutator in an associative algebra and its symmetric half is the symmetrisation of one; the two propositions of §<em>The Lie Algebra Axioms</em> and §<em>The Jordan Algebra Axioms</em> give both identities. The other three products have a conjugation in a slot and are not associative, and the three product articles compute the defects and the witnesses: <a href="the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>, §<em>The Lie Structure of the Antisymmetric Quaternionic Product</em> and §<em>The Jordan Structure of the Symmetric Quaternionic Product</em>, <a href="the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>, §<em>The Lie Structure of the Antisymmetric Plain Sesquilinear Product</em> and §<em>The Jordan Structure of the Symmetric Plain Sesquilinear Product</em>, and <a href="the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>, §<em>The Lie Structure of the Antisymmetric Quaternionic Sesquilinear Product</em> and §<em>The Jordan Structure of the Symmetric Quaternionic Sesquilinear Product</em>. The row of defects is collected in <a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>.</p>
+<p><strong>Remark (the plain column).</strong> The plain bracket is the commutator of the associative product, the cross product on the vector subspace and the zero bracket on the scalar line; the plain symmetrisation is the Jordan product of $H_2(\mathbb{C})$ on the Hermitian subspace and the special Jordan algebra $M_2(\mathbb{C})^{+}$ on the whole space. It is the only column of the four whose bracket satisfies the Jacobi identity and the only column whose symmetrisation satisfies the Jordan identity. <a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, §<em>The Lie Structure of the Antisymmetric Plain Product</em> and §<em>The Jordan Structure of the Symmetric Plain Product</em>, carries the witnesses and the two identifications.</p>
+<p><strong>Remark (the three decorated columns).</strong> Each insertion of a conjugation destroys associativity and both identities fail. The failures have two mechanisms. The quaternionic bilinear and plain sesquilinear brackets fail through their mixed part, on a triple of real elements, the witness $(e_t,\vec e_x,\vec e_y)$ giving $-\vec e_z$ and $+\vec e_z$ respectively; their symmetrisations fail on the scalar witness $(\vec e_x,\vec e_x)$. The quaternionic sesquilinear bracket fails through the conjugation of its second slot, only on a triple that contains $i$: the witness $(\vec e_x,\vec e_x,i\vec e_y)$ gives $-2i\vec e_y$, and the defect vanishes on the real vector subspace. Its symmetrisation has the largest defect, four, spanning the whole algebra, with a scalar face at equal arguments and a vector face off the diagonal.</p>
+<p><strong>Remark (the class of the sesquilinear brackets).</strong> A sesquilinear product is $\mathbb{C}$-linear in one slot and conjugate-linear in the other. Its antisymmetric half is therefore not a complex Lie bracket: it is conjugate-linear in the second argument, so it is a real-bilinear bracket only, and the complex Lie axioms do not apply to it. The Jacobi identity is still an identity of the bracket and is read as a real identity; it fails, with the defect recorded in the table. The general treatment of the sesquilinear class is <a href="the-symmetric-and-antisymmetric-parts-of-a-sesqualgebra-product.html">The Symmetric and Antisymmetric Parts of a Sesqualgebra Product</a>.</p>
+<h2 id="the-two-subspaces-and-the-two-halves">The Two Subspaces and the Two Halves</h2>
+<p><strong>The two subspaces.</strong> The Hermitian subspace and the anti-Hermitian subspace are the fixed set and the reversed set of Hermitian conjugation,
+$$
+\mathbb{B}_\Psi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=\tilde Q\}=\{q_te_t+i\vec q':q_t\in\mathbb{R},\ \vec q'\in\mathbb{R}^3\},\qquad
+\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\}=\{iq'_te_t+\vec q:q'_t\in\mathbb{R},\ \vec q\in\mathbb{R}^3\},
+$$
+with $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$; the subspaces and their bases are <a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>.</p>
+<p><strong>On the anti-Hermitian subspace.</strong> For $\tilde Q_1=iq'_{1t}e_t+\vec q_1$ and $\tilde Q_2=iq'_{2t}e_t+\vec q_2$ in $\mathbb{B}_\Phi$,
+$$
+\tilde Q_1\tilde Q_2-\tilde Q_2\tilde Q_1=2\,\vec q_1\times\vec q_2\in\mathbb{B}_\Phi,
+\qquad
+\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1=-2\bigl(q'_{1t}q'_{2t}+(\vec q_1,\vec q_2)\bigr)e_t+2i\bigl(q'_{1t}\vec q_2+q'_{2t}\vec q_1\bigr)\in\mathbb{B}_\Psi .
+$$
+The bracket closes in $\mathbb{B}_\Phi$ and the symmetrisation lands in $\mathbb{B}_\Psi$; the product itself closes in neither. With the bracket, the centre is $i\mathbb{R}e_t$ and the derived algebra is the vector block with bracket $2\vec q_1\times\vec q_2$, so
+$$
+\mathbb{B}_\Phi\cong\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2).
+$$</p>
+<p><strong>On the Hermitian subspace.</strong> For $\tilde Q_1=q_{1t}e_t+i\vec q'_1$ and $\tilde Q_2=q_{2t}e_t+i\vec q'_2$ in $\mathbb{B}_\Psi$,
+$$
+\tilde Q_1\bullet\tilde Q_2=\bigl(q_{1t}q_{2t}+(\vec q'_1,\vec q'_2)\bigr)e_t+i\bigl(q_{1t}\vec q'_2+q_{2t}\vec q'_1\bigr)\in\mathbb{B}_\Psi,
+\qquad
+\tilde Q_1\wedge\tilde Q_2=-\vec q'_1\times\vec q'_2\in\mathbb{B}_\Phi .
+$$
+The symmetrisation closes in $\mathbb{B}_\Psi$ and the bracket lands in $\mathbb{B}_\Phi$; the product closes in $\mathbb{B}_\Psi$ and the symmetrisation is its commutative product. With the symmetrisation, $\mathbb{B}_\Psi$ is the Jordan algebra $H_2(\mathbb{C})$, commutative and unital, with cone of squares $q_t\geq\lvert\vec q'\rvert$, as §<em>The Biquaternion Algebra as a JB-Algebra</em> of <a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a> establishes.</p>
+<p><strong>Theorem (the two subspaces divide the two halves).</strong> Under the plain product the bracket closes in $\mathbb{B}_\Phi$ and the symmetrisation in $\mathbb{B}_\Psi$: the symmetrisation maps $\mathbb{B}_\Phi\times\mathbb{B}_\Phi$ into $\mathbb{B}_\Psi$ and $\mathbb{B}_\Psi\times\mathbb{B}_\Psi$ into $\mathbb{B}_\Psi$, and the bracket maps $\mathbb{B}_\Psi\times\mathbb{B}_\Psi$ into $\mathbb{B}_\Phi$ and $\mathbb{B}_\Phi\times\mathbb{B}_\Phi$ into $\mathbb{B}_\Phi$. Neither subspace is closed under both halves, and the product is closed in neither.</p>
+<p><em>Proof.</em> The two displays above give the four inclusions. The bracket of $\mathbb{B}_\Phi$ is a Lie bracket with the Jacobi identity by the theorem of §<em>The Four Products of the Biquaternion Algebra</em>, and the symmetrisation of $\mathbb{B}_\Psi$ is a Jordan product by the same theorem. Neither subspace is closed under the product: the product of two elements of $\mathbb{B}_\Phi$ has a non-zero Hermitian part, and the product of two elements of $\mathbb{B}_\Psi$ has a non-zero anti-Hermitian part. Verified on the bases and on one hundred pairs. The general form is <a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, §<em>The product, the symmetrisation and the bracket</em>.</p>
+<p><strong>Remark (the Jordan data lie on one side alone).</strong> The Hermitian subspace, the domain of the Jordan half, carries the rank-one idempotents $\tilde\Pi=\tfrac12(e_t+i\vec u)$ with $\vec u$ a real unit vector, which are Hermitian and satisfy $\tilde\Pi\bullet\tilde\Pi=\tilde\Pi$. The anti-Hermitian subspace has no non-zero idempotent and no non-zero square-zero element: for $\tilde Q=iq'_te_t+\vec q\in\mathbb{B}_\Phi$, the square is $-\bigl(q'_t{}^2+\lvert\vec q\rvert^2\bigr)e_t+2iq'_t\vec q$, whose vector part $2iq'_t\vec q$ lies in $i\mathbb{B}_V$ against the real vector part $\vec q$ of $\tilde Q$, so $(2iq'_t-1)\vec q=0$ and $\vec q=0$, and then $-q'_t{}^2=iq'_t$ forces $q'_t=0$; and a zero scalar part forces $q'_t=\vec q=0$. The idempotents and the cone are the Jordan data; the bracket and the centre are the Lie data, and the two sets are carried by the two subspaces.</p>
+<h2 id="summary">Summary</h2>
+<p>The antisymmetric half of a product is a Lie bracket when it satisfies the Jacobi identity, and the symmetric half is a Jordan product when it satisfies the Jordan identity. A Lie algebra is a vector space with a bilinear, antisymmetric bracket satisfying the Jacobi identity; a Jordan algebra is a vector space with a commutative bilinear product satisfying the Jordan identity. Associativity implies both conditions; the converse fails, and the two conditions are independent: there are Lie-admissible algebras that are not Jordan-admissible, Jordan-admissible algebras that are not Lie-admissible, and algebras with both that are not associative. The derivation identity that links the two halves is a third condition.</p>
+<p>Of the four products of the biquaternion algebra only the plain product is associative, and only its two halves carry the identities: the plain bracket is a Lie algebra and the plain symmetrisation is a Jordan algebra. The three products with a conjugation in a slot fail both, with Jacobi defects $3,3,3$ and Jordan defects $1,1,4$ in the order quaternionic bilinear, plain sesquilinear, quaternionic sesquilinear. The two subspaces divide the two halves: the plain bracket closes in the anti-Hermitian subspace, which is the Lie algebra $\mathfrak{u}(2)$, and the plain symmetrisation closes in the Hermitian subspace, which is the Jordan algebra $H_2(\mathbb{C})$; the symmetrisation of anti-Hermitian elements lands in the Hermitian subspace, the bracket of Hermitian elements lands in the anti-Hermitian subspace, and the anti-Hermitian subspace has no non-zero idempotent and no non-zero square-zero element.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$f^{\mathrm s}$, $f^{\mathrm a}$</td>
+<td>the symmetric and antisymmetric halves of a product $f$, the two projections of the exchange</td>
+</tr>
+<tr>
+<td>$\wedge$, $\bullet$</td>
+<td>the antisymmetric half and the symmetric half, with the subscript of the slots</td>
+</tr>
+<tr>
+<td>$[x,y]=xy-yx$</td>
+<td>the commutator, twice the wedge</td>
+</tr>
+<tr>
+<td>$x\wedge y$</td>
+<td>the bracket, $\tfrac12(xy-yx)$ for the plain product</td>
+</tr>
+<tr>
+<td>$x\bullet y$</td>
+<td>the Jordan product of the symmetrisation</td>
+</tr>
+<tr>
+<td>$J(x,y,z)$</td>
+<td>the Jacobi defect, the cyclic sum of the bracket</td>
+</tr>
+<tr>
+<td>$D(x,y)$</td>
+<td>the Jordan defect, $x^2\bullet(y\bullet x)-(x^2\bullet y)\bullet x$</td>
+</tr>
+<tr>
+<td><strong>defect</strong></td>
+<td>the complex dimension of the span of the values of the identity</td>
+</tr>
+<tr>
+<td>$A^{\wedge}$, $A^{\bullet}$</td>
+<td>the antisymmetrised and symmetrised algebras of $A$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Psi$, $\mathbb{B}_\Phi$</td>
+<td>the Hermitian subspace, the fixed set of ${}^{*}$; the anti-Hermitian subspace, the reversed set of ${}^{*}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="lie-algebras-a-general-introduction.html">Lie Algebras: A General Introduction</a>, for the Lie axioms, the Jacobi identity and its equivalent forms.</li>
+<li><a href="jordan-algebras.html">Jordan Algebras</a>, for the Jordan axioms and the linearised identity.</li>
+<li><a href="the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html">The Symmetric and Antisymmetric Parts of an Algebra Product</a>, for the split, the two admissibility conditions and their independence.</li>
+<li><a href="the-symmetric-and-antisymmetric-parts-of-a-sesqualgebra-product.html">The Symmetric and Antisymmetric Parts of a Sesqualgebra Product</a>, for the sesquilinear class.</li>
+<li><a href="the-lie-jordan-decomposition-of-a-bilinear-product-and-the-jordan-triple-system.html">The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System</a>, for the compatibility of the two halves and the ternary product.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, for the four products, the four defects and the subspaces.</li>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, <a href="the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>, <a href="the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a> and <a href="the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>, for the witnesses and the two structures of each product.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the two subspaces on which the two halves close.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

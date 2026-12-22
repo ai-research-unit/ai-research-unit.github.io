@@ -80,18 +80,18 @@
 <p><strong>The one-line statement.</strong>
 $$
 \frac{\mathrm dp_{\imath}}{\mathrm d\tau}
-=e Q_{\mathrm{em}}F_{\imath\jmath}\dot x_\jmath
-+g_s Q_{a}\,G_{a,\imath\jmath}\dot x_\jmath,
+=e Q_{\mathrm{em}}F_{\imath\jmath}\dot x_{\jmath}
++g_s Q_{a}\,G_{a,\imath\jmath}\dot x_{\jmath},
 \qquad
 \frac{\mathrm dQ_{a}}{\mathrm d\tau}
-+g_s f_{abc}\dot x_\imath\,G_{b,\imath}Q_{c}=0.
++g_s f_{abc}\dot x_{\imath}\,G_{b,\imath}Q_{c}=0.
 $$</p>
 <p><strong>Where this sits.</strong> This is the worldline form of <a href="the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current.html">The Field Equation of QCD+QED</a>. It combines the colour force of the QCD category, <a href="../articles_physics/the-force-on-a-trajectory-in-qcd-the-wong-equation-and-the-limit-of-the-probe.html">The Wong Equation</a>, with the ordinary Lorentz force of <a href="../articles_physics/the-lorentz-force-in-biquaternion-form.html">The Lorentz Force</a>. It precedes the covariant trajectory of the same charged coloured particle.</p>
 <h2 id="the-worldline-action">The Worldline Action</h2>
 <p>The point-particle action coupled to both gauge fields is
 $$
 S=-m\int\mathrm d\tau
-+\int\mathrm d\tau\,\Big(eQ_{\mathrm{em}}A_\imath(x)\dot x_{\imath}
++\int\mathrm d\tau\,\Big(eQ_{\mathrm{em}}A_{\imath}(x)\dot x_{\imath}
 +g_sQ_{a}G_{a,\imath}(x)\dot x_{\imath}\Big)
 +\text{colour-transport term}.
 $$
@@ -102,12 +102,12 @@ The first term is the free massive particle; the middle terms couple the electri
 <h2 id="the-two-force-terms">The Two Force Terms</h2>
 <p><strong>Lorentz force.</strong> The electromagnetic part is
 $$
-f_{\mathrm{em},\imath}=eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_\jmath.
+f_{\mathrm{em},\imath}=eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_{\jmath}.
 $$
 In components with $F_{0i}=E_i$, $F_{ij}=-\varepsilon_{ijk}B_k$ (depending on the metric sign convention), the spatial force is the familiar $eQ_{\mathrm{em}}(\mathbf E+\mathbf v\times\mathbf B)$. The photon is abelian; the force is linear in the field and superposes.</p>
 <p><strong>Wong force.</strong> The colour part is
 $$
-f_{\mathrm{col},\imath}=g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath.
+f_{\mathrm{col},\imath}=g_sQ_{a}G_{a,\imath\jmath}\dot x_{\jmath}.
 $$
 It has the same Lorentz structure as the electric force, but with an octet colour charge $Q_{a}$ and an octet field strength $G_{a,\imath\jmath}$. Because the field strength contains the commutator term $g_s f_{abc}G_{b}G_{c}$, the colour force is nonlinear in the gauge potential.</p>
 <p><strong>The total equation.</strong> The two terms add without cross terms:
@@ -120,17 +120,17 @@ There is no mixed $A G$ force because there is no mixed field strength.</p>
 <p>The colour charge is not constant:
 $$
 \frac{\mathrm dQ_{a}}{\mathrm d\tau}
-=-g_s f_{abc}\,\dot x_\imath G_{b,\imath}Q_{c}.
+=-g_s f_{abc}\,\dot x_{\imath} G_{b,\imath}Q_{c}.
 $$
 This can be written in covariant form using the adjoint covariant derivative along the worldline,
 $$
 \frac{\mathrm DQ_{a}}{\mathrm d\tau}
 =\frac{\mathrm dQ_{a}}{\mathrm d\tau}
-+g_s f_{abc}\dot x_\imath G_{b,\imath}Q_{c}=0.
++g_s f_{abc}\dot x_{\imath} G_{b,\imath}Q_{c}=0.
 $$
 The equation says the colour charge is parallel-transported in the adjoint representation along the trajectory. The norm
 $$
-\frac{\mathrm d}{\mathrm d\tau}\left(\sum_aQ_{a}Q_{a}\right)=2g_s f_{abc}\dot x_\imath G_{b,\imath}Q_{a}Q_{c}=0
+\frac{\mathrm d}{\mathrm d\tau}\left(\sum_aQ_{a}Q_{a}\right)=2g_s f_{abc}\dot x_{\imath} G_{b,\imath}Q_{a}Q_{c}=0
 $$
 is conserved because $f_{abc}$ is antisymmetric in $a,c$. The colour charge rotates rather than shrinks.</p>
 <p><strong>The abelian limit.</strong> Setting $f_{abc}=0$ gives $\mathrm dQ_{a}/\mathrm d\tau=0$: eight constant abelian colour charges, each obeying an ordinary Lorentz force. This matches eight copies of QED in the colour sector.</p>
@@ -149,16 +149,16 @@ is conserved because $f_{abc}$ is antisymmetric in $a,c$. The colour charge rota
 <p><strong>Abelian limit.</strong> $f_{abc}=0$ gives eight constant colour charges and ordinary Lorentz forces, matching eight free Maxwell fields.</p>
 <p><strong>Absence checks.</strong> No weak force, no scalar force, no photon–gluon mixed force, no neutrino trajectory.</p>
 <h2 id="summary">Summary</h2>
-<p>A trajectory in QCD+QED is governed by the sum of the Lorentz force $eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_\jmath$ and the Wong force $g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath$, together with the adjoint parallel transport of the colour charge $Q_{a}$. The electric charge is constant; the colour charge precesses with conserved norm. The two factors add without mixing, and in the abelian limit the colour charges become eight constant abelian charges. No scalar, weak or mixed force is present.</p>
+<p>A trajectory in QCD+QED is governed by the sum of the Lorentz force $eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_{\jmath}$ and the Wong force $g_sQ_{a}G_{a,\imath\jmath}\dot x_{\jmath}$, together with the adjoint parallel transport of the colour charge $Q_{a}$. The electric charge is constant; the colour charge precesses with conserved norm. The two factors add without mixing, and in the abelian limit the colour charges become eight constant abelian charges. No scalar, weak or mixed force is present.</p>
 <h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
 <p>A point particle carrying both colour charge $Q_{a}$ and electric charge $Q_{\mathrm{em}}$ obeys the Wong equation for its colour precession and the Lorentz force for its electric acceleration. The two forces act on different internal charges and do not mix at the classical level.</p>
-<p>The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\imath T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\imath q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.</p>
-<p>The Bianchi identity $D_\imath\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\imath\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.</p>
+<p>The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_{\imath} T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_{\imath} q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.</p>
+<p>The Bianchi identity $D_{\imath}\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_{\imath}\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.</p>
 <p>Boundary terms and the theta angle require separate treatment. At the classical level $G\tilde G$ is a total derivative, so it changes the action only by a boundary term and does not alter the local field equations for variations that vanish at infinity. It nevertheless contributes to the value of the action on topological sectors and therefore to the phase of a quantum configuration. The classical article must state both facts: theta is invisible in the local equations of motion, and theta is not a redundant parameter of the quantum theory. For the abelian field $F\tilde F$ is also a total derivative, but there is no instanton sector and no physical angle in the QED limit.</p>
 <p>Plane-wave and Coulomb solutions illustrate the different characters of the two sectors. In the free limit the photon has two transverse polarisations, while the gluon has two transverse polarisations for each of eight colour directions. Around a weakly coupled Coulomb source the photon field is the standard $1/r$ potential; the colour field is not an abelian copy because the gluon self-coupling rearranges the nonlinear solution. At short distances asymptotic freedom makes the colour potential Coulomb-like with colour factor $C_F=4/3$ or $C_A=3$; at long distances the perturbative solution ceases to describe confinement. The article keeps these regimes distinct and does not import a linear confining term into the fundamental equations.</p>
 <p>The classical equations are best read in pairs: the colour equation is nonlinear and covariant, while the electromagnetic equation is linear and supplies a long-range field. The quark and lepton equations are the same Dirac equation with different connections, so the coupling of matter to the two gauge fields is fixed by the same minimal-coupling prescription. The stress tensor obtained by varying the action with respect to the metric is the sum of the gauge-field stress tensors and the fermion stress tensors; each piece is separately conserved only when its own current is conserved, while the total is conserved identically. Boundary terms in the action change the canonical charges but not the local equations, which is why the theta term can be a total derivative and still label a distinct quantum vacuum.</p>
 <p>A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.</p>
-<p>The particle's trajectory $x_{\imath}(\tau)$ and colour charge $Q_{a}(\tau)$ are subject to $m\,d u_{\imath}/d\tau=g_sQ_{a}G_{a,\imath\jmath}u_\jmath+eQ_{\mathrm{em}}F_{\imath\jmath}u_\jmath$ and $dQ_{a}/d\tau=-g_s f_{abc}Q_{b}G_{c,\imath}u_\imath$ (with signs fixed by the convention). The colour charge precesses in the colour space under the gluon potential, while the electric charge is a scalar and does not precess. The force term contains both curvatures: the colour part contracts $Q_{a}$ with the gluon field strength, and the electromagnetic part multiplies $Q_{\mathrm{em}}$ by the photon field strength. Because the photon is a colour singlet and the gluon is electrically neutral, there is no cross term $Q_{a} F_{\imath\jmath}$ or $Q_{\mathrm{em}}G_{a,\imath\jmath}$ in the force law; the two interactions couple to their own charges. The colour charge norm $Q_{a}Q_{a}$ is conserved by the Wong equation because the precession is a rotation in colour space, so the Casimir of the representation is a constant of motion. For a colour-singlet composite the total $Q_{a}$ vanishes and the colour force cancels between constituents, while the electric charge is the sum of the constituents' charges and couples to the photon. The equation is the classical limit of the one-loop scattering of a coloured particle in an external colour field and of the eikonal approximation to the quark–gluon vertex.</p>
+<p>The particle's trajectory $x_{\imath}(\tau)$ and colour charge $Q_{a}(\tau)$ are subject to $m\,d u_{\imath}/d\tau=g_sQ_{a}G_{a,\imath\jmath}u_{\jmath}+eQ_{\mathrm{em}}F_{\imath\jmath}u_{\jmath}$ and $dQ_{a}/d\tau=-g_s f_{abc}Q_{b}G_{c,\imath}u_{\imath}$ (with signs fixed by the convention). The colour charge precesses in the colour space under the gluon potential, while the electric charge is a scalar and does not precess. The force term contains both curvatures: the colour part contracts $Q_{a}$ with the gluon field strength, and the electromagnetic part multiplies $Q_{\mathrm{em}}$ by the photon field strength. Because the photon is a colour singlet and the gluon is electrically neutral, there is no cross term $Q_{a} F_{\imath\jmath}$ or $Q_{\mathrm{em}}G_{a,\imath\jmath}$ in the force law; the two interactions couple to their own charges. The colour charge norm $Q_{a}Q_{a}$ is conserved by the Wong equation because the precession is a rotation in colour space, so the Casimir of the representation is a constant of motion. For a colour-singlet composite the total $Q_{a}$ vanishes and the colour force cancels between constituents, while the electric charge is the sum of the constituents' charges and couples to the photon. The equation is the classical limit of the one-loop scattering of a coloured particle in an external colour field and of the eikonal approximation to the quark–gluon vertex.</p>
 <h3 id="consistency-audit">Consistency Audit</h3>
 <div class="table-scroll"><table>
 <thead>

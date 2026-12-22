@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Measurements: POVMs, Effects and the Positive Cone — Biquaternion Universe</title>
+  <meta name="description" content="Let be a finite-dimensional unital complex -algebra with the canonical positive trace. An effect is an element of between and; a POVM is a finite family…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="measurements-povms-effects-and-the-positive-cone"><strong>Measurements: POVMs, Effects and the Positive Cone</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A\cong\bigoplus_i M_{n_i}(\mathbb C)$ with the canonical positive trace $\tau$. An <strong>effect</strong> is an element of $A^{+}$ between $0$ and $1$; a <strong>POVM</strong> is a finite family of effects summing to $1$. This article defines effects and POVMs, the probability rule, the sharp case, the Naimark dilation and the measurement channels. The abstract order is <a href="effect-algebras-and-orthomodular-lattices.html">Effect Algebras and Orthomodular Lattices</a>; the biquaternion instance is <a href="biquaternion-measurements-povms-effects-and-the-positive-cone.html">Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>.</p>
+<h2 id="effects-and-povms">Effects and POVMs</h2>
+<p><strong>Definition.</strong> An <strong>effect</strong> is an element $E\in A^{+}$ with $0\le E\le1$, that is $E\ge0$ and $1-E\ge0$. An effect is <strong>sharp</strong> or a <strong>projection</strong> when $E^{2}=E$; a <strong>projection</strong> is an idempotent $E=E^{*}=E^{2}$.</p>
+<p><strong>Proposition.</strong> For every state $\rho$ and every effect $E$,
+$$
+0\le\tau(\rho E)\le1.
+$$</p>
+<p><em>Proof.</em> Since $\rho\ge0$ and $E\ge0$, $\tau(\rho E)=\tau(\rho^{1/2}E\rho^{1/2})\ge0$. Since $0\le E\le1$ and $\rho\ge0$, $\tau(\rho E)\le\tau(\rho)=1$. $\square$</p>
+<p><strong>Definition.</strong> A finite <strong>POVM</strong> is a finite family $\{E_i\}_{i=1}^{m}\subset A^{+}$ with $E_i\ge0$ and
+$$
+\sum_{i=1}^{m}E_i=1.
+$$
+The number $m$ is the <strong>outcome count</strong>.</p>
+<p><strong>Proposition.</strong> For a state $\rho$ and a POVM $\{E_i\}$, the numbers $p_i=\tau(\rho E_i)$ satisfy $p_i\ge0$ and $\sum_i p_i=1$.</p>
+<p><em>Proof.</em> Positivity is the proposition above; $\sum_i\tau(\rho E_i)=\tau(\rho\sum_iE_i)=\tau(\rho)=1$. $\square$</p>
+<p><strong>Definition.</strong> A POVM is <strong>sharp</strong> or <strong>projective</strong> if its effects are pairwise orthogonal projections: $E_iE_j=\delta_{ij}E_i$.</p>
+<h2 id="sharp-measurements-and-the-rank-obstruction">Sharp Measurements and the Rank Obstruction</h2>
+<p><strong>Theorem (rank obstruction).</strong> In $A=M_n(\mathbb C)$ a sharp measurement has at most $n$ nonzero outcomes. More precisely, if $E_1,\dots,E_m$ are nonzero mutually orthogonal projections summing to $1$, then $m\le n$.</p>
+<p><em>Proof.</em> Each $E_i$ has rank at least $1$. Orthogonal projections sum to $1$, so their ranges are mutually orthogonal and their dimensions add:
+$$
+n=\operatorname{rank}1=\sum_i\operatorname{rank}E_i\ge m.
+$$
+$\square$</p>
+<p>The same statement holds block by block in $A\cong\bigoplus_i M_{n_i}(\mathbb C)$: a sharp POVM has at most $\sum_i n_i$ nonzero outcomes.</p>
+<h2 id="naimark-dilation">Naimark Dilation</h2>
+<p><strong>Theorem (Naimark).</strong> Let $\{E_i\}_{i=1}^{m}$ be a POVM on $A=M_n(\mathbb C)$ and let $H=\mathbb C^{n}$. There are a Hilbert space $H'=H\otimes\mathbb C^{m}$, an isometry $V:H\to H'$ and pairwise orthogonal projections $P_i$ of $H'$ with $\sum_iP_i=1$ such that
+$$
+E_i=V^{*}P_iV,\qquad i=1,\dots,m.
+$$</p>
+<p><em>Proof.</em> Choose an orthonormal basis $(g_i)$ of $\mathbb C^{m}$ and define $V\psi=\sum_i(\sqrt{E_i}\psi)\otimes g_i$. Then $V^{*}V=\sum_iE_i=1$, so $V$ is an isometry. With $P_i$ the projection onto the $i$-th summand $H\otimes g_i$, one has $V^{*}P_iV=E_i$. $\square$</p>
+<p><strong>Corollary.</strong> Every POVM on $A$ is the compression of a sharp measurement on $A\otimes M_m(\mathbb C)$ by an isometry; in consequence every POVM arises from a projective measurement on an ancilla of dimension equal to the outcome count.</p>
+<p><strong>Remark.</strong> For a general finite-dimensional $\mathrm{C}^{*}$-algebra the statement is blockwise. The algebraic form of the dilation as a positive map is in <a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>.</p>
+<h2 id="measurement-channels-and-instruments">Measurement Channels and Instruments</h2>
+<p><strong>Definition.</strong> Let $\{E_i\}_{i=1}^{m}$ be a POVM. Its <strong>Lüders channel</strong> relative to the outcome $i$ is the completely positive map
+$$
+\mathcal L_i(a)=E_i^{1/2}aE_i^{1/2},
+$$
+and the sum $\sum_i\mathcal L_i$ is trace preserving because $\sum_iE_i=1$.</p>
+<p><strong>Definition.</strong> An <strong>instrument</strong> is a finite family $\{\mathcal I_i\}$ of completely positive maps $\mathcal I_i:A\to A$ such that $\sum_i\mathcal I_i$ is trace preserving. Its POVM is $E_i=\mathcal I_i^{*}(1)$, where $\mathcal I_i^{*}$ is the adjoint with respect to $\tau$; the probability of the outcome $i$ in the state $\rho$ is
+$$
+p_i=\tau(\rho E_i)=\tau(\mathcal I_i(\rho)).
+$$</p>
+<p><strong>Proposition.</strong> For an instrument and a state $\rho$, the post-measurement state conditioned on the outcome $i$ is $\mathcal I_i(\rho)/\tau(\mathcal I_i(\rho))$ when the denominator is nonzero.</p>
+<p><em>Proof.</em> $\mathcal I_i(\rho)\ge0$ since $\mathcal I_i$ is completely positive, and $\tau(\mathcal I_i(\rho))=p_i$. $\square$</p>
+<p><strong>Proposition (the effect algebra).</strong> The effects of $A$ with the partial operation $E\oplus F=E+F$ defined when $E+F\le1$ and the orthocomplementation $E^{\perp}=1-E$ form an effect algebra in the sense of <a href="effect-algebras-and-orthomodular-lattices.html">Effect Algebras and Orthomodular Lattices</a>.</p>
+<p><em>Proof.</em> The axioms hold in the ordered real vector space $A^{+}$ with the cone $C_+$; direct computation. $\square$</p>
+<h2 id="summary">Summary</h2>
+<p>Effects are the elements of $A^{+}$ in $[0,1]$; POVMs are finite families of effects summing to $1$; the probability rule is $p_i=\tau(\rho E_i)$. A sharp POVM in $M_n(\mathbb C)$ has at most $n$ nonzero outcomes, and every POVM is the compression of a sharp measurement on an ancilla (Naimark). Instruments are the completely positive families whose adjoints give the POVM.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E_i$</td>
+<td>effects</td>
+</tr>
+<tr>
+<td>$E^{\perp}=1-E$</td>
+<td>complementary effect</td>
+</tr>
+<tr>
+<td>$\{E_i\}$</td>
+<td>POVM</td>
+</tr>
+<tr>
+<td>$V$</td>
+<td>Naimark isometry</td>
+</tr>
+<tr>
+<td>$\mathcal I_i$</td>
+<td>instrument elements</td>
+</tr>
+<tr>
+<td>$p_i=\tau(\rho E_i)$</td>
+<td>outcome probabilities</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="effect-algebras-and-orthomodular-lattices.html">Effect Algebras and Orthomodular Lattices</a>. The abstract effect algebra.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>. The order.</li>
+<li><a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>. The completely positive maps.</li>
+<li><a href="biquaternion-measurements-povms-effects-and-the-positive-cone.html">Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>. The instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

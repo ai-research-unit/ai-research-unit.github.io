@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finite-Dimensional Informational Theory: States, Channels and Entropy — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead of the finite-dimensional wing of Informational Theory. It fixes the objects that every article of the wing uses: a finite-dimensional…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="finite-dimensional-informational-theory-states-channels-and-entropy"><strong>Finite-Dimensional Informational Theory: States, Channels and Entropy</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead of the finite-dimensional wing of <strong>Informational Theory</strong>. It fixes the objects that every article of the wing uses: a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$, its informational sector $A^{+}$, the canonical positive trace $\tau$, the positive cone, the states, the entropy and the relative entropy. The general-classical wing is <a href="information-theory-entropy-rate-and-capacity.html">Classical Information Theory: Entropy, Rate and Capacity</a>; the definition of the sector is <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>.</p>
+<p><strong>Standing hypotheses.</strong> $A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra, equivalently a finite-dimensional semisimple complex $*$-algebra with a positive involution. By the finite-dimensional Wedderburn–Artin theorem
+$$
+A\cong\bigoplus_i M_{n_i}(\mathbb C).
+$$
+The involution is the conjugate transpose on each block. The <strong>informational sector</strong> is $A^{+}=\{a:a^{*}=a\}$, the <strong>positive cone</strong> is $C_+=\{\sum_j a_j^{*}a_j\}\subset A^{+}$, and the <strong>order unit</strong> is $1$. Fix the canonical positive trace
+$$
+\tau:A\to\mathbb C,\qquad \tau(ab)=\tau(ba),\quad \tau(a^{*}a)&gt;0\ \text{for } a\ne0,
+$$
+real-valued on $A^{+}$. A <strong>state</strong> is $\rho\in A^{+}$ with $\tau(\rho)=1$. In the matrix instances $\tau$ is the matrix trace; in the biquaternion instance $\tau=2\,\mathrm{Sc}$. The quantum layer is present exactly when $A$ contains a block $M_n(\mathbb C)$ with $n\ge2$; the commutative case is the classical wing. Real-type variants use a real $\mathrm{C}^{*}$-algebra with blocks $M_n(\mathbb R)$, $M_n(\mathbb C)$ as a real algebra, or $M_n(\mathbb H)$.</p>
+<p><strong>Conventions.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Convention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entropy base</td>
+<td>Nats in this wing; bits are $S/\ln2$; every display names the base when it is not the article's default</td>
+</tr>
+<tr>
+<td>State</td>
+<td>Positive element $\rho\in A^{+}$ with $\tau(\rho)=1$</td>
+</tr>
+<tr>
+<td>Trace</td>
+<td>Canonical positive trace $\tau$; $\tau=\operatorname{tr}$ in the matrix instances; $\tau=2\,\mathrm{Sc}$ in the biquaternion instance</td>
+</tr>
+<tr>
+<td>Channel</td>
+<td>Completely positive trace-preserving map $\mathcal E$ between finite-dimensional $\mathrm{C}^{*}$-algebras</td>
+</tr>
+<tr>
+<td>Relative entropy</td>
+<td>Umegaki form $D(\rho\|\sigma)=\tau\bigl(\rho(\log\rho-\log\sigma)\bigr)$</td>
+</tr>
+<tr>
+<td>Informational sector</td>
+<td>$A^{+}$, the fixed space of the involution</td>
+</tr>
+<tr>
+<td>Tensor product</td>
+<td>Over $\mathbb C$ in the complex case; over $\mathbb R$ in the real-type variants</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="states-and-the-positive-cone">States and the Positive Cone</h2>
+<p><strong>Definition.</strong> The <strong>positive cone</strong> of $A^{+}$ is $C_+=\{\sum_j a_j^{*}a_j:a_j\in A\}$. It is a pointed closed convex cone with $1$ as order unit; in the matrix block, $C_+$ is the positive semidefinite cone. A <strong>state</strong> is $\rho\in C_+$ with $\tau(\rho)=1$.</p>
+<p><strong>Proposition (spectral form).</strong> Every state has a spectral resolution
+$$
+\rho=\sum_{k} p_k e_k,
+$$
+with $p_k\ge0$, the $e_k$ mutually orthogonal projections with $\sum_k e_k=1$, and $\tau(\rho)=1$.</p>
+<p><em>Proof.</em> $A^{+}$ is a finite-dimensional Euclidean Jordan algebra; the spectral theorem in the finite-dimensional Jordan algebra gives the orthogonal decomposition in the idempotents. The coefficients are nonnegative because $\rho\ge0$. $\square$</p>
+<p><strong>Definition.</strong> A state is <strong>pure</strong> when it is an extreme point of the state set; equivalently, in a matrix block, when $\rho$ is a rank-one projection with $\tau(\rho)=1$. The <strong>purity</strong> of a state is $\tau(\rho^{2})$.</p>
+<p><strong>Proposition (extremal states).</strong> Every extremal state of $A$ is a minimal projection in a block, normalised by $\tau$; conversely every normalised minimal projection is extremal.</p>
+<p><em>Proof.</em> The state space is the convex hull of the normalised minimal projections, since $A^{+}$ is spanned by its projections and each block is simple. A state that is not a single minimal projection is a nontrivial convex combination. $\square$</p>
+<h2 id="entropy-and-relative-entropy">Entropy and Relative Entropy</h2>
+<p><strong>Definition.</strong> The <strong>von Neumann entropy</strong> of a state $\rho$ is
+$$
+S(\rho)=-\tau(\rho\log\rho),
+$$
+with $0\log0=0$. The <strong>Umegaki relative entropy</strong> of states $\rho,\sigma$ with $S(\rho),S(\sigma)$ finite is
+$$
+D(\rho\|\sigma)=\tau\bigl(\rho(\log\rho-\log\sigma)\bigr).
+$$</p>
+<p><strong>Theorem (nonnegativity).</strong> $D(\rho\|\sigma)\ge0$, with equality if and only if $\rho=\sigma$.</p>
+<p><em>Proof.</em> Apply Klein's inequality for the trace in each matrix block; the sum over blocks gives the result. $\square$</p>
+<p><strong>Theorem (data processing).</strong> Let $\mathcal E:A\to B$ be a completely positive trace-preserving map. Then
+$$
+D(\mathcal E\rho\|\mathcal E\sigma)\le D(\rho\|\sigma),\qquad S(\mathcal E\rho)\ge S(\rho)\ \text{if }\mathcal E\ \text{is also unital}.
+$$</p>
+<p><em>Proof.</em> The relative-entropy inequality is the monotonicity of Umegaki relative entropy under completely positive trace-preserving maps (Lieb–Ruskai); the entropy inequality follows by applying it to the maximally mixed state and using the definition block by block. Both statements are proved in the biquaternion instance in <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a> and generalise verbatim. $\square$</p>
+<p><strong>Proposition (chain rule and binary entropy).</strong> For a block-diagonal state $\rho=\bigoplus_i p_i\rho_i$ with $p_i\ge0$, $\sum_i p_i=1$ and states $\rho_i$ in blocks,
+$$
+S(\rho)=H(p)+\sum_i p_i S(\rho_i).
+$$</p>
+<p><em>Proof.</em> $\log\rho=\bigoplus_i(\log p_i\cdot1_i+\log\rho_i)$; take the trace against $\rho$ and use $\tau(\rho_i)=1$. $\square$</p>
+<h2 id="channels-and-measurements">Channels and Measurements</h2>
+<p>A <strong>channel</strong> is a completely positive trace-preserving map $\mathcal E:A\to B$. It has a finite Kraus form $\mathcal E(a)=\sum_\alpha K_\alpha a K_\alpha^{*}$ with $\sum_\alpha K_\alpha^{*}K_\alpha=1$ in the trace sense, and a Choi matrix whose rank is the <strong>Choi rank</strong>; the Kraus form and the Stinespring dilation are treated in <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>. An <strong>effect</strong> is $E\in A^{+}$ with $0\le E\le1$; a <strong>POVM</strong> is a finite family of effects summing to $1$, treated in <a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a>. The probability rule is
+$$
+p_i=\tau(\rho E_i),
+$$
+with $\rho$ a state and $E_i$ the effects of the POVM.</p>
+<h2 id="the-rest-of-the-wing">The Rest of the Wing</h2>
+<p>The menu divides the wing into <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector</a>, <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels and Measurements</a>, <a href="registers-tensor-products-partial-trace-and-entanglement.html">Composite Systems and Registers</a>, <a href="entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Entropy and Information</a>, <a href="information-protocols-no-cloning-teleportation-and-error-correction.html">Protocols</a>, <a href="information-thermodynamics-erasure-work-and-the-demon.html">Thermality and Information Thermodynamics</a>, <a href="entropy-rates-and-tensor-powers-on-an-informational-sector.html">Asymptotics and Tensor Powers</a> and <a href="the-informational-sector-of-the-matrix-algebras.html">Instances</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>The finite-dimensional wing is the theory of a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ with its canonical trace $\tau$: states are positive elements of trace one, entropy is $-\tau(\rho\log\rho)$ and relative entropy is the Umegaki form. Channels are completely positive trace-preserving maps, measurements are POVMs, and the biquaternion series is the instance $A=M_2(\mathbb C)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$</td>
+<td>finite-dimensional unital complex $\mathrm{C}^{*}$-algebra</td>
+</tr>
+<tr>
+<td>$A^{+}$</td>
+<td>informational sector</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>canonical positive trace</td>
+</tr>
+<tr>
+<td>$\rho,\sigma$</td>
+<td>states</td>
+</tr>
+<tr>
+<td>$S(\rho)$</td>
+<td>von Neumann entropy, in nats</td>
+</tr>
+<tr>
+<td>$D(\rho\|\sigma)$</td>
+<td>Umegaki relative entropy</td>
+</tr>
+<tr>
+<td>$\mathcal E$</td>
+<td>channel, a CPTP map</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="information-theory-entropy-rate-and-capacity.html">Classical Information Theory: Entropy, Rate and Capacity</a>. The classical wing.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>, <a href="states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a>. The algebraic prerequisites.</li>
+<li><a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>. The completely positive maps.</li>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The instance at $\mathbb B=M_2(\mathbb C)$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
