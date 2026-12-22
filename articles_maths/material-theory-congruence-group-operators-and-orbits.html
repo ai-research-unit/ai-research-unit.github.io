@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Congruence Group, the Operators and the Orbits of the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The congruence is the algebraic change of frame of the material slice. Every maps into itself; the norm identity selects the group, which acts effectively…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-congruence-group-the-operators-and-the-orbits-of-the-material-sector"><strong>The Congruence Group, the Operators and the Orbits of the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The congruence $\mathrm{Sd}_Q(X)=QXQ^*$ is the algebraic change of frame of the material slice. Every $Q\in\mathbb{B}$ maps $\mathbb{B}_\Phi$ into itself; the norm identity $N(\mathrm{Sd}_Q(X))=|N(Q)|^2N(X)$ selects the group $|N(Q)|=1$, which acts effectively as $\mathrm{PSL}_2(\mathbb{C})\cong\mathrm{SO}^+(1,3)$ on the quadratic $p_0^2-|\vec p|^2$. This article treats the one-sided multiplications, the congruence, the rank drop on the zero-divisor cone, the orbit decomposition of the level sets of $N$, and the relation between the orbits and the four strata.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>operators acting on one side</td>
+<td><a href="operators-acting-on-one-side.html">Operators Acting on One Side</a></td>
+</tr>
+<tr>
+<td>operators acting on two sides</td>
+<td><a href="operators-acting-on-two-sides.html">Operators Acting on Two Sides</a></td>
+</tr>
+<tr>
+<td>the one-sided operators on the regular stratum</td>
+<td><a href="one-sided-operators-on-the-regular-stratum.html">One-Sided Operators on the Regular Stratum</a></td>
+</tr>
+<tr>
+<td>the biquaternion versors and the orthogonal group</td>
+<td><a href="biquaternion-versors-and-the-orthogonal-group.html">Biquaternion Versors and the Orthogonal Group</a></td>
+</tr>
+<tr>
+<td>rotations and Lorentz transformations</td>
+<td><a href="biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a></td>
+</tr>
+<tr>
+<td>comparison of norms and invertibility</td>
+<td><a href="comparison-of-norms-and-invertibility.html">Comparison of Norms and Invertibility</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="one-sided-multiplications-leave-the-slice">One-Sided Multiplications Leave the Slice</h2>
+<p>For $Q\in\mathbb{B}$ and $X\in\mathbb{B}_\Phi$,
+$$
+(QX)^{*}=X^{*}Q^{*}=-XQ^{*},
+$$
+so $QX$ is anti-Hermitian for every $X\in\mathbb{B}_\Phi$ exactly when $XQ^{*}=QX$ for every $X\in\mathbb{B}_\Phi$. Taking $X=ie_t$ gives $Q^{*}=Q$, and taking $X=\vec p$ gives $\vec pQ=Q\vec p$ for every $\vec p\in\mathbb{R}^3$; hence $Q$ is a real multiple of $e_t$. The same computation applies to $R_Q$. Thus no non-scalar one-sided multiplication preserves the slice, and the natural action is the two-sided one.</p>
+<h2 id="the-congruence">The Congruence</h2>
+<p>For $Q\in\mathbb{B}$ and $X\in\mathbb{B}_\Phi$,
+$$
+(\mathrm{Sd}_Q(X))^{*}=(QXQ^*)^{*}=QX^{*}Q^{*}=-QXQ^{*}=-\mathrm{Sd}_Q(X),
+$$
+so $\mathrm{Sd}_Q$ maps $\mathbb{B}_\Phi$ into itself for every $Q$. It is linear, $\mathrm{Sd}_{Q_1Q_2}=\mathrm{Sd}_{Q_1}\circ\mathrm{Sd}_{Q_2}$, and $\mathrm{Sd}_Q$ is invertible for $N(Q)\neq0$ with inverse $\mathrm{Sd}_{Q^{-1}}$.</p>
+<h2 id="the-norm-and-the-group">The Norm and the Group</h2>
+<p>Since $N$ is multiplicative and $N(Q^{*})=\overline{N(Q)}$,
+$$
+N(\mathrm{Sd}_Q(X))=N(Q)\,N(X)\,N(Q^{*})=|N(Q)|^2N(X).
+$$
+Hence $N$ is preserved exactly when $|N(Q)|=1$. The group is
+$$
+G=\{Q\in\mathbb{B}:|N(Q)|=1\},
+$$
+and the scalars $e^{i\theta}e_t$ act trivially, since they are central; modulo them, and modulo $\pm1$, every class has a representative with $N(Q)=1$, namely $Q$ multiplied by a scalar $\lambda$ with $\lambda^2=\overline{N(Q)}$. The effective group is therefore
+$$
+G/\{e^{i\theta}e_t\}\cong\mathrm{PSL}_2(\mathbb{C}),
+$$
+acting on $\mathbb{B}_\Phi$ as the proper orthochronous Lorentz group of the quadratic $p_0^2-|\vec p|^2$. On a real slice, where $N(Q)$ is real, the condition reads $N(Q)=\pm1$; this is the specialisation used in the informational series.</p>
+<p>The subgroup $U=\{Q:Q^*Q=e_t\}$ preserves $H$:
+$$
+H(\mathrm{Sd}_Q(X))=\mathrm{Sc}(QXQ^*QX^*Q^*)=\mathrm{Sc}(QXX^*Q^*)=\mathrm{Sc}(XX^*)=H(X),
+$$
+using $Q^*Q=e_t$ and the cyclicity of the scalar part. So $G$ preserves $N$ and $U$ preserves $H$; neither group preserves the other form in general.</p>
+<h2 id="the-rank-drop-on-the-cone">The Rank Drop on the Cone</h2>
+<p>If $Q\neq0$ and $N(Q)=0$, then $Q$ is a zero divisor and has rank one in the matrix image $M_2(\mathbb{C})$, and so does $Q^{*}$. The image of $\mathrm{Sd}_Q$ is contained in the set of combinations $QXQ^{*}$ with $Q$ rank one; it has rank at most one as a complex-linear map, hence rank one as a real map of the four-dimensional slice. Concretely, for $Q$ lightlike the image of $\mathrm{Sd}_Q$ on $\mathbb{B}_\Phi$ is the null line spanned by the lightlike element attached to the rank-one projector of $Q$. The kernel is a three-dimensional subspace, spanned by the reflected null element of the bridge identity of article 4. Thus the congruence is invertible off the zero-divisor cone and singular on it.</p>
+<h2 id="the-orbits-of-the-level-sets-of-n">The Orbits of the Level Sets of N</h2>
+<p>The group $G$ preserves $N$ exactly, so every orbit lies in a level set $N=c$. The orbits are the following:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>orbit</th>
+<th>set</th>
+<th style="text-align: right;">dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$O_0$</td>
+<td>$\{0\}$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>$O_{0,+}$</td>
+<td>future null cone $\{p_0=\lvert\vec p\rvert&gt;0\}$</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+<tr>
+<td>$O_{0,-}$</td>
+<td>past null cone $\{p_0=-\lvert\vec p\rvert&lt;0\}$</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+<tr>
+<td>$O_{\mathrm s}(s)$, $s&gt;0$</td>
+<td>spacelike level $N=s^2$, the one-sheeted hyperboloid</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+<tr>
+<td>$O_{&lt;,+}(m)$, $m&gt;0$</td>
+<td>future sheet of $N=-m^2$, $p_0&gt;0$</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+<tr>
+<td>$O_{&lt;,-}(m)$, $m&gt;0$</td>
+<td>past sheet of $N=-m^2$, $p_0&lt;0$</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The spacelike level $N=s^2$ is a single orbit; each timelike level $N=-m^2$ is two orbits, the two sheets, which cannot be mixed because the sign of $p_0$ is the sign of $-\tfrac12\operatorname{tr}(Y)$ for the Hermitian matrix $Y=iX$ and the proper orthochronous action preserves it. The null level $N=0$ is the origin together with the two null orbits, the future and the past sheet. Under the identification with $\mathrm{PSL}_2(\mathbb{C})\cong\mathrm{SO}^+(1,3)$ these are the standard orbits of the proper orthochronous Lorentz group on the level sets of the quadratic $p_0^2-|\vec p|^2$.</p>
+<h2 id="orbits-and-strata">Orbits and Strata</h2>
+<p>The congruence does not preserve the finer stratification by $B^2$: it preserves $N$, hence each level set and the two sets $\{N=0\}$ and $\{N\neq0\}$, but it moves radiality. For example, the point $ie_t\in\Sigma_{10}$ has $N=-1$, and its orbit $O_{&lt;,+}(1)$ is the whole future sheet of the level $N=-1$, which meets $\Sigma_{11}$. So the four strata of article 4 are not unions of orbits, and the two decompositions of the slice answer different questions: the strata are the cells of the squaring map and its radial predicate, the orbits are the level sets of the congruence group.</p>
+<h2 id="limits">Limits</h2>
+<p>The group is treated as an algebraic group of the congruence action; no physical transformation of a space or of a frame is assumed. The identification with $\mathrm{PSL}_2(\mathbb{C})$ and with the orthogonal group of the quadratic is an isomorphism of algebraic groups, cited from the versor and Lorentz articles. The orbit list is the orbit decomposition of the level sets of $N$ in $\mathbb{B}_\Phi$; it does not assert transitivity on any finer cell, and it does not use a state or a channel.</p>
+<h2 id="summary">Summary</h2>
+<p>One-sided multiplications by non-scalars leave the slice; the congruence $\mathrm{Sd}_Q$ preserves the slice for every $Q$ and satisfies $N(\mathrm{Sd}_Q(X))=|N(Q)|^2N(X)$. The group $|N(Q)|=1$ acts effectively as $\mathrm{PSL}_2(\mathbb{C})$ and the unitary subgroup preserves $H$. On the zero-divisor cone the congruence drops to rank one. Each level set of $N$ is a single orbit for $N&gt;0$, two orbits for $N&lt;0$ (the two sheets) and two non-zero orbits for $N=0$ (the two null sheets), together with the fixed origin; the four strata are not unions of orbits.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{Sd}_Q$</td>
+<td>$X\mapsto QXQ^*$</td>
+</tr>
+<tr>
+<td>$G$</td>
+<td>$\{Q\in\mathbb{B}:\lvert N(Q)\rvert=1\}$</td>
+</tr>
+<tr>
+<td>$U$</td>
+<td>$\{Q:Q^*Q=e_t\}$, preserving $H$</td>
+</tr>
+<tr>
+<td>$\mathrm{PSL}_2(\mathbb{C})$</td>
+<td>the effective congruence group</td>
+</tr>
+<tr>
+<td>$O_{0,\pm},O_{\mathrm s},O_{&lt;,\pm}$</td>
+<td>the non-zero orbits of the level sets of $N$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="operators-acting-on-two-sides.html">Operators Acting on Two Sides</a>. Two-sided multiplications and the congruence.</li>
+<li><a href="biquaternion-versors-and-the-orthogonal-group.html">Biquaternion Versors and the Orthogonal Group</a>. The versors and their group.</li>
+<li><a href="biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a>. The action on the quadratic $p_0^2-|\vec p|^2$.</li>
+<li><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>. The rank-one cone elements.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

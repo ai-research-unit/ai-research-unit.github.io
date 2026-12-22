@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four Strata of Regularity and Radiality in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="Two predicates cut the material slice into four cells: regularity, the non-vanishing of the quaternionic norm, and radiality, the vanishing of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-four-strata-of-regularity-and-radiality-in-the-material-sector"><strong>The Four Strata of Regularity and Radiality in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Two predicates cut the material slice into four cells: regularity, the non-vanishing of the quaternionic norm $N$, and radiality, the vanishing of the coefficient sum $B^2=Q_x^2+Q_y^2+Q_z^2$. On the slice $B^2=|\vec p|^2$, while on the informational slice $B^2=-|\vec s|^2$. This article defines the predicates, lists the four strata with their dimensions and components, describes their boundaries, and states the two bridges to the informational slice: the stratum map by the central $i$ and the idempotent identity on the null cone.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the four strata of regularity and radiality</td>
+<td><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a></td>
+</tr>
+<tr>
+<td>the regular split of the spin-one anti-Hermitian subspace</td>
+<td><a href="the-spin-one-anti-hermitian-subspace-and-the-regular-split.html">The Spin-One Anti-Hermitian Subspace and the Regular Split</a></td>
+</tr>
+<tr>
+<td>the radial split of the spin-one anti-Hermitian subspace</td>
+<td><a href="the-spin-one-anti-hermitian-subspace-and-the-radial-split.html">The Spin-One Anti-Hermitian Subspace and the Radial Split</a></td>
+</tr>
+<tr>
+<td>the regular and radial strata</td>
+<td><a href="the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata</a></td>
+</tr>
+<tr>
+<td>the zero divisors in the biquaternion algebra</td>
+<td><a href="non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: Zero Divisors</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-two-predicates">The Two Predicates</h2>
+<p>For $Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\in\mathbb{B}$ put
+$$
+N(Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2,\qquad B^2(Q)=Q_x^2+Q_y^2+Q_z^2 .
+$$
+Both are complex-valued on the full algebra; only their zero and non-zero values are used to define the strata. On the material slice $X=ip_0e_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z$ the coefficient $Q_t=ip_0$ and the coefficients $Q_k=p_k$ are real or purely imaginary, so
+$$
+N(X)=-p_0^2+|\vec p|^2,\qquad B^2(X)=p_x^2+p_y^2+p_z^2=|\vec p|^2 .
+$$
+On the informational slice $Q=te_t+i\vec s$ one has $N(Q)=t^2-|\vec s|^2$ and $B^2(Q)=-|\vec s|^2$.</p>
+<p><strong>Marginal note on $B^2$.</strong> $B^2$ is the sum of squares of the coefficients of $\vec e_x,\vec e_y,\vec e_z$, not the quaternion square of the vector part; the latter is $\vec Q^2=-B^2e_t$. The sign change of $B^2$ under the central $i$ refers to the coefficient sum, and is the reason the stratum indices are preserved below.</p>
+<p>The two predicates are independent on the slice: the element $ie_t\in\Sigma_{10}$ has $N=-1$, $B^2=0$, and the element $ie_t+\vec e_x\in\Sigma_{01}$ has $N=0$, $B^2=1$.</p>
+<h2 id="the-four-strata">The Four Strata</h2>
+<p>Define the four strata by the four combinations of $N\neq0$ and $B^2\neq0$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>condition on $(p_0,\vec p)$</th>
+<th style="text-align: right;">real dimension</th>
+<th>components</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$ regular radial</td>
+<td>$N\neq0,\ \vec p\neq0$</td>
+<td style="text-align: right;">$4$</td>
+<td>$N&lt;0$ with $p_0&gt;0$, $N&lt;0$ with $p_0&lt;0$, and $N&gt;0$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$ regular non-radial</td>
+<td>$p_0\neq0,\ \vec p=0$</td>
+<td style="text-align: right;">$1$</td>
+<td>the two half-lines of $i\mathbb{R}e_t$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$ non-regular radial</td>
+<td>$p_0^2=\lvert\vec p\rvert^2,\ \vec p\neq0$</td>
+<td style="text-align: right;">$3$</td>
+<td>the two sheets of $\mathcal{N}_\Phi\setminus\{0\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$ non-regular non-radial</td>
+<td>$p_0=0,\ \vec p=0$</td>
+<td style="text-align: right;">$0$</td>
+<td>the origin</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are the regular radial, regular non-radial, non-regular radial and non-regular non-radial cells. Each is a semialgebraic set; together they partition $\mathbb{B}_\Phi$.</p>
+<h2 id="dimensions-and-components">Dimensions and Components</h2>
+<ul>
+<li>$\Sigma_{11}$ is open in $\mathbb{R}^4$ (the complement of the cone and the scalar line), has dimension $4$, and has three connected components: the two timelike regions $\{N&lt;0,p_0&gt;0\}$ and $\{N&lt;0,p_0&lt;0\}$, and the connected spacelike region $\{N&gt;0\}$.</li>
+<li>$\Sigma_{10}$ is the punctured scalar line $i\mathbb{R}^{\times}e_t$, has dimension $1$, and has two components, the positive and negative half-lines.</li>
+<li>$\Sigma_{01}$ is the cone minus its apex, has dimension $3$, and has two components, the future sheet $\{p_0=|\vec p|&gt;0\}$ and the past sheet $\{p_0=-|\vec p|&lt;0\}$, each homeomorphic to $\mathbb{R}_{&gt;0}\times S^2$.</li>
+<li>$\Sigma_{00}$ is the origin, of dimension $0$.</li>
+</ul>
+<h2 id="boundaries-and-closures">Boundaries and Closures</h2>
+<p>The walls between the cells are the two zero sets. The cone $\{N=0\}$ separates the timelike region $\{N&lt;0\}$ from the spacelike region $\{N&gt;0\}$; the scalar line $\{B^2=0\}$ separates $p_0\neq0$ from $\vec p\neq0$. The closures are
+$$
+\overline{\Sigma_{11}}=\mathbb{B}_\Phi,\qquad
+\overline{\Sigma_{10}}=\Sigma_{10}\cup\{0\},\qquad
+\overline{\Sigma_{01}}=\mathcal{N}_\Phi\cup\{0\},\qquad
+\overline{\Sigma_{00}}=\{0\}.
+$$
+Every point of the scalar line is a limit of points of $\Sigma_{11}$ (perturb $\vec p\neq0$), every point of the cone is a limit of points of $\Sigma_{11}$ (perturb $p_0$), and the origin is a limit of all four cells. The partition is therefore not a manifold stratification; it is the algebraic partition of the general strata article read on the material slice.</p>
+<h2 id="the-map-by-the-central-i">The Map by the Central i</h2>
+<p>Multiplication by the central $i$ maps $\mathbb{B}_\Phi$ onto $\mathbb{B}_\Psi$: for $X=ip_0e_t+\vec p$,
+$$
+iX=-p_0e_t+i\vec p,
+$$
+so the informational coordinates are $t=-p_0$ and $\vec s=\vec p$. Since
+$$
+N(iX)=t^2-|\vec s|^2=p_0^2-|\vec p|^2=-N(X),\qquad
+B^2(iX)=\sum_k(ip_k)^2=-|\vec p|^2=-B^2(X),
+$$
+both predicates are negated. Their zero and non-zero values are therefore preserved, and the map sends each stratum to the stratum of the same indices:
+$$
+i\,\Sigma_{11}=\Sigma_{11}^{\Psi},\quad
+i\,\Sigma_{10}=\Sigma_{10}^{\Psi},\quad
+i\,\Sigma_{01}=\Sigma_{01}^{\Psi},\quad
+i\,\Sigma_{00}=\Sigma_{00}^{\Psi}.
+$$
+In particular the material null cone minus the origin is carried to the informational null cone minus the origin, the cone over the pure-state sphere, and the cone cell to the cone cell.</p>
+<h2 id="the-bridge-identity">The Bridge Identity</h2>
+<p>Let $\vec n\in S^2$ and define
+$$
+\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12\bigl(e_t-i\vec n\bigr) .
+$$
+Its square is $\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$ because $(i\vec n)^2=e_t$, so it is a rank-one Hermitian idempotent. For $p_0\ne0$ and $\vec p=p_0\vec n$ (so $p_0=\pm|\vec p|$ on the cone),
+$$
+X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n)=2ip_0\cdot\tfrac12(e_t-i\vec n)=ip_0e_t+p_0\vec n .
+$$
+Hence
+$$
+\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}/\!\sim ,
+$$
+and the non-zero lightlike material elements are exactly the imaginary multiples of the rank-one Hermitian idempotents: the two sheets are covered by $p_0&gt;0$ and $p_0&lt;0$ respectively. This identity is the sharpest link between the two series and is stated here rather than in the lead because it needs both the cone and the idempotent normalization.</p>
+<h2 id="comparison-with-the-informational-strata">Comparison with the Informational Strata</h2>
+<p>The informational slice has the same four indices with $N=t^2-|\vec s|^2$ and $B^2=-|\vec s|^2$. The comparison is:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>index</th>
+<th>material cell</th>
+<th>informational cell</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$11$</td>
+<td>$N\neq0$, $\vec p\neq0$</td>
+<td>$N\neq0$, $\vec s\neq0$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$p_0\neq0$, $\vec p=0$</td>
+<td>$t\neq0$, $\vec s=0$</td>
+</tr>
+<tr>
+<td>$01$</td>
+<td>cone minus origin</td>
+<td>cone minus origin</td>
+</tr>
+<tr>
+<td>$00$</td>
+<td>origin</td>
+<td>origin</td>
+</tr>
+</tbody>
+</table></div>
+<p>On the material slice $N$ has inertia $(3,1)$ and $B^2$ is positive on the vector block; on the informational slice $N$ has inertia $(1,3)$ and $B^2$ is negative on the vector block. The central $i$ exchanges the two signs and no other change is made.</p>
+<h2 id="limits">Limits</h2>
+<p>The four cells are an algebraic partition of the slice by two quadratic predicates; no dynamics, no metric distance and no physical interpretation of the cells is used. The names "regular" and "radial" are the names of the predicates of the general strata article, restricted to the slice, and carry no further meaning here. The bridge identity is an identity in the algebra; it does not endow $\Sigma_{01}$ with a positive cone or a state.</p>
+<h2 id="summary">Summary</h2>
+<p>With $N=-p_0^2+|\vec p|^2$ and $B^2=|\vec p|^2$, the material slice splits into $\Sigma_{11}$ (dimension $4$, three components), $\Sigma_{10}$ (dimension $1$, two half-lines), $\Sigma_{01}$ (dimension $3$, two cone sheets) and $\Sigma_{00}$ (the origin). The cone separates $N&lt;0$ from $N&gt;0$, the scalar line is the $B^2=0$ wall, and the closure of $\Sigma_{11}$ is the whole slice. Multiplication by the central $i$ negates both predicates and preserves the stratum indices. On the cone $X=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$ with $p_0=\pm|\vec p|$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>$Q_t^2+Q_x^2+Q_y^2+Q_z^2$; on the slice $-p_0^2+\lvert\vec p\rvert^2$</td>
+</tr>
+<tr>
+<td>$B^2$</td>
+<td>$Q_x^2+Q_y^2+Q_z^2$; on the slice $\lvert\vec p\rvert^2$</td>
+</tr>
+<tr>
+<td>$\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$</td>
+<td>the four strata</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},--}(\vec n)$</td>
+<td>$\tfrac12(e_t-i\vec n)$, rank-one Hermitian idempotent</td>
+</tr>
+<tr>
+<td>$i\Sigma$</td>
+<td>stratum map to $\mathbb{B}_\Psi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>. The predicates and the partition in the algebra.</li>
+<li><a href="non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: Zero Divisors</a>. The cone and its elements.</li>
+<li><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a>. The rank-one idempotents $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$.</li>
+<li><a href="material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map and the Level Sets of $N$ in the Material Sector</a>. The level sets whose walls these strata follow.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

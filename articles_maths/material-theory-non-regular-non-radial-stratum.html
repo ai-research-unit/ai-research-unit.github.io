@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Regular Non-Radial Stratum in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The non-regular non-radial stratum is the apex of the material null cone: the single origin. It has real dimension zero and one point. It is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-regular-non-radial-stratum-in-the-material-sector"><strong>The Non-Regular Non-Radial Stratum in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The non-regular non-radial stratum is the apex of the material null cone: the single origin.
+$$
+\Sigma_{00}=\{X=ip_0e_t+\vec p\in\mathbb{B}_\Phi:\ N(X)=0,\ \vec p=0\}=\{0\}.
+$$
+It has real dimension zero and one point. It is the intersection of the two zero sets $\{N=0\}$ and $\{B^2=|\vec p|^2=0\}$.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the non-regular non-radial cell</td>
+<td><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a></td>
+</tr>
+<tr>
+<td>the zero divisors and the apex</td>
+<td><a href="non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: Zero Divisors</a></td>
+</tr>
+<tr>
+<td>the four strata</td>
+<td><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-apex">The Apex</h2>
+<p>At $X=0$ one has $N(0)=0$, $B^2(0)=0$, $H(0)=0$ and $\mathrm{Kr}(0)=0$. The characteristic polynomial is $\eta^2=0$ with the double root $0$; the element is nilpotent and is the only nilpotent element of the material slice. It is not invertible, its annihilator is the whole algebra, and every congruence operator fixes it.</p>
+<h2 id="the-intersection-of-the-two-zero-sets">The Intersection of the Two Zero Sets</h2>
+<p>The two walls of the partition are the cone $\{N=0\}$ and the scalar line $\{B^2=0\}$:
+$$
+\{N=0\}\cap\mathbb{B}_\Phi=\mathcal{N}_\Phi\cup\{0\},
+\qquad
+\{B^2=0\}\cap\mathbb{B}_\Phi=i\mathbb{R}e_t.
+$$
+Their intersection is
+$$
+(\mathcal{N}_\Phi\cup\{0\})\cap i\mathbb{R}e_t=\{0\},
+$$
+so the apex is the unique point where a non-regular radial direction meets the regular non-radial line.</p>
+<h2 id="topology-at-the-apex">Topology at the Apex</h2>
+<p>The apex is the only singular point of the material null cone: the gradient of $N$ vanishes there and nowhere else on the cone. The link of the cone at the apex is two copies of $S^2$; the complement $\mathbb{B}_\Phi\setminus\{0\}$ is connected, while the cone minus the apex has two components. The apex is a limit of all four strata, and its removal separates the two sheets of $\Sigma_{01}$.</p>
+<h2 id="limits">Limits</h2>
+<p>The article describes the origin as an element of the real slice. It does not name it a vacuum, a zero momentum, a ground state or an algebraic singularity of a physical model; those readings are not used in the pure series.</p>
+<h2 id="summary">Summary</h2>
+<p>$\Sigma_{00}=\{0\}$ is the zero-dimensional stratum, the single nilpotent element of $\mathbb{B}_\Phi$, with double eigenvalue $0$. It is the intersection of the null cone and the scalar line and the unique singular point of the material null cone.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>the non-regular non-radial stratum</td>
+</tr>
+<tr>
+<td>$\{N=0\},\{B^2=0\}$</td>
+<td>the two walls of the partition</td>
+</tr>
+<tr>
+<td>$\eta_\pm$</td>
+<td>the double root $0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-topology-of-the-null-cone.html">The Topology of the Null Cone in the Material Sector</a>. The link and the singular apex.</li>
+<li><a href="material-theory-non-regular-radial-stratum.html">The Non-Regular Radial Stratum in the Material Sector</a>. The cone minus the apex.</li>
+<li><a href="material-theory-regular-non-radial-stratum.html">The Regular Non-Radial Stratum in the Material Sector</a>. The line whose missing origin this is.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

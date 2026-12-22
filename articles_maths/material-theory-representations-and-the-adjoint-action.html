@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Representations, Weights and the Adjoint Action of the Material Lie Algebra — Biquaternion Universe</title>
+  <meta name="description" content="Under the commutator the material slice is a four-real-dimensional Lie algebra: This article records the decomposition, the adjoint action on the slice…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="representations-weights-and-the-adjoint-action-of-the-material-lie-algebra"><strong>Representations, Weights and the Adjoint Action of the Material Lie Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Under the commutator the material slice $\mathbb{B}_\Phi=\{ip_0e_t+\vec p\}$ is a four-real-dimensional Lie algebra:
+$$
+[X,Y]=[ip_0e_t+\vec p,\ iq_0e_t+\vec q]=2\,\vec p\times\vec q .
+$$
+This article records the decomposition $\mathbb{B}_\Phi\cong\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$, the adjoint action on the slice, the weights of a Cartan generator, and the place of the spin-one carrier $\mathfrak{k}=\mathbb{R}^3$ among the three carriers.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the orthogonal Lie algebra and its spin representations</td>
+<td><a href="spin-representations-of-the-orthogonal-lie-algebra-with-inner-conjugation.html">Spin Representations of the Orthogonal Lie Algebra with Inner Conjugation</a></td>
+</tr>
+<tr>
+<td>Clifford modules with inner conjugation</td>
+<td><a href="spin-representations-and-clifford-modules-with-inner-conjugation.html">Spin Representations and Clifford Modules with Inner Conjugation</a></td>
+</tr>
+<tr>
+<td>the carriers and their closures</td>
+<td><a href="from-the-spin-to-the-carriers-and-the-closures.html">From the Spin to the Carriers and the Closures</a></td>
+</tr>
+<tr>
+<td>the element and its commutator</td>
+<td><a href="material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations and the Lie Algebra in the Material Sector</a></td>
+</tr>
+<tr>
+<td>the spin-one carrier</td>
+<td><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-decomposition">The Decomposition</h2>
+<p>The centre of $\mathbb{B}_\Phi$ under the commutator is the imaginary scalar line $\mathfrak{z}=\mathbb{R}(ie_t)$, since $[ie_t,Y]=0$ for every $Y$. The derived algebra is the vector carrier
+$$
+[\mathbb{B}_\Phi,\mathbb{B}_\Phi]=\mathfrak{k}=\mathbb{R}^3,
+$$
+because cross products of vector parts span $\mathbb{R}^3$. Hence
+$$
+\mathbb{B}_\Phi=\mathfrak{z}\oplus\mathfrak{k}\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)\cong\mathfrak{u}(2).
+$$
+The isomorphism $\mathfrak{k}\to\mathfrak{su}(2)$ is $\vec p\mapsto 2\vec p\times(\cdot)$ in the vector representation; the factor $2$ is the commutator normalisation. The Killing form of $\mathfrak{u}(2)$ is degenerate on $\mathfrak{z}$ and negative definite on $\mathfrak{k}$.</p>
+<h2 id="the-adjoint-action">The Adjoint Action</h2>
+<p>For $X=ip_0e_t+\vec p$ and $Y=iq_0e_t+\vec q$,
+$$
+\operatorname{ad}_X(Y)=[X,Y]=2\,\vec p\times\vec q .
+$$
+The scalar parts are invisible: $\operatorname{ad}_X$ depends only on $\vec p$, vanishes for $X\in\mathfrak{z}$, and preserves both $\mathfrak{z}$ and $\mathfrak{k}$. On $\mathfrak{k}$ it is the rotation operator $\vec q\mapsto2\vec p\times\vec q$, which is skew for the Euclidean form $\vec q\cdot\vec q$: $\vec p\times\vec q$ is orthogonal to $\vec q$. The adjoint orbit of a non-zero element of $\mathfrak{k}$ is the two-sphere of radius $2|\vec p|$ in the plane orthogonal to $\vec p$; the adjoint orbit of an element with $\vec p=0$ is a point.</p>
+<h2 id="weights">Weights</h2>
+<p>Complexify the vector carrier, $\mathfrak{k}_{\mathbb C}=\mathbb{C}^3$, and choose a Cartan direction, say the line of $\vec e_z$ in $\mathfrak{k}$. The operator $\operatorname{ad}_{\vec e_z}$ acts on the basis $\vec e_x,\vec e_y,\vec e_z$ by
+$$
+\vec e_z\times\vec e_x=\vec e_y,\qquad
+\vec e_z\times\vec e_y=-\vec e_x,\qquad
+\vec e_z\times\vec e_z=0.
+$$
+On the complex combinations $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ it is diagonal:
+$$
+\operatorname{ad}_{\vec e_z}(\vec e_x+i\vec e_y)=2i(\vec e_x+i\vec e_y),\qquad
+\operatorname{ad}_{\vec e_z}(\vec e_x-i\vec e_y)=-2i(\vec e_x-i\vec e_y),\qquad
+\operatorname{ad}_{\vec e_z}(\vec e_z)=0.
+$$
+The weights are $+2i$, $-2i$ and $0$; up to the factor $2$ and the central $i$ of the commutator normalisation they are the weights $+1$, $-1$, $0$ of the spin-one representation. The central line $\mathfrak{z}$ carries the zero weight only. The adjoint representation of $\mathbb{B}_\Phi$ is therefore the sum of the trivial representation on $\mathfrak{z}$ and the spin-one representation on $\mathfrak{k}$.</p>
+<h2 id="the-three-carriers">The Three Carriers</h2>
+<p>The carrier roster of the algebra has dimensions $1$, $2$, $3$ for spins $0$, $\frac12$, $1$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th style="text-align: right;">dimension</th>
+<th style="text-align: right;">spin</th>
+<th>action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the line $\mathbb{R}e_t$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$0$</td>
+<td>trivial</td>
+</tr>
+<tr>
+<td>the plane $\Sigma(\vec u)$</td>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">$\frac12$</td>
+<td>left multiplication about its axis</td>
+</tr>
+<tr>
+<td>the vector part $\mathfrak{k}$</td>
+<td style="text-align: right;">$3$</td>
+<td style="text-align: right;">$1$</td>
+<td>conjugation and commutator</td>
+</tr>
+</tbody>
+</table></div>
+<p>The material slice takes the spin-one carrier $\mathfrak{k}$ and adjoins the central line $\mathfrak{z}=i\mathbb{R}e_t$; the resulting four-dimensional Lie algebra is $\mathfrak{u}(2)$. The adjoint action on $\mathbb{B}_\Phi$ uses only the spin-one block $\mathfrak{k}$; the spin-$\frac12$ carrier belongs to the spinor plane and is not a subrepresentation of the adjoint action of $\mathbb{B}_\Phi$ on itself. The identity $2s+1=\dim_{\mathbb{R}}(\text{carrier})$ holds on the carrier column and not on the closures.</p>
+<h2 id="limits">Limits</h2>
+<p>The representations are real Lie-algebra representations of the four-dimensional real Lie algebra $\mathbb{B}_\Phi$. No quantum mechanics, no particle multiplets, no spin-statistics and no unitary or positive structure is assumed; the weights are the eigenvalues of a real-linear operator after complexification and carry no probabilistic reading.</p>
+<h2 id="summary">Summary</h2>
+<p>$\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\mathbb{R}e_t$ and derived algebra $\mathfrak{k}=\mathbb{R}^3$. The adjoint action vanishes on the centre and acts on $\mathfrak{k}$ by $2\vec p\times\cdot$, whose complexified weights are $+2i$, $-2i$, $0$, the spin-one weights $+1$, $-1$, $0$ up to normalisation. The adjoint representation is the trivial line plus the spin-one carrier; the spin-$\frac12$ carrier is not part of it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak{u}(2)$</td>
+<td>the material Lie algebra under the commutator</td>
+</tr>
+<tr>
+<td>$\mathfrak{z}=i\mathbb{R}e_t$</td>
+<td>the centre</td>
+</tr>
+<tr>
+<td>$\mathfrak{k}=\mathbb{R}^3$</td>
+<td>the derived algebra and spin-one carrier</td>
+</tr>
+<tr>
+<td>$\operatorname{ad}_X(Y)=[X,Y]$</td>
+<td>the adjoint action</td>
+</tr>
+<tr>
+<td>weights $+2i,-2i,0$</td>
+<td>eigenvalues of $\operatorname{ad}_{\vec e_z}$ on $\mathfrak{k}_{\mathbb C}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations and the Lie Algebra in the Material Sector</a>. The commutator and the derived algebra.</li>
+<li><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>. The carrier roster and the spin-one carrier.</li>
+<li><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>. The group action on the slice.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

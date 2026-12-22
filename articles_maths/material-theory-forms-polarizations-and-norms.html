@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Forms, the Polarizations and the Norms in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra carries four forms, and on the material slice the four restrict to two quadratics and their signs: the Euclidean form, the plain…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-forms-the-polarizations-and-the-norms-in-the-material-sector"><strong>The Forms, the Polarizations and the Norms in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra carries four forms, and on the material slice the four restrict to two quadratics and their signs: the Euclidean form $H$, the plain form $P=-H$, the quaternionic form $N$, and the Krein form $\mathrm{Kr}=-N$. This article states the restriction rule, the polarizations, the Gram matrices and inertias, the null sets, the identities that recover the coordinates $p_0$ and $\vec p$ from $H$ and $N$, and the contrast between the multiplicative indefinite form $N$ and the non-multiplicative definite form $H$. It closes with the invariance groups and the comparison with the informational slice.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the four products, their forms and their halves</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+<tr>
+<td>the table of the four algebraic norms</td>
+<td><a href="the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a></td>
+</tr>
+<tr>
+<td>norms and invertibility</td>
+<td><a href="comparison-of-norms-and-invertibility.html">Comparison of Norms and Invertibility</a></td>
+</tr>
+<tr>
+<td>the plain bilinear product and its symmetric form</td>
+<td><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a></td>
+</tr>
+<tr>
+<td>the Lorentzian metric on $\mathbb{R}^{3,1}$</td>
+<td><a href="the-lorentzian-metric-on-r31.html">The Lorentzian Metric on $\mathbb{R}^{3,1}$</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-four-forms-and-the-restriction-rule">The Four Forms and the Restriction Rule</h2>
+<p>On $\mathbb{B}$ the four forms are, for $Q_1,Q_2\in\mathbb{B}$,
+$$
+H(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2^{*}),\qquad
+P(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2),\qquad
+N(Q_1,Q_2)=\mathrm{Sc}(Q_1^{\natural}Q_2),\qquad
+\mathrm{Kr}(Q_1,Q_2)=\mathrm{Sc}(Q_1^{\natural}Q_2^{*}),
+$$
+with quadratic values $H(Q)=H(Q,Q)$ and so on. On the material slice $X=ip_0e_t+\vec p$, $Y=iq_0e_t+\vec q$, they restrict by the rule</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value on $\mathbb{B}_\Phi$</th>
+<th>restriction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>$p_0q_0+\vec p\cdot\vec q$</td>
+<td>$H$</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>$-p_0q_0-\vec p\cdot\vec q$</td>
+<td>$-H$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$-p_0q_0+\vec p\cdot\vec q$</td>
+<td>$N$</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>$p_0q_0-\vec p\cdot\vec q$</td>
+<td>$-N$</td>
+</tr>
+</tbody>
+</table></div>
+<p>In particular $P=-H$ and $\mathrm{Kr}=-N$ as quadratic forms on the slice, so the four forms collapse to the two quadratics $H$ and $N$. Their quadratic values are
+$$
+H(X)=p_0^2+|\vec p|^2,\qquad N(X)=-p_0^2+|\vec p|^2 .
+$$
+No form beyond these two and their signs is used anywhere in the series.</p>
+<h2 id="the-polarizations">The Polarizations</h2>
+<p>The polarizations above are the symmetric bilinear forms of the four quadratics. On the slice the two independent ones are
+$$
+H(X,Y)=p_0q_0+\vec p\cdot\vec q,\qquad
+N(X,Y)=-p_0q_0+\vec p\cdot\vec q,
+$$
+and $P=-H$, $\mathrm{Kr}=-N$. The first is positive definite and the second has inertia $(3,1)$; neither is alternating. The alternating part of the plain product on the slice is the commutator pairing $2\vec p\times\vec q$ of article 1, which is not a scalar-valued form but a vector-valued bracket.</p>
+<h2 id="the-gram-matrices-and-the-inertias">The Gram Matrices and the Inertias</h2>
+<p>In the real basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ the Gram matrices are diagonal:
+$$
+H=\operatorname{diag}(1,1,1,1),\qquad
+P=\operatorname{diag}(-1,-1,-1,-1),\qquad
+N=\operatorname{diag}(-1,1,1,1),\qquad
+\mathrm{Kr}=\operatorname{diag}(1,-1,-1,-1).
+$$
+Hence the inertias are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value</th>
+<th>inertia</th>
+<th>null set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>$p_0^2+\lvert\vec p\rvert^2$</td>
+<td>$(4,0)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$P=-H$</td>
+<td>$-p_0^2-\lvert\vec p\rvert^2$</td>
+<td>$(0,4)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$-p_0^2+\lvert\vec p\rvert^2$</td>
+<td>$(3,1)$</td>
+<td>the null cone</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}=-N$</td>
+<td>$p_0^2-\lvert\vec p\rvert^2$</td>
+<td>$(1,3)$</td>
+<td>the null cone</td>
+</tr>
+</tbody>
+</table></div>
+<p>The negative direction of $N$ is the imaginary scalar line $i\mathbb{R}e_t$; the three positive directions are the vector block $B_1=\mathbb{R}^3$.</p>
+<h2 id="the-null-sets">The Null Sets</h2>
+<p>The null set of $H$ and of $P$ is the origin alone, since $H$ is positive definite. The null set of $N$ and of $\mathrm{Kr}$ is the material null cone
+$$
+\mathcal{N}_\Phi=\{X\in\mathbb{B}_\Phi\setminus\{0\}:N(X)=0\}=\{ip_0e_t+\vec p:p_0^2=|\vec p|^2\},
+$$
+a double cone of real dimension three with apex at the origin. The common zero set of all four forms on the slice is the origin.</p>
+<h2 id="recovering-the-coordinates">Recovering the Coordinates</h2>
+<p>The two quadratics recover $p_0^2$ and $|\vec p|^2$ separately:
+$$
+H+N=2|\vec p|^2,\qquad H-N=2p_0^2 .
+$$
+Equivalently $p_0^2=(H-N)/2$ and $|\vec p|^2=(H+N)/2$, with $H\ge|N|$ and $H\ge0$. For the plain form,
+$$
+P+N=-2p_0^2=2(\mathrm{Sc}\,X)^2,
+$$
+since $\mathrm{Sc}\,X=ip_0$. The pair $(H,N)$ therefore separates the time and space magnitudes; recovering the point itself needs in addition the direction of $\vec p$ and the sign of $p_0$.</p>
+<h2 id="multiplicativity-of-math78-and-definiteness-of-math79">Multiplicativity of $N$ and Definiteness of $H$</h2>
+<p>The form $N$ is multiplicative, $N(XY)=N(X)N(Y)$, and its zero set is exactly the set of non-invertible elements: $X$ is invertible in $\mathbb{B}$ if and only if $N(X)\neq0$. The form $H$ is positive definite, $H(X)=0$ only at $X=0$, but it is not multiplicative: for $X=ie_t+\vec e_x$,
+$$
+H(X)=2,\qquad H(X)^2=4,\qquad X^2=-2e_t+2i\vec e_x,\qquad H(X^2)=8\neq4 .
+$$
+So the definite form and the multiplicative form are distinct, and neither can replace the other: $H$ controls size, $N$ controls invertibility and the cone.</p>
+<h2 id="invariance">Invariance</h2>
+<p>For the congruence $\mathrm{Sd}_Q(X)=QXQ^*$ one has $N(\mathrm{Sd}_Q(X))=|N(Q)|^2N(X)$, because $N$ is multiplicative and $N(Q^*)=\overline{N(Q)}$. Hence $N$ is preserved exactly when $|N(Q)|=1$, and on a real slice this is $N(Q)=\pm1$. The subgroup $Q^*Q=e_t$ preserves $H$: with $Q^*=Q^{-1}$,
+$$
+H(QXQ^*)=\mathrm{Sc}(QXQ^*QX^*Q^*)=\mathrm{Sc}(QXX^*Q^*)=\mathrm{Sc}(XX^*)=H(X).
+$$
+The two groups differ, and the form that a given congruence preserves is the one whose group it lies in.</p>
+<h2 id="comparison-with-the-informational-slice">Comparison with the Informational Slice</h2>
+<p>On $\mathbb{B}_\Psi=\{te_t+i\vec s\}$ the same four forms restrict as $H=P=t^2+|\vec s|^2$ and $N=\mathrm{Kr}=t^2-|\vec s|^2$. The contrasts are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>slice</th>
+<th>forms that collapse</th>
+<th>definite forms</th>
+<th>indefinite forms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_\Phi$</td>
+<td>$P=-H$, $\mathrm{Kr}=-N$</td>
+<td>$H$ $(4,0)$</td>
+<td>$N$ $(3,1)$, $\mathrm{Kr}$ $(1,3)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Psi$</td>
+<td>$P=H$, $\mathrm{Kr}=N$</td>
+<td>$P=H$ $(4,0)$</td>
+<td>$N$ $(1,3)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>On the informational slice the unit sphere of the definite form and the null cone of the indefinite form are both meaningful; on the material slice only the indefinite form has a non-trivial zero set.</p>
+<h2 id="limits">Limits</h2>
+<p>The article is about the four forms restricted to $\mathbb{B}_\Phi$; it defines no positive cone on the slice (there is none of the required kind) and no order, and it does not use a state or an entropy. The Lorentzian reading of $N$ belongs to <a href="the-lorentzian-metric-on-r31.html">The Lorentzian Metric on $\mathbb{R}^{3,1}$</a> and is not used as a hypothesis here. The Krein form is used only as the fourth form of the algebra, with its value $-N$ on the slice; no Krein-space theory is assumed.</p>
+<h2 id="summary">Summary</h2>
+<p>On the material slice the four forms collapse to $H(Q)=p_0^2+|\vec p|^2$ with inertia $(4,0)$, $P=-H$ with inertia $(0,4)$, $N(Q)=-p_0^2+|\vec p|^2$ with inertia $(3,1)$ and $\mathrm{Kr}=-N$ with inertia $(1,3)$. The identities $H+N=2|\vec p|^2$ and $H-N=2p_0^2$ recover the coordinates squared. $N$ is multiplicative and defines the null cone and invertibility; $H$ is positive definite and not multiplicative. The congruence preserves $N$ when $|N(Q)|=1$ and the unitary subgroup preserves $H$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H,P,N,\mathrm{Kr}$</td>
+<td>$\mathrm{Sc}(Q_1Q_2^*)$, $\mathrm{Sc}(Q_1Q_2)$, $\mathrm{Sc}(Q_1^{\natural}Q_2)$, $\mathrm{Sc}(Q_1^{\natural}Q_2^*)$</td>
+</tr>
+<tr>
+<td>$\lvert\vec p\rvert^2$</td>
+<td>$p_x^2+p_y^2+p_z^2$</td>
+</tr>
+<tr>
+<td>$\mathcal{N}_\Phi$</td>
+<td>$\{X\in\mathbb{B}_\Phi\setminus\{0\}:N(X)=0\}$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_Q$</td>
+<td>$X\mapsto QXQ^*$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>. The four forms on the algebra.</li>
+<li><a href="the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>. The norm table.</li>
+<li><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>. The zero-divisor cone and its level sets.</li>
+<li><a href="material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations and the Lie Algebra in the Material Sector</a>. The slice and its blocks.</li>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>. The strata cut out by $N$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

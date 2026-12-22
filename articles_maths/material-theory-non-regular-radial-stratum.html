@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Regular Radial Stratum in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The non-regular radial stratum is the material null cone with its apex removed: It has real dimension three and two connected components, the future sheet…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-regular-radial-stratum-in-the-material-sector"><strong>The Non-Regular Radial Stratum in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The non-regular radial stratum is the material null cone with its apex removed:
+$$
+\Sigma_{01}=\{X=ip_0e_t+\vec p\in\mathbb{B}_\Phi:\ N(X)=0,\ \vec p\neq0\}
+=\{X:\ p_0^2=|\vec p|^2,\ \vec p\neq0\}.
+$$
+It has real dimension three and two connected components, the future sheet $p_0=|\vec p|&gt;0$ and the past sheet $p_0=-|\vec p|&lt;0$, each homeomorphic to $\mathbb{R}_{&gt;0}\times S^2$.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the non-regular radial cell</td>
+<td><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a></td>
+</tr>
+<tr>
+<td>the zero divisors of the algebra</td>
+<td><a href="non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: Zero Divisors</a></td>
+</tr>
+<tr>
+<td>the annihilators</td>
+<td><a href="the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the cone and its strata</td>
+<td><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a></td>
+</tr>
+<tr>
+<td>the topology of the cone</td>
+<td><a href="material-theory-topology-of-the-null-cone.html">The Topology of the Null Cone in the Material Sector</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-idempotent-form">The Idempotent Form</h2>
+<p>For $X=ip_0e_t+\vec p$ on the cone with $\vec p\neq0$, put $\vec n=\vec p/|\vec p|\in S^2$. Then $p_0=\pm|\vec p|$ and $\vec p=p_0\vec n$, so
+$$
+X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),
+\qquad
+\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n).
+$$
+The idempotent $\tilde\Pi_{\mathrm{id},--}$ satisfies $\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$ and $N(\tilde\Pi_{\mathrm{id},--})=0$; it is rank one and Hermitian. The two sheets differ by the sign of $p_0$, and $\vec n$ runs over $S^2$.</p>
+<h2 id="the-pure-stratum-is-absent">The Pure Stratum Is Absent</h2>
+<p>On the full complex algebra the zero-divisor cone has a pure stratum $Q_t=0$, consisting of square-zero elements. On the material slice $Q_t=ip_0$, so $Q_t=0$ forces $p_0=0$, and then $N(X)=|\vec p|^2$; the equation $N=0$ forces $\vec p=0$. Hence the pure stratum meets the slice only at the origin, and every non-zero material zero divisor is of idempotent type. There is no non-zero square-zero material element.</p>
+<h2 id="annihilators-and-rank">Annihilators and Rank</h2>
+<p>For $X\in\Sigma_{01}$ the left and right annihilators are distinct complex planes with two-sided intersection $\mathbb{C}X^{\natural}$. The element has rank one in the matrix image and $N(X)=0$; it is not invertible. The congruence action with $|N(Q)|=1$ carries $\vec n$ by the orthogonal transformation induced by $Q$ and preserves each sheet, so each sheet is a single orbit up to the rotation of $\vec n$, with orbit space an interval in the scale.</p>
+<h2 id="limits">Limits</h2>
+<p>The article treats the cone as an algebraic set. It does not interpret the sheets as future and past in a spacetime, does not attach a mass-shell equation and does not identify the idempotent with a state; those belong to the informational reading and to the physics articles.</p>
+<h2 id="summary">Summary</h2>
+<p>$\Sigma_{01}$ is the material null cone minus its apex, of dimension three and two sheets $\mathbb{R}_{&gt;0}\times S^2$. Every point is $2ip_0$ times the rank-one Hermitian idempotent $\tfrac12(e_t-i\vec n)$, has $N=0$, is a zero divisor of rank one, and has two-sided annihilator $\mathbb{C}X^{\natural}$. The slice contains no non-zero square-zero element.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>the non-regular radial stratum</td>
+</tr>
+<tr>
+<td>$\mathcal{N}_\Phi$</td>
+<td>the material null cone minus the origin</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},--}(\vec n)$</td>
+<td>$\tfrac12(e_t-i\vec n)$, rank-one Hermitian idempotent</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>. The cone in the algebra and the annihilators.</li>
+<li><a href="material-theory-topology-of-the-null-cone.html">The Topology of the Null Cone in the Material Sector</a>. The topology of the two sheets and the link.</li>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>. The partition and the other three cells.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

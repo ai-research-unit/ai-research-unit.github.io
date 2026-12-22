@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Biquaternion Information Theory: States, Entropy and Relative Entropy — Biquaternion Universe</title>
-  <meta name="description" content="This is the lead article of the Biquaternion Information Theory sub-subcategory. It fixes the objects that every later article uses: the Hermitian slice…">
+  <title>Informational Theory on Biquaternions: States, Entropy and Relative Entropy — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead article of the Informational Theory on Biquaternions series. It fixes the objects that every later article uses: the Hermitian slice of…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -71,9 +71,9 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="biquaternion-information-theory-states-entropy-and-relative-entropy"><strong>Biquaternion Information Theory: States, Entropy and Relative Entropy</strong></h1>
+        <h1 id="informational-theory-on-biquaternions-states-entropy-and-relative-entropy"><strong>Informational Theory on Biquaternions: States, Entropy and Relative Entropy</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This is the lead article of the Biquaternion Information Theory sub-subcategory. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.</p>
+<p>This is the lead article of the Informational Theory on Biquaternions series. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.</p>
 <p><strong>Scope and division of labour.</strong> This series is a purely mathematical treatment of finite-dimensional information theory in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the finite-dimensional core. The general-dimension theorem articles (Schmidt decomposition, MUB/Kochen–Specker, no-cloning/no-deleting, Bell operator bounds) are physics-owned and are not lifted from this series.</p>
 <p><strong>Order of the 20.</strong> The series has three wings: the seven core articles (states, channels, measurements, registers, entropy inequalities, accessible information, protocols), the four thermal articles (Gibbs, KMS and modular flow, temperature as a period, information thermodynamics) and the nine lifts of Part III (entropy rates and tensor powers, large deviations, tensor rank and spectrum, spectral points, description length and prefix codes, codes and capacity, method of types, Shearer's inequality, bit accounting). Three of the nine lifts are adapted in physics (entropy rates, large deviations, codes); the other six are mathematics-only. Two Part III articles have no biquaternion lift (<code>information-theory-entropy-rate-and-capacity</code> and <code>asymptotic-entropy-of-random-walks-and-amenability</code>), and the seven core articles plus the information-thermodynamics article have no Part III upstream; these asymmetries are deliberate.</p>
 <p><strong>Conventions of the biquaternion series.</strong></p>
@@ -99,7 +99,7 @@
 </tr>
 <tr>
 <td>Channel</td>
-<td>Completely positive trace-preserving map</td>
+<td>Completely positive trace-preserving map; defined on $\mathbb B_\Psi$ and extended complex-linearly to $\mathbb B$</td>
 </tr>
 <tr>
 <td>Relative entropy</td>
@@ -107,10 +107,23 @@
 </tr>
 <tr>
 <td>Informational sector</td>
-<td>The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the physics construction and menu subsection also use the phrase, and the two uses are distinguished by context</td>
+<td>The Hermitian slice $\mathbb B_\Psi$, also named the informational sector; the definition is stated immediately below the table</td>
+</tr>
+<tr>
+<td>Forms</td>
+<td>The two forms of the theory are the restrictions to $\mathbb B_\Psi$ of the plain bilinear form $P(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2)=q_{1t}q_{2t}+\vec q'_1\cdot\vec q'_2$ (Euclidean, inertia $(4,0)$) and the quaternionic bilinear form $N(Q_1,Q_2)=\mathrm{Sc}(Q_1^{\natural}Q_2)=q_{1t}q_{2t}-\vec q'_1\cdot\vec q'_2$ (Minkowski, inertia $(1,3)$); on $\mathbb B_\Psi$ the four algebraic forms collapse to these two, the plain sesquilinear form $H$ coinciding with $P$ and the quaternionic sesquilinear form with $N$</td>
+</tr>
+<tr>
+<td>Null cone</td>
+<td>$\{N=0\}\cap\mathbb B_\Psi=\{q_t^2=|\vec q'|^2\}$ is the light cone, the boundary of the Lorentz cone $C$ and the pure boundary of the state set; it is the intersection of the Hermitian slice with the ambient zero-divisor cone $\{N=0\}\subset\mathbb B$</td>
 </tr>
 </tbody>
 </table></div>
+<p><strong>Definition (the informational sector).</strong> The Hermitian subspace of the biquaternion algebra,
+$$
+\mathbb B_\Psi=\{Q\in\mathbb B:Q^*=Q\}=\{t e_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
+$$
+the fixed space of Hermitian conjugation, is also named the <strong>informational sector</strong>. The name is the sector convention of <em>Reserved Letters Conventions</em>: the glyph $\Psi$ labels the sector in $\mathbb B_\Psi$ and in $\tilde Q_\Psi$. The complementary anti-Hermitian subspace $\mathbb B_\Phi=\{Q\in\mathbb B:Q^*=-Q\}$ is the material sector, treated in <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>. Throughout this series the two phrases <em>Hermitian subspace</em> and <em>informational sector</em> denote the same object.</p>
 <p>The convention of the algebra is that of <em>The Plain Bilinear Product</em> and <em>The Biquaternion Algebra as a JB-Algebra</em>. Thus
 $$
 \mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H,\qquad
@@ -160,6 +173,47 @@ $$
 $$
 The determinant vanishes exactly on the pure boundary.</p>
 <p><em>Proof.</em> The characteristic polynomial of the matrix display is $\lambda^2-\lambda+\det\tilde\rho$. Evaluating $\tilde\rho^2-\tilde\rho=-\det\tilde\rho\,e_t$ at $e_t$ and applying $2\mathrm{Sc}$ gives $2\mathrm{Sc}(\tilde\rho^2)-1=-2\det\tilde\rho$; the displayed value of $\det\tilde\rho$ follows from the eigenvalues $p_\pm$.</p>
+<p><strong>The four strata of the state space.</strong> Write $B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2$. On the Hermitian slice $\tilde Q=q_t e_t+i\vec q'\cdot\mathbf e$, one has $N(\tilde Q)=q_t^2-|\vec q'|^2$ and $B^2(\tilde Q)=-|\vec q'|^2$. The four strata of <em>Introduction to the Four Strata of Regularity and Radiality</em> therefore restrict to
+$$
+\Sigma_{00}\cap\mathbb B_\Psi=\{0\},\qquad
+\Sigma_{01}\cap\mathbb B_\Psi=\{q_t^2=|\vec q'|^2,\ q_t\ne0\},
+$$
+$$
+\Sigma_{10}\cap\mathbb B_\Psi=\mathbb R^\times e_t,\qquad
+\Sigma_{11}\cap\mathbb B_\Psi=\{q_t^2\ne|\vec q'|^2,\ \vec q'\ne0\},
+$$
+the apex, the light cone minus the apex (the scaled idempotents), the punctured time axis (the scaled unipotents) and the complement of the time axis and the light cone (the apotents). On the normalised state set $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$, $|\vec r|\le1$, the strata are the purity cells:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>state</th>
+<th>condition</th>
+<th>stratum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pure boundary</td>
+<td>$|\vec r|=1$</td>
+<td>$\Sigma_{01}\cap\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>maximally mixed</td>
+<td>$\vec r=0$ ($\tilde\rho=e_t/2$)</td>
+<td>$\Sigma_{10}\cap\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>generic mixed</td>
+<td>$0&lt;|\vec r|&lt;1$</td>
+<td>$\Sigma_{11}\cap\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>—</td>
+<td>no normalised state</td>
+<td>$\Sigma_{00}\cap\mathbb B_\Psi=\{0\}$</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="entropy">Entropy</h2>
 <p><strong>Definition.</strong> The <strong>von Neumann entropy</strong> of a state is
 $$

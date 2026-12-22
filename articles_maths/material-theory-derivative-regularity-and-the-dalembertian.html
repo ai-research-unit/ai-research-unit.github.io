@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Derivative, Regularity and the d&#x27;Alembertian in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternionic Cauchy–Riemann operator on the material slice carries the real coordinate in its imaginary scalar coefficient and the spatial…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-derivative-regularity-and-the-dalembertian-in-the-material-sector"><strong>The Derivative, Regularity and the d'Alembertian in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternionic Cauchy–Riemann operator $\tilde\nabla_\Phi$ on the material slice carries the real coordinate $r'_t$ in its imaginary scalar coefficient and the spatial coordinates $\vec r$ in its vector coefficient. Its norm square is the scalar second-order operator $\Box_\Phi$, whose principal symbols on the four real slices have the inertias met in the corpus. This article fixes the material coordinates, restricts $\tilde\nabla_\Phi$ and $\Box_\Phi$ to them, states the regularity equations, and gives the characteristic set and the d'Alembertian on the material sector together with the informational comparison.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>biquaternion analysis on the four slices</td>
+<td><a href="biquaternion-analysis.html">Biquaternion Analysis</a></td>
+</tr>
+<tr>
+<td>regular functions</td>
+<td><a href="biquaternion-regular-functions.html">Biquaternion Regular Functions</a></td>
+</tr>
+<tr>
+<td>the first-order root of the d'Alembertian</td>
+<td><a href="the-first-order-root-of-the-biquaternion-d-alembertian.html">The First-Order Root of the Biquaternion d'Alembertian</a></td>
+</tr>
+<tr>
+<td>the symbol of a differential operator</td>
+<td><a href="the-fourier-transform-and-the-symbol-of-a-differential-operator.html">The Fourier Transform and the Symbol of a Differential Operator</a></td>
+</tr>
+<tr>
+<td>the operator and calculus conventions</td>
+<td><a href="operator-and-calculus-conventions.html">Operator and Calculus Conventions</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="material-coordinates">Material Coordinates</h2>
+<p>Write the material coordinate as $R_t=i r'_t$, $R_k=r_k$ ($k=x,y,z$), and the material element as
+$$
+R=i r'_t e_t+\vec r,\qquad r'_t\in\mathbb{R},\ \vec r\in\mathbb{R}^3 .
+$$
+Equivalently $R_t=i r'_t$ and $R_k=r_k$ in the general notation $\tilde Q=Q_te_t+\sum_k Q_k\vec e_k$. The coordinate $Q_t$ is purely imaginary on the slice; the three $Q_k$ are real. The differential operators satisfy
+$$
+\frac{\partial}{\partial R_t}=-i\frac{\partial}{\partial r'_t},\qquad
+\frac{\partial}{\partial R_k}=\frac{\partial}{\partial r_k},\qquad
+\frac{\partial^2}{\partial R_t^2}=-\frac{\partial^2}{\partial r'_t{}^2}.
+$$
+The complementary choice, $R_t$ real and $R_k$ imaginary, is the informational slice; the four choices of reality type are compared in the inertia table below.</p>
+<h2 id="the-gradient-and-the-dalembertian">The Gradient and the d'Alembertian</h2>
+<p>The Cauchy–Riemann operator and its natural conjugate on the four-dimensional real slice are
+$$
+\tilde\nabla_\Phi=\sum_\mu e_\mu\frac{\partial}{\partial R_\mu}=e_t\frac{\partial}{\partial R_t}+\sum_k\vec e_k\frac{\partial}{\partial R_k},\qquad
+(\tilde\nabla_\Phi)^{\natural}=e_t\frac{\partial}{\partial R_t}-\sum_k\vec e_k\frac{\partial}{\partial R_k},
+$$
+with $\varepsilon=(1,-1,-1,-1)$ as in the general conventions. The partial derivatives commute, and the two norm squares agree:
+$$
+\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\sum_\mu\frac{\partial^2}{\partial R_\mu^2}=\frac{\partial^2}{\partial R_t^2}+\Delta_\Phi,
+$$
+where $\Delta_\Phi=\sum_k\partial^2/\partial R_k^2$. On the material slice this is
+$$
+\Box_\Phi=-\frac{\partial^2}{\partial r'_t{}^2}+\frac{\partial^2}{\partial r_x^2}+\frac{\partial^2}{\partial r_y^2}+\frac{\partial^2}{\partial r_z^2}=-\frac{\partial^2}{\partial r'_t{}^2}+\Delta,
+$$
+the massless wave operator in the $(1,3)$ convention with the time coordinate $r'_t$ and the spatial Laplacian $\Delta$. The plain bilinear norm $\tilde\nabla_\Phi^2=\partial^2/\partial R_t^2-\Delta_\Phi$ is a different operator and is not the d'Alembertian; on the material slice it reads $-\partial^2/\partial r'_t{}^2-\Delta$.</p>
+<h2 id="regularity">Regularity</h2>
+<p>A biquaternion-valued function $\Xi=fe_t+\vec F$ on a domain of the material slice is regular, or monogenic, when $\tilde\nabla_\Phi\Xi=0$. Writing out the left multiplication gives the four first-order equations
+$$
+\frac{\partial f}{\partial R_t}-\operatorname{div}\vec F=0,\qquad
+\frac{\partial\vec F}{\partial R_t}+\operatorname{grad}f+\operatorname{rot}\vec F=0 .
+$$
+On the material slice, with $R_t=i r'_t$ and $\partial/\partial R_t=-i\partial/\partial r'_t$,
+$$
+-i\frac{\partial f}{\partial r'_t}=\operatorname{div}\vec F,\qquad
+-i\frac{\partial\vec F}{\partial r'_t}=-\operatorname{grad}f-\operatorname{rot}\vec F .
+$$
+The coefficient $\Xi$ is not required to lie in a fixed subspace of values beyond being a field on the slice; the equations are the Cauchy–Riemann system of the slice. Applying $(\tilde\nabla_\Phi)^{\natural}$ gives $\Box_\Phi\Xi=0$, so every regular function is harmonic for $\Box_\Phi$.</p>
+<h2 id="the-symbol-and-the-characteristic-set">The Symbol and the Characteristic Set</h2>
+<p>On a plane wave $\exp\bigl(i(q_0r'_t-\vec q\cdot\vec r)\bigr)$ the substitutions $\partial/\partial R_t\mapsto q_0$ and $\partial/\partial R_k\mapsto-iq_k$ give the symbol of the gradient as left multiplication by
+$$
+\tilde K=q_0e_t-i\vec q,\qquad \tilde K^{\natural}=q_0e_t+i\vec q .
+$$
+Its quaternionic norm is
+$$
+N(\tilde K)=\tilde K^{\natural}\tilde K=\bigl(q_0^2-|\vec q|^2\bigr)e_t,\qquad
+N(\tilde K^{\natural})=N(\tilde K),\qquad
+\tilde K^{\natural}\tilde K=\tilde K\tilde K^{\natural}.
+$$
+The symbol of $\Box_\Phi$ is $N(\tilde K)=q_0^2-|\vec q|^2$, the symbol of $-\partial_{r'_t}^2+\Delta$; the symbol of the plain gradient square is $\tilde K^2=(q_0^2+|\vec q|^2)e_t-2iq_0\vec q$, not scalar in the vector part and equal to the operator $\tilde\nabla_\Phi^2$ on waves. The characteristic set of $\Box_\Phi$ on the material slice is the quadric
+$$
+\operatorname{Char}(\Box_\Phi)=\{(q_0,\vec q):q_0^2-|\vec q|^2=0\},
+$$
+the null cone of the quaternionic norm in the frequency variables, of inertia $(1,3)$ as a quadratic form in $(q_0,\vec q)$. At a non-zero point of the cone the symbol $\tilde K$ is a zero divisor, so the plane-wave map $\Xi\mapsto\tilde K\Xi$ is not invertible there; off the cone $\tilde K$ is invertible with inverse $\tilde K^{\natural}/N(\tilde K)$ and the map is invertible. This is the same cone as the material null cone of article 2, now in the dual variables; the characteristic set of the d'Alembertian is not a separate object.</p>
+<h2 id="the-inertia-on-the-four-slices">The Inertia on the Four Slices</h2>
+<p>The d'Alembertian and the characteristic quadric on the four real slices are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>slice</th>
+<th>coordinates</th>
+<th>$\Box_\Phi$</th>
+<th>inertia of $\Box_\Phi$</th>
+<th>characteristic quadric</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>material</td>
+<td>$R_t=ir'_t$, $R_k=r_k$</td>
+<td>$-\partial_{r'_t}^2+\Delta$</td>
+<td>$(3,1)$</td>
+<td>$q_0^2-\lvert\vec q\rvert^2=0$</td>
+</tr>
+<tr>
+<td>informational</td>
+<td>$R_t=t$, $R_k=ir_k$</td>
+<td>$\partial_t^2-\Delta$</td>
+<td>$(1,3)$</td>
+<td>$q_0^2-\lvert\vec q\rvert^2=0$</td>
+</tr>
+<tr>
+<td>complex (all $R_\mu$ real)</td>
+<td>$R_\mu=x_\mu$</td>
+<td>$\sum_\mu\partial_{x_\mu}^2$</td>
+<td>$(4,0)$</td>
+<td>$\sum_\mu q_\mu^2=0$</td>
+</tr>
+<tr>
+<td>split (all $R_\mu$ imaginary)</td>
+<td>$R_\mu=i x'_\mu$</td>
+<td>$-\sum_\mu\partial_{{x'}_\mu}^2$</td>
+<td>$(0,4)$</td>
+<td>$\sum_\mu q_\mu^2=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The characteristic quadric is the same in the material and informational rows because it is the norm of the symbol; the two rows differ by which two real coordinates are chosen as time and space, i.e. by the inertia of the operator. On the complex and split slices the inertia is definite and the characteristic set has only the origin.</p>
+<h2 id="limits">Limits</h2>
+<p>The analysis is the biquaternion analysis of the corpus; no physical field equation is assumed, and the name "d'Alembertian" is the name of the operator $\Box_\Phi$, not a postulate of a wave equation. The plane waves are used as symbols only. The Fourier transform of the material fields is treated in article 8; the first-order root of $\Box_\Phi-m^2$ is treated in <a href="the-first-order-root-of-the-biquaternion-d-alembertian.html">The First-Order Root of the Biquaternion d'Alembertian</a>, where the algebra is shown to admit the factorisation and not a single square.</p>
+<h2 id="summary">Summary</h2>
+<p>On the material slice $R_t=ir'_t$, $R_k=r_k$, the Cauchy–Riemann operator is $\tilde\nabla_\Phi=e_t\partial_{R_t}+\sum\vec e_k\partial_{R_k}$, the d'Alembertian is $\Box_\Phi=-\partial_{r'_t}^2+\Delta$, and the plain square is $\tilde\nabla_\Phi^2=-\partial_{r'_t}^2-\Delta$. Regularity $\tilde\nabla_\Phi\Xi=0$ gives the Cauchy–Riemann system $-i\partial_{r'_t}f=\operatorname{div}\vec F$ and $-i\partial_{r'_t}\vec F=-\operatorname{grad}f-\operatorname{rot}\vec F$. The symbol is $\tilde K=q_0-i\vec q$ with norm $q_0^2-|\vec q|^2$; the characteristic set is the null cone, where $\tilde K$ is a zero divisor.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$R_t=ir'_t$, $R_k=r_k$</td>
+<td>material coordinates</td>
+</tr>
+<tr>
+<td>$\tilde\nabla_\Phi$</td>
+<td>$e_t\partial_{R_t}+\sum_k\vec e_k\partial_{R_k}$</td>
+</tr>
+<tr>
+<td>$\Box_\Phi$</td>
+<td>$\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=-\partial_{r'_t}^2+\Delta$</td>
+</tr>
+<tr>
+<td>$\tilde K$</td>
+<td>symbol $q_0e_t-i\vec q$</td>
+</tr>
+<tr>
+<td>$\operatorname{Char}(\Box_\Phi)$</td>
+<td>$\{q_0^2-\lvert\vec q\rvert^2=0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-analysis.html">Biquaternion Analysis</a>. The gradient, the d'Alembertian and the slices.</li>
+<li><a href="biquaternion-regular-functions.html">Biquaternion Regular Functions</a>. Regularity and the Cauchy–Riemann system.</li>
+<li><a href="the-first-order-root-of-the-biquaternion-d-alembertian.html">The First-Order Root of the Biquaternion d'Alembertian</a>. Factorization versus single square.</li>
+<li><a href="the-fourier-transform-and-the-symbol-of-a-differential-operator.html">The Fourier Transform and the Symbol of a Differential Operator</a>. The symbol calculus.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

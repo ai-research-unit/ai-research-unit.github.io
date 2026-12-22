@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Topology of the Null Cone in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The material null cone is a double cone in with apex. This article records its decomposition, its link, its homotopy type and the components of its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-topology-of-the-null-cone-in-the-material-sector"><strong>The Topology of the Null Cone in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material null cone is
+$$
+\mathcal{N}_\Phi=\{X=ip_0e_t+\vec p\in\mathbb{B}_\Phi:\ N(X)=0\}
+=\{X:\ p_0^2=|\vec p|^2\},
+$$
+a double cone in $\mathbb{R}^4$ with apex $0$. This article records its decomposition, its link, its homotopy type and the components of its complement.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the topology of the zero-divisor cone</td>
+<td><a href="the-topology-of-the-zero-divisor-cone.html">The Topology of the Zero-Divisor Cone</a></td>
+</tr>
+<tr>
+<td>the topology of the quaternion null cone</td>
+<td><a href="the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html">The Topology of the P-Null Cone of the Quaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the strata of the material slice</td>
+<td><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-cone-minus-the-apex">The Cone Minus the Apex</h2>
+<p>Write $X=ip_0e_t+\vec p$. On $\mathcal{N}_\Phi$ one has $p_0^2=|\vec p|^2$. The map
+$$
+S^2\times\mathbb{R}_{&gt;0}\times\{\pm1\}\longrightarrow\mathcal{N}_\Phi\setminus\{0\},
+\qquad
+(\vec n,\lambda,\epsilon)\longmapsto\epsilon\lambda\bigl(ie_t+\vec n\bigr)
+$$
+is a homeomorphism. The inverse sends $X$ with $\vec p\neq0$ to $(\vec p/|\vec p|,\ |p_0|,\ \operatorname{sgn}p_0)$. The two signs of $\epsilon$ give the future sheet $p_0&gt;0$ and the past sheet $p_0&lt;0$; they meet only at the apex.</p>
+<h2 id="the-link">The Link</h2>
+<p>The link of the cone is its intersection with the Euclidean unit sphere $S^3$:
+$$
+L=\mathcal{N}_\Phi\cap S^3
+=\bigl\{\tfrac1{\sqrt2}(ie_t+\vec n):\vec n\in S^2\bigr\}
+\;\sqcup\;
+\bigl\{-\tfrac1{\sqrt2}(ie_t+\vec n):\vec n\in S^2\bigr\}.
+$$
+The link is two disjoint two-spheres exchanged by the antipodal map of $S^3$. The cone is the cone on its link, so the punctured cone is homeomorphic to $\mathbb{R}_{&gt;0}\times L$; the apex is the unique point where the two components of the link collapse together.</p>
+<h2 id="homotopy-and-homology">Homotopy and Homology</h2>
+<p>The cone $\mathcal{N}_\Phi$ is contractible by the radial homotopy $X\mapsto(1-s)X$. The punctured cone $\mathcal{N}_\Phi\setminus\{0\}$ has the homotopy type of $S^2\sqcup S^2$; its reduced homology is $\mathbb{Z}^2$ in degree $2$ and zero elsewhere, and $\pi_0$ is a two-point set, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the only singular point: the gradient of $N$ is $(-2p_0,2\vec p)$, which vanishes at $0$ only on the cone.</p>
+<h2 id="the-complement">The Complement</h2>
+<p>The complement $\mathbb{B}_\Phi\setminus\mathcal{N}_\Phi$ is the set $N\neq0$. Since $N=-p_0^2+|\vec p|^2$, it has three connected components: the spacelike region $N&gt;0$ (connected), and the two timelike regions $N&lt;0$ with $p_0&gt;0$ and $p_0&lt;0$. The punctured complement of the apex in the slice has one component, since the two null sheets can be passed around through the spacelike region.</p>
+<h2 id="limits">Limits</h2>
+<p>The topology is that of the real slice as a subset of $\mathbb{R}^4$ with the Euclidean metric. No Lorentzian metric, no physical time and no causal interpretation is used; the words future, past and spacelike are names of the signs of $p_0$ and $N$.</p>
+<h2 id="summary">Summary</h2>
+<p>The material null cone is a double cone in $\mathbb{R}^4$. Its punctured part is $S^2\times\mathbb{R}_{&gt;0}\times\{\pm1\}$, its link is two disjoint two-spheres, and its puncture has the homotopy type of $S^2\sqcup S^2$. The apex is the unique singular point, and the complement has three components.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{N}_\Phi$</td>
+<td>the material null cone $\{N=0\}\subset\mathbb{B}_\Phi$</td>
+</tr>
+<tr>
+<td>$L$</td>
+<td>the link $\mathcal{N}_\Phi\cap S^3$</td>
+</tr>
+<tr>
+<td>$S^2$</td>
+<td>the direction sphere of $\vec p$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-topology-of-the-zero-divisor-cone.html">The Topology of the Zero-Divisor Cone</a>. The ambient cone and its link $S^2\times S^3$.</li>
+<li><a href="the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html">The Topology of the P-Null Cone of the Quaternion Algebra</a>. The quaternion analogue.</li>
+<li><a href="material-theory-non-regular-radial-stratum.html">The Non-Regular Radial Stratum in the Material Sector</a>. The cone as an algebraic stratum.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

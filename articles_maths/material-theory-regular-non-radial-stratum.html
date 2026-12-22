@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regular Non-Radial Stratum in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The regular non-radial stratum is the punctured imaginary scalar line: It has real dimension one and two connected components, the positive and negative…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regular-non-radial-stratum-in-the-material-sector"><strong>The Regular Non-Radial Stratum in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The regular non-radial stratum is the punctured imaginary scalar line:
+$$
+\Sigma_{10}=\{X=ip_0e_t+\vec p\in\mathbb{B}_\Phi:\ N(X)\neq0,\ \vec p=0\}
+=\{ip_0e_t:\ p_0\in\mathbb{R}^{\times}\}.
+$$
+It has real dimension one and two connected components, the positive and negative half-lines.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the regular non-radial cell</td>
+<td><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a></td>
+</tr>
+<tr>
+<td>the radial split of the material slice</td>
+<td><a href="the-spin-one-anti-hermitian-subspace-and-the-radial-split.html">The Spin-One Anti-Hermitian Subspace and the Radial Split</a></td>
+</tr>
+<tr>
+<td>the regular and radial strata</td>
+<td><a href="the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata</a></td>
+</tr>
+<tr>
+<td>the eigenvalue decomposition</td>
+<td><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-line-and-its-spectrum">The Line and Its Spectrum</h2>
+<p>For $X=ip_0e_t$ one has
+$$
+N(X)=-p_0^2,\qquad B^2(X)=0,\qquad H(X)=p_0^2.
+$$
+The element is invertible exactly when $p_0\neq0$, with
+$$
+X^{-1}=-\frac{i}{p_0}e_t.
+$$
+The characteristic polynomial has the double root
+$$
+\eta_+=\eta_-=ip_0.
+$$
+The element is $ip_0$ times the identity $e_t$; its potency is $1/(ip_0)$. No non-zero complex multiple is nilpotent or idempotent: the spectrum is non-zero and the element is semisimple, with a repeated root.</p>
+<h2 id="the-double-eigenvalue">The Double Eigenvalue</h2>
+<p>The eigenvalue formula $\eta_\pm=i(p_0\pm|\vec p|)$ collapses on $\Sigma_{10}$ because $|\vec p|=0$: the two roots coincide. The two spectral modes of the regular radial cell become one, and the element lies in the centre $\mathbb{C}e_t$ of the algebra. The central line is fixed by the vector conjugations and is the kernel of the antisymmetric plain product: $[X,Y]=0$ for every $Y$ when $X$ is central.</p>
+<h2 id="orbits-and-boundary">Orbits and Boundary</h2>
+<p>The congruence action fixes the line pointwise up to a scalar:
+$$
+\mathrm{Sd}_Q(ip_0e_t)=Q(ip_0e_t)Q^*=ip_0\,N(Q)\,e_t,
+$$
+which is the identity on the line when $|N(Q)|=1$ and $Q$ lies on a real slice, and rotates nothing. The two half-lines are the two signs of $p_0$. The boundary in $\mathbb{B}_\Phi$ is the single point $0$:
+$$
+\partial\Sigma_{10}=\{0\},\qquad \overline{\Sigma_{10}}=\Sigma_{10}\cup\{0\}.
+$$</p>
+<h2 id="limits">Limits</h2>
+<p>The article describes the cell algebraically. It does not identify the parameter $p_0$ with an energy, a rest frame, a mass or a time; those readings belong to the physics articles and are not used here.</p>
+<h2 id="summary">Summary</h2>
+<p>$\Sigma_{10}$ is the punctured line $i\mathbb{R}^{\times}e_t$, of dimension one and two components. Every point is invertible with $N=-p_0^2$, $H=p_0^2$, $B^2=0$ and inverse $-ip_0^{-1}e_t$. The two eigenvalues coincide at $ip_0$, the element is central and its congruence orbit is a point.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>the regular non-radial stratum</td>
+</tr>
+<tr>
+<td>$B^2$</td>
+<td>the coefficient sum $Q_x^2+Q_y^2+Q_z^2$; $0$ on the line</td>
+</tr>
+<tr>
+<td>$\eta_\pm$</td>
+<td>the collapsed pair $ip_0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>. The partition and the other three cells.</li>
+<li><a href="material-theory-regular-radial-stratum.html">The Regular Radial Stratum in the Material Sector</a>. The open dense cell.</li>
+<li><a href="material-theory-non-regular-non-radial-stratum.html">The Non-Regular Non-Radial Stratum in the Material Sector</a>. The origin removed from the line.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

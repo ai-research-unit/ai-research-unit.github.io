@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="biquaternion-registers-tensor-products-partial-trace-and-entanglement"><strong>Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>Two biquaternion systems compose over the complex scalars, not as another biquaternion algebra. This article fixes the register algebra, the auxiliary module on which its matrix image acts, the four Bell idempotents and the sign condition that selects them, the partial trace, and the pure-state entanglement measures. States are elements of the Hermitian slice of the register algebra; module vectors are used only as auxiliary amplitude representatives. It is the algebraic source of the two-factor calculations used in the later articles on entropy inequalities, protocols and channels.</p>
+<p>Two biquaternion systems compose over the complex scalars, not as another biquaternion algebra. This article fixes the register algebra, the auxiliary module on which its matrix image acts, the four Bell idempotents and the sign condition that selects them, the partial trace, and the pure-state entanglement measures. States are elements of the Hermitian slice of the register algebra (in the single-factor algebra $\mathbb B_\Psi$ is also named the informational sector); module vectors are used only as auxiliary amplitude representatives. It is the algebraic source of the two-factor calculations used in the later articles on entropy inequalities, protocols and channels.</p>
 <p>The convention is that of <em>Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</em>. The complex tensor product is written
 $$
 \mathbb B^{\otimes_{\mathbb C}2}=\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C),
@@ -92,6 +92,19 @@ $$
 S^{\otimes n}=(\mathbb C^2)^{\otimes n}\cong\mathbb C^{2^n}.
 $$
 The algebra is simple, so it has no non-trivial two-sided ideal and no decomposition into sector summands. It is not a biquaternion algebra for $n\ge2$ because its degree is $2^n$, not $2$.</p>
+<p><strong>The Hermitian slice of the register algebra.</strong> On $\mathbb B^{\otimes_{\mathbb C}n}$ the total star has fixed space
+$$
+\bigl(\mathbb B^{\otimes_{\mathbb C}n}\bigr)_\Psi
+ =\mathrm{Herm}\bigl(M_{2^n}(\mathbb C)\bigr),
+$$
+the Hermitian $2^n\times2^n$ matrices. Since $\mathbb B_\Psi=\mathrm{Herm}(M_2(\mathbb C))$, the real tensor power embeds in this fixed space, and the two real dimensions agree:
+$$
+\bigl(\mathbb B^{\otimes_{\mathbb C}n}\bigr)_\Psi
+ =\mathbb B_\Psi^{\otimes_{\mathbb R}n},
+\qquad
+\dim_{\mathbb R}=4^n=\dim_{\mathbb R}\mathrm{Herm}\bigl(M_{2^n}(\mathbb C)\bigr).
+$$
+Thus the state space of $n$ registers is exactly the $n$-fold real tensor power of the single-factor Hermitian slice. The algebra $M_{2^n}(\mathbb C)$ is its complexification; it carries one global star and no per-factor sector label.</p>
 <p><strong>The total and partial stars.</strong> The <strong>total star</strong> is
 $$
 \sigma_{\mathrm{tot}}={}^{*}\otimes\cdots\otimes{}^{*}.
@@ -116,7 +129,7 @@ cut the real algebra into two summands. On the complex tensor product $\mathsf J
 <p>The algebra $\mathbb B\cong M_2(\mathbb C)$ is simple and has a unique irreducible module, the two-dimensional complex module $S\cong\mathbb C^2$. Every finite-dimensional $\mathbb B$-module is a direct sum of copies of $S$, so its complex dimension is even. Hence no three-dimensional complex module exists: a qutrit cannot be the defining carrier of a single biquaternion algebra.</p>
 <p>A three-level system can appear only inside a larger matrix algebra or as a subalgebra or projected sector of a tensor power, such as $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$, and not as a fundamental module of $\mathbb B$ itself. This is the finite-dimensional boundary of the framework, and it is why the finite-dimensional information theory of $\mathbb B$ is a two-level theory with multi-factor registers rather than a theory of arbitrary $d$-level carriers.</p>
 <h2 id="two-factor-states-and-bell-idempotents">Two-Factor States and Bell Idempotents</h2>
-<p><strong>Definition.</strong> A <strong>two-factor state</strong> is an element $\tilde\rho\in(\mathbb B\otimes_{\mathbb C}\mathbb B)_\Psi$ that is positive and satisfies
+<p><strong>Definition.</strong> A <strong>two-factor state</strong> is an element $\tilde\rho\in(\mathbb B\otimes_{\mathbb C}\mathbb B)_\Psi=\mathbb B_\Psi\otimes_{\mathbb R}\mathbb B_\Psi$ that is positive and satisfies
 $$
 4\,\mathrm{Sc}(\tilde\rho)=1.
 $$
@@ -236,7 +249,7 @@ The mutual information is therefore twice the entropic entanglement.</p>
 <li><a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a>. The algebra, the stars, the corners and the central involution.</li>
 <li><a href="registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html">Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</a>. The reduction and its blindness.</li>
 <li><a href="the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square</a>. Concurrence and the alternating form.</li>
-<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>. Entropy and relative entropy for the reductions.</li>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. Entropy and relative entropy for the reductions.</li>
 <li><a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>. The inequalities that use the mutual information defined here.</li>
 </ul>
       </div>

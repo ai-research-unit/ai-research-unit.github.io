@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fourier Transform and Plancherel in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="On the material slice the coordinates are four real variables, the Euclidean positive form is, and the characteristic set of the wave operator is the null…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fourier-transform-and-plancherel-in-the-material-sector"><strong>The Fourier Transform and Plancherel in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On the material slice the coordinates $(r'_t,\vec r)$ are four real variables, the Euclidean positive form is $H(X)=p_0^2+|\vec p|^2$, and the characteristic set of the wave operator is the null cone of $N$. The scalar Fourier transform of a biquaternion-valued function is an ordinary four-dimensional Fourier transform coefficient by coefficient, and Plancherel holds for the positive form; but a multiplier by a biquaternion symbol is not invertible on the degenerate set $\{N(S(\zeta))=0\}$, and inversion there needs the Peirce idempotents rather than a scalar reciprocal. This article states the transform, the Plancherel theorem, the symbol calculus, the degenerate set and the two halves of the algebra, and the inversion on the degenerate set.</p>
+<p>The lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Fourier transform and the symbol</td>
+<td><a href="the-fourier-transform-and-the-symbol-of-a-differential-operator.html">The Fourier Transform and the Symbol of a Differential Operator</a></td>
+</tr>
+<tr>
+<td>the Plancherel theorem</td>
+<td><a href="the-plancherel-theorem.html">The Plancherel Theorem</a></td>
+</tr>
+<tr>
+<td>Fourier inversion on the degenerate set</td>
+<td><a href="biquaternion-fourier-inversion-on-the-degenerate-set.html">Biquaternion Fourier Inversion on the Degenerate Set: Peirce Coordinates and the Exponential</a></td>
+</tr>
+<tr>
+<td>poles, tails and the degenerate set</td>
+<td><a href="inversion-of-the-biquaternion-fourier-transform-poles-tails-and-the-degenerate-set.html">Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set</a></td>
+</tr>
+<tr>
+<td>the three kernel placements</td>
+<td><a href="three-kernel-placements-of-the-biquaternion-fourier-transform.html">The Three Kernel Placements of the Biquaternion Fourier Transform</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-transform-on-the-material-slice">The Transform on the Material Slice</h2>
+<p>Identify the material slice with $\mathbb{R}^4$ by $R=i r'_t e_t+\vec r\mapsto(r'_t,\vec r)$, and put $\zeta=(q_0,\vec q)\in\mathbb{R}^4$ for the dual variables. For an integrable biquaternion-valued function $f$ on the slice define
+$$
+\hat f(\zeta)=\int_{\mathbb{R}^4}e^{-2\pi i(q_0 r'_t-\vec q\cdot\vec r)}f(r'_t,\vec r)\,dr'_t\,d^3r ,
+$$
+with the scalar kernel. Since the kernel is scalar it is central, so the left, right and two-sided placements coincide; there is no placement ambiguity. The inversion is
+$$
+f(R)=\int_{\mathbb{R}^4}e^{2\pi i(q_0 r'_t-\vec q\cdot\vec r)}\hat f(\zeta)\,d\zeta_0\,d^3q
+$$
+on functions for which the right-hand side converges.</p>
+<h2 id="plancherel-for-the-positive-form">Plancherel for the Positive Form</h2>
+<p>The positive form of the slice,
+$$
+H(X)=p_0^2+|\vec p|^2=|X_t|^2+|X_x|^2+|X_y|^2+|X_z|^2,
+$$
+is the Euclidean modulus of the coefficient vector. With respect to it the scalar-kernel transform is an isometry:
+$$
+\int_{\mathbb{R}^4}H(f)\,dr'_t\,d^3r=\int_{\mathbb{R}^4}H(\hat f)\,dq_0\,d^3q,
+$$
+and in bilinear form
+$$
+\int_{\mathbb{R}^4}H(f,g)=\int_{\mathbb{R}^4}H(\hat f,\hat g).
+$$
+This is Plancherel's theorem coefficient by coefficient, the positive form being the same on the value and on the transform side. The algebraic norm $N$ is not a positive form and does not enter the Plancherel identity; it enters through the symbol below.</p>
+<h2 id="symbols-and-the-degenerate-set">Symbols and the Degenerate Set</h2>
+<p>For a constant-coefficient operator $P(D)$ with biquaternion coefficients, the left placement of the kernel gives $\widehat{Pf}=S_P(\zeta)\,\hat f(\zeta)$, where $S_P(\zeta)$ is the symbol. Since multiplication by $S$ on the left is the real-linear map $L_S:Q\mapsto SQ$ of $\mathbb{R}^8$, the multiplier is invertible at $\zeta$ exactly when $S(\zeta)$ is invertible as an element, which holds exactly when $N(S(\zeta))\neq0$. The <strong>degenerate set</strong> is
+$$
+Z=\{\zeta\in\mathbb{R}^4:N(S_P(\zeta))=0\},
+$$
+and
+$$
+\operatorname{rank}L_S=
+\begin{cases}
+8, &amp; N(S)\neq0,\\
+4, &amp; N(S)=0,\ S\neq0,\\
+0, &amp; S=0 .
+\end{cases}
+$$
+For the wave operator $P=\Box_\Phi$ the symbol is $q_0^2-|\vec q|^2$ times $e_t$, and
+$$
+Z=\{(q_0,\vec q):q_0^2-|\vec q|^2=0\},
+$$
+the characteristic cone of article 7, which on the material slice is the null cone of $N$ in the frequency variables. At $\zeta\in Z$ with $S(\zeta)\neq0$ the equation $S(\zeta)\hat f(\zeta)=\hat g(\zeta)$ has solutions only when $\hat g(\zeta)$ lies in the four-dimensional image of $L_S$, and the solution is determined only modulo the four-dimensional kernel; Plancherel in the naive form $S^{-1}$ cannot be applied at those frequencies.</p>
+<h2 id="the-two-halves-of-the-degenerate-set">The Two Halves of the Degenerate Set</h2>
+<p>For a non-zero element $\sigma$ with $N(\sigma)=0$ exactly one of the following holds:
+- $\sigma_t\neq0$ and $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}$ a non-zero idempotent of $\mathbb{B}$;
+- $\sigma_t=0$ and $\sigma^2=0$.</p>
+<p>For the wave symbol $S(\zeta)=e_t(q_0^2-|\vec q|^2)$ the symbol vanishes identically on $Z$, and the multiplier is the zero map there. For the first-order gradient symbol $\tilde K=q_0e_t-i\vec q$, a non-zero point of the cone has scalar part $q_0$, and $q_0=0$ forces $\vec q=0$; so every non-zero null gradient symbol has $q_0\neq0$ and is of idempotent type, the frequency-space form of the statement of article 6 that the material slice meets only the idempotent-type stratum of the zero-divisor cone.</p>
+<h2 id="inversion-on-the-degenerate-set">Inversion on the Degenerate Set</h2>
+<p>At $\sigma\neq0$ with $N(\sigma)=0$ the left multiplication has rank four, and its Moore–Penrose inverse exists and is left multiplication by an element built from the idempotent; $\sigma\sigma^+$ is the orthogonal projection onto $\operatorname{im}L_\sigma$ and $\sigma^+\sigma$ the orthogonal projection onto $\ker L_\sigma^\perp$. In the square-zero case $L_\sigma^2=0$ and the Drazin inverse vanishes; in the idempotent case the Drazin inverse is left multiplication by the idempotent divided by the scalar. In one frequency variable the reciprocal $\sigma^{-1}$ has no ordinary value on $Z$, but the kernel of the reciprocal has an element-valued residue expansion at a simple null point; in two or more variables the singular set has real codimension two and no such element-valued expansion exists. The Peirce coordinates $\tilde\Pi_{\mathrm{id},\pm\pm}$ are the frame in which these statements are written.</p>
+<p>The Plancherel theorem on the degenerate set is therefore not the identity for the algebraic inverse, which does not exist there; it is the identity for the positive form with the orthogonal projection replacing the inverse.</p>
+<h2 id="limits">Limits</h2>
+<p>The transform is the scalar-kernel Fourier transform on the material slice; quaternion-kernel transforms need the three-placement analysis and are not used here. Plancherel is stated for the positive form $H$; the algebraic norm $N$ is used only to locate the degenerate set and to phrase the rank drop. The inversion statements on the degenerate set are quoted from the Peirce-coordinate article; no new inversion theory is built. No physical field equation is imposed.</p>
+<h2 id="summary">Summary</h2>
+<p>On the material slice the scalar Fourier transform is coefficientwise and is an isometry for the positive form $H(X)=p_0^2+|\vec p|^2$. A biquaternion symbol $S(\zeta)$ is invertible exactly when $N(S(\zeta))\neq0$; its degenerate set is $Z=\{N(S)=0\}$, which for the wave operator is the characteristic cone. On $Z$ the rank of left multiplication drops from $8$ to $4$, the equation is solvable only on the image, and inversion uses the Moore–Penrose or Drazin element of the Peirce frame rather than a scalar reciprocal. The non-zero material symbols on the cone are of idempotent type.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\hat f(\zeta)$</td>
+<td>scalar-kernel Fourier transform on $(r'_t,\vec r)$</td>
+</tr>
+<tr>
+<td>$H(X)$</td>
+<td>positive form $p_0^2+\lvert\vec p\rvert^2$</td>
+</tr>
+<tr>
+<td>$S_P(\zeta)$</td>
+<td>symbol, left placement</td>
+</tr>
+<tr>
+<td>$Z$</td>
+<td>$\{N(S_P(\zeta))=0\}$, the degenerate set</td>
+</tr>
+<tr>
+<td>$\sigma^+,\sigma^D$</td>
+<td>Moore–Penrose and Drazin inverses of $L_\sigma$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fourier-transform-and-the-symbol-of-a-differential-operator.html">The Fourier Transform and the Symbol of a Differential Operator</a>. The symbol, the determinant and the rank values.</li>
+<li><a href="the-plancherel-theorem.html">The Plancherel Theorem</a>. Plancherel for the positive form.</li>
+<li><a href="biquaternion-fourier-inversion-on-the-degenerate-set.html">Biquaternion Fourier Inversion on the Degenerate Set: Peirce Coordinates and the Exponential</a>. Inversion inside the algebra.</li>
+<li><a href="inversion-of-the-biquaternion-fourier-transform-poles-tails-and-the-degenerate-set.html">Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set</a>. Residues and codimension.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
