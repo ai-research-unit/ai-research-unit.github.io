@@ -10,7 +10,7 @@
 ### 1. The two terms, and what they are built from
 
 $$
-m\frac{dv_{\imath}}{d\tau}=g\sum_{a}\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}q_{a}v_{\jmath},
+m\frac{dv_{\imath}}{d\tau}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}q_{a}v_{\jmath},
 \qquad
 \frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath}v_{\imath}A_{b,\imath}q_{c}.
 $$

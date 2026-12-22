@@ -18,7 +18,7 @@ $$
 \boxed{\;
 u_{\imath}=\frac{j_{\imath}}{\rho},\qquad
 m\frac{du_{\imath}}{d\tau}
-=q\,F_{\imath\jmath}u_\jmath+q_Z\,F_{Z,\imath\jmath}u_\jmath
+=q\,F_{\imath\jmath}u_{\jmath}+q_Z\,F_{Z,\imath\jmath}u_{\jmath}
 -\partial_{\imath} V_{\mathrm{eff}},\qquad
 V_{\mathrm{eff}}=V(H)+V_{\mathrm{grad}}(H)\;}
 $$
@@ -33,16 +33,16 @@ $$
 j_{\imath}=i\Bigl[H^\dagger D_{\imath} H-(D_{\imath} H)^\dagger H\Bigr],
 $$
 
-real by construction, with $D_\imath=\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath$. The density is $\rho=j_{0}$ and the trajectory four-velocity is
+real by construction, with $D_{\imath}=\partial_{\imath}+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath}$. The density is $\rho=j_{0}$ and the trajectory four-velocity is
 
 $$
-u_{\imath}=\frac{j_{\imath}}{\rho},\qquad u_\imath u_{\imath}=1.
+u_{\imath}=\frac{j_{\imath}}{\rho},\qquad u_{\imath} u_{\imath}=1.
 $$
 
 Differentiating along the worldline and using the scalar equation
 
 $$
-D_\imath D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0
+D_{\imath} D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0
 $$
 
 gives the force law below. The derivation is the scalar analogue of the parent guidance-equation derivation; the difference is that there is no Dirac current and therefore no spin transport equation.
@@ -53,8 +53,8 @@ The gauge part is the Lorentz force in the electroweak background:
 
 $$
 f_{\mathrm{gauge},\imath}
-=q\,F_{\imath\jmath}u_\jmath+q_Z\,F_{Z,\imath\jmath}u_\jmath
-+q_W\bigl(W_{+,\imath\jmath}u_\jmath\bigr)\,\text{(charge-changing part)},
+=q\,F_{\imath\jmath}u_{\jmath}+q_Z\,F_{Z,\imath\jmath}u_{\jmath}
++q_W\bigl(W_{+,\imath\jmath}u_{\jmath}\bigr)\,\text{(charge-changing part)},
 $$
 
 with $q$ the electric charge of the trajectory, $q_Z$ its neutral-current charge, and $F_{\imath\jmath}$, $F_{Z,\imath\jmath}$ the broken-basis curvatures. In the symmetric basis the same force is written with the $\mathrm{SU}(2)_L$ and hypercharge curvatures and the generator of the representation.
@@ -94,20 +94,20 @@ $$
 j_{\imath}=i\left[H^\dagger D_{\imath} H-(D_{\imath} H)^\dagger H\right],
 $$
 
-with $D_\imath H=\partial_\imath H+ig\tau_aW_{a,\imath} H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath H$ and $Y_{\mathrm{hch}}=\tfrac12$. The current is real and gauge invariant; it is the Noether current of the global phase transformation $H\to e^{i\alpha}H$, which is part of the gauge group and is conserved on shell by the scalar equation. The temporal component is the density $\rho=j_{0}$, and the trajectory four-velocity is defined by
+with $D_{\imath} H=\partial_{\imath} H+ig\tau_aW_{a,\imath} H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath} H$ and $Y_{\mathrm{hch}}=\tfrac12$. The current is real and gauge invariant; it is the Noether current of the global phase transformation $H\to e^{i\alpha}H$, which is part of the gauge group and is conserved on shell by the scalar equation. The temporal component is the density $\rho=j_{0}$, and the trajectory four-velocity is defined by
 
 $$
 u_{\imath}=\frac{j_{\imath}}{\rho},
 \qquad
-u_\imath u_{\imath}=1.
+u_{\imath} u_{\imath}=1.
 $$
 
-The normalization $u_\imath u_{\imath}=1$ requires $j_\imath j_{\imath}=\rho^2$, which holds for a positive lumi-like density in the guidance-equation construction; in the scalar model the current is timelike for a positive-frequency solution and vanishes in the vacuum. The trajectory is the integral curve of $u_{\imath}$; it is not a particle worldline in the sense of a quantized spin-half field, but the guidance-equation kinematic variable associated with the scalar density.
+The normalization $u_{\imath} u_{\imath}=1$ requires $j_{\imath} j_{\imath}=\rho^2$, which holds for a positive lumi-like density in the guidance-equation construction; in the scalar model the current is timelike for a positive-frequency solution and vanishes in the vacuum. The trajectory is the integral curve of $u_{\imath}$; it is not a particle worldline in the sense of a quantized spin-half field, but the guidance-equation kinematic variable associated with the scalar density.
 
 Differentiating $u_{\imath}$ along the worldline and using the scalar equation
 
 $$
-D_\imath D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0
+D_{\imath} D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0
 $$
 
 produces an acceleration with two contributions: the gauge Lorentz force from the connections and the gradient of the effective scalar potential. This is the derivation pattern of the parent guidance-equation article, with the Dirac current replaced by the scalar current and with no spin transport equation because there is no spin density. The scalar is a bosonic collective degree of freedom; its current has no spinor indices and no colour indices.
@@ -121,15 +121,15 @@ In the symmetric basis the gauge force on the scalar trajectory is
 $$
 f_{\mathrm{gauge},\imath}
 =g\,F_{a,\imath\jmath}J_{a,\jmath}
-+g_{\mathrm Y}\,B_{\imath\jmath}J_Y{}_\jmath,
++g_{\mathrm Y}\,B_{\imath\jmath}J_Y{}_{\jmath},
 $$
 
-where $J_{a,\jmath}$ and $J_Y{}_\jmath$ are the representation currents of the doublet. In the broken mass basis, where the photon and $Z$ are defined by
+where $J_{a,\jmath}$ and $J_Y{}_{\jmath}$ are the representation currents of the doublet. In the broken mass basis, where the photon and $Z$ are defined by
 
 $$
-A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,
+A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath},
 \qquad
-Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,
+Z_{\imath}=\cos\theta_W W_{3,\imath}-\sin\theta_W B_{\imath},
 $$
 
 the neutral force separates into an electromagnetic part with charge $q$ and coupling $e$, and a neutral-current part with coupling $g\cos\theta_W$ (or $g_Z=g/\cos\theta_W$ depending on the conventional normalization of the $Z$ current). The charged force involves $W_{\pm}$ and changes the charge of the scalar trajectory because the scalar doublet contains both charged and neutral components.
@@ -172,9 +172,9 @@ $$
 where $U(\xi)=\exp(i\xi_{a}\tau_a)$ is a gauge rotation and $\rho$ is the modulus. The kinetic term becomes
 
 $$
-(D_\imath H)^\dagger D_{\imath} H
-=\frac12(\partial_\imath\rho)^2
-+\frac{\rho^2}{8}\operatorname{tr}\left[(D_\imath U)U^{-1}\right]^2.
+(D_{\imath} H)^\dagger D_{\imath} H
+=\frac12(\partial_{\imath}\rho)^2
++\frac{\rho^2}{8}\operatorname{tr}\left[(D_{\imath} U)U^{-1}\right]^2.
 $$
 
 The angular part is the Goldstone kinetic term; in unitary gauge $U=1$ and it vanishes, while the gauge fields acquire masses proportional to $\rho^2$. The physical scalar force is the gradient of the modulus potential; the angular gradients are gauge artefacts absorbed into the longitudinal vector modes. This is the bosonic analogue of the phase-force separation in the parent, without any spin or colour contribution.

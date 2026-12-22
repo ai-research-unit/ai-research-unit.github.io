@@ -6,6 +6,8 @@ Shearer's inequality bounds the entropy of a random vector by the sum of the ent
 
 All entropies in this article are classical Shannon entropies of measured outcomes. The biquaternion state enters only through the probabilities $2\,\mathrm{Sc}(E_{x|x'}\tilde\rho)$ of the measurement.
 
+The general finite-dimensional counterpart is [Shearer's Inequality on an Informational Sector](shearers-inequality-on-an-informational-sector.html).
+
 ## Shearer's Inequality
 
 **Definition (covering family).** Let $X=(X_1,\dots,X_m)$ be a random vector and let $\mathcal F$ be a family of subsets of $\{1,\dots,m\}$. Write $X_F=(X_i)_{i\in F}$. The family $\mathcal F$ **covers** $\{1,\dots,m\}$ if every coordinate $i$ belongs to at least one $F\in\mathcal F$. It is a **$k$-fold cover** if every coordinate belongs to at least $k$ members of $\mathcal F$.
@@ -168,3 +170,4 @@ An analogue of Shearer can be derived for commuting or selected measurements, bu
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). Strong subadditivity and the cut bound.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Tensor factors and partial trace.
 - [Biquaternion Description Length and Prefix Codes](biquaternion-description-length-and-prefix-codes.html). Entropy and counting for binary Peirce outcomes.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

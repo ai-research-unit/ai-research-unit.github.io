@@ -45,19 +45,19 @@ The closure of $\mathfrak{k}$ is the anti-Hermitian slice $\mathbb{B}_\Phi=\math
 
 ## The Zero-Divisor Cone in the Algebra
 
-An element $Q\in\mathbb{B}$ is a zero divisor exactly when $N(Q)=0$, and $Q$ is invertible exactly when $N(Q)\neq0$. The cone
+An element $\tilde Q\in\mathbb{B}$ is a zero divisor exactly when $N(\tilde Q)=0$, and $\tilde Q$ is invertible exactly when $N(\tilde Q)\neq0$. The cone
 $$
-\mathcal{N}=\{Q\in\mathbb{B}\setminus\{0\}:N(Q)=0\}
+\mathcal{N}=\{\tilde Q\in\mathbb{B}\setminus\{0\}:N(\tilde Q)=0\}
 $$
 is a complex cone of complex dimension three and real dimension six, and it splits by the scalar coordinate $Q_t$:
-- the **pure stratum** $Q_t=0$: the square-zero elements, $Q^2=0$, of complex dimension two (real dimension four);
+- the **pure stratum** $Q_t=0$: the square-zero elements, $\tilde Q^2=0$, of complex dimension two (real dimension four);
 - the **non-pure stratum** $Q_t\ne0$: the non-zero complex multiples of the idempotents, of complex dimension three.
 
 The ambient cone is the union of the two strata, and the first is the nilpotent stratum in the matrix image.
 
 ## The Slice Meets Only the Idempotent-Type Stratum
 
-On the material slice $Q_t=ip_0$, so $Q_t=0$ forces $p_0=0$; then $N(Q)=|\vec p|^2$ and $N(Q)=0$ forces $\vec p=0$. Hence
+On the material slice $Q_t=iq'_t$, so $Q_t=0$ forces $q'_t=0$; then $N(\tilde Q)=|\vec q|^2$ and $N(\tilde Q)=0$ forces $\vec q=0$. Hence
 $$
 \mathcal{N}\cap\mathbb{B}_\Phi=\mathcal{N}_\Phi\cup\{0\},
 $$
@@ -65,23 +65,23 @@ the material null cone, and the pure stratum meets the slice only at the origin.
 
 ## The Lightlike Idempotent Identity
 
-For a non-zero lightlike element $X=ip_0e_t+\vec p$, the equation $N(X)=0$ gives $p_0=\pm|\vec p|$. If $\vec p\neq0$, write $\vec n=\vec p/p_0\in S^2$; then $\vec p=p_0\vec n$, and
+For a non-zero lightlike element $\tilde Q=iq'_te_t+\vec q$, the equation $N(\tilde Q)=0$ gives $q'_t=\pm|\vec q|$. If $\vec q\neq0$, write $\vec n=\vec q/q'_t\in S^2$; then $\vec q=q'_t\vec n$, and
 $$
-X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n).
+\tilde Q=2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n).
 $$
 The element $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent with $N(\tilde\Pi_{\mathrm{id},--})=0$ and $\tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--}$; the other rank-one idempotent is $\tilde\Pi_{\mathrm{id},++}(\vec n)=\frac12(e_t+i\vec n)$. Thus the non-zero material null cone is the imaginary-scaled rank-one projective sphere:
 $$
-\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}.
+\mathcal{N}_\Phi=\{2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n):q'_t\in\mathbb{R}^{\times},\ \vec n\in S^2\}.
 $$
-The two sheets differ by the sign of $p_0$. This is the sharpest sense in which the two sectors meet: not through a symmetry of one sector, but through the identity $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$, which carries the material cone onto the cone over the rank-one Hermitian idempotents.
+The two sheets differ by the sign of $q'_t$. This is the sharpest sense in which the two sectors meet: not through a symmetry of one sector, but through the identity $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$, which carries the material cone onto the cone over the rank-one Hermitian idempotents.
 
 ## Annihilators
 
-For a zero divisor $Q\ne0$, the left and right annihilators $\{Z:QZ=0\}$ and $\{Z:ZQ=0\}$ are distinct complex planes whose intersection, the two-sided annihilator, is the complex line $\mathbb{C}Q^{\natural}$. For a material lightlike $X=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$, both annihilators are ideals of the reflected projector $\tilde\Pi_{\mathrm{id},++}(\vec n)$: the left annihilator is $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ and the right annihilator is $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$; their intersection is the complex line of $X^{\natural}$. The annihilators are attached to a null parameter; the kernel of the congruence there is the hyperplane described in article 5.
+For a zero divisor $\tilde Q\ne0$, the left and right annihilators $\{\tilde Q_1:\tilde Q\tilde Q_1=0\}$ and $\{\tilde Q_1:\tilde Q_1\tilde Q=0\}$ are distinct complex planes whose intersection, the two-sided annihilator, is the complex line $\mathbb{C}\tilde Q^{\natural}$. For a material lightlike $\tilde Q=2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)$, both annihilators are ideals of the reflected projector $\tilde\Pi_{\mathrm{id},++}(\vec n)$: the left annihilator is $\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ and the right annihilator is $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$; their intersection is the complex line of $\tilde Q^{\natural}$. The annihilators are attached to a null parameter; the kernel of the congruence there is the hyperplane described in article 5.
 
 ## Invertibility and the Complement of the Cone
 
-The complement $\mathbb{B}_\Phi\setminus\mathcal{N}$ is the union of the two open regions $N<0$ (the two timelike components) and $N>0$ (the spacelike region). On it $N$ is a non-zero complex number, in fact real for the slice, and the inverse of $X$ is $X^{-1}=X^{\natural}/N(X)$: indeed $X^{\natural}X=N(X)e_t$ with $N(X)\in\mathbb{R}$ on the slice. So the invertible material elements carry a canonical inverse with real denominator, and the zero-divisor cone is exactly the set where that formula fails.
+The complement $\mathbb{B}_\Phi\setminus\mathcal{N}$ is the union of the two open regions $N<0$ (the two timelike components) and $N>0$ (the spacelike region). On it $N$ is a non-zero complex number, in fact real for the slice, and the inverse of $\tilde Q$ is $\tilde Q^{-1}=\tilde Q^{\natural}/N(\tilde Q)$: indeed $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ with $N(\tilde Q)\in\mathbb{R}$ on the slice. So the invertible material elements carry a canonical inverse with real denominator, and the zero-divisor cone is exactly the set where that formula fails.
 
 ## Limits
 
@@ -89,17 +89,17 @@ The carriers are the algebraic carriers of the spin action and not elementary pa
 
 ## Summary
 
-The carrier roster has the line of spin $0$, the plane of spin $\frac12$ and the vector part $\mathfrak{k}$ of spin $1$; the material sector uses $\mathfrak{k}=\mathbb{R}^3$, with $N$ positive definite, and its closure under the commutator is $\mathbb{B}_\Phi$. The zero-divisor cone of the algebra splits into the square-zero pure stratum and the idempotent-type non-pure stratum; the material slice meets the cone in the light cone and meets the pure stratum only at the origin. Every non-zero lightlike element is $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$; the annihilators are distinct complex planes intersecting in $\mathbb{C}X^{\natural}$; and $X^{-1}=X^{\natural}/N(X)$ off the cone.
+The carrier roster has the line of spin $0$, the plane of spin $\frac12$ and the vector part $\mathfrak{k}$ of spin $1$; the material sector uses $\mathfrak{k}=\mathbb{R}^3$, with $N$ positive definite, and its closure under the commutator is $\mathbb{B}_\Phi$. The zero-divisor cone of the algebra splits into the square-zero pure stratum and the idempotent-type non-pure stratum; the material slice meets the cone in the light cone and meets the pure stratum only at the origin. Every non-zero lightlike element is $2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)$; the annihilators are distinct complex planes intersecting in $\mathbb{C}\tilde Q^{\natural}$; and $\tilde Q^{-1}=\tilde Q^{\natural}/N(\tilde Q)$ off the cone.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
 | $\mathfrak{k}$ | the vector carrier $\mathbb{R}^3$ |
-| $\mathcal{N}$ | the zero-divisor cone $\{Q\in\mathbb{B}\setminus\{0\}:N(Q)=0\}$ |
-| $\mathcal{N}_\Phi$ | $\mathcal{N}\cap\mathbb{B}_\Phi=\{X\in\mathbb{B}_\Phi\setminus\{0\}:N(X)=0\}$, the punctured material null cone |
+| $\mathcal{N}$ | the zero-divisor cone $\{\tilde Q\in\mathbb{B}\setminus\{0\}:N(\tilde Q)=0\}$ |
+| $\mathcal{N}_\Phi$ | $\mathcal{N}\cap\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q)=0\}$, the punctured material null cone |
 | $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$ | $\tfrac12(e_t\mp i\vec n)$, rank-one Hermitian idempotents |
-| $\operatorname{Ann}(Q)$ | the two-sided annihilator $\mathbb{C}Q^{\natural}$ |
+| $\operatorname{Ann}(\tilde Q)$ | the two-sided annihilator $\mathbb{C}\tilde Q^{\natural}$ |
 
 ## Further Reading
 

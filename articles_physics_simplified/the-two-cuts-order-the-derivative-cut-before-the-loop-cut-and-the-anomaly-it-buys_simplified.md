@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;
-\frac{p}{\Lambda}\to0\ \text{then}\ \varepsilon_{\mathrm{cls}}\to0:\ \ a_e=\alpha_u,\ \partial_\imath j_{\imath,5}=2\alpha_uF\tilde F
+\frac{p}{\Lambda}\to0\ \text{then}\ \varepsilon_{\mathrm{cls}}\to0:\ \ a_e=\alpha_u,\ \partial_{\imath} j_{\imath,5}=2\alpha_uF\tilde F
 \qquad\text{against}\qquad
 \varepsilon_{\mathrm{cls}}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ a_e=0,\ \text{no anomaly}
 \;}

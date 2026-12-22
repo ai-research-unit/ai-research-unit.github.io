@@ -52,7 +52,7 @@ The corner is reached by sending $\varepsilon_{\mathrm{cls}}\to0$ inside the fix
 $$
 \mathcal L_{\mathrm{em}}=-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
 -\sum_f\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,
-\qquad D_\imath=\partial_\imath+ieA_\imath Q_f ,
+\qquad D_{\imath}=\partial_{\imath}+ieA_{\imath} Q_f ,
 $$
 
 with the optional charged scalar line dropped or kept as the case requires. Nothing in the density carries a factor

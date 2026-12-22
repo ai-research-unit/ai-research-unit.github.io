@@ -252,18 +252,18 @@ Three things move with $\zeta$ — the Goldstone mass, the ghost mass and the po
 
 ## Power Counting and the Renormalisability Argument
 
-Every propagator falls as $1/p^{2}$. In the $R_\xi$ representative all five propagators of the table above behave as $p^{2}^{-1}$ at large $p^{2}$, including the longitudinal part of the vector, whose second term is $\frac{\zeta L}{p^{2}-\zeta M^2}\sim\frac{\zeta L}{p^{2}}$. With every internal line contributing $p^{2}^{-1}$ and every vertex having dimension at most four, the superficial degree of divergence of a graph with $L$ loops is bounded independently of $L$:
+Every propagator falls as $1/p^{2}$. In the $R_\xi$ representative all five propagators of the table above behave as $p^{-2}$ at large $p^{2}$, including the longitudinal part of the vector, whose second term is $\frac{\zeta L}{p^{2}-\zeta M^2}\sim\frac{\zeta L}{p^{2}}$. With every internal line contributing $p^{-2}$ and every vertex having dimension at most four, the superficial degree of divergence of a graph with $L$ loops is bounded independently of $L$:
 
 $$
 D\le 4 .
 $$
 
-The unitary fixing condition does not have this property: at $\zeta\to\infty$ the vector propagator tends to $-\frac{L_{\imath\jmath}}{M^2}$, a constant, so an internal vector line contributes $\Pi_{0}$ instead of $p^{2}^{-1}$, and the bound becomes $D\le 4+2I_V$ with $I_V$ the number of internal vector lines. The theory is not manifestly renormalisable in that representative, although its $S$-matrix is the same.
+The unitary fixing condition does not have this property: at $\zeta\to\infty$ the vector propagator tends to $-\frac{L_{\imath\jmath}}{M^2}$, a constant, so an internal vector line contributes $\Pi_{0}$ instead of $p^{-2}$, and the bound becomes $D\le 4+2I_V$ with $I_V$ the number of internal vector lines. The theory is not manifestly renormalisable in that representative, although its $S$-matrix is the same.
 
 | Condition | Vector propagator at large $p^{2}$ | Bound on $D$ | Manifest renormalisability |
 |---|---|---|---|
-| $R_\xi$, any finite $\zeta$ | $p^{2}^{-1}$ | $4$ | yes |
-| Landau, $\zeta=0$ | $p^{2}^{-1}$ | $4$ | yes |
+| $R_\xi$, any finite $\zeta$ | $p^{-2}$ | $4$ | yes |
+| Landau, $\zeta=0$ | $p^{-2}$ | $4$ | yes |
 | unitary, $\zeta\to\infty$ | $\Pi_{0}$ | grows with $I_V$ | no |
 
 The two fixing conditions describe the same theory, so renormalisability is a property of the theory and not of the representative. What the $R_\xi$ family supplies is a *proof*: in it, every counterterm is local with dimension at most four, and the divergences can be absorbed into the parameters of the Lagrangian. This is the argument of 't Hooft and Veltman, and it is the reason the electroweak theory was accepted as renormalisable in 1971 rather than after the discovery of the $W$ and $Z$.

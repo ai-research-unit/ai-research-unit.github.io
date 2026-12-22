@@ -13,7 +13,7 @@
 1. **Gauge fields.** Eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$, and $B$.
 2. **Fermions.** $Q_L(3,2,\frac16)$, $u_R(3,1,\frac23)$, $d_R(3,1,-\frac13)$, $L_L(1,2,-\frac12)$, $e_R(1,1,-1)$: $15$ components per generation, $45$ total.
 3. **Scalar.** One doublet $H$ with $Y_H=\frac12$, four real components.
-4. **Derivative.** $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$.
+4. **Derivative.** $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$.
 5. **Admissible terms.** $G^2,W^2,B^2$, massless fermion kinetic, $|DH|^2$, scalar mass and quartic.
 6. **Absent.** Yukawa terms, fermion mass bilinears, bare vector masses.
 
@@ -25,19 +25,19 @@ The field strengths are the usual non-abelian and abelian curvatures with coupli
 
 $$
 \boxed{\;
-D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_\imath.\;}
+D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_{\imath}.\;}
 $$
 
 ## Additional Review Points
 
-- The curvature squares are $-\frac14G^2-\frac14W^2-\frac14B^2$ with $G_{A,\imath\jmath}=\partial_\imath G_{A,\jmath}-\partial_\jmath G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$.
+- The curvature squares are $-\frac14G^2-\frac14W^2-\frac14B^2$ with $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$.
 - Each chiral fermion contributes $i\bar\psi_f\mathbf D\psi_f$; colour is contracted on quarks and weak indices on left-handed doublets, with no mass term.
-- The scalar kinetic term is $(D_\imath H)^\dagger(D_{\imath} H)$ with the same $D_\imath$.
+- The scalar kinetic term is $(D_{\imath} H)^\dagger(D_{\imath} H)$ with the same $D_{\imath}$.
 - All Yukawa matrices vanish, $Y_{u}=Y_{d}=Y_{e}=0$, so the operator list contains no $\bar Q_LHd_R$, $\bar Q_L\widetilde Hu_R$ or $\bar L_Le_R$ term.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** The gauge connections are the adjoints of $\mathrm{SU}(3)_c$, $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$: eight gluons $G_{A}$, three weak fields $W_{a}$ and one hypercharge field $B$. The covariant derivative is $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$, with $T_{A}=\lambda_{A}/2$ on colour triplets and $\tau_{a}/2$ on weak doublets. The chiral matter is three copies of $Q_L,u_R,d_R,L_L,e_R$; counting colour gives $15$ Weyl components per generation and $45$ in total, each massless. The scalar is one complex doublet $H$ with $Y_H=1/2$; the potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. The dimension-four admissible terms are the three curvature squares, the massless chiral kinetic term, the scalar kinetic term and the two scalar potential terms; no Yukawa bilinear is allowed. The theta term is a total derivative removed by chiral rephasing of the massless quarks, so it is not a parameter.
+**Derivation snapshot.** The gauge connections are the adjoints of $\mathrm{SU}(3)_c$, $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$: eight gluons $G_{A}$, three weak fields $W_{a}$ and one hypercharge field $B$. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$, with $T_{A}=\lambda_{A}/2$ on colour triplets and $\tau_{a}/2$ on weak doublets. The chiral matter is three copies of $Q_L,u_R,d_R,L_L,e_R$; counting colour gives $15$ Weyl components per generation and $45$ in total, each massless. The scalar is one complex doublet $H$ with $Y_H=1/2$; the potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. The dimension-four admissible terms are the three curvature squares, the massless chiral kinetic term, the scalar kinetic term and the two scalar potential terms; no Yukawa bilinear is allowed. The theta term is a total derivative removed by chiral rephasing of the massless quarks, so it is not a parameter.
 
 **Counting check.** The five parameters are $g_s,g,g_{\mathrm Y},v,m_h$; the field list fixes the representations and there is no independent fermion mass parameter. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

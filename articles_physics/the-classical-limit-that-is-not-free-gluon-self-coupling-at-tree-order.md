@@ -30,8 +30,8 @@ carries no charge and therefore cannot source itself.
 
 $$
 \boxed{\;\mathcal L_{\text{tree}}=-\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}
-\;=\;-\tfrac14(\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath})^2
--g_sf_{abc}(\partial_\imath A_{a,\jmath})A_{b,\imath}A_{c,\jmath}
+\;=\;-\tfrac14(\partial_{\imath} A_{a,\jmath}-\partial_{\jmath} A_{a,\imath})^2
+-g_sf_{abc}(\partial_{\imath} A_{a,\jmath})A_{b,\imath}A_{c,\jmath}
 -\tfrac14g_s^2f_{abc}f_{ade}A_{b,\imath} A_{c,\jmath} A_{d,\imath}A_{e,\jmath},
 \qquad \frac{C_A}{C_F}=\frac94\;}
 $$
@@ -42,7 +42,7 @@ $\alpha_s=g_s^2/4\pi=0.1179$ at $M_Z$, and at tree order it is a constant.
 
 ## The Density and the Action from the Force
 
-**The expansion, term by term.** Write $G_{a,\imath\jmath}=\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}+g_sf_{abc}A_{b,\imath} A_{c,\jmath}$
+**The expansion, term by term.** Write $G_{a,\imath\jmath}=\partial_{\imath} A_{a,\jmath}-\partial_{\jmath} A_{a,\imath}+g_sf_{abc}A_{b,\imath} A_{c,\jmath}$
 and square it. The square has three kinds of term: the derivative squared, which is the kinetic term; the cross term
 between the derivative and the bilinear, which is the three-gluon vertex; and the bilinear squared, which is the
 four-gluon vertex. The counting is $1+2+1=4$ terms from a square of three, and the two interaction terms are the ones
@@ -66,7 +66,7 @@ vertex gives $C_F=\tfrac43$. The ratio $9/4$ is therefore not a dynamical statem
 gluon's charge under its own group is larger than the quark's, and larger by a rational number.
 
 **The current that sources the field.** Varying the tree action gives
-$D_\imath G_{\imath\jmath,a}=g_s\left(i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}\right)$ with $D_{\imath,ac}=\partial_\imath\delta_{ac}+g_sf_{abc}A_{b,\imath}$. Moving the
+$D_{\imath} G_{\imath\jmath,a}=g_s\left(i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}\right)$ with $D_{\imath,ac}=\partial_{\imath}\delta_{ac}+g_sf_{abc}A_{b,\imath}$. Moving the
 structure-constant term to the right-hand side produces an effective current
 $j_{\jmath,a}=i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}-f_{abc}G_{b,\jmath\imath}A_{c,\imath}$, whose second term is the gluon's own contribution. So the
 field sources itself, and the statement "the source is the matter current" is false at tree order in this category and
@@ -79,7 +79,7 @@ coefficient and its own article in this corner.
 
 ## The Field Equation
 
-**The equation, and its nonlinearity.** The classical equation is $D_\imath G_{\imath\jmath,a}=g_s\left(i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}\right)$, and
+**The equation, and its nonlinearity.** The classical equation is $D_{\imath} G_{\imath\jmath,a}=g_s\left(i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}\right)$, and
 the covariant derivative contains the field. So the equation is nonlinear in $A$ even when the right-hand side is zero.
 The vacuum equations of this category have nontrivial solutions, and that is a statement about the equation and not
 about its quantization.
@@ -101,7 +101,7 @@ into a whole ledger.
 
 ## The Solutions
 
-**Plane waves do not solve it.** A plane wave $A_{a,\imath}\epsilon_\imath e^{ikx}$ solves the free equation and fails the
+**Plane waves do not solve it.** A plane wave $A_{a,\imath}\epsilon_{\imath} e^{ikx}$ solves the free equation and fails the
 full one by a term quadratic in the amplitude. So the corner's solution set does not contain the free wave as an exact
 element, only as a leading term of a nonlinear expansion. That is the classical face of the statement that the gluon
 is not free.

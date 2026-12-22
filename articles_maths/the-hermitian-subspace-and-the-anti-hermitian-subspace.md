@@ -450,7 +450,7 @@ $$
 \boxed{\;(\mathbb{B}_{\Psi},\bullet_{\mathrm{pl}})\cong H_{2}(\mathbb{C})=J(\mathbb{B})\;}
 $$
 
-is the Hermitian Jordan algebra of degree two, with two orthogonal idempotents and Peirce dimensions $1+2+1$ (*Symmetric and Antisymmetric Decomposition of the Four General Products*). The two quaternionic symmetrisations also stay inside but are central,
+is the Hermitian Jordan algebra of degree two, with two orthogonal idempotents and Jordan space dimensions $1+2+1$ (*Symmetric and Antisymmetric Decomposition of the Four General Products*). The two quaternionic symmetrisations also stay inside but are central,
 
 $$
 (q_{1t}e_t+i\vec q'_1)\bullet(q_{2t}e_t+i\vec q'_2)=(q_{1t}e_t+i\vec q'_1)\bullet_{\natural*}(q_{2t}e_t+i\vec q'_2)=\bigl(q_{1t}q_{2t}-(\vec q'_1,\vec q'_2)\bigr)e_t,
@@ -602,6 +602,7 @@ The Hermitian subspace $\mathbb{B}_{\Psi}$ is the fixed space of ${}^{*}$: it ha
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra and its basis
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the general comparison of the four products, forms and norms
 - [Relations Between the Subspaces of the Biquaternion Algebra](relations-between-the-subspaces-of-the-biquaternion-algebra.html), for the intersection and sum tables of the six subspaces
+- [The Alternating Forms and the Exterior Square of the Anti-Hermitian Subspace](the-alternating-forms-and-the-exterior-square-of-the-anti-hermitian-subspace.html), for the alternating forms, the exterior square and the Pfaffian on $\mathbb{B}_{\Phi}$
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the axis-free matrices
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the compressed matrices
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html), for the $4\times4$ Pauli matrices

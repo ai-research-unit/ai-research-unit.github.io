@@ -19,7 +19,7 @@ $$
 \begin{aligned}
 \mathcal L_{\mathrm{EW}}={}&-\tfrac14\sum_{a=1}^3W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14 B_{\imath\jmath}B_{\imath\jmath}
 +\sum_{q}3\,\bar q\,\mathbf D q+\sum_{\ell}\bar\ell\,\mathbf D\ell\\
-&+(D_\imath H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2\\
+&+(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2\\
 &-\sum_{i,j=1}^3\left[Y_{u,ij}\bar Q_{Li}\tilde H u_{Rj}+Y_{d,ij}\bar Q_{Li}H d_{Rj}+Y_{e,ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.}\right].
 \end{aligned}
 \;}
@@ -28,9 +28,9 @@ $$
 The quark sums carry an explicit factor three and no colour generator. The field strengths and covariant derivative are
 
 $$
-W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},\quad
-B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,\quad
-D_\imath=\partial_\imath-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_\imath ,
+W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},\quad
+B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath},\quad
+D_{\imath}=\partial_{\imath}-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_{\imath} ,
 \qquad H=\begin{pmatrix}H_{+}\\H_{0}\end{pmatrix},\ Y_H=\tfrac12 .
 $$
 
@@ -40,7 +40,7 @@ $$
 |---|---|---|
 | gauge kinetic | $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ | four connections; $g,g_{\mathrm Y}$ |
 | fermion kinetic | $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$ | twelve species; colour multiplicity three on quarks |
-| scalar kinetic | $(D_\imath H)^\dagger(D_{\imath} H)$ | one doublet; vector and Higgs couplings |
+| scalar kinetic | $(D_{\imath} H)^\dagger(D_{\imath} H)$ | one doublet; vector and Higgs couplings |
 | scalar potential | $\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ | two scalar parameters mapping to $v,m_h$ |
 | Yukawa | three matrices with $H$ and $\tilde H$ | nine masses, four CKM parameters |
 | topological | none | strong term deleted; no electroweak $\theta$ term in the minimal list |
@@ -55,13 +55,13 @@ $$
 \begin{aligned}
 \mathcal L_{\mathrm{EW},\mathrm{broken}}={}&-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}
 +\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f\\
-&+\tfrac12\partial_\imath h\partial_{\imath} h-\tfrac12m_h^2h^2
-+\frac{2m_W^2}{v}hW_{+,\imath} W_{-,\imath}+\frac{m_Z^2}{v}hZ_\imath Z_{\imath}
+&+\tfrac12\partial_{\imath} h\partial_{\imath} h-\tfrac12m_h^2h^2
++\frac{2m_W^2}{v}hW_{+,\imath} W_{-,\imath}+\frac{m_Z^2}{v}hZ_{\imath} Z_{\imath}
 -\sum_f n_f\frac{m_f}{v}h\bar f f+\mathcal L_{h^3,h^4,hhVV},
 \end{aligned}
 $$
 
-where $n_f=3$ for quarks and $1$ for leptons, and $D_\imath$ contains only $A,Z,W_{\pm}$. The vector masses and mixing are
+where $n_f=3$ for quarks and $1$ for leptons, and $D_{\imath}$ contains only $A,Z,W_{\pm}$. The vector masses and mixing are
 
 $$
 M_W=\frac{\hat g\,v}{2},\qquad
@@ -88,7 +88,7 @@ $$
 \begin{aligned}
 \mathcal L_{\mathrm{EW}}={}&-\tfrac14\sum_{a=1}^3W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14 B_{\imath\jmath}B_{\imath\jmath}
 +\sum_{q}3\,\bar q\,\mathbf D q+\sum_{\ell}\bar\ell\,\mathbf D\ell\\
-&+(D_\imath H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2\\
+&+(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2\\
 &-\sum_{i,j=1}^3\left[Y_{u,ij}\bar Q_{Li}\tilde H u_{Rj}+Y_{d,ij}\bar Q_{Li}H d_{Rj}+Y_{e,ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.}\right].
 \end{aligned}
 \;}
@@ -100,7 +100,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** There is no colour field strength, no quark–colour vertex, no colour ghost and no strong topological term. When those objects are named, it is only to record their absence.
 
-**Step 3.** where $n_f=3$ for quarks and $1$ for leptons, and $D_\imath$ contains only $A,Z,W_{\pm}$. The vector masses and mixing are
+**Step 3.** where $n_f=3$ for quarks and $1$ for leptons, and $D_{\imath}$ contains only $A,Z,W_{\pm}$. The vector masses and mixing are
 
 **Step 4.** with $\tan\theta_W=g_{\mathrm Y}/g$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The nine fermion masses are $m_f=y_fv/\sqrt2$; the neutrinos are massless in the minimal content.
 
@@ -121,7 +121,7 @@ Applied to this article, the ledger gives: The Complete Lagrangian Density of th
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -155,7 +155,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

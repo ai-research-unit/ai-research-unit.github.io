@@ -41,10 +41,10 @@ One consequence before any counting: the photon's mass is not zero by assumption
 ### 3. Twenty of the forty-nine rows survive
 
 $$
-\mathcal{L}_{\mathrm{em}}=\underbrace{-\tfrac14\sum_{\imath\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}}_{2}+\underbrace{\sum_{f}\bar{\tilde{\Xi}}_f\,i\sum_\imath\varepsilon_{\imath}\mathbf{g}_{\imath}\partial_{\imath}\tilde{\Xi}_f}_{13\text{–}21}-\underbrace{e\,\bar{\tilde{\Xi}}\sum_\imath\varepsilon_{\imath}\mathbf{g}_{\imath}A_{\imath}Q\tilde{\Xi}}_{26}-\underbrace{\sum_{f}m_f\bar{\tilde{\Xi}}_f\tilde{\Xi}_f}_{30\text{–}38},
+\mathcal{L}_{\mathrm{em}}=\underbrace{-\tfrac14\sum_{\imath\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}}_{2}+\underbrace{\sum_{f}\bar{\tilde{\Xi}}_f\,i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}\partial_{\imath}\tilde{\Xi}_f}_{13\text{–}21}-\underbrace{e\,\bar{\tilde{\Xi}}\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}A_{\imath}Q\tilde{\Xi}}_{26}-\underbrace{\sum_{f}m_f\bar{\tilde{\Xi}}_f\tilde{\Xi}_f}_{30\text{–}38},
 $$
 
-with $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ the photon's field strength, $A_\imath$ the photon field and $Q$ the charge matrix — the photon kinetic term, the nine charged fermion kinetics (rows 13–21), the QED interaction (row 26) and the nine fermion masses (rows 30–38), and each survivor is a row this category's articles use.
+with $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ the photon's field strength, $A_{\imath}$ the photon field and $Q$ the charge matrix — the photon kinetic term, the nine charged fermion kinetics (rows 13–21), the QED interaction (row 26) and the nine fermion masses (rows 30–38), and each survivor is a row this category's articles use.
 
 ### 4. Why Maxwell is linear here
 

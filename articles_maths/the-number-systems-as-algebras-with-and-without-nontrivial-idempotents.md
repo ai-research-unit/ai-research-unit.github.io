@@ -184,17 +184,9 @@ are the rank-one projections onto the coordinate lines along the other coordinat
 
 **Remark.** The theorem is the precise form of the statement that a simple algebra can have many idempotents. The centre is a field, so the only central idempotents are $0$ and $1$; the algebra is a full matrix algebra of size at least two, so it has noncentral idempotents. The contrast with the quaternions is the contrast between a division algebra and a full matrix algebra: $\mathbb{H}$ has no nontrivial idempotents, and $\mathbb{B}\cong M_2(\mathbb{C})$ has many. Both are central simple, of degree two over their centres $\mathbb{R}$ and $\mathbb{C}$ respectively; the difference is that the first is a division algebra and the second is split.
 
-### The Peirce decomposition
+### Four corners
 
-With $e=E_{11}$ and $f=E_{22}$, the four Peirce corners are
-
-$$
-e\mathbb{B}e=\mathbb{C}E_{11}, \quad e\mathbb{B}f=\mathbb{C}E_{12}, \quad f\mathbb{B}e=\mathbb{C}E_{21}, \quad f\mathbb{B}f=\mathbb{C}E_{22}.
-$$
-
-All four are one-dimensional, and the multiplication table is $E_{ij}E_{kl}=\delta_{jk}E_{il}$. The Peirce decomposition is the decomposition of the matrix algebra into its matrix units; the diagonal corners are the two lines of diagonal matrices, and the off-diagonal corners are the two lines of off-diagonal matrices. The idempotent $E_{11}$ is primitive, and the left ideal $\mathbb{B}E_{11}$ is the first column, a minimal left ideal isomorphic to $\mathbb{C}^2$. The algebra is simple, so all the minimal left ideals are isomorphic, and the primitive idempotents are all the rank-one projections.
-
-**Remark.** The biquaternion idempotents are the model of the noncentral idempotents of a simple algebra. The rank-one projections are the primitive idempotents; the two matrix units $E_{11},E_{22}$ are a complete orthogonal pair; and the Peirce decomposition is the finest decomposition of the matrix algebra. The central idempotents are only $0,1$, so the algebra is not a product of two smaller algebras; the noncentral idempotents decompose it as a left module, not as an algebra.
+With $e=E_{11}$ and $f=E_{22}$ the four matrix-unit lines $E_{ij}\mathbb{C}$ multiply as $E_{ij}E_{kl}=\delta_{jk}E_{il}$; this is the smallest instance of the four-corner structure of the biquaternion algebra, owned by [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html). The central idempotents are only $0$ and $1$, so the noncentral idempotents decompose the algebra as a left module, not as a product of smaller algebras.
 
 ## The Split Biquaternions
 

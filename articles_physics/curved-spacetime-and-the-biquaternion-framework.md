@@ -440,11 +440,11 @@ $$
 so a vierbein is hidden in them and never used, and the metric is $g_{\imath\jmath} = n_{\imath} n_{\jmath} - \delta_{ij}n_{i\imath}n_{j\jmath}$ — the source's signs, $(+,-,-,-)$, not this article's $(-,+,+,+)$. Two families of matrices replace the four generators: $M_{\imath\rho\sigma}$ built from $n_{\imath}$ and $N_{i\rho\sigma}$ built from $n_{\imath i}$,
 
 $$
-M_{\imath\rho\sigma} = \sum_\jmath\bigl(g_{\imath\rho}g_{\jmath\sigma} + g_{\imath\sigma}g_{\jmath\rho} - g_{\imath\jmath}g_{\rho\sigma} - i\varepsilon_{\imath\jmath\rho\sigma}\bigr)n_{\jmath},
+M_{\imath\rho\sigma} = \sum_{\jmath}\bigl(g_{\imath\rho}g_{\jmath\sigma} + g_{\imath\sigma}g_{\jmath\rho} - g_{\imath\jmath}g_{\rho\sigma} - i\varepsilon_{\imath\jmath\rho\sigma}\bigr)n_{\jmath},
 $$
 
 $$
-N_{i\rho\sigma} = -\sum_\jmath\bigl(g_{\imath\rho}g_{\jmath\sigma} - g_{\imath\sigma}g_{\jmath\rho} - i\varepsilon_{\imath\jmath\rho\sigma}\bigr)n_{\imath} n_{\jmath i},
+N_{i\rho\sigma} = -\sum_{\jmath}\bigl(g_{\imath\rho}g_{\jmath\sigma} - g_{\imath\sigma}g_{\jmath\rho} - i\varepsilon_{\imath\jmath\rho\sigma}\bigr)n_{\imath} n_{\jmath i},
 $$
 
 and they obey the algebra
@@ -516,7 +516,7 @@ which is this article's own $g_{\imath\jmath} = \langle \tilde E_{\Phi,\imath}, 
 
 What makes the construction worth recording here is its connection. A **single** algebra-valued $\omega_{\imath} \in \mathbb{C}\otimes\mathbb{H}$, subject only to the reality condition $\mathrm{Sc}(\omega_{\imath} + \bar{\omega}_{\imath}^*) = 0$, carries everything: its imaginary-scalar part $\mathrm{Sc}(\omega_{\imath}) \in i\mathbb{R}$ is a local $\mathrm{U}(1)$ freedom, which the source speculates may be electromagnetism, and its vector part $\mathrm{Vect}(\omega_{\imath}) \in \mathbb{C}\otimes\mathrm{Vec}(\mathbb{H})$ is the Lorentz connection. The fields transform one-sidedly, $\tilde{Ξ}_{L} \mapsto \Lambda\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R} \mapsto \tilde{Ξ}_{R}\bar{\Lambda}$, and their covariant derivatives are correspondingly one-sided, with the connection inserted on the left for $\tilde{Ξ}_{L}$ and on the right for $\tilde{Ξ}_{R}$. This is the two-connections situation of *The Covariant Derivative and Connection in Biquaternionic Form* seen from the other side: the corpus keeps its central $\mathrm{U}(1)$ connection $\tilde A_{\Phi,\imath}$ and its scalar-free Lorentz connection $\vec\Gamma_{\imath}$ apart and says no relation between them is asserted; the source has one algebra-valued connection whose two parts are the two objects. It also differs from the corpus's construction in that $\omega_{\imath}$ is a general biquaternion subject to one scalar condition, not restricted to the six-dimensional Lie subspace.
 
-**The connection is derived, not inserted.** This is the part of the construction that goes beyond the frame route of this article. The source's covariant derivative of the basis is $D_\rho s_{\jmath} = \nabla_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^*$ with $\nabla_\rho s_{\jmath} = \partial/\partial x_\rho s_{\jmath} - \sum_\imath\Gamma_{\imath\jmath\rho}s_{\imath}$, and where $\varsigma_{\imath}$ is the dual basis, $\langle\varsigma_{\imath},s_{\jmath}\rangle=\delta_{\imath\jmath}$; the connection coefficients are then **determined**, not chosen, by the source's "minimality condition" $D_\rho s_{\jmath} \equiv 0$:
+**The connection is derived, not inserted.** This is the part of the construction that goes beyond the frame route of this article. The source's covariant derivative of the basis is $D_\rho s_{\jmath} = \nabla_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^*$ with $\nabla_\rho s_{\jmath} = \partial/\partial x_\rho s_{\jmath} - \sum_{\imath}\Gamma_{\imath\jmath\rho}s_{\imath}$, and where $\varsigma_{\imath}$ is the dual basis, $\langle\varsigma_{\imath},s_{\jmath}\rangle=\delta_{\imath\jmath}$; the connection coefficients are then **determined**, not chosen, by the source's "minimality condition" $D_\rho s_{\jmath} \equiv 0$:
 
 $$
 \Gamma_{\imath\jmath\rho} = \left\langle \varsigma_{\imath},\ \partial/\partial x_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^*\right\rangle .

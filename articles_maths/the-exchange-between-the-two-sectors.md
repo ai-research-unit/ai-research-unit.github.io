@@ -19,15 +19,15 @@ $$
 
 **Proposition (existence).** An exchange exists if and only if $\dim A^{+}=\dim A^{-}$. In that case it can be chosen with $J^{2}=-\mathrm{id}$.
 
-*Proof.* Necessity: $J$ restricts to a linear bijection $A^{+}\to A^{-}$. Conversely, suppose $\dim A^{+}=\dim A^{-}=m$ and choose a real-linear isomorphism $\varphi:A^{+}\to A^{-}$. Define $Jx=\varphi x$ for $x\in A^{+}$ and $Jy=-\varphi^{-1}y$ for $y\in A^{-}$. This is a linear isomorphism exchanging the sectors. For $x\in A^{+}$,
+*Proof.* Necessity: $J$ restricts to a linear bijection $A^{+}\to A^{-}$. Conversely, suppose $\dim A^{+}=\dim A^{-}=m$ and choose a real-linear isomorphism $\digamma_{\mathrm{map}}:A^{+}\to A^{-}$. Define $Jx=\digamma_{\mathrm{map}} x$ for $x\in A^{+}$ and $Jy=-\digamma_{\mathrm{map}}^{-1}y$ for $y\in A^{-}$. This is a linear isomorphism exchanging the sectors. For $x\in A^{+}$,
 $$
-J\sigma x=Jx=\varphi x,\qquad -\sigma Jx=-\sigma(\varphi x)=\varphi x,
+J\sigma x=Jx=\digamma_{\mathrm{map}} x,\qquad -\sigma Jx=-\sigma(\digamma_{\mathrm{map}} x)=\digamma_{\mathrm{map}} x,
 $$
-because $\varphi x\in A^{-}$; for $y\in A^{-}$,
+because $\digamma_{\mathrm{map}} x\in A^{-}$; for $y\in A^{-}$,
 $$
-J\sigma y=J(-y)=\varphi^{-1}y,\qquad -\sigma Jy=-\sigma(-\varphi^{-1}y)=\varphi^{-1}y,
+J\sigma y=J(-y)=\digamma_{\mathrm{map}}^{-1}y,\qquad -\sigma Jy=-\sigma(-\digamma_{\mathrm{map}}^{-1}y)=\digamma_{\mathrm{map}}^{-1}y,
 $$
-so $J\sigma=-\sigma J$. Finally $J(\varphi x)=-\varphi^{-1}(\varphi x)=-x$ and $J(-\varphi^{-1}y)=-\varphi(\varphi^{-1}y)=-y$, so $J^{2}=-\mathrm{id}$. $\square$
+so $J\sigma=-\sigma J$. Finally $J(\digamma_{\mathrm{map}} x)=-\digamma_{\mathrm{map}}^{-1}(\digamma_{\mathrm{map}} x)=-x$ and $J(-\digamma_{\mathrm{map}}^{-1}y)=-\digamma_{\mathrm{map}}(\digamma_{\mathrm{map}}^{-1}y)=-y$, so $J^{2}=-\mathrm{id}$. $\square$
 
 Thus the dimension equality is the only obstruction to a linear exchange. In particular the quaternion algebra with quaternion conjugation has $\dim A^{+}=1$ and $\dim A^{-}=3$, so it has no exchange; the matrix algebra $M_{n}(\mathbb R)$ with the transpose has $\dim A^{+}=n(n+1)/2$ and $\dim A^{-}=n(n-1)/2$, so it has no exchange for $n\ge2$.
 
@@ -55,7 +55,7 @@ Let $J$ be an exchange. If $J$ is a similitude of $N$ with multiplier $c$, that 
 $$
 H(jx,jy)=H(x,\sigma(j)jy)=H(x,(-j)jy)=H(x,-j^{2}y)=H(x,y). \qquad\square
 $$
-Without these hypotheses no statement about $N$ or $H$ under $J$ is available; a general linear exchange need not be a similitude of either form. The biquaternion exchange satisfies both: $H(JX)=H(X)$, $N(JX)=-N(X)$ with $N(j)=-1$, and $P(JX)=-P(X)$, $\mathrm{Kr}(JX)=\mathrm{Kr}(X)$ on the full algebra, as recorded in [The Sector Exchange by the Central $i$](synthesis-the-sector-exchange-by-the-central-i.html).
+Without these hypotheses no statement about $N$ or $H$ under $J$ is available; a general linear exchange need not be a similitude of either form. The biquaternion exchange satisfies both: $H(J\tilde Q)=H(\tilde Q)$, $N(J\tilde Q)=-N(\tilde Q)$ with $N(j)=-1$, and $P(J\tilde Q)=-P(\tilde Q)$, $\mathrm{Kr}(J\tilde Q)=\mathrm{Kr}(\tilde Q)$ on the full algebra, as recorded in [The Sector Exchange by the Central $i$](synthesis-the-sector-exchange-by-the-central-i.html).
 
 ## The Action on the Reduced Polynomial and on the Centre
 
@@ -77,7 +77,7 @@ so $y^{2}-j\tau(x)y-\nu(x)=0$. The coefficients are central, and the relation is
 $$
 \Delta(Jx)=\tau(Jx)^{2}-4\nu(Jx)=j^{2}\tau(x)^{2}+4\nu(x)=-\tau(x)^{2}+4\nu(x)=-\Delta(x). \qquad\square
 $$
-A general exchange that is not multiplicative has no such action on the reduced polynomial unless it is required to be a similitude of the polynomial data; the proposition is specific to the central exchange, where it is a calculation with the minimal relation and not an extra hypothesis. In the biquaternion instance, $\tau(JX)=i\,(2\,\mathrm{Sc}\,X)$ and $N(JX)=-N(X)$, so $\Delta(JX)=-\Delta(X)$ on the sectors: $4|\vec s|^{2}$ and $-4|\vec p|^{2}$ are exchanged.
+A general exchange that is not multiplicative has no such action on the reduced polynomial unless it is required to be a similitude of the polynomial data; the proposition is specific to the central exchange, where it is a calculation with the minimal relation and not an extra hypothesis. In the biquaternion instance, $\tau(J\tilde Q)=i\,(2\,\mathrm{Sc}\,\tilde Q)$ and $N(J\tilde Q)=-N(\tilde Q)$, so $\Delta(J\tilde Q)=-\Delta(\tilde Q)$ on the sectors: $4|\vec q'|^{2}$ and $-4|\vec q|^{2}$ are exchanged.
 
 **The exchange on the centre.** For a central exchange $J=L_{j}$ the centre $Z(A)$ is preserved, and $J$ acts on it as multiplication by $j$; in particular $Z(A)$ is a complex vector space with $j$ acting as a complex unit, and $\sigma$ acts on it with $j$ anti-fixed. If $z\in Z(A)\cap A^{+}$ then $jz\in Z(A)\cap A^{-}$, and the decomposition of $Z(A)$ is exchanged: $Z(A)=Z^{+}\oplus Z^{-}$ with $Z^{\pm}=Z(A)\cap A^{\pm}$. A general linear exchange need not preserve the centre.
 
@@ -89,19 +89,19 @@ x=\sum_{i=1}^{m}x_{i}e_{i}\in A^{+},\qquad y=\sum_{i=1}^{m}y_{i}e_{i}\in A^{-},
 $$
 the exchange is $Jx=\sum x_{i}f_{i}$ and $Jy=-\sum y_{i}e_{i}$; in the pair of bases $(e,f)$ it is the identity on the first block and minus the identity on the second, and the dictionary between the coordinates of $x$ and of $Jx$ is the identity in these bases. In the algebra's given coordinates the dictionary is the matrix of $J$.
 
-**The biquaternion dictionary.** In $\mathbb B$ with basis $(ie_t,e_x,e_y,e_z)$ of $\mathbb B_\Phi$ and $(e_t,ie_x,ie_y,ie_z)$ of $\mathbb B_\Psi$, the central exchange $J=L_{i e_t}$ sends
+**The biquaternion dictionary.** In $\mathbb B$ with basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ of $\mathbb B_\Phi$ and $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ of $\mathbb B_\Psi$, the central exchange $J=L_{i e_t}$ sends
 $$
-J(ie_t)=i^{2}e_t=-e_t,\qquad J(e_k)=i e_k=ie_k,
+J(ie_t)=i^{2}e_t=-e_t,\qquad J(\vec e_k)=i\vec e_k,
 $$
-so the coordinates $(p_0,\vec p)$ of $X\in\mathbb B_\Phi$ and $(t,\vec s)$ of $JX\in\mathbb B_\Psi$ are related by
+so the coordinates $(q'_t,\vec q)$ of $\tilde Q\in\mathbb B_\Phi$ and $(q_t,\vec q')$ of $J\tilde Q\in\mathbb B_\Psi$ are related by
 $$
-(t,\vec s)=(-p_0,\vec p),\qquad \text{equivalently}\qquad (p_0,\vec p)=(-t,\vec s).
+(q_t,\vec q')=(-q'_t,\vec q),\qquad \text{equivalently}\qquad (q'_t,\vec q)=(-q_t,\vec q').
 $$
-The dictionary is the instance of the general coordinate swap; it is not an identity of the two biquaternion sectors in their own coordinates, and it is the change of basis between the material basis $(ie_t,e_x,e_y,e_z)$ and its exchange image in the informational sector.
+The dictionary is the instance of the general coordinate swap; it is not an identity of the two biquaternion sectors in their own coordinates, and it is the change of basis between the material basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ and its exchange image in the informational sector.
 
 ## Summary
 
-An exchange is a real-linear isomorphism $J$ with $J(A^{+})=A^{-}$, $J(A^{-})=A^{+}$ and $J\sigma=-\sigma J$. An exchange exists exactly when $\dim A^{+}=\dim A^{-}$ and can then be chosen with $J^{2}=-\mathrm{id}$; the central exchange $J=L_{j}$ requires a central anti-fixed $j$ (and $J^{2}=-\mathrm{id}$ requires $j^{2}=-1$). A central exchange scales $N$ by $N(j)=\pm1$ when $N$ is multiplicative and $\sigma$-invariant, preserves a compatible $H$, maps the reduced polynomial $\eta^{2}-\tau\eta+\nu$ to $\eta^{2}-j\tau\eta-\nu$ and the discriminant $\Delta$ to $-\Delta$, and acts on the centre as multiplication by $j$. In the biquaternion instance $J(X)=iX$ exchanges $\mathbb B_\Psi$ and $\mathbb B_\Phi$ with the dictionary $(p_0,\vec p)\leftrightarrow(t,\vec s)=(-p_0,\vec p)$.
+An exchange is a real-linear isomorphism $J$ with $J(A^{+})=A^{-}$, $J(A^{-})=A^{+}$ and $J\sigma=-\sigma J$. An exchange exists exactly when $\dim A^{+}=\dim A^{-}$ and can then be chosen with $J^{2}=-\mathrm{id}$; the central exchange $J=L_{j}$ requires a central anti-fixed $j$ (and $J^{2}=-\mathrm{id}$ requires $j^{2}=-1$). A central exchange scales $N$ by $N(j)=\pm1$ when $N$ is multiplicative and $\sigma$-invariant, preserves a compatible $H$, maps the reduced polynomial $\eta^{2}-\tau\eta+\nu$ to $\eta^{2}-j\tau\eta-\nu$ and the discriminant $\Delta$ to $-\Delta$, and acts on the centre as multiplication by $j$. In the biquaternion instance $J(\tilde Q)=i\tilde Q$ exchanges $\mathbb B_\Psi$ and $\mathbb B_\Phi$ with the dictionary $(q'_t,\vec q)\leftrightarrow(q_t,\vec q')=(-q'_t,\vec q)$.
 
 ## Summary of Notation
 
@@ -111,7 +111,7 @@ An exchange is a real-linear isomorphism $J$ with $J(A^{+})=A^{-}$, $J(A^{-})=A^
 | $j$ | central element with $j^{2}=-1$, $\sigma(j)=-j$ |
 | $L_{j}$ | left multiplication by $j$ |
 | $\varepsilon_{j}=N(j)$ | sign of $N$ under the central exchange |
-| $\varphi$ | a chosen real-linear isomorphism $A^{+}\to A^{-}$ |
+| $\digamma_{\mathrm{map}}$ | a chosen real-linear isomorphism $A^{+}\to A^{-}$ |
 
 ## Further Reading
 

@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient: $v_\imath=(1/m)(\partial_\imath\varsigma-e A_\imath)$, $j_\imath=e\,\psi^{\natural}\psi\,v_\imath$, $\partial_\imath j_\imath=0$, and $m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\partial_\imath\mathfrak{p}$ with $\mathfrak{p}$ the pressure's contribution, $\partial_\imath\mathfrak{p}=(1/n)\partial_\imath p$. Several species obey one rule: one flow each, one common field, one neutrality constraint.
+**Claim.** One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient: $v_{\imath}=(1/m)(\partial_{\imath}\varsigma-e A_{\imath})$, $j_{\imath}=e\,\psi^{\natural}\psi\,v_{\imath}$, $\partial_{\imath} j_{\imath}=0$, and $m v_{\jmath}\partial_{\jmath} v_{\imath}=e F_{\imath\jmath}v_{\jmath}-\partial_{\imath}\mathfrak{p}$ with $\mathfrak{p}$ the pressure's contribution, $\partial_{\imath}\mathfrak{p}=(1/n)\partial_{\imath} p$. Several species obey one rule: one flow each, one common field, one neutrality constraint.
 
 The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
 
@@ -28,10 +28,10 @@ The map is a change of variables: the density is the amplitude squared, $n=\psi^
 With $\psi=\sqrt{n}\,e^{2\pi i\varsigma}$, the covariant derivative becomes
 
 $$
-D_\imath\psi=e^{2\pi i\varsigma}\Bigl(\partial_\imath\sqrt{n}+2\pi i\bigl(\partial_\imath\varsigma-e A_\imath\bigr)\sqrt{n}\Bigr),
+D_{\imath}\psi=e^{2\pi i\varsigma}\Bigl(\partial_{\imath}\sqrt{n}+2\pi i\bigl(\partial_{\imath}\varsigma-e A_{\imath}\bigr)\sqrt{n}\Bigr),
 $$
 
-so the combination $\partial_\imath\varsigma-e A_\imath$ is the gauge-invariant mechanical momentum and the velocity is it divided by the mass. A gauge transformation shifts phase and connection together: $\varsigma\mapsto\varsigma+e\chi$ and $A_\imath\mapsto A_\imath+\partial_\imath\chi$ leave $\partial_\imath\varsigma-e A_\imath$ fixed, so the momentum is invariant and the phase alone is not; a closed loop encloses $2\pi$ per flux quantum $1/e$, which is the flux quantum $1/e$. The canonical momentum is $\partial\varsigma$, the mechanical one $\partial\varsigma-e A$, and only the second is the velocity. The amplitude's gradient is not in the velocity: it enters the quantum potential $-(1/(2\pi))^2(\nabla^2\sqrt{n})/(2m\sqrt{n})$, which the connection does not reach because it is built from the modulus.
+so the combination $\partial_{\imath}\varsigma-e A_{\imath}$ is the gauge-invariant mechanical momentum and the velocity is it divided by the mass. A gauge transformation shifts phase and connection together: $\varsigma\mapsto\varsigma+e\chi$ and $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\chi$ leave $\partial_{\imath}\varsigma-e A_{\imath}$ fixed, so the momentum is invariant and the phase alone is not; a closed loop encloses $2\pi$ per flux quantum $1/e$, which is the flux quantum $1/e$. The canonical momentum is $\partial\varsigma$, the mechanical one $\partial\varsigma-e A$, and only the second is the velocity. The amplitude's gradient is not in the velocity: it enters the quantum potential $-(1/(2\pi))^2(\nabla^2\sqrt{n})/(2m\sqrt{n})$, which the connection does not reach because it is built from the modulus.
 
 ### 3. What the connection can reach
 
@@ -43,19 +43,19 @@ And the additions are visible as additions: BMT transport and the anomalous mome
 
 ### 4. The equations
 
-Continuity is $\partial_\imath j_\imath=0$ with $j_\imath=e n v_\imath$, the Noether identity of the local phase; varying the polar Lagrangian gives $\partial_0 n+\nabla\cdot(n\vec v)=0$. Euler's equation is the material derivative equal to the Lorentz force plus the pressure gradient,
+Continuity is $\partial_{\imath} j_{\imath}=0$ with $j_{\imath}=e n v_{\imath}$, the Noether identity of the local phase; varying the polar Lagrangian gives $\partial_0 n+\nabla\cdot(n\vec v)=0$. Euler's equation is the material derivative equal to the Lorentz force plus the pressure gradient,
 
 $$
-m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\frac{1}{n}\partial_\imath p ,
+m v_{\jmath}\partial_{\jmath} v_{\imath}=e F_{\imath\jmath}v_{\jmath}-\frac{1}{n}\partial_{\imath} p ,
 $$
 
-obtained by projecting $\partial_\imath T_{\imath\jmath}=e F_{\jmath\rho}j_\rho$ transverse to $v$ with $T_{\imath\jmath}=(\epsilon+p)v_\imath v_\jmath-p\,\delta_{\imath\jmath}$; the projector is why only the transverse pressure gradient accelerates, and for cold matter $\epsilon=mn$, $p=0$ the division by $n$ returns the display. Maxwell's equation is $\partial_\imath F_{\imath\jmath}=4\pi j_\jmath$ with the fluid's current as source, in the unrationalized convention with $e^{2}=\alpha_u=1/861.023$.
+obtained by projecting $\partial_{\imath} T_{\imath\jmath}=e F_{\jmath\rho}j_\rho$ transverse to $v$ with $T_{\imath\jmath}=(\epsilon+p)v_{\imath} v_{\jmath}-p\,\delta_{\imath\jmath}$; the projector is why only the transverse pressure gradient accelerates, and for cold matter $\epsilon=mn$, $p=0$ the division by $n$ returns the display. Maxwell's equation is $\partial_{\imath} F_{\imath\jmath}=4\pi j_{\jmath}$ with the fluid's current as source, in the unrationalized convention with $e^{2}=\alpha_u=1/861.023$.
 
 | equation | the display | what it states | the flattening limit |
 |---|---|---|---|
-| continuity | $\partial_\imath j_\imath=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
+| continuity | $\partial_{\imath} j_{\imath}=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
 | Euler | $m v\cdot\partial v=e F\cdot v-\partial\mathfrak{p}$ | momentum balance along the flow | neutral: Bernoulli |
-| Maxwell | $\partial_\imath F_{\imath\jmath}=j_\jmath$ | the field is sourced by the fluid | vacuum: free waves |
+| Maxwell | $\partial_{\imath} F_{\imath\jmath}=j_{\jmath}$ | the field is sourced by the fluid | vacuum: free waves |
 | state | $p=p(n,\epsilon)$ | the closure | dust: $p=0$ |
 
 ### 5. Vorticity and the sound speed
@@ -72,7 +72,7 @@ so for barotropic flow the right side vanishes and $\vec\omega_c$ is frozen into
 
 ### 6. The multi-fluid rule
 
-Each species has its own density and velocity, $j_{f\imath}=e Q_f n_f v_{f\imath}$; every species couples to the same $A_\imath$ with its own charge, so the field's source is $\sum_f j_{f\imath}$; and the total charge density vanishes on the scales described, $\sum_f Q_f n_f=0$, which gaps the longitudinal mode and makes the photon massive inside the medium. Displacing species $f$ by $\xi_f$ gives $m_f\ddot\xi_f=Q_fe\vec E$ and $\delta\rho_f=-e Q_f n_f\nabla\cdot\xi_f$, so Poisson's law differentiated twice in time gives
+Each species has its own density and velocity, $j_{f\imath}=e Q_f n_f v_{f\imath}$; every species couples to the same $A_{\imath}$ with its own charge, so the field's source is $\sum_f j_{f\imath}$; and the total charge density vanishes on the scales described, $\sum_f Q_f n_f=0$, which gaps the longitudinal mode and makes the photon massive inside the medium. Displacing species $f$ by $\xi_f$ gives $m_f\ddot\xi_f=Q_fe\vec E$ and $\delta\rho_f=-e Q_f n_f\nabla\cdot\xi_f$, so Poisson's law differentiated twice in time gives
 
 $$
 \nabla\cdot\ddot{\vec E}=-\sum_f\frac{e^{2}Q_f^{2}n_f}{m_f}\nabla\cdot\vec E

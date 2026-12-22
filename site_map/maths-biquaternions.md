@@ -32,6 +32,8 @@
 
 <a href="../articles_maths/introduction-to-the-products-their-forms-and-their-halves.html">Introduction to the Products, Their Forms and Their Halves</a>
 
+<a href="../articles_maths/the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>
+
 <a href="../articles_maths/the-plain-bilinear-product.html">The Plain Bilinear Product</a>
 
 <a href="../articles_maths/the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>
@@ -61,6 +63,8 @@
 #### Subspaces of the Biquaternion Algebra
 
 <a href="../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>
+
+<a href="../articles_maths/the-alternating-forms-and-the-exterior-square-of-the-anti-hermitian-subspace.html">The Alternating Forms and the Exterior Square of the Anti-Hermitian Subspace</a>
 
 <a href="../articles_maths/the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>
 
@@ -115,11 +119,13 @@
 
 #### The Peirce Decompositions of the Biquaternion Algebra
 
+<a href="../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-jordan-eigenspace-decomposition-of-the-four-symmetrised-products.html">The Jordan Eigenspace Decomposition of the Four Symmetrised Products</a>
+
 <a href="../articles_maths/the-two-idempotents-of-a-root-of-one.html">The Two Idempotents of a Root of One</a>
 
 <a href="../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>
 
@@ -152,6 +158,16 @@
 <a href="../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
 
 <a href="../articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>
+
+#### Peirce Data of the Four Strata
+
+<a href="../articles_maths/the-peirce-data-of-the-regular-radial-stratum.html">The Peirce Data of the Regular Radial Stratum</a>
+
+<a href="../articles_maths/the-peirce-data-of-the-regular-non-radial-stratum.html">The Peirce Data of the Regular Non-Radial Stratum</a>
+
+<a href="../articles_maths/the-peirce-data-of-the-non-regular-radial-stratum.html">The Peirce Data of the Non-Regular Radial Stratum</a>
+
+<a href="../articles_maths/the-peirce-data-of-the-non-regular-non-radial-stratum.html">The Peirce Data of the Non-Regular Non-Radial Stratum</a>
 
 #### Polar Decomposition of Biquaternions
 
@@ -594,19 +610,33 @@
 
 #### Informational Theory on Biquaternions
 
+##### The Informational Sector
+
 <a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
+
+##### Channels and Measurements
 
 <a href="../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
 
 <a href="../articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html">Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>
 
+##### Composite Systems and Registers
+
 <a href="../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>
+
+##### Entropy and Information
 
 <a href="../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
 
 <a href="../articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>
 
+<a href="../articles_maths/biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>
+
+##### Protocols
+
 <a href="../articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
+
+##### Thermality and Information Thermodynamics
 
 <a href="../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>
 
@@ -616,7 +646,7 @@
 
 <a href="../articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html">Biquaternion Information Thermodynamics: Erasure, Work and the Demon</a>
 
-<a href="../articles_maths/biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>
+##### Asymptotics and Tensor Powers
 
 <a href="../articles_maths/biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>
 
@@ -633,6 +663,10 @@
 <a href="../articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html">Biquaternion Shearer’s Inequality and the Entropy Method</a>
 
 <a href="../articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
+
+##### Instances
+
+<a href="../articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
 
 #### Material Theory on Biquaternions
 

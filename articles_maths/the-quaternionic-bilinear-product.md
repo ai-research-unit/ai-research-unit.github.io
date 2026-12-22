@@ -159,7 +159,7 @@ $$
 
 **Remark (a degenerate Jordan product).** A commutative product whose image is one-dimensional is a Jordan algebra with the Jordan identity for the trivial reason that every product of three elements is a scalar times $e_t$. The identity is still not automatic: the defect of this symmetrisation is one-dimensional and the witness is $\tilde Q_1=\tilde Q_2=\vec e_x$. The reason is that the product has no unit on the right, and the Jordan identity is stated with a unit.
 
-**Remark (the antisymmetrisation).** The antisymmetrisation carries three pieces, the two mixed terms and the cross term, and it has zero diagonal. Its image is three-dimensional and it is the vector subspace, so the antisymmetrisation lands in the vector subspace and takes the scalar coordinate of neither argument into the value except through the mixed terms. The Jacobi identity fails, with a three-dimensional defect and the witness $(\tilde Q_1,\tilde Q_2,\tilde Q_3)=(e_t,\vec e_x,\vec e_y)$ giving $-\vec e_z$.
+**Remark (the antisymmetrisation).** The antisymmetrisation carries three pieces, the two mixed terms and the cross term, and it has zero diagonal. Its image is three-dimensional and it is the vector subspace, so the antisymmetrisation lands in the vector subspace and takes the scalar coordinate of neither argument into the value except through the mixed terms. The Jacobi identity fails, with a three-dimensional defect and the witness $(\tilde Q_1,\tilde Q_2,\tilde Q_3)=(e_t,\vec e_x,\vec e_y)$ giving $-\vec e_z$. The Lie and Jordan axioms and the admissibility conditions on the halves are [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html).
 
 ### The Jordan Structure of the Symmetric Quaternionic Product
 
@@ -217,20 +217,22 @@ and the cone of squares of the Hermitian subspace is the whole line $\mathbb{R}e
 
 **Remark (the isotropic elements).** The square vanishes exactly on the isotropic cone of $N$, the set $t^2=\lvert\vec s\rvert^2$, which is a cone of real dimension three in $\mathbb{B}_{\Psi}$. Every element of that cone is a nilpotent of the algebra, and it is the reason the algebra has zero divisors that the form does not see.
 
-#### The Peirce Theory
+#### The Jordan Eigenspace Decomposition of the Symmetrised Product
 
+
+This section is the Jordan eigenspace decomposition of the symmetrised product, the eigenspaces of $L(\tilde Q_{\mathrm{id}})$ in the Jordan algebra of the symmetrisation.
 **Proposition (the idempotents).** The idempotents of the algebra are $0$ and $e_t$.
 
 *Proof.* The equation $\tilde Q_{\mathrm{id}}\bullet_{\natural}\tilde Q_{\mathrm{id}}=\tilde Q_{\mathrm{id}}$ reads $N(\tilde Q_{\mathrm{id}})e_t=\tilde Q_{\mathrm{id}}$, so $\tilde Q_{\mathrm{id}}=\lambda e_t$ with $\lambda^2=\lambda$, that is $\lambda\in\{0,1\}$. Verified by solving the quadratic conditions in the coefficient basis.
 
-**Theorem (the Peirce decomposition is trivial).** At $\tilde Q_{\mathrm{id}}=e_t$ the multiplication operator $L(e_t)$ has the eigenvalues $1,0,0,0$, with
+**Theorem (the Jordan eigenspace decomposition is trivial).** At $\tilde Q_{\mathrm{id}}=e_t$ the multiplication operator $L(e_t)$ has the eigenvalues $1,0,0,0$, with
 $$
 \mathbb{B}_{1}=\mathbb{C}e_t,\qquad \mathbb{B}_{0}=\mathbb{B}_{V}=\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z .
 $$
 
 *Proof.* $L(e_t)\tilde Q=\langle e_t,\tilde Q\rangle_{\natural}e_t=Q_te_t$, whose matrix in the coefficient basis has rank one, with the spectrum displayed. The eigenspaces are computed exactly; at $\tilde Q_{\mathrm{id}}=0$ the operator vanishes and the decomposition is $\mathbb{B}_0=\mathbb{B}$.
 
-**Proposition (the Peirce rules, one of which fails).** With the two spaces as above,
+**Proposition (the Jordan multiplication rules, one of which fails).** With the two spaces as above,
 $$
 \mathbb{B}_{1}\bullet_{\natural}\mathbb{B}_{1}\subset\mathbb{B}_{1},\qquad
 \mathbb{B}_{1}\bullet_{\natural}\mathbb{B}_{0}=0,\qquad
@@ -239,9 +241,9 @@ $$
 
 *Proof.* $e_t\bullet_{\natural}e_t=e_t$; $e_t\bullet_{\natural}\vec e_x=0$; $\vec e_x\bullet_{\natural}\vec e_y=\delta_{xy}e_t$, which is $e_t$ or $0$ and in both cases in $\mathbb{B}_1$. Verified on the basis of the two spaces.
 
-**Remark (the failed rule is the failed identity).** The third inclusion is the one that violates the standard Peirce rule $\mathbb{B}_{0}\bullet\mathbb{B}_{0}\subset\mathbb{B}_{0}$, and it is exactly the failure of the Jordan identity: an algebra whose Peirce spaces multiply as prescribed satisfies the identity, and the defect computed above is the measure of the deviation. The two facts are one fact, and the closed form $N(\tilde Q_1)(\vec Q_1,\vec Q_2)e_t$ is the deviation read on the pair $(\mathbb{B}_0,\mathbb{B}_0)$.
+**Remark (the failed rule is the failed identity).** The third inclusion is the one that violates the standard Jordan rule $\mathbb{B}_{0}\bullet\mathbb{B}_{0}\subset\mathbb{B}_{0}$, and it is exactly the failure of the Jordan identity: an algebra whose Jordan spaces multiply as prescribed satisfies the identity, and the defect computed above is the measure of the deviation. The two facts are one fact, and the closed form $N(\tilde Q_1)(\vec Q_1,\vec Q_2)e_t$ is the deviation read on the pair $(\mathbb{B}_0,\mathbb{B}_0)$.
 
-**Remark (the collapse of the Peirce theory).** A decomposition into two spaces with the second one mapping into the first is not a Peirce decomposition in the sense of the classical theory: the Peirce spaces are supposed to be orthogonal idempotent pieces, and here $\mathbb{B}_0$ is not closed under multiplication. The theory of [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html) therefore does not apply to this product, and the reason is the absence of an invertible element rather than a defect of the algebra.
+**Remark (the collapse of the Jordan eigenspace structure).** A decomposition into two spaces with the second one mapping into the first is not a Jordan eigenspace decomposition in the sense of the classical theory: the Jordan spaces are supposed to be orthogonal idempotent pieces, and here $\mathbb{B}_0$ is not closed under multiplication. The class of decompositions into orthogonal idempotent pieces therefore does not apply to this product; the reason is the absence of a unit rather than a defect of the algebra.
 
 #### The Operators
 
@@ -326,7 +328,7 @@ with $[\vec e_y,\vec e_z]_{\natural}=-\vec e_x$, $[\vec e_z,\vec e_x]_{\natural}
 | $\vec e_y$ | $-\vec e_y$ | $\vec e_z$ | $0$ | $-\vec e_x$ |
 | $\vec e_z$ | $-\vec e_z$ | $-\vec e_y$ | $\vec e_x$ | $0$ |
 
-**Remark (the reading of the table).** The table is the table of the affine algebra of the plane: the scalar unit acts on the vector subspace by the identity with a sign on the two sides, and the vector units act on each other by minus the cross product. The scalar line is not a centre, and the alteration of the scalar action is exactly what the Jordan article of the same product sees as the collapse of the Peirce theory.
+**Remark (the reading of the table).** The table is the table of the affine algebra of the plane: the scalar unit acts on the vector subspace by the identity with a sign on the two sides, and the vector units act on each other by minus the cross product. The scalar line is not a centre, and the alteration of the scalar action is exactly what the Jordan article of the same product sees as the collapse of the Jordan eigenspace structure.
 
 **Corollary (the trace of the adjoint).** $\operatorname{tr}(\operatorname{ad}e_t)=3$ and $\operatorname{tr}(\operatorname{ad}\vec e_x)=0$.
 
@@ -471,5 +473,6 @@ and the same with $L_{\mathrm{axf}}^{\mathsf T}$ in the axis-free frame, where t
 - [The Four Conjugations](the-four-conjugations.html), for ${}^{\natural}$.
 - [The Plain Sesquilinear Product](the-plain-sesquilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the two products with the star.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms and their comparison.
+- [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html), for the Lie and Jordan axioms and the admissibility conditions on the halves.
 - [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html), for the algebraic norm and its cone.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four norms side by side.

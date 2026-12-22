@@ -86,10 +86,10 @@ On $\mathbb B$ the four forms are $H$, $P$, $N$, $\mathrm{Kr}$; on each sector t
 
 | form | on $\mathbb B_\Psi$ | on $\mathbb B_\Phi$ |
 |---|---|---|
-| $H$ | $t^{2}+\lvert\vec s\rvert^{2}$ | $p_0^{2}+\lvert\vec p\rvert^{2}$ |
-| $P$ | $t^{2}+\lvert\vec s\rvert^{2}=H$ | $-p_0^{2}-\lvert\vec p\rvert^{2}=-H$ |
-| $N$ | $t^{2}-\lvert\vec s\rvert^{2}$ | $-p_0^{2}+\lvert\vec p\rvert^{2}$ |
-| $\mathrm{Kr}$ | $t^{2}-\lvert\vec s\rvert^{2}=N$ | $p_0^{2}-\lvert\vec p\rvert^{2}=-N$ |
+| $H$ | $q_t{}^2+\lvert\vec q'\rvert^{2}$ | $q'_t{}^2+\lvert\vec q\rvert^{2}$ |
+| $P$ | $q_t{}^2+\lvert\vec q'\rvert^{2}=H$ | $-q'_t{}^2-\lvert\vec q\rvert^{2}=-H$ |
+| $N$ | $q_t{}^2-\lvert\vec q'\rvert^{2}$ | $-q'_t{}^2+\lvert\vec q\rvert^{2}$ |
+| $\mathrm{Kr}$ | $q_t{}^2-\lvert\vec q'\rvert^{2}=N$ | $q'_t{}^2-\lvert\vec q\rvert^{2}=-N$ |
 
 So $P=H$ and $\mathrm{Kr}=N$ on $\mathbb B_\Psi$, while $P=-H$ and $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. The inertias are $H:(4,0)$ on both sectors, $P:(4,0)$ on $\mathbb B_\Psi$ and $(0,4)$ on $\mathbb B_\Phi$, $N:(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$, $\mathrm{Kr}:(1,3)$ on both. The general theory keeps the two involutions ${}^{*}$ (the sector involution) and ${}^{\natural}$ (the fundamental symmetry) separate; the collapse is a property of the quadratic algebra and is not assumed in the general statements.
 

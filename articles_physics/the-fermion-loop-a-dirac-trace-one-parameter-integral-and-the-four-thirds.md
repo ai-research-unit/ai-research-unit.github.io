@@ -96,7 +96,7 @@ $$
 ## Checks
 
 1. **The parameter integral.** $\int_0^1x(1-x)\,dx=\frac16$; two lines by parts, and the only transcendental-free integral in the computation.
-2. **The projector.** $P_{\imath\jmath}P_{\imath\jmath}=(q^{2}\delta_{\imath\jmath}-q_\imath q_\jmath)(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath})=q^{4}d-2q^{4}+q^{4}=(d-1)q^{4}$ ✓.
+2. **The projector.** $P_{\imath\jmath}P_{\imath\jmath}=(q^{2}\delta_{\imath\jmath}-q_{\imath} q_{\jmath})(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath})=q^{4}d-2q^{4}+q^{4}=(d-1)q^{4}$ ✓.
 3. **The cancellation.** The projected numerator carries a $(d-1)$ from $P_{\imath\jmath}P_{\imath\jmath}$ and the same $(d-1)$ sits in the denominator; the quotient is $d$-independent in that factor. A computation that forgets to divide gives $4T_R$ at $d=4$ instead of $\frac43$ — a factor three too large, which names the error.
 4. **The value.** $\frac43=\frac{4\cdot2}{6}$ ✓, and $\frac{3d-4}{d}\big|_{d=4}=2$ ✓.
 5. **QED.** $T_R=1$, $N_f=1$, one Dirac of unit charge: $b_0=-\frac43$, which is the measured running's slope in the form $\frac{1}{\alpha(\mu)}=\frac{1}{\alpha(\mu_0)}-\frac{2}{3\pi}\ln\frac{\mu}{\mu_0}$ ✓.

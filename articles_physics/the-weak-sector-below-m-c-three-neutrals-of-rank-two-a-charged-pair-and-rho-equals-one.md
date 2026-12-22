@@ -141,9 +141,9 @@ to $W_R$ at tree level.
 **The two masses.** With $\langle H\rangle$ along the lower component and $\langleΞ\rangle$ along the lepton line of the right doublet,
 
 $$
-(D_\imath H)^{\dagger}(D_\imath H)\supset\tfrac14g_L^{2}v^{2}\,W_{+,L}W_{-,L},
+(D_{\imath} H)^{\dagger}(D_{\imath} H)\supset\tfrac14g_L^{2}v^{2}\,W_{+,L}W_{-,L},
 \qquad
-(D_\imathΞ)^{\dagger}(D_\imathΞ)\supset\tfrac14g_R^{2}v_C^{2}\,W_{+,R}W_{-,R},
+(D_{\imath}Ξ)^{\dagger}(D_{\imath}Ξ)\supset\tfrac14g_R^{2}v_C^{2}\,W_{+,R}W_{-,R},
 $$
 
 and the block is diagonal:
@@ -193,17 +193,17 @@ $$
 with the two diagonal entries neutral and the two off-diagonal entries charged. With the right factor acting by $B\mapsto B\,\sigma_a^{\mathsf T}/2$,
 
 $$
-D_\imath B=\partial_\imath B-i g_L\frac{\sigma_a}{2}W_{a,L\imath}B+i g_R B\frac{\sigma_a^{\mathsf T}}{2}W_{a,R\imath},
+D_{\imath} B=\partial_{\imath} B-i g_L\frac{\sigma_a}{2}W_{a,L\imath}B+i g_R B\frac{\sigma_a^{\mathsf T}}{2}W_{a,R\imath},
 $$
 
 and the off-diagonal entries at the vacuum are
 
 $$
-(D_\imath B)_{12}=-\frac{i}{\sqrt2}g_L\kappa'\,W_{+,L}+\frac{i}{\sqrt2}g_R\kappa\,W_{-,R},\qquad
-(D_\imath B)_{21}=-\frac{i}{\sqrt2}g_L\kappa\,W_{-,L}+\frac{i}{\sqrt2}g_R\kappa'\,W_{+,R}.
+(D_{\imath} B)_{12}=-\frac{i}{\sqrt2}g_L\kappa'\,W_{+,L}+\frac{i}{\sqrt2}g_R\kappa\,W_{-,R},\qquad
+(D_{\imath} B)_{21}=-\frac{i}{\sqrt2}g_L\kappa\,W_{-,L}+\frac{i}{\sqrt2}g_R\kappa'\,W_{+,R}.
 $$
 
-**The block.** With the kinetic term $\tfrac12\operatorname{tr}\bigl[(D_\imath B)^{\dagger}(D_\imath B)\bigr]$,
+**The block.** With the kinetic term $\tfrac12\operatorname{tr}\bigl[(D_{\imath} B)^{\dagger}(D_{\imath} B)\bigr]$,
 
 $$
 \mathcal M^{2}_{\pm}=\frac14\begin{pmatrix}g_L^{2}v^{2}&\pm2g_Lg_R\kappa\kappa'\\ \pm2g_Lg_R\kappa\kappa'&g_R^{2}v^{2}\end{pmatrix}.

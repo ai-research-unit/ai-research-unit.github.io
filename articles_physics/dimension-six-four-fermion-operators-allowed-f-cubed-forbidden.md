@@ -32,15 +32,15 @@ $$
 it is not the dimension-8 list, which the matching's article carries; and it is not a claim that the four-fermion
 operators are large. It is the list's logic at dimension 6.
 
-**Standing.** The fields are the photon's $A_\imath$ and the electron's $\tilde{Ξ}$; the field strength is
-$F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, antisymmetric by construction; the dimension is counted in
+**Standing.** The fields are the photon's $A_{\imath}$ and the electron's $\tilde{Ξ}$; the field strength is
+$F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, antisymmetric by construction; the dimension is counted in
 mass units with $d=4$. The charges are $e$ and $Q_f$.
 
 ## Fields, Representations and Admissible Terms
 
 The list is built from the fields' dimensions, their Lorentz representations and the symmetries.
 
-**The counting.** $A_\imath$ has dimension 1, $F_{\imath\jmath}$ dimension 2, $\tilde{Ξ}$ dimension $\frac32$, and a
+**The counting.** $A_{\imath}$ has dimension 1, $F_{\imath\jmath}$ dimension 2, $\tilde{Ξ}$ dimension $\frac32$, and a
 four-fermion operator has dimension 6. A purely photonic operator at dimension 6 must be built from three field
 strengths, and the only Lorentz scalars are $F^{3}$, $F^{2}\tilde F$ and their parity partners.
 
@@ -87,7 +87,7 @@ absence of a logarithmic divergence with the $F^{3}$ tensor structure. The absen
 
 The chain from the density to the list has two links, and the second is the identity.
 
-**The density's fields.** The photon's $A_\imath$ and the electron's $\tilde{Ξ}$, with the gauge invariance that fixes the
+**The density's fields.** The photon's $A_{\imath}$ and the electron's $\tilde{Ξ}$, with the gauge invariance that fixes the
 allowed combinations. The link is the field content, and it is the list's input.
 
 **The dimension counting and the identity.** Each operator's dimension is the fields' sum, and each candidate is

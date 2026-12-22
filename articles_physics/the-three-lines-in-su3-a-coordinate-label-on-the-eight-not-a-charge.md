@@ -180,10 +180,10 @@ The objection, named before it is answered. *If the singlet is the $B-L$ boson, 
 
 ## The Labels Are Coordinates Here Too
 
-Nothing about the previous article's argument changes at $M_{\mathrm{VR}}$. The connection is still $A_\imath=\sum_{a}\varepsilon_{a}A_{a,\imath}t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
+Nothing about the previous article's argument changes at $M_{\mathrm{VR}}$. The connection is still $A_{\imath}=\sum_{a}\varepsilon_{a}A_{a,\imath}t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
 
 $$
-A_\imath\ \longmapsto\ U A_\imath U^{\dagger}+\tfrac{i}{g_3}U\partial_\imath U^{\dagger},
+A_{\imath}\ \longmapsto\ U A_{\imath} U^{\dagger}+\tfrac{i}{g_3}U\partial_{\imath} U^{\dagger},
 \qquad
 \sum_{a}A_{a,\imath}\ \longmapsto\ \sum_{b}R_{ab}A_{b,\imath}+\text{inhomogeneous}.
 $$

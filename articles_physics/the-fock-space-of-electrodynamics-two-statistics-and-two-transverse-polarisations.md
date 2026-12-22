@@ -35,8 +35,8 @@ it is unnecessary, and it does not fix the normalisation of the states — that 
 
 ## The Photon's Space
 
-**The modes.** The free field is expanded in plane waves with four polarisation vectors $\epsilon^{(\lambda)}_\imath$,
-$\lambda=0,1,2,3$. The equal-time commutator $[A_\imath(\vec x),\Pi_\jmath(\vec y)]=i\delta_{\imath\jmath}\delta^{3}(\vec x-\vec y)$
+**The modes.** The free field is expanded in plane waves with four polarisation vectors $\epsilon^{(\lambda)}_{\imath}$,
+$\lambda=0,1,2,3$. The equal-time commutator $[A_{\imath}(\vec x),\Pi_{\jmath}(\vec y)]=i\delta_{\imath\jmath}\delta^{3}(\vec x-\vec y)$
 gives
 
 $$

@@ -10,7 +10,7 @@
 ### 1. The free Lagrangian
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_{a=1}^{8}(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath})^2
+=-\frac14\sum_{a=1}^{8}(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath})^2
 -\frac14F_{\imath\jmath}F_{\imath\jmath}
 +\sum_{i=1}^{9}\bar\psi_i(\mathbf D_\partial-m_i)\psi_i.
 $$
@@ -51,7 +51,7 @@ The full article writes the quadratic Lagrangian, explains the disappearance of 
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The Lagrangian reduces to the quadratic part, $\mathcal L_{\mathrm{free}}=-\tfrac14(\partial_\imath A_\jmath-\partial_\jmath A_\imath)^2-\tfrac14(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath})^2+\sum_\psi\bar\psi(\mathbf D_\partial-m_\psi)\psi$, with eight copies of the free Maxwell term for the gluon colour components. The gauge fields have no interactions, no ghosts beyond the free determinant, and no running; each massless vector has two physical transverse polarisations.
+**Derivation snapshot.** The Lagrangian reduces to the quadratic part, $\mathcal L_{\mathrm{free}}=-\tfrac14(\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath})^2-\tfrac14(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath})^2+\sum_\psi\bar\psi(\mathbf D_\partial-m_\psi)\psi$, with eight copies of the free Maxwell term for the gluon colour components. The gauge fields have no interactions, no ghosts beyond the free determinant, and no running; each massless vector has two physical transverse polarisations.
 
 **Counting check.** The free layer has one photon and eight gluon fields, all massless and non-interacting, plus nine massive Dirac species. Its only continuous parameters are nine masses; there is no coupling, theta, running, or confinement.
 

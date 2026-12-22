@@ -105,7 +105,7 @@ The counting is the same and the notation differs.
 The field equation is where the census's load-bearing role becomes a statement about linearity.
 
 **The equations.** Varying the twenty-nine rows gives $(-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-m_f)\tilde{Ξ}_f=0$ for the twelve Dirac
-rows, $\partial_\imath G_{a,\imath\jmath}=0$ and its Abelian counterparts for the four curvature rows, the Proca equations
+rows, $\partial_{\imath} G_{a,\imath\jmath}=0$ and its Abelian counterparts for the four curvature rows, the Proca equations
 $(\Box+M^{2})W=0$, and $(\Box+m_h^{2})h=0$ for the scalar. Every equation is linear.
 
 **What a dimension-six row would do.** The row $-\tfrac12h^{6}/\Lambda^{2}$ would vary to

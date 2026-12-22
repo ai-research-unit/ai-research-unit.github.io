@@ -14,9 +14,9 @@ is the reading of their solutions.
 
 $$
 \boxed{\;
-u_\imath=\frac{j_\imath}{\rho},\qquad
-\partial_\imath(\rho u_\imath)=0,\qquad
-u_\imath\nabla_\imath u_\jmath=0,\qquad
+u_{\imath}=\frac{j_{\imath}}{\rho},\qquad
+\partial_{\imath}(\rho u_{\imath})=0,\qquad
+u_{\imath}\nabla_{\imath} u_{\jmath}=0,\qquad
 \text{no connection.}\;}
 $$
 
@@ -49,9 +49,9 @@ $$
 The Klein–Gordon equation becomes
 
 $$
-\partial_\imath(\rho u_\imath)=0,
+\partial_{\imath}(\rho u_{\imath})=0,
 \qquad
-u_\imath=\frac{\partial_\imath S}{m},
+u_{\imath}=\frac{\partial_{\imath} S}{m},
 $$
 
 with a quantum potential
@@ -73,7 +73,7 @@ where $U$ is a Lorentz transformation and $\chi$ is a fixed spinor. The free Dir
 equation for the frame, and the velocity is the frame's time direction:
 
 $$
-u_\imath=ic\,U^{-2}.
+u_{\imath}=ic\,U^{-2}.
 $$
 
 The spin is the frame's third direction, and the transport is the free one.
@@ -81,17 +81,17 @@ The spin is the frame's third direction, and the transport is the free one.
 **The vector.** Write
 
 $$
-A_\imath=\varrho\,u_\imath,
+A_{\imath}=\varrho\,u_{\imath},
 \qquad
-u_\imath u_\imath=-1 .
+u_{\imath} u_{\imath}=-1 .
 $$
 
-The Proca equation becomes a continuity equation for $\varrho$ and a transport equation for $u_\imath$:
+The Proca equation becomes a continuity equation for $\varrho$ and a transport equation for $u_{\imath}$:
 
 $$
-\partial_\imath(\varrho u_\imath)=0,
+\partial_{\imath}(\varrho u_{\imath})=0,
 \qquad
-u_\imath\nabla_\imath u_\jmath=0 .
+u_{\imath}\nabla_{\imath} u_{\jmath}=0 .
 $$
 
 The vorticity is the field strength, and the free flow is irrotational where the field strength vanishes.
@@ -100,9 +100,9 @@ The vorticity is the field strength, and the free flow is irrotational where the
 
 | carrier | the velocity |
 |---|---|
-| spin-1 | $A_\imath/\varrho$ |
+| spin-1 | $A_{\imath}/\varrho$ |
 | spin-1/2 | $ic\,U^{-2}$ |
-| spin-0 | $\partial_\imath S/m$ |
+| spin-0 | $\partial_{\imath} S/m$ |
 
 The three velocities are the free equations' characteristics. In each case the velocity is built from the field and
 its gradient, and the trajectory is its integral curve. The three are not the same vector; they are the same
@@ -118,7 +118,7 @@ The charge of the free layer is zero. The covariant derivative has become the or
 connection has become zero. The trajectory is therefore the free one:
 
 $$
-u_\imath\partial_\imath u_\jmath=0,
+u_{\imath}\partial_{\imath} u_{\jmath}=0,
 $$
 
 with no Lorentz force and no potential. The acceleration is zero, and the integral curve is a straight line.
@@ -140,7 +140,7 @@ trajectory.
 The equation is
 
 $$
-u_\imath\partial_\imath s=0,
+u_{\imath}\partial_{\imath} s=0,
 $$
 
 where $s$ is the spin vector. The equation is the free one; the interacting equation has a term proportional to the
@@ -201,7 +201,7 @@ the point at rest. The check is the trajectory.
 The free trajectory is the zero-charge trajectory, and the contrast with the interacting one is the content of the
 case.
 
-**The Lorentz force.** In the display the trajectory obeys $m\,\mathrm du_\imath/\mathrm d\tau=eF_{\imath\jmath}u_{\jmath}$. In
+**The Lorentz force.** In the display the trajectory obeys $m\,\mathrm du_{\imath}/\mathrm d\tau=eF_{\imath\jmath}u_{\jmath}$. In
 the free layer the right-hand side is zero, because the charge is zero. The statement is not that the force is small;
 it is that the charge that would produce it is not there.
 
@@ -226,7 +226,7 @@ limits are the straight line, the null geodesic and the point at rest.
 |---|---|
 | $\rho,\varrho$ | the scalar and vector densities |
 | $S$ | the phase |
-| $u_\imath$ | the velocity |
+| $u_{\imath}$ | the velocity |
 | $U$ | the spinor frame |
 | $Q$ | the quantum potential |
 

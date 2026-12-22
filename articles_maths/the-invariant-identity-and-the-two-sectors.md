@@ -67,17 +67,17 @@ Suppose (trace) holds and the trace restricts to both sectors. The single identi
 $$
 \tau|_{A^{+}},\qquad \tau|_{A^{-}},\qquad N|_{A^{+}},\qquad N|_{A^{-}},
 $$
-all invariant under every $\mathrm{Ad}_u$ with $u\in U_\sigma$. The word *four* counts the two functions on the two sectors; it does not assert that the four values are independent. In the biquaternion instance $\tau=2\,\mathrm{Sc}$ restricts to the real scalar coordinate $2t$ on $\mathbb B_\Psi$ and to the imaginary scalar coordinate $2ip_0$ on $\mathbb B_\Phi$, while $N$ restricts to $t^{2}-|\vec s|^{2}$ on $\mathbb B_\Psi$ and to $-p_0^{2}+|\vec p|^{2}$ on $\mathbb B_\Phi$; the four functions are the four coordinate invariants of the instance article. In the real standing setting, by [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html), $\tau$ vanishes on $A^{-}$ when the reduced coefficients are real and fixed by $\sigma$, so the invariant $\tau|_{A^{-}}$ is the zero function there; the identity still holds and its vanishing is the content of the sector trace statement.
+all invariant under every $\mathrm{Ad}_u$ with $u\in U_\sigma$. The word *four* counts the two functions on the two sectors; it does not assert that the four values are independent. In the biquaternion instance $\tau=2\,\mathrm{Sc}$ restricts to the real scalar coordinate $2q_t$ on $\mathbb B_\Psi$ and to the imaginary scalar coordinate $2iq'_t$ on $\mathbb B_\Phi$, while $N$ restricts to $q_t^{2}-|\vec q'|^{2}$ on $\mathbb B_\Psi$ and to $-q'_t{}^{2}+|\vec q|^{2}$ on $\mathbb B_\Phi$; the four functions are the four coordinate invariants of the instance article. In the real standing setting, by [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html), $\tau$ vanishes on $A^{-}$ when the reduced coefficients are real and fixed by $\sigma$, so the invariant $\tau|_{A^{-}}$ is the zero function there; the identity still holds and its vanishing is the content of the sector trace statement.
 
 The group $U_\sigma$ also preserves the companion $P$ (under (trace)), the positive cone $C_+$ (by the congruence property of the cone), and the decomposition $A=A^{+}\oplus A^{-}$; the last two require no hypothesis beyond the involution.
 
 ## The Biquaternion Instance
 
-For $A=\mathbb B$ with $\sigma={}^{*}$, the involution group is $U_\sigma=\{U:UU^{*}=e_t\}$, the group of unitary $2\times2$ complex matrices in the matrix image; the action is $X\mapsto UXU^{*}$ with $X^{*}=X$ on $\mathbb B_\Psi$ and $X^{*}=-X$ on $\mathbb B_\Phi$. The identity reads
+For $A=\mathbb B$ with $\sigma={}^{*}$, the involution group is $U_\sigma=\{\tilde U:\tilde U\tilde U^{*}=e_t\}$, the group of unitary $2\times2$ complex matrices in the matrix image; the action is $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ with $\tilde Q^{*}=\tilde Q$ on $\mathbb B_\Psi$ and $\tilde Q^{*}=-\tilde Q$ on $\mathbb B_\Phi$. The identity reads
 $$
-2\,\mathrm{Sc}(UXU^{*})=2\,\mathrm{Sc}(X),\qquad N(UXU^{*})=N(X),
+2\,\mathrm{Sc}(\tilde U\tilde Q\tilde U^{*})=2\,\mathrm{Sc}(\tilde Q),\qquad N(\tilde U\tilde Q\tilde U^{*})=N(\tilde Q),
 $$
-and the four restrictions are the scalar part and the norm on each sector. The cone $C_+$ of $\mathbb B_\Psi$ is preserved by the action, as is the null cone of $N$ on each sector. The identity for the larger congruence group $G_N=\{Q\in\mathbb B:Q\text{ invertible},|N(Q)|=1\}$ is not available: its elements need not satisfy $\sigma(g)g=1$, and $C_g$ does not preserve the trace in general; the distinction is the subject of [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html).
+and the four restrictions are the scalar part and the norm on each sector. The cone $C_+$ of $\mathbb B_\Psi$ is preserved by the action, as is the null cone of $N$ on each sector. The identity for the larger congruence group $G_N=\{\tilde Q\in\mathbb B:\tilde Q\text{ invertible},|N(\tilde Q)|=1\}$ is not available: its elements need not satisfy $\sigma(g)g=1$, and $C_g$ does not preserve the trace in general; the distinction is the subject of [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html).
 
 ## Summary
 

@@ -201,7 +201,7 @@ $$
 
 *Proof.* Adding and subtracting the two orders of the product, whose scalar parts and mixed terms agree and whose cross terms are opposite. The reconstruction is the sum of the two displays. Verified on general elements.
 
-**Remark (the two halves are of different kinds).** The symmetrisation is commutative and unital, with $e_t$ on both sides, and satisfies the Jordan identity; it is the only one of the four symmetrisations that does. The antisymmetrisation is alternating, has zero diagonal, has no unit, and satisfies the Jacobi identity; it is the only one of the four antisymmetrisations that does.
+**Remark (the two halves are of different kinds).** The symmetrisation is commutative and unital, with $e_t$ on both sides, and satisfies the Jordan identity; it is the only one of the four symmetrisations that does. The antisymmetrisation is alternating, has zero diagonal, has no unit, and satisfies the Jacobi identity; it is the only one of the four antisymmetrisations that does. The two axioms, the admissibility conditions and the defects of the other three columns are [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html).
 
 **Corollary (the alternation of the second half).** $\tilde Q\wedge\tilde Q=0$ and $\tilde Q_1\wedge\tilde Q_2=-\tilde Q_2\wedge\tilde Q_1$. The second half is therefore not a product with a diagonal: every square in it vanishes, and it carries no idempotent, no norm and no inverse.
 
@@ -279,8 +279,10 @@ so a square has scalar part $T=t^2+\lvert\vec s\rvert^2$ and vector part $i\vec 
 
 **Remark (the comparison).** Of the four cones of squares, this one is the largest proper one. The symmetric plain sesquilinear product gives the ray $\mathbb{R}_{\geq0}e_t$, and the two remaining symmetrisations give the whole line $\mathbb{R}e_t$, which is not a cone but a line. The four are read together in [Hermitian Squares and the Algebraic Positive Cone](hermitian-squares-and-the-algebraic-positive-cone.html) and in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-symmetrisations).
 
-#### The Peirce Theory
+#### The Jordan Eigenspace Decomposition of the Symmetrised Product
 
+
+This section is the Jordan eigenspace decomposition of the symmetrised product, the eigenspaces of $L(\tilde Q_{\mathrm{id}})$ in the Jordan algebra of the symmetrisation.
 **Proposition (the idempotents).** The idempotents of the algebra are the solutions of $\tilde Q_{\mathrm{id}}^2=\tilde Q_{\mathrm{id}}$. Besides $0$ and $e_t$ there are the rank-one idempotents
 $$
 \tilde Q_{\mathrm{id}}=\tfrac12\bigl(e_t+i\vec u\bigr),\qquad \tilde Q_{\mathrm{id}}'=\tfrac12\bigl(e_t-i\vec u\bigr),\qquad \lvert\vec u\rvert=1,
@@ -289,7 +291,7 @@ with $\tilde Q_{\mathrm{id}}+\tilde Q_{\mathrm{id}}'=e_t$ and $\tilde Q_{\mathrm
 
 *Proof.* The equation at $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ reads $\tfrac14(e_t+2i\vec u-\vec u^2)=\tfrac12(e_t+i\vec u)$, that is $\tfrac14(e_t+2i\vec u+e_t)=\tfrac12(e_t+i\vec u)$. The complement is computed the same way, and the product of the two is $\tfrac14(e_t^2-(i\vec u)^2)=\tfrac14(e_t-e_t)=0$.
 
-**Theorem (the Peirce decomposition).** At $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec e_x)$ the multiplication operator $L(\tilde Q_{\mathrm{id}})$ has the eigenvalues $1,\tfrac12,0$ with multiplicities $1,2,1$, and
+**Theorem (the Jordan eigenspace decomposition).** At $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec e_x)$ the multiplication operator $L(\tilde Q_{\mathrm{id}})$ has the eigenvalues $1,\tfrac12,0$ with multiplicities $1,2,1$, and
 $$
 \mathbb{B}=\mathbb{B}_{1}\oplus\mathbb{B}_{1/2}\oplus\mathbb{B}_{0},\qquad
 \mathbb{B}_{1}=\mathbb{C}\tilde Q_{\mathrm{id}},\quad \mathbb{B}_{1/2}=\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z,\quad \mathbb{B}_{0}=\mathbb{C}\tilde Q_{\mathrm{id}}'.
@@ -297,7 +299,7 @@ $$
 
 *Proof.* The matrix of $L(\tilde Q_{\mathrm{id}})$ in the coefficient basis has the characteristic polynomial $\lambda(\lambda-\tfrac12)^2(\lambda-1)$; the eigenspaces are computed exactly. At $\tilde Q_{\mathrm{id}}=e_t$ the operator is the identity and the decomposition collapses to $\mathbb{B}_1=\mathbb{B}$.
 
-**Proposition (the Peirce rules).** The Peirce spaces multiply as
+**Proposition (the Jordan multiplication rules).** The Jordan spaces multiply as
 
 | | $\mathbb{B}_{1}$ | $\mathbb{B}_{1/2}$ | $\mathbb{B}_{0}$ |
 |---|---|---|---|
@@ -307,7 +309,7 @@ $$
 
 *Proof.* Six inclusions, each verified on the basis of the three spaces. The vanishing of $\mathbb{B}_1\bullet\mathbb{B}_0$ is $\tilde Q_{\mathrm{id}}\bullet\tilde Q_{\mathrm{id}}'=0$; the inclusion $\mathbb{B}_{1/2}\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_1\oplus\mathbb{B}_0$ is $\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_y\bullet\vec e_z=0$.
 
-**Remark (the three blocks read as population and coherence).** The decomposition carries a reading that the state language of the corpus makes plain. At $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ the block $\mathbb{B}_1=\mathbb{C}\tilde Q_{\mathrm{id}}$ is the line of the state, $\mathbb{B}_0=\mathbb{C}\tilde Q_{\mathrm{id}}'$ is the line of the orthogonal state, and $\mathbb{B}_{1/2}$ is the plane of the remaining two directions, the ones that the idempotent moves by one half. In the matrix display the first two are the diagonal rays $\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}'$ and the third is the pair of off-diagonal lines. So $\mathbb{B}_1$ and $\mathbb{B}_0$ are the **populations** of the state and of its complement, and $\mathbb{B}_{1/2}$ is the **coherence plane**. Two of the six Peirce rules are then the algebraic content of decoherence: $\mathbb{B}_{1/2}\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_1\oplus\mathbb{B}_0$ says that a coherence squares into populations, and $\mathbb{B}_1\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_{1/2}$ says that a population never creates one. A map that annihilates $\mathbb{B}_{1/2}$ therefore carries the algebra onto $\mathbb{B}_1\oplus\mathbb{B}_0\cong\mathbb{R}^2$, a two-dimensional Jordan algebra; that image is the classical shadow of the cut, and the channel that produces it is the dephasing map. The eigenvalue $\tfrac12$ of $L(\tilde Q_{\mathrm{id}})$ on the middle block is the reason the middle block is the one a dephasing channel scales: the annihilating map and the idempotent agree on $\mathbb{B}_1$ and $\mathbb{B}_0$ and differ on $\mathbb{B}_{1/2}$ alone. Multiplicities, rules and the decoherence reading were checked on the basis of the three blocks, the middle-block square landing in $\mathbb{B}_1\oplus\mathbb{B}_0$ to $8.9\times10^{-16}$.
+**Remark (the three blocks read as population and coherence).** The decomposition carries a reading that the state language of the corpus makes plain. At $\tilde Q_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ the block $\mathbb{B}_1=\mathbb{C}\tilde Q_{\mathrm{id}}$ is the line of the state, $\mathbb{B}_0=\mathbb{C}\tilde Q_{\mathrm{id}}'$ is the line of the orthogonal state, and $\mathbb{B}_{1/2}$ is the plane of the remaining two directions, the ones that the idempotent moves by one half. In the matrix display the first two are the diagonal rays $\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}'$ and the third is the pair of off-diagonal lines. So $\mathbb{B}_1$ and $\mathbb{B}_0$ are the **populations** of the state and of its complement, and $\mathbb{B}_{1/2}$ is the **coherence plane**. Two of the six Jordan multiplication rules are then the algebraic content of decoherence: $\mathbb{B}_{1/2}\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_1\oplus\mathbb{B}_0$ says that a coherence squares into populations, and $\mathbb{B}_1\bullet\mathbb{B}_{1/2}\subset\mathbb{B}_{1/2}$ says that a population never creates one. A map that annihilates $\mathbb{B}_{1/2}$ therefore carries the algebra onto $\mathbb{B}_1\oplus\mathbb{B}_0\cong\mathbb{R}^2$, a two-dimensional Jordan algebra; that image is the classical shadow of the cut, and the channel that produces it is the dephasing map. The eigenvalue $\tfrac12$ of $L(\tilde Q_{\mathrm{id}})$ on the middle block is the reason the middle block is the one a dephasing channel scales: the annihilating map and the idempotent agree on $\mathbb{B}_1$ and $\mathbb{B}_0$ and differ on $\mathbb{B}_{1/2}$ alone. Multiplicities, rules and the decoherence reading were checked on the basis of the three blocks, the middle-block square landing in $\mathbb{B}_1\oplus\mathbb{B}_0$ to $8.9\times10^{-16}$.
 
 **Proposition (degree two).** Every Hermitian element $\tilde H=te_t+i\vec s$ satisfies the quadratic equation
 $$
@@ -319,7 +321,7 @@ so the algebra has degree two, with trace $2t$ and determinant $t^2-\lvert\vec s
 
 **Remark (the determinant and the cone).** The cone of squares is the set where the trace is nonnegative and the determinant is nonnegative, which is the standard description of the positive cone of a formally real Jordan algebra of degree two. The two open conditions $t>0$ and $t^2>\lvert\vec s\rvert^2$ define its interior, and the boundary is the zero set of the determinant inside the closed half-space of nonnegative trace.
 
-**Remark (what the decomposition says).** The algebra is a Jordan algebra of degree two in the classical sense: at a rank-one idempotent, the space splits into the line of the idempotent, the two-dimensional part that the idempotent moves by one half, and the line of the complement. The two-dimensional part is $\mathbb{B}_{1/2}$ and it is not the vector subspace: the vector subspace is $\mathbb{B}_{1/2}\oplus\mathbb{C}\vec e_x$, and $\vec e_x=i(\tilde Q_{\mathrm{id}}-\tilde Q_{\mathrm{id}}')$ lies in $\mathbb{B}_1\oplus\mathbb{B}_0$. The Peirce theory of the biquaternion algebra as a whole is [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html).
+**Remark (what the decomposition says).** The algebra is a Jordan algebra of degree two in the classical sense: at a rank-one idempotent, the space splits into the line of the idempotent, the two-dimensional part that the idempotent moves by one half, and the line of the complement. The two-dimensional part is $\mathbb{B}_{1/2}$ and it is not the vector subspace: the vector subspace is $\mathbb{B}_{1/2}\oplus\mathbb{C}\vec e_x$, and $\vec e_x=i(\tilde Q_{\mathrm{id}}-\tilde Q_{\mathrm{id}}')$ lies in $\mathbb{B}_1\oplus\mathbb{B}_0$.
 
 #### The Operators
 
@@ -412,6 +414,8 @@ and their negatives; every bracket with $e_t$ vanishes.
 | $\vec e_z$ | $0$ | $\vec e_y$ | $-\vec e_x$ | $0$ |
 
 **Corollary (the first row and column).** The element $e_t$ is central, so the table has a zero row and a zero column, and the bracket is the direct sum of the zero bracket on $\mathbb{C}e_t$ and the cross product on $\mathbb{B}_V$.
+
+**Remark (the bracket on the anti-Hermitian subspace).** On the anti-Hermitian subspace $\mathbb{B}_\Phi$ the table is the one above with $e_t$ replaced by $ie_t$: the line $\mathbb{R}(ie_t)$ is central and the derived subalgebra is the vector carrier, a copy of $\mathfrak{so}(3)$. For $X=iq'_te_t+\vec p$ and $Y=ir'_te_t+\vec q$ with real coordinates the antisymmetric plain product is $\vec p\times\vec q$, the cross product of the two vector parts. On the block split $\Lambda^2\mathbb{B}_\Phi=(\ell\wedge\mathfrak{k})\oplus\Lambda^2\mathfrak{k}$ of the exterior square, with $\ell=\mathbb{R}(ie_t)$ and $\mathfrak{k}=\mathbb{R}^3$, it is the Hodge star of the $\Lambda^2\mathfrak{k}$ summand of $X\wedge Y$, and it vanishes on the $\ell\wedge\mathfrak{k}$ summand; the star, the forms and the edge cases are in [The Alternating Forms and the Exterior Square of the Anti-Hermitian Subspace](the-alternating-forms-and-the-exterior-square-of-the-anti-hermitian-subspace.html).
 
 **Remark (the structure constants).** The structure constants are the Levi-Civita symbol, $c_{jk}^{i}=\varepsilon_{ijk}$, and they are the same as those of $\mathfrak{so}(3,\mathbb{C})$. The complexification does not change them: the bracket is $\mathbb{C}$-bilinear and the constants are real, so the algebra is the complexification of the real Lie algebra of rotations.
 
@@ -679,7 +683,7 @@ $$
 $$
 and they are the spectral projectors of the matrix display.
 
-*Proof.* Both are polynomials in $\tilde Q$, so they commute with it and multiply as $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ by the Cayley–Hamilton identity $\tilde Q^2-2t\tilde Q+\bigl(t^2-\lvert\vec s\rvert^2\bigr)e_t=0$ of *The Jordan Structure of the Symmetric Plain Product*, §*The Peirce Theory*. The second display is the expansion of the first, and it is Hermitian because $\vec s/\lvert\vec s\rvert$ is real. Verified on one hundred elements, the largest residuals being $2.2\times10^{-16}$ for idempotency, $2.2\times10^{-16}$ for the sum against $e_t$ and $6.7\times10^{-16}$ for the resolution.
+*Proof.* Both are polynomials in $\tilde Q$, so they commute with it and multiply as $\tilde\Pi_{\mathrm{id},++}^2=\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$ and $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ by the Cayley–Hamilton identity $\tilde Q^2-2t\tilde Q+\bigl(t^2-\lvert\vec s\rvert^2\bigr)e_t=0$ of this article, §*The Jordan Eigenspace Decomposition of the Symmetrised Product*. The second display is the expansion of the first, and it is Hermitian because $\vec s/\lvert\vec s\rvert$ is real. Verified on one hundred elements, the largest residuals being $2.2\times10^{-16}$ for idempotency, $2.2\times10^{-16}$ for the sum against $e_t$ and $6.7\times10^{-16}$ for the resolution.
 
 **Consequence (the functional calculus).** For any function $f$ defined on the two-point spectrum,
 $$
@@ -837,5 +841,6 @@ and the same two words with $L_{\mathrm{axf}}$ in the axis-free frame. The symme
 - [The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$](the-ideals-the-centre-and-the-simplicity-of-m2c.html), for the two-sided ideals and central simplicity.
 - [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the failure of division.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four products, their halves, the four forms and their comparison.
+- [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html), for the Lie and Jordan axioms and the admissibility conditions on the halves.
 - [The Algebraic Norm of the Plain Bilinear Product](the-algebraic-norm-of-the-plain-bilinear-product.html), for the algebraic norm and its cone.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four norms side by side.

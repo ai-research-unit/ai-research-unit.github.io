@@ -61,11 +61,11 @@ is a partial order on $A^{+}$, compatible with addition and with multiplication 
 
 **Matrix algebras.** For $A=M_n(\mathbb C)$ with the conjugate transpose, $a\sigma(a)=aa^{*}$ and $C_+$ is the cone of positive semidefinite Hermitian matrices; it is pointed because $aa^{*}=0$ implies $a=0$ (the trace of $aa^{*}$ is the squared Hilbert–Schmidt norm). For $A=M_n(\mathbb R)$ with the transpose the cone is the cone of positive semidefinite symmetric matrices, likewise pointed.
 
-**Biquaternion.** $A=\mathbb B$, $\sigma={}^{*}$, $A^{+}=\mathbb B_\Psi=\{t e_t+i\vec s\}$. In the coordinates $(t,\vec s)$,
+**Biquaternion.** $A=\mathbb B$, $\sigma={}^{*}$, $A^{+}=\mathbb B_\Psi=\{q_te_t+i\vec q'\}$. In the coordinates $(q_t,\vec q')$,
 $$
-C_+=\{t e_t+i\vec s:\ t\ge|\vec s|\},
+C_+=\{q_te_t+i\vec q':\ q_t\ge|\vec q'|\},
 $$
-the Lorentz cone in $\mathbb B_\Psi$; it is pointed because $Q Q^{*}=0$ implies $Q=0$, and it is the image of the positive semidefinite cone of $M_2(\mathbb C)$ under the matrix representation. The squaring map of $\mathbb B_\Phi$ has image in $-C_+$, and in fact its image is $-C_+$ as recorded in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) of the instance series. The positive cone is not a state space and carries no trace-one condition; the normalised positive elements belong to the informational instance series and to the physics corpus.
+the Lorentz cone in $\mathbb B_\Psi$; it is pointed because $\tilde Q\tilde Q^{*}=0$ implies $\tilde Q=0$, and it is the image of the positive semidefinite cone of $M_2(\mathbb C)$ under the matrix representation. The squaring map of $\mathbb B_\Phi$ has image in $-C_+$, and in fact its image is $-C_+$ as recorded in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) of the instance series. The positive cone is not a state space and carries no trace-one condition; the normalised positive elements belong to the informational instance series and to the physics corpus.
 
 ## Summary
 

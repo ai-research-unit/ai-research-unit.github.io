@@ -20,7 +20,7 @@ so $S(\mathcal N^{-}\setminus\ker S)\subseteq\mathcal N^{+}$; if $x\in\mathcal N
 
 *Proof.* The exchange maps zero sets to zero sets because $N(Jx)=cN(x)$ with $c\ne0$. The norm identity is multiplicativity applied to $x^{2}$; a non-zero element of $A^{-}$ with $x^{2}=0$ is a nilpotent of the material sector (as in the split quaternion algebra), and it satisfies $N(x)^{2}=N(0)=0$ so it lies on the cone. $\square$
 
-**The biquaternion instance.** $\mathcal N^{+}$ is the light cone $t^{2}=|\vec s|^{2}$ in $\mathbb B_\Psi$ and $\mathcal N^{-}$ is the material null cone $p_0^{2}=|\vec p|^{2}$ in $\mathbb B_\Phi$; each has two non-zero sheets and link two spheres $S^{2}$; the central exchange $J=L_{ie_t}$ exchanges them; the squaring map sends $\mathcal N^{-}$ two-to-one onto one sheet of the light cone. The details are in [The Null Cones of the Two Sectors](the-null-cones-of-the-two-sectors.html).
+**The biquaternion instance.** $\mathcal N^{+}$ is the light cone $q_t^{2}=|\vec q'|^{2}$ in $\mathbb B_\Psi$ and $\mathcal N^{-}$ is the material null cone $q'_t{}^{2}=|\vec q|^{2}$ in $\mathbb B_\Phi$; each has two non-zero sheets and link two spheres $S^{2}$; the central exchange $J=L_{ie_t}$ exchanges them; the squaring map sends $\mathcal N^{-}$ two-to-one onto one sheet of the light cone. The details are in [The Null Cones of the Two Sectors](the-null-cones-of-the-two-sectors.html).
 
 ## The Idempotents
 
@@ -40,7 +40,7 @@ $$
 $$
 so $e\in A^{+}$. Conversely $\sigma(\lambda e)=\sigma(e)\sigma(\lambda)=-\lambda e$, so $u\in A^{-}$, and $u^{2}=\lambda^{2}e^{2}=\lambda^{2}e=\lambda u$. $\square$
 
-The hypothesis that $\tau(x)$ is anti-fixed is essential in the complexified case; in the real standing setting the coefficient on $A^{-}$ vanishes, so the correspondence is empty there. In the biquaternion instance the correspondence is the rank-one parametrisation: the idempotents $e$ of $\mathbb B_\Psi$ of rank one are the Hermitian projections, and the corresponding $x=\lambda e$ with $\lambda=2ip_0$ are the null elements $2ip_0e$ of $\mathbb B_\Phi$. The details are in [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html).
+The hypothesis that $\tau(x)$ is anti-fixed is essential in the complexified case; in the real standing setting the coefficient on $A^{-}$ vanishes, so the correspondence is empty there. In the biquaternion instance the correspondence is the rank-one parametrisation: the idempotents $e$ of $\mathbb B_\Psi$ of rank one are the Hermitian projections, and the corresponding $x=\lambda e$ with $\lambda=2iq'_t$ are the null elements $2iq'_te$ of $\mathbb B_\Phi$. The details are in [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html).
 
 ## The Squaring Map
 
@@ -55,7 +55,7 @@ The map $S$ is a quadratic map from $A^{-}$ to $A^{+}$; it is not additive and n
 
 The map $S$ and the exchange $J$ are the two bridges between the sectors: $J$ is linear and, for a central exchange, transforms $N$ by the sign $N(j)$ and the reduced polynomial by the rules above; $S$ is quadratic, has the norm identity $N(Sx)=N(x)^{2}$, sends the material sector into $-C_+$, and sends the material null cone into the informational null cone when $x^{2}\ne0$. The singularity structure, the fibres and the image cone are treated in [The Squaring Map Between the Sectors](the-squaring-map-between-the-sectors.html).
 
-**The biquaternion instance.** On $\mathbb B_\Phi$ the image of $S$ is the negative Lorentz cone $-C\subseteq\mathbb B_\Psi$, the critical set is $\mathcal N^{-}\cup\{p_0=0\}$, and the fibre over the scalar ray $-a e_t$ is a sphere $|\vec p|=\sqrt{a}$ together with two points; the details are in [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html).
+**The biquaternion instance.** On $\mathbb B_\Phi$ the image of $S$ is the negative Lorentz cone $-C\subseteq\mathbb B_\Psi$, the critical set is $\mathcal N^{-}\cup\{q'_t=0\}$, and the fibre over the scalar ray $-a e_t$ is a sphere $|\vec q|=\sqrt{a}$ together with two points; the details are in [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html).
 
 ## Summary
 

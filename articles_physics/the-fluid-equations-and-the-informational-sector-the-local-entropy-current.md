@@ -176,7 +176,7 @@ The action and its symmetries fix the number current and the stress-energy tenso
 |---|---|
 | Polar form of the field equation; continuity and Euler | standard |
 | Stress-energy conservation | standard Noether argument |
-| Entropy current and $\nabla_\imath s_\imath=\sigma\ge0$ | standard local thermodynamics |
+| Entropy current and $\nabla_{\imath} s_{\imath}=\sigma\ge0$ | standard local thermodynamics |
 | Global entropy as integral of local entropy density | standard; framework reading at the finite-dimensional level |
 | Entropy current not a Noether current of the action | boundary statement |
 

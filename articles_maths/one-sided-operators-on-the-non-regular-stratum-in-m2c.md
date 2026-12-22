@@ -159,7 +159,7 @@ $$
 $$
 On $\Sigma_{01}$ the rank of $L_A-\alpha\mathrm I_4$ is $2$, so the geometric multiplicity of $\alpha$ is two. On $\Sigma_{00}$ the ranks of $L_A^k$ are $4,2,0$, so $L_A^2=0$ and the type is $2+2$.
 
-**The operator of a projection.** For an idempotent $Q_{\mathrm{id}}$, $L_Q_{\mathrm{id}}$ is itself idempotent, $L_Q_{\mathrm{id}}^2=L_{Q_{\mathrm{id}}^2}=L_Q_{\mathrm{id}}$, but not Hermitian unless $Q_{\mathrm{id}}$ is. So $L_A$ is $2a$ times a projection of rank two, and the two-sided operator of the same $A$ is a projection of rank one: the one-sided reading keeps the rank of the slot, the two-sided one keeps the rank of the product.
+**The operator of a projection.** For an idempotent $Q_{\mathrm{id}}$, $L_{Q_{\mathrm{id}}}$ is itself idempotent, $L_{Q_{\mathrm{id}}}^2=L_{Q_{\mathrm{id}}^2}=L_{Q_{\mathrm{id}}}$, but not Hermitian unless $Q_{\mathrm{id}}$ is. So $L_A$ is $2a$ times a projection of rank two, and the two-sided operator of the same $A$ is a projection of rank one: the one-sided reading keeps the rank of the slot, the two-sided one keeps the rank of the product.
 
 ## The Exponential
 
@@ -171,7 +171,7 @@ $$
 **On $\Sigma_{01}$.** With $A=\alpha Q_{\mathrm{id}}$ and $Q_{\mathrm{id}}^2=Q_{\mathrm{id}}$,
 $$
 \exp(tA)=\mathrm I_2+\left(e^{t\alpha}-1\right)Q_{\mathrm{id}},\qquad
-\exp\left(tL_A\right)=\mathrm I_4+\left(e^{t\alpha}-1\right)L_Q_{\mathrm{id}},
+\exp\left(tL_A\right)=\mathrm I_4+\left(e^{t\alpha}-1\right)L_{Q_{\mathrm{id}}},
 $$
 verified to $4\cdot10^{-16}$. The group is the identity plus a multiple of a rank-two projection: a one-parameter family of affine maps along one direction of the operator space.
 
@@ -191,7 +191,7 @@ verified exactly. The group is a transvection, and the operator $L_A$ is its inf
 
 **The standard nilpotent.** $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$: $L_A$ has rank two and $L_A^2=0$, so its type is $J_2(0)\oplus J_2(0)$, and $\exp(tL_A)=\mathrm I_4+tL_A$.
 
-**A complex scalar multiple.** $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{t\alpha}-1)L_Q_{\mathrm{id}}$.
+**A complex scalar multiple.** $A=\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ Hermitian: $\kappa=1$, $a=|Q_t|$, and the exponential is $\mathrm I_4+(e^{t\alpha}-1)L_{Q_{\mathrm{id}}}$.
 
 ## Where $n=2$ Differs
 
@@ -209,7 +209,7 @@ On the null cone $\det A=0$, $A\neq0$, the matrix is rank one, $A=2auv^{\dagger}
 
 On $\Sigma_{01}$ the matrix is $\alpha Q_{\mathrm{id}}$ with $Q_{\mathrm{id}}$ idempotent, $a=|Q_t|\sqrt\kappa$, $\cos\theta=1/\sqrt\kappa$, and $A_0^2=(Q_t/a)A_0$. On $\Sigma_{00}$ the canonical pair $\Pi_{\mathrm{id},++}=(\mathrm I_2+\alpha\cdot\sigma)/2,\ \Pi_{\mathrm{id},--}=(\mathrm I_2-\alpha\cdot\sigma)/2$ satisfies $\Pi_{\mathrm{id},++}A=A$ and $A\Pi_{\mathrm{id},--}=A$, with $AA^{\dagger}=4a^2\Pi_{\mathrm{id},++}$.
 
-The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\alpha,\alpha,0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\alpha,\alpha,0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{t\alpha}-1)L_Q_{\mathrm{id}}$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.
+The one-sided operators have rank $2$, kernel of dimension two, and images the minimal right and left ideals $AM_2$ and $M_2A$. Their spectra are $\alpha,\alpha,0,0$ and $0,0,0,0$; their Jordan types are $\operatorname{diag}(\alpha,\alpha,0,0)$ and $J_2(0)\oplus J_2(0)$. The exponential is $\mathrm I_4+(e^{t\alpha}-1)L_{Q_{\mathrm{id}}}$ on $\Sigma_{01}$ and $\mathrm I_4+tL_A$ on $\Sigma_{00}$.
 
 ## Summary of Notation
 

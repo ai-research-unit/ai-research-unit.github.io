@@ -8,7 +8,7 @@ $$
 $$
 a commutative product with a one-dimensional image. It is as close to a scalar product as an algebra can be, and for that very reason it is as far from a Jordan algebra: it has no unit, its multiplication operators are rank one, and it fails the Jordan identity by a defect of one dimension. The failure is not an accident of the quaternions; it is the exact statement that the vector subspace multiplies into the scalar line.
 
-The article is the real mirror of [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product): the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Peirce theory, the operators, and the radical and the isotropic set, which are trivial here because the form is definite and are not trivial in the biquaternion block.
+The article is the real mirror of [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product): the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Jordan eigenspace theory, the operators, and the radical and the isotropic set, which are trivial here because the form is definite and are not trivial in the biquaternion block.
 
 The parent is [The General Quaternionic Bilinear Product of the Quaternions](the-general-quaternionic-bilinear-product-of-the-quaternions.html); the product read as a form is the symmetrisation of the quaternionic form, whose matrix is $I_4$, cited and not restated.
 
@@ -70,26 +70,26 @@ so the image of the diagonal is the ray $\mathbb{R}_{\geq0}e_t$ and the square c
 
 **Remark (the powers).** The powers agree up to the third, $\tilde q^2=N(\tilde q)e_t$ and $\tilde q^3=N(\tilde q)q_te_t$; at the fourth they do not: the bracketing $(\tilde q\bullet_{\natural}\tilde q)\bullet_{\natural}(\tilde q\bullet_{\natural}\tilde q)$ gives $N(\tilde q)^2e_t$ while the four others give $N(\tilde q)q_t^2e_t$, and the spread is $N(\tilde q)\lvert\vec q\rvert^2e_t$. The algebra is not power associative, and the first ambiguous power is the fourth. It is neither a Jordan algebra nor an associative algebra: it is a symmetric bilinear form carried on a line, and nothing more.
 
-## The Peirce Theory
+## The Jordan Eigenspace Theory
 
 **Proposition (the idempotents).** The idempotents are $0$ and $e_t$.
 
 *Proof.* $\tilde Q_{\mathrm{id}}\bullet_{\natural}\tilde Q_{\mathrm{id}}=N(\tilde Q_{\mathrm{id}})e_t=\tilde Q_{\mathrm{id}}$ forces $\tilde Q_{\mathrm{id}}=\lambda e_t$ with $\lambda^2=\lambda$. Verified by solving the quadratic conditions in the coefficient basis.
 
-**Theorem (the Peirce spaces and the failed rule).** At $\tilde Q_{\mathrm{id}}=e_t$ the multiplication operator has the eigenvalues $1,0,0,0$, with
+**Theorem (the Jordan spaces and the failed rule).** At $\tilde Q_{\mathrm{id}}=e_t$ the multiplication operator has the eigenvalues $1,0,0,0$, with
 $$
 J_1(e_t)=\mathbb{R}e_t,\qquad J_0(e_t)=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z=\mathbb{R}^3 ,
 $$
-and the Peirce rules hold except the one that a Peirce space must be closed under its own product:
+and the Jordan rules hold except the one that a Jordan space must be closed under its own product:
 $$
 J_1\bullet_{\natural}J_1\subset J_1,\qquad J_1\bullet_{\natural}J_0=0,\qquad J_0\bullet_{\natural}J_0\subset J_1 .
 $$
 
 *Proof.* $L(e_t)\tilde q=\langle e_t,\tilde q\rangle_{\natural}e_t=q_te_t$ is the projection onto the scalar line, whose spectrum is $1,0,0,0$. The three rules are the values of the form on the three pairs of spaces: $e_t$ with itself gives $e_t$, $e_t$ with a vector gives $0$, and two vectors give $\delta_{xy}e_t$. Verified on the basis.
 
-**Remark (the failed rule is the failed identity).** The third inclusion violates the standard rule $J_0\bullet J_0\subset J_0$, and it is exactly the failure of the Jordan identity: an algebra whose Peirce spaces multiply as prescribed satisfies the identity, and the defect $N(\tilde q_1)(\vec q_1,\vec q_2)e_t$ is the deviation read on the pair $(J_0,J_0)$. The two facts are one fact, as they were in the biquaternion block, where the same defect is computed for the same reason.
+**Remark (the failed rule is the failed identity).** The third inclusion violates the standard rule $J_0\bullet J_0\subset J_0$, and it is exactly the failure of the Jordan identity: an algebra whose Jordan spaces multiply as prescribed satisfies the identity, and the defect $N(\tilde q_1)(\vec q_1,\vec q_2)e_t$ is the deviation read on the pair $(J_0,J_0)$. The two facts are one fact, as they were in the biquaternion block, where the same defect is computed for the same reason.
 
-**Remark (the calculus does not open).** With only two idempotents, the Peirce decomposition has two lines and no off-diagonal space, and there is no Peirce basis, no ladder of mixed units, and no spectral decomposition. The biquaternion block has a four-parameter family of rank-one idempotents and a full calculus; the real case has the trivial family, and it is the triviality that makes the algebra a form rather than a Jordan algebra.
+**Remark (the calculus does not open).** With only two idempotents, the Jordan decomposition has two lines and no off-diagonal space, and there is no Jordan basis of four lines, no ladder of mixed units, and no spectral decomposition. The biquaternion block has a two-parameter family of rank-one idempotents and a full calculus; the real case has the trivial family, and it is the triviality that makes the algebra a form rather than a Jordan algebra.
 
 ## The Operators
 
@@ -145,7 +145,7 @@ $$
 | radical | $0$ | $0$ |
 | derivations | $\mathfrak{so}(3)$ | $\mathfrak{so}(3)$ |
 
-**Remark (the two failures, which are opposite).** The column of $\bullet$ fails formal reality by excess: its cone of squares is the whole space, so no order survives. The column of $\bullet_{\natural}$ fails it by default: its cone of squares is a ray, so no order exists to begin with. Neither algebra supports the spectral theory, and the reasons are dual. What the two columns share is the idempotent class, the two derivations, and the absence of a Peirce calculus; what separates them is everything else.
+**Remark (the two failures, which are opposite).** The column of $\bullet$ fails formal reality by excess: its cone of squares is the whole space, so no order survives. The column of $\bullet_{\natural}$ fails it by default: its cone of squares is a ray, so no order exists to begin with. Neither algebra supports the spectral theory, and the reasons are dual. What the two columns share is the idempotent class, the two derivations, and the absence of a Jordan calculus; what separates them is everything else.
 
 ## Summary
 
@@ -155,9 +155,9 @@ $$
 $$
 commutative, central, scalar valued, with a one-dimensional image and no unit on either side; $L_{e_t}$ is the projection $\tilde q\mapsto q_te_t$.
 
-It fails the Jordan identity, with the one-dimensional defect $N(\tilde q_1)(\vec q_1,\vec q_2)e_t$, and the witnesses are $(\vec e_x,\vec e_x)$ giving $e_t$ and $(\vec e_x,\vec e_y)$ giving $0$. The defect is the deviation of the Peirce rule $J_0\bullet_{\natural}J_0\subset J_0$.
+It fails the Jordan identity, with the one-dimensional defect $N(\tilde q_1)(\vec q_1,\vec q_2)e_t$, and the witnesses are $(\vec e_x,\vec e_x)$ giving $e_t$ and $(\vec e_x,\vec e_y)$ giving $0$. The defect is the deviation of the Jordan rule $J_0\bullet_{\natural}J_0\subset J_0$.
 
-Its square is $N(\tilde q)e_t$, so the cone of squares is the ray $\mathbb{R}_{\geq0}e_t$; the idempotents are $0$ and $e_t$; the Peirce decomposition is two lines with no off-diagonal space; and the multiplication operators satisfy $L_{\tilde X}^2=X_0L_{\tilde X}$ with rank one.
+Its square is $N(\tilde q)e_t$, so the cone of squares is the ray $\mathbb{R}_{\geq0}e_t$; the idempotents are $0$ and $e_t$; the Jordan eigenspace decomposition is two lines with no off-diagonal space; and the multiplication operators satisfy $L_{\tilde X}^2=X_0L_{\tilde X}$ with rank one.
 
 The trace form is the quaternion form, positive definite, with radical $\{0\}$ and isotropic set $\{0\}$: the degenerate isotropic structure of the biquaternion block has no real analogue. The algebra is a symmetric bilinear form carried on a line, and its Jordan failure and its trivial isotropy are the two faces of the same definiteness.
 
@@ -171,7 +171,7 @@ The trace form is the quaternion form, positive definite, with radical $\{0\}$ a
 | $\langle\cdot,\cdot\rangle_{\natural}$ | its value, $q_{1t}q_{2t}+(\vec q_1,\vec q_2)$ |
 | $N(\tilde q)$ | the quaternion norm |
 | $L_{\tilde X}$, $U(\tilde X)$ | the multiplication operator and the quadratic representation |
-| $J_\lambda(\tilde Q_{\mathrm{id}})$ | the Peirce space of the idempotent $\tilde Q_{\mathrm{id}}$ |
+| $J_\lambda(\tilde Q_{\mathrm{id}})$ | the Jordan space of the idempotent $\tilde Q_{\mathrm{id}}$ |
 | $D$ | the Jordan defect |
 
 ## Further Reading

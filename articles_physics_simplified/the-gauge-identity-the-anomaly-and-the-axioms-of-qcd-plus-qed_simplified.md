@@ -17,7 +17,7 @@
 - BRST symmetry with colour ghosts; the abelian ghost decouples; the master equation is $\mathcal S(\Gamma)=0$.
 - Gauge currents conserved:
 $$
-D_\imath J_{a,\imath}=0,\qquad \partial_\imath J_{\mathrm{em},\imath}=0.
+D_{\imath} J_{a,\imath}=0,\qquad \partial_{\imath} J_{\mathrm{em},\imath}=0.
 $$
 - Ward identities make the photon self-energy transverse; Slavnov–Taylor identities do the same for the gluon and fix the counterterms.
 
@@ -31,7 +31,7 @@ Because the fermions are vector-like (left and right in the same representation 
 ### 4. The axial anomaly remains
 For the singlet axial current,
 $$
-\partial_\imath j_{5,\imath}
+\partial_{\imath} j_{5,\imath}
 =\frac{g_s^2N_f}{16\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
 +\alpha_u/2\sum_\psi N_cQ_\psi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
 +\text{mass terms},

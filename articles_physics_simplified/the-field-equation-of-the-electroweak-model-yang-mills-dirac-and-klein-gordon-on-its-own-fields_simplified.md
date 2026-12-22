@@ -10,10 +10,10 @@
 
 ## The Load-Bearing Ideas
 
-1. **Gauge equations:** $\partial_\imath W_{a,\imath\jmath}+g\epsilon_{abc}W_{b,\imath} W_{c,\imath\jmath}=gJ_{a,\jmath}$ and $\partial_\imath B_{\imath\jmath}=g_{\mathrm Y}J_{Y,\jmath}$. The $W$ equation is non-abelian; the $B$ equation is abelian.
+1. **Gauge equations:** $\partial_{\imath} W_{a,\imath\jmath}+g\epsilon_{abc}W_{b,\imath} W_{c,\imath\jmath}=gJ_{a,\jmath}$ and $\partial_{\imath} B_{\imath\jmath}=g_{\mathrm Y}J_{Y,\jmath}$. The $W$ equation is non-abelian; the $B$ equation is abelian.
 2. **Dirac equations:** $(\mathbf D-m_f)\psi_f=0$ for each of the twelve species; quarks appear in three identical copies and there is no colour interaction.
-3. **Scalar equation:** $D_\imath D_{\imath} H+2\mu^2H-4\lambda(H^\dagger H)H=0$; expansion gives $m_h^2=2\lambda v^2$ and three Goldstone modes.
-4. **Coupling:** the gauge fields enter $D_\imath$, and the fermion and scalar currents source the gauge equations; gauge invariance conserves the currents.
+3. **Scalar equation:** $D_{\imath} D_{\imath} H+2\mu^2H-4\lambda(H^\dagger H)H=0$; expansion gives $m_h^2=2\lambda v^2$ and three Goldstone modes.
+4. **Coupling:** the gauge fields enter $D_{\imath}$, and the fermion and scalar currents source the gauge equations; gauge invariance conserves the currents.
 5. **Absences:** no colour field equation, colour current, colour ghost or strong topological term exists.
 
 ## Preserved Numbers and Qualifications
@@ -28,7 +28,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Here $(D_\imath W_{\imath\jmath})_a=\partial_\imath W_{a,\imath\jmath}+g\epsilon_{abc}W_{b,\imath} W_{c,\imath\jmath}$ is the gauge-covariant divergence, and $D_\imath$ on the scalar includes the electroweak connection. | preserved relation |
+| Here $(D_{\imath} W_{\imath\jmath})_a=\partial_{\imath} W_{a,\imath\jmath}+g\epsilon_{abc}W_{b,\imath} W_{c,\imath\jmath}$ is the gauge-covariant divergence, and $D_{\imath}$ on the scalar includes the electroweak connection. | preserved relation |
 | The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions. | preserved relation |
 | In the unbroken phase the fermion mass $m_f$ is zero, and the Dirac equation is chiral; the mass terms arise only after replacing $H$ by its vacuum expectation value through the Yukawa couplings. | preserved relation |
 

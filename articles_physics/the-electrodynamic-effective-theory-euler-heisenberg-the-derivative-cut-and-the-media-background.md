@@ -91,7 +91,7 @@ the overall $\frac{2}{45}$ is the proper-time integral's.
 representation writes that logarithm as an integral over a parameter $s$:
 
 $$
-\ln\det\bigl(-\sum_\imathL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m\bigr)
+\ln\det\bigl(-\sum_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m\bigr)
 =-\int_0^\infty\frac{\mathrm ds}{s}\,e^{-sm^{2}}\,
 \operatorname{tr}e^{s\,\frac{i}{2}S_{\imath\jmath}F_{\imath\jmath}},
 $$
@@ -120,7 +120,7 @@ structure: $F^{3}$ vanishes in four dimensions because the totally antisymmetric
 no invariant, and the parity-odd $F\tilde F$ is a total derivative.
 
 **The derivation route.** The proper-time representation of the fermion determinant,
-$\ln\det\bigl(-\sum_\imathL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m\bigr)=-\int\mathrm ds/s\,e^{-sm^{2}}\,\mathrm{tr}\,e^{s\ldots}$, expands in the field strength
+$\ln\det\bigl(-\sum_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m\bigr)=-\int\mathrm ds/s\,e^{-sm^{2}}\,\mathrm{tr}\,e^{s\ldots}$, expands in the field strength
 and produces the two structures. The calculation is the section above: the trace gives the $4$ and the $7$, and
 the scalar's line is the exact quarter. The expansion's first term is the Maxwell action, the second is the quartic density, and the truncation
 drops the sixth power, suppressed by $(p/m_e)^{4}$ again.
@@ -130,7 +130,7 @@ drops the sixth power, suppressed by $(p/m_e)^{4}$ again.
 The matching is the statement that the effective density reproduces the full theory's Green's functions below the
 cut. The dictionary has three entries.
 
-**The light fields.** $A_\imath$ keeps its normalisation and its charge; the matching does not shift them, because the
+**The light fields.** $A_{\imath}$ keeps its normalisation and its charge; the matching does not shift them, because the
 heavy field's loops are already in the coefficients.
 
 **The coefficients.** $(2\pi\alpha_u)^{2}/m^{4}$ times $4$ and $7$. The matching fixes both, and the ratio is a prediction.

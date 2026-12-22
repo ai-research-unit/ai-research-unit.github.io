@@ -113,3 +113,4 @@ Conventions follow *Algebra and Element Conventions*.
 - [The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier](the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html), for $B_{\mathrm{std}}$ and its quadric.
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{4}$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html), for the C4 treatment.
 - [The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^{4}$](the-exterior-square-the-splitting-and-the-klein-quadric-of-c4.html), for the exterior-square decomposition.
+- [The Alternating Forms and the Exterior Square of the Anti-Hermitian Subspace](the-alternating-forms-and-the-exterior-square-of-the-anti-hermitian-subspace.html), for the real subspace $\mathbb B_\Phi$ and its $3+3$ block split.

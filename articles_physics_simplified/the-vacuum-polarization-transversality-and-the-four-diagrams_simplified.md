@@ -11,7 +11,7 @@
 
 $$
 \Sigma_{\imath\jmath,ab}(q)=\delta_{ab}\left[\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Sigma(q^{2})+q_{\imath}q_{\jmath}\Sigma_{\text{long}}(q^{2})\right],
-\qquad q_\imath\Sigma_{\imath\jmath}=0\;\Longrightarrow\;\Sigma_{\text{long}}=0 .
+\qquad q_{\imath}\Sigma_{\imath\jmath}=0\;\Longrightarrow\;\Sigma_{\text{long}}=0 .
 $$
 
 Two Lorentz structures and one colour structure — the Killing form, by simplicity — would allow several functions; the Slavnov–Taylor identity leaves one. A longitudinal piece would be a gauge-field mass, so transversality is the statement that the mass stays zero, and a regulator that breaks the symmetry breaks it.

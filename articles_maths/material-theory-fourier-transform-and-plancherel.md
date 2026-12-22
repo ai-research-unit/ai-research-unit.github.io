@@ -2,7 +2,7 @@
 
 ## Introduction
 
-On the material slice the coordinates $(r'_t,\vec r)$ are four real variables, the Euclidean positive form is $H(X)=p_0^2+|\vec p|^2$, and the characteristic set of the wave operator is the null cone of $N$. The scalar Fourier transform of a biquaternion-valued function is an ordinary four-dimensional Fourier transform coefficient by coefficient, and Plancherel holds for the positive form; but a multiplier by a biquaternion symbol is not invertible on the degenerate set $\{N(S(\zeta))=0\}$, and inversion there needs the Peirce idempotents rather than a scalar reciprocal. This article states the transform, the Plancherel theorem, the symbol calculus, the degenerate set and the two halves of the algebra, and the inversion on the degenerate set.
+On the material slice the coordinates $(q'_t,\vec q)$ are four real variables, the Euclidean positive form is $H(\tilde Q)=q'_t{}^2+|\vec q|^2$, and the characteristic set of the wave operator is the null cone of $N$. The scalar Fourier transform of a biquaternion-valued function is an ordinary four-dimensional Fourier transform coefficient by coefficient, and Plancherel holds for the positive form; but a multiplier by a biquaternion symbol is not invertible on the degenerate set $\{N(S(\zeta))=0\}$, and inversion there needs the Peirce idempotents rather than a scalar reciprocal. This article states the transform, the Plancherel theorem, the symbol calculus, the degenerate set and the two halves of the algebra, and the inversion on the degenerate set.
 
 The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 
@@ -18,13 +18,13 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## The Transform on the Material Slice
 
-Identify the material slice with $\mathbb{R}^4$ by $R=i r'_t e_t+\vec r\mapsto(r'_t,\vec r)$, and put $\zeta=(q_0,\vec q)\in\mathbb{R}^4$ for the dual variables. For an integrable biquaternion-valued function $f$ on the slice define
+Identify the material slice with $\mathbb{R}^4$ by $\tilde Q=i q'_t e_t+\vec q\mapsto(q'_t,\vec q)$, and put $\zeta=(\zeta_t,\vec\zeta)\in\mathbb{R}^4$ for the dual variables. For an integrable biquaternion-valued function $f$ on the slice define
 $$
-\hat f(\zeta)=\int_{\mathbb{R}^4}e^{-2\pi i(q_0 r'_t-\vec q\cdot\vec r)}f(r'_t,\vec r)\,dr'_t\,d^3r ,
+\hat f(\zeta)=\int_{\mathbb{R}^4}e^{-2\pi i(\zeta_t q'_t-\vec\zeta\cdot\vec q)}f(q'_t,\vec q)\,dq'_t\,d^3q ,
 $$
 with the scalar kernel. Since the kernel is scalar it is central, so the left, right and two-sided placements coincide; there is no placement ambiguity. The inversion is
 $$
-f(R)=\int_{\mathbb{R}^4}e^{2\pi i(q_0 r'_t-\vec q\cdot\vec r)}\hat f(\zeta)\,d\zeta_0\,d^3q
+f(\tilde Q)=\int_{\mathbb{R}^4}e^{2\pi i(\zeta_t q'_t-\vec\zeta\cdot\vec q)}\hat f(\zeta)\,d\zeta_t\,d^3\zeta
 $$
 on functions for which the right-hand side converges.
 
@@ -32,11 +32,11 @@ on functions for which the right-hand side converges.
 
 The positive form of the slice,
 $$
-H(X)=p_0^2+|\vec p|^2=|X_t|^2+|X_x|^2+|X_y|^2+|X_z|^2,
+H(\tilde Q)=q'_t{}^2+|\vec q|^2=|Q_t|^2+|Q_x|^2+|Q_y|^2+|Q_z|^2,
 $$
 is the Euclidean modulus of the coefficient vector. With respect to it the scalar-kernel transform is an isometry:
 $$
-\int_{\mathbb{R}^4}H(f)\,dr'_t\,d^3r=\int_{\mathbb{R}^4}H(\hat f)\,dq_0\,d^3q,
+\int_{\mathbb{R}^4}H(f)\,dq'_t\,d^3q=\int_{\mathbb{R}^4}H(\hat f)\,d\zeta_t\,d^3\zeta,
 $$
 and in bilinear form
 $$
@@ -46,7 +46,7 @@ This is Plancherel's theorem coefficient by coefficient, the positive form being
 
 ## Symbols and the Degenerate Set
 
-For a constant-coefficient operator $P(D)$ with biquaternion coefficients, the left placement of the kernel gives $\widehat{Pf}=S_P(\zeta)\,\hat f(\zeta)$, where $S_P(\zeta)$ is the symbol. Since multiplication by $S$ on the left is the real-linear map $L_S:Q\mapsto SQ$ of $\mathbb{R}^8$, the multiplier is invertible at $\zeta$ exactly when $S(\zeta)$ is invertible as an element, which holds exactly when $N(S(\zeta))\neq0$. The **degenerate set** is
+For a constant-coefficient operator $P(D)$ with biquaternion coefficients, the left placement of the kernel gives $\widehat{Pf}=S_P(\zeta)\,\hat f(\zeta)$, where $S_P(\zeta)$ is the symbol. Since multiplication by $S$ on the left is the real-linear map $L_S:\tilde Q\mapsto S\tilde Q$ of $\mathbb{R}^8$, the multiplier is invertible at $\zeta$ exactly when $S(\zeta)$ is invertible as an element, which holds exactly when $N(S(\zeta))\neq0$. The **degenerate set** is
 $$
 Z=\{\zeta\in\mathbb{R}^4:N(S_P(\zeta))=0\},
 $$
@@ -59,9 +59,9 @@ $$
 0, & S=0 .
 \end{cases}
 $$
-For the wave operator $P=\Box_\Phi$ the symbol is $q_0^2-|\vec q|^2$ times $e_t$, and
+For the wave operator $P=\Box_\Phi$ the symbol is $\zeta_t^2-|\vec\zeta|^2$ times $e_t$, and
 $$
-Z=\{(q_0,\vec q):q_0^2-|\vec q|^2=0\},
+Z=\{(\zeta_t,\vec\zeta):\zeta_t^2-|\vec\zeta|^2=0\},
 $$
 the characteristic cone of article 7, which on the material slice is the null cone of $N$ in the frequency variables. At $\zeta\in Z$ with $S(\zeta)\neq0$ the equation $S(\zeta)\hat f(\zeta)=\hat g(\zeta)$ has solutions only when $\hat g(\zeta)$ lies in the four-dimensional image of $L_S$, and the solution is determined only modulo the four-dimensional kernel; Plancherel in the naive form $S^{-1}$ cannot be applied at those frequencies.
 
@@ -71,7 +71,7 @@ For a non-zero element $\sigma$ with $N(\sigma)=0$ exactly one of the following 
 - $\sigma_t\neq0$ and $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$ with $\tilde Q_{\mathrm{id}}$ a non-zero idempotent of $\mathbb{B}$;
 - $\sigma_t=0$ and $\sigma^2=0$.
 
-For the wave symbol $S(\zeta)=e_t(q_0^2-|\vec q|^2)$ the symbol vanishes identically on $Z$, and the multiplier is the zero map there. For the first-order gradient symbol $\tilde K=q_0e_t-i\vec q$, a non-zero point of the cone has scalar part $q_0$, and $q_0=0$ forces $\vec q=0$; so every non-zero null gradient symbol has $q_0\neq0$ and is of idempotent type, the frequency-space form of the same statement for the Hermitian slice $\mathbb{B}_\Psi$, which meets only the idempotent-type stratum of the zero-divisor cone.
+For the wave symbol $S(\zeta)=e_t(\zeta_t^2-|\vec\zeta|^2)$ the symbol vanishes identically on $Z$, and the multiplier is the zero map there. For the first-order gradient symbol $\tilde K=\zeta_te_t-i\vec\zeta$, a non-zero point of the cone has scalar part $\zeta_t$, and $\zeta_t=0$ forces $\vec\zeta=0$; so every non-zero null gradient symbol has $\zeta_t\neq0$ and is of idempotent type, the frequency-space form of the same statement for the Hermitian slice $\mathbb{B}_\Psi$, which meets only the idempotent-type stratum of the zero-divisor cone.
 
 ## Inversion on the Degenerate Set
 
@@ -85,14 +85,14 @@ The transform is the scalar-kernel Fourier transform on the material slice; quat
 
 ## Summary
 
-On the material slice the scalar Fourier transform is coefficientwise and is an isometry for the positive form $H(X)=p_0^2+|\vec p|^2$. A biquaternion symbol $S(\zeta)$ is invertible exactly when $N(S(\zeta))\neq0$; its degenerate set is $Z=\{N(S)=0\}$, which for the wave operator is the characteristic cone. On $Z$ the rank of left multiplication drops from $8$ to $4$ for a non-zero symbol, the equation is solvable only on the image, and inversion uses the Moore–Penrose or Drazin element of the Peirce frame rather than a scalar reciprocal. Every non-zero null gradient symbol is of idempotent type.
+On the material slice the scalar Fourier transform is coefficientwise and is an isometry for the positive form $H(\tilde Q)=q'_t{}^2+|\vec q|^2$. A biquaternion symbol $S(\zeta)$ is invertible exactly when $N(S(\zeta))\neq0$; its degenerate set is $Z=\{N(S)=0\}$, which for the wave operator is the characteristic cone. On $Z$ the rank of left multiplication drops from $8$ to $4$ for a non-zero symbol, the equation is solvable only on the image, and inversion uses the Moore–Penrose or Drazin element of the Peirce frame rather than a scalar reciprocal. Every non-zero null gradient symbol is of idempotent type.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
-| $\hat f(\zeta)$ | scalar-kernel Fourier transform on $(r'_t,\vec r)$ |
-| $H(X)$ | positive form $p_0^2+\lvert\vec p\rvert^2$ |
+| $\hat f(\zeta)$ | scalar-kernel Fourier transform on $(q'_t,\vec q)$ |
+| $H(\tilde Q)$ | positive form $q'_t{}^2+\lvert\vec q\rvert^2$ |
 | $S_P(\zeta)$ | symbol, left placement |
 | $Z$ | $\{N(S_P(\zeta))=0\}$, the degenerate set |
 | $\sigma^+,\sigma^D$ | Moore–Penrose and Drazin inverses of $L_\sigma$ |

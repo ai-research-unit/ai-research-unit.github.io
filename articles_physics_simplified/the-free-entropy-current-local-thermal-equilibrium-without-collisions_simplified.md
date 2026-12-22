@@ -19,7 +19,7 @@ The density is the Gases rung's entropy per volume.
 ### 2. The conservation
 
 $$
-\partial_\imath s_{\imath}=0 .
+\partial_{\imath} s_{\imath}=0 .
 $$
 
 The conservation follows from the continuity and Euler equations.
@@ -43,7 +43,7 @@ The zero is the H-theorem's trivial case.
 ### 5. The local thermal state
 
 $$
-\rho(x)=\frac{1}{Z(x)}\exp\left[-\beta_{\imath}(x)P_\imath+\alpha(x)Q\right].
+\rho(x)=\frac{1}{Z(x)}\exp\left[-\beta_{\imath}(x)P_{\imath}+\alpha(x)Q\right].
 $$
 
 The state is local, because the parameters depend on $x$.

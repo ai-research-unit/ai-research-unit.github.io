@@ -116,7 +116,7 @@ $$
 
 and likewise $K_{\mathrm F}(M,N)=\sum_{t}\langle M_{t},N_{t}\rangle_{F}=\tfrac12\bigl(\langle M^{+},N^{+}\rangle_{F}+\langle M^{-},N^{-}\rangle_{F}\bigr)$, the real inner product of the coefficients being the Euclidean one in each reading.
 
-*Proof.* The norm $\langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}$ is the sum of the four squares of the real coordinates, whence the first equality on summing over the entries. For the second, $|Q_+|^{2} + |Q_-|^{2} = 2(|Q_t|^{2} + |Q_r|^{2})$ by the identity $|Q_t - iQ_r|^{2} + |Q_t + iQ_r|^{2} = 2|Q_t|^{2} + 2|Q_r|^{2}$, and $K=\tfrac12(|Q_+|^{2}+|Q_-|^{2})$; summing the two coordinatewise Frobenius norms gives the result. The form case is the polarisation of the norm case.
+*Proof.* The norm $\langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}$ is the sum of the four squares of the real coordinates, whence the first equality on summing over the entries. For the second, $|Q_+|^{2} + |Q_-|^{2} = 2(|Q_t|^{2} + |Q_r|^{2})$ by the identity $|Q_t - iQ_r|^{2} + |Q_t + iQ_r|^{2} = 2|Q_t|^{2} + 2|Q_r|^{2}$, and $K=\tfrac12(|Q_+|^{2}+|Q_-|^{2})$; summing the two coordinatewise Frobenius norms gives the result. The form case is the polarisation of the norm case.
 
 **Corollary (the square of the real Frobenius norm).** With $\langle M\rangle_*^{1/2}:=\sqrt{K_{\mathrm F}(M)}$ the Frobenius norm of the source, $\langle M\rangle_*^{1/2}=\tfrac12\langle M^{R}\rangle_*^{1/2}$, where $M^{R}$ is the real representation of §*The Representations and the Coefficient Stack*, whose coefficient blocks each occur four times.
 

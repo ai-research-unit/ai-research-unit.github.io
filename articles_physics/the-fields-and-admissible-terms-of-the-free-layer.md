@@ -47,8 +47,8 @@ The free layer keeps the display's carriers and deletes the display's vertices. 
 | 1 | gluons $G_a$, $a=1,\dots,8$ | $\mathrm{SU}(3)_c$ | 2 each | 0 | $-\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}$ |
 | 1 | $W_{\pm}$ | $\mathrm{SU}(2)_L$ | 3 | $M_W$ | $-\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}$ |
 | 1 | $Z$ | $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | 3 | $M_Z$ | $-\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}$ |
-| 1/2 | twelve Dirac fields $\tilde{Ξ}_f$ | colour and flavour | 2 each | $m_f$ | $-\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}$ |
-| 0 | one real scalar $h$ | none | 1 | $m_h$ | $\tfrac12\partial_\imath h\,\partial_\imath h$ |
+| 1/2 | twelve Dirac fields $\tilde{Ξ}_f$ | colour and flavour | 2 each | $m_f$ | $-\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}$ |
+| 0 | one real scalar $h$ | none | 1 | $m_h$ | $\tfrac12\partial_{\imath} h\,\partial_{\imath} h$ |
 
 The twelve Dirac fields are the six quarks and the six leptons of the display, with colour carried as a label. The six
 quarks are $u,d,s,c,b,t$, each in three colours; the six leptons are $e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau$. In the free
@@ -71,15 +71,15 @@ three polarisations and not two.
 
 The free layer's fields sit in Lorentz representations, and the representations fix the kinetic terms.
 
-**Spin 1.** The vector representation. The field is $A_\imath$, the curvature is $F_{\imath\jmath}=\partial_\imath A_\jmath- \partial_\jmath A_\imath$,
-and the kinetic term is $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$. The mass term is $\tfrac12m^2A_\imath A_\imath$
+**Spin 1.** The vector representation. The field is $A_{\imath}$, the curvature is $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}- \partial_{\jmath} A_{\imath}$,
+and the kinetic term is $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$. The mass term is $\tfrac12m^2A_{\imath} A_{\imath}$
 for a real vector, or $m^2W_{+,\imath} W_{-,\imath}$ for a complex one.
 
-**Spin 1/2.** The Dirac representation. The field is $\tilde{Ξ}$, the kinetic term is $-\sum_\imath\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$,
+**Spin 1/2.** The Dirac representation. The field is $\tilde{Ξ}$, the kinetic term is $-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$,
 and the mass term is $-m\bar{\tilde{Ξ}}\tilde{Ξ}$. The representation is reducible into two Weyl representations, and the mass
 couples them.
 
-**Spin 0.** The scalar representation. The field is $h$, the kinetic term is $\tfrac12\partial_\imath h\,\partial_\imath h$,
+**Spin 0.** The scalar representation. The field is $h$, the kinetic term is $\tfrac12\partial_{\imath} h\,\partial_{\imath} h$,
 and the mass term is $-\tfrac12m_h^2h^2$.
 
 The gauge labels are not representations of the free layer's symmetry. With no vertex, no generator acts on the
@@ -148,7 +148,7 @@ the generators, and the relative $\tfrac12$ of the $W$ term is the complex-field
 **Vector mass.**
 
 $$
-M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath.
+M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_{\imath} Z_{\imath}.
 $$
 
 Each term has dimension two in the field and dimension two in the mass, so the total is four. The terms are quadratic
@@ -157,7 +157,7 @@ and carry no derivative.
 **Fermion kinetic and mass.**
 
 $$
--\sum_f\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f.
+-\sum_f\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f.
 $$
 
 The kinetic term has dimension four; the mass term has dimension three in the field and one in the mass. Both are
@@ -166,7 +166,7 @@ quadratic.
 **Scalar kinetic and mass.**
 
 $$
-\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2.
+\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2.
 $$
 
 The kinetic term has dimension four; the mass term has dimension two in the field and two in the mass.
@@ -227,8 +227,8 @@ changing the density.
 The fermion line is a sum over the twelve Dirac fields:
 
 $$
--\sum_f\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-=-\sum_{f=1}^{12}\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_{f=1}^{12} m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
+-\sum_f\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
+=-\sum_{f=1}^{12}\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_{f=1}^{12} m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
 $$
 
 The sum is complete: the free layer does not restrict the flavour list. The restriction is a different operation, used

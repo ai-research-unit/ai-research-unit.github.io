@@ -65,7 +65,7 @@ and the second term is the interesting one. $A_0$ multiplies $G$ and appears now
 multiplier whose equation of motion *is* the constraint. The Hamiltonian is
 
 $$
-H=\int\mathrm d^{3}r\,\Bigl[\tfrac12\bigl(\vec\mathsf{P}^{2}+\vec B^{2}\bigr)-A_0\,G\Bigr],
+H=\int\mathrm d^{3}r\,\Bigl[\tfrac12\bigl(\vec{\mathsf{P}}^{2}+\vec B^{2}\bigr)-A_0\,G\Bigr],
 $$
 
 and varying with respect to $A_0$ gives $G=0$.
@@ -84,7 +84,7 @@ from $=$ is the whole of the Dirac–Bergmann algorithm.
 **Secondary.** The primary constraint must be preserved in time:
 
 $$
-\dot\mathsf{P}_0=\{\mathsf{P}_0,H\}=\partial_i\mathsf{P}_i-j_0=G\approx0 .
+\dot{\mathsf{P}}_0=\{\mathsf{P}_0,H\}=\partial_i\mathsf{P}_i-j_0=G\approx0 .
 $$
 
 So Gauss's law is not put in by hand; it is forced by the requirement that $\mathsf{P}_0$ stay zero. This is the precise
@@ -94,12 +94,12 @@ constraint is preserved.
 **Tertiary: none.** Check $\dot G$:
 
 $$
-\dot G=\partial_i\dot\mathsf{P}_i-\dot j_0
+\dot G=\partial_i\dot{\mathsf{P}}_i-\dot j_0
 =\partial_i\bigl(\partial_jF_{ji}+j_i\bigr)-\dot j_0
 =-\partial_i j_i-\partial_0j_0=0,
 $$
 
-where the first equality uses $\dot\mathsf{P}_i=\partial_jF_{ji}+j_i$ (the spatial field equation) and the last uses current
+where the first equality uses $\dot{\mathsf{P}}_i=\partial_jF_{ji}+j_i$ (the spatial field equation) and the last uses current
 conservation. So the chain terminates: no new constraint, and the two constraints are the whole story. The termination
 is not automatic — in a theory with a non-conserved current it would produce a third constraint or an inconsistency —
 and here it is current conservation that closes the chain, which is the same identity the Noether article derived.
@@ -191,7 +191,7 @@ $A_0$ is determined. Two degrees of freedom, no more.
 **The Hamiltonian in this gauge.** Substituting $A_0$ back gives
 
 $$
-H=\int\mathrm d^{3}r\,\tfrac12\bigl(\vec\mathsf{P}^{2}+\vec B^{2}\bigr)
+H=\int\mathrm d^{3}r\,\tfrac12\bigl(\vec{\mathsf{P}}^{2}+\vec B^{2}\bigr)
 +\frac12\int\mathrm d^{3}r\,\mathrm d^{3}r'\,\frac{j_0(\vec r)j_0(\vec r')}{4\pi\lvert\vec r-\vec r'\rvert},
 $$
 
@@ -203,7 +203,7 @@ Hamiltonian when the constraint is solved.
 ## The Energy Is the Stress Tensor's Component
 
 **The identification.** The Hamiltonian above is $\int\mathrm d^{3}r\,\mathcal H$ with
-$\mathcal H=\tfrac12(\vec\mathsf{P}^{2}+\vec B^{2})-A_0G$, and on the constraint surface the last term drops. Comparing with
+$\mathcal H=\tfrac12(\vec{\mathsf{P}}^{2}+\vec B^{2})-A_0G$, and on the constraint surface the last term drops. Comparing with
 the stress tensor of [The Noether Current and the Traceless Stress Tensor](the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html),
 
 $$
@@ -270,7 +270,7 @@ the transverse ones, and the two that do not are the scalar and the longitudinal
 
 1. The momenta. $\mathsf{P}_i=-F_{0i}=E_i$; $\mathsf{P}_0=0$.
 2. The primary constraint. $\mathsf{P}_0\approx0$; $A_0$ has no velocity in the density.
-3. The secondary. $\dot\mathsf{P}_0=\partial_i\mathsf{P}_i-j_0=G$.
+3. The secondary. $\dot{\mathsf{P}}_0=\partial_i\mathsf{P}_i-j_0=G$.
 4. The termination. $\dot G=-\partial_i j_i-\partial_0j_0=0$ by current conservation.
 5. First class. All three brackets vanish on the surface.
 6. The count. $(2\cdot4-2\cdot2)/2=2$.

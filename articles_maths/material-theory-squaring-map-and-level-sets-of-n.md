@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The squaring map $X\mapsto X^2$ sends the material slice into the informational slice, and the quaternionic norm $N$ is multiplicative, so the image and the level sets can be computed exactly. This article gives the square of a material element, the image cone in $\mathbb{B}_\Psi$, the fibres, the differential and the singular set of the squaring map, the level sets of $N$ (the two-sheeted hyperboloids, the cone and the one-sheeted hyperboloid), and the pair $(H,N)$ as the two invariants of a material element.
+The squaring map $\tilde Q\mapsto \tilde Q^2$ sends the material slice into the informational slice, and the quaternionic norm $N$ is multiplicative, so the image and the level sets can be computed exactly. This article gives the square of a material element, the image cone in $\mathbb{B}_\Psi$, the fibres, the differential and the singular set of the squaring map, the level sets of $N$ (the two-sheeted hyperboloids, the cone and the one-sheeted hyperboloid), and the pair $(H,N)$ as the two invariants of a material element.
 
 The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 
@@ -17,81 +17,81 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## The Square of a Material Element
 
-For $X=ip_0e_t+\vec p\in\mathbb{B}_\Phi$, with $p_0\in\mathbb{R}$ and $\vec p\in\mathbb{R}^3$,
+For $\tilde Q=iq'_te_t+\vec q\in\mathbb{B}_\Phi$, with $q'_t\in\mathbb{R}$ and $\vec q\in\mathbb{R}^3$,
 $$
-X^2=-(p_0^2+|\vec p|^2)e_t+2ip_0\vec p .
+\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q .
 $$
-The scalar part is real and non-positive, $-\mathrm{H}(X)$, and the vector part is purely imaginary, $2ip_0\vec p$. Hence
+The scalar part is real and non-positive, $-\mathrm{H}(\tilde Q)$, and the vector part is purely imaginary, $2iq'_t\vec q$. Hence
 $$
-X^2\in\mathbb{B}_\Psi,
+\tilde Q^2\in\mathbb{B}_\Psi,
 $$
-with informational coordinates $t=-(p_0^2+|\vec p|^2)\le0$ and $\vec s=2p_0\vec p$. The identity
+with informational coordinates $q_t=-(q'_t{}^2+|\vec q|^2)\le0$ and $\vec q'=2q'_t\vec q$. The identity
 $$
-N(X^2)=N(X)^2
+N(\tilde Q^2)=N(\tilde Q)^2
 $$
 is multiplicativity of $N$; in coordinates it reads
 $$
-\bigl(p_0^2+|\vec p|^2\bigr)^2-4p_0^2|\vec p|^2=\bigl(p_0^2-|\vec p|^2\bigr)^2 .
+\bigl(q'_t{}^2+|\vec q|^2\bigr)^2-4q'_t{}^2|\vec q|^2=\bigl(q'_t{}^2-|\vec q|^2\bigr)^2 .
 $$
-In particular the scalar part of $X^2$ vanishes only at $X=0$, and $X^2=0$ only at $X=0$.
+In particular the scalar part of $\tilde Q^2$ vanishes only at $\tilde Q=0$, and $\tilde Q^2=0$ only at $\tilde Q=0$.
 
 ## The Image in the Informational Sector
 
-Write a point of $\mathbb{B}_\Psi$ as $S=-ae_t+i\vec b$ with $a\in\mathbb{R}$ and $\vec b\in\mathbb{R}^3$. It is a square of a material element exactly when there are $p_0,\vec p$ with
+Write a point of $\mathbb{B}_\Psi$ as $\tilde Q_\Psi=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^3$. It is a square of a material element exactly when there are $q'_t,\vec q$ with
 $$
-a=p_0^2+|\vec p|^2,\qquad \vec b=2p_0\vec p .
+-q_t=q'_t{}^2+|\vec q|^2,\qquad \vec q'=2q'_t\vec q .
 $$
-The first equation forces $a\ge0$, and then $a^2-|\vec b|^2=(p_0^2-|\vec p|^2)^2\ge0$. Conversely, if $a>0$ and $|\vec b|\le a$, the numbers $p_0^2$ and $|\vec p|^2$ are the two roots of
+The first equation forces $q_t\le0$, and then $q_t^2-|\vec q'|^2=(q'_t{}^2-|\vec q|^2)^2\ge0$. Conversely, if $q_t<0$ and $|\vec q'|\le -q_t$, the numbers $q'_t{}^2$ and $|\vec q|^2$ are the two roots of
 $$
-z^2-az+\tfrac14|\vec b|^2=0,
+z^2+q_tz+\tfrac14|\vec q'|^2=0,
 $$
-which are real and non-negative, and $\vec b=2p_0\vec p$ fixes the directions. Hence the image of the squaring map is the closed cone
+which are real and non-negative, and $\vec q'=2q'_t\vec q$ fixes the directions. Hence the image of the squaring map is the closed cone
 $$
-\mathbb{B}_\Phi^2=\{S=-ae_t+i\vec b\in\mathbb{B}_\Psi:a\ge0,\ |\vec b|\le a\}=\{S\in\mathbb{B}_\Psi:t\le0,\ N(S)\ge0\},
+\mathbb{B}_\Phi^2=\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ |\vec q'|\le -q_t\}=\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ N(\tilde Q_\Psi)\ge0\},
 $$
-of real dimension four, with boundary the half-cone $\{t\le0,\ N(S)=0\}$ through the apex.
+of real dimension four, with boundary the half-cone $\{q_t\le0,\ N(\tilde Q_\Psi)=0\}$ through the apex.
 
 ## The Fibres
 
-For $S=-ae_t+i\vec b$ in the image:
+For $\tilde Q_\Psi=q_te_t+i\vec q'$ in the image:
 
-- If $\vec b\neq0$: then $p_0\neq0$, and $p_0^2$ is a non-negative root of $4z^2-4az+|\vec b|^2=0$; each root gives the two signs of $p_0$ with $\vec p=\vec b/(2p_0)$. For $|\vec b|<a$ there are two distinct positive roots and the fibre has four points; for $|\vec b|=a$ the two roots coincide and the fibre has two points.
-- If $\vec b=0$: the equation $p_0\vec p=0$ gives either $p_0=0$, $|\vec p|^2=a$, which is the sphere of radius $\sqrt a$ in $B_1=\mathbb{R}^3$, or $\vec p=0$, $p_0^2=a$, which gives the two points $\pm\sqrt a\,ie_t$. So the fibre over $-ae_t$ ($a>0$) is a two-sphere together with two points.
-- If $a=0$: the fibre of $0$ is $\{0\}$.
+- If $\vec q'\neq0$: then $q'_t\neq0$, and $q'_t{}^2$ is a non-negative root of $4z^2+4q_tz+|\vec q'|^2=0$; each root gives the two signs of $q'_t$ with $\vec q=\vec q'/(2q'_t)$. For $|\vec q'|<-q_t$ there are two distinct positive roots and the fibre has four points; for $|\vec q'|=-q_t$ the two roots coincide and the fibre has two points.
+- If $\vec q'=0$: the equation $q'_t\vec q=0$ gives either $q'_t=0$, $|\vec q|^2=-q_t$, which is the sphere of radius $\sqrt{-q_t}$ in $B_1=\mathbb{R}^3$, or $\vec q=0$, $q'_t{}^2=-q_t$, which gives the two points $\pm\sqrt{-q_t}\,ie_t$. So the fibre over $q_te_t$ ($q_t<0$) is a two-sphere together with two points.
+- If $q_t=0$: the fibre of $0$ is $\{0\}$.
 
 The fibres are the level sets of the pair $(H,N)$ together with the direction data, and the branching along the boundary cone and along the scalar line is where the strata of article 4 meet.
 
 ## The Differential and the Singular Set
 
-At $X\in\mathbb{B}_\Phi$ the differential of the squaring map is
+At $\tilde Q\in\mathbb{B}_\Phi$ the differential of the squaring map is
 $$
-d(X^2)_X(Y)=XY+YX,\qquad Y\in\mathbb{B}_\Phi .
+d(\tilde Q^2)_{\tilde Q}(\tilde Q_1)=\tilde Q\tilde Q_1+\tilde Q_1\tilde Q,\qquad \tilde Q_1\in\mathbb{B}_\Phi .
 $$
-In the real coordinates $(p_0,p_x,p_y,p_z)$ its determinant is
+In the real coordinates $(q'_t,q_x,q_y,q_z)$ its determinant is
 $$
-\det d(X^2)_X=-16\,N(X)\,p_0^2 .
+\det d(\tilde Q^2)_{\tilde Q}=-16\,N(\tilde Q)\,q'_t{}^2 .
 $$
 Hence the critical set is
 $$
-\operatorname{Crit}(X^2)=\mathcal{N}_\Phi\cup\mathfrak{k},\qquad \mathfrak{k}=\{X=ip_0e_t+\vec p:p_0=0\}=\mathbb{R}^3,
+\operatorname{Crit}(\tilde Q^2)=\mathcal{N}_\Phi\cup\mathfrak{k},\qquad \mathfrak{k}=\{\tilde Q=iq'_te_t+\vec q:q'_t=0\}=\mathbb{R}^3,
 $$
-the union of the null cone and the vector carrier $\mathfrak{k}$. Off this set the squaring map is a local diffeomorphism onto its image; on the carrier the differential drops rank because the derivative of $2ip_0\vec p$ in the $\vec p$-directions vanishes at $p_0=0$; on the cone it drops rank because the two roots of the quadratic above coincide.
+the union of the null cone and the vector carrier $\mathfrak{k}$. Off this set the squaring map is a local diffeomorphism onto its image; on the carrier the differential drops rank because the derivative of $2iq'_t\vec q$ in the $\vec q$-directions vanishes at $q'_t=0$; on the cone it drops rank because the two roots of the quadratic above coincide.
 
 ## The Level Sets of $N$
 
-The quadratic $N(X)=-p_0^2+|\vec p|^2$ has the following level sets in $\mathbb{B}_\Phi$:
+The quadratic $N(\tilde Q)=-q'_t{}^2+|\vec q|^2$ has the following level sets in $\mathbb{B}_\Phi$:
 
 | level | equation | geometry |
 |---|---|---|
-| $N=-m^2$, $m>0$ | $p_0^2-\lvert\vec p\rvert^2=m^2$ | two-sheeted hyperboloid, $p_0=\pm\sqrt{m^2+\lvert\vec p\rvert^2}$ |
-| $N=0$ | $p_0^2=\lvert\vec p\rvert^2$ | the double cone $\mathcal{N}_\Phi\cup\{0\}$ |
-| $N=s^2$, $s>0$ | $\lvert\vec p\rvert^2-p_0^2=s^2$ | one-sheeted hyperboloid, $\lvert\vec p\rvert=\sqrt{s^2+p_0^2}$ |
+| $N=-m^2$, $m>0$ | $q'_t{}^2-\lvert\vec q\rvert^2=m^2$ | two-sheeted hyperboloid, $q'_t=\pm\sqrt{m^2+\lvert\vec q\rvert^2}$ |
+| $N=0$ | $q'_t{}^2=\lvert\vec q\rvert^2$ | the double cone $\mathcal{N}_\Phi\cup\{0\}$ |
+| $N=s^2$, $s>0$ | $\lvert\vec q\rvert^2-q'_t{}^2=s^2$ | one-sheeted hyperboloid, $\lvert\vec q\rvert=\sqrt{s^2+q'_t{}^2}$ |
 
-The level sets of $H$ are the three-spheres $p_0^2+|\vec p|^2=r^2$ in $\mathbb{R}^4$, centred at the origin. The pair $(H,N)$ is recovered from the coordinates by $H=p_0^2+|\vec p|^2$ and $N=-p_0^2+|\vec p|^2$; conversely
+The level sets of $H$ are the three-spheres $q'_t{}^2+|\vec q|^2=r^2$ in $\mathbb{R}^4$, centred at the origin. The pair $(H,N)$ is recovered from the coordinates by $H=q'_t{}^2+|\vec q|^2$ and $N=-q'_t{}^2+|\vec q|^2$; conversely
 $$
-p_0^2=\frac{H-N}{2},\qquad |\vec p|^2=\frac{H+N}{2},
+q'_t{}^2=\frac{H-N}{2},\qquad |\vec q|^2=\frac{H+N}{2},
 $$
-so on the regular radial stratum with $p_0\neq0$ the level sets of $(H,N)$ are two copies of the two-sphere of fixed $|\vec p|$, one for each sign of $p_0$; the map $(p_0,\vec p)\mapsto(H,N,\vec n,\operatorname{sgn}p_0)$, with $\vec n=\vec p/|\vec p|$, is a diffeomorphism from each half $p_0>0$ and $p_0<0$ of the regular radial stratum onto its image, and $p_0=0$ is a single two-sphere over $H=N>0$.
+so on the regular radial stratum with $q'_t\neq0$ the level sets of $(H,N)$ are two copies of the two-sphere of fixed $|\vec q|$, one for each sign of $q'_t$; the map $(q'_t,\vec q)\mapsto(H,N,\vec n,\operatorname{sgn}q'_t)$, with $\vec n=\vec q/|\vec q|$, is a diffeomorphism from each half $q'_t>0$ and $q'_t<0$ of the regular radial stratum onto its image, and $q'_t=0$ is a single two-sphere over $H=N>0$.
 
 ## Limits
 
@@ -99,17 +99,17 @@ The article treats the squaring map and the level sets as algebraic objects of t
 
 ## Summary
 
-For $X=ip_0e_t+\vec p$, $X^2=-(p_0^2+|\vec p|^2)e_t+2ip_0\vec p$ lies in $\mathbb{B}_\Psi$, and $N(X^2)=N(X)^2$. The image of the squaring map is the cone $\{S\in\mathbb{B}_\Psi:t\le0,\ N(S)\ge0\}$. The differential has determinant $-16N(X)p_0^2$, so the critical set is the null cone together with the vector carrier. The level sets of $N$ are the two-sheeted hyperboloids ($N<0$), the double cone ($N=0$) and the one-sheeted hyperboloid ($N>0$), and $H,N$ recover $p_0^2$ and $|\vec p|^2$.
+For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q$ lies in $\mathbb{B}_\Psi$, and $N(\tilde Q^2)=N(\tilde Q)^2$. The image of the squaring map is the cone $\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ N(\tilde Q_\Psi)\ge0\}$. The differential has determinant $-16N(\tilde Q)q'_t{}^2$, so the critical set is the null cone together with the vector carrier. The level sets of $N$ are the two-sheeted hyperboloids ($N<0$), the double cone ($N=0$) and the one-sheeted hyperboloid ($N>0$), and $H,N$ recover $q'_t{}^2$ and $|\vec q|^2$.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
-| $X=ip_0e_t+\vec p$ | material element |
-| $S=X^2=-ae_t+i\vec b$ | its square in $\mathbb{B}_\Psi$ |
-| $\mathfrak{k}$ | the vector carrier $\{p_0=0\}=\mathbb{R}^3$ |
+| $\tilde Q=iq'_te_t+\vec q$ | material element |
+| $\tilde Q^2=q_te_t+i\vec q'$ | its square in $\mathbb{B}_\Psi$, with $q_t=-(q'_t{}^2+|\vec q|^2)$ and $\vec q'=2q'_t\vec q$ |
+| $\mathfrak{k}$ | the vector carrier $\{q'_t=0\}=\mathbb{R}^3$ |
 | $\mathcal{N}_\Phi$ | the null cone $\{N=0\}\setminus\{0\}$ |
-| $(H,N)$ | the two invariants $p_0^2+\lvert\vec p\rvert^2$ and $-p_0^2+\lvert\vec p\rvert^2$ |
+| $(H,N)$ | the two invariants $q'_t{}^2+\lvert\vec q\rvert^2$ and $-q'_t{}^2+\lvert\vec q\rvert^2$ |
 
 ## Further Reading
 

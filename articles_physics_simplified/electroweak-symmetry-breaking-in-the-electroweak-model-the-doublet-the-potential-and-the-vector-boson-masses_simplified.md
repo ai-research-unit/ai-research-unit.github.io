@@ -12,7 +12,7 @@
 
 1. **Potential and vacuum:** the minimum lies at $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$; the potential's two parameters map to $v$ and $m_h$.
 2. **Breaking pattern:** three generators of the four-generator electroweak group are broken; the unbroken combination is $Q=T_3+Y$, so the photon remains massless.
-3. **Vector masses:** $W_{\pm}$ and $Z$ acquire masses from $(D_\imath H)^\dagger(D_{\imath} H)$; the tree-level ratio gives $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$.
+3. **Vector masses:** $W_{\pm}$ and $Z$ acquire masses from $(D_{\imath} H)^\dagger(D_{\imath} H)$; the tree-level ratio gives $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$.
 4. **Scalar spectrum:** one radial Higgs with $m_h=\sqrt{2\lambda}v$; three Goldstones are eaten as longitudinal vector modes.
 5. **No colour breaking:** colour is not gauged here, so there is no colour Goldstone or colour mass; fermion masses come from Yukawa couplings on the same vacuum.
 

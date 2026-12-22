@@ -13,7 +13,7 @@ $$
 =-\frac14G_{a,\imath\jmath}G_{a,\imath\jmath}
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
 \qquad
-G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_sf_{abc}G_{b,\imath} G_{c,\jmath}.
+G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath} G_{c,\jmath}.
 $$
 Eight gauge fields in the adjoint; two parameters $g_s$ and $\theta_{\mathrm{QCD}}$; no photon, no quarks, no leptons, no mass parameters (the only scale is generated dynamically).
 

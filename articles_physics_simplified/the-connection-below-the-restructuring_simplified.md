@@ -9,7 +9,7 @@
 **Claim.** The one covariant derivative is not rewritten when the group breaks but *restricted* — fifteen connections and one $g_4$ above $M_{\mathrm{VR}}$, twelve connections and three couplings in between, nine massless connections and two couplings below $M_W$ — and hypercharge's coupling is not a fourth input but a combination, $1/g_Y^2=1/g_R^2+1/(2g_{B-L})^2$, with the factor of two being the same $\tfrac12$ that appears in $Y=T_{3R}+\tfrac12(B-L)$.
 
 $$
-D_\imath=\partial_\imath-ig_s\sum_a G_{a,\imath}T_a-ig\sum_a\frac{\tau_a}{2}W_{a,\imath}-ig_YYB_\imath,
+D_{\imath}=\partial_{\imath}-ig_s\sum_a G_{a,\imath}T_a-ig\sum_a\frac{\tau_a}{2}W_{a,\imath}-ig_YYB_{\imath},
 $$
 
 with $a=1,\dots,8$ for the strong group and $a=1,2,3$ for isospin.
@@ -25,7 +25,7 @@ The single idea: the couplings belong to the factors, and the factors change exa
 ### 1. One derivative at the top
 
 $$
-D_\imath=\partial_\imath-ig_4A_{A,\imath}T_A,\qquad A=1,\dots,15,
+D_{\imath}=\partial_{\imath}-ig_4A_{A,\imath}T_A,\qquad A=1,\dots,15,
 $$
 
 with $T_A$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$ — no $W$, no $V$, no $\tau_a$, no $\sigma_a$, since none of those exists above the restructuring.
@@ -34,7 +34,7 @@ Fifteen connections, because there are fifteen generators; one coupling, because
 
 Why *fifteen and one* matters: any statement that separates couplings above $M_{\mathrm{VR}}$ — *the leptoquark coupling is different from the gluon coupling*, *the weak coupling is a second parameter* — is false, because there is one parameter. Below $M_{\mathrm{VR}}$ the four factors are not equal in status: the strong group and $B-L$ are subalgebras of the algebra that carried $g_4$, so their couplings are $g_4$ by inheritance, exactly; the weak pair is not a subalgebra — it is born at $M_{\mathrm{VR}}$ with the index, and its two couplings are free parameters whose equality to $g_4$ is the corpus's threshold assumption and not a derivation.
 
-The reality condition: each connection is real, each generator anti-Hermitian in the physicists' convention or Hermitian with the $i$ absorbed, and the whole expression is anti-Hermitian, $D^{\dagger}=-D$ — which is what makes $D_\imath$ a derivative rather than a field, and why the algebra's anti-Hermitian subspace is the one that carries the connection.
+The reality condition: each connection is real, each generator anti-Hermitian in the physicists' convention or Hermitian with the $i$ absorbed, and the whole expression is anti-Hermitian, $D^{\dagger}=-D$ — which is what makes $D_{\imath}$ a derivative rather than a field, and why the algebra's anti-Hermitian subspace is the one that carries the connection.
 
 ### 2. The same derivative in the residual basis
 

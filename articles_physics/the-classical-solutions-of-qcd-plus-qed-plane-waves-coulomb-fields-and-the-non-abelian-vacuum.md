@@ -13,13 +13,13 @@
 
 ## Free Plane Waves
 
-**Photon.** For $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, the free equation $\partial_\imath F_{\imath\jmath}=0$ in Lorenz gauge $\partial_\imath A_{\imath}=0$ is $\Box A_{\imath}=0$. A plane wave is
+**Photon.** For $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, the free equation $\partial_{\imath} F_{\imath\jmath}=0$ in Lorenz gauge $\partial_{\imath} A_{\imath}=0$ is $\Box A_{\imath}=0$. A plane wave is
 $$
-A_\imath(x)=\epsilon_\imath(\mathbf k)e^{-i\omega t+i\mathbf k\cdot\mathbf x}+\text{c.c.},\qquad \omega=|\mathbf k|,\qquad k_{\imath}\epsilon_\imath=0,
+A_{\imath}(x)=\epsilon_{\imath}(\mathbf k)e^{-i\omega t+i\mathbf k\cdot\mathbf x}+\text{c.c.},\qquad \omega=|\mathbf k|,\qquad k_{\imath}\epsilon_{\imath}=0,
 $$
 with two independent transverse polarisations. The photon is exactly free in the Maxwell sector.
 
-**Gluon.** For the colour sector, the vacuum $G_{a,\imath}=0$ solutions of $D_\imath G_{a,\imath\jmath}=0$ linearised around zero are eight copies of the Maxwell plane wave:
+**Gluon.** For the colour sector, the vacuum $G_{a,\imath}=0$ solutions of $D_{\imath} G_{a,\imath\jmath}=0$ linearised around zero are eight copies of the Maxwell plane wave:
 $$
 G_{a,\imath}(x)=\epsilon_{a,\imath}(\mathbf k)e^{-i\omega t+i\mathbf k\cdot\mathbf x}+\text{c.c.},\qquad \omega=|\mathbf k|,\qquad k_{\imath}\epsilon_{a,\imath}=0.
 $$
@@ -29,7 +29,7 @@ Each adjoint colour label $a=1,\dots,8$ carries two polarisations, giving sixtee
 
 ## Coulomb Fields
 
-**Electric Coulomb field.** For a static point charge $Q_{\mathrm{tot}}$ at the origin, solving $\partial_\imath F_{\imath\jmath}=eJ_{\mathrm{em},\jmath}$ with $J_{0}=Q_{\mathrm{tot}}\delta^3(\mathbf x)$ gives
+**Electric Coulomb field.** For a static point charge $Q_{\mathrm{tot}}$ at the origin, solving $\partial_{\imath} F_{\imath\jmath}=eJ_{\mathrm{em},\jmath}$ with $J_{0}=Q_{\mathrm{tot}}\delta^3(\mathbf x)$ gives
 $$
 A_0(r)=\frac{eQ_{\mathrm{tot}}}{r},\qquad A_i=0,\qquad \mathbf E=\frac{eQ_{\mathrm{tot}}}{r^2}\hat{\mathbf r},\qquad \mathbf B=0.
 $$
@@ -49,11 +49,11 @@ the perturbative colour-Coulomb potential. Between two quarks in a colour-octet 
 
 **Pure gauge configurations.** For either factor, setting the curvature to zero gives a pure gauge connection:
 $$
-G_{a,\imath}=0 \quad\text{or}\quad G_\imath=\frac{i}{g_s}U^{-1}\partial_\imath U,
+G_{a,\imath}=0 \quad\text{or}\quad G_{\imath}=\frac{i}{g_s}U^{-1}\partial_{\imath} U,
 \qquad
 F_{\imath\jmath}=0.
 $$
-For the abelian factor $U=e^{-ie\Lambda(x)}$ is a phase and the pure-gauge configurations are all continuously connected to $A_\imath=0$ on $\mathbb R^4$ (the abelian bundle is trivial). For the colour factor, a gauge transformation $U(\mathbf x)$ that tends to a constant at spatial infinity carries a winding number
+For the abelian factor $U=e^{-ie\Lambda(x)}$ is a phase and the pure-gauge configurations are all continuously connected to $A_{\imath}=0$ on $\mathbb R^4$ (the abelian bundle is trivial). For the colour factor, a gauge transformation $U(\mathbf x)$ that tends to a constant at spatial infinity carries a winding number
 $$
 n[U]=\frac{1}{24\pi^2}\int\mathrm d^3x\,\varepsilon_{ijk}\,\mathrm{Tr}\big[(U^{-1}\partial_iU)(U^{-1}\partial_jU)(U^{-1}\partial_kU)\big]\in\mathbb Z.
 $$
@@ -72,9 +72,9 @@ The abelian factor has no analogous winding sectors on $\mathbb R^4$; its vacuum
 | Sector | Configuration | Equation | Notes |
 |---|---|---|---|
 | photon | free plane wave | $\Box A_{\imath}=0$ | two polarisations |
-| photon | Coulomb field | $\partial_\imath F_{\imath\jmath}=eJ_{\jmath}$ | $A_0=eQ/r$ |
+| photon | Coulomb field | $\partial_{\imath} F_{\imath\jmath}=eJ_{\jmath}$ | $A_0=eQ/r$ |
 | photon | pure gauge $A=e^{-1}\partial2\pi\alpha_u$ | $F=0$ | all connected to $A=0$ |
-| colour | linearised plane wave | $D_\imath G_{a,\imath\jmath}=0$ | eight colours, sixteen states |
+| colour | linearised plane wave | $D_{\imath} G_{a,\imath\jmath}=0$ | eight colours, sixteen states |
 | colour | perturbative colour Coulomb | linearised YM | $V_{q\bar q}=-C_F\alpha_s/r$ |
 | colour | pure gauge $G=\frac{i}{g_s}U^{-1}\partial U$ | $G_{a,\imath\jmath}=0$ | winding number $n\in\mathbb Z$ |
 | colour | instanton | Euclidean YM | tunnels $n\to n+1$ |
@@ -98,9 +98,9 @@ The classical solutions of QCD+QED are plane waves for the photon and (linearise
 
 The classical solutions are plane waves of the free gauge fields, Coulomb fields of static electric charges, and the non-abelian vacuum with its theta sectors. The photon is linear and supports ordinary plane waves; the gluon is nonlinear, so its plane-wave superposition is not a solution except in the weak-field limit.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\imath T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\imath q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_{\imath} T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_{\imath} q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
-The Bianchi identity $D_\imath\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\imath\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
+The Bianchi identity $D_{\imath}\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_{\imath}\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 
 Boundary terms and the theta angle require separate treatment. At the classical level $G\tilde G$ is a total derivative, so it changes the action only by a boundary term and does not alter the local field equations for variations that vanish at infinity. It nevertheless contributes to the value of the action on topological sectors and therefore to the phase of a quantum configuration. The classical article must state both facts: theta is invisible in the local equations of motion, and theta is not a redundant parameter of the quantum theory. For the abelian field $F\tilde F$ is also a total derivative, but there is no instanton sector and no physical angle in the QED limit.
 
@@ -110,7 +110,7 @@ The classical equations are best read in pairs: the colour equation is nonlinear
 
 A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.
 
-In the free limit the photon satisfies $\partial^2A_\jmath-\partial_\jmath\partial_{\imath} A_\imath=0$, which in Lorenz gauge reduces to $\partial^2A_\jmath=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics. A single plane wave with fixed colour direction can be a solution only when the polarisation and colour vectors commute, which is a special abelian-like configuration; in general the nonlinear terms act. The vacuum solution $G_{a,\imath}=0$ and $A_\imath=0$ is unique up to gauge transformations; in the colour sector there are additionally topological vacua labelled by theta and instanton number, and the true vacuum is a superposition of them. The Coulomb solution of the photon with a static charge is $A_0=eQ/r$; the colour analogue around a static source is not simply abelian because of the nonlinear self-interaction, and at long distances confinement replaces it. The plane-wave and Coulomb examples therefore show the difference between a linear abelian theory and a nonlinear non-abelian theory even before quantisation.
+In the free limit the photon satisfies $\partial^2A_{\jmath}-\partial_{\jmath}\partial_{\imath} A_{\imath}=0$, which in Lorenz gauge reduces to $\partial^2A_{\jmath}=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics. A single plane wave with fixed colour direction can be a solution only when the polarisation and colour vectors commute, which is a special abelian-like configuration; in general the nonlinear terms act. The vacuum solution $G_{a,\imath}=0$ and $A_{\imath}=0$ is unique up to gauge transformations; in the colour sector there are additionally topological vacua labelled by theta and instanton number, and the true vacuum is a superposition of them. The Coulomb solution of the photon with a static charge is $A_0=eQ/r$; the colour analogue around a static source is not simply abelian because of the nonlinear self-interaction, and at long distances confinement replaces it. The plane-wave and Coulomb examples therefore show the difference between a linear abelian theory and a nonlinear non-abelian theory even before quantisation.
 
 ### Consistency Audit
 

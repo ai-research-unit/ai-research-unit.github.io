@@ -49,7 +49,7 @@ N(x)-2b_{N}(x,y)+N(y)=\overline{N(x)+2b_{N}(x,y)+N(y)}
 $$
 so $b_{N}(x,y)=-\overline{b_{N}(x,y)}$, that is $b_{N}(x,y)\in i\mathbb R$. Hence $\operatorname{Re}b_{N}(x,y)=0$, and $\operatorname{Re}N$ is invariant under $\sigma$ and real-valued; the lemma for a real-valued invariant form applies to $\operatorname{Re}N$. $\square$
 
-**The biquaternion instance.** For $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ with $\sigma={}^{*}$ and $N(Q)=\mathrm{Sc}(Q^{\natural}Q)$, the norm is complex-valued on $\mathbb B$ and satisfies $N(\sigma Q)=\overline{N(Q)}$. The two sectors are $\mathbb B_\Psi$ and $\mathbb B_\Phi$, and
+**The biquaternion instance.** For $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ with $\sigma={}^{*}$ and $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$, the norm is complex-valued on $\mathbb B$ and satisfies $N(\sigma\tilde Q)=\overline{N(\tilde Q)}$. The two sectors are $\mathbb B_\Psi$ and $\mathbb B_\Phi$, and
 $$
 b_{N}(e_t,i e_t)=\tfrac12\bigl(N((1+i)e_t)-N(e_t)-N(ie_t)\bigr)
 =\tfrac12\bigl((1+i)^{2}-1-i^{2}\bigr)=i\ne0,

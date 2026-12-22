@@ -50,9 +50,9 @@ with $J$ coupling to the photon and the Grassmann pair $\bar\eta,\eta$ to the fe
 The interaction is one vertex, and the expansion in its power contracts the fields pairwise: $T(\phi(x_1)\cdots\phi(x_n))$ is the sum over pairings of products of propagators, with the fermionic signs. A contraction is the propagator, $\langle 0|T\phi(x)\phi(y)|0\rangle=D(x-y)$, and the number of pairings of $2n$ fields is $(2n-1)!!$ — one, three, fifteen. A fermion contraction is antisymmetric, so a diagram's sign is $(-1)^\sigma$ with $\sigma$ the number of crossings, and the $n!$ ways of assigning $n$ identical vertices cancel the $1/n!$, leaving the distinct pairings. The two propagators are the inverses of the quadratic operators:
 
 $$
-D_{\imath\jmath}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\imath\jmath}-(1-\xi)\frac{k_\imath k_\jmath}{k^{2}}\right),
+D_{\imath\jmath}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\imath\jmath}-(1-\xi)\frac{k_{\imath} k_{\jmath}}{k^{2}}\right),
 \qquad
-S(p)=\frac{i}{\mathbf{g}_\imath p_\imath-m+i\epsilon}.
+S(p)=\frac{i}{\mathbf{g}_{\imath} p_{\imath}-m+i\epsilon}.
 $$
 
 Each solves $K(k)D(k)=-i$, the poles are the masses $k^2=0$ and $p^2=m^2$, and the residues are the fields' normalisations. The gauge parameter $\xi$ is a choice of representative, not a parameter of the theory: it cancels from physical amplitudes when the external photons are transverse and the current is conserved, the Ward identity at the propagator.

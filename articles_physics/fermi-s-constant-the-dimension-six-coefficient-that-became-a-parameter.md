@@ -43,7 +43,7 @@ $G_F$ is measured better than almost any other weak quantity, and the measuremen
 part per million.
 
 **The measurement.** The muon lifetime gives $G_F$ through
-$\Gamma_\imath=G_F^{2}m_\mu^{5}/(192\pi^{3})$, corrected for the electron mass and the radiative corrections. The
+$\Gamma_{\imath}=G_F^{2}m_\mu^{5}/(192\pi^{3})$, corrected for the electron mass and the radiative corrections. The
 lifetime is measured to a few parts per million, and the extraction is limited by the theoretical corrections.
 
 **The units.** A four-fermion operator of dimension six has a coefficient of dimension mass$^{-2}$. Here that shows
@@ -104,9 +104,9 @@ units.
 **The lifetime.** The muon's lifetime is $4.08\times10^{37}$, so its width is $2.45\times10^{-38}$, which is
 $1/\tau$.
 
-**The formula.** $\Gamma_\imath=G_F^{2}m_\mu^{5}/(192\pi^{3})$, with $m_\mu=8.66\times10^{-21}$ and $192\pi^{3}=5954$.
+**The formula.** $\Gamma_{\imath}=G_F^{2}m_\mu^{5}/(192\pi^{3})$, with $m_\mu=8.66\times10^{-21}$ and $192\pi^{3}=5954$.
 
-**The inversion.** $G_F^{2}=\Gamma_\imath\,192\pi^{3}/m_\mu^{5}=3.01\times10^{66}$, so
+**The inversion.** $G_F^{2}=\Gamma_{\imath}\,192\pi^{3}/m_\mu^{5}=3.01\times10^{66}$, so
 $G_F=1.73\times10^{33}$, within the corrections of the measured value.
 
 **Why a lifetime.** A lifetime is a slow, macroscopic measurement of a microscopic rate. The rate depends on the

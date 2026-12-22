@@ -29,7 +29,7 @@ $$
 and therefore
 $$
 C(Q_{\mathrm{id}})=AQ_{\mathrm{id}}
-=Q_{\mathrm{id}}AQ_{\mathrm{id}}\oplusQ_{\mathrm{id}}'AQ_{\mathrm{id}}.
+=Q_{\mathrm{id}}AQ_{\mathrm{id}}\oplus Q_{\mathrm{id}}'AQ_{\mathrm{id}}.
 $$
 
 *Proof.* Write $a=Q_{\mathrm{id}}a+Q_{\mathrm{id}}'a$, using $Q_{\mathrm{id}}+Q_{\mathrm{id}}'=1_A$; multiply on the right by $Q_{\mathrm{id}}$ to obtain $aQ_{\mathrm{id}}=Q_{\mathrm{id}}aQ_{\mathrm{id}}+Q_{\mathrm{id}}'aQ_{\mathrm{id}}$. The two summands lie in the images of the left multiplications by $Q_{\mathrm{id}}Q_{\mathrm{id}}=Q_{\mathrm{id}}$ and $Q_{\mathrm{id}}'Q_{\mathrm{id}}=0$, respectively; both are in $AQ_{\mathrm{id}}$ and the decomposition is an eigen-decomposition under left multiplication by $Q_{\mathrm{id}}$, with eigenvalues $1$ and $0$. Hence it is direct. ∎
@@ -51,7 +51,7 @@ $$
 
 *Proof.* The right identity is the first identity of the preceding proposition. If $x\in C(Q_{\mathrm{id}})$ were a left identity, then $xQ_{\mathrm{id}}=Q_{\mathrm{id}}$; writing $x=Q_{\mathrm{id}}aQ_{\mathrm{id}}+Q_{\mathrm{id}}'aQ_{\mathrm{id}}$ gives $xQ_{\mathrm{id}}=x$, so $x=Q_{\mathrm{id}}$ would follow. But $Q_{\mathrm{id}}(Q_{\mathrm{id}}'AQ_{\mathrm{id}})=0$, so $Q_{\mathrm{id}}$ is not a left identity when the companion corner is nonzero. ∎
 
-**Remark.** The right identity of the carrier is the idempotent itself. Adding a companion element to $Q_{\mathrm{id}}$ preserves the right identity: $(Q_{\mathrm{id}}+n)Q_{\mathrm{id}}=Q_{\mathrm{id}}+n$ for $n\inQ_{\mathrm{id}}'AQ_{\mathrm{id}}$. The right identities are not unique when the companion corner is nonzero.
+**Remark.** The right identity of the carrier is the idempotent itself. Adding a companion element to $Q_{\mathrm{id}}$ preserves the right identity: $(Q_{\mathrm{id}}+n)Q_{\mathrm{id}}=Q_{\mathrm{id}}+n$ for $n\in Q_{\mathrm{id}}'AQ_{\mathrm{id}}$. The right identities are not unique when the companion corner is nonzero.
 
 ## The Duo-Complex Algebra as a Carrier
 

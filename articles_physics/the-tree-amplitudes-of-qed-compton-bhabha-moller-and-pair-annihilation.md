@@ -52,7 +52,7 @@ propagator, each vertex the coupling times the algebra's vector, and each closed
 | outgoing fermion | $\bar u_s(p)$ | co-spinor |
 | incoming antifermion | $\bar v_s(p)$ | co-spinor |
 | outgoing antifermion | $v_s(p)$ | spinor |
-| photon | $\epsilon_\imath(k)$ | vector |
+| photon | $\epsilon_{\imath}(k)$ | vector |
 | fermion propagator | $i(i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)/(p^{2}-m^{2}+i\epsilon)$ | $2\times2$ |
 | photon propagator | $-i\delta_{\imath\jmath}/(k^{2}+i\epsilon)$ | $4\times4$ |
 | vertex | $2\sqrt{2}\,\pi e\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ | vector |
@@ -68,7 +68,7 @@ D_{\imath\jmath}(k)=\frac{-i\delta_{\imath\jmath}}{k^{2}+i\epsilon},
 $$
 
 where the numerator of $S$ is $\sum_s u_s(p)\bar u_s(p)$ in the massless case and $i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m$ in general. The
-photon's numerator is Feynman gauge's; the gauge-dependent part is proportional to $k_\imath k_\jmath$ and drops against a
+photon's numerator is Feynman gauge's; the gauge-dependent part is proportional to $k_{\imath} k_{\jmath}$ and drops against a
 conserved current, which is the Ward identity of the section below.
 
 **The power of the coupling.** Every amplitude is a product of vertices, so its order is the vertex count. All five
@@ -140,7 +140,7 @@ $$
 \frac14\sum_{\mathrm{spins}}|\mathcal M|^{2}
 =\frac{64\pi^{4}e^{4}}{4s^{2}}\,L_{e,\imath\jmath}L_{e,\imath\jmath},
 \qquad
-L_{\imath\jmath}=4\bigl[p_\imath q_\jmath+p_\jmath q_\imath-(p\cdot q)\delta_{\imath\jmath}\bigr]
+L_{\imath\jmath}=4\bigl[p_{\imath} q_{\jmath}+p_{\jmath} q_{\imath}-(p\cdot q)\delta_{\imath\jmath}\bigr]
 $$
 
 in the massless limit. Contracting two such tensors gives
@@ -277,13 +277,13 @@ Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an externa
 Ward identity on the external legs. The check is the spinor identity
 
 $$
-k_\imath\left(i\bar u(p')\,\vec e_{\imath}\,u(p)\,\vec e_{\mathrm{spt}(\imath)}\right)
+k_{\imath}\left(i\bar u(p')\,\vec e_{\imath}\,u(p)\,\vec e_{\mathrm{spt}(\imath)}\right)
 =\bar u(p')\bigl[(i\sum_{\imath}p'_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}})-(i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}})\bigr]u(p)=0
 \qquad(p'=p+k,\ \text{both on shell}),
 $$
 
 because $i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,u(p)=m\,u(p)$ and $\bar u(p')i\sum_{\imath}p'_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=m\,\bar u(p')$. The same identity contracts the
-internal photon: $k_\imath\Pi_{\imath\jmath}=0$, so the $k_\imath k_\jmath$ part of the propagator never meets a conserved current
+internal photon: $k_{\imath}\Pi_{\imath\jmath}=0$, so the $k_{\imath} k_{\jmath}$ part of the propagator never meets a conserved current
 and the amplitude is independent of the gauge parameter and of the longitudinal polarisation. This is why the
 Feynman-gauge numerator above is enough.
 
@@ -412,7 +412,7 @@ singularity, the $Z$ that takes over above $2.98\times10^{-18}$, and the binding
 | $\mathcal M$ | the invariant amplitude |
 | $s,t,u$ | the Mandelstam variables, $s+t+u=\sum m_i^{2}$ |
 | $u_s,v_s$ | the spinors; $\bar u,\bar v$ their conjugates |
-| $\epsilon_\imath$ | the photon polarisation |
+| $\epsilon_{\imath}$ | the photon polarisation |
 | $e$ | the charge, $e^{2}=\alpha_u=1/861.023$; the amplitude carries $8\pi^{2}e^{2}=4\pi(2\pi\alpha_u)$ |
 | $r_e$ | the classical electron radius, $2\pi\alpha_u/m$ |
 | $E_{\mathrm{CM}}$ | $\sqrt{s}$ |

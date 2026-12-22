@@ -6,6 +6,8 @@ The method of types counts sequences by their empirical frequency vector. In the
 
 The entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions* and *Biquaternion Large Deviations*. All logarithms in the counting formulas are base $2$ unless stated; $H$ denotes binary entropy in bits.
 
+The general finite-dimensional counterpart is [The Method of Types on an Informational Sector](the-method-of-types-on-an-informational-sector.html).
+
 ## Types and Type Classes
 
 **Definition.** Let $\mathcal A=\{1,\dots,r\}$ be a finite alphabet and let $x^n=(x_1,\dots,x_n)\in\mathcal A^n$. The **type** of $x^n$ is the empirical distribution
@@ -207,3 +209,4 @@ The distinction is the same as in *Biquaternion Measurements*: probabilities are
 - [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html). Error-counting bounds and capacity.
 - [The Method of Types and the Counting of Errors](the-method-of-types-and-the-counting-of-errors.html). The general Part III article.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Outcome probabilities for a fixed POVM.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

@@ -69,7 +69,7 @@ and the cone is the union of the two hyperplanes $Q_+=0$ and $Q_-=0$; the quadra
 
 **Remark (the complex cone against the real cone).** The equation $\langle \breve Q\rangle_{\mathrm{ts}}=0$ is a **complex** equation: writing $\langle \breve Q\rangle_{\mathrm{ts}}=\mathrm{Re}N+i\,\mathrm{Im}N$ with
 $$
-\mathrm{Re}N = q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2},  \qquad \mathrm{Im}N = 2(q_tq'_t + q'_rq_r), 
+\mathrm{Re}N = q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2},  \qquad \mathrm{Im}N = 2(q_tq'_t + q'_rq_r), 
 $$
 the null cone is the set where **both** vanish, the union of the two complex lines above. The real quadric of the single real equation $\mathrm{Re}N=0$ is a larger cone, of real dimension three, and it is **not** the zero-divisor set. The zero divisors are the complex null cone, and the distinction is the one the corpus keeps between a complex form and its real part.
 
@@ -145,7 +145,7 @@ and it is connected, the punctured complex planes being connected.
 | $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = Q_+Q_-$ | the reduced norm, factoring into two linear forms |
 | $\mathbb{C}^{\times}\Pi_{\mathrm{id},++}$, $\mathbb{C}^{\times}\Pi_{\mathrm{id},--}$ | the two punctured idempotent lines |
 | $Q_+=0$, $Q_-=0$ | the two hyperplanes of the cone |
-| $\mathrm{Re}N = q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2}$, $\mathrm{Im}N = 2(q_tq'_t + q'_rq_r)$ | the real and imaginary parts of the reduced norm |
+| $\mathrm{Re}N = q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2}$, $\mathrm{Im}N = 2(q_tq'_t + q'_rq_r)$ | the real and imaginary parts of the reduced norm |
 | $\mathbb{C}\Pi_{\mathrm{id},++}$, $\mathbb{C}\Pi_{\mathrm{id},--}$ | the two maximal ideals |
 | $(Q_+\Pi_{\mathrm{id},++})(Q_-\Pi_{\mathrm{id},--})=0$ | the mutual annihilation of the two lines |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}=\{\langle \breve Q\rangle_{\mathrm{ts}}\neq0\}$ | the complement of the cone, the group of invertibles |

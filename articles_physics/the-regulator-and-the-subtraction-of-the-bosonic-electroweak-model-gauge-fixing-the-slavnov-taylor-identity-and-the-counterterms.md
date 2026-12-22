@@ -19,7 +19,7 @@ $$
 \mathcal L_{\mathrm{ct}}
 =-\frac14\delta Z_W W_{a,\imath\jmath}W_{a,\imath\jmath}
 -\frac14\delta Z_B B_{\imath\jmath}B_{\imath\jmath}
-+\delta Z_H|D_\imath H|^2
++\delta Z_H|D_{\imath} H|^2
 -\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2\;}
 $$
 
@@ -32,7 +32,7 @@ The gauge-fixing and ghost terms are
 $$
 \mathcal L_{\mathrm{gf+gh}}
 =-\frac{1}{2\xi_W}(\partial_{\imath} W_{a,\imath})^2
--\frac{1}{2\xi_B}(\partial_{\imath} B_\imath)^2
+-\frac{1}{2\xi_B}(\partial_{\imath} B_{\imath})^2
 +\bar c_{a}(-\partial_{\imath} D_{\imath,ac})c_{c}
 +\bar c_{B}(-\partial^2)c_{B},
 $$
@@ -81,7 +81,7 @@ Gauge invariance and the BRST symmetry constrain the divergent operators further
 $$
 F_{a,\imath\jmath}F_{a,\imath\jmath},\quad
 B_{\imath\jmath}B_{\imath\jmath},\quad
-(D_\imath H)^\dagger D_{\imath} H,\quad
+(D_{\imath} H)^\dagger D_{\imath} H,\quad
 H^\dagger H,\quad
 (H^\dagger H)^2 .
 $$
@@ -92,7 +92,7 @@ $$
 \mathcal L_{\mathrm{ct}}
 =-\frac14\delta Z_W F_{a,\imath\jmath}F_{a,\imath\jmath}
 -\frac14\delta Z_B B_{\imath\jmath}B_{\imath\jmath}
-+\delta Z_H(D_\imath H)^\dagger D_{\imath} H
++\delta Z_H(D_{\imath} H)^\dagger D_{\imath} H
 -\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2 .
 $$
 
@@ -105,7 +105,7 @@ The gauge-fixing and ghost terms in the symmetric basis are
 $$
 \mathcal L_{\mathrm{gf+gh}}
 =-\frac{1}{2\xi}\sum_a(\partial_{\imath} W_{a,\imath})^2
--\frac{1}{2\xi}(\partial_{\imath} B_\imath)^2
+-\frac{1}{2\xi}(\partial_{\imath} B_{\imath})^2
 +\bar c_{a}\left(-\partial_{\imath} D_{\imath,ac}\right)c_{c}
 +\bar c_{B}(-\partial^2)c_{B},
 $$

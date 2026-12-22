@@ -12,7 +12,7 @@
 
 1. **Gauge block:** $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$, containing couplings $g$ and $g_{\mathrm Y}$; no colour field strength exists.
 2. **Matter block:** $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$, with the same electroweak covariant derivative in each of the three quark copies.
-3. **Scalar block:** $(D_\imath H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$, with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
+3. **Scalar block:** $(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$, with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
 4. **Yukawa block:** three matrices producing nine fermion masses and four CKM parameters; neutrinos remain massless.
 5. **No QCD block:** there is no colour connection, colour vertex, colour field strength, or strong topological term; the fifth block of the Standard Model is empty here.
 

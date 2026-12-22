@@ -15,7 +15,7 @@ Multiplication by the central imaginary $i$ is the simplest map that moves betwe
 
 ## The Map and Its Square
 
-Let $J(X)=iX$, equivalently $J=L_{ie_t}$. Since $i$ is central and $i^2=-1$,
+Let $J(\tilde Q)=i\tilde Q$, equivalently $J=L_{ie_t}$. Since $i$ is central and $i^2=-1$,
 
 $$
 J(\mathbb{B}_\Phi)=\mathbb{B}_\Psi,\qquad
@@ -23,73 +23,73 @@ J(\mathbb{B}_\Psi)=\mathbb{B}_\Phi,\qquad
 J^2=-\mathrm{id}.
 $$
 
-Thus $J$ is an invertible real-linear (indeed complex-linear) map with $J^{-1}=-J$. It is multiplication by the central element $ie_t$, so $J(XY)=J(X)Y=XJ(Y)$; it is not an algebra automorphism: $J(X)J(Y)=-XY$ and $J(e_t)=ie_t\ne e_t$. It is a complex-linear automorphism of the underlying space.
+Thus $J$ is an invertible real-linear (indeed complex-linear) map with $J^{-1}=-J$. It is multiplication by the central element $ie_t$, so $J(\tilde Q_1\tilde Q_2)=J(\tilde Q_1)\tilde Q_2=\tilde Q_1J(\tilde Q_2)$; it is not an algebra automorphism: $J(\tilde Q_1)J(\tilde Q_2)=-\tilde Q_1\tilde Q_2$ and $J(e_t)=ie_t\ne e_t$. It is a complex-linear automorphism of the underlying space.
 
 For the star, using $\bar{i}=-i$ and ${}^{*}=\bar{\cdot}\circ{}^{\natural}$,
 
 $$
-(JX)^{*}=(iX)^{*}=-iX^{*}=-J(X^{*}).
+(J\tilde Q)^{*}=(i\tilde Q)^{*}=-i\tilde Q^{*}=-J(\tilde Q^{*}).
 $$
 
-Hence $J$ exchanges the fixed and anti-fixed spaces of ${}^{*}$: if $X^{*}=X$, then $(JX)^{*}=-JX$; if $X^{*}=-X$, then $(JX)^{*}=JX$.
+Hence $J$ exchanges the fixed and anti-fixed spaces of ${}^{*}$: if $\tilde Q^{*}=\tilde Q$, then $(J\tilde Q)^{*}=-J\tilde Q$; if $\tilde Q^{*}=-\tilde Q$, then $(J\tilde Q)^{*}=J\tilde Q$.
 
 ## The Coordinate Dictionary
 
-Write $X=ip_0e_t+\vec p\in\mathbb{B}_\Phi$, with $p_0\in\mathbb{R}$ and $\vec p\in\mathbb{R}^3$. Then
+Write $\tilde Q=iq'_te_t+\vec q\in\mathbb{B}_\Phi$, with $q'_t\in\mathbb{R}$ and $\vec q\in\mathbb{R}^3$. Then
 
 $$
-J(X)=i(ip_0e_t+\vec p)=-p_0e_t+i\vec p\in\mathbb{B}_\Psi,
+J(\tilde Q)=i(iq'_te_t+\vec q)=-q'_te_t+i\vec q\in\mathbb{B}_\Psi,
 $$
 
 so the coordinate dictionary is
 
 $$
-(p_0,\vec p)\longmapsto (t,\vec s)=(-p_0,\vec p).
+(q'_t,\vec q)\longmapsto (q_t,\vec q')=(-q'_t,\vec q).
 $$
 
-Conversely, for $X=t e_t+i\vec s\in\mathbb{B}_\Psi$,
+Conversely, for $\tilde Q=q_te_t+i\vec q'\in\mathbb{B}_\Psi$,
 
 $$
-J(X)=it e_t-\vec s\in\mathbb{B}_\Phi,
+J(\tilde Q)=iq_te_t-\vec q'\in\mathbb{B}_\Phi,
 $$
 
-which sends $(t,\vec s)$ to $(p_0,\vec p)=(t,-\vec s)$ in the convention $X=ip_0e_t+\vec p$.
+which sends $(q_t,\vec q')$ to $(q'_t,\vec q)=(q_t,-\vec q')$ in the convention $\tilde Q=iq'_te_t+\vec q$.
 
 ## Action on the Scalar Part and the Forms
 
-The scalar part is real-linear. From $J(X)=-p_0e_t+i\vec p$,
+The scalar part is real-linear. From $J(\tilde Q)=-q'_te_t+i\vec q$,
 
 $$
-\mathrm{Sc}(JX)=-p_0,
+\mathrm{Sc}(J\tilde Q)=-q'_t,
 \qquad
-2\,\mathrm{Sc}(JX)=-2p_0.
+2\,\mathrm{Sc}(J\tilde Q)=-2q'_t.
 $$
 
 For the four quadratic values, with $P=H$ on $\mathbb{B}_\Psi$ and $P=-H$ on $\mathbb{B}_\Phi$, and with $N$ the quaternionic norm:
 
 $$
-H(JX)=H(X),\qquad
-\mathrm{Kr}(JX)=\mathrm{Kr}(X),\qquad
-P(JX)=-P(X),\qquad
-N(JX)=-N(X).
+H(J\tilde Q)=H(\tilde Q),\qquad
+\mathrm{Kr}(J\tilde Q)=\mathrm{Kr}(\tilde Q),\qquad
+P(J\tilde Q)=-P(\tilde Q),\qquad
+N(J\tilde Q)=-N(\tilde Q).
 $$
 
 The signs come from the central factor: $H$ and $\mathrm{Kr}$ are insensitive to it, while $P$ and $N$ are quadratic in a complex-linear slot and change sign under $i^2=-1$. The map $J$ preserves the null sets of $N$ and of $\mathrm{Kr}$; on the sectors, where $P$ and $N$ are real, it interchanges their positive and negative values.
 
-On the polarizations the same computation gives, for $X_1,X_2\in\mathbb{B}$,
+On the polarizations the same computation gives, for $\tilde Q_1,\tilde Q_2\in\mathbb{B}$,
 
 $$
-H(JX_1,JX_2)=H(X_1,X_2),\quad
-\mathrm{Kr}(JX_1,JX_2)=\mathrm{Kr}(X_1,X_2),
+H(J\tilde Q_1,J\tilde Q_2)=H(\tilde Q_1,\tilde Q_2),\quad
+\mathrm{Kr}(J\tilde Q_1,J\tilde Q_2)=\mathrm{Kr}(\tilde Q_1,\tilde Q_2),
 $$
 $$
-P(JX_1,JX_2)=-P(X_1,X_2),\quad
-N(JX_1,JX_2)=-N(X_1,X_2).
+P(J\tilde Q_1,J\tilde Q_2)=-P(\tilde Q_1,\tilde Q_2),\quad
+N(J\tilde Q_1,J\tilde Q_2)=-N(\tilde Q_1,\tilde Q_2).
 $$
 
 ## The Exchange on the Centre
 
-On the centre $\mathbb{B}_C=\mathbb{R}e_t\oplus\mathbb{R}ie_t$, write $z=t+i p_0$ with $t,p_0\in\mathbb{R}$. The map $J$ is multiplication by $i$ on this plane, hence the quarter turn $z\mapsto iz$; its fourth power is the identity and its square is the antipodal map.
+On the centre $\mathbb{B}_C=\mathbb{R}e_t\oplus\mathbb{R}ie_t$, write $z=q_t+i q'_t$ with $q_t,q'_t\in\mathbb{R}$. The map $J$ is multiplication by $i$ on this plane, hence the quarter turn $z\mapsto iz$; its fourth power is the identity and its square is the antipodal map.
 
 ## Limits
 
@@ -97,7 +97,7 @@ The article treats the exchange as an algebraic map of the two sectors. It intro
 
 ## Summary
 
-The map $J=L_{ie_t}$ satisfies $J(\mathbb{B}_\Phi)=\mathbb{B}_\Psi$, $J(\mathbb{B}_\Psi)=\mathbb{B}_\Phi$, $J^2=-\mathrm{id}$ and $(JX)^{*}=-J(X^{*})$. In coordinates it sends $(p_0,\vec p)$ to $(t,\vec s)=(-p_0,\vec p)$. On the four forms it preserves $H$ and $\mathrm{Kr}$ and negates $P$ and $N$.
+The map $J=L_{ie_t}$ satisfies $J(\mathbb{B}_\Phi)=\mathbb{B}_\Psi$, $J(\mathbb{B}_\Psi)=\mathbb{B}_\Phi$, $J^2=-\mathrm{id}$ and $(J\tilde Q)^{*}=-J(\tilde Q^{*})$. In coordinates it sends $(q'_t,\vec q)$ to $(q_t,\vec q')=(-q'_t,\vec q)$. On the four forms it preserves $H$ and $\mathrm{Kr}$ and negates $P$ and $N$.
 
 ## Summary of Notation
 
@@ -106,7 +106,7 @@ The map $J=L_{ie_t}$ satisfies $J(\mathbb{B}_\Phi)=\mathbb{B}_\Psi$, $J(\mathbb{
 | $J$ | multiplication by $i$ |
 | $\mathbb{B}_\Psi,\mathbb{B}_\Phi$ | the two sectors |
 | $P,N,H,\mathrm{Kr}$ | the four forms |
-| $(t,\vec s)$, $(p_0,\vec p)$ | coordinates on $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$ |
+| $(q_t,\vec q')$, $(q'_t,\vec q)$ | coordinates on $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$ |
 
 ## Further Reading
 

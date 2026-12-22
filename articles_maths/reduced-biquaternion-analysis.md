@@ -94,11 +94,11 @@ $$
 
 **Theorem (the Laplacian).** The Euclidean Laplacian in the four real coordinates is
 $$
-\Delta = \partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t^{2} + \partial^{2}/\partial q'_r^{2} + \partial^{2}/\partial q_r^{2} = 4\bigl(\partial^{2}/\partial Q_t\partial \bar Q_t + \partial^{2}/\partial Q_r\partial \bar Q_r\bigr) = 8\bigl(\partial^{2}/\partial Q_+\partial \bar Q_+ + \partial^{2}/\partial Q_-\partial \bar Q_-\bigr).
+\Delta = \partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t{}^{2} + \partial^{2}/\partial q'_r{}^{2} + \partial^{2}/\partial q_r^{2} = 4\bigl(\partial^{2}/\partial Q_t\partial \bar Q_t + \partial^{2}/\partial Q_r\partial \bar Q_r\bigr) = 8\bigl(\partial^{2}/\partial Q_+\partial \bar Q_+ + \partial^{2}/\partial Q_-\partial \bar Q_-\bigr).
 $$
 As a check, $\Delta K=8$ and $\Delta Q_+=\Delta Q_-=0$.
 
-*Proof.* For a complex variable $Q_t = q_t + iq'_t$ one has $\partial/\partial q_t = \partial/\partial Q_t + \partial/\partial\bar Q_t$ and $\partial/\partial q'_t = (i\partial/\partial Q_t - i\partial/\partial\bar Q_t)$, so $\partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t^{2} = 4\partial^{2}/\partial Q_t\partial \bar Q_t$, and likewise for $Q_r$; this gives the middle expression. The change of variables $Q_+ = Q_t - iQ_r$, $Q_- = Q_t + iQ_r$ gives $\partial/\partial Q_t = \partial/\partial Q_+ + \partial/\partial Q_-$ and $\partial/\partial Q_r = -i\partial/\partial Q_+ + i\partial/\partial Q_-$, whence $\partial^{2}/\partial Q_t\partial \bar Q_t + \partial^{2}/\partial Q_r\partial \bar Q_r = 2(\partial^{2}/\partial Q_+\partial \bar Q_+ + \partial^{2}/\partial Q_-\partial \bar Q_-)$, the last expression. For the check: $K=\tfrac12(\lvert Q_+\rvert^{2}+\lvert Q_-\rvert^{2})$ and $\partial^2/\partial Q_+\partial\bar Q_+\lvert Q_+\rvert^{2}=1$, so $8(\tfrac12+\tfrac12)=8$; and the holomorphic coordinates are annihilated by the conjugate derivations.
+*Proof.* For a complex variable $Q_t = q_t + iq'_t$ one has $\partial/\partial q_t = \partial/\partial Q_t + \partial/\partial\bar Q_t$ and $\partial/\partial q'_t = (i\partial/\partial Q_t - i\partial/\partial\bar Q_t)$, so $\partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t{}^{2} = 4\partial^{2}/\partial Q_t\partial \bar Q_t$, and likewise for $Q_r$; this gives the middle expression. The change of variables $Q_+ = Q_t - iQ_r$, $Q_- = Q_t + iQ_r$ gives $\partial/\partial Q_t = \partial/\partial Q_+ + \partial/\partial Q_-$ and $\partial/\partial Q_r = -i\partial/\partial Q_+ + i\partial/\partial Q_-$, whence $\partial^{2}/\partial Q_t\partial \bar Q_t + \partial^{2}/\partial Q_r\partial \bar Q_r = 2(\partial^{2}/\partial Q_+\partial \bar Q_+ + \partial^{2}/\partial Q_-\partial \bar Q_-)$, the last expression. For the check: $K=\tfrac12(\lvert Q_+\rvert^{2}+\lvert Q_-\rvert^{2})$ and $\partial^2/\partial Q_+\partial\bar Q_+\lvert Q_+\rvert^{2}=1$, so $8(\tfrac12+\tfrac12)=8$; and the holomorphic coordinates are annihilated by the conjugate derivations.
 
 **Corollary (the differentiable functions are harmonic).** A differentiable reduced biquaternion function $f(\breve Q)=G_{1}(Q_+)\Pi_{\mathrm{id},++}+G_{2}(Q_-)\Pi_{\mathrm{id},--}$ satisfies
 $$
@@ -108,7 +108,7 @@ $$
 $$
 each component being annihilated by the conjugate derivative of its own coordinate, $\partial/\partial\bar Q_+G_{1}=0$ and $\partial/\partial\bar Q_-G_{2}=0$.
 
-*Proof.* A holomorphic function of one complex variable has harmonic real and imaginary parts, the Cauchy–Riemann equations giving $\partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t^{2}$ applied to each part equal to zero; the components are decoupled and the total Laplacian is the sum of the two-dimensional Laplacians of the two components, up to the factor of the change of variables.
+*Proof.* A holomorphic function of one complex variable has harmonic real and imaginary parts, the Cauchy–Riemann equations giving $\partial^{2}/\partial q_t^{2} + \partial^{2}/\partial q'_t{}^{2}$ applied to each part equal to zero; the components are decoupled and the total Laplacian is the sum of the two-dimensional Laplacians of the two components, up to the factor of the change of variables.
 
 ## Functions on a Subspace
 

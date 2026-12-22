@@ -54,9 +54,9 @@ $$
 \mathcal O(\varepsilon_{\mathrm{ad}}^{-1}):\quad k\cdot\partial A+\tfrac12(\partial\cdot k)A=0,
 $$
 
-where $k_\imath=\partial_\imath S$. The first equation is the dispersion; the second is the transport equation.
+where $k_{\imath}=\partial_{\imath} S$. The first equation is the dispersion; the second is the transport equation.
 
-**The free transport.** In a free theory $k_\imath$ is constant along the ray, because the dispersion $k^{2}=m^{2}$ has
+**The free transport.** In a free theory $k_{\imath}$ is constant along the ray, because the dispersion $k^{2}=m^{2}$ has
 no $x$-dependence. So $\partial\cdot k=0$ and the transport equation is
 
 $$
@@ -219,8 +219,8 @@ depends on the object it is applied to.
 |---|---|
 | $\varepsilon_{\mathrm{ad}}$ | $\lambda_m/(2\pi\,L)$, the corner's coordinate |
 | $A$ | the envelope |
-| $S$ | the phase, with $k_\imath=\partial_\imath S$ |
-| $k_\imath$ | the wave vector |
+| $S$ | the phase, with $k_{\imath}=\partial_{\imath} S$ |
+| $k_{\imath}$ | the wave vector |
 | $N_F$ | the Fresnel number $a^{2}/(\lambda L)$ |
 | $w$ | the packet's width |
 | $a(x)$ | the amplitude of the eikonal ansatz |

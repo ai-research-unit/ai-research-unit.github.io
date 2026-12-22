@@ -16,7 +16,7 @@ What the construction delivers, in the order it is used: at fixed physical volum
 | Failure | Content |
 |---|---|
 | no measure on the space | a product of uncountably many differentials is not a measure; there is no translation-invariant $\sigma$-finite measure on an infinite-dimensional locally convex space, so the flat reference does not exist |
-| no Gaussian reference | a Gaussian defines a measure only when the exponent is quadratic, and the Yang–Mills exponent is quartic in the connection because the curvature carries $[\mathcal{A}_\imath,\mathcal{A}_\jmath]$ |
+| no Gaussian reference | a Gaussian defines a measure only when the exponent is quadratic, and the Yang–Mills exponent is quartic in the connection because the curvature carries $[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$ |
 | infinite orbit volume | the integrand is invariant under $\mathcal{A}\mapsto\mathcal{A}-D\Gamma$, so the integral contains the volume of the orbit at every point, and the orbit stays infinite even at finite lattice volume |
 | the limit of measures need not be a measure | the space on which the lattice measure lives depends on the regulator, and no projective family joins the two |
 

@@ -13,7 +13,7 @@
 1. **Gauge chart.** Gauge stress with $p_V=\rho_V/3$ in the UV/free limit; colour and electroweak currents.
 2. **Scalar chart.** Doublet kinetic and potential stress; radial Higgs mode and eaten Goldstones.
 3. **Fermion charts.** Each of $45$ Weyl components has $T_{\imath,\imath}=0$, $p_f=\rho_f/3$, no rest frame.
-4. **Exchange.** $\nabla_\imath T_{I,\imath\jmath}=Q_{I,\jmath}$ with $\sum_IQ_{I,\jmath}=0$.
+4. **Exchange.** $\nabla_{\imath} T_{I,\imath\jmath}=Q_{I,\jmath}$ with $\sum_IQ_{I,\jmath}=0$.
 5. **No Yukawa exchange.** Scalar and fermion charts exchange only through gauge bosons.
 6. **Chart choice.** Multi-fluid split is bookkeeping; total stress is conserved.
 
@@ -26,14 +26,14 @@ The fermion equation of state is exactly radiation-like because $m_f=0$. The sca
 $$
 \boxed{\;
 T_{\mathrm{tot},\imath\jmath}=\sum_I T_{I,\imath\jmath},\quad
-\nabla_\imath T_{I,\imath\jmath}=Q_{I,\jmath},\quad
+\nabla_{\imath} T_{I,\imath\jmath}=Q_{I,\jmath},\quad
 \sum_IQ_{I,\jmath}=0,\quad
 p_f=\frac13\rho_f\ \text{for massless fermions}.\;}
 $$
 
 ## Additional Review Points
 
-- The total stress-energy tensor decomposes as $T_{\mathrm{tot},\imath\jmath}=\sum_IT_{I,\imath\jmath}$ with exchange terms $\nabla_\imath T_{I,\imath\jmath}=Q_{I,\jmath}$ and $\sum_IQ_{I,\jmath}=0$.
+- The total stress-energy tensor decomposes as $T_{\mathrm{tot},\imath\jmath}=\sum_IT_{I,\imath\jmath}$ with exchange terms $\nabla_{\imath} T_{I,\imath\jmath}=Q_{I,\jmath}$ and $\sum_IQ_{I,\jmath}=0$.
 - The massless fermion charts obey $p_f=\rho_f/3$; their stress tensor is traceless and their sound speed is $1/\sqrt3$.
 - The gauge chart exchanges energy-momentum with the fermion and scalar charts through the gauge currents and the covariant scalar kinetic term.
 - The scalar chart has an exchange source from the gauge field but no scalar–fermion exchange because the Yukawa coupling vanishes.
@@ -41,7 +41,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Decompose the total stress-energy tensor into gauge, scalar and fermion pieces and write the conservation equations $\nabla_\imath T_{I,\imath\jmath}=Q_{I,\jmath}$ with total exchange sum $\sum_IQ_{I,\jmath}=0$. Write the gauge-chart stress tensor from the field strengths and the gauge-invariant field equations; the gauge fields exchange energy-momentum with the fermion and scalar currents. Write the scalar chart from the Higgs kinetic term and potential; the scalar exchanges energy-momentum with the gauge fields through the covariant kinetic term and with fermions through no Yukawa coupling (zero exchange). Write the fermion charts for the $45$ massless Weyl components; each is a chiral fluid with equation of state $p_f=\rho_f/3$ and gauge charges, and the gauge exchange is the Lorentz force from the gauge fields. Check total conservation: $\sum_IQ_{I,\jmath}=0$ follows from the Bianchi identities and the gauge field equations. Check the massless limit: the fermion energy density scales as $T^4$ and the sound speed is $c_s^2=1/3$; no rest mass or Yukawa exchange appears.
+**Derivation snapshot.** Decompose the total stress-energy tensor into gauge, scalar and fermion pieces and write the conservation equations $\nabla_{\imath} T_{I,\imath\jmath}=Q_{I,\jmath}$ with total exchange sum $\sum_IQ_{I,\jmath}=0$. Write the gauge-chart stress tensor from the field strengths and the gauge-invariant field equations; the gauge fields exchange energy-momentum with the fermion and scalar currents. Write the scalar chart from the Higgs kinetic term and potential; the scalar exchanges energy-momentum with the gauge fields through the covariant kinetic term and with fermions through no Yukawa coupling (zero exchange). Write the fermion charts for the $45$ massless Weyl components; each is a chiral fluid with equation of state $p_f=\rho_f/3$ and gauge charges, and the gauge exchange is the Lorentz force from the gauge fields. Check total conservation: $\sum_IQ_{I,\jmath}=0$ follows from the Bianchi identities and the gauge field equations. Check the massless limit: the fermion energy density scales as $T^4$ and the sound speed is $c_s^2=1/3$; no rest mass or Yukawa exchange appears.
 
 **Counting check.** The fluid equations depend on $g_s,g,g_{\mathrm Y},v,m_h$ and the equation of state $p_f=\rho_f/3$ for massless chiral fermions; no fermion mass or Yukawa force enters. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

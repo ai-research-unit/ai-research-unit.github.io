@@ -16,32 +16,32 @@ Consequently $\Sigma_{11}$ and $\Sigma_{00}$ are unions of rays through the orig
 
 ## Independence
 
-The two conditions are logically independent: in the biquaternion material sector all four combinations occur. For $X=ip_0e_t+\vec p\in\mathbb B_\Phi$ one has $N(X)=-p_0^{2}+|\vec p|^{2}$ and $B^{2}(X)=|\vec p|^{2}=-\Delta(X)/4$.
+The two conditions are logically independent: in the biquaternion material sector all four combinations occur. For $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$ one has $N(\tilde Q)=-q'_t{}^2+|\vec q|^{2}$ and $B^{2}(\tilde Q)=|\vec q|^{2}=-\Delta(\tilde Q)/4$.
 
 | representative in $\mathbb B_\Phi$ | $N$ | $B^{2}=-\Delta/4$ | stratum |
 | --- | --- | --- | --- |
-| $2ie_t+e_x$ | $-4+1=-3\neq0$ | $1\neq0$ | $\Sigma_{11}$ |
+| $2ie_t+\vec e_x$ | $-4+1=-3\neq0$ | $1\neq0$ | $\Sigma_{11}$ |
 | $ie_t$ | $-1\neq0$ | $0$ | $\Sigma_{10}$ |
-| $ie_t+e_x$ | $-1+1=0$ | $1\neq0$ | $\Sigma_{01}$ |
+| $ie_t+\vec e_x$ | $-1+1=0$ | $1\neq0$ | $\Sigma_{01}$ |
 | $0$ | $0$ | $0$ | $\Sigma_{00}$ |
 
-Thus the regular-radial stratum is the generic open set; the regular-non-radial stratum is the non-zero real line $\mathbb R\,ie_t$ (where $\vec p=0$); the non-regular-radial stratum is the light cone minus the origin; the non-regular-non-radial stratum is $\{0\}$. No implication holds: $N\neq0$ does not force $\Delta\neq0$ (the element $ie_t$), and $\Delta\neq0$ does not force $N\neq0$ (the element $ie_t+e_x$).
+Thus the regular-radial stratum is the generic open set; the regular-non-radial stratum is the non-zero real line $\mathbb R\,ie_t$ (where $\vec q=0$); the non-regular-radial stratum is the light cone minus the origin; the non-regular-non-radial stratum is $\{0\}$. No implication holds: $N\neq0$ does not force $\Delta\neq0$ (the element $ie_t$), and $\Delta\neq0$ does not force $N\neq0$ (the element $ie_t+\vec e_x$).
 
 In an algebra with a positive definite norm and no non-radial non-zero elements, such as the quaternion material sector, the regular-non-radial and non-regular-radial strata may be empty; this is a property of the instance, not of the definitions.
 
 ## The Discriminant Identity in the Biquaternion Instance
 
-For $X=ip_0e_t+\vec p\in\mathbb B_\Phi$, the reduced quadratic polynomial is
+For $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$, the reduced quadratic polynomial is
 $$
-p_X(\eta)=\eta^{2}-2\,\mathrm{Sc}(X)\eta+N(X)=\eta^{2}-2ip_0\eta-p_0^{2}+|\vec p|^{2},
+p_{\tilde Q}(\eta)=\eta^{2}-2\,\mathrm{Sc}(\tilde Q)\eta+N(\tilde Q)=\eta^{2}-2iq'_t\eta-q'_t{}^2+|\vec q|^{2},
 $$
 and its discriminant is
 $$
-\Delta(X)=(2ip_0)^{2}-4(-p_0^{2}+|\vec p|^{2})=-4p_0^{2}+4p_0^{2}-4|\vec p|^{2}=-4|\vec p|^{2}=-4B^{2}.
+\Delta(\tilde Q)=(2iq'_t)^{2}-4(-q'_t{}^2+|\vec q|^{2})=-4q'_t{}^2+4q'_t{}^2-4|\vec q|^{2}=-4|\vec q|^{2}=-4B^{2}.
 $$
-Thus radiality is $\vec p\neq0$, and the non-radial set is the real line $\mathbb R\,ie_t$ (with the origin included). On the full biquaternion algebra the identity reads $\Delta(X)=-4B^{2}$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, a complex quadratic form whose zero set is the complex non-radial cone of [The Discriminant and the Non-Radial Cone](the-discriminant-and-the-non-radial-cone.html).
+Thus radiality is $\vec q\neq0$, and the non-radial set is the real line $\mathbb R\,ie_t$ (with the origin included). On the full biquaternion algebra the identity reads $\Delta(\tilde Q)=-4B^{2}$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, a complex quadratic form whose zero set is the complex non-radial cone of [The Discriminant and the Non-Radial Cone](the-discriminant-and-the-non-radial-cone.html).
 
-The identity is the biquaternion instance of the general statement that $\Delta$ is the discriminant of the quadratic reduced polynomial; the coefficient $\tau(X)=2\,\mathrm{Sc}(X)$ is complex in this instance because the reduced polynomial is taken over the complex coefficient field of $\mathbb B$, not over $\mathbb R$. The general theory over $\mathbb R$ treats the coefficients as real in the degree-two case; the biquaternion coefficient $\mathrm{Sc}(X)$ lies in $\mathbb C$ and is the specific feature of the complexified algebra.
+The identity is the biquaternion instance of the general statement that $\Delta$ is the discriminant of the quadratic reduced polynomial; the coefficient $\tau(\tilde Q)=2\,\mathrm{Sc}(\tilde Q)$ is complex in this instance because the reduced polynomial is taken over the complex coefficient field of $\mathbb B$, not over $\mathbb R$. The general theory over $\mathbb R$ treats the coefficients as real in the degree-two case; the biquaternion coefficient $\mathrm{Sc}(\tilde Q)$ lies in $\mathbb C$ and is the specific feature of the complexified algebra.
 
 ## The Two Quadratic Conditions
 

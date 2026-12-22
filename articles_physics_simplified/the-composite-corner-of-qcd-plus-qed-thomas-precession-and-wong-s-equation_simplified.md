@@ -16,7 +16,7 @@ Q_{\mathrm{em}}=\sum_iQ_i,
 $$
 so the centre-of-mass motion obeys the Lorentz equation
 $$
-\frac{dp_{\imath}}{d\tau}=eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_\jmath,
+\frac{dp_{\imath}}{d\tau}=eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_{\jmath},
 \qquad \frac{dQ_{a}}{d\tau}=0\ (Q_{a}=0).
 $$
 No net colour force or centre-of-mass colour precession. A coloured composite would have $Q_{a}\ne0$ and obey the full Wong equation, but it is not asymptotic because of confinement. The sum $\sum_iQ_{i,a}=0$ is preserved by Wong's equation because it is linear in $Q_{a}$.
@@ -70,7 +70,7 @@ The full article separates total electromagnetic motion, kinematic Thomas spin p
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** For a composite with constituents $i$, the total colour charge is $Q_{\mathrm{colour},a}=\sum_i Q_{i,a}=0$ in a colour singlet, and the total electric charge is $Q_{\mathrm{em}}=\sum_iQ_i$. The centre-of-mass force equation is $m\,du_{\imath}/d\tau=eQ_{\mathrm{em}}F_{\imath\jmath}u_\jmath$ with no colour term; the colour forces cancel between constituents and only the internal binding remains.
+**Derivation snapshot.** For a composite with constituents $i$, the total colour charge is $Q_{\mathrm{colour},a}=\sum_i Q_{i,a}=0$ in a colour singlet, and the total electric charge is $Q_{\mathrm{em}}=\sum_iQ_i$. The centre-of-mass force equation is $m\,du_{\imath}/d\tau=eQ_{\mathrm{em}}F_{\imath\jmath}u_{\jmath}$ with no colour term; the colour forces cancel between constituents and only the internal binding remains.
 
 **Counting check.** A colour singlet has $\sum_iQ_{i,a}=0$, so the centre-of-mass feels only the total electric charge. The spin precesses by Thomas precession from acceleration plus any magnetic-moment term; constituents precess by Wong's equation internally.
 

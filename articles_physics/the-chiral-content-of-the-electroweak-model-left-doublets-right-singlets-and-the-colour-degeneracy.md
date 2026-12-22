@@ -40,7 +40,7 @@ The weak doublets are the only fields carrying nonzero $T_3$. Right-handed field
 
 ## Colour Degeneracy and Sums
 
-For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}B_\imath Y$. In momentum-space sums, a closed quark loop therefore contributes a factor three, and a quark scattering sum multiplies by three; lepton loops and external leptons carry multiplicity one. The anomaly sums use the same factor three, which is what makes the hypercharge assignment consistent; see [the hypercharge article](the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y.html).
+For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}B_{\imath} Y$. In momentum-space sums, a closed quark loop therefore contributes a factor three, and a quark scattering sum multiplies by three; lepton loops and external leptons carry multiplicity one. The anomaly sums use the same factor three, which is what makes the hypercharge assignment consistent; see [the hypercharge article](the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y.html).
 
 The factor three is not a trace over a colour representation and there is no colour average: the three copies are degenerate and simply counted. This is why there is no colour vertex, no colour ghost, no colour field strength and no running strong coupling in this category. When the Standard Model's colour is projected away, the multiplicity remains as a bookkeeping factor.
 
@@ -69,7 +69,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The weak doublets are the only fields carrying nonzero $T_3$. Right-handed fields have $T_3=0$ and no $W_{\pm}$ coupling. In the broken phase the $W_{\pm}$ couple only to the left-handed charged currents, while the photon and $Z$ couple to both chiralities with different strengths.
 
-**Step 3.** For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}B_\imath Y$.
+**Step 3.** For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}B_{\imath} Y$.
 
 **Step 4.** The factor three is not a trace over a colour representation and there is no colour average: the three copies are degenerate and simply counted. This is why there is no colour vertex, no colour ghost, no colour field strength and no running strong coupling in this category.
 
@@ -90,11 +90,11 @@ Applied to this article, the ledger gives: Left Doublets, Right Singlets and the
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
-- There is no colour generator in the covariant derivative: $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}B_\imath Y$.
+- There is no colour generator in the covariant derivative: $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}B_{\imath} Y$.
 - The factor three is not a trace over a colour representation and there is no colour average: the three copies are degenerate and simply counted.
 - This is why there is no colour vertex, no colour ghost, no colour field strength and no running strong coupling in this category.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
@@ -125,7 +125,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

@@ -29,7 +29,7 @@ The field census is:
 | field | count | gauge rep. | colour mult. |
 |---|---|---|---|
 | $W_{a,\imath}$ | $3$ | adjoint of $\mathrm{SU}(2)_L$ | $1$ |
-| $B_\imath$ | $1$ | singlet, $Y$ | $1$ |
+| $B_{\imath}$ | $1$ | singlet, $Y$ | $1$ |
 | $Q_L$ | $3$ species $\times2$ weak | $(2,1/6)$ | $3$ |
 | $u_R,d_R$ | $6$ species | singlets, $2/3,-1/3$ | $3$ |
 | $L_L$ | $3$ species $\times2$ weak | $(2,-1/2)$ | $1$ |
@@ -45,12 +45,12 @@ The four gauge connections are counted as fields; the three $W_{a}$ are the comp
 | $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}$ | $4$ | $g$ in $W_{a,\imath\jmath}$ |
 | $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ | $4$ | $g_{\mathrm Y}$ in $B_{\imath\jmath}$ |
 | $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$ | $4$ | shared $g,g_{\mathrm Y}$ |
-| $(D_\imath H)^\dagger(D_{\imath} H)$ | $4$ | shared $g,g_{\mathrm Y}$ |
+| $(D_{\imath} H)^\dagger(D_{\imath} H)$ | $4$ | shared $g,g_{\mathrm Y}$ |
 | $-\mu^2H^\dagger H$ | $2$ | $\mu^2$ (or $v$) |
 | $+\lambda(H^\dagger H)^2$ | $4$ | $\lambda$ (or $m_h$) |
 | Yukawa matrices $Y_{u},Y_{d},Y_{e}$ | $4$ | $3\times3$ matrices, factor $3$ on quarks |
 
-The gauge field strengths are $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$. The covariant derivative is $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The Yukawa term is written with $\tilde H=i\tau_{2}H^*$ for the up-type quarks and $H$ for the down-type quarks and charged leptons.
+The gauge field strengths are $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The Yukawa term is written with $\tilde H=i\tau_{2}H^*$ for the up-type quarks and $H$ for the down-type quarks and charged leptons.
 
 The scalar potential can equivalently be written around the minimum as $\lambda(H^\dagger H-v^2/2)^2$ plus a constant; the constant has no field content and changes no vertex. In the broken phase the two scalar parameters $(\mu^2,\lambda)$ map invertibly to $(v,m_h)$ through $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
 
@@ -77,7 +77,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The four gauge connections are counted as fields; the three $W_{a}$ are the components of one adjoint. The twelve species are six quark flavours and six lepton flavours across three generations. The scalar contributes four real components, of which three are eaten after breaking.
 
-**Step 3.** The gauge field strengths are $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$. The covariant derivative is $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$.
+**Step 3.** The gauge field strengths are $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$.
 
 **Step 4.** The scalar potential can equivalently be written around the minimum as $\lambda(H^\dagger H-v^2/2)^2$ plus a constant; the constant has no field content and changes no vertex. In the broken phase the two scalar parameters $(\mu^2,\lambda)$ map invertibly to $(v,m_h)$ through $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
 
@@ -98,7 +98,7 @@ Applied to this article, the ledger gives: Four Gauge Fields, One Doublet and th
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -133,7 +133,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

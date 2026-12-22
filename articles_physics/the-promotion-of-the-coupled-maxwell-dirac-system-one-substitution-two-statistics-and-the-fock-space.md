@@ -98,7 +98,7 @@ promotion that altered the equations of motion would not be a promotion of the s
 The potential is expanded in plane-wave modes,
 
 $$
-A_\imath(x)=\int\!\mathrm d^{3}k\sum_{r=0}^{3}
+A_{\imath}(x)=\int\!\mathrm d^{3}k\sum_{r=0}^{3}
 \left[\epsilon_{r\imath}(\vec k)\,a_r(\vec k)\,e^{ik\cdot x}
 +\epsilon^{*}_{r\imath}(\vec k)\,a_r^{\dagger}(\vec k)\,e^{-ik\cdot x}\right],
 $$
@@ -235,7 +235,7 @@ and the fermion obeys the Dirac equation, now for the operator field. The Hamilt
 same density, normal-ordered, and it generates the promoted time evolution:
 
 $$
-H=\int\mathrm d^{3}r\;\bigl(\Pi_\imath\partial_0A_\imath+\pi_{\tilde{Ξ}_{\mathrm{sp}}}\partial_0\tilde{Ξ}_{\mathrm{sp}}-\mathcal L\bigr)_{\text{normal-ordered}} .
+H=\int\mathrm d^{3}r\;\bigl(\Pi_{\imath}\partial_0A_{\imath}+\pi_{\tilde{Ξ}_{\mathrm{sp}}}\partial_0\tilde{Ξ}_{\mathrm{sp}}-\mathcal L\bigr)_{\text{normal-ordered}} .
 $$
 
 **The normal ordering.** It moves the annihilation operators to the right and sets the vacuum energy to zero. It is
@@ -347,7 +347,7 @@ motion, the parameters and the vertex are unchanged.
 | $a_r,a_r^{\dagger}$ | photon annihilation and creation operators, mode $r$ |
 | $b_r,b_r^{\dagger}$ | antifermion annihilation and creation operators |
 | $\sigma_{\mathrm{met}}$ | the metric sign of the four photon modes, $(-1,+1,+1,+1)$ |
-| $\Pi_\imath$ | the conjugate momentum, $\partial_0A_\imath$ in the gauge $A_0=0$ |
+| $\Pi_{\imath}$ | the conjugate momentum, $\partial_0A_{\imath}$ in the gauge $A_0=0$ |
 | $[\,,\,]_{\mathrm{gr}}$ | the graded bracket, $AB-(-1)^{\lvert A\rvert\lvert B\rvert}BA$ |
 | $\lvert A\rvert$ | Grassmann parity: $0$ Bose, $1$ Fermi |
 | $L$ | plate separation in the Casimir energy |

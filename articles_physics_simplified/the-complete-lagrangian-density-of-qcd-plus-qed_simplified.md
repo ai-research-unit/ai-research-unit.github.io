@@ -19,14 +19,14 @@ $$
 ### 1. Definitions
 With $T_{a}=\lambda_{a}/2$, $a=1,\dots,8$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$:
 $$
-G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath},
+G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath},
 \qquad
-F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath,
+F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath},
 $$
 $$
-D_\imath q_f=\left(\partial_\imath-i g_s T_{a} G_{a,\imath}-i e Q_f A_\imath\right)q_f,
+D_{\imath} q_f=\left(\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q_f A_{\imath}\right)q_f,
 \qquad
-D_\imath\ell_\alpha=\left(\partial_\imath-i e Q_\alpha A_\imath\right)\ell_\alpha.
+D_{\imath}\ell_\alpha=\left(\partial_{\imath}-i e Q_\alpha A_{\imath}\right)\ell_\alpha.
 $$
 The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\imath,\tau}=-1$.
 
@@ -45,7 +45,7 @@ There are no photon self-vertices, no mixed photon–gluon self-vertices, no sca
 $g_s$, $e$, nine masses $m_u,m_d,m_s,m_c,m_b,m_t,m_e,m_\mu,m_\tau$, and $\theta_{\mathrm{QCD}}$. With $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$, the theta normalisation makes its integral $32\pi^2$ times an integer.
 
 ### 4. What is not in the density
-The gauge-fixing terms $-\frac1{2\zeta}(\partial_\imath G_{a,\imath})^2-\frac1{2\xi}(\partial_\imath A_{\imath})^2$ and the ghost term belong to the promotion, not the classical density. They depend on gauge parameters and are not physical fields.
+The gauge-fixing terms $-\frac1{2\zeta}(\partial_{\imath} G_{a,\imath})^2-\frac1{2\xi}(\partial_{\imath} A_{\imath})^2$ and the ghost term belong to the promotion, not the classical density. They depend on gauge parameters and are not physical fields.
 
 ### 5. Relation to the parent
 Deleting the weak bosons, scalar and Higgs blocks, Yukawa terms, neutrinos and CKM matrix from the complete Standard Model density, and using the covariant derivative above, gives exactly this density. No retained term is absent from the parent.
@@ -65,7 +65,7 @@ The full article expands the boxed density block by block, states every normalis
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $\mathbf D-m_f$ with $D_\imath=\partial_\imath-ig_sT_{a}G_{a,\imath}-ieQ_fA_\imath$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\imath=\partial_\imath-ieQ_\alpha A_\imath$ gives the lepton kinetic term and the lepton–photon vertex.
+**Derivation snapshot.** The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $\mathbf D-m_f$ with $D_{\imath}=\partial_{\imath}-ig_sT_{a}G_{a,\imath}-ieQ_fA_{\imath}$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_{\imath}=\partial_{\imath}-ieQ_\alpha A_{\imath}$ gives the lepton kinetic term and the lepton–photon vertex.
 
 **Counting check.** Count the blocks: two curvature squares, one quark Dirac term, one lepton Dirac term, one theta term. Count the parameters: two couplings, nine masses, one angle.
 

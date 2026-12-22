@@ -46,7 +46,7 @@ The Goldstone Lagrangian is the scalar sector of the bosonic model:
 
 $$
 \mathcal L_{\mathrm{scalar}}
-=\frac12\partial_\imath h\,\partial_{\imath} h+\frac12\partial_\imath\pi_{a}\,\partial_{\imath}\pi_{a}
+=\frac12\partial_{\imath} h\,\partial_{\imath} h+\frac12\partial_{\imath}\pi_{a}\,\partial_{\imath}\pi_{a}
 -\frac{\lambda}{4}\left(h^2+2vh+\pi_{a}\pi_{a}\right)^2 .
 $$
 
@@ -115,7 +115,7 @@ V(H)=\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2
 =\frac{\lambda}{4}\left(h^2+2vh+\pi_{a}\pi_{a}\right)^2 .
 $$
 
-The kinetic term $(D_\imath H)^\dagger D_{\imath} H$ supplies the canonical kinetic terms of $h$ and $\pi_{a}$ together with the gauge–Goldstone derivative couplings and the vector mass terms. In the unitary gauge $\pi_{a}=0$ the Goldstones disappear and the longitudinal vectors are physical; in a covariant gauge they remain as unphysical scalar lines that cancel the $\xi$-dependence.
+The kinetic term $(D_{\imath} H)^\dagger D_{\imath} H$ supplies the canonical kinetic terms of $h$ and $\pi_{a}$ together with the gauge–Goldstone derivative couplings and the vector mass terms. In the unitary gauge $\pi_{a}=0$ the Goldstones disappear and the longitudinal vectors are physical; in a covariant gauge they remain as unphysical scalar lines that cancel the $\xi$-dependence.
 
 ## High-Energy Scalar Scattering
 
@@ -139,7 +139,7 @@ The short-wavelength corner contains no quark, lepton, neutrino, Yukawa, CKM or 
 
 ## Gauge-Fixing and the Equivalence Theorem
 
-The equivalence theorem is most transparent in a gauge-fixed formulation. In $R_\xi$ gauge the gauge-fixing term for the massive vectors and the ghost terms are chosen so that the Goldstone fields have propagators $i/(p^2-\xi M_W^2)$ and the ghosts have masses $\sqrt{\xi}M_W$. The Slavnov–Taylor identities ensure that the $\xi$ dependence cancels in physical amplitudes. When an external longitudinal polarization is replaced by $p_{\imath}/M_W$, the resulting amplitude is related by the Ward–Takahashi–Slavnov–Taylor identity to the amplitude with an external Goldstone field; the difference is suppressed by powers of $M_W/E$ because the longitudinal polarization differs from $p_{\imath}/M_W$ by terms of order $M_W/E$. The same argument applies to internal longitudinal vector lines: at high energy the longitudinal propagator's $p_\imath p_\jmath/M_W^2$ term sums into the Goldstone exchange plus gauge-dependent pieces that cancel against ghosts. In unitary gauge the Goldstones are absent and the longitudinal vectors are physical, so the theorem is less transparent; in a renormalisable $R_\xi$ gauge the high-energy behaviour is manifestly scalar-like. The Goldstone potential and derivative couplings are those of the scalar doublet, and the Higgs exchange cancels the leading $E^2/v^2$ growth of the Goldstone amplitudes when the Higgs mass is below the unitarity bound. The transverse gauge modes remain weakly coupled and the photon remains massless; the equivalence theorem organizes the high-energy limit into a scalar sector plus a transverse gauge sector with twelve states in either phase. No spin-half or colour contribution enters this cancellation, so the high-energy behaviour of the bosonic electroweak model is determined entirely by the gauge and scalar sectors.
+The equivalence theorem is most transparent in a gauge-fixed formulation. In $R_\xi$ gauge the gauge-fixing term for the massive vectors and the ghost terms are chosen so that the Goldstone fields have propagators $i/(p^2-\xi M_W^2)$ and the ghosts have masses $\sqrt{\xi}M_W$. The Slavnov–Taylor identities ensure that the $\xi$ dependence cancels in physical amplitudes. When an external longitudinal polarization is replaced by $p_{\imath}/M_W$, the resulting amplitude is related by the Ward–Takahashi–Slavnov–Taylor identity to the amplitude with an external Goldstone field; the difference is suppressed by powers of $M_W/E$ because the longitudinal polarization differs from $p_{\imath}/M_W$ by terms of order $M_W/E$. The same argument applies to internal longitudinal vector lines: at high energy the longitudinal propagator's $p_{\imath} p_{\jmath}/M_W^2$ term sums into the Goldstone exchange plus gauge-dependent pieces that cancel against ghosts. In unitary gauge the Goldstones are absent and the longitudinal vectors are physical, so the theorem is less transparent; in a renormalisable $R_\xi$ gauge the high-energy behaviour is manifestly scalar-like. The Goldstone potential and derivative couplings are those of the scalar doublet, and the Higgs exchange cancels the leading $E^2/v^2$ growth of the Goldstone amplitudes when the Higgs mass is below the unitarity bound. The transverse gauge modes remain weakly coupled and the photon remains massless; the equivalence theorem organizes the high-energy limit into a scalar sector plus a transverse gauge sector with twelve states in either phase. No spin-half or colour contribution enters this cancellation, so the high-energy behaviour of the bosonic electroweak model is determined entirely by the gauge and scalar sectors.
 
 ## Checks on the Short-Wavelength Corner
 

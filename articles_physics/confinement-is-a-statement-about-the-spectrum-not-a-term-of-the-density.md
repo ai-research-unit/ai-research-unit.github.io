@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The corner.** Corner 6, coordinate $1/\alpha_s\to0$, at its axioms. The corner is often expected to produce a
 confining term; this article says why no such term can exist.
 
-**The term it exploits.** The gauge invariance of $-\tfrac14G^2$ and of the fermion's $D_\imath$. Any term added to the
+**The term it exploits.** The gauge invariance of $-\tfrac14G^2$ and of the fermion's $D_{\imath}$. Any term added to the
 density to confine would have to be gauge invariant and would have to know about the potential between sources, which
 is a property of the solution set and not of the integrand.
 
@@ -34,7 +34,7 @@ would have to be gauge invariant. The spectrum's numbers are quoted as inputs, n
 ## The Gauge Promotion, the Anomaly and the Axioms
 
 **Why the density's terms are constrained.** Every term must be a gauge singlet built from $G_{\imath\jmath}$, $q$,
-$\bar q$ and $D_\imath$. A term that produced a linear potential would need to know the separation between two static
+$\bar q$ and $D_{\imath}$. A term that produced a linear potential would need to know the separation between two static
 sources, and no local singlet does.
 
 **What a confining term would have to do.** It would have to make the energy of a separated pair grow linearly, which is
@@ -153,7 +153,7 @@ expansion. The density stays at eight parameters and the spectrum carries the st
 | $\sqrt\sigma$ | $1.37\times10^{-20}$ |
 | $M_{\text{lightest}}$ | $3.07\times10^{-20}$ |
 | $G_{\imath\jmath}$ | the field strength |
-| $D_\imath$ | the covariant derivative |
+| $D_{\imath}$ | the covariant derivative |
 
 ## Further Reading
 

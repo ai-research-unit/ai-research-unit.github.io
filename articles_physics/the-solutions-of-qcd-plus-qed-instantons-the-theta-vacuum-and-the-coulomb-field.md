@@ -13,9 +13,9 @@
 
 ## Instantons
 
-**The Euclidean solution.** In Euclidean signature the colour equation $D_\imath G_{a,\imath\jmath}=0$ (pure glue; quarks vanish in the instanton background at leading order) admits a self-dual or anti-self-dual solution $G_{a,\imath\jmath}=\pm\tilde G_{a,\imath\jmath}$ localised in all four dimensions. After a scale and colour rotation, a single instanton has
+**The Euclidean solution.** In Euclidean signature the colour equation $D_{\imath} G_{a,\imath\jmath}=0$ (pure glue; quarks vanish in the instanton background at leading order) admits a self-dual or anti-self-dual solution $G_{a,\imath\jmath}=\pm\tilde G_{a,\imath\jmath}$ localised in all four dimensions. After a scale and colour rotation, a single instanton has
 $$
-G_{a,\imath\jmath}(x)=\frac{4}{g_s}\frac{\eta_{a,\imath\jmath}(x-x_0)^2-2\eta_{a,\imath\rho}(x-x_0)_\rho(x-x_0)_\jmath}{\big((x-x_0)^2+\rho^2\big)^2}
+G_{a,\imath\jmath}(x)=\frac{4}{g_s}\frac{\eta_{a,\imath\jmath}(x-x_0)^2-2\eta_{a,\imath\rho}(x-x_0)_\rho(x-x_0)_{\jmath}}{\big((x-x_0)^2+\rho^2\big)^2}
 $$
 with centre $x_0$, size $\rho$, and 't Hooft symbol $\eta_{a,\imath\jmath}$; the gauge potential has the standard BPST form. It is a solution of the classical Yang–Mills equation and carries a nonzero topological charge.
 
@@ -51,7 +51,7 @@ Local observables in the theta vacuum are periodic in $\theta_{\mathrm{QCD}}$ wi
 
 ## The Coulomb Field
 
-**The electric solution.** For a point electric charge $Q_{\mathrm{tot}}$ at rest, the Maxwell equation $\partial_\imath F_{\imath\jmath}=eJ_{\mathrm{em},\jmath}$ gives
+**The electric solution.** For a point electric charge $Q_{\mathrm{tot}}$ at rest, the Maxwell equation $\partial_{\imath} F_{\imath\jmath}=eJ_{\mathrm{em},\jmath}$ gives
 $$
 F_{0i}=\frac{eQ_{\mathrm{tot}}}{r^2}\frac{x_i}{r},\qquad
 A_0=\frac{eQ_{\mathrm{tot}}}{r},\qquad
@@ -103,9 +103,9 @@ The solutions of QCD+QED are the non-abelian instantons of the colour sector, ca
 
 The solutions article collects the three classical configurations that organise the category: instantons of the colour gauge field, the theta vacuum they label, and the Coulomb field of the abelian sector. Instantons are non-abelian and carry topological charge; the Coulomb solution is abelian and long-range; theta weights colour topological sectors.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\imath T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\imath q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_{\imath} T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_{\imath} q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
-The Bianchi identity $D_\imath\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\imath\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
+The Bianchi identity $D_{\imath}\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_{\imath}\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 
 Boundary terms and the theta angle require separate treatment. At the classical level $G\tilde G$ is a total derivative, so it changes the action only by a boundary term and does not alter the local field equations for variations that vanish at infinity. It nevertheless contributes to the value of the action on topological sectors and therefore to the phase of a quantum configuration. The classical article must state both facts: theta is invisible in the local equations of motion, and theta is not a redundant parameter of the quantum theory. For the abelian field $F\tilde F$ is also a total derivative, but there is no instanton sector and no physical angle in the QED limit.
 

@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-[D_\imath,D_\jmath]=-ieF_{\imath\jmath},
+[D_{\imath},D_{\jmath}]=-ieF_{\imath\jmath},
 \qquad
 \mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\imath\jmath}F_{\imath\jmath},
 \qquad
@@ -25,7 +25,7 @@ Applying $(\mathbf{D}+m)$ to $(\mathbf{D}-m)\psi=0$ gives $(\mathbf{D}^{2}-m^{2}
 
 ### 2. The commutator is the field strength
 
-The identity follows from $[D_\imath,D_\jmath]=-ieF_{\imath\jmath}$: the covariant derivatives do not commute, and the commutator is the field strength. The spin term exists because the derivatives do not commute; in a pure gauge it vanishes.
+The identity follows from $[D_{\imath},D_{\jmath}]=-ieF_{\imath\jmath}$: the covariant derivatives do not commute, and the commutator is the field strength. The spin term exists because the derivatives do not commute; in a pure gauge it vanishes.
 
 ### 3. Two orders, two forms
 

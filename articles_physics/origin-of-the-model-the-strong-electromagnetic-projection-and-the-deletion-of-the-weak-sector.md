@@ -27,7 +27,7 @@ The deletions are collected in one table so that the boundary is explicit.
 | Deleted object | Reason for deletion | Parameters removed with it |
 |---|---|---|
 | $W_{\pm,\imath}$ | weak charged bosons, no $\mathrm{SU}(2)_L$ factor survives | $g$ |
-| $Z_\imath$ | neutral weak boson; the mixing angle $\theta_W$ belongs to the deleted sector | $g$, $g_{\mathrm Y}$, $\theta_W$ |
+| $Z_{\imath}$ | neutral weak boson; the mixing angle $\theta_W$ belongs to the deleted sector | $g$, $g_{\mathrm Y}$, $\theta_W$ |
 | weak charged-current and neutral-current vertices | require the deleted bosons | — |
 | scalar doublet $H$ | the scalar is an $\mathrm{SU}(2)_L$ object; no scalar survives | $v$, $m_h$, $\lambda$ |
 | symmetry-breaking mechanism | belongs to the scalar sector and the weak bosons | — |
@@ -35,7 +35,7 @@ The deletions are collected in one table so that the boundary is explicit.
 | neutrinos $\nu_L$ | electrically neutral and colourless, so no retained interaction acts on them | — |
 | CKM matrix | with no charged current, flavour mixing is removable by a rephasing of the six quark fields | four mixing parameters |
 
-**Why the neutrinos go with the weak sector.** A left-handed neutrino carries no colour and no electric charge. Once the charged current is removed, no dimension-four gauge-invariant term of the retained fields can contain it: it has no covariant derivative coupling to $G_{a,\imath}$ or $A_\imath$, and without a scalar there is no Yukawa term. A field that appears in no term of the density is not part of the category's content.
+**Why the neutrinos go with the weak sector.** A left-handed neutrino carries no colour and no electric charge. Once the charged current is removed, no dimension-four gauge-invariant term of the retained fields can contain it: it has no covariant derivative coupling to $G_{a,\imath}$ or $A_{\imath}$, and without a scalar there is no Yukawa term. A field that appears in no term of the density is not part of the category's content.
 
 **Why the CKM matrix disappears rather than merely becoming unobservable.** In the parent, the quark mass matrix and the charged-current coupling cannot both be diagonalised: the mismatch is the CKM matrix. With the weak charged current deleted, the only flavour dependence at dimension four is the diagonal quark mass matrix. A unitary rotation of the six quark flavours is then a symmetry of the dimension-four density, so the mass matrix can be taken diagonal and the four mixing parameters have no row in the parameter table. They do not become small; they cease to exist. This is stated again in [Branches Not Taken in QCD+QED](branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix.html).
 
@@ -46,7 +46,7 @@ The deletions are collected in one table so that the boundary is explicit.
 | Kept object | Representation under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ | Count |
 |---|---|---:|
 | gluon octet $G_{a,\imath}$ | $(\mathbf 8,0)$ | 8 |
-| photon $A_\imath$ | $(\mathbf 1,0)$ | 1 |
+| photon $A_{\imath}$ | $(\mathbf 1,0)$ | 1 |
 | up-type quarks $u,c,t$ | $(\mathbf 3,+\tfrac23)$ | 3 Dirac species |
 | down-type quarks $d,s,b$ | $(\mathbf 3,-\tfrac13)$ | 3 Dirac species |
 | charged leptons $e,\mu,\tau$ | $(\mathbf 1,-1)$ | 3 Dirac species |
@@ -85,7 +85,7 @@ The count is displayed again in [The Content and Coefficients of QCD+QED](the-co
 
 ## Vector-Likeness, Gauge Anomalies and the Axial Anomaly
 
-**Vector-like retained fermions.** For every retained Dirac field the left-handed and right-handed components carry the same $\mathrm{SU}(3)_c$ representation and the same $\mathrm{U}(1)_{\mathrm{em}}$ charge. The gauge interaction therefore couples to the vector current $\bar\psi\mathbf{g}_\imath\psi$ and not to an axial current $\bar\psi\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\psi$. Colour is gauged in the triplet and antiquark in the conjugate triplet; charge is the same for both chiralities.
+**Vector-like retained fermions.** For every retained Dirac field the left-handed and right-handed components carry the same $\mathrm{SU}(3)_c$ representation and the same $\mathrm{U}(1)_{\mathrm{em}}$ charge. The gauge interaction therefore couples to the vector current $\bar\psi\mathbf{g}_{\imath}\psi$ and not to an axial current $\bar\psi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\psi$. Colour is gauged in the triplet and antiquark in the conjugate triplet; charge is the same for both chiralities.
 
 **What vector-likeness implies for anomalies.** A gauge triangle anomaly in a theory with Dirac fermions is proportional to the difference between the left-handed and right-handed charge assignments. For a vector-like fermion the two assignments are equal, so the difference vanishes pairwise, for each fermion species separately. Hence the would-be $\mathrm{SU}(3)^3$, $\mathrm{SU}(3)^2\mathrm{U}(1)$, $\mathrm{U}(1)^3$ and mixed gravitational gauge anomalies all cancel. No Green–Schwarz mechanism and no extra fermion content is needed. The one anomaly that does **not** cancel is the axial one: the divergence of the singlet axial current is proportional to $G\tilde G$ and $F\tilde F$, with coefficients fixed by the same normalisation that fixes the $\theta_{\mathrm{QCD}}$ term. That surviving anomaly is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
 
@@ -122,7 +122,7 @@ This article fixes the relation between QCD+QED and the Standard Model as a proj
 
 On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.
 
-Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$, and the theta term uses $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
+Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$, and the theta term uses $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
 
 Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.
 

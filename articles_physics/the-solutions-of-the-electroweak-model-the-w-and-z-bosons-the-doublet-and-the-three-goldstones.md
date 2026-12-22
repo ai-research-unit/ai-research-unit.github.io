@@ -17,8 +17,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 (\Box+M_W^2)W_{\pm,\imath}=0,\quad \partial_{\imath} W_{\pm,\imath}=0;\qquad
-(\Box+M_Z^2)Z_\imath=0,\quad \partial_{\imath} Z_\imath=0;\qquad
-\Box A_\imath=0,\quad \partial_{\imath} A_\imath=0;
+(\Box+M_Z^2)Z_{\imath}=0,\quad \partial_{\imath} Z_{\imath}=0;\qquad
+\Box A_{\imath}=0,\quad \partial_{\imath} A_{\imath}=0;
 \;}
 $$
 
@@ -31,10 +31,10 @@ In the broken phase the quadratic gauge equations are the Proca equations for th
 | field | equation | mass | polarisations | coupling |
 |---|---|---|---|---|
 | $W_{\pm}$ | $(\Box+M_W^2)W_{\pm,\imath}=0$, $\partial_{\imath} W_{\pm,\imath}=0$ | $M_W=\hat g\,v/2$ | $3$ each | $\hat g/\sqrt2$ |
-| $Z$ | $(\Box+M_Z^2)Z_\imath=0$, $\partial_{\imath} Z_\imath=0$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ | $3$ | $\hat g/\cos\theta_W$ |
-| $A$ | $\Box A_\imath=0$, $\partial_{\imath} A_\imath=0$ | $0$ | $2$ | $\hat e Q$ |
+| $Z$ | $(\Box+M_Z^2)Z_{\imath}=0$, $\partial_{\imath} Z_{\imath}=0$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ | $3$ | $\hat g/\cos\theta_W$ |
+| $A$ | $\Box A_{\imath}=0$, $\partial_{\imath} A_{\imath}=0$ | $0$ | $2$ | $\hat e Q$ |
 
-The transversality conditions remove the unphysical timelike and longitudinal modes of the massless fields; for the massive fields the Proca condition leaves three polarisations. A plane wave is $W_{\pm,\imath}=\epsilon_\imath(p)e^{-ip\cdot x}$ with $p^2=M_W^2$ and $p_{\imath}\epsilon_\imath=0$; similarly for $Z$ and $A$ with their masses. The massive longitudinal polarisation grows with energy as $p_{\imath}/M$, which is the content of the Goldstone equivalence theorem in the quantum theory.
+The transversality conditions remove the unphysical timelike and longitudinal modes of the massless fields; for the massive fields the Proca condition leaves three polarisations. A plane wave is $W_{\pm,\imath}=\epsilon_{\imath}(p)e^{-ip\cdot x}$ with $p^2=M_W^2$ and $p_{\imath}\epsilon_{\imath}=0$; similarly for $Z$ and $A$ with their masses. The massive longitudinal polarisation grows with energy as $p_{\imath}/M$, which is the content of the Goldstone equivalence theorem in the quantum theory.
 
 The non-abelian self-interactions mean that single plane waves solve the linearized equations, while interacting solutions may contain superpositions; the classical three- and four-point vertices are read from the nonlinear terms of the Yang–Mills equations. No colour plane wave exists because no colour connection exists.
 
@@ -69,8 +69,8 @@ The central relation of the article is
 $$
 \boxed{\;
 (\Box+M_W^2)W_{\pm,\imath}=0,\quad \partial_{\imath} W_{\pm,\imath}=0;\qquad
-(\Box+M_Z^2)Z_\imath=0,\quad \partial_{\imath} Z_\imath=0;\qquad
-\Box A_\imath=0,\quad \partial_{\imath} A_\imath=0;
+(\Box+M_Z^2)Z_{\imath}=0,\quad \partial_{\imath} Z_{\imath}=0;\qquad
+\Box A_{\imath}=0,\quad \partial_{\imath} A_{\imath}=0;
 \;}
 $$
 
@@ -80,7 +80,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** In the broken phase the quadratic gauge equations are the Proca equations for the massive particles and Maxwell's equation for the photon:
 
-**Step 3.** The transversality conditions remove the unphysical timelike and longitudinal modes of the massless fields; for the massive fields the Proca condition leaves three polarisations. A plane wave is $W_{\pm,\imath}=\epsilon_\imath(p)e^{-ip\cdot x}$ with $p^2=M_W^2$ and $p_{\imath}\epsilon_\imath=0$; similarly for $Z$ and $A$ with their masses.
+**Step 3.** The transversality conditions remove the unphysical timelike and longitudinal modes of the massless fields; for the massive fields the Proca condition leaves three polarisations. A plane wave is $W_{\pm,\imath}=\epsilon_{\imath}(p)e^{-ip\cdot x}$ with $p^2=M_W^2$ and $p_{\imath}\epsilon_{\imath}=0$; similarly for $Z$ and $A$ with their masses.
 
 **Step 4.** The non-abelian self-interactions mean that single plane waves solve the linearized equations, while interacting solutions may contain superpositions; the classical three- and four-point vertices are read from the nonlinear terms of the Yang–Mills equations. No colour plane wave exists because no colour connection exists.
 
@@ -101,7 +101,7 @@ Applied to this article, the ledger gives: The $W$ and $Z$ Bosons, the Doublet a
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -134,7 +134,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
@@ -156,7 +156,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 ## Checks
 
 1. Three massive vector families ($W_{\pm}$ counts as one charged pair) plus the massless photon: $3\times3+2=11$ polarisations, plus one scalar = $12$.
-2. Transversality: $\partial_{\imath} W_{\pm,\imath}=\partial_{\imath} Z_\imath=\partial_{\imath} A_\imath=0$ on shell.
+2. Transversality: $\partial_{\imath} W_{\pm,\imath}=\partial_{\imath} Z_{\imath}=\partial_{\imath} A_{\imath}=0$ on shell.
 3. Scalar equations: $m_h^2=2\lambda v^2$; three massless Goldstones eaten.
 4. Number of Goldstones equals number of broken generators: $4-1=3$.
 5. No colour solution; quark solutions carry colour multiplicity three.

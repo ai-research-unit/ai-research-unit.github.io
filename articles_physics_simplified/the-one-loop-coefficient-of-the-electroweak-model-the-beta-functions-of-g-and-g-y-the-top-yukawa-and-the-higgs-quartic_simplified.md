@@ -14,7 +14,7 @@
 2. **Top Yukawa:** $16\pi^2\dot y_t=y_t(\frac{9}{2}y_t^2-\frac{17}{12}g_{\mathrm Y}^2-\frac{9}{4}g^2)$; the Standard Model's $-8g_s^2$ term is deleted.
 3. **Higgs quartic:** $16\pi^2\dot\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]+12\lambda y_t^2-6y_t^4$; no $g_s$ at one loop.
 4. **Colour bookkeeping:** colour factor three enters the sums and the top-loop $y_t^4$ term, but there is no colour coupling, no gluon loop and no strong angle.
-5. **Conventions:** the $g_{\mathrm Y}$ normalization uses $Y$ as hypercharge in $D_\imath$; in GUT-normalized $g_1$ the top Yukawa coefficient is $-\frac{17}{20}$.
+5. **Conventions:** the $g_{\mathrm Y}$ normalization uses $Y$ as hypercharge in $D_{\imath}$; in GUT-normalized $g_1$ the top Yukawa coefficient is $-\frac{17}{20}$.
 
 ## Preserved Numbers and Qualifications
 

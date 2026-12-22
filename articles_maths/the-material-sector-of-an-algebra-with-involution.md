@@ -63,8 +63,8 @@ In particular $A^{-}$ is a Lie algebra for the commutator; under the symmetrised
 
 **The biquaternion instance.** Let $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ and let $\sigma={}^{*}$ be the Hermitian conjugation. Then
 $$
-A^{-}=\mathbb B_\Phi=\{ip_0e_t+\vec p:p_0\in\mathbb R,\ \vec p\in\mathbb R^3\},\qquad
-A^{+}=\mathbb B_\Psi=\{te_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
+A^{-}=\mathbb B_\Phi=\{iq'_te_t+\vec q:q'_t\in\mathbb R,\ \vec q\in\mathbb R^3\},\qquad
+A^{+}=\mathbb B_\Psi=\{q_te_t+i\vec q':q_t\in\mathbb R,\ \vec q'\in\mathbb R^3\},
 $$
 with real dimensions $4$ and $4$. The commutator Lie algebra $A^{-}$ is $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$; the product split and the central exchange by $i$ are in [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html) and [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The general series treats the biquaternion series as the instance [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 

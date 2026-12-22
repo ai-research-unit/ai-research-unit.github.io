@@ -23,25 +23,25 @@ with the sum over $\psi\in\{q_u,q_d,q_s,q_c,q_b,q_t,e,\mu,\tau\}$ and the colour
 
 **Colour connection and curvature.** The gluon field is $G_{a,\imath}$, $a=1,\dots,8$, with generators $T_{a}=\lambda_{a}/2$. The field strength is
 $$
-G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}.
+G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}.
 $$
 The first two terms are the abelian curl; the third is the non-abelian commutator and carries the entire self-interaction of the gluon.
 
-**Electromagnetic connection and curvature.** The photon is $A_\imath$, and
+**Electromagnetic connection and curvature.** The photon is $A_{\imath}$, and
 $$
-F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath.
+F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}.
 $$
 There is no commutator term; the photon is abelian and does not couple to itself.
 
 **Covariant derivative.** On a fermion field $\psi$ with colour generator $T_{a}$ (zero for leptons) and charge $Q_\psi$,
 $$
-D_\imath\psi=\left(\partial_\imath-i g_s T_{a} G_{a,\imath}-i e Q_\psi A_\imath\right)\psi.
+D_{\imath}\psi=\left(\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q_\psi A_{\imath}\right)\psi.
 $$
 The two couplings enter once each. In the biquaternion writing the Dirac kinetic operator is
 $$
-\sum_\imath \varepsilon_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}D_\imath,
+\sum_{\imath} \varepsilon_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath},
 $$
-acting componentwise on the spinor with the colour index inert. The sign rule is $\sum_\imath X_\imath Y_\imath=-X\cdot Y$ with every summed index written low; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics.
+acting componentwise on the spinor with the colour index inert. The sign rule is $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$ with every summed index written low; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics.
 
 ## The Five Blocks
 
@@ -62,7 +62,7 @@ $$
 \mathcal L_{q_f}=\bar q_f\left(\mathbf D-m_f\right)q_f,\qquad
 \mathcal L_{\ell_\alpha}=\bar\ell_\alpha\left(\mathbf D-m_\alpha\right)\ell_\alpha,
 $$
-with colour indices contracted on the quarks and $T_{a}$ in the fundamental. Expanding $D_\imath$ gives the free Dirac kinetic term, the quark–gluon vertex ($-g_s\sum_\imath\varepsilon_\imath\bar q\mathbf{g}_\imath T_{a} q\,G_{a,\imath}$) and the fermion–photon vertex ($-eQ_\psi\sum_\imath\varepsilon_\imath\bar\psi\mathbf{g}_\imath\psi A_\imath$). Minimal coupling fixes both interactions; there is no independent four-fermion or magnetic-moment term at dimension four.
+with colour indices contracted on the quarks and $T_{a}$ in the fundamental. Expanding $D_{\imath}$ gives the free Dirac kinetic term, the quark–gluon vertex ($-g_s\sum_{\imath}\varepsilon_{\imath}\bar q\mathbf{g}_{\imath} T_{a} q\,G_{a,\imath}$) and the fermion–photon vertex ($-eQ_\psi\sum_{\imath}\varepsilon_{\imath}\bar\psi\mathbf{g}_{\imath}\psi A_{\imath}$). Minimal coupling fixes both interactions; there is no independent four-fermion or magnetic-moment term at dimension four.
 
 **4. Mass terms.** The masses appear as $-\sum_\psi m_\psi\bar\psi\psi$. They are allowed because every retained fermion is vector-like under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the left- and right-handed components pair in the same representation. The six quark masses and three charged-lepton masses are the nine mass parameters.
 
@@ -72,9 +72,9 @@ $$
 \qquad
 \tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}.
 $$
-It is a total derivative, $\sum_a G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_\imath\partial_\imath K_{\imath}$ for the Chern–Simons current $K_{\imath}$ including the $f_{abc}$ cubic term. Its integral on a compactified configuration is $32\pi^2$ times an integer. It does not affect the classical equations of motion but weights instanton sectors and is physical through the axial anomaly.
+It is a total derivative, $\sum_a G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_{\imath}\partial_{\imath} K_{\imath}$ for the Chern–Simons current $K_{\imath}$ including the $f_{abc}$ cubic term. Its integral on a compactified configuration is $32\pi^2$ times an integer. It does not affect the classical equations of motion but weights instanton sectors and is physical through the axial anomaly.
 
-**What is not in the density.** The gauge-fixing term $-\frac1{2\zeta}\sum_a(\partial_\imath G_{a,\imath})^2$ and the ghost term $\bar c_{a}(-\partial^2)c_{a}+\cdots$ are added by the promotion, not by the classical density. They depend on the gauge parameter and are not physical fields. The classical density has the five blocks; the quantum action has the extra fixing and ghost blocks.
+**What is not in the density.** The gauge-fixing term $-\frac1{2\zeta}\sum_a(\partial_{\imath} G_{a,\imath})^2$ and the ghost term $\bar c_{a}(-\partial^2)c_{a}+\cdots$ are added by the promotion, not by the classical density. They depend on the gauge parameter and are not physical fields. The classical density has the five blocks; the quantum action has the extra fixing and ghost blocks.
 
 ## The Action
 
@@ -88,7 +88,7 @@ The action adds boundary data, the variational principle, and the topological qu
 
 ## How This Density Relates to the Parent
 
-Starting from the complete Standard Model Lagrangian in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html), delete the weak-boson kinetic and mass terms, the weak charged and neutral currents, the scalar kinetic, potential and Higgs blocks, the Yukawa block, the neutrino kinetic terms and the CKM matrix. Keep the photon combination and replace the remaining covariant derivative by $D_\imath=\partial_\imath-ig_sT_{a}G_{a,\imath}-ieQA_\imath$. What remains is the five-block density above, with the quarks and charged leptons written as Dirac fields with Dirac masses.
+Starting from the complete Standard Model Lagrangian in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html), delete the weak-boson kinetic and mass terms, the weak charged and neutral currents, the scalar kinetic, potential and Higgs blocks, the Yukawa block, the neutrino kinetic terms and the CKM matrix. Keep the photon combination and replace the remaining covariant derivative by $D_{\imath}=\partial_{\imath}-ig_sT_{a}G_{a,\imath}-ieQA_{\imath}$. What remains is the five-block density above, with the quarks and charged leptons written as Dirac fields with Dirac masses.
 
 **What is not changed.** The colour sector is the QCD block of the parent; the electromagnetic sector is the QED block of the parent restricted to the nine charged species; the theta term is the parent's $\theta_{\mathrm{QCD}}$ term. The density is a restriction, not a new construction. In the corpus's biquaternion language the photon and Dirac blocks are the blocks of [The Density and the Action of Electrodynamics](../articles_physics/the-density-and-the-action-of-electrodynamics.html), and the colour and theta blocks are those of [The Density and the Action of QCD](../articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html).
 
@@ -98,7 +98,7 @@ Starting from the complete Standard Model Lagrangian in [The Complete Lagrangian
 
 **Coupling count.** Two independent gauge couplings $g_s$, $e$; nine mass coefficients; one angle.
 
-**Gauge invariance.** The curvature squares are invariant because the curvatures transform homogeneously; the Dirac term because $D_\imath$ transforms with the same matrices as the spinor; the mass terms because chirality pairs in the same representation; the theta term as a total derivative of a gauge-invariant density.
+**Gauge invariance.** The curvature squares are invariant because the curvatures transform homogeneously; the Dirac term because $D_{\imath}$ transforms with the same matrices as the spinor; the mass terms because chirality pairs in the same representation; the theta term as a total derivative of a gauge-invariant density.
 
 **Sign and factor checks.** With $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ the $-\tfrac14$ of the gluon kinetic term is canonical; the photon kinetic term has the same normalisation; the quark–gluon vertex carries $g_sT_{a}$ and the fermion–photon vertex carries $eQ_\psi$. The theta normalisation $g_s^2/(32\pi^2)$ makes its integral an integer multiple of $\theta_{\mathrm{QCD}}$.
 
@@ -109,11 +109,11 @@ Starting from the complete Standard Model Lagrangian in [The Complete Lagrangian
 | Symbol | Meaning |
 |---|---|
 | $G_{a,\imath}$, $G_{a,\imath\jmath}$ | gluon connection and curvature, $a=1,\dots,8$ |
-| $A_\imath$, $F_{\imath\jmath}$ | photon and its curvature |
+| $A_{\imath}$, $F_{\imath\jmath}$ | photon and its curvature |
 | $T_{a}=\lambda_{a}/2$ | colour generators on the triplet |
 | $f_{abc}$ | $\mathrm{SU}(3)$ structure constants |
 | $Q_\psi$ | electric charge of species $\psi$ |
-| $D_\imath$ | covariant derivative with both connections |
+| $D_{\imath}$ | covariant derivative with both connections |
 | $q_f$, $\ell_\alpha$ | six quark and three charged-lepton Dirac fields |
 | $m_f$, $m_\alpha$ | the nine Dirac masses |
 | $g_s$, $e$ | strong and electromagnetic couplings |
@@ -130,7 +130,7 @@ The density consists of two curvature squares, a single covariant Dirac term for
 
 On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.
 
-Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$, and the theta term uses $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
+Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$, and the theta term uses $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
 
 Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.
 
@@ -140,7 +140,7 @@ It is useful to separate three questions that are often conflated in a field-lis
 
 The distinction between a parameter and a derived quantity is especially sharp here. The two couplings and nine masses are inputs that must be measured or fixed by matching; $\theta_{\mathrm{QCD}}$ is a dimensionless angle whose periodicity follows from the topology of the colour gauge group; $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not an independent entry. The group constants $N_c=3$, $C_F=4/3$, $C_A=3$, and $T_F=1/2$ are fixed by the representation and normalisation, while the electric charges are quantised discrete data of the retained fermions. A careful count therefore lists only $2+9+1=12$ continuous parameters and treats every other number as either discrete data, a convention, or a derived scale.
 
-Writing the two curvature squares explicitly, the colour term expands into the gluon propagator inverse, the three-gluon vertex and the four-gluon vertex, while the photon term gives the photon propagator inverse and no self-vertex. The Dirac term expands into the free kinetic term plus two minimal-coupling vertices: a quark–gluon vertex with colour generator $T_{a}$ and a quark–photon vertex with charge $Q_f$, while the charged lepton has only the photon vertex. The mass terms are the nine Dirac masses, allowed because the left and right fields sit in the same representation. The theta term is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$, a total derivative whose integral is $32\pi^2$ times an integer; it does not affect the local equations of motion but labels the vacuum. The action is the spacetime integral of the density plus boundary conditions; in the quantum generating functional the gauge-fixing terms $-\frac1{2\zeta}(\partial_\imath G_{a,\imath})^2-\frac1{2\xi}(\partial_\imath A_{\imath})^2$ and the ghost term $\bar c_{a}(-\partial^2)c_{a}+\cdots$ are required to invert the quadratic kernels. They depend on gauge parameters and are not part of the physical density. The biquaternion writing replaces the spacetime Dirac operator by a sum of products of left/right algebra generators and the covariant derivative, with colour treated as an inert internal index and the photon connection as the abelian part; the sign rule $\sum_\imath X_\imath Y_\imath=-X\cdot Y$ fixes metric contractions.
+Writing the two curvature squares explicitly, the colour term expands into the gluon propagator inverse, the three-gluon vertex and the four-gluon vertex, while the photon term gives the photon propagator inverse and no self-vertex. The Dirac term expands into the free kinetic term plus two minimal-coupling vertices: a quark–gluon vertex with colour generator $T_{a}$ and a quark–photon vertex with charge $Q_f$, while the charged lepton has only the photon vertex. The mass terms are the nine Dirac masses, allowed because the left and right fields sit in the same representation. The theta term is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$, a total derivative whose integral is $32\pi^2$ times an integer; it does not affect the local equations of motion but labels the vacuum. The action is the spacetime integral of the density plus boundary conditions; in the quantum generating functional the gauge-fixing terms $-\frac1{2\zeta}(\partial_{\imath} G_{a,\imath})^2-\frac1{2\xi}(\partial_{\imath} A_{\imath})^2$ and the ghost term $\bar c_{a}(-\partial^2)c_{a}+\cdots$ are required to invert the quadratic kernels. They depend on gauge parameters and are not part of the physical density. The biquaternion writing replaces the spacetime Dirac operator by a sum of products of left/right algebra generators and the covariant derivative, with colour treated as an inert internal index and the photon connection as the abelian part; the sign rule $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$ fixes metric contractions.
 
 ### Consistency Audit
 

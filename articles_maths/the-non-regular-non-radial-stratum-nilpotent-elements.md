@@ -92,11 +92,10 @@ the origin occurring at $r=0$. In this normalisation $r$ is the modulus of the c
 
 **The count.** Four real parameters: one for $r$, two for the axis $\vec u\in S^2$, and one for the position of $\vec u_\perp$ on the circle $S^1$ perpendicular to $\vec u$. This is the real dimension $4$ of §*Geometry*, the two parameters lost from $\mathbb{C}^3$ being the two real equations of $B^2=0$. This is the parametrisation of the pure stratum of *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*, with $r=0$ adjoined.
 
-**The standard nilpotents at a declared frame.** Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it. The two mixed Peirce units of *The Peirce Index as a Pair of Weights*,
+**The standard nilpotents at a declared frame.** Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it. The two mixed units are
 
 $$
-\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
-,\qquad 
+\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),\qquad
 \vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
 $$
 
@@ -145,42 +144,17 @@ $$
 \mathbb{C}[\tilde Q]=\{a e_t+b\tilde Q\ :\ a,b\in\mathbb{C}\}.
 $$
 
-Indeed, an element $X=x_0e_t+\vec x$ commutes with $\tilde Q=\vec Q_{\mathrm{nil}}$ exactly when $\vec x\times\vec Q_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec Q_{\mathrm{nil}}$. Its only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and $\tilde Q$ admits no Peirce decomposition attached to it.
+Indeed, an element $X=x_0e_t+\vec x$ commutes with $\tilde Q=\vec Q_{\mathrm{nil}}$ exactly when $\vec x\times\vec Q_{\mathrm{nil}}=0$, that is, exactly when $\vec x$ is a multiple of $\vec Q_{\mathrm{nil}}$. Its only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and there is no spectral pair attached to $\tilde Q$.
 
-**Peirce form.** Let $e$ be an idempotent with $\tilde Q=e\tilde Q(e_t-e)$; such an idempotent exists because $\tilde Q$ generates a minimal left ideal. Then $e\tilde Q=\tilde Q$ and $\tilde Qe=0$; with $f=e_t-e$, the Peirce form is purely off-diagonal:
 
-$$
-e\tilde Qe=0,\qquad e\tilde Qf=\tilde Q,\qquad f\tilde Qe=0,\qquad f\tilde Qf=0.
-$$
-
-So $\tilde Q$ lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair. No Peirce decomposition relative to $\tilde Q$ can exist, since such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$.
 
 **Spectrum and minimal polynomial.** The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$: the element is defective, a single Jordan block of size two with eigenvalue $0$.
 
 **The spectral decomposition.** There is none: the minimal polynomial $X^2$ is not squarefree, the only solutions of the idempotent equation in the centraliser are $0$ and $e_t$, and the eigenspace of $L_{\tilde Q}$ for $0$ is the annihilator $A(\tilde Q)$, a complex plane, which cannot contain a basis. The powers vanish, $\tilde Q^n=0$ for $n\geq2$.
 
-## Peirce Data
+## The Stratum Data
 
-**Off the origin the Peirce form is purely off-diagonal and no Peirce decomposition relative to $\tilde Q$ exists. At the origin every idempotent commutes with $\tilde Q$ and the Peirce matrix is zero.**
 
-Let $\tilde Q=\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$ and $\vec Q_{\mathrm{nil}}\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, whose only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent. Hence no non-trivial idempotent commutes with $\tilde Q$, and there is no Peirce decomposition relative to $\tilde Q$.
-
-A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is
-
-$$
-e\tilde Qe=0,\qquad
-e\tilde Qf=\vec Q_{\mathrm{nil}},\qquad
-f\tilde Qe=0,\qquad
-f\tilde Qf=0.
-$$
-
-The element lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair; by the argument of §*The Elements* no Peirce decomposition relative to $\tilde Q$ can exist. In the corner coordinates fixed by $(e,\vec Q_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix is the single nilpotent block
-
-$$
-\begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0).
-$$
-
-**No eigenbasis.** The construction needs a root $\vec{Ζ}=-i\vec Q/B$, and here $B=0$. The root is undefined, and the regular construction attaches no Peirce pair to $\tilde Q$. The Hermitian form attaches one, and the canonical Jordan basis of *The Jordan Basis of a Non-Radial Biquaternion* exists; what fails is the eigenbasis.
 
 ## The Origin
 
@@ -191,7 +165,7 @@ The origin $\tilde Q=0$ lies in $\Sigma_{00}$ and is its only element that is no
 - It is the only element of the stratum on which both multiplications are the zero map, $L_0=R_0=0$, of rank $0$ and kernel $\mathbb{B}$.
 - It lies in the closure of every other stratum: every stratum is invariant under the scaling $\tilde Q\mapsto\lambda\tilde Q$ for $\lambda\neq0$, so every punctured neighbourhood of $0$ meets all four.
 - It is the only diagonalisable element of the stratum, which is why "Non-Radial ($B^2=0$)" does not coincide with "non-diagonalisable".
-- Its spectral decomposition is the one-term writing $0=0\cdot e_t$, with every idempotent commuting with it and the Peirce matrix zero in every Peirce basis; it is the only element of the stratum for which a spectral decomposition exists.
+- Its spectral decomposition is the one-term writing $0=0\cdot e_t$, with every idempotent commuting with it; it is the only element of the stratum for which a spectral decomposition exists.
 
 ## Multiplication
 
@@ -257,7 +231,7 @@ polynomial in $\theta$; the flow is never oscillatory, and no Fourier basis is a
 
 **One-sided operators.** Rank $2$, square-zero; the kernels are the two annihilator planes; neither multiplication is invertible on either side.
 
-**The "everything fails" stratum.** It is the stratum in which invertibility, the Peirce decomposition relative to $\tilde Q$ (off the origin), the eigenbasis, the polar decomposition and the injectivity of both multiplications all fail. It is what makes the two problems look alike before the mixed strata separate them.
+**The "everything fails" stratum.** It is the stratum in which invertibility, the spectral decomposition (off the origin), the eigenbasis, the polar decomposition and the injectivity of both multiplications all fail. It is what makes the two problems look alike before the mixed strata separate them.
 
 ## The Generators, the Eigenvalues, and the Element
 
@@ -267,11 +241,7 @@ $$
 \boxed{\ \vec Q_{\mathrm{nil}}=\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \vec Q_{\mathrm{nil}}^2=0\ }
 $$
 
-Choose an idempotent $e$ with $\tilde Q=e\tilde Q(e_t-e)$, put $f=e_t-e$, and let $\vec X$ span $f\mathbb{B}e$. The four Peirce generators of the pair $(e,f)$ are $e,\vec Q_{\mathrm{nil}},\vec X,f$, and the Peirce form is
-
-$$
-\boxed{\ e\tilde Qe=0,\qquad e\tilde Qf=\tilde Q,\qquad f\tilde Qe=0,\qquad f\tilde Qf=0\ }
-$$
+Choose an idempotent $e$ with $\tilde Q=e\tilde Q(e_t-e)$ and put $f=e_t-e$.
 
 The eigenvalue is zero, with multiplicity two:
 
@@ -279,7 +249,7 @@ $$
 \boxed{\ \lambda=0\ \text{with multiplicity }2,\qquad \langle\tilde Q\rangle_{\natural}=B^2(\tilde Q)=0\ }
 $$
 
-On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $0$, of multiplicity four. There is no eigenbasis off the origin. In the Peirce basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
+On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $0$, of multiplicity four. There is no eigenbasis off the origin. In the adapted basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
 
 $$
 \boxed{\ \tilde Q=0\cdot e+1\cdot\vec Q_{\mathrm{nil}}+0\cdot\vec X+0\cdot f\ }
@@ -287,7 +257,7 @@ $$
 
 The only eigenvalue is $0$; the coefficient $1$ of the nilpotent is a normalisation, not an eigenvalue. The pair $(e,f)$ is not unique, but the displayed sum does not depend on the choice, because $e+f=e_t$ and $\tilde Q$ itself is the nilpotent generator. At the origin $\tilde Q=0$, and the nilpotent generator vanishes.
 
-**The standard nilpotent.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For
+**The standard nilpotent.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the adapted form above is the invariant statement. For
 
 $$
 \boxed{\ \tilde Q=\vec Q_{\mathrm{nil}}=\alpha(\vec e_x+i\vec e_y),\qquad \alpha\neq0\ }
@@ -634,7 +604,7 @@ On $\Sigma_{00}$ one has $r_t=r_x=r_y=r_z=0$: both matrices are zero.
 | elements | non-zero nilpotents of index two, plus the origin |
 | annihilators | two distinct planes of dimension $2$ meeting in $\mathbb{C}\tilde Q$, exchanged by the conjugation |
 | centraliser | $\mathbb{C}[\tilde Q]$, with solutions of the idempotent equation $0$ and $e_t$ and no potency idempotent |
-| Peirce form | purely off-diagonal; no Peirce decomposition relative to $\tilde Q$ off the origin |
+| stratum data | purely off-diagonal relative to an adapted pair; no decomposition relative to $\tilde Q$ off the origin |
 | spectrum | $\{0\}$, minimal polynomial $X^2$ |
 | subspaces | $\mathbb{B}_{V}$: the whole stratum, $\vec Q\cdot\vec Q=0$; $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$, $\mathbb{B}_{C}$, $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$: only the origin |
 | matrix models | $L_{\mathrm{axf}}^2=0$ and $L^2=0$ with characteristic polynomial $X^4$, rank $2$; $A^2=0$ with characteristic polynomial $X^2$, rank $1$; all zero at the origin |
@@ -675,11 +645,9 @@ The stratum is the doubly degenerate stratum: the set of square-zero elements, t
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the stratum $\Sigma_{10}$ and its non-scalar part.
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the quaternionic norm, the null cone and its pure and non-pure strata.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the Non-Radial pair as a whole: the equation, the conditions inside the two strata, the geometry and the Jordan basis.
-- [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the mixed Peirce units $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3})$ at a declared axis.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the defining representation $\mathsf M_2$ and the Pauli convention used in the matrix image of the standard nilpotent.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two cases and the degenerate cone.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$ and the unit factor of norm one.
-- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and their dimensions.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the place of $\langle\tilde Q\rangle_{\natural}$ among the four norms and of $B^2$ outside them.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the companion stratum $\Sigma_{01}$, the scaled idempotents and their products.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.

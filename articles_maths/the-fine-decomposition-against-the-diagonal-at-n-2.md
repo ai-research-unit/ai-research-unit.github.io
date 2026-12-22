@@ -137,5 +137,5 @@ The product rule is $A_{kl}A_{lm}\subseteq A_{km}$ with the mixed product zero, 
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for the Peirce decomposition and the systems of matrix units.
 - Yuri A. Drozd and Vladimir V. Kirichenko, *Finite Dimensional Algebras* (Springer, 1994), for fine gradings by finite abelian groups.
 - [The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$](the-ideals-the-centre-and-the-simplicity-of-m2c.html), for the minimal left and right ideals that the corners refine.
-- [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the four corners in the biquaternion language.
+- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the four corners in the biquaternion language.
 - [The Peirce Basis of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the frame, the matrix units and the frame group on the biquaternion side.

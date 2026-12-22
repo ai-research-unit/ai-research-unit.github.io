@@ -11,7 +11,7 @@
 1. **Kept fields:** charged massive vectors $W_{\pm}$ with mass $M_W$ and electric charge $\pm e$, plus the photon $A$.
 2. **Deleted fields:** the neutral $Z$, the scalar doublet, the Higgs boson and the three Goldstones; consequently no neutral current and no Weinberg angle.
 3. **Interactions:** $AWW$ and $AAWW$ vertices from minimal coupling; the Proca mass term $M_W^2W_{+}W_{-}$ breaks gauge invariance and the photon Ward identity.
-4. **Unitarity failure:** the longitudinal $W$ propagator grows as $q_\imath q_\jmath/M_W^2$; without the Higgs/Goldstone cancellation, amplitudes grow with energy and violate unitarity above $M_W$, so the case is an effective theory with cutoff $\lesssim M_W$.
+4. **Unitarity failure:** the longitudinal $W$ propagator grows as $q_{\imath} q_{\jmath}/M_W^2$; without the Higgs/Goldstone cancellation, amplitudes grow with energy and violate unitarity above $M_W$, so the case is an effective theory with cutoff $\lesssim M_W$.
 5. **No colour:** no colour field, vertex, ghost or strong angle is present.
 
 ## Preserved Numbers and Qualifications
@@ -26,7 +26,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| with $W_{\pm,\imath\jmath}=\partial_\imath W_{\pm,\jmath}-\partial_\jmath W_{\pm,\imath}$ and the ellipsis containing the $AWW$ and $AAWW$ terms dictated by the minimal coupling; no $Z$, no $h$, no Goldstone, no Yukawa. | preserved relation |
+| with $W_{\pm,\imath\jmath}=\partial_{\imath} W_{\pm,\jmath}-\partial_{\jmath} W_{\pm,\imath}$ and the ellipsis containing the $AWW$ and $AAWW$ terms dictated by the minimal coupling; no $Z$, no $h$, no Goldstone, no Yukawa. | preserved relation |
 | The case keeps the photon $A$ and the charged vector pair $W_{\pm}$, with electric charge $\pm e$ and mass $M_W$. It deletes the neutral massive vector $Z$ and the scalar doublet (and therefore the Higgs boson and the three Goldstones). | preserved relation |
 | The electromagnetic interactions of the charged vectors follow from minimal coupling: the $W_{\pm}$ carry electric charge $\pm e$, so the photon couples to the charged-vector current with the standard $AWW$ vertex, and the quartic $AAWW$ contact term is required by gauge invariance of the massless part. | preserved relation |
 

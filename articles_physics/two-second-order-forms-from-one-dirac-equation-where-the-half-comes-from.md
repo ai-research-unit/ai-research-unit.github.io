@@ -20,7 +20,7 @@ measurable $1.470\times10^{-33}$ and not a convention.
 
 $$
 \boxed{\;
-[D_\imath,D_\jmath]=-ieF_{\imath\jmath},
+[D_{\imath},D_{\jmath}]=-ieF_{\imath\jmath},
 \qquad
 \mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\imath\jmath}F_{\imath\jmath},
 \qquad
@@ -42,7 +42,7 @@ the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\tim
 The Dirac equation is first order, and its square is second order. The square is where the spin term appears.
 
 **The equation.** The slash is not used; the Dirac operator is $\mathbf{D}=-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$, the operator named once in *Matrix Representations Conventions*, and its free field is $\mathbf{D}_{\partial}=-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}$ For a charged fermion in a background field,
-$(\mathbf{D}-m)\tilde{Ξ}=0$ with $D_\imath=\partial_\imath+ieA_\imath$. Applying $(\mathbf{D}+m)$ gives
+$(\mathbf{D}-m)\tilde{Ξ}=0$ with $D_{\imath}=\partial_{\imath}+ieA_{\imath}$. Applying $(\mathbf{D}+m)$ gives
 
 $$
 \left(\mathbf{D}+m\right)\left(\mathbf{D}-m\right)\tilde{Ξ}
@@ -60,7 +60,7 @@ $$
 The second term is the spin coupling, and its coefficient is $\tfrac12$ relative to the orbital coupling in $D^{2}$.
 
 **Where the commutator enters.** The identity follows from
-$[D_\imath,D_\jmath]=-ieF_{\imath\jmath}$, which is the statement that the covariant derivatives do not commute. The spin term is
+$[D_{\imath},D_{\jmath}]=-ieF_{\imath\jmath}$, which is the statement that the covariant derivatives do not commute. The spin term is
 the commutator, and the commutator is the field strength. There is no other source for it.
 
 **The half.** The $\tfrac12$ in front of $S_{\imath\jmath}F_{\imath\jmath}$ is not put in by hand. It comes from the
@@ -108,7 +108,7 @@ The half has three equivalent readings, and they agree.
 The spin–orbit coupling is proportional to $(g-1)/2$, because the Thomas precession removes the $g=1$ part. At $g=2$
 this is $\tfrac12$.
 
-**Reading two: the commutator.** The spin term is the commutator $[D_\imath,D_\jmath]$, and the orbital term is $D^{2}$.
+**Reading two: the commutator.** The spin term is the commutator $[D_{\imath},D_{\jmath}]$, and the orbital term is $D^{2}$.
 The ratio of their coefficients is $\tfrac12$ because the antisymmetrised product $\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ carries
 a factor $\tfrac12$ relative to the symmetric product.
 
@@ -176,7 +176,7 @@ fine structure matches hydrogen's. The symmetry is a symmetry of the pair of for
 
 The half is a consequence of non-commutation, and the non-commutation is worth stating as the article's mechanism.
 
-**The commutator.** $[D_\imath,D_\jmath]=-ieF_{\imath\jmath}$ is nonzero whenever the field is nonzero. The spin term exists
+**The commutator.** $[D_{\imath},D_{\jmath}]=-ieF_{\imath\jmath}$ is nonzero whenever the field is nonzero. The spin term exists
 because the two derivatives do not commute; in a pure gauge with $F=0$ the spin term vanishes.
 
 **The lost independence.** The two components of the spinor are not independent: the squared equation couples them
@@ -225,7 +225,7 @@ thing this article adds is that ratio and that exclusion.
 
 | symbol | meaning |
 |---|---|
-| $D_\imath$ | the covariant derivative, $\partial_\imath+ieA_\imath$ |
+| $D_{\imath}$ | the covariant derivative, $\partial_{\imath}+ieA_{\imath}$ |
 | $F_{\imath\jmath}$ | the field strength |
 | $S_{\imath\jmath}$ | the spin basis operator, $\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ |
 | $g$ | the gyromagnetic ratio, $2$ at the tree level |

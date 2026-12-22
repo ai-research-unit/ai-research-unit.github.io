@@ -18,7 +18,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{BE}}
 =-\frac14 F_{a,\imath\jmath}F_{a,\imath\jmath}-\frac14 B_{\imath\jmath}B_{\imath\jmath}
-+(D_\imath H)^{\dagger}(D_{\imath} H)
++(D_{\imath} H)^{\dagger}(D_{\imath} H)
 +\mu^2 H^{\dagger}H-\lambda (H^{\dagger}H)^2 ,
 \qquad
 (g,\,g_{\mathrm Y},\,v,\,m_h)\ \text{or}\ (e,\,\theta_W,\,v,\,m_h)\;}
@@ -58,7 +58,7 @@ What the category keeps in common with the Standard Model is the complete electr
 
 ## How the Projection Is Carried Out
 
-The projection begins from the dimension-four electroweak density and removes entire blocks rather than individual coefficients. The gauge block is first restricted to the four connections of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$: the three $W_{a,\imath}$ and the hypercharge connection $B_\imath$. Because a curvature square is positive and the connection is real, the kinetic terms $-\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ are the only gauge-invariant dimension-four operators built from the connections alone. The scalar block is the single complex doublet $H$ with hypercharge $Y_{\mathrm{hch}}=\tfrac12$ and the two potential invariants $H^\dagger H$ and $(H^\dagger H)^2$.
+The projection begins from the dimension-four electroweak density and removes entire blocks rather than individual coefficients. The gauge block is first restricted to the four connections of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$: the three $W_{a,\imath}$ and the hypercharge connection $B_{\imath}$. Because a curvature square is positive and the connection is real, the kinetic terms $-\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ are the only gauge-invariant dimension-four operators built from the connections alone. The scalar block is the single complex doublet $H$ with hypercharge $Y_{\mathrm{hch}}=\tfrac12$ and the two potential invariants $H^\dagger H$ and $(H^\dagger H)^2$.
 
 The deletion of the spin-half block removes, in one step, the twelve species of the Standard Model, their kinetic and current terms, their gauge representations, and their colour multiplicity. With them go the Yukawa matrices, the nine fermion masses, the CKM and PMNS matrices, all mixing angles and phases, and the beta-function terms proportional to Yukawa couplings. The deletion of the colour block removes the eight gluon connections, the colour curvature squared, the colour gauge-fixing and ghost terms, the strong topological term and the colour multiplicity on any would-be matter field. Since no matter fields remain, no colour index can be contracted anywhere in the density.
 
@@ -120,7 +120,7 @@ The category's boundary is therefore sharp: the bosonic electroweak mechanism is
 
 | Symbol | Meaning |
 |---|---|
-| $W_{a,\imath}$, $B_\imath$ | The three $\mathrm{SU}(2)_L$ connections and the hypercharge connection |
+| $W_{a,\imath}$, $B_{\imath}$ | The three $\mathrm{SU}(2)_L$ connections and the hypercharge connection |
 | $F_{a,\imath\jmath}$, $B_{\imath\jmath}$ | Their curvatures |
 | $H$ | The complex scalar doublet of hypercharge $\tfrac12$ |
 | $g$, $g_{\mathrm Y}$ | The $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |

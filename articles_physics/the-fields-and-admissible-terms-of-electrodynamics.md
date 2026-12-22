@@ -22,14 +22,14 @@ the short list is the category's content.
 $$
 \boxed{\;
 \mathcal L^{(4)}=-\tfrac14 F_{\imath\jmath}F_{\imath\jmath}
-+\sum_{f\in\mathrm{ch}}-\sum_\imath\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
++\sum_{f\in\mathrm{ch}}-\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
 -\sum_{f\in\mathrm{ch}}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-+\bigl[(D_\imath\Xi)^{\natural}(D_\imath\Xi)-m_0^{2}\Xi^{\natural}\Xi
++\bigl[(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]
 \;}
 $$
 
-with $D_\imath=\partial_\imath+2\pi ieA_\imath$ the one covariant derivative and $e$ the one charge.
+with $D_{\imath}=\partial_{\imath}+2\pi ieA_{\imath}$ the one covariant derivative and $e$ the one charge.
 
 **What it does not do.** It does not write the coefficients into an action, and it does not vary anything. The
 density slot does both. This article states what may appear and why nothing else may.
@@ -38,11 +38,11 @@ density slot does both. This article states what may appear and why nothing else
 
 | field | spin | mass | charge | on-shell states |
 |---|---|---|---|---|
-| photon $A_\imath$ | $1$ | $0$ | $0$ | two, transverse |
+| photon $A_{\imath}$ | $1$ | $0$ | $0$ | two, transverse |
 | fermion $\tilde{Ξ}_f$ | $\tfrac12$ | $m_f$ | $eQ_f$ | two, the two helicities |
 | scalar $\Xi$ (optional) | $0$ | $m_0$ | $e$ | two, particle and antiparticle |
 
-The photon is the Maxwell field and not the Proca field: no $A_\imath A_\imath$ term is admitted, so the masslessness is the
+The photon is the Maxwell field and not the Proca field: no $A_{\imath} A_{\imath}$ term is admitted, so the masslessness is the
 absence of a row and not the tuning of a coefficient. The fermions are Dirac fields, one per charged species. The
 scalar is a complex singlet, kept because the abelian sector can carry it and because the projection of the Standard
 Model's scalar doublet onto its charged component is a singlet. There is no $\mathrm{SU}(2)$ doublet, no colour
@@ -62,7 +62,7 @@ $\tilde{Ξ}_f\mapsto e^{2\pi iQ_f\theta}\tilde{Ξ}_f$ under the phase $e^{2\pi i
 off-diagonal generator and no mixing of species.
 
 **Three consequences, once.** The structure constants vanish, so there is no adjoint representation and no adjoint
-trace; the field strength is $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ with no commutator; and the gauge
+trace; the field strength is $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ with no commutator; and the gauge
 field is neutral, so the photon does not carry the charge it mediates. Every later count in the category is a
 consequence of these three lines, and [The Census Rule of Electrodynamics](the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html)
 turns them into a counting rule.
@@ -77,17 +77,17 @@ larger group before the projection.
 
 Six structures, counted once each.
 
-**The curvature.** $F_{\imath\jmath}F_{\imath\jmath}$ is one structure. Its coefficient is fixed by the normalisation of $A_\imath$,
+**The curvature.** $F_{\imath\jmath}F_{\imath\jmath}$ is one structure. Its coefficient is fixed by the normalisation of $A_{\imath}$,
 so it carries no parameter: the residue of the field rescaling is the charge, and the charge is counted at the vertex.
 The $-$ sign in front is the choice that makes the energy positive.
 
-**The fermion kinetic term.** $-\sum_\imath\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}$ is one structure per species, and the derivative
+**The fermion kinetic term.** $-\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}$ is one structure per species, and the derivative
 contains the charge. Its coefficient is fixed by the normalisation of $\tilde{Ξ}_f$. Expanding the derivative separates
 the free kinetic term from the vertex,
 $$
--\sum_\imath\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
-=-\sum_\imath\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
--2\pi ei\sum_\imath\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_\imath Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)} ,
+-\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
+=-\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
+-2\pi ei\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_{\imath} Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)} ,
 $$
 and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
 charge in the vertex is not an assumption: it is what one derivative with one coefficient means, and
@@ -98,7 +98,7 @@ minimal-coupling theorem.
 give nine masses. The mass is the only term that pairs the two values, and it is the reason the free fermion's
 two helicities are not separately conserved.
 
-**The scalar terms.** Three structures: the kinetic $(D_\imath\Xi)^{\natural}(D_\imath\Xi)$, the mass $\Xi^{\natural}\Xi$, and
+**The scalar terms.** Three structures: the kinetic $(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)$, the mass $\Xi^{\natural}\Xi$, and
 the quartic $\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}$. The quartic is written with the scalar part because the
 singlet's only invariant quartic is the square of its norm. Two parameters, $m_0$ and $\varpi_{\mathrm{cpl}}$.
 
@@ -136,11 +136,11 @@ The terms the category cannot write, with the reason for each. The distinction b
 
 **By the group.**
 
-- **The $AA$ vertex.** The abelian structure constants vanish, so no term cubic or quartic in $A_\imath$ alone is gauge
-  invariant. There is no gauge self-coupling, and the Maxwell equation is linear in $A_\imath$.
+- **The $AA$ vertex.** The abelian structure constants vanish, so no term cubic or quartic in $A_{\imath}$ alone is gauge
+  invariant. There is no gauge self-coupling, and the Maxwell equation is linear in $A_{\imath}$.
 - **$F^{3}$.** The trace of a product of three abelian field strengths vanishes, and in four dimensions the only
   gauge-invariant four-form built from $F$ alone is $F\wedge F$.
-- **A photon mass $A_\imath A_\imath$.** It breaks the local phase and would make the longitudinal mode physical.
+- **A photon mass $A_{\imath} A_{\imath}$.** It breaks the local phase and would make the longitudinal mode physical.
 - **A separate axial coupling.** A parity-odd vertex requires the axial current to be gauged, and
   $U(1)_{\mathrm{em}}$ is vector-like.
 
@@ -155,7 +155,7 @@ The terms the category cannot write, with the reason for each. The distinction b
 - **The scalar's $\Xi^{6}$ and $|\Xi|^{6}$.** Dimension six.
 
 **The one term that is neither.** $F\tilde F$ is gauge invariant, Lorentz invariant and dimension four, so the group
-does not forbid it. It is a total derivative, $\sum_\imath\partial_\imath(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_\jmath F_{\rho\sigma})$, so it
+does not forbid it. It is a total derivative, $\sum_{\imath}\partial_{\imath}(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma})$, so it
 contributes nothing to the equations of motion in a topologically trivial sector. Its coefficient is the $\theta$
 angle, which the projection omits, and the omission is recorded rather than denied; the corpus states the same
 omission in [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html).
@@ -246,7 +246,7 @@ vertex's: there is no independent parameter. A reader who counts it as a separat
 has counted the Taylor series' second term as a new function.
 
 **Why the fermion has no seagull.** The fermion's vertex carries no momentum factor, so the second-order term is
-$\sum_\imath\varepsilon_\imath\bar{\tilde{Ξ}}\mathbf{g}_\imath A_\imath\sum_\jmath\varepsilon_\jmath\mathbf{g}_\jmath A_\jmath\tilde{Ξ}$, which is dimension six and is not part of the dimension-four list. The asymmetry
+$\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}\mathbf{g}_{\imath} A_{\imath}\sum_{\jmath}\varepsilon_{\jmath}\mathbf{g}_{\jmath} A_{\jmath}\tilde{Ξ}$, which is dimension six and is not part of the dimension-four list. The asymmetry
 between the two matter carriers is the same asymmetry that gave the scalar three slots and the fermion two.
 
 ## The Composites
@@ -328,7 +328,7 @@ states the complementarity: the two layers' row sets are disjoint in content and
 ## Checks
 
 1. The content. One vector, $N_f$ Dirac fields, one optional scalar; no other field.
-2. The photon mass. No $A_\imath A_\imath$ term, so the masslessness is structural.
+2. The photon mass. No $A_{\imath} A_{\imath}$ term, so the masslessness is structural.
 3. The group. $U(1)_{\mathrm{em}}$, all representations one-dimensional.
 4. The structure constants. Zero, so no adjoint and no self-coupling.
 5. The dimension-four list. Six structures for one species.
@@ -362,13 +362,13 @@ belong to the effective theory. Twenty rows of the display survive, and every ab
 
 | symbol | meaning |
 |---|---|
-| $A_\imath$ | the photon, the connection of $U(1)_{\mathrm{em}}$ |
-| $F_{\imath\jmath}$ | $\partial_\imath A_\jmath-\partial_\jmath A_\imath$, the abelian curvature |
+| $A_{\imath}$ | the photon, the connection of $U(1)_{\mathrm{em}}$ |
+| $F_{\imath\jmath}$ | $\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, the abelian curvature |
 | $\tilde{Ξ}_f$ | the Dirac field of charged species $f$ |
 | $\Xi$ | the optional charged complex scalar |
 | $Q_f$ | the charge of species $f$ in units of the elementary charge $e$ |
 | $e$ | the one charge; the electron is $Q=-1$ |
-| $D_\imath$ | $\partial_\imath+2\pi ieA_\imath$ |
+| $D_{\imath}$ | $\partial_{\imath}+2\pi ieA_{\imath}$ |
 | $N_f$ | the number of charged fermion species, nine in the projection |
 | $\varpi_{\mathrm{cpl}}$ | the scalar quartic coupling |
 | $\theta$ | the coefficient of $F\tilde F$, omitted by the projection |

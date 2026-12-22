@@ -92,8 +92,8 @@ with the sign convention of the broken Lagrangian.
 The scalar kinetic term evaluated on the vacuum gives
 
 $$
-(D_\imath H_0)^\dagger(D_{\imath} H_0)
-=\frac{v^2}{8}\left[g^2\bigl((W_{1,\imath})^2+(W_{2,\imath})^2\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_\imath)^2\right].
+(D_{\imath} H_0)^\dagger(D_{\imath} H_0)
+=\frac{v^2}{8}\left[g^2\bigl((W_{1,\imath})^2+(W_{2,\imath})^2\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\right].
 $$
 
 In the charged basis $W_{\pm}=(W_{1}\mp iW_{2})/\sqrt2$ this gives
@@ -109,7 +109,7 @@ $$
 \begin{pmatrix} g^2 & -gg_{\mathrm Y}\\ -gg_{\mathrm Y} & g_{\mathrm Y}^2\end{pmatrix},
 $$
 
-with eigenvalues $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon $A_\imath$; the massive one is $Z_\imath$ with
+with eigenvalues $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon $A_{\imath}$; the massive one is $Z_{\imath}$ with
 
 $$
 M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},
@@ -236,8 +236,8 @@ There is no additional scalar cubic or quartic parameter. The cubic and quartic 
 The scalar kinetic term evaluated on the vacuum is
 
 $$
-(D_\imath H_0)^\dagger(D_{\imath} H_0)
-=\frac{v^2}{8}\left[g^2\bigl((W_{1,\imath})^2+(W_{2,\imath})^2\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_\imath)^2\right].
+(D_{\imath} H_0)^\dagger(D_{\imath} H_0)
+=\frac{v^2}{8}\left[g^2\bigl((W_{1,\imath})^2+(W_{2,\imath})^2\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\right].
 $$
 
 In the charged basis $W_{\pm,\imath}=(W_{1,\imath}\mp iW_{2,\imath})/\sqrt2$,
@@ -263,7 +263,7 @@ $$
 whose trace is $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$ and whose determinant is zero. Its eigenvalues are $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon:
 
 $$
-A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,
+A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath},
 \qquad
 \sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}},
 $$
@@ -271,7 +271,7 @@ $$
 and the massive eigenvector is
 
 $$
-Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,
+Z_{\imath}=\cos\theta_W W_{3,\imath}-\sin\theta_W B_{\imath},
 \qquad
 M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}.
 $$
@@ -342,7 +342,7 @@ These numbers illustrate the relations; they are not additional parameters. The 
 
 ## Tadpole, Vacuum and Tree-Level Relations
 
-The tadpole condition is the statement that the coefficient of the linear term in the shifted Higgs field vanishes at the vacuum. With $H=(0,(v+h)/\sqrt2)^T$ and $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, the linear term in $h$ is $-\mu^2v+\lambda v^3=v(\lambda v^2-\mu^2)$; setting it to zero gives $\mu^2=\lambda v^2$ and fixes the vacuum expectation value in terms of the two potential parameters. The quadratic term is $\frac12(3\lambda v^2-\mu^2)h^2=\frac12(2\lambda v^2)h^2=\frac12m_h^2h^2$, so $m_h^2=2\lambda v^2$ and the independent parameters can be taken as $v$ and $m_h$ instead of $\mu$ and $\lambda$; the quartic is $\lambda=m_h^2/(2v^2)$. The mass matrix of the gauge bosons in the neutral and charged sectors is obtained from $(D_\imath H)^\dagger D_{\imath} H$ evaluated at the vacuum: the charged $W_{\pm}$ have mass $M_W=\hat g\,v/2$, the neutral $Z$ has mass $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and the photon is massless. The tree-level relation $M_W=M_Z\cos\theta_W$ with $\cos\theta_W=g/\sqrt{g^2+g_{\mathrm Y}^2}$ follows from the same matrix; the four parameters $g,g_{\mathrm Y},v,m_h$ determine all tree-level masses and couplings. The tadpole condition is maintained by the shift, so no linear term remains in the physical Higgs potential and the stability of the vacuum follows from $m_h^2>0$ and $\lambda>0$.
+The tadpole condition is the statement that the coefficient of the linear term in the shifted Higgs field vanishes at the vacuum. With $H=(0,(v+h)/\sqrt2)^T$ and $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, the linear term in $h$ is $-\mu^2v+\lambda v^3=v(\lambda v^2-\mu^2)$; setting it to zero gives $\mu^2=\lambda v^2$ and fixes the vacuum expectation value in terms of the two potential parameters. The quadratic term is $\frac12(3\lambda v^2-\mu^2)h^2=\frac12(2\lambda v^2)h^2=\frac12m_h^2h^2$, so $m_h^2=2\lambda v^2$ and the independent parameters can be taken as $v$ and $m_h$ instead of $\mu$ and $\lambda$; the quartic is $\lambda=m_h^2/(2v^2)$. The mass matrix of the gauge bosons in the neutral and charged sectors is obtained from $(D_{\imath} H)^\dagger D_{\imath} H$ evaluated at the vacuum: the charged $W_{\pm}$ have mass $M_W=\hat g\,v/2$, the neutral $Z$ has mass $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and the photon is massless. The tree-level relation $M_W=M_Z\cos\theta_W$ with $\cos\theta_W=g/\sqrt{g^2+g_{\mathrm Y}^2}$ follows from the same matrix; the four parameters $g,g_{\mathrm Y},v,m_h$ determine all tree-level masses and couplings. The tadpole condition is maintained by the shift, so no linear term remains in the physical Higgs potential and the stability of the vacuum follows from $m_h^2>0$ and $\lambda>0$.
 
 ## Standing
 

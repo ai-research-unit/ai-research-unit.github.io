@@ -151,7 +151,7 @@ And what the shorter ledger bought. The old ledger needed two more counts to des
 | $D=\operatorname{diag}(-3,1,1,1)$ | the vacuum direction, traceless, $B-L=\tfrac13D$ |
 | $iM_j$, $j=x,y,z$ | the three diagonal generators, the symmetric frame |
 | $iD$ | $i\sum_jM_j$, the trace direction, not one of the fifteen |
-| $W_{\imath\jmath}=L(e_\imath)R(e_\jmath)$ | a word, one of the sixteen products |
+| $W_{\imath\jmath}=L(e_{\imath})R(e_{\jmath})$ | a word, one of the sixteen products |
 | cell, pair, array, generator | the four counts, in the sense of this article |
 
 ## Further Reading

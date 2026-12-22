@@ -291,7 +291,7 @@ A particular spatial direction is one declared real unit pure element $\vec u_{\
 
 - [The Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals, and §*The Closure Built from the Frame*, which reads the same three spaces in the four units.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the basis, the frame group and the basis at an axis.
-- [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the four corners and their dimensions.
+- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the four corners and their dimensions.
 - [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the two minimal left ideals and the coordinates.
 - [The Three Levels of the Spin-Half Carrier](the-three-levels-of-the-spin-half-carrier.html), for the plane, the spinor space and the bispinor space.
 - [The Companion Nilpotents of the Biquaternion Algebra](the-companion-nilpotents-of-the-biquaternion-algebra.html), for the two nilpotents and their products without an axis.

@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This is the lead article of the Informational Theory on Biquaternions series. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.
+This is the lead article of the Informational Theory on Biquaternions series. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra; the general finite-dimensional theory is the upstream [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html), with the parent lead [Informational Theory: The General and the Finite-Dimensional Cases](informational-theory-general-and-finite-dimensional.html), and this series is its specialisation at $\mathbb B\cong M_2(\mathbb C)$.
 
-**Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional information theory in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the finite-dimensional core. The general-dimension theorem articles (Schmidt decomposition, MUB/Kochen–Specker, no-cloning/no-deleting, Bell operator bounds) are physics-owned and are not lifted from this series.
+**Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional information theory in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. The general finite-dimensional upstream is [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html) and the parent lead [Informational Theory: The General and the Finite-Dimensional Cases](informational-theory-general-and-finite-dimensional.html); this series is the specialisation at $\mathbb B\cong M_2(\mathbb C)$, and the corresponding general article is cited in each entry. Part III is upstream only for the classical/asymptotic statements, not for the finite-dimensional core. The general-dimension theorem articles (Schmidt decomposition, MUB/Kochen–Specker, no-cloning/no-deleting, Bell operator bounds) are physics-owned and are not lifted from this series.
 
 **Order of the 20.** The series has three wings: the seven core articles (states, channels, measurements, registers, entropy inequalities, accessible information, protocols), the four thermal articles (Gibbs, KMS and modular flow, temperature as a period, information thermodynamics) and the nine lifts of Part III (entropy rates and tensor powers, large deviations, tensor rank and spectrum, spectral points, description length and prefix codes, codes and capacity, method of types, Shearer's inequality, bit accounting). Three of the nine lifts are adapted in physics (entropy rates, large deviations, codes); the other six are mathematics-only. Two Part III articles have no biquaternion lift (`information-theory-entropy-rate-and-capacity` and `asymptotic-entropy-of-random-walks-and-amenability`), and the seven core articles plus the information-thermodynamics article have no Part III upstream; these asymmetries are deliberate.
 
@@ -18,24 +18,24 @@ This is the lead article of the Informational Theory on Biquaternions series. It
 | Channel | Completely positive trace-preserving map; defined on $\mathbb B_\Psi$ and extended complex-linearly to $\mathbb B$ |
 | Relative entropy | Umegaki form $2\,\mathrm{Sc}\,\tilde\rho(\log\tilde\rho-\log\sigma)$ in nats |
 | Informational sector | The Hermitian slice $\mathbb B_\Psi$, also named the informational sector; the definition is stated immediately below the table |
-| Forms | The two forms of the theory are the restrictions to $\mathbb B_\Psi$ of the plain bilinear form $P(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2)=q_{1t}q_{2t}+\vec q'_1\cdot\vec q'_2$ (Euclidean, inertia $(4,0)$) and the quaternionic bilinear form $N(Q_1,Q_2)=\mathrm{Sc}(Q_1^{\natural}Q_2)=q_{1t}q_{2t}-\vec q'_1\cdot\vec q'_2$ (Minkowski, inertia $(1,3)$); on $\mathbb B_\Psi$ the four algebraic forms collapse to these two, the plain sesquilinear form $H$ coinciding with $P$ and the quaternionic sesquilinear form with $N$ |
+| Forms | The two forms of the theory are the restrictions to $\mathbb B_\Psi$ of the plain bilinear form $P(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2)=q_{1t}q_{2t}+\vec q'_1\cdot\vec q'_2$ (Euclidean, inertia $(4,0)$) and the quaternionic bilinear form $N(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)=q_{1t}q_{2t}-\vec q'_1\cdot\vec q'_2$ (Minkowski, inertia $(1,3)$); on $\mathbb B_\Psi$ the four algebraic forms collapse to these two, the plain sesquilinear form $H$ coinciding with $P$ and the quaternionic sesquilinear form with $N$ |
 | Null cone | $\{N=0\}\cap\mathbb B_\Psi=\{q_t^2=|\vec q'|^2\}$ is the light cone, the boundary of the Lorentz cone $C$ and the pure boundary of the state set; it is the intersection of the Hermitian slice with the ambient zero-divisor cone $\{N=0\}\subset\mathbb B$ |
 
 **Definition (the informational sector).** The Hermitian subspace of the biquaternion algebra,
 $$
-\mathbb B_\Psi=\{Q\in\mathbb B:Q^*=Q\}=\{t e_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
+\mathbb B_\Psi=\{\tilde Q\in\mathbb B:\tilde Q^*=\tilde Q\}=\{q_te_t+i\vec q':q_t\in\mathbb R,\ \vec q'\in\mathbb R^3\},
 $$
-the fixed space of Hermitian conjugation, is also named the **informational sector**. The name is the sector convention of *Reserved Letters Conventions*: the glyph $\Psi$ labels the sector in $\mathbb B_\Psi$ and in $\tilde Q_\Psi$. The complementary anti-Hermitian subspace $\mathbb B_\Phi=\{Q\in\mathbb B:Q^*=-Q\}$ is the material sector, treated in [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The comparison series is [Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html), the third series under the same parent. Throughout this series the two phrases *Hermitian subspace* and *informational sector* denote the same object.
+the fixed space of Hermitian conjugation, is also named the **informational sector**. The name is the sector convention of *Reserved Letters Conventions*: the glyph $\Psi$ labels the sector in $\mathbb B_\Psi$ and in $\tilde Q_\Psi$. The complementary anti-Hermitian subspace $\mathbb B_\Phi=\{\tilde Q\in\mathbb B:\tilde Q^*=-\tilde Q\}$ is the material sector, treated in [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The comparison series is [Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html), the third series under the same parent. Throughout this series the two phrases *Hermitian subspace* and *informational sector* denote the same object.
 
 The convention of the algebra is that of *The Plain Bilinear Product* and *The Biquaternion Algebra as a JB-Algebra*. Thus
 $$
 \mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H,\qquad
-\mathbb B_\Psi=\{Q\in\mathbb B:Q^*=Q\}
-   =\{t e_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
+\mathbb B_\Psi=\{\tilde Q\in\mathbb B:\tilde Q^*=\tilde Q\}
+   =\{q_te_t+i\vec q':q_t\in\mathbb R,\ \vec q'\in\mathbb R^3\},
 $$
 where $e_t$ is the identity and $i$ is the central scalar imaginary. An element lies in the informational sector $\mathbb B_\Psi$; its matrix image is tested by
 $$
-\operatorname{tr}\mathsf M_2(Q)=2\,\mathrm{Sc}(Q),
+\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}(\tilde Q),
 $$
 and the star is the composite ${}^*=\overline{{}^{\natural}}$ of quaternion and coefficient conjugation. The trace symbol belongs to the named matrix image; at the element level the corpus uses $\mathrm{Sc}$.
 
@@ -43,9 +43,9 @@ and the star is the composite ${}^*=\overline{{}^{\natural}}$ of quaternion and 
 
 **Definition.** The **positive cone** of $\mathbb B_\Psi$ is
 $$
-C=\{Q\in\mathbb B_\Psi:Q\ge0\}
- =\{Q\bullet Q:Q\in\mathbb B_\Psi\}
- =\{t e_t+i\vec s:t\ge |\vec s|\}.
+C=\{\tilde Q\in\mathbb B_\Psi:\tilde Q\ge0\}
+ =\{\tilde Q\bullet \tilde Q:\tilde Q\in\mathbb B_\Psi\}
+ =\{q_te_t+i\vec q':q_t\ge |\vec q'|\}.
 $$
 The middle equality is the cone-of-squares identity of *The Biquaternion Algebra as a JB-Algebra*; the last display is the Lorentz cone.
 
@@ -60,20 +60,20 @@ $$
 
 **Proposition (spectral form).** Every state has a spectral resolution
 $$
-\tilde\rho=p_+\widetilde\Pi_{\mathrm{id},++} +p_-\widetilde\Pi_{\mathrm{id},--},
+\tilde\rho=p_+\tilde\Pi_{\mathrm{id},++} +p_-\tilde\Pi_{\mathrm{id},--},
 \qquad p_\pm=\frac{1\pm|\vec r|}{2}\ge0,\quad p_++p_-=1,
 $$
 where, for $\vec r\ne0$,
 $$
-\widetilde\Pi_{\mathrm{id},++}=\frac12\left(e_t+ i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
+\tilde\Pi_{\mathrm{id},++}=\frac12\left(e_t+ i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
 ,\qquad 
-\widetilde\Pi_{\mathrm{id},--}=\frac12\left(e_t- i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
+\tilde\Pi_{\mathrm{id},--}=\frac12\left(e_t- i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
 $$
 are orthogonal rank-one Hermitian idempotents. The state is pure exactly when $|\vec r|=1$, in which case $\tilde\rho$ is a rank-one idempotent; it is maximally mixed exactly when $\vec r=0$, in which case $\tilde\rho=e_t/2$.
 
 **Carrier level.** The state $\tilde\rho$ is an element of the Hermitian slice $\mathbb B_\Psi$, not a vector in the spinor module $S=\mathbb C^2$. A module vector $v$ is an auxiliary amplitude representative; its rank-one image is $vv^{*}/(v^{*}v)$, and a central phase leaves that element unchanged. No ket or bra is used for the state.
 
-*Proof.* The Hermitian element $t e_t+i\vec s$ has eigenvalues $t\pm|\vec s|$ with the displayed rank-one idempotents. Setting $t=1/2$ and $\vec s=\vec r/2$ gives the result.
+*Proof.* The Hermitian element $q_te_t+i\vec q'$ has eigenvalues $q_t\pm|\vec q'|$ with the displayed rank-one idempotents. Setting $q_t=1/2$ and $\vec q'=\vec r/2$ gives the result.
 
 **Proposition (purity and the determinant).** On normalised states,
 $$
@@ -85,7 +85,7 @@ The determinant vanishes exactly on the pure boundary.
 
 *Proof.* The characteristic polynomial of the matrix display is $\lambda^2-\lambda+\det\tilde\rho$. Evaluating $\tilde\rho^2-\tilde\rho=-\det\tilde\rho\,e_t$ at $e_t$ and applying $2\mathrm{Sc}$ gives $2\mathrm{Sc}(\tilde\rho^2)-1=-2\det\tilde\rho$; the displayed value of $\det\tilde\rho$ follows from the eigenvalues $p_\pm$.
 
-**The four strata of the state space.** Write $B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2$. On the Hermitian slice $\tilde Q=q_t e_t+i\vec q'\cdot\mathbf e$, one has $N(\tilde Q)=q_t^2-|\vec q'|^2$ and $B^2(\tilde Q)=-|\vec q'|^2$. The four strata of *Introduction to the Four Strata of Regularity and Radiality* therefore restrict to
+**The four strata of the state space.** On the Hermitian slice $\tilde Q=q_t e_t+i\vec q'\cdot\mathbf e$, one has $N(\tilde Q)=q_t^2-|\vec q'|^2$ and $B^2(\tilde Q)=-|\vec q'|^2$. The four strata of *Introduction to the Four Strata of Regularity and Radiality* therefore restrict to
 $$
 \Sigma_{00}\cap\mathbb B_\Psi=\{0\},\qquad
 \Sigma_{01}\cap\mathbb B_\Psi=\{q_t^2=|\vec q'|^2,\ q_t\ne0\},
@@ -139,7 +139,7 @@ S(\tilde\rho)=h_{\mathrm{nat}}\!\left(\frac{1+\sqrt{1-4N(\tilde\rho)}}{2}\right)
 $$
 so the von Neumann entropy is a function of the biquaternion norm alone, increasing from $0$ at $N=0$ to $\ln2$ at $N=\frac14$.
 
-*Proof.* The determinant of $t e_t+i\vec s$ is $t^2-|\vec s|^2$; setting $t=\frac12$ and $\vec s=\vec r/2$ gives the expression for $N$. The eigenvalues are $\frac{1\pm|\vec r|}{2}$ and $|\vec r|=\sqrt{1-4N}$; substitution in the Bloch-vector formula gives the entropy.
+*Proof.* The determinant of $q_te_t+i\vec q'$ is $q_t^2-|\vec q'|^2$; setting $q_t=\frac12$ and $\vec q'=\vec r/2$ gives the expression for $N$. The eigenvalues are $\frac{1\pm|\vec r|}{2}$ and $|\vec r|=\sqrt{1-4N}$; substitution in the Bloch-vector formula gives the entropy.
 
 **Theorem (normalisation, invariance, concavity).** For every state $\tilde\rho$,
 $$
@@ -147,7 +147,7 @@ $$
 \qquad
 0\le S_{\mathrm{bit}}(\tilde\rho)\le1\quad\text{bit}.
 $$
-The lower bound is attained at pure states, the upper bound at $e_t/2$. The entropy is invariant under every $*$-unitary conjugation $\tilde\rho\mapsto U\tilde\rho U^*$, and it is concave on the state set.
+The lower bound is attained at pure states, the upper bound at $e_t/2$. The entropy is invariant under every $*$-unitary conjugation $\tilde\rho\mapsto \tilde U\tilde\rho\tilde U^*$, and it is concave on the state set.
 
 *Proof.* On a two-level state the eigenvalues are $p_+,p_-\ge0$ with $p_++p_-=1$, and $S=h_{\mathrm{nat}}(p_+)$ with $h_{\mathrm{nat}}$ concave and maximal at $1/2$, with maximum $\ln2$. This gives the bounds. A $*$-unitary conjugation preserves the spectrum. Concavity follows from the spectral functional calculus: for $\tilde\rho_t=(1-t)\tilde\rho_0+t\tilde\rho_1$,
 $$
@@ -156,7 +156,7 @@ $$
 $$
 by operator convexity of $x\mapsto x\log x$ on the positive cone; the resulting inequality says precisely that $S$ is concave. Equality holds if and only if $\tilde\rho_0=\tilde\rho_1$.
 
-**Proposition (diagonal specialization).** If $\tilde\rho=p\widetilde\Pi_{\mathrm{id},++} +(1-p)\widetilde\Pi_{\mathrm{id},--}$ is diagonal in a Peirce basis, then
+**Proposition (diagonal specialization).** If $\tilde\rho=p\tilde\Pi_{\mathrm{id},++} +(1-p)\tilde\Pi_{\mathrm{id},--}$ is diagonal in a Peirce basis, then
 $$
 S(\tilde\rho)=H_{\mathrm{nat}}(p,1-p)=h_{\mathrm{nat}}(p)
 $$
@@ -176,11 +176,11 @@ S(\tilde\rho\|\sigma)\ge0,
 $$
 with equality if and only if $\tilde\rho=\sigma$. The quantity is not symmetric in its two arguments.
 
-*Proof.* Write the spectral resolutions $\tilde\rho=\sum_i p_iP_i$ and $\sigma=\sum_j q_jQ_j$. For each $i$ the numbers $w_{ij}=2\,\mathrm{Sc}(P_iQ_j)$ are nonnegative and sum to $1$ over $j$. The function $x\mapsto-\ln x$ is convex, so Jensen's inequality gives
+*Proof.* Write the spectral resolutions $\tilde\rho=\sum_i p_iP_i$ and $\sigma=\sum_j q_j\tilde Q_j$. For each $i$ the numbers $w_{ij}=2\,\mathrm{Sc}(P_i\tilde Q_j)$ are nonnegative and sum to $1$ over $j$. The function $x\mapsto-\ln x$ is convex, so Jensen's inequality gives
 $$
 2\,\mathrm{Sc}\bigl(\tilde\rho(\log\tilde\rho-\log\sigma)\bigr)
- =\sum_i p_i\ln p_i-\sum_{i,j}p_i\ln q_j\,2\,\mathrm{Sc}(P_iQ_j)
- \ge\sum_i p_i\ln p_i-\sum_i p_i\ln\!\Bigl(\sum_jq_j2\,\mathrm{Sc}(P_iQ_j)\Bigr).
+ =\sum_i p_i\ln p_i-\sum_{i,j}p_i\ln q_j\,2\,\mathrm{Sc}(P_i\tilde Q_j)
+ \ge\sum_i p_i\ln p_i-\sum_i p_i\ln\!\Bigl(\sum_jq_j2\,\mathrm{Sc}(P_i\tilde Q_j)\Bigr).
 $$
 The inner sums are the diagonal weights $w_i=2\,\mathrm{Sc}(P_i\sigma)$, so the last expression is the ordinary relative entropy of $(p_i)$ and $(w_i)$ and is nonnegative. Equality in both Jensen's inequality and the relative-entropy bound holds if and only if $\tilde\rho=\sigma$.
 
@@ -195,13 +195,13 @@ S(\tilde\rho\|\sigma)=\sup_{H=H^*}\left\{2\,\mathrm{Sc}(\tilde\rho H)-\ln\left(2
 $$
 (valid for faithful $\sigma$; the general case follows by restriction to supports). For each $H$, apply the cyclic trace and the identity $\sum_lM_l^*M_l=e_t$; the supremum over $H$ is then bounded by the original variational expression for $\tilde\rho,\sigma$. The limiting case is obtained by continuity. A proof using the Stinespring dilation and the monotonicity of relative entropy under partial trace is equivalent and is stated in *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*.
 
-**Proposition (Bloch-vector form).** Let $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$ and let $\sigma$ have spectral weights $q_\pm=(1\pm|\vec s|)/2$ along the unit vector $\hat s$. Then
+**Proposition (Bloch-vector form).** Let $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$ and let $\sigma$ have spectral weights $q_\pm=(1\pm|\vec q'|)/2$ along the unit vector $\vec n$. Then
 $$
 S(\tilde\rho\|\sigma)=-S(\tilde\rho)-\frac{1+|\vec r|\cos\theta}{2}\ln q_+
        -\frac{1-|\vec r|\cos\theta}{2}\ln q_-,
 \qquad \cos\theta=\hat s\cdot\frac{\vec r}{|\vec r|}.
 $$
-The formula is read continuously at $\vec r=0$ or $\vec s=0$.
+The formula is read continuously at $\vec r=0$ or $\vec q'=0$.
 
 *Proof.* Apply $2\mathrm{Sc}(\tilde\rho\log\sigma)$ to the spectral resolution of $\sigma$.
 
@@ -217,7 +217,7 @@ I(A:B)=S(A)+S(B)-S(AB),
 $$
 where $\tilde\rho_A$ and $\tilde\rho_B$ are the two partial traces.
 
-**Proposition (diagonal reduction).** If $\tilde\rho_{AB}=\sum_{a,b}p(a,b)P_a\otimes Q_b$ is diagonal in a product Peirce basis, then all four quantities equal their classical Shannon counterparts based on $p(a,b)$.
+**Proposition (diagonal reduction).** If $\tilde\rho_{AB}=\sum_{a,b}p(a,b)P_a\otimes \tilde Q_b$ is diagonal in a product Peirce basis, then all four quantities equal their classical Shannon counterparts based on $p(a,b)$.
 
 *Proof.* The spectral projectors are tensor products and the eigenvalues are $p(a,b)$; collecting terms by marginal sums gives the classical formulas.
 
@@ -264,7 +264,7 @@ $$
 | symbol | meaning |
 | --- | --- |
 | $\mathbb B$ | $\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ |
-| $\mathbb B_\Psi$ | Hermitian slice $\{t e_t+i\vec s\}$ |
+| $\mathbb B_\Psi$ | Hermitian slice $\{q_te_t+i\vec q'\}$ |
 | $\operatorname{tr}\mathsf M_2$ | $2\,\mathrm{Sc}$ on one factor; $2^n\,\mathrm{Sc}$ on $\mathbb B^{\otimes n}$ |
 | $\tilde\rho$ | state, $\tilde\rho\ge0$, $2\,\mathrm{Sc}\tilde\rho=1$ |
 | $\vec r$ | Bloch vector, $|\vec r|\le1$ |

@@ -25,7 +25,7 @@ $S=\digamma_{\mathrm{ztr}}\wedge\tilde P_\Phi$ has magnitude $\digamma_{\mathrm{
 
 ### 4. The rest energy is the rotation's projection on the spin
 
-$S\cdot\Omega_\zeta=\frac{1}{4\pi}\cdot4\pi\nu_{m_e}=\nu_{m_e}=m_e$, which is Hestenes's $p_\imath=S\cdot\Omega_\imath-eA_\imath$ in the free case — and that identity *is* minimal coupling in his formulation, the mechanical momentum being the rotation of the spin. The 1983 model splits the energy as $\frac12$ kinetic and $\frac12$ self-potential — an assumption that turns out to buy nothing, since the convective moment contains no mass. The interlock $\digamma_{\mathrm{ztr}}\omega_\zeta=1$ then makes the mass dynamical, and in a radiation field the shift is quantised, $m=m_0+n\hbar\omega$, a metastable excited electron that transports the extra energy until a collision releases it.
+$S\cdot\Omega_\zeta=\frac{1}{4\pi}\cdot4\pi\nu_{m_e}=\nu_{m_e}=m_e$, which is Hestenes's $p_{\imath}=S\cdot\Omega_{\imath}-eA_{\imath}$ in the free case — and that identity *is* minimal coupling in his formulation, the mechanical momentum being the rotation of the spin. The 1983 model splits the energy as $\frac12$ kinetic and $\frac12$ self-potential — an assumption that turns out to buy nothing, since the convective moment contains no mass. The interlock $\digamma_{\mathrm{ztr}}\omega_\zeta=1$ then makes the mass dynamical, and in a radiation field the shift is quantised, $m=m_0+n\hbar\omega$, a metastable excited electron that transports the extra energy until a collision releases it.
 
 ### 5. The phase is half the clock angle, which the corpus already derives
 

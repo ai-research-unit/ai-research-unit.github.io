@@ -42,24 +42,24 @@ The rescaling scalar $\alpha$ lies in the centre; in the biquaternion algebra th
 
 *Proof.* If $e\in A^{-}$ and $e^{2}=e$, then $\sigma(e)=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e$, while $\sigma(e)=-e$; hence $e=0$. This is [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html), §*Idempotents and Nilpotents*. $\square$
 
-Thus the scaled idempotents of $\Sigma_{01}$ are not idempotents in $A^{-}$; they are central multiples of idempotents in $A$. For example in $\mathbb B_\Phi$ a non-regular radial element $X$ has $Q_t\neq0$ and $e=X/(2Q_t)$ is an idempotent of $\mathbb B$ with $e\notin\mathbb B_\Phi$ when $\mathrm{Im}(Q_t)\neq0$.
+Thus the scaled idempotents of $\Sigma_{01}$ are not idempotents in $A^{-}$; they are central multiples of idempotents in $A$. For example in $\mathbb B_\Phi$ a non-regular radial element $\tilde Q$ has $Q_t\neq0$ and $e=\tilde Q/(2Q_t)$ is an idempotent of $\mathbb B$ with $e\notin\mathbb B_\Phi$ when $\mathrm{Im}(Q_t)\neq0$.
 
 **Nilpotents.** In the biquaternion material sector $\Sigma_{00}=\{0\}$, so the only nilpotent is $0$ and the nilpotent class is trivial; in an algebra where $A^{-}$ contains a non-zero square-zero element (the symplectic $M_2(\mathbb R)$ example), $\Sigma_{00}$ is non-trivial. The general statement is the theorem above; the non-emptiness of each class is a property of the instance.
 
 ## The Biquaternion Table
 
-For $A=\mathbb B$, $\sigma={}^{*}$ and $X\in\mathbb B_\Phi$,
+For $A=\mathbb B$, $\sigma={}^{*}$ and $\tilde Q\in\mathbb B_\Phi$,
 $$
-N(X)=-p_0^{2}+|\vec p|^{2},\qquad \Delta(X)=-4B^{2}=-4|\vec p|^{2},
+N(\tilde Q)=-q'_t{}^2+|\vec q|^{2},\qquad \Delta(\tilde Q)=-4B^{2}=-4|\vec q|^{2},
 $$
 and the classification reads:
 
 | stratum | conditions | potency |
 | --- | --- | --- |
-| $\Sigma_{11}$ | $N\neq0$, $|\vec p|\neq0$ | apotent |
-| $\Sigma_{10}$ | $N\neq0$, $\vec p=0$ | scaled unipotent |
-| $\Sigma_{01}$ | $N=0$, $\vec p\neq0$ | scaled idempotent |
-| $\Sigma_{00}$ | $N=0$, $\vec p=0$ | nilpotent (only $0$) |
+| $\Sigma_{11}$ | $N\neq0$, $|\vec q|\neq0$ | apotent |
+| $\Sigma_{10}$ | $N\neq0$, $\vec q=0$ | scaled unipotent |
+| $\Sigma_{01}$ | $N=0$, $\vec q\neq0$ | scaled idempotent |
+| $\Sigma_{00}$ | $N=0$, $\vec q=0$ | nilpotent (only $0$) |
 
 This is the general classification with $\Delta=-4B^{2}$; the detailed biquaternion computation is [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html).
 

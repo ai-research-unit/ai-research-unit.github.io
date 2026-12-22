@@ -204,3 +204,4 @@ $$
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). POVMs and the Born rule.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Bipartite states and reductions.
 - [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html). The asymptotic Holevo theorem.
+- [Accessible Information: The Holevo Bound and Discord](accessible-information-the-holevo-bound-and-discord.html). The general finite-dimensional upstream.

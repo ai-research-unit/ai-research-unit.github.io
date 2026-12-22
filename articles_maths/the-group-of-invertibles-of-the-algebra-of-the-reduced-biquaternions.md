@@ -103,7 +103,7 @@ The contrast with the biquaternion group of invertibles is the point: there the 
 |---|---|---|---|
 | scalar line $\mathbb{C}$ | $\breve Q = Q_t$ ($Q_r = 0$) | $Q_t^{2}$ | unit iff $Q_t \neq 0$ |
 | axis line $\mathbb{C}\vec u_{\mathrm r}$ | $\breve Q = Q_r\vec u_{\mathrm r}$, $Q_t = 0$ | $Q_r^{2}$ | unit iff $Q_r \neq 0$ |
-| real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $Q_t, Q_r \in \mathbb{R}$ | $q_t^{2} - q'_r^{2}$ | unit iff $\lvert q_t\rvert \neq \lvert q'_r\rvert$ |
+| real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $Q_t, Q_r \in \mathbb{R}$ | $q_t^{2} - q'_r{}^{2}$ | unit iff $\lvert q_t\rvert \neq \lvert q'_r\rvert$ |
 | $i$-multiple $i\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $\breve Q=i\breve Q_{2}$, $\breve Q_{2}$ real-split | $-(a^{2}-b^{2})$ | unit iff $\lvert a\rvert\neq\lvert b\rvert$ |
 | Hermitian subspace $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ | $\breve Q=a+b(-\vec u_{\mathrm r})$, $a,b\in\mathbb{R}$ | $a^{2}+b^{2}$ | unit iff $(a,b)\neq(0,0)$ |
 | anti-Hermitian subspace $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ | $\breve Q=ai+bi\vec u_{\mathrm r}$ | $-(a^{2}+b^{2})$ | unit iff $(a,b)\neq(0,0)$ |

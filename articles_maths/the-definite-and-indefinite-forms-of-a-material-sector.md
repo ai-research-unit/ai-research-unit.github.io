@@ -25,10 +25,10 @@ $H$ is positive definite; $P=-H$ is negative definite; $N$ has inertia $(p,q)$ o
 
 In the biquaternion instance the four forms of the full algebra restrict to $\mathbb B_\Phi$ as
 $$
-H(X)=p_0^{2}+|\vec p|^{2},\quad
-P(X)=-(p_0^{2}+|\vec p|^{2}),\quad
-N(X)=-p_0^{2}+|\vec p|^{2},\quad
-\mathrm{Kr}(X)=p_0^{2}-|\vec p|^{2}=-N(X).
+H(\tilde Q)=q'_t{}^2+|\vec q|^{2},\quad
+P(\tilde Q)=-(q'_t{}^2+|\vec q|^{2}),\quad
+N(\tilde Q)=-q'_t{}^2+|\vec q|^{2},\quad
+\mathrm{Kr}(\tilde Q)=q'_t{}^2-|\vec q|^{2}=-N(\tilde Q).
 $$
 Thus the definite pair $(H,P)$ and the indefinite pair $(N,\mathrm{Kr})$ differ by a single sign on the sector. The sign is not an identity on the full algebra: on $\mathbb B_\Psi$ one has $\mathrm{Kr}=N$ and $H=-P$, as computed in [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html).
 
@@ -42,11 +42,11 @@ H(x)=\sum x_i^{2},\qquad N(x)=\sum \lambda_i x_i^{2},
 $$
 one has $H+N=\sum(1+\lambda_i)x_i^{2}$ and $H-N=\sum(1-\lambda_i)x_i^{2}$; the eigenspaces of the $H$-self-adjoint operator $T=H^{-1}N$ are the common diagonal blocks, and the two combinations isolate the signs of $1\pm\lambda_i$ rather than the coordinates themselves. To recover individual coordinates one needs a further splitting of the eigenspaces, which is additional data.
 
-In the biquaternion material sector the forms $H$ and $N$ are already diagonal in the coordinates $(p_0,\vec p)$:
+In the biquaternion material sector the forms $H$ and $N$ are already diagonal in the coordinates $(q'_t,\vec q)$:
 $$
-H+N=2|\vec p|^{2},\qquad H-N=2p_0^{2}.
+H+N=2|\vec q|^{2},\qquad H-N=2q'_t{}^2.
 $$
-Thus $H+N$ recovers the vector part and $H-N$ the scalar part up to the factor $2$ and the square; the square roots give $|\vec p|$ and $|p_0|$ with their signs lost. This is the coordinate recovery special to that decomposition, not a general identity. The biquaternion formulas are in [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html).
+Thus $H+N$ recovers the vector part and $H-N$ the scalar part up to the factor $2$ and the square; the square roots give $|\vec q|$ and $|q'_t|$ with their signs lost. This is the coordinate recovery special to that decomposition, not a general identity. The biquaternion formulas are in [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html).
 
 ## Definable and Indefinite Cases
 
@@ -56,7 +56,7 @@ Thus $H+N$ recovers the vector part and $H-N$ the scalar part up to the factor $
 
 ## Summary
 
-On a material sector the two basic forms produce $H$ (positive definite), $P=-H$ (negative definite), $N$ (inertia $(p,q)$) and $-N$ (inertia $(q,p)$). They are sign companions, not four independent structures. The combinations $H\pm N$ recover the positive and negative directions of $N$ relative to $H$ only when the two forms are simultaneously diagonalisable with additional spectral decomposition; in the biquaternion material sector they give $2|\vec p|^{2}$ and $2p_0^{2}$. The definite case has null cone $\{0\}$; the indefinite case has the hyperboloid level sets and the cone.
+On a material sector the two basic forms produce $H$ (positive definite), $P=-H$ (negative definite), $N$ (inertia $(p,q)$) and $-N$ (inertia $(q,p)$). They are sign companions, not four independent structures. The combinations $H\pm N$ recover the positive and negative directions of $N$ relative to $H$ only when the two forms are simultaneously diagonalisable with additional spectral decomposition; in the biquaternion material sector they give $2|\vec q|^{2}$ and $2q'_t{}^2$. The definite case has null cone $\{0\}$; the indefinite case has the hyperboloid level sets and the cone.
 
 ## Summary of Notation
 

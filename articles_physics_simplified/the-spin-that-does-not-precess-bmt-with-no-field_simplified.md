@@ -53,7 +53,7 @@ Every entry is a whole effect, not a correction. The corner removes the field an
 
 ### 5. Where the equation comes from
 
-The BMT equation is the semiclassical limit of the Dirac equation: the spin's evolution is the commutator of the spin with the interaction Hamiltonian. The interaction Hamiltonian is the vertex $e\sum_\imath\varepsilon_\imath\bar\psi\mathbf{g}_\imath\psi A_\imath$, and the ray deleted it. With the vertex gone the spin commutes with the free Hamiltonian, and a conserved operator's expectation value is constant.
+The BMT equation is the semiclassical limit of the Dirac equation: the spin's evolution is the commutator of the spin with the interaction Hamiltonian. The interaction Hamiltonian is the vertex $e\sum_{\imath}\varepsilon_{\imath}\bar\psi\mathbf{g}_{\imath}\psi A_{\imath}$, and the ray deleted it. With the vertex gone the spin commutes with the free Hamiltonian, and a conserved operator's expectation value is constant.
 
 ### 6. What this costs the slot
 

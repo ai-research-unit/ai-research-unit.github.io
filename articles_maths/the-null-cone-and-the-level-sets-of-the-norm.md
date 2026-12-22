@@ -53,7 +53,7 @@ Thus the biquaternion cone of signature $(3,1)$ has two components (the future a
 
 ## Relation to Regularity
 
-When $N$ is the algebra norm, $\mathcal N^{-}\cup\{0\}$ is exactly the set of non-regular elements of $A^{-}$, so the null cone is the first boundary in the four-strata partition of [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). In the biquaternion material sector $N(X)=-p_0^{2}+|\vec p|^{2}$ has signature $(3,1)$ and the cone is $\{p_0^{2}=|\vec p|^{2}\}$.
+When $N$ is the algebra norm, $\mathcal N^{-}\cup\{0\}$ is exactly the set of non-regular elements of $A^{-}$, so the null cone is the first boundary in the four-strata partition of [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). In the biquaternion material sector $N(\tilde Q)=-q'_t{}^2+|\vec q|^{2}$ has signature $(3,1)$ and the cone is $\{q'_t{}^2=|\vec q|^{2}\}$.
 
 ## Summary
 

@@ -604,7 +604,7 @@ The two excluded scalar solutions therefore sit on opposite sides: $e_t$ is a un
 
 #### Comparison across the Normed Algebras
 
-The biquaternion case is the one where the two conditions separate. The comparison with the neighbouring algebras makes the point. In the table each algebra is read over $\mathbb{R}$: for $\mathbb{C}$ and $\mathbb{C}_{\mathrm{spl}}$ the coordinates are real, so that $t^2+b^2$ is the positive definite form and not a complex form that can vanish. The biquaternion algebra alone is read over $\mathbb{C}$, and its norm $Q_t^2+B^2$ with $Q_\imath\in\mathbb{C}$ is indefinite.
+The biquaternion case is the one where the two conditions separate. The comparison with the neighbouring algebras makes the point. In the table each algebra is read over $\mathbb{R}$: for $\mathbb{C}$ and $\mathbb{C}_{\mathrm{spl}}$ the coordinates are real, so that $t^2+b^2$ is the positive definite form and not a complex form that can vanish. The biquaternion algebra alone is read over $\mathbb{C}$, and its norm $Q_t^2+B^2$ with $Q_{\imath}\in\mathbb{C}$ is indefinite.
 
 | algebra (over $\mathbb{R}$ unless stated) | norm | zero divisors | non-trivial idempotents | non-zero nilpotents | $\Sigma_{01}$ |
 |---|---|---|---|---|---|

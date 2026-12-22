@@ -28,7 +28,7 @@ On the defining relation the star of the first factor gives $-2i\,\mathrm I_4\ne
 In the quotient $i\otimes i=-\mathrm I_4$, hence
 
 $$
-(i\vec e_\imath)\otimes(i\vec e_\imath)=-\vec e_\imath\otimes\vec e_\imath .
+(i\vec e_{\imath})\otimes(i\vec e_{\imath})=-\vec e_{\imath}\otimes\vec e_{\imath} .
 $$
 
 Material-times-material is minus informational-times-informational, and the two mixed corners coincide up to sign: four corners onto two, $2^{n-1}$ in general. A product of two sector pictures gives one global bit, not four labels.

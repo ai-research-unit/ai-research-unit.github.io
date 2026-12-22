@@ -87,7 +87,7 @@ There is no multi-qubit algebra, no spinor tensor product, no colour singlet alg
 
 ## The Hilbert Space and the Gauge Quotient
 
-The classical field content is four connections $W_{a,\imath},B_\imath$ and one complex scalar doublet $H$. The Hilbert space before gauge fixing is the tensor product of the gauge-field Fock space and the scalar Fock space. The gauge symmetry is not a physical symmetry but a redundancy: two configurations related by a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation are the same physical state. The physical Hilbert space is obtained by imposing the BRST condition
+The classical field content is four connections $W_{a,\imath},B_{\imath}$ and one complex scalar doublet $H$. The Hilbert space before gauge fixing is the tensor product of the gauge-field Fock space and the scalar Fock space. The gauge symmetry is not a physical symmetry but a redundancy: two configurations related by a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation are the same physical state. The physical Hilbert space is obtained by imposing the BRST condition
 
 $$
 Q_{\mathrm{BRST}}v_\psi=0,

@@ -15,7 +15,7 @@ $\varepsilon=p=\frac12m^{2}r^{2}$ with $c_s^{2}=1$, inherited rather than derive
 
 ### 2. What the limit does change is the counting
 
-$\partial_\imath F_{\imath\jmath}=m^{2}A_{\jmath}$ gives one primary constraint, with $A_0$ determined by the transverse part, so the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation. The constraint is the band's one structural addition, and it is where the third polarisation goes when the oscillators are removed.
+$\partial_{\imath} F_{\imath\jmath}=m^{2}A_{\jmath}$ gives one primary constraint, with $A_0$ determined by the transverse part, so the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation. The constraint is the band's one structural addition, and it is where the third polarisation goes when the oscillators are removed.
 
 ### 3. Why there is no entropy
 

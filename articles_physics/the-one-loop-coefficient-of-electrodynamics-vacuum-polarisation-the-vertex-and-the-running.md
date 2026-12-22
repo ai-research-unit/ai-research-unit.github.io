@@ -43,7 +43,7 @@ subtraction is dimensional regularisation's.
 | diagram | the object | what it corrects |
 |---|---|---|
 | the fermion bubble on the photon line | $\Sigma_{\imath\jmath}(k)$ | the photon propagator, hence the charge |
-| the triangle | $\Gamma_\imath(p,p')$ | the vertex, hence the magnetic moment |
+| the triangle | $\Gamma_{\imath}(p,p')$ | the vertex, hence the magnetic moment |
 | the fermion self-energy | $\Sigma(p)$ | the fermion propagator, its mass and its field |
 
 **Why three and not four.** The scalar, if kept, adds a bubble and a seagull, but they are the same two objects with
@@ -56,9 +56,9 @@ of the regulator slot. Written as a table, the one-loop content of the category 
 
 | object | divergent part | counterterm | finite part |
 |---|---|---|---|
-| $\Sigma_{\imath\jmath}$ | $(k_\imath k_\jmath-k^{2}g_{\imath\jmath})\,\delta\Sigma$ | $Z_3$ | the running, the Uehling potential |
-| $\Gamma_\imath$ | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,\delta\Gamma$ | $Z_1$ | $F_2(0)$, the anomalous moment |
-| $\Sigma$ | $\delta m+\delta Z_2\,(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)$ | $Z_2,\ \delta m$ | the mass's scale dependence |
+| $\Sigma_{\imath\jmath}$ | $(k_{\imath} k_{\jmath}-k^{2}g_{\imath\jmath})\,\delta\Sigma$ | $Z_3$ | the running, the Uehling potential |
+| $\Gamma_{\imath}$ | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,\delta\Gamma$ | $Z_1$ | $F_2(0)$, the anomalous moment |
+| $\Sigma$ | $\delta m+\delta Z_2\,(i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)$ | $Z_2,\ \delta m$ | the mass's scale dependence |
 
 **Why they are not independent.** The Ward identity makes the vertex's divergence equal the self-energy's, so the
 vertex and the self-energy share one counterterm. The independent constants are two: $Z_3$ for the photon and $Z_2$
@@ -76,8 +76,8 @@ $$
 
 and the trace leaves a transverse tensor times a scalar integral.
 
-**The trace.** With $S(p)=i(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)/(p^{2}-m^{2})$ the trace is
-$4[2p_\imath p_\jmath-p_\imath k_\jmath-p_\jmath k_\imath+g_{\imath\jmath}(m^{2}-p^{2}+p\cdot k)]$. The $p_\imath p_\jmath$ term carries the
+**The trace.** With $S(p)=i(i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)/(p^{2}-m^{2})$ the trace is
+$4[2p_{\imath} p_{\jmath}-p_{\imath} k_{\jmath}-p_{\jmath} k_{\imath}+g_{\imath\jmath}(m^{2}-p^{2}+p\cdot k)]$. The $p_{\imath} p_{\jmath}$ term carries the
 divergence, and the rest reorganises, after the shift below, into the transverse projector times a scalar. That is the
 whole of the tensor algebra; no separate cancellation is needed, because the projector is the only rank-two tensor
 available that vanishes at $k=0$.
@@ -143,7 +143,7 @@ computes the potential and its atomic effect.
 The vertex correction is
 
 $$
-\Gamma_\imath(p,p')=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,F_1(q^{2})+\frac{iS_{\imath\jmath}q_\jmath}{2m}F_2(q^{2}),
+\Gamma_{\imath}(p,p')=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,F_1(q^{2})+\frac{iS_{\imath\jmath}q_{\jmath}}{2m}F_2(q^{2}),
 $$
 
 with $q=p'-p$. The two form factors are the charge and the magnetic moment, and at one loop
@@ -156,7 +156,7 @@ $$
 
 **The form factors' division of labour.** $F_1$ multiplies the structure the tree vertex already has, so it is the
 charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation. $F_2$ multiplies a structure the
-tree vertex does not have, $S_{\imath\jmath}q_\jmath$, which is a magnetic moment; its value at $q^{2}=0$ is therefore a new
+tree vertex does not have, $S_{\imath\jmath}q_{\jmath}$, which is a magnetic moment; its value at $q^{2}=0$ is therefore a new
 number, not a correction to an old one. That division is why the moment is the cleaner test: $F_1(0)$ is tied to
 $Z_2$, and $F_2(0)$ is tied to nothing and is a pure prediction.
 
@@ -165,7 +165,7 @@ one-loop coefficient's most precise test, and the measured value agrees to twelv
 three-loop terms are added. The one-loop term alone is $0.116$ per cent of the moment; the two-loop term is
 $-0.328\,478\,965(2\alpha_u)^{2}$, smaller by a factor $2\alpha_u\approx2.3\times10^{-3}$, and the three-loop term
 smaller again. The coefficient $1/(2m)$ in front of the second structure is the same one that fixes $g=2$ at tree
-level and is untouched by the renormalisation; the Ward identity $q_\imath\Gamma_{\imath}=0$ forces the divergent part onto
+level and is untouched by the renormalisation; the Ward identity $q_{\imath}\Gamma_{\imath}=0$ forces the divergent part onto
 the first structure, so nothing divergent reaches the second and the anomaly is finite with no counterterm of its own.
 
 **The infrared.** $F_1$ has an infrared logarithm, because the vertex with a soft photon exchanged is not
@@ -207,7 +207,7 @@ $$
 The fermion self-energy corrects the propagator,
 
 $$
-S'(p)=\frac{i}{i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m-\Sigma(p)},
+S'(p)=\frac{i}{i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m-\Sigma(p)},
 $$
 
 and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence, and the
@@ -272,7 +272,7 @@ calculation of the same kind or an input from a category the projection deleted,
 
 1. The objects. Three: bubble, triangle, self-energy.
 2. The independent constants. Two: $Z_3$ and $Z_2$; $Z_1=Z_2$.
-3. The trace. $4[2p_\imath p_\jmath-p_\imath k_\jmath-p_\jmath k_\imath+g_{\imath\jmath}(m^{2}-p^{2}+p\cdot k)]$, transverse afterwards.
+3. The trace. $4[2p_{\imath} p_{\jmath}-p_{\imath} k_{\jmath}-p_{\jmath} k_{\imath}+g_{\imath\jmath}(m^{2}-p^{2}+p\cdot k)]$, transverse afterwards.
 4. The parameter integral. Weight $\int_0^1x(1-x)=\tfrac16$.
 5. The constant. $\int_0^1x(1-x)\ln[x(1-x)]=-\tfrac{5}{18}$, giving $-\tfrac53$.
 6. The polarisation. $\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$.

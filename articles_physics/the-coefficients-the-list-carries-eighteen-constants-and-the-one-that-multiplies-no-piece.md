@@ -80,7 +80,7 @@ Why the vacuum angle is in the third column although it multiplies no row. The c
 
 ## The One That Multiplies No Piece
 
-$\theta_{\mathrm{QCD}}$, and why it is counted. The operator $\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$ is a total derivative, so it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and its effect is not zero, because the fermion measure is not invariant under the chiral rotation that would remove it.
+$\theta_{\mathrm{QCD}}$, and why it is counted. The operator $\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$ is a total derivative, so it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and its effect is not zero, because the fermion measure is not invariant under the chiral rotation that would remove it.
 
 **Where nineteen comes from.** Eighteen constants multiply the forty-seven rows, and the nineteenth multiplies the operator that is not a row. A count that omitted it would be a count of the couplings of the list and not of the parameters of the theory, and [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) says which of the two it prints.
 

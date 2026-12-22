@@ -704,8 +704,8 @@ with stationarity at $(s,t)=(1,1)$ giving $a=\tfrac12(4b+2e-3\kappa)$, $c=2d+e-3
 
 $$
 \kappa_c=\begin{cases}
-\dfrac{4bd-e^2}{6b}, & e<-2b,\[6pt]
-\tfrac23(b+d+e), & e\ge-2b,\ b\le d,\[4pt]
+\dfrac{4bd-e^2}{6b}, & e<-2b,\\[6pt]
+\tfrac23(b+d+e), & e\ge-2b,\ b\le d,\\[4pt]
 \tfrac23 e+\tfrac43\sqrt{bd}, & e\ge-2b,\ b\ge d.
 \end{cases}
 $$

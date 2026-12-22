@@ -11,7 +11,7 @@ stress, and the source is zero because the charge is zero.
 ### 1. The Proca fluid
 
 $$
-A_\imath=\varrho\,u_\imath,\qquad u_\imath u_\imath=-1 .
+A_{\imath}=\varrho\,u_{\imath},\qquad u_{\imath} u_{\imath}=-1 .
 $$
 
 The density is the modulus; the velocity is the direction.
@@ -19,14 +19,14 @@ The density is the modulus; the velocity is the direction.
 ### 2. The vorticity
 
 $$
-\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath .
+\omega_{\imath\jmath}=\partial_{\imath} u_{\jmath}-\partial_{\jmath} u_{\imath} .
 $$
 
 ### 3. The field strength
 
 $$
 F_{\imath\jmath}=\varrho\,\omega_{\imath\jmath}
-+u_\jmath\partial_\imath\varrho-u_\imath\partial_\jmath\varrho .
++u_{\jmath}\partial_{\imath}\varrho-u_{\imath}\partial_{\jmath}\varrho .
 $$
 
 For constant density, $F_{\imath\jmath}=\varrho\,\omega_{\imath\jmath}$.
@@ -34,7 +34,7 @@ For constant density, $F_{\imath\jmath}=\varrho\,\omega_{\imath\jmath}$.
 ### 4. The stress
 
 $$
-T_{\imath\jmath}=(\epsilon+p)u_\imath u_\jmath-p\,\delta_{\imath\jmath}+\text{shear},
+T_{\imath\jmath}=(\epsilon+p)u_{\imath} u_{\jmath}-p\,\delta_{\imath\jmath}+\text{shear},
 $$
 
 with $\epsilon=\tfrac12(E^2+B^2+M^2\varrho^2)$ and $p=\tfrac16(E^2+B^2-M^2\varrho^2)$.
@@ -42,14 +42,14 @@ with $\epsilon=\tfrac12(E^2+B^2+M^2\varrho^2)$ and $p=\tfrac16(E^2+B^2-M^2\varrh
 ### 5. The Euler equation
 
 $$
-u_\imath\partial_\imath u_\jmath=0 .
+u_{\imath}\partial_{\imath} u_{\jmath}=0 .
 $$
 
 The flow is free; the acceleration is zero.
 
 ### 6. No source
 
-The display's Lorentz force is $f_\jmath=qF_{\jmath\imath}u_\imath$. The free layer has $q=0$, so the force is zero.
+The display's Lorentz force is $f_{\jmath}=qF_{\jmath\imath}u_{\imath}$. The free layer has $q=0$, so the force is zero.
 
 ### 7. The limits
 
@@ -60,7 +60,7 @@ magnetohydrodynamic chart.
 
 | column | the vector chart |
 |---|---|
-| decomposition | $A_\imath=\varrho u_\imath$ |
+| decomposition | $A_{\imath}=\varrho u_{\imath}$ |
 | vorticity | $F_{\imath\jmath}/\varrho$ |
 | stress | the Proca stress |
 | source | zero |

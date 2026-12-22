@@ -31,7 +31,7 @@ is skew-Hermitian and satisfies $Y^{2}=2i\,Y$, with reduced polynomial $\eta^{2}
 
 ## Quaternion and Split-Quaternion Examples
 
-**Quaternions $\mathbb H$.** Take $x=e_x\in\operatorname{Im}\mathbb H=A^{-}$. Then $x^{2}=-1\in A^{+}$, reduced polynomial $\eta^{2}+1$, $\tau=0$, $\nu=1$, $\Delta=-4$, $N(x)=1$, $H(x)=1$, $P(x)=\operatorname{Sc}(x^{2})=-1$, $\mathrm{Kr}(x)=-1$. The element is regular and radial, the material null cone is empty, and the sphere orbit is $|x|=r$. On $A^{+}=\mathbb R$, $N$ and $H$ and $P$ coincide; the only idempotents are $0,1$; the positive cone is $\mathbb R_{\ge0}$.
+**Quaternions $\mathbb H$.** Take $x=\vec e_x\in\operatorname{Im}\mathbb H=A^{-}$. Then $x^{2}=-1\in A^{+}$, reduced polynomial $\eta^{2}+1$, $\tau=0$, $\nu=1$, $\Delta=-4$, $N(x)=1$, $H(x)=1$, $P(x)=\operatorname{Sc}(x^{2})=-1$, $\mathrm{Kr}(x)=-1$. The element is regular and radial, the material null cone is empty, and the sphere orbit is $|x|=r$. On $A^{+}=\mathbb R$, $N$ and $H$ and $P$ coincide; the only idempotents are $0,1$; the positive cone is $\mathbb R_{\ge0}$.
 
 **Split quaternions $M_2(\mathbb R)$ with the symplectic involution.** Let
 $$
@@ -41,21 +41,21 @@ Then $E_{\mathrm{nil}}^{2}=0$, $\operatorname{tr}E_{\mathrm{nil}}=0$, $\det E_{\
 
 ## Biquaternion Examples
 
-With the conventions of the biquaternion synthesis, $Q=Q_t e_t+\vec Q$, $N(Q)=Q_t^{2}+B^{2}$ with $B^{2}=\vec Q\cdot\vec Q$, $H(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2^{*})$, $P=\mathrm{Sc}(Q_1Q_2)$, $\mathrm{Kr}=\mathrm{Sc}(Q_1^{\natural}Q_2^{*})$, and $\tau=2\,\mathrm{Sc}$.
+With the conventions of the biquaternion synthesis, $\tilde Q=Q_te_t+\vec Q$, $N(\tilde Q)=Q_t^{2}+B^{2}$ with $B^{2}=\vec Q\cdot\vec Q$, $H(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$, $P=\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, $\mathrm{Kr}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})$, and $\tau=2\,\mathrm{Sc}$.
 
-**An informational element.** $X=2e_t+i e_z\in\mathbb B_\Psi$ has $\mathrm{Sc}(X)=2$, $N(X)=4-1=3$, $\tau=4$, and $\Delta=(2\,\mathrm{Sc})^{2}-4N=16-12=4=4|\vec s|^{2}$ with $\vec s=e_z$. It is regular and radial: $X^{2}=5e_t+4i e_z$ and the reduced polynomial $\eta^{2}-4\eta+3$ has roots $1$ and $3$. On $\mathbb B_\Psi$ one has $H(X)=P(X)=5$ and $\mathrm{Kr}(X)=N(X)=3$.
+**An informational element.** $\tilde Q=2e_t+i\vec e_z\in\mathbb B_\Psi$ has $\mathrm{Sc}(\tilde Q)=2$, $N(\tilde Q)=4-1=3$, $\tau=4$, and $\Delta=(2\,\mathrm{Sc})^{2}-4N=16-12=4=4|\vec q'|^{2}$ with $\vec q'=\vec e_z$. It is regular and radial: $\tilde Q^{2}=5e_t+4i\vec e_z$ and the reduced polynomial $\eta^{2}-4\eta+3$ has roots $1$ and $3$. On $\mathbb B_\Psi$ one has $H(\tilde Q)=P(\tilde Q)=5$ and $\mathrm{Kr}(\tilde Q)=N(\tilde Q)=3$.
 
-**A material null element.** $X=i e_t+e_z\in\mathbb B_\Phi$ has $p_{0}=1$, $\vec p=e_z$, $N(X)=-1+1=0$, $\tau=2i$, $\Delta=-4$, and $X^{2}=-2e_t+2i e_z\in\mathbb B_\Psi$ lies on the informational light cone: $N(X^{2})=4-4=0=N(X)^{2}$. Its rank-one idempotent is $\tilde\Pi(e_z)=\tfrac12(e_t-i e_z)$ and $X=2i\tilde\Pi(e_z)$. The central exchange gives $J(X)=iX=-e_t+i e_z\in\mathbb B_\Psi$ with $N(JX)=-N(X)=0$.
+**A material null element.** $\tilde Q=i e_t+\vec e_z\in\mathbb B_\Phi$ has $q'_{t}=1$, $\vec q=\vec e_z$, $N(\tilde Q)=-1+1=0$, $\tau=2i$, $\Delta=-4$, and $\tilde Q^{2}=-2e_t+2i\vec e_z\in\mathbb B_\Psi$ lies on the informational light cone: $N(\tilde Q^{2})=4-4=0=N(\tilde Q)^{2}$. Its rank-one idempotent is $\tilde Q_{\mathrm{id}}(\vec e_z)=\tfrac12(e_t-i\vec e_z)$ and $\tilde Q=2i\tilde Q_{\mathrm{id}}(\vec e_z)$. The central exchange gives $J(\tilde Q)=i\tilde Q=-e_t+i\vec e_z\in\mathbb B_\Psi$ with $N(J\tilde Q)=-N(\tilde Q)=0$.
 
-**A regular informational element and its exchange.** $X=2e_t+i e_z\in\mathbb B_\Psi$ has $N(X)=3$, $\Delta=4$, $X^{2}=5e_t+4i e_z$. Its exchange $J(X)=2i e_t-e_z\in\mathbb B_\Phi$ has $N(JX)=-4+1=-3=-N(X)$, $\mathrm{Sc}(JX)=2i$, $\tau(JX)=4i$, and $\Delta(JX)=(4i)^{2}-4(-3)=-16+12=-4=-\Delta(X)$; indeed $(JX)^{2}=-5e_t-4i e_z=-X^{2}$. The two inertias: $N$ restricted to $\mathbb B_\Psi$ has inertia $(1,3)$ and to $\mathbb B_\Phi$ has inertia $(3,1)$; $H$ on $\mathbb B_\Phi$ is positive definite.
+**A regular informational element and its exchange.** $\tilde Q=2e_t+i\vec e_z\in\mathbb B_\Psi$ has $N(\tilde Q)=3$, $\Delta=4$, $\tilde Q^{2}=5e_t+4i\vec e_z$. Its exchange $J(\tilde Q)=2i e_t-\vec e_z\in\mathbb B_\Phi$ has $N(J\tilde Q)=-4+1=-3=-N(\tilde Q)$, $\mathrm{Sc}(J\tilde Q)=2i$, $\tau(J\tilde Q)=4i$, and $\Delta(J\tilde Q)=(4i)^{2}-4(-3)=-16+12=-4=-\Delta(\tilde Q)$; indeed $(J\tilde Q)^{2}=-5e_t-4i\vec e_z=-\tilde Q^{2}$. The two inertias: $N$ restricted to $\mathbb B_\Psi$ has inertia $(1,3)$ and to $\mathbb B_\Phi$ has inertia $(3,1)$; $H$ on $\mathbb B_\Phi$ is positive definite.
 
-**A scalar material element.** $X=i e_t\in\mathbb B_\Phi$ has $N(X)=-1$, $\tau=2i$, $\Delta=(2i)^{2}-4(-1)=-4+4=0$: it is non-radial (double root $i$), on the central scalar line. Its exchange $J(e_t)=i e_t$ has $N(i e_t)=-1=-N(e_t)$; $e_t\in\mathbb B_\Psi$ has $N=1$ and $\Delta=0$.
+**A scalar material element.** $\tilde Q=i e_t\in\mathbb B_\Phi$ has $N(\tilde Q)=-1$, $\tau=2i$, $\Delta=(2i)^{2}-4(-1)=-4+4=0$: it is non-radial (double root $i$), on the central scalar line. Its exchange $J(e_t)=i e_t$ has $N(i e_t)=-1=-N(e_t)$; $e_t\in\mathbb B_\Psi$ has $N=1$ and $\Delta=0$.
 
-**A nilpotent outside the sectors.** $Q=e_x+i e_y\in\mathbb B$ has $Q_t=0$ and $B^{2}=1+i^{2}=0$, so $N(Q)=0$, and $Q^{2}=0$; it is a non-zero nilpotent of the full algebra, neither Hermitian nor anti-Hermitian, and a degenerate parameter ($N(Q)=0$) for the congruence. The non-zero nilpotents of the full algebra have empty fibre under $S$; the zero nilpotent has the whole square-zero cone as fibre, as in [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html).
+**A nilpotent outside the sectors.** $\tilde Q=\vec e_x+i\vec e_y\in\mathbb B$ has $Q_t=0$ and $B^{2}=1+i^{2}=0$, so $N(\tilde Q)=0$, and $\tilde Q^{2}=0$; it is a non-zero nilpotent of the full algebra, neither Hermitian nor anti-Hermitian, and a degenerate parameter ($N(\tilde Q)=0$) for the congruence. The non-zero nilpotents of the full algebra have empty fibre under $S$; the zero nilpotent has the whole square-zero cone as fibre, as in [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html).
 
-**A critical point of the squaring map.** At $X=e_x\in\mathbb B_\Phi$ (with $p_{0}=0$, $N(X)=1$) the differential $dS_{X}(H)=XH+HX$ kills $H=e_y$: $e_xe_y+e_ye_x=e_z-e_z=0$. Thus $X=e_x$ lies in the vector carrier $\{p_{0}=0\}$, part of the critical set $\{N=0\}\cup\{p_{0}=0\}$, even though $N(X)\ne0$.
+**A critical point of the squaring map.** At $\tilde Q=\vec e_x\in\mathbb B_\Phi$ (with $q'_{t}=0$, $N(\tilde Q)=1$) the differential $dS_{\tilde Q}(\tilde Q_2)=\tilde Q\tilde Q_2+\tilde Q_2\tilde Q$ kills $\tilde Q_2=\vec e_y$: $\vec e_x\vec e_y+\vec e_y\vec e_x=\vec e_z-\vec e_z=0$. Thus $\tilde Q=\vec e_x$ lies in the vector carrier $\{q'_{t}=0\}$, part of the critical set $\{N=0\}\cup\{q'_{t}=0\}$, even though $N(\tilde Q)\ne0$.
 
-**A point of the critical set on the null cone.** At $X=i e_t+e_z$ one has $N(X)=0$; the differential drops rank (the critical set contains the null cone), and $S$ maps the two sheets of the material null cone two-to-one onto the sheet $t<0$ of the informational light cone away from the vertex.
+**A point of the critical set on the null cone.** At $\tilde Q=i e_t+\vec e_z$ one has $N(\tilde Q)=0$; the differential drops rank (the critical set contains the null cone), and $S$ maps the two sheets of the material null cone two-to-one onto the sheet $q_t<0$ of the informational light cone away from the vertex.
 
 ## A Summary Table
 
@@ -65,13 +65,13 @@ With the conventions of the biquaternion synthesis, $Q=Q_t e_t+\vec Q$, $N(Q)=Q_
 | $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $M_2(\mathbb R)$, $\mathfrak{so}(2)$ | $-2$ | $0$ | $-4$ | regular, radial |
 | $J\in\mathfrak{so}(3)$ | $M_3(\mathbb R)$, $\mathfrak{so}(3)$ | $-2$ | $0$ | nonzero | regular, radial |
 | $K=J_2\oplus J_2$ | $M_4(\mathbb R)$, $\mathfrak{so}(4)$ | $-4$ | $0$ | $0$ | non-radial, regular |
-| $e_x$ | $\mathbb H$, $A^{-}$ | $1$ | $0$ | $-4$ | regular, radial |
+| $\vec e_x$ | $\mathbb H$, $A^{-}$ | $1$ | $0$ | $-4$ | regular, radial |
 | $E_{12}$ | $M_2(\mathbb R)$, $A^{-}$ | $0$ | $0$ | $0$ | non-zero nilpotent, null |
-| $2e_t+i e_z$ | $\mathbb B$, $\mathbb B_\Psi$ | $3$ | $4$ | $4$ | regular, radial |
-| $i e_t+e_z$ | $\mathbb B$, $\mathbb B_\Phi$ | $0$ | $2i$ | $-4$ | non-regular, radial, null |
+| $2e_t+i\vec e_z$ | $\mathbb B$, $\mathbb B_\Psi$ | $3$ | $4$ | $4$ | regular, radial |
+| $i e_t+\vec e_z$ | $\mathbb B$, $\mathbb B_\Phi$ | $0$ | $2i$ | $-4$ | non-regular, radial, null |
 | $i e_t$ | $\mathbb B$, $\mathbb B_\Phi$ | $-1$ | $2i$ | $0$ | regular, non-radial, scalar |
 | $e_t$ | $\mathbb B$, $\mathbb B_\Psi$ | $1$ | $2$ | $0$ | regular, non-radial, scalar |
-| $e_x+i e_y$ | $\mathbb B$, neither | $0$ | $0$ | $0$ | non-zero nilpotent |
+| $\vec e_x+i\vec e_y$ | $\mathbb B$, neither | $0$ | $0$ | $0$ | non-zero nilpotent |
 
 ## Summary
 
@@ -83,8 +83,8 @@ The examples show every phenomenon of the general synthesis: a non-trivial idemp
 | --- | --- |
 | $\tau$, $\nu$, $\Delta=\tau^{2}-4\nu$ | reduced coefficients and discriminant |
 | regular / radial | $N\ne0$ / $\Delta\ne0$ in the degree-two case |
-| $\tilde\Pi(\vec n)=\tfrac12(e_t-i\vec n)$ | rank-one Hermitian idempotent |
-| $e_x+i e_y$ | non-zero nilpotent of $\mathbb B$ outside the sectors |
+| $\tilde Q_{\mathrm{id}}(\vec n)=\tfrac12(e_t-i\vec n)$ | rank-one Hermitian idempotent |
+| $\vec e_x+i\vec e_y$ | non-zero nilpotent of $\mathbb B$ outside the sectors |
 
 ## Further Reading
 

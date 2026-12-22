@@ -220,7 +220,7 @@ The cone meets the null cone, and it meets it in the interior: the first idempot
 | $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = (Q_t - iQ_r)(Q_t + iQ_r)$ | The reduced norm, vanishing on the two idempotent lines |
 | $\mathbb{C}^{\times}\Pi_{\mathrm{id},++},\mathbb{C}^{\times}\Pi_{\mathrm{id},--}$ | The two idempotent lines, the components of the null cone |
 | $\mathcal{O}=\{h_{0}+h_{2}i\vec u_{\mathrm r}:h_{0},h_{2}\ge0\}$ | The split-complex orthant, the multiplicative core of the cone |
-| $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}$ | The positive definite form, the Euclidean norm and the self-duality |
+| $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}$ | The positive definite form, the Euclidean norm and the self-duality |
 | $u=1+i+i\vec u_{\mathrm r}-\vec u_{\mathrm r}$ | The order unit, whose order interval is the cube |
 | $\lVert \breve Q\rVert_u = \max(\lvert q_t\rvert, \lvert q'_t\rvert, \lvert q'_r\rvert, \lvert q_r\rvert)$ | The order-unit norm, the maximum norm of the coordinates |
 | $\digamma_{\mathrm{map}}(\breve Q) = (Q_+, Q_-) = (Q_t - iQ_r, Q_t + iQ_r)$ | The isomorphism with $\mathbb{C}\oplus\mathbb{C}$, in which $\mathcal{C}_{+}$ is simplicial |

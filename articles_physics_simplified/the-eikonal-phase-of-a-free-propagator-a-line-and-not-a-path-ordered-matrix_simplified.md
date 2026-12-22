@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;W_{\mathrm{free}}=e^{ip\cdot x}\in\mathrm{U}(1)
 \qquad\text{against}\qquad
-W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\imath\mathrm dx_{\imath}\right)\in\mathrm{SU}(3).\;}
+W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_{\imath}\mathrm dx_{\imath}\right)\in\mathrm{SU}(3).\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -27,7 +27,7 @@ action $p\cdot(x-y)$ is linear. The result is a phase and a direction.
 ### 2. Path ordering needs non-commuting factors
 
 A Wilson line is ordered because the gluon field at different points does not commute with itself. With one factor,
-or with no field at all, the product is ordered vacuously. Here $A_\imath=0$ and $g_s=0$, so the line is $1$.
+or with no field at all, the product is ordered vacuously. Here $A_{\imath}=0$ and $g_s=0$, so the line is $1$.
 
 ### 3. The dimension count is the content
 

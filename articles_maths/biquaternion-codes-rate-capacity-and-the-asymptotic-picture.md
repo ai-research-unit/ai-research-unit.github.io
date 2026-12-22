@@ -6,6 +6,8 @@ A binary Peirce alphabet is the classical shadow of the two primitive idempotent
 
 The measurement and accessible-information conventions are those of *Biquaternion Measurements* and *Biquaternion Accessible Information*. Entropies are in bits when logarithms are base $2$, and in nats when they are natural.
 
+The general finite-dimensional counterpart is [Codes on an Informational Sector: Rate, Capacity and the Asymptotic Picture](codes-on-an-informational-sector-rate-capacity-and-the-asymptotic-picture.html).
+
 ## Block Codes over the Peirce Alphabet
 
 **Definition.** A binary block code of length $n$ is a subset $\mathcal C\subseteq\{0,1\}^n$ of size $M=|\mathcal C|$. Its **rate** is
@@ -185,3 +187,4 @@ The binary Peirce alphabet supports block codes with rate $R=(\log_2M)/n$ and mi
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Channels in Kraus and Stinespring form.
 - [Rate, Capacity and the Asymptotics of Codes](rate-capacity-and-the-asymptotics-of-codes.html). The general Part III treatment.
 - [Biquaternion Method of Types and the Counting of Errors](biquaternion-method-of-types-and-the-counting-of-errors.html). Type counting and error exponents.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

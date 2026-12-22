@@ -67,7 +67,7 @@ states.
 **The vector.**
 
 $$
-A_\imath(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+A_{\imath}(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
 \sum_\lambda\left(a_{k,\lambda}\epsilon_{\imath,\lambda}e^{ikx}
 +a_{k,\lambda}^\dagger\epsilon_{\imath,\lambda}^*e^{-ikx}\right).
 $$
@@ -212,7 +212,7 @@ The quantised fields have the four propagators:
 | field | the propagator |
 |---|---|
 | Klein–Gordon | $i/(k^2-m^2+i\epsilon)$ |
-| Dirac | $i/(\mathbf{g}_\imath p_\imath-m+i\epsilon)$ |
+| Dirac | $i/(\mathbf{g}_{\imath} p_{\imath}-m+i\epsilon)$ |
 | Maxwell | the transverse part divided by $k^2$ |
 | Proca | the transverse part divided by $k^2-m^2$ |
 
@@ -264,7 +264,7 @@ is the boundary dependence. The regulator rung states the details.
 
 **The photon's two.** $k^{2}=0$ is the masslessness; $k\cdot\epsilon=0$ is the Lorenz condition, removing one of the four components of $\epsilon$ and leaving three; the residual gauge transformation $\epsilon\mapsto\epsilon+ik$ identifies one further direction. Two remain. The three removals are a first-class pair and a gauge choice, and the little group of a null momentum, $E(2)$, is where the two-dimensional representation lives.
 
-**The fermion's two.** The Dirac equation is four equations for four components, but $i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ has eigenvalues $\pm m$ on shell and hence rank two, so the solution space is two-dimensional — the two spin projections. The massless case also gives two, because $E(2)$ carries a two-dimensional spin-$\tfrac12$ representation: the one place where massive and massless counts agree.
+**The fermion's two.** The Dirac equation is four equations for four components, but $i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ has eigenvalues $\pm m$ on shell and hence rank two, so the solution space is two-dimensional — the two spin projections. The massless case also gives two, because $E(2)$ carries a two-dimensional spin-$\tfrac12$ representation: the one place where massive and massless counts agree.
 
 **The scalar's two.** The Klein–Gordon equation is second order, so its solution space at fixed momentum is two-dimensional; for a complex scalar those two real dimensions are particle and antiparticle.
 

@@ -16,7 +16,7 @@
 For a probe of mass $m$, position $x_{\imath}(\tau)$, velocity $u_{\imath}=dx_{\imath}/d\tau$, and colour charge $Q_{a}$ in the adjoint of $SU(3)_c$,
 
 $$
-\boxed{\;m\frac{du_{\imath}}{d\tau}=g_{s}\sum_{a}\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}Q_{a}u_{\jmath},
+\boxed{\;m\frac{du_{\imath}}{d\tau}=g_{s}\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}Q_{a}u_{\jmath},
 \qquad
 \frac{dQ_{a}}{d\tau}=-g_{s}\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath}u_{\imath}A_{b,\imath}Q_{c}.\;}
 $$
@@ -40,7 +40,7 @@ because $f_{abc}$ is antisymmetric in $a,c$. The colour charge rotates, but its 
 
 **The force is a contraction, not a commutator.** The probe's charge is a vector, so the force is the pairing $F_a Q_{a}$. This is the difference from the primordial fluid, where the charge is a matrix and the only canonical bilinear is the commutator. The Wong equation is the vector-charge limit; the matrix-valued charge's force is [The Primordial Force Law](the-primordial-force-law-and-the-two-wong-terms.html)'s commutator. The two are not the same equation, and the corpus keeps them apart.
 
-**The trajectory is a probe's.** The background $A_\imath$ is not evolved. The probe's current is not the source of the background; the backreaction is dropped. That is the definition of a test particle, and it is the reason the equations are solvable: the force is a prescribed field, and the precession is a prescribed connection.
+**The trajectory is a probe's.** The background $A_{\imath}$ is not evolved. The probe's current is not the source of the background; the backreaction is dropped. That is the definition of a test particle, and it is the reason the equations are solvable: the force is a prescribed field, and the precession is a prescribed connection.
 
 ## The Probe Approximation
 

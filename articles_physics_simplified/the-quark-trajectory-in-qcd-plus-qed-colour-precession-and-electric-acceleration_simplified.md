@@ -9,9 +9,9 @@
 
 ### 1. The two equations
 $$
-\frac{dp_{\imath}}{d\tau}=eQ_fF_{\imath\jmath}\dot x_\jmath+g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath,
+\frac{dp_{\imath}}{d\tau}=eQ_fF_{\imath\jmath}\dot x_{\jmath}+g_sQ_{a}G_{a,\imath\jmath}\dot x_{\jmath},
 \qquad
-\frac{dQ_{a}}{d\tau}+g_sf_{abc}\dot x_\imath G_{b,\imath}Q_{c}=0,
+\frac{dQ_{a}}{d\tau}+g_sf_{abc}\dot x_{\imath} G_{b,\imath}Q_{c}=0,
 $$
 with $Q_f=+\tfrac23$ or $-\tfrac13$, and
 $$
@@ -72,7 +72,7 @@ The full article works through the static-field example, compares colour precess
 A quark's momentum obeys the sum of the Lorentz force with constant electric charge $Q_f$ and the Wong colour force. Its colour charge is parallel-transported in the adjoint along the worldline, with conserved norm because $f_{abc}$ is antisymmetric. In a static colour potential the colour charge precesses at a rate proportional to $g_s\phi$; in the abelian limit it freezes. Electric acceleration is $eQ_f\mathbf E/m_f$ non-relativistically, with up-type quarks accelerating in the field direction and down-type opposite. The photon never rotates colour and the gluon never changes electric charge.
 
 ## The One-Sentence Version
-A quark accelerates under $eQ_fF_{\imath\jmath}\dot x_\jmath+g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath$ while its colour charge precesses with conserved norm and its electric charge stays constant.
+A quark accelerates under $eQ_fF_{\imath\jmath}\dot x_{\jmath}+g_sQ_{a}G_{a,\imath\jmath}\dot x_{\jmath}$ while its colour charge precesses with conserved norm and its electric charge stays constant.
 
 ## What This Simplification Omits
 The biquaternion form, the relativistic solutions in constant fields, the time-scale remarks, and the comparison with colour-singlet bound states are compressed. The full article includes the explicit precession equation and the checks.

@@ -20,7 +20,7 @@ $$
 $$
 with
 $$
-G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_sf_{abc}G_{b,\imath} G_{c,\jmath},
+G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath} G_{c,\jmath},
 \qquad \tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}.
 $$
 

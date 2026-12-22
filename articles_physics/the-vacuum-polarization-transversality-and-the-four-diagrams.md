@@ -29,7 +29,7 @@ $$
 q_{\imath}\Sigma_{\imath\jmath,ab}(q)=0 ,
 $$
 
-and applying $q_\imath$ to the decomposition gives $q_{\jmath}q^{2}\Sigma_{\mathrm{long}}=0$, so $\Sigma_{\mathrm{long}}=0$ for $q^{2}\neq0$. The whole one-loop self-energy is therefore one function of one variable:
+and applying $q_{\imath}$ to the decomposition gives $q_{\jmath}q^{2}\Sigma_{\mathrm{long}}=0$, so $\Sigma_{\mathrm{long}}=0$ for $q^{2}\neq0$. The whole one-loop self-energy is therefore one function of one variable:
 
 $$
 \boxed{\;\Sigma_{\imath\jmath,ab}(q)=\delta_{ab}\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Sigma(q^{2})\;}

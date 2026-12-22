@@ -28,7 +28,7 @@ $$
 \mathcal L_{\mathrm{free}}
 =-\frac14\sum_{A=1}^8G_{A,\imath\jmath}G_{A,\imath\jmath}-\frac14F^2_{\imath\jmath}
 -\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
-+\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath}
++\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_{\imath} Z_{\imath}
 +\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$

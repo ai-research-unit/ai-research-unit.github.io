@@ -23,8 +23,8 @@ The content is an input: nothing here selects it.
 | Field | Multiplicity | Colour | Charge | Mass |
 |---|---|---|---|---|
 | $G_{a,\imath}$ | $8$ | $\mathbf8$ | $0$ | $0$ |
-| $A_\imath$ | $1$ | $\mathbf1$ | $0$ | $0$ |
-| $Z_\imath$ | $1$ | $\mathbf1$ | $0$ | $M_Z$ |
+| $A_{\imath}$ | $1$ | $\mathbf1$ | $0$ | $0$ |
+| $Z_{\imath}$ | $1$ | $\mathbf1$ | $0$ | $M_Z$ |
 | $W_{+,\imath}$, $W_{-,\imath}$ | $2$ | $\mathbf1$ | $\pm1$ | $M_W$ |
 
 Twelve and not eleven because the eight gluons are the adjoint of $\mathrm{SU}(3)_c$ and the photon, the $Z$ and the charged pair are four real fields: eight plus four is twelve. Four fields and eleven names is the same count: before the rotation there are four fields $W_1,W_2,W_3,B$, after it four fields $W_+,W_-,Z,A$ — the rotation is orthogonal on the neutral pair and unitary on the charged pair, hence invertible, and the number is four on both sides.

@@ -104,7 +104,7 @@ and the plasma reduces to the pure photon gas. At $T\sim m_e$ the transition is 
 
 **Threshold continuity.** As $T$ crosses $m_e$ the pressure and energy interpolate smoothly; no phase transition, only the change in effective degrees of freedom. $g_*$ drops from $11/2$ to $2$ as $T$ decreases through $m_e$.
 
-**Absence checks.** No neutrino component ($g_\jmath=0$); no weak bosons; no Higgs/scalar; no weak freeze-out or beta decay. The only active electromagnetic charge carriers at $m_e\ll T\ll m_\mu$ are $e_{\pm}$; at higher $T$, muons, then hadrons/QGP.
+**Absence checks.** No neutrino component ($g_{\jmath}=0$); no weak bosons; no Higgs/scalar; no weak freeze-out or beta decay. The only active electromagnetic charge carriers at $m_e\ll T\ll m_\mu$ are $e_{\pm}$; at higher $T$, muons, then hadrons/QGP.
 
 ## Summary
 

@@ -12,7 +12,7 @@ Every claim is either proved or stated as a definition. Complex analysis is assu
 
 Every numerical value displayed below was recomputed in double precision.
 
-**Notation.** A reduced biquaternion is written $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$ and $(i\vec u_{\mathrm r})^{2}=1$. The bar is $\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the norm is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$.
+**Notation.** A reduced biquaternion is written $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$ and $(i\vec u_{\mathrm r})^{2}=1$. The bar is $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the norm is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$.
 
 ## The Spectral Setting
 
@@ -38,7 +38,7 @@ $$
 \bigl(Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}\bigr)\bigl(Q_{2+}\Pi_{\mathrm{id},++}+Q_{2-}\Pi_{\mathrm{id},--}\bigr)
 =Q_+Q_{2+}\Pi_{\mathrm{id},++}+Q_-Q_{2-}\Pi_{\mathrm{id},--},
 $$
-and the reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_1\lambda_2$. The bar is $\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the squared Euclidean norm is $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$.
+and the reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_1\lambda_2$. The bar is $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the squared Euclidean norm is $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$.
 
 ### The Regimes
 
@@ -579,13 +579,13 @@ $$
 On the future cone $q_t > \lvert q'_r\rvert$ both eigenvalues are positive, and the principal logarithm is the split-complex logarithm
 
 $$
-\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r^{2}) + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
+\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r{}^{2}) + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
 $$
 
 Outside the future cone the reduced biquaternion logarithm still exists as long as the element is invertible, but it is complex-valued and is not the split-complex real logarithm; on the past cone both eigenvalues are negative and the principal logarithm is
 
 $$
-\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r^{2}) + i\pi + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
+\log(q_t + iq'_r\vec u_{\mathrm r}) = \frac{1}{2}\ln(q_t^{2} - q'_r{}^{2}) + i\pi + \frac{1}{2}i\vec u_{\mathrm r}\ln\frac{q_t + q'_r}{q_t - q'_r}.
 $$
 
 The trigonometric functions on the split-complex plane remain trigonometric in both real variables, and the hyperbolic functions remain hyperbolic:
@@ -705,7 +705,7 @@ The table compares the elementary functions across the three algebras; in the bi
 | $Q_+$, $Q_-$ | the eigenvalues $\lambda_1=Q_+$, $\lambda_2=Q_-$, read also as idempotent coordinates |
 | $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$ | the central idempotents, $\breve Q=\lambda_1\Pi_{\mathrm{id},++}+\lambda_2\Pi_{\mathrm{id},--}$ |
 | $\lambda_1,\lambda_2$ | the eigenvalues, $\lambda_1=Q_+$, $\lambda_2=Q_-$ |
-| $\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$ | the bar |
+| $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$ | the bar |
 | $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$ | the reduced norm |
 | $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$ | the squared Euclidean norm |
 | $\breve Q_{\log} = Q_{\log t} + Q_{\log r}\vec u_{\mathrm r}$ | a logarithm, with $Q_{\log t} = q_{\log t} + iq'_{\log t} = \ln\varrho + i\alpha$ and $Q_{\log r} = q_{\log r} + iq'_{\log r} = \theta_{\mathrm{bst}} + i\beta$ |

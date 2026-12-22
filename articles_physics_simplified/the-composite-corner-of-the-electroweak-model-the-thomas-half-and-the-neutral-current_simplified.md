@@ -10,7 +10,7 @@
 1. **Composite spin:** total spin transforms under boosts with a Wigner rotation, so the Thomas half $1/2$ in the non-relativistic spin–orbit term is kinematic and independent of internal structure.
 2. **Form factors:** internal charged constituents modify $g$, magnetic moment, charge radius and polarizability, but not the coefficient of the Thomas term.
 3. **Neutral composite:** net electric charge can be zero while magnetic moment and polarizability remain nonzero; the electromagnetic interaction is encoded in form factors.
-4. **Neutral current:** the $Z$ coupling for a spin-1/2 composite has the form $\frac{g}{2\cos\theta_W}\sum_\imath\varepsilon_\imath Z_\imath(g_V\bar\psi\mathbf{g}_\imath\psi+g_A\bar\psi\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\psi)$, with effective $g_V,g_A$ from constituents; it is parity-violating and short-ranged, not a Thomas term.
+4. **Neutral current:** the $Z$ coupling for a spin-1/2 composite has the form $\frac{g}{2\cos\theta_W}\sum_{\imath}\varepsilon_{\imath} Z_{\imath}(g_V\bar\psi\mathbf{g}_{\imath}\psi+g_A\bar\psi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\psi)$, with effective $g_V,g_A$ from constituents; it is parity-violating and short-ranged, not a Thomas term.
 5. **No colour composites:** colour is not gauged, so no colour binding or colour-confined bound states exist; quark colour multiplicity is only a degeneracy.
 
 ## Preserved Numbers and Qualifications
@@ -27,7 +27,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | the Thomas half multiplies the electromagnetic spin–orbit coupling; the neutral-current term is a contact/vector coupling with no $1/c^2$ Thomas coefficient. | preserved relation |
 | A composite particle's total spin is the sum of constituent spins and orbital angular momentum; under a Lorentz boost the spin transforms with the Wigner rotation, and the Thomas precession of the composite spin is the same kinematic effect as for an elementary Dirac particle. | preserved relation |
-| The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_\imath(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$. | preserved relation |
+| The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_{\imath}(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

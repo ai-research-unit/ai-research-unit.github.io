@@ -9,9 +9,9 @@
 
 ### 1. The photon as probe
 $$
-J_{\mathrm{em},\imath}=\sum_fQ_f\bar q_f\mathbf{g}_\imath q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha,
+J_{\mathrm{em},\imath}=\sum_fQ_f\bar q_f\mathbf{g}_{\imath} q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha,
 \qquad
-\mathcal L_{\mathrm{int}}=-eA_\imath J_{\mathrm{em},\imath}.
+\mathcal L_{\mathrm{int}}=-eA_{\imath} J_{\mathrm{em},\imath}.
 $$
 There is no $Z$ or $W$ exchange and no neutrino probe: the structure functions are purely electromagnetic, coupling through $Q_f^2$ in the cross-section. At high $Q$, $2\pi\alpha_u(Q)$ is small and $\alpha_s(Q)\ll1$ thanks to $b_0=7$.
 
@@ -32,12 +32,12 @@ Gauge-invariant bilinears need a Wilson line:
 $$
 \mathcal O_\Gamma(x,y)=\bar q_f(x)\Gamma\mathcal W(x,y)q_f(y),
 \qquad
-\mathcal W(x,y)=\mathcal P\exp\!\left[i\int_y^x dz_{\imath}\left(g_sT_{a}G_{a,\imath}+eQ_fA_\imath\right)\right].
+\mathcal W(x,y)=\mathcal P\exp\!\left[i\int_y^x dz_{\imath}\left(g_sT_{a}G_{a,\imath}+eQ_fA_{\imath}\right)\right].
 $$
 The quark PDF is the matrix element of this bilinear with a light-like Wilson line:
 $$
 f_{q/H}(x,\mu)=\int\frac{d\xi_{-}}{4\pi}e^{-ixP_{+}\xi_{-}}
-\langle H(P)|\bar q(\xi_{-})\Bigl(i\sum_\imath n_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}\Bigr)\mathcal W(\xi_{-},0)q(0)|H(P)\rangle.
+\langle H(P)|\bar q(\xi_{-})\Bigl(i\sum_{\imath} n_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\Bigr)\mathcal W(\xi_{-},0)q(0)|H(P)\rangle.
 $$
 Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour and electric contributions (the latter suppressed by $2\pi\alpha_u$). For operators of nonzero electric charge the electromagnetic phase is required.
 
@@ -59,7 +59,7 @@ The full article writes the electromagnetic current, derives the need for the Wi
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The photon interacts through the electromagnetic current $J_{\imath}=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\imath\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\imath q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT_{a}G_{a,\imath} dz_{\imath}]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.
+**Derivation snapshot.** The photon interacts through the electromagnetic current $J_{\imath}=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_{\imath}\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_{\imath} q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT_{a}G_{a,\imath} dz_{\imath}]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.
 
 **Counting check.** At short distance the hard coefficients are small because $\alpha_s\to0$; the parton densities are gauge-invariant because they include a colour Wilson line. The photon couples through $eQ_\psi$ and there is no weak boson exchange.
 

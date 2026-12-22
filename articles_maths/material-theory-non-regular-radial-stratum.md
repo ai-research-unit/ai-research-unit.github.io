@@ -4,10 +4,10 @@
 
 The non-regular radial stratum is the material null cone with its apex removed:
 $$
-\Sigma_{01}=\{X=ip_0e_t+\vec p\in\mathbb{B}_\Phi:\ N(X)=0,\ \vec p\neq0\}
-=\{X:\ p_0^2=|\vec p|^2,\ \vec p\neq0\}.
+\Sigma_{01}=\{\tilde Q=iq'_te_t+\vec q\in\mathbb{B}_\Phi:\ N(\tilde Q)=0,\ \vec q\neq0\}
+=\{\tilde Q:\ q'_t{}^2=|\vec q|^2,\ \vec q\neq0\}.
 $$
-It has real dimension three and two connected components, the future sheet $p_0=|\vec p|>0$ and the past sheet $p_0=-|\vec p|<0$, each homeomorphic to $\mathbb{R}_{>0}\times S^2$.
+It has real dimension three and two connected components, the future sheet $q'_t=|\vec q|>0$ and the past sheet $q'_t=-|\vec q|<0$, each homeomorphic to $\mathbb{R}_{>0}\times S^2$.
 
 The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 
@@ -23,21 +23,21 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## The Idempotent Form
 
-For $X=ip_0e_t+\vec p$ on the cone with $\vec p\neq0$, put $\vec n=\vec p/p_0\in S^2$. Then $p_0=\pm|\vec p|$ and $\vec p=p_0\vec n$, so
+For $\tilde Q=iq'_te_t+\vec q$ on the cone with $\vec q\neq0$, put $\vec n=\vec q/q'_t\in S^2$. Then $q'_t=\pm|\vec q|$ and $\vec q=q'_t\vec n$, so
 $$
-X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),
+\tilde Q=2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n),
 \qquad
 \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n).
 $$
-The idempotent $\tilde\Pi_{\mathrm{id},--}$ satisfies $\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$ and $N(\tilde\Pi_{\mathrm{id},--})=0$; it is rank one and Hermitian. The two sheets differ by the sign of $p_0$, and $\vec n$ runs over $S^2$.
+The idempotent $\tilde\Pi_{\mathrm{id},--}$ satisfies $\tilde\Pi_{\mathrm{id},--}^2=\tilde\Pi_{\mathrm{id},--}$ and $N(\tilde\Pi_{\mathrm{id},--})=0$; it is rank one and Hermitian. The two sheets differ by the sign of $q'_t$, and $\vec n$ runs over $S^2$.
 
 ## The Pure Stratum Is Absent
 
-On the full complex algebra the zero-divisor cone has a pure stratum $Q_t=0$, consisting of square-zero elements. On the material slice $Q_t=ip_0$, so $Q_t=0$ forces $p_0=0$, and then $N(X)=|\vec p|^2$; the equation $N=0$ forces $\vec p=0$. Hence the pure stratum meets the slice only at the origin, and every non-zero material zero divisor is of idempotent type. There is no non-zero square-zero material element.
+On the full complex algebra the zero-divisor cone has a pure stratum $Q_t=0$, consisting of square-zero elements. On the material slice $Q_t=iq'_t$, so $Q_t=0$ forces $q'_t=0$, and then $N(\tilde Q)=|\vec q|^2$; the equation $N=0$ forces $\vec q=0$. Hence the pure stratum meets the slice only at the origin, and every non-zero material zero divisor is of idempotent type. There is no non-zero square-zero material element.
 
 ## Annihilators and Rank
 
-For $X\in\Sigma_{01}$ the left and right annihilators are distinct complex planes with two-sided intersection $\mathbb{C}X^{\natural}$. The element has rank one in the matrix image and $N(X)=0$; it is not invertible. The congruence action with $|N(Q)|=1$ preserves each sheet and is transitive on it; the induced action on the direction sphere is the Möbius action of $\mathrm{PSL}_2(\mathbb{C})$. Thus each sheet is a single orbit.
+For $\tilde Q\in\Sigma_{01}$ the left and right annihilators are distinct complex planes with two-sided intersection $\mathbb{C}\tilde Q^{\natural}$. The element has rank one in the matrix image and $N(\tilde Q)=0$; it is not invertible. The congruence action with $|N(\tilde Q)|=1$ preserves each sheet and is transitive on it; the induced action on the direction sphere is the Möbius action of $\mathrm{PSL}_2(\mathbb{C})$. Thus each sheet is a single orbit.
 
 ## Limits
 
@@ -45,7 +45,7 @@ The article treats the cone as an algebraic set. It does not interpret the sheet
 
 ## Summary
 
-$\Sigma_{01}$ is the material null cone minus its apex, of dimension three and two sheets $\mathbb{R}_{>0}\times S^2$. Every point is $2ip_0$ times the rank-one Hermitian idempotent $\tfrac12(e_t-i\vec n)$, has $N=0$, is a zero divisor of rank one, and has two-sided annihilator $\mathbb{C}X^{\natural}$. The slice contains no non-zero square-zero element.
+$\Sigma_{01}$ is the material null cone minus its apex, of dimension three and two sheets $\mathbb{R}_{>0}\times S^2$. Every point is $2iq'_t$ times the rank-one Hermitian idempotent $\tfrac12(e_t-i\vec n)$, has $N=0$, is a zero divisor of rank one, and has two-sided annihilator $\mathbb{C}\tilde Q^{\natural}$. The slice contains no non-zero square-zero element.
 
 ## Summary of Notation
 

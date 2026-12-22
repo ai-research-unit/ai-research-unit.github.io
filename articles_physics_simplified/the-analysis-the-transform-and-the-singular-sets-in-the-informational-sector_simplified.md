@@ -11,7 +11,7 @@
 
 ### 1. The derivative
 
-$\tilde\nabla_\Psi=\sum_{\imath}e_{\imath}\partial/\partial S_\imath$ is an element, and
+$\tilde\nabla_\Psi=\sum_{\imath}e_{\imath}\partial/\partial S_{\imath}$ is an element, and
 
 $$
 \Box_\Psi=\tilde\nabla_\Psi(\tilde\nabla_\Psi)^{\natural}

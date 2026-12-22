@@ -155,7 +155,7 @@ simplification, stated as a number and not as a hope.
 The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:
 
 $$
-\partial_\imath j^{5}_\imath=\frac{\alpha_u}{2}F\tilde F+2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
+\partial_{\imath} j^{5}_{\imath}=\frac{\alpha_u}{2}F\tilde F+2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
 **The divergence's coefficient, in numbers.** With $e^{2}=\alpha_u$ the anomaly coefficient is
@@ -180,7 +180,7 @@ Goldberger–Treiman relation is the algebra's textbook consequence: $g_Am_N=f_\
 $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}=1.298\times10^{-42}$ agree to about two per cent. The
 relation is quoted as the algebra's illustration and not as the model's content: the model has one species and no pion.
 
-**The vector-axial commutator.** $[Q,j^{5}_\imath]=0$ in the abelian case at equal time, because the vector charge
+**The vector-axial commutator.** $[Q,j^{5}_{\imath}]=0$ in the abelian case at equal time, because the vector charge
 commutes with the axial current's density. The vanishing is the statement that the vector symmetry does not rotate the
 axial one, and it is the abelian case's simplification again: the two currents are separate bilinears, and the vector
 charge sees only the vector combination.
@@ -232,14 +232,14 @@ gradient: the fluid slot's identity, read as an operator identity. It is exact f
 identity for the Dirac field, where the velocity is the boost's direction.
 
 **Base-valued versus internal.** The velocity in the display is a vector of the base: one tangent vector at each point,
-differentiable along itself. The object $U^{\natural}\partial_\imath U$ is not: it is an algebra element at each point,
+differentiable along itself. The object $U^{\natural}\partial_{\imath} U$ is not: it is an algebra element at each point,
 one per base direction, and it is a connection rather than a velocity. In the abelian case the two coincide up to the
 factor $2\pi i$, because a $U(1)$ connection is a pure gradient and a pure gradient is a one-form; that coincidence is
 why the abelian fluid has a velocity and the non-abelian matrix fluid has only a balance. The polar chart is the case in
 which the internal object collapses to a base vector, and the collapse is the abelian simplification in its fluid form.
 
 **Gauge invariance, in one line.** Under $\varsigma\mapsto\varsigma+e\chi$ and
-$A_\imath\mapsto A_\imath+\partial_\imath\chi$, the combination moves by $e\partial_\imath\chi-e\partial_\imath\chi=0$. The
+$A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\chi$, the combination moves by $e\partial_{\imath}\chi-e\partial_{\imath}\chi=0$. The
 velocity is therefore gauge invariant, and the phase is not; the phase's only gauge-invariant content is its gradient
 modulo the connection. A closed loop in space encloses a phase winding of $2\pi$ per flux quantum $1/e$; for the
 electron that quantum is $1/e=29.3$.
@@ -309,7 +309,7 @@ non-abelian coefficient to the loop articles.
 9. The axial coefficient. $e^{2}/2=\alpha_u/2=5.81\times10^{-4}$.
 10. The mass term. The coefficient is
     $3.34\times10^{-23}$ for the electron, twice its mass.
-11. The vector-axial bracket. $[Q,j^{5}_\imath]=0$ at equal time.
+11. The vector-axial bracket. $[Q,j^{5}_{\imath}]=0$ at equal time.
 12. The polar density. $\rho_Q=e n$ with $n=\tilde{Ξ}^{\natural}\tilde{Ξ}$.
 13. The phase bracket. $[\varsigma,n]=\frac{i}{2\pi}\delta^{3}$; $[Q,\varsigma]=-ie$.
 14. The London depth. $\lambda=1/\omega_p=4.44\times10^{26}$ at $n=5.65\times10^{-75}$.
@@ -333,7 +333,7 @@ is one.
 |---|---|
 | $Q$ | the vector charge |
 | $j_0,j_k$ | the charge density and current |
-| $j^{5}_\imath$ | the axial current |
+| $j^{5}_{\imath}$ | the axial current |
 | $S_k$ | the Schwinger term, the c-number in the equal-time commutator |
 | $n$ | $\tilde{Ξ}^{\natural}\tilde{Ξ}$, the number density |
 | $\varsigma$ | the phase, the velocity's potential |

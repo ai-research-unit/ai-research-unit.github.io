@@ -131,4 +131,4 @@ $M_n(\mathbb{C})$ has no proper nonzero two-sided ideal, and its centre is $\mat
 - [The Matrix Algebra $M_n(\mathbb{C})$](the-matrix-algebra-mnc.html), for the centre, the simplicity and the singular set.
 - [The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$](the-peirce-decomposition-and-the-corner-recursion-of-mnc.html), for the corners and the warning that a sum of corners is not a sum of ideals.
 - [The Peirce Basis and the Corners](the-peirce-basis-in-n-dimensions.html), for the frame group that inner automorphisms exhaust.
-- [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the two columns at $n=2$.
+- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the two columns at $n=2$.

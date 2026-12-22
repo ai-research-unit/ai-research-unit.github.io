@@ -86,7 +86,7 @@ Conversely, the gauge identity, locality and the stated field content force the 
 
 The bosonic electroweak model is defined by the following axioms:
 
-1. **Gauge group.** The local gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, with three $\mathrm{SU}(2)_L$ connections $W_{a,\imath}$ and one hypercharge connection $B_\imath$.
+1. **Gauge group.** The local gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, with three $\mathrm{SU}(2)_L$ connections $W_{a,\imath}$ and one hypercharge connection $B_{\imath}$.
 2. **Scalar representation.** There is one complex scalar doublet $H$ in the fundamental of $\mathrm{SU}(2)_L$ with hypercharge $Y_{\mathrm{hch}}=\tfrac12$. There are no other scalar fields.
 3. **Locality and dimension.** The Lagrangian is local and contains operators of mass dimension at most four. It is Lorentz invariant and Hermitian.
 4. **Parameters.** There are four independent parameters: $g$, $g_{\mathrm Y}$, $\mu^2$ and $\lambda$, or equivalently $g$, $g_{\mathrm Y}$, $v$ and $m_h$ after the tadpole condition.

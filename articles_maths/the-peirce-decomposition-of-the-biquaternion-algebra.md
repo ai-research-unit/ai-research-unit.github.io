@@ -6,9 +6,6 @@ The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ h
 
 $$
 \tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
-\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t},
-,\qquad 
 \tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\qquad
 \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
 \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t},
@@ -32,9 +29,6 @@ The article defines the family and the four lines, proves that each line is one-
 
 $$
 \tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++},\qquad
-\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
-\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t}.
-,\qquad 
 \tilde\Pi_{\mathrm{id},--}^{2}=\tilde\Pi_{\mathrm{id},--},\qquad
 \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
 \tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t}.
@@ -185,7 +179,7 @@ So the operation that carries one value of an element into the other is the anti
 
 $$
 \vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},++}\vec u_{\mathrm r}=- i\tilde\Pi_{\mathrm{id},++},
-,\qquad 
+\qquad
 \vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\vec u_{\mathrm r}=+ i\tilde\Pi_{\mathrm{id},--},
 $$
 
@@ -239,6 +233,20 @@ $$
 
 because $i\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},\varsigma}=\varsigma\tilde\Pi_{\mathrm{id},\varsigma}$ on the left and $\tilde\Pi_{\mathrm{id},\varsigma'}i\vec u_{\mathrm r}=\varsigma'\tilde\Pi_{\mathrm{id},\varsigma'}$ on the right. So the index pair is exactly the pair of eigenvalues of the two multipliers, and in the weights of the rotor group the corner carries $\lambda_L=\tfrac{\varsigma}{2}$ and $\lambda_R=\tfrac{\varsigma'}{2}$, with the conjugation reading their difference $\tfrac{\varsigma-\varsigma'}{2}$. **The parity $st$ is the sign of that difference:** the diagonal corners carry the weight $0$ and the mixed ones $\pm1$. This is the reason the decomposition is a spectral decomposition of the algebra and not only a block decomposition, and it is worked out unit by unit, with the two one-sided readings, in [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
 
+## The Factorisation of the Non-Pure Zero Divisors
+
+**Theorem.** Every non-pure zero divisor of the plain product is a scalar multiple of a product of two nilpotents. More precisely, let $\tilde Q$ be a non-pure zero divisor and $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ its idempotent. Then the mixed corners contain elements
+$$
+u\in\tilde Q_{\mathrm{id}}\mathbb{B}(e_t-\tilde Q_{\mathrm{id}}),\qquad
+w\in(e_t-\tilde Q_{\mathrm{id}})\mathbb{B}\tilde Q_{\mathrm{id}},
+$$
+normalised so that $uw=\tilde Q_{\mathrm{id}}$, both square-zero, and
+$$
+\tilde Q=2Q_t\,uw,\qquad u^2=w^2=0.
+$$
+
+*Proof.* A non-pure zero divisor has $\langle\tilde Q\rangle_{\natural}=0$ and $Q_t\neq0$; the idempotent $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ is non-trivial. The mixed corners $\mathbb{B}_{+-}=\tilde Q_{\mathrm{id}}\mathbb{B}(e_t-\tilde Q_{\mathrm{id}})$ and $\mathbb{B}_{-+}=(e_t-\tilde Q_{\mathrm{id}})\mathbb{B}\tilde Q_{\mathrm{id}}$ are complex lines, by the theorem of §*The Peirce Decompositions*. Choose nonzero $u\in\mathbb{B}_{+-}$ and $w\in\mathbb{B}_{-+}$. Each is square-zero because a product of two mixed corners in the same order vanishes, $u^2\in\mathbb{B}_{+-}\mathbb{B}_{+-}=0$ and $w^2\in\mathbb{B}_{-+}\mathbb{B}_{-+}=0$. The product $uw$ lies in $\mathbb{B}_{++}=\mathbb{C}\tilde Q_{\mathrm{id}}$ and is nonzero: if $uw=0$, then $\mathbb{B}u\mathbb{B}$ is the whole simple algebra $\mathbb{B}$ because $u\neq0$, and $\mathbb{B}u\mathbb{B}w=0$ would force $\mathbb{B}w=0$, against $w\neq0$. Hence $uw=\alpha\tilde Q_{\mathrm{id}}$ with $\alpha\neq0$. Replacing $u$ by $u/\alpha$ and $w$ by $w$ gives $uw=\tilde Q_{\mathrm{id}}$; equivalently, the reciprocal rescaling $\tilde\Pi_{\mathrm{nil},+-}\mapsto\mu\tilde\Pi_{\mathrm{nil},+-}$, $\tilde\Pi_{\mathrm{nil},-+}\mapsto\mu^{-1}\tilde\Pi_{\mathrm{nil},-+}$ fixes the normalisation used in the stratum articles. Then $2Q_t\,uw=2Q_t\tilde Q_{\mathrm{id}}=\tilde Q$, and $u,w$ are nilpotent. $\square$
+
 ## What the Decomposition Does Not Give
 
 The family gives the four lines and their multiplication. It gives no element of a mixed line, no basis and no frame freedom. The diagonal lines have canonical vectors, the idempotents. The mixed lines do not: each is a complex line with its zero element removed, and the choice of a point in it is an extra datum. That datum, and the freedom that remains after it, are *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*.
@@ -246,6 +254,8 @@ The family gives the four lines and their multiplication. It gives no element of
 **When the family is the pair of a root of $+1$, the extra datum is computed and not chosen.** The root $\tilde{Ζ}$ is the datum: it fixes the two idempotents, and its coefficients fix a pair of elements whose sum and difference are the two mixed units. The basis is then written in closed form, with one form at a purely imaginary root and one at a non-Hermitian root, and the frame group is read off the root. The construction is *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*.
 
 **The pair of the two trivial roots is the one family that carries no basis.** At $\tilde{Ζ}=\pm e_t$ one idempotent of the pair is $0$, two of the four lines vanish with it, and the surviving diagonal line is the whole algebra: there is no mixed line to carry an element. The degenerate family is therefore the image of the two central roots, and it is the only one the halving map produces.
+
+**No decomposition relative to a nilpotent.** A Peirce decomposition relative to an element $\tilde Q$ would be a complete pair of idempotents commuting with $\tilde Q$, with $\tilde Q$ in the diagonal corners. A non-zero nilpotent commutes only with its centraliser $\mathbb{C}[\tilde Q]=\{ae_t+b\tilde Q\}$, whose only idempotents are $0$ and $e_t$; hence no Peirce decomposition relative to a nilpotent exists. A nilpotent can be placed wholly in a mixed corner of a pair that does not commute with it. The cases are worked out in [The Peirce Data of the Non-Regular Non-Radial Stratum](the-peirce-data-of-the-non-regular-non-radial-stratum.html).
 
 ## Example: The Standard Family
 

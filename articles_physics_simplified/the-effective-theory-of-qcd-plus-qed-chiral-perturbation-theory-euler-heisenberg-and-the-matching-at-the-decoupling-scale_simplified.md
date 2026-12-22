@@ -11,10 +11,10 @@
 In the massless three-flavour limit the colour sector has $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$ broken to $\mathrm{SU}(3)_V$, giving eight pseudoscalars ($\pi_{\pm},\pi_{0},K_{\pm},K_{0},\bar K_{0},\eta$). With the photon,
 $$
 \mathcal L_{\chi\mathrm{PT}}^{(2)}
-=\frac{f_\pi^2}{4}\mathrm{Tr}[D_\imath U D_{\imath} U^\dagger]
+=\frac{f_\pi^2}{4}\mathrm{Tr}[D_{\imath} U D_{\imath} U^\dagger]
 +\frac{f_\pi^2B_0}{2}\mathrm{Tr}[M_q^\dagger U+U^\dagger M_q]+\cdots,
 \qquad
-D_\imath U=\partial_\imath U-i e A_\imath[Q,U].
+D_{\imath} U=\partial_{\imath} U-i e A_{\imath}[Q,U].
 $$
 Because $Q=\mathrm{diag}(+\tfrac23,-\tfrac13,-\tfrac13)$ is not proportional to the identity, the photon couples to charged pions and kaons and splits electric-charge multiplets. The axial anomaly is carried by the Wess–Zumino–Witten term with the colour factor $N_c=3$:
 $$

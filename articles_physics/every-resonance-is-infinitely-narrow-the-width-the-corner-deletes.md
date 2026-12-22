@@ -130,7 +130,7 @@ At the free endpoint the propagators are the inverses of the quadratic operators
 
 **The propagators.** The four free propagators are the scalar, the Dirac, the massless vector and the Proca. Each has
 a pole at its mass and no cut below it. The Proca propagator,
-$-i(\delta_{\imath\jmath}-k_\imath k_\jmath/M^{2})/(k^{2}-M^{2})$, has a single pole at $k^{2}=M^{2}$ and no imaginary part.
+$-i(\delta_{\imath\jmath}-k_{\imath} k_{\jmath}/M^{2})/(k^{2}-M^{2})$, has a single pole at $k^{2}=M^{2}$ and no imaginary part.
 
 **The absence of a cut.** A cut requires a multiparticle intermediate state, and a multiparticle state requires a
 vertex. The free layer's Hilbert space is one particle per species, so the spectral density of each species is a

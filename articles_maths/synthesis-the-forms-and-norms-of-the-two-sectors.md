@@ -17,29 +17,29 @@ The four forms of the biquaternion algebra restrict differently to the Hermitian
 
 ## The Four Forms
 
-On $\mathbb{B}$, for $Q_1,Q_2\in\mathbb{B}$, the four forms are
+On $\mathbb{B}$, for $\tilde Q_1,\tilde Q_2\in\mathbb{B}$, the four forms are
 
 $$
-H(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2^{*}),\qquad
-P(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2),
+H(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*}),\qquad
+P(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2),
 $$
 $$
-N(Q_1,Q_2)=\mathrm{Sc}(Q_1^{\natural}Q_2),\qquad
-\mathrm{Kr}(Q_1,Q_2)=\mathrm{Sc}(Q_1^{\natural}Q_2^{*}),
+N(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2),\qquad
+\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*}),
 $$
 
-with quadratic values $H(Q)=H(Q,Q)$ and similarly for the others. The names are the Hermitian, plain, quaternionic and Krein forms.
+with quadratic values $H(\tilde Q)=H(\tilde Q,\tilde Q)$ and similarly for the others. The names are the Hermitian, plain, quaternionic and Krein forms.
 
 ## Restrictions to the Two Sectors
 
-Write $X=t e_t+i\vec s\in\mathbb{B}_\Psi$ and $Y=ip_0e_t+\vec p\in\mathbb{B}_\Phi$, with real $t,p_0$ and real three-vectors $\vec s,\vec p$. The restrictions of the quadratic values are:
+Write $\tilde Q_1=q_te_t+i\vec q'\in\mathbb{B}_\Psi$ and $\tilde Q_2=iq'_te_t+\vec q\in\mathbb{B}_\Phi$, with real $q_t,q'_t$ and real three-vectors $\vec q',\vec q$. The restrictions of the quadratic values are:
 
 | form | on $\mathbb{B}_\Psi$ | on $\mathbb{B}_\Phi$ |
 |---|---|---|
-| $P$ | $t^2+\lvert\vec s\rvert^2$ | $-p_0^2-\lvert\vec p\rvert^2$ |
-| $N$ | $t^2-\lvert\vec s\rvert^2$ | $-p_0^2+\lvert\vec p\rvert^2$ |
-| $H$ | $t^2+\lvert\vec s\rvert^2$ | $p_0^2+\lvert\vec p\rvert^2$ |
-| $\mathrm{Kr}$ | $t^2-\lvert\vec s\rvert^2$ | $p_0^2-\lvert\vec p\rvert^2$ |
+| $P$ | $q_t^2+\lvert\vec q'\rvert^2$ | $-q'_t{}^2-\lvert\vec q\rvert^2$ |
+| $N$ | $q_t^2-\lvert\vec q'\rvert^2$ | $-q'_t{}^2+\lvert\vec q\rvert^2$ |
+| $H$ | $q_t^2+\lvert\vec q'\rvert^2$ | $q'_t{}^2+\lvert\vec q\rvert^2$ |
+| $\mathrm{Kr}$ | $q_t^2-\lvert\vec q'\rvert^2$ | $q'_t{}^2-\lvert\vec q\rvert^2$ |
 
 Equivalently,
 
@@ -53,24 +53,24 @@ Thus on each sector the four forms collapse to two independent quadratics and th
 
 ## The Polarizations
 
-On $\mathbb{B}_\Psi$, for $X_1=t_1e_t+i\vec s_1$, $X_2=t_2e_t+i\vec s_2$,
+On $\mathbb{B}_\Psi$, for $\tilde Q_1=q_{1t}e_t+i\vec q'_1$, $\tilde Q_2=q_{2t}e_t+i\vec q'_2$,
 
 $$
-H(X_1,X_2)=P(X_1,X_2)=t_1t_2+\vec s_1\cdot\vec s_2,
+H(\tilde Q_1,\tilde Q_2)=P(\tilde Q_1,\tilde Q_2)=q_{1t}q_{2t}+\vec q'_1\cdot\vec q'_2,
 $$
 $$
-N(X_1,X_2)=\mathrm{Kr}(X_1,X_2)=t_1t_2-\vec s_1\cdot\vec s_2.
+N(\tilde Q_1,\tilde Q_2)=\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=q_{1t}q_{2t}-\vec q'_1\cdot\vec q'_2.
 $$
 
-On $\mathbb{B}_\Phi$, for $Y_1=ip_{01}e_t+\vec p_1$, $Y_2=ip_{02}e_t+\vec p_2$,
+On $\mathbb{B}_\Phi$, for $\tilde Q_1=iq'_{1t}e_t+\vec q_1$, $\tilde Q_2=iq'_{2t}e_t+\vec q_2$,
 
 $$
-H(Y_1,Y_2)=p_{01}p_{02}+\vec p_1\cdot\vec p_2,\qquad
-P(Y_1,Y_2)=-H(Y_1,Y_2),
+H(\tilde Q_1,\tilde Q_2)=q'_{1t}q'_{2t}+\vec q_1\cdot\vec q_2,\qquad
+P(\tilde Q_1,\tilde Q_2)=-H(\tilde Q_1,\tilde Q_2),
 $$
 $$
-N(Y_1,Y_2)=-p_{01}p_{02}+\vec p_1\cdot\vec p_2,\qquad
-\mathrm{Kr}(Y_1,Y_2)=-N(Y_1,Y_2).
+N(\tilde Q_1,\tilde Q_2)=-q'_{1t}q'_{2t}+\vec q_1\cdot\vec q_2,\qquad
+\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=-N(\tilde Q_1,\tilde Q_2).
 $$
 
 ## Inertias and Null Sets
@@ -84,17 +84,17 @@ The inertias on the two sectors are:
 | $N$ | $(1,3)$ | $(3,1)$ |
 | $\mathrm{Kr}$ | $(1,3)$ | $(1,3)$ |
 
-The definite form $H$ has null set $\{0\}$ on both sectors. On $\mathbb{B}_\Psi$ the null set of $N$ (and of $\mathrm{Kr}$) is the light cone $\{t^2=\lvert\vec s\rvert^2\}$. On $\mathbb{B}_\Phi$ the null set of $N$ (and of $\mathrm{Kr}$) is the material null cone $\{p_0^2=\lvert\vec p\rvert^2\}$. Both null sets contain the origin and have two non-zero sheets; the central $i$ maps one null set onto the other. The common zero set of all four forms is $\{0\}$ on both sectors.
+The definite form $H$ has null set $\{0\}$ on both sectors. On $\mathbb{B}_\Psi$ the null set of $N$ (and of $\mathrm{Kr}$) is the light cone $\{q_t^2=\lvert\vec q'\rvert^2\}$. On $\mathbb{B}_\Phi$ the null set of $N$ (and of $\mathrm{Kr}$) is the material null cone $\{q'_t{}^2=\lvert\vec q\rvert^2\}$. Both null sets contain the origin and have two non-zero sheets; the central $i$ maps one null set onto the other. The common zero set of all four forms is $\{0\}$ on both sectors.
 
 ## The Positive Cone
 
 On $\mathbb{B}_\Psi$ the positive cone of the Jordan structure is
 
 $$
-C=\{t e_t+i\vec s:t\ge\lvert\vec s\rvert\},
+C=\{q_te_t+i\vec q':q_t\ge\lvert\vec q'\rvert\},
 $$
 
-with boundary the forward sheet $\{t=\lvert\vec s\rvert\}$ and apex the origin. On $\mathbb{B}_\Phi$ there is no analogous positive cone: $N$ has inertia $(3,1)$, and the square of an anti-Hermitian element lies in $\mathbb{B}_\Psi$, so no cone of squares stays in $\mathbb{B}_\Phi$.
+with boundary the forward sheet $\{q_t=\lvert\vec q'\rvert\}$ and apex the origin. On $\mathbb{B}_\Phi$ there is no analogous positive cone: $N$ has inertia $(3,1)$, and the square of an anti-Hermitian element lies in $\mathbb{B}_\Psi$, so no cone of squares stays in $\mathbb{B}_\Phi$.
 
 ## Limits
 
@@ -102,15 +102,15 @@ The article compares the restrictions of the forms and their null sets. It does 
 
 ## Summary
 
-On $\mathbb{B}_\Psi$, $P=H$ and $N=\mathrm{Kr}$; on $\mathbb{B}_\Phi$, $P=-H$ and $\mathrm{Kr}=-N$. The definite form is $H$ on both sectors. The indefinite form is $N$ with inertia $(1,3)$ on $\mathbb{B}_\Psi$ and $(3,1)$ on $\mathbb{B}_\Phi$. The null cones are $\{t^2=\lvert\vec s\rvert^2\}$ and $\{p_0^2=\lvert\vec p\rvert^2\}$; only $\mathbb{B}_\Psi$ has the positive cone $C=\{t\ge\lvert\vec s\rvert\}$.
+On $\mathbb{B}_\Psi$, $P=H$ and $N=\mathrm{Kr}$; on $\mathbb{B}_\Phi$, $P=-H$ and $\mathrm{Kr}=-N$. The definite form is $H$ on both sectors. The indefinite form is $N$ with inertia $(1,3)$ on $\mathbb{B}_\Psi$ and $(3,1)$ on $\mathbb{B}_\Phi$. The null cones are $\{q_t^2=\lvert\vec q'\rvert^2\}$ and $\{q'_t{}^2=\lvert\vec q\rvert^2\}$; only $\mathbb{B}_\Psi$ has the positive cone $C=\{q_t\ge\lvert\vec q'\rvert\}$.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
 | $P,N,H,\mathrm{Kr}$ | the plain, quaternionic, Hermitian and Krein forms |
-| $(t,\vec s)$ | coordinates on $\mathbb{B}_\Psi$ |
-| $(p_0,\vec p)$ | coordinates on $\mathbb{B}_\Phi$ |
+| $(q_t,\vec q')$ | coordinates on $\mathbb{B}_\Psi$ |
+| $(q'_t,\vec q)$ | coordinates on $\mathbb{B}_\Phi$ |
 | $C$ | the positive cone in $\mathbb{B}_\Psi$ |
 
 ## Further Reading

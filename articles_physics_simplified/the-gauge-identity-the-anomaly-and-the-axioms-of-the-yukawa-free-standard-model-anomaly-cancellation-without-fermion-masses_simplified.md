@@ -19,7 +19,7 @@
 
 ## Preserved Numbers and Qualifications
 
-Colour multiplicity three is included in the quark anomaly sums. Hypercharge normalization is the one with $Y$ in $D_\imath$. The axial anomaly does not break gauge symmetry. There are no baryon-number violating renormalisable counterterms.
+Colour multiplicity three is included in the quark anomaly sums. Hypercharge normalization is the one with $Y$ in $D_{\imath}$. The axial anomaly does not break gauge symmetry. There are no baryon-number violating renormalisable counterterms.
 
 ## The Main Equation
 

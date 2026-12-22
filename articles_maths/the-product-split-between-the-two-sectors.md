@@ -53,7 +53,7 @@ For $x\in A^{-}$,
 $$
 x^{2}=x\bullet x\in A^{+}.
 $$
-The square never has a material component; it is the informational symmetric square. The map $x\mapsto x^{2}$ from $A^{-}$ to $A^{+}$ is the object of [The Squaring Map and its Singularities](the-squaring-map-and-its-singularities.html). On the biquaternion material sector the square is $(ip_0+\vec p)^{2}=-p_0^{2}+|\vec p|^{2}+2ip_0\vec p$, which is the sum of the real scalar $N(X)$ and the informational imaginary vector $2ip_0\vec p$.
+The square never has a material component; it is the informational symmetric square. The map $x\mapsto x^{2}$ from $A^{-}$ to $A^{+}$ is the object of [The Squaring Map and its Singularities](the-squaring-map-and-its-singularities.html). On the biquaternion material sector the square is $(iq'_t+\vec q)^{2}=-q'_t{}^2+|\vec q|^{2}+2iq'_t\vec q$, which is the sum of the real scalar $N(\tilde Q)$ and the informational imaginary vector $2iq'_t\vec q$.
 
 ## Summary
 

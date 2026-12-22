@@ -54,7 +54,7 @@ It is also the only entry in the nineteen whose value is fixed by a measurement 
 
 ### 5. The angle's arithmetic
 
-$F\tilde F=\partial_\imath K_{\imath}$ is a total derivative, so the operator adds no local dynamics and its integral is a surface term. Large gauge invariance forces the integral to be $32\pi^{2}n/g_{s}^{2}$ with $n\in\mathbb Z$, so $\theta$ is literally an angle with period $2\pi$.
+$F\tilde F=\partial_{\imath} K_{\imath}$ is a total derivative, so the operator adds no local dynamics and its integral is a surface term. Large gauge invariance forces the integral to be $32\pi^{2}n/g_{s}^{2}$ with $n\in\mathbb Z$, so $\theta$ is literally an angle with period $2\pi$.
 
 The axial rotation is anomalous and moves $\theta$ while rotating the mass matrix, so the invariant is $\bar\theta=\theta+\arg\det M_{q}$, and quoting $\theta$ alone quotes half of one number. Above $M_{\mathrm{VR}}$ the same rotation is a symmetry and the primordial angle is removed outright; below, it moves into the mass matrix and back.
 

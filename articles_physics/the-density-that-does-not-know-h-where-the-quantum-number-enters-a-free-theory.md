@@ -50,9 +50,9 @@ the layer,
 $$
 \mathcal L_{\mathrm{free}}=-\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
 -\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}-\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}
-+M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_{\imath} Z_{\imath}
 -\sum_f\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-+\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2 .
++\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2 .
 $$
 
 The coefficients are $1$, $\tfrac14$, $\tfrac12$, $M_W^2$, $M_Z^2$, $m_f$, $m_h^2$. Nine of them are masses or
@@ -183,23 +183,23 @@ changes is the dictionary between the two.
 **The four equations.** Varying the twenty-nine rows gives
 
 $$
-\partial_\imath G_{a,\imath\jmath}=0,\qquad
-\partial_\imath F_{\imath\jmath}=0,\qquad
+\partial_{\imath} G_{a,\imath\jmath}=0,\qquad
+\partial_{\imath} F_{\imath\jmath}=0,\qquad
 (-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-m_f)\tilde{Ξ}_f=0,\qquad
 (\Box+m_h^2)h=0,
 $$
 
-with the Proca pair $\partial_\imath W_{\pm,\imath\jmath}+M_W^{2}W_{\pm,\jmath}=0$ beside them. Not one carries the
+with the Proca pair $\partial_{\imath} W_{\pm,\imath\jmath}+M_W^{2}W_{\pm,\jmath}=0$ beside them. Not one carries the
 constant: every coefficient is a mass, a derivative or a pure number.
 
 $$
-\partial_\imath G_{a,\imath\jmath}=0,\qquad
-\partial_\imath F_{\imath\jmath}=0,\qquad
+\partial_{\imath} G_{a,\imath\jmath}=0,\qquad
+\partial_{\imath} F_{\imath\jmath}=0,\qquad
 (-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-m_f)\tilde{Ξ}_f=0,\qquad
 (\Box+m_h^2)h=0,
 $$
 
-with the Proca pair $\partial_\imath W_{\pm,\imath\jmath}+M_W^{2}W_{\pm,\jmath}=0$ beside them. Not one carries the
+with the Proca pair $\partial_{\imath} W_{\pm,\imath\jmath}+M_W^{2}W_{\pm,\jmath}=0$ beside them. Not one carries the
 constant: every
 coefficient is a mass, a derivative or a pure number.
 

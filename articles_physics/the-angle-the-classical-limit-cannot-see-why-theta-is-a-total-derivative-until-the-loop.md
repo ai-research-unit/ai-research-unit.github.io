@@ -12,7 +12,7 @@ $\theta g_s^2/(32\pi^2)\,G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$, and asks 
 
 **The term it deletes.** The corner keeps the coefficient $\theta g_s^2/32\pi^2$, because the coefficient has no
 $\frac{1}{2\pi}$, and deletes everything the coefficient multiplies. What it multiplies is a total derivative:
-$G\tilde G=\partial_\imath K_{\imath}$ with $K$ the Chern–Simons current. A total derivative's integral is a boundary term,
+$G\tilde G=\partial_{\imath} K_{\imath}$ with $K$ the Chern–Simons current. A total derivative's integral is a boundary term,
 and for fields that vanish at infinity in a topologically trivial sector the boundary term is zero. So the corner
 keeps a coefficient whose content is exactly nothing.
 
@@ -30,7 +30,7 @@ angle be a coordinate, which is corner 6's last article's claim and rests on thi
 **The answer.**
 
 $$
-\boxed{\;G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\partial_\imath K_{\imath},
+\boxed{\;G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\partial_{\imath} K_{\imath},
 \qquad \int\mathrm d^4x\,G\tilde G=\frac{32\pi^2}{g_s^2}\nu,\ \nu\in\mathbb Z,
 \qquad S_\theta=\theta\nu,
 \qquad \left.\frac{\delta S}{\delta A}\right|_{\theta}=0\;}
@@ -48,7 +48,7 @@ $\tilde G=\tfrac12\epsilon G$ and the integral $\int G\tilde G=32\pi^2\nu/g_s^2$
 $\theta\nu$, and the winding number $\nu$ is an integer. The normalisation is chosen so that the action's contribution
 is $\theta$ times a counting number.
 
-**Why a total derivative is not zero.** The statement $\int\partial_\imath K_{\imath}=0$ holds for fields that vanish at the
+**Why a total derivative is not zero.** The statement $\int\partial_{\imath} K_{\imath}=0$ holds for fields that vanish at the
 boundary. It fails for gauge fields that approach a pure gauge at infinity with a nonzero winding, because the
 Chern–Simons current is not gauge invariant and its boundary integral counts the winding. So the term is a total
 derivative and its integral is an integer, and the two statements are compatible: the integral is zero on the
@@ -118,7 +118,7 @@ subject in one sentence.
 
 ## The One-Loop Coefficient
 
-**The anomaly's number.** The axial current's divergence is $\partial_\imath j_{\imath,5}=N_fg_s^2/(16\pi^2)G\tilde G$, and
+**The anomaly's number.** The axial current's divergence is $\partial_{\imath} j_{\imath,5}=N_fg_s^2/(16\pi^2)G\tilde G$, and
 its coefficient is one-loop exact: no higher order corrects it. With $N_f=3$ and $g_s^2=4\pi\alpha_s$ the coefficient
 is $3\alpha_s/(4\pi)=3\times0.1179/(4\pi)=2.82\times10^{-2}$. That is $0.75$ times the loop weight
 $\alpha_s/\pi=3.75\times10^{-2}$: the anomaly is the one place where the corner's loop is not small and the coefficient
@@ -206,7 +206,7 @@ loop-induced matrix element, and the corner can neither produce it nor see it.
 | $\theta$ | the vacuum angle, one of the eight parameters |
 | $\bar\theta$ | the invariant $\theta+\arg\det M$, bounded below $10^{-10}$ |
 | $\tilde G_{a,\imath\jmath}$ | the dual field strength, $\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$ |
-| $K_{\imath}$ | the Chern–Simons current, with $G\tilde G=\partial_\imath K_{\imath}$ |
+| $K_{\imath}$ | the Chern–Simons current, with $G\tilde G=\partial_{\imath} K_{\imath}$ |
 | $\nu$ | the winding number, an integer |
 | $32\pi^2/g_s^2$ | the normalisation of $\int G\tilde G$ per unit winding |
 | $2\pi/\alpha_s$ | the instanton's action, $53.3$ at $M_Z$ |

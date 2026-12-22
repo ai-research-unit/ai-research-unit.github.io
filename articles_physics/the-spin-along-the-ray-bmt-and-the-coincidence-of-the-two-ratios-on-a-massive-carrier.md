@@ -134,7 +134,7 @@ ray.
 The spin's transport is applied in storage rings and in polarised beams.
 
 **The muon's precession.** A muon stored in a ring precesses at the anomalous rate, and the precession's frequency
-is $a_\imath eB/m_\mu$: the measurement of the frequency is a measurement of $a_\imath$. The application is the BMT
+is $a_{\imath} eB/m_\mu$: the measurement of the frequency is a measurement of $a_{\imath}$. The application is the BMT
 equation's, and the anomaly's value is the observable.
 
 **The polarised beam.** A polarised electron beam's spin precesses as it bends, and the polarisation's rotation is

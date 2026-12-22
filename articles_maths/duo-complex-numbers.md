@@ -78,7 +78,7 @@ so $Q^{2}=0$ exactly when $Q_+=0$, that is exactly on $\mathbb{C}Q_{\mathrm{nil}
 
 **Peirce carrier.** Let $A$ be a unital associative algebra and let $Q_{\mathrm{id}}\in A$ be an idempotent. The **Peirce carrier** is the corner $C(Q_{\mathrm{id}})=AQ_{\mathrm{id}}$, with right identity $Q_{\mathrm{id}}$. Its Peirce decomposition is
 $$
-C(Q_{\mathrm{id}})=Q_{\mathrm{id}}AQ_{\mathrm{id}}\oplusQ_{\mathrm{id}}'AQ_{\mathrm{id}},
+C(Q_{\mathrm{id}})=Q_{\mathrm{id}}AQ_{\mathrm{id}}\oplus Q_{\mathrm{id}}'AQ_{\mathrm{id}},
 \qquad Q_{\mathrm{id}}'=1_A-Q_{\mathrm{id}}.
 $$
 The first summand is the diagonal corner, a unital subalgebra; the second is the companion corner, killed on the left by $Q_{\mathrm{id}}$, fixed on the right by it, and square-zero. For $A=M_2(\mathbb{C})\cong\mathbb{B}$ and a primitive idempotent, the two summands are one-dimensional, and the carrier is the duo-complex algebra with $Q_{\mathrm{id}}$ the diagonal idempotent and $Q_{\mathrm{nil}}$ the companion generator. The construction and the identification are proved in *The Peirce Carrier as an Algebra*, with related coordinate and conjugation statements in *Peirce Coordinates and Companion Nilpotents*, *Peirce Carriers and Inner Conjugation*, *Peirce Carriers and Signed Hermitian Adjoint* and *Peirce Carriers and Signed Inner Conjugation*.

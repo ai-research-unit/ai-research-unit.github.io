@@ -109,11 +109,11 @@ unavailable is the same $\gamma$ that makes the measurement possible: time dilat
 One number, two consequences, and the experiment needs both.
 
 **The magic momentum.** The ring's momentum is not arbitrary. In a storage ring with electric focusing, the
-precession acquires an electric contribution proportional to $1/(\gamma^{2}-1)-a_\imath$, and that contribution vanishes
+precession acquires an electric contribution proportional to $1/(\gamma^{2}-1)-a_{\imath}$, and that contribution vanishes
 at the $\gamma$ where
 
 $$
-\frac{1}{\gamma^{2}-1}=a_\imath=1.1659\times10^{-3},
+\frac{1}{\gamma^{2}-1}=a_{\imath}=1.1659\times10^{-3},
 \qquad \gamma=29.30 .
 $$
 
@@ -177,8 +177,8 @@ $10^{-3}$.
 The ring is a loop-corner experiment, and it is worth stating what it tests before the verdict is passed.
 
 **The observable.** The ring measures the spin precession frequency relative to the cyclotron frequency, and the
-difference is the anomalous moment: $\omega_a=\omega_s-\omega_c=(e/m)a_\imath B$. The quantity is
-$a_\imath=1.1659\times10^{-3}$, about $\alpha_u$ plus the hadronic and weak corrections.
+difference is the anomalous moment: $\omega_a=\omega_s-\omega_c=(e/m)a_{\imath} B$. The quantity is
+$a_{\imath}=1.1659\times10^{-3}$, about $\alpha_u$ plus the hadronic and weak corrections.
 
 **The precision.** The measurement is precise to about two parts in $10^{7}$ relative. The theory's uncertainty is
 larger and is dominated by the hadronic vacuum polarisation, which is a strong-sector input. The comparison is
@@ -194,7 +194,7 @@ That combination is not a paradox; it is what a precision experiment at high mom
 **The two coordinates are independent in the theory, not in the design.** A ring could be built at another momentum,
 and then the velocity would differ while the loop remainder stayed the same. That is the theoretical independence.
 The actual experiment ties them together on purpose: the momentum is chosen so that the electric field drops out, and
-the choice uses the value of $a_\imath$. A reader who takes the ring's $\gamma$ as evidence that the two coordinates are
+the choice uses the value of $a_{\imath}$. A reader who takes the ring's $\gamma$ as evidence that the two coordinates are
 related has read the design as if it were the theory. The honest statement is the other way round: the design is
 possible because the theory keeps the two coordinates separate, so one can be tuned using the other.
 

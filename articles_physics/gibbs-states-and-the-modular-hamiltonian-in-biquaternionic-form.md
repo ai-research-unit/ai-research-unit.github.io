@@ -52,24 +52,24 @@ The modular flow is inner in the finite-dimensional algebra: it is conjugation b
 
 Write the Hermitian Hamiltonian in its spectral form,
 $$
-\tilde H_{\Psi,\mathrm{ham}}=\sum_a \epsilon_a\,\widetilde Q_{\mathrm{id}}_{\mathrm{id},a},
+\tilde H_{\Psi,\mathrm{ham}}=\sum_a \epsilon_a\,\widetilde Q_{\mathrm{id},a},
 \qquad
-\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}\widetilde Q_{\mathrm{id}}_{\mathrm{id},b}=\delta_{ab}\widetilde Q_{\mathrm{id}}_{\mathrm{id},a},
+\widetilde Q_{\mathrm{id},a}\widetilde Q_{\mathrm{id},b}=\delta_{ab}\widetilde Q_{\mathrm{id},a},
 \qquad
-\sum_a\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}=e_t,
+\sum_a\widetilde Q_{\mathrm{id},a}=e_t,
 $$
 where the projectors are taken rank one; a degenerate eigenvalue is written as several equal $\epsilon_a$ and its projectors are summed. The spectral calculus defines the exponential by the same projectors,
 $$
-e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}=\sum_a e^{-\beta\epsilon_a}\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}.
+e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}=\sum_a e^{-\beta\epsilon_a}\widetilde Q_{\mathrm{id},a}.
 $$
-The doubled scalar part is linear, and every rank-one idempotent in the informational sector has $2\,\mathrm{Sc}(\widetilde Q_{\mathrm{id}}_{\mathrm{id},a})=1$. Hence
+The doubled scalar part is linear, and every rank-one idempotent in the informational sector has $2\,\mathrm{Sc}(\widetilde Q_{\mathrm{id},a})=1$. Hence
 $$
 Z(\beta)=2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}\right)
 =\sum_a e^{-\beta\epsilon_a}
 $$
 and, with $\tilde\rho_\beta=Z^{-1}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$,
 $$
-\tilde\rho_\beta=\sum_a p_a\,\widetilde Q_{\mathrm{id}}_{\mathrm{id},a},
+\tilde\rho_\beta=\sum_a p_a\,\widetilde Q_{\mathrm{id},a},
 \qquad
 p_a=\frac{e^{-\beta\epsilon_a}}{Z},\qquad
 \sum_a p_a=1,\qquad p_a>0.
@@ -124,7 +124,7 @@ the variance of the Hamiltonian in the Gibbs state. This is the finite-dimension
 $$
 \tilde H_{\Psi,\mathrm{ham}}=\frac{\omega}{2}\,i\vec e_z,\qquad \omega>0,
 $$
-with $\widetilde Q_{\mathrm{id}}_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \widetilde Q_{\mathrm{id}}_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ and eigenvalues $\pm\omega/2$. Put $t=\beta\omega$. Then
+with $\widetilde Q_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \widetilde Q_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ and eigenvalues $\pm\omega/2$. Put $t=\beta\omega$. Then
 $$
 Z=2\cosh\frac t2,\qquad
 p_+=\frac{e^{-t/2}}{2\cosh(t/2)}=\frac{1}{1+e^t},\qquad
@@ -211,7 +211,7 @@ agrees with it exactly. The check is useful in both directions: it tests the nor
 
 ## The Maximum-Entropy Derivation
 
-The Gibbs state can be obtained without the variational inequality, by maximising the entropy subject to the mean energy. Let $\tilde\rho=\sum_a p_a\widetilde Q_{\mathrm{id}}_{\mathrm{id},a}$ be diagonal in the energy idempotent family, or more generally let the spectral measures be varied. The constrained functional is
+The Gibbs state can be obtained without the variational inequality, by maximising the entropy subject to the mean energy. Let $\tilde\rho=\sum_a p_a\widetilde Q_{\mathrm{id},a}$ be diagonal in the energy idempotent family, or more generally let the spectral measures be varied. The constrained functional is
 $$
 \Phi(\tilde\rho)
 =S(\tilde\rho)-\lambda\bigl(2\,\mathrm{Sc}(\tilde\rho)-1\bigr)
@@ -388,9 +388,9 @@ with $\vec s$ real. The trace on the two-by-two matrix image is $2\,\mathrm{Sc}$
 
 ## A General Finite-Dimensional Remark
 
-The formulas do not depend on the qubit carrier. For a tensor power of the biquaternion algebra, or more generally for a finite-dimensional complex matrix algebra $M_n(\mathbb C)$ in the named image, a Hamiltonian is a Hermitian $n\times n$ matrix with spectral decomposition $\tilde H=\sum_{a=1}^n E_a\widetilde Q_{\mathrm{id}}_a$ (with repeated energies allowed). The Gibbs state is
+The formulas do not depend on the qubit carrier. For a tensor power of the biquaternion algebra, or more generally for a finite-dimensional complex matrix algebra $M_n(\mathbb C)$ in the named image, a Hamiltonian is a Hermitian $n\times n$ matrix with spectral decomposition $\tilde H=\sum_{a=1}^n E_a\widetilde Q_{\mathrm{id},a}$ (with repeated energies allowed). The Gibbs state is
 $$
-\tilde\rho_\beta=\frac{1}{Z}\sum_{a=1}^n e^{-\beta E_a}\widetilde Q_{\mathrm{id}}_a,
+\tilde\rho_\beta=\frac{1}{Z}\sum_{a=1}^n e^{-\beta E_a}\widetilde Q_{\mathrm{id},a},
 \qquad
 Z=\sum_{a=1}^n e^{-\beta E_a},
 $$

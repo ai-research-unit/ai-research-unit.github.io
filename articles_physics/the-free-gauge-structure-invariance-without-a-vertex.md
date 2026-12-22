@@ -14,7 +14,7 @@ invariance and has no vertex to produce; the massive sector loses the invariance
 
 $$
 \boxed{\;
-\text{massless: }A_\imath\to A_\imath+\partial_\imath\alpha,\ \text{no vertex};\qquad
+\text{massless: }A_{\imath}\to A_{\imath}+\partial_{\imath}\alpha,\ \text{no vertex};\qquad
 \text{massive: no invariance, the mass}.\;}
 $$
 
@@ -42,9 +42,9 @@ $$
 The density is invariant under the gauge transformation
 
 $$
-A_\imath\to A_\imath+\partial_\imath\alpha,
+A_{\imath}\to A_{\imath}+\partial_{\imath}\alpha,
 \qquad
-G_{a,\imath}\to G_{a,\imath}+\partial_\imath\alpha_a+f_{abc}\alpha_bG_{c,\imath}.
+G_{a,\imath}\to G_{a,\imath}+\partial_{\imath}\alpha_a+f_{abc}\alpha_bG_{c,\imath}.
 $$
 
 The invariance is present. It is the display's invariance, restricted to the kinetic term.
@@ -59,13 +59,13 @@ The massive vectors are the $W_{\pm}$ and the $Z$. Their density is
 
 $$
 -\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2W_{+,\imath} W_{-,\imath}
--\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}+\tfrac12M_Z^2Z_\imath Z_\imath .
+-\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}+\tfrac12M_Z^2Z_{\imath} Z_{\imath} .
 $$
 
 The mass term breaks the gauge invariance:
 
 $$
-M^2A_\imath A_\imath\to M^2A_\imath A_\imath+2M^2A_\imath\partial_\imath\alpha+\cdots,
+M^2A_{\imath} A_{\imath}\to M^2A_{\imath} A_{\imath}+2M^2A_{\imath}\partial_{\imath}\alpha+\cdots,
 $$
 
 and the transformed density is not invariant. The breaking is exact, not spontaneous: the free layer has no scalar
@@ -80,13 +80,13 @@ The massive vector's density can be rewritten as a gauge theory with an extra sc
 
 $$
 -\tfrac14F_{\imath\jmath}F_{\imath\jmath}
-+\tfrac12m^2\left(A_\imath-\frac{1}{m}\partial_\imath\pi\right)^2 .
++\tfrac12m^2\left(A_{\imath}-\frac{1}{m}\partial_{\imath}\pi\right)^2 .
 $$
 
 The field $\pi$ is the Stueckelberg field. The rewritten density is invariant under
 
 $$
-A_\imath\to A_\imath+\partial_\imath\alpha,
+A_{\imath}\to A_{\imath}+\partial_{\imath}\alpha,
 \qquad
 \pi\to\pi+m\alpha .
 $$
@@ -102,7 +102,7 @@ to exhibit the invariance. The physical content is the same: three polarisations
 The BRST symmetry is the gauge invariance's ghost version. In the massless sector the BRST transformation is
 
 $$
-sA_\imath=\partial_\imath c,
+sA_{\imath}=\partial_{\imath} c,
 \qquad
 sc=0,
 \qquad
@@ -227,8 +227,8 @@ the BRST is trivial; the anomaly is zero. The vertex is the one object the struc
 
 | symbol | meaning |
 |---|---|
-| $A_\imath$ | the massless vector |
-| $W_{\pm,\imath},Z_\imath$ | the massive vectors |
+| $A_{\imath}$ | the massless vector |
+| $W_{\pm,\imath},Z_{\imath}$ | the massive vectors |
 | $\alpha$ | the gauge parameter |
 | $\pi$ | the Stueckelberg field |
 | $s$ | the BRST operator |

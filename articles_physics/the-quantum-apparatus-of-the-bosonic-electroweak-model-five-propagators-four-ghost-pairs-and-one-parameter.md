@@ -107,7 +107,7 @@ The quadratic gauge-fixed action for a massive vector of mass $M$ can be written
 $$
 D^{-1}_{\imath\jmath}(p)
 =-(p^2-M^2)\delta_{\imath\jmath}
-+p_\imath p_\jmath\left(1-\frac{1}{\xi}\right)
++p_{\imath} p_{\jmath}\left(1-\frac{1}{\xi}\right)
 $$
 
 in a convention where the free action is $-\tfrac14F^2+\tfrac12M^2V^2$. Inverting gives
@@ -115,9 +115,9 @@ in a convention where the free action is $-\tfrac14F^2+\tfrac12M^2V^2$. Invertin
 $$
 D_{\imath\jmath}(p)
 =\frac{-i}{p^2-M^2+i\varepsilon}
-\left(\delta_{\imath\jmath}-\frac{p_\imath p_\jmath}{p^2}\right)
+\left(\delta_{\imath\jmath}-\frac{p_{\imath} p_{\jmath}}{p^2}\right)
 +\frac{-i}{p^2-\xi M^2+i\varepsilon}
-\frac{p_\imath p_\jmath}{p^2}\left(1-\xi\right).
+\frac{p_{\imath} p_{\jmath}}{p^2}\left(1-\xi\right).
 $$
 
 The first term is transverse and has the physical pole at $p^2=M^2$; the second term is longitudinal and has the gauge-dependent pole at $p^2=\xi M^2$. The Residue of the physical pole is independent of $\xi$; the longitudinal pole is cancelled by the Goldstone and ghost propagators in loops and is absent from physical amplitudes. In the spatial-transverse/longitudinal projector notation with $p^{2}=-p^2$ and $P_{ij}=\delta_{ij}+p_ip_j/p^{2}$, $L_{ij}=-p_ip_j/p^{2}$, the same formula reads
@@ -130,7 +130,7 @@ The Goldstone propagator is $i/(p^2-\xi M^2+i\varepsilon)$ for each of the three
 
 $$
 D_{AA,\imath\jmath}(p)=\frac{-i}{p^2+i\varepsilon}
-\left(\delta_{\imath\jmath}-(1-\xi_A)\frac{p_\imath p_\jmath}{p^2}\right),
+\left(\delta_{\imath\jmath}-(1-\xi_A)\frac{p_{\imath} p_{\jmath}}{p^2}\right),
 $$
 
 and the Higgs propagator is $i/(p^2-m_h^2+i\varepsilon)$. The gauge parameters $\xi_W,\xi_Z,\xi_A$ can be chosen equal in the symmetric basis ($\xi$), which is why the inventory often speaks of one $R_\xi$ parameter $\xi$ or $\zeta$. They are not physical parameters of the theory; they parameterise a family of gauge-fixed actions.
@@ -142,7 +142,7 @@ The three standard limits are:
 - $\xi\to\infty$: unitary gauge. The Goldstones and ghosts decouple; the vector propagator becomes the Proca form
 $$
 D_{\imath\jmath}(p)=\frac{-i}{p^2-M^2+i\varepsilon}
-\left(\delta_{\imath\jmath}-\frac{p_\imath p_\jmath}{M^2}\right)
+\left(\delta_{\imath\jmath}-\frac{p_{\imath} p_{\jmath}}{M^2}\right)
 $$
 with three physical polarisations.
 

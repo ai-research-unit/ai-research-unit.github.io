@@ -32,14 +32,14 @@ For a complex Hermitian form the same construction uses a complex-linear involut
 
 Let $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ with the Euclidean Hermitian form $H$. Let $J={}^{\natural}$ be quaternionic conjugation (the sign flip of the vector part and the identity on the scalar part). Then $J^{2}=\mathrm{id}$, $J$ is $H$-self-adjoint, and
 $$
-\mathrm{Kr}(X,Y)=H(JX,Y)=H(X^\natural,Y),\qquad
-\mathrm{Kr}(X)=|Q_t|^{2}-|\vec Q|^{2}.
+\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=H(J\tilde Q_1,\tilde Q_2)=H(\tilde Q_1^\natural,\tilde Q_2),\qquad
+\mathrm{Kr}(\tilde Q)=|Q_t|^{2}-|\vec Q|^{2}.
 $$
-Its complex signature is $(1,3)$ and its realified inertia is $(2,6)$; the fundamental symmetry $J={}^{\natural}$ has a positive one-dimensional complex eigenspace (the scalar line) and a negative three-dimensional complex eigenspace (the vector part). On the material sector $\mathbb B_\Phi=\{ip_0e_t+\vec p\}$, the Krein form becomes
+Its complex signature is $(1,3)$ and its realified inertia is $(2,6)$; the fundamental symmetry $J={}^{\natural}$ has a positive one-dimensional complex eigenspace (the scalar line) and a negative three-dimensional complex eigenspace (the vector part). On the material sector $\mathbb B_\Phi=\{iq'_te_t+\vec q\}$, the Krein form becomes
 $$
-\mathrm{Kr}(X)=p_0^{2}-|\vec p|^{2}=-N(X),
+\mathrm{Kr}(\tilde Q)=q'_t{}^2-|\vec q|^{2}=-N(\tilde Q),
 $$
-while on the informational sector $\mathbb B_\Psi=\{te_t+i\vec s\}$ it becomes $\mathrm{Kr}=N$. Thus the fourth form collapses to $\pm N$ on the two real slices; it is only on the full complex algebra that it is independent of $N$ and $H$ in the sense of having its own isometry group and null cone.
+while on the informational sector $\mathbb B_\Psi=\{q_te_t+i\vec q'\}$ it becomes $\mathrm{Kr}=N$. Thus the fourth form collapses to $\pm N$ on the two real slices; it is only on the full complex algebra that it is independent of $N$ and $H$ in the sense of having its own isometry group and null cone.
 
 **An important distinction.** The involution ${}^{*}$ defining the sectors is Hermitian conjugation; the fundamental symmetry of the Krein form is the quaternionic conjugation ${}^{\natural}$. The two commute and both are involutions, but they are different: ${}^{*}$ has $\pm1$ eigenspaces $\mathbb B_\Psi,\mathbb B_\Phi$ of real dimensions $4,4$, while ${}^{\natural}$ has complex eigenspaces of complex dimensions $1,3$ (real dimensions $2,6$). The sector involution is the involution of the algebra with respect to which the material/informational split is taken; the fundamental symmetry is the symmetry of the indefinite form. The general theory keeps them separate.
 
@@ -49,7 +49,7 @@ The Krein form has a canonical linear-algebraic life and an obstructed algebraic
 
 1. **It is not multiplicative.** In the biquaternion instance $\mathrm{Kr}$ is not multiplicative; its zero set contains both units and zero divisors. It does not decide invertibility; that role belongs to $N$. In the general pair $(H,J)$ no multiplicativity is assumed or implied.
 2. **It is not a size or a probability.** It is indefinite and has a null cone; its positive region is not convex or pointed, and it does not carry the norm topology or a state space. The positive definite form $H$ carries those. The general series therefore does not define a positive cone or a state space from Kr.
-3. **Its product is not the algebra's multiplication.** In the biquaternion algebra the form $\mathrm{Kr}(X,Y)=H(X^\natural,Y)$ uses the quaternionic conjugation in the first slot. That conjugation is an anti-automorphism, not an automorphism, and the compatibility identity $\mathrm{Kr}(xy,z)=\mathrm{Kr}(y,x^{*}z)$ fails; the adjoint of the left multiplication is a right multiplication. Indefiniteness alone is not the obstruction: indefinite Hermitian forms compatible with the multiplication exist in the biquaternion algebra (the trace forms with a Hermitian $G$). The obstruction is the anti-automorphism slot.
+3. **Its product is not the algebra's multiplication.** In the biquaternion algebra the form $\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=H(\tilde Q_1^\natural,\tilde Q_2)$ uses the quaternionic conjugation in the first slot. That conjugation is an anti-automorphism, not an automorphism, and the compatibility identity $\mathrm{Kr}(xy,z)=\mathrm{Kr}(y,x^{*}z)$ fails; the adjoint of the left multiplication is a right multiplication. Indefiniteness alone is not the obstruction: indefinite Hermitian forms compatible with the multiplication exist in the biquaternion algebra (the trace forms with a Hermitian $G$). The obstruction is the anti-automorphism slot.
 4. **Its isometry group is larger than the algebraic group.** In the biquaternion instance the isometry group of $\mathrm{Kr}$ is $\mathrm{U}(1,3)$ of real dimension $16$, while the algebraic multiplications supply only the phases and the two-sided Lorentz group $\mathrm{PSL}_2(\mathbb C)\cong\mathrm{SO}^{+}(1,3)$ of real dimension $6$. The algebra is not a Krein–von Neumann algebra for this form, and the smallest adjoint-closed envelope is $M_4(\mathbb C)$.
 5. **It collapses on the sectors.** On $\mathbb B_\Phi$ one has $\mathrm{Kr}=-N$ and on $\mathbb B_\Psi$ one has $\mathrm{Kr}=N$. The vector-space geometry of the Krein form remains meaningful on the full complex algebra; on the four-real-dimensional sectors it is a sign of the norm already in use.
 

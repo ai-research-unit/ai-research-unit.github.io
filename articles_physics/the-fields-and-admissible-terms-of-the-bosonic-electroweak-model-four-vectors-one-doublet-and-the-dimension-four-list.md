@@ -16,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\text{fields: }W_{1,\imath},W_{2,\imath},W_{3,\imath},B_\imath,\ H=\binom{H_{+}}{H_{0}};
+\text{fields: }W_{1,\imath},W_{2,\imath},W_{3,\imath},B_{\imath},\ H=\binom{H_{+}}{H_{0}};
 \qquad
 \text{terms: }F^2,\ B^2,\ |DH|^2,\ H^\dagger H,\ (H^\dagger H)^2\;}
 $$
@@ -25,12 +25,12 @@ The five operators are four of dimension four and one of dimension two. The two 
 
 ## The Fields
 
-**The gauge fields.** Three real connections $W_{a,\imath}$ ($a=1,2,3$) in the adjoint of $\mathrm{SU}(2)_L$ and one real connection $B_\imath$ of $\mathrm{U}(1)_Y$: four vector fields, sixteen real components before gauge fixing. Their curvatures are
+**The gauge fields.** Three real connections $W_{a,\imath}$ ($a=1,2,3$) in the adjoint of $\mathrm{SU}(2)_L$ and one real connection $B_{\imath}$ of $\mathrm{U}(1)_Y$: four vector fields, sixteen real components before gauge fixing. Their curvatures are
 
 $$
-F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\,\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
+F_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\,\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath .
+B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath} .
 $$
 
 **The scalar.** One complex doublet $H=(H_{+},H_{0})^T$ of hypercharge $Y_{\mathrm{hch}}=\tfrac12$, four real components. The charges are $Q=T_3+Y$: $H_{+}$ has charge $+1$ and $H_{0}$ charge $0$. The conjugate doublet $i\sigma_2H^*$ is not independent here because the Yukawa block that would use it is deleted.
@@ -38,7 +38,7 @@ $$
 **The covariant derivative.**
 
 $$
-D_\imath H=\partial_\imath H+i\,g\,\tau_aW_{a,\imath} H+i\,g_{\mathrm Y}Y_{\mathrm{hch}}B_\imath H,
+D_{\imath} H=\partial_{\imath} H+i\,g\,\tau_aW_{a,\imath} H+i\,g_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath} H,
 \qquad
 \tau_a=\tfrac12\sigma_a .
 $$
@@ -47,13 +47,13 @@ It contains the gauge-scalar interactions and, after the vacuum is chosen, the v
 
 ## The Admissible List
 
-A term is admissible when it is a Lorentz scalar, invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, of mass dimension at most four, and built from $W_{a,\imath}$, $B_\imath$, $H$ and their derivatives.
+A term is admissible when it is a Lorentz scalar, invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, of mass dimension at most four, and built from $W_{a,\imath}$, $B_{\imath}$, $H$ and their derivatives.
 
 | # | Operator | Dimension | Coefficient | Role |
 |---|---|---:|---|---|
 | 1 | $-\tfrac14 F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $4$ | $1$ | $\mathrm{SU}(2)_L$ kinetic and self-interactions |
 | 2 | $-\tfrac14 B_{\imath\jmath}B_{\imath\jmath}$ | $4$ | $1$ | $\mathrm{U}(1)_Y$ kinetic |
-| 3 | $(D_\imath H)^\dagger(D_{\imath} H)$ | $4$ | $1$ | scalar kinetic, gauge-scalar couplings, vector masses |
+| 3 | $(D_{\imath} H)^\dagger(D_{\imath} H)$ | $4$ | $1$ | scalar kinetic, gauge-scalar couplings, vector masses |
 | 4 | $H^\dagger H$ | $2$ | $\mu^2$ | scalar mass parameter |
 | 5 | $(H^\dagger H)^2$ | $4$ | $-\lambda$ | scalar quartic |
 
@@ -74,17 +74,17 @@ The table contains no colour index and no spin-half representation.
 
 ## Deriving the Admissible List from Symmetry and Dimension
 
-The list is obtained by enumerating local Lorentz scalars built from the four connections $W_{a,\imath}$, $B_\imath$, the complex doublet $H$ and their derivatives, subject to gauge invariance, Hermiticity and mass dimension at most four. The connection has dimension one, its curvature has dimension two, and the scalar has dimension one. A term of dimension four can therefore contain at most four derivatives, at most two curvatures, or combinations of curvatures and scalar fields with total engineering dimension four.
+The list is obtained by enumerating local Lorentz scalars built from the four connections $W_{a,\imath}$, $B_{\imath}$, the complex doublet $H$ and their derivatives, subject to gauge invariance, Hermiticity and mass dimension at most four. The connection has dimension one, its curvature has dimension two, and the scalar has dimension one. A term of dimension four can therefore contain at most four derivatives, at most two curvatures, or combinations of curvatures and scalar fields with total engineering dimension four.
 
 For the pure gauge sector, gauge invariance forces every derivative of a connection to appear inside a curvature. The two independent curvature tensors are $F_{a,\imath\jmath}$ for $\mathrm{SU}(2)_L$ and $B_{\imath\jmath}$ for $\mathrm{U}(1)_Y$. Lorentz invariance contracts their indices; gauge invariance and Hermiticity leave the two positive quadratic forms $F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $B_{\imath\jmath}B_{\imath\jmath}$. A mixed contraction $F_{a,\imath\jmath}B_{\imath\jmath}$ is not gauge invariant because $F_{a}$ transforms in the adjoint of $\mathrm{SU}(2)_L$ while $B$ is a singlet. A term $F\widetilde F$ or $B\widetilde B$ is a total derivative in four dimensions in this abelian and non-abelian theory without a theta angle; it is excluded by the category's deletion of the vacuum-angle block. No cubic or higher pure-gauge invariant of dimension four exists beyond what is contained in the curvature squares: the non-abelian triple and quartic self-interactions are already expanded from $F_{a,\imath\jmath}F_{a,\imath\jmath}$.
 
-For the scalar sector, the basic gauge-invariant bilinears are $H^\dagger H$ and $H^\dagger D_\imath H$ with its conjugate. The derivative bilinear $(D_\imath H)^\dagger D_{\imath} H$ is the unique dimension-four kinetic term. The potential can contain $H^\dagger H$ (dimension two) and $(H^\dagger H)^2$ (dimension four). An odd number of $H$ fields cannot be contracted into a $\mathrm{U}(1)_Y$ singlet because $Y_{\mathrm{hch}}=\tfrac12$ and $H$ carries hypercharge $+\tfrac12$ while $H^\dagger$ carries $-\tfrac12$. Operators such as $H^\dagger H\,\partial_\imath H^\dagger\partial_{\imath} H$ are dimension six and excluded; operators with two derivatives on one $H$ reduce by integration by parts to the kinetic term plus total derivatives. A $CP$-odd invariant built from $H$ alone would require a second doublet or an imaginary coefficient; with one doublet and real parameters, $H^\dagger H$ and $(H^\dagger H)^2$ are the complete potential.
+For the scalar sector, the basic gauge-invariant bilinears are $H^\dagger H$ and $H^\dagger D_{\imath} H$ with its conjugate. The derivative bilinear $(D_{\imath} H)^\dagger D_{\imath} H$ is the unique dimension-four kinetic term. The potential can contain $H^\dagger H$ (dimension two) and $(H^\dagger H)^2$ (dimension four). An odd number of $H$ fields cannot be contracted into a $\mathrm{U}(1)_Y$ singlet because $Y_{\mathrm{hch}}=\tfrac12$ and $H$ carries hypercharge $+\tfrac12$ while $H^\dagger$ carries $-\tfrac12$. Operators such as $H^\dagger H\,\partial_{\imath} H^\dagger\partial_{\imath} H$ are dimension six and excluded; operators with two derivatives on one $H$ reduce by integration by parts to the kinetic term plus total derivatives. A $CP$-odd invariant built from $H$ alone would require a second doublet or an imaginary coefficient; with one doublet and real parameters, $H^\dagger H$ and $(H^\dagger H)^2$ are the complete potential.
 
-Gauge-scalar interactions are not separate operators: they are contained in $(D_\imath H)^\dagger D_{\imath} H$ after inserting $D_\imath=\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath$. Expanding the square produces terms linear and quadratic in the connections multiplied by one or two scalar fields. These are precisely the vertices that give the vector masses after the neutral component acquires $v$, and the $hVV$ and $hhVV$ interactions after the radial fluctuation is separated. No independent gauge-scalar coupling can be added at dimension four without breaking gauge invariance.
+Gauge-scalar interactions are not separate operators: they are contained in $(D_{\imath} H)^\dagger D_{\imath} H$ after inserting $D_{\imath}=\partial_{\imath}+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath}$. Expanding the square produces terms linear and quadratic in the connections multiplied by one or two scalar fields. These are precisely the vertices that give the vector masses after the neutral component acquires $v$, and the $hVV$ and $hhVV$ interactions after the radial fluctuation is separated. No independent gauge-scalar coupling can be added at dimension four without breaking gauge invariance.
 
 ## Components, Real Degrees of Freedom and Conventions
 
-The four gauge connections are $W_{a,\imath}$ ($a=1,2,3$) and $B_\imath$; each is a real Lorentz vector, so before gauge fixing there are $4\times4=16$ real components. The scalar doublet
+The four gauge connections are $W_{a,\imath}$ ($a=1,2,3$) and $B_{\imath}$; each is a real Lorentz vector, so before gauge fixing there are $4\times4=16$ real components. The scalar doublet
 
 $$
 H=\begin{pmatrix}H_{+}\\ H_{0}\end{pmatrix}=\frac{1}{\sqrt2}\begin{pmatrix}\phi_1+i\phi_2\\ \phi_3+i\phi_4\end{pmatrix}
@@ -93,7 +93,7 @@ $$
 has four real components. The covariant derivative acts as
 
 $$
-D_\imath H=\partial_\imath H+i g\,\tau_a W_{a,\imath} H+i g_{\mathrm Y}Y_{\mathrm{hch}}B_\imath H,
+D_{\imath} H=\partial_{\imath} H+i g\,\tau_a W_{a,\imath} H+i g_{\mathrm Y}Y_{\mathrm{hch}}B_{\imath} H,
 \qquad
 \tau_a=\tfrac12\sigma_a,
 \qquad
@@ -105,12 +105,12 @@ The generators are normalised so that $\operatorname{tr}(\tau_a\tau_b)=\tfrac12\
 The curvature conventions are
 
 $$
-F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
+F_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath .
+B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath} .
 $$
 
-The sign of the gauge coupling in $D_\imath$ is consistent with the transformation $W_{a,\imath}$ in the adjoint and with the commutator $[D_\imath,D_\jmath]H=ig\tau_aF_{a,\imath\jmath}H+ig_{\mathrm Y}Y B_{\imath\jmath}H$. Changing the sign convention would change the signs of the cubic and quartic gauge vertices but not any physical mass or cross-section; the relative sign between the $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ terms is fixed by $Q=T_3+Y$ and by the choice of hypercharge.
+The sign of the gauge coupling in $D_{\imath}$ is consistent with the transformation $W_{a,\imath}$ in the adjoint and with the commutator $[D_{\imath},D_{\jmath}]H=ig\tau_aF_{a,\imath\jmath}H+ig_{\mathrm Y}Y B_{\imath\jmath}H$. Changing the sign convention would change the signs of the cubic and quartic gauge vertices but not any physical mass or cross-section; the relative sign between the $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ terms is fixed by $Q=T_3+Y$ and by the choice of hypercharge.
 
 ## Completeness, Redundancy and the Parameter Count
 
@@ -119,14 +119,14 @@ The five operators
 $$
 F_{a,\imath\jmath}F_{a,\imath\jmath},\quad
 B_{\imath\jmath}B_{\imath\jmath},\quad
-(D_\imath H)^\dagger D_{\imath} H,\quad
+(D_{\imath} H)^\dagger D_{\imath} H,\quad
 H^\dagger H,\quad
 (H^\dagger H)^2
 $$
 
-are linearly independent modulo total derivatives and the equations of motion. There is no redundancy among them: the two curvature squares are distinguished by their gauge representations, the kinetic term has two derivatives and two scalar fields, and the two potential terms have zero and two factors of $H^\dagger H$. The coefficients of the two curvature squares are fixed by the normalisation of the generators and the convention that the gauge couplings appear only in $D_\imath$ and $F_{a,\imath\jmath}$; the coefficients of the other three are independent parameters before the tadpole condition. The scalar mass parameter $\mu^2$ is traded for the vacuum value $v=\sqrt{\mu^2/\lambda}$ and the quartic $\lambda$ for $m_h^2=2\lambda v^2$; the two trades are invertible for $\lambda>0$, leaving four parameters in total.
+are linearly independent modulo total derivatives and the equations of motion. There is no redundancy among them: the two curvature squares are distinguished by their gauge representations, the kinetic term has two derivatives and two scalar fields, and the two potential terms have zero and two factors of $H^\dagger H$. The coefficients of the two curvature squares are fixed by the normalisation of the generators and the convention that the gauge couplings appear only in $D_{\imath}$ and $F_{a,\imath\jmath}$; the coefficients of the other three are independent parameters before the tadpole condition. The scalar mass parameter $\mu^2$ is traded for the vacuum value $v=\sqrt{\mu^2/\lambda}$ and the quartic $\lambda$ for $m_h^2=2\lambda v^2$; the two trades are invertible for $\lambda>0$, leaving four parameters in total.
 
-The list is complete at dimension four but not at higher dimension. Operators such as $(H^\dagger H)^3$, $H^\dagger H\,F_{a,\imath\jmath}F_{a,\imath\jmath}$ or $H^\dagger H\,B_{\imath\jmath}B_{\imath\jmath}$ have dimension six or eight and are absent by the renormalisability cut. In an effective-field-theory extension they would appear with inverse powers of a cutoff; this category, like the Standard Model's renormalisable core, omits them. The absence of a dimension-three scalar cubic is automatic: $H^\dagger H$ has dimension two and there is no gauge-invariant dimension-three invariant built from one doublet. The absence of a dimension-four $CP$-odd scalar operator follows from having only one doublet and real coefficients; the pseudoscalar invariant $H^\dagger H$ is not $CP$ odd, and a combination such as $i(H^\dagger D_\imath H - (D_\imath H)^\dagger H)$ is a total derivative or vanishes for a single doublet in the relevant hypercharge normalization.
+The list is complete at dimension four but not at higher dimension. Operators such as $(H^\dagger H)^3$, $H^\dagger H\,F_{a,\imath\jmath}F_{a,\imath\jmath}$ or $H^\dagger H\,B_{\imath\jmath}B_{\imath\jmath}$ have dimension six or eight and are absent by the renormalisability cut. In an effective-field-theory extension they would appear with inverse powers of a cutoff; this category, like the Standard Model's renormalisable core, omits them. The absence of a dimension-three scalar cubic is automatic: $H^\dagger H$ has dimension two and there is no gauge-invariant dimension-three invariant built from one doublet. The absence of a dimension-four $CP$-odd scalar operator follows from having only one doublet and real coefficients; the pseudoscalar invariant $H^\dagger H$ is not $CP$ odd, and a combination such as $i(H^\dagger D_{\imath} H - (D_{\imath} H)^\dagger H)$ is a total derivative or vanishes for a single doublet in the relevant hypercharge normalization.
 
 ## Comparison with the Parent Standard Model List
 
@@ -162,10 +162,10 @@ The four parameters enter through $g$, $g_{\mathrm Y}$, $\mu^2$ and $\lambda$, t
 
 | Symbol | Meaning |
 |---|---|
-| $W_{a,\imath}$, $B_\imath$ | The four connections |
+| $W_{a,\imath}$, $B_{\imath}$ | The four connections |
 | $F_{a,\imath\jmath}$, $B_{\imath\jmath}$ | Their curvatures |
 | $H$, $H^\dagger$ | The scalar doublet and its conjugate |
-| $D_\imath$ | The gauge-covariant derivative |
+| $D_{\imath}$ | The gauge-covariant derivative |
 | $Y_{\mathrm{hch}}$ | Hypercharge of the doublet, $\tfrac12$ |
 | $\mu^2$, $\lambda$ | Potential parameters |
 

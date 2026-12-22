@@ -16,12 +16,12 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-i\bar\sigma_{\imath}\partial_\imath\bar\nu=0\quad(\text{minimal, massless});
+i\bar\sigma_{\imath}\partial_{\imath}\bar\nu=0\quad(\text{minimal, massless});
 \qquad
 \mathcal L_{\mathrm{Maj}}
 =-\frac12 m_\nu\left(\nu_L^T C\nu_L+\mathrm{h.c.}\right)
 \quad\Longleftrightarrow\quad
-i\bar\sigma_{\imath}\partial_\imath\bar\nu-m_\nu\nu=0 .
+i\bar\sigma_{\imath}\partial_{\imath}\bar\nu-m_\nu\nu=0 .
 \;}
 $$
 
@@ -47,14 +47,14 @@ $$
 This operator is dimension five, so it is outside the dimension-four census of [the complete density](the-complete-lagrangian-density-of-the-electroweak-model.html). The minimal model's neutrino equation is therefore the massless Weyl equation
 
 $$
-i\bar\sigma_{\imath}\partial_\imath\bar\nu_{Li}=0,
+i\bar\sigma_{\imath}\partial_{\imath}\bar\nu_{Li}=0,
 \qquad i=1,2,3 .
 $$
 
 Once a Majorana mass is generated, the two-component field satisfies the Majorana equation
 
 $$
-i\bar\sigma_{\imath}\partial_\imath\bar\nu-m_\nu\nu=0,
+i\bar\sigma_{\imath}\partial_{\imath}\bar\nu-m_\nu\nu=0,
 \qquad
 \nu_{c}=\nu ,
 $$
@@ -76,12 +76,12 @@ The central relation of the article is
 
 $$
 \boxed{\;
-i\bar\sigma_{\imath}\partial_\imath\bar\nu=0\quad(\text{minimal, massless});
+i\bar\sigma_{\imath}\partial_{\imath}\bar\nu=0\quad(\text{minimal, massless});
 \qquad
 \mathcal L_{\mathrm{Maj}}
 =-\frac12 m_\nu\left(\nu_L^T C\nu_L+\mathrm{h.c.}\right)
 \quad\Longleftrightarrow\quad
-i\bar\sigma_{\imath}\partial_\imath\bar\nu-m_\nu\nu=0 .
+i\bar\sigma_{\imath}\partial_{\imath}\bar\nu-m_\nu\nu=0 .
 \;}
 $$
 
@@ -112,7 +112,7 @@ Applied to this article, the ledger gives: The Neutral Fermion and Its Mass is c
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -147,7 +147,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
@@ -169,7 +169,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 ## Checks
 
 1. Minimal content: three left-handed neutrinos, no $\nu_R$, no renormalisable neutrino mass.
-2. Majorana equation $i\bar\sigma_{\imath}\partial_\imath\bar\nu-m_\nu\nu=0$ applies only after a mass is generated.
+2. Majorana equation $i\bar\sigma_{\imath}\partial_{\imath}\bar\nu-m_\nu\nu=0$ applies only after a mass is generated.
 3. The gauge-invariant mass is the dimension-five Weinberg operator $LLHH/\Lambda$.
 4. Neutrinos are colour singlets; no colour multiplicity factor or colour vertex.
 5. $Z$ coupling is left-handed with $T_3=1/2$, $Q=0$; photon coupling zero.

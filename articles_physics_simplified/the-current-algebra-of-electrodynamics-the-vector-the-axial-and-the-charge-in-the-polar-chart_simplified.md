@@ -47,10 +47,10 @@ The equal-time commutator is $[j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^3(\vec
 The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:
 
 $$
-\partial_\imath j^{5}_\imath=\frac{\alpha_u}{2}F\tilde F+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
+\partial_{\imath} j^{5}_{\imath}=\frac{\alpha_u}{2}F\tilde F+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
 $$
 
-With $e^{2}=\alpha_u$ the anomaly coefficient is $\alpha_u/2=1/(861.023\times2)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m$ is a frequency: for the electron $2m_e=3.34\times10^{-23}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, $\delta P=2i2\pi\alpha_u\bar\psi\psi$, so $[Q_5,P]=2i\bar\psi\psi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_\imath]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
+With $e^{2}=\alpha_u$ the anomaly coefficient is $\alpha_u/2=1/(861.023\times2)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m$ is a frequency: for the electron $2m_e=3.34\times10^{-23}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, $\delta P=2i2\pi\alpha_u\bar\psi\psi$, so $[Q_5,P]=2i\bar\psi\psi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_{\imath}]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
 
 ### 5. The axial Gordon companion: the two slots exchanged
 
@@ -68,7 +68,7 @@ $$
 \vec v=\frac{\nabla\varsigma-e\vec A}{m}.
 $$
 
-With $\psi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma}$ in the abelian case, the charge density is the amplitude squared and the current is density times velocity; the velocity is the gauge-invariant phase gradient. It is a vector of the base — one tangent vector at each point — while $U^{\natural}\partial_\imath U$ is an algebra element and a connection rather than a velocity; the two coincide up to $2\pi i$ in the abelian case because a $U(1)$ connection is a pure gradient. Under $\varsigma\mapsto\varsigma+e\chi$ and $A_\imath\mapsto A_\imath+\partial_\imath\chi$ the combination moves by $e\partial_\imath\chi-e\partial_\imath\chi=0$, so velocity is gauge invariant and phase is not; a closed loop encloses $2\pi$ per flux quantum $1/e$, which is $1/e=29.3$.
+With $\psi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma}$ in the abelian case, the charge density is the amplitude squared and the current is density times velocity; the velocity is the gauge-invariant phase gradient. It is a vector of the base — one tangent vector at each point — while $U^{\natural}\partial_{\imath} U$ is an algebra element and a connection rather than a velocity; the two coincide up to $2\pi i$ in the abelian case because a $U(1)$ connection is a pure gradient. Under $\varsigma\mapsto\varsigma+e\chi$ and $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\chi$ the combination moves by $e\partial_{\imath}\chi-e\partial_{\imath}\chi=0$, so velocity is gauge invariant and phase is not; a closed loop encloses $2\pi$ per flux quantum $1/e$, which is $1/e=29.3$.
 
 ### 7. The chart's bracket and a worked flow
 

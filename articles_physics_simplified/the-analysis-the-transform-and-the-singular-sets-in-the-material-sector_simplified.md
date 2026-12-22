@@ -25,7 +25,7 @@ $$
 \Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_t}^{2}
 $$
 
-has inertia $(3,1)$ on $\mathbb{B}_\Phi$, $(1,3)$ on $\mathbb{B}_\Psi$, $(4,0)$ on $\mathbb{B}_H$, $(0,4)$ on $\mathbb{B}_{iH}$. The symbol $S(\xi)=\sum\xi_\imath\mathsf M_2(e_\imath)$ has $\det S(\xi)=N(\xi)$; on the slice $\xi=(i\omega,\vec k)$ gives $-\omega^{2}+\lvert\vec k\rvert^{2}$, so the characteristic set is the light cone.
+has inertia $(3,1)$ on $\mathbb{B}_\Phi$, $(1,3)$ on $\mathbb{B}_\Psi$, $(4,0)$ on $\mathbb{B}_H$, $(0,4)$ on $\mathbb{B}_{iH}$. The symbol $S(\xi)=\sum\xi_{\imath}\mathsf M_2(e_{\imath})$ has $\det S(\xi)=N(\xi)$; on the slice $\xi=(i\omega,\vec k)$ gives $-\omega^{2}+\lvert\vec k\rvert^{2}$, so the characteristic set is the light cone.
 
 ### 2. The transform
 
@@ -41,7 +41,7 @@ with $N(W)=1$: never a zero divisor. Inversion is unconditional; Plancherel hold
 
 The quadratic map $F_{\tilde C}(\tilde Q)=\tilde Q^{2}+\tilde C$ has differential determinant $16N(\tilde Q)Q_t^{2}=-16N(\tilde Q)p_0^{2}$ on the slice. Its critical set is $\mathcal N_\Phi\cup\mathfrak{k}$ (light cone plus the pure slice $p_0=0$); the kernel has dimension $1$ on the light cone and $2$ on the carrier. The square maps the material slice into the informational slice.
 
-On the phase-space biquaternion $\vec Z=\vec q+i\vec p$, $\mathrm{Sc}(\vec Z^{*}\vec W)=g+i\omega$ with $\omega=\sum dq_\imath\wedge dp_\imath$; $N$ is the holomorphic companion whose zero set is the norm cone. The material slice is Lagrangian ($\omega|_{\mathbb{B}_\Phi}=0$), and the light cone is the degenerate coadjoint orbit $S=0$.
+On the phase-space biquaternion $\vec Z=\vec q+i\vec p$, $\mathrm{Sc}(\vec Z^{*}\vec W)=g+i\omega$ with $\omega=\sum dq_{\imath}\wedge dp_{\imath}$; $N$ is the holomorphic companion whose zero set is the norm cone. The material slice is Lagrangian ($\omega|_{\mathbb{B}_\Phi}=0$), and the light cone is the degenerate coadjoint orbit $S=0$.
 
 ## What This Simplification Omits
 

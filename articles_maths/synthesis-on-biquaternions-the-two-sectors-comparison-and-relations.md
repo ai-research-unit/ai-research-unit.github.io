@@ -4,7 +4,7 @@
 
 This is the lead article of the Informational-Material Synthesis on Biquaternions series. It is the third series under the parent **Informational-Material Theory on Biquaternions**, after the [Informational Theory on Biquaternions](biquaternion-information-theory-states-entropy-and-relative-entropy.html) and the [Material Theory on Biquaternions](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The first treats the Hermitian sector $\mathbb{B}_\Psi$, the second the anti-Hermitian sector $\mathbb{B}_\Phi$. The synthesis treats the pair $(\mathbb{B}_\Psi,\mathbb{B}_\Phi)$ inside the single biquaternion algebra $\mathbb{B}$. The general theory of the pair $(A^{+},A^{-})$ of an algebra with involution is [Informational-Material Synthesis: The Two Sectors and Their Comparison](informational-material-synthesis-the-two-sectors-and-their-comparison.html); this series is its biquaternion instance.
 
-The synthesis does not introduce a third slice. It compares the two existing sectors: the linear exchange by the central $i$, the restrictions and signs of the four forms, the shared spectral functions, the group actions that fix them, the two null cones, and the two maps that move between the sectors, $X\mapsto iX$ and $X\mapsto X^2$.
+The synthesis does not introduce a third slice. It compares the two existing sectors: the linear exchange by the central $i$, the restrictions and signs of the four forms, the shared spectral functions, the group actions that fix them, the two null cones, and the two maps that move between the sectors, $\tilde Q_1\mapsto i\tilde Q_1$ and $\tilde Q_1\mapsto \tilde Q_1^2$.
 
 **Boundary.** This is pure mathematics. It uses the algebra, its involutions, its products, forms and norms, its subsets and its group actions. It does not assume a physical energy, mass, time, dynamics, probability interpretation, state or entropy. When the word “conservation” occurs, it names invariance under a named group action and nothing more.
 
@@ -35,12 +35,12 @@ The synthesis does not introduce a third slice. It compares the two existing sec
 The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, central imaginary $i$, quaternion conjugation ${}^{\natural}$ and Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The two sectors are the fixed and anti-fixed spaces of ${}^{*}$:
 
 $$
-\mathbb{B}_\Psi=\{Q\in\mathbb{B}:Q^{*}=Q\}
- =\{t e_t+i\vec s:t\in\mathbb{R},\ \vec s\in\mathbb{R}^3\},
+\mathbb{B}_\Psi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=\tilde Q\}
+ =\{q_te_t+i\vec q':q_t\in\mathbb{R},\ \vec q'\in\mathbb{R}^3\},
 $$
 $$
-\mathbb{B}_\Phi=\{Q\in\mathbb{B}:Q^{*}=-Q\}
- =\{i p_0e_t+\vec p:p_0\in\mathbb{R},\ \vec p\in\mathbb{R}^3\}.
+\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\}
+ =\{iq'_te_t+\vec q:q'_t\in\mathbb{R},\ \vec q\in\mathbb{R}^3\}.
 $$
 
 They are complementary real four-dimensional subspaces, $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$. The central $i$ maps one onto the other and satisfies $i^2=-\mathrm{id}$.
@@ -71,13 +71,13 @@ The synthesis is the comparison series for the pair $(\mathbb{B}_\Psi,\mathbb{B}
 | symbol | meaning |
 | --- | --- |
 | $\mathbb{B}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ |
-| $\mathbb{B}_\Psi$ | Hermitian sector $\{t e_t+i\vec s\}$ |
-| $\mathbb{B}_\Phi$ | anti-Hermitian sector $\{ip_0e_t+\vec p\}$ |
-| $J$ | multiplication by the central $i$, $J(X)=iX$ |
+| $\mathbb{B}_\Psi$ | Hermitian sector $\{q_te_t+i\vec q'\}$ |
+| $\mathbb{B}_\Phi$ | anti-Hermitian sector $\{iq'_te_t+\vec q\}$ |
+| $J$ | multiplication by the central $i$, $J(\tilde Q_1)=i\tilde Q_1$ |
 | $P,N,H,\mathrm{Kr}$ | the plain, quaternionic, Hermitian and Krein forms |
 | $B^2$ | $Q_x^2+Q_y^2+Q_z^2$ |
-| $\mathrm{Ad}_U$ | $X\mapsto UXU^{*}$ for $UU^{*}=e_t$ |
-| $\mathrm{Sd}_Q$ | $X\mapsto QXQ^{*}$ for $\lvert N(Q)\rvert=1$ |
+| $\mathrm{Ad}_{\tilde U}$ | $\tilde Q_1\mapsto \tilde U\tilde Q_1\tilde U^{*}$ for $\tilde U\tilde U^{*}=e_t$ |
+| $\mathrm{Sd}_{\tilde Q}$ | $\tilde Q_1\mapsto \tilde Q\tilde Q_1\tilde Q^{*}$ for $\lvert N(\tilde Q)\rvert=1$ |
 
 ## Further Reading
 

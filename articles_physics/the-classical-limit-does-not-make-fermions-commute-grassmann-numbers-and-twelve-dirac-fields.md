@@ -103,7 +103,7 @@ The de-gauging move kept the carriers and deleted the vertices, and it kept the 
 a vertex.
 
 **What the move deleted.** Five couplings to zero, fifty-three vertices to zero. A vertex such as
-$i\bar{\tilde{Ξ}}_{\mathrm{sp}}\,\vec e_{\imath}\,\tilde{Ξ}_{\mathrm{sp}}\,\vec e_{\mathrm{spt}(\imath)} A_\imath$ is odd-odd-even, hence even, and its deletion changes no grading. The move had no
+$i\bar{\tilde{Ξ}}_{\mathrm{sp}}\,\vec e_{\imath}\,\tilde{Ξ}_{\mathrm{sp}}\,\vec e_{\mathrm{spt}(\imath)} A_{\imath}$ is odd-odd-even, hence even, and its deletion changes no grading. The move had no
 mechanism for changing statistics and did not change it.
 
 **Why the count is thirteen and twelve.** The bosonic count is forced by the gauge content and the scalar: nine

@@ -36,10 +36,10 @@ Every numerical value displayed below was recomputed in double precision.
 
 ### The Modulus–Unit Form Recalled
 
-For a reduced biquaternion $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ the bar is $\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the product
+For a reduced biquaternion $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ the bar is $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the product
 
 $$
-\breve Q\bar \breve Q = \bigl(|Q_t|^{2} + |Q_r|^{2}\bigr) + 2i\vec u_{\mathrm r}\operatorname{Re}(iQ_t\bar Q_r)
+\breve Q\bar{\breve Q} = \bigl(|Q_t|^{2} + |Q_r|^{2}\bigr) + 2i\vec u_{\mathrm r}\operatorname{Re}(iQ_t\bar Q_r)
 $$
 
 lies in the cone $P$ exactly when $\breve Q$ is invertible. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in $P$, an element of $P$ fixed by the bar, and the unit factor is

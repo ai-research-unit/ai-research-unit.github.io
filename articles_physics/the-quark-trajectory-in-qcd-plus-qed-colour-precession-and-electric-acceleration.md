@@ -16,11 +16,11 @@
 A quark of flavour $f$ has electric charge $Q_f=+\tfrac23$ or $-\tfrac13$, mass $m_f$, and colour charge $Q_{a}$ in the adjoint (classical limit of the colour line). Its equations are
 $$
 \frac{\mathrm dp_{\imath}}{\mathrm d\tau}
-=eQ_fF_{\imath\jmath}\dot x_\jmath
-+g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath,
+=eQ_fF_{\imath\jmath}\dot x_{\jmath}
++g_sQ_{a}G_{a,\imath\jmath}\dot x_{\jmath},
 \qquad
 \frac{\mathrm dQ_{a}}{\mathrm d\tau}
-+g_s f_{abc}\dot x_\imath G_{b,\imath}Q_{c}=0,
++g_s f_{abc}\dot x_{\imath} G_{b,\imath}Q_{c}=0,
 $$
 with $\dot x_{\imath}=\mathrm dx_{\imath}/\mathrm d\tau$, $p_{\imath}=m_f\dot x_{\imath}$, and
 $$
@@ -32,7 +32,7 @@ The quark also feels the strong force from its own colour charge; a single isola
 
 Take a purely electric static photon field in the $z$ direction, $A_0=-\mathbf E\cdot\mathbf x$ (sign convention), $F_{0i}=E_i$, and set the colour field to zero. Then
 $$
-\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eQ_fF_{\imath\jmath}\dot x_\jmath.
+\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eQ_fF_{\imath\jmath}\dot x_{\jmath}.
 $$
 For a quark starting from rest, the spatial momentum grows in the field direction and the energy grows according to the relativistic work equation; in the non-relativistic limit
 $$
@@ -88,15 +88,15 @@ In the biquaternion language the four-velocity and momentum are biquaternion-val
 
 ## Summary
 
-A quark trajectory in QCD+QED is the superposition of electric acceleration under the Lorentz force $eQ_fF_{\imath\jmath}\dot x_\jmath$ and colour motion under the Wong equation. In a static colour potential the colour charge precesses in the adjoint at a rate set by $g_s\phi$ with conserved norm; in an abelian limit the precession freezes. The electric charge is constant and the photon does not rotate colour. The two forces add in the momentum equation without mixing.
+A quark trajectory in QCD+QED is the superposition of electric acceleration under the Lorentz force $eQ_fF_{\imath\jmath}\dot x_{\jmath}$ and colour motion under the Wong equation. In a static colour potential the colour charge precesses in the adjoint at a rate set by $g_s\phi$ with conserved norm; in an abelian limit the precession freezes. The electric charge is constant and the photon does not rotate colour. The two forces add in the momentum equation without mixing.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
 The quark trajectory is the concrete case of a colour triplet with electric charge $Q_f$. In an external gluon field its colour charge rotates; in an external photon field its electric charge accelerates it; the two effects add without mixing.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\imath T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\imath q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_{\imath} T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_{\imath} q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
-The Bianchi identity $D_\imath\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\imath\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
+The Bianchi identity $D_{\imath}\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_{\imath}\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 
 Boundary terms and the theta angle require separate treatment. At the classical level $G\tilde G$ is a total derivative, so it changes the action only by a boundary term and does not alter the local field equations for variations that vanish at infinity. It nevertheless contributes to the value of the action on topological sectors and therefore to the phase of a quantum configuration. The classical article must state both facts: theta is invisible in the local equations of motion, and theta is not a redundant parameter of the quantum theory. For the abelian field $F\tilde F$ is also a total derivative, but there is no instanton sector and no physical angle in the QED limit.
 

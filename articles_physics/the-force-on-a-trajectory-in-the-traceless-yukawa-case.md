@@ -24,7 +24,7 @@ $$
 **The force.** For a trajectory with velocity $v_{\imath}$ and pair charge $q_{a}$,
 
 $$
-m\frac{dv_{\imath}}{d\tau}=g\sum_{a}\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}q_{a}v_{\jmath},
+m\frac{dv_{\imath}}{d\tau}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}q_{a}v_{\jmath},
 $$
 
 the Lorentz force with the pair label as the charge.

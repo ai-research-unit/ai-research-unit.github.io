@@ -14,7 +14,7 @@ $$
 $$
 is an isometry of $\mathbb{B}_{\mathrm{red}}$ with the norm $\lVert\cdot\rVert$ onto $\mathbb{R}^{4}$ with its standard Euclidean norm, and it is an isomorphism of real vector spaces.
 
-*Proof.* $\lVert \breve Q\rVert^{2} = q_t^{2} + {q'_t}^{2} + q'_r^{2} + {-q_r}^{2}$ is the sum of the squares of the four coordinates, which is the square of the standard Euclidean norm of the quadruple; the map is a bijective real-linear map by *The Four-Vector Element Representation of the Reduced Biquaternions*, and it preserves the norm by the display.
+*Proof.* $\lVert \breve Q\rVert^{2} = q_t^{2} + {q'_t}^{2} + q'_r{}^{2} + {-q_r}^{2}$ is the sum of the squares of the four coordinates, which is the square of the standard Euclidean norm of the quadruple; the map is a bijective real-linear map by *The Four-Vector Element Representation of the Reduced Biquaternions*, and it preserves the norm by the display.
 
 **Corollary (the geometry is the standard one).** Every topological property of the space is the corresponding property of $\mathbb{R}^{4}$: the space is complete, separable, locally compact, second-countable, finite-dimensional and non-compact, and its one-point compactification is $S^{4}$.
 

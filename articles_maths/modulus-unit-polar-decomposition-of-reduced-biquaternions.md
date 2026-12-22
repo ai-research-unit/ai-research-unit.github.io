@@ -67,7 +67,7 @@ real and positive definite. Neither form is the modulus: the first is complex an
 The product $\breve Q\bar{\breve Q}$ is computed from the bar:
 
 $$
-\breve Q\bar \breve Q = (Q_t + Q_r\vec u_{\mathrm r})(\bar Q_t - \vec u_{\mathrm r}\bar Q_r) = \bigl(|Q_t|^{2} + |Q_r|^{2}\bigr) + 2i\vec u_{\mathrm r}\operatorname{Re}(iQ_t\bar Q_r) = q + iq'\vec u_{\mathrm r}, 
+\breve Q\bar{\breve Q} = (Q_t + Q_r\vec u_{\mathrm r})(\bar Q_t - \vec u_{\mathrm r}\bar Q_r) = \bigl(|Q_t|^{2} + |Q_r|^{2}\bigr) + 2i\vec u_{\mathrm r}\operatorname{Re}(iQ_t\bar Q_r) = q + iq'\vec u_{\mathrm r}, 
 $$
 
 with $q = |Q_t|^{2} + |Q_r|^{2}$ and $q' = 2\operatorname{Re}(iQ_t\bar Q_r)$. The key identity is
@@ -372,9 +372,9 @@ $$
 \langle \breve Q\rangle = Q_t^{2} - Q_r^{2}.
 $$
 
-On the scale plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, for $\breve Q = q_t + iq'_r\vec u_{\mathrm r}$ with $q_t, q_r \in \mathbb{R}$, it is $q_t^{2} + q'_r^{2}$, positive definite. On the angle plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, for $\breve Q = -q'_r\vec u_{\mathrm r} + iq_t$, it is $-(q_t^{2} + q'_r^{2})$, negative definite. The algebraic norm therefore has real inertia $(2,2)$, with $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the positive plane and $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ the negative plane. This is the form that sees the split of the algebra.
+On the scale plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, for $\breve Q = q_t + iq'_r\vec u_{\mathrm r}$ with $q_t, q_r \in \mathbb{R}$, it is $q_t^{2} + q'_r{}^{2}$, positive definite. On the angle plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, for $\breve Q = -q'_r\vec u_{\mathrm r} + iq_t$, it is $-(q_t^{2} + q'_r{}^{2})$, negative definite. The algebraic norm therefore has real inertia $(2,2)$, with $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the positive plane and $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ the negative plane. This is the form that sees the split of the algebra.
 
-The reduced norm behaves differently. On $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ it is $q_t^{2} - q'_r^{2}$, and on $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ it is $q'_r^{2} - q_t^{2}$; it is indefinite on both planes, with null lines $q_t = \pm q'_r$ in $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, that is $\mathbb{R}(1\pm i\vec u_{\mathrm r})$, and their $i$-rotates $\mathbb{R}i(1\pm i\vec u_{\mathrm r})$ in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. These four real lines are the real forms of the two complex zero-divisor lines.
+The reduced norm behaves differently. On $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ it is $q_t^{2} - q'_r{}^{2}$, and on $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ it is $q'_r{}^{2} - q_t^{2}$; it is indefinite on both planes, with null lines $q_t = \pm q'_r$ in $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, that is $\mathbb{R}(1\pm i\vec u_{\mathrm r})$, and their $i$-rotates $\mathbb{R}i(1\pm i\vec u_{\mathrm r})$ in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. These four real lines are the real forms of the two complex zero-divisor lines.
 
 **Remark (which form is used where).** The modulus–unit decomposition uses the bar and the positive square root of $\breve Q\bar{\breve Q}$, not the reduced norm and not the algebraic norm. The algebraic norm is recorded here because it is the form whose inertia separates $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ from $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; it does not decide invertibility, and it is not the norm of the polar decomposition.
 
@@ -614,7 +614,7 @@ with positive definite $M_{\breve M_{\mathrm{mod}}}$ with eigenvalues $\varrho_+
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | the reduced biquaternion algebra, basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ |
 | $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ | an element, $Q_t$ the scalar part, $Q_r$ the split part |
-| $\bar \breve Q = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$ | the bar |
+| $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$ | the bar |
 | $Q_+$, $Q_-$ | the two circular components |
 | $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$ | the reduced norm |
 | $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$ | the squared Euclidean norm |

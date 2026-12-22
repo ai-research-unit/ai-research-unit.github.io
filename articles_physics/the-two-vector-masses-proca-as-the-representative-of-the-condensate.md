@@ -11,7 +11,7 @@
 **The claim.** Two pieces of the list give the vector fields their masses,
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2W_{+,\imath} W_{-,\imath}-\tfrac12M_Z^2Z_\imath Z_\imath ,
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2W_{+,\imath} W_{-,\imath}-\tfrac12M_Z^2Z_{\imath} Z_{\imath} ,
 $$
 
 and these two are the only rows of the forty-nine with no counterpart in the invariant enumeration of the unbroken theory. They are not added terms. They are what the scalar kinetic piece becomes when the scalar sits at its minimum, written in the gauge in which the Goldstones are zero.
@@ -33,20 +33,20 @@ $$
 **Written out.**
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W_{+,\imath} W_{-,\imath}-\tfrac12\,M_Z^2\,Z_\imath Z_\imath .
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W_{+,\imath} W_{-,\imath}-\tfrac12\,M_Z^2\,Z_{\imath} Z_{\imath} .
 $$
 
-The factor of two is the reality of the neutral field. $W_{+,\imath} W_{-,\imath}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_\imath Z_\imath$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
+The factor of two is the reality of the neutral field. $W_{+,\imath} W_{-,\imath}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_{\imath} Z_{\imath}$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
 
-Why the photon and the gluon have no such row. Their masses are zero. A piece $M_\gamma^2A_\imath A_\imath$ would break the $U(1)_{\mathrm{em}}$ that the photon gauges, and a piece $M_g^2\sum_{a}\sum_{\imath}\varepsilon_{\imath}G_{a,\imath}G_{a,\imath}$ would break colour. The two zeros are the statement that the vacuum is neutral under both groups.
+Why the photon and the gluon have no such row. Their masses are zero. A piece $M_\gamma^2A_{\imath} A_{\imath}$ would break the $U(1)_{\mathrm{em}}$ that the photon gauges, and a piece $M_g^2\sum_{a}\sum_{\imath}\varepsilon_{\imath}G_{a,\imath}G_{a,\imath}$ would break colour. The two zeros are the statement that the vacuum is neutral under both groups.
 
 ## The Obstruction and Its Resolution
 
-The obstruction, restated in one line. Under a gauge transformation the connection shifts by a derivative, $\delta A_\imath=\partial_\imath\alpha$, so $\delta(\sum_{\imath}\varepsilon_{\imath}A_{\imath}A_{\imath})=2\sum_{\imath}\varepsilon_{\imath}A_{\imath}\partial_{\imath}\alpha$, which is not zero and is not a total derivative unless $\partial\cdot A=0$. A mass term therefore cannot be invariant.
+The obstruction, restated in one line. Under a gauge transformation the connection shifts by a derivative, $\delta A_{\imath}=\partial_{\imath}\alpha$, so $\delta(\sum_{\imath}\varepsilon_{\imath}A_{\imath}A_{\imath})=2\sum_{\imath}\varepsilon_{\imath}A_{\imath}\partial_{\imath}\alpha$, which is not zero and is not a total derivative unless $\partial\cdot A=0$. A mass term therefore cannot be invariant.
 
-The resolution, restated in one line. The mass term is not in the invariant Lagrangian. It is in the expansion of $-\sum_\imath(D_\imath H)^\dagger(D_\imath H)$ about $H=(0,(v+h)/\sqrt2)$, and the field that would have made it non-invariant — the Goldstone — has been removed by the gauge choice.
+The resolution, restated in one line. The mass term is not in the invariant Lagrangian. It is in the expansion of $-\sum_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)$ about $H=(0,(v+h)/\sqrt2)$, and the field that would have made it non-invariant — the Goldstone — has been removed by the gauge choice.
 
-The two statements are one statement. In a general gauge the mass term is accompanied by the mixing term $M_W\partial_\imath G_{+}W_{-,\imath}$ and by the Goldstone's own kinetic term, and the combination is invariant. In unitary gauge the mixing term and the Goldstone are gone and the mass term stands alone, which is why it looks like a Proca term added by hand.
+The two statements are one statement. In a general gauge the mass term is accompanied by the mixing term $M_W\partial_{\imath} G_{+}W_{-,\imath}$ and by the Goldstone's own kinetic term, and the combination is invariant. In unitary gauge the mixing term and the Goldstone are gone and the mass term stands alone, which is why it looks like a Proca term added by hand.
 
 What a reader should not conclude. That the two rows are exceptions to the audit of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). The audit is of the unbroken expression, where these two rows do not appear. The broken expression has them because it is a different basis for the same function.
 
@@ -55,14 +55,14 @@ What a reader should not conclude. That the two rows are exceptions to the audit
 **The variation.** Varying $W_{+,\imath}$ in the two pieces plus its kinetic piece gives
 
 $$
-\partial_\jmath W_{+,\jmath\imath}+M_W^2W_{+,\imath}=0 ,
+\partial_{\jmath} W_{+,\jmath\imath}+M_W^2W_{+,\imath}=0 ,
 $$
 
-and taking the divergence gives $M_W^2\partial_\imath W_{+,\imath}=0$, so $\partial\cdot W_{+}=0$. The constraint is what reduces four components to three.
+and taking the divergence gives $M_W^2\partial_{\imath} W_{+,\imath}=0$, so $\partial\cdot W_{+}=0$. The constraint is what reduces four components to three.
 
 Three polarisations, and where the third came from. A massless vector has two transverse polarisations. The constraint removes the longitudinal one when $M=0$ and permits it when $M\ne0$. The permitted one is the Goldstone mode, and the count $2\to3$ is the count of the eaten scalar.
 
-Why the equation has no gauge invariance left. The Proca equation is not invariant under $W_\imath\mapsto W_\imath+\partial_\imath\alpha$; the mass term breaks it. That is not a defect of the broken description. It is the statement that the gauge symmetry is realised non-linearly, with the Goldstone absorbed.
+Why the equation has no gauge invariance left. The Proca equation is not invariant under $W_{\imath}\mapsto W_{\imath}+\partial_{\imath}\alpha$; the mass term breaks it. That is not a defect of the broken description. It is the statement that the gauge symmetry is realised non-linearly, with the Goldstone absorbed.
 
 ## The Masses Are One Number and One Angle
 
@@ -87,12 +87,12 @@ What the framework does not supply. Neither $g$ nor $v$ nor $\theta_W$. The thre
 5. The polarisation count. $2\to3$ per massive vector, and the third is the eaten Goldstone.
 6. The ratio. $M_W^2/M_Z^2=\cos^2\theta_W$, recomputed from the two relations.
 7. The invariance test. $\delta(M^2\sum_{\imath}\varepsilon_{\imath}W_{\imath}W_{\imath})=2M^2\sum_{\imath}\varepsilon_{\imath}W_{\imath}\partial_{\imath}\alpha\ne0$, so the piece is not invariant on its own.
-8. The audit's consistency. The two rows are absent from the unbroken list, which is why [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) excludes $V_\imath V_\imath$ for $\gamma$ and $G_a$ and admits it for $W$ and $Z$ only through the scalar kinetic term.
-9. The lineage. Both rows descend from $-\sum_\imath(D_\imath H)^\dagger(D_\imath H)$, as [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) tabulates.
+8. The audit's consistency. The two rows are absent from the unbroken list, which is why [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) excludes $V_{\imath} V_{\imath}$ for $\gamma$ and $G_a$ and admits it for $W$ and $Z$ only through the scalar kinetic term.
+9. The lineage. Both rows descend from $-\sum_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)$, as [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) tabulates.
 
 ## Summary
 
-The two vector mass pieces are $-M_W^2W_{+,\imath} W_{-,\imath}$ and $-\tfrac12M_Z^2Z_\imath Z_\imath$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
+The two vector mass pieces are $-M_W^2W_{+,\imath} W_{-,\imath}$ and $-\tfrac12M_Z^2Z_{\imath} Z_{\imath}$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
 
 The factor of two between them is the difference between a complex field and a real one, and it propagates into the $hVV$ couplings, the propagators and the polarisation sums.
 

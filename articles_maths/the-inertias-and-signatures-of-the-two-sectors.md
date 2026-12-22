@@ -52,13 +52,13 @@ When the sectors are $N$-orthogonal, $(p,q)=(p_{+}+p_{-},q_{+}+q_{-})$. When the
 
 ## The Instances
 
-**Quaternions.** $A=\mathbb H$ with quaternion conjugation; $A^{+}=\mathbb R$, $A^{-}=\operatorname{Im}\mathbb H$; $N(Q)=|Q|^{2}$ positive definite. Inertias: $N^{+}$ is $(1,0)$, $N^{-}$ is $(3,0)$, ambient $(4,0)$. $H=N$ on the sector is positive definite.
+**Quaternions.** $A=\mathbb H$ with quaternion conjugation; $A^{+}=\mathbb R$, $A^{-}=\operatorname{Im}\mathbb H$; $N(\tilde q)=|\tilde q|^{2}$ positive definite. Inertias: $N^{+}$ is $(1,0)$, $N^{-}$ is $(3,0)$, ambient $(4,0)$. $H=N$ on the sector is positive definite.
 
 **Split quaternions.** $A=M_2(\mathbb R)$ with the symplectic involution; $A^{+}=\mathbb R I$, $A^{-}=\mathfrak{sl}_2(\mathbb R)$; $N=\det$. Inertias: $N^{+}$ is $(1,0)$, $N^{-}$ is $(1,2)$, ambient $(2,2)$; the form is indefinite on the material sector.
 
 **Matrix algebras.** For $A=M_n(\mathbb R)$ with the transpose and $N(X)=\operatorname{tr}(X^{2})$: $A^{+}$ is symmetric, $N^{+}$ is positive definite of inertia $(n(n+1)/2,0)$ because $N(X)=\operatorname{tr}(X^{\mathsf T}X)$ on symmetric $X$; $A^{-}=\mathfrak{so}(n)$, $N^{-}$ is negative definite of inertia $(0,n(n-1)/2)$ because $N(X)=-\operatorname{tr}(X^{\mathsf T}X)$ on skew $X$; the ambient inertia is $(n(n+1)/2,n(n-1)/2)$. For $A=M_n(\mathbb C)$ with the conjugate transpose and $N(X)=\operatorname{tr}(X^{2})$ (complex-valued): on the Hermitian sector $N(X)=\operatorname{tr}(XX^{*})>0$, on the skew-Hermitian sector $N(X)=-\operatorname{tr}(XX^{*})<0$, so the inertias are $(n^{2},0)$ and $(0,n^{2})$; the real form $\operatorname{Re}N$ has inertia $(n^{2},n^{2})$.
 
-**Biquaternion.** $A=\mathbb B$, $\sigma={}^{*}$, $N(Q)=\mathrm{Sc}(Q^{\natural}Q)$; the real sectors $\mathbb B_\Psi$ and $\mathbb B_\Phi$ have inertias $(1,3)$ and $(3,1)$ respectively; $\operatorname{Re}N$ has inertia $(4,4)$. The $H$ form is positive definite of inertia $(4,0)$ on each sector.
+**Biquaternion.** $A=\mathbb B$, $\sigma={}^{*}$, $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$; the real sectors $\mathbb B_\Psi$ and $\mathbb B_\Phi$ have inertias $(1,3)$ and $(3,1)$ respectively; $\operatorname{Re}N$ has inertia $(4,4)$. The $H$ form is positive definite of inertia $(4,0)$ on each sector.
 
 **The Krein companion.** If (fs) holds with $J_0$, the inertia of $\mathrm{Kr}_{J_0}$ is $(p_0,q_0)$ where $p_0,q_0$ are the dimensions of the eigenspaces of $J_0$; on the biquaternion algebra with $J_0={}^{\natural}$ the complex signature is $(1,3)$ and the realified inertia is $(2,6)$, while on the sectors $\mathrm{Kr}=\pm N$ and the inertia is that of $N^{\pm}$ up to sign.
 

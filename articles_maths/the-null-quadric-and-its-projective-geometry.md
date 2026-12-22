@@ -25,11 +25,11 @@ The article owns the four null sets, the degenerate quadric of the reduced norm 
 **Proposition (the sign of the forms).** On the real coordinates $(q_t, q'_t, q_r, q'_r)$ the four norms are
 
 $$
-B = q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2} + 2i(q_tq'_t - q'_rq_r),  \qquad N = q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2} + 2i(q_tq'_t + q'_rq_r), 
+B = q_t^{2} - q'_t{}^{2} + q'_r{}^{2} - q_r^{2} + 2i(q_tq'_t - q'_rq_r),  \qquad N = q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2} + 2i(q_tq'_t + q'_rq_r), 
 $$
 
 $$
-H = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2},  \qquad K = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}.
+H = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2},  \qquad K = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}.
 $$
 
 Hence $\langle\cdot,\cdot\rangle_{*}$ is a real quadratic form of inertia $(2,2)$, $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite of inertia $(4,0)$, and $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are complex-valued forms whose real and imaginary parts are each of inertia $(2,2)$.
@@ -70,7 +70,7 @@ the two summands of the direct product, and the null cone of the reduced norm is
 
 ## The Smooth Quadric of the Indefinite Hermitian Form
 
-**Theorem (the quadric of $\langle\cdot,\cdot\rangle_{*}$ is smooth).** The real form $\langle \cdot, \cdot\rangle_* = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2}$ is non-degenerate of inertia $(2,2)$, its null cone is a real three-dimensional cone, and its projectivisation is a smooth quadric surface in $\mathbb{P}^{3}_{\mathbb{R}}$.
+**Theorem (the quadric of $\langle\cdot,\cdot\rangle_{*}$ is smooth).** The real form $\langle \cdot, \cdot\rangle_* = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2}$ is non-degenerate of inertia $(2,2)$, its null cone is a real three-dimensional cone, and its projectivisation is a smooth quadric surface in $\mathbb{P}^{3}_{\mathbb{R}}$.
 
 **Proof.** The gradient of $\langle\cdot\rangle_{*}$ is $2(q_t, q'_t, -q'_r, q_r)$, which vanishes only at the origin, so the cone is a smooth hypersurface and its projectivisation is a smooth quadric; the inertia is read from the diagonal form $\operatorname{diag}(1,1,-1,-1)$.
 

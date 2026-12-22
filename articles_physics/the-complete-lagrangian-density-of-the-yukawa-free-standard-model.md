@@ -26,15 +26,15 @@ The physical symmetric density is
 
 $$
 -\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
-+(D_\imath H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2.
++(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2.
 $$
 
 In unitary gauge the quadratic and cubic-quartic bosonic pieces are
 
 $$
 -\frac14G^2-\frac14F^2-\frac14Z^2-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
-+\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath}
-+\frac12(\partial_\imath h)^2-\frac12m_h^2h^2,
++\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_{\imath} Z_{\imath}
++\frac12(\partial_{\imath} h)^2-\frac12m_h^2h^2,
 $$
 
 $$
@@ -67,7 +67,7 @@ The quantum density adds gauge-fixing and ghosts; the physical parameter count i
 
 | Symbol | Meaning |
 |---|---|
-| $D_\imath$ | Covariant derivative, $\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$ |
+| $D_{\imath}$ | Covariant derivative, $\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$ |
 | $Y_{u},Y_{d},Y_{e}$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
 | $45$ | Massless Weyl components over three chiral generations with colour |
@@ -83,7 +83,7 @@ $$
 \qquad Y_{u}=Y_{d}=Y_{e}=0,\quad \theta_{\mathrm{QCD}}\to0.\;}
 $$
 
-In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
+In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
 
 ### Derivation in Steps
 
@@ -91,7 +91,7 @@ The statement of this article follows from the field content, the gauge group an
 
 1. Write the symmetric-phase density as the three curvature squares plus the massless chiral fermion kinetic term plus the scalar kinetic and potential terms.
 2. Set $Y_{u}=Y_{d}=Y_{e}=0$ so that no Yukawa bilinear and no fermion mass term appears; set the theta angle to zero by chiral rephasing because the quarks are massless.
-3. Add the gauge-fixing term $-\frac1{2\xi}\sum_a(\partial_\imath W_{a,\imath})^2-\frac1{2\xi_B}(\partial_\imath B_{\imath})^2-\frac1{2\zeta}\sum_A(\partial_\imath G_{A,\imath})^2$ and the ghost term when passing to the quantum action.
+3. Add the gauge-fixing term $-\frac1{2\xi}\sum_a(\partial_{\imath} W_{a,\imath})^2-\frac1{2\xi_B}(\partial_{\imath} B_{\imath})^2-\frac1{2\zeta}\sum_A(\partial_{\imath} G_{A,\imath})^2$ and the ghost term when passing to the quantum action.
 4. Shift the Higgs doublet to unitary gauge, $H=(0,(v+h)/\sqrt2)^T$, expand the kinetic and potential terms, and diagonalise the neutral vector mass matrix.
 5. Read off the broken-phase density: Proca terms for $W_{\pm}$ and $Z$, massless kinetic terms for the photon and gluons, the Higgs terms around $v$, and the massless chiral fermion terms.
 6. Verify that the only differences from the parent Standard Model density are the vanishing fermion masses, the vanishing $h\bar ff$ and Goldstone–fermion couplings, and the absence of physical theta and CKM.
@@ -115,8 +115,8 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The boxed symmetric-phase density is $\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f\bar\psi_f i\mathbf D\psi_f+(D_\imath H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
-- In the broken phase the vector mass terms are $M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath}$ with $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$; the photon and gluons remain massless.
+- The boxed symmetric-phase density is $\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f\bar\psi_f i\mathbf D\psi_f+(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
+- In the broken phase the vector mass terms are $M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_{\imath} Z_{\imath}$ with $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$; the photon and gluons remain massless.
 - The Higgs potential around $v$ is $\frac12m_h^2h^2+\frac{\lambda v}{\sqrt2}h^3+\frac{\lambda}{4}h^4$ with $m_h^2=2\lambda v^2$.
 - The fermion density contains only kinetic and gauge-coupling terms; there is no $\bar\psi\psi$, $h\bar\psi\psi$ or Goldstone–fermion term.
 - Gauge-fixing and ghost contributions belong to the quantum action only and cancel in physical amplitudes.
@@ -164,7 +164,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check that gauge-fixing and ghost terms are absent from the physical density and appear only in the quantum action.
 4. Check the absence of all Yukawa-induced terms: no $h\bar ff$, Goldstone–fermion or charged-Higgs–fermion vertex.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$; the field strengths are $G_{A,\imath\jmath}=\partial_\imath G_{A,\jmath}-\partial_\jmath G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 
@@ -172,11 +172,11 @@ The answer would change if any of the defining specialisations were relaxed. Res
 
 ### Sign, Factor and Convention Notes
 
-Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\imath X_\imath Y_\imath=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau_{a}\tau_{b})=2\delta_{ab}$ for the Pauli matrices with $T_{a}=\tau_{a}/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G_{A,\imath\jmath}=\frac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{A,\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
+Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau_{a}\tau_{b})=2\delta_{ab}$ for the Pauli matrices with $T_{a}=\tau_{a}/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G_{A,\imath\jmath}=\frac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{A,\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Complete density: symmetric and broken forms — gauge, massless fermion and scalar blocks; broken vector and Higgs masses; no Yukawa block. Quantum terms: gauge fixing and ghosts — present in the quantum action, absent from the classical density. Restoring $Y_{u},Y_{d},Y_{e}$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$, $G_{A,\imath\jmath}=\partial_\imath G_{A,\jmath}-\partial_\jmath G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Complete density: symmetric and broken forms — gauge, massless fermion and scalar blocks; broken vector and Higgs masses; no Yukawa block. Quantum terms: gauge fixing and ghosts — present in the quantum action, absent from the classical density. Restoring $Y_{u},Y_{d},Y_{e}$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$, $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$.
 
 ## Further Reading
 

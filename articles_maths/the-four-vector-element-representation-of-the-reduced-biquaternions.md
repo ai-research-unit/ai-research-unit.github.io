@@ -57,6 +57,7 @@ q'_r&q_r&q'_t&q_t
 \qquad
 A_t=\begin{pmatrix}q_t&-q'_t\\ q'_t&q_t\end{pmatrix},\quad A_r=\begin{pmatrix}q_r&-q'_r\\ q'_r&q_r\end{pmatrix}\;
 },
+$$
 where $A_t$ and $A_r$ are the real $2\times2$ matrices of the multiplication by the complex numbers $Q_t$ and $Q_r$.
 
 *Proof.* Apply $L_{\breve Q}$ to the four basis elements and read the columns: on $1$, $\breve Q$ gives $(q_t,q'_t,q_r,q'_r)$; on $i$, $i\breve Q=(-q'_t+iq_t)+(-q'_r+iq_r)\vec u_{\mathrm r}$ gives $(-q'_t,q_t,-q'_r,q_r)$; on $\vec u_{\mathrm r}$, $\breve Q\vec u_{\mathrm r}=-Q_r+Q_t\vec u_{\mathrm r}$ gives $(-q_r,-q'_r,q_t,q'_t)$; on $i\vec u_{\mathrm r}$, $i\breve Q\vec u_{\mathrm r}=-iQ_r+iQ_t\vec u_{\mathrm r}$ gives $(q'_r,-q_r,-q'_t,q_t)$. The block form follows: the diagonal blocks are $A_t$ and the off-diagonal blocks are $\mp A_r$, since right multiplication by $Q_r$ is represented by $A_r$.
@@ -94,7 +95,7 @@ so the element is invertible exactly when the real matrix of its multiplication 
 
 **Theorem (the coordinates of the conjugations).** For $\breve Q = q_t + q_r\vec u_{\mathrm r} + iq'_t + iq'_r\vec u_{\mathrm r}$,
 $$
-\bar \breve Q = q_t - q_r\vec u_{\mathrm r} - iq'_t + iq'_r\vec u_{\mathrm r} = (q_t, -q'_t, -q_r, q'_r),
+\bar{\breve Q} = q_t - q_r\vec u_{\mathrm r} - iq'_t + iq'_r\vec u_{\mathrm r} = (q_t, -q'_t, -q_r, q'_r),
 $$
 $$
 \breve Q_{\mathrm{ts}} = q_t - q_r\vec u_{\mathrm r} + iq'_t - iq'_r\vec u_{\mathrm r} = (q_t, q'_t, -q_r, -q'_r),
@@ -122,19 +123,19 @@ The fixed and anti-fixed spaces of the three conjugations are the coordinate pla
 
 **Theorem (the norms on the quadruple).** For $\breve Q = Q_t + Q_r\vec u_{\mathrm r} = q_t + q_r\vec u_{\mathrm r} + iq'_t + iq'_r\vec u_{\mathrm r}$,
 $$
-\langle \breve Q\rangle = Q_t^{2} - Q_r^{2} = \bigl(q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2}\bigr) + 2i\bigl(q_tq'_t - q'_rq_r\bigr), 
+\langle \breve Q\rangle = Q_t^{2} - Q_r^{2} = \bigl(q_t^{2} - q'_t{}^{2} + q'_r{}^{2} - q_r^{2}\bigr) + 2i\bigl(q_tq'_t - q'_rq_r\bigr), 
 $$
 $$
-\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = \bigl(q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2}\bigr) + 2i\bigl(q_tq'_t + q'_rq_r\bigr), 
+\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = \bigl(q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2}\bigr) + 2i\bigl(q_tq'_t + q'_rq_r\bigr), 
 $$
 $$
-\langle \breve Q\rangle_* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2} = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2}, 
+\langle \breve Q\rangle_* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2} = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2}, 
 $$
 $$
-\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}.
+\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}.
 $$
 
-*Proof.* Expand $Q_t^{2} = (q_t + iq'_t)^{2} = q_t^{2} - q'_t^{2} + 2iq_tq'_t$ and $-Q_r^{2} = (q'_r - iq_r)^{2} = q'_r^{2} - q_r^{2} - 2iq'_rq_r$; their sum is $\langle \breve Q\rangle$ and their difference is $\langle \breve Q\rangle_{\mathrm{ts}}$. The two sesquilinear norms are the sums of the squared real coordinates with the signs of the two complex coordinates, $\langle\cdot\rangle_{*}$ subtracting the $Q_r$-block and $\langle\cdot\rangle_{\mathrm{ts}*}$ adding it.
+*Proof.* Expand $Q_t^{2} = (q_t + iq'_t)^{2} = q_t^{2} - q'_t{}^{2} + 2iq_tq'_t$ and $-Q_r^{2} = (q'_r - iq_r)^{2} = q'_r{}^{2} - q_r^{2} - 2iq'_rq_r$; their sum is $\langle \breve Q\rangle$ and their difference is $\langle \breve Q\rangle_{\mathrm{ts}}$. The two sesquilinear norms are the sums of the squared real coordinates with the signs of the two complex coordinates, $\langle\cdot\rangle_{*}$ subtracting the $Q_r$-block and $\langle\cdot\rangle_{\mathrm{ts}*}$ adding it.
 
 **Corollary (the multiplicative one).** Only $\langle\cdot\rangle_{\mathrm{ts}}$ is multiplicative, $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=\langle \breve Q_{1}\rangle_{\mathrm{ts}}\langle \breve Q_{2}\rangle_{\mathrm{ts}}$, and its vanishing set is the set of zero divisors; the two coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ give the factored form
 $$
@@ -162,7 +163,7 @@ with $Q_+^{-1}$ and $Q_-^{-1}$ the complex inverses.
 
 ## Summary
 
-The reduced biquaternion element is a real quadruple $\breve Q = (q_t, q'_t, q_r, q'_r)$ on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and a complex pair $\breve Q = (Q_t, Q_r)$ on the basis $1,\vec u_{\mathrm r}$, with $Q_t = q_t + iq'_t$ and $Q_r = q_r + iq'_r$. The left multiplication is the real $4\times4$ matrix with the $\begin{smallmatrix}A_t&-A_r\\ A_r&A_t\end{smallmatrix}$ block structure and the complex $2\times2$ matrix $\begin{smallmatrix}Q_t&-Q_r\\ Q_r&Q_t\end{smallmatrix}$; the **multiplication is commutative**, so the row and the column readings coincide, and the trace and determinant of the matrix are $4q_t$ and $\lvert \langle \breve Q\rangle_{\mathrm{ts}}\rvert^{2}$ in the real model, $2Q_t$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex one. The basis table is symmetric, with the squares $-1,-1,+1$ on the diagonal. The bar flips the second and third coordinates, the tessarine sign the third and fourth, and the star the second and fourth. The remarkable subspaces are the coordinate planes, and the four algebraic norms on the quadruple are $\langle \breve Q\rangle = \bigl(q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2}\bigr) + 2i(q_tq'_t - q'_rq_r)$, $\langle \breve Q\rangle_{\mathrm{ts}} = \bigl(q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2}\bigr) + 2i(q_tq'_t + q'_rq_r)$, $\langle \breve Q\rangle_* = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2}$ and $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}$. The element is invertible exactly when both idempotent coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ are non-zero; the multiplication **has zero divisors**, the two idempotent lines, and is **not a division algebra**.
+The reduced biquaternion element is a real quadruple $\breve Q = (q_t, q'_t, q_r, q'_r)$ on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and a complex pair $\breve Q = (Q_t, Q_r)$ on the basis $1,\vec u_{\mathrm r}$, with $Q_t = q_t + iq'_t$ and $Q_r = q_r + iq'_r$. The left multiplication is the real $4\times4$ matrix with the $\begin{smallmatrix}A_t&-A_r\\ A_r&A_t\end{smallmatrix}$ block structure and the complex $2\times2$ matrix $\begin{smallmatrix}Q_t&-Q_r\\ Q_r&Q_t\end{smallmatrix}$; the **multiplication is commutative**, so the row and the column readings coincide, and the trace and determinant of the matrix are $4q_t$ and $\lvert \langle \breve Q\rangle_{\mathrm{ts}}\rvert^{2}$ in the real model, $2Q_t$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex one. The basis table is symmetric, with the squares $-1,-1,+1$ on the diagonal. The bar flips the second and third coordinates, the tessarine sign the third and fourth, and the star the second and fourth. The remarkable subspaces are the coordinate planes, and the four algebraic norms on the quadruple are $\langle \breve Q\rangle = \bigl(q_t^{2} - q'_t{}^{2} + q'_r{}^{2} - q_r^{2}\bigr) + 2i(q_tq'_t - q'_rq_r)$, $\langle \breve Q\rangle_{\mathrm{ts}} = \bigl(q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2}\bigr) + 2i(q_tq'_t + q'_rq_r)$, $\langle \breve Q\rangle_* = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2}$ and $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}$. The element is invertible exactly when both idempotent coordinates $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$ are non-zero; the multiplication **has zero divisors**, the two idempotent lines, and is **not a division algebra**.
 
 ## Summary of Notation
 

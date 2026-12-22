@@ -46,18 +46,18 @@ Thus the exchange preserves the definite form and either preserves or negates th
 
 Let $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, $\sigma={}^{*}$, and $j=i\,e_t$ (the complex unit $i$ times the identity). Then $j$ is central, $j^{2}=-1$ and $j^{*}=-j$. The sectors are
 $$
-A^{-}=\mathbb B_\Phi=\{ip_0e_t+\vec p\},\qquad
-A^{+}=\mathbb B_\Psi=\{te_t+i\vec s\},
+A^{-}=\mathbb B_\Phi=\{iq'_te_t+\vec q\},\qquad
+A^{+}=\mathbb B_\Psi=\{q_te_t+i\vec q'\},
 $$
-Indeed, for $X=ip_0e_t+\vec p\in\mathbb B_\Phi$,
+Indeed, for $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$,
 $$
-jX=i\cdot ip_0e_t+i\vec p=-p_0e_t+i\vec p\in\mathbb B_\Psi.
+j\tilde Q=i\cdot iq'_te_t+i\vec q=-q'_te_t+i\vec q\in\mathbb B_\Psi.
 $$
 The norm and the definite form satisfy
 $$
-N(jX)=-N(X),\qquad H(jX)=H(X),
+N(j\tilde Q)=-N(\tilde Q),\qquad H(j\tilde Q)=H(\tilde Q),
 $$
-because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchange is not a real scalar. Since $|N(j)|=1$, the element $j$ lies in $G_N$, and because $j$ is central and unitary its congruence is $C_j(X)=jXj^{*}=jX(-j)=X$; left multiplication by $j$ is the sector exchange, while the congruence by $j$ is the identity on both sectors. The two actions are distinct.
+because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchange is not a real scalar. Since $|N(j)|=1$, the element $j$ lies in $G_N$, and because $j$ is central and unitary its congruence is $C_j(\tilde Q)=j\tilde Qj^{*}=j\tilde Q(-j)=\tilde Q$; left multiplication by $j$ is the sector exchange, while the congruence by $j$ is the identity on both sectors. The two actions are distinct.
 
 ## Summary
 

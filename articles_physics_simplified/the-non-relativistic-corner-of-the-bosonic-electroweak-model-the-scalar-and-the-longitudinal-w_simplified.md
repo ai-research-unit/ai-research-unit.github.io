@@ -9,7 +9,7 @@
 ## The Load-Bearing Ideas
 
 1. **Scalar.** Non-relativistic limit of Klein–Gordon gives $i\partial_t\psi_h=-(\nabla^2/2m_h)\psi_h+\cdots$; cubic averages out, quartic contact survives.
-2. **Longitudinal $W$.** Proca equation with $\partial_\imath W_{\imath}=0$; at $E\gg M_W$ the equivalence theorem replaces $W_L$ by the Goldstone $\phi$ up to $O(M_W/E)$.
+2. **Longitudinal $W$.** Proca equation with $\partial_{\imath} W_{\imath}=0$; at $E\gg M_W$ the equivalence theorem replaces $W_L$ by the Goldstone $\phi$ up to $O(M_W/E)$.
 3. **Slow vector.** Spatial Proca components have kinetic $p^2/(2M_W)$ with transverse constraint at leading order.
 4. **No Thomas half.** No spin-half carriers means no Pauli Hamiltonian, no Thomas–BMT precession and no spin-half anomalous magnetic moment.
 5. **Content.** One real scalar envelope plus constrained vector polarisations; no colour carrier.
@@ -18,7 +18,7 @@
 
 The non-relativistic description of the longitudinal mode applies only for $p\ll M_W$; at high energy the equivalence theorem governs it.
 
-In the non-relativistic corner the real Higgs scalar $h$ is written as $h=(e^{-im_ht}\psi_h+e^{im_ht}\psi_h^*)/\sqrt{2m_h}$, and the Klein–Gordon equation becomes the Schrödinger equation $i\partial_t\psi_h=-\nabla^2\psi_h/(2m_h)+\cdots$; the cubic self-coupling oscillates and averages to zero at leading order, while the quartic gives a contact interaction of order $m_h^2/v^2$. The massive vector $W_{\pm}$ obeys the Proca equation $\partial_\imath W_{\imath\jmath}+M_W^2W_{\jmath}=0$ with the constraint $\partial_\imath W_{\imath}=0$, leaving three polarisations; at $E\gg M_W$ the longitudinal polarisation is described by the eaten Goldstone through the equivalence theorem $\mathcal M(W_L)=\mathcal M(\phi)+O(M_W/E)$, while at $|\mathbf p|\ll M_W$ the full constrained Proca field must be kept. There are no spin-half fields: no Pauli spinor, no Pauli Hamiltonian, no spin–orbit Thomas half, no spin-half anomalous magnetic moment and no colour Thomas term. A spin-one Proca polarisation precesses in a magnetic field, but that is not spin-half Thomas–BMT precession. The corner therefore contains only the scalar envelope and the constrained massive-vector modes, with no spin-half or colour carriers.
+In the non-relativistic corner the real Higgs scalar $h$ is written as $h=(e^{-im_ht}\psi_h+e^{im_ht}\psi_h^*)/\sqrt{2m_h}$, and the Klein–Gordon equation becomes the Schrödinger equation $i\partial_t\psi_h=-\nabla^2\psi_h/(2m_h)+\cdots$; the cubic self-coupling oscillates and averages to zero at leading order, while the quartic gives a contact interaction of order $m_h^2/v^2$. The massive vector $W_{\pm}$ obeys the Proca equation $\partial_{\imath} W_{\imath\jmath}+M_W^2W_{\jmath}=0$ with the constraint $\partial_{\imath} W_{\imath}=0$, leaving three polarisations; at $E\gg M_W$ the longitudinal polarisation is described by the eaten Goldstone through the equivalence theorem $\mathcal M(W_L)=\mathcal M(\phi)+O(M_W/E)$, while at $|\mathbf p|\ll M_W$ the full constrained Proca field must be kept. There are no spin-half fields: no Pauli spinor, no Pauli Hamiltonian, no spin–orbit Thomas half, no spin-half anomalous magnetic moment and no colour Thomas term. A spin-one Proca polarisation precesses in a magnetic field, but that is not spin-half Thomas–BMT precession. The corner therefore contains only the scalar envelope and the constrained massive-vector modes, with no spin-half or colour carriers.
 
 ## Five-Sentence Summary
 

@@ -112,3 +112,4 @@ Landauer erasure of a biquaternion state $\tilde\rho$ to a pure state at degener
 - [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The thermal state and its KMS characterization.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). The measurement that produces the demon's record.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment of the free-energy identity.
+- [Information Thermodynamics: Erasure, Work and the Demon](information-thermodynamics-erasure-work-and-the-demon.html). The general finite-dimensional upstream.

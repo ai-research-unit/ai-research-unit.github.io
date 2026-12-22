@@ -12,7 +12,7 @@
 | row | piece | coefficient | propagates | real components |
 |---|---|---|---|---|
 | $1$ | $-\tfrac14\sum_aF_aF_a$ | $\tfrac14$ | fifteen vectors | $30$ |
-| $2$ | $+\sum_f\bar\xi\,(-i\sum_\imath\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath})\xi$ | $1$ | eight Weyl fields | $32$ |
+| $2$ | $+\sum_f\bar\xi\,(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath})\xi$ | $1$ | eight Weyl fields | $32$ |
 | $3$ | $+\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ | $1$ | one Hermitian matrix | $16$ |
 
 One coupling sits in all three, because the covariant derivative sits in rows $2$ and $3$ and the curvature is the derivative of the connection in row $1$ — so the free parts already contain every interaction of the category that carries a derivative. And "free" here means the quadratic piece of a row, the part that produces a propagator and no vertex: rows $1$ and $3$ also make the $AAA$, $AAAA$, $A\Xi\Xi$ and $AA\Xi\Xi$ vertices, which this article does not read. Above $M_{\mathrm{VR}}$ there is no vacuum, so no field has a mass and "free" means kinetic — a free part with a mass term in it is a broken-phase object.
@@ -26,12 +26,12 @@ $$
 so $-\tfrac14\sum FF=-\tfrac12\operatorname{tr}FF$, and a display written $-\tfrac14\operatorname{tr}FF$ is half the canonical value: the factor of two is the trace norm and not a convention of sign or metric — an article writing $\tfrac14$ in front of a trace has either halved its fields or doubled its coupling, and the only defence is to print the normalisation beside the coefficient. Why $\tfrac14$ is canonical: the quadratic part is
 
 $$
--\tfrac14\sum_{a,\imath,\jmath}\bigl(\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}\bigr)^2=-\tfrac12\sum_{a,\imath,\jmath}\bigl(\partial_\imath A_{a,\jmath}\bigr)^2+\tfrac12\sum_a\bigl(\partial\cdot A_a\bigr)^2+\text{total derivative},
+-\tfrac14\sum_{a,\imath,\jmath}\bigl(\partial_{\imath} A_{a,\jmath}-\partial_{\jmath} A_{a,\imath}\bigr)^2=-\tfrac12\sum_{a,\imath,\jmath}\bigl(\partial_{\imath} A_{a,\jmath}\bigr)^2+\tfrac12\sum_a\bigl(\partial\cdot A_a\bigr)^2+\text{total derivative},
 $$
 
 which is $\tfrac12$ of $(\partial A)^2$ per real component and per Lorentz index, fifteen times over — the $30$ components are $15\times4$ and each is canonical once the coefficient is $\tfrac14$, so the number is fixed by one requirement and not fifteen. Written with the printed arrays $G_a$ instead of $t_a$ the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, so no uniform coefficient works: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner — which is why every vertex is read from $t_a$.
 
-What the row does not carry: no mass, since $\operatorname{tr}\sum_\imath\varepsilon_\imath A_\imath A_\imath$ is invariant globally and not locally; no cubic $F^3$, the curvature carrying dimension two so the cube carries six; no derivative of the curvature, dimension five; and no $\theta_4$, the topological density being a total derivative.
+What the row does not carry: no mass, since $\operatorname{tr}\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$ is invariant globally and not locally; no cubic $F^3$, the curvature carrying dimension two so the cube carries six; no derivative of the curvature, dimension five; and no $\theta_4$, the topological density being a total derivative.
 
 ### 3. Row 2: the fermion, and why there is no half
 

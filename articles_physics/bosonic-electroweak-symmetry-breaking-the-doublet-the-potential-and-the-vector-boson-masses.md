@@ -42,8 +42,8 @@ The four real components of $H$ split into the three Goldstones and the radial H
 The scalar kinetic term at the vacuum is
 
 $$
-(D_\imath H_0)^\dagger(D_{\imath} H_0)
-=\frac{v^2}{8}\left[g^2\left((W_{1,\imath})^2+(W_{2,\imath})^2\right)+(gW_{3,\imath}-g_{\mathrm Y}B_\imath)^2\right].
+(D_{\imath} H_0)^\dagger(D_{\imath} H_0)
+=\frac{v^2}{8}\left[g^2\left((W_{1,\imath})^2+(W_{2,\imath})^2\right)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\right].
 $$
 
 In the charged basis $W_{\pm}=(W_{1}\mp iW_{2})/\sqrt2$:
@@ -62,7 +62,7 @@ $$
 with eigenvalues $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$. The massless eigenstate is
 
 $$
-A_\imath=\sin\theta_W\,W_{3,\imath}+\cos\theta_W\,B_\imath,
+A_{\imath}=\sin\theta_W\,W_{3,\imath}+\cos\theta_W\,B_{\imath},
 \qquad
 \sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}},
 $$
@@ -70,7 +70,7 @@ $$
 and the massive eigenstate is
 
 $$
-Z_\imath=\cos\theta_W\,W_{3,\imath}-\sin\theta_W\,B_\imath,
+Z_{\imath}=\cos\theta_W\,W_{3,\imath}-\sin\theta_W\,B_{\imath},
 \qquad
 M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W}.
 $$
@@ -144,8 +144,8 @@ while the three angular fluctuations are massless in the symmetric potential and
 The scalar kinetic term on the vacuum is
 
 $$
-(D_\imath H_0)^\dagger(D_{\imath} H_0)
-=\frac{v^2}{8}\left[g^2\bigl((W_{1,\imath})^2+(W_{2,\imath})^2\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_\imath)^2\right].
+(D_{\imath} H_0)^\dagger(D_{\imath} H_0)
+=\frac{v^2}{8}\left[g^2\bigl((W_{1,\imath})^2+(W_{2,\imath})^2\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\right].
 $$
 
 The charged part gives
@@ -167,9 +167,9 @@ $$
 Its eigenvalues are $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$; its eigenvectors are
 
 $$
-A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,
+A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath},
 \qquad
-Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,
+Z_{\imath}=\cos\theta_W W_{3,\imath}-\sin\theta_W B_{\imath},
 $$
 
 with
@@ -213,9 +213,9 @@ $$
 with the linear term removed by the tadpole condition $\mu^2=\lambda v^2$. The kinetic term becomes
 
 $$
-\frac12\partial_\imath h\,\partial_{\imath} h
+\frac12\partial_{\imath} h\,\partial_{\imath} h
 +M_W^2W_{+,\imath} W_{-,\imath}
-+\frac12M_Z^2Z_\imath Z_{\imath}
++\frac12M_Z^2Z_{\imath} Z_{\imath}
 +\frac{m_h^2}{2v}h\,W_{+,\imath} W_{-,\imath}
 +\cdots,
 $$

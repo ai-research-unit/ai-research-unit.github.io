@@ -44,13 +44,13 @@ In the broken basis the five propagator types are
 | Field | Propagator (Feynman gauge, $\zeta=1$) | Mass |
 |---|---|---:|
 | $W_{\pm,\imath}$ | $-i \delta_{\imath\jmath}/(q^2-M_W^2+i\epsilon)$ | $M_W$ |
-| $Z_\imath$ | $-i \delta_{\imath\jmath}/(q^2-M_Z^2+i\epsilon)$ | $M_Z$ |
-| $A_\imath$ | $-i \delta_{\imath\jmath}/(q^2+i\epsilon)$ | $0$ |
+| $Z_{\imath}$ | $-i \delta_{\imath\jmath}/(q^2-M_Z^2+i\epsilon)$ | $M_Z$ |
+| $A_{\imath}$ | $-i \delta_{\imath\jmath}/(q^2+i\epsilon)$ | $0$ |
 | $h$ | $i/(q^2-m_h^2+i\epsilon)$ | $m_h$ |
 | ghost | $i/(q^2-\zeta M_{W,Z}^2+i\epsilon)$ | $\sqrt\zeta M_{W,Z}$ |
 | Goldstone | $i/(q^2-\zeta M_{W,Z}^2+i\epsilon)$ | $\sqrt\zeta M_{W,Z}$ |
 
-(The last two lines are two of the five types; the photon and massive vector are the first three; the scalar is the fourth; the ghost is the fifth. The Goldstone is the scalar longitudinal partner.) In unitary gauge the massive-vector numerators become $-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M^2)$.
+(The last two lines are two of the five types; the photon and massive vector are the first three; the scalar is the fourth; the ghost is the fifth. The Goldstone is the scalar longitudinal partner.) In unitary gauge the massive-vector numerators become $-i(\delta_{\imath\jmath}-q_{\imath} q_{\jmath}/M^2)$.
 
 No spin-half propagator appears and no colour factor multiplies any line.
 
@@ -119,13 +119,13 @@ In the broken basis the free fields are the massive vectors $W_{\pm}$ and $Z$, t
 | Field | Propagator | Mass |
 |---|---|---:|
 | $W_{\pm,\imath}$ | $-i \delta_{\imath\jmath}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ |
-| $Z_\imath$ | $-i \delta_{\imath\jmath}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
-| $A_\imath$ | $-i \delta_{\imath\jmath}/(p^2+i\epsilon)$ | $0$ |
+| $Z_{\imath}$ | $-i \delta_{\imath\jmath}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
+| $A_{\imath}$ | $-i \delta_{\imath\jmath}/(p^2+i\epsilon)$ | $0$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ |
 | $G_{\pm},G_{0}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ |
 | $c_{\pm},c_{Z},c_{A}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ |
 
-The table lists six field entries representing five propagator types: $W_{\pm}$ and $Z$ share the massive-vector type, the Goldstone and ghost share the scalar denominator structure with different statistics, and the photon and Higgs are the remaining two types. In unitary gauge the massive-vector numerator becomes $-i(\delta_{\imath\jmath}-p_\imath p_\jmath/M^2)$, the Goldstones and ghosts decouple, and the physical spectrum is transparent. No spin-half propagator appears and no colour factor multiplies any line.
+The table lists six field entries representing five propagator types: $W_{\pm}$ and $Z$ share the massive-vector type, the Goldstone and ghost share the scalar denominator structure with different statistics, and the photon and Higgs are the remaining two types. In unitary gauge the massive-vector numerator becomes $-i(\delta_{\imath\jmath}-p_{\imath} p_{\jmath}/M^2)$, the Goldstones and ghosts decouple, and the physical spectrum is transparent. No spin-half propagator appears and no colour factor multiplies any line.
 
 The tree-level vertices are those of [The Bosonic Electroweak Feynman Rules](the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes.html): two triple gauge vertices, four quartic gauge vertices, the $hW_{+}W_{-}$, $hZZ$, $h^2W_{+}W_{-}$, $h^2ZZ$, $h^3$ and $h^4$ vertices, and the gauge-fixing Goldstone and ghost vertices. The tree-level amplitudes are obtained by drawing all tree diagrams with these vertices and the propagators above, amputating external legs, and applying LSZ reduction.
 

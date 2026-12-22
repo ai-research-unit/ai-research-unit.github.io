@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\bigl(\mathbf D_\partial+e\sum_\imath\varepsilon_\imath\mathbf{g}_\imath A_\imath-m\bigr)\psi=0\ \text{with}\ \psi\in\mathbb{C}^{4},
+\bigl(\mathbf D_\partial+e\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} A_{\imath}-m\bigr)\psi=0\ \text{with}\ \psi\in\mathbb{C}^{4},
 \qquad
 \sigma_{\mathrm{pair}}\propto(2\pi\alpha_u)^{2}\ \text{deleted},
 \qquad
@@ -21,7 +21,7 @@ $$
 
 ### 1. The representation does not change
 
-The spinor stays four-component: two Weyl halves $\psi_{\mathrm L}\oplus\psi_{\mathrm R}$ coupled by the mass. Sending $\varepsilon_{\mathrm{cls}}\to0$ removes the constant from the loop measure, not from the field's index structure. Nothing in the dimension-four list — $\bar\psi\psi$, $\bar\psi\mathbf{g}_\imath\psi$, $\bar\psi\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\psi$ — is deleted. A reader who expects a two-component spinor is thinking of corner 2.
+The spinor stays four-component: two Weyl halves $\psi_{\mathrm L}\oplus\psi_{\mathrm R}$ coupled by the mass. Sending $\varepsilon_{\mathrm{cls}}\to0$ removes the constant from the loop measure, not from the field's index structure. Nothing in the dimension-four list — $\bar\psi\psi$, $\bar\psi\mathbf{g}_{\imath}\psi$, $\bar\psi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\psi$ — is deleted. A reader who expects a two-component spinor is thinking of corner 2.
 
 ### 2. The deletion is of the rate, not of the solutions
 
@@ -45,7 +45,7 @@ Restricting to positive energy makes the energy bounded and the theory consisten
 ### 5. What survives, term by term
 
 $$
-\bigl(\mathbf D_\partial+e\sum_\imath\varepsilon_\imath\mathbf{g}_\imath A_\imath-m\bigr)\psi=0
+\bigl(\mathbf D_\partial+e\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} A_{\imath}-m\bigr)\psi=0
 \quad\Longrightarrow\quad
 \bigl(D^{2}+\tfrac{e}{2}S_{\imath\jmath}F_{\imath\jmath}+m^{2}\bigr)\psi=0 .
 $$

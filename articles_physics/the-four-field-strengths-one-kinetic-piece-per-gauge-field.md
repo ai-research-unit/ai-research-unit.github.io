@@ -8,12 +8,12 @@
 
 ## Introduction
 
-**The claim.** The first four pieces of the list are the squared curvatures of the four gauge fields, $-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$, $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}$, $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}$ and $-\tfrac12\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}$. One piece per field, no cross terms, and three of the four are not linear in the fields.
+**The claim.** The first four pieces of the list are the squared curvatures of the four gauge fields, $-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$, $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}$, $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}$ and $-\tfrac12\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}$. One piece per field, no cross terms, and three of the four are not linear in the fields.
 
 **The answer.**
 
 $$
-\boxed{\;\mathcal{L}_{\mathrm{con}}=-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}-\tfrac12\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}\;}
+\boxed{\;\mathcal{L}_{\mathrm{con}}=-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}-\tfrac12\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}\;}
 $$
 
 Why four and not two. A reader who expects a Yang–Mills term for the gluons and a Maxwell term for the photon will count two. There are four, because the electroweak sector has two neutral fields and one charged pair after the rotation, and each is a separate gauge field with its own curvature.
@@ -47,10 +47,10 @@ $$
 $$
 W_{a,\imath\jmath}=\partial_{\imath}W_{a,\jmath}-\partial_{\jmath}W_{a,\imath}+g\sum_{b,c}\varepsilon_{abc}W_{b,\imath}W_{c,\jmath} ,
 \qquad
-B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath .
+B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath} .
 $$
 
-The rotation and the two neutral curvatures. With $W_{3,\imath}=\cos\theta_{W}Z_{\imath}+\sin\theta_{W}A_{\imath}$ and $B_\imath=-\sin\theta_WZ_\imath+\cos\theta_WA_\imath$,
+The rotation and the two neutral curvatures. With $W_{3,\imath}=\cos\theta_{W}Z_{\imath}+\sin\theta_{W}A_{\imath}$ and $B_{\imath}=-\sin\theta_WZ_{\imath}+\cos\theta_WA_{\imath}$,
 
 $$
 F_{\imath\jmath}=\sin\theta_W\,W_{3,\imath\jmath}+\cos\theta_W\,B_{\imath\jmath},
@@ -68,7 +68,7 @@ W_{+,\imath\jmath}=\partial_{\imath}W_{+,\jmath}-\partial_{\jmath}W_{+,\imath}+i
 W_{3,\imath\jmath}=\partial_{\imath}W_{3,\jmath}-\partial_{\jmath}W_{3,\imath}+i g\bigl(W_{-,\imath}W_{+,\jmath}-W_{+,\imath}W_{-,\jmath}\bigr).
 $$
 
-The second of these two lines is the one that is usually left out. It carries the $W_{+}W_{-}$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_\imath W_{+,\jmath}-D_\jmath W_{+,\imath}|^2$ with an $A$–$Z$ background will miss the $W_{+}W_{-}W_{+}W_{-}$ structure entirely, because the structure comes from the neutral curvature and not from the charged one. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) enumerates all six.
+The second of these two lines is the one that is usually left out. It carries the $W_{+}W_{-}$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_{\imath} W_{+,\jmath}-D_{\jmath} W_{+,\imath}|^2$ with an $A$–$Z$ background will miss the $W_{+}W_{-}W_{+}W_{-}$ structure entirely, because the structure comes from the neutral curvature and not from the charged one. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) enumerates all six.
 
 Why the $Z$ curvature has no commutator of its own and still produces self-interactions. The neutral field's non-abelian self-coupling is carried by the covariant derivative of the charged field and by the commutator in $W_{3,\imath\jmath}$. A commutator written directly in $Z_{\imath\jmath}$ would require $Z$ to rotate into something, and in the mass basis the residual group is $U(1)_{\mathrm{em}}$, under which $Z$ is neutral and inert. The self-interactions are still there; they have moved into the charged sector.
 
@@ -83,16 +83,16 @@ Why the $Z$ curvature has no commutator of its own and still produces self-inter
 | $-\tfrac14ZZ$ | $Z$ | linear in the mass basis | none, in this piece |
 | $-\tfrac12W_{+}W_{-}$ | $W_{\pm}$ | non-abelian | the six structures, with the neutral curvature |
 
-The splitting of the neutral kinetic terms. Before the rotation the two neutral pieces are $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}W_{3,\imath\jmath}W_{3,\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}$ and no mixed term exists. After it the same two pieces are $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}$, because the rotation is orthogonal. The absence of a $\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}Z_{\imath\jmath}F_{\imath\jmath}$ piece is the orthogonality of the rotation, not a separate dynamical statement.
+The splitting of the neutral kinetic terms. Before the rotation the two neutral pieces are $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}W_{3,\imath\jmath}W_{3,\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}$ and no mixed term exists. After it the same two pieces are $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}$, because the rotation is orthogonal. The absence of a $\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}Z_{\imath\jmath}F_{\imath\jmath}$ piece is the orthogonality of the rotation, not a separate dynamical statement.
 
-No cross term between different fields. A term $\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}W_{a,\imath\jmath}$ is forbidden by colour, and $\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}W_{+,\imath\jmath}F_{\imath\jmath}$ by charge. The four pieces are separate because the residual group is a product and each curvature transforms in a different representation.
+No cross term between different fields. A term $\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}G_{a,\imath\jmath}W_{a,\imath\jmath}$ is forbidden by colour, and $\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}W_{+,\imath\jmath}F_{\imath\jmath}$ by charge. The four pieces are separate because the residual group is a product and each curvature transforms in a different representation.
 
 ## Checks
 
 1. The count. Four pieces, twelve fields, and one piece per field type.
 2. The linearity. $F_{\imath\jmath}$ and $Z_{\imath\jmath}$ are linear in the fields; $G_{a,\imath\jmath}$ and $W_{a,\imath\jmath}$ are not.
 3. The rotation's orthogonality. $\sin^2\theta_W+\cos^2\theta_W=1$, so the neutral quadratic form is preserved and no mixed piece appears.
-4. The charged curvature's charge. $W_{+,\imath\jmath}$ carries $Q=+1$: the covariant derivative's photon term is $+ieA_\imath$, and the $W_{3}$ term is neutral, so the charge is the field's.
+4. The charged curvature's charge. $W_{+,\imath\jmath}$ carries $Q=+1$: the covariant derivative's photon term is $+ieA_{\imath}$, and the $W_{3}$ term is neutral, so the charge is the field's.
 5. The coupling ratio. The $Z$ coefficient of the charged field is $g\cos\theta_W$ and its photon coefficient is $e=g\sin\theta_W$, so the ratio is $\cot\theta_W$.
 6. The $W$-only quartic. Setting $A=Z=0$ in the two curvature displays leaves the $W_{3}$ commutator, which squares to the four-$W$ structure; setting $W_{\pm}=0$ leaves nothing, which is why there is no three-$W$ vertex.
 7. The degree-of-freedom count. Twelve massless fields times two polarisations is twenty-four, before the masses are added.
@@ -104,7 +104,7 @@ The four kinetic pieces are the squared curvatures of the four gauge fields, wit
 
 The charged curvature carries the $A$ and $Z$ couplings through a covariant derivative, and the neutral curvature carries a $W_{+}W_{-}$ bilinear. The second fact is the one a shortened treatment drops, and dropping it loses the four-$W$ vertex.
 
-No cross term exists between the four pieces, for reasons of colour and charge. The absence of a $\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}Z_{\imath\jmath}F_{\imath\jmath}$ piece is the orthogonality of the rotation and not a separate assumption.
+No cross term exists between the four pieces, for reasons of colour and charge. The absence of a $\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}Z_{\imath\jmath}F_{\imath\jmath}$ piece is the orthogonality of the rotation and not a separate assumption.
 
 The four pieces are the first four rows of the forty-seven and the beginning of the lineage: they descend from two ancestors, the strong kinetic term and the two electroweak kinetic terms.
 

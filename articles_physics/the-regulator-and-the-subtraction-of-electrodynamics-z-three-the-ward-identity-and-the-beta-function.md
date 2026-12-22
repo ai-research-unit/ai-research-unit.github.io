@@ -38,7 +38,7 @@ that the pole is not the whole integral.
 The photon's self-energy is transverse,
 
 $$
-\Sigma_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Sigma(k^{2}),
+\Sigma_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)\Sigma(k^{2}),
 $$
 
 and its divergent part is a constant times the transverse projector. The transversality is not an accident of the
@@ -85,7 +85,7 @@ measure against one power from each of the two fermion propagators, with no deri
 divergence would need a dimension-two counterterm, and the only one available is a photon mass. Gauge invariance
 removes it, and the surviving $D=0$ logarithm is the $Z_3$. The fermion self-energy has $D=1$, but the would-be
 linear divergence is absent in the gauge-invariant regulator; the surviving logarithm is proportional to
-$i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m$ and splits between $Z_2$ and $\delta m$. The vertex has $D=0$ and one logarithm, and the Ward
+$i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m$ and splits between $Z_2$ and $\delta m$. The vertex has $D=0$ and one logarithm, and the Ward
 identity is the statement that the two logarithms are equal.
 
 **What the divergence is not.** It is not a fermion mass divergence: the fermion mass is protected by value at one
@@ -131,7 +131,7 @@ by having no dimensionful parameter to build $\Lambda^{2}$ from. Pauli–Villars
 heavy partner's quadratic term against the light fermion's.
 
 **The one place the choice shows.** The axial current's triangle. A regulator that does not preserve the chiral
-symmetry generates a spurious term in $\partial_\imath j^{5}_\imath$, and the coefficient of that term is
+symmetry generates a spurious term in $\partial_{\imath} j^{5}_{\imath}$, and the coefficient of that term is
 $\alpha_u/2$ per unit charge squared whether or not the symmetry was wanted. Pauli–Villars with a mass term breaks
 it; naive dimensional regularisation breaks it; the 't Hooft–Veltman prescription keeps it and reproduces the same
 anomaly from the regulated triangle. The anomaly is therefore regulator-independent in value and regulator-dependent in
@@ -148,25 +148,25 @@ makes none.
 The identity is
 
 $$
-k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
+k_{\imath}\Gamma_{\imath}(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
 $$
 
-with $\Gamma_\imath$ the vertex and $S$ the fermion propagator. It is the abelian Ward–Takahashi identity, and it is
+with $\Gamma_{\imath}$ the vertex and $S$ the fermion propagator. It is the abelian Ward–Takahashi identity, and it is
 exact: the local phase's conservation is the statement.
 
-**The tree check.** The bare vertex is $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and the bare inverse propagator is $i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, so
+**The tree check.** The bare vertex is $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and the bare inverse propagator is $i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, so
 
 $$
-i\sum_\imathk_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}
-=\bigl(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)-\bigl(i\sum_\imath(p-k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)
+i\sum_{\imath} k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}
+=\bigl(i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)-\bigl(i\sum_{\imath}(p-k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)
 =S^{-1}(p)-S^{-1}(p-k).
 $$
 
 Between on-shell spinors the right-hand side vanishes, $\bar u(p)[S^{-1}(p)-S^{-1}(p-k)]u(p-k)=0$, which is the
-statement $k_\imath J_\imath=0$ for the conserved current. The identity is the off-shell version of the same conservation.
+statement $k_{\imath} J_{\imath}=0$ for the conserved current. The identity is the off-shell version of the same conservation.
 
 **The all-orders argument.** Insert the momentum $k$ into the vertex and use
-$i\sum_\imathk_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)-(i\sum_\imath(p-k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)$ on the internal line. The two terms are the same diagram with
+$i\sum_{\imath} k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=(i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)-(i\sum_{\imath}(p-k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)$ on the internal line. The two terms are the same diagram with
 the internal fermion propagator replaced by its inverse at $p$ and at $p-k$, and the difference telescopes into the
 difference of the two fermion self-energies. A shift of the loop momentum is the only step, and dimensional
 regularisation preserves it for the logarithm; the quadratic piece, which would make the shift ambiguous, is absent by
@@ -174,7 +174,7 @@ transversality. This is why the identity is exact rather than one-loop.
 
 **The consequence for the constants.** Write the vertex and the propagator as $Z_1$ and $Z_2$ times their bare values.
 The identity, written in renormalised quantities, is
-$k_\imath Z_1\Gamma_{\mathrm{bare},\imath}=Z_2^{-1}(S_{\mathrm{bare}})^{-1}(p)-Z_2^{-1}(S_{\mathrm{bare}})^{-1}(p-k)$,
+$k_{\imath} Z_1\Gamma_{\mathrm{bare},\imath}=Z_2^{-1}(S_{\mathrm{bare}})^{-1}(p)-Z_2^{-1}(S_{\mathrm{bare}})^{-1}(p-k)$,
 and the bare identity makes the two sides equal, so
 
 $$
@@ -215,7 +215,7 @@ The minimal subtraction adds
 $$
 \mathcal L_{\mathrm{ct}}
 =-\tfrac14\delta Z_3\,F_{\imath\jmath}F_{\imath\jmath}
-+\delta Z_2\left(-\sum_\imath\bar{\tilde{Ξ}}\,\vec e_{\imath}(\partial_\imath\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}\right)
++\delta Z_2\left(-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}(\partial_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}\right)
 -\delta m\,\bar{\tilde{Ξ}}\tilde{Ξ} ,
 $$
 
@@ -225,8 +225,8 @@ subtraction never introduces a structure the list does not contain, which is the
 one sentence.
 
 **Why the shape is forced.** The divergent part of every Green's function is a polynomial in the external momenta of
-the same degree as the term that produced it. The photon self-energy's divergence is $k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath$,
-which is the $F^{2}$ vertex; the fermion self-energy's is $i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, which is the kinetic and mass vertices; the
+the same degree as the term that produced it. The photon self-energy's divergence is $k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}$,
+which is the $F^{2}$ vertex; the fermion self-energy's is $i\sum_{\imath} p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, which is the kinetic and mass vertices; the
 vertex's is $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, which is the vertex itself. There is no fourth shape, because the abelian list has no fourth
 structure. The subtraction is the list read backwards.
 

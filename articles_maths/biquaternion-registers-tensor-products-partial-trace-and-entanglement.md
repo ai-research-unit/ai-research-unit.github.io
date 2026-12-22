@@ -211,3 +211,4 @@ The mutual information is therefore twice the entropic entanglement.
 - [The Three Forms on the Square](the-three-forms-on-the-square-of-two-qubits.html). Concurrence and the alternating form.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy for the reductions.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The inequalities that use the mutual information defined here.
+- [Registers: Tensor Products, Partial Trace and Entanglement](registers-tensor-products-partial-trace-and-entanglement.html). The general finite-dimensional upstream.

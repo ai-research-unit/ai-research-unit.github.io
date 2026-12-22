@@ -103,16 +103,16 @@ This is the definition of *Algebra and Element Conventions*, §*The Conjugations
 
 *Proof.* In the real coordinates $Q_t = q_t + iq'_t$, $Q_r = q_r + iq'_r$,
 $$
-\langle \breve Q\rangle = q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2} + 2i(q_tq'_t - q'_rq_r),  \qquad \langle \breve Q\rangle_{\mathrm{ts}} = q_t^{2} - q'_t^{2} - q'_r^{2} + q_r^{2} + 2i(q_tq'_t + q'_rq_r), 
+\langle \breve Q\rangle = q_t^{2} - q'_t{}^{2} + q'_r{}^{2} - q_r^{2} + 2i(q_tq'_t - q'_rq_r),  \qquad \langle \breve Q\rangle_{\mathrm{ts}} = q_t^{2} - q'_t{}^{2} - q'_r{}^{2} + q_r^{2} + 2i(q_tq'_t + q'_rq_r), 
 $$
 $$
-\langle \breve Q\rangle_* = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2},  \qquad \langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}.
+\langle \breve Q\rangle_* = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2},  \qquad \langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}.
 $$
 $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ take complex values in general, and their real parts are indefinite quadratic forms of inertia $(2,2)$; $\langle\cdot,\cdot\rangle_{*}$ is a real indefinite form of inertia $(2,2)$; $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is the sum of four squares, hence real, positive definite and of inertia $(4,0)$. The definiteness column is read from the signs: only $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is one-signed. The multiplicativity column is proved in the next section and in §*The Comparison of the Four Products*.
 
 **Corollary (the topological norm is $\langle\cdot\rangle_{\mathrm{ts}*}$).** The only positive-definite one of the four is $\langle \breve Q\rangle_{\mathrm{ts}*} = |Q_t|^{2} + |Q_r|^{2}$, which is the square of the Euclidean norm of the four real coordinates; it is the **topological norm** of the space, and the other three are algebraic norms only.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t^{2} + q'_r^{2} + q_r^{2}$ is the sum of the four squares of the real coordinates, and it vanishes exactly at $\breve Q=0$; the other three vanish on nonzero elements, $\langle \breve Q\rangle$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex plane and $\langle \breve Q\rangle_{*}$ on the two real lines $|Q_t|^{2} = |Q_r|^{2}$, so none of them is positive definite.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*} = q_t^{2} + q'_t{}^{2} + q'_r{}^{2} + q_r^{2}$ is the sum of the four squares of the real coordinates, and it vanishes exactly at $\breve Q=0$; the other three vanish on nonzero elements, $\langle \breve Q\rangle$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ in the complex plane and $\langle \breve Q\rangle_{*}$ on the two real lines $|Q_t|^{2} = |Q_r|^{2}$, so none of them is positive definite.
 
 ### The Multiplicative Norm
 

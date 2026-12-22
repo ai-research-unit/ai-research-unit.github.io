@@ -26,7 +26,7 @@ $$
 It is the coefficient of the only gauge-invariant dimension-four operator built from $G$ and $\tilde G$. Its presence follows from the field content.
 
 ### 2. Why it is a total derivative
-$G\tilde G=\partial_\imath K_{\imath}$, so in the corner the term integrates to a boundary term, and the boundary term is the winding number, an integer.
+$G\tilde G=\partial_{\imath} K_{\imath}$, so in the corner the term integrates to a boundary term, and the boundary term is the winding number, an integer.
 
 ### 3. Why that makes it a parameter
 A coefficient multiplying an integer labels the vacuum's sectors; it does not run with the process, so it sits in the parameter list beside the masses.

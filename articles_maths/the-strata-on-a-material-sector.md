@@ -30,11 +30,11 @@ When $N$ is positive definite on $A^{-}$ and $\Delta$ has no non-zero zero in $A
 
 **Split-quaternion material sector.** For $A=M_2(\mathbb R)$ with the symplectic involution, $A^{-}=\mathfrak{sl}_2(\mathbb R)$ has dimension three and $N=\det$ has signature $(1,2)$. Since $\operatorname{tr}X=0$ on $A^{-}$, the discriminant is $\Delta(X)=\operatorname{tr}(X)^{2}-4\det X=-4N(X)$, so $N=0$ if and only if $\Delta=0$. Hence only $\Sigma_{11}^{-}$ and $\Sigma_{00}^{-}$ are non-empty; $\Sigma_{00}^{-}$ is the null cone and contains the non-zero square-zero matrices.
 
-**Biquaternion material sector.** $A^{-}=\mathbb B_\Phi$ of dimension four, $N=-p_0^{2}+|\vec p|^{2}$ of signature $(3,1)$, $\Delta=-4|\vec p|^{2}$. The four strata are non-empty:
-- $\Sigma_{11}^{-}$: $p_0^{2}\neq|\vec p|^{2}$ and $\vec p\neq0$;
-- $\Sigma_{10}^{-}$: $\vec p=0$, $p_0\neq0$ (the line $\mathbb R\,ie_t$ minus the origin);
-- $\Sigma_{01}^{-}$: $p_0^{2}=|\vec p|^{2}$ and $\vec p\neq0$ (the light cone minus the origin);
-- $\Sigma_{00}^{-}$: $p_0=0$ and $\vec p=0$ (the origin).
+**Biquaternion material sector.** $A^{-}=\mathbb B_\Phi$ of dimension four, $N=-q'_t{}^2+|\vec q|^{2}$ of signature $(3,1)$, $\Delta=-4|\vec q|^{2}$. The four strata are non-empty:
+- $\Sigma_{11}^{-}$: $q'_t{}^2\neq|\vec q|^{2}$ and $\vec q\neq0$;
+- $\Sigma_{10}^{-}$: $\vec q=0$, $q'_t\neq0$ (the line $\mathbb R\,ie_t$ minus the origin);
+- $\Sigma_{01}^{-}$: $q'_t{}^2=|\vec q|^{2}$ and $\vec q\neq0$ (the light cone minus the origin);
+- $\Sigma_{00}^{-}$: $q'_t=0$ and $\vec q=0$ (the origin).
 
 This is the biquaternion table of [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), restricted to the material sector.
 

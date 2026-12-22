@@ -25,7 +25,7 @@ If $N$ is definite, $\mathrm O(V,N)$ has two connected components. If $N$ is ind
 
 ## Witt's Theorem and the Orbits
 
-**Theorem (Witt).** Let $U,W\subseteq V$ be subspaces and let $\phi:U\to W$ be a linear isomorphism with $N(\phi(x))=N(x)$ for all $x\in U$. Then $\phi$ extends to an isometry $g\in\mathrm O(V,N)$.
+**Theorem (Witt).** Let $U,W\subseteq V$ be subspaces and let $\digamma_{\mathrm{map}}:U\to W$ be a linear isomorphism with $N(\digamma_{\mathrm{map}}(x))=N(x)$ for all $x\in U$. Then $\digamma_{\mathrm{map}}$ extends to an isometry $g\in\mathrm O(V,N)$.
 
 **Corollary (orbits on vectors).** Let $S_{c}=\{x\in V:N(x)=c\}$ for $c\in\mathbb R$.
 

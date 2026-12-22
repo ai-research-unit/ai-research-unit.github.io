@@ -20,12 +20,12 @@ $$
 
 ### 1. Conventions: weight, covariant derivative, sign
 
-The standard reference writes these pieces with its indefinite metric $\operatorname{diag}(1,-1,-1,-1)$ and one index raised; the corpus writes every index low and the weight out, $\sum_\imath\varepsilon_\imath X_\imath Y_\imath$ with $\varepsilon=(1,-1,-1,-1)$, and that one line is the dictionary.
+The standard reference writes these pieces with its indefinite metric $\operatorname{diag}(1,-1,-1,-1)$ and one index raised; the corpus writes every index low and the weight out, $\sum_{\imath}\varepsilon_{\imath} X_{\imath} Y_{\imath}$ with $\varepsilon=(1,-1,-1,-1)$, and that one line is the dictionary.
 
 On the charged field,
 
 $$
-D_\imath W_{+,\jmath}=\bigl(\partial_\imath+ieA_\imath+ig\cos\theta_W Z_\imath\bigr)W_{+,\jmath},
+D_{\imath} W_{+,\jmath}=\bigl(\partial_{\imath}+ieA_{\imath}+ig\cos\theta_W Z_{\imath}\bigr)W_{+,\jmath},
 $$
 
 and on $W_{-,\jmath}$ the same with the signs reversed — the two coefficients following from the charge and the isospin: the photon couples to $Q=+1$ with $e$, and the $Z$ couples to $T_3=+1$ with $g\cos\theta_W$, with $g$ the weak coupling and $\theta_W$ the mixing angle. Each kinetic term is negative so that the Hamiltonian is positive, and the sign is unchanged by the dictionary because the weight over two indices cancels the flip.
@@ -33,14 +33,14 @@ and on $W_{-,\jmath}$ the same with the signs reversed — the two coefficients 
 ### 2. The four curvatures: three with a commutator, one without
 
 $$
-G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s\sum_{b,c}f_{abc}G_{b,\imath}G_{c,\jmath},
+G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s\sum_{b,c}f_{abc}G_{b,\imath}G_{c,\jmath},
 $$
 
 $$
-W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\sum_{b,c}\varepsilon_{abc}W_{b,\imath}W_{c,\jmath},\qquad B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,
+W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\sum_{b,c}\varepsilon_{abc}W_{b,\imath}W_{c,\jmath},\qquad B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath},
 $$
 
-with $f_{abc}$ and $\varepsilon_{abc}$ the structure constants of the strong and weak factors and $g_s$ the strong coupling. With $W_{3,\imath}=\cos\theta_WZ_\imath+\sin\theta_WA_\imath$ and $B_\imath=-\sin\theta_WZ_\imath+\cos\theta_WA_\imath$,
+with $f_{abc}$ and $\varepsilon_{abc}$ the structure constants of the strong and weak factors and $g_s$ the strong coupling. With $W_{3,\imath}=\cos\theta_WZ_{\imath}+\sin\theta_WA_{\imath}$ and $B_{\imath}=-\sin\theta_WZ_{\imath}+\cos\theta_WA_{\imath}$,
 
 $$
 F_{\imath\jmath}=\sin\theta_WW_{3,\imath\jmath}+\cos\theta_WB_{\imath\jmath},\qquad Z_{\imath\jmath}=\cos\theta_WW_{3,\imath\jmath}-\sin\theta_WB_{\imath\jmath},
@@ -51,14 +51,14 @@ and since the rotation is constant no derivative acts on it, so both neutral cur
 The charged curvature, with $W_{\pm,\imath}=(W_{1,\imath}\mp iW_{2,\imath})/\sqrt2$, is
 
 $$
-W_{+,\imath\jmath}=\partial_\imath W_{+,\jmath}-\partial_\jmath W_{+,\imath}+ig\bigl(W_{3,\imath}W_{+,\jmath}-W_{3,\jmath}W_{+,\imath}\bigr),
+W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}+ig\bigl(W_{3,\imath}W_{+,\jmath}-W_{3,\jmath}W_{+,\imath}\bigr),
 $$
 
 $$
-W_{3,\imath\jmath}=\partial_\imath W_{3,\jmath}-\partial_\jmath W_{3,\imath}+ig\bigl(W_{-,\imath}W_{+,\jmath}-W_{+,\imath}W_{-,\jmath}\bigr).
+W_{3,\imath\jmath}=\partial_{\imath} W_{3,\jmath}-\partial_{\jmath} W_{3,\imath}+ig\bigl(W_{-,\imath}W_{+,\jmath}-W_{+,\imath}W_{-,\jmath}\bigr).
 $$
 
-The second of these two lines is usually left out, and it is the one that matters: it carries the $W_+W_-$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_\imath W_{+,\jmath}-D_\jmath W_{+,\imath}|^2$ against an $A$–$Z$ background will miss the $W_+W_-W_+W_-$ structure entirely, because the structure comes from the neutral curvature and not from the charged one.
+The second of these two lines is usually left out, and it is the one that matters: it carries the $W_+W_-$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_{\imath} W_{+,\jmath}-D_{\jmath} W_{+,\imath}|^2$ against an $A$–$Z$ background will miss the $W_+W_-W_+W_-$ structure entirely, because the structure comes from the neutral curvature and not from the charged one.
 
 The $Z$ curvature has no commutator of its own and still produces self-interactions: the neutral field's non-abelian self-coupling is carried by the covariant derivative of the charged field and by the commutator in $W_{3,\imath\jmath}$. A commutator written directly in $Z_{\imath\jmath}$ would require $Z$ to rotate into something, and in the mass basis the residual group is $\mathrm{U}(1)_{\mathrm{em}}$, under which $Z$ is neutral and inert.
 
@@ -82,7 +82,7 @@ No cross term between different fields exists: $\sum_aG_{a,\imath\jmath}W_{a,\im
 ## Five-Sentence Summary
 
 1. The list opens with four kinetic pieces, one per gauge field — gluon, photon, $Z$ and the charged pair — and not two, because the electroweak sector has three mass-basis fields besides the gluon.
-2. The corpus writes every index low with the weight $\varepsilon=(1,-1,-1,-1)$, and the covariant derivative on the charged field carries $ieA_\imath$ and $ig\cos\theta_WZ_\imath$ from charge and isospin.
+2. The corpus writes every index low with the weight $\varepsilon=(1,-1,-1,-1)$, and the covariant derivative on the charged field carries $ieA_{\imath}$ and $ig\cos\theta_WZ_{\imath}$ from charge and isospin.
 3. Three curvatures — gluon, $W_a$ and the charged one — carry commutators, while $B$ does not, and the neutral curvatures are linear because the rotation is constant.
 4. The usually omitted line, the commutator in $W_{3,\imath\jmath}$, carries the $W_+W_-$ bilinear and hence the four-vector vertex, which the charged curvature alone cannot supply.
 5. The charged piece carries $\tfrac12$ against the neutral $\tfrac14$ because the complex field is counted twice, and no cross term between different fields survives colour and charge.

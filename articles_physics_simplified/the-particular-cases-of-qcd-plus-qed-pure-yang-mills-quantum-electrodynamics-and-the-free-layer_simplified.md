@@ -26,7 +26,7 @@ No quarks, no photon, no charged leptons; two parameters $g_s,\theta_{\mathrm{QC
 $$
 \mathcal L_{\mathrm{QED}}
 =-\frac14F_{\imath\jmath}F_{\imath\jmath}
-+\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-eQ_i\sum_\imath\varepsilon_\imath\mathbf{g}_\imath A_\imath-m_i)\psi_i.
++\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-eQ_i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} A_{\imath}-m_i)\psi_i.
 $$
 One photon, nine charged Dirac species (six quark flavours, three charged leptons), ten parameters $e$ and nine masses; no theta (no abelian instantons). Colour may remain as an ungauged $N_c=3$ degeneracy: then $\sum N_cQ_\psi^2=8$ and $b_{\mathrm{em}}=\tfrac{32}{3}$; if quarks are colour singlets ($N_c=1$), the total is $\tfrac{14}{3}$ and $b_{\mathrm{em}}=\tfrac{56}{9}$. Screening, Ward transversality, Euler–Heisenberg below $m_e$, pair plasma at finite $T$; no confinement, no colour interaction, no theta.
 
@@ -34,7 +34,7 @@ One photon, nine charged Dirac species (six quark flavours, three charged lepton
 With $g_s=e=0$:
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_a(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath})^2
+=-\frac14\sum_a(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath})^2
 -\frac14F_{\imath\jmath}F_{\imath\jmath}
 +\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-m_i)\psi_i.
 $$

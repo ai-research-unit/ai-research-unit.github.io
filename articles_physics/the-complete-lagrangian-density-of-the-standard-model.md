@@ -38,12 +38,12 @@ every curvature replaced by the connection that defines it. Two of the five bloc
 | Symbol | Name | Spin | Content | Strong content | Electroweak content |
 |---|---|---|---|---|---|
 | $\mathcal L_{1}$ | spin-1 term | $1$ | gauge kinetic and the six gauge self-interactions | gluon kinetic and gluon self-interactions | $W,B$ kinetic and self-interactions |
-| $\mathcal L_{1/2}$ | spin-1/2 term | $1/2$ | fermion kinetic and gauge interactions inside $D_\imath$ | quark kinetic with colour | quark and lepton kinetic with $\mathrm{SU}(2)\times\mathrm{U}(1)$ |
+| $\mathcal L_{1/2}$ | spin-1/2 term | $1/2$ | fermion kinetic and gauge interactions inside $D_{\imath}$ | quark kinetic with colour | quark and lepton kinetic with $\mathrm{SU}(2)\times\mathrm{U}(1)$ |
 | $\mathcal L_{0}$ | spin-0 term | $0$ | Higgs kinetic, vector masses, Higgs potential | none | Higgs kinetic, potential, vector masses |
 | $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | $1/2\otimes0$ | nine masses and nine $h\bar ff$ terms | none at tree level | Yukawa couplings |
 | $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $1$ (top) | topological term | $G\tilde G$, i.e. $\theta_{\mathrm{QCD}}$ | none, unless electroweak $\theta$ terms are added |
 
-The gauge interaction is inside the spin-1/2 term. With $D_\imath$ it is already in the fermion kinetic term. Written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge curvatures.
+The gauge interaction is inside the spin-1/2 term. With $D_{\imath}$ it is already in the fermion kinetic term. Written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge curvatures.
 
 **Index convention.** All spacetime indices are written low as $\imath$ and $\jmath$. Every contracted block names its sum and carries the plain weight $\varepsilon=(1,-1,-1,-1)$; no index is raised. Group indices are low as well, and repeated group indices are summed explicitly.
 
@@ -54,8 +54,8 @@ The gauge interaction is inside the spin-1/2 term. With $D_\imath$ it is already
 | block | strong force $\mathrm{SU}(3)_c$ | electroweak force $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ |
 |---|---|---|
 | $\mathcal L_1$ | $-\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$ | $-\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}$ |
-| $\mathcal L_{1/2}$ | quark kinetic with $g_sT_aG_{a,\imath}$ | quark and lepton kinetic with $g\tau_aW_{a,\imath}+g_YYB_\imath$ |
-| $\mathcal L_0$ | none | $\sum_{\imath}\varepsilon_{\imath}(D_\imath H)^\dagger(D_\imath H)-\lambda(H^\dagger H-v^2/2)^2$ |
+| $\mathcal L_{1/2}$ | quark kinetic with $g_sT_aG_{a,\imath}$ | quark and lepton kinetic with $g\tau_aW_{a,\imath}+g_YYB_{\imath}$ |
+| $\mathcal L_0$ | none | $\sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda(H^\dagger H-v^2/2)^2$ |
 | $\mathcal L_{1/2\otimes0}$ | none at tree level | $-\sum_{u,d,e}(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+\dots)+\mathrm{h.c.}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | $\frac{\theta g_s^2}{32\pi^2}\sum G\tilde G$ | none, unless electroweak theta terms are added |
 
@@ -88,7 +88,7 @@ $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath},\\
 \mathcal L_{1/2}&=-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)},\\
-\mathcal L_{0}&=\sum_{\imath}\varepsilon_{\imath}(D_\imath H)^\dagger(D_\imath H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{0}&=\sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
 &\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde\omicron_{\mathrm{hgs}}^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
@@ -98,18 +98,18 @@ $$
 
 One curvature symbol $F_{a,\imath\jmath}$ stands for all gauge fields. It is the curvature of the connection it belongs to,
 $$
-F_{a,\imath\jmath}=\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}+g\,f_{abc}A_{b,\imath}A_{c,\jmath},
+F_{a,\imath\jmath}=\partial_{\imath} A_{a,\jmath}-\partial_{\jmath} A_{a,\imath}+g\,f_{abc}A_{b,\imath}A_{c,\jmath},
 $$
 with $(A_{a,\imath},g,f_{abc})$ equal to $(G_{a,\imath},g_s,f^{\mathrm{SU}(3)}_{abc})$ in the colour factor,
-$(W_{a,\imath},g,\varepsilon_{abc})$ in the weak factor and $(B_\imath,g_Y,0)$ in the hypercharge factor. The last has no
+$(W_{a,\imath},g,\varepsilon_{abc})$ in the weak factor and $(B_{\imath},g_Y,0)$ in the hypercharge factor. The last has no
 commutator term, because $\mathrm U(1)_Y$ is Abelian; the first two have the triple and quartic self-couplings that the
 commutator produces, and those are the vertices of $\mathcal L_1$ that are not written separately. The sign of the
-commutator term is the convention tied to the sign of $ig$ in $D_\imath$, and nothing in this article depends on it,
+commutator term is the convention tied to the sign of $ig$ in $D_{\imath}$, and nothing in this article depends on it,
 because only $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$ appear.
 
 The covariant derivative is
 $$
-D_\imath=\partial_\imath+ig_s\sum_aT_aG_{a,\imath}+ig\sum_a\tau_aW_{a,\imath}+ig_YYB_\imath,
+D_{\imath}=\partial_{\imath}+ig_s\sum_aT_aG_{a,\imath}+ig\sum_a\tau_aW_{a,\imath}+ig_YYB_{\imath},
 $$
 with $\tau_a$ the three weak-isospin generators on the doublet, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$, and in $\mathcal L_0$ the quartic coupling is $\lambda=m_h^2/(2v^2)$.
 
@@ -118,9 +118,9 @@ $$
 \mathcal L_{1/2,\mathrm{gi}}
 =\mathcal L_{1/2}(D)
 -\mathcal L_{1/2}(\partial)
-=-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\left(g_s\sum_aG_{a,\imath}T_a+g\sum_aW_{a,\imath}\tau_a+g_YB_\imath Y\right)\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}.
+=-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\left(g_s\sum_aG_{a,\imath}T_a+g\sum_aW_{a,\imath}\tau_a+g_YB_{\imath} Y\right)\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}.
 $$
-Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\imath$ replaced by $\partial_\imath$. It is the same term written as vertices. Using $D_\imath$ shows that the split between the fermion kinetic term and the gauge interaction is artificial: the gauge interaction is already inside $D_\imath$. The five-block table therefore places the gauge interaction inside the spin-1/2 term.
+Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_{\imath}$ replaced by $\partial_{\imath}$. It is the same term written as vertices. Using $D_{\imath}$ shows that the split between the fermion kinetic term and the gauge interaction is artificial: the gauge interaction is already inside $D_{\imath}$. The five-block table therefore places the gauge interaction inside the spin-1/2 term.
 
 This writing shows the five terms and the symmetry content in one display. It hides the separation of the three gauge factors, the physical vector masses and the individual vertices.
 
@@ -135,7 +135,7 @@ $$
 \mathcal L_{1/2}={}&
 -\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)},\\
 \mathcal L_{0}={}&
-\sum_{\imath}\varepsilon_{\imath}(D_\imath H)^\dagger(D_\imath H)
+\sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}={}&
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
@@ -156,11 +156,11 @@ $$
 
 This separates the three gauge factors. The curvatures contain the gauge self-interactions, so the triple and quartic vertices are not written separately. The covariant derivative is
 $$
-D_\imath=\partial_\imath+ig_s\sum_aT_aG_{a,\imath}+ig\sum_a\tau_aW_{a,\imath}+ig_YYB_\imath,
+D_{\imath}=\partial_{\imath}+ig_s\sum_aT_aG_{a,\imath}+ig\sum_a\tau_aW_{a,\imath}+ig_YYB_{\imath},
 $$
 and for the Higgs field
 $$
-D_\imath H=\left(\partial_\imath+ig\sum_a\tau_aW_{a,\imath}+\tfrac{i}{2}g_YB_\imath\right)H.
+D_{\imath} H=\left(\partial_{\imath}+ig\sum_a\tau_aW_{a,\imath}+\tfrac{i}{2}g_YB_{\imath}\right)H.
 $$
 
 This writing shows the three gauge factors and the fermion representations. It hides the physical vector masses and the separation into $A$, $Z$ and $W_\pm$.
@@ -176,9 +176,9 @@ $$
 \mathcal L_{1/2}={}&
 -\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)},\\
 \mathcal L_{0}={}&
-\sum_{\imath}\varepsilon_{\imath}\tfrac12\partial_\imath h\,\partial_\imath h
+\sum_{\imath}\varepsilon_{\imath}\tfrac12\partial_{\imath} h\,\partial_{\imath} h
 +\sum_{\imath}\varepsilon_{\imath}\tfrac{g^2}{8}(v+h)^2\left(W_{1,\imath}W_{1,\imath}+W_{2,\imath}W_{2,\imath}\right)
-+\sum_{\imath}\varepsilon_{\imath}\tfrac18(v+h)^2\left(gW_{3,\imath}-g_YB_\imath\right)^2\\
++\sum_{\imath}\varepsilon_{\imath}\tfrac18(v+h)^2\left(gW_{3,\imath}-g_YB_{\imath}\right)^2\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
 -\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f-\sum_f\tfrac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,\\
@@ -210,7 +210,7 @@ $$
 \mathcal L_{1/2}={}&
 -\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)},\\
 \mathcal L_{0}={}&
-\sum_{\imath}\varepsilon_{\imath}(D_\imath H)^\dagger(D_\imath H)
+\sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}={}&
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
@@ -232,8 +232,8 @@ with
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{exp},G}={}&
--\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath})^2\\
-&-\tfrac{g_s}{2}\sum_{a,b,c}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}f_{abc}(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath})G_{b,\imath}G_{c,\jmath}\\
+-\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath})^2\\
+&-\tfrac{g_s}{2}\sum_{a,b,c}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}f_{abc}(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath})G_{b,\imath}G_{c,\jmath}\\
 &-\tfrac{g_s^2}{4}\sum_{a,b,c,d,e}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}f_{abc}f_{ade}G_{b,\imath}G_{c,\jmath}G_{d,\imath}G_{e,\jmath},
 \end{aligned}
 $$
@@ -241,8 +241,8 @@ and
 $$
 \begin{aligned}
 \mathcal L_{W,\mathrm{exp}}={}&
--\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath})^2\\
-&-\tfrac{g}{2}\sum_{a,b,c}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{abc}(\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath})W_{b,\imath}W_{c,\jmath}\\
+-\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath})^2\\
+&-\tfrac{g}{2}\sum_{a,b,c}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{abc}(\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath})W_{b,\imath}W_{c,\jmath}\\
 &-\tfrac{g^2}{4}\sum_{a,b,c,d,e}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{abc}\varepsilon_{ade}W_{b,\imath}W_{c,\jmath}W_{d,\imath}W_{e,\jmath},
 \end{aligned}
 $$
@@ -250,8 +250,8 @@ with the coupling $g$ and the weak structure constants $\varepsilon_{abc}$ stand
 and
 $$
 \mathcal L_{B,\mathrm{exp}}
-=-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_\imath B_\jmath)(\partial_\imath B_\jmath)
- +\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_\imath B_\jmath)(\partial_\jmath B_\imath),
+=-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_{\imath} B_{\jmath})(\partial_{\imath} B_{\jmath})
+ +\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_{\imath} B_{\jmath})(\partial_{\jmath} B_{\imath}),
 $$
 the Abelian square split into its two contractions, whose derivation is §*The Writing Without Field Strengths*. This
 is the full unbroken-basis writing with every gauge vertex visible. It shows the triple and quartic vertices one by one; it hides the compactness of the curvature.
@@ -261,7 +261,7 @@ is the full unbroken-basis writing with every gauge vertex visible. It shows the
 **The question.** The field strength is not an independent field. It is a definition applied to the connection,
 
 $$
-F_{a,\imath\jmath}=\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}+g\,f_{abc}A_{b,\imath}A_{c,\jmath},
+F_{a,\imath\jmath}=\partial_{\imath} A_{a,\jmath}-\partial_{\jmath} A_{a,\imath}+g\,f_{abc}A_{b,\imath}A_{c,\jmath},
 $$
 
 so a density written with curvatures is a density in which that definition has been left unexpanded. Insert it
@@ -271,8 +271,8 @@ what the resulting writing shows that the curvature writing does not, and what i
 | block | contains a field strength | which one | what the elimination produces |
 |---|---|---|---|
 | $\mathcal L_{1}$ | yes | $G_{a,\imath\jmath}$, $W_{a,\imath\jmath}$, $B_{\imath\jmath}$ | kinetic, cubic and quartic pieces per non-Abelian factor; two first-derivative terms for the Abelian factor |
-| $\mathcal L_{1/2}$ | no | — | nothing; $D_\imath$ holds connections and no curvature |
-| $\mathcal L_{0}$ | no | — | nothing; $g$ and $g_Y$ stand in $D_\imath H$ and reappear as $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
+| $\mathcal L_{1/2}$ | no | — | nothing; $D_{\imath}$ holds connections and no curvature |
+| $\mathcal L_{0}$ | no | — | nothing; $g$ and $g_Y$ stand in $D_{\imath} H$ and reappear as $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
 | $\mathcal L_{1/2\otimes0}$ | no | — | nothing; the block carries no derivative |
 | $\mathcal L_{1,\mathrm{top}}$ | yes | $G_{a,\imath\jmath}$ and its dual | a divergence, the Chern–Simons form |
 
@@ -301,8 +301,8 @@ form is the honest writing of the action, and the substitution is a change of le
 
 $$
 -\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}
-=-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_\imath B_\jmath)(\partial_\imath B_\jmath)
- +\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_\imath B_\jmath)(\partial_\jmath B_\imath).
+=-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_{\imath} B_{\jmath})(\partial_{\imath} B_{\jmath})
+ +\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}(\partial_{\imath} B_{\jmath})(\partial_{\jmath} B_{\imath}).
 $$
 
 The right side is built from the gradient of the connection and from nothing else, and the identity is exact
@@ -340,7 +340,7 @@ the number $g$ stands inside the symbol $F$; from the printed density alone a re
 coupling, nor how the three pieces of the square weigh against one another. In the expansion the coupling is a
 coefficient, and one number produces three coefficients in the fixed ratio $1:g:g^2$. That ratio is what "the gauge
 group has a single coupling" means, and §*Counting Conventions* states why this article keeps $g$ in $F$ and in
-$D_\imath$ rather than rescaling it away.
+$D_{\imath}$ rather than rescaling it away.
 
 **Gauge invariance becomes a cancellation.** None of the three pieces is separately invariant. The kinetic piece
 alone is not, the cubic piece is not, the quartic piece is not; only the sum is, and the invariance of the sum is the
@@ -369,7 +369,7 @@ carry no curvature restated here so that the display is one object:
 $$
 \begin{aligned}
 \mathcal L_{1/2}&=-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)},\\
-\mathcal L_{0}&=\sum_{\imath}\varepsilon_{\imath}(D_\imath H)^\dagger(D_\imath H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{0}&=\sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},
 \end{aligned}
@@ -400,7 +400,7 @@ $$
 one has
 
 $$
-\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_a\sum_{\imath}\varepsilon_{\imath}\partial_\imath K_{a,\imath}.
+\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_a\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} K_{a,\imath}.
 $$
 
 The identity is exact pointwise, the weight cancels in the pair of indices it multiplies, and the right side contains
@@ -444,7 +444,7 @@ the other in this block.
    connection transforms inhomogeneously and the invariance has to be verified term by term. The one-line proof that
    a gauge theory is renormalisable is a proof in the curvature writing.
 2. **The Lorentz representation content.** $F_{\imath\jmath}$ is the $(1,0)\oplus(0,1)$ of the Lorentz group and carries six
-   real numbers, the electric and magnetic amplitudes; $A_\imath$ is the $(\tfrac12,\tfrac12)$ and carries four. The
+   real numbers, the electric and magnetic amplitudes; $A_{\imath}$ is the $(\tfrac12,\tfrac12)$ and carries four. The
    curvature writing makes the spin content manifest and is the writing in which "spin one" is read off.
 3. **The action of the symmetry without derivatives.** In the curvature writing the symmetry acts on $F$ with no
    derivative at all; in the connection writing every gauge transformation carries one. Ward identities, the Noether
@@ -467,13 +467,13 @@ $$
 \mathcal L_{1/2}={}&
 -\sum_{f}\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_{f}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_{f})\,\vec e_{\mathrm{spt}(\imath)},\\
 \mathcal L_{0}={}&
-\sum_{\imath}\varepsilon_{\imath}\tfrac12\partial_\imath h\,\partial_\imath h
+\sum_{\imath}\varepsilon_{\imath}\tfrac12\partial_{\imath} h\,\partial_{\imath} h
 +\sum_{\imath}\varepsilon_{\imath} M_W^2W_{+,\imath} W_{-,\imath}
-+\sum_{\imath}\varepsilon_{\imath}\tfrac12M_Z^2Z_\imath Z_\imath\\
++\sum_{\imath}\varepsilon_{\imath}\tfrac12M_Z^2Z_{\imath} Z_{\imath}\\
 &+\sum_{\imath}\varepsilon_{\imath}\tfrac{2M_W^2}{v}h\,W_{+,\imath} W_{-,\imath}
-+\sum_{\imath}\varepsilon_{\imath}\tfrac{M_Z^2}{v}h\,Z_\imath Z_\imath
++\sum_{\imath}\varepsilon_{\imath}\tfrac{M_Z^2}{v}h\,Z_{\imath} Z_{\imath}
 +\sum_{\imath}\varepsilon_{\imath}\tfrac{M_W^2}{v^2}h^2W_{+,\imath} W_{-,\imath}
-+\sum_{\imath}\varepsilon_{\imath}\tfrac{M_Z^2}{2v^2}h^2Z_\imath Z_\imath\\
++\sum_{\imath}\varepsilon_{\imath}\tfrac{M_Z^2}{2v^2}h^2Z_{\imath} Z_{\imath}\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
 -\sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f,\\
@@ -492,15 +492,15 @@ $$
 $$
 Here
 $$
-W_{\pm,\imath\jmath}=D_\imath W_{\pm,\jmath}-D_\jmath W_{\pm,\imath},
+W_{\pm,\imath\jmath}=D_{\imath} W_{\pm,\jmath}-D_{\jmath} W_{\pm,\imath},
 \qquad
-D_\imath W_{\pm,\jmath}=(\partial_\imath\mp ieA_\imath\mp ig\cos\theta_W Z_\imath)W_{\pm,\jmath},
+D_{\imath} W_{\pm,\jmath}=(\partial_{\imath}\mp ieA_{\imath}\mp ig\cos\theta_W Z_{\imath})W_{\pm,\jmath},
 $$
 and
 $$
-F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath,
+F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath},
 \qquad
-Z_{\imath\jmath}=\partial_\imath Z_\jmath-\partial_\jmath Z_\imath.
+Z_{\imath\jmath}=\partial_{\imath} Z_{\jmath}-\partial_{\jmath} Z_{\imath}.
 $$
 The fermion covariant derivative contains $G,A,Z,W_\pm$; the charged current contains the CKM matrix, and the neutral currents are diagonal. This writing shows the physical masses and the $W/Z/\gamma$ separation. It hides the gauge symmetry and the flavour origin of the Yukawa couplings.
 
@@ -528,7 +528,7 @@ Adding right-handed neutrinos, a second Higgs doublet, a dark sector, or higher-
 ## Counting Conventions
 
 **Where the couplings stand.** The three gauge couplings are written into the definitions: $g_s$ into $G_{a,\imath\jmath}$
-and $D_\imath$, $g$ into $W_{a,\imath\jmath}$ and $D_\imath$, $g_Y$ into $B_{\imath\jmath}$ and $D_\imath$, once per factor. They are
+and $D_{\imath}$, $g$ into $W_{a,\imath\jmath}$ and $D_{\imath}$, $g_Y$ into $B_{\imath\jmath}$ and $D_{\imath}$, once per factor. They are
 numbers and not fields, and they are not absorbed into rescaled connections. A rescaled $A/g$ would put one $1/g^2$ in
 front of a block and hide the ratio $1:g:g^2$ that the expanded writing displays in
 §*The Writing Without Field Strengths*. The group data are separate from the numbers: $f_{abc}$ and
@@ -544,9 +544,9 @@ A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, 
 |---|---|---|---|---|
 | $\mathcal L_{1}$ | spin-1 term | $-\tfrac14\sum F^2$ | mass eigenstates or expanded vertices | $\mathcal L_{\mathrm{exp},G}+\mathcal L_{W,\mathrm{exp}}+\mathcal L_{B,\mathrm{exp}}$ |
 | $\mathcal L_{1/2}$ | spin-1/2 term | $-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$ | twelve explicit fields | unchanged |
-| $\mathcal L_{0}$ | spin-0 term | $\sum_{\imath}\varepsilon_{\imath}(D_\imath H)^\dagger(D_\imath H)-\lambda(H^\dagger H-v^2/2)^2$ | $h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$ | unchanged |
+| $\mathcal L_{0}$ | spin-0 term | $\sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda(H^\dagger H-v^2/2)^2$ | $h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$ | unchanged |
 | $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | explicit chiral Yukawa | masses and $h\bar ff$ | unchanged |
-| $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $\frac{\theta g_s^2}{32\pi^2}G\tilde G$ | explicit $G\tilde G$ | $\tfrac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath}\varepsilon_{\imath}\partial_\imath K_{a,\imath}$ |
+| $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $\frac{\theta g_s^2}{32\pi^2}G\tilde G$ | explicit $G\tilde G$ | $\tfrac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} K_{a,\imath}$ |
 
 The density is one object. The decomposition is five blocks: four spin blocks plus the $\theta$ term. **The assembly is two forces**: the strong force supplies the colour curvature and the quark current, the electroweak force supplies the two curvatures, the chiral currents, the Yukawa block and the scalar block, and the five blocks are their regrouping by spin. Each block has a compact writing that shows the symmetry and an expanded writing that shows the physical terms. The writings are the map between them.
 

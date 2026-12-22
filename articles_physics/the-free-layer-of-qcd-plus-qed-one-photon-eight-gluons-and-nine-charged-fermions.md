@@ -16,7 +16,7 @@
 With $g_s=e=0$ the QCD+QED Lagrangian reduces to its quadratic part:
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_{a=1}^{8}\left(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}\right)\left(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}\right)
+=-\frac14\sum_{a=1}^{8}\left(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}\right)\left(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}\right)
 -\frac14F_{\imath\jmath}F_{\imath\jmath}
 +\sum_{i=1}^{9}\bar\psi_i\left(\mathbf D_\partial-m_i\right)\psi_i.
 $$
@@ -24,7 +24,7 @@ Each gluon field $G_{a,\imath}$ is a free massless vector (the non-abelian field
 
 **Parameters.** The nine fermion masses are the only dimensionful parameters; the couplings are zero and $\theta$ drops out because the theta term carries $g_s^2$ and the free gauge field has no instanton sectors. The free layer therefore has nine parameters. The charges and colour representations are discrete data (not continuous parameters) that survive as labels.
 
-**Gauge symmetry.** The free Lagrangian is invariant under arbitrary $\mathrm{SU}(3)$ transformations of the eight gluons and $\mathrm{U}(1)$ phase rotations of the photon. Since the gluons are free, the non-abelian gauge symmetry still holds at $g_s=0$: the transformation of the gluon is $\delta G_{a,\imath}=\partial_\imath\Lambda_a$, so it consists of eight independent abelian gauge symmetries plus the photon's one. Gauge fixing can be imposed independently on each of the nine fields.
+**Gauge symmetry.** The free Lagrangian is invariant under arbitrary $\mathrm{SU}(3)$ transformations of the eight gluons and $\mathrm{U}(1)$ phase rotations of the photon. Since the gluons are free, the non-abelian gauge symmetry still holds at $g_s=0$: the transformation of the gluon is $\delta G_{a,\imath}=\partial_{\imath}\Lambda_a$, so it consists of eight independent abelian gauge symmetries plus the photon's one. Gauge fixing can be imposed independently on each of the nine fields.
 
 ## Spectrum and Mode Expansions
 
@@ -42,7 +42,7 @@ The nine masses are independent; the lightest is $m_e$, the heaviest $m_t$.
 
 **Total on-shell states.** $18+36=54$ species of free particles. The Fourier mode expansion for each field is the standard free-field expansion:
 $$
-G_{a,\imath}(x)=\int\frac{\mathrm d^3k}{(2\pi)^32E_k}\sum_{\lambda=\pm}\left[\epsilon_\imath(k,\lambda)a_{\mathbf k,a,\lambda}e^{-ikx}+\epsilon_\imath^*(k,\lambda)a_{\mathbf k,a,\lambda}^{\dagger}e^{ikx}\right],
+G_{a,\imath}(x)=\int\frac{\mathrm d^3k}{(2\pi)^32E_k}\sum_{\lambda=\pm}\left[\epsilon_{\imath}(k,\lambda)a_{\mathbf k,a,\lambda}e^{-ikx}+\epsilon_{\imath}^*(k,\lambda)a_{\mathbf k,a,\lambda}^{\dagger}e^{ikx}\right],
 $$
 with $k_{0}=|\mathbf k|$, and similarly for the photon with $a_{\mathbf k,\lambda}$; the Dirac fields have the standard spinor expansion with $E_{\mathbf p}=\sqrt{|\mathbf p|^2+m_i^2}$. The canonical commutation/anticommutation relations follow, and the vacuum $v_0$ is the Fock vacuum representative annihilated by all $a$'s and $b$'s.
 
@@ -94,7 +94,7 @@ The effective-theory logic is the same in every corner: match, run, and expand. 
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The Lagrangian reduces to the quadratic part, $\mathcal L_{\mathrm{free}}=-\tfrac14(\partial_\imath A_\jmath-\partial_\jmath A_\imath)^2-\tfrac14(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath})^2+\sum_\psi\bar\psi(\mathbf D_\partial-m_\psi)\psi$, with eight copies of the free Maxwell term for the gluon colour components. The gauge fields have no interactions, no ghosts beyond the free determinant, and no running; each massless vector has two physical transverse polarisations. The fermions have no gauge charges in the dynamics because the covariant derivative reduces to the ordinary derivative; the colour and electric labels are global degeneracies. The axial current of each Dirac species is conserved by the free classical equation, and the anomaly vanishes because the triangle diagram with no gauge-field insertions is absent; the anomaly is a property of the gauge-coupled theory, not of the free limit. The theta term vanishes because it multiplies $g_s^2$. The nine masses are the only continuous parameters, and because the fermions are free each species has a particle and antiparticle with two spin states. The free layer is the kinematic starting point for the mode expansion and for perturbation theory; it is not a gauge theory in the interactive sense, and it does not contain confinement or a mass gap for the vectors.
+The Lagrangian reduces to the quadratic part, $\mathcal L_{\mathrm{free}}=-\tfrac14(\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath})^2-\tfrac14(\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath})^2+\sum_\psi\bar\psi(\mathbf D_\partial-m_\psi)\psi$, with eight copies of the free Maxwell term for the gluon colour components. The gauge fields have no interactions, no ghosts beyond the free determinant, and no running; each massless vector has two physical transverse polarisations. The fermions have no gauge charges in the dynamics because the covariant derivative reduces to the ordinary derivative; the colour and electric labels are global degeneracies. The axial current of each Dirac species is conserved by the free classical equation, and the anomaly vanishes because the triangle diagram with no gauge-field insertions is absent; the anomaly is a property of the gauge-coupled theory, not of the free limit. The theta term vanishes because it multiplies $g_s^2$. The nine masses are the only continuous parameters, and because the fermions are free each species has a particle and antiparticle with two spin states. The free layer is the kinematic starting point for the mode expansion and for perturbation theory; it is not a gauge theory in the interactive sense, and it does not contain confinement or a mass gap for the vectors.
 
 ### Consistency Audit
 

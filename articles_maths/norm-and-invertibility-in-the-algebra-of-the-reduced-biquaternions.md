@@ -32,11 +32,11 @@ The two arities of the letter are one object: with two arguments the form, with 
 
 **Proposition (the values).** In the real coordinates $Q_t = q_t + iq'_t$, $Q_r = q_r + iq'_r$,
 $$
-\langle \breve Q\rangle = q_t^{2} - q'_t^{2} + q'_r^{2} - q_r^{2} + 2i(q_tq'_t - q'_rq_r), 
+\langle \breve Q\rangle = q_t^{2} - q'_t{}^{2} + q'_r{}^{2} - q_r^{2} + 2i(q_tq'_t - q'_rq_r), 
 $$
 so $\langle\cdot,\cdot\rangle$ is **complex-valued**, real exactly on the quadric $q_tq'_t - q'_rq_r = 0$, which contains the real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and its translate $i\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; it is **homogeneous of degree two**, $\langle \lambda \breve Q\rangle=\lambda^{2}\langle \breve Q\rangle$ for $\lambda\in\mathbb{C}$, with the form of the same letter as its polarisation, $\langle \breve Q_{1}+\breve Q_{2}\rangle-\langle \breve Q_{1}\rangle-\langle \breve Q_{2}\rangle=2B(\breve Q_{1},\breve Q_{2})$.
 
-*Proof.* $Q_t^{2} = (q_t^{2} - q'_t^{2}) + 2iq_tq'_t$ and $-Q_r^{2} = (q'_r^{2} - q_r^{2}) - 2iq'_rq_r$; adding gives the display. The reality set is where the imaginary part $2(q_tq'_t - q'_rq_r)$ vanishes, the quadric $q_tq'_t - q'_rq_r = 0$ of real dimension three, which contains the two real two-planes named. The homogeneity and the polarisation are the homogeneity and the polarisation of a quadratic form.
+*Proof.* $Q_t^{2} = (q_t^{2} - q'_t{}^{2}) + 2iq_tq'_t$ and $-Q_r^{2} = (q'_r{}^{2} - q_r^{2}) - 2iq'_rq_r$; adding gives the display. The reality set is where the imaginary part $2(q_tq'_t - q'_rq_r)$ vanishes, the quadric $q_tq'_t - q'_rq_r = 0$ of real dimension three, which contains the two real two-planes named. The homogeneity and the polarisation are the homogeneity and the polarisation of a quadratic form.
 
 **Theorem (the Gram matrix and the inertia).** On the complex basis $1,\vec u_{\mathrm r}$ the Gram matrix of $\langle\cdot,\cdot\rangle$ is $G_{B}=\operatorname{diag}(1,1)$; on the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ it is $\operatorname{diag}(1,-1,1,-1)$; the form is non-degenerate and its real inertia is $(2,2)$; its vanishing set is the **complex quadric** $\{\langle \breve Q\rangle=0\}$.
 

@@ -2,9 +2,9 @@
 
 ## Introduction
 
-Under the commutator the material slice $\mathbb{B}_\Phi=\{ip_0e_t+\vec p\}$ is a four-real-dimensional Lie algebra:
+Under the commutator the material slice $\mathbb{B}_\Phi=\{iq'_{1t}e_t+\vec q_1\}$ is a four-real-dimensional Lie algebra:
 $$
-[X,Y]=[ip_0e_t+\vec p,\ iq_0e_t+\vec q]=2\,\vec p\times\vec q .
+[\tilde Q_1,\tilde Q_2]=[iq'_{1t}e_t+\vec q_1,\ iq'_{2t}e_t+\vec q_2]=2\,\vec q_1\times\vec q_2 .
 $$
 This article records the decomposition $\mathbb{B}_\Phi\cong\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$, the adjoint action on the slice, the weights of a Cartan generator, and the place of the spin-one carrier $\mathfrak{k}=\mathbb{R}^3$ among the three carriers.
 
@@ -22,7 +22,7 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## The Decomposition
 
-The centre of $\mathbb{B}_\Phi$ under the commutator is the imaginary scalar line $\mathfrak{z}=\mathbb{R}(ie_t)$, since $[ie_t,Y]=0$ for every $Y$. The derived algebra is the vector carrier
+The centre of $\mathbb{B}_\Phi$ under the commutator is the imaginary scalar line $\mathfrak{z}=\mathbb{R}(ie_t)$, since $[ie_t,\tilde Q_2]=0$ for every $\tilde Q_2$. The derived algebra is the vector carrier
 $$
 [\mathbb{B}_\Phi,\mathbb{B}_\Phi]=\mathfrak{k}=\mathbb{R}^3,
 $$
@@ -30,15 +30,15 @@ because cross products of vector parts span $\mathbb{R}^3$. Hence
 $$
 \mathbb{B}_\Phi=\mathfrak{z}\oplus\mathfrak{k}\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)\cong\mathfrak{u}(2).
 $$
-The isomorphism $\mathfrak{k}\to\mathfrak{su}(2)$ is $\vec p\mapsto 2\vec p\times(\cdot)$ in the vector representation; the factor $2$ is the commutator normalisation. The Killing form of $\mathfrak{u}(2)$ is degenerate on $\mathfrak{z}$ and negative definite on $\mathfrak{k}$.
+The isomorphism $\mathfrak{k}\to\mathfrak{su}(2)$ is $\vec q_1\mapsto 2\vec q_1\times(\cdot)$ in the vector representation; the factor $2$ is the commutator normalisation. The Killing form of $\mathfrak{u}(2)$ is degenerate on $\mathfrak{z}$ and negative definite on $\mathfrak{k}$.
 
 ## The Adjoint Action
 
-For $X=ip_0e_t+\vec p$ and $Y=iq_0e_t+\vec q$,
+For $\tilde Q_1=iq'_{1t}e_t+\vec q_1$ and $\tilde Q_2=iq'_{2t}e_t+\vec q_2$,
 $$
-\operatorname{ad}_X(Y)=[X,Y]=2\,\vec p\times\vec q .
+\operatorname{ad}_{\tilde Q}(\tilde Q_2)=[\tilde Q_1,\tilde Q_2]=2\,\vec q_1\times\vec q_2 .
 $$
-The scalar parts are invisible: $\operatorname{ad}_X$ depends only on $\vec p$, vanishes for $X\in\mathfrak{z}$, and preserves both $\mathfrak{z}$ and $\mathfrak{k}$. On $\mathfrak{k}$ it is the rotation operator $\vec q\mapsto2\vec p\times\vec q$, which is skew for the Euclidean form $\vec q\cdot\vec q$: $\vec p\times\vec q$ is orthogonal to $\vec q$. Under the adjoint group $U(2)$ the orbit of a non-zero element $\vec p\in\mathfrak{k}$ is the two-sphere of radius $|\vec p|$ centred at $0$; an element with $\vec p=0$ has a point orbit.
+The scalar parts are invisible: $\operatorname{ad}_{\tilde Q}$ depends only on $\vec q_1$, vanishes for $\tilde Q_1\in\mathfrak{z}$, and preserves both $\mathfrak{z}$ and $\mathfrak{k}$. On $\mathfrak{k}$ it is the rotation operator $\vec q_2\mapsto2\vec q_1\times\vec q_2$, which is skew for the Euclidean form $\vec q_2\cdot\vec q_2$: $\vec q_1\times\vec q_2$ is orthogonal to $\vec q_2$. Under the adjoint group $U(2)$ the orbit of a non-zero element $\vec q_1\in\mathfrak{k}$ is the two-sphere of radius $|\vec q_1|$ centred at $0$; an element with $\vec q_1=0$ has a point orbit.
 
 ## Weights
 
@@ -74,7 +74,7 @@ The representations are real Lie-algebra representations of the four-dimensional
 
 ## Summary
 
-$\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\mathbb{R}e_t$ and derived algebra $\mathfrak{k}=\mathbb{R}^3$. The adjoint action vanishes on the centre and acts on $\mathfrak{k}$ by $2\vec p\times\cdot$, whose complexified weights are $-2i$, $+2i$, $0$, the spin-one weights $-1$, $+1$, $0$ up to normalisation. The adjoint representation is the trivial line plus the spin-one carrier; the spin-$\frac12$ carrier is not part of it.
+$\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\mathbb{R}e_t$ and derived algebra $\mathfrak{k}=\mathbb{R}^3$. The adjoint action vanishes on the centre and acts on $\mathfrak{k}$ by $2\vec q_1\times\cdot$, whose complexified weights are $-2i$, $+2i$, $0$, the spin-one weights $-1$, $+1$, $0$ up to normalisation. The adjoint representation is the trivial line plus the spin-one carrier; the spin-$\frac12$ carrier is not part of it.
 
 ## Summary of Notation
 
@@ -83,7 +83,7 @@ $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\math
 | $\mathfrak{u}(2)$ | the material Lie algebra under the commutator |
 | $\mathfrak{z}=i\mathbb{R}e_t$ | the centre |
 | $\mathfrak{k}=\mathbb{R}^3$ | the derived algebra and spin-one carrier |
-| $\operatorname{ad}_X(Y)=[X,Y]$ | the adjoint action |
+| $\operatorname{ad}_{\tilde Q}(\tilde Q_2)=[\tilde Q_1,\tilde Q_2]$ | the adjoint action |
 | weights $-2i,+2i,0$ | eigenvalues of $\operatorname{ad}_{\vec e_z}$ on $\mathfrak{k}_{\mathbb C}$ |
 
 ## Further Reading

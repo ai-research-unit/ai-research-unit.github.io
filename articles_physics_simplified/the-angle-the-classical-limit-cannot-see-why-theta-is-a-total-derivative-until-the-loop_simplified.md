@@ -5,10 +5,10 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** Corner 1, coordinate $\varepsilon_{\mathrm{cls}}\to0$, keeps the coefficient $\theta g_s^2/32\pi^2$ of the fourth piece and deletes everything it multiplies, because $\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_\imath\partial_\imath K_{\imath}$ is a total derivative whose integral is an integer. The number the corner prints is exactly zero: no classical observable depends on the angle. The first nonzero effect is a phase $e^{i\theta\nu}$ on a winding sector, and the sector's weight is $e^{-2\pi/\alpha_s}=7\times10^{-24}$.
+**Claim.** Corner 1, coordinate $\varepsilon_{\mathrm{cls}}\to0$, keeps the coefficient $\theta g_s^2/32\pi^2$ of the fourth piece and deletes everything it multiplies, because $\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_{\imath}\partial_{\imath} K_{\imath}$ is a total derivative whose integral is an integer. The number the corner prints is exactly zero: no classical observable depends on the angle. The first nonzero effect is a phase $e^{i\theta\nu}$ on a winding sector, and the sector's weight is $e^{-2\pi/\alpha_s}=7\times10^{-24}$.
 
 $$
-\boxed{\;\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_\imath\partial_\imath K_{\imath},
+\boxed{\;\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_{\imath}\partial_{\imath} K_{\imath},
 \qquad \int\mathrm d^4x\,G\tilde G=\frac{32\pi^2}{g_s^2}\nu,
 \qquad S_\theta=\theta\nu,
 \qquad \left.\frac{\delta S}{\delta A}\right|_{\theta}=0\;}
@@ -30,7 +30,7 @@ $$
 With $\tilde G=\tfrac12\epsilon G$ and $\int G\tilde G=32\pi^2\nu/g_s^2$, the coefficient times the integral is $\theta\nu$ with $\nu$ an integer. The $32\pi^2$ is chosen so that the action's contribution is the angle times a counting number.
 
 ### 2. A total derivative is not zero
-$\int\sum_\imath\partial_\imath K_{\imath}=0$ holds for fields vanishing at the boundary. It fails for a pure gauge at infinity with nonzero winding, because $K$ is not gauge invariant and its boundary integral counts $\nu$. So the term is a total derivative and its integral is an integer: zero on the trivial bundle, $32\pi^2\nu/g_s^2$ on the nontrivial one.
+$\int\sum_{\imath}\partial_{\imath} K_{\imath}=0$ holds for fields vanishing at the boundary. It fails for a pure gauge at infinity with nonzero winding, because $K$ is not gauge invariant and its boundary integral counts $\nu$. So the term is a total derivative and its integral is an integer: zero on the trivial bundle, $32\pi^2\nu/g_s^2$ on the nontrivial one.
 
 ### 3. The variation vanishes, so the equation does not see the angle
 Varying the theta term gives a total derivative of a functional of the field, and the variation is zero for variations vanishing at the boundary. Hence $\theta$ is absent from the field equation, and no classical solution or classical observable depends on it. That is a two-line argument and it is the article.

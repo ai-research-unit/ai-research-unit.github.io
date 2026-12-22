@@ -27,7 +27,7 @@ Why eight and not six. A count that begins at the electroweak sector finds six: 
 **Three gluons, one constant.**
 
 $$
-\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\bigr],
 $$
 
 with all momenta incoming. The colour factor is the structure constant and nothing else; the Lorentz structure is antisymmetric under the exchange of two legs, as the colour factor is.
@@ -45,7 +45,7 @@ The two coefficients are one number squared and one number. The four-gluon verte
 The photon and the $Z$, each with the charged pair.
 
 $$
-\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\bigr],
 $$
 
 and the $Z$ rule is the same with $\hat e$ replaced by $\hat g\cos\theta_W$.

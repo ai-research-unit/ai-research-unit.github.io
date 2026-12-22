@@ -109,10 +109,10 @@ Deleting the twenty interacting rows from the general display leaves one express
 
 $$
 \mathcal L_{\mathrm{free}}=
--\tfrac14\sum_{a}\varepsilon_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
-+\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2
+-\tfrac14\sum_{a}\varepsilon_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
++\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2
 +\sum_f\bar{\tilde\Xi}_f\bigl(-\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-m_f\bigr)\tilde\Xi_f
-+M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_{\imath} Z_{\imath}
 $$
 
 Four kinds of term and no vertex. The first is the four curvatures of rows $1$–$4$, each now a free Maxwell term because the $AAA$ and $AAAA$ pieces inside them carried $g_s$ or $g$ and are gone. The second is rows $5$ and $6$. The third is rows $13$–$24$ with the covariant derivative replaced by the plain one, together with the nine mass rows $30$–$38$, which carry no derivative and pass through unchanged. The fourth is rows $48$ and $49$ at their held masses.
@@ -122,7 +122,7 @@ The equations are four in kind, and the gauge sector splits into two classes rat
 $$
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0\ \ (a=1,\dots,9),
 \qquad
-\partial_\imath W_{\imath\jmath}+M_W^2W_\jmath=0\ \ (W_{\pm},\,Z),
+\partial_{\imath} W_{\imath\jmath}+M_W^2W_{\jmath}=0\ \ (W_{\pm},\,Z),
 \qquad
 (\Box+m_h^2)h=0,
 \qquad

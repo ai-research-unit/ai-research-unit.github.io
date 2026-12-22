@@ -17,7 +17,7 @@
 |---|---|---|---|---|---|
 | Gluon | 8 gauge fields $G_{a,\imath}$ | 1 | adjoint $\mathbf8$ | 0 | colour current (with quarks) |
 | Quark | 6 Dirac flavours $q_f$ + $\bar q_f$ | 1/2 | triplet $\mathbf3$ | $Q_f=+\tfrac23,-\tfrac13$ | colour, electric, quark number |
-| Photon | 1 gauge field $A_\imath$ | 1 | singlet $\mathbf1$ | 0 | electric current (with fermions) |
+| Photon | 1 gauge field $A_{\imath}$ | 1 | singlet $\mathbf1$ | 0 | electric current (with fermions) |
 | Charged lepton | 3 Dirac species $\ell_\alpha$ + $\bar\ell_\alpha$ | 1/2 | singlet $\mathbf1$ | $Q_\alpha=-1$ | electric current, lepton number |
 
 **Absent charts.** No scalar chart (no scalar field), no weak chart (no $W,Z$), no neutrino chart (no neutrino). The total number of gauge fields is eight plus one; the number of charged fermion species is six plus three, each with its antiparticle.
@@ -31,26 +31,26 @@ T_{\imath\jmath}
 +\left[-F_{\imath\rho}F_{\jmath,\rho}+\tfrac14(g^{-1})_{\imath\jmath}F_{\rho\sigma}F_{\rho\sigma}\right]
 +T_{\mathrm{quark},\imath\jmath}+T_{\mathrm{lepton},\imath\jmath},
 $$
-with the fermion pieces from the Dirac Lagrangians with their gauge-covariant derivatives. On shell, $\partial_\imath T_{\imath\jmath}=0$: total energy and momentum are conserved. Individual charts exchange stress-energy through the couplings $g_s$ and $e$; only the sum is conserved.
+with the fermion pieces from the Dirac Lagrangians with their gauge-covariant derivatives. On shell, $\partial_{\imath} T_{\imath\jmath}=0$: total energy and momentum are conserved. Individual charts exchange stress-energy through the couplings $g_s$ and $e$; only the sum is conserved.
 
 **Electric current.** The total electric current is
 $$
 J_{\mathrm{em},\imath}
-=\sum_f Q_f\,\bar q_f\mathbf{g}_\imath q_f
-+\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha,
-\qquad \partial_\imath J_{\mathrm{em},\imath}=0.
+=\sum_f Q_f\,\bar q_f\mathbf{g}_{\imath} q_f
++\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha,
+\qquad \partial_{\imath} J_{\mathrm{em},\imath}=0.
 $$
 The gluon and photon carry no electric charge themselves; the photon chart's field equation has the total fermion electric current as source, and the photon stress-energy carries the field energy of that current's field. The electric current is conserved globally, so the total electric charge is a superselection quantum.
 
 **Colour current.** The colour current of the quarks is
 $$
-J_{a,\imath}=\sum_f\bar q_f\mathbf{g}_\imath T_{a} q_f,
+J_{a,\imath}=\sum_f\bar q_f\mathbf{g}_{\imath} T_{a} q_f,
 $$
 and the gluon field equation has $J_{a,\imath}$ (plus gauge-field self-interaction terms) as source:
 $$
-D_\jmath G_{a,\jmath\imath}=g_s J_{a,\imath}+\text{(gauge-fixing)}.
+D_{\jmath} G_{a,\jmath\imath}=g_s J_{a,\imath}+\text{(gauge-fixing)}.
 $$
-The covariant conservation $D_\imath J_{a,\imath}=0$ holds when the gluon contribution is included; the colour current alone is not conserved in the ordinary sense because the gluon carries colour. On the fluid level, colour charge is not a globally conserved total (confinement means only colour-singlet states exist asymptotically), but the local covariant conservation equation holds.
+The covariant conservation $D_{\imath} J_{a,\imath}=0$ holds when the gluon contribution is included; the colour current alone is not conserved in the ordinary sense because the gluon carries colour. On the fluid level, colour charge is not a globally conserved total (confinement means only colour-singlet states exist asymptotically), but the local covariant conservation equation holds.
 
 **Quark number and lepton number.** Within the category the six quark flavours have conserved quark number (baryon number in the hadronic phase) and the three charged leptons have conserved total lepton number; these currents are not gauged and not coupled to a gauge boson, but they are conserved at the classical and quantum level in perturbation theory. They enter the thermodynamics as chemical potentials.
 
@@ -70,7 +70,7 @@ The covariant conservation $D_\imath J_{a,\imath}=0$ holds when the gluon contri
 
 For each species, the Boltzmann equation in the presence of the fields is
 $$
-p_{\imath}\partial_\imath f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell],
+p_{\imath}\partial_{\imath} f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell],
 $$
 where $C_i$ collects the collisions (including $2\to2$ scattering and annihilation) and $S_i$ collects the coherent field-force terms (the Lorentz force for charged species, the Wong colour force for quarks). The moments
 $$
@@ -89,11 +89,11 @@ where $\varepsilon$ and $p$ are sums over charts, and the electric current is $J
 
 ## Checks
 
-**Total electric charge.** Conserved because $\partial_\imath J_{\mathrm{em},\imath}=0$; the quark contribution carries fractional charges with colour multiplicity, the lepton contribution integer $-1$.
+**Total electric charge.** Conserved because $\partial_{\imath} J_{\mathrm{em},\imath}=0$; the quark contribution carries fractional charges with colour multiplicity, the lepton contribution integer $-1$.
 
 **Total energy-momentum.** Conserved because the Lagrangian is invariant under spacetime translations; the sum over all four charts is necessary, individual charts exchange stress-energy.
 
-**Colour conservation.** $D_\imath J_{a,\imath}=0$ involves the gluon field; the colour current is not globally conserved as a total because gluons carry colour and only colour-singlet asymptotic states exist.
+**Colour conservation.** $D_{\imath} J_{a,\imath}=0$ involves the gluon field; the colour current is not globally conserved as a total because gluons carry colour and only colour-singlet asymptotic states exist.
 
 **Absence checks.** No scalar, weak or neutrino chart; no photon–gluon mixing term; no chart carries an electric charge other than the quark and charged-lepton charges.
 

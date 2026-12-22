@@ -12,7 +12,7 @@ $$
 9=\underbrace{1}_{\text{QCD}}+\underbrace{1}_{\text{QED}}+\underbrace{2}_{\text{CC}}+\underbrace{1}_{\text{NC}}+\underbrace{4}_{|DH|^2},\qquad 47=38+9.
 $$
 
-The word block here is the **derivative block**, not the spin block. The density's five spin blocks are $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_0$, $\mathcal L_{1/2\otimes0}$ and $\mathcal L_{1,\mathrm{top}}$; the replacement's five are the five derivative interactions inside $\mathcal L_{1/2}$ and $\mathcal L_0$, and they carry nine rows. The fifth derivative block is the one a reader is most likely to forget: $|D_\imath H|^2$ produces the two $hVV$ and the two $hhVV$ rows, and those four are interactions in exactly the sense the others are — a count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
+The word block here is the **derivative block**, not the spin block. The density's five spin blocks are $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_0$, $\mathcal L_{1/2\otimes0}$ and $\mathcal L_{1,\mathrm{top}}$; the replacement's five are the five derivative interactions inside $\mathcal L_{1/2}$ and $\mathcal L_0$, and they carry nine rows. The fifth derivative block is the one a reader is most likely to forget: $|D_{\imath} H|^2$ produces the two $hVV$ and the two $hhVV$ rows, and those four are interactions in exactly the sense the others are — a count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
 
 ## The Load-Bearing Ideas
 
@@ -21,13 +21,13 @@ The word block here is the **derivative block**, not the spin block. The density
 Before the rotation,
 
 $$
-\partial_\imath\longrightarrow D_\imath=\partial_\imath+ig_s\sum_aG_{a,\imath}T_a+ig\sum_aW_{a,\imath}T_a+ig_{\mathrm Y}B_\imath Y,
+\partial_{\imath}\longrightarrow D_{\imath}=\partial_{\imath}+ig_s\sum_aG_{a,\imath}T_a+ig\sum_aW_{a,\imath}T_a+ig_{\mathrm Y}B_{\imath} Y,
 $$
 
 with $T_a$ the group generators, $Y$ the hypercharge and $g_s$, $g$, $g_{\mathrm Y}$ the three couplings; and in the mass basis, with $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
-D_\imath=\partial_\imath+ig_s\sum_aG_{a,\imath}T_a+ieQA_\imath+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\imath+i\frac{\hat g}{\sqrt2}\bigl(T_+W_{+,\imath}+T_-W_{-,\imath}\bigr),
+D_{\imath}=\partial_{\imath}+ig_s\sum_aG_{a,\imath}T_a+ieQA_{\imath}+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_{\imath}+i\frac{\hat g}{\sqrt2}\bigl(T_+W_{+,\imath}+T_-W_{-,\imath}\bigr),
 $$
 
 with $Q$ the charge, $T_3$ the weak isospin and $T_\pm$ the ladder combinations.

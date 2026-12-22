@@ -20,7 +20,7 @@ G_{\mathrm{EW}}=\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,
 \qquad
 Q=T_3+Y,
 \qquad
-D_\imath=\partial_\imath-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_\imath ,
+D_{\imath}=\partial_{\imath}-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_{\imath} ,
 \;}
 $$
 
@@ -39,7 +39,7 @@ The algebra is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, four generators in all. 
 | $e_R$ | $1$ | $0$ | $-1$ | $-1$ | $1$ |
 | $H=(H_{+},H_{0})$ | $2$ | $+1/2,-1/2$ | $1/2$ | $+1,0$ | $1$ |
 
-The product $g_{\mathrm Y}Y$ is the coupling that appears in $D_\imath$, so rescaling $Y$ and $g_{\mathrm Y}$ oppositely is a convention. The physical ratio is $\tan\theta_W=g_{\mathrm Y}/g$. There is no right-handed neutrino in the minimal content.
+The product $g_{\mathrm Y}Y$ is the coupling that appears in $D_{\imath}$, so rescaling $Y$ and $g_{\mathrm Y}$ oppositely is a convention. The physical ratio is $\tan\theta_W=g_{\mathrm Y}/g$. There is no right-handed neutrino in the minimal content.
 
 ## The Anomaly Conditions
 
@@ -62,8 +62,8 @@ The solution of the anomaly system up to normalisation is one-dimensional once t
 After the doublet acquires $v$, the neutral rotation is
 
 $$
-A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,\qquad
-Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,\qquad
+A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath},\qquad
+Z_{\imath}=\cos\theta_W W_{3,\imath}-\sin\theta_W B_{\imath},\qquad
 \tan\theta_W=\frac{g_{\mathrm Y}}{g}.
 $$
 
@@ -80,7 +80,7 @@ G_{\mathrm{EW}}=\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,
 \qquad
 Q=T_3+Y,
 \qquad
-D_\imath=\partial_\imath-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_\imath ,
+D_{\imath}=\partial_{\imath}-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_{\imath} ,
 \;}
 $$
 
@@ -90,7 +90,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The algebra is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, four generators in all. The left-handed doublets carry $T_3=\pm1/2$; right-handed fields are singlets and have $T_3=0$.
 
-**Step 3.** The product $g_{\mathrm Y}Y$ is the coupling that appears in $D_\imath$, so rescaling $Y$ and $g_{\mathrm Y}$ oppositely is a convention. The physical ratio is $\tan\theta_W=g_{\mathrm Y}/g$. There is no right-handed neutrino in the minimal content.
+**Step 3.** The product $g_{\mathrm Y}Y$ is the coupling that appears in $D_{\imath}$, so rescaling $Y$ and $g_{\mathrm Y}$ oppositely is a convention. The physical ratio is $\tan\theta_W=g_{\mathrm Y}/g$. There is no right-handed neutrino in the minimal content.
 
 **Step 4.** Colour is not gauged here, so there is no colour-squared gauge anomaly. The colour multiplicity three remains in every quark row, and the three gauge anomaly conditions are
 
@@ -111,7 +111,7 @@ Applied to this article, the ledger gives: The Group and the Derived $Y$ is coun
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -144,7 +144,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

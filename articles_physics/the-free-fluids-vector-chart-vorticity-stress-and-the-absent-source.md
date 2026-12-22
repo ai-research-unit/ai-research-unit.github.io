@@ -13,10 +13,10 @@ vorticity, what is its stress, and why is its source zero?
 
 $$
 \boxed{\;
-A_\imath=\varrho\,u_\imath,\qquad
-\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath,\qquad
+A_{\imath}=\varrho\,u_{\imath},\qquad
+\omega_{\imath\jmath}=\partial_{\imath} u_{\jmath}-\partial_{\jmath} u_{\imath},\qquad
 \omega_{\imath\jmath}=F_{\imath\jmath},\qquad
-\partial_\imath T_{\imath\jmath}=0.\;}
+\partial_{\imath} T_{\imath\jmath}=0.\;}
 $$
 
 The vector chart writes the Proca field as a density times a velocity; the vorticity is the field strength; the stress
@@ -36,23 +36,23 @@ no-source theorem.
 The Proca field is written as
 
 $$
-A_\imath=\varrho\,u_\imath,
+A_{\imath}=\varrho\,u_{\imath},
 \qquad
-u_\imath u_\imath=-1,
+u_{\imath} u_{\imath}=-1,
 $$
 
-where $\varrho$ is the density and $u_\imath$ is the velocity. The decomposition is exact for a timelike vector; for a
+where $\varrho$ is the density and $u_{\imath}$ is the velocity. The decomposition is exact for a timelike vector; for a
 null vector the density is not defined, and the chart fails. The failure is the massless limit's, and it is the chart's
 one singular point.
 
 The Proca equation is
 
 $$
-\partial_\imath F_{\imath\jmath}+M^2A_\jmath=0 .
+\partial_{\imath} F_{\imath\jmath}+M^2A_{\jmath}=0 .
 $$
 
 Substituting the decomposition gives two equations: the continuity equation for $\varrho$ and the Euler equation for
-$u_\imath$. The two are the chart's content.
+$u_{\imath}$. The two are the chart's content.
 
 The density is the modulus of the vector; the velocity is its direction. The mass is the parameter that makes the
 direction timelike and the density nonzero.
@@ -62,14 +62,14 @@ direction timelike and the density nonzero.
 The vorticity is the antisymmetric part of the velocity gradient:
 
 $$
-\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath .
+\omega_{\imath\jmath}=\partial_{\imath} u_{\jmath}-\partial_{\jmath} u_{\imath} .
 $$
 
 The Proca field strength is
 
 $$
-F_{\imath\jmath}=\partial_\imath(\varrho u_\jmath)-\partial_\jmath(\varrho u_\imath)
-=\varrho\,\omega_{\imath\jmath}+u_\jmath\partial_\imath\varrho-u_\imath\partial_\jmath\varrho .
+F_{\imath\jmath}=\partial_{\imath}(\varrho u_{\jmath})-\partial_{\jmath}(\varrho u_{\imath})
+=\varrho\,\omega_{\imath\jmath}+u_{\jmath}\partial_{\imath}\varrho-u_{\imath}\partial_{\jmath}\varrho .
 $$
 
 The field strength is therefore the vorticity plus a density-gradient term. Where the density is constant, the two
@@ -85,7 +85,7 @@ nonzero, and irrotational where it vanishes.
 The Clebsch representation writes the velocity as
 
 $$
-u_\imath=\partial_\imath\alpha+\beta\,\partial_\imath\gamma,
+u_{\imath}=\partial_{\imath}\alpha+\beta\,\partial_{\imath}\gamma,
 $$
 
 with the vorticity $\omega_{\imath\jmath}=2\,\partial_{[\imath}\beta\,\partial_{\jmath]}\gamma$. The representation is the
@@ -97,7 +97,7 @@ The Proca stress is
 
 $$
 T_{\imath\jmath}=-F_{\imath\alpha}F_{\jmath\alpha}
-+M^2A_\imath A_\jmath-\delta_{\imath\jmath}\mathcal L_{\mathrm{Proca}} .
++M^2A_{\imath} A_{\jmath}-\delta_{\imath\jmath}\mathcal L_{\mathrm{Proca}} .
 $$
 
 The stress has three pieces: the field-strength piece, the mass piece and the metric piece. The field-strength piece is
@@ -106,7 +106,7 @@ the Maxwell stress; the mass piece is the Proca addition; the metric piece is th
 In the fluid variables the stress is
 
 $$
-T_{\imath\jmath}=(\epsilon+p)u_\imath u_\jmath-p\,\delta_{\imath\jmath}
+T_{\imath\jmath}=(\epsilon+p)u_{\imath} u_{\jmath}-p\,\delta_{\imath\jmath}
 +\text{the shear},
 $$
 
@@ -128,7 +128,7 @@ and the pressure.
 The stress is conserved:
 
 $$
-\partial_\imath T_{\imath\jmath}=0,
+\partial_{\imath} T_{\imath\jmath}=0,
 $$
 
 because the density does not depend on the coordinates explicitly. The conservation is line by line, as in the Density
@@ -139,7 +139,7 @@ rung.
 The Euler equation is the spacelike part of the stress conservation:
 
 $$
-u_\imath\partial_\imath u_\jmath=0,
+u_{\imath}\partial_{\imath} u_{\jmath}=0,
 $$
 
 for a constant density. The acceleration is zero: the flow is the free flow.
@@ -147,8 +147,8 @@ for a constant density. The acceleration is zero: the flow is the free flow.
 The vorticity equation is
 
 $$
-u_\imath\partial_\imath\omega_{\jmath\rho}
-=\omega_{\imath\jmath}\partial_\imath u_\rho-\omega_{\imath\rho}\partial_\imath u_\jmath .
+u_{\imath}\partial_{\imath}\omega_{\jmath\rho}
+=\omega_{\imath\jmath}\partial_{\imath} u_\rho-\omega_{\imath\rho}\partial_{\imath} u_{\jmath} .
 $$
 
 The equation is the free one; the interacting version has a source term proportional to the field strength and the
@@ -159,7 +159,7 @@ charge. The free layer's source is zero.
 The source is zero. In the display the vector fluid's Euler equation has a source term
 
 $$
-f_\jmath=qF_{\jmath\imath}u_\imath,
+f_{\jmath}=qF_{\jmath\imath}u_{\imath},
 $$
 
 the Lorentz force. In the free layer the charge $q$ is zero, so the force is zero.
@@ -181,7 +181,7 @@ The three limits are the case tree's lower branches. Each deletes one term, and 
 
 ## Five Checks
 
-**The decomposition check.** $A_\imath=\varrho u_\imath$ with $u^2=-1$. The check is the modulus and the direction.
+**The decomposition check.** $A_{\imath}=\varrho u_{\imath}$ with $u^2=-1$. The check is the modulus and the direction.
 
 **The vorticity check.** $\omega_{\imath\jmath}=F_{\imath\jmath}/\varrho$ for constant density. The check is the field strength.
 
@@ -195,7 +195,7 @@ The three limits are the case tree's lower branches. Each deletes one term, and 
 
 | column | the vector chart |
 |---|---|
-| decomposition | $A_\imath=\varrho u_\imath$ |
+| decomposition | $A_{\imath}=\varrho u_{\imath}$ |
 | vorticity | $F_{\imath\jmath}/\varrho$ |
 | stress | the Proca stress |
 | Euler equation | free |
@@ -213,7 +213,7 @@ zero because the charge is zero. The chart fails at the null field, and the fail
 | symbol | meaning |
 |---|---|
 | $\varrho$ | the vector density |
-| $u_\imath$ | the velocity |
+| $u_{\imath}$ | the velocity |
 | $\omega_{\imath\jmath}$ | the vorticity |
 | $F_{\imath\jmath}$ | the field strength |
 | $T_{\imath\jmath}$ | the stress |

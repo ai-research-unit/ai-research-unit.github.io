@@ -160,7 +160,7 @@ $$
 
 **Remark (the degenerate Jordan product, the definite one).** The symmetrisation is the rank-one product of the Hermitian form, and its square is $\tilde Q\bullet_{*}\tilde Q=H(\tilde Q,\tilde Q)e_t$, a nonnegative real multiple of the identity. Its Jordan defect is one-dimensional, with the witness $\tilde Q_1=\tilde Q_2=\vec e_x$ giving $e_t$, so the identity is not automatic even here; the reason is the absence of a left unit.
 
-**Remark (the antisymmetrisation).** The antisymmetrisation carries the three vector pieces, has zero diagonal, and lands in the vector subspace. Its Jacobi defect is three-dimensional, the image of the failure is the whole vector subspace, and the witness $(\tilde Q_1,\tilde Q_2,\tilde Q_3)=(e_t,\vec e_x,\vec e_y)$ gives $\vec e_z$. On real vector arguments the bracket is minus the cross product and the identity holds there, so the failure is produced by the conjugation in the second slot.
+**Remark (the antisymmetrisation).** The antisymmetrisation carries the three vector pieces, has zero diagonal, and lands in the vector subspace. Its Jacobi defect is three-dimensional, the image of the failure is the whole vector subspace, and the witness $(\tilde Q_1,\tilde Q_2,\tilde Q_3)=(e_t,\vec e_x,\vec e_y)$ gives $\vec e_z$. On real vector arguments the bracket is minus the cross product and the identity holds there, so the failure is produced by the conjugation in the second slot. The Lie and Jordan axioms and the admissibility conditions on the halves are [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html).
 
 ### The Jordan Structure of the Symmetric Plain Sesquilinear Product
 
@@ -194,7 +194,7 @@ $$
 
 **Remark (the second term).** The defect has two terms and they are of different natures. The first, $(\vec Q_1,\overline{\vec Q_2})e_t$, is the one that survives on the real subspace, and it is the analogue of the defect of the quaternionic central product. The second, $2i\operatorname{Im}(Q_{1t})\overline{Q_{2t}}e_t$, is pure imaginary and needs a genuinely complex scalar part in the first argument; it has no analogue in the quaternionic case, where the scalar part enters only through $Q_{1t}Q_{2t}$ and the failure is $\langle\vec Q_1,\vec Q_2\rangle Q_{1t}$ with no imaginary part. The comparison of the two formulas is the exact content of the bar.
 
-**Remark (the reason the defect is small).** The defect is one-dimensional for the same structural reason as in the quaternionic case: the product is central, its Peirce spaces multiply into the centre, and the identity can fail only in the centre. The three nonzero defects of the batch are $1$, $1$ and $4$, and the two ones belong to the two central products.
+**Remark (the reason the defect is small).** The defect is one-dimensional for the same structural reason as in the quaternionic case: the product is central, its Jordan spaces multiply into the centre, and the identity can fail only in the centre. The three nonzero defects of the batch are $1$, $1$ and $4$, and the two ones belong to the two central products.
 
 #### The Cone of Squares
 
@@ -212,20 +212,22 @@ with equality only at $\tilde Q=0$. The cone of squares is the ray $\mathbb{R}_{
 
 **Remark (the comparison of the four cones).** The four cones of squares are the Lorentz cone for the symmetric plain product, the ray for this product, and the whole line for the two remaining ones. The two proper cones are therefore of different kinds: one is full-dimensional in the Hermitian subspace and the other is a ray, and the difference is the difference between a form of inertia $(3,1)$ and a definite form.
 
-#### The Peirce Theory
+#### The Jordan Eigenspace Decomposition of the Symmetrised Product
 
+
+This section is the Jordan eigenspace decomposition of the symmetrised product, the eigenspaces of $L(\tilde Q_{\mathrm{id}})$ in the Jordan algebra of the symmetrisation.
 **Proposition (the idempotents).** The idempotents are $0$ and $e_t$.
 
 *Proof.* The equation reads $\lVert\tilde Q_{\mathrm{id}}\rVert^{2}e_t=\tilde Q_{\mathrm{id}}$, so $\tilde Q_{\mathrm{id}}=\lambda e_t$ with $\lvert\lambda\rvert^2=\lambda$, that is $\lambda\in\{0,1\}$. Verified by solving the conditions in the coefficient basis.
 
-**Theorem (the Peirce decomposition).** At $e_t$ the multiplication operator has the eigenvalues $1,0,0,0$, with
+**Theorem (the Jordan eigenspace decomposition).** At $e_t$ the multiplication operator has the eigenvalues $1,0,0,0$, with
 $$
 \mathbb{B}_{1}=\mathbb{C}e_t,\qquad \mathbb{B}_{0}=\mathbb{B}_{V}=\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z .
 $$
 
 *Proof.* $L(e_t)\tilde Q=H(e_t,\tilde Q)e_t=\overline{Q_t}e_t$, whose matrix has rank one and the spectrum displayed. The kernel is the set of elements with zero scalar part, that is the vector subspace. Computed exactly.
 
-**Proposition (the Peirce rules, one of which fails).** With the two spaces as above,
+**Proposition (the Jordan multiplication rules, one of which fails).** With the two spaces as above,
 $$
 \mathbb{B}_{1}\bullet_{*}\mathbb{B}_{1}\subset\mathbb{B}_{1},\qquad
 \mathbb{B}_{1}\bullet_{*}\mathbb{B}_{0}=0,\qquad
@@ -234,9 +236,9 @@ $$
 
 *Proof.* $e_t\bullet_{*}e_t=e_t$; $e_t\bullet_{*}\vec e_x=H(e_t,\vec e_x)e_t=0$; $\vec e_x\bullet_{*}\vec e_y=\delta_{xy}e_t$. Verified on the basis of the two spaces.
 
-**Remark (the two three-dimensional subspaces).** The Peirce space $\mathbb{B}_0$ is the vector subspace, the set of elements with zero scalar part. It is not the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, which is the set of the elements $i\vec s$ with $\vec s$ real. The first is a complex subspace of complex dimension three; the second is a real subspace of real dimension three, contained in the first, and it is not a complex subspace at all. The Peirce theory of a central product selects the first, and the quadratic theory of the forms selects the second. The distinction matters for every statement about cones, because the cone of squares lives in $\mathbb{B}_{\Psi}$ and the Peirce spaces live in $\mathbb{B}$.
+**Remark (the two three-dimensional subspaces).** The Jordan space $\mathbb{B}_0$ is the vector subspace, the set of elements with zero scalar part. It is not the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, which is the set of the elements $i\vec s$ with $\vec s$ real. The first is a complex subspace of complex dimension three; the second is a real subspace of real dimension three, contained in the first, and it is not a complex subspace at all. The Jordan eigenspace theory of a central product selects the first, and the quadratic theory of the forms selects the second. The distinction matters for every statement about cones, because the cone of squares lives in $\mathbb{B}_{\Psi}$ and the Jordan spaces live in $\mathbb{B}$.
 
-**Remark (the same failure as the identity's).** The third inclusion violates the classical rule and is exactly the failure of the Jordan identity. The two central products have the same Peirce pattern, the same spectrum at the unit, the same failed rule and the same defect dimension; they differ in the sign inside the defect and in the definiteness of the form. The Peirce theory of the algebra as a whole is [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html).
+**Remark (the same failure as the identity's).** The third inclusion violates the classical rule and is exactly the failure of the Jordan identity. The two central products have the same Jordan pattern, the same spectrum at the unit, the same failed rule and the same defect dimension; they differ in the sign inside the defect and in the definiteness of the form.
 
 #### The Operators
 
@@ -450,5 +452,6 @@ The antisymmetric part is traceless, so the trace sees the symmetric part alone.
 - [The Four Conjugations](the-four-conjugations.html), for ${}^{*}$.
 - [The Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the two products with ${}^{\natural}$.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms and their comparison.
+- [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html), for the Lie and Jordan axioms and the admissibility conditions on the halves.
 - [The Algebraic Norm of the Plain Sesquilinear Product](the-algebraic-norm-of-the-plain-sesquilinear-product.html), for the algebraic norm and its cone.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four norms side by side.

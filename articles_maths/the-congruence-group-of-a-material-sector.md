@@ -57,11 +57,11 @@ Let $g\in A$ be non-zero with $N(g)=0$, so $g$ is a zero divisor when $N$ is the
 
 ## The Biquaternion Instance
 
-For $A=\mathbb B$ and $\sigma={}^{*}$, the congruence $C_g(X)=gXg^{*}$ is defined for every $g\in\mathbb B$. The norm identity is
+For $A=\mathbb B$ and $\sigma={}^{*}$, the congruence $C_g(\tilde Q)=g\tilde Qg^{*}$ is defined for every $g\in\mathbb B$. The norm identity is
 $$
-N(C_g(X))=|N(g)|^{2}N(X),
+N(C_g(\tilde Q))=|N(g)|^{2}N(\tilde Q),
 $$
-with $N(g)\in\mathbb C$, because the biquaternion norm takes values in $\mathbb C$. The group $|N(g)|=1$ acts effectively as $\mathrm{PSL}_2(\mathbb C)\cong\mathrm{SO}^{+}(1,3)$ on $\mathbb B_\Phi$ with the Lorentzian form $N=-p_0^{2}+|\vec p|^{2}$; the unitary subgroup $g^{*}g=1$ preserves $H=p_0^{2}+|\vec p|^{2}$. The degenerate $g$ with $N(g)=0$ are the zero divisors; the rank drop on the null cone is computed in [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html).
+with $N(g)\in\mathbb C$, because the biquaternion norm takes values in $\mathbb C$. The group $|N(g)|=1$ acts effectively as $\mathrm{PSL}_2(\mathbb C)\cong\mathrm{SO}^{+}(1,3)$ on $\mathbb B_\Phi$ with the Lorentzian form $N=-q'_t{}^2+|\vec q|^{2}$; the unitary subgroup $g^{*}g=1$ preserves $H=q'_t{}^2+|\vec q|^{2}$. The degenerate $g$ with $N(g)=0$ are the zero divisors; the rank drop on the null cone is computed in [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html).
 
 ## Summary
 

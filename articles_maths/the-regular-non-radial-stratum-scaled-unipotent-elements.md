@@ -115,9 +115,9 @@ $$
 \tilde Q=Q_t\tilde\Pi_{\mathrm{id},++}+Q_{t}\tilde\Pi_{\mathrm{id},--}
 $$
 
-with the same coefficient on both terms, and the pair is not determined by $\tilde Q$. The canonical Peirce decomposition attached to $\tilde Q$ has the **one-term** form $\tilde Q=Q_te_t$; every two-term refinement is non-unique.
+with the same coefficient on both terms, and the pair is not determined by $\tilde Q$. The canonical spectral decomposition attached to $\tilde Q$ has the **one-term** form $\tilde Q=Q_te_t$; every two-term refinement is non-unique.
 
-This is the sharpest warning in the arrangement: $\mathcal S$ is not the locus of non-diagonalisable elements. The identity $e_t$ lies here, with $Q_t=1$, spectrum $\{1\}$ and a repeated eigenvalue, and it is invertible. The punctured scalar line is the only place in the algebra where a non-zero element admits several two-term Peirce decompositions with commuting idempotents.
+This is the sharpest warning in the arrangement: $\mathcal S$ is not the locus of non-diagonalisable elements. The identity $e_t$ lies here, with $Q_t=1$, spectrum $\{1\}$ and a repeated eigenvalue, and it is invertible. The punctured scalar line is the only place in the algebra where a non-zero element admits several two-term spectral decompositions with commuting idempotents.
 
 ### The non-scalar part
 
@@ -131,18 +131,9 @@ $$
 \mathbb{C}[\tilde Q]=\{a e_t+b\vec Q_{\mathrm{nil}}\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^2),
 $$
 
-the dual numbers. Its only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and $\tilde Q$ admits **no non-trivial Peirce decomposition attached to it**.
+the dual numbers. Its only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent: from $a^2=a$ and $2ab=b$ one obtains $(a,b)=(0,0)$ or $(1,0)$. Hence **no non-trivial idempotent commutes with $\tilde Q$**, and there is no spectral pair attached to $\tilde Q$.
 
-**Peirce form.** A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. Relative to that $e$ the Peirce form of $\tilde Q$ is diagonal plus off-diagonal:
 
-$$
-e\tilde Qe=Q_te,\qquad
-e\tilde Q(e_t-e)=\vec Q_{\mathrm{nil}},\qquad
-(e_t-e)\tilde Qe=0,\qquad
-(e_t-e)\tilde Q(e_t-e)=Q_t(e_t-e).
-$$
-
-The semisimple part $Q_te_t$ is diagonal and the nilpotent part sits wholly in one mixed corner. This is the closest available structure to a spectral decomposition, and it is not one: the off-diagonal component does not vanish.
 
 **The spectral decomposition.** It exists only on the central line, and only in the one-term form $\tilde Q=Q_te_t$; the two-projector refinement is non-unique. On the non-scalar part it fails: the only solutions of the idempotent equation in the centraliser are $0$ and $e_t$, so no pair of non-trivial potency idempotents summing to $e_t$ is attached to $\tilde Q$. There is no eigenbasis either: the eigenspace of $L_{\tilde Q}$ for $Q_t$ is the left annihilator of $\vec Q_{\mathrm{nil}}$, a complex plane of dimension $2$, and a basis of eigenvectors would need four independent vectors in it.
 
@@ -171,65 +162,9 @@ which is the formula above read through the shape: inverting a scaled unipotent 
 
 $\Sigma_{10}\cap\{\vec Q=0\}$ is a closed complex submanifold of the stratum, of complex dimension $1$; its complement $\Sigma_{10}\cap\{\vec Q\neq0\}$ is open and dense, of complex dimension $3$. The scalar part is central and semisimple, the non-scalar part is regular in the sense $\vec Q\neq0$ and defective. The union is the whole stratum, and the two pieces meet only in the limit: a sequence of non-scalar elements with $\vec Q_{\mathrm{nil}}\to0$ converges to a point of the central line.
 
-## Peirce Data
+## The Adapted Pair
 
-**The stratum contains two Peirce behaviours. On the central line every idempotent commutes with $\tilde Q$ and the Peirce matrix is $Q_tI$. On the non-scalar part no non-trivial idempotent commutes with $\tilde Q$, and the Peirce matrix relative to a nilpotent-generated idempotent is a single Jordan block.**
-
-### Peirce data on the central line
-
-Let $\tilde Q=Q_te_t$ with $Q_t\neq0$. Every idempotent commutes with $\tilde Q$, so every complete pair is a Peirce pair relative to $\tilde Q$. Relative to any complete pair $(e,f)$,
-
-$$
-e\tilde Qe=Q_te,\qquad
-e\tilde Qf=0,\qquad
-f\tilde Qe=0,\qquad
-f\tilde Qf=Q_tf,
-$$
-
-and the Peirce matrix is $Q_tI$ in every Peirce basis. The spectral decomposition has one term, $\tilde Q=Q_te_t$; a two-term refinement $Q_t\tilde\Pi_{\mathrm{id},++}+Q_{t}\tilde\Pi_{\mathrm{id},--}$ exists for every orthogonal pair summing to $e_t$ and is not determined by $\tilde Q$. The Peirce data therefore see a repeated eigenvalue as a repeated diagonal entry, and the freedom of the refinement as the freedom of the Peirce pair.
-
-### Peirce data on the non-scalar part
-
-Let $\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$, $\vec Q_{\mathrm{nil}}\neq0$ and $Q_t\neq0$. Its centraliser is $\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q_{\mathrm{nil}}\}$, the dual numbers, whose only solutions of the idempotent equation are $0$ and $e_t$, neither a potency idempotent. Hence no non-trivial idempotent commutes with $\tilde Q$ and there is no non-trivial Peirce decomposition attached to $\tilde Q$.
-
-A non-zero nilpotent generates a minimal left ideal, so there is an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$. With $f=e_t-e$ the Peirce form is
-
-$$
-e\tilde Qe=Q_te,\qquad
-e\tilde Qf=\vec Q_{\mathrm{nil}},\qquad
-f\tilde Qe=0,\qquad
-f\tilde Qf=Q_tf.
-$$
-
-The semisimple part is diagonal and the nilpotent part lies in one mixed corner; in the corner coordinates fixed by $(e,\vec Q_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix of $\tilde Q$ is the single block
-
-$$
-\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
-$$
-
-**No eigenbasis.** The construction needs a root $\vec{Ζ}=-i\vec Q/B$, and here $B=0$. The root is undefined, and the regular construction attaches no Peirce pair to $\tilde Q$. The Hermitian form attaches one, and the canonical Jordan basis of *The Jordan Basis of a Non-Radial Biquaternion* exists; what fails is the eigenbasis. This is the spectral particularity of the stratum: the norm is non-zero, so the element is invertible, and still no eigenbasis is attached to it.
-
-### Peirce coordinates
-
-At the standard frame $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$, $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(+\vec e_x+i\vec e_y),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec e_x+i\vec e_y)$, every element is
-
-$$
-\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},++}+X_{12}\vec\Pi_{\mathrm{nil},+-}+X_{21}\vec\Pi_{\mathrm{nil},-+}+X_{22}\tilde\Pi_{\mathrm{id},--},
-$$
-
-with the Peirce coordinates $X_{kl}\in\mathbb{C}$ of *The Jordan Basis of a Non-Radial Biquaternion*. Writing
-
-$$
-X_{11}=Q_t-i\alpha,\qquad X_{22}=Q_t+i\alpha,\qquad X_{12}=\beta-i\gamma,\qquad X_{21}=-\beta-i\gamma,
-$$
-
-so that $2Q_t=X_{11}+X_{22}$ and $(\alpha,\beta,\gamma)$ is the vector part read in the frame order $(z,x,y)$, the two conditions are
-
-$$
-B^2=\alpha^2+\beta^2+\gamma^2,\qquad \tilde Q\in\Sigma_{10}\iff \alpha^2+\beta^2+\gamma^2=0\ \text{and}\ Q_t\neq0.
-$$
-
-In the Peirce frame, therefore, the stratum is the **isotropic cone of $\mathbb{C}^3$** in the transverse coordinates crossed with the punctured scalar line: the diagonal entries are $Q_t\mp i\alpha$, with $\alpha$ the diagonal asymmetry, and the mixed ones are $\beta-i\gamma$ and $-\beta-i\gamma$. This is the coordinate form of the product variety $\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}$ of §*Geometry*: the transverse coordinates lie on $B^2=0$, and the scalar coordinate is free and non-zero.
+The Jordan basis in full generality is in [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html).
 
 ## Multiplication and Inversion
 
@@ -513,11 +448,7 @@ $$
 \boxed{\ \vec Q_{\mathrm{nil}}=\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \vec Q_{\mathrm{nil}}^2=0,\qquad Q_t\neq0\ }
 $$
 
-Choose an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$, put $f=e_t-e$, and let $\vec X$ span the opposite mixed corner $f\mathbb{B}e$. The four Peirce generators of the pair $(e,f)$ are $e,\vec Q_{\mathrm{nil}},\vec X,f$, and the Peirce form is
-
-$$
-\boxed{\ e\tilde Qe=Q_t\,e,\qquad e\tilde Qf=\vec Q_{\mathrm{nil}},\qquad f\tilde Qe=0,\qquad f\tilde Qf=Q_t\,f\ }
-$$
+Choose an idempotent $e$ with $\vec Q_{\mathrm{nil}}=e\vec Q_{\mathrm{nil}}(e_t-e)$ and put $f=e_t-e$.
 
 The eigenvalue is repeated:
 
@@ -525,7 +456,7 @@ $$
 \boxed{\ \lambda=Q_t\ \text{with multiplicity }2,\qquad \lambda^2=\langle\tilde Q\rangle_{\natural}\ }
 $$
 
-On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $Q_t$, of multiplicity four. There is no Q-adapted root, and no eigenbasis off the central line, because $B=0$. On the central line every basis diagonalises $L_{\tilde Q}$, but the two eigenvalues coincide and no spectral pair is singled out. In the Peirce basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
+On $\mathbb{B}$, the operators $L_{\tilde Q}$ and $R_{\tilde Q}$ have the single eigenvalue $Q_t$, of multiplicity four. There is no Q-adapted root, and no eigenbasis off the central line, because $B=0$. On the central line every basis diagonalises $L_{\tilde Q}$, but the two eigenvalues coincide and no spectral pair is singled out. In the adapted basis $(e,\vec Q_{\mathrm{nil}},\vec X,f)$ relative to the pair $(e,f)$ the element is the sum
 
 $$
 \boxed{\ \tilde Q=Q_t\,e+1\cdot\vec Q_{\mathrm{nil}}+0\cdot\vec X+Q_t\,f\ }
@@ -533,7 +464,7 @@ $$
 
 The diagonal entries carry the eigenvalue $Q_t$; the nilpotent generator is the off-diagonal term, and its coefficient $1$ is a normalisation, not an eigenvalue. The pair $(e,f)$ is not unique, but the displayed sum does not depend on the choice, because $e+f=e_t$ and $\vec Q_{\mathrm{nil}}=\tilde Q-Q_t e_t$. On the central line $\vec Q_{\mathrm{nil}}=0$ the element is $\tilde Q=Q_te_t$, and the sum collapses to $Q_t\,e+Q_t\,f$.
 
-**The standard representative.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For the standard element
+**The standard representative.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the adapted form is the invariant statement. For the standard element
 
 $$
 \boxed{\ \tilde Q=Q_te_t+r(\vec e_x+i\vec e_y),\qquad \vec Q_{\mathrm{nil}}=r(\vec e_x+i\vec e_y),\qquad r>0\ }
@@ -553,7 +484,7 @@ $$
 \boxed{\ \vec X=\frac12(\vec e_x-i\vec e_y),\qquad \vec X\in f\mathbb{B}e,\quad \vec X^2=0\ }
 $$
 
-reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec Q_{\mathrm{nil}}$, $f\tilde Qe=0$, $f\tilde Qf=Q_tf$, and $\tilde Q=Q_te+\vec Q_{\mathrm{nil}}+Q_tf$.
+reproduces the adapted form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec Q_{\mathrm{nil}}$, $f\tilde Qe=0$, $f\tilde Qf=Q_tf$, and $\tilde Q=Q_te+\vec Q_{\mathrm{nil}}+Q_tf$.
 
 ## The Hermitian Subspace and the Anti-Hermitian Subspace
 
@@ -882,12 +813,12 @@ On $\Sigma_{10}$ one has $\vec r=0$ and $r_t\neq0$: both matrices reduce to $ir_
 | invertibility | $\langle\tilde Q\rangle_{\natural}=Q_t^2\neq0$: invertible, never a zero divisor |
 | parametrisation | $\tilde Q=Q_te_t+n$, $Q_t\in\mathbb{C}^\times$, $n^2=0$; $\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}$; angular form $\tilde Q=Q_te_t+r(\vec u+i\vec u_\perp)$ |
 | coefficient | $\alpha=Q_t$, unique, the scalar part |
-| Peirce coordinates | $B^2=\alpha^2+\beta^2+\gamma^2$; the stratum is $\alpha^2+\beta^2+\gamma^2=0$ with $Q_t\neq0$ |
+| coordinates | $B^2=\alpha^2+\beta^2+\gamma^2$; the stratum is $\alpha^2+\beta^2+\gamma^2=0$ with $Q_t\neq0$ |
 | subspaces | $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{H}$: $\mathbb{R}^{\times}e_t$; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{iH}$: $i\mathbb{R}^{\times}e_t$; $\mathbb{B}_{C}$: $\mathbb{C}^{\times}e_t$; $\mathbb{B}_{V}$: empty; the non-scalar part avoids all six |
 | matrix models | all matrices are scalar plus a square-zero shift; $A$ has characteristic polynomial $(X-Q_t)^2$, determinant $Q_t^2$, rank $2$; $L_{\mathrm{axf}}$ and $L$ have $(X-Q_t)^4$, determinant $Q_t^4$, rank $4$ |
 | geometry | Zariski-open in $\mathcal S$; complex cone of complex dimension $3$ and real dimension $6$; connected; contains the punctured scalar line, the singular locus of $\mathcal S$ |
 | regimes | $\Sigma_{10}\cap\{\vec Q=0\}$: scalar, semisimple, non-unique spectral idempotents, dimension $1$, closed; $\Sigma_{10}\cap\{\vec Q\neq0\}$: Jordan, defective, dual-number centraliser, dimension $3$, open dense |
-| Peirce decomposition | the spectral pair fails on the non-scalar part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Non-Radial Biquaternion*); one-term and non-unique on the central line |
+| stratum data | the spectral pair fails on the non-scalar part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Non-Radial Biquaternion*); one-term and non-unique on the central line |
 | annihilators | both zero: the element is invertible |
 | multiplication | $\Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11}$, with all three outcomes; inverse-closed, not product-closed |
 | products of unipotents | $T=U_1U_2$ has $p_T(\lambda)=\lambda^2-(2+t)\lambda+1$, $t=2\operatorname{Sc}(\vec Q_{\mathrm{nil},1}\vec Q_{\mathrm{nil},2})=-2s$, $\Delta=t(t+4)$; defective at $t=0,-4$, regular else; every element of $\mathbb{B}^{\times}_1$ except $-e_t$ is such a product |
@@ -917,7 +848,7 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 | $\vec Q_{\mathrm{nil}}$ | a pure nilpotent, $\vec Q_{\mathrm{nil}}^2=0$ |
 | $n$; $\mathcal N_{\mathrm{nil}}$ | the vector part as a nilpotent, $n=\vec Q_{\mathrm{nil}}$; the nilpotent cone $\{n\in\mathbb{B}_{V}:n^2=0\}$ |
 | $r,\vec u,\vec u_\perp$ | the angular form $n=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors |
-| $X_{kl}$ | the Peirce coordinates at the standard frame, $\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},++}+X_{12}\vec\Pi_{\mathrm{nil},+-}+X_{21}\vec\Pi_{\mathrm{nil},-+}+X_{22}\tilde\Pi_{\mathrm{id},--}$ |
+| $X_{kl}$ | the coordinates at the standard frame, $\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},++}+X_{12}\vec\Pi_{\mathrm{nil},+-}+X_{21}\vec\Pi_{\mathrm{nil},-+}+X_{22}\tilde\Pi_{\mathrm{id},--}$ |
 | $\alpha,\beta,\gamma$ | the transverse coordinates, $X_{11}=Q_t-i\alpha$, $X_{22}=Q_t+i\alpha$, $X_{12}=\beta-i\gamma$, $X_{21}=-\beta-i\gamma$; $B^2=\alpha^2+\beta^2+\gamma^2$ |
 | $\alpha$ | the coefficient of the unipotent shape, $\alpha=Q_t$ on this stratum |
 | $u=e_t+\vec Q_{\mathrm{nil}}$ | a unipotent element, $(u-e_t)^2=0$ |
@@ -945,6 +876,5 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the null cone, its two strata and the group of invertibles.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the Non-Radial pair as a whole: the equation, the conditions inside the two strata, the geometry and the Jordan basis.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the discriminant and the non-radial cone.
-- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners.
 - [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$, the unit factor and the group law $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow.

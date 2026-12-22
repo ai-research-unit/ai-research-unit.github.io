@@ -28,7 +28,7 @@ The vacuum is
 
 $$
 H_0=\begin{pmatrix}0\\ v/\sqrt2\end{pmatrix},\qquad
-W_{a,\imath}=B_\imath=0,\qquad
+W_{a,\imath}=B_{\imath}=0,\qquad
 h=0 .
 $$
 
@@ -52,8 +52,8 @@ Linearizing about the vacuum in the mass basis gives the free equations:
 
 | Field | Equation | Dispersion | Polarizations |
 |---|---|---|---:|
-| $A_\imath$ | $\partial_\imath F_{\imath\jmath}=0$ | $E=|\mathbf p|$ | $2$ |
-| $Z_\imath$ | $(\Box+M_Z^2)Z_\imath=0$, $\partial\cdot Z=0$ | $E^2=\mathbf p^2+M_Z^2$ | $3$ |
+| $A_{\imath}$ | $\partial_{\imath} F_{\imath\jmath}=0$ | $E=|\mathbf p|$ | $2$ |
+| $Z_{\imath}$ | $(\Box+M_Z^2)Z_{\imath}=0$, $\partial\cdot Z=0$ | $E^2=\mathbf p^2+M_Z^2$ | $3$ |
 | $W_{\pm,\imath}$ | $(\Box+M_W^2)W_{\pm,\imath}=0$, $D\cdot W_{\pm}=0$ | $E^2=\mathbf p^2+M_W^2$ | $3$ each |
 | $h$ | $(\Box+m_h^2)h=0$ | $E^2=\mathbf p^2+m_h^2$ | $1$ |
 
@@ -90,16 +90,16 @@ The coupled Yang–Mills–Higgs equations with four connections and one doublet
 
 ## Plane Waves, Polarizations and the Free Spectrum
 
-Linearising the broken-phase equations about the vacuum gives the free theory of the bosonic electroweak model. The photon satisfies $\partial_\imath F_{\imath\jmath}=0$ and has two transverse polarisations with dispersion $E=|\mathbf p|$. The massive neutral vector satisfies
+Linearising the broken-phase equations about the vacuum gives the free theory of the bosonic electroweak model. The photon satisfies $\partial_{\imath} F_{\imath\jmath}=0$ and has two transverse polarisations with dispersion $E=|\mathbf p|$. The massive neutral vector satisfies
 
 $$
-(\Box+M_Z^2)Z_\imath=0,\qquad \partial_\imath Z_{\imath}=0,
+(\Box+M_Z^2)Z_{\imath}=0,\qquad \partial_{\imath} Z_{\imath}=0,
 $$
 
 and has three polarisations with $E^2=\mathbf p^2+M_Z^2$. The charged vectors satisfy
 
 $$
-(\Box+M_W^2)W_{\pm,\imath}=0,\qquad \partial_\imath W_{\pm,\imath}=0,
+(\Box+M_W^2)W_{\pm,\imath}=0,\qquad \partial_{\imath} W_{\pm,\imath}=0,
 $$
 
 each with three polarisations and the same dispersion with $M_W$. The Higgs satisfies $(\Box+m_h^2)h=0$ with one polarisation and $E^2=\mathbf p^2+m_h^2$. The total number of physical polarisations is $2+3+3+3+1=12$, matching the symmetric-phase count.
@@ -119,18 +119,18 @@ In the high-energy limit $E\gg M$, $\tilde\epsilon_{L,\Phi}\simeq \tilde P_{\Phi
 The free propagators in the broken basis are
 
 $$
-D_{AA,\imath\jmath}(q)=\frac{-i}{q^2+i\varepsilon}\left(\delta_{\imath\jmath}-\frac{q_\imath q_\jmath}{q^2}\right),
+D_{AA,\imath\jmath}(q)=\frac{-i}{q^2+i\varepsilon}\left(\delta_{\imath\jmath}-\frac{q_{\imath} q_{\jmath}}{q^2}\right),
 $$
 
 $$
-D_{ZZ,\imath\jmath}(q)=\frac{-i}{q^2-M_Z^2+i\varepsilon}\left(\delta_{\imath\jmath}-\frac{q_\imath q_\jmath}{M_Z^2}\right),
+D_{ZZ,\imath\jmath}(q)=\frac{-i}{q^2-M_Z^2+i\varepsilon}\left(\delta_{\imath\jmath}-\frac{q_{\imath} q_{\jmath}}{M_Z^2}\right),
 $$
 
-and similarly for $W_{\pm}$ with $M_W$; the Higgs propagator is $i/(q^2-m_h^2+i\varepsilon)$. These propagators show the Proca structure of the massive vectors and the Maxwell structure of the photon. The massless photon has a residual gauge redundancy $A_\imath\to A_\imath+\partial_\imath\chi$; for the free field no ghost is needed, but in the interacting theory the gauge-fixing and ghost terms are required.
+and similarly for $W_{\pm}$ with $M_W$; the Higgs propagator is $i/(q^2-m_h^2+i\varepsilon)$. These propagators show the Proca structure of the massive vectors and the Maxwell structure of the photon. The massless photon has a residual gauge redundancy $A_{\imath}\to A_{\imath}+\partial_{\imath}\chi$; for the free field no ghost is needed, but in the interacting theory the gauge-fixing and ghost terms are required.
 
 ## The Vacuum, the Homogeneous Modulus and the Scalar Potential
 
-The vacuum solution is constant: $W_{a,\imath}=B_\imath=0$, $A_\imath=Z_\imath=W_{\pm,\imath}=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.
+The vacuum solution is constant: $W_{a,\imath}=B_{\imath}=0$, $A_{\imath}=Z_{\imath}=W_{\pm,\imath}=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.
 
 For a spatially homogeneous real scalar $h(t)$ with vanishing vectors, the equation is
 
@@ -190,7 +190,7 @@ The full non-abelian coupled system has no known generic closed-form solution. T
 |---|---|
 | $H_0$ | Vacuum doublet |
 | $h(t)$ | Homogeneous modulus |
-| $A_\imath,Z_\imath,W_{\pm,\imath}$ | Broken-basis vectors |
+| $A_{\imath},Z_{\imath},W_{\pm,\imath}$ | Broken-basis vectors |
 | $M_W,M_Z,m_h$ | Masses |
 | $E_{\mathrm{sph}}$ | Sphaleron energy |
 

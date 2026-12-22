@@ -194,6 +194,6 @@ At $n=2$ the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mat
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge, 1995), for the complex quaternions and the matrix model.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the biquaternions and their norms.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (Cambridge, 2013), for the two-by-two spectral theory.
-- [The Peirce Decomposition of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the frame used here.
+- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the frame used here.
 - [The Companion Nilpotents of the Biquaternion Algebra](the-companion-nilpotents-of-the-biquaternion-algebra.html), for the normalisation $uv=\tilde\Pi_{\mathrm{id},++}$.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms of the coda.

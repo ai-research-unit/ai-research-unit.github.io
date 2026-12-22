@@ -10,7 +10,7 @@ The reduced biquaternion algebra is a real four-dimensional vector space, and it
 
 **Theorem (the norm).** The map
 $$
-\boxed{ \; \lVert \breve Q\rVert = \sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}} = \sqrt{Q_t\bar Q_t + Q_r\bar Q_r} = \sqrt{q_t^{2} + {q'_t}^{2} + q'_r^{2} + {-q_r}^{2}} \; }
+\boxed{ \; \lVert \breve Q\rVert = \sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}} = \sqrt{Q_t\bar Q_t + Q_r\bar Q_r} = \sqrt{q_t^{2} + {q'_t}^{2} + q'_r{}^{2} + {-q_r}^{2}} \; }
 $$
 is a norm on $\mathbb{B}_{\mathrm{red}}$: it is non-negative and vanishes only at $\breve Q=0$, it is homogeneous, $\lVert\lambda \breve Q\rVert=\lvert\lambda\rvert\lVert \breve Q\rVert$ for real $\lambda$, and it satisfies the triangle inequality.
 
@@ -86,7 +86,7 @@ so each is an isometry of $\mathbb{B}_{\mathrm{red}}$ onto itself, and the three
 
 ## Summary
 
-The reduced biquaternion algebra carries the Euclidean topology of $\mathbb{R}^{4}$ through the norm $\lVert \breve Q\rVert = \sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}} = \sqrt{q_t^{2} + {q'_t}^{2} + q'_r^{2} + {-q_r}^{2}}$, and only the form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite, so only $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ gives a topological norm. All norms are equivalent, so the topology is unique, metrisable, complete and locally compact; the space is contractible and its one-point compactification is $S^{4}$. The four products are continuous, the three conjugations are isometries forming a Klein four-group, and the group of invertibles is open and dense while the zero-divisor set is closed with empty interior. Each of the four products is continuous and induces the same Euclidean topology; the differences between the products lie in the metric-like quantities, not in the topology. The multiplication **has zero divisors** and is **not a division algebra**, and the zero-divisor set is exactly the boundary of the group of invertibles.
+The reduced biquaternion algebra carries the Euclidean topology of $\mathbb{R}^{4}$ through the norm $\lVert \breve Q\rVert = \sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}} = \sqrt{q_t^{2} + {q'_t}^{2} + q'_r{}^{2} + {-q_r}^{2}}$, and only the form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite, so only $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ gives a topological norm. All norms are equivalent, so the topology is unique, metrisable, complete and locally compact; the space is contractible and its one-point compactification is $S^{4}$. The four products are continuous, the three conjugations are isometries forming a Klein four-group, and the group of invertibles is open and dense while the zero-divisor set is closed with empty interior. Each of the four products is continuous and induces the same Euclidean topology; the differences between the products lie in the metric-like quantities, not in the topology. The multiplication **has zero divisors** and is **not a division algebra**, and the zero-divisor set is exactly the boundary of the group of invertibles.
 
 ## Summary of Notation
 

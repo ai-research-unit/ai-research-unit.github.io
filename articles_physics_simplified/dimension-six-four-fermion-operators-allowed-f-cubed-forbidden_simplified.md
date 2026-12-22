@@ -4,13 +4,13 @@
 ----> <a href="../articles_physics/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At dimension 6 the four-fermion operators $(\bar\psi\psi)^{2}$ and $(\bar\psi\mathbf{g}_\imath\psi)^{2}$ are allowed — gauge and Lorentz invariant, built from the density's fields. The purely photonic $F^{3}=F_{\imath\jmath}F_{\jmath\rho}F_{\rho,\imath}$ is forbidden identically: the trace of an antisymmetric matrix's odd power vanishes, and $F\wedge F\wedge F$ is a 6-form, zero in four dimensions.
+**Claim.** At dimension 6 the four-fermion operators $(\bar\psi\psi)^{2}$ and $(\bar\psi\mathbf{g}_{\imath}\psi)^{2}$ are allowed — gauge and Lorentz invariant, built from the density's fields. The purely photonic $F^{3}=F_{\imath\jmath}F_{\jmath\rho}F_{\rho,\imath}$ is forbidden identically: the trace of an antisymmetric matrix's odd power vanishes, and $F\wedge F\wedge F$ is a 6-form, zero in four dimensions.
 
 $$
 \boxed{\;
 F^{3}=\operatorname{tr}F^{3}=0\ \text{identically in }d=4,
 \qquad
-\bigl(\bar\psi\psi\bigr)^{2},\ \bigl(\bar\psi\mathbf{g}_\imath\psi\bigr)^{2}\ \text{allowed}
+\bigl(\bar\psi\psi\bigr)^{2},\ \bigl(\bar\psi\mathbf{g}_{\imath}\psi\bigr)^{2}\ \text{allowed}
 \;}
 $$
 
@@ -18,7 +18,7 @@ $$
 
 ### 1. The counting
 
-$A_\imath$ has dimension 1, $F_{\imath\jmath}$ dimension 2, $\psi$ dimension $\frac32$. A four-fermion operator has dimension 6. A purely photonic dimension-6 operator needs three field strengths, and the only candidates are $F^{3}$ and $F^{2}\tilde F$.
+$A_{\imath}$ has dimension 1, $F_{\imath\jmath}$ dimension 2, $\psi$ dimension $\frac32$. A four-fermion operator has dimension 6. A purely photonic dimension-6 operator needs three field strengths, and the only candidates are $F^{3}$ and $F^{2}\tilde F$.
 
 ### 2. Two arguments for the identity
 
@@ -31,7 +31,7 @@ $A_\imath$ has dimension 1, $F_{\imath\jmath}$ dimension 2, $\psi$ dimension $\f
 | dimension | photonic | four-fermion |
 |---|---|---|
 | 4 | $F^{2}$ | $\bar\psi(\mathbf{D}-m)\psi$ |
-| 6 | none ($F^{3}=0$) | $(\bar\psi\psi)^{2}$, $(\bar\psi\mathbf{g}_\imath\psi)^{2}$ |
+| 6 | none ($F^{3}=0$) | $(\bar\psi\psi)^{2}$, $(\bar\psi\mathbf{g}_{\imath}\psi)^{2}$ |
 | 8 | $(F^{2})^{2}$, $(F\tilde F)^{2}$ | — |
 
 ### 4. The gap sets the error bar
@@ -50,8 +50,8 @@ The photon gas's correction is $(2\pi\alpha_u)^{2}(T/m_e)^{4}$; light-by-light's
 
 | operator | status | coefficient |
 |---|---|---|
-| $(\bar\psi\mathbf{g}_\imath\psi)(\bar\psi\mathbf{g}_{\imath}\psi)$ | allowed | $e^{2}/m_e^{2}$ |
-| $(\bar\psi\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\psi)^{2}$ | absent (parity) | — |
+| $(\bar\psi\mathbf{g}_{\imath}\psi)(\bar\psi\mathbf{g}_{\imath}\psi)$ | allowed | $e^{2}/m_e^{2}$ |
+| $(\bar\psi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\psi)^{2}$ | absent (parity) | — |
 | $F^{3}$ | forbidden | $0$ exactly |
 | $F^{2}\bar\psi\psi$ | higher order | — |
 

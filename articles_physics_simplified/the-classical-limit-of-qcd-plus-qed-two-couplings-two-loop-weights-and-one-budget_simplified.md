@@ -10,16 +10,16 @@
 ### 1. The classical equations
 With the action restored as $Z=\int\mathcal D\Phi\,e^{iS/\lambda}$, taking $\lambda\to0$ gives $\delta S=0$:
 $$
-D_\jmath G_{a,\jmath\imath}=g_sJ_{a,\imath},\qquad
-\partial_\jmath F_{\jmath\imath}=eJ_{\mathrm{em},\imath},
+D_{\jmath} G_{a,\jmath\imath}=g_sJ_{a,\imath},\qquad
+\partial_{\jmath} F_{\jmath\imath}=eJ_{\mathrm{em},\imath},
 $$
 with
 $$
-J_{a,\imath}=\sum_f\bar q_f\mathbf{g}_\imath T_{a}q_f,
+J_{a,\imath}=\sum_f\bar q_f\mathbf{g}_{\imath} T_{a}q_f,
 \qquad
-J_{\mathrm{em},\imath}=\sum_fQ_f\bar q_f\mathbf{g}_\imath q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha,
+J_{\mathrm{em},\imath}=\sum_fQ_f\bar q_f\mathbf{g}_{\imath} q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha,
 $$
-and the Dirac equations with $D_\imath=\partial_\imath-ig_sT_{a}G_{a,\imath}-ieQ_fA_\imath$ for quarks and with $eQ_\alpha A_\imath$ only for leptons. The two gauge fields couple only through the quark current; there is no direct photon–gluon coupling. The theta term is a total derivative and does not affect the classical equations.
+and the Dirac equations with $D_{\imath}=\partial_{\imath}-ig_sT_{a}G_{a,\imath}-ieQ_fA_{\imath}$ for quarks and with $eQ_\alpha A_{\imath}$ only for leptons. The two gauge fields couple only through the quark current; there is no direct photon–gluon coupling. The theta term is a total derivative and does not affect the classical equations.
 
 ### 2. Two loop weights
 Define

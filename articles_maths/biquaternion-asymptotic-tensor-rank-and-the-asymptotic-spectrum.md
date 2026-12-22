@@ -6,6 +6,8 @@ A tensor written in a tensor product of biquaternion vector spaces can be decomp
 
 The algebra is $\mathbb B$, but the rank is a notion of the underlying complex vector space. Since $\mathbb B\cong\mathbb C^4$ as a complex vector space, tensors in $\mathbb B^{\otimes k}$ are tensors in $(\mathbb C^4)^{\otimes k}$; at the level of the module $S=\mathbb C^2$, tensors in $S^{\otimes m}$ are tensors in $(\mathbb C^2)^{\otimes m}$. Both readings are used below and are identified by the degree-two matrix model.
 
+The general finite-dimensional counterpart is [Asymptotic Tensor Rank on an Informational Sector](asymptotic-tensor-rank-on-an-informational-sector.html).
+
 ## Tensor Rank and Restriction
 
 **Definition.** Let $V_1,\dots,V_k$ be finite-dimensional complex vector spaces. A **simple tensor** is an element of the form
@@ -176,3 +178,4 @@ The minimum is attained, and the spectrum is a compact Hausdorff space in the to
 - [Asymptotic Tensor Rank and the Asymptotic Spectrum](asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). The general Part III article on Strassen's theory.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Tensor products and the diagonal two-term and three-term one-excitation tensors.
 - [Biquaternion Large Deviations and the Rate Function](biquaternion-large-deviations-and-the-rate-function.html). Exponential rates and entropy.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

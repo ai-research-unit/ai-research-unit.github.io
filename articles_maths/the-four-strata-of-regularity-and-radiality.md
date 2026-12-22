@@ -53,13 +53,13 @@ When the discriminant function $\Delta$ is polynomial in the coordinates (as in 
 
 ## The Biquaternion Instance
 
-For $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, $\sigma={}^{*}$ and $X=ip_0e_t+\vec p\in\mathbb B_\Phi$,
+For $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, $\sigma={}^{*}$ and $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$,
 $$
-N(X)=-p_0^{2}+|\vec p|^{2},\qquad
-\mu_X(\eta)=\eta^{2}-2\,\mathrm{Sc}(X)\eta+N(X),\qquad
-\Delta(X)=-4|\vec p|^{2}=-4B^{2}.
+N(\tilde Q)=-q'_t{}^2+|\vec q|^{2},\qquad
+\mu_{\tilde Q}(\eta)=\eta^{2}-2\,\mathrm{Sc}(\tilde Q)\eta+N(\tilde Q),\qquad
+\Delta(\tilde Q)=-4|\vec q|^{2}=-4B^{2}.
 $$
-Thus regularity is $N\neq0$ and radiality is $\vec p\neq0$. The four strata have real dimensions $4,1,3,0$ and the components listed in [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html); the general construction reads on $\mathbb B_\Phi$ through the reduced quadratic polynomial, not through the characteristic polynomial of $L_X$.
+Thus regularity is $N\neq0$ and radiality is $\vec q\neq0$. The four strata have real dimensions $4,1,3,0$ and the components listed in [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html); the general construction reads on $\mathbb B_\Phi$ through the reduced quadratic polynomial, not through the characteristic polynomial of $L_{\tilde Q}$.
 
 ## The Quaternion and Matrix Instances
 

@@ -47,7 +47,7 @@ truncation error is $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$.
 ## Fields, Representations and Admissible Terms
 
 The field is a two-component Pauli spinor $\tilde{Ξ}_{\mathrm{sp}}$, the large component of the Dirac field after the Foldy–Wouthuysen
-transformation. The gauge field is the same $A_\imath$; the covariant derivative is $D_\imath=\partial_\imath+ieA_\imath Q$; the
+transformation. The gauge field is the same $A_{\imath}$; the covariant derivative is $D_{\imath}=\partial_{\imath}+ieA_{\imath} Q$; the
 electric and magnetic fields are the same $F_{\imath\jmath}$.
 
 **The admissible terms.** At order $1/m$ the list is the kinetic term, the magnetic term and the two $1/m^{2}$ terms,

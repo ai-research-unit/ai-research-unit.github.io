@@ -11,7 +11,7 @@
 | Field | Spin | Representation | Count | Mass |
 |---|---:|---|---:|---:|
 | gluon octet $G_{a,\imath}$ | 1 | $(\mathbf 8,0)$ | 8 colours $\times 2$ polarisations | 0 |
-| photon $A_\imath$ | 1 | $(\mathbf 1,0)$ | 2 polarisations | 0 |
+| photon $A_{\imath}$ | 1 | $(\mathbf 1,0)$ | 2 polarisations | 0 |
 | quarks $q_f$ | $\tfrac12$ | $(\mathbf 3,Q_f)$ | 6 flavours $\times 3$ colours | $m_f$ |
 | charged leptons $\ell_\alpha$ | $\tfrac12$ | $(\mathbf 1,-1)$ | 3 species | $m_\alpha$ |
 
@@ -31,14 +31,14 @@ A term is admissible iff it is a Lorentz scalar, gauge invariant under $\mathrm{
 
 with
 $$
-D_\imath=\partial_\imath-i g_s T_{a} G_{a,\imath}-i e Q A_\imath,
+D_{\imath}=\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q A_{\imath},
 $$
 $T_{a}=\lambda_{a}/2$ the eight Gell-Mann generators, and $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
 
 ### 4. Each absence is a statement
-- **Gauge-boson masses** are forbidden: $G_{a,\imath} G_{a,\imath}$ and $A_\imath A_{\imath}$ are not gauge invariant.
-- **Gluon self-couplings** are not separate rows; they sit inside the curvature square, because $G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$.
-- **Photon self-coupling** is absent: $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ has no commutator.
+- **Gauge-boson masses** are forbidden: $G_{a,\imath} G_{a,\imath}$ and $A_{\imath} A_{\imath}$ are not gauge invariant.
+- **Gluon self-couplings** are not separate rows; they sit inside the curvature square, because $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$.
+- **Photon self-coupling** is absent: $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ has no commutator.
 - **Kinetic mixing** $F_{\imath\jmath}G_{a,\imath\jmath}$ vanishes in colour (trace of one generator).
 - **Four-fermion operators** have dimension six and belong to the tower.
 - **Theta**: only $\theta_{\mathrm{QCD}}$; $F\tilde F$ brings no independent angle.

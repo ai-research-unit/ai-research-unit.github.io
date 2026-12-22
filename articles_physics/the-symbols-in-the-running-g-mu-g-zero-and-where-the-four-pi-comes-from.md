@@ -147,7 +147,7 @@ $g_0$ is the bare coupling: constant in $\mu$, one per force, scheme-dependent, 
 
 | symbol | meaning | units | primordial value |
 | --- | --- | --- | --- |
-| $g$ | the gauge coupling, $D_\imath=\partial_\imath-igA_{a,\imath}T_{a}$ | dimensionless in $4d$ | $g_4=0.854$ at $M_X$ |
+| $g$ | the gauge coupling, $D_{\imath}=\partial_{\imath}-igA_{a,\imath}T_{a}$ | dimensionless in $4d$ | $g_4=0.854$ at $M_X$ |
 | $\mu$ | renormalisation scale, the subtraction point | energy | $M_X=7.61\times10^{-15}$ |
 | $dg/d\ln\mu$ | the rate; $=\mu\,dg/d\mu$ | dimensionless | $-\frac{g_4^{3}}{16\pi^{2}}\frac{34}{3}$ |
 | $b_0$ | the one-loop coefficient | dimensionless | $\frac{34}{3}$ |

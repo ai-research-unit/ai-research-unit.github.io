@@ -45,7 +45,7 @@ At one loop the coincidence is broken by exactly the anomaly: the spin precesses
 
 ### 5. The observable
 
-A stored muon precesses at the anomalous rate $a_\imath eB/m_\mu$, and the frequency's measurement is a measurement of the anomaly. A polarised beam's helicity is nearly conserved in a bending magnet for the same reason: $g=2$ up to the loop.
+A stored muon precesses at the anomalous rate $a_{\imath} eB/m_\mu$, and the frequency's measurement is a measurement of the anomaly. A polarised beam's helicity is nearly conserved in a bending magnet for the same reason: $g=2$ up to the loop.
 
 ### 6. The velocity coincidence
 

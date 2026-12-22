@@ -78,7 +78,7 @@ proportional to $F\tilde F$ whose coefficient is fixed by the fermion's charge a
 else:
 
 $$
-\partial_\imath j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}
+\partial_{\imath} j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}
 +2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 

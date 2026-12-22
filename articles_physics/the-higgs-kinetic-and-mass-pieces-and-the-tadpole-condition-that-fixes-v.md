@@ -8,7 +8,7 @@
 **The claim.** The scalar contributes two quadratic pieces to the list,
 
 $$
-\mathcal{L}_{h}=\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2 ,
+\mathcal{L}_{h}=\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2 ,
 $$
 
 and a condition that is not a piece: the coefficient of the term linear in $h$ vanishes. That condition is what fixes $v$, and it is why $v$ is derived from the potential's two parameters rather than added to them.
@@ -16,7 +16,7 @@ and a condition that is not a piece: the coefficient of the term linear in $h$ v
 **The answer.**
 
 $$
-\boxed{\;\tfrac12\partial_\imath h\partial_\imath h-\tfrac12m_h^2h^2,\qquad m_h^2=2\varpi_{\mathrm{cpl}}v^2,\qquad v\Bigl(\varpi_{\mathrm{cpl}}v^2-\mu^2\Bigr)=0\;}
+\boxed{\;\tfrac12\partial_{\imath} h\partial_{\imath} h-\tfrac12m_h^2h^2,\qquad m_h^2=2\varpi_{\mathrm{cpl}}v^2,\qquad v\Bigl(\varpi_{\mathrm{cpl}}v^2-\mu^2\Bigr)=0\;}
 $$
 
 Why a condition and not a piece. A term linear in $h$ is a dimension-three invariant and would be in the list if it were present. It is absent, and its absence is not an accident of the potential: it is the statement that the expansion point is the minimum. A reader who expands about a point that is not the minimum gets a tadpole piece and a different mass, and [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html) shows the same statement in the corpus's own variables.
@@ -30,7 +30,7 @@ Why a condition and not a piece. A term linear in $h$ is a dimension-three invar
 **The kinetic piece.**
 
 $$
-\tfrac12\partial_\imath h\,\partial_\imath h
+\tfrac12\partial_{\imath} h\,\partial_{\imath} h
 $$
 
 with the coefficient fixed by the canonical commutator. The field $h$ is the one real component of the doublet that survives the gauge choice $G_{\pm}=G_{0}=0$, and its normalisation is the one that makes this coefficient $\tfrac12$.
@@ -88,7 +88,7 @@ The two directions of the map. Given $(\mu^2,\varpi_{\mathrm{cpl}})$, the condit
 
 ## Summary
 
-The scalar contributes two quadratic pieces, $\tfrac12\partial_\imath h\partial_\imath h$ and $-\tfrac12m_h^2h^2$, and one condition, the vanishing of the coefficient linear in $h$. The two pieces carry the canonical normalisation and the mass $m_h^2=2\varpi_{\mathrm{cpl}}v^2$; the condition fixes $v^2=\mu^2/\varpi_{\mathrm{cpl}}$.
+The scalar contributes two quadratic pieces, $\tfrac12\partial_{\imath} h\partial_{\imath} h$ and $-\tfrac12m_h^2h^2$, and one condition, the vanishing of the coefficient linear in $h$. The two pieces carry the canonical normalisation and the mass $m_h^2=2\varpi_{\mathrm{cpl}}v^2$; the condition fixes $v^2=\mu^2/\varpi_{\mathrm{cpl}}$.
 
 The condition is not a piece and not a prediction. It is the statement that the expansion point is the minimum of the potential, and without it the expansion would produce a tadpole piece and a different mass.
 

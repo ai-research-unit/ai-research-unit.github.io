@@ -19,7 +19,7 @@ $$
 $$
 \phi=A(x)e^{iS(x)/\varepsilon_{\mathrm{ad}}},
 \qquad
-k_\imath=\partial_\imath S,
+k_{\imath}=\partial_{\imath} S,
 $$
 
 give the dispersion $k^{2}-m^{2}=0$ at order $\varepsilon_{\mathrm{ad}}^{-2}$ and the transport equation
@@ -28,7 +28,7 @@ first equation is the whole story.
 
 ### 2. In a free theory the transport is trivial
 
-The dispersion has no $x$-dependence, so $k_\imath$ is constant along the ray, $\partial\cdot k=0$, and
+The dispersion has no $x$-dependence, so $k_{\imath}$ is constant along the ray, $\partial\cdot k=0$, and
 
 $$
 k\cdot\partial A=0 .

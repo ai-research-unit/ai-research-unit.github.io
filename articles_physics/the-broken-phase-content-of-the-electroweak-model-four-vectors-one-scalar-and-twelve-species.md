@@ -16,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-W_{\pm,\imath},\ Z_\imath,\ A_\imath,\ h;\qquad
+W_{\pm,\imath},\ Z_{\imath},\ A_{\imath},\ h;\qquad
 M_W=\frac{\hat g\,v}{2},\quad M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\quad M_A=0,\quad m_h=\sqrt{2\lambda}\,v ;
 \;}
 $$
@@ -28,8 +28,8 @@ The physical degrees of freedom are $3\times3+2+1=12$: three massive vectors at 
 | field | type | mass | degrees of freedom | origin |
 |---|---|---|---|---|
 | $W_{\pm,\imath}$ | complex vector | $M_W=\hat g\,v/2$ | $2\times3=6$ | $W_{1},W_{2},\tau_{a}L_L$ |
-| $Z_\imath$ | real vector | $M_Z=M_W/\cos\theta_W$ | $3$ | neutral rotation of $W_{3},B$ |
-| $A_\imath$ | real vector | $0$ | $2$ | orthogonal neutral combination |
+| $Z_{\imath}$ | real vector | $M_Z=M_W/\cos\theta_W$ | $3$ | neutral rotation of $W_{3},B$ |
+| $A_{\imath}$ | real vector | $0$ | $2$ | orthogonal neutral combination |
 | $h$ | real scalar | $m_h=\sqrt{2\lambda}\,v$ | $1$ | radial component of $H$ |
 | $G_{\pm},G_{0}$ | would-be Goldstones | eaten | $0$ physical | angular components of $H$ |
 | quarks (6 flavours) | Dirac, colour mult. $3$ | $m_q=y_qv/\sqrt2$ | $36$ Weyl with colour | Yukawa + $v$ |
@@ -41,8 +41,8 @@ The nine massive fermion species are the six quarks and three charged leptons; t
 The neutral rotation that defines $A$ and $Z$ is
 
 $$
-A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,\qquad
-Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,\qquad
+A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath},\qquad
+Z_{\imath}=\cos\theta_W W_{3,\imath}-\sin\theta_W B_{\imath},\qquad
 \tan\theta_W=\frac{g_{\mathrm Y}}{g}.
 $$
 
@@ -56,13 +56,13 @@ $$
 \mathcal L_{\mathrm{EW},\mathrm{broken}}
 =-\tfrac14 W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}
 +\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f
-+\tfrac12\partial_\imath h\partial_{\imath} h-\tfrac12m_h^2h^2
++\tfrac12\partial_{\imath} h\partial_{\imath} h-\tfrac12m_h^2h^2
 -\frac{m_f}{v}h\bar\psi_f\psi_f
-+\frac{2m_W^2}{v}hW_{+,\imath} W_{-,\imath}+\frac{m_Z^2}{v}hZ_\imath Z_{\imath}
++\frac{2m_W^2}{v}hW_{+,\imath} W_{-,\imath}+\frac{m_Z^2}{v}hZ_{\imath} Z_{\imath}
 +\cdots ,
 $$
 
-where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_\imath H)^\dagger D_{\imath} H$, and the Goldstones are absent in unitary gauge. The fermion sum carries $n_f=3$ for quarks and $n_f=1$ for leptons, and there is no colour vertex.
+where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_{\imath} H)^\dagger D_{\imath} H$, and the Goldstones are absent in unitary gauge. The fermion sum carries $n_f=3$ for quarks and $n_f=1$ for leptons, and there is no colour vertex.
 
 The broken-phase parameter basis is $(g,g_{\mathrm Y},v,m_h)$ plus nine fermion masses and four CKM parameters, totaling $17$. Equivalently one may use $(e,\sin^2\theta_W,M_Z,m_h)$ plus the same fermion data, with the tree-level relations $M_W=M_Z\cos\theta_W$ and $G_F=1/(\sqrt2v^2)$. The scalar potential's two parameters map to $(v,m_h)$; see [the Higgs pieces article](the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.html).
 
@@ -73,7 +73,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-W_{\pm,\imath},\ Z_\imath,\ A_\imath,\ h;\qquad
+W_{\pm,\imath},\ Z_{\imath},\ A_{\imath},\ h;\qquad
 M_W=\frac{\hat g\,v}{2},\quad M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\quad M_A=0,\quad m_h=\sqrt{2\lambda}\,v ;
 \;}
 $$
@@ -105,11 +105,11 @@ Applied to this article, the ledger gives: Four Vectors, One Scalar and Twelve S
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
-- In unitary gauge the scalar doublet is $H=(0,(v+h)/\sqrt2)^T$, and the density is where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_\imath H)^\dagger D_{\imath} H$, and the Goldstones are absent in unitary gauge.
+- In unitary gauge the scalar doublet is $H=(0,(v+h)/\sqrt2)^T$, and the density is where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_{\imath} H)^\dagger D_{\imath} H$, and the Goldstones are absent in unitary gauge.
 - The fermion sum carries $n_f=3$ for quarks and $n_f=1$ for leptons, and there is no colour vertex.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
 - **No-scalar or decoupling limit.** Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.
@@ -139,7 +139,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

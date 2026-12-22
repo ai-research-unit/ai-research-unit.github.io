@@ -7,17 +7,17 @@
 
 ## The Load-Bearing Ideas
 
-1. **Vector content.** $W_{1,\imath},W_{2,\imath},W_{3,\imath}$ in the adjoint of $\mathrm{SU}(2)_L$ and $B_\imath$ for $\mathrm{U}(1)_Y$: four vectors, sixteen real components.
+1. **Vector content.** $W_{1,\imath},W_{2,\imath},W_{3,\imath}$ in the adjoint of $\mathrm{SU}(2)_L$ and $B_{\imath}$ for $\mathrm{U}(1)_Y$: four vectors, sixteen real components.
 2. **Scalar content.** One complex doublet $H=(H_{+},H_{0})$ of hypercharge $Y_{\mathrm{hch}}=\tfrac12$: four real fields, charges $+1$ and $0$.
-3. **Curvatures.** $F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$.
-4. **Admissible list (five operators).** $-\tfrac14F_{a}F_{a}$, $-\tfrac14B^2$, $(D_\imath H)^\dagger(D_{\imath} H)$, $H^\dagger H$, $(H^\dagger H)^2$.
+3. **Curvatures.** $F_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$.
+4. **Admissible list (five operators).** $-\tfrac14F_{a}F_{a}$, $-\tfrac14B^2$, $(D_{\imath} H)^\dagger(D_{\imath} H)$, $H^\dagger H$, $(H^\dagger H)^2$.
 5. **No other term.** No bare vector mass, no odd-power scalar invariant, no dimension-five operator, no colour index and no spin-half field.
 
 | Operator | Dimension | Parameter | Role |
 |---|---:|---|---|
 | $-\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $4$ | fixed | $\mathrm{SU}(2)_L$ kinetic |
 | $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ | $4$ | fixed | $\mathrm{U}(1)_Y$ kinetic |
-| $(D_\imath H)^\dagger(D_{\imath} H)$ | $4$ | fixed | scalar kinetic and vector masses |
+| $(D_{\imath} H)^\dagger(D_{\imath} H)$ | $4$ | fixed | scalar kinetic and vector masses |
 | $H^\dagger H$ | $2$ | $\mu^2$ | scalar mass term |
 | $(H^\dagger H)^2$ | $4$ | $-\lambda$ | scalar quartic |
 

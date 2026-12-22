@@ -16,7 +16,7 @@ $$
 -\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}
 -\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
 -\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}
-+M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath .
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_{\imath} Z_{\imath} .
 $$
 
 The curvatures and the Proca masses; the self-interactions are absent.
@@ -32,7 +32,7 @@ The kinetic term and the mass; the gauge vertex is absent.
 ### 3. The scalar line
 
 $$
-\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2 .
+\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2 .
 $$
 
 The kinetic term and the mass; the potential is absent.

@@ -18,8 +18,6 @@
 
 **Boundaries.** The algebra as a structure, with its scalar extension, is *The Plain Bilinear Product*, above this article in this category; its centre is *Centre, Invertibles, Zero Divisors and Division Algebras*, and the absence of division is *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the annihilators and the unit criterion are *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*; the forms and their algebraic norms are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the square of an element and its roots are *The Squaring Map of the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
 
-**The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
-
 ## The Data
 
 ### The Four Units

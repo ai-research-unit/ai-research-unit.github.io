@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The chemical potential of this corpus's fluid is not a new field: it is the rate at which the polar word's phase advances, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\imath$ ($\mu_{\mathrm{chm}}$ the chemical potential, $S$ the action, dimensionless, $t'$ the time, $\omega_\imath=-\partial_{t'}\theta_{\mathrm{pha}}$ the phase's frequency, $\theta_{\mathrm{pha}}=2\pi S$ the phase angle), so it is the temporal component of the same gradient whose spatial components are the momentum — derived, not postulated, which is why the local thermal state has three independent fields and not four, and why the thermal weight's $\mu$ is a holonomy around one turn of the imaginary-time circle.
+**Claim.** The chemical potential of this corpus's fluid is not a new field: it is the rate at which the polar word's phase advances, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath}$ ($\mu_{\mathrm{chm}}$ the chemical potential, $S$ the action, dimensionless, $t'$ the time, $\omega_{\imath}=-\partial_{t'}\theta_{\mathrm{pha}}$ the phase's frequency, $\theta_{\mathrm{pha}}=2\pi S$ the phase angle), so it is the temporal component of the same gradient whose spatial components are the momentum — derived, not postulated, which is why the local thermal state has three independent fields and not four, and why the thermal weight's $\mu$ is a holonomy around one turn of the imaginary-time circle.
 
 ## The Load-Bearing Ideas
 
@@ -20,7 +20,7 @@ $$
 the energy $E$ and momentum $\vec p$, the second becoming the flow by the guidance relation $\vec v=\vec p/m=\vec\nabla_\Phi S/m$ ($m$ the mass). The temporal partner of the guidance relation has been in the corpus all along and has not been named:
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\imath .
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath} .
 $$
 
 The chemical potential is the fourth component of the same gradient whose spatial components are the momentum: the energy per particle, read at a point, a frequency times the action quantum. The constants, one per slot:
@@ -41,7 +41,7 @@ Why the sign is what it is. A plane wave advancing in time with positive energy 
 
 This article says what $\mu$ is instead of a datum: a derivative of the configuration's phase, hence a function of the field. The test that makes it sharp: if $\mu$ were independent, a configuration could change at fixed density, pressure and flow while $\mu$ moved, and the Euler relation would be a constraint rather than an identity. In fact no such change exists: at fixed $n_{\mathrm{num}}$ the word has one phase, its rate is fixed by the field equation, and $\mu$ moves only when the configuration moves — independence would require a second phase, and the polar word has one per diagonal entry.
 
-The neutral case is the cleanest check: a real field has $\theta_{\mathrm{pha}}\equiv0$ by reality, so $\omega_\imath=0$ and $\mu_{\mathrm{chm}}=0$ — a real scalar has no chemical potential, no charge and no phase current; the identification predicts this without an extra rule, which an independent field would not.
+The neutral case is the cleanest check: a real field has $\theta_{\mathrm{pha}}\equiv0$ by reality, so $\omega_{\imath}=0$ and $\mu_{\mathrm{chm}}=0$ — a real scalar has no chemical potential, no charge and no phase current; the identification predicts this without an extra rule, which an independent field would not.
 
 The count is the scalar column's. The identification is general — a word with several phases has several potentials — so the matrix rung's word carries four diagonal phases and therefore four chemical potentials, the diagonal of $\mathrm{U}(4)$, each conserved as the Noether charge of its diagonal $\mathrm{U}(1)$; a fluid with four densities has four chemical potentials, and the count still adds no independent field. The three articles are one chain: the state's data, the potential conjugate to the charge among them, and the functional that generates all of them.
 
@@ -50,13 +50,13 @@ The count is the scalar column's. The identification is general — a word with 
 At temperature $T$ the imaginary-time direction is a circle of circumference $\beta=\frac{1}{2\pi T}$ . Transport the phase once around that circle and it does not return to itself:
 
 $$
-\theta_{\mathrm{pha}}(\tau+\beta)-\theta_{\mathrm{pha}}(\tau)=-2\pi\beta\mu_{\mathrm{chm}}=-\beta\omega_\imath ,
+\theta_{\mathrm{pha}}(\tau+\beta)-\theta_{\mathrm{pha}}(\tau)=-2\pi\beta\mu_{\mathrm{chm}}=-\beta\omega_{\imath} ,
 $$
 
-a pure number, so the boundary condition on the field is twisted, with twist angle $\beta\omega_\imath$. With $\beta=\frac{1}{2\pi T}$,
+a pure number, so the boundary condition on the field is twisted, with twist angle $\beta\omega_{\imath}$. With $\beta=\frac{1}{2\pi T}$,
 
 $$
-\beta\omega_\imath=\frac{\mu_{\mathrm{chm}}}{T},
+\beta\omega_{\imath}=\frac{\mu_{\mathrm{chm}}}{T},
 $$
 
 so the field is multiplied by $e^{-\mu_{\mathrm{chm}}/(T)}$ on going once around — that multiplier is the fugacity, and the grand-canonical weight $\exp(-(E-\mu_{\mathrm{chm}}N)/(T))$ becomes a statement about turns of the phase: each particle carries one turn's worth of phase, and one turn costs $-\mu_{\mathrm{chm}}/(T)$ of exponent. The two statements of one object: in imaginary time the twist is a holonomy — Matsubara frequencies shifted by the background connection's temporal component around the circle; in real time a frequency — the phase rotating at rate $\mu$. Neither is more fundamental, and the identification $\mu=-\partial_{t'}S$ is what makes them the same number. So a local thermal state is specified by one period and one twist: $\beta$ and $\mu$ are the length and the holonomy of the same circle, not two independent thermodynamic fields — a point has no circle, but it carries the period and twist of its own imaginary-time neighbourhood. A reader who thinks of $\mu$ as a density-like field will over-count the local data; one who thinks of it as a twist will count three.
@@ -71,7 +71,7 @@ Gibbs–Duhem and Euler, with $p_{\mathrm{th}}$ the thermal pressure, $s_{\mathr
 
 Euler's relation is homogeneity of degree one in the extensive data, and its field content is that the action's density carries no length scale except the mass: a scale-invariant fluid saturates it with $w_{\mathrm{fl}}=3p_{\mathrm{th}}$ and $\mu_{\mathrm{chm}}n_{\mathrm{num}}=0$ — the radiation check — while a massive fluid carries the mass in $\mu_{\mathrm{chm}}$, which is why $\mu$ has a rest-energy offset at zero temperature.
 
-The offset, stated so it is not mistaken for an error: for a non-relativistic condensate the frequency is measured from the rest energy, $\mu_{\mathrm{chm}}=m+\frac{1}{2\pi}\omega_\imath$; the corpus's mass wave number $2\pi\nu_m=2\pi m$ is exactly this offset written as a rate, which is why the mass term in the density is the same object as the zero of the chemical potential. A reader who forgets the offset finds $\mu_{\mathrm{chm}}=m$ for a fluid at rest and concludes the pressure is nonzero at zero temperature.
+The offset, stated so it is not mistaken for an error: for a non-relativistic condensate the frequency is measured from the rest energy, $\mu_{\mathrm{chm}}=m+\frac{1}{2\pi}\omega_{\imath}$; the corpus's mass wave number $2\pi\nu_m=2\pi m$ is exactly this offset written as a rate, which is why the mass term in the density is the same object as the zero of the chemical potential. A reader who forgets the offset finds $\mu_{\mathrm{chm}}=m$ for a fluid at rest and concludes the pressure is nonzero at zero temperature.
 
 Two statements, one potential: Euler and Gibbs–Duhem are not independent — the third test of the local-state article, integrability, says they are the same — and because $\mu$ is a derivative of the configuration and not a datum, they constrain nothing the field did not already fix; they are identities of the state, which is why a fitted pressure violates a Maxwell relation somewhere.
 
@@ -85,9 +85,9 @@ Two statements, one potential: Euler and Gibbs–Duhem are not independent — t
 
 ## Five-Sentence Summary
 
-1. The chemical potential is the rate of the polar word's phase, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\imath$, the temporal component of the same gradient whose spatial components are the momentum.
+1. The chemical potential is the rate of the polar word's phase, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath}$, the temporal component of the same gradient whose spatial components are the momentum.
 2. It is therefore derived and not postulated — a real field has $\mu=0$, no change of it is possible at fixed configuration, and the matrix rung simply repeats the identification four times for four diagonal phases.
-3. Around the thermal circle the phase advances by $-\beta\omega_\imath=-\mu_{\mathrm{chm}}/(T)$, so the boundary condition is twisted and the fugacity is the holonomy, making $(\beta,\mu)$ a circumference and a twist rather than two independent fields.
+3. Around the thermal circle the phase advances by $-\beta\omega_{\imath}=-\mu_{\mathrm{chm}}/(T)$, so the boundary condition is twisted and the fugacity is the holonomy, making $(\beta,\mu)$ a circumference and a twist rather than two independent fields.
 4. Gibbs–Duhem reads as rates — $n_{\mathrm{num}}=\partial p_{\mathrm{th}}/\partial\mu_{\mathrm{chm}}>0$ at fixed $T$, $s_{\mathrm{ent}}=-(\beta/T)\partial p_{\mathrm{th}}/\partial\beta$ with $\partial p_{\mathrm{th}}/\partial\beta<0$ — while Euler's relation is homogeneity, saturating at $w_{\mathrm{fl}}=3p_{\mathrm{th}}$ for radiation and carrying the mass as $\mu$'s rest-energy offset $m$.
 5. The identification gives no equation of state, no value, no new conservation law, no sign convention and no gauge extension without a choice — it gives the object, and the object is a derivative.
 

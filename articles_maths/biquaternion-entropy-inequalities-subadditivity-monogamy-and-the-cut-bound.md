@@ -183,3 +183,4 @@ and for a pure global state the Schmidt bound is $\min\{|A|,|A^c|\}\ln2$. These 
 - [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The reduction and the parameter count.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Data processing in channel form.
 - [Shearer's Inequality and the Entropy Method](shearers-inequality-and-the-entropy-method.html). Another entropy inequality, in the classical setting.
+- [Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The general finite-dimensional upstream.

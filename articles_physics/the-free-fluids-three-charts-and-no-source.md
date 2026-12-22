@@ -13,8 +13,8 @@ source?
 
 $$
 \boxed{\;
-\partial_\imath(\rho u_\imath)=0,\qquad
-u_\imath\partial_\imath u_\jmath=0,\qquad
+\partial_{\imath}(\rho u_{\imath})=0,\qquad
+u_{\imath}\partial_{\imath} u_{\jmath}=0,\qquad
 \text{no source}.\;}
 $$
 
@@ -36,7 +36,7 @@ The polar chart is the decomposition of a field into a density and a velocity:
 $$
 \xi=\sqrt{\rho}\,e^{2\pi\,iS},
 \qquad
-u_\imath=\frac{\partial_\imath S}{m}.
+u_{\imath}=\frac{\partial_{\imath} S}{m}.
 $$
 
 The density is the modulus squared; the velocity is the phase gradient over the mass. The decomposition is exact for
@@ -50,13 +50,13 @@ rewriting is the statement that the two descriptions carry the same information.
 **The scalar chart.** The scalar's Madelung chart is the one above. The continuity equation is
 
 $$
-\partial_\imath(\rho u_\imath)=0,
+\partial_{\imath}(\rho u_{\imath})=0,
 $$
 
 and the Euler equation is
 
 $$
-u_\imath\partial_\imath u_\jmath=-\frac{1}{m}\partial_\jmath Q,
+u_{\imath}\partial_{\imath} u_{\jmath}=-\frac{1}{m}\partial_{\jmath} Q,
 $$
 
 where $Q$ is the quantum potential. For a plane wave $Q=0$, and the Euler equation is the free one.
@@ -67,15 +67,15 @@ $$
 \tilde{Ξ}=\sqrt{\rho}\,U\,\chi .
 $$
 
-The velocity is the frame's time direction, $u_\imath=ic\,U^{-2}$. The continuity equation is the conservation of the
+The velocity is the frame's time direction, $u_{\imath}=ic\,U^{-2}$. The continuity equation is the conservation of the
 Dirac current; the Euler equation is the frame's transport, with the spin connection absent.
 
 **The vector chart.** The vector is written as
 
 $$
-A_\imath=\varrho\,u_\imath,
+A_{\imath}=\varrho\,u_{\imath},
 \qquad
-u_\imath u_\imath=-1 .
+u_{\imath} u_{\imath}=-1 .
 $$
 
 The continuity equation is the conservation of the Proca current; the Euler equation is the free one, with the
@@ -88,7 +88,7 @@ Each chart has a conserved current.
 **The scalar.** The current is
 
 $$
-j_\imath=\rho u_\imath=\frac{i}{2m}\left(\xi^*\partial_\imath\xi-\xi\partial_\imath\xi^*\right),
+j_{\imath}=\rho u_{\imath}=\frac{i}{2m}\left(\xi^*\partial_{\imath}\xi-\xi\partial_{\imath}\xi^*\right),
 $$
 
 and it is conserved by the Klein–Gordon equation.
@@ -96,7 +96,7 @@ and it is conserved by the Klein–Gordon equation.
 **The Dirac.** The current is
 
 $$
-j_\imath=i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)},
+j_{\imath}=i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)},
 $$
 
 and it is conserved by the Dirac equation.
@@ -112,13 +112,13 @@ ones.
 The Euler equation is the momentum conservation. For the scalar it is
 
 $$
-u_\imath\partial_\imath u_\jmath=-\frac{1}{m}\partial_\jmath Q,
+u_{\imath}\partial_{\imath} u_{\jmath}=-\frac{1}{m}\partial_{\jmath} Q,
 $$
 
 with the quantum potential $Q$. For a plane wave $Q=0$, and the equation is the free one:
 
 $$
-u_\imath\partial_\imath u_\jmath=0 .
+u_{\imath}\partial_{\imath} u_{\jmath}=0 .
 $$
 
 For the Dirac and vector charts the Euler equation is the same free one, with the spin connection and the field
@@ -129,7 +129,7 @@ strength absent. The flow is the free flow.
 The fluid's stress is the field's stress. For the scalar it is
 
 $$
-T_{\imath\jmath}=\rho\,u_\imath u_\jmath-\delta_{\imath\jmath}\mathcal L_0,
+T_{\imath\jmath}=\rho\,u_{\imath} u_{\jmath}-\delta_{\imath\jmath}\mathcal L_0,
 $$
 
 with the energy density $\rho$ and the pressure $\mathcal L_0$. For the vector it is the Proca stress; for the Dirac
@@ -144,7 +144,7 @@ The vorticity is the antisymmetric part of the velocity gradient. For the scalar
 a gradient:
 
 $$
-\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath=0 .
+\omega_{\imath\jmath}=\partial_{\imath} u_{\jmath}-\partial_{\jmath} u_{\imath}=0 .
 $$
 
 For the vector it is the field strength:
@@ -215,8 +215,8 @@ is zero for the scalar and the field strength for the vector; the source is zero
 | symbol | meaning |
 |---|---|
 | $\rho,\varrho$ | the densities |
-| $u_\imath$ | the velocity |
-| $j_\imath$ | the current |
+| $u_{\imath}$ | the velocity |
+| $j_{\imath}$ | the current |
 | $T_{\imath\jmath}$ | the stress |
 | $\omega_{\imath\jmath}$ | the vorticity |
 

@@ -6,6 +6,8 @@ A biquaternion measurement in a Peirce basis produces a classical binary outcome
 
 The entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions*. Base-$2$ logarithms are used for bit lengths; $\ln$ is reserved for nats.
 
+The general finite-dimensional counterpart is [Description Length on an Informational Sector](description-length-on-an-informational-sector.html).
+
 ## Peirce Outcomes and Binary Codes
 
 Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be the two orthogonal primitive idempotents of a Peirce basis of $\mathbb B$ (in the matrix model, the diagonal idempotents of the declared display). A diagonal state
@@ -208,3 +210,4 @@ and for every $\ell<n$, the fraction with $K(x)\le\ell$ is at most $2^{\ell+1-n}
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Peirce outcomes and probabilities.
 - [Entropy and Description Length](entropy-and-description-length.html). The general Part III treatment of prefix codes and MDL.
 - [Biquaternion Method of Types and the Counting of Errors](biquaternion-method-of-types-and-the-counting-of-errors.html). Type-class counting used in the block coding and MDL asymptotics.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

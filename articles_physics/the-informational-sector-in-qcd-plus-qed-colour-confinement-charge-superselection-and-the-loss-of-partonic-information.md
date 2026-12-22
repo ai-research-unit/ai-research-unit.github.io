@@ -13,7 +13,7 @@
 
 ## The Physical Hilbert Space and Superselection
 
-**Electric charge.** The electric current is conserved, $\partial_\imath J_{\mathrm{em},\imath}=0$, and the total charge operator
+**Electric charge.** The electric current is conserved, $\partial_{\imath} J_{\mathrm{em},\imath}=0$, and the total charge operator
 $$
 Q_{\mathrm{em}}=\int\mathrm d^3x\,J_{\mathrm{em},0}(x)
 $$
@@ -59,7 +59,7 @@ The entropy of $\rho_{\mathrm{had}}$ is larger than that of the pure partonic st
 
 | Quantity | Conserved? | Carrier after hadronization | Superselection? |
 |---|---|---|---|
-| Electric charge | yes ($\partial_\imath J_{\mathrm{em},\imath}=0$) | hadrons, charged leptons, antiparticles | yes |
+| Electric charge | yes ($\partial_{\imath} J_{\mathrm{em},\imath}=0$) | hadrons, charged leptons, antiparticles | yes |
 | Quark number / baryon number | yes (perturbatively exact) | baryons, mesons (net) | yes |
 | Lepton number | yes | charged leptons | yes |
 | Colour charge | only singlets physical | none (confined) | gauge restriction |

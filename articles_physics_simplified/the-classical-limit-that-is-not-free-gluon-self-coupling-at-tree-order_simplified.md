@@ -7,8 +7,8 @@
 
 $$
 \boxed{\;\mathcal L_{\text{tree}}
-=-\tfrac14(\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath})^2
--g_sf_{abc}(\partial_\imath A_{a,\jmath})A_{b,\imath}A_{c,\jmath}
+=-\tfrac14(\partial_{\imath} A_{a,\jmath}-\partial_{\jmath} A_{a,\imath})^2
+-g_sf_{abc}(\partial_{\imath} A_{a,\jmath})A_{b,\imath}A_{c,\jmath}
 -\tfrac14g_s^2f_{abc}f_{ade}A_{b,\imath} A_{c,\jmath} A_{d,\imath}A_{e,\jmath},
 \qquad \frac{C_A}{C_F}=\frac94\;}
 $$
@@ -26,7 +26,7 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. The expansion of the square
-$G_{a,\imath\jmath}=\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}+g_sf_{abc}A_{b,\imath} A_{c,\jmath}$. Squaring it gives derivative squared, cross term and bilinear squared: $1+2+1=4$ structures, of which $2$ are interactions.
+$G_{a,\imath\jmath}=\partial_{\imath} A_{a,\jmath}-\partial_{\jmath} A_{a,\imath}+g_sf_{abc}A_{b,\imath} A_{c,\jmath}$. Squaring it gives derivative squared, cross term and bilinear squared: $1+2+1=4$ structures, of which $2$ are interactions.
 
 ### 2. Why the abelian case has none of them
 In $\mathrm{U}(1)$ the structure constants vanish, so both interaction terms carry $f_{abc}=0$. The whole difference between the two classical limits is one tensor, and the tensor is nonzero for the imported colour group.
@@ -38,7 +38,7 @@ The three-gluon vertex is $\mathcal O(g_s)$ and the four-gluon vertex $\mathcal 
 Contracting with external gluons gives $C_A=3$; contracting the quark vertex gives $C_F=\tfrac43$. The ratio is $3/(4/3)=9/4=2.25$: the gluon's charge under its own group is two and a quarter times the quark's, and the number is rational because it is a bookkeeping of the algebra.
 
 ### 5. The field sources itself
-Moving the structure-constant term of $D_\imath G_{\imath\jmath,a}=g_s\bar q\mathbf{g}_{\jmath} T_aq$ to the right gives
+Moving the structure-constant term of $D_{\imath} G_{\imath\jmath,a}=g_s\bar q\mathbf{g}_{\jmath} T_aq$ to the right gives
 $j_{\jmath,a}=\bar q\mathbf{g}_{\jmath} T_aq-f_{abc}G_{b,\jmath\imath}A_{c,\imath}$. The second term is the gluon's own contribution, so "the source is the matter current" is false at tree order here and true in the abelian case.
 
 ### 6. Superposition fails at first order

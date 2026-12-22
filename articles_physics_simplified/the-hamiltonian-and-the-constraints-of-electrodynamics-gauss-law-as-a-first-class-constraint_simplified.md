@@ -23,11 +23,11 @@ and $A_0$ multiplies $G$ and appears nowhere else, so varying with respect to it
 
 Primary: $\mathsf{P}_0\approx0$, where $\approx$ means "vanishes on the constraint surface"; the distinction from $=$ is the whole of the Dirac–Bergmann algorithm, and it is why the secondary constraint is derived rather than postulated. Secondary: preserving it in time gives
 $$
-\dot\mathsf{P}_0=\{\mathsf{P}_0,H\}=\partial_i\mathsf{P}_i-j_0=G\approx0,
+\dot{\mathsf{P}}_0=\{\mathsf{P}_0,H\}=\partial_i\mathsf{P}_i-j_0=G\approx0,
 $$
 so Gauss's law is forced, not inserted by hand; this is the precise sense in which the equation of motion of $A_0$ is Gauss's law, since $A_0$'s equation is the statement that the primary constraint is preserved. Tertiary: checking $\dot G$,
 $$
-\dot G=\partial_i\dot\mathsf{P}_i-\dot j_0=\partial_i(\partial_jF_{ji}+j_i)-\dot j_0=-\partial_ij_i-\partial_0j_0=0,
+\dot G=\partial_i\dot{\mathsf{P}}_i-\dot j_0=\partial_i(\partial_jF_{ji}+j_i)-\dot j_0=-\partial_ij_i-\partial_0j_0=0,
 $$
 using the spatial field equation and then current conservation. The chain therefore terminates, and it is current conservation that closes it — the same identity the Noether article derived. The termination is not automatic: a theory with a non-conserved current would produce a third constraint or an inconsistency, so the closure is a statement about this content and not a general property of constrained systems.
 
@@ -59,7 +59,7 @@ $$
 $$
 the instantaneous Coulomb potential. It is not a propagating degree of freedom but the solution of a constraint, a functional of the constrained $j_0$, so its instantaneity violates no causality: $A_0$ carries no independent information, and its value at a point is fixed by the charge everywhere at that instant. A residual time-independent gauge survives and $G$ removes it; $\vec A$ has two transverse components and $A_0$ is determined. Substituting $A_0$ back gives
 $$
-H=\int\mathrm d^{3}r\,\tfrac12(\vec\mathsf{P}^{2}+\vec B^{2})+\frac12\int\mathrm d^{3}r\,\mathrm d^{3}r'\,\frac{j_0(\vec r)j_0(\vec r')}{4\pi\lvert\vec r-\vec r'\rvert},
+H=\int\mathrm d^{3}r\,\tfrac12(\vec{\mathsf{P}}^{2}+\vec B^{2})+\frac12\int\mathrm d^{3}r\,\mathrm d^{3}r'\,\frac{j_0(\vec r)j_0(\vec r')}{4\pi\lvert\vec r-\vec r'\rvert},
 $$
 the transverse radiation Hamiltonian plus the instantaneous Coulomb energy, and on the constraint surface $\mathcal H=T_{00}$ once $\mathsf{P}_i=E_i$. The identification is not a coincidence: the Legendre transform of a density with no explicit time dependence produces the conserved energy, and the Noether procedure produces the same object from time-translation invariance, so the equality is the statement that the Hamiltonian generates time translations. It also buys the positivity, since $\tfrac12(\vec E^{2}+\vec B^{2})\ge0$ termwise, and that is why the density carries $-\tfrac14F^{2}$ and not $+\tfrac14F^{2}$: the wrong sign gives a Hamiltonian unbounded below. That second term is the constraint's price: eliminating a constraint puts its solution back as an interaction, and a bookkeeping that dropped it would get the hydrogen spectrum wrong by the Coulomb splitting.
 

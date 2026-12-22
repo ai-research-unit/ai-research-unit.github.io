@@ -20,7 +20,7 @@ structure the phase carries is the constant polarisation it transports.
 $$
 \boxed{\;W_{\mathrm{free}}(x)=e^{ip\cdot x}\in\mathrm{U}(1)
 \qquad\text{against}\qquad
-W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\imath\mathrm dx_{\imath}\right)\in\mathrm{SU}(3).\;}
+W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_{\imath}\mathrm dx_{\imath}\right)\in\mathrm{SU}(3).\;}
 $$
 
 **The four parts.** (1) The corner is $\varepsilon_{\mathrm{ad}}\to0$; the coordinate is the wavelength over the apparatus's
@@ -93,11 +93,11 @@ The eikonal phase sits next to three other phases, and the comparison fixes its 
 **The Wilson line.** In QCD
 
 $$
-W=\mathcal P\exp\left(ig_s\int A_\imath\mathrm dx_{\imath}\right)
+W=\mathcal P\exp\left(ig_s\int A_{\imath}\mathrm dx_{\imath}\right)
 $$
 
 is an $\mathrm{SU}(3)$ matrix. Its trace gives a colour-singlet amplitude; its path ordering is the statement that
-the gluon field at different points does not commute with itself. Here $A_\imath=0$ and $g_s=0$, so $W=1$: the identity
+the gluon field at different points does not commute with itself. Here $A_{\imath}=0$ and $g_s=0$, so $W=1$: the identity
 matrix, and the identity is the only matrix the layer can produce.
 
 **The Aharonov–Bohm phase.** A $\mathrm{U}(1)$ line can be non-trivial even with $F=0$, if the potential is pure
@@ -194,7 +194,7 @@ is.
 1. The free phase. $W=e^{ip\cdot x}$, a $\mathrm{U}(1)$ element of modulus one.
 2. The accumulated phase. $\Phi=2\pi L/\lambda_m=2\pi(6.19\times10^{32})/(2.39\times10^{22})=1.6\times10^{11}$,
    which is $1/\varepsilon_{\mathrm{ad}}$.
-3. The Wilson line. With $A_\imath=0$ and $g_s=0$, $\mathcal P\exp(0)=1$, the identity of $\mathrm{SU}(3)$.
+3. The Wilson line. With $A_{\imath}=0$ and $g_s=0$, $\mathcal P\exp(0)=1$, the identity of $\mathrm{SU}(3)$.
 4. The dimensions. $\mathrm{U}(1)$ has one entry; $\mathrm{SU}(3)$ has nine entries and eight generators.
 5. The path ordering. A product of one factor is ordered; the ordering is vacuous.
 6. The polarisation. Two transverse states for the photon, three for a massive vector, and no colour index for
@@ -218,7 +218,7 @@ the ray deleted.
 |---|---|
 | $W$ | the eikonal phase or Wilson line |
 | $\mathcal P$ | path ordering |
-| $A_\imath$ | the gauge potential, zero here |
+| $A_{\imath}$ | the gauge potential, zero here |
 | $g_s$ | the strong coupling, zero here |
 | $\Phi$ | the accumulated phase $2\pi L/\lambda_m=1/\varepsilon_{\mathrm{ad}}$ |
 | $\varepsilon_{\mathrm{ad}}$ | the short-wavelength coordinate |

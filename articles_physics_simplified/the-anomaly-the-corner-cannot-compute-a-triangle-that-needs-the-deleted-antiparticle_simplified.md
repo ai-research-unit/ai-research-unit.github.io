@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;
-\partial_\imath j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi,
+\partial_{\imath} j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi,
 \qquad
 2\alpha_u=2\alpha_u=2.32\times10^{-3},
 \qquad

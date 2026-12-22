@@ -10,7 +10,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Muon decay:** $t$-channel $W$ amplitude reduces at $q^2\ll M_W^2$ to $4G_F/\sqrt2\sum_\imath\varepsilon_\imath(\bar e\mathbf{g}_\imath P_L\mu)(\bar\nu_\mu\mathbf{g}_\imath P_L\nu_e)$ and gives $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; purely leptonic, no colour.
+1. **Muon decay:** $t$-channel $W$ amplitude reduces at $q^2\ll M_W^2$ to $4G_F/\sqrt2\sum_{\imath}\varepsilon_{\imath}(\bar e\mathbf{g}_{\imath} P_L\mu)(\bar\nu_\mu\mathbf{g}_{\imath} P_L\nu_e)$ and gives $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; purely leptonic, no colour.
 2. **Neutrino–electron scattering:** $t$-channel $Z$ with $g_{V,e}=-1/2+2s_W^2$, $g_{A,e}=-1/2$; $\nu_e e$ adds $t$-channel $W$; antineutrino axial sign flips.
 3. **Neutrino–quark scattering:** same currents with quark electroweak couplings, summed over colour multiplicity three; charged-current channel uses $g/\sqrt2$ and $V_{qq'}$; no colour exchange or QCD correction.
 4. **W/Z production:** $f\bar f\to W/Z\to f'\bar f'$ with $s$-channel propagator and left-handed $W$ or $V,A$ $Z$ coupling; quark initial states carry factor three.

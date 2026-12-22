@@ -41,13 +41,13 @@ vector ($W$ and $Z$). The parameter used is $\varepsilon_{\mathrm{ad}}=\lambda/(
 The eikonal ansatz is the same for all four carriers, and so is the equation the phase obeys.
 
 **The ansatz.** Write each field as $\xi(x)=a(x)e^{2\pi iS(x)}$, with $a$ slowly varying and $S$ rapidly varying.
-The gradient of the phase is the momentum: $\partial_\imath S=p_\imath$.
+The gradient of the phase is the momentum: $\partial_{\imath} S=p_{\imath}$.
 
 **The phase equation.** In the eikonal limit, every carrier's field equation reduces to the same
 Hamilton–Jacobi equation,
 
 $$
-\delta_{\imath\jmath}\partial_\imath S\,\partial_\jmath S=m^{2},
+\delta_{\imath\jmath}\partial_{\imath} S\,\partial_{\jmath} S=m^{2},
 $$
 
 with $m=0$ for the photon and the gluon. The phase does not know which carrier it belongs to.
@@ -77,7 +77,7 @@ The next order in the expansion is the transport equation, and it depends on the
 **The scalar.** For a scalar the transport is
 
 $$
-\partial_\imath\left(a^{2}\,\partial_{\imath}S\right)=0,
+\partial_{\imath}\left(a^{2}\,\partial_{\imath}S\right)=0,
 $$
 
 which is current conservation for the current $j_{\imath}=a^{2}\partial_{\imath}S$. One amplitude, one equation, and the
@@ -163,7 +163,7 @@ transport is an approximation. The scalar's transport, by contrast, has no spin 
 only in the leading eikonal limit. That is the precise sense in which the corner's exactness belongs to the scalar.
 
 **What the Dirac transport drops.** The dropped term is the field-gradient coupling to the spin, which is the same
-commutator $[D_\imath,D_\jmath]$ that produces the spin–orbit half. Its size relative to the leading transport is
+commutator $[D_{\imath},D_{\jmath}]$ that produces the spin–orbit half. Its size relative to the leading transport is
 $\varepsilon_{\mathrm{ad}}$ times the ratio of the spin precession rate to the orbital rate, which in a Coulomb field is
 $\varepsilon_{\mathrm{ad}}\times\tfrac12$. The eikonal's error for a spinor is therefore not merely of order $\varepsilon_{\mathrm{ad}}$; it is of
 order $\varepsilon_{\mathrm{ad}}/2$, and the half appears again in a third place.

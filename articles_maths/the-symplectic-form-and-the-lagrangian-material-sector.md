@@ -55,23 +55,23 @@ $$
 $$
 with primitive part $P^{k}A=\ker(\Lambda_{\omega})$, where $\Lambda_{\omega}$ is the contraction adjoint to $L_{\omega}$; in all degrees the decomposition is $\Lambda^{k}A=\bigoplus_{j\ge0}L_{\omega}^{j}P^{k-2j}A$. The Lagrangian $A^{-}$ gives a polarization of $A$; $\Lambda^{2}A^{-}$ is the alternating square of the Lagrangian and pairs with $\Lambda^{2}A^{+}$ via the symplectic pairing (the two extreme summands are dual under the symplectic volume form).
 
-**Scalar versus vector-valued forms.** The algebra with involution does not by itself single out a scalar symplectic form: $\omega_J$ depends on the choice of $J$ (or of a central anti-fixed $j$). The product of the algebra does single out a vector-valued alternating form on $A^{-}$, the commutator $[x,y]=xy-yx\in A^{-}$, which is not a scalar symplectic form when $\dim A^{-}>3$. In the biquaternion algebra $[X,Y]=2\vec p\times\vec q$ takes values in the vector carrier, and the exterior square decomposes into the vector and scalar parts as in [Material Theory: The Symplectic Structure and the Exterior Square](material-theory-symplectic-structure-and-exterior-square.html).
+**Scalar versus vector-valued forms.** The algebra with involution does not by itself single out a scalar symplectic form: $\omega_J$ depends on the choice of $J$ (or of a central anti-fixed $j$). The product of the algebra does single out a vector-valued alternating form on $A^{-}$, the commutator $[x,y]=xy-yx\in A^{-}$, which is not a scalar symplectic form when $\dim A^{-}>3$. In the biquaternion algebra $[\tilde Q_1,\tilde Q_2]=2\vec q_1\times\vec q_2$ takes values in the vector carrier, and the exterior square decomposes into the vector and scalar parts as in [Material Theory: The Symplectic Structure and the Exterior Square](material-theory-symplectic-structure-and-exterior-square.html).
 
 ## The Biquaternion Instance
 
 For $A=\mathbb B=\mathbb C\otimes\mathbb H$ with $A^{-}=\mathbb B_\Phi$, $A^{+}=\mathbb B_\Psi$, both dimensions are $4$. The central element $i$ satisfies $i^{2}=-1$ and $\sigma(i)=-i$ for the Hermitian involution, so $J=L_i$ is an $H$-orthogonal complex structure exchanging $\mathbb B_\Phi$ and $\mathbb B_\Psi$. The compatible symplectic form is
 $$
-\omega_i(X,Y)=H(iX,Y),\qquad H(X)=|Q_t|^{2}+|Q_x|^{2}+|Q_y|^{2}+|Q_z|^{2},
+\omega_i(\tilde Q_1,\tilde Q_2)=H(i\tilde Q_1,\tilde Q_2),\qquad H(\tilde Q)=|Q_t|^{2}+|Q_x|^{2}+|Q_y|^{2}+|Q_z|^{2},
 $$
-and $\mathbb B_\Phi$ is Lagrangian; by construction $\omega_i(X,Y)=0$ for $X,Y\in\mathbb B_\Phi$ because $iX\in\mathbb B_\Psi$ is $H$-orthogonal to $\mathbb B_\Phi$. The exterior square decomposes as
+and $\mathbb B_\Phi$ is Lagrangian; by construction $\omega_i(\tilde Q_1,\tilde Q_2)=0$ for $\tilde Q_1,\tilde Q_2\in\mathbb B_\Phi$ because $i\tilde Q_1\in\mathbb B_\Psi$ is $H$-orthogonal to $\mathbb B_\Phi$. The exterior square decomposes as
 $$
 \Lambda^{2}\mathbb B=\Lambda^{2}\mathbb B_\Psi\oplus(\mathbb B_\Psi\wedge\mathbb B_\Phi)\oplus\Lambda^{2}\mathbb B_\Phi
 $$
-with dimensions $6+16+6=28$. The commutator is the vector-valued alternating product $[X,Y]=2\vec p\times\vec q$, and the scalar symplectic form $\omega_i$ is a choice of polarization, not a canonical algebra product.
+with dimensions $6+16+6=28$. The commutator is the vector-valued alternating product $[\tilde Q_1,\tilde Q_2]=2\vec q_1\times\vec q_2$, and the scalar symplectic form $\omega_i$ is a choice of polarization, not a canonical algebra product.
 
 ## Summary
 
-Under the balanced hypothesis $\dim A^{+}=\dim A^{-}=n$, a compatible symplectic form $\omega_J(x,y)=H(Jx,y)$ is determined by an $H$-orthogonal complex structure $J$ anticommuting with $\sigma$. Such a $J$ makes $A^{-}$ and $A^{+}$ Lagrangian subspaces; it exists canonically when the algebra has a central anti-fixed $j$ with $j^{2}=-1$. The exterior square decomposes into $\Lambda^{2}A^{+}\oplus(A^{+}\otimes A^{-})\oplus\Lambda^{2}A^{-}$ with dimensions $\tfrac{n(n-1)}{2},n^{2},\tfrac{n(n-1)}{2}$, and carries the Lefschetz decomposition by the symplectic bivector. The biquaternion algebra is the model case $n=4$ with $J=L_i$; its scalar symplectic form is a choice, while the algebra product singles out the vector-valued commutator $2\vec p\times\vec q$.
+Under the balanced hypothesis $\dim A^{+}=\dim A^{-}=n$, a compatible symplectic form $\omega_J(x,y)=H(Jx,y)$ is determined by an $H$-orthogonal complex structure $J$ anticommuting with $\sigma$. Such a $J$ makes $A^{-}$ and $A^{+}$ Lagrangian subspaces; it exists canonically when the algebra has a central anti-fixed $j$ with $j^{2}=-1$. The exterior square decomposes into $\Lambda^{2}A^{+}\oplus(A^{+}\otimes A^{-})\oplus\Lambda^{2}A^{-}$ with dimensions $\tfrac{n(n-1)}{2},n^{2},\tfrac{n(n-1)}{2}$, and carries the Lefschetz decomposition by the symplectic bivector. The biquaternion algebra is the model case $n=4$ with $J=L_i$; its scalar symplectic form is a choice, while the algebra product singles out the vector-valued commutator $2\vec q_1\times\vec q_2$.
 
 ## Summary of Notation
 
@@ -90,3 +90,4 @@ Under the balanced hypothesis $\dim A^{+}=\dim A^{-}=n$, a compatible symplectic
 - [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html). The forms on the biquaternion algebra.
 - [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html). The group preserving $N$.
 - [The Signature and the Orthogonal Decomposition](the-signature-and-the-orthogonal-decomposition.html). Orthogonal complements and hyperbolic pairs.
+- [The Alternating Forms and the Exterior Square of the Anti-Hermitian Subspace](the-alternating-forms-and-the-exterior-square-of-the-anti-hermitian-subspace.html). The alternating forms, the exterior square and the commutator on $\mathbb B_\Phi$.

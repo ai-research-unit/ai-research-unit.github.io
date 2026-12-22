@@ -12,7 +12,7 @@
 
 1. **Gauge kinetic:** $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ for the four connections $W_{1},W_{2},W_{3},B$.
 2. **Fermion kinetic:** $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$; colour is a multiplicity three, not a gauge generator.
-3. **Scalar:** $(D_\imath H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ for one doublet with $Y=1/2$.
+3. **Scalar:** $(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ for one doublet with $Y=1/2$.
 4. **Yukawa:** three $3\times3$ matrices with $H$ and $\tilde H=i\tau_{2}H^*$, giving nine masses and four CKM parameters.
 5. **Broken phase:** $v^2=\mu^2/\lambda$, $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, $m_h^2=2\lambda v^2$, $m_f=y_fv/\sqrt2$; no colour or strong $\theta$ term anywhere.
 
@@ -30,7 +30,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | The quark sums carry an explicit factor three and no colour generator. The field strengths and covariant derivative are | preserved relation |
 | There is no colour field strength, no quark–colour vertex, no colour ghost and no strong topological term. When those objects are named, it is only to record their absence. | preserved relation |
-| where $n_f=3$ for quarks and $1$ for leptons, and $D_\imath$ contains only $A,Z,W_{\pm}$. The vector masses and mixing are | preserved relation |
+| where $n_f=3$ for quarks and $1$ for leptons, and $D_{\imath}$ contains only $A,Z,W_{\pm}$. The vector masses and mixing are | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

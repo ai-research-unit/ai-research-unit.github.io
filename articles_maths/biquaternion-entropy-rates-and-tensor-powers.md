@@ -186,3 +186,4 @@ The finite-n relative entropy is the exponent in the likelihood ratio test and i
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Tensor products, Bell idempotents and the partial trace.
 - [Entropy Rates and the Shannon–McMillan–Breiman Theorem](entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html). The classical entropy-rate theorem.
 - [Biquaternion Large Deviations and the Rate Function](biquaternion-large-deviations-and-the-rate-function.html). The relative-entropy rate and its large-deviation interpretation.
+- [Entropy Rates and Tensor Powers on an Informational Sector](entropy-rates-and-tensor-powers-on-an-informational-sector.html). The general finite-dimensional upstream.

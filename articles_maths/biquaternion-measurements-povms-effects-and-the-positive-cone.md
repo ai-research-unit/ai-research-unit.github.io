@@ -4,7 +4,7 @@
 
 A measurement on a biquaternion state is fixed by a finite family of **effects** in the Hermitian slice $\mathbb B_\Psi$, with the Born probability given by the trace pairing. This article defines effects and POVMs, proves the rank obstruction for sharp measurements in $\mathbb B\cong M_2(\mathbb C)$, constructs the Naimark dilation with an ancilla of dimension equal to the number of outcomes, and records the associated measurement channels and instruments.
 
-The element-level scalar convention is $2\,\mathrm{Sc}$ (the matrix trace belongs to the named matrix image, not to an element on its own), and the positive cone is $C=\{Q\in\mathbb B_\Psi:Q\ge0\}$, as in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. An element $E\in\mathbb B_\Psi$ satisfies $0\le E\le e_t$ exactly when both $E$ and $e_t-E$ lie in $C$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
+The element-level scalar convention is $2\,\mathrm{Sc}$ (the matrix trace belongs to the named matrix image, not to an element on its own), and the positive cone is $C=\{\tilde Q\in\mathbb B_\Psi:\tilde Q\ge0\}$, as in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. An element $E\in\mathbb B_\Psi$ satisfies $0\le E\le e_t$ exactly when both $E$ and $e_t-E$ lie in $C$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
 
 ## Effects and POVMs
 
@@ -62,17 +62,17 @@ Each nonzero projection has rank at least one, so $m\le2$.
 
 **Corollary.** There is no sharp three-outcome measurement in the single-factor biquaternion algebra. A three-outcome POVM exists, but it is necessarily unsharp. This is a dimension obstruction, not a statement about the positive cone.
 
-**Example (Peirce-basis projective measurement).** Let $\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis, for instance
+**Example (Peirce-basis projective measurement).** Let $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis, for instance
 $$
-\widetilde\Pi_{\mathrm{id},++}=\frac12\bigl(e_t+ i\vec e_z\bigr).
+\tilde\Pi_{\mathrm{id},++}=\frac12\bigl(e_t+ i\vec e_z\bigr).
 ,\qquad 
-\widetilde\Pi_{\mathrm{id},--}=\frac12\bigl(e_t- i\vec e_z\bigr).
+\tilde\Pi_{\mathrm{id},--}=\frac12\bigl(e_t- i\vec e_z\bigr).
 $$
-Then $\{\widetilde\Pi_{\mathrm{id},++},\widetilde\Pi_{\mathrm{id},--}\}$ is a sharp measurement. On a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
+Then $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$ is a sharp measurement. On a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
 $$
 p_+(\tilde\rho)=\frac{1+r_z}{2},\qquad p_-(\tilde\rho)=\frac{1-r_z}{2}.
 $$
-Indeed $2\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},++}\tilde\rho)=(1+ r_z)/2,\quad 2\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},--}\tilde\rho)=(1- r_z)/2$.
+Indeed $2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde\rho)=(1+ r_z)/2,\quad 2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}\tilde\rho)=(1- r_z)/2$.
 
 ## Naimark Dilation
 
@@ -187,7 +187,7 @@ $$
 $$
 This is the generalized polar decomposition of the biquaternion algebra; existence, uniqueness and the projection conditions are proved in *The Polar Decomposition of a Biquaternion* and *The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion*.
 
-The Born probability sees only the effect, hence the squares of the strengths. The post-measurement state sees the backaction as well: two amplitudes with the same singular values but different $\tilde M_0$ have the same probability and different aftermath. For a one-Kraus trace-preserving channel $\tilde M^*\tilde M=e_t$, one has $\tilde M\tilde M^*=e_t$ and $\tilde M_H=e_t$, so $\tilde M$ is $*$-unitary. A sharp rank-one outcome has a rank-one amplitude on the null cone, with $\tilde M=\widetilde Q_{\mathrm{id}}$ and $\tilde M_H=\tilde M_0=\widetilde Q_{\mathrm{id}}$. The reversibility of a channel is its Kraus rank, not the strength or backaction of any single term; a sum of scalar strengths with unitary backactions can still be irreversible.
+The Born probability sees only the effect, hence the squares of the strengths. The post-measurement state sees the backaction as well: two amplitudes with the same singular values but different $\tilde M_0$ have the same probability and different aftermath. For a one-Kraus trace-preserving channel $\tilde M^*\tilde M=e_t$, one has $\tilde M\tilde M^*=e_t$ and $\tilde M_H=e_t$, so $\tilde M$ is $*$-unitary. A sharp rank-one outcome has a rank-one amplitude on the null cone, with $\tilde M=\tilde Q_{\mathrm{id}}$ and $\tilde M_H=\tilde M_0=\tilde Q_{\mathrm{id}}$. The reversibility of a channel is its Kraus rank, not the strength or backaction of any single term; a sum of scalar strengths with unitary backactions can still be irreversible.
 
 ## Contextuality and the Kochen–Specker Obstruction
 
@@ -197,20 +197,20 @@ v(e_t)=1,\qquad
 v(\tilde A+\tilde B)=v(\tilde A)+v(\tilde B),\qquad
 v(\tilde A\tilde B)=v(\tilde A)v(\tilde B)
 $$
-whenever $\tilde A,\tilde B$ commute, and $v(\widetilde Q_{\mathrm{id}})\in\{0,1\}$ on idempotents.
+whenever $\tilde A,\tilde B$ commute, and $v(\tilde Q_{\mathrm{id}})\in\{0,1\}$ on idempotents.
 
 In $\mathbb B\cong M_2(\mathbb C)$ the defining module has complex dimension two, and the obstruction is empty. A rank-one idempotent has a unique orthogonal complement, so the rank-one idempotents split into orthogonal pairs; choosing one member of each pair with value $1$ and the other with value $0$ gives a consistent noncontextual assignment.
 
 The smallest arena for the obstruction inside the biquaternion framework is the two-factor algebra $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$. Put
 $$
-X=i\vec e_x,\qquad Y=i\vec e_y,\qquad Z=i\vec e_z,
+\tilde Q_x=i\vec e_x,\qquad \tilde Q_y=i\vec e_y,\qquad \tilde Q_z=i\vec e_z,
 $$
-so $X^2=Y^2=Z^2=e_t$ and $XY=iZ$, $XZ=-iY$. Consider the square of nine observables
+so $\tilde Q_x^2=\tilde Q_y^2=\tilde Q_z^2=e_t$ and $\tilde Q_x\tilde Q_y=i\tilde Q_z$, $\tilde Q_x\tilde Q_z=-i\tilde Q_y$. Consider the square of nine observables
 $$
 \begin{array}{ccc}
-X\otimes e_t & e_t\otimes X & X\otimes X\\
-e_t\otimes Z & Z\otimes e_t & Z\otimes Z\\
-X\otimes Z & Z\otimes X & Y\otimes Y
+\tilde Q_x\otimes e_t & e_t\otimes \tilde Q_x & \tilde Q_x\otimes \tilde Q_x\\
+e_t\otimes \tilde Q_z & \tilde Q_z\otimes e_t & \tilde Q_z\otimes \tilde Q_z\\
+\tilde Q_x\otimes \tilde Q_z & \tilde Q_z\otimes \tilde Q_x & \tilde Q_y\otimes \tilde Q_y
 \end{array}
 $$
 with the tensor product over $\mathbb C$. Each row and each column is a context of three pairwise commuting observables. Direct multiplication gives
@@ -224,9 +224,9 @@ A noncontextual $\pm1$ assignment would multiply the three row products to $+1$ 
 
 ## Mutually Unbiased Bases
 
-Two orthonormal idempotent bases $\{P_i\}$ and $\{Q_j\}$ of a module of dimension $d$ are **mutually unbiased** when
+Two orthonormal idempotent bases $\{\tilde Q_i\}$ and $\{\tilde Q_{1j}\}$ of a module of dimension $d$ are **mutually unbiased** when
 $$
-\operatorname{Tr}(P_iQ_j)=\frac1d\qquad\text{for all }i,j.
+\operatorname{Tr}(\tilde Q_i\tilde Q_{1j})=\frac1d\qquad\text{for all }i,j.
 $$
 In $\mathbb B$ the trace is $2\,\mathrm{Sc}$ and $d=2$. For the three coordinate axes $\vec u\in\{\vec e_x,\vec e_y,\vec e_z\}$, the pairs
 $$
@@ -264,3 +264,4 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). Instruments and CP maps in general.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html). Existence and uniqueness of the generalized polar factors.
 - [The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html). The pairing used in the polar form.
+- [Measurements: POVMs, Effects and the Positive Cone](measurements-povms-effects-and-the-positive-cone.html). The general finite-dimensional upstream.

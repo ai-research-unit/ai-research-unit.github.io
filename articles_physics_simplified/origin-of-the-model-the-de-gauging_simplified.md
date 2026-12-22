@@ -41,9 +41,9 @@ $$
 -\tfrac14F_{\imath\jmath}F_{\imath\jmath}
 -\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}
 -\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}\\
-&+\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2
+&+\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2
 +\sum_f\bar\psi_f\left(\mathbf D_\partial-m_f\right)\psi_f
-+M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath .
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_{\imath} Z_{\imath} .
 \end{aligned}
 $$
 

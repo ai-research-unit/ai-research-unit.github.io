@@ -20,14 +20,14 @@ No scalar, weak ($W,Z$) or neutrino chart exists.
 ### 2. Total stress-energy and currents
 $$
 T_{\imath\jmath}=T_{\text{gluon},\imath\jmath}+T_{\text{quark},\imath\jmath}+T_{\text{photon},\imath\jmath}+T_{\text{lepton},\imath\jmath},
-\qquad \partial_\imath T_{\imath\jmath}=0.
+\qquad \partial_{\imath} T_{\imath\jmath}=0.
 $$
 The electric current is
 $$
-J_{\mathrm{em},\imath}=\sum_fQ_f\bar q_f\mathbf{g}_\imath q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha,
-\qquad \partial_\imath J_{\mathrm{em},\imath}=0,
+J_{\mathrm{em},\imath}=\sum_fQ_f\bar q_f\mathbf{g}_{\imath} q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_{\imath}\ell_\alpha,
+\qquad \partial_{\imath} J_{\mathrm{em},\imath}=0,
 $$
-with $Q_g=Q_\gamma=0$. The colour current $J_{a,\imath}=\sum_f\bar q_f\mathbf{g}_\imath T_{a} q_f$ satisfies $D_\imath J_{a,\imath}=0$ together with the gluon field; it is not a globally conserved total because gluons carry colour and only colour-singlet asymptotic states exist. Quark number and total lepton number are conserved non-gauged currents.
+with $Q_g=Q_\gamma=0$. The colour current $J_{a,\imath}=\sum_f\bar q_f\mathbf{g}_{\imath} T_{a} q_f$ satisfies $D_{\imath} J_{a,\imath}=0$ together with the gluon field; it is not a globally conserved total because gluons carry colour and only colour-singlet asymptotic states exist. Quark number and total lepton number are conserved non-gauged currents.
 
 ### 3. The multi-fluid rule
 1. Add the stress-energy tensors: each chart exchanges energy-momentum through $g_s$ and $e$, and only the sum is conserved.
@@ -37,7 +37,7 @@ with $Q_g=Q_\gamma=0$. The colour current $J_{a,\imath}=\sum_f\bar q_f\mathbf{g}
 5. No chart for deleted fields.
 
 ### 4. Kinetic description and perfect-fluid limit
-For each species, $p_{\imath}\partial_\imath f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell]$, with moments giving $T_{i,\imath\jmath}$ and $J_{i,\imath}$. In local equilibrium with common temperature and chemical potentials,
+For each species, $p_{\imath}\partial_{\imath} f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell]$, with moments giving $T_{i,\imath\jmath}$ and $J_{i,\imath}$. In local equilibrium with common temperature and chemical potentials,
 $$
 T_{\imath\jmath}=(\varepsilon+p)u_{\imath} u_{\jmath}-pg_{\imath\jmath},
 $$

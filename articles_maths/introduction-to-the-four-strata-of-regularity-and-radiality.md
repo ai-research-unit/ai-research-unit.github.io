@@ -268,19 +268,7 @@ open in $\mathcal{N}$ and of real dimension $6$, and it is $\Sigma_{01}$ (develo
 
 **Matrix reading.** In the model $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$ a non-zero null element is the rank-one matrix $uv^{\mathsf T}$; its scalar part is the contraction $\tfrac12 v^{\mathsf T}u$, the pure stratum is the locus $v^{\mathsf T}u=0$, and the identity $\tilde Q^2=2Q_t\tilde Q$ is the rank-one identity $\mathsf M_2(\tilde Q)^2=(v^{\mathsf T}u)\mathsf M_2(\tilde Q)$ (*The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*, §*The Factorisation*).
 
-**Peirce factorisation.** Let $\tilde Q_{\mathrm{id}}=\tilde Q/(2Q_t)$ be the idempotent of a non-pure zero divisor. The mixed Peirce corners contain elements
-
-$$
-u\in\tilde Q_{\mathrm{id}}\mathbb{B}(e_t-\tilde Q_{\mathrm{id}}),\qquad w\in(e_t-\tilde Q_{\mathrm{id}})\mathbb{B}\tilde Q_{\mathrm{id}},
-$$
-
-normalised so that $uw=\tilde Q_{\mathrm{id}}$, and both are square-zero: $u^2=w^2=0$. Hence every non-pure zero divisor is a scalar multiple of a product of two nilpotents,
-
-$$
-\tilde Q=2Q_t\,uw,\qquad u^2=w^2=0.
-$$
-
-The idempotents, their classification and their Peirce systems are *Peirce Decompositions of the Biquaternion Algebra*.
+**Factorisation of the non-pure zero divisors.** Every non-pure zero divisor is a scalar multiple of a product of two nilpotents.
 
 ### The Zero-Divisor Set across the Twelve Products
 
@@ -310,7 +298,7 @@ $$
 \det L_{\tilde Q_1}=\mathrm{Norm}(\tilde Q_1)^{2},
 $$
 
-the square because the regular matrix is the repetition $\mathrm I_2\otimes\mathsf M_2(\tilde Q_1)$, so each eigenvalue of the block is counted once for each Peirce plane. The cone is thus the zero set of the determinant of the multiplication operator, and the singularity there is exact: $\mathrm{Norm}(\tilde Q_1)=0$ exactly when $L_{\tilde Q_1}$ is not invertible.
+the square because the regular matrix is the repetition $\mathrm I_2\otimes\mathsf M_2(\tilde Q_1)$, so each eigenvalue of the block is counted once for each spectral plane. The cone is thus the zero set of the determinant of the multiplication operator, and the singularity there is exact: $\mathrm{Norm}(\tilde Q_1)=0$ exactly when $L_{\tilde Q_1}$ is not invertible.
 
 **Theorem (the cone is the mark of the four general products).** Among the twelve structures the zero-divisor set is the punctured cone $\mathcal{N}\setminus\{0\}$ exactly for the four general structures $\tilde Q_1\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2$ and $\tilde Q_1^{\natural}\tilde Q_2^{*}$, and for no other. The eight derived sets are strictly larger: the six antisymmetric and scalar-valued symmetric structures $\tilde Q_1\bullet_{*}\tilde Q_2$, $\tilde Q_1\bullet_{\natural}\tilde Q_2$, $\tilde Q_1\wedge\tilde Q_2$, $\tilde Q_1\wedge_{*}\tilde Q_2$, $\tilde Q_1\wedge_{\natural}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ have the whole punctured space, and the two remaining symmetric structures $\tilde Q_1\bullet\tilde Q_2$ and $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ have the enlarged set $(\{Q_{2t}=0\}\cup\mathcal{N})\setminus\{0\}$.
 
@@ -686,7 +674,6 @@ the four quadrants of the pair of predicates $(N\neq0,\ B^2\neq0)$. The first co
 
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the topology of the group of invertibles and its homotopy.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the link, the singular apex and the projectivised cone.
-- [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce factorisation of the non-pure zero divisors.
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the inertias of the norm on the six subspaces.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) and [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the non-pure and the pure strata of the null cone.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four general products and their forms.

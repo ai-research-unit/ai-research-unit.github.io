@@ -134,3 +134,4 @@ This is the infinite-temperature limit $\beta\to0$: the Hamiltonian contribution
 - [Biquaternion Gibbs States and the Modular Hamiltonian](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). Gibbs states and the variational principle.
 - [Temperature as a Period and Thermal Time](temperature-as-a-period-and-thermal-time.html). The general Part III treatment.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator-algebraic modular pair.
+- [Information Thermodynamics: Erasure, Work and the Demon](information-thermodynamics-erasure-work-and-the-demon.html). The finite-dimensional thermodynamics upstream.

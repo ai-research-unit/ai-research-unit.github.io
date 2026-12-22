@@ -6,6 +6,8 @@ Large deviations assign an exponential rate to the probability of an empirical f
 
 The entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions*. The measurement conventions are those of *Biquaternion Measurements*; the tensor-power conventions are those of *Biquaternion Registers* and *Biquaternion Entropy Rates*.
 
+The general finite-dimensional counterpart is [Large Deviations on an Informational Sector](large-deviations-on-an-informational-sector.html).
+
 ## Cramér and Gärtner-Ellis
 
 **Definition.** Let $X_1,\dots,X_n$ be i.i.d. real random variables with law $P$ and mean $\mu$. The **logarithmic moment generating function** is
@@ -147,3 +149,4 @@ This is the precise link between the biquaternion relative entropy, the tensor-p
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Outcome distributions and POVMs.
 - [Biquaternion Entropy Rates and Tensor Powers](biquaternion-entropy-rates-and-tensor-powers.html). Tensor powers and the relative-entropy rate.
 - [Large Deviations and the Rate Function](large-deviations-and-the-rate-function.html). The general Part III treatment of Cramér and Sanov.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

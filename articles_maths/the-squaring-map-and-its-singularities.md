@@ -53,32 +53,32 @@ a semialgebraic cone in $A^{+}$; it is contained in $\{N\ge0\}$ and is invariant
 
 ## The Biquaternion Instance
 
-For $X=ip_0e_t+\vec p\in\mathbb B_\Phi$ and $H(X)=p_0^{2}+|\vec p|^{2}$,
+For $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$ and $H(\tilde Q)=q'_t{}^2+|\vec q|^{2}$,
 $$
-S(X)=X^{2}=-H(X)e_t+2ip_0\vec p\in\mathbb B_\Psi,
+S(\tilde Q)=\tilde Q^{2}=-H(\tilde Q)e_t+2iq'_t\vec q\in\mathbb B_\Psi,
 $$
-and $N(S(X))=N(X)^{2}$. Writing $Y=-He_t+i\vec s\in\mathbb B_\Psi$ with $H>0$ and $\vec s\in\mathbb R^{3}$, the image is
+and $N(S(\tilde Q))=N(\tilde Q)^{2}$. Writing $\tilde Q_\Psi=q_te_t+i\vec q'\in\mathbb B_\Psi$ with $q_t\in\mathbb R$ and $\vec q'\in\mathbb R^{3}$, the image is
 $$
-\operatorname{Im}S=\{-He_t+i\vec s:H\ge0,\ |\vec s|\le H\},
+\operatorname{Im}S=\{q_te_t+i\vec q':q_t\le0,\ |\vec q'|\le -q_t\},
 $$
-the closed half-cone $\{t\le0,\ |\vec s|\le -t\}$ including the apex $0$.
+the closed half-cone $\{q_t\le0,\ |\vec q'|\le -q_t\}$ including the apex $0$.
 
 The differential is
 $$
-dS_X(iq_0e_t+\vec q)
-=2(-p_0q_0-\vec p\cdot\vec q)e_t+2i(p_0\vec q+q_0\vec p).
+dS_{\tilde Q}(iq'_{2t}e_t+\vec q_2)
+=2(-q'_tq'_{2t}-\vec q\cdot\vec q_2)e_t+2i(q'_t\vec q_2+q'_{2t}\vec q).
 $$
 Its kernel is:
-- $\{0\}$ if $p_0\neq0$ and $N(X)\neq0$;
-- the line $\{q_0(ie_t-\vec p/p_0):q_0\in\mathbb R\}$ if $p_0\neq0$ and $N(X)=0$ (the null cone, $X\neq0$);
-- the plane $\{i\cdot0+\vec q:\vec p\cdot\vec q=0\}$ of dimension $2$ if $p_0=0$ (the pure-vector plane);
-- all of $\mathbb B_\Phi$ if $X=0$.
+- $\{0\}$ if $q'_t\neq0$ and $N(\tilde Q)\neq0$;
+- the line $\{q'_{2t}(ie_t-\vec q/q'_t):q'_{2t}\in\mathbb R\}$ if $q'_t\neq0$ and $N(\tilde Q)=0$ (the null cone, $\tilde Q\neq0$);
+- the plane $\{i\cdot0+\vec q_2:\vec q\cdot\vec q_2=0\}$ of dimension $2$ if $q'_t=0$ (the pure-vector plane);
+- all of $\mathbb B_\Phi$ if $\tilde Q=0$.
 
 Hence the critical set of $S$ is
 $$
-\operatorname{Crit}S=\{p_0=0\}\cup\{N=0\}\cup\{0\}=\{p_0=0\}\cup\{N=0\},
+\operatorname{Crit}S=\{q'_t=0\}\cup\{N=0\}\cup\{0\}=\{q'_t=0\}\cup\{N=0\},
 $$
-the union of the spacelike plane $p_0=0$ and the light cone $N=0$. On the open set $p_0\neq0$, $N\neq0$ the map is a local diffeomorphism; it is four-to-one over the interior of the half-cone with $\vec s\neq0$ (the two signs of the two roots of $u^{2}-Hu+|\vec s|^{2}/4=0$), two-to-one over the boundary $N(Y)=0$ ($H=|\vec s|$), and over the ray $\vec s=0$, $H>0$ the fibre is the sphere $\{|\vec p|^{2}=H,\ p_0=0\}$ together with the two points $\pm i\sqrt{H}e_t$. The fibre over $0$ is $\{0\}$.
+the union of the spacelike plane $q'_t=0$ and the light cone $N=0$. On the open set $q'_t\neq0$, $N\neq0$ the map is a local diffeomorphism; it is four-to-one over the interior of the half-cone with $\vec q'\neq0$ (the two signs of the two roots of $u^{2}+q_tu+|\vec q'|^{2}/4=0$), two-to-one over the boundary $N(\tilde Q_\Psi)=0$ ($-q_t=|\vec q'|$), and over the ray $\vec q'=0$, $q_t<0$ the fibre is the sphere $\{|\vec q|^{2}=-q_t,\ q'_t=0\}$ together with the two points $\pm i\sqrt{-q_t}e_t$. The fibre over $0$ is $\{0\}$.
 
 ## The Split-Quaternion Instance
 
@@ -95,7 +95,7 @@ The squaring map $S:A^{-}\to A^{+}$, $S(x)=x^{2}$, is even, homogeneous of degre
 | $S(x)=x^{2}$ | squaring map $A^{-}\to A^{+}$ |
 | $dS_x(h)=xh+hx$ | differential |
 | $\operatorname{Crit}S$ | critical set |
-| $H(X)=p_0^{2}+|\vec p|^{2}$ | Euclidean form in the biquaternion case |
+| $H(\tilde Q)=q'_t{}^2+|\vec q|^{2}$ | Euclidean form in the biquaternion case |
 
 ## Further Reading
 

@@ -36,7 +36,7 @@ is the next corner's first article; it is not the quantisation of the Dirac fiel
 and it is not a calculation of the pair-production cross section, which the corner cannot have. It is the ledger of
 what the four-component object keeps when the loop is removed.
 
-**Standing.** The density is the fixed one, with $D_\imath=\partial_\imath+ieA_\imath Q_f$, and the Dirac field is one
+**Standing.** The density is the fixed one, with $D_{\imath}=\partial_{\imath}+ieA_{\imath} Q_f$, and the Dirac field is one
 four-component complex spinor per charged species. The charge conjugation matrix $C$ satisfies
 $C\bigl(L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)^{\mathsf T}C^{-1}=-L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, and the mass term is the only structure that mixes the two chiral
 halves. The pair threshold is $2m_e=3.340\times10^{-23}$, and the field at which the deleted production would become
@@ -250,7 +250,7 @@ and a $C$-symmetric one, and the promotion is what resolves the split.
 | $\tilde{Ξ}$ | the four-component Dirac spinor |
 | $\tilde{Ξ}_{\mathrm L},\tilde{Ξ}_{\mathrm R}$ | the two values |
 | $C$ | the charge-conjugation matrix |
-| $D_\imath$ | $\partial_\imath+ieA_\imath Q_f$ |
+| $D_{\imath}$ | $\partial_{\imath}+ieA_{\imath} Q_f$ |
 | $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |
 | $E_{\mathrm c}$ | $B_{\mathrm c}=5.12\times10^{-44}$ |
 | $u_s,v_s$ | positive- and negative-energy plane-wave spinors |

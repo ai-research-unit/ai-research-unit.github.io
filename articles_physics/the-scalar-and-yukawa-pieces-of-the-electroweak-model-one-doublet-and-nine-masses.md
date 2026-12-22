@@ -45,11 +45,11 @@ The linear term vanishes when $v^2=\mu^2/\lambda$, which is the tadpole conditio
 The scalar kinetic term gives the vector masses and the $hVV$ couplings:
 
 $$
-(D_\imath H)^\dagger(D_{\imath} H)
+(D_{\imath} H)^\dagger(D_{\imath} H)
 \supset \frac{\hat g^2v^2}{4}W_{+,\imath} W_{-,\imath}
-+\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_\imath Z_{\imath}
++\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_{\imath} Z_{\imath}
 +\frac{2m_W^2}{v}hW_{+,\imath} W_{-,\imath}
-+\frac{m_Z^2}{v}hZ_\imath Z_{\imath} .
++\frac{m_Z^2}{v}hZ_{\imath} Z_{\imath} .
 $$
 
 No $hAA$ term appears at tree level because the photon is orthogonal to the neutral combination that acquires a vacuum expectation value; $hAA$ and $hZ\gamma$ are loop-induced dimension-five effects.
@@ -131,7 +131,7 @@ Applied to this article, the ledger gives: One Doublet and Nine Masses is counte
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -164,7 +164,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

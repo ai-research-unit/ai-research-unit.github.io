@@ -4,8 +4,8 @@
 
 The material null cone is
 $$
-\mathcal{N}_\Phi=\{X=ip_0e_t+\vec p\in\mathbb{B}_\Phi\setminus\{0\}:\ N(X)=0\}
-=\{X:\ p_0^2=|\vec p|^2,\ X\neq0\},
+\mathcal{N}_\Phi=\{\tilde Q=iq'_te_t+\vec q\in\mathbb{B}_\Phi\setminus\{0\}:\ N(\tilde Q)=0\}
+=\{\tilde Q:\ q'_t{}^2=|\vec q|^2,\ \tilde Q\neq0\},
 $$
 whose closure $\mathcal{N}_\Phi\cup\{0\}$ is a double cone in $\mathbb{R}^4$ with apex $0$. This article records its decomposition, its link, its homotopy type and the components of its complement.
 
@@ -21,13 +21,13 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## The Cone Minus the Apex
 
-Write $X=ip_0e_t+\vec p$. On $\mathcal{N}_\Phi$ one has $p_0^2=|\vec p|^2$. The map
+Write $\tilde Q=iq'_te_t+\vec q$. On $\mathcal{N}_\Phi$ one has $q'_t{}^2=|\vec q|^2$. The map
 $$
 S^2\times\mathbb{R}_{>0}\times\{\pm1\}\longrightarrow\mathcal{N}_\Phi,
 \qquad
 (\vec n,\lambda,\epsilon)\longmapsto\lambda\bigl(i\epsilon e_t+\vec n\bigr)
 $$
-is a homeomorphism. The inverse sends $X$ with $\vec p\neq0$ to $(\vec p/|\vec p|,\ |p_0|,\ \operatorname{sgn}p_0)$. The two signs of $\epsilon$ give the future sheet $p_0>0$ and the past sheet $p_0<0$; they meet only at the apex.
+is a homeomorphism. The inverse sends $\tilde Q$ with $\vec q\neq0$ to $(\vec q/|\vec q|,\ |q'_t|,\ \operatorname{sgn}q'_t)$. The two signs of $\epsilon$ give the future sheet $q'_t>0$ and the past sheet $q'_t<0$; they meet only at the apex.
 
 ## The Link
 
@@ -42,15 +42,15 @@ The link is two disjoint two-spheres exchanged by the antipodal map of $S^3$. Th
 
 ## Homotopy and Homology
 
-The closed cone $\mathcal{N}_\Phi\cup\{0\}$ is contractible by the radial homotopy $X\mapsto(1-s)X$. The punctured cone $\mathcal{N}_\Phi$ has the homotopy type of $S^2\sqcup S^2$; its reduced homology is $\mathbb{Z}^2$ in degree $2$ and zero elsewhere, and $\pi_0$ is a two-point set, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the only singular point: the gradient of $N$ is $(-2p_0,2\vec p)$, which vanishes at $0$ only on the cone.
+The closed cone $\mathcal{N}_\Phi\cup\{0\}$ is contractible by the radial homotopy $\tilde Q\mapsto(1-s)\tilde Q$. The punctured cone $\mathcal{N}_\Phi$ has the homotopy type of $S^2\sqcup S^2$; its reduced homology is $\mathbb{Z}^2$ in degree $2$ and zero elsewhere, and $\pi_0$ is a two-point set, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the only singular point: the gradient of $N$ is $(-2q'_t,2\vec q)$, which vanishes at $0$ only on the cone.
 
 ## The Complement
 
-The complement of the closed cone, $\mathbb{B}_\Phi\setminus(\mathcal{N}_\Phi\cup\{0\})$, is the set $N\neq0$. Since $N=-p_0^2+|\vec p|^2$, it has three connected components: the spacelike region $N>0$ (connected), and the two timelike regions $N<0$ with $p_0>0$ and $p_0<0$. The slice punctured at the apex, $\mathbb{B}_\Phi\setminus\{0\}$, is connected, since the two null sheets can be passed around through the spacelike region.
+The complement of the closed cone, $\mathbb{B}_\Phi\setminus(\mathcal{N}_\Phi\cup\{0\})$, is the set $N\neq0$. Since $N=-q'_t{}^2+|\vec q|^2$, it has three connected components: the spacelike region $N>0$ (connected), and the two timelike regions $N<0$ with $q'_t>0$ and $q'_t<0$. The slice punctured at the apex, $\mathbb{B}_\Phi\setminus\{0\}$, is connected, since the two null sheets can be passed around through the spacelike region.
 
 ## Limits
 
-The topology is that of the real slice as a subset of $\mathbb{R}^4$ with the Euclidean metric. No Lorentzian metric, no physical time and no causal interpretation is used; the words future, past and spacelike are names of the signs of $p_0$ and $N$.
+The topology is that of the real slice as a subset of $\mathbb{R}^4$ with the Euclidean metric. No Lorentzian metric, no physical time and no causal interpretation is used; the words future, past and spacelike are names of the signs of $q'_t$ and $N$.
 
 ## Summary
 
@@ -60,9 +60,9 @@ The material null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone
 
 | symbol | meaning |
 | --- | --- |
-| $\mathcal{N}_\Phi$ | the punctured material null cone $\{X\in\mathbb{B}_\Phi\setminus\{0\}:N(X)=0\}$ |
+| $\mathcal{N}_\Phi$ | the punctured material null cone $\{\tilde Q\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q)=0\}$ |
 | $L$ | the link $\mathcal{N}_\Phi\cap S^3$ |
-| $S^2$ | the direction sphere of $\vec p$ |
+| $S^2$ | the direction sphere of $\vec q$ |
 
 ## Further Reading
 

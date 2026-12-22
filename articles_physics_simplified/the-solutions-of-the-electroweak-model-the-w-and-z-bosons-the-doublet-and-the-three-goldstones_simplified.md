@@ -29,7 +29,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | Three massive vector families ($W_{\pm}$ counts as one charged pair) plus the massless photon: $3\times3+2=11$ polarisations, plus one scalar = $12$. | preserved relation |
-| Transversality: $\partial_{\imath} W_{\pm,\imath}=\partial_{\imath} Z_\imath=\partial_{\imath} A_\imath=0$ on shell. | preserved relation |
+| Transversality: $\partial_{\imath} W_{\pm,\imath}=\partial_{\imath} Z_{\imath}=\partial_{\imath} A_{\imath}=0$ on shell. | preserved relation |
 | Scalar equations: $m_h^2=2\lambda v^2$; three massless Goldstones eaten. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

@@ -21,11 +21,11 @@ $$
 
 ### 1. One ansatz for four carriers
 
-Write each field as $a(x)e^{2\pi iS(x)}$, with a slowly varying amplitude and a rapidly varying phase. The phase gradient is the momentum, $\partial_\imath S=p_\imath$, and the leading-order equation is the same for all four carriers.
+Write each field as $a(x)e^{2\pi iS(x)}$, with a slowly varying amplitude and a rapidly varying phase. The phase gradient is the momentum, $\partial_{\imath} S=p_{\imath}$, and the leading-order equation is the same for all four carriers.
 
 ### 2. The phase equation is universal
 
-In the eikonal limit every carrier gives $\delta_{\imath\jmath}\partial_\imath S\partial_\jmath S=m^{2}$, with $m=0$
+In the eikonal limit every carrier gives $\delta_{\imath\jmath}\partial_{\imath} S\partial_{\jmath} S=m^{2}$, with $m=0$
 for the photon and gluon. The mass and the spin enter only at the next order, so the phase does not know
 which carrier it belongs to. The universality is of the equation's form, not of its solution:
 $(\partial S-eA)^{2}=m^{2}$ contains the charge and the mass, so a scalar and a photon share a phase
@@ -57,7 +57,7 @@ the spin, so the spinor's eikonal error is of order $\varepsilon_{\mathrm{ad}}/2
 
 ### 6. The scalar closes
 
-The scalar's amplitude is one complex number, and its transport is one real equation for the modulus: $\partial_\imath(a^2\partial_{\imath} S)=0$. There is no leftover component, so the equation closes on the ansatz and the eikonal is exact at the eikonal order.
+The scalar's amplitude is one complex number, and its transport is one real equation for the modulus: $\partial_{\imath}(a^2\partial_{\imath} S)=0$. There is no leftover component, so the equation closes on the ansatz and the eikonal is exact at the eikonal order.
 
 ### 7. The refusal
 

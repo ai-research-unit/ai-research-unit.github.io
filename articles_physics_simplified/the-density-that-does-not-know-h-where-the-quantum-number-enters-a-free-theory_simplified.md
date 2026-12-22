@@ -75,7 +75,7 @@ rows; the zero is not small but absent.
 ### 7. The equations are as silent as the density
 
 $$
-\partial_\imath G_{a,\imath\jmath}=0,\quad \partial_\imath F_{\imath\jmath}=0,\quad
+\partial_{\imath} G_{a,\imath\jmath}=0,\quad \partial_{\imath} F_{\imath\jmath}=0,\quad
 (\mathbf D_\partial-m_f)\psi_f=0,\quad (\Box+m_h^2)h=0 .
 $$
 

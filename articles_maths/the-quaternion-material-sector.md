@@ -4,13 +4,13 @@
 
 The quaternion algebra $\mathbb H$ with quaternion conjugation is the smallest case of the material-sector theory. Its material sector is the imaginary quaternions, a three-dimensional space on which the algebra norm is positive definite and the reduced polynomial has no non-zero real root; consequently the four strata collapse to two, with no non-zero nilpotents and no non-trivial idempotents. This article records the instance and the explicit products.
 
-**Conventions.** $\mathbb H=\mathbb R e_t+\mathbb R e_x+\mathbb R e_y+\mathbb R e_z$ with $e_x^{2}=e_y^{2}=e_z^{2}=-e_t$ and $e_xe_y=e_z$ cyclically. The involution $\sigma$ is quaternion conjugation $\tilde Q\mapsto\tilde Q^{\natural}=q_te_t-q_xe_x-q_ye_y-q_ze_z$. The algebra norm is $N(\tilde Q)=q_t^{2}+q_x^{2}+q_y^{2}+q_z^{2}$.
+**Conventions.** $\mathbb H=\mathbb R e_t+\mathbb R\vec e_x+\mathbb R\vec e_y+\mathbb R\vec e_z$ with $\vec e_x^{2}=\vec e_y^{2}=\vec e_z^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. The involution $\sigma$ is quaternion conjugation $\tilde q\mapsto\tilde q^{\natural}=q_te_t-q_x\vec e_x-q_y\vec e_y-q_z\vec e_z$. The algebra norm is $N(\tilde q)=q_t^{2}+q_x^{2}+q_y^{2}+q_z^{2}$.
 
 ## The Two Sectors
 
 The fixed and anti-fixed subspaces of $\sigma$ are
 $$
-\mathbb H^{+}=\mathbb R e_t,\qquad \mathbb H^{-}=\mathbb R e_x+\mathbb R e_y+\mathbb R e_z=\operatorname{Im}\mathbb H.
+\mathbb H^{+}=\mathbb R e_t,\qquad \mathbb H^{-}=\mathbb R\vec e_x+\mathbb R\vec e_y+\mathbb R\vec e_z=\operatorname{Im}\mathbb H.
 $$
 Thus $A^{+}$ is the scalar line and $A^{-}$ the imaginary vectors, each of dimension $1$ and $3$. The plain product of two imaginary quaternions is
 $$
@@ -43,7 +43,7 @@ The definite form $H$ restricted to $\operatorname{Im}\mathbb H$ is the Euclidea
 | --- | --- | --- |
 | real dimension | $3$ | $4$ |
 | $N$ | positive definite | indefinite signature $(3,1)$ |
-| $\Delta$ | $-4|x|^{2}$ | $-4|\vec p|^{2}$ |
+| $\Delta$ | $-4|x|^{2}$ | $-4|\vec q|^{2}$ |
 | $\Sigma_{11}$ | $\operatorname{Im}\mathbb H\setminus\{0\}$ | generic open set |
 | $\Sigma_{10}$ | empty | punctured line $\mathbb R\,ie_t$ |
 | $\Sigma_{01}$ | empty | punctured light cone |

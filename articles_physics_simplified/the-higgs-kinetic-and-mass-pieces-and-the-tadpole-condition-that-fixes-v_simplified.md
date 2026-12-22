@@ -6,7 +6,7 @@
 **Claim.** The scalar contributes two quadratic pieces to the list,
 
 $$
-\mathcal{L}_h=\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2,
+\mathcal{L}_h=\tfrac12\partial_{\imath} h\,\partial_{\imath} h-\tfrac12m_h^2h^2,
 $$
 
 and a condition that is not a piece: the coefficient of the term linear in $h$ vanishes. That condition is what fixes $v$ (the vacuum value), and it is why $v$ is derived from the potential's two parameters rather than added to them:
@@ -25,7 +25,7 @@ A term linear in $h$ is a dimension-three invariant and would be in the list if 
 
 | Piece | Coefficient | Where the coefficient comes from |
 |---|---|---|
-| $\tfrac12\partial_\imath h\,\partial_\imath h$ | $\tfrac12$ | fixed by the canonical commutator, in the normalisation that makes it $\tfrac12$ |
+| $\tfrac12\partial_{\imath} h\,\partial_{\imath} h$ | $\tfrac12$ | fixed by the canonical commutator, in the normalisation that makes it $\tfrac12$ |
 | $-\tfrac12m_h^2h^2$ | $\tfrac12$ with $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ | the reality of $h$: one real field, one half |
 
 The field $h$ is the one real component of the doublet that survives the gauge choice $G_\pm=G_{0}=0$. The factor $\tfrac12$ on the mass piece is the reality of $h$: the $Z$ mass piece carries the same fraction for the same reason, and the $W$ mass piece does not, because the charged field is complex.

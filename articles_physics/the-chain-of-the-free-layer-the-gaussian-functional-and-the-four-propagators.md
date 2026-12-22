@@ -83,21 +83,21 @@ $$
 **The Dirac.** The operator is $\mathbf{D}_{\partial}-m$, and the inverse is
 
 $$
-\Delta_{\mathrm{D}}(p)=\frac{i}{\mathbf{g}_\imath p_\imath-m+i\epsilon}.
+\Delta_{\mathrm{D}}(p)=\frac{i}{\mathbf{g}_{\imath} p_{\imath}-m+i\epsilon}.
 $$
 
 **The Maxwell.** The operator is the transverse projector times $-\Box$, and the inverse is the transverse part
 divided by $k^2$:
 
 $$
-\Delta_{\mathrm{M},\imath\jmath}(k)=\frac{-i}{k^2+i\epsilon}\left(\eta_{\imath\jmath}-\frac{k_\imath k_\jmath}{k^2}\right).
+\Delta_{\mathrm{M},\imath\jmath}(k)=\frac{-i}{k^2+i\epsilon}\left(\eta_{\imath\jmath}-\frac{k_{\imath} k_{\jmath}}{k^2}\right).
 $$
 
 **The Proca.** The operator is the transverse projector times $m^2-\Box$, and the inverse is the transverse part
 divided by $k^2-m^2$:
 
 $$
-\Delta_{\mathrm{P},\imath\jmath}(k)=\frac{-i}{k^2-m^2+i\epsilon}\left(\eta_{\imath\jmath}-\frac{k_\imath k_\jmath}{m^2}\right).
+\Delta_{\mathrm{P},\imath\jmath}(k)=\frac{-i}{k^2-m^2+i\epsilon}\left(\eta_{\imath\jmath}-\frac{k_{\imath} k_{\jmath}}{m^2}\right).
 $$
 
 The four inverses are the chain's output. They are the free layer's only amplitudes: every correlator is a product

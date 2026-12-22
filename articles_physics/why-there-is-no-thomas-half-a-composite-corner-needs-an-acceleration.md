@@ -37,7 +37,7 @@ generators $J_k$.
 
 The trajectory is where the acceleration would live, and the guidance equation gives none.
 
-**The equation.** The Lorentz force is $\mathrm dp_{\imath}/\mathrm d\tau=eF_{\imath\jmath}u_\jmath$. With $F=0$ the right-hand
+**The equation.** The Lorentz force is $\mathrm dp_{\imath}/\mathrm d\tau=eF_{\imath\jmath}u_{\jmath}$. With $F=0$ the right-hand
 side is zero, so $p_{\imath}$ is constant and the four-acceleration $a_{\imath}=\mathrm du_{\imath}/\mathrm d\tau$ vanishes
 identically.
 
@@ -105,7 +105,7 @@ exactly. The composite degenerates to the intersection.
 
 The density is where the acceleration's absence is decided, and it is decided by the absence of a force term.
 
-**The rows.** The free density has no row that couples a carrier to a background: no $e\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right) A_\imath$,
+**The rows.** The free density has no row that couples a carrier to a background: no $e\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right) A_{\imath}$,
 no Yukawa, no quartic. The Euler–Lagrange equation for a carrier is therefore the free equation, and its solution is
 a straight line.
 

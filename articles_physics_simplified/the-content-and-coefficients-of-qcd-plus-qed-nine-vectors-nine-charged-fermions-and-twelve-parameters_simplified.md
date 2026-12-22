@@ -11,7 +11,7 @@
 | Field | Origin | Number | Mass | Polarisation states |
 |---|---|---:|---:|---:|
 | gluons $G_{a,\imath}$ | adjoint of $\mathrm{SU}(3)_c$ | 8 | 0 | 16 |
-| photon $A_\imath$ | $\mathrm{U}(1)_{\mathrm{em}}$ | 1 | 0 | 2 |
+| photon $A_{\imath}$ | $\mathrm{U}(1)_{\mathrm{em}}$ | 1 | 0 | 2 |
 | **Total** | | **9** | | **18** |
 
 The Standard Model's twelve gauge fields become nine when the three weak bosons are deleted.

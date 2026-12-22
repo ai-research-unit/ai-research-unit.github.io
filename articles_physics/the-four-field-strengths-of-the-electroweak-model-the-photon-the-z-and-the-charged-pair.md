@@ -16,9 +16,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
+W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,
+B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath},
 \qquad
 \mathcal L_{\mathrm{gauge}}=-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}.
 \;}
@@ -40,8 +40,8 @@ The kinetic terms are invariant under the gauge transformations because the curv
 Define $\theta_W$ by $\tan\theta_W=g_{\mathrm Y}/g$ and rotate the neutral pair:
 
 $$
-A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,\qquad
-Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,
+A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath},\qquad
+Z_{\imath}=\cos\theta_W W_{3,\imath}-\sin\theta_W B_{\imath},
 \qquad
 W_{\pm,\imath}=\frac{W_{1,\imath}\mp iW_{2,\imath}}{\sqrt2}.
 $$
@@ -51,13 +51,13 @@ The kinetic terms remain canonical because the rotation is orthogonal: $\mathcal
 $$
 \mathcal L_{\mathrm{mass}}
 =\frac{\hat g^2v^2}{4}W_{+,\imath} W_{-,\imath}
-+\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_\imath Z_{\imath}
-=\frac12M_W^2 W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath} ,
++\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_{\imath} Z_{\imath}
+=\frac12M_W^2 W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_{\imath} Z_{\imath} ,
 $$
 
 with $M_A=0$, $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2=M_W/\cos\theta_W$. The photon is the combination with zero mass because the unbroken generator $Q$ annihilates the vacuum.
 
-The field strengths in the mass basis are not all abelian: the charged $W_{\pm}$ couple to $A$ and $Z$ through the covariant derivative of the curvature. Expanding $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}$ in the mass basis produces the triple vertices $WW\gamma$ and $WWZ$ and the quartic vertices $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The standard set is $WW\gamma$, $WWZ$, $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The photon coupling is proportional to $e$, the $Z$ coupling to $g\cos\theta_W$, and the four-point couplings to $e^2$ and $g^2\cos^2\theta_W$. Signs depend on the convention $D_\imath=\partial_\imath-ig\tau_{a}W_{a}/2-ig_{\mathrm Y}YB$.
+The field strengths in the mass basis are not all abelian: the charged $W_{\pm}$ couple to $A$ and $Z$ through the covariant derivative of the curvature. Expanding $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}$ in the mass basis produces the triple vertices $WW\gamma$ and $WWZ$ and the quartic vertices $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The standard set is $WW\gamma$, $WWZ$, $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The photon coupling is proportional to $e$, the $Z$ coupling to $g\cos\theta_W$, and the four-point couplings to $e^2$ and $g^2\cos^2\theta_W$. Signs depend on the convention $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a}/2-ig_{\mathrm Y}YB$.
 
 ## Why Four and Not More
 
@@ -70,9 +70,9 @@ The central relation of the article is
 
 $$
 \boxed{\;
-W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
+W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,
+B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath},
 \qquad
 \mathcal L_{\mathrm{gauge}}=-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}.
 \;}
@@ -105,7 +105,7 @@ Applied to this article, the ledger gives: The Photon, the $Z$ and the Charged P
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_{\imath}=\partial_{\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -139,7 +139,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | symbol | meaning in this article |
 |---|---|
 | $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
+| $B_{\imath}$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

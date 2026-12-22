@@ -20,12 +20,12 @@ $$
 =-\frac14F_{\imath\jmath}F_{\imath\jmath}
 -\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
 +M_W^2W_{+,\imath} W_{-,\imath}
-+ieA_\imath\bigl(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\bigr)
++ieA_{\imath}\bigl(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\bigr)
 +\text{quartic}+\cdots
 \;}
 $$
 
-with $W_{\pm,\imath\jmath}=\partial_\imath W_{\pm,\jmath}-\partial_\jmath W_{\pm,\imath}$ and the ellipsis containing the $AAWW$ contact term required by minimal coupling. The parameters are $e$ and $M_W$.
+with $W_{\pm,\imath\jmath}=\partial_{\imath} W_{\pm,\jmath}-\partial_{\jmath} W_{\pm,\imath}$ and the ellipsis containing the $AAWW$ contact term required by minimal coupling. The parameters are $e$ and $M_W$.
 
 ## What Is Kept and What Is Deleted
 
@@ -40,9 +40,9 @@ The electromagnetic interactions of the charged vectors follow from minimal coup
 
 ## The Proca Obstruction
 
-A massive vector has three polarisations. The longitudinal polarisation has a propagator numerator $q_\imath q_\jmath/M_W^2$ that grows with energy. In the bosonic electroweak model this growth is cancelled by the Goldstone/Higgs sector through the equivalence theorem; deleting the Higgs and the Goldstones removes the cancellation.
+A massive vector has three polarisations. The longitudinal polarisation has a propagator numerator $q_{\imath} q_{\jmath}/M_W^2$ that grows with energy. In the bosonic electroweak model this growth is cancelled by the Goldstone/Higgs sector through the equivalence theorem; deleting the Higgs and the Goldstones removes the cancellation.
 
-In the charged Proca case the tree-level amplitude for longitudinal $W$ scattering grows as powers of $E/M_W$; the longitudinal mode behaves as a scalar with derivative coupling at energies above $M_W$, and unitarity is violated at a scale $\Lambda\lesssim M_W$. The Proca mass term also breaks the gauge invariance of the $AWW$ vertex, so the Ward identity $q_{\imath}\mathcal M_\imath=0$ fails for photon amplitudes; restoring it would require the gauge-fixing/Goldstone structure that the case deletes. The theory therefore needs a cutoff and an infinite tower of higher-dimensional counterterms; it is an effective theory, not a complete quantum field theory.
+In the charged Proca case the tree-level amplitude for longitudinal $W$ scattering grows as powers of $E/M_W$; the longitudinal mode behaves as a scalar with derivative coupling at energies above $M_W$, and unitarity is violated at a scale $\Lambda\lesssim M_W$. The Proca mass term also breaks the gauge invariance of the $AWW$ vertex, so the Ward identity $q_{\imath}\mathcal M_{\imath}=0$ fails for photon amplitudes; restoring it would require the gauge-fixing/Goldstone structure that the case deletes. The theory therefore needs a cutoff and an infinite tower of higher-dimensional counterterms; it is an effective theory, not a complete quantum field theory.
 
 The photon remains massless and the conserved electromagnetic current is the only exact gauge current. The charged vector current is conserved only in the massless limit; at $M_W\neq0$ its ordinary divergence vanishes but the longitudinal amplitude is not protected.
 
@@ -64,16 +64,16 @@ The physical states are the photon (two transverse polarisations) and $W_{\pm}$ 
 
 ## The Density and the Minimal Coupling
 
-The charged Proca case keeps the photon $A_\imath$ and the charged massive vector pair $W_{\pm,\imath}$. The electromagnetic coupling is introduced by the covariant derivative
+The charged Proca case keeps the photon $A_{\imath}$ and the charged massive vector pair $W_{\pm,\imath}$. The electromagnetic coupling is introduced by the covariant derivative
 
 $$
-D_\imath W_{\pm,\jmath}=\partial_\imath W_{\pm,\jmath}\mp ieA_\imath W_{\pm,\jmath},
+D_{\imath} W_{\pm,\jmath}=\partial_{\imath} W_{\pm,\jmath}\mp ieA_{\imath} W_{\pm,\jmath},
 $$
 
 and the kinetic term is
 
 $$
--\frac12(D_\imath W_{+,\jmath}-D_\jmath W_{+,\imath})^\dagger(D_{\imath} W_{-,\jmath}-D_{\jmath} W_{-,\imath}).
+-\frac12(D_{\imath} W_{+,\jmath}-D_{\jmath} W_{+,\imath})^\dagger(D_{\imath} W_{-,\jmath}-D_{\jmath} W_{-,\imath}).
 $$
 
 Expanding the covariant derivative gives the massless $W$ kinetic term, the $AWW$ triple vertex and the $AAWW$ quartic contact term. The mass term is
@@ -89,8 +89,8 @@ $$
 =-\frac14F_{\imath\jmath}F_{\imath\jmath}
 -\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
 +M_W^2W_{+,\imath} W_{-,\imath}
-+ieA_\imath\left(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\right)
-+e^2\left(A_\imath A_{\imath} W_{+,\jmath} W_{-,\jmath}-A_\imath A_\jmath W_{+,\imath}W_{-,\jmath}\right).
++ieA_{\imath}\left(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\right)
++e^2\left(A_{\imath} A_{\imath} W_{+,\jmath} W_{-,\jmath}-A_{\imath} A_{\jmath} W_{+,\imath}W_{-,\jmath}\right).
 $$
 
 The signs and charge conventions are chosen so that $W_{+}$ has charge $+e$ and $W_{-}$ has charge $-e$; the photon is neutral. The independent parameters are $e$ and $M_W$; the triple and quartic vertices are fixed by $e$ and the mass by $M_W$. There are no other couplings, no neutral $Z$, no scalar doublet, no Higgs, no Goldstones, no spin-half fields and no colour fields.
@@ -100,11 +100,11 @@ The signs and charge conventions are chosen so that $W_{+}$ has charge $+e$ and 
 The kinetic and minimal-coupling terms are invariant under the local $\mathrm{U}(1)_{\mathrm{em}}$ transformation
 
 $$
-A_\imath\to A_\imath+\frac{1}{e}\partial_\imath\alpha,\qquad
+A_{\imath}\to A_{\imath}+\frac{1}{e}\partial_{\imath}\alpha,\qquad
 W_{\pm,\imath}\to e^{\pm i\alpha}W_{\pm,\imath},
 $$
 
-but the mass term $M_W^2W_{+,\imath} W_{-,\imath}$ is not invariant under this transformation: it transforms by a phase $e^{\pm2i\alpha}$ unless $\alpha$ is constant. The mass term therefore breaks the local gauge invariance explicitly to a global $\mathrm{U}(1)_{\mathrm{em}}$. The would-be Ward identity $q_{\imath}\mathcal M_\imath=0$ for the longitudinal part of the $AWW$ vertex is spoiled by the mass term; the longitudinal polarization vector of a massive vector behaves as $q_{\imath}/M_W$ at high energy, and without a Goldstone or Higgs partner the amplitude for longitudinal $W$ scattering grows as a power of $E/M_W$.
+but the mass term $M_W^2W_{+,\imath} W_{-,\imath}$ is not invariant under this transformation: it transforms by a phase $e^{\pm2i\alpha}$ unless $\alpha$ is constant. The mass term therefore breaks the local gauge invariance explicitly to a global $\mathrm{U}(1)_{\mathrm{em}}$. The would-be Ward identity $q_{\imath}\mathcal M_{\imath}=0$ for the longitudinal part of the $AWW$ vertex is spoiled by the mass term; the longitudinal polarization vector of a massive vector behaves as $q_{\imath}/M_W$ at high energy, and without a Goldstone or Higgs partner the amplitude for longitudinal $W$ scattering grows as a power of $E/M_W$.
 
 Concretely, the longitudinal polarization of a massive vector can be written
 
@@ -122,7 +122,7 @@ The physical states of the charged Proca case are the photon (two transverse pol
 
 $$
 D_{W,\imath\jmath}(p)=\frac{-i}{p^2-M_W^2+i\varepsilon}
-\left(\delta_{\imath\jmath}-\frac{p_\imath p_\jmath}{M_W^2}\right),
+\left(\delta_{\imath\jmath}-\frac{p_{\imath} p_{\jmath}}{M_W^2}\right),
 $$
 
 which has the three physical polarisations and no ghost. The photon propagator is the standard massless $i \delta_{\imath\jmath}/p^2$ in Feynman gauge or the transverse form in Landau gauge.
@@ -141,7 +141,7 @@ In the unitary description of the charged Proca case the propagator of the massi
 
 $$
 D_{W,\imath\jmath}(p)=\frac{-i}{p^2-M_W^2+i\varepsilon}
-\left(\delta_{\imath\jmath}-\frac{p_\imath p_\jmath}{M_W^2}\right),
+\left(\delta_{\imath\jmath}-\frac{p_{\imath} p_{\jmath}}{M_W^2}\right),
 $$
 
 which propagates the three physical polarisations and has no ghost. The photon propagator in Feynman gauge is $D_{AA,\imath\jmath}=-i\delta_{\imath\jmath}/(p^2+i\varepsilon)$; in Landau gauge the numerator is transverse. The $AWW$ vertex is
@@ -167,7 +167,7 @@ The longitudinal vector mode has no Higgs or Goldstone partner, so unitarity fai
 | Symbol | Meaning |
 |---|---|
 | $W_{\pm,\imath}$ | Charged massive vector |
-| $A_\imath$ | Photon |
+| $A_{\imath}$ | Photon |
 | $e$ | Electromagnetic coupling |
 | $M_W$ | Vector mass |
 | $F_{\imath\jmath}$ | Photon field strength |

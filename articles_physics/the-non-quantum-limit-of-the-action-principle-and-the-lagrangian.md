@@ -363,7 +363,7 @@ $$
 \tilde\nabla_\Phi S = i\mathsf{P}_{\mathrm{tot}} ,
 $$
 
-that is, the four-Hamiltonian derives from a single invariant scalar $S$, the action. In the corpus's vocabulary the content of the postulate is that $\mathsf{P}_{\mathrm{tot}}$ is, up to the central factor $-i$, a gradient: the components satisfy $\partial/\partial R_{\imath}\mathsf{P}_{\mathrm{tot}}_{\jmath}=\partial/\partial R_{\jmath}\mathsf{P}_{\mathrm{tot}}_{\imath}$, which is the statement that the one-form $\mathsf{P}_{\mathrm{tot}}$ is **closed** and therefore locally exact. The source writes the same condition as $\tilde\nabla_\Phi\wedge\mathsf{P}_{\mathrm{tot}}=0$, and reads it as $d\mathsf{P}_{\mathrm{tot}}$ being a total differential, equivalently
+that is, the four-Hamiltonian derives from a single invariant scalar $S$, the action. In the corpus's vocabulary the content of the postulate is that $\mathsf{P}_{\mathrm{tot}}$ is, up to the central factor $-i$, a gradient: the components satisfy $\partial/\partial R_{\imath}\mathsf{P}_{\mathrm{tot},\jmath}=\partial/\partial R_{\jmath}\mathsf{P}_{\mathrm{tot},\imath}$, which is the statement that the one-form $\mathsf{P}_{\mathrm{tot}}$ is **closed** and therefore locally exact. The source writes the same condition as $\tilde\nabla_\Phi\wedge\mathsf{P}_{\mathrm{tot}}=0$, and reads it as $d\mathsf{P}_{\mathrm{tot}}$ being a total differential, equivalently
 
 $$
 \oint dX\circ\mathsf{P}_{\mathrm{tot}} = 0 ,

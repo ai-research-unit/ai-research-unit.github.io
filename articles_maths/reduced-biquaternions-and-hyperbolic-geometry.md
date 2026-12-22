@@ -8,7 +8,7 @@ $$
 \langle \breve Q_1, \breve Q_2\rangle_* = \mathrm{Sc}(\breve Q_1\breve Q_2^{*}) = Q_{1t}\bar Q_{2t} - Q_{1r}\bar Q_{2r}, 
 $$
 
-whose quadratic form is $\langle \breve Q\rangle_* = |Q_t|^{2} - |Q_r|^{2} = q_t^{2} + q'_t^{2} - q'_r^{2} - q_r^{2}$, is real of inertia $(2,2)$; it is the indefinite form of the algebra, and the article reads the hyperbolic geometry it carries.
+whose quadratic form is $\langle \breve Q\rangle_* = |Q_t|^{2} - |Q_r|^{2} = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2}$, is real of inertia $(2,2)$; it is the indefinite form of the algebra, and the article reads the hyperbolic geometry it carries.
 
 The result is a degeneracy that is exact and worth stating plainly: the indefinite form carries a hyperbolic geometry, but the largest multiplication-invariant object that realises it is one-dimensional. The plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ spanned by the unit and the hyperbolic unit is a subalgebra isomorphic to the split-complex numbers, the form restricts to it with inertia $(1,1)$, and the level set $\{|Q_t|^{2} - |Q_r|^{2} = -1\}$ inside that plane is a hyperbola, the hyperbolic line. The norm-one units of the subalgebra act on it as the boosts, and the tessarine sign and the flat (the negative of the star) are the two reflections, so that the algebra reaches the full isometry group $O(1,1)$. Larger subspaces of inertia $(2,1)$, which would carry a hyperbolic plane, exist and are determined by the form, but the algebra's multiplication does not preserve any of them: the only multiplications that preserve such a subspace are the central real scalars $\pm1$, so no hyperbolic-plane isometry is realised by the algebra itself.
 
@@ -33,7 +33,7 @@ The article owns the inertia pattern of the indefinite form, the split-complex s
 **Theorem (the hyperbolic line).** In the split-complex subalgebra the level set of the negative norm is the hyperbola
 
 $$
-\{\breve Q \in \mathbb{C}_{\mathrm{spl}}: \langle \breve Q\rangle_* = -1\} = \{q_t + iq'_r\vec u_{\mathrm r}: q_t^{2} - q'_r^{2} = -1\}, 
+\{\breve Q \in \mathbb{C}_{\mathrm{spl}}: \langle \breve Q\rangle_* = -1\} = \{q_t + iq'_r\vec u_{\mathrm r}: q_t^{2} - q'_r{}^{2} = -1\}, 
 $$
 
 with its two branches $q'_r \geq 1$ and $q'_r \leq -1$; each branch is a hyperbolic line under the metric whose distance is
@@ -70,7 +70,7 @@ while the coefficient conjugation restricts to the identity; the second reflecti
 
 ## The Hyperboloid Model, the Metric and the Geodesics
 
-**Proposition (the geodesics).** The geodesics of the hyperbolic line are the intersections of the hyperboloid with the two-dimensional subspaces of $\mathbb{C}_{\mathrm{spl}}$ through the origin, that is the hyperbolae $\{q_t^{2} - q'_r^{2} = -1\}\cap\{q_t = sq'_r\}$ for $s$ with $s^{2}<1$, and the null asymptotic directions $q_t = \pm q'_r$ are the boundary points.
+**Proposition (the geodesics).** The geodesics of the hyperbolic line are the intersections of the hyperboloid with the two-dimensional subspaces of $\mathbb{C}_{\mathrm{spl}}$ through the origin, that is the hyperbolae $\{q_t^{2} - q'_r{}^{2} = -1\}\cap\{q_t = sq'_r\}$ for $s$ with $s^{2}<1$, and the null asymptotic directions $q_t = \pm q'_r$ are the boundary points.
 
 **Proof.** The geodesics of the hyperboloid model are the intersections with the totally geodesic submanifolds, which are the linear subspaces; in inertia $(1,1)$ a linear subspace carries a geodesic exactly when it is timelike, that is when the restriction of the form to it has inertia $(1,1)$, which for a line means $s^{2}<1$.
 
@@ -90,7 +90,7 @@ and the sphere of radius $t$ about $P$ is the intersection of the hyperboloid wi
 
 **Proposition (the boundary of the line).** The null set of $\langle\cdot\rangle_{*}$ inside $\mathbb{C}_{\mathrm{spl}}$ is the pair of lines $q_t = \pm q'_r$, the two isotropic lines; its projectivisation is the two-point boundary of the hyperbolic line, $\partial\mathbb{H}^{1}=\mathbb{P}^{1}_{\mathbb{R}}(\mathbb{C}_{\mathrm{spl}})$, and the two points are the directions $q_t = q'_r$ and $q_t = -q'_r$.
 
-**Proof.** $q_t^{2} - q'_r^{2} = 0$ gives $q_t = \pm q'_r$; each is a real line of the algebra, hence a point in the projective space; those are the two points at infinity of the two branches.
+**Proof.** $q_t^{2} - q'_r{}^{2} = 0$ gives $q_t = \pm q'_r$; each is a real line of the algebra, hence a point in the projective space; those are the two points at infinity of the two branches.
 
 **Proposition (the boundary of the algebra).** The null set of $\langle\cdot\rangle_{*}$ in the whole algebra is the cone $\{|Q_t| = |Q_r|\}$ of real dimension three, whose projectivisation is the smooth quadric of inertia $(2,2)$, doubly ruled by the two families of totally isotropic planes $\{-iQ_r = \exp(i\theta_{\mathrm{pha}})Q_t\}$ and $\{-iQ_r = \exp(i\theta_{\mathrm{pha}})\bar Q_t\}$.
 

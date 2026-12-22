@@ -6,14 +6,16 @@ This article fixes an explicit coordinate lattice for the biquaternion algebra a
 $$
 \mathbb B\cong\mathbb C^4\cong\mathbb R^8
 $$
-using the quaternion basis $\{1,\mathbf i,\mathbf j,\mathbf k\}$ with complex coefficients. An element is written
+using the quaternion basis $\{e_t,\vec e_x,\vec e_y,\vec e_z\}$ with complex coefficients. An element is written
 $$
-X=z_0+z_1\mathbf i+z_2\mathbf j+z_3\mathbf k,
-\qquad z_m=a_m+\mathrm{i}b_m,\quad a_m,b_m\in\mathbb R.
+\tilde Q=z_0e_t+z_1\vec e_x+z_2\vec e_y+z_3\vec e_z,
+\qquad z_m=a_m+ib_m,\quad a_m,b_m\in\mathbb R.
 $$
-Thus $X$ has four complex coordinates and eight real coordinates. No coordinate ambiguity is left unspecified.
+Thus $\tilde Q$ has four complex coordinates and eight real coordinates. No coordinate ambiguity is left unspecified.
 
-This is a finite-precision bit-accounting article. The bits counted are bits of the coordinates of $X$ in a dyadic lattice and in a congruence class modulo $2^q$. They are not a von Neumann entropy and not an entanglement measure; the relation to *Informational Theory on Biquaternions* and *Biquaternion Registers* is by analogy of bit budgets, not by identification of the two quantities. **Scope.** The lattice below is on the full eight-real-coordinate algebra $\mathbb B$. This is an encoding note, not a state-space article; the Hermitian slice $\mathbb B_\Psi$, which carries four real coordinates, has its own version of the count in §*The Hermitian Slice*.
+This is a finite-precision bit-accounting article. The bits counted are bits of the coordinates of $\tilde Q$ in a dyadic lattice and in a congruence class modulo $2^q$. They are not a von Neumann entropy and not an entanglement measure; the relation to *Informational Theory on Biquaternions* and *Biquaternion Registers* is by analogy of bit budgets, not by identification of the two quantities. **Scope.** The lattice below is on the full eight-real-coordinate algebra $\mathbb B$. This is an encoding note, not a state-space article; the Hermitian slice $\mathbb B_\Psi$, which carries four real coordinates, has its own version of the count in §*The Hermitian Slice*.
+
+The general finite-dimensional counterpart is [Bit Accounting on an Informational Sector: Congruence, Dyadic Approximation and Bit Loss](bit-accounting-on-an-informational-sector.html).
 
 ## The Lattice and Congruence
 
@@ -22,17 +24,17 @@ $$
 \Lambda_0=\mathbb Z[i]^4\subset\mathbb C^4
 \cong\mathbb Z^8\subset\mathbb R^8,
 $$
-where $\mathbb Z[i]=\{m+\mathrm{i}n:m,n\in\mathbb Z\}$. For an integer $b\ge0$, define
+where $\mathbb Z[i]=\{m+in:m,n\in\mathbb Z\}$. For an integer $b\ge0$, define
 $$
 \Lambda_b=2^{-b}\Lambda_0.
 $$
-Thus a point of $\Lambda_b$ has each real coordinate of the form $k\,2^{-b}$ with $k\in\mathbb Z$, and each complex coordinate of the form $(k+\mathrm{i}\ell)2^{-b}$.
+Thus a point of $\Lambda_b$ has each real coordinate of the form $k\,2^{-b}$ with $k\in\mathbb Z$, and each complex coordinate of the form $(k+i\ell)2^{-b}$.
 
-**Definition (congruence modulo $2^q$).** For $X,Y\in\Lambda_b$ and an integer $q\ge0$, write
+**Definition (congruence modulo $2^q$).** For $\tilde Q,\tilde Q_1\in\Lambda_b$ and an integer $q\ge0$, write
 $$
-X\equiv Y\pmod{2^q}
+\tilde Q\equiv \tilde Q_1\pmod{2^q}
 \quad\Longleftrightarrow\quad
-X-Y\in2^q\Lambda_0.
+\tilde Q-\tilde Q_1\in2^q\Lambda_0.
 $$
 Entrywise this means:
 - in $\mathbb C^4$: each of the four complex coordinates differs by an element of $2^q\mathbb Z[i]$;
@@ -52,13 +54,13 @@ $$
 
 ## Packing and Rounding
 
-**Proposition (rounding).** For every real vector $x\in\mathbb R^8$, there is a point $X\in\Lambda_b$ such that in every real coordinate
+**Proposition (rounding).** For every real vector $x\in\mathbb R^8$, there is a point $\tilde Q\in\Lambda_b$ such that in every real coordinate
 $$
-|x_j-X_j|\le 2^{-b-1}.
+|x_j-\tilde Q_j|\le 2^{-b-1}.
 $$
 Consequently the Euclidean rounding error is at most
 $$
-\|x-X\|_2\le\sqrt{8}\,2^{-b-1}=2^{1/2-b}.
+\|x-\tilde Q\|_2\le\sqrt{8}\,2^{-b-1}=2^{1/2-b}.
 $$
 
 *Proof.* Each real coordinate is rounded to the nearest element of $2^{-b}\mathbb Z$; the spacing is $2^{-b}$, so the error is at most half the spacing. Summing the squares of eight coordinate errors gives the Euclidean bound.
@@ -93,7 +95,7 @@ is carried by the congruence class.
 
 ### One Real Coordinate
 
-Let $x\in\mathbb R$ and $X\in2^{-b}\mathbb Z$. Then:
+Let $x\in\mathbb R$ and $\tilde Q\in2^{-b}\mathbb Z$. Then:
 - dyadic precision: $b$ bits; rounding error $\le2^{-b-1}$;
 - congruence modulo $2^q$: $q$ bits, corresponding to one of $2^q$ residue classes;
 - total: $b+q$ bits; congruence fraction $\beta=b/(b+q)$.
@@ -102,7 +104,7 @@ For $b=3$, $q=2$: total $5$ bits ($3$ dyadic $+2$ congruence), $\beta=3/5=0.6$, 
 
 ### One Complex Coordinate
 
-Let $z=x+\mathrm{i}y\in\mathbb C$, with precision $b$. Then:
+Let $z=x+iy\in\mathbb C$, with precision $b$. Then:
 - dyadic precision: $2b$ bits (real and imaginary parts), coordinatewise error $\le2^{-b-1}$ in each part; Euclidean error $\le\sqrt2\,2^{-b-1}$;
 - congruence modulo $2^q$: $2q$ bits, hence $2^{2q}$ congruence residue classes;
 - total: $2(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.
@@ -111,7 +113,7 @@ For $b=3$, $q=2$: $10$ bits total ($6$ dyadic $+4$ congruence), $\beta=0.6$, $16
 
 ### One Full Biquaternion Element
 
-An element $X\in\mathbb B$ has four complex coordinates, hence eight real coordinates. Then:
+An element $\tilde Q\in\mathbb B$ has four complex coordinates, hence eight real coordinates. Then:
 - dyadic precision: $8b$ bits, with each real coordinate error at most $2^{-b-1}$ and Euclidean error at most $2^{1/2-b}$;
 - congruence modulo $2^q$: $8q$ bits, hence $2^{8q}$ residue classes;
 - total: $8(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.
@@ -157,18 +159,18 @@ The second row is pure dyadic precision; the first is pure congruence in $\mathb
 ## Residue Class Checks
 
 1. **Modulo $2$ in one real coordinate.** $\mathbb Z/2\mathbb Z=\{0,1\}$ has $2^1=2$ classes, $1$ bit.
-2. **Modulo $2$ in one complex coordinate.** $\mathbb Z[i]/2\mathbb Z[i]$ has representatives $\{0,1,\mathrm{i},1+\mathrm{i}\}$: $2^2=4$ classes, $2$ bits.
+2. **Modulo $2$ in one complex coordinate.** $\mathbb Z[i]/2\mathbb Z[i]$ has representatives $\{0,1,i,1+i\}$: $2^2=4$ classes, $2$ bits.
 3. **Modulo $2$ in $\mathbb Z[i]^4$.** There are $2^{8}=256$ classes, $8$ bits.
 4. **Modulo $2^q$ in one real coordinate.** There are $2^q$ classes and $q$ bits. For $q=3$, $8$ classes.
-5. **Modulo $2^2=4$ in one complex coordinate.** There are $2^{4}=16$ classes, $4$ bits; representatives $a+\mathrm{i}b$ with $a,b\in\{0,1,2,3\}$.
+5. **Modulo $2^2=4$ in one complex coordinate.** There are $2^{4}=16$ classes, $4$ bits; representatives $a+ib$ with $a,b\in\{0,1,2,3\}$.
 
 ## Scope and Distinctions
 
 1. **Not an entanglement entropy.** The bits counted here are coordinate description bits of a biquaternion element or residue class. They do not measure correlations between tensor factors. In particular, the dyadic precision $b$ is not the Schmidt rank or the entropy of a reduced state; see *Informational Theory on Biquaternions* and *Biquaternion Registers*.
-2. **Not a fixed invariant of the representation without specifying the basis.** The lattice $\Lambda_0=\mathbb Z[i]^4$ is tied to the quaternion basis $\{1,\mathbf i,\mathbf j,\mathbf k\}$ and the real/imaginary decomposition of the four complex coefficients. A different basis or a matrix representation has its own congruence definition and its own bit count; the counts are not automatically preserved.
+2. **Not a fixed invariant of the representation without specifying the basis.** The lattice $\Lambda_0=\mathbb Z[i]^4$ is tied to the quaternion basis $\{e_t,\vec e_x,\vec e_y,\vec e_z\}$ and the real/imaginary decomposition of the four complex coefficients. A different basis or a matrix representation has its own congruence definition and its own bit count; the counts are not automatically preserved.
 3. **Coordinatewise versus global error.** The bound $2^{-b-1}$ is per real coordinate. The Euclidean bound follows by summing eight squares, not by claiming a sup norm of $2^{-b-1}$. The complex-coordinate bound is $\sqrt2\,2^{-b-1}$.
 4. **No claim about arithmetic precision of multiplication.** The rounding error of a product can grow with the number of operations; the single-element rounding bound stated here is not an accumulated error bound for a computation.
-5. **Ambient algebra versus Hermitian slice.** The eight-coordinate count is for a general $X\in\mathbb B$; the state space of *Informational Theory on Biquaternions* is the four-coordinate Hermitian slice $\mathbb B_\Psi$, counted in §*The Hermitian Slice*.
+5. **Ambient algebra versus Hermitian slice.** The eight-coordinate count is for a general $\tilde Q\in\mathbb B$; the state space of *Informational Theory on Biquaternions* is the four-coordinate Hermitian slice $\mathbb B_\Psi$, counted in §*The Hermitian Slice*.
 
 ## Summary
 
@@ -190,3 +192,4 @@ The second row is pure dyadic precision; the first is pure congruence in $\mathb
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy of states, distinct from coordinate bits.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Entanglement, distinct from lattice bit counts.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html). The coordinate basis and norm conventions used here.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

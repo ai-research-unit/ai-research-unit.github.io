@@ -14,7 +14,7 @@ $$
 B^{2}=Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2},
 $$
 
-with the two primitive idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(1-\vec{Ζ})$ of the pure root $\vec{Ζ}=-i\vec Q/B$. In the Clifford reading, $i$ is the volume element $\omega$, the biquaternion vector part $\vec Q$ is a bivector, the root $\vec{Ζ}$ is a unit vector, and the idempotents are the standard vector idempotents of grades $0$ and $1$. The eigenvalues are central elements of grades $0$ and $3$. The article develops this reading, records the Peirce and spinor structure that it makes visible, and treats the two degenerate regimes.
+with the two primitive idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(1-\vec{Ζ})$ of the pure root $\vec{Ζ}=-i\vec Q/B$. In the Clifford reading, $i$ is the volume element $\omega$, the biquaternion vector part $\vec Q$ is a bivector, the root $\vec{Ζ}$ is a unit vector, and the idempotents are the standard vector idempotents of grades $0$ and $1$. The eigenvalues are central elements of grades $0$ and $3$. The article develops this reading, records the Clifford grade reading of that structure, and treats the two degenerate regimes.
 
 The algebra and its four conjugations are from *The Plain Bilinear Product*; the spectrum and the characteristic polynomial are *The Spectrum of a Biquaternion*, §*The Spectral Criterion*; the normality criterion and the spectral theorem are §*The Hermitian Case* below; the roots of one and the idempotents are *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the eigenvalue decomposition in coordinates is §*The Eigenprojectors* below; the Clifford dictionary is *The Number Systems as Clifford Algebras*, §*The Plain Bilinear Product*; the general Clifford theory is *The Eigenvalue Decomposition in a Clifford Algebra*; and the grade decomposition is *The Geometric Product and the Grade Decomposition*.
 
@@ -182,40 +182,9 @@ and the grade decomposition reads $Q_{t}$ in grade $0$, $B\vec U$ in grade $2$, 
 
 **Remark.** The decomposition is the Clifford case of the **internal** non-scalar eigenvalue: the coefficient field is the centre $Z(\mathbb{B})=\mathbb{C}=\mathbb{R}[\omega]$, the eigenvalues are central, and the projectors are standard idempotents. In an even-dimensional Clifford algebra the same formulas would require an external imaginary unit and would produce projectors of grade $0$ and $2$; in $\mathrm{Cl}_{3,0}$ the volume element supplies the unit internally and the projectors are of grade $0$ and $1$. This is the structural difference between the biquaternion case and the plane case of *The Eigenvalue Decomposition in a Clifford Algebra*, §*The External Case: A Bivector in the Plane*.
 
-## The Peirce and Spinor Structure
+## The Clifford Grade Reading
 
-### The Peirce Decomposition
-
-Let $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ for $s,t\in\{+,-\}$, the Peirce corners of the pair. The Peirce decomposition is
-
-$$
-\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--},
-$$
-
-and each corner is one complex line: the diagonal corners are $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ and $\mathbb{C}\tilde\Pi_{\mathrm{id},--}$, and the mixed corners are square-zero. This is the decomposition of *Peirce Decompositions of the Biquaternion Algebra*, §*The Biquaternion Case*, attached to the root $\vec{Ζ}=-i\vec Q/B$.
-
-The diagonal part is
-
-$$
-\boxed{\;\mathbb{B}_{++}\oplus\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}
-=\mathbb{C}[\tilde Q]=\operatorname{span}_{\mathbb{C}}\{e_{t},\tilde Q\}\;},
-$$
-
-a commutative subalgebra isomorphic to $\mathbb{C}\times\mathbb{C}$. It is the centraliser of $\tilde Q$ by *The Centraliser and the Diagonal Peirce Part*, §*The theorem*, and the mixed part is $[\tilde\Pi_{\mathrm{id},++},\mathbb{B}]$ by *Off-Diagonal Peirce Components and Noncentral Idempotents*, §*The Commutator Interpretation*. The element $\tilde Q$ lies in the diagonal part, with the diagonal coordinates $\lambda_{\pm}$; the mixed corners are the directions that fail to commute with $\tilde Q$.
-
-### The Left Ideals
-
-The left ideals
-
-$$
-I_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},++}
-,\qquad 
-I_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--}
-$$
-
-are the two Peirce carriers of the algebra, the two minimal left ideals, and they are the spinor spaces of *Peirce Carriers and Inner Conjugation*, §*Three Dimensions*, transported to the biquaternion notation. The even part of $\mathrm{Cl}_{3,0}$ is $\mathrm{Cl}^{0}\cong M_{2}(\mathbb{R})$, and the two ideals are the two columns of the matrix model; in the biquaternion algebra they are the two two-dimensional complex spaces on which the diagonal part acts by the two eigenvalues.
-
-**Remark.** The Peirce and spinor structures are the same structure read twice: the Peirce corners are the matrix units of the $2\times2$ matrix model, and the left ideals are its columns. The Clifford reading adds the grades: the idempotents are of grades $0$ and $1$, and the mixed corners are spanned by products of an idempotent with an off-diagonal element, with the grades determined by the grade theorem. The grade table of §*The Grades of the Biquaternion Components* is the bookkeeping of the Peirce table.
+In the Clifford dictionary the eigenprojectors are the standard vector idempotents of the unit vector $\vec{Ζ}=-i\vec Q/B$, of grades $0$ and $1$, and the eigenvalues are central elements of grades $0$ and $3$. The four corners, the diagonal part, the mixed part, the minimal left ideals and the spinor spaces attached to the pair are owned by [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html) and [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html); the grade table of §*The Grades of the Biquaternion Components* is the bookkeeping of that structure.
 
 ## The Degenerate Regimes
 
@@ -299,7 +268,7 @@ $$
 
 with $\vec{Ζ}=-i\vec Q/B$ a unit vector and $B^{2}=Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2}$. The eigenvalues are central elements of grades $0$ and $3$; the projectors are standard vector idempotents of grades $0$ and $1$. The decomposition is the internal non-scalar case of the Clifford spectral theory: the imaginary unit is the volume element, not an external scalar.
 
-The Peirce corners of the pair are the four one-dimensional complex spaces of the matrix model; the diagonal part is $\mathbb{C}[\tilde Q]$, and the mixed part is the commutator with $\tilde\Pi_{\mathrm{id},++}$. The left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad \mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are the two Peirce carriers, and the two minimal left ideals, the spinor spaces. In the nilpotent regime $B=0$, $\vec Q\neq0$, there is no eigenvalue decomposition; in the scalar regime $\vec Q=0$, the one-term decomposition is unique but the two-projector refinement is not. In the Hermitian case the projectors are Hermitian, the root is purely imaginary, of the form $\vec{Ζ}=-i\vec u$ for a real unit vector $\vec u$, and the resolution is the spectral theorem of the biquaternion algebra.
+The corners, the diagonal part, the mixed part and the minimal left ideals attached to the pair are in [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html). In the nilpotent regime $B=0$, $\vec Q\neq0$, there is no eigenvalue decomposition; in the scalar regime $\vec Q=0$, the one-term decomposition is unique but the two-projector refinement is not. In the Hermitian case the projectors are Hermitian, the root is purely imaginary, of the form $\vec{Ζ}=-i\vec u$ for a real unit vector $\vec u$, and the resolution is the spectral theorem of the biquaternion algebra.
 
 The spectrum and the similarity classification are *The Spectrum of a Biquaternion*, §*The Spectral Criterion* and §*The Similarity Classification*; the coordinate formulas and the projectors are §*The Eigenprojectors* above; the roots and idempotents are *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the Clifford dictionary is *The Number Systems as Clifford Algebras*; and the general theory is *The Eigenvalue Decomposition in a Clifford Algebra*.
 
@@ -318,8 +287,6 @@ The spectrum and the similarity classification are *The Spectrum of a Biquaterni
 | $\vec{Ζ}=-i\vec U$ | the pure root, a unit vector |
 | $\lambda_{\pm}=Q_{t}\pm iB$ | the eigenvalues, central of grades $0$ and $3$ |
 | $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(1-\vec{Ζ})$ | the eigenprojectors, grades $0$ and $1$ |
-| $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | the Peirce corners |
-| $I_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad I_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | the Peirce carriers, the minimal left ideals, the spinor spaces |
 
 ## Further Reading
 

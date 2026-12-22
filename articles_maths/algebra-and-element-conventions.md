@@ -326,7 +326,7 @@ $$
 **The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$.** The coefficients are complex, so the bar has a sense; the layer carries one declared axis rather than a three-direction vector sector, so the quaternion conjugation has no quaternionic sense, and the intrinsic conjugation is the tessarine sign:
 
 $$
-\breve Q_{\mathrm{ts}} = Q_t - Q_r\vec u_{\mathrm r},  \qquad \breve Q^{*} = \bar \breve Q_{\mathrm{ts}} = \bar Q_t + \vec u_{\mathrm r}\bar Q_r,  \qquad \breve Q_{\mathrm{ts}}\breve Q = Q_t^{2} + Q_r^{2}.
+\breve Q_{\mathrm{ts}} = Q_t - Q_r\vec u_{\mathrm r},  \qquad \breve Q^{*} = \bar{\breve Q_{\mathrm{ts}}} = \bar Q_t + \vec u_{\mathrm r}\bar Q_r,  \qquad \breve Q_{\mathrm{ts}}\breve Q = Q_t^{2} + Q_r^{2}.
 $$
 
 The maps of the layer are the bar, the tessarine sign, the star that is their composite, and the derived anti-Hermitian sign; the intrinsic conjugation is not written on it.

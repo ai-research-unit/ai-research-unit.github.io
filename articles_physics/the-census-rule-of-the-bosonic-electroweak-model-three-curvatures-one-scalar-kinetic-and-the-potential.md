@@ -67,10 +67,10 @@ The difference is the expansion of the scalar kinetic term and the potential int
 The census rule can be derived directly from the symmetric density. The gauge part has two invariants, $-\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$. After the neutral rotation
 
 $$
-\begin{pmatrix}Z_\imath\\ A_\imath\end{pmatrix}
+\begin{pmatrix}Z_{\imath}\\ A_{\imath}\end{pmatrix}
 =
 \begin{pmatrix}\cos\theta_W & -\sin\theta_W\\ \sin\theta_W & \cos\theta_W\end{pmatrix}
-\begin{pmatrix}W_{3,\imath}\\ B_\imath\end{pmatrix},
+\begin{pmatrix}W_{3,\imath}\\ B_{\imath}\end{pmatrix},
 \qquad
 W_{\pm,\imath}=\frac{W_{1,\imath}\mp iW_{2,\imath}}{\sqrt2},
 $$
@@ -85,16 +85,16 @@ $$
 
 The charged pair contributes one complex curvature term because $W_{-,\imath\jmath}$ is the complex conjugate of $W_{+,\imath\jmath}$; the neutral sector contributes two real terms, one for the massive $Z$ and one for the massless photon. This gives the count three curvature terms for four connections. The rotation is orthogonal, so it does not change the number of physical fields; it only reorganises the two neutral connections into a mass eigenbasis.
 
-The scalar kinetic term in the symmetric basis is $(D_\imath H)^\dagger D_{\imath} H$. Inserting $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation gives
+The scalar kinetic term in the symmetric basis is $(D_{\imath} H)^\dagger D_{\imath} H$. Inserting $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation gives
 
 $$
-(D_\imath H)^\dagger D_{\imath} H
-=\frac12(\partial_\imath h)^2
+(D_{\imath} H)^\dagger D_{\imath} H
+=\frac12(\partial_{\imath} h)^2
 +M_W^2 W_{+,\imath} W_{-,\imath}
-+\frac12M_Z^2 Z_\imath Z_{\imath}
++\frac12M_Z^2 Z_{\imath} Z_{\imath}
 +\frac{m_h^2}{2v}h\,W_{+,\imath} W_{-,\imath}
 +\frac{m_h^2}{2v}h^2 W_{+,\imath} W_{-,\imath}
-+\frac{m_h^2}{4v^2}h^2 Z_\imath Z_{\imath}
++\frac{m_h^2}{4v^2}h^2 Z_{\imath} Z_{\imath}
 +\cdots,
 $$
 
@@ -176,7 +176,7 @@ The three curvatures are the charged pair, $Z$ and photon; in the symmetric basi
 
 | Symbol | Meaning |
 |---|---|
-| $W_{\pm,\imath}$, $Z_\imath$, $A_\imath$ | Broken-basis vector fields |
+| $W_{\pm,\imath}$, $Z_{\imath}$, $A_{\imath}$ | Broken-basis vector fields |
 | $F_{\imath\jmath}$ | Photon curvature |
 | $h$ | Physical scalar |
 | $v$, $m_h$ | Vacuum value and scalar mass |

@@ -111,7 +111,7 @@ The vertex count falls to the one structure that has three legs. The census's $5
 
 The six gauge self-interaction structures of the display are proportional to the structure constants, and the abelian factor has none. That single sentence is where electromagnetism's linearity comes from, and it is worth separating from the more familiar statement that Maxwell's equations are linear.
 
-The non-abelian part of the curvatures is what makes the theory nonlinear. Rows $1$, $3$ and $4$ are the $G$, $W$ and $B$ curvatures, and each contains an $AAA$ piece and an $AAAA$ piece whose coefficients carry $g_s$ or $g$. Row $2$, the photon's, contains neither, because $\mathrm{U}(1)$ is abelian and its field strength is $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ with nothing added. So the six extra structures that bring the vertex count to $53$ are exactly the structures the projection removes, and the photon's equation is linear for the same reason that the gluon's is not.
+The non-abelian part of the curvatures is what makes the theory nonlinear. Rows $1$, $3$ and $4$ are the $G$, $W$ and $B$ curvatures, and each contains an $AAA$ piece and an $AAAA$ piece whose coefficients carry $g_s$ or $g$. Row $2$, the photon's, contains neither, because $\mathrm{U}(1)$ is abelian and its field strength is $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ with nothing added. So the six extra structures that bring the vertex count to $53$ are exactly the structures the projection removes, and the photon's equation is linear for the same reason that the gluon's is not.
 
 Two consequences follow and both are used by the category's articles.
 

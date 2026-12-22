@@ -23,18 +23,18 @@ one common field, one neutrality constraint.
 
 $$
 \boxed{\;
-v_\imath=\frac{1}{m}\bigl(\partial_\imath\varsigma-e A_\imath\bigr),
+v_{\imath}=\frac{1}{m}\bigl(\partial_{\imath}\varsigma-e A_{\imath}\bigr),
 \qquad
-j_\imath=e\,\tilde{Ξ}^{\natural}\tilde{Ξ}\,v_\imath,
+j_{\imath}=e\,\tilde{Ξ}^{\natural}\tilde{Ξ}\,v_{\imath},
 \qquad
-\partial_\imath j_\imath=0,
+\partial_{\imath} j_{\imath}=0,
 \qquad
-m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\partial_\imath\mathfrak{p}
+m v_{\jmath}\partial_{\jmath} v_{\imath}=e F_{\imath\jmath}v_{\jmath}-\partial_{\imath}\mathfrak{p}
 \;}
 $$
 
 with $\varsigma$ the phase and $\mathfrak{p}$ the pressure's contribution, defined by
-$\partial_\imath\mathfrak{p}=(1/n)\partial_\imath p$ so that the box and the Euler equation below carry the same symbol.
+$\partial_{\imath}\mathfrak{p}=(1/n)\partial_{\imath} p$ so that the box and the Euler equation below carry the same symbol.
 
 **What it does not do.** It does not derive the fluid from the action — [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html)
 does — and it does not take the non-relativistic limit, which is another category's. It states the abelian fluid and
@@ -42,7 +42,7 @@ its rule.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
 with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the time slot carrying no factor, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and $h$ enters only through the phase
-$\varsigma$ counted in units of $h$. The velocity is dimensionless, so $v_\imath v_\imath=1$ on shell for the
+$\varsigma$ counted in units of $h$. The velocity is dimensionless, so $v_{\imath} v_{\imath}=1$ on shell for the
 scalar's central class.
 
 ## The Three Charts
@@ -78,7 +78,7 @@ element $U$ carries the phase. Squaring the modulus gives the number density; th
 $\tilde{Ξ}^{\natural}\tilde{Ξ}$ because $U^{\natural}U=1$. That is the algebraic reason the density is phase-blind and the reason
 the charge density can be written before any current is defined.
 
-**The labels and the flow.** A Lagrangian label is constant along a trajectory, $v_\imath\partial_\imath X_{i}=0$, and the
+**The labels and the flow.** A Lagrangian label is constant along a trajectory, $v_{\imath}\partial_{\imath} X_{i}=0$, and the
 map $X_{i}\mapsto x_{i}$ is invertible as long as the flow has no caustic. The invertibility is the chart's only
 regularity assumption, and it fails exactly where two streamlines meet — a shock in the Eulerian chart is a fold in the
 Lagrangian one. Nothing in the physics changes at the fold; the chart does.
@@ -94,20 +94,20 @@ $$
 and the covariant derivative becomes
 
 $$
-D_\imath\tilde{Ξ}=e^{2\pi i\varsigma}\Bigl(\partial_\imath\sqrt{n}
-+2\pi i\bigl(\partial_\imath\varsigma-e A_\imath\bigr)\sqrt{n}\Bigr).
+D_{\imath}\tilde{Ξ}=e^{2\pi i\varsigma}\Bigl(\partial_{\imath}\sqrt{n}
++2\pi i\bigl(\partial_{\imath}\varsigma-e A_{\imath}\bigr)\sqrt{n}\Bigr).
 $$
 
-The combination $\partial_\imath\varsigma-e A_\imath$ is the gauge-invariant momentum, and the velocity is it divided by
+The combination $\partial_{\imath}\varsigma-e A_{\imath}$ is the gauge-invariant momentum, and the velocity is it divided by
 the mass. The connection is what makes the velocity gauge invariant: a gauge transformation shifts $\varsigma$ and
-$A_\imath$ by the same amount, and the difference does not move.
+$A_{\imath}$ by the same amount, and the difference does not move.
 
 **The gauge transformation, written out.** Take $\varsigma\mapsto\varsigma+e\chi$ and
-$A_\imath\mapsto A_\imath+\partial_\imath\chi$. Then
+$A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\chi$. Then
 
 $$
-\partial_\imath(\varsigma+e\chi)-e(A_\imath+\partial_\imath\chi)
-=\partial_\imath\varsigma-e A_\imath ,
+\partial_{\imath}(\varsigma+e\chi)-e(A_{\imath}+\partial_{\imath}\chi)
+=\partial_{\imath}\varsigma-e A_{\imath} ,
 $$
 
 so the mechanical momentum is invariant and the phase alone is not. The phase's gauge-invariant content is its gradient
@@ -168,11 +168,11 @@ $$
 
 **What is added, and why the additions are visible as additions.** Spin precession in a field is real, and it enters as the BMT transport and as the anomalous moment. Both are **non-central** insertions — that is exactly why they can write in the rotor bracket where minimal coupling cannot. **A term in the rotor bracket is a statement that the coupling is not minimal**, and the structure of the chart makes that the definition rather than a diagnosis.
 
-**The multi-fluid rule is unaffected.** The three carriers share one connection, and the connection's reach is the same in all three charts: phase and boost. That is why one density and one flow per carrier couple through the same $A_\imath$, and why the rotor is untouched in every chart at once — the multi-fluid rule is a statement about the shared connection, and the type count is what makes the sharing exact.
+**The multi-fluid rule is unaffected.** The three carriers share one connection, and the connection's reach is the same in all three charts: phase and boost. That is why one density and one flow per carrier couple through the same $A_{\imath}$, and why the rotor is untouched in every chart at once — the multi-fluid rule is a statement about the shared connection, and the type count is what makes the sharing exact.
 
 ## The Equations
 
-**The continuity equation.** $\partial_\imath j_\imath=0$ with $j_\imath=e n v_\imath$. It is the current conservation, and
+**The continuity equation.** $\partial_{\imath} j_{\imath}=0$ with $j_{\imath}=e n v_{\imath}$. It is the current conservation, and
 it is the Noether identity of the local phase. Varying the polar Lagrangian
 $\mathcal L=-(1/(2\pi))n(\partial_0\varsigma-e A_0)-n(\nabla\varsigma-e\vec A)^{2}/(2m)-nV(n)$ with respect to
 $\varsigma$ gives $\partial_0 n+\nabla\cdot(n\vec v)=0$; the covariant form is the display.
@@ -180,32 +180,32 @@ $\varsigma$ gives $\partial_0 n+\nabla\cdot(n\vec v)=0$; the covariant form is t
 **The Euler equation.** The material derivative of the velocity is the Lorentz force plus the pressure's gradient:
 
 $$
-m v_\jmath\partial_\jmath v_\imath=e F_{\imath\jmath}v_\jmath-\frac{1}{n}\partial_\imath p .
+m v_{\jmath}\partial_{\jmath} v_{\imath}=e F_{\imath\jmath}v_{\jmath}-\frac{1}{n}\partial_{\imath} p .
 $$
 
 The first term is the Lorentz force density per charge, and the second is the pressure's. The equation is the
 conservation of the stress tensor's projection along the flow. Write the perfect fluid's stress as
-$T_{\imath\jmath}=(\epsilon+p)v_\imath v_\jmath-p\,\delta_{\imath\jmath}$ and impose
-$\partial_\imath T_{\imath\jmath}=e F_{\jmath\rho}j_\rho$; projecting transverse to $v$,
+$T_{\imath\jmath}=(\epsilon+p)v_{\imath} v_{\jmath}-p\,\delta_{\imath\jmath}$ and impose
+$\partial_{\imath} T_{\imath\jmath}=e F_{\jmath\rho}j_\rho$; projecting transverse to $v$,
 
 $$
-(\epsilon+p)v_\imath\partial_\imath v_\jmath
-=\bigl(\delta_{\jmath\rho}-v_\jmath v_\rho\bigr)\bigl(e nF_{\rho\sigma}v_\sigma-\partial_\rho p\bigr),
+(\epsilon+p)v_{\imath}\partial_{\imath} v_{\jmath}
+=\bigl(\delta_{\jmath\rho}-v_{\jmath} v_\rho\bigr)\bigl(e nF_{\rho\sigma}v_\sigma-\partial_\rho p\bigr),
 $$
 
 and for cold matter $\epsilon=mn$, $p=0$, the division by $n$ returns the display. The projector is why only the
 transverse pressure gradient accelerates: the longitudinal part is absorbed into the enthalpy, and that absorption is
 the definition of $\mathfrak{p}$.
 
-**The Maxwell equation.** $\partial_\imath F_{\imath\jmath}=4\pi j_\jmath$ with the fluid's current as the source, in the unrationalized convention $\epsilon_0=1$ where $e^{2}=\alpha_u=1/861.023$ and the Coulomb potential is $e/r$. The fluid and the field are one system: the field moves the fluid and the fluid sources the field. The plasma frequency below therefore carries the explicit $4\pi$.
+**The Maxwell equation.** $\partial_{\imath} F_{\imath\jmath}=4\pi j_{\jmath}$ with the fluid's current as the source, in the unrationalized convention $\epsilon_0=1$ where $e^{2}=\alpha_u=1/861.023$ and the Coulomb potential is $e/r$. The fluid and the field are one system: the field moves the fluid and the fluid sources the field. The plasma frequency below therefore carries the explicit $4\pi$.
 
 **The four equations, side by side.**
 
 | equation | the display | what it states | the limit that flattens it |
 |---|---|---|---|
-| continuity | $\partial_\imath j_\imath=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
+| continuity | $\partial_{\imath} j_{\imath}=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
 | Euler | $m v\cdot\partial v=e F\cdot v-\partial\mathfrak{p}$ | momentum balance along the flow | neutral: $q=0$, Bernoulli |
-| Maxwell | $\partial_\imath F_{\imath\jmath}=j_\jmath$ | the field is sourced by the fluid | vacuum: $j=0$, free waves |
+| Maxwell | $\partial_{\imath} F_{\imath\jmath}=j_{\jmath}$ | the field is sourced by the fluid | vacuum: $j=0$, free waves |
 | state | $p=p(n,\epsilon)$ | the closure | dust: $p=0$ |
 
 **The vorticity, and what the field does to it.** Take the curl of the Euler equation in the Eulerian chart:
@@ -249,7 +249,7 @@ The category's content is several charged species, so the fluid is several fluid
 $j_{f\imath}=e Q_fn_fv_{f\imath}$. The species do not share a velocity: an electron and an ion at the same point have
 different velocities, and the difference is a current even when the total charge density vanishes.
 
-**One common field.** Every species couples to the same $A_\imath$ with its own charge, so the field's source is the sum
+**One common field.** Every species couples to the same $A_{\imath}$ with its own charge, so the field's source is the sum
 $\sum_fj_{f\imath}$ and the Lorentz force on each species is its own charge times the same field. The common field is what
 couples the flows; without it the multi-fluid would be several independent fluids.
 
@@ -295,7 +295,7 @@ the background's charge cancels the carrier's.
 ## What It Is Not
 
 It is not the non-relativistic limit. The non-relativistic fluid is another category's, and its equations are this
-article's expanded in $v$ with the spin added. The expansion changes the mass shell from $v_\imath v_\imath=1$ to
+article's expanded in $v$ with the spin added. The expansion changes the mass shell from $v_{\imath} v_{\imath}=1$ to
 $E=m+p^{2}/2m$ and turns the Lorentz force into its electric and magnetic pieces; it does not change the chart
 structure.
 
@@ -311,7 +311,7 @@ two phases of one field, and the corpus's two-fluid model is two fields.
 1. The charts. Three, one fluid: Eulerian, Lagrangian, polar.
 2. The density. $n=\tilde{Ξ}^{\natural}\tilde{Ξ}$; the amplitude is $\sqrt{n}$.
 3. The velocity. $(\partial\varsigma-e A)/m$, gauge invariant under $\varsigma\mapsto\varsigma+e\chi$.
-4. The current. $j_\imath=e nv_\imath$, conserved by the phase's Noether identity.
+4. The current. $j_{\imath}=e nv_{\imath}$, conserved by the phase's Noether identity.
 5. The copper density. $n=5.652\times10^{-75}$, $e n=1.924\times10^{-76}$.
 6. The copper current. $v=3.336\times10^{-12}$ gives $j=6.417\times10^{-88}$.
 7. The Euler equation. Lorentz force plus $(1/n)\partial p$; the transverse projector supplies the acceleration.
@@ -340,10 +340,10 @@ two-field model.
 | symbol | meaning |
 |---|---|
 | $n$ | the number density, $\tilde{Ξ}^{\natural}\tilde{Ξ}$ |
-| $v_\imath$ | the fluid velocity, dimensionless in these units |
+| $v_{\imath}$ | the fluid velocity, dimensionless in these units |
 | $\varsigma$ | the phase, the velocity's potential |
-| $j_\imath$ | the current, $e nv_\imath$ |
-| $\mathfrak{p}$ | the pressure per unit number density, $\partial_\imath\mathfrak{p}=(1/n)\partial_\imath p$ |
+| $j_{\imath}$ | the current, $e nv_{\imath}$ |
+| $\mathfrak{p}$ | the pressure per unit number density, $\partial_{\imath}\mathfrak{p}=(1/n)\partial_{\imath} p$ |
 | $F_{\imath\jmath}$ | the field strength |
 | $\omega_p$ | the plasma frequency |
 

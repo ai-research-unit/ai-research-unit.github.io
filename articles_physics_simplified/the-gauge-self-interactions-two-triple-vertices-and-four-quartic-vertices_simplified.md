@@ -21,7 +21,7 @@ Eight and not six because the gluon piece contributes the three-gluon and four-g
 ### 1. The gluon pair: one number squared and one number
 
 $$
-\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-g_sf_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-g_sf_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\bigr],
 $$
 
 with all momenta incoming, $g_s$ the strong coupling and $f_{abc}$ the structure constants; the colour factor is the structure constant and nothing else, and the Lorentz structure is antisymmetric under exchange of two legs, as the colour factor is.
@@ -35,7 +35,7 @@ The two coefficients are one number squared and one number: the four-gluon verte
 ### 2. The electroweak triples: one tensor structure, two coefficients, one ratio
 
 $$
-\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\bigr],
 $$
 
 and the $Z$ rule is the same with $\hat e$ replaced by $\hat g\cos\theta_W$ (with $e$ the electric charge, $g$ the weak coupling and $\theta_W$ the mixing angle), so

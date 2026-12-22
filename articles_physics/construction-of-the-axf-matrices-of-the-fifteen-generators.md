@@ -21,7 +21,7 @@ Six composites beside fifteen generators is not a contradiction, and it is why t
 $$
 L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Q\,e_{\jmath}\bigr]_{\imath},\qquad
 R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\,\tilde Q\bigr]_{\imath},
-\qquad e_\imath\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}.
+\qquad e_{\imath}\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}.
 $$
 The order is $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product is $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ is the matrix unit in that order. The scalar unit $e_t$ is the identity of the algebra, so $e_t\vec X=\vec Xe_t=\vec X$: the temporal line is the lepton line of the model, and that is the whole of the identification.
 
@@ -130,7 +130,7 @@ The construction has three steps. Step 1 names the raw material; Step 2 makes th
 
 Both families are linear in the algebra element, so the array of a general element is a combination of four arrays per side, and the eight
 $$
-L_{\mathrm{axf}}(e_\imath),\quad R_{\mathrm{axf}}(e_\jmath),\qquad \mu,\nu\in\{t,x,y,z\},
+L_{\mathrm{axf}}(e_{\imath}),\quad R_{\mathrm{axf}}(e_{\jmath}),\qquad \mu,\nu\in\{t,x,y,z\},
 $$
 are the whole input. **Six are distinct and two coincide**, because the scalar unit acts the same on both sides:
 $$
@@ -144,7 +144,7 @@ Nothing here is a frame chosen for the occasion. The eight arrays are the multip
 
 The definition of a word. A product of one left array with one right array:
 $$
-W_{\imath\jmath}:=L_{\mathrm{axf}}(e_\imath)\,R_{\mathrm{axf}}(e_\jmath).
+W_{\imath\jmath}:=L_{\mathrm{axf}}(e_{\imath})\,R_{\mathrm{axf}}(e_{\jmath}).
 $$
 **Proposition.** The sixteen $W_{\imath\jmath}$ are a basis of $M_4(\mathbb{R})$, and they are orthogonal in the trace form,
 $$
@@ -482,7 +482,7 @@ Every property in Part III is one number. Two cells or four; $2$, $12$ or $1$ un
 | $E_{jk}$ | the matrix unit in the order $(t,x,y,z)$ |
 | $A_{jk}=E_{jk}-E_{kj}$ | the real generator of the plane $\{j,k\}$, written $j<k$ |
 | $iS_{jk}=i(E_{jk}+E_{kj})$ | the imaginary generator of the same plane |
-| $W_{\imath\jmath}=\ell_\imath r_\jmath$ | a word, a signed permutation, $\operatorname{tr}(W^{\mathsf T}W')=4\delta$ |
+| $W_{\imath\jmath}=\ell_{\imath} r_{\jmath}$ | a word, a signed permutation, $\operatorname{tr}(W^{\mathsf T}W')=4\delta$ |
 | $N_{jk}=\ell_jr_k$ | the nine vector-vector words |
 | $D=\operatorname{diag}(-3,1,1,1)$ | $M_x+M_y+M_z$, the direction that carries $B-L=\tfrac13D$ |
 | $iM_j$, $j=x,y,z$ | the three diagonal generators, the symmetric frame |

@@ -25,7 +25,7 @@ The six are all the gauge self-interactions of the model. There is no colour fac
 The photon and the $Z$, each with the charged pair:
 
 $$
-\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\bigr],
 $$
 
 and the $Z$ rule is the same tensor structure with $\hat e$ replaced by $\hat g\cos\theta_W$. The ratio is
@@ -83,12 +83,12 @@ $$
 -\frac14F_{a,\imath\jmath}F_{a,\imath\jmath}-\frac14B_{\imath\jmath}B_{\imath\jmath}.
 $$
 
-Before rotation, the non-abelian curvature is $F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$. The $\epsilon_{abc}$ term generates a cubic interaction among the three $W_{a}$ and a quartic interaction from the square of the commutator. The abelian curvature $B_{\imath\jmath}$ has no self-interaction. After the neutral rotation and the definition of $W_{\pm}$, the same two terms produce the interactions of the broken mass basis. The rotation is orthogonal, so it preserves the normalisation of the kinetic terms and cannot change the total number of independent gauge self-couplings; it only distributes them among the mass eigenstates.
+Before rotation, the non-abelian curvature is $F_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$. The $\epsilon_{abc}$ term generates a cubic interaction among the three $W_{a}$ and a quartic interaction from the square of the commutator. The abelian curvature $B_{\imath\jmath}$ has no self-interaction. After the neutral rotation and the definition of $W_{\pm}$, the same two terms produce the interactions of the broken mass basis. The rotation is orthogonal, so it preserves the normalisation of the kinetic terms and cannot change the total number of independent gauge self-couplings; it only distributes them among the mass eigenstates.
 
 Consider first the triple interactions. The charged combinations $W_{\pm}$ couple to the neutral combination $W_{3}$, and $W_{3}$ is a linear combination of $A$ and $Z$:
 
 $$
-W_{3,\imath}=\cos\theta_W Z_\imath+\sin\theta_W A_\imath.
+W_{3,\imath}=\cos\theta_W Z_{\imath}+\sin\theta_W A_{\imath}.
 $$
 
 Substituting into the cubic part of $F_{a}F_{a}$ gives two triple vertices, $\gamma W_{+}W_{-}$ with strength $e=g\sin\theta_W$ and $ZW_{+}W_{-}$ with strength $\hat g\cos\theta_W$. Their ratio is $\cot\theta_W$. The tensor structure is fixed by Yang–Mills gauge invariance:

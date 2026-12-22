@@ -37,7 +37,7 @@ It is the accounting of what the loop coordinate deletes, and of nothing else.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Standing.** The field strength is $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, the invariants are
+**Standing.** The field strength is $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, the invariants are
 $S=-\tfrac14F_{\imath\jmath}F_{\imath\jmath}=\tfrac12(E^{2}-B^{2})$ and $P=-\tfrac14F_{\imath\jmath}\tilde F_{\imath\jmath}=\mathbf E\cdot\mathbf B$,
 and the critical field is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$ with $E_{\mathrm c}=cB_{\mathrm c}$.
 The coefficient is quoted for one charged species of unit charge; $n_f$ species multiply it by $n_fQ_f^{2}$.

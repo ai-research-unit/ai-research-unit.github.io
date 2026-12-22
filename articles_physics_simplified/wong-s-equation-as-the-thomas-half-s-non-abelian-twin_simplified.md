@@ -6,7 +6,7 @@
 **Claim.** Corner 3, after $\varepsilon_{\mathrm{cls}}\to0$ and $v\to0$, describes a trajectory by a colour Lorentz force plus a charge precession. The spin's precession in the same limit carries a Thomas half, $\tfrac12$, from the accelerating frame; the colour's carries none, because a colour charge defines no rest frame. The twin is structural: same shape, different coefficient, and the $\tfrac12$ and the $C_A/C_F$ ratio cannot be swapped.
 
 $$
-\boxed{\;\frac{dp_{\imath}}{d\tau}=g_sT_{a}F_{a,\imath\jmath}u_\jmath,\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{abc}u_{\imath} A_{b,\imath} Q_{c};
+\boxed{\;\frac{dp_{\imath}}{d\tau}=g_sT_{a}F_{a,\imath\jmath}u_{\jmath},\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{abc}u_{\imath} A_{b,\imath} Q_{c};
 \qquad \omega_{\text{colour}}=g_sB,\quad \omega_{\text{spin}}\sim\frac{g_sB}{2m}\;}
 $$
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

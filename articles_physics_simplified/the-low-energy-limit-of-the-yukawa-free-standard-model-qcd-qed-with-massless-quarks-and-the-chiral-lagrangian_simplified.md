@@ -24,13 +24,13 @@ No $\eta'$ Goldstone; it is massive through the anomaly. There is no Gell-Mannâ€
 $$
 \boxed{\;
 \mathcal L_{\mathrm{low}}=\mathcal L_{\mathrm{QCD+QED}}(m_q=m_\ell=0)
-+\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\imath U^\dagger\partial_{\imath} U)+\mathcal L_{\mathrm{WZW}}+\cdots,
++\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)+\mathcal L_{\mathrm{WZW}}+\cdots,
 \qquad U=e^{2i\boldsymbol{\pi}/f_\pi}.\;}
 $$
 
 ## Additional Review Points
 
-- The low-energy Lagrangian is $\mathcal L_{\mathrm{low}}=\mathcal L_{\mathrm{QCD+QED}}(m_q=m_\ell=0)+\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\imath U^\dagger\partial_{\imath} U)+\mathcal L_{\mathrm{WZW}}+\cdots$.
+- The low-energy Lagrangian is $\mathcal L_{\mathrm{low}}=\mathcal L_{\mathrm{QCD+QED}}(m_q=m_\ell=0)+\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)+\mathcal L_{\mathrm{WZW}}+\cdots$.
 - There are $35$ massless Goldstone bosons from the breaking $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$; the singlet axial meson is massive through the anomaly.
 - The theory contains six massless quark flavours, three massless charged leptons, eight gluons and one photon at the QCD+QED level before confinement.
 - The WZW term reproduces the anomaly and the Goldstoneâ€“photon interactions, including the $\pi_{0}\to\gamma\gamma$ amplitude in the massless limit.
@@ -38,7 +38,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Integrate out $W_{\pm},Z$ and the Higgs at the electroweak scale to obtain the Fermi theory plus massless QCD+QED. Below the QCD scale, confinement and spontaneous chiral symmetry breaking of the six massless quarks produce the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$. Write the leading chiral Lagrangian $\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\imath U^\dagger\partial_{\imath} U)$ for the $35$ Goldstones, with $U\in\mathrm{SU}(6)$ and the WZW term encoding the anomaly. The quarks and gluons are confined into colour-singlet hadrons; the Goldstones are massless, while the other hadrons have masses of order $\Lambda_{\mathrm{QCD}}$. The massless charged leptons and the photon remain in the low-energy theory; the neutrinos interact only through the Fermi operators. The theta angle is removed by chiral rephasing because the quarks are massless, so no strong CP phase appears in the chiral Lagrangian.
+**Derivation snapshot.** Integrate out $W_{\pm},Z$ and the Higgs at the electroweak scale to obtain the Fermi theory plus massless QCD+QED. Below the QCD scale, confinement and spontaneous chiral symmetry breaking of the six massless quarks produce the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$. Write the leading chiral Lagrangian $\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)$ for the $35$ Goldstones, with $U\in\mathrm{SU}(6)$ and the WZW term encoding the anomaly. The quarks and gluons are confined into colour-singlet hadrons; the Goldstones are massless, while the other hadrons have masses of order $\Lambda_{\mathrm{QCD}}$. The massless charged leptons and the photon remain in the low-energy theory; the neutrinos interact only through the Fermi operators. The theta angle is removed by chiral rephasing because the quarks are massless, so no strong CP phase appears in the chiral Lagrangian.
 
 **Counting check.** The low-energy parameters are $g_s,e$ and the pion decay constant $f_\pi$ plus higher chiral coefficients; no fermion masses, CKM angles or theta angle appear. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

@@ -27,8 +27,8 @@ Before breaking: four massless vectors carry $4\times2=8$ polarisations and the 
 
 | Field | Mass | Polarizations | Charge |
 |---|---:|---:|---:|
-| $A_\imath$ | $0$ | $2$ | $0$ |
-| $Z_\imath$ | $M_Z$ | $3$ | $0$ |
+| $A_{\imath}$ | $0$ | $2$ | $0$ |
+| $Z_{\imath}$ | $M_Z$ | $3$ | $0$ |
 | $W_{+,\imath}$ | $M_W$ | $3$ | $+1$ |
 | $W_{-,\imath}$ | $M_W$ | $3$ | $-1$ |
 
@@ -86,10 +86,10 @@ $$
 have mass $M_W=\hat g\,v/2$. The neutral combinations are rotated by
 
 $$
-\begin{pmatrix}Z_\imath\\ A_\imath\end{pmatrix}
+\begin{pmatrix}Z_{\imath}\\ A_{\imath}\end{pmatrix}
 =
 \begin{pmatrix}\cos\theta_W & -\sin\theta_W\\ \sin\theta_W & \cos\theta_W\end{pmatrix}
-\begin{pmatrix}W_{3,\imath}\\ B_\imath\end{pmatrix},
+\begin{pmatrix}W_{3,\imath}\\ B_{\imath}\end{pmatrix},
 \qquad
 \tan\theta_W=\frac{g_{\mathrm Y}}{g},
 $$
@@ -102,7 +102,7 @@ A massless vector in four dimensions has two physical polarisations because the 
 
 The three Goldstones account for the three longitudinal polarisations gained by the massive vectors. In the high-energy limit $E\gg M_W$, the longitudinal polarisation vector of a massive vector behaves as $\epsilon_{L,\imath}(p)\simeq p_{\imath}/M_W+\cdots$; the Goldstone equivalence theorem relates the amplitude with external longitudinal vectors to the amplitude with external Goldstone fields. This is why the scalar doublet has four real components before breaking and why only one physical scalar remains after breaking: three scalar components are absorbed, one stays. The count is not a bookkeeping convention; it is the matching of physical polarisations across the phase transition.
 
-The photon masslessness is protected by the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ and by the vacuum alignment $QH_0=0$. In the neutral mass matrix the determinant is proportional to $g^2g_{\mathrm Y}^2-g^2g_{\mathrm Y}^2=0$, so one eigenvalue is exactly zero for any $g,g_{\mathrm Y}$ and any $v$. The massless eigenvector is $A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath$, and its coupling to the charged $W_{\pm}$ is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. No spin-half field is needed to protect the photon mass; the protection is the residual gauge symmetry of the scalar vacuum.
+The photon masslessness is protected by the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ and by the vacuum alignment $QH_0=0$. In the neutral mass matrix the determinant is proportional to $g^2g_{\mathrm Y}^2-g^2g_{\mathrm Y}^2=0$, so one eigenvalue is exactly zero for any $g,g_{\mathrm Y}$ and any $v$. The massless eigenvector is $A_{\imath}=\sin\theta_W W_{3,\imath}+\cos\theta_W B_{\imath}$, and its coupling to the charged $W_{\pm}$ is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. No spin-half field is needed to protect the photon mass; the protection is the residual gauge symmetry of the scalar vacuum.
 
 ## What Is Physical Content and What Is Bookkeeping
 
@@ -144,7 +144,7 @@ The degree-of-freedom count is $12$ before and $12$ after. The model contains no
 
 | Symbol | Meaning |
 |---|---|
-| $A_\imath$, $Z_\imath$, $W_{\pm,\imath}$ | Broken-basis vectors |
+| $A_{\imath}$, $Z_{\imath}$, $W_{\pm,\imath}$ | Broken-basis vectors |
 | $H$ | Complex scalar doublet |
 | $h$ | Physical scalar |
 | $\xi_\pm$, $\xi_0$ | Goldstone fields |

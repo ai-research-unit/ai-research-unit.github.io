@@ -16,7 +16,7 @@
 Write the bare fields as
 $$
 G_{a,0\imath}=Z_G^{1/2}G_{a,\imath},\qquad
-A_{0\imath}=Z_A^{1/2}A_\imath,\qquad
+A_{0\imath}=Z_A^{1/2}A_{\imath},\qquad
 q_{f0}=Z_{q_f}^{1/2}q_f,\qquad
 \ell_{\alpha0}=Z_{\ell_\alpha}^{1/2}\ell_\alpha,\qquad
 c_{a,0}=Z_c^{1/2}c_{a},\qquad
@@ -45,7 +45,7 @@ $$
 \delta\mathcal L=
 -\frac14\delta Z_G\,G_{a,\imath\jmath}G_{a,\imath\jmath}
 -\frac14\delta Z_A\,F_{\imath\jmath}F_{\imath\jmath}
-+\sum_f\sum_\imath\varepsilon_\imath\bar q_f\,i\mathbf{g}_\imath\delta Z_{q_f}\,D_\imath q_f+\cdots
++\sum_f\sum_{\imath}\varepsilon_{\imath}\bar q_f\,i\mathbf{g}_{\imath}\delta Z_{q_f}\,D_{\imath} q_f+\cdots
 $$
 Equivalently, in terms of the standard renormalisation constants,
 $$

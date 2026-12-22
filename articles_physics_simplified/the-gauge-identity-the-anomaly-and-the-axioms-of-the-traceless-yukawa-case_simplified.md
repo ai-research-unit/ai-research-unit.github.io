@@ -22,7 +22,7 @@ so deleting one singlet cannot break a symmetry the other singlet preserved. No 
 $$
 k_{\imath}\Gamma_{\imath}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
 \qquad
-S_{F}^{-1}=y\Xi_{0}-\sum_\imath p_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}.
+S_{F}^{-1}=y\Xi_{0}-\sum_{\imath} p_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}.
 $$
 
 The mass term cancels in the difference. For the scalar's identity, $[t_{a},\Xi_{0}]=[t_{a},\Xi]$, so both sides are the parent's with the trace direction absent.

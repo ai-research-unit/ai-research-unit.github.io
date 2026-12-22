@@ -22,9 +22,9 @@ Why the distinction between forty-seven and forty-nine matters. A vector mass te
 
 ## Two Field Spaces and One Function
 
-**Before the rotation.** Eight gluons, four electroweak connections $W_{a,\imath}$ and $B_\imath$, a complex doublet with four real components, and the forty-five Weyl fields. Sixteen bosonic fields: twelve vector and four scalar.
+**Before the rotation.** Eight gluons, four electroweak connections $W_{a,\imath}$ and $B_{\imath}$, a complex doublet with four real components, and the forty-five Weyl fields. Sixteen bosonic fields: twelve vector and four scalar.
 
-**After the rotation.** Eight gluons, $A_\imath$, $Z_\imath$, $W_{\pm,\imath}$, one scalar $h$, and the same forty-five Weyl fields. Thirteen bosonic fields: twelve vector and one scalar.
+**After the rotation.** Eight gluons, $A_{\imath}$, $Z_{\imath}$, $W_{\pm,\imath}$, one scalar $h$, and the same forty-five Weyl fields. Thirteen bosonic fields: twelve vector and one scalar.
 
 The count that is conserved is the degree-of-freedom count. Before, twelve massless vectors carry two polarisations each and the four scalars carry one each: $24+4=28$. After, the eight gluons and the photon carry two each, the three massive vectors carry three each, and the scalar carries one: $16+2+9+1=28$. The field count drops by three and the degree-of-freedom count does not change, because each missing scalar has become the third polarisation of one vector.
 
@@ -36,10 +36,10 @@ Everything with an ancestor comes from one of six terms.
 
 | # | Ancestor term | What it is | Rows in the forty-seven |
 |---|---|---|---|
-| A | $-\tfrac14\sum_{a}\sum_\imath\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$ | the gluon curvature | $1$ |
-| B | $-\tfrac14\sum_{a}\sum_\imath\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14\sum_{\imath\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath} B_{\imath\jmath}$ | the electroweak curvatures | $3$ |
-| C | $-\sum_\imath(D_\imath H)^\dagger(D_\imath H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ | the scalar | $8$ |
-| D | $-\bar{\tilde\Xi}\sum_\imath\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\tilde\Xi$ over twelve species | the fermion kinetic term | $17$ |
+| A | $-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$ | the gluon curvature | $1$ |
+| B | $-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14\sum_{\imath\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath} B_{\imath\jmath}$ | the electroweak curvatures | $3$ |
+| C | $-\sum_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ | the scalar | $8$ |
+| D | $-\bar{\tilde\Xi}\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\tilde\Xi$ over twelve species | the fermion kinetic term | $17$ |
 | E | $-\bar QHY_dd-\bar Q\tilde\omicron_{\mathrm{hgs}}Y_{uu}-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
 | — | $\theta_{\mathrm{QCD}}G\tilde G$ | the topological term | $0$ |
 
@@ -115,7 +115,7 @@ Two rows are not in this table. The $W$ mass and the $Z$ mass are rows of the br
 
 ## The Two Rows With No Ancestor Term
 
-A vector mass is not an invariant. A term $M_V^2V_\imath V_\imath$ with a fixed $M_V$ is not invariant under the gauge transformation that the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $\hat g^2v^2/4$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
+A vector mass is not an invariant. A term $M_V^2V_{\imath} V_{\imath}$ with a fixed $M_V$ is not invariant under the gauge transformation that the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $\hat g^2v^2/4$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
 
 So the ancestor is the vacuum and not a term. This is the precise content of the phrase *Proca as the representative of the condensate*: the two rows are the only ones whose existence depends on the value of the scalar field rather than on the field content and the symmetries. [The Two Vector Masses](the-two-vector-masses-proca-as-the-representative-of-the-condensate.html) makes the same point from the Proca side.
 
@@ -123,7 +123,7 @@ So the ancestor is the vacuum and not a term. This is the precise content of the
 
 ## The Three Goldstones
 
-Where they are, in the general gauge. Expanding around a general direction, $H=(G_{+}/\sqrt2,\,(v+h+iG_{0})/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\imath G_{+}W_{-,\imath}$ and $M_Z\partial_\imath G_{0}Z_\imath$. Those mixing terms are what the longitudinal polarisation is made of.
+Where they are, in the general gauge. Expanding around a general direction, $H=(G_{+}/\sqrt2,\,(v+h+iG_{0})/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_{\imath} G_{+}W_{-,\imath}$ and $M_Z\partial_{\imath} G_{0}Z_{\imath}$. Those mixing terms are what the longitudinal polarisation is made of.
 
 Where they are, in unitary gauge. The choice $G_{\pm}=G_{0}=0$ removes them and the mixing terms with them. The three fields leave the content and their degrees of freedom appear as the third polarisation of $W_{+}$, $W_{-}$ and $Z$. Nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
 
@@ -154,7 +154,7 @@ $$
 The couplings that are not masses. The two $hVV$ rows are fixed by the same expansion:
 
 $$
-\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+,\imath} W_{-,\imath}-\frac{M_Z^2}{v}\,h\,Z_\imath Z_\imath ,
+\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+,\imath} W_{-,\imath}-\frac{M_Z^2}{v}\,h\,Z_{\imath} Z_{\imath} ,
 $$
 
 so the coefficient of $hW_{+}W_{-}$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.

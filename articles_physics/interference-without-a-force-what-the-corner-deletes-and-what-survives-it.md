@@ -108,7 +108,7 @@ short-wavelength corner truncates it at the ray.
 **The continuity equation.** The free density's $U(1)$ symmetry gives
 
 $$
-\partial_\imath j_\imath=0,\qquad j_\imath=i(\xi^{*}\partial_\imath\xi-\xi\partial_\imath\xi^{*}),
+\partial_{\imath} j_{\imath}=0,\qquad j_{\imath}=i(\xi^{*}\partial_{\imath}\xi-\xi\partial_{\imath}\xi^{*}),
 $$
 
 and the intensity transport is this conservation law along the ray. The corner keeps it exactly: the ray tube's

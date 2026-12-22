@@ -16,7 +16,7 @@
 $$
 \mathcal L_{\mathrm{QED}}
 =-\frac14F_{\imath\jmath}F_{\imath\jmath}
-+\sum_{i=1}^{9}\bar\psi_i\left(\mathbf D_\partial-eQ_i\sum_\imath\varepsilon_\imath\mathbf{g}_\imath A_\imath-m_i\right)\psi_i,
++\sum_{i=1}^{9}\bar\psi_i\left(\mathbf D_\partial-eQ_i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} A_{\imath}-m_i\right)\psi_i,
 $$
 with the charges
 $$
@@ -45,9 +45,9 @@ The parent QCD+QED category uses $N_c=3$; both readings are explicitly recorded 
 
 **Photon self-energy.** By the abelian Ward identity,
 $$
-k_\imath\Gamma_{\imath,i}(p+k,p)=eQ_i\left[S_i^{-1}(p+k)-S_i^{-1}(p)\right],
+k_{\imath}\Gamma_{\imath,i}(p+k,p)=eQ_i\left[S_i^{-1}(p+k)-S_i^{-1}(p)\right],
 \qquad
-k_\imath\Pi_{\imath\jmath}(k)=0,
+k_{\imath}\Pi_{\imath\jmath}(k)=0,
 $$
 so the photon remains massless and the self-energy is transverse.
 
@@ -91,7 +91,7 @@ $$
 
 **Charge sum.** With $N_c=3$: $5+3=8$, $b_{\mathrm{em}}=\tfrac{32}{3}$. With $N_c=1$: $\tfrac53+3=\tfrac{14}{3}$, $b_{\mathrm{em}}=\tfrac{56}{9}$. Both follow from $\tfrac43\sum N_cQ_\psi^2$.
 
-**Ward identity.** $k_\imath\Pi_{\imath\jmath}=0$; photon massless; vertex renormalisation tied to fermion field renormalisation.
+**Ward identity.** $k_{\imath}\Pi_{\imath\jmath}=0$; photon massless; vertex renormalisation tied to fermion field renormalisation.
 
 **Beta sign.** $b_{\mathrm{em}}>0$: screening; $2\pi\alpha_u$ grows at high $\mu$.
 
@@ -117,7 +117,7 @@ The effective-theory logic is the same in every corner: match, run, and expand. 
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The Lagrangian is $\mathcal L_{\mathrm{QED}}=-\tfrac14F_{\imath\jmath}F_{\imath\jmath}+\sum_\psi\bar\psi(\mathbf D-m_\psi)\psi$ with $D_\imath=\partial_\imath-ieQ_\psi A_\imath$, summed over six quark flavours and three charged leptons. The photon self-energy is transverse by the Ward identity, so no photon mass is generated and electric charge renormalisation is universal; the beta function is $\beta(e)=+b_{\mathrm{em}}e^3/(16\pi^2)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_fQ_f^2+\sum_\alpha Q_\alpha^{2}]$ where $N_c=3$ is the multiplicity of the quark colour index, which here is a global degeneracy rather than a gauge interaction. The running coupling increases with scale, so the theory has a Landau pole in the one-loop extrapolation but is infrared-free; there is no confinement because there is no colour gauge field, and coloured quark labels are not confined if retained. The axial anomaly exists from the fermion triangle diagrams with two photon insertions; the abelian $F\tilde F$ term is a total derivative and there is no theta parameter because the abelian instanton number is absent in four-dimensional flat spacetime. Below the electron mass the electron is integrated out, producing the Euler–Heisenberg effective Lagrangian; below the other lepton thresholds similar terms appear. The article keeps the photon, charges, and nine masses as the complete physical input and notes that colour multiplicity enters loops but not asymptotic confinement.
+The Lagrangian is $\mathcal L_{\mathrm{QED}}=-\tfrac14F_{\imath\jmath}F_{\imath\jmath}+\sum_\psi\bar\psi(\mathbf D-m_\psi)\psi$ with $D_{\imath}=\partial_{\imath}-ieQ_\psi A_{\imath}$, summed over six quark flavours and three charged leptons. The photon self-energy is transverse by the Ward identity, so no photon mass is generated and electric charge renormalisation is universal; the beta function is $\beta(e)=+b_{\mathrm{em}}e^3/(16\pi^2)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_fQ_f^2+\sum_\alpha Q_\alpha^{2}]$ where $N_c=3$ is the multiplicity of the quark colour index, which here is a global degeneracy rather than a gauge interaction. The running coupling increases with scale, so the theory has a Landau pole in the one-loop extrapolation but is infrared-free; there is no confinement because there is no colour gauge field, and coloured quark labels are not confined if retained. The axial anomaly exists from the fermion triangle diagrams with two photon insertions; the abelian $F\tilde F$ term is a total derivative and there is no theta parameter because the abelian instanton number is absent in four-dimensional flat spacetime. Below the electron mass the electron is integrated out, producing the Euler–Heisenberg effective Lagrangian; below the other lepton thresholds similar terms appear. The article keeps the photon, charges, and nine masses as the complete physical input and notes that colour multiplicity enters loops but not asymptotic confinement.
 
 ### Consistency Audit
 

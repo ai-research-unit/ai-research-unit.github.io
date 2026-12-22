@@ -9,7 +9,7 @@
 **Claim.** The list has two pieces in which the scalar multiplies a pair of vectors,
 
 $$
-\mathcal{L}_{hVV}=-\frac{\hat g^2 v}{2}\,h\,W_{+,\imath}W_{-,\imath}-\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v}{4}\,h\,Z_\imath Z_\imath,
+\mathcal{L}_{hVV}=-\frac{\hat g^2 v}{2}\,h\,W_{+,\imath}W_{-,\imath}-\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v}{4}\,h\,Z_{\imath} Z_{\imath},
 $$
 
 with coefficients $2M_W^2/v$ and $M_Z^2/v$, and no $hAA$ piece and no $h\gamma Z$ piece at tree level:
@@ -29,13 +29,13 @@ This is the one place in the category where a normalisation convention creates a
 The scalar kinetic term in the unitary chart,
 
 $$
--\sum_\imath(D_\imath H)^\dagger(D_\imath H)\supset-\frac{(v+h)^2}{8}\Bigl[\hat g^2(W_1^2+W_2^2)+(\hat gW_3-\hat g_{\mathrm Y}B)^2\Bigr],
+-\sum_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)\supset-\frac{(v+h)^2}{8}\Bigl[\hat g^2(W_1^2+W_2^2)+(\hat gW_3-\hat g_{\mathrm Y}B)^2\Bigr],
 $$
 
 with the linear level of the square, writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
 
 $$
--\frac{vh}{4}\Bigl[2\hat g^2W_{+,\imath}W_{-,\imath}+(\hat g^2+\hat g_{\mathrm Y}^2)Z_\imath Z_\imath\Bigr],
+-\frac{vh}{4}\Bigl[2\hat g^2W_{+,\imath}W_{-,\imath}+(\hat g^2+\hat g_{\mathrm Y}^2)Z_{\imath} Z_{\imath}\Bigr],
 $$
 
 where $W_1^2+W_2^2=2W_+W_-$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.
@@ -48,7 +48,7 @@ $$
 
 ### 2. The convention that creates the appearance of a discrepancy
 
-For a real field the vertex from $\frac12c\,hZ_\imath Z_\jmath$ is $ic\,\delta_{\imath\jmath}$, and the vertex from $c'\,hZ_\imath Z_\jmath$ is $2ic'\delta_{\imath\jmath}$ — so the same Lagrangian term carries a coupling differing by a factor of two between the two conventions.
+For a real field the vertex from $\frac12c\,hZ_{\imath} Z_{\jmath}$ is $ic\,\delta_{\imath\jmath}$, and the vertex from $c'\,hZ_{\imath} Z_{\jmath}$ is $2ic'\delta_{\imath\jmath}$ — so the same Lagrangian term carries a coupling differing by a factor of two between the two conventions.
 
 | Reading | $hW_{+}W_-$ | $hZZ$ |
 |---|---|---|
@@ -61,7 +61,7 @@ In units of $M^2/v$ the two coefficients are $2$ and $1$, and that factor of two
 
 ### 3. Why the photon does not appear
 
-The charge of the vacuum is zero: the combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$, while the photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, whose direction the mass matrix has as its null direction — a term $hA_\imath A_\imath$ would require the vacuum to carry charge, which it does not.
+The charge of the vacuum is zero: the combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$, while the photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, whose direction the mass matrix has as its null direction — a term $hA_{\imath} A_{\imath}$ would require the vacuum to carry charge, which it does not.
 
 No $h\gamma Z$ either: the neutral mass matrix is rank one, the outer product of one vector with itself, and a rank-one matrix has no off-diagonal term between its eigenvector and its null direction, so the mixed piece is absent for the same reason the photon mass is. What this predicts: the $h\gamma\gamma$ and $h\gamma Z$ vertices exist at one loop and not at tree level — the tree-level zeros are pieces of the list, while the loop-induced vertices are not, because the list is the tree-level Lagrangian.
 

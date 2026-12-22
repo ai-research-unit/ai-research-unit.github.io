@@ -93,10 +93,10 @@ The singlet is not an absent gluon but a different particle: it is abelian with 
 
 ### 5. The labels are coordinates here too
 
-The connection is still $A_\imath=\sum_a\varepsilon_aA_{a,\imath}t_a$, the index is still a coordinate, and a local transformation still rotates the components:
+The connection is still $A_{\imath}=\sum_a\varepsilon_aA_{a,\imath}t_a$, the index is still a coordinate, and a local transformation still rotates the components:
 
 $$
-A_\imath\longmapsto UA_\imath U^{\dagger}+\tfrac{i}{g_3}U\partial_\imath U^{\dagger},\qquad \sum_aA_{a,\imath}\longmapsto\sum_bR_{ab}A_{b,\imath}+\text{inhomogeneous},
+A_{\imath}\longmapsto UA_{\imath} U^{\dagger}+\tfrac{i}{g_3}U\partial_{\imath} U^{\dagger},\qquad \sum_aA_{a,\imath}\longmapsto\sum_bR_{ab}A_{b,\imath}+\text{inhomogeneous},
 $$
 
 so a field carrying $r\bar g$ in one representative carries a combination of all eight in another; the label is a coordinate on the adjoint, and a coordinate that a symmetry rotates away is not a property of a particle. What changed at $M_{\mathrm{VR}}$ is not the status of the label but the status of the group: the map became a map of something.

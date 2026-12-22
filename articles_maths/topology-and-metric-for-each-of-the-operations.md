@@ -66,10 +66,10 @@ for $F=B,N,H,K$; hence each involution is an isometry of $\mathbb{B}_{\mathrm{re
 
 | form | the level set | shape |
 |---|---|---|
-| $\langle\cdot,\cdot\rangle$ | $\langle \breve Q\rangle=1$, that is $q_t^{2} - {q'_t}^{2} + q'_r^{2} - {-q_r}^{2} + 2i(q_tq'_t - q'_rq_r) = 1$ | a complex quadric of real dimension two |
+| $\langle\cdot,\cdot\rangle$ | $\langle \breve Q\rangle=1$, that is $q_t^{2} - {q'_t}^{2} + q'_r{}^{2} - {-q_r}^{2} + 2i(q_tq'_t - q'_rq_r) = 1$ | a complex quadric of real dimension two |
 | $\langle\cdot\rangle_{\mathrm{ts}}$ | $\langle \breve Q\rangle_{\mathrm{ts}}=1$, that is $Q_+Q_-=1$ | a real hyperboloid, the unit set of the invertibility criterion |
-| $\langle\cdot\rangle_{*}$ | $\langle \breve Q\rangle_{*}=1$, that is $q_t^{2} + {q'_t}^{2} - q'_r^{2} - {-q_r}^{2} = 1$ | a one-sheeted hyperboloid of inertia $(2,2)$ |
-| $\langle\cdot\rangle_{\mathrm{ts}*}$ | $\langle \breve Q\rangle_{\mathrm{ts}*}=1$, that is $q_t^{2} + {q'_t}^{2} + q'_r^{2} + {-q_r}^{2} = 1$ | the Euclidean sphere $S^{3}$ |
+| $\langle\cdot\rangle_{*}$ | $\langle \breve Q\rangle_{*}=1$, that is $q_t^{2} + {q'_t}^{2} - q'_r{}^{2} - {-q_r}^{2} = 1$ | a one-sheeted hyperboloid of inertia $(2,2)$ |
+| $\langle\cdot\rangle_{\mathrm{ts}*}$ | $\langle \breve Q\rangle_{\mathrm{ts}*}=1$, that is $q_t^{2} + {q'_t}^{2} + q'_r{}^{2} + {-q_r}^{2} = 1$ | the Euclidean sphere $S^{3}$ |
 
 **Theorem (the unit sets).** The level sets are the unit sets of the four products relative to their norms, by the $*$-unitary convention; the level set of $\langle\cdot\rangle_{\mathrm{ts}*}$ is the compact sphere $S^{3}$, that of $\langle\cdot\rangle_{\mathrm{ts}}$ is the non-compact hyperboloid of the invertibles, and the level sets of $\langle\cdot\rangle$ and $\langle\cdot\rangle_{*}$ are the complex quadric and the indefinite hyperboloid.
 

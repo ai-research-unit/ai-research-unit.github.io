@@ -14,7 +14,7 @@ Standing: standard classical colour dynamics, transcribed. The framework supplie
 ### 1. The first equation is a force, the second a precession
 
 $$
-m\frac{du_{\imath}}{d\tau}=g_{s}\sum_{a}\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}Q_{a}u_{\jmath},
+m\frac{du_{\imath}}{d\tau}=g_{s}\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}Q_{a}u_{\jmath},
 \qquad
 \frac{dQ_{a}}{d\tau}=-g_{s}\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath}u_{\imath}A_{b,\imath}Q_{c}.
 $$

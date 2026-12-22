@@ -26,7 +26,7 @@ $$
 
 The first is a statement about the vacuum: the $hVV$ rows come from $(v+h)^2$, and the combination that multiplies $h$ is the one with a vacuum expectation value, the photon being orthogonal to it, so no $hAA$ term appears at any order in the tree expansion.
 
-The second is a statement about colour: the gluon couples to colour and nothing else, so the tree-level scalar coupling cannot reach it and there is no $hgg$ vertex in the expansion of $|D_\imath H|^2$ — at one loop the top quark, carrying both colour and a Yukawa coupling, connects the two. The third is a statement about the rotation: $hZ\gamma$ would need the photon to couple to the scalar, which at tree level it does not; the loop generates it because the particles running inside carry both $Q$ and $T_3$, and the two couplings do not cancel in the $Z\gamma$ channel as they do in the $\gamma\gamma$ channel.
+The second is a statement about colour: the gluon couples to colour and nothing else, so the tree-level scalar coupling cannot reach it and there is no $hgg$ vertex in the expansion of $|D_{\imath} H|^2$ — at one loop the top quark, carrying both colour and a Yukawa coupling, connects the two. The third is a statement about the rotation: $hZ\gamma$ would need the photon to couple to the scalar, which at tree level it does not; the loop generates it because the particles running inside carry both $Q$ and $T_3$, and the two couplings do not cancel in the $Z\gamma$ channel as they do in the $\gamma\gamma$ channel.
 
 ### 2. What the loops give
 

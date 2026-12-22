@@ -12,18 +12,18 @@
 The array of an operator is read by columns, the $j$-th column being the product with the $j$-th unit:
 
 $$
-L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Qe_{\jmath}\bigr]_{\imath},\qquad R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\tilde Q\bigr]_{\imath},\qquad e_\imath\in\{e_t,\vec e_x,\vec e_y,\vec e_z\},
+L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Qe_{\jmath}\bigr]_{\imath},\qquad R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\tilde Q\bigr]_{\imath},\qquad e_{\imath}\in\{e_t,\vec e_x,\vec e_y,\vec e_z\},
 $$
 
 with the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ the matrix unit; the scalar unit $e_t$ is the identity, so the temporal line is the lepton line of the model. $L$ and $R$ name the side of the multiplication in the algebra and not a chirality: the six arrays they index are a real basis of $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, no fermion chirality is assigned to a side, and the chirality assignment is a declaration made below $M_{\mathrm{VR}}$.
 
-Both families are linear in the algebra element, so the eight $L_{\mathrm{axf}}(e_\imath)$, $R_{\mathrm{axf}}(e_\jmath)$ are the whole input; six are distinct and two coincide, because $L_{\mathrm{axf}}(e_t)=R_{\mathrm{axf}}(e_t)=\mathrm{I}_4$. The six distinct ones — $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$ — are each a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\imath t}$, and $\mathrm{I}_4$ is the degenerate member of the same family, one signed permutation with no transpositions; nothing here is a frame chosen for the occasion — the eight arrays are the multiplication table read twice, once from each side.
+Both families are linear in the algebra element, so the eight $L_{\mathrm{axf}}(e_{\imath})$, $R_{\mathrm{axf}}(e_{\jmath})$ are the whole input; six are distinct and two coincide, because $L_{\mathrm{axf}}(e_t)=R_{\mathrm{axf}}(e_t)=\mathrm{I}_4$. The six distinct ones — $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$ — are each a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\imath t}$, and $\mathrm{I}_4$ is the degenerate member of the same family, one signed permutation with no transpositions; nothing here is a frame chosen for the occasion — the eight arrays are the multiplication table read twice, once from each side.
 
 The six halved arrays $T_{L,a}:=\tfrac12L_{\mathrm{axf}}(\vec e_a)$, $T_{R,a}:=\tfrac12R_{\mathrm{axf}}(\vec e_a)$ are not generators of the model: they are the six planes of $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen with rank two, adding no direction to it, printed first because they are the input of the construction — the raw arrays $\ell_a,r_a$ are twice them.
 
 ### 2. Step 2: sixteen words, one deleted, nine multiplied by $i$
 
-A word is a product of one left array with one right array, $W_{\imath\jmath}:=L_{\mathrm{axf}}(e_\imath)R_{\mathrm{axf}}(e_\jmath)$; the sixteen are a basis of $M_4(\mathbb{R})$, orthogonal in the trace form, $\operatorname{tr}(W_{\imath\jmath}^{\mathsf{T}}W_{\imath'\jmath'})=4\delta_{\imath\imath'}\delta_{\jmath\jmath'}$, both checks recomputed: $256$ pairs, $256$ hits.
+A word is a product of one left array with one right array, $W_{\imath\jmath}:=L_{\mathrm{axf}}(e_{\imath})R_{\mathrm{axf}}(e_{\jmath})$; the sixteen are a basis of $M_4(\mathbb{R})$, orthogonal in the trace form, $\operatorname{tr}(W_{\imath\jmath}^{\mathsf{T}}W_{\imath'\jmath'})=4\delta_{\imath\imath'}\delta_{\jmath\jmath'}$, both checks recomputed: $256$ pairs, $256$ hits.
 
 The six with one scalar index are the raw arrays again, $W_{ta}=r_a$ and $W_{at}=\ell_a$, real antisymmetric and therefore anti-Hermitian as they stand; the nine with both indices vector are real symmetric, so they need the factor $i$ and nothing else, $iN_{jk}:=iW_{jk}=i\ell_jr_k$. Why the factor $i$ is forced and not chosen: every generator of $\mathfrak{su}(4)$ is anti-Hermitian, a real antisymmetric array is already anti-Hermitian, and a real symmetric one is Hermitian and must be multiplied by $i$ — the split $6+9$ is the count of scalar indices, and the $i$ is the sign of the nine.
 
@@ -92,7 +92,7 @@ Read $32$ off the eigenvalues: $32=2\times4^2$, and $4=1-(-3)$ is a diagonal ent
 ## Five-Sentence Summary
 
 1. Six arrays — the axis-free left and right multiplication arrays of the three vector units, with two coincident identities making eight — are the whole raw material, and the six halved ones are the planes of $\mathfrak{so}(4)$, not generators.
-2. The sixteen words $W_{\imath\jmath}=L(e_\imath)R(e_\jmath)$ are an orthogonal basis of $M_4(\mathbb{R})$ with $\operatorname{tr}(W^{\mathsf{T}}W)=4$, and deleting the single word that carries the trace, $W_{tt}=\mathrm{I}_4$, leaves fifteen, of which the six antisymmetric need nothing and the nine symmetric need the factor $i$.
+2. The sixteen words $W_{\imath\jmath}=L(e_{\imath})R(e_{\jmath})$ are an orthogonal basis of $M_4(\mathbb{R})$ with $\operatorname{tr}(W^{\mathsf{T}}W)=4$, and deleting the single word that carries the trace, $W_{tt}=\mathrm{I}_4$, leaves fifteen, of which the six antisymmetric need nothing and the nine symmetric need the factor $i$.
 3. Halving and differencing the six index pairs turns two four-cell words into two two-cell arrays each, giving twelve plane arrays plus three diagonals — $6\times2+3=15$ — the basis in which the adjoint mass matrix reads as its six entries.
 4. The fifteen all have entries in $\{0,\pm1,\pm i\}$ and norm two, the trace direction has norm twelve and is not among them, and one array per generator carries one boson: six leptoquarks at $32v^2$ and nine massless.
 5. The mass comes from $\Xi_0=vD$ with $D=\operatorname{diag}(-3,1,1,1)$, giving $2v^2(\lambda_j-\lambda_k)^2$ and $32=2\times4^2$, and the arrays neither boost, nor identify the carrier with spacetime, nor fix the coupling.

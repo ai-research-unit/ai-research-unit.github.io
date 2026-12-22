@@ -17,7 +17,7 @@ three are the only internal lines.
 
 $$
 \boxed{\;
-D_{\imath\jmath}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\imath\jmath}-(1-\xi)\frac{k_\imath k_\jmath}{k^{2}}\right),
+D_{\imath\jmath}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\imath\jmath}-(1-\xi)\frac{k_{\imath} k_{\jmath}}{k^{2}}\right),
 \qquad
 S(p)=\frac{i}{i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m+i\epsilon},
 \qquad
@@ -30,7 +30,7 @@ one-loop slot's, and the dressed propagator is a resummation the category states
 
 **Standing.** The metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the
 charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the rationalized amplitude coupling is $\hat e=2\sqrt{2}\,\pi e$, and $h$ enters only through $\theta=2\pi S$. The inverse
-momentum $k$ is the Fourier variable conjugate to $\mathrm d^4r_\Phi$, so a derivative brings down $-ik_\imath$ and the
+momentum $k$ is the Fourier variable conjugate to $\mathrm d^4r_\Phi$, so a derivative brings down $-ik_{\imath}$ and the
 propagator's poles are the mass shell's.
 
 ## The Inverse of a Quadratic Operator
@@ -62,7 +62,7 @@ else.
 
 | line | the operator $K(k)$ | the algebraic inverse | the pole |
 |---|---|---|---|
-| photon | $k^{2}\delta_{\imath\jmath}-(1-\tfrac{1}{\xi})k_\imath k_\jmath$ | $\frac{1}{k^{2}}P_{\mathrm T,\imath\jmath}+\frac{\xi}{k^{2}}P_{\mathrm L,\imath\jmath}$ | $k^{2}=0$ |
+| photon | $k^{2}\delta_{\imath\jmath}-(1-\tfrac{1}{\xi})k_{\imath} k_{\jmath}$ | $\frac{1}{k^{2}}P_{\mathrm T,\imath\jmath}+\frac{\xi}{k^{2}}P_{\mathrm L,\imath\jmath}$ | $k^{2}=0$ |
 | fermion | $i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m$ | $\frac{i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m}{p^{2}-m^{2}}$ | $p^{2}=m^{2}$ |
 | scalar | $k^{2}-m_0^{2}$ | $\frac{1}{k^{2}-m_0^{2}}$ | $k^{2}=m_0^{2}$ |
 
@@ -71,18 +71,18 @@ else.
 The quadratic Maxwell operator is
 
 $$
-\bigl(D^{-1}\bigr)_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr),
+\bigl(D^{-1}\bigr)_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr),
 $$
 
-and it has a zero mode: $k_\imath$ is annihilated by it, which is the gauge direction. An operator with a zero mode has
+and it has a zero mode: $k_{\imath}$ is annihilated by it, which is the gauge direction. An operator with a zero mode has
 no inverse, and the gauge fixing is what removes the zero mode.
 
 **The projectors.** Split the unit metric into the two subspaces the momentum defines,
 
 $$
-P_{\mathrm T,\imath\jmath}=\delta_{\imath\jmath}-\frac{k_\imath k_\jmath}{k^{2}},
+P_{\mathrm T,\imath\jmath}=\delta_{\imath\jmath}-\frac{k_{\imath} k_{\jmath}}{k^{2}},
 \qquad
-P_{\mathrm L,\imath\jmath}=\frac{k_\imath k_\jmath}{k^{2}},
+P_{\mathrm L,\imath\jmath}=\frac{k_{\imath} k_{\jmath}}{k^{2}},
 $$
 
 with $P_{\mathrm T}+P_{\mathrm L}=\delta$, $(P_{\mathrm T})^{2}=P_{\mathrm T}$, $(P_{\mathrm L})^{2}=P_{\mathrm L}$ and
@@ -90,8 +90,8 @@ $P_{\mathrm T}P_{\mathrm L}=0$. The Maxwell operator is $k^{2}P_{\mathrm T}$: it
 transverse directions and $0$ on the longitudinal one, and the zero eigenvalue is the gauge direction of the previous
 paragraph, made a projector.
 
-**The gauge-fixing term.** Adding $-\frac{1}{2\xi}(\partial_\imath A_\imath)^{2}$ changes the operator to
-$k^{2}\delta_{\imath\jmath}-(1-\frac{1}{\xi})k_\imath k_\jmath=k^{2}P_{\mathrm T}+\frac{k^{2}}{\xi}P_{\mathrm L}$, which is
+**The gauge-fixing term.** Adding $-\frac{1}{2\xi}(\partial_{\imath} A_{\imath})^{2}$ changes the operator to
+$k^{2}\delta_{\imath\jmath}-(1-\frac{1}{\xi})k_{\imath} k_{\jmath}=k^{2}P_{\mathrm T}+\frac{k^{2}}{\xi}P_{\mathrm L}$, which is
 invertible for $\xi\neq0$. The eigenvalues are $k^{2}$ three times and $k^{2}/\xi$ once, so the determinant is
 $(k^{2})^{4}/\xi$ per mode: the fixing lifts the zero eigenvalue and nothing else.
 
@@ -99,7 +99,7 @@ $(k^{2})^{4}/\xi$ per mode: the fixing lifts the zero eigenvalue and nothing els
 
 $$
 \bigl(D^{-1}\bigr)^{-1}=\frac{1}{k^{2}}P_{\mathrm T}+\frac{\xi}{k^{2}}P_{\mathrm L}
-=\frac{1}{k^{2}}\Bigl(\delta_{\imath\jmath}-(1-\xi)\frac{k_\imath k_\jmath}{k^{2}}\Bigr),
+=\frac{1}{k^{2}}\Bigl(\delta_{\imath\jmath}-(1-\xi)\frac{k_{\imath} k_{\jmath}}{k^{2}}\Bigr),
 $$
 
 and multiply by $-i$ for the rule. The result is the display of the introduction. The check is one line:
@@ -119,14 +119,14 @@ of $\xi$ when the external photons are transverse and the current is conserved.
 | Landau | $0$ | $-iP_{\mathrm T,\imath\jmath}/(k^{2}+i\epsilon)$ | the transverse part only; the longitudinal mode is a constraint |
 | general | $\xi$ | the display | $k^{2}P_{\mathrm T}+(k^{2}/\xi)P_{\mathrm L}$ |
 
-**Why Feynman gauge is the simplest.** At $\xi=1$ the fixing term's $k_\imath k_\jmath$ cancels the Maxwell operator's
-$-k_\imath k_\jmath$ exactly, the operator is $k^{2}\delta_{\imath\jmath}$, and the propagator is $-i\delta_{\imath\jmath}/k^{2}$. The
+**Why Feynman gauge is the simplest.** At $\xi=1$ the fixing term's $k_{\imath} k_{\jmath}$ cancels the Maxwell operator's
+$-k_{\imath} k_{\jmath}$ exactly, the operator is $k^{2}\delta_{\imath\jmath}$, and the propagator is $-i\delta_{\imath\jmath}/k^{2}$. The
 simplicity is the price of propagating a longitudinal and a timelike component that the constraint would have
 removed; the compensation is that the Ward identity removes them from every physical amplitude.
 
-**Why Landau gauge is the transverse one.** At $\xi=0$ the fixing is a hard constraint $\partial_\imath A_\imath=0$, the
+**Why Landau gauge is the transverse one.** At $\xi=0$ the fixing is a hard constraint $\partial_{\imath} A_{\imath}=0$, the
 longitudinal eigenvalue is infinite, and the propagator is $-iP_{\mathrm T}/k^{2}$. The equation it solves is
-$\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)D_{\jmath\rho}=-iP_{\mathrm T,\imath\rho}$ and not $-i\delta_{\imath\rho}$: it is
+$\bigl(k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)D_{\jmath\rho}=-iP_{\mathrm T,\imath\rho}$ and not $-i\delta_{\imath\rho}$: it is
 a pseudo-inverse, and the projector on the right is the statement that the longitudinal mode is not propagated.
 
 **The pole and the residue.** The pole is at $k^{2}=0$, and the residue is $-i$ times a projector. In Feynman gauge the
@@ -146,10 +146,10 @@ algebra plus one conservation law.
 **The algebra.** A change $\xi\mapsto\xi'$ changes the propagator by
 
 $$
-D_{\imath\jmath}(\xi')-D_{\imath\jmath}(\xi)=\frac{i(\xi-\xi')\,k_\imath k_\jmath}{k^{4}},
+D_{\imath\jmath}(\xi')-D_{\imath\jmath}(\xi)=\frac{i(\xi-\xi')\,k_{\imath} k_{\jmath}}{k^{4}},
 $$
 
-a term proportional to $k_\imath k_\jmath$ and nothing else. So the $\xi$-dependence of any diagram sits entirely in its
+a term proportional to $k_{\imath} k_{\jmath}$ and nothing else. So the $\xi$-dependence of any diagram sits entirely in its
 longitudinal-photon exchanges, and the question is only whether those contractions vanish.
 
 **The contraction.** Take the one-photon exchange between two currents,
@@ -160,21 +160,21 @@ J_{1\imath}\,D_{\imath\jmath}\,J_{2\jmath}
 +\frac{i(1-\xi)(k\cdot J_1)(k\cdot J_2)}{k^{4}},
 $$
 
-and use $k\cdot J=0$, which is $\partial_\imath J_\imath=0$ in momentum space. The second term vanishes and the first does not
+and use $k\cdot J=0$, which is $\partial_{\imath} J_{\imath}=0$ in momentum space. The second term vanishes and the first does not
 depend on $\xi$. The amplitude is $-iJ_1\cdot J_2/k^{2}$ in every gauge, which is the Coulomb form in momentum space.
 
 **Why the hypothesis is not decoration.** Contract the propagator with the momentum itself:
 
 $$
-k_\imath D_{\imath\jmath}k_\jmath=\frac{-i}{k^{2}}\Bigl(k^{2}-(1-\xi)\frac{k^{2}k^{2}}{k^{2}}\Bigr)=-i\xi .
+k_{\imath} D_{\imath\jmath}k_{\jmath}=\frac{-i}{k^{2}}\Bigl(k^{2}-(1-\xi)\frac{k^{2}k^{2}}{k^{2}}\Bigr)=-i\xi .
 $$
 
-A purely longitudinal source — one with $J_\imath\propto k_\imath$ — therefore gives an amplitude proportional to $\xi$, and no
+A purely longitudinal source — one with $J_{\imath}\propto k_{\imath}$ — therefore gives an amplitude proportional to $\xi$, and no
 Ward identity saves it, because such a source is not conserved. The theorem's hypothesis, conservation, is exactly
 what excludes the counterexample.
 
 **The external leg.** The same argument at an external photon: the residual gauge invariance of the amplitude is
-$\epsilon_\imath\mapsto\epsilon_\imath+\lambda k_\imath$, and the amplitude is invariant only if $k_\imath\mathcal{M}_\imath=0$; a
+$\epsilon_{\imath}\mapsto\epsilon_{\imath}+\lambda k_{\imath}$, and the amplitude is invariant only if $k_{\imath}\mathcal{M}_{\imath}=0$; a
 longitudinal polarisation then decouples. The cancellation is diagram by diagram once the identity is used, and not a
 cancellation between diagrams — a distinction that matters when a subset of diagrams is computed.
 [The Propagator Table and the Gauge Parameter](the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse.html)
@@ -192,7 +192,7 @@ $$
 
 with the numerator from the algebraic identity $(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)=p^{2}-m^{2}$.
 
-**The Clifford identity.** The algebra is $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\varepsilon_\imath\delta_{\imath\jmath}I_4$ with the metric $\delta_{\imath\jmath}=(1,1,1,1)$ and the weight $\varepsilon=(1,-1,-1,-1)$, so
+**The Clifford identity.** The algebra is $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ with the metric $\delta_{\imath\jmath}=(1,1,1,1)$ and the weight $\varepsilon=(1,-1,-1,-1)$, so
 $\bigl(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)^{2}=p^{2}$ and the product above is the difference of two squares. The same identity is what makes the
 inverse a matrix and not a scalar: the operator is a $4\times4$ matrix at every $p$, and its inverse is the matrix on
 the right of the display.
@@ -226,11 +226,11 @@ split into two particles and two antiparticles.
 
 $$
 \mathrm{tr}\,\mathbf 1=4,\qquad
-\mathrm{tr}\,\bigl(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr)=4\varepsilon_\imath\delta_{\imath\jmath},\qquad
+\mathrm{tr}\,\bigl(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr)=4\varepsilon_{\imath}\delta_{\imath\jmath},\qquad
 \mathrm{tr}\,\bigl(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}\bigr)
-=4\bigl(\varepsilon_\imath\delta_{\imath\jmath}\varepsilon_\alpha\delta_{\alpha\beta}
--\varepsilon_\imath\delta_{\imath\alpha}\varepsilon_\jmath\delta_{\jmath\beta}
-+\varepsilon_\imath\delta_{\imath\beta}\varepsilon_\jmath\delta_{\jmath\alpha}\bigr),
+=4\bigl(\varepsilon_{\imath}\delta_{\imath\jmath}\varepsilon_\alpha\delta_{\alpha\beta}
+-\varepsilon_{\imath}\delta_{\imath\alpha}\varepsilon_{\jmath}\delta_{\jmath\beta}
++\varepsilon_{\imath}\delta_{\imath\beta}\varepsilon_{\jmath}\delta_{\jmath\alpha}\bigr),
 $$
 
 with every trace of an odd number of frame basis operators zero. The $4$ is the dimension of the spinor space, and it is the factor
@@ -299,15 +299,15 @@ unit residues are the statement $Z_3=Z_2=1$ at tree order, not a theorem about t
 1. The inverse equation. $K(k)D(k)=-i$; the algebraic inverse is $1/K$, and the $-i$ is the rule's.
 2. The projectors. $P_{\mathrm T}+P_{\mathrm L}=\delta$; $(P_{\mathrm T})^{2}=P_{\mathrm T}$; $P_{\mathrm T}P_{\mathrm L}=0$.
 3. The eigenvalues. $k^{2}$ three times and $k^{2}/\xi$ once; determinant $(k^{2})^{4}/\xi$.
-4. The zero mode. $\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)k_\jmath=0$ before the fixing.
+4. The zero mode. $\bigl(k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)k_{\jmath}=0$ before the fixing.
 5. Feynman gauge. $\xi=1$: $D=-i\delta_{\imath\jmath}/k^{2}$, the operator $k^{2}\delta_{\imath\jmath}$.
 6. Landau gauge. $\xi=0$: $D=-iP_{\mathrm T,\imath\jmath}/k^{2}$, and $D^{-1}D=-iP_{\mathrm T}$.
-7. The longitudinal contraction. $k_\imath D_{\imath\jmath}k_\jmath=-i\xi$; nonzero for every $\xi\neq0$.
+7. The longitudinal contraction. $k_{\imath} D_{\imath\jmath}k_{\jmath}=-i\xi$; nonzero for every $\xi\neq0$.
 8. The exchange. $J_1DJ_2=-iJ_1\cdot J_2/k^{2}$ for conserved currents, in every gauge.
-9. The Dirac square. $(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)=p^{2}-m^{2}$; $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\varepsilon_\imath\delta_{\imath\jmath}$.
+9. The Dirac square. $(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)=p^{2}-m^{2}$; $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$.
 10. The poles. $p_0=\pm E\mp i\epsilon$; positive below the axis, negative above.
 11. The residue. $2mi/(p^{2}-m^{2})\to i/(p_0-E)$; the $2m$ is the spin sum.
-12. The traces. $\mathrm{tr}\,\mathbf 1=4$, $\mathrm{tr}\,\bigl(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr)=4\varepsilon_\imath\delta_{\imath\jmath}$, odd traces zero.
+12. The traces. $\mathrm{tr}\,\mathbf 1=4$, $\mathrm{tr}\,\bigl(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr)=4\varepsilon_{\imath}\delta_{\imath\jmath}$, odd traces zero.
 13. The scalar. Residue $i/2m_0$; one component; no $\xi$.
 14. The count. Two lines, three with the scalar; two transverse photon states and two fermion spins.
 
@@ -337,7 +337,7 @@ theory is exact at the order it is written.
 | $S(p)$ | the Dirac propagator |
 | $\Delta(k)$ | the scalar propagator |
 | $i\epsilon$ | the Feynman prescription |
-| $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ | the frame basis operator of the coordinate, $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\varepsilon_\imath\delta_{\imath\jmath}I_4$ |
+| $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ | the frame basis operator of the coordinate, $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ |
 | $Z_2,Z_3$ | the fermion and photon wavefunction renormalisations |
 
 ## Further Reading

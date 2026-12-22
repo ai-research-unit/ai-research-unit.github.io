@@ -10,7 +10,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Field strengths:** $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$. The non-abelian $W$ has self-interactions; $B$ is abelian.
+1. **Field strengths:** $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$. The non-abelian $W$ has self-interactions; $B$ is abelian.
 2. **Kinetic terms:** $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$, diagonal in the original basis.
 3. **Mass basis:** $A=\sin\theta_W W_{3}+\cos\theta_W B$, $Z=\cos\theta_W W_{3}-\sin\theta_W B$, $W_{\pm}=(W_{1}\mp iW_{2})/\sqrt2$, with $\tan\theta_W=g_{\mathrm Y}/g$.
 4. **Masses:** $M_A=0$, $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2=M_W/\cos\theta_W$.

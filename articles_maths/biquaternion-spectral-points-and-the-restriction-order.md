@@ -6,6 +6,8 @@ A spectral point is a real-valued invariant of tensor placements that is monoton
 
 The general theory is that of *Spectral Points and the Restriction Order* and *Asymptotic Tensor Rank and the Asymptotic Spectrum*. The biquaternion content is the identification of the factor spaces: each index $x$ carries a finite-dimensional complex vector space $V_x$; for the algebra it is $V_x=\mathbb C^4\cong\mathbb B$, and for the module it is $V_x=\mathbb C^2\cong S$. The choice of representation is fixed throughout a placement, and the two are not mixed in a single tensor.
 
+The general finite-dimensional counterpart is [Spectral Points on an Informational Sector](spectral-points-on-an-informational-sector.html).
+
 ## Placements and Restriction
 
 **Definition.** Let $I$ be a finite index set and assign to each $x\in I$ a finite-dimensional complex vector space $V_x$. A **placement** is a tensor
@@ -154,3 +156,4 @@ Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units i
 - [Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum](biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). Rank, flattenings, asymptotic rank and Strassen's theorem.
 - [Spectral Points and the Restriction Order](spectral-points-and-the-restriction-order.html). The general Part III article.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The two-factor placements, Bell idempotents and reductions.
+- [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.
