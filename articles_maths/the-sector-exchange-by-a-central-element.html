@@ -74,7 +74,7 @@
         <h1 id="the-sector-exchange-by-a-central-element"><strong>The Sector Exchange by a Central Element</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p>A central element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the two sectors: multiplication by $j$ sends $A^{-}$ to $A^{+}$ and $A^{+}$ to $A^{-}$. The anti-fixedness is essential; centrality and $j^{2}=-1$ alone give a one-sided inclusion. This article states the exchange, the sign change of the forms, and the biquaternion instance $j=i$.</p>
-<p><strong>Conventions.</strong> $k$ is a field of characteristic not two, $(A,\sigma)$ is an associative $k$-algebra (not assumed finite-dimensional, unital or topological) with an involution. The element $j\in A$ is central, $j^{2}=-1$ and $\sigma(j)=-j$. In a complex $*$-algebra the scalar $i$ of the base field exchanges the sectors without the need of an internal $j$; the internal exchange is the real-algebra device.</p>
+<p><strong>Conventions.</strong> $k$ is a field of characteristic not two, $(A,\sigma)$ is an associative $k$-algebra (not assumed finite-dimensional, unital or topological) with an involution. The element $j\in A$ is central, $j^{2}=-1$ and $\sigma(j)=-j$. In a complex $*$-algebra the scalar $i$ of the base field exchanges the sectors without the need of an internal $j$; the internal exchange is the real-algebra device, and complexification supplies such an element $j=i\otimes 1$ from any real algebra with involution.</p>
 <h2 id="the-exchange">The Exchange</h2>
 <p><strong>Proposition (the sectors are exchanged).</strong> For every $x\in A$,
 $$
@@ -91,6 +91,31 @@ $$
 $$
 If $\sigma(x)=x$, this is $-jx$; if $\sigma(x)=-x$, this is $jx$. The equalities follow by applying $j$ again and using $j^{2}=-1$. $\square$</p>
 <p><strong>The necessity of anti-fixedness.</strong> If $j$ is central with $j^{2}=-1$ but $\sigma(j)=j$, then $\sigma(jx)=\sigma(x)j=j\sigma(x)$, so multiplication by $j$ preserves each sector instead of exchanging them: $jA^{-}\subseteq A^{-}$ and $jA^{+}\subseteq A^{+}$. Thus the sign in $\sigma(j)=\pm j$ decides whether $j$ preserves or exchanges the sectors.</p>
+<h2 id="the-complexification">The Complexification</h2>
+<p>The complexification is the standard device that supplies a central exchange from a real algebra with involution. Let $(A,\sigma)$ be a real algebra with involution and let
+$$
+A_{\mathbb C}=\mathbb C\otimes_{\mathbb R}A,\qquad
+\sigma_{\mathbb C}(z\otimes a)=\bar z\otimes\sigma(a).
+$$
+Then $\sigma_{\mathbb C}$ is a conjugate-linear anti-automorphism of order two, and $j=i\otimes 1$ is central with $j^{2}=-1$ and $\sigma_{\mathbb C}(j)=-j$. Identifying $A_{\mathbb C}=A\oplus iA$ as a real vector space through $x+iy=1\otimes x+i\otimes y$, one computes
+$$
+\sigma_{\mathbb C}(x+iy)=\sigma(x)-i\,\sigma(y).
+$$</p>
+<p><strong>Proposition (the complexified sectors).</strong> For every real algebra with involution $(A,\sigma)$,
+$$
+(A_{\mathbb C})^{+}=A^{+}\oplus iA^{-},\qquad
+(A_{\mathbb C})^{-}=A^{-}\oplus iA^{+}
+$$
+as real vector spaces. In particular $\dim_{\mathbb R}(A_{\mathbb C})^{+}=\dim_{\mathbb R}A=\dim_{\mathbb R}(A_{\mathbb C})^{-}$, and left multiplication by $j=i\otimes 1$ exchanges the two sectors.</p>
+<p><em>Proof.</em> An element of $A_{\mathbb C}$ is uniquely $x+iy$ with $x,y\in A$. It is fixed by $\sigma_{\mathbb C}$ exactly when $\sigma(x)=x$ and $\sigma(y)=-y$, that is $x\in A^{+}$ and $y\in A^{-}$; it is anti-fixed exactly when $\sigma(x)=-x$ and $\sigma(y)=y$, that is $x\in A^{-}$ and $y\in A^{+}$. $\square$</p>
+<p>Thus the material sector of a real algebra does not disappear under complexification: it becomes the imaginary part of the informational sector, $iA^{-}\subset(A_{\mathbb C})^{+}$, and an equality $\dim A^{+}=\dim A^{-}$ that may fail in $A$ holds in $A_{\mathbb C}$. For the quaternions with quaternion conjugation,
+$$
+\mathbb H^{+}=\mathbb R,\qquad
+\mathbb H^{-}=\operatorname{Im}\mathbb H\cong\mathbb R^{3},
+\qquad
+(\mathbb C\otimes_{\mathbb R}\mathbb H)^{+}=\mathbb R\oplus i\operatorname{Im}\mathbb H\cong\mathrm{Herm}_2(\mathbb C),
+$$
+which is the sector identification of <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a> and <a href="classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>. The two real forms $\mathbb H$ and $M_2(\mathbb R)$ have the same complexification $M_2(\mathbb C)$; the choice of real form changes the real slice and the interpretation, not the complex algebra or the identity $(A_{\mathbb C})^{+}=A^{+}\oplus iA^{-}$.</p>
 <h2 id="the-forms-under-the-exchange">The Forms under the Exchange</h2>
 <p>Assume $N$ is a multiplicative quadratic form on $A$ and $H$ is a positive definite form compatible with $\sigma$. Then
 $$
@@ -121,7 +146,7 @@ N(j\tilde Q)=-N(\tilde Q),\qquad H(j\tilde Q)=H(\tilde Q),
 $$
 because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchange is not a real scalar. Since $|N(j)|=1$, the element $j$ lies in $G_N$, and because $j$ is central and unitary its congruence is $C_j(\tilde Q)=j\tilde Qj^{*}=j\tilde Q(-j)=\tilde Q$; left multiplication by $j$ is the sector exchange, while the congruence by $j$ is the identity on both sectors. The two actions are distinct.</p>
 <h2 id="summary">Summary</h2>
-<p>A central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the sectors, $jA^{+}=A^{-}$ and $jA^{-}=A^{+}$; centrality with $\sigma(j)=j$ would preserve them. If $N$ is multiplicative, $N(jx)=\epsilon_j N(x)$ with $\epsilon_j=N(j)\in\{\pm1\}$, and a compatible positive definite $H$ is preserved by multiplication by $j$. In the biquaternion instance $j=i$ exchanges $\mathbb B_\Phi$ and $\mathbb B_\Psi$, negates $N$ and preserves $H$.</p>
+<p>A central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the sectors, $jA^{+}=A^{-}$ and $jA^{-}=A^{+}$; centrality with $\sigma(j)=j$ would preserve them. If $N$ is multiplicative, $N(jx)=\epsilon_j N(x)$ with $\epsilon_j=N(j)\in\{\pm1\}$, and a compatible positive definite $H$ is preserved by multiplication by $j$. In the biquaternion instance $j=i$ exchanges $\mathbb B_\Phi$ and $\mathbb B_\Psi$, negates $N$ and preserves $H$. The complexification $A_{\mathbb C}=\mathbb C\otimes_{\mathbb R}A$, with the conjugate-linear involution $\sigma_{\mathbb C}(z\otimes a)=\bar z\otimes\sigma(a)$, supplies the central element $j=i\otimes 1$ and satisfies $(A_{\mathbb C})^{+}=A^{+}\oplus iA^{-}$ and $(A_{\mathbb C})^{-}=A^{-}\oplus iA^{+}$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -134,6 +159,10 @@ because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchan
 <tr>
 <td>$j$</td>
 <td>central element with $j^{2}=-1$ and $\sigma(j)=-j$</td>
+</tr>
+<tr>
+<td>$A_{\mathbb C}$</td>
+<td>complexification $\mathbb C\otimes_{\mathbb R}A$ with $\sigma_{\mathbb C}(z\otimes a)=\bar z\otimes\sigma(a)$</td>
 </tr>
 <tr>
 <td>$\epsilon_j=N(j)$</td>
