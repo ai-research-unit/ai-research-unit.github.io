@@ -192,13 +192,15 @@
 
 ### [PART V : INFORMATIONAL-MATERIAL THEORY](maths.html#part-v-informational-material-theory)
 
+#### [Foundations of Informational-Material Theory](site_map/maths-foundations-of-informational-material-theory.html)
+
 #### [Probability and Ergodic Theory](site_map/maths-probability-and-ergodic-theory.html)
 
 #### [Informational Theory](site_map/maths-informational-theory.html)
 
 #### [Material Theory](site_map/maths-material-theory.html)
 
-#### [Informational-Material Synthesis](site_map/maths-informational-material-synthesis.html)
+#### [The Two Sectors](site_map/maths-the-two-sectors.html)
 
 ### [PART VI : CATALOGUES](maths.html#part-vi-catalogues)
 

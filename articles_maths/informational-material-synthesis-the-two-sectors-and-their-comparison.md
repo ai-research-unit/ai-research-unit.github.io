@@ -2,31 +2,13 @@
 
 ## Introduction
 
-**Informational-Material Synthesis** is the general theory of the pair $(A^{+},A^{-})$ of sectors of a finite-dimensional unital associative real algebra with involution $(A,\sigma)$, and of the comparison between the two sectors. It is the fourth category of Part V. The material sector $A^{-}$ alone is [Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html); the synthesis adds what concerns the two sectors together: the exchange, the forms and norms on both sectors, the shared spectrum and the symmetric functions, the invariant identity, the two group actions, the null cones, the idempotents and the squaring map, and the classification of what transfers and what does not.
+**Informational-Material Synthesis** is the general theory of the pair $(A^{+},A^{-})$ of sectors of a finite-dimensional unital associative real algebra with involution $(A,\sigma)$, and of the comparison between the two sectors. It is one of the algebraic categories of Part V, beside [Foundations of Informational-Material Theory: The Common Setting](foundations-of-informational-material-theory.html) (which states the common setting once), [Informational Theory: The General and the Finite-Dimensional Cases](informational-theory-general-and-finite-dimensional.html) and [Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html). The material sector $A^{-}$ alone is the category [Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html), comprising the general wing [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html) and the finite-dimensional wing whose lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html); the synthesis adds what concerns the two sectors together: the forms and norms on both sectors, the shared spectrum and the symmetric functions, the invariant identity, the two group actions, the null cones, the idempotents and the squaring map, and the classification of what transfers and what does not.
 
-**Scope and division of labour.** The synthesis is the theory of the pair $(A^{+},A^{-})$, not a merge of [Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html) with Material Theory. It defines no probability space, random variable, state, channel, measurement or entropy, and no physical model, energy, mass, time, dynamics or conservation law. Its general sources are Part I (involutions, the self-adjoint and anti-Hermitian parts, the positive cone and the unitary elements), Part IV (quadratic forms, signatures, the Krein companion) and the general Material Theory articles for the sector $A^{-}$. The particular instance is the series [Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) on the pair $(\mathbb B_\Psi,\mathbb B_\Phi)$; the general series does not replace it, and every biquaternion identity is quoted as an instance of a general statement or named as special to that algebra.
+**Scope and division of labour.** Material Theory is the one-way theory of $A^{-}$ derived from $A^{+}$; the synthesis treats the pair symmetrically and compares the two. The synthesis is the theory of the pair $(A^{+},A^{-})$, not a merge of [Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html) with Material Theory. It defines no probability space, random variable, state, channel, measurement or entropy, and no physical model, energy, mass, time, dynamics or conservation law. Its general sources are Part I (involutions, the self-adjoint and anti-Hermitian parts, the positive cone and the unitary elements), Part IV (quadratic forms, signatures, the Krein companion) and the general Material Theory articles for the sector $A^{-}$. The particular instance is the series [Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) on the pair $(\mathbb B_\Psi,\mathbb B_\Phi)$; the general series does not replace it, and every biquaternion identity is quoted as an instance of a general statement or named as special to that algebra.
 
 ## The General Object
 
-Let $A$ be a finite-dimensional unital associative real algebra and let $\sigma$ be an involution of $A$, that is, a real-linear anti-automorphism with $\sigma^{2}=\mathrm{id}$. The two sectors are the eigenspaces
-$$
-A^{+}=\{x\in A:\sigma(x)=x\},\qquad
-A^{-}=\{x\in A:\sigma(x)=-x\}.
-$$
-Since $2$ is invertible in $\mathbb R$, $A=A^{+}\oplus A^{-}$ with $x=\tfrac12(x+\sigma(x))+\tfrac12(x-\sigma(x))$. The subspace $A^{+}$ is the **informational sector** and $A^{-}$ is the **material sector**; neither is in general a subalgebra. The commutator $[x,y]=xy-yx$ closes on $A^{-}$; on the other products one has $[A^{+},A^{+}]\subseteq A^{-}$, $[A^{+},A^{-}]\subseteq A^{+}$ and $[A^{-},A^{-}]\subseteq A^{-}$. The symmetrised product $x\bullet y=\tfrac12(xy+yx)$ gives the complementary inclusions, and the full product splits through the four sector products. The letters $\mathbb B_\Psi$ and $\mathbb B_\Phi$ are reserved for the biquaternion instance; a general statement writes $A^{+}$ and $A^{-}$.
-
-The algebra carries a non-degenerate quadratic form $N$ and a positive definite quadratic form $H$. In the principal instances $N$ is multiplicative (an algebra norm) and $H$ is a positive definite form compatible with the involution; the statements below name multiplicativity or compatibility where they are used. The restrictions of $N$ and $H$ to $A^{\pm}$ are written $N^{\pm}$ and $H^{\pm}$.
-
-**Standing hypotheses.** Only when a statement names one of the following:
-
-- **(H-iso)** $\sigma$ is an isometry of $H$: $H(\sigma x,\sigma y)=H(x,y)$.
-- **(N-iso)** $\sigma$ is an isometry of $N$: $N(\sigma x)=N(x)$ when $N$ is real-valued; in a complex-valued instance the matching condition is $N(\sigma x)=\overline{N(x)}$.
-- **(N-mult)** $N$ is multiplicative: $N(xy)=N(x)N(y)$.
-- **(H-compat)** $H(xy,z)=H(y,\sigma(x)z)$ for all $x,y,z\in A$.
-- **(trace)** $\tau:A\to\mathbb R$ is a cyclic linear functional, $\tau(xy)=\tau(yx)$; a normalisation such as $\tau(1)=1$ is imposed only where a statement uses it. In a complex-valued instance $\tau$ is read through its real and imaginary parts. The companion form is $P(x,y)=\tau(xy)$.
-- **(fs)** $J_0\in\operatorname{End}(A)$ is a fundamental symmetry for $H$: $J_0^{2}=\mathrm{id}$ and $H(J_0x,y)=H(x,J_0y)$. The companion form is $\mathrm{Kr}_{J_0}(x,y)=H(J_0x,y)$.
-
-The general theory treats the pair of sectors with the two forms $(N,H)$; the companions $P$ and $\mathrm{Kr}$ exist only when the additional structure (a cyclic trace, a fundamental symmetry) is present. In the quadratic instances the trace functional and the linear coefficient of the reduced polynomial agree up to normalisation: on the quaternion and split-quaternion algebras the coefficient is the trace $\tau(x)=\operatorname{tr}(x)$ with $\tau(1)=2$ (twice the scalar part on the quaternions), while on the biquaternion algebra it is $\tau(x)=2\,\mathrm{Sc}(x)$ with $\tau(e_t)=2$, and the cyclic functional of the companion form $P$ normalised at the identity is $\mathrm{Sc}$, with $\mathrm{Sc}(e_t)=1$.
+The common setting of the algebraic categories of Part V — the algebra with an involution and its space, the two sectors and the decomposition, the product split, the exchange, the orthogonality, the forms $N$ and $H$ with the companions $P$ and $\mathrm{Kr}$, the trace and the positive cone, and the six standing hypotheses (H-iso), (N-iso), (N-mult), (H-compat), (trace), (fs) — is [Foundations of Informational-Material Theory: The Common Setting](foundations-of-informational-material-theory.html), and the hypotheses are stated once in [The Standing Hypotheses](the-standing-hypotheses.html). The setting is not repeated here. The letters $\mathbb B_\Psi$ and $\mathbb B_\Phi$ are reserved for the biquaternion instance; a general statement writes $A^{+}$ and $A^{-}$.
 
 **The reduced polynomial.** For a degree-two element $x\in A$ (an element whose reduced polynomial is quadratic) the reduced polynomial is
 $$
@@ -48,27 +30,24 @@ The series answers six questions, one for each thematic group of articles.
 
 ## The Order of the Series
 
-The series has a lead, fourteen thematic articles, a closing classification article and four instance articles.
+The series has a lead, eleven thematic articles, a closing classification article and four instance articles.
 
-1. [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html)
-2. [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html)
-3. [The Forms and Norms of the Two Sectors Compared](the-forms-and-norms-of-the-two-sectors-compared.html)
-4. [The Inertias and Signatures of the Two Sectors](the-inertias-and-signatures-of-the-two-sectors.html)
-5. [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html)
-6. [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html)
-7. [The Invariant Identity and the Two Sectors](the-invariant-identity-and-the-two-sectors.html)
-8. [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html)
-9. [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html)
-10. [The Orbits of the Two Actions on the Two Sectors](the-orbits-of-the-two-actions-on-the-two-sectors.html)
-11. [The Null Cones, the Idempotents and the Squaring Map](the-null-cones-idempotents-and-the-squaring-map.html)
-12. [The Null Cones of the Two Sectors](the-null-cones-of-the-two-sectors.html)
-13. [The Squaring Map Between the Sectors](the-squaring-map-between-the-sectors.html)
-14. [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html)
-15. [What Transfers Between the Two Sector Theories](what-transfers-between-the-two-sector-theories.html)
-16. [The Two Sectors of the Quaternion and Split-Quaternion Algebras](the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html)
-17. [The Two Sectors of the Matrix Algebras](the-two-sectors-of-the-matrix-algebras.html)
-18. [The Biquaternion Sectors as an Instance of the Synthesis](the-biquaternion-sectors-as-an-instance-of-the-synthesis.html)
-19. [Examples and Computed Tables for the Two Sectors](examples-and-computed-tables-for-the-two-sectors.html)
+1. [The Forms and Norms of the Two Sectors Compared](the-forms-and-norms-of-the-two-sectors-compared.html)
+2. [The Inertias and Signatures of the Two Sectors](the-inertias-and-signatures-of-the-two-sectors.html)
+3. [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html)
+4. [The Invariant Identity and the Two Sectors](the-invariant-identity-and-the-two-sectors.html)
+5. [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html)
+6. [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html)
+7. [The Orbits of the Two Actions on the Two Sectors](the-orbits-of-the-two-actions-on-the-two-sectors.html)
+8. [The Null Cones, the Idempotents and the Squaring Map](the-null-cones-idempotents-and-the-squaring-map.html)
+9. [The Null Cones of the Two Sectors](the-null-cones-of-the-two-sectors.html)
+10. [The Squaring Map Between the Sectors](the-squaring-map-between-the-sectors.html)
+11. [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html)
+12. [What Transfers Between the Two Sector Theories](what-transfers-between-the-two-sector-theories.html)
+13. [The Two Sectors of the Quaternion and Split-Quaternion Algebras](the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html)
+14. [The Two Sectors of the Matrix Algebras](the-two-sectors-of-the-matrix-algebras.html)
+15. [The Biquaternion Sectors as an Instance of the Synthesis](the-biquaternion-sectors-as-an-instance-of-the-synthesis.html)
+16. [Examples and Computed Tables for the Two Sectors](examples-and-computed-tables-for-the-two-sectors.html)
 
 The biquaternion series [Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) is the instance at $A=\mathbb B$ and $\sigma={}^{*}$.
 
@@ -78,7 +57,7 @@ The theory is pure algebra: the algebra, the involution, the product and its sec
 
 ## Summary
 
-Informational-Material Synthesis is the general theory of the pair $(A^{+},A^{-})$ of sectors of a finite-dimensional unital associative real algebra with involution $(A,\sigma)$ and of the comparison between them. It treats the exchange between the sectors, their orthogonality, the restrictions of the quadratic forms $N$ and $H$ and the companions $P$ and $\mathrm{Kr}$, the reduced polynomial and the invariant identity, unitary similarity and unit-norm congruence, the two null cones, the idempotents and the squaring map, and the classification of what transfers. Its particular instance is the biquaternion synthesis series on $(\mathbb B_\Psi,\mathbb B_\Phi)$. It is placed in Part V after Material Theory, and it defines no physical model, state, probability or entropy.
+Informational-Material Synthesis is the general theory of the pair $(A^{+},A^{-})$ of sectors of a finite-dimensional unital associative real algebra with involution $(A,\sigma)$ and of the comparison between them. The common setting (the sectors, the product split, the exchange, the orthogonality, the forms, the trace, the cone and the standing hypotheses) is stated in [Foundations of Informational-Material Theory: The Common Setting](foundations-of-informational-material-theory.html) and not repeated here. This category treats the comparison of the two sectors, the restrictions of the quadratic forms $N$ and $H$ and the companions $P$ and $\mathrm{Kr}$, the reduced polynomial and the invariant identity, unitary similarity and unit-norm congruence, the two null cones, the idempotents and the squaring map, and the classification of what transfers. Its particular instance is the biquaternion synthesis series on $(\mathbb B_\Psi,\mathbb B_\Phi)$. It is placed in Part V after Material Theory, and it defines no physical model, state, probability or entropy.
 
 ## Summary of Notation
 
@@ -98,7 +77,9 @@ Informational-Material Synthesis is the general theory of the pair $(A^{+},A^{-}
 
 ## Further Reading
 
-- [Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html). The lead of the material sector, the general theory of $A^{-}$.
+- [Foundations of Informational-Material Theory: The Common Setting](foundations-of-informational-material-theory.html). The common setting of the algebraic categories of Part V.
+- [Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html). The parent lead of the material category.
+- [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html). The finite-dimensional wing lead.
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The eigenspace decomposition and the product split.
 - [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html). The involution, the commutator and the graded structure.
 - [The Self-Adjoint Part of an Algebra](the-self-adjoint-part-of-an-algebra.html). The Jordan structure of $A^{+}$.

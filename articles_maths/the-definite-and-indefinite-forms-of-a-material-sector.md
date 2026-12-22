@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The material sector carries two quadratic forms of different character: the definite form $H^{-}$ and the norm $N^{-}$, which is definite or indefinite according to the signature. This article fixes the sign conventions, writes the opposite forms $P=-H^{-}$ and $-N^{-}$, gives the common sign table, and states what the combinations $H\pm N$ do and do not recover. The general statements use only the two forms; the biquaternion identities are recorded as an instance.
+The material sector carries two quadratic forms of different character: the definite form $H^{-}$ and the norm $N^{-}$, which is definite or indefinite according to the signature. This article fixes the sign conventions, writes the opposite forms $P=-H^{-}$ and $-N^{-}$, gives the common sign table, and states what the combinations $H\pm N$ do and do not recover. The general statements use only the two forms; the biquaternion identities are recorded as an instance. The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
 
 **Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector of dimension $m$, $H$ is positive definite on $A$, and $N$ is a non-degenerate quadratic form. The restrictions are $H^{-}$ and $N^{-}$; they are abbreviated $H$ and $N$ when the sector is clear.
 

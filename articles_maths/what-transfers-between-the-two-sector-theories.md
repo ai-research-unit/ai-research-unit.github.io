@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The general theory of the two sectors contains statements of four kinds: those true on both sectors verbatim, those that change sign or type under an exchange, those that are present on one sector only, and those special to an instance that do not transfer. This article collects the four lists, gives the proof or the counterexample for each entry, and compares with the biquaternion series where every question has a concrete answer. The instance comparison is [What Transfers and What Does Not](synthesis-what-transfers-and-what-does-not.html); the general single-sector theory is [Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html); the exchange is [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html).
+The general theory of the two sectors contains statements of four kinds: those true on both sectors verbatim, those that change sign or type under an exchange, those that are present on one sector only, and those special to an instance that do not transfer. This article collects the four lists, gives the proof or the counterexample for each entry, and compares with the biquaternion series where every question has a concrete answer. The instance comparison is [What Transfers and What Does Not](synthesis-what-transfers-and-what-does-not.html); the general single-sector theory is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html); the exchange is [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html).
 
 **Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite. Hypotheses (H-iso), (N-iso), (N-mult), (H-compat), (trace) and (fs) are named where used.
 
@@ -79,7 +79,7 @@ The statements valid on both sectors are those proved from the involution and th
 
 ## Further Reading
 
-- [Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html). The single-sector theory of $A^{-}$.
+- [Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html), [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html). The single-sector theory of $A^{-}$.
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The sector decomposition and the product split.
 - [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html). The sign changes under the central exchange.
 - [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). The one-sided cone.

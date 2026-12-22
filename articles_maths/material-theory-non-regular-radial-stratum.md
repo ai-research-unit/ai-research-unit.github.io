@@ -57,6 +57,7 @@ $\Sigma_{01}$ is the material null cone minus its apex, of dimension three and t
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html). The cone in the algebra and the annihilators.
 - [The Topology of the Null Cone in the Material Sector](material-theory-topology-of-the-null-cone.html). The topology of the two sheets and the link.
 - [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The partition and the other three cells.

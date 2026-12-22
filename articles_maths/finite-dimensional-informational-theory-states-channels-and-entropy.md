@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This is the lead of the finite-dimensional wing of **Informational Theory**. It fixes the objects that every article of the wing uses: a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$, its informational sector $A^{+}$, the canonical positive trace $\tau$, the positive cone, the states, the entropy and the relative entropy. The general-classical wing is [Classical Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html); the definition of the sector is [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html).
+This is the lead of the finite-dimensional wing of **Informational Theory**. It fixes the objects that every article of the wing uses: a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$, its informational sector $A^{+}$, the canonical positive trace $\tau$, the positive cone, the states, the entropy and the relative entropy. The general-classical wing is [Classical Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html); the definition of the sector is [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html). The structural requirements for a finite-dimensional algebra to carry this wing, and the minimal cases $M_2(\mathbb C)$ and $M_2(\mathbb R)$, are in [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html).
 
 **Standing hypotheses.** $A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra, equivalently a finite-dimensional semisimple complex $*$-algebra with a positive involution. By the finite-dimensional Wedderburn–Artin theorem
 $$
@@ -104,6 +104,10 @@ The finite-dimensional wing is the theory of a finite-dimensional unital complex
 ## Further Reading
 
 - [Classical Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html). The classical wing.
+- [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html). The structural requirements and the minimal complex and real-type cases.
 - [The Positive Cone of an Involutive Algebra](the-positive-cone-of-an-involutive-algebra.html), [States and Positive Functionals on an Involutive Algebra](states-and-positive-functionals-on-an-involutive-algebra.html). The algebraic prerequisites.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). The completely positive maps.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The instance at $\mathbb B=M_2(\mathbb C)$.
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of the anti-fixed complement $A^{-}$ from $A^{+}$.
+- [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html). The finite-dimensional wing of Material Theory.
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing of Material Theory.

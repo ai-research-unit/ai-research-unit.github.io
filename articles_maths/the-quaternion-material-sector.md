@@ -65,6 +65,8 @@ For $\mathbb H$ with quaternion conjugation, $A^{+}=\mathbb R e_t$ and $A^{-}=\o
 | $\Delta=-4|x|^{2}$ | discriminant on the material sector |
 
 ## Further Reading
+- [The Informational Sector of the Quaternions](the-informational-sector-of-the-quaternions.html). The complementary informational sector.
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
 
 - [Quaternion Algebra](quaternion-algebra.html). The algebra and its product.
 - [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). The general definitions.

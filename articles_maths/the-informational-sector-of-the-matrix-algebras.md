@@ -20,7 +20,7 @@ Let $A=M_n(\mathbb R)$ with the transpose involution $a^{*}=a^{\mathsf T}$. Then
 $$
 A^{+}=\mathrm{Sym}_n(\mathbb R),\qquad \dim_{\mathbb R}A^{+}=\frac{n(n+1)}2,
 $$
-$C_+$ is the cone of positive semidefinite real symmetric matrices, and the canonical trace is the matrix trace, with $\tau(1)=n$. A state is a real symmetric positive semidefinite matrix of trace one; the pure states are $vv^{\mathsf T}$ for unit vectors $v\in\mathbb R^{n}$. The entropy is $S(\rho)=-\operatorname{tr}(\rho\log\rho)$, with $0\le S(\rho)\le\log n$. The quantum layer is present for $n\ge2$, the smallest case being $M_2(\mathbb R)$, the split-quaternion algebra with its positive involution (see [The Informational Sector of the Quaternions and Split Quaternions](the-informational-sector-of-the-quaternions-and-split-quaternions.html)).
+$C_+$ is the cone of positive semidefinite real symmetric matrices, and the canonical trace is the matrix trace, with $\tau(1)=n$. A state is a real symmetric positive semidefinite matrix of trace one; the pure states are $vv^{\mathsf T}$ for unit vectors $v\in\mathbb R^{n}$. The entropy is $S(\rho)=-\operatorname{tr}(\rho\log\rho)$, with $0\le S(\rho)\le\log n$. The quantum layer is present for $n\ge2$, the smallest case being $M_2(\mathbb R)$, the split-quaternion algebra with its positive involution (see [The Informational Sector of the Split Quaternions](the-informational-sector-of-the-split-quaternions.html)).
 
 **Tensor products.** $M_n(\mathbb R)\otimes_{\mathbb R}M_m(\mathbb R)\cong M_{nm}(\mathbb R)$. The Hermitian slice of a real tensor product is not the tensor product of the slices:
 $$
@@ -40,7 +40,7 @@ the positive cone is the cone of quaternionic Hermitian positive semidefinite ma
 
 ## The Minimal Case
 
-Among the complex matrix algebras, $M_2(\mathbb C)$ is the smallest with the quantum layer ($n\ge2$). Its informational sector $\mathrm{Herm}_2(\mathbb C)$ has real dimension $4$ and is the sector of the biquaternion algebra; see [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html).
+Among the complex matrix algebras, $M_2(\mathbb C)$ is the smallest with the quantum layer ($n\ge2$). Its informational sector $\mathrm{Herm}_2(\mathbb C)$ has real dimension $4$ and is the sector of the biquaternion algebra; see [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The general requirements, the classification and the minimality statement are in [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html).
 
 ## Summary of Notation
 
@@ -52,6 +52,8 @@ Among the complex matrix algebras, $M_2(\mathbb C)$ is the smallest with the qua
 
 ## Further Reading
 
+- [The Matrix Algebras Material Sector](the-matrix-algebras-material-sector.html). The complementary material sector of the matrix algebras.
 - [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html). The general definitions.
 - [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The case $n=2$.
-- [The Informational Sector of the Quaternions and Split Quaternions](the-informational-sector-of-the-quaternions-and-split-quaternions.html). The cases $\mathbb H$ and $\mathbb H_{\mathrm{spl}}$.
+- [The Informational Sector of the Quaternions](the-informational-sector-of-the-quaternions.html). The case $\mathbb H$.
+- [The Informational Sector of the Split Quaternions](the-informational-sector-of-the-split-quaternions.html). The case $\mathbb H_{\mathrm{spl}}\cong M_2(\mathbb R)$.

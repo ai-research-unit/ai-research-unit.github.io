@@ -132,6 +132,7 @@ With $N=-q'_t{}^2+|\vec q|^2$ and $B^2=|\vec q|^2$, the material slice splits in
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html). The predicates and the partition in the algebra.
 - [Non-Regular Elements in the Biquaternion Algebra: Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html). The cone and its elements.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html). The rank-one idempotents $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$.

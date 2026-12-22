@@ -2,9 +2,9 @@
 
 ## Introduction
 
-An involution $\sigma$ of an algebra $A$ splits the underlying real vector space into its fixed and anti-fixed parts, $A^{+}$ and $A^{-}$. This article names the anti-fixed part the **material sector**, recalls the decomposition and the closure table for the commutator and the symmetrised product, and records the examples on which the rest of Material Theory is tested. The proofs of the decomposition and of the product inclusions belong to [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html); the article states the consequences used in the general series.
+An involution $\sigma$ of an algebra $A$ over a field of characteristic not two splits the underlying vector space into its fixed and anti-fixed parts, $A^{+}$ and $A^{-}$; no finite dimension, unit, topology, norm or trace is used, and this article is the finite-dimensional article of the category only in the sense that its examples are finite-dimensional. It is in [Foundations of Informational-Material Theory: The Common Setting](foundations-of-informational-material-theory.html). This article names the anti-fixed part the **material sector**, recalls the decomposition and the closure table for the commutator and the symmetrised product, and records the examples on which the rest of Material Theory is tested. The proofs of the decomposition and of the product inclusions belong to [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html); the article states the consequences used in the general series.
 
-**Conventions.** Throughout, $A$ is a finite-dimensional unital associative real algebra, $\sigma$ is an involution (a real-linear anti-automorphism with $\sigma^{2}=\mathrm{id}$), and $x^{\sigma}=\sigma(x)$. The commutator is $[x,y]=xy-yx$ and the symmetrised product is $x\bullet y=\tfrac12(xy+yx)$. The fixed space $A^{+}$ is the informational sector and the anti-fixed space $A^{-}$ is the material sector.
+**Conventions.** Throughout, $k$ is a field of characteristic not two, $A$ is an associative algebra over $k$ (not assumed finite-dimensional, unital or topological), $\sigma$ is an involution (a $k$-linear anti-automorphism with $\sigma^{2}=\mathrm{id}$), and $x^{\sigma}=\sigma(x)$. The finite-dimensional hypotheses return only in the form, strata and analysis articles of the Finite-Dimensional Theory wing. The commutator is $[x,y]=xy-yx$ and the symmetrised product is $x\bullet y=\tfrac12(xy+yx)$. The fixed space $A^{+}$ is the informational sector and the anti-fixed space $A^{-}$ is the material sector.
 
 ## The Decomposition
 
@@ -72,6 +72,15 @@ with real dimensions $4$ and $4$. The commutator Lie algebra $A^{-}$ is $\mathfr
 
 The sector $A^{-}$ contains no non-zero idempotent: if $x^{2}=x$ and $\sigma(x)=-x$, then $\sigma(x^{2})=\sigma(x)^{2}=x^{2}=x$, while also $\sigma(x^{2})=\sigma(x)=-x$, so $x=0$. Nilpotents, by contrast, may occur: for $A=M_2(\mathbb R)$ with the symplectic involution $\sigma(X)=JX^{\mathsf T}J^{-1}$, $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, the material sector is $A^{-}=\mathfrak{sl}_2(\mathbb R)$ and contains the non-zero square-zero matrix $\begin{pmatrix}0&1\\0&0\end{pmatrix}$. The Lie algebra $\mathfrak{so}(2,1)\cong\mathfrak{sl}_2(\mathbb R)$ also has ad-nilpotent elements, although its standard $3\times3$ matrix realization has no non-zero square-zero matrix. On the biquaternion material sector there are no non-zero square-zero elements either; that absence is a particular property of $\mathbb B_\Phi$ and is proved in the biquaternion series, not assumed here. The general question of which potency classes meet $A^{-}$ is treated in [Potency Classes and the Four Strata](potency-classes-and-the-four-strata.html) and [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html).
 
+## Positivity, the Unitary Tangent Space and the Scalar Exchange
+
+In a $\mathrm{C}^{*}$-algebra $A$ with positive cone $C_+=\{\sum_j a_j^{*}a_j\}\subseteq A^{+}$:
+- $A^{-}\cap C_+=\{0\}$: the positive cone meets the material sector only at $0$;
+- for $x\in A^{-}$, $x^{*}=-x$ and $x^{2}=-x^{*}x\in -C_+$;
+- $A^{-}=T_1U(A)$, the tangent space at the identity of the unitary group $U(A)=\{u\in A:u^{*}u=uu^{*}=1\}$, and $A^{-}$ is the Lie algebra of $U(A)$ under the commutator.
+
+In a complex $*$-algebra the scalar $i$ of the base field exchanges the sectors: $iA^{+}=A^{-}$ and $iA^{-}=A^{+}$. In a real algebra this scalar exchange is available only after complexification; the internal exchange by a central element $j\in A$ with $j^{2}=-1$ and $\sigma(j)=-j$ is [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The positivity, the tangent-space identification and the scalar exchange are developed in the general wing: [The Material Sector of a C*-Algebra](the-material-sector-of-a-c-star-algebra.html) and [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html).
+
 ## Summary
 
 For an algebra $A$ with involution $\sigma$, the material sector $A^{-}$ is the anti-fixed subspace; $A=A^{+}\oplus A^{-}$ and the decomposition is the $\pm1$ eigenspace decomposition of $\sigma$. The commutator closes on $A^{-}$ and on the mixed sector, and the symmetrised product closes according to the table. $A^{-}$ is not in general a subalgebra; it contains no non-zero idempotent and may contain nilpotents. The quaternions, split quaternions, matrix algebras and biquaternions are the standing examples.
@@ -80,13 +89,15 @@ For an algebra $A$ with involution $\sigma$, the material sector $A^{-}$ is the 
 
 | symbol | meaning |
 | --- | --- |
-| $(A,\sigma)$ | finite-dimensional unital associative real algebra with involution |
+| $(A,\sigma)$ | associative algebra over a field of characteristic not two with involution |
 | $A^{+},A^{-}$ | informational and material sectors |
 | $[x,y],x\bullet y$ | commutator and symmetrised product |
 | $x^{\sigma}$ | $\sigma(x)$ |
 
 ## Further Reading
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The finite-dimensional derivation.
 
 - [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html). The decomposition, the product inclusions and the unitary tangent space.
 - [The Self-Adjoint Part of an Algebra](the-self-adjoint-part-of-an-algebra.html). The informational sector and its Jordan structure.
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The dimension-free wing and the C*-algebra case.
 - [Reserved Letters Conventions](reserved-letters-conventions.html). The sector letters of the corpus.

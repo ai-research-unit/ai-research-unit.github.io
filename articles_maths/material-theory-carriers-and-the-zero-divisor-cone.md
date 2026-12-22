@@ -103,6 +103,7 @@ The carrier roster has the line of spin $0$, the plane of spin $\frac12$ and the
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [From the Spin to the Carriers and the Closures](from-the-spin-to-the-carriers-and-the-closures.html). The carrier roster and the closure dimensions.
 - [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html). The spin-one carrier and its generator.
 - [Non-Regular Elements in the Biquaternion Algebra: Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html). The cone, the annihilators and the invertibles.

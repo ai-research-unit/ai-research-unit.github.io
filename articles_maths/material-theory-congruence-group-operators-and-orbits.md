@@ -102,6 +102,7 @@ One-sided multiplications by non-scalars leave the slice; the congruence $\mathr
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html). Two-sided multiplications and the congruence.
 - [Biquaternion Versors and the Orthogonal Group](biquaternion-versors-and-the-orthogonal-group.html). The versors and their group.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html). The action on the quadratic $q'_t{}^2-|\vec q|^2$.

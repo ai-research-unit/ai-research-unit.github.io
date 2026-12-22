@@ -6,7 +6,7 @@ Let $V=A^{-}$ be the material sector and $N$ a non-degenerate quadratic form of 
 $$
 \mathcal N=\{x\in V:N(x)=0\}
 $$
-is a cone, singular at the origin, and its topology is determined by $p$ and $q$. This article computes the punctured cone, its link, its singular locus and the complement, and records the quaternion, biquaternion and matrix instances. The level sets and their equations are [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html); the orthogonal action is [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html).
+is a cone, singular at the origin, and its topology is determined by $p$ and $q$. This article computes the punctured cone, its link, its singular locus and the complement, and records the quaternion, biquaternion and matrix instances. The level sets and their equations are [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html); the orthogonal action is [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html). The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
 
 **Conventions.** Choose coordinates $x=(x_+,x_-)\in\mathbb R^{p}\oplus\mathbb R^{q}$ with
 $$

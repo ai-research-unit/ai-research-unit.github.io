@@ -229,6 +229,8 @@ The Hermitian subspace $\mathbb{B}_{\Psi}$ is the fixed space of Hermitian conju
 
 ## Further Reading
 
+- [The Informational Sector of the Split Biquaternions](the-informational-sector-of-the-split-biquaternions.html). The sector $\mathbb B_{\Psi}=\mathbb B_{\mathrm{spl}}^{+}$ as an instance of the finite-dimensional informational theory.
+- [The Split-Biquaternion Material Sector](the-split-biquaternion-material-sector.html). The complementary sector $\mathbb B_{\Phi}=\mathbb B_{\mathrm{spl}}^{-}$.
 - Pascual Jordan, "Über eine Klasse nichtassociativer hyperkomplexer Algebren" (1932), for the symmetrized product and the Jordan algebras it defines.
 - I. L. Kantor and A. S. Solodovnikov, *Hypercomplex Numbers: An Elementary Introduction to Algebras* (Springer, 1989), for the Hermitian and anti-Hermitian sectors of algebras with a conjugation.
 - J. P. Ward, *Quaternions and Cayley Numbers: Algebra and Applications* (Kluwer, 1997), for the Hermitian decomposition of the split biquaternion algebra and the forms on its sectors.

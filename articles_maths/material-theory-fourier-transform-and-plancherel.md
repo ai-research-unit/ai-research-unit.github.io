@@ -99,6 +99,7 @@ On the material slice the scalar Fourier transform is coefficientwise and is an 
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Fourier Transform and the Symbol of a Differential Operator](the-fourier-transform-and-the-symbol-of-a-differential-operator.html). The symbol, the determinant and the rank values.
 - [The Plancherel Theorem](the-plancherel-theorem.html). Plancherel for the positive form.
 - [Biquaternion Fourier Inversion on the Degenerate Set: Peirce Coordinates and the Exponential](biquaternion-fourier-inversion-on-the-degenerate-set.html). Inversion inside the algebra.

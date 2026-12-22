@@ -70,6 +70,8 @@ For $A=M_2(\mathbb R)$ with the symplectic involution, $A^{+}=\mathbb R I$ and $
 | $\Delta$ | $-4\det$ on $A^{-}$ |
 
 ## Further Reading
+- [The Informational Sector of the Split Quaternions](the-informational-sector-of-the-split-quaternions.html). The complementary informational sector.
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
 
 - [Split-Quaternion Algebra](split-quaternion-algebra.html). The algebra and its matrix model.
 - [The Quaternion Material Sector](the-quaternion-material-sector.html). The definite companion.

@@ -181,3 +181,8 @@ The **anti-Hermitian part** $K(A) = \{k : k^* = -k\}$ of an algebra with an invo
 - Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, *The Book of Involutions* (American Mathematical Society, 1998), for the symmetric and anti-Hermitian parts of an involution of a central simple algebra.
 - Israel Nathan Herstein, *Rings with Involution* (University of Chicago Press, 1976), for the symmetric and the anti-Hermitian elements of a ring with involution and their Lie structure.
 - James E. Humphreys, *Introduction to Lie Algebras and Representation Theory* (Springer, 1972), for the Lie algebra structure and the graded reading.
+
+## See also
+
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The material sector $A^{-}$ in the general and $\mathrm{C}^{*}$-algebraic setting.
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The finite-dimensional derivation.

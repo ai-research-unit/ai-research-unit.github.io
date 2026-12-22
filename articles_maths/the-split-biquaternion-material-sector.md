@@ -99,6 +99,8 @@ For $\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb
 | $\Delta$ | discriminant of the reduced quartic polynomial |
 
 ## Further Reading
+- [The Informational Sector of the Split Biquaternions](the-informational-sector-of-the-split-biquaternions.html). The complementary informational sector.
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
 
 - [Split-Biquaternion Algebra](split-biquaternion-algebra.html). The algebra, idempotents and isomorphism $\mathbb H\oplus\mathbb H$.
 - [Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html). The four forms and norms.

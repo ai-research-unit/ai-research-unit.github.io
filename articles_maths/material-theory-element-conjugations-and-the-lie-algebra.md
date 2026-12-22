@@ -153,6 +153,7 @@ The material sector is $A_2\oplus B_1=\{iq'_{1t}e_t+\vec q_1\}$ with basis $(ie_
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Four Conjugations](the-four-conjugations.html). The Klein group of conjugations of the algebra.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html). The four blocks and the six subspaces.
 - [The Plain Bilinear Product](the-plain-bilinear-product.html). The plain product and its symmetric form.

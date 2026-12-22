@@ -113,6 +113,7 @@ For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Biquaternion Quadratic Map and Its Julia Sets](the-biquaternion-quadratic-map-and-its-julia-sets.html). The quadratic map on the algebra.
 - [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). The norm and its level sets.
 - [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html). The forms and the identities $H\pm N$.

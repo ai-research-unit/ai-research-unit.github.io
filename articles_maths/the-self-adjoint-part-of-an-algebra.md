@@ -128,3 +128,8 @@ The **self-adjoint part** $H(A) = \{h : h^* = h\}$ of an algebra with an involut
 
 - Nathan Jacobson, *Structure and Representations of Jordan Algebras* (American Mathematical Society, 1968), for the Jordan algebra of the self-adjoint elements and the quadratic representation.
 - Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, *The Book of Involutions* (American Mathematical Society, 1998), for the symmetric parts of the involutions of a central simple algebra.
+
+## See also
+
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The complementary material sector $A^{-}$.
+- [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html). The informational sector $A^{+}$ in finite dimension.

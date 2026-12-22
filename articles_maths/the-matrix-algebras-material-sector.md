@@ -83,6 +83,8 @@ For $A=M_n(\mathbb R)$ with the transpose involution, $A^{+}=\mathrm{Sym}_n$ and
 | $\mu_j$ | rotation-block parameters, eigenvalues $\pm i\mu_j$ |
 
 ## Further Reading
+- [The Informational Sector of the Matrix Algebras](the-informational-sector-of-the-matrix-algebras.html). The complementary informational sector.
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
 
 - [The Discriminant and the Spectral Strata of a Real Matrix](the-discriminant-and-the-spectral-strata-of-a-real-matrix.html). The matrix discriminant and repeated eigenvalues.
 - [The Four Forms and Their Algebraic Norms over R](the-four-forms-and-their-algebraic-norms-over-r.html). The matrix forms and their inertias.

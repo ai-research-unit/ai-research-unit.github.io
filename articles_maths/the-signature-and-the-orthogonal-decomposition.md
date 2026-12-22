@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The signature of the norm $N^{-}$ on the material sector, the orthogonal decomposition of the sector, the hyperbolic planes and the Witt index are the classical invariants of the quadratic form. This article collects the statements for $N^{-}$ and their relation to the definite form $H^{-}$, with the standard references in the corpus. It assumes $N^{-}$ non-degenerate; the radical case is reduced by passing to the quotient.
+The signature of the norm $N^{-}$ on the material sector, the orthogonal decomposition of the sector, the hyperbolic planes and the Witt index are the classical invariants of the quadratic form. This article collects the statements for $N^{-}$ and their relation to the definite form $H^{-}$, with the standard references in the corpus. It assumes $N^{-}$ non-degenerate; the radical case is reduced by passing to the quotient. The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
 
 **Conventions.** $V=A^{-}$, $\dim_{\mathbb R}V=m$, and $N$ is a non-degenerate quadratic form on $V$ with polar form $b_N$. An orthogonal basis is a basis $e_i$ with $b_N(e_i,e_j)=0$ for $i\neq j$. The orthogonal complement of a subspace $W$ is $W^{\perp}=\{v\in V:b_N(v,w)=0\ \text{for all}\ w\in W\}$.
 

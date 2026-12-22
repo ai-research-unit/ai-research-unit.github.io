@@ -88,6 +88,7 @@ $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with centre $i\math
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Element, the Conjugations and the Lie Algebra in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). The commutator and the derived algebra.
 - [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html). The carrier roster and the spin-one carrier.
 - [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html). The group action on the slice.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The zero divisors of an algebra with involution form a cone, and its geometry is organised by the carrier spaces of the algebra's decomposition and by the annihilators of an element. This article defines the carrier spaces, the zero-divisor cone, its relation to the null cone of the norm, the singular locus and the annihilator geometry, with the split-biquaternion and matrix instances. The detailed biquaternion carrier roster is [Material Theory: Carriers and the Zero-Divisor Cone](material-theory-carriers-and-the-zero-divisor-cone.html).
+The zero divisors of an algebra with involution form a cone, and its geometry is organised by the carrier spaces of the algebra's decomposition and by the annihilators of an element. This article defines the carrier spaces, the zero-divisor cone, its relation to the null cone of the norm, the singular locus and the annihilator geometry, with the split-biquaternion and matrix instances. The detailed biquaternion carrier roster is [Material Theory: Carriers and the Zero-Divisor Cone](material-theory-carriers-and-the-zero-divisor-cone.html). The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
 
 **Conventions.** $A$ is a finite-dimensional unital associative real algebra, $N$ is its algebra norm, and $\sigma$ is an involution. For $x\in A$, the **left** and **right annihilators** are
 $$

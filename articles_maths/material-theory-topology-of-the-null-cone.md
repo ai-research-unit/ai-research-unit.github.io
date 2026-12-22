@@ -66,6 +66,7 @@ The material null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html). The ambient cone and its link $S^2\times S^3$.
 - [The Topology of the P-Null Cone of the Quaternion Algebra](the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html). The quaternion analogue.
 - [The Non-Regular Radial Stratum in the Material Sector](material-theory-non-regular-radial-stratum.html). The cone as an algebraic stratum.

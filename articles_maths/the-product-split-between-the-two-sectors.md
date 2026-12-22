@@ -4,7 +4,7 @@
 
 The product of two elements of the material sector has a symmetric part in the informational sector and an alternating part in the material sector. This article writes the split explicitly, states when the product lands entirely in one sector, and discusses the existence of idempotents and nilpotents in $A^{-}$. The idempotent statement is general; the nilpotent statement is not: $A^{-}$ can contain square-zero elements, and the standard biquaternion absence is a property of that instance.
 
-**Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $x\bullet y=\tfrac12(xy+yx)$ and $[x,y]=xy-yx$. The sectors are $A^{+}$ and $A^{-}$.
+**Conventions.** $k$ is a field of characteristic not two, $(A,\sigma)$ is an associative $k$-algebra (not assumed finite-dimensional, unital or topological) with an involution, $x\bullet y=\tfrac12(xy+yx)$ and $[x,y]=xy-yx$. The sectors are $A^{+}$ and $A^{-}$. The finite-dimensional hypotheses return only in the form, strata and analysis articles of the Finite-Dimensional Theory wing.
 
 ## The Product Decomposition
 
@@ -22,6 +22,8 @@ Thus the product of two material elements is the sum of an informational symmetr
 
 *Proof.* The two components of $xy$ lie in the direct sum $A^{+}\oplus A^{-}$; one component vanishes exactly under the stated condition. $\square$
 
+The product split is the algebraic reason $A^{-}$ is a Lie algebra and not an associative algebra. The symmetrised part of a product of two material elements lies in $A^{+}$ and the commutator part lies in $A^{-}$; the full product $xy$ is therefore in neither sector in general, and only its alternating part stays in $A^{-}$. Closure under a product requires the vanishing of one of the two parts (the two corollaries above); closure under the commutator is automatic. In the biquaternion instance the square of a material element is purely informational, $\tilde Q^{2}\in\mathbb B_\Psi$, which is the extreme case $x\bullet y\neq0$, $[x,y]=0$ for the one-variable product.
+
 The mixed products are governed by the same table:
 $$
 A^{+}\cdot A^{-}=\{ab:a\in A^{+},b\in A^{-}\}\subseteq A^{-}\oplus A^{+},
@@ -37,7 +39,7 @@ $$
 $$
 e=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e,
 $$
-and also $\sigma(e^{2})=\sigma(e)=-e$. Hence $e=-e$ in a real vector space, so $e=0$. $\square$
+and also $\sigma(e^{2})=\sigma(e)=-e$. Hence $e=-e$ and, since $2$ is invertible in $k$, $e=0$. $\square$
 
 The statement uses only the involution and characteristic not two. It is not a biquaternion peculiarity.
 
@@ -69,8 +71,10 @@ For $x,y\in A^{-}$, the product splits as $xy=x\bullet y+\tfrac12[x,y]$ with $x\
 | nilpotent | $x^{2}=0$ (or some power zero) |
 
 ## Further Reading
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The finite-dimensional derivation.
 
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The closure table.
 - [Potency Classes and the Four Strata](potency-classes-and-the-four-strata.html). Nilpotents, idempotents, unipotents and the strata.
 - [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The central element $j$ and the exchange of the sectors.
 - [The Squaring Map and its Singularities](the-squaring-map-and-its-singularities.html). The map $x\mapsto x^{2}$ on $A^{-}$.
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The dimension-free wing.

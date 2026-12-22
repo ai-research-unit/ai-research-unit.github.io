@@ -50,8 +50,6 @@
 
 #### The Informational Sector
 
-<a href="../articles_maths/the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>
-
 <a href="../articles_maths/states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>
 
 #### Channels and Measurements
@@ -104,8 +102,12 @@
 
 #### Instances
 
-<a href="../articles_maths/the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>
+<a href="../articles_maths/the-informational-sector-of-the-quaternions.html">The Informational Sector of the Quaternions</a>
 
-<a href="../articles_maths/the-informational-sector-of-the-quaternions-and-split-quaternions.html">The Informational Sector of the Quaternions and Split Quaternions</a>
+<a href="../articles_maths/the-informational-sector-of-the-split-quaternions.html">The Informational Sector of the Split Quaternions</a>
 
 <a href="../articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
+
+<a href="../articles_maths/the-informational-sector-of-the-split-biquaternions.html">The Informational Sector of the Split Biquaternions</a>
+
+<a href="../articles_maths/the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>

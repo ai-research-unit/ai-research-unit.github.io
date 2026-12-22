@@ -1,23 +1,25 @@
-# __Material Theory: The Material Sector, Forms and Strata__
+# __Finite-Dimensional Material Theory: The Material Sector, Forms and Strata__
 
 ## Introduction
 
-**Material Theory** is the general theory of the anti-fixed sector of a finite-dimensional real algebra with an involution. Its object is not a physical substance and not a state space: it is the pair $(A,\sigma)$ together with the anti-Hermitian Lie algebra $A^{-}$, the restrictions of the quadratic forms of $A$, the two predicates of regularity and radiality, the four strata, the null cone and level sets, the congruence action, and the analysis of the sector. The biquaternion series [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html) is the instance at $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ and $\sigma={}^{*}$.
+This is the lead of the Finite-Dimensional Theory wing of **Material Theory**. $A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with its positive involution ${}^{*}$; $A^{+}=\{a:a^{*}=a\}$ is the informational sector, with positive cone $C_+=\{\sum_j a_j^{*}a_j\}$ and canonical positive trace $\tau$, and $A^{-}=\{a:a^{*}=-a\}$ is the **material sector**. The material sector is derived from the finite-dimensional informational hypotheses in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the parent lead is [Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html) and the dimension-free wing is [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The biquaternion series [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html) is the instance at $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ and $\sigma={}^{*}$.
+
+The finite-dimensional theory is the material counterpart of [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html) in the same Part V. Its object is not a physical substance and not a state space: it is the pair $(A,{}^{*})$, the derived anti-Hermitian Lie algebra $A^{-}$, the restrictions of the quadratic forms of $A$, the two predicates of regularity and radiality, the four strata, the null cone and level sets, the congruence action, and the analysis of the sector. It does not define matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
 
 The general theory is the material counterpart of [Informational Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html) in the same Part V. It supplies the definitions and the general statements that the biquaternion material series specialises. It does not define matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
 
 ## The General Object
 
-Let $A$ be a finite-dimensional unital associative real algebra, and let $\sigma$ be an involution of $A$, that is, a real-linear anti-automorphism with $\sigma^2=\mathrm{id}$. Write
+Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra, equivalently a finite-dimensional semisimple complex $*$-algebra with a positive involution, and let $\sigma$ be its involution, a conjugate-linear anti-automorphism with $\sigma^2=\mathrm{id}$. Write
 $$
 A^{+}=\{x\in A:\sigma(x)=x\},\qquad
 A^{-}=\{x\in A:\sigma(x)=-x\}.
 $$
-Because $2$ is invertible in $\mathbb R$, the algebra decomposes as
+Because $2$ is invertible in the base field, the algebra decomposes as
 $$
 A=A^{+}\oplus A^{-},\qquad x=\tfrac12(x+\sigma(x))+\tfrac12(x-\sigma(x)).
 $$
-The subspace $A^{-}$ is the **material sector** of $(A,\sigma)$ and $A^{+}$ is the **informational sector**. Neither is in general a subalgebra of $A$. The commutator $[x,y]=xy-yx$ does close in $A^{-}$; $A^{-}$ is a real Lie algebra. The symmetrised product $x\bullet y=\tfrac12(xy+yx)$ gives the complementary product split. The sector names are general; the letters $\mathbb B_\Phi$ and $\mathbb B_\Psi$ are reserved for the biquaternion instance.
+The subspace $A^{-}$ is the **material sector** of $(A,\sigma)$ and $A^{+}$ is the **informational sector**. Neither is in general a subalgebra of $A$. The commutator $[x,y]=xy-yx$ does close in $A^{-}$; $A^{-}$ is a real Lie algebra. The symmetrised product $x\bullet y=\tfrac12(xy+yx)$ lands in $A^{+}$ and gives the complementary product split. The sector contains no nonzero idempotent, no positive element and no order unit; the description of the sector as a real vector space is real-linear because the involution is conjugate-linear. The sector names are general; the letters $\mathbb B_\Phi$ and $\mathbb B_\Psi$ are reserved for the biquaternion instance.
 
 The algebra is assumed to carry a non-degenerate quadratic form $N$ and a positive definite quadratic form $H$. In the principal instances $N$ is multiplicative (an algebra norm) and $H$ is positive definite; the general statements below say when multiplicativity is used. The restrictions of $N$ and $H$ to $A^{-}$ are written $N^{-}$ and $H^{-}$ when the notation needs the sector.
 
@@ -26,6 +28,17 @@ $$
 \Delta(x)=\tau(x)^{2}-4\nu(x).
 $$
 In the biquaternion instance the reduced quadratic polynomial of an element is $\eta^{2}-2\,\mathrm{Sc}(x)\eta+N(x)$ and its discriminant is $-4B^{2}$. In every case the characteristic polynomial of the left multiplication $L_x$ is not the radiality invariant: it repeats the reduced polynomial with the multiplicities of the regular representation and its discriminant vanishes for that reason.
+
+## The Derivation from the Informational Hypotheses
+
+The standing hypotheses of the finite-dimensional informational theory are $A$, $A^{+}$, $C_+$, $1$ and $\tau$; the material sector is their complement. The derivation is repeated here in one paragraph and proved in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html):
+- $A=A^{+}\oplus A^{-}$ and $a=\tfrac12(a+a^{*})+\tfrac12(a-a^{*})$ (real-linear);
+- $A^{-}$ contains no nonzero idempotent, $A^{-}\cap C_+=\{0\}$, and $x^{2}=-x^{*}x\in -C_+$ for $x\in A^{-}$;
+- the six product inclusions, so $A^{-}$ is a Lie algebra for the commutator and $A^{+}$ a Jordan algebra for the symmetrised product;
+- the scalar exchange $iA^{+}=A^{-}$ and the borrowed spectrum $x=ih$, $h=-ix\in A^{+}$, with spectral projections in $A^{+}$;
+- what the sector inherits ($\tau^{-}$, the forms, the congruence action) and what it does not (states, channels, entropy).
+
+A terminological note: in a complex algebra the exchange uses the scalar $i$ of the base field; the internal element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ is a real-algebra device, treated in [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html).
 
 ## The Forms and Two Quadratics
 
@@ -98,17 +111,19 @@ The thematic extensions are listed under the headings of `maths.md`; they develo
 
 ## Limits
 
-The theory is pure algebra and its real analysis. It defines no physical model, no four-momentum, no mass shell, no energy, no time, no spacetime and no dynamics. "Material" is the name of the anti-fixed sector $A^{-}$, not of matter; "informational" is the name of $A^{+}$. The level sets of $N$ replace the mass shell, the congruence group replaces the Lorentz group, and the characteristic set replaces the dispersion relation only in the sense of the algebraic identifications stated in the articles. No state, positive cone, channel, measurement, entropy or probability is defined here.
+The theory is pure finite-dimensional algebra and its real analysis. It defines no physical model, no four-momentum, no mass shell, no energy, no time, no spacetime and no dynamics. "Material" is the name of the anti-fixed sector $A^{-}$, not of matter; "informational" is the name of $A^{+}$. The level sets of $N$ replace the mass shell, the congruence group replaces the Lorentz group, and the characteristic set replaces the dispersion relation only in the sense of the algebraic identifications stated in the articles. No state, positive cone, channel, measurement, entropy or probability is defined here.
+
+The forms, the signatures, the strata, the congruence action and the analysis below are the finite-dimensional statements. In infinite dimension they fail or need new hypotheses, while the decomposition and the algebraic sector statements remain; the boundary is recorded in [What Survives and What Fails in Infinite Dimension](what-survives-and-what-fails-in-infinite-dimension.html) and the dimension-free statements in [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html).
 
 ## Summary
 
-The general object of Material Theory is a finite-dimensional unital associative real algebra $(A,\sigma)$ with involution and non-degenerate quadratic forms $N$ and $H$, with $H$ positive definite. The material sector is the anti-fixed space $A^{-}$; it is a Lie algebra for the commutator and not in general a subalgebra. Regularity is $N(x)\neq0$, radiality is the distinctness of the roots of the reduced polynomial (for a quadratic element, $\Delta=\tau^{2}-4\nu\neq0$), and the two conditions give the four strata $\Sigma_{ij}$. The null cone is $\{N=0\}\setminus\{0\}$; the congruence $C_g(x)=gx\sigma(g)$ preserves $N$ when $|N(g)|=1$ and the unitary subgroup preserves $H$; the wave operator of signature $(p,q)$ has symbol $N$ and characteristic set the dual null cone. The biquaternion series is the instance $A=\mathbb B$, $\sigma={}^{*}$.
+The object of Finite-Dimensional Material Theory is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ with its involution ${}^{*}$ and non-degenerate quadratic forms $N$ and $H$ on the underlying real vector space, with $H$ positive definite. The material sector is the anti-fixed space $A^{-}$; it is a Lie algebra for the commutator and not in general a subalgebra. Regularity is $N(x)\neq0$, radiality is the distinctness of the roots of the reduced polynomial (for a quadratic element, $\Delta=\tau^{2}-4\nu\neq0$), and the two conditions give the four strata $\Sigma_{ij}$. The null cone is $\{N=0\}\setminus\{0\}$; the congruence $C_g(x)=gx\sigma(g)$ preserves $N$ when $|N(g)|=1$ and the unitary subgroup preserves $H$; the wave operator of signature $(p,q)$ has symbol $N$ and characteristic set the dual null cone. The biquaternion series is the instance $A=\mathbb B$, $\sigma={}^{*}$.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
-| $(A,\sigma)$ | finite-dimensional unital associative real algebra with involution |
+| $(A,{}^{*})$ | finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with involution |
 | $A^{+},A^{-}$ | informational and material sectors |
 | $N,H$ | non-degenerate and positive definite quadratic forms on $A$ |
 | $N^{-},H^{-}$ | their restrictions to $A^{-}$ |
@@ -121,6 +136,10 @@ The general object of Material Theory is a finite-dimensional unital associative
 
 ## Further Reading
 
+- [Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html). The parent lead.
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The dimension-free statements.
+- [What Survives and What Fails in Infinite Dimension](what-survives-and-what-fails-in-infinite-dimension.html). The limits.
 - [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html). The sector decomposition, the commutator Lie algebra and the closure table.
 - [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html). Quadratic forms, polar forms and Sylvester inertia.
 - [The Discriminant and the Spectral Strata of a Real Matrix](the-discriminant-and-the-spectral-strata-of-a-real-matrix.html). The discriminant of a minimal/characteristic polynomial and the spectral strata.

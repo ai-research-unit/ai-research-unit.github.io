@@ -58,6 +58,7 @@ $\Sigma_{00}=\{0\}$ is the zero-dimensional stratum, the single nilpotent elemen
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Topology of the Null Cone in the Material Sector](material-theory-topology-of-the-null-cone.html). The link and the singular apex.
 - [The Non-Regular Radial Stratum in the Material Sector](material-theory-non-regular-radial-stratum.html). The cone minus the apex.
 - [The Regular Non-Radial Stratum in the Material Sector](material-theory-regular-non-radial-stratum.html). The line whose missing origin this is.

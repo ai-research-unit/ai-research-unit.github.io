@@ -4,13 +4,15 @@
 
 The material sector $A^{-}$ of an algebra with involution is closed under the commutator and therefore carries a real Lie algebra structure. This article records the bracket, the centre, the derived algebra, the ideals, the Killing form and the mixed commutators between the two sectors, and lists the Lie algebras of the standard instances. The closure of the bracket is from [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html); the general Lie-theoretic vocabulary is [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html).
 
-**Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, and $[x,y]=xy-yx$ is the commutator. The Lie algebra of $A^{-}$ is written $\mathfrak g^-=(A^{-},[\ ,\ ])$. The adjoint operator is $\operatorname{ad}_x(y)=[x,y]$.
+**Conventions.** $k$ is a field of characteristic not two, $(A,\sigma)$ is an associative $k$-algebra (not assumed finite-dimensional, unital or topological) with an involution, $A^{-}$ is its material sector, and $[x,y]=xy-yx$ is the commutator. The Lie algebra of $A^{-}$ is written $\mathfrak g^-=(A^{-},[\ ,\ ])$. The adjoint operator is $\operatorname{ad}_x(y)=[x,y]$.
 
 ## The Bracket and the Centre
 
 **Proposition (Lie algebra).** $A^{-}$ is closed under the commutator and $\mathfrak g^-$ is a real Lie algebra: the bracket is bilinear and alternating, and the Jacobi identity holds as a consequence of associativity of $A$.
 
 *Proof.* The closure is the inclusion $[A^{-},A^{-}]\subseteq A^{-}$ of the closure table. Bilinearity and alternation are immediate; the Jacobi identity is the usual computation in any associative algebra. $\square$
+
+**The tangent Lie algebra of the unitary group.** When $A$ is a $\mathrm{C}^{*}$-algebra (or a real Banach algebra with isometric involution), the unitaries form the group $U(A)=\{u\in A:u^{*}u=uu^{*}=1\}$ and $A^{-}=T_1U(A)$; the Lie algebra of $U(A)$ is $A^{-}$ with the commutator, so $\mathfrak g^-$ is the tangent Lie algebra of the unitary group. This holds in every dimension; the group, its exponential map and the Cayley transform are [The Material Sector and the Unitary Group](the-material-sector-and-the-unitary-group.html).
 
 **Proposition (centre).** The centre of $\mathfrak g^-$ is
 $$
@@ -63,8 +65,10 @@ The material sector $A^{-}$ is a real Lie algebra for the commutator, called the
 | $K$ | Killing form |
 
 ## Further Reading
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The finite-dimensional derivation.
 
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The decomposition and the bracket closure.
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The dimension-free wing.
 - [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html). Lie algebras, ideals, solvability and semisimplicity.
 - [The Adjoint Action on a Material Sector](material-theory-representations-and-the-adjoint-action.html). The adjoint group and its orbits.
 - [Representations of the Material Lie Algebra](material-theory-representations-and-the-adjoint-action.html). Representations and weights.

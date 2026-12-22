@@ -69,6 +69,7 @@ $\Sigma_{10}$ is the punctured line $i\mathbb{R}^{\times}e_t$, of dimension one 
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The partition and the other three cells.
 - [The Regular Radial Stratum in the Material Sector](material-theory-regular-radial-stratum.html). The open dense cell.
 - [The Non-Regular Non-Radial Stratum in the Material Sector](material-theory-non-regular-non-radial-stratum.html). The origin removed from the line.

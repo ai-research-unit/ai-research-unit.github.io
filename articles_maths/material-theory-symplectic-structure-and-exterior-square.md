@@ -123,6 +123,7 @@ Alternating forms and the exterior square on the material slice both have dimens
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [The Alternating Forms and the Exterior Square of the Biquaternion Carrier](the-alternating-forms-and-the-exterior-square-of-the-biquaternion-carrier.html). The forms, the Pfaffian, the Hodge star and the Klein quadric.
 - [The Exterior Square, the Splitting and the Klein Quadric of $\mathbb C^4$](the-exterior-square-the-splitting-and-the-klein-quadric-of-c4.html). The complex exterior square.
 - [The Exterior Square and the Symplectic Form on $\mathbb C^2$](the-exterior-square-and-the-symplectic-form-on-c2.html). The one-dimensional spinor case.

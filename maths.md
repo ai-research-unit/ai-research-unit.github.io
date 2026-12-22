@@ -4744,6 +4744,52 @@
 
 ## PART V : INFORMATIONAL-MATERIAL THEORY
 
+## Foundations of Informational-Material Theory
+
+<!-- the common setting shared by the three algebraic categories of Part V: an algebra with an involution and its space, the space and the adjoint involution, the two sectors and their product table, the exchange between the sectors, the forms $N$ and $H$ with the companions $P$ and $\mathrm{Kr}$, the trace $\tau$, the positive cone $C_+$ and the order unit, and the six standing hypotheses (H-iso, N-iso, N-mult, H-compat, trace, fs). It defines no state, no channel, no entropy and no probability, and adds no structure layer: it is the dictionary on which Informational Theory, Material Theory and The Two Sectors rest. The particular case is the parent heading Informational-Material Theory on Biquaternions in Part VIII. -->
+
+<a href="articles_maths/foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>
+<!-- lead: the algebra with involution $(A,\sigma)$ and the space $(S,h)$ with the adjoint involution; the two sectors $A^+$ and $A^-$ and the decomposition; the product table and the exchange; the forms $N$ and $H$ and the companions $P$ and $\mathrm{Kr}$; the trace $\tau$; the positive cone $C_+$ and the order unit; the six standing hypotheses; the conventions; the division of labour with the three sibling categories and the guide to the category. -->
+
+### The Common Object
+
+<a href="articles_maths/the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a>
+<!-- a linear space $S$ over $k$ (real or complex) with a sesquilinear form $h$, possibly degenerate; the adjoint $T^{\dagger}$ defined by $h(Tx,y)=h(x,T^{\dagger}y)$ in the non-degenerate case and the quotient $S/R$ by the radical in the degenerate case; the algebra $A$ of operators stable under the adjoint and its involution $\sigma$; the two readings of the setting; the carrier module; the delegation to Part I Hermitian Algebras and to Part II Hilbert Spaces and Hilbert Algebras; no positivity, no completion. -->
+
+<a href="articles_maths/the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>
+<!-- the two forms $N$ (non-degenerate) and $H$ (positive definite) on the algebra with involution and their restrictions $N^\pm$, $H^\pm$ to the sectors; the companion forms $P(x,y)=\tau(xy)$ and $\mathrm{Kr}(x,y)=H(J_0x,y)$; the trace $\tau$, its cyclicity and normalisation; the cone $C_+=\{\sum_i a_i\sigma(a_i)\}$ and the order unit $1$; pointedness under (fs) or reducedness; the real and complex types. -->
+
+<a href="articles_maths/the-standing-hypotheses.html">The Standing Hypotheses</a>
+<!-- the six standing hypotheses (H-iso, N-iso, N-mult, H-compat, trace, fs) stated once and named; the convention that the general theory uses a hypothesis only when a statement names it; the form of each hypothesis, what uses it and the leads that cite it. -->
+
+<a href="articles_maths/the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>
+<!-- the cone $C_+=\{\sum_i a_i\sigma(a_i)\}\subseteq A^+$; reducedness and pointedness; $A^+$ as a Jordan algebra and the cone; the relation with the trace and the states; the instances. -->
+
+### The Two Sectors and the Exchange
+
+<a href="articles_maths/the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>
+<!-- the informational sector A^+ = {a : a* = a}; the Hermitian decomposition; the positive cone and the order unit; the Jordan structure and the spectral resolution; the real-type variants. -->
+
+<a href="articles_maths/the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>
+<!-- the eigenspaces $A^+$ and $A^-$ of the involution in any dimension; the material sector as the anti-fixed part; the positivity and tangent-space statements; the algebra norm and the first examples. -->
+
+<a href="articles_maths/the-product-split-between-the-two-sectors.html">The Product Split Between the Two Sectors</a>
+<!-- the projections of a product onto the four sector products $A^+A^+$, $A^+A^-$, $A^-A^+$, $A^-A^-$ in any dimension; the symmetric and the alternating parts; the Lie-algebra and non-associative reading. -->
+
+<a href="articles_maths/the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>
+<!-- a central element $j$ fixed or anti-fixed by the involution; left multiplication exchanging $A^+$ and $A^-$; the scalar $i$ in the complex case; the consequences for the forms and the strata. -->
+
+<a href="articles_maths/the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>
+<!-- a real-linear isomorphism $J$ exchanging $A^+$ and $A^-$ and anticommuting with $\sigma$; the canonical exchange $J=L_j$ for a central anti-fixed $j$ with $j^2=-1$; the action on the sectors, the trace and the discriminant. -->
+
+<a href="articles_maths/the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>
+<!-- the lemma: if $\sigma$ is an isometry of $H$ then $A^+\perp_H A^-$ and $A=A^+\oplus_H A^-$; if $\sigma$ is an isometry of $N$ then $A^+\perp_N A^-$; the positive definiteness of the restrictions and the radical in the degenerate case. -->
+
+### Classification of the Finite-Dimensional Cases
+
+<a href="articles_maths/the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>
+<!-- the ten structural requirements R1-R10; the classification and the minimal cases: M_2(C) is the minimal complex case (operator algebra of one qubit, sector Herm_2(C)); M_2(R) is the minimal real-type algebra with a nontrivial sector; the scalar systems fail. -->
+
 ## Probability and Ergodic Theory
 
 ### Theory
@@ -4926,9 +4972,6 @@
 
 #### The Informational Sector
 
-<a href="articles_maths/the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>
-<!-- the informational sector A^+ = {a : a* = a}; the Hermitian decomposition; the positive cone and the order unit; the Jordan structure and the spectral resolution; the real-type variants. -->
-
 <a href="articles_maths/states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>
 <!-- states as positive elements of the sector with trace one; the positive cone; purity and the extremal points; the matrix case. -->
 
@@ -5000,37 +5043,66 @@
 
 #### Instances
 
-<a href="articles_maths/the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>
-<!-- the matrix algebras M_n(C), M_n(R), M_n(H); Hermitian sectors, positive cones, traces and states. -->
+<a href="articles_maths/the-informational-sector-of-the-quaternions.html">The Informational Sector of the Quaternions</a>
+<!-- the quaternion algebra with its conjugation; the trivial sector R; the division-algebra obstruction and the complexification to the biquaternion. -->
 
-<a href="articles_maths/the-informational-sector-of-the-quaternions-and-split-quaternions.html">The Informational Sector of the Quaternions and Split Quaternions</a>
-<!-- the quaternion algebra with its conjugation (trivial sector R) and the split-quaternion algebra with its positive involution (sector Sym_2(R)); the complexification to the biquaternion. -->
+<a href="articles_maths/the-informational-sector-of-the-split-quaternions.html">The Informational Sector of the Split Quaternions</a>
+<!-- the split-quaternion algebra with its positive involution (sector Sym_2(R)); the real matrix algebra M_2(R); the state disc and entropy. -->
 
 <a href="articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
 <!-- the biquaternion algebra B = C tensor H = M_2(C); the sector Herm_2(C); the trace 2 Sc; the states; minimality; the pointer to the twenty-article Part VIII series. -->
 
+<a href="articles_maths/the-informational-sector-of-the-split-biquaternions.html">The Informational Sector of the Split Biquaternions</a>
+<!-- the split-biquaternion algebra C_spl tensor H = H + H; the sector {a e_t + j q'}; the Jordan algebra; the absent positive cone and states; comparison with the biquaternion sector. -->
+
+<a href="articles_maths/the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>
+<!-- the matrix algebras M_n(C), M_n(R), M_n(H); Hermitian sectors, positive cones, traces and states. -->
+
 ## Material Theory
 
-<!-- the general material theory: the material sector of an algebra with involution, its commutator Lie algebra, the forms and their signatures, the four strata of regularity and radiality, the level sets and the null cone, the congruence action and the analysis of the sector; the particular case is the series Material Theory on Biquaternions in Part VIII. The entries below are the general articles; the instance articles are listed at the end of the category. -->
+<!-- the theory of the anti-fixed sector $A^-$ of an associative algebra with involution, with two wings mirroring Informational Theory: the General Theory wing (any dimension, including the $\mathrm{C}^*$-algebra case, the unitary group and the limits in infinite dimension) and the Finite-Dimensional Theory wing (the anti-fixed complement of the finite-dimensional informational sector: the derivation, the forms and signatures, the four strata, the null cone, the congruence action, the analysis and the instances). The decomposition $A=A^+\oplus A^-$ is dimension-free. The particular case is the series Material Theory on Biquaternions in Part VIII. The entries below are the general articles; the instance articles are listed at the end of the category. -->
 
-### Material Sectors
+<a href="articles_maths/material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>
+<!-- parent lead: the two wings of Material Theory; the object $A=A^+\oplus A^-$ of an algebra with involution; the decomposition is dimension-free; the general wing and the finite-dimensional wing; the pointer to the biquaternion instance. -->
 
-<a href="articles_maths/material-theory-the-material-sector-forms-and-strata.html">Material Theory: The Material Sector, Forms and Strata</a>
-<!-- lead: the material sector $A^-$ and the informational sector $A^+$ of an algebra with involution; the product split, the commutator Lie algebra, the forms and their signatures, the four strata, the congruence action and the analysis; the guide to the series. -->
+### General Theory
 
-<a href="articles_maths/the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>
-<!-- the eigenspaces $A^+$ and $A^-$ of the involution; the material sector as the anti-fixed part; its dimension, the algebra norm and the first examples. -->
+<!-- the dimension-free wing: the anti-fixed sector of an associative algebra with involution in any dimension, its commutator Lie algebra, the $\mathrm{C}^*$-algebra and von Neumann case, the unitary group, the borrowed spectrum, and what survives and what fails in infinite dimension. -->
 
-<a href="articles_maths/the-product-split-between-the-two-sectors.html">The Product Split Between the Two Sectors</a>
-<!-- the projections of a product onto the four sector products $A^+A^+$, $A^+A^-$, $A^-A^+$, $A^-A^-$; the symmetric and the alternating parts. -->
+<a href="articles_maths/material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>
+<!-- wing lead: the decomposition $A=A^+\oplus A^-$ over a field of characteristic not two; the closure table, the commutator Lie algebra and the symmetrised product; no idempotent and no positive element in $A^-$; the central exchange; the $\mathrm{C}^*$-algebra overview; the borrowed spectrum; the limits in infinite dimension. -->
+
+#### The Material Sector of a General Algebra
 
 <a href="articles_maths/the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>
-<!-- the commutator $[x,y]=xy-yx$ on $A^-$; the Jacobi identity and the Lie algebra structure; its center and derived algebra; the examples. -->
+<!-- the commutator $[x,y]=xy-yx$ on $A^-$ in any dimension; the Jacobi identity and the Lie algebra structure; the tangent Lie algebra of the unitary group; its center and derived algebra; the examples. -->
 
-<a href="articles_maths/the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>
-<!-- a central element $j$ fixed or anti-fixed by the involution; left multiplication exchanging $A^+$ and $A^-$; the consequences for the forms and the strata. -->
+#### Material Sectors of C*-Algebras
 
-### Forms and Signatures
+<a href="articles_maths/the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a>
+<!-- the anti-fixed sector of a $\mathrm{C}^*$-algebra; closed real subspaces and the Banach structures; $A^-$ a real Banach Lie algebra and the tangent space of $U(A)$; $A^-\cap C_+=\{0\}$; no idempotent, no order unit; the state restrictions and the borrowed spectrum; the absent trace, entropy and minimal projections. -->
+
+<a href="articles_maths/the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>
+<!-- the unitary group $U(A)$ and the Banach Lie group structure; $A^-=T_1U(A)$; the exponential map (local homeomorphism, not surjective for $C(S^1)$, surjective for $B(H)$); the Cayley transform; Stone's theorem; the inner adjoint action; the examples. -->
+
+#### What Survives and What Fails in Infinite Dimension
+
+<a href="articles_maths/what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>
+<!-- the dimension-free statements that survive (decomposition, closure table, no idempotent, no positive element, the exchange, the unitary tangent space, the borrowed spectrum); the table of finite-dimensional statements and their general substitutes (finite spectral resolution, trace, states, entropy, Choi rank, tensor products, primitive idempotents, the forms $N$ and $H$). -->
+
+### Finite-Dimensional Theory
+
+<!-- the finite-dimensional wing: a finite-dimensional unital complex $\mathrm{C}^*$-algebra with involution, its informational sector $A^+$, positive cone $C_+$, trace $\tau$ and states, the derived anti-fixed complement $A^-$, the forms and signatures, the four strata, the null cone, the congruence action, the analysis and the instances. The biquaternion series in Part VIII is the instance at $M_2(\mathbb C)$. -->
+
+<a href="articles_maths/material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a>
+<!-- wing lead: the derived material sector $A^-$ and the informational sector $A^+$ of a finite-dimensional unital complex $\mathrm{C}^*$-algebra; the derivation, the product split, the commutator Lie algebra, the forms and their signatures, the four strata, the congruence action and the analysis; the guide to the wing. -->
+
+#### The Material Sector
+
+<a href="articles_maths/the-material-sector-of-a-finite-dimensional-informational-theory.html">The Material Sector of a Finite-Dimensional Informational Theory</a>
+<!-- the derivation of $A^-$ from the hypotheses $A^+$, $C_+$, $1$, $\tau$; the decomposition, the no-idempotent and no-positive-element statements, the closure table, the scalar exchange $iA^+=A^-$, the borrowed spectrum $x=ih$ with $h=-ix\in A^+$; what is inherited and what does not transfer; the real-type case. -->
+
+#### Forms and Signatures
 
 <a href="articles_maths/quadratic-forms-on-a-material-sector.html">Quadratic Forms on a Material Sector</a>
 <!-- the forms induced on $A^-$ by the algebra norm, the trace and the positive definite form; the quadratic forms, their polar forms and their Gram matrices. -->
@@ -5047,7 +5119,7 @@
 <a href="articles_maths/the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>
 <!-- the Krein companion $\mathrm{Kr}_J(x,y)=H(Jx,y)$ of a positive definite form $H$ and a self-adjoint involution $J$; its signature and its relation to the algebra norm. -->
 
-### Regularity and Radiality
+#### Regularity and Radiality
 
 <a href="articles_maths/regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a>
 <!-- regularity $N(x)\neq0$ and radiality $B(x)^2=Q_x^2+Q_y^2+Q_z^2=0$; the two quadratic conditions; their interaction on the slices. -->
@@ -5064,7 +5136,7 @@
 <a href="articles_maths/the-strata-on-a-material-sector.html">The Strata on a Material Sector</a>
 <!-- the restriction of the four strata to the material sector; which strata are nonempty; the quaternion, split-quaternion and biquaternion instances. -->
 
-### Congruence and Orbits
+#### Congruence and Orbits
 
 <a href="articles_maths/the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>
 <!-- congruence $x\mapsto qx\sigma(q)$; preservation of the norm; the congruence group and its Lie algebra; the orthogonal subgroup. -->
@@ -5081,7 +5153,7 @@
 <a href="articles_maths/the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>
 <!-- the punctured null cone and its link $S^{p-1}\times S^{q-1}$; the singular locus and the components of the complement; the Lorentzian case. -->
 
-### Analysis on a Material Sector
+#### Analysis on a Material Sector
 
 <a href="articles_maths/the-derivative-and-the-wave-operator-on-a-material-sector.html">The Derivative and the Wave Operator on a Material Sector</a>
 <!-- the derivative along the sector, the first-order operator and the second-order d'Alembertian with symbol $N$. -->
@@ -5098,7 +5170,7 @@
 <a href="articles_maths/the-symplectic-form-and-the-lagrangian-material-sector.html">The Symplectic Form and the Lagrangian Material Sector</a>
 <!-- the balanced hypothesis $\dim A^+=\dim A^-$; compatible symplectic forms from complex structures exchanging the sectors; $A^-$ as a Lagrangian subspace; the exterior square. -->
 
-### Instances
+#### Instances
 
 <a href="articles_maths/the-quaternion-material-sector.html">The Quaternion Material Sector</a>
 <!-- the definite instance: $A^-=\operatorname{Im}\mathbb H$, $N$ positive definite, the commutator and the congruence orbits. -->
@@ -5115,20 +5187,12 @@
 <a href="articles_maths/the-matrix-algebras-material-sector.html">The Matrix Algebras Material Sector</a>
 <!-- $A^-=\mathfrak{so}(n)$; the determinant form on the skew matrices; the rank strata and the orbits. -->
 
-## Informational-Material Synthesis
+## The Two Sectors
 
-<!-- the general informational-material synthesis: the pair of sectors $A^+$ and $A^-$ of an algebra with involution compared, the exchange between the sectors, the forms and norms on the two sectors, the spectrum and symmetric functions, the invariant identity, similarity and congruence, the null cones, the idempotents and the squaring map, and what transfers between the two sector theories; the particular case is the series Informational-Material Synthesis on Biquaternions in Part VIII. The entries below are the general articles; the instance articles are listed at the end of the category. -->
+<!-- the comparison of the informational and material sectors of the same algebra with involution: the pair $(A^+,A^-)$, the restrictions of $N$ and $H$ compared, the shared spectrum and symmetric functions, the invariant identity, the discriminant, the two group actions and the orbits, the two null cones and the squaring map, the idempotents, and the classification of what transfers and what does not. The common setting — the sectors, the exchange, the orthogonality, the forms, the trace, the cone, the standing hypotheses — is in Foundations of Informational-Material Theory. No state, no channel, no entropy and no probability is defined here. The particular case is Informational-Material Synthesis on Biquaternions in Part VIII. -->
 
-### The Two Sectors
-
-<a href="articles_maths/informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a>
+<a href="articles_maths/informational-material-synthesis-the-two-sectors-and-their-comparison.html">The Two Sectors and Their Comparison</a>
 <!-- lead: the pair $(A^+,A^-)$ of an algebra with involution; the standing hypotheses; the comparison questions; the division of labour with Material Theory and Informational Theory; the guide to the series. -->
-
-<a href="articles_maths/the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>
-<!-- a real-linear isomorphism $J$ exchanging $A^+$ and $A^-$ and anticommuting with $\sigma$; the canonical exchange $J=L_j$ for a central anti-fixed $j$ with $j^2=-1$; the action on the sectors, the trace and the discriminant. -->
-
-<a href="articles_maths/the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>
-<!-- the lemma: if $\sigma$ is an isometry of $H$ then $A^+\perp_H A^-$ and $A=A^+\oplus_H A^-$; if $\sigma$ is an isometry of $N$ then $A^+\perp_N A^-$; the positive definiteness of the restrictions and the radical in the degenerate case. -->
 
 ### Forms and Norms Compared
 
@@ -5137,9 +5201,6 @@
 
 <a href="articles_maths/the-inertias-and-signatures-of-the-two-sectors.html">The Inertias and Signatures of the Two Sectors</a>
 <!-- the inertias $(p_\pm,q_\pm)$ of $N^\pm$ and the positive definiteness of $H^\pm$; the relation of the two inertias to the ambient inertia; the effect of an exchange and the biquaternion signatures $(1,3)$ and $(3,1)$. -->
-
-<a href="articles_maths/the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>
-<!-- the cone $C_+=\{\sum_i a_i\sigma(a_i)\}\subseteq A^+$; reducedness and pointedness; $A^+$ as a Jordan algebra and the cone; the relation with the trace and the states; the instances. -->
 
 ### Spectrum, Invariants and the One Identity
 
@@ -8025,7 +8086,8 @@
 #### Peirce Data of the Four Strata
 
 <a href="articles_maths/the-peirce-data-of-the-regular-radial-stratum.html">The Peirce Data of the Regular Radial Stratum</a>
-<!-- The Peirce data of $\Sigma_{11}$ relative to the spectral pair: the pair $	ilde\Pi_{\mathrm{id},\pm}=	frac12(e_t\pmec{Ζ})$, the eigenvalues $\lambda_\pm=Q_t\pm iB$, the diagonal Peirce form with both coefficients non-zero, the Peirce matrix $\operatorname{diag}(\lambda_+,\lambda_-)$, the two non-zero mixed corners and their nilpotents, the eigenbasis, no exceptions. -->
+<!-- The Peirce data of $\Sigma_{11}$ relative to the spectral pair: the pair $	ilde\Pi_{\mathrm{id},\pm}=	frac12(e_t\pm
+ec{Ζ})$, the eigenvalues $\lambda_\pm=Q_t\pm iB$, the diagonal Peirce form with both coefficients non-zero, the Peirce matrix $\operatorname{diag}(\lambda_+,\lambda_-)$, the two non-zero mixed corners and their nilpotents, the eigenbasis, no exceptions. -->
 
 <a href="articles_maths/the-peirce-data-of-the-regular-non-radial-stratum.html">The Peirce Data of the Regular Non-Radial Stratum</a>
 <!-- The Peirce data of $\Sigma_{10}$: the central line where every pair is a Peirce pair and the matrix is $Q_tI$; the non-scalar part where no idempotent commutes with $	ilde Q$, the adapted pair from a nilpotent, the matrix $J_2(Q_t)$, no eigenbasis; the Peirce coordinates as the transverse isotropic cone. -->

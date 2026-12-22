@@ -4,7 +4,7 @@
 
 A central element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the two sectors: multiplication by $j$ sends $A^{-}$ to $A^{+}$ and $A^{+}$ to $A^{-}$. The anti-fixedness is essential; centrality and $j^{2}=-1$ alone give a one-sided inclusion. This article states the exchange, the sign change of the forms, and the biquaternion instance $j=i$.
 
-**Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution. The element $j\in A$ is central, $j^{2}=-1$ and $\sigma(j)=-j$.
+**Conventions.** $k$ is a field of characteristic not two, $(A,\sigma)$ is an associative $k$-algebra (not assumed finite-dimensional, unital or topological) with an involution. The element $j\in A$ is central, $j^{2}=-1$ and $\sigma(j)=-j$. In a complex $*$-algebra the scalar $i$ of the base field exchanges the sectors without the need of an internal $j$; the internal exchange is the real-algebra device.
 
 ## The Exchange
 
@@ -72,8 +72,10 @@ A central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the sectors, $jA^{+}=
 | $jA^{\pm}$ | exchanged sectors |
 
 ## Further Reading
+- [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The finite-dimensional derivation.
 
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The sectors.
 - [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html). The unitary subgroup containing $j$.
 - [The Four Forms of a Biquaternion Algebra](the-four-forms-and-their-algebraic-norms.html). The forms on $\mathbb B$.
-- [The Biquaternion Material Sector](material-theory-the-material-sector-forms-and-strata.html). The instance.
+- [The Biquaternion Material Sector](the-biquaternion-material-sector.html). The instance.
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The dimension-free wing; the scalar exchange in a complex algebra.

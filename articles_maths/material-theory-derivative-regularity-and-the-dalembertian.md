@@ -113,6 +113,7 @@ On the material slice $\tilde Q=iq'_te_t+\vec q$, the Cauchy–Riemann operator 
 
 ## Further Reading
 
+- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [Biquaternion Analysis](biquaternion-analysis.html). The gradient, the d'Alembertian and the slices.
 - [Biquaternion Regular Functions](biquaternion-regular-functions.html). Regularity and the Cauchy–Riemann system.
 - [The First-Order Root of the Biquaternion d'Alembertian](the-first-order-root-of-the-biquaternion-d-alembertian.html). Factorization versus single square.
