@@ -200,7 +200,7 @@
 
 #### [Material Theory](site_map/maths-material-theory.html)
 
-#### [The Two Sectors](site_map/maths-the-two-sectors.html)
+#### [The Two Sectors of the Informational-Material Theory](site_map/maths-the-two-sectors-of-the-informational-material-theory.html)
 
 ### [PART VI : CATALOGUES](maths.html#part-vi-catalogues)
 

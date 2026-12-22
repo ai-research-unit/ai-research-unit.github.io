@@ -4746,7 +4746,7 @@
 
 ## Foundations of Informational-Material Theory
 
-<!-- the common setting shared by the three algebraic categories of Part V: an algebra with an involution and its space, the space and the adjoint involution, the two sectors and their product table, the exchange between the sectors, the forms $N$ and $H$ with the companions $P$ and $\mathrm{Kr}$, the trace $\tau$, the positive cone $C_+$ and the order unit, and the six standing hypotheses (H-iso, N-iso, N-mult, H-compat, trace, fs). It defines no state, no channel, no entropy and no probability, and adds no structure layer: it is the dictionary on which Informational Theory, Material Theory and The Two Sectors rest. The particular case is the parent heading Informational-Material Theory on Biquaternions in Part VIII. -->
+<!-- the common setting shared by the three algebraic categories of Part V: an algebra with an involution and its space, the space and the adjoint involution, the two sectors and their product table, the exchange between the sectors, the forms $N$ and $H$ with the companions $P$ and $\mathrm{Kr}$, the trace $\tau$, the positive cone $C_+$ and the order unit, and the six standing hypotheses (H-iso, N-iso, N-mult, H-compat, trace, fs). It defines no state, no channel, no entropy and no probability, and adds no structure layer: it is the dictionary on which Informational Theory, Material Theory and The Two Sectors of the Informational-Material Theory rest. The particular case is the parent heading Informational-Material Theory on Biquaternions in Part VIII. -->
 
 <a href="articles_maths/foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>
 <!-- lead: the algebra with involution $(A,\sigma)$ and the space $(S,h)$ with the adjoint involution; the two sectors $A^+$ and $A^-$ and the decomposition; the product table and the exchange; the forms $N$ and $H$ and the companions $P$ and $\mathrm{Kr}$; the trace $\tau$; the positive cone $C_+$ and the order unit; the six standing hypotheses; the conventions; the division of labour with the three sibling categories and the guide to the category. -->
@@ -5197,7 +5197,7 @@
 <a href="articles_maths/the-matrix-algebras-material-sector.html">The Matrix Algebras Material Sector</a>
 <!-- $A^-=\mathfrak{so}(n)$; the determinant form on the skew matrices; the rank strata and the orbits. -->
 
-## The Two Sectors
+## The Two Sectors of the Informational-Material Theory
 
 <!-- the comparison of the informational and material sectors of the same algebra with involution: the pair $(A^+,A^-)$, the restrictions of $N$ and $H$ compared, the shared spectrum and symmetric functions, the invariant identity, the discriminant, the two group actions and the orbits, the two null cones and the squaring map, the idempotents, and the classification of what transfers and what does not. The common setting — the sectors, the exchange, the orthogonality, the forms, the trace, the cone, the standing hypotheses — is in Foundations of Informational-Material Theory. No state, no channel, no entropy and no probability is defined here. The particular case is The Two Sectors on Biquaternions in Part VIII. -->
 
