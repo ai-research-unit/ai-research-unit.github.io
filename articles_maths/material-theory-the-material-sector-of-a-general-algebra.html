@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material Theory: The Material Sector of a General Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead of the General Theory wing of Material Theory. Let be an associative algebra over a field with and let be an involution of (an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="material-theory-the-material-sector-of-a-general-algebra"><strong>Material Theory: The Material Sector of a General Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead of the General Theory wing of <strong>Material Theory</strong>. Let $A$ be an associative algebra over a field $k$ with $\operatorname{char}k\neq2$ and let ${}^{*}$ be an involution of $A$ (an anti-automorphism of order two). The fixed space $A^{+}=\{a:a^{*}=a\}$ is the informational sector and the anti-fixed space $A^{-}=\{a:a^{*}=-a\}$ is the material sector; the involution is $k$-linear of order two, so $A=A^{+}\oplus A^{-}$ with no dimension hypothesis.</p>
+<p>The wing treats the general algebra, the $\mathrm{C}^{*}$-algebra case, the unitary group, the borrowed spectrum and the limits in infinite dimension. It is the general companion of <a href="material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a> and of <a href="the-material-sector-of-a-finite-dimensional-informational-theory.html">The Material Sector of a Finite-Dimensional Informational Theory</a>, and the wing of the parent lead <a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>. The mirror in <a href="informational-theory-general-and-finite-dimensional.html">Informational Theory</a> is architectural: this wing is algebra and analysis, not a Shannon/asymptotic theory.</p>
+<p><strong>Standing hypothesis.</strong> $(A,{}^{*})$ is an associative algebra over a field $k$ of characteristic not two with an involution; $A$ need not be finite-dimensional, unital, normed or topological. Where a $\mathrm{C}^{*}$-algebra is assumed, it is stated explicitly. The common setting of the algebraic categories of Part V, with the hypotheses that use the forms and the positive cone, is <a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>; the orthogonality and the form lemmas are <a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a> and <a href="the-standing-hypotheses.html">The Standing Hypotheses</a>.</p>
+<h2 id="the-decomposition">The Decomposition</h2>
+<p><strong>Proposition (eigenspace decomposition).</strong> $A=A^{+}\oplus A^{-}$ and
+$$
+a=\tfrac12(a+a^{*})+\tfrac12(a-a^{*}),
+$$
+with the first summand in $A^{+}$ and the second in $A^{-}$.</p>
+<p><em>Proof.</em> The involution is $k$-linear of order two; its eigenvalues are $+1$ and $-1$; the displayed formula is the projection onto the eigenspaces; an element in both satisfies $a=-a$, so $a=0$ (characteristic not two). $\square$</p>
+<p>The proof belongs to <a href="the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a>; the article states the sector consequence. In a complex $*$-algebra the involution is conjugate-linear and the decomposition is real-linear; in a real $*$-algebra it is real-linear. The formulas are the same. In characteristic two the decomposition fails.</p>
+<h2 id="products-and-the-lie-algebra">Products and the Lie Algebra</h2>
+<p>The closure table is purely algebraic:
+$$
+[A^{-},A^{-}]\subseteq A^{-},\qquad
+[A^{+},A^{+}]\subseteq A^{-},\qquad
+[A^{+},A^{-}]\subseteq A^{+},
+$$
+and, for the symmetrized product $a\bullet b=\tfrac12(ab+ba)$,
+$$
+A^{-}\bullet A^{-}\subseteq A^{+},\qquad
+A^{+}\bullet A^{+}\subseteq A^{+},\qquad
+A^{+}\bullet A^{-}\subseteq A^{-}.
+$$
+Thus $A^{-}$ is a Lie algebra under the commutator in every dimension and $A^{+}$ is a Jordan algebra under the symmetrized product in every dimension. The sector consequence is the article <a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a> and <a href="the-product-split-between-the-two-sectors.html">The Product Split between the Two Sectors</a>; both articles belong to <a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>.</p>
+<p><strong>No idempotents, no positivity.</strong> If $e\in A^{-}$ and $e^{2}=e$, then applying ${}^{*}$ to $e^{2}=e$ gives $(e^{*})^{2}=e^{*}$, that is $(-e)^{2}=-e$; since $(-e)^{2}=e^{2}=e$, we get $e=-e$ and $e=0$. In a $\mathrm{C}^{*}$-algebra the positive cone lies in $A^{+}$, so $A^{-}\cap C_+=\{0\}$; no nonzero positive element, no order unit and no nonzero idempotent lies in $A^{-}$.</p>
+<h2 id="the-central-exchange">The Central Exchange</h2>
+<p>In a complex $*$-algebra, scalar multiplication by $i$ exchanges the sectors:
+$$
+iA^{+}=A^{-},\qquad iA^{-}=A^{+}
+$$
+as real vector spaces. The exchange uses the scalar $i$ of the complex base field and requires no distinguished internal element $j\in A$ with $j^{2}=-1$. In the real case the exchange is available only after complexification; the internal exchange by a central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ is <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>, in <a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>.</p>
+<h2 id="the-c-algebra-case">The C*-Algebra Case</h2>
+<p>For a $\mathrm{C}^{*}$-algebra $A$: $A^{+}$ and $A^{-}$ are closed real subspaces; $A^{+}$ is a JB-algebra with the symmetrized product and the restriction of the $\mathrm{C}^{*}$-norm (a JBW-algebra for a von Neumann algebra); $A^{-}$ is a real Banach Lie algebra, the tangent space at $1$ of the unitary group $U(A)=\{u:u^{*}u=1\}$; the decomposition, the closure table, the no-idempotent and no-positive-element statements, the central exchange and the congruence action $x\mapsto gxg^{*}$ for invertible $g$ all survive. The one-article development is <a href="the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a> and <a href="the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>.</p>
+<h2 id="the-borrowed-spectrum">The Borrowed Spectrum</h2>
+<p>For $x\in A^{-}$, $h=-ix\in A^{+}$ is Hermitian (in the complex case) and $\sigma(x)\subseteq i\mathbb R$; equivalently $x=ih$ with $h=-ix\in A^{+}$. In a $\mathrm{C}^{*}$-algebra the continuous functional calculus of $h$ gives $f(h)\in A$ for continuous $f$; in a von Neumann algebra the spectral theorem gives a projection-valued measure whose projections lie in $A^{+}$, not in $A^{-}$. The spectral theory of $A^{-}$ is borrowed from the idempotents of the informational sector: $A^{-}$ itself has no nonzero idempotent.</p>
+<h2 id="what-survives-and-what-fails">What Survives and What Fails</h2>
+<p>In infinite dimension the algebraic decomposition persists, as do the closure table, the no-idempotent/no-positive-element/no-order-unit statements, the central exchange, the tangent-space identification and the congruence action. What does not survive verbatim: finite spectral resolutions, a finite faithful trace, compactness of the state space of density matrices, a universal entropy, finite Choi rank, unique tensor products, the Wedderburn–Artin classification, primitive idempotents and the canonical forms $N,H$. The full table is <a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>.</p>
+<h2 id="the-real-and-real-type-cases">The Real and Real-Type Cases</h2>
+<p>For a finite-dimensional real $\mathrm{C}^{*}$-algebra with a positive real-linear involution the decomposition, the no-idempotent statement, the commutator statement and the no-positive-element statement hold; there is no scalar exchange inside $A$ (it requires complexification). The minimal real-type example with a nontrivial material sector is $M_2(\mathbb R)$ with the transpose, $A^{+}=\mathrm{Sym}_2(\mathbb R)$ of real dimension $3$ and $A^{-}=\mathfrak{so}(2)$; the minimal complex example is $M_2(\mathbb C)$ with the conjugate transpose, the biquaternion instance $\mathbb B\cong M_2(\mathbb C)$.</p>
+<h2 id="limits">Limits</h2>
+<p>No state, channel, measurement, entropy or probability is defined on $A^{-}$. The category imports no physics: no matter, energy, momentum, mass shell, spacetime or dynamics. "Material" is a label of the anti-fixed sector. The general wing states the dimension-free sector consequences; the proofs of the involution algebra are in Part I.</p>
+<h2 id="summary">Summary</h2>
+<p>For an associative algebra $(A,{}^{*})$ over a field of characteristic not two, the involution splits $A=A^{+}\oplus A^{-}$ with no dimension hypothesis. $A^{-}$ is a Lie algebra under the commutator and $A^{+}$ a Jordan algebra under the symmetrized product; $A^{-}$ contains no nonzero idempotent; in the complex case scalar $i$ exchanges the sectors. For a $\mathrm{C}^{*}$-algebra, $A^{-}$ is a real Banach Lie algebra tangent to $U(A)$, $A^{+}$ is a JB-algebra, and the spectrum of $A^{-}$ is borrowed from the projections of $A^{+}$. What fails in infinite dimension is the finite-dimensional informational package, not the decomposition.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(A,{}^{*})$</td>
+<td>associative algebra with involution over a field of characteristic not two</td>
+</tr>
+<tr>
+<td>$A^{+}$</td>
+<td>informational sector, the fixed space</td>
+</tr>
+<tr>
+<td>$A^{-}$</td>
+<td>material sector, the anti-fixed space</td>
+</tr>
+<tr>
+<td>$a\bullet b$</td>
+<td>symmetrized product $\tfrac12(ab+ba)$</td>
+</tr>
+<tr>
+<td>$U(A)$</td>
+<td>unitary group</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone of a $\mathrm{C}^{*}$-algebra, contained in $A^{+}$</td>
+</tr>
+<tr>
+<td>$N,H$</td>
+<td>the forms of the finite-dimensional wing only</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>
+<p><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The common setting of the algebraic categories of Part V.</p>
+</li>
+<li>
+<p><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>. The parent lead.</p>
+</li>
+<li><a href="the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a>, <a href="the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a>. The involution algebra.</li>
+<li><a href="the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a>. The $\mathrm{C}^{*}$-algebra case.</li>
+<li><a href="the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>. The unitary group and its Lie algebra.</li>
+<li><a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>. The limits table.</li>
+<li><a href="the-material-sector-of-a-finite-dimensional-informational-theory.html">The Material Sector of a Finite-Dimensional Informational Theory</a>. The finite-dimensional derivation.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

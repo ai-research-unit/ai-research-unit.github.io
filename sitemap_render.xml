@@ -11870,7 +11870,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-self-adjoint-part-of-an-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/jordan-algebras-with-an-involution.html</loc>
@@ -12038,7 +12038,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-anti-hermitian-part-of-an-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/real-forms-of-a-complex-lie-algebra.html</loc>
@@ -16405,6 +16405,54 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/foundations-of-informational-material-theory.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-space-and-the-adjoint-involution.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-forms-the-trace-and-the-positive-cone.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-standing-hypotheses.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-positive-cone-of-the-informational-sector.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-an-algebra-with-involution.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-material-sector-of-an-algebra-with-involution.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-product-split-between-the-two-sectors.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-sector-exchange-by-a-central-element.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exchange-between-the-two-sectors.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-orthogonality-of-the-two-sectors.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/measure-theoretic-probability.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -16609,10 +16657,6 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-an-algebra-with-involution.html</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/states-and-the-positive-cone-of-the-informational-sector.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -16689,11 +16733,11 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-the-matrix-algebras.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-the-quaternions.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-the-quaternions-and-split-quaternions.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-the-split-quaternions.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -16701,15 +16745,19 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/material-theory-the-material-sector-forms-and-strata.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-the-split-biquaternions.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-material-sector-of-an-algebra-with-involution.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-informational-sector-of-the-matrix-algebras.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-product-split-between-the-two-sectors.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/material-theory-general-and-finite-dimensional.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/material-theory-the-material-sector-of-a-general-algebra.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -16717,7 +16765,23 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-sector-exchange-by-a-central-element.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-material-sector-of-a-c-star-algebra.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-material-sector-and-the-unitary-group.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/what-survives-and-what-fails-in-infinite-dimension.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/material-theory-the-material-sector-forms-and-strata.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-material-sector-of-a-finite-dimensional-informational-theory.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -16825,23 +16889,11 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exchange-between-the-two-sectors.html</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-orthogonality-of-the-two-sectors.html</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-forms-and-norms-of-the-two-sectors-compared.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-inertias-and-signatures-of-the-two-sectors.html</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-positive-cone-of-the-informational-sector.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -18430,7 +18482,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/split-biquaternion-hermitian-subspace.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/split-biquaternion-anti-hermitian-subspace.html</loc>

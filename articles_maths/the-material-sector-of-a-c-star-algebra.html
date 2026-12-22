@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Material Sector of a C*-Algebra — Biquaternion Universe</title>
+  <meta name="description" content="Let be a -algebra, not necessarily finite-dimensional and not necessarily unital. This article treats the anti-fixed sector of its involution, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-material-sector-of-a-c-algebra"><strong>The Material Sector of a C*-Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a $\mathrm{C}^{*}$-algebra, not necessarily finite-dimensional and not necessarily unital. This article treats the anti-fixed sector $A^{-}=\{a\in A:a^{*}=-a\}$ of its involution, the structure it carries, the positivity and idempotent statements, the borrowed states and spectrum, and the limits of the finite-dimensional package. The general algebra is <a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>; the involution algebra is <a href="the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a> and <a href="the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a>; the unrestricted table is <a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>.</p>
+<p><strong>Conventions.</strong> $A$ is a $\mathrm{C}^{*}$-algebra with isometric involution ${}^{*}$, $A^{+}=\{a:a^{*}=a\}$, $A^{-}=\{a:a^{*}=-a\}$, $C_+=\{a\in A^{+}:a=b^{*}b\ \text{for some }b\}=\{a\in A^{+}:\sigma(a)\subseteq[0,\infty)\}$, and the symmetrized product is $a\bullet b=\tfrac12(ab+ba)$. Where a unit is needed, $A$ is replaced by its unitization.</p>
+<h2 id="the-decomposition">The Decomposition</h2>
+<p><strong>Proposition.</strong> $A=A^{+}\oplus A^{-}$ as real Banach spaces; $A^{+}$ and $A^{-}$ are closed real subspaces; the projections $a\mapsto\tfrac12(a+a^{*})$ and $a\mapsto\tfrac12(a-a^{*})$ are real-linear of norm $1$.</p>
+<p><em>Proof.</em> The involution is isometric and of order two, so its eigenspaces are closed; the averaging formula gives the decomposition and $\|a^{*}\|=\|a\|$ gives the norm of the projections. $\square$</p>
+<p>The decomposition holds in every dimension. The finite-dimensional real and complex cases are specialisations; in the complex case the involution is conjugate-linear and $A^{\pm}$ are real, not complex, subspaces.</p>
+<h2 id="the-two-structures">The Two Structures</h2>
+<p><strong>Proposition.</strong> $A^{-}$ is a real Banach Lie algebra under the commutator. $A^{+}$ is a real JB-algebra under $a\bullet b=\tfrac12(ab+ba)$ and the restriction of the $\mathrm{C}^{*}$-norm; if $A$ is a von Neumann algebra, $A^{+}$ is a JBW-algebra.</p>
+<p><em>Proof.</em> The commutator closure and the symmetrized closure are the closure table of the involution algebra; the norm is complete and closed on the subspaces; the JB-algebra axioms are those of the self-adjoint part of a $\mathrm{C}^{*}$-algebra. $\square$</p>
+<p><strong>The tangent space.</strong> $A^{-}=T_1U(A)$, the tangent space at the identity of the unitary group $U(A)=\{u\in A:u^{*}u=uu^{*}=1\}$. The group and its exponential map are treated in <a href="the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>.</p>
+<h2 id="positivity-and-the-absence-of-idempotents">Positivity and the Absence of Idempotents</h2>
+<p><strong>Proposition.</strong> $A^{-}\cap C_+=\{0\}$. For $x\in A^{-}$, $x^{2}=-x^{*}x\in -C_+$; if $x^{2}=0$ then $x=0$. There is no nonzero idempotent in $A^{-}$ and no order unit in $A^{-}$.</p>
+<p><em>Proof.</em> If $x\in A^{-}\cap A^{+}$ then $x=-x$, so $x=0$; $C_+\subseteq A^{+}$ gives the first claim. For $x\in A^{-}$, $x^{*}=-x$, so $x^{*}x=-x^{2}\in C_+$ and $x^{2}=-x^{*}x\in -C_+$; $x^{2}=0$ gives $x^{*}x=0$ and $x=0$ in a $\mathrm{C}^{*}$-algebra. If $e\in A^{-}$ and $e^{2}=e$, then $e^{2}\in A^{+}$ gives $e\in A^{+}\cap A^{-}=\{0\}$. The order unit $1$ (or the unitisation unit) lies in $A^{+}$. $\square$</p>
+<h2 id="the-central-exchange">The Central Exchange</h2>
+<p>For a complex $\mathrm{C}^{*}$-algebra, $A^{-}=iA^{+}$ and $A^{+}=iA^{-}$ as real vector spaces: if $h\in A^{+}$ then $(ih)^{*}=-ih$, and if $x\in A^{-}$ then $ix\in A^{+}$. This is a real-linear bijection $A^{+}\to A^{-}$. There is no distinguished internal element required: the scalar $i$ is the scalar of the complex base field.</p>
+<h2 id="states">States</h2>
+<p><strong>Proposition.</strong> A state $\omega$ of a unital $\mathrm{C}^{*}$-algebra $A$ is a positive linear functional $A\to\mathbb C$ with $\omega(1)=1$. For $h\in A^{+}$, $\omega(h)\in\mathbb R$. For $x\in A^{-}$, $x=ih$ with $h=-ix\in A^{+}$ and $\omega(x)=i\omega(h)$. Hence $\omega$ is determined by its restriction to $A^{+}$.</p>
+<p><em>Proof.</em> Positivity gives $\omega(a^{*}a)\ge0$; $A^{+}$ is spanned by squares, so $\omega$ is real on $A^{+}$; the complex-linearity of $\omega$ fixes $\omega$ on $iA^{+}=A^{-}$. $\square$</p>
+<p>The state space of a unital $\mathrm{C}^{*}$-algebra is convex and weak*-compact; for a nonunital $A$ one passes to the state space of the unitization. For $B(H)$, a normal state is a density matrix $\rho$ (trace-class, positive, trace $1$); a general state of $B(H)$ need not be normal (a state factoring through the Calkin algebra $B(H)/K(H)$ vanishes on the compact operators). A pure state need not be a vector state in a fixed representation. The GNS construction gives a cyclic representation. These are the general substitutes for the finite-dimensional statement that states are density matrices; the detailed list is in <a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>.</p>
+<h2 id="the-spectrum">The Spectrum</h2>
+<p>For $x\in A^{-}$, $h=-ix\in A^{+}$ and $\sigma(x)\subseteq i\mathbb R$. The continuous functional calculus gives $f(h)\in A$ for continuous $f$ on $\sigma(h)$; in a von Neumann algebra (or $B(H)$) the spectral theorem gives a projection-valued measure $E$ with $h=\int\lambda\,dE(\lambda)$. The projections $E(\Delta)$ lie in $A^{+}$, not in $A^{-}$. A self-adjoint element may have continuous spectrum and no eigenvectors; a finite sum of projections is the finite-dimensional special case, not the general one.</p>
+<h2 id="trace-entropy-and-tensor-products">Trace, Entropy and Tensor Products</h2>
+<p>A unital $\mathrm{C}^{*}$-algebra need not have a trace. $B(H)$ for infinite-dimensional $H$ has the semifinite canonical trace, which is infinite on infinite-rank projections and whose trace-class ideal is not unital; a type $\mathrm{II}_1$ factor has a faithful normal finite trace but no minimal projections; a type $\mathrm{II}_\infty$ factor has a semifinite trace; a type $\mathrm{III}$ factor has no tracial state (no nonzero normal trace). Von Neumann entropy $S(\rho)=-\operatorname{Tr}(\rho\log\rho)$ is defined for a density matrix and may be infinite; on a general $\mathrm{C}^{*}$-algebra there is no canonical entropy of a state; relative entropy of normal states is defined on a von Neumann algebra (Umegaki for density matrices, Araki in general). There is no maximally mixed state without a finite trace. Tensor products of $\mathrm{C}^{*}$-algebras carry the minimal and maximal $\mathrm{C}^{*}$-tensor norms, which differ unless one is nuclear; the algebraic identity $(A\otimes B)^{+}=A^{+}\otimes_{\mathbb R}B^{+}$ holds for the algebraic tensor product and is not automatic after completion.</p>
+<h2 id="minimal-projections-carriers-and-the-unbounded-case">Minimal Projections, Carriers and the Unbounded Case</h2>
+<p>The Peirce decomposition $A=eAe\oplus eA(1-e)\oplus(1-e)Ae\oplus(1-e)A(1-e)$ exists for every idempotent $e$ in any ring. Primitive idempotents and minimal projections need not exist: $C([0,1])$ has only $0$ and $1$ as projections; a type $\mathrm{II}_1$ factor has no minimal projections; a type $\mathrm{III}$ factor has no finite projections and hence no minimal projections. The finite-dimensional carrier $eA\cong\mathbb C^{2}$ of a primitive idempotent has no general analogue; $eA$ is a corner or a Hilbert $\mathrm{C}^{*}$-module. For unbounded operators the algebra of all unbounded operators is not an algebra; an O*-algebra carries the decomposition algebraically, but symmetric versus self-adjoint, domain conditions for sums and the commutator of unbounded skew-adjoint operators require separate treatment. For a general *-algebra the cone of sums of squares may not be pointed ($a^{*}a=0$ with $a\neq0$); reducedness is needed for the informational cone but not for the decomposition.</p>
+<h2 id="limits">Limits</h2>
+<p>The material sector exists in the same generality as $A^{+}$: the decomposition, the closure table, the no-idempotent/no-positive-element/no-order-unit statements, the central exchange, the tangent-space identification and the congruence action all survive. What does not survive is the rich finite-dimensional informational theory: finite spectral resolutions, an automatic finite faithful trace, a compact state space of density matrices, a universal entropy, finite Choi rank, unique tensor products, the Wedderburn–Artin classification, primitive idempotents and the canonical forms $N,H$. No state, channel, measurement or entropy is defined on $A^{-}$.</p>
+<h2 id="summary">Summary</h2>
+<p>For a $\mathrm{C}^{*}$-algebra $A$, $A^{+}$ and $A^{-}$ are closed real subspaces with $A=A^{+}\oplus A^{-}$. $A^{+}$ is a JB-algebra (JBW for a von Neumann algebra) and contains the positive cone; $A^{-}$ is a real Banach Lie algebra, the tangent space of $U(A)$, with $A^{-}\cap C_+=0$, no nonzero idempotent and no order unit. In the complex case $A^{-}=iA^{+}$. States on $A$ are determined by their restrictions to $A^{+}$, the spectrum of $A^{-}$ is borrowed from the projections of $A^{+}$, a trace is not automatic, entropy is a density-matrix or relative-entropy notion, and minimal projections need not exist.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$</td>
+<td>$\mathrm{C}^{*}$-algebra (unitised when a unit is needed)</td>
+</tr>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>fixed and anti-fixed real subspaces</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone, $\{b^{*}b\}\subseteq A^{+}$</td>
+</tr>
+<tr>
+<td>$U(A)$</td>
+<td>unitary group</td>
+</tr>
+<tr>
+<td>$a\bullet b$</td>
+<td>symmetrized product $\tfrac12(ab+ba)$</td>
+</tr>
+<tr>
+<td>$\sigma(x)$</td>
+<td>the spectrum of $x$</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>projection-valued measure of $h=-ix$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>. The general algebra.</li>
+<li><a href="the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a>, <a href="the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a>. The involution algebra.</li>
+<li><a href="involutive-banach-algebras-and-the-gelfand-naimark-theorem.html">Involutive Banach Algebras and the Gelfand–Naimark Theorem</a>. The $\mathrm{C}^{*}$-axioms.</li>
+<li><a href="operators-on-a-c-star-algebra.html">Operators on a C*-Algebra</a>. Operators in the $\mathrm{C}^{*}$-setting.</li>
+<li><a href="jb-star-algebras-and-the-gelfand-naimark-theorem.html">JB*-Algebras and the Gelfand–Naimark Theorem</a>. The Jordan structure of $A^{+}$.</li>
+<li><a href="the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>. The tangent space.</li>
+<li><a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>. The limits table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Survives and What Fails in Infinite Dimension — Biquaternion Universe</title>
+  <meta name="description" content="The decomposition is dimension-free. This article records which statements of the finite-dimensional material theory survive in the general and -algebraic…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-survives-and-what-fails-in-infinite-dimension"><strong>What Survives and What Fails in Infinite Dimension</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The decomposition $A=A^{+}\oplus A^{-}$ is dimension-free. This article records which statements of the finite-dimensional material theory survive in the general and $\mathrm{C}^{*}$-algebraic setting, which fail or need new hypotheses, and what replaces them. The sector itself is <a href="the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a> and <a href="material-theory-the-material-sector-of-a-general-algebra.html">The Material Sector of a General Algebra</a>; the finite-dimensional wing is <a href="material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a>.</p>
+<p><strong>Standing hypothesis.</strong> $A$ is a complex $\mathrm{C}^{*}$-algebra (not necessarily finite-dimensional, not necessarily unital; unitised when a unit is needed), with its isometric involution ${}^{*}$; the algebraic statements also hold for any associative algebra over a field of characteristic not two.</p>
+<h2 id="what-survives">What Survives</h2>
+<ul>
+<li>The decomposition $A=A^{+}\oplus A^{-}$ and the closure table $[A^{-},A^{-}]\subseteq A^{-}$, $[A^{+},A^{+}]\subseteq A^{-}$, $[A^{+},A^{-}]\subseteq A^{+}$, $A^{-}\bullet A^{-}\subseteq A^{+}$, $A^{+}\bullet A^{+}\subseteq A^{+}$, $A^{+}\bullet A^{-}\subseteq A^{-}$.</li>
+<li>$A^{-}\cap C_+=\{0\}$; $x^{2}=-x^{*}x\in -C_+$; $x^{2}=0\Rightarrow x=0$; no nonzero idempotent in $A^{-}$; no order unit in $A^{-}$; the order unit $1$ lies in $A^{+}$.</li>
+<li>The central exchange $iA^{+}=A^{-}$, $iA^{-}=A^{+}$ in the complex case (real-linear bijection, no internal element required).</li>
+<li>The tangent-space identification $A^{-}=T_1U(A)$; $A^{-}$ is a real Banach Lie algebra.</li>
+<li>$A^{+}$ is a JB-algebra (a JBW-algebra for a von Neumann algebra); $A^{+}$ and $A^{-}$ are closed real subspaces.</li>
+<li>States on $A$ are determined by their restrictions to $A^{+}$; for $x\in A^{-}$ with $x=ih$, $h=-ix\in A^{+}$, $\omega(x)=i\omega(h)$.</li>
+<li>The congruence action $x\mapsto gxg^{*}$ for invertible $g$, and the squaring map $A^{-}\to -C_+\subseteq A^{+}$.</li>
+<li>The borrowed spectrum: for $x\in A^{-}$, $h=-ix\in A^{+}$ is Hermitian, $\sigma(x)\subseteq i\mathbb R$, and the spectral projections lie in $A^{+}$.</li>
+</ul>
+<h2 id="the-table">The Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>finite-dimensional</th>
+<th>general / infinite-dimensional</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A\cong\bigoplus_i M_{n_i}(\mathbb C)$, unital complex $\mathrm{C}^{*}$-algebra</td>
+<td>a complex $\mathrm{C}^{*}$-algebra $A$ (not finite-dimensional, not necessarily unital)</td>
+</tr>
+<tr>
+<td>involution ${}^{*}$, $A^{+}$, $A^{-}$</td>
+<td>involution ${}^{*}$ (isometric); $A^{+}=\{a:a^{*}=a\}$, $A^{-}=\{a:a^{*}=-a\}$</td>
+</tr>
+<tr>
+<td>$A=A^{+}\oplus A^{-}$</td>
+<td>$A=A^{+}\oplus A^{-}$ as real Banach spaces; the projections are real-linear</td>
+</tr>
+<tr>
+<td>$A^{+}$ Hermitian, positive cone $C_+$, order unit</td>
+<td>$A^{+}$ a JB-algebra (JBW for a von Neumann algebra); $C_+\subseteq A^{+}$; the unit is in $A^{+}$</td>
+</tr>
+<tr>
+<td>$A^{-}$ anti-Hermitian, Lie algebra, tangent to $U(A)$</td>
+<td>$A^{-}$ a real Banach Lie algebra, the Lie algebra of the unitary group $U(A)$; for $B(H)$ the bounded skew-adjoint operators</td>
+</tr>
+<tr>
+<td>$A^{-}\cap C_+=\{0\}$, $x^{2}=-x^{*}x\in -C_+$</td>
+<td>same in every $\mathrm{C}^{*}$-algebra; $x^{2}=0\Rightarrow x=0$</td>
+</tr>
+<tr>
+<td>$x\in A^{-}$ has no idempotents</td>
+<td>same; $A^{-}$ has no nonzero idempotent</td>
+</tr>
+<tr>
+<td>$iA^{+}=A^{-}$, $iA^{-}=A^{+}$</td>
+<td>same for every complex $*$-algebra (real-linear bijection)</td>
+</tr>
+<tr>
+<td>spectral resolution by finitely many projections in $A^{+}$</td>
+<td>continuous functional calculus; projection-valued measure in a von Neumann algebra; continuous spectrum possible; no finite resolution</td>
+</tr>
+<tr>
+<td>trace $\tau$ finite, faithful, $\tau(1)=n$</td>
+<td>no automatic trace; $B(H)$ semifinite trace; type $\mathrm{II}_1$ finite normal trace; type $\mathrm{III}$ no tracial state; trace-class ideal not unital</td>
+</tr>
+<tr>
+<td>states = density matrices, compact convex, pure = rank-one projections</td>
+<td>states = positive norm-one functionals, weak*-compact convex; normal states = density matrices in $B(H)$; pure states need not be normal; type $\mathrm{II}$/$\mathrm{III}$: no minimal projections</td>
+</tr>
+<tr>
+<td>$S(\rho)=-\tau(\rho\log\rho)$, $0\le S\le\log n$</td>
+<td>von Neumann entropy for density matrices, possibly infinite; no universal entropy on a $\mathrm{C}^{*}$-algebra; relative entropy (Umegaki/Araki) for normal states; no maximally mixed state without a finite trace</td>
+</tr>
+<tr>
+<td>CPTP maps, finite Choi rank, Kraus, Stinespring</td>
+<td>CP maps and Stinespring for $\mathrm{C}^{*}$-algebras; normal CP maps and Kraus (possibly infinite) for von Neumann algebras; Choi matrix/rank need finite dimension or extra normal/duality structure</td>
+</tr>
+<tr>
+<td>tensor product unique</td>
+<td>$\mathrm{C}^{*}$-tensor norms min/max differ; nuclearity; spatial tensor product for von Neumann algebras; algebraic sector identity persists, completion needs care</td>
+</tr>
+<tr>
+<td>Wedderburn–Artin, minimal $M_2(\mathbb C)$</td>
+<td>no finite classification; no minimal infinite-dimensional object; many $\mathrm{C}^{*}$-algebras; noncommutativity present without minimal projections</td>
+</tr>
+<tr>
+<td>primitive idempotent, two-dimensional carrier</td>
+<td>Peirce decomposition for any idempotent; primitive idempotents may not exist; type $\mathrm{III}$ no finite (minimal) projections; carrier = corner / Hilbert module</td>
+</tr>
+<tr>
+<td>bounded finite matrices</td>
+<td>unbounded case: O*-algebras; domain issues; symmetric vs self-adjoint; commutators of unbounded skew-adjoint operators not always defined</td>
+</tr>
+<tr>
+<td>positivity from the $\mathrm{C}^{*}$-norm</td>
+<td>general $*$-algebra: cone of squares may not be pointed; reducedness needed for the informational cone</td>
+</tr>
+<tr>
+<td>forms $N$ and $H$ on $A$</td>
+<td>no canonical pair; the norm, GNS inner products, Hilbert–Schmidt forms on ideals</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-fails-and-what-replaces-it">What Fails and What Replaces It</h2>
+<ul>
+<li><strong>No finite spectral resolution.</strong> $C([0,1])$ has only $0$ and $1$ as projections; a type $\mathrm{II}_1$ factor has no minimal projections; a type $\mathrm{III}$ factor has no finite projections. Replaced by the continuous functional calculus and, in a von Neumann algebra, the projection-valued measure of $h=-ix$.</li>
+<li><strong>No finite-dimensional classification.</strong> UHF algebras, Cuntz algebras, group $\mathrm{C}^{*}$-algebras, type $\mathrm{II}$ and $\mathrm{III}$ factors, and $C(X)$ are not finite sums of matrix algebras.</li>
+<li><strong>No automatic finite faithful trace.</strong> $B(H)$ for infinite-dimensional $H$ has only the semifinite canonical trace; the trace-class ideal is not unital; a type $\mathrm{III}$ factor has no tracial state.</li>
+<li><strong>States and density matrices differ.</strong> A general state of $B(H)$ need not be normal; a state of a general $\mathrm{C}^{*}$-algebra need not come from a density matrix; the state space is weak*-compact but not norm-compact.</li>
+<li><strong>Entropy is not universal.</strong> The von Neumann entropy of a density matrix may be infinite; there is no canonical entropy of a state on a $\mathrm{C}^{*}$-algebra; relative entropy (Umegaki/Araki) is defined for normal states on a von Neumann algebra; no maximally mixed state without a finite trace.</li>
+<li><strong>Channels and the Choi matrix.</strong> Stinespring and CP maps exist in every dimension; the Choi matrix is not a trace-class operator on $H\otimes K$ in infinite dimension and the Choi rank needs extra normality or duality hypotheses.</li>
+<li><strong>Tensor products are not unique.</strong> Minimal and maximal $\mathrm{C}^{*}$-tensor norms differ unless one is nuclear; the algebraic identity $(A\otimes B)^{+}=A^{+}\otimes_{\mathbb R}B^{+}$ is not automatic after completion.</li>
+<li><strong>Minimal projections and carriers.</strong> Peirce decomposition exists for every idempotent, but primitive idempotents may not exist; the carrier is a corner or a Hilbert $\mathrm{C}^{*}$-module.</li>
+<li><strong>Unbounded operators.</strong> The decomposition is algebraic on an O*-algebra; symmetric, essentially self-adjoint and self-adjoint differ; sums and commutators need domain conditions.</li>
+<li><strong>Positivity in a general $*$-algebra.</strong> The cone of squares may not be pointed ($A=\mathbb C[x]/(x^{2})$ with $x^{*}=x$ gives $x^{*}x=0$ with $x\neq0$); reducedness is needed for the informational cone but not for the decomposition.</li>
+<li><strong>No canonical forms $N$ and $H$.</strong> On a general $\mathrm{C}^{*}$-algebra there is only the norm, GNS inner products and Hilbert–Schmidt forms on ideals; the quadratic-form and stratas layer is finite-dimensional or sesquialgebraic.</li>
+</ul>
+<h2 id="limits">Limits</h2>
+<p>No state, channel, measurement or entropy is defined on $A^{-}$; the informational objects live on $A^{+}$. No physics: no matter, energy, momentum, spacetime or dynamics. The article records the boundary of the finite-dimensional theory; it does not weaken the dimension-free decomposition.</p>
+<h2 id="summary">Summary</h2>
+<p>The decomposition, the closure table, the no-idempotent/no-positive-element/no-order-unit statements, the central exchange, the tangent-space identification, the congruence action, the squaring map, the determination of states by $A^{+}$ and the borrowed spectrum survive in every dimension. The finite spectral resolutions, the finite classification, an automatic finite faithful trace, the density-matrix state space of finite dimension, a universal entropy, finite Choi rank, unique tensor products, primitive idempotents and the canonical forms $N,H$ do not survive; each has a named general substitute.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$</td>
+<td>$\mathrm{C}^{*}$-algebra</td>
+</tr>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>fixed and anti-fixed subspaces</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone</td>
+</tr>
+<tr>
+<td>$U(A)$</td>
+<td>unitary group</td>
+</tr>
+<tr>
+<td>$h=-ix$</td>
+<td>the Hermitian element of $x\in A^{-}$</td>
+</tr>
+<tr>
+<td>$\sigma(x)$</td>
+<td>the spectrum</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>. The general wing lead.</li>
+<li><a href="the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a>. The $\mathrm{C}^{*}$-algebra case.</li>
+<li><a href="the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>. The unitary group.</li>
+<li><a href="the-material-sector-of-a-finite-dimensional-informational-theory.html">The Material Sector of a Finite-Dimensional Informational Theory</a>. The finite-dimensional derivation.</li>
+<li><a href="involutive-banach-algebras-and-the-gelfand-naimark-theorem.html">Involutive Banach Algebras and the Gelfand–Naimark Theorem</a>, <a href="jb-star-algebras-and-the-gelfand-naimark-theorem.html">JB*-Algebras and the Gelfand–Naimark Theorem</a>. The prerequisites.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Space and the Adjoint Involution — Biquaternion Universe</title>
+  <meta name="description" content="The algebra-first reading of Part V begins with an algebra with an involution. The space-first reading begins with a linear space carrying a Hermitian…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-space-and-the-adjoint-involution"><strong>The Space and the Adjoint Involution</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The algebra-first reading of Part V begins with an algebra with an involution $(A,\sigma)$. The <strong>space-first reading</strong> begins with a linear space $S$ carrying a Hermitian form $h$, and the involution on $\operatorname{End}(S)$ is the adjoint $T\mapsto T^{\dagger}$ with respect to $h$. This article states the adjoint, the operator algebra stable under it, the dictionary between the two readings, and the carrier module. It takes no positivity, no norm, no distance and no completion. The algebraic form of the adjoint axiom is <a href="hermitian-algebras.html">Hermitian Algebras</a>; the positive definite and complete case is <a href="hilbert-spaces.html">Hilbert Spaces</a> and <a href="hilbert-algebras.html">Hilbert Algebras</a>; the involutions in general are <a href="involutive-algebras.html">Involutive Algebras</a>.</p>
+<p><strong>Conventions.</strong> $k=\mathbb R$ or $\mathbb C$. $S$ is a $k$-linear space with a Hermitian form $h:S\times S\to k$; in the real case $h$ is symmetric bilinear, in the complex case sesquilinear with $h(y,x)=\overline{h(x,y)}$ and linear in the second variable. $h$ is not assumed non-degenerate and not assumed definite. $\operatorname{End}(S)$ is the algebra of $k$-linear endomorphisms, with composition as product.</p>
+<h2 id="the-adjoint">The Adjoint</h2>
+<p><strong>The radical.</strong> The radical of $h$ is
+$$
+R=\{r\in S:h(r,s)=0\ \text{for all}\ s\in S\}=\{r\in S:h(s,r)=0\ \text{for all}\ s\in S\}.
+$$
+The form $h$ induces a form $\bar h$ on $S/R$ by $\bar h(x+R,y+R)=h(x,y)$; it is well defined because $h$ vanishes on $R$ in both arguments, and it is non-degenerate.</p>
+<p><strong>Proposition (existence of the adjoint).</strong> Let $T\in\operatorname{End}(S)$. The functional $y\mapsto h(Tx,y)$ vanishes on $R$; hence it factors through $S/R$, and there is a class $y_{0}+R\in S/R$, unique, with
+$$
+h(Tx,y)=h(y_{0},y)\qquad \text{for all}\ y\in S.
+$$
+Thus $T$ has a canonical adjoint $T^{\dagger}:S\to S/R$, $x\mapsto y_{0}+R$.</p>
+<p><em>Proof.</em> For $r\in R$ one has $h(Tx,r)=0$ by the definition of the radical. The induced functional on $S/R$ is $k$-linear (conjugate-linear over $\mathbb C$ in the first variable). Since $\bar h$ is non-degenerate on $S/R$, the map $S/R\to (S/R)^{*}$, $v\mapsto \bar h(v,\cdot)$, is an isomorphism; applied to the induced functional it gives the unique class $y_{0}+R$. $\square$</p>
+<p><strong>The non-degenerate case.</strong> If $h$ is non-degenerate ($R=0$), the adjoint is an endomorphism of $S$, uniquely determined by
+$$
+h(Tx,y)=h(x,T^{\dagger}y)\qquad (x,y\in S).
+$$
+The map $T\mapsto T^{\dagger}$ is then $k$-linear in the real case and conjugate-linear in the complex case and involutive.</p>
+<p><strong>The degenerate case.</strong> If $R\neq0$, the adjoint is a map $S\to S/R$, not an endomorphism, and an involution on an operator algebra requires one of three variants: (i) pass to the quotient $S/R$ with the induced non-degenerate form $\bar h$; (ii) choose a complement $S=R\oplus V$ and define the adjoint through the identification $V\cong S/R$; (iii) restrict to the operators $T$ that preserve both $R$ and a fixed complement $V$. The three variants are named where they are used and none is silently assumed. The main definition and the statements of Part V use the non-degenerate case; the degenerate case is a named variant.</p>
+<p><strong>Proposition (anti-automorphism).</strong> In the non-degenerate case the adjoint reverses products,
+$$
+(TS)^{\dagger}=S^{\dagger}T^{\dagger},\qquad (T+S)^{\dagger}=T^{\dagger}+S^{\dagger},\qquad (T^{\dagger})^{\dagger}=T,
+$$
+and in the complex case $(T^{\dagger})^{\dagger}=T$ holds with the conjugate-linear reading of $T\mapsto T^{\dagger}$.</p>
+<p><em>Proof.</em> $h(TSx,y)=h(Sx,T^{\dagger}y)=h(x,S^{\dagger}T^{\dagger}y)$ and the form is non-degenerate. $\square$</p>
+<h2 id="the-operator-algebra">The Operator Algebra</h2>
+<p><strong>Definition.</strong> An <strong>operator algebra with adjoint involution</strong> is a subalgebra $A\subseteq\operatorname{End}(S)$ with $T\in A\Rightarrow T^{\dagger}\in A$, with the involution $\sigma(T)=T^{\dagger}$. The hypotheses are those of any algebra with involution: $\operatorname{id}\in A$ where $A$ is unital, $A$ is a $k$-subspace stable under composition, and $T\mapsto T^{\dagger}$ is a $k$-linear (conjugate-linear in the complex case) anti-automorphism of order two.</p>
+<p><strong>Proposition (sectors of $\operatorname{End}(S)$).</strong> For $A=\operatorname{End}(S)$ the sectors are the self-adjoint and anti-self-adjoint operators:
+$$
+A^{+}=\{T:T^{\dagger}=T\},\qquad A^{-}=\{T:T^{\dagger}=-T\}.
+$$
+For arbitrary $A$ the sectors are $A\cap\operatorname{End}(S)^{+}$ and $A\cap\operatorname{End}(S)^{-}$. The decomposition $A=A^{+}\oplus A^{-}$ is the averaging formula of <a href="involutive-algebras.html">Involutive Algebras</a>.</p>
+<p><strong>Remark (the Gram picture).</strong> Choose a basis of $S$ and let $G$ be the Gram matrix of $h$, Hermitian symmetric. The adjoint is
+$$
+T^{\dagger}=G^{-1}T^{*}G,
+$$
+where $T^{*}$ is the transpose conjugate of $T$. The two sectors are the $G$-Hermitian and $G$-skew-Hermitian matrices. In the definite case $G=I$ the sectors are $\mathrm{Herm}_n$ and the skew-Hermitian matrices.</p>
+<h2 id="the-two-readings">The Two Readings</h2>
+<p>The two readings are equivalent, and the dictionary is as follows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra-first object</th>
+<th>space-first object</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(A,\sigma)$</td>
+<td>$A\subseteq\operatorname{End}(S)$ stable under $T\mapsto T^{\dagger}$, $\sigma(T)=T^{\dagger}$</td>
+</tr>
+<tr>
+<td>an involution $\sigma$ with $\sigma^{2}=\mathrm{id}$</td>
+<td>the adjoint of a non-degenerate $h$</td>
+</tr>
+<tr>
+<td>$a\in A^{+}$</td>
+<td>$T=T^{\dagger}$, self-adjoint</td>
+</tr>
+<tr>
+<td>$x\in A^{-}$</td>
+<td>$T=-T^{\dagger}$, skew-adjoint</td>
+</tr>
+<tr>
+<td>a central $j$ with $j^{2}=-1$, $\sigma(j)=-j$</td>
+<td>$J_{0}$ a complex structure with $J_{0}^{\dagger}=-J_{0}$ and $J_{0}^{2}=-\mathrm{id}$</td>
+</tr>
+<tr>
+<td>$A=\mathbb C$</td>
+<td>$S$ one-dimensional, $\operatorname{End}(S)=\mathbb C$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The dictionary is not a theorem of Part V: it is the translation of the notation. The rest of Part V uses the algebra-first reading, because the theories of the sectors use the product and the involution, not the space; the space-first reading is its matrix or Hermitian realisation and is the one in which the biquaternion and matrix instances are written.</p>
+<p><strong>Real-type variants.</strong> Over $\mathbb R$ with $S$ a right $\mathbb H$-module and $h$ quaternionic Hermitian, the adjoint is conjugate-linear over $\mathbb H$ and the two sectors are the quaternionic Hermitian and skew-Hermitian operators; the algebra is $M_n(\mathbb H)$. Over $\mathbb R$ with $S$ real and $h$ a real symmetric bilinear form, the adjoint is linear and the sectors are the $G$-symmetric and $G$-skew matrices, as in the matrices of <a href="the-matrix-algebras-material-sector.html">The Matrix Algebras Material Sector</a>.</p>
+<h2 id="the-carrier">The Carrier</h2>
+<p>For a primitive idempotent $e$ of $A$ the minimal left ideal $Se$ is the carrier module of the representation; the construction and its uniqueness up to the choice of $e$ is <a href="primitive-idempotents-and-minimal-left-ideals.html">Primitive Idempotents and Minimal Left Ideals</a>. In the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the carrier is the two-dimensional complex space
+$$
+S=\mathbb C^{2},
+$$
+on which the biquaternion algebra acts by its matrix representation and the informational sector $\mathrm{Herm}_2(\mathbb C)$ acts by self-adjoint operators. In the general theory the space $S$ is what the informational sector $A^{+}$ acts on; the sector $A^{-}$ acts on $S$ by the skew-adjoint operators and is the tangent space of the unitary group of $S$, <a href="the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>.</p>
+<h2 id="delegation-and-boundaries">Delegation and Boundaries</h2>
+<ul>
+<li>The adjoint axiom $h(xy,z)=h(y,x^{\dagger}z)$ for an involution of an algebra with form is <a href="hermitian-algebras.html">Hermitian Algebras</a>; this article's adjoint is the adjoint of a linear map on a space, and the two agree when $A$ acts on $S$ by multiplication.</li>
+<li>The positive definite and complete case is <a href="hilbert-spaces.html">Hilbert Spaces</a> and <a href="hilbert-algebras.html">Hilbert Algebras</a>; positivity, the cone and the order unit in the algebraic case are <a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>.</li>
+<li>The unitary slice $U=\{u\in A:u^{\dagger}u=1\}$ and the self-adjoint and anti-Hermitian parts of $\operatorname{End}(S)$ are stated here and proved in Part I: <a href="the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a>, <a href="the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a>.</li>
+<li>No topology, norm, distance, positivity, completeness, state, channel, entropy or probability is defined in this article.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>A space $(S,h)$ with a Hermitian form $h$ and a subalgebra $A\subseteq\operatorname{End}(S)$ stable under the adjoint $T^{\dagger}$ is an algebra with an involution $\sigma(T)=T^{\dagger}$. For non-degenerate $h$ the adjoint is a unique endomorphism, $h(Tx,y)=h(x,T^{\dagger}y)$; for degenerate $h$ it is canonically a map $S\to S/R$ to the quotient by the radical, and an involution on an operator algebra requires the quotient, a complement, or a radical-preserving hypothesis. The sectors are the self-adjoint and skew-adjoint operators. The space-first reading is the matrix realisation of the algebra-first reading $(A,\sigma)$ used by the rest of Part V, and $S$ is the carrier module on which the informational sector acts.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S,h$</td>
+<td>a $k$-linear space and a Hermitian form on it</td>
+</tr>
+<tr>
+<td>$R$</td>
+<td>the radical of $h$</td>
+</tr>
+<tr>
+<td>$T^{\dagger}$</td>
+<td>the adjoint, $h(Tx,y)=h(x,T^{\dagger}y)$ in the non-degenerate case</td>
+</tr>
+<tr>
+<td>$A\subseteq\operatorname{End}(S)$</td>
+<td>an operator algebra stable under the adjoint</td>
+</tr>
+<tr>
+<td>$\sigma(T)=T^{\dagger}$</td>
+<td>the adjoint involution</td>
+</tr>
+<tr>
+<td>$G$</td>
+<td>the Gram matrix of $h$ in a basis</td>
+</tr>
+<tr>
+<td>$S=\mathbb C^{2}$</td>
+<td>the biquaternion carrier</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="hermitian-algebras.html">Hermitian Algebras</a>. The adjoint axiom in the algebraic form.</li>
+<li><a href="involutive-algebras.html">Involutive Algebras</a>. Involutions and the decomposition into sectors.</li>
+<li><a href="the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a>. The sector $A^{+}$.</li>
+<li><a href="the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a>. The sector $A^{-}$.</li>
+<li><a href="hilbert-spaces.html">Hilbert Spaces</a> and <a href="hilbert-algebras.html">Hilbert Algebras</a>. The positive definite and complete case.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>. Positivity and the cone.</li>
+<li><a href="primitive-idempotents-and-minimal-left-ideals.html">Primitive Idempotents and Minimal Left Ideals</a>. The carrier module.</li>
+<li><a href="the-material-sector-and-the-unitary-group.html">The Material Sector and the Unitary Group</a>. The skew-adjoint operators as a tangent space.</li>
+<li><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The lead of the category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

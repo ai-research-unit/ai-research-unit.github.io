@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundations of Informational-Material Theory: The Common Setting — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead of Foundations of Informational-Material Theory, the first category of Part V. The category states the common setting shared by the three…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="foundations-of-informational-material-theory-the-common-setting"><strong>Foundations of Informational-Material Theory: The Common Setting</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead of <strong>Foundations of Informational-Material Theory</strong>, the first category of Part V. The category states the common setting shared by the three algebraic categories of the Part — <a href="informational-theory-general-and-finite-dimensional.html">Informational Theory: The General and the Finite-Dimensional Cases</a>, <a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a> and <a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a> — and the dictionary on which their division of labour rests. The word <em>Foundations</em> is descriptive: the category collects the language common to the three theories; it is not the Foundations slot of Parts I–IV, and Part V remains organised by subject and outside the five-slot correspondence. The category adds no structure layer and defines no probability, no state, no channel, no measurement, no entropy and no physics. It is the general counterpart of the parent heading <em>Informational-Material Theory on Biquaternions</em> of Part VIII.</p>
+<p><strong>Scope and division of labour.</strong> <a href="informational-theory-general-and-finite-dimensional.html">Informational Theory</a> treats the informational sector $A^{+}$ and the states, channels, measurements, registers, entropy and protocols built on it; <a href="material-theory-general-and-finite-dimensional.html">Material Theory</a> treats the material sector $A^{-}$ and the structures derived from it; <a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">The Two Sectors</a> treats the pair $(A^{+},A^{-})$ and compares the two. This category states the setting that the three share and is the only place where that setting is stated. Its sources are Part I (involutions, Hermitian algebras, the self-adjoint and anti-Hermitian parts), Part II (Hilbert spaces and Hilbert algebras) and Part III (the positive cone of an involutive algebra, $JB^{*}$-algebras). Its instances are the biquaternion series of Part VIII.</p>
+<h2 id="the-common-objects">The Common Objects</h2>
+<p>The setting has two readings, and they agree.</p>
+<p><strong>The algebra-first reading.</strong> An algebra $A$ over a field $k$ of characteristic not two, with an involution $\sigma$ (a $k$-linear anti-automorphism with $\sigma^{2}=\mathrm{id}$). The two sectors are the eigenspaces
+$$
+A^{+}=\{x\in A:\sigma(x)=x\},\qquad A^{-}=\{x\in A:\sigma(x)=-x\},
+$$
+with $A=A^{+}\oplus A^{-}$ by the averaging formula $x=\tfrac12(x+\sigma(x))+\tfrac12(x-\sigma(x))$. The subspace $A^{+}$ is the <strong>informational sector</strong> and $A^{-}$ is the <strong>material sector</strong>; neither is in general a subalgebra. The commutator closes on $A^{-}$ and the symmetrised product $x\bullet y=\tfrac12(xy+yx)$ complements it: $[A^{+},A^{+}]\subseteq A^{-}$, $[A^{+},A^{-}]\subseteq A^{+}$, $[A^{-},A^{-}]\subseteq A^{-}$. The definitions and the closure table are in <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>, <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a> and <a href="the-product-split-between-the-two-sectors.html">The Product Split Between the Two Sectors</a>. The decomposition uses no dimension, unit, topology, norm, trace or cone.</p>
+<p><strong>The space-first reading.</strong> A linear space $S$ over $k$ with a Hermitian form $h$, the adjoint involution $T\mapsto T^{\dagger}$ on $\operatorname{End}(S)$ defined by $h(Tx,y)=h(x,T^{\dagger}y)$, and a subalgebra $A\subseteq\operatorname{End}(S)$ stable under the adjoint. The two readings are equivalent: the space-first reading is the matrix or Hermitian realisation of the algebra-first one, and the dictionary between them is <a href="the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a>. The rest of Part V uses the algebra-first reading. The space $S$ is what the informational sector acts on; its carrier module is the minimal left ideal of the algebra, <a href="primitive-idempotents-and-minimal-left-ideals.html">Primitive Idempotents and Minimal Left Ideals</a>.</p>
+<h2 id="the-two-sectors-and-the-exchange">The Two Sectors and the Exchange</h2>
+<p>An <strong>exchange</strong> is a real-linear isomorphism $J:A\to A$ with $J(A^{+})=A^{-}$, $J(A^{-})=A^{+}$ and $J\sigma=-\sigma J$; it exists exactly when $\dim A^{+}=\dim A^{-}$. A multiplicative exchange is left multiplication by a central element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$. The definitions are <a href="the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a> and <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>. If $\sigma$ is an isometry of a form, the two sectors are orthogonal for its polar form; the statement and its degenerate case are <a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>.</p>
+<h2 id="the-forms-the-trace-and-the-cone">The Forms, the Trace and the Cone</h2>
+<p>The algebra carries a non-degenerate quadratic form $N$ and a positive definite quadratic form $H$; the restrictions to the sectors are written $N^{\pm}$ and $H^{\pm}$. When a cyclic linear functional $\tau$ and a fundamental symmetry $J_0$ are present, the companion forms are $P(x,y)=\tau(xy)$ and $\mathrm{Kr}_{J_0}(x,y)=H(J_0x,y)$; the companions exist only under the hypotheses that name them. The positive cone of the involutive algebra is
+$$
+C_+=\Bigl\{\sum_i a_i\sigma(a_i):a_i\in A\Bigr\}\subseteq A^{+},
+$$
+and $1$ is its order unit. Pointedness of $C_+$ is not automatic in a general $*$-algebra: it requires reducedness or the finite-dimensional semisimple/$\mathrm{C}^{*}$ hypothesis (fs). The forms, the trace, the companions and the cone are developed in <a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>; the cone of the informational sector is <a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>.</p>
+<h2 id="standing-hypotheses">Standing Hypotheses</h2>
+<p>The six standing hypotheses — <strong>(H-iso)</strong>, <strong>(N-iso)</strong>, <strong>(N-mult)</strong>, <strong>(H-compat)</strong>, <strong>(trace)</strong> and <strong>(fs)</strong> — are stated once in <a href="the-standing-hypotheses.html">The Standing Hypotheses</a>. The convention of the general theory is that a hypothesis is used only when a statement names it; the general statements are written with $(N,H)$ alone, and the companions $P$ and $\mathrm{Kr}$ are named where the additional structure exists.</p>
+<h2 id="conventions">Conventions</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>convention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$k$</td>
+<td>a field of characteristic not two; $k=\mathbb R$ or $\mathbb C$ when a form or a scalar exchange is used</td>
+</tr>
+<tr>
+<td>$(A,\sigma)$</td>
+<td>an associative $k$-algebra with an involution $\sigma$, not assumed finite-dimensional, unital or topological unless stated</td>
+</tr>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>the informational and material sectors</td>
+</tr>
+<tr>
+<td>$N,H$</td>
+<td>a non-degenerate quadratic form and a positive definite quadratic form on $A$</td>
+</tr>
+<tr>
+<td>$N^{\pm},H^{\pm}$</td>
+<td>the restrictions to $A^{\pm}$</td>
+</tr>
+<tr>
+<td>$\tau,P$</td>
+<td>a cyclic linear functional and its companion form $P(x,y)=\tau(xy)$ (under (trace))</td>
+</tr>
+<tr>
+<td>$J_0,\mathrm{Kr}$</td>
+<td>a fundamental symmetry and its companion form $\mathrm{Kr}(x,y)=H(J_0x,y)$ (under (fs))</td>
+</tr>
+<tr>
+<td>$C_+,\,1$</td>
+<td>the positive cone $C_+=\{\sum_i a_i\sigma(a_i)\}$ and the order unit</td>
+</tr>
+<tr>
+<td>$J,\,j$</td>
+<td>an exchange and a central element with $j^{2}=-1$, $\sigma(j)=-j$</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>the biquaternion instance of the two sectors; reserved for Part VIII</td>
+</tr>
+</tbody>
+</table></div>
+<p>No entropy base is needed here: the category defines no entropy and no probability. The letters $\mathbb B_\Psi$ and $\mathbb B_\Phi$ are reserved for the biquaternion instance; a general statement writes $A^{+}$ and $A^{-}$.</p>
+<h2 id="the-order-of-the-category">The Order of the Category</h2>
+<p>The category has a lead, three new articles and eight moved articles, twelve entries in all.</p>
+<h3 id="the-common-object">The Common Object</h3>
+<ol>
+<li><a href="the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a>. The space $(S,h)$, the adjoint involution and the two readings.</li>
+<li><a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>. $N$, $H$, the companions $P$ and $\mathrm{Kr}$, the trace and the cone.</li>
+<li><a href="the-standing-hypotheses.html">The Standing Hypotheses</a>. The six hypotheses, stated once.</li>
+<li><a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The cone $C_+$, its pointedness and the squaring map.</li>
+</ol>
+<h3 id="the-two-sectors-and-the-exchange_1">The Two Sectors and the Exchange</h3>
+<ol>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>. The fixed space $A^{+}$ and the Hermitian decomposition.</li>
+<li><a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>. The anti-fixed space $A^{-}$ and the closure table.</li>
+<li><a href="the-product-split-between-the-two-sectors.html">The Product Split Between the Two Sectors</a>. The four sector products of a product.</li>
+<li><a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>. The multiplicative exchange by a central $j$.</li>
+<li><a href="the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>. The linear exchange and the forms.</li>
+<li><a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>. Orthogonality under an isometric involution.</li>
+</ol>
+<h3 id="classification-of-the-finite-dimensional-cases">Classification of the Finite-Dimensional Cases</h3>
+<ol>
+<li><a href="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>. The ten requirements and the classification of the finite-dimensional cases.</li>
+</ol>
+<p>The eight moved articles keep their statements; their links to the three theories remain valid.</p>
+<h2 id="summary">Summary</h2>
+<p>Foundations of Informational-Material Theory states the common setting of the algebraic categories of Part V: an algebra with an involution and its space with the adjoint involution, the two sectors and the decomposition, the product split and the exchange, the forms $N$ and $H$ with the companions $P$ and $\mathrm{Kr}$, the trace, the positive cone $C_+$ with the order unit, and the six standing hypotheses. It defines no probability, state, channel, entropy or physics, it adds no structure layer, and it is not the Foundations slot of Parts I–IV: Part V remains organised by subject. The three theories rest on this setting; the particular case is the biquaternion instance of Part VIII.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(A,\sigma)$</td>
+<td>algebra with an involution</td>
+</tr>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>informational and material sectors</td>
+</tr>
+<tr>
+<td>$S,h$</td>
+<td>the carrier space and its Hermitian form</td>
+</tr>
+<tr>
+<td>$T^{\dagger}$</td>
+<td>the adjoint involution on $\operatorname{End}(S)$</td>
+</tr>
+<tr>
+<td>$N,H$</td>
+<td>non-degenerate and positive definite quadratic forms on $A$</td>
+</tr>
+<tr>
+<td>$\tau,P$</td>
+<td>cyclic functional and the companion form $P(x,y)=\tau(xy)$</td>
+</tr>
+<tr>
+<td>$J_0,\mathrm{Kr}$</td>
+<td>fundamental symmetry and the companion form $\mathrm{Kr}(x,y)=H(J_0x,y)$</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone $\{\sum_i a_i\sigma(a_i)\}$</td>
+</tr>
+<tr>
+<td>(H-iso), (N-iso), (N-mult), (H-compat), (trace), (fs)</td>
+<td>the six standing hypotheses</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>the biquaternion instance</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="informational-theory-general-and-finite-dimensional.html">Informational Theory: The General and the Finite-Dimensional Cases</a>. The sibling category on $A^{+}$.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>. The sibling category on $A^{-}$.</li>
+<li><a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a>. The sibling category on the pair $(A^{+},A^{-})$.</li>
+<li><a href="hermitian-algebras.html">Hermitian Algebras</a>. The adjoint axiom of the involution in its algebraic form.</li>
+<li><a href="involutive-algebras.html">Involutive Algebras</a>. Involutions, the fixed and anti-fixed parts.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>. Positivity in an involutive algebra.</li>
+<li><a href="jb-star-algebras-and-the-gelfand-naimark-theorem.html">JB*-Algebras and the Gelfand–Naimark Theorem</a>. The Jordan side of $A^{+}$.</li>
+<li><a href="hilbert-spaces.html">Hilbert Spaces</a> and <a href="hilbert-algebras.html">Hilbert Algebras</a>. The positive definite and complete case.</li>
+<li><a href="synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">Informational-Material Theory on Biquaternions</a>. The instance of Part VIII.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

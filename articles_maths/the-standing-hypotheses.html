@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Standing Hypotheses — Biquaternion Universe</title>
+  <meta name="description" content="The general statements of Part V are written for an algebra with an involution and a pair of quadratic forms. Six further hypotheses appear when a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-standing-hypotheses"><strong>The Standing Hypotheses</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The general statements of Part V are written for an algebra with an involution $(A,\sigma)$ and a pair of quadratic forms $(N,H)$. Six further hypotheses appear when a statement needs them; they are named once and used only where named. This article states them, records what each one is used for, and fixes the convention: a hypothesis is in force only when a statement cites it. It holds no theorem and defines no new structure. The forms and the cone are <a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>; the sector decomposition is <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a> and <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>.</p>
+<h2 id="the-convention">The Convention</h2>
+<p><strong>The hypothesis is never silent.</strong> The general theory assumes only that $(A,\sigma)$ is an algebra with an involution over a field of characteristic not two, with a non-degenerate quadratic form $N$ and a positive definite quadratic form $H$ where the forms are used. Each additional hypothesis below carries a label; a statement that uses it names the label, in the statement or immediately before it. A statement with no label uses none of the six. A hypothesis not cited in a category is not in force there.</p>
+<h2 id="the-six-hypotheses">The Six Hypotheses</h2>
+<p><strong>Definition.</strong> Let $(A,\sigma)$ be an algebra with an involution over a field $k$ of characteristic not two, with a quadratic form $N$ and a positive definite quadratic form $H$. The standing hypotheses are:</p>
+<ul>
+<li><strong>(H-iso)</strong> $\sigma$ is an isometry of $H$: $H(\sigma x,\sigma y)=H(x,y)$.</li>
+<li><strong>(N-iso)</strong> $\sigma$ is an isometry of $N$: $N(\sigma x)=N(x)$ when $N$ is real-valued; in a complex-valued instance the matching condition is $N(\sigma x)=\overline{N(x)}$.</li>
+<li><strong>(N-mult)</strong> $N$ is multiplicative: $N(xy)=N(x)N(y)$.</li>
+<li><strong>(H-compat)</strong> $H(xy,z)=H(y,\sigma(x)z)$ for all $x,y,z\in A$.</li>
+<li><strong>(trace)</strong> $\tau:A\to\mathbb R$ is a cyclic linear functional, $\tau(xy)=\tau(yx)$; a normalisation such as $\tau(1)=1$ is imposed only where a statement uses it. In a complex-valued instance $\tau$ is read through its real and imaginary parts. The companion form is $P(x,y)=\tau(xy)$.</li>
+<li><strong>(fs)</strong> $J_0\in\operatorname{End}(A)$ is a fundamental symmetry for $H$: $J_0^{2}=\mathrm{id}$ and $H(J_0x,y)=H(x,J_0y)$. The companion form is $\mathrm{Kr}_{J_0}(x,y)=H(J_0x,y)$.</li>
+</ul>
+<h2 id="what-uses-each-hypothesis">What Uses Each Hypothesis</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>hypothesis</th>
+<th>used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(H-iso)</td>
+<td>orthogonality of the sectors for $b_H$; the diagonal form of $H$ in a sector basis; the invariance of $H$ under the involution</td>
+</tr>
+<tr>
+<td>(N-iso)</td>
+<td>orthogonality of the sectors for $b_N$ when $N$ is real-valued; non-degeneracy of $N^{\pm}$; the inertia identities $p_++p_-=\operatorname{inertia}(N)$</td>
+</tr>
+<tr>
+<td>(N-mult)</td>
+<td>the norm identity $N(x^{2})=N(x)^{2}$; the unit-norm congruence group $G_N=\{g:|N(g)|=1\}$; the radius in the strata</td>
+</tr>
+<tr>
+<td>(H-compat)</td>
+<td>the identification of the adjoint with the Hermitian adjoint of multiplication; the calculus of the form with the product</td>
+</tr>
+<tr>
+<td>(trace)</td>
+<td>the companion $P$; the invariant identity $\tau(ux\sigma(u))=\tau(x)$; the linear coefficient of the reduced polynomial</td>
+</tr>
+<tr>
+<td>(fs)</td>
+<td>the companion $\mathrm{Kr}$; the positive cone and its pointedness in the finite-dimensional semisimple case; the spectral resolution and the states</td>
+</tr>
+</tbody>
+</table></div>
+<p>No implication among the six is used as a theorem of the general theory: a statement that needs two hypotheses names both, as the orthogonality article names (H-iso) and (N-iso). Whether a hypothesis holds is checked instance by instance in the articles that name it; the general limits are <a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>.</p>
+<h2 id="where-the-table-is-cited">Where the Table Is Cited</h2>
+<ul>
+<li><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a> — the lead of the category, which points here for the table.</li>
+<li><a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a> — the comparison of the two sectors, which points here for the table.</li>
+<li><a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a> — (trace), (fs), (N-mult) in the forms and the cone.</li>
+<li><a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a> — (H-iso) and (N-iso).</li>
+<li><a href="the-inertias-and-signatures-of-the-two-sectors.html">The Inertias and Signatures of the Two Sectors</a> — (N-iso) in the inertia identities.</li>
+<li><a href="the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a> — (trace) in the identity.</li>
+</ul>
+<h2 id="delegation-and-boundaries">Delegation and Boundaries</h2>
+<ul>
+<li>The forms themselves and the cone are <a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>.</li>
+<li>The sector definitions and the orthogonality are <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>, <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a> and <a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>.</li>
+<li>The positive cone of a general involutive algebra is <a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>.</li>
+<li>No state, channel, entropy, probability or physics is defined here.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>The six standing hypotheses are (H-iso), (N-iso), (N-mult), (H-compat), (trace) and (fs). Each is a labelled condition on the algebra with involution and its two forms; the general theory uses a hypothesis only when a statement names it, and a statement with no label uses none of them. The table is stated once, here, and is cited by the leads and articles that use it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>label</th>
+<th>condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(H-iso)</td>
+<td>$\sigma$ is an isometry of $H$</td>
+</tr>
+<tr>
+<td>(N-iso)</td>
+<td>$\sigma$ is an isometry of $N$</td>
+</tr>
+<tr>
+<td>(N-mult)</td>
+<td>$N(xy)=N(x)N(y)$</td>
+</tr>
+<tr>
+<td>(H-compat)</td>
+<td>$H(xy,z)=H(y,\sigma(x)z)$</td>
+</tr>
+<tr>
+<td>(trace)</td>
+<td>$\tau(xy)=\tau(yx)$, companion $P(x,y)=\tau(xy)$</td>
+</tr>
+<tr>
+<td>(fs)</td>
+<td>$J_0^{2}=\mathrm{id}$, $H(J_0x,y)=H(x,J_0y)$, companion $\mathrm{Kr}(x,y)=H(J_0x,y)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>. The forms and the cone that the hypotheses constrain.</li>
+<li><a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a>. The comparison that uses the hypotheses.</li>
+<li><a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>. (H-iso) and (N-iso).</li>
+<li><a href="the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a>. (trace).</li>
+<li><a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>. What a hypothesis replaces in infinite dimension.</li>
+<li><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The lead of the category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

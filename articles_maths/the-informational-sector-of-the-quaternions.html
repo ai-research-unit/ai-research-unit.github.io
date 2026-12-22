@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector of the Quaternions — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the informational sector of the quaternion algebra with its conjugation. It is the instance of the finite-dimensional theory at the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-of-the-quaternions"><strong>The Informational Sector of the Quaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article computes the informational sector of the quaternion algebra $\mathbb H$ with its conjugation. It is the instance of the finite-dimensional theory at the four-dimensional real division algebra $\mathbb H$; the general definitions are in <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a> and <a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>. The algebra is <a href="quaternion-algebra.html">Quaternion Algebra</a>; the companion instances are <a href="the-informational-sector-of-the-split-quaternions.html">The Informational Sector of the Split Quaternions</a> and <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>; the material counterpart is <a href="the-quaternion-material-sector.html">The Quaternion Material Sector</a>.</p>
+<h2 id="the-algebra-and-its-sector">The Algebra and Its Sector</h2>
+<p>Let $\mathbb H=\mathbb R\oplus\mathbb R^{3}$ with the conjugation $q\mapsto\bar q=q_t-\vec q$ as involution. Then
+$$
+\mathbb H^{+}=\mathbb R,\qquad \mathbb H^{-}=\operatorname{Im}\mathbb H\cong\mathbb R^{3}.
+$$
+The positive cone of $\mathbb H^{+}$ is $\mathbb R_{\ge0}$ and the order unit is $1$. The canonical trace is $\tau(q)=\operatorname{Re}(q)=q_t$, with $\tau(1)=1$; a state is $\rho\in\mathbb R_{\ge0}$ with $\rho=1$, so the state space is a <strong>single point</strong>. The only idempotents in $\mathbb H^{+}$ are $0$ and $1$, and the only spectral resolution of a state is the trivial one; the entropy vanishes on the unique state.</p>
+<p><strong>Consequence.</strong> The information theory of the quaternion algebra with its conjugation is trivial: one state, entropy $0$, and the only channel is the identity. The reason is structural: $\mathbb H$ is a division algebra, its only idempotents are $0$ and $1$, and its Hermitian sector is commutative of dimension one. The matrix-block hypothesis of the finite-dimensional theory fails: $\mathbb H$ contains no matrix block $M_n(\mathbb C)$, $M_n(\mathbb R)$ or $M_n(\mathbb H)$ with a nontrivial Hermitian sector beyond scalars. A richer theory appears only after complexification, $\mathbb H\otimes_{\mathbb R}\mathbb C=\mathbb B\cong M_2(\mathbb C)$, which is the biquaternion algebra; see <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>.</p>
+<p><strong>The material complement.</strong> The anti-fixed space $\mathbb H^{-}=\operatorname{Im}\mathbb H$ carries the cross-product Lie algebra $\mathfrak{su}(2)\cong\mathfrak{so}(3)$ and a positive definite algebra norm; its theory is <a href="the-quaternion-material-sector.html">The Quaternion Material Sector</a>.</p>
+<p><strong>Tensor products.</strong> $\mathbb H\otimes_{\mathbb R}\mathbb H\cong M_4(\mathbb R)$ as real algebras, so the tensor product of two quaternion algebras is not a quaternion algebra and its Hermitian sector depends on the chosen involution.</p>
+<h2 id="summary">Summary</h2>
+<p>The quaternion algebra $\mathbb H$ with its conjugation has informational sector $\mathbb H^{+}=\mathbb R$ of real dimension $1$, positive cone $\mathbb R_{\ge0}$, order unit $1$, canonical trace $q_t$, and a single state; the associated information theory is trivial because $\mathbb H$ is a division algebra with no nontrivial idempotents. The nontrivial layer appears after complexification to the biquaternion algebra $\mathbb B\cong M_2(\mathbb C)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb H$</td>
+<td>the quaternion algebra</td>
+</tr>
+<tr>
+<td>${}^{\natural}$</td>
+<td>quaternion conjugation</td>
+</tr>
+<tr>
+<td>$\mathbb H^{+}=\mathbb R$</td>
+<td>informational sector</td>
+</tr>
+<tr>
+<td>$\mathbb H^{-}=\operatorname{Im}\mathbb H$</td>
+<td>material sector</td>
+</tr>
+<tr>
+<td>$\tau(q)=q_t$</td>
+<td>canonical trace</td>
+</tr>
+<tr>
+<td>$\mathbb B=\mathbb H\otimes_{\mathbb R}\mathbb C$</td>
+<td>the biquaternion algebra</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="quaternion-algebra.html">Quaternion Algebra</a>. The algebra and its product.</li>
+<li><a href="the-quaternion-material-sector.html">The Quaternion Material Sector</a>. The complementary sector $\operatorname{Im}\mathbb H$.</li>
+<li><a href="the-informational-sector-of-the-split-quaternions.html">The Informational Sector of the Split Quaternions</a>. The split companion.</li>
+<li><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. The complexification and the nontrivial instance.</li>
+<li><a href="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>. The structural reasons for the triviality.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

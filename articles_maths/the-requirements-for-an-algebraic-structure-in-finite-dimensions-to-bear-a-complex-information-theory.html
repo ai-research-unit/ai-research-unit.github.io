@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory — Biquaternion Universe</title>
+  <meta name="description" content="This article belongs to Foundations of Informational-Material Theory: The Common Setting and answers the classification question of the finite-dimensional…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory"><strong>The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article belongs to <a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a> and answers the classification question of the finite-dimensional cases: which finite-dimensional algebraic structures can carry the full complex information theory — states, effects, POVMs, channels, registers, entropy, relative entropy, protocols and the asymptotic tensor-power layer — and which cannot? The answer is not a property of a scalar field. It is a property of a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ with a positive involution whose Hermitian sector
+$$
+A^{+}=\{a\in A:a^{*}=a\}
+$$
+has a pointed positive cone, an order unit and a real spectral resolution, and which contains a matrix block $M_n(\mathbb C)$ with $n\ge2$.</p>
+<p>The article lists the requirements, records what each one supplies, classifies the finite-dimensional cases and identifies the minimal ones. The minimal complex case is
+$$
+A=M_2(\mathbb C),
+$$
+the operator algebra of a single qubit, whose informational sector is $\mathrm{Herm}_2(\mathbb C)$; in this corpus it is realized as the biquaternion algebra
+$$
+\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C),
+$$
+whose sector is developed in <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. The minimal real-type algebra with a nontrivial Hermitian sector is $M_2(\mathbb R)$, the split-quaternion algebra with its positive involution, whose sector is $\mathrm{Sym}_2(\mathbb R)$ of real dimension $3$.</p>
+<p>The article is about the <strong>finite-dimensional algebraic</strong> wing, not about classical Shannon/asymptotic information theory. The classical wing lives on finite alphabets, probability spaces and commutative algebras of functions; it needs no matrix block, no noncommutativity and no matrix amplification. The two wings are separated in <a href="informational-theory-general-and-finite-dimensional.html">Informational Theory: The General and the Finite-Dimensional Cases</a> and in <a href="information-theory-entropy-rate-and-capacity.html">Classical Information Theory: Entropy, Rate and Capacity</a>.</p>
+<h2 id="what-complex-information-theory-means-here">What “Complex Information Theory” Means Here</h2>
+<p>“Complex information theory” in this article means the finite-dimensional algebraic information theory with <strong>complex scalars</strong>, as opposed to:</p>
+<ul>
+<li>the classical Shannon/asymptotic theory of the other wing, which is commutative;</li>
+<li>the real-type finite-dimensional variants, whose blocks are $M_n(\mathbb R)$ or $M_n(\mathbb C)$ viewed as a real algebra;</li>
+<li>the quaternionic variants, whose blocks are $M_n(\mathbb H)$.</li>
+</ul>
+<p>The word “complex” is therefore a statement about the scalar field and the phase structure, not about the size of the problem. The complex theory has the Bloch sphere and relative phases; the real-type theory has real projective pure states and is weaker; the quaternionic theory has a less clean tensor-composition theory.</p>
+<p>Three layers must be kept apart throughout:</p>
+<ol>
+<li>the <strong>operator algebra</strong> $A$: its elements act on a module, carry products and admit matrix amplifications; in the matrix case $A=M_n(\mathbb C)=\operatorname{End}(\mathbb C^{n})$;</li>
+<li>the <strong>informational sector</strong> $A^{+}$: the real vector space of Hermitian elements, with its positive cone, order unit and spectral resolution;</li>
+<li>the <strong>state space</strong> $\mathcal S(A)=\{\rho\in A^{+}:\rho\ge0,\ \tau(\rho)=1\}$: a convex subset of $A^{+}$, not the algebra $A$ itself.</li>
+</ol>
+<p>For $A=M_2(\mathbb C)$ these are: the operator algebra of one qubit; the real space $\mathrm{Herm}_2(\mathbb C)$ spanned by $I,\sigma_x,\sigma_y,\sigma_z$; and the Bloch ball $\{\rho=\tfrac12(I+\mathbf r\cdot\boldsymbol\sigma):\|\mathbf r\|\le1\}$ inside it. The Hilbert space $\mathbb C^2$ is the fundamental carrier module of $A$, not the state space and not the algebra.</p>
+<h2 id="standing-setting">Standing Setting</h2>
+<p>Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra, equivalently a finite-dimensional semisimple complex $*$-algebra with a positive involution $a\mapsto a^{*}$. By the finite-dimensional Wedderburn–Artin theorem
+$$
+A\cong\bigoplus_{i=1}^{r}M_{n_i}(\mathbb C),
+$$
+with the conjugate-transpose involution in each block. Write
+$$
+A^{+}=\{a\in A:a^{*}=a\},\qquad
+A^{-}=\{a\in A:a^{*}=-a\},
+\qquad
+C_+=\Bigl\{\sum_j a_j^{*}a_j:a_j\in A\Bigr\}\subset A^{+}.
+$$
+The <strong>informational sector</strong> is $A^{+}$; the <strong>anti-fixed (material) sector</strong> is $A^{-}$; the <strong>positive cone</strong> is $C_+$. Fix a faithful positive trace $\tau:A\to\mathbb C$ with $\tau(ab)=\tau(ba)$, $\tau(a^{*}a)&gt;0$ for $a\ne0$ and $\tau$ real-valued on $A^{+}$. The algebraic positivity results are in <a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>, <a href="hermitian-elements-and-the-order-unit.html">Hermitian Elements and the Order Unit</a>, <a href="jb-star-algebras-and-the-gelfand-naimark-theorem.html">JB*-Algebras and the Gelfand–Naimark Theorem</a> and <a href="states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a>.</p>
+<h2 id="the-requirements">The Requirements</h2>
+<h3 id="r1-finite-dimensional-unital-complex-math41-algebra-with-positive-involution">R1. Finite-dimensional unital complex $*$-algebra with positive involution</h3>
+<p>$A$ is a finite-dimensional unital associative algebra over $\mathbb C$ with an involution $*$ satisfying $(ab)^{*}=b^{*}a^{*}$ and $(\lambda a)^{*}=\bar\lambda\,a^{*}$. Positivity of the involution means $a^{*}a\ge0$ in the cone generated by the $a^{*}a$; for a finite-dimensional $\mathrm{C}^{*}$-algebra this is automatic. Finite-dimensionality supplies completeness, the closedness of the cone, the compactness of the state space, the trace and the finite tensor powers.</p>
+<p><strong>Failure if absent.</strong> $\mathbb N$ has no additive inverses and no $\tfrac12$; $\mathbb Q$ is a field with only the identity automorphism, so its involution gives $A^{-}=0$ and no Hermitian decomposition; neither is a complex $\mathrm{C}^{*}$-algebra.</p>
+<h3 id="r2-nontrivial-hermitian-decomposition">R2. Nontrivial Hermitian decomposition</h3>
+<p>Every element splits uniquely as
+$$
+a=a^{+}+a^{-},\qquad
+a^{+}=\frac12(a+a^{*})\in A^{+},\quad
+a^{-}=\frac12(a-a^{*})\in A^{-}.
+$$
+Thus $A=A^{+}\oplus A^{-}$ as real vector spaces and
+$$
+\dim_{\mathbb R}A^{+}=\dim_{\mathbb C}A.
+$$
+This decomposition is the source of the distinction between the informational and the material sectors. The anti-fixed space $A^{-}$ of the same involution is the material sector; it carries none of the positive content of $A^{+}$; see <a href="the-material-sector-of-a-finite-dimensional-informational-theory.html">The Material Sector of a Finite-Dimensional Informational Theory</a>.</p>
+<p><strong>Failure if absent.</strong> For a scalar algebra such as $\mathbb R$ or $\mathbb C$ with an involution whose fixed space is one-dimensional, the sector collapses to the scalars; there is no room for a two-level carrier.</p>
+<h3 id="r3-positive-cone-order-unit-and-order">R3. Positive cone, order unit and order</h3>
+<p>The positive cone $C_+=\{\sum_j a_j^{*}a_j\}$ is a closed pointed convex cone in $A^{+}$ with $C_+\cap(-C_+)=\{0\}$, and $1=1^{*}1\in C_+$ is an order unit: for every $h\in A^{+}$ there is $\lambda&gt;0$ with $-\lambda1\le h\le\lambda1$. Write $a\ge0$ for $a\in C_+$ and $a\le b$ for $b-a\in C_+$.</p>
+<p>The cone lies in $A^{+}$, not in $A^{-}$: $C_+\cap A^{-}=\{0\}$, and for $x\in A^{-}$ one has $x^{2}\in-C_+$. The order therefore lives on the informational side; the material sector has no positive cone and no idempotents.</p>
+<p><strong>Failure if absent.</strong> Without an order unit and a pointed cone there are no normalized states, no probabilities and no order relation between effects.</p>
+<h3 id="r4-euclidean-jordan-structure-and-real-spectral-resolution">R4. Euclidean Jordan structure and real spectral resolution</h3>
+<p>The associative product does not preserve $A^{+}$, but the symmetrised product
+$$
+x\bullet y=\frac12(xy+yx)
+$$
+does. With this product $A^{+}$ is a finite-dimensional Euclidean Jordan algebra (a JB-algebra). The finite-dimensional spectral theorem states that every $h\in A^{+}$ has a resolution
+$$
+h=\sum_k\lambda_k e_k
+$$
+with pairwise orthogonal projections $e_k\in A^{+}$, $\sum_k e_k=1$ and real eigenvalues $\lambda_k$. Consequently the functional calculus $f(h)=\sum_k f(\lambda_k)e_k$ is defined for every continuous real $f$, and in particular $\log h$ is defined for $h\ge0$.</p>
+<p><strong>Failure if absent.</strong> Without the spectral resolution there are no events, no projections, no pure states and no definition of $\log$ or of entropy.</p>
+<h3 id="r5-faithful-positive-trace-and-state-space">R5. Faithful positive trace and state space</h3>
+<p>The trace is a linear functional $\tau:A\to\mathbb C$ with $\tau(ab)=\tau(ba)$, $\tau(a^{*}a)&gt;0$ for $a\ne0$, and $\tau$ real-valued on $A^{+}$. A <strong>state</strong> is an element
+$$
+\rho\in A^{+},\qquad \rho\ge0,\qquad \tau(\rho)=1;
+$$
+equivalently, a normalized positive linear functional $\omega_\rho(a)=\tau(\rho a)$. The state space $\mathcal S(A)$ is a closed convex compact subset of the affine hyperplane $\{\tau(\rho)=1\}$ in $A^{+}$. The <strong>entropy</strong> is
+$$
+S(\rho)=-\tau(\rho\log\rho),\qquad 0\log0=0,
+$$
+and the <strong>Umegaki relative entropy</strong> of states $\rho,\sigma$ is
+$$
+D(\rho\|\sigma)=\tau\bigl(\rho(\log\rho-\log\sigma)\bigr)\ge0.
+$$
+The trace also gives the probability rule for a POVM $(E_i)$: $p_i=\tau(\rho E_i)$.</p>
+<p><strong>Failure if absent.</strong> Without a faithful trace there is no normalization of states, no entropy, no relative entropy and no probability rule.</p>
+<h3 id="r6-nontrivial-projections-a-matrix-block-of-size-at-least-two">R6. Nontrivial projections: a matrix block of size at least two</h3>
+<p>The algebra must contain a matrix block $M_n(\mathbb C)$ with $n\ge2$. Equivalently, $A$ has projections that do not commute with one another. In a block of size $n\ge2$ there are minimal (rank-one) projections, nontrivial effects $0&lt;E&lt;1$, nontrivial POVMs and pure states that are normalized minimal projections.</p>
+<p><strong>Failure if absent.</strong> If all blocks have size one, $A\cong\mathbb C^{r}$ is commutative: every projection is a coordinate projection and all projections commute. The theory is classical finite probability on $r$ outcomes, not the complex theory. The quaternion algebra $\mathbb H=M_1(\mathbb H)$ has only the idempotents $0$ and $1$; its information theory is trivial.</p>
+<h3 id="r7-noncommutativity">R7. Noncommutativity</h3>
+<p>$A$ must be noncommutative; equivalently, at least one block has size $n\ge2$. Noncommutativity supplies noncommuting Hermitian elements, non-Boolean projection lattices, interference, entanglement of registers, the Holevo bound and discord, and the no-cloning and no-deleting obstructions.</p>
+<p><strong>Failure if absent.</strong> A finite-dimensional commutative $\mathrm{C}^{*}$-algebra is $A\cong\mathbb C^{r}$; its sector is $\mathbb R^{r}$, and the theory is the classical finite-probability theory. There is no entanglement and no noncommuting measurement pair.</p>
+<h3 id="r8-complex-scalars">R8. Complex scalars</h3>
+<p>The scalar field is $\mathbb C$, not $\mathbb R$ and not $\mathbb H$. Complex scalars supply the relative phases, the complex projective pure-state geometry and the Bloch sphere in the minimal case. They also supply the complex-linear channel theory and the tensor closure below.</p>
+<p><strong>Failure if absent.</strong> Over $\mathbb R$, the smallest real-type algebra with a nontrivial sector is $M_2(\mathbb R)$ with sector $\mathrm{Sym}_2(\mathbb R)$; pure states form a real projective space (a circle/disc at $n=2$), there is no complex phase in the same sense, and the effect lattice is smaller. Over $\mathbb H$, the quaternionic blocks $M_n(\mathbb H)$ give a quaternionic theory whose tensor composition is less clean. Both are legitimate variants, but neither is the complex theory.</p>
+<h3 id="r9-matrix-amplifications-and-complete-positivity">R9. Matrix amplifications and complete positivity</h3>
+<p>For every $k\ge1$ the matrix amplification $M_k(A)$ exists as a finite-dimensional $\mathrm{C}^{*}$-algebra (with blocks $M_{k n_i}(\mathbb C)$). A <strong>channel</strong> is a completely positive trace-preserving map $\mathcal E:A\to B$: its amplification $\operatorname{id}_{M_k(A)}\otimes\mathcal E$ is positive for all $k$. Equivalently $\mathcal E$ has a finite Kraus form
+$$
+\mathcal E(a)=\sum_\alpha K_\alpha aK_\alpha^{*},
+\qquad
+\sum_\alpha K_\alpha^{*}K_\alpha=1,
+$$
+and a Choi matrix whose rank is the Choi rank; the Stinespring dilation is the isometric dilation of $\mathcal E$. The general theory is in <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a> and <a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>.</p>
+<p><strong>Failure if absent.</strong> Without matrix amplifications there is no definition of complete positivity and therefore no channel theory; positivity of the map on $A$ alone is not enough.</p>
+<h3 id="r10-tensor-closure">R10. Tensor closure</h3>
+<p>The complex tensor product of two finite-dimensional $\mathrm{C}^{*}$-algebras is again a finite-dimensional $\mathrm{C}^{*}$-algebra:
+$$
+A\otimes_{\mathbb C}B\cong\bigoplus_{i,j}M_{n_i m_j}(\mathbb C),
+\qquad
+M_n(\mathbb C)\otimes_{\mathbb C}M_m(\mathbb C)\cong M_{nm}(\mathbb C).
+$$
+For the Hermitian slices of complex finite-dimensional $\mathrm{C}^{*}$-algebras,
+$$
+(A\otimes_{\mathbb C}B)^{+}=A^{+}\otimes_{\mathbb R}B^{+}
+$$
+as real vector spaces. In the real-type case the sign bookkeeping is different:
+$$
+(A\otimes_{\mathbb R}B)^{+}
+=(A^{+}\otimes_{\mathbb R}B^{+})\oplus(A^{-}\otimes_{\mathbb R}B^{-}),
+$$
+because the involution of the real tensor product multiplies the two signs.</p>
+<p><strong>Failure if absent.</strong> Without tensor closure there are no registers, no subsystems, no partial trace, no tensor powers and no asymptotic rates or capacities. The theory would stop at a single system. The register theory is <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>.</p>
+<h3 id="a-summary-of-the-requirements">A summary of the requirements</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>requirement</th>
+<th>what it supplies</th>
+<th>failure if absent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1 finite-dimensional unital complex $*$-algebra with positive involution</td>
+<td>spectral theorem, trace, compactness, finite tensor powers</td>
+<td>no algebraic carrier at all</td>
+</tr>
+<tr>
+<td>R2 Hermitian decomposition</td>
+<td>the sectors $A^{+}$ and $A^{-}$</td>
+<td>no informational sector</td>
+</tr>
+<tr>
+<td>R3 positive cone and order unit</td>
+<td>order, positivity, normalized states</td>
+<td>no probabilities or order</td>
+</tr>
+<tr>
+<td>R4 Euclidean Jordan and spectral resolution</td>
+<td>projections, events, functional calculus, $\log$</td>
+<td>no pure states or entropy</td>
+</tr>
+<tr>
+<td>R5 faithful positive trace</td>
+<td>state normalization, $S$, $D$, probability rule</td>
+<td>no entropy or relative entropy</td>
+</tr>
+<tr>
+<td>R6 a matrix block $M_n(\mathbb C)$, $n\ge2$</td>
+<td>nontrivial projections, effects, POVMs</td>
+<td>only classical finite probability</td>
+</tr>
+<tr>
+<td>R7 noncommutativity</td>
+<td>noncommuting observables, entanglement, discord, no-cloning</td>
+<td>only a commutative classical theory</td>
+</tr>
+<tr>
+<td>R8 complex scalars</td>
+<td>phases, Bloch sphere, complex channel theory</td>
+<td>weaker real-type or quaternionic theory</td>
+</tr>
+<tr>
+<td>R9 matrix amplifications and complete positivity</td>
+<td>channels, Kraus/Choi/Stinespring</td>
+<td>no channel theory</td>
+</tr>
+<tr>
+<td>R10 tensor closure</td>
+<td>registers, tensor powers, asymptotics</td>
+<td>a single-system theory only</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="classification-and-minimality">Classification and Minimality</h2>
+<h3 id="the-complex-classification">The complex classification</h3>
+<p>By Wedderburn–Artin every finite-dimensional unital complex $\mathrm{C}^{*}$-algebra is
+$$
+A\cong\bigoplus_{i=1}^{r}M_{n_i}(\mathbb C),
+\qquad
+A^{+}\cong\bigoplus_{i=1}^{r}\mathrm{Herm}_{n_i}(\mathbb C).
+$$
+The quantum layer is present exactly when some $n_i\ge2$:</p>
+<ul>
+<li>If all $n_i=1$, then $A\cong\mathbb C^{r}$ is commutative, $A^{+}\cong\mathbb R^{r}$, and the theory is classical finite probability on $r$ outcomes. It is the algebraic shadow of the classical wing of Part V, not the complex theory.</li>
+<li>If some $n_i\ge2$, then $A$ contains noncommuting Hermitian elements, nontrivial projections, nontrivial POVMs, pure states with a projective geometry and entanglement. This is the complex theory.</li>
+</ul>
+<p>The smallest noncommutative complex block is $M_2(\mathbb C)$. Its complex dimension is $4$, its real dimension is $8$, and its sector $\mathrm{Herm}_2(\mathbb C)$ has real dimension $4$. Among finite-dimensional unital complex $\mathrm{C}^{*}$-algebras with a block of size $n\ge2$, the complex dimension is at least $4$, with equality only at $M_2(\mathbb C)$; a single block of size $n=1$ gives $\mathbb C$, which is commutative and has sector $\mathbb R$ of real dimension $1$. Hence:</p>
+<blockquote>
+<p><strong>Minimal complex case.</strong> Every finite-dimensional complex $\mathrm{C}^{*}$-algebra carrying the complex information theory has complex dimension at least $4$. The unique minimal case is $A=M_2(\mathbb C)$, the operator algebra of one qubit, with $A^{+}=\mathrm{Herm}_2(\mathbb C)$.</p>
+</blockquote>
+<h3 id="the-real-type-and-quaternionic-variants">The real-type and quaternionic variants</h3>
+<p>A finite-dimensional unital real $\mathrm{C}^{*}$-algebra has simple blocks $M_n(\mathbb R)$, $M_n(\mathbb C)$ (viewed as a real algebra) or $M_n(\mathbb H)$, with the transpose, conjugate-transpose or quaternionic conjugate-transpose involution.</p>
+<ul>
+<li>$M_1(\mathbb R)=\mathbb R$ has sector $\mathbb R$, dimension $1$, trivial.</li>
+<li>$M_1(\mathbb C)=\mathbb C$ viewed as a real algebra has, with conjugation, sector $\mathbb R$, dimension $1$, trivial.</li>
+<li>$M_1(\mathbb H)=\mathbb H$ with quaternion conjugation has sector $\mathbb R$, dimension $1$, trivial; $\mathbb H$ is a division algebra and its only idempotents are $0,1$.</li>
+<li>$M_2(\mathbb R)$ has sector $\mathrm{Sym}_2(\mathbb R)$, real dimension $3$, with nontrivial rank-one projections $vv^{\mathsf T}$ and a real quantum layer.</li>
+<li>$M_n(\mathbb H)$ has sector $\mathrm{Herm}_n(\mathbb H)$ of real dimension $n(2n-1)$, nontrivial for $n\ge2$; the smallest is $M_2(\mathbb H)$ of real dimension $16$.</li>
+</ul>
+<p>Therefore:</p>
+<blockquote>
+<p><strong>Minimal real-type case.</strong> Among the real-type algebras, the smallest one with a nontrivial Hermitian sector is $M_2(\mathbb R)$, the split-quaternion algebra with its positive involution (the reversal, which is the transpose in the matrix model). Its sector $\mathrm{Sym}_2(\mathbb R)$ has real dimension $3$.</p>
+</blockquote>
+<p>Complexification of the quaternionic blocks gives
+$$
+M_n(\mathbb H)\otimes_{\mathbb R}\mathbb C\cong M_{2n}(\mathbb C);
+$$
+for $n=1$ this is $\mathbb H\otimes_{\mathbb R}\mathbb C\cong M_2(\mathbb C)$. Thus the quaternion algebra $\mathbb H$ is not itself the carrier of the complex theory, but its complexification is the minimal complex algebra. The passage
+$$
+\mathbb H^{+}\oplus i\mathbb H^{-}
+=\mathbb R\oplus i\operatorname{Im}\mathbb H
+\cong\mathrm{Herm}_2(\mathbb C)
+$$
+is the exact route: the scalar part of $\mathbb H$ gives the trace direction, the three imaginary units give the three Bloch-vector directions after multiplication by the central $i$, and the complexification produces $M_2(\mathbb C)$.</p>
+<h2 id="why-the-minimal-case-is-not-a-scalar-field">Why the Minimal Case Is Not a Scalar Field</h2>
+<p>The scalar systems fail the requirements for structural reasons, not through a choice of conventions.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>system</th>
+<th>structure</th>
+<th>informational sector</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb N$</td>
+<td>semiring, no subtraction, no $\tfrac12$</td>
+<td>no involution decomposition</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\mathbb Q$</td>
+<td>field, only the identity automorphism</td>
+<td>$A^{+}=\mathbb Q$, $A^{-}=0$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\mathbb R$</td>
+<td>field, identity involution</td>
+<td>$A^{+}=\mathbb R$, $A^{-}=0$, dimension $1$</td>
+<td>no; trivial one-state sector</td>
+</tr>
+<tr>
+<td>$\mathbb C$</td>
+<td>field, complex conjugation</td>
+<td>$A^{+}=\mathbb R$, $A^{-}=i\mathbb R$, dimension $1$</td>
+<td>no; one-dimensional sector</td>
+</tr>
+<tr>
+<td>$\mathbb H$</td>
+<td>division ring, quaternion conjugation</td>
+<td>$A^{+}=\mathbb R$, $A^{-}=\operatorname{Im}\mathbb H$, dimension $1$</td>
+<td>no; trivial idempotents</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb R)$, $n\ge2$</td>
+<td>transpose</td>
+<td>$\mathrm{Sym}_n(\mathbb R)$</td>
+<td>real-type theory, weaker</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb C)$, $n\ge2$</td>
+<td>conjugate transpose</td>
+<td>$\mathrm{Herm}_n(\mathbb C)$</td>
+<td>full complex theory; smallest $n=2$</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb H)$, $n\ge2$</td>
+<td>quaternionic conjugate transpose</td>
+<td>$\mathrm{Herm}_n(\mathbb H)$</td>
+<td>quaternionic theory, weaker composition</td>
+</tr>
+<tr>
+<td>$\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$</td>
+<td>conjugate transpose</td>
+<td>$\mathrm{Herm}_2(\mathbb C)$</td>
+<td>minimal complex case; the qubit operator algebra</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two further points complete the table:</p>
+<ul>
+<li><strong>$\mathbb Q$ at the matrix level.</strong> $M_n(\mathbb Q)$ does not repair the failure: a symmetric rational matrix need not have rational eigenvalues, so the spectral theorem already fails at $n=2$; the positive cone is not closed in the required sense, and entropy values are not rational.</li>
+<li><strong>$\mathbb C$ does not by itself give a qubit.</strong> On $\mathbb C$ with conjugation, the sector is $\mathbb R$ and there is only one state. The qubit requires two levels and relative phase, which appear only at $M_2(\mathbb C)$.</li>
+</ul>
+<h2 id="the-operator-algebra-and-the-state-space-in-the-minimal-case">The Operator Algebra and the State Space in the Minimal Case</h2>
+<p>For $A=M_n(\mathbb C)$:</p>
+<ul>
+<li>the <strong>carrier module</strong> is $\mathbb C^{n}$; it is the fundamental irreducible module, realized as the minimal left ideal $A E_{11}\cong\mathbb C^{n}$ for a rank-one matrix unit $E_{11}$;</li>
+<li>the <strong>operator algebra</strong> is $\operatorname{End}(\mathbb C^{n})=M_n(\mathbb C)$;</li>
+<li>the <strong>informational sector</strong> is $A^{+}=\mathrm{Herm}_n(\mathbb C)$;</li>
+<li>the <strong>state space</strong> is $\mathcal S(A)=\{\rho\in\mathrm{Herm}_n(\mathbb C):\rho\ge0,\ \operatorname{tr}\rho=1\}$, the convex set of density matrices; pure states are rank-one projections $|\psi\rangle\langle\psi|$; effects are $0\le E\le1$; channels are completely positive trace-preserving maps; gates are unitary elements of $M_n(\mathbb C)$ modulo global phase.</li>
+</ul>
+<p>For $n=2$ this is the qubit: $\mathbb C^2$ is the Hilbert space of pure-state representatives (unit vectors modulo phase), $M_2(\mathbb C)$ is the full operator algebra, and the state space is the Bloch ball inside $\mathrm{Herm}_2(\mathbb C)$, with the Bloch sphere as its boundary. The algebra $M_2(\mathbb C)$ is <strong>not</strong> the state space; the Hilbert space $\mathbb C^2$ is <strong>not</strong> the operator algebra; the state space is the convex subset of $\mathrm{Herm}_2(\mathbb C)$ cut out by positivity and trace one. The biquaternion instance of these identifications is in <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>A finite-dimensional algebraic structure bears the complex information theory of the finite-dimensional wing precisely when it is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ whose informational sector $A^{+}$ has a positive cone, an order unit, a real spectral resolution and a faithful positive trace, whose algebra is noncommutative and contains a matrix block $M_n(\mathbb C)$ with $n\ge2$, and whose matrix amplifications and complex tensor products remain in the same class. The minimal complex case is $A=M_2(\mathbb C)$ (complex dimension $4$, sector $\mathrm{Herm}_2(\mathbb C)$ of real dimension $4$), the operator algebra of one qubit; the biquaternion algebra $\mathbb B\cong M_2(\mathbb C)$ is this minimal case. The minimal real-type algebra with a nontrivial sector is $M_2(\mathbb R)$ with sector $\mathrm{Sym}_2(\mathbb R)$ (real dimension $3$). The scalar systems $\mathbb N,\mathbb Q,\mathbb R,\mathbb C,\mathbb H$ do not carry the theory; the quaternion algebra becomes $M_2(\mathbb C)$ only after complexification.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$</td>
+<td>finite-dimensional unital complex $\mathrm{C}^{*}$-algebra</td>
+</tr>
+<tr>
+<td>$A^{+}$</td>
+<td>informational sector, the Hermitian elements</td>
+</tr>
+<tr>
+<td>$A^{-}$</td>
+<td>anti-fixed sector</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone $C_+=\{\sum_j a_j^{*}a_j\}$</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>faithful positive trace</td>
+</tr>
+<tr>
+<td>$\rho$</td>
+<td>state: $\rho\in A^{+}$, $\rho\ge0$, $\tau(\rho)=1$</td>
+</tr>
+<tr>
+<td>$\mathcal S(A)$</td>
+<td>state space of $A$</td>
+</tr>
+<tr>
+<td>$S(\rho)$</td>
+<td>von Neumann entropy $-\tau(\rho\log\rho)$</td>
+</tr>
+<tr>
+<td>$D(\rho\|\sigma)$</td>
+<td>Umegaki relative entropy</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb C)$</td>
+<td>$n\times n$ complex matrices</td>
+</tr>
+<tr>
+<td>$\mathrm{Herm}_n(\mathbb C)$</td>
+<td>Hermitian $n\times n$ complex matrices</td>
+</tr>
+<tr>
+<td>$\mathrm{Sym}_n(\mathbb R)$</td>
+<td>real symmetric $n\times n$ matrices</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>. Definition of $A^{+}$, the decomposition, the cone, the order unit and the spectral resolution.</li>
+<li><a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>. States, purity and extremal points.</li>
+<li><a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a>. Effects, POVMs and Naimark dilation.</li>
+<li><a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>. Channels and complete positivity.</li>
+<li><a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>. Tensor closure and registers.</li>
+<li><a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>. Entropy, relative entropy and data processing.</li>
+<li><a href="informational-theory-general-and-finite-dimensional.html">Informational Theory: The General and the Finite-Dimensional Cases</a>. The parent lead and the two wings.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>. The lead of the finite-dimensional wing.</li>
+<li><a href="information-theory-entropy-rate-and-capacity.html">Classical Information Theory: Entropy, Rate and Capacity</a>. The classical wing, for contrast.</li>
+<li><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. The minimal complex instance at $\mathbb B\cong M_2(\mathbb C)$.</li>
+<li><a href="the-informational-sector-of-the-matrix-algebras.html">The Informational Sector of the Matrix Algebras</a>. The matrix-algebra instances.</li>
+<li><a href="the-informational-sector-of-the-quaternions.html">The Informational Sector of the Quaternions</a> and <a href="the-informational-sector-of-the-split-quaternions.html">The Informational Sector of the Split Quaternions</a>. The real algebras that complexify to the biquaternion algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

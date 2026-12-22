@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Forms, the Trace and the Positive Cone — Biquaternion Universe</title>
+  <meta name="description" content="On an algebra with an involution the common setting carries two quadratic forms, a non-degenerate form and a positive definite form, and two companions…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-forms-the-trace-and-the-positive-cone"><strong>The Forms, the Trace and the Positive Cone</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On an algebra with an involution $(A,\sigma)$ the common setting carries two quadratic forms, a non-degenerate form $N$ and a positive definite form $H$, and two companions that exist only when additional structure is present: the form $P(x,y)=\tau(xy)$ of a cyclic linear functional $\tau$, and the form $\mathrm{Kr}(x,y)=H(J_0x,y)$ of a fundamental symmetry $J_0$. This article states these objects, the trace and the positive cone
+$$
+C_+=\Bigl\{\sum_i a_i\sigma(a_i):a_i\in A\Bigr\}\subseteq A^{+},
+$$
+with its order unit $1$. It states pointedness under the hypothesis (fs) and records where it fails. The comparison of the restrictions $N^{\pm}$, $H^{\pm}$ and the collapse signs on the two sectors is <a href="the-forms-and-norms-of-the-two-sectors-compared.html">The Forms and Norms of the Two Sectors Compared</a>; the positive cone of the informational sector is <a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>; the positivity of a general involutive algebra is <a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is an algebra over a field $k$ of characteristic not two, with an involution $\sigma$; $A^{\pm}$ are its sectors. $N$ is a non-degenerate quadratic form on $A$ and $H$ is a positive definite quadratic form on $A$; the polar form of a quadratic form $q$ is $b_q(x,y)=\tfrac12(q(x+y)-q(x)-q(y))$. The restrictions to $A^{\pm}$ are $N^{\pm}$ and $H^{\pm}$. The hypotheses (N-mult), (trace), (fs) are the standing hypotheses of <a href="the-standing-hypotheses.html">The Standing Hypotheses</a> and are used only where named.</p>
+<h2 id="the-two-forms">The Two Forms</h2>
+<p><strong>The form $N$.</strong> $N:A\to k$ is a quadratic form with non-degenerate polar form $b_N$. In the real case $N$ is real-valued; in a complex-valued instance $N$ is complex-valued and the matching condition of (N-iso) is $N(\sigma x)=\overline{N(x)}$. Under the hypothesis (N-mult) $N$ is multiplicative, $N(xy)=N(x)N(y)$: it is an algebra norm. The general theory assumes $N$ non-degenerate only; multiplicativity is named where a statement uses it, for instance in the norm identity $N(x^{2})=N(x)^{2}$ of the squaring map.</p>
+<p><strong>The form $H$.</strong> $H:A\to k$ is a positive definite quadratic form: $H(x)&gt;0$ for $x\ne0$ in the real case, and $H$ Hermitian positive in the complex case. Under (H-iso) the involution is an isometry of $H$, $H(\sigma x,\sigma y)=H(x,y)$, and the sectors are orthogonal for $b_H$; the orthogonality is <a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>.</p>
+<p><strong>The restrictions.</strong> The restrictions $N^{\pm}=N|_{A^{\pm}}$ and $H^{\pm}=H|_{A^{\pm}}$ are quadratic forms on the sectors. $H^{\pm}$ is positive definite. $N^{\pm}$ is non-degenerate when (N-iso) holds and $N$ is real-valued; without the invariance the radical of $N^{\pm}$ can be non-zero even when $N$ is non-degenerate on $A$. The inertias and signatures of the restrictions are <a href="the-inertias-and-signatures-of-the-two-sectors.html">The Inertias and Signatures of the Two Sectors</a>.</p>
+<h2 id="the-trace-and-the-companions">The Trace and the Companions</h2>
+<p><strong>The trace $\tau$.</strong> Under the hypothesis (trace) a linear functional $\tau:A\to\mathbb R$ is cyclic,
+$$
+\tau(xy)=\tau(yx)\qquad (x,y\in A),
+$$
+with a normalisation such as $\tau(1)=1$ imposed only where a statement uses it; in a complex-valued instance $\tau$ is read through its real and imaginary parts. Its companion form is
+$$
+P(x,y)=\tau(xy).
+$$
+$P$ is symmetric by cyclicity. On a finite-dimensional algebra with $N$ multiplicative the trace of the regular representation is cyclic; in the quadratic instances the cyclic functional agrees with the linear coefficient of the reduced polynomial up to normalisation: on $\mathbb H$ and the split quaternions $\tau(x)=\operatorname{tr}(x)$ with $\tau(1)=2$, and on the biquaternion algebra $\tau(x)=2\,\mathrm{Sc}(x)$ with $\tau(e_t)=2$, while the cyclic functional of $P$ normalised at the identity is $\mathrm{Sc}$.</p>
+<p><strong>The fundamental symmetry and $\mathrm{Kr}$.</strong> Under the hypothesis (fs) a linear map $J_0\in\operatorname{End}(A)$ satisfies $J_0^{2}=\mathrm{id}$ and $H(J_0x,y)=H(x,J_0y)$; its companion form is
+$$
+\mathrm{Kr}_{J_0}(x,y)=H(J_0x,y).
+$$
+The companions $P$ and $\mathrm{Kr}$ exist only when the additional structure (a cyclic trace, a fundamental symmetry) is present; the general theory writes $(N,H)$ alone. The collapse signs on a sector, $P=\pm H$ and $\mathrm{Kr}=\pm N$, and the conditions under which they hold are <a href="the-forms-and-norms-of-the-two-sectors-compared.html">The Forms and Norms of the Two Sectors Compared</a>.</p>
+<h2 id="the-positive-cone">The Positive Cone</h2>
+<p><strong>Definition.</strong> The <strong>positive cone</strong> of $(A,\sigma)$ is
+$$
+C_+=\Bigl\{\sum_i a_i\sigma(a_i):a_i\in A\Bigr\}.
+$$</p>
+<p><strong>Proposition (elementary properties).</strong> $C_+$ is a convex cone in $A^{+}$: it contains $0$, is closed under addition and under multiplication by positive scalars. It is stable under every congruence $a\mapsto g a\sigma(g)$ for invertible $g$ and every unitary similarity $a\mapsto u a\sigma(u)$ for $u\sigma(u)=1$.</p>
+<p><em>Proof.</em> Each summand $a\sigma(a)$ is fixed by $\sigma$. Conversely, for $u\sigma(u)=1$ one has $u a\sigma(u)=\sum_i (ua_i)(ua_i)^{\sigma}$. Convexity and closure under addition are immediate. $\square$</p>
+<p><strong>The order unit.</strong> The identity $1=1\cdot\sigma(1)$ lies in $C_+$, and $1$ is an order unit for the preorder $x\le y\iff y-x\in C_+$ when the cone is proper.</p>
+<p><strong>Relation to the trace and the states.</strong> Under (trace) and (fs) the cone is the positive cone of the finite-dimensional $\mathrm{C}^{*}$-algebra: $C_+=\{a\in A^{+}:\operatorname{spec}(a)\subseteq[0,\infty)\}$. A state is a linear functional positive on $C_+$ and normalised on $1$; in the matrix instances it is $\rho\mapsto\tau(\rho\,\cdot)$ with $\rho\in C_+$, $\tau(\rho)=1$. The cone of $A^+$, the states built on it, and the entropy are Informational Theory; this category states only the cone and its algebra.</p>
+<p><strong>Pointedness.</strong> Pointedness, $C_+\cap(-C_+)=\{0\}$, is not a consequence of the definition in a general $*$-algebra: it requires the hypothesis (fs) (a finite-dimensional semisimple complex $*$-algebra with a positive involution), or reducedness as a standing hypothesis. The failure of reducedness is witnessed by
+$$
+A=\mathbb C[x]/(x^2),\qquad x^{*}=x,
+$$
+where $x^{*}x=x^{2}=0$ with $x\ne0$: the cone does not separate the non-zero nilpotent from $0$, and the state theory is not available. The decomposition $A=A^{+}\oplus A^{-}$ still holds in this example. The article states pointedness under (fs) and does not present it as automatic.</p>
+<p><strong>The image of the squaring map.</strong> For $x\in A^{-}$ one has $x^{*}=-x$, so $x^{*}x=-x^{2}\in C_+$ and
+$$
+x^{2}=-x^{*}x\in -C_+;
+$$
+the squaring map $S:A^{-}\to A^{+}$, $S(x)=x^{2}$, has image in $-C_+$. Its fibres and critical set are <a href="the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a>; the cone of the informational sector is <a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>.</p>
+<h2 id="the-real-and-complex-types">The Real and Complex Types</h2>
+<p>In the complex case the scalar $i$ exchanges the sectors, $iA^{+}=A^{-}$ and $iA^{-}=A^{+}$, and the invariance of the forms under conjugation gives the conjugate-linear statements: $N(ix)=-N(x)$ for a complex-valued form with the matching conjugation. In the real case the exchange is available only after complexification, or through an internal central element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$; the central exchange is <a href="the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>. For the forms on the real-type algebras $M_n(\mathbb R)$ and $M_n(\mathbb H)$ the associated real forms are <a href="the-definite-and-indefinite-forms-of-a-material-sector.html">The Definite and Indefinite Forms of a Material Sector</a>.</p>
+<h2 id="delegation-and-boundaries">Delegation and Boundaries</h2>
+<ul>
+<li>The restrictions, their inertias, the collapse signs and the norms are The Two Sectors: <a href="the-forms-and-norms-of-the-two-sectors-compared.html">The Forms and Norms of the Two Sectors Compared</a>, <a href="the-inertias-and-signatures-of-the-two-sectors.html">The Inertias and Signatures of the Two Sectors</a>.</li>
+<li>The cone of an involutive algebra is Part III: <a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>; the $JB^{*}$-case is <a href="jb-star-algebras-and-the-gelfand-naimark-theorem.html">JB*-Algebras and the Gelfand–Naimark Theorem</a>.</li>
+<li>The positive definite and complete form is Part II: <a href="hilbert-algebras.html">Hilbert Algebras</a>.</li>
+<li>No state, channel, measurement, entropy, probability or physics is defined here; the states are Informational Theory.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>On an algebra with involution $(A,\sigma)$ the common setting carries a non-degenerate quadratic form $N$ and a positive definite quadratic form $H$, with restrictions $N^{\pm}$, $H^{\pm}$ to the sectors; under (trace) a cyclic functional $\tau$ with companion form $P(x,y)=\tau(xy)$; under (fs) a fundamental symmetry $J_0$ with companion form $\mathrm{Kr}(x,y)=H(J_0x,y)$. The positive cone is $C_+=\{\sum_i a_i\sigma(a_i)\}\subseteq A^{+}$, convex, stable under congruences and unitary similarities, with order unit $1$. Pointedness requires (fs) or reducedness; the non-reduced algebra $\mathbb C[x]/(x^2)$ with $x^{*}=x$ is the witness that it is not automatic. For $x\in A^{-}$, $x^{2}=-x^{*}x\in -C_+$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N,H$</td>
+<td>non-degenerate and positive definite quadratic forms on $A$</td>
+</tr>
+<tr>
+<td>$N^{\pm},H^{\pm}$</td>
+<td>restrictions of $N$ and $H$ to the sectors</td>
+</tr>
+<tr>
+<td>$b_q$</td>
+<td>polar form $b_q(x,y)=\tfrac12(q(x+y)-q(x)-q(y))$</td>
+</tr>
+<tr>
+<td>$\tau,P$</td>
+<td>cyclic functional and the companion form $P(x,y)=\tau(xy)$</td>
+</tr>
+<tr>
+<td>$J_0,\mathrm{Kr}$</td>
+<td>fundamental symmetry and the companion form $\mathrm{Kr}(x,y)=H(J_0x,y)$</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone $\{\sum_i a_i\sigma(a_i)\}$</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>order unit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The lead of the category.</li>
+<li><a href="the-standing-hypotheses.html">The Standing Hypotheses</a>. (N-mult), (trace), (fs) stated once.</li>
+<li><a href="the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a>. Positivity in a general involutive algebra.</li>
+<li><a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The cone of $A^{+}$.</li>
+<li><a href="the-forms-and-norms-of-the-two-sectors-compared.html">The Forms and Norms of the Two Sectors Compared</a>. The restrictions and the companions on each sector.</li>
+<li><a href="the-inertias-and-signatures-of-the-two-sectors.html">The Inertias and Signatures of the Two Sectors</a>. The inertias of $N^{\pm}$ and the positive definiteness of $H^{\pm}$.</li>
+<li><a href="the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a>. The image in $-C_+$.</li>
+<li><a href="jb-star-algebras-and-the-gelfand-naimark-theorem.html">JB*-Algebras and the Gelfand–Naimark Theorem</a>. The Jordan algebra structure of $A^{+}$.</li>
+<li><a href="hilbert-algebras.html">Hilbert Algebras</a>. The positive definite and complete case.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector of the Split Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the informational sector of the split-biquaternion algebra with its tensor-product involution. It is the instance of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-of-the-split-biquaternions"><strong>The Informational Sector of the Split Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article computes the informational sector of the split-biquaternion algebra $\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb H\cong\mathbb H\oplus\mathbb H$ with its tensor-product involution. It is the instance of the informational sector at the split-biquaternion algebra and the companion of <a href="the-split-biquaternion-material-sector.html">The Split-Biquaternion Material Sector</a>. The algebra is <a href="split-biquaternion-algebra.html">Split-Biquaternion Algebra</a>; the sector is the Hermitian subspace of <a href="split-biquaternion-hermitian-subspace.html">Split-Biquaternion Hermitian Subspace</a>; the involutions are <a href="split-biquaternion-involution-lattice.html">Split-Biquaternion Involution Lattice</a>. The general definitions are in <a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>; the comparison instances are <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a> and <a href="the-informational-sector-of-the-split-quaternions.html">The Informational Sector of the Split Quaternions</a>.</p>
+<h2 id="the-algebra-and-its-involution">The Algebra and Its Involution</h2>
+<p>Let $\mathbb C_{\mathrm{spl}}=\mathbb R\cdot1+\mathbb R\cdot j$ with $j^{2}=+1$ and split idempotents $e_{\pm}=\tfrac12(1\pm j)$. The split-biquaternion algebra is
+$$
+\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb H\cong\mathbb H\oplus\mathbb H,\qquad \dim_{\mathbb R}\mathbb B_{\mathrm{spl}}=8,
+$$
+with quaternion units $e_t=1,\vec e_x,\vec e_y,\vec e_z$ commuting with $j$. The involution is the composite $\sigma={}^{\natural}\circ\overline{\ \cdot\ }$ of quaternion conjugation and split complex conjugation; it is a real-linear antiautomorphism with $\sigma^{2}=\mathrm{id}$. In the idempotent basis $\mathbb B_{\mathrm{spl}}\cong\mathbb H\oplus\mathbb H$, an element $x=x_{+}e_{+}+x_{-}e_{-}$ has
+$$
+\sigma(x_{+},x_{-})=(x_{-}^{\natural},x_{+}^{\natural}).
+$$
+The algebra carries zero divisors: $\sigma(x)x=0$ for $x=(0,x_{-})$, so $(\mathbb B_{\mathrm{spl}},\sigma)$ is not a real $\mathrm{C}^{*}$-algebra.</p>
+<h2 id="the-informational-sector">The Informational Sector</h2>
+<p>Writing $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb C_{\mathrm{spl}}$, the fixed condition $\sigma(\tilde Q)=\tilde Q$ forces $Q_t$ real and $Q_x,Q_y,Q_z$ pure split imaginary. Hence
+$$
+\mathbb B_{\mathrm{spl}}^{+}=\{a e_t+j\vec q':a\in\mathbb R,\ \vec q'\in\mathbb R^{3}\},\qquad \dim_{\mathbb R}\mathbb B_{\mathrm{spl}}^{+}=4,
+$$
+with basis $e_t,j\vec e_x,j\vec e_y,j\vec e_z$. This is the Hermitian subspace $\mathbb B_{\Psi}$ of <a href="split-biquaternion-hermitian-subspace.html">Split-Biquaternion Hermitian Subspace</a>. Its complement is the material sector
+$$
+\mathbb B_{\mathrm{spl}}^{-}=\{a j e_t+\vec q:a\in\mathbb R,\ \vec q\in\mathbb R^{3}\},\qquad \dim_{\mathbb R}\mathbb B_{\mathrm{spl}}^{-}=4,
+$$
+treated in <a href="the-split-biquaternion-material-sector.html">The Split-Biquaternion Material Sector</a>. Under $\mathbb B_{\mathrm{spl}}\cong\mathbb H\oplus\mathbb H$, the sector is the set of conjugate pairs
+$$
+\mathbb B_{\mathrm{spl}}^{+}=\{(h,h^{\natural}):h=a+\vec q'\in\mathbb H\}.
+$$</p>
+<p><strong>It is not a subalgebra.</strong> $(j\vec e_x)(j\vec e_y)=j^{2}\vec e_x\vec e_y=\vec e_z\notin\mathbb B_{\mathrm{spl}}^{+}$; the alternating product closes on $\mathbb B_{\mathrm{spl}}^{-}$:
+$$
+[\tilde Q_1,\tilde Q_2]=2\,\vec q_1\times\vec q_2\in\mathbb B_{\mathrm{spl}}^{-}\qquad(\tilde Q_i=a_i e_t+j\vec q_i).
+$$</p>
+<h2 id="the-jordan-algebra">The Jordan Algebra</h2>
+<p>The symmetrized product makes $\mathbb B_{\mathrm{spl}}^{+}$ a Jordan algebra. Under $\tilde Q=a e_t+j\vec q\ \leftrightarrow\ h=a+\vec q\in\mathbb H$ it is isomorphic, as a real Jordan algebra, to $\mathbb H$ with the symmetrized product $h\circ k=\tfrac12(hk+kh)$:
+$$
+(a+\vec q)\circ(b+\vec k)=(ab-\vec q\cdot\vec k)+(a\vec k+b\vec q).
+$$
+In particular the square is
+$$
+\tilde Q^{2}=(a^{2}-|\vec q|^{2})e_t+2a\,j\vec q,
+$$
+whose scalar part $a^{2}-|\vec q|^{2}$ takes either sign; the only idempotents of the sector are $0$ and $e_t$. The algebra is not formally real: $(a+\vec u)^{2}+(a-\vec u)^{2}=0$ whenever $a=|\vec u|$. The split-biquaternion norm restricts to the positive definite form $a^{2}+|\vec q|^{2}$ on $\mathbb B_{\mathrm{spl}}^{+}$; the indefinite form of signature $(1,3)$ is the Hermitian form $a^{2}-|\vec q|^{2}$.</p>
+<h2 id="positivity-and-the-absence-of-states">Positivity and the Absence of States</h2>
+<p>The finite-dimensional informational theory uses the positive cone $C_+=\{\sum_i y_i^{*}y_i\}$. For the split-biquaternion involution this cone is <strong>all of the sector</strong>: every $x=(h,h^{\natural})\in\mathbb B_{\mathrm{spl}}^{+}$ is a single square $y^{*}y$, with $y=(1,h^{\natural})\in\mathbb H\oplus\mathbb H$,
+$$
+y^{*}y=\sigma(y)y=(h,h^{\natural}).
+$$
+Consequently $C_+$ is not a proper cone ($C_+\cap(-C_+)=\mathbb B_{\mathrm{spl}}^{+}$), and every linear functional $f$ on $\mathbb B_{\mathrm{spl}}^{+}$ with $f(y^{*}y)\ge0$ for all $y$ satisfies $f(x)\ge0$ for all $x$ and therefore $f=0$. There is no nonzero positive functional, no state and no entropy on the split-biquaternion informational sector. The canonical trace $\tau(x)=4\,\operatorname{Re}h$ ($\tau(1)=4$) is not positive: $\tau(a e_t+j\vec q)=4a$ takes either sign on the sector. In particular $\mathbb B_{\mathrm{spl}}$ with this involution is not a real $\mathrm{C}^{*}$-algebra; the pair of sectors is a Jordan pair without a positivity structure.</p>
+<h2 id="comparison-with-the-biquaternion-sector">Comparison with the Biquaternion Sector</h2>
+<p>This is the split counterpart of the biquaternion case. The biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ has informational sector $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ with the positive semidefinite cone, trace $2\,\mathrm{Sc}$, Bloch-ball state space and entropy $S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$; see <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. Replacing $\mathbb C$ by $\mathbb C_{\mathrm{spl}}$ changes the central scalar from imaginary ($i^{2}=-1$) to split ($j^{2}=+1$) and the invariant bilinear form from the Hermitian one to the split one; the sector keeps its dimension $4$ and its Jordan structure but loses the positive cone. The split-biquaternion <em>material</em> sector, by contrast, carries the positive definite norm $a^{2}+|\vec q|^{2}$ and a nontrivial stratification; see <a href="the-split-biquaternion-material-sector.html">The Split-Biquaternion Material Sector</a>. The two split-biquaternion sector theories thus meet: the informational sector is positive-cone-free, the material sector is norm-positive, and the split scalar is responsible for both.</p>
+<h2 id="complexification">Complexification</h2>
+<p>$\mathbb B_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb C\cong(\mathbb C\oplus\mathbb C)\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)\oplus M_2(\mathbb C)$. The two quaternion halves complexify to two copies of the biquaternion algebra; the positivity of the biquaternion Hermitian sector belongs to the complexification, not to the split-biquaternion informational sector itself.</p>
+<h2 id="summary">Summary</h2>
+<p>The split-biquaternion algebra $\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb H\cong\mathbb H\oplus\mathbb H$ with the tensor-product involution has informational sector $\mathbb B_{\mathrm{spl}}^{+}=\{a e_t+j\vec q'\}$ of real dimension $4$, basis $e_t,j\vec e_x,j\vec e_y,j\vec e_z$, image $\{(h,h^{\natural}):h\in\mathbb H\}$ in $\mathbb H\oplus\mathbb H$. It is a Jordan algebra isomorphic to $\mathbb H$ with the symmetrized product, has only the idempotents $0$ and $e_t$, is not formally real, and is not a subalgebra. The cone of sums $y^{*}y$ equals the whole sector, so the sector has no proper positive cone, no nonzero positive functional and no states; the canonical trace is not positive. The algebra is not a real $\mathrm{C}^{*}$-algebra. In contrast, the biquaternion informational sector has the positive semidefinite cone and the Bloch ball, and the split-biquaternion material sector carries the positive definite norm.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb C_{\mathrm{spl}}$</td>
+<td>split complex algebra, $j^{2}=+1$</td>
+</tr>
+<tr>
+<td>$\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb H$</td>
+<td>split-biquaternion algebra, $\cong\mathbb H\oplus\mathbb H$</td>
+</tr>
+<tr>
+<td>$\sigma={}^{\natural}\circ\overline{\ \cdot\ }$</td>
+<td>the tensor-product involution</td>
+</tr>
+<tr>
+<td>$\mathbb B_{\mathrm{spl}}^{+}=\mathbb B_{\Psi}$</td>
+<td>informational sector, $\{a e_t+j\vec q'\}$</td>
+</tr>
+<tr>
+<td>$\mathbb B_{\mathrm{spl}}^{-}=\mathbb B_{\Phi}$</td>
+<td>material sector, $\{a j e_t+\vec q\}$</td>
+</tr>
+<tr>
+<td>$C_+=\{\sum y^{*}y\}$</td>
+<td>not a proper cone; $C_+=\mathbb B_{\mathrm{spl}}^{+}$</td>
+</tr>
+<tr>
+<td>$\tau=4\,\operatorname{Re}$</td>
+<td>not positive on the sector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="split-biquaternion-algebra.html">Split-Biquaternion Algebra</a>. The algebra, idempotents and isomorphism $\mathbb H\oplus\mathbb H$.</li>
+<li><a href="split-biquaternion-hermitian-subspace.html">Split-Biquaternion Hermitian Subspace</a>. The fixed space, its Jordan structure, idempotents and norm.</li>
+<li><a href="split-biquaternion-involution-lattice.html">Split-Biquaternion Involution Lattice</a>. The four conjugations and their fixed spaces.</li>
+<li><a href="split-biquaternion-norm-and-invertibility.html">Split-Biquaternion Norm and Invertibility</a>. The four forms and norms.</li>
+<li><a href="the-split-biquaternion-material-sector.html">The Split-Biquaternion Material Sector</a>. The complementary sector, its positive definite norm and strata.</li>
+<li><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. The complex companion with the positive semidefinite cone.</li>
+<li><a href="the-informational-sector-of-the-split-quaternions.html">The Informational Sector of the Split Quaternions</a>. The real-type split companion.</li>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>. The general definitions.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

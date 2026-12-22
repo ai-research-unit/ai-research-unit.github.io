@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material Theory: The General and the Finite-Dimensional Cases — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead of the category Material Theory in Part V. The category has two wings. The General Theory wing is the theory of the anti-fixed sector of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="material-theory-the-general-and-the-finite-dimensional-cases"><strong>Material Theory: The General and the Finite-Dimensional Cases</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead of the category <strong>Material Theory</strong> in Part V. The category has two wings. The <strong>General Theory</strong> wing is the theory of the anti-fixed sector $A^{-}$ of an associative algebra with involution in any dimension: the decomposition, the commutator Lie algebra, the central exchange, the $\mathrm{C}^{*}$-algebra and von Neumann case, the unitary group, the borrowed spectrum and the limits in infinite dimension. Its lead is <a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>. The <strong>Finite-Dimensional Theory</strong> wing is the theory of the anti-fixed complement of the informational sector of a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra: the derivation of $A^{-}$ from $A^{+}$, the induced forms and signatures, the regularity and radiality strata, the null cone, the congruence action and the analysis. Its lead is <a href="material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a>.</p>
+<p><strong>The object.</strong> Let $A$ be an associative algebra over a field $k$ with $\operatorname{char}k\neq2$, and let ${}^{*}$ be an involution of $A$ (an anti-automorphism of order two). Write
+$$
+A^{+}=\{a\in A:a^{*}=a\},\qquad A^{-}=\{a\in A:a^{*}=-a\}.
+$$
+The involution is $k$-linear of order two, so its eigenvalues are $+1$ and $-1$ and $A=A^{+}\oplus A^{-}$ by the averaging formula. The fixed space $A^{+}$ is the <strong>informational sector</strong> and the anti-fixed space $A^{-}$ is the <strong>material sector</strong>. Nothing in the decomposition uses finite dimension, a unit, a topology, a norm, a trace or a positive cone; the decomposition is dimension-free. The two sectors are the siblings of one involution; the informational theory is the theory of $A^{+}$, the material theory is the theory of the complement $A^{-}$.</p>
+<p><strong>Scope and division of labour.</strong> Neither wing imports physics: no matter, energy, momentum, mass shell, spacetime, dynamics or law of motion enters as a hypothesis. "Material" is a label of the anti-fixed sector, not of a substance and not of a state space. No article of this category defines a state, a positive cone, a channel, a measurement, an entropy or a probability on $A^{-}$; those belong to $A^{+}$ and to <a href="informational-theory-general-and-finite-dimensional.html">Informational Theory</a>. The common setting of the three algebraic categories of Part V — the algebra with an involution, the two sectors, the exchange, the forms, the trace, the cone and the standing hypotheses — is <a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The pair $(A^{+},A^{-})$ is treated in <a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a>. The biquaternion series <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a> is the instance at $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$.</p>
+<p><strong>A terminological warning.</strong> The word <em>general</em> is architectural here. In <a href="informational-theory-general-and-finite-dimensional.html">Informational Theory</a> the General Theory wing is the classical Shannon/asymptotic theory on arbitrary alphabets; in Material Theory the General Theory wing is the dimension-free algebraic and $\mathrm{C}^{*}$-algebraic theory of $A^{-}$. There is no Shannon-style asymptotic material theory, and the two wings mirror Informational Theory in architecture, not content by content.</p>
+<h2 id="the-two-wings">The Two Wings</h2>
+<p><strong>General Theory.</strong> The wing treats the anti-fixed sector of an associative algebra with involution in any dimension: the decomposition and the closure table, the commutator Lie algebra, the central exchange between the sectors, the $\mathrm{C}^{*}$-algebra case, the unitary group and its tangent space, the spectrum borrowed from $A^{+}$, and the question of what survives and what fails in infinite dimension. Its lead is <a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>; the subheadings are <em>The Material Sector of a General Algebra</em>, <em>Material Sectors of C</em>-Algebras*, and <em>What Survives and What Fails in Infinite Dimension</em>.</p>
+<p><strong>Finite-Dimensional Theory.</strong> The wing treats the anti-fixed complement of the finite-dimensional informational sector: a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ with its positive involution, the canonical positive trace $\tau$, the positive cone $C_+$ and the states, the derived sector $A^{-}$, the restrictions of the forms $N$ and $H$, the regularity and radiality predicates and the four strata, the null cone and its topology, the congruence action and its orbits, the analysis on the sector, and the instances. Its lead is <a href="material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a>; the derivation article is <a href="the-material-sector-of-a-finite-dimensional-informational-theory.html">The Material Sector of a Finite-Dimensional Informational Theory</a>.</p>
+<p><strong>The derivation.</strong> The derivation is one-way: $A^{+}$ and the involution are given, $A^{-}$ is their complement, and the propositions show what $A^{-}$ carries and what it cannot carry. The material sector is a function of the algebra and the involution, not of the theorems of the informational theory; it would exist for any $(A,{}^{*})$ even if no information theory were written down.</p>
+<h2 id="conventions">Conventions</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Convention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(A,{}^{*})$</td>
+<td>associative algebra with involution over a field of characteristic not two; finite-dimensional unital complex $\mathrm{C}^{*}$-algebra in the finite wing; $\mathrm{C}^{*}$-algebra in the general wing</td>
+</tr>
+<tr>
+<td>$A^{+}$</td>
+<td>informational sector, $\{a:a^{*}=a\}$</td>
+</tr>
+<tr>
+<td>$A^{-}$</td>
+<td>material sector, $\{a:a^{*}=-a\}$</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>positive cone of $A^{+}$, the sums of $a^{*}a$</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>canonical positive trace (finite-dimensional wing)</td>
+</tr>
+<tr>
+<td>$N,H$</td>
+<td>the algebra norm (non-degenerate quadratic form) and the positive definite form (finite-dimensional wing)</td>
+</tr>
+<tr>
+<td>$U(A)$</td>
+<td>unitary group $\{u\in A:u^{*}u=1\}$</td>
+</tr>
+<tr>
+<td>$a\bullet b$</td>
+<td>symmetrized product $\tfrac12(ab+ba)$, landing in $A^{+}$</td>
+</tr>
+<tr>
+<td>$A^{-}$ in the texts</td>
+<td>also written $K(A)$ in Part I; the names agree</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>the biquaternion instance letters, reserved to Part VIII</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>At $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with Hermitian conjugation,
+$$
+A^{+}=\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C),\qquad
+A^{-}=\mathbb B_\Phi=\mathfrak u(2).
+$$
+The finite-dimensional wing has the biquaternion lead as its instance; the general wing uses the same algebra as its least complex non-commutative example. The biquaternion series supplies the coordinate identities; the general articles supply the statements that hold for every $(A,{}^{*})$.</p>
+<h2 id="limits">Limits</h2>
+<p>The category defines no physical model, no four-momentum, no mass shell, no energy, no time, no spacetime and no dynamics. The level sets of $N$ replace the mass shell, the congruence group replaces the Lorentz group, and the characteristic set replaces the dispersion relation only in the sense of the algebraic identifications stated in the articles. No state, channel, measurement, entropy or probability is defined on $A^{-}$.</p>
+<h2 id="summary">Summary</h2>
+<p>Material Theory is the theory of the anti-Hermitian sector $A^{-}=\{a:a^{*}=-a\}$ of an associative algebra $A$ with involution. The involution splits $A=A^{+}\oplus A^{-}$ in every dimension. The General Theory wing treats $A^{-}$ in any dimension, including the $\mathrm{C}^{*}$-algebra case and its limits; the Finite-Dimensional Theory wing treats the anti-fixed complement of the finite-dimensional informational sector. The biquaternion series is the instance $\mathbb B\cong M_2(\mathbb C)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(A,{}^{*})$</td>
+<td>associative algebra with involution</td>
+</tr>
+<tr>
+<td>$A^{+}$</td>
+<td>informational sector, the fixed space</td>
+</tr>
+<tr>
+<td>$A^{-}$</td>
+<td>material sector, the anti-fixed space</td>
+</tr>
+<tr>
+<td>$N,H$</td>
+<td>the algebra norm and the positive definite form (finite wing)</td>
+</tr>
+<tr>
+<td>$C_+,\tau$</td>
+<td>positive cone and canonical trace (finite wing)</td>
+</tr>
+<tr>
+<td>$U(A)$</td>
+<td>unitary group</td>
+</tr>
+<tr>
+<td>$a\bullet b$</td>
+<td>symmetrized product</td>
+</tr>
+<tr>
+<td>$\mathbb B_\Psi,\mathbb B_\Phi$</td>
+<td>the biquaternion instance letters</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="foundations-of-informational-material-theory.html">Foundations of Informational-Material Theory: The Common Setting</a>. The common setting of the algebraic categories of Part V.</li>
+<li><a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>. The lead of the General Theory wing.</li>
+<li><a href="the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a>, <a href="the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a>. The involution algebra in Part I.</li>
+<li><a href="material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a>. The lead of the Finite-Dimensional Theory wing.</li>
+<li><a href="the-material-sector-of-a-finite-dimensional-informational-theory.html">The Material Sector of a Finite-Dimensional Informational Theory</a>. The derivation of $A^{-}$ from $A^{+}$.</li>
+<li><a href="informational-theory-general-and-finite-dimensional.html">Informational Theory: The General and the Finite-Dimensional Cases</a>. The sibling category.</li>
+<li><a href="informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a>. The pair $(A^{+},A^{-})$ treated symmetrically.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
