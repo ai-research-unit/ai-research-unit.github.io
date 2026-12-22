@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informational-Material Theory on the Biquaternion Universe: The Physical Reading (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The mathematics block Informational-Material Theory on Biquaternions has 40 entries under one parent lead: it is the biquaternion case of the Part…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="informational-material-theory-on-the-biquaternion-universe-the-physical-reading-simplified"><strong>Informational-Material Theory on the Biquaternion Universe: The Physical Reading (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/informational-material-theory-on-the-biquaternion-universe.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The mathematics block <em>Informational-Material Theory on Biquaternions</em> has 40 entries under one parent lead: it is the biquaternion case of the Part V general theory, and this article is the physics entry point that states its common setting, its two sectors and exchange, and its classification, and maps its three series to the physics categories that read them.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-block-has-40-entries-and-the-mathematics-proves-while-the-physics-reads">1. The block has 40 entries, and the mathematics proves while the physics reads</h3>
+<p>The block is one parent lead, three Foundations entries (the common object; the two sectors and the exchange; the classification of the finite-dimensional cases) and three series of 19, 10 and 7 entries. Nothing in the mathematics block links a physics article; the block is proved from the definitions, and this corpus gives the reading. This article adds no algebra, proves no theorem and verifies no number.</p>
+<h3 id="2-the-common-setting-is-the-biquaternion-data-of-the-whole-category">2. The common setting is the biquaternion data of the whole category</h3>
+<p>$\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with ${}^{*}=\overline{\cdot}\circ{}^{\natural}$ (the bar is coefficient conjugation, ${}^{\natural}$ quaternion conjugation). Two vocabulary points: the algebra $\mathbb B\cong\mathbb C^4$ as a complex vector space is not the carrier — the carrier (the space a state is a functional on) is $S=\mathbb C^2$, and the algebra is $\operatorname{End}(S)$; and the chain is $S\to\mathbb B\to\mathbb B_\Psi$, carrier, operator algebra, state space (the positive trace-one slice).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>$\mathbb B_\Psi$</th>
+<th>$\mathbb B_\Phi$</th>
+<th>whole algebra (realified)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$ (positive definite)</td>
+<td>$(4,0)$</td>
+<td>$(4,0)$</td>
+<td>$(8,0)$</td>
+</tr>
+<tr>
+<td>$P$ (companion, $P(x,y)=\tau(xy)$)</td>
+<td>$(4,0)$</td>
+<td>$(0,4)$</td>
+<td>$(4,4)$</td>
+</tr>
+<tr>
+<td>$N$ (quaternionic norm)</td>
+<td>$(1,3)$</td>
+<td>$(3,1)$</td>
+<td>$(4,4)$</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$ (companion, $\mathrm{Kr}(x,y)=H(J_0x,y)$)</td>
+<td>$(1,3)$</td>
+<td>$(1,3)$</td>
+<td>$(2,6)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The trace is $\tau=2\,\mathrm{Sc}$ (twice the scalar part; $\tau(e_t)=2$, $\tau(\text{rank-one Hermitian idempotent})=1$); the positive cone is $C=\{q_te_t+i\vec q':q_t\ge|\vec q'|\}$ with order unit $e_t$.</p>
+<h3 id="3-the-two-sectors-and-the-exchange">3. The two sectors and the exchange</h3>
+<p>$\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ (Hermitian biquaternions) and $\mathbb B_\Phi=\mathfrak u(2)$ (anti-Hermitian), each of real dimension four, with $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$. The product of two material elements splits, $\tilde Q_1\tilde Q_2=\tilde Q_1\bullet\tilde Q_2+\tfrac12[\tilde Q_1,\tilde Q_2]$, the symmetrized part in $\mathbb B_\Psi$ and the commutator in $\mathbb B_\Phi$; hence $\mathbb B_\Phi$ is a Lie algebra and not a Jordan algebra, $\mathbb B_\Psi$ a Jordan algebra and not a Lie algebra, and neither is closed under the plain product.</p>
+<p>The exchange is multiplication by the central imaginary, $J=L_{ie_t}$ (i.e. $J(\tilde Q)=i\tilde Q$), with $J^2=-\mathrm{id}$, antisymmetry with the star, and $H$ and $\mathrm{Kr}$ preserved while $P$ and $N$ are negated. The unit-norm biquaternions act on both sectors — by the two-sided map on the material sector and by congruence on the informational sector.</p>
+<h3 id="4-the-classification-math47-is-the-minimal-complex-case">4. The classification: $\mathbb B$ is the minimal complex case</h3>
+<p>The ten requirements (complex $\mathrm C^{*}$-algebra with positive involution; Hermitian decomposition; positive cone and order unit; Jordan structure and real spectral resolution; faithful trace and state space; nontrivial projections; noncommutativity; complex scalars; matrix amplifications and complete positivity; tensor closure) hold exactly for $\mathbb B\cong M_2(\mathbb C)$, the smallest complex algebra carrying the theory, of complex dimension $4$. The smaller number systems fail: $\mathbb R$ and $\mathbb C$ are commutative (Hermitian sector $\mathbb R$), $\mathbb H$ with quaternion conjugation has Hermitian sector only the scalar line $\mathbb R$ (its only idempotents are $0$ and $1$), and the split quaternions $M_2(\mathbb R)$ have a real Hermitian sector $\mathrm{Sym}_2(\mathbb R)$ of dimension $3$ and a circle of pure states instead of the Bloch sphere. Formally: a complex $\mathrm C^{*}$-algebra carrying the complex information theory contains a block $M_n(\mathbb C)$ with $n\ge2$, so its complex dimension is at least $4$, with equality only at $M_2(\mathbb C)$. Minimality is algebraic and says nothing about nature.</p>
+<h3 id="5-the-reading-map">5. The reading map</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematics series (entries)</th>
+<th>physics category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Informational Theory on Biquaternions (19)</td>
+<td><em>Biquaternion Universe Quantum Physics</em> (52 entries)</td>
+</tr>
+<tr>
+<td>Material Theory on Biquaternions (10)</td>
+<td><em>Biquaternion Universe Algebra in the Material Sector</em> (9) and the material-sector groups of <em>Biquaternion Universe Relativity</em></td>
+</tr>
+<tr>
+<td>The Two Sectors on Biquaternions (7)</td>
+<td><em>The sectors and the carriers</em> (6) and the informational-sector groups of <em>Biquaternion Universe Relativity</em></td>
+</tr>
+</tbody>
+</table></div>
+<p>Of the informational series' nine lifts of Part V results, three are adapted in physics (entropy rates and tensor powers; large deviations and the rate function; codes, rate and capacity) and six are mathematics-only.</p>
+<h3 id="6-the-scope-limits">6. The scope limits</h3>
+<p>The series covers $d=2$ and $d=2^n$ registers; the general-dimension theorems and the qutrit boundary sit outside the algebra. The block is algebraic — no probability, no dynamics, no time. The asymmetry is structural: the positive cone, the order unit and the real spectral resolution lie in $\mathbb B_\Psi$ and not in $\mathbb B_\Phi$, so the material theory is the weaker (forms, strata, null cone, congruence action) and no material information theory is proposed. The mathematics never depends on the physics.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The mathematics block <em>Informational-Material Theory on Biquaternions</em> has 40 entries: a parent lead, three Foundations entries and three series of 19, 10 and 7 entries.</li>
+<li>Its common setting is $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with ${}^{*}=\overline{\cdot}\circ{}^{\natural}$, carrier $S=\mathbb C^2$, the four forms $H,P,N,\mathrm{Kr}$, the trace $2\,\mathrm{Sc}$ and the positive cone in $\mathbb B_\Psi$.</li>
+<li>Its two sectors are $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ and $\mathbb B_\Phi=\mathfrak u(2)$, each of real dimension four; $\mathbb B_\Phi$ is a Lie algebra and $\mathbb B_\Psi$ a Jordan algebra, neither closed under the plain product; the central exchange $J=L_{ie_t}$ satisfies $J^2=-\mathrm{id}$.</li>
+<li>The ten requirements of the complex information theory hold exactly for $\mathbb B$, the minimal complex case of complex dimension $4$; the smaller number systems fail or are weaker; minimality is algebraic.</li>
+<li>The three series are read in <em>Biquaternion Universe Quantum Physics</em>, in the material-sector groups of <em>Biquaternion Universe Algebra</em> and <em>Biquaternion Universe Relativity</em>, and in <em>The sectors and the carriers</em>; six lifts are mathematics-only.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>State the common setting, the sectors and the exchange, and the classification of the biquaternion block on the physics side, and map its three series to the physics categories that read them — the mathematics proves and the physics reads.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The tables of the ten requirements at $\mathbb B$, the full lists of the block's entries and the detailed per-entry pointers.</li>
+<li>The Summary of Notation and the full Further Reading list.</li>
+</ul>
+<p>Kept: the 40-entry count and the three series (19, 10, 7); the common setting with the carrier $S=\mathbb C^2$ distinct from the algebra $\mathbb B\cong\mathbb C^4$; the four form inertias and the trace and cone; the product split, the Lie and Jordan asymmetry and the exchange $J=L_{ie_t}$; the ten requirements, the minimality theorem, the failures of $\mathbb R$, $\mathbb C$, $\mathbb H$ and the split quaternions, and the algebraic character of the minimality; the reading map with the six mathematics-only lifts; the scope limits and the independence of the mathematics from the physics.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
