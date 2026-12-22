@@ -17,7 +17,7 @@ In essence, this rewriting is empirically equivalent to existing physics, which 
 
 What is mathematics is stated as such: the algebra carries a definite form, a Lorentzian form and a positive cone, and those facts hold whatever the universe turns out to be.
 
-The biquaternion algebra is also the minimal complex algebra in which a complete information theory can be developed (with states, effects, channels, registers, entropy and tensor composition). The general theory is [Foundations of Informational-Material Theory](../articles_maths/foundations-of-informational-material-theory.html); the classification that makes the biquaternion its minimal case is [Classification of the Finite-Dimensional Cases](../articles_maths/classification-of-the-finite-dimensional-cases.html).
+The biquaternion algebra is also the minimal complex algebra in which a complete information theory can be developed (with states, effects, channels, registers, entropy and tensor composition), as explained in [Foundations of Informational-Material Theory](../articles_maths/foundations-of-informational-material-theory.html).
 
 What is a hypothesis, and one claim only, is the further step: that nature uses this algebra — that the biquaternion structure is not merely a common language for the two theories but the structure the universe is made of.
 
