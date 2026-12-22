@@ -16,6 +16,8 @@
 
 <a href="../articles_maths/the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a>
 
+<a href="../articles_maths/the-four-sector-invariants-and-the-two-norms.html">The Four Sector Invariants and the Two Norms</a>
+
 <a href="../articles_maths/the-discriminant-on-the-two-sectors.html">The Discriminant on the Two Sectors</a>
 
 ### Similarity and Congruence

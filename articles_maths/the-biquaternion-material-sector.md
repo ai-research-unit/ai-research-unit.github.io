@@ -84,6 +84,8 @@ The material sector contains no non-zero idempotent, by the general corollary [T
 
 The scaled idempotents of $\Sigma_{01}$ are not idempotents of $\mathbb B_\Phi$: for $\tilde Q\in\Sigma_{01}$ one has $Q_t=iq'_t\neq0$ and $e=\tilde Q/(2Q_t)$ is an idempotent of $\mathbb B$; when $q'_t\neq0$ the scalar $1/(2Q_t)=-i/(2q'_t)$ is not real, so $e\notin\mathbb B_\Phi$.
 
+The statement is about idempotents belonging to $\mathbb B_\Phi$: an orthogonal decomposition *inside* the material sector does not exist. The ambient spectral resolution does exist and is borrowed: an anti-Hermitian element is $K=U(i\Theta)U^{*}=i\sum_j\theta_jP_j$ with $\theta_j\in\mathbb R$ and projectors $P_j\in\mathbb B_\Psi$ (see [The Spectral Theorem: the Anti-Hermitian Case and the Reality of the Spectrum](the-spectral-theorem-the-anti-hermitian-case-and-the-reality-of-the-spectrum.html)). The projectors are Hermitian elements of the other sector and the coefficients are purely imaginary, so the resolution carries no real probabilities.
+
 ## The Central Exchange
 
 The central element $j=ie_t$ satisfies $j^{2}=-1$, $j^{*}=-j$, and $N(j)=-1$. Left multiplication $\tilde Q\mapsto j\tilde Q$ maps $\mathbb B_\Phi$ onto $\mathbb B_\Psi$:

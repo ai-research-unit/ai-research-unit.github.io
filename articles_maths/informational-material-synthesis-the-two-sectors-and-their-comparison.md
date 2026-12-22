@@ -30,24 +30,25 @@ The series answers six questions, one for each thematic group of articles.
 
 ## The Order of the Series
 
-The series has a lead, eleven thematic articles, a closing classification article and four instance articles.
+The series has a lead, twelve thematic articles, a closing classification article and four instance articles.
 
 1. [The Forms and Norms of the Two Sectors Compared](the-forms-and-norms-of-the-two-sectors-compared.html)
 2. [The Inertias and Signatures of the Two Sectors](the-inertias-and-signatures-of-the-two-sectors.html)
 3. [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html)
 4. [The Invariant Identity and the Two Sectors](the-invariant-identity-and-the-two-sectors.html)
-5. [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html)
-6. [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html)
-7. [The Orbits of the Two Actions on the Two Sectors](the-orbits-of-the-two-actions-on-the-two-sectors.html)
-8. [The Null Cones, the Idempotents and the Squaring Map](the-null-cones-idempotents-and-the-squaring-map.html)
-9. [The Null Cones of the Two Sectors](the-null-cones-of-the-two-sectors.html)
-10. [The Squaring Map Between the Sectors](the-squaring-map-between-the-sectors.html)
-11. [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html)
-12. [What Transfers Between the Two Sector Theories](what-transfers-between-the-two-sector-theories.html)
-13. [The Two Sectors of the Quaternion and Split-Quaternion Algebras](the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html)
-14. [The Two Sectors of the Matrix Algebras](the-two-sectors-of-the-matrix-algebras.html)
-15. [The Biquaternion Sectors as an Instance of the Synthesis](the-biquaternion-sectors-as-an-instance-of-the-synthesis.html)
-16. [Examples and Computed Tables for the Two Sectors](examples-and-computed-tables-for-the-two-sectors.html)
+5. [The Four Sector Invariants and the Two Norms](the-four-sector-invariants-and-the-two-norms.html)
+6. [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html)
+7. [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html)
+8. [The Orbits of the Two Actions on the Two Sectors](the-orbits-of-the-two-actions-on-the-two-sectors.html)
+9. [The Null Cones, the Idempotents and the Squaring Map](the-null-cones-idempotents-and-the-squaring-map.html)
+10. [The Null Cones of the Two Sectors](the-null-cones-of-the-two-sectors.html)
+11. [The Squaring Map Between the Sectors](the-squaring-map-between-the-sectors.html)
+12. [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html)
+13. [What Transfers Between the Two Sector Theories](what-transfers-between-the-two-sector-theories.html)
+14. [The Two Sectors of the Quaternion and Split-Quaternion Algebras](the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html)
+15. [The Two Sectors of the Matrix Algebras](the-two-sectors-of-the-matrix-algebras.html)
+16. [The Biquaternion Sectors as an Instance of the Synthesis](the-biquaternion-sectors-as-an-instance-of-the-synthesis.html)
+17. [Examples and Computed Tables for the Two Sectors](examples-and-computed-tables-for-the-two-sectors.html)
 
 The biquaternion series [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) is the instance at $A=\mathbb B$ and $\sigma={}^{*}$.
 

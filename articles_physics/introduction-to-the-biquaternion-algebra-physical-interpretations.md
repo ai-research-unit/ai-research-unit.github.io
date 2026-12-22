@@ -645,6 +645,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 ##### Spectrum, Invariants and the One Identity
 
 - [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](../articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html)
+- [The Four Sector Invariants and the Two Norms on Biquaternions](../articles_maths/synthesis-the-four-sector-invariants-and-the-two-norms.html)
 
 ##### Similarity and Congruence
 

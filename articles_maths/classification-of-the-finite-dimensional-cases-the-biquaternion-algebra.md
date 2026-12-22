@@ -38,6 +38,16 @@ Therefore $M_2(\mathbb C)$ is the smallest complex algebra carrying the theory, 
 
 **Real dimension of the sector.** The real dimension of $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ is $4$: the identity plus the three Pauli directions. The trace direction is the identity; the three traceless directions form the Bloch vector space. The anti-Hermitian sector $\mathbb B_\Phi=\mathfrak u(2)$ has the same real dimension $4$, with the centre $i\mathbb Re_t$ and the three su(2) directions. The equality of the two sector dimensions is what allows the central exchange $J=L_{ie_t}$.
 
+**The carrier-side reading of minimality.** The same bound has a reading on the carrier and its operator algebra, which is the sense of the phrase *the minimum space where a qubit theory with operators can be developed*.
+
+1. A two-level system needs a two-dimensional carrier $S$ with $\dim_{\mathbb C}S=2$; a one-dimensional carrier has no nontrivial idempotent, no Bloch sphere and no noncommuting observables.
+2. The full operator algebra acting on $S$ is $\operatorname{End}(S)\cong M_2(\mathbb C)$.
+3. A finite-dimensional complex algebra acting faithfully on $S$ embeds into $\operatorname{End}(S)=M_2(\mathbb C)$, of complex dimension $4$ and real dimension $8$. In the full algebra a rank-one primitive idempotent $\Pi$ has the one-dimensional corner $\Pi M_2(\mathbb C)\Pi\cong\mathbb C$, and the two diagonal and two off-diagonal corners are the four matrix units. Among the algebras satisfying the ten requirements the minimal one is $M_2(\mathbb C)$, as proved above.
+4. The Hermitian slice $\mathrm{Herm}_2(\mathbb C)$ has real dimension $4$: one trace direction and three traceless (Bloch) directions, the dimension budget of the Bloch ball and its sphere.
+5. The tensor closure $M_2(\mathbb C)^{\otimes n}\cong M_{2^n}(\mathbb C)$ keeps the same type, so the minimal carrier generates the whole register theory.
+
+Thus $\mathbb B\cong M_2(\mathbb C)$ is the minimum complex space in which a qubit theory with operator states, effects, channels and registers can be developed: the carrier is $\mathbb C^2$, the operator algebra is its full endomorphism algebra $M_2(\mathbb C)$, and the state space is the trace-one slice of $\mathrm{Herm}_2(\mathbb C)$.
+
 ## The Real-Type Comparison
 
 Among the real-type algebras, the smallest with a nontrivial Hermitian sector is $M_2(\mathbb R)$ — the split-quaternion algebra with its positive involution (the reversal, which is the transpose in the matrix model). Its sector is $\mathrm{Sym}_2(\mathbb R)$ of real dimension $3$. It is a legitimate real quantum theory, but weaker than the complex theory: its pure states form a real projective space (a circle for $n=2$, the boundary of the Bloch disc) instead of the complex Bloch sphere, and there is no complex phase in the same sense.

@@ -55,7 +55,7 @@ $$
 \tfrac12[\tilde P_\Phi,\tilde P'_\Phi]=\vec p\times\vec q\in\mathbb{R}^{3}.
 $$
 
-So $\mathbb{B}_\Phi$ is a Lie algebra, not a subalgebra: derived algebra $\mathbb{R}^{3}$, centre $i\mathbb{R}e_t$. It contains no non-zero idempotent (since ${}^{*}=-\mathrm{id}$) and no non-zero square-zero element (since $\lvert\vec p\rvert^{2}$ is definite).
+So $\mathbb{B}_\Phi$ is a Lie algebra, not a subalgebra: derived algebra $\mathbb{R}^{3}$, centre $i\mathbb{R}e_t$. It contains no non-zero idempotent (since ${}^{*}=-\mathrm{id}$) and no non-zero square-zero element (since $\lvert\vec p\rvert^{2}$ is definite). The null cone of the slice does carry scaled idempotents, $2ip_0\tilde\Pi_{\mathrm{id}}(\vec n)$ with $\tilde\Pi_{\mathrm{id}}\in\mathbb B_\Psi$: purely imaginary multiples of Hermitian projections, not projections; and the spectral projectors of a material element are Hermitian, hence borrowed from $\mathbb B_\Psi$.
 
 ### 5. Why this slice
 

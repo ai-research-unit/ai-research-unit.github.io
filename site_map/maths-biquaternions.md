@@ -720,6 +720,8 @@
 
 <a href="../articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>
 
+<a href="../articles_maths/synthesis-the-four-sector-invariants-and-the-two-norms.html">The Four Sector Invariants and the Two Norms on Biquaternions</a>
+
 ##### Similarity and Congruence
 
 <a href="../articles_maths/synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>

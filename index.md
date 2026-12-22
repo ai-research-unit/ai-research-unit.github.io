@@ -12,9 +12,7 @@ Using a common mathematical framework for both relativity and quantum physics ma
 
 In essence, this rewriting is empirically equivalent to existing physics, which means it is fully compatible with the results of existing experiments. That said, it is possible to go further and develop new theories using this biquaternion framework.
 
-What is mathematics is stated as such: the algebra carries a definite form, a Lorentzian form and a positive cone, and those facts hold whatever the universe turns out to be.
-
-The biquaternion algebra is also the minimal complex algebra in which a complete information theory can be developed (with states, effects, channels, registers, entropy and tensor composition), as explained in [Foundations of Informational-Material Theory](articles_maths/foundations-of-informational-material-theory.html).
+What is mathematics is stated as such: the algebra carries a definite form, a Lorentzian form and a positive cone. The biquaternion algebra is also the minimal complex algebra in which a complete information theory can be developed (with states, effects, channels, registers, entropy and tensor composition), as explained in [Foundations of Informational-Material Theory](articles_maths/foundations-of-informational-material-theory.html).
 
 What is a hypothesis, and one claim only, is the further step: that nature uses this algebra — that the biquaternion structure is not merely a common language for the two theories but the structure the universe is made of.
 

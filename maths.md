@@ -5220,6 +5220,10 @@
 <a href="articles_maths/the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a>
 <!-- the identity $\tau(ux\sigma(u))=\tau(x)$ for a cyclic trace $\tau$ and $u\sigma(u)=1$; the proof and the finite-dimensional two-sidedness; the four sector readings of the pair $(\tau,N)$ and the reduced polynomial. -->
 
+<a href="articles_maths/the-four-sector-invariants-and-the-two-norms.html">The Four Sector Invariants and the Two Norms</a>
+<!-- the four functions $\tau|_{A^\pm}$, $N|_{A^\pm}$ and the degree-two count $2d$; the two readings and their groups $U_\sigma\subseteq G_N$; the invariant norm $N$ against the positive definite norm $H$; no positive distance from $N$ when it is indefinite or complex. -->
+
+
 <a href="articles_maths/the-discriminant-on-the-two-sectors.html">The Discriminant on the Two Sectors</a>
 <!-- the discriminant $\Delta=\tau^2-4\nu$ of the reduced polynomial on each sector; the non-radial sets; the relation of $\Delta$ across the sectors under an exchange and the sign flip $\Delta(Jx)=-\Delta(x)$. -->
 
@@ -8891,6 +8895,10 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <a href="articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>
 <!-- the characteristic quadratic and roots; real spectrum on $\mathbb B_\Psi$, purely imaginary on $\mathbb B_\Phi$; discriminant; $2\,\mathrm{Sc}$ and $N$ as sum and product; the one identity and the four sector invariants. -->
+
+<a href="articles_maths/synthesis-the-four-sector-invariants-and-the-two-norms.html">The Four Sector Invariants and the Two Norms on Biquaternions</a>
+<!-- the four functions $2\,\mathrm{Sc}$ and $N$ on $\mathbb B_\Psi$ and $\mathbb B_\Phi$; the quaternionic norm $N$ and the Hermitian norm $H$, their fields and inertias; the four forms and the positive distance; the identities $H=P(\cdot,{}^{*}\cdot)$, $\mathrm{Kr}=N(\cdot,{}^{*}\cdot)$, $H=g+i\,g(\cdot,i\,\cdot)$; the sector split of the forms. -->
+
 
 ##### Similarity and Congruence
 

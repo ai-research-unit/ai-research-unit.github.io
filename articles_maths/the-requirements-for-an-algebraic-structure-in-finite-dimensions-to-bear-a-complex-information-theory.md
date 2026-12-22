@@ -183,6 +183,15 @@ because the involution of the real tensor product multiplies the two signs.
 | R9 matrix amplifications and complete positivity | channels, Kraus/Choi/Stinespring | no channel theory |
 | R10 tensor closure | registers, tensor powers, asymptotics | a single-system theory only |
 
+### The minimal data and the convenient ambient
+
+The ten requirements are stated for a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra because that is the simplest class closed under matrix amplification and tensor product; not all of them need the full multiplicative algebra.
+
+- **States, effects, POVMs and entropy** use only the Hermitian part $A^{+}$ with its order, order unit, Jordan product and spectral resolution. An **operator system** $S\subseteq M_n(\mathbb C)$ (a unital self-adjoint subspace, or abstractly a matrix-ordered $*$-vector space with order unit) with its matrix levels $M_k(S)$ already carries positive unital functionals (the states), effects $0\le E\le 1_S$, POVMs and, with a fixed trace and Jordan structure, the entropy.
+- **Channels** use the matrix amplifications $M_k(A)$ and the condition that each amplification be positive. Complete positivity is a condition on the matrix order of the levels $M_k(S)$, not on multiplicativity of the algebra.
+
+The finite-dimensional $\mathrm{C}^{*}$-algebra is the convenient ambient package: it supplies $A^{+}$ and every matrix level $M_k(A)$ in one object, it has the Wedderburn–Artin classification, and it is closed under the complex tensor product. The minimal data are the operator system with its matrix levels; the maximal, classified case is the finite-dimensional $\mathrm{C}^{*}$-algebra. The division of labour matches the corpus: the positive-cone articles are phrased for an algebra with involution, while the channel articles use the matrix amplifications.
+
 ## Classification and Minimality
 
 ### The complex classification

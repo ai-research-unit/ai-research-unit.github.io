@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 The corpus splits the biquaternion algebra into two real four-dimensional subspaces. The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the Lorentz action; the Hermitian subspace $\mathbb{B}_{\Psi}$ carries the states, the observables and the Born pairing. Multiplication by the central $i$ exchanges the two, and the framework's claim is that the first is the material sector and the second the informational one. Those names record a conjugation, not a dynamical role. The third section fixes the vocabulary: the anti-Hermitian sector is the sector of generators, and its flow is $*$-unitary.
 
-The algebra attaches two numbers to an element, the scalar part and the quaternionic norm, and the two sectors read them in opposite roles. On $\mathbb{B}_{\Phi}$ the scalar part carries the energy and the norm is the mass; on $\mathbb{B}_{\Psi}$ the scalar part carries the normalisation and the norm is the information. Conjugation by a $*$-unitary element fixes both numbers of whatever it acts on, and that one algebraic fact is the warrant of every conservation law below: energy and mass on the material side, normalisation and information on the informational side. The split is a duality of two readings of two operations, not a sum of two contributions to one number.
+The algebra attaches two numbers to an element, the scalar part and the quaternionic norm, and the two sectors read them in opposite roles. On $\mathbb{B}_{\Phi}$ the scalar part carries the energy and the quaternionic norm is the mass; on $\mathbb{B}_{\Psi}$ the scalar part carries the normalisation and the quaternionic norm is the information. Conjugation by a $*$-unitary element fixes both numbers of whatever it acts on, and that one algebraic fact is the warrant of every conservation law below: energy and mass on the material side, normalisation and information on the informational side. The split is a duality of two readings of two operations, not a sum of two contributions to one number. Beside the two numbers the algebra carries two norms: the quaternionic norm $\langle\cdot\rangle_\natural$, complex and multiplicative, which the identity fixes, and the Hermitian norm $\langle\cdot\rangle_*$, real and positive definite, which measures distance and purity. In this article the unqualified word *norm* means the quaternionic norm; the Hermitian norm is always written with its qualifier.
 
 
 It is not an exchange, because nothing passes from one sector to the other. It is not a decomposition either, because energy is not the sum of a mass term and an information term. Nor is it a dynamics: the article fixes what the two sectors conserve, and the one place where a probability falls is a reduced description, treated in its own section and attributed to no element of either sector.
@@ -65,7 +65,7 @@ $$
 \eta_{+}+\eta_{-}=2\,\mathrm{Sc}\tilde Q,\qquad \eta_{+}\eta_{-}=\langle\tilde Q\rangle_\natural .
 $$
 
-Twice the scalar part is therefore the **sum** of the spectrum and the norm is the **product**. That is all the algebra the split needs, and both identities hold on a hundred random elements to machine precision.
+Twice the scalar part is therefore the **sum** of the spectrum and the quaternionic norm is the **product**. That is all the algebra the split needs, and both identities hold on a hundred random elements to machine precision.
 
 | property | $2\,\mathrm{Sc}$ | quaternionic norm |
 | --- | --- | --- |
@@ -115,6 +115,17 @@ The quaternionic form is indefinite on both sectors and has inertia $(3,1)$ on $
 | --- | --- | --- | --- |
 | quaternionic, $\langle\cdot,\cdot\rangle_\natural$ | $-{q'_t}^2+\lvert\vec q\rvert^2$ | $q_t^2-\lvert\vec q'\rvert^2$ | the interval; the mass norm |
 | Hermitian, $\langle\cdot,\cdot\rangle_*$ | ${q'_t}^2+\lvert\vec q\rvert^2$ | $q_t^2+\lvert\vec q'\rvert^2$ | the positive weight; the Born pairing |
+
+### The Two Norms
+
+The diagonals of the two forms are the two norms of the algebra:
+
+| norm | definition | value | field | realified inertia | role in this article |
+| --- | --- | --- | --- | --- | --- |
+| quaternionic norm $\langle\cdot\rangle_\natural$ | $\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$ | $\mathbb{C}$ | $(4,4)$ | the invariant of the identity and of the four conservation laws; mass, information |
+| Hermitian norm $\langle\cdot\rangle_*$ | $\mathrm{Sc}(\tilde Q\tilde Q^{*})$ | $\lvert Q_t\rvert^2+\lvert Q_x\rvert^2+\lvert Q_y\rvert^2+\lvert Q_z\rvert^2$ | $\mathbb{R}$ | $(8,0)$ | positive definite: distance, topology, purity; the squared norm of the evolving state in the decay section |
+
+The two norms differ in field, in sign and in role. On a state $\tilde\varrho_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ they are $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^2)$ and $\tfrac14(1+\lvert\vec s_{\Psi}\rvert^2)$: the quaternionic norm falls to zero at the pure states, the Hermitian norm rises to $\tfrac12$ there. On a four-momentum $\tilde P_{\Phi}=iE\,e_t+\vec p_{\Phi}$ they are $\langle\tilde P_{\Phi}\rangle_\natural=-m^2$ and $\langle\tilde P_{\Phi}\rangle_*=E^2+\lvert\vec p_{\Phi}\rvert^2=m^2\cosh 2\theta_{\mathrm{rap}}$. The quaternionic norm is the one the identity fixes and the four conservation laws read; the Hermitian norm is the positive definite norm, and it is the one that measures a distance and a squared probability amplitude. The two are not functions of one another, and a statement about one of them is not a statement about the other.
 
 ### The Two Central Scalars
 
@@ -264,11 +275,11 @@ $$
 \lVert\rho\rVert^{2}\ge1,
 $$
 
-with equality exactly when $\tilde Q$ is normal. Only three numbers reach the norm, and they do different jobs: $\operatorname{Re}Q_t$ is a **rate**, $\operatorname{Im}B$ is an envelope rate, and $\lVert\rho\rVert^2$ is an **amplitude**, never a rate. That article puts it in one line: "a decay is a negative real part of $Q_t$ in the convention $e^{+\theta_{\mathrm{evo}}\tilde Q}$". The qualification is the whole point.
+with equality exactly when $\tilde Q$ is normal. Only three numbers reach the Hermitian norm, and they do different jobs: $\operatorname{Re}Q_t$ is a **rate**, $\operatorname{Im}B$ is an envelope rate, and $\lVert\rho\rVert^2$ is an **amplitude**, never a rate. That article puts it in one line: "a decay is a negative real part of $Q_t$ in the convention $e^{+\theta_{\mathrm{evo}}\tilde Q}$". The qualification is the whole point.
 
-Neither sector puts anything in the rate slot. For anti-Hermitian $\tilde Q$, $Q_t$ is purely imaginary and $\vec Q$ is real, so $\operatorname{Re}Q_t=0$ and $\rho$ is a real unit vector: the norm is exactly $1$ for every $\theta_{\mathrm{evo}}$. For Hermitian $\tilde H_{\Psi,\mathrm{ham}}$, its scalar coefficient is real but the corpus's flow carries the factor $-i$, $\exp(-2\pi i\,\theta_{\mathrm{evo}}\,\tilde H_{\Psi,\mathrm{ham}})$, and that factor moves the real scalar into the frequency slot: the norm is again exactly $1$. Checked on a hundred elements each, to $1.2\times10^{-14}$ and $5.6\times10^{-15}$. The factor of $i$ is therefore not decoration; it is what makes a real scalar a frequency rather than a rate, and removing it changes the physics from oscillation to dilation.
+Neither sector puts anything in the rate slot. For anti-Hermitian $\tilde Q$, $Q_t$ is purely imaginary and $\vec Q$ is real, so $\operatorname{Re}Q_t=0$ and $\rho$ is a real unit vector: the Hermitian norm is exactly $1$ for every $\theta_{\mathrm{evo}}$. For Hermitian $\tilde H_{\Psi,\mathrm{ham}}$, its scalar coefficient is real but the corpus's flow carries the factor $-i$, $\exp(-2\pi i\,\theta_{\mathrm{evo}}\,\tilde H_{\Psi,\mathrm{ham}})$, and that factor moves the real scalar into the frequency slot: the Hermitian norm is again exactly $1$. Checked on a hundred elements each, to $1.2\times10^{-14}$ and $5.6\times10^{-15}$. The factor of $i$ is therefore not decoration; it is what makes a real scalar a frequency rather than a rate, and removing it changes the physics from oscillation to dilation.
 
-One case is worth stating, because it is the exception that fixes the rule: a single element can shrink the norm. Exponentiated without the $i$, a Hermitian element gives
+One case is worth stating, because it is the exception that fixes the rule: a single element can shrink the Hermitian norm. Exponentiated without the $i$, a Hermitian element gives
 
 $$
 \bigl\langle e^{\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{ham}}}\bigr\rangle_*
@@ -279,7 +290,7 @@ checked to $8.7\times10^{-16}$. The forward branch grows or decays at rate $2(R_
 
 One level up, the question is about maps rather than elements. *The Exponential, the Logarithm and the Generator* records that an irreversible completely positive map is a sum of at least two conjugations, so it is not a single element and has no algebraic generator. When such a map has a generator, the generator is a superoperator on states, not an element of $\mathbb{B}$. A falling probability has no address in the algebra at all. The question "is $\mathbb{B}_{\Phi}$ lossy?" accordingly has no yes-or-no answer, because the predicate does not apply to elements.
 
-The spectral vocabulary has a boundary of its own, drawn the same way: by asking what a statement is about. *Biorthogonal Quantum Mechanics and the Biquaternion Spectrum* treats a non-normal element by changing the pairing: left and right eigenvectors, and the Petermann factor $\kappa=\frac12(1+\lVert\rho\rVert^{2})$, which is the norm deficit again, $\kappa-1=\frac12(\lVert\rho\rVert^{2}-1)$, checked spectrally to $3.6\times10^{-15}$. *Exceptional Points and the Nilpotent Regime* treats the degeneracy on the isotropic cone. Both are statements about the spectrum of one element, and neither says that a probability falls. The cone itself is out of reach of both sectors. A real vector part gives $B^2=\sum_{\imath\in\{x,y,z\}} Q_{\imath}^2\ge0$, vanishing only at $\vec Q=0$, and a Hermitian element gives $B^2=-\sum_{\imath\in\{x,y,z\}} q_{\imath}^2\le0$, vanishing only at $\vec q=0$. The degeneracy available to either sector is therefore diabolic, and an exceptional point needs a vector part that is neither real nor purely imaginary. That is a third kind of element, and the corpus keeps it where it belongs, in the spectral articles.
+The spectral vocabulary has a boundary of its own, drawn the same way: by asking what a statement is about. *Biorthogonal Quantum Mechanics and the Biquaternion Spectrum* treats a non-normal element by changing the pairing: left and right eigenvectors, and the Petermann factor $\kappa=\frac12(1+\lVert\rho\rVert^{2})$, which is the Hermitian-norm deficit again, $\kappa-1=\frac12(\lVert\rho\rVert^{2}-1)$, checked spectrally to $3.6\times10^{-15}$. *Exceptional Points and the Nilpotent Regime* treats the degeneracy on the isotropic cone. Both are statements about the spectrum of one element, and neither says that a probability falls. The cone itself is out of reach of both sectors. A real vector part gives $B^2=\sum_{\imath\in\{x,y,z\}} Q_{\imath}^2\ge0$, vanishing only at $\vec Q=0$, and a Hermitian element gives $B^2=-\sum_{\imath\in\{x,y,z\}} q_{\imath}^2\le0$, vanishing only at $\vec q=0$. The degeneracy available to either sector is therefore diabolic, and an exceptional point needs a vector part that is neither real nor purely imaginary. That is a third kind of element, and the corpus keeps it where it belongs, in the spectral articles.
 
 **Where a falling $P$ comes from: a channel that was eliminated.** The mechanism is in *The Unstable State and the Complex Energy Pole*. Split the module into the slot under study and the rest, and integrate the rest out. The Green's function of the watched slot becomes
 
@@ -299,7 +310,7 @@ $$
 
 The real part displaces the level and the imaginary part gives the width. That article calls the two the **Hermitian and anti-Hermitian aspects of one complex scalar**, and the phrase is exact: they are the two parts of one complex number, not two operators. The decaying pole $z_\star=E_R-\frac{i}{2}\Gamma$ is a zero on the second sheet of the resolvent of a Hermitian Hamiltonian; it is not an eigenvalue of a non-Hermitian element on the physical sheet.
 
-The arithmetic is easy to check directly. Couple one discrete level to a band of two thousand levels, with a Hamiltonian that is Hermitian by construction and no anti-Hermitian term anywhere. The survival probability of the discrete level is $1$, $0.841$, $0.625$, $0.495$, $0.376$, $0.226$, $0.135$ at $r'_t=0,\;0.5,\;1,\;1.5,\;2,\;3,\;4$, while the squared norm of the full state is $1.000000000$ at every one of those times. The missing probability sits in the band, to the last digit: the fitted fall rate over $0.3\le r'_t\le1.6$ is $0.531$, against the Golden-Rule value $0.503$ for that band. One slot loses probability while the whole is conserved, and nothing in the construction is anti-Hermitian.
+The arithmetic is easy to check directly. Couple one discrete level to a band of two thousand levels, with a Hamiltonian that is Hermitian by construction and no anti-Hermitian term anywhere. The survival probability of the discrete level is $1$, $0.841$, $0.625$, $0.495$, $0.376$, $0.226$, $0.135$ at $r'_t=0,\;0.5,\;1,\;1.5,\;2,\;3,\;4$, while the squared Hermitian norm of the full state is $1.000000000$ at every one of those times. The missing probability sits in the band, to the last digit: the fitted fall rate over $0.3\le r'_t\le1.6$ is $0.531$, against the Golden-Rule value $0.503$ for that band. One slot loses probability while the whole is conserved, and nothing in the construction is anti-Hermitian.
 
 **The shorthand, and what it stands for.** The eliminated channel is usually compressed into an effective Hamiltonian,
 
@@ -320,7 +331,7 @@ which follows from $\frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*=\langle\tilde{Ξ},
 
 The shorthand must not be read as a new element of the algebra. It is the reduced description of one slot, valid on the branch where the eliminated channel has been dropped, and its complex coefficient carries the width of that branch. The pole it produces is the second-sheet pole, not a physical-sheet eigenvalue.
 
-**The rates are the poles.** A mode of eigenvalue $w$ evolves by $\exp(-iwr'_t)$, so its squared norm grows as $\exp(2\operatorname{Im}(w)\,r'_t)$: the mode falls when $\operatorname{Im}w<0$, at rate $-2\operatorname{Im}w$ on the squared norm and $-\operatorname{Im}w$ on the amplitude, which at $z_\star$ is $\frac{\Gamma}{2}$. Checked to $7.8\times10^{-16}$.
+**The rates are the poles.** A mode of eigenvalue $w$ evolves by $\exp(-iwr'_t)$, so its squared Hermitian norm grows as $\exp(2\operatorname{Im}(w)\,r'_t)$: the mode falls when $\operatorname{Im}w<0$, at rate $-2\operatorname{Im}w$ on the squared Hermitian norm and $-\operatorname{Im}w$ on the amplitude, which at $z_\star$ is $\frac{\Gamma}{2}$. Checked to $7.8\times10^{-16}$.
 
 **A full open system, and where the probability goes.** If the environment is neither measured nor discarded but averaged over, the description is a map, and *Quantum Channels and the Reversible–Irreversible Dichotomy* writes it as
 
@@ -341,7 +352,7 @@ i\,\partial_{r'_t}\tilde{Ξ}_{\mathrm{nj}}
 =-\sum_{\imath\in\{x,y,z\}}\langle\tilde{Ξ}_{\mathrm{nj}},\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k}\tilde{Ξ}_{\mathrm{nj}}\rangle_*\le0 .
 $$
 
-The lost norm is exactly the probability that a jump has occurred, checked to $1.0\times10^{-11}$ on a hundred random triples of jump operators. That is the precise content of the anti-Hermitian part of an effective Hamiltonian: it describes the branch where nothing has happened yet, and the rate it carries is the jump rate.
+The lost Hermitian norm is exactly the probability that a jump has occurred, checked to $1.0\times10^{-11}$ on a hundred random triples of jump operators. That is the precise content of the anti-Hermitian part of an effective Hamiltonian: it describes the branch where nothing has happened yet, and the rate it carries is the jump rate.
 
 **The same warning on the state space.** With the Hilbert–Schmidt form $\langle\tilde Q_1,\tilde Q_2\rangle_{\mathrm{HS}}=2\,\mathrm{Sc}(\tilde Q_1^{*}\tilde Q_2)$, the commutator $-i[\tilde H_{\Psi,\mathrm{ham}},\cdot]$ is anti-Hermitian and preserves the Hilbert–Schmidt norm: it rotates the state and shrinks nothing, the adjoint being its negative with residual $0$. The jump part is generally neither Hermitian nor anti-Hermitian; over a hundred random single-jump terms the smallest distance to either form was $1.24$. So anti-Hermiticity marks the reversible generator here as elsewhere, and the fall of $P$ sits outside the Hermitian/anti-Hermitian alternative altogether.
 
@@ -779,7 +790,8 @@ What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The c
 
 | statement | status | warrant |
 | --- | --- | --- |
-| the doubled scalar part is the sum of the eigenvalues and the norm their product | established | the characteristic polynomial; checked on 100 elements |
+| the doubled scalar part is the sum of the eigenvalues and the quaternionic norm their product | established | the characteristic polynomial; checked on 100 elements |
+| the quaternionic norm and the Hermitian norm are two different functions | established | realified inertias $(4,4)$ and $(8,0)$; $\frac14(1-s^2)$ and $\frac14(1+s^2)$ on the state; checked on 100 elements |
 | energy is twice the scalar part of the four-momentum | established | $2\,\mathrm{Sc}\tilde P_{\Phi}=2iE$; checked |
 | mass is the modulus, $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$ | established | $\langle\tilde P_{\Phi}\rangle_\natural=-m^2$; checked |
 | $E=m\cosh\theta_{\mathrm{rap}}$ | established | the Hamilton pairing; checked |
@@ -788,17 +800,17 @@ What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The c
 | the norm is preserved by $*$-unitary conjugation | established | $\lvert\langle\tilde U\rangle_\natural\rvert^2=1$; checked |
 | an anti-Hermitian element generates a $*$-unitary flow | established | $\exp(-r'_t\tilde Q)\exp(r'_t\tilde Q)=e_t$; checked |
 | no element of either sector has a decay rate in the corpus convention, which carries the $-i$ | established | $\operatorname{Re}Q_t=0$ on $\mathbb{B}_{\Phi}$; the $-i$ moves $Q_t$ to the frequency slot on $\mathbb{B}_{\Psi}$; both norms identically $1$, checked to $10^{-14}$ |
-| the norm of the exponential is fixed by three numbers | established | the law of *Relations between the Biquaternion Exponential and the Fourier Kernel*; checked to $1.4\times10^{-15}$ |
+| the Hermitian norm of the exponential is fixed by three numbers | established | the law of *Relations between the Biquaternion Exponential and the Fourier Kernel*; checked to $1.4\times10^{-15}$ |
 | the two sectors meet the discriminant locus only diabolically | corpus result | $B^2=\sum_{\imath\in\{x,y,z\}} Q_{\imath}^2\ge0$ for a real vector part, $-\sum_{\imath\in\{x,y,z\}} q_{\imath}^2\le0$ for a Hermitian element; 100 draws, $\operatorname{Im}B^2=0$ |
-| a survival probability can fall while the total is conserved | established | band model, 2000 levels: $P_0$ falls $1\to0.135$, total norm $1.000000000$; checked |
+| a survival probability can fall while the total is conserved | established | band model, 2000 levels: $P_0$ falls $1\to0.135$, total Hermitian norm $1.000000000$; checked |
 | the survival probability leaves one quadratically | corpus result | $P=1-(2\pi)^{2} \delta^{2}\,\tilde{ Q}_{\Psi}^{2}\,{r'_{t}}^{2}+O(r'{}^4_t)$; band model $(1-P)/r_t^{\prime 2}=0.800$ vs $g^2N=0.8$ |
 | the exponential is an intermediate-time fit, not the law | corpus result | quadratic start, power-law tail; deficit ratio $6287$ at $r'_t=10^{-4}$ |
 | the width is the imaginary part of the central self-energy | corpus result | *The Unstable State and the Complex Energy Pole* |
 | in the effective description the damping is the Hermitian part of $G$ | established | $G=-i\tilde H_{\Psi,\mathrm{eff}}=-\frac12\tilde\Gamma-i\tilde H_{\Psi,\mathrm{ham}}$; checked |
-| the effective anti-Hermitian part decays the norm at rate $\tilde\Gamma$ | established | $\frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*=-\langle\tilde{Ξ},\tilde\Gamma\tilde{Ξ}\rangle_*$; checked on 100 elements |
+| the effective anti-Hermitian part decays the Hermitian norm at rate $\tilde\Gamma$ | established | $\frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*=-\langle\tilde{Ξ},\tilde\Gamma\tilde{Ξ}\rangle_*$; checked on 100 elements |
 | the decay rate of a mode is the imaginary part of its pole | established | $\lVert e^{-i\theta_{\mathrm{pwt}}}v\rVert^2=e^{2\operatorname{Im}(w)2\pi r'_t}$; checked to $7.8\times10^{-16}$ |
 | the Lindblad flow preserves the doubled scalar part | established | cyclicity; checked to $1.8\times10^{-15}$ |
-| the norm lost on the no-jump branch is the total jump probability | established | $\frac{d}{dr'_t}\langle\tilde{Ξ}_{\mathrm{nj}}\rangle_*=-\sum_{\imath\in\{x,y,z\}}\langle\tilde{Ξ}_{\mathrm{nj}},\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k}\tilde{Ξ}_{\mathrm{nj}}\rangle_*$; checked |
+| the Hermitian norm lost on the no-jump branch is the total jump probability | established | $\frac{d}{dr'_t}\langle\tilde{Ξ}_{\mathrm{nj}}\rangle_*=-\sum_{\imath\in\{x,y,z\}}\langle\tilde{Ξ}_{\mathrm{nj}},\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k}\tilde{Ξ}_{\mathrm{nj}}\rangle_*$; checked |
 | the commutator $-i[\tilde H_{\Psi,\mathrm{ham}},\cdot]$ is anti-Hermitian in the Hilbert–Schmidt form | established | the adjoint is its negative; residual $0$ |
 | the entropy is a function of the quaternionic norm | corpus result | *Von Neumann Entropy and the Biquaternion Norm* |
 | the entropy increases under coarse-graining | corpus result | *Coarse-Graining and the Biquaternion Entropy Functional* |
@@ -824,6 +836,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 - On $\mathbb{B}_{\Phi}$ twice the scalar part is energy, $E=-i\,\mathrm{Sc}\,\tilde P_{\Phi}$, and the norm is mass, $\langle\tilde P_{\Phi}\rangle_\natural=-m^2$; the mass is the central modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$.
 - The anti-Hermitian sector carries the generators, and no element of either sector carries a rate. For $\tilde Q=-\tilde Q^{*}$, $\exp(r'_t\tilde Q)$ is $*$-unitary, and the energy generator $-i\tilde H_{\Psi,\mathrm{ham}}$ is anti-Hermitian. A survival probability can fall: the width is the imaginary part of the central self-energy, the pole is a second-sheet zero of a Hermitian resolvent, and the probability removed from one slot is the probability in the eliminated one. The exponential is a fit over an intermediate window; the exact curve starts quadratically and ends as a power law.
 - The material split is a factorisation, not a sum: $\tilde P_{\Phi}=\varrho\,e^{i\theta_{\mathrm{pha}}} e^{\vec U\Theta}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rap}}$, $\vec U=\vec u_p$, hence $E=m\cosh\theta_{\mathrm{rap}}$.
+- Two norms sit beside the two numbers: the quaternionic norm, complex and multiplicative, which the identity fixes and the four conservation laws read, and the Hermitian norm, real and positive definite, which measures distance and purity. The two are not functions of one another.
 - Mass conservation is the norm conservation of the total four-momentum. Mass is not additive; the mass of a sum carries the cross term $2\langle\tilde P_{\Phi,1},\tilde P_{\Phi,2}\rangle_\natural$.
 - On $\mathbb{B}_{\Psi}$ twice the scalar part is the normalisation, $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1$, and the quaternionic norm is the information, $\langle\tilde{Ϛ}_{\Psi}\rangle_\natural=\tfrac14(1-s^2)$; the entropy is a function of that norm alone.
 - Information is conserved only in the reversible sense: $*$-unitary conjugation preserves the doubled scalar part and the norm, and hence the entropy. Coarse-graining preserves that number, increases the norm and increases the entropy.
