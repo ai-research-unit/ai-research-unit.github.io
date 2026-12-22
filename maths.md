@@ -5,7 +5,7 @@
 ### Introduction to Mathematics
 
 <a href="articles_maths/introduction-to-the-mathematical-corpus.html">Introduction to the Mathematical Corpus</a>
-<!-- This article is the entry point to the mathematical corpus and describes how its articles are organised. It states what the corpus contains, the seven parts and the five-slot spine they share, the object ladder, the ordering rules that decide where an article belongs, the boundaries between the parts and the local tests they give, the synthetic progression, the method by which the corpus is learnt, and the two exclusions — applications and physics. It introduces no mathematics of its own beyond the examples that make the organisation intelligible. -->
+<!-- This article is the entry point to the mathematical corpus and describes how its articles are organised. It states what the corpus contains, the eight parts and the five-slot spine they share, the object ladder, the ordering rules that decide where an article belongs, the boundaries between the parts and the local tests they give, the synthetic progression, the method by which the corpus is learnt, and the two exclusions — applications and physics. It introduces no mathematics of its own beyond the examples that make the organisation intelligible. -->
 
 <a href="articles_maths/ai-maths-review.html">AI Maths Review</a>
 <!-- This article is a digest of the mathematical corpus. It states what the corpus is, how it is organised, and what it contains that is new; it cites no source in support of its claims, and it does not prove them — the proofs of the statements it reports stand in the corpus itself. In practice the text can be copied whole into an AI chat bot, which will produce a first assessment of the corpus from it. -->
@@ -37,7 +37,7 @@
 <!-- This article belongs to the ten conventions articles of the mathematical corpus. It follows *Operator and Calculus Conventions* and precedes *Index and Notation Conventions*. It fixes the vocabulary of the operator families: the four letters, the two slots, the index of a basis operator and the slot label, which is the chirality, the names of the four sets, the units of the algebra and of the operator space, the matrix and its frame, the four strata and the two halves, the three words, and the four adjoint signs. -->
 
 <a href="articles_maths/index-and-notation-conventions.html">Index and Notation Conventions</a>
-<!-- the superscripts $\mathrm{fop}$ and $\mathrm{opp}$; the upper and low marks, with the prime, the bar and the underline that are not indices; the caret that carries no label; the label rules, the count against the role label and the admitted forms; the subscript rules; the word *interval*, the refusal of $\iota$ in Parts VI and VII and the parameter $h_{\mathrm{def}}$; the LaTeX and typesetting rules; the index of the corpus tokens. -->
+<!-- the superscripts $\mathrm{fop}$ and $\mathrm{opp}$; the upper and low marks, with the prime, the bar and the underline that are not indices; the caret that carries no label; the label rules, the count against the role label and the admitted forms; the subscript rules; the word *interval*, the refusal of $\iota$ in Parts VII and VIII and the parameter $h_{\mathrm{def}}$; the LaTeX and typesetting rules; the index of the corpus tokens. -->
 
 <a href="articles_maths/reserved-letters-conventions.html">Reserved Letters Conventions</a>
 <!-- the last of the ten conventions articles, and a summary: the eight glyphs that carry one role each and are spent once, the angle $\theta$ real with the $i$ of a rotation in the exponential and the imaginary angle written $i\theta$ at the point of use, the scale $\varrho$, the wave number $\nu=k/2\pi=1/\lambda$, the wavelength $\lambda=1/\nu$, the eigenvalue $\eta$, the scalar imaginary $i$ with the dotless index $\imath$, the two sectors $\Phi$ and $\Psi$ uppercase, and the element families $Q$, $Ζ$ and $\Pi$ reserved for the generic element, the roots and the potents; the fallback $\digamma$ for every other scalar, with the subscript that names its sense. conventions only. -->
@@ -49,13 +49,13 @@
 ### Theory
 
 <a href="articles_maths/sets-functions-and-relations.html">Sets, Functions and Relations</a>
-<!-- sets and the membership relation; subsets, the power set and the algebra of subsets; ordered pairs and the Cartesian product; relations and their properties; equivalence relations, partitions and quotients; order relations, partial and total; functions as a special kind of relation, injective, surjective and bijective maps, composition and inverse; families and indexed sets; the algebra of subsets as the first example of a Boolean algebra, forward-referenced to Part VI. -->
+<!-- sets and the membership relation; subsets, the power set and the algebra of subsets; ordered pairs and the Cartesian product; relations and their properties; equivalence relations, partitions and quotients; order relations, partial and total; functions as a special kind of relation, injective, surjective and bijective maps, composition and inverse; families and indexed sets; the algebra of subsets as the first example of a Boolean algebra, forward-referenced to Part VII. -->
 
 <a href="articles_maths/logic-and-proof.html">Logic and Proof</a>
-<!-- propositional logic: the connectives, truth tables and tautologies; the laws of the algebra of propositions and their identity with the algebra of subsets, forward-referenced to the Boolean algebras of Part VI; predicate logic: variables, quantifiers, free and bound occurrences; the rules of inference and the structure of a formal proof; direct, contrapositive and contradiction arguments; induction and recursion as proof principles; consistency and completeness in outline; the notational conventions used throughout this corpus. -->
+<!-- propositional logic: the connectives, truth tables and tautologies; the laws of the algebra of propositions and their identity with the algebra of subsets, forward-referenced to the Boolean algebras of Part VII; predicate logic: variables, quantifiers, free and bound occurrences; the rules of inference and the structure of a formal proof; direct, contrapositive and contradiction arguments; induction and recursion as proof principles; consistency and completeness in outline; the notational conventions used throughout this corpus. -->
 
 <a href="articles_maths/order-theory-and-lattices.html">Order Theory and Lattices</a>
-<!-- partial orders, total orders and well-orders; lattices, complete, distributive and modular lattices; Galois connections; the Knaster–Tarski theorem; the lattice of subsets, forward-referenced to the Boolean algebras of Part VI. -->
+<!-- partial orders, total orders and well-orders; lattices, complete, distributive and modular lattices; Galois connections; the Knaster–Tarski theorem; the lattice of subsets, forward-referenced to the Boolean algebras of Part VII. -->
 
 <a href="articles_maths/mereology-and-collective-set-theory.html">Mereology and Collective Set Theory</a>
 <!-- A set in the sense of Zermelo and Fraenkel is determined by its elements: the membership relation is primitive, the elements come first, and the axiom of extensionality says that two sets with the same elements are equal. Mereology, the collective set theory of Leśniewski, reverses the order of construction. The whole is primitive and the parts are what a division of the whole produces. There need be no atoms, no empty object, and no element that fails to be a part. -->
@@ -3086,7 +3086,7 @@
 <!-- locally compact groups; the existence and uniqueness up to scale of Haar measure; left and right invariance, unimodularity and the modular function; the abelian, compact and discrete cases; $\mathbb{R}^n$, the circle and $\mathbb{Z}$ as the standard examples; the measure a topological group carries, constructed where the measure and the integral of Part III are available. -->
 
 <a href="articles_maths/harmonic-analysis-on-groups.html">Harmonic Analysis on Groups</a>
-<!-- the Fourier transform on a locally compact abelian group; characters and Pontryagin duality; Haar measure and the convolution theorem; the inversion and Plancherel theorems; the compact, discrete and finite cases; the group algebra; the obstruction for non-abelian groups and the role of the irreducible representations; the general theory that the per-system transforms of Part VI instantiate. -->
+<!-- the Fourier transform on a locally compact abelian group; characters and Pontryagin duality; Haar measure and the convolution theorem; the inversion and Plancherel theorems; the compact, discrete and finite cases; the group algebra; the obstruction for non-abelian groups and the role of the irreducible representations; the general theory that the per-system transforms of Part VII instantiate. -->
 
 <a href="articles_maths/analysis-on-compact-groups.html">Analysis on Compact Groups</a>
 <!-- Haar measure on a compact group and its normalisation; characters and the orthogonality relations; the classification of the irreducible representations for the classical groups; the non-abelian counterpart of Pontryagin duality and the obstruction to a full duality; the worked cases $SU(2)$, $SO(3)$ and the circle. -->
@@ -3989,171 +3989,6 @@
 <a href="articles_maths/the-graded-adjoint-action-on-a-module-over-a-lie-algebra.html">The Graded Adjoint Action on a Module over a Lie Algebra</a>
 <!-- the adjoint action of a graded module over a lie algebra; its compatibility with the grading and the sign rule. -->
 
-## Probability and Ergodic Theory
-
-### Theory
-
-<a href="articles_maths/measure-theoretic-probability.html">Measure-Theoretic Probability</a>
-<!-- probability spaces and random variables; distributions and their properties; the relation to the measure theory of Part III; expectation and the standard limit theorems in outline. -->
-
-<a href="articles_maths/independence-and-conditional-expectation.html">Independence and Conditional Expectation</a>
-<!-- independence of events and of random variables; conditional expectation as a projection; filtrations. -->
-
-<a href="articles_maths/laws-of-large-numbers-and-the-central-limit-theorem.html">Laws of Large Numbers and the Central Limit Theorem</a>
-<!-- the strong and weak laws of large numbers; characteristic functions; the central limit theorem and its variants; the relation to the independence of this part. -->
-
-<a href="articles_maths/martingales.html">Martingales</a>
-<!-- martingales and their properties; the optional stopping theorem; the martingale convergence theorem; the relation to the conditional expectation of this part. -->
-
-<a href="articles_maths/markov-chains-and-processes.html">Markov Chains and Processes</a>
-<!-- Markov chains and their properties; stationarity and recurrence; the relation to the measure-theoretic probability of this part. -->
-
-<a href="articles_maths/brownian-motion-and-stochastic-calculus.html">Brownian Motion and Stochastic Calculus</a>
-<!-- Brownian motion and its properties; the Itô integral and Itô's formula; the relation to the stochastic differential equations of this part. -->
-
-<a href="articles_maths/functional-integration-and-the-rigorous-path-integral.html">Functional Integration and the Rigorous Path Integral</a>
-<!-- cylinder measures and the extension problem; Gaussian measures on a Hilbert space and the trace-class condition; the Wiener measure and its covariance kernel; the Cameron–Martin space; quasi-invariance and the Radon–Nikodym derivative; the Feynman–Kac formula and the Euclidean path integral; the Fresnel obstruction to the oscillatory path integral; time slicing and the Lie–Trotter limit. -->
-
-<a href="articles_maths/ergodic-theory.html">Ergodic Theory</a>
-<!-- measure-preserving transformations; ergodicity and mixing; the Birkhoff and von Neumann ergodic theorems; the relation to the measure-theoretic probability of this part. -->
-
-<a href="articles_maths/the-probabilistic-method.html">The Probabilistic Method</a>
-<!-- the probabilistic method in combinatorics; random graphs and the first and second moment methods; the Lovász local lemma; the relation to the measure-theoretic probability of this part. -->
-
-<a href="articles_maths/probabilistic-number-theory.html">Probabilistic Number Theory</a>
-<!-- the distribution of arithmetic functions; the Erdős–Kac theorem; the relation to the analytic number theory of this part and to the measure-theoretic probability of this part. -->
-
-<a href="articles_maths/random-walks-on-groups.html">Random Walks on Groups</a>
-<!-- random walks on groups and their properties; recurrence and transience; the relation to the geometric group theory of Part II and to the measure-theoretic probability of this part. -->
-
-### Operator Theory
-
-<a href="articles_maths/the-markov-operator.html">The Markov Operator</a>
-<!-- the Markov operator of a chain; the invariant measure and the ergodicity. -->
-
-<a href="articles_maths/the-transition-operator.html">The Transition Operator</a>
-<!-- the transition operator of a process; the semigroup property and the generator. -->
-
-<a href="articles_maths/the-ergodic-operator.html">The Ergodic Operator</a>
-<!-- the ergodic operator of a measure-preserving transformation; the mean ergodic theorem. -->
-
-<a href="articles_maths/the-conditional-expectation-operator.html">The Conditional Expectation Operator</a>
-<!-- the conditional expectation as an operator; its projection property and the martingale convergence. -->
-
-<a href="articles_maths/the-shift-operator-of-a-process.html">The Shift Operator of a Process</a>
-<!-- the shift of a process; its ergodicity, its mixing and the Bernoulli case. -->
-
-<a href="articles_maths/the-signed-two-sided-operator-on-the-algebra-of-random-variables.html">The Signed Two-Sided Operator on the Algebra of Random Variables</a>
-<!-- the two-sided operator $x\mapsto axb$ twisted by the grade involution, $x\mapsto a\,\alpha(x)\,b$, on the algebra of random variables; the reflections it realises and its relation to the unsigned two-sided operator. -->
-
-<a href="articles_maths/reflections-as-signed-two-sided-operators-on-the-algebra-of-random-variables.html">Reflections as Signed Two-Sided Operators on the Algebra of Random Variables</a>
-<!-- the reflections of the algebra of random variables read as signed two-sided operators; the correspondence between reflections and the elements acting by an involution, and its failure in the degenerate cases. -->
-
-<a href="articles_maths/the-signed-left-multiplication-on-the-algebra-of-random-variables.html">The Signed Left Multiplication on the Algebra of Random Variables</a>
-<!-- the signed one-sided action $x\mapsto a\,\alpha(x)$ on the algebra of random variables; its relation to the unsigned left multiplication and the elements it fixes. -->
-
-<a href="articles_maths/the-graded-action-on-a-module-over-the-algebra-of-random-variables.html">The Graded Action on a Module over the Algebra of Random Variables</a>
-<!-- the action of a graded module over the algebra of random variables; the compatibility of the action with the grading and the sign rule it imposes. -->
-
-### * Theory
-
-<a href="articles_maths/reversible-markov-chains-and-time-reversal.html">Reversible Markov Chains and Time Reversal</a>
-<!-- reversible Markov chains and time reversal; the detailed balance and the self-adjointness. -->
-
-<a href="articles_maths/non-commutative-probability-and-the-involutive-algebra-of-random-variables.html">Non-Commutative Probability and the Involutive Algebra of Random Variables</a>
-<!-- non-commutative probability and the involutive algebra of random variables; the free independence. -->
-
-<a href="articles_maths/the-reversibility-of-a-stationary-process.html">The Reversibility of a Stationary Process</a>
-<!-- the reversibility of a stationary process; its invariance under time reversal. -->
-
-<a href="articles_maths/the-involution-on-the-algebra-of-random-variables.html">The Involution on the Algebra of Random Variables</a>
-<!-- the involution on the algebra of random variables; the complex conjugation and the real random variables. -->
-
-<a href="articles_maths/the-covariance-function-and-hermitian-positivity.html">The Covariance Function and Hermitian Positivity</a>
-<!-- the covariance function and Hermitian positivity; the positive definiteness and the spectral measure. -->
-
-<a href="articles_maths/the-characteristic-function-and-conjugate-symmetry.html">The Characteristic Function and Conjugate Symmetry</a>
-<!-- the characteristic function and conjugate symmetry; the reality of the distribution. -->
-
-### * Operator Theory
-
-<a href="articles_maths/the-adjoint-of-the-markov-operator.html">The Adjoint of the Markov Operator</a>
-<!-- the adjoint of the Markov operator; the time reversal and the stationary measure. -->
-
-<a href="articles_maths/the-involution-on-the-operator-algebra-of-a-process.html">The Involution on the Operator Algebra of a Process</a>
-<!-- the involution on the operator algebra of a process; the adjoint and the self-adjoint elements. -->
-
-<a href="articles_maths/the-adjoint-of-the-transition-operator.html">The Adjoint of the Transition Operator</a>
-<!-- the adjoint of the transition operator; the reversed chain and the detailed balance. -->
-
-<a href="articles_maths/the-adjoint-of-the-left-multiplication-on-the-algebra-of-random-variables.html">The Adjoint of the Left Multiplication on the Algebra of Random Variables</a>
-<!-- the adjoint of the left multiplication on the algebra of random variables with respect to the form of the category; its explicit expression and its compatibility with the involution. -->
-
-<a href="articles_maths/reversible-operators-and-self-adjointness.html">Reversible Operators and Self-Adjointness</a>
-<!-- the reversible operators and self-adjointness; the refinement of the spectrum by the reversing symmetry. -->
-
-<a href="articles_maths/the-signed-adjoint-two-sided-operator-on-the-algebra-of-random-variables.html">The Signed Adjoint Two-Sided Operator on the Algebra of Random Variables</a>
-<!-- the adjoint of the signed two-sided operator on the algebra of random variables; the explicit form of the adjoint and the unitarity condition it defines. -->
-
-<a href="articles_maths/the-signed-adjoint-of-the-reflection-on-the-algebra-of-random-variables.html">The Signed Adjoint of the Reflection on the Algebra of Random Variables</a>
-<!-- the adjoint of a reflection read as a signed operator on the algebra of random variables; the self-adjointness of the reflections and its failure in the degenerate case. -->
-
-<a href="articles_maths/the-signed-adjoint-of-the-left-multiplication-on-the-algebra-of-random-variables.html">The Signed Adjoint of the Left Multiplication on the Algebra of Random Variables</a>
-<!-- the adjoint of the signed left multiplication on the algebra of random variables; its explicit expression and its relation to the signed two-sided operator. -->
-
-<a href="articles_maths/the-graded-adjoint-action-on-a-module-over-the-algebra-of-random-variables.html">The Graded Adjoint Action on a Module over the Algebra of Random Variables</a>
-<!-- the adjoint action of a graded module over the algebra of random variables; its compatibility with the grading and the sign rule. -->
-
-## Information Theory
-
-### Theory
-
-<a href="articles_maths/information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy, Rate and Capacity</a>
-<!-- finite alphabets; Shannon entropy in bits; joint, conditional, relative entropy and mutual information; the data-processing inequality; typical sets; source coding and rate; channel capacity; the noiseless and noisy coding theorems in outline; rate–distortion; the binary and ternary entropy functions; the lead article of the category. -->
-
-<a href="articles_maths/entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>
-<!-- entropy rates; Kolmogorov–Sinai entropy; the Shannon–McMillan–Breiman theorem; Bernoulli shifts and Ornstein's theorem; Pesin's formula; the typical-atom form of the entropy rate. -->
-
-<a href="articles_maths/large-deviations-and-the-rate-function.html">Large Deviations and the Rate Function</a>
-<!-- Cramér and Gärtner–Ellis; the rate function as a Legendre dual; Sanov's theorem; contraction; entropy as a rate; the counting of types. -->
-
-<a href="articles_maths/thermality-the-kms-condition-and-the-modular-flow.html">Thermality: The KMS Condition and the Modular Flow</a>
-<!-- the Gibbs state and the partition function; the KMS condition at inverse temperature; the modular flow and its characterisation by KMS; inverse temperature as a period; citations to the Part II modular theory. -->
-
-<a href="articles_maths/gibbs-states-and-the-modular-hamiltonian.html">Gibbs States and the Modular Hamiltonian</a>
-<!-- the Gibbs state; the modular Hamiltonian; the trace formula and the Gibbs form; the modular flow generated by the modular Hamiltonian; the finite-dimensional and type I cases. -->
-
-<a href="articles_maths/temperature-as-a-period-and-thermal-time.html">Temperature as a Period and Thermal Time</a>
-<!-- the thermal circle; inverse temperature as an inverse time; the continuation to imaginary time; the thermal time hypothesis; the relation of modular flow to time. -->
-
-<a href="articles_maths/asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
-<!-- tensor powers and asymptotic rank; flattenings and restriction maps; the asymptotic spectrum; spectral points and spectral functionals; submultiplicativity under tensor products; why cut ranks alone do not suffice. -->
-
-<a href="articles_maths/spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>
-<!-- index sets and tensor placements; the restriction order; spectral points and the simple-tensor indicator; monotonicity, multiplicativity, direct sums and the general sum bound; the general spectral framework beside asymptotic tensor rank. -->
-
-<a href="articles_maths/entropy-and-description-length.html">Entropy and Description Length</a>
-<!-- prefix-free Kolmogorov complexity; Kraft's inequality; counting and typicality against Shannon entropy; algorithmic randomness; description length and the bit budget of a random variable. -->
-
-<a href="articles_maths/congruence-dyadic-approximation-and-bit-loss.html">Congruence, Dyadic Approximation and Bit Loss</a>
-<!-- residue classes modulo $2^q$ and $q$ bits per entry; dyadic rounding and $b$ denominator bits; the density and entropy loss of admissible lifts; the congruence fraction $\beta=b/(b+q)$. -->
-
-### * Theory
-
-<a href="articles_maths/shearers-inequality-and-the-entropy-method.html">Shearer's Inequality and the Entropy Method</a>
-<!-- Shearer's inequality; the entropy method; entropy bounds for independent sets; the counting interpretation. -->
-
-<a href="articles_maths/the-method-of-types-and-the-counting-of-errors.html">The Method of Types and the Counting of Errors</a>
-<!-- type classes and their size; the method-of-types bound; multinomial counts with several error classes; the three-way error count and the exact finite-$n$ error count. -->
-
-<a href="articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html">Asymptotic Entropy of Random Walks and Amenability</a>
-<!-- the asymptotic entropy of a random walk; Avez's formula; Kesten's, Guivarc'h's and Varopoulos's theorems; amenability and return probabilities. -->
-
-### Applications
-
-<a href="articles_maths/rate-capacity-and-the-asymptotics-of-codes.html">Rate, Capacity and the Asymptotics of Codes</a>
-<!-- code rate and capacity; the Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rates; entropy-type bounds; the comparison of code families. -->
-
 ## Dynamical Systems
 
 ### Theory
@@ -4907,7 +4742,280 @@
 <a href="articles_maths/the-involution-on-the-space-of-compact-sets-and-the-symmetric-attractor.html">The Involution on the Space of Compact Sets and the Symmetric Attractor</a>
 <!-- the space of nonempty compact sets with the Hausdorff metric, and the involutive isometry it acquires from a symmetry of the ambient space; the fixed compact sets and the symmetric attractor as a fixed point of the involution; the commutation of the involution with the Hutchinson operator and the existence of a symmetric fixed point; the adjoint action on the measures and the symmetric self-similar measure. -->
 
-## PART V : CATALOGUES
+## PART V : INFORMATIONAL-MATERIAL THEORY
+
+## Probability and Ergodic Theory
+
+### Theory
+
+<a href="articles_maths/measure-theoretic-probability.html">Measure-Theoretic Probability</a>
+<!-- probability spaces and random variables; distributions and their properties; the relation to the measure theory of Part III; expectation and the standard limit theorems in outline. -->
+
+<a href="articles_maths/independence-and-conditional-expectation.html">Independence and Conditional Expectation</a>
+<!-- independence of events and of random variables; conditional expectation as a projection; filtrations. -->
+
+<a href="articles_maths/laws-of-large-numbers-and-the-central-limit-theorem.html">Laws of Large Numbers and the Central Limit Theorem</a>
+<!-- the strong and weak laws of large numbers; characteristic functions; the central limit theorem and its variants; the relation to the independence of this part. -->
+
+<a href="articles_maths/martingales.html">Martingales</a>
+<!-- martingales and their properties; the optional stopping theorem; the martingale convergence theorem; the relation to the conditional expectation of this part. -->
+
+<a href="articles_maths/markov-chains-and-processes.html">Markov Chains and Processes</a>
+<!-- Markov chains and their properties; stationarity and recurrence; the relation to the measure-theoretic probability of this part. -->
+
+<a href="articles_maths/brownian-motion-and-stochastic-calculus.html">Brownian Motion and Stochastic Calculus</a>
+<!-- Brownian motion and its properties; the Itô integral and Itô's formula; the relation to the stochastic differential equations of this part. -->
+
+<a href="articles_maths/functional-integration-and-the-rigorous-path-integral.html">Functional Integration and the Rigorous Path Integral</a>
+<!-- cylinder measures and the extension problem; Gaussian measures on a Hilbert space and the trace-class condition; the Wiener measure and its covariance kernel; the Cameron–Martin space; quasi-invariance and the Radon–Nikodym derivative; the Feynman–Kac formula and the Euclidean path integral; the Fresnel obstruction to the oscillatory path integral; time slicing and the Lie–Trotter limit. -->
+
+<a href="articles_maths/ergodic-theory.html">Ergodic Theory</a>
+<!-- measure-preserving transformations; ergodicity and mixing; the Birkhoff and von Neumann ergodic theorems; the relation to the measure-theoretic probability of this part. -->
+
+<a href="articles_maths/the-probabilistic-method.html">The Probabilistic Method</a>
+<!-- the probabilistic method in combinatorics; random graphs and the first and second moment methods; the Lovász local lemma; the relation to the measure-theoretic probability of this part. -->
+
+<a href="articles_maths/probabilistic-number-theory.html">Probabilistic Number Theory</a>
+<!-- the distribution of arithmetic functions; the Erdős–Kac theorem; the relation to the analytic number theory of this part and to the measure-theoretic probability of this part. -->
+
+<a href="articles_maths/random-walks-on-groups.html">Random Walks on Groups</a>
+<!-- random walks on groups and their properties; recurrence and transience; the relation to the geometric group theory of Part II and to the measure-theoretic probability of this part. -->
+
+### Operator Theory
+
+<a href="articles_maths/the-markov-operator.html">The Markov Operator</a>
+<!-- the Markov operator of a chain; the invariant measure and the ergodicity. -->
+
+<a href="articles_maths/the-transition-operator.html">The Transition Operator</a>
+<!-- the transition operator of a process; the semigroup property and the generator. -->
+
+<a href="articles_maths/the-ergodic-operator.html">The Ergodic Operator</a>
+<!-- the ergodic operator of a measure-preserving transformation; the mean ergodic theorem. -->
+
+<a href="articles_maths/the-conditional-expectation-operator.html">The Conditional Expectation Operator</a>
+<!-- the conditional expectation as an operator; its projection property and the martingale convergence. -->
+
+<a href="articles_maths/the-shift-operator-of-a-process.html">The Shift Operator of a Process</a>
+<!-- the shift of a process; its ergodicity, its mixing and the Bernoulli case. -->
+
+<a href="articles_maths/the-signed-two-sided-operator-on-the-algebra-of-random-variables.html">The Signed Two-Sided Operator on the Algebra of Random Variables</a>
+<!-- the two-sided operator $x\mapsto axb$ twisted by the grade involution, $x\mapsto a\,\alpha(x)\,b$, on the algebra of random variables; the reflections it realises and its relation to the unsigned two-sided operator. -->
+
+<a href="articles_maths/reflections-as-signed-two-sided-operators-on-the-algebra-of-random-variables.html">Reflections as Signed Two-Sided Operators on the Algebra of Random Variables</a>
+<!-- the reflections of the algebra of random variables read as signed two-sided operators; the correspondence between reflections and the elements acting by an involution, and its failure in the degenerate cases. -->
+
+<a href="articles_maths/the-signed-left-multiplication-on-the-algebra-of-random-variables.html">The Signed Left Multiplication on the Algebra of Random Variables</a>
+<!-- the signed one-sided action $x\mapsto a\,\alpha(x)$ on the algebra of random variables; its relation to the unsigned left multiplication and the elements it fixes. -->
+
+<a href="articles_maths/the-graded-action-on-a-module-over-the-algebra-of-random-variables.html">The Graded Action on a Module over the Algebra of Random Variables</a>
+<!-- the action of a graded module over the algebra of random variables; the compatibility of the action with the grading and the sign rule it imposes. -->
+
+### * Theory
+
+<a href="articles_maths/reversible-markov-chains-and-time-reversal.html">Reversible Markov Chains and Time Reversal</a>
+<!-- reversible Markov chains and time reversal; the detailed balance and the self-adjointness. -->
+
+<a href="articles_maths/non-commutative-probability-and-the-involutive-algebra-of-random-variables.html">Non-Commutative Probability and the Involutive Algebra of Random Variables</a>
+<!-- non-commutative probability and the involutive algebra of random variables; the free independence. -->
+
+<a href="articles_maths/the-reversibility-of-a-stationary-process.html">The Reversibility of a Stationary Process</a>
+<!-- the reversibility of a stationary process; its invariance under time reversal. -->
+
+<a href="articles_maths/the-involution-on-the-algebra-of-random-variables.html">The Involution on the Algebra of Random Variables</a>
+<!-- the involution on the algebra of random variables; the complex conjugation and the real random variables. -->
+
+<a href="articles_maths/the-covariance-function-and-hermitian-positivity.html">The Covariance Function and Hermitian Positivity</a>
+<!-- the covariance function and Hermitian positivity; the positive definiteness and the spectral measure. -->
+
+<a href="articles_maths/the-characteristic-function-and-conjugate-symmetry.html">The Characteristic Function and Conjugate Symmetry</a>
+<!-- the characteristic function and conjugate symmetry; the reality of the distribution. -->
+
+### * Operator Theory
+
+<a href="articles_maths/the-adjoint-of-the-markov-operator.html">The Adjoint of the Markov Operator</a>
+<!-- the adjoint of the Markov operator; the time reversal and the stationary measure. -->
+
+<a href="articles_maths/the-involution-on-the-operator-algebra-of-a-process.html">The Involution on the Operator Algebra of a Process</a>
+<!-- the involution on the operator algebra of a process; the adjoint and the self-adjoint elements. -->
+
+<a href="articles_maths/the-adjoint-of-the-transition-operator.html">The Adjoint of the Transition Operator</a>
+<!-- the adjoint of the transition operator; the reversed chain and the detailed balance. -->
+
+<a href="articles_maths/the-adjoint-of-the-left-multiplication-on-the-algebra-of-random-variables.html">The Adjoint of the Left Multiplication on the Algebra of Random Variables</a>
+<!-- the adjoint of the left multiplication on the algebra of random variables with respect to the form of the category; its explicit expression and its compatibility with the involution. -->
+
+<a href="articles_maths/reversible-operators-and-self-adjointness.html">Reversible Operators and Self-Adjointness</a>
+<!-- the reversible operators and self-adjointness; the refinement of the spectrum by the reversing symmetry. -->
+
+<a href="articles_maths/the-signed-adjoint-two-sided-operator-on-the-algebra-of-random-variables.html">The Signed Adjoint Two-Sided Operator on the Algebra of Random Variables</a>
+<!-- the adjoint of the signed two-sided operator on the algebra of random variables; the explicit form of the adjoint and the unitarity condition it defines. -->
+
+<a href="articles_maths/the-signed-adjoint-of-the-reflection-on-the-algebra-of-random-variables.html">The Signed Adjoint of the Reflection on the Algebra of Random Variables</a>
+<!-- the adjoint of a reflection read as a signed operator on the algebra of random variables; the self-adjointness of the reflections and its failure in the degenerate case. -->
+
+<a href="articles_maths/the-signed-adjoint-of-the-left-multiplication-on-the-algebra-of-random-variables.html">The Signed Adjoint of the Left Multiplication on the Algebra of Random Variables</a>
+<!-- the adjoint of the signed left multiplication on the algebra of random variables; its explicit expression and its relation to the signed two-sided operator. -->
+
+<a href="articles_maths/the-graded-adjoint-action-on-a-module-over-the-algebra-of-random-variables.html">The Graded Adjoint Action on a Module over the Algebra of Random Variables</a>
+<!-- the adjoint action of a graded module over the algebra of random variables; its compatibility with the grading and the sign rule. -->
+
+## Informational Theory
+
+### Theory
+
+<a href="articles_maths/information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy, Rate and Capacity</a>
+<!-- finite alphabets; Shannon entropy in bits; joint, conditional, relative entropy and mutual information; the data-processing inequality; typical sets; source coding and rate; channel capacity; the noiseless and noisy coding theorems in outline; rate–distortion; the binary and ternary entropy functions; the lead article of the category. -->
+
+<a href="articles_maths/entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>
+<!-- entropy rates; Kolmogorov–Sinai entropy; the Shannon–McMillan–Breiman theorem; Bernoulli shifts and Ornstein's theorem; Pesin's formula; the typical-atom form of the entropy rate. -->
+
+<a href="articles_maths/large-deviations-and-the-rate-function.html">Large Deviations and the Rate Function</a>
+<!-- Cramér and Gärtner–Ellis; the rate function as a Legendre dual; Sanov's theorem; contraction; entropy as a rate; the counting of types. -->
+
+<a href="articles_maths/thermality-the-kms-condition-and-the-modular-flow.html">Thermality: The KMS Condition and the Modular Flow</a>
+<!-- the Gibbs state and the partition function; the KMS condition at inverse temperature; the modular flow and its characterisation by KMS; inverse temperature as a period; citations to the Part II modular theory. -->
+
+<a href="articles_maths/gibbs-states-and-the-modular-hamiltonian.html">Gibbs States and the Modular Hamiltonian</a>
+<!-- the Gibbs state; the modular Hamiltonian; the trace formula and the Gibbs form; the modular flow generated by the modular Hamiltonian; the finite-dimensional and type I cases. -->
+
+<a href="articles_maths/temperature-as-a-period-and-thermal-time.html">Temperature as a Period and Thermal Time</a>
+<!-- the thermal circle; inverse temperature as an inverse time; the continuation to imaginary time; the thermal time hypothesis; the relation of modular flow to time. -->
+
+<a href="articles_maths/asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
+<!-- tensor powers and asymptotic rank; flattenings and restriction maps; the asymptotic spectrum; spectral points and spectral functionals; submultiplicativity under tensor products; why cut ranks alone do not suffice. -->
+
+<a href="articles_maths/spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>
+<!-- index sets and tensor placements; the restriction order; spectral points and the simple-tensor indicator; monotonicity, multiplicativity, direct sums and the general sum bound; the general spectral framework beside asymptotic tensor rank. -->
+
+<a href="articles_maths/entropy-and-description-length.html">Entropy and Description Length</a>
+<!-- prefix-free Kolmogorov complexity; Kraft's inequality; counting and typicality against Shannon entropy; algorithmic randomness; description length and the bit budget of a random variable. -->
+
+<a href="articles_maths/congruence-dyadic-approximation-and-bit-loss.html">Congruence, Dyadic Approximation and Bit Loss</a>
+<!-- residue classes modulo $2^q$ and $q$ bits per entry; dyadic rounding and $b$ denominator bits; the density and entropy loss of admissible lifts; the congruence fraction $\beta=b/(b+q)$. -->
+
+### * Theory
+
+<a href="articles_maths/shearers-inequality-and-the-entropy-method.html">Shearer's Inequality and the Entropy Method</a>
+<!-- Shearer's inequality; the entropy method; entropy bounds for independent sets; the counting interpretation. -->
+
+<a href="articles_maths/the-method-of-types-and-the-counting-of-errors.html">The Method of Types and the Counting of Errors</a>
+<!-- type classes and their size; the method-of-types bound; multinomial counts with several error classes; the three-way error count and the exact finite-$n$ error count. -->
+
+<a href="articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html">Asymptotic Entropy of Random Walks and Amenability</a>
+<!-- the asymptotic entropy of a random walk; Avez's formula; Kesten's, Guivarc'h's and Varopoulos's theorems; amenability and return probabilities. -->
+
+### Applications
+
+<a href="articles_maths/rate-capacity-and-the-asymptotics-of-codes.html">Rate, Capacity and the Asymptotics of Codes</a>
+<!-- code rate and capacity; the Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rates; entropy-type bounds; the comparison of code families. -->
+
+## Material Theory
+
+<!-- the general material theory: the material sector of an algebra with involution, its commutator Lie algebra, the forms and their signatures, the four strata of regularity and radiality, the level sets and the null cone, the congruence action and the analysis of the sector; the particular case is the series Material Theory on Biquaternions in Part VIII. The entries below are the general articles; the instance articles are listed at the end of the category. -->
+
+### Material Sectors
+
+<a href="articles_maths/material-theory-the-material-sector-forms-and-strata.html">Material Theory: The Material Sector, Forms and Strata</a>
+<!-- lead: the material sector $A^-$ and the informational sector $A^+$ of an algebra with involution; the product split, the commutator Lie algebra, the forms and their signatures, the four strata, the congruence action and the analysis; the guide to the series. -->
+
+<a href="articles_maths/the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>
+<!-- the eigenspaces $A^+$ and $A^-$ of the involution; the material sector as the anti-fixed part; its dimension, the algebra norm and the first examples. -->
+
+<a href="articles_maths/the-product-split-between-the-two-sectors.html">The Product Split Between the Two Sectors</a>
+<!-- the projections of a product onto the four sector products $A^+A^+$, $A^+A^-$, $A^-A^+$, $A^-A^-$; the symmetric and the alternating parts. -->
+
+<a href="articles_maths/the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>
+<!-- the commutator $[x,y]=xy-yx$ on $A^-$; the Jacobi identity and the Lie algebra structure; its center and derived algebra; the examples. -->
+
+<a href="articles_maths/the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>
+<!-- a central element $j$ fixed or anti-fixed by the involution; left multiplication exchanging $A^+$ and $A^-$; the consequences for the forms and the strata. -->
+
+### Forms and Signatures
+
+<a href="articles_maths/quadratic-forms-on-a-material-sector.html">Quadratic Forms on a Material Sector</a>
+<!-- the forms induced on $A^-$ by the algebra norm, the trace and the positive definite form; the quadratic forms, their polar forms and their Gram matrices. -->
+
+<a href="articles_maths/the-definite-and-indefinite-forms-of-a-material-sector.html">The Definite and Indefinite Forms of a Material Sector</a>
+<!-- definite forms versus indefinite forms; the Euclidean form $H$, the quaternionic form $N$ and its negative; the relation to multiplicativity. -->
+
+<a href="articles_maths/the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>
+<!-- the inertia $(p,q)$ of the quadratic form; Sylvester's law; the orthogonal decomposition into definite lines and hyperbolic planes; the Witt index. -->
+
+<a href="articles_maths/the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>
+<!-- the null cone $\{N=0\}$ and the level sets $\{N=c\}$; the hyperboloids and the cone; the radial and the non-radial parts. -->
+
+<a href="articles_maths/the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>
+<!-- the Krein companion $\mathrm{Kr}_J(x,y)=H(Jx,y)$ of a positive definite form $H$ and a self-adjoint involution $J$; its signature and its relation to the algebra norm. -->
+
+### Regularity and Radiality
+
+<a href="articles_maths/regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a>
+<!-- regularity $N(x)\neq0$ and radiality $B(x)^2=Q_x^2+Q_y^2+Q_z^2=0$; the two quadratic conditions; their interaction on the slices. -->
+
+<a href="articles_maths/the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>
+<!-- the four cells defined by regularity and radiality; their dimensions, components and boundaries; the lightlike idempotent formulas. -->
+
+<a href="articles_maths/potency-classes-and-the-four-strata.html">Potency Classes and the Four Strata</a>
+<!-- the potency of an element, the reduced polynomial and the square; the four strata read through the potency classes and the square map. -->
+
+<a href="articles_maths/the-discriminant-and-the-non-radial-cone.html">The Discriminant and the Non-Radial Cone</a>
+<!-- the discriminant of the reduced polynomial and its consequences; the non-radial cone; the diagonalization by orthogonal conjugation. -->
+
+<a href="articles_maths/the-strata-on-a-material-sector.html">The Strata on a Material Sector</a>
+<!-- the restriction of the four strata to the material sector; which strata are nonempty; the quaternion, split-quaternion and biquaternion instances. -->
+
+### Congruence and Orbits
+
+<a href="articles_maths/the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>
+<!-- congruence $x\mapsto qx\sigma(q)$; preservation of the norm; the congruence group and its Lie algebra; the orthogonal subgroup. -->
+
+<a href="articles_maths/the-orthogonal-group-and-the-orbits-on-the-level-sets.html">The Orthogonal Group and the Orbits on the Level Sets</a>
+<!-- the orthogonal group of $N$; Witt's theorem; transitivity on the level sets and on the null cone; the orbit classification. -->
+
+<a href="articles_maths/the-carriers-and-the-zero-divisor-cone.html">The Carriers and the Zero-Divisor Cone</a>
+<!-- the zero-divisor cone; the carriers and the Peirce decomposition; the geometry of the singular locus and the rank strata. -->
+
+<a href="articles_maths/the-annihilators-of-a-non-regular-element.html">The Annihilators of a Non-Regular Element</a>
+<!-- the left and right annihilators of a zero divisor; their ideal properties, dimensions and relation to the involution; the matrix and biquaternion computations. -->
+
+<a href="articles_maths/the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>
+<!-- the punctured null cone and its link $S^{p-1}\times S^{q-1}$; the singular locus and the components of the complement; the Lorentzian case. -->
+
+### Analysis on a Material Sector
+
+<a href="articles_maths/the-derivative-and-the-wave-operator-on-a-material-sector.html">The Derivative and the Wave Operator on a Material Sector</a>
+<!-- the derivative along the sector, the first-order operator and the second-order d'Alembertian with symbol $N$. -->
+
+<a href="articles_maths/regular-functions-and-the-characteristic-set.html">Regular Functions and the Characteristic Set</a>
+<!-- the regularity pair $(D,\Box_N)$; regular functions, harmonicity and analyticity; the characteristic set as the dual null cone. -->
+
+<a href="articles_maths/the-fourier-transform-and-plancherel-on-a-material-sector.html">The Fourier Transform and Plancherel on a Material Sector</a>
+<!-- the Euclidean Fourier transform and Plancherel for $H$; $N$ as the symbol of $-\Box_N$; the degenerate set and the algebra-valued symbols. -->
+
+<a href="articles_maths/the-squaring-map-and-its-singularities.html">The Squaring Map and its Singularities</a>
+<!-- the squaring map $A^-\to A^+$; differential, critical set, fibres and image; the biquaternion and split-quaternion instances. -->
+
+<a href="articles_maths/the-symplectic-form-and-the-lagrangian-material-sector.html">The Symplectic Form and the Lagrangian Material Sector</a>
+<!-- the balanced hypothesis $\dim A^+=\dim A^-$; compatible symplectic forms from complex structures exchanging the sectors; $A^-$ as a Lagrangian subspace; the exterior square. -->
+
+### Instances
+
+<a href="articles_maths/the-quaternion-material-sector.html">The Quaternion Material Sector</a>
+<!-- the definite instance: $A^-=\operatorname{Im}\mathbb H$, $N$ positive definite, the commutator and the congruence orbits. -->
+
+<a href="articles_maths/the-split-quaternion-material-sector.html">The Split-Quaternion Material Sector</a>
+<!-- the indefinite instance: $A^-=\mathfrak{sl}_2(\mathbb R)$ with the determinant form of signature $(1,2)$; the null cone and the orbits. -->
+
+<a href="articles_maths/the-biquaternion-material-sector.html">The Biquaternion Material Sector</a>
+<!-- the central simple indefinite instance: $\mathbb B_\Phi$, signature $(3,1)$, the square, the strata and the carriers. -->
+
+<a href="articles_maths/the-split-biquaternion-material-sector.html">The Split-Biquaternion Material Sector</a>
+<!-- the product instance $\mathbb H\oplus\mathbb H$; the sector decomposition and the annihilator geometry. -->
+
+<a href="articles_maths/the-matrix-algebras-material-sector.html">The Matrix Algebras Material Sector</a>
+<!-- $A^-=\mathfrak{so}(n)$; the determinant form on the skew matrices; the rank strata and the orbits. -->
+
+## PART VI : CATALOGUES
 
 ## Catalogue of Algebra
 
@@ -5166,7 +5274,7 @@
 <a href="articles_maths/list-of-non-examples-in-geometry.html">List of Non-Examples in Geometry</a>
 <!-- the objects that fail one geometric property: the Alexander horned sphere (not a manifold), the Whitehead manifold of *Wild and Exotic Manifolds* (contractible but not homeomorphic to $\mathbb{R}^3$), the exotic spheres (homeomorphic but not diffeomorphic to $S^7$), and the non-orientable surfaces, with the property each one breaks. -->
 
-## PART VI : STRUCTURES WITH NON-COMPLEX COEFFICIENTS
+## PART VII : STRUCTURES WITH NON-COMPLEX COEFFICIENTS
 
 ## Booleans
 
@@ -5628,7 +5736,7 @@
 #### Element Representations
 
 <a href="articles_maths/dual-numbers-linear-representations.html">Dual-Numbers Linear Representations</a>
-<!-- representations of $\mathbb{C}^{\mathrm{dln}}$ and their classification; the spectral algebra and the Peirce decomposition as the special case without idempotents; nilpotent algebras where semisimple algebras appear in the rest of Part VI; Schur's lemma; the representation ring; the dual representation; the category of representations; comparison with the split complex case. -->
+<!-- representations of $\mathbb{C}^{\mathrm{dln}}$ and their classification; the spectral algebra and the Peirce decomposition as the special case without idempotents; nilpotent algebras where semisimple algebras appear in the rest of Part VII; Schur's lemma; the representation ring; the dual representation; the category of representations; comparison with the split complex case. -->
 
 #### Matrix Representations
 
@@ -6658,7 +6766,7 @@
 <a href="articles_maths/coda-mnr-the-split-form-and-the-passage-to-mnc.html">Coda: $M_n(\mathbb{R})$, the Split Form, and the Passage to $M_n(\mathbb{C})$</a>
 <!-- the three phenomena that exist only over $\mathbb{R}$: the two involution classes with fixed spaces $\operatorname{Sym}_n$ and $\mathfrak{sp}_n$ of equal dimension, the spectrum leaving the base field, and the indefinite trace form with no definite invariant companion; $M_n(\mathbb{R})$ as the split real form with diagonal Cartan of dimension $n$ and $M_m(\mathbb{H})$ as the other form for even $n$; a real-against-complex dictionary; what complexification does to the halves, the cone, the exponential and the two components; and the closing statement of the series. -->
 
-## PART VII : STRUCTURES WITH COMPLEX COEFFICIENTS
+## PART VIII : STRUCTURES WITH COMPLEX COEFFICIENTS
 
 ## Complex Numbers
 
@@ -6964,7 +7072,7 @@
 #### The Algebra and Its Basis
 
 <a href="articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a>
-<!-- the duo-complex algebra $\mathcal{D}$ with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ and relations $\Pi_{\mathrm{id}}^2=\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$, $\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}}$, $\Pi_{\mathrm{nil}}^2=0$; the element $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$, the product formula, the subspaces $0$, the lines and the plane, and the place of the category in Part VII. -->
+<!-- the duo-complex algebra $\mathcal{D}$ with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ and relations $\Pi_{\mathrm{id}}^2=\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$, $\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}}$, $\Pi_{\mathrm{nil}}^2=0$; the element $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$, the product formula, the subspaces $0$, the lines and the plane, and the place of the category in Part VIII. -->
 
 <a href="articles_maths/the-element-and-the-multiplication-of-the-duo-complex-algebra.html">The Element and the Multiplication of the Duo-Complex Algebra</a>
 <!-- the coefficients $Q_{\mathrm{id}},Q_{\mathrm{nil}}$; the powers $Q^n=Q_{\mathrm{id}}^{n-1}Q$ and $Q^2=Q_{\mathrm{id}}Q$; the multiplication table; $Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\Pi_{\mathrm{id}}+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\Pi_{\mathrm{nil}}$; the vanishing of $Q\Pi_{\mathrm{nil}}$. -->

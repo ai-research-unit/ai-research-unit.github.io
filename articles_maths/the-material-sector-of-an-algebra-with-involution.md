@@ -1,0 +1,92 @@
+# __The Material Sector of an Algebra with Involution__
+
+## Introduction
+
+An involution $\sigma$ of an algebra $A$ splits the underlying real vector space into its fixed and anti-fixed parts, $A^{+}$ and $A^{-}$. This article names the anti-fixed part the **material sector**, recalls the decomposition and the closure table for the commutator and the symmetrised product, and records the examples on which the rest of Material Theory is tested. The proofs of the decomposition and of the product inclusions belong to [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html); the article states the consequences used in the general series.
+
+**Conventions.** Throughout, $A$ is a finite-dimensional unital associative real algebra, $\sigma$ is an involution (a real-linear anti-automorphism with $\sigma^{2}=\mathrm{id}$), and $x^{\sigma}=\sigma(x)$. The commutator is $[x,y]=xy-yx$ and the symmetrised product is $x\bullet y=\tfrac12(xy+yx)$. The fixed space $A^{+}$ is the informational sector and the anti-fixed space $A^{-}$ is the material sector.
+
+## The Decomposition
+
+**Definition.** The **material sector** of $(A,\sigma)$ is
+$$
+A^{-}=\{x\in A:\sigma(x)=-x\},
+$$
+and the **informational sector** is
+$$
+A^{+}=\{x\in A:\sigma(x)=x\}.
+$$
+
+**Proposition (the eigenspace decomposition).** $A=A^{+}\oplus A^{-}$, and
+$$
+x=\tfrac12\bigl(x+\sigma(x)\bigr)+\tfrac12\bigl(x-\sigma(x)\bigr)
+$$
+with the first summand in $A^{+}$ and the second in $A^{-}$.
+
+*Proof.* The involution is linear and satisfies $\sigma^{2}=\mathrm{id}$, so its eigenvalues lie in $\{1,-1\}$; the displayed formula is the projection onto the two eigenspaces, and an element in both satisfies $x=-x$, hence $x=0$. $\square$
+
+The sector names are labels of the eigenspaces. No physical model, no matter and no dynamics is assumed by the definition. The letters $\mathbb B_\Phi$ and $\mathbb B_\Psi$ are reserved for the biquaternion instance; a general article writes $A^{-}$ and $A^{+}$.
+
+## The Product Split
+
+The product of two elements of $A$ does not in general remain in either sector. The commutator and the symmetrised product do, according to the following table.
+
+**Proposition (the closure table).** For all $x,y\in A$, with the signs read from $\sigma(x)=\pm x$ and $\sigma(y)=\pm y$,
+$$
+[A^{-},A^{-}]\subseteq A^{-},\qquad
+[A^{+},A^{+}]\subseteq A^{-},\qquad
+[A^{+},A^{-}]\subseteq A^{+},
+$$
+and
+$$
+A^{-}\bullet A^{-}\subseteq A^{+},\qquad
+A^{+}\bullet A^{+}\subseteq A^{+},\qquad
+A^{+}\bullet A^{-}\subseteq A^{-}.
+$$
+
+*Proof.* Since $\sigma$ is an anti-automorphism, $\sigma(xy)=\sigma(y)\sigma(x)$. If $\sigma(x)=\epsilon_x x$ and $\sigma(y)=\epsilon_y y$ with $\epsilon_x,\epsilon_y\in\{1,-1\}$, then
+$$
+\sigma(xy)=\epsilon_x\epsilon_y yx,\qquad
+\sigma(yx)=\epsilon_x\epsilon_y xy.
+$$
+Hence $\sigma(xy-yx)=\epsilon_x\epsilon_y(yx-xy)=-\epsilon_x\epsilon_y(xy-yx)$ and $\sigma(xy+yx)=\epsilon_x\epsilon_y(xy+yx)$. Reading the two equations for $(\epsilon_x,\epsilon_y)=(1,1),(1,-1),(-1,-1)$ gives the six inclusions. $\square$
+
+In particular $A^{-}$ is a Lie algebra for the commutator, and it is a Jordan algebra for no product unless the commutator vanishes. The full product $A^{-}\cdot A^{-}$ has, in general, non-zero components in both sectors.
+
+## The Examples
+
+**The quaternions.** Let $A=\mathbb H$ and let $\sigma$ be quaternion conjugation. Then $A^{+}=\mathbb R\,1$ and $A^{-}=\operatorname{Im}\mathbb H=\mathbb R i\oplus\mathbb R j\oplus\mathbb R k$, a three-dimensional real Lie algebra with $[i,j]=2k$ cyclically, isomorphic to $\mathfrak{su}(2)$. The quaternionic norm restricts to the positive definite form $q^{2}$ on $A^{-}$, so every non-zero element of $A^{-}$ is regular.
+
+**The split quaternions.** Let $A=\mathbb H_{\mathrm{spl}}\cong M_2(\mathbb R)$ with the symplectic involution $\sigma(X)=JX^{\mathsf T}J^{-1}$. Then $A^{-}=\mathfrak{sl}_2(\mathbb R)$, the norm restricts to the determinant form of signature $(1,2)$, and $A^{-}$ has non-zero isotropic elements.
+
+**The matrix algebras.** Let $A=M_n(\mathbb R)$ with $\sigma(X)=X^{\mathsf T}$. Then $A^{+}$ is the symmetric part and $A^{-}=\mathfrak{so}(n)$ is the antisymmetric part, a Lie algebra of dimension $n(n-1)/2$. With $\sigma(X)=SX^{\mathsf T}S^{-1}$ for a symmetric invertible $S$, $A^{-}$ is the Lie algebra $\mathfrak{so}(S)$ of the corresponding quadratic form; for $S=\operatorname{diag}(1,1,-1)$ and $n=3$ it is $\mathfrak{so}(2,1)$. With $A=M_n(\mathbb C)$ and $\sigma(X)=X^{*}$ the conjugate transpose, $A^{-}=\mathfrak{u}(n)$.
+
+**The biquaternion instance.** Let $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ and let $\sigma={}^{*}$ be the Hermitian conjugation. Then
+$$
+A^{-}=\mathbb B_\Phi=\{ip_0e_t+\vec p:p_0\in\mathbb R,\ \vec p\in\mathbb R^3\},\qquad
+A^{+}=\mathbb B_\Psi=\{te_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
+$$
+with real dimensions $4$ and $4$. The commutator Lie algebra $A^{-}$ is $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$; the product split and the central exchange by $i$ are in [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html) and [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The general series treats the biquaternion series as the instance [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
+
+## Idempotents and Nilpotents
+
+The sector $A^{-}$ contains no non-zero idempotent: if $x^{2}=x$ and $\sigma(x)=-x$, then $\sigma(x^{2})=\sigma(x)^{2}=x^{2}=x$, while also $\sigma(x^{2})=\sigma(x)=-x$, so $x=0$. Nilpotents, by contrast, may occur: for $A=M_2(\mathbb R)$ with the symplectic involution $\sigma(X)=JX^{\mathsf T}J^{-1}$, $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, the material sector is $A^{-}=\mathfrak{sl}_2(\mathbb R)$ and contains the non-zero square-zero matrix $\begin{pmatrix}0&1\\0&0\end{pmatrix}$. The Lie algebra $\mathfrak{so}(2,1)\cong\mathfrak{sl}_2(\mathbb R)$ also has ad-nilpotent elements, although its standard $3\times3$ matrix realization has no non-zero square-zero matrix. On the biquaternion material sector there are no non-zero square-zero elements either; that absence is a particular property of $\mathbb B_\Phi$ and is proved in the biquaternion series, not assumed here. The general question of which potency classes meet $A^{-}$ is treated in [Potency Classes and the Four Strata](potency-classes-and-the-four-strata.html) and [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html).
+
+## Summary
+
+For an algebra $A$ with involution $\sigma$, the material sector $A^{-}$ is the anti-fixed subspace; $A=A^{+}\oplus A^{-}$ and the decomposition is the $\pm1$ eigenspace decomposition of $\sigma$. The commutator closes on $A^{-}$ and on the mixed sector, and the symmetrised product closes according to the table. $A^{-}$ is not in general a subalgebra; it contains no non-zero idempotent and may contain nilpotents. The quaternions, split quaternions, matrix algebras and biquaternions are the standing examples.
+
+## Summary of Notation
+
+| symbol | meaning |
+| --- | --- |
+| $(A,\sigma)$ | finite-dimensional unital associative real algebra with involution |
+| $A^{+},A^{-}$ | informational and material sectors |
+| $[x,y],x\bullet y$ | commutator and symmetrised product |
+| $x^{\sigma}$ | $\sigma(x)$ |
+
+## Further Reading
+
+- [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html). The decomposition, the product inclusions and the unitary tangent space.
+- [The Self-Adjoint Part of an Algebra](the-self-adjoint-part-of-an-algebra.html). The informational sector and its Jordan structure.
+- [Reserved Letters Conventions](reserved-letters-conventions.html). The sector letters of the corpus.

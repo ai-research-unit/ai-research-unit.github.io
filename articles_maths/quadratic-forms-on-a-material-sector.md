@@ -1,0 +1,73 @@
+# __Quadratic Forms on a Material Sector__
+
+## Introduction
+
+The forms of the general theory are the restrictions to the material sector $A^{-}$ of the quadratic forms $N$ and $H$ carried by the algebra. This article defines the restrictions and their polar forms, describes the radical and the non-degeneracy of each, records the signature rules, and states the identities that hold when $N$ and $H$ are tied to the algebra's product. It introduces no third form: in the biquaternion instance the four forms of the algebra collapse on the material sector to $H$ and $N$ and their signs, and the general theory treats only the two independent quadratics.
+
+**Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution. $N$ is a non-degenerate quadratic form on $A$ and $H$ is a positive definite quadratic form on $A$. Their restrictions to $A^{-}$ are written $N^{-}$ and $H^{-}$; when no confusion is possible the superscript is omitted. The polar form of a quadratic form $q$ is $b_q(x,y)=\tfrac12(q(x+y)-q(x)-q(y))$.
+
+## Restrictions and Polar Forms
+
+**Definition.** The **material norm** and the **material definite form** are the restrictions
+$$
+N^{-}=N|_{A^{-}},\qquad H^{-}=H|_{A^{-}},
+$$
+with polar forms $b_{N^{-}}$ and $b_{H^{-}}$ obtained by restricting the polar forms of $N$ and $H$.
+
+**Proposition.** The polar form of a restriction is the restriction of the polar form: $b_{N^{-}}(x,y)=b_N(x,y)$ for $x,y\in A^{-}$, and similarly for $H$. If $2$ is invertible in $\mathbb R$, the quadratic map $q\mapsto b_q$ is a bijection between the quadratic forms on $A^{-}$ and the symmetric bilinear forms on $A^{-}$.
+
+*Proof.* The polarisation formula uses only the vector-space structure and the restriction, so it commutes with restriction; the bijection is [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html), §*The Polar Form*. $\square$
+
+**The radical.** The radical of $N^{-}$ is
+$$
+\operatorname{rad}(N^{-})=\{x\in A^{-}:b_N(x,y)=0\ \text{for all}\ y\in A^{-}\}=A^{-}\cap (A^{-})^{\perp_N}.
+$$
+$N^{-}$ is non-degenerate exactly when this intersection is zero. $H^{-}$ is non-degenerate because $H$ is positive definite. The radical of $N^{-}$ may be non-zero even when $N$ is non-degenerate on $A$: non-degeneracy of the ambient form does not pass to a subspace unless the subspace is non-degenerate for the polar form.
+
+**The orthogonality.** The $N$-orthogonal complement of $A^{-}$ in $A$ is $(A^{-})^{\perp_N}$; if $A^{-}$ is non-degenerate, then $A=A^{-}\oplus(A^{-})^{\perp_N}$. The complement need not be $A^{+}$ unless the involution is compatible with $N$ in the sense that $A^{+}$ and $A^{-}$ are $N$-orthogonal. In the biquaternion instance they are $N$-orthogonal.
+
+## Signatures and the Orthogonal Decomposition
+
+Let $m=\dim_{\mathbb R}A^{-}$ and let $r=\dim\operatorname{rad}(N^{-})$. By Sylvester's law of inertia, on a complement of the radical with an $N^{-}$-orthogonal basis,
+$$
+N^{-}(x)=\sum_{i=1}^{p}x_i^{2}-\sum_{j=1}^{q}x_j^{2},\qquad p+q=m-r,
+$$
+with $(p,q)$ the inertia of $N^{-}$. The signature is $p-q$. The definite form $H^{-}$ has inertia $(m,0)$. The orthogonal decomposition, the hyperbolic planes, the Witt index and the classification of the real forms are in [The Signature and the Orthogonal Decomposition](the-signature-and-the-orthogonal-decomposition.html).
+
+**The two forms together.** When both forms are non-degenerate, the operator $(H^{-})^{-1}N^{-}$ is $H^{-}$-self-adjoint, so the pair is simultaneously diagonalisable over $\mathbb R$ in an $H$-orthogonal basis; the single orthogonal decomposition is the one adapted to $H$. The general identities that recover coordinates from $H$ and $N$ hold only in the presence of a chosen decomposition of $A^{-}$ compatible with the algebra; the biquaternion identities $H(X)=p_0^{2}+|\vec p|^{2}$, $N(X)=-p_0^{2}+|\vec p|^{2}$ and $H\pm N=2|\vec p|^{2},2p_0^{2}$ are instances of that situation.
+
+## The Four Forms of the Biquaternion Instance
+
+On $A=\mathbb B$ and $\sigma={}^{*}$, the four forms of the algebra restrict to $A^{-}$ as
+$$
+H(X)=p_0^{2}+|\vec p|^{2},\qquad
+P(X)=-H(X),\qquad
+N(X)=-p_0^{2}+|\vec p|^{2},\qquad
+\mathrm{Kr}(X)=-N(X).
+$$
+Thus $P=-H$ and $\mathrm{Kr}=-N$ on the material sector. The general theory does not assume the existence of $P$ or $\mathrm{Kr}$: it starts with $N$ and $H$, and the collapse of the fourth form to $\pm N$ is a property of the biquaternion (and more generally of a quadratic algebra with a second involution). The general discussion of the Krein companion is [The Krein Form and the Fundamental Symmetry](the-krein-form-and-the-fundamental-symmetry.html).
+
+## Multiplicativity and Definiteness
+
+When $N$ is an algebra norm, it is multiplicative, $N(xy)=N(x)N(y)$, and its zero set on $A$ is the set of non-invertible elements. Its restriction $N^{-}$ is then the criterion of regularity used in the strata: $x\in A^{-}$ is regular exactly when $N^{-}(x)\neq0$. The definite form $H$ is not in general multiplicative; it carries the Euclidean topology and the norm but not the invertibility criterion. The separation of the two roles is stated in the lead and developed in [The Definite and Indefinite Forms of a Material Sector](the-definite-and-indefinite-forms-of-a-material-sector.html).
+
+## Summary
+
+The material forms are the restrictions $N^{-}=N|_{A^{-}}$ and $H^{-}=H|_{A^{-}}$ with their restricted polar forms. $H^{-}$ is positive definite and non-degenerate; $N^{-}$ may be degenerate, with radical $A^{-}\cap (A^{-})^{\perp_N}$. In an orthogonal basis $N^{-}$ has inertia $(p,q)$ and $H^{-}$ has inertia $(m,0)$. On the biquaternion material sector the four forms collapse to $H$, $P=-H$, $N$ and $\mathrm{Kr}=-N$; the general theory uses only the two independent quadratics $N$ and $H$.
+
+## Summary of Notation
+
+| symbol | meaning |
+| --- | --- |
+| $N^{-},H^{-}$ | restrictions of $N,H$ to $A^{-}$ |
+| $b_q$ | polar form of the quadratic form $q$ |
+| $\operatorname{rad}(N^{-})$ | radical of $N^{-}$ on $A^{-}$ |
+| $(p,q)$ | inertia of $N^{-}$ in an orthogonal basis |
+| $P,\mathrm{Kr}$ | the plain and Krein forms of the biquaternion instance |
+
+## Further Reading
+
+- [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html). Quadratic forms, polar forms, diagonalisation and Sylvester's law.
+- [Bilinear Forms](bilinear-forms.html). Bilinear forms, Gram matrices and radicals.
+- [The Indefinite Case and the Signature](the-indefinite-case-and-the-signature.html). Indefinite forms, signature and the biquaternion caution.
+- [The Definite and Indefinite Forms of a Material Sector](the-definite-and-indefinite-forms-of-a-material-sector.html). The pair $(H^{-},N^{-})$ and its sign table.

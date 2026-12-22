@@ -1,0 +1,70 @@
+# __The Commutator Lie Algebra of a Material Sector__
+
+## Introduction
+
+The material sector $A^{-}$ of an algebra with involution is closed under the commutator and therefore carries a real Lie algebra structure. This article records the bracket, the centre, the derived algebra, the ideals, the Killing form and the action of the informational sector by commutators, and lists the Lie algebras of the standard instances. The closure of the bracket is from [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html); the general Lie-theoretic vocabulary is [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html).
+
+**Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, and $[x,y]=xy-yx$ is the commutator. The Lie algebra of $A^{-}$ is written $\mathfrak g^-=(A^{-},[\ ,\ ])$. The adjoint operator is $\operatorname{ad}_x(y)=[x,y]$.
+
+## The Bracket and the Centre
+
+**Proposition (Lie algebra).** $A^{-}$ is closed under the commutator and $\mathfrak g^-$ is a real Lie algebra: the bracket is bilinear and alternating, and the Jacobi identity holds as a consequence of associativity of $A$.
+
+*Proof.* The closure is the inclusion $[A^{-},A^{-}]\subseteq A^{-}$ of the closure table. Bilinearity and alternation are immediate; the Jacobi identity is the usual computation in any associative algebra. $\square$
+
+**Proposition (centre).** The centre of $\mathfrak g^-$ is
+$$
+\mathfrak z(\mathfrak g^-)=A^{-}\cap Z(A)=\{x\in A^{-}:[x,y]=0\ \text{for all}\ y\in A^{-}\}.
+$$
+If $A$ is simple and $\sigma$ is nontrivial, the intersection is contained in the fixed scalars and is usually zero.
+
+*Proof.* The Lie centre is by definition the set of $x\in A^{-}$ that commute with every $y\in A^{-}$; this is $A^{-}\cap Z(A)$. $\square$
+
+**The derived algebra.** The derived algebra is $\mathfrak g^-{}^{(1)}=[A^{-},A^{-}]$, a Lie ideal of $\mathfrak g^-$. It is contained in $A^{-}$ and consists of the commutators. The lower central and derived series of $\mathfrak g^-$ are defined as usual; their termination is the solvability/nilpotency of the material Lie algebra. For $\mathbb H$ the bracket is the cross product on $\mathbb R^3$ and $\mathfrak g^-$ is semisimple; for the matrix algebra $M_n(\mathbb R)$ with transpose the derived algebra of $\mathfrak{so}(n)$ is $\mathfrak{so}(n)$ for $n\ge3$.
+
+**Ideals.** An ideal of $\mathfrak g^-$ is a subspace $\mathfrak i\subseteq A^{-}$ with $[A^{-},\mathfrak i]\subseteq\mathfrak i$. Since $A^{-}$ is not in general an associative subalgebra, an associative two-sided ideal of $A$ contained in $A^{-}$ is a Lie ideal, but not conversely. The classification of the ideals is the classification of the Lie algebra; no general claim is made here.
+
+## The Action of the Informational Sector
+
+By the closure table, $[A^{+},A^{-}]\subseteq A^{-}$. Hence $A^{+}$ acts on $A^{-}$ by derivations:
+$$
+D_a(x)=[a,x],\qquad a\in A^{+},\ x\in A^{-}.
+$$
+The map $a\mapsto D_a$ is a Lie algebra homomorphism from $A^{+}$ with its commutator bracket to $\mathfrak{gl}(A^{-})$; the kernel is $A^{+}\cap Z(A)$. In the biquaternion instance the informational sector acts by the two-sided action on the material sector and the decomposition into the central and the $\mathfrak{su}(2)$ parts.
+
+## The Killing Form
+
+The **Killing form** of $\mathfrak g^-$ is
+$$
+K(x,y)=\operatorname{tr}(\operatorname{ad}_x\circ\operatorname{ad}_y),\qquad x,y\in A^{-}.
+$$
+It is a symmetric invariant bilinear form: $K([x,y],z)=K(x,[y,z])$ for all $x,y,z\in A^{-}$. For a semisimple real Lie algebra it is non-degenerate by Cartan's criterion; its signature is an invariant of the real form. The Killing form is not one of the two quadratic forms $N$ and $H$ of Material Theory; it is a derived Lie-theoretic form, and the general series does not identify it with $N$ unless an instance has a specific identity.
+
+| material Lie algebra | $\dim$ | structure |
+|---|---:|---|
+| $\mathbb H$ with conjugation | 3 | $\mathfrak{su}(2)\cong\mathfrak{so}(3)$ |
+| $\mathbb H_{\mathrm{spl}}$ with split involution | 3 | $\mathfrak{sl}_2(\mathbb R)\cong\mathfrak{so}(2,1)$ |
+| $M_n(\mathbb R)$ with transpose | $n(n-1)/2$ | $\mathfrak{so}(n)$ |
+| $M_n(\mathbb C)$ with conjugate transpose | $n^{2}$ | $\mathfrak{u}(n)$ |
+| $\mathbb B$ with Hermitian conjugation | 4 | $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ |
+
+## Summary
+
+The material sector $A^{-}$ is a real Lie algebra for the commutator, called the commutator Lie algebra or material Lie algebra. Its centre is $A^{-}\cap Z(A)$; its derived algebra is $[A^{-},A^{-}]$; its ideals are the Lie ideals of the bracket. The informational sector acts on $A^{-}$ by derivations $D_a(x)=[a,x]$, and the Killing form is the invariant bilinear form $K(x,y)=\operatorname{tr}(\operatorname{ad}_x\operatorname{ad}_y)$. The instances are $\mathfrak{su}(2)$, $\mathfrak{sl}_2(\mathbb R)$, $\mathfrak{so}(n)$, $\mathfrak{u}(n)$ and $\mathfrak{u}(2)$.
+
+## Summary of Notation
+
+| symbol | meaning |
+| --- | --- |
+| $\mathfrak g^-$ | Lie algebra $(A^{-},[\ ,\ ])$ |
+| $\operatorname{ad}_x$ | $y\mapsto[x,y]$ |
+| $\mathfrak z(\mathfrak g^-)$ | Lie centre |
+| $\mathfrak g^-{}^{(1)}$ | derived algebra $[A^{-},A^{-}]$ |
+| $K$ | Killing form |
+
+## Further Reading
+
+- [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The decomposition and the bracket closure.
+- [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html). Lie algebras, ideals, solvability and semisimplicity.
+- [The Adjoint Action on a Material Sector](material-theory-representations-and-the-adjoint-action.html). The adjoint group and its orbits.
+- [Representations of the Material Lie Algebra](material-theory-representations-and-the-adjoint-action.html). Representations and weights.

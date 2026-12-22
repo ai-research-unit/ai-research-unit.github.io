@@ -168,10 +168,6 @@
 
 #### [Lie Groups](site_map/maths-lie-groups.html)
 
-#### [Probability and Ergodic Theory](site_map/maths-probability-and-ergodic-theory.html)
-
-#### [Information Theory](site_map/maths-information-theory.html)
-
 #### [Dynamical Systems](site_map/maths-dynamical-systems.html)
 
 #### [Fractal Analysis](site_map/maths-fractal-analysis.html)
@@ -194,7 +190,15 @@
 
 #### [Fractal Geometry](site_map/maths-fractal-geometry.html)
 
-### [PART V : CATALOGUES](maths.html#part-v-catalogues)
+### [PART V : INFORMATIONAL-MATERIAL THEORY](maths.html#part-v-informational-material-theory)
+
+#### [Probability and Ergodic Theory](site_map/maths-probability-and-ergodic-theory.html)
+
+#### [Informational Theory](site_map/maths-informational-theory.html)
+
+#### [Material Theory](site_map/maths-material-theory.html)
+
+### [PART VI : CATALOGUES](maths.html#part-vi-catalogues)
 
 #### [Catalogue of Algebra](site_map/maths-catalogue-of-algebra.html)
 
@@ -204,7 +208,7 @@
 
 #### [Catalogue of Geometry](site_map/maths-catalogue-of-geometry.html)
 
-### [PART VI : STRUCTURES WITH NON-COMPLEX COEFFICIENTS](maths.html#part-vi-structures-with-non-complex-coefficients)
+### [PART VII : STRUCTURES WITH NON-COMPLEX COEFFICIENTS](maths.html#part-vii-structures-with-non-complex-coefficients)
 
 #### [Booleans](site_map/maths-booleans.html)
 
@@ -234,7 +238,7 @@
 
 #### [The Matrix Algebras $M_n(\mathbb{R})$](site_map/maths-the-matrix-algebras-m-n-mathbb-r.html)
 
-### [PART VII : STRUCTURES WITH COMPLEX COEFFICIENTS](maths.html#part-vii-structures-with-complex-coefficients)
+### [PART VIII : STRUCTURES WITH COMPLEX COEFFICIENTS](maths.html#part-viii-structures-with-complex-coefficients)
 
 #### [Complex Numbers](site_map/maths-complex-numbers.html)
 
