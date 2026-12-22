@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead article of the Informational-Material Synthesis on Biquaternions series. It is the third series under the parent Informational-Material…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="informational-material-synthesis-on-biquaternions-the-two-sectors-comparison-and-relations"><strong>Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead article of the Informational-Material Synthesis on Biquaternions series. It is the third series under the parent <strong>Informational-Material Theory on Biquaternions</strong>, after the <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions</a> and the <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions</a>. The first treats the Hermitian sector $\mathbb{B}_\Psi$, the second the anti-Hermitian sector $\mathbb{B}_\Phi$. The synthesis treats the pair $(\mathbb{B}_\Psi,\mathbb{B}_\Phi)$ inside the single biquaternion algebra $\mathbb{B}$.</p>
+<p>The synthesis does not introduce a third slice. It compares the two existing sectors: the linear exchange by the central $i$, the restrictions and signs of the four forms, the shared spectral functions, the group actions that fix them, the two null cones, and the two maps that move between the sectors, $X\mapsto iX$ and $X\mapsto X^2$.</p>
+<p><strong>Boundary.</strong> This is pure mathematics. It uses the algebra, its involutions, its products, forms and norms, its subsets and its group actions. It does not assume a physical energy, mass, time, dynamics, probability interpretation, state or entropy. When the word “conservation” occurs, it names invariance under a named group action and nothing more.</p>
+<p><strong>Order of the eight.</strong> The series consists of this lead, six core comparison articles, a closing classification and an examples article:</p>
+<ol>
+<li><a href="synthesis-the-sector-exchange-by-the-central-i.html">The Sector Exchange by the Central $i$</a></li>
+<li><a href="synthesis-the-forms-and-norms-of-the-two-sectors.html">The Forms and Norms of the Two Sectors Compared</a></li>
+<li><a href="synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a></li>
+<li><a href="synthesis-one-identity-and-four-sector-invariants.html">One Identity and Four Sector Invariants</a></li>
+<li><a href="synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a></li>
+<li><a href="synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a></li>
+<li><a href="synthesis-what-transfers-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a></li>
+<li><a href="synthesis-examples-and-computed-tables.html">Examples and Computed Tables for the Two Sectors</a></li>
+</ol>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two sectors and their bases</td>
+<td><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a></td>
+</tr>
+<tr>
+<td>the four products, their forms and their halves</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+<tr>
+<td>the forms and conventions</td>
+<td><a href="product-and-form-conventions.html">Product and Form Conventions</a></td>
+</tr>
+<tr>
+<td>norms and unitary conventions</td>
+<td><a href="norm-and-unitary-conventions.html">Norm and Unitary Conventions</a></td>
+</tr>
+<tr>
+<td>the informational series</td>
+<td><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a></td>
+</tr>
+<tr>
+<td>the material series</td>
+<td><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-two-sectors">The Two Sectors</h2>
+<p>The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, central imaginary $i$, quaternion conjugation ${}^{\natural}$ and Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The two sectors are the fixed and anti-fixed spaces of ${}^{*}$:</p>
+<p>$$
+\mathbb{B}_\Psi=\{Q\in\mathbb{B}:Q^{*}=Q\}
+ =\{t e_t+i\vec s:t\in\mathbb{R},\ \vec s\in\mathbb{R}^3\},
+$$
+$$
+\mathbb{B}_\Phi=\{Q\in\mathbb{B}:Q^{*}=-Q\}
+ =\{i p_0e_t+\vec p:p_0\in\mathbb{R},\ \vec p\in\mathbb{R}^3\}.
+$$</p>
+<p>They are complementary real four-dimensional subspaces, $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$. The central $i$ maps one onto the other and satisfies $i^2=-\mathrm{id}$.</p>
+<h2 id="the-comparison-questions">The Comparison Questions</h2>
+<p>The six core articles answer six questions:</p>
+<ol>
+<li>What does multiplication by the central $i$ do to the two sectors, the star and the four forms?</li>
+<li>How do the four forms and their quadratic values restrict to each sector, and which signs appear?</li>
+<li>What are the spectrum and the two symmetric functions on each sector?</li>
+<li>Which functions are fixed by a $*$-unitary similarity, and how does one identity produce four sector invariants?</li>
+<li>How do $*$-unitary similarity and unit-norm congruence differ, and which functions does each preserve?</li>
+<li>How are the two null cones related, and how does the squaring map move from $\mathbb{B}_\Phi$ to $\mathbb{B}_\Psi$?</li>
+</ol>
+<p>The closing article classifies what transfers between the two series, and the examples article supplies explicit elements and computed tables.</p>
+<h2 id="limits">Limits</h2>
+<p>The synthesis compares algebraic structures in the biquaternion algebra. It defines no physical model, no spacetime, no energy, no mass, no dynamical law and no probability interpretation. It does not replace either of the two existing series; it cites them.</p>
+<h2 id="summary">Summary</h2>
+<p>The synthesis is the comparison series for the pair $(\mathbb{B}_\Psi,\mathbb{B}_\Phi)$ inside $\mathbb{B}$. It is placed as the third series under <strong>Informational-Material Theory on Biquaternions</strong> and introduces no third slice. Its core is the exchange $J=L_{ie_t}$, the restriction of the four forms, the spectral comparison, the invariant identity, the two group actions and the null-cone/squaring-map bridge.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>$\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Psi$</td>
+<td>Hermitian sector $\{t e_t+i\vec s\}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Phi$</td>
+<td>anti-Hermitian sector $\{ip_0e_t+\vec p\}$</td>
+</tr>
+<tr>
+<td>$J$</td>
+<td>multiplication by the central $i$, $J(X)=iX$</td>
+</tr>
+<tr>
+<td>$P,N,H,\mathrm{Kr}$</td>
+<td>the plain, quaternionic, Hermitian and Krein forms</td>
+</tr>
+<tr>
+<td>$B^2$</td>
+<td>$Q_x^2+Q_y^2+Q_z^2$</td>
+</tr>
+<tr>
+<td>$\mathrm{Ad}_U$</td>
+<td>$X\mapsto UXU^{*}$ for $UU^{*}=e_t$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_Q$</td>
+<td>$X\mapsto QXQ^{*}$ for $\lvert N(Q)\rvert=1$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The definitions and bases of the two sectors.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>. The four products and their trace forms.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>. The spectrum used in the synthesis.</li>
+<li><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>. The material side of the comparison.</li>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The informational side of the comparison.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

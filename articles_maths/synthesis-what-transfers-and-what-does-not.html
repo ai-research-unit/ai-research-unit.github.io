@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Transfers Between the Two Theories and What Does Not — Biquaternion Universe</title>
+  <meta name="description" content="The informational and material series use one algebra and two complementary slices. This closing article classifies the comparison: which statements hold…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-transfers-between-the-two-theories-and-what-does-not"><strong>What Transfers Between the Two Theories and What Does Not</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The informational and material series use one algebra and two complementary slices. This closing article classifies the comparison: which statements hold on both slices verbatim, which change a sign, and which structures exist on only one side. It is a summary of the synthesis and introduces no new object.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two sectors</td>
+<td><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a></td>
+</tr>
+<tr>
+<td>the forms and norms compared</td>
+<td><a href="synthesis-the-forms-and-norms-of-the-two-sectors.html">The Forms and Norms of the Two Sectors Compared</a></td>
+</tr>
+<tr>
+<td>the spectrum</td>
+<td><a href="synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a></td>
+</tr>
+<tr>
+<td>the invariant identity</td>
+<td><a href="synthesis-one-identity-and-four-sector-invariants.html">One Identity and Four Sector Invariants</a></td>
+</tr>
+<tr>
+<td>the two group actions</td>
+<td><a href="synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a></td>
+</tr>
+<tr>
+<td>the cones and the squaring map</td>
+<td><a href="synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="transfers-verbatim">Transfers Verbatim</h2>
+<p>The following statements are algebraic identities on $\mathbb{B}$ and hold on both sectors without a change of sign or hypothesis:</p>
+<ul>
+<li>the decomposition $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$ and the central exchange $J(\mathbb{B}_\Phi)=\mathbb{B}_\Psi$, $J(\mathbb{B}_\Psi)=\mathbb{B}_\Phi$, $J^2=-\mathrm{id}$;</li>
+<li>the characteristic quadratic $\eta^2-2Q_t\eta+N(Q)=0$ with roots $\eta_\pm=Q_t\pm iB$;</li>
+<li>the symmetric functions $\eta_++\eta_-=2\,\mathrm{Sc}\,Q$ and $\eta_+\eta_-=N(Q)$;</li>
+<li>the Cayley–Hamilton identity $Q^2-2(\mathrm{Sc}\,Q)Q+N(Q)e_t=0$;</li>
+<li>multiplicativity $N(AB)=N(A)N(B)$, and invertibility as $N(Q)\ne0$;</li>
+<li>the norm identity $N(\mathrm{Sd}_Q(X))=\lvert N(Q)\rvert^2N(X)$ for every congruence;</li>
+<li>the identity $2\,\mathrm{Sc}(UXU^{*})=2\,\mathrm{Sc}\,X$, $N(UXU^{*})=N(X)$ for $UU^{*}=e_t$;</li>
+<li>the pair of maps $J$ and $X\mapsto X^2$, with their degrees, signs and images as stated in the synthesis.</li>
+</ul>
+<h2 id="transfers-with-a-sign">Transfers with a Sign</h2>
+<p>The following change a sign or a type when the sectors are exchanged:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>on $\mathbb{B}_\Psi$</th>
+<th>on $\mathbb{B}_\Phi$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>plain form</td>
+<td>$P=H$</td>
+<td>$P=-H$</td>
+</tr>
+<tr>
+<td>Krein form</td>
+<td>$\mathrm{Kr}=N$</td>
+<td>$\mathrm{Kr}=-N$</td>
+</tr>
+<tr>
+<td>inertia of $N$</td>
+<td>$(1,3)$</td>
+<td>$(3,1)$</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>real, $t\mp\lvert\vec s\rvert$</td>
+<td>purely imaginary, $i(p_0\pm\lvert\vec p\rvert)$</td>
+</tr>
+<tr>
+<td>central exchange</td>
+<td>$N(JX)=-N(X)$</td>
+<td>$N(JX)=-N(X)$</td>
+</tr>
+<tr>
+<td>squaring image</td>
+<td>lies in $\mathbb{B}_\Psi$</td>
+<td>negative Lorentz cone in $\mathbb{B}_\Psi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The sign is not a symmetry of the algebra; it is the effect of the central factor $i$ and of the anti-Hermitian grading.</p>
+<h2 id="present-on-one-side">Present on One Side</h2>
+<p>The following structures exist on one sector and have no counterpart on the other:</p>
+<ul>
+<li><strong>Positive cone and order.</strong> $\mathbb{B}_\Psi$ carries the cone $C=\{t\ge\lvert\vec s\rvert\}$, an order unit and a state space. $\mathbb{B}_\Phi$ carries no such positive cone; the square of an anti-Hermitian element leaves the sector.</li>
+<li><strong>States and entropy.</strong> The informational series defines positive Hermitian states and their entropy on $\mathbb{B}_\Psi$. There is no corresponding state or entropy on $\mathbb{B}_\Phi$ in this corpus.</li>
+<li><strong>Non-zero idempotents.</strong> $\mathbb{B}_\Psi$ has rank-one Hermitian idempotents $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$ and the material null cone is their imaginary-scaled set. $\mathbb{B}_\Phi$ has no non-zero idempotent: if $X^2=X$ and $X^{*}=-X$, then $X=-X$ and $X=0$.</li>
+<li><strong>Non-zero square-zero elements.</strong> Neither slice has a non-zero square-zero element; the pure nilpotent stratum of the full algebra meets each slice only at $0$.</li>
+<li><strong>Commutator Lie algebra.</strong> $\mathbb{B}_\Phi$ is closed under the commutator and is the real Lie algebra $\mathfrak{u}(2)$; $\mathbb{B}_\Psi$ is not closed under the commutator. The plain symmetrized product closes on $\mathbb{B}_\Psi$ (Jordan structure) and not on $\mathbb{B}_\Phi$.</li>
+<li><strong>The forms on each side.</strong> Both sectors have the definite form $H$; only $\mathbb{B}_\Psi$ has $P$ positive definite and $N$ with a positive cone. The material sector has the indefinite $N$ of inertia $(3,1)$ and the Krein form $-N$.</li>
+</ul>
+<h2 id="does-not-transfer">Does Not Transfer</h2>
+<p>No physical conservation law, no dynamics, no Hamiltonian, no spacetime metric and no probability interpretation transfers between the two series. The synthesis states algebraic invariance under named group actions only. The names <em>energy</em>, <em>mass</em>, <em>information</em> and <em>normalization</em> occur in the physics corpus, not as definitions in the pure synthesis.</p>
+<h2 id="limits">Limits</h2>
+<p>The article is a classification of algebraic transfers. It states no physical hypothesis and no physical conservation theorem.</p>
+<h2 id="summary">Summary</h2>
+<p>The algebra, the characteristic quadratic, the norm identities and the invariant identity transfer verbatim to both sectors. The plain and Krein forms, the inertia of $N$ and the type of the spectrum change sign or type across the sectors. The positive cone, states, entropy and non-zero idempotents exist only on the Hermitian side, while the commutator Lie algebra and the indefinite material form belong to the anti-Hermitian side. Physical conservation laws and dynamics do not transfer.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_\Psi,\mathbb{B}_\Phi$</td>
+<td>the two sectors</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>the positive cone in $\mathbb{B}_\Psi$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>quaternionic norm</td>
+</tr>
+<tr>
+<td>$\mathrm{Ad}_U,\mathrm{Sd}_Q$</td>
+<td>similarity and congruence</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="synthesis-the-forms-and-norms-of-the-two-sectors.html">The Forms and Norms of the Two Sectors Compared</a>. The sign table in full.</li>
+<li><a href="synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>. The spectral comparison.</li>
+<li><a href="synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>. The cone bridge and the idempotents.</li>
+<li><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>. The material series.</li>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The informational series.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spectrum and the Symmetric Functions on the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="For every element of the biquaternion algebra the spectrum is the root set of one quadratic polynomial. Its two coefficients are the scalar part and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spectrum-and-the-symmetric-functions-on-the-two-sectors"><strong>The Spectrum and the Symmetric Functions on the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For every element $Q$ of the biquaternion algebra the spectrum is the root set of one quadratic polynomial. Its two coefficients are the scalar part and the quaternionic norm. This article compares the polynomial and its roots on the Hermitian and anti-Hermitian sectors; the sectors differ in whether the root set lies on the real or the imaginary axis.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the characteristic quadratic and its roots</td>
+<td><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the spectrum of a biquaternion</td>
+<td><a href="comparison-of-spectral-theory.html">Comparison of Spectral Theory</a></td>
+</tr>
+<tr>
+<td>norms and invertibility</td>
+<td><a href="comparison-of-norms-and-invertibility.html">Comparison of Norms and Invertibility</a></td>
+</tr>
+<tr>
+<td>the norm of the quaternionic product</td>
+<td><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-characteristic-quadratic">The Characteristic Quadratic</h2>
+<p>Write $Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ and put $B^2=Q_x^2+Q_y^2+Q_z^2$. The characteristic quadratic is</p>
+<p>$$
+p_Q(\eta)=\eta^2-2Q_t\eta+N(Q),
+$$</p>
+<p>where $N(Q)=Q_t^2+B^2$ is the quaternionic norm. Let $B$ be a square root of $B^2$. The roots are</p>
+<p>$$
+\eta_\pm=Q_t\pm iB.
+$$</p>
+<p>They satisfy</p>
+<p>$$
+\eta_++\eta_-=2Q_t=2\,\mathrm{Sc}\,Q,\qquad
+\eta_+\eta_-=N(Q).
+$$</p>
+<p>Thus the two symmetric functions of the spectrum are the doubled scalar part and the quaternionic norm. The scalar part is additive; the norm is multiplicative.</p>
+<h2 id="the-spectrum-on-math10">The Spectrum on $\mathbb{B}_\Psi$</h2>
+<p>For $Q=t e_t+i\vec s\in\mathbb{B}_\Psi$ with $t\in\mathbb{R}$ and $\vec s\in\mathbb{R}^3$, one has $Q_t=t$ and $B^2=-\lvert\vec s\rvert^2$. Choose $B=i\lvert\vec s\rvert$. Then</p>
+<p>$$
+\eta_\pm=t\pm i(i\lvert\vec s\rvert)=t\mp\lvert\vec s\rvert\in\mathbb{R}.
+$$</p>
+<p>So the spectrum of a Hermitian element is real. It is a double root exactly when $\vec s=0$, and $0$ is an eigenvalue exactly when $N(Q)=t^2-\lvert\vec s\rvert^2=0$. An element of $\mathbb{B}_\Psi$ is invertible exactly when $t^2\ne\lvert\vec s\rvert^2$.</p>
+<h2 id="the-spectrum-on-math23">The Spectrum on $\mathbb{B}_\Phi$</h2>
+<p>For $Q=ip_0e_t+\vec p\in\mathbb{B}_\Phi$ with $p_0\in\mathbb{R}$ and $\vec p\in\mathbb{R}^3$, one has $Q_t=ip_0$ and $B^2=\lvert\vec p\rvert^2$. Choose $B=\lvert\vec p\rvert$. Then</p>
+<p>$$
+\eta_\pm=ip_0\pm i\lvert\vec p\rvert=i(p_0\pm\lvert\vec p\rvert)\in i\mathbb{R}.
+$$</p>
+<p>So the spectrum of an anti-Hermitian element is purely imaginary. It is a double root exactly when $\vec p=0$, and $0$ is an eigenvalue exactly when $N(Q)=-p_0^2+\lvert\vec p\rvert^2=0$. An element of $\mathbb{B}_\Phi$ is invertible exactly when $p_0^2\ne\lvert\vec p\rvert^2$.</p>
+<h2 id="the-shared-functions">The Shared Functions</h2>
+<p>The two functions</p>
+<p>$$
+Q\longmapsto 2\,\mathrm{Sc}\,Q,\qquad
+Q\longmapsto N(Q)=Q_t^2+B^2
+$$</p>
+<p>are defined on the whole algebra and restrict to both sectors. On $\mathbb{B}_\Psi$ they are the sum and product of two real roots; on $\mathbb{B}_\Phi$ they are the sum and product of two purely imaginary roots.</p>
+<p>The Cayley–Hamilton identity reads</p>
+<p>$$
+Q^2-2(\mathrm{Sc}\,Q)Q+N(Q)e_t=0
+$$</p>
+<p>on the whole algebra and on each sector. It is the algebraic source of the two spectral functions.</p>
+<h2 id="limits">Limits</h2>
+<p>The spectrum is the algebraic eigenvalue spectrum of a biquaternion. It is not a physical frequency, energy or mass; the article uses no physical interpretation and no probability measurement.</p>
+<h2 id="summary">Summary</h2>
+<p>On both sectors the characteristic quadratic is $\eta^2-2Q_t\eta+N(Q)=0$ with roots $\eta_\pm=Q_t\pm iB$, sum $2\,\mathrm{Sc}\,Q$ and product $N(Q)$. On $\mathbb{B}_\Psi$ the roots are real, $t\mp\lvert\vec s\rvert$; on $\mathbb{B}_\Phi$ they are purely imaginary, $i(p_0\pm\lvert\vec p\rvert)$. The double root locus is the scalar axis on $\mathbb{B}_\Psi$ and the scalar line on $\mathbb{B}_\Phi$; the zero eigenvalue locus is the respective null cone.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Q=Q_te_t+\vec Q$</td>
+<td>general element</td>
+</tr>
+<tr>
+<td>$B^2$</td>
+<td>$Q_x^2+Q_y^2+Q_z^2$</td>
+</tr>
+<tr>
+<td>$p_Q(\eta)$</td>
+<td>characteristic quadratic</td>
+</tr>
+<tr>
+<td>$\eta_\pm$</td>
+<td>its two roots</td>
+</tr>
+<tr>
+<td>$N(Q)$</td>
+<td>quaternionic norm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>. The polynomial, roots and discriminant.</li>
+<li><a href="comparison-of-spectral-theory.html">Comparison of Spectral Theory</a>. The comparison of spectral notions across the algebras.</li>
+<li><a href="comparison-of-norms-and-invertibility.html">Comparison of Norms and Invertibility</a>. The norm and its zero set.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The two sectors.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

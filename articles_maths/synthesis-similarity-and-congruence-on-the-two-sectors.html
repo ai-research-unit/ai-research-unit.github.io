@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Similarity and Congruence on the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="Two group actions on the biquaternion algebra are often mentioned together: the -unitary similarity with, and the unit-norm congruence with. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="similarity-and-congruence-on-the-two-sectors"><strong>Similarity and Congruence on the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Two group actions on the biquaternion algebra are often mentioned together: the $*$-unitary similarity $X\mapsto UXU^{*}$ with $UU^{*}=e_t$, and the unit-norm congruence $X\mapsto QXQ^{*}$ with $\lvert N(Q)\rvert=1$. This article compares them: their groups, the functions each preserves, their intersection and their different behavior on the two sectors.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the congruence group and orbits</td>
+<td><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a></td>
+</tr>
+<tr>
+<td>norms and unitary conventions</td>
+<td><a href="norm-and-unitary-conventions.html">Norm and Unitary Conventions</a></td>
+</tr>
+<tr>
+<td>the two sectors</td>
+<td><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a></td>
+</tr>
+<tr>
+<td>the four forms</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+<tr>
+<td>the norm and its multiplicativity</td>
+<td><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-two-actions">The Two Actions</h2>
+<p><strong>$*$-unitary similarity.</strong> For $U\in\mathbb{B}$ with $UU^{*}=e_t$, put</p>
+<p>$$
+\mathrm{Ad}_U(X)=UXU^{*}.
+$$</p>
+<p>Since $U^{*}=U^{-1}$, this is a similarity and a $*$-automorphism. It maps each sector to itself, preserves the spectrum, and fixes $2\,\mathrm{Sc}\,X$ and $N(X)$ as proved in the invariants article.</p>
+<p><strong>Unit-norm congruence.</strong> For $Q\in\mathbb{B}$ with $\lvert N(Q)\rvert=1$, put</p>
+<p>$$
+\mathrm{Sd}_Q(X)=QXQ^{*}.
+$$</p>
+<p>For every $Q\in\mathbb{B}$ and $X\in\mathbb{B}$,</p>
+<p>$$
+(\mathrm{Sd}_Q(X))^{*}=QX^{*}Q^{*}.
+$$</p>
+<p>On $X\in\mathbb{B}_\Phi$ this equals $-QXQ^{*}$, so $\mathrm{Sd}_Q$ preserves $\mathbb{B}_\Phi$; on $X\in\mathbb{B}_\Psi$ it equals $QXQ^{*}$, so it preserves $\mathbb{B}_\Psi$. The norm transforms by</p>
+<p>$$
+N(\mathrm{Sd}_Q(X))=N(Q)N(X)N(Q^{*})=\lvert N(Q)\rvert^2N(X).
+$$</p>
+<p>Thus $N$ is preserved exactly for $\lvert N(Q)\rvert=1$. The group $G=\{Q:\lvert N(Q)\rvert=1\}$ contains the central scalars $e^{i\theta}e_t$, which act trivially; on $\mathbb{B}_\Phi$ its effective action is the proper orthochronous orthogonal action of the quadratic $N$, and on $\mathbb{B}_\Psi$ it is the corresponding congruence action of the Hermitian form.</p>
+<h2 id="the-intersection">The Intersection</h2>
+<p>The two actions coincide exactly when $U^{*}=U^{-1}$:</p>
+<p>$$
+\mathrm{Ad}_U(X)=UXU^{*}=UXU^{-1}=\mathrm{Sd}_U(X).
+$$</p>
+<p>If $UU^{*}=e_t$, then $\lvert N(U)\rvert=1$, so the $*$-unitary similarities form a subgroup of the unit-norm congruences. Conversely, a unit-norm $Q$ satisfies $Q^{*}=Q^{-1}$ exactly when $Q^{*}Q=e_t$, so the intersection is the $*$-unitary group.</p>
+<h2 id="which-functions-each-preserves">Which Functions Each Preserves</h2>
+<p>The following table records the functions fixed by each action:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>function</th>
+<th>$\mathrm{Ad}_U$, $UU^{*}=e_t$</th>
+<th>$\mathrm{Sd}_Q$, $\lvert N(Q)\rvert=1$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>star ${}^{*}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}$</td>
+<td>yes</td>
+<td>in general no</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>yes</td>
+<td>in general no</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>yes</td>
+<td>in general no</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>no in general</td>
+<td>no in general</td>
+</tr>
+</tbody>
+</table></div>
+<p>The preservation of $\mathrm{Kr}$ by $\mathrm{Sd}_Q$ follows from the restriction rule: $\mathrm{Kr}=N$ on $\mathbb{B}_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb{B}_\Phi$, and $\mathrm{Sd}_Q$ preserves each sector and $N$. The table is the reason the two actions are not interchangeable. A congruence can move the scalar part, $H$ and the spectrum while preserving the norm; a $*$-unitary similarity fixes the scalar part, $H$, $\mathrm{Kr}$ and the spectrum.</p>
+<h2 id="orbits-and-frames">Orbits and Frames</h2>
+<p>On $\mathbb{B}_\Phi$, with $X=ip_0e_t+\vec p$ and $N(X)=-p_0^2+\lvert\vec p\rvert^2$, the congruence group $G$ leaves each level set of $N$ invariant. The non-zero orbits are the two sheets of the timelike hyperboloids, the one spacelike hyperboloid and the two non-zero null sheets; the origin is fixed. On $\mathbb{B}_\Psi$, the $*$-unitary similarities are unitary conjugations in the matrix image. They preserve the trace $2\,\mathrm{Sc}$, the norm and the spectrum. The larger congruence group with $\lvert N(Q)\rvert=1$ need not preserve the trace: it moves the scalar part.</p>
+<h2 id="the-null-parameter-degeneration">The Null-Parameter Degeneration</h2>
+<p>A congruence with $N(Q)\ne0$ is invertible. If $Q\ne0$ and $N(Q)=0$, then $Q$ is a zero divisor of rank one in the matrix image, and $\mathrm{Sd}_Q$ has rank at most one as a complex-linear map; it collapses the cone and its image is small. This degeneration is a property of the larger congruence group and not of the $*$-unitary subgroup, whose elements have $\lvert N(U)\rvert=1$.</p>
+<h2 id="limits">Limits</h2>
+<p>The article compares two algebraic group actions. It assumes no physical change of frame, no physical transformation group and no probability interpretation.</p>
+<h2 id="summary">Summary</h2>
+<p>The $*$-unitary similarity $\mathrm{Ad}_U$ with $UU^{*}=e_t$ is the subfamily of the unit-norm congruence $\mathrm{Sd}_Q$ with $\lvert N(Q)\rvert=1$ satisfying $U^{*}=U^{-1}$. Both preserve the star, the two sectors, $N$, and $\mathrm{Kr}$; $\mathrm{Ad}_U$ preserves $2\,\mathrm{Sc}$, $H$ and the spectrum in general, while $\mathrm{Sd}_Q$ need not. The congruence group has the non-zero orbits of the level sets of $N$ on $\mathbb{B}_\Phi$ and degenerates at non-zero null parameters.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{Ad}_U$</td>
+<td>$X\mapsto UXU^{*}$ for $UU^{*}=e_t$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_Q$</td>
+<td>$X\mapsto QXQ^{*}$ for $\lvert N(Q)\rvert=1$</td>
+</tr>
+<tr>
+<td>$G$</td>
+<td>$\{Q\in\mathbb{B}:\lvert N(Q)\rvert=1\}$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>quaternionic norm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>. The congruence action and its orbits.</li>
+<li><a href="norm-and-unitary-conventions.html">Norm and Unitary Conventions</a>. $*$-unitary elements and norm conventions.</li>
+<li><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>. Multiplicativity of $N$.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The sectors preserved by both actions.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Identity and Four Sector Invariants — Biquaternion Universe</title>
+  <meta name="description" content="A single algebraic identity — invariance of the scalar part and the quaternionic norm under a -unitary similarity — has four readings, one for each of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-identity-and-four-sector-invariants"><strong>One Identity and Four Sector Invariants</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A single algebraic identity — invariance of the scalar part and the quaternionic norm under a $*$-unitary similarity — has four readings, one for each of the two functions on each of the two sectors. This article states the identity and its proof in the pure algebra. It uses the word <em>conservation</em> only as the name of the pattern “fixed by a named group action”; it proves no physical conservation law.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the norm and its multiplicativity</td>
+<td><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a></td>
+</tr>
+<tr>
+<td>norms and unitary conventions</td>
+<td><a href="norm-and-unitary-conventions.html">Norm and Unitary Conventions</a></td>
+</tr>
+<tr>
+<td>the two sectors</td>
+<td><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a></td>
+</tr>
+<tr>
+<td>the four forms</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+<tr>
+<td>the informational series</td>
+<td><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a></td>
+</tr>
+<tr>
+<td>the material series</td>
+<td><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-identity">The Identity</h2>
+<p>Let $U\in\mathbb{B}$ satisfy $UU^{*}=e_t$. Since $\mathbb{B}$ is finite-dimensional, a right inverse is a two-sided inverse: $U^{*}U=e_t$. For every $X\in\mathbb{B}$,</p>
+<p>$$
+2\,\mathrm{Sc}(UXU^{*})=2\,\mathrm{Sc}(X),
+\qquad
+N(UXU^{*})=N(X).
+$$</p>
+<p><strong>Proof of the first identity.</strong> The scalar part is cyclic, $\mathrm{Sc}(AB)=\mathrm{Sc}(BA)$, and $U^{*}U=e_t$:</p>
+<p>$$
+2\,\mathrm{Sc}(UXU^{*})
+=2\,\mathrm{Sc}(XU^{*}U)
+=2\,\mathrm{Sc}(X).
+$$</p>
+<p><strong>Proof of the second identity.</strong> The quaternionic norm is multiplicative, $N(AB)=N(A)N(B)$, and $N(U^{*})=\overline{N(U)}$. From $UU^{*}=e_t$ we get $\lvert N(U)\rvert^2=1$, hence</p>
+<p>$$
+N(UXU^{*})=N(U)N(X)N(U^{*})=N(X).
+$$</p>
+<p>The map $\mathrm{Ad}_U(X)=UXU^{*}$ is a $*$-automorphism and a similarity. It preserves the star and therefore both sectors; it also preserves the spectrum, and hence its sum and product.</p>
+<h2 id="the-four-sector-readings">The Four Sector Readings</h2>
+<p>The identity gives two functions on each of the two sectors:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>function</th>
+<th>pure-mathematics reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_\Psi$</td>
+<td>$2\,\mathrm{Sc}$</td>
+<td>doubled scalar part; additive and fixed by $\mathrm{Ad}_U$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Psi$</td>
+<td>$N$</td>
+<td>quaternionic norm; multiplicative and fixed by $\mathrm{Ad}_U$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Phi$</td>
+<td>$2\,\mathrm{Sc}$</td>
+<td>doubled scalar part; its scalar coordinate is $ip_0$ and is fixed by $\mathrm{Ad}_U$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Phi$</td>
+<td>$N$</td>
+<td>quaternionic norm with inertia $(3,1)$, fixed by $\mathrm{Ad}_U$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Equivalently, the one identity $U^{*}U=e_t$ fixes the two symmetric functions of the characteristic quadratic on both sectors. The word <em>conservation law</em> may be used for any one of these rows only after the group action $\mathrm{Ad}_U$ and the fixed function have been named. Nothing physical is asserted by the table.</p>
+<h2 id="the-relation-to-the-two-forms">The Relation to the Two Forms</h2>
+<p>On $\mathbb{B}_\Psi$, $2\,\mathrm{Sc}$ is the scalar coordinate $t$ duplicated, and $N$ is the Lorentz quadratic $t^2-\lvert\vec s\rvert^2$. On $\mathbb{B}_\Phi$, $2\,\mathrm{Sc}$ is $2ip_0$ and $N$ is $-p_0^2+\lvert\vec p\rvert^2$. The identity says that the same two algebraic functions — the additive scalar coordinate and the multiplicative norm — are the two invariant readings on each sector. The central $i$ exchanges the sectors and negates $N$ and the imaginary scalar coordinate, which is the sign relation of the exchange article.</p>
+<h2 id="the-group-and-its-limits">The Group and Its Limits</h2>
+<p>The condition $UU^{*}=e_t$ defines a group under multiplication. Its elements preserve both the star and the norm. The identity $\mathrm{Ad}_U$ preserves the four quantities above but does not preserve every function of the coordinates; it is a subfamily of the larger unit-norm congruence group treated in the similarity article.</p>
+<h2 id="limits">Limits</h2>
+<p>The article proves an algebraic invariance statement. It assumes no physical action, no dynamical law, no Noether theorem and no physical conservation law. “Conservation” is only a name for invariance under the named group $\{U:UU^{*}=e_t\}$.</p>
+<h2 id="summary">Summary</h2>
+<p>For $UU^{*}=e_t$ in the finite-dimensional algebra $\mathbb{B}$, one has $U^{*}U=e_t$ and $\mathrm{Ad}_U(X)=UXU^{*}$ fixes $2\,\mathrm{Sc}\,X$ and $N(X)$ for every $X$. On the two sectors this gives four invariant readings: the scalar coordinate and the norm on each sector. The statement is pure algebra; the physical interpretation is not part of this series.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{Ad}_U$</td>
+<td>$X\mapsto UXU^{*}$</td>
+</tr>
+<tr>
+<td>$U^{*}U=UU^{*}=e_t$</td>
+<td>$*$-unitarity</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}$</td>
+<td>doubled scalar part</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>quaternionic norm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>. Multiplicativity and level sets of $N$.</li>
+<li><a href="norm-and-unitary-conventions.html">Norm and Unitary Conventions</a>. The unitary group and its conventions.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>. The two symmetric functions.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The sectors on which the four readings live.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

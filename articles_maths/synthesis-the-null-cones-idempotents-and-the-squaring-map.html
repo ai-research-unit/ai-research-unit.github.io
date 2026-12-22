@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Null Cones, the Idempotents and the Squaring Map — Biquaternion Universe</title>
+  <meta name="description" content="The two sectors meet at their null cones. The central carries one cone to the other, and the squaring map carries the whole material sector into the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-null-cones-the-idempotents-and-the-squaring-map"><strong>The Null Cones, the Idempotents and the Squaring Map</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The two sectors meet at their null cones. The central $i$ carries one cone to the other, and the squaring map carries the whole material sector into the Hermitian sector. This article relates the material null cone to the rank-one Hermitian idempotents and compares the image of the squaring map with the informational null cone and positive cone.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the topology of the zero-divisor cone</td>
+<td><a href="the-topology-of-the-zero-divisor-cone.html">The Topology of the Zero-Divisor Cone</a></td>
+</tr>
+<tr>
+<td>the carriers and the zero-divisor cone</td>
+<td><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a></td>
+</tr>
+<tr>
+<td>the four strata</td>
+<td><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a></td>
+</tr>
+<tr>
+<td>the squaring map and its fibres</td>
+<td><a href="material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map and the Level Sets of $N$ in the Material Sector</a></td>
+</tr>
+<tr>
+<td>the characteristic quadratic</td>
+<td><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the four forms</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-null-cones">The Null Cones</h2>
+<p>On $\mathbb{B}_\Psi$ the null set of $N$ is</p>
+<p>$$
+\mathcal{N}_\Psi=\{Q\in\mathbb{B}_\Psi:Q\ne0,\ N(Q)=0\}=\{t e_t+i\vec s:t\ne0,\ t^2=\lvert\vec s\rvert^2\},
+$$</p>
+<p>the two-sheeted light cone. On $\mathbb{B}_\Phi$ the corresponding set is</p>
+<p>$$
+\mathcal{N}_\Phi=\{X\in\mathbb{B}_\Phi:X\ne0,\ N(X)=0\}=\{ip_0e_t+\vec p:p_0^2=\lvert\vec p\rvert^2\},
+$$</p>
+<p>the material null cone. Both have real dimension three, two sheets and the origin as apex; their closures include $0$.</p>
+<h2 id="the-material-cone-and-the-rank-one-idempotents">The Material Cone and the Rank-One Idempotents</h2>
+<p>Let $X\in\mathcal{N}_\Phi$, so $p_0=\pm\lvert\vec p\rvert$. Write $\vec n=\vec p/\lvert\vec p\rvert\in S^2$ when $\vec p\ne0$, and define</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12\bigl(e_t-i\vec n\bigr).
+$$</p>
+<p>Since $(i\vec n)^2=e_t$, this element is a Hermitian idempotent of rank one. For $p_0\ne0$,</p>
+<p>$$
+X=2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n)
+=ip_0e_t+p_0\vec n.
+$$</p>
+<p>Thus</p>
+<p>$$
+\mathcal{N}_\Phi=\{2ip_0\,\tilde\Pi_{\mathrm{id},--}(\vec n):p_0\in\mathbb{R}^{\times},\ \vec n\in S^2\}/\!\sim,
+$$</p>
+<p>where the equivalence identifies $(p_0,\vec n)$ with $(-p_0,-\vec n)$; the two sheets are $p_0&gt;0$ and $p_0&lt;0$. Under the central $i$,</p>
+<p>$$
+J(X)=iX=-2p_0\,\tilde\Pi_{\mathrm{id},--}(\vec n),
+$$</p>
+<p>which is a real multiple of a rank-one Hermitian idempotent. This is the precise sense in which the central $i$ carries the material null cone onto the cone over the rank-one idempotents in $\mathbb{B}_\Psi$.</p>
+<h2 id="the-squaring-map">The Squaring Map</h2>
+<p>For $X=ip_0e_t+\vec p\in\mathbb{B}_\Phi$,</p>
+<p>$$
+X^2=-(p_0^2+\lvert\vec p\rvert^2)e_t+2ip_0\vec p\in\mathbb{B}_\Psi.
+$$</p>
+<p>Hence the squaring map $X\mapsto X^2$ sends $\mathbb{B}_\Phi$ into $\mathbb{B}_\Psi$. The norm is multiplicative:</p>
+<p>$$
+N(X^2)=N(X)^2.
+$$</p>
+<p>The image of the squaring map is the cone</p>
+<p>$$
+\mathbb{B}_\Phi^2=\{S=-ae_t+i\vec b\in\mathbb{B}_\Psi:a\ge0,\ \lvert\vec b\rvert\le a\}
+=\{S\in\mathbb{B}_\Psi:t\le0,\ N(S)\ge0\}.
+$$</p>
+<p>This is the negative of the positive cone $C=\{t\ge\lvert\vec s\rvert\}$ of $\mathbb{B}_\Psi$, with the same boundary $\mathcal{N}_\Psi$ and apex $0$.</p>
+<h2 id="fibres-and-the-singular-set">Fibres and the Singular Set</h2>
+<p>For $S=-ae_t+i\vec b$ in the image:</p>
+<ul>
+<li>if $\vec b\ne0$, the fibre over $S$ consists of the solutions of $p_0^2$ of $z^2-az+\tfrac14\lvert\vec b\rvert^2=0$ with the two signs of $p_0$ and $\vec p=\vec b/(2p_0)$; it has four points for $\lvert\vec b\rvert&lt;a$ and two points for $\lvert\vec b\rvert=a$;</li>
+<li>if $\vec b=0$ and $a&gt;0$, the fibre is the sphere $\lvert\vec p\rvert=\sqrt a$ together with the two points $\pm\sqrt a\,ie_t$;</li>
+<li>the fibre of $0$ is $\{0\}$.</li>
+</ul>
+<p>At $X\in\mathbb{B}_\Phi$ the differential of $X\mapsto X^2$ is $d(X^2)_X(H)=XH+HX$. Its determinant in the real coordinates $(p_0,p_x,p_y,p_z)$ is</p>
+<p>$$
+\det d(X^2)_X=-16\,N(X)\,p_0^2.
+$$</p>
+<p>Hence the critical set is the union of the null cone and the vector carrier $\mathfrak{k}=\{p_0=0\}=\mathbb{R}^3$. Off this set the squaring map is a local diffeomorphism onto its image; on the null cone and the carrier it drops rank. The image cone and its boundary meet the informational positive cone along the common null cone.</p>
+<h2 id="the-two-maps-compared">The Two Maps Compared</h2>
+<p>The two maps between the sectors have different algebraic characters:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>map</th>
+<th>degree</th>
+<th>action on $N$</th>
+<th>image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J(X)=iX$</td>
+<td>linear</td>
+<td>$N(JX)=-N(X)$</td>
+<td>all of $\mathbb{B}_\Psi$</td>
+</tr>
+<tr>
+<td>$X\mapsto X^2$</td>
+<td>quadratic</td>
+<td>$N(X^2)=N(X)^2$</td>
+<td>the negative Lorentz cone $-\!C$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The linear exchange reverses the sign of the norm and is invertible; the squaring map preserves the sign of the squared norm and is not invertible, with branching on the null cone and the vector carrier. Both maps carry the material null cone into the informational null cone.</p>
+<h2 id="limits">Limits</h2>
+<p>The article treats the null cones, idempotents and squaring map as algebraic sets and maps. It uses no physical light cone, no dynamics, no state and no probability interpretation.</p>
+<h2 id="summary">Summary</h2>
+<p>The material null cone is exactly the set of imaginary multiples of rank-one Hermitian idempotents, $X=2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$, modulo the sign identification. The squaring map sends $\mathbb{B}_\Phi$ onto the negative Lorentz cone $\{t\le0,\ N\ge0\}$ in $\mathbb{B}_\Psi$, with $N(X^2)=N(X)^2$; its critical set is the union of the null cone and the vector carrier. The central $i$ gives a linear invertible exchange with $N(JX)=-N(X)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{N}_\Psi,\mathcal{N}_\Phi$</td>
+<td>the two null cones</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},--}(\vec n)$</td>
+<td>$\tfrac12(e_t-i\vec n)$, rank-one Hermitian idempotent</td>
+</tr>
+<tr>
+<td>$\mathfrak{k}$</td>
+<td>the vector carrier $\{p_0=0\}$</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>the positive cone $\{t\ge\lvert\vec s\rvert\}$ in $\mathbb{B}_\Psi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>. The cone parametrization and annihilators.</li>
+<li><a href="material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map and the Level Sets of $N$ in the Material Sector</a>. The image, fibres and differential.</li>
+<li><a href="the-topology-of-the-zero-divisor-cone.html">The Topology of the Zero-Divisor Cone</a>. The topology of the ambient cone.</li>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>. The strata and the idempotent identity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sector Exchange by the Central \(i\) — Biquaternion Universe</title>
+  <meta name="description" content="Multiplication by the central imaginary is the simplest map that moves between the two sectors. This article states its properties, the coordinate…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-sector-exchange-by-the-central-i"><strong>The Sector Exchange by the Central (i)</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Multiplication by the central imaginary $i$ is the simplest map that moves between the two sectors. This article states its properties, the coordinate dictionary it induces and its action on the scalar part and the four forms.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two sectors and their bases</td>
+<td><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a></td>
+</tr>
+<tr>
+<td>the algebra and the central imaginary</td>
+<td><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a></td>
+</tr>
+<tr>
+<td>the four forms and their halves</td>
+<td><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a></td>
+</tr>
+<tr>
+<td>the forms and conventions</td>
+<td><a href="product-and-form-conventions.html">Product and Form Conventions</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-map-and-its-square">The Map and Its Square</h2>
+<p>Let $J(X)=iX$, equivalently $J=L_{ie_t}$. Since $i$ is central and $i^2=-1$,</p>
+<p>$$
+J(\mathbb{B}_\Phi)=\mathbb{B}_\Psi,\qquad
+J(\mathbb{B}_\Psi)=\mathbb{B}_\Phi,\qquad
+J^2=-\mathrm{id}.
+$$</p>
+<p>Thus $J$ is an invertible real-linear (indeed complex-linear) map with $J^{-1}=-J$. It is multiplication by the unit central element $ie_t$, so it is an algebra automorphism of $\mathbb{B}$.</p>
+<p>For the star, using $\bar{i}=-i$ and ${}^{*}=\bar{\cdot}\circ{}^{\natural}$,</p>
+<p>$$
+(JX)^{*}=(iX)^{*}=-iX^{*}=-J(X^{*}).
+$$</p>
+<p>Hence $J$ exchanges the fixed and anti-fixed spaces of ${}^{*}$: if $X^{*}=X$, then $(JX)^{*}=-JX$; if $X^{*}=-X$, then $(JX)^{*}=JX$.</p>
+<h2 id="the-coordinate-dictionary">The Coordinate Dictionary</h2>
+<p>Write $X=ip_0e_t+\vec p\in\mathbb{B}_\Phi$, with $p_0\in\mathbb{R}$ and $\vec p\in\mathbb{R}^3$. Then</p>
+<p>$$
+J(X)=i(ip_0e_t+\vec p)=-p_0e_t+i\vec p\in\mathbb{B}_\Psi,
+$$</p>
+<p>so the coordinate dictionary is</p>
+<p>$$
+(p_0,\vec p)\longmapsto (t,\vec s)=(-p_0,\vec p).
+$$</p>
+<p>Conversely, for $X=t e_t+i\vec s\in\mathbb{B}_\Psi$,</p>
+<p>$$
+J(X)=it e_t-\vec s\in\mathbb{B}_\Phi,
+$$</p>
+<p>which sends $(t,\vec s)$ to $(p_0,\vec p)=(t,-\vec s)$ in the convention $X=ip_0e_t+\vec p$.</p>
+<h2 id="action-on-the-scalar-part-and-the-forms">Action on the Scalar Part and the Forms</h2>
+<p>The scalar part is real-linear. From $J(X)=-p_0e_t+i\vec p$,</p>
+<p>$$
+\mathrm{Sc}(JX)=-p_0,
+\qquad
+2\,\mathrm{Sc}(JX)=-2p_0.
+$$</p>
+<p>For the four quadratic values, with $P=H$ on $\mathbb{B}_\Psi$ and $P=-H$ on $\mathbb{B}_\Phi$, and with $N$ the quaternionic norm:</p>
+<p>$$
+H(JX)=H(X),\qquad
+\mathrm{Kr}(JX)=\mathrm{Kr}(X),\qquad
+P(JX)=-P(X),\qquad
+N(JX)=-N(X).
+$$</p>
+<p>The signs come from the central factor: $H$ and $\mathrm{Kr}$ are insensitive to it, while $P$ and $N$ are quadratic in a complex-linear slot and change sign under $i^2=-1$. The map $J$ preserves the null sets of $N$ and of $\mathrm{Kr}$, while it interchanges the positive and negative values of $P$ and $N$.</p>
+<p>On the polarizations the same computation gives, for $X_1,X_2\in\mathbb{B}$,</p>
+<p>$$
+H(JX_1,JX_2)=H(X_1,X_2),\quad
+\mathrm{Kr}(JX_1,JX_2)=\mathrm{Kr}(X_1,X_2),
+$$
+$$
+P(JX_1,JX_2)=-P(X_1,X_2),\quad
+N(JX_1,JX_2)=-N(X_1,X_2).
+$$</p>
+<h2 id="the-exchange-on-the-centre">The Exchange on the Centre</h2>
+<p>On the centre $\mathbb{B}_C=\mathbb{R}e_t\oplus\mathbb{R}ie_t$, write $z=t+i p_0$ with $t,p_0\in\mathbb{R}$. The map $J$ is multiplication by $i$ on this plane, hence the quarter turn $z\mapsto iz$; its fourth power is the identity and its square is the antipodal map.</p>
+<h2 id="limits">Limits</h2>
+<p>The article treats the exchange as an algebraic map of the two sectors. It introduces no physical time, energy or frame, and no probability interpretation.</p>
+<h2 id="summary">Summary</h2>
+<p>The map $J=L_{ie_t}$ satisfies $J(\mathbb{B}_\Phi)=\mathbb{B}_\Psi$, $J(\mathbb{B}_\Psi)=\mathbb{B}_\Phi$, $J^2=-\mathrm{id}$ and $(JX)^{*}=-J(X^{*})$. In coordinates it sends $(p_0,\vec p)$ to $(t,\vec s)=(-p_0,\vec p)$. On the four forms it preserves $H$ and $\mathrm{Kr}$ and negates $P$ and $N$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J$</td>
+<td>multiplication by $i$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Psi,\mathbb{B}_\Phi$</td>
+<td>the two sectors</td>
+</tr>
+<tr>
+<td>$P,N,H,\mathrm{Kr}$</td>
+<td>the four forms</td>
+</tr>
+<tr>
+<td>$(t,\vec s)$, $(p_0,\vec p)$</td>
+<td>coordinates on $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>. The two sectors and the star.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>. The four forms.</li>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>. The algebra and the central imaginary.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
