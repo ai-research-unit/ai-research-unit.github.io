@@ -8470,6 +8470,34 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <a href="articles_maths/material-theory-representations-and-the-adjoint-action.html">Representations, Weights and the Adjoint Action of the Material Lie Algebra</a>
 <!-- $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$; the adjoint action $[X,Y]=2\vec p\times\vec q$; the weights $+1,-1,0$; the spin-one carrier. -->
+#### Informational-Material Synthesis on Biquaternions
+
+<a href="articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations</a>
+<!-- lead: the pair $\mathbb B_\Psi,\mathbb B_\Phi$ inside $\mathbb B$; the exchange $J=L_{ie_t}$; forms, spectra, invariants, group actions, null cones and maps between the sectors; no physics. -->
+
+<a href="articles_maths/synthesis-the-sector-exchange-by-the-central-i.html">The Sector Exchange by the Central $i$</a>
+<!-- $J(X)=iX$; $J^2=-\mathrm{id}$; the exchange of the sectors; $(JX)^*=-JX^*$; the coordinate dictionary; $H$ and $\mathrm{Kr}$ preserved, $P$ and $N$ negated. -->
+
+<a href="articles_maths/synthesis-the-forms-and-norms-of-the-two-sectors.html">The Forms and Norms of the Two Sectors Compared</a>
+<!-- the restriction table of $P,N,H,\mathrm{Kr}$; $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$; $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$; inertias, null cones and the positive cone. -->
+
+<a href="articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>
+<!-- the characteristic quadratic and roots; real spectrum on $\mathbb B_\Psi$, purely imaginary on $\mathbb B_\Phi$; $2\,\mathrm{Sc}$ and $N$ as sum and product; Cayley–Hamilton. -->
+
+<a href="articles_maths/synthesis-one-identity-and-four-sector-invariants.html">One Identity and Four Sector Invariants</a>
+<!-- $UU^*=e_t$; $\mathrm{Ad}_U$ fixes $2\,\mathrm{Sc}$ and $N$; four sector readings; proof from cyclicity and multiplicativity; conservation named as invariance under the action. -->
+
+<a href="articles_maths/synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>
+<!-- $\mathrm{Ad}_U$ against $\mathrm{Sd}_Q$; $N(\mathrm{Sd}_Q X)=\lvert N(Q)\rvert^2N(X)$; the intersection $U^*=U^{-1}$; functions preserved; orbits and the null-parameter degeneration. -->
+
+<a href="articles_maths/synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
+<!-- the material null cone as $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$; the squaring map into $\mathbb B_\Psi$; $N(X^2)=N(X)^2$; image, fibres, critical set and the two maps compared. -->
+
+<a href="articles_maths/synthesis-what-transfers-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
+<!-- the closing classification: identities transferring verbatim, signs reversed, structures present on one sector only, and statements that do not transfer. -->
+
+<a href="articles_maths/synthesis-examples-and-computed-tables.html">Examples and Computed Tables for the Two Sectors</a>
+<!-- six representative elements; tables of $P,N,H,\mathrm{Kr}$ and of the spectrum; the exchange, the square and a congruence check. -->
 <div id="matrix-algebras-c"></div>
 
 ## The Matrix Algebras $M_n(\mathbb{C})$

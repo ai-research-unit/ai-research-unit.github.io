@@ -25,7 +25,7 @@ This is the lead article of the Informational Theory on Biquaternions series. It
 $$
 \mathbb B_\Psi=\{Q\in\mathbb B:Q^*=Q\}=\{t e_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
 $$
-the fixed space of Hermitian conjugation, is also named the **informational sector**. The name is the sector convention of *Reserved Letters Conventions*: the glyph $\Psi$ labels the sector in $\mathbb B_\Psi$ and in $\tilde Q_\Psi$. The complementary anti-Hermitian subspace $\mathbb B_\Phi=\{Q\in\mathbb B:Q^*=-Q\}$ is the material sector, treated in [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). Throughout this series the two phrases *Hermitian subspace* and *informational sector* denote the same object.
+the fixed space of Hermitian conjugation, is also named the **informational sector**. The name is the sector convention of *Reserved Letters Conventions*: the glyph $\Psi$ labels the sector in $\mathbb B_\Psi$ and in $\tilde Q_\Psi$. The complementary anti-Hermitian subspace $\mathbb B_\Phi=\{Q\in\mathbb B:Q^*=-Q\}$ is the material sector, treated in [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The comparison series is [Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html), the third series under the same parent. Throughout this series the two phrases *Hermitian subspace* and *informational sector* denote the same object.
 
 The convention of the algebra is that of *The Plain Bilinear Product* and *The Biquaternion Algebra as a JB-Algebra*. Thus
 $$
