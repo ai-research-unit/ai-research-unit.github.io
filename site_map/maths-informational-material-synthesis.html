@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informational-Material Synthesis — Biquaternion Universe</title>
+  <meta name="description" content="Informational-Material Synthesis: The Two Sectors and Their Comparison">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body class="menu">
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="informational-material-synthesis">Informational-Material Synthesis</h1>
+
+
+<h3 id="the-two-sectors">The Two Sectors</h3>
+<p><a href="../articles_maths/informational-material-synthesis-the-two-sectors-and-their-comparison.html">Informational-Material Synthesis: The Two Sectors and Their Comparison</a></p>
+<p><a href="../articles_maths/the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a></p>
+<p><a href="../articles_maths/the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a></p>
+<h3 id="forms-and-norms-compared">Forms and Norms Compared</h3>
+<p><a href="../articles_maths/the-forms-and-norms-of-the-two-sectors-compared.html">The Forms and Norms of the Two Sectors Compared</a></p>
+<p><a href="../articles_maths/the-inertias-and-signatures-of-the-two-sectors.html">The Inertias and Signatures of the Two Sectors</a></p>
+<p><a href="../articles_maths/the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a></p>
+<h3 id="spectrum-invariants-and-the-one-identity">Spectrum, Invariants and the One Identity</h3>
+<p><a href="../articles_maths/the-spectrum-and-symmetric-functions-on-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a></p>
+<p><a href="../articles_maths/the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a></p>
+<p><a href="../articles_maths/the-discriminant-on-the-two-sectors.html">The Discriminant on the Two Sectors</a></p>
+<h3 id="similarity-and-congruence">Similarity and Congruence</h3>
+<p><a href="../articles_maths/unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a></p>
+<p><a href="../articles_maths/the-orbits-of-the-two-actions-on-the-two-sectors.html">The Orbits of the Two Actions on the Two Sectors</a></p>
+<h3 id="cones-idempotents-and-squaring">Cones, Idempotents and Squaring</h3>
+<p><a href="../articles_maths/the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a></p>
+<p><a href="../articles_maths/the-null-cones-of-the-two-sectors.html">The Null Cones of the Two Sectors</a></p>
+<p><a href="../articles_maths/the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a></p>
+<p><a href="../articles_maths/the-idempotents-of-the-informational-sector-and-the-material-null-cone.html">The Idempotents of the Informational Sector and the Material Null Cone</a></p>
+<h3 id="transfer-and-limits">Transfer and Limits</h3>
+<p><a href="../articles_maths/what-transfers-between-the-two-sector-theories.html">What Transfers Between the Two Sector Theories</a></p>
+<h3 id="instances-and-examples">Instances and Examples</h3>
+<p><a href="../articles_maths/the-two-sectors-of-the-matrix-algebras.html">The Two Sectors of the Matrix Algebras</a></p>
+<p><a href="../articles_maths/the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html">The Two Sectors of the Quaternion and Split-Quaternion Algebras</a></p>
+<p><a href="../articles_maths/the-biquaternion-sectors-as-an-instance-of-the-synthesis.html">The Biquaternion Sectors as an Instance of the Synthesis</a></p>
+<p><a href="../articles_maths/examples-and-computed-tables-for-the-two-sectors.html">Examples and Computed Tables for the Two Sectors</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Squaring Map Between the Sectors — Biquaternion Universe</title>
+  <meta name="description" content="The squaring map sends the material sector into the informational sector, because the square of an anti-fixed element is fixed. It is the second bridge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-squaring-map-between-the-sectors"><strong>The Squaring Map Between the Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The squaring map $S(x)=x^{2}$ sends the material sector $A^{-}$ into the informational sector $A^{+}$, because the square of an anti-fixed element is fixed. It is the second bridge between the sectors, beside the linear exchange: $S$ is quadratic, is even, has the norm identity $N(Sx)=N(x)^{2}$, has image in $-C_+$, and maps the material null cone into the informational null cone away from its kernel. This article states its elementary properties, its derivative and critical set, the structure of its fibres, and the computations in the quaternion, split-quaternion, matrix and biquaternion instances. The single-sector squaring map and its singularities are <a href="the-squaring-map-and-its-singularities.html">The Squaring Map and Its Singularities</a>; the biquaternion fibres are <a href="the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>; the idempotent correspondence is <a href="the-idempotents-of-the-informational-sector-and-the-material-null-cone.html">The Idempotents of the Informational Sector and the Material Null Cone</a>.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite. The squaring map is $S:A^{-}\to A^{+}$, $S(x)=x^{2}$. The positive cone is $C_+=\{\sum a\sigma(a)\}\subseteq A^{+}$. Hypothesis (N-mult) is named where the norm identity is used.</p>
+<h2 id="elementary-properties">Elementary Properties</h2>
+<p><strong>Proposition (well-defined, even, homogeneous).</strong> For $x\in A^{-}$, $\sigma(x^{2})=(\sigma x)^{2}=x^{2}$, so $S(x)\in A^{+}$. The map $S$ is even: $S(-x)=S(x)$. For real $\lambda$, $S(\lambda x)=\lambda^{2}S(x)$. It is not additive and not linear. Its image is closed under multiplication by non-negative real scalars; $0\in S(A^{-})$ and $S^{-1}(0)$ is the set of square-zero elements of $A^{-}$.</p>
+<p><em>Proof.</em> $\sigma(x^{2})=(\sigma x)^{2}=(-x)^{2}=x^{2}$; evenness from $(-x)^{2}=x^{2}$; homogeneity from associativity; a quadratic map is not additive in general (the cross term $xh+hx$ is its polar form); $S(\lambda x)=\lambda^{2}S(x)$ shows closure under non-negative scaling; $S(0)=0$. $\square$</p>
+<p><strong>Proposition (the image lies in $-C_+$).</strong> For every $x\in A^{-}$, $S(x)\in-C_+$. In particular, if $C_+$ is pointed, $S(x)\in C_+\cap(-C_+)$ implies $S(x)=0$.</p>
+<p><em>Proof.</em> With $a=-x\in A^{-}$ one has $a\sigma(a)=(-x)x=-x^{2}$, so $x^{2}=-a\sigma(a)\in-C_+$. Pointedness gives the last statement. $\square$</p>
+<p><strong>Proposition (the norm identity).</strong> Assume (N-mult). Then for $x\in A^{-}$,
+$$
+N\bigl(S(x)\bigr)=N(x)^{2}.
+$$
+In particular, if $N$ is real-valued then $N(Sx)\ge0$. If $x\in\mathcal N^{-}$ and $x^{2}\ne0$, then $S(x)\in\mathcal N^{+}$; if $x\in\mathcal N^{-}$ and $x^{2}=0$, then $x$ is a non-zero nilpotent of $A^{-}$ and $S(x)=0$.</p>
+<p><em>Proof.</em> Multiplicativity applied to $x^{2}$; the rest follows from the zero sets. $\square$</p>
+<p><strong>Proposition (square roots commute).</strong> If $x^{2}=y$ then $x$ commutes with $y$.</p>
+<p><em>Proof.</em> $xy=x x^{2}=x^{3}=x^{2}x=yx$. $\square$</p>
+<p><strong>Corollary (the fibre inside a level set and a centraliser).</strong> Fix $y\in A^{+}$ and let $N$ be multiplicative. Every $x\in S^{-1}(y)$ lies in $A^{-}$, in the centraliser of $y$, and satisfies $N(x)^{2}=N(y)$. In particular, if $y$ is not in the image of $N(\cdot)^{2}$, the fibre is empty.</p>
+<p><em>Proof.</em> The first two assertions are the previous two propositions; the third is the norm identity. $\square$</p>
+<h2 id="the-derivative-the-critical-set-and-the-fibres">The Derivative, the Critical Set and the Fibres</h2>
+<p><strong>Proposition (derivative).</strong> The map $S$ is a polynomial map, hence smooth. Its derivative at $x\in A^{-}$ in the direction $h\in A^{-}$ is
+$$
+dS_{x}(h)=xh+hx\in A^{+}.
+$$
+Its kernel is
+$$
+\ker dS_{x}=\{h\in A^{-}:xh+hx=0\},
+$$
+the space of material elements anticommuting with $x$. Since $S$ is homogeneous of degree two, $dS_{x}(x)=2x^{2}=2S(x)$, and $dS_{0}=0$.</p>
+<p><em>Proof.</em> Expand $(x+th)^{2}=x^{2}+t(xh+hx)+t^{2}h^{2}$; the coefficient of $t$ is the derivative. The rest is immediate. $\square$</p>
+<p><strong>Definition.</strong> The <strong>critical set</strong> of $S$ is the set of $x\in A^{-}$ at which the rank of $dS_{x}$ is less than $\min(\dim A^{-},\dim A^{+})$. The <strong>image cone</strong> is $S(A^{-})$.</p>
+<p><strong>Proposition (the biquaternion and quaternion critical sets).</strong>
+- For $A=\mathbb H$, $A^{-}=\operatorname{Im}\mathbb H$, $S(x)=-|x|^{2}\in\mathbb R$: the derivative $dS_{x}(h)=-2\langle x,h\rangle$ has rank $1$ for $x\ne0$ and rank $0$ at $x=0$; the critical set is $\{0\}$; the image is $\mathbb R_{\le0}=-C_+$; the fibre over $-a$ ($a&gt;0$) is the sphere $|x|=\sqrt a$.
+- For $A=\mathbb B$, $A^{-}=\mathbb B_\Phi$, $A^{+}=\mathbb B_\Psi$: the image is the negative Lorentz cone $-C_+=\{t e_t+i\vec s:t\le-|\vec s|\}$; the critical set is $\{N=0\}\cup\{p_0=0\}$, the union of the null cone and the vector carrier, and $\det dS_{X}=-16\,N(X)\,p_0^{2}$ in real coordinates $(p_0,p_x,p_y,p_z)$. Over $S=-a e_t+i\vec b$ with $\vec b\ne0$ the fibre has four points for $|\vec b|&lt;a$ and two points for $|\vec b|=a$; over $-a e_t$ with $a&gt;0$ it is the sphere $|\vec p|=\sqrt a$ together with the two points $\pm\sqrt a\,i e_t$; over $0$ it is $\{0\}$. The details are in <a href="synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>.</p>
+<p><em>Proof.</em> The quaternion computation is immediate from $xh+hx=-2\langle x,h\rangle$. For the biquaternion statement use <a href="the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a> and <a href="the-squaring-map-and-its-singularities.html">The Squaring Map and Its Singularities</a>. $\square$</p>
+<p><strong>The split quaternion squaring map.</strong> For $A=M_2(\mathbb R)$ with the symplectic involution, $A^{-}=\mathfrak{sl}_2(\mathbb R)$ and $x^{2}=-\det(x)I\in\mathbb R I$. The image is $\mathbb R I$ (since $\det$ is indefinite), $S$ has rank $1$ at $x\ne0$, the critical set is $\{0\}$, and the fibre over $cI$ is the level set $\{\det x=-c\}$, a hyperboloid (one or two sheets according to the sign) or the nilpotent cone at $c=0$.</p>
+<p><strong>The matrix squaring map.</strong> For $A=M_n(\mathbb R)$ with the transpose and $A^{-}=\mathfrak{so}(n)$, every $X\in A^{-}$ satisfies $X^{\mathsf T}=-X$, hence $X^{2}=-X^{\mathsf T}X$, which is symmetric and negative semidefinite. The image is contained in the cone of negative semidefinite symmetric matrices; for $n=2$ it is the ray $\mathbb R_{\le0}I$, and for $n\ge3$ it is a proper subset of the cone. The general statement is that $S(X)=X^{2}$ has derivative $dS_{X}(H)=XH+HX$ and image in the negative semidefinite symmetric cone.</p>
+<h2 id="the-comparison-with-the-exchange">The Comparison with the Exchange</h2>
+<p>The exchange $J$ and the squaring map $S$ are the two general bridges from one sector to the other:
+- $J$ is real-linear, degree one; for a central exchange $N(Jx)=N(j)N(x)$ with $N(j)=\pm1$; it exchanges the level sets with the same or opposite sign and the null cones with each other when $N(j)\ne0$; it maps the reduced polynomial by $\tau\mapsto j\tau$, $\nu\mapsto-\nu$, $\Delta\mapsto-\Delta$ when $j$ is central with $j^{2}=-1$.
+- $S$ is quadratic, degree two; $N(Sx)=N(x)^{2}$; it maps $A^{-}$ into $-C_+$ and the material null cone into the informational null cone away from the nilpotents; it does not map $A^{+}$ back to $A^{-}$.
+The two maps are not determined by one another: the exchange exists only when $\dim A^{+}=\dim A^{-}$ (or a central $j$ exists), while the squaring map exists for every algebra with an involution, and may be degenerate or have image in a lower-dimensional cone. In the biquaternion instance both exist and the exchange does not commute with $S$: for the central exchange with $j^{2}=-1$ one has $S(Jx)=(jx)^{2}=j^{2}x^{2}=-S(x)$, that is $S\circ J=-S$.</p>
+<p><em>Proof of the covariance.</em> For central $j$ with $j^{2}=-1$, $(jx)^{2}=j^{2}x^{2}=-S(x)$. $\square$</p>
+<h2 id="the-fibres-and-the-idempotents">The Fibres and the Idempotents</h2>
+<p><strong>Proposition (the scalar fibre and the idempotents).</strong> Let $x\in A^{-}$ have reduced polynomial with $\nu(x)=0$ and central anti-fixed non-zero $\tau(x)$. Then $x^{2}=\tau(x)x$ and $e=x/\tau(x)\in A^{+}$ is an idempotent. Conversely, for a non-trivial idempotent $e$ of $A^{+}$ and a central anti-fixed $\lambda\ne0$, the element $u=\lambda e\in A^{-}$ satisfies $u^{2}=\lambda u$ and $S(u)=\lambda^{2}e=\lambda u$.</p>
+<p><em>Proof.</em> $x^{2}=\tau(x)x$ from $\nu(x)=0$; $e^{2}=e$; $(\lambda e)^{2}=\lambda^{2}e$. $\square$</p>
+<p>The detailed correspondence is <a href="the-idempotents-of-the-informational-sector-and-the-material-null-cone.html">The Idempotents of the Informational Sector and the Material Null Cone</a>; in the biquaternion instance the rank-one idempotents parametrise the material null cone.</p>
+<p><strong>Fibres in the biquaternion instance.</strong> Within the material sector, $S(\mathbb B_\Phi)=-C\subseteq\mathbb B_\Psi$. The fibre over the origin is $\{0\}$; the fibre over a point $-a e_t+i\vec b$ of $-C$ with $\vec b\ne0$ has four points in the interior ($|\vec b|&lt;a$) and two points on the boundary ($|\vec b|=a$); the fibre over the scalar point $-a e_t$, $a&gt;0$, is the sphere $|\vec p|=\sqrt a$ together with the two points $\pm\sqrt a\,i e_t$. The critical set is $\{N=0\}\cup\{p_0=0\}$; off it the map is a local diffeomorphism onto its image. The detailed computation is <a href="the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a> and the sector formulation is <a href="synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>The squaring map $S:A^{-}\to A^{+}$, $S(x)=x^{2}$, is even and homogeneous of degree two, has derivative $dS_{x}(h)=xh+hx$, satisfies $N(Sx)=N(x)^{2}$ when $N$ is multiplicative, and has image in $-C_+$. It carries the material null cone into the informational null cone away from the non-zero nilpotents, and every square root commutes with the square. Its critical set, fibres and image cone are computed in the quaternion (ray $-C_+$, sphere fibres), split-quaternion (scalar line, level sets of $\det$), matrix and biquaternion (negative Lorentz cone, sphere and point fibres, critical set $\mathcal N^{-}\cup\{p_0=0\}$) instances. The squaring map exists for every algebra, while the exchange requires the dimension equality or a central $j$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S(x)=x^{2}$</td>
+<td>squaring map $A^{-}\to A^{+}$</td>
+</tr>
+<tr>
+<td>$dS_{x}(h)=xh+hx$</td>
+<td>derivative at $x$</td>
+</tr>
+<tr>
+<td>$\ker dS_{x}$</td>
+<td>material elements anticommuting with $x$</td>
+</tr>
+<tr>
+<td>$S^{-1}(y)$</td>
+<td>fibre over $y\in A^{+}$</td>
+</tr>
+<tr>
+<td>$-C_+$</td>
+<td>negative of the positive cone</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-squaring-map-and-its-singularities.html">The Squaring Map and Its Singularities</a>. The single-sector squaring map.</li>
+<li><a href="the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>. The biquaternion fibres and critical set.</li>
+<li><a href="the-idempotents-of-the-informational-sector-and-the-material-null-cone.html">The Idempotents of the Informational Sector and the Material Null Cone</a>. The idempotent correspondence.</li>
+<li><a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The containment $S(A^{-})\subseteq-C_+$.</li>
+<li><a href="the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>. The linear bridge between the sectors.</li>
+<li><a href="the-null-cones-of-the-two-sectors.html">The Null Cones of the Two Sectors</a>. The action of $S$ on the cones.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

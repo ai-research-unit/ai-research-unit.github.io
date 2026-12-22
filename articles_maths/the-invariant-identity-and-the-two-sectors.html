@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Invariant Identity and the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="For in the unitary group the similarity is an algebra automorphism commuting with that preserves every cyclic linear functional and the norm; the identity…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-invariant-identity-and-the-two-sectors"><strong>The Invariant Identity and the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For $u$ in the unitary group $U_\sigma=\{u\in A^{\times}:u\sigma(u)=1\}$ the similarity $\mathrm{Ad}_u(x)=ux\sigma(u)$ is an algebra automorphism commuting with $\sigma$ that preserves every cyclic linear functional and the norm; the identity
+$$
+\tau\bigl(ux\sigma(u)\bigr)=\tau(x)
+$$
+is a one-line consequence of cyclicity and $u\sigma(u)=1$. When a cyclic trace exists and restricts to both sectors, the single identity yields two invariants on each sector, the trace and the norm, hence four sector functions preserved by the same action. This article states and proves the identity, records the preservation of $N$, $H$ and $P$, reads the four restrictions on the sectors, and interprets the biquaternion case. The general congruence and similarity groups are <a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>; the biquaternion instance is <a href="synthesis-one-identity-and-four-sector-invariants.html">One Identity and Four Sector Invariants</a>.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite. The involution group is
+$$
+U_\sigma=\{u\in A^{\times}:u\sigma(u)=1\},
+$$
+and for $u\in U_\sigma$ the map is $\mathrm{Ad}_u(x)=ux\sigma(u)$. Under (trace) $\tau$ is a cyclic linear functional and $P(x,y)=\tau(xy)$; under (N-mult), $N(xy)=N(x)N(y)$ with $N(1)=1$.</p>
+<h2 id="the-identity-and-its-proof">The Identity and its Proof</h2>
+<p><strong>Proposition (the cyclic identity).</strong> Let $\tau$ be a cyclic linear functional and let $u\in A^{\times}$ with $u\sigma(u)=1$. Then $\sigma(u)u=1$ as well, $\mathrm{Ad}_u$ is an algebra automorphism commuting with $\sigma$ and preserving each sector, and
+$$
+\tau\bigl(ux\sigma(u)\bigr)=\tau(x),\qquad x\in A.
+$$</p>
+<p><em>Proof.</em> Multiplying $u\sigma(u)=1$ on the left by $\sigma(u)$ gives $\sigma(u)u\sigma(u)=\sigma(u)$, and cancelling the right factor $\sigma(u)$ (an invertible element, since $u$ is invertible) gives $\sigma(u)u=1$. Next, for $x,y\in A$,
+$$
+\mathrm{Ad}_u(xy)=uxy\sigma(u)=(ux\sigma(u))(uy\sigma(u))=\mathrm{Ad}_u(x)\mathrm{Ad}_u(y),
+$$
+using $\sigma(u)u=1$ in the middle; $\mathrm{Ad}_u$ is an algebra automorphism with inverse $\mathrm{Ad}_{u^{-1}}$. Its commutation with $\sigma$ is
+$$
+\sigma(\mathrm{Ad}_u x)=\sigma(ux\sigma(u))=\sigma(\sigma(u))\sigma(x)\sigma(u)=u\sigma(x)\sigma(u)=\mathrm{Ad}_u(\sigma x),
+$$
+so $\mathrm{Ad}_u$ preserves $A^{+}$ and $A^{-}$. Finally, by cyclicity,
+$$
+\tau(ux\sigma(u))=\tau(x\sigma(u)u)=\tau(x). \qquad\square
+$$</p>
+<p><strong>Proposition (preservation of $N$, $H$ and $P$).</strong> Let $u\in U_\sigma$.
+- If (N-mult) holds and $N(1)=1$, then $N(\mathrm{Ad}_u x)=N(x)$ for all $x$.
+- If (H-iso) and (H-compat) hold, then $H(\mathrm{Ad}_u x,\mathrm{Ad}_u y)=H(x,y)$ for all $x,y$.
+- Under (trace), $P(\mathrm{Ad}_u x,\mathrm{Ad}_u y)=P(x,y)$ for all $x,y$.</p>
+<p><em>Proof.</em> For $N$:
+$$
+N(ux\sigma(u))=N(u)N(x)N(\sigma(u))=N(x)\,N(u\sigma(u))=N(x).
+$$
+For $H$: using (H-compat) and $\sigma(u)u=1$,
+$$
+H(ux\sigma(u),uy\sigma(u))=H(x\sigma(u),\sigma(u)uy\sigma(u))=H(x\sigma(u),y\sigma(u)).
+$$
+The right multiplication $R_b$ has adjoint $R_{\sigma(b)}$ under (H-iso) and (H-compat): $H(zb,w)=H(z,w\sigma(b))$. With $b=\sigma(u)$ and $w=y\sigma(u)$ this gives
+$$
+H(x\sigma(u),y\sigma(u))=H(x,y\sigma(u)u)=H(x,y).
+$$
+For $P$: since $\mathrm{Ad}_u$ is an algebra automorphism and fixes $\tau$,
+$$
+P(\mathrm{Ad}_u x,\mathrm{Ad}_u y)=\tau\bigl(\mathrm{Ad}_u(x)\mathrm{Ad}_u(y)\bigr)=\tau(\mathrm{Ad}_u(xy))=\tau(xy)=P(x,y). \qquad\square
+$$
+The companion $\mathrm{Kr}_{J_0}$ is preserved by $\mathrm{Ad}_u$ when $J_0$ commutes with $\mathrm{Ad}_u$ (then $\mathrm{Ad}_u$ carries $H(J_0\cdot,\cdot)$ to itself) or when $\mathrm{Kr}=\pm N$ on each sector and $N$ is preserved.</p>
+<p><strong>Proposition (the reduced polynomial).</strong> For $x\in A$ with reduced polynomial $p_x$ and $u\in U_\sigma$, the element $\mathrm{Ad}_u x$ has the same reduced polynomial: $\tau(\mathrm{Ad}_u x)=\tau(x)$, $\nu(\mathrm{Ad}_u x)=\nu(x)$ and $\Delta(\mathrm{Ad}_u x)=\Delta(x)$. In particular the spectrum is constant on every $\mathrm{Ad}_u$-orbit.</p>
+<p><em>Proof.</em> $\mathrm{Ad}_u$ is an algebra automorphism, so it carries the minimal polynomial relation of $x$ to that of $\mathrm{Ad}_u x$; the coefficients are fixed by the trace identity and by $N$ preservation when $\nu$ is the norm. $\square$</p>
+<h2 id="the-four-sector-invariants">The Four Sector Invariants</h2>
+<p>Suppose (trace) holds and the trace restricts to both sectors. The single identity $\tau(\mathrm{Ad}_u x)=\tau(x)$ and the single norm identity $N(\mathrm{Ad}_u x)=N(x)$ give four functions on the two sectors:
+$$
+\tau|_{A^{+}},\qquad \tau|_{A^{-}},\qquad N|_{A^{+}},\qquad N|_{A^{-}},
+$$
+all invariant under every $\mathrm{Ad}_u$ with $u\in U_\sigma$. The word <em>four</em> counts the two functions on the two sectors; it does not assert that the four values are independent. In the biquaternion instance $\tau=2\,\mathrm{Sc}$ restrict to the real scalar coordinate $2t$ on $\mathbb B_\Psi$ and to the imaginary scalar coordinate $2ip_0$ on $\mathbb B_\Phi$, while $N$ restricts to $t^{2}-|\vec s|^{2}$ on $\mathbb B_\Psi$ and to $-p_0^{2}+|\vec p|^{2}$ on $\mathbb B_\Phi$; the four functions are the four coordinate invariants of the instance article. In the real standing setting, by <a href="the-spectrum-and-symmetric-functions-on-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>, $\tau$ vanishes on $A^{-}$ when $\nu$ is the real trace coefficient, so the invariant $\tau|_{A^{-}}$ is the zero function there; the identity still holds and its vanishing is the content of the sector trace statement.</p>
+<p>The group $U_\sigma$ also preserves the companion $P$ (under (trace)), the positive cone $C_+$ (by the congruence property of the cone), and the decomposition $A=A^{+}\oplus A^{-}$; the last two require no hypothesis beyond the involution.</p>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>For $A=\mathbb B$ with $\sigma={}^{*}$, the involution group is $U_\sigma=\{U:UU^{*}=e_t\}$, the group of unitary $2\times2$ complex matrices in the matrix image; the action is $X\mapsto UXU^{*}$ with $X^{*}=X$ on $\mathbb B_\Psi$ and $X^{*}=-X$ on $\mathbb B_\Phi$. The identity reads
+$$
+2\,\mathrm{Sc}(UXU^{*})=2\,\mathrm{Sc}(X),\qquad N(UXU^{*})=N(X),
+$$
+and the four restrictions are the scalar part and the norm on each sector. The cone $C_+$ of $\mathbb B_\Psi$ is preserved by the action, as is the null cone of $N$ on each sector. The identity for the larger congruence group $G_N=\{Q\in\mathbb B:Q\text{ invertible},|N(Q)|=1\}$ is not available: its elements need not satisfy $\sigma(g)g=1$, and $C_g$ does not preserve the trace in general; the distinction is the subject of <a href="unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>For $u\in U_\sigma$ the similarity $\mathrm{Ad}_u(x)=ux\sigma(u)$ is a $\sigma$-commuting algebra automorphism preserving the sectors and every cyclic functional: $\tau(\mathrm{Ad}_u x)=\tau(x)$. It preserves $N$ when $N$ is multiplicative with $N(1)=1$, preserves a compatible $H$, preserves $P$ under (trace), preserves the reduced polynomial and the spectrum, and acts on the positive cone. When a trace restricts to both sectors, the single identity yields the four sector invariants $\tau|_{A^{\pm}}$ and $N|_{A^{\pm}}$. In the biquaternion instance these are the scalar coordinate and the norm on each of $\mathbb B_\Psi$ and $\mathbb B_\Phi$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$U_\sigma=\{u:u\sigma(u)=1\}$</td>
+<td>the unitary group of the involution</td>
+</tr>
+<tr>
+<td>$\mathrm{Ad}_u(x)=ux\sigma(u)$</td>
+<td>unitary similarity</td>
+</tr>
+<tr>
+<td>$\tau(ux\sigma(u))=\tau(x)$</td>
+<td>the invariant identity</td>
+</tr>
+<tr>
+<td>$\tau|_{A^{\pm}},N|_{A^{\pm}}$</td>
+<td>the four sector invariants</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>. The congruence action and its relation with the unitary group.</li>
+<li><a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>. The two sectors and the product split.</li>
+<li><a href="synthesis-one-identity-and-four-sector-invariants.html">One Identity and Four Sector Invariants</a>. The biquaternion instance.</li>
+<li><a href="unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>. The two group actions compared.</li>
+<li><a href="the-spectrum-and-symmetric-functions-on-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>. The reduced polynomial and its invariance.</li>
+<li><a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The invariance of the cone.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

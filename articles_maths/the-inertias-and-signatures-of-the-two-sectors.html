@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Inertias and Signatures of the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="The inertia of the norm on each sector, and the positive definiteness of the definite form on each sector, are the numerical invariants of the pair. This…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-inertias-and-signatures-of-the-two-sectors"><strong>The Inertias and Signatures of the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The inertia $(p_{\pm},q_{\pm})$ of the norm on each sector, and the positive definiteness of the definite form on each sector, are the numerical invariants of the pair $(A^{+},A^{-})$. This article states their elementary properties: positivity on $H^{\pm}$, additivity across an orthogonal decomposition, the behaviour under an exchange and under a congruence, the difference between the inertia of a restriction and that of the ambient form, and the quaternion, split-quaternion, biquaternion and matrix instances. The general definition of inertia and Sylvester's law are <a href="the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>; the restrictions are <a href="quadratic-forms-on-a-material-sector.html">Quadratic Forms on a Material Sector</a>.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are the sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite. The inertia of a non-degenerate real quadratic form $q$ is the pair $(p,q)$ of numbers of positive and negative squares in an orthogonal basis; the signature is $p-q$. The inertia of the restriction is written $(p_{\pm},q_{\pm})$.</p>
+<h2 id="positivity-of-the-definite-form">Positivity of the Definite Form</h2>
+<p><strong>Proposition.</strong> For each sector, $H^{\pm}$ is positive definite and non-degenerate of inertia $(\dim A^{\pm},0)$; its signature is $\dim A^{\pm}$.</p>
+<p><em>Proof.</em> A restriction of a positive definite form to a subspace is positive definite, hence non-degenerate; the inertia is $(\dim,0)$. $\square$</p>
+<p>No invariance of $\sigma$ is needed for this statement; the form $H$ is positive definite on the whole algebra, so on every subspace. The orthogonal decomposition $A=A^{+}\oplus_H A^{-}$ needs (H-iso) and is the content of <a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>; the positivity of each restriction does not.</p>
+<h2 id="additivity">Additivity</h2>
+<p><strong>Proposition (orthogonal sum).</strong> Assume (N-iso) with $N$ real-valued and non-degenerate. Then $N^{+}$ and $N^{-}$ are non-degenerate and
+$$
+(p,q)=(p_{+}+p_{-},q_{+}+q_{-}),\qquad
+\operatorname{sig}(N)=\operatorname{sig}(N^{+})+\operatorname{sig}(N^{-}),
+$$
+where $(p,q)$ is the inertia of $N$ on $A$.</p>
+<p><em>Proof.</em> Orthogonality and non-degeneracy of the restrictions are proved in <a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>; the additivity of the inertia is Sylvester's law applied to the orthogonal decomposition $A=A^{+}\oplus_N A^{-}$. $\square$</p>
+<p>Without (N-iso) the inertia of the ambient form is not determined by the two restrictions: the cross terms carry an additional contribution. In the complex-valued biquaternion instance, $N$ is not real-valued but satisfies $N(\sigma x)=\overline{N(x)}$; the real form $\operatorname{Re}N$ is invariant and its inertia is the sum $(1,3)+(3,1)=(4,4)$ of the inertias of the restrictions, while $N$ itself has no real inertia on the complex algebra.</p>
+<h2 id="behaviour-under-the-two-actions">Behaviour under the Two Actions</h2>
+<p><strong>Proposition (exchanging the sectors).</strong> Let $J$ be an exchange that is a similitude of $N$ with multiplier $c\ne0$, that is $N(Jx)=cN(x)$. Then the inertia of $N$ on $A^{+}$ and on $A^{-}$ are equal when $c&gt;0$ and opposite when $c&lt;0$. In particular, for the central exchange of a multiplicative $\sigma$-invariant norm, $c=\varepsilon_j=N(j)\in\{\pm1\}$ and
+$$
+(p_{+},q_{+})=(p_{-},q_{-})\ \text{if }\varepsilon_j=1,\qquad
+(p_{+},q_{+})=(q_{-},p_{-})\ \text{if }\varepsilon_j=-1.
+$$</p>
+<p><em>Proof.</em> $J$ is a linear isomorphism $A^{+}\to A^{-}$ with $N(Jx)=cN(x)$; if $c&gt;0$, $J$ carries a basis of positive squares to a basis of positive squares (multiplying by $c$ keeps the sign), and if $c&lt;0$ the signs are reversed, which interchanges $p$ and $q$. The multiplier of the central exchange is $\varepsilon_j=N(j)$ by <a href="the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>. $\square$</p>
+<p><strong>Proposition (congruence and similarity).</strong> Let $N$ be multiplicative and $\sigma$-invariant, and let $g\in G_N$, so $|N(g)|=1$. Then $C_g(x)=gx\sigma(g)$ is a linear isometry of $N$ on each sector, and it preserves the inertia of each restriction. Let $H$ satisfy (H-iso) and (H-compat), and let $u\in U_\sigma$, so $u\sigma(u)=1$. Then $\mathrm{Ad}_u$ is an $H$-isometry and a linear isometry of $N$ on each sector, and it preserves the inertia of each restriction.</p>
+<p><em>Proof.</em> $C_g$ maps $A^{\pm}$ into itself and $N(C_gx)=N(x)$; a linear isometry preserves the numbers of positive and negative squares. $\mathrm{Ad}_u$ maps $A^{\pm}$ into itself, preserves $N$ when $N$ is multiplicative, and preserves $H$ under (H-iso) and (H-compat); see <a href="unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>. $\square$</p>
+<h2 id="the-sector-inertia-and-the-ambient-inertia">The Sector Inertia and the Ambient Inertia</h2>
+<p>The three notions are distinct:
+- the <strong>inertia of the ambient form</strong> $N$ on $A$, written $(p,q)$;
+- the <strong>inertia of the restriction</strong> to $A^{\pm}$, written $(p_{\pm},q_{\pm})$;
+- the <strong>inertia of the companion</strong> forms $P$ or $\mathrm{Kr}$ on $A$ or on a sector.</p>
+<p>When the sectors are $N$-orthogonal, $(p,q)=(p_{+}+p_{-},q_{+}+q_{-})$. When they are not, the ambient inertia is not the sum: the cross terms contribute. The biquaternion algebra shows the difference sharply. On the full complex algebra $N$ is complex-valued and $\operatorname{Re}N$ has inertia $(4,4)$; the two real sectors have inertias $(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$, whose sum is $(4,4)$, while the complex signature of $N$ is $(1,3)$ in four complex variables. On the quaternion algebra $A^{-}=\operatorname{Im}\mathbb H$ has inertia $(3,0)$ and $A^{+}=\mathbb R$ has $(1,0)$; the ambient inertia is $(4,0)$ and the sum is $(4,0)$. On the split quaternion algebra $A^{-}=\mathfrak{sl}_2(\mathbb R)$ has inertia $(1,2)$ and $A^{+}=\mathbb R$ has $(1,0)$; the ambient form $N=\det$ on $M_2(\mathbb R)$ has inertia $(2,2)$ by the determinant formula on $2\times2$ matrices, and $(1,2)+(1,0)=(2,2)$ confirms the additivity under (N-iso).</p>
+<h2 id="the-instances">The Instances</h2>
+<p><strong>Quaternions.</strong> $A=\mathbb H$ with quaternion conjugation; $A^{+}=\mathbb R$, $A^{-}=\operatorname{Im}\mathbb H$; $N(Q)=|Q|^{2}$ positive definite. Inertias: $N^{+}$ is $(1,0)$, $N^{-}$ is $(3,0)$, ambient $(4,0)$. $H=N$ on the sector is positive definite.</p>
+<p><strong>Split quaternions.</strong> $A=M_2(\mathbb R)$ with the symplectic involution; $A^{+}=\mathbb R I$, $A^{-}=\mathfrak{sl}_2(\mathbb R)$; $N=\det$. Inertias: $N^{+}$ is $(1,0)$, $N^{-}$ is $(1,2)$, ambient $(2,2)$; the form is indefinite on the material sector.</p>
+<p><strong>Matrix algebras.</strong> For $A=M_n(\mathbb R)$ with the transpose and $N(X)=\operatorname{tr}(X^{2})$: $A^{+}$ is symmetric, $N^{+}$ is positive definite of inertia $(n(n+1)/2,0)$ because $N(X)=\operatorname{tr}(X^{\mathsf T}X)$ on symmetric $X$; $A^{-}=\mathfrak{so}(n)$, $N^{-}$ is negative definite of inertia $(0,n(n-1)/2)$ because $N(X)=-\operatorname{tr}(X^{\mathsf T}X)$ on skew $X$; the ambient inertia is $(n(n+1)/2,n(n-1)/2)$. For $A=M_n(\mathbb C)$ with the conjugate transpose and $N(X)=\operatorname{tr}(X^{2})$ (complex-valued): on the Hermitian sector $N(X)=\operatorname{tr}(XX^{*})&gt;0$, on the skew-Hermitian sector $N(X)=-\operatorname{tr}(XX^{*})&lt;0$, so the inertias are $(n^{2},0)$ and $(0,n^{2})$; the real form $\operatorname{Re}N$ has inertia $(n^{2},n^{2})$.</p>
+<p><strong>Biquaternion.</strong> $A=\mathbb B$, $\sigma={}^{*}$, $N(Q)=\mathrm{Sc}(Q^{\natural}Q)$; the real sectors $\mathbb B_\Psi$ and $\mathbb B_\Phi$ have inertias $(1,3)$ and $(3,1)$ respectively; $\operatorname{Re}N$ has inertia $(4,4)$. The $H$ form is positive definite of inertia $(4,0)$ on each sector.</p>
+<p><strong>The Krein companion.</strong> If (fs) holds with $J_0$, the inertia of $\mathrm{Kr}_{J_0}$ is $(p_0,q_0)$ where $p_0,q_0$ are the dimensions of the eigenspaces of $J_0$; on the biquaternion algebra with $J_0={}^{\natural}$ the complex signature is $(1,3)$ and the realified inertia is $(2,6)$, while on the sectors $\mathrm{Kr}=\pm N$ and the inertia is that of $N^{\pm}$ up to sign.</p>
+<h2 id="summary">Summary</h2>
+<p>$H^{\pm}$ is positive definite of inertia $(\dim A^{\pm},0)$. When $\sigma$ is an isometry of a real-valued non-degenerate $N$, the restrictions are non-degenerate and the inertia and signature of $N$ are the sums of those of $N^{+}$ and $N^{-}$; an exchange that is an $N$-similitude either preserves or swaps the two inertias according as its multiplier is positive or negative; the congruence and unitary actions preserve the inertia of each restriction. Without invariance the ambient inertia is not the sum of the restricted inertias. The instances are the quaternion $(1,0)/(3,0)$, the split quaternion $(1,0)/(1,2)$, the matrix $(n(n+1)/2,0)/(0,n(n-1)/2)$ and the biquaternion $(1,3)/(3,1)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(p,q)$</td>
+<td>inertia of $N$ on $A$</td>
+</tr>
+<tr>
+<td>$(p_{\pm},q_{\pm})$</td>
+<td>inertia of $N^{\pm}$ on $A^{\pm}$</td>
+</tr>
+<tr>
+<td>$\operatorname{sig}$</td>
+<td>signature $p-q$</td>
+</tr>
+<tr>
+<td>$(p_0,q_0)$</td>
+<td>inertia of the companion $\mathrm{Kr}_{J_0}$</td>
+</tr>
+<tr>
+<td>$\varepsilon_j$</td>
+<td>multiplier of the central exchange on $N$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>. Inertia, Sylvester's law and the Witt index.</li>
+<li><a href="quadratic-forms-on-a-material-sector.html">Quadratic Forms on a Material Sector</a>. The restrictions and their radicals.</li>
+<li><a href="the-definite-and-indefinite-forms-of-a-material-sector.html">The Definite and Indefinite Forms of a Material Sector</a>. The definite and indefinite cases.</li>
+<li><a href="the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>. The additivity of the inertias.</li>
+<li><a href="the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html">The Two Sectors of the Quaternion and Split-Quaternion Algebras</a>. The low-dimensional instances.</li>
+<li><a href="the-two-sectors-of-the-matrix-algebras.html">The Two Sectors of the Matrix Algebras</a>. The matrix instances.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

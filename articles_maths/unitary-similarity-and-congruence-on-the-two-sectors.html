@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unitary Similarity and Congruence on the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="Two groups act on the algebra and preserve the sector decomposition: the unitary group, acting by similarity, and the unit-norm congruence group, acting…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="unitary-similarity-and-congruence-on-the-two-sectors"><strong>Unitary Similarity and Congruence on the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Two groups act on the algebra and preserve the sector decomposition: the <strong>unitary group</strong> $U_\sigma=\{u:u\sigma(u)=1\}$, acting by similarity $\mathrm{Ad}_u(x)=ux\sigma(u)=uxu^{-1}$, and the <strong>unit-norm congruence group</strong> $G_N=\{g:|N(g)|=1\}$, acting by congruence $C_g(x)=gx\sigma(g)$. The first preserves the trace, the spectrum and a compatible positive definite form; the second preserves the norm but not the trace in general. This article defines the two actions, proves that they preserve the sectors, establishes the inclusion $U_\sigma\subseteq G_N$ and the intersection, gives the preservation table, treats the degenerate parameters, and compares with the biquaternion instance. The congruence group of the material sector alone is <a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>; the biquaternion instance is <a href="synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite. The norm $N$ is assumed multiplicative with $N(1)=1$ where the group $G_N$ and the preservation statements use it; (N-iso) is assumed in the real or in the complex matching form $N(\sigma x)=\overline{N(x)}$. The unitary group is $U_\sigma=\{u\in A^{\times}:u\sigma(u)=1\}$ and the unit-norm congruence group is $G_N=\{g\in A^{\times}:|N(g)|=1\}$. The similarity is $\mathrm{Ad}_u(x)=ux\sigma(u)$, the congruence is $C_g(x)=gx\sigma(g)$.</p>
+<h2 id="the-two-actions">The Two Actions</h2>
+<p><strong>Proposition (sector preservation).</strong> For $g\in A^{\times}$ the map $C_g$ is a real-linear isomorphism of $A$ commuting with $\sigma$; hence $C_g(A^{+})=A^{+}$ and $C_g(A^{-})=A^{-}$. For $u\in U_\sigma$, $\mathrm{Ad}_u$ is an algebra automorphism commuting with $\sigma$ and preserving each sector.</p>
+<p><em>Proof.</em> Linearity is clear. Since $\sigma(g^{-1})=\sigma(g)^{-1}$,
+$$
+C_{g^{-1}}(C_g x)=g^{-1}gx\sigma(g)\sigma(g)^{-1}=x,\qquad
+C_g(C_{g^{-1}}x)=gg^{-1}x\sigma(g^{-1})\sigma(g)=x,
+$$
+so $C_g$ is invertible with inverse $C_{g^{-1}}$. Commutation with $\sigma$:
+$$
+\sigma(C_g x)=\sigma(\sigma(g))\sigma(x)\sigma(g)=g\sigma(x)\sigma(g)=C_g(\sigma x),
+$$
+so $C_g$ preserves the eigenspaces. For $\mathrm{Ad}_u$ see <a href="the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a>. $\square$</p>
+<h2 id="the-groups-and-their-relation">The Groups and their Relation</h2>
+<p><strong>Proposition (inclusion and intersection).</strong> Assume (N-mult) with $N(1)=1$ and the matching (N-iso). Then
+$$
+U_\sigma\subseteq G_N,\qquad
+G_N\cap\{g:\sigma(g)g=1\}=U_\sigma.
+$$
+Indeed $U_\sigma=\{g\in G_N:\sigma(g)=g^{-1}\}$.</p>
+<p><em>Proof.</em> If $u\sigma(u)=1$ then $N(u)N(\sigma u)=N(1)=1$; with the matching isometry this reads $N(u)^{2}=1$ in the real case or $|N(u)|^{2}=1$ in the complex case, so $|N(u)|=1$ and $u\in G_N$. If $g\in G_N$ satisfies $\sigma(g)g=1$, then $\sigma(g)=g^{-1}$ and $g\sigma(g)=1$, so $g\in U_\sigma$; conversely $u\in U_\sigma$ satisfies $\sigma(u)u=1$. $\square$</p>
+<p><strong>Proposition (the two actions coincide on the unitary subgroup).</strong> For $u\in U_\sigma$ one has $\mathrm{Ad}_u=C_u$, and $C_u$ is an $N$-isometry. For general $g\in G_N$ the map $C_g$ is a linear $N$-isometry of both sectors but not an algebra automorphism.</p>
+<p><em>Proof.</em> Since $\sigma(u)=u^{-1}$, $C_u(x)=uxu^{-1}=\mathrm{Ad}_u(x)$. The norm: $N(C_g x)=N(g)N(x)N(\sigma g)=N(x)$ because $N(g)N(\sigma g)=N(g\sigma g)=1$ under the matching isometry (or directly $N(g\sigma(g))=N(g)N(\sigma g)$ and $|N(g)|=1$). In general $C_g(xy)=gxy\sigma(g)$ while $C_g(x)C_g(y)=gx\sigma(g)g y\sigma(g)$; if these agree for all $x,y$, taking $x=y=1$ and using the invertibility of $g$ and $\sigma(g)$ gives $\sigma(g)g=1$, i.e. $g\in U_\sigma$. $\square$</p>
+<h2 id="the-preservation-table">The Preservation Table</h2>
+<p>The behavior of the structures under the two actions is summarized in the following table. "Yes" means for every element of the group under the stated hypotheses; "in general no" means that a counterexample exists without further hypotheses; the last column records the exact criterion or the instance where it holds.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>$\mathrm{Ad}_u$, $u\in U_\sigma$</th>
+<th>$C_g$, $g\in G_N$</th>
+<th>criterion / remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sigma$</td>
+<td>yes</td>
+<td>yes</td>
+<td>both commute with $\sigma$</td>
+</tr>
+<tr>
+<td>$A^{\pm}$</td>
+<td>yes</td>
+<td>yes</td>
+<td>both preserve the sectors</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>yes</td>
+<td>yes</td>
+<td>$N$ multiplicative, matching (N-iso), $N(1)=1$</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>yes</td>
+<td>no in general</td>
+<td>$\mathrm{Ad}_u$ needs (H-iso) and (H-compat); $C_g$ preserves $H$ iff $y\mapsto hyh$, $h=\sigma(g)g$, is an $H$-isometry on both sectors</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>yes</td>
+<td>no in general</td>
+<td>cyclic $\tau$; $C_g$ preserves $\tau$ iff $\tau(zh)=\tau(z)$ for all $z$, $h=\sigma(g)g$ (in the non-degenerate trace pairing, iff $h=1$, i.e. $g\in U_\sigma$)</td>
+</tr>
+<tr>
+<td>$P(x,y)=\tau(xy)$</td>
+<td>yes</td>
+<td>no in general</td>
+<td>$\mathrm{Ad}_u$ preserves $P$ because $\mathrm{Ad}_u$ is an algebra automorphism fixing $\tau$; $C_g$ preserves $P$ iff $\tau(zh)=\tau(z)$ for all $z$</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}_{J_0}$</td>
+<td>yes if $J_0$ commutes with $\mathrm{Ad}_u$</td>
+<td>yes when $\mathrm{Kr}=\pm N$ on each sector</td>
+<td>also preserved by $\mathrm{Ad}_u$ when $\mathrm{Kr}=\pm N$ on each sector and $N$ is preserved</td>
+</tr>
+<tr>
+<td>reduced polynomial / spectrum</td>
+<td>yes</td>
+<td>no in general</td>
+<td>$\mathrm{Ad}_u$ is an algebra automorphism fixing $\tau$ and $N$; $C_g$ moves the trace coefficient and hence the spectrum</td>
+</tr>
+<tr>
+<td>positive cone $C_+$</td>
+<td>yes</td>
+<td>yes</td>
+<td>$g(a\sigma a)\sigma(g)=(ga)\sigma(ga)$</td>
+</tr>
+<tr>
+<td>sectors' null sets of $N$</td>
+<td>yes</td>
+<td>yes</td>
+<td>both preserve $N$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="stabilisers-and-orbits">Stabilisers and Orbits</h2>
+<p><strong>Proposition (stabilisers).</strong> The stabiliser of $x\in A$ in $U_\sigma$ is
+$$
+\{u\in U_\sigma:\mathrm{Ad}_u x=x\}=\{u\in U_\sigma:ux=xu\},
+$$
+the centraliser of $x$ in $U_\sigma$. The stabiliser of $x$ in $G_N$ is
+$$
+\{g\in G_N:gx\sigma(g)=x\}.
+$$
+If $x\in A^{\times}$ is invertible, the second condition is equivalent to $\sigma(g)=x^{-1}gx$.</p>
+<p><em>Proof.</em> $\mathrm{Ad}_u x=uxu^{-1}=x$ is equivalent to $ux=xu$; the second is the definition. If $x$ is invertible, $gx\sigma(g)=x$ is equivalent to $x^{-1}gx=\sigma(g)^{-1}$.</p>
+<p>The orbit–stabiliser bijection for a group action on a set identifies the orbit of $x$ with the cosets of the stabiliser; the orbit dimensions, when the groups are Lie groups, are $\dim U_\sigma-\dim\operatorname{Stab}$ and $\dim G_N-\dim\operatorname{Stab}$. The orbits are computed in <a href="the-orbits-of-the-two-actions-on-the-two-sectors.html">The Orbits of the Two Actions on the Two Sectors</a>.</p>
+<h2 id="degenerate-parameters">Degenerate Parameters</h2>
+<p>If $N$ is multiplicative with $N(1)=1$, an element $g$ with $N(g)=0$ is not invertible (otherwise $1=N(g)N(g^{-1})$); the formula $C_g(x)=gx\sigma(g)$ still defines a linear map, but it is not invertible and drops rank: its image lies in $gA\sigma(g)$, a proper subspace of $A$ when $g$ is a zero divisor. Such $g$ are not in $G_N$ and do not give a group action. The degenerate parameter $g=0$ gives the zero map.</p>
+<h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
+<p>For $A=\mathbb B$, $\sigma={}^{*}$, the two groups are $U_\sigma=\{U:UU^{*}=e_t\}$ (matrices unitary in the representation $M_2(\mathbb C)$) and $G_N=\{Q\in\mathbb B:|N(Q)|=1\}$. On the sectors the similarity $X\mapsto UXU^{*}$ preserves $2\,\mathrm{Sc}\,X$, $N(X)$, the spectrum, and the Krein form; $X\mapsto QXQ^{*}$ preserves $N(X)$ (and the Krein form because $\mathrm{Kr}=\pm N$ on each sector) but moves the scalar part and hence the spectrum in general. The preservation table of the instance article agrees with the general table above; the note that the congruence does not preserve the plain form in the instance is the statement that $C_Q$ does not preserve $P$ for $Q\notin U_\sigma$, while $\mathrm{Ad}_U=C_U$ does preserve $P$ because it is a cyclic trace under an algebra automorphism.</p>
+<h2 id="summary">Summary</h2>
+<p>The unitary group $U_\sigma=\{u:u\sigma(u)=1\}$ acts by algebra automorphism $\mathrm{Ad}_u(x)=ux\sigma(u)$ preserving $\sigma$, the sectors, the trace, $P$, the spectrum, $N$ and a compatible $H$. The unit-norm congruence group $G_N=\{g:|N(g)|=1\}$ acts by linear isometries $C_g(x)=gx\sigma(g)$ preserving $\sigma$, the sectors and $N$ (and the Krein form when it is $\pm N$ on the sectors), but not the trace, the spectrum or $H$ in general. Under (N-mult), $N(1)=1$ and the matching isometry, $U_\sigma\subseteq G_N$ and $G_N\cap\{g:\sigma(g)g=1\}=U_\sigma$. The stabilisers are the centraliser and $\{g:gx\sigma(g)=x\}$; the degenerate parameters $N(g)=0$ are not in the group and drop rank.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$U_\sigma=\{u:u\sigma(u)=1\}$</td>
+<td>unitary group</td>
+</tr>
+<tr>
+<td>$G_N=\{g:|N(g)|=1\}$</td>
+<td>unit-norm congruence group</td>
+</tr>
+<tr>
+<td>$\mathrm{Ad}_u(x)=ux\sigma(u)$</td>
+<td>unitary similarity</td>
+</tr>
+<tr>
+<td>$C_g(x)=gx\sigma(g)$</td>
+<td>congruence</td>
+</tr>
+<tr>
+<td>$h=\sigma(g)g$</td>
+<td>the fixed element controlling the $C_g$ action on $H,\tau,P$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>. The congruence group on $A^{-}$ alone.</li>
+<li><a href="the-invariant-identity-and-the-two-sectors.html">The Invariant Identity and the Two Sectors</a>. The identity $\tau(ux\sigma(u))=\tau(x)$ and the four invariants.</li>
+<li><a href="the-orbits-of-the-two-actions-on-the-two-sectors.html">The Orbits of the Two Actions on the Two Sectors</a>. The orbits and stabilisers.</li>
+<li><a href="synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>. The biquaternion instance.</li>
+<li><a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The invariance of the cone under congruences.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

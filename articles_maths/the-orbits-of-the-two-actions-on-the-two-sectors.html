@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Orbits of the Two Actions on the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="The unitary group and the unit-norm congruence group act on both sectors; since, the unitary orbits are contained in the congruence orbits, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-orbits-of-the-two-actions-on-the-two-sectors"><strong>The Orbits of the Two Actions on the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The unitary group $U_\sigma$ and the unit-norm congruence group $G_N$ act on both sectors; since $U_\sigma\subseteq G_N$, the unitary orbits are contained in the congruence orbits, and the congruence orbits are contained in the level sets of the norm. This article describes the inclusion of orbits, the invariants that separate them, the transitive action of the full orthogonal group on the level sets, the exact orbits in the quaternion, split-quaternion and biquaternion instances, and the stabiliser dimension formula. The actions and the preservation table are <a href="unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>; the orthogonal orbits on the level sets of a single sector are <a href="the-orthogonal-group-and-the-orbits-on-the-level-sets.html">The Orthogonal Group and the Orbits on the Level Sets</a>; the biquaternion instance is <a href="synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is non-degenerate and $H$ is positive definite. The groups are $U_\sigma=\{u:u\sigma(u)=1\}$ and $G_N=\{g:|N(g)|=1\}$, acting by $\mathrm{Ad}_u$ and $C_g$. Hypothesis (N-mult) with $N(1)=1$ and the matching (N-iso) are in force where the groups and the norms are used.</p>
+<h2 id="the-inclusion-of-orbits">The Inclusion of Orbits</h2>
+<p><strong>Proposition (the two orbit families).</strong> Assume $U_\sigma\subseteq G_N$.
+- Every $\mathrm{Ad}_u$-orbit lies in a level set of $N$ and of $\tau$ (when (trace) holds) and in a fibre of the reduced polynomial; on each sector,
+$$
+\mathrm{Ad}_{U_\sigma}(x)\subseteq C_{G_N}(x)\subseteq\{y\in A^{s}:N(y)=N(x)\},\qquad s=\pm1,
+$$
+where $x\in A^{s}$.
+- Every $C_g$-orbit lies in a level set of $N$ on its sector; it need not lie in a level set of $\tau$ or in a fibre of the reduced polynomial.</p>
+<p><em>Proof.</em> The actions preserve the sectors and $N$; $\mathrm{Ad}_u$ additionally preserves $\tau$ and the reduced polynomial. Since $U_\sigma\subseteq G_N$, every unitary orbit is a congruence orbit. $\square$</p>
+<p>Thus the passages from a $C_g$-orbit to the norm level set, from a unitary orbit to a congruence orbit and to a $(\tau,N)$-level set are successive enlargements. The group $G_N$ moves the scalar coordinate in general, so a single $C_g$-orbit can meet several $\mathrm{Ad}_u$-orbits, and a single level set of $N$ can contain several $C_g$-orbits when the image of $G_N$ in the orthogonal group is proper.</p>
+<h2 id="the-full-orthogonal-group-and-the-congruence-image">The Full Orthogonal Group and the Congruence Image</h2>
+<p><strong>Proposition (orthogonal transitivity on the level sets).</strong> Assume (N-iso) with $N$ real-valued and non-degenerate. On each sector the full orthogonal group $O(N^{\pm})$ is transitive on each non-zero level set $\{x\in A^{\pm}:N(x)=c\}$ with $c\ne0$, and on the set of non-zero isotropic vectors of $A^{\pm}$. The full orthogonal group is the largest subgroup of $\mathrm{GL}(A^{\pm})$ with these properties.</p>
+<p><em>Proof.</em> This is Witt's extension theorem applied to the non-degenerate restriction $N^{\pm}$: an isometry between the one-dimensional subspaces spanned by two vectors of equal non-zero norm, and the corresponding statement for isotropic lines, extends to an isometry of the whole space. The orthogonal group is by definition the group preserving $N^{\pm}$. $\square$</p>
+<p><strong>Proposition (the congruence image).</strong> For $g\in G_N$ and each sector $A^{\pm}$, the restriction of $C_g$ is a linear isometry of $N^{\pm}$. Hence
+$$
+G_N\longrightarrow O(N^{+})\times O(N^{-}),\qquad g\longmapsto (C_g|_{A^{+}},C_g|_{A^{-}}),
+$$
+is a homomorphism. Its image is in general a proper subgroup of $O(N^{+})\times O(N^{-})$, so the $G_N$-orbits on a level set can be strictly finer than the orthogonal orbits.</p>
+<p><em>Proof.</em> Preservation of $N$ and of the sectors was proved in <a href="unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>; functoriality $C_{gh}=C_g\circ C_h$ is immediate. The image is proper in the quaternion algebra: $G_N$ is the unit quaternions, which act on $\operatorname{Im}\mathbb H$ by rotations, so the image is $\mathrm{SO}(3)\subsetneq O(3)$. $\square$</p>
+<p><strong>The quaternion orbits.</strong> On $A^{-}=\operatorname{Im}\mathbb H$ the congruence group is the unit quaternions and $C_q(x)=qx\bar q$ is the rotation by the conjugation action; its orbits are the spheres $|x|=r$ for $r&gt;0$ and $\{0\}$. The unitary group equals $G_N$ and its orbits are the same spheres. On $A^{+}=\mathbb R$ both groups act trivially.</p>
+<p><strong>The split quaternion orbits.</strong> On $A^{-}=\mathfrak{sl}_2(\mathbb R)$ with $N=\det$, $U_\sigma=\{u:\det u=1\}=\mathrm{SL}_2(\mathbb R)$ and $G_N=\{g:|\det g|=1\}$. The similarity $\mathrm{Ad}_u$ acts by conjugation; its image is $\mathrm{SO}^{+}(1,2)$ and its orbits are the connected components of the level sets of $\det$ (the hyperbolic sheets and the null cone directions). The full congruence group adds the orientation-reversing elements and has orbits that are the full level sets of $\det$.</p>
+<p><strong>The biquaternion orbits.</strong> On $\mathbb B_\Phi$ the $G_N$-orbits are the sheets of the time-like and space-like hyperboloids, the two non-zero null sheets, and the origin: precisely the orbits of the proper Lorentz group $\mathrm{SO}^{+}(1,3)$ on the level sets and null cone of $N$. On $\mathbb B_\Psi$ the $G_N$-orbits are contained in the level sets of $N$, while the $U_\sigma$-orbits are the finer level sets of the pair $(t,|\vec s|)$: the scalar line $t e_t$ is fixed pointwise by the similarity and for $\vec s\ne0$ the orbit is the sphere at fixed $t$ and fixed $|\vec s|$. The unitary group preserves the trace $2t$, while the congruence group moves it and can move a point between different spheres of the same $N$-level set. The full statement is in <a href="synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a> and <a href="synthesis-the-sector-exchange-by-the-central-i.html">The Sector Exchange by the Central $i$</a>.</p>
+<h2 id="stabilisers-and-dimensions">Stabilisers and Dimensions</h2>
+<p><strong>Proposition (stabilisers and orbit-stabiliser).</strong> For $x\in A$:
+$$
+\operatorname{Stab}_{U_\sigma}(x)=\{u\in U_\sigma:ux=xu\},\qquad
+\operatorname{Stab}_{G_N}(x)=\{g\in G_N:gx\sigma(g)=x\}.
+$$
+The orbit–stabiliser bijection identifies the orbit of $x$ with the cosets of its stabiliser. When the groups are Lie groups (as in the matrix and quaternion instances), the orbit is a smooth manifold and
+$$
+\dim\mathrm{Ad}_{U_\sigma}(x)=\dim U_\sigma-\dim\operatorname{Stab}_{U_\sigma}(x),\qquad
+\dim C_{G_N}(x)=\dim G_N-\dim\operatorname{Stab}_{G_N}(x).
+$$</p>
+<p><em>Proof.</em> The stabiliser descriptions are <a href="unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>; the orbit–stabiliser bijection is the map $g\mapsto g\cdot x$; for Lie groups the stabiliser of a point is a closed subgroup and the orbit is a smooth homogeneous space. $\square$</p>
+<p>In the biquaternion instance the effective dimensions are those of the projective groups: $U_\sigma=\mathrm{U}(2)$ modulo the scalars acts effectively as $\mathrm{SO}(3)$ on the vector parts of both sectors, while $G_N$ modulo the scalars acting trivially acts effectively as $\mathrm{SO}^{+}(1,3)$; on a non-zero vector of a level set the stabilisers have the dimensions of the corresponding rotation or Lorentz subgroups, with the orbit dimensions matching the sphere (dimension 2) and the hyperboloid (dimension 3) descriptions above.</p>
+<h2 id="summary">Summary</h2>
+<p>The unitary orbits are contained in the congruence orbits, which are contained in the level sets of $N$; the unitary orbits are further confined by the trace and the reduced polynomial. The full orthogonal group $O(N^{\pm})$ is transitive on each non-zero level set and on the non-zero null cone; the image of $G_N$ in the orthogonal groups is in general proper, so the congruence orbits can be strictly finer. In the quaternion algebra both groups give the spheres in $\operatorname{Im}\mathbb H$; in the split quaternion algebra the congruence orbits are the level sets of $\det$ and the unitary orbits their components; in the biquaternion algebra the congruence orbits on $\mathbb B_\Phi$ are the Lorentz orbits (the hyperboloid sheets, the null sheets and the origin) and the unitary orbits on $\mathbb B_\Psi$ are the spheres at fixed scalar coordinate.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{Ad}_{U_\sigma}(x)$</td>
+<td>unitary orbit of $x$</td>
+</tr>
+<tr>
+<td>$C_{G_N}(x)$</td>
+<td>congruence orbit of $x$</td>
+</tr>
+<tr>
+<td>$\operatorname{Stab}_{U_\sigma}(x)$</td>
+<td>stabiliser = centraliser in $U_\sigma$</td>
+</tr>
+<tr>
+<td>$\operatorname{Stab}_{G_N}(x)$</td>
+<td>$\{g\in G_N:gx\sigma(g)=x\}$</td>
+</tr>
+<tr>
+<td>$O(N^{\pm})$</td>
+<td>full orthogonal group of the sector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="unitary-similarity-and-congruence-on-the-two-sectors.html">Unitary Similarity and Congruence on the Two Sectors</a>. The two actions and the preservation table.</li>
+<li><a href="the-orthogonal-group-and-the-orbits-on-the-level-sets.html">The Orthogonal Group and the Orbits on the Level Sets</a>. Orthogonal transitivity on the level sets.</li>
+<li><a href="the-congruence-group-of-a-material-sector.html">The Congruence Group of a Material Sector</a>. The congruence group on $A^{-}$.</li>
+<li><a href="synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>. The biquaternion instance.</li>
+<li><a href="the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html">The Two Sectors of the Quaternion and Split-Quaternion Algebras</a>. The low-dimensional orbit descriptions.</li>
+<li><a href="synthesis-the-sector-exchange-by-the-central-i.html">The Sector Exchange by the Central $i$</a>. The exchange and the biquaternion coordinate dictionary.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
