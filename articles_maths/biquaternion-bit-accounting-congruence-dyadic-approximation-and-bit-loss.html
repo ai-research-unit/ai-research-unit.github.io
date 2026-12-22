@@ -127,7 +127,7 @@ $$</p>
 - per real coordinate, the admissible set is a fraction $2^{-q}$ of the unrestricted congruence choices; the bit count retained is $b$, the bit loss in the congruence sector is $q$;
 - per complex coordinate, the fraction is $2^{-2q}$ and the loss is $2q$ bits;
 - per full biquaternion element, the fraction is $2^{-8q}$ and the loss is $8q$ bits.</p>
-<p>This is the exact coordinatewise accounting; the logarithm base $2$ of the number of allowed lifts in the dyadic sector is $b$ per real coordinate, and the congruence restriction reduces the unrestricted count by the corresponding power of $2$.</p>
+<p>This is the exact coordinatewise accounting; the logarithm base $2$ of the number of allowed lifts in the dyadic sector is $b$ per real coordinate, and the congruence restriction reduces the unrestricted count by the corresponding power of $2$. For a general dyadic resolution $b$, the quotient $\Lambda_b/2^q\Lambda_0$ has $2^{8(b+q)}$ classes. The congruence-sector count $2^{8q}$ listed in the tables counts the residue choices modulo $2^q$ alone.</p>
 <h2 id="the-congruence-fraction">The Congruence Fraction</h2>
 <p>Let $b,q\ge0$ with $b+q&gt;0$. In a real coordinate the dyadic precision contributes $b$ bits and the congruence class contributes $q$ bits. The <strong>congruence fraction</strong> is
 $$
@@ -154,9 +154,9 @@ is carried by the congruence class.</p>
 <h3 id="one-complex-coordinate">One Complex Coordinate</h3>
 <p>Let $z=x+\mathrm{i}y\in\mathbb C$, with precision $b$. Then:
 - dyadic precision: $2b$ bits (real and imaginary parts), coordinatewise error $\le2^{-b-1}$ in each part; Euclidean error $\le\sqrt2\,2^{-b-1}$;
-- congruence modulo $2^q$: $2q$ bits, hence $2^{2q}$ residue classes;
+- congruence modulo $2^q$: $2q$ bits, hence $2^{2q}$ congruence residue classes;
 - total: $2(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.</p>
-<p>For $b=3$, $q=2$: $10$ bits total ($6$ dyadic $+4$ congruence), $\beta=0.6$, $16$ residue classes, error at most $1/16$ per real part and at most $\sqrt2/16\approx0.0884$ in the complex plane.</p>
+<p>For $b=3$, $q=2$: $10$ bits total ($6$ dyadic $+4$ congruence), $\beta=0.6$, $16$ congruence residue classes, error at most $1/16$ per real part and at most $\sqrt2/16\approx0.0884$ in the complex plane.</p>
 <h3 id="one-full-biquaternion-element">One Full Biquaternion Element</h3>
 <p>An element $X\in\mathbb B$ has four complex coordinates, hence eight real coordinates. Then:
 - dyadic precision: $8b$ bits, with each real coordinate error at most $2^{-b-1}$ and Euclidean error at most $2^{1/2-b}$;
@@ -172,7 +172,7 @@ is carried by the congruence class.</p>
 <th style="text-align: right;">congruence bits</th>
 <th style="text-align: right;">total bits</th>
 <th style="text-align: right;">$\beta$</th>
-<th style="text-align: right;">residue classes</th>
+<th style="text-align: right;">congruence classes mod $2^q$</th>
 </tr>
 </thead>
 <tbody>
@@ -243,7 +243,7 @@ in the real basis $\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$. With the lattice $\La
 - dyadic precision: $4b$ bits, each real coordinate error at most $2^{-b-1}$, Euclidean error at most $\sqrt4\,2^{-b-1}=2^{-b}$;
 - congruence modulo $2^q$: $4q$ bits, hence $2^{4q}$ residue classes;
 - total: $4(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.</p>
-<p>For $b=3$, $q=2$: $20$ bits total ($12$ dyadic $+8$ congruence), $\beta=0.6$, $2^8=256$ residue classes, Euclidean error at most $2^{-3}=1/8$.</p>
+<p>For $b=3$, $q=2$: $20$ bits total ($12$ dyadic $+8$ congruence), $\beta=0.6$, $2^8=256$ congruence residue classes, Euclidean error at most $2^{-3}=1/8$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -253,7 +253,7 @@ in the real basis $\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$. With the lattice $\La
 <th style="text-align: right;">congruence bits</th>
 <th style="text-align: right;">total bits</th>
 <th style="text-align: right;">$\beta$</th>
-<th style="text-align: right;">residue classes</th>
+<th style="text-align: right;">congruence classes mod $2^q$</th>
 </tr>
 </thead>
 <tbody>

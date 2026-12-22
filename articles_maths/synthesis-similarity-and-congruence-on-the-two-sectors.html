@@ -123,7 +123,7 @@ $$</p>
 <p>$$
 N(\mathrm{Sd}_Q(X))=N(Q)N(X)N(Q^{*})=\lvert N(Q)\rvert^2N(X).
 $$</p>
-<p>Thus $N$ is preserved exactly for $\lvert N(Q)\rvert=1$. The group $G=\{Q:\lvert N(Q)\rvert=1\}$ contains the central scalars $e^{i\theta}e_t$, which act trivially; on $\mathbb{B}_\Phi$ its effective action is the proper orthochronous orthogonal action of the quadratic $N$, and on $\mathbb{B}_\Psi$ it is the corresponding congruence action of the Hermitian form.</p>
+<p>Thus $N$ is preserved exactly for $\lvert N(Q)\rvert=1$. The group $G=\{Q:\lvert N(Q)\rvert=1\}$ contains the central scalars $\exp(i\theta)e_t$, which act trivially; on $\mathbb{B}_\Phi$ its effective action is the proper orthochronous orthogonal action of the quadratic $N$, and on $\mathbb{B}_\Psi$ it is the corresponding congruence action preserving $N$, not $H$.</p>
 <h2 id="the-intersection">The Intersection</h2>
 <p>The two actions coincide exactly when $U^{*}=U^{-1}$:</p>
 <p>$$
@@ -178,11 +178,19 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The preservation of $\mathrm{Kr}$ by $\mathrm{Sd}_Q$ follows from the restriction rule: $\mathrm{Kr}=N$ on $\mathbb{B}_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb{B}_\Phi$, and $\mathrm{Sd}_Q$ preserves each sector and $N$. The entry for $P$: $\mathrm{Ad}_U$ is an algebra automorphism fixing $2\,\mathrm{Sc}$, so it preserves $P(X,Y)=2\,\mathrm{Sc}(XY)$; for $\mathrm{Sd}_Q$, $P(\mathrm{Sd}_Q X,\mathrm{Sd}_Q Y)=2\,\mathrm{Sc}(QXYQ^{*})$, which equals $P(X,Y)$ for all $X,Y$ exactly when $Q$ is unitary. The table is the reason the two actions are not interchangeable. A congruence can move the scalar part, $H$ and the spectrum while preserving the norm; a $*$-unitary similarity fixes the scalar part, $H$, $\mathrm{Kr}$, $P$ and the spectrum.</p>
+<p>The preservation of $\mathrm{Kr}$ by $\mathrm{Sd}_Q$ follows from the restriction rule: $\mathrm{Kr}=N$ on $\mathbb{B}_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb{B}_\Phi$, and $\mathrm{Sd}_Q$ preserves each sector and $N$. The entry for $P$: $\mathrm{Ad}_U$ is an algebra automorphism fixing $2\,\mathrm{Sc}$, so it preserves $P(X,Y)=\mathrm{Sc}(XY)$; for $\mathrm{Sd}_Q$,
+$$
+P(\mathrm{Sd}_Q X,\mathrm{Sd}_Q Y)=\mathrm{Sc}\bigl((Q^{*}Q)X(Q^{*}Q)Y\bigr),
+$$
+which equals $P(X,Y)$ for all $X,Y$ exactly when $Q^{*}Q=e_t$, that is when $Q$ is $*$-unitary. The table is the reason the two actions are not interchangeable. A congruence can move the scalar part, $H$ and the spectrum while preserving the norm; a $*$-unitary similarity fixes the scalar part, $H$, $\mathrm{Kr}$, $P$ and the spectrum.</p>
 <h2 id="orbits-and-frames">Orbits and Frames</h2>
 <p>On $\mathbb{B}_\Phi$, with $X=ip_0e_t+\vec p$ and $N(X)=-p_0^2+\lvert\vec p\rvert^2$, the congruence group $G$ leaves each level set of $N$ invariant. The non-zero orbits are the two sheets of the timelike hyperboloids, the one spacelike hyperboloid and the two non-zero null sheets; the origin is fixed. On $\mathbb{B}_\Psi$, the $*$-unitary similarities are unitary conjugations in the matrix image. They preserve the trace $2\,\mathrm{Sc}$, the norm and the spectrum. The larger congruence group with $\lvert N(Q)\rvert=1$ need not preserve the trace: it moves the scalar part.</p>
 <h2 id="the-null-parameter-degeneration">The Null-Parameter Degeneration</h2>
-<p>A congruence with $N(Q)\ne0$ is invertible. If $Q\ne0$ and $N(Q)=0$, then $Q$ is a zero divisor of rank one in the matrix image, and $\mathrm{Sd}_Q$ has rank at most one as a complex-linear map; it collapses the cone and its image is small. This degeneration is a property of the larger congruence group and not of the $*$-unitary subgroup, whose elements have $\lvert N(U)\rvert=1$.</p>
+<p>A congruence with $N(Q)\ne0$ is invertible. If $Q\ne0$ and $N(Q)=0$, write $Q=uv^{*}$ in the matrix image with column vectors $u,v$. Then
+$$
+\mathrm{Sd}_Q(X)=u(v^{*}Xv)u^{*}.
+$$
+As a complex-linear map $\mathrm{Sd}_Q$ has rank one, image the complex line $\mathbb{C}uu^{*}$ and kernel the complex hyperplane $\{X:v^{*}Xv=0\}$. On $\mathbb{B}_\Phi$ the scalar $v^{*}Xv$ is purely imaginary, so the image is the real line $i\mathbb{R}uu^{*}$. This degeneration is a property of the larger congruence family and not of the $*$-unitary subgroup, whose elements have $\lvert N(U)\rvert=1$.</p>
 <h2 id="limits">Limits</h2>
 <p>The article compares two algebraic group actions. It assumes no physical change of frame, no physical transformation group and no probability interpretation.</p>
 <h2 id="summary">Summary</h2>

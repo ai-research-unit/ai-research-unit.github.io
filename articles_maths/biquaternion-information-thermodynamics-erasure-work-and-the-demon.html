@@ -138,7 +138,7 @@ $$</p>
 $$
 W_{\mathrm{ext}}\le \frac{1}{\beta}I(X:S).
 $$
-The record is an auxiliary register with its own entropy; the mutual information counts the correlation that the feedback can convert into work. Erasing the record removes that correlation and pays the corresponding entropy cost. The demon is not a violation of the second law; it is a bookkeeping of the memory.</p>
+The record is an auxiliary register with its own entropy. The mutual information bounds the work the feedback can extract. Erasing the record costs at least $\beta^{-1}H(X)$, and $H(X)\ge I(X:S)$. The demon is not a violation of the second law; it is a bookkeeping of the memory.</p>
 <p><strong>A biased state.</strong> For $\tilde\rho=\frac12(e_t+i r\vec e_z)$ the outcome probabilities are $p_\pm=(1\pm r)/2$ and
 $$
 I(X:S)=h_{\mathrm{nat}}\!\left(\frac{1+r}{2}\right)=S(\tilde\rho)
@@ -171,8 +171,8 @@ for a measurement in the Peirce basis, because the measurement is a rank-one pro
 </tr>
 <tr>
 <td>erase record</td>
-<td>$W\ge\beta^{-1}I(X:S)$</td>
-<td>correlation removed</td>
+<td>$W\ge\beta^{-1}H(X)\ge\beta^{-1}I(X:S)$</td>
+<td>record entropy removed</td>
 </tr>
 <tr>
 <td>full demon cycle</td>

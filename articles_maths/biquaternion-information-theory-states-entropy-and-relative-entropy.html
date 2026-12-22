@@ -244,7 +244,7 @@ Therefore
 $$
 S(\tilde\rho)=h_{\mathrm{nat}}\!\left(\frac{1+\sqrt{1-4N(\tilde\rho)}}{2}\right),
 $$
-so the von Neumann entropy is a function of the biquaternion norm alone, decreasing from $\ln2$ at $N=0$ to $0$ at $N=\frac14$.</p>
+so the von Neumann entropy is a function of the biquaternion norm alone, increasing from $0$ at $N=0$ to $\ln2$ at $N=\frac14$.</p>
 <p><em>Proof.</em> The determinant of $t e_t+i\vec s$ is $t^2-|\vec s|^2$; setting $t=\frac12$ and $\vec s=\vec r/2$ gives the expression for $N$. The eigenvalues are $\frac{1\pm|\vec r|}{2}$ and $|\vec r|=\sqrt{1-4N}$; substitution in the Bloch-vector formula gives the entropy.</p>
 <p><strong>Theorem (normalisation, invariance, concavity).</strong> For every state $\tilde\rho$,
 $$
@@ -253,12 +253,12 @@ $$
 0\le S_{\mathrm{bit}}(\tilde\rho)\le1\quad\text{bit}.
 $$
 The lower bound is attained at pure states, the upper bound at $e_t/2$. The entropy is invariant under every $*$-unitary conjugation $\tilde\rho\mapsto U\tilde\rho U^*$, and it is concave on the state set.</p>
-<p><em>Proof.</em> The function $-x\ln x$ is strictly concave on $[0,1]$ and its maximum is $1/e$. The spectral definition therefore gives the bounds. A $*$-unitary conjugation preserves the spectrum. Concavity follows from the spectral functional calculus: for $\tilde\rho_t=(1-t)\tilde\rho_0+t\tilde\rho_1$,
+<p><em>Proof.</em> On a two-level state the eigenvalues are $p_+,p_-\ge0$ with $p_++p_-=1$, and $S=h_{\mathrm{nat}}(p_+)$ with $h_{\mathrm{nat}}$ concave and maximal at $1/2$, with maximum $\ln2$. This gives the bounds. A $*$-unitary conjugation preserves the spectrum. Concavity follows from the spectral functional calculus: for $\tilde\rho_t=(1-t)\tilde\rho_0+t\tilde\rho_1$,
 $$
 -S(\tilde\rho_t)=2\mathrm{Sc}(\tilde\rho_t\log\tilde\rho_t)
  \le (1-t)2\mathrm{Sc}(\tilde\rho_0\log\tilde\rho_0)+t\,2\mathrm{Sc}(\tilde\rho_1\log\tilde\rho_1),
 $$
-by operator convexity of $x\mapsto x\log x$ on the positive cone; the resulting inequality says precisely that $S$ is concave. Equality in the strict case requires the two states to commute and have the same spectral projectors on the support.</p>
+by operator convexity of $x\mapsto x\log x$ on the positive cone; the resulting inequality says precisely that $S$ is concave. Equality holds if and only if $\tilde\rho_0=\tilde\rho_1$.</p>
 <p><strong>Proposition (diagonal specialization).</strong> If $\tilde\rho=p\widetilde\Pi_{\mathrm{id},++} +(1-p)\widetilde\Pi_{\mathrm{id},--}$ is diagonal in a Peirce basis, then
 $$
 S(\tilde\rho)=H_{\mathrm{nat}}(p,1-p)=h_{\mathrm{nat}}(p)
@@ -275,13 +275,13 @@ $$
 S(\tilde\rho\|\sigma)\ge0,
 $$
 with equality if and only if $\tilde\rho=\sigma$. The quantity is not symmetric in its two arguments.</p>
-<p><em>Proof.</em> Write the spectral resolutions $\tilde\rho=\sum_i p_iP_i$ and $\sigma=\sum_j q_jQ_j$ in a common basis. The function $x\mapsto-\ln x$ is convex, so Jensen's inequality gives
+<p><em>Proof.</em> Write the spectral resolutions $\tilde\rho=\sum_i p_iP_i$ and $\sigma=\sum_j q_jQ_j$. For each $i$ the numbers $w_{ij}=2\,\mathrm{Sc}(P_iQ_j)$ are nonnegative and sum to $1$ over $j$. The function $x\mapsto-\ln x$ is convex, so Jensen's inequality gives
 $$
 2\,\mathrm{Sc}\bigl(\tilde\rho(\log\tilde\rho-\log\sigma)\bigr)
  =\sum_i p_i\ln p_i-\sum_{i,j}p_i\ln q_j\,2\,\mathrm{Sc}(P_iQ_j)
  \ge\sum_i p_i\ln p_i-\sum_i p_i\ln\!\Bigl(\sum_jq_j2\,\mathrm{Sc}(P_iQ_j)\Bigr).
 $$
-The inner sums are the diagonal weights of $\sigma$ in the eigenbasis of $\tilde\rho$, and ordinary relative entropy of probability vectors is nonnegative with equality iff the vectors agree. Equality in the full matrix inequality forces $P_i$ and $Q_j$ to commute on the support, hence $\tilde\rho=\sigma$.</p>
+The inner sums are the diagonal weights $w_i=2\,\mathrm{Sc}(P_i\sigma)$, so the last expression is the ordinary relative entropy of $(p_i)$ and $(w_i)$ and is nonnegative. Equality in both Jensen's inequality and the relative-entropy bound holds if and only if $\tilde\rho=\sigma$.</p>
 <p><strong>Theorem (data processing).</strong> Let $\mathcal E:\mathbb B\to\mathbb B$ be a CPTP map. Then for all states $\tilde\rho,\sigma$,
 $$
 S(\mathcal E(\tilde\rho)\|\mathcal E(\sigma))\le S(\tilde\rho\|\sigma).
