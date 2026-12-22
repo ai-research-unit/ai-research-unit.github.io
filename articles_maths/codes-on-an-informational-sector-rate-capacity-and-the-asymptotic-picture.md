@@ -184,5 +184,5 @@ A code rate is not a capacity, and a Holevo quantity is not an entropy of a sing
 
 - [Accessible Information: The Holevo Bound and Discord](accessible-information-the-holevo-bound-and-discord.html). The Holevo bound and accessible information.
 - [Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation](channels-completely-positive-maps-kraus-choi-and-stinespring.html). Channels between finite-dimensional algebras.
-- [Rate, Capacity and the Asymptotics of Codes](rate-capacity-and-the-asymptotics-of-codes.html). The classical Part III treatment of codes and capacity.
+- [Rate, Capacity and the Asymptotics of Codes](rate-capacity-and-the-asymptotics-of-codes.html). The classical Part V treatment of codes and capacity.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The overview of the lifts.

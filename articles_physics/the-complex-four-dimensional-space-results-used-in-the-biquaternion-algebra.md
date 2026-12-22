@@ -416,3 +416,5 @@ The sources of this entry. The two predicates and the modes, [The Spectrum of a 
 The conventions. [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html) records which of the physical names are forced by the algebra and which are chosen.
 
 The sector readings. [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html) and [The Element and the Conjugations in the Informational Sector](the-element-and-the-conjugations-in-the-informational-sector.html) read the element and the conjugations on the two slices.
+
+*The common object.* [The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone](../articles_maths/the-common-object-on-the-biquaternion-algebra.html) states in the general setting the space, star, forms, trace and cone that this entry states for the biquaternion algebra.

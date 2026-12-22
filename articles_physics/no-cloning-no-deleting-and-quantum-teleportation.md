@@ -5,7 +5,7 @@
 
 ## Introduction
 
-This article proves three elementary linear-algebraic facts about a finite-dimensional complex Hilbert space $H$ of dimension $d\ge2$: no linear map clones every unit vector, no isometry deletes one copy of every pure tensor, and a maximally entangled vector together with an orthonormal basis of $H\otimes H$ transfers an arbitrary vector to a second system by a unitary depending on the basis label. The objects are vectors, linear maps, inner products and traces; no physical interpretation and no model of an experiment is assumed. The biquaternion ($d=2$) case is *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction* in Part VI.
+This article proves three elementary linear-algebraic facts about a finite-dimensional complex Hilbert space $H$ of dimension $d\ge2$: no linear map clones every unit vector, no isometry deletes one copy of every pure tensor, and a maximally entangled vector together with an orthonormal basis of $H\otimes H$ transfers an arbitrary vector to a second system by a unitary depending on the basis label. The objects are vectors, linear maps, inner products and traces; no physical interpretation and no model of an experiment is assumed. The biquaternion ($d=2$) case is *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction* in Part VIII.
 
 ## No-Cloning
 
@@ -129,7 +129,7 @@ This is the complete linear-algebraic content of the protocol: the maximally ent
 
 - The general bipartite background is *Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound* in this category.
 - The Weyl operators and their commutation relations are the $d$-dimensional case of *Mutually Unbiased Bases and the Kochen–Specker Obstruction* in this category.
-- The channel side of the same maps is *Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint*; the biquaternion protocols are *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction* in Part VI; the biquaternion measurement theory is *Biquaternion Measurements: POVMs, Effects and the Positive Cone*.
+- The channel side of the same maps is *Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint*; the biquaternion protocols are *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction* in Part VIII; the biquaternion measurement theory is *Biquaternion Measurements: POVMs, Effects and the Positive Cone*.
 
 ## Summary
 

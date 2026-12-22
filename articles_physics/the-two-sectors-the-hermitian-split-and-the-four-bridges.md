@@ -271,3 +271,5 @@ The algebra splits into the material and the informational sectors, the eigenspa
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), §*The Three Splits*, for the Cartan exponents and the difference between a split and a pairing.
 
 The sector readings. [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html) and [The Element and the Conjugations in the Informational Sector](the-element-and-the-conjugations-in-the-informational-sector.html) give the element tables on the two slices.
+
+*The two sectors and the exchange.* [The Two Sectors and the Exchange on the Biquaternion Algebra](../articles_maths/the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html) is the common-setting counterpart of the split and the exchange; [The Two Sectors on Biquaternions: Comparison and Relations](../articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) is the comparison series that reads the pair.

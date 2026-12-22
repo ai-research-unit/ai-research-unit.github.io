@@ -459,3 +459,5 @@ Each obstruction is proved from the defining relations and is stated with its co
 - S. Adler, *Quaternionic Quantum Mechanics and Quantum Fields* (Oxford University Press, 1995), for the quaternionic scalar-field programme, its unitarity conditions, and the obstructions it meets.
 - E. Artin, *Geometric Algebra* (Interscience, 1957), for the biquaternion norm, its multiplicativity, and the identification of the unit-norm group with the double cover of the Lorentz group.
 - M. A. Nielsen and I. L. Chuang, *Quantum Computation and Quantum Information* (Cambridge University Press, 2000), for composite systems, the tensor product of qubits, and the Bloch-ball picture of a single qubit.
+
+*The boundary in the general theory.* [Classification of the Finite-Dimensional Cases: The Biquaternion Algebra](../articles_maths/classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html) states the ten requirements and the minimal complex case; the obstructions of this catalogue are the failures of the requirements the biquaternion algebra does not meet.

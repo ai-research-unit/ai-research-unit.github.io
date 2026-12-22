@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The category states the quantum formalism on the arena Algebra defines and its own informational-sector sections read: the qubit's state space is the normalised slice of the positive cone of $\mathbb{B}_{\Psi}$, observables are Hermitian elements, probabilities are twice the scalar part, evolution is the $*$-unitary congruence, measurement is an effect resolution, composition is the tensor product; the proofs are in Part VI mathematics and the category adapts them.
+**Claim.** The category states the quantum formalism on the arena Algebra defines and its own informational-sector sections read: the qubit's state space is the normalised slice of the positive cone of $\mathbb{B}_{\Psi}$, observables are Hermitian elements, probabilities are twice the scalar part, evolution is the $*$-unitary congruence, measurement is an effect resolution, composition is the tensor product; the proofs are in Part VIII mathematics and the category adapts them.
 
 **Symbols:** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$; $\mathbb{B}_{\Psi}$ the Hermitian sector; $\tilde Ϛ_\Psi=\frac12(e_t+i\vec s_\Psi)$ the state; $\mathrm{Sc}$ the scalar part; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $\tilde U\tilde U^{*}=e_t$ the $*$-unitary rotor.
 
@@ -19,7 +19,7 @@ State: a positive Hermitian element of weight one. Observable/effect: Hermitian 
 
 ### 3. The frontier table and the master map
 
-Each axiom of the operational core is paired with its algebra object and its theorem, correspondence or postulate; the framework's own content is the identification of the sector and the norm with the state cone. The master map is mathematics primary $\to$ lift $\to$ adaptation $\to$ instance: Part III and Part VI prove, this category adapts, the Generic Model and the bands instantiate.
+Each axiom of the operational core is paired with its algebra object and its theorem, correspondence or postulate; the framework's own content is the identification of the sector and the norm with the state cone. The master map is mathematics primary $\to$ lift $\to$ adaptation $\to$ instance: Part V and Part VIII prove, this category adapts, the Generic Model and the bands instantiate.
 
 ### 4. Scope
 
@@ -35,11 +35,11 @@ It does not derive Hilbert-space structure from the biquaternion algebra: $\math
 2. Observables, effects, probabilities and evolution are read off the Hermitian form and the $*$-unitary congruence.
 3. Measurement is a POVM, composition is the tensor product.
 4. The frontier table states which statements are standard correspondences and which are the framework's identifications.
-5. The proofs are in Part III and Part VI mathematics; the Generic Model supplies the dynamics.
+5. The proofs are in Part V and Part VIII mathematics; the Generic Model supplies the dynamics.
 
 ## One-Sentence Version
 
-The category is the physical adaptation of the mathematics Part VI biquaternion information-theory series, stating the five operations of the formalism on the cone slice of $\mathbb{B}_{\Psi}$ and marking the frontier with Algebra, Relativity, the Generic Model and mathematics.
+The category is the physical adaptation of the mathematics Part VIII *Informational Theory on Biquaternions* series, stating the five operations of the formalism on the cone slice of $\mathbb{B}_{\Psi}$ and marking the frontier with Algebra, Relativity, the Generic Model and mathematics.
 
 ## What This Simplification Omits
 

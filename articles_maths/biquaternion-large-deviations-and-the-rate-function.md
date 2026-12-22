@@ -148,5 +148,5 @@ This is the precise link between the biquaternion relative entropy, the tensor-p
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The relative entropy whose rate appears here.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Outcome distributions and POVMs.
 - [Biquaternion Entropy Rates and Tensor Powers](biquaternion-entropy-rates-and-tensor-powers.html). Tensor powers and the relative-entropy rate.
-- [Large Deviations and the Rate Function](large-deviations-and-the-rate-function.html). The general Part III treatment of Cramér and Sanov.
+- [Large Deviations and the Rate Function](large-deviations-and-the-rate-function.html). The general Part V treatment of Cramér and Sanov.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

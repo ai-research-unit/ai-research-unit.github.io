@@ -208,6 +208,6 @@ and for every $\ell<n$, the fraction with $K(x)\le\ell$ is at most $2^{\ell+1-n}
 
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy used in the lower bound.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Peirce outcomes and probabilities.
-- [Entropy and Description Length](entropy-and-description-length.html). The general Part III treatment of prefix codes and MDL.
+- [Entropy and Description Length](entropy-and-description-length.html). The general Part V treatment of prefix codes and MDL.
 - [Biquaternion Method of Types and the Counting of Errors](biquaternion-method-of-types-and-the-counting-of-errors.html). Type-class counting used in the block coding and MDL asymptotics.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

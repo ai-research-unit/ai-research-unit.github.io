@@ -163,6 +163,6 @@ For $A=M_2(\mathbb C)$, $d=4$: the Hermitian slice has $4$ real coordinates, dya
 
 - [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html). The Hermitian slice and the dimension identity $\dim_{\mathbb R}A^+=\dim_{\mathbb C}A$.
 - [The Informational Sector of the Matrix Algebras](the-informational-sector-of-the-matrix-algebras.html). The dimension count for $M_n(\mathbb C)$, $M_n(\mathbb R)$ and $M_n(\mathbb H)$.
-- [Congruence, Dyadic Approximation and Bit Loss](congruence-dyadic-approximation-and-bit-loss.html). The classical Part III treatment of congruence and dyadic approximation.
+- [Congruence, Dyadic Approximation and Bit Loss](congruence-dyadic-approximation-and-bit-loss.html). The classical Part V treatment of congruence and dyadic approximation.
 - [Entropy and Relative Entropy on an Informational Sector](entropy-and-relative-entropy-on-an-informational-sector.html). The entropy, distinguished from coordinate bit counts.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The overview of the lifts.

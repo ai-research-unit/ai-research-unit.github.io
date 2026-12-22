@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The entropy of one state is a finite-dimensional quantity. The entropy rate is its asymptotic version: for a growing register, the entropy per factor. In the biquaternion framework the $n$-factor register is $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, and the entropy rate of a consistent family of states is the Fekete limit of its subadditive entropy. This is the first of the three asymptotic lifts of the Part III theory; it adapts *Biquaternion Entropy Rates and Tensor Powers* and the Part III Shannon–McMillan–Breiman article.
+The entropy of one state is a finite-dimensional quantity. The entropy rate is its asymptotic version: for a growing register, the entropy per factor. In the biquaternion framework the $n$-factor register is $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, and the entropy rate of a consistent family of states is the Fekete limit of its subadditive entropy. This is the first of the three asymptotic lifts of the Part V theory; it adapts *Biquaternion Entropy Rates and Tensor Powers* and the Part V Shannon–McMillan–Breiman article.
 
 **Statement.** Let $\tilde\rho^{(n)}$ be a sequence of states on $\mathbb{B}^{\otimes n}$ with consistent marginals. Subadditivity across a cut gives $S(\tilde\rho^{(n+m)})\le S(\tilde\rho^{(n)})+S(\tilde\rho^{(m)})$. For a stationary family Fekete's lemma gives the entropy rate
 
@@ -63,6 +63,6 @@ The entropy-rate article is the first asymptotic lift. The large-deviation artic
 ## Further Reading
 
 - [Biquaternion Entropy Rates and Tensor Powers](../articles_maths/biquaternion-entropy-rates-and-tensor-powers.html), the proof primary.
-- [Entropy Rates and the Shannon–McMillan–Breiman Theorem](../articles_maths/entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html), the Part III primary.
+- [Entropy Rates and the Shannon–McMillan–Breiman Theorem](../articles_maths/entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html), the Part V primary.
 - [Large Deviations and the Rate Function in Biquaternionic Form](large-deviations-and-the-rate-function-in-biquaternionic-form.html), the second asymptotic lift.
 - [Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form](codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html), the third.

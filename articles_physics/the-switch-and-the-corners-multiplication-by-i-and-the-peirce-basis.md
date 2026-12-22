@@ -415,3 +415,5 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 - [Biquaternion Physical Interpretation of Operator Chirality](biquaternion-physical-interpretation-of-operator-chirality.html), for the root-independence of the operator content.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html), for the mixed corners as complex lines and the frame group.
 - [The Special Decomposition of a Biquaternion under a Peirce Basis](../articles_maths/the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html), for what is intrinsic and what is a choice in the Peirce data.
+
+*The exchange in the general setting.* [The Two Sectors and the Exchange on the Biquaternion Algebra](../articles_maths/the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html) states the exchange $J$ of which the switch is the instance on the Peirce basis.

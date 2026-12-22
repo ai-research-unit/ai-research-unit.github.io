@@ -166,7 +166,7 @@ An analogue of Shearer can be derived for commuting or selected measurements, bu
 
 ## Further Reading
 
-- [Shearer's Inequality and the Entropy Method](shearers-inequality-and-the-entropy-method.html). The general Part III article.
+- [Shearer's Inequality and the Entropy Method](shearers-inequality-and-the-entropy-method.html). The general Part V article.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). Strong subadditivity and the cut bound.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Tensor factors and partial trace.
 - [Biquaternion Description Length and Prefix Codes](biquaternion-description-length-and-prefix-codes.html). Entropy and counting for binary Peirce outcomes.

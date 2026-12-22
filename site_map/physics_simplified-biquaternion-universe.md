@@ -22,6 +22,10 @@
 
 <a href="../articles_physics_simplified/a-brief-history-of-biquaternions-in-physics_simplified.html">A Brief History of Biquaternions in Physics (simplified)</a>
 
+### Informational-Material Theory
+
+<a href="../articles_physics_simplified/informational-material-theory-on-the-biquaternion-universe_simplified.html">Informational-Material Theory on the Biquaternion Universe: The Physical Reading (simplified)</a>
+
 ### Structural & Algebraic Results
 
 <a href="../articles_physics_simplified/the-unit-metric-in-the-biquaternion-universe_simplified.html">The Unit Metric in the Biquaternion Universe (simplified)</a>

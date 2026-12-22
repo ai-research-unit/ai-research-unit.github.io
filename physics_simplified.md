@@ -75,6 +75,11 @@
 
 <a href="articles_physics_simplified/a-brief-history-of-biquaternions-in-physics_simplified.html">A Brief History of Biquaternions in Physics (simplified)</a>
 <!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of Hamilton's quaternions) is older than special relativity and older by three quarters of a century than the quantum physics of spin, and it is the algebra in which the Pauli matrices, the two-component spinors and the double cover of the Lorentz group are written — but the history shows only that the algebra was old, rich and structurally sufficient, not that it is nature's, nor that the biquaternion tradition anticipated the physics that later used it. -->
+### Informational-Material Theory
+
+<a href="articles_physics_simplified/informational-material-theory-on-the-biquaternion-universe_simplified.html">Informational-Material Theory on the Biquaternion Universe: The Physical Reading (simplified)</a>
+<!-- one entry point to the mathematics block Informational-Material Theory on Biquaternions: the common setting, the common object, the two sectors and the exchange, the classification, and where each mathematics series is read in physics. -->
+
 ### Structural & Algebraic Results
 
 <a href="articles_physics_simplified/the-unit-metric-in-the-biquaternion-universe_simplified.html">The Unit Metric in the Biquaternion Universe (simplified)</a>
@@ -156,7 +161,7 @@
 #### The Four-Dimensional Complex Space
 
 <a href="articles_physics_simplified/introduction-to-the-biquaternion-algebra-physical-interpretations_simplified.html">Introduction to the Biquaternion Algebra Physical Interpretations (simplified)</a>
-<!-- This category is derived from the Mathematical menu and inherits its order: it takes the two hundred and fifty-seven articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with fifty-six articles in four sections and twenty-one subsections — and this introduction is entry 1 of the first section, the index of the other fifty-five. -->
+<!-- This category is derived from the Mathematical menu and inherits its order: it takes the two hundred and eighty-four articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with fifty-six articles in four sections and twenty-one subsections — and this introduction is entry 1 of the first section, the index of the other fifty-five. -->
 
 <a href="articles_physics_simplified/the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra_simplified.html">The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra (simplified)</a>
 <!-- One biquaternion element $\tilde Q$ (an element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$) carries eight real coordinates that read as two ledgers at once — a material four-coordinate $\tilde R_\Phi$ and an informational label $\tilde H_\Psi$, which are exactly its two Hermitian projections — and the four conjugations cut the algebra into six remarkable subspaces whose inertias give the Lorentzian sign pattern, with the norm separating invertibles from zero divisors and the square and the roots adding two more readings of the same element. -->
@@ -374,7 +379,7 @@
      the operational core — states, channels, measurements with effects, decoherence and Gleason — the
      multi-qubit composition and the register articles, thermality and information thermodynamics, entropy
      rates, large deviations and codes, and contextuality, Bell inequalities and the quantum–classical divide.
-     It is the physics adaptation of the mathematics Part VI biquaternion Information Theory series. **Scope limit:** the biquaternion series covers $d=2$ and $d=2^n$ registers; the general-dimension
+     It is the physics adaptation of the mathematics Part VIII series *Informational Theory on Biquaternions*. **Scope limit:** the biquaternion series covers $d=2$ and $d=2^n$ registers; the general-dimension
      theorems (Schmidt, MUB/KS, no-cloning, Bell bounds) and the qutrit boundary sit outside that algebra. The
      Generic Model keeps its own informational sector, whose articles state what the action, the Lagrangian,
      the promotion, the field equation, the fluid equations and the thermodynamic closure add to this layer.
@@ -382,8 +387,8 @@
      field is promoted. *Biquaternion Universe Generic Model* assumes this layer throughout and restates none
      of it; the promotion of a bracket to a commutator, the Fock space, the action, the Lagrangian, the fluid
      equations and the thermal state belong to that category and stay there. **The proof-level primaries are in
-     mathematics:** Part VI biquaternion Information Theory for the finite-dimensional quantum-information
-     core and Part III `## Information Theory` for the classical/asymptotic/thermodynamic background; the
+     mathematics:** Part VIII *Informational Theory on Biquaternions* for the finite-dimensional quantum-information
+     core and Part V `## Informational Theory` for the classical/asymptotic/thermodynamic background; the
      articles here adapt and interpret them. **No mathematics article depends on this category.** -->
 
 ### Observables, States and Forms
@@ -516,17 +521,17 @@
 ### Thermality and Information Thermodynamics
 
 <a href="articles_physics_simplified/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form_simplified.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form (simplified)</a>
-<!-- finite-dimensional Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
+<!-- finite-dimensional Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
-<!-- adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
+<!-- adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
 <a href="articles_physics_simplified/thermality-kms-states-and-the-modular-flow-in-biquaternionic-form_simplified.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form (simplified)</a>
-<!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state; modular flow and modular conjugation; the Tomita operator; adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
+<!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state; modular flow and modular conjugation; the Tomita operator; adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
-<!-- adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
+<!-- adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
 <a href="articles_physics_simplified/temperature-as-a-period-and-thermal-time-in-biquaternionic-form_simplified.html">Temperature as a Period and Thermal Time in Biquaternionic Form (simplified)</a>
-<!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
+<!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
 <!-- the Lyapunov exponents of the informational sector; reversible rotor flow is neutral; channel semigroups are contractions; the dephasing spectrum; no positive exponents and zero Kolmogorov–Sinai entropy. -->
 

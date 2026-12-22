@@ -66,6 +66,6 @@ the relative entropy of the empirical frequency from $p$.
 ## Further Reading
 
 - [Biquaternion Large Deviations and the Rate Function](../articles_maths/biquaternion-large-deviations-and-the-rate-function.html), the proof primary.
-- [Large Deviations and the Rate Function](../articles_maths/large-deviations-and-the-rate-function.html), the Part III primary.
+- [Large Deviations and the Rate Function](../articles_maths/large-deviations-and-the-rate-function.html), the Part V primary.
 - [Entropy Rates and Tensor Powers in Biquaternionic Form](entropy-rates-and-tensor-powers-in-biquaternionic-form.html), the first asymptotic lift.
 - [Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form](codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html), the third lift.

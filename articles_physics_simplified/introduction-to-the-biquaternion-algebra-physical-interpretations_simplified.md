@@ -3,17 +3,18 @@
 ----> <a href="../articles_physics/introduction-to-the-biquaternion-algebra-physical-interpretations.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** This category is derived from the Mathematical menu and inherits its order: it takes the two hundred and fifty-seven articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with fifty-six articles in four sections and twenty-one subsections — and this introduction is entry 1 of the first section, the index of the other fifty-five. The restructure of the mathematics *Algebra* block is carried into that first section: its subsections are the block's subsections, under the same names and in the same order.
+**Claim.** This category is derived from the Mathematical menu and inherits its order: it takes the two hundred and eighty-four articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with fifty-six articles in four sections and twenty-one subsections — and this introduction is entry 1 of the first section, the index of the other fifty-five. The restructure of the mathematics *Algebra* block is carried into that first section: its subsections are the block's subsections, under the same names and in the same order.
 
-The compression is a little under five to one, and the ratio is not a target but what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
+The compression is a little over five to one, and the ratio is not a target but what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
 
 | Mathematics part | Mathematics articles |
 |---|---|
-| Algebra | $197$ |
+| Algebra | $204$ |
 | Topology | $4$ |
-| Analysis | $39$ |
+| Analysis | $19$ |
 | Geometry | $17$ |
-| Total | $257$ |
+| Informational-Material Theory on Biquaternions | $40$ |
+| Total | $284$ |
 
 ## The Load-Bearing Ideas
 
@@ -72,7 +73,7 @@ Of the twenty-one subsections: *The Biquaternion Universe and Its Objects* carri
 
 ## Five-Sentence Summary
 
-1. The category is derived from the Mathematical menu and inherits its order, compressing two hundred and fifty-seven mathematics articles into fifty-six physics entries in four sections and twenty-one subsections, with the first section's subsections carrying the names and the order of the restructured mathematics *Algebra* block.
+1. The category is derived from the Mathematical menu and inherits its order, compressing two hundred and eighty-four mathematics articles into fifty-six physics entries in four sections and twenty-one subsections, with the first section's subsections carrying the names and the order of the restructured mathematics *Algebra* block.
 2. Five rules govern the derivation, the load-bearing one being that no derived article exists without an interpretation, with three archived articles the only exceptions, plus eight named multi-entry subsections and three companions.
 3. The order is the order of dependence, so the spin comes last, after the rotations and the groups, because a spin is a weight of a representation of a rotation.
 4. Every entry links its mathematics in a source table that is a contract, states the result in brief, gives labelled interpretations that are sentences and not metaphors, and states the boundaries of each.
@@ -84,7 +85,7 @@ Derive the physics from the menu rather than from the algebra, one entry to one 
 
 ## What This Simplification Omits
 
-- The full source listing of the two hundred and fifty-seven mathematics articles, the per-subsection table of all fifty-six entries with their titles, and the Summary of Notation.
+- The full source listing of the two hundred and eighty-four mathematics articles, the per-subsection table of all fifty-six entries with their titles, and the Summary of Notation.
 - The Further Reading and the detailed per-subsection table of the fifty-six entries and their cross-category pointers.
 
 Kept: the inherited order and the five-to-one compression with the part-by-part counts; all five rules with the eight named multi-entry subsections and the three companions, and the zero-divisor and unipotent-product readings carried inside the entries; the dependency order and the spin's last position with its reason and the fourteen-to-four block; the four-part article form, the source table as contract, the interpretation-as-sentence rule with its examples, the boundary rule with the zero-divisor cone and its two readings, and the five departing entries; the carrier-and-closure sentence with the three carriers and their dimensions; and the four limits of the category plus the archive rules and the three articles kept whole.

@@ -173,7 +173,7 @@ The minimum is attained, and the spectrum is a compact Hausdorff space in the to
 ## Further Reading
 
 - [Spectral Points on an Informational Sector](spectral-points-on-an-informational-sector.html). The spectral points and their order.
-- [Asymptotic Tensor Rank and the Asymptotic Spectrum](asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). The classical Part III article on Strassen's theory.
+- [Asymptotic Tensor Rank and the Asymptotic Spectrum](asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). The classical Part V article on Strassen's theory.
 - [Registers: Tensor Products, Partial Trace and Entanglement](registers-tensor-products-partial-trace-and-entanglement.html). Tensor products and the diagonal two-term and three-term one-excitation tensors.
 - [Large Deviations on an Informational Sector](large-deviations-on-an-informational-sector.html). Exponential rates and entropy.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The overview of the lifts.

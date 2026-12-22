@@ -207,6 +207,6 @@ The distinction is the same as in *Biquaternion Measurements*: probabilities are
 
 - [Biquaternion Large Deviations and the Rate Function](biquaternion-large-deviations-and-the-rate-function.html). Sanov's theorem and the rate $D(P\|Q)$.
 - [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html). Error-counting bounds and capacity.
-- [The Method of Types and the Counting of Errors](the-method-of-types-and-the-counting-of-errors.html). The general Part III article.
+- [The Method of Types and the Counting of Errors](the-method-of-types-and-the-counting-of-errors.html). The general Part V article.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Outcome probabilities for a fixed POVM.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

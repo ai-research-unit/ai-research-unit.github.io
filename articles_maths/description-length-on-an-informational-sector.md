@@ -152,5 +152,5 @@ Kolmogorov complexity is a description length defined for finite binary strings 
 
 - [Entropy and Relative Entropy on an Informational Sector](entropy-and-relative-entropy-on-an-informational-sector.html). The entropy used in the bound.
 - [Measurements: POVMs, Effects and the Positive Cone](measurements-povms-effects-and-the-positive-cone.html). Outcome probabilities.
-- [Entropy and Description Length](entropy-and-description-length.html). The classical Part III treatment of Kraft, source coding and MDL.
+- [Entropy and Description Length](entropy-and-description-length.html). The classical Part V treatment of Kraft, source coding and MDL.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The overview of the lifts.

@@ -393,3 +393,5 @@ The symplectic form is the antisymmetric (imaginary) part of one Hermitian pairi
 - W. R. Hamilton, *Lectures on Quaternions* (Hodges and Smith, 1853), for the quaternion product and its conjugate.
 
 The sector readings. [The Analysis, the Transform and the Singular Sets in the Material Sector](the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html) and [The Analysis, the Transform and the Singular Sets in the Informational Sector](the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html) read the symplectic form and the norm cone on the two slices.
+
+*The material-sector analysis.* [The Symplectic Structure and the Exterior Square of the Material Sector](../articles_maths/material-theory-symplectic-structure-and-exterior-square.html) is the material-sector article on the symplectic structure.

@@ -154,6 +154,6 @@ Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units i
 ## Further Reading
 
 - [Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum](biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). Rank, flattenings, asymptotic rank and Strassen's theorem.
-- [Spectral Points and the Restriction Order](spectral-points-and-the-restriction-order.html). The general Part III article.
+- [Spectral Points and the Restriction Order](spectral-points-and-the-restriction-order.html). The general Part V article.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The two-factor placements, Bell idempotents and reductions.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

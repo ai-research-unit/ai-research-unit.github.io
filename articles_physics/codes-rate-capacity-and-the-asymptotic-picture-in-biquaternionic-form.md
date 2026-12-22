@@ -5,7 +5,7 @@
 
 ## Introduction
 
-Coding theory asks how many messages can be sent through a noisy channel with vanishing error. Its finite-dimensional objects are block codes and their rate; its asymptotic statement is the capacity theorem. In the biquaternion framework the classical code lives in the diagonal Peirce outcomes of the register $\mathbb{B}^{\otimes n}$, while the state-valued channel is a completely positive trace-preserving map with a Holevo capacity. This is the third asymptotic lift; it adapts *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture* and the Part III rate–capacity article.
+Coding theory asks how many messages can be sent through a noisy channel with vanishing error. Its finite-dimensional objects are block codes and their rate; its asymptotic statement is the capacity theorem. In the biquaternion framework the classical code lives in the diagonal Peirce outcomes of the register $\mathbb{B}^{\otimes n}$, while the state-valued channel is a completely positive trace-preserving map with a Holevo capacity. This is the third asymptotic lift; it adapts *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture* and the Part V rate–capacity article.
 
 **Statement.** A block code of length $n$ is a subset $\mathcal C\subseteq\{0,1\}^n$ (the Peirce outcomes) of size $M$, with rate $R=\frac1n\log M$. For the binary symmetric channel with crossover probability $p$, the capacity is $C=1-h(p)$ in bits; the Shannon coding theorem states that reliable transmission at rate $R<C$ is possible and at $R>C$ impossible. For a quantum channel $\Phi$ the Holevo capacity is
 
@@ -61,6 +61,6 @@ The finite-$n$ statements converge to the asymptotic ones: the rate of a code is
 ## Further Reading
 
 - [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](../articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html), the proof primary.
-- [Rate, Capacity and the Asymptotics of Codes](../articles_maths/rate-capacity-and-the-asymptotics-of-codes.html), the Part III primary.
+- [Rate, Capacity and the Asymptotics of Codes](../articles_maths/rate-capacity-and-the-asymptotics-of-codes.html), the Part V primary.
 - [Entropy Rates and Tensor Powers in Biquaternionic Form](entropy-rates-and-tensor-powers-in-biquaternionic-form.html), the source-coding rate.
 - [The Holevo Bound and Accessible Information in Biquaternionic Form](the-holevo-bound-and-accessible-information-in-biquaternionic-form.html), the accessible-information bound.

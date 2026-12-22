@@ -68,3 +68,8 @@ The boundary: the count is a property of the complex algebra. On a real material
 - The scalar line is exceptional: the non-scalar reduction does not apply to $qe_t$, and the scalar fibre is positive-dimensional for $q\neq0$.
 - The fibre over the nilpotent stratum is empty; the fibre over zero is the whole square-zero cone, not the whole zero-divisor cone.
 - The reading does not identify roots with particles, spins or field modes; it only names the algebraic square and half-step.
+
+
+## Further Reading
+
+*The series this entry reads.* [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html) is the material-sector article on the same map.

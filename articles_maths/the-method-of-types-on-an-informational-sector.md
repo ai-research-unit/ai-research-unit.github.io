@@ -199,5 +199,5 @@ The type calculus is the classical type calculus for the outcome alphabet of a c
 - [Large Deviations on an Informational Sector](large-deviations-on-an-informational-sector.html). Sanov's theorem and the relative-entropy rate.
 - [Entropy and Relative Entropy on an Informational Sector](entropy-and-relative-entropy-on-an-informational-sector.html). The entropy and relative entropy used in the counting.
 - [Measurements: POVMs, Effects and the Positive Cone](measurements-povms-effects-and-the-positive-cone.html). Outcome probabilities and projective measurements.
-- [The Method of Types and the Counting of Errors](the-method-of-types-and-the-counting-of-errors.html). The classical Part III treatment.
+- [The Method of Types and the Counting of Errors](the-method-of-types-and-the-counting-of-errors.html). The classical Part V treatment.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The overview of the lifts.

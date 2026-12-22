@@ -364,6 +364,6 @@ The Generic Model's thermodynamic section owns the field-level KMS state, the To
 ## Further Reading
 
 - [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html), the proof primary.
-- [Thermality: The KMS Condition and the Modular Flow](../articles_maths/thermality-the-kms-condition-and-the-modular-flow.html), the Part III primary.
+- [Thermality: The KMS Condition and the Modular Flow](../articles_maths/thermality-the-kms-condition-and-the-modular-flow.html), the Part V primary.
 - [Gibbs States and the Modular Hamiltonian in Biquaternionic Form](gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html), the finite-dimensional Gibbs state.
 - [Temperature as a Period and Thermal Time in Biquaternionic Form](temperature-as-a-period-and-thermal-time-in-biquaternionic-form.html), the period and thermal time.

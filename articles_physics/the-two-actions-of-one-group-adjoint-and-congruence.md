@@ -282,3 +282,5 @@ The adjoint $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{-1}$ is an algebra automor
 - *The Rotations, the Boosts and the Groups* — the corpus's treatment of the automorphisms and the derivations, of which this article's first action is the group version.
 - *The Lorentz Group as Biquaternion Norm Automorphisms* — the same group read as the automorphisms of the norm, with the real slice taken.
 - *The Lorentz Transformation as a Biquaternionic Rotation* and *Paravectors and the Geometry of Spacetime* — the congruence in its component form and its paravector form.
+
+*The material congruence group and the synthesis.* [The Congruence Group, the Operators and the Orbits of the Material Sector](../articles_maths/material-theory-congruence-group-operators-and-orbits.html) states the congruence action on the material sector; [Similarity and Congruence on the Two Sectors](../articles_maths/synthesis-similarity-and-congruence-on-the-two-sectors.html) compares the two actions on the two sectors.

@@ -5,21 +5,24 @@
 
 ## Introduction
 
-This category is derived from the Mathematical menu and inherits its order. It takes the two hundred and fifty-seven articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is fifty-six articles in four sections and twenty-one subsections: thirty-two in *The Biquaternion Universe and Its Objects*, six in *The sectors and the carriers*, nine in *Biquaternion Universe Algebra in the Material Sector* and nine in *Biquaternion Universe Algebra in the Informational Sector*. This introduction is entry 1 of the first section and it is the index of the other fifty-five.
+This category is derived from the Mathematical menu and inherits its order. It takes the two hundred and eighty-four articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is fifty-six articles in four sections and twenty-one subsections: thirty-two in *The Biquaternion Universe and Its Objects*, six in *The sectors and the carriers*, nine in *Biquaternion Universe Algebra in the Material Sector* and nine in *Biquaternion Universe Algebra in the Informational Sector*. This introduction is entry 1 of the first section and it is the index of the other fifty-five.
 
 The mathematics *Algebra* block was restructured, and the restructure is carried here: its subsections are the subsections of this category's first section, under the same names and in the same order, and the articles that were merged, renamed or split on the mathematics side were retargeted here, never dropped.
 
 The direction of the derivation is the whole point. An article list assembled from the physics side inherits the history of the physics. That history put the spin at the head of the algebra, among the modules, and it put the spectral reading in the same block. The mathematics places the spin at the end of the geometry, after the rotations and the Lorentz group, in a section of its own. A list built from the algebra first and corrected afterwards keeps the spin in the wrong place, and no amount of vocabulary repair moves it. A list built from the menu puts it where the mathematics puts it, by construction, and needs no correction.
 
-The compression is a little under three to one. Two hundred and fifty-seven mathematics articles become the derived entries of the category. The ratio is not a target. It is what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
+The compression is a little over five to one. Two hundred and eighty-four mathematics articles become the derived entries of the category. The ratio is not a target. It is what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
 
 | mathematics part | mathematics articles |
 | --- | --- |
-| Algebra | $197$ |
+| Algebra | $204$ |
 | Topology | $4$ |
-| Analysis | $39$ |
+| Analysis | $19$ |
 | Geometry | $17$ |
-| total | $257$ |
+| Informational-Material Theory on Biquaternions | $40$ |
+| total | $284$ |
+
+The fifth section is the *Informational-Material Theory on Biquaternions* block of 40 entries; it is not read in this category — its physics reading is in *Biquaternion Universe Quantum Physics* (the informational series), in the material-sector and informational-sector groups of this category, and in *Biquaternion Universe Relativity* — and its leads are linked from [Informational-Material Theory on the Biquaternion Universe: The Physical Reading](informational-material-theory-on-the-biquaternion-universe.html).
 
 **Where the chain is.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this introduction names the objects and does not derive them.
 
@@ -122,7 +125,7 @@ No subsection. The entries: The Two Sectors: The Hermitian Split and the Four Br
 
 ## The Mathematical Corpus
 
-This is the whole of the source corpus, in the order of the Mathematical menu. Two hundred and fifty-seven articles of the *Biquaternions* category, each linked to its own page. The list is the map from every entry of this category to the articles it reads: the entries draw on the *Algebra* block, then *Topology*, *Analysis* and *Geometry*, in the menu's order, and the material-sector entries read the same spectral strata on the real slice.
+This is the whole of the source corpus, in the order of the Mathematical menu. Two hundred and eighty-four articles of the *Biquaternions* category, each linked to its own page. The list is the map from every entry of this category to the articles it reads: the entries draw on the *Algebra* block, then *Topology*, *Analysis* and *Geometry*, in the menu's order, and the material-sector entries read the same spectral strata on the real slice. The chapter's fifth section, *Informational-Material Theory on Biquaternions* (40 entries), is listed too; it is not read in this category, and its physics reading is linked from [Informational-Material Theory on the Biquaternion Universe: The Physical Reading](informational-material-theory-on-the-biquaternion-universe.html).
 
 The headings are the menu's headings, not this category's. Where a menu section carries more articles than one entry can state, the entry names the ones it uses and links them at its own source table; the rest are here for the reader who wants the whole of a section before reading the entry.
 
@@ -145,6 +148,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 #### The Four Products, their forms and their halves
 
 - [Introduction to the Products, Their Forms and Their Halves](../articles_maths/introduction-to-the-products-their-forms-and-their-halves.html)
+- [The Lie and the Jordan Identities on the Two Halves](../articles_maths/the-lie-and-the-jordan-identities-on-the-two-halves.html)
 - [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html)
 - [The Quaternionic Bilinear Product](../articles_maths/the-quaternionic-bilinear-product.html)
 - [The Plain Sesquilinear Product](../articles_maths/the-plain-sesquilinear-product.html)
@@ -207,9 +211,10 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### The Peirce Decompositions of the Biquaternion Algebra
 
+- [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html)
+- [The Jordan Eigenspace Decomposition of the Four Symmetrised Products](../articles_maths/the-jordan-eigenspace-decomposition-of-the-four-symmetrised-products.html)
 - [The Two Idempotents of a Root of One](../articles_maths/the-two-idempotents-of-a-root-of-one.html)
 - [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html)
-- [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html)
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html)
 - [The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra](../articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html)
 - [The Peirce Basis as a Morita Context of the Biquaternion Algebra](../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html)
@@ -228,6 +233,13 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Jordan Basis of a Non-Radial Biquaternion](../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html)
 - [Worked Examples of an Eigenbasis of a Biquaternion](../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html)
 - [Worked Examples of the Jordan Basis of a Non-Radial Biquaternion](../articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html)
+
+#### Peirce Data of the Four Strata
+
+- [The Peirce Data of the Regular Radial Stratum](../articles_maths/the-peirce-data-of-the-regular-radial-stratum.html)
+- [The Peirce Data of the Regular Non-Radial Stratum](../articles_maths/the-peirce-data-of-the-regular-non-radial-stratum.html)
+- [The Peirce Data of the Non-Regular Radial Stratum](../articles_maths/the-peirce-data-of-the-non-regular-radial-stratum.html)
+- [The Peirce Data of the Non-Regular Non-Radial Stratum](../articles_maths/the-peirce-data-of-the-non-regular-non-radial-stratum.html)
 
 #### Polar Decomposition of Biquaternions
 
@@ -265,7 +277,12 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### Operators on the Algebra of Biquaternions
 
+##### The Endomorphism Algebra
+
 - [The Endomorphisms of the Biquaternion Algebra](../articles_maths/the-endomorphisms-of-the-biquaternion-algebra.html)
+
+##### Operators of the Biquaternion Algebra
+
 - [Introduction to the Operators of the Biquaternion Algebra](../articles_maths/introduction-to-the-operators-of-the-biquaternion-algebra.html)
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html)
 - [The SVD Decomposition of Endomorphisms of the Biquaternion Algebra](../articles_maths/the-svd-decomposition-of-endomorphisms-of-the-biquaternion-algebra.html)
@@ -273,34 +290,61 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Transposition of the Two Sides](../articles_maths/the-transposition-of-the-two-sides.html)
 - [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html)
 - [The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure](../articles_maths/the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure.html)
+
+##### Adjoint pairs of operators
+
 - [Adjoint Pair of $L$ and $R$ Operators](../articles_maths/adjoint-pair-of-l-and-r-operators.html)
 - [The Hermitian Pair of Operators Acting on One Side](../articles_maths/the-hermitian-pair-of-operators-acting-on-one-side.html)
 - [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html)
+
+##### The Exponential of the Anti-Hermitian Derivations
+
 - [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html)
+
+##### The Length of the Endomorphisms
+
 - [The Length of an Endomorphism of the Biquaternion Algebra: Four Two-Sided Products](../articles_maths/the-length-of-an-endomorphism-of-the-biquaternion-algebra.html)
 - [The Lengths of the Standard Endomorphisms of the Biquaternion Algebra: One, Two, Three and Four](../articles_maths/the-lengths-of-the-standard-endomorphisms-of-the-biquaternion-algebra.html)
+
+##### Matrix Operator Representations
+
 - [$M_4(\mathbb{C})$ Axis-Free Representation : Operators](../articles_maths/m4c-axis-free-representation-operators.html)
 - [$M_2(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m2c-pauli-representation-operators.html)
 - [$M_4(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m4c-pauli-representation-operators.html)
 - [The Gamma Matrices: Five Operators, Two Displays, and One Direction](../articles_maths/the-gamma-matrices-five-operators-two-displays-and-one-direction.html)
+
+##### The Structures of Operators of the Biquaternion Algebra
+
 - [Classification of the Structures of the Operators of the Biquaternion Algebra](../articles_maths/classification-of-the-structures-of-the-operators-of-the-biquaternion-algebra.html)
 - [Classification of the Real Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-real-structures-of-the-operators-of-the-biquaternion-algebra.html)
 - [Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups](../articles_maths/classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra.html)
+
+##### Operators on the four strata
+
 - [Introduction to the Operators on the four strata](../articles_maths/introduction-to-the-operators-on-the-four-strata.html)
 - [One-Sided Operators on the Regular stratum](../articles_maths/one-sided-operators-on-the-regular-stratum.html)
 - [Two-Sided Operators on the Regular stratum](../articles_maths/two-sided-operators-on-the-regular-stratum.html)
 - [One-Sided Operators on the Non-Regular stratum](../articles_maths/one-sided-operators-on-the-non-regular-stratum.html)
 - [Two-Sided Operators on the Non-Regular stratum](../articles_maths/two-sided-operators-on-the-non-regular-stratum.html)
+
+##### Rotors, Spins, Carriers and Closures
+
 - [The Spin Group via $4\times4$ Real Matrices](../articles_maths/the-spin-group-via-4x4-real-matrices.html)
 - [From the Spin Group to the Spin of a Single Rotor](../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor.html)
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html)
 - [The Peirce Index as a Pair of Weights](../articles_maths/the-peirce-index-as-a-pair-of-weights.html)
 - [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html)
 - [Chirality Is a Side of the Rotor](../articles_maths/chirality-is-a-side-of-the-rotor.html)
+
+###### The Spin-Zero Centre Subspace
+
 - [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html)
 - [The Spin-Zero Centre Subspace and the Regular Split](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html)
 - [The Spin-Zero Centre Subspace and the Radial Split](../articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html)
 - [The Spin-Zero Centre Subspace and the Regular and Radial Strata](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html)
+
+###### The Spin-Half Biquaternion Space
+
 - [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html)
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html)
 - [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](../articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html)
@@ -308,6 +352,9 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html)
 - [The Spin-Half Biquaternion Space and the Regular and Radial Strata](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html)
 - [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
+
+###### The Spin-One Anti-Hermitian Subspace
+
 - [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html)
 - [The Spin-One Anti-Hermitian Subspace and the Regular Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html)
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html)
@@ -317,65 +364,120 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### Operators on the Operators of the Biquaternion Algebra
 
+##### The Endomorphism Algebra
+
 - [$\operatorname{End}(\mathbb{B})$ as an Algebra: the Regular Representation](../articles_maths/end-b-as-an-algebra-the-regular-representation.html)
+
+##### The Matrix Representation of the Operators on the Operators
+
 - [Matrix Representation of Operators on the Operators of the Biquaternion Algebra](../articles_maths/matrix-representation-of-operators-on-the-operators-of-the-biquaternion-algebra.html)
+
+##### The One-Sided Operators
+
 - [The One-Sided Operators of the Biquaternion Algebra](../articles_maths/the-one-sided-operators-of-the-biquaternion-algebra.html)
 - [The Left Ideals and the Image of a Left Multiplication](../articles_maths/the-left-ideals-and-the-image-of-a-left-multiplication.html)
+
+##### The Two-Sided Operators, the Kronecker Form and the Ranks
+
 - [The Two-Sided Operators and the Segre Cone](../articles_maths/the-two-sided-operators-and-the-segre-cone.html)
 - [The Sylvester Operator and the Kronecker Sum](../articles_maths/the-sylvester-operator-and-the-kronecker-sum.html)
 - [The Coefficients of a Two-Sided Operator: A Worked Computation](../articles_maths/the-coefficients-of-a-two-sided-operator-a-worked-computation.html)
 - [The Four Ranks of the Two-Sided Operators](../articles_maths/the-four-ranks-of-the-two-sided-operators.html)
+
+##### The Geometry of the Operator Space
+
 - [The Length and the Two Ranks](../articles_maths/the-length-and-the-two-ranks.html)
 - [The Adjoints and the Polar Decomposition of an Operator](../articles_maths/the-adjoints-and-the-polar-decomposition-of-an-operator.html)
 - [The Symmetric and Antisymmetric Parts of the Biquaternion Operator Space](../articles_maths/the-symmetric-and-antisymmetric-parts-of-the-biquaternion-operator-space.html)
 - [The Numerical Range of the Two-Sided Operators](../articles_maths/the-numerical-range-of-the-two-sided-operators.html)
+
+##### The Peirce Layer, the Finite Group and the Orbits
+
 - [The Operators of the Peirce Decomposition](../articles_maths/the-operators-of-the-peirce-decomposition.html)
 - [The Extraspecial Group of the Two-Sided Operators](../articles_maths/the-extraspecial-group-of-the-two-sided-operators.html)
 - [The Adjoint Action, the Orbits and the Flag Variety](../articles_maths/the-adjoint-action-the-orbits-and-the-flag-variety.html)
+
+##### The Exponential of the Anti-Hermitian Derivations
+
 - [The Anti-Hermitian Derivations of the Operators of the Biquaternion Algebra as $\mathfrak{su}(4)$](../articles_maths/the-anti-hermitian-derivations-of-the-operators-of-the-biquaternion-algebra-as-su4.html)
+
+##### The Clebsch–Gordan Decomposition, the Spin, the Carriers and the Closures
+
+###### The Group and the Module
+
 - [The Spin Group: the Principal Copy, $\operatorname{Sym}^{3}$ and the Kernel $\{\pm\mathrm I\}$](../articles_maths/the-spin-group-the-principal-copy-and-the-kernel.html)
 - [From the Spin Group to the Spin of a Single Rotor: the Sign after $2\pi$ and the Return after $4\pi$](../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor-of-the-operators.html)
 - [The Four Weights of the Module and the Half Angle](../articles_maths/the-four-weights-of-the-module-and-the-half-angle.html)
 - [The Quaternionic Structure of the Module: Why $V_{3/2}$ Admits Real Forms](../articles_maths/the-quaternionic-structure-of-the-module-and-the-real-forms.html)
 - [The Minimal Left Ideals and the Module $V_{3/2}$](../articles_maths/the-minimal-left-ideals-and-the-module.html)
+
+###### The Clebsch–Gordan Decomposition
+
 - [The Clebsch–Gordan Decomposition of the Operators](../articles_maths/the-clebsch-gordan-decomposition-of-the-operators.html)
 - [The Spin Decomposition: Four Carriers and the Weight Multiset $0^{4},\pm1^{3},\pm2^{2},\pm3$](../articles_maths/the-spin-decomposition-four-carriers-and-the-weight-multiset.html)
 - [The Truncated Rule: the Product of Two Carriers Is Not a Carrier](../articles_maths/the-truncated-rule-the-product-of-two-carriers-is-not-a-carrier.html)
 - [The Parity Rule: $\operatorname{Sym}^{2}=V_3\oplus V_1$ and $\Lambda^{2}=V_2\oplus V_0$](../articles_maths/the-parity-rule-the-two-squares-of-the-module.html)
 - [Neither Half Is Invariant: the Cartan Element Carries $\operatorname{Sym}$ into $\Lambda$](../articles_maths/neither-half-is-invariant-the-cartan-element.html)
 - [The Intersection Table: Where Each Carrier Meets $\operatorname{Sym}$ and $\Lambda$](../articles_maths/the-intersection-table-of-the-carriers-with-the-two-halves.html)
+
+###### Where the Half-Integers Go
+
 - [Half-Integer Weights Cancel in the Differences: The Operator Space Is Integral](../articles_maths/half-integer-weights-cancel-in-the-differences.html)
 - [The Slot and the Summand: $\tfrac12$ in $\mathbb{B}$ and $\tfrac32$ in the Operators](../articles_maths/the-slot-and-the-summand.html)
 - [The Conjugation Labels Are Integer: Differences of the Module Weights](../articles_maths/the-conjugation-labels-are-integer.html)
 - [A Half-Integer Summand Fails Three Tests: Weight, Casimir and Type](../articles_maths/a-half-integer-summand-fails-three-tests.html)
+
+###### From the Spin to the Carriers and the Closures
+
 - [From the Spin to the Carriers and the Closures](../articles_maths/from-the-spin-to-the-carriers-and-the-closures.html)
 - [The Four Carrier Lists of One Algebra](../articles_maths/the-four-carrier-lists-of-one-algebra.html)
 - [Two Numbers and Two Readings: $\tfrac32$ for the Module, $3$ for the Largest Carrier](../articles_maths/two-numbers-and-two-readings.html)
 - [The Copy Acting on Sixteen Dimensions](../articles_maths/the-copy-acting-on-sixteen-dimensions.html)
 - [The Closures of a Weight Vector: the Chain from $V_0$ to $V_3$](../articles_maths/the-closures-of-a-weight-vector-the-chain.html)
+
+###### The Spin-Zero Carrier
+
 - [The Spin-Zero Carrier of the Biquaternion Operators: the Scalars](../articles_maths/the-spin-zero-carrier-of-the-biquaternion-operators.html)
 - [The Spin-Zero Carrier and the Determinant](../articles_maths/the-spin-zero-carrier-and-the-determinant.html)
 - [The Spin-Zero Carrier and the Spectral Strata](../articles_maths/the-spin-zero-carrier-and-the-spectral-strata.html)
 - [The Spin-Zero Carrier and the Rank Strata](../articles_maths/the-spin-zero-carrier-and-the-rank-strata.html)
+
+###### The Spin-Three-Half Carrier
+
 - [Introduction to the Spin-$\tfrac32$ Carrier](../articles_maths/introduction-to-the-spin-three-halves-carrier.html)
 - [The Carrier of the Row and the Two Halves](../articles_maths/the-carrier-of-the-row-and-the-two-halves.html)
 - [The Fierz–Kofink Identities and the Classification of the Operators](../articles_maths/the-fierz-kofink-identities-and-the-classification-of-the-operators.html)
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](../articles_maths/the-spin-three-halves-carrier-and-the-minimal-left-ideals.html)
 - [The Spin-$\tfrac32$ Carrier and the Rank Strata](../articles_maths/the-spin-three-halves-carrier-and-the-rank-strata.html)
 - [The Spin-$\tfrac32$ Carrier and the Spectral Strata](../articles_maths/the-spin-three-halves-carrier-and-the-spectral-strata.html)
+
+###### The Spin-One Carrier
+
 - [The Spin-One Carrier: the Adjoint Triplet](../articles_maths/the-spin-one-carrier-the-adjoint-triplet.html)
 - [The Spin-One Carrier and the Trace Form](../articles_maths/the-spin-one-carrier-and-the-trace-form.html)
 - [The Spin-One Carrier and the Spectral Strata](../articles_maths/the-spin-one-carrier-and-the-spectral-strata.html)
 - [The Spin-One Carrier and the Rank Strata](../articles_maths/the-spin-one-carrier-and-the-rank-strata.html)
+
+###### The Spin-Two Carrier
+
 - [Introduction to the Spin-Two Carrier: the Alternating Square](../articles_maths/introduction-to-the-spin-two-carrier-the-alternating-square.html)
 - [The Spin-Two Carrier and the Trace Form](../articles_maths/the-spin-two-carrier-and-the-trace-form.html)
 - [The Spin-Two Carrier and the Rank Strata](../articles_maths/the-spin-two-carrier-and-the-rank-strata.html)
+
+###### The Spin-Three Carrier
+
 - [Introduction to the Spin-Three Carrier: the Top of the Chain](../articles_maths/introduction-to-the-spin-three-carrier-the-top-of-the-chain.html)
 - [The Spin-Three Carrier and the Hermitian Form](../articles_maths/the-spin-three-carrier-and-the-hermitian-form.html)
 - [The Spin-Three Carrier and the Rank Strata](../articles_maths/the-spin-three-carrier-and-the-rank-strata.html)
 - [The Spin-Three Carrier and the Spectral Strata](../articles_maths/the-spin-three-carrier-and-the-spectral-strata.html)
+
+###### The Rows Compared
+
 - [The Three Rows of the Tower](../articles_maths/the-three-rows-of-the-tower.html)
 - [The Law of the Module and the Chain of Carriers at Every Order](../articles_maths/the-law-of-the-module-and-the-chain-of-carriers-at-every-order.html)
+
+###### The Survey
+
 - [The Spin Content of the Biquaternion Operators: Spin $\tfrac32$ on the Module and $0,1,2,3$ on the Algebra](../articles_maths/the-spin-content-of-the-biquaternion-operators.html)
 
 #### Tensor Products, Registers and Partial Trace
@@ -422,29 +524,6 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Biquaternion Algebra and the Krein–von Neumann Property](../articles_maths/the-biquaternion-algebra-and-the-krein-von-neumann-property.html)
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](../articles_maths/the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html)
 
-#### Information Theory
-
-- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html)
-- [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html)
-- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](../articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html)
-- [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html)
-- [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html)
-- [Biquaternion Accessible Information: The Holevo Bound and Discord](../articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html)
-- [Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction](../articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html)
-- [Biquaternion Gibbs States and the Modular Hamiltonian](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html)
-- [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html)
-- [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html)
-- [Biquaternion Information Thermodynamics: Erasure, Work and the Demon](../articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html)
-- [Biquaternion Entropy Rates and Tensor Powers](../articles_maths/biquaternion-entropy-rates-and-tensor-powers.html)
-- [Biquaternion Large Deviations and the Rate Function](../articles_maths/biquaternion-large-deviations-and-the-rate-function.html)
-- [Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum](../articles_maths/biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html)
-- [Biquaternion Spectral Points and the Restriction Order](../articles_maths/biquaternion-spectral-points-and-the-restriction-order.html)
-- [Biquaternion Description Length and Prefix Codes](../articles_maths/biquaternion-description-length-and-prefix-codes.html)
-- [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](../articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html)
-- [Biquaternion Method of Types and the Counting of Errors](../articles_maths/biquaternion-method-of-types-and-the-counting-of-errors.html)
-- [Biquaternion Shearer’s Inequality and the Entropy Method](../articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html)
-- [Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss](../articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html)
-
 ### Geometry
 
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html)
@@ -467,6 +546,121 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Biquaternion Iterated Function Systems](../articles_maths/the-biquaternion-iterated-function-systems.html)
 - [The Hausdorff Dimension of the Biquaternion Julia Sets](../articles_maths/the-hausdorff-dimension-of-the-biquaternion-julia-sets.html)
 - [The Biquaternion Holomorphic Dynamics and the Jacobian](../articles_maths/the-biquaternion-holomorphic-dynamics-and-the-jacobian.html)
+
+### Informational-Material Theory on Biquaternions
+
+- [Informational-Material Theory on Biquaternions: The Common Setting](../articles_maths/informational-material-theory-on-biquaternions.html)
+
+#### The Common Object
+
+- [The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone](../articles_maths/the-common-object-on-the-biquaternion-algebra.html)
+
+#### The Two Sectors and the Exchange
+
+- [The Two Sectors and the Exchange on the Biquaternion Algebra](../articles_maths/the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html)
+
+#### Classification of the Finite-Dimensional Cases
+
+- [Classification of the Finite-Dimensional Cases: The Biquaternion Algebra](../articles_maths/classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html)
+
+#### Informational Theory on Biquaternions
+
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html)
+
+##### The Informational Sector
+
+- [The Informational Sector of the Biquaternions](../articles_maths/the-informational-sector-of-the-biquaternions.html)
+
+##### Channels and Measurements
+
+- [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html)
+- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](../articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html)
+
+##### Composite Systems and Registers
+
+- [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html)
+
+##### Entropy and Information
+
+- [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html)
+- [Biquaternion Accessible Information: The Holevo Bound and Discord](../articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html)
+- [Biquaternion Entropy Rates and Tensor Powers](../articles_maths/biquaternion-entropy-rates-and-tensor-powers.html)
+
+##### Protocols
+
+- [Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction](../articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html)
+
+##### Thermality and Information Thermodynamics
+
+- [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html)
+- [Biquaternion Information Thermodynamics: Erasure, Work and the Demon](../articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html)
+
+##### Asymptotics and Tensor Powers
+
+- [Biquaternion Large Deviations and the Rate Function](../articles_maths/biquaternion-large-deviations-and-the-rate-function.html)
+- [Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum](../articles_maths/biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html)
+- [Biquaternion Spectral Points and the Restriction Order](../articles_maths/biquaternion-spectral-points-and-the-restriction-order.html)
+- [Biquaternion Description Length and Prefix Codes](../articles_maths/biquaternion-description-length-and-prefix-codes.html)
+- [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](../articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html)
+- [Biquaternion Method of Types and the Counting of Errors](../articles_maths/biquaternion-method-of-types-and-the-counting-of-errors.html)
+- [Biquaternion Shearer’s Inequality and the Entropy Method](../articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html)
+- [Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss](../articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html)
+
+#### Material Theory on Biquaternions
+
+- [Material Theory on Biquaternions: The Material Sector, Forms and Strata](../articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html)
+
+##### The Material Sector
+
+- [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](../articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html)
+
+##### Forms and Signatures
+
+- [The Forms, the Polarizations and the Norms in the Material Sector](../articles_maths/material-theory-forms-polarizations-and-norms.html)
+
+##### Regularity and Radiality
+
+- [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html)
+- [The Four Strata of Regularity and Radiality in the Material Sector](../articles_maths/material-theory-four-strata-of-regularity-and-radiality.html)
+
+##### Congruence and Orbits
+
+- [The Congruence Group, the Operators and the Orbits of the Material Sector](../articles_maths/material-theory-congruence-group-operators-and-orbits.html)
+- [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](../articles_maths/material-theory-carriers-and-the-zero-divisor-cone.html)
+
+##### Analysis on a Material Sector
+
+- [The Derivative, Regularity and the d'Alembertian in the Material Sector](../articles_maths/material-theory-derivative-regularity-and-the-dalembertian.html)
+- [The Fourier Transform and Plancherel in the Material Sector](../articles_maths/material-theory-fourier-transform-and-plancherel.html)
+- [The Symplectic Structure and the Exterior Square of the Material Sector](../articles_maths/material-theory-symplectic-structure-and-exterior-square.html)
+
+#### The Two Sectors on Biquaternions
+
+- [The Two Sectors on Biquaternions: Comparison and Relations](../articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html)
+
+##### Forms and Norms Compared
+
+- [The Forms and Norms of the Two Sectors Compared](../articles_maths/synthesis-the-forms-and-norms-of-the-two-sectors.html)
+
+##### Spectrum, Invariants and the One Identity
+
+- [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](../articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html)
+
+##### Similarity and Congruence
+
+- [Similarity and Congruence on the Two Sectors](../articles_maths/synthesis-similarity-and-congruence-on-the-two-sectors.html)
+
+##### Cones, Idempotents and Squaring
+
+- [The Null Cones, the Idempotents and the Squaring Map](../articles_maths/synthesis-the-null-cones-idempotents-and-the-squaring-map.html)
+
+##### Transfer and Limits
+
+- [What Transfers Between the Two Theories and What Does Not](../articles_maths/synthesis-what-transfers-and-what-does-not.html)
+
+##### Instances and Examples
+
+- [Examples and Computed Tables for the Two Sectors](../articles_maths/synthesis-examples-and-computed-tables.html)
 
 ## The Older Articles
 
@@ -504,7 +698,7 @@ The older articles are not maintained. A factual correction is made to an entry.
 
 ## Summary
 
-- The category is derived from the Mathematical menu and inherits its order. Two hundred and fifty-seven mathematics articles become fifty-six physics entries in four sections and twenty-one subsections.
+- The category is derived from the Mathematical menu and inherits its order. Two hundred and eighty-four mathematics articles become fifty-six physics entries in four sections and twenty-one subsections.
 - In the first section the subsections are the subsections of the restructured mathematics *Algebra* block, under the same names and in the same order; the rule is one entry to one mathematics subsection, and the eight subsections that take more than one entry are named in the rule.
 - Every entry links its mathematics, states the result in brief, gives labelled interpretations, and states the limits of each.
 - The spin is the last part of the geometry, after the rotations and the groups, because a spin is a weight of a representation of the rotation.

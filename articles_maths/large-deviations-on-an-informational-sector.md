@@ -161,5 +161,5 @@ This is the link between the finite-dimensional relative entropy, the tensor-pow
 - [Registers: Tensor Products, Partial Trace and Entanglement](registers-tensor-products-partial-trace-and-entanglement.html). Tensor powers and product states.
 - [Entropy Rates and Tensor Powers on an Informational Sector](entropy-rates-and-tensor-powers-on-an-informational-sector.html). The relative-entropy rate.
 - [Measurements: POVMs, Effects and the Positive Cone](measurements-povms-effects-and-the-positive-cone.html). Outcome probabilities and POVMs.
-- [Large Deviations and the Rate Function](large-deviations-and-the-rate-function.html). The classical Part III treatment of Cramér and Sanov.
+- [Large Deviations and the Rate Function](large-deviations-and-the-rate-function.html). The classical Part V treatment of Cramér and Sanov.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The overview of the lifts.

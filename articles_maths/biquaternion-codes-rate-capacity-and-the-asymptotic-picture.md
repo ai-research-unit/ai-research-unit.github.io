@@ -185,6 +185,6 @@ The binary Peirce alphabet supports block codes with rate $R=(\log_2M)/n$ and mi
 
 - [Biquaternion Accessible Information: The Holevo Bound and Discord](biquaternion-accessible-information-the-holevo-bound-and-discord.html). The Holevo bound and accessible information.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Channels in Kraus and Stinespring form.
-- [Rate, Capacity and the Asymptotics of Codes](rate-capacity-and-the-asymptotics-of-codes.html). The general Part III treatment.
+- [Rate, Capacity and the Asymptotics of Codes](rate-capacity-and-the-asymptotics-of-codes.html). The general Part V treatment.
 - [Biquaternion Method of Types and the Counting of Errors](biquaternion-method-of-types-and-the-counting-of-errors.html). Type counting and error exponents.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

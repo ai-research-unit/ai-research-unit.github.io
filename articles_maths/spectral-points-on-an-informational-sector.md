@@ -152,6 +152,6 @@ Take a single matrix block $M_2(\mathbb C)$ inside $A$, with matrix units $E_{ij
 ## Further Reading
 
 - [Asymptotic Tensor Rank on an Informational Sector](asymptotic-tensor-rank-on-an-informational-sector.html). Rank, flattenings, asymptotic rank and Strassen's theorem.
-- [Spectral Points and the Restriction Order](spectral-points-and-the-restriction-order.html). The classical Part III article.
+- [Spectral Points and the Restriction Order](spectral-points-and-the-restriction-order.html). The classical Part V article.
 - [Registers: Tensor Products, Partial Trace and Entanglement](registers-tensor-products-partial-trace-and-entanglement.html). Tensor products and reductions.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The overview of the lifts.

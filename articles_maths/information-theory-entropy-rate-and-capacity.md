@@ -12,11 +12,11 @@ Information theory counts the number of bits needed to describe, transmit or rec
 
 | Item | Convention |
 |---|---|
-| Entropy base | Bits in Part III classical and coding statements; nats in the biquaternion series; $1$ bit $=\ln 2$ nats; every display names the base when it is not the article's default |
-| State | A distribution $p$ in Part III; a positive Hermitian element $\tilde\rho\in\mathbb B_\Psi$ with $2\,\mathrm{Sc}\,\tilde\rho=1$ in the biquaternion series and physics (physics also writes $\tilde{Ϛ}_\Psi$ for the same object) |
+| Entropy base | Bits in Part V classical and coding statements; nats in the biquaternion series; $1$ bit $=\ln 2$ nats; every display names the base when it is not the article's default |
+| State | A distribution $p$ in Part V; a positive Hermitian element $\tilde\rho\in\mathbb B_\Psi$ with $2\,\mathrm{Sc}\,\tilde\rho=1$ in the biquaternion series and physics (physics also writes $\tilde{Ϛ}_\Psi$ for the same object) |
 | Trace | $2\,\mathrm{Sc}$ on one factor; $2^n\,\mathrm{Sc}$ on $\mathbb B^{\otimes n}$ equals the matrix trace of $M_{2^n}(\mathbb C)$ |
-| Channel | A stochastic channel in Part III; a completely positive trace-preserving map in the biquaternion series and physics |
-| Relative entropy | Shannon $D(p\|q)$ in Part III; the Umegaki form $2\,\mathrm{Sc}\,\tilde\rho(\log\tilde\rho-\log\sigma)$ in the biquaternion series |
+| Channel | A stochastic channel in Part V; a completely positive trace-preserving map in the biquaternion series and physics |
+| Relative entropy | Shannon $D(p\|q)$ in Part V; the Umegaki form $2\,\mathrm{Sc}\,\tilde\rho(\log\tilde\rho-\log\sigma)$ in the biquaternion series |
 | Informational sector | The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the physics construction and menu subsection also use the phrase, and the two uses are distinguished by context |
 
 Logarithms in this article are base $2$ unless stated otherwise; the unit is the **bit**. The probabilistic background is *Measure-Theoretic Probability*, and the ergodic form of entropy is *Entropy Rates and the Shannon–McMillan–Breiman Theorem*.
@@ -123,4 +123,4 @@ Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random varia
 - Thomas M. Cover and Joy A. Thomas, *Elements of Information Theory* (Wiley, 2nd ed. 2006).
 - Imre Csiszár and János Körner, *Information Theory: Coding Theorems for Discrete Memoryless Systems* (Academic Press, 1981).
 - David J. C. MacKay, *Information Theory, Inference, and Learning Algorithms* (Cambridge University Press, 2003).
-- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The biquaternion lift of the classical Shannon specialization only; the von Neumann and relative-entropy parts have no Part III Information Theory upstream.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The biquaternion lift of the classical Shannon specialization only; the von Neumann and relative-entropy parts have no Part V Informational Theory upstream.

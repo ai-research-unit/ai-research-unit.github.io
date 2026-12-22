@@ -175,7 +175,7 @@ The minimum is attained, and the spectrum is a compact Hausdorff space in the to
 ## Further Reading
 
 - [Biquaternion Spectral Points and the Restriction Order](biquaternion-spectral-points-and-the-restriction-order.html). The spectral points and their order.
-- [Asymptotic Tensor Rank and the Asymptotic Spectrum](asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). The general Part III article on Strassen's theory.
+- [Asymptotic Tensor Rank and the Asymptotic Spectrum](asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). The general Part V article on Strassen's theory.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Tensor products and the diagonal two-term and three-term one-excitation tensors.
 - [Biquaternion Large Deviations and the Rate Function](biquaternion-large-deviations-and-the-rate-function.html). Exponential rates and entropy.
 - [The Finite-Dimensional Lifts of the Classical Asymptotic Theorems](finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html). The general finite-dimensional upstream.

@@ -5,9 +5,9 @@
 
 ## Introduction
 
-**What this category is.** *Biquaternion Universe Quantum Physics* states the quantum formalism on the arena that *Biquaternion Universe Algebra* defines as the element and its sectors. It builds on the informational-sector spectral strata in *Biquaternion Universe Algebra*; the state, the observable and the Born weight are stated here, and the detailed one-system geometry is cited, not re-derived. It is the physical adaptation of the mathematics series *Informational Theory on Biquaternions* (Part VI): the seven core articles on states, channels, measurements, registers, entropy inequalities, accessible information and protocols; the four thermal articles; and the three adapted asymptotic lifts. It writes no action, chooses no carrier, promotes no field: those belong to *Biquaternion Universe Generic Model*, which assumes this layer and restates none of it.
+**What this category is.** *Biquaternion Universe Quantum Physics* states the quantum formalism on the arena that *Biquaternion Universe Algebra* defines as the element and its sectors. It builds on the informational-sector spectral strata in *Biquaternion Universe Algebra*; the state, the observable and the Born weight are stated here, and the detailed one-system geometry is cited, not re-derived. It is the physical adaptation of the mathematics series *Informational Theory on Biquaternions* (Part VIII): the seven core articles on states, channels, measurements, registers, entropy inequalities, accessible information and protocols; the two thermal articles; and the three adapted asymptotic lifts. It writes no action, chooses no carrier, promotes no field: those belong to *Biquaternion Universe Generic Model*, which assumes this layer and restates none of it.
 
-**What is proved elsewhere and what is adapted here.** Every finite-dimensional statement has its proof in the mathematics corpus. The Part VI biquaternion series owns the finite-dimensional core; Part III `## Information Theory` owns the classical, asymptotic and operator-algebraic background. This category states the physical reading of those results, adds the numerical checks, and records which of its statements are the framework's and which are standard quantum information transcribed. No mathematics article depends on this category.
+**What is proved elsewhere and what is adapted here.** Every finite-dimensional statement has its proof in the mathematics corpus. The Part VIII biquaternion series owns the finite-dimensional core; Part V `## Informational Theory` owns the classical, asymptotic and operator-algebraic background. This category states the physical reading of those results, adds the numerical checks, and records which of its statements are the framework's and which are standard quantum information transcribed. No mathematics article depends on this category.
 
 **The object of the category.** The state space of a qubit is the normalised hyperplane of the positive cone of $\mathbb{B}_{\Psi}$, the Hermitian sector of $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$. A state is
 
@@ -39,7 +39,7 @@ The detailed one-system geometry — the Bloch ball, the Bures and Fubini–Stud
 | Measurements are effects | effect algebra of $\mathbb{B}_{\Psi}$ | Naimark dilation, the scalar probability rule | correspondence (standard POVM theory) |
 | Systems compose | tensor product of algebras | $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$ | correspondence (standard) |
 | No superluminal signalling | partial trace | local maps leave the other marginal unchanged | theorem (standard) |
-| Entropy measures ignorance | spectral idempotents | $S=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ | adaptation (Part VI) |
+| Entropy measures ignorance | spectral idempotents | $S=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ | adaptation (Part VIII) |
 | The qubit is the biquaternion | $\mathbb{B}\cong M_2(\mathbb{C})$ | the algebra is the qubit | framework identification |
 
 **What the table does not claim.** It does not derive the Hilbert-space structure from the algebra: $\mathbb{B}\cong M_2(\mathbb{C})$ is an isomorphism of associative algebras, and the whole finite-dimensional quantum formalism is imported through it. The framework content is the identification of the algebra's sectors and norm with the arena's state cone, and the statement of the frontier.
@@ -50,7 +50,7 @@ $$
 \text{mathematics primary}\;\longrightarrow\;\text{lift}\;\longrightarrow\;\text{adaptation}\;\longrightarrow\;\text{instance}.
 $$
 
-The primary statements are in Part III (classical Shannon, asymptotic and modular theory) and in the Part VI biquaternion series (the finite-dimensional case). The biquaternion series is the lift of the finite-dimensional case; its asymptotic articles are lifts of the Part III statements. This category is the physical adaptation: it interprets the states, the maps and the inequalities and checks them numerically. The Generic Model and the bands supply instances: a carrier, an action, a fluid and its thermal state. The category names this chain in one sentence and then uses it throughout.
+The primary statements are in Part V (classical Shannon, asymptotic and modular theory) and in the Part VIII biquaternion series (the finite-dimensional case). The biquaternion series is the lift of the finite-dimensional case; its asymptotic articles are lifts of the Part V statements. This category is the physical adaptation: it interprets the states, the maps and the inequalities and checks them numerically. The Generic Model and the bands supply instances: a carrier, an action, a fluid and its thermal state. The category names this chain in one sentence and then uses it throughout.
 
 ## Conventions
 
@@ -66,7 +66,7 @@ The primary statements are in Part III (classical Shannon, asymptotic and modula
 
 - **Algebra and Relativity.** The element, its sectors, its carriers, its norms and its spectral strata belong to *Biquaternion Universe Algebra*. The Lorentz group in general belongs to *Biquaternion Universe Algebra*; its reading on the material sector belongs to *Biquaternion Universe Relativity*. The informational reading of the same group, together with the state space, the Born weight, the Bloch geometry, the Bures and Fubini–Study metrics, the exceptional point, the Berry phase, the generalized Bloch ball and the qutrit boundary, is stated in this category and is cited, not repeated, by the operational core.
 - **Generic Model.** The action, the Lagrangian, the promotion of a bracket to a commutator, the field equation, the fluid equations and the thermodynamic closure belong there. The five articles restored to its informational section state what the Generic Model adds to this layer: a source and a dynamics for the state, which the finite-dimensional formalism treats as kinematic.
-- **Mathematics.** Part III and Part VI are the proof primaries; this category links to them and never the reverse. The six mathematics-only lifts of the Part VI series (asymptotic tensor rank, spectral points, description length, method of types, Shearer's inequality, bit accounting) are not adapted here and are named as mathematics-only in the category comment.
+- **Mathematics.** Part V and Part VIII are the proof primaries; this category links to them and never the reverse. The six mathematics-only lifts of the Part VIII series (asymptotic tensor rank, spectral points, description length, method of types, Shearer's inequality, bit accounting) are not adapted here and are named as mathematics-only in the category comment.
 
 ## Scope Limits
 
@@ -97,7 +97,7 @@ The biquaternion series covers the qubit ($d=2$) and registers of qubits ($d=2^n
 ## Further Reading
 
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html), the proof primary of the finite-dimensional core.
-- [Information Theory: Entropy, Rate and Capacity](../articles_maths/information-theory-entropy-rate-and-capacity.html), the Part III general lead.
+- [Information Theory: Entropy, Rate and Capacity](../articles_maths/information-theory-entropy-rate-and-capacity.html), the Part V general lead.
 - **Composition algebra primaries** (outside the Informational Theory on Biquaternions series; they prove the framework statements used throughout the composition body): [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html); [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html); [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence](../articles_maths/the-three-forms-on-the-square-of-two-qubits.html).
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), the one-system arena in the informational sector.
 - [The Promotion](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html), the Generic Model's quantisation postulate.

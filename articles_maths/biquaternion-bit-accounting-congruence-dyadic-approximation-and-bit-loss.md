@@ -188,7 +188,7 @@ The second row is pure dyadic precision; the first is pure congruence in $\mathb
 
 ## Further Reading
 
-- [Congruence, Dyadic Approximation and Bit Loss](congruence-dyadic-approximation-and-bit-loss.html). The general Part III treatment.
+- [Congruence, Dyadic Approximation and Bit Loss](congruence-dyadic-approximation-and-bit-loss.html). The general Part V treatment.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy of states, distinct from coordinate bits.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Entanglement, distinct from lattice bit counts.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html). The coordinate basis and norm conventions used here.
