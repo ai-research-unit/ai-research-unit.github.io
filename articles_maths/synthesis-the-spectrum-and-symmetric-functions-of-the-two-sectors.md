@@ -8,8 +8,6 @@ The article merges the spectrum article and the one-identity article. The identi
 
 ## The Source Table
 
-## The Source Table
-
 | mathematical content | source article |
 | --- | --- |
 | the characteristic quadratic and its roots | [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html) |

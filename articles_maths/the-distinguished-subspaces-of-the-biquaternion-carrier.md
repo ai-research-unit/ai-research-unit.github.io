@@ -82,7 +82,7 @@ The carrier carries three distinguished decompositions, each fixed by an involut
 | real–imaginary | real span $V_{\mathbb{R}}$, real dim $4$ | $iV_{\mathbb{R}}$, real dim $4$ | coefficient conjugation $\bar{\cdot}$ |
 | Hermitian | Hermitian subspace | anti-Hermitian subspace | Hermitian conjugation ${}^{*}$ |
 
-The three splittings are pairwise distinct. The first is a decomposition into complex subspaces; the second is a real decomposition into two totally real pieces; the third is a real decomposition into the fixed and anti-fixed spaces of an antilinear involution.
+The three splittings are pairwise distinct. The first is a decomposition into complex subspaces; the second is a real decomposition into two totally real pieces; the third is a real decomposition into the fixed and anti-fixed spaces of an antilinear involution. The Hermitian splitting is the sector splitting of the informational-material theory: the Hermitian subspace is the informational sector $A^{+}$ and the anti-Hermitian subspace the material sector $A^{-}$ ([The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html)).
 
 **Intersections.** The scalar line $\mathbb{C}e_t$ is a complex line inside the carrier; its intersection with $V_{\mathbb{R}}$ is the real scalar line $\mathbb{R}e_t$. The intersection of all three fixed spaces is $\mathbb{R}e_t$. The vector subspace $\mathbb{B}_{V}$ is not the same as $V_{\mathbb{R}}$: the first has complex dimension $3$ and contains $i\vec e_k$, while the second has real dimension $4$ and is totally real.
 

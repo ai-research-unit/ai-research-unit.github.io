@@ -8,8 +8,6 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## The Source Table
 
-## The Source Table
-
 | mathematical content | source article |
 | --- | --- |
 | the biquaternion quadratic map and its Julia sets | [The Biquaternion Quadratic Map and Its Julia Sets](the-biquaternion-quadratic-map-and-its-julia-sets.html) |

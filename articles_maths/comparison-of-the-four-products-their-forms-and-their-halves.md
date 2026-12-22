@@ -455,10 +455,11 @@ The **exchange by the coefficientwise conjugation**, $f^{c}(\tilde Q_1,\tilde Q_
 So three of the passages of the adapted reading land in the list — the centre and the vector subspace for $f_{\mathrm{pl}*}$, the vector subspace again for $f_{\natural*}$ — against the Hermitian and the anti-Hermitian subspace, where the plain reading of the same two products lands. The two readings are of one pair of products each and neither is the other; the twelve names of *Symmetric and Antisymmetric Decomposition of the Four General Products* belong to the **adapted** reading and not to the plain one tabulated here, and the plain reading's own four halves are the operations of *The Sesquilinear Symmetrised Product* and *The Sesquilinear Commutator*.
 
 
-## The Material Interpretation
+## The Two Sectors
 
-The interpretation is an interpretation and not a theorem; it is the one the corpus gives to the four forms and it is sharpened here by the remarkable subspaces.
+The sector reading is the reading of the informational-material theory and not a theorem; it is sharpened here by the remarkable subspaces. The common object is [The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html).
 
+- On the **informational sector** $\mathbb{B}_{\Psi}$ the four forms are real and collapse to two, $P=H$ and $N=\mathrm{Kr}$, of inertias $(4,0)$ and $(1,3)$; the positive cone $C=\{q_t\ge|\vec q'|\}$ lies there, and the material sector carries none.
 - On the **material sector** $\mathbb{B}_{\Phi}$ the four forms are real and the article adds nothing to the four algebraic norms: the interval $\langle\cdot\rangle_{\natural}$, the Euclidean square $\langle\cdot\rangle_{*}$ and their negatives $\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle$. The material sector carries no imaginary part, so it carries no phase pairing, and the null cone there is the interval's.
 - On the **two complex subspaces** the four forms carry, besides the intervals and the squares of their algebraic norms, a second real form: symmetric for the two bilinear forms and alternating for the two sesquilinear ones. The alternating companion is non-degenerate, so the centre carries one canonical pair and the vector subspace three, one to a spatial direction.
 - The alternating companion is the **phase**, or area, pairing: the object a canonical pair needs, and the one the corpus has so far read only through the imaginary part of the Hermitian form. On the centre it is the pairing of the complex line with itself, of rank $2$; on the vector subspace it is the pairing of the three complex directions, of rank $6$; on the four real-type subspaces, and in particular on the material sector, it is absent.

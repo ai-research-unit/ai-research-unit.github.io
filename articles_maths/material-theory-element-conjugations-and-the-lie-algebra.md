@@ -45,16 +45,16 @@ the real basis is $(ie_t,\vec e_x,\vec e_y,\vec e_z)$. The Hermitian complement 
 
 ## The Four Conjugations on the Slice
 
-The four conjugations of $\mathbb{B}$ are the identity, the coefficient conjugation $\bar{\cdot}$, the quaternion conjugation ${}^{\natural}$ and the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. They form a Klein group and preserve $\mathbb{B}_\Phi$; on the two blocks $A_2$ and $B_1$ they act by the four sign patterns:
+The four conjugations of $\mathbb{B}$ are the quaternion conjugation ${}^{\natural}$, the coefficient conjugation $\bar{\cdot}$, the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the anti-Hermitian conjugation $\flat=-{}^{*}$. Together with the identity, the first three form the Klein group $G=\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$; all four preserve $\mathbb{B}_\Phi$, and on the two blocks $A_2$ and $B_1$ they act by the four sign patterns:
 
 | conjugation | on $A_2=i\mathbb{R}e_t$ | on $B_1=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ | pattern |
 |---|---|---|---|
-| $\mathrm{id}$ | $+$ | $+$ | $(+,+)$ |
 | ${}^{\natural}$ | $i q'_{1t}e_t\mapsto i q'_{1t}e_t$ | $\vec q_1\mapsto-\vec q_1$ | $(+,-)$ |
 | $\bar{\cdot}$ | $i q'_{1t}e_t\mapsto-i q'_{1t}e_t$ | $\vec q_1\mapsto\vec q_1$ | $(-,+)$ |
 | ${}^{*}$ | $iq'_{1t}e_t\mapsto-iq'_{1t}e_t$ | $\vec q_1\mapsto-\vec q_1$ | $(-,-)$ |
+| $\flat=-{}^{*}$ | $iq'_{1t}e_t\mapsto iq'_{1t}e_t$ | $\vec q_1\mapsto\vec q_1$ | $(+,+)$ |
 
-The fixed spaces of the three non-identity signs are the three intersections of the slice with the centre, quaternion and Hermitian subspaces: ${}^{\natural}$ fixes $i\mathbb{R}e_t$, $\bar{\cdot}$ fixes $B_1$, and ${}^{*}$ fixes only the origin.
+The fixed spaces of the three non-identity elements ${}^{\natural},\bar{\cdot},{}^{*}$ of $G$ are the three intersections of the slice with the centre, quaternion and Hermitian subspaces: ${}^{\natural}$ fixes $i\mathbb{R}e_t$, $\bar{\cdot}$ fixes $B_1$, and ${}^{*}$ fixes only the origin; the fourth conjugation $\flat$ fixes the slice pointwise.
 
 ## The Slice Among the Six Subspaces
 
@@ -210,7 +210,7 @@ In the Lie-algebra structure, $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfr
 ## Further Reading
 
 - [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
-- [The Four Conjugations](the-four-conjugations.html). The Klein group of conjugations of the algebra.
+- [The Four Conjugations](the-four-conjugations.html). The four conjugations and the Klein group they form with the identity.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html). The four blocks and the six subspaces.
 - [The Plain Bilinear Product](the-plain-bilinear-product.html). The plain product and its symmetric form.
 - [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html). The Lie and Jordan axioms and the admissibility conditions on the halves.

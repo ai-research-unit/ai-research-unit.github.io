@@ -85,7 +85,7 @@ Each order-two subgroup gives the eigenspace decomposition into fixed and anti-f
 | $\{\mathrm{id},\bar{\cdot}\}$ | the real span $V_{\mathbb{R}}$ of $e_t,\vec e_x,\vec e_y,\vec e_z$ | its $i$-multiple $iV_{\mathbb{R}}$ | real–imaginary |
 | $\{\mathrm{id},{}^{*}\}$ | the Hermitian subspace | the anti-Hermitian subspace | Hermitian |
 
-The three splittings are pairwise distinct, and the intersection of the three fixed spaces is the real scalar line $\mathbb{R}e_t$. The complex dimensions are written where the map is linear; the antilinear maps have real fixed spaces.
+The three splittings are pairwise distinct, and the intersection of the three fixed spaces is the real scalar line $\mathbb{R}e_t$. The complex dimensions are written where the map is linear; the antilinear maps have real fixed spaces. The Hermitian splitting is the sector splitting of the informational-material theory: the Hermitian subspace is the informational sector $A^{+}$ and the anti-Hermitian subspace the material sector $A^{-}$ ([The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html)).
 
 **Action on the scalar–vector split.** All four maps preserve the scalar line $\mathbb{C}e_t$ and the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$ as sets. The quaternion conjugation acts by $+1$ on the scalar line and $-1$ on the vector subspace; the antilinear maps conjugate coordinates inside each summand.
 

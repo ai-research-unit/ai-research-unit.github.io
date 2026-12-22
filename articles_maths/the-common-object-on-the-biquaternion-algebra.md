@@ -53,14 +53,14 @@ $$
 \tilde Q=\underbrace{\tfrac12(\tilde Q+\tilde Q^{*})}_{\in\mathbb B_\Psi}
 +\underbrace{\tfrac12(\tilde Q-\tilde Q^{*})}_{\in\mathbb B_\Phi}.
 $$
-The sectors are the fixed and anti-fixed spaces of the three non-identity involutions of the Klein group $\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$; their intersections with the six remarkable subspaces are in [Relations Between the Subspaces of the Biquaternion Algebra](relations-between-the-subspaces-of-the-biquaternion-algebra.html).
+The sectors are the fixed and anti-fixed spaces of ${}^{*}$; the other two non-identity involutions of the Klein group $\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$ give the quaternion and the real splittings. Their intersections with the six remarkable subspaces are in [Relations Between the Subspaces of the Biquaternion Algebra](relations-between-the-subspaces-of-the-biquaternion-algebra.html).
 
 ## The Four Forms
 
 The four forms are:
 
 - $H$, positive definite: in coordinates $H(\tilde Q)=q_t^2+q'_t{}^2+|\vec q|^2+|\vec q'|^2$;
-- $N$, the non-degenerate quaternionic norm: in coordinates $N(\tilde Q)=q_t^2+q'_t{}^2-|\vec q|^2-|\vec q'|^2$;
+- $N$, the non-degenerate quaternionic norm, complex-valued: in coordinates $N(\tilde Q)=\bigl(q_t^2+|\vec q|^2-q'_t{}^2-|\vec q'|^2\bigr)+2i\bigl(q_tq'_t+\vec q\cdot\vec q'\bigr)$; its restrictions to the two sectors are real;
 - $P(x,y)=\tau(xy)$ with $\tau=2\,\mathrm{Sc}$;
 - $\mathrm{Kr}(x,y)=H(J_0x,y)$ with the fundamental symmetry $J_0={}^{\natural}$.
 
@@ -83,12 +83,12 @@ N & \mathrm{Kr} & -\mathrm{Kr}
 $$
 that is $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. The signs are the two sign patterns of the star on the blocks: $P$ is $\tau(xy)=2\,\mathrm{Sc}(xy)$, whose restriction is the positive Frobenius form on the Hermitian sector and its negative on the anti-Hermitian sector; $N$ and $\mathrm{Kr}$ are quadratic in the complex slot and differ by the fundamental symmetry $J_0={}^{\natural}$.
 
-The identities
+With $\operatorname{Re}N$ the real part of the complex-valued norm, the identities
 $$
-H(\tilde Q)+N(\tilde Q)=2\bigl(q_t^2+q'_t{}^2\bigr),\qquad
-H(\tilde Q)-N(\tilde Q)=2\bigl(|\vec q|^2+|\vec q'|^2\bigr)
+H(\tilde Q)+\operatorname{Re}N(\tilde Q)=2\bigl(q_t^2+|\vec q|^2\bigr),\qquad
+H(\tilde Q)-\operatorname{Re}N(\tilde Q)=2\bigl(q'_t{}^2+|\vec q'|^2\bigr)
 $$
-hold on the whole algebra. On $\mathbb B_\Psi$ they reduce to $H+N=2q_t^2$, $H-N=2|\vec q'|^2$; on $\mathbb B_\Phi$ to $H+N=2|\vec q|^2$, $H-N=2q'_t{}^2$. The norm $N$ is multiplicative, $N(\tilde Q\tilde R)=N(\tilde Q)N(\tilde R)$. The form $H$ is definite but not multiplicative:
+hold on the whole algebra. On $\mathbb B_\Psi$ and $\mathbb B_\Phi$, where $N$ is real and $\operatorname{Re}N=N$, they reduce to $H+N=2q_t^2$, $H-N=2|\vec q'|^2$ on $\mathbb B_\Psi$ and to $H+N=2|\vec q|^2$, $H-N=2q'_t{}^2$ on $\mathbb B_\Phi$. The norm $N$ is multiplicative, $N(\tilde Q\tilde R)=N(\tilde Q)N(\tilde R)$. The form $H$ is definite but not multiplicative:
 $$
 (1+ie_x)(1-ie_x)=0,\qquad H(1+ie_x)=H(1-ie_x)=2\ne H(0)=0.
 $$
@@ -133,7 +133,7 @@ Following [The Standing Hypotheses](the-standing-hypotheses.html), a hypothesis 
 | (trace) | $\tau$ cyclic, real on $\mathbb B_\Psi$ | $\tau=2\,\mathrm{Sc}$, $\tau(xy)=\tau(yx)$ | $P(x,y)=\tau(xy)$ is a symmetric bilinear form |
 | (fs) | $J_0$ is a fundamental symmetry for $H$ | $J_0={}^{\natural}$, $J_0^2=\mathrm{id}$, $J_0$ is $H$-orthogonal | $\mathrm{Kr}(x,y)=H(J_0x,y)=H(x,J_0y)$ |
 
-The verifications of (H-iso), (N-iso) and (H-compat) are immediate from the coordinate form of $H$ and $N$: $H$ is the sum of squares of the four real coordinates and ${}^{*}$ only changes signs of $q'_t$ and $\vec q$; $N$ is the same sum with two signs and is real; cyclicity of $\mathrm{Sc}$ is the trace property of the regular representation. The fundamental symmetry $J_0={}^{\natural}$ acts by the quaternion conjugation on the vector blocks; the exact sign pattern is in [The Four Conjugations](the-four-conjugations.html), and the resulting form is the table's $\mathrm{Kr}$.
+The verifications of (H-iso), (N-iso) and (H-compat) are immediate from the coordinate form of $H$ and $N$: $H$ is the sum of squares of the eight real coordinates and ${}^{*}$ only changes signs of $q'_t$ and $\vec q$; $N$ is complex-valued on $\mathbb B$, real on each sector, and satisfies $N(\tilde Q^{*})=\overline{N(\tilde Q)}$; cyclicity of $\mathrm{Sc}$ is the trace property of the regular representation. The fundamental symmetry $J_0={}^{\natural}$ acts by the quaternion conjugation on the vector blocks; the exact sign pattern is in [The Four Conjugations](the-four-conjugations.html), and the resulting form is the table's $\mathrm{Kr}$.
 
 ## Real and Complex Types
 
@@ -163,7 +163,7 @@ On $\mathbb B=M_2(\mathbb C)$ the star ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ cu
 | $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ | real basis of $\mathbb B_\Psi$ |
 | $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ | real basis of $\mathbb B_\Phi$ |
 | $H$ | positive definite Euclidean form |
-| $N$ | quaternionic norm, $N(\tilde Q)=q_t^2+q'_t{}^2-|\vec q|^2-|\vec q'|^2$ |
+| $N$ | quaternionic norm, complex-valued on $\mathbb B$, $N(\tilde Q)=\bigl(q_t^2+|\vec q|^2-q'_t{}^2-|\vec q'|^2\bigr)+2i\bigl(q_tq'_t+\vec q\cdot\vec q'\bigr)$ |
 | $P(x,y)=\tau(xy)$ | companion form of the trace |
 | $\mathrm{Kr}(x,y)=H(J_0x,y)$ | companion form of the fundamental symmetry |
 | $\tau=2\,\mathrm{Sc}$ | canonical trace |

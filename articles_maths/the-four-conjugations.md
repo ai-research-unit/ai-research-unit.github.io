@@ -90,7 +90,7 @@ Each of the three order-two subgroups gives the eigenspace decomposition of the 
 | $\{\mathrm{id},\bar{\cdot}\}$ | the real span of $e_t,e_x,e_y,e_z$ | its $i$-multiple | real–imaginary |
 | $\{\mathrm{id},{}^{*}\}$ | the Hermitian subspace | the anti-Hermitian subspace | Hermitian |
 
-The fixed spaces of the four maps are the fixed spaces of these three subgroups together with the fixed space of $\flat$, the anti-Hermitian subspace. The three splittings are pairwise distinct, and the intersection of the three fixed spaces is the real scalar line $\mathbb{R}e_t$. The complex dimensions are written where the map is linear; the antilinear maps have real fixed spaces.
+The fixed spaces of the four maps are the fixed spaces of these three subgroups together with the fixed space of $\flat$, the anti-Hermitian subspace. The three splittings are pairwise distinct, and the intersection of the three fixed spaces is the real scalar line $\mathbb{R}e_t$. The complex dimensions are written where the map is linear; the antilinear maps have real fixed spaces. The Hermitian splitting is the sector splitting of the informational-material theory: the Hermitian subspace is the informational sector $A^{+}$ and the anti-Hermitian subspace the material sector $A^{-}$ ([The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html)).
 
 ## Orbits
 
@@ -117,6 +117,7 @@ An element fixed by ${}^{\natural}$ alone is a non-real element of the scalar li
 - ${}^{\natural}$ is $\mathbb{C}$-linear; $\bar{\cdot}$, ${}^{*}$ and $\flat$ are $\mathbb{C}$-antilinear, by commutation or anticommutation with $J$.
 - The identity, ${}^{\natural}$, $\bar{\cdot}$ and ${}^{*}$ form the Klein four-group $G\cong V_4\cong\mathbb{Z}_2\times\mathbb{Z}_2$; each of its three order-two subgroups is the sign group of one eigenspace splitting.
 - The four conjugations are not closed under composition; $\flat$ is an involution outside $G$.
+- The Hermitian splitting is the sector splitting: the fixed space of ${}^{*}$ is the informational sector $A^{+}$ and the anti-fixed space the material sector $A^{-}$.
 - The orbits have size $1$, $2$ or $4$; the size-one orbit consists of the real scalars.
 
 ## Summary of Notation

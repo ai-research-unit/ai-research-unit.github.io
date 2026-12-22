@@ -69,7 +69,7 @@ The verbatim identities are not separate axioms; each is a computation in the bi
 $$
 \tilde Q^2-\operatorname{tr}(\tilde Q)\tilde Q+\det(\tilde Q)I_2=0,
 $$
-and $\operatorname{tr}=2\,\mathrm{Sc}$, $\det=N$. In the quaternion coordinates the same identity follows by expanding $\tilde Q^2$ and using $N(\tilde Q)=q_t^2-q_t'^2+\lvert\vec q\rvert^2-\lvert\vec q'\rvert^2$; the expansion does not use the sign of the Hermitian sector, so it is an identity in $\mathbb{B}$ and restricts to both sectors. The roots are $\eta_\pm=\mathrm{Sc}(\tilde Q)\pm\sqrt{\mathrm{Sc}(\tilde Q)^2-N(\tilde Q)}$; on $\mathbb{B}_\Psi$ the radicand is $\lvert\vec q'\rvert^2$ and on $\mathbb{B}_\Phi$ it is $-\lvert\vec q\rvert^2$, which gives the two spectral types in the table.
+and $\operatorname{tr}=2\,\mathrm{Sc}$, $\det=N$. In the quaternion coordinates the same identity follows by expanding $\tilde Q^2$ and using $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2$; the expansion does not use the sign of the Hermitian sector, so it is an identity in $\mathbb{B}$ and restricts to both sectors. The roots are $\eta_\pm=\mathrm{Sc}(\tilde Q)\pm\sqrt{\mathrm{Sc}(\tilde Q)^2-N(\tilde Q)}$; on $\mathbb{B}_\Psi$ the radicand is $\lvert\vec q'\rvert^2$ and on $\mathbb{B}_\Phi$ it is $-\lvert\vec q\rvert^2$, which gives the two spectral types in the table.
 
 **Multiplicativity and invertibility.** From $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$ and the identity $(AB)^{\natural}=B^{\natural}A^{\natural}$, one has $N(AB)=N(A)N(B)$; hence $\tilde Q$ is invertible exactly when $N(\tilde Q)\ne0$, with $\tilde Q^{-1}=\tilde Q^{\natural}/N(\tilde Q)$. The statement is an identity in the full algebra and therefore holds on both sectors.
 

@@ -98,13 +98,13 @@ $$
 $$
 The signatures read off these matrices are $(4,0)$, $(4,0)$, $(1,3)$, $(1,3)$ on $\mathbb{B}_\Psi$ and $(4,0)$, $(0,4)$, $(3,1)$, $(1,3)$ on $\mathbb{B}_\Phi$, matching the inertia table above.
 
-The whole algebra $\mathbb{B}$ has real dimension eight. Writing $\tilde Q=\alpha+i\beta$ with $\alpha=q_te_t+\vec q$ and $\beta=q'_te_t+\vec q'$, the four forms are
+The whole algebra $\mathbb{B}$ has real dimension eight. On it the forms $P$ and $N$ are complex-valued; the real-valued forms are $H$ and $\mathrm{Kr}$. Writing $\tilde Q=\alpha+i\beta$ with $\alpha=q_te_t+\vec q$ and $\beta=q'_te_t+\vec q'$, the forms and the real parts of the complex-valued forms are
 $$
 H(\tilde Q)=|\alpha|^2+|\beta|^2,\qquad
-P(\tilde Q)=\operatorname{Sc}(\alpha^2)-\operatorname{Sc}(\beta^2),
+\operatorname{Re}P(\tilde Q)=\operatorname{Sc}(\alpha^2)-\operatorname{Sc}(\beta^2),
 $$
 $$
-N(\tilde Q)=|\alpha|^2-|\beta|^2,\qquad
+\operatorname{Re}N(\tilde Q)=|\alpha|^2-|\beta|^2,\qquad
 \mathrm{Kr}(\tilde Q)=q_t^2+q_t'^2-|\vec q|^2-|\vec q'|^2,
 $$
 or, in coordinates,
@@ -112,13 +112,13 @@ $$
 H=q_t^2+|\vec q|^2+q_t'^2+|\vec q'|^2,
 $$
 $$
-P=q_t^2-|\vec q|^2-q_t'^2+|\vec q'|^2,\qquad
-N=q_t^2+|\vec q|^2-q_t'^2-|\vec q'|^2,
+\operatorname{Re}P=q_t^2-|\vec q|^2-q_t'^2+|\vec q'|^2,\qquad
+\operatorname{Re}N=q_t^2+|\vec q|^2-q_t'^2-|\vec q'|^2,
 $$
 $$
 \mathrm{Kr}=q_t^2+q_t'^2-|\vec q|^2-|\vec q'|^2.
 $$
-Their whole-algebra inertias are $(8,0)$, $(4,4)$, $(4,4)$ and $(2,6)$ respectively. The sector restrictions are recovered by putting $\beta$ or $\alpha$ to zero. On either sector the two identities
+Their whole-algebra inertias, read from these realified forms, are $(8,0)$, $(4,4)$, $(4,4)$ and $(2,6)$ respectively. The sector restrictions are recovered by putting $\beta$ or $\alpha$ to zero. On either sector the two identities
 $$
 H+N=2q_t^2,\quad H-N=2|\vec q'|^2\quad(\mathbb{B}_\Psi),
 \qquad

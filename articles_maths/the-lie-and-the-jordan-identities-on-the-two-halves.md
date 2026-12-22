@@ -153,7 +153,7 @@ $$
 \mathbb{B}_\Psi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=\tilde Q\}=\{q_te_t+i\vec q':q_t\in\mathbb{R},\ \vec q'\in\mathbb{R}^3\},\qquad
 \mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\}=\{iq'_te_t+\vec q:q'_t\in\mathbb{R},\ \vec q\in\mathbb{R}^3\},
 $$
-with $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$; the subspaces and their bases are [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html).
+with $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$; the subspaces and their bases are [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html). In the informational-material theory they are the informational sector $A^{+}=\mathbb{B}_\Psi$ and the material sector $A^{-}=\mathbb{B}_\Phi$ ([The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html)).
 
 **On the anti-Hermitian subspace.** For $\tilde Q_1=iq'_{1t}e_t+\vec q_1$ and $\tilde Q_2=iq'_{2t}e_t+\vec q_2$ in $\mathbb{B}_\Phi$,
 $$

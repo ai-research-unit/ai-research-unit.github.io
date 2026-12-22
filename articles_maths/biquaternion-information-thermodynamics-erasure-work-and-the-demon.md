@@ -10,7 +10,7 @@ F_\beta(\tilde\rho)=\langle H\rangle_{\tilde\rho}-\frac1\beta S(\tilde\rho),
 $$
 for a state $\tilde\rho$ carried to $\sigma$ while in contact with a reservoir at inverse temperature $\beta$. When the Hamiltonian is degenerate and $\tilde\rho$ is erased to a pure state, the bound reduces to $W_{\mathrm{cost}}\ge\beta^{-1}S(\tilde\rho)$, which is $k_BT\ln2$ for one bit.
 
-The conventions are those of *Biquaternion Gibbs States and the Modular Hamiltonian* and *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. In this article $k_B=1$, so temperature is $T=\beta^{-1}$ and work is measured in units of $T$; a bit costs $\beta^{-1}\ln2$.
+The conventions are those of *Biquaternion Thermality: Gibbs States, KMS and Thermal Time* and *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. In this article $k_B=1$, so temperature is $T=\beta^{-1}$ and work is measured in units of $T$; a bit costs $\beta^{-1}\ln2$.
 
 ## Erasure
 
@@ -33,7 +33,7 @@ $$
 W_{\mathrm{cost}}\ge \Delta\langle H\rangle-\frac1\beta\Delta S
  =F_\beta(\sigma)-F_\beta(\tilde\rho).
 $$
-Equality is approached by a quasistatic protocol. This is the finite-dimensional form of the Landauer principle; it is the same variational inequality as the Gibbs variational principle of *Biquaternion Gibbs States*.
+Equality is approached by a quasistatic protocol. This is the finite-dimensional form of the Landauer principle; it is the same variational inequality as the Gibbs variational principle of *Biquaternion Thermality*.
 
 **Work versus heat.** The bound is on work supplied to the system. A protocol may release heat to the reservoir; if the system entropy decreases, the reservoir entropy increases by at least the same amount, and the heat is at least $T\Delta S$.
 
@@ -108,8 +108,7 @@ Landauer erasure of a biquaternion state $\tilde\rho$ to a pure state at degener
 
 ## Further Reading
 
-- [Biquaternion Gibbs States and the Modular Hamiltonian](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). Free energy and the variational principle.
-- [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). The thermal state and its KMS characterization.
+- [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). Free energy, the variational principle, the thermal state and its KMS characterization.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). The measurement that produces the demon's record.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment of the free-energy identity.
 - [Information Thermodynamics: Erasure, Work and the Demon](information-thermodynamics-erasure-work-and-the-demon.html). The general finite-dimensional upstream.
