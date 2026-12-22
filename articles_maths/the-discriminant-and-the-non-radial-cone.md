@@ -19,7 +19,7 @@ $$
 is homogeneous of degree two, and $\mathcal D$ is a cone: $\lambda\in\mathbb R$, $x\in\mathcal D$ imply $\lambda x\in\mathcal D$. Depending on the algebra, $\mathcal D$ can be:
 
 - **the whole sector**, when $\Delta$ vanishes identically (for example when the algebra is a direct sum of copies and every element has a repeated root);
-- **a linear subspace**, when $\Delta$ is a square or a sum of squares with a common factor; in the biquaternion material sector $\Delta=-4|\vec p|^{2}$, so $\mathcal D=\mathbb R\,ie_t$ is a line through the origin;
+- **a linear subspace**, when $\Delta$ is a square or a semidefinite quadratic form (a sum of squares, possibly with a common factor); in the biquaternion material sector $\Delta=-4|\vec p|^{2}$, so $\mathcal D=\mathbb R\,ie_t$ is a line through the origin;
 - **a quadratic cone** of the usual type, with a non-empty isotropic part, when $\Delta$ is an indefinite quadratic form;
 - **the origin**, when $\Delta$ is definite and vanishes only at $0$.
 

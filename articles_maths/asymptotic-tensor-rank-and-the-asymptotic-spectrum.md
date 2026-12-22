@@ -24,12 +24,11 @@ the limit existing because $R$ is submultiplicative under tensor products. A **r
 
 1. $\sigma(0)=0$, $\sigma(1)=1$ and $\sigma$ is monotone under restriction;
 2. $\sigma(S\otimes T)=\sigma(S)\sigma(T)$;
-3. $\sigma(S\oplus T)=\sigma(S)+\sigma(T)$ for direct sums;
-4. $\sigma$ is normalised on the unit tensor.
+3. $\sigma(S\oplus T)=\sigma(S)+\sigma(T)$ for direct sums.
 
 Equivalently $\sigma$ is a monotone semiring homomorphism into $\mathbb R_{\ge0}$. The **asymptotic spectrum** is the set of all such spectral points; for a scale $a>0$ the **spectral functional** is $H=a\log_2\sigma$. A point is a **spectral point** of the tensor semiring, and Strassen's theorem identifies the asymptotic rank with the supremum of the spectral points.
 
-**Theorem (Strassen).** For tensors in a finite tensor semiring, the asymptotic rank is the infimum over spectral points of the spectral value, and the asymptotic spectrum is a compact Hausdorff space. The proof uses the prime spectrum of the semiring and the multiplicativity of rank; the details are in the literature.
+**Theorem (Strassen).** For tensors in a finite tensor semiring, the asymptotic rank is the supremum over spectral points of $\sigma(T)$, and the asymptotic spectrum is a compact Hausdorff space. The proof uses the prime spectrum of the semiring and the multiplicativity of rank; the details are in the literature.
 
 ## Why cut ranks do not suffice
 

@@ -14,7 +14,7 @@ $$
 (n+1)^{-|\mathcal X|}2^{nH(P)}\le |T(P)|\le 2^{nH(P)}.
 $$
 
-*Proof.* For $x^n\in T(P)$ one has $P_{x^n}(x^n)=\prod_a P(a)^{nP(a)}=2^{-nH(P)}$; summing over the class gives the lower bound only after the polynomial correction for the number of types. The exact count is the multinomial coefficient $|T(P)|=n!/\prod_a(nP(a))!$, and Stirling's formula gives the two-sided estimate.
+*Proof.* For $x^n\in T(P)$ the type distribution $P$ assigns probability $P^n(x^n)=\prod_a P(a)^{nP(a)}=2^{-nH(P)}$; the exact count is the multinomial coefficient $|T(P)|=n!/\prod_a(nP(a))!$, and Stirling's formula gives the two-sided estimate.
 
 **Proposition (probability of a type).** Under an i.i.d. source $Q$, for $x^n\in T(P)$ one has $Q^n(x^n)=2^{-n(H(P)+D(P\|Q))}$, and consequently
 

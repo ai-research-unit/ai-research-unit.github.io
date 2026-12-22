@@ -22,7 +22,7 @@ $$
 I(x)=\sup_{\tau\in\mathbb R}(\tau x-\Lambda(\tau)).
 $$
 
-*Proof (sketch).* The upper bound is Chernoff's inequality: for $\tau$ chosen at the minimising point, $\mathbb P(S_n/n\ge x)\le\exp(-n(\tau x-\Lambda(\tau)))$; the lower bound changes measure to the exponentially tilted law $\mu_\tau$ and uses the law of large numbers under $\mu_\tau$. The function $I$ is convex, lower semicontinuous, nonnegative, and vanishes at the mean.
+*Proof (sketch).* The upper bound is Chernoff's inequality: for $\tau$ chosen at the maximising point, $\mathbb P(S_n/n\ge x)\le\exp(-n(\tau x-\Lambda(\tau)))$; the lower bound changes measure to the exponentially tilted law $\mu_\tau$ and uses the law of large numbers under $\mu_\tau$. The function $I$ is convex, lower semicontinuous, nonnegative, and vanishes at the mean.
 
 **Theorem (Gärtner–Ellis).** Suppose the limit $\Lambda(\tau)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\tau Y_n}]$ exists as an extended-real convex function, $0$ belongs to the interior of its effective domain, and $\Lambda$ is differentiable on that interior and steep (equivalently essentially smooth in the standard formulation). Then $Y_n$ satisfies the large-deviation principle with rate function
 

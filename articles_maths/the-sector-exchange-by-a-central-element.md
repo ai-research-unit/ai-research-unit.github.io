@@ -57,7 +57,7 @@ The norm and the definite form satisfy
 $$
 N(jX)=-N(X),\qquad H(jX)=H(X),
 $$
-because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchange is not a real scalar. Since $|N(j)|=1$, the element $j$ lies in $G_N$ and acts by the congruence $C_j(X)=jXj^{*}=-X$; left multiplication by $j$ is the sector exchange, while the congruence by $j$ is minus the identity on both sectors. The two actions are distinct.
+because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchange is not a real scalar. Since $|N(j)|=1$, the element $j$ lies in $G_N$, and because $j$ is central and unitary its congruence is $C_j(X)=jXj^{*}=jX(-j)=X$; left multiplication by $j$ is the sector exchange, while the congruence by $j$ is the identity on both sectors. The two actions are distinct.
 
 ## Summary
 

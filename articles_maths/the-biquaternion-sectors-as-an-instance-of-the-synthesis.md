@@ -30,14 +30,14 @@ with real coordinates $t,p_0\in\mathbb R$ and $\vec s,\vec p\in\mathbb R^{3}$.
 
 **The forms on the sectors.** On $\mathbb B_\Psi=\{t e_t+i\vec s\}$:
 $$
-N(X)=t^{2}-|\vec s|^{2},\qquad H(X,Y)=t_1t_2-\vec s_1\cdot\vec s_2,\qquad P=H=N=\mathrm{Kr}
+N(X)=t^{2}-|\vec s|^{2},\qquad H(X,Y)=t_1t_2+\vec s_1\cdot\vec s_2,\qquad P=H,\qquad N=\mathrm{Kr}
 $$
-(the four coincide, with inertia $(1,3)$). On $\mathbb B_\Phi=\{i p_0e_t+\vec p\}$:
+(on $\mathbb B_\Psi$ the pair $H=P$ is positive definite of inertia $(4,0)$ and the pair $N=\mathrm{Kr}$ has inertia $(1,3)$). On $\mathbb B_\Phi=\{i p_0e_t+\vec p\}$:
 $$
 N(X)=-p_0^{2}+|\vec p|^{2},\qquad H(X,Y)=p_{01}p_{02}+\vec p_1\cdot\vec p_2,\qquad
 P=-H,\qquad N(X,Y)=-p_{01}p_{02}+\vec p_1\cdot\vec p_2,\qquad \mathrm{Kr}=-N
 $$
-(with $H$ of inertia $(1,3)$ on $\mathbb B_\Psi$ and $(4,0)$ on $\mathbb B_\Phi$; $N$ of inertia $(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$; $P=H$ on $\mathbb B_\Psi$ and $P=-H$ of inertia $(0,4)$ on $\mathbb B_\Phi$). The ambient real form $\operatorname{Re}N$ has inertia $(4,4)$ on the real eight-dimensional algebra. The collapse of the companion forms holds: $P^{+}=H^{+}$ and $P^{-}=-H^{-}$; $\mathrm{Kr}=N$ on $\mathbb B_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$.
+(with $H$ of inertia $(4,0)$ on both sectors; $N$ of inertia $(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$; $P=H$ on $\mathbb B_\Psi$ and $P=-H$ of inertia $(0,4)$ on $\mathbb B_\Phi$). The ambient real form $\operatorname{Re}N$ has inertia $(4,4)$ on the real eight-dimensional algebra. The collapse of the companion forms holds: $P^{+}=H^{+}$ and $P^{-}=-H^{-}$; $\mathrm{Kr}=N$ on $\mathbb B_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$.
 
 **The exchange.** $J$ is central with $J^{2}=-\mathrm{id}$ and $J\sigma=-\sigma J$. It maps $\mathbb B_\Psi\leftrightarrow\mathbb B_\Phi$ by $J(t e_t+i\vec s)=i t e_t-\vec s$, which is $i p_0 e_t+\vec p$ with $p_0=t$ and $\vec p=-\vec s$. On the forms, $N(JQ)=-N(Q)$, $P(JQ_1,JQ_2)=-P(Q_1,Q_2)$, $\Delta(JX)=-\Delta(X)$, $H(JQ_1,JQ_2)=H(Q_1,Q_2)$, and $\mathrm{Kr}(JQ_1,JQ_2)=\mathrm{Kr}(Q_1,Q_2)$ because $(iQ)^{\natural}=iQ^{\natural}$, $(iQ)^{*}=-iQ^{*}$ and $i(-i)=1$. Good.
 

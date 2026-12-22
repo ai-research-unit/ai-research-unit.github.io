@@ -50,7 +50,7 @@ $$
 the dual null cone. If $N$ is definite, $\Sigma_N=\{0\}$; if $N$ is indefinite, $\Sigma_N$ is a cone of dimension $m-1$ and has measure zero in $V$, so $1/N(\xi)$ is defined almost everywhere but is unbounded near $\Sigma_N$ and the multiplier $N(\xi)$ has no bounded inverse on $L^{2}$.
 
 **Inversion along the degenerate set.** Solving $N(\xi)\widehat f(\xi)=\widehat g(\xi)$ for $\widehat f$ requires:
-- the equation is solvable in $L^{2}$ exactly when $\widehat g/N\in L^{2}$; the zero set has measure zero, so there is no pointwise compatibility condition in $L^{2}$, but the range of multiplication by $N$ is not closed, and for a smooth solution a smooth $\widehat g$ must vanish on $\Sigma_N$;
+- the equation is solvable in $L^{2}$ exactly when $\widehat g/N\in L^{2}$; the zero set has measure zero, so there is no pointwise compatibility condition in $L^{2}$, but the range of multiplication by $N$ is not closed, and if $\widehat g$ is smooth and a smooth $\widehat f$ is required, then $\widehat g$ must vanish on $\Sigma_N$;
 - a choice of extension of $\widehat g/N$ across $\Sigma_N$, or a regularization (a small imaginary shift $N(\xi)+i0$, a cutoff, or a decomposition into characteristic and non-characteristic parts);
 - in the hyperbolic case, the choice of a fundamental solution of $\Box_N$, whose Fourier transform is a distribution singular on $\Sigma_N$ (for the d'Alembertian, a principal-value distribution across the null cone); the wave kernel propagates along the null cone.
 
@@ -62,7 +62,7 @@ When the symbol $S(\xi)$ is an element of the algebra $A$ (or of its tensor prod
 $$
 \Sigma_S=\{\xi:N(S(\xi))=0\},
 $$
-which contains the zero set of the scalar symbol when $S(\xi)$ is a scalar multiple of $1$. In the biquaternion algebra, where $A\cong M_2(\mathbb C)$ is not a division algebra, invertibility of $S(\xi)$ is equivalent to $\det_{\mathbb C}S(\xi)=N(S(\xi))\neq0$, and on the degenerate set one inverts using the Peirce idempotents (the carrier decomposition) rather than a scalar reciprocal. In the split-biquaternion algebra the norm is anisotropic but the algebra has zero divisors, so the criterion is invertibility in $\mathbb H\oplus\mathbb H$, not $N(S)\neq0$.
+which contains the zero set of the scalar symbol when $S(\xi)$ is a scalar multiple of $1$. In the biquaternion algebra, where $A\cong M_2(\mathbb C)$ is not a division algebra, invertibility of $S(\xi)$ is equivalent to $\det_{\mathbb C}S(\xi)=N(S(\xi))\neq0$, and off the degenerate set the inverse is the matrix inverse, while on the degenerate set one uses the Peirce idempotents (the carrier decomposition) to describe the generalized inverse rather than a scalar reciprocal. In the split-biquaternion algebra the norm is anisotropic but the algebra has zero divisors, so the criterion is invertibility in $\mathbb H\oplus\mathbb H$, not $N(S)\neq0$.
 
 For a vector-valued or spinor-valued Fourier transform, Plancherel holds componentwise with the positive form on the carrier; the algebra structure enters only in the multiplication of symbols and in the degeneracy criterion.
 

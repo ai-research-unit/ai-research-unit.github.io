@@ -24,15 +24,15 @@ $$
 
 almost surely, and the two limits agree. Thus the asymptotic entropy equals the exponential decay rate of the probability of the typical path, the random-walk analogue of the Shannon–McMillan–Breiman theorem.
 
-**Example (free group).** For the simple random walk on the free group $F_d$ with $d$ generators, the support grows like $(2d-1)^n$, and the distribution is asymptotically uniform on the sphere of radius $n$; hence $h(\mu)=\log(2d-1)$. For a symmetric random walk on $\mathbb Z^d$ the entropy grows like $\frac d2\log n$, so the asymptotic entropy is $0$; the growth is polynomial.
+**Example (free group).** For the simple random walk on the free group $F_d$ with $d$ generators, the typical distance grows at speed $(d-1)/d$, and the entropy rate is $h(\mu)=\frac{d-1}{d}\log(2d-1)$ (for $d=1$ this is $0$). The support grows like $(2d-1)^n$, but the distribution is concentrated on the typical sphere, not uniform on the full support. For a symmetric random walk on $\mathbb Z^d$ the entropy grows like $\frac d2\log n$, so the asymptotic entropy is $0$; the growth is polynomial.
 
 ## Spectral radius, growth and amenability
 
 Let $P$ be the transition operator of the random walk on $\ell^2(\Gamma)$, $Pf(g)=\sum_h\mu(h)f(gh)$, and let $\rho=\|P\|_{\ell^2\to\ell^2}$ be its norm (the spectral radius when the walk is symmetric).
 
-**Theorem (Kesten).** For a symmetric probability measure $\mu$ on a countable group $\Gamma$, $\rho=1$ if and only if $\Gamma$ is amenable. If $\Gamma$ is nonamenable, $\rho<1$ and the spectral radius is the $L^2$-decay rate of the return probabilities.
+**Theorem (Kesten).** For a symmetric probability measure $\mu$ on a countable group $\Gamma$ whose support generates $\Gamma$, $\rho=1$ if and only if $\Gamma$ is amenable. If $\Gamma$ is nonamenable, $\rho<1$ and the spectral radius is the $L^2$-decay rate of the return probabilities.
 
-**Theorem (Guivarc'h).** For a finitely generated group and a symmetric random walk, the growth of the walk ($\limsup v_n^{1/n}$) equals the exponential growth rate of $\Gamma$ with respect to the word metric, and the volume growth is independent of the generating set. In particular, for a free group of rank $d$ the exponential growth is $2d-1$.
+**Theorem (Guivarc'h).** For a finitely generated group and a symmetric random walk whose support generates it, with $v_n=|\operatorname{supp}\mu^{*n}|$, the growth $\limsup v_n^{1/n}$ equals the exponential growth rate of $\Gamma$ with respect to the word metric, and the volume growth is independent of the generating set. In particular, for a free group of rank $d$ the exponential growth is $2d-1$.
 
 **Theorem (Varopoulos).** On a finitely generated group of polynomial growth of degree $D$ (or more generally with the doubling property), the return probabilities satisfy
 

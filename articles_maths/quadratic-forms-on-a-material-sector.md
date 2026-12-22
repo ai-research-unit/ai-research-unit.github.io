@@ -49,7 +49,7 @@ Thus $P=-H$ and $\mathrm{Kr}=-N$ on the material sector. The general theory does
 
 ## Multiplicativity and Definiteness
 
-When $N$ is an algebra norm, it is multiplicative, $N(xy)=N(x)N(y)$, and its zero set on $A$ is the set of non-invertible elements. Its restriction $N^{-}$ is then the criterion of regularity used in the strata: $x\in A^{-}$ is regular exactly when $N^{-}(x)\neq0$. The definite form $H$ is not in general multiplicative; it carries the Euclidean topology and the norm but not the invertibility criterion. The separation of the two roles is stated in the lead and developed in [The Definite and Indefinite Forms of a Material Sector](the-definite-and-indefinite-forms-of-a-material-sector.html).
+When $N$ is an algebra norm, it is multiplicative, $N(xy)=N(x)N(y)$. In the division and central simple cases its zero set on $A$ is the set of non-invertible elements; in a product algebra such as the split-biquaternion algebra the norm can be anisotropic while the algebra has zero divisors, so the zero set need not coincide with the non-units. Its restriction $N^{-}$ is the criterion of regularity used in the strata: $x\in A^{-}$ is regular exactly when $N^{-}(x)\neq0$. The definite form $H$ is not in general multiplicative; it carries the Euclidean topology and the norm but not the invertibility criterion. The separation of the two roles is stated in the lead and developed in [The Definite and Indefinite Forms of a Material Sector](the-definite-and-indefinite-forms-of-a-material-sector.html).
 
 ## Summary
 

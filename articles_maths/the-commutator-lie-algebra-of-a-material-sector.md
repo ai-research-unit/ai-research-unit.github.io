@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The material sector $A^{-}$ of an algebra with involution is closed under the commutator and therefore carries a real Lie algebra structure. This article records the bracket, the centre, the derived algebra, the ideals, the Killing form and the action of the informational sector by commutators, and lists the Lie algebras of the standard instances. The closure of the bracket is from [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html); the general Lie-theoretic vocabulary is [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html).
+The material sector $A^{-}$ of an algebra with involution is closed under the commutator and therefore carries a real Lie algebra structure. This article records the bracket, the centre, the derived algebra, the ideals, the Killing form and the mixed commutators between the two sectors, and lists the Lie algebras of the standard instances. The closure of the bracket is from [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html); the general Lie-theoretic vocabulary is [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html).
 
 **Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, and $[x,y]=xy-yx$ is the commutator. The Lie algebra of $A^{-}$ is written $\mathfrak g^-=(A^{-},[\ ,\ ])$. The adjoint operator is $\operatorname{ad}_x(y)=[x,y]$.
 
@@ -24,13 +24,13 @@ If $A$ is simple and $\sigma$ is nontrivial, the intersection is contained in th
 
 **Ideals.** An ideal of $\mathfrak g^-$ is a subspace $\mathfrak i\subseteq A^{-}$ with $[A^{-},\mathfrak i]\subseteq\mathfrak i$. Since $A^{-}$ is not in general an associative subalgebra, an associative two-sided ideal of $A$ contained in $A^{-}$ is a Lie ideal, but not conversely. The classification of the ideals is the classification of the Lie algebra; no general claim is made here.
 
-## The Action of the Informational Sector
+## Mixed Commutators and the Adjoint Action
 
-By the closure table, $[A^{+},A^{-}]\subseteq A^{-}$. Hence $A^{+}$ acts on $A^{-}$ by derivations:
+By the closure table, $[A^{+},A^{-}]\subseteq A^{+}$ and $[A^{-},A^{-}]\subseteq A^{-}$. Thus for $a\in A^{+}$ and $x\in A^{-}$ the commutator $[a,x]=ax-xa$ lies in $A^{+}$, not in $A^{-}$: the informational sector does not act on $A^{-}$ by commutators. The inner action on $\mathfrak g^-$ is by $A^{-}$ itself:
 $$
-D_a(x)=[a,x],\qquad a\in A^{+},\ x\in A^{-}.
+\operatorname{ad}_x(y)=[x,y],\qquad x,y\in A^{-},
 $$
-The map $a\mapsto D_a$ is a Lie algebra homomorphism from $A^{+}$ with its commutator bracket to $\mathfrak{gl}(A^{-})$; the kernel is $A^{+}\cap Z(A)$. In the biquaternion instance the informational sector acts by the two-sided action on the material sector and the decomposition into the central and the $\mathfrak{su}(2)$ parts.
+and these are derivations of $\mathfrak g^-$. For $x\in A^{-}$ one also has $[x,A^{+}]\subseteq A^{+}$, so $A^{-}$ acts by commutators on $A^{+}$ as well. In the biquaternion instance $A^{-}\cong\mathfrak u(2)$ acts by inner derivations, and the central $\mathfrak u(1)$ summand acts trivially because it lies in the centre.
 
 ## The Killing Form
 
@@ -50,7 +50,7 @@ It is a symmetric invariant bilinear form: $K([x,y],z)=K(x,[y,z])$ for all $x,y,
 
 ## Summary
 
-The material sector $A^{-}$ is a real Lie algebra for the commutator, called the commutator Lie algebra or material Lie algebra. Its centre is $A^{-}\cap Z(A)$; its derived algebra is $[A^{-},A^{-}]$; its ideals are the Lie ideals of the bracket. The informational sector acts on $A^{-}$ by derivations $D_a(x)=[a,x]$, and the Killing form is the invariant bilinear form $K(x,y)=\operatorname{tr}(\operatorname{ad}_x\operatorname{ad}_y)$. The instances are $\mathfrak{su}(2)$, $\mathfrak{sl}_2(\mathbb R)$, $\mathfrak{so}(n)$, $\mathfrak{u}(n)$ and $\mathfrak{u}(2)$.
+The material sector $A^{-}$ is a real Lie algebra for the commutator, called the commutator Lie algebra or material Lie algebra. Its centre is $A^{-}\cap Z(A)$; its derived algebra is $[A^{-},A^{-}]$; its ideals are the Lie ideals of the bracket. The material sector acts on itself by inner derivations $\operatorname{ad}_x(y)=[x,y]$ and on $A^{+}$ by commutators; mixed commutators satisfy $[A^{+},A^{-}]\subseteq A^{+}$. The Killing form is the invariant bilinear form $K(x,y)=\operatorname{tr}(\operatorname{ad}_x\operatorname{ad}_y)$. The instances are $\mathfrak{su}(2)$, $\mathfrak{sl}_2(\mathbb R)$, $\mathfrak{so}(n)$, $\mathfrak{u}(n)$ and $\mathfrak{u}(2)$.
 
 ## Summary of Notation
 

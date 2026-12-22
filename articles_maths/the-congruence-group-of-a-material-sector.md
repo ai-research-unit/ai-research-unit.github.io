@@ -4,7 +4,7 @@
 
 The natural two-sided action of the algebra on its material sector is the congruence $C_g(x)=gx\sigma(g)$. It is defined for every $g\in A$ and maps $A^{-}$ into itself; it is invertible exactly when $g$ is invertible. This article treats the congruence, the subgroup preserving $N$ when $N$ is an algebra norm, the unitary subgroup preserving $H$, and separately the degenerate parameters $N(g)=0$ that lie outside the group and drop rank on the null cone. The orbit decomposition is developed in [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html).
 
-**Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, $N$ is a non-degenerate quadratic form on $A$ and $H$ is positive definite. When $N$ is an algebra norm it is multiplicative and $N(\sigma(g))=N(g)$; the norm identity in that case is stated below.
+**Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, $N$ is a non-degenerate quadratic form on $A$ and $H$ is positive definite. When $N$ is a real-valued algebra norm it is multiplicative and, when $\sigma$-invariant, $N(\sigma(g))=N(g)$; in the complex-valued biquaternion case $N(\sigma(g))=\overline{N(g)}$ and the corresponding norm identity is stated below.
 
 ## The Congruence
 
@@ -21,7 +21,7 @@ $$
 $$
 so $C_g(x)$ is anti-fixed. Linearity is clear, and $C_{g_1g_2}(x)=g_1g_2x\sigma(g_2)\sigma(g_1)=C_{g_1}(C_{g_2}(x))$. If $g^{-1}$ exists, $C_{g^{-1}}(C_g(x))=g^{-1}gx\sigma(g)\sigma(g)^{-1}=x$ because $\sigma(g)^{-1}=\sigma(g^{-1})$. $\square$
 
-No non-scalar one-sided multiplication preserves $A^{-}$ in the biquaternion instance; the general obstruction is the same: $L_g$ maps $A^{-}$ into itself exactly when $g\in A^{+}$ is central in the appropriate sense. The two-sided congruence is the action that is always available.
+No non-scalar one-sided multiplication preserves $A^{-}$ in the biquaternion instance; in general $L_g$ maps $A^{-}$ into itself only for special $g$ (for $g\in A^{+}$ the condition is that $g$ commute with $A^{-}$; in the biquaternion instance only real scalars qualify). The two-sided congruence is the action that is always available.
 
 ## The Norm and the Group
 
@@ -33,7 +33,7 @@ Hence the subgroup preserving $N$ is
 $$
 G_N=\{g\in A^{\times}:|N(g)|=1\};
 $$
-over $\mathbb R$ the condition reads $N(g)=\pm1$. In a complex coefficient field the same computation with $N(\sigma(g))=\overline{N(g)}$ gives $|N(g)|^{2}$ and the condition $|N(g)|=1$. The map $g\mapsto C_g$ is a group homomorphism $G_N\to GL(A^{-})$; its kernel is the set of central $g$ with $gx\sigma(g)=x$ for all $x\in A^{-}$.
+over $\mathbb R$ the condition reads $N(g)=\pm1$. In a complex coefficient field the same computation with $N(\sigma(g))=\overline{N(g)}$ gives $|N(g)|^{2}$ and the condition $|N(g)|=1$. The map $g\mapsto C_g$ is a group homomorphism $G_N\to GL(A^{-})$; its kernel is the set of $g$ with $gx\sigma(g)=x$ for all $x\in A^{-}$ (which contains the central $g$ with $g\sigma(g)=1$; in the biquaternion instance it is exactly the central unitary scalars).
 
 If $N$ is only a quadratic form and not an algebra norm, the preserving subgroup is by definition
 $$

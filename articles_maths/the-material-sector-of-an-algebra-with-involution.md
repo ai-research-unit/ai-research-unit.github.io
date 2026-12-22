@@ -51,7 +51,7 @@ $$
 $$
 Hence $\sigma(xy-yx)=\epsilon_x\epsilon_y(yx-xy)=-\epsilon_x\epsilon_y(xy-yx)$ and $\sigma(xy+yx)=\epsilon_x\epsilon_y(xy+yx)$. Reading the two equations for $(\epsilon_x,\epsilon_y)=(1,1),(1,-1),(-1,-1)$ gives the six inclusions. $\square$
 
-In particular $A^{-}$ is a Lie algebra for the commutator, and it is a Jordan algebra for no product unless the commutator vanishes. The full product $A^{-}\cdot A^{-}$ has, in general, non-zero components in both sectors.
+In particular $A^{-}$ is a Lie algebra for the commutator; under the symmetrised product $A^{-}$ lands in $A^{+}$, so $A^{-}$ is not a Jordan subalgebra of $A$ in general. The full product $A^{-}\cdot A^{-}$ has, in general, non-zero components in both sectors.
 
 ## The Examples
 

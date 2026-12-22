@@ -40,7 +40,7 @@ The two quadratics carry the two predicates of the theory: $N$ decides regularit
 
 ## Regularity, Radiality and the Four Strata
 
-**Definition.** Let $x\in A^{-}$. The element is **regular** when $N(x)\neq0$; when $N$ is an algebra norm this is equivalent to invertibility of $x$ in $A$. The element is **radial** when its reduced polynomial has distinct roots; when the reduced polynomial is the quadratic polynomial above this is the condition $\Delta(x)\neq0$.
+**Definition.** Let $x\in A^{-}$. The element is **regular** when $N(x)\neq0$; when $N$ is an algebra norm whose zero set is the non-units (the division and central simple cases) this is equivalent to invertibility of $x$ in $A$, while in a product algebra such as the split-biquaternion algebra $N$ can be anisotropic and does not detect all zero divisors. The element is **radial** when its reduced polynomial has distinct roots; when the reduced polynomial is the quadratic polynomial above this is the condition $\Delta(x)\neq0$.
 
 The two conditions give the four strata
 $$
@@ -57,7 +57,7 @@ The **null cone** of the material sector is
 $$
 \mathcal N^{-}=\{x\in A^{-}\setminus\{0\}:N(x)=0\}.
 $$
-Its complement is the set of regular elements, when $N$ is the algebra norm. The level sets $N^{-1}(c)$ for $c\neq0$ are smooth hypersurfaces because $N$ is non-degenerate; in an orthonormal basis of signature $(p,q)$ they are the hyperboloids $u\cdot u-v\cdot v=c$, of dimensions $\dim A^{-}-1$. The cone, its components, its link at the apex and its singular locus are treated in [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html) and [The Topology of the Null Cone](the-topology-of-the-null-cone.html).
+The complement of $\mathcal N^{-}\cup\{0\}$ is the set of regular elements, when $N$ is the algebra norm; the point $0$ is non-regular and lies in $\Sigma_{00}$. The level sets $N^{-1}(c)$ for $c\neq0$ are smooth hypersurfaces because $N$ is non-degenerate; in an orthonormal basis of signature $(p,q)$ they are the hyperboloids $u\cdot u-v\cdot v=c$, of dimensions $\dim A^{-}-1$. The cone, its components, its link at the apex and its singular locus are treated in [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html) and [The Topology of the Null Cone](the-topology-of-the-null-cone.html).
 
 ## The Congruence Action
 

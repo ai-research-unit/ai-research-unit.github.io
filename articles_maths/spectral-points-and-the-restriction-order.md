@@ -37,7 +37,7 @@ A **simple-tensor indicator** on $I$ is a spectral point $\sigma_I$ normalised b
 3. if $V\le W$ then $\sigma_I(V)\le\sigma_I(W)$;
 4. on a direct sum in which each index uses separate blocks, $\sigma_I(V\oplus W)=\sigma_I(V)+\sigma_I(W)$.
 
-*Proof (sketch).* A nonzero pure tensor restricts only to a pure tensor of lower rank; the product of two pure tensors is pure; the zero tensor is the unique tensor with indicator $0$. Additivity follows from the block direct sum, and the trivial-factor property follows from $\sigma_I(1)=1$.
+*Proof (sketch).* A nonzero pure tensor restricts to a pure tensor or to zero; the product of two pure tensors is pure; the zero tensor is the unique tensor with indicator $0$. Additivity follows from the block direct sum, and the trivial-factor property follows from $\sigma_I(1)=1$.
 
 ## The sum bound
 

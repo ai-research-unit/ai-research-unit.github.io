@@ -53,7 +53,7 @@ where $[X,Y]$ is again trace-zero and the Jordan product satisfies $XY+YX=\opera
 
 ## The Forms
 
-The positive definite form $H$ of the algebra restricts to a positive definite form on $A^{-}$; for example the trace form $\operatorname{tr}(X^{\mathsf T}X)=2a^{2}+b^{2}+c^{2}$ is positive definite. The norm $N=\det$ is indefinite of inertia $(1,2)$. The opposite forms are $P=-H$ and $-N=-4\det$; the discriminant is $\Delta=-4N$. There is no central imaginary unit in $M_2(\mathbb R)$ (the centre is $\mathbb R$), so no central exchange and no fourth Krein form from the algebra's centre. The indefinite trace form $\operatorname{tr}(XY)$ is compatible with the multiplication and is distinct from the algebra norm; it is the subject of the matrix and sesqualgebra articles.
+The positive definite form $H$ of the algebra restricts to a positive definite form on $A^{-}$; for example the trace form $\operatorname{tr}(X^{\mathsf T}X)=2a^{2}+b^{2}+c^{2}$ is positive definite. The norm $N=\det$ is indefinite of inertia $(1,2)$. The opposite forms are $P=-H$ and $-N=-\det$; the discriminant is $\Delta=-4N=-4\det$. There is no central imaginary unit in $M_2(\mathbb R)$ (the centre is $\mathbb R$), so no central exchange and no fourth Krein form from the algebra's centre. The indefinite trace form $\operatorname{tr}(XY)$ is compatible with the multiplication and is distinct from the algebra norm; it is the subject of the matrix and sesqualgebra articles.
 
 ## Summary
 

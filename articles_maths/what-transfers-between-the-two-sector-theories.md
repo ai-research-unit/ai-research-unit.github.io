@@ -30,14 +30,14 @@ The general theory of the two sectors contains statements of four kinds: those t
 - The unit $1$ lies in $A^{+}$ and $A^{-}$ is not unital.
 - The idempotents: $0$, $1$ and possibly non-trivial idempotents lie in $A^{+}$; $A^{-}$ has no non-zero idempotent (proved in [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html)).
 - The positive cone $C_+$ is a subset of $A^{+}$ and its order is an order on $A^{+}$; $A^{-}$ carries no cone of sums $a\sigma(a)$, and $C_+\cap A^{-}=\{0\}$.
-- The symmetrised product closes on $A^{+}$ and maps $A^{-}\times A^{-}$ into $A^{+}$; the Jordan-type structure with the cone is on $A^{+}$. The commutator closes on both sectors; the Lie-theoretic reading of $A^{-}$ is the one used in Material Theory.
+- The symmetrised product closes on $A^{+}$ and maps $A^{-}\times A^{-}$ into $A^{+}$; the Jordan-type structure with the cone is on $A^{+}$. The commutator closes only on $A^{-}$ (while $[A^{+},A^{+}]\subseteq A^{-}$ and $[A^{+},A^{-}]\subseteq A^{+}$); the Lie-theoretic reading of $A^{-}$ is the one used in Material Theory.
 - The correspondence between scaled idempotents and the null cone involves $A^{-}$ and $A^{+}$ together and requires the anti-fixed central scalar (complexified case).
 - The positive cone and the state-like normalised elements belong to the informational side; the material side is the domain of the squaring map and of the congruence orbits.
 
 **(T4) Special to an instance and not transferring.**
 - The identities $P=\pm H$ and $\mathrm{Kr}=\pm N$ on the sectors are consequences of the collapse hypotheses, not general theorems; the split quaternion algebra gives $P$ not proportional to $H$ on $A^{-}$ (the trace form has signature $(2,1)$ while $H$ is positive definite), and the quaternion algebra has no exchange at all while the biquaternion algebra has one.
 - The rank-one parametrisation of the material null cone by Hermitian projections requires a rank-two matrix structure and a complexified centre; in the quaternion algebra the material null cone is empty (positive definite norm), and in the matrix algebras the cones are empty for the trace form.
-- The purely imaginary spectrum on $A^{-}$ is special to a complexified centre; the quaternion and split-quaternion material sectors have real coefficients and the linear coefficient vanishes there.
+- The anti-fixed (purely imaginary) linear coefficient on $A^{-}$ is special to a complexified centre; in the quaternion and split-quaternion material sectors the coefficients are real and the linear coefficient vanishes there (the quaternion roots are nevertheless purely imaginary).
 - The Lorentz-cone identification of the positive cone is special to the biquaternion instance.
 - The non-existence of non-zero nilpotents in $A^{-}$ is special to the quaternion and biquaternion material sectors; the split quaternion algebra has non-zero square-zero matrices in its material sector.
 - The claim that the positive cone is pointed is not general: the split quaternion algebra has $C_+=\mathbb R I$.
@@ -51,7 +51,7 @@ The general theory of the two sectors contains statements of four kinds: those t
 | unit $1$ | yes | no | $J(1)=j$ is not $1$ (the exchange is linear, not unital); preserved by $\mathrm{Ad}_u$ |
 | idempotents | $0,1$, possibly more | only $0$ | $J$ sends idempotents to scaled idempotents in the complexified case |
 | non-zero nilpotents | possible | possible in general; absent in $\mathbb H$ and $\mathbb B$ | not preserved by $J$ in general |
-| commutator bracket | closes | closes | preserved by $\mathrm{Ad}_u$, not by general $C_g$ |
+| commutator bracket | maps to $A^{-}$ | closes | preserved by $\mathrm{Ad}_u$, not by general $C_g$ |
 | symmetrised product | closes | maps to $A^{+}$ | not closed on $A^{-}$ |
 | positive cone | $C_+$ | none | $S$ maps into $-C_+$ |
 | norm $N$ | $N^{+}$ | $N^{-}$ | multiplied by $N(j)=\pm1$ for the central exchange |

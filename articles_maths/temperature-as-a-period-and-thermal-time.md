@@ -2,11 +2,11 @@
 
 ## Introduction
 
-Let $H$ be a self-adjoint element with real spectrum and let $\beta>0$ be a real parameter. In the algebraic formulation of Gibbs states, $\beta$ is read as the circumference of a circle: for a finite-dimensional algebra the analytic function $\tau\mapsto\operatorname{Tr}(\rho_\beta e^{\tau H}ae^{-\tau H}b)$ is periodic with period $\beta$, and its Fourier expansion has frequencies $2\pi n/\beta$. This article records the mathematical content of that periodicity: the circle of period $\beta$, the KMS reflection relation, the Fourier frequencies, and the identification of the modular group of a faithful normal state as the flow carrying the KMS parameter $\beta$. The term **thermal time** denotes only this modular flow; no external time enters.
+Let $H$ be a self-adjoint element with real spectrum and let $\beta>0$ be a real parameter. In the algebraic formulation of Gibbs states, $\beta$ is read as the width of the KMS analytic strip and the circumference of the thermal circle. The fixed-order function $\tau\mapsto\operatorname{Tr}(\rho_\beta e^{\tau H}ae^{-\tau H}b)$ is not periodic in general: it obeys the twisted boundary relation $G_{a,b}(\tau+\beta)=G_{b,a}(-\tau)$. Periodic (or antiperiodic) correlation functions on the circle have Fourier frequencies $2\pi n/\beta$ (or $(2n+1)\pi/\beta$ after a half-integer shift). This article records that twisted periodicity, the KMS reflection relation, the Matsubara frequencies, and the identification of the rescaled modular flow as the flow carrying the KMS parameter $\beta$. The term **thermal time** denotes only this flow; no external time enters.
 
 ## The circle of period $\beta$
 
-**Definition.** Let $\mathcal A=M_n(\mathbb C)$, let $H$ be self-adjoint, and let $\beta>0$. The **period circle** is $\mathbb R/\beta\mathbb Z$: the analytic parameter $\tau$ is taken modulo $\beta$, and functions of $\tau$ are required to be periodic of period $\beta$. For $a,b\in\mathcal A$ and $\tau\in\mathbb C$ put $a(\tau)=e^{\tau H}ae^{-\tau H}$ and
+**Definition.** Let $\mathcal A=M_n(\mathbb C)$, let $H$ be self-adjoint, and let $\beta>0$. The **period circle** is $\mathbb R/\beta\mathbb Z$: the analytic parameter $\tau$ is taken modulo $\beta$. Correlation functions on it carry the appropriate periodic or twisted boundary condition. For $a,b\in\mathcal A$ and $\tau\in\mathbb C$ put $a(\tau)=e^{\tau H}ae^{-\tau H}$ and
 
 $$
 G_{a,b}(\tau)=\operatorname{Tr}\bigl(\rho_\beta\,a(\tau)b\bigr),
@@ -33,21 +33,21 @@ G_{b,a}(\beta-\tau)
 \end{aligned}
 $$
 
-For $a=b$ this gives $G_{a,a}(\tau)=G_{a,a}(\beta-\tau)$; in general the boundary values are exchanged by the trace, not merely shifted. The same computation gives $G_{a,b}(\tau+\beta)=G_{a,b}(\tau)$.
+For $a=b$ this gives $G_{a,a}(\tau)=G_{a,a}(\beta-\tau)$; in general the boundary values are exchanged by the trace, not merely shifted. The same computation gives the twisted shift $G_{a,b}(\tau+\beta)=G_{b,a}(-\tau)$; the fixed-order function is not periodic in general.
 
-**Fourier expansion.** A smooth function on the circle of circumference $\beta$ has Fourier frequencies $2\pi n/\beta$; these are conventionally called the **Matsubara frequencies**. The Fourier coefficients of $G_{a,b}$ are its values against $e^{-2\pi i n\tau/\beta}$, and a half-integer shift of the boundary condition gives the frequencies $(2n+1)\pi/\beta$. The expansion is a statement about functions on $\mathbb R/\beta\mathbb Z$ and uses no further structure.
+**Fourier expansion.** A smooth periodic function on the circle of circumference $\beta$ has Fourier frequencies $2\pi n/\beta$; these are conventionally called the **Matsubara frequencies**. A half-integer shift of the boundary condition gives frequencies $(2n+1)\pi/\beta$. The Fourier coefficients are values against $e^{-2\pi i n\tau/\beta}$; the expansion applies to the periodic correlation functions, while the fixed-order $G_{a,b}$ obeys the twisted shift above. It is a statement about functions on $\mathbb R/\beta\mathbb Z$ and uses no further structure.
 
 ## The modular flow and the parameter $\beta$
 
-For a faithful normal state $\omega$ on a von Neumann algebra the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $1$; the analytic continuation to complex parameter gives the boundary relation $\omega(a\sigma_{t+i}(b))=\omega(\sigma_t(b)a)$. Rescaling $\sigma_t\mapsto\sigma_{\beta t}$ moves the KMS parameter to $\beta$. Thus the modular flow is the flow associated with the KMS parameter $\beta$, and $\beta$ is its period in the analytic continuation. This is the mathematical content of the statement that inverse temperature is an inverse analytic period.
+For a faithful normal state $\omega$ on a von Neumann algebra the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $1$; the analytic continuation to complex parameter gives the boundary relation $\omega(a\sigma_{t+i}(b))=\omega(\sigma_t(b)a)$. Rescaling to $\tau_t=\sigma_{t/\beta}$ moves the KMS parameter to $\beta$ and gives strip width $\beta$. Thus the $\beta$-KMS flow is the modular flow with time rescaled by $1/\beta$.
 
-**Definition (thermal time).** For a faithful normal state $\omega$ on a von Neumann algebra, the **thermal time** is the one-parameter automorphism group $\sigma_t$ generated by the modular Hamiltonian of $\omega$; equivalently, it is the modular group of the state, with the KMS parameter normalised to $\beta$. It is a purely operator-algebraic object attached to the pair $(\mathcal M,\omega)$.
+**Definition (thermal time).** For a faithful normal state $\omega$ on a von Neumann algebra with modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$, the **thermal time** at parameter $\beta$ is the rescaled group $\tau_t=\sigma_{t/\beta}$. In finite dimension, for a Gibbs state $\rho_\beta=e^{-\beta H}/Z$, it is $\tau_t=\operatorname{Ad}e^{itH}$. It is a purely operator-algebraic object attached to the pair $(\mathcal M,\omega)$ and $\beta$.
 
 **Remark (scope).** The construction uses only the algebra, the positive matrix or state, the self-adjoint element $H$, the analytic strip and the modular operator $\Delta$. No metric, manifold or coordinate time is part of the data.
 
 ## Summary
 
-The parameter $\beta$ is the period of the circle $\mathbb R/\beta\mathbb Z$, with Fourier frequencies $2\pi n/\beta$ (the Matsubara frequencies). The Gibbs two-point functions satisfy the KMS reflection relation $G_{a,b}(\tau)=G_{b,a}(\beta-\tau)$ and are periodic of period $\beta$; the modular flow of a KMS state has the same analytic continuation and boundary condition, so the modular flow and the thermal time agree and $\beta$ is the period in the analytic continuation. The construction is entirely operator-algebraic and introduces no external time.
+The parameter $\beta$ is the width of the KMS strip and the circumference of the thermal circle $\mathbb R/\beta\mathbb Z$. Periodic (or antiperiodic) correlation functions have Fourier frequencies $2\pi n/\beta$ (or $(2n+1)\pi/\beta$), the Matsubara frequencies. The Gibbs two-point functions satisfy the KMS reflection relation $G_{a,b}(\tau)=G_{b,a}(\beta-\tau)$ and the twisted periodicity $G_{a,b}(\tau+\beta)=G_{b,a}(-\tau)$; fixed-order functions are not periodic in general. The modular flow satisfies KMS at $1$; rescaling time by $1/\beta$ gives KMS at $\beta$ and is the thermal time. The construction is entirely operator-algebraic and introduces no external time.
 
 ## Summary of Notation
 

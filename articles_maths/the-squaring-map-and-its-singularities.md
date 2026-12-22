@@ -41,8 +41,8 @@ The fibre of $S$ over $y$ is the set of square roots of $y$ in $A^{-}$:
 $$
 S^{-1}(y)=\{x\in A^{-}:x^{2}=y\}.
 $$
-- $S^{-1}(0)$ is the set of square-zero elements of $A^{-}$. In the degree-two division-and-central-simple cases it is $\{0\}$; in general it is the nilpotent part of $\Sigma_{00}$.
-- If $x\neq0$ and $y=S(x)\neq0$, the fibre contains $x$ and $-x$. Further preimages occur when $y$ lies in the discriminant locus or on invariant rays where the derivative drops rank; the fibre is then a level set of lower-dimensional invariants (a sphere or a hyperboloid) rather than a discrete set.
+- $S^{-1}(0)$ is the set of square-zero elements of $A^{-}$. In the quaternion and biquaternion instances and in the transpose matrix material sector it is $\{0\}$; in general it is the square-zero part of $\Sigma_{00}$, which can be non-trivial (for example the symplectic involution on $M_2(\mathbb R)$ has a non-zero nilpotent cone in $A^{-}$).
+- If $x\neq0$ and $y=S(x)\neq0$, the fibre contains $x$ and $-x$. It can contain further points: in a quadratic algebra the square equation can have another pair of roots, while on critical values the fibre can be a level set of lower-dimensional invariants (a sphere or a hyperboloid) rather than a discrete set.
 - The image is the cone
 $$
 \operatorname{Im}S=\{x^{2}:x\in A^{-}\},

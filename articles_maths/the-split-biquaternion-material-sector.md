@@ -81,7 +81,7 @@ Since $\vec u\vec v=-\vec u\cdot\vec v+\vec u\times\vec v$, this is
 $$
 XY=(ab-\vec u\cdot\vec v)e_t+j(a\vec v+b\vec u)+\vec u\times\vec v.
 $$
-The scalar part $(ab-\vec u\cdot\vec v)e_t$ is real and lies in $A^{+}$; the term $j(a\vec v+b\vec u)$ is pure split in the vector coefficient and also lies in $A^{+}$; the term $\vec u\times\vec v$ is a real vector and lies in $A^{-}$. Thus $A^{-}$ is not a subalgebra; its commutator is the cross product of the real vectors and closes in $A^{-}$, giving the Lie algebra $\mathfrak{so}(3)$ on the vector part, while the split scalar $je_t$ commutes with the vector part up to the split unit.
+The scalar part $(ab-\vec u\cdot\vec v)e_t$ is real and lies in $A^{+}$; the term $j(a\vec v+b\vec u)$ is pure split in the vector coefficient and also lies in $A^{+}$; the term $\vec u\times\vec v$ is a real vector and lies in $A^{-}$. Thus $A^{-}$ is not a subalgebra. For $X=aj e_t+\vec u$ and $Y=bj e_t+\vec v$ one has $[X,Y]=2\vec u\times\vec v$; the split scalar $je_t$ is central, and the material Lie algebra is $\mathbb R\,je_t\oplus\mathfrak{so}(3)$ with the cross-product bracket on the vector part.
 
 ## Summary
 

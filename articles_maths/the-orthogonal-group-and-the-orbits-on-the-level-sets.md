@@ -20,11 +20,8 @@ It is an isometry of $N$ with $\det s_v=-1$ and $s_v^{2}=1$.
 
 **Theorem (Cartan–Dieudonné).** Every isometry $g\in\mathrm O(V,N)$ is a product of at most $m$ reflections $s_v$ with $N(v)\neq0$.
 
-**Corollary (components).** The determinant $\det:\mathrm O(V,N)\to\{\pm1\}$ is a homomorphism onto $\{\pm1\}$. The identity component is
-$$
-\mathrm O^{0}(V,N)=\mathrm{SO}(V,N)=\{g\in\mathrm O(V,N):\det g=1\}.
-$$
-If $N$ is definite, $\mathrm O(V,N)$ has two connected components. If $N$ is indefinite with $p,q>0$, then $\mathrm O(V,N)$ has four connected components, distinguished by $\det g$ and by the sign of the action on the two isotropic flags; the identity component is the connected group $\mathrm{SO}^{0}(p,q)$.
+**Corollary (components).** The determinant $\det:\mathrm O(V,N)\to\{\pm1\}$ is a homomorphism onto $\{\pm1\}$. The identity component is $\mathrm O^{0}(V,N)=\mathrm{SO}^{0}(V,N)\subseteq\mathrm{SO}(V,N)=\{g\in\mathrm O(V,N):\det g=1\}$; in the definite case $\mathrm{SO}^{0}=\mathrm{SO}$.
+If $N$ is definite, $\mathrm O(V,N)$ has two connected components. If $N$ is indefinite with $p,q>0$, then $\mathrm O(V,N)$ has four connected components; the identity component is the connected group $\mathrm{SO}^{0}(p,q)$.
 
 ## Witt's Theorem and the Orbits
 
@@ -49,7 +46,7 @@ The topology of the null cone and its link are [The Topology of the Null Cone](t
 
 ## The Orthogonal Group and the Congruence Group
 
-The congruence action of [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html) is $x\mapsto gx\sigma(g)$ with $g$ invertible and $|N(g)|=1$; it acts on $A$ by algebra congruences and preserves $N$ if $N$ is multiplicative. The orthogonal group of this article is the group of linear maps $x\mapsto gx$ that preserve the quadratic form $N$ on the vector space $A^{-}$; it need not come from algebra congruences. For a multiplicative $N$, every congruence with $|N(g)|=1$ restricts to an isometry of $N$ on $A^{-}$, giving a homomorphism $G_N\to\mathrm O(A^{-},N)$; its image is the algebraic subgroup of [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html), generally strictly smaller than the full orthogonal group.
+The congruence action of [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html) is $x\mapsto gx\sigma(g)$ with $g$ invertible and $|N(g)|=1$; it acts on $A$ by algebra congruences and preserves $N$ if $N$ is multiplicative. The orthogonal group of this article is the group of linear isometries of the vector space $A^{-}$ for $N$; it need not come from algebra congruences. For a multiplicative $N$, every congruence with $|N(g)|=1$ restricts to an isometry of $N$ on $A^{-}$, giving a homomorphism $G_N\to\mathrm O(A^{-},N)$; its image is the algebraic subgroup of [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html), generally strictly smaller than the full orthogonal group.
 
 ## Summary
 

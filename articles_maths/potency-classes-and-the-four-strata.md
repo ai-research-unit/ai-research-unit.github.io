@@ -21,7 +21,7 @@ The rescaling scalar $\alpha$ lies in the centre; in the biquaternion algebra th
 
 ## The Classification in the Degree-Two Case
 
-**Theorem (strata and potency).** Assume every $x\in A^{-}$ has reduced polynomial $p_x(\eta)=\eta^{2}-\tau(x)\eta+N(x)$ and that $\tau(x)$ lies in the centre and is a central scalar (as in the quaternion, split-quaternion and biquaternion algebras; the split-biquaternion algebra has a quartic norm and is not in this list). Then, with the four strata of [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html) defined by $N$ and $\Delta=\tau^{2}-4N$:
+**Theorem (strata and potency).** Assume every $x\in A^{-}$ has reduced polynomial $p_x(\eta)=\eta^{2}-\tau(x)\eta+N(x)$ and that $\tau(x)$ lies in the centre and is a central scalar (as in the quaternion, split-quaternion and biquaternion algebras; the split-biquaternion algebra has a quartic reduced polynomial (its norm is still quadratic) and is not in this list). Then, with the four strata of [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html) defined by $N$ and $\Delta=\tau^{2}-4N$:
 
 - (a) $x\in\Sigma_{11}$ (regular radial) if and only if $x$ is apotent.
 - (b) $x\in\Sigma_{10}$ (regular non-radial) if and only if $x$ is a scaled unipotent.

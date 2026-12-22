@@ -28,9 +28,9 @@ $$
 
 In the finite-dimensional case $\omega=\operatorname{Tr}(\rho_\beta\,\cdot)$ and $\sigma_t(a)=e^{itH}ae^{-itH}$ satisfy the KMS condition at $\beta$, as one checks by inserting the trace and using cyclicity.
 
-**Theorem (KMS as thermality).** For $M_n(\mathbb C)$ with self-adjoint $H$, the unique state satisfying the KMS condition at $\beta$ for the group $\sigma_t(a)=e^{itH}ae^{-itH}$ is the Gibbs state $\rho_\beta$. For a general von Neumann algebra with a faithful normal state, the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $\beta=1$ for the state itself; rescaling the modular group by $\beta$ gives the KMS condition at $\beta$. Thus the modular flow is the flow whose KMS parameter equals its period in the analytic continuation.
+**Theorem (KMS as thermality).** For $M_n(\mathbb C)$ with self-adjoint $H$, the unique state satisfying the KMS condition at $\beta$ for the group $\sigma_t(a)=e^{itH}ae^{-itH}$ is the Gibbs state $\rho_\beta$. For a general von Neumann algebra with a faithful normal state, the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $\beta=1$ for the state itself. Rescaling it to $\tau_t=\sigma_{t/\beta}$ gives the KMS condition at $\beta$; the strip width in $t$ is then $\beta$.
 
-*Proof (sketch).* The finite-dimensional statement is the cyclicity of the trace. In general, the modular operator $\Delta$ and the modular conjugation $J$ satisfy $\Delta^{it}a\Delta^{-it}=\sigma_t(a)$, and the KMS condition at $1$ is the boundary-value relation of the modular theory. Rescaling $\sigma_t\mapsto\sigma_{\beta t}$ multiplies the analyticity strip width by $\beta$.
+*Proof (sketch).* The finite-dimensional statement is the cyclicity of the trace. In general, the modular operator $\Delta$ and the modular conjugation $J$ satisfy $\Delta^{it}a\Delta^{-it}=\sigma_t(a)$, and the KMS condition at $1$ is the boundary-value relation of the modular theory. Rescaling $\sigma_t\mapsto\sigma_{t/\beta}$ multiplies the analyticity strip width by $\beta$.
 
 **Proposition (modular Hamiltonian).** If $\rho_\beta$ is faithful, the **modular Hamiltonian** is $K=-\log\rho_\beta$, and the modular flow is $\sigma_t(a)=e^{itK}ae^{-itK}$. On a finite-dimensional space $K=\beta H+\log Z(\beta)\mathbf 1$.
 
@@ -42,15 +42,23 @@ $$
 G_{a,b}(\tau)=\operatorname{Tr}\bigl(\rho_\beta\,a(\tau)b\bigr).
 $$
 
-The parameter $\beta$ is the circumference of the circle $\mathbb R/\beta\mathbb Z$ on which this function is periodic: $G_{a,b}(\tau+\beta)=G_{a,b}(\tau)$. A function on this circle has Fourier expansion with frequencies $2\pi n/\beta$; a half-integer shift of the boundary condition gives the frequencies $(2n+1)\pi/\beta$. The KMS condition is precisely the statement that the analytically continued correlation functions satisfy the reflection boundary relation $G_{a,b}(\tau)=G_{b,a}(\beta-\tau)$ on $0\le\tau\le\beta$. The term **Matsubara frequencies** is the conventional name for the discrete spectrum $2\pi n/\beta$ of the Fourier expansion on this circle.
+The parameter $\beta$ is the circumference of the thermal circle $\mathbb R/\beta\mathbb Z$, but the fixed-order function has a twisted boundary condition. Cyclicity of the trace gives
+$$
+G_{a,b}(\tau+\beta)=G_{b,a}(-\tau),
+$$
+equivalently
+$$
+G_{a,b}(\tau)=G_{b,a}(\beta-\tau)\qquad(0\le\tau\le\beta).
+$$
+The fixed-order $G_{a,b}$ is therefore not periodic unless the insertions commute with $H$. Periodic (or antiperiodic) correlation functions on the circle have Fourier frequencies $2\pi n/\beta$ (or $(2n+1)\pi/\beta$ after a half-integer shift), the **Matsubara frequencies**.
 
-**Definition (thermal-time convention).** For a faithful normal state $\omega$ on a von Neumann algebra, the **thermal-time flow** is the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ after rescaling so that the KMS parameter is $\beta$. This is a definition of the one-parameter group attached to the state; it invokes no external time.
+**Definition (thermal-time convention).** For a faithful normal state $\omega$ on a von Neumann algebra, the **thermal-time flow** is the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ after rescaling so that the KMS parameter is $\beta$. This is a definition of the one-parameter group attached to the state; it invokes no external time. Explicitly, the thermal-time group is $\tau_t=\sigma_{t/\beta}=\operatorname{Ad}\Delta^{it/\beta}$.
 
-**Theorem (periodicity).** For a Gibbs state at inverse-temperature parameter $\beta$ the analytically continued two-point functions are periodic with period $\beta$; conversely a KMS state at $\beta$ has the boundary condition $F(t+i\beta)=$ the opposite ordering, which is the algebraic form of the periodicity.
+**Theorem (twisted periodicity).** For a Gibbs state at inverse-temperature parameter $\beta$ the analytically continued two-point functions satisfy the twisted periodicity $G_{a,b}(\tau+\beta)=G_{b,a}(-\tau)$, equivalently $G_{a,b}(\tau)=G_{b,a}(\beta-\tau)$ on $0\le\tau\le\beta$; the fixed-order function is periodic only when the insertions commute with $H$. The KMS boundary condition $F_{a,b}(t+i\beta)=\omega(\sigma_t(b)a)$ is the same exchange of order.
 
 ## Summary
 
-The Gibbs state $\rho_\beta=e^{-\beta H}/Z$ is the normalised exponential of a self-adjoint element at the parameter $\beta$, with partition function $Z$ and free energy $F$. The KMS condition is the analytic boundary condition $F(t+i\beta)=\omega(\sigma_t(b)a)$ that characterises thermality. The modular operator and modular conjugation of Tomita–Takesaki produce the modular flow, which satisfies KMS at $1$ and, after rescaling, the KMS condition at $\beta$; thus the modular flow is the thermal-time flow and $\beta$ is its period in the analytic continuation. The operator-algebraic theory is in Part II; this article records the algebraic and analytic synthesis.
+The Gibbs state $\rho_\beta=e^{-\beta H}/Z$ is the normalised exponential of a self-adjoint element at the parameter $\beta$, with partition function $Z$ and free energy $F$. The KMS condition is the analytic boundary condition $F(t+i\beta)=\omega(\sigma_t(b)a)$ that characterises thermality. The modular operator and modular conjugation of Tomita–Takesaki produce the modular flow, which satisfies KMS at $1$ and, after rescaling by $1/\beta$, the KMS condition at $\beta$; thus the thermal-time flow is the rescaled modular flow and $\beta$ is the strip width in the analytic continuation. The fixed-order correlation functions obey twisted, not ordinary, periodicity. The operator-algebraic theory is in Part II; this article records the algebraic and analytic synthesis.
 
 ## Summary of Notation
 

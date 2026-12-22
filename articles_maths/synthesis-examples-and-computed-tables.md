@@ -92,7 +92,7 @@ Under the $*$-unitary group on $\mathbb{B}_\Psi$:
 
 ## A Congruence Check
 
-Let $Q=\tfrac54 e_t+\tfrac34 i\vec e_x$. Then $N(Q)=\tfrac{25}{16}-\tfrac{9}{16}=1$, while $Q^{*}=Q$ and $Q^{*}Q=Q^2=\tfrac{17}{8}e_t+\tfrac{15}{8}i\vec e_x\ne e_t$; thus $\mathrm{Sd}_Q$ preserves $N$ and $Q$ is not $*$-unitary. For the non-central $*$-unitary element $U=\vec e_z$, we have $U^{*}=-\vec e_z$ and $UU^{*}=-\vec e_z^2=e_t$, and $\mathrm{Ad}_U(X)=\vec e_z X(-\vec e_z)$ preserves $2\,\mathrm{Sc}$ and $N$. The central phase $U=\exp(i\theta)e_t$ is also $*$-unitary and acts trivially on every element because it is central.
+Let $Q=\tfrac54 e_t+\tfrac34 i\vec e_x$. Then $N(Q)=\tfrac{25}{16}-\tfrac{9}{16}=1$, while $Q^{*}=Q$ and $Q^{*}Q=Q^2=\tfrac{17}{8}e_t+\tfrac{15}{8}i\vec e_x\ne e_t$; thus $\mathrm{Sd}_Q$ preserves $N$ and $Q$ is not unitary. Unitarity is the condition $W^{*}W=e_t$, separate from any norm level set. For the non-central unitary element $W=\vec e_z$ (so $W^{*}W=e_t$; here $N(W)=H(W)=1$), we have $W^{*}=-\vec e_z$ and $WW^{*}=-\vec e_z^2=e_t$, and $\mathrm{Ad}_W(X)=\vec e_z X(-\vec e_z)$ preserves $2\,\mathrm{Sc}$ and $N$. The central phase $W_\theta=\exp(i\theta)e_t$ is also unitary, since $W_\theta^{*}W_\theta=e_t$; it has $H(W_\theta)=1$ and $N(W_\theta)=e^{2i\theta}$, and acts trivially on every element because it is central.
 
 ## Limits
 
@@ -109,7 +109,7 @@ The six representative elements show the four restriction rules, the two types o
 | $Q_1,Q_2,Q_3$ | representatives in $\mathbb{B}_\Psi$ |
 | $X_1,X_2,X_3$ | representatives in $\mathbb{B}_\Phi$ |
 | $J$ | $X\mapsto iX$ |
-| $\mathrm{Sd}_Q,\mathrm{Ad}_U$ | congruence and $*$-unitary similarity |
+| $\mathrm{Sd}_Q,\mathrm{Ad}_W$ | congruence and $*$-unitary similarity |
 
 ## Further Reading
 

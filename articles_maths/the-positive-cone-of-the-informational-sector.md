@@ -43,13 +43,13 @@ $$
 
 **Definition.** The cone $C_+$ is **pointed** when $C_+\cap(-C_+)=\{0\}$; the algebra $(A,\sigma)$ is **reduced** (for the involution) when $\sum_i a_i\sigma(a_i)=0$ implies $a_i=0$ for every $i$.
 
-**Proposition.** $C_+$ is pointed if and only if $(A,\sigma)$ is reduced. When $C_+$ is pointed, the relation
+**Proposition.** If $(A,\sigma)$ is reduced, then $C_+$ is pointed. When $C_+$ is pointed, the relation
 $$
 x\le y\quad\Longleftrightarrow\quad y-x\in C_+
 $$
 is a partial order on $A^{+}$, compatible with addition and with multiplication by non-negative real scalars; it is invariant under every $C_g$ with $g\in A^{\times}$ and under every $\mathrm{Ad}_u$ with $u\in U_\sigma$.
 
-*Proof.* If $C_+\cap(-C_+)=\{0\}$ and $\sum a_i\sigma(a_i)=0$, then with $s=\sum a_i\sigma(a_i)=0$ there is nothing to prove in one direction; for pointedness from reducedness, if $c\in C_+\cap(-C_+)$ then $c=\sum a_i\sigma(a_i)$ and $-c=\sum b_j\sigma(b_j)$; adding, $\sum a_i\sigma(a_i)+\sum b_j\sigma(b_j)=0$, and reducedness (applied to the combined list) gives $a_i=0$ and $b_j=0$, so $c=0$. The order axioms are the cone axioms. The invariance follows from $C_g(C_+)\subseteq C_+$ and $\mathrm{Ad}_u(C_+)\subseteq C_+$ applied to $y-x$ and to the inverse maps. $\square$
+*Proof.* If $c\in C_+\cap(-C_+)$ then $c=\sum a_i\sigma(a_i)$ and $-c=\sum b_j\sigma(b_j)$; adding, $\sum a_i\sigma(a_i)+\sum b_j\sigma(b_j)=0$, and reducedness (applied to the combined list) gives $a_i=0$ and $b_j=0$, so $c=0$. The order axioms are the cone axioms. The invariance follows from $C_g(C_+)\subseteq C_+$ and $\mathrm{Ad}_u(C_+)\subseteq C_+$ applied to $y-x$ and to the inverse maps. $\square$
 
 **The split quaternion example.** In $A=M_2(\mathbb R)$ with the symplectic involution, $A^{+}=\mathbb R I$ and $a\sigma(a)=\det(a)I$. Since $\det$ takes negative values (for example $\operatorname{diag}(1,-1)$ has determinant $-1$), the cone is $C_+=\mathbb R I$, which contains the line and is not pointed; the algebra is not reduced for this involution. In the quaternion algebra $C_+=\mathbb R_{\ge0}$, pointed. In the real and complex matrix algebras and in the biquaternion algebra $C_+$ is the cone of positive semidefinite matrices, pointed.
 
@@ -69,7 +69,7 @@ the Lorentz cone in $\mathbb B_\Psi$; it is pointed because $Q Q^{*}=0$ implies 
 
 ## Summary
 
-The positive cone is $C_+=\{\sum a_i\sigma(a_i)\}$, contained in $A^{+}$, containing $0$ and $1$, closed under addition, non-negative scaling, every congruence and every unitary similarity. Each product decomposes as $p^{2}-k^{2}+[k,p]$ with $p\in A^{+}$ and $k\in A^{-}$, and $x^{2}\in-C_+$ for every $x\in A^{-}$. The cone is pointed exactly when the involution is reduced, and then it defines a partial order on $A^{+}$. It is the Lorentz cone in $\mathbb B_\Psi$, the non-negative reals in $\mathbb H$, the line $\mathbb R I$ in the split quaternions, and the positive semidefinite cone in the matrix algebras.
+The positive cone is $C_+=\{\sum a_i\sigma(a_i)\}$, contained in $A^{+}$, containing $0$ and $1$, closed under addition, non-negative scaling, every congruence and every unitary similarity. Each product decomposes as $p^{2}-k^{2}+[k,p]$ with $p\in A^{+}$ and $k\in A^{-}$, and $x^{2}\in-C_+$ for every $x\in A^{-}$. If the involution is reduced, the cone is pointed, and then it defines a partial order on $A^{+}$. It is the Lorentz cone in $\mathbb B_\Psi$, the non-negative reals in $\mathbb H$, the line $\mathbb R I$ in the split quaternions, and the positive semidefinite cone in the matrix algebras.
 
 ## Summary of Notation
 

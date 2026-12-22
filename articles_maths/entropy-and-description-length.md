@@ -56,7 +56,7 @@ $$
 
 and the conditional complexity $K(x\mid y)$ is defined by machines with oracle $y$. Changing the universal machine changes $K$ by at most an additive constant.
 
-**Theorem (counting and randomness).** For every $n$, at most $2^k$ strings of length $n$ have $K(x)\le k$, so a fraction at least $1-2^{-c}$ of length-$n$ strings have $K(x)\ge n-c$. Such strings are incompressible (random); $K(x)$ is not computable, but it is upper semicomputable.
+**Theorem (counting and randomness).** For every $n$ and $k$, at most $2^{k+1}-1$ strings of length $n$ have $K(x)\le k$; in particular a fraction at least $1-2^{-c}$ of length-$n$ strings have $K(x)\ge n-c$. Such strings are incompressible (random); $K(x)$ is not computable, but it is upper semicomputable.
 
 **Theorem (entropy as expected complexity).** For an i.i.d. sequence $X^n$ with law $p$, the expected value of $K(X^n\mid p)$ is $H(X^n)+O(\log n)$ up to machine-dependent constants; more precisely, the coding theorem gives $\mathbb E K(X^n\mid p)\ge H(X^n)-O(1)$ and the Shannon–Fano code gives $\mathbb E K(X^n\mid p)\le H(X^n)+2\log_2n+O(1)$. Thus Shannon entropy is the expected Kolmogorov complexity for the source.
 

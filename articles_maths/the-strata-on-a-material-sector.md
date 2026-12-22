@@ -18,7 +18,7 @@ $$
 
 The strata are simply the intersections of the four global strata with $A^{-}$. Three structural facts hold in any algebra with involution.
 
-- **No non-zero idempotent.** $A^{-}$ contains no non-zero idempotent (proved in [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html)). Consequently a scaled idempotent in $A^{-}$ is not an idempotent of $A^{-}$; its idempotent shape $e=\alpha^{-1}x$ lies in $A$ but not in $A^{-}$ unless $\alpha$ is real. In the biquaternion algebra the scalar $\alpha$ is complex, and the shape is outside the sector.
+- **No non-zero idempotent.** $A^{-}$ contains no non-zero idempotent (proved in [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html)). Consequently a scaled idempotent in $A^{-}$ is not an idempotent of $A^{-}$; its idempotent shape $e=\alpha^{-1}x$ lies in $A$ but cannot lie in $A^{-}$ for $x\neq0$ (if $\alpha$ were real, $e$ would be a non-zero idempotent of $A^{-}$, which is impossible). In the biquaternion algebra the scalar $\alpha$ is non-real (anti-fixed), and the shape is outside the sector.
 - **Nilpotents may occur but need not.** A square-zero element $x\in A^{-}$ lies in $\Sigma_{00}^{-}$. The biquaternion material sector has only $0$ in $\Sigma_{00}^{-}$; the symplectic $M_2(\mathbb R)$ material sector $\mathfrak{sl}_2(\mathbb R)$ has non-zero square-zero elements. So $\Sigma_{00}^{-}$ can be trivial or non-trivial.
 - **The regular-radial stratum is open.** $\Sigma_{11}^{-}$ is the complement of the union of the two closed cones $\{N=0\}$ and $\{\Delta=0\}$; it is open in $A^{-}$ and dense when neither cone is all of $A^{-}$. It is the generic stratum.
 

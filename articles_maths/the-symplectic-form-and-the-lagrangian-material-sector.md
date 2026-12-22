@@ -49,11 +49,11 @@ with dimensions $\tfrac{n(n-1)}{2}$, $n^{2}$ and $\tfrac{n(n-1)}{2}$; the map $A
 $$
 L_{\omega}:\Lambda^{k}A\longrightarrow\Lambda^{k+2}A,
 $$
-and the symplectic Hodge decomposition
+and, for $0\le k\le n$, the Lefschetz decomposition
 $$
 \Lambda^{k}A=L_{\omega}(\Lambda^{k-2}A)\oplus P^{k}A
 $$
-with primitive part $P^{k}A=\ker(\Lambda_{\omega})$, where $\Lambda_{\omega}$ is the contraction adjoint to $L_{\omega}$. The Lagrangian $A^{-}$ gives a polarization of $A$; $\Lambda^{2}A^{-}$ is the alternating square of the Lagrangian and pairs with $\Lambda^{2}A^{+}$ via the symplectic pairing (the two extreme summands are dual under the symplectic volume form).
+with primitive part $P^{k}A=\ker(\Lambda_{\omega})$, where $\Lambda_{\omega}$ is the contraction adjoint to $L_{\omega}$; in all degrees the decomposition is $\Lambda^{k}A=\bigoplus_{j\ge0}L_{\omega}^{j}P^{k-2j}A$. The Lagrangian $A^{-}$ gives a polarization of $A$; $\Lambda^{2}A^{-}$ is the alternating square of the Lagrangian and pairs with $\Lambda^{2}A^{+}$ via the symplectic pairing (the two extreme summands are dual under the symplectic volume form).
 
 **Scalar versus vector-valued forms.** The algebra with involution does not by itself single out a scalar symplectic form: $\omega_J$ depends on the choice of $J$ (or of a central anti-fixed $j$). The product of the algebra does single out a vector-valued alternating form on $A^{-}$, the commutator $[x,y]=xy-yx\in A^{-}$, which is not a scalar symplectic form when $\dim A^{-}>3$. In the biquaternion algebra $[X,Y]=2\vec p\times\vec q$ takes values in the vector carrier, and the exterior square decomposes into the vector and scalar parts as in [Material Theory: The Symplectic Structure and the Exterior Square](material-theory-symplectic-structure-and-exterior-square.html).
 

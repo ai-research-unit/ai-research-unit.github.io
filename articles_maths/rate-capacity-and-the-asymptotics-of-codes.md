@@ -28,9 +28,9 @@ In terms of the relative distance $\delta=d/n$ and the binary entropy $H(\delta)
 
 ## Capacity and the asymptotic picture
 
-For the binary symmetric channel with crossover probability $p$ the capacity is $C=1-H(p)$ bits per channel use. The block-code rate of a sequence of codes correcting a fraction $p$ of errors cannot exceed the sphere-packing bound $1-H(p)$, and the random-coding/Gilbert–Varshamov argument achieves rates approaching $1-H(2p)$; the exact threshold is the subject of the coding theorems of *Information Theory: Entropy, Rate and Capacity*.
+For the binary symmetric channel with crossover probability $p$ the capacity is $C=1-H(p)$ bits per channel use. The block-code rate of a sequence of codes correcting a fraction $p$ of errors cannot exceed the sphere-packing bound $1-H(p)$, and for $p<1/4$ the random-coding/Gilbert–Varshamov argument achieves rates approaching $1-H(2p)$; the exact threshold is the subject of the coding theorems of *Information Theory: Entropy, Rate and Capacity*.
 
-**Definition.** A rate $R$ is **achievable** for a channel if for every $\epsilon>0$ there are codes of length $n$ with $2^{nR}$ codewords and average error probability at most $\epsilon$. The **capacity** is the supremum of achievable rates.
+**Definition.** A rate $R$ is **achievable** for a channel if for every $\epsilon>0$ and all sufficiently large $n$ there are codes of length $n$ with $2^{nR}$ codewords and average error probability at most $\epsilon$. The **capacity** is the supremum of achievable rates.
 
 For algebraic geometry codes the asymptotic comparison with the Gilbert–Varshamov bound — the statement deferred by *Linear Codes over Finite Fields* — is that the Tsfasman–Vladut–Zink bound can exceed the Gilbert–Varshamov bound for suitable alphabets and function fields. The algebraic construction and the parameters are in Part I; here the bound is recorded as the comparison of rates.
 

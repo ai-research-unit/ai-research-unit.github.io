@@ -2,7 +2,7 @@
 
 ## Introduction
 
-For a non-regular element $x$ of a finite-dimensional real algebra $A$ with involution, the left and right annihilators are the kernels of the two multiplication maps and measure the failure of invertibility. This article defines them, proves their ideal properties and their relation with the involution, computes them for matrix algebras, and records the cases of the quaternion, biquaternion and split-biquaternion algebras. The role of annihilators in the geometry of the zero-divisor cone is [The Carriers and the Zero-Divisor Cone](the-carriers-and-the-zero-divisor-cone.html).
+For an element $x$ of a finite-dimensional real algebra $A$ with involution, the left and right annihilators are the kernels of the two multiplication maps and measure the failure of invertibility. This article defines them, proves their ideal properties and their relation with the involution, computes them for matrix algebras, and records the cases of the quaternion, biquaternion and split-biquaternion algebras; in the division and central simple cases the non-invertible elements are exactly the non-regular elements. The role of annihilators in the geometry of the zero-divisor cone is [The Carriers and the Zero-Divisor Cone](the-carriers-and-the-zero-divisor-cone.html).
 
 **Conventions.** $A$ is a finite-dimensional unital associative real algebra with involution $\sigma$ and algebra norm $N$. For $x\in A$,
 $$
@@ -47,7 +47,7 @@ The two-sided annihilator consists of the matrices supported in the kernel and c
 $$
 \operatorname{Ann}_L(x)=\{(y_+,y_-):y_+x_+=0,\ y_-x_-=0\},
 $$
-and similarly for the right. If $x_+\neq0$ and $x_-\neq0$ (both invertible in $\mathbb H$), $x$ is invertible and both annihilators are zero. If $x_+ =0$ and $x_-\neq0$, then $\operatorname{Ann}_L(x)=\{(y_+,y_-):y_+\cdot0=0,\ y_-x_-=0\}=\mathbb H\oplus\{0\}$, while the right annihilator is $\{0\}\oplus\mathbb H$. Thus a zero divisor supported in one carrier has annihilator the other carrier.
+and similarly for the right. If $x_+\neq0$ and $x_-\neq0$ (both invertible in $\mathbb H$), $x$ is invertible and both annihilators are zero. If $x_+ =0$ and $x_-\neq0$, then $\operatorname{Ann}_L(x)=\{(y_+,y_-):y_+\cdot0=0,\ y_-x_-=0\}=\mathbb H\oplus\{0\}$, and the right annihilator is the same $\mathbb H\oplus\{0\}$ because $x_-y_-=0$ also forces $y_-=0$. Thus a zero divisor supported in one carrier has both annihilators equal to the complementary carrier.
 
 ## Relation to the Zero-Divisor Cone and the Singular Locus
 

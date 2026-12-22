@@ -44,7 +44,7 @@ The inertia of $\operatorname{Re}N$ is the sum of the inertias of its restrictio
 
 *Proof.* If $x\in A^{+}$ then $N(x)=N(\sigma x)=\overline{N(x)}$, so $N(x)\in\mathbb R$; the same on $A^{-}$, since $x\mapsto -x$ changes nothing. For $x\in A^{+}$ and $y\in A^{-}$, the computation of the real case with $N(\sigma(x+y))=N(x-y)=\overline{N(x+y)}$ gives
 $$
-N(x)+2b_{N}(x,y)+N(y)=\overline{N(x)+2b_{N}(x,y)+N(y)}
+N(x)-2b_{N}(x,y)+N(y)=\overline{N(x)+2b_{N}(x,y)+N(y)}
 =N(x)+2\overline{b_{N}(x,y)}+N(y),
 $$
 so $b_{N}(x,y)=-\overline{b_{N}(x,y)}$, that is $b_{N}(x,y)\in i\mathbb R$. Hence $\operatorname{Re}b_{N}(x,y)=0$, and $\operatorname{Re}N$ is invariant under $\sigma$ and real-valued; the lemma for a real-valued invariant form applies to $\operatorname{Re}N$. $\square$

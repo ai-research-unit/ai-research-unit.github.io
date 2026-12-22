@@ -45,9 +45,9 @@ The behavior of the structures under the two actions is summarized in the follow
 | $\sigma$ | yes | yes | both commute with $\sigma$ |
 | $A^{\pm}$ | yes | yes | both preserve the sectors |
 | $N$ | yes | yes | $N$ multiplicative, matching (N-iso), $N(1)=1$ |
-| $H$ | yes | no in general | $\mathrm{Ad}_u$ needs (H-iso) and (H-compat); $C_g$ preserves $H$ iff $y\mapsto hyh$, $h=\sigma(g)g$, is an $H$-isometry on both sectors |
+| $H$ | yes | no in general | $\mathrm{Ad}_u$ needs (H-iso) and (H-compat); under these hypotheses and with $H$ positive definite, $C_g$ preserves $H$ iff $h=1$, equivalently $g\in U_\sigma$ (where $h=\sigma(g)g$) |
 | $\tau$ | yes | no in general | cyclic $\tau$; $C_g$ preserves $\tau$ iff $\tau(zh)=\tau(z)$ for all $z$, $h=\sigma(g)g$ (in the non-degenerate trace pairing, iff $h=1$, i.e. $g\in U_\sigma$) |
-| $P(x,y)=\tau(xy)$ | yes | no in general | $\mathrm{Ad}_u$ preserves $P$ because $\mathrm{Ad}_u$ is an algebra automorphism fixing $\tau$; $C_g$ preserves $P$ iff $\tau(zh)=\tau(z)$ for all $z$ |
+| $P(x,y)=\tau(xy)$ | yes | no in general | $\mathrm{Ad}_u$ preserves $P$ because $\mathrm{Ad}_u$ is an algebra automorphism fixing $\tau$; $C_g$ preserves $P$ iff $\tau(xhyh)=\tau(xy)$ for all $x,y$ (in particular when $h=1$) |
 | $\mathrm{Kr}_{J_0}$ | yes if $J_0$ commutes with $\mathrm{Ad}_u$ | yes when $\mathrm{Kr}=\pm N$ on each sector | also preserved by $\mathrm{Ad}_u$ when $\mathrm{Kr}=\pm N$ on each sector and $N$ is preserved |
 | reduced polynomial / spectrum | yes | no in general | $\mathrm{Ad}_u$ is an algebra automorphism fixing $\tau$ and $N$; $C_g$ moves the trace coefficient and hence the spectrum |
 | positive cone $C_+$ | yes | yes | $g(a\sigma a)\sigma(g)=(ga)\sigma(ga)$ |

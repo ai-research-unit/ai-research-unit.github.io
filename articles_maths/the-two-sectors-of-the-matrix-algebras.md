@@ -41,7 +41,7 @@ P^{+}=H^{+},\qquad P^{-}=-H^{-}.
 $$
 With $J_{0}=\sigma$ (the involution as a fundamental symmetry) the companion $\mathrm{Kr}$ also collapses: $\mathrm{Kr}(X,Y)=H(\sigma X,Y)$ equals $P(X,Y)$ on the whole algebra and equals $sH(X,Y)$ on the sector $A^{s}$.
 
-*Proof.* $H(X,Y)=\tau(X\sigma(Y))$ is the identity checked above; the collapse is the proposition of the forms article; for $J_{0}=\sigma$, $H(\sigma X,Y)=\tau((\sigma X)(\sigma Y))=\tau(\sigma(XY))=s\tau(XY)$ on $A^{s}$ because $\tau\circ\sigma=\tau$ and $\sigma(XY)=\pm XY$. $\square$
+*Proof.* $H(X,Y)=\tau(X\sigma(Y))$ is the identity checked above; the collapse is the proposition of the forms article; for $J_{0}=\sigma$, on a sector $A^{s}$ one has $H(\sigma X,Y)=\tau((\sigma X)(\sigma Y))=\tau(XY)$ because $(\sigma X)(\sigma Y)=s^{2}XY=XY$, and this equals $P(X,Y)=sH(X,Y)$ on $A^{s}$. $\square$
 
 ## The Reduced Polynomial and the Strata
 

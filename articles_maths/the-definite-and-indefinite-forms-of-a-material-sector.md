@@ -30,7 +30,7 @@ P(X)=-(p_0^{2}+|\vec p|^{2}),\quad
 N(X)=-p_0^{2}+|\vec p|^{2},\quad
 \mathrm{Kr}(X)=p_0^{2}-|\vec p|^{2}=-N(X).
 $$
-Thus the definite pair $(H,P)$ and the indefinite pair $(N,\mathrm{Kr})$ differ by a single sign on the sector. The sign is not an identity on the full algebra: on $\mathbb B_\Psi$ one has $\mathrm{Kr}=N$ and $H=P$, as computed in [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html).
+Thus the definite pair $(H,P)$ and the indefinite pair $(N,\mathrm{Kr})$ differ by a single sign on the sector. The sign is not an identity on the full algebra: on $\mathbb B_\Psi$ one has $\mathrm{Kr}=N$ and $H=-P$, as computed in [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html).
 
 ## The Combinations H ± N
 
@@ -50,13 +50,13 @@ Thus $H+N$ recovers the vector part and $H-N$ the scalar part up to the factor $
 
 ## Definable and Indefinite Cases
 
-- **Positive definite norm.** If $N$ is positive definite on $A^{-}$, then $H$ and $N$ are both positive definite; the null cone is empty; every non-zero element is regular; in the quaternion case only $\Sigma_{11}$ and $\Sigma_{00}$ are non-empty.
+- **Positive definite norm.** If $N$ is positive definite on $A^{-}$, then $H$ and $N$ are both positive definite; the null cone is $\{0\}$; every non-zero element is regular; in the quaternion case only $\Sigma_{11}$ and $\Sigma_{00}$ are non-empty.
 - **Indefinite norm.** If $N$ has signature $(p,q)$ with $p,q>0$, the null cone is the cone of [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html), and the two level sets have the hyperboloid topology described there.
 - **Degenerate restriction.** If $N$ has a non-zero radical on $A^{-}$, replace $A^{-}$ by $A^{-}/\operatorname{rad}(N^{-})$ for the signature statements; the radical is the totally isotropic part and the induced form is non-degenerate.
 
 ## Summary
 
-On a material sector the two basic forms produce $H$ (positive definite), $P=-H$ (negative definite), $N$ (inertia $(p,q)$) and $-N$ (inertia $(q,p)$). They are sign companions, not four independent structures. The combinations $H\pm N$ recover the positive and negative directions of $N$ relative to $H$ only when the two forms are simultaneously diagonalisable with additional spectral decomposition; in the biquaternion material sector they give $2|\vec p|^{2}$ and $2p_0^{2}$. The definite case has empty null cone; the indefinite case has the hyperboloid level sets and the cone.
+On a material sector the two basic forms produce $H$ (positive definite), $P=-H$ (negative definite), $N$ (inertia $(p,q)$) and $-N$ (inertia $(q,p)$). They are sign companions, not four independent structures. The combinations $H\pm N$ recover the positive and negative directions of $N$ relative to $H$ only when the two forms are simultaneously diagonalisable with additional spectral decomposition; in the biquaternion material sector they give $2|\vec p|^{2}$ and $2p_0^{2}$. The definite case has null cone $\{0\}$; the indefinite case has the hyperboloid level sets and the cone.
 
 ## Summary of Notation
 
