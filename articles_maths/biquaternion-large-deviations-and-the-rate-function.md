@@ -4,7 +4,7 @@
 
 Large deviations assign an exponential rate to the probability of an empirical fluctuation away from its mean. In the biquaternion register the simplest setting is a finite POVM whose outcome probabilities are $p_a=2\,\mathrm{Sc}(E_a\tilde\rho)$ on i.i.d. copies of $\tilde\rho$; the empirical frequency of outcome $a$ fluctuates, and the probability that it lies near a candidate distribution $q$ decays like $e^{-nD(q\|p)}$. This article states the Cramér–Gärtner-Ellis theorem, proves the finite-alphabet Sanov theorem, identifies the biquaternion relative entropy as the rate for diagonal states, and computes the Bernoulli example in nats and bits.
 
-The entropy and relative-entropy conventions are those of *Biquaternion Information Theory*. The measurement conventions are those of *Biquaternion Measurements*; the tensor-power conventions are those of *Biquaternion Registers* and *Biquaternion Entropy Rates*.
+The entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions*. The measurement conventions are those of *Biquaternion Measurements*; the tensor-power conventions are those of *Biquaternion Registers* and *Biquaternion Entropy Rates*.
 
 ## Cramér and Gärtner-Ellis
 
@@ -143,7 +143,7 @@ This is the precise link between the biquaternion relative entropy, the tensor-p
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The relative entropy whose rate appears here.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The relative entropy whose rate appears here.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Outcome distributions and POVMs.
 - [Biquaternion Entropy Rates and Tensor Powers](biquaternion-entropy-rates-and-tensor-powers.html). Tensor powers and the relative-entropy rate.
 - [Large Deviations and the Rate Function](large-deviations-and-the-rate-function.html). The general Part III treatment of Cramér and Sanov.

@@ -552,9 +552,49 @@
 
 <a href="../articles_maths/the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>
 
-#### Information Theory
+### Geometry
 
-<a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>
+<a href="../articles_maths/biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a>
+
+<a href="../articles_maths/biquaternion-automorphisms-and-derivations.html">Biquaternion Automorphisms and Derivations</a>
+
+<a href="../articles_maths/biquaternion-versors-and-the-orthogonal-group.html">Biquaternion Versors and the Orthogonal Group</a>
+
+<a href="../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html">The Unitary Group of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-hopf-fibration-and-the-biquaternion-bundle.html">The Hopf Fibration and the Biquaternion Bundle</a>
+
+<a href="../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html">The Krein Isometry Group and Its Cartan Decomposition</a>
+
+<a href="../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html">The Krein Level Sets and the Hyperbolic Structure</a>
+
+#### Fractal Geometry
+
+<a href="../articles_maths/the-biquaternion-quadratic-map-and-its-julia-sets.html">The Biquaternion Quadratic Map and Its Julia Sets</a>
+
+<a href="../articles_maths/the-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Biquaternion Mandelbrot Set and the Connectedness Locus</a>
+
+<a href="../articles_maths/the-slices-of-the-biquaternion-julia-sets.html">The Slices of the Biquaternion Julia Sets</a>
+
+<a href="../articles_maths/the-escape-radius-and-the-greens-function-for-the-biquaternions.html">The Escape Radius and the Green's Function for the Biquaternions</a>
+
+<a href="../articles_maths/the-zero-divisors-and-the-singular-julia-sets.html">The Zero Divisors and the Singular Julia Sets</a>
+
+<a href="../articles_maths/the-matrix-element-representation-and-the-biquaternion-dynamics.html">The Matrix Element Representation and the Biquaternion Dynamics</a>
+
+<a href="../articles_maths/the-idempotent-decomposition-and-the-split-fractal-of-the-biquaternions.html">The Idempotent Decomposition and the Split Fractal of the Biquaternions</a>
+
+<a href="../articles_maths/the-biquaternion-iterated-function-systems.html">The Biquaternion Iterated Function Systems</a>
+
+<a href="../articles_maths/the-hausdorff-dimension-of-the-biquaternion-julia-sets.html">The Hausdorff Dimension of the Biquaternion Julia Sets</a>
+
+<a href="../articles_maths/the-biquaternion-holomorphic-dynamics-and-the-jacobian.html">The Biquaternion Holomorphic Dynamics and the Jacobian</a>
+
+### Informational-Material Theory on Biquaternions
+
+#### Informational Theory on Biquaternions
+
+<a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
 
 <a href="../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
 
@@ -594,42 +634,38 @@
 
 <a href="../articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
 
-### Geometry
+#### Material Theory on Biquaternions
 
-<a href="../articles_maths/biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a>
+<a href="../articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>
 
-<a href="../articles_maths/biquaternion-automorphisms-and-derivations.html">Biquaternion Automorphisms and Derivations</a>
+<a href="../articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations and the Lie Algebra in the Material Sector</a>
 
-<a href="../articles_maths/biquaternion-versors-and-the-orthogonal-group.html">Biquaternion Versors and the Orthogonal Group</a>
+<a href="../articles_maths/material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
 
-<a href="../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html">The Unitary Group of the Biquaternion Algebra</a>
+<a href="../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map and the Level Sets of $N$ in the Material Sector</a>
 
-<a href="../articles_maths/the-hopf-fibration-and-the-biquaternion-bundle.html">The Hopf Fibration and the Biquaternion Bundle</a>
+<a href="../articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
 
-<a href="../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html">The Krein Isometry Group and Its Cartan Decomposition</a>
+<a href="../articles_maths/material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
 
-<a href="../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html">The Krein Level Sets and the Hyperbolic Structure</a>
+<a href="../articles_maths/material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>
 
-#### Fractal Geometry
+<a href="../articles_maths/material-theory-derivative-regularity-and-the-dalembertian.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>
 
-<a href="../articles_maths/the-biquaternion-quadratic-map-and-its-julia-sets.html">The Biquaternion Quadratic Map and Its Julia Sets</a>
+<a href="../articles_maths/material-theory-fourier-transform-and-plancherel.html">The Fourier Transform and Plancherel in the Material Sector</a>
 
-<a href="../articles_maths/the-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Biquaternion Mandelbrot Set and the Connectedness Locus</a>
+<a href="../articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
 
-<a href="../articles_maths/the-slices-of-the-biquaternion-julia-sets.html">The Slices of the Biquaternion Julia Sets</a>
+<a href="../articles_maths/material-theory-regular-radial-stratum.html">The Regular Radial Stratum in the Material Sector</a>
 
-<a href="../articles_maths/the-escape-radius-and-the-greens-function-for-the-biquaternions.html">The Escape Radius and the Green's Function for the Biquaternions</a>
+<a href="../articles_maths/material-theory-regular-non-radial-stratum.html">The Regular Non-Radial Stratum in the Material Sector</a>
 
-<a href="../articles_maths/the-zero-divisors-and-the-singular-julia-sets.html">The Zero Divisors and the Singular Julia Sets</a>
+<a href="../articles_maths/material-theory-non-regular-radial-stratum.html">The Non-Regular Radial Stratum in the Material Sector</a>
 
-<a href="../articles_maths/the-matrix-element-representation-and-the-biquaternion-dynamics.html">The Matrix Element Representation and the Biquaternion Dynamics</a>
+<a href="../articles_maths/material-theory-non-regular-non-radial-stratum.html">The Non-Regular Non-Radial Stratum in the Material Sector</a>
 
-<a href="../articles_maths/the-idempotent-decomposition-and-the-split-fractal-of-the-biquaternions.html">The Idempotent Decomposition and the Split Fractal of the Biquaternions</a>
+<a href="../articles_maths/material-theory-topology-of-the-null-cone.html">The Topology of the Null Cone in the Material Sector</a>
 
-<a href="../articles_maths/the-biquaternion-iterated-function-systems.html">The Biquaternion Iterated Function Systems</a>
-
-<a href="../articles_maths/the-hausdorff-dimension-of-the-biquaternion-julia-sets.html">The Hausdorff Dimension of the Biquaternion Julia Sets</a>
-
-<a href="../articles_maths/the-biquaternion-holomorphic-dynamics-and-the-jacobian.html">The Biquaternion Holomorphic Dynamics and the Jacobian</a>
+<a href="../articles_maths/material-theory-representations-and-the-adjoint-action.html">Representations, Weights and the Adjoint Action of the Material Lie Algebra</a>
 
 <div id="matrix-algebras-c"></div>

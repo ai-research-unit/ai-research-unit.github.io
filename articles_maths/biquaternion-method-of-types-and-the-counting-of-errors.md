@@ -4,7 +4,7 @@
 
 The method of types counts sequences by their empirical frequency vector. In the biquaternion setting the sequences are outcome sequences of a fixed Peirce measurement on independent copies of a diagonal state. The type class of an empirical distribution $P$ has size $n!/\prod_a(nP(a))!$, asymptotic $2^{nH(P)}$ up to a polynomial factor; under a source $Q$ its probability is $2^{-n(H(P)+D(P\|Q))}$ per sequence and $2^{-nD(P\|Q)}$ per type class. This article proves these finite-$n$ formulas, applies them to binary and ternary error counts, and states the scope: the type calculus is classical for a selected Peirce alphabet, not a theorem about noncommuting states.
 
-The entropy and relative-entropy conventions are those of *Biquaternion Information Theory* and *Biquaternion Large Deviations*. All logarithms in the counting formulas are base $2$ unless stated; $H$ denotes binary entropy in bits.
+The entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions* and *Biquaternion Large Deviations*. All logarithms in the counting formulas are base $2$ unless stated; $H$ denotes binary entropy in bits.
 
 ## Types and Type Classes
 

@@ -10,7 +10,7 @@ F_\beta(\tilde\rho)=\langle H\rangle_{\tilde\rho}-\frac1\beta S(\tilde\rho),
 $$
 for a state $\tilde\rho$ carried to $\sigma$ while in contact with a reservoir at inverse temperature $\beta$. When the Hamiltonian is degenerate and $\tilde\rho$ is erased to a pure state, the bound reduces to $W_{\mathrm{cost}}\ge\beta^{-1}S(\tilde\rho)$, which is $k_BT\ln2$ for one bit.
 
-The conventions are those of *Biquaternion Gibbs States and the Modular Hamiltonian* and *Biquaternion Information Theory: States, Entropy and Relative Entropy*. In this article $k_B=1$, so temperature is $T=\beta^{-1}$ and work is measured in units of $T$; a bit costs $\beta^{-1}\ln2$.
+The conventions are those of *Biquaternion Gibbs States and the Modular Hamiltonian* and *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. In this article $k_B=1$, so temperature is $T=\beta^{-1}$ and work is measured in units of $T$; a bit costs $\beta^{-1}\ln2$.
 
 ## Erasure
 

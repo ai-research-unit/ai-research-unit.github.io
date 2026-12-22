@@ -4,7 +4,7 @@
 
 A **Gibbs state** is the state of maximal entropy at fixed mean energy, or equivalently the state that minimizes the free energy. In the biquaternion algebra the Hamiltonian is a Hermitian element $H\in\mathbb B_\Psi$, the exponential is the spectral exponential of the two-point spectrum, and the normalising factor is the partition function. This article defines the Gibbs state, proves the variational principle, introduces the modular Hamiltonian $K=-\log\tilde\rho$, and computes the two-level example explicitly.
 
-The state, entropy and relative-entropy conventions are those of *Biquaternion Information Theory: States, Entropy and Relative Entropy*. At the element level the scalar convention is $2\,\mathrm{Sc}$ (the trace belongs to the named matrix image) and the algebra is $\mathbb B\cong M_2(\mathbb C)$.
+The state, entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. At the element level the scalar convention is $2\,\mathrm{Sc}$ (the trace belongs to the named matrix image) and the algebra is $\mathbb B\cong M_2(\mathbb C)$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
 
 ## Gibbs States
 
@@ -192,7 +192,7 @@ in agreement with the direct relative entropy, as the variational identity requi
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Relative entropy and the state cone.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Relative entropy and the state cone.
 - [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The modular flow and the KMS condition.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator-theoretic origin of the modular Hamiltonian.

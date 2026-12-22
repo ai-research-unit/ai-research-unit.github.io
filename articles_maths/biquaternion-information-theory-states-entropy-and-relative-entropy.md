@@ -1,8 +1,8 @@
-# __Biquaternion Information Theory: States, Entropy and Relative Entropy__
+# __Informational Theory on Biquaternions: States, Entropy and Relative Entropy__
 
 ## Introduction
 
-This is the lead article of the Biquaternion Information Theory sub-subcategory. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.
+This is the lead article of the Informational Theory on Biquaternions series. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.
 
 **Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional information theory in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the finite-dimensional core. The general-dimension theorem articles (Schmidt decomposition, MUB/Kochen–Specker, no-cloning/no-deleting, Bell operator bounds) are physics-owned and are not lifted from this series.
 
@@ -15,9 +15,17 @@ This is the lead article of the Biquaternion Information Theory sub-subcategory.
 | Entropy base | Nats in the algebra and thermodynamic statements; bits are displayed as $S/\ln 2$; $1$ bit $=\ln 2$ nats; every display names the base when it is not the article's default |
 | State | Positive Hermitian element $\tilde\rho\in\mathbb B_\Psi$ with $2\,\mathrm{Sc}\,\tilde\rho=1$; physics also writes $\tilde{Ϛ}_\Psi$ for the same object |
 | Trace | $2\,\mathrm{Sc}$ on one factor; $2^n\,\mathrm{Sc}$ on $\mathbb B^{\otimes n}$ equals the matrix trace of $M_{2^n}(\mathbb C)$ |
-| Channel | Completely positive trace-preserving map |
+| Channel | Completely positive trace-preserving map; defined on $\mathbb B_\Psi$ and extended complex-linearly to $\mathbb B$ |
 | Relative entropy | Umegaki form $2\,\mathrm{Sc}\,\tilde\rho(\log\tilde\rho-\log\sigma)$ in nats |
-| Informational sector | The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the physics construction and menu subsection also use the phrase, and the two uses are distinguished by context |
+| Informational sector | The Hermitian slice $\mathbb B_\Psi$, also named the informational sector; the definition is stated immediately below the table |
+| Forms | The two forms of the theory are the restrictions to $\mathbb B_\Psi$ of the plain bilinear form $P(Q_1,Q_2)=\mathrm{Sc}(Q_1Q_2)=q_{1t}q_{2t}+\vec q'_1\cdot\vec q'_2$ (Euclidean, inertia $(4,0)$) and the quaternionic bilinear form $N(Q_1,Q_2)=\mathrm{Sc}(Q_1^{\natural}Q_2)=q_{1t}q_{2t}-\vec q'_1\cdot\vec q'_2$ (Minkowski, inertia $(1,3)$); on $\mathbb B_\Psi$ the four algebraic forms collapse to these two, the plain sesquilinear form $H$ coinciding with $P$ and the quaternionic sesquilinear form with $N$ |
+| Null cone | $\{N=0\}\cap\mathbb B_\Psi=\{q_t^2=|\vec q'|^2\}$ is the light cone, the boundary of the Lorentz cone $C$ and the pure boundary of the state set; it is the intersection of the Hermitian slice with the ambient zero-divisor cone $\{N=0\}\subset\mathbb B$ |
+
+**Definition (the informational sector).** The Hermitian subspace of the biquaternion algebra,
+$$
+\mathbb B_\Psi=\{Q\in\mathbb B:Q^*=Q\}=\{t e_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
+$$
+the fixed space of Hermitian conjugation, is also named the **informational sector**. The name is the sector convention of *Reserved Letters Conventions*: the glyph $\Psi$ labels the sector in $\mathbb B_\Psi$ and in $\tilde Q_\Psi$. The complementary anti-Hermitian subspace $\mathbb B_\Phi=\{Q\in\mathbb B:Q^*=-Q\}$ is the material sector, treated in [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). Throughout this series the two phrases *Hermitian subspace* and *informational sector* denote the same object.
 
 The convention of the algebra is that of *The Plain Bilinear Product* and *The Biquaternion Algebra as a JB-Algebra*. Thus
 $$
@@ -76,6 +84,24 @@ $$
 The determinant vanishes exactly on the pure boundary.
 
 *Proof.* The characteristic polynomial of the matrix display is $\lambda^2-\lambda+\det\tilde\rho$. Evaluating $\tilde\rho^2-\tilde\rho=-\det\tilde\rho\,e_t$ at $e_t$ and applying $2\mathrm{Sc}$ gives $2\mathrm{Sc}(\tilde\rho^2)-1=-2\det\tilde\rho$; the displayed value of $\det\tilde\rho$ follows from the eigenvalues $p_\pm$.
+
+**The four strata of the state space.** Write $B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2$. On the Hermitian slice $\tilde Q=q_t e_t+i\vec q'\cdot\mathbf e$, one has $N(\tilde Q)=q_t^2-|\vec q'|^2$ and $B^2(\tilde Q)=-|\vec q'|^2$. The four strata of *Introduction to the Four Strata of Regularity and Radiality* therefore restrict to
+$$
+\Sigma_{00}\cap\mathbb B_\Psi=\{0\},\qquad
+\Sigma_{01}\cap\mathbb B_\Psi=\{q_t^2=|\vec q'|^2,\ q_t\ne0\},
+$$
+$$
+\Sigma_{10}\cap\mathbb B_\Psi=\mathbb R^\times e_t,\qquad
+\Sigma_{11}\cap\mathbb B_\Psi=\{q_t^2\ne|\vec q'|^2,\ \vec q'\ne0\},
+$$
+the apex, the light cone minus the apex (the scaled idempotents), the punctured time axis (the scaled unipotents) and the complement of the time axis and the light cone (the apotents). On the normalised state set $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$, $|\vec r|\le1$, the strata are the purity cells:
+
+| state | condition | stratum |
+|---|---|---|
+| pure boundary | $|\vec r|=1$ | $\Sigma_{01}\cap\mathbb B_\Psi$ |
+| maximally mixed | $\vec r=0$ ($\tilde\rho=e_t/2$) | $\Sigma_{10}\cap\mathbb B_\Psi$ |
+| generic mixed | $0<|\vec r|<1$ | $\Sigma_{11}\cap\mathbb B_\Psi$ |
+| — | no normalised state | $\Sigma_{00}\cap\mathbb B_\Psi=\{0\}$ |
 
 ## Entropy
 

@@ -13,7 +13,7 @@ X=z_0+z_1\mathbf i+z_2\mathbf j+z_3\mathbf k,
 $$
 Thus $X$ has four complex coordinates and eight real coordinates. No coordinate ambiguity is left unspecified.
 
-This is a finite-precision bit-accounting article. The bits counted are bits of the coordinates of $X$ in a dyadic lattice and in a congruence class modulo $2^q$. They are not a von Neumann entropy and not an entanglement measure; the relation to *Biquaternion Information Theory* and *Biquaternion Registers* is by analogy of bit budgets, not by identification of the two quantities.
+This is a finite-precision bit-accounting article. The bits counted are bits of the coordinates of $X$ in a dyadic lattice and in a congruence class modulo $2^q$. They are not a von Neumann entropy and not an entanglement measure; the relation to *Informational Theory on Biquaternions* and *Biquaternion Registers* is by analogy of bit budgets, not by identification of the two quantities. **Scope.** The lattice below is on the full eight-real-coordinate algebra $\mathbb B$. This is an encoding note, not a state-space article; the Hermitian slice $\mathbb B_\Psi$, which carries four real coordinates, has its own version of the count in §*The Hermitian Slice*.
 
 ## The Lattice and Congruence
 
@@ -129,6 +129,31 @@ An element $X\in\mathbb B$ has four complex coordinates, hence eight real coordi
 
 The second row is pure dyadic precision; the first is pure congruence in $\mathbb Z[i]^4$.
 
+### The Hermitian Slice
+
+An element of the Hermitian slice has four real coordinates,
+$$
+\tilde Q=q_t e_t+i\bigl(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z\bigr),
+\qquad q_t,q'_x,q'_y,q'_z\in\mathbb R,
+$$
+in the real basis $\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$. With the lattice $\Lambda_0^\Psi=\mathbb Z^4$ in these coordinates and $\Lambda_b^\Psi=2^{-b}\Lambda_0^\Psi$:
+- dyadic precision: $4b$ bits, each real coordinate error at most $2^{-b-1}$, Euclidean error at most $\sqrt4\,2^{-b-1}=2^{-b}$;
+- congruence modulo $2^q$: $4q$ bits, hence $2^{4q}$ residue classes;
+- total: $4(b+q)$ bits; congruence fraction $\beta=b/(b+q)$.
+
+For $b=3$, $q=2$: $20$ bits total ($12$ dyadic $+8$ congruence), $\beta=0.6$, $2^8=256$ residue classes, Euclidean error at most $2^{-3}=1/8$.
+
+| precision $b$ | modulus $q$ | dyadic bits | congruence bits | total bits | $\beta$ | residue classes |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| $0$ | $2$ | $0$ | $8$ | $8$ | $0$ | $2^{8}=256$ |
+| $2$ | $0$ | $8$ | $0$ | $8$ | $1$ | $1$ |
+| $1$ | $3$ | $4$ | $12$ | $16$ | $1/4$ | $2^{12}=4096$ |
+| $3$ | $1$ | $12$ | $4$ | $16$ | $3/4$ | $2^{4}=16$ |
+| $2$ | $2$ | $8$ | $8$ | $16$ | $1/2$ | $2^{8}=256$ |
+| $3$ | $2$ | $12$ | $8$ | $20$ | $3/5$ | $2^{8}=256$ |
+
+The second row is pure dyadic precision; the first is pure congruence in $\mathbb Z^4$.
+
 ## Residue Class Checks
 
 1. **Modulo $2$ in one real coordinate.** $\mathbb Z/2\mathbb Z=\{0,1\}$ has $2^1=2$ classes, $1$ bit.
@@ -139,10 +164,11 @@ The second row is pure dyadic precision; the first is pure congruence in $\mathb
 
 ## Scope and Distinctions
 
-1. **Not an entanglement entropy.** The bits counted here are coordinate description bits of a biquaternion element or residue class. They do not measure correlations between tensor factors. In particular, the dyadic precision $b$ is not the Schmidt rank or the entropy of a reduced state; see *Biquaternion Information Theory* and *Biquaternion Registers*.
+1. **Not an entanglement entropy.** The bits counted here are coordinate description bits of a biquaternion element or residue class. They do not measure correlations between tensor factors. In particular, the dyadic precision $b$ is not the Schmidt rank or the entropy of a reduced state; see *Informational Theory on Biquaternions* and *Biquaternion Registers*.
 2. **Not a fixed invariant of the representation without specifying the basis.** The lattice $\Lambda_0=\mathbb Z[i]^4$ is tied to the quaternion basis $\{1,\mathbf i,\mathbf j,\mathbf k\}$ and the real/imaginary decomposition of the four complex coefficients. A different basis or a matrix representation has its own congruence definition and its own bit count; the counts are not automatically preserved.
 3. **Coordinatewise versus global error.** The bound $2^{-b-1}$ is per real coordinate. The Euclidean bound follows by summing eight squares, not by claiming a sup norm of $2^{-b-1}$. The complex-coordinate bound is $\sqrt2\,2^{-b-1}$.
 4. **No claim about arithmetic precision of multiplication.** The rounding error of a product can grow with the number of operations; the single-element rounding bound stated here is not an accumulated error bound for a computation.
+5. **Ambient algebra versus Hermitian slice.** The eight-coordinate count is for a general $X\in\mathbb B$; the state space of *Informational Theory on Biquaternions* is the four-coordinate Hermitian slice $\mathbb B_\Psi$, counted in §*The Hermitian Slice*.
 
 ## Summary
 
@@ -154,11 +180,13 @@ The second row is pure dyadic precision; the first is pure congruence in $\mathb
 | one real coordinate, dyadic + congruence | $b+q$ | rounding $2^{-b-1}$ |
 | one complex coordinate, dyadic + congruence | $2(b+q)$ | Euclidean rounding $\sqrt2\,2^{-b-1}$ |
 | full biquaternion, dyadic + congruence | $8(b+q)$ | Euclidean rounding $2^{1/2-b}$ |
+| Hermitian slice, pure congruence | $4q$ | $2^{4q}$ classes |
+| Hermitian slice, dyadic + congruence | $4(b+q)$ | Euclidean rounding $2^{-b}$ |
 | congruence fraction | $\beta=b/(b+q)$ | limits $0,1$ at $b=0$, $q=0$ |
 
 ## Further Reading
 
 - [Congruence, Dyadic Approximation and Bit Loss](congruence-dyadic-approximation-and-bit-loss.html). The general Part III treatment.
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy of states, distinct from coordinate bits.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy of states, distinct from coordinate bits.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Entanglement, distinct from lattice bit counts.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html). The coordinate basis and norm conventions used here.

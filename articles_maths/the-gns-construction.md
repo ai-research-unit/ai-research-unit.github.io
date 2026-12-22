@@ -122,5 +122,5 @@ The **GNS construction** attaches to a **state** $\omega$ on a unital $\ast$-alg
 - Richard V. Kadison and John R. Ringrose, *Fundamentals of the Theory of Operator Algebras*, vol. 1 (Academic Press, 1983), for the GNS construction and the irreducibility criterion.
 - Ola Bratteli and Derek W. Robinson, *Operator Algebras and Quantum Statistical Mechanics*, vol. 1 (Springer, 1987), for states, weights and cyclic representations.
 - Serban Stratila and László Zsidó, *Lectures on von Neumann Algebras* (Abacus Press, 1979), for the GNS construction in the von Neumann setting.
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). States on the finite-dimensional biquaternion algebra.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). States on the finite-dimensional biquaternion algebra.
 - [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The finite-dimensional modular flow attached to a faithful state.

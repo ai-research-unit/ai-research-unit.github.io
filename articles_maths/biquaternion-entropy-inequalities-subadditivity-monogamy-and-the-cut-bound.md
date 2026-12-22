@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This article collects the inequalities that govern the entropy of biquaternion registers. The first three are the standard entropy inequalities, here proved from the relative-entropy monotonicity of *Biquaternion Information Theory* together with the partial-trace map of *Biquaternion Registers*. The fourth is the monogamy of two-factor concurrence, read on the three-factor register $\mathbb B^{\otimes_{\mathbb C}3}$. The fifth is the cut bound, stated with its precise hypothesis so that it is not confused with a dimension count or with a universal area law.
+This article collects the inequalities that govern the entropy of biquaternion registers. The first three are the standard entropy inequalities, here proved from the relative-entropy monotonicity of *Informational Theory on Biquaternions* together with the partial-trace map of *Biquaternion Registers*. The fourth is the monogamy of two-factor concurrence, read on the three-factor register $\mathbb B^{\otimes_{\mathbb C}3}$. The fifth is the cut bound, stated with its precise hypothesis so that it is not confused with a dimension count or with a universal area law.
 
-All normalization conventions are those of *Biquaternion Registers*: on $\mathbb B^{\otimes n}$ the element-level scalar convention is $2^n\,\mathrm{Sc}$, which matches the trace of the named $M_{2^n}(\mathbb C)$ matrix image. Entropies are in nats unless a bit value is displayed.
+All normalization conventions are those of *Biquaternion Registers*: on $\mathbb B^{\otimes n}$ the element-level scalar convention is $2^n\,\mathrm{Sc}$, which matches the trace of the named $M_{2^n}(\mathbb C)$ matrix image. Entropies are in nats unless a bit value is displayed. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
 
 ## Subadditivity
 
@@ -178,7 +178,7 @@ which grows with the volume of the smaller side, not with the boundary. States s
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Relative entropy and its monotonicity.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Relative entropy and its monotonicity.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Concurrence and reduced spectra.
 - [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The reduction and the parameter count.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Data processing in channel form.

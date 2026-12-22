@@ -4,23 +4,26 @@
 
 A **channel** is the algebraic object that carries one biquaternion state to another while preserving positivity and trace. In the finite-dimensional algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the structure theorem is complete: every channel has a Kraus representation, a Choi matrix of finite rank, and a Stinespring dilation. The rank of the Kraus representation separates the reversible channels from the non-unitary ones.
 
-The state, entropy and relative-entropy conventions are those of *Biquaternion Information Theory: States, Entropy and Relative Entropy*. In particular $2\,\mathrm{Sc}$ is the matrix trace, the identity is $e_t$, and every pair of states is written in the Hermitian slice $\mathbb B_\Psi$.
+The state, entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. In particular $2\,\mathrm{Sc}$ is the matrix trace, the identity is $e_t$, and every pair of states is written in the Hermitian slice $\mathbb B_\Psi$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
 
 ## Definition and First Consequences
 
-**Definition.** A **biquaternion channel** is a linear map
+**Definition.** A **biquaternion channel** is a real-linear map
 $$
-\mathcal E:\mathbb B\longrightarrow\mathbb B
+T:\mathbb B_\Psi\longrightarrow\mathbb B_\Psi
 $$
-such that
+that is trace preserving,
+$$
+2\,\mathrm{Sc}\bigl(T(Q)\bigr)=2\,\mathrm{Sc}(Q)\qquad(Q\in\mathbb B_\Psi),
+$$
+and is the restriction to $\mathbb B_\Psi$ of a completely positive map of the ambient algebra: its unique complex-linear extension
+$$
+\mathcal E:\mathbb B\longrightarrow\mathbb B,\qquad
+\mathcal E(A+iC)=T(A)+iT(C)\quad(A,C\in\mathbb B_\Psi),
+$$
+is completely positive, that is, for every $m\ge1$, $\mathcal E\otimes\mathrm{id}_{M_m(\mathbb C)}$ maps positive elements of $\mathbb B\otimes M_m(\mathbb C)$ to positive elements.
 
-1. $\mathcal E$ maps $\mathbb B_\Psi$ into $\mathbb B_\Psi$, and extends complex-linearly to $\mathbb B$;
-2. $\mathcal E$ is completely positive: for every $m\ge1$, $\mathcal E\otimes\mathrm{id}_{M_m(\mathbb C)}$ maps positive elements of $\mathbb B\otimes M_m(\mathbb C)$ to positive elements;
-3. $\mathcal E$ is trace preserving:
-$$
-2\,\mathrm{Sc}\bigl(\mathcal E(\tilde Q)\bigr)=2\,\mathrm{Sc}(\tilde Q)
-\qquad(\tilde Q\in\mathbb B).
-$$
+**The extension is unique and $*$-preserving.** Since $\mathbb B=\mathbb B_\Psi\oplus i\mathbb B_\Psi$, every element of $\mathbb B$ is uniquely $A+iC$ with $A,C\in\mathbb B_\Psi$. The map $\mathcal E$ above is the unique complex-linear extension of $T$; it commutes with ${}^{*}$, maps $\mathbb B_\Psi$ into itself and $\mathbb B_\Phi=i\mathbb B_\Psi$ into itself, and is trace preserving on all of $\mathbb B$. The Kraus, Choi and Stinespring theorems below are statements about this extension, with Kraus operators $M_l\in\mathbb B$. Positivity on $\mathbb B_\Psi$ alone is not enough: in the declared matrix display the transpose $T(Q)=Q^{\mathsf T}$ on $\mathbb B_\Psi$ is positive and trace preserving, but its complex-linear extension is the transpose map on $\mathbb B\cong M_2(\mathbb C)$, which is not completely positive.
 
 **Proposition.** A channel sends states to states. Moreover,
 $$
@@ -84,7 +87,7 @@ so $V$ is an isometry. Tracing the environment gives $\sum_lM_l\tilde QM_l^*=\ma
 
 *Proof.* A composition of channels has Kraus rank at most the product of the ranks, and the identity has rank one. If both $\mathcal E$ and its inverse were channels with ranks $r,s$ and $rs=1$, then $r=s=1$, so $\mathcal E$ is unitary.
 
-**Proposition (entropy and purity).** A non-unitary channel need not decrease purity or increase entropy on every individual state; the robust monotone is the relative entropy of *Biquaternion Information Theory*, which is nonincreasing under every channel. If a channel is unital, the von Neumann entropy is nondecreasing on every state. For non-unital channels the entropy can move in either direction.
+**Proposition (entropy and purity).** A non-unitary channel need not decrease purity or increase entropy on every individual state; the robust monotone is the relative entropy of *Informational Theory on Biquaternions*, which is nonincreasing under every channel. If a channel is unital, the von Neumann entropy is nondecreasing on every state. For non-unital channels the entropy can move in either direction.
 
 *Proof.* The relative-entropy statement is the data-processing theorem of the lead article. For unital channels, $S(\mathcal E(\tilde\rho))\ge S(\tilde\rho)$ follows from the data-processing inequality applied to $\tilde\rho$ and the maximally mixed state, since $S(\tilde\rho\|e_t/2)=\ln2-S(\tilde\rho)$. For non-unital channels the reset example below increases the entropy at one state and decreases it at another.
 
@@ -199,7 +202,7 @@ The Choi rank is $1$ at $f=0$ and $4$ for every $0<f<\tfrac43$ with $f\ne1$; at 
 
 ### What Is Conserved
 
-A unitary channel $\mathcal U(\tilde\rho)=U\tilde\rho U^*$ preserves the spectrum, hence purity, the biquaternion norm and the von Neumann entropy of every state. An arbitrary CPTP channel preserves neither purity nor entropy: the reset channel sends every state to a pure state and the pinching can raise entropy on some states and leave it unchanged on others. The monotone quantity under every channel is the relative entropy of *Biquaternion Information Theory: States, Entropy and Relative Entropy*, not the Shannon or von Neumann entropy. Thus "conservation of information" in the biquaternion setting means invariance of the spectrum and norm under $*$-unitary conjugation; it is not conservation of entropy under general channels.
+A unitary channel $\mathcal U(\tilde\rho)=U\tilde\rho U^*$ preserves the spectrum, hence purity, the biquaternion norm and the von Neumann entropy of every state. An arbitrary CPTP channel preserves neither purity nor entropy: the reset channel sends every state to a pure state and the pinching can raise entropy on some states and leave it unchanged on others. The monotone quantity under every channel is the relative entropy of *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*, not the Shannon or von Neumann entropy. Thus "conservation of information" in the biquaternion setting means invariance of the spectrum and norm under $*$-unitary conjugation; it is not conservation of entropy under general channels.
 
 ### Reset Channel
 
@@ -231,7 +234,7 @@ All ranks follow from $\operatorname{rank}J(\mathcal E)$, and the trace-preserva
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). States, entropy and the data-processing inequality.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). States, entropy and the data-processing inequality.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). The general CP-map theory behind Kraus and Choi.
 - [The Conditional Expectation Operator](the-conditional-expectation-operator.html). Unital idempotent maps.
 - [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra). Positive cone and spectral normal form.

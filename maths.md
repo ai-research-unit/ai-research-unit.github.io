@@ -8303,10 +8303,67 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>
 <!-- For a Krein–von Neumann algebra $\mathcal{M}$ on a Krein space $K$ and a $J$-cyclic, $J$-separating vector $\zeta$, the Tomita operator is the antilinear map $S(\Lambda\zeta)=\Lambda^{\dagger}\zeta$; its polar decomposition $S=\jmath\Delta^{1/2}$ produces the $J$-modular operator $\Delta$ and the $J$-modular conjugation $\jmath$, and the flow $\sigma_t(\Lambda)=\Delta^{\mathrm{i}t}\Lambda\Delta^{-\mathrm{i}t}$ is the modular group (*The Indefinite Modular Operator*, *Krein–Tomita–Takesaki Theory*). This article computes the operator for the biquaternion algebra. -->
 
-#### Information Theory
+### Geometry
 
-<a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>
-<!-- states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$; purity, the zero-divisor cone and the biquaternion norm; von Neumann entropy in nats and bits; relative entropy and its data-processing inequality; the diagonal Shannon specialization; base conversion. -->
+<a href="articles_maths/biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a>
+<!-- The biquaternion norm fixes what a motion is: the isometries of the form are the transformations that preserve $\langle\cdot,\cdot\rangle_{\natural}$, and they are the rotations, the Lorentz transformations and the reflections. This article reads those motions, the double covers that carry them, and the bilinear two-sided operator as the action of the invertibles on the algebra. -->
+
+<a href="articles_maths/biquaternion-automorphisms-and-derivations.html">Biquaternion Automorphisms and Derivations</a>
+<!-- The biquaternion algebra is the complexification of the quaternion algebra, It carries two structures, distinguished by the ground field. Over $\mathbb{C}$ it is a four-dimensional central simple algebra; over $\mathbb{R}$ the same set is an eight-dimensional algebra, simple but not central. This article describes two standard invariants of $\mathbb{B}$: the group of algebra automorphisms and the Lie algebra of derivations. Both depend on the ground field, so the two views are kept separate and the field is named at each step. -->
+
+<a href="articles_maths/biquaternion-versors-and-the-orthogonal-group.html">Biquaternion Versors and the Orthogonal Group</a>
+<!-- The biquaternion algebra is the even part of the Clifford algebra of Lorentzian space, and that one fact decides which isometries of the norm the algebra can carry. Every operator the algebra supplies is built from one element on each side, so it is an even element of the envelope, and an even element composes an even number of reflections. The isometries it realises are therefore the proper orthochronous Lorentz transformations and no others. The reflections are odd. -->
+
+<a href="articles_maths/the-unitary-group-of-the-biquaternion-algebra.html">The Unitary Group of the Biquaternion Algebra</a>
+<!-- The general plain sesquilinear form $\tilde{Q}\tilde{Q}^{*}$ singles out, inside the group of invertibles of the biquaternion algebra, the elements that leave it invariant: the $*$-unitary biquaternions $\tilde Q$ with $\tilde Q^{*}\tilde Q=e_t$. This is the maximal compact subgroup $\mathrm{U}(\mathbb{B})\cong \mathrm{U}(2)$ of $\mathbb{B}^{\times}$, the compact real form of the algebra, and it is the single object through which the whole topology of the group of invertibles is read:… -->
+
+<a href="articles_maths/the-hopf-fibration-and-the-biquaternion-bundle.html">The Hopf Fibration and the Biquaternion Bundle</a>
+<!-- the two spheres inside the algebra; the Hopf map and its fibres; the principal bundle and its local data; the non-abelian reading and the instanton boundary; the Hopf invariant and the two winding numbers; the associated vector bundle and the defining module. -->
+
+<a href="articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html">The Krein Isometry Group and Its Cartan Decomposition</a>
+<!-- The isometries of the general quaternionic sesquilinear form make up the Krein isometry group $U_{J}(\mathbb{B})$ of the biquaternion algebra, and its shape is the surprise of the indefinite theory: it is not compact, it is not the group $\mathrm{U}(2)$ that the two-sided structure of the algebra might suggest, and it contains the Lorentz boosts of the Lorentzian slices among its elements. The group is $\mathrm{U}(1,3)$; this article computes it on the elements and on the operators, and the two readings are the two halves of its Cartan theory. -->
+
+<a href="articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html">The Krein Level Sets and the Hyperbolic Structure</a>
+<!-- The general quaternionic sesquilinear form is indefinite, so its nonzero level sets are neither spheres nor compact: they are hyperboloids, and the geometry they carry is hyperbolic rather than elliptic. This article describes the three sign level sets of the form $\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=\sum_{\mu}\varepsilon_{\mu}\lvert Q_{\mu}\rvert^{2}$ — the positive set $\{\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=1\}$, the negative set $\{\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=-1\}$ and the null set $\{\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=0\}$ — and the… -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-biquaternion-quadratic-map-and-its-julia-sets.html">The Biquaternion Quadratic Map and Its Julia Sets</a>
+<!-- the iteration of $z\mapsto z^2+c$ in the biquaternion algebra, an eight-real-dimensional non-commutative and non-division setting; the several inequivalent readings of the square, the product, the left and right products and the matrix product, and the choice of the map which each defines; the Julia set as the boundary of the bounded orbit locus, defined off the zero divisors and studied through the matrix model; the standing caveat that no choice is canonical, which is what separates this theory from the complex and the quaternion cases. -->
+
+<a href="articles_maths/the-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Biquaternion Mandelbrot Set and the Connectedness Locus</a>
+<!-- the connectedness locus of the biquaternion quadratic family; the reduction by the idempotent decomposition to two commuting quaternion or complex iterations, so the locus is the intersection or the union of two lower-dimensional loci according to the product chosen; the escape-time algorithm in the indefinite metric and the failure of a single escape radius; the parameter sweeps restricted to the real, the complex and the quaternion subalgebras, which are the computable slices. -->
+
+<a href="articles_maths/the-slices-of-the-biquaternion-julia-sets.html">The Slices of the Biquaternion Julia Sets</a>
+<!-- the three inequivalent meanings of a slice of an eight-real-dimensional set, as an intersection, a restriction to an invariant subspace and a rendering projection, and the criterion under which they agree; the invariant subspaces, the central, real, quaternion, anti-quaternion and idempotent slices, the last an exact product of two complex Julia sets; the conjugation equivariance, the stabiliser of the parameter and the five symmetric families, with the remarkable subspaces as symmetry axes; the antipodal symmetry and the central mirror; the standing warning that a picture is a projection and not an intersection unless its plane is invariant, so every visualisation must state its slice. -->
+
+<a href="articles_maths/the-escape-radius-and-the-greens-function-for-the-biquaternions.html">The Escape Radius and the Green's Function for the Biquaternions</a>
+<!-- the escape radius of the biquaternion quadratic map and the difficulty it meets, since the norm is not multiplicative on a non-division algebra and the zero divisors allow a product to collapse; the Green's function as the limit of the normalised logarithmic potential of the iterates, together with the domain on which the limit exists; the Monge–Ampère current and the equilibrium measure, conditional on the regular part because the pullback loses mass at the cone; the comparison with the complex and the quaternion cases, where the radius is controlled by the multiplicative norm; the point at which the escape theory of this category genuinely departs from the classical one. -->
+
+<a href="articles_maths/the-zero-divisors-and-the-singular-julia-sets.html">The Zero Divisors and the Singular Julia Sets</a>
+<!-- the role of the zero divisors in the iteration, which is the structure with no analogue in the complex, the quaternion or the split-complex case; the collapse of a product to zero and the singular orbits it creates, and the singular Julia set of the orbits meeting the zero divisors; the question of the escaping versus the collapsing set and the failure of the classical dichotomy; the mass loss of the equilibrium measure at the cone, where the generic fibre of the square has four points and the fibre over zero has dimension two; the identification of the phenomenon as a class of its own, which the article offers as the original contribution of this theory. -->
+
+<a href="articles_maths/the-matrix-element-representation-and-the-biquaternion-dynamics.html">The Matrix Element Representation and the Biquaternion Dynamics</a>
+<!-- the isomorphism of the biquaternion algebra with the two-by-two complex matrices and its use as the primary tool of the theory; the biquaternion iterate read as a matrix iterate, the escape tested on the operator or the Frobenius norm, and the eigenvalues and the determinant of the iterate as the invariant data; the reduction of the biquaternion dynamics to the dynamics of a pair of complex variables, which is the two-variable complex dynamics of Part III and is cited; the warning, carried by *The Biquaternion Algebra and Its Vector Spaces*, that the isomorphism concerns the elements and not the operators. -->
+
+<a href="articles_maths/the-idempotent-decomposition-and-the-split-fractal-of-the-biquaternions.html">The Idempotent Decomposition and the Split Fractal of the Biquaternions</a>
+<!-- the central idempotents of the biquaternion algebra and the decomposition of an element into two halves, each carrying the dynamics of a quaternion or a complex algebra; the split fractal obtained by iterating the two halves independently, and the reconstruction of the biquaternion fractal from the pair; the cases in which the pair commutes, so the split is clean, and the cases in which it does not; the contrast with the split-biquaternion decomposition, where the idempotents act differently. -->
+
+<a href="articles_maths/the-biquaternion-iterated-function-systems.html">The Biquaternion Iterated Function Systems</a>
+<!-- the contractions of the biquaternion algebra and the self-similar sets they produce; the linear systems, whose matrix models allow the attractor to be computed in the two-by-two matrices, and the affine systems, whose attractor is read through the idempotent decomposition; the systems that respect the conjugation and the symmetric attractors they give; the relation to the general theory of *Fractal Geometry* of Part IV, of which this is the biquaternion instance. -->
+
+<a href="articles_maths/the-hausdorff-dimension-of-the-biquaternion-julia-sets.html">The Hausdorff Dimension of the Biquaternion Julia Sets</a>
+<!-- the dimension of a biquaternion Julia set and the dependence of the answer on the slice and on the product chosen, so that the dimension is a function of the theory rather than of the algebra alone; the bounds obtained from the quaternion and the split-quaternion cases; the dimension of the singular Julia set and the part of the zero divisors in it; the dimension itself is defined in *Fractal Geometry* of Part IV and its measure-theoretic refinements are in *Fractal Analysis* of Part III. -->
+
+<a href="articles_maths/the-biquaternion-holomorphic-dynamics-and-the-jacobian.html">The Biquaternion Holomorphic Dynamics and the Jacobian</a>
+<!-- the holomorphy of a biquaternion map read through its two-by-two complex Jacobian, and the notion of a biquaternion regular function of the category of this Part; the Fatou and the Julia sets defined by the local behaviour of the Jacobian, its invertibility and the singular set it detects; the exceptional set and the small Julia set, the support of the equilibrium measure, which is contained in the dynamical Julia set; the relation to the monogenic and the regular functions of this Part and to the holomorphic dynamics of the complex plane; the statement of the open problem, since the Fatou–Julia theory in this setting is not complete. -->
+
+### Informational-Material Theory on Biquaternions
+
+#### Informational Theory on Biquaternions
+
+<a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
+<!-- states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$; purity, the light cone $\{N=0\}\cap\mathbb{B}_\Psi$ (the intersection of the ambient zero-divisor cone with the Hermitian slice) and the biquaternion norm; the four-strata reading of the state space; von Neumann entropy in nats and bits; relative entropy and its data-processing inequality; the diagonal Shannon specialization; base conversion. -->
 
 <a href="articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
 <!-- completely positive trace-preserving maps on the biquaternion algebra; Kraus operators and Choi rank; Stinespring dilation; unitary channels and the reversible–irreversible dichotomy; unital and non-unital maps; conditional expectations; depolarizing, pinching and rank-one examples. -->
@@ -8365,61 +8422,54 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
 <!-- coordinate lattices for $\mathbb{B}\cong\mathbb{C}^4$; congruence modulo $2^q$; dyadic rounding and packing estimates; bit loss and the congruence fraction $\beta=b/(b+q)$; scope as coordinate accounting, not entanglement entropy. -->
 
-### Geometry
+#### Material Theory on Biquaternions
 
-<a href="articles_maths/biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a>
-<!-- The biquaternion norm fixes what a motion is: the isometries of the form are the transformations that preserve $\langle\cdot,\cdot\rangle_{\natural}$, and they are the rotations, the Lorentz transformations and the reflections. This article reads those motions, the double covers that carry them, and the bilinear two-sided operator as the action of the invertibles on the algebra. -->
+<a href="articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>
+<!-- lead: the anti-Hermitian slice $\mathbb{B}_\Phi=\{ip_0e_t+\vec p\}$; the real form and its basis; the decomposition and the central $i$; the commutator and $\mathfrak{u}(2)$; the four forms and their inertias; the null cone and the four strata; the congruence group; the conventions and the scope of the series. -->
 
-<a href="articles_maths/biquaternion-automorphisms-and-derivations.html">Biquaternion Automorphisms and Derivations</a>
-<!-- The biquaternion algebra is the complexification of the quaternion algebra, It carries two structures, distinguished by the ground field. Over $\mathbb{C}$ it is a four-dimensional central simple algebra; over $\mathbb{R}$ the same set is an eight-dimensional algebra, simple but not central. This article describes two standard invariants of $\mathbb{B}$: the group of algebra automorphisms and the Lie algebra of derivations. Both depend on the ground field, so the two views are kept separate and the field is named at each step. -->
+<a href="articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations and the Lie Algebra in the Material Sector</a>
+<!-- $X=ip_0e_t+\vec p$; the four conjugations as sign patterns; the blocks $A_2\oplus B_1$; the plain and quaternionic products; the commutator and anticommutator; the derived algebra; no non-zero idempotent or nilpotent; the intersections with the six remarkable subspaces. -->
 
-<a href="articles_maths/biquaternion-versors-and-the-orthogonal-group.html">Biquaternion Versors and the Orthogonal Group</a>
-<!-- The biquaternion algebra is the even part of the Clifford algebra of Lorentzian space, and that one fact decides which isometries of the norm the algebra can carry. Every operator the algebra supplies is built from one element on each side, so it is an even element of the envelope, and an even element composes an even number of reflections. The isometries it realises are therefore the proper orthochronous Lorentz transformations and no others. The reflections are odd. -->
+<a href="articles_maths/material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
+<!-- the restriction of the four forms to $\mathbb{B}_\Phi$: $H$, $P=-H$, $N$ and $-N$; Gram matrices and inertias; null sets; polarizations; the identities $H\pm N$; multiplicativity of $N$ against definiteness of $H$; invariance under the congruence and unitary subgroups. -->
 
-<a href="articles_maths/the-unitary-group-of-the-biquaternion-algebra.html">The Unitary Group of the Biquaternion Algebra</a>
-<!-- The general plain sesquilinear form $\tilde{Q}\tilde{Q}^{*}$ singles out, inside the group of invertibles of the biquaternion algebra, the elements that leave it invariant: the $*$-unitary biquaternions $\tilde Q$ with $\tilde Q^{*}\tilde Q=e_t$. This is the maximal compact subgroup $\mathrm{U}(\mathbb{B})\cong \mathrm{U}(2)$ of $\mathbb{B}^{\times}$, the compact real form of the algebra, and it is the single object through which the whole topology of the group of invertibles is read:… -->
+<a href="articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map and the Level Sets of $N$ in the Material Sector</a>
+<!-- $X^2=-(p_0^2+\lvert\vec p\rvert^2)e_t+2ip_0\vec p$; the image in $\mathbb{B}_\Psi$; fibres and differential; the singular set; the two-sheeted hyperboloids $N<0$, the cone $N=0$, the one-sheeted hyperboloids $N>0$; the chart $(H,N)$. -->
 
-<a href="articles_maths/the-hopf-fibration-and-the-biquaternion-bundle.html">The Hopf Fibration and the Biquaternion Bundle</a>
-<!-- the two spheres inside the algebra; the Hopf map and its fibres; the principal bundle and its local data; the non-abelian reading and the instanton boundary; the Hopf invariant and the two winding numbers; the associated vector bundle and the defining module. -->
+<a href="articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
+<!-- the predicates $N$ and $B^2=\lvert\vec p\rvert^2$; the four cells and their dimensions and components; the boundaries; the map $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$; the lightlike idempotent formula; comparison with the informational strata. -->
 
-<a href="articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html">The Krein Isometry Group and Its Cartan Decomposition</a>
-<!-- The isometries of the general quaternionic sesquilinear form make up the Krein isometry group $U_{J}(\mathbb{B})$ of the biquaternion algebra, and its shape is the surprise of the indefinite theory: it is not compact, it is not the group $\mathrm{U}(2)$ that the two-sided structure of the algebra might suggest, and it contains the Lorentz boosts of the Lorentzian slices among its elements. The group is $\mathrm{U}(1,3)$; this article computes it on the elements and on the operators, and the two readings are the two halves of its Cartan theory. -->
+<a href="articles_maths/material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
+<!-- one-sided multiplications leave the slice; the congruence $\mathrm{Sd}_Q(X)=QXQ^*$; the condition $\lvert N(Q)\rvert=1$; preservation of $N$; the unitary subgroup preserving $H$; the orbit decomposition of the strata; the orthogonal group of $N$ and the material versors. -->
 
-<a href="articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html">The Krein Level Sets and the Hyperbolic Structure</a>
-<!-- The general quaternionic sesquilinear form is indefinite, so its nonzero level sets are neither spheres nor compact: they are hyperboloids, and the geometry they carry is hyperbolic rather than elliptic. This article describes the three sign level sets of the form $\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=\sum_{\mu}\varepsilon_{\mu}\lvert Q_{\mu}\rvert^{2}$ — the positive set $\{\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=1\}$, the negative set $\{\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=-1\}$ and the null set $\{\langle\tilde{Q},\tilde{Q}\rangle_{\natural*}=0\}$ — and the… -->
+<a href="articles_maths/material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>
+<!-- the carriers and their closures; the spin-one carrier $\mathfrak{k}$; the spectrum $\{+1,-1,0\}$; the ambient zero-divisor cone and its two strata; the slice meets only the idempotent-type part; every non-zero lightlike element is an imaginary multiple of a pure Hermitian idempotent; annihilators. -->
 
-#### Fractal Geometry
+<a href="articles_maths/material-theory-derivative-regularity-and-the-dalembertian.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>
+<!-- the gradient $\tilde\nabla_\Phi$; the regularity pair; harmonicity and real-analyticity of regular functions; the d'Alembertian $\Box_\Phi$ and its inertia on the four real slices; the symbol; the determinant $N$; the characteristic set as the null cone. -->
 
-<a href="articles_maths/the-biquaternion-quadratic-map-and-its-julia-sets.html">The Biquaternion Quadratic Map and Its Julia Sets</a>
-<!-- the iteration of $z\mapsto z^2+c$ in the biquaternion algebra, an eight-real-dimensional non-commutative and non-division setting; the several inequivalent readings of the square, the product, the left and right products and the matrix product, and the choice of the map which each defines; the Julia set as the boundary of the bounded orbit locus, defined off the zero divisors and studied through the matrix model; the standing caveat that no choice is canonical, which is what separates this theory from the complex and the quaternion cases. -->
+<a href="articles_maths/material-theory-fourier-transform-and-plancherel.html">The Fourier Transform and Plancherel in the Material Sector</a>
+<!-- the scalar-kernel Fourier transform on the material coordinates; the three kernel placements; the roots and the converse; the symbol of the wave operator and its singular set; the degenerate set $Z$; the positive form and the Plancherel identity; the Moore–Penrose and Drazin inverses of a singular multiplier. -->
 
-<a href="articles_maths/the-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Biquaternion Mandelbrot Set and the Connectedness Locus</a>
-<!-- the connectedness locus of the biquaternion quadratic family; the reduction by the idempotent decomposition to two commuting quaternion or complex iterations, so the locus is the intersection or the union of two lower-dimensional loci according to the product chosen; the escape-time algorithm in the indefinite metric and the failure of a single escape radius; the parameter sweeps restricted to the real, the complex and the quaternion subalgebras, which are the computable slices. -->
+<a href="articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
+<!-- alternating forms on the real slice; the exterior square and the $3+3$ split; the commutator as the vector-valued $2$-form $\frac12[X,Y]=\vec p\times\vec q$; nondegenerate forms and the Pfaffian; the complex exterior square and the Klein quadric; the spinor case $\Lambda^2\mathbb C^2$; constant Poisson brackets. -->
+<a href="articles_maths/material-theory-regular-radial-stratum.html">The Regular Radial Stratum in the Material Sector</a>
+<!-- the open dense cell $N\neq0,\ \vec p\neq0$; three components; the level sets $N=-m^2$ and $N=s^2$; the chart $(H,N)$; the spectrum and the inverse. -->
 
-<a href="articles_maths/the-slices-of-the-biquaternion-julia-sets.html">The Slices of the Biquaternion Julia Sets</a>
-<!-- the three inequivalent meanings of a slice of an eight-real-dimensional set, as an intersection, a restriction to an invariant subspace and a rendering projection, and the criterion under which they agree; the invariant subspaces, the central, real, quaternion, anti-quaternion and idempotent slices, the last an exact product of two complex Julia sets; the conjugation equivariance, the stabiliser of the parameter and the five symmetric families, with the remarkable subspaces as symmetry axes; the antipodal symmetry and the central mirror; the standing warning that a picture is a projection and not an intersection unless its plane is invariant, so every visualisation must state its slice. -->
+<a href="articles_maths/material-theory-regular-non-radial-stratum.html">The Regular Non-Radial Stratum in the Material Sector</a>
+<!-- the punctured line $i\mathbb{R}^{\times}e_t$; $N=-p_0^2$, $B^2=0$; two half-lines; the double eigenvalue $ip_0$; the congruence orbit. -->
 
-<a href="articles_maths/the-escape-radius-and-the-greens-function-for-the-biquaternions.html">The Escape Radius and the Green's Function for the Biquaternions</a>
-<!-- the escape radius of the biquaternion quadratic map and the difficulty it meets, since the norm is not multiplicative on a non-division algebra and the zero divisors allow a product to collapse; the Green's function as the limit of the normalised logarithmic potential of the iterates, together with the domain on which the limit exists; the Monge–Ampère current and the equilibrium measure, conditional on the regular part because the pullback loses mass at the cone; the comparison with the complex and the quaternion cases, where the radius is controlled by the multiplicative norm; the point at which the escape theory of this category genuinely departs from the classical one. -->
+<a href="articles_maths/material-theory-non-regular-radial-stratum.html">The Non-Regular Radial Stratum in the Material Sector</a>
+<!-- the cone minus the apex; the two sheets $\mathbb{R}_{>0}\times S^2$; the idempotent form $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$; annihilators; rank one. -->
 
-<a href="articles_maths/the-zero-divisors-and-the-singular-julia-sets.html">The Zero Divisors and the Singular Julia Sets</a>
-<!-- the role of the zero divisors in the iteration, which is the structure with no analogue in the complex, the quaternion or the split-complex case; the collapse of a product to zero and the singular orbits it creates, and the singular Julia set of the orbits meeting the zero divisors; the question of the escaping versus the collapsing set and the failure of the classical dichotomy; the mass loss of the equilibrium measure at the cone, where the generic fibre of the square has four points and the fibre over zero has dimension two; the identification of the phenomenon as a class of its own, which the article offers as the original contribution of this theory. -->
+<a href="articles_maths/material-theory-non-regular-non-radial-stratum.html">The Non-Regular Non-Radial Stratum in the Material Sector</a>
+<!-- the apex $\{0\}$; the unique nilpotent element; the intersection of the two walls; the singular point of the cone. -->
 
-<a href="articles_maths/the-matrix-element-representation-and-the-biquaternion-dynamics.html">The Matrix Element Representation and the Biquaternion Dynamics</a>
-<!-- the isomorphism of the biquaternion algebra with the two-by-two complex matrices and its use as the primary tool of the theory; the biquaternion iterate read as a matrix iterate, the escape tested on the operator or the Frobenius norm, and the eigenvalues and the determinant of the iterate as the invariant data; the reduction of the biquaternion dynamics to the dynamics of a pair of complex variables, which is the two-variable complex dynamics of Part III and is cited; the warning, carried by *The Biquaternion Algebra and Its Vector Spaces*, that the isomorphism concerns the elements and not the operators. -->
+<a href="articles_maths/material-theory-topology-of-the-null-cone.html">The Topology of the Null Cone in the Material Sector</a>
+<!-- the double cone and its link as two two-spheres; the homotopy type $S^2\sqcup S^2$; the three components of the complement; the singular apex. -->
 
-<a href="articles_maths/the-idempotent-decomposition-and-the-split-fractal-of-the-biquaternions.html">The Idempotent Decomposition and the Split Fractal of the Biquaternions</a>
-<!-- the central idempotents of the biquaternion algebra and the decomposition of an element into two halves, each carrying the dynamics of a quaternion or a complex algebra; the split fractal obtained by iterating the two halves independently, and the reconstruction of the biquaternion fractal from the pair; the cases in which the pair commutes, so the split is clean, and the cases in which it does not; the contrast with the split-biquaternion decomposition, where the idempotents act differently. -->
-
-<a href="articles_maths/the-biquaternion-iterated-function-systems.html">The Biquaternion Iterated Function Systems</a>
-<!-- the contractions of the biquaternion algebra and the self-similar sets they produce; the linear systems, whose matrix models allow the attractor to be computed in the two-by-two matrices, and the affine systems, whose attractor is read through the idempotent decomposition; the systems that respect the conjugation and the symmetric attractors they give; the relation to the general theory of *Fractal Geometry* of Part IV, of which this is the biquaternion instance. -->
-
-<a href="articles_maths/the-hausdorff-dimension-of-the-biquaternion-julia-sets.html">The Hausdorff Dimension of the Biquaternion Julia Sets</a>
-<!-- the dimension of a biquaternion Julia set and the dependence of the answer on the slice and on the product chosen, so that the dimension is a function of the theory rather than of the algebra alone; the bounds obtained from the quaternion and the split-quaternion cases; the dimension of the singular Julia set and the part of the zero divisors in it; the dimension itself is defined in *Fractal Geometry* of Part IV and its measure-theoretic refinements are in *Fractal Analysis* of Part III. -->
-
-<a href="articles_maths/the-biquaternion-holomorphic-dynamics-and-the-jacobian.html">The Biquaternion Holomorphic Dynamics and the Jacobian</a>
-<!-- the holomorphy of a biquaternion map read through its two-by-two complex Jacobian, and the notion of a biquaternion regular function of the category of this Part; the Fatou and the Julia sets defined by the local behaviour of the Jacobian, its invertibility and the singular set it detects; the exceptional set and the small Julia set, the support of the equilibrium measure, which is contained in the dynamical Julia set; the relation to the monogenic and the regular functions of this Part and to the holomorphic dynamics of the complex plane; the statement of the open problem, since the Fatou–Julia theory in this setting is not complete. -->
-
+<a href="articles_maths/material-theory-representations-and-the-adjoint-action.html">Representations, Weights and the Adjoint Action of the Material Lie Algebra</a>
+<!-- $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$; the adjoint action $[X,Y]=2\vec p\times\vec q$; the weights $+1,-1,0$; the spin-one carrier. -->
 <div id="matrix-algebras-c"></div>
 
 ## The Matrix Algebras $M_n(\mathbb{C})$

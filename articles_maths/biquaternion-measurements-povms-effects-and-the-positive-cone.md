@@ -4,7 +4,7 @@
 
 A measurement on a biquaternion state is fixed by a finite family of **effects** in the Hermitian slice $\mathbb B_\Psi$, with the Born probability given by the trace pairing. This article defines effects and POVMs, proves the rank obstruction for sharp measurements in $\mathbb B\cong M_2(\mathbb C)$, constructs the Naimark dilation with an ancilla of dimension equal to the number of outcomes, and records the associated measurement channels and instruments.
 
-The element-level scalar convention is $2\,\mathrm{Sc}$ (the matrix trace belongs to the named matrix image, not to an element on its own), and the positive cone is $C=\{Q\in\mathbb B_\Psi:Q\ge0\}$, as in *Biquaternion Information Theory: States, Entropy and Relative Entropy*. An element $E\in\mathbb B_\Psi$ satisfies $0\le E\le e_t$ exactly when both $E$ and $e_t-E$ lie in $C$.
+The element-level scalar convention is $2\,\mathrm{Sc}$ (the matrix trace belongs to the named matrix image, not to an element on its own), and the positive cone is $C=\{Q\in\mathbb B_\Psi:Q\ge0\}$, as in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. An element $E\in\mathbb B_\Psi$ satisfies $0\le E\le e_t$ exactly when both $E$ and $e_t-E$ lie in $C$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
 
 ## Effects and POVMs
 
@@ -258,7 +258,7 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The trace pairing and the state cone.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The trace pairing and the state cone.
 - [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra). Positive cone, projections and the spectral resolution.
 - [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html). The abstract effect structure.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). Instruments and CP maps in general.

@@ -4,7 +4,7 @@
 
 A biquaternion measurement in a Peirce basis produces a classical binary outcome. Coding the outcomes by binary strings gives a description length for the diagonal source, and the Shannon entropy of the resulting probability vector is the fundamental lower bound. This article proves Kraft's inequality, the source coding theorem $H(p)\le \mathbb E\ell<H(p)+1$, the block-coding and arithmetic-coding statements, the Peirce-diagonal specialization, and the MDL two-part/NML description length for a finite statistical model. It ends with Kolmogorov complexity as a general, non-biquaternion invariant.
 
-The entropy and relative-entropy conventions are those of *Biquaternion Information Theory*. Base-$2$ logarithms are used for bit lengths; $\ln$ is reserved for nats.
+The entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions*. Base-$2$ logarithms are used for bit lengths; $\ln$ is reserved for nats.
 
 ## Peirce Outcomes and Binary Codes
 
@@ -204,7 +204,7 @@ and for every $\ell<n$, the fraction with $K(x)\le\ell$ is at most $2^{\ell+1-n}
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy used in the lower bound.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy used in the lower bound.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Peirce outcomes and probabilities.
 - [Entropy and Description Length](entropy-and-description-length.html). The general Part III treatment of prefix codes and MDL.
 - [Biquaternion Method of Types and the Counting of Errors](biquaternion-method-of-types-and-the-counting-of-errors.html). Type-class counting used in the block coding and MDL asymptotics.

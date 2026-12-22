@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Two biquaternion systems compose over the complex scalars, not as another biquaternion algebra. This article fixes the register algebra, the auxiliary module on which its matrix image acts, the four Bell idempotents and the sign condition that selects them, the partial trace, and the pure-state entanglement measures. States are elements of the Hermitian slice of the register algebra; module vectors are used only as auxiliary amplitude representatives. It is the algebraic source of the two-factor calculations used in the later articles on entropy inequalities, protocols and channels.
+Two biquaternion systems compose over the complex scalars, not as another biquaternion algebra. This article fixes the register algebra, the auxiliary module on which its matrix image acts, the four Bell idempotents and the sign condition that selects them, the partial trace, and the pure-state entanglement measures. States are elements of the Hermitian slice of the register algebra (in the single-factor algebra $\mathbb B_\Psi$ is also named the informational sector); module vectors are used only as auxiliary amplitude representatives. It is the algebraic source of the two-factor calculations used in the later articles on entropy inequalities, protocols and channels.
 
 The convention is that of *Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts*. The complex tensor product is written
 $$
@@ -24,6 +24,20 @@ $$
 S^{\otimes n}=(\mathbb C^2)^{\otimes n}\cong\mathbb C^{2^n}.
 $$
 The algebra is simple, so it has no non-trivial two-sided ideal and no decomposition into sector summands. It is not a biquaternion algebra for $n\ge2$ because its degree is $2^n$, not $2$.
+
+**The Hermitian slice of the register algebra.** On $\mathbb B^{\otimes_{\mathbb C}n}$ the total star has fixed space
+$$
+\bigl(\mathbb B^{\otimes_{\mathbb C}n}\bigr)_\Psi
+ =\mathrm{Herm}\bigl(M_{2^n}(\mathbb C)\bigr),
+$$
+the Hermitian $2^n\times2^n$ matrices. Since $\mathbb B_\Psi=\mathrm{Herm}(M_2(\mathbb C))$, the real tensor power embeds in this fixed space, and the two real dimensions agree:
+$$
+\bigl(\mathbb B^{\otimes_{\mathbb C}n}\bigr)_\Psi
+ =\mathbb B_\Psi^{\otimes_{\mathbb R}n},
+\qquad
+\dim_{\mathbb R}=4^n=\dim_{\mathbb R}\mathrm{Herm}\bigl(M_{2^n}(\mathbb C)\bigr).
+$$
+Thus the state space of $n$ registers is exactly the $n$-fold real tensor power of the single-factor Hermitian slice. The algebra $M_{2^n}(\mathbb C)$ is its complexification; it carries one global star and no per-factor sector label.
 
 **The total and partial stars.** The **total star** is
 $$
@@ -56,7 +70,7 @@ A three-level system can appear only inside a larger matrix algebra or as a suba
 
 ## Two-Factor States and Bell Idempotents
 
-**Definition.** A **two-factor state** is an element $\tilde\rho\in(\mathbb B\otimes_{\mathbb C}\mathbb B)_\Psi$ that is positive and satisfies
+**Definition.** A **two-factor state** is an element $\tilde\rho\in(\mathbb B\otimes_{\mathbb C}\mathbb B)_\Psi=\mathbb B_\Psi\otimes_{\mathbb R}\mathbb B_\Psi$ that is positive and satisfies
 $$
 4\,\mathrm{Sc}(\tilde\rho)=1.
 $$
@@ -195,5 +209,5 @@ The mutual information is therefore twice the entropic entanglement.
 - [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html). The algebra, the stars, the corners and the central involution.
 - [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The reduction and its blindness.
 - [The Three Forms on the Square](the-three-forms-on-the-square-of-two-qubits.html). Concurrence and the alternating form.
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy for the reductions.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy for the reductions.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The inequalities that use the mutual information defined here.

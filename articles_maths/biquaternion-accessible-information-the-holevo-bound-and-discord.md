@@ -4,7 +4,7 @@
 
 An ensemble of biquaternion states carries two different amounts of information: the information present in the average state, and the information recoverable by a measurement. The first is the **Holevo quantity** $\chi$; the second is the **accessible information** $I_{\mathrm{acc}}$. The Holevo bound says that the second never exceeds the first. This article proves the bound, computes both quantities for two pure states at an arbitrary overlap, and defines the **discord**, which measures the part of the mutual information that cannot be extracted by a measurement on one subsystem alone.
 
-The notation is that of *Biquaternion Information Theory: States, Entropy and Relative Entropy*, *Biquaternion Measurements: POVMs, Effects and the Positive Cone*, and *Biquaternion Registers*. Entropies are in nats unless bits are displayed.
+The notation is that of *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*, *Biquaternion Measurements: POVMs, Effects and the Positive Cone*, and *Biquaternion Registers*. Entropies are in nats unless bits are displayed. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
 
 ## Ensembles and the Holevo Quantity
 
@@ -200,7 +200,7 @@ $$
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy, relative entropy and data processing.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy, relative entropy and data processing.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). POVMs and the Born rule.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Bipartite states and reductions.
 - [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html). The asymptotic Holevo theorem.

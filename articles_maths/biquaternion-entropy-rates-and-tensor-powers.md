@@ -8,7 +8,7 @@ $$
 $$
 For a more general sequence of register states $\tilde\rho_n$ on $\mathbb B^{\otimes n}$, the entropy rate is the asymptotic entropy per site. This article proves additivity of the biquaternion entropy under tensor products, identifies the product-state rate, proves the existence of the limit for subadditive sequences, and computes two contrasting examples: a product of maximally mixed two-level states and a chain of disjoint Bell pairs, whose total entropy rate is zero even though each cut has entropy $\ln2$.
 
-The conventions are those of *Biquaternion Information Theory* and *Biquaternion Registers*. The trace on $\mathbb B^{\otimes n}$ is $2^n\mathrm{Sc}$; the entropy is $S(\tilde\rho)=-2^n\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ in nats. Entropies in bits are divided by $\ln2$.
+The conventions are those of *Informational Theory on Biquaternions* and *Biquaternion Registers*. The trace on $\mathbb B^{\otimes n}$ is $2^n\mathrm{Sc}$; the entropy is $S(\tilde\rho)=-2^n\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ in nats. Entropies in bits are divided by $\ln2$.
 
 ## Tensor Powers and Additivity
 
@@ -182,7 +182,7 @@ The finite-n relative entropy is the exponent in the likelihood ratio test and i
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The entropy and relative-entropy conventions.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The entropy and relative-entropy conventions.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Tensor products, Bell idempotents and the partial trace.
 - [Entropy Rates and the Shannon–McMillan–Breiman Theorem](entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html). The classical entropy-rate theorem.
 - [Biquaternion Large Deviations and the Rate Function](biquaternion-large-deviations-and-the-rate-function.html). The relative-entropy rate and its large-deviation interpretation.

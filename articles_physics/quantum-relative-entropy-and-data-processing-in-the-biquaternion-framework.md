@@ -74,7 +74,7 @@ The second equality is the relative entropy of the composite state from the prod
 
 ## Further Reading
 
-- [Biquaternion Information Theory: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html), the proof primary.
+- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html), the proof primary.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html), the inequality primary.
 - [Von Neumann Entropy and the Biquaternion Norm](von-neumann-entropy-and-the-biquaternion-norm.html), the entropy this article presupposes.
 - [The Holevo Bound and Accessible Information in Biquaternionic Form](the-holevo-bound-and-accessible-information-in-biquaternionic-form.html), data processing applied to ensembles.
