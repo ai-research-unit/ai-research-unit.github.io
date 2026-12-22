@@ -141,7 +141,7 @@ $$
 $$
 the real basis is $(ie_t,\vec e_x,\vec e_y,\vec e_z)$. The Hermitian complement is $\mathbb{B}_\Psi=A_1\oplus B_2=\{q_te_t+i\vec q'\}$. Multiplication by the central $i$ is a complex structure $J$ on $\mathbb{B}$ and maps $\mathbb{B}_\Phi$ onto $\mathbb{B}_\Psi$; in particular $\mathbb{B}_\Phi$ is a real form of real dimension four, not a complex two-dimensional subspace.</p>
 <h2 id="the-four-conjugations-on-the-slice">The Four Conjugations on the Slice</h2>
-<p>The four conjugations of $\mathbb{B}$ are the identity, the coefficient conjugation $\bar{\cdot}$, the quaternion conjugation ${}^{\natural}$ and the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. They form a Klein group and preserve $\mathbb{B}_\Phi$; on the two blocks $A_2$ and $B_1$ they act by the four sign patterns:</p>
+<p>The four conjugations of $\mathbb{B}$ are the quaternion conjugation ${}^{\natural}$, the coefficient conjugation $\bar{\cdot}$, the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the anti-Hermitian conjugation $\flat=-{}^{*}$. Together with the identity, the first three form the Klein group $G=\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$; all four preserve $\mathbb{B}_\Phi$, and on the two blocks $A_2$ and $B_1$ they act by the four sign patterns:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -152,12 +152,6 @@ the real basis is $(ie_t,\vec e_x,\vec e_y,\vec e_z)$. The Hermitian complement 
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>$\mathrm{id}$</td>
-<td>$+$</td>
-<td>$+$</td>
-<td>$(+,+)$</td>
-</tr>
 <tr>
 <td>${}^{\natural}$</td>
 <td>$i q'_{1t}e_t\mapsto i q'_{1t}e_t$</td>
@@ -176,9 +170,15 @@ the real basis is $(ie_t,\vec e_x,\vec e_y,\vec e_z)$. The Hermitian complement 
 <td>$\vec q_1\mapsto-\vec q_1$</td>
 <td>$(-,-)$</td>
 </tr>
+<tr>
+<td>$\flat=-{}^{*}$</td>
+<td>$iq'_{1t}e_t\mapsto iq'_{1t}e_t$</td>
+<td>$\vec q_1\mapsto\vec q_1$</td>
+<td>$(+,+)$</td>
+</tr>
 </tbody>
 </table></div>
-<p>The fixed spaces of the three non-identity signs are the three intersections of the slice with the centre, quaternion and Hermitian subspaces: ${}^{\natural}$ fixes $i\mathbb{R}e_t$, $\bar{\cdot}$ fixes $B_1$, and ${}^{*}$ fixes only the origin.</p>
+<p>The fixed spaces of the three non-identity elements ${}^{\natural},\bar{\cdot},{}^{*}$ of $G$ are the three intersections of the slice with the centre, quaternion and Hermitian subspaces: ${}^{\natural}$ fixes $i\mathbb{R}e_t$, $\bar{\cdot}$ fixes $B_1$, and ${}^{*}$ fixes only the origin; the fourth conjugation $\flat$ fixes the slice pointwise.</p>
 <h2 id="the-slice-among-the-six-subspaces">The Slice Among the Six Subspaces</h2>
 <p>The six remarkable subspaces of the algebra are the fixed and anti-fixed spaces of the three non-identity involutions. Their intersections with $\mathbb{B}_\Phi$ are:</p>
 <div class="table-scroll"><table>
@@ -431,7 +431,7 @@ The weights are $-2i$, $+2i$ and $0$; up to the factor $2$ and the central $i$ o
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="material-theory-the-material-sector-of-a-general-algebra.html">Material Theory: The Material Sector of a General Algebra</a>. The general wing whose finite-dimensional sector theory this series instantiates.</li>
-<li><a href="the-four-conjugations.html">The Four Conjugations</a>. The Klein group of conjugations of the algebra.</li>
+<li><a href="the-four-conjugations.html">The Four Conjugations</a>. The four conjugations and the Klein group they form with the identity.</li>
 <li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>. The four blocks and the six subspaces.</li>
 <li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>. The plain product and its symmetric form.</li>
 <li><a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>. The Lie and Jordan axioms and the admissibility conditions on the halves.</li>
