@@ -4753,6 +4753,9 @@
 
 ### The Common Object
 
+<a href="articles_maths/the-common-object-of-the-informational-and-material-theories.html">The Common Object of the Informational and Material Theories</a>
+<!-- the common object of the pair: the algebra with involution, the two sectors, the trace, the norm and the inner product, the positive cone, the product closure table, the exchange and the invariant identity; the general companion of the Foundations lead. -->
+
 <a href="articles_maths/the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a>
 <!-- a linear space $S$ over $k$ (real or complex) with a sesquilinear form $h$, possibly degenerate; the adjoint $T^{\dagger}$ defined by $h(Tx,y)=h(x,T^{\dagger}y)$ in the non-degenerate case and the quotient $S/R$ by the radical in the degenerate case; the algebra $A$ of operators stable under the adjoint and its involution $\sigma$; the two readings of the setting; the carrier module; the delegation to Part I Hermitian Algebras and to Part II Hilbert Spaces and Hilbert Algebras; no positivity, no completion. -->
 
@@ -4782,6 +4785,9 @@
 <a href="articles_maths/the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>
 <!-- a real-linear isomorphism $J$ exchanging $A^+$ and $A^-$ and anticommuting with $\sigma$; the canonical exchange $J=L_j$ for a central anti-fixed $j$ with $j^2=-1$; the action on the sectors, the trace and the discriminant. -->
 
+<a href="articles_maths/the-two-sectors-of-a-general-algebra-and-the-exchange.html">The Two Sectors of a General Algebra and the Exchange</a>
+<!-- the general exchange theory: the existence criterion $\dim A^+=\dim A^-$, the linear and the central exchange, the action on the forms, the reduced polynomial and the centre, the coordinate dictionary and the examples. -->
+
 <a href="articles_maths/the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>
 <!-- the lemma: if $\sigma$ is an isometry of $H$ then $A^+\perp_H A^-$ and $A=A^+\oplus_H A^-$; if $\sigma$ is an isometry of $N$ then $A^+\perp_N A^-$; the positive definiteness of the restrictions and the radical in the degenerate case. -->
 
@@ -4789,6 +4795,10 @@
 
 <a href="articles_maths/the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>
 <!-- the ten structural requirements R1-R10; the classification and the minimal cases: M_2(C) is the minimal complex case (operator algebra of one qubit, sector Herm_2(C)); M_2(R) is the minimal real-type algebra with a nontrivial sector; the scalar systems fail. -->
+
+<a href="articles_maths/classification-of-the-finite-dimensional-cases.html">Classification of the Finite-Dimensional Cases</a>
+<!-- the classification theorem: finite-dimensional complex C*-algebras are direct sums of matrix algebras; the minimal noncommutative case is $M_2(\mathbb C)$ of complex dimension $4$; the real-type comparison. -->
+
 
 ## Probability and Ergodic Theory
 
@@ -5050,7 +5060,7 @@
 <!-- the split-quaternion algebra with its positive involution (sector Sym_2(R)); the real matrix algebra M_2(R); the state disc and entropy. -->
 
 <a href="articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
-<!-- the biquaternion algebra B = C tensor H = M_2(C); the sector Herm_2(C); the trace 2 Sc; the states; minimality; the pointer to the twenty-article Part VIII series. -->
+<!-- the biquaternion algebra B = C tensor H = M_2(C); the sector Herm_2(C); the trace 2 Sc; the states; the pointer to the nineteen-article Part VIII series and to the classification of the minimal complex case. -->
 
 <a href="articles_maths/the-informational-sector-of-the-split-biquaternions.html">The Informational Sector of the Split Biquaternions</a>
 <!-- the split-biquaternion algebra C_spl tensor H = H + H; the sector {a e_t + j q'}; the Jordan algebra; the absent positive cone and states; comparison with the biquaternion sector. -->
@@ -5189,7 +5199,7 @@
 
 ## The Two Sectors
 
-<!-- the comparison of the informational and material sectors of the same algebra with involution: the pair $(A^+,A^-)$, the restrictions of $N$ and $H$ compared, the shared spectrum and symmetric functions, the invariant identity, the discriminant, the two group actions and the orbits, the two null cones and the squaring map, the idempotents, and the classification of what transfers and what does not. The common setting — the sectors, the exchange, the orthogonality, the forms, the trace, the cone, the standing hypotheses — is in Foundations of Informational-Material Theory. No state, no channel, no entropy and no probability is defined here. The particular case is Informational-Material Synthesis on Biquaternions in Part VIII. -->
+<!-- the comparison of the informational and material sectors of the same algebra with involution: the pair $(A^+,A^-)$, the restrictions of $N$ and $H$ compared, the shared spectrum and symmetric functions, the invariant identity, the discriminant, the two group actions and the orbits, the two null cones and the squaring map, the idempotents, and the classification of what transfers and what does not. The common setting — the sectors, the exchange, the orthogonality, the forms, the trace, the cone, the standing hypotheses — is in Foundations of Informational-Material Theory. No state, no channel, no entropy and no probability is defined here. The particular case is The Two Sectors on Biquaternions in Part VIII. -->
 
 <a href="articles_maths/informational-material-synthesis-the-two-sectors-and-their-comparison.html">The Two Sectors and Their Comparison</a>
 <!-- lead: the pair $(A^+,A^-)$ of an algebra with involution; the standing hypotheses; the comparison questions; the division of labour with Material Theory and Informational Theory; the guide to the series. -->
@@ -8732,54 +8742,69 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 ### Informational-Material Theory on Biquaternions
 
+<a href="articles_maths/informational-material-theory-on-biquaternions.html">Informational-Material Theory on Biquaternions: The Common Setting</a>
+<!-- parent lead: the biquaternion particular case of Part V Foundations; the algebra $\mathbb B=\mathbb C\otimes\mathbb H\cong M_2(\mathbb C)$, the star and the two sectors, the common object, the exchange, the classification and the guide to the three series. -->
+
+#### The Common Object
+
+<a href="articles_maths/the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>
+<!-- the common object of the pair: the space $\mathbb C^2$, the Hermitian conjugation, the four forms and their inertias, the trace $2\,\mathrm{Sc}$, the positive cone of $\mathbb B_\Psi$, the six standing hypotheses. -->
+
+#### The Two Sectors and the Exchange
+
+<a href="articles_maths/the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html">The Two Sectors and the Exchange on the Biquaternion Algebra</a>
+<!-- the decomposition $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$, the product split, the exchange $J=L_{ie_t}$ and its sign rules, the six remarkable subspaces, the idempotent bridge. -->
+
+#### Classification of the Finite-Dimensional Cases
+
+<a href="articles_maths/classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>
+<!-- the ten requirements verified at $\mathbb B\cong M_2(\mathbb C)$, the minimality of $M_2(\mathbb C)$ of complex dimension $4$, the real-type comparison and the limits. -->
+
 #### Informational Theory on Biquaternions
 
-<!-- the twenty-article series is the specialisation of the Finite-Dimensional Theory at B = C tensor H = M_2(C); the subheadings match the finite-dimensional block. -->
+<!-- the nineteen-article series is the specialisation of the Finite-Dimensional Theory at B = C tensor H = M_2(C); the lead is stated before the groups; the subheadings match the finite-dimensional block; the instance article is in The Informational Sector. -->
+
+<a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
+<!-- lead: states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$; purity, the light cone and the norm; von Neumann and relative entropy; the diagonal Shannon specialization. -->
 
 ##### The Informational Sector
 
-<a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
-<!-- states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$; purity, the light cone $\{N=0\}\cap\mathbb{B}_\Psi$ (the intersection of the ambient zero-divisor cone with the Hermitian slice) and the biquaternion norm; the four-strata reading of the state space; von Neumann entropy in nats and bits; relative entropy and its data-processing inequality; the diagonal Shannon specialization; base conversion. -->
+<a href="articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
+<!-- the general-theory instance article: $\mathbb B\cong M_2(\mathbb C)$, $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$, the trace $2\,\mathrm{Sc}$, the qubit reading and the carrier coordinates. -->
 
 ##### Channels and Measurements
 
 <a href="articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
-<!-- completely positive trace-preserving maps on the biquaternion algebra; Kraus operators and Choi rank; Stinespring dilation; unitary channels and the reversible–irreversible dichotomy; unital and non-unital maps; conditional expectations; depolarizing, pinching and rank-one examples. -->
+<!-- completely positive trace-preserving maps; Kraus operators and Choi rank; Stinespring dilation; unitary channels and the reversible–irreversible dichotomy; unital and non-unital maps; conditional expectations; examples. -->
 
 <a href="articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html">Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>
-<!-- effects and finite POVMs; the scalar probability rule; projective measurements and the rank-two obstruction; Naimark dilation with an ancilla of dimension equal to the outcome count; instruments and measurement channels. -->
+<!-- effects and finite POVMs; the scalar probability rule; projective measurements and the rank-two obstruction; Naimark dilation; instruments and measurement channels. -->
 
 ##### Composite Systems and Registers
 
 <a href="articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>
-<!-- algebra and module tensor products; $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$; partial trace; Bell idempotents and the central involution; pure two-factor entanglement and concurrence; copy-index and sector-label distinctions. -->
+<!-- algebra and module tensor products; $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$; partial trace; Bell idempotents and the central involution; pure two-factor entanglement and concurrence. -->
 
 ##### Entropy and Information
 
 <a href="articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
-<!-- subadditivity and strong subadditivity; the balanced two-term and three-term one-excitation three-factor examples; monogamy of concurrence and tangle; replica moments; the area/cut bound for a chain of two-level factors. -->
+<!-- subadditivity and strong subadditivity; balanced examples; monogamy of concurrence and tangle; replica moments; the cut bound. -->
 
 <a href="articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>
-<!-- ensembles, average states and the Holevo quantity; accessible information; the Holevo bound via relative-entropy data processing; the two-level ceiling in nats and bits; mutual information and discord. -->
+<!-- ensembles, average states and the Holevo quantity; accessible information; the Holevo bound via relative-entropy data processing; mutual information and discord. -->
 
 <a href="articles_maths/biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>
-<!-- tensor powers of the algebra and module; consistent translation-invariant state families; subadditivity across a cut and the Fekete entropy-rate limit; the classical Shannon–McMillan–Breiman diagonal specialization. -->
+<!-- tensor powers of the algebra and module; consistent translation-invariant state families; subadditivity across a cut and the Fekete entropy-rate limit; the diagonal specialization. -->
 
 ##### Protocols
 
 <a href="articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
-<!-- the no-cloning argument; Bell-idempotent resources; teleportation and superdense coding; unitary conjugation gates and circuits; Bell idempotents and a worked small error-correcting code. -->
+<!-- the no-cloning argument; Bell-idempotent resources; teleportation and superdense coding; unitary gates and circuits; a worked small error-correcting code. -->
 
 ##### Thermality and Information Thermodynamics
 
-<a href="articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>
-<!-- faithful states and the algebra logarithm; Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; the diagonal two-level example. -->
-
-<a href="articles_maths/biquaternion-thermality-kms-states-and-the-modular-flow.html">Biquaternion Thermality: KMS States and the Modular Flow</a>
-<!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state allowing degenerate Hamiltonians; modular flow and modular conjugation; Tomita operators; Bloch-coordinate rotation; pure-boundary singularity. -->
-
-<a href="articles_maths/biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>
-<!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; modular flow normalised to thermal parameter $\beta$. -->
+<a href="articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Thermality: Gibbs States, KMS and Thermal Time</a>
+<!-- the merged thermality article: Gibbs states and the variational principle, the modular Hamiltonian, the KMS condition and uniqueness, the modular flow, the thermal circle and Matsubara frequencies, and the modular-time reading. -->
 
 <a href="articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html">Biquaternion Information Thermodynamics: Erasure, Work and the Demon</a>
 <!-- finite-dimensional Hamiltonians, Gibbs states and free energy; erasure channels and the Landauer cost $\beta^{-1}\ln 2$ per bit; work under unitary and non-unitary channels; the Maxwell-demon record ledger. -->
@@ -8787,110 +8812,106 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ##### Asymptotics and Tensor Powers
 
 <a href="articles_maths/biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>
-<!-- biquaternion-valued random variables; log-moment generating functions and the Legendre–Fenchel rate function; Cramér and Gärtner–Ellis; Sanov's theorem on a diagonal Peirce alphabet; the noncommuting caveat. -->
+<!-- biquaternion-valued random variables; log-moment generating functions and the Legendre–Fenchel rate function; Cramér and Gärtner–Ellis; Sanov on a diagonal Peirce alphabet. -->
 
 <a href="articles_maths/biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
-<!-- tensor rank and flattenings; submultiplicativity and asymptotic rank; restriction order; spectral points and Strassen's asymptotic spectrum; separation of tensor rank from state entanglement. -->
+<!-- tensor rank and flattenings; submultiplicativity and asymptotic rank; restriction order; spectral points and Strassen's asymptotic spectrum. -->
 
 <a href="articles_maths/biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>
-<!-- index sets and tensor placements; the restriction preorder; monotone multiplicative spectral points; the simple-tensor indicator; the spectral functional $H=a\log_2\sigma$ and the sum bound. -->
+<!-- index sets and tensor placements; the restriction preorder; monotone multiplicative spectral points; the simple-tensor indicator; the spectral functional and the sum bound. -->
 
 <a href="articles_maths/biquaternion-description-length-and-prefix-codes.html">Biquaternion Description Length and Prefix Codes</a>
-<!-- the Peirce binary alphabet; Kraft's inequality and the source-coding theorem; diagonal-state coding; finite-model MDL and redundancy; Kolmogorov complexity as a general invariant. -->
+<!-- the Peirce binary alphabet; Kraft's inequality and the source-coding theorem; diagonal-state coding; finite-model MDL and redundancy; Kolmogorov complexity. -->
 
 <a href="articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>
-<!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; state-valued channels and the Holevo capacity bound. -->
+<!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; binary symmetric channel capacity; state-valued channels and the Holevo bound. -->
 
 <a href="articles_maths/biquaternion-method-of-types-and-the-counting-of-errors.html">Biquaternion Method of Types and the Counting of Errors</a>
-<!-- type classes and their binomial/multinomial counts; exponential type probabilities; finite-$n$ Sanov form; multiple error classes and the ternary entropy; the commuting-measurement scope. -->
+<!-- type classes and binomial/multinomial counts; exponential type probabilities; finite-$n$ Sanov form; multiple error classes and the ternary entropy. -->
 
 <a href="articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html">Biquaternion Shearer’s Inequality and the Entropy Method</a>
-<!-- Shearer's inequality for covering families; the Peirce measurement-record realization; Kahn's independent-set bound via the entropy method; comparison with strong subadditivity. -->
+<!-- Shearer's inequality for covering families; the Peirce measurement-record realization; Kahn's independent-set bound; comparison with strong subadditivity. -->
 
 <a href="articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
-<!-- coordinate lattices for $\mathbb{B}\cong\mathbb{C}^4$; congruence modulo $2^q$; dyadic rounding and packing estimates; bit loss and the congruence fraction $\beta=b/(b+q)$; scope as coordinate accounting, not entanglement entropy. -->
-
-##### Instances
-
-<a href="articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
-<!-- the general-theory instance article: the biquaternion algebra as M_2(C), the sector Herm_2(C), the trace 2 Sc, the states; the whole series above specialises it. -->
+<!-- coordinate lattices for $\mathbb{B}\cong\mathbb{C}^4$; congruence modulo $2^q$; dyadic rounding and packing; bit loss and the congruence fraction; scope as coordinate accounting. -->
 
 #### Material Theory on Biquaternions
 
 <a href="articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>
-<!-- lead: the anti-Hermitian slice $\mathbb{B}_\Phi=\{ip_0e_t+\vec p\}$; the real form and its basis; the decomposition and the central $i$; the commutator and $\mathfrak{u}(2)$; the four forms and their inertias; the null cone and the four strata; the congruence group; the conventions and the scope of the series. -->
+<!-- lead: the anti-Hermitian slice $\mathbb{B}_\Phi$; the decomposition and the central $i$; the commutator and $\mathfrak{u}(2)$; the four forms and their inertias; the null cone and the four strata; the congruence group; the scope of the series. -->
 
-<a href="articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations and the Lie Algebra in the Material Sector</a>
-<!-- $X=ip_0e_t+\vec p$; the four conjugations as sign patterns; the blocks $A_2\oplus B_1$; the plain and quaternionic products; the commutator and anticommutator; the derived algebra; the four strata and the scaled idempotents on the null cone; the intersections with the six remarkable subspaces. -->
+##### The Material Sector
+
+<a href="articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a>
+<!-- the element, the four conjugations as sign patterns, the six remarkable subspaces, the product split, the commutator $\mathfrak u(2)$, the adjoint action, weights and carriers, the four strata and the scaled idempotents. -->
+
+##### Forms and Signatures
 
 <a href="articles_maths/material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
-<!-- the restriction of the four forms to $\mathbb{B}_\Phi$: $H$, $P=-H$, $N$ and $-N$; Gram matrices and inertias; null sets; polarizations; the identities $H\pm N$; multiplicativity of $N$ against definiteness of $H$; invariance under the congruence and unitary subgroups. -->
+<!-- the restriction of the four forms to $\mathbb{B}_\Phi$: $H$, $P=-H$, $N$ and $-N$; Gram matrices and inertias; null sets; polarizations; the identities $H\pm N$. -->
 
-<a href="articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map and the Level Sets of $N$ in the Material Sector</a>
-<!-- $X^2=-(p_0^2+\lvert\vec p\rvert^2)e_t+2ip_0\vec p$; the image in $\mathbb{B}_\Psi$; fibres and differential; the singular set; the two-sheeted hyperboloids $N<0$, the cone $N=0$, the one-sheeted hyperboloids $N>0$; the chart $(H,N)$. -->
+##### Regularity and Radiality
+
+<a href="articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector</a>
+<!-- the squaring map into $\mathbb{B}_\Psi$, image, fibres and singular set; the level sets of $N$; the chart $(H,N)$; the double cone, its link, homotopy type and complement. -->
 
 <a href="articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
-<!-- the predicates $N$ and $B^2=\lvert\vec p\rvert^2$; the four cells and their dimensions and components; the boundaries; the map $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$; the lightlike idempotent formula; comparison with the informational strata. -->
+<!-- the predicates $N$ and $B^2$; the four cells, dimensions and components; boundaries; the map by the central $i$; the idempotent bridge; the detailed spectrum, orbits and boundaries of each cell. -->
+
+##### Congruence and Orbits
 
 <a href="articles_maths/material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
-<!-- one-sided multiplications leave the slice; the congruence $\mathrm{Sd}_Q(X)=QXQ^*$; the condition $\lvert N(Q)\rvert=1$; preservation of $N$; the unitary subgroup preserving $H$; the orbit decomposition of the strata; the orthogonal group of $N$ and the material versors. -->
+<!-- one-sided multiplications; the congruence $\mathrm{Sd}_Q(X)=QXQ^*$; preservation of $N$; the unitary subgroup; the orbit decomposition of the strata; the orthogonal group of $N$. -->
 
 <a href="articles_maths/material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>
-<!-- the carriers and their closures; the spin-one carrier $\mathfrak{k}$; the spectrum $\{+1,-1,0\}$; the ambient zero-divisor cone and its two strata; the slice meets only the idempotent-type part; every non-zero lightlike element is an imaginary multiple of a pure Hermitian idempotent; annihilators. -->
+<!-- the carriers and their closures; the spin-one carrier; the spectrum $\{+1,-1,0\}$; the zero-divisor cone; every non-zero lightlike element is an imaginary multiple of a rank-one Hermitian idempotent; annihilators. -->
+
+##### Analysis on a Material Sector
 
 <a href="articles_maths/material-theory-derivative-regularity-and-the-dalembertian.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>
-<!-- the gradient $\tilde\nabla_\Phi$; the regularity pair; harmonicity and real-analyticity of regular functions; the d'Alembertian $\Box_\Phi$ and its inertia on the four real slices; the symbol; the determinant $N$; the characteristic set as the null cone. -->
+<!-- the gradient $\tilde\nabla_\Phi$; the regularity pair; harmonicity and real-analyticity; the d'Alembertian and its inertia on the slices; the symbol; the determinant $N$; the characteristic set as the null cone. -->
 
 <a href="articles_maths/material-theory-fourier-transform-and-plancherel.html">The Fourier Transform and Plancherel in the Material Sector</a>
-<!-- the scalar-kernel Fourier transform on the material coordinates; the three kernel placements; the roots and the converse; the symbol of the wave operator and its singular set; the degenerate set $Z$; the positive form and the Plancherel identity; the Moore–Penrose and Drazin inverses of a singular multiplier. -->
+<!-- the scalar-kernel Fourier transform on the material coordinates; the three kernel placements; the roots and the converse; the symbol of the wave operator and its singular set; Plancherel. -->
 
 <a href="articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
-<!-- alternating forms on the real slice; the exterior square and the $3+3$ split; the commutator as the vector-valued $2$-form $\frac12[X,Y]=\vec p\times\vec q$; nondegenerate forms and the Pfaffian; the complex exterior square and the Klein quadric; the spinor case $\Lambda^2\mathbb C^2$; constant Poisson brackets. -->
-<a href="articles_maths/material-theory-regular-radial-stratum.html">The Regular Radial Stratum in the Material Sector</a>
-<!-- the open dense cell $N\neq0,\ \vec p\neq0$; three components; the level sets $N=-m^2$ and $N=s^2$; the chart $(H,N)$; the spectrum and the inverse. -->
+<!-- alternating forms on the real slice; the exterior square and the $3+3$ split; the commutator as the vector-valued $2$-form; nondegenerate forms and the Pfaffian; the complex exterior square and the Klein quadric. -->
 
-<a href="articles_maths/material-theory-regular-non-radial-stratum.html">The Regular Non-Radial Stratum in the Material Sector</a>
-<!-- the punctured line $i\mathbb{R}^{\times}e_t$; $N=-p_0^2$, $B^2=0$; two half-lines; the double eigenvalue $ip_0$; the congruence orbit. -->
+#### The Two Sectors on Biquaternions
 
-<a href="articles_maths/material-theory-non-regular-radial-stratum.html">The Non-Regular Radial Stratum in the Material Sector</a>
-<!-- the cone minus the apex; the two sheets $\mathbb{R}_{>0}\times S^2$; the idempotent form $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$; annihilators; rank one. -->
-
-<a href="articles_maths/material-theory-non-regular-non-radial-stratum.html">The Non-Regular Non-Radial Stratum in the Material Sector</a>
-<!-- the apex $\{0\}$; the unique nilpotent element; the intersection of the two walls; the singular point of the cone. -->
-
-<a href="articles_maths/material-theory-topology-of-the-null-cone.html">The Topology of the Null Cone in the Material Sector</a>
-<!-- the double cone and its link as two two-spheres; the homotopy type $S^2\sqcup S^2$; the three components of the complement; the singular apex. -->
-
-<a href="articles_maths/material-theory-representations-and-the-adjoint-action.html">Representations, Weights and the Adjoint Action of the Material Lie Algebra</a>
-<!-- $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$; the adjoint action $[X,Y]=2\vec p\times\vec q$; the weights $+1,-1,0$; the spin-one carrier. -->
-#### Informational-Material Synthesis on Biquaternions
-
-<a href="articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations</a>
+<a href="articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>
 <!-- lead: the pair $\mathbb B_\Psi,\mathbb B_\Phi$ inside $\mathbb B$; the exchange $J=L_{ie_t}$; forms, spectra, invariants, group actions, null cones and maps between the sectors; no physics. -->
 
-<a href="articles_maths/synthesis-the-sector-exchange-by-the-central-i.html">The Sector Exchange by the Central $i$</a>
-<!-- $J(X)=iX$; $J^2=-\mathrm{id}$; the exchange of the sectors; $(JX)^*=-JX^*$; the coordinate dictionary; $H$ and $\mathrm{Kr}$ preserved, $P$ and $N$ negated. -->
+##### Forms and Norms Compared
 
 <a href="articles_maths/synthesis-the-forms-and-norms-of-the-two-sectors.html">The Forms and Norms of the Two Sectors Compared</a>
 <!-- the restriction table of $P,N,H,\mathrm{Kr}$; $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$; $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$; inertias, null cones and the positive cone. -->
 
-<a href="articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>
-<!-- the characteristic quadratic and roots; real spectrum on $\mathbb B_\Psi$, purely imaginary on $\mathbb B_\Phi$; $2\,\mathrm{Sc}$ and $N$ as sum and product; Cayley–Hamilton. -->
+##### Spectrum, Invariants and the One Identity
 
-<a href="articles_maths/synthesis-one-identity-and-four-sector-invariants.html">One Identity and Four Sector Invariants</a>
-<!-- $UU^*=e_t$; $\mathrm{Ad}_U$ fixes $2\,\mathrm{Sc}$ and $N$; four sector readings; proof from cyclicity and multiplicativity; conservation named as invariance under the action. -->
+<a href="articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>
+<!-- the characteristic quadratic and roots; real spectrum on $\mathbb B_\Psi$, purely imaginary on $\mathbb B_\Phi$; discriminant; $2\,\mathrm{Sc}$ and $N$ as sum and product; the one identity and the four sector invariants. -->
+
+##### Similarity and Congruence
 
 <a href="articles_maths/synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>
-<!-- $\mathrm{Ad}_U$ against $\mathrm{Sd}_Q$; $N(\mathrm{Sd}_Q X)=\lvert N(Q)\rvert^2N(X)$; the intersection $U^*=U^{-1}$; functions preserved; orbits and the null-parameter degeneration. -->
+<!-- $\mathrm{Ad}_U$ against $\mathrm{Sd}_Q$; $N(\mathrm{Sd}_Q X)=|N(Q)|^2N(X)$; the intersection $U^*=U^{-1}$; functions preserved; orbits and the null-parameter degeneration. -->
+
+##### Cones, Idempotents and Squaring
 
 <a href="articles_maths/synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
 <!-- the material null cone as $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$; the squaring map into $\mathbb B_\Psi$; $N(X^2)=N(X)^2$; image, fibres, critical set and the two maps compared. -->
 
+##### Transfer and Limits
+
 <a href="articles_maths/synthesis-what-transfers-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
 <!-- the closing classification: identities transferring verbatim, signs reversed, structures present on one sector only, and statements that do not transfer. -->
 
+##### Instances and Examples
+
 <a href="articles_maths/synthesis-examples-and-computed-tables.html">Examples and Computed Tables for the Two Sectors</a>
 <!-- six representative elements; tables of $P,N,H,\mathrm{Kr}$ and of the spectrum; the exchange, the square and a congruence check. -->
+
 <div id="matrix-algebras-c"></div>
 
 ## The Matrix Algebras $M_n(\mathbb{C})$

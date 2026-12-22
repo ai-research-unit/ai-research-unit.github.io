@@ -11,7 +11,7 @@ The two sectors meet at their null cones. The central $i$ carries one cone to th
 | the topology of the zero-divisor cone | [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html) |
 | the carriers and the zero-divisor cone | [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html) |
 | the four strata | [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html) |
-| the squaring map and its fibres | [The Squaring Map and the Level Sets of $N$ in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html) |
+| the squaring map and its fibres | [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html) |
 | the characteristic quadratic | [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
 | the four forms | [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) |
 
@@ -83,6 +83,32 @@ $$
 
 This is the negative of the positive cone $C=\{q_t\ge\lvert\vec q'\rvert\}$ of $\mathbb{B}_\Psi$; its boundary is the past sheet $\{q_t\le0,\ N=0\}$ of the null cone, and its apex is $0$.
 
+## The Informational Cone and the Same Idempotents
+
+The informational null cone has the parallel description
+$$
+\mathcal{N}_\Psi=\{2q_t\,\tilde\Pi(\vec n):q_t\in\mathbb{R}^{\times},\ \vec n\in S^2\},
+\qquad
+\tilde\Pi(\vec n)=\tfrac12(e_t+i\vec n),
+$$
+where $\tilde\Pi(\vec n)$ is the rank-one Hermitian idempotent of the opposite orientation. Indeed $2q_t\tilde\Pi(\vec n)=q_te_t+iq_t\vec n$, which is a Hermitian element with $q_t^2=|\vec q'|^2$. The two parametrisations are exchanged by the central $i$:
+$$
+i\bigl(2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)\bigr)
+=2(-q'_t)\tilde\Pi(-\vec n)
+=-2q'_t\tilde\Pi_{\mathrm{id},--}(\vec n),
+$$
+a real multiple of a rank-one idempotent, while the squaring map sends $2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)$ to zero. Thus the material null cone consists of imaginary nonzero multiples of rank-one Hermitian idempotents, and the informational null cone consists of real nonzero multiples of the same idempotents.
+
+## All Rank-One Idempotents
+
+Every rank-one Hermitian idempotent of $\mathbb B_\Psi$ has the form $\tilde\Pi(\vec n)=\tfrac12(e_t+i\vec n)$ with $\vec n\in S^2$ (up to the orientation sign, which is the choice of $\vec n\mapsto-\vec n$). In the matrix model $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ these are exactly the rank-one orthogonal projectors: an idempotent $P=P^2=P^{*}$ has trace $0,1$ or $2$; trace $2$ gives $P=e_t$, trace $0$ gives $P=0$, and trace $1$ means $2\,\mathrm{Sc}(P)=1$, so the scalar part is $1/2$, and $\det(P)=0$ means $N(P)=1/4-|\vec p|^2=0$, hence $|\vec p|=1/2$. Writing $\vec n=2\vec p$ gives $|\vec n|=1$ and $P=\tfrac12(e_t+i\vec n)$. The converse is a direct square: $(e_t+i\vec n)^2=e_t+2i\vec n+(i\vec n)^2=2(e_t+i\vec n)$ since $(i\vec n)^2=-e_t$ for $|\vec n|=1$. Thus the rank-one idempotents form a two-sphere, and the cone over it is the null cone.
+
+This also explains the two sheets. The parameter $q'_t$ in the material parametrisation is the coefficient of $ie_t$; the sign of $q'_t$ selects the sheet. The map $\vec n\mapsto-\vec n$ exchanges the two orientations of the rank-one idempotent but does not change $q'_t$; the two signs of $q'_t$ exchange the two components of the punctured cone. The closure adds only the apex, since the map $(q'_t,\vec n)\mapsto 2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)$ extends continuously to $q'_t=0$ with value $0$.
+
+## The Topology of the Two Cones
+
+Each punctured null cone is homeomorphic to $\mathbb R^{\times}\times S^2$, hence has two connected components, each homotopy equivalent to $S^2$. The closure in the ambient four-dimensional space adds the apex and is homeomorphic to the cone $(C(S^2)\sqcup C(S^2))/(\text{two apexes identified})$, the double cone. The complement has three components: the positive cone, the negative cone and the exterior region of the indefinite form; in the material sector the corresponding regions are the two sign components of $N$ and the cone exterior. The topology of the ambient zero-divisor cone is in [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), and the slice meets only the idempotent-type part, not the pure-nilpotent part of the ambient cone.
+
 ## Fibres and the Singular Set
 
 For $S=-ae_t+i\vec b$ in the image:
@@ -130,6 +156,6 @@ The material null cone is exactly the set $\{2iq'_t\tilde\Pi_{\mathrm{id},--}(\v
 ## Further Reading
 
 - [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html). The cone parametrization and annihilators.
-- [The Squaring Map and the Level Sets of $N$ in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The image, fibres and differential.
+- [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The image, fibres and differential.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html). The topology of the ambient cone.
 - [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The strata and the idempotent identity.

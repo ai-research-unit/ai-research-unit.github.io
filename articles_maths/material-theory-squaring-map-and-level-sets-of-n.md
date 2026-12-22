@@ -1,10 +1,12 @@
-# __The Squaring Map and the Level Sets of $N$ in the Material Sector__
+# __The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector__
 
 ## Introduction
 
-The squaring map $\tilde Q\mapsto \tilde Q^2$ sends the material slice into the informational slice, and the quaternionic norm $N$ is multiplicative, so the image and the level sets can be computed exactly. This article gives the square of a material element, the image cone in $\mathbb{B}_\Psi$, the fibres, the differential and the singular set of the squaring map, the level sets of $N$ (the two-sheeted hyperboloids, the cone and the one-sheeted hyperboloid), and the pair $(H,N)$ as the two invariants of a material element.
+The squaring map $\tilde Q\mapsto \tilde Q^2$ sends the material slice into the informational slice, and the quaternionic norm $N$ is multiplicative, so the image and the level sets can be computed exactly. This article gives the square of a material element, the image cone in $\mathbb{B}_\Psi$, the fibres, the differential and the singular set of the squaring map, the level sets of $N$ (the two-sheeted hyperboloids, the cone and the one-sheeted hyperboloid), the pair $(H,N)$ as the two invariants of a material element, and then the topology of the zero level set: the double cone minus the apex, its link, its homotopy type, its homology and the components of its complement.
 
-The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
+The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The topology of the cone uses [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html) and [The Topology of the P-Null Cone of the Quaternion Algebra](the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html); the level sets use [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). The original squaring and topology articles are merged here.
+
+## The Source Table
 
 ## The Source Table
 
@@ -93,23 +95,56 @@ q'_t{}^2=\frac{H-N}{2},\qquad |\vec q|^2=\frac{H+N}{2},
 $$
 so on the regular radial stratum with $q'_t\neq0$ the level sets of $(H,N)$ are two copies of the two-sphere of fixed $|\vec q|$, one for each sign of $q'_t$; the map $(q'_t,\vec q)\mapsto(H,N,\vec n,\operatorname{sgn}q'_t)$, with $\vec n=\vec q/|\vec q|$, is a diffeomorphism from each half $q'_t>0$ and $q'_t<0$ of the regular radial stratum onto its image, and $q'_t=0$ is a single two-sphere over $H=N>0$.
 
+## The Cone Minus the Apex
+
+Write $\tilde Q=iq'_te_t+\vec q$. On $\mathcal{N}_\Phi$ one has $q'_t{}^2=|\vec q|^2$. The map
+$$
+S^2\times\mathbb{R}_{>0}\times\{\pm1\}\longrightarrow\mathcal{N}_\Phi,
+\qquad
+(\vec n,\lambda,\epsilon)\longmapsto\lambda\bigl(i\epsilon e_t+\vec n\bigr)
+$$
+is a homeomorphism. The inverse sends $\tilde Q$ with $\vec q\neq0$ to $(\vec q/|\vec q|,\ |q'_t|,\ \operatorname{sgn}q'_t)$. The two signs of $\epsilon$ give the future sheet $q'_t>0$ and the past sheet $q'_t<0$; they meet only at the apex.
+
+## The Link
+
+The link of the cone is its intersection with the Euclidean unit sphere $S^3$:
+$$
+L=\mathcal{N}_\Phi\cap S^3
+=\bigl\{\tfrac1{\sqrt2}(ie_t+\vec n):\vec n\in S^2\bigr\}
+\;\sqcup\;
+\bigl\{-\tfrac1{\sqrt2}(ie_t+\vec n):\vec n\in S^2\bigr\}.
+$$
+The link is two disjoint two-spheres exchanged by the antipodal map of $S^3$. The closed cone $\mathcal{N}_\Phi\cup\{0\}$ is the cone on its link, so the punctured cone $\mathcal{N}_\Phi$ is homeomorphic to $\mathbb{R}_{>0}\times L$; the apex is the unique point where the two components of the link collapse together.
+
+## Homotopy and Homology
+
+The closed cone $\mathcal{N}_\Phi\cup\{0\}$ is contractible by the radial homotopy $\tilde Q\mapsto(1-s)\tilde Q$. The punctured cone $\mathcal{N}_\Phi$ has the homotopy type of $S^2\sqcup S^2$; its reduced homology is $\mathbb{Z}^2$ in degree $2$ and zero elsewhere, and $\pi_0$ is a two-point set, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the only singular point: the gradient of $N$ is $(-2q'_t,2\vec q)$, which vanishes at $0$ only on the cone.
+
+## The Complement
+
+The complement of the closed cone, $\mathbb{B}_\Phi\setminus(\mathcal{N}_\Phi\cup\{0\})$, is the set $N\neq0$. Since $N=-q'_t{}^2+|\vec q|^2$, it has three connected components: the spacelike region $N>0$ (connected), and the two timelike regions $N<0$ with $q'_t>0$ and $q'_t<0$. The slice punctured at the apex, $\mathbb{B}_\Phi\setminus\{0\}$, is connected, since the two null sheets can be passed around through the spacelike region.
+
 ## Limits
 
-The article treats the squaring map and the level sets as algebraic objects of the material slice. It does not iterate the map (the quadratic-map dynamics belongs to the Julia-set articles cited above), it does not use the physical reading of the hyperboloids, and it does not use a state or an entropy. The statement that the image of the squaring map is a cone in $\mathbb{B}_\Psi$ is a statement about the two slices; it is not a claim about a positive cone in $\mathbb{B}_\Phi$, of which there is none.
+The article treats the squaring map, the level sets and the topology as algebraic objects of the material slice. It does not iterate the map (the quadratic-map dynamics belongs to the Julia-set articles cited above), it does not use the physical reading of the hyperboloids, and it does not use a state or an entropy. The statement that the image of the squaring map is a cone in $\mathbb{B}_\Psi$ is a statement about the two slices; it is not a claim about a positive cone in $\mathbb{B}_\Phi$, of which there is none. The topology is that of the real slice as a subset of $\mathbb{R}^4$ with the Euclidean metric; no Lorentzian metric, no physical time and no causal interpretation is used. The words future, past and spacelike are names of the signs of $q'_t$ and $N$.
 
 ## Summary
 
 For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q$ lies in $\mathbb{B}_\Psi$, and $N(\tilde Q^2)=N(\tilde Q)^2$. The image of the squaring map is the cone $\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ N(\tilde Q_\Psi)\ge0\}$. The differential has determinant $-16N(\tilde Q)q'_t{}^2$, so the critical set is the null cone together with the vector carrier. The level sets of $N$ are the two-sheeted hyperboloids ($N<0$), the double cone ($N=0$) and the one-sheeted hyperboloid ($N>0$), and $H,N$ recover $q'_t{}^2$ and $|\vec q|^2$.
 
+The material null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone in $\mathbb{R}^4$. It is $S^2\times\mathbb{R}_{>0}\times\{\pm1\}$, its link is two disjoint two-spheres, and it has the homotopy type of $S^2\sqcup S^2$, with reduced homology $\mathbb{Z}^2$ in degree $2$, $\pi_0$ two points, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the unique singular point and is the unique nilpotent element of the slice; the complement of the closed cone has three components, and the slice punctured at the apex is connected.
+
 ## Summary of Notation
 
 | symbol | meaning |
-| --- | --- |
+|---|---|
 | $\tilde Q=iq'_te_t+\vec q$ | material element |
 | $\tilde Q^2=q_te_t+i\vec q'$ | its square in $\mathbb{B}_\Psi$, with $q_t=-(q'_t{}^2+|\vec q|^2)$ and $\vec q'=2q'_t\vec q$ |
 | $\mathfrak{k}$ | the vector carrier $\{q'_t=0\}=\mathbb{R}^3$ |
-| $\mathcal{N}_\Phi$ | the null cone $\{N=0\}\setminus\{0\}$ |
-| $(H,N)$ | the two invariants $q'_t{}^2+\lvert\vec q\rvert^2$ and $-q'_t{}^2+\lvert\vec q\rvert^2$ |
+| $\mathcal{N}_\Phi$ | the punctured null cone $\{N=0\}\setminus\{0\}$ |
+| $(H,N)$ | the two invariants $q'_t{}^2+|\vec q|^2$ and $-q'_t{}^2+|\vec q|^2$ |
+| $L$ | the link $\mathcal{N}_\Phi\cap S^3$ |
+| $S^2$ | the direction sphere of $\vec q$ |
 
 ## Further Reading
 
@@ -118,3 +153,6 @@ For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec
 - [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). The norm and its level sets.
 - [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html). The forms and the identities $H\pm N$.
 - [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html). The carrier $\mathfrak{k}$ and the cone.
+- [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html). The ambient cone and its link.
+- [The Topology of the P-Null Cone of the Quaternion Algebra](the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html). The quaternion analogue.
+- [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The four strata and the apex.

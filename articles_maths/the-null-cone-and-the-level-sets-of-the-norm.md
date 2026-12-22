@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The zero set of the norm $N$ on a material sector is the null cone; the other level sets $N(x)=c$ are the hyperboloids of the indefinite quadratic form. This article describes the level sets and the cone for a non-degenerate quadratic form of signature $(p,q)$, their dimensions, their component counts, their link at the apex and their singular locus. It is the general form of the biquaternion article [The Squaring Map and the Level Sets of $N$ in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html), with the coordinate geometry replaced by the orthogonal normal form of $N$. The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
+The zero set of the norm $N$ on a material sector is the null cone; the other level sets $N(x)=c$ are the hyperboloids of the indefinite quadratic form. This article describes the level sets and the cone for a non-degenerate quadratic form of signature $(p,q)$, their dimensions, their component counts, their link at the apex and their singular locus. It is the general form of the biquaternion article [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html), with the coordinate geometry replaced by the orthogonal normal form of $N$. The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
 
 **Conventions.** $V=A^{-}$ is the material sector of $(A,\sigma)$, of dimension $m$, and $N$ is a non-degenerate quadratic form on $V$. The null cone is
 $$
@@ -73,5 +73,5 @@ For a non-degenerate quadratic form of signature $(p,q)$ on the material sector,
 
 - [The Signature and the Orthogonal Decomposition](the-signature-and-the-orthogonal-decomposition.html). Sylvester inertia and the normal form.
 - [The Topology of the Null Cone](the-topology-of-the-null-cone.html). The topology of the cone and its complement.
-- [The Squaring Map and the Level Sets of $N$ in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The biquaternion instance.
+- [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The biquaternion instance.
 - [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). The non-regular locus in the four-strata partition.

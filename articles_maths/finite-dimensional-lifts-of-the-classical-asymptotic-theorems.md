@@ -32,5 +32,5 @@ The nine classical asymptotic articles and their finite-dimensional lifts are al
 ## Further Reading
 
 - [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html). The finite-dimensional lead.
-- [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The instance and the pointer to the twenty-article series.
+- [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The instance and the pointer to the nineteen-article series.
 - [Entropy Rates and Tensor Powers on an Informational Sector](entropy-rates-and-tensor-powers-on-an-informational-sector.html). The ninth row.

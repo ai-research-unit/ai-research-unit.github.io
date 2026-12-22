@@ -85,4 +85,4 @@ For a non-degenerate $N$ of signature $(p,q)$, the null cone is $\{0\}$ if $p=0$
 - [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html). Transitivity on the cone and hyperboloids.
 - [The Biquaternion Material Sector](the-biquaternion-material-sector.html). The Lorentzian instance.
 - [The Carriers and the Zero-Divisor Cone](the-carriers-and-the-zero-divisor-cone.html). The non-quadratic matrix cone.
-- [Material Theory: The Topology of the Null Cone](material-theory-topology-of-the-null-cone.html). The biquaternion detailed topology.
+- [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The biquaternion detailed topology.

@@ -67,4 +67,4 @@ The parameter $\beta$ is the width of the KMS strip and the circumference of the
 - Masamichi Takesaki, *Theory of Operator Algebras II* (Springer, 2003).
 - Sergiu Stratila, *Modular Theory in Operator Algebras* (Abacus Press, 1981).
 - Alain Connes, *Noncommutative Geometry* (Academic Press, 1994).
-- [Biquaternion Temperature as a Period and Thermal Time](biquaternion-temperature-as-a-period-and-thermal-time.html). The lift to the finite-dimensional biquaternion modular flow, where the period parameter is the inverse temperature.
+- [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). The lift to the finite-dimensional biquaternion modular flow, where the period parameter is the inverse temperature.

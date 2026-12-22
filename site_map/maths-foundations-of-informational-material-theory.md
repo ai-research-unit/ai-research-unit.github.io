@@ -6,6 +6,8 @@
 
 ### The Common Object
 
+<a href="../articles_maths/the-common-object-of-the-informational-and-material-theories.html">The Common Object of the Informational and Material Theories</a>
+
 <a href="../articles_maths/the-space-and-the-adjoint-involution.html">The Space and the Adjoint Involution</a>
 
 <a href="../articles_maths/the-forms-the-trace-and-the-positive-cone.html">The Forms, the Trace and the Positive Cone</a>
@@ -26,8 +28,12 @@
 
 <a href="../articles_maths/the-exchange-between-the-two-sectors.html">The Exchange Between the Two Sectors</a>
 
+<a href="../articles_maths/the-two-sectors-of-a-general-algebra-and-the-exchange.html">The Two Sectors of a General Algebra and the Exchange</a>
+
 <a href="../articles_maths/the-orthogonality-of-the-two-sectors.html">The Orthogonality of the Two Sectors</a>
 
 ### Classification of the Finite-Dimensional Cases
 
 <a href="../articles_maths/the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html">The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory</a>
+
+<a href="../articles_maths/classification-of-the-finite-dimensional-cases.html">Classification of the Finite-Dimensional Cases</a>

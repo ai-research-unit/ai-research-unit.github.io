@@ -1,8 +1,12 @@
-# __The Spectrum and the Symmetric Functions on the Two Sectors__
+# __The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors__
 
 ## Introduction
 
-For every element $\tilde Q$ of the biquaternion algebra the spectrum is the root set of one quadratic polynomial. Its two coefficients are the scalar part and the quaternionic norm. This article compares the polynomial and its roots on the Hermitian and anti-Hermitian sectors; the sectors differ in whether the root set lies on the real or the imaginary axis.
+For every element $\tilde Q$ of the biquaternion algebra the spectrum is the root set of one quadratic polynomial. Its two coefficients are the scalar part and the quaternionic norm. This article compares the polynomial and its roots on the Hermitian and anti-Hermitian sectors, and then states the one algebraic identity — invariance of the scalar part and the quaternionic norm under a $*$-unitary similarity — and its four sector readings. The sectors differ in whether the root set lies on the real or the imaginary axis, and the one identity fixes the same two functions on both sectors.
+
+The article merges the spectrum article and the one-identity article. The identity is proved in the pure algebra; the word *conservation* is used only as the name of the pattern "fixed by a named group action", and no physical conservation law is proved.
+
+## The Source Table
 
 ## The Source Table
 
@@ -75,27 +79,90 @@ $$
 
 on the whole algebra and on each sector. It is the algebraic source of the two spectral functions.
 
+## The Discriminant
+
+The characteristic quadratic $p_Q(\eta)=\eta^2-2Q_t\eta+N(\tilde Q)$ has discriminant
+$$
+\Delta=p_Q=4Q_t^2-4N(\tilde Q)=4(Q_t^2-N(\tilde Q))=-4B^2.
+$$
+On $\mathbb{B}_\Psi$, where $Q_t=q_t$ and $B^2=-|\vec q'|^2$, this is $\Delta=4|\vec q'|^2\ge0$; on $\mathbb{B}_\Phi$, where $Q_t=iq'_t$ and $B^2=|\vec q|^2$, it is $\Delta=-4|\vec q|^2\le0$. The discriminant vanishes exactly on the double-root locus: the imaginary scalar line $\vec q'=0$ on $\mathbb{B}_\Psi$ and the real scalar line $\vec q=0$ on $\mathbb{B}_\Phi$. On $\mathbb{B}_\Psi$ the sign of $\Delta$ is non-negative and the roots are real; on $\mathbb{B}_\Phi$ it is non-positive and the roots are purely imaginary. This is the discriminant of [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html), computed in the biquaternion coordinates.
+
+## The One Identity
+
+Let $\tilde U\in\mathbb{B}$ satisfy $\tilde U\tilde U^{*}=e_t$. Since $\mathbb{B}$ is finite-dimensional, a right inverse is a two-sided inverse: $\tilde U^{*}\tilde U=e_t$. For every $\tilde Q_1\in\mathbb{B}$,
+
+$$
+2\,\mathrm{Sc}(\tilde U\tilde Q_1\tilde U^{*})=2\,\mathrm{Sc}(\tilde Q_1),
+\qquad
+N(\tilde U\tilde Q_1\tilde U^{*})=N(\tilde Q_1).
+$$
+
+**Proof of the first identity.** The scalar part is cyclic, $\mathrm{Sc}(AB)=\mathrm{Sc}(BA)$, and $\tilde U^{*}\tilde U=e_t$:
+
+$$
+2\,\mathrm{Sc}(\tilde U\tilde Q_1\tilde U^{*})
+=2\,\mathrm{Sc}(\tilde Q_1\tilde U^{*}\tilde U)
+=2\,\mathrm{Sc}(\tilde Q_1).
+$$
+
+**Proof of the second identity.** The quaternionic norm is multiplicative, $N(AB)=N(A)N(B)$, and $N(\tilde U^{*})=\overline{N(\tilde U)}$. From $\tilde U\tilde U^{*}=e_t$ we get $\lvert N(\tilde U)\rvert^2=1$, hence
+
+$$
+N(\tilde U\tilde Q_1\tilde U^{*})=N(\tilde U)N(\tilde Q_1)N(\tilde U^{*})=N(\tilde Q_1).
+$$
+
+The map $\mathrm{Ad}_{\tilde U}(\tilde Q_1)=\tilde U\tilde Q_1\tilde U^{*}$ is a $*$-automorphism and a similarity. It preserves the star and therefore both sectors; it also preserves the spectrum, and hence its sum and product.
+
+### The Four Sector Readings
+
+The identity gives two functions on each of the two sectors:
+
+| sector | function | pure-mathematics reading |
+|---|---|---|
+| $\mathbb{B}_\Psi$ | $2\,\mathrm{Sc}$ | doubled scalar part; additive and fixed by $\mathrm{Ad}_{\tilde U}$ |
+| $\mathbb{B}_\Psi$ | $N$ | quaternionic norm; multiplicative and fixed by $\mathrm{Ad}_{\tilde U}$ |
+| $\mathbb{B}_\Phi$ | $2\,\mathrm{Sc}$ | doubled scalar part; its scalar coordinate is $iq'_t$ and is fixed by $\mathrm{Ad}_{\tilde U}$ |
+| $\mathbb{B}_\Phi$ | $N$ | quaternionic norm with inertia $(3,1)$, fixed by $\mathrm{Ad}_{\tilde U}$ |
+
+Equivalently, the one identity $\tilde U^{*}\tilde U=e_t$ fixes the two symmetric functions of the characteristic quadratic on both sectors. The word *conservation law* may be used for any one of these rows only after the group action $\mathrm{Ad}_{\tilde U}$ and the fixed function have been named. Nothing physical is asserted by the table.
+
+### The Relation to the Two Forms
+
+On $\mathbb{B}_\Psi$, $2\,\mathrm{Sc}$ is the scalar coordinate $q_t$ duplicated, and $N$ is the Lorentz quadratic $q_t^2-\lvert\vec q'\rvert^2$. On $\mathbb{B}_\Phi$, $2\,\mathrm{Sc}$ is $2iq'_t$ and $N$ is $-q'_t{}^2+\lvert\vec q\rvert^2$. The identity says that the same two algebraic functions — the additive scalar coordinate and the multiplicative norm — are the two invariant readings on each sector. The central $i$ exchanges the sectors and negates $N$ and the imaginary scalar coordinate, which is the sign relation of the exchange article.
+
+### The Group and Its Limits
+
+The condition $\tilde U\tilde U^{*}=e_t$ defines a group under multiplication. Its elements preserve both the star and the norm. The identity $\mathrm{Ad}_{\tilde U}$ preserves the four quantities above but does not preserve every function of the coordinates; it is a subfamily of the larger unit-norm congruence group treated in the similarity article.
+
 ## Limits
 
-The spectrum is the algebraic eigenvalue spectrum of a biquaternion. It is not a physical frequency, energy or mass; the article uses no physical interpretation and no probability measurement.
+The spectrum is the algebraic eigenvalue spectrum of a biquaternion. It is not a physical frequency, energy or mass; the article uses no physical interpretation and no probability measurement. The invariance statement is algebraic: it assumes no physical action, no dynamical law, no Noether theorem and no physical conservation law. "Conservation" is only a name for invariance under the named group $\{\tilde U:\tilde U\tilde U^{*}=e_t\}$. The identity $\mathrm{Ad}_{\tilde U}$ preserves the scalar part and the norm but not every function of the coordinates; it is a subfamily of the larger unit-norm congruence group.
 
 ## Summary
 
-On both sectors the characteristic quadratic is $\eta^2-2Q_t\eta+N(\tilde Q)=0$ with roots $\eta_\pm=Q_t\pm iB$, sum $2\,\mathrm{Sc}\,\tilde Q$ and product $N(\tilde Q)$. On $\mathbb{B}_\Psi$ the roots are real, $t\mp\lvert\vec q'\rvert$; on $\mathbb{B}_\Phi$ they are purely imaginary, $i(q'_t\pm\lvert\vec q\rvert)$. The double root locus is the scalar axis on $\mathbb{B}_\Psi$ and the scalar line on $\mathbb{B}_\Phi$; the zero eigenvalue locus is the respective null cone.
+On both sectors the characteristic quadratic is $\eta^2-2Q_t\eta+N(\tilde Q)=0$ with roots $\eta_\pm=Q_t\pm iB$, sum $2\,\mathrm{Sc}\,\tilde Q$ and product $N(\tilde Q)$, and discriminant $\Delta=-4B^2$, equal to $4|\vec q'|^2$ on $\mathbb{B}_\Psi$ and $-4|\vec q|^2$ on $\mathbb{B}_\Phi$. On $\mathbb{B}_\Psi$ the roots are real, $q_t\mp|\vec q'|$; on $\mathbb{B}_\Phi$ they are purely imaginary, $i(q'_t\pm|\vec q|)$. The double-root locus is the scalar axis on $\mathbb{B}_\Psi$ and the scalar line on $\mathbb{B}_\Phi$; the zero-eigenvalue locus is the respective null cone.
+
+For $\tilde U\tilde U^{*}=e_t$ in the finite-dimensional algebra $\mathbb{B}$, one has $\tilde U^{*}\tilde U=e_t$ and $\mathrm{Ad}_{\tilde U}(\tilde Q_1)=\tilde U\tilde Q_1\tilde U^{*}$ fixes $2\,\mathrm{Sc}\,\tilde Q_1$ and $N(\tilde Q_1)$ for every $\tilde Q_1$. On the two sectors this gives four invariant readings: the scalar coordinate and the norm on each sector. The statement is pure algebra; the physical interpretation is not part of this series.
 
 ## Summary of Notation
 
 | symbol | meaning |
-| --- | --- |
+|---|---|
 | $\tilde Q=Q_te_t+\vec Q$ | general element |
 | $B^2$ | $Q_x^2+Q_y^2+Q_z^2$ |
 | $p_Q(\eta)$ | characteristic quadratic |
+| $\Delta$ | discriminant $-4B^2$ |
 | $\eta_\pm$ | its two roots |
 | $N(\tilde Q)$ | quaternionic norm |
+| $\mathrm{Ad}_{\tilde U}$ | $\tilde Q_1\mapsto \tilde U\tilde Q_1\tilde U^{*}$ |
+| $\tilde U^{*}\tilde U=\tilde U\tilde U^{*}=e_t$ | $*$-unitarity |
 
 ## Further Reading
 
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html). The polynomial, roots and discriminant.
+- [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html). The discriminant and its signs.
 - [Comparison of Spectral Theory](comparison-of-spectral-theory.html). The comparison of spectral notions across the algebras.
 - [Comparison of Norms and Invertibility](comparison-of-norms-and-invertibility.html). The norm and its zero set.
-- [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html). The two sectors.
+- [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). Multiplicativity and level sets of $N$.
+- [Norm and Unitary Conventions](norm-and-unitary-conventions.html). The unitary group and its conventions.
+- [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html). The sectors on which the four readings live.

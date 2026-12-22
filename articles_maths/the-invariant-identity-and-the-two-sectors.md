@@ -6,7 +6,7 @@ For $u$ in the unitary group $U_\sigma=\{u\in A^{\times}:u\sigma(u)=1\}$ the sim
 $$
 \tau\bigl(ux\sigma(u)\bigr)=\tau(x)
 $$
-is a one-line consequence of cyclicity and $u\sigma(u)=1$. When a cyclic trace exists and restricts to both sectors, the single identity yields two invariants on each sector, the trace and the norm, hence four sector functions preserved by the same action. This article states and proves the identity, records the preservation of $N$, $H$ and $P$, reads the four restrictions on the sectors, and interprets the biquaternion case. The general congruence and similarity groups are [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html); the biquaternion instance is [One Identity and Four Sector Invariants](synthesis-one-identity-and-four-sector-invariants.html).
+is a one-line consequence of cyclicity and $u\sigma(u)=1$. When a cyclic trace exists and restricts to both sectors, the single identity yields two invariants on each sector, the trace and the norm, hence four sector functions preserved by the same action. This article states and proves the identity, records the preservation of $N$, $H$ and $P$, reads the four restrictions on the sectors, and interprets the biquaternion case. The general congruence and similarity groups are [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html); the biquaternion instance is [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html).
 
 **Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite. The involution group is
 $$
@@ -96,7 +96,7 @@ For $u\in U_\sigma$ the similarity $\mathrm{Ad}_u(x)=ux\sigma(u)$ is a $\sigma$-
 
 - [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html). The congruence action and its relation with the unitary group.
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The two sectors and the product split.
-- [One Identity and Four Sector Invariants](synthesis-one-identity-and-four-sector-invariants.html). The biquaternion instance.
+- [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html). The biquaternion instance.
 - [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html). The two group actions compared.
 - [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html). The reduced polynomial and its invariance.
 - [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). The invariance of the cone.

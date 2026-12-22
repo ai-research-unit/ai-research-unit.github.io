@@ -1,23 +1,21 @@
-# __Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations__
+# __The Two Sectors on Biquaternions: Comparison and Relations__
 
 ## Introduction
 
-This is the lead article of the Informational-Material Synthesis on Biquaternions series. It is the third series under the parent **Informational-Material Theory on Biquaternions**, after the [Informational Theory on Biquaternions](biquaternion-information-theory-states-entropy-and-relative-entropy.html) and the [Material Theory on Biquaternions](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The first treats the Hermitian sector $\mathbb{B}_\Psi$, the second the anti-Hermitian sector $\mathbb{B}_\Phi$. The synthesis treats the pair $(\mathbb{B}_\Psi,\mathbb{B}_\Phi)$ inside the single biquaternion algebra $\mathbb{B}$. The general theory of the pair $(A^{+},A^{-})$ of an algebra with involution is [Informational-Material Synthesis: The Two Sectors and Their Comparison](informational-material-synthesis-the-two-sectors-and-their-comparison.html); this series is its biquaternion instance.
+This is the lead article of the The Two Sectors on Biquaternions series. It is the third series under the parent **Informational-Material Theory on Biquaternions**, after the [Informational Theory on Biquaternions](biquaternion-information-theory-states-entropy-and-relative-entropy.html) and the [Material Theory on Biquaternions](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The parent lead is [Informational-Material Theory on Biquaternions: The Common Setting](informational-material-theory-on-biquaternions.html); the common object is [The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html); the exchange is in [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html). The first treats the Hermitian sector $\mathbb{B}_\Psi$, the second the anti-Hermitian sector $\mathbb{B}_\Phi$. The synthesis treats the pair $(\mathbb{B}_\Psi,\mathbb{B}_\Phi)$ inside the single biquaternion algebra $\mathbb{B}$. The general theory of the pair $(A^{+},A^{-})$ of an algebra with involution is [Informational-Material Synthesis: The Two Sectors and Their Comparison](informational-material-synthesis-the-two-sectors-and-their-comparison.html); this series is its biquaternion instance.
 
 The synthesis does not introduce a third slice. It compares the two existing sectors: the linear exchange by the central $i$, the restrictions and signs of the four forms, the shared spectral functions, the group actions that fix them, the two null cones, and the two maps that move between the sectors, $\tilde Q_1\mapsto i\tilde Q_1$ and $\tilde Q_1\mapsto \tilde Q_1^2$.
 
 **Boundary.** This is pure mathematics. It uses the algebra, its involutions, its products, forms and norms, its subsets and its group actions. It does not assume a physical energy, mass, time, dynamics, probability interpretation, state or entropy. When the word “conservation” occurs, it names invariance under a named group action and nothing more.
 
-**Order of the eight.** The series consists of this lead, six core comparison articles, a closing classification and an examples article:
+**Order of the six.** The series has seven articles: this lead and six comparison articles:
 
-1. [The Sector Exchange by the Central $i$](synthesis-the-sector-exchange-by-the-central-i.html)
-2. [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html)
-3. [The Spectrum and the Symmetric Functions on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html)
-4. [One Identity and Four Sector Invariants](synthesis-one-identity-and-four-sector-invariants.html)
-5. [Similarity and Congruence on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html)
-6. [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html)
-7. [What Transfers Between the Two Theories and What Does Not](synthesis-what-transfers-and-what-does-not.html)
-8. [Examples and Computed Tables for the Two Sectors](synthesis-examples-and-computed-tables.html)
+1. [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html)
+2. [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html)
+3. [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html)
+4. [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html)
+5. [What Transfers Between the Two Theories and What Does Not](synthesis-what-transfers-and-what-does-not.html)
+6. [Examples and Computed Tables for the Two Sectors](synthesis-examples-and-computed-tables.html)
 
 ## The Source Table
 
@@ -45,16 +43,37 @@ $$
 
 They are complementary real four-dimensional subspaces, $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$. The central $i$ maps one onto the other and satisfies $i^2=-\mathrm{id}$.
 
-## The Comparison Questions
+## The Common Data
 
-The six core articles answer six questions:
+The comparison uses only the common object of the pair: the real algebra $\mathbb{B}$, the involution ${}^{*}$, the decomposition $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$, the four forms $H,P,N,\mathrm{Kr}$ and their polarizations, the complex scalar part $\mathrm{Sc}$ and the matrix trace $2\,\mathrm{Sc}$, the positive cone $C$ of $\mathbb{B}_\Psi$, and the two maps $J$ and $\tilde Q\mapsto\tilde Q^2$. The six standing hypotheses of the common object — that the forms are non-degenerate, that $H$ is positive definite, that $N$ is multiplicative, that $H$ is compatible with the involution, that the trace is the matrix trace, and that the positive cone is the positive-semidefinite cone — hold at $\mathbb B\cong M_2(\mathbb C)$ and are verified in [The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html). No argument in the series uses a seventh hypothesis.
 
-1. What does multiplication by the central $i$ do to the two sectors, the star and the four forms?
-2. How do the four forms and their quadratic values restrict to each sector, and which signs appear?
-3. What are the spectrum and the two symmetric functions on each sector?
-4. Which functions are fixed by a $*$-unitary similarity, and how does one identity produce four sector invariants?
-5. How do $*$-unitary similarity and unit-norm congruence differ, and which functions does each preserve?
-6. How are the two null cones related, and how does the squaring map move from $\mathbb{B}_\Phi$ to $\mathbb{B}_\Psi$?
+The sectors are complementary real four-dimensional subspaces. In coordinates,
+$$
+\tilde Q=q_te_t+q'_t(ie_t)+\vec q+i\vec q',
+\qquad \alpha=q_te_t+\vec q,\quad
+\beta=q'_te_t+\vec q',
+$$
+the real and imaginary quaternion parts are $\alpha$ and $\beta$, and the sector decomposition is obtained by putting $\beta=0$ ($\mathbb B_\Psi$) or $\alpha=0$ ($\mathbb B_\Phi$). The exchange $J$ replaces $\tilde Q$ by $i\tilde Q$, which interchanges $\alpha$ and $\beta$ up to signs and therefore maps the sectors onto one another.
+
+## The Two Maps Between the Sectors
+
+Two maps move between the sectors, and they are not interchangeable:
+
+| map | kind | formula | square | effect on $N$ | image of the material sector |
+|---|---|---|---|---|---|
+| linear exchange $J$ | real-linear, complex-linear, invertible | $\tilde Q\mapsto i\tilde Q$ | $-\mathrm{id}$ | $N(J\tilde Q)=-N(\tilde Q)$ | all of $\mathbb B_\Psi$ |
+| squaring $S$ | quadratic, not additive | $\tilde Q\mapsto\tilde Q^2$ | not an iteration | $N(S\tilde Q)=N(\tilde Q)^2$ | negative Lorentz cone $-C$ |
+
+The exchange is a bijection and an isometry of $H$ and $\mathrm{Kr}$; squaring is neither injective nor linear and maps the material null cone to $0$. The exchange is the common setting and belongs to [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html); the squaring map, its fibres, its critical set and its image are in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) and [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The distinction is one of the principal points of the comparison: a linear map can exchange the sectors and preserve the norm up to sign, while the natural passage from an anti-Hermitian element to a Hermitian one is the square and is non-linear.
+
+## The Four Core Questions
+
+After the exchange is placed in the common setting, the comparison series answers four questions:
+
+1. **Forms.** How do $P,N,H,\mathrm{Kr}$ restrict to each sector, what are the Gram matrices, the inertias and the null sets, and which signs change?
+2. **Spectrum and invariants.** What are the characteristic quadratic, its roots, the discriminant, the symmetric functions $\tau$ and $N$, and the one identity $\tilde U\tilde U^{*}=e_t$ that yields four sector invariants?
+3. **Group actions.** How do $*$-unitary similarity $\mathrm{Ad}_{\tilde U}$ and unit-modulus congruence $\mathrm{Sd}_{\tilde Q}$ differ, which quadratic functions does each preserve, and what are the orbits?
+4. **Cones, idempotents and squaring.** How are the two null cones related through the rank-one Hermitian idempotents, what is the image of the squaring map, and why is there a positive cone on one sector only?
 
 The closing article classifies what transfers between the two series, and the examples article supplies explicit elements and computed tables.
 

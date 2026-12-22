@@ -10,9 +10,9 @@ The informational and material series use one algebra and two complementary slic
 | --- | --- |
 | the two sectors | [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
 | the forms and norms compared | [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html) |
-| the spectrum | [The Spectrum and the Symmetric Functions on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html) |
-| the invariant identity | [One Identity and Four Sector Invariants](synthesis-one-identity-and-four-sector-invariants.html) |
-| the two group actions | [Similarity and Congruence on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html) |
+| the spectrum | [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html) |
+| the invariant identity | [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html) |
+| the two group actions | [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html) |
 | the cones and the squaring map | [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) |
 
 ## Transfers Verbatim
@@ -61,6 +61,45 @@ The following structures exist on one sector and have no counterpart on the othe
 
 No physical conservation law, no dynamics, no Hamiltonian, no spacetime metric and no probability interpretation transfers between the two series. The synthesis states algebraic invariance under named group actions only. The names *energy*, *mass*, *information* and *normalization* occur in the physics corpus, not as definitions in the pure synthesis.
 
+## Derivations of the Transfer Table
+
+The verbatim identities are not separate axioms; each is a computation in the biquaternion algebra that does not distinguish the two sectors.
+
+**Characteristic quadratic and Cayley–Hamilton.** The reduced trace is $\tau(\tilde Q)=2\,\mathrm{Sc}(\tilde Q)$ and the reduced norm is $N(\tilde Q)$. In the matrix model $\mathbb{B}\cong M_2(\mathbb{C})$, Cayley–Hamilton reads
+$$
+\tilde Q^2-\operatorname{tr}(\tilde Q)\tilde Q+\det(\tilde Q)I_2=0,
+$$
+and $\operatorname{tr}=2\,\mathrm{Sc}$, $\det=N$. In the quaternion coordinates the same identity follows by expanding $\tilde Q^2$ and using $N(\tilde Q)=q_t^2-q_t'^2+\lvert\vec q\rvert^2-\lvert\vec q'\rvert^2$; the expansion does not use the sign of the Hermitian sector, so it is an identity in $\mathbb{B}$ and restricts to both sectors. The roots are $\eta_\pm=\mathrm{Sc}(\tilde Q)\pm\sqrt{\mathrm{Sc}(\tilde Q)^2-N(\tilde Q)}$; on $\mathbb{B}_\Psi$ the radicand is $\lvert\vec q'\rvert^2$ and on $\mathbb{B}_\Phi$ it is $-\lvert\vec q\rvert^2$, which gives the two spectral types in the table.
+
+**Multiplicativity and invertibility.** From $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$ and the identity $(AB)^{\natural}=B^{\natural}A^{\natural}$, one has $N(AB)=N(A)N(B)$; hence $\tilde Q$ is invertible exactly when $N(\tilde Q)\ne0$, with $\tilde Q^{-1}=\tilde Q^{\natural}/N(\tilde Q)$. The statement is an identity in the full algebra and therefore holds on both sectors.
+
+**Norm under congruence.** For $\mathrm{Sd}_{\tilde Q}(\tilde Q_1)=\tilde Q\tilde Q_1\tilde Q^{*}$,
+$$
+N(\mathrm{Sd}_{\tilde Q}(\tilde Q_1))
+=N(\tilde Q)N(\tilde Q_1)N(\tilde Q^{*})
+=\lvert N(\tilde Q)\rvert^2N(\tilde Q_1),
+$$
+because $N(\tilde Q^{*})=\overline{N(\tilde Q)}$. No sector hypothesis enters; the identity is stated for all $\tilde Q\in\mathbb{B}$.
+
+**Invariance under the unitary similarity.** If $\tilde U\tilde U^{*}=e_t$, then $N(\tilde U)=1$ and
+$$
+2\,\mathrm{Sc}(\tilde U\tilde Q_1\tilde U^{*})
+=2\,\mathrm{Sc}(\tilde Q_1\tilde U^{*}\tilde U)
+=2\,\mathrm{Sc}(\tilde Q_1),\qquad
+N(\tilde U\tilde Q_1\tilde U^{*})=N(\tilde U)N(\tilde Q_1)N(\tilde U^{*})=N(\tilde Q_1),
+$$
+using cyclicity of $\mathrm{Sc}$ and multiplicativity of $N$; this is the one identity in [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html).
+
+**Sign changes.** The sign table is a restriction computation: on $\mathbb{B}_\Psi$ the coordinates $(q_t,\vec q')$ give $P=q_t^2+\lvert\vec q'\rvert^2=H$ and $N=q_t^2-\lvert\vec q'\rvert^2=\mathrm{Kr}$; on $\mathbb{B}_\Phi$ the coordinates $(q'_t,\vec q)$ give $P=-q_t'^2-\lvert\vec q\rvert^2=-H$ and $\mathrm{Kr}=q_t'^2-\lvert\vec q\rvert^2=-N$. The inertias are the numbers of positive and negative squares in these expressions: $(1,3)$ for $N$ on $\mathbb{B}_\Psi$ and $(3,1)$ on $\mathbb{B}_\Phi$.
+
+**Idempotents and the cone.** If $\tilde Q_1\in\mathbb{B}_\Phi$ satisfies $\tilde Q_1^2=\tilde Q_1$, then applying the involution gives $\tilde Q_1=-\tilde Q_1$, so $\tilde Q_1=0$; hence the material sector has no non-zero idempotent. In $\mathbb{B}_\Psi$ the rank-one idempotents exist and are the boundary of the state slice; their imaginary multiples are exactly the non-zero elements of the material null cone, as shown in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html). The positive cone $C$ consists of the Hermitian elements with $q_t\ge\lvert\vec q'\rvert$; the square of an element of $\mathbb{B}_\Phi$ lies in $\mathbb{B}_\Psi$ and is negative semidefinite, so it cannot stay in $\mathbb{B}_\Phi$ and no cone of squares exists there.
+
+**Squaring image.** For $\tilde Q=iq'_te_t+\vec q\in\mathbb{B}_\Phi$,
+$$
+\tilde Q^2=-(q_t'^2+\lvert\vec q\rvert^2)e_t+2iq'_t\vec q\in\mathbb{B}_\Psi,
+$$
+whose scalar part is $-(q_t'^2+\lvert\vec q\rvert^2)\le0$ and whose $N$-value is $N(\tilde Q)^2\ge0$; hence the image is the negative Lorentz cone $-C$, while on $\mathbb{B}_\Psi$ the square has non-negative scalar part and lies in $C$. The image, fibres and critical set are the subject of [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html).
+
 ## Limits
 
 The article is a classification of algebraic transfers. It states no physical hypothesis and no physical conservation theorem.
@@ -81,7 +120,7 @@ The algebra, the characteristic quadratic, the norm identities and the invariant
 ## Further Reading
 
 - [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html). The sign table in full.
-- [The Spectrum and the Symmetric Functions on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html). The spectral comparison.
+- [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html). The spectral comparison.
 - [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html). The cone bridge and the idempotents.
 - [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The material series.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The informational series.

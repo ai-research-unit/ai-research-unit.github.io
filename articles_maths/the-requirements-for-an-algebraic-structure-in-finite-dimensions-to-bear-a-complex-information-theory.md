@@ -293,5 +293,6 @@ A finite-dimensional algebraic structure bears the complex information theory of
 - [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html). The lead of the finite-dimensional wing.
 - [Classical Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html). The classical wing, for contrast.
 - [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The minimal complex instance at $\mathbb B\cong M_2(\mathbb C)$.
+- [Classification of the Finite-Dimensional Cases: The Biquaternion Algebra](classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html). The verification of the requirements at $\mathbb B$ and the proof that $M_2(\mathbb C)$ is the minimal complex case.
 - [The Informational Sector of the Matrix Algebras](the-informational-sector-of-the-matrix-algebras.html). The matrix-algebra instances.
 - [The Informational Sector of the Quaternions](the-informational-sector-of-the-quaternions.html) and [The Informational Sector of the Split Quaternions](the-informational-sector-of-the-split-quaternions.html). The real algebras that complexify to the biquaternion algebra.

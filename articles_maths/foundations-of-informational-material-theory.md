@@ -53,29 +53,32 @@ No entropy base is needed here: the category defines no entropy and no probabili
 
 ## The Order of the Category
 
-The category has a lead, three new articles and eight moved articles, twelve entries in all.
+The category has a lead and fourteen articles, fifteen entries in all.
 
 ### The Common Object
 
-1. [The Space and the Adjoint Involution](the-space-and-the-adjoint-involution.html). The space $(S,h)$, the adjoint involution and the two readings.
-2. [The Forms, the Trace and the Positive Cone](the-forms-the-trace-and-the-positive-cone.html). $N$, $H$, the companions $P$ and $\mathrm{Kr}$, the trace and the cone.
-3. [The Standing Hypotheses](the-standing-hypotheses.html). The six hypotheses, stated once.
-4. [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). The cone $C_+$, its pointedness and the squaring map.
+1. [The Common Object of the Informational and Material Theories](the-common-object-of-the-informational-and-material-theories.html). The common algebraic datum and the sector asymmetry.
+2. [The Space and the Adjoint Involution](the-space-and-the-adjoint-involution.html). The space $(S,h)$, the adjoint involution and the two readings.
+3. [The Forms, the Trace and the Positive Cone](the-forms-the-trace-and-the-positive-cone.html). $N$, $H$, the companions $P$ and $\mathrm{Kr}$, the trace and the cone.
+4. [The Standing Hypotheses](the-standing-hypotheses.html). The six hypotheses, stated once.
+5. [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). The cone $C_+$, its pointedness and the squaring map.
 
 ### The Two Sectors and the Exchange
 
-5. [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html). The fixed space $A^{+}$ and the Hermitian decomposition.
-6. [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The anti-fixed space $A^{-}$ and the closure table.
-7. [The Product Split Between the Two Sectors](the-product-split-between-the-two-sectors.html). The four sector products of a product.
-8. [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The multiplicative exchange by a central $j$.
-9. [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html). The linear exchange and the forms.
-10. [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html). Orthogonality under an isometric involution.
+6. [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html). The fixed space $A^{+}$ and the Hermitian decomposition.
+7. [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The anti-fixed space $A^{-}$ and the closure table.
+8. [The Product Split Between the Two Sectors](the-product-split-between-the-two-sectors.html). The four sector products of a product.
+9. [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The multiplicative exchange by a central $j$.
+10. [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html). The linear exchange and the forms.
+11. [The Two Sectors of a General Algebra and the Exchange](the-two-sectors-of-a-general-algebra-and-the-exchange.html). The general exchange theory, the reduced polynomial and the coordinate dictionary.
+12. [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html). Orthogonality under an isometric involution.
 
 ### Classification of the Finite-Dimensional Cases
 
-11. [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html). The ten requirements and the classification of the finite-dimensional cases.
+13. [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html). The ten requirements and the classification of the finite-dimensional cases.
+14. [Classification of the Finite-Dimensional Cases](classification-of-the-finite-dimensional-cases.html). The matrix-algebra classification, the minimal complex case $M_2(\mathbb C)$ and the real-type comparison.
 
-The eight moved articles keep their statements; their links to the three theories remain valid.
+The moved articles keep their statements; their links to the three theories remain valid.
 
 ## Summary
 
@@ -106,4 +109,5 @@ Foundations of Informational-Material Theory states the common setting of the al
 - [The Positive Cone of an Involutive Algebra](the-positive-cone-of-an-involutive-algebra.html). Positivity in an involutive algebra.
 - [JB\*-Algebras and the Gelfand–Naimark Theorem](jb-star-algebras-and-the-gelfand-naimark-theorem.html). The Jordan side of $A^{+}$.
 - [Hilbert Spaces](hilbert-spaces.html) and [Hilbert Algebras](hilbert-algebras.html). The positive definite and complete case.
-- [Informational-Material Theory on Biquaternions](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The instance of Part VIII.
+- [Informational-Material Theory on Biquaternions: The Common Setting](informational-material-theory-on-biquaternions.html). The parent lead of the Part VIII instance.
+- [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The comparison series of the Part VIII instance.

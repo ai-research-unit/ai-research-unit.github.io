@@ -4,7 +4,7 @@
 
 This is the lead article of the **Material Theory on Biquaternions** series. It fixes the object every later article uses: the anti-Hermitian subspace of the biquaternion algebra, its real form and its Lie algebra structure, the two quadratic forms that survive there, the null cone and the four strata, and the congruence action. Everything is stated inside the algebra; no physical model, no state, no channel and no entropy enters the definitions.
 
-The general theory of the material sector is the Part V category **Material Theory** ([Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html)); the biquaternion series is the instance of its finite-dimensional wing, whose lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html). The counterpart series is [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html), which works on the Hermitian subspace. The comparison series is [Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html), the third series under the same parent. The vocabulary is the one of the reserved-letters conventions: the biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, $\vec e_x\vec e_y=\vec e_z$ cyclically, and with the central scalar $i$, $i^2=-1$.
+The general theory of the material sector is the Part V category **Material Theory** ([Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html)); the biquaternion series is the instance of its finite-dimensional wing, whose lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html). The parent lead is [Informational-Material Theory on Biquaternions: The Common Setting](informational-material-theory-on-biquaternions.html), the common object is [The Common Object on the Biquaternion Algebra](the-common-object-on-the-biquaternion-algebra.html), and the comparison series is [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The counterpart series is [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html), which works on the Hermitian subspace. The vocabulary is the one of the reserved-letters conventions: the biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, $\vec e_x\vec e_y=\vec e_z$ cyclically, and with the central scalar $i$, $i^2=-1$.
 
 **Definition (the material sector).** The anti-Hermitian subspace of the biquaternion algebra,
 $$
@@ -32,7 +32,7 @@ $$
 $$
 The real basis is $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ and $\dim_{\mathbb{R}}\mathbb{B}_\Phi=4$. The star ${}^{*}$ is the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$; on the flat element it sends $iq'_te_t+\vec q\mapsto-iq'_te_t-\vec q$. The slice splits as $A_2\oplus B_1$ with $A_2=i\mathbb{R}e_t$ and $B_1=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$.
 
-The four conjugations of $\mathbb{B}$ preserve the slice and act by the four sign patterns $(+,+)$, $(+,-)$, $(-,+)$, $(-,-)$ on the two blocks; they are listed in [The Element, the Conjugations and the Lie Algebra in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html).
+The four conjugations of $\mathbb{B}$ preserve the slice and act by the four sign patterns $(+,+)$, $(+,-)$, $(-,+)$, $(-,-)$ on the two blocks; they are listed in [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html).
 
 ## The Lie Algebra
 
@@ -93,17 +93,17 @@ so $N$ is preserved exactly when $|N(\tilde Q)|=1$; on a real slice this is $N(\
 
 ## Order of the Series
 
-The core is the lead and nine articles.
+The series has ten articles: this lead and nine entries. It has no `Instances` group: the whole series is the biquaternion instance, and its Part V summary pointer is [The Biquaternion Material Sector](the-biquaternion-material-sector.html).
 
-1. [The Element, the Conjugations and the Lie Algebra in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html)
+1. [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html)
 2. [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html)
-3. [The Squaring Map and the Level Sets of $N$ in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html)
+3. [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html)
 4. [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html)
 5. [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html)
 6. [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html)
-7. [The Derivative, the Regular Functions and the Wave Operator in the Material Sector](material-theory-derivative-regularity-and-the-dalembertian.html)
-8. [The Transform, the Roots and the Singular Sets in the Material Sector](material-theory-fourier-transform-and-plancherel.html)
-9. [The Symplectic Form, the Norm Cone and the Lagrangian Material Slice](material-theory-symplectic-structure-and-exterior-square.html)
+7. [The Derivative, Regularity and the d'Alembertian in the Material Sector](material-theory-derivative-regularity-and-the-dalembertian.html)
+8. [The Fourier Transform and Plancherel in the Material Sector](material-theory-fourier-transform-and-plancherel.html)
+9. [The Symplectic Structure and the Exterior Square of the Material Sector](material-theory-symplectic-structure-and-exterior-square.html)
 
 ## Limits
 

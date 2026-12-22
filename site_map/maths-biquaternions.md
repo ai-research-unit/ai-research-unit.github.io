@@ -608,11 +608,27 @@
 
 ### Informational-Material Theory on Biquaternions
 
+<a href="../articles_maths/informational-material-theory-on-biquaternions.html">Informational-Material Theory on Biquaternions: The Common Setting</a>
+
+#### The Common Object
+
+<a href="../articles_maths/the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>
+
+#### The Two Sectors and the Exchange
+
+<a href="../articles_maths/the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html">The Two Sectors and the Exchange on the Biquaternion Algebra</a>
+
+#### Classification of the Finite-Dimensional Cases
+
+<a href="../articles_maths/classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Biquaternion Algebra</a>
+
 #### Informational Theory on Biquaternions
+
+<a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
 
 ##### The Informational Sector
 
-<a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
+<a href="../articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
 
 ##### Channels and Measurements
 
@@ -638,11 +654,7 @@
 
 ##### Thermality and Information Thermodynamics
 
-<a href="../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>
-
-<a href="../articles_maths/biquaternion-thermality-kms-states-and-the-modular-flow.html">Biquaternion Thermality: KMS States and the Modular Flow</a>
-
-<a href="../articles_maths/biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>
+<a href="../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Thermality: Gibbs States, KMS and Thermal Time</a>
 
 <a href="../articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html">Biquaternion Information Thermodynamics: Erasure, Work and the Demon</a>
 
@@ -664,25 +676,31 @@
 
 <a href="../articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
 
-##### Instances
-
-<a href="../articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
-
 #### Material Theory on Biquaternions
 
 <a href="../articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>
 
-<a href="../articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations and the Lie Algebra in the Material Sector</a>
+##### The Material Sector
+
+<a href="../articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a>
+
+##### Forms and Signatures
 
 <a href="../articles_maths/material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
 
-<a href="../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map and the Level Sets of $N$ in the Material Sector</a>
+##### Regularity and Radiality
+
+<a href="../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector</a>
 
 <a href="../articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
+
+##### Congruence and Orbits
 
 <a href="../articles_maths/material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
 
 <a href="../articles_maths/material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a>
+
+##### Analysis on a Material Sector
 
 <a href="../articles_maths/material-theory-derivative-regularity-and-the-dalembertian.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>
 
@@ -690,35 +708,31 @@
 
 <a href="../articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
 
-<a href="../articles_maths/material-theory-regular-radial-stratum.html">The Regular Radial Stratum in the Material Sector</a>
+#### The Two Sectors on Biquaternions
 
-<a href="../articles_maths/material-theory-regular-non-radial-stratum.html">The Regular Non-Radial Stratum in the Material Sector</a>
+<a href="../articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>
 
-<a href="../articles_maths/material-theory-non-regular-radial-stratum.html">The Non-Regular Radial Stratum in the Material Sector</a>
-
-<a href="../articles_maths/material-theory-non-regular-non-radial-stratum.html">The Non-Regular Non-Radial Stratum in the Material Sector</a>
-
-<a href="../articles_maths/material-theory-topology-of-the-null-cone.html">The Topology of the Null Cone in the Material Sector</a>
-
-<a href="../articles_maths/material-theory-representations-and-the-adjoint-action.html">Representations, Weights and the Adjoint Action of the Material Lie Algebra</a>
-
-#### Informational-Material Synthesis on Biquaternions
-
-<a href="../articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">Informational-Material Synthesis on Biquaternions: The Two Sectors, Comparison and Relations</a>
-
-<a href="../articles_maths/synthesis-the-sector-exchange-by-the-central-i.html">The Sector Exchange by the Central $i$</a>
+##### Forms and Norms Compared
 
 <a href="../articles_maths/synthesis-the-forms-and-norms-of-the-two-sectors.html">The Forms and Norms of the Two Sectors Compared</a>
 
-<a href="../articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum and the Symmetric Functions on the Two Sectors</a>
+##### Spectrum, Invariants and the One Identity
 
-<a href="../articles_maths/synthesis-one-identity-and-four-sector-invariants.html">One Identity and Four Sector Invariants</a>
+<a href="../articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>
+
+##### Similarity and Congruence
 
 <a href="../articles_maths/synthesis-similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>
 
+##### Cones, Idempotents and Squaring
+
 <a href="../articles_maths/synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
 
+##### Transfer and Limits
+
 <a href="../articles_maths/synthesis-what-transfers-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
+
+##### Instances and Examples
 
 <a href="../articles_maths/synthesis-examples-and-computed-tables.html">Examples and Computed Tables for the Two Sectors</a>
 

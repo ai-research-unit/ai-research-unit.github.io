@@ -61,7 +61,7 @@ On the material slice $Q_t=iq'_t$, so $Q_t=0$ forces $q'_t=0$; then $N(\tilde Q)
 $$
 \mathcal{N}\cap\mathbb{B}_\Phi=\mathcal{N}_\Phi\cup\{0\},
 $$
-the material null cone, and the pure stratum meets the slice only at the origin. Every non-zero material zero divisor is of idempotent type. This is the cone-level form of the absence of non-zero square-zero material elements proved in [The Element, the Conjugations and the Lie Algebra in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html); the absence of material nilpotents is a consequence of the scalar part of a material square being non-positive, not a gap in the classification.
+the material null cone, and the pure stratum meets the slice only at the origin. Every non-zero material zero divisor is of idempotent type. This is the cone-level form of the absence of non-zero square-zero material elements proved in [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html); the absence of material nilpotents is a consequence of the scalar part of a material square being non-positive, not a gap in the classification.
 
 ## The Lightlike Idempotent Identity
 

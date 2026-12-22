@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This article is the instance of the finite-dimensional theory at the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$. It records the isomorphism $\mathbb B\cong M_2(\mathbb C)$, the sector $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$, the trace $2\,\mathrm{Sc}$ and the state space, develops the qubit reading of the three layers (carrier module, operator algebra and state space), and explains why $\mathbb B$ is the minimal finite-dimensional complex structure carrying the requirements of the finite-dimensional wing. It also points to the twenty-article Informational Theory on Biquaternions series, of which this article is the general-theory upstream.
+This article is the instance of the finite-dimensional theory at the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$. It records the isomorphism $\mathbb B\cong M_2(\mathbb C)$, the sector $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$, the trace $2\,\mathrm{Sc}$ and the state space, and develops the qubit reading of the three layers (carrier module, operator algebra and state space). It also points to the nineteen-article Informational Theory on Biquaternions series, of which this article is the general-theory upstream. The minimality of $\mathbb B$ among finite-dimensional complex structures is [Classification of the Finite-Dimensional Cases: The Biquaternion Algebra](classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html).
 
-The general definitions are in [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html) and [The Informational Sector of the Matrix Algebras](the-informational-sector-of-the-matrix-algebras.html). The algebraic requirements for a finite-dimensional structure to carry the complex information theory are collected in [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html); the present article verifies them for $\mathbb B$ and proves the minimality statement in the biquaternion case.
+The general definitions are in [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html) and [The Informational Sector of the Matrix Algebras](the-informational-sector-of-the-matrix-algebras.html). The algebraic requirements for a finite-dimensional structure to carry the complex information theory are collected in [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html); the present article treats the sector and the qubit, and the verification of the requirements and the minimality proof are in [Classification of the Finite-Dimensional Cases: The Biquaternion Algebra](classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html).
 
 ## The Algebra and Its Sector
 
@@ -131,73 +131,9 @@ $$
 $$
 The first object is the Peirce/spinor side, the second is the operator algebra, the third is the informational sector; the state space is the positive trace-one slice of the third. Only after the second step does one have operators and channels; only after the third does one have effects, states, probabilities and entropy.
 
-## Minimality
-
-The requirements of [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html) are met by $\mathbb B$ as follows:
-
-| requirement | in $\mathbb B$ |
-|---|---|
-| finite-dimensional unital complex $*$-algebra with positive involution | $\mathbb B\cong M_2(\mathbb C)$ with conjugate transpose; complex dimension $4$, real dimension $8$ |
-| Hermitian decomposition | $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$, with $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ and $\mathbb B_\Phi=\mathfrak u(2)$, each of real dimension $4$ |
-| positive cone, order unit | Lorentz cone $C=\{q_te_t+i\vec q':q_t\ge|\vec q'|\}$, order unit $e_t$ |
-| Euclidean Jordan structure and spectral resolution | real eigenvalues $q_t\pm|\vec q'|$, orthogonal rank-one Hermitian idempotents, functional calculus |
-| faithful positive trace | $\tau=2\,\mathrm{Sc}$, $\tau(e_t)=2$, $\tau(e)=1$ for every rank-one Hermitian idempotent |
-| nontrivial projections | two orthogonal primitive idempotents at every unit axis, rank-one effects and POVMs |
-| noncommutativity | $M_2(\mathbb C)$ noncommutative; noncommuting Hermitian elements |
-| complex scalars | complex coefficients, relative phase, Bloch sphere |
-| matrix amplifications and complete positivity | $M_k(\mathbb B)\cong M_{2k}(\mathbb C)$, Kraus/Choi/Stinespring channels |
-| tensor closure | $\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$ and $(\mathbb B^{\otimes_{\mathbb C}n})_\Psi=\mathbb B_\Psi^{\otimes_{\mathbb R}n}\cong\mathrm{Herm}_{2^n}(\mathbb C)$ |
-
-### Minimal complex case
-
-Among the finite-dimensional unital complex $\mathrm{C}^{*}$-algebras, the simple algebras are $M_n(\mathbb C)$; the quantum layer requires $n\ge2$. A complex $\mathrm{C}^{*}$-algebra carrying the complex information theory contains a block $M_n(\mathbb C)$ with $n\ge2$, hence has complex dimension at least $n^2\ge4$. The bound is attained only at $n=2$ and a single block:
-$$
-A=M_2(\mathbb C),\qquad \dim_{\mathbb C}A=4.
-$$
-A single block of size $n=1$ gives $\mathbb C$, which is commutative and has sector $\mathbb R$ of real dimension $1$; a direct sum of blocks with one block of size $n\ge2$ has dimension strictly larger than $4$. Therefore $M_2(\mathbb C)$ is the smallest complex algebra carrying the theory, and
-$$
-\mathbb B\cong M_2(\mathbb C)
-$$
-is exactly this minimal complex case. Its informational sector $\mathrm{Herm}_2(\mathbb C)$ has real dimension $4$, matching the three Bloch directions and the one trace direction.
-
-### Real-type comparison
-
-Among the real-type algebras, the smallest with a nontrivial Hermitian sector is $M_2(\mathbb R)$ — the split-quaternion algebra with its positive involution (the reversal, which is the transpose in the matrix model) — whose sector is $\mathrm{Sym}_2(\mathbb R)$ of real dimension $3$. It is a legitimate real quantum theory, but weaker than the complex theory: its pure states form a real projective space (a circle for $n=2$, the boundary of the Bloch disc) instead of the complex Bloch sphere, and there is no complex phase in the same sense.
-
-The quaternion algebra $\mathbb H=M_1(\mathbb H)$ with quaternion conjugation has the one-dimensional Hermitian sector $\mathbb H^{+}=\mathbb R$ and the anti-fixed sector $\mathbb H^{-}=\operatorname{Im}\mathbb H\cong\mathbb R^3$; it is a division ring, its only idempotents are $0$ and $1$, and its information theory is trivial. Both $\mathbb H$ and the split-quaternion algebra complexify to the same algebra:
-$$
-\mathbb H\otimes_{\mathbb R}\mathbb C\cong M_2(\mathbb C)\cong\mathbb B,
-\qquad
-\mathbb H_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb C\cong M_2(\mathbb C)\cong\mathbb B.
-$$
-For the quaternion algebra the complexification gives
-$$
-\mathbb B_\Psi
-=\mathbb H^{+}\oplus i\mathbb H^{-}
-=\mathbb R\oplus i\operatorname{Im}\mathbb H
-\cong\mathrm{Herm}_2(\mathbb C):
-$$
-the scalar part of $\mathbb H$ becomes the trace direction, and the three imaginary quaternion directions become the three Bloch-vector directions after multiplication by the central $i$. The biquaternion algebra is therefore the minimal complex algebra containing the two-level complex structure; the quaternion algebra itself is not, because its Hermitian sector is only the scalars.
-
-### What the minimality does not say
-
-The minimality is algebraic, not physical. It says nothing about a physical state space beyond the finite-dimensional algebraic model, and it does not make $\mathbb B$ a new coefficient field: $\mathbb B$ is $M_2(\mathbb C)$, the full operator algebra on $\mathbb C^2$. The qubit state space is the Bloch ball inside $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$; it is not $\mathbb B$ and not $\mathbb C^2$.
-
 ## The Biquaternion Series
 
-The twenty articles of the biquaternion informational series are the specialisation of the general finite-dimensional articles at $\mathbb B\cong M_2(\mathbb C)$:
-
-- [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html) — the lead article of the series.
-- [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html) — from [Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation](channels-completely-positive-maps-kraus-choi-and-stinespring.html).
-- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html) — from [Measurements: POVMs, Effects and the Positive Cone](measurements-povms-effects-and-the-positive-cone.html).
-- [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html) — from [Registers: Tensor Products, Partial Trace and Entanglement](registers-tensor-products-partial-trace-and-entanglement.html).
-- [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html) — from [Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html).
-- [Biquaternion Accessible Information: The Holevo Bound and Discord](biquaternion-accessible-information-the-holevo-bound-and-discord.html) — from [Accessible Information: The Holevo Bound and Discord](accessible-information-the-holevo-bound-and-discord.html).
-- [Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction](biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html) — from [Information Protocols: No-Cloning, Teleportation and Error Correction](information-protocols-no-cloning-teleportation-and-error-correction.html).
-- [Biquaternion Information Thermodynamics: Erasure, Work and the Demon](biquaternion-information-thermodynamics-erasure-work-and-the-demon.html) — from [Information Thermodynamics: Erasure, Work and the Demon](information-thermodynamics-erasure-work-and-the-demon.html).
-- [Biquaternion Entropy Rates and Tensor Powers](biquaternion-entropy-rates-and-tensor-powers.html) — from [Entropy Rates and Tensor Powers on an Informational Sector](entropy-rates-and-tensor-powers-on-an-informational-sector.html).
-- The thermality articles ([Biquaternion Gibbs States and the Modular Hamiltonian](biquaternion-gibbs-states-and-the-modular-hamiltonian.html), [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html), [Biquaternion Temperature as a Period and Thermal Time](biquaternion-temperature-as-a-period-and-thermal-time.html)) are instances of the general thermality articles.
-- The nine asymptotic articles are the instances of the finite-dimensional lifts of the classical asymptotic theorems: [Biquaternion Large Deviations and the Rate Function](biquaternion-large-deviations-and-the-rate-function.html), [Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum](biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html), [Biquaternion Spectral Points and the Restriction Order](biquaternion-spectral-points-and-the-restriction-order.html), [Biquaternion Description Length and Prefix Codes](biquaternion-description-length-and-prefix-codes.html), [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html), [Biquaternion Method of Types and the Counting of Errors](biquaternion-method-of-types-and-the-counting-of-errors.html), [Biquaternion Shearer's Inequality and the Entropy Method](biquaternion-shearers-inequality-and-the-entropy-method.html) and [Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss](biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html), together with the entropy-rates article above.
+This article is the instance article of the informational series: it lies in the group `The Informational Sector` below the lead [Informational-Material Theory on Biquaternions: The Common Setting](informational-material-theory-on-biquaternions.html), and the series lead is [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The linear-algebraic minimality of $\mathbb B$ is the subject of [Classification of the Finite-Dimensional Cases: The Biquaternion Algebra](classification-of-the-finite-dimensional-cases-the-biquaternion-algebra.html); the general requirements are in [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html). The full list of the nineteen entries of the series is kept in the catalogue menu, not repeated here.
 
 ## Summary of Notation
 
@@ -219,7 +155,7 @@ The twenty articles of the biquaternion informational series are the specialisat
 
 - [The Biquaternion Material Sector](the-biquaternion-material-sector.html). The complementary material sector of the biquaternion algebra.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The lead of the biquaternion series.
-- [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html). The general requirements verified by $\mathbb B$ in the Minimality section.
+- [The Requirements for an Algebraic Structure in Finite Dimensions to Bear a Complex Information Theory](the-requirements-for-an-algebraic-structure-in-finite-dimensions-to-bear-a-complex-information-theory.html). The general requirements for a finite-dimensional algebraic structure; the biquaternion classification is in the Classification article.
 - [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html). The general definitions of the sector.
 - [The Informational Sector of the Matrix Algebras](the-informational-sector-of-the-matrix-algebras.html). The general matrix instance.
 - [The Informational Sector of the Quaternions](the-informational-sector-of-the-quaternions.html). The division algebra that complexifies to $\mathbb B$.

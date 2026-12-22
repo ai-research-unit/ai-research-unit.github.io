@@ -139,5 +139,5 @@ On the material slice the four forms collapse to $H(\tilde Q)=q'_{1t}{}^2+|\vec 
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html). The four forms on the algebra.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html). The norm table.
 - [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). The zero-divisor cone and its level sets.
-- [The Element, the Conjugations and the Lie Algebra in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). The slice and its blocks.
+- [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). The slice and its blocks.
 - [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The strata cut out by $N$.

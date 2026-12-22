@@ -308,7 +308,7 @@ The Generic Model's thermodynamic section owns the field-level thermal circle, t
 
 ## Further Reading
 
-- [Biquaternion Temperature as a Period and Thermal Time](../articles_maths/biquaternion-temperature-as-a-period-and-thermal-time.html), the proof primary.
+- [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html), the proof primary.
 - [Temperature as a Period and Thermal Time](../articles_maths/temperature-as-a-period-and-thermal-time.html), the Part III primary.
 - [Thermality: KMS States and the Modular Flow in Biquaternionic Form](thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html), the KMS condition.
 - [Gibbs States and the Modular Hamiltonian in Biquaternionic Form](gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html), the Gibbs state.

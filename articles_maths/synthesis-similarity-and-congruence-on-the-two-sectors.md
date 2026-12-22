@@ -1,4 +1,4 @@
-# __Similarity and Congruence on the Two Sectors__
+# __Similarity, Congruence and the Orbits on the Two Sectors__
 
 ## Introduction
 

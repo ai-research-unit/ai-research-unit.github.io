@@ -1,10 +1,10 @@
-# __Biquaternion Gibbs States and the Modular Hamiltonian__
+# __Biquaternion Thermality: Gibbs States, KMS and Thermal Time__
 
 ## Introduction
 
-A **Gibbs state** is the state of maximal entropy at fixed mean energy, or equivalently the state that minimizes the free energy. In the biquaternion algebra the Hamiltonian is a Hermitian element $H\in\mathbb B_\Psi$, the exponential is the spectral exponential of the two-point spectrum, and the normalising factor is the partition function. This article defines the Gibbs state, proves the variational principle, introduces the modular Hamiltonian $K=-\log\tilde\rho$, and computes the two-level example explicitly.
+This is the biquaternion instance of the Part V general thermality articles [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html), [Thermality: The KMS Condition and the Modular Flow](thermality-the-kms-condition-and-the-modular-flow.html) and [Temperature as a Period and Thermal Time](temperature-as-a-period-and-thermal-time.html). It is the merge of the three biquaternion thermality articles into one: Gibbs states and the variational principle, the modular Hamiltonian, the KMS condition and the modular flow, and the period and thermal-time reading. The operator source in the Biquaternions Algebra category is [The Tomita Operator and the $J$-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html).
 
-The state, entropy and relative-entropy conventions are those of *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. At the element level the scalar convention is $2\,\mathrm{Sc}$ (the trace belongs to the named matrix image) and the algebra is $\mathbb B\cong M_2(\mathbb C)$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
+The algebra is $\mathbb B\cong M_2(\mathbb C)$ or a tensor power $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$. The state functional is $\omega_{\tilde\rho}(a)=2\,\mathrm{Sc}(\tilde\rho a)$ with normalisation $2\,\mathrm{Sc}(e_t)=2$; the trace belongs to the named matrix image. The article uses no physical time, spacetime or thermodynamics of a physical model: $\beta$ is the parameter of the Gibbs state and the modular flow is an algebraic automorphism group.
 
 ## Gibbs States
 
@@ -180,6 +180,270 @@ $$
 $$
 in agreement with the direct relative entropy, as the variational identity requires.
 
+## The KMS Condition
+
+**Definition.** Let $H\in\mathbb B_\Psi$ be a self-adjoint Hamiltonian and let $\beta>0$. Define the automorphism group
+$$
+\sigma_t(a)=e^{itH}a e^{-itH},\qquad t\in\mathbb R.
+$$
+A state $\omega$ satisfies the **KMS condition at $\beta$** for $\sigma_t$ if for all $a,b\in\mathbb B$, the function
+$$
+F_{a,b}(t)=\omega\bigl(a\sigma_t(b)\bigr)
+$$
+extends to the strip $0<\operatorname{Im}z<\beta$ and satisfies the boundary relation
+$$
+F_{a,b}(t+i\beta)=\omega\bigl(\sigma_t(b)a\bigr)
+\qquad(t\in\mathbb R).
+$$
+In finite dimension $F_{a,b}(z)$ is entire, so the analyticity hypothesis is automatic and only the boundary identity is imposed.
+
+**Theorem (Gibbs is KMS).** Let
+$$
+\tilde\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=2\,\mathrm{Sc}(e^{-\beta H}),
+$$
+and let $\omega_\beta(a)=2\,\mathrm{Sc}(\tilde\rho_\beta a)$. Then $\omega_\beta$ satisfies the KMS condition at $\beta$ for $\sigma_t(a)=e^{itH}ae^{-itH}$.
+
+*Proof.* For $z\in\mathbb C$ put
+$$
+F_{a,b}(z)=Z^{-1}2\,\mathrm{Sc}\bigl(e^{-\beta H}a e^{izH}b e^{-izH}\bigr).
+$$
+This is entire and agrees with $\omega_\beta(a\sigma_t(b))$ for real $t$. At $z=t+i\beta$,
+$$
+e^{izH}=e^{itH}e^{-\beta H},
+\qquad
+e^{-izH}=e^{\beta H}e^{-itH}.
+$$
+Inserting and using the cyclicity of the trace,
+$$
+\begin{aligned}
+F_{a,b}(t+i\beta)
+ &=Z^{-1}2\,\mathrm{Sc}\bigl(e^{-\beta H}a e^{itH}e^{-\beta H}b e^{\beta H}e^{-itH}\bigr)\\
+ &=Z^{-1}2\,\mathrm{Sc}\bigl(e^{-\beta H}e^{itH}b e^{-itH}a\bigr)\\
+ &=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\sigma_t(b)a\bigr)
+ =\omega_\beta\bigl(\sigma_t(b)a\bigr).
+\end{aligned}
+$$
+The third line is the cyclic move of the factor $e^{-\beta H}e^{itH}$ past $a,b$; since $e^{-\beta H}$ and $e^{itH}$ commute, the spectral projectors give the displayed rearrangement.
+
+**Theorem (uniqueness in finite dimension).** For $M_n(\mathbb C)$ with self-adjoint $H$ and $\beta>0$, the unique state satisfying the KMS condition at $\beta$ for $\sigma_t(a)=e^{itH}ae^{-itH}$ is $\tilde\rho_\beta$.
+
+*Proof sketch.* Choose an orthogonal eigen-idempotent family $\{\widetilde\Pi_{\mathrm{id},m}\}$ of $H$ with $H$ diagonal on these idempotents with eigenvalues $E_m$, and choose corner units $E_{mn}\in\widetilde\Pi_{\mathrm{id},m}\mathbb B\widetilde\Pi_{\mathrm{id},n}$ (so $E_{mn}E_{nm}=\widetilde\Pi_{\mathrm{id},m}$ and $E_{nm}E_{mn}=\widetilde\Pi_{\mathrm{id},n}$, not the product $\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}=0$). Write $p_m=\omega(\widetilde\Pi_{\mathrm{id},m})$. Applying the boundary relation at $t=0$ to $a=E_{mn}$ and $b=E_{nm}$ gives
+$$
+e^{-\beta(E_n-E_m)}\,\omega(E_{mn}E_{nm})=e^{-\beta(E_n-E_m)}p_m=p_n=\omega(E_{nm}E_{mn}),
+$$
+so $p_n/p_m=e^{-\beta(E_n-E_m)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Applying the boundary relation to $a=E_{mn}$ and the same corner unit in the opposite ordering, or equivalently reading the $mn$ matrix element of the state from $\omega(E_{nm}E_{mn})$, gives $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$.
+
+## The Modular Flow
+
+**Definition.** Let $\tilde\rho>0$ be a faithful state. Its **modular Hamiltonian** is
+$$
+K=-\log\tilde\rho,
+\qquad
+\tilde\rho=e^{-K}.
+$$
+The **modular flow** of $\tilde\rho$ is the automorphism group
+$$
+\sigma_t^{\tilde\rho}(a)=e^{itK}a e^{-itK}
+ =\tilde\rho^{-it}a\tilde\rho^{it}.
+$$
+
+**Proposition.** The modular flow satisfies the KMS condition at $\beta=1$ for the state $\omega_{\tilde\rho}(a)=2\,\mathrm{Sc}(\tilde\rho a)$.
+
+*Proof.* With $\tilde\rho=e^{-K}$, the same computation as the Gibbs theorem at $\beta=1$ gives
+$$
+\omega_{\tilde\rho}\bigl(a\sigma_t^{\tilde\rho}(b)\bigr)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho a \tilde\rho^{-it}b\tilde\rho^{it}\bigr),
+$$
+and at $t+i$,
+$$
+\sigma_{i}^{\tilde\rho}(b)=\tilde\rho^{1}b\tilde\rho^{-1}=\tilde\rho b\tilde\rho^{-1}.
+$$
+Then
+$$
+\omega_{\tilde\rho}\bigl(a\sigma_i^{\tilde\rho}(b)\bigr)
+ =2\,\mathrm{Sc}(\tilde\rho a\tilde\rho b\tilde\rho^{-1})
+ =2\,\mathrm{Sc}(a\tilde\rho b)
+ =2\,\mathrm{Sc}(\tilde\rho b a)
+ =\omega_{\tilde\rho}(ba).
+$$
+
+**Rescaling to inverse temperature $\beta$.** The modular flow $\sigma_s^{\tilde\rho}$ satisfies KMS at parameter $1$. Its rescaling
+$$
+\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{t/\beta}^{\tilde\rho}(a)
+ =\tilde\rho^{-it/\beta}a\tilde\rho^{it/\beta}
+$$
+satisfies the KMS condition at $\beta$: the substitution $s=t/\beta$ stretches the analytic strip in $t$ by $\beta$. For the Gibbs state $\tilde\rho_\beta=e^{-\beta H}/Z$, the constant $\log Z$ in $K=\beta H+\log Z\,e_t$ is central, so
+$$
+\sigma_t^{\tilde\rho_\beta,\beta}(a)
+ =\sigma_{t/\beta}^{\tilde\rho_\beta}(a)
+ =e^{itH}ae^{-itH},
+$$
+which is the flow of the Gibbs theorem. Thus the modular flow of a Gibbs state is the thermal flow after rescaling by $1/\beta$, and its KMS parameter is the inverse-temperature parameter $\beta$.
+
+**Proposition (twisted periodicity and reflection).** For the Gibbs state, the analytically continued two-point function
+$$
+G_{a,b}(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,a(\tau)b\bigr),
+\qquad a(\tau)=e^{\tau H}ae^{-\tau H},
+$$
+obeys the twisted periodicity
+$$
+G_{a,b}(\tau+\beta)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,b\,a(\tau)\bigr),
+$$
+which exchanges the order of the two insertions rather than leaving the fixed-order function unchanged. The equivalent boundary form is the reflection law
+$$
+G_{a,b}(\tau)=G_{b,a}(\beta-\tau)
+\qquad(0\le\tau\le\beta).
+$$
+
+*Proof.* Insert $\tilde\rho_\beta=e^{-\beta H}/Z$ and use the commutation of $e^{\tau H}$ with $H$: cyclicity gives
+$$
+G_{a,b}(\tau+\beta)=\frac{2}{Z}\,\mathrm{Sc}\bigl(e^{-\beta H}e^{(\tau+\beta)H}ae^{-(\tau+\beta)H}b\bigr)
+=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,b\,a(\tau)\bigr).
+$$
+The reflection law follows by reinserting the trace and changing variables.
+
+### KMS Boundary Checks on the Two-Level Example
+
+**Boundary check, $a=b=\widetilde\Pi_{\mathrm{id},--}$.** Since $\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},--})=e^{-\beta\omega\widetilde\Pi_{\mathrm{id},--}}\widetilde\Pi_{\mathrm{id},--}e^{\beta\omega\widetilde\Pi_{\mathrm{id},--}}=\widetilde\Pi_{\mathrm{id},--}$ (because $\widetilde\Pi_{\mathrm{id},--}$ commutes with $H$),
+$$
+\omega_\beta(\widetilde\Pi_{\mathrm{id},--}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},--}))=\omega_\beta(\widetilde\Pi_{\mathrm{id},--})=p_1
+ =\omega_\beta(\widetilde\Pi_{\mathrm{id},--}\widetilde\Pi_{\mathrm{id},--}). \qquad\checkmark
+$$
+
+**Boundary check, off-diagonal.** In the Peirce-basis matrix units, let $L$ be a nonzero corner unit; thus $L\in\widetilde\Pi_{\mathrm{id},++}\mathbb B\widetilde\Pi_{\mathrm{id},--}$, and $L^*$ belongs to the opposite corner, with
+$$
+L^*L=\widetilde\Pi_{\mathrm{id},--},\qquad LL^*=\widetilde\Pi_{\mathrm{id},++}.
+$$
+Because $E_+=0$ and $E_-=\omega$,
+$$
+\sigma_{i\beta}(L)=e^{-\beta H}Le^{\beta H}=e^{\beta\omega}L.
+$$
+The boundary relation at $t=0$ for $a=L^*$, $b=L$ reads
+$$
+\omega_\beta\bigl(L^*\sigma_{i\beta}(L)\bigr)
+ =e^{\beta\omega}\omega_\beta(L^*L)
+ =e^{\beta\omega}p_1,
+$$
+while the opposite ordering is
+$$
+\omega_\beta\bigl(LL^*\bigr)=\omega_\beta(\widetilde\Pi_{\mathrm{id},++})=p_0.
+$$
+Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal content of the KMS condition.
+
+## The Thermal Circle and Matsubara Frequencies
+
+**Definition.** Let $\beta>0$. The **thermal circle** is the real line of Euclidean time parameter with period $\beta$, with the operator-valued strip condition below. For $a,b\in\mathbb B$ and complex $\tau$, put
+$$
+a(\tau)=e^{\tau H}a e^{-\tau H},
+\qquad
+G_{a,b}(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta a(\tau)b\bigr).
+$$
+The function is entire in $\tau$ because the algebra is finite-dimensional.
+
+**Proposition (twisted periodicity).** For all $a,b\in\mathbb B$ and all $\tau$,
+$$
+G_{a,b}(\tau+\beta)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,b\,a(\tau)\bigr).
+$$
+In particular, the KMS boundary relation is
+$$
+G_{a,b}(it+\beta)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,b\,\sigma_t(a)\bigr),
+\qquad \sigma_t(a)=e^{itH}ae^{-itH}.
+$$
+
+*Proof.* Substitute $\tilde\rho_\beta=e^{-\beta H}/Z$ and use cyclicity:
+$$
+\begin{aligned}
+G_{a,b}(\tau+\beta)
+ &=\frac1Z2\,\mathrm{Sc}\bigl(e^{-\beta H}e^{(\tau+\beta)H}ae^{-(\tau+\beta)H}b\bigr)\\
+ &=\frac1Z2\,\mathrm{Sc}\bigl(e^{\tau H}ae^{-\tau H}e^{-\beta H}b\bigr)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta b a(\tau)\bigr),
+\end{aligned}
+$$
+where the last equality uses once more the cyclic move of $e^{-\beta H}$. The boundary form is read at $\tau=it+\beta$ and with the real-time flow $\sigma_t$, since $a(it)=e^{itH}ae^{-itH}=\sigma_t(a)$; it is the twisted shift with the insertions exchanged.
+
+**Reading.** The shift $\tau\mapsto\tau+\beta$ does not leave the fixed-order function unchanged; it moves $b$ to the opposite side of $a(\tau)$. That is the precise sense in which the correlation function lives on a circle of circumference $\beta$: the circle has a twisted boundary condition, with bosonic operators periodic and fermionic operators antiperiodic under the standard spin-statistics convention. The algebraic KMS relation is the boundary exchange.
+
+## Matsubara Frequencies
+
+A function on the circle of circumference $\beta$ with the suitable (periodic or antiperiodic) boundary condition has Fourier frequencies
+$$
+\omega_n^{(\mathrm B)}=\frac{2\pi n}{\beta},
+\qquad
+\omega_n^{(\mathrm F)}=\frac{(2n+1)\pi}{\beta},
+\qquad n\in\mathbb Z.
+$$
+These are the **Matsubara frequencies**. In the biquaternion algebra the frequencies are not introduced as an approximation: the spectral expansion of the finite-dimensional correlator is a finite sum of exponentials in $\tau$, and the thermal circle packages the KMS shift.
+
+**Example.** For the two-level Hamiltonian $H=\omega\widetilde\Pi_{\mathrm{id},--}$ of the preceding article, the off-diagonal Euclidean correlator has a single frequency $\omega$:
+$$
+G_{L^*,L}(\tau)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta e^{\tau H}L^*e^{-\tau H}L\bigr)
+ =e^{\tau\omega}p_1,
+$$
+where $L\in\widetilde\Pi_{\mathrm{id},++}\mathbb B\widetilde\Pi_{\mathrm{id},--}$ is a corner matrix unit and $p_1=1/(1+e^{\beta\omega})$. The shift gives
+$$
+G_{L^*,L}(\tau+\beta)=e^{\tau\omega}e^{\beta\omega}p_1
+ =e^{\tau\omega}p_0
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta L (L^*)(\tau)\bigr),
+$$
+in agreement with the twisted periodicity. The exponential $e^{\tau\omega}$ is the contribution of the single Matsubara mode with energy difference $\omega$; the period appears only through the KMS relation, not as a periodicity of this fixed-order exponential alone.
+
+## Thermal Time and Modular Time
+
+**Definition.** Let $\tilde\rho$ be a faithful biquaternion state with modular Hamiltonian $K=-\log\tilde\rho$. The **modular time** parameter $s\in\mathbb R$ is the parameter of
+$$
+\sigma_s^{\tilde\rho}(a)=e^{isK}ae^{-isK}.
+$$
+The modular flow satisfies the KMS condition at parameter $1$. For a Gibbs state at inverse temperature $\beta$, the modular Hamiltonian is
+$$
+K_\beta=\beta H+\ln Z(\beta)\,e_t,
+$$
+with $\ln Z$ central, so
+$$
+\sigma_s^{\tilde\rho_\beta}(a)=e^{is\beta H}ae^{-is\beta H}.
+$$
+
+**Definition.** The **thermal time** of the Gibbs state is the rescaled flow
+$$
+t=\beta s,
+\qquad
+\alpha_t(a)=e^{itH}ae^{-itH}.
+$$
+Thus thermal time is the modular flow of the Gibbs state, with the dimensionless modular parameter rescaled by $\beta$.
+
+**Proposition (analytic width).** The flow $\alpha_t$ satisfies the KMS condition at $\beta$: its analytic continuation has strip width $\beta$ in the imaginary time direction. The modular flow $\sigma_s^{\tilde\rho}$ has strip width $1$ in $s$; the rescaling $t=\beta s$ multiplies the width by $\beta$.
+
+*Proof.* The rescaling of the strip is immediate from $\operatorname{Im}t=\beta\operatorname{Im}s$. The KMS property of $\sigma_s^{\tilde\rho}$ at parameter $1$ was proved in *Biquaternion Thermality*; applying $s=t/\beta$ transports it to parameter $\beta$.
+
+**The maximally mixed case.** If $\tilde\rho=e_t/2$, then $K=-\log(e_t/2)=(\ln2)e_t$, which is central. The modular flow is trivial:
+$$
+\sigma_s^{e_t/2}(a)=e^{is(\ln2)e_t}ae^{-is(\ln2)e_t}=a.
+$$
+This is the infinite-temperature limit $\beta\to0$: the Hamiltonian contribution vanishes in the modular flow and only the normalization constant remains.
+
+**The zero-temperature limit.** As $\beta\to\infty$, the Gibbs state approaches the ground projection and the modular flow becomes the Hamiltonian flow on the ground sector; the KMS strip becomes infinitely wide, which is the formal signal that the ground state is a pure rather than a faithful thermal state.
+
+## Worked Checks
+
+1. **Rescaling identity.** For the Gibbs state with modular Hamiltonian $K=\beta H+\ln Z\,e_t$,
+   $$
+   e^{isK}=e^{is\beta H}e^{is\ln Z}=e^{i\beta s H},
+   $$
+   since the scalar $e^{is\ln Z}$ is central and cancels in the conjugation $e^{isK}ae^{-isK}$. Hence $\sigma_s^{\tilde\rho_\beta}=\alpha_{\beta s}$, so thermal time and modular time differ by the factor $\beta$.
+2. **Two-level gap.** For $H=\omega\widetilde\Pi_{\mathrm{id},--}$ and $x=e^{-\beta\omega}$,
+   $$
+   G_{L^*,L}(0)=p_1=\frac{x}{1+x},
+   \qquad
+   G_{L^*,L}(\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta L L^*)=p_0=\frac{1}{1+x}.
+   $$
+   The ratio is $p_0/p_1=e^{\beta\omega}$, the Boltzmann factor of the gap.
+3. **Matsubara grid.** For $\beta\omega=\ln3$, the fundamental Matsubara spacing is $2\pi/\beta=2\pi\omega/\ln3$. The thermal correlation $e^{\tau\omega}$ is not itself periodic, but its KMS-shifted value is the opposite-order trace with the Boltzmann ratio; this is the correct finite-dimensional form of the periodic Euclidean correlator.
+
+## Limits
+
+The article is finite-dimensional and algebraic. The Hamiltonian $H$ is a Hermitian element of $\mathbb B_\Psi$; the exponential and the logarithm are the spectral calculus of the two-point spectrum; the trace is $2\,\mathrm{Sc}$. The KMS condition is an exact finite-dimensional identity, not an asymptotic statement and not an infinite-dimensional theorem; the uniqueness proof uses an eigen-idempotent family and corner matrix units. The inverse temperature $\beta$ is the parameter of the Gibbs state, equivalently the width of the analytic strip of its correlation functions; it is not a physical temperature. The thermal circle is the period in the Euclidean parameter of the correlation function; the modular flow is an automorphism group of the algebra, not a physical time evolution. The article assumes no physical action, no spacetime, no dynamics and no thermodynamic law beyond the algebraic identities stated and proved.
+
 ## Summary
 
 | object | formula | two-level value at $x=e^{-\beta\omega}$ |
@@ -187,13 +451,34 @@ in agreement with the direct relative entropy, as the variational identity requi
 | partition function | $Z=2\,\mathrm{Sc}(e^{-\beta H})$ | $1+x$ |
 | Gibbs state | $\tilde\rho_\beta=e^{-\beta H}/Z$ | $(p_0,p_1)=(1/(1+x),x/(1+x))$ |
 | free energy | $F=-\beta^{-1}\ln Z$ | $-\beta^{-1}\ln(1+x)$ |
-| modular Hamiltonian | $K=-\log\tilde\rho_\beta$ | $\beta\omega\widetilde\Pi_{\mathrm{id},--}+\ln(1+x)e_t$ |
-| variational identity | $S(\tilde\rho\|\tilde\rho_\beta)=\beta(\mathcal F_\beta(\tilde\rho)-F)$ | checked above |
+| modular Hamiltonian | $K=-\log\tilde\rho$ | $\beta\omega\widetilde\Pi_{\mathrm{id},--}+\ln(1+x)e_t$ |
+| variational identity | $S(\tilde\rho\|\tilde\rho_\beta)=\beta(\mathcal F_\beta(\tilde\rho)-F)$ | checked in the text |
+| KMS condition | $F_{a,b}(t+i\beta)=\omega(\sigma_t(b)a)$ | characterizes the Gibbs state |
+| modular flow | $\sigma_t^{\tilde\rho}(a)=\tilde\rho^{-it}a\tilde\rho^{it}$ | KMS at parameter $1$; rescaled by $\beta$ for the Gibbs state |
+| twisted periodicity | $G_{a,b}(\tau+\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta b a(\tau))$ | exchange of operator order, not fixed-order periodicity |
+| thermal time | $t=\beta s$ | KMS strip width $\beta$; Matsubara frequencies $2\pi n/\beta$ |
+
+The variational principle identifies the Gibbs state as the unique minimizer of $\mathcal F_\beta$. The KMS condition is exact in finite dimension: the Gibbs state satisfies it and is the unique state that does. The modular flow of a faithful state is KMS at parameter $1$; for a Gibbs state the modular Hamiltonian is $K=\beta H+\ln Z\,e_t$, the central term drops out of inner automorphisms, and the rescaled flow $t=\beta s$ is the Hamiltonian flow with KMS strip width $\beta$. The inverse temperature is the circumference of the thermal circle, with Matsubara grid $2\pi n/\beta$ (bosonic) and $(2n+1)\pi/\beta$ (fermionic); the finite-dimensional correlator has twisted periodicity. The maximally mixed state has central modular Hamiltonian $(\ln2)e_t$ and trivial modular flow.
+
+## Summary of Notation
+
+| symbol | meaning |
+| --- | --- |
+| $\beta>0$ | inverse-temperature parameter |
+| $Z(\beta)$ | partition function $2\,\mathrm{Sc}(e^{-\beta H})$ |
+| $\tilde\rho_\beta$ | Gibbs state $e^{-\beta H}/Z$ |
+| $F_\beta$ | free energy $-\beta^{-1}\ln Z$ |
+| $K$ | modular Hamiltonian $-\log\tilde\rho$ |
+| $\sigma_t(a)$ | Hamiltonian automorphism $e^{itH}ae^{-itH}$ |
+| $\sigma_t^{\tilde\rho}(a)$ | modular flow $\tilde\rho^{-it}a\tilde\rho^{it}$ |
+| $G_{a,b}(\tau)$ | Euclidean two-point function $2\,\mathrm{Sc}(\tilde\rho_\beta a(\tau)b)$ |
+| $L$ | off-diagonal corner matrix unit |
 
 ## Further Reading
 
+- [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The Part V Gibbs state and variational principle.
+- [Thermality: The KMS Condition and the Modular Flow](thermality-the-kms-condition-and-the-modular-flow.html). The Part V KMS condition and modular flow.
+- [Temperature as a Period and Thermal Time](temperature-as-a-period-and-thermal-time.html). The Part V period and thermal-time reading.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Relative entropy and the state cone.
-- [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The modular flow and the KMS condition.
-- [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment.
-- [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator-theoretic origin of the modular Hamiltonian.
-- [Information Thermodynamics: Erasure, Work and the Demon](information-thermodynamics-erasure-work-and-the-demon.html). The finite-dimensional thermodynamics upstream.
+- [The Tomita Operator and the $J$-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator origin of the modular pair.
+- [Biquaternion Information Thermodynamics: Erasure, Work and the Demon](biquaternion-information-thermodynamics-erasure-work-and-the-demon.html). The finite-dimensional information thermodynamics.
