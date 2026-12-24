@@ -23,7 +23,7 @@ x=\tfrac12\bigl(x+\sigma(x)\bigr)+\tfrac12\bigl(x-\sigma(x)\bigr)
 $$
 with the first summand in $A^{+}$ and the second in $A^{-}$.
 
-*Proof.* The involution is linear and satisfies $\sigma^{2}=\mathrm{id}$, so its eigenvalues lie in $\{1,-1\}$; the displayed formula is the projection onto the two eigenspaces, and an element in both satisfies $x=-x$, hence $x=0$. $\square$
+*Proof.* The involution is linear and satisfies $\sigma^{2}=\mathrm{id}$, so its eigenvalues lie in $\{1,-1\}$; the displayed formula is the projection onto the two eigenspaces, and an element in both satisfies $x=-x$, hence $x=0$.
 
 The sector names are labels of the eigenspaces. No physical model, no matter and no dynamics is assumed by the definition. The letters $\mathbb B_\Phi$ and $\mathbb B_\Psi$ are reserved for the biquaternion instance; a general article writes $A^{-}$ and $A^{+}$.
 
@@ -49,7 +49,7 @@ $$
 \sigma(xy)=\epsilon_x\epsilon_y yx,\qquad
 \sigma(yx)=\epsilon_x\epsilon_y xy.
 $$
-Hence $\sigma(xy-yx)=\epsilon_x\epsilon_y(yx-xy)=-\epsilon_x\epsilon_y(xy-yx)$ and $\sigma(xy+yx)=\epsilon_x\epsilon_y(xy+yx)$. Reading the two equations for $(\epsilon_x,\epsilon_y)=(1,1),(1,-1),(-1,-1)$ gives the six inclusions. $\square$
+Hence $\sigma(xy-yx)=\epsilon_x\epsilon_y(yx-xy)=-\epsilon_x\epsilon_y(xy-yx)$ and $\sigma(xy+yx)=\epsilon_x\epsilon_y(xy+yx)$. Reading the two equations for $(\epsilon_x,\epsilon_y)=(1,1),(1,-1),(-1,-1)$ gives the six inclusions.
 
 In particular $A^{-}$ is a Lie algebra for the commutator; under the symmetrised product $A^{-}$ lands in $A^{+}$, so $A^{-}$ is not a Jordan subalgebra of $A$ in general. The full product $A^{-}\cdot A^{-}$ has, in general, non-zero components in both sectors.
 
@@ -68,7 +68,7 @@ A^{+}=\mathbb B_\Psi=\{q_te_t+i\vec q':q_t\in\mathbb R,\ \vec q'\in\mathbb R^3\}
 $$
 with real dimensions $4$ and $4$. The commutator Lie algebra $A^{-}$ is $\mathfrak{u}(2)\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)$; the product split and the central exchange by $i$ are in [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html) and [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The general series treats the biquaternion series as the instance [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 
-*Proof of the examples.* For $\mathbb H$ with quaternion conjugation, writing $q=a+\vec v$ with $a\in\mathbb R$, $\vec v\in\operatorname{Im}\mathbb H$ gives $\sigma(q)=a-\vec v$; hence $A^{+}=\mathbb R$ and $A^{-}=\operatorname{Im}\mathbb H$. The commutator satisfies $[i,j]=ij-ji=k-(-k)=2k$ and cyclically, so $A^{-}$ is the three-dimensional Lie algebra $\mathfrak{su}(2)$; the norm $q^{\natural}q=a^{2}+|\vec v|^{2}$ restricts to the positive definite form $|\vec v|^{2}$ on $A^{-}$. For $M_2(\mathbb R)$ with $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, the computation $\sigma\begin{pmatrix}a&b\\c&d\end{pmatrix}=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ shows that $\sigma(X)=-X$ is $d=-a$, with $b,c$ free, so $A^{-}=\{\begin{pmatrix}a&b\\c&-a\end{pmatrix}\}=\mathfrak{sl}_2(\mathbb R)$; the determinant is $-a^{2}-bc$, of signature $(1,2)$, and $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ is a non-zero isotropic element. For $M_n(\mathbb R)$ with transpose, $\sigma(X)=-X$ is the antisymmetry condition, whose dimension is $n(n-1)/2$, and for $M_n(\mathbb C)$ with conjugate transpose it is the skew-Hermitian condition $X^{*}=-X$, the Lie algebra $\mathfrak{u}(n)$. For $\mathbb B\cong M_2(\mathbb C)$ with Hermitian conjugation, $A^{-}$ is the anti-Hermitian sector, which is $\mathfrak{u}(2)$ under the commutator, and its real dimension is $4$, equal to the dimension of the Hermitian sector. $\square$
+*Proof of the examples.* For $\mathbb H$ with quaternion conjugation, writing $q=a+\vec v$ with $a\in\mathbb R$, $\vec v\in\operatorname{Im}\mathbb H$ gives $\sigma(q)=a-\vec v$; hence $A^{+}=\mathbb R$ and $A^{-}=\operatorname{Im}\mathbb H$. The commutator satisfies $[i,j]=ij-ji=k-(-k)=2k$ and cyclically, so $A^{-}$ is the three-dimensional Lie algebra $\mathfrak{su}(2)$; the norm $q^{\natural}q=a^{2}+|\vec v|^{2}$ restricts to the positive definite form $|\vec v|^{2}$ on $A^{-}$. For $M_2(\mathbb R)$ with $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, the computation $\sigma\begin{pmatrix}a&b\\c&d\end{pmatrix}=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ shows that $\sigma(X)=-X$ is $d=-a$, with $b,c$ free, so $A^{-}=\{\begin{pmatrix}a&b\\c&-a\end{pmatrix}\}=\mathfrak{sl}_2(\mathbb R)$; the determinant is $-a^{2}-bc$, of signature $(1,2)$, and $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ is a non-zero isotropic element. For $M_n(\mathbb R)$ with transpose, $\sigma(X)=-X$ is the antisymmetry condition, whose dimension is $n(n-1)/2$, and for $M_n(\mathbb C)$ with conjugate transpose it is the skew-Hermitian condition $X^{*}=-X$, the Lie algebra $\mathfrak{u}(n)$. For $\mathbb B\cong M_2(\mathbb C)$ with Hermitian conjugation, $A^{-}$ is the anti-Hermitian sector, which is $\mathfrak{u}(2)$ under the commutator, and its real dimension is $4$, equal to the dimension of the Hermitian sector.
 
 ## Idempotents and Nilpotents
 
@@ -87,7 +87,7 @@ In a complex $*$-algebra the scalar $i$ of the base field exchanges the sectors:
 
 For the tangent space, a differentiable curve $u(t)\in U(A)$ with $u(0)=1$ has $u(t)^{*}u(t)=1$; differentiating at $t=0$ gives $u'(0)^{*}+u'(0)=0$, so $u'(0)\in A^{-}$. Conversely, for $x\in A^{-}$ one has $x^{*}=-x$, hence $\exp(x)^{*}=\exp(x^{*})=\exp(-x)=\exp(x)^{-1}$, so $\exp(x)\in U(A)$ and its tangent at $0$ is $x$. Thus $T_1U(A)=A^{-}$. In finite dimension $U(A)$ is a Lie group and its Lie bracket is the commutator; since $A^{-}$ is closed under the commutator by the closure table, it is the Lie algebra of $U(A)$.
 
-In a complex $*$-algebra, $\sigma(ix)=\bar i\,\sigma(x)=-i\,\sigma(x)$; hence for $x\in A^{+}$ the element $ix$ is anti-fixed, and for $x\in A^{-}$ it is fixed. Since $i^{-1}=-i$, multiplication by $i$ gives $iA^{+}=A^{-}$ and $iA^{-}=A^{+}$. $\square$
+In a complex $*$-algebra, $\sigma(ix)=\bar i\,\sigma(x)=-i\,\sigma(x)$; hence for $x\in A^{+}$ the element $ix$ is anti-fixed, and for $x\in A^{-}$ it is fixed. Since $i^{-1}=-i$, multiplication by $i$ gives $iA^{+}=A^{-}$ and $iA^{-}=A^{+}$.
 
 ## Summary
 

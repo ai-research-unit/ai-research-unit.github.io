@@ -12,11 +12,11 @@ The matrix algebras $M_n(\mathbb R)$ with the transpose and $M_n(\mathbb C)$ wit
 - For $A=M_n(\mathbb R)$: $A^{+}=\mathrm{Sym}_n(\mathbb R)$ of dimension $n(n+1)/2$ and $A^{-}=\mathfrak{so}(n)$ of dimension $n(n-1)/2$.
 - For $A=M_n(\mathbb C)$ as a real algebra: $A^{+}=\mathrm{Herm}_n(\mathbb C)$ and $A^{-}=\{X:X^{*}=-X\}$ (the skew-Hermitian matrices), each of real dimension $n^{2}$.
 
-*Proof.* The fixed and anti-fixed spaces of the transpose and the conjugate transpose are the symmetric/skew-symmetric and Hermitian/skew-Hermitian matrices; the dimensions are the standard ones. $\square$
+*Proof.* The fixed and anti-fixed spaces of the transpose and the conjugate transpose are the symmetric/skew-symmetric and Hermitian/skew-Hermitian matrices; the dimensions are the standard ones.
 
 **Proposition (exchange).** The real matrix algebra $M_n(\mathbb R)$ has no exchange for every $n\ge1$: for $n=1$, $A^{-}=\{0\}$; for $n\ge2$, $\dim A^{+}\ne\dim A^{-}$. The complex matrix algebra $M_n(\mathbb C)$ has the central exchange $J(X)=iX$, with $J^{2}=-\mathrm{id}$, $J\sigma=-\sigma J$, and the coordinate dictionary $X=S+K\mapsto JX=iS+iK$ with $iX$ Hermitian when $X$ is skew-Hermitian and skew-Hermitian when $X$ is Hermitian.
 
-*Proof.* The dimension formula for the real case and the existence criterion of [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html); in the complex case $j=iI$ is central, $j^{2}=-I$, $\sigma(jI)=(-i)I=-jI$, and $(iX)^{*}=-iX^{*}$ exchanges the parities. $\square$
+*Proof.* The dimension formula for the real case and the existence criterion of [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html); in the complex case $j=iI$ is central, $j^{2}=-I$, $\sigma(jI)=(-i)I=-jI$, and $(iX)^{*}=-iX^{*}$ exchanges the parities.
 
 ## The Forms and their Inertias
 
@@ -27,13 +27,13 @@ $$
 H(X^{\mathsf T},Y^{\mathsf T})=\operatorname{tr}(XY^{\mathsf T})=H(X,Y),\qquad
 H(XY,Z)=\operatorname{tr}(Y^{\mathsf T}X^{\mathsf T}Z)=H(Y,X^{\mathsf T}Z),
 $$
-and in the complex case the same two identities hold with the conjugate transpose and with $\operatorname{Re}\operatorname{tr}$ in place of $\operatorname{tr}$. $\square$
+and in the complex case the same two identities hold with the conjugate transpose and with $\operatorname{Re}\operatorname{tr}$ in place of $\operatorname{tr}$.
 
 **Proposition (inertias and orthogonality).** The sectors are orthogonal for $H$ and for $N$ (in the real case) and for $\operatorname{Re}N$ (in the complex case).
 - $A=M_n(\mathbb R)$: $H=N$ on $A^{+}=\mathrm{Sym}_n$ (both equal $\operatorname{tr}(X^{\mathsf T}X)$) and $N=-H$ on $A^{-}=\mathfrak{so}(n)$ (since $X^{\mathsf T}=-X$ gives $\operatorname{tr}(X^{2})=-\operatorname{tr}(X^{\mathsf T}X)$). Inertias: $N^{+}$ is $(n(n+1)/2,0)$, $N^{-}$ is $(0,n(n-1)/2)$; the ambient inertia of $N=\operatorname{tr}(X^{2})$ is $(n(n+1)/2,n(n-1)/2)$.
 - $A=M_n(\mathbb C)$: $N$ is positive real on the Hermitian sector ($N(X)=\operatorname{tr}(XX^{*})>0$ for $X\ne0$) and negative real on the skew-Hermitian sector ($N(X)=-\operatorname{tr}(XX^{*})<0$). Inertias: $N^{+}$ is $(n^{2},0)$, $N^{-}$ is $(0,n^{2})$; the real form $\operatorname{Re}N$ has inertia $(n^{2},n^{2})$.
 
-*Proof.* On symmetric $X$ one has $X^{\mathsf T}=X$, hence $\operatorname{tr}(X^{2})=\operatorname{tr}(X^{\mathsf T}X)$ positive definite; on skew $X$ one has $X^{\mathsf T}=-X$, hence $\operatorname{tr}(X^{2})=-\operatorname{tr}(X^{\mathsf T}X)$ negative definite. In the complex case, on Hermitian $X$, $\operatorname{tr}(X^{2})=\operatorname{tr}(XX^{*})$, and on skew-Hermitian $X$, $\operatorname{tr}(X^{2})=-\operatorname{tr}(XX^{*})$; for $X=S+K$ decomposed into Hermitian and skew-Hermitian parts, $\operatorname{Re}\operatorname{tr}(X^{2})=\operatorname{tr}(S^{2})-\operatorname{tr}(KK^{*})$ because $\operatorname{Re}\operatorname{tr}(SK)=0$ (the trace of a product of a Hermitian and a skew-Hermitian matrix is purely imaginary). $\square$
+*Proof.* On symmetric $X$ one has $X^{\mathsf T}=X$, hence $\operatorname{tr}(X^{2})=\operatorname{tr}(X^{\mathsf T}X)$ positive definite; on skew $X$ one has $X^{\mathsf T}=-X$, hence $\operatorname{tr}(X^{2})=-\operatorname{tr}(X^{\mathsf T}X)$ negative definite. In the complex case, on Hermitian $X$, $\operatorname{tr}(X^{2})=\operatorname{tr}(XX^{*})$, and on skew-Hermitian $X$, $\operatorname{tr}(X^{2})=-\operatorname{tr}(XX^{*})$; for $X=S+K$ decomposed into Hermitian and skew-Hermitian parts, $\operatorname{Re}\operatorname{tr}(X^{2})=\operatorname{tr}(S^{2})-\operatorname{tr}(KK^{*})$ because $\operatorname{Re}\operatorname{tr}(SK)=0$ (the trace of a product of a Hermitian and a skew-Hermitian matrix is purely imaginary).
 
 **Proposition (the companion forms).** In both matrix algebras $\tau$ is cyclic and real-valued and $H(X,Y)=\tau(X\sigma(Y))$, so the collapse of [The Forms and Norms of the Two Sectors Compared](the-forms-and-norms-of-the-two-sectors-compared.html) holds:
 $$
@@ -41,7 +41,7 @@ P^{+}=H^{+},\qquad P^{-}=-H^{-}.
 $$
 With $J_{0}=\sigma$ (the involution as a fundamental symmetry) the companion $\mathrm{Kr}$ also collapses: $\mathrm{Kr}(X,Y)=H(\sigma X,Y)$ equals $P(X,Y)$ on the whole algebra and equals $sH(X,Y)$ on the sector $A^{s}$.
 
-*Proof.* $H(X,Y)=\tau(X\sigma(Y))$ is the identity checked above; the collapse is the proposition of the forms article; for $J_{0}=\sigma$, on a sector $A^{s}$ one has $H(\sigma X,Y)=\tau((\sigma X)(\sigma Y))=\tau(XY)$ because $(\sigma X)(\sigma Y)=s^{2}XY=XY$, and this equals $P(X,Y)=sH(X,Y)$ on $A^{s}$. $\square$
+*Proof.* $H(X,Y)=\tau(X\sigma(Y))$ is the identity checked above; the collapse is the proposition of the forms article; for $J_{0}=\sigma$, on a sector $A^{s}$ one has $H(\sigma X,Y)=\tau((\sigma X)(\sigma Y))=\tau(XY)$ because $(\sigma X)(\sigma Y)=s^{2}XY=XY$, and this equals $P(X,Y)=sH(X,Y)$ on $A^{s}$.
 
 ## The Reduced Polynomial and the Strata
 

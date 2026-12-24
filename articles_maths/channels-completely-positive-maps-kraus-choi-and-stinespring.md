@@ -17,7 +17,7 @@ $$
 
 **Proposition.** A channel sends states to states.
 
-*Proof.* If $\rho\in A^{+}$ and $\tau_A(\rho)=1$, then $\mathcal E(\rho)\ge0$ by positivity and $\tau_B(\mathcal E(\rho))=\tau_A(\rho)=1$. $\square$
+*Proof.* If $\rho\in A^{+}$ and $\tau_A(\rho)=1$, then $\mathcal E(\rho)\ge0$ by positivity and $\tau_B(\mathcal E(\rho))=\tau_A(\rho)=1$.
 
 **Definition.** A channel is **unital** if $\mathcal E(1_A)=1_B$, and **trace preserving** if $\tau_B\circ\mathcal E=\tau_A$. The two conditions are independent: a channel is trace preserving by definition, and it is unital exactly when its adjoint is trace preserving.
 
@@ -29,7 +29,7 @@ $$
 $$
 The map is trace preserving if and only if $\sum_\alpha K_\alpha^{*}K_\alpha=1_n$; it is unital if and only if $\sum_\alpha K_\alpha K_\alpha^{*}=1_m$.
 
-*Proof.* This is Choi's theorem; for a completely positive map the Choi matrix is positive and admits a decomposition in rank-one operators, whose factors give the $K_\alpha$. The trace conditions follow by expanding $\operatorname{tr}(\mathcal E(a))$. $\square$
+*Proof.* This is Choi's theorem; for a completely positive map the Choi matrix is positive and admits a decomposition in rank-one operators, whose factors give the $K_\alpha$. The trace conditions follow by expanding $\operatorname{tr}(\mathcal E(a))$.
 
 **Definition.** The **Choi matrix** of $\mathcal E:M_n(\mathbb C)\to M_m(\mathbb C)$ is
 $$
@@ -41,7 +41,7 @@ The **Choi rank** is $\operatorname{rank}J(\mathcal E)$; it equals the minimal n
 
 **Proposition (Choi rank is intrinsic).** $\operatorname{rank}J(\mathcal E)$ does not depend on the Kraus presentation and equals the minimal number of Kraus operators.
 
-*Proof.* $J(\mathcal E)=\sum_\alpha \operatorname{vec}(K_\alpha)\operatorname{vec}(K_\alpha)^{*}$; the rank of the sum of the rank-one terms equals the dimension of the span of the $\operatorname{vec}(K_\alpha)$, which is the minimal Kraus length. $\square$
+*Proof.* $J(\mathcal E)=\sum_\alpha \operatorname{vec}(K_\alpha)\operatorname{vec}(K_\alpha)^{*}$; the rank of the sum of the rank-one terms equals the dimension of the span of the $\operatorname{vec}(K_\alpha)$, which is the minimal Kraus length.
 
 **Proposition (Stinespring dilation).** Let $A=M_n(\mathbb C)$, $B=M_m(\mathbb C)$ and let $\mathcal E$ be completely positive with Kraus length $r$. There are a Hilbert space $K=\mathbb C^{m}\otimes\mathbb C^{r}$, a unital $*$-homomorphism $\pi(a)=a\otimes1_r$ and an isometry $V:\mathbb C^{n}\to K$ such that
 $$
@@ -49,7 +49,7 @@ $$
 $$
 Equivalently, $\mathcal E(a)=V^{*}(a\otimes1_r)V$ under the identification $M_m(\mathbb C)\otimes M_r(\mathbb C)\cong M_{mr}(\mathbb C)$.
 
-*Proof.* Put $V|j\rangle=\sum_\alpha K_\alpha|j\rangle\otimes|e_\alpha\rangle$. Then $V^{*}V=\sum_\alpha K_\alpha^{*}K_\alpha=1$ when the map is trace preserving, and $V^{*}(a\otimes1_r)V=\sum_\alpha K_\alpha a K_\alpha^{*}$. $\square$
+*Proof.* Put $V|j\rangle=\sum_\alpha K_\alpha|j\rangle\otimes|e_\alpha\rangle$. Then $V^{*}V=\sum_\alpha K_\alpha^{*}K_\alpha=1$ when the map is trace preserving, and $V^{*}(a\otimes1_r)V=\sum_\alpha K_\alpha a K_\alpha^{*}$.
 
 For a general finite-dimensional $\mathrm{C}^{*}$-algebra the statement is blockwise; for a map between different blocks the dilation uses a representation of $A$ on a Hilbert space carrying the trace.
 
@@ -61,15 +61,15 @@ $$
 $$
 with $U$ unitary. For a direct sum, a $*$-automorphism is a permutation of isometric blocks composed with a unitary conjugation in each block.
 
-*Proof.* If $\mathcal E$ is a $*$-automorphism then $\mathcal E^{-1}$ is a $*$-automorphism and hence a channel. Conversely, if $\mathcal E$ has a CPTP inverse, both $\mathcal E$ and its inverse preserve pure states and hence map rank-one projections bijectively onto rank-one projections; a linear map of a finite-dimensional $\mathrm{C}^{*}$-algebra that realises such a bijection is a $*$-automorphism (Choi's theorem on positive maps). The description of the automorphism on a direct sum follows from the uniqueness of the minimal ideals. $\square$
+*Proof.* If $\mathcal E$ is a $*$-automorphism then $\mathcal E^{-1}$ is a $*$-automorphism and hence a channel. Conversely, if $\mathcal E$ has a CPTP inverse, both $\mathcal E$ and its inverse preserve pure states and hence map rank-one projections bijectively onto rank-one projections; a linear map of a finite-dimensional $\mathrm{C}^{*}$-algebra that realises such a bijection is a $*$-automorphism (Choi's theorem on positive maps). The description of the automorphism on a direct sum follows from the uniqueness of the minimal ideals.
 
 **Proposition (no inverse unless an automorphism).** If a channel on a simple matrix algebra has Kraus rank at least two, there is no channel $\mathcal F$ with $\mathcal F\circ\mathcal E=\mathcal E\circ\mathcal F=\operatorname{id}$.
 
-*Proof.* A rank-one Kraus form $\mathcal E(a)=KaK^{*}$ with $K^{*}K=1$ in square dimension forces $K$ to be unitary, hence $\mathcal E$ is an automorphism. $\square$
+*Proof.* A rank-one Kraus form $\mathcal E(a)=KaK^{*}$ with $K^{*}K=1$ in square dimension forces $K$ to be unitary, hence $\mathcal E$ is an automorphism.
 
 **Proposition (monotonicity).** Every channel satisfies $D(\mathcal E\rho\|\mathcal E\sigma)\le D(\rho\|\sigma)$; a unital channel satisfies $S(\mathcal E\rho)\ge S(\rho)$.
 
-*Proof.* This is the data-processing inequality, from [Entropy and Relative Entropy on an Informational Sector](entropy-and-relative-entropy-on-an-informational-sector.html). $\square$
+*Proof.* This is the data-processing inequality, from [Entropy and Relative Entropy on an Informational Sector](entropy-and-relative-entropy-on-an-informational-sector.html).
 
 **Definition.** A convex combination of unitary conjugations is a **mixed-unitary** channel. Not every channel is mixed-unitary; the Choi rank is a measure of the non-unitary part of the map.
 

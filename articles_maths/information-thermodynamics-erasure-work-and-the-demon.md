@@ -20,7 +20,7 @@ $$
 S(\rho_\beta)=\beta\,\tau(\rho_\beta H)+\log Z.
 $$
 
-*Proof.* The first identity is the functional calculus for the self-adjoint element $H$; taking the trace against $\rho_\beta$ with the definition of $S$ gives the second. $\square$
+*Proof.* The first identity is the functional calculus for the self-adjoint element $H$; taking the trace against $\rho_\beta$ with the definition of $S$ gives the second.
 
 **Theorem (variational principle).** For every state $\rho$,
 $$
@@ -33,14 +33,14 @@ $$
 D(\rho\|\rho_\beta)=\tau(\rho\log\rho)+\beta\tau(\rho H)+\log Z
 =\beta F(\rho)+\log Z.
 $$
-For $\rho=\rho_\beta$ the same computation gives $\beta F(\rho_\beta)=-\log Z$. Subtracting gives the identity, and nonnegativity of $D$ gives the inequality with equality iff $\rho=\rho_\beta$. $\square$
+For $\rho=\rho_\beta$ the same computation gives $\beta F(\rho_\beta)=-\log Z$. Subtracting gives the identity, and nonnegativity of $D$ gives the inequality with equality iff $\rho=\rho_\beta$.
 
 **Corollary (monotonicity under Gibbs-preserving channels).** If a channel $\mathcal E$ satisfies $\mathcal E(\rho_\beta)=\rho_\beta$, then
 $$
 F(\mathcal E\rho)\le F(\rho).
 $$
 
-*Proof.* $D(\mathcal E\rho\|\rho_\beta)=D(\mathcal E\rho\|\mathcal E\rho_\beta)\le D(\rho\|\rho_\beta)$ by the data-processing inequality; apply the variational principle. $\square$
+*Proof.* $D(\mathcal E\rho\|\rho_\beta)=D(\mathcal E\rho\|\mathcal E\rho_\beta)\le D(\rho\|\rho_\beta)$ by the data-processing inequality; apply the variational principle.
 
 ## Erasure and the Landauer Bound
 
@@ -56,7 +56,7 @@ F(p)-F(\rho)=\beta^{-1}S(\rho)\ge0.
 $$
 Thus the free-energy cost of erasing $\rho$ to a pure state is at least $\beta^{-1}S(\rho)$; for a two-level block with $S(\rho)\le\ln2$, the cost per bit is at least $\beta^{-1}\ln2$.
 
-*Proof.* $F(\rho)=\tau(\rho H)-\beta^{-1}S(\rho)$ and $F(p)=0$ when $S(p)=0$ and $\tau(pH)=0$; the general degenerate case gives $F(p)-F(\rho)=\beta^{-1}S(\rho)$ after the energies cancel. $\square$
+*Proof.* $F(\rho)=\tau(\rho H)-\beta^{-1}S(\rho)$ and $F(p)=0$ when $S(p)=0$ and $\tau(pH)=0$; the general degenerate case gives $F(p)-F(\rho)=\beta^{-1}S(\rho)$ after the energies cancel.
 
 **General form.** Without the degeneracy assumption,
 $$
@@ -70,7 +70,7 @@ F(U\rho U^{*})-F(\rho)=\tau\bigl((U\rho U^{*}-\rho)H\bigr).
 $$
 The work extracted from a cyclic unitary is bounded by the free-energy decrease.
 
-*Proof.* $S(U\rho U^{*})=S(\rho)$ and the definition of $F$. $\square$
+*Proof.* $S(U\rho U^{*})=S(\rho)$ and the definition of $F$.
 
 ## The Record Ledger of the Demon
 
@@ -81,7 +81,7 @@ $$
 \beta W_{\text{extracted}}\le S(\text{record}_{\text{initial}})-S(\text{record}_{\text{final}})\le \ln2\cdot(\text{number of bits erased}).
 $$
 
-*Proof.* Apply the variational principle to the closed cycle: the change of free energy is nonnegative, so $W_{\text{extracted}}\le-\Delta F_{\text{system}}$. The record contributes $-\beta^{-1}\Delta S_{\text{record}}$ to the free energy; erasing one bit changes the record entropy by at most $\ln2$ and costs at least $\beta^{-1}\ln2$ by the Landauer bound. Summing gives the displayed inequality. $\square$
+*Proof.* Apply the variational principle to the closed cycle: the change of free energy is nonnegative, so $W_{\text{extracted}}\le-\Delta F_{\text{system}}$. The record contributes $-\beta^{-1}\Delta S_{\text{record}}$ to the free energy; erasing one bit changes the record entropy by at most $\ln2$ and costs at least $\beta^{-1}\ln2$ by the Landauer bound. Summing gives the displayed inequality.
 
 **Corollary (Szilard).** A one-bit measurement record can be converted back into at most $\beta^{-1}\ln2$ of work; the erasure of the record costs at least $\beta^{-1}\ln2$. The net gain of a cycle that erases its record is not positive.
 

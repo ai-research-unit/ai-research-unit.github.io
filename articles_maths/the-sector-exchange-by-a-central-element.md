@@ -22,7 +22,7 @@ $$
 $$
 \sigma(jx)=\sigma(x)\sigma(j)=-\sigma(x)j=-j\sigma(x).
 $$
-If $\sigma(x)=x$, this is $-jx$; if $\sigma(x)=-x$, this is $jx$. The equalities follow by applying $j$ again and using $j^{2}=-1$. $\square$
+If $\sigma(x)=x$, this is $-jx$; if $\sigma(x)=-x$, this is $jx$. The equalities follow by applying $j$ again and using $j^{2}=-1$.
 
 **The necessity of anti-fixedness.** If $j$ is central with $j^{2}=-1$ but $\sigma(j)=j$, then $\sigma(jx)=\sigma(x)j=j\sigma(x)$, so multiplication by $j$ preserves each sector instead of exchanging them: $jA^{-}\subseteq A^{-}$ and $jA^{+}\subseteq A^{+}$. Thus the sign in $\sigma(j)=\pm j$ decides whether $j$ preserves or exchanges the sectors.
 
@@ -45,7 +45,7 @@ $$
 $$
 as real vector spaces. In particular $\dim_{\mathbb R}(A_{\mathbb C})^{+}=\dim_{\mathbb R}A=\dim_{\mathbb R}(A_{\mathbb C})^{-}$, and left multiplication by $j=i\otimes 1$ exchanges the two sectors.
 
-*Proof.* An element of $A_{\mathbb C}$ is uniquely $x+iy$ with $x,y\in A$. It is fixed by $\sigma_{\mathbb C}$ exactly when $\sigma(x)=x$ and $\sigma(y)=-y$, that is $x\in A^{+}$ and $y\in A^{-}$; it is anti-fixed exactly when $\sigma(x)=-x$ and $\sigma(y)=y$, that is $x\in A^{-}$ and $y\in A^{+}$. $\square$
+*Proof.* An element of $A_{\mathbb C}$ is uniquely $x+iy$ with $x,y\in A$. It is fixed by $\sigma_{\mathbb C}$ exactly when $\sigma(x)=x$ and $\sigma(y)=-y$, that is $x\in A^{+}$ and $y\in A^{-}$; it is anti-fixed exactly when $\sigma(x)=-x$ and $\sigma(y)=y$, that is $x\in A^{-}$ and $y\in A^{+}$.
 
 Thus the material sector of a real algebra does not disappear under complexification: it becomes the imaginary part of the informational sector, $iA^{-}\subset(A_{\mathbb C})^{+}$, and an equality $\dim A^{+}=\dim A^{-}$ that may fail in $A$ holds in $A_{\mathbb C}$. For the quaternions with quaternion conjugation,
 $$
@@ -80,7 +80,7 @@ so $N(j)\in\{\pm1\}$ and $N(jx)=N(j)N(x)$ is the stated sign. Since $j^{2}=-1$ a
 $$
 H(jx,jy)=H(x,\sigma(j)jy)=H(x,(-j)jy)=H(x,-j^{2}y)=H(x,y),
 $$
-and in particular $H(jx)=H(x)$ for the quadratic form. $\square$
+and in particular $H(jx)=H(x)$ for the quadratic form.
 
 ## The Biquaternion Instance
 
@@ -107,7 +107,7 @@ The formulas $N=q_t^{2}-|\vec q'|^{2}$ on $\mathbb B_\Psi$ and $N=-(q'_t)^{2}+|\
 $$
 C_j(\tilde Q)=j\tilde Qj^{*}=j\tilde Q(-j)=-j^{2}\tilde Q=\tilde Q,
 $$
-while $L_j(\tilde Q)=j\tilde Q\ne\tilde Q$ unless $\tilde Q=0$; the two actions are distinct, and $L_j$ is not multiplication by a real scalar since $i\notin\mathbb R$. $\square$
+while $L_j(\tilde Q)=j\tilde Q\ne\tilde Q$ unless $\tilde Q=0$; the two actions are distinct, and $L_j$ is not multiplication by a real scalar since $i\notin\mathbb R$.
 
 ## Summary
 

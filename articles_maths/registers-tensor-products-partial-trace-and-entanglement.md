@@ -26,7 +26,7 @@ $$
 $$
 and the canonical trace $\tau=\tau_1\otimes\cdots\otimes\tau_n$; the tensor product of canonical traces is canonical.
 
-*Proof.* The algebraic tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras is a $\mathrm{C}^{*}$-algebra under the spatial (unique) norm, the involution is an anti-automorphism, and positivity of the trace factors gives $\tau(a^{*}a)=\tau_1\otimes\cdots\otimes\tau_n(a^{*}a)>0$ for $a\ne0$ by positivity of the GNS inner product on each factor. $\square$
+*Proof.* The algebraic tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras is a $\mathrm{C}^{*}$-algebra under the spatial (unique) norm, the involution is an anti-automorphism, and positivity of the trace factors gives $\tau(a^{*}a)=\tau_1\otimes\cdots\otimes\tau_n(a^{*}a)>0$ for $a\ne0$ by positivity of the GNS inner product on each factor.
 
 **Conventions.** A **state of the register** is a state of $A^{\otimes n}$ in the sense of [States and the Positive Cone of the Informational Sector](states-and-the-positive-cone-of-the-informational-sector.html). The factor $A_i$ sits in $A^{\otimes n}$ as the subalgebra $A_i\otimes1\otimes\cdots\otimes1$; its projections and its trace are extended by tensoring with the other order units. The $n$-fold tensor power of a single algebra $A$ is written $A^{\otimes n}$.
 
@@ -43,7 +43,7 @@ $$
 $$
 It is the unique map with these properties.
 
-*Proof.* The elements $a\otimes b$ span $A\otimes B$ over $\mathbb C$ and are linearly independent in the tensor basis, so the formula defines a linear map. On a simple tensor the identity reads $\tau_A(a)\tau_B(b)=\tau_{A\otimes B}(a\otimes b)$, and linearity extends it. Uniqueness holds because the trace functional is non-degenerate on the product basis (or because $\tau_A$ is faithful). $\square$
+*Proof.* The elements $a\otimes b$ span $A\otimes B$ over $\mathbb C$ and are linearly independent in the tensor basis, so the formula defines a linear map. On a simple tensor the identity reads $\tau_A(a)\tau_B(b)=\tau_{A\otimes B}(a\otimes b)$, and linearity extends it. Uniqueness holds because the trace functional is non-degenerate on the product basis (or because $\tau_A$ is faithful).
 
 **Proposition (reduced state).** If $\rho$ is a state of $A\otimes B$, then
 $$
@@ -51,7 +51,7 @@ $$
 $$
 is a state of $A$.
 
-*Proof.* Positivity: for $a\in A^{+}$, $\tau_A(a\,\tau_B(\rho))=\tau_{A\otimes B}((a\otimes1)\rho)\ge0$ since $\rho\ge0$ and $a\otimes1\ge0$; as $\tau_A$ is faithful and $a$ varies over $A^{+}$, $\tau_B(\rho)\ge0$. Normalisation: $\tau_A(\tau_B(\rho))=\tau_{A\otimes B}(\rho)=1$. $\square$
+*Proof.* Positivity: for $a\in A^{+}$, $\tau_A(a\,\tau_B(\rho))=\tau_{A\otimes B}((a\otimes1)\rho)\ge0$ since $\rho\ge0$ and $a\otimes1\ge0$; as $\tau_A$ is faithful and $a$ varies over $A^{+}$, $\tau_B(\rho)\ge0$. Normalisation: $\tau_A(\tau_B(\rho))=\tau_{A\otimes B}(\rho)=1$.
 
 **Convention.** For a register of $n$ factors and a subset $S$ of the factors, $\rho_S$ denotes the partial trace over the complementary factors. For $S=\{i\}$ it is the **reduced state** of factor $i$.
 
@@ -61,7 +61,7 @@ is a state of $A$.
 
 **Proposition.** A state $\rho$ of $A\otimes B$ is product if and only if $\rho_{AB}=\rho_A\otimes\rho_B$ where $\rho_A,\rho_B$ are its partial traces; equivalently, if and only if it has no correlations in the algebraic sense: $\tau_{AB}(\rho(a\otimes b))=\tau_A(\rho_Aa)\tau_B(\rho_Bb)$ for all $a,b$.
 
-*Proof.* The forward implication is the multiplicativity of the tensor trace. Conversely, if the displayed factorisation holds for all $a,b$, the two states agree on the spanning set of pure tensors, hence on $A\otimes B$. $\square$
+*Proof.* The forward implication is the multiplicativity of the tensor trace. Conversely, if the displayed factorisation holds for all $a,b$, the two states agree on the spanning set of pure tensors, hence on $A\otimes B$.
 
 **Proposition (pure product criterion).** Let $\rho$ be a pure state of $A\otimes B$. Then $\rho$ is product if and only if its reduced state $\rho_A$ is pure.
 
@@ -69,7 +69,7 @@ is a state of $A$.
 $$
 0=\tau_{AB}\bigl(((1-p)\otimes1)\rho\bigr)=\tau_A\bigl((1-p)\rho_A\bigr)=\tau_A((1-p)p)=0.
 $$
-Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rho=0$, so $\rho=(p\otimes1)\rho(p\otimes1)=p\otimes\rho_B$ with $\rho_B=\tau_A(\rho)$ a state. $\square$
+Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rho=0$, so $\rho=(p\otimes1)\rho(p\otimes1)=p\otimes\rho_B$ with $\rho_B=\tau_A(\rho)$ a state.
 
 **Remark.** For a general pure bipartite state the reduced states $\rho_A$ and $\rho_B$ have the same nonzero spectrum; this is the Schmidt decomposition, which is stated and proved in the physics-owned article and is used here only as a citation. The **entanglement entropy** of a pure state is $S(\rho_A)$; the criterion above says that it vanishes exactly on product states.
 
@@ -81,7 +81,7 @@ Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rh
 $$
 \Psi=\sum_{k=1}^{r}\sqrt{p_k}\,e_k\otimes|k\rangle\in A\otimes B.
 $$
-Then $\Psi$ is a unit vector in a representation where each $e_k$ is rank one, the projection $\rho_{AB}=|\Psi\rangle\langle\Psi|$ is pure, and tracing out $B$ gives $\sum_kp_ke_k=\rho$. $\square$
+Then $\Psi$ is a unit vector in a representation where each $e_k$ is rank one, the projection $\rho_{AB}=|\Psi\rangle\langle\Psi|$ is pure, and tracing out $B$ gives $\sum_kp_ke_k=\rho$.
 
 **Corollary.** Every state of every finite-dimensional $\mathrm{C}^{*}$-algebra has a purification, and the purifying algebra can be chosen to be a matrix algebra $M_r(\mathbb C)$ with $r$ at most the number of spectral terms of $\rho$.
 

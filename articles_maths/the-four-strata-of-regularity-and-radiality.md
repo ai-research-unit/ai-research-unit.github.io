@@ -16,7 +16,7 @@ and its discriminant is $\Delta(x)=\tau(x)^{2}-4\nu(x)$.
 
 **Proposition (invertibility).** If $N$ is an algebra norm with $N(x)=0$ exactly on the non-invertible elements of $A$, then $x\in A^{-}$ is regular if and only if $x$ is invertible in $A$.
 
-*Proof.* The equivalence is the defining property of the norm. In the classical composition algebras (the complex numbers, quaternions, split quaternions and biquaternions) the statement is [Quadratic Forms over Algebras and Norms](quadratic-forms-over-algebras-and-norms.html), §*The Norm and Invertibility*. $\square$
+*Proof.* The equivalence is the defining property of the norm. In the classical composition algebras (the complex numbers, quaternions, split quaternions and biquaternions) the statement is [Quadratic Forms over Algebras and Norms](quadratic-forms-over-algebras-and-norms.html), §*The Norm and Invertibility*.
 
 The set of non-regular elements is the zero set of the quadratic form $N$; after removing the origin it is the null cone of [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html).
 
@@ -26,7 +26,7 @@ The set of non-regular elements is the zero set of the quadratic form $N$; after
 
 **Proposition (the quadratic case).** If $p_x$ is quadratic as above, then $x$ is radial if and only if $\Delta(x)\neq0$. In that case the roots of $p_x$ are $\tfrac12(\tau(x)\pm\sqrt{\Delta(x)})$.
 
-*Proof.* A quadratic polynomial has a repeated root exactly when its discriminant vanishes, and the displayed roots are the classical formula. $\square$
+*Proof.* A quadratic polynomial has a repeated root exactly when its discriminant vanishes, and the displayed roots are the classical formula.
 
 **Warning (which polynomial).** The invariant is the reduced polynomial of $x$ (the quadratic minimal/reduced polynomial in the degree-two case, the characteristic polynomial of the matrix in the matrix case). It is not the characteristic polynomial of the left multiplication $L_x$ on $A$. In the biquaternion instance the characteristic polynomial of $L_x$ is a power of the quadratic factor and its discriminant vanishes identically through the repeated multiplicities of the regular representation; the biquaternion radiality is $\Delta=-4B^{2}$, where $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ is the vector square of the reduced polynomial. The general definition above is the one used throughout Material Theory; the matrix case is [The Discriminant and the Non-Radial Cone](the-discriminant-and-the-non-radial-cone.html).
 
@@ -45,7 +45,7 @@ The first index is regularity ($1$ for $N\neq0$), the second is radiality ($1$ f
 
 **Proposition (the partition).** The four strata are pairwise disjoint and their union is $A^{-}$.
 
-*Proof.* For each $x\in A^{-}$ each of the two predicates $N(x)\neq0$ and $\Delta(x)\neq0$ is either true or false, giving exactly one of the four combinations. $\square$
+*Proof.* For each $x\in A^{-}$ each of the two predicates $N(x)\neq0$ and $\Delta(x)\neq0$ is either true or false, giving exactly one of the four combinations.
 
 When the discriminant function $\Delta$ is polynomial in the coordinates (as in the degree-2 case and in matrix algebras), the four strata are semialgebraic: $\Sigma_{11}$ is open, $\Sigma_{10}$ and $\Sigma_{01}$ are relatively open in the zero sets of one of the two functions, and the boundaries lie in the union of the two zero sets. The closures, the dimensions and the component counts are not fixed by the involution alone; they depend on the algebra and on the signature of $N$.
 

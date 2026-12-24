@@ -10,17 +10,17 @@ The informational sector $A^{+}$ contains the idempotents of the algebra that ha
 
 **Proposition.** The unit $1$ lies in $A^{+}$ and $0\in A^{+}$. If $e\in A^{-}$ and $e^{2}=e$, then $e=0$. The algebra $A^{-}$ is not unital.
 
-*Proof.* $\sigma(1)=1$ because $\sigma$ is a unital anti-automorphism; $0\in A^{\pm}$. For $e\in A^{-}$ one has $e^{2}\in A^{+}$, because $\sigma(e^{2})=(\sigma e)^{2}=(-e)^{2}=e^{2}$. From $e^{2}=e$ it follows that $e\in A^{+}\cap A^{-}=\{0\}$. $\square$
+*Proof.* $\sigma(1)=1$ because $\sigma$ is a unital anti-automorphism; $0\in A^{\pm}$. For $e\in A^{-}$ one has $e^{2}\in A^{+}$, because $\sigma(e^{2})=(\sigma e)^{2}=(-e)^{2}=e^{2}$. From $e^{2}=e$ it follows that $e\in A^{+}\cap A^{-}=\{0\}$.
 
 **Proposition (idempotents of $A^{+}$).** If $e\in A^{+}$ and $e^{2}=e$, then $\sigma(e)=e$ and $e$ is an idempotent of $A$. The set of idempotents of $A^{+}$ contains $0$ and $1$. In the matrix and biquaternion instances the idempotents of $A^{+}$ are the Hermitian projections, and the rank-one ones correspond to the material null cone.
 
-*Proof.* The first sentence is the definition of $A^{+}$, and $0,1\in A^{+}$ are idempotents. The matrix and biquaternion identifications are computed below and in [The Two Sectors of the Matrix Algebras](the-two-sectors-of-the-matrix-algebras.html). $\square$
+*Proof.* The first sentence is the definition of $A^{+}$, and $0,1\in A^{+}$ are idempotents. The matrix and biquaternion identifications are computed below and in [The Two Sectors of the Matrix Algebras](the-two-sectors-of-the-matrix-algebras.html).
 
 ## Scaled Idempotents and the Degree-Two Correspondence
 
 **Proposition (real scalar).** Suppose $\lambda$ is a scalar fixed by $\sigma$ (in particular a real scalar in the real standing setting) and $u\in A^{-}$ satisfies $u^{2}=\lambda u$. Then $\lambda u=0$; if $\lambda\ne0$ then $u=0$. If $\lambda=0$ then $u^{2}=0$ is a nilpotent of the material sector, not a scaled idempotent.
 
-*Proof.* $u^{2}\in A^{+}$, while $\lambda u\in A^{-}$ because $\lambda$ is fixed and $u$ is anti-fixed. From $u^{2}=\lambda u$ one gets $\lambda u\in A^{+}\cap A^{-}=\{0\}$. $\square$
+*Proof.* $u^{2}\in A^{+}$, while $\lambda u\in A^{-}$ because $\lambda$ is fixed and $u$ is anti-fixed. From $u^{2}=\lambda u$ one gets $\lambda u\in A^{+}\cap A^{-}=\{0\}$.
 
 **Proposition (anti-fixed scalar).** Let $\lambda$ be a central element with $\sigma(\lambda)=-\lambda$ and $\lambda\ne0$. The map $e\mapsto u=\lambda e$ is a bijection between the idempotents $e\in A^{+}$ and the elements $u\in A^{-}$ with $u^{2}=\lambda u$, with inverse $u\mapsto e=u/\lambda$. A non-trivial idempotent corresponds to a degree-two element with reduced polynomial $\eta^{2}-\lambda\eta$.
 
@@ -28,7 +28,7 @@ The informational sector $A^{+}$ contains the idempotents of the algebra that ha
 $$
 \sigma(e)=\sigma(\lambda^{-1})\sigma(u)=(-\lambda^{-1})(-u)=\lambda^{-1}u=e,
 $$
-so $e\in A^{+}$, and $e^{2}=u^{2}/\lambda^{2}=\lambda u/\lambda^{2}=e$. If $e$ is non-trivial and $u=\lambda e$, then $u$ is not scalar and satisfies $u^{2}-\lambda u=0$, so its reduced polynomial is $\eta^{2}-\lambda\eta$ with $\nu=0$. $\square$
+so $e\in A^{+}$, and $e^{2}=u^{2}/\lambda^{2}=\lambda u/\lambda^{2}=e$. If $e$ is non-trivial and $u=\lambda e$, then $u$ is not scalar and satisfies $u^{2}-\lambda u=0$, so its reduced polynomial is $\eta^{2}-\lambda\eta$ with $\nu=0$.
 
 **Theorem (degree-two elements with $\nu=0$).** Let $x\in A^{-}$ be degree-two with reduced polynomial $\eta^{2}-\tau(x)\eta+\nu(x)$, and suppose $\nu(x)=0$ and $\tau(x)$ is central and anti-fixed with $\tau(x)\ne0$. Then
 $$
@@ -40,7 +40,7 @@ is a non-trivial idempotent of $A^{+}$. Conversely every pair $(e,\lambda)$ of a
 $$
 \sigma(e)=\sigma(\tau(x)^{-1}x)=\sigma(x)\sigma(\tau(x)^{-1})=(-x)(-\tau(x)^{-1})=x\tau(x)^{-1}=e,
 $$
-so $e\in A^{+}$. Conversely $\sigma(\lambda e)=\sigma(e)\sigma(\lambda)=-\lambda e$ puts $x$ in $A^{-}$, and $x^{2}=\lambda^{2}e=\lambda x$; the reduced polynomial of $x=\lambda e$ is $\eta^{2}-\lambda\eta$ when $e$ is non-trivial. $\square$
+so $e\in A^{+}$. Conversely $\sigma(\lambda e)=\sigma(e)\sigma(\lambda)=-\lambda e$ puts $x$ in $A^{-}$, and $x^{2}=\lambda^{2}e=\lambda x$; the reduced polynomial of $x=\lambda e$ is $\eta^{2}-\lambda\eta$ when $e$ is non-trivial.
 
 ## The Biquaternion Instance
 
@@ -64,7 +64,7 @@ so the coordinates $(q'_t,\vec n)$ with $\vec n=\vec q/q'_t$ are unique on $\mat
 $$
 \tilde Q^{2}=-(q'_t{}^{2}+|\vec q|^{2})e_t+2iq'_t\vec q=-2q'_t{}^{2}e_t+2iq'_t{}^{2}\vec n,
 $$
-and $\tilde Q=2iq'_t\tilde Q_{\mathrm{id}}(\vec n)$ since $2iq'_t\cdot\tfrac12(e_t-i\vec n)=iq'_te_t+q'_t\vec n=iq'_te_t+\vec q$. The coordinates are recovered from $\tilde Q$ by $q'_t$ on $e_t$ and $\vec n=\vec q/q'_t$, so the parametrisation is bijective. $\square$
+and $\tilde Q=2iq'_t\tilde Q_{\mathrm{id}}(\vec n)$ since $2iq'_t\cdot\tfrac12(e_t-i\vec n)=iq'_te_t+q'_t\vec n=iq'_te_t+\vec q$. The coordinates are recovered from $\tilde Q$ by $q'_t$ on $e_t$ and $\vec n=\vec q/q'_t$, so the parametrisation is bijective.
 
 **The squaring map and the sphere fibres.** For $\tilde Q=iq'_te_t+\vec q$ with $|\vec q|=|q'_t|$,
 $$

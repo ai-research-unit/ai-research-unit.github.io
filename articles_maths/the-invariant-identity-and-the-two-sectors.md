@@ -31,7 +31,7 @@ $$
 $$
 so $\mathrm{Ad}_u$ preserves $A^{+}$ and $A^{-}$. Finally, by cyclicity,
 $$
-\tau(ux\sigma(u))=\tau(x\sigma(u)u)=\tau(x). \qquad\square
+\tau(ux\sigma(u))=\tau(x\sigma(u)u)=\tau(x).
 $$
 
 **Proposition (preservation of $N$, $H$ and $P$).** Let $u\in U_\sigma$.
@@ -53,13 +53,13 @@ H(x\sigma(u),y\sigma(u))=H(x,y\sigma(u)u)=H(x,y).
 $$
 For $P$: since $\mathrm{Ad}_u$ is an algebra automorphism and fixes $\tau$,
 $$
-P(\mathrm{Ad}_u x,\mathrm{Ad}_u y)=\tau\bigl(\mathrm{Ad}_u(x)\mathrm{Ad}_u(y)\bigr)=\tau(\mathrm{Ad}_u(xy))=\tau(xy)=P(x,y). \qquad\square
+P(\mathrm{Ad}_u x,\mathrm{Ad}_u y)=\tau\bigl(\mathrm{Ad}_u(x)\mathrm{Ad}_u(y)\bigr)=\tau(\mathrm{Ad}_u(xy))=\tau(xy)=P(x,y).
 $$
 The companion $\mathrm{Kr}_{J_0}$ is preserved by $\mathrm{Ad}_u$ when $J_0$ commutes with $\mathrm{Ad}_u$ (then $\mathrm{Ad}_u$ carries $H(J_0\cdot,\cdot)$ to itself) or when $\mathrm{Kr}=\pm N$ on each sector and $N$ is preserved.
 
 **Proposition (the reduced polynomial).** For $x\in A$ with reduced polynomial $p_x$ and $u\in U_\sigma$, the element $\mathrm{Ad}_u x$ has the same reduced polynomial: $\tau(\mathrm{Ad}_u x)=\tau(x)$, $\nu(\mathrm{Ad}_u x)=\nu(x)$ and $\Delta(\mathrm{Ad}_u x)=\Delta(x)$. In particular the spectrum is constant on every $\mathrm{Ad}_u$-orbit.
 
-*Proof.* $\mathrm{Ad}_u$ is an algebra automorphism, so it carries the minimal polynomial relation of $x$ to that of $\mathrm{Ad}_u x$; the coefficients are fixed by the trace identity and by $N$ preservation when $\nu$ is the norm. $\square$
+*Proof.* $\mathrm{Ad}_u$ is an algebra automorphism, so it carries the minimal polynomial relation of $x$ to that of $\mathrm{Ad}_u x$; the coefficients are fixed by the trace identity and by $N$ preservation when $\nu$ is the norm.
 
 ## The Four Sector Invariants
 

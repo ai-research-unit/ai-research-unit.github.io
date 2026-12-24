@@ -10,17 +10,17 @@ For a unital $\mathrm{C}^{*}$-algebra $A$, the unitary group is $U(A)=\{u\in A:u
 
 **Proposition.** $U(A)$ is a real Banach Lie group under the $\mathrm{C}^{*}$-norm; its Lie algebra is $A^{-}$ with the commutator, and $A^{-}=T_1U(A)$.
 
-*Proof.* $U(A)$ is a closed subgroup of the Banach algebra $A$, hence a Banach Lie group; the tangent space at $1$ is $\{x:(1+tx)^{*}(1+tx)=1\ \text{to first order}\}=\{x:x^{*}=-x\}=A^{-}$; the bracket of a matrix Lie group is the commutator. $\square$
+*Proof.* $U(A)$ is a closed subgroup of the Banach algebra $A$, hence a Banach Lie group; the tangent space at $1$ is $\{x:(1+tx)^{*}(1+tx)=1\ \text{to first order}\}=\{x:x^{*}=-x\}=A^{-}$; the bracket of a matrix Lie group is the commutator.
 
 ## The Exponential Map
 
 **Proposition.** The exponential map $\exp:A^{-}\to U(A)$, $\exp(x)=e^{x}$, is well defined and is a local homeomorphism at $0$; it is not surjective in general.
 
-*Proof.* For $x\in A^{-}$, $(e^{x})^{*}=e^{x^{*}}=e^{-x}=(e^{x})^{-1}$, so $e^{x}\in U(A)$; the differential at $0$ is the identity, so it is a local homeomorphism. For non-surjectivity, take $A=C(S^{1})$ and the unitary $u(z)=z$: a global logarithm would be a continuous function $f$ on $S^{1}$ with $e^{if(z)}=z$, i.e. a continuous angle, which does not exist. $\square$
+*Proof.* For $x\in A^{-}$, $(e^{x})^{*}=e^{x^{*}}=e^{-x}=(e^{x})^{-1}$, so $e^{x}\in U(A)$; the differential at $0$ is the identity, so it is a local homeomorphism. For non-surjectivity, take $A=C(S^{1})$ and the unitary $u(z)=z$: a global logarithm would be a continuous function $f$ on $S^{1}$ with $e^{if(z)}=z$, i.e. a continuous angle, which does not exist.
 
 **Proposition.** For $A=B(H)$ with $H$ infinite-dimensional, every unitary is an exponential of a bounded skew-adjoint operator.
 
-*Proof.* By the spectral theorem $U=\int_{S^{1}}\lambda\,dE(\lambda)$; lift the angle to a bounded Borel function $\theta:S^{1}\to\mathbb R$ and set $X=i\int_{S^{1}}\theta\,dE(\lambda)$. Then $X$ is bounded, $X^{*}=-X$, and $e^{X}=U$. $\square$
+*Proof.* By the spectral theorem $U=\int_{S^{1}}\lambda\,dE(\lambda)$; lift the angle to a bounded Borel function $\theta:S^{1}\to\mathbb R$ and set $X=i\int_{S^{1}}\theta\,dE(\lambda)$. Then $X$ is bounded, $X^{*}=-X$, and $e^{X}=U$.
 
 ## The Cayley Transform
 

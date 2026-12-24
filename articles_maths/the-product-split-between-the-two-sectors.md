@@ -14,13 +14,13 @@ xy=x\bullet y+\tfrac12[x,y],\qquad x\bullet y\in A^{+},\quad [x,y]\in A^{-}.
 $$
 Thus the product of two material elements is the sum of an informational symmetric part and a material alternating part.
 
-*Proof.* The identities are the definitions of the symmetrised product and the commutator. The sector memberships are the closure table of [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html): $A^{-}\bullet A^{-}\subseteq A^{+}$ and $[A^{-},A^{-}]\subseteq A^{-}$. $\square$
+*Proof.* The identities are the definitions of the symmetrised product and the commutator. The sector memberships are the closure table of [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html): $A^{-}\bullet A^{-}\subseteq A^{+}$ and $[A^{-},A^{-}]\subseteq A^{-}$.
 
 **Corollary (when the product stays in a sector).**
 - $A^{-}\cdot A^{-}\subseteq A^{-}$ if and only if $x\bullet y=0$ for all $x,y\in A^{-}$, that is, if and only if the material elements anticommute pairwise in the symmetrised sense.
 - $A^{-}\cdot A^{-}\subseteq A^{+}$ if and only if $[x,y]=0$ for all $x,y\in A^{-}$, that is, if and only if $A^{-}$ is an abelian Lie algebra.
 
-*Proof.* The two components of $xy$ lie in the direct sum $A^{+}\oplus A^{-}$; one component vanishes exactly under the stated condition. $\square$
+*Proof.* The two components of $xy$ lie in the direct sum $A^{+}\oplus A^{-}$; one component vanishes exactly under the stated condition.
 
 The product split is the algebraic reason $A^{-}$ is a Lie algebra and not an associative algebra. The symmetrised part of a product of two material elements lies in $A^{+}$ and the commutator part lies in $A^{-}$; the full product $xy$ is therefore in neither sector in general, and only its alternating part stays in $A^{-}$. Closure under a product requires the vanishing of one of the two parts (the two corollaries above); closure under the commutator is automatic. In the biquaternion instance the square of a material element is purely informational, $\tilde Q^{2}\in\mathbb B_\Psi$, which is the extreme case $x\bullet y\neq0$, $[x,y]=0$ for the one-variable product.
 
@@ -35,7 +35,7 @@ $$
 $$
 \sigma(ab+ba)=\epsilon\eta(ab+ba),\qquad \sigma(ab-ba)=-\epsilon\eta(ab-ba),
 $$
-which gives the stated mixed inclusions for $(\epsilon,\eta)=(1,-1)$ and, together with the previous table, the full list. $\square$
+which gives the stated mixed inclusions for $(\epsilon,\eta)=(1,-1)$ and, together with the previous table, the full list.
 
 ## Idempotents and Nilpotents
 
@@ -45,7 +45,7 @@ which gives the stated mixed inclusions for $(\epsilon,\eta)=(1,-1)$ and, togeth
 $$
 \sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e,
 $$
-so $e^{2}\in A^{+}$. But $e^{2}=e\in A^{-}$, hence $e\in A^{+}\cap A^{-}=\{0\}$ and $e=0$. $\square$
+so $e^{2}\in A^{+}$. But $e^{2}=e\in A^{-}$, hence $e\in A^{+}\cap A^{-}=\{0\}$ and $e=0$.
 
 The statement uses only the involution and characteristic not two. It is not a biquaternion peculiarity.
 
@@ -55,7 +55,7 @@ A^{-}=\left\{\begin{pmatrix}a&b\\c&-a\end{pmatrix}\right\}\cong\mathfrak{sl}_2(\
 $$
 and the matrix $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ lies in $A^{-}$ and has square zero. Thus $A^{-}$ may contain non-zero nilpotents. In the biquaternion material sector $\mathbb B_\Phi$ there are no non-zero square-zero elements; that absence is proved in the biquaternion series and is not a general theorem. The relation between nilpotents and the strata is [Potency Classes and the Four Strata](potency-classes-and-the-four-strata.html).
 
-*Proof of the example.* With $\sigma(X)=JX^{\mathsf T}J^{-1}$ and $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, one computes $\sigma\begin{pmatrix}a&b\\c&d\end{pmatrix}=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$. Thus $\sigma(X)=-X$ is equivalent to $d=-a$, so $A^{-}=\{\begin{pmatrix}a&b\\c&-a\end{pmatrix}\}$, and $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ is in this space with square zero. $\square$
+*Proof of the example.* With $\sigma(X)=JX^{\mathsf T}J^{-1}$ and $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, one computes $\sigma\begin{pmatrix}a&b\\c&d\end{pmatrix}=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$. Thus $\sigma(X)=-X$ is equivalent to $d=-a$, so $A^{-}=\{\begin{pmatrix}a&b\\c&-a\end{pmatrix}\}$, and $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ is in this space with square zero.
 
 ## The Squaring Map
 

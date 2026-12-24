@@ -10,7 +10,7 @@ Three objects link the two sectors without a linear exchange: the null cones $\m
 
 **Proposition (elementary properties).** For $s=\pm1$, $\mathcal N^{s}$ is a cone (closed under non-zero real scaling) in $A^{s}$, disjoint from $C_+$ and from the other sector; $\mathcal N^{+}\cap\mathcal N^{-}=\varnothing$ as subsets of $A$. If (N-iso) holds and $N$ is real-valued and non-degenerate, each $N^{\pm}$ is non-degenerate and $\mathcal N^{s}$ is the non-zero zero set of a non-degenerate quadratic form on $A^{s}$ of dimension $\dim A^{s}-1$ when the inertia on the sector is indefinite. The common zero set of $N^{s}$ and $H^{s}$ is $\{0\}$.
 
-*Proof.* The scaling and the sector containment follow from the definition; $A^{+}\cap A^{-}=\{0\}$; the non-degeneracy and the inertia are [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html); a non-degenerate quadratic form in dimension $m$ has a zero set of dimension $m-1$ when indefinite and $\{0\}$ when definite; the common zero set with the positive definite $H$ is $\{0\}$. $\square$
+*Proof.* The scaling and the sector containment follow from the definition; $A^{+}\cap A^{-}=\{0\}$; the non-degeneracy and the inertia are [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html); a non-degenerate quadratic form in dimension $m$ has a zero set of dimension $m-1$ when indefinite and $\{0\}$ when definite; the common zero set with the positive definite $H$ is $\{0\}$.
 
 **Proposition (exchange and squaring on the cones).** Let $J$ be an exchange that is a similitude of $N$ with multiplier $c\ne0$. Then $J(\mathcal N^{+})=\mathcal N^{-}$ and $J(\mathcal N^{-})=\mathcal N^{+}$. Let (N-mult) hold. Then
 $$
@@ -18,7 +18,7 @@ N(x^{2})=N(x)^{2},
 $$
 so $S(\mathcal N^{-}\setminus\ker S)\subseteq\mathcal N^{+}$; if $x\in\mathcal N^{-}$ and $x^{2}\ne0$ then $x^{2}\in\mathcal N^{+}$. In general $x^{2}=0$ for a non-zero $x\in\mathcal N^{-}$ is possible (a non-zero nilpotent of the material sector lies on the cone and is mapped to $0$).
 
-*Proof.* The exchange maps zero sets to zero sets because $N(Jx)=cN(x)$ with $c\ne0$. The norm identity is multiplicativity applied to $x^{2}$; a non-zero element of $A^{-}$ with $x^{2}=0$ is a nilpotent of the material sector (as in the split quaternion algebra), and it satisfies $N(x)^{2}=N(0)=0$ so it lies on the cone. $\square$
+*Proof.* The exchange maps zero sets to zero sets because $N(Jx)=cN(x)$ with $c\ne0$. The norm identity is multiplicativity applied to $x^{2}$; a non-zero element of $A^{-}$ with $x^{2}=0$ is a nilpotent of the material sector (as in the split quaternion algebra), and it satisfies $N(x)^{2}=N(0)=0$ so it lies on the cone.
 
 **The biquaternion instance.** $\mathcal N^{+}$ is the light cone $q_t^{2}=|\vec q'|^{2}$ in $\mathbb B_\Psi$ and $\mathcal N^{-}$ is the material null cone $q'_t{}^{2}=|\vec q|^{2}$ in $\mathbb B_\Phi$; each has two non-zero sheets and link two spheres $S^{2}$; the central exchange $J=L_{ie_t}$ exchanges them; the squaring map sends $\mathcal N^{-}$ two-to-one onto one sheet of the light cone. The details are in [The Null Cones of the Two Sectors](the-null-cones-of-the-two-sectors.html).
 
@@ -26,7 +26,7 @@ so $S(\mathcal N^{-}\setminus\ker S)\subseteq\mathcal N^{+}$; if $x\in\mathcal N
 
 **Proposition (no material idempotent).** Let $e\in A^{-}$ satisfy $e^{2}=e$. Then $e=0$. The unit $1$ lies in $A^{+}$ and is the identity of the algebra; $A^{-}$ is not unital.
 
-*Proof.* $e^{2}\in A^{+}$ for every $e\in A^{-}$, because $\sigma(x^{2})=(\sigma x)^{2}=(-x)^{2}=x^{2}$. From $e^{2}=e$ one gets $e\in A^{+}\cap A^{-}=\{0\}$. $\square$
+*Proof.* $e^{2}\in A^{+}$ for every $e\in A^{-}$, because $\sigma(x^{2})=(\sigma x)^{2}=(-x)^{2}=x^{2}$. From $e^{2}=e$ one gets $e\in A^{+}\cap A^{-}=\{0\}$.
 
 **Proposition (the idempotent correspondence).** Let $x\in A^{-}$ be a degree-two element with reduced polynomial $p_{x}(\eta)=\eta^{2}-\tau(x)\eta+\nu(x)$, and assume $\nu(x)=0$ and that $\tau(x)$ is central and **anti-fixed** by $\sigma$, $\sigma(\tau(x))=-\tau(x)$, with $\tau(x)\ne0$. Then
 $$
@@ -38,7 +38,7 @@ lies in $A^{+}$ and satisfies $e^{2}=e$. Conversely, if $e\in A^{+}$ is a non-tr
 $$
 \sigma(e)=\sigma(\tau(x)^{-1}x)=\sigma(x)\sigma(\tau(x)^{-1})=(-x)(-\tau(x)^{-1})=x\tau(x)^{-1}=e,
 $$
-so $e\in A^{+}$. Conversely $\sigma(\lambda e)=\sigma(e)\sigma(\lambda)=-\lambda e$, so $u\in A^{-}$, and $u^{2}=\lambda^{2}e^{2}=\lambda^{2}e=\lambda u$. $\square$
+so $e\in A^{+}$. Conversely $\sigma(\lambda e)=\sigma(e)\sigma(\lambda)=-\lambda e$, so $u\in A^{-}$, and $u^{2}=\lambda^{2}e^{2}=\lambda^{2}e=\lambda u$.
 
 The hypothesis that $\tau(x)$ is anti-fixed is essential in the complexified case; in the real standing setting the coefficient on $A^{-}$ vanishes, so the correspondence is empty there. In the biquaternion instance the correspondence is the rank-one parametrisation: the idempotents $e$ of $\mathbb B_\Psi$ of rank one are the Hermitian projections, and the corresponding $x=\lambda e$ with $\lambda=2iq'_t$ are the null elements $2iq'_te$ of $\mathbb B_\Phi$. The details are in [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html).
 
@@ -51,7 +51,7 @@ $$
 If (N-mult) holds, $N(Sx)=N(x)^{2}$. For every $x\in A^{-}$, $S(x)\in-C_+$.
 The map $S$ is a quadratic map from $A^{-}$ to $A^{+}$; it is not additive and not linear.
 
-*Proof.* $S(x)\in A^{+}$ because $\sigma(x^{2})=x^{2}$; evenness and homogeneity are immediate; the derivative of $x^{2}$ is $xh+hx$ because $A$ is associative and $x,h\in A^{-}$ give $xh+hx\in A^{+}$; the norm identity is multiplicativity; $S(x)=-a\sigma(a)$ with $a=-x\in A^{-}$, so $S(x)\in-C_+$ by [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). $\square$
+*Proof.* $S(x)\in A^{+}$ because $\sigma(x^{2})=x^{2}$; evenness and homogeneity are immediate; the derivative of $x^{2}$ is $xh+hx$ because $A$ is associative and $x,h\in A^{-}$ give $xh+hx\in A^{+}$; the norm identity is multiplicativity; $S(x)=-a\sigma(a)$ with $a=-x\in A^{-}$, so $S(x)\in-C_+$ by [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html).
 
 The map $S$ and the exchange $J$ are the two bridges between the sectors: $J$ is linear and, for a central exchange, transforms $N$ by the sign $N(j)$ and the reduced polynomial by the rules above; $S$ is quadratic, has the norm identity $N(Sx)=N(x)^{2}$, sends the material sector into $-C_+$, and sends the material null cone into the informational null cone when $x^{2}\ne0$. The singularity structure, the fibres and the image cone are treated in [The Squaring Map Between the Sectors](the-squaring-map-between-the-sectors.html).
 

@@ -14,7 +14,7 @@ b_{N^{\pm}}(x,y)=b_N(x,y),\qquad b_{H^{\pm}}(x,y)=b_H(x,y).
 $$
 The restriction of a quadratic form is a quadratic form on the subspace, and its polar form is the restriction of the polar form.
 
-*Proof.* The polarisation formula uses only the vector-space structure and the restriction, so it commutes with restriction; the equivalence of the quadratic and bilinear descriptions is [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html). $\square$
+*Proof.* The polarisation formula uses only the vector-space structure and the restriction, so it commutes with restriction; the equivalence of the quadratic and bilinear descriptions is [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html).
 
 **Proposition (non-degeneracy).** $H^{\pm}$ is positive definite and non-degenerate of inertia $(\dim A^{\pm},0)$. The radical of $N^{\pm}$ is
 $$
@@ -22,7 +22,7 @@ $$
 $$
 If (N-iso) holds and $N$ is real-valued, then $N^{\pm}$ is non-degenerate and $A=A^{+}\oplus_N A^{-}$; without the invariance the radical can be non-zero even when $N$ is non-degenerate on $A$.
 
-*Proof.* The positive definite restriction is non-degenerate. The radical formula is the definition. The non-degeneracy under (N-iso) is the orthogonal decomposition of [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html). $\square$
+*Proof.* The positive definite restriction is non-degenerate. The radical formula is the definition. The non-degeneracy under (N-iso) is the orthogonal decomposition of [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html).
 
 **The four forms on each sector.** When (trace) and (fs) are both in force there are four forms on $A$, and each restricts to each sector:
 $$
@@ -34,7 +34,7 @@ The first two are the restrictions of the standing setting; the last two are com
 
 **Proposition (symmetry of $P$).** Under (trace), $P(x,y)=\tau(xy)$ is a symmetric bilinear form on $A$: $P(x,y)=P(y,x)$ for all $x,y\in A$. On each sector its quadratic value is $P(x)=\tau(x^{2})$.
 
-*Proof.* $P(y,x)=\tau(yx)=\tau(xy)=P(x,y)$ by cyclicity; bilinearity is clear; the quadratic value is the diagonal. $\square$
+*Proof.* $P(y,x)=\tau(yx)=\tau(xy)=P(x,y)$ by cyclicity; bilinearity is clear; the quadratic value is the diagonal.
 
 **Proposition (the collapse $P=\pm H$ on a sector).** Suppose $\tau$ is a real-valued cyclic functional with $\tau(\sigma z)=\tau(z)$ for all $z\in A$, and suppose $H$ is given by
 $$
@@ -50,7 +50,7 @@ Conversely, on a sector $A^{s}$ with $s=+1$ or $-1$ (so that $\sigma(y)=sy$), $P
 $$
 H(y,x)=\tau(y\sigma(x))=\tau(\sigma(x)y)=\tau(\sigma(\sigma(x)y))=\tau(\sigma(y)x)=\tau(x\sigma(y))=H(x,y).
 $$
-For $x,y\in A^{+}$ we have $\sigma(y)=y$, so $H(x,y)=\tau(xy)=P(x,y)$. For $x,y\in A^{-}$ we have $\sigma(y)=-y$, so $H(x,y)=-\tau(xy)=-P(x,y)$. The converse is the same computation read backwards. $\square$
+For $x,y\in A^{+}$ we have $\sigma(y)=y$, so $H(x,y)=\tau(xy)=P(x,y)$. For $x,y\in A^{-}$ we have $\sigma(y)=-y$, so $H(x,y)=-\tau(xy)=-P(x,y)$. The converse is the same computation read backwards.
 
 The identity $P=\pm H$ is therefore not a general theorem: it is the statement that $H$ is the form associated with the cyclic functional $\tau$ by the involution. It holds with signs $+$ on $A^{+}$ and $-$ on $A^{-}$ in the matrix algebras and in the biquaternion algebra; in the split quaternion algebra the natural Hilbert–Schmidt form is not of this shape and $P$ is the trace (Killing-type) form on $A^{-}$, distinct from $\pm H$.
 
@@ -60,7 +60,7 @@ The identity $P=\pm H$ is therefore not a general theorem: it is the statement t
 
 **Proposition (the companion form).** Under (fs), $\mathrm{Kr}_{J_0}(x,y)=H(J_0x,y)$ is a symmetric bilinear form on $A$; its inertia is $(p_0,q_0)$, where $p_0$ and $q_0$ are the dimensions of the $+1$ and $-1$ eigenspaces of $J_0$. On each sector its quadratic value is $\mathrm{Kr}_{J_0}(x)=H(J_0x,x)$.
 
-*Proof.* Symmetry: $H(J_0x,y)=H(x,J_0y)=H(J_0y,x)$ because $J_0$ is $H$-self-adjoint. The inertia statement is [The Krein Form and the Fundamental Symmetry](the-krein-form-and-the-fundamental-symmetry.html); the eigenspace decomposition is $A=\ker(J_0-\mathrm{id})\oplus\ker(J_0+\mathrm{id})$ with the two spaces $H$-orthogonal. $\square$
+*Proof.* Symmetry: $H(J_0x,y)=H(x,J_0y)=H(J_0y,x)$ because $J_0$ is $H$-self-adjoint. The inertia statement is [The Krein Form and the Fundamental Symmetry](the-krein-form-and-the-fundamental-symmetry.html); the eigenspace decomposition is $A=\ker(J_0-\mathrm{id})\oplus\ker(J_0+\mathrm{id})$ with the two spaces $H$-orthogonal.
 
 **Proposition (the collapse $\mathrm{Kr}_{J_0}=\pm N$ on a sector).** Let (fs) hold. On a sector $A^{s}$ the identity
 $$
@@ -72,7 +72,7 @@ N(x,y)=\varepsilon_s H(J_0x,y)\qquad\text{for all }x,y\in A^{s},
 $$
 that is, exactly when the restriction of $N$ is the pull-back of $H$ by $J_0$ with the sign $\varepsilon_s$. Whether the sign is $+1$ or $-1$ is a property of the pair $(H,J_0,N)$ on that sector; for example, in the biquaternion algebra the fundamental symmetry ${}^{\natural}$ preserves each sector and is an $N$-isometry on each sector, while the sign is $+1$ on $\mathbb B_\Psi$ and $-1$ on $\mathbb B_\Phi$.
 
-*Proof.* The identity of quadratic forms is the stated identity of their polar forms; the second assertion follows by polarising $N(J_0x)=N(x)$ and comparing. $\square$
+*Proof.* The identity of quadratic forms is the stated identity of their polar forms; the second assertion follows by polarising $N(J_0x)=N(x)$ and comparing.
 
 In the biquaternion instance $J_0={}^{\natural}$ (quaternionic conjugation, which is not the sector involution ${}^{*}$), and the signs are opposite on the two sectors: $\mathrm{Kr}=N$ on $\mathbb B_\Psi$ and $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. Thus the fourth form is not independent of the norm on the sectors of that algebra; it is independent on the full complex algebra, where it has its own isometry group and null cone.
 

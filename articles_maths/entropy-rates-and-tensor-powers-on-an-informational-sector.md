@@ -17,7 +17,7 @@ $$
 S(\rho_1\otimes\cdots\otimes\rho_n)=\sum_{i=1}^{n}S(\rho_i).
 $$
 
-*Proof.* It suffices to treat two factors. By functional calculus $\log(\rho_1\otimes\rho_2)=\log\rho_1\otimes1+1\otimes\log\rho_2$; taking the trace against $\rho_1\otimes\rho_2$ and using $\tau(\rho_1\otimes\rho_2)=\tau(\rho_1)\tau(\rho_2)=1$ gives the identity. Induction gives $n$ factors. $\square$
+*Proof.* It suffices to treat two factors. By functional calculus $\log(\rho_1\otimes\rho_2)=\log\rho_1\otimes1+1\otimes\log\rho_2$; taking the trace against $\rho_1\otimes\rho_2$ and using $\tau(\rho_1\otimes\rho_2)=\tau(\rho_1)\tau(\rho_2)=1$ gives the identity. Induction gives $n$ factors.
 
 **Corollary.** For a tensor power, $S(\rho^{\otimes n})=n\,S(\rho)$ and the entropy rate is $S(\rho)$.
 
@@ -38,7 +38,7 @@ $$
 a_{n+m}\le a_n+a_m,\qquad n,m\ge1.
 $$
 
-*Proof.* Split the block of length $n+m$ into the first $n$ and the last $m$ sites. Subadditivity across this cut gives $S(\rho_{1\ldots n+m})\le S(\rho_{1\ldots n})+S(\rho_{n+1\ldots n+m})$, and stationarity identifies the second term with $S(\rho_{1\ldots m})=a_m$. $\square$
+*Proof.* Split the block of length $n+m$ into the first $n$ and the last $m$ sites. Subadditivity across this cut gives $S(\rho_{1\ldots n+m})\le S(\rho_{1\ldots n})+S(\rho_{n+1\ldots n+m})$, and stationarity identifies the second term with $S(\rho_{1\ldots m})=a_m$.
 
 **Lemma (Fekete).** If $(a_n)$ satisfies $a_{n+m}\le a_n+a_m$, then the limit $\lim_{n\to\infty}a_n/n$ exists and equals $\inf_n a_n/n$.
 
@@ -46,7 +46,7 @@ $$
 $$
 \limsup_{n\to\infty}\frac{a_n}{n}\le\frac{a_m}{m}+\frac{a_r}{n}.
 $$
-Letting $n\to\infty$ and then $m\to\infty$ gives $\limsup a_n/n\le c$; since $c\le\liminf$, the limit exists and equals $c$. $\square$
+Letting $n\to\infty$ and then $m\to\infty$ gives $\limsup a_n/n\le c$; since $c\le\liminf$, the limit exists and equals $c$.
 
 **Corollary.** Every subadditive sequence has an entropy rate,
 $$
@@ -62,7 +62,7 @@ $$
 $$
 for every $n$, so the **relative-entropy rate** is $D(\rho\|\sigma)$.
 
-*Proof.* Additivity of $D$ on tensor products follows from $\log(\rho\otimes\rho')=\log\rho\otimes1+1\otimes\log\rho'$; iterating gives the identity. $\square$
+*Proof.* Additivity of $D$ on tensor products follows from $\log(\rho\otimes\rho')=\log\rho\otimes1+1\otimes\log\rho'$; iterating gives the identity.
 
 **Remark.** For non-product sequences the limit of $D(\rho_n\|\sigma_n)/n$ requires an additional subadditivity hypothesis on the pair of sequences (a boundary term); the statement is not asserted here in the general case.
 

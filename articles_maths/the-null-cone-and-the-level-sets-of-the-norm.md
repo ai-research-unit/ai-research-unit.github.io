@@ -23,13 +23,13 @@ with $p+q=m$ and $p,q\ge0$. The form is definite when $pq=0$ and indefinite when
 
 **Proposition (smoothness).** For every $c\neq0$ the level set $N^{-1}(c)$ is a smooth closed hypersurface of $V$ of dimension $m-1$.
 
-*Proof.* The differential of $N$ at $x$ is $dN_x(h)=2b_N(x,h)$. Because $b_N$ is non-degenerate, $dN_x=0$ exactly when $x=0$; but $N(0)=0\neq c$, so $0\notin N^{-1}(c)$ and the gradient never vanishes on the level set. The regular-value theorem gives a smooth hypersurface. $\square$
+*Proof.* The differential of $N$ at $x$ is $dN_x(h)=2b_N(x,h)$. Because $b_N$ is non-degenerate, $dN_x=0$ exactly when $x=0$; but $N(0)=0\neq c$, so $0\notin N^{-1}(c)$ and the gradient never vanishes on the level set. The regular-value theorem gives a smooth hypersurface.
 
 **Proposition (the hyperboloids).** Assume $p,q>0$.
 - For $c>0$, the level set $N^{-1}(c)$ is diffeomorphic to $S^{p-1}\times\mathbb R^q$; it has two components if $p=1$ and is connected if $p\ge2$.
 - For $c<0$, the level set $N^{-1}(c)$ is diffeomorphic to $\mathbb R^p\times S^{q-1}$; it has two components if $q=1$ and is connected if $q\ge2$.
 
-*Proof.* Write $c>0$. The equation $|u|^{2}-|v|^{2}=c$ forces $u\neq0$ and gives $|u|=\sqrt{c+|v|^{2}}$. The map $(v,a)\mapsto(\sqrt{c+|v|^{2}}\,a,v)$ is a diffeomorphism $\mathbb R^q\times S^{p-1}\to N^{-1}(c)$. The component count is the component count of $S^{p-1}$. The case $c<0$ is the same with the roles of $u$ and $v$ interchanged. $\square$
+*Proof.* Write $c>0$. The equation $|u|^{2}-|v|^{2}=c$ forces $u\neq0$ and gives $|u|=\sqrt{c+|v|^{2}}$. The map $(v,a)\mapsto(\sqrt{c+|v|^{2}}\,a,v)$ is a diffeomorphism $\mathbb R^q\times S^{p-1}\to N^{-1}(c)$. The component count is the component count of $S^{p-1}$. The case $c<0$ is the same with the roles of $u$ and $v$ interchanged.
 
 In particular, for the Lorentzian signature $(p,q)=(3,1)$ the level $N=-m^{2}<0$ is a two-sheeted hyperboloid, the level $N=s^{2}>0$ is a connected one-sheeted hyperboloid, and the level $N=0$ is the double cone; these are the biquaternion level sets translated into the normal form.
 
@@ -45,7 +45,7 @@ $$
 $$
 and the number of connected components is the number of components of $S^{p-1}\times S^{q-1}$: four if $p=q=1$, two if $\min(p,q)=1$ and $\max(p,q)>1$, and one if $p,q\ge2$.
 
-*Proof.* If $u=0$ then $-|v|^{2}=0$ gives $v=0$, contrary to $x\neq0$; similarly $v\neq0$. Put $t=|u|=|v|>0$, $a=u/t$, $b=v/t$. Conversely any such data gives a null point, so the map is a bijection and a homeomorphism, with analytic inverse off the apex. The component count follows from the connectedness of the spheres. $\square$
+*Proof.* If $u=0$ then $-|v|^{2}=0$ gives $v=0$, contrary to $x\neq0$; similarly $v\neq0$. Put $t=|u|=|v|>0$, $a=u/t$, $b=v/t$. Conversely any such data gives a null point, so the map is a bijection and a homeomorphism, with analytic inverse off the apex. The component count follows from the connectedness of the spheres.
 
 Thus the biquaternion cone of signature $(3,1)$ has two components (the future and past sheets), while a form of signature $(2,2)$ has a connected cone minus the apex.
 

@@ -17,11 +17,11 @@ $$
 
 **Proposition (nonnegativity).** $\chi\ge0$.
 
-*Proof.* This is the concavity of $S$: $S(\sum_xp_x\rho_x)\ge\sum_xp_xS(\rho_x)$. Equivalently, $\chi=\sum_xp_xD(\rho_x\|\rho_{\mathrm{avg}})\ge0$ by direct expansion and nonnegativity of $D$. $\square$
+*Proof.* This is the concavity of $S$: $S(\sum_xp_x\rho_x)\ge\sum_xp_xS(\rho_x)$. Equivalently, $\chi=\sum_xp_xD(\rho_x\|\rho_{\mathrm{avg}})\ge0$ by direct expansion and nonnegativity of $D$.
 
 **Proposition (extremal cases).** If every $\rho_x$ is pure, then $\chi=S(\rho_{\mathrm{avg}})$; if, in addition, the states are mutually orthogonal minimal projections, then $\chi=H(p)=-\sum_xp_x\ln p_x$.
 
-*Proof.* $S(\rho_x)=0$ for a pure state gives the first assertion; for orthogonal projections the spectral resolution of $\rho_{\mathrm{avg}}$ has eigenvalues $p_x$, so $S(\rho_{\mathrm{avg}})=H(p)$. $\square$
+*Proof.* $S(\rho_x)=0$ for a pure state gives the first assertion; for orthogonal projections the spectral resolution of $\rho_{\mathrm{avg}}$ has eigenvalues $p_x$, so $S(\rho_{\mathrm{avg}})=H(p)$.
 
 **Upper bound.** Since $S(\rho_{\mathrm{avg}})\le\log\dim A$ (where $\dim A=\tau(1_A)$) and $S(\rho_x)\ge0$,
 $$
@@ -57,7 +57,7 @@ Then $\mathcal M(\rho_x)$ and $\mathcal M(\rho_{\mathrm{avg}})$ are diagonal mat
 $$
 I(X:Y)\le\sum_xp_xD(\rho_x\|\rho_{\mathrm{avg}})=\chi.
 $$
-$\square$
+
 
 **Remark (tightness).** For mutually orthogonal pure states the bound is attained by the projection measurement; in general it need not be attained by any single POVM, and $I_{\mathrm{acc}}$ can be strictly smaller than $\chi$.
 
@@ -82,14 +82,14 @@ $$
 
 **Proposition.** $0\le D(A\mid B)\le I(A:B)$.
 
-*Proof.* The upper bound is clear since $J\ge0$; the lower bound is the inequality $J\le I$, proved by the same data-processing argument as the Holevo bound applied to the measurement on $B$. $\square$
+*Proof.* The upper bound is clear since $J\ge0$; the lower bound is the inequality $J\le I$, proved by the same data-processing argument as the Holevo bound applied to the measurement on $B$.
 
 **Theorem (zero discord).** $D(A\mid B)=0$ if and only if $\rho_{AB}$ is **classical on $B$**: there is a complete family of orthogonal projections $\{P_j\}$ of $B$ and states $\rho_A^j$ of $A$ with
 $$
 \rho_{AB}=\sum_j\rho_A^j\otimes P_j.
 $$
 
-*Proof.* If $\rho_{AB}$ has the displayed form, the projection measurement $\{P_j\}$ leaves the conditionings $\rho_A^j$ unchanged and $I(A:B)=J(A\mid B)$. Conversely, equality in the data-processing inequality for the measurement forces the measured state to commute with the POVM, which for a maximal information POVM gives the orthogonal decomposition. $\square$
+*Proof.* If $\rho_{AB}$ has the displayed form, the projection measurement $\{P_j\}$ leaves the conditionings $\rho_A^j$ unchanged and $I(A:B)=J(A\mid B)$. Conversely, equality in the data-processing inequality for the measurement forces the measured state to commute with the POVM, which for a maximal information POVM gives the orthogonal decomposition.
 
 ## Summary
 

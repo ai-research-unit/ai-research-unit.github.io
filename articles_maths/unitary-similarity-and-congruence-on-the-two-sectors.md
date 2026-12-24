@@ -19,7 +19,7 @@ so $C_g$ is invertible with inverse $C_{g^{-1}}$. Commutation with $\sigma$:
 $$
 \sigma(C_g x)=\sigma(\sigma(g))\sigma(x)\sigma(g)=g\sigma(x)\sigma(g)=C_g(\sigma x),
 $$
-so $C_g$ preserves the eigenspaces. For $\mathrm{Ad}_u$ see [The Invariant Identity and the Two Sectors](the-invariant-identity-and-the-two-sectors.html). $\square$
+so $C_g$ preserves the eigenspaces. For $\mathrm{Ad}_u$ see [The Invariant Identity and the Two Sectors](the-invariant-identity-and-the-two-sectors.html).
 
 ## The Groups and their Relation
 
@@ -30,11 +30,11 @@ G_N\cap\{g:\sigma(g)g=1\}=U_\sigma.
 $$
 Indeed $U_\sigma=\{g\in G_N:\sigma(g)=g^{-1}\}$.
 
-*Proof.* If $u\sigma(u)=1$ then $N(u)N(\sigma u)=N(1)=1$; with the matching isometry this reads $N(u)^{2}=1$ in the real case or $|N(u)|^{2}=1$ in the complex case, so $|N(u)|=1$ and $u\in G_N$. If $g\in G_N$ satisfies $\sigma(g)g=1$, then $\sigma(g)=g^{-1}$ and $g\sigma(g)=1$, so $g\in U_\sigma$; conversely $u\in U_\sigma$ satisfies $\sigma(u)u=1$. $\square$
+*Proof.* If $u\sigma(u)=1$ then $N(u)N(\sigma u)=N(1)=1$; with the matching isometry this reads $N(u)^{2}=1$ in the real case or $|N(u)|^{2}=1$ in the complex case, so $|N(u)|=1$ and $u\in G_N$. If $g\in G_N$ satisfies $\sigma(g)g=1$, then $\sigma(g)=g^{-1}$ and $g\sigma(g)=1$, so $g\in U_\sigma$; conversely $u\in U_\sigma$ satisfies $\sigma(u)u=1$.
 
 **Proposition (the two actions coincide on the unitary subgroup).** For $u\in U_\sigma$ one has $\mathrm{Ad}_u=C_u$, and $C_u$ is an $N$-isometry. For general $g\in G_N$ the map $C_g$ is a linear $N$-isometry of both sectors but not an algebra automorphism.
 
-*Proof.* Since $\sigma(u)=u^{-1}$, $C_u(x)=uxu^{-1}=\mathrm{Ad}_u(x)$. The norm: $N(C_g x)=N(g)N(x)N(\sigma g)=N(x)$ because $N(g)N(\sigma g)=N(g\sigma g)=1$ under the matching isometry (or directly $N(g\sigma(g))=N(g)N(\sigma g)$ and $|N(g)|=1$). In general $C_g(xy)=gxy\sigma(g)$ while $C_g(x)C_g(y)=gx\sigma(g)g y\sigma(g)$; if these agree for all $x,y$, taking $x=y=1$ and using the invertibility of $g$ and $\sigma(g)$ gives $\sigma(g)g=1$, i.e. $g\in U_\sigma$. $\square$
+*Proof.* Since $\sigma(u)=u^{-1}$, $C_u(x)=uxu^{-1}=\mathrm{Ad}_u(x)$. The norm: $N(C_g x)=N(g)N(x)N(\sigma g)=N(x)$ because $N(g)N(\sigma g)=N(g\sigma g)=1$ under the matching isometry (or directly $N(g\sigma(g))=N(g)N(\sigma g)$ and $|N(g)|=1$). In general $C_g(xy)=gxy\sigma(g)$ while $C_g(x)C_g(y)=gx\sigma(g)g y\sigma(g)$; if these agree for all $x,y$, taking $x=y=1$ and using the invertibility of $g$ and $\sigma(g)$ gives $\sigma(g)g=1$, i.e. $g\in U_\sigma$.
 
 ## The Preservation Table
 

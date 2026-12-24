@@ -24,7 +24,7 @@ $$
 $$
 on the dual space $V^{*}$, under the identification of $\xi$ with the coordinates of the covector in the dual orthogonal basis.
 
-*Proof.* Under the standard symbol convention $\partial_i\mapsto\xi_i$, the principal symbol is $\sum_i\epsilon_i\xi_i^{2}=N(\xi)$. In the Fourier multiplier convention $\partial_i\mapsto i\xi_i$ it is $-N(\xi)$; the two conventions differ by the overall sign and have the same zero set. $\square$
+*Proof.* Under the standard symbol convention $\partial_i\mapsto\xi_i$, the principal symbol is $\sum_i\epsilon_i\xi_i^{2}=N(\xi)$. In the Fourier multiplier convention $\partial_i\mapsto i\xi_i$ it is $-N(\xi)$; the two conventions differ by the overall sign and have the same zero set.
 
 **The characteristic set.** The characteristic set of $\Box_N$ is
 $$

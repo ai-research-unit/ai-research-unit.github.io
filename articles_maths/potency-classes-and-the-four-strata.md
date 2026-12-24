@@ -32,7 +32,7 @@ The rescaling scalar $\alpha$ lies in the centre; in the biquaternion algebra th
 - If $N=0$ and $\tau=0$, then $p_x(\eta)=\eta^{2}$ and $x^{2}=0$; conversely $x^{2}=0$ gives $N=0$ and $\tau=0$ (the constant term and the linear coefficient vanish). This is (d).
 - If $N=0$ and $\tau\neq0$, then $x^{2}=\tau x$, so $e=\tau^{-1}x$ satisfies $e^{2}=e$. Since $\tau\in Z(A)^{\times}$ (central and non-zero), $x=\tau e$ is a scaled idempotent; conversely a scaled idempotent has $N=0$ and $\tau\neq0$ after computing the reduced polynomial of $\alpha e$. This is (c).
 - If $N\neq0$ and $\Delta=\tau^{2}-4N=0$, then $p_x(\eta)=(\eta-\tau/2)^{2}$, so $(x-\tau/2)^{2}=0$. Put $u=1+2\tau^{-1}(x-\tau/2)$; then $(u-1)^{2}=0$, so $u$ is unipotent and $x=(\tau/2)u$ is a scaled unipotent. Conversely a scaled unipotent has $N\neq0$ and $\Delta=0$. This is (b).
-- If $N\neq0$ and $\Delta\neq0$, the two roots of $p_x$ are distinct and neither is $0$ (their product is $N\neq0$). No non-zero central multiple can have the root pair $\{0,1\}$ (which would give a scaled idempotent) or a repeated root (which would give a scaled unipotent or a nilpotent). Thus $x$ is apotent; the converse follows from the exhaustion of the other three classes. This is (a). $\square$
+- If $N\neq0$ and $\Delta\neq0$, the two roots of $p_x$ are distinct and neither is $0$ (their product is $N\neq0$). No non-zero central multiple can have the root pair $\{0,1\}$ (which would give a scaled idempotent) or a repeated root (which would give a scaled unipotent or a nilpotent). Thus $x$ is apotent; the converse follows from the exhaustion of the other three classes. This is (a).
 
 **Remark (hypotheses).** The theorem uses the identification of the constant term of the reduced polynomial with $N$ and the centrality of $\tau$; both hold in the quadratic algebras of the list. In a general algebra with a non-quadratic reduced polynomial the four strata and the potency classes need not coincide, and the classification is not asserted.
 
@@ -40,7 +40,7 @@ The rescaling scalar $\alpha$ lies in the centre; in the biquaternion algebra th
 
 **Corollary (no material idempotent).** $A^{-}$ contains no non-zero idempotent.
 
-*Proof.* If $e\in A^{-}$ and $e^{2}=e$, then $\sigma(e)=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e$, while $\sigma(e)=-e$; hence $e=0$. This is [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html), §*Idempotents and Nilpotents*. $\square$
+*Proof.* If $e\in A^{-}$ and $e^{2}=e$, then $\sigma(e)=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e$, while $\sigma(e)=-e$; hence $e=0$. This is [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html), §*Idempotents and Nilpotents*.
 
 Thus the scaled idempotents of $\Sigma_{01}$ are not idempotents in $A^{-}$; they are central multiples of idempotents in $A$. For example in $\mathbb B_\Phi$ a non-regular radial element $\tilde Q$ has $Q_t\neq0$ and $e=\tilde Q/(2Q_t)$ is an idempotent of $\mathbb B$ with $e\notin\mathbb B_\Phi$ when $\mathrm{Im}(Q_t)\neq0$.
 

@@ -13,7 +13,7 @@ $$
 0\le\tau(\rho E)\le1.
 $$
 
-*Proof.* Since $\rho\ge0$ and $E\ge0$, $\tau(\rho E)=\tau(\rho^{1/2}E\rho^{1/2})\ge0$. Since $0\le E\le1$ and $\rho\ge0$, $\tau(\rho E)\le\tau(\rho)=1$. $\square$
+*Proof.* Since $\rho\ge0$ and $E\ge0$, $\tau(\rho E)=\tau(\rho^{1/2}E\rho^{1/2})\ge0$. Since $0\le E\le1$ and $\rho\ge0$, $\tau(\rho E)\le\tau(\rho)=1$.
 
 **Definition.** A finite **POVM** is a finite family $\{E_i\}_{i=1}^{m}\subset A^{+}$ with $E_i\ge0$ and
 $$
@@ -23,7 +23,7 @@ The number $m$ is the **outcome count**.
 
 **Proposition.** For a state $\rho$ and a POVM $\{E_i\}$, the numbers $p_i=\tau(\rho E_i)$ satisfy $p_i\ge0$ and $\sum_i p_i=1$.
 
-*Proof.* Positivity is the proposition above; $\sum_i\tau(\rho E_i)=\tau(\rho\sum_iE_i)=\tau(\rho)=1$. $\square$
+*Proof.* Positivity is the proposition above; $\sum_i\tau(\rho E_i)=\tau(\rho\sum_iE_i)=\tau(\rho)=1$.
 
 **Definition.** A POVM is **sharp** or **projective** if its effects are pairwise orthogonal projections: $E_iE_j=\delta_{ij}E_i$.
 
@@ -35,7 +35,7 @@ The number $m$ is the **outcome count**.
 $$
 n=\operatorname{rank}1=\sum_i\operatorname{rank}E_i\ge m.
 $$
-$\square$
+
 
 The same statement holds block by block in $A\cong\bigoplus_i M_{n_i}(\mathbb C)$: a sharp POVM has at most $\sum_i n_i$ nonzero outcomes.
 
@@ -46,7 +46,7 @@ $$
 E_i=V^{*}P_iV,\qquad i=1,\dots,m.
 $$
 
-*Proof.* Choose an orthonormal basis $(g_i)$ of $\mathbb C^{m}$ and define $V\psi=\sum_i(\sqrt{E_i}\psi)\otimes g_i$. Then $V^{*}V=\sum_iE_i=1$, so $V$ is an isometry. With $P_i$ the projection onto the $i$-th summand $H\otimes g_i$, one has $V^{*}P_iV=E_i$. $\square$
+*Proof.* Choose an orthonormal basis $(g_i)$ of $\mathbb C^{m}$ and define $V\psi=\sum_i(\sqrt{E_i}\psi)\otimes g_i$. Then $V^{*}V=\sum_iE_i=1$, so $V$ is an isometry. With $P_i$ the projection onto the $i$-th summand $H\otimes g_i$, one has $V^{*}P_iV=E_i$.
 
 **Corollary.** Every POVM on $A$ is the compression of a sharp measurement on $A\otimes M_m(\mathbb C)$ by an isometry; in consequence every POVM arises from a projective measurement on an ancilla of dimension equal to the outcome count.
 
@@ -67,11 +67,11 @@ $$
 
 **Proposition.** For an instrument and a state $\rho$, the post-measurement state conditioned on the outcome $i$ is $\mathcal I_i(\rho)/\tau(\mathcal I_i(\rho))$ when the denominator is nonzero.
 
-*Proof.* $\mathcal I_i(\rho)\ge0$ since $\mathcal I_i$ is completely positive, and $\tau(\mathcal I_i(\rho))=p_i$. $\square$
+*Proof.* $\mathcal I_i(\rho)\ge0$ since $\mathcal I_i$ is completely positive, and $\tau(\mathcal I_i(\rho))=p_i$.
 
 **Proposition (the effect algebra).** The effects of $A$ with the partial operation $E\oplus F=E+F$ defined when $E+F\le1$ and the orthocomplementation $E^{\perp}=1-E$ form an effect algebra in the sense of [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html).
 
-*Proof.* The axioms hold in the ordered real vector space $A^{+}$ with the cone $C_+$; direct computation. $\square$
+*Proof.* The axioms hold in the ordered real vector space $A^{+}$ with the cone $C_+$; direct computation.
 
 ## Summary
 

@@ -36,13 +36,13 @@ $$
 $$
 with $p_k\ge0$, the $e_k$ mutually orthogonal projections with $\sum_k e_k=1$, and $\tau(\rho)=1$.
 
-*Proof.* $A^{+}$ is a finite-dimensional Euclidean Jordan algebra; the spectral theorem in the finite-dimensional Jordan algebra gives the orthogonal decomposition in the idempotents. The coefficients are nonnegative because $\rho\ge0$. $\square$
+*Proof.* $A^{+}$ is a finite-dimensional Euclidean Jordan algebra; the spectral theorem in the finite-dimensional Jordan algebra gives the orthogonal decomposition in the idempotents. The coefficients are nonnegative because $\rho\ge0$.
 
 **Definition.** A state is **pure** when it is an extreme point of the state set; equivalently, in a matrix block, when $\rho$ is a rank-one projection with $\tau(\rho)=1$. The **purity** of a state is $\tau(\rho^{2})$.
 
 **Proposition (extremal states).** Every extremal state of $A$ is a minimal projection in a block, normalised by $\tau$; conversely every normalised minimal projection is extremal.
 
-*Proof.* The state space is the convex hull of the normalised minimal projections, since $A^{+}$ is spanned by its projections and each block is simple. A state that is not a single minimal projection is a nontrivial convex combination. $\square$
+*Proof.* The state space is the convex hull of the normalised minimal projections, since $A^{+}$ is spanned by its projections and each block is simple. A state that is not a single minimal projection is a nontrivial convex combination.
 
 ## Entropy and Relative Entropy
 
@@ -57,21 +57,21 @@ $$
 
 **Theorem (nonnegativity).** $D(\rho\|\sigma)\ge0$, with equality if and only if $\rho=\sigma$.
 
-*Proof.* Apply Klein's inequality for the trace in each matrix block; the sum over blocks gives the result. $\square$
+*Proof.* Apply Klein's inequality for the trace in each matrix block; the sum over blocks gives the result.
 
 **Theorem (data processing).** Let $\mathcal E:A\to B$ be a completely positive trace-preserving map. Then
 $$
 D(\mathcal E\rho\|\mathcal E\sigma)\le D(\rho\|\sigma),\qquad S(\mathcal E\rho)\ge S(\rho)\ \text{if }\mathcal E\ \text{is also unital}.
 $$
 
-*Proof.* The relative-entropy inequality is the monotonicity of Umegaki relative entropy under completely positive trace-preserving maps (Lieb–Ruskai); the entropy inequality follows by applying it to the maximally mixed state and using the definition block by block. Both statements are proved in the biquaternion instance in [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html) and generalise verbatim. $\square$
+*Proof.* The relative-entropy inequality is the monotonicity of Umegaki relative entropy under completely positive trace-preserving maps (Lieb–Ruskai); the entropy inequality follows by applying it to the maximally mixed state and using the definition block by block. Both statements are proved in the biquaternion instance in [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html) and generalise verbatim.
 
 **Proposition (chain rule and binary entropy).** For a block-diagonal state $\rho=\bigoplus_i p_i\rho_i$ with $p_i\ge0$, $\sum_i p_i=1$ and states $\rho_i$ in blocks,
 $$
 S(\rho)=H(p)+\sum_i p_i S(\rho_i).
 $$
 
-*Proof.* $\log\rho=\bigoplus_i(\log p_i\cdot1_i+\log\rho_i)$; take the trace against $\rho$ and use $\tau(\rho_i)=1$. $\square$
+*Proof.* $\log\rho=\bigoplus_i(\log p_i\cdot1_i+\log\rho_i)$; take the trace against $\rho$ and use $\tau(\rho_i)=1$.
 
 ## Channels and Measurements
 

@@ -40,14 +40,14 @@ $$
 \sigma([x,y])=\epsilon\eta(yx-xy)=-\epsilon\eta[x,y],\qquad
 \sigma(x\bullet y)=\epsilon\eta(x\bullet y).
 $$
-For $(\epsilon,\eta)=(-1,-1),(1,1),(1,-1)$ these identities give respectively the three commutator inclusions and the three symmetrised inclusions. The bracket is antisymmetric and the Jacobi identity follows by expanding the associative product, so $A^{-}$ is a Lie algebra. $\square$
+For $(\epsilon,\eta)=(-1,-1),(1,1),(1,-1)$ these identities give respectively the three commutator inclusions and the three symmetrised inclusions. The bracket is antisymmetric and the Jacobi identity follows by expanding the associative product, so $A^{-}$ is a Lie algebra.
 
 The sectors can have different dimensions. In a complex algebra the scalar $i$ gives $iA^{+}=A^{-}$ and $iA^{-}=A^{+}$, so the dimensions are equal in that case; in a real algebra this scalar is not available and the dimensions may differ. Two standard real examples illustrate the obstruction:
 
 - For $A=\mathbb H$ with quaternion conjugation, $A^{+}=\mathbb R$ has dimension $1$ and $A^{-}=\mathbb R^3$ has dimension $3$; there is no exchange.
 - For $A=M_n(\mathbb R)$ with the transpose, $A^{+}=\mathrm{Sym}_n(\mathbb R)$ has dimension $n(n+1)/2$ and $A^{-}=\mathfrak{so}(n)$ has dimension $n(n-1)/2$; the dimensions are equal only for $n=0$, so there is no exchange for every $n\ge1$.
 
-*Proof.* In a complex algebra $\sigma(ix)=\bar i\,\sigma(x)=-i\,\sigma(x)$, so multiplication by $i$ reverses the sign of every element; since $i^{-1}=-i$, it is a bijection $A^{+}\to A^{-}$ with inverse $-i$, and the dimensions are equal. For the quaternions, writing $q=a+\vec v$ with $a\in\mathbb R$ and $\vec v\in\operatorname{Im}\mathbb H$ gives $\sigma(q)=a-\vec v$, so $A^{+}=\mathbb R$ has dimension $1$ and $A^{-}=\operatorname{Im}\mathbb H$ has dimension $3$. For $M_n(\mathbb R)$ with transpose, symmetric matrices have $n$ diagonal and $n(n-1)/2$ upper-off-diagonal entries, dimension $n(n+1)/2$, while skew-symmetric matrices have $n(n-1)/2$; equality would require $n=0$. $\square$
+*Proof.* In a complex algebra $\sigma(ix)=\bar i\,\sigma(x)=-i\,\sigma(x)$, so multiplication by $i$ reverses the sign of every element; since $i^{-1}=-i$, it is a bijection $A^{+}\to A^{-}$ with inverse $-i$, and the dimensions are equal. For the quaternions, writing $q=a+\vec v$ with $a\in\mathbb R$ and $\vec v\in\operatorname{Im}\mathbb H$ gives $\sigma(q)=a-\vec v$, so $A^{+}=\mathbb R$ has dimension $1$ and $A^{-}=\operatorname{Im}\mathbb H$ has dimension $3$. For $M_n(\mathbb R)$ with transpose, symmetric matrices have $n$ diagonal and $n(n-1)/2$ upper-off-diagonal entries, dimension $n(n+1)/2$, while skew-symmetric matrices have $n(n-1)/2$; equality would require $n=0$.
 
 ## Existence of a Linear Exchange
 
@@ -58,7 +58,7 @@ $$
 Jx=\digamma x\quad(x\in A^{+}),\qquad
 Jy=-\digamma^{-1}y\quad(y\in A^{-}).
 $$
-For $x\in A^{+}$, $J\sigma x=Jx=\digamma x$ and $-\sigma Jx=-\sigma(\digamma x)=\digamma x$ because $\digamma x\in A^{-}$; for $y\in A^{-}$, $J\sigma y=J(-y)=\digamma^{-1}y$ and $-\sigma Jy=-\sigma(-\digamma^{-1}y)=\digamma^{-1}y$ because $\digamma^{-1}y\in A^{+}$. Hence $J\sigma=-\sigma J$. Moreover $J(\digamma x)=-\digamma^{-1}(\digamma x)=-x$ and $J(-\digamma^{-1}y)=-\digamma(\digamma^{-1}y)=-y$, so $J^{2}=-\mathrm{id}$. $\square$
+For $x\in A^{+}$, $J\sigma x=Jx=\digamma x$ and $-\sigma Jx=-\sigma(\digamma x)=\digamma x$ because $\digamma x\in A^{-}$; for $y\in A^{-}$, $J\sigma y=J(-y)=\digamma^{-1}y$ and $-\sigma Jy=-\sigma(-\digamma^{-1}y)=\digamma^{-1}y$ because $\digamma^{-1}y\in A^{+}$. Hence $J\sigma=-\sigma J$. Moreover $J(\digamma x)=-\digamma^{-1}(\digamma x)=-x$ and $J(-\digamma^{-1}y)=-\digamma(\digamma^{-1}y)=-y$, so $J^{2}=-\mathrm{id}$.
 
 The construction is not canonical: a different choice of $\digamma$ gives a different exchange. The set of exchanges is a torsor for $\mathrm{GL}(A^{+})\times\mathrm{GL}(A^{-})$: if $J_{1},J_{2}$ are exchanges, then $J_{2}^{-1}J_{1}$ preserves each sector and commutes with $\sigma$; conversely, composing an exchange with any such isomorphism gives another exchange. A pair of exchanges differs by a linear automorphism commuting with $\sigma$ and preserving both sectors.
 
@@ -68,7 +68,7 @@ The condition $\dim A^{+}=\dim A^{-}$ is only a linear condition. It does not re
 
 **Proposition (central exchange).** Let $j\in Z(A)$ be a central element with $j^{2}=-1$ and $\sigma(j)=-j$. Then $J=L_{j}$, where $L_{j}(x)=jx$, is an exchange with $J^{2}=-\mathrm{id}$. Conversely, if $L_{j}$ is an exchange for a central $j$, then $j\in A^{-}$, equivalently $\sigma(j)=-j$, and $L_{j}^{2}=-\mathrm{id}$ if and only if $j^{2}=-1$.
 
-*Proof.* For $x\in A^{+}$, $\sigma(jx)=\sigma(x)\sigma(j)=x(-j)=-jx$, so $jx\in A^{-}$; for $x\in A^{-}$, $\sigma(jx)=(-x)(-j)=jx$, so $jx\in A^{+}$. Since $j^{2}=-1$, $L_{j}$ is invertible with inverse $-L_{j}$, hence $jA^{+}=A^{-}$ and $jA^{-}=A^{+}$. Also $\sigma(jx)=\sigma(x)\sigma(j)=-j\sigma(x)$, so $J\sigma=-\sigma J$. Conversely, if $L_{j}$ is an exchange, then $j=L_{j}(1)$ with $1\in A^{+}$ forces $j\in A^{-}$; since $j$ is central, $L_{j}^{2}=L_{j^{2}}$ and $L_{j}^{2}(1)=j^{2}$, so $J^{2}=-\mathrm{id}$ is equivalent to $j^{2}=-1$. $\square$
+*Proof.* For $x\in A^{+}$, $\sigma(jx)=\sigma(x)\sigma(j)=x(-j)=-jx$, so $jx\in A^{-}$; for $x\in A^{-}$, $\sigma(jx)=(-x)(-j)=jx$, so $jx\in A^{+}$. Since $j^{2}=-1$, $L_{j}$ is invertible with inverse $-L_{j}$, hence $jA^{+}=A^{-}$ and $jA^{-}=A^{+}$. Also $\sigma(jx)=\sigma(x)\sigma(j)=-j\sigma(x)$, so $J\sigma=-\sigma J$. Conversely, if $L_{j}$ is an exchange, then $j=L_{j}(1)$ with $1\in A^{+}$ forces $j\in A^{-}$; since $j$ is central, $L_{j}^{2}=L_{j^{2}}$ and $L_{j}^{2}(1)=j^{2}$, so $J^{2}=-\mathrm{id}$ is equivalent to $j^{2}=-1$.
 
 A central element $j$ with $j^{2}=-1$ and $\sigma(j)=j$ preserves the sectors rather than exchanging them: $\sigma(jx)=\sigma(x)j=j\sigma(x)$, and $jx$ has the same parity as $x$. The sign of $j$ under $\sigma$ is therefore the switch between exchange and preservation.
 
@@ -80,7 +80,7 @@ A central element $j$ with $j^{2}=-1$ and $\sigma(j)=j$ preserves the sectors ra
 
 The three conditions are independent. The matrix algebra $M_n(\mathbb C)$ with the conjugate transpose has $\dim A^{+}=\dim A^{-}=n^{2}$ and the central exchange $j=iI$, with $\sigma(iI)=-iI$ and $j^{2}=-I$. The product algebra $\mathbb R\times\mathbb R$ with the swap involution $\sigma(x,y)=(y,x)$ has $A^{+}=\{(t,t)\}$ and $A^{-}=\{(t,-t)\}$, both one-dimensional, so a linear exchange exists; but every element of its centre $\mathbb R\times\mathbb R$ has square with non-negative coordinates and no element has square $-1$, so it has no central exchange with $J^{2}=-\mathrm{id}$. The quaternion algebra $\mathbb H$ has $\dim A^{+}=1$ and $\dim A^{-}=3$, so it has no exchange at all. The biquaternion algebra $\mathbb B$ has the central exchange $j=i e_t$.
 
-*Proof of these examples.* In $M_n(\mathbb C)$, $j=iI$ is central, $\sigma(j)=\bar iI=-iI$ and $j^{2}=-I$, so $L_j$ is a central exchange with square $-\mathrm{id}$. In $\mathbb R\times\mathbb R$ with swap, $A^{+}=\{(t,t)\}$ and $A^{-}=\{(t,-t)\}$ both have dimension one, so a linear exchange exists; every central element has square $(x^{2},y^{2})$ with non-negative coordinates, so $j^{2}=(-1,-1)$ has no solution. Thus there is no central exchange with square $-\mathrm{id}$, although a linear exchange exists. For $\mathbb H$ the dimension inequality excludes every exchange. $\square$
+*Proof of these examples.* In $M_n(\mathbb C)$, $j=iI$ is central, $\sigma(j)=\bar iI=-iI$ and $j^{2}=-I$, so $L_j$ is a central exchange with square $-\mathrm{id}$. In $\mathbb R\times\mathbb R$ with swap, $A^{+}=\{(t,t)\}$ and $A^{-}=\{(t,-t)\}$ both have dimension one, so a linear exchange exists; every central element has square $(x^{2},y^{2})$ with non-negative coordinates, so $j^{2}=(-1,-1)$ has no solution. Thus there is no central exchange with square $-\mathrm{id}$, although a linear exchange exists. For $\mathbb H$ the dimension inequality excludes every exchange.
 
 ## The Action on the Forms
 
@@ -121,7 +121,7 @@ $$
 $$
 so $y^{2}-j\tau(x)y-\nu(x)=0$. The relation is minimal of degree two because $j$ is invertible and $x$ has degree two; it is therefore the reduced polynomial of $y=Jx$. Reading the coefficients gives the formulas for $\tau$ and $\nu$, and
 $$
-\Delta(Jx)=\tau(Jx)^{2}-4\nu(Jx)=j^{2}\tau(x)^{2}+4\nu(x)=-\tau(x)^{2}+4\nu(x)=-\Delta(x).\qquad\square
+\Delta(Jx)=\tau(Jx)^{2}-4\nu(Jx)=j^{2}\tau(x)^{2}+4\nu(x)=-\tau(x)^{2}+4\nu(x)=-\Delta(x).
 $$
 
 A general exchange that is not multiplicative has no such action on the reduced polynomial unless it is separately required to be a similitude of the polynomial data; the proposition is a calculation with the minimal relation and is specific to the central exchange.
@@ -142,7 +142,7 @@ Jy=-\sum_{i=1}^{m}y_i e_i.
 $$
 In the pair of bases $(e,f)$ the matrix of the exchange is $\begin{pmatrix}0&-I\\ I&0\end{pmatrix}$; the dictionary between the coordinates of $x$ and of $Jx$ is the identity in these adapted bases. In the algebra's given coordinates the dictionary is the matrix of $J$.
 
-*Proof.* For the centre, if $z\in Z(A)$ then $jz$ commutes with every element because $j$ and $z$ do; $J^{-1}=-L_j$ gives equality, and $J$ acts on $Z(A)$ as multiplication by $j$. If $z\in Z(A)\cap A^{+}$, then $\sigma(jz)=z(-j)=-jz$, so $jz\in Z(A)\cap A^{-}$; applying the inverse gives the exchanged decomposition $Z(A)=Z^{+}\oplus Z^{-}$. For the dictionary, $f_i=Je_i$ is a basis of $A^{-}$ because $J$ maps $A^{+}$ bijectively to $A^{-}$; $Jx=\sum x_i f_i$ and $J(\sum y_i f_i)=-\sum y_i e_i$ because $J^{2}=-\mathrm{id}$. The resulting matrix in the ordered basis $(e,f)$ has columns $(0,I)$ and $(-I,0)$, namely $\begin{pmatrix}0&-I\\ I&0\end{pmatrix}$. $\square$
+*Proof.* For the centre, if $z\in Z(A)$ then $jz$ commutes with every element because $j$ and $z$ do; $J^{-1}=-L_j$ gives equality, and $J$ acts on $Z(A)$ as multiplication by $j$. If $z\in Z(A)\cap A^{+}$, then $\sigma(jz)=z(-j)=-jz$, so $jz\in Z(A)\cap A^{-}$; applying the inverse gives the exchanged decomposition $Z(A)=Z^{+}\oplus Z^{-}$. For the dictionary, $f_i=Je_i$ is a basis of $A^{-}$ because $J$ maps $A^{+}$ bijectively to $A^{-}$; $Jx=\sum x_i f_i$ and $J(\sum y_i f_i)=-\sum y_i e_i$ because $J^{2}=-\mathrm{id}$. The resulting matrix in the ordered basis $(e,f)$ has columns $(0,I)$ and $(-I,0)$, namely $\begin{pmatrix}0&-I\\ I&0\end{pmatrix}$.
 
 ## Examples
 

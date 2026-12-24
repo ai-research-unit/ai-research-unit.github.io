@@ -12,7 +12,7 @@ Fix the canonical positive trace $\tau:A\to\mathbb C$ with $\tau(ab)=\tau(ba)$ a
 
 **Proposition.** $\mathcal S(A)$ is a closed convex subset of the affine hyperplane $\{\tau(\rho)=1\}$ in $A^{+}$. It is compact when $A^{+}$ is finite-dimensional.
 
-*Proof.* The cone $C_+$ is closed and convex; the trace condition is affine; the set is bounded because $\tau$ is a norm on the finite-dimensional space $A^{+}$ and $\rho\ge0$ gives $\lVert\rho\rVert\le\tau(\rho)=1$ up to a constant. $\square$
+*Proof.* The cone $C_+$ is closed and convex; the trace condition is affine; the set is bounded because $\tau$ is a norm on the finite-dimensional space $A^{+}$ and $\rho\ge0$ gives $\lVert\rho\rVert\le\tau(\rho)=1$ up to a constant.
 
 **Equivalent functional description.** For $\rho\in A^{+}$ define $\omega_\rho(a)=\tau(\rho a)$. Then $\omega_\rho$ is a positive linear functional: $\omega_\rho(a^{*}a)=\tau(\rho a^{*}a)\ge0$ since $\rho\ge0$; and $\omega_\rho(1)=\tau(\rho)=1$. Conversely, every positive linear functional $\omega$ on $A$ with $\omega(1)=1$ is of this form, because the pairing $(a,b)\mapsto\tau(ab)$ is non-degenerate on $A$ and $\tau$ is faithful. Thus states and normalised positive functionals are the same object.
 
@@ -22,11 +22,11 @@ Fix the canonical positive trace $\tau:A\to\mathbb C$ with $\tau(ab)=\tau(ba)$ a
 
 **Proposition.** A state $\rho$ is pure if and only if $\tau(\rho^{2})=1$; equivalently, if and only if $\rho$ is a minimal projection with $\tau(\rho)=1$.
 
-*Proof.* Write the spectral resolution $\rho=\sum_k p_k e_k$ with $e_k$ orthogonal projections and $p_k\ge0$, $\sum_k p_k\,\tau(e_k)=1$. If $\rho$ is a single normalised minimal projection then $\rho^{2}=\rho$ and $\tau(\rho^{2})=1$. If two summands with positive coefficients occur, split the coefficient and obtain a nontrivial convex representation, so $\rho$ is not extremal and $\tau(\rho^{2})<1$. In each matrix block this is the rank-one criterion. $\square$
+*Proof.* Write the spectral resolution $\rho=\sum_k p_k e_k$ with $e_k$ orthogonal projections and $p_k\ge0$, $\sum_k p_k\,\tau(e_k)=1$. If $\rho$ is a single normalised minimal projection then $\rho^{2}=\rho$ and $\tau(\rho^{2})=1$. If two summands with positive coefficients occur, split the coefficient and obtain a nontrivial convex representation, so $\rho$ is not extremal and $\tau(\rho^{2})<1$. In each matrix block this is the rank-one criterion.
 
 **Proposition (extremal decomposition).** Every state is a convex combination of normalised minimal projections.
 
-*Proof.* Diagonalise $\rho$ block by block and normalise the spectral projections. $\square$
+*Proof.* Diagonalise $\rho$ block by block and normalise the spectral projections.
 
 ## The Matrix Case
 

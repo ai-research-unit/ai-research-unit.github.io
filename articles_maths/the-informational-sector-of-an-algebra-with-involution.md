@@ -25,7 +25,7 @@ a=a^{+}+a^{-},\qquad a^{+}=\tfrac12(a+a^{*})\in A^{+},\quad a^{-}=\tfrac12(a-a^{
 $$
 Hence $A=A^{+}\oplus A^{-}$ as real vector spaces, and the complex dimension of $A$ is $\dim_{\mathbb R}A^{+}$. The sum is direct because $2$ is invertible.
 
-*Proof.* The two projections are linear, their sum is the identity, and $A^{+}\cap A^{-}=\{0\}$ since $x=-x$ forces $x=0$. $\square$
+*Proof.* The two projections are linear, their sum is the identity, and $A^{+}\cap A^{-}=\{0\}$ since $x=-x$ forces $x=0$.
 
 ## The Positive Cone and the Order Unit
 
@@ -35,15 +35,15 @@ C_+=\Bigl\{\sum_j a_j^{*}a_j:a_j\in A\Bigr\}.
 $$
 It is a convex cone in $A^{+}$, closed, and pointed: $C_+\cap(-C_+)=\{0\}$. Write $a\ge0$ for $a\in C_+$ and $a\le b$ for $b-a\in C_+$.
 
-*Proof.* Each $a^{*}a$ is fixed by $*$, so $C_+\subseteq A^{+}$. In each matrix block $a^{*}a$ is positive semidefinite, hence $C_+$ is contained in the blockwise positive semidefinite cone; conversely every positive semidefinite Hermitian matrix is the square of its positive square root, hence lies in $C_+$. The positive semidefinite cone is convex and closed. If $x$ and $-x$ belong to it, every eigenvalue of $x$ is both non-negative and non-positive, so $x=0$. In particular $C_+\cap(-C_+)=\{0\}$. $\square$
+*Proof.* Each $a^{*}a$ is fixed by $*$, so $C_+\subseteq A^{+}$. In each matrix block $a^{*}a$ is positive semidefinite, hence $C_+$ is contained in the blockwise positive semidefinite cone; conversely every positive semidefinite Hermitian matrix is the square of its positive square root, hence lies in $C_+$. The positive semidefinite cone is convex and closed. If $x$ and $-x$ belong to it, every eigenvalue of $x$ is both non-negative and non-positive, so $x=0$. In particular $C_+\cap(-C_+)=\{0\}$.
 
 **Proposition (order unit).** $1=1^{*}1\in C_+$, and for every $h\in A^{+}$ there is $\lambda>0$ with $-\lambda1\le h\le\lambda1$. Thus $1$ is an order unit and $A^{+}$ is an ordered real vector space.
 
-*Proof.* Using the spectral resolution below, write $h=\sum_k\lambda_ke_k$ with $e_k\ge0$ and real $\lambda_k$. For $\lambda=\max_k|\lambda_k|$ one has $\lambda1\pm h=\sum_k(\lambda\pm\lambda_k)e_k\in C_+$, hence $-\lambda1\le h\le\lambda1$. $\square$
+*Proof.* Using the spectral resolution below, write $h=\sum_k\lambda_ke_k$ with $e_k\ge0$ and real $\lambda_k$. For $\lambda=\max_k|\lambda_k|$ one has $\lambda1\pm h=\sum_k(\lambda\pm\lambda_k)e_k\in C_+$, hence $-\lambda1\le h\le\lambda1$.
 
 **Proposition (cone-of-squares).** In a finite-dimensional $\mathrm{C}^{*}$-algebra $C_+=\{a^{2}:a\in A^{+}\}$; in each matrix block this is the positive semidefinite cone.
 
-*Proof.* If $a\in A^{+}$ is Hermitian, diagonalising it shows that $a^{2}$ has non-negative eigenvalues, so $a^{2}\in C_+$. Conversely, a positive semidefinite Hermitian matrix has a positive semidefinite square root, which lies in $A^{+}$ and has square equal to the given matrix. Sums of positive semidefinite elements are positive semidefinite, so the sums in the definition of $C_+$ add no further elements. $\square$
+*Proof.* If $a\in A^{+}$ is Hermitian, diagonalising it shows that $a^{2}$ has non-negative eigenvalues, so $a^{2}\in C_+$. Conversely, a positive semidefinite Hermitian matrix has a positive semidefinite square root, which lies in $A^{+}$ and has square equal to the given matrix. Sums of positive semidefinite elements are positive semidefinite, so the sums in the definition of $C_+$ add no further elements.
 
 **Example.** For $A=M_n(\mathbb C)$ with the conjugate transpose, $A^{+}=\mathrm{Herm}_n(\mathbb C)$ and $C_+$ is the cone of positive semidefinite Hermitian matrices. For the biquaternion algebra $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$, $A^{+}=\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$.
 
@@ -55,7 +55,7 @@ x\bullet y=\tfrac12(xy+yx)
 $$
 does. With this product $A^{+}$ is a finite-dimensional Euclidean Jordan algebra; the cone $C_+$ is its positive cone and the order unit is its identity. It is a JB-algebra, and the finite-dimensional Jordan spectral theorem applies.
 
-*Proof of the Jordan structure.* For $x,y\in A^{+}$, $\sigma(xy+yx)=\sigma(y)\sigma(x)+\sigma(x)\sigma(y)=yx+xy$, so $A^{+}$ is closed under the symmetrised product. The product is commutative, the Jordan identity is the expansion of associativity in $A$, and the trace form $\tau(xy)$ is positive definite because $\tau(x^{2})>0$ for $x\ne0$ in $A^{+}$. Thus $A^{+}$ is a Euclidean Jordan algebra; in the $\mathrm{C}^{*}$ case it is a JB-algebra. $\square$
+*Proof of the Jordan structure.* For $x,y\in A^{+}$, $\sigma(xy+yx)=\sigma(y)\sigma(x)+\sigma(x)\sigma(y)=yx+xy$, so $A^{+}$ is closed under the symmetrised product. The product is commutative, the Jordan identity is the expansion of associativity in $A$, and the trace form $\tau(xy)$ is positive definite because $\tau(x^{2})>0$ for $x\ne0$ in $A^{+}$. Thus $A^{+}$ is a Euclidean Jordan algebra; in the $\mathrm{C}^{*}$ case it is a JB-algebra.
 
 **Theorem (spectral resolution).** For every $x\in A^{+}$ there are pairwise orthogonal projections $e_1,\dots,e_m\in A^{+}$ with $\sum_k e_k=1$ and real numbers $\lambda_1,\dots,\lambda_m$ such that
 $$
@@ -63,11 +63,11 @@ x=\sum_k\lambda_k e_k.
 $$
 The projections commute with one another and with $x$, and $\lambda_k$ are the eigenvalues of $x$.
 
-*Proof.* In each matrix block $x$ is Hermitian and is diagonalised by a unitary; the spectral projections of the blocks are the $e_k$. $\square$
+*Proof.* In each matrix block $x$ is Hermitian and is diagonalised by a unitary; the spectral projections of the blocks are the $e_k$.
 
 **Corollary (functional calculus).** For every continuous $f:\mathbb R\to\mathbb R$, $f(x)=\sum_k f(\lambda_k)e_k$ lies in $A^{+}$; the map $f\mapsto f(x)$ is a unital algebra homomorphism from the algebra of functions on the spectrum. In particular $x\ge0$ iff all $\lambda_k\ge0$.
 
-*Proof.* Since the $e_k$ are pairwise orthogonal projections in $A^{+}$ and $f(\lambda_k)\in\mathbb R$, the combination $f(x)$ is fixed by $*$; expansion using $e_ie_j=\delta_{ij}e_j$ and $\sum e_k=1$ shows that $f\mapsto f(x)$ preserves sums, products and the unit. For the last assertion, $x=\sum\lambda_ke_k\in C_+$ exactly when each spectral block is positive semidefinite, that is when every $\lambda_k\ge0$. $\square$
+*Proof.* Since the $e_k$ are pairwise orthogonal projections in $A^{+}$ and $f(\lambda_k)\in\mathbb R$, the combination $f(x)$ is fixed by $*$; expansion using $e_ie_j=\delta_{ij}e_j$ and $\sum e_k=1$ shows that $f\mapsto f(x)$ preserves sums, products and the unit. For the last assertion, $x=\sum\lambda_ke_k\in C_+$ exactly when each spectral block is positive semidefinite, that is when every $\lambda_k\ge0$.
 
 ## Real-Type Variants
 

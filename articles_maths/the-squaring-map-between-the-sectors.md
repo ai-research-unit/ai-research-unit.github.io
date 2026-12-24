@@ -10,11 +10,11 @@ The squaring map $S(x)=x^{2}$ sends the material sector $A^{-}$ into the informa
 
 **Proposition (well-defined, even, homogeneous).** For $x\in A^{-}$, $\sigma(x^{2})=(\sigma x)^{2}=x^{2}$, so $S(x)\in A^{+}$. The map $S$ is even: $S(-x)=S(x)$. For real $\lambda$, $S(\lambda x)=\lambda^{2}S(x)$. It is not additive and not linear. Its image is closed under multiplication by non-negative real scalars; $0\in S(A^{-})$ and $S^{-1}(0)$ is the set of square-zero elements of $A^{-}$.
 
-*Proof.* $\sigma(x^{2})=(\sigma x)^{2}=(-x)^{2}=x^{2}$; evenness from $(-x)^{2}=x^{2}$; homogeneity from associativity; a quadratic map is not additive in general (the cross term $xh+hx$ is its polar form); $S(\lambda x)=\lambda^{2}S(x)$ shows closure under non-negative scaling; $S(0)=0$. $\square$
+*Proof.* $\sigma(x^{2})=(\sigma x)^{2}=(-x)^{2}=x^{2}$; evenness from $(-x)^{2}=x^{2}$; homogeneity from associativity; a quadratic map is not additive in general (the cross term $xh+hx$ is its polar form); $S(\lambda x)=\lambda^{2}S(x)$ shows closure under non-negative scaling; $S(0)=0$.
 
 **Proposition (the image lies in $-C_+$).** For every $x\in A^{-}$, $S(x)\in-C_+$. In particular, if $C_+$ is pointed, $S(x)\in C_+\cap(-C_+)$ implies $S(x)=0$.
 
-*Proof.* With $a=-x\in A^{-}$ one has $a\sigma(a)=(-x)x=-x^{2}$, so $x^{2}=-a\sigma(a)\in-C_+$. Pointedness gives the last statement. $\square$
+*Proof.* With $a=-x\in A^{-}$ one has $a\sigma(a)=(-x)x=-x^{2}$, so $x^{2}=-a\sigma(a)\in-C_+$. Pointedness gives the last statement.
 
 **Proposition (the norm identity).** Assume (N-mult). Then for $x\in A^{-}$,
 $$
@@ -22,15 +22,15 @@ N\bigl(S(x)\bigr)=N(x)^{2}.
 $$
 In particular, if $N$ is real-valued then $N(Sx)\ge0$. If $x\in\mathcal N^{-}$ and $x^{2}\ne0$, then $S(x)\in\mathcal N^{+}$; if $x\in\mathcal N^{-}$ and $x^{2}=0$, then $x$ is a non-zero nilpotent of $A^{-}$ and $S(x)=0$.
 
-*Proof.* Multiplicativity applied to $x^{2}$; the rest follows from the zero sets. $\square$
+*Proof.* Multiplicativity applied to $x^{2}$; the rest follows from the zero sets.
 
 **Proposition (square roots commute).** If $x^{2}=y$ then $x$ commutes with $y$.
 
-*Proof.* $xy=x x^{2}=x^{3}=x^{2}x=yx$. $\square$
+*Proof.* $xy=x x^{2}=x^{3}=x^{2}x=yx$.
 
 **Corollary (the fibre inside a level set and a centraliser).** Fix $y\in A^{+}$ and let $N$ be multiplicative. Every $x\in S^{-1}(y)$ lies in $A^{-}$, in the centraliser of $y$, and satisfies $N(x)^{2}=N(y)$. In particular, if $y$ is not in the image of $N(\cdot)^{2}$, the fibre is empty.
 
-*Proof.* The first two assertions are the previous two propositions; the third is the norm identity. $\square$
+*Proof.* The first two assertions are the previous two propositions; the third is the norm identity.
 
 ## The Derivative, the Critical Set and the Fibres
 
@@ -44,7 +44,7 @@ $$
 $$
 the space of material elements anticommuting with $x$. Since $S$ is homogeneous of degree two, $dS_{x}(x)=2x^{2}=2S(x)$, and $dS_{0}=0$.
 
-*Proof.* Expand $(x+th)^{2}=x^{2}+t(xh+hx)+t^{2}h^{2}$; the coefficient of $t$ is the derivative. The rest is immediate. $\square$
+*Proof.* Expand $(x+th)^{2}=x^{2}+t(xh+hx)+t^{2}h^{2}$; the coefficient of $t$ is the derivative. The rest is immediate.
 
 **Definition.** The **critical set** of $S$ is the set of $x\in A^{-}$ at which the rank of $dS_{x}$ is less than $\min(\dim A^{-},\dim A^{+})$. The **image cone** is $S(A^{-})$.
 
@@ -52,7 +52,7 @@ the space of material elements anticommuting with $x$. Since $S$ is homogeneous 
 - For $A=\mathbb H$, $A^{-}=\operatorname{Im}\mathbb H$, $S(x)=-|x|^{2}\in\mathbb R$: the derivative $dS_{x}(h)=-2\langle x,h\rangle$ has rank $1$ for $x\ne0$ and rank $0$ at $x=0$; the critical set is $\{0\}$; the image is $\mathbb R_{\le0}=-C_+$; the fibre over $-a$ ($a>0$) is the sphere $|x|=\sqrt a$.
 - For $A=\mathbb B$, $A^{-}=\mathbb B_\Phi$, $A^{+}=\mathbb B_\Psi$: the image is the negative Lorentz cone $-C_+=\{q_te_t+i\vec q':q_t\le-|\vec q'|\}$; the critical set is $\{N=0\}\cup\{q'_t=0\}$, the union of the null cone and the vector carrier, and $\det dS_{\tilde Q}=-16\,N(\tilde Q)\,q'_t{}^{2}$ in real coordinates $(q'_t,q_x,q_y,q_z)$. Over $-a e_t+i\vec q'$ with $\vec q'\ne0$ the fibre has four points for $|\vec q'|<a$ and two points for $|\vec q'|=a$; over $-a e_t$ with $a>0$ it is the sphere $|\vec q|=\sqrt a$ together with the two points $\pm\sqrt a\,i e_t$; over $0$ it is $\{0\}$. The details are in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html).
 
-*Proof.* The quaternion computation is immediate from $xh+hx=-2\langle x,h\rangle$. For the biquaternion statement use [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) and [The Squaring Map and Its Singularities](the-squaring-map-and-its-singularities.html). $\square$
+*Proof.* The quaternion computation is immediate from $xh+hx=-2\langle x,h\rangle$. For the biquaternion statement use [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) and [The Squaring Map and Its Singularities](the-squaring-map-and-its-singularities.html).
 
 **The split quaternion squaring map.** For $A=M_2(\mathbb R)$ with the symplectic involution, $A^{-}=\mathfrak{sl}_2(\mathbb R)$ and $x^{2}=-\det(x)I\in\mathbb R I$. The image is $\mathbb R I$ (since $\det$ is indefinite), $S$ has rank $1$ at $x\ne0$, the critical set is $\{0\}$, and the fibre over $cI$ is the level set $\{\det x=-c\}$, a hyperboloid (one or two sheets according to the sign) or the nilpotent cone at $c=0$.
 
@@ -65,13 +65,13 @@ The exchange $J$ and the squaring map $S$ are the two general bridges from one s
 - $S$ is quadratic, degree two; $N(Sx)=N(x)^{2}$; it maps $A^{-}$ into $-C_+$ and the material null cone into the informational null cone away from the nilpotents; it does not map $A^{+}$ back to $A^{-}$.
 The two maps are not determined by one another: the exchange exists only when $\dim A^{+}=\dim A^{-}$ (or a central $j$ exists), while the squaring map exists for every algebra with an involution, and may be degenerate or have image in a lower-dimensional cone. In the biquaternion instance both exist and the exchange does not commute with $S$: for the central exchange with $j^{2}=-1$ one has $S(Jx)=(jx)^{2}=j^{2}x^{2}=-S(x)$, that is $S\circ J=-S$.
 
-*Proof of the covariance.* For central $j$ with $j^{2}=-1$, $(jx)^{2}=j^{2}x^{2}=-S(x)$. $\square$
+*Proof of the covariance.* For central $j$ with $j^{2}=-1$, $(jx)^{2}=j^{2}x^{2}=-S(x)$.
 
 ## The Fibres and the Idempotents
 
 **Proposition (the scalar fibre and the idempotents).** Let $x\in A^{-}$ have reduced polynomial with $\nu(x)=0$ and central anti-fixed non-zero $\tau(x)$. Then $x^{2}=\tau(x)x$ and $e=x/\tau(x)\in A^{+}$ is an idempotent. Conversely, for a non-trivial idempotent $e$ of $A^{+}$ and a central anti-fixed $\lambda\ne0$, the element $u=\lambda e\in A^{-}$ satisfies $u^{2}=\lambda u$ and $S(u)=\lambda^{2}e=\lambda u$.
 
-*Proof.* $x^{2}=\tau(x)x$ from $\nu(x)=0$; $e^{2}=e$; $(\lambda e)^{2}=\lambda^{2}e$. $\square$
+*Proof.* $x^{2}=\tau(x)x$ from $\nu(x)=0$; $e^{2}=e$; $(\lambda e)^{2}=\lambda^{2}e$.
 
 The detailed correspondence is [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html); in the biquaternion instance the rank-one idempotents parametrise the material null cone.
 

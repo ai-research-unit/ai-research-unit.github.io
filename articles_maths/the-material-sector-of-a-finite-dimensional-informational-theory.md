@@ -15,7 +15,7 @@ $$
 
 **Proposition (eigenspace decomposition).** $A=A^{+}\oplus A^{-}$ and $a=\tfrac12(a+a^{*})+\tfrac12(a-a^{*})$.
 
-*Proof.* The involution is conjugate-linear of order two; the displayed formula is the projection onto the fixed and anti-fixed real subspaces; an element in both satisfies $a=-a$, so $a=0$. $\square$
+*Proof.* The involution is conjugate-linear of order two; the displayed formula is the projection onto the fixed and anti-fixed real subspaces; an element in both satisfies $a=-a$, so $a=0$.
 
 The decomposition is real-linear because the involution is conjugate-linear. It also holds in every dimension (see the general wing).
 
@@ -23,11 +23,11 @@ The decomposition is real-linear because the involution is conjugate-linear. It 
 
 **Proposition.** There is no nonzero idempotent in $A^{-}$.
 
-*Proof.* If $e\in A^{-}$ and $e^{2}=e$, then applying ${}^{*}$ to $e^{2}=e$ gives $(e^{*})^{2}=e^{*}$, that is $(-e)^{2}=-e$; since $(-e)^{2}=e^{2}=e$, we get $e=-e$ and $e=0$. $\square$
+*Proof.* If $e\in A^{-}$ and $e^{2}=e$, then applying ${}^{*}$ to $e^{2}=e$ gives $(e^{*})^{2}=e^{*}$, that is $(-e)^{2}=-e$; since $(-e)^{2}=e^{2}=e$, we get $e=-e$ and $e=0$.
 
 **Proposition.** $A^{-}\cap C_+=\{0\}$. For $x\in A^{-}$, $x^{2}=-x^{*}x\in -C_+$; a nonzero $x\in A^{-}$ is not positive and is not an order unit.
 
-*Proof.* $C_+\subseteq A^{+}$, so $C_+\cap A^{-}=A^{+}\cap A^{-}=\{0\}$. For $x\in A^{-}$, $x^{*}=-x$ and $x^{*}x=-x^{2}\in C_+$, so $x^{2}=-x^{*}x\in -C_+$. $\square$
+*Proof.* $C_+\subseteq A^{+}$, so $C_+\cap A^{-}=A^{+}\cap A^{-}=\{0\}$. For $x\in A^{-}$, $x^{*}=-x$ and $x^{*}x=-x^{2}\in C_+$, so $x^{2}=-x^{*}x\in -C_+$.
 
 ## The Products
 
@@ -45,7 +45,7 @@ A^{+}\bullet A^{-}\subseteq A^{-},
 $$
 where $x\bullet y=\tfrac12(xy+yx)$.
 
-*Proof.* The involution is an anti-automorphism: $(xy)^{*}=y^{*}x^{*}$. Multiplying the sign patterns gives the six inclusions. $\square$
+*Proof.* The involution is an anti-automorphism: $(xy)^{*}=y^{*}x^{*}$. Multiplying the sign patterns gives the six inclusions.
 
 Thus $A^{-}$ is a real Lie algebra under the commutator and not an associative algebra; $A^{+}$ is a Jordan algebra under the symmetrized product.
 
@@ -53,11 +53,11 @@ Thus $A^{-}$ is a real Lie algebra under the commutator and not an associative a
 
 **Proposition (exchange).** Multiplication by the scalar $i$ bijects $A^{+}$ and $A^{-}$: $iA^{+}=A^{-}$ and $iA^{-}=A^{+}$.
 
-*Proof.* $(ih)^{*}=-ih$ for $h\in A^{+}$ and $(ix)^{*}=ix$ for $x\in A^{-}$. $\square$
+*Proof.* $(ih)^{*}=-ih$ for $h\in A^{+}$ and $(ix)^{*}=ix$ for $x\in A^{-}$.
 
 **Proposition (borrowed spectrum).** Every $x\in A^{-}$ is $x=ih$ with $h=-ix\in A^{+}$; every Hermitian $h$ gives $ih\in A^{-}$. The spectrum of $x$ lies in $i\mathbb R$; if $h=\sum_k\lambda_k e_k$ with $\lambda_k\in\mathbb R$ and $e_k\in A^{+}$ pairwise orthogonal projections (the finite spectral resolution of $h$), then $x=i\sum_k\lambda_k e_k$. The spectral projections of $x$ lie in $A^{+}$, not in $A^{-}$.
 
-*Proof.* $h=-ix$ is Hermitian when $x$ is anti-Hermitian; the spectral theorem in the finite-dimensional $\mathrm{C}^{*}$-algebra gives the resolution of $h$ in $A^{+}$; multiplying by $i$ gives $x$. $\square$
+*Proof.* $h=-ix$ is Hermitian when $x$ is anti-Hermitian; the spectral theorem in the finite-dimensional $\mathrm{C}^{*}$-algebra gives the resolution of $h$ in $A^{+}$; multiplying by $i$ gives $x$.
 
 ## What the Material Sector Inherits
 

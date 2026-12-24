@@ -16,7 +16,7 @@ with polar forms $b_{N^{-}}$ and $b_{H^{-}}$ obtained by restricting the polar f
 
 **Proposition.** The polar form of a restriction is the restriction of the polar form: $b_{N^{-}}(x,y)=b_N(x,y)$ for $x,y\in A^{-}$, and similarly for $H$. If $2$ is invertible in $\mathbb R$, the quadratic map $q\mapsto b_q$ is a bijection between the quadratic forms on $A^{-}$ and the symmetric bilinear forms on $A^{-}$.
 
-*Proof.* The polarisation formula uses only the vector-space structure and the restriction, so it commutes with restriction; the bijection is [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html), §*The Polar Form*. $\square$
+*Proof.* The polarisation formula uses only the vector-space structure and the restriction, so it commutes with restriction; the bijection is [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html), §*The Polar Form*.
 
 **The radical.** The radical of $N^{-}$ is
 $$

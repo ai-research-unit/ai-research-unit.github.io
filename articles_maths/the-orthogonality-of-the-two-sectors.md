@@ -18,7 +18,7 @@ is an orthogonal sum of two positive definite subspaces; in particular $H=H^{+}\
 $$
 H(x,y)=H(\sigma x,\sigma y)=H(x,-y)=-H(x,y),
 $$
-hence $H(x,y)=0$. The restriction of a positive definite form to a subspace is positive definite, so both summands are positive definite and non-degenerate, and the dimensions add because $A=A^{+}\oplus A^{-}$ as vector spaces. $\square$
+hence $H(x,y)=0$. The restriction of a positive definite form to a subspace is positive definite, so both summands are positive definite and non-degenerate, and the dimensions add because $A=A^{+}\oplus A^{-}$ as vector spaces.
 
 **Proposition (the orthogonal decomposition for $N$).** Assume $N$ is real-valued and (N-iso) holds: $N(\sigma x)=N(x)$ for all $x\in A$. Then $A^{+}\perp_{N}A^{-}$. If in addition $N$ is non-degenerate, then the restrictions $N^{+}$ and $N^{-}$ are non-degenerate and
 $$
@@ -29,7 +29,7 @@ $$
 $$
 N(x)+2b_{N}(x,y)+N(y)=N(x)-2b_{N}(x,y)+N(y),
 $$
-so $4b_{N}(x,y)=0$ and, since $2$ is invertible in $\mathbb R$, $b_{N}(x,y)=0$. Thus $A^{+}\perp_{N}A^{-}$. If $N$ is non-degenerate and $v\in A^{+}$ lies in the radical of $N^{+}$, then $b_{N}(v,w)=0$ for all $w\in A^{+}$ by assumption and for all $w\in A^{-}$ by orthogonality, hence $v\in\operatorname{rad}(N)=\{0\}$; the same for $A^{-}$. The inertia of an orthogonal sum of non-degenerate forms is the sum of the inertias by Sylvester's law. $\square$
+so $4b_{N}(x,y)=0$ and, since $2$ is invertible in $\mathbb R$, $b_{N}(x,y)=0$. Thus $A^{+}\perp_{N}A^{-}$. If $N$ is non-degenerate and $v\in A^{+}$ lies in the radical of $N^{+}$, then $b_{N}(v,w)=0$ for all $w\in A^{+}$ by assumption and for all $w\in A^{-}$ by orthogonality, hence $v\in\operatorname{rad}(N)=\{0\}$; the same for $A^{-}$. The inertia of an orthogonal sum of non-degenerate forms is the sum of the inertias by Sylvester's law.
 
 In both lemmas the invariance is a hypothesis on the form, not a consequence of $\sigma$ being an involution. The positive definite form $H$ and the algebra norm $N$ of the quadratic instances are $\sigma$-invariant, but a general pair $(N,H)$ need not be.
 
@@ -47,7 +47,7 @@ $$
 N(x)-2b_{N}(x,y)+N(y)=\overline{N(x)+2b_{N}(x,y)+N(y)}
 =N(x)+2\overline{b_{N}(x,y)}+N(y),
 $$
-so $b_{N}(x,y)=-\overline{b_{N}(x,y)}$, that is $b_{N}(x,y)\in i\mathbb R$. Hence $\operatorname{Re}b_{N}(x,y)=0$, and $\operatorname{Re}N$ is invariant under $\sigma$ and real-valued; the lemma for a real-valued invariant form applies to $\operatorname{Re}N$. $\square$
+so $b_{N}(x,y)=-\overline{b_{N}(x,y)}$, that is $b_{N}(x,y)\in i\mathbb R$. Hence $\operatorname{Re}b_{N}(x,y)=0$, and $\operatorname{Re}N$ is invariant under $\sigma$ and real-valued; the lemma for a real-valued invariant form applies to $\operatorname{Re}N$.
 
 **The biquaternion instance.** For $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ with $\sigma={}^{*}$ and $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$, the norm is complex-valued on $\mathbb B$ and satisfies $N(\sigma\tilde Q)=\overline{N(\tilde Q)}$. The two sectors are $\mathbb B_\Psi$ and $\mathbb B_\Phi$, and
 $$
@@ -56,7 +56,7 @@ b_{N}(e_t,i e_t)=\tfrac12\bigl(N((1+i)e_t)-N(e_t)-N(ie_t)\bigr)
 $$
 so $\mathbb B_\Psi$ and $\mathbb B_\Phi$ are not $N$-orthogonal on the full complex algebra. They are orthogonal for $\operatorname{Re}N$, and the inertia of $\operatorname{Re}N$ is $(4,4)$, the sum of $(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$. On each real sector the restriction of $N$ is real-valued, so each restriction is a genuine real quadratic form with its own polar form and inertia; the failure is only the cross term of the complex-valued form.
 
-*Proof.* Under $\mathbb B\cong M_2(\mathbb C)$ the sectors are the Hermitian and anti-Hermitian matrices. Reading $N$ in the coordinates of $\mathbb B_\Psi$ and $\mathbb B_\Phi$ gives $N=q_t^{2}-|\vec q'|^{2}$ and $N=-(q'_t)^{2}+|\vec q|^{2}$, hence the inertias $(1,3)$ and $(3,1)$; on $\mathbb B_\Psi$ the element $e_t$ has $N=1$, while $ie_t\in\mathbb B_\Phi$ has $N=-1$, and the complex cross polar value is $i$. Therefore $\operatorname{Re}N$ has inertia $(4,4)$, the sum of the two restricted inertias. $\square$
+*Proof.* Under $\mathbb B\cong M_2(\mathbb C)$ the sectors are the Hermitian and anti-Hermitian matrices. Reading $N$ in the coordinates of $\mathbb B_\Psi$ and $\mathbb B_\Phi$ gives $N=q_t^{2}-|\vec q'|^{2}$ and $N=-(q'_t)^{2}+|\vec q|^{2}$, hence the inertias $(1,3)$ and $(3,1)$; on $\mathbb B_\Psi$ the element $e_t$ has $N=1$, while $ie_t\in\mathbb B_\Phi$ has $N=-1$, and the complex cross polar value is $i$. Therefore $\operatorname{Re}N$ has inertia $(4,4)$, the sum of the two restricted inertias.
 
 **Failure without invariance: an example.** Let $A=M_{2}(\mathbb R)$ with the involution $\sigma(X)=SX^{\mathsf T}S^{-1}$ where $S=\operatorname{diag}(1,-1)$, that is
 $$

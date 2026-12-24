@@ -10,7 +10,7 @@ Let $A$ be a $\mathrm{C}^{*}$-algebra, not necessarily finite-dimensional and no
 
 **Proposition.** $A=A^{+}\oplus A^{-}$ as real Banach spaces; $A^{+}$ and $A^{-}$ are closed real subspaces; the projections $a\mapsto\tfrac12(a+a^{*})$ and $a\mapsto\tfrac12(a-a^{*})$ are real-linear of norm $1$.
 
-*Proof.* The involution is isometric and of order two, so its eigenspaces are closed; the averaging formula gives the decomposition and $\|a^{*}\|=\|a\|$ gives the norm of the projections. $\square$
+*Proof.* The involution is isometric and of order two, so its eigenspaces are closed; the averaging formula gives the decomposition and $\|a^{*}\|=\|a\|$ gives the norm of the projections.
 
 The decomposition holds in every dimension. The finite-dimensional real and complex cases are specialisations; in the complex case the involution is conjugate-linear and $A^{\pm}$ are real, not complex, subspaces.
 
@@ -18,7 +18,7 @@ The decomposition holds in every dimension. The finite-dimensional real and comp
 
 **Proposition.** $A^{-}$ is a real Banach Lie algebra under the commutator. $A^{+}$ is a real JB-algebra under $a\bullet b=\tfrac12(ab+ba)$ and the restriction of the $\mathrm{C}^{*}$-norm; if $A$ is a von Neumann algebra, $A^{+}$ is a JBW-algebra.
 
-*Proof.* The commutator closure and the symmetrized closure are the closure table of the involution algebra; the norm is complete and closed on the subspaces; the JB-algebra axioms are those of the self-adjoint part of a $\mathrm{C}^{*}$-algebra. $\square$
+*Proof.* The commutator closure and the symmetrized closure are the closure table of the involution algebra; the norm is complete and closed on the subspaces; the JB-algebra axioms are those of the self-adjoint part of a $\mathrm{C}^{*}$-algebra.
 
 **The tangent space.** $A^{-}=T_1U(A)$, the tangent space at the identity of the unitary group $U(A)=\{u\in A:u^{*}u=uu^{*}=1\}$. The group and its exponential map are treated in [The Material Sector and the Unitary Group](the-material-sector-and-the-unitary-group.html).
 
@@ -26,7 +26,7 @@ The decomposition holds in every dimension. The finite-dimensional real and comp
 
 **Proposition.** $A^{-}\cap C_+=\{0\}$. For $x\in A^{-}$, $x^{2}=-x^{*}x\in -C_+$; if $x^{2}=0$ then $x=0$. There is no nonzero idempotent in $A^{-}$ and no order unit in $A^{-}$.
 
-*Proof.* If $x\in A^{-}\cap A^{+}$ then $x=-x$, so $x=0$; $C_+\subseteq A^{+}$ gives the first claim. For $x\in A^{-}$, $x^{*}=-x$, so $x^{*}x=-x^{2}\in C_+$ and $x^{2}=-x^{*}x\in -C_+$; $x^{2}=0$ gives $x^{*}x=0$ and $x=0$ in a $\mathrm{C}^{*}$-algebra. If $e\in A^{-}$ and $e^{2}=e$, then $e^{2}\in A^{+}$ gives $e\in A^{+}\cap A^{-}=\{0\}$. The order unit $1$ (or the unitisation unit) lies in $A^{+}$. $\square$
+*Proof.* If $x\in A^{-}\cap A^{+}$ then $x=-x$, so $x=0$; $C_+\subseteq A^{+}$ gives the first claim. For $x\in A^{-}$, $x^{*}=-x$, so $x^{*}x=-x^{2}\in C_+$ and $x^{2}=-x^{*}x\in -C_+$; $x^{2}=0$ gives $x^{*}x=0$ and $x=0$ in a $\mathrm{C}^{*}$-algebra. If $e\in A^{-}$ and $e^{2}=e$, then $e^{2}\in A^{+}$ gives $e\in A^{+}\cap A^{-}=\{0\}$. The order unit $1$ (or the unitisation unit) lies in $A^{+}$.
 
 ## The Central Exchange
 
@@ -36,7 +36,7 @@ For a complex $\mathrm{C}^{*}$-algebra, $A^{-}=iA^{+}$ and $A^{+}=iA^{-}$ as rea
 
 **Proposition.** A state $\omega$ of a unital $\mathrm{C}^{*}$-algebra $A$ is a positive linear functional $A\to\mathbb C$ with $\omega(1)=1$. For $h\in A^{+}$, $\omega(h)\in\mathbb R$. For $x\in A^{-}$, $x=ih$ with $h=-ix\in A^{+}$ and $\omega(x)=i\omega(h)$. Hence $\omega$ is determined by its restriction to $A^{+}$.
 
-*Proof.* Positivity gives $\omega(a^{*}a)\ge0$; $A^{+}$ is spanned by squares, so $\omega$ is real on $A^{+}$; the complex-linearity of $\omega$ fixes $\omega$ on $iA^{+}=A^{-}$. $\square$
+*Proof.* Positivity gives $\omega(a^{*}a)\ge0$; $A^{+}$ is spanned by squares, so $\omega$ is real on $A^{+}$; the complex-linearity of $\omega$ fixes $\omega$ on $iA^{+}=A^{-}$.
 
 The state space of a unital $\mathrm{C}^{*}$-algebra is convex and weak*-compact; for a nonunital $A$ one passes to the state space of the unitization. For $B(H)$, a normal state is a density matrix $\rho$ (trace-class, positive, trace $1$); a general state of $B(H)$ need not be normal (a state factoring through the Calkin algebra $B(H)/K(H)$ vanishes on the compact operators). A pure state need not be a vector state in a fixed representation. The GNS construction gives a cyclic representation. These are the general substitutes for the finite-dimensional statement that states are density matrices; the detailed list is in [What Survives and What Fails in Infinite Dimension](what-survives-and-what-fails-in-infinite-dimension.html).
 

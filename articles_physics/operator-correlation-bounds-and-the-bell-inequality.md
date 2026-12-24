@@ -45,7 +45,7 @@ $$
 =2\max\{\lvert b_0\rvert,\lvert b_1\rvert\}\le2,
 $$
 
-using the identity $\lvert x+y\rvert+\lvert x-y\rvert=2\max\{\lvert x\rvert,\lvert y\rvert\}$. Integration preserves the inequality. $\square$
+using the identity $\lvert x+y\rvert+\lvert x-y\rvert=2\max\{\lvert x\rvert,\lvert y\rvert\}$. Integration preserves the inequality.
 
 The commutative bound is attained: take $a_0=b_0=1$ and $a_1=b_1=1$, when the expression equals $a_0(b_0+b_1)+a_1(b_0-b_1)=2+0=2$. In the noncommutative setting the bound is not the same, as the next theorem shows.
 
@@ -90,11 +90,11 @@ $$
 \|S^2\|\le4+\|[A_0,A_1]\|\,\|[B_0,B_1]\|\le4+2\cdot2=8.
 $$
 
-Since $S$ is self-adjoint, $\|S\|^2=\|S^*S\|=\|S^2\|\le8$, hence $\|S\|\le2\sqrt2$. For a state $\omega$ on a unital $C^*$-algebra, $\lvert\omega(X)\rvert\le\|X\|$, so $\lvert\omega(S)\rvert\le2\sqrt2$. $\square$
+Since $S$ is self-adjoint, $\|S\|^2=\|S^*S\|=\|S^2\|\le8$, hence $\|S\|\le2\sqrt2$. For a state $\omega$ on a unital $C^*$-algebra, $\lvert\omega(X)\rvert\le\|X\|$, so $\lvert\omega(S)\rvert\le2\sqrt2$.
 
 **Corollary (self-adjoint contractions).** In finite dimension the same bound $\|S\|\le2\sqrt2$ holds when $A_i,B_j$ are merely self-adjoint contractions ($\|A_i\|\le1$, $\|B_j\|\le1$).
 
-*Proof.* For fixed $A_1,B_0,B_1$, the function $A_0\mapsto\|S(A_0)\|$ is convex on the compact convex set of self-adjoint contractions on $H_A$, and its maximum is attained at an extreme point, which is a self-adjoint unitary. Applying the same extreme-point argument to $A_1,B_0,B_1$ in turn reduces the maximum to the unitary case covered by the theorem. $\square$
+*Proof.* For fixed $A_1,B_0,B_1$, the function $A_0\mapsto\|S(A_0)\|$ is convex on the compact convex set of self-adjoint contractions on $H_A$, and its maximum is attained at an extreme point, which is a self-adjoint unitary. Applying the same extreme-point argument to $A_1,B_0,B_1$ in turn reduces the maximum to the unitary case covered by the theorem.
 
 **Theorem (attainment of $2\sqrt2$).** Let $H_A=H_B=\mathbb C^2$ and let $\Phi=(\lvert00\rangle+\lvert11\rangle)/\sqrt2$. With the Pauli matrices
 
@@ -133,7 +133,7 @@ $$
 =\frac4{\sqrt2}=2\sqrt2.
 $$
 
-$\square$
+
 
 ## Continuous-Variable Operators
 

@@ -10,7 +10,7 @@ The material sector $A^{-}$ of an algebra with involution is closed under the co
 
 **Proposition (Lie algebra).** $A^{-}$ is closed under the commutator and $\mathfrak g^-$ is a real Lie algebra: the bracket is bilinear and alternating, and the Jacobi identity holds as a consequence of associativity of $A$.
 
-*Proof.* The closure is the inclusion $[A^{-},A^{-}]\subseteq A^{-}$ of the closure table. Bilinearity and alternation are immediate; the Jacobi identity is the usual computation in any associative algebra. $\square$
+*Proof.* The closure is the inclusion $[A^{-},A^{-}]\subseteq A^{-}$ of the closure table. Bilinearity and alternation are immediate; the Jacobi identity is the usual computation in any associative algebra.
 
 **The tangent Lie algebra of the unitary group.** When $A$ is a $\mathrm{C}^{*}$-algebra (or a real Banach algebra with isometric involution), the unitaries form the group $U(A)=\{u\in A:u^{*}u=uu^{*}=1\}$ and $A^{-}=T_1U(A)$; the Lie algebra of $U(A)$ is $A^{-}$ with the commutator, so $\mathfrak g^-$ is the tangent Lie algebra of the unitary group. This holds in every dimension; the group, its exponential map and the Cayley transform are [The Material Sector and the Unitary Group](the-material-sector-and-the-unitary-group.html).
 
@@ -20,7 +20,7 @@ $$
 $$
 If $A$ is simple and $\sigma$ is nontrivial, the intersection is contained in the fixed scalars and is usually zero.
 
-*Proof.* The Lie centre is by definition the set of $x\in A^{-}$ that commute with every $y\in A^{-}$; this is $A^{-}\cap Z(A)$. $\square$
+*Proof.* The Lie centre is by definition the set of $x\in A^{-}$ that commute with every $y\in A^{-}$; this is $A^{-}\cap Z(A)$.
 
 **The derived algebra.** The derived algebra is $\mathfrak g^-{}^{(1)}=[A^{-},A^{-}]$, a Lie ideal of $\mathfrak g^-$. It is contained in $A^{-}$ and consists of the commutators. The lower central and derived series of $\mathfrak g^-$ are defined as usual; their termination is the solvability/nilpotency of the material Lie algebra. For $\mathbb H$ the bracket is the cross product on $\mathbb R^3$ and $\mathfrak g^-$ is semisimple; for the matrix algebra $M_n(\mathbb R)$ with transpose the derived algebra of $\mathfrak{so}(n)$ is $\mathfrak{so}(n)$ for $n\ge3$.
 

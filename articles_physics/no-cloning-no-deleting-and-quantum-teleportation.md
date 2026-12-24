@@ -23,7 +23,7 @@ $$
 Lz=z\otimes z=\frac12\bigl(x\otimes x+x\otimes y+y\otimes x+y\otimes y\bigr).
 $$
 
-Comparing the coefficient of $x\otimes x$ gives $1/\sqrt2=1/2$, a contradiction. $\square$
+Comparing the coefficient of $x\otimes x$ gives $1/\sqrt2=1/2$, a contradiction.
 
 **Proposition (no isometric cloning).** In particular there is no linear isometry $V:H\to H\otimes H$ with $V\psi=\psi\otimes\psi$ for all unit $\psi$. More directly, if $V$ is an isometry and $\langle x,y\rangle=t$ for unit vectors $x,y$, then
 
@@ -35,7 +35,7 @@ $$
 
 so cloning all unit vectors forces $t=t^2$ for every occurring $t$; taking $x,y$ with $\langle x,y\rangle=1/\sqrt2$ contradicts this.
 
-*Proof.* An isometry preserves the inner product and $Vx=x\otimes x$, $Vy=y\otimes y$; the inner product of the tensor products is $t^2$. A value $t=1/\sqrt2$ is neither $0$ nor $1$. $\square$
+*Proof.* An isometry preserves the inner product and $Vx=x\otimes x$, $Vy=y\otimes y$; the inner product of the tensor products is $t^2$. A value $t=1/\sqrt2$ is neither $0$ nor $1$.
 
 The obstruction is the quadratic dependence of $\psi\otimes\psi$ on $\psi$: a linear map can clone a fixed orthonormal basis, for example $V_{\mathrm{basis}}e_i=e_i\otimes e_i$, but not its superpositions. For an orthonormal basis $\{e_i\}$ the map $V_{\mathrm{basis}}$ is an isometry; it fails the theorem on every nontrivial linear combination.
 
@@ -49,7 +49,7 @@ $$
 \langle W(x\otimes x),W(y\otimes y)\rangle=\langle x\otimes x,y\otimes y\rangle=t^2,
 $$
 
-while $W(x\otimes x)=x$ and $W(y\otimes y)=y$ give $\langle x,y\rangle=t$. Hence $t=t^2$, contradicting $t=1/\sqrt2$. $\square$
+while $W(x\otimes x)=x$ and $W(y\otimes y)=y$ give $\langle x,y\rangle=t$. Hence $t=t^2$, contradicting $t=1/\sqrt2$.
 
 A superposition computation also rules out any linear map $W:H\otimes H\to H$ with $W(\psi\otimes\psi)=\psi$ for all unit $\psi$: applying the condition to $(x+y)/\sqrt2$ and to $(x-y)/\sqrt2$ for an orthogonal pair gives two different values for the same sum $W(x\otimes y)+W(y\otimes x)$. The two theorems are the two directions in which a linear operation fails to act independently on the two tensor factors: it cannot double an unknown vector by a linear rule, and it cannot delete one copy of an unknown vector by an isometric rule.
 
@@ -72,7 +72,7 @@ $$
 \operatorname{tr}\bigl(T_{a,b}^*T_{a',b'}\bigr)=d\,\delta_{aa'}\delta_{bb'}.
 $$
 
-*Proof.* $T_{a,b}^*T_{a',b'}=Z_b^*X_a^*X_{a'}Z_{b'}=Z_b^*X_{a'-a}Z_{b'}$. If $a\ne a'$, this operator is a shift times a diagonal operator and has trace zero. If $a=a'$, it equals $Z_{b'-b}$, whose diagonal entries are $\omega^{(b'-b)k}$; the sum over $k$ is $d$ when $b=b'$ and $0$ otherwise. $\square$
+*Proof.* $T_{a,b}^*T_{a',b'}=Z_b^*X_a^*X_{a'}Z_{b'}=Z_b^*X_{a'-a}Z_{b'}$. If $a\ne a'$, this operator is a shift times a diagonal operator and has trace zero. If $a=a'$, it equals $Z_{b'-b}$, whose diagonal entries are $\omega^{(b'-b)k}$; the sum over $k$ is $d$ when $b=b'$ and $0$ otherwise.
 
 Thus the $d^2$ operators $T_{a,b}$ form an orthogonal basis of $L(H)$ with respect to the trace inner product.
 
@@ -92,7 +92,7 @@ $$
 
 form an orthonormal basis of $H\otimes H$.
 
-*Proof.* Using $\langle (T\otimes I)\Phi,(S\otimes I)\Phi\rangle=\frac1d\sum_k\langle Te_k,Se_k\rangle=\frac1d\operatorname{tr}(T^*S)$ and the orthogonality proposition, the inner product is $\delta_{aa'}\delta_{bb'}$. There are $d^2$ vectors in a space of dimension $d^2$, so they are a basis. Each has reduced operator $T_{a,b}(I/d)T_{a,b}^*=I/d$, hence is maximally entangled. $\square$
+*Proof.* Using $\langle (T\otimes I)\Phi,(S\otimes I)\Phi\rangle=\frac1d\sum_k\langle Te_k,Se_k\rangle=\frac1d\operatorname{tr}(T^*S)$ and the orthogonality proposition, the inner product is $\delta_{aa'}\delta_{bb'}$. There are $d^2$ vectors in a space of dimension $d^2$, so they are a basis. Each has reduced operator $T_{a,b}(I/d)T_{a,b}^*=I/d$, hence is maximally entangled.
 
 ## Teleportation as a Tensor Identity
 
@@ -119,7 +119,7 @@ $$
 =\frac1d\psi .
 $$
 
-Collecting the basis vectors gives the displayed expansion. $\square$
+Collecting the basis vectors gives the displayed expansion.
 
 **Corollary (transport of a vector).** Expanding in the basis $\{\Phi_{a,b}\}$ is a linear decomposition; each term has coefficient vector $T_{a,b}^{*}\psi$ in the third factor and squared norm $\|T_{a,b}^{*}\psi\|^2/d^2=1/d^2$. The sum of the $d^2$ squared norms is one. Since $T_{a,b}$ is unitary, applying $T_{a,b}$ to the third factor of the term with label $(a,b)$ recovers $\psi$. Thus an orthonormal-basis expansion of $\psi\otimes\Phi$ has $d^2$ equally weighted terms, and each term carries a unitary image of $\psi$ in the third factor.
 

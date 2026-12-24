@@ -16,7 +16,7 @@ $$
 where $x\in A^{s}$.
 - Every $C_g$-orbit lies in a level set of $N$ on its sector; it need not lie in a level set of $\tau$ or in a fibre of the reduced polynomial.
 
-*Proof.* The actions preserve the sectors and $N$; $\mathrm{Ad}_u$ additionally preserves $\tau$ and the reduced polynomial. Since $U_\sigma\subseteq G_N$, every unitary orbit is a congruence orbit. $\square$
+*Proof.* The actions preserve the sectors and $N$; $\mathrm{Ad}_u$ additionally preserves $\tau$ and the reduced polynomial. Since $U_\sigma\subseteq G_N$, every unitary orbit is a congruence orbit.
 
 Thus the passages from a $C_g$-orbit to the norm level set, from a unitary orbit to a congruence orbit and to a $(\tau,N)$-level set are successive enlargements. The group $G_N$ moves the scalar coordinate in general, so a single $C_g$-orbit can meet several $\mathrm{Ad}_u$-orbits, and a single level set of $N$ can contain several $C_g$-orbits when the image of $G_N$ in the orthogonal group is proper.
 
@@ -24,7 +24,7 @@ Thus the passages from a $C_g$-orbit to the norm level set, from a unitary orbit
 
 **Proposition (orthogonal transitivity on the level sets).** Assume (N-iso) with $N$ real-valued and non-degenerate. On each sector the full orthogonal group $O(N^{\pm})$ is transitive on each non-zero level set $\{x\in A^{\pm}:N(x)=c\}$ with $c\ne0$, and on the set of non-zero isotropic vectors of $A^{\pm}$. The full orthogonal group is the largest subgroup of $\mathrm{GL}(A^{\pm})$ with these properties.
 
-*Proof.* This is Witt's extension theorem applied to the non-degenerate restriction $N^{\pm}$: an isometry between the one-dimensional subspaces spanned by two vectors of equal non-zero norm, and the corresponding statement for isotropic lines, extends to an isometry of the whole space. The orthogonal group is by definition the group preserving $N^{\pm}$. $\square$
+*Proof.* This is Witt's extension theorem applied to the non-degenerate restriction $N^{\pm}$: an isometry between the one-dimensional subspaces spanned by two vectors of equal non-zero norm, and the corresponding statement for isotropic lines, extends to an isometry of the whole space. The orthogonal group is by definition the group preserving $N^{\pm}$.
 
 **Proposition (the congruence image).** For $g\in G_N$ and each sector $A^{\pm}$, the restriction of $C_g$ is a linear isometry of $N^{\pm}$. Hence
 $$
@@ -32,7 +32,7 @@ G_N\longrightarrow O(N^{+})\times O(N^{-}),\qquad g\longmapsto (C_g|_{A^{+}},C_g
 $$
 is a homomorphism. Its image is in general a proper subgroup of $O(N^{+})\times O(N^{-})$, so the $G_N$-orbits on a level set can be strictly finer than the orthogonal orbits.
 
-*Proof.* Preservation of $N$ and of the sectors was proved in [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html); functoriality $C_{gh}=C_g\circ C_h$ is immediate. The image is proper in the quaternion algebra: $G_N$ is the unit quaternions, which act on $\operatorname{Im}\mathbb H$ by rotations, so the image is $\mathrm{SO}(3)\subsetneq O(3)$. $\square$
+*Proof.* Preservation of $N$ and of the sectors was proved in [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html); functoriality $C_{gh}=C_g\circ C_h$ is immediate. The image is proper in the quaternion algebra: $G_N$ is the unit quaternions, which act on $\operatorname{Im}\mathbb H$ by rotations, so the image is $\mathrm{SO}(3)\subsetneq O(3)$.
 
 **The quaternion orbits.** On $A^{-}=\operatorname{Im}\mathbb H$ the congruence group is the unit quaternions and $C_q(x)=qx\bar q$ is the rotation by the conjugation action; its orbits are the spheres $|x|=r$ for $r>0$ and $\{0\}$. The unitary group equals $G_N$ and its orbits are the same spheres. On $A^{+}=\mathbb R$ both groups act trivially.
 
@@ -53,7 +53,7 @@ $$
 \dim C_{G_N}(x)=\dim G_N-\dim\operatorname{Stab}_{G_N}(x).
 $$
 
-*Proof.* The stabiliser descriptions are [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html); the orbit–stabiliser bijection is the map $g\mapsto g\cdot x$; for Lie groups the stabiliser of a point is a closed subgroup and the orbit is a smooth homogeneous space. $\square$
+*Proof.* The stabiliser descriptions are [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html); the orbit–stabiliser bijection is the map $g\mapsto g\cdot x$; for Lie groups the stabiliser of a point is a closed subgroup and the orbit is a smooth homogeneous space.
 
 In the biquaternion instance the effective dimensions are those of the projective groups: $U_\sigma=\mathrm{U}(2)$ modulo the scalars acts effectively as $\mathrm{SO}(3)$ on the vector parts of both sectors, while $G_N$ modulo the scalars acting trivially acts effectively as $\mathrm{SO}^{+}(1,3)$; on a non-zero vector of a level set the stabilisers have the dimensions of the corresponding rotation or Lorentz subgroups, with the orbit dimensions matching the sphere (dimension 2) and the hyperboloid (dimension 3) descriptions above.
 

@@ -18,11 +18,11 @@ V|+\rangle=\frac{|0\rangle|0\rangle+|1\rangle|1\rangle}{\sqrt2},
 \qquad\text{while}\qquad
 |+\rangle\otimes|+\rangle=\frac{|0\rangle|0\rangle+|0\rangle|1\rangle+|1\rangle|0\rangle+|1\rangle|1\rangle}{2};
 $$
-the two differ, a contradiction. $\square$
+the two differ, a contradiction.
 
 **Theorem (no-deleting).** Under the same hypotheses there is no channel $\mathcal E:A\otimes A\to A\otimes B$ with $\mathcal E(\rho\otimes\rho)=\rho\otimes\sigma$ for all states $\rho$.
 
-*Proof.* The same argument with the map $\rho\mapsto\rho\otimes\rho$ read backwards; linearity on superpositions again gives a contradiction. $\square$
+*Proof.* The same argument with the map $\rho\mapsto\rho\otimes\rho$ read backwards; linearity on superpositions again gives a contradiction.
 
 **Remark.** Both statements are algebraic consequences of linearity and complete positivity on the matrix block. The general-dimension versions are in the physics-owned [No-Cloning, No-Deleting and Quantum Teleportation](../articles_physics/no-cloning-no-deleting-and-quantum-teleportation.html), cited only.
 
@@ -45,11 +45,11 @@ $$
 \sigma_k=\operatorname{Tr}_{A'A}\Bigl((|\Omega_k\rangle\langle\Omega_k|\otimes1_B)(\rho_A\otimes|\Omega\rangle\langle\Omega|)\Bigr)
 =\frac{1}{d^{2}}\,U_k^{*}\rho U_k .
 $$
-Its trace is $1/d^{2}$, so every outcome has probability $1/d^{2}$. The correction $U_k\sigma_kU_k^{*}=\rho/d^{2}$ is the same for every $k$, and summing over the $d^{2}$ outcomes gives $\rho$. $\square$
+Its trace is $1/d^{2}$, so every outcome has probability $1/d^{2}$. The correction $U_k\sigma_kU_k^{*}=\rho/d^{2}$ is the same for every $k$, and summing over the $d^{2}$ outcomes gives $\rho$.
 
 **Proposition (superdense coding).** A maximally entangled pair on two copies of $A=M_d(\mathbb C)$ carries $2\log d$ bits: applying one of the $d^{2}$ unitaries $U_k$ to one half and sending that half to the receiver allows the receiver to identify $k$ by the sharp measurement in the basis $\{|\Omega_k\rangle\}$.
 
-*Proof.* The states $(U_k\otimes1)|\Omega\rangle$ are mutually orthogonal by the orthonormality of the $U_k$, so the measurement distinguishes all $d^{2}$ messages with probability one. $\square$
+*Proof.* The states $(U_k\otimes1)|\Omega\rangle$ are mutually orthogonal by the orthonormality of the $U_k$, so the measurement distinguishes all $d^{2}$ messages with probability one.
 
 **Remark.** For $A=\mathbb B\cong M_2(\mathbb C)$ one has $d^{2}=4$, the four Bell idempotents, and the explicit biquaternion protocol is in [Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction](biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html).
 
@@ -67,7 +67,7 @@ P K_\alpha^{*}K_\beta P=c_{\alpha\beta}P
 $$
 for all Kraus operators $K_\alpha,K_\beta$.
 
-*Proof.* If the condition holds, the operators $K_\alpha P$ are mutually orthogonal up to the scalar matrix $c$; a recovery channel built from the partial isometries mapping the ranges of $K_\alpha P$ back to the range of $P$ inverts the channel on states supported on $P$. Conversely, the existence of a recovery channel forces the pairwise products on the code to be scalar multiples of $P$, by composing the Kraus forms of $\mathcal E$ and $\mathcal R$ and using that the composition is the identity on the code. $\square$
+*Proof.* If the condition holds, the operators $K_\alpha P$ are mutually orthogonal up to the scalar matrix $c$; a recovery channel built from the partial isometries mapping the ranges of $K_\alpha P$ back to the range of $P$ inverts the channel on states supported on $P$. Conversely, the existence of a recovery channel forces the pairwise products on the code to be scalar multiples of $P$, by composing the Kraus forms of $\mathcal E$ and $\mathcal R$ and using that the composition is the identity on the code.
 
 **Remark.** The condition is the algebraic statement of quantum error correction; the worked three-factor code in the biquaternion series is in [Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction](biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html).
 

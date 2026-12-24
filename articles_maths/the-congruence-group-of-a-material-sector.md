@@ -19,7 +19,7 @@ $$
 $$
 \sigma(gx\sigma(g))=\sigma(\sigma(g))\sigma(x)\sigma(g)=g\,\sigma(x)\,\sigma(g)=-gx\sigma(g),
 $$
-so $C_g(x)$ is anti-fixed. Linearity is clear, and $C_{g_1g_2}(x)=g_1g_2x\sigma(g_2)\sigma(g_1)=C_{g_1}(C_{g_2}(x))$. If $g^{-1}$ exists, $C_{g^{-1}}(C_g(x))=g^{-1}gx\sigma(g)\sigma(g)^{-1}=x$ because $\sigma(g)^{-1}=\sigma(g^{-1})$. $\square$
+so $C_g(x)$ is anti-fixed. Linearity is clear, and $C_{g_1g_2}(x)=g_1g_2x\sigma(g_2)\sigma(g_1)=C_{g_1}(C_{g_2}(x))$. If $g^{-1}$ exists, $C_{g^{-1}}(C_g(x))=g^{-1}gx\sigma(g)\sigma(g)^{-1}=x$ because $\sigma(g)^{-1}=\sigma(g^{-1})$.
 
 No non-scalar one-sided multiplication preserves $A^{-}$ in the biquaternion instance; in general $L_g$ maps $A^{-}$ into itself only for special $g$ (for $g\in A^{+}$ the condition is that $g$ commute with $A^{-}$; in the biquaternion instance only real scalars qualify). The two-sided congruence is the action that is always available.
 

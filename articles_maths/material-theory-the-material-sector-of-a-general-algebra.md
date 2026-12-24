@@ -16,7 +16,7 @@ a=\tfrac12(a+a^{*})+\tfrac12(a-a^{*}),
 $$
 with the first summand in $A^{+}$ and the second in $A^{-}$.
 
-*Proof.* The involution is $k$-linear of order two; its eigenvalues are $+1$ and $-1$; the displayed formula is the projection onto the eigenspaces; an element in both satisfies $a=-a$, so $a=0$ (characteristic not two). $\square$
+*Proof.* The involution is $k$-linear of order two; its eigenvalues are $+1$ and $-1$; the displayed formula is the projection onto the eigenspaces; an element in both satisfies $a=-a$, so $a=0$ (characteristic not two).
 
 The proof belongs to [The Anti-Hermitian Part of an Algebra](the-anti-hermitian-part-of-an-algebra.html); the article states the sector consequence. In a complex $*$-algebra the involution is conjugate-linear and the decomposition is real-linear; in a real $*$-algebra it is real-linear. The formulas are the same. In characteristic two the decomposition fails.
 

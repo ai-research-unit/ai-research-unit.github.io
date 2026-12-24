@@ -18,7 +18,7 @@ $$
 $$
 are invariant under every $\mathrm{Ad}_u$.
 
-*Proof.* Sector preservation, the cyclic identity and the norm identity are those of [The Invariant Identity and the Two Sectors](the-invariant-identity-and-the-two-sectors.html); the restriction of an invariant function to an invariant subspace is invariant. $\square$
+*Proof.* Sector preservation, the cyclic identity and the norm identity are those of [The Invariant Identity and the Two Sectors](the-invariant-identity-and-the-two-sectors.html); the restriction of an invariant function to an invariant subspace is invariant.
 
 **The count.** The word *four* counts two functions on two sectors. The reduced polynomial of a degree-two element has two coefficients, $\tau$ and $\nu$; the characteristic polynomial of a degree-$d$ element has $d$ coefficients, and a conjugation preserves all of them. The count in degree $d$ is therefore $2d$ functions, and *four* is the degree-two value. Nor are the four independent numbers: two functions are read on the same element on two subspaces that decompose $A$, and when the reduced norm is the multiplicative $N$ the second reading is fixed by a larger group than the first.
 
@@ -35,7 +35,7 @@ The standing setting carries two quadratic forms, the non-degenerate $N$ and the
 
 **Proposition (the two norms are separate data).** The general theory assumes neither that $H$ is multiplicative, nor that $N$ is positive definite, nor that $H$ is a function of $N$. If $N$ takes non-real values on real elements or vanishes at a non-zero element, then $N$ is not a norm in the sense of the topology and no positive distance is built from it; the positive definite norm of the theory is the square root of $H$.
 
-*Proof.* If $N(x)$ is not real and non-negative for every $x$, its square root is not a real norm; if $N(x_0)=0$ for some $x_0\ne0$, no function of $N$ vanishing there is positive definite, and none defines a distance. The positive definite form of the standing setting is $H$, and the reading of $N$ as a norm is the algebraic reading, not the topological one. $\square$
+*Proof.* If $N(x)$ is not real and non-negative for every $x$, its square root is not a real norm; if $N(x_0)=0$ for some $x_0\ne0$, no function of $N$ vanishing there is positive definite, and none defines a distance. The positive definite form of the standing setting is $H$, and the reading of $N$ as a norm is the algebraic reading, not the topological one.
 
 **What the invariants use.** The four functions above use $\tau$ and $N$ only; they need neither $H$ nor the companions $P$ and $\mathrm{Kr}$. The word *norm* in *the four sector invariants* is the algebraic norm $N$; it is not the positive definite norm $H$, and the two are not interchanged.
 
@@ -43,7 +43,7 @@ The standing setting carries two quadratic forms, the non-degenerate $N$ and the
 
 **Proposition (which group fixes which reading).** Assume (N-mult) with $N(1)=1$ and the matching (N-iso). Then $U_\sigma\subseteq G_N$. Every $g\in G_N$ preserves $N$ and the two restrictions $N^{\pm}$; the trace $\tau$ is preserved by the congruence $C_g(x)=gx\sigma(g)$ exactly when $\tau(zh)=\tau(z)$ for all $z$, where $h=\sigma(g)g$, and in the non-degenerate trace pairing exactly when $g\in U_\sigma$.
 
-*Proof.* [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html). $\square$
+*Proof.* [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html).
 
 The two readings therefore differ in the group that fixes them: the trace reading is fixed by the smaller group $U_\sigma$, the norm reading by the larger group $G_N$. The difference uses no positive form and no companion; it is a statement about $\tau$, $N$ and the two groups.
 

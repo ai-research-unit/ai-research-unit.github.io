@@ -49,7 +49,7 @@ $$
 m(d-1)=\sum_{b=1}^m\dim V_b\le d^2-1=(d-1)(d+1),
 $$
 
-and division by $d-1>0$ gives $m\le d+1$. $\square$
+and division by $d-1>0$ gives $m\le d+1$.
 
 **Example ($d=2$).** In $\mathbb C^2$ the three bases given by the eigenbases of the Pauli matrices $\sigma_x,\sigma_y,\sigma_z$ are pairwise mutually unbiased, and $d+1=3$, so the bound is attained.
 
@@ -63,7 +63,7 @@ $$
 
 These $d^2$ operators are unitary of order $p$ and satisfy $Z_cX_a=\psi(ca)X_aZ_c$. The $d\times d$ matrices $T_{a,c}$ ($a,c\in\mathbb F_d$) form an orthogonal basis of $M_d(\mathbb C)$ with respect to the trace inner product: $\operatorname{tr}(T_{a,c}^*T_{a',c'})=d\,\delta_{aa'}\delta_{cc'}$ for $a\ne a'$ or $c\ne c'$, while the identity has trace $d$.
 
-For each one-dimensional $\mathbb F_d$-subspace (a line) $L\subset\mathbb F_d^2$, the operators $\{T_{a,c}:(a,c)\in L\}$ commute because $\psi$ of the alternating pairing $ca'-c'a$ vanishes on a line. A common eigenbasis $B_L$ of the $d$ commuting unitaries consists of $d$ simultaneous eigenvectors. If $L\ne L'$, then $L\cap L'=\{0\}$. Expanding the rank-one projectors of the eigenbases in the characters of the two abelian subgroups turns $\operatorname{tr}(P_i^{(L)}P_j^{(L')})$ into a sum of traces $\operatorname{tr}(T_{a,c}T_{a',c'})$ over $(a,c)\in L$ and $(a',c')\in L'$. Every non-identity Weyl operator $T_{a,c}$ has trace zero, and $T_{a,c}T_{a',c'}$ is a scalar only when $(a',c')$ is proportional to $(a,c)$; the two lines meet only in $0$, so the only contributing pair is the identity, with $\operatorname{tr}(I)=d$. Hence $\operatorname{tr}(P_i^{(L)}P_j^{(L')})=d/d^2=1/d$.  There are $(d^2-1)/(d-1)=d+1$ lines in $\mathbb F_d^2$, so the $d+1$ common eigenbases $B_L$ are pairwise mutually unbiased. $\square$
+For each one-dimensional $\mathbb F_d$-subspace (a line) $L\subset\mathbb F_d^2$, the operators $\{T_{a,c}:(a,c)\in L\}$ commute because $\psi$ of the alternating pairing $ca'-c'a$ vanishes on a line. A common eigenbasis $B_L$ of the $d$ commuting unitaries consists of $d$ simultaneous eigenvectors. If $L\ne L'$, then $L\cap L'=\{0\}$. Expanding the rank-one projectors of the eigenbases in the characters of the two abelian subgroups turns $\operatorname{tr}(P_i^{(L)}P_j^{(L')})$ into a sum of traces $\operatorname{tr}(T_{a,c}T_{a',c'})$ over $(a,c)\in L$ and $(a',c')\in L'$. Every non-identity Weyl operator $T_{a,c}$ has trace zero, and $T_{a,c}T_{a',c'}$ is a scalar only when $(a',c')$ is proportional to $(a,c)$; the two lines meet only in $0$, so the only contributing pair is the identity, with $\operatorname{tr}(I)=d$. Hence $\operatorname{tr}(P_i^{(L)}P_j^{(L')})=d/d^2=1/d$.  There are $(d^2-1)/(d-1)=d+1$ lines in $\mathbb F_d^2$, so the $d+1$ common eigenbases $B_L$ are pairwise mutually unbiased.
 
 For a composite dimension the exact maximal number is not settled in general. For $d=6$ the bound above gives $m\le 7$, and both the existence of a complete set of seven bases and the exact maximum are open; for prime powers the construction gives the value $d+1$.
 
@@ -78,7 +78,7 @@ A sharp state is therefore a finitely additive probability measure on $P(\mathbb
 
 **Proposition ($d=2$: a sharp state exists).** On $P(\mathbb C^2)$ there is a sharp state.
 
-*Proof.* Identify the ray of a unit vector $u\in\mathbb C^2$ with its Bloch vector $b(u)=(b_1,b_2,b_3)\in S^2$; orthogonal rays correspond to antipodal points $b$ and $-b$. Define $f:S^2\to\{0,1\}$ by $f(b)=1$ if $b_3>0$ and $f(b)=0$ if $b_3<0$; on the equator $b_3=0$, put $f(b)=1$ when the first nonzero coordinate among $(b_1,b_2)$ is positive, and $f(b)=0$ otherwise. Then $f(-b)=1-f(b)$ for every $b$. Define $v(\lvert u\rangle\langle u\rvert)=f(b(u))$ for a rank-one projection, $v(0)=0$ and $v(I)=1$. In $\mathbb C^2$ every projection has rank $0$, $1$ or $2$, so this defines $v$ on $P(\mathbb C^2)$. Every orthogonal decomposition of $I$ has at most two nonzero terms, which are complementary rank-one projections with values $f(b(u))$ and $f(-b(u))=1-f(b(u))$, so the additivity condition holds. $\square$
+*Proof.* Identify the ray of a unit vector $u\in\mathbb C^2$ with its Bloch vector $b(u)=(b_1,b_2,b_3)\in S^2$; orthogonal rays correspond to antipodal points $b$ and $-b$. Define $f:S^2\to\{0,1\}$ by $f(b)=1$ if $b_3>0$ and $f(b)=0$ if $b_3<0$; on the equator $b_3=0$, put $f(b)=1$ when the first nonzero coordinate among $(b_1,b_2)$ is positive, and $f(b)=0$ otherwise. Then $f(-b)=1-f(b)$ for every $b$. Define $v(\lvert u\rangle\langle u\rvert)=f(b(u))$ for a rank-one projection, $v(0)=0$ and $v(I)=1$. In $\mathbb C^2$ every projection has rank $0$, $1$ or $2$, so this defines $v$ on $P(\mathbb C^2)$. Every orthogonal decomposition of $I$ has at most two nonzero terms, which are complementary rank-one projections with values $f(b(u))$ and $f(-b(u))=1-f(b(u))$, so the additivity condition holds.
 
 **Theorem (no sharp state for $d\ge 3$).** For every $d\ge 3$, the projection lattice $P(\mathbb C^d)$ has no sharp state.
 
@@ -94,7 +94,7 @@ $$
 \operatorname{tr}(\rho P)=\frac{\lambda_1+\lambda_2}{2}\in(0,1),
 $$
 
-because $\lambda_1+\lambda_2\le\operatorname{tr}\rho=1$ and $\lambda_1,\lambda_2>0$. If $\rho$ has rank one, write $\rho=\lvert\psi\rangle\langle\psi\rvert$ and choose a unit vector $\varphi$ orthogonal to $\psi$; the rank-one projection onto $(\psi+\varphi)/\sqrt2$ has $\operatorname{tr}(\rho P)=\frac12$. In either case $v(P)\notin\{0,1\}$, a contradiction. $\square$
+because $\lambda_1+\lambda_2\le\operatorname{tr}\rho=1$ and $\lambda_1,\lambda_2>0$. If $\rho$ has rank one, write $\rho=\lvert\psi\rangle\langle\psi\rvert$ and choose a unit vector $\varphi$ orthogonal to $\psi$; the rank-one projection onto $(\psi+\varphi)/\sqrt2$ has $\operatorname{tr}(\rho P)=\frac12$. In either case $v(P)\notin\{0,1\}$, a contradiction.
 
 **Valuations and the projection lattice.** A sharp state on $P(\mathbb C^d)$ is the algebraic form of a noncontextual deterministic value assignment: each rank-one projection is assigned $0$ or $1$, exactly one element of each orthonormal basis receives $1$, and the assignment is additive on orthogonal decompositions. The theorem says that such an assignment cannot exist in dimension at least $3$, while in dimension $2$ it can. The hypothesis $d\ge3$ in Gleason's theorem is exactly the threshold: the projection lattice of $\mathbb C^2$ is not a lattice of subspaces of dimension at least three and carries the additional sharp states exhibited above.
 

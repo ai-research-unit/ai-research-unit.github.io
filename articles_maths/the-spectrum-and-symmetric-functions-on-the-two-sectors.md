@@ -14,7 +14,7 @@ $$
 $$
 The root set is the spectrum of $x$; the two elementary symmetric functions of the spectrum are $\tau(x)$ and $\nu(x)$.
 
-*Proof.* Vieta's formulas for a monic quadratic with coefficients $-\tau$ and $\nu$; the discriminant formula is the square of the root difference. $\square$
+*Proof.* Vieta's formulas for a monic quadratic with coefficients $-\tau$ and $\nu$; the discriminant formula is the square of the root difference.
 
 **Proposition (the real standing setting: the trace coefficient on the material sector).** Suppose the reduced coefficients $\tau(x)$ and $\nu(x)$ are central and fixed by $\sigma$; this holds in particular when they are real scalars. If $x\in A^{-}$ is degree-two, then
 $$
@@ -26,7 +26,7 @@ On $A^{+}$ no such vanishing is forced: $\tau(x)$ can be any central scalar.
 $$
 x^{2}+\tau(x)x+\nu(x)=0.
 $$
-Subtracting the two relations gives $2\tau(x)x=0$. If $x\ne0$ then $\tau(x)=0$; if $x=0$ then $\tau(x)=0$ because $\tau$ is linear. The remaining statements follow by substituting $\tau(x)=0$ in $p_x$ and $\Delta$. On $A^{+}$ the two relations coincide and no constraint on $\tau(x)$ follows. $\square$
+Subtracting the two relations gives $2\tau(x)x=0$. If $x\ne0$ then $\tau(x)=0$; if $x=0$ then $\tau(x)=0$ because $\tau$ is linear. The remaining statements follow by substituting $\tau(x)=0$ in $p_x$ and $\Delta$. On $A^{+}$ the two relations coincide and no constraint on $\tau(x)$ follows.
 
 The proposition is the general reason why the material sector of a real quadratic algebra is traceless: for the quaternion algebra every vector part has trace zero, and in the split quaternion algebra every element of $\mathfrak{sl}_2(\mathbb R)$ has zero trace.
 
@@ -42,7 +42,7 @@ $$
 $$
 Thus an equivariant trace coefficient is fixed on $A^{+}$ and anti-fixed on $A^{-}$. If in addition $\sigma$ fixes the centre pointwise, $\sigma(\tau(x))=\tau(x)$ and the conclusion on $A^{-}$ is $\tau(x)=0$, which is the real proposition above.
 
-*Proof.* For $x\in A^{s}$ we have $\sigma x=sx$, so $\sigma(\tau(x))=\tau(\sigma x)=\tau(sx)=s\tau(x)$. If $\sigma$ fixes the centre, then $s\tau(x)=\tau(x)$ gives $\tau(x)=0$ on $A^{-}$. $\square$
+*Proof.* For $x\in A^{s}$ we have $\sigma x=sx$, so $\sigma(\tau(x))=\tau(\sigma x)=\tau(sx)=s\tau(x)$. If $\sigma$ fixes the centre, then $s\tau(x)=\tau(x)$ gives $\tau(x)=0$ on $A^{-}$.
 
 The parity statement is therefore meaningful only when the coefficients lie in a central subalgebra on which $\sigma$ acts nontrivially. In the real standing setting the centre is fixed and there is no sign parity: the coefficient on $A^{-}$ simply vanishes. In a complexified centre such as $\mathbb C$ with conjugation acting by $\bar{\phantom{z}}$, an equivariant coefficient can be fixed (real) on $A^{+}$ and anti-fixed (purely imaginary) on $A^{-}$, and the two kinds of roots interchange.
 
@@ -56,7 +56,7 @@ The parity statement is therefore meaningful only when the coefficients lie in a
 - $\Delta(x)=0$: a double real root.
 For a degree-two element with complex coefficients no such trichotomy into real and imaginary types holds without further information on the arguments of the coefficients; the biquaternion case has the dichotomy *real* on $\mathbb B_\Psi$ and *purely imaginary* on $\mathbb B_\Phi$ because the coefficient $\tau$ is real there and purely imaginary here.
 
-*Proof.* The sign of the discriminant of a monic quadratic with real coefficients determines the type; for complex coefficients the roots are $\tfrac12(\tau\pm\sqrt{\Delta})$ and the type depends on the complex values of $\tau$ and $\Delta$. $\square$
+*Proof.* The sign of the discriminant of a monic quadratic with real coefficients determines the type; for complex coefficients the roots are $\tfrac12(\tau\pm\sqrt{\Delta})$ and the type depends on the complex values of $\tau$ and $\Delta$.
 
 The discriminant itself is compared across the sectors in [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html); the exchange acts by $\Delta(Jx)=-\Delta(x)$ for a central exchange, so it interchanges the signs of the discriminant and, in the real case, the real and non-real types. In the biquaternion instance the exchange maps the real-root spectrum of $\mathbb B_\Psi$ to the purely imaginary-root spectrum of $\mathbb B_\Phi$, in agreement with the dictionary $(q'_t,\vec q)\leftrightarrow(q_t,\vec q')$.
 

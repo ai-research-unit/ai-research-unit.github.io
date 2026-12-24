@@ -71,7 +71,7 @@ HZ=ZH\qquad\text{for every }H\in\mathbb B_\Psi.
 $$
 The Hermitian elements span $\mathbb B$ over $\mathbb C$: every $X\in\mathbb B$ can be written as a complex linear combination of $\mathbb B_\Psi$, since $X=(X+X^{*})/2+(X-X^{*})/2$ and $(X-X^{*})/2$ is anti-Hermitian, so multiplying it by the central $i$ makes it Hermitian. Hence $Z$ commutes with every element of $\mathbb B$, and $Z\in Z(\mathbb B)=\mathbb C e_t$ is a central scalar. Together with $Z^{*}=-Z$, this gives $Z=i r e_t$ with $r\in\mathbb R$. Imposing $Z^{2}=-e_t$ gives $-r^{2}e_t=-e_t$, so $r=\pm1$ and $Z=\pm i e_t$.
 
-Conversely, if $Z=\pm i e_t$ is central, then for Hermitian $H$, $(ZH)^{*}=HZ^{*}=-HZ=-ZH$ because $Z$ is central. Thus $ZH$ is anti-Hermitian and $\exp(tZH)$ is $*$-unitary for every $t$; the norm is preserved for every $H$ and every state. $\square$
+Conversely, if $Z=\pm i e_t$ is central, then for Hermitian $H$, $(ZH)^{*}=HZ^{*}=-HZ=-ZH$ because $Z$ is central. Thus $ZH$ is anti-Hermitian and $\exp(tZH)$ is $*$-unitary for every $t$; the norm is preserved for every $H$ and every state.
 
 **What the theorem says in one sentence.** A uniform norm-preserving first-order dynamics on the biquaternion algebra has no choice of unit but the centre, and the centre is the complex line $\mathbb C e_t$.
 

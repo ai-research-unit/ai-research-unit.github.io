@@ -19,11 +19,11 @@ $$
 $$
 and the origin is excluded. If $N$ is real-valued and $N^{\pm}$ is definite, then $\mathcal N^{s}=\varnothing$.
 
-*Proof.* Homogeneity of the quadratic form; disjointness from $A^{+}\cap A^{-}=\{0\}$ and the exclusion of $0$; a definite quadratic form vanishes only at $0$. $\square$
+*Proof.* Homogeneity of the quadratic form; disjointness from $A^{+}\cap A^{-}=\{0\}$ and the exclusion of $0$; a definite quadratic form vanishes only at $0$.
 
 **Proposition (the common zero sets).** For each $s$, $\mathcal N^{s}\cap\{x:H(x)=0\}=\varnothing$, because $H$ is positive definite. The common zero set of $N^{s}$ and $H^{s}$ is $\{0\}$; the common zero set of all four restricted forms, when the companions exist, is discussed in [The Forms and Norms of the Two Sectors Compared](the-forms-and-norms-of-the-two-sectors-compared.html).
 
-*Proof.* $H(x)=0$ with $x\ne0$ is impossible for a positive definite form. $\square$
+*Proof.* $H(x)=0$ with $x\ne0$ is impossible for a positive definite form.
 
 ## Dimension, Link and Components
 
@@ -35,7 +35,7 @@ $$
 $$
 The number of connected components of the link is $1$ when $p_{s},q_{s}\ge2$, $2$ when exactly one of $p_{s},q_{s}$ equals $1$ and the other is at least $2$, and $4$ when $p_{s}=q_{s}=1$.
 
-*Proof.* The restriction and the inertia are [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html); in an orthogonal basis of signature $(p,q)$ the zero set is $\sum_{i=1}^{p}u_{i}^{2}=\sum_{j=1}^{q}v_{j}^{2}$, which is a cone over $S^{p-1}\times S^{q-1}$ after normalising $\sum u_{i}^{2}+\sum v_{j}^{2}=1$; the product of spheres is connected when both factors are connected, that is for $p,q\ge2$, and $S^{0}$ has two points when a factor is the $0$-sphere. $\square$
+*Proof.* The restriction and the inertia are [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html); in an orthogonal basis of signature $(p,q)$ the zero set is $\sum_{i=1}^{p}u_{i}^{2}=\sum_{j=1}^{q}v_{j}^{2}$, which is a cone over $S^{p-1}\times S^{q-1}$ after normalising $\sum u_{i}^{2}+\sum v_{j}^{2}=1$; the product of spheres is connected when both factors are connected, that is for $p,q\ge2$, and $S^{0}$ has two points when a factor is the $0$-sphere.
 
 **Remark (the degenerate case).** Without (N-iso) the restriction $N^{\pm}$ can be degenerate; then $\operatorname{rad}(N^{\pm})\subseteq\{N^{\pm}=0\}$ is a linear subspace of the zero set, and the zero set is a cone over a quadric in a quotient with a vertex containing the radical. This is the situation of a form that mixes the sectors, not a new invariant of the sector.
 
@@ -43,11 +43,11 @@ The number of connected components of the link is $1$ when $p_{s},q_{s}\ge2$, $2
 
 **Proposition (exchange).** Let $J$ be an exchange and a similitude of $N$ with multiplier $c\ne0$, that is $N(Jx)=cN(x)$ for all $x$. Then $J$ restricts to a linear isomorphism $\mathcal N^{+}\to\mathcal N^{-}$ and $\mathcal N^{-}\to\mathcal N^{+}$; it maps the link of one cone onto the link of the other for any invariant choice of norm on the target (for $H$, when $J$ is an $H$-isometry, the links at $H=1$ are carried to links at $H=1$). A general linear exchange need not be a similitude, and then no such map of cones is asserted.
 
-*Proof.* $N(Jx)=cN(x)$ and $c\ne0$ preserve the zero set; $J$ is a bijection and exchanges the sectors; an $H$-isometry preserves the $H$-unit sphere. $\square$
+*Proof.* $N(Jx)=cN(x)$ and $c\ne0$ preserve the zero set; $J$ is a bijection and exchanges the sectors; an $H$-isometry preserves the $H$-unit sphere.
 
 **Proposition (squaring).** Let (N-mult) hold. For $x\in A^{-}$, $N(x^{2})=N(x)^{2}$. Hence if $x\in\mathcal N^{-}$ and $x^{2}\ne0$, then $x^{2}\in\mathcal N^{+}$. If $x\in\mathcal N^{-}$ and $x^{2}=0$, then $x$ is a non-zero nilpotent of the material sector and $S$ sends it to the origin, not to the cone.
 
-*Proof.* $N(x^{2})=N(x)^{2}$ and $N(0)=0$. $\square$
+*Proof.* $N(x^{2})=N(x)^{2}$ and $N(0)=0$.
 
 **The biquaternion instance.** In the coordinates of the two sectors, $\mathcal N^{+}$ is the light cone $q_t^{2}=|\vec q'|^{2}$ in $\mathbb B_\Psi$ and $\mathcal N^{-}$ is the cone $q'_t{}^{2}=|\vec q|^{2}$ in $\mathbb B_\Phi$. Both have dimension $3$ and link two spheres $S^{2}$ (the inertia is $(1,3)$ on $\mathbb B_\Psi$ and $(3,1)$ on $\mathbb B_\Phi$, so $p=1$ or $q=1$ gives two components $S^{0}\times S^{2}$). The central exchange $J=L_{ie_t}$ is an $N$-similitude with multiplier $-1$ and exchanges the two cones, with the dictionary $(q'_t,\vec q)\mapsto(-q'_t,\vec q)$; the squaring map sends $\mathcal N^{-}$ onto the sheet $q_t\le0$ of $\mathcal N^{+}$ two-to-one. There are no non-zero nilpotents in $\mathbb B_\Phi$: from $N(\tilde Q)=0$ and $\tilde Q\ne0$ one gets $\tilde Q^{2}\ne0$.
 

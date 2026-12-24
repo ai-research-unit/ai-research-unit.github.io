@@ -10,7 +10,7 @@ The four strata are defined by two predicates, regularity $N(x)\neq0$ and radial
 
 **Proposition (homogeneity).** For $x\in A^{-}$ and $\lambda\in\mathbb R$, $N(\lambda x)=\lambda^{2}N(x)$ and, in the degree-two case, $\Delta(\lambda x)=\lambda^{2}\Delta(x)$. Hence both $N\neq0$ and $\Delta\neq0$ are invariant under multiplication by $\lambda\neq0$.
 
-*Proof.* The first identity is the quadratic homogeneity of $N$. For the second, $(\lambda x)^{2}-\tau(\lambda x)(\lambda x)+\nu(\lambda x)=0$; the coefficients of the reduced polynomial of $\lambda x$ are $\tau(\lambda x)=\lambda\tau(x)$ and $\nu(\lambda x)=\lambda^{2}\nu(x)$ when the reduced polynomial is obtained by scaling the quadratic relation, so $\Delta(\lambda x)=\lambda^{2}\tau(x)^{2}-4\lambda^{2}\nu(x)=\lambda^{2}\Delta(x)$. $\square$
+*Proof.* The first identity is the quadratic homogeneity of $N$. For the second, $(\lambda x)^{2}-\tau(\lambda x)(\lambda x)+\nu(\lambda x)=0$; the coefficients of the reduced polynomial of $\lambda x$ are $\tau(\lambda x)=\lambda\tau(x)$ and $\nu(\lambda x)=\lambda^{2}\nu(x)$ when the reduced polynomial is obtained by scaling the quadratic relation, so $\Delta(\lambda x)=\lambda^{2}\tau(x)^{2}-4\lambda^{2}\nu(x)=\lambda^{2}\Delta(x)$.
 
 Consequently $\Sigma_{11}$ and $\Sigma_{00}$ are unions of rays through the origin, and $\Sigma_{10},\Sigma_{01}$ are unions of punctured rays. In the biquaternion instance this is the homogeneity of $N$ and $B^{2}$.
 

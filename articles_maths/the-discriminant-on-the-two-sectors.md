@@ -25,7 +25,7 @@ $$
 $$
 On such a material sector the two mixed strata $\Sigma^{-}_{10}$ and $\Sigma^{-}_{01}$ are empty.
 
-*Proof.* The vanishing of $\tau$ on degree-two elements of $A^{-}$ is [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html). Substituting $\tau(x)=0$ gives $\Delta(x)=-4\nu(x)$; if $\nu=N$ then $\Delta=-4N$. The four strata are defined by $N\ne0$ or $N=0$ and $\Delta\ne0$ or $\Delta=0$; when $\Delta=-4N$ the two conditions are equivalent, so only $\Sigma^{-}_{11}$ (regular and radial) and $\Sigma^{-}_{00}$ (non-regular and non-radial) can be non-empty. $\square$
+*Proof.* The vanishing of $\tau$ on degree-two elements of $A^{-}$ is [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html). Substituting $\tau(x)=0$ gives $\Delta(x)=-4\nu(x)$; if $\nu=N$ then $\Delta=-4N$. The four strata are defined by $N\ne0$ or $N=0$ and $\Delta\ne0$ or $\Delta=0$; when $\Delta=-4N$ the two conditions are equivalent, so only $\Sigma^{-}_{11}$ (regular and radial) and $\Sigma^{-}_{00}$ (non-regular and non-radial) can be non-empty.
 
 The proposition is the explanation of the sparse strata of the quaternion and split-quaternion algebras on their material sectors: in both, the reduced polynomial is quadratic with real coefficients and $\nu$ is the norm, so $\Delta=\pm4N$ and the strata collapse to two. In the complexified biquaternion instance the coefficient $\tau$ is non-zero on a part of $\mathbb B_\Phi$, the relation $\Delta=-4N$ fails, and all four strata can be non-empty. On the informational sector $A^{+}$ no relation between $\Delta$ and $N$ holds in general even with real coefficients: $\tau$ need not vanish there.
 
@@ -41,7 +41,7 @@ Hence $J$ maps $\mathcal D^{-}$ bijectively onto $\mathcal D^{+}$ and $\mathcal 
 $$
 \Delta(Jx)=(j\tau(x))^{2}-4(-\nu(x))=j^{2}\tau(x)^{2}+4\nu(x)=-\tau(x)^{2}+4\nu(x)=-\Delta(x).
 $$
-Since $J$ is a bijection exchanging the sectors, the zero sets are exchanged. $\square$
+Since $J$ is a bijection exchanging the sectors, the zero sets are exchanged.
 
 **A general exchange.** For a linear exchange that is not multiplicative there is no such calculation: the discriminant is defined from the reduced polynomial, and a general linear map does not carry the reduced polynomial to the reduced polynomial of the image. A linear exchange is a nonsingular map of $A$ and maps the set $\mathcal D$ of the whole algebra onto itself, but it need not map the non-radial set of one sector into that of the other unless it respects the algebra structure or the polynomial data. The statement for the central exchange is special only in the sense that the exchange is then an algebra-compatible map (left multiplication by a central unit), which is enough to transform the minimal relation.
 

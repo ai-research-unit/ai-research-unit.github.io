@@ -18,7 +18,7 @@ Its diagonal is the quadratic form $\mathrm{Kr}_J(x)=H(Jx,x)$.
 
 **Proposition (basic properties).** (i) $\mathrm{Kr}_J$ is symmetric. (ii) $V=V_{+}\oplus V_{-}$ with $V_{\pm}=\ker(J\mp\mathrm{id})$, the decomposition is $H$-orthogonal, and $\mathrm{Kr}_J$ is positive definite on $V_{+}$ and negative definite on $V_{-}$. (iii) The inertia of $\mathrm{Kr}_J$ is $(\dim V_{+},\dim V_{-})$. (iv) Given $H$ and $J$, the form is $\mathrm{Kr}_J(x,y)=H(Jx,y)$; conversely, given $H$ and $\mathrm{Kr}_J$, $J$ is the unique $H$-self-adjoint endomorphism with $\mathrm{Kr}_J(x,y)=H(Jx,y)$, and $H$ is recovered from $(\mathrm{Kr}_J,J)$ by $H(x,y)=\mathrm{Kr}_J(Jx,y)$. The form $\mathrm{Kr}_J$ alone does not determine a unique $H$ or $J$.
 
-*Proof.* Symmetry: $H(Jx,y)=H(x,Jy)=H(Jy,x)$ because $J$ is $H$-self-adjoint. The eigenspace decomposition follows from $J^{2}=1$ and $H$-self-adjointness. On $V_{+}$, $\mathrm{Kr}_J(x,x)=H(x,x)>0$; on $V_{-}$, $\mathrm{Kr}_J(x,x)=-H(x,x)<0$; and $H(V_{+},V_{-})=0$ by self-adjointness. The inertia statement follows. The reconstruction is immediate. $\square$
+*Proof.* Symmetry: $H(Jx,y)=H(x,Jy)=H(Jy,x)$ because $J$ is $H$-self-adjoint. The eigenspace decomposition follows from $J^{2}=1$ and $H$-self-adjointness. On $V_{+}$, $\mathrm{Kr}_J(x,x)=H(x,x)>0$; on $V_{-}$, $\mathrm{Kr}_J(x,x)=-H(x,x)<0$; and $H(V_{+},V_{-})=0$ by self-adjointness. The inertia statement follows. The reconstruction is immediate.
 
 Thus a Krein form is not an independent primitive: it is the pair $(H,J)$ in the language of forms. In particular, a positive definite $H$ and an involution $J$ with both eigenspaces non-zero give an indefinite form of signature $(p,q)$ with $p+q=\dim V$.
 

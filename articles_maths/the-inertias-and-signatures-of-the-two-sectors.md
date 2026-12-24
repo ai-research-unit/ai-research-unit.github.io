@@ -10,7 +10,7 @@ The inertia $(p_{\pm},q_{\pm})$ of the norm on each sector, and the positive def
 
 **Proposition.** For each sector, $H^{\pm}$ is positive definite and non-degenerate of inertia $(\dim A^{\pm},0)$; its signature is $\dim A^{\pm}$.
 
-*Proof.* A restriction of a positive definite form to a subspace is positive definite, hence non-degenerate; the inertia is $(\dim,0)$. $\square$
+*Proof.* A restriction of a positive definite form to a subspace is positive definite, hence non-degenerate; the inertia is $(\dim,0)$.
 
 No invariance of $\sigma$ is needed for this statement; the form $H$ is positive definite on the whole algebra, so on every subspace. The orthogonal decomposition $A=A^{+}\oplus_H A^{-}$ needs (H-iso) and is the content of [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html); the positivity of each restriction does not.
 
@@ -23,7 +23,7 @@ $$
 $$
 where $(p,q)$ is the inertia of $N$ on $A$.
 
-*Proof.* Orthogonality and non-degeneracy of the restrictions are proved in [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html); the additivity of the inertia is Sylvester's law applied to the orthogonal decomposition $A=A^{+}\oplus_N A^{-}$. $\square$
+*Proof.* Orthogonality and non-degeneracy of the restrictions are proved in [The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html); the additivity of the inertia is Sylvester's law applied to the orthogonal decomposition $A=A^{+}\oplus_N A^{-}$.
 
 Without (N-iso) the inertia of the ambient form is not determined by the two restrictions: the cross terms carry an additional contribution. In the complex-valued biquaternion instance, $N$ is not real-valued but satisfies $N(\sigma x)=\overline{N(x)}$; the real form $\operatorname{Re}N$ is invariant and its inertia is the sum $(1,3)+(3,1)=(4,4)$ of the inertias of the restrictions, while $N$ itself has no real inertia on the complex algebra.
 
@@ -35,11 +35,11 @@ $$
 (p_{+},q_{+})=(q_{-},p_{-})\ \text{if }\varepsilon_j=-1.
 $$
 
-*Proof.* $J$ is a linear isomorphism $A^{+}\to A^{-}$ with $N(Jx)=cN(x)$; if $c>0$, $J$ carries a basis of positive squares to a basis of positive squares (multiplying by $c$ keeps the sign), and if $c<0$ the signs are reversed, which interchanges $p$ and $q$. The multiplier of the central exchange is $\varepsilon_j=N(j)$ by [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html). $\square$
+*Proof.* $J$ is a linear isomorphism $A^{+}\to A^{-}$ with $N(Jx)=cN(x)$; if $c>0$, $J$ carries a basis of positive squares to a basis of positive squares (multiplying by $c$ keeps the sign), and if $c<0$ the signs are reversed, which interchanges $p$ and $q$. The multiplier of the central exchange is $\varepsilon_j=N(j)$ by [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html).
 
 **Proposition (congruence and similarity).** Let $N$ be multiplicative and $\sigma$-invariant, and let $g\in G_N$, so $|N(g)|=1$. Then $C_g(x)=gx\sigma(g)$ is a linear isometry of $N$ on each sector, and it preserves the inertia of each restriction. Let $H$ satisfy (H-iso) and (H-compat), and let $u\in U_\sigma$, so $u\sigma(u)=1$. Then $\mathrm{Ad}_u$ is an $H$-isometry and a linear isometry of $N$ on each sector, and it preserves the inertia of each restriction.
 
-*Proof.* $C_g$ maps $A^{\pm}$ into itself and $N(C_gx)=N(x)$; a linear isometry preserves the numbers of positive and negative squares. $\mathrm{Ad}_u$ maps $A^{\pm}$ into itself, preserves $N$ when $N$ is multiplicative, and preserves $H$ under (H-iso) and (H-compat); see [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html). $\square$
+*Proof.* $C_g$ maps $A^{\pm}$ into itself and $N(C_gx)=N(x)$; a linear isometry preserves the numbers of positive and negative squares. $\mathrm{Ad}_u$ maps $A^{\pm}$ into itself, preserves $N$ when $N$ is multiplicative, and preserves $H$ under (H-iso) and (H-compat); see [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html).
 
 ## The Sector Inertia and the Ambient Inertia
 
