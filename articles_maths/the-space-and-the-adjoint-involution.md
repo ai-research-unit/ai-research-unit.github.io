@@ -14,19 +14,35 @@ R=\{r\in S:h(r,s)=0\ \text{for all}\ s\in S\}=\{r\in S:h(s,r)=0\ \text{for all}\
 $$
 The form $h$ induces a form $\bar h$ on $S/R$ by $\bar h(x+R,y+R)=h(x,y)$; it is well defined because $h$ vanishes on $R$ in both arguments, and it is non-degenerate.
 
+*Proof.* If $x'-x\in R$ and $y'-y\in R$, then $h(x',y')=h(x,y)+h(x,y'-y)+h(x'-x,y)+h(x'-x,y'-y)=h(x,y)$, since each of the last three terms vanishes. If $\bar h(x+R,y+R)=h(x,y)=0$ for all $y$, then $x\in R$, so the class $x+R$ is zero; the same argument on the other side shows non-degeneracy. $\square$
+
 **Proposition (existence of the adjoint).** Let $T\in\operatorname{End}(S)$. The functional $y\mapsto h(Tx,y)$ vanishes on $R$; hence it factors through $S/R$, and there is a class $y_{0}+R\in S/R$, unique, with
 $$
 h(Tx,y)=h(y_{0},y)\qquad \text{for all}\ y\in S.
 $$
 Thus $T$ has a canonical adjoint $T^{\dagger}:S\to S/R$, $x\mapsto y_{0}+R$.
 
-*Proof.* For $r\in R$ one has $h(Tx,r)=0$ by the definition of the radical. The induced functional on $S/R$ is $k$-linear (conjugate-linear over $\mathbb C$ in the first variable). Since $\bar h$ is non-degenerate on $S/R$, the map $S/R\to (S/R)^{*}$, $v\mapsto \bar h(v,\cdot)$, is an isomorphism; applied to the induced functional it gives the unique class $y_{0}+R$. $\square$
+*Proof.* For $r\in R$ one has $h(Tx,r)=0$ by the definition of the radical. The induced functional on $S/R$ is $k$-linear (linear over $\mathbb C$ in the second variable). Since $\bar h$ is non-degenerate on $S/R$, the map $S/R\to (S/R)^{*}$, $v\mapsto \bar h(v,\cdot)$, is a conjugate-linear (linear over $\mathbb R$) isomorphism; applied to the induced functional it gives the unique class $y_{0}+R$. $\square$
 
 **The non-degenerate case.** If $h$ is non-degenerate ($R=0$), the adjoint is an endomorphism of $S$, uniquely determined by
 $$
 h(Tx,y)=h(x,T^{\dagger}y)\qquad (x,y\in S).
 $$
 The map $T\mapsto T^{\dagger}$ is then $k$-linear in the real case and conjugate-linear in the complex case and involutive.
+
+*Proof.* Uniqueness follows from non-degeneracy: if $h(x,(U-V)y)=0$ for all $x,y$, then $(U-V)y=0$ for every $y$. For scalars, in the real case
+$$
+h(x,(\lambda T)^{\dagger}y)=h(\lambda Tx,y)=\lambda h(Tx,y)=h(x,\lambda T^{\dagger}y),
+$$
+while in the complex case $h$ is conjugate-linear in the first variable, so
+$$
+h(x,(\lambda T)^{\dagger}y)=h(\lambda Tx,y)=\bar\lambda h(Tx,y)=h(x,\bar\lambda T^{\dagger}y).
+$$
+This gives linearity in the real case and conjugate-linearity in the complex case. Finally,
+$$
+h(x,(T^{\dagger})^{\dagger}y)=h(T^{\dagger}x,y)=\overline{h(y,T^{\dagger}x)}=\overline{h(Ty,x)}=h(x,Ty),
+$$
+so $(T^{\dagger})^{\dagger}=T$. $\square$
 
 **The degenerate case.** If $R\neq0$, the adjoint is a map $S\to S/R$, not an endomorphism, and an involution on an operator algebra requires one of three variants: (i) pass to the quotient $S/R$ with the induced non-degenerate form $\bar h$; (ii) choose a complement $S=R\oplus V$ and define the adjoint through the identification $V\cong S/R$; (iii) restrict to the operators $T$ that preserve both $R$ and a fixed complement $V$. The three variants are named where they are used and none is silently assumed. The main definition and the statements of Part V use the non-degenerate case; the degenerate case is a named variant.
 
@@ -48,15 +64,19 @@ A^{+}=\{T:T^{\dagger}=T\},\qquad A^{-}=\{T:T^{\dagger}=-T\}.
 $$
 For arbitrary $A$ the sectors are $A\cap\operatorname{End}(S)^{+}$ and $A\cap\operatorname{End}(S)^{-}$. The decomposition $A=A^{+}\oplus A^{-}$ is the averaging formula of [Involutive Algebras](involutive-algebras.html).
 
+*Proof.* The definition of the sectors is the fixed and anti-fixed sets of the adjoint involution on $\operatorname{End}(S)$, and intersecting with $A$ gives the sectors of $A$ because $A$ is stable under the adjoint. If $T\in A$, then $T=\tfrac12(T+T^{\dagger})+\tfrac12(T-T^{\dagger})$ with the two summands in the two sectors; the sum is direct because $T=T^{\dagger}$ and $T=-T^{\dagger}$ imply $T=0$. $\square$
+
 **Remark (the Gram picture).** Choose a basis of $S$ and let $G$ be the Gram matrix of $h$, Hermitian symmetric. The adjoint is
 $$
 T^{\dagger}=G^{-1}T^{*}G,
 $$
 where $T^{*}$ is the transpose conjugate of $T$. The two sectors are the $G$-Hermitian and $G$-skew-Hermitian matrices. In the definite case $G=I$ the sectors are $\mathrm{Herm}_n$ and the skew-Hermitian matrices.
 
+*Proof.* Writing vectors as columns in the basis, $h(x,y)=x^{*}Gy$, and $h(Tx,y)=(Tx)^{*}Gy=x^{*}T^{*}Gy$. The defining identity $h(Tx,y)=h(x,T^{\dagger}y)=x^{*}GT^{\dagger}y$ for all $x,y$ is therefore equivalent to $T^{*}G=GT^{\dagger}$, that is $T^{\dagger}=G^{-1}T^{*}G$. The sectors are the solutions of $G^{-1}T^{*}G=\pm T$, which is $T^{*}G=\pm GT$; for $G=I$ these are $T^{*}=\pm T$. $\square$
+
 ## The Two Readings
 
-The two readings are equivalent, and the dictionary is as follows.
+In finite dimension with a positive-definite form, the two readings are equivalent; for a general algebra with involution the space-first reading requires a faithful representation as additional data. The dictionary is as follows.
 
 | algebra-first object | space-first object |
 | --- | --- |
@@ -73,7 +93,7 @@ The dictionary is not a theorem of Part V: it is the translation of the notation
 
 ## The Carrier
 
-For a primitive idempotent $e$ of $A$ the minimal left ideal $Se$ is the carrier module of the representation; the construction and its uniqueness up to the choice of $e$ is [Primitive Idempotents and Minimal Left Ideals](primitive-idempotents-and-minimal-left-ideals.html). In the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the carrier is the two-dimensional complex space
+For a primitive idempotent $e$ of $A$ the minimal left ideal $Ae$ is the carrier module of the representation; the construction and its uniqueness up to the choice of $e$ is [Primitive Idempotents and Minimal Left Ideals](primitive-idempotents-and-minimal-left-ideals.html). In the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the carrier is the two-dimensional complex space
 $$
 S=\mathbb C^{2},
 $$

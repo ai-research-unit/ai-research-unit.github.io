@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A central element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the two sectors: multiplication by $j$ sends $A^{-}$ to $A^{+}$ and $A^{+}$ to $A^{-}$. The anti-fixedness is essential; centrality and $j^{2}=-1$ alone give a one-sided inclusion. This article states the exchange, the sign change of the forms, and the biquaternion instance $j=i$.
+A central element $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exchanges the two sectors: multiplication by $j$ sends $A^{-}$ to $A^{+}$ and $A^{+}$ to $A^{-}$. The anti-fixedness is essential: a central $j$ with $j^{2}=-1$ and $\sigma(j)=j$ preserves each sector instead of exchanging them. This article states the exchange, the sign change of the forms, and the biquaternion instance $j=i$.
 
 **Conventions.** $k$ is a field of characteristic not two, $(A,\sigma)$ is an associative $k$-algebra (not assumed finite-dimensional, unital or topological) with an involution. The element $j\in A$ is central, $j^{2}=-1$ and $\sigma(j)=-j$. In a complex $*$-algebra the scalar $i$ of the base field exchanges the sectors without the need of an internal $j$; the internal exchange is the real-algebra device, and complexification supplies such an element $j=i\otimes 1$ from any real algebra with involution.
 
@@ -72,6 +72,16 @@ H(jx)=H(x),\qquad x\in A.
 $$
 Thus the exchange preserves the definite form and either preserves or negates the norm according to $N(j)=\pm1$; it is an isometry for $H$ and a similitude of $N$ with multiplier $N(j)$.
 
+*Proof.* Since $N$ is a quadratic form over $k$, $N(c x)=c^{2}N(x)$ for $c\in k$; with the normalisation $N(1)=1$ this gives $N(-1)=1$. Then
+$$
+N(j)^{2}=N(j^{2})=N(-1)=1,
+$$
+so $N(j)\in\{\pm1\}$ and $N(jx)=N(j)N(x)$ is the stated sign. Since $j^{2}=-1$ and $\sigma(j)=-j$, we have $j\sigma(j)=j(-j)=-j^{2}=1$, so $j$ is unitary. Using compatibility of $H$,
+$$
+H(jx,jy)=H(x,\sigma(j)jy)=H(x,(-j)jy)=H(x,-j^{2}y)=H(x,y),
+$$
+and in particular $H(jx)=H(x)$ for the quadratic form. $\square$
+
 ## The Biquaternion Instance
 
 Let $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, $\sigma={}^{*}$, and $j=i\,e_t$ (the complex unit $i$ times the identity). Then $j$ is central, $j^{2}=-1$ and $j^{*}=-j$. The sectors are
@@ -88,6 +98,16 @@ $$
 N(j\tilde Q)=-N(\tilde Q),\qquad H(j\tilde Q)=H(\tilde Q),
 $$
 because $N(j)=-1$ for the complex unit and $H$ is the Euclidean norm. The exchange is not a real scalar. Since $|N(j)|=1$, the element $j$ lies in $G_N$, and because $j$ is central and unitary its congruence is $C_j(\tilde Q)=j\tilde Qj^{*}=j\tilde Q(-j)=\tilde Q$; left multiplication by $j$ is the sector exchange, while the congruence by $j$ is the identity on both sectors. The two actions are distinct.
+
+*Proof.* Since $i$ is central and $e_t$ is the identity of $\mathbb H$, $j=i e_t$ is central, $j^{2}=i^{2}e_t^{2}=-1$, and $j^{*}=\bar i\,e_t^{*}=-i e_t=-j$. For $\tilde Q=iq'_te_t+\vec q\in\mathbb B_\Phi$,
+$$
+j\tilde Q=(i e_t)(iq'_te_t+\vec q)=-q'_te_t+i\vec q\in\mathbb B_\Psi.
+$$
+The formulas $N=q_t^{2}-|\vec q'|^{2}$ on $\mathbb B_\Psi$ and $N=-(q'_t)^{2}+|\vec q|^{2}$ on $\mathbb B_\Phi$ give $N(j\tilde Q)=-N(\tilde Q)$; similarly $H=q_t^{2}+|\vec q'|^{2}$ on $\mathbb B_\Psi$ and $H=(q'_t)^{2}+|\vec q|^{2}$ on $\mathbb B_\Phi$ give $H(j\tilde Q)=H(\tilde Q)$. Finally $N(j)=-1$ has modulus $1$, so $j\in G_N$, and
+$$
+C_j(\tilde Q)=j\tilde Qj^{*}=j\tilde Q(-j)=-j^{2}\tilde Q=\tilde Q,
+$$
+while $L_j(\tilde Q)=j\tilde Q\ne\tilde Q$ unless $\tilde Q=0$; the two actions are distinct, and $L_j$ is not multiplication by a real scalar since $i\notin\mathbb R$. $\square$
 
 ## Summary
 

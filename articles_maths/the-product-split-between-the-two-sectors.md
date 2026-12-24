@@ -31,15 +31,21 @@ A^{+}\cdot A^{-}=\{ab:a\in A^{+},b\in A^{-}\}\subseteq A^{-}\oplus A^{+},
 A^{+}\bullet A^{-}\subseteq A^{-},\quad [A^{+},A^{-}]\subseteq A^{+}.
 $$
 
+*Proof.* If $\sigma(a)=\epsilon a$ and $\sigma(b)=\eta b$, then $\sigma(ab)=\eta\epsilon ba$ and $\sigma(ba)=\epsilon\eta ab$. Hence
+$$
+\sigma(ab+ba)=\epsilon\eta(ab+ba),\qquad \sigma(ab-ba)=-\epsilon\eta(ab-ba),
+$$
+which gives the stated mixed inclusions for $(\epsilon,\eta)=(1,-1)$ and, together with the previous table, the full list. $\square$
+
 ## Idempotents and Nilpotents
 
 **Proposition (no material idempotents).** $A^{-}$ contains no non-zero idempotent.
 
 *Proof.* Let $e\in A^{-}$ with $e^{2}=e$. Since $\sigma$ is an anti-automorphism and $\sigma(e)=-e$,
 $$
-e=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e,
+\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e,
 $$
-and also $\sigma(e^{2})=\sigma(e)=-e$. Hence $e=-e$ and, since $2$ is invertible in $k$, $e=0$. $\square$
+so $e^{2}\in A^{+}$. But $e^{2}=e\in A^{-}$, hence $e\in A^{+}\cap A^{-}=\{0\}$ and $e=0$. $\square$
 
 The statement uses only the involution and characteristic not two. It is not a biquaternion peculiarity.
 
@@ -49,13 +55,15 @@ A^{-}=\left\{\begin{pmatrix}a&b\\c&-a\end{pmatrix}\right\}\cong\mathfrak{sl}_2(\
 $$
 and the matrix $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ lies in $A^{-}$ and has square zero. Thus $A^{-}$ may contain non-zero nilpotents. In the biquaternion material sector $\mathbb B_\Phi$ there are no non-zero square-zero elements; that absence is proved in the biquaternion series and is not a general theorem. The relation between nilpotents and the strata is [Potency Classes and the Four Strata](potency-classes-and-the-four-strata.html).
 
+*Proof of the example.* With $\sigma(X)=JX^{\mathsf T}J^{-1}$ and $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, one computes $\sigma\begin{pmatrix}a&b\\c&d\end{pmatrix}=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$. Thus $\sigma(X)=-X$ is equivalent to $d=-a$, so $A^{-}=\{\begin{pmatrix}a&b\\c&-a\end{pmatrix}\}$, and $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ is in this space with square zero. $\square$
+
 ## The Squaring Map
 
 For $x\in A^{-}$,
 $$
 x^{2}=x\bullet x\in A^{+}.
 $$
-The square never has a material component; it is the informational symmetric square. The map $x\mapsto x^{2}$ from $A^{-}$ to $A^{+}$ is the object of [The Squaring Map and its Singularities](the-squaring-map-and-its-singularities.html). On the biquaternion material sector the square is $(iq'_t+\vec q)^{2}=-q'_t{}^2+|\vec q|^{2}+2iq'_t\vec q$, which is the sum of the real scalar $N(\tilde Q)$ and the informational imaginary vector $2iq'_t\vec q$.
+The square never has a material component; it is the informational symmetric square. The map $x\mapsto x^{2}$ from $A^{-}$ to $A^{+}$ is the object of [The Squaring Map and its Singularities](the-squaring-map-and-its-singularities.html). On the biquaternion material sector the square is $(iq'_t e_t+\vec q)^{2}=-(q'_t{}^2+|\vec q|^{2})e_t+2iq'_t\vec q$, which is the sum of the real scalar $-H(\tilde Q)$ and the informational imaginary vector $2iq'_t\vec q$.
 
 ## Summary
 

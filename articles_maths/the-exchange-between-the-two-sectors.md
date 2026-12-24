@@ -33,6 +33,8 @@ Thus the dimension equality is the only obstruction to a linear exchange. In par
 
 **Corollary (complex structure).** An exchange with $J^{2}=-\mathrm{id}$ makes $A$ a complex vector space by $(a+ib)x=ax+bJx$. The complex structure need not be compatible with the multiplication: $J$ is multiplication by a central scalar exactly when it is of the form $L_{j}$ below.
 
+*Proof.* Since $J$ is real-linear and $J^{2}=-\mathrm{id}$, the rule defines scalar multiplication by $a+ib$ with $i^{2}$ acting as $J^{2}=-\mathrm{id}$; distributivity and associativity follow from real-linearity, and $i(jx)=J(Jx)=-x$. Compatibility with the product would require $J(xy)=J(x)y=xJ(y)$ for all $x,y$, which is the condition that $J$ be left multiplication by the central element $J(1)$; a general linear exchange need not satisfy it. $\square$
+
 ## The Multiplicative Exchange
 
 **Proposition (the central exchange).** Let $j\in Z(A)$ with $j^{2}=-1$ and $\sigma(j)=-j$. Then $J=L_{j}$, $J(x)=jx$, is an exchange, $J^{2}=-\mathrm{id}$, and $J=L_{j}$ preserves the centre and is $\mathbb C$-linear for the complex structure it defines. Conversely, if $L_{j}$ is an exchange for a central $j$, then $j\in A^{-}$, so $\sigma(j)=-j$; and $L_{j}^{2}=-\mathrm{id}$ holds exactly when $j^{2}=-1$.
@@ -42,6 +44,8 @@ Thus the dimension equality is the only obstruction to a linear exchange. In par
 A central $j$ with $j^{2}=-1$ and $\sigma(j)=j$ preserves the sectors rather than exchanging them: $\sigma(jx)=\sigma(x)j=j\sigma(x)$ and $jx$ has the same parity as $x$. This is the sign rule of [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html).
 
 **Existence of the two kinds.** A central exchange with $J^{2}=-\mathrm{id}$ requires a central anti-fixed element with square $-1$; a linear exchange requires only $\dim A^{+}=\dim A^{-}$, and a central exchange without the normalisation $J^{2}=-\mathrm{id}$ requires a central anti-fixed invertible element $j$ (then $L_{j}$ swaps the sectors and $L_{j}^{2}=L_{j^{2}}$ is a fixed central scalar). The two conditions are independent. The matrix algebra $M_{n}(\mathbb C)$ with the conjugate transpose has $\dim A^{+}=\dim A^{-}=n^{2}$ and the central exchange $j=iI$, $\sigma(iI)=-iI$, $j^{2}=-I$. The quaternion algebra has no exchange at all. The product algebra $\mathbb R\times\mathbb R$ with the swap involution $\sigma(x,y)=(y,x)$ has $A^{+}=\{(t,t)\}$ and $A^{-}=\{(t,-t)\}$ of dimension one, so it has a linear exchange, while every element of its centre $\mathbb R\times\mathbb R$ has square with non-negative coordinates and no element has square $-1$; it has no central exchange with $J^{2}=-\mathrm{id}$. The biquaternion algebra has the central exchange $j=i\,e_t$; the exchange article of the instance is [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html).
+
+*Proof of the examples.* In $M_n(\mathbb C)$ with conjugate transpose, $j=iI$ is central, $\sigma(j)=\bar iI=-iI$ and $j^{2}=-I$, so $L_j$ has $L_j^{2}=-\mathrm{id}$. In $\mathbb R\times\mathbb R$ with the swap involution, $A^{+}=\{(t,t)\}$ and $A^{-}=\{(t,-t)\}$ are both one-dimensional, so the criterion gives a linear exchange. The centre is $\mathbb R\times\mathbb R$; its elements satisfy $(x,y)^{2}=(x^{2},y^{2})$, whose coordinates are non-negative, so no square equals $(-1,-1)=-1$. Hence there is no central exchange with $J^{2}=-\mathrm{id}$. For $\mathbb H$, $\dim A^{+}=1$ and $\dim A^{-}=3$, so the dimension criterion excludes every exchange. $\square$
 
 ## The Action on the Forms
 
@@ -81,13 +85,17 @@ A general exchange that is not multiplicative has no such action on the reduced 
 
 **The exchange on the centre.** For a central exchange $J=L_{j}$ the centre $Z(A)$ is preserved, and $J$ acts on it as multiplication by $j$; in particular $Z(A)$ is a complex vector space with $j$ acting as a complex unit, and $\sigma$ acts on it with $j$ anti-fixed. If $z\in Z(A)\cap A^{+}$ then $jz\in Z(A)\cap A^{-}$, and the decomposition of $Z(A)$ is exchanged: $Z(A)=Z^{+}\oplus Z^{-}$ with $Z^{\pm}=Z(A)\cap A^{\pm}$. A general linear exchange need not preserve the centre.
 
+*Proof.* If $z\in Z(A)$ then $jz$ commutes with every $a\in A$ because both $j$ and $z$ do, so $J(Z(A))\subseteq Z(A)$; since $J^{-1}=-L_j$, equality holds. Also $J(L_ja)=j za$ and $j$ is central, so $J$ acts on $Z(A)$ as multiplication by $j$; since $j^{2}=-1$, $Z(A)$ becomes a complex vector space. If $z\in Z^{+}$ then $\sigma(jz)=\sigma(z)\sigma(j)=z(-j)=-jz$, so $jz\in Z^{-}$, and the inverse map sends $Z^{-}$ to $Z^{+}$; the direct sum decomposition is the general sector decomposition restricted to $Z(A)$. A linear exchange that is not central need not preserve $Z(A)$, since it is not tied to multiplication in $A$. $\square$
+
 ## The Coordinate Dictionary
 
 Let $\dim A^{+}=\dim A^{-}=m$, let $(e_{1},\ldots,e_{m})$ be a real basis of $A^{+}$, and let $J$ be an exchange with $J^{2}=-\mathrm{id}$. Then $(f_{1},\ldots,f_{m})$ with $f_{i}=Je_{i}$ is a real basis of $A^{-}$. Writing
 $$
-x=\sum_{i=1}^{m}x_{i}e_{i}\in A^{+},\qquad y=\sum_{i=1}^{m}y_{i}e_{i}\in A^{-},
+x=\sum_{i=1}^{m}x_{i}e_{i}\in A^{+},\qquad y=\sum_{i=1}^{m}y_{i}f_{i}\in A^{-},
 $$
-the exchange is $Jx=\sum x_{i}f_{i}$ and $Jy=-\sum y_{i}e_{i}$; in the pair of bases $(e,f)$ it is the identity on the first block and minus the identity on the second, and the dictionary between the coordinates of $x$ and of $Jx$ is the identity in these bases. In the algebra's given coordinates the dictionary is the matrix of $J$.
+the exchange is $Jx=\sum x_{i}f_{i}$ and $Jy=-\sum y_{i}e_{i}$; in the pair of bases $(e,f)$ its matrix is $\begin{pmatrix}0&-I\\ I&0\end{pmatrix}$, and the dictionary between the coordinates of $x$ and of $Jx$ is the identity in these bases. In the algebra's given coordinates the dictionary is the matrix of $J$.
+
+*Proof.* Since $J$ maps $A^{+}$ bijectively onto $A^{-}$, the vectors $f_i=Je_i$ form a basis of $A^{-}$. For $x=\sum x_i e_i$, $Jx=\sum x_i f_i$; for $y=\sum y_i f_i=\sum y_i Je_i$, $Jy=J^{2}(\sum y_i e_i)=-\sum y_i e_i$. Hence the columns of the matrix of $J$ in the ordered basis $(e,f)$ are $(0,I)$ for the $e_i$ and $(-I,0)$ for the $f_i$, giving $\begin{pmatrix}0&-I\\ I&0\end{pmatrix}$. $\square$
 
 **The biquaternion dictionary.** In $\mathbb B$ with basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ of $\mathbb B_\Phi$ and $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ of $\mathbb B_\Psi$, the central exchange $J=L_{i e_t}$ sends
 $$
@@ -98,6 +106,16 @@ $$
 (q_t,\vec q')=(-q'_t,\vec q),\qquad \text{equivalently}\qquad (q'_t,\vec q)=(-q_t,\vec q').
 $$
 The dictionary is the instance of the general coordinate swap; it is not an identity of the two biquaternion sectors in their own coordinates, and it is the change of basis between the material basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ and its exchange image in the informational sector.
+
+*Proof.* Since $j=i e_t$ is central, $J=L_j$ satisfies
+$$
+J(ie_t)=(i e_t)(i e_t)=-e_t,\qquad J(\vec e_k)=i\vec e_k.
+$$
+Thus for $\tilde Q=q'_t(ie_t)+\sum q_k\vec e_k\in\mathbb B_\Phi$,
+$$
+J\tilde Q=-q'_t e_t+i\sum q_k\vec e_k\in\mathbb B_\Psi,
+$$
+whose coordinates in the basis $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ are $(-q'_t,q_x,q_y,q_z)$. $\square$
 
 ## Summary
 

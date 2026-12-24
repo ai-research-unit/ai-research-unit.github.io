@@ -28,7 +28,7 @@ The general statements of Part V are written for an algebra with an involution $
 | (N-mult) | the norm identity $N(x^{2})=N(x)^{2}$; the unit-norm congruence group $G_N=\{g:|N(g)|=1\}$; the radius in the strata |
 | (H-compat) | the identification of the adjoint with the Hermitian adjoint of multiplication; the calculus of the form with the product |
 | (trace) | the companion $P$; the invariant identity $\tau(ux\sigma(u))=\tau(x)$; the linear coefficient of the reduced polynomial |
-| (fs) | the companion $\mathrm{Kr}$; the positive cone and its pointedness in the finite-dimensional semisimple case; the spectral resolution and the states |
+| (fs) | the companion $\mathrm{Kr}$ |
 
 No implication among the six is used as a theorem of the general theory: a statement that needs two hypotheses names both, as the orthogonality article names (H-iso) and (N-iso). Whether a hypothesis holds is checked instance by instance in the articles that name it; the general limits are [What Survives and What Fails in Infinite Dimension](what-survives-and-what-fails-in-infinite-dimension.html).
 

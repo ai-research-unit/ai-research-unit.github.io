@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The informational sector $A^{+}$ carries a cone without any further datum: the set $C_+$ of sums of elements $a\sigma(a)$. It is the positive cone of the involutive algebra, and it lies in $A^{+}$. This article is in [Foundations of Informational-Material Theory: The Common Setting](foundations-of-informational-material-theory.html). It defines $C_+$, proves that it is a convex cone, closed under every congruence and every unitary similarity, describes when it is pointed, states the containment of the image of the squaring map of $A^{-}$ in $-C_+$, and lists the cone in the low-dimensional instances. The cone in the common setting, with the forms and the trace, is [The Forms, the Trace and the Positive Cone](the-forms-the-trace-and-the-positive-cone.html). The general positive cone of an involutive algebra is [The Positive Cone of an Involutive Algebra](the-positive-cone-of-an-involutive-algebra.html); the cone in the biquaternion instance is [The Positive Cone and Its Boundary](the-positive-cone-and-its-boundary.html) of the synthesis series and
+The informational sector $A^{+}$ carries a cone without any further datum: the set $C_+$ of sums of elements $a\sigma(a)$. It is the positive cone of the involutive algebra, and it lies in $A^{+}$. This article is in [Foundations of Informational-Material Theory: The Common Setting](foundations-of-informational-material-theory.html). It defines $C_+$, proves that it is a convex cone, closed under every congruence and every unitary similarity, describes when it is pointed, states the containment of the image of the squaring map of $A^{-}$ in $-C_+$, and lists the cone in the low-dimensional instances. The cone in the common setting, with the forms and the trace, is [The Forms, the Trace and the Positive Cone](the-forms-the-trace-and-the-positive-cone.html). The general positive cone of an involutive algebra is [The Positive Cone of an Involutive Algebra](the-positive-cone-of-an-involutive-algebra.html); the cone in the biquaternion instance is [The Positive Cone and Its Boundary](the-positive-cone-and-its-boundary.html) of the synthesis series.
 
 **Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite.
 
@@ -13,13 +13,13 @@ $$
 C_+=\Bigl\{\sum_{i=1}^{k}a_i\sigma(a_i):k\ge0,\ a_i\in A\Bigr\}.
 $$
 
-**Proposition (location and closure).** Every element of $C_+$ lies in $A^{+}$, and $0,1\in C_+$. The set $C_+$ is closed under addition and under multiplication by non-negative real scalars; it is closed under $C_g$ for every $g\in A^{\times}$ and under $\mathrm{Ad}_u$ for every $u\in U_\sigma$; and it is contained in the set of sums of products $b\sigma(b)$ with $b\in A^{+}$ and with $b\in A^{-}$ mixed by commutators in the sense below.
+**Proposition (location and closure).** Every element of $C_+$ lies in $A^{+}$, and $0,1\in C_+$. The set $C_+$ is closed under addition and under multiplication by non-negative real scalars; it is closed under $C_g$ for every $g\in A^{\times}$ and under $\mathrm{Ad}_u$ for every $u\in U_\sigma$.
 
 *Proof.* For $a\in A$, $\sigma(a\sigma(a))=\sigma(\sigma(a))\sigma(a)=a\sigma(a)$, so $a\sigma(a)\in A^{+}$ and the sum lies in $A^{+}$. The empty sum is $0$, and $1=1\cdot\sigma(1)$ is in $C_+$. Sums and non-negative scalar multiples of sums of such elements are again sums of such elements. For $g\in A^{\times}$,
 $$
 g\,\bigl(a\sigma(a)\bigr)\,\sigma(g)=(ga)\sigma(ga)\in C_+,
 $$
-so $C_g(C_+)\subseteq C_+$; the same computation with $g=u$ and $u\sigma(u)=1$ gives $\mathrm{Ad}_u(C_+)\subseteq C_+$. $\square$
+so $C_g(C_+)\subseteq C_+$; the inverse congruence is $C_{g^{-1}}$, so equality holds. The same computation with $g=u$ and $u\sigma(u)=1$ gives $\mathrm{Ad}_u(C_+)=C_+$. $\square$
 
 **Proposition (the decomposition of a single product).** Write $a=p+k$ with $p=\tfrac12(a+\sigma a)\in A^{+}$ and $k=\tfrac12(a-\sigma a)\in A^{-}$. Then
 $$
@@ -53,6 +53,8 @@ is a partial order on $A^{+}$, compatible with addition and with multiplication 
 
 **The split quaternion example.** In $A=M_2(\mathbb R)$ with the symplectic involution, $A^{+}=\mathbb R I$ and $a\sigma(a)=\det(a)I$. Since $\det$ takes negative values (for example $\operatorname{diag}(1,-1)$ has determinant $-1$), the cone is $C_+=\mathbb R I$, which contains the line and is not pointed; the algebra is not reduced for this involution. In the quaternion algebra $C_+=\mathbb R_{\ge0}$, pointed. In the real and complex matrix algebras and in the biquaternion algebra $C_+$ is the cone of positive semidefinite matrices, pointed.
 
+*Proof.* For $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ and $\sigma(X)=JX^{\mathsf T}J^{-1}$, a direct multiplication gives $\sigma\begin{pmatrix}a&b\\c&d\end{pmatrix}=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$. The fixed matrices therefore satisfy $b=c=0$ and $a=d$, so $A^{+}=\mathbb R I$. For any $X$, $X\sigma(X)=\det(X)I$; since $\det\operatorname{diag}(t,1)=t$ for every $t\in\mathbb R$, the sums of such products fill $\mathbb R I$. It contains $I$ and $-I$, hence is not pointed. Also $E_{11}\ne0$ satisfies $E_{11}\sigma(E_{11})=0$, so the algebra is not reduced. $\square$
+
 ## The Cone in the Instances
 
 **Quaternions.** $A=\mathbb H$, $\sigma$ quaternion conjugation, $A^{+}=\mathbb R$. For $a\in\mathbb H$, $a\sigma(a)=|a|^{2}\in\mathbb R_{\ge0}$, and every non-negative real is obtained with $a$ real; so $C_+=\mathbb R_{\ge0}$, pointed. The order on $A^{+}=\mathbb R$ is the usual order.
@@ -66,6 +68,12 @@ $$
 C_+=\{q_te_t+i\vec q':\ q_t\ge|\vec q'|\},
 $$
 the Lorentz cone in $\mathbb B_\Psi$; it is pointed because $\tilde Q\tilde Q^{*}=0$ implies $\tilde Q=0$, and it is the image of the positive semidefinite cone of $M_2(\mathbb C)$ under the matrix representation. The squaring map of $\mathbb B_\Phi$ has image in $-C_+$, and in fact its image is $-C_+$ as recorded in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) of the instance series. The positive cone is not a state space and carries no trace-one condition; the normalised positive elements belong to the informational instance series and to the physics corpus.
+
+*Proof.* Under $\mathbb B\cong M_2(\mathbb C)$ the sector $\mathbb B_\Psi$ is $\mathrm{Herm}_2(\mathbb C)$. In the coordinates $(q_t,\vec q')$ a Hermitian matrix has the form
+$$
+\begin{pmatrix}q_t+q'_z&q'_x-iq'_y\\ q'_x+iq'_y&q_t-q'_z\end{pmatrix},
+$$
+whose trace is $2q_t$ and whose determinant is $q_t^{2}-|\vec q'|^{2}$. A $2\times2$ Hermitian matrix is positive semidefinite exactly when its trace and determinant are non-negative, that is when $q_t\ge0$ and $q_t^{2}\ge|\vec q'|^{2}$, equivalently $q_t\ge|\vec q'|$. This is the Lorentz cone; it is pointed because a Hermitian matrix $Q$ with $Q$ and $-Q$ positive semidefinite has all eigenvalues zero, and $QQ^{*}=Q^{2}=0$ implies $Q=0$. $\square$
 
 ## Summary
 

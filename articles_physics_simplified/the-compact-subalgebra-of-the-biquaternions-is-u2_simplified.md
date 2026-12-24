@@ -66,7 +66,7 @@ The even-dimension obstruction is finer than the dimension count and is the one 
 
 The rank ladder is the compact statement of the whole ceiling: $2$ (the framework's $\mathrm{U}(2)$) $<4$ ($G_{\mathrm{SM}}$, $SU(5)$) $<5$ ($SO(10)$, left–right) $<6$ ($E_6$) $<7$ ($E_7$) $<8$ ($E_8$) $<16$ ($E_8\times E_8$). Every rung above the first is inaccessible to the algebra's intrinsic structure.
 
-Two further enlargements deserve their cost statement. The Clifford algebra $\mathrm{Cl}_{1,3}\cong M_2(\mathbb{H})$ has complexification $M_2(\mathbb{B})\cong M_4(\mathbb{C})$ and is no home for $SU(3)$ either; the octonionic routes abandon associativity. But one enlargement keeps associativity: the left multiplications of the complex octonions form $\mathbb{C}\otimes_{\mathrm{chain}}\mathbb{O}\cong\mathrm{Cl}(6)\cong M_8(\mathbb{C})$, of complex dimension $64$, a Clifford algebra with a genuine Lie bracket, carrying an intrinsic $SU(3)$ as the stabiliser of a maximal totally isotropic subspace. There the strong group is the algebra's own and the triplet has a home as a minimal left ideal — but only after the algebra has been replaced by one of complex dimension $64$.
+One further enlargement deserves its cost statement. The Clifford algebra $\mathrm{Cl}_{1,3}\cong M_2(\mathbb{H})$ has complexification $M_2(\mathbb{B})\cong M_4(\mathbb{C})$ and is no home for $SU(3)$ either; the octonionic routes abandon associativity.
 
 ### 5. What this means for the Standard Model
 
