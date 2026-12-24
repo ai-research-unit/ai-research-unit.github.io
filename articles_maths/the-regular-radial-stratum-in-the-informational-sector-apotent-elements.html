@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regular Radial Stratum in the Informational Sector: Apotent Elements — Biquaternion Universe</title>
+  <meta name="description" content="It is the complement of the null cone and of the real scalar line inside the four-dimensional sector. The cell is open and dense of real dimension and has…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regular-radial-stratum-in-the-informational-sector-apotent-elements"><strong>The Regular Radial Stratum in the Informational Sector: Apotent Elements</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The open stratum of the informational sector is the cell</p>
+<p>$$
+\Sigma_{11}\cap\mathbb{B}_{\Psi}
+=\left\{q_t e_t+i\vec q'\ :\ \vec q'\neq0,\ q_t^2\neq\lvert\vec q'\rvert^2\right\}.
+$$</p>
+<p>It is the complement of the null cone $q_t^2=\lvert\vec q'\rvert^2$ and of the real scalar line $\vec q'=0$ inside the four-dimensional sector $\mathbb{B}_\Psi=\{q_te_t+i\vec q'\}$. The cell is open and dense of real dimension $4$ and has three connected components: the two components $\{q_t&gt;\lvert\vec q'\rvert\}$ and $\{q_t&lt;-\lvert\vec q'\rvert\}$ of the positive regular region, and the negative regular region $\{\lvert q_t\rvert&lt;\lvert\vec q'\rvert\}$, which is connected. The spectrum is the pair $\eta_\pm=q_t\pm\lvert\vec q'\rvert$, real, distinct and non-zero on the cell; the element is apotent and has an orthogonal eigenbasis of rank-one Hermitian idempotents. The trace-one hyperplane $q_t=\tfrac12$ cuts the cell in the interior of a ball and the exterior of a sphere: the interior is the mixed and polarised part of the state set, the sphere is the pure boundary, the exterior is negative regular and contains no state, and the centre is the maximally mixed state.</p>
+<p>This article defines the cell, proves its dimension and its three components, computes the spectrum, the eigenbasis, the potency and the inverse, states the sign refinement under the heading <em>Positive Regular and Negative Regular</em>, determines the positive cone, the trace-one section, the boundary, the action of the adjoint group, the squaring map and the passage by $J$. It is the mathematics introduction to the physics article <a href="../articles_physics/the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States</a>. The informational lead is <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>, the sector article is <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>, and the stratum over the whole algebra is <a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two predicates and the four strata</td>
+<td><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a></td>
+</tr>
+<tr>
+<td>the stratum over the whole algebra</td>
+<td><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a></td>
+</tr>
+<tr>
+<td>the potency assignment</td>
+<td><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a></td>
+</tr>
+<tr>
+<td>the sectors and their forms</td>
+<td><a href="synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a></td>
+</tr>
+<tr>
+<td>the informational sector and the positive cone</td>
+<td><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a></td>
+</tr>
+<tr>
+<td>the states, the purity and the trace-one section</td>
+<td><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a></td>
+</tr>
+<tr>
+<td>the characteristic polynomial and the eigenbasis</td>
+<td><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="conventions-and-the-cell">Conventions and the Cell</h2>
+<p>The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$ and central imaginary $i$; the Hermitian conjugation is ${}^{*}=\overline{\cdot}\circ{}^{\natural}$. The informational sector is</p>
+<p>$$
+\mathbb B_\Psi=\{q_te_t+i\vec q':\ q_t\in\mathbb R,\ \vec q'\in\mathbb R^3\}.
+$$</p>
+<p>The physics series writes the same coordinates $h_t,\vec h$. On the sector the predicates are</p>
+<p>$$
+N(\tilde Q)=Q_t^2+B^2=q_t^2-\lvert\vec q'\rvert^2,\qquad
+B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2=-\lvert\vec q'\rvert^2,\qquad
+H(\tilde Q)=q_t^2+\lvert\vec q'\rvert^2,
+$$</p>
+<p>and $H$ is positive definite. The stratum $\Sigma_{11}$ is $\{N\neq0,\ B^2\neq0\}$, so its intersection with the sector is the cell $\{\vec q'\neq0,\ q_t^2\neq\lvert\vec q'\rvert^2\}$.</p>
+<p><strong>Proposition (the cell is the open dense complement).</strong> The cell is the complement of the closed set $\{N=0\}\cup\{B^2=0\}$; it is open, dense and of real dimension $4$.</p>
+<p><em>Proof.</em> $\{N=0\}$ is the double cone $q_t^2=\lvert\vec q'\rvert^2$ and $\{B^2=0\}$ is the real scalar line $\vec q'=0$; both are closed and neither has interior. The complement is a non-empty open set in the four-dimensional real vector space $\mathbb B_\Psi$.</p>
+<h2 id="dimension-and-the-three-components">Dimension and the Three Components</h2>
+<p><strong>Theorem (the components of the cell).</strong> The cell has exactly three connected components:</p>
+<ol>
+<li>the positive definite component $\{q_t&gt;\lvert\vec q'\rvert\}$ of the positive regular region;</li>
+<li>the negative definite component $\{q_t&lt;-\lvert\vec q'\rvert\}$ of the positive regular region;</li>
+<li>the negative regular region $\{N&lt;0\}=\{\lvert q_t\rvert&lt;\lvert\vec q'\rvert\}$, which is connected.</li>
+</ol>
+<p>The two components of the positive regular region are convex; the negative regular region is connected and is the union of its two pieces $\{q_t\ge0\}$ and $\{q_t\le0\}$ along the hyperplane section $q_t=0$, which lies in it.</p>
+<p><em>Proof.</em> $N=q_t^2-\lvert\vec q'\rvert^2&gt;0$ is $\lvert q_t\rvert&gt;\lvert\vec q'\rvert$, the disjoint union of $\{q_t&gt;\lvert\vec q'\rvert\}$ and $\{q_t&lt;-\lvert\vec q'\rvert\}$; each is convex, by the triangle inequality as in the material case, and the function $q_t$ never changes sign on either. $N&lt;0$ is $\lvert q_t\rvert&lt;\lvert\vec q'\rvert$, which contains the hyperplane $q_t=0$ minus $\{0\}$ and is connected: the map $(q_t,\vec q')\mapsto(\lvert\vec q'\rvert,\vec q'/\lvert\vec q'\rvert,q_t/\lvert\vec q'\rvert)$ is a homeomorphism onto $\mathbb R_{&gt;0}\times S^2\times(-1,1)$. The sets are pairwise non-empty and disjoint and their union is the cell.</p>
+<p><strong>Corollary (the level sets).</strong> For $m&gt;0$ the level $N=-m^2$ is the one-sheeted hyperboloid $\lvert\vec q'\rvert=\sqrt{m^2+q_t^2}\cong S^2\times\mathbb R$, the negative regular component; for $s&gt;0$ the level $N=s^2$ is the two-sheeted hyperboloid $q_t=\pm\sqrt{s^2+\lvert\vec q'\rvert^2}$, one sheet in each positive definite component. The identities $H+N=2q_t^2$, $H-N=2\lvert\vec q'\rvert^2$ recover the coordinates.</p>
+<p><em>Proof.</em> Directly from $N=q_t^2-\lvert\vec q'\rvert^2$ and $H\pm N$.</p>
+<p><strong>Remark (the complex stratum has no sign).</strong> Over $\mathbb B$ the stratum $\Sigma_{11}$ is a connected complex open set of complex dimension $4$; the three components are a property of the real form $\mathbb B_\Psi$. The sign of $N$ splits the cell, but with an orientation opposite to that of the material sector: here the positive regular region has two components and the negative regular region one.</p>
+<h2 id="the-spectrum-and-the-potency">The Spectrum and the Potency</h2>
+<p><strong>Proposition (roots).</strong> For $\tilde Q=q_te_t+i\vec q'$ the characteristic polynomial is $\zeta^2-2q_t\zeta+N$ and its roots are</p>
+<p>$$
+\eta_\pm=q_t\pm\lvert\vec q'\rvert,
+$$</p>
+<p>a pair of real distinct non-zero numbers on the cell.</p>
+<p><em>Proof.</em> $Q_t=q_t$ is real, $Q_t^2-N=q_t^2-q_t^2+\lvert\vec q'\rvert^2=\lvert\vec q'\rvert^2$, so the roots are $q_t\pm\lvert\vec q'\rvert$. They are distinct because $2\lvert\vec q'\rvert\neq0$ and non-zero because their product is $N\neq0$.</p>
+<p><strong>Theorem (orthogonal eigenbasis and spectral resolution).</strong> With $\vec n=\vec q'/\lvert\vec q'\rvert\in S^2$ and $\tilde\Pi_{\mathrm{id},\pm}(\vec n)=\frac12(e_t\pm i\vec n)$,</p>
+<p>$$
+\tilde Q=\left(q_t+\lvert\vec q'\rvert\right)\tilde\Pi_{\mathrm{id},+}(\vec n)
++\left(q_t-\lvert\vec q'\rvert\right)\tilde\Pi_{\mathrm{id},-}(\vec n).
+$$</p>
+<p>The two idempotents are Hermitian, orthogonal, of rank one and trace one; they lie in the sector and form an eigenbasis of $\tilde Q$.</p>
+<p><em>Proof.</em> The idempotent identities $\tilde\Pi_{\mathrm{id},\pm}^2=\tilde\Pi_{\mathrm{id},\pm}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and the Hermiticity $(i\vec n)^*=i\vec n$ are those of the material article; the displayed combination equals</p>
+<p>$$
+\frac{\eta_++\eta_-}{2}e_t+\frac{\eta_+-\eta_-}{2}i\vec n=q_te_t+\lvert\vec q'\rvert\vec n=\tilde Q .
+$$</p>
+<p><strong>Theorem (potency).</strong> The cell is apotent: for $\tilde Q$ on the cell and $\lambda\neq0$, no $\lambda\tilde Q$ is idempotent, unipotent or nilpotent.</p>
+<p><em>Proof.</em> $\lambda\tilde Q$ has the spectrum $\{\lambda\eta_+,\lambda\eta_-\}$, a pair of distinct non-zero numbers, and the spectra of the three shapes are contained in $\{0,1\}$, $\{1,1\}$, $\{0,0\}$; none is attained. The assignment is the one of <a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>.</p>
+<p><strong>Proposition (invertibility and inverse).</strong> $\tilde Q\in\Sigma_{11}\cap\mathbb B_\Psi$ is invertible exactly when $N(\tilde Q)\neq0$, and</p>
+<p>$$
+\tilde Q^{-1}=\frac{\tilde Q^{\natural}}{N(\tilde Q)}=\frac{q_te_t-i\vec q'}{q_t^2-\lvert\vec q'\rvert^2}\in\mathbb B_\Psi .
+$$</p>
+<p>The cell is the set of invertible elements of the sector with two distinct real eigenvalues.</p>
+<p><em>Proof.</em> $\tilde Q\tilde Q^{\natural}=N(\tilde Q)e_t$; $N$ is real on the sector, so $\tilde Q^{-1}\in\mathbb B_\Psi$. Invertibility is $N\neq0$ and distinct eigenvalues is $\vec q'\neq0$.</p>
+<h2 id="positive-regular-and-negative-regular">Positive Regular and Negative Regular</h2>
+<p><strong>Definition.</strong> An element of $\mathbb B_\Psi$ is <strong>positive regular</strong> when $N&gt;0$ and <strong>negative regular</strong> when $N&lt;0$.</p>
+<p><strong>Theorem (the sign split of the cell).</strong> The cell splits as</p>
+<p>$$
+\Sigma_{11}\cap\mathbb B_\Psi
+=\{N&gt;0\}\sqcup\{N&lt;0\},
+\qquad
+\{N&gt;0\}=\{q_t&gt;\lvert\vec q'\rvert\}\sqcup\{q_t&lt;-\lvert\vec q'\rvert\},
+\qquad
+\{N&lt;0\}=\{\lvert q_t\rvert&lt;\lvert\vec q'\rvert\}.
+$$</p>
+<p>The positive regular part has two connected components and the negative regular part is connected. On the positive regular part $N=\det$ is positive, and the component $\{q_t&gt;\lvert\vec q'\rvert\}$ is the positive definite Hermitian region; the component $\{q_t&lt;-\lvert\vec q'\rvert\}$ is negative definite.</p>
+<p><em>Proof.</em> $N=q_t^2-\lvert\vec q'\rvert^2$; the two signs give the displayed sets and the components were proved above. On the positive definite component the two eigenvalues $\eta_\pm$ are both positive ($q_t&gt;\lvert\vec q'\rvert$), and on the negative definite component both negative ($q_t&lt;-\lvert\vec q'\rvert$); on the negative regular region the eigenvalues have opposite signs.</p>
+<p><strong>Proposition (the refined partition of the sector).</strong> Splitting the regular radial cell by the sign of $N$, the sector has five non-empty cells and eight connected components:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>cell</th>
+<th>condition</th>
+<th style="text-align: right;">dim</th>
+<th>components</th>
+<th>sign of $N$</th>
+<th>potency class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}^{+}$</td>
+<td>$\vec q'\neq0,\ \lvert q_t\rvert&gt;\lvert\vec q'\rvert$</td>
+<td style="text-align: right;">4</td>
+<td>2: $\{q_t&gt;\lvert\vec q'\rvert\}$, $\{q_t&lt;-\lvert\vec q'\rvert\}$</td>
+<td>$+$</td>
+<td>apotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{11}^{-}$</td>
+<td>$\vec q'\neq0,\ \lvert q_t\rvert&lt;\lvert\vec q'\rvert$</td>
+<td style="text-align: right;">4</td>
+<td>1</td>
+<td>$-$</td>
+<td>apotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$\vec q'=0,\ q_t\neq0$</td>
+<td style="text-align: right;">1</td>
+<td>2 half-lines</td>
+<td>$+$ only</td>
+<td>scaled unipotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$q_t^2=\lvert\vec q'\rvert^2,\ \vec q'\neq0$</td>
+<td style="text-align: right;">3</td>
+<td>2 sheets</td>
+<td>$0$</td>
+<td>scaled idempotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$0$</td>
+<td style="text-align: right;">0</td>
+<td>1</td>
+<td>$0$</td>
+<td>nilpotent</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count is $2+1+2+2+1=8$. Of the six nominal cells — three regularity cases times two radiality cases — one is empty: the regular non-radial cell is sign-pure, positive regular throughout.</p>
+<p><em>Proof.</em> The cells are the strata restricted to the sector; the components are the theorem above together with the informational scalar line and cone; the direction of the sign is that of $N=q_t^2-\lvert\vec q'\rvert^2$.</p>
+<p><strong>Theorem (the positive cone).</strong> The positive cone $C=\{q_te_t+i\vec q':q_t\ge\lvert\vec q'\rvert\}$ is contained in $\{N\ge0\}$; its interior is the positive definite component $\{q_t&gt;\lvert\vec q'\rvert\}$ of the cell, and its boundary is the sheet $q_t&gt;0$ of the null cone together with the origin. The negative regular component meets $C$ only at the origin.</p>
+<p><em>Proof.</em> $q_t\ge\lvert\vec q'\rvert$ gives $q_t\ge0$ and $N=q_t^2-\lvert\vec q'\rvert^2\ge0$, with equality exactly on $q_t=\lvert\vec q'\rvert$ plus the origin. The set $\{q_t&gt;\lvert\vec q'\rvert\}$ is the interior of the cone and is a component of the cell; the boundary is the sheet $q_t=\lvert\vec q'\rvert$ with $q_t&gt;0$ together with $0$. On $N&lt;0$ one has $q_t&lt;\lvert\vec q'\rvert$ after possibly changing the sign of $q_t$; if also $q_t\ge\lvert\vec q'\rvert$ then $q_t=\lvert\vec q'\rvert$ and $N=0$, so the only common point is $0$.</p>
+<p><strong>Theorem (the trace-one section).</strong> The hyperplane $\{2\,\mathrm{Sc}=1\}=\{q_t=\tfrac12\}$ cuts the cell in the two pieces:</p>
+<p>$$
+\{q_t=\tfrac12,\ 0&lt;\lvert\vec q'\rvert&lt;\tfrac12\}\ \ (\text{interior of the ball}),\qquad
+\{q_t=\tfrac12,\ \lvert\vec q'\rvert&gt;\tfrac12\}\ \ (\text{exterior of the ball}),
+$$</p>
+<p>and on this hyperplane $N=\tfrac14-\lvert\vec q'\rvert^2$ (the determinant of the element). The interior piece is positive regular, the exterior piece is negative regular, and the sphere $\{q_t=\tfrac12,\ \lvert\vec q'\rvert=\tfrac12\}$ is the null cone in this section: the pure boundary of the state set. The centre $\vec q'=0$ is the maximally mixed state $\frac12e_t$ and lies on the scalar line, not in the cell.</p>
+<p><em>Proof.</em> $2\,\mathrm{Sc}(q_te_t+i\vec q')=2q_t$. On $q_t=\frac12$, $N=\frac14-\lvert\vec q'\rvert^2$, which is positive inside the sphere and negative outside. The states are the elements of the positive cone with $2\,\mathrm{Sc}=1$, that is the closed ball $\{\lvert\vec q'\rvert\le\frac12\}$, as in <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>; its interior is the mixed and polarised part, its boundary the pure part, its centre the maximally mixed state.</p>
+<p><strong>Remark (the three words).</strong> The interior of the ball is the set of mixed and polarised states; the sphere is the set of pure states; the centre is the maximally mixed state. The negative regular exterior of the ball is inside $\{q_t=\frac12\}$ but outside the positive cone: its elements are not states, and no state lies on the negative regular component of the cell.</p>
+<h2 id="boundaries-and-closures">Boundaries and Closures</h2>
+<p><strong>Proposition.</strong> In $\mathbb B_\Psi$,</p>
+<p>$$
+\partial\left(\Sigma_{11}\cap\mathbb B_\Psi\right)
+=\left\{N=0\right\}\cup\left\{\vec q'=0\right\}
+=\left\{q_t^2=\lvert\vec q'\rvert^2\right\}\cup\mathbb R e_t,
+\qquad
+\overline{\Sigma_{11}\cap\mathbb B_\Psi}=\mathbb B_\Psi .
+$$</p>
+<p><em>Proof.</em> The cell is the complement of the closed union of the cone and the real scalar line; every point of the cone is a limit of $N&gt;0$ and of $N&lt;0$ points, and every point of the line is a limit of points with $\vec q'\neq0$. The complement is dense.</p>
+<p><strong>Remark (the shape of the boundary in the trace-one section).</strong> The trace-one section of the boundary is the sphere of the pure states together with the centre $\frac12e_t$; the sphere is the boundary of the state set and the centre is its interior point on the scalar line.</p>
+<h2 id="the-adjoint-group-on-the-cell">The Adjoint Group on the Cell</h2>
+<p><strong>Definition.</strong> For a unitary element $U$, $U^*U=e_t$, the adjoint operator is $\mathrm{Ad}_U(X)=UXU^{-1}=UXU^*=\mathrm{Sd}_U(X)$; it acts on the sector $\mathbb B_\Psi$ because $UXU^*$ is Hermitian for $X$ Hermitian.</p>
+<p><strong>Theorem (the action).</strong> The unitary group $\{U:U^*U=e_t\}$ preserves each sector, preserves $N$, $H$ and the trace $2\,\mathrm{Sc}$, fixes the scalar part $q_t$ and acts on the vector part $\vec q'$ through $\mathrm{SO}(3)$. Its effective action is $\mathrm{SO}(3)$; it is transitive on each sphere $\{\lvert\vec q'\rvert=r\}$ at fixed $q_t$, so the orbits on the cell are exactly the sets $\{q_t\}\times\{\lvert\vec q'\rvert=r\}$, and the orbit space is the half-plane $\{(q_t,r):r&gt;0,\ q_t^2\neq r^2\}$.</p>
+<p><em>Proof.</em> In the matrix model a unitary element is $e^{i\theta}(\cos\phi\,e_t+\sin\phi\,\vec n)$ with $\vec n\in S^2$; the central phase acts trivially by conjugation, and the rest acts as the rotation of the vector part induced by $\vec n$, the map being transitive on $S^2$. Conjugation fixes $e_t$ and hence the scalar part; its action on the vector part preserves $\lvert\vec q'\rvert$ and is a rotation, transitive on every sphere. A rotation fixes $q_t$ and the length $r=\lvert\vec q'\rvert$, so orbits are contained in the stated sets, and transitivity on the sphere gives equality; two points in different sets differ in $q_t$ or in $r$, neither of which the group changes.</p>
+<p><strong>Corollary (the unitary action and the trace-one section).</strong> On the trace-one hyperplane, the adjoint group rotates the ball and its boundary; the orbits are the spheres $\{\lvert\vec q'\rvert=r\}$ in the interior (mixed polarised states with fixed purity) and the sphere of pure states.</p>
+<p><em>Proof.</em> The scalar part $\frac12$ is fixed and the rotation group is transitive on spheres.</p>
+<h2 id="squaring-and-the-passage-to-the-material-sector">Squaring and the Passage to the Material Sector</h2>
+<p><strong>Proposition (the square).</strong> For $\tilde Q=q_te_t+i\vec q'$ on the cell,</p>
+<p>$$
+\tilde Q^2=\left(q_t^2+\lvert\vec q'\rvert^2\right)e_t+2iq_t\vec q',
+\qquad N(\tilde Q^2)=N(\tilde Q)^2&gt;0 .
+$$</p>
+<p>If $q_t\neq0$ the square lies in $\Sigma_{11}\cap\mathbb B_\Psi$ with coordinates $(q_t^2+\lvert\vec q'\rvert^2,\ 2q_t\vec q')$; if $q_t=0$ the square is $\lvert\vec q'\rvert^2e_t\in\Sigma_{10}\cap\mathbb B_\Psi$, on the half-line $q_t&gt;0$ of the real scalar line.</p>
+<p><em>Proof.</em> The square is $q_t^2e_t+2q_te_ti\vec q'+(i\vec q')^2=(q_t^2+\lvert\vec q'\rvert^2)e_t+2iq_t\vec q'$, because $(i\vec q')^2=+\lvert\vec q'\rvert^2e_t$. Multiplicativity gives $N(\tilde Q^2)=N^2&gt;0$; the vector part $2q_t\vec q'$ vanishes exactly when $q_t=0$, and then the scalar coordinate is $\lvert\vec q'\rvert^2&gt;0$.</p>
+<p><strong>Remark (the sign is lost).</strong> $N(\tilde Q^2)=N^2&gt;0$: the square of a negative regular element is positive regular, so the informational negative regular component is not closed under squaring; no negative regular element is the square of a regular element. The squares of the cell lie in the positive regular region and on the positive half of the scalar line.</p>
+<p><strong>Proposition (the exchange).</strong> The central $i$ sends the cell to the material cell: $J(q_te_t+i\vec q')=iq_te_t-\vec q'$, with material coordinates $(q'_t,\vec q)=(q_t,-\vec q')$; it satisfies $N(J\tilde Q)=-N(\tilde Q)$ and $B^2(J\tilde Q)=-B^2(\tilde Q)$. It sends the two positive definite components of the cell to the two negative regular sheets of the material cell (the component $q_t&gt;\lvert\vec q'\rvert$ to the sheet $q'_t&gt;\lvert\vec q\rvert$ and the component $q_t&lt;-\lvert\vec q'\rvert$ to $q'_t&lt;-\lvert\vec q\rvert$), and the negative regular component to the positive regular component of the material cell.</p>
+<p><em>Proof.</em> $i(q_te_t+i\vec q')=iq_te_t-\vec q'$; then $N=-q_t^2+\lvert\vec q'\rvert^2=-N(\tilde Q)$ and $B^2=-\lvert\vec q'\rvert^2$. The signs of $q_t$ and of $q'_t=q_t$ agree on the positive definite components, and the values of $|q_t|$ relative to $|\vec q'|$ interchange.</p>
+<h2 id="the-general-stratum-and-the-other-sector">The General Stratum and the Other Sector</h2>
+<p><strong>The general stratum.</strong> Over $\mathbb B$ the stratum $\Sigma_{11}$ is the apotent stratum, connected of complex dimension $4$, and the article <a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a> develops its descriptions, geometry, parametrisation, products and inverses and lists its real slices. This article is its restriction to the Hermitian real form; the sign of $N$ splits the complex stratum into three components here, with the positive regular region two-sheeted and the negative regular region connected.</p>
+<p><strong>The other sector.</strong> The material sector has the sign pattern opposite to this one: there the positive regular component is connected and the negative regular part has two sheets. The exchange $J$ reverses the sign of $N$ and carries the positive cone $C_+$ of this sector onto the cone $\{ip_0e_t+\vec p:p_0\ge\lvert\vec p\rvert,\ p_0\ge0\}$ of the material sector, whose boundary is the sheet $q'_t&gt;0$ of the material null cone. The positive cone itself exists in this sector only; $C_+\cap\mathbb B_\Phi=\{0\}$.</p>
+<h2 id="limits">Limits</h2>
+<p>The article is algebra, geometry and the positive cone on the real form $\mathbb B_\Psi$. It uses the state vocabulary of the informational lead — state, purity, pure, mixed, maximally mixed, Bloch vector — and defines none of it beyond citing the lead. It does not name an energy, a mass, a momentum, a frequency, a time or a dynamics, and it does not attach any of the physics readings to the cell: the reading of the negative regular component as the timelike branch, and of the interior of the ball as mixed and polarised states, is the content of the physics article and of the lead.</p>
+<h2 id="summary">Summary</h2>
+<p>The informational cell $\Sigma_{11}\cap\mathbb B_\Psi=\{\vec q'\neq0,\ q_t^2\neq\lvert\vec q'\rvert^2\}$ is the open dense complement of the null cone and the real scalar line in the sector, of real dimension $4$.</p>
+<ul>
+<li>Its three components are the two positive definite components $\{q_t&gt;\lvert\vec q'\rvert\}$, $\{q_t&lt;-\lvert\vec q'\rvert\}$ of the positive regular region and the connected negative regular region $\{\lvert q_t\rvert&lt;\lvert\vec q'\rvert\}$.</li>
+<li>The spectrum is $\{q_t+\lvert\vec q'\rvert,\ q_t-\lvert\vec q'\rvert\}$, real, distinct and non-zero; the element is apotent, invertible, and its eigenbasis consists of the rank-one Hermitian idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec q'/\lvert\vec q'\rvert)$ inside the sector.</li>
+<li>The section <em>Positive Regular and Negative Regular</em> states the sign split; the positive regular region contains the positive cone $C=\{q_t\ge\lvert\vec q'\rvert\}$, whose interior is the positive definite component and whose boundary is the sheet $q_t&gt;0$ of the cone plus the origin.</li>
+<li>On the trace-one hyperplane $q_t=\tfrac12$ one has $N=\frac14-\lvert\vec q'\rvert^2$: the interior of the ball is the mixed and polarised part of the state set, its sphere is the pure boundary, the exterior is negative regular with no state, and the centre $\frac12e_t$ is the maximally mixed state.</li>
+<li>The adjoint group is the unitary group acting through $\mathrm{SO}(3)$ on the vector part, transitive on the spheres at fixed $q_t$; the boundary is the cone union the scalar line and the closure is all of the sector; squaring gives $(q_t^2+\lvert\vec q'\rvert^2)e_t+2iq_t\vec q'$ with $N^2&gt;0$, and $J$ sends the cell to the material cell reversing the signs of $N$ and $B^2$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Psi$</td>
+<td>informational sector $\{q_te_t+i\vec q'\}$</td>
+</tr>
+<tr>
+<td>$\tilde Q=q_te_t+i\vec q'$</td>
+<td>informational element; physics writes $h_t,\vec h$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$q_t^2-\lvert\vec q'\rvert^2$</td>
+</tr>
+<tr>
+<td>$B^2$</td>
+<td>$-\lvert\vec q'\rvert^2$ on the sector</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>$q_t^2+\lvert\vec q'\rvert^2$</td>
+</tr>
+<tr>
+<td>$\eta_\pm$</td>
+<td>$q_t\pm\lvert\vec q'\rvert$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm}(\vec n)$</td>
+<td>$\frac12(e_t\pm i\vec n)$</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}$</td>
+<td>$2q_t$; the trace-one hyperplane is $q_t=\frac12$</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>positive cone $\{q_t\ge\lvert\vec q'\rvert\}$</td>
+</tr>
+<tr>
+<td>$J=L_{ie_t}$</td>
+<td>$X\mapsto iX$; $N\mapsto-N$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The informational lead: states, the positive cone and the strata of the state space.</li>
+<li><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. The sector article.</li>
+<li><a href="synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>. The comparison of the two sectors.</li>
+<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>. The same stratum over the whole algebra.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>. The two predicates and the partition.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>. The four potency classes.</li>
+<li><a href="../articles_physics/the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States</a>. The physics reading of the trace-one interior.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

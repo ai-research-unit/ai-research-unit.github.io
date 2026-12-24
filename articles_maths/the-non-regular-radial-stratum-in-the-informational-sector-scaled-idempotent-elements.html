@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Regular Radial Stratum in the Informational Sector: Scaled Idempotent Elements — Biquaternion Universe</title>
+  <meta name="description" content="The non-regular radial stratum of the informational sector is the punctured Hermitian cone:">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-regular-radial-stratum-in-the-informational-sector-scaled-idempotent-elements"><strong>The Non-Regular Radial Stratum in the Informational Sector: Scaled Idempotent Elements</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The non-regular radial stratum of the informational sector is the punctured Hermitian cone:</p>
+<p>$$
+\Sigma_{01}\cap\mathbb{B}_{\Psi}
+=\left\{q_t e_t+i\vec q'\ :\ q_t^2=\lvert\vec q'\rvert^2,\ \vec q'\neq0\right\}
+=\{q_t(e_t+i\vec n):\ q_t\in\mathbb R^\times,\ \vec n\in S^2\}.
+$$</p>
+<p>It is the set on which the regularity predicate $N=q_t^2-\lvert\vec q'\rvert^2$ vanishes and the radiality predicate $B^2=-\lvert\vec q'\rvert^2$ does not: a cone of real dimension $3$ with two sheets $q_t&gt;0$ and $q_t&lt;0$, each homeomorphic to $\mathbb R_{&gt;0}\times S^2$. The norm vanishes on the cone, $N=0$, so the cell is signless; the sign that separates the two sheets is the sign of $q_t$. The spectrum is $\{2q_t,0\}$: one root is zero and the element has rank one. The element is a scaled idempotent, $\tilde Q=2q_t\tilde\Pi_{\mathrm{id},+}(\vec n)$ with $\tilde\Pi_{\mathrm{id},+}(\vec n)=\frac12(e_t+i\vec n)$, and the shape lies in the sector. The sheet $q_t&gt;0$ is the boundary of the positive cone minus the origin, and its trace-one section $q_t=\tfrac12$ is the sphere of pure states, the boundary and the extreme points of the state ball.</p>
+<p>This article defines the cell, proves its sheet structure and its normal form, classifies the idempotents of the sector, computes the spectrum and the potency, states the absent sign, determines the boundary, the congruence action, the squaring map, the passage by $J$ and the limits. It is the mathematics introduction to the physics article <a href="../articles_physics/the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html">The Non-Regular Radial Stratum in the Informational Sector: Pure States</a>. The informational lead is <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>, the sector article is <a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>, and the stratum over the whole algebra is <a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two predicates and the four strata</td>
+<td><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a></td>
+</tr>
+<tr>
+<td>the stratum over the whole algebra</td>
+<td><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a></td>
+</tr>
+<tr>
+<td>the potency assignment and the rescaling scalar</td>
+<td><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a></td>
+</tr>
+<tr>
+<td>the idempotents of the algebra</td>
+<td><a href="the-two-idempotents-of-a-root-of-one.html">The Two Idempotents of a Root of One</a></td>
+</tr>
+<tr>
+<td>the states and the positive cone</td>
+<td><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a></td>
+</tr>
+<tr>
+<td>the sector and its forms</td>
+<td><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="conventions-and-the-cell">Conventions and the Cell</h2>
+<p>The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$ and central imaginary $i$; the Hermitian conjugation is ${}^{*}$. The informational sector is $\mathbb B_\Psi=\{q_te_t+i\vec q'\}$, with $N=q_t^2-\lvert\vec q'\rvert^2$ and $B^2=-\lvert\vec q'\rvert^2$; the physics series writes the coordinates $h_t,\vec h$. The stratum is $\Sigma_{01}=\{N=0,\ B^2\neq0\}$.</p>
+<p><strong>Proposition (the cell is the punctured cone).</strong> On $\mathbb B_\Psi$, $N=0$ with $B^2\neq0$ is the cone $q_t^2=\lvert\vec q'\rvert^2$ with the origin removed; it has real dimension $3$, and the two sheets $\{q_t=\lvert\vec q'\rvert\}$ and $\{q_t=-\lvert\vec q'\rvert\}$ are its two connected components.</p>
+<p><em>Proof.</em> $N=0$ is $q_t^2=\lvert\vec q'\rvert^2$; the origin is the only point with $\vec q'=0$, where $B^2=0$. On the cone $q_t=\pm\lvert\vec q'\rvert$ with $\vec q'\neq0$, giving the two displayed sheets; each is homeomorphic to $\mathbb R_{&gt;0}\times S^2$ through $(q_t,\vec q')\mapsto(\lvert\vec q'\rvert,\vec q'/\lvert\vec q'\rvert)$. The sheets meet only at the removed origin, so the cell has dimension $3$.</p>
+<h2 id="the-spectrum-the-potency-and-the-idempotents">The Spectrum, the Potency and the Idempotents</h2>
+<p><strong>Proposition (roots).</strong> For $\tilde Q=q_te_t+i\vec q'$ on the cell the characteristic polynomial is</p>
+<p>$$
+p_{\tilde Q}(\zeta)=\zeta\left(\zeta-2q_t\right),
+$$</p>
+<p>with the roots $\eta_+=2q_t$ and $\eta_-=0$. The roots are distinct, the product is $N=0$, and the element has rank one.</p>
+<p><em>Proof.</em> The roots are $q_t\pm\lvert\vec q'\rvert=q_t\pm q_t$, that is $2q_t$ and $0$; they are distinct because $q_t\neq0$. The zero root is simple, so the kernel is one-dimensional and the matrix has rank one.</p>
+<p><strong>Theorem (normal form: scaled idempotent).</strong> Every element of the cell is written, with $\vec n=\vec q'/q_t\in S^2$,</p>
+<p>$$
+\tilde Q=2q_t\,\tilde\Pi_{\mathrm{id},+}(\vec n),\qquad
+\tilde\Pi_{\mathrm{id},+}(\vec n)=\tfrac12(e_t+i\vec n),
+$$</p>
+<p>and $\tilde\Pi_{\mathrm{id},+}(\vec n)$ is a rank-one Hermitian idempotent in the sector with $\tilde\Pi_{\mathrm{id},+}\notin\{0,e_t\}$. The element is a scaled idempotent with coefficient $\alpha=2Q_t=2q_t$ and rescaling scalar $\alpha^{-1}=1/(2q_t)$.</p>
+<p><em>Proof.</em> $\tilde\Pi_{\mathrm{id},+}(\vec n)^2=\frac14(e_t+2i\vec n+(i\vec n)^2)=\frac14(e_t+2i\vec n+e_t)=\tilde\Pi_{\mathrm{id},+}(\vec n)$ since $(i\vec n)^2=e_t$; it is Hermitian since $(i\vec n)^*=i\vec n$; its scalar part is $\frac12$. And $2q_t\cdot\frac12(e_t+i\vec n)=q_te_t+i q_t\vec n=\tilde Q$ with $\vec q'=q_t\vec n$. The coefficient is $\alpha=2Q_t$ by <a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>.</p>
+<p><strong>Theorem (the idempotents of the sector).</strong> The idempotents of $\mathbb B_\Psi$ are exactly</p>
+<p>$$
+0,\qquad e_t,\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec n)=\tfrac12(e_t\pm i\vec n)\quad(\vec n\in S^2).
+$$</p>
+<p>The non-trivial idempotents are the rank-one Hermitian projectors $\tilde\Pi_{\mathrm{id},\pm}(\vec n)$; the cell $\Sigma_{01}\cap\mathbb B_\Psi$ is the union of their non-zero real multiples.</p>
+<p><em>Proof.</em> Write $\tilde Q=q_te_t+i\vec q'$ and $\tilde Q^2-\tilde Q=0$: the two equations are $q_t^2+\lvert\vec q'\rvert^2=q_t$ and $2q_t\vec q'=\vec q'$. From the second, either $\vec q'=0$, and then $q_t^2=q_t$ gives $q_t=0$ or $1$, or $q_t=\frac12$, and then $\lvert\vec q'\rvert^2=\frac14$ gives $\vec q'=\frac12\vec n$ with $\vec n\in S^2$, that is $\tilde Q=\frac12(e_t+i\vec n)=\tilde\Pi_{\mathrm{id},+}(\vec n)$; the sign of $\vec n$ covers $\tilde\Pi_{\mathrm{id},-}$. The idempotents $0$ and $e_t$ have no $\vec q'\neq0$ and so are off the cell; the cell is carried by the rank-one projectors, each with the real coefficient $2q_t\neq0$.</p>
+<p><strong>Remark (the sector and the shapes).</strong> The identities $\tilde\Pi_{\mathrm{id},+}(\vec n)^*=\tilde\Pi_{\mathrm{id},+}(\vec n)$ and the list above show that the shapes of the informational scaled idempotents lie in $\mathbb B_\Psi$ and the cell is their real multiple: here the shape and the element are in the same sector, in contrast with the material sector, where no non-zero idempotent exists and the shapes lie in $\mathbb B_\Psi$.</p>
+<h2 id="the-sign-signless">The Sign: Signless</h2>
+<p><strong>Theorem (the absent sign).</strong> On the cell $N=0$ identically, so the cell is signless: it is neither positive regular nor negative regular. The cell is the boundary of the two sign regions of the sector; the sheet $q_t&gt;0$ is the boundary of the positive cone $C$ minus the origin, and the sheet $q_t&lt;0$ is the boundary of the negative cone $-C=\{q_t\le-\lvert\vec q'\rvert\}$ minus the origin. The sign that separates the two sheets is the sign of $q_t$, and it is not a sign of the norm.</p>
+<p><em>Proof.</em> $N$ vanishes on $\{q_t^2=\lvert\vec q'\rvert^2\}$. Every point of the cone is a limit of $N&gt;0$ and of $N&lt;0$ points. The positive cone $C=\{q_t\ge\lvert\vec q'\rvert\}$ has boundary $\{q_t=\lvert\vec q'\rvert\}\cup\{0\}$; the negative cone $\{q_t\le-\lvert\vec q'\rvert\}$ has boundary $\{q_t=-\lvert\vec q'\rvert\}\cup\{0\}$.</p>
+<p><strong>Remark (the trace-one section of the cell).</strong> The hyperplane $\{2\,\mathrm{Sc}=1\}=\{q_t=\tfrac12\}$ cuts the sheet $q_t&gt;0$ in the set</p>
+<p>$$
+\left\{\tfrac12(e_t+i\vec n):\ \vec n\in S^2\right\},
+$$</p>
+<p>which is the sphere of pure states: the boundary of the state ball. On this section the coefficient is $2q_t=1$, so the element on the section is the rank-one Hermitian idempotent itself. The sheet $q_t&lt;0$ does not meet the trace-one hyperplane, and the coefficient of every state on the pure sphere is $1$.</p>
+<p><em>Proof.</em> $q_t=\frac12$ on the sheet $q_t&gt;0$ leaves $\vec q'=\frac12\vec n$; the state set is the ball $\{\lvert\vec q'\rvert\le\frac12\}$ and its boundary is the sphere; the coefficient $2q_t$ is $1$ there. On the negative sheet $q_t&lt;0$ while the trace-one hyperplane requires $q_t=\frac12&gt;0$.</p>
+<h2 id="boundary-and-closure">Boundary and Closure</h2>
+<p><strong>Proposition.</strong> In $\mathbb B_\Psi$ the cell has empty interior in the sector, its closure is the closed cone, and its boundary is the whole closed cone:</p>
+<p>$$
+\partial\left(\Sigma_{01}\cap\mathbb B_\Psi\right)
+=\overline{\Sigma_{01}\cap\mathbb B_\Psi}
+=\Sigma_{01}\cap\mathbb B_\Psi\cup\{0\}=\{N=0\}.
+$$</p>
+<p>The origin is the only point of the boundary that is not in the cell; it is the common limit of both sheets.</p>
+<p><em>Proof.</em> The cell has dimension $3$ in the four-dimensional sector, so it has empty interior; $\{N=0\}$ is closed and contains the cell, so it contains the closure; no point with $N\neq0$ is in the closure; the origin is a limit of the cell.</p>
+<p><strong>Remark (the two boundaries of a ball).</strong> The boundary of the cell is the closed cone, which is the union of the two sheets and the origin. Within the trace-one section the boundary of the cell is the sphere of pure states; the origin is not in the trace-one section, and the state ball meets the cone only on its boundary sphere.</p>
+<h2 id="the-congruence-group-on-the-cell">The Congruence Group on the Cell</h2>
+<p><strong>Proposition (the cone is preserved).</strong> For every $\tilde Q\in\mathbb B$, $N(\mathrm{Sd}_{\tilde Q}X)=\lvert N(\tilde Q)\rvert^2N(X)$; hence the congruence with invertible $\tilde Q$ carries the punctured cone $\{N=0\}$ onto itself and preserves the sector. The cell is preserved.</p>
+<p><em>Proof.</em> The norm identity; $\mathrm{Sd}_{\tilde Q}$ is bijective for $\tilde Q$ invertible, so non-zero elements stay non-zero.</p>
+<p><strong>Theorem (the action on the cell).</strong> Let $\tilde Q\in\mathbb B^\times$ and $X=2q_t\tilde\Pi_{\mathrm{id},+}(\vec n)$ on the cell. Then</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(X)=2q_t\,\tilde Q\tilde\Pi_{\mathrm{id},+}(\vec n)\tilde Q^*
+=2q_t\,c\,\tilde\Pi_{\mathrm{id},+}(\vec n')
+$$</p>
+<p>with $c&gt;0$ and $\vec n'\in S^2$. Each sheet is preserved; the group acts transitively on each sheet; the orbits on the cell are the two sheets, and the orbit invariant is the sheet, that is the sign of $q_t$.</p>
+<p><em>Proof.</em> On a rank-one projector $\tilde\Pi=vv^*$ with unit $v$, $\tilde Q\tilde\Pi\tilde Q^*=(\tilde Qv)(\tilde Qv)^*=c\,v'v'^*$ with $c=\lvert\tilde Qv\rvert^2&gt;0$ and $v'$ a unit vector; the product is a rank-one Hermitian projector $\tilde\Pi_{\mathrm{id},+}(\vec n')$ for a direction $\vec n'$. The positive factor $c$ leaves the sign of $q_t$ unchanged. The unitary subgroup acts as $\mathrm{SO}(3)$ on $S^2$, transitively; the dilations $\mathrm{Sd}_{\lambda e_t}$ multiply $X$ by $\lambda^2$, $\lambda&gt;0$, and move the coefficient through all positive values; hence each sheet is one orbit.</p>
+<p><strong>Remark (the positive cone).</strong> On the sheet $q_t&gt;0$ the cell is the boundary of the positive cone; on the trace-one section it is the sphere of pure states, and the unitary group acts on it transitively (rotations of the sphere). The invariance of the sheet is the statement that a congruence maps pure states to pure states and positive-sheet cone elements to positive-sheet cone elements.</p>
+<h2 id="squaring-and-the-passage-to-the-material-sector">Squaring and the Passage to the Material Sector</h2>
+<p><strong>Proposition (the square).</strong> For $\tilde Q=q_t(e_t+i\vec n)$ on the cell,</p>
+<p>$$
+\tilde Q^2=2q_t^2\left(e_t+i\vec n\right),
+$$</p>
+<p>which is on the sheet $q_t&gt;0$ of the informational cone with coefficient $2q_t^2$ and the same direction $\vec n$. The map is two-to-one from the two sheets onto the positive sheet: the two points $q_t(e_t+i\vec n)$ and $-q_t(e_t+i\vec n)$ have the same square, and the map $q_t\mapsto2q_t^2$ is two-to-one on $\mathbb R^\times$.</p>
+<p><em>Proof.</em> $\tilde Q^2=(q_t^2+\lvert\vec q'\rvert^2)e_t+2iq_t\vec q'=2q_t^2e_t+2iq_t^2\vec n=2q_t^2(e_t+i\vec n)$, using $\vec q'=q_t\vec n$ and $\lvert\vec q'\rvert^2=q_t^2$.</p>
+<p><strong>Proposition (the exchange).</strong> The central $i$ sends the cell to the material null cone: $J(q_t(e_t+i\vec n))=iq_te_t-q_t\vec n$, with material coordinates $(q'_t,\vec q)=(q_t,-q_t\vec n)$. It preserves the sign of the coefficient $\pm$ and reverses the direction: the sheet $q_t&gt;0$ goes to the material sheet $q'_t&gt;0$ with direction $-\vec n$, and the sheet $q_t&lt;0$ to the material sheet $q'_t&lt;0$ with direction $-\vec n$. It satisfies $N\mapsto-N$ and $B^2\mapsto-B^2$.</p>
+<p><em>Proof.</em> The coordinate action; $\lvert\vec q\rvert=\lvert q_t\rvert$ gives the cone; the direction of the material vector is $\vec q/q'_t=-q_t\vec n/q_t=-\vec n$.</p>
+<h2 id="the-general-stratum-and-the-other-sector">The General Stratum and the Other Sector</h2>
+<p><strong>The general stratum.</strong> Over $\mathbb B$ the stratum $\Sigma_{01}$ is the complex cone over the smooth conic with vertex the central line; the article <a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a> proves its descriptions, geometry, parametrisation and products and lists the real slices. This article is its restriction to the Hermitian sector: a double cone of real dimension $3$ with two sheets, on which the shape is an idempotent of the same sector.</p>
+<p><strong>The other sector.</strong> In the material sector the cell is the same punctured double cone in the imaginary coordinates, signless; there the idempotent shapes lie in $\mathbb B_\Psi$ and the material elements are their imaginary multiples. The exchange $J$ swaps the two cells, preserves the sheet sign in the coordinate, and reverses the direction.</p>
+<h2 id="limits">Limits</h2>
+<p>The article is algebra and geometry on the real form $\mathbb B_\Psi$. It uses the state vocabulary of the informational lead — state, pure, mixed, maximally mixed, Bloch vector — and defines none of it beyond citing the lead. It does not name an energy, a mass, a momentum, a frequency, a time or a dynamics. The reading of the positive sheet as the pure states is the reading of the lead and of the physics article.</p>
+<h2 id="summary">Summary</h2>
+<p>The informational cell $\Sigma_{01}\cap\mathbb B_\Psi=\{q_t(e_t+i\vec n):q_t\neq0,\ \vec n\in S^2\}$ is the punctured Hermitian cone: real dimension $3$, two sheets, signless.</p>
+<ul>
+<li>$N=0$ throughout; the sheet $q_t&gt;0$ is the boundary of the positive cone minus the origin, the sheet $q_t&lt;0$ the boundary of the negative cone; the sign of $q_t$ splits the sheets and is not a sign of $N$.</li>
+<li>The characteristic polynomial is $\zeta(\zeta-2q_t)$; the element has rank one, and it is a scaled idempotent, $\tilde Q=2q_t\tilde\Pi_{\mathrm{id},+}(\vec n)$, with coefficient $2q_t$ and rescaling scalar $1/(2q_t)$. The idempotents of the sector are $0$, $e_t$ and the rank-one projectors $\tilde\Pi_{\mathrm{id},\pm}(\vec n)$.</li>
+<li>On the trace-one hyperplane the positive sheet is the sphere of pure states, the boundary of the state ball, where the coefficient is $1$; the negative sheet meets no state.</li>
+<li>The boundary is the whole closed cone; the congruence group preserves the cell and each sheet and acts transitively on each sheet; squaring gives $2q_t^2(e_t+i\vec n)$ on the positive sheet, two-to-one; $J$ sends the cell to the material null cone preserving the sheet sign and reversing the direction.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Psi$</td>
+<td>informational sector $\{q_te_t+i\vec q'\}$</td>
+</tr>
+<tr>
+<td>$\tilde Q=q_t(e_t+i\vec n)$</td>
+<td>an element of the cell; physics writes $h_t$ for $q_t$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$q_t^2-\lvert\vec q'\rvert^2$; zero on the cell</td>
+</tr>
+<tr>
+<td>$B^2$</td>
+<td>$-\lvert\vec q'\rvert^2$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},+}(\vec n)$</td>
+<td>$\frac12(e_t+i\vec n)$, rank-one Hermitian idempotent</td>
+</tr>
+<tr>
+<td>$\eta_+,\eta_-$</td>
+<td>$2q_t,\ 0$</td>
+</tr>
+<tr>
+<td>$\alpha^{-1}$</td>
+<td>$1/(2q_t)$, the rescaling scalar</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}$</td>
+<td>$2q_t$; the trace-one hyperplane is $q_t=\tfrac12$</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>positive cone $\{q_t\ge\lvert\vec q'\rvert\}$</td>
+</tr>
+<tr>
+<td>$J=L_{ie_t}$</td>
+<td>$X\mapsto iX$; $N\mapsto-N$, $B^2\mapsto-B^2$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The informational lead: the states, the positive cone and the strata of the state space.</li>
+<li><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>. The sector article.</li>
+<li><a href="the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>. The same stratum over the whole algebra.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>. The two predicates and the partition.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>. The four potency classes and the rescaling scalar.</li>
+<li><a href="the-two-idempotents-of-a-root-of-one.html">The Two Idempotents of a Root of One</a>. The idempotents of the algebra.</li>
+<li><a href="../articles_physics/the-non-regular-radial-stratum-in-the-informational-sector-pure-states.html">The Non-Regular Radial Stratum in the Informational Sector: Pure States</a>. The physics reading of the positive sheet and the trace-one sphere.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements — Biquaternion Universe</title>
+  <meta name="description" content="The regular non-radial stratum of the material sector is the punctured imaginary scalar line">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements"><strong>The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The regular non-radial stratum of the material sector is the punctured imaginary scalar line</p>
+<p>$$
+\Sigma_{10}\cap\mathbb{B}_{\Phi}
+=\left\{i q'_t e_t+\vec q\ :\ \vec q=0,\ q'_t\neq0\right\}
+=\{i q'_t e_t:\ q'_t\in\mathbb{R}^{\times}\}.
+$$</p>
+<p>It is the set on which the radiality predicate $B^2=\lvert\vec q\rvert^2$ vanishes and the regularity predicate $N=-q'_t{}^2$ does not: a line of real dimension one with two components, the half-lines $q'_t&gt;0$ and $q'_t&lt;0$. The norm is $N=-q'_t{}^2&lt;0$ everywhere on the cell, so the cell is negative regular throughout; the sign that separates its two components is the sign of the coordinate $q'_t$, not a sign of $N$. The element is central and semisimple with the double eigenvalue $iq'_t$, and it is scaled unipotent: $iq'_te_t=(iq'_t)e_t$, with the rescaling scalar $1/(iq'_t)$ and the shape $e_t$, the identity of the algebra, which is unipotent and lies in the informational sector.</p>
+<p>This article defines the cell, proves that it is the line minus its origin, computes its spectrum, potency and inverse, states the absent sign, determines its boundary, the action of the congruence group on it, the squaring map, the passage by $J$ and the limits. It is the mathematics introduction to the physics article <a href="../articles_physics/the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html">The Regular Non-Radial Stratum in the Material Sector: Mass at Rest</a>. The sector lead is <a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>, the overview of the four cells is <a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>, and the stratum over the whole algebra is <a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two predicates and the four strata</td>
+<td><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a></td>
+</tr>
+<tr>
+<td>the stratum over the whole algebra</td>
+<td><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a></td>
+</tr>
+<tr>
+<td>the potency assignment and the rescaling scalar</td>
+<td><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a></td>
+</tr>
+<tr>
+<td>the sector and its forms</td>
+<td><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a></td>
+</tr>
+<tr>
+<td>the congruence group and the orbits</td>
+<td><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a></td>
+</tr>
+<tr>
+<td>the squaring map and the level sets of $N$</td>
+<td><a href="material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="conventions-and-the-cell">Conventions and the Cell</h2>
+<p>The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_k^2=-e_t$ and central imaginary $i$; the Hermitian conjugation is ${}^{*}$. The material sector is $\mathbb{B}_{\Phi}=\{iq'_te_t+\vec q:q'_t\in\mathbb R,\ \vec q\in\mathbb R^3\}$, with $N=-q'_t{}^2+\lvert\vec q\rvert^2$ and $B^2=\lvert\vec q\rvert^2$ on it. The physics series writes the same coordinates $p_0,\vec p$. The stratum is $\Sigma_{10}=\{N\neq0,\ B^2=0\}$, so</p>
+<p>$$
+\Sigma_{10}\cap\mathbb B_\Phi=\{\vec q=0,\ q'_t\neq0\}=\{iq'_te_t:q'_t\in\mathbb R^\times\}.
+$$</p>
+<p><strong>Proposition (the cell is the punctured line).</strong> On the material sector $B^2=\lvert\vec q\rvert^2$ vanishes only when $\vec q=0$; the cell is the imaginary scalar line $i\mathbb R e_t$ with the origin removed, of real dimension $1$, with the two components $\{q'_t&gt;0\}$ and $\{q'_t&lt;0\}$.</p>
+<p><em>Proof.</em> $B^2=\lvert\vec q\rvert^2\ge0$ with equality exactly at $\vec q=0$. Then $N=-q'_t{}^2\neq0$ is $q'_t\neq0$. The line minus the origin is $\mathbb R^\times e_t$ times $i$, and its two connected components are the two signs of $q'_t$.</p>
+<h2 id="the-spectrum-and-the-potency">The Spectrum and the Potency</h2>
+<p><strong>Proposition (the characteristic polynomial).</strong> For $\tilde Q=iq'_te_t$ the characteristic polynomial is</p>
+<p>$$
+p_{\tilde Q}(\zeta)=(\zeta-iq'_t)^2=\zeta^2-2iq'_t\zeta-q'_t{}^2,
+$$</p>
+<p>with the double root $\eta_+={\eta}_-=iq'_t$; the discriminant $-4B^2$ vanishes identically on the cell. The element is central and semisimple, with the minimal polynomial $\zeta-iq'_t$, not $(\zeta-iq'_t)^2$.</p>
+<p><em>Proof.</em> $Q_t=iq'_t$, $N=-q'_t{}^2$, and the characteristic polynomial is $\zeta^2-2Q_t\zeta+N=(\zeta-iq'_t)^2$. Since $\tilde Q-iq'_te_t=0$, the minimal polynomial is linear, so the element is diagonalisable and central: it commutes with every element of $\mathbb B$.</p>
+<p><strong>Proposition (inverse).</strong> On the cell</p>
+<p>$$
+\tilde Q^{-1}=-\frac{i}{q'_t}e_t,
+$$</p>
+<p>which again lies on the cell, on the opposite half-line.</p>
+<p><em>Proof.</em> $(iq'_te_t)(-iq'_t{}^{-1}e_t)=e_t$, and $\tilde Q^{-1}=\tilde Q^{\natural}/N(\tilde Q)$ with $\tilde Q^{\natural}=\tilde Q$ gives the same: $(iq'_te_t)/(-q'_t{}^2)=-i/q'_t\,e_t$.</p>
+<p><strong>Theorem (potency: scaled unipotent).</strong> Every element of the cell is scaled unipotent, with rescaling scalar $1/(iq'_t)$ and shape the identity $e_t$:</p>
+<p>$$
+iq'_te_t=(iq'_t)\,e_t,\qquad e_t^2=e_t,\qquad e_t-e_t=0 .
+$$</p>
+<p>Here $e_t$ is unipotent, $(e_t-e_t)^2=0$, and lies in $\mathbb B_\Psi$; the shape is not a point of the material sector. The element is not nilpotent, and it is a non-zero multiple of the identity, not of a non-trivial idempotent.</p>
+<p><em>Proof.</em> $e_t$ is the identity, so $e_t-e_t=0$ is the unipotent equation of <em>The Potencies of the Four Strata</em>, and $iq'_te_t=(iq'_t)e_t$ with the single non-zero rescaling scalar $\alpha^{-1}=1/(iq'_t)$. The spectrum $\{iq'_t,iq'_t\}$ is neither $\{0,0\}$ nor $\{1,0\}$, so the element is not nilpotent and not a multiple of a non-trivial idempotent. It is a non-zero multiple of the idempotent $e_t$ at the coefficient $-i/q'_t$, and the qualifier <em>non-trivial</em> of the idempotent shape is exactly what removes $e_t$ from the scaled idempotent class: the identity is counted where the sector puts it, in the scaled unipotent class.</p>
+<p><strong>Remark (the shape is in the other sector).</strong> $e_t$ satisfies $e_t^*=e_t$, so it lies in $\mathbb B_\Psi$ and not in $\mathbb B_\Phi$; the material sector carries no non-zero idempotent (proved in <a href="the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements</a>). The rescaling of a material element to its shape therefore crosses the sectors: a material scaled unipotent is an imaginary multiple of the identity of the informational sector.</p>
+<p><strong>Remark (no defective face in the sector).</strong> Over $\mathbb B$ the stratum $\Sigma_{10}$ has two parts: the scalar line $\{Q_te_t:Q_t\neq0\}$ and the defective part $\{Q_te_t+\vec Q_{\mathrm{nil}}:\ \vec Q_{\mathrm{nil}}\neq0,\ \vec Q_{\mathrm{nil}}^2=0\}$, a single Jordan block. On the material sector $B^2=\lvert\vec q\rvert^2$ vanishes only at $\vec q=0$, so the defective part does not meet the sector and the cell is exactly the scalar line of the complex stratum.</p>
+<h2 id="the-sign-negative-regular-only">The Sign: Negative Regular Only</h2>
+<p><strong>Theorem (the sign of the cell).</strong> The cell is sign-pure: for every element $N=-q'_t{}^2&lt;0$. The cell is entirely <strong>negative regular</strong>, and it contains no positive regular element. The sign of $q'_t$ separates the two half-lines of the cell; it is the sign of the coordinate and not the sign of the norm, and the two signs of $q'_t$ occur with the same sign of $N$.</p>
+<p><em>Proof.</em> $N(iq'_te_t)=-q'_t{}^2&lt;0$ for $q'_t\neq0$. The two components are $\{q'_t&gt;0\}$ and $\{q'_t&lt;0\}$, each with $N&lt;0$.</p>
+<p><strong>Remark (the norm has no sign on the algebra).</strong> On $\mathbb B$ the value of $N$ on the complex scalar line is $Q_t^2$, which takes every non-zero complex value; the sign is a property of the real material form. In the informational sector the scalar line is $\mathbb B_\Psi\cap\Sigma_{10}=\{q_te_t:q_t\neq0\}$, where $N=q_t^2&gt;0$ on the whole line, positive regular only. The exchange $J$ sends $iq'_te_t$ to $-q'_te_t$, the opposite half-line of the $q_t$ line, and reverses the sign of $N$.</p>
+<h2 id="boundary-and-closure">Boundary and Closure</h2>
+<p><strong>Proposition.</strong> In $\mathbb B_\Phi$ the cell has empty interior in the sector, its closure is the imaginary scalar line, and its boundary is the whole line:</p>
+<p>$$
+\partial\left(\Sigma_{10}\cap\mathbb B_\Phi\right)
+=\overline{\Sigma_{10}\cap\mathbb B_\Phi}
+=i\mathbb R e_t=\Sigma_{10}\cap\mathbb B_\Phi\cup\{0\}.
+$$</p>
+<p>The origin is the apex $\Sigma_{00}$ and the only point of the boundary that is not in the cell; it is the common limit of the two half-lines.</p>
+<p><em>Proof.</em> The line has dimension $1$ in the four-dimensional sector, so it has empty interior: every neighbourhood of a point of the cell meets points with $\vec q\neq0$. The line $i\mathbb R e_t$ is closed and contains the cell, so it contains the closure; no point with $\vec q\neq0$ is a limit point of the cell, since $\vec q$ is continuous and vanishes on the cell. The origin is a limit of $iq'_te_t$ as $q'_t\to0$.</p>
+<p><strong>Remark (the apex is the limit of the two half-lines).</strong> The two half-lines of the cell meet at $0$ in the closure only; the cell itself has the two components. The origin belongs to $\Sigma_{00}$, the only point where $N=0$ and $B^2=0$ together.</p>
+<h2 id="the-congruence-group-on-the-cell">The Congruence Group on the Cell</h2>
+<p><strong>Proposition (the congruence does not preserve the cell).</strong> For $\tilde Q\in\mathbb B$,</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(iq'_te_t)=\tilde Q(iq'_te_t)\tilde Q^*=iq'_t\,\tilde Q\tilde Q^*,
+$$</p>
+<p>which lies on the cell only when $\tilde Q\tilde Q^*$ is a real scalar. In particular:</p>
+<ul>
+<li>if $\tilde Q$ is unitary, $\tilde Q^*\tilde Q=e_t$ gives $\tilde Q\tilde Q^*=e_t$ and the line is fixed pointwise;</li>
+<li>for $\tilde Q\in G_1=\{\lvert N(\tilde Q)\rvert=1\}$, the element $\tilde Q\tilde Q^*$ is a positive definite Hermitian element of determinant $1$, and the orbit of $iq'_te_t$ is the whole timelike sheet at $N=-q'_t{}^2$ with the sign of $q'_t$: the sheet $\{q'_t&gt;|\vec q|\}$ at $N=-q'_t{}^2$ for $q'_t&gt;0$, and the sheet $\{q'_t&lt;-|\vec q|\}$ for $q'_t&lt;0$.</li>
+</ul>
+<p><em>Proof.</em> $\tilde Q\tilde Q^*$ is Hermitian: $(\tilde Q\tilde Q^*)^*=\tilde Q\tilde Q^*$. For $\tilde Q$ unitary it equals $e_t$. For $\tilde Q\in G_1$ the element $i\tilde Q\tilde Q^*$ lies in the material sector, has $N(i\tilde Q\tilde Q^*)=-N(\tilde Q\tilde Q^*)=-\lvert N(\tilde Q)\rvert^2=-1$, and $\tilde Q\tilde Q^*$ is positive definite in the matrix model, so $i\tilde Q\tilde Q^*$ has $q'_t&gt;0$ and lies on the sheet $\{q'_t&gt;\lvert\vec q\rvert\}$; conversely every point of that sheet with $N=-1$ is $i\tilde Q\tilde Q^*$ for a suitable $\tilde Q\in G_1$ (the polar decomposition of a positive definite element). Scaling by $q'_t$ gives the stated level sheet. For $q'_t&lt;0$ the overall sign carries the orbit to the other sheet.</p>
+<p><strong>Remark (what the congruence does preserve).</strong> The congruence preserves the sector and the sign of $N$ up to the positive factor $\lvert N(\tilde Q)\rvert^2$; the orbit of a cell element under $G$ meets the cell again only at the element itself and its negative (for unitary $\tilde Q$). The cell is not an orbit; it is the intersection of the level sets of $B^2=0$ with the sector, and the congruence moves $B^2$ off zero.</p>
+<h2 id="squaring-and-the-passage-to-the-informational-sector">Squaring and the Passage to the Informational Sector</h2>
+<p><strong>Proposition (the square).</strong> For $\tilde Q=iq'_te_t$ on the cell,</p>
+<p>$$
+\tilde Q^2=-q'_t{}^2e_t,\qquad N(\tilde Q^2)=q'_t{}^4&gt;0 .
+$$</p>
+<p>The square is an element of $\Sigma_{10}\cap\mathbb B_\Psi$ on the half-line $q_t&lt;0$ of the informational scalar line. The map $q'_t\mapsto-q'_t{}^2$ is two-to-one from the cell onto that half-line, with the two preimages $q'_t$ and $-q'_t$.</p>
+<p><em>Proof.</em> $(iq'_te_t)^2=-q'_t{}^2e_t$; its $q_t$ coordinate is $-q'_t{}^2&lt;0$, its vector part zero, and $N(-q'_t{}^2e_t)=q'_t{}^4&gt;0$. The values $q'_t$ and $-q'_t$ have the same square.</p>
+<p><strong>Proposition (the exchange).</strong> The central $i$ sends the cell to the informational scalar line: $J(iq'_te_t)=-q'_te_t$, with $q_t=-q'_t$; it satisfies $N\mapsto-N$ and $B^2\mapsto-B^2$, so it carries the two components $q'_t&gt;0$ and $q'_t&lt;0$ to the half-lines $q_t&lt;0$ and $q_t&gt;0$ of $\Sigma_{10}\cap\mathbb B_\Psi$, and negative regular to positive regular.</p>
+<p><em>Proof.</em> Direct from $i(iq'_te_t)=-q'_te_t$ and the sign rules $N(JX)=-N(X)$, $B^2(JX)=-B^2(X)$.</p>
+<p><strong>Remark (the passage is not an identification of shapes).</strong> The shape of an element of the material cell is $e_t\in\mathbb B_\Psi$: the shape is not carried by $J$ but is the image of the cell under $J$ itself, $J(iq'_te_t)=-q'_te_t$. The material cell is an imaginary line and the informational cell a real line; the two are exchanged by the central $i$, and the two shapes $e_t$ are one element.</p>
+<h2 id="the-general-stratum-and-the-other-sector">The General Stratum and the Other Sector</h2>
+<p><strong>The general stratum.</strong> Over $\mathbb B$, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$ is the scaled-unipotent stratum of <a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>: it contains the scalar line and the defective part with a single Jordan block, and its elements are the non-zero scalar multiples of the unipotent elements. The article over $\mathbb B$ proves the seven descriptions, the geometry of the cone over the conic, the parametrisation, the products and the inverses, and lists the real slices. This article is its restriction to the material sector, where the defective part vanishes and the stratum is the scalar line alone.</p>
+<p><strong>The other sector.</strong> In $\mathbb B_\Psi$ the cell is the real scalar line $\{q_te_t:q_t\neq0\}$, positive regular throughout; the material cell is its imaginary counterpart, negative regular throughout. The exchange $J$ reverses the sign of $N$ and carries each half-line to a half-line.</p>
+<h2 id="limits">Limits</h2>
+<p>The article is algebra on the real form $\mathbb B_\Phi$. It does not name the coordinate $q'_t$ an energy, a mass or a time, and it does not attach a state or a positive cone to the cell. The fact that the cell is negative regular throughout is the sign of the quadratic form $N$ on the real line; the reading of the line as a rest frame belongs to the physics article.</p>
+<h2 id="summary">Summary</h2>
+<p>The material cell $\Sigma_{10}\cap\mathbb B_\Phi=\{iq'_te_t:q'_t\neq0\}$ is the punctured imaginary scalar line: dimension $1$, two half-lines, sign-pure negative regular.</p>
+<ul>
+<li>$B^2=\lvert\vec q\rvert^2$ vanishes only at $\vec q=0$, so the cell is the line minus the origin; the characteristic polynomial is $(\zeta-iq'_t)^2$ with the double root $iq'_t$; the element is central and semisimple, with inverse $-iq'_t{}^{-1}e_t$ in the cell.</li>
+<li>The element is scaled unipotent, $iq'_te_t=(iq'_t)e_t$, with rescaling scalar $1/(iq'_t)$ and shape $e_t\in\mathbb B_\Psi$; the defective part of the complex stratum does not meet the sector.</li>
+<li>The sign section is an absence: $N=-q'_t{}^2&lt;0$ everywhere; the sign of $q'_t$ splits the two components and is not the sign of $N$.</li>
+<li>The boundary is the origin, the closure is the cell with the origin; the congruence fixes the line pointwise on the unitary subgroup and its $G_1$-orbit of a cell element is the level timelike sheet, not the cell; squaring gives $-q'_t{}^2e_t$ on the half-line $q_t&lt;0$ of the informational scalar line, two-to-one; $J$ sends the cell to the informational scalar line and reverses the signs of $N$ and $B^2$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Phi$</td>
+<td>material sector $\{iq'_te_t+\vec q\}$</td>
+</tr>
+<tr>
+<td>$\tilde Q=iq'_te_t$</td>
+<td>an element of the cell; physics writes $p_0$ for $q'_t$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$-q'_t{}^2$ on the cell</td>
+</tr>
+<tr>
+<td>$B^2$</td>
+<td>$\lvert\vec q\rvert^2$ on the sector; zero on the cell</td>
+</tr>
+<tr>
+<td>$\eta_+=\eta_-$</td>
+<td>$iq'_t$</td>
+</tr>
+<tr>
+<td>$\alpha^{-1}$</td>
+<td>$1/(iq'_t)$, the rescaling scalar; shape $e_t$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_{\tilde Q}$</td>
+<td>$X\mapsto\tilde QX\tilde Q^*$</td>
+</tr>
+<tr>
+<td>$J=L_{ie_t}$</td>
+<td>$X\mapsto iX$; $N\mapsto-N$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>. The sector lead.</li>
+<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>. The overview of the four cells.</li>
+<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>. The same stratum over the whole algebra.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>. The two predicates and the partition.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>. The four potency classes and the rescaling scalar.</li>
+<li><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>. The group action on the sector.</li>
+<li><a href="../articles_physics/the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest.html">The Regular Non-Radial Stratum in the Material Sector: Mass at Rest</a>. The physics reading of the line.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
