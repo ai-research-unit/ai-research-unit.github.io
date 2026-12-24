@@ -86,9 +86,9 @@
 <h2 id="the-cayley-transform">The Cayley Transform</h2>
 <p>If $-1\notin\sigma(u)$ for a unitary $u$, the Cayley transform
 $$
-X=i(u-1)(u+1)^{-1}\in A^{-}
+X=(u-1)(u+1)^{-1}\in A^{-}
 $$
-is skew-adjoint and $u=(1-iX)^{-1}(1+iX)$; the map is a bijection between the unitaries with $-1\notin\sigma(u)$ and the skew-adjoint elements. The condition $-1\in\sigma(u)$ is the obstruction (the unitary $-1$ itself is the limit).</p>
+is skew-adjoint and $u=(1+X)(1-X)^{-1}$; the map is a bijection between the unitaries with $-1\notin\sigma(u)$ and the skew-adjoint elements. The condition $-1\in\sigma(u)$ is the obstruction (the unitary $-1$ itself is the limit). With the factor $i$ included, $H=i(u-1)(u+1)^{-1}=iX$ is self-adjoint, hence in $A^{+}$, not in $A^{-}$.</p>
 <h2 id="one-parameter-groups-and-stones-theorem">One-Parameter Groups and Stone's Theorem</h2>
 <p>A strongly continuous one-parameter group of unitaries $t\mapsto u_t$ on a Hilbert space has the form $u_t=e^{itH}$ with $H$ self-adjoint (Stone's theorem). In the bounded case $H$ is a self-adjoint element of $A^{+}$ up to sign and $iH\in A^{-}$; the generator of $u_t$ is skew-adjoint. This is the analytic source of the exponential; the correspondence with $A^{-}$ holds for bounded generators with no domain caveat.</p>
 <h2 id="inner-actions">Inner Actions</h2>
@@ -96,7 +96,7 @@ is skew-adjoint and $u=(1-iX)^{-1}(1+iX)$; the map is a bijection between the un
 <h2 id="examples">Examples</h2>
 <ul>
 <li>$A=M_n(\mathbb C)$: $U(A)=U(n)$, $A^{-}=\mathfrak u(n)$.</li>
-<li>$A=M_n(\mathbb C)$ with trace zero: $\mathfrak{su}(n)$.</li>
+<li>$A=M_n(\mathbb C)$: the trace-zero part of $A^{-}=\mathfrak u(n)$ is $\mathfrak{su}(n)$, the Lie algebra of $SU(n)$; trace-zero matrices are not closed under multiplication, so this is a subspace of the sector, not the sector of another involution.</li>
 <li>$A=M_n(\mathbb R)$ with transpose: $U(A)=O(n)$, $A^{-}=\mathfrak{so}(n)$.</li>
 <li>$A=B(H)$: $U(A)$ the unitaries, $A^{-}$ the bounded skew-adjoint operators $\mathrm{Skew}(B(H))$.</li>
 <li>A von Neumann algebra: normal unitaries and the normal skew-adjoint part.</li>

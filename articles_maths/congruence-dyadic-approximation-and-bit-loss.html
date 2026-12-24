@@ -80,7 +80,7 @@
 <h2 id="packing">Packing</h2>
 <p><strong>Proposition (packing).</strong> A set of $m$ binary strings of length $q$ modulo $2^q$ can be encoded in $mq$ bits; the number of residue classes is $2^q$. If a target is specified only modulo $2^q$, the number of lifts to integers is infinite, but the first $q$ bits distinguish the residue classes. The congruence condition therefore costs $q$ bits per entry.</p>
 <h2 id="rounding-and-bit-loss">Rounding and bit loss</h2>
-<p><strong>Proposition (rounding and bit loss).</strong> Given a real number $x$, the nearest dyadic with denominator $2^b$ has error at most $2^{-b-1}$; to get error at most $2^{-p}$ one needs $b\ge p-1$ denominator bits. If one also imposes congruence modulo $2^q$ to a target $Z$, the admissible values lie in $(Z+2^q\mathbb Z)\cap2^{-b}\mathbb Z$, and the density of admissible points is reduced by $2^{-q}$. The entropy loss is the $\log_2$ of the number of allowed lifts.</p>
+<p><strong>Proposition (rounding and bit loss).</strong> Given a real number $x$, the nearest dyadic with denominator $2^b$ has error at most $2^{-b-1}$; to get error at most $2^{-p}$ one needs $b\ge p-1$ denominator bits. If one also imposes congruence modulo $2^q$ to a target $Z$, the admissible values lie in $(Z+2^q\mathbb Z)\cap2^{-b}\mathbb Z$, and the density of admissible points is reduced by $2^{-q}$. The entropy loss is the $\log_2$ of the number of excluded residue classes, namely $q$ bits per entry; the $\log_2$ of the number of allowed lifts is the bit count that remains.</p>
 <h2 id="the-congruence-fraction">The congruence fraction</h2>
 <p>Let $b$ be the denominator exponent and $q$ the congruence exponent. Then</p>
 <p>$$
@@ -88,7 +88,7 @@
 $$</p>
 <p>is the fraction of the total bit budget spent on the dyadic denominator (precision), while $q/(b+q)=1-\beta$ is the fraction carried by the congruence condition itself. As $b/q\to0$ the denominator cost disappears relative to the congruence cost, and as $q/b\to0$ the congruence cost disappears relative to the denominator cost.</p>
 <h2 id="summary">Summary</h2>
-<p>Integrality modulo $2^q$ imposes $q$ bits per entry, and rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits. The admissible lifts under both conditions have density $2^{-q}$ in the dyadic lattice, with entropy loss equal to $\log_2$ of the number of allowed lifts. The fraction $\beta=b/(b+q)$ records the share of the bit budget spent on the dyadic denominator; the congruence share is $q/(b+q)$.</p>
+<p>Integrality modulo $2^q$ imposes $q$ bits per entry, and rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits. The admissible lifts under both conditions have density $2^{-q}$ in the dyadic lattice, with entropy loss equal to $\log_2$ of the number of excluded residue classes, $q$ bits per entry. The fraction $\beta=b/(b+q)$ records the share of the bit budget spent on the dyadic denominator; the congruence share is $q/(b+q)$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>

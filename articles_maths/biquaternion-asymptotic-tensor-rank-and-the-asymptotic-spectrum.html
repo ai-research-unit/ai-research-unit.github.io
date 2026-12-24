@@ -186,18 +186,18 @@ such that:</p>
 </ol>
 <p><strong>Theorem (Strassen).</strong> For every tensor $T$,
 $$
-R_\infty(T)=\min_{\varphi\in\Delta}\varphi(T).
+R_\infty(T)=\max_{\varphi\in\Delta}\varphi(T).
 $$
-The minimum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a&gt;0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in <em>Biquaternion Spectral Points and the Restriction Order</em>.</p>
-<p><em>Proof sketch.</em> Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in <em>Biquaternion Spectral Points and the Restriction Order</em>; the finite-dimensional examples above are consistent with it.</p>
+The maximum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a&gt;0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in <em>Biquaternion Spectral Points and the Restriction Order</em>.</p>
+<p><em>Proof sketch.</em> Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the supremum; with the bound $\varphi(T)\le R_\infty(T)$ for every $\varphi$ this gives the identity. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in <em>Biquaternion Spectral Points and the Restriction Order</em>; the finite-dimensional examples above are consistent with it.</p>
 <p><strong>What the spectrum contains.</strong>
 - The flattening ranks $\operatorname{rank}_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
 - The <strong>entropy functionals</strong> built from the entropy of the reduced slices of a tensor, and the <strong>support functionals</strong>, are further spectral points; they are multiplicative and monotone.
-- The minimum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.</p>
+- The maximum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.</p>
 <h2 id="warnings-and-scope">Warnings and Scope</h2>
 <ol>
 <li><strong>Rank is not entropy.</strong> The flattening rank is a dimension count; the entropy of a reduced state is a different function. The spectral points relevant to the biquaternion information theory are not identified with the von Neumann entropy of a single state except in the pure bipartite case.</li>
-<li><strong>The asymptotic rank is not additive in general.</strong> It is submultiplicative and monotone, and the spectral theorem represents it as a minimum of multiplicative functions, not as an additive function of the whole tensor.</li>
+<li><strong>The asymptotic rank is not additive in general.</strong> It is submultiplicative and monotone, and the spectral theorem represents it as a maximum of multiplicative functions, not as an additive function of the whole tensor.</li>
 <li><strong>Border rank is not treated.</strong> The rank defined here is the exact rank; border rank and its asymptotic theory are a different invariant.</li>
 <li><strong>No equality with entanglement measures is asserted.</strong> The examples show that flattening ranks and asymptotic ranks are algebraic invariants; a claim that one of them equals an entropic quantity requires a separate theorem.</li>
 </ol>
@@ -249,7 +249,7 @@ The minimum is attained, and the spectrum is a compact Hausdorff space in the to
 <tr>
 <td>asymptotic spectrum</td>
 <td>monotone multiplicative normalized functions</td>
-<td>Strassen: $R_\infty=\min_\Delta\varphi$</td>
+<td>Strassen: $R_\infty=\max_\Delta\varphi$</td>
 </tr>
 </tbody>
 </table></div>
