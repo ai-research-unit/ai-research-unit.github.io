@@ -181,7 +181,7 @@ for all types, with the polynomial depending on $r$ and on the smallest positive
 
 ## Scope
 
-The type calculus is the classical type calculus for the outcome alphabet of a chosen projective measurement. For a diagonal state and a projection basis $\{e_a\}$ with probabilities $p_a=\tau(e_a\rho)$, the $n$-copy outcome distribution is $p^{\otimes n}$ and every formula above applies verbatim with $Q=p$. For a general state or a general POVM the outcomes are not obtained from a single diagonal state in a fixed basis; one must specify the measurement, and the type count is then the type count of that measured alphabet. It is not a theorem about the noncommuting state space itself.
+The type calculus is the classical type calculus for the outcome alphabet of a chosen projective measurement. For a diagonal state $\rho=\sum_a p_a e_a$ on a projection basis $\{e_a\}$ with $\tau(e_a)=1$ and probabilities $p_a=\tau(e_a\rho)$, the $n$-copy outcome distribution is $p^{\otimes n}$ and every formula above applies verbatim with $Q=p$. For a general state or a general POVM the outcomes are not obtained from a single diagonal state in a fixed basis; one must specify the measurement, and the type count is then the type count of that measured alphabet. It is not a theorem about the noncommuting state space itself.
 
 ## Summary
 

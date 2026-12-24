@@ -31,7 +31,7 @@ and it satisfies the $C^*$-identity
 $$
 \|T^*T\|=\|T\|^2 ,
 $$
-so $\mathcal{M}$ is a von Neumann algebra, hence a $C^*$-algebra, and the involution is isometric for the form, $\langle Tf,g\rangle=\langle f,T^*g\rangle$.
+so $\mathcal{M}$ is a von Neumann algebra, hence a $C^*$-algebra, and the involution is the adjoint for the form, $\langle Tf,g\rangle=\langle f,T^*g\rangle$.
 
 *Proof.* The identities are the standard properties of the Hilbert-space adjoint; the anti-multiplicativity reverses the order because $\langle STf,g\rangle=\langle Tf,S^*g\rangle=\langle f,T^*S^*g\rangle$; the isometry and the $C^*$-identity are the standard theorems; the closure under the adjoint is the definition of a von Neumann algebra, *Operator Algebras*, written.
 
@@ -92,7 +92,7 @@ is an involutive automorphism of the operator algebra commuting with the adjoint
 
 ## Failure of the Degenerate Cases
 
-The involution on the operator algebra degenerates in four configurations. First, the element involution and the operator involution coincide only on the multiplications; on the operators of the process that are not multiplications — the shift, the Markov operator, the transfer operators — the adjoint is a genuinely different operation, and assuming the agreement is the error the group contract forbids. Second, the representation by the multiplications is a $*$-representation because the state is a positive functional on the commutative algebra; for a non-commutative algebra with a non-tracial state the representation can fail to be a $*$-representation, and the agreement must be checked, not assumed. Third, the reversal automorphism exists as a unitary only when the reversal is measure-preserving; for a non-reversible process the reversal of the index is not implemented by a unitary, and the conjugation $U_rTU_r^{-1}$ is replaced by the adjoint of the transition operator. Fourth, the $C^*$-identity and the spectral theorem require the completeness of the Hilbert space, and they fail for an incomplete inner-product space; the operators of the process are bounded precisely when the multipliers are in $L^\infty$.
+The involution on the operator algebra degenerates in four configurations. First, the element involution and the operator involution coincide only on the multiplications; on the operators of the process that are not multiplications — the shift, the Markov operator, the transfer operators — the adjoint is a genuinely different operation, and assuming the agreement is the error the group contract forbids. Second, the representation by the multiplications is a $*$-representation because the state is a positive functional and the form is $\langle x,y\rangle=\digamma_{\mathrm{map}}(y^*x)$; for a non-commutative algebra with a different form the representation can fail to be a $*$-representation, and the agreement must be checked, not assumed. Third, the reversal automorphism exists as a unitary only when the reversal is measure-preserving; for a non-reversible process the reversal of the index is not implemented by a unitary, and the conjugation $U_rTU_r^{-1}$ is replaced by the adjoint of the transition operator. Fourth, the $C^*$-identity and the spectral theorem require the completeness of the Hilbert space, and they fail for an incomplete inner-product space; the operators of the process are bounded precisely when the multipliers are in $L^\infty$.
 
 ## Summary
 

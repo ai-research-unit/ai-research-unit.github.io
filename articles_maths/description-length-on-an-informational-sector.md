@@ -8,7 +8,7 @@ The entropy and relative-entropy conventions are those of [Entropy and Relative 
 
 ## Projective Outcomes and Binary Codes
 
-Let $\{e_a\}_{a=1}^r$ be a finite orthogonal family of projections in $A$ with $\sum_a e_a=1$, and let
+Let $\{e_a\}_{a=1}^r$ be a finite orthogonal family of projections in $A$ with $\sum_a e_a=1$ and $\tau(e_a)=1$ for every $a$, and let
 $$
 \rho=\sum_a p_a e_a
 $$

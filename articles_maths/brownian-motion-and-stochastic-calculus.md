@@ -11,7 +11,7 @@ The place of the article is fixed by four boundaries.
 
 - The **probability frame** is *Measure-Theoretic Probability* and *Independence and Conditional Expectation*, and the **martingale theory** — the maximal inequality, the convergence theorem, optional stopping and uniform integrability — is *Martingales*, used here without restatement. The **Markov chains and their generators** are *Markov Chains and Processes*, whose transition semigroups, generators and martingale problem are the discrete and the general framework that the Brownian motion instantiates.
 - The **analysis of Euclidean space** — the Laplace operator, the heat equation, the Fourier transform, the Sobolev spaces, the harmonic functions and the Dirichlet problem — is the subject of the analysis articles of Part III, in particular *Fourier Analysis on Euclidean Spaces* and *Partial Differential Equations*: the heat kernel is the Fourier transform of the Gaussian, the fundamental solution of the heat equation is the Brownian transition density, and the potential-theoretic statements are proved by the analytic theory and quoted here. The **harmonic analysis** — the Fourier transform, the Schwartz space, the semigroups defined by multipliers — is that of *Fourier Analysis on Euclidean Spaces* and of *Harmonic Analysis on Groups*, and the **ergodic theory** of the shifts and the flows is *Ergodic Theory*.
-- The **random walks on groups** and the **invariance principle for a random walk on a group** are; the **ergodic-theoretic aspects** of the Brownian flow are; and the **per-system analysis of a single number system** is Part V's. This article does not re-derive the Euclidean analysis it uses.
+- The **random walks on groups** are *Random Walks on Groups*, where the **invariance principle for a random walk on a group** is treated; the **ergodic-theoretic aspects** of the Brownian flow are *Ergodic Theory*; and the **per-system analysis of a single number system** is Part V's. This article does not re-derive the Euclidean analysis it uses.
 
 Throughout, $(\Omega,\mathcal{F},\{\mathcal{F}_t\}_{t\geq0},\mathbb{P})$ is a filtered probability space satisfying the usual conditions — the filtration is right-continuous and complete — and $B = \{B_t\}_{t\geq0}$ is a **standard Brownian motion** in $\mathbb{R}^d$: $B_0 = 0$ a.s., the increments $B_{t_1}-B_{t_0}, \dots, B_{t_n}-B_{t_{n-1}}$ over disjoint intervals are independent and centred Gaussian with covariances $(t_i - t_{i-1})I_d$, and $t\mapsto B_t$ is continuous a.s. The one-dimensional case is written $B_t$ without decoration, $\langle M\rangle_t$ denotes the predictable quadratic variation of a continuous local martingale, and $\Delta = \sum_{i=1}^d\partial^2/\partial x_i^2$ is the Laplacian, with the convention that the Brownian generator is $\frac12\Delta$.
 
@@ -181,7 +181,7 @@ and let $\zeta$ be a square-integrable initial condition independent of the Brow
 **Theorem.** Under the hypotheses of the existence theorem the solution is a **Markov process** with transition kernel $\mathbb{P}(X_{t+s}\in B \mid X_t = x) = \mathbb{P}(X_s^{(x)}\in B)$, and it is a **strong Markov process**: the post-$\tau$ process is a fresh solution started at $X_\tau$ after a stopping time $\tau$. Its generator is the second-order operator
 
 $$
-L = b(x)\cdot\nabla + \frac{1}{2}\sum_{\mu,j}(\sigma\sigma^\top)_{ij}(x)\,\partial^2/\partial x_i\partial x_j,
+L = b(x)\cdot\nabla + \frac{1}{2}\sum_{i,j}(\sigma\sigma^\top)_{ij}(x)\,\partial^2/\partial x_i\partial x_j,
 $$
 
 in the sense that $f(X_t) - f(X_0) - \int_0^tLf(X_s)\,ds$ is a local martingale, which is the martingale problem of *Markov Chains and Processes* for the diffusion $X$.
@@ -232,7 +232,7 @@ Girsanov's theorem is the change of measure that removes a drift from a diffusio
 
 ### The Feynman–Kac Formula
 
-**Theorem (Feynman–Kac).** Let $V : \mathbb{R}^d\to\mathbb{R}$ be bounded and continuous from below, let $f$ be bounded and continuous, and define
+**Theorem (Feynman–Kac).** Let $V : \mathbb{R}^d\to\mathbb{R}$ be continuous and bounded below, let $f$ be bounded and continuous, and define
 
 $$
 \boxed{\;u(t,x) = \mathbb{E}^x\!\left[\exp\!\left(-\int_0^tV(B_s)\,ds\right)f(B_t)\right]\;}.

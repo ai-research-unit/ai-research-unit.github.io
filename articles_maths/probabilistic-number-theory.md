@@ -90,15 +90,15 @@ $$
 
 The inequality is the variance estimate of the subject: it says that the second moment of an additive function about its mean is controlled by the sum of the variances of the prime contributions, and it is the arithmetic form of the law of large numbers. Applied to $f = \omega$, it gives $\sum_{n\leq N}(\omega(n)-\log\log N)^2 = O(N\log\log N)$, which is the concentration behind the Hardy–Ramanujan theorem; applied to $f(n) = \sum_{p\mid n}f(p)$ for a general additive $f$, it reduces the problem of the distribution of $f$ to the distribution of the model sum $\sum_pf(p)X_p$, which is a sum of independent variables and falls under the Lindeberg–Feller criterion.
 
-**Theorem (Erdős–Wintner).** A real additive function $f$ has a limiting distribution — that is, the distributions of $f(n)$ for $n$ uniform on $\{1,\dots,N\}$ converge weakly as $N\to\infty$ — if and only if the two series
+**Theorem (Erdős–Wintner).** A real additive function $f$ has a limiting distribution — that is, the distributions of $f(n)$ for $n$ uniform on $\{1,\dots,N\}$ converge weakly as $N\to\infty$ — if and only if the following three series converge:
 
 $$
-\sum_{\substack{p\\|f(p)|\leq1}}\frac{|f(p)|}{p}, \qquad \sum_{\substack{p\\|f(p)|>1}}\frac{f(p)^2}{p}
+\sum_{\substack{p\\|f(p)|\leq1}}\frac{f(p)}{p}, \qquad \sum_{\substack{p\\|f(p)|\leq1}}\frac{f(p)^2}{p}, \qquad \sum_{\substack{p\\|f(p)|>1}}\frac{1}{p},
 $$
 
-converge, with the contribution of the prime powers also convergent.
+with the contribution of the prime powers also convergent.
 
-The criterion is the arithmetic form of the three-series theorem: the small values $|f(p)|\leq1$ must be summable in the mean, and the large ones must be square-summable with the weight $1/p$, which is exactly the condition for the model sum of independent variables to converge. When the criterion holds the limiting distribution is the law of the convergent sum, and when it fails no limiting distribution exists; the theorem reduces the classification of the additive functions to the summability of a series over the primes.
+The criterion is the arithmetic form of the three-series theorem: the small values $|f(p)|\leq1$ must have convergent mean series $\sum f(p)/p$ and convergent square series $\sum f(p)^2/p$, while the large ones must be summable with the weight $1/p$, which is exactly the condition for the model sum of independent variables to converge. When the criterion holds the limiting distribution is the law of the convergent sum, and when it fails no limiting distribution exists; the theorem reduces the classification of the additive functions to the summability of a series over the primes.
 
 ## The Distribution of the Values
 
@@ -125,7 +125,7 @@ and the same asymptotic formula, with a further factor $1 + o(1)$, holds for $\o
 The formula is the local form of the Erdős–Kac theorem, and it is the arithmetic form of the Poisson approximation of the model: the Prime Number Theorem gives the case $k=1$, and the sum of the formula over all $k$ in the range reproduces the fact that most integers have their normal number of prime factors. Summing over $k \leq \theta\log\log N$ and using Stirling's formula for the dominant term gives, for fixed $0 < \theta < 1$,
 
 $$
-\#\{n\leq N : \omega(n)\leq\theta\log\log N\} = N(\log N)^{-2+\theta(1+\log(1/\theta))+o(1)} \quad (\log\log N\to\infty),
+\#\{n\leq N : \omega(n)\leq\theta\log\log N\} = N(\log N)^{-1+\theta-\theta\log\theta+o(1)} \quad (\log\log N\to\infty),
 $$
 
 and summing over $k \geq (1+\theta)\log\log N$ gives the corresponding upper tail; both are powers of $\log N$.
@@ -136,10 +136,10 @@ $$
 \#\{n\leq N : \omega(n)\geq(1+\theta)\log\log N\} = N(\log N)^{-I(\theta)+o(1)},
 $$
 
-and for fixed $0<\digamma_{\mathrm{map}}<1$ the Sathe–Selberg sum over $k\leq\digamma_{\mathrm{map}}\log\log N$ gives
+and for fixed $0<\theta<1$ the Sathe–Selberg sum over $k\leq\theta\log\log N$ gives
 
 $$
-\#\{n\leq N : \omega(n)\leq\digamma_{\mathrm{map}}\log\log N\} = N(\log N)^{-2+\digamma_{\mathrm{map}}-\digamma_{\mathrm{map}}\log\digamma_{\mathrm{map}}+o(1)}.
+\#\{n\leq N : \omega(n)\leq\theta\log\log N\} = N(\log N)^{-1+\theta-\theta\log\theta+o(1)}.
 $$
 
 In particular the deviations decay only like powers of $\log N$ — far slower than exponentially in $N$ — which is why the exceptional sets of the arithmetic statements, the integers with very few or very many prime factors, are large in the logarithmic scale though their density tends to zero.
@@ -200,7 +200,7 @@ The theorem is the multiplicative counterpart of the Erdős–Kac theorem and it
 
 ## Summary
 
-Probabilistic number theory reads the arithmetic functions statistically, and its central observation is that the indicators of divisibility by the primes behave, in the relevant range, like independent random variables with probabilities $1/p$. The Kubilius model makes this precise: the fundamental lemma shows that the divisibility patterns modulo a set of primes with product much smaller than $N$ are equidistributed, so the model sum reproduces the arithmetic sums with a vanishing relative error. The mean and the variance of $\omega(n)$ are both $\log\log n$ by the Mertens theorem, so $\log\log n$ is the normal order of $\omega$ (Hardy–Ramanujan) and the normalised difference is asymptotically Gaussian (Erdős–Kac); the Turán–Kubilius inequality is the second moment estimate behind both, and the Erdős–Wintner criterion classifies the additive functions with a limiting distribution by the summability of two series over the primes.
+Probabilistic number theory reads the arithmetic functions statistically, and its central observation is that the indicators of divisibility by the primes behave, in the relevant range, like independent random variables with probabilities $1/p$. The Kubilius model makes this precise: the fundamental lemma shows that the divisibility patterns modulo a set of primes with product much smaller than $N$ are equidistributed, so the model sum reproduces the arithmetic sums with a vanishing relative error. The mean and the variance of $\omega(n)$ are both $\log\log n$ by the Mertens theorem, so $\log\log n$ is the normal order of $\omega$ (Hardy–Ramanujan) and the normalised difference is asymptotically Gaussian (Erdős–Kac); the Turán–Kubilius inequality is the second moment estimate behind both, and the Erdős–Wintner criterion classifies the additive functions with a limiting distribution by the convergence of three series over the primes.
 
 The distribution theory extends from $\omega$ to the local limit theorems, to the large deviations, to the divisor function — whose logarithm is lognormal with normal order $(\ln2)\log\log N$ — and to the values of the Riemann zeta function on the critical line, where Selberg's central limit theorem is the analogue of the Erdős–Kac theorem for the Dirichlet polynomial. The probabilistic models of the primes — the Cramér model, with the independent indicators of density $1/\log n$, and the Hardy–Littlewood conjectures, with the singular series as the arithmetic correction — give the quantitative predictions for the prime patterns, and their limitations are the parity obstruction of the sieve methods and the failure for the fine local statistics. The method that supplies the technique is *The Probabilistic Method*; the group-theoretic counterpart of the model, the random walk on the multiplicative monoid and on a group, is *Random Walks on Groups*.
 
@@ -217,7 +217,7 @@ The distribution theory extends from $\omega$ to the local limit theorems, to th
 | Erdős–Kac | $(\omega(n)-\log\log N)/\sqrt{\log\log N}\Rightarrow N(0,1)$ |
 | $A_N=\sum_{p\le N}f(p)/p$ | mean of the model |
 | Turán–Kubilius | $\sum_{n\le N}\lvert f(n)-A_N\rvert^2\le CN\sum_{p\le N}\lvert f(p)\rvert^2/p$ |
-| Erdős–Wintner | limiting distribution iff $\sum_{\lvert f(p)\rvert\le1}\lvert f(p)\rvert/p$ and $\sum_{\lvert f(p)\rvert>1}f(p)^2/p$ converge |
+| Erdős–Wintner | limiting distribution iff $\sum_{\lvert f(p)\rvert\le1}f(p)/p$, $\sum_{\lvert f(p)\rvert\le1}f(p)^2/p$ and $\sum_{\lvert f(p)\rvert>1}1/p$ converge |
 | $v(N)$, local limit | model variance; Gaussian density after smoothing |
 | Cramér model | independent indicators of density $1/\log n$ |
 | $\mathrm{S}(\mathcal{H})$ | singular series of the pattern $\mathcal{H}$ |

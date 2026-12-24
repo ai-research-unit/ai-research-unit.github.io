@@ -41,7 +41,7 @@ The split-quaternion algebra $\mathbb H_{\mathrm{spl}}\cong M_2(\mathbb R)$ with
 
 - [Split-Quaternion Algebra](split-quaternion-algebra.html). The algebra and its matrix model.
 - [Split-Quaternion Involution Lattice](split-quaternion-involution-lattice.html). The three involutions and the positive one.
-- [The Split-Quaternion Material Sector](the-split-quaternion-material-sector.html). The complementary sector $\mathfrak{sl}_2(\mathbb R)$.
+- [The Split-Quaternion Material Sector](the-split-quaternion-material-sector.html). The material sector for the symplectic involution, $\mathfrak{sl}_2(\mathbb R)$; under the positive involution used here the anti-fixed space is $\operatorname{span}\{\vec e_z\}$ of dimension one.
 - [The Informational Sector of the Quaternions](the-informational-sector-of-the-quaternions.html). The division-algebra companion.
 - [The Informational Sector of the Matrix Algebras](the-informational-sector-of-the-matrix-algebras.html). The matrix family, including $M_2(\mathbb R)$.
 - [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The complexification.

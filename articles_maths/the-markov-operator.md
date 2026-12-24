@@ -137,9 +137,9 @@ so the chain mixes at the geometric rate of the spectral gap.
 
 ## Worked Examples
 
-**Example (a two-state chain).** Let $E=\{0,1\}$ and $P=\begin{pmatrix}1-a&a\\b&1-b\end{pmatrix}$ with $a,b\in(0,1)$. The invariant measure is $\pi=(b/(a+b),\,a/(a+b))$, the eigenvalues are $1$ and $1-a-b$, and the spectral gap is $a+b$. For $a=b=1$ the chain is the deterministic flip, with eigenvalues $1$ and $-1$; it is periodic and its gap is $0$, which is the degenerate case excluded by aperiodicity.
+**Example (a two-state chain).** Let $E=\{0,1\}$ and $P=\begin{pmatrix}1-a&a\\b&1-b\end{pmatrix}$ with $a,b\in(0,1]$. The invariant measure is $\pi=(b/(a+b),\,a/(a+b))$, the eigenvalues are $1$ and $1-a-b$, and the spectral gap is $1-|1-a-b|$, equal to $a+b$ when $a+b\le1$. For $a=b=1$ the chain is the deterministic flip, with eigenvalues $1$ and $-1$; it is periodic and its gap is $0$, which is the degenerate case excluded by aperiodicity.
 
-**Example (the random walk on a finite cycle).** Let $E=\mathbb Z_n$ and $p(x,x\pm1)=\frac12$. The operator is $Pf(x)=\frac12(f(x+1)+f(x-1))$, with the characters $\exp(2\pi ikx/n)$ as eigenfunctions and eigenvalues $\cos(2\pi k/n)$; the invariant measure is uniform and the spectral gap is $1-\cos(2\pi/n)$. This is the finite model of the Laplacian on the circle, whose spectral theory is that of the heat semigroup in *The Transition Operator*, next in this category.
+**Example (the random walk on a finite cycle).** Let $E=\mathbb Z_n$ and $p(x,x\pm1)=\frac12$. The operator is $Pf(x)=\frac12(f(x+1)+f(x-1))$, with the characters $\exp(2\pi ikx/n)$ as eigenfunctions and eigenvalues $\cos(2\pi k/n)$; the invariant measure is uniform and the spectral gap is $1-\max_{1\le k\le n-1}|\cos(2\pi k/n)|$, equal to $1-\cos(\pi/n)$ for odd $n$ and to $0$ for even $n$ (the periodic case). This is the finite model of the Laplacian on the circle, whose spectral theory is that of the heat semigroup in *The Transition Operator*, next in this category.
 
 **Example (the independent chain).** Let $p(x,\cdot)=\pi$ for a fixed probability $\pi$, independently of $x$. Then $Pf(x)=\int f\,d\pi$, the operator is the rank-one projection $\mathsf{E}$ onto the constants, $P^2=P$, and the chain is ergodic and mixes in one step; every bounded harmonic function is constant because the kernel has one-dimensional range.
 

@@ -89,7 +89,7 @@ $$
 
 *Proof.* This is Sanov's theorem applied to the finite alphabet of outcomes.
 
-**Proposition (projective case and relative entropy).** Suppose $\{e_a\}$ is a finite orthogonal family of projections in $A$ with $\sum_a e_a=1$, let
+**Proposition (projective case and relative entropy).** Suppose $\{e_a\}$ is a finite orthogonal family of projections in $A$ with $\sum_a e_a=1$ and $\tau(e_a)=1$ for every $a$, let
 $$
 \rho=\sum_a p_a e_a,\qquad p_a=\tau(e_a\rho),
 $$

@@ -205,7 +205,7 @@ The filtration is the mathematical encoding of the information available at time
 
 **Definition.** An adapted integrable process $\{X_n\}$ is a **martingale** if $\mathbb{E}[X_{n+1} \mid \mathcal{F}_n] = X_n$ a.s. for every $n$; a **submartingale** if $\mathbb{E}[X_{n+1} \mid \mathcal{F}_n] \geq X_n$ a.s.; and a **supermartingale** if the inequality reverses. The definitions extend to continuous time with an increasing family $\{\mathcal{F}_t\}_{t\geq0}$.
 
-The **optional stopping** theorem, the **maximal inequalities**, the **Doob decomposition** and the **martingale convergence theorem** are the content, where the filtration theory is developed in full. The present article has supplied the conditional expectation and the filtration; the martingale theory is the systematic exploitation of the tower property, and its continuous-time form lies outside this article.
+The **optional stopping** theorem, the **maximal inequalities**, the **Doob decomposition** and the **martingale convergence theorem** are the content of *Martingales*, where the filtration theory is developed in full. The present article has supplied the conditional expectation and the filtration; the martingale theory is the systematic exploitation of the tower property, and its continuous-time form lies outside this article.
 
 ## Summary
 

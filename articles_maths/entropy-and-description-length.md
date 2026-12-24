@@ -72,7 +72,7 @@ Prefix codes obey the Kraft inequality; the optimal expected length of a prefix 
 | Kraft | $\sum_{\imath}2^{-\ell_{\imath}}\le1$ |
 | $L(x^n,\tau)$ | Two-part description length |
 | NML | Normalised maximum likelihood |
-| $R_n$ | Minimax redundancy |
+| $\log_2 S$ | Minimax redundancy; $S$ the Shtarkov sum |
 | $K_U(x)$ | Kolmogorov complexity |
 | $U$ | Universal prefix-free machine |
 

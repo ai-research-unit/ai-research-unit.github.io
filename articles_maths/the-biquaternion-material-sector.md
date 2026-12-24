@@ -112,7 +112,6 @@ For $\mathbb B$ with Hermitian conjugation, $A^{+}=\mathbb B_\Psi$ and $A^{-}=\m
 
 ## Further Reading
 - [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The complementary informational sector.
-- [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The complementary sector.
 - [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
 
 - [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html). The four forms on $\mathbb B$.

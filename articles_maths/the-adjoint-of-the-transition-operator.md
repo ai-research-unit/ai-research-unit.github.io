@@ -68,11 +68,11 @@ equivalently if and only if the kernels satisfy the detailed balance $\pi(dx)p_t
 
 **Theorem (the generator).** Let $L$ be the generator of $P_t$ on its domain. Then the generator of the adjoint semigroup $P_t^{*}$ is
 $$
-L^{*}=L^* ,
+L^{\mathrm{rev}}=L^* ,
 $$
 the adjoint of $L$ with respect to the form $\langle\cdot,\cdot\rangle_\pi$, with domain the adjoint domain. The process is reversible exactly when $L^*=L$, that is when $L$ is self-adjoint on $L^2(\pi)$.
 
-*Proof.* Differentiating $P_t^{*}$ at $t=0$ gives $L^{*}=(\lim(P_t-I)/t)^*$, the adjoint of the limit being the limit of the adjoints on the common domain; the reversibility criterion $P_t^{*}=P_t$ for all $t$ is the equality of the generators $L^*=L$ and conversely, since a semigroup is determined by its generator.
+*Proof.* Differentiating $P_t^{*}$ at $t=0$ gives $L^{\mathrm{rev}}=(\lim(P_t-I)/t)^*$, the adjoint of the limit being the limit of the adjoints on the common domain; the reversibility criterion $P_t^{*}=P_t$ for all $t$ is the equality of the generators $L^{\mathrm{rev}}=L^*=L$ and conversely, since a semigroup is determined by its generator.
 
 ### The Dirichlet form
 
@@ -94,9 +94,9 @@ so the spectrum of the adjoint is the conjugate of the spectrum of the original,
 
 *Proof.* The powers identity is the general adjoint identity; the spectral identities are the standard statements that the adjoint has the conjugated spectrum, applied to $P_t$ and to $L$, *Banach and Hilbert Spaces*, written.
 
-**Theorem (the contraction and the constants).** Each $P_t$ and each $P_t^{*}$ is a contraction of $L^2(\pi)$, $\|P_t\|_{L^2(\pi)}\le1$, fixes the constants, and its self-adjointness holds at one time $t_0>0$ if and only if it holds at all times.
+**Theorem (the contraction and the constants).** Each $P_t$ and each $P_t^{*}$ is a contraction of $L^2(\pi)$, $\|P_t\|_{L^2(\pi)}\le1$, fixes the constants, and the semigroup is self-adjoint for every $t>0$ exactly when its generator is self-adjoint. Self-adjointness at a single time $t_0>0$ is not sufficient: the directed cycle at a half-period has $P_{t_0}$ self-adjoint while $P_t$ is not.
 
-*Proof.* The contraction property is the Jensen inequality for the conditional expectation; the constants are fixed because the kernels are Markov; the equivalence of the self-adjointness at one time and at all times is the semigroup property, since $P_t=P_{t/n}^n$ and the adjoint of a power is the power of the adjoint.
+*Proof.* The contraction property is the Jensen inequality for the conditional expectation; the constants are fixed because the kernels are Markov; the generator criterion is the differentiation of the semigroup at the origin, $L=\lim_{t\to0}(P_t-I)/t$, together with the fact that $P_t=\exp(tL)$ is self-adjoint for all $t$ when $L$ is self-adjoint, while the directed cycle at a half-period shows that self-adjointness at one time does not propagate.
 
 ## Worked Examples
 
@@ -130,7 +130,7 @@ and the family $\{P_t^{*}\}=\{P_t^{*}\}$ is again a commutative transition semig
 | $P_t^{*}$ | the adjoint, the reversed semigroup |
 | $p_t^{*}(x,dy)=\pi(dy)p_t(y,dx)/\pi(dx)$ | the reversed kernel |
 | $P_t^{*}=P_t\iff$ detailed balance | reversibility |
-| $L$, $L^{*}=L^*$ | the generator and its adjoint |
+| $L$, $L^{\mathrm{rev}}=L^*$ | the generator and the generator of the adjoint semigroup |
 | $\mathcal{E}(f,g)=-\langle Lf,g\rangle_\pi$ | the Dirichlet form |
 | $\operatorname{spec}(P_t^{*})=\overline{\operatorname{spec}(P_t)}$ | the conjugated spectrum |
 

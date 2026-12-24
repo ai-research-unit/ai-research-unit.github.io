@@ -55,7 +55,7 @@ The parameter $\beta$ is the width of the KMS strip and the circumference of the
 |---|---|
 | $\beta$ | Inverse-temperature parameter; period of the circle |
 | $\tau$ | Analytic continuation parameter |
-| $\omega_n$ | Fourier/Matsubara frequency |
+| $2\pi n/\beta$ | Fourier/Matsubara frequency |
 | $G(\tau)$ | Analytically continued two-point function |
 | $\sigma_t$ | Modular/thermal flow |
 | $\rho_\beta$ | Gibbs state |

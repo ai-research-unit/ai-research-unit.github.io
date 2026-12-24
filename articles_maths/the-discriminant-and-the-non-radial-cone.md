@@ -43,11 +43,11 @@ For $A=M_n(\mathbb R)$ with an involution and $A^{-}$ the corresponding (skew-)s
 
 ## The Non-Radial Set and the Stratification
 
-The non-radial set is the zero set of $\Delta$; the non-regular set is the zero set of $N$. Their four intersections are the four strata:
-- $\Sigma_{11}=A^{-}\setminus(\mathcal N^{-}\cup\mathcal D)$,
-- $\Sigma_{10}=(\mathcal N^{-})^{c}\cap\mathcal D$,
+The non-radial set is the zero set of $\Delta$; the non-regular set is the zero set of $N$, which is $\mathcal N^{-}\cup\{0\}$ since the null cone $\mathcal N^{-}$ excludes the origin. Their four intersections are the four strata:
+- $\Sigma_{11}=A^{-}\setminus\bigl((\mathcal N^{-}\cup\{0\})\cup\mathcal D\bigr)$,
+- $\Sigma_{10}=(\mathcal N^{-}\cup\{0\})^{c}\cap\mathcal D$,
 - $\Sigma_{01}=\mathcal N^{-}\cap\mathcal D^{c}$,
-- $\Sigma_{00}=\mathcal N^{-}\cap\mathcal D$.
+- $\Sigma_{00}=(\mathcal N^{-}\cup\{0\})\cap\mathcal D$.
 
 The two zero sets meet in the non-regular non-radial stratum; in the biquaternion material sector this intersection is the origin. In general the intersection can be larger; the two cones need not be transverse.
 

@@ -59,7 +59,7 @@ $$
 $$
 and $R_\lambda f$ is the unique solution of $\lambda u-Lu=f$.
 
-*Proof.* The resolvent identity is the algebra of $\int_0^\infty \exp(-\lambda t)P_t\,dt$ with the semigroup law, and the two identities are the integration by parts of $\partial/\partial t(P_tf)=-\exp(-\lambda t)\cdot$; the uniqueness is the maximum principle for $\lambda-L$, obtained by taking the Laplace transform of the semigroup and using the contraction property. This is the classical resolvent calculus of a semigroup.
+*Proof.* The resolvent identity is the algebra of $\int_0^\infty \exp(-\lambda t)P_t\,dt$ with the semigroup law, and the two identities are the integration by parts of $\partial_t(e^{-\lambda t}P_tf)=e^{-\lambda t}P_t(L-\lambda)f$; the uniqueness is the maximum principle for $\lambda-L$, obtained by taking the Laplace transform of the semigroup and using the contraction property. This is the classical resolvent calculus of a semigroup.
 
 ### The Hille–Yosida characterisation
 

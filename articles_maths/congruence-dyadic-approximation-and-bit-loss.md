@@ -16,7 +16,7 @@ Let $2^q$ be a power of two. An **integer modulo $2^q$** is an element of $\math
 
 ## Rounding and bit loss
 
-**Proposition (rounding and bit loss).** Given a real number $x$, the nearest dyadic with denominator $2^b$ has error at most $2^{-b-1}$; to get error at most $2^{-p}$ one needs $b\ge p-1$ denominator bits. If one also imposes congruence modulo $2^q$ to a target $Z$, the admissible values lie in $(Z+2^q\mathbb Z)\cap2^{-b}\mathbb Z$, and the density of admissible points is reduced by $2^{-q}$. The entropy loss is the $\log_2$ of the number of allowed lifts.
+**Proposition (rounding and bit loss).** Given a real number $x$, the nearest dyadic with denominator $2^b$ has error at most $2^{-b-1}$; to get error at most $2^{-p}$ one needs $b\ge p-1$ denominator bits. If one also imposes congruence modulo $2^q$ to a target $Z$, the admissible values lie in $(Z+2^q\mathbb Z)\cap2^{-b}\mathbb Z$, and the density of admissible points is reduced by $2^{-q}$. The entropy loss is the $\log_2$ of the number of excluded residue classes, namely $q$ bits per entry; the $\log_2$ of the number of allowed lifts is the bit count that remains.
 
 ## The congruence fraction
 
@@ -30,7 +30,7 @@ is the fraction of the total bit budget spent on the dyadic denominator (precisi
 
 ## Summary
 
-Integrality modulo $2^q$ imposes $q$ bits per entry, and rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits. The admissible lifts under both conditions have density $2^{-q}$ in the dyadic lattice, with entropy loss equal to $\log_2$ of the number of allowed lifts. The fraction $\beta=b/(b+q)$ records the share of the bit budget spent on the dyadic denominator; the congruence share is $q/(b+q)$.
+Integrality modulo $2^q$ imposes $q$ bits per entry, and rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits. The admissible lifts under both conditions have density $2^{-q}$ in the dyadic lattice, with entropy loss equal to $\log_2$ of the number of excluded residue classes, $q$ bits per entry. The fraction $\beta=b/(b+q)$ records the share of the bit budget spent on the dyadic denominator; the congruence share is $q/(b+q)$.
 
 ## Summary of Notation
 

@@ -139,21 +139,21 @@ such that:
 
 **Theorem (Strassen).** For every tensor $T$,
 $$
-R_\infty(T)=\min_{\varphi\in\Delta}\varphi(T).
+R_\infty(T)=\max_{\varphi\in\Delta}\varphi(T).
 $$
-The minimum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a>0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in [Spectral Points on an Informational Sector](spectral-points-on-an-informational-sector.html).
+The maximum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a>0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in [Spectral Points on an Informational Sector](spectral-points-on-an-informational-sector.html).
 
-*Proof sketch.* Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in [Spectral Points on an Informational Sector](spectral-points-on-an-informational-sector.html); the finite-dimensional examples above are consistent with it.
+*Proof sketch.* Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the supremum; with the bound $\varphi(T)\le R_\infty(T)$ for every $\varphi$ this gives the identity. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in [Spectral Points on an Informational Sector](spectral-points-on-an-informational-sector.html); the finite-dimensional examples above are consistent with it.
 
 **What the spectrum contains.**
 - The flattening ranks $\operatorname{rank}_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
 - The **entropy functionals** built from the entropy of the reduced slices of a tensor, and the **support functionals**, are further spectral points; they are multiplicative and monotone.
-- The minimum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.
+- The maximum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.
 
 ## Warnings and Scope
 
 1. **Rank is not entropy.** The flattening rank is a dimension count; the entropy of a reduced state is a different function. The spectral points relevant to the informational theory are not identified with the von Neumann entropy of a single state except in the pure bipartite case.
-2. **The asymptotic rank is not additive in general.** It is submultiplicative and monotone, and the spectral theorem represents it as a minimum of multiplicative functions, not as an additive function of the whole tensor.
+2. **The asymptotic rank is not additive in general.** It is submultiplicative and monotone, and the spectral theorem represents it as a maximum of multiplicative functions, not as an additive function of the whole tensor.
 3. **Border rank is not treated.** The rank defined here is the exact rank; border rank and its asymptotic theory are a different invariant.
 4. **No equality with entanglement measures is asserted.** The examples show that flattening ranks and asymptotic ranks are algebraic invariants; a claim that one of them equals an entropic quantity requires a separate theorem.
 
@@ -168,7 +168,7 @@ The minimum is attained, and the spectrum is a compact Hausdorff space in the to
 | identity $I_2$ | $e_0\otimes e_0+e_1\otimes e_1$ | $R=R_\infty=2$ |
 | diagonal two-term $D_3$ | $e_0^{\otimes3}+e_1^{\otimes3}$ | $R=R_\infty=2$ |
 | three-term one-excitation $T_3$ | $e_0^{\otimes2}\otimes e_1+e_0\otimes e_1\otimes e_0+e_1\otimes e_0^{\otimes2}$ | $R=3$, $2\le R_\infty\le3$ |
-| asymptotic spectrum | monotone multiplicative normalized functions | Strassen: $R_\infty=\min_\Delta\varphi$ |
+| asymptotic spectrum | monotone multiplicative normalized functions | Strassen: $R_\infty=\max_\Delta\varphi$ |
 
 ## Further Reading
 

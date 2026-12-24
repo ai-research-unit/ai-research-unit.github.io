@@ -6,7 +6,7 @@ This article computes the informational sector of the quaternion algebra $\mathb
 
 ## The Algebra and Its Sector
 
-Let $\mathbb H=\mathbb R\oplus\mathbb R^{3}$ with the conjugation $q\mapsto\bar q=q_t-\vec q$ as involution. Then
+Let $\mathbb H=\mathbb R\oplus\mathbb R^{3}$ with the conjugation $q\mapsto q^{\natural}=q_t-\vec q$ as involution. Then
 $$
 \mathbb H^{+}=\mathbb R,\qquad \mathbb H^{-}=\operatorname{Im}\mathbb H\cong\mathbb R^{3}.
 $$

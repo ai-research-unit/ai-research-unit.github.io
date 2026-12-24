@@ -34,13 +34,13 @@ and the left multiplications therefore form a $*$-algebra of operators under the
 
 *Proof.* Compute
 $$
-\langle af,g\rangle=\digamma_{\mathrm{map}}\bigl(afg^*\bigr)=\digamma_{\mathrm{map}}\bigl(f\bar a g^*\bigr)=\digamma_{\mathrm{map}}\bigl(f(\bar ag)^*\bigr)=\langle f,\bar ag\rangle ,
+\langle af,g\rangle=\digamma_{\mathrm{map}}\bigl(afg^*\bigr)=\digamma_{\mathrm{map}}\bigl(fag^*\bigr)=\digamma_{\mathrm{map}}\bigl(fg^*a\bigr)=\digamma_{\mathrm{map}}\bigl(f(a^*g)^*\bigr)=\langle f,a^*g\rangle ,
 $$
-using the commutativity of the product in the step $afg^*=f\bar ag^*$ and the identity $(a^*g)^*=g^*a$. Comparing with the definition of the adjoint gives $L_a^*=L_{\bar a}=L_{a^*}$.
+using the commutativity of the product in the step $afg^*=fag^*$ and the identity $(a^*g)^*=g^*a$. Comparing with the definition of the adjoint gives $L_a^*=L_{\bar a}=L_{a^*}$.
 
 **Theorem (the tracial invariance).** The agreement $L_a^*=L_{a^*}$ is equivalent to the invariance of the form under the multiplication,
 $$
-\digamma_{\mathrm{map}}(afg^*)=\digamma_{\mathrm{map}}(f\bar ag^*)\qquad\text{for all }f,g\in\mathcal{H},
+\digamma_{\mathrm{map}}(afg^*)=\digamma_{\mathrm{map}}(fag^*)\qquad\text{for all }f,g\in\mathcal{H},
 $$
 which holds because the state is tracial in the commutative algebra, $\digamma_{\mathrm{map}}(uv)=\digamma_{\mathrm{map}}(vu)$.
 
@@ -98,13 +98,13 @@ the functional calculus of the multiplication, and for a real $a$ the operator $
 
 **Example (the multiplication on the circle).** For the circle with the Lebesgue measure and $a(\theta)=\exp(2\pi i\theta)$ the multiplication $L_a$ is unitary, $L_a^*=L_{\bar a}=L_a^{-1}$, and its spectrum is the unit circle; for $a(\theta)=\cos(2\pi\theta)$ the operator is self-adjoint with the spectrum $[-1,1]$ and the arcsine law as its spectral measure, the law of the random variable.
 
-**Example (a non-invertible multiplication).** For $a$ vanishing on a set of positive measure the multiplication $L_a$ is injective but not invertible, its image is the proper ideal $a\mathcal{H}$, and it is neither an isometry nor unitary; the adjoint $L_{a^*}$ vanishes on the same set, and the range and the kernel are related by the orthogonality of the multiplication.
+**Example (a non-invertible multiplication).** For $a$ vanishing on a set of positive measure the multiplication $L_a$ is neither injective nor invertible, its image is the proper ideal $a\mathcal{H}$, and it is neither an isometry nor unitary; the adjoint $L_{a^*}$ vanishes on the same set, and the range and the kernel are related by the orthogonality of the multiplication.
 
 **Example (the comparison with the transpose).** In the algebra of arithmetic functions with $\digamma_{\mathrm{map}}(f)=f(1)$ and the coefficient form, the left multiplication by $a$ has the adjoint $\mathrm{Sd}_a$ with $(\mathrm{Sd}_ag)(k)=\sum_{m\ge1}\overline{a(m)}g(mk)$; for $a\ne\gamma\varepsilon$ the operator $\mathrm{Sd}_a$ is not a left multiplication, so $L_a^*\ne L_{a^*}$, and the representation is not a $*$-representation. The example shows that the agreement here is a property of the form and not of the multiplication alone.
 
 ## Failure of the Degenerate Cases
 
-The adjoint of the left multiplication degenerates in four configurations. First, the formula $L_a^*=L_{a^*}$ relies on the traciality of the state, and for a non-tracial state on a non-commutative algebra the adjoint of the left multiplication is the right multiplication by the conjugate up to the modular correction, not the left multiplication; the commutative algebra is the case where the modular correction is trivial. Second, the spectrum of $L_a$ is the essential range, and for a variable $a$ that is zero on a set of positive measure the spectrum contains the value $0$ and the operator is not invertible, with the kernel $L_a$ equal to the functions supported on the zero set. Third, the equality of the adjoint with the left multiplication by the conjugate holds for the form of the category; a different form on the same algebra, for instance the coefficient form of the arithmetic comparison, gives a different adjoint. Fourth, the functional calculus $F(L_a)=L_{F(a)}$ holds for the bounded Borel functions and fails for the unbounded ones without the domain conditions, as in the general spectral theorem.
+The adjoint of the left multiplication degenerates in four configurations. First, the formula $L_a^*=L_{a^*}$ relies on the commutativity of the algebra and the traciality of the state; for a non-commutative algebra the adjoint of the left multiplication is a right multiplication, with a modular correction when the state is non-tracial, not a left multiplication; the commutative algebra is the case where the modular correction is trivial. Second, the spectrum of $L_a$ is the essential range, and for a variable $a$ that is zero on a set of positive measure the spectrum contains the value $0$ and the operator is not invertible, with the kernel $L_a$ equal to the functions supported on the zero set. Third, the equality of the adjoint with the left multiplication by the conjugate holds for the form of the category; a different form on the same algebra, for instance the coefficient form of the arithmetic comparison, gives a different adjoint. Fourth, the functional calculus $F(L_a)=L_{F(a)}$ holds for the bounded Borel functions and fails for the unbounded ones without the domain conditions, as in the general spectral theorem.
 
 ## Summary
 

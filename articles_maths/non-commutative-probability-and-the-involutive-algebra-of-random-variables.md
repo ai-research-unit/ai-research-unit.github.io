@@ -7,11 +7,11 @@ The algebra of random variables is commutative, and the commutativity is what ma
 $$
 \digamma_{\mathrm{map}}(x^*x)\ge0,\qquad \digamma_{\mathrm{map}}(1)=1 .
 $$
-The elements are then called random variables, the self-adjoint ones $x=x^*$ are the real random variables, the state is the expectation, and the involution is the conjugation; the pair $(\mathcal{A},\digamma_{\mathrm{map}})$ is a **non-commutative probability space**. The theory is the operator-algebraic probability of von Neumann, and its distinctive notion is **freeness**, the independence of the free product, whose central limit is the semicircle law and whose cumulants add. This article develops the involutive algebra with a state, the Gelfand–Naimark–Segal form $\langle x,y\rangle=\digamma_{\mathrm{map}}(xy^*)$, the distribution of a self-adjoint element, freeness and the free product, the free central limit theorem with the semicircle law and the Catalan moments, and the free cumulants with the $R$-transform.
+The elements are then called random variables, the self-adjoint ones $x=x^*$ are the real random variables, the state is the expectation, and the involution is the conjugation; the pair $(\mathcal{A},\digamma_{\mathrm{map}})$ is a **non-commutative probability space**. The theory is the operator-algebraic probability of von Neumann, and its distinctive notion is **freeness**, the independence of the free product, whose central limit is the semicircle law and whose cumulants add. This article develops the involutive algebra with a state, the Gelfand–Naimark–Segal form $\langle x,y\rangle=\digamma_{\mathrm{map}}(y^*x)$, the distribution of a self-adjoint element, freeness and the free product, the free central limit theorem with the semicircle law and the Catalan moments, and the free cumulants with the $R$-transform.
 
 The classical theory is the commutative case and is fixed elsewhere. The commutative algebra of random variables, its complex conjugation and its real random variables are *The Involution on the Algebra of Random Variables*, later in this category; the covariance form $\digamma_{\mathrm{map}}(xy^*)$ and its positivity are *The Covariance Function and Hermitian Positivity*, later in this category; the characteristic function and its conjugate symmetry are *The Characteristic Function and Conjugate Symmetry*, later in this category. The states, the positive functionals, the GNS construction, the von Neumann algebras and the spectral theorem are *Operator Algebras*, written, and its companions; the measure-theoretic probability, the independence and the conditional expectation are *Measure-Theoretic Probability* and *Independence and Conditional Expectation*, written, and they supply the classical model in which the algebra is $L^\infty$ and the state is the expectation. No physics is invoked.
 
-Throughout, $\mathcal{A}$ is a unital algebra over $\mathbb{C}$ with an involution $x\mapsto x^*$ and a state $\digamma_{\mathrm{map}}$: a linear functional with $\digamma_{\mathrm{map}}(1)=1$ and $\digamma_{\mathrm{map}}(x^*x)\ge0$ for all $x$; the state is **faithful** when $\digamma_{\mathrm{map}}(x^*x)=0$ implies $x=0$. The elements are the random variables, the self-adjoint elements $x=x^*$ the real ones. The GNS space is $\mathcal{H}=L^2(\mathcal{A},\digamma_{\mathrm{map}})$, the completion of $\mathcal{A}$ in the form $\langle x,y\rangle=\digamma_{\mathrm{map}}(xy^*)$, with $\|x\|_2=\langle x,x\rangle^{1/2}$, and $\pi$ is the representation of $\mathcal{A}$ on $\mathcal{H}$ by the left multiplication.
+Throughout, $\mathcal{A}$ is a unital algebra over $\mathbb{C}$ with an involution $x\mapsto x^*$ and a state $\digamma_{\mathrm{map}}$: a linear functional with $\digamma_{\mathrm{map}}(1)=1$ and $\digamma_{\mathrm{map}}(x^*x)\ge0$ for all $x$; the state is **faithful** when $\digamma_{\mathrm{map}}(x^*x)=0$ implies $x=0$. The elements are the random variables, the self-adjoint elements $x=x^*$ the real ones. The GNS space is $\mathcal{H}=L^2(\mathcal{A},\digamma_{\mathrm{map}})$, the completion of $\mathcal{A}$ in the form $\langle x,y\rangle=\digamma_{\mathrm{map}}(y^*x)$, with $\|x\|_2=\langle x,x\rangle^{1/2}$, and $\pi$ is the representation of $\mathcal{A}$ on $\mathcal{H}$ by the left multiplication.
 
 ## The Involutive Algebra with a State
 
@@ -25,15 +25,15 @@ whose existence is the spectral theorem for the self-adjoint $x$ acting on the G
 
 **Theorem (the state and the form).** The form
 $$
-\langle x,y\rangle=\digamma_{\mathrm{map}}(xy^*)
+\langle x,y\rangle=\digamma_{\mathrm{map}}(y^*x)
 $$
-is linear in the first argument and conjugate-linear in the second, and positive semi-definite, $\langle x,x\rangle=\digamma_{\mathrm{map}}(x^*x)\ge0$; it is positive definite exactly when the state is faithful. The involution is an anti-linear anti-automorphism, isometric for the form,
+is linear in the first argument and conjugate-linear in the second, and positive semi-definite, $\langle x,x\rangle=\digamma_{\mathrm{map}}(x^*x)\ge0$; it is positive definite exactly when the state is faithful. The involution is an anti-linear anti-automorphism, and the form is conjugate-symmetric,
 $$
-(xy)^*=y^*x^*,\qquad (x^*)^*=x,\qquad \langle x^*,y^*\rangle=\overline{\langle y,x\rangle},
+(xy)^*=y^*x^*,\qquad (x^*)^*=x,\qquad \langle x,y\rangle=\overline{\langle y,x\rangle},
 $$
 and the left multiplication $\pi(a)x=ax$ satisfies $\pi(a)^*=\pi(a^*)$ on the GNS space.
 
-*Proof.* The sesquilinearity is the linearity of $\digamma_{\mathrm{map}}$ and the anti-linearity of the involution; the positivity is the positivity of the state; the identities are those of an involution, and the adjoint identity is $\langle ax,y\rangle=\digamma_{\mathrm{map}}(axy^*)=\digamma_{\mathrm{map}}(x(y^*a^*))=\digamma_{\mathrm{map}}(x(a^*y)^*)=\langle x,a^*y\rangle$. The GNS construction and the representation are *Operator Algebras*. This is the non-commutative form of the expectation form of the commutative category, and it has the same invariance: the involution on the elements and the adjoint on the left multiplications agree, $\pi(a)^*=\pi(a^*)$.
+*Proof.* The sesquilinearity is the linearity of $\digamma_{\mathrm{map}}$ and the anti-linearity of the involution; the positivity is the positivity of the state; the identities are those of an involution, and the adjoint identity is $\langle ax,y\rangle=\digamma_{\mathrm{map}}(y^*ax)=\digamma_{\mathrm{map}}((a^*y)^*x)=\langle x,a^*y\rangle$. The GNS construction and the representation are *Operator Algebras*. This is the non-commutative form of the expectation form of the commutative category, and it has the same invariance: the involution on the elements and the adjoint on the left multiplications agree, $\pi(a)^*=\pi(a^*)$.
 
 ### Self-adjoint elements and the reality of the state
 
@@ -132,7 +132,7 @@ cc^*-c^*c=\tfrac12\bigl[(s_1+is_2)(s_1-is_2)-(s_1-is_2)(s_1+is_2)\bigr]=i\,(s_2s
 $$
 which is nonzero because the free $s_1,s_2$ do not commute, and the involution pairs $c$ with $c^*$ in a way that is not a scalar commutator. The example shows that the involution is what supplies the positivity: the state is positive on $c^*c$ and on $cc^*$ alike, while the two products differ.
 
-**Example (the classical independent case).** If the algebra is commutative and the state is the expectation, the moment–cumulant recursion over **all** partitions gives the classical cumulants and the analogue of the $R$-transform is the cumulant generating function, the logarithm of the Fourier transform; the free recursion is the same formula restricted to the non-crossing partitions, and the two agree through the second cumulant and differ from the third, exactly as the independence and the freeness differ from the fourth mixed moment.
+**Example (the classical independent case).** If the algebra is commutative and the state is the expectation, the moment–cumulant recursion over **all** partitions gives the classical cumulants and the analogue of the $R$-transform is the cumulant generating function, the logarithm of the Fourier transform; the free recursion is the same formula restricted to the non-crossing partitions, and the two agree through the third cumulant and differ from the fourth, exactly as the independence and the freeness agree through the third mixed moment and differ at the fourth.
 
 ## Failure of the Degenerate Cases
 
@@ -140,7 +140,7 @@ Non-commutative probability degenerates in four configurations. First, the state
 
 ## Summary
 
-A non-commutative probability space is a unital involutive algebra $\mathcal{A}$ with a state $\digamma_{\mathrm{map}}$, the elements are the random variables, the self-adjoint elements the real ones, and the GNS form $\langle x,y\rangle=\digamma_{\mathrm{map}}(xy^*)$ is positive semi-definite and invariant so that the left multiplications satisfy $\pi(a)^*=\pi(a^*)$; the state is self-adjoint, real on the self-adjoint elements, and the moments of a self-adjoint element determine its distribution through the spectral theorem when they are determinate. Freeness is the independence of the free product: the moments of a mixed word with centred entries vanish when the adjacent entries lie in distinct subalgebras, the reduced free product is the universal pair with that property, and the classical independence is the tensor-product case. The free central limit theorem gives the semicircle law for the normalised sum of free identically distributed variables, with the Catalan numbers as its moments, and the free cumulants of the non-crossing partitions add under freeness, with the $R$-transform of the semicircle equal to $\sigma^2z$. The classical commutative case is *The Involution on the Algebra of Random Variables*, later in this category, the covariance form is *The Covariance Function and Hermitian Positivity*, and the states and the GNS construction are *Operator Algebras*, written.
+A non-commutative probability space is a unital involutive algebra $\mathcal{A}$ with a state $\digamma_{\mathrm{map}}$, the elements are the random variables, the self-adjoint elements the real ones, and the GNS form $\langle x,y\rangle=\digamma_{\mathrm{map}}(y^*x)$ is positive semi-definite and invariant so that the left multiplications satisfy $\pi(a)^*=\pi(a^*)$; the state is self-adjoint, real on the self-adjoint elements, and the moments of a self-adjoint element determine its distribution through the spectral theorem when they are determinate. Freeness is the independence of the free product: the moments of a mixed word with centred entries vanish when the adjacent entries lie in distinct subalgebras, the reduced free product is the universal pair with that property, and the classical independence is the tensor-product case. The free central limit theorem gives the semicircle law for the normalised sum of free identically distributed variables, with the Catalan numbers as its moments, and the free cumulants of the non-crossing partitions add under freeness, with the $R$-transform of the semicircle equal to $\sigma^2z$. The classical commutative case is *The Involution on the Algebra of Random Variables*, later in this category, the covariance form is *The Covariance Function and Hermitian Positivity*, and the states and the GNS construction are *Operator Algebras*, written.
 
 ## Summary of Notation
 
@@ -148,7 +148,7 @@ A non-commutative probability space is a unital involutive algebra $\mathcal{A}$
 |---|---|
 | $(\mathcal{A},\digamma_{\mathrm{map}})$ | non-commutative probability space, algebra with a state |
 | $x^*$, $x=x^*$ | the involution; the real (self-adjoint) random variables |
-| $\langle x,y\rangle=\digamma_{\mathrm{map}}(xy^*)$ | the GNS form |
+| $\langle x,y\rangle=\digamma_{\mathrm{map}}(y^*x)$ | the GNS form |
 | $\mathcal{H}=L^2(\mathcal{A},\digamma_{\mathrm{map}})$, $\pi$ | the GNS space and the left regular representation |
 | $\mu_x$, $\digamma_{\mathrm{map}}(x^n)=\int t^nd\mu_x$ | distribution of a self-adjoint $x$ |
 | free | freeness of subalgebras or variables |

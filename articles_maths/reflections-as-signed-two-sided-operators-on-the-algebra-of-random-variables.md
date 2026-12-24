@@ -71,7 +71,7 @@ and the involutive signed two-sided operators are exactly the maps $S^\alpha_c$ 
 
 ## Worked Examples
 
-**Example (the swap on two atoms).** Let $\Omega=\{\omega_-,\omega_+\}$ with $\mathbb P(\omega_\pm)=\frac12$ and let $\digamma_{\mathrm{map},0}$ interchange the points, so that $\alpha(x_-,x_+)=(x_+,x_-)$ and the group of invertibles is $\{(u_-,u_+):u_\pm\ne0\}$. The reflection of the unit $u$ is $(x_-,x_+)\mapsto(u_+x_+u_+^{-1},u_-x_-u_-^{-1})=(x_+,x_-)=\alpha(x)$, for every invertible element. The involutive signed two-sided operators are the $S^\alpha_c$ with $c_+c_-=1$, that is $c=(c_-,1/c_-)$, a two-parameter family of order-two maps.
+**Example (the swap on two atoms).** Let $\Omega=\{\omega_-,\omega_+\}$ with $\mathbb P(\omega_\pm)=\frac12$ and let $\digamma_{\mathrm{map},0}$ interchange the points, so that $\alpha(x_-,x_+)=(x_+,x_-)$ and the group of invertibles is $\{(u_-,u_+):u_\pm\ne0\}$. The reflection of the unit $u$ is $(x_-,x_+)\mapsto(u_+x_+u_+^{-1},u_-x_-u_-^{-1})=(x_+,x_-)=\alpha(x)$, for every invertible element. The involutive signed two-sided operators are the $S^\alpha_c$ with $c_+c_-=1$, that is $c=(c_-,1/c_-)$, a one-complex-parameter (two real parameter) family of order-two maps.
 
 **Example (the reflection of the circle).** Let $\Omega=\mathbb R/\mathbb Z$ with the Lebesgue measure and $\digamma_{\mathrm{map},0}(\theta)=-\theta$; the group of invertibles contains every nonvanishing continuous function, and each one defines the same reflection $\alpha$. The operator $\alpha$ fixes the cosines and negates the sines, and its fixed algebra is the algebra of the even functions.
 

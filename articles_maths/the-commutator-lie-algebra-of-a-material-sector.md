@@ -70,5 +70,4 @@ The material sector $A^{-}$ is a real Lie algebra for the commutator, called the
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The decomposition and the bracket closure.
 - [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The dimension-free wing.
 - [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html). Lie algebras, ideals, solvability and semisimplicity.
-- [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). The adjoint action and its orbits.
-- [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). Representations and weights.
+- [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). The adjoint action, its orbits, the weights and the carriers.

@@ -30,7 +30,7 @@ P(\tilde Q)=-(q'_t{}^2+|\vec q|^{2}),\quad
 N(\tilde Q)=-q'_t{}^2+|\vec q|^{2},\quad
 \mathrm{Kr}(\tilde Q)=q'_t{}^2-|\vec q|^{2}=-N(\tilde Q).
 $$
-Thus the definite pair $(H,P)$ and the indefinite pair $(N,\mathrm{Kr})$ differ by a single sign on the sector. The sign is not an identity on the full algebra: on $\mathbb B_\Psi$ one has $\mathrm{Kr}=N$ and $H=-P$, as computed in [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html).
+Thus the definite pair $(H,P)$ and the indefinite pair $(N,\mathrm{Kr})$ differ by a single sign on the sector. The sign is not an identity on the full algebra: on $\mathbb B_\Psi$ one has $\mathrm{Kr}=N$ and $P=H$, as computed in [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html).
 
 ## The Combinations H ± N
 

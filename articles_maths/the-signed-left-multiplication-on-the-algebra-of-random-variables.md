@@ -55,12 +55,12 @@ so the product of two signed left multiplications is an unsigned left multiplica
 
 ### Invertibility and the image
 
-**Theorem (injectivity and image).** $T^\alpha_a$ is injective exactly when $a\ne0$ in $\mathcal{A}$, and its image is the principal ideal
+**Theorem (injectivity and image).** $T^\alpha_a$ is injective exactly when $a$ vanishes only on a null set, $\mathbb P(\{a=0\})=0$, and its image is the principal ideal
 $$
 T^\alpha_a(\mathcal{A})=a\,\mathcal{A} .
 $$
 
-*Proof.* The operator is $L_a\alpha$ with $\alpha$ bijective on $\mathcal{A}$, so it is injective exactly when $L_a$ is, that is exactly when $a\ne0$; a multiplication by a nonzero function of $\mathcal{A}$ vanishes only on the null set where the function is zero. The image is $L_a(\alpha(\mathcal{A}))=L_a(\mathcal{A})=a\mathcal{A}$.
+*Proof.* The operator is $L_a\alpha$ with $\alpha$ bijective on $\mathcal{A}$, so it is injective exactly when $L_a$ is, that is exactly when $a$ vanishes only on a null set; the kernel of $L_a$ consists of the classes supported on $\{a=0\}$, which is trivial exactly when $\{a=0\}$ is null. The image is $L_a(\alpha(\mathcal{A}))=L_a(\mathcal{A})=a\mathcal{A}$.
 
 **Theorem (invertibility).** $T^\alpha_a$ is invertible on $\mathcal{A}$ exactly when $a$ is invertible, and then
 $$
@@ -98,21 +98,21 @@ T^\alpha_a\ \text{is an isometry}\iff|a|=1,\qquad T^\alpha_a\ \text{is unitary}\
 $$
 and the unitary signed left multiplications are parametrised by the unimodular random variables.
 
-*Proof.* Self-adjointness is $T^\alpha_a=T^\alpha_{\delta(a)}$, and since $T^\alpha_c=L_c\alpha$ the equality is $a=\delta(a)$, that is $\alpha(a)=a^*$. For the isometry, $\bigl(T^\alpha_a\bigr)^*T^\alpha_a=T^\alpha_{\delta(a)}T^\alpha_a=L_{\delta(a)\alpha(a)}=L_{\alpha(a^*)\alpha(a)}=L_{\alpha(a^*a)}=L_{|a|^2}$, the identity exactly when $|a|=1$; the other order gives $L_{|a|^2}$ as well, so the isometric and the unitary members coincide and are the unimodular ones.
+*Proof.* Self-adjointness is $T^\alpha_a=T^\alpha_{\delta(a)}$, and since $T^\alpha_c=L_c\alpha$ the equality is $a=\delta(a)$, that is $\alpha(a)=a^*$. For the isometry, $\bigl(T^\alpha_a\bigr)^*T^\alpha_a=T^\alpha_{\delta(a)}T^\alpha_a=L_{\delta(a)\alpha(a)}=L_{\alpha(a^*)\alpha(a)}=L_{\alpha(a^*a)}=L_{\alpha(|a|^2)}$, the identity exactly when $|a|=1$; the other order gives $L_{|a|^2}$ as well, so the isometric and the unitary members coincide and are the unimodular ones.
 
-**Corollary (the self-adjoint unitary members).** The signed left multiplications that are self-adjoint and unitary are exactly the $T^\alpha_a$ with $a$ unimodular and $\alpha$-Hermitian, $\alpha(a)=a^*$; among them are the constant phases $a=z$ with $|z|=1$ and $\alpha(z)=z$.
+**Corollary (the self-adjoint unitary members).** The signed left multiplications that are self-adjoint and unitary are exactly the $T^\alpha_a$ with $a$ unimodular and $\alpha$-Hermitian, $\alpha(a)=a^*$; among them are the constant real phases $a=\pm1$.
 
 *Proof.* The two conditions are those of the theorem, and the constants satisfy both.
 
 ## Worked Examples
 
-**Example (the swap on two atoms).** Let $\Omega=\{\omega_-,\omega_+\}$ with the uniform probability and $\alpha(x_-,x_+)=(x_+,x_-)$. The signed left multiplication by $a=(a_-,a_+)$ is $T^\alpha_a(x_-,x_+)=a\,\alpha(x)=(a_-x_+,a_+x_-)$; it is self-adjoint exactly when $a_-=a_+$, that is when $a$ is even, and unitary exactly when $|a_\pm|=1$. The self-adjoint unitary members are $a=(z,z)$ with $|z|=1$, a circle.
+**Example (the swap on two atoms).** Let $\Omega=\{\omega_-,\omega_+\}$ with the uniform probability and $\alpha(x_-,x_+)=(x_+,x_-)$. The signed left multiplication by $a=(a_-,a_+)$ is $T^\alpha_a(x_-,x_+)=a\,\alpha(x)=(a_-x_+,a_+x_-)$; it is self-adjoint exactly when $a=\delta(a)$, that is $a_-=\bar a_+$ and $a_+=\bar a_-$, and unitary exactly when $|a_\pm|=1$. The self-adjoint unitary members are $a=(w,\bar w)$ with $|w|=1$, a circle.
 
 **Example (the circle reflection).** Let $\Omega=\mathbb R/\mathbb Z$ with the Lebesgue measure, $\alpha(x)(\theta)=x(-\theta)$. For $a(\theta)=\exp(2\pi i\theta)$ one has $\alpha(a)(\theta)=\exp(-2\pi i\theta)=a(\theta)^*$, so $a$ is $\alpha$-Hermitian and $T^\alpha_a$ is self-adjoint and unitary; it is the operator $x\mapsto \exp(2\pi i\theta)x(-\theta)$, an involution of the circle.
 
 **Example (the trivial grading).** For $\alpha=\mathrm{id}$ one has $T^\alpha_a=L_a$, the adjoint is $L_{a^*}$, self-adjointness is $a$ real, and unitarity is $|a|=1$; this is the boundary at which the signed left multiplication is the unsigned one.
 
-**Example (a non-invertible case).** For $a$ vanishing on a set of positive probability, $T^\alpha_a$ is injective but not invertible, its image is the proper ideal $a\mathcal{A}$, and it is neither unitary nor an isometry. A non-unitary isometry does not occur here: the isometry condition is $|a|=1$, and a unimodular $a$ is invertible with $a^{-1}=a^*$, so every isometric signed left multiplication is unitary.
+**Example (a non-invertible case).** For $a$ vanishing on a set of positive probability, $T^\alpha_a$ is neither injective nor invertible, its image is the proper ideal $a\mathcal{A}$, and it is neither unitary nor an isometry. A non-unitary isometry does not occur here: the isometry condition is $|a|=1$, and a unimodular $a$ is invertible with $a^{-1}=a^*$, so every isometric signed left multiplication is unitary.
 
 ## Failure of the Degenerate Cases
 
@@ -120,7 +120,7 @@ The signed left multiplication degenerates in four configurations. First, the pr
 
 ## Summary
 
-The signed left multiplication $T^\alpha_a(x)=a\,\alpha(x)$ is the product $L_a\alpha=\alpha L_{\alpha(a)}$, it is the signed two-sided operator with the second factor one, and the signed two-sided operator itself is $T^\alpha_{ab}$ on the commutative algebra. Its products are the unsigned left multiplications $T^\alpha_aT^\alpha_b=L_{a\alpha(b)}$, it is injective exactly when $a\ne0$ and invertible exactly when $a$ is invertible with inverse $T^\alpha_{\alpha(a)^{-1}}$, and its image is the principal ideal $a\mathcal{A}$. Its adjoint with respect to the expectation form is $T^\alpha_{\delta(a)}=\alpha L_{a^*}$ with $\delta=\sigma\alpha$, the same formula as in the noncommutative case but obtained here from the invariance of the form; it is self-adjoint exactly when $a=\delta(a)$, that is when $\alpha(a)=a^*$, and it is an isometry exactly when it is unitary, exactly when $|a|=1$. The unitary members are parametrised by the unimodular random variables, and the self-adjoint unitary ones by the unimodular $\alpha$-Hermitian elements. The conventions are those of *The Signed Two-Sided Operator on the Algebra of Random Variables*; the unsigned adjoint is *The Adjoint of the Left Multiplication on the Algebra of Random Variables*, later in this category.
+The signed left multiplication $T^\alpha_a(x)=a\,\alpha(x)$ is the product $L_a\alpha=\alpha L_{\alpha(a)}$, it is the signed two-sided operator with the second factor one, and the signed two-sided operator itself is $T^\alpha_{ab}$ on the commutative algebra. Its products are the unsigned left multiplications $T^\alpha_aT^\alpha_b=L_{a\alpha(b)}$, it is injective exactly when $a$ vanishes only on a null set and invertible exactly when $a$ is invertible with inverse $T^\alpha_{\alpha(a)^{-1}}$, and its image is the principal ideal $a\mathcal{A}$. Its adjoint with respect to the expectation form is $T^\alpha_{\delta(a)}=\alpha L_{a^*}$ with $\delta=\sigma\alpha$, the same formula as in the noncommutative case but obtained here from the invariance of the form; it is self-adjoint exactly when $a=\delta(a)$, that is when $\alpha(a)=a^*$, and it is an isometry exactly when it is unitary, exactly when $|a|=1$. The unitary members are parametrised by the unimodular random variables, and the self-adjoint unitary ones by the unimodular $\alpha$-Hermitian elements. The conventions are those of *The Signed Two-Sided Operator on the Algebra of Random Variables*; the unsigned adjoint is *The Adjoint of the Left Multiplication on the Algebra of Random Variables*, later in this category.
 
 ## Summary of Notation
 

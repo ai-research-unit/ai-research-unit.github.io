@@ -134,8 +134,8 @@ Identify $\mathbb B\otimes\mathbb B\cong M_4(\mathbb C)$ and take matrix units i
 
 ## What a Spectral Point Is Not
 
-1. **Not an entanglement entropy.** For a bipartite pure state, the flattening rank is $2^{S}$ in base $2$ only if the state is maximally entangled of equal Schmidt rank; it is a rank, not the entropy. In general the entropy is a sum $-\sum p_i\log p_i$, while $\sigma$ is a multiplicative integer. They are related by bounds, not equality.
-2. **Not a channel capacity.** A channel capacity is an asymptotic optimised rate; a spectral point is a monotone semiring homomorphism on tensors. The asymptotic rank is a minimum over spectral points, as in *Biquaternion Asymptotic Tensor Rank*, and is still not a channel capacity unless an operational theorem is separately proved.
+1. **Not an entanglement entropy.** For a bipartite pure state the flattening rank is the number of nonzero Schmidt coefficients, so it equals $2^{S}$ only when the Schmidt coefficients are equal, that is for a maximally entangled state of equal Schmidt rank; it is a rank, not the entropy. In general the entropy is a sum $-\sum_i p_i\log_2p_i$, while $\sigma$ is a multiplicative integer-valued point. They are related by bounds, not equality.
+2. **Not a channel capacity.** A channel capacity is an asymptotic optimised rate; a spectral point is a monotone semiring homomorphism on tensors. The asymptotic rank is the maximum over spectral points, as in *Biquaternion Asymptotic Tensor Rank*, and is still not a channel capacity unless an operational theorem is separately proved.
 3. **Not unique.** There are many simple-tensor indicators; every normalized flattening rank is one, and Strassen's asymptotic spectrum contains further points. The choice of partition $A:B$ matters.
 4. **Not additive in the ordinary sum.** The sum bound has the $\log_2 m$ error term; a spectral functional is additive only for block direct sums, not for sums in a common placement.
 

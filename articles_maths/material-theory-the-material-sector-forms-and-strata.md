@@ -6,7 +6,7 @@ This is the lead of the Finite-Dimensional Theory wing of **Material Theory**. $
 
 The finite-dimensional theory is the material counterpart of [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html) in the same Part V. Its object is not a physical substance and not a state space: it is the pair $(A,{}^{*})$, the derived anti-Hermitian Lie algebra $A^{-}$, the restrictions of the quadratic forms of $A$, the two predicates of regularity and radiality, the four strata, the null cone and level sets, the congruence action, and the analysis of the sector. It does not define matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
 
-The general theory is the material counterpart of [Informational Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html) in the same Part V. It supplies the definitions and the general statements that the biquaternion material series specialises. It does not define matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
+The finite-dimensional articles below supply the definitions and the general statements that the biquaternion material series specialises; the dimension-free statements are in [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). Neither defines matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
 
 ## The General Object
 
@@ -78,11 +78,11 @@ For $g\in A^{\times}$ define the congruence
 $$
 C_{g}(x)=g\,x\,\sigma(g).
 $$
-Since $\sigma(gx\sigma(g))=g\,\sigma(x)\,\sigma(g)$ and $\sigma(x)=-x$ on $A^{-}$, the map $C_g$ sends $A^{-}$ into itself. It is linear and invertible with inverse $C_{g^{-1}}$. When $N$ is multiplicative and $\sigma$-invariant,
+Since $\sigma(gx\sigma(g))=g\,\sigma(x)\,\sigma(g)$ and $\sigma(x)=-x$ on $A^{-}$, the map $C_g$ sends $A^{-}$ into itself. It is linear and invertible with inverse $C_{g^{-1}}$. When $N$ is multiplicative and $\sigma$-invariant (real-valued case, $N(\sigma(g))=N(g)$),
 $$
-N(C_g(x))=N(g)N(x)N(\sigma(g))=N(g)^{2}N(x),
+N(C_g(x))=N(g)N(x)N(\sigma(g))=N(g)^{2}N(x);
 $$
-so the elements with $|N(g)|=1$ preserve $N$. When $H$ is compatible with the involution in the sense $H(xy,z)=H(y,\sigma(x)z)$, the subgroup $U_\sigma=\{g:g\sigma(g)=1\}$ preserves $H$. The degenerate parameters $g$ with $N(g)=0$ are not in the group; they define a map that drops rank on the cone. The group, the orbits and the orthogonal group are developed in [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html) and [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html).
+in the complex-valued biquaternion case $N(\sigma(g))=\overline{N(g)}$ and the factor is $|N(g)|^{2}$. In both cases the elements with $|N(g)|=1$ preserve $N$. When $H$ is compatible with the involution in the sense $H(xy,z)=H(y,\sigma(x)z)$, the subgroup $U_\sigma=\{g:g\sigma(g)=1\}$ preserves $H$. The degenerate parameters $g$ with $N(g)=0$ are not in the group; they define a map that drops rank on the cone. The group, the orbits and the orthogonal group are developed in [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html) and [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html).
 
 ## Analysis on a Material Sector
 

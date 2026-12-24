@@ -54,9 +54,9 @@ $$
 $$
 linear in the first argument, conjugate-linear in the second, and positive definite on $\mathcal{H}$.
 
-**Theorem (invariance of the form).** The form is invariant under the conjugation of either argument,
+**Theorem (conjugate symmetry and conjugation of both arguments).** The form is conjugate-symmetric, and the conjugation of both arguments reverses the order,
 $$
-\langle x^*,y\rangle=\langle x,y^*\rangle=\overline{\langle y,x\rangle},
+\langle x^*,y^*\rangle=\overline{\langle x,y\rangle}=\langle y,x\rangle,
 $$
 and, for every $a\in\mathcal{A}$, the left multiplication $L_ax=ax$ satisfies
 $$
@@ -64,7 +64,7 @@ L_a^*=L_{a^*} .
 $$
 Consequently the involution on the elements and the adjoint on the unsigned operators coincide: the multiplication representation $a\mapsto L_a$ is a $*$-representation of $\mathcal{A}$ on $\mathcal{H}$.
 
-*Proof.* The first identity is the computation $\langle x^*,y\rangle=\mathbb E[\bar xy]=\overline{\mathbb E[x\bar y]}=\overline{\langle y,x\rangle}$. For the second,
+*Proof.* The first identity is the computation $\langle x^*,y^*\rangle=\mathbb E[\bar x y]=\overline{\mathbb E[x\bar y]}=\overline{\langle x,y\rangle}$. For the second,
 $$
 \langle L_ax,y\rangle=\mathbb E[ax\bar y]=\mathbb E[x\,\overline{a^*y}]=\langle x,L_{a^*}y\rangle,
 $$
@@ -125,7 +125,7 @@ S^\alpha_{a,b}\ \text{is an isometry}\iff |c|=1,\qquad S^\alpha_{a,b}\ \text{is 
 $$
 the two conditions coinciding because a multiplication operator on a Hilbert space is an isometry exactly when it is unitary.
 
-*Proof.* Self-adjointness is $L_c\alpha=\alpha L_{c^*}$; writing $\alpha L_{c^*}=L_{\alpha(c^*)}\alpha=L_{\delta(c)}\alpha$, the equality is $L_c=L_{\delta(c)}$ by the collapse, hence $c=\delta(c)$, which is $\alpha(c)=c^*$. An isometry means $(L_c\alpha)^*(L_c\alpha)=\mathrm{id}$; now $(L_c\alpha)^*(L_c\alpha)=\alpha L_{c^*}L_c\alpha=\alpha L_{c^*c}\alpha=L_{\alpha(c^*c)}=L_{|c|^2}$, and this is the identity exactly when $|c|=1$. The computation with the factors in the other order is $(L_c\alpha)(L_c\alpha)^*=L_c\alpha\alpha L_{c^*}=L_{cc^*}=L_{|c|^2}$, the same condition, because $c$ commutes with $c^*$; hence $S^\alpha_c$ is an isometry exactly when it is unitary, and the condition is $|c|=1$.
+*Proof.* Self-adjointness is $L_c\alpha=\alpha L_{c^*}$; writing $\alpha L_{c^*}=L_{\alpha(c^*)}\alpha=L_{\delta(c)}\alpha$, the equality is $L_c=L_{\delta(c)}$ by the collapse, hence $c=\delta(c)$, which is $\alpha(c)=c^*$. An isometry means $(L_c\alpha)^*(L_c\alpha)=\mathrm{id}$; now $(L_c\alpha)^*(L_c\alpha)=\alpha L_{c^*}L_c\alpha=\alpha L_{c^*c}\alpha=L_{\alpha(c^*c)}=L_{\alpha(|c|^2)}$, and this is the identity exactly when $|c|=1$. The computation with the factors in the other order is $(L_c\alpha)(L_c\alpha)^*=L_c\alpha\alpha L_{c^*}=L_{cc^*}=L_{|c|^2}$, the same condition, because $c$ commutes with $c^*$; hence $S^\alpha_c$ is an isometry exactly when it is unitary, and the condition is $|c|=1$.
 
 **Corollary (the involutions and the unitary two-sided operators).** $S^\alpha_{a,b}$ is an involution exactly when $c\,\alpha(c)=1$. In particular the unitary involutions among the signed two-sided operators are the $S^\alpha_c$ with $|c|=1$ and $c\,\alpha(c)=1$.
 
@@ -133,7 +133,7 @@ the two conditions coinciding because a multiplication operator on a Hilbert spa
 
 ## Worked Examples
 
-**Example (the swap on two atoms).** Let $\Omega=\{\omega_-,\omega_+\}$ with $\mathbb P(\omega_\pm)=\frac12$ and let $\digamma_{\mathrm{map},0}$ interchange the two points, so that $\mathcal{A}\cong\mathbb C^2$ with $\alpha(x_-,x_+)=(x_+,x_-)$. The even part is the diagonal $\{(x,x)\}$ and the odd part is the antidiagonal; the form is $\langle x,y\rangle=\frac12(x_-\bar y_-+x_+\bar y_+)$. For $c=(c_-,c_+)$ the two-sided operator $S^\alpha_c=L_c\alpha$ is the map $(x_-,x_+)\mapsto(c_+x_+,c_-x_-)$; it is self-adjoint exactly when $c_-=c_+$, that is when $c$ is even, and unitary exactly when $|c_\pm|=1$. The self-adjoint unitary two-sided operators are therefore the $S^\alpha_c$ with $c$ even and $|c|=1$, that is $c=(z,z)$ with $|z|=1$, a circle of operators, each the reflection $\alpha$ followed by the multiplication by the unimodular constant $z$; the two of them with $z=\pm1$ are $\pm\alpha$.
+**Example (the swap on two atoms).** Let $\Omega=\{\omega_-,\omega_+\}$ with $\mathbb P(\omega_\pm)=\frac12$ and let $\digamma_{\mathrm{map},0}$ interchange the two points, so that $\mathcal{A}\cong\mathbb C^2$ with $\alpha(x_-,x_+)=(x_+,x_-)$. The even part is the diagonal $\{(x,x)\}$ and the odd part is the antidiagonal; the form is $\langle x,y\rangle=\frac12(x_-\bar y_-+x_+\bar y_+)$. For $c=(c_-,c_+)$ the two-sided operator $S^\alpha_c=L_c\alpha$ is the map $(x_-,x_+)\mapsto(c_-x_+,c_+x_-)$; it is self-adjoint exactly when $c=\delta(c)$, that is $c_-=\bar c_+$ and $c_+=\bar c_-$, and unitary exactly when $|c_\pm|=1$. The self-adjoint unitary two-sided operators are therefore the $S^\alpha_c$ with $c=(w,\bar w)$ and $|w|=1$, a circle of operators, each the composition of $\alpha$ with multiplication by the unimodular element $c$; the two of them with $w=\pm1$ are $\pm\alpha$.
 
 **Example (the reflection of the circle).** Let $\Omega=\mathbb R/\mathbb Z$ with the Lebesgue measure and $\digamma_{\mathrm{map},0}(\theta)=-\theta$, so that $\alpha(x)(\theta)=x(-\theta)$. The even functions are the symmetric ones and the odd the antisymmetric; the characters split into the cosines and the sines. For $c(\theta)=\exp(2\pi i\theta)$ the two-sided operator $S^\alpha_c$ has $|c|=1$ and $c\,\alpha(c)=\exp(2\pi i\theta)\exp(-2\pi i\theta)=1$, so it is a unitary involution; its square is the identity and it belongs to the family of the corollary.
 

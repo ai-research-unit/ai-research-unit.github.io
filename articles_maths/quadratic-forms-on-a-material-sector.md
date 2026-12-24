@@ -24,7 +24,7 @@ $$
 $$
 $N^{-}$ is non-degenerate exactly when this intersection is zero. $H^{-}$ is non-degenerate because $H$ is positive definite. The radical of $N^{-}$ may be non-zero even when $N$ is non-degenerate on $A$: non-degeneracy of the ambient form does not pass to a subspace unless the subspace is non-degenerate for the polar form.
 
-**The orthogonality.** The $N$-orthogonal complement of $A^{-}$ in $A$ is $(A^{-})^{\perp_N}$; if $A^{-}$ is non-degenerate, then $A=A^{-}\oplus(A^{-})^{\perp_N}$. The complement need not be $A^{+}$ unless the involution is compatible with $N$ in the sense that $A^{+}$ and $A^{-}$ are $N$-orthogonal. In the biquaternion instance they are $N$-orthogonal.
+**The orthogonality.** The $N$-orthogonal complement of $A^{-}$ in $A$ is $(A^{-})^{\perp_N}$; if $A^{-}$ is non-degenerate, then $A=A^{-}\oplus(A^{-})^{\perp_N}$. The complement need not be $A^{+}$ unless the involution is compatible with $N$ in the sense that $A^{+}$ and $A^{-}$ are $N$-orthogonal. In the biquaternion instance the sectors are orthogonal for $\operatorname{Re}N$ only: $b_N(A^{+},A^{-})\subseteq i\mathbb R$ and $b_N(e_t,ie_t)=i\neq0$, so they are not $N$-orthogonal for the complex-valued $N$ ([The Orthogonality of the Two Sectors](the-orthogonality-of-the-two-sectors.html)).
 
 ## Signatures and the Orthogonal Decomposition
 

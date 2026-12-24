@@ -10,8 +10,8 @@ This article proves both, together with the refinements that make them usable: t
 Three boundaries are held.
 
 - The **notation and the groundwork** are those of *Measure-Theoretic Probability*: $(\Omega,\mathcal{F},\mathbb{P})$, $\mu_X$, $\mathbb{E}$, $\operatorname{Var}$, a.s., $\digamma_{\mathrm{map},X}(t) = \mathbb{E}[\exp(itX)]$, and the four modes of convergence with the implications established there. The **independence** and the **product measure** are *Independence and Conditional Expectation*, and the **conditional expectation** with its properties is used below.
-- The **martingale theory** — the maximal inequalities of Doob, the optional stopping theorem, the martingale convergence theorem and the martingale central limit theorem — is the subject of this article, and the **functional limit theory** and the invariance principle are deferred; where a result belongs there it is named and deferred.
-- The **ergodic-theoretic form** of the law of large numbers — the convergence of the time averages of a measure-preserving transformation, with independent sequences as the special case of a Bernoulli shift — is treated here and the comparison is made in the prose rather than in the proofs. No physics is invoked.
+- The **martingale theory** — the maximal inequalities of Doob, the optional stopping theorem, the martingale convergence theorem and the martingale central limit theorem — is the subject of *Martingales*, and the **functional limit theory** and the invariance principle are deferred to *Brownian Motion and Stochastic Calculus*; where a result belongs there it is named and deferred.
+- The **ergodic-theoretic form** of the law of large numbers — the convergence of the time averages of a measure-preserving transformation, with independent sequences as the special case of a Bernoulli shift — is treated in *Ergodic Theory* and the comparison is made in the prose rather than in the proofs. No physics is invoked.
 
 Throughout, $X_1, X_2, \dots$ are independent and identically distributed real random variables with mean $\mu = \mathbb{E}[X_1] \in \mathbb{R}$ and variance $\sigma^2 = \operatorname{Var}(X_1) \in (0,\infty)$ when the variance is finite; $S_n = X_1 + \cdots + X_n$ is the partial sum, $\bar X_n = S_n/n$ the sample mean, and $Z_n = (S_n - n\mu)/(\sigma\sqrt n)$ the standardised sum. The characteristic function is $\digamma_{\mathrm{map}}(t) = \mathbb{E}[\exp(itX_1)]$, the standard normal distribution is $N(0,1)$ with distribution function $\digamma_{\mathrm{cdf}}$, and $X_n \xrightarrow{d} X$ denotes convergence in distribution.
 
@@ -28,10 +28,10 @@ The characteristic function is the tool that converts a statement about distribu
 **Lemma (tail estimate).** For a probability measure with characteristic function $\digamma_{\mathrm{map}}$ and any $u > 0$,
 
 $$
-\mu\bigl((-\infty, -2/u] \cup [2/u, \infty)\bigr) \leq \frac{2}{u}\int_{-u}^{u}\bigl(1 - \Re\digamma_{\mathrm{map}}(t)\bigr)\, dt.
+\mu\bigl((-\infty, -2/u] \cup [2/u, \infty)\bigr) \leq \frac{1}{u}\int_{-u}^{u}\bigl(1 - \Re\digamma_{\mathrm{map}}(t)\bigr)\, dt.
 $$
 
-*Proof.* Integrate the identity $1 - \Re\digamma_{\mathrm{map}}(t) = \int (1 - \cos tx)\, d\mu(x)$ over $-u \le t \le u$ and use $(1/u)\int_{-u}^u(1-\cos tx)\,dt = 1 - \sin(ux)/(ux)$, which is at least $1/2$ for $|ux| \ge 2$; this last inequality gives, after dividing by $u$, the bound $\mu(|x|\ge 2/u)\le \frac{2}{u}\int_{-u}^{u}(1 - \Re\digamma_{\mathrm{map}}(t))\,dt$ on the union of the two tails.
+*Proof.* Integrate the identity $1 - \Re\digamma_{\mathrm{map}}(t) = \int (1 - \cos tx)\, d\mu(x)$ over $-u \le t \le u$ and use $(1/(2u))\int_{-u}^u(1-\cos tx)\,dt = 1 - \sin(ux)/(ux)$, which is at least $1/2$ for $|ux| \ge 2$; this last inequality gives, after dividing by $u$, the bound $\mu(|x|\ge 2/u)\le \frac{1}{u}\int_{-u}^{u}(1 - \Re\digamma_{\mathrm{map}}(t))\,dt$ on the union of the two tails.
 
 The continuity theorem is the reason the central limit theorem is proved by computing the limit of the characteristic functions: one computes $\digamma_{\mathrm{map},Z_n}(t) \to \exp(-t^2/2)$ for every $t$, observes that the limit is continuous, and invokes Lévy. The same pattern proves the convergence of the binomial to the normal, of the Poisson to the normal in the appropriate regime, and of the triangular-array limits of the next sections.
 
@@ -83,7 +83,7 @@ $$
 
 The cross term vanishes because $S_k\mathbf{1}_{A_k}$ is $\sigma(X_1,\dots,X_k)$-measurable and $S_n - S_k$ is independent of that $\sigma$-algebra with mean zero; dropping the two nonnegative terms leaves $\mathbb{E}[S_n^2] \geq \sum_k \lambda^2\mathbb{P}(A_k) = \lambda^2\mathbb{P}(A)$.
 
-The inequality is the martingale-type maximal bound in its independent-sum form, and it is the reason the strong law can be proved before the martingale theory is available; the general maximal inequality of Doob, contains it. The proof uses the independence only through the orthogonality of the past and the future, which is exactly the property the martingale theory abstracts.
+The inequality is the martingale-type maximal bound in its independent-sum form, and it is the reason the strong law can be proved before the martingale theory is available; the general maximal inequality of Doob contains it. The proof uses the independence only through the orthogonality of the past and the future, which is exactly the property the martingale theory abstracts.
 
 ### The Kolmogorov Strong Law
 
@@ -101,7 +101,7 @@ $$
 
 **Theorem (converse).** If the $X_n$ are independent and identically distributed with $\mathbb{E}|X_1| = \infty$ then $\limsup_n |\bar X_n| = \infty$ a.s., so the sample mean does not converge.
 
-The strong law is the probabilistic form of the pointwise ergodic theorem, and the correspondence is exact: the Bernoulli shift has i.i.d. coordinates, the time averages of the shift are the sample means, and the ergodic theorem, asserts the same almost-sure convergence for every measure-preserving transformation and every stationary process, with the independence and the identical distribution replaced by stationarity and the mean replaced by the space average.
+The strong law is the probabilistic form of the pointwise ergodic theorem, and the correspondence is exact: the Bernoulli shift has i.i.d. coordinates, the time averages of the shift are the sample means, and the ergodic theorem asserts the same almost-sure convergence for every measure-preserving transformation and every stationary process, with the independence and the identical distribution replaced by stationarity and the mean replaced by the space average.
 
 **Example (Borel's normal numbers).** Let $X_n$ be the $n$-th binary digit of a number $x \in [0,1]$, for $x$ chosen with Lebesgue measure. The digit sequence is i.i.d. Bernoulli$(1/2)$, so by the strong law the frequency of $1$s in the first $n$ digits tends to $1/2$ almost surely; applying the same theorem to the indicators of each finite block of digits shows that the frequency of every block of length $k$ tends to $2^{-k}$. The conclusion is Borel's theorem that almost every real number is normal to base $2$, and the argument extends to every base. Normality is a tail event of the digit sequence, so Kolmogorov's zero–one law already forces its probability to be $0$ or $1$; the strong law identifies it as $1$.
 
@@ -121,7 +121,7 @@ $$
 \digamma_{\mathrm{map}}(u) = 1 - \frac{u^2}{2} + o(u^2) \qquad \text{as } u \to 0,
 $$
 
-because $\digamma_{\mathrm{map}}(u) = \mathbb{E}[1 + iuX_1 - u^2X_1^2/2 + o(u^2))] = 1 - u^2/2 + o(u^2)$. Putting $u = t/(\sigma\sqrt n)$ and raising to the $n$-th power,
+because $\digamma_{\mathrm{map}}(u) = \mathbb{E}[1 + iuX_1 - u^2X_1^2/2 + o(u^2)] = 1 - u^2/2 + o(u^2)$. Putting $u = t/(\sigma\sqrt n)$ and raising to the $n$-th power,
 
 $$
 \digamma_{\mathrm{map},Z_n}(t) = \left(1 - \frac{t^2}{2n} + o\!\left(\frac{1}{n}\right)\right)^n \longrightarrow \exp(-t^2/2),
@@ -225,7 +225,7 @@ $$
 
 be the linearly interpolated random walk. Then $W_n$ converges in distribution to standard Brownian motion on $[0,1]$, in the topology of uniform convergence on the space of continuous functions.
 
-Donsker's theorem is the functional form of the central limit theorem, and it is the reason the central limit theorem is only the first of an infinite family of asymptotic statements about the random walk: the partial-sum process itself converges, after rescaling, to a Brownian motion, and every continuous functional of the walk converges to the corresponding functional of Brownian motion. The construction of Brownian motion and the stochastic calculus that this theorem initiates are not covered here, where the invariance principle is developed; the present article records it as the functional closure of the central limit theorem.
+Donsker's theorem is the functional form of the central limit theorem, and it is the reason the central limit theorem is only the first of an infinite family of asymptotic statements about the random walk: the partial-sum process itself converges, after rescaling, to a Brownian motion, and every continuous functional of the walk converges to the corresponding functional of Brownian motion. The construction of Brownian motion and the stochastic calculus that this theorem initiates are the subject of *Brownian Motion and Stochastic Calculus*, where the invariance principle is developed; the present article records it as the functional closure of the central limit theorem.
 
 ## Summary
 

@@ -53,7 +53,7 @@ The decomposition $A=A^{+}\oplus A^{-}$ is dimension-free. This article records 
 - **Minimal projections and carriers.** Peirce decomposition exists for every idempotent, but primitive idempotents may not exist; the carrier is a corner or a Hilbert $\mathrm{C}^{*}$-module.
 - **Unbounded operators.** The decomposition is algebraic on an O*-algebra; symmetric, essentially self-adjoint and self-adjoint differ; sums and commutators need domain conditions.
 - **Positivity in a general $*$-algebra.** The cone of squares may not be pointed ($A=\mathbb C[x]/(x^{2})$ with $x^{*}=x$ gives $x^{*}x=0$ with $x\neq0$); reducedness is needed for the informational cone but not for the decomposition.
-- **No canonical forms $N$ and $H$.** On a general $\mathrm{C}^{*}$-algebra there is only the norm, GNS inner products and Hilbert–Schmidt forms on ideals; the quadratic-form and stratas layer is finite-dimensional or sesquialgebraic.
+- **No canonical forms $N$ and $H$.** On a general $\mathrm{C}^{*}$-algebra there is only the norm, GNS inner products and Hilbert–Schmidt forms on ideals; the quadratic-form and strata layer is finite-dimensional or semialgebraic.
 
 ## Limits
 

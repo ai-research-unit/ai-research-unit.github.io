@@ -36,7 +36,7 @@ A^{+}=\mathrm{Herm}_n(\mathbb H),\qquad \dim_{\mathbb R}A^{+}=n(2n-1),
 $$
 the positive cone is the cone of quaternionic Hermitian positive semidefinite matrices, and the canonical trace is $\tau(a)=\sum_i\operatorname{Re}(a_{ii})$, with $\tau(1)=n$ and $\tau(e)=1$ for every minimal projection (a rank-one quaternionic projection). A state is a quaternionic Hermitian positive semidefinite matrix of trace one. The spectral theorem holds for quaternionic Hermitian matrices (the eigenvalues are real and may be taken in a canonical form; the diagonalisation uses unitary quaternionic matrices). The entropy is $-\tau(\rho\log\rho)$ with $0\le S(\rho)\le\log n$.
 
-**Complexification.** $M_n(\mathbb H)\otimes_{\mathbb R}\mathbb C\cong M_{2n}(\mathbb C)$ as complex algebras. The involution complexifies as well and is a positive involution on $M_{2n}(\mathbb C)$, conjugate to the conjugate-transpose involution; its fixed space is the complexification of $\mathrm{Herm}_n(\mathbb H)$ (of complex dimension $n(2n-1)$) and is not $\mathrm{Herm}_{2n}(\mathbb C)$.
+**Complexification.** $M_n(\mathbb H)\otimes_{\mathbb R}\mathbb C\cong M_{2n}(\mathbb C)$ as complex algebras. The involution complexifies as well and becomes a positive involution on $M_{2n}(\mathbb C)$, conjugate to the conjugate-transpose involution; its fixed space is $\mathrm{Herm}_{2n}(\mathbb C)$ up to that conjugation, of real dimension $4n^{2}$. The complexification of the Hermitian slice $\mathrm{Herm}_n(\mathbb H)$ is the proper complex subspace $\mathrm{Herm}_n(\mathbb H)\otimes_{\mathbb R}\mathbb C$ of complex dimension $n(2n-1)$, and it is not $\mathrm{Herm}_{2n}(\mathbb C)$.
 
 ## The Minimal Case
 

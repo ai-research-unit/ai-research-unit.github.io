@@ -36,7 +36,7 @@ $$
 $$
 with $\delta=\sigma\alpha$; on the commutative algebra, where $S^\alpha_{a,b}=S^\alpha_{ab}$, this is $\bigl(S^\alpha_c\bigr)^*=S^\alpha_{\delta(c)}$.
 
-*Proof.* The operator is the composite $S^\alpha_{a,b}=L_a\,\alpha\,R_b$, and the adjoint of a product is the product of the adjoints in reverse order, $(L_a\alpha R_b)^*=R_b^*\alpha^*L_a^*$. By *The Adjoint of the Left Multiplication on the Algebra of Random Variables*, earlier in this category, $L_a^*=L_{a^*}$ and $R_b^*=R_{b^*}=L_{b^*}$, and $\alpha^*=\alpha$ because the grade involution is self-adjoint; hence $(S^\alpha_{a,b})^*=L_{b^*}\alpha L_{a^*}$. Using $\alpha L_{a^*}=L_{\alpha(a^*)}\alpha$ and the commutativity, this is $L_{b^*\alpha(a^*)}\alpha$. A direct computation of $S^\alpha_{\delta(a),\delta(b)}=L_{\delta(a)}\alpha L_{\delta(b)}=L_{\delta(a)}L_{\alpha\delta(b)}\alpha$ gives the coefficient $\delta(a)\,\alpha\delta(b)$. Now $\delta(a)=(\alpha(a))^*=\alpha(a^*)$ because $\alpha$ commutes with the conjugation, and $\alpha\delta(b)=\alpha\sigma\alpha(b)=\sigma(b)=b^*$ because $\alpha^2=\mathrm{id}$ and $\alpha\sigma=\sigma\alpha$; the coefficient is therefore $\alpha(a^*)\,b^*=b^*\,\alpha(a^*)$ by the commutativity, which matches the coefficient $b^*\alpha(a^*)$ of $L_{b^*}\alpha L_{a^*}$.
+*Proof.* On the commutative algebra the operator factorises as $S^\alpha_{a,b}=L_{ab}\alpha$, since $a\alpha(x)b=(ab)\alpha(x)$; the adjoint of a product reverses the order, so $(S^\alpha_{a,b})^*=\alpha^*L_{(ab)^*}=\alpha L_{(ab)^*}$ using $L_c^*=L_{c^*}$ of *The Adjoint of the Left Multiplication on the Algebra of Random Variables*, earlier in this category, and $\alpha^*=\alpha$. Moving $\alpha$ past the multiplication gives $\alpha L_{(ab)^*}=L_{\alpha((ab)^*)}\alpha=L_{\delta(ab)}\alpha=S^\alpha_{\delta(ab)}$, and $\delta(ab)=\delta(a)\delta(b)$ by the multiplicativity of $\delta$. Since $S^\alpha_{\delta(a),\delta(b)}=L_{\delta(a)\delta(b)}\alpha=S^\alpha_{\delta(ab)}$, this is the stated formula.
 
 **Corollary (the two readings).** The adjoint of the two-sided operator with the parameters $(a,b)$ is the two-sided operator with the parameters $(\alpha(a^*),\alpha(b^*))$; when $\alpha=\mathrm{id}$ this is the unsigned two-sided operator adjoint $\mathcal{T}_{a,b}^*=\mathcal{T}_{a^*,b^*}$, and the twist is the whole effect of the grading.
 
@@ -46,19 +46,19 @@ with $\delta=\sigma\alpha$; on the commutative algebra, where $S^\alpha_{a,b}=S^
 
 **Theorem (products).** The signed two-sided operators compose by
 $$
-\boxed{\;S^\alpha_{a,b}\,S^\alpha_{c,d}=S^\alpha_{a\alpha(c),\alpha(d)b}\;},
+\boxed{\;S^\alpha_{a,b}\,S^\alpha_{c,d}=T_{a\alpha(c),\alpha(d)b}=L_{ab\,\alpha(cd)}\;},
 $$
-and the adjoint reverses the product, $(S^\alpha_{a,b}S^\alpha_{c,d})^*=(S^\alpha_{c,d})^*(S^\alpha_{a,b})^*$; the map $(a,b)\mapsto S^\alpha_{a,b}$ is a representation of the semidirect product of the algebra with its grade involution.
+the product being an **unsigned** two-sided operator, and the adjoint reverses the product, $(S^\alpha_{a,b}S^\alpha_{c,d})^*=(S^\alpha_{c,d})^*(S^\alpha_{a,b})^*$; the class of the signed two-sided operators is closed under the adjoint but not under composition.
 
-*Proof.* Composing, $(S^\alpha_{a,b}S^\alpha_{c,d})(x)=a\alpha(c\alpha(x)d)b=a\alpha(c)\,\alpha^2(x)\,\alpha(d)b=S^\alpha_{a\alpha(c),\alpha(d)b}(x)$; the anti-multiplicativity of the adjoint is the general property, and the representation statement is the multiplicativity just computed.
+*Proof.* Composing, $(S^\alpha_{a,b}S^\alpha_{c,d})(x)=a\alpha(c\alpha(x)d)b=a\alpha(c)\,x\,\alpha(d)b=L_{ab\,\alpha(cd)}(x)$ by the commutativity of the algebra; the anti-multiplicativity of the adjoint is the general property, and the product is unsigned because the two grade involutions cancel.
 
 **Theorem (square and involution).** On the commutative algebra the two-sided operator is $S^\alpha_c$ with $c=ab$, its square is
 $$
-\boxed{\;\bigl(S^\alpha_c\bigr)^2=S^\alpha_{c\,\alpha(c)}\;},
+\boxed{\;\bigl(S^\alpha_c\bigr)^2=L_{c\,\alpha(c)}\;},
 $$
-and it is an involution exactly when $c\,\alpha(c)=1$, that is when $c$ is an $\alpha$-cocycle; the involutive signed two-sided operators form a group under multiplication.
+an unsigned left multiplication, and it is an involution exactly when $c\,\alpha(c)=1$, that is when $c$ is an $\alpha$-cocycle; the $\alpha$-cocycles form a group under multiplication.
 
-*Proof.* The square is $(L_c\alpha)^2=L_c\alpha L_c\alpha=L_cL_{\alpha(c)}\alpha^2=L_{c\alpha(c)}=S^\alpha_{c\alpha(c)}$; the involution is the square equal to the identity, which is $c\alpha(c)=1$; the $\alpha$-cocycles are closed under multiplication and inversion because $\alpha$ is an involution.
+*Proof.* The square is $(L_c\alpha)^2=L_c\alpha L_c\alpha=L_cL_{\alpha(c)}\alpha^2=L_{c\alpha(c)}$; the involution is the square equal to the identity, which is $c\alpha(c)=1$; the $\alpha$-cocycles are closed under multiplication and inversion because $\alpha$ is an involution.
 
 ## The Comparison with the Ring
 
@@ -76,7 +76,7 @@ and it is an involution exactly when $c\,\alpha(c)=1$, that is when $c$ is an $\
 
 **Example (the grade involution).** For $a=b=1$ the two-sided operator is $\alpha=S^\alpha_1$, and $\delta(1)=1$, so $\alpha^*=\alpha$; the involution is self-adjoint, unitary and an involution, and its adjoint is itself.
 
-**Example (the swapped two-atom algebra).** For $\Omega=\{\omega_-,\omega_+\}$ with the uniform probability, $\alpha(x_-,x_+)=(x_+,x_-)$ and the parameters $a=(a_-,a_+)$, $b=(b_-,b_+)$, the two-sided operator is $S^\alpha_{a,b}(x_-,x_+)=(a_-b_+x_+,a_+b_-x_-)$; the adjoint has the parameters $\delta(a)=(\bar a_+,\bar a_-)$ and $\delta(b)=(\bar b_+,\bar b_-)$, that is $S^\alpha_{\delta(a),\delta(b)}(x_-,x_+)=(\delta(a)_-\delta(b)_+x_+,\delta(a)_+\delta(b)_-x_-)=(\bar a_+\bar b_-x_+,\bar a_-\bar b_+x_-)$; the direct adjoint of the diagonal action $(x_-,x_+)\mapsto(a_-b_+x_+,a_+b_-x_-)$ is the diagonal action by the conjugates $(\overline{a_+b_-},\overline{a_-b_+})$ $=(\bar a_+\bar b_-,\bar a_-\bar b_+)$, in agreement.
+**Example (the swapped two-atom algebra).** For $\Omega=\{\omega_-,\omega_+\}$ with the uniform probability, $\alpha(x_-,x_+)=(x_+,x_-)$ and the parameters $a=(a_-,a_+)$, $b=(b_-,b_+)$, the two-sided operator is $S^\alpha_{a,b}(x_-,x_+)=(a_-b_-x_+,a_+b_+x_-)$; the adjoint has the parameters $\delta(a)=(\bar a_+,\bar a_-)$ and $\delta(b)=(\bar b_+,\bar b_-)$, that is $S^\alpha_{\delta(a),\delta(b)}(x_-,x_+)=(\delta(a)_-\delta(b)_-x_+,\delta(a)_+\delta(b)_+x_-)=(\bar a_+\bar b_+x_+,\bar a_-\bar b_-x_-)$; the direct adjoint of the action $(x_-,x_+)\mapsto(a_-b_-x_+,a_+b_+x_-)$ is the action by the conjugate parameters $(\bar a_+\bar b_+,\bar a_-\bar b_-)$, in agreement.
 
 **Example (the unitary two-sided operators).** On the commutative algebra the two-sided operator $S^\alpha_c$ is unitary exactly when $|c|=1$ and self-adjoint exactly when $\alpha(c)=c^*$; the two conditions together give the unitary self-adjoint signed two-sided operators, the moduli-one $\alpha$-Hermitian elements, among which the reflection $\alpha=S^\alpha_1$ is the trivial one and the unimodular cocycles $c\alpha(c)=1$ are the involutions.
 
@@ -90,7 +90,7 @@ The adjoint of the signed two-sided operator $S^\alpha_{a,b}(x)=a\alpha(x)b$ on 
 $$
 \bigl(S^\alpha_{a,b}\bigr)^*=S^\alpha_{\delta(a),\delta(b)},\qquad \delta=\sigma\alpha=\alpha\sigma ,
 $$
-the same formula as on a noncommutative ring but derived here from the invariance of the expectation form, $L_a^*=L_{a^*}$, together with the twist $\delta$. The two-sided operators compose by $S^\alpha_{a,b}S^\alpha_{c,d}=S^\alpha_{a\alpha(c),\alpha(d)b}$, the adjoint reverses the product, the square on the commutative algebra is $(S^\alpha_c)^2=S^\alpha_{c\alpha(c)}$, and the two-sided operator is an involution exactly for the $\alpha$-cocycles $c\alpha(c)=1$, self-adjoint exactly for the $\alpha$-Hermitian elements $\alpha(c)=c^*$, and unitary exactly for the moduli-one elements $|c|=1$. The signed left multiplication and its adjoint are *The Signed Adjoint of the Left Multiplication on the Algebra of Random Variables*, the later article of this category, and the reflections and their adjoints are *The Signed Adjoint of the Reflection on the Algebra of Random Variables*, the later article of this category.
+the same formula as on a noncommutative ring but derived here from the invariance of the expectation form, $L_a^*=L_{a^*}$, together with the twist $\delta$. The two-sided operators compose to the unsigned $S^\alpha_{a,b}S^\alpha_{c,d}=T_{a\alpha(c),\alpha(d)b}=L_{ab\,\alpha(cd)}$, the adjoint reverses the product, the square on the commutative algebra is $(S^\alpha_c)^2=L_{c\alpha(c)}$, and the two-sided operator is an involution exactly for the $\alpha$-cocycles $c\alpha(c)=1$, self-adjoint exactly for the $\alpha$-Hermitian elements $\alpha(c)=c^*$, and unitary exactly for the moduli-one elements $|c|=1$. The signed left multiplication and its adjoint are *The Signed Adjoint of the Left Multiplication on the Algebra of Random Variables*, the later article of this category, and the reflections and their adjoints are *The Signed Adjoint of the Reflection on the Algebra of Random Variables*, the later article of this category.
 
 ## Summary of Notation
 
@@ -100,8 +100,8 @@ the same formula as on a noncommutative ring but derived here from the invarianc
 | $\langle x,y\rangle=\digamma_{\mathrm{map}}(xy^*)$ | the form of the category |
 | $\delta=\sigma\alpha=\alpha\sigma$ | the twisted involution |
 | $(S^\alpha_{a,b})^*=S^\alpha_{\delta(a),\delta(b)}$ | the adjoint |
-| $S^\alpha_{a,b}S^\alpha_{c,d}=S^\alpha_{a\alpha(c),\alpha(d)b}$ | the product |
-| $(S^\alpha_c)^2=S^\alpha_{c\alpha(c)}$ | the square |
+| $S^\alpha_{a,b}S^\alpha_{c,d}=T_{a\alpha(c),\alpha(d)b}=L_{ab\,\alpha(cd)}$ | the product, unsigned |
+| $(S^\alpha_c)^2=L_{c\alpha(c)}$ | the square, unsigned |
 | $c\alpha(c)=1$ | the involutions |
 | $\alpha(c)=c^*$ | the self-adjoint two-sided operators |
 | $|c|=1$ | the unitary two-sided operators |

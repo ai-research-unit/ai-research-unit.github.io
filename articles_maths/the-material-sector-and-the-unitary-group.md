@@ -26,9 +26,9 @@ For a unital $\mathrm{C}^{*}$-algebra $A$, the unitary group is $U(A)=\{u\in A:u
 
 If $-1\notin\sigma(u)$ for a unitary $u$, the Cayley transform
 $$
-X=i(u-1)(u+1)^{-1}\in A^{-}
+X=(u-1)(u+1)^{-1}\in A^{-}
 $$
-is skew-adjoint and $u=(1-iX)^{-1}(1+iX)$; the map is a bijection between the unitaries with $-1\notin\sigma(u)$ and the skew-adjoint elements. The condition $-1\in\sigma(u)$ is the obstruction (the unitary $-1$ itself is the limit).
+is skew-adjoint and $u=(1+X)(1-X)^{-1}$; the map is a bijection between the unitaries with $-1\notin\sigma(u)$ and the skew-adjoint elements. The condition $-1\in\sigma(u)$ is the obstruction (the unitary $-1$ itself is the limit). With the factor $i$ included, $H=i(u-1)(u+1)^{-1}=iX$ is self-adjoint, hence in $A^{+}$, not in $A^{-}$.
 
 ## One-Parameter Groups and Stone's Theorem
 
@@ -41,7 +41,7 @@ For $u\in U(A)$ the inner automorphism $\alpha_u(a)=uau^{*}$ preserves $A^{+}$ a
 ## Examples
 
 - $A=M_n(\mathbb C)$: $U(A)=U(n)$, $A^{-}=\mathfrak u(n)$.
-- $A=M_n(\mathbb C)$ with trace zero: $\mathfrak{su}(n)$.
+- $A=M_n(\mathbb C)$: the trace-zero part of $A^{-}=\mathfrak u(n)$ is $\mathfrak{su}(n)$, the Lie algebra of $SU(n)$; trace-zero matrices are not closed under multiplication, so this is a subspace of the sector, not the sector of another involution.
 - $A=M_n(\mathbb R)$ with transpose: $U(A)=O(n)$, $A^{-}=\mathfrak{so}(n)$.
 - $A=B(H)$: $U(A)$ the unitaries, $A^{-}$ the bounded skew-adjoint operators $\mathrm{Skew}(B(H))$.
 - A von Neumann algebra: normal unitaries and the normal skew-adjoint part.
