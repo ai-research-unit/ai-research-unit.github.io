@@ -38,6 +38,7 @@ The state is mixed because $\lvert\vec s\rvert<1$, and polarised because $\lvert
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
+| the apotent stratum on the informational sector: the cell, the three components, the sign split, the positive cone, the trace-one section | [The Regular Radial Stratum in the Informational Sector: Apotent Elements](../articles_maths/the-regular-radial-stratum-in-the-informational-sector-apotent-elements.html) |
 | the apotent stratum: shape, spectrum, eigenbasis and products | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html) |
 | the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |

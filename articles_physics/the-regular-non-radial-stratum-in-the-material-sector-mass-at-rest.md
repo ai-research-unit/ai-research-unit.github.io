@@ -30,6 +30,7 @@ so the two modes coincide. The element is $i p_0e_t$, a scaled copy of the unipo
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
+| the scaled-unipotent stratum on the material sector: the punctured imaginary scalar line, negative regular throughout, the boundary, the congruence orbit | [The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html) |
 | the scaled-unipotent stratum: the scalar line and the Jordan face | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
 | the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |

@@ -5060,7 +5060,7 @@
 <!-- the split-quaternion algebra with its positive involution (sector Sym_2(R)); the real matrix algebra M_2(R); the state disc and entropy. -->
 
 <a href="articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
-<!-- the biquaternion algebra B = C tensor H = M_2(C); the sector Herm_2(C); the trace 2 Sc; the states; the pointer to the nineteen-article Part VIII series and to the classification of the minimal complex case. -->
+<!-- the biquaternion algebra B = C tensor H = M_2(C); the sector Herm_2(C); the trace 2 Sc; the states; the pointer to the twenty-three-article Part VIII series and to the classification of the minimal complex case. -->
 
 <a href="articles_maths/the-informational-sector-of-the-split-biquaternions.html">The Informational Sector of the Split Biquaternions</a>
 <!-- the split-biquaternion algebra C_spl tensor H = H + H; the sector {a e_t + j q'}; the Jordan algebra; the absent positive cone and states; comparison with the biquaternion sector. -->
@@ -8766,7 +8766,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 #### Informational Theory on Biquaternions
 
-<!-- the nineteen-article series is the specialisation of the Finite-Dimensional Theory at B = C tensor H = M_2(C); the lead is stated before the groups; the subheadings match the finite-dimensional block; the instance article is in The Informational Sector. -->
+<!-- the twenty-three-article series is the specialisation of the Finite-Dimensional Theory at B = C tensor H = M_2(C); the lead is stated before the groups; the subheadings match the finite-dimensional block; the instance article is in The Informational Sector. -->
 
 <a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>
 <!-- lead: states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$; purity, the light cone and the norm; von Neumann and relative entropy; the diagonal Shannon specialization. -->
@@ -8775,6 +8775,20 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <a href="articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
 <!-- the general-theory instance article: $\mathbb B\cong M_2(\mathbb C)$, $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$, the trace $2\,\mathrm{Sc}$, the qubit reading and the carrier coordinates. -->
+
+##### Regularity and Radiality
+
+<a href="articles_maths/the-regular-radial-stratum-in-the-informational-sector-apotent-elements.html">The Regular Radial Stratum in the Informational Sector: Apotent Elements</a>
+<!-- the cell $\Sigma_{11}\cap\mathbb B_\Psi$: open dense complement of the null cone and the real scalar line; three components; real spectrum and orthogonal eigenbasis; the positive cone, the trace-one section and the state ball; the adjoint action; squaring; the exchange. -->
+
+<a href="articles_maths/the-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Informational Sector: Scaled Unipotent Elements</a>
+<!-- the punctured real scalar line; positive regular throughout; scaled unipotent with shape $e_t$; the trace-one point $\tfrac12 e_t$; the boundary; squaring; the exchange. -->
+
+<a href="articles_maths/the-non-regular-radial-stratum-in-the-informational-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Informational Sector: Scaled Idempotent Elements</a>
+<!-- the punctured Hermitian cone; two sheets; rank one; the idempotents of the sector; the pure boundary sphere on the trace-one hyperplane; the congruence; squaring; the exchange. -->
+
+<a href="articles_maths/the-non-regular-non-radial-stratum-in-the-informational-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Informational Sector: Nilpotent Elements</a>
+<!-- the origin alone; the complex quadric cone and its isotropic lines; trace zero and not a state; fixed by the congruence, the squaring and the exchange. -->
 
 ##### Channels and Measurements
 
@@ -8862,6 +8876,18 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
 <!-- the predicates $N$ and $B^2$; the four cells, dimensions and components; boundaries; the map by the central $i$; the idempotent bridge; the detailed spectrum, orbits and boundaries of each cell. -->
 
+<a href="articles_maths/the-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The Regular Radial Stratum in the Material Sector: Apotent Elements</a>
+<!-- the cell $\Sigma_{11}\cap\mathbb B_\Phi$: open dense complement of the null cone and the imaginary scalar line; three components; purely imaginary distinct spectrum; the sign split; the congruence; squaring; the exchange. -->
+
+<a href="articles_maths/the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a>
+<!-- the punctured imaginary scalar line; negative regular throughout; scaled unipotent with shape $e_t$ in the other sector; boundary; the congruence orbit; squaring; the exchange. -->
+
+<a href="articles_maths/the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements</a>
+<!-- the punctured material null cone; two sheets; rank one; the rank-one Hermitian idempotents in the other sector; the congruence; squaring; the exchange. -->
+
+<a href="articles_maths/the-non-regular-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Material Sector: Nilpotent Elements</a>
+<!-- the origin alone; the complex quadric cone and its isotropic lines; the zero spectrum and the many-valued rescaling scalar; fixed by the congruence, the squaring and the exchange. -->
+
 ##### Congruence and Orbits
 
 <a href="articles_maths/material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
@@ -8914,6 +8940,11 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <a href="articles_maths/synthesis-what-transfers-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
 <!-- the closing classification: identities transferring verbatim, signs reversed, structures present on one sector only, and statements that do not transfer. -->
+
+##### The Sign of the Norm
+
+<a href="articles_maths/synthesis-the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>
+<!-- the inertias of $N$ on the two sectors; the sign rule of the exchange; the refined partition into five cells and eight components; the sign-pure regular non-radial cells; the positive cone on the informational sector only; squaring loses the sign; the exchange of the cone. -->
 
 ##### Instances and Examples
 

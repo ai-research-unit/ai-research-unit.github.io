@@ -28,6 +28,7 @@ which is distinct and non-zero under the two predicates. On the timelike branch 
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
+| the apotent stratum on the material sector: the cell, the three components, the sign split, the congruence and squaring | [The Regular Radial Stratum in the Material Sector: Apotent Elements](../articles_maths/the-regular-radial-stratum-in-the-material-sector-apotent-elements.html) |
 | the apotent stratum: shape, spectrum, eigenbasis, products and inverses | [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html) |
 | the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |

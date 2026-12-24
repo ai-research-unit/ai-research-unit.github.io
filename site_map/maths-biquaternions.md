@@ -630,6 +630,16 @@
 
 <a href="../articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
 
+##### Regularity and Radiality
+
+<a href="../articles_maths/the-regular-radial-stratum-in-the-informational-sector-apotent-elements.html">The Regular Radial Stratum in the Informational Sector: Apotent Elements</a>
+
+<a href="../articles_maths/the-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Informational Sector: Scaled Unipotent Elements</a>
+
+<a href="../articles_maths/the-non-regular-radial-stratum-in-the-informational-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Informational Sector: Scaled Idempotent Elements</a>
+
+<a href="../articles_maths/the-non-regular-non-radial-stratum-in-the-informational-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Informational Sector: Nilpotent Elements</a>
+
 ##### Channels and Measurements
 
 <a href="../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
@@ -694,6 +704,14 @@
 
 <a href="../articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
 
+<a href="../articles_maths/the-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The Regular Radial Stratum in the Material Sector: Apotent Elements</a>
+
+<a href="../articles_maths/the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a>
+
+<a href="../articles_maths/the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements</a>
+
+<a href="../articles_maths/the-non-regular-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Material Sector: Nilpotent Elements</a>
+
 ##### Congruence and Orbits
 
 <a href="../articles_maths/material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
@@ -733,6 +751,10 @@
 ##### Transfer and Limits
 
 <a href="../articles_maths/synthesis-what-transfers-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
+
+##### The Sign of the Norm
+
+<a href="../articles_maths/synthesis-the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>
 
 ##### Instances and Examples
 

@@ -40,6 +40,7 @@ The idempotent is Hermitian and lies in the informational sector, not in the mat
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
+| the scaled-idempotent stratum on the material sector: the punctured material null cone, both sheets, the rank-one idempotents of the other sector | [The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html) |
 | the scaled-idempotent stratum: the cone, the idempotent and the scaling | [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html) |
 | the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the restriction to the material slice and the dimension count | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article supplies explicit elements in both sectors, their images under the central exchange and the squaring map, their spectra and their form values. The arithmetic is exact; the tables illustrate the six comparison articles and introduce no new result.
+This article supplies explicit elements in both sectors, their images under the central exchange and the squaring map, their spectra and their form values. The arithmetic is exact; the tables illustrate the eight comparison articles and introduce no new result.
 
 ## The Source Table
 

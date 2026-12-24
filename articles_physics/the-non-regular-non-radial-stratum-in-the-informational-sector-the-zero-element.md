@@ -29,6 +29,7 @@ The informational share of the nilpotent stratum is the single origin: the zero 
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
+| the nilpotent stratum on the informational sector: the origin alone, and the complex quadric cone it cuts at its apex | [The Non-Regular Non-Radial Stratum in the Informational Sector: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-in-the-informational-sector-nilpotent-elements.html) |
 | the nilpotent stratum: the complex nilpotent cone and the ladder | [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html) |
 | the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |

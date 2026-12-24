@@ -93,17 +93,21 @@ so $N$ is preserved exactly when $|N(\tilde Q)|=1$; on a real slice this is $N(\
 
 ## Order of the Series
 
-The series has ten articles: this lead and nine entries. It has no `Instances` group: the whole series is the biquaternion instance, and its Part V summary pointer is [The Biquaternion Material Sector](the-biquaternion-material-sector.html).
+The series has fourteen articles: this lead and thirteen entries. It has no `Instances` group: the whole series is the biquaternion instance, and its Part V summary pointer is [The Biquaternion Material Sector](the-biquaternion-material-sector.html).
 
 1. [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html)
 2. [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html)
 3. [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html)
 4. [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html)
-5. [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html)
-6. [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html)
-7. [The Derivative, Regularity and the d'Alembertian in the Material Sector](material-theory-derivative-regularity-and-the-dalembertian.html)
-8. [The Fourier Transform and Plancherel in the Material Sector](material-theory-fourier-transform-and-plancherel.html)
-9. [The Symplectic Structure and the Exterior Square of the Material Sector](material-theory-symplectic-structure-and-exterior-square.html)
+5. [The Regular Radial Stratum in the Material Sector: Apotent Elements](the-regular-radial-stratum-in-the-material-sector-apotent-elements.html)
+6. [The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements](the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html)
+7. [The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements](the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html)
+8. [The Non-Regular Non-Radial Stratum in the Material Sector: Nilpotent Elements](the-non-regular-non-radial-stratum-in-the-material-sector-nilpotent-elements.html)
+9. [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html)
+10. [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html)
+11. [The Derivative, Regularity and the d'Alembertian in the Material Sector](material-theory-derivative-regularity-and-the-dalembertian.html)
+12. [The Fourier Transform and Plancherel in the Material Sector](material-theory-fourier-transform-and-plancherel.html)
+13. [The Symplectic Structure and the Exterior Square of the Material Sector](material-theory-symplectic-structure-and-exterior-square.html)
 
 ## Limits
 

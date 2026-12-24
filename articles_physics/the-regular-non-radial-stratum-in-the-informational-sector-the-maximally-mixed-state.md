@@ -38,6 +38,7 @@ This is the single state with Bloch vector $\vec s=0$: the centre of the Bloch b
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
+| the scaled-unipotent stratum on the informational sector: the punctured real scalar line, positive regular throughout, the trace-one point | [The Regular Non-Radial Stratum in the Informational Sector: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html) |
 | the scaled-unipotent stratum: the scalar line and the Jordan face | [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html) |
 | the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |

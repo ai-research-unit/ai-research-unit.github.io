@@ -8,14 +8,16 @@ The synthesis does not introduce a third slice. It compares the two existing sec
 
 **Boundary.** This is pure mathematics. It uses the algebra, its involutions, its products, forms and norms, its subsets and its group actions. It does not assume a physical energy, mass, time, dynamics, probability interpretation, state or entropy. When the word “conservation” occurs, it names invariance under a named group action and nothing more.
 
-**Order of the six.** The series has seven articles: this lead and six comparison articles:
+**Order of the eight.** The series has nine articles: this lead and eight comparison articles:
 
 1. [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html)
 2. [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html)
-3. [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html)
-4. [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html)
-5. [What Transfers Between the Two Theories and What Does Not](synthesis-what-transfers-and-what-does-not.html)
-6. [Examples and Computed Tables for the Two Sectors](synthesis-examples-and-computed-tables.html)
+3. [The Four Sector Invariants and the Two Norms on Biquaternions](synthesis-the-four-sector-invariants-and-the-two-norms.html)
+4. [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html)
+5. [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html)
+6. [What Transfers Between the Two Theories and What Does Not](synthesis-what-transfers-and-what-does-not.html)
+7. [The Sign of the Norm on the Two Sectors](synthesis-the-sign-of-the-norm-on-the-two-sectors.html)
+8. [Examples and Computed Tables for the Two Sectors](synthesis-examples-and-computed-tables.html)
 
 ## The Source Table
 

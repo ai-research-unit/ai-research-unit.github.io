@@ -43,6 +43,7 @@ The cell is the scaled-idempotent stratum on the informational slice: every elem
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
+| the scaled-idempotent stratum on the informational sector: the punctured Hermitian cone, the idempotents of the sector, the trace-one sphere | [The Non-Regular Radial Stratum in the Informational Sector: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-in-the-informational-sector-scaled-idempotent-elements.html) |
 | the scaled-idempotent stratum: the cone, the idempotent and the scaling | [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html) |
 | the definition of the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
 | the restriction to the informational slice and the state slice | [The Two Indefinite Slices, Dimensions, Mass and Purity](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
