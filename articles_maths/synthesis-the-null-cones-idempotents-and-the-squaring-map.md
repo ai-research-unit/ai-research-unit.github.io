@@ -123,6 +123,8 @@ $$
 \det d(\tilde Q_1^2)_{\tilde Q_1}=-16\,N(\tilde Q_1)\,q'_t{}^2.
 $$
 
+In the target coordinates $(q_t,\vec q')=(-a,\vec b)$ of the image the determinant is $+16\,N(\tilde Q_1)\,q'_t{}^2$.
+
 Hence the critical set is the union of the null cone and the vector carrier $\mathfrak{k}=\{q'_t=0\}=\mathbb{R}^3$. Off this set the squaring map is a local diffeomorphism onto its image; on the null cone and the carrier it drops rank. The image cone is the negative component of $\{N\ge0\}$ in $\mathbb{B}_\Psi$, and the positive cone $C$ is the other component; their boundaries are the two opposite sheets of the null cone, and the cones meet only at $0$.
 
 ## The Two Maps Compared

@@ -63,7 +63,7 @@ the centraliser of $x$ in $U_\sigma$. The stabiliser of $x$ in $G_N$ is
 $$
 \{g\in G_N:gx\sigma(g)=x\}.
 $$
-If $x\in A^{\times}$ is invertible, the second condition is equivalent to $\sigma(g)=x^{-1}gx$.
+If $x\in A^{\times}$ is invertible, the second condition is equivalent to $\sigma(g)^{-1}=x^{-1}gx$.
 
 *Proof.* $\mathrm{Ad}_u x=uxu^{-1}=x$ is equivalent to $ux=xu$; the second is the definition. If $x$ is invertible, $gx\sigma(g)=x$ is equivalent to $x^{-1}gx=\sigma(g)^{-1}$.
 

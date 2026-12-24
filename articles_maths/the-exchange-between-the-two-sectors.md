@@ -15,7 +15,7 @@ $$
 
 **Proposition (the square of an exchange).** If $J$ is an exchange then $J^{2}$ commutes with $\sigma$ and preserves each sector. A pair of exchanges differs by a real-linear isomorphism commuting with $\sigma$ and preserving both sectors; the set of exchanges is a torsor for $\mathrm{GL}(A^{+})\times\mathrm{GL}(A^{-})$.
 
-*Proof.* From $J\sigma=-\sigma J$ and $\sigma^{2}=\mathrm{id}$, multiplying on the left by $J^{-1}$ gives $\sigma=-J^{-1}\sigma J$, that is $J\sigma J^{-1}=-\sigma$. Squaring, $J^{2}\sigma J^{-2}=\sigma$, so $J^{2}$ commutes with $\sigma$; since $J$ swaps the sectors, $J^{2}$ preserves each. If $J_{1},J_{2}$ are exchanges, then $T=J_{2}^{-1}J_{1}$ preserves each sector and commutes with $\sigma$; conversely composing an exchange with any $\sigma$-commuting isomorphism preserving the sectors gives an exchange.
+*Proof.* From $J\sigma=-\sigma J$ and $\sigma^{2}=\mathrm{id}$, multiplying on the left by $J^{-1}$ gives $\sigma=-J^{-1}\sigma J$, that is $J^{-1}\sigma J=-\sigma$. Hence $J^{2}\sigma=J(J\sigma)=J(-\sigma J)=-(J\sigma)J=\sigma J^{2}$, so $J^{2}$ commutes with $\sigma$; since $J$ swaps the sectors, $J^{2}$ preserves each. If $J_{1},J_{2}$ are exchanges, then $T=J_{2}^{-1}J_{1}$ preserves each sector and commutes with $\sigma$; conversely composing an exchange with any $\sigma$-commuting isomorphism preserving the sectors gives an exchange.
 
 **Proposition (existence).** An exchange exists if and only if $\dim A^{+}=\dim A^{-}$. In that case it can be chosen with $J^{2}=-\mathrm{id}$.
 

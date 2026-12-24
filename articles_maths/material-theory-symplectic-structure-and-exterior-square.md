@@ -18,12 +18,12 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 
 ## Alternating Forms on the Real Slice
 
-The material slice $\mathbb B_\Phi$ has the real basis $ie_t,\vec e_x,\vec e_y,\vec e_z$; write $\tilde Q_1=iq'_{1t}e_t+\vec q_1$ with real coordinates $q'_{1t},\vec q_1$. The alternating forms on $\mathbb B_\Phi$ are $\Lambda^2\mathbb B_\Phi^*$, of real dimension $\binom{4}{2}=6$, with basis
+The material slice $\mathbb B_\Phi$ has the real basis $ie_t,\vec e_x,\vec e_y,\vec e_z$; a point is $\tilde Q=iq'_te_t+\vec q$ with real coordinates $(q'_t,q_x,q_y,q_z)$. The alternating forms on $\mathbb B_\Phi$ are $\Lambda^2\mathbb B_\Phi^*$, of real dimension $\binom{4}{2}=6$, with basis
 $$
-dq'_{1t}\wedge dp_x,\quad dq'_{1t}\wedge dp_y,\quad dq'_{1t}\wedge dp_z,\quad
-dp_x\wedge dp_y,\quad dp_x\wedge dp_z,\quad dp_y\wedge dp_z .
+dq'_t\wedge dq_x,\quad dq'_t\wedge dq_y,\quad dq'_t\wedge dq_z,\quad
+dq_x\wedge dq_y,\quad dq_x\wedge dq_z,\quad dq_y\wedge dq_z .
 $$
-In the complex carrier with coordinates $Q_t,Q_x,Q_y,Q_z$ the same space is $\Lambda^2(\mathbb C^4)^*$, of complex dimension $6$, with $dQ_t$ corresponding to $i\,dq'_{1t}$ on the slice. Every alternating form has rank $0$, $2$ or $4$, and its Pfaffian is
+In the complex carrier with coordinates $Q_t,Q_x,Q_y,Q_z$ the same space is $\Lambda^2(\mathbb C^4)^*$, of complex dimension $6$, with $dQ_t$ corresponding to $i\,dq'_t$ on the slice. Every alternating form has rank $0$, $2$ or $4$, and its Pfaffian is
 $$
 \operatorname{Pf}(\omega)=\omega_{tx}\omega_{yz}-\omega_{ty}\omega_{xz}+\omega_{tz}\omega_{xy},
 \qquad
@@ -71,15 +71,15 @@ so the commutator is exactly the Hodge star of the $\Lambda^2\mathfrak k$ part o
 
 The complementary summand $\ell\wedge\mathfrak k$ has the basis $ie_t\wedge\vec e_x$, $ie_t\wedge\vec e_y$, $ie_t\wedge\vec e_z$. Writing $\tilde Q_1\wedge \tilde Q_2$ as above, the $\ell\wedge\mathfrak k$ component is
 $$
-(\tilde Q_1\wedge \tilde Q_2)_{\ell\wedge\mathfrak k}=\sum_{k=x,y,z}(q'_{1t}q_k-q'_{2t}p_k)\,(ie_t\wedge\vec e_k),
+(\tilde Q_1\wedge \tilde Q_2)_{\ell\wedge\mathfrak k}=\sum_{k=x,y,z}(q'_{1t}q_{2k}-q'_{2t}q_{1k})\,(ie_t\wedge\vec e_k),
 $$
 and it vanishes exactly when $q'_{1t}\vec q_2=q'_{2t}\vec q_1$, that is, when both elements lie in $\mathfrak k$ or the two elements are proportional. The two summands separate the translational data $(q'_{1t},\vec q_1)$ of a bivector $\tilde Q_1\wedge \tilde Q_2$ from its spatial rotation data $\vec q_1\times\vec q_2$.
 
 ## Symplectic Forms and Nondegeneracy
 
-A symplectic form on the slice is a nondegenerate alternating form, i.e. an element of $\Lambda^2\mathbb B_\Phi^*$ with $\operatorname{Pf}\neq0$; the nondegenerate forms form the open complement of the Pfaffian quadric. The algebra does not single one out. An example in the coordinates $(q'_{1t},q_{1x},q_{1y},q_{1z})$ is
+A symplectic form on the slice is a nondegenerate alternating form, i.e. an element of $\Lambda^2\mathbb B_\Phi^*$ with $\operatorname{Pf}\neq0$; the nondegenerate forms form the open complement of the Pfaffian quadric. The algebra does not single one out. An example in the coordinates $(q'_t,q_x,q_y,q_z)$ is
 $$
-\omega=dq'_{1t}\wedge dp_x+dp_y\wedge dp_z,\qquad \operatorname{Pf}(\omega)=1.
+\omega=dq'_t\wedge dq_x+dq_y\wedge dq_z,\qquad \operatorname{Pf}(\omega)=1.
 $$
 Under the same convention on $\mathbb C^4$ the form $\omega=dQ_t\wedge dQ_x+dQ_y\wedge dQ_z$ is a complex symplectic form, with $\operatorname{Pf}=1$. A symplectic form on a four-dimensional space determines a Lagrangian splitting of $\mathbb B_\Phi$ into two real planes; the algebra's own bilinear product supplies not a scalar symplectic form but the vector-valued commutator $\alpha$ above. The two are different objects: $\omega$ is an element of $\Lambda^2\mathbb B_\Phi^*$ (six coefficients), $\alpha$ takes values in $\mathfrak k$ (three components).
 
@@ -109,7 +109,7 @@ The article is linear algebra on the four-dimensional slice plus the alternating
 
 ## Summary
 
-Alternating forms and the exterior square on the material slice both have dimension six and split as $\ell\wedge\mathfrak k\oplus\Lambda^2\mathfrak k$ with two three-dimensional summands. The alternating part of the plain product is $\frac12[\tilde Q_1,\tilde Q_2]=\vec q_1\times\vec q_2\in\mathfrak k$, which is the Hodge star of the $\Lambda^2\mathfrak k$ part of $\tilde Q_1\wedge \tilde Q_2$. Nondegenerate alternating forms are characterized by $\operatorname{Pf}\neq0$ and are a choice, not canonical; $\omega=dq'_{1t}\wedge dp_x+dp_y\wedge dp_z$ is an example. On $\mathbb C^4$ the exterior square has the $3+3$ Hodge splitting and the Klein quadric $\operatorname{Pf}=0$; on $\mathbb C^2$ it is one-dimensional and the alternating form is the determinant, preserved by $\mathrm{SL}_2(\mathbb C)$.
+Alternating forms and the exterior square on the material slice both have dimension six and split as $\ell\wedge\mathfrak k\oplus\Lambda^2\mathfrak k$ with two three-dimensional summands. The alternating part of the plain product is $\frac12[\tilde Q_1,\tilde Q_2]=\vec q_1\times\vec q_2\in\mathfrak k$, which is the Hodge star of the $\Lambda^2\mathfrak k$ part of $\tilde Q_1\wedge \tilde Q_2$. Nondegenerate alternating forms are characterized by $\operatorname{Pf}\neq0$ and are a choice, not canonical; $\omega=dq'_t\wedge dq_x+dq_y\wedge dq_z$ is an example. On $\mathbb C^4$ the exterior square has the $3+3$ Hodge splitting and the Klein quadric $\operatorname{Pf}=0$; on $\mathbb C^2$ it is one-dimensional and the alternating form is the determinant, preserved by $\mathrm{SL}_2(\mathbb C)$.
 
 ## Summary of Notation
 

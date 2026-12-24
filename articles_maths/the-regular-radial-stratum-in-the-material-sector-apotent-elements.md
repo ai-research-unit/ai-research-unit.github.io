@@ -218,7 +218,7 @@ $$
 
 *Proof.* For $c>0$: given $X$ with $N(X)=c$, a rotation brings $\vec q$ to the line of $\vec e_x$, and a boost of the same rotation plane brings $q'_t$ to zero; the standard vector is $\vec q=\sqrt c\,\vec e_x$. For $c<0$: a rotation and a boost along the direction of $\vec q$ bring $X$ to $\pm\sqrt{-c}\,e_t$, the sign being the sign of $q'_t$; hence the two sheets are two orbits. Both operations lie in $G_1$, which contains the rotation group and the boosts as the images of the unitary and $\mathrm{SL}_2(\mathbb C)$ subgroups. A dilation $\mathrm{Sd}_{\lambda e_t}(X)=\lambda e_tX\lambda e_t = \lvert\lambda\rvert^2X$ gives $N\mapsto\lvert\lambda\rvert^4N$ for real $\lambda>0$, so any two values of $N$ of one sign are matched by a dilation; composing a dilation with an element of $G_1$ joins any two points of one component.
 
-**Corollary (the orbit invariant).** The pair (component, $N$) is a complete invariant of the action of the invertible congruence group on the cell. The sign of $N$ is not a function of $\lvert N\rvert$: an element of the positive regular component and an element of a negative regular component with the same $\lvert N\rvert$ lie in different orbits.
+**Corollary (the orbit invariant).** The pair (component, $N$) is a complete invariant of the action of the norm-preserving group $G_1$ on the cell. The sign of $N$ is not a function of $\lvert N\rvert$: an element of the positive regular component and an element of a negative regular component with the same $\lvert N\rvert$ lie in different orbits.
 
 ## Squaring and the Sector Map
 

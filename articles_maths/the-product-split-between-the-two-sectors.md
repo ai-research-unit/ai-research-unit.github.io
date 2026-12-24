@@ -37,6 +37,14 @@ $$
 $$
 which gives the stated mixed inclusions for $(\epsilon,\eta)=(1,-1)$ and, together with the previous table, the full list.
 
+**Proposition (the four sector products).** For $a\in A^{\epsilon}$ and $b\in A^{\eta}$ with $\epsilon,\eta\in\{\pm1\}$, the product is the sum of a symmetric and an alternating part,
+$$
+ab=\tfrac12(ab+\epsilon\eta\,ba)+\tfrac12(ab-\epsilon\eta\,ba),
+$$
+with the symmetric part in $A^{\epsilon\eta}$ and the alternating part in $A^{-\epsilon\eta}$. For $\epsilon\eta=1$, that is for $A^{+}\cdot A^{+}$ and $A^{-}\cdot A^{-}$, the parts are $a\bullet b\in A^{+}$ and $\tfrac12[a,b]\in A^{-}$; for $\epsilon\eta=-1$, that is for the two mixed products $A^{+}\cdot A^{-}$ and $A^{-}\cdot A^{+}$, they are $\tfrac12[a,b]\in A^{+}$ and $a\bullet b\in A^{-}$. Each of the four product sets therefore lies in $A^{+}\oplus A^{-}$, with both components present unless one of them vanishes.
+
+*Proof.* The projection of $ab$ onto $A^{+}$ is $\tfrac12(ab+\sigma(ab))=\tfrac12(ab+\epsilon\eta\,ba)$ and the projection onto $A^{-}$ is $\tfrac12(ab-\sigma(ab))=\tfrac12(ab-\epsilon\eta\,ba)$, because $\sigma(ab)=\eta\epsilon\,ba$. Reading the two values of $\epsilon\eta$ gives the two cases.
+
 ## Idempotents and Nilpotents
 
 **Proposition (no material idempotents).** $A^{-}$ contains no non-zero idempotent.
@@ -67,7 +75,7 @@ The square never has a material component; it is the informational symmetric squ
 
 ## Summary
 
-For $x,y\in A^{-}$, the product splits as $xy=x\bullet y+\tfrac12[x,y]$ with $x\bullet y\in A^{+}$ and $[x,y]\in A^{-}$. The product stays in $A^{-}$ exactly when the symmetric part vanishes, and in $A^{+}$ exactly when the commutator vanishes. $A^{-}$ contains no non-zero idempotent for any involution, while it may contain nilpotents: the symplectic involution on $M_2(\mathbb R)$ gives $A^{-}\cong\mathfrak{sl}_2(\mathbb R)$, which contains square-zero matrices. The absence of nilpotents in $\mathbb B_\Phi$ is particular to the biquaternion instance.
+For $x,y\in A^{-}$, the product splits as $xy=x\bullet y+\tfrac12[x,y]$ with $x\bullet y\in A^{+}$ and $[x,y]\in A^{-}$. For homogeneous $a\in A^{\epsilon}$ and $b\in A^{\eta}$ the same projection gives the four sector products, with the symmetric part in $A^{\epsilon\eta}$ and the alternating part in $A^{-\epsilon\eta}$. The product stays in $A^{-}$ exactly when the symmetric part vanishes, and in $A^{+}$ exactly when the commutator vanishes. $A^{-}$ contains no non-zero idempotent for any involution, while it may contain nilpotents: the symplectic involution on $M_2(\mathbb R)$ gives $A^{-}\cong\mathfrak{sl}_2(\mathbb R)$, which contains square-zero matrices. The absence of nilpotents in $\mathbb B_\Phi$ is particular to the biquaternion instance.
 
 ## Summary of Notation
 

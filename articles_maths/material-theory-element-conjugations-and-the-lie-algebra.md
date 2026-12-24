@@ -218,8 +218,5 @@ In the Lie-algebra structure, $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfr
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html). The potency classes and their match with the four strata.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html). The scaled idempotents and their parametrisation.
 - [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html). The four forms on the slice.
-
-- [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
-- [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). The commutator and the derived algebra.
 - [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html). The carrier roster and the spin-one carrier.
 - [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html). The group action on the slice.

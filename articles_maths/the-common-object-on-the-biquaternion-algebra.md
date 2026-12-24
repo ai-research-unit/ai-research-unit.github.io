@@ -61,7 +61,7 @@ The four forms are:
 
 - $H$, positive definite: in coordinates $H(\tilde Q)=q_t^2+q'_t{}^2+|\vec q|^2+|\vec q'|^2$;
 - $N$, the non-degenerate quaternionic norm, complex-valued: in coordinates $N(\tilde Q)=\bigl(q_t^2+|\vec q|^2-q'_t{}^2-|\vec q'|^2\bigr)+2i\bigl(q_tq'_t+\vec q\cdot\vec q'\bigr)$; its restrictions to the two sectors are real;
-- $P(x,y)=\tau(xy)$ with $\tau=2\,\mathrm{Sc}$;
+- $P(x,y)=\tau_{0}(xy)$ with $\tau_{0}=\mathrm{Sc}$ the cyclic functional normalised at the identity, $\tau_{0}(e_t)=1$; the canonical trace is $\tau=2\,\mathrm{Sc}=2\tau_{0}$, so $P=\tfrac12\tau(xy)$ and the table below is written with $\tau_{0}$;
 - $\mathrm{Kr}(x,y)=H(J_0x,y)$ with the fundamental symmetry $J_0={}^{\natural}$.
 
 On the two sector bases the four forms restrict as follows. The basis of $\mathbb B_\Psi$ is $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$; the basis of $\mathbb B_\Phi$ is $(ie_t,\vec e_x,\vec e_y,\vec e_z)$.
@@ -81,7 +81,7 @@ P & H & -H\\
 N & \mathrm{Kr} & -\mathrm{Kr}
 \end{array}
 $$
-that is $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. The signs are the two sign patterns of the star on the blocks: $P$ is $\tau(xy)=2\,\mathrm{Sc}(xy)$, whose restriction is the positive Frobenius form on the Hermitian sector and its negative on the anti-Hermitian sector; $N$ and $\mathrm{Kr}$ are quadratic in the complex slot and differ by the fundamental symmetry $J_0={}^{\natural}$.
+that is $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. The signs are the two sign patterns of the star on the blocks: $P$ is $\tau_{0}(xy)=\mathrm{Sc}(xy)=\tfrac12\tau(xy)$, whose restriction is half of the Frobenius form $\operatorname{tr}(xy)=\tau(xy)$ on the Hermitian sector and its negative on the anti-Hermitian sector; $N$ and $\mathrm{Kr}$ are quadratic in the complex slot and differ by the fundamental symmetry $J_0={}^{\natural}$.
 
 With $\operatorname{Re}N$ the real part of the complex-valued norm, the identities
 $$
@@ -130,7 +130,7 @@ Following [The Standing Hypotheses](the-standing-hypotheses.html), a hypothesis 
 | (N-iso) | $N(\sigma x)=\overline{N(x)}$ | $N$ is real on the real form and $\overline{N}=N$; for $\sigma={}^{*}$, $N(x^{*})=\overline{N(x)}$ | $N$ maps the sectors to the real line with the sector sign |
 | (N-mult) | $N(xy)=N(x)N(y)$ | determinant multiplicativity in $M_2(\mathbb C)$ | $N(\tilde Q^2)=N(\tilde Q)^2$; invertibility by $N\ne0$ on the regular strata |
 | (H-compat) | $H(xy,z)=H(y,\sigma(x)z)$ | cyclicity of $\mathrm{Sc}$ and $\sigma(x)={x}^{*}$ | $H$ is invariant under the left action of the unitary group |
-| (trace) | $\tau$ cyclic, real on $\mathbb B_\Psi$ | $\tau=2\,\mathrm{Sc}$, $\tau(xy)=\tau(yx)$ | $P(x,y)=\tau(xy)$ is a symmetric bilinear form |
+| (trace) | $\tau$ cyclic, real on $\mathbb B_\Psi$ | $\tau=2\,\mathrm{Sc}=2\tau_{0}$, $\tau(xy)=\tau(yx)$ | $P(x,y)=\tau_{0}(xy)=\tfrac12\tau(xy)$ is a symmetric bilinear form |
 | (fs) | $J_0$ is a fundamental symmetry for $H$ | $J_0={}^{\natural}$, $J_0^2=\mathrm{id}$, $J_0$ is $H$-orthogonal | $\mathrm{Kr}(x,y)=H(J_0x,y)=H(x,J_0y)$ |
 
 The verifications of (H-iso), (N-iso) and (H-compat) are immediate from the coordinate form of $H$ and $N$: $H$ is the sum of squares of the eight real coordinates and ${}^{*}$ only changes signs of $q'_t$ and $\vec q$; $N$ is complex-valued on $\mathbb B$, real on each sector, and satisfies $N(\tilde Q^{*})=\overline{N(\tilde Q)}$; cyclicity of $\mathrm{Sc}$ is the trace property of the regular representation. The fundamental symmetry $J_0={}^{\natural}$ acts by the quaternion conjugation on the vector blocks; the exact sign pattern is in [The Four Conjugations](the-four-conjugations.html), and the resulting form is the table's $\mathrm{Kr}$.
@@ -164,7 +164,7 @@ On $\mathbb B=M_2(\mathbb C)$ the star ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ cu
 | $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ | real basis of $\mathbb B_\Phi$ |
 | $H$ | positive definite Euclidean form |
 | $N$ | quaternionic norm, complex-valued on $\mathbb B$, $N(\tilde Q)=\bigl(q_t^2+|\vec q|^2-q'_t{}^2-|\vec q'|^2\bigr)+2i\bigl(q_tq'_t+\vec q\cdot\vec q'\bigr)$ |
-| $P(x,y)=\tau(xy)$ | companion form of the trace |
+| $P(x,y)=\tau_{0}(xy)$ | companion form of the trace, $\tau_{0}=\mathrm{Sc}$ normalised at the identity, $\tau_{0}=\tfrac12\tau$ |
 | $\mathrm{Kr}(x,y)=H(J_0x,y)$ | companion form of the fundamental symmetry |
 | $\tau=2\,\mathrm{Sc}$ | canonical trace |
 | $C$ | positive cone $\{q_te_t+i\vec q':q_t\ge|\vec q'|\}$ |

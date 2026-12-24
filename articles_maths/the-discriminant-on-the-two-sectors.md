@@ -43,7 +43,7 @@ $$
 $$
 Since $J$ is a bijection exchanging the sectors, the zero sets are exchanged.
 
-**A general exchange.** For a linear exchange that is not multiplicative there is no such calculation: the discriminant is defined from the reduced polynomial, and a general linear map does not carry the reduced polynomial to the reduced polynomial of the image. A linear exchange is a nonsingular map of $A$ and maps the set $\mathcal D$ of the whole algebra onto itself, but it need not map the non-radial set of one sector into that of the other unless it respects the algebra structure or the polynomial data. The statement for the central exchange is special only in the sense that the exchange is then an algebra-compatible map (left multiplication by a central unit), which is enough to transform the minimal relation.
+**A general exchange.** For a linear exchange that is not multiplicative there is no such calculation: the discriminant is defined from the reduced polynomial, and a general linear map does not carry the reduced polynomial to the reduced polynomial of the image. A linear exchange is a nonsingular map of $A$ onto itself, but it need not map the non-radial set $\mathcal D$ of one sector into that of the other unless it respects the algebra structure or the polynomial data. The statement for the central exchange is special only in the sense that the exchange is then an algebra-compatible map (left multiplication by a central unit), which is enough to transform the minimal relation.
 
 ## The Strata on the Two Sectors
 

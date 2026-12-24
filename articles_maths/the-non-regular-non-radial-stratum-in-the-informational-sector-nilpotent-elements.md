@@ -53,7 +53,7 @@ the quadratic cone in $\{Q_t=0\}\cong\mathbb C^3$ with defining polynomial $Q_x^
 
 **Theorem (the isotropic lines).** The complex lines contained in $\Sigma_{00}$ are exactly $\mathbb C(\vec u+i\vec u_\perp)$ with $\vec u,\vec u_\perp$ orthonormal; the set of them is the projectivised conic, a two-sphere; $\mathbb C(\vec e_x+i\vec e_y)$ and $\mathbb C(\vec e_x-i\vec e_y)$ are two members. The informational sector meets every line at $0$ only.
 
-*Proof.* For $\vec v=\vec u+i\vec w$ one has $B^2(\vec v)=\lvert\vec u\rvert^2-\lvert\vec w\rvert^2+2i\,\vec u\cdot\vec w$, which vanishes exactly for $\lvert\vec u\rvert=\lvert\vec w\rvert$ and $\vec u\cdot\vec w=0$; the non-zero solutions are $\vec v=\lvert\vec u\rvert(\hat{\vec u}+i\vec u_\perp)$. The projectivised conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb P^2$ is isomorphic to $\mathbb{CP}^1$, a two-sphere. A vector of the informational sector has $\vec Q=i\vec q'$ with $\vec q'\in\mathbb R^3$, that is $\vec q'=\vec u$ and $\vec w=0$, which with $\lvert\vec u\rvert=\lvert\vec w\rvert$ forces $0$.
+*Proof.* For $\vec v=\vec u+i\vec w$ one has $B^2(\vec v)=\lvert\vec u\rvert^2-\lvert\vec w\rvert^2+2i\,\vec u\cdot\vec w$, which vanishes exactly for $\lvert\vec u\rvert=\lvert\vec w\rvert$ and $\vec u\cdot\vec w=0$; the non-zero solutions are $\vec v=\lvert\vec u\rvert(\hat{\vec u}+i\vec u_\perp)$. The projectivised conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb P^2$ is isomorphic to $\mathbb{CP}^1$, a two-sphere. A vector of the informational sector has $\vec Q=i\vec q'$ with $\vec q'\in\mathbb R^3$, that is $\vec u=0$ and $\vec w=\vec q'$, which with $\lvert\vec u\rvert=\lvert\vec w\rvert$ forces $0$.
 
 ## The Spectrum, the Potency and the Rescaling Scalar
 

@@ -48,7 +48,7 @@ For $\tilde Q_1,\tilde Q_2\in\mathbb B$ write $\tilde Q_1\bullet\tilde Q_2=\tfra
 
 For example, for $\tilde Q_1,\tilde Q_2\in\mathbb B_\Psi$,
 $$
-[\tilde Q_1,\tilde Q_2]^{*}=[\tilde Q_2^{*},\tilde Q_1^{*}]^{*}=[\tilde Q_2,\tilde Q_1]=-[\tilde Q_1,\tilde Q_2],
+[\tilde Q_1,\tilde Q_2]^{*}=[\tilde Q_2^{*},\tilde Q_1^{*}]=[\tilde Q_2,\tilde Q_1]=-[\tilde Q_1,\tilde Q_2],
 $$
 using $\sigma(\tilde Q_1\tilde Q_2)=\sigma(\tilde Q_2)\sigma(\tilde Q_1)$ and $\sigma=+\mathrm{id}$ on $\mathbb B_\Psi$. For $\tilde Q_1,\tilde Q_2\in\mathbb B_\Phi$ one gets $[\tilde Q_1,\tilde Q_2]^{*}=-[\tilde Q_1,\tilde Q_2]$, and for $\tilde Q_1\in\mathbb B_\Psi$, $\tilde Q_2\in\mathbb B_\Phi$ one gets $[\tilde Q_1,\tilde Q_2]^{*}=+[\tilde Q_1,\tilde Q_2]$. The same computation with the plus sign gives the symmetrized product.
 
@@ -128,8 +128,8 @@ The six remarkable subspaces are the pairwise sums of one scalar block and one v
 |---|---|---|---|
 | $\mathbb B_C$ | $A_1\oplus A_2$ | $2$ | centre; intersects $\mathbb B_\Psi$ in $A_1$, $\mathbb B_\Phi$ in $A_2$ |
 | $\mathbb B_V$ | $B_1\oplus B_2$ | $6$ | vector subspace; intersects $\mathbb B_\Psi$ in $B_2$, $\mathbb B_\Phi$ in $B_1$ |
-| $\mathbb B_H$ | $A_1\oplus B_1$ | $4$ | quaternion subspace; fixed by ${}^{\natural}$ |
-| $\mathbb B_{iH}$ | $A_2\oplus B_2$ | $4$ | anti-quaternion subspace; anti-fixed by ${}^{\natural}$ |
+| $\mathbb B_H$ | $A_1\oplus B_1$ | $4$ | quaternion subspace; fixed by the coefficient conjugation $\bar{\cdot}$ |
+| $\mathbb B_{iH}$ | $A_2\oplus B_2$ | $4$ | anti-quaternion subspace; anti-fixed by $\bar{\cdot}$ |
 | $\mathbb B_\Psi$ | $A_1\oplus B_2$ | $4$ | informational sector; fixed by ${}^{*}$ |
 | $\mathbb B_\Phi$ | $A_2\oplus B_1$ | $4$ | material sector; anti-fixed by ${}^{*}$ |
 
@@ -149,7 +149,7 @@ The article is pure algebra. It introduces no physical frame, no state, no proba
 
 ## Summary
 
-The star splits $\mathbb B$ into $\mathbb B_\Psi=\{q_te_t+i\vec q'\}$ and $\mathbb B_\Phi=\{iq'_te_t+\vec q\}$, of real dimension four each, orthogonal for $H$ and $N$. The product split puts the commutator of two informational elements in $\mathbb B_\Phi$ and the symmetrized product in $\mathbb B_\Psi$; $\mathbb B_\Phi$ is a Lie algebra under the commutator and $\mathbb B_\Psi$ a Jordan algebra under the symmetrized product, and neither is closed under the plain product. The central map $J=L_{ie_t}$ exchanges the sectors, satisfies $J^2=-\mathrm{id}$ and $(J\tilde Q)^{*}=-J(\tilde Q^{*})$, sends $(q'_t,\vec q)$ to $(-q'_t,\vec q)$, preserves $H$ and $\mathrm{Kr}$, and negates $P$ and $N$. The six remarkable subspaces are the sums of one scalar block and one vector block.
+The star splits $\mathbb B$ into $\mathbb B_\Psi=\{q_te_t+i\vec q'\}$ and $\mathbb B_\Phi=\{iq'_te_t+\vec q\}$, of real dimension four each, orthogonal for $H$ and $\operatorname{Re}N$ (the complex form $N$ has purely imaginary cross values). The product split puts the commutator of two informational elements in $\mathbb B_\Phi$ and the symmetrized product in $\mathbb B_\Psi$; $\mathbb B_\Phi$ is a Lie algebra under the commutator and $\mathbb B_\Psi$ a Jordan algebra under the symmetrized product, and neither is closed under the plain product. The central map $J=L_{ie_t}$ exchanges the sectors, satisfies $J^2=-\mathrm{id}$ and $(J\tilde Q)^{*}=-J(\tilde Q^{*})$, sends $(q'_t,\vec q)$ to $(-q'_t,\vec q)$, preserves $H$ and $\mathrm{Kr}$, and negates $P$ and $N$. The six remarkable subspaces are the sums of one scalar block and one vector block.
 
 ## Summary of Notation
 

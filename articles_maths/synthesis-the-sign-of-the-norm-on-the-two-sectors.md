@@ -127,7 +127,7 @@ On $\mathbb B_\Phi$ there is no positive cone: $C\cap\mathbb B_\Phi=\{0\}$, sinc
 
 ## Squaring and the Sign
 
-**Theorem (the sign is lost under squaring).** For every regular element $X$ of either sector with scalar part non-zero, $X^2$ lies in the positive regular part of the informational sector; for scalar part zero the square lies on the positive half of the scalar line:
+**Theorem (the sign is lost under squaring).** For every regular element $X$ of either sector with scalar part non-zero, $X^2$ lies in the positive regular part of the informational sector; for scalar part zero the square lies on the scalar line, on the half-line $q_t>0$ for $X\in\mathbb B_\Psi$ and on the half-line $q_t<0$ for $X\in\mathbb B_\Phi$:
 
 $$
 N(X^2)=N(X)^2>0.

@@ -67,9 +67,9 @@ At $\tilde Q\in\mathbb{B}_\Phi$ the differential of the squaring map is
 $$
 d(\tilde Q^2)_{\tilde Q}(\tilde Q_1)=\tilde Q\tilde Q_1+\tilde Q_1\tilde Q,\qquad \tilde Q_1\in\mathbb{B}_\Phi .
 $$
-In the real coordinates $(q'_t,q_x,q_y,q_z)$ its determinant is
+In the real coordinates $(q'_t,q_x,q_y,q_z)$ on the source and $(q_t,q'_x,q'_y,q'_z)$ on the target its determinant is
 $$
-\det d(\tilde Q^2)_{\tilde Q}=-16\,N(\tilde Q)\,q'_t{}^2 .
+\det d(\tilde Q^2)_{\tilde Q}=16\,N(\tilde Q)\,q'_t{}^2 .
 $$
 Hence the critical set is
 $$
@@ -128,7 +128,7 @@ The article treats the squaring map, the level sets and the topology as algebrai
 
 ## Summary
 
-For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q$ lies in $\mathbb{B}_\Psi$, and $N(\tilde Q^2)=N(\tilde Q)^2$. The image of the squaring map is the cone $\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ N(\tilde Q_\Psi)\ge0\}$. The differential has determinant $-16N(\tilde Q)q'_t{}^2$, so the critical set is the null cone together with the vector carrier. The level sets of $N$ are the two-sheeted hyperboloids ($N<0$), the double cone ($N=0$) and the one-sheeted hyperboloid ($N>0$), and $H,N$ recover $q'_t{}^2$ and $|\vec q|^2$.
+For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q$ lies in $\mathbb{B}_\Psi$, and $N(\tilde Q^2)=N(\tilde Q)^2$. The image of the squaring map is the cone $\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ N(\tilde Q_\Psi)\ge0\}$. The differential has determinant $16N(\tilde Q)q'_t{}^2$, so the critical set is the null cone together with the vector carrier. The level sets of $N$ are the two-sheeted hyperboloids ($N<0$), the double cone ($N=0$) and the one-sheeted hyperboloid ($N>0$), and $H,N$ recover $q'_t{}^2$ and $|\vec q|^2$.
 
 The material null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone in $\mathbb{R}^4$. It is $S^2\times\mathbb{R}_{>0}\times\{\pm1\}$, its link is two disjoint two-spheres, and it has the homotopy type of $S^2\sqcup S^2$, with reduced homology $\mathbb{Z}^2$ in degree $2$, $\pi_0$ two points, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the unique singular point and is the unique nilpotent element of the slice; the complement of the closed cone has three components, and the slice punctured at the apex is connected.
 

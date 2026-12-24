@@ -56,7 +56,7 @@ $$
 $$
 The general closure table is [The Product Split Between the Two Sectors](the-product-split-between-the-two-sectors.html).
 
-The four forms are the positive definite $H$, the non-degenerate quaternionic norm $N$, and the companions $P(x,y)=\tau(xy)$ and $\mathrm{Kr}(x,y)=H(J_0x,y)$ with $J_0={}^{\natural}$. On the two sector bases their restrictions give the following Gram data:
+The four forms are the positive definite $H$, the non-degenerate quaternionic norm $N$, and the companions $P(x,y)=\tau_{0}(xy)$ and $\mathrm{Kr}(x,y)=H(J_0x,y)$ with $J_0={}^{\natural}$, where $\tau_{0}=\mathrm{Sc}$ is the cyclic functional normalised at the identity, $\tau_{0}(e_t)=1$. On the two sector bases their restrictions give the following Gram data:
 
 | form | $\mathbb B_\Psi$ | $\mathbb B_\Phi$ | whole algebra (realified) |
 |---|---|---|---|
@@ -67,7 +67,7 @@ The four forms are the positive definite $H$, the non-degenerate quaternionic no
 
 The restriction table is $P=H$, $N=\mathrm{Kr}$ on $\mathbb B_\Psi$ and $P=-H$, $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$. The forms, their Gram matrices, the identities $H\pm N$ and the source table are in [The Common Object on the Biquaternion Algebra: Space, Star, Forms, Trace and Cone](the-common-object-on-the-biquaternion-algebra.html); the algebra source is [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html).
 
-The canonical trace is $\tau=2\,\mathrm{Sc}$; it is cyclic, complex-valued on $\mathbb B$ and real on $\mathbb B_\Psi$, with $\tau(e_t)=2$ and $\tau(\tilde\Pi_{\mathrm{id}})=1$ for a rank-one Hermitian idempotent. The positive cone is
+The canonical trace is $\tau=2\,\mathrm{Sc}=2\tau_{0}$; it is cyclic, complex-valued on $\mathbb B$ and real on $\mathbb B_\Psi$, with $\tau(e_t)=2$ and $\tau(\tilde\Pi_{\mathrm{id}})=1$ for a rank-one Hermitian idempotent, so $P=\tfrac12\tau(xy)$. The positive cone is
 $$
 C=\{q_te_t+i\vec q':q_t\ge|\vec q'|\}\subseteq\mathbb B_\Psi,
 $$
@@ -84,7 +84,7 @@ $$
 J=L_{ie_t},\qquad J(\tilde Q)=i\tilde Q,\qquad
 J(\mathbb B_\Phi)=\mathbb B_\Psi,\quad J(\mathbb B_\Psi)=\mathbb B_\Phi,\quad J^2=-\mathrm{id}.
 $$
-It is central, so $J(\tilde Q_1\tilde Q_2)=(J\tilde Q_1)\tilde Q_2=\tilde Q_1(J\tilde Q_2)$, and it anticommutes with the star: $(J\tilde Q)^{*}=-J(\tilde Q^{*})$. In coordinates $(q'_t,\vec q)\mapsto(q_t,\vec q')=(-q'_t,\vec q)$. On the forms, $H$ and $\mathrm{Kr}$ are preserved while $P$ and $N$ are negated.
+It is central, so $J(\tilde Q_1\tilde Q_2)=(J\tilde Q_1)\tilde Q_2=\tilde Q_1(J\tilde Q_2)$, and it anticommutes with the star: $(J\tilde Q)^{*}=-J(\tilde Q^{*})$. On the coordinates it sends $(q_t,q'_t,\vec q,\vec q')\mapsto(-q'_t,q_t,-\vec q',\vec q)$, so a material element with coordinates $(q'_t,\vec q)$ has image with informational coordinates $(q_t,\vec q')=(-q'_t,\vec q)$. On the forms, $H$ and $\mathrm{Kr}$ are preserved while $P$ and $N$ are negated.
 
 The product of two material elements splits as
 $$
@@ -121,9 +121,9 @@ The block has the following target tree:
 | The Common Object | — | 1 |
 | The Two Sectors and the Exchange | — | 1 |
 | Classification of the Finite-Dimensional Cases | — | 1 |
-| Informational Theory on Biquaternions | The Informational Sector; Channels and Measurements; Composite Systems and Registers; Entropy and Information; Protocols; Thermality and Information Thermodynamics; Asymptotics and Tensor Powers | 19 |
-| Material Theory on Biquaternions | The Material Sector; Forms and Signatures; Regularity and Radiality; Congruence and Orbits; Analysis on a Material Sector | 10 |
-| The Two Sectors on Biquaternions | Forms and Norms Compared; Spectrum, Invariants and the One Identity; Similarity and Congruence; Cones, Idempotents and Squaring; Transfer and Limits; Instances and Examples | 7 |
+| Informational Theory on Biquaternions | The Informational Sector; Channels and Measurements; Composite Systems and Registers; Entropy and Information; Protocols; Thermality and Information Thermodynamics; Asymptotics and Tensor Powers | 23 |
+| Material Theory on Biquaternions | The Material Sector; Forms and Signatures; Regularity and Radiality; Congruence and Orbits; Analysis on a Material Sector | 14 |
+| The Two Sectors on Biquaternions | Forms and Norms Compared; Spectrum, Invariants and the One Identity; Similarity and Congruence; Cones, Idempotents and Squaring; Transfer and Limits; The Sign of the Norm; Instances and Examples | 9 |
 
 The informational series has no `Instances` group: its single instance article, [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html), sits in `The Informational Sector`, where the Part V group of that name lives. The material series has no `Instances` group either: the whole series is the biquaternion instance, and the Part V Material `Instances` group already lists [The Biquaternion Material Sector](the-biquaternion-material-sector.html). The synthesis series keeps `Instances and Examples`.
 
@@ -135,7 +135,7 @@ This lead is algebraic. It defines the algebra, the sectors, the forms, the trac
 
 ## Summary
 
-The block is the biquaternion instance of Part V at $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The sectors $\mathbb B_\Psi$ and $\mathbb B_\Phi$ are the $\pm1$-eigenspaces of the star, of real dimension four each. The four forms $H,P,N,\mathrm{Kr}$ restrict to the two sectors with the inertias of the table above; the trace is $2\,\mathrm{Sc}$; the positive cone lies in $\mathbb B_\Psi$. The central exchange $J=L_{ie_t}$ satisfies $J^2=-\mathrm{id}$ and anticommutes with the star. The six hypotheses hold at $\mathbb B$. The minimal complex case is $M_2(\mathbb C)$. The block has three series of 19, 10 and 7 entries beneath the three Foundations groups.
+The block is the biquaternion instance of Part V at $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The sectors $\mathbb B_\Psi$ and $\mathbb B_\Phi$ are the $\pm1$-eigenspaces of the star, of real dimension four each. The four forms $H,P,N,\mathrm{Kr}$ restrict to the two sectors with the inertias of the table above; the trace is $2\,\mathrm{Sc}$; the positive cone lies in $\mathbb B_\Psi$. The central exchange $J=L_{ie_t}$ satisfies $J^2=-\mathrm{id}$ and anticommutes with the star. The six hypotheses hold at $\mathbb B$. The minimal complex case is $M_2(\mathbb C)$. The block has three series of 23, 14 and 9 entries beneath the three Foundations groups.
 
 ## Summary of Notation
 

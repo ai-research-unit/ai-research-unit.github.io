@@ -124,7 +124,7 @@ H+N=2q_t^2,\quad H-N=2|\vec q'|^2\quad(\mathbb{B}_\Psi),
 \qquad
 H+N=2|\vec q|^2,\quad H-N=2q_t'^2\quad(\mathbb{B}_\Phi)
 $$
-recover the coordinates from the two independent forms, since the cross terms cancel by parity and the vector norms are the differences of squares. Hence the pair $(H,N)$ is a global chart on each sector; the same functions are the two independent invariants of the exchange in [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html).
+recover the coordinates from the two independent forms, since the cross terms cancel by parity and the vector norms are the differences of squares. Hence the pair $(H,N)$ determines the two coordinate magnitudes $q_t^2$ and $\lvert\vec q'\rvert^2$ (or $q_t'^2$ and $\lvert\vec q\rvert^2$) on each sector; the same functions are the two independent invariants of the exchange in [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html).
 
 ## The Polarizations in the Adapted Bases
 
