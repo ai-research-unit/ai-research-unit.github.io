@@ -84,9 +84,9 @@ $$
 \chi\bigl(\{p_x,\rho_x\}\bigr)=S(\rho_{\mathrm{avg}})-\sum_xp_xS(\rho_x).
 $$</p>
 <p><strong>Proposition (nonnegativity).</strong> $\chi\ge0$.</p>
-<p><em>Proof.</em> This is the concavity of $S$: $S(\sum_xp_x\rho_x)\ge\sum_xp_xS(\rho_x)$. Equivalently, $\chi=\sum_xp_xD(\rho_x\|\rho_{\mathrm{avg}})\ge0$ by direct expansion and nonnegativity of $D$. $\square$</p>
+<p><em>Proof.</em> This is the concavity of $S$: $S(\sum_xp_x\rho_x)\ge\sum_xp_xS(\rho_x)$. Equivalently, $\chi=\sum_xp_xD(\rho_x\|\rho_{\mathrm{avg}})\ge0$ by direct expansion and nonnegativity of $D$.</p>
 <p><strong>Proposition (extremal cases).</strong> If every $\rho_x$ is pure, then $\chi=S(\rho_{\mathrm{avg}})$; if, in addition, the states are mutually orthogonal minimal projections, then $\chi=H(p)=-\sum_xp_x\ln p_x$.</p>
-<p><em>Proof.</em> $S(\rho_x)=0$ for a pure state gives the first assertion; for orthogonal projections the spectral resolution of $\rho_{\mathrm{avg}}$ has eigenvalues $p_x$, so $S(\rho_{\mathrm{avg}})=H(p)$. $\square$</p>
+<p><em>Proof.</em> $S(\rho_x)=0$ for a pure state gives the first assertion; for orthogonal projections the spectral resolution of $\rho_{\mathrm{avg}}$ has eigenvalues $p_x$, so $S(\rho_{\mathrm{avg}})=H(p)$.</p>
 <p><strong>Upper bound.</strong> Since $S(\rho_{\mathrm{avg}})\le\log\dim A$ (where $\dim A=\tau(1_A)$) and $S(\rho_x)\ge0$,
 $$
 0\le\chi\le\log\dim A.
@@ -116,8 +116,7 @@ $$
 Then $\mathcal M(\rho_x)$ and $\mathcal M(\rho_{\mathrm{avg}})$ are diagonal matrices with eigenvalues $p_{y\mid x}$ and $p_y$, so $D(p_{\cdot\mid x}\|p_\cdot)=D(\mathcal M\rho_x\|\mathcal M\rho_{\mathrm{avg}})\le D(\rho_x\|\rho_{\mathrm{avg}})$ by the data-processing inequality. Summing over $x$ with weights $p_x$ gives
 $$
 I(X:Y)\le\sum_xp_xD(\rho_x\|\rho_{\mathrm{avg}})=\chi.
-$$
-$\square$</p>
+$$</p>
 <p><strong>Remark (tightness).</strong> For mutually orthogonal pure states the bound is attained by the projection measurement; in general it need not be attained by any single POVM, and $I_{\mathrm{acc}}$ can be strictly smaller than $\chi$.</p>
 <h2 id="discord">Discord</h2>
 <p>Let $\rho_{AB}$ be a state of $A\otimes B$. The <strong>mutual information</strong> of the state is
@@ -137,12 +136,12 @@ $$
 D(A\mid B)=I(A:B)-\sup_{\{F_y\}}J(A\mid B).
 $$</p>
 <p><strong>Proposition.</strong> $0\le D(A\mid B)\le I(A:B)$.</p>
-<p><em>Proof.</em> The upper bound is clear since $J\ge0$; the lower bound is the inequality $J\le I$, proved by the same data-processing argument as the Holevo bound applied to the measurement on $B$. $\square$</p>
+<p><em>Proof.</em> The upper bound is clear since $J\ge0$; the lower bound is the inequality $J\le I$, proved by the same data-processing argument as the Holevo bound applied to the measurement on $B$.</p>
 <p><strong>Theorem (zero discord).</strong> $D(A\mid B)=0$ if and only if $\rho_{AB}$ is <strong>classical on $B$</strong>: there is a complete family of orthogonal projections $\{P_j\}$ of $B$ and states $\rho_A^j$ of $A$ with
 $$
 \rho_{AB}=\sum_j\rho_A^j\otimes P_j.
 $$</p>
-<p><em>Proof.</em> If $\rho_{AB}$ has the displayed form, the projection measurement $\{P_j\}$ leaves the conditionings $\rho_A^j$ unchanged and $I(A:B)=J(A\mid B)$. Conversely, equality in the data-processing inequality for the measurement forces the measured state to commute with the POVM, which for a maximal information POVM gives the orthogonal decomposition. $\square$</p>
+<p><em>Proof.</em> If $\rho_{AB}$ has the displayed form, the projection measurement $\{P_j\}$ leaves the conditionings $\rho_A^j$ unchanged and $I(A:B)=J(A\mid B)$. Conversely, equality in the data-processing inequality for the measurement forces the measured state to commute with the POVM, which for a maximal information POVM gives the orthogonal decomposition.</p>
 <h2 id="summary">Summary</h2>
 <p>For an ensemble $\{p_x,\rho_x\}$ the Holevo quantity $\chi=S(\rho_{\mathrm{avg}})-\sum_xp_xS(\rho_x)$ is nonnegative and satisfies $0\le\chi\le\log\dim A$. Every POVM satisfies $I(X:Y)\le\chi$, so the accessible information is at most $\chi$. Discord is the difference between the mutual information of a bipartite state and the largest classical correlation obtainable by measuring one factor; it vanishes exactly on states that are classical on that factor.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

@@ -83,17 +83,17 @@ $$</p>
 $$
 I(A:B)=S(\rho_A)+S(\rho_B)-S(\rho_{AB}).
 $$
-Then $I(A:B)=D(\rho_{AB}\|\rho_A\otimes\rho_B)$: expanding the logarithm of the product state gives $-\tau(\rho_{AB}\log\rho_A\otimes1)=S(\rho_A)$ and similarly for $B$, hence $D=\tau(\rho_{AB}\log\rho_{AB})+\tau(\rho_A\log\rho_A)+\tau(\rho_B\log\rho_B)=S(A)+S(B)-S(AB)$. Nonnegativity of $D$ gives the result. $\square$</p>
+Then $I(A:B)=D(\rho_{AB}\|\rho_A\otimes\rho_B)$: expanding the logarithm of the product state gives $-\tau(\rho_{AB}\log\rho_A\otimes1)=S(\rho_A)$ and similarly for $B$, hence $D=\tau(\rho_{AB}\log\rho_{AB})+\tau(\rho_A\log\rho_A)+\tau(\rho_B\log\rho_B)=S(A)+S(B)-S(AB)$. Nonnegativity of $D$ gives the result.</p>
 <p><strong>Theorem (Araki–Lieb).</strong> For every state $\rho_{AB}$,
 $$
 \bigl|S(\rho_A)-S(\rho_B)\bigr|\le S(\rho_{AB}).
 $$</p>
-<p><em>Proof.</em> Purify $\rho_{AB}$ on $A\otimes B\otimes C$ and use that for a pure global state the entropy of a factor equals that of its complement (the Schmidt decomposition, stated in the physics-owned <a href="../articles_physics/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement, Schmidt Decomposition and Reduced States</a>); then apply subadditivity to the complements $AC$ and $BC$. $\square$</p>
+<p><em>Proof.</em> Purify $\rho_{AB}$ on $A\otimes B\otimes C$ and use that for a pure global state the entropy of a factor equals that of its complement (the Schmidt decomposition, stated in the physics-owned <a href="../articles_physics/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement, Schmidt Decomposition and Reduced States</a>); then apply subadditivity to the complements $AC$ and $BC$.</p>
 <p><strong>Theorem (strong subadditivity).</strong> For every state $\rho_{ABC}$ on $A\otimes B\otimes C$,
 $$
 S(\rho_{ABC})+S(\rho_B)\le S(\rho_{AB})+S(\rho_{BC}).
 $$</p>
-<p><em>Proof.</em> This is the Lieb–Ruskai theorem. It is equivalent to the monotonicity of the Umegaki relative entropy under the partial trace, and the proof is the same as in the matrix case. $\square$</p>
+<p><em>Proof.</em> This is the Lieb–Ruskai theorem. It is equivalent to the monotonicity of the Umegaki relative entropy under the partial trace, and the proof is the same as in the matrix case.</p>
 <p><strong>Definition.</strong> The <strong>conditional entropy</strong> of $A$ given $B$ is
 $$
 S(A\mid B)=S(\rho_{AB})-S(\rho_B);
@@ -110,7 +110,7 @@ In particular the pair $AB$ has no correlation with $C$.</p>
 $$
 0=\tau_{ABC}\bigl(((1-p)\otimes1_C)\rho\bigr)=\tau_{AB}\bigl((1-p)\rho_{AB}\bigr)=\tau_{AB}((1-p)p)=0.
 $$
-Since $1-p\ge0$ and $\rho\ge0$, faithfulness gives $((1-p)\otimes1_C)\rho=0$, so $\rho=(p\otimes1_C)\rho(p\otimes1_C)=p\otimes\rho_C$. $\square$</p>
+Since $1-p\ge0$ and $\rho\ge0$, faithfulness gives $((1-p)\otimes1_C)\rho=0$, so $\rho=(p\otimes1_C)\rho(p\otimes1_C)=p\otimes\rho_C$.</p>
 <p><strong>Remark (quantitative monogamy).</strong> For two-level factors there is the quantitative Coffman–Kundu–Wootters inequality for the squared concurrence, proved in the biquaternion instance in <a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>; it is a theorem about two-level reductions and does not extend as a single inequality to arbitrary dimensions. The general statement above is the qualitative monogamy that holds for every finite-dimensional $A$.</p>
 <h2 id="the-cut-bound">The Cut Bound</h2>
 <p>Let a register consist of $n$ sites $A_1\otimes\cdots\otimes A_n$, and let $X$ be a subset of the sites. Write $\partial X$ for the bonds crossing the cut between $X$ and its complement.</p>
@@ -120,7 +120,7 @@ $$
 S(\rho_X)\le\sum_{i\in\text{crossing bonds}}\log d_i,
 $$
 with equality when every crossing bond contributes its maximal entropy $\log d_i$.</p>
-<p><em>Proof.</em> A maximally entangled state of a bond with endpoints $i\in X$ and $j\notin X$ has reduced state on the $i$-th endpoint equal to the maximally mixed state of $M_{d_i}(\mathbb C)$, of entropy $\log d_i$, and contributes $\log d_i$ to the entropy of $X$; the state on the unmatched sites is uncorrelated. Entropy is additive on tensor products, and at most $|\partial X|$ bonds cross the cut. $\square$</p>
+<p><em>Proof.</em> A maximally entangled state of a bond with endpoints $i\in X$ and $j\notin X$ has reduced state on the $i$-th endpoint equal to the maximally mixed state of $M_{d_i}(\mathbb C)$, of entropy $\log d_i$, and contributes $\log d_i$ to the entropy of $X$; the state on the unmatched sites is uncorrelated. Entropy is additive on tensor products, and at most $|\partial X|$ bonds cross the cut.</p>
 <p><strong>The bound is not universal.</strong> For an unrestricted state of the register the dimension bound is
 $$
 S(\rho_X)\le\log\dim X,

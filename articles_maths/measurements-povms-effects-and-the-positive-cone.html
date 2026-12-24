@@ -80,29 +80,28 @@
 $$
 0\le\tau(\rho E)\le1.
 $$</p>
-<p><em>Proof.</em> Since $\rho\ge0$ and $E\ge0$, $\tau(\rho E)=\tau(\rho^{1/2}E\rho^{1/2})\ge0$. Since $0\le E\le1$ and $\rho\ge0$, $\tau(\rho E)\le\tau(\rho)=1$. $\square$</p>
+<p><em>Proof.</em> Since $\rho\ge0$ and $E\ge0$, $\tau(\rho E)=\tau(\rho^{1/2}E\rho^{1/2})\ge0$. Since $0\le E\le1$ and $\rho\ge0$, $\tau(\rho E)\le\tau(\rho)=1$.</p>
 <p><strong>Definition.</strong> A finite <strong>POVM</strong> is a finite family $\{E_i\}_{i=1}^{m}\subset A^{+}$ with $E_i\ge0$ and
 $$
 \sum_{i=1}^{m}E_i=1.
 $$
 The number $m$ is the <strong>outcome count</strong>.</p>
 <p><strong>Proposition.</strong> For a state $\rho$ and a POVM $\{E_i\}$, the numbers $p_i=\tau(\rho E_i)$ satisfy $p_i\ge0$ and $\sum_i p_i=1$.</p>
-<p><em>Proof.</em> Positivity is the proposition above; $\sum_i\tau(\rho E_i)=\tau(\rho\sum_iE_i)=\tau(\rho)=1$. $\square$</p>
+<p><em>Proof.</em> Positivity is the proposition above; $\sum_i\tau(\rho E_i)=\tau(\rho\sum_iE_i)=\tau(\rho)=1$.</p>
 <p><strong>Definition.</strong> A POVM is <strong>sharp</strong> or <strong>projective</strong> if its effects are pairwise orthogonal projections: $E_iE_j=\delta_{ij}E_i$.</p>
 <h2 id="sharp-measurements-and-the-rank-obstruction">Sharp Measurements and the Rank Obstruction</h2>
 <p><strong>Theorem (rank obstruction).</strong> In $A=M_n(\mathbb C)$ a sharp measurement has at most $n$ nonzero outcomes. More precisely, if $E_1,\dots,E_m$ are nonzero mutually orthogonal projections summing to $1$, then $m\le n$.</p>
 <p><em>Proof.</em> Each $E_i$ has rank at least $1$. Orthogonal projections sum to $1$, so their ranges are mutually orthogonal and their dimensions add:
 $$
 n=\operatorname{rank}1=\sum_i\operatorname{rank}E_i\ge m.
-$$
-$\square$</p>
+$$</p>
 <p>The same statement holds block by block in $A\cong\bigoplus_i M_{n_i}(\mathbb C)$: a sharp POVM has at most $\sum_i n_i$ nonzero outcomes.</p>
 <h2 id="naimark-dilation">Naimark Dilation</h2>
 <p><strong>Theorem (Naimark).</strong> Let $\{E_i\}_{i=1}^{m}$ be a POVM on $A=M_n(\mathbb C)$ and let $H=\mathbb C^{n}$. There are a Hilbert space $H'=H\otimes\mathbb C^{m}$, an isometry $V:H\to H'$ and pairwise orthogonal projections $P_i$ of $H'$ with $\sum_iP_i=1$ such that
 $$
 E_i=V^{*}P_iV,\qquad i=1,\dots,m.
 $$</p>
-<p><em>Proof.</em> Choose an orthonormal basis $(g_i)$ of $\mathbb C^{m}$ and define $V\psi=\sum_i(\sqrt{E_i}\psi)\otimes g_i$. Then $V^{*}V=\sum_iE_i=1$, so $V$ is an isometry. With $P_i$ the projection onto the $i$-th summand $H\otimes g_i$, one has $V^{*}P_iV=E_i$. $\square$</p>
+<p><em>Proof.</em> Choose an orthonormal basis $(g_i)$ of $\mathbb C^{m}$ and define $V\psi=\sum_i(\sqrt{E_i}\psi)\otimes g_i$. Then $V^{*}V=\sum_iE_i=1$, so $V$ is an isometry. With $P_i$ the projection onto the $i$-th summand $H\otimes g_i$, one has $V^{*}P_iV=E_i$.</p>
 <p><strong>Corollary.</strong> Every POVM on $A$ is the compression of a sharp measurement on $A\otimes M_m(\mathbb C)$ by an isometry; in consequence every POVM arises from a projective measurement on an ancilla of dimension equal to the outcome count.</p>
 <p><strong>Remark.</strong> For a general finite-dimensional $\mathrm{C}^{*}$-algebra the statement is blockwise. The algebraic form of the dilation as a positive map is in <a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>.</p>
 <h2 id="measurement-channels-and-instruments">Measurement Channels and Instruments</h2>
@@ -116,9 +115,9 @@ $$
 p_i=\tau(\rho E_i)=\tau(\mathcal I_i(\rho)).
 $$</p>
 <p><strong>Proposition.</strong> For an instrument and a state $\rho$, the post-measurement state conditioned on the outcome $i$ is $\mathcal I_i(\rho)/\tau(\mathcal I_i(\rho))$ when the denominator is nonzero.</p>
-<p><em>Proof.</em> $\mathcal I_i(\rho)\ge0$ since $\mathcal I_i$ is completely positive, and $\tau(\mathcal I_i(\rho))=p_i$. $\square$</p>
+<p><em>Proof.</em> $\mathcal I_i(\rho)\ge0$ since $\mathcal I_i$ is completely positive, and $\tau(\mathcal I_i(\rho))=p_i$.</p>
 <p><strong>Proposition (the effect algebra).</strong> The effects of $A$ with the partial operation $E\oplus F=E+F$ defined when $E+F\le1$ and the orthocomplementation $E^{\perp}=1-E$ form an effect algebra in the sense of <a href="effect-algebras-and-orthomodular-lattices.html">Effect Algebras and Orthomodular Lattices</a>.</p>
-<p><em>Proof.</em> The axioms hold in the ordered real vector space $A^{+}$ with the cone $C_+$; direct computation. $\square$</p>
+<p><em>Proof.</em> The axioms hold in the ordered real vector space $A^{+}$ with the cone $C_+$; direct computation.</p>
 <h2 id="summary">Summary</h2>
 <p>Effects are the elements of $A^{+}$ in $[0,1]$; POVMs are finite families of effects summing to $1$; the probability rule is $p_i=\tau(\rho E_i)$. A sharp POVM in $M_n(\mathbb C)$ has at most $n$ nonzero outcomes, and every POVM is the compression of a sharp measurement on an ancilla (Naimark). Instruments are the completely positive families whose adjoints give the POVM.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

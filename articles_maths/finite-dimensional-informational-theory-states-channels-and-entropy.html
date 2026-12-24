@@ -129,10 +129,10 @@ $$
 \rho=\sum_{k} p_k e_k,
 $$
 with $p_k\ge0$, the $e_k$ mutually orthogonal projections with $\sum_k e_k=1$, and $\tau(\rho)=1$.</p>
-<p><em>Proof.</em> $A^{+}$ is a finite-dimensional Euclidean Jordan algebra; the spectral theorem in the finite-dimensional Jordan algebra gives the orthogonal decomposition in the idempotents. The coefficients are nonnegative because $\rho\ge0$. $\square$</p>
+<p><em>Proof.</em> $A^{+}$ is a finite-dimensional Euclidean Jordan algebra; the spectral theorem in the finite-dimensional Jordan algebra gives the orthogonal decomposition in the idempotents. The coefficients are nonnegative because $\rho\ge0$.</p>
 <p><strong>Definition.</strong> A state is <strong>pure</strong> when it is an extreme point of the state set; equivalently, in a matrix block, when $\rho$ is a rank-one projection with $\tau(\rho)=1$. The <strong>purity</strong> of a state is $\tau(\rho^{2})$.</p>
 <p><strong>Proposition (extremal states).</strong> Every extremal state of $A$ is a minimal projection in a block, normalised by $\tau$; conversely every normalised minimal projection is extremal.</p>
-<p><em>Proof.</em> The state space is the convex hull of the normalised minimal projections, since $A^{+}$ is spanned by its projections and each block is simple. A state that is not a single minimal projection is a nontrivial convex combination. $\square$</p>
+<p><em>Proof.</em> The state space is the convex hull of the normalised minimal projections, since $A^{+}$ is spanned by its projections and each block is simple. A state that is not a single minimal projection is a nontrivial convex combination.</p>
 <h2 id="entropy-and-relative-entropy">Entropy and Relative Entropy</h2>
 <p><strong>Definition.</strong> The <strong>von Neumann entropy</strong> of a state $\rho$ is
 $$
@@ -143,17 +143,17 @@ $$
 D(\rho\|\sigma)=\tau\bigl(\rho(\log\rho-\log\sigma)\bigr).
 $$</p>
 <p><strong>Theorem (nonnegativity).</strong> $D(\rho\|\sigma)\ge0$, with equality if and only if $\rho=\sigma$.</p>
-<p><em>Proof.</em> Apply Klein's inequality for the trace in each matrix block; the sum over blocks gives the result. $\square$</p>
+<p><em>Proof.</em> Apply Klein's inequality for the trace in each matrix block; the sum over blocks gives the result.</p>
 <p><strong>Theorem (data processing).</strong> Let $\mathcal E:A\to B$ be a completely positive trace-preserving map. Then
 $$
 D(\mathcal E\rho\|\mathcal E\sigma)\le D(\rho\|\sigma),\qquad S(\mathcal E\rho)\ge S(\rho)\ \text{if }\mathcal E\ \text{is also unital}.
 $$</p>
-<p><em>Proof.</em> The relative-entropy inequality is the monotonicity of Umegaki relative entropy under completely positive trace-preserving maps (Lieb–Ruskai); the entropy inequality follows by applying it to the maximally mixed state and using the definition block by block. Both statements are proved in the biquaternion instance in <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a> and generalise verbatim. $\square$</p>
+<p><em>Proof.</em> The relative-entropy inequality is the monotonicity of Umegaki relative entropy under completely positive trace-preserving maps (Lieb–Ruskai); the entropy inequality follows by applying it to the maximally mixed state and using the definition block by block. Both statements are proved in the biquaternion instance in <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a> and generalise verbatim.</p>
 <p><strong>Proposition (chain rule and binary entropy).</strong> For a block-diagonal state $\rho=\bigoplus_i p_i\rho_i$ with $p_i\ge0$, $\sum_i p_i=1$ and states $\rho_i$ in blocks,
 $$
 S(\rho)=H(p)+\sum_i p_i S(\rho_i).
 $$</p>
-<p><em>Proof.</em> $\log\rho=\bigoplus_i(\log p_i\cdot1_i+\log\rho_i)$; take the trace against $\rho$ and use $\tau(\rho_i)=1$. $\square$</p>
+<p><em>Proof.</em> $\log\rho=\bigoplus_i(\log p_i\cdot1_i+\log\rho_i)$; take the trace against $\rho$ and use $\tau(\rho_i)=1$.</p>
 <h2 id="channels-and-measurements">Channels and Measurements</h2>
 <p>A <strong>channel</strong> is a completely positive trace-preserving map $\mathcal E:A\to B$. It has a finite Kraus form $\mathcal E(a)=\sum_\alpha K_\alpha a K_\alpha^{*}$ with $\sum_\alpha K_\alpha^{*}K_\alpha=1$ in the trace sense, and a Choi matrix whose rank is the <strong>Choi rank</strong>; the Kraus form and the Stinespring dilation are treated in <a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>. An <strong>effect</strong> is $E\in A^{+}$ with $0\le E\le1$; a <strong>POVM</strong> is a finite family of effects summing to $1$, treated in <a href="measurements-povms-effects-and-the-positive-cone.html">Measurements: POVMs, Effects and the Positive Cone</a>. The probability rule is
 $$

@@ -85,20 +85,20 @@ $$</p>
 $$
 g\,\bigl(a\sigma(a)\bigr)\,\sigma(g)=(ga)\sigma(ga)\in C_+,
 $$
-so $C_g(C_+)\subseteq C_+$; the inverse congruence is $C_{g^{-1}}$, so equality holds. The same computation with $g=u$ and $u\sigma(u)=1$ gives $\mathrm{Ad}_u(C_+)=C_+$. $\square$</p>
+so $C_g(C_+)\subseteq C_+$; the inverse congruence is $C_{g^{-1}}$, so equality holds. The same computation with $g=u$ and $u\sigma(u)=1$ gives $\mathrm{Ad}_u(C_+)=C_+$.</p>
 <p><strong>Proposition (the decomposition of a single product).</strong> Write $a=p+k$ with $p=\tfrac12(a+\sigma a)\in A^{+}$ and $k=\tfrac12(a-\sigma a)\in A^{-}$. Then
 $$
 a\sigma(a)=(p+k)(p-k)=p^{2}-k^{2}+[k,p],
 $$
 where $p^{2}\in A^{+}$, $k^{2}\in A^{+}$ and $[k,p]\in A^{+}$. In particular $a\sigma(a)$ is an element of $A^{+}$, and on the two sectors $p\sigma(p)=p^{2}$ and $k\sigma(k)=-k^{2}$.</p>
-<p><em>Proof.</em> The expansion is $(p+k)(p-k)=p^{2}-k^{2}+kp-pk=p^{2}-k^{2}+[k,p]$. Since $\sigma$ is an anti-automorphism, $\sigma(p^{2})=p^{2}$, $\sigma(k^{2})=k^{2}$ and $\sigma([k,p])=[k,p]$, so all three terms lie in $A^{+}$. For $p\in A^{+}$, $\sigma(p)=p$ gives $p\sigma(p)=p^{2}$; for $k\in A^{-}$, $\sigma(k)=-k$ gives $k\sigma(k)=-k^{2}$. $\square$</p>
+<p><em>Proof.</em> The expansion is $(p+k)(p-k)=p^{2}-k^{2}+kp-pk=p^{2}-k^{2}+[k,p]$. Since $\sigma$ is an anti-automorphism, $\sigma(p^{2})=p^{2}$, $\sigma(k^{2})=k^{2}$ and $\sigma([k,p])=[k,p]$, so all three terms lie in $A^{+}$. For $p\in A^{+}$, $\sigma(p)=p$ gives $p\sigma(p)=p^{2}$; for $k\in A^{-}$, $\sigma(k)=-k$ gives $k\sigma(k)=-k^{2}$.</p>
 <p><strong>Proposition (the containment of the square of the material sector).</strong> For every $x\in A^{-}$,
 $$
 x^{2}\in -C_+.
 $$
-<em>Proof.</em> With $a=-x\in A^{-}$ one has $\sigma(a)=-\sigma(x)=x$, so $a\sigma(a)=(-x)x=-x^{2}$, and therefore $x^{2}=-a\sigma(a)\in-C_+$. $\square$</p>
+<em>Proof.</em> With $a=-x\in A^{-}$ one has $\sigma(a)=-\sigma(x)=x$, so $a\sigma(a)=(-x)x=-x^{2}$, and therefore $x^{2}=-a\sigma(a)\in-C_+$.</p>
 <p><strong>Proposition (the cone and the material sector).</strong> $C_+\cap A^{-}=\{0\}$.</p>
-<p><em>Proof.</em> $C_+\subseteq A^{+}$ and $A^{+}\cap A^{-}=\{0\}$. $\square$</p>
+<p><em>Proof.</em> $C_+\subseteq A^{+}$ and $A^{+}\cap A^{-}=\{0\}$.</p>
 <h2 id="pointedness-and-the-order">Pointedness and the Order</h2>
 <p><strong>Definition.</strong> The cone $C_+$ is <strong>pointed</strong> when $C_+\cap(-C_+)=\{0\}$; the algebra $(A,\sigma)$ is <strong>reduced</strong> (for the involution) when $\sum_i a_i\sigma(a_i)=0$ implies $a_i=0$ for every $i$.</p>
 <p><strong>Proposition.</strong> If $(A,\sigma)$ is reduced, then $C_+$ is pointed. When $C_+$ is pointed, the relation
@@ -106,9 +106,9 @@ $$
 x\le y\quad\Longleftrightarrow\quad y-x\in C_+
 $$
 is a partial order on $A^{+}$, compatible with addition and with multiplication by non-negative real scalars; it is invariant under every $C_g$ with $g\in A^{\times}$ and under every $\mathrm{Ad}_u$ with $u\in U_\sigma$.</p>
-<p><em>Proof.</em> If $c\in C_+\cap(-C_+)$ then $c=\sum a_i\sigma(a_i)$ and $-c=\sum b_j\sigma(b_j)$; adding, $\sum a_i\sigma(a_i)+\sum b_j\sigma(b_j)=0$, and reducedness (applied to the combined list) gives $a_i=0$ and $b_j=0$, so $c=0$. The order axioms are the cone axioms. The invariance follows from $C_g(C_+)\subseteq C_+$ and $\mathrm{Ad}_u(C_+)\subseteq C_+$ applied to $y-x$ and to the inverse maps. $\square$</p>
+<p><em>Proof.</em> If $c\in C_+\cap(-C_+)$ then $c=\sum a_i\sigma(a_i)$ and $-c=\sum b_j\sigma(b_j)$; adding, $\sum a_i\sigma(a_i)+\sum b_j\sigma(b_j)=0$, and reducedness (applied to the combined list) gives $a_i=0$ and $b_j=0$, so $c=0$. The order axioms are the cone axioms. The invariance follows from $C_g(C_+)\subseteq C_+$ and $\mathrm{Ad}_u(C_+)\subseteq C_+$ applied to $y-x$ and to the inverse maps.</p>
 <p><strong>The split quaternion example.</strong> In $A=M_2(\mathbb R)$ with the symplectic involution, $A^{+}=\mathbb R I$ and $a\sigma(a)=\det(a)I$. Since $\det$ takes negative values (for example $\operatorname{diag}(1,-1)$ has determinant $-1$), the cone is $C_+=\mathbb R I$, which contains the line and is not pointed; the algebra is not reduced for this involution. In the quaternion algebra $C_+=\mathbb R_{\ge0}$, pointed. In the real and complex matrix algebras and in the biquaternion algebra $C_+$ is the cone of positive semidefinite matrices, pointed.</p>
-<p><em>Proof.</em> For $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$ and $\sigma(X)=JX^{\mathsf T}J^{-1}$, a direct multiplication gives $\sigma\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}=\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}$. The fixed matrices therefore satisfy $b=c=0$ and $a=d$, so $A^{+}=\mathbb R I$. For any $X$, $X\sigma(X)=\det(X)I$; since $\det\operatorname{diag}(t,1)=t$ for every $t\in\mathbb R$, the sums of such products fill $\mathbb R I$. It contains $I$ and $-I$, hence is not pointed. Also $E_{11}\ne0$ satisfies $E_{11}\sigma(E_{11})=0$, so the algebra is not reduced. $\square$</p>
+<p><em>Proof.</em> For $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$ and $\sigma(X)=JX^{\mathsf T}J^{-1}$, a direct multiplication gives $\sigma\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}=\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}$. The fixed matrices therefore satisfy $b=c=0$ and $a=d$, so $A^{+}=\mathbb R I$. For any $X$, $X\sigma(X)=\det(X)I$; since $\det\operatorname{diag}(t,1)=t$ for every $t\in\mathbb R$, the sums of such products fill $\mathbb R I$. It contains $I$ and $-I$, hence is not pointed. Also $E_{11}\ne0$ satisfies $E_{11}\sigma(E_{11})=0$, so the algebra is not reduced.</p>
 <h2 id="the-cone-in-the-instances">The Cone in the Instances</h2>
 <p><strong>Quaternions.</strong> $A=\mathbb H$, $\sigma$ quaternion conjugation, $A^{+}=\mathbb R$. For $a\in\mathbb H$, $a\sigma(a)=|a|^{2}\in\mathbb R_{\ge0}$, and every non-negative real is obtained with $a$ real; so $C_+=\mathbb R_{\ge0}$, pointed. The order on $A^{+}=\mathbb R$ is the usual order.</p>
 <p><strong>Split quaternions.</strong> $A=M_2(\mathbb R)$ with the symplectic involution, $A^{+}=\mathbb R I$. Since $a\sigma(a)=\det(a)I$ and $\det$ takes every real value, $C_+=\mathbb R I$, not pointed.</p>
@@ -122,7 +122,7 @@ the Lorentz cone in $\mathbb B_\Psi$; it is pointed because $\tilde Q\tilde Q^{*
 $$
 \begin{pmatrix}q_t+q'_z&amp;q'_x-iq'_y\\ q'_x+iq'_y&amp;q_t-q'_z\end{pmatrix},
 $$
-whose trace is $2q_t$ and whose determinant is $q_t^{2}-|\vec q'|^{2}$. A $2\times2$ Hermitian matrix is positive semidefinite exactly when its trace and determinant are non-negative, that is when $q_t\ge0$ and $q_t^{2}\ge|\vec q'|^{2}$, equivalently $q_t\ge|\vec q'|$. This is the Lorentz cone; it is pointed because a Hermitian matrix $Q$ with $Q$ and $-Q$ positive semidefinite has all eigenvalues zero, and $QQ^{*}=Q^{2}=0$ implies $Q=0$. $\square$</p>
+whose trace is $2q_t$ and whose determinant is $q_t^{2}-|\vec q'|^{2}$. A $2\times2$ Hermitian matrix is positive semidefinite exactly when its trace and determinant are non-negative, that is when $q_t\ge0$ and $q_t^{2}\ge|\vec q'|^{2}$, equivalently $q_t\ge|\vec q'|$. This is the Lorentz cone; it is pointed because a Hermitian matrix $Q$ with $Q$ and $-Q$ positive semidefinite has all eigenvalues zero, and $QQ^{*}=Q^{2}=0$ implies $Q=0$.</p>
 <h2 id="summary">Summary</h2>
 <p>The positive cone is $C_+=\{\sum a_i\sigma(a_i)\}$, contained in $A^{+}$, containing $0$ and $1$, closed under addition, non-negative scaling, every congruence and every unitary similarity. Each product decomposes as $p^{2}-k^{2}+[k,p]$ with $p\in A^{+}$ and $k\in A^{-}$, and $x^{2}\in-C_+$ for every $x\in A^{-}$. If the involution is reduced, the cone is pointed, and then it defines a partial order on $A^{+}$. It is the Lorentz cone in $\mathbb B_\Psi$, the non-negative reals in $\mathbb H$, the line $\mathbb R I$ in the split quaternions, and the positive semidefinite cone in the matrix algebras.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

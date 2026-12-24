@@ -84,7 +84,7 @@ when the limit exists; its existence is proved below for every subadditive seque
 $$
 S(\rho_1\otimes\cdots\otimes\rho_n)=\sum_{i=1}^{n}S(\rho_i).
 $$</p>
-<p><em>Proof.</em> It suffices to treat two factors. By functional calculus $\log(\rho_1\otimes\rho_2)=\log\rho_1\otimes1+1\otimes\log\rho_2$; taking the trace against $\rho_1\otimes\rho_2$ and using $\tau(\rho_1\otimes\rho_2)=\tau(\rho_1)\tau(\rho_2)=1$ gives the identity. Induction gives $n$ factors. $\square$</p>
+<p><em>Proof.</em> It suffices to treat two factors. By functional calculus $\log(\rho_1\otimes\rho_2)=\log\rho_1\otimes1+1\otimes\log\rho_2$; taking the trace against $\rho_1\otimes\rho_2$ and using $\tau(\rho_1\otimes\rho_2)=\tau(\rho_1)\tau(\rho_2)=1$ gives the identity. Induction gives $n$ factors.</p>
 <p><strong>Corollary.</strong> For a tensor power, $S(\rho^{\otimes n})=n\,S(\rho)$ and the entropy rate is $S(\rho)$.</p>
 <h2 id="consistent-sequences-and-the-rate-limit">Consistent Sequences and the Rate Limit</h2>
 <p><strong>Definition.</strong> A sequence $\rho_n$ on $A^{\otimes n}$ is <strong>subadditive</strong> if
@@ -100,13 +100,13 @@ sends $\rho_n$ to $\rho_{n-1}$ for every $n\ge2$. A <strong>stationary</strong> 
 $$
 a_{n+m}\le a_n+a_m,\qquad n,m\ge1.
 $$</p>
-<p><em>Proof.</em> Split the block of length $n+m$ into the first $n$ and the last $m$ sites. Subadditivity across this cut gives $S(\rho_{1\ldots n+m})\le S(\rho_{1\ldots n})+S(\rho_{n+1\ldots n+m})$, and stationarity identifies the second term with $S(\rho_{1\ldots m})=a_m$. $\square$</p>
+<p><em>Proof.</em> Split the block of length $n+m$ into the first $n$ and the last $m$ sites. Subadditivity across this cut gives $S(\rho_{1\ldots n+m})\le S(\rho_{1\ldots n})+S(\rho_{n+1\ldots n+m})$, and stationarity identifies the second term with $S(\rho_{1\ldots m})=a_m$.</p>
 <p><strong>Lemma (Fekete).</strong> If $(a_n)$ satisfies $a_{n+m}\le a_n+a_m$, then the limit $\lim_{n\to\infty}a_n/n$ exists and equals $\inf_n a_n/n$.</p>
 <p><em>Proof.</em> Put $c=\inf_na_n/n$. Fix $m$ and write $n=qm+r$ with $0\le r&lt;m$; subadditivity gives $a_n\le qa_m+a_r$, hence
 $$
 \limsup_{n\to\infty}\frac{a_n}{n}\le\frac{a_m}{m}+\frac{a_r}{n}.
 $$
-Letting $n\to\infty$ and then $m\to\infty$ gives $\limsup a_n/n\le c$; since $c\le\liminf$, the limit exists and equals $c$. $\square$</p>
+Letting $n\to\infty$ and then $m\to\infty$ gives $\limsup a_n/n\le c$; since $c\le\liminf$, the limit exists and equals $c$.</p>
 <p><strong>Corollary.</strong> Every subadditive sequence has an entropy rate,
 $$
 h(\rho)=\lim_{n\to\infty}\frac{S(\rho_n)}{n}=\inf_{n}\frac{S(\rho_n)}{n}\ge0.
@@ -118,7 +118,7 @@ $$
 \frac{1}{n}D(\rho^{\otimes n}\|\sigma^{\otimes n})=D(\rho\|\sigma)
 $$
 for every $n$, so the <strong>relative-entropy rate</strong> is $D(\rho\|\sigma)$.</p>
-<p><em>Proof.</em> Additivity of $D$ on tensor products follows from $\log(\rho\otimes\rho')=\log\rho\otimes1+1\otimes\log\rho'$; iterating gives the identity. $\square$</p>
+<p><em>Proof.</em> Additivity of $D$ on tensor products follows from $\log(\rho\otimes\rho')=\log\rho\otimes1+1\otimes\log\rho'$; iterating gives the identity.</p>
 <p><strong>Remark.</strong> For non-product sequences the limit of $D(\rho_n\|\sigma_n)/n$ requires an additional subadditivity hypothesis on the pair of sequences (a boundary term); the statement is not asserted here in the general case.</p>
 <h2 id="the-classical-specialization">The Classical Specialization</h2>
 <p>When $A=\mathbb C^{d}$ is commutative with the counting trace, the algebra $A^{\otimes n}$ is $\mathbb C^{d^{n}}$, a state $\rho_n$ is a probability distribution on $n$ coordinates, and the entropy rate is the classical entropy rate of a stationary source. The Shannon–McMillan–Breiman theorem and the source-coding interpretation are in <a href="entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>; they are the classical wing and are not reproved here.</p>

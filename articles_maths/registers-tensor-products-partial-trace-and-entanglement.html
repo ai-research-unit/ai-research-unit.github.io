@@ -93,7 +93,7 @@ $$
 (a_1\otimes\cdots\otimes a_n)^{*}=a_1^{*}\otimes\cdots\otimes a_n^{*}
 $$
 and the canonical trace $\tau=\tau_1\otimes\cdots\otimes\tau_n$; the tensor product of canonical traces is canonical.</p>
-<p><em>Proof.</em> The algebraic tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras is a $\mathrm{C}^{*}$-algebra under the spatial (unique) norm, the involution is an anti-automorphism, and positivity of the trace factors gives $\tau(a^{*}a)=\tau_1\otimes\cdots\otimes\tau_n(a^{*}a)&gt;0$ for $a\ne0$ by positivity of the GNS inner product on each factor. $\square$</p>
+<p><em>Proof.</em> The algebraic tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras is a $\mathrm{C}^{*}$-algebra under the spatial (unique) norm, the involution is an anti-automorphism, and positivity of the trace factors gives $\tau(a^{*}a)=\tau_1\otimes\cdots\otimes\tau_n(a^{*}a)&gt;0$ for $a\ne0$ by positivity of the GNS inner product on each factor.</p>
 <p><strong>Conventions.</strong> A <strong>state of the register</strong> is a state of $A^{\otimes n}$ in the sense of <a href="states-and-the-positive-cone-of-the-informational-sector.html">States and the Positive Cone of the Informational Sector</a>. The factor $A_i$ sits in $A^{\otimes n}$ as the subalgebra $A_i\otimes1\otimes\cdots\otimes1$; its projections and its trace are extended by tensoring with the other order units. The $n$-fold tensor power of a single algebra $A$ is written $A^{\otimes n}$.</p>
 <h2 id="the-partial-trace">The Partial Trace</h2>
 <p><strong>Definition.</strong> Let $A,B$ be finite-dimensional unital complex $\mathrm{C}^{*}$-algebras with their canonical traces $\tau_A,\tau_B$. The <strong>partial trace</strong> over $B$ is the linear map
@@ -105,24 +105,24 @@ $$
 \tau_A\bigl(\tau_B(z)\bigr)=\tau_{A\otimes B}(z),\qquad z\in A\otimes B.
 $$
 It is the unique map with these properties.</p>
-<p><em>Proof.</em> The elements $a\otimes b$ span $A\otimes B$ over $\mathbb C$ and are linearly independent in the tensor basis, so the formula defines a linear map. On a simple tensor the identity reads $\tau_A(a)\tau_B(b)=\tau_{A\otimes B}(a\otimes b)$, and linearity extends it. Uniqueness holds because the trace functional is non-degenerate on the product basis (or because $\tau_A$ is faithful). $\square$</p>
+<p><em>Proof.</em> The elements $a\otimes b$ span $A\otimes B$ over $\mathbb C$ and are linearly independent in the tensor basis, so the formula defines a linear map. On a simple tensor the identity reads $\tau_A(a)\tau_B(b)=\tau_{A\otimes B}(a\otimes b)$, and linearity extends it. Uniqueness holds because the trace functional is non-degenerate on the product basis (or because $\tau_A$ is faithful).</p>
 <p><strong>Proposition (reduced state).</strong> If $\rho$ is a state of $A\otimes B$, then
 $$
 \rho_A=\tau_B(\rho)
 $$
 is a state of $A$.</p>
-<p><em>Proof.</em> Positivity: for $a\in A^{+}$, $\tau_A(a\,\tau_B(\rho))=\tau_{A\otimes B}((a\otimes1)\rho)\ge0$ since $\rho\ge0$ and $a\otimes1\ge0$; as $\tau_A$ is faithful and $a$ varies over $A^{+}$, $\tau_B(\rho)\ge0$. Normalisation: $\tau_A(\tau_B(\rho))=\tau_{A\otimes B}(\rho)=1$. $\square$</p>
+<p><em>Proof.</em> Positivity: for $a\in A^{+}$, $\tau_A(a\,\tau_B(\rho))=\tau_{A\otimes B}((a\otimes1)\rho)\ge0$ since $\rho\ge0$ and $a\otimes1\ge0$; as $\tau_A$ is faithful and $a$ varies over $A^{+}$, $\tau_B(\rho)\ge0$. Normalisation: $\tau_A(\tau_B(\rho))=\tau_{A\otimes B}(\rho)=1$.</p>
 <p><strong>Convention.</strong> For a register of $n$ factors and a subset $S$ of the factors, $\rho_S$ denotes the partial trace over the complementary factors. For $S=\{i\}$ it is the <strong>reduced state</strong> of factor $i$.</p>
 <h2 id="product-separable-and-entangled-states">Product, Separable and Entangled States</h2>
 <p><strong>Definition.</strong> A state $\rho$ of $A\otimes B$ is <strong>product</strong> if $\rho=\rho_A\otimes\rho_B$ for states $\rho_A,\rho_B$; it is <strong>separable</strong> if it is a convex combination of product states; and it is <strong>entangled</strong> if it is not separable.</p>
 <p><strong>Proposition.</strong> A state $\rho$ of $A\otimes B$ is product if and only if $\rho_{AB}=\rho_A\otimes\rho_B$ where $\rho_A,\rho_B$ are its partial traces; equivalently, if and only if it has no correlations in the algebraic sense: $\tau_{AB}(\rho(a\otimes b))=\tau_A(\rho_Aa)\tau_B(\rho_Bb)$ for all $a,b$.</p>
-<p><em>Proof.</em> The forward implication is the multiplicativity of the tensor trace. Conversely, if the displayed factorisation holds for all $a,b$, the two states agree on the spanning set of pure tensors, hence on $A\otimes B$. $\square$</p>
+<p><em>Proof.</em> The forward implication is the multiplicativity of the tensor trace. Conversely, if the displayed factorisation holds for all $a,b$, the two states agree on the spanning set of pure tensors, hence on $A\otimes B$.</p>
 <p><strong>Proposition (pure product criterion).</strong> Let $\rho$ be a pure state of $A\otimes B$. Then $\rho$ is product if and only if its reduced state $\rho_A$ is pure.</p>
 <p><em>Proof.</em> If $\rho=\rho_A\otimes\rho_B$ with $\rho$ pure, both factors are pure. Conversely, let $\rho_A$ be pure with projection $p$, so $\rho_A=p$. Then
 $$
 0=\tau_{AB}\bigl(((1-p)\otimes1)\rho\bigr)=\tau_A\bigl((1-p)\rho_A\bigr)=\tau_A((1-p)p)=0.
 $$
-Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rho=0$, so $\rho=(p\otimes1)\rho(p\otimes1)=p\otimes\rho_B$ with $\rho_B=\tau_A(\rho)$ a state. $\square$</p>
+Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rho=0$, so $\rho=(p\otimes1)\rho(p\otimes1)=p\otimes\rho_B$ with $\rho_B=\tau_A(\rho)$ a state.</p>
 <p><strong>Remark.</strong> For a general pure bipartite state the reduced states $\rho_A$ and $\rho_B$ have the same nonzero spectrum; this is the Schmidt decomposition, which is stated and proved in the physics-owned article and is used here only as a citation. The <strong>entanglement entropy</strong> of a pure state is $S(\rho_A)$; the criterion above says that it vanishes exactly on product states.</p>
 <h2 id="purification">Purification</h2>
 <p><strong>Proposition (purification).</strong> Let $\rho$ be a state of $A$. There are a finite-dimensional $\mathrm{C}^{*}$-algebra $B$ and a pure state $|\Psi\rangle\langle\Psi|$ of $A\otimes B$ with reduced state $\rho$ on $A$.</p>
@@ -130,7 +130,7 @@ Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rh
 $$
 \Psi=\sum_{k=1}^{r}\sqrt{p_k}\,e_k\otimes|k\rangle\in A\otimes B.
 $$
-Then $\Psi$ is a unit vector in a representation where each $e_k$ is rank one, the projection $\rho_{AB}=|\Psi\rangle\langle\Psi|$ is pure, and tracing out $B$ gives $\sum_kp_ke_k=\rho$. $\square$</p>
+Then $\Psi$ is a unit vector in a representation where each $e_k$ is rank one, the projection $\rho_{AB}=|\Psi\rangle\langle\Psi|$ is pure, and tracing out $B$ gives $\sum_kp_ke_k=\rho$.</p>
 <p><strong>Corollary.</strong> Every state of every finite-dimensional $\mathrm{C}^{*}$-algebra has a purification, and the purifying algebra can be chosen to be a matrix algebra $M_r(\mathbb C)$ with $r$ at most the number of spectral terms of $\rho$.</p>
 <h2 id="summary">Summary</h2>
 <p>A register is a tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras with the tensor-product trace. The partial trace $\tau_B$ is the unique linear map with $\tau_B(a\otimes b)=\tau_B(b)a$, and it sends states to states. Product, separable and entangled states are defined by the convex structure of the state set; a pure bipartite state is product if and only if its reduced state is pure. Every state has a purification on $A\otimes M_r(\mathbb C)$.</p>
