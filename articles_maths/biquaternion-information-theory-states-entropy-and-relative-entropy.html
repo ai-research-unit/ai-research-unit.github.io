@@ -292,11 +292,11 @@ $$
 S(\tilde\rho\|\sigma)=\sup_{H=H^*}\left\{2\,\mathrm{Sc}(\tilde\rho H)-\ln\left(2\,\mathrm{Sc}(e^H\sigma)\right)\right\}
 $$
 (valid for faithful $\sigma$; the general case follows by restriction to supports). For each $H$, apply the cyclic trace and the identity $\sum_lM_l^*M_l=e_t$; the supremum over $H$ is then bounded by the original variational expression for $\tilde\rho,\sigma$. The limiting case is obtained by continuity. A proof using the Stinespring dilation and the monotonicity of relative entropy under partial trace is equivalent and is stated in <em>Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>.</p>
-<p><strong>Proposition (Bloch-vector form).</strong> Let $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$ and let $\sigma$ have spectral weights $q_\pm=(1\pm|\vec q'|)/2$ along the unit vector $\vec n$. Then
+<p><strong>Proposition (Bloch-vector form).</strong> Let $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$ and let $\sigma$ have spectral weights $q_\pm=(1\pm|\vec q'|)/2$ along the unit vector $\vec n=\vec q'/|\vec q'|$. Then
 $$
 S(\tilde\rho\|\sigma)=-S(\tilde\rho)-\frac{1+|\vec r|\cos\theta}{2}\ln q_+
        -\frac{1-|\vec r|\cos\theta}{2}\ln q_-,
-\qquad \cos\theta=\hat s\cdot\frac{\vec r}{|\vec r|}.
+\qquad \cos\theta=\vec n\cdot\frac{\vec r}{|\vec r|}.
 $$
 The formula is read continuously at $\vec r=0$ or $\vec q'=0$.</p>
 <p><em>Proof.</em> Apply $2\mathrm{Sc}(\tilde\rho\log\sigma)$ to the spectral resolution of $\sigma$.</p>
