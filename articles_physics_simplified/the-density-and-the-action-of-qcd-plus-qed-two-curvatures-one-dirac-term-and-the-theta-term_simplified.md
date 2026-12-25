@@ -45,7 +45,7 @@ The gauge-fixing term $-\frac1{2\zeta}(\partial_{\imath} G_{a,\imath})^2$ and th
 Starting from the complete Standard Model density, delete the weak bosons, the scalar and Higgs blocks, the Yukawa terms, the neutrinos and the CKM matrix, and replace the covariant derivative by $D_{\imath}$ above. The remaining expression is exactly this five-block density, with twelve parameters: $g_s$, $e$, nine masses and $\theta_{\mathrm{QCD}}$.
 
 ### 7. Checks
-Each block is gauge invariant. The gluon and photon kinetic terms have canonical normalisation $-\tfrac14$ with $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$. The theta normalisation $g_s^2/(32\pi^2)$ makes its action $\theta_{\mathrm{QCD}}$ times an integer on an instanton. No weak, scalar, neutrino or CKM term appears.
+Each block is gauge invariant. The gluon and photon kinetic terms have canonical normalisation $-\tfrac14$ with $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$. The theta normalisation $g_s^2/(32\pi^2)$ makes its action $\theta_{\mathrm{QCD}}$ times an integer on an instanton. No weak, scalar, neutrino or CKM term appears.
 
 
 ### 6. Additional review points

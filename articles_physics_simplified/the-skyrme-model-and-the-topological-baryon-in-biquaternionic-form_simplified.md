@@ -8,10 +8,10 @@
 The topological current is built from the flat Maurer–Cartan current $j_{\imath}=\tilde{U}^{-1}\partial\tilde{U}/\partial R_{\imath}$:
 
 $$
-B_{\imath}=\frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}\bigl(j_{\jmath}j_\rho j_\sigma\bigr),
+B_{\imath}=\frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\mathrm{tr}\bigl(j_{\jmath}j_\rho j_\sigma\bigr),
 $$
 
-with $\mathrm{Tr}$ the matrix trace on $\mathrm{SU}(2)$ and the normalisation $\frac{1}{24\pi^2}$ chosen so that the charge is an integer.
+with $\mathrm{tr}$ the matrix trace on $\mathrm{SU}(2)$ and the normalisation $\frac{1}{24\pi^2}$ chosen so that the charge is an integer.
 
 ## The Load-Bearing Ideas
 

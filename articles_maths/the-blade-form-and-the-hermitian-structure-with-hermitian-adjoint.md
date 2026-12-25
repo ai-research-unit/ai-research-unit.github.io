@@ -5,7 +5,7 @@
 
 A Clifford algebra is a finite-dimensional algebra, and like every finite-dimensional algebra it can be turned into a Euclidean space by declaring a basis orthonormal. The basis that the algebra itself provides is the basis of **blades**: the products of the vectors of an orthogonal basis, one for each subset of the basis. The scalar forms that this choice gives rise to are the ones that are invariant, in the sense that they are computed from the multiplication and the anti-involutions and do not depend on a further choice of basis inside the algebra.
 
-Two scalar forms arise this way, and they are the two halves of the involutive structure. The **blade form** $\langle x,y\rangle = \mathrm{Sc}(x^{r}y)$ is built from reversion; the **Hermitian–Schmidt form** $\langle x,y\rangle_{\dagger} = \mathrm{Sc}(x^{\dagger}y)$ is built from the dagger, and specializes to the Clifford conjugation when $\sigma = \mathrm{id}$. Both have the blades orthogonal, so both are diagonal in the blade basis, and their diagonal entries differ only by the parity sign: this is how one and the same algebra carries the Euclidean structure of *Clifford Algebras in Finite Dimensions* and the indefinite structure that the geometric product requires. The **trace form** $T(x,y) = \operatorname{Tr}(m_{xy})$ is the third, the one that is intrinsic to the algebra as a Frobenius algebra and underlies the duality of *The Volume Element, Duality and the Hodge Star*.
+Two scalar forms arise this way, and they are the two halves of the involutive structure. The **blade form** $\langle x,y\rangle = \mathrm{Sc}(x^{r}y)$ is built from reversion; the **Hermitian–Schmidt form** $\langle x,y\rangle_{\dagger} = \mathrm{Sc}(x^{\dagger}y)$ is built from the dagger, and specializes to the Clifford conjugation when $\sigma = \mathrm{id}$. Both have the blades orthogonal, so both are diagonal in the blade basis, and their diagonal entries differ only by the parity sign: this is how one and the same algebra carries the Euclidean structure of *Clifford Algebras in Finite Dimensions* and the indefinite structure that the geometric product requires. The **trace form** $T(x,y) = \operatorname{tr}(m_{xy})$ is the third, the one that is intrinsic to the algebra as a Frobenius algebra and underlies the duality of *The Volume Element, Duality and the Hodge Star*.
 
 This article treats the three forms as scalar forms on the algebra, their diagonalization by the blades, their definiteness in the two definite cases, the trace form and the Frobenius structure, and the adjoints of left and right multiplication with respect to them. The metric layer that the Euclidean form induces — the completion, the boundedness of the multiplication operators and Cauchy–Schwarz — is in *The Euclidean Form, the Norm and the Completion on a Clifford Algebra* (Part II). The algebra-valued forms are *Hermitian Forms on a Hermitian Algebra with Hermitian Adjoint*; the operator on the algebra is *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint*; the operator on a Clifford module, where the same form appears on the spinor side, is *Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint* and *The Adjoint of the One-Sided Action with Hermitian Adjoint*; and the completion in infinite dimension, together with the canonical anticommutation relations, is *Infinite-Dimensional Clifford Algebras and CAR with Inner Conjugation*.
 
@@ -61,21 +61,21 @@ $$
 
 ### The Trace Form and the Frobenius Structure
 
-**Proposition.** Let $m_x$ denote left multiplication by $x$ and $\operatorname{Tr}$ its trace on the algebra. Then
+**Proposition.** Let $m_x$ denote left multiplication by $x$ and $\operatorname{tr}$ its trace on the algebra. Then
 
 $$
-\operatorname{Tr}(m_z) = \dim_A \mathrm{Cl}(V,\mathfrak{Q})\cdot \mathrm{Sc}(z) = 2^{n}\,\mathrm{Sc}(z),
+\operatorname{tr}(m_z) = \dim_A \mathrm{Cl}(V,\mathfrak{Q})\cdot \mathrm{Sc}(z) = 2^{n}\,\mathrm{Sc}(z),
 $$
 
 and consequently the **trace form** satisfies
 
 $$
-T(x,y) = \operatorname{Tr}(m_{xy}) = 2^{n}\,\mathrm{Sc}(xy) = 2^{n}\,\langle x^{r},y\rangle .
+T(x,y) = \operatorname{tr}(m_{xy}) = 2^{n}\,\mathrm{Sc}(xy) = 2^{n}\,\langle x^{r},y\rangle .
 $$
 
-**Proof.** In the blade basis, left multiplication by $e_I$ sends $e_J$ to $\pm e_{I\triangle J}$, a blade of degree $|I|+|J|-2|I\cap J|$; this is $e_J$ again only when $I = \emptyset$. Hence $\operatorname{Tr}(m_{e_I}) = 0$ for $I \neq \emptyset$ and $\operatorname{Tr}(m_1) = 2^{n}$, and the statement follows by linearity.
+**Proof.** In the blade basis, left multiplication by $e_I$ sends $e_J$ to $\pm e_{I\triangle J}$, a blade of degree $|I|+|J|-2|I\cap J|$; this is $e_J$ again only when $I = \emptyset$. Hence $\operatorname{tr}(m_{e_I}) = 0$ for $I \neq \emptyset$ and $\operatorname{tr}(m_1) = 2^{n}$, and the statement follows by linearity.
 
-**Corollary.** $T$ is symmetric, $T(x,y) = T(y,x)$, because $\operatorname{Tr}(m_{xy}) = \operatorname{Tr}(m_y m_x) = \operatorname{Tr}(m_{yx})$, and it is associative in the sense $T(xy,z) = T(x,yz)$, because $m_{(xy)z} = m_x m_y m_z$ has the same trace as $m_{x(yz)}$. So $(\mathrm{Cl}(V,\mathfrak{Q}), T)$ is a **symmetric Frobenius algebra**, and $T$ is non-degenerate exactly when the algebra is semisimple, which holds for a non-degenerate form over a field of characteristic not two.
+**Corollary.** $T$ is symmetric, $T(x,y) = T(y,x)$, because $\operatorname{tr}(m_{xy}) = \operatorname{tr}(m_y m_x) = \operatorname{tr}(m_{yx})$, and it is associative in the sense $T(xy,z) = T(x,yz)$, because $m_{(xy)z} = m_x m_y m_z$ has the same trace as $m_{x(yz)}$. So $(\mathrm{Cl}(V,\mathfrak{Q}), T)$ is a **symmetric Frobenius algebra**, and $T$ is non-degenerate exactly when the algebra is semisimple, which holds for a non-degenerate form over a field of characteristic not two.
 
 **Remark (the dual basis).** The blade form identifies the algebra with its dual, and the dual basis of the blades is $\check e_I = \bigl(\prod_{i\in I}e_i^{2}\bigr)^{-1}e_I$; this is the duality used in *The Volume Element, Duality and the Hodge Star*, and it is the reason the trace form is the pairing that pairs the algebra with its dual.
 
@@ -119,7 +119,7 @@ The **Euclidean form**, the **completion**, the **boundedness** of the multiplic
 
 ## Summary
 
-A Clifford algebra carries three invariant scalar forms. The **blade form** $\langle x,y\rangle = \mathrm{Sc}(x^{r}y)$ has the blades of an orthonormal basis orthogonal, with $\langle e_I,e_I\rangle = \prod_{i\in I}e_i^{2}$, is non-degenerate exactly when $q$ is, and is positive definite exactly when $q$ is positive definite; it is the Euclidean structure of the algebra. The **Hermitian–Schmidt form** $\mathrm{Sc}(x^{\dagger}y)$ is the same computation with the parity sign inserted, so its Gram matrix is diagonal with entries $\pm1$ and it is positive definite exactly when $q$ is negative definite: the choice between reversion and the dagger is a choice of signature on the scalar level. The **trace form** $T(x,y) = \operatorname{Tr}(m_{xy}) = 2^{n}\mathrm{Sc}(xy)$ makes the algebra a symmetric **Frobenius algebra**, non-degenerate exactly when the algebra is semisimple, and it is the pairing used for duality.
+A Clifford algebra carries three invariant scalar forms. The **blade form** $\langle x,y\rangle = \mathrm{Sc}(x^{r}y)$ has the blades of an orthonormal basis orthogonal, with $\langle e_I,e_I\rangle = \prod_{i\in I}e_i^{2}$, is non-degenerate exactly when $q$ is, and is positive definite exactly when $q$ is positive definite; it is the Euclidean structure of the algebra. The **Hermitian–Schmidt form** $\mathrm{Sc}(x^{\dagger}y)$ is the same computation with the parity sign inserted, so its Gram matrix is diagonal with entries $\pm1$ and it is positive definite exactly when $q$ is negative definite: the choice between reversion and the dagger is a choice of signature on the scalar level. The **trace form** $T(x,y) = \operatorname{tr}(m_{xy}) = 2^{n}\mathrm{Sc}(xy)$ makes the algebra a symmetric **Frobenius algebra**, non-degenerate exactly when the algebra is semisimple, and it is the pairing used for duality.
 
 The adjoint of left or right multiplication is multiplication by the corresponding anti-involution: with respect to the blade form it is $x^{r}$, with respect to the dagger form it is $x^{\dagger}$. The latter is the scalar form of the identity $\mathrm{Sd}_x(1) = \mathrm{Sc}(xx^{\dagger})$, and its module version is the adjoint of the one-sided action. Over a definite real form the Euclidean form makes the algebra a Hilbert space, and multiplication is bounded with $\|xy\| \le 2^{n/2}\|x\|\|y\|$; both statements, with Cauchy–Schwarz and the completion, are in *The Euclidean Form, the Norm and the Completion on a Clifford Algebra* (Part II).
 
@@ -131,7 +131,7 @@ The adjoint of left or right multiplication is multiplication by the correspondi
 | $\mathrm{Sc}(x)$ | Scalar part, the coefficient of $1$ |
 | $\langle x,y\rangle = \mathrm{Sc}(x^{r}y)$ | Blade form |
 | $\mathrm{Sc}(x^{\dagger}y)$ | Form of the dagger, the parity twist of the blade form |
-| $T(x,y) = \operatorname{Tr}(m_{xy})$ | Trace form |
+| $T(x,y) = \operatorname{tr}(m_{xy})$ | Trace form |
 | $m_x$, $L_x$, $R_x$ | Multiplication by $x$, on the left and on the right |
 | $\check e_I = (\prod_{i\in I}e_i^{2})^{-1}e_I$ | Dual blade for the blade form |
 

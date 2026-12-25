@@ -140,23 +140,23 @@ Let $A$ be a finite-dimensional unital associative algebra over a field $F$, and
 **Definition.** The **regular norm** and the **regular trace** of $x$ are
 
 $$
-N(x) = \det(m_x), \qquad \operatorname{Tr}(x) = \operatorname{Tr}(m_x),
+N(x) = \det(m_x), \qquad \operatorname{tr}(x) = \operatorname{tr}(m_x),
 $$
 
 and the **trace form** of $A$ is the symmetric bilinear form
 
 $$
-T(x, y) = \operatorname{Tr}(m_{xy}) = \operatorname{Tr}(m_x m_y).
+T(x, y) = \operatorname{tr}(m_{xy}) = \operatorname{tr}(m_x m_y).
 $$
 
 **Proposition.** The regular norm is multiplicative, $N(xy) = N(x)N(y)$, and homogeneous of degree $n = \dim_F A$; the trace form is symmetric, $T(x, y) = T(y, x)$.
 
-**Proof.** $m_{xy} = m_x \circ m_y$, so $\det(m_{xy}) = \det(m_x)\det(m_y)$; homogeneity of degree $n$ follows from $\det(\lambda I) = \lambda^n$ applied to $m_{\lambda x} = \lambda m_x$. The trace form is symmetric because $\operatorname{Tr}(m_{xy}) = \operatorname{Tr}(m_xm_y) = \operatorname{Tr}(m_ym_x) = \operatorname{Tr}(m_{yx})$.
+**Proof.** $m_{xy} = m_x \circ m_y$, so $\det(m_{xy}) = \det(m_x)\det(m_y)$; homogeneity of degree $n$ follows from $\det(\lambda I) = \lambda^n$ applied to $m_{\lambda x} = \lambda m_x$. The trace form is symmetric because $\operatorname{tr}(m_{xy}) = \operatorname{tr}(m_xm_y) = \operatorname{tr}(m_ym_x) = \operatorname{tr}(m_{yx})$.
 
 When $A$ is central simple over $F$ of degree $d$, so that $A\otimes_F \bar F \cong M_d(\bar F)$, the **reduced trace** and **reduced norm** are the trace and determinant of the image in $M_d(\bar F)$; both lie in $F$ and are independent of the isomorphism, and for $d$ invertible,
 
 $$
-\operatorname{Trd}(x) = \operatorname{Tr}(m_x)/d, \qquad \operatorname{Nrd}(x)^{\,d} = N(x).
+\operatorname{Trd}(x) = \operatorname{tr}(m_x)/d, \qquad \operatorname{Nrd}(x)^{\,d} = N(x).
 $$
 
 The **reduced trace form** is $T_{\operatorname{red}}(x,y) = \operatorname{Trd}(xy)$.
@@ -230,7 +230,7 @@ For each $x$ the element $x^{\dagger}x$ is self-adjoint and $\langle x^{\dagger}
 
 The involution is built in two steps. The algebra carries a $\mathbb{Z}/2$-grading and the grade involution $\alpha$, and with them two intrinsic anti-involutions, **reversion** $x^{r}$ and the **conjugate** $x^{\natural} = \alpha(x^{r})$, which agree on the even part and differ on the odd part by a sign per degree. An involution $\sigma$ of the base extends to a $\sigma$-semilinear automorphism fixing the vectors, and the composite $x^{\dagger} = \sigma(\alpha(x^{r})) = \sigma(x^{\natural})$ is the **dagger**, an anti-automorphism of order two with $(xz)^{\dagger} = \bar{z}x^{\dagger}$ and $(ax)^{\dagger} = \sigma(a)x^{\dagger}$. Its companion is the **conjugate reversion** $x^{r,\sigma} = \sigma(x^{r})$, related by $x^{\dagger} = \alpha(x^{r,\sigma})$; the choice between them is a choice of sign per grade, hence of signature.
 
-The form is the **trace form** $\langle x, y\rangle = \tau(x^{\dagger}y)$, with $\tau$ the reduced trace $\operatorname{Trd} = \operatorname{Tr}/d$ for a central simple algebra of degree $d$ and the regular trace otherwise. It is Hermitian with respect to the dagger, its Gram matrix satisfies $H^{\dagger} = \sigma(H)^T = H$, the form is represented by $x^{\dagger}Hy$, and its radical is the kernel of $H$, so it is non-degenerate. In the biquaternion algebra the trace form $\operatorname{Trd}(\tilde Q_1\bar{\tilde{Q}}_2)$ has diagonal $2\sum_\mu\lvert Q_{1\mu}\rvert^2$, a sum of non-negative reals, so it is positive definite, while the symmetric form $\operatorname{Trd}(\tilde Q_1\tilde Q_2)$ is not; the two differ by the insertion of the dagger. The polar form of the reduced norm, $B_N(x,y) = \tfrac{1}{2}\operatorname{Trd}(x y^{\natural})$, is never proportional to the reduced trace form.
+The form is the **trace form** $\langle x, y\rangle = \tau(x^{\dagger}y)$, with $\tau$ the reduced trace $\operatorname{Trd} = \operatorname{tr}/d$ for a central simple algebra of degree $d$ and the regular trace otherwise. It is Hermitian with respect to the dagger, its Gram matrix satisfies $H^{\dagger} = \sigma(H)^T = H$, the form is represented by $x^{\dagger}Hy$, and its radical is the kernel of $H$, so it is non-degenerate. In the biquaternion algebra the trace form $\operatorname{Trd}(\tilde Q_1\bar{\tilde{Q}}_2)$ has diagonal $2\sum_\mu\lvert Q_{1\mu}\rvert^2$, a sum of non-negative reals, so it is positive definite, while the symmetric form $\operatorname{Trd}(\tilde Q_1\tilde Q_2)$ is not; the two differ by the insertion of the dagger. The polar form of the reduced norm, $B_N(x,y) = \tfrac{1}{2}\operatorname{Trd}(x y^{\natural})$, is never proportional to the reduced trace form.
 
 ## Summary of Notation
 
@@ -251,9 +251,9 @@ The form is the **trace form** $\langle x, y\rangle = \tau(x^{\dagger}y)$, with 
 | $x^{r,\sigma} = \sigma(x^{r})$ | Conjugate reversion, $x^{\dagger} = \alpha(x^{r,\sigma})$ |
 | ${}^{\natural}$ | The conjugate, negating the vectors; the coefficient conjugation is $\sigma$, so on $\mathbb{B}$, $\bar{\cdot} = \sigma\circ{}^{\natural}$ |
 | $m_x$, $\lambda(x)$ | Left multiplication by $x$; the left regular representation |
-| $\operatorname{Tr}$, $N(x) = \det(m_x)$ | Regular trace and regular norm |
+| $\operatorname{tr}$, $N(x) = \det(m_x)$ | Regular trace and regular norm |
 | $\operatorname{Trd}$, $\operatorname{Nrd}$ | Reduced trace and reduced norm, $A$ central simple of degree $d$ |
-| $T(x,y) = \operatorname{Tr}(m_{xy})$ | Trace form of the algebra |
+| $T(x,y) = \operatorname{tr}(m_{xy})$ | Trace form of the algebra |
 | $T_{\operatorname{red}}(x,y) = \operatorname{Trd}(xy)$ | Reduced trace form |
 | $B_N(x,y) = \tfrac{1}{2}\operatorname{Trd}(x y^{\natural})$ | Polar form of the reduced norm |
 

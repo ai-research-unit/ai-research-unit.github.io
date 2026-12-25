@@ -6,7 +6,7 @@
 
 The trace is a notion of matrices. It is defined as the sum of the diagonal entries of an array, and it is basis independent because it is the coefficient of $\lambda^{n-1}$ in the characteristic polynomial, or equivalently because $\operatorname{tr}(XY)=\operatorname{tr}(YX)$. An element of an algebra is not an array. To speak of its trace one must first choose a carrier, that is, a linear map from the algebra into matrices, or a module on which the algebra acts. The corpus does this in several places, and each place has its own carrier, its own symbol and its own factor. The word is safe only when the carrier and the factor are named.
 
-The counts fix the size of the problem. At the last committed state, $619$ mathematics articles and $301$ physics articles carry a trace symbol. The occurrences are $5{,}106$ in the mathematics tree, $1{,}869$ in the physics tree and $541$ in the internal tree, counted by the four spellings $\operatorname{tr}$, $\operatorname{Tr}$, $\mathrm{tr}$ and $\mathrm{Tr}$. The word *traceless* occurs $642$ times in $137$ physics articles, the *partial trace* $147$ times, and the *trace anomaly* $56$ times. These are counts of text, not of meaning, and the meanings are the subject of the article.
+The counts fix the size of the problem. At the last committed state, $619$ mathematics articles and $301$ physics articles carry a trace symbol. The occurrences are $5{,}106$ in the mathematics tree, $1{,}869$ in the physics tree and $541$ in the internal tree, counted by the four spellings $\operatorname{tr}$, $\operatorname{tr}$, $\mathrm{tr}$ and $\mathrm{tr}$. The word *traceless* occurs $642$ times in $137$ physics articles, the *partial trace* $147$ times, and the *trace anomaly* $56$ times. These are counts of text, not of meaning, and the meanings are the subject of the article.
 
 The claim is that the corpus is consistent but not self-explanatory. At least six carriers are in use: the $2\times2$ isomorphism, the $4\times4$ left regular representation, the $4\times4$ real-linear Dirac embedding, a Hilbert space, a representation of a group, and a field extension. Each carries a factor, and the factor is the dimension of the carrier. The corpus states the factors, but it states them in several places, and no single article collects them. A reader who carries the matrix intuition from one carrier to the next makes one of four mistakes: a wrong factor, a false positivity, a false linearity, or a false reading of *traceless* as *zero*. Each mistake has a counterexample in the corpus.
 
@@ -61,9 +61,9 @@ $$
 \operatorname{Trd}(a)=\operatorname{tr}(a\otimes1),
 $$
 
-and the value lies in the base field and does not depend on the splitting. This is the canonical trace of the algebra, and it is the one the corpus uses when it writes $\operatorname{Tr}$ on an element of $\mathbb{B}$.
+and the value lies in the base field and does not depend on the splitting. This is the canonical trace of the algebra, and it is the one the corpus uses when it writes $\operatorname{tr}$ on an element of $\mathbb{B}$.
 
-**The second repair is the regular representation.** The algebra acts on itself by left multiplication, $L(a)(x)=ax$, and the **regular trace** is $\operatorname{Tr}_{\mathrm{reg}}(a)=\operatorname{tr}L(a)$. The carrier is the algebra as a vector space, and the factor is its dimension.
+**The second repair is the regular representation.** The algebra acts on itself by left multiplication, $L(a)(x)=ax$, and the **regular trace** is $\operatorname{tr}_{\mathrm{reg}}(a)=\operatorname{tr}L(a)$. The carrier is the algebra as a vector space, and the factor is its dimension.
 
 **The third repair is a module.** The algebra acts on a module $V$, and the **trace in the representation** is $\operatorname{tr}\rho(a)$. The carrier is $V$, and the factor is $\dim V$. The character of a group representation is the same construction, read on the group.
 
@@ -82,14 +82,14 @@ and the value lies in the base field and does not depend on the splitting. This 
 **The trace.** The corpus writes
 
 $$
-\operatorname{Tr}(\tilde Q):=\operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t.
+\operatorname{tr}(\tilde Q):=\operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t.
 $$
 
-On the units, $\operatorname{Tr}(e_t)=2$ and $\operatorname{Tr}(\vec e_k)=0$. The factor $2$ is the size of the matrix and the degree of the algebra, and it cannot be divided out without changing the symbol. This is the **reduced trace** of $\mathbb{B}$, because $\mathbb{B}$ is split and the splitting field is $\mathbb{C}$ itself.
+On the units, $\operatorname{tr}(e_t)=2$ and $\operatorname{tr}(\vec e_k)=0$. The factor $2$ is the size of the matrix and the degree of the algebra, and it cannot be divided out without changing the symbol. This is the **reduced trace** of $\mathbb{B}$, because $\mathbb{B}$ is split and the splitting field is $\mathbb{C}$ itself.
 
 **What it sees.** The trace is $2Q_t$, a complex number. It retains the complex time coordinate and forgets the three vector coordinates: the kernel is $\{Q_t=0\}$, of complex dimension $3$ and real dimension $6$.
 
-**The determinant companion.** $\det\mathsf{M}_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the multiplicative norm. The pair $(\operatorname{Tr},\det)$ is the pair of elementary symmetric functions of the two eigenvalues $Q_t\pm iB$, with $B^2=Q_x^2+Q_y^2+Q_z^2$. This is the reading of *The Four Kinds of Frame Transformation*, where the classifier of a conjugacy class is $\tau=2Q_t$.
+**The determinant companion.** $\det\mathsf{M}_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the multiplicative norm. The pair $(\operatorname{tr},\det)$ is the pair of elementary symmetric functions of the two eigenvalues $Q_t\pm iB$, with $B^2=Q_x^2+Q_y^2+Q_z^2$. This is the reading of *The Four Kinds of Frame Transformation*, where the classifier of a conjugacy class is $\tau=2Q_t$.
 
 ### The Regular Representation and the Factor Four
 
@@ -131,37 +131,37 @@ in general, and the matrix trace of the image is not the complex trace of the el
 **The vector trace.** It is
 
 $$
-\operatorname{Tr}_\Delta(b)=\operatorname{tr}\mathsf{M}_4(b)=4\operatorname{Re}b_0.
+\operatorname{tr}_\Delta(b)=\operatorname{tr}\mathsf{M}_4(b)=4\operatorname{Re}b_0.
 $$
 
 **The axial trace.** It is
 
 $$
-\operatorname{Tr}_{\Delta,5}(b)=\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4i\operatorname{Im}b_0.
+\operatorname{tr}_{\Delta,5}(b)=\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4i\operatorname{Im}b_0.
 $$
 
 **The identity.** For every $b\in\mathbb{B}$,
 
 $$
-\operatorname{Tr}_{\mathrm{reg}}(b)=\operatorname{Tr}_\Delta(b)+\operatorname{Tr}_{\Delta,5}(b).
+\operatorname{tr}_{\mathrm{reg}}(b)=\operatorname{tr}_\Delta(b)+\operatorname{tr}_{\Delta,5}(b).
 $$
 
-The regular trace is complex-linear; each of the two Dirac traces is real-linear; their sum is the complex-linear trace. The odd sector is invisible to both, and the pair $(\operatorname{Tr}_\Delta,\operatorname{Tr}_{\Delta,5})$ is what the anomaly needs. The computation and the signs are *The Vector and the Axial Traces of $M_4(\mathbb{C})$*.
+The regular trace is complex-linear; each of the two Dirac traces is real-linear; their sum is the complex-linear trace. The odd sector is invisible to both, and the pair $(\operatorname{tr}_\Delta,\operatorname{tr}_{\Delta,5})$ is what the anomaly needs. The computation and the signs are *The Vector and the Axial Traces of $M_4(\mathbb{C})$*.
 
 ### The Carriers in One Table
 
 | carrier | symbol | value on $\tilde Q$ | linearity | factor | kernel |
 |---|---|---|---|---|---|
-| the $2\times2$ isomorphism | $\operatorname{Tr}$ | $2Q_t$ | $\mathbb{C}$-linear | $2$ | $Q_t=0$ |
+| the $2\times2$ isomorphism | $\operatorname{tr}$ | $2Q_t$ | $\mathbb{C}$-linear | $2$ | $Q_t=0$ |
 | the $4\times4$ regular representation | $\operatorname{tr}L$, $\operatorname{tr}R$ | $4Q_t$ | $\mathbb{C}$-linear | $4$ | $Q_t=0$ |
-| the $4\times4$ Dirac embedding | $\operatorname{Tr}_\Delta$, $\operatorname{Tr}_{\Delta,5}$ | $4\operatorname{Re}b_0$, $4i\operatorname{Im}b_0$ | $\mathbb{R}$-linear | $4$ | $b_0$ real, resp. imaginary |
-| a Hilbert space | $\mathrm{Tr}$ | $\sum_k\langle e_k,T e_k\rangle$ | $\mathbb{C}$-linear | $\dim\mathcal{H}$ | trace class only |
-| a representation $\rho$ | $\operatorname{Tr}\rho$ | character | $\mathbb{C}$-linear | $\dim V$ | depends on $\rho$ |
-| a field extension $L/k$ | $\operatorname{Tr}_{L/k}$ | trace of $m_x$ | $k$-linear | $[L:k]$ | depends on $x$ |
+| the $4\times4$ Dirac embedding | $\operatorname{tr}_\Delta$, $\operatorname{tr}_{\Delta,5}$ | $4\operatorname{Re}b_0$, $4i\operatorname{Im}b_0$ | $\mathbb{R}$-linear | $4$ | $b_0$ real, resp. imaginary |
+| a Hilbert space | $\mathrm{tr}$ | $\sum_k\langle e_k,T e_k\rangle$ | $\mathbb{C}$-linear | $\dim\mathcal{H}$ | trace class only |
+| a representation $\rho$ | $\operatorname{tr}\rho$ | character | $\mathbb{C}$-linear | $\dim V$ | depends on $\rho$ |
+| a field extension $L/k$ | $\operatorname{tr}_{L/k}$ | trace of $m_x$ | $k$-linear | $[L:k]$ | depends on $x$ |
 
 **The table is the answer to the naming question.** The three biquaternion carriers are not conventions for one number. They are three matrices, and the values are $2Q_t$, $4Q_t$ and the pair $4\operatorname{Re}b_0$, $4i\operatorname{Im}b_0$. The first two are proportional, and only because the regular carrier is the algebra itself.
 
-**The numerical check.** On $100$ random complex elements, the identity $\operatorname{Tr}(\tilde Q)=2Q_t$ holds to $1.1\times10^{-16}$, the identities $\operatorname{tr}L(\tilde Q)=\operatorname{tr}R(\tilde Q)=4Q_t$ hold to $9.2\times10^{-16}$, the products hold to $1.4\times10^{-14}$, and $\operatorname{Tr}_\Delta+\operatorname{Tr}_{\Delta,5}=4b_0$ holds to $9.9\times10^{-16}$. The sharp counterexample to complex linearity is exact: $\operatorname{tr}\mathsf{M}_4(i\,e_t)=0$ while $i\operatorname{tr}\mathsf{M}_4(e_t)=4i$.
+**The numerical check.** On $100$ random complex elements, the identity $\operatorname{tr}(\tilde Q)=2Q_t$ holds to $1.1\times10^{-16}$, the identities $\operatorname{tr}L(\tilde Q)=\operatorname{tr}R(\tilde Q)=4Q_t$ hold to $9.2\times10^{-16}$, the products hold to $1.4\times10^{-14}$, and $\operatorname{tr}_\Delta+\operatorname{tr}_{\Delta,5}=4b_0$ holds to $9.9\times10^{-16}$. The sharp counterexample to complex linearity is exact: $\operatorname{tr}\mathsf{M}_4(i\,e_t)=0$ while $i\operatorname{tr}\mathsf{M}_4(e_t)=4i$.
 
 ## The Factor Is the Dimension of the Carrier
 
@@ -170,19 +170,19 @@ The regular trace is complex-linear; each of the two Dirac traces is real-linear
 **The tensor product.** The corpus uses
 
 $$
-\operatorname{Tr}(x\otimes y)=\operatorname{Tr}(x)\operatorname{Tr}(y),\qquad
-\operatorname{Tr}(e_t)=2,\qquad \operatorname{Tr}(\vec e_k)=0.
+\operatorname{tr}(x\otimes y)=\operatorname{tr}(x)\operatorname{tr}(y),\qquad
+\operatorname{tr}(e_t)=2,\qquad \operatorname{tr}(\vec e_k)=0.
 $$
 
-So $\operatorname{Tr}(e_t\otimes e_t)=4$, and a subscript names the factor, $\operatorname{Tr}_{\mathbb{B}}(e_t)=2$. This is the trace of the $4\times4$ image of $\mathbb{B}\otimes\mathbb{B}$, and it needs no second convention.
+So $\operatorname{tr}(e_t\otimes e_t)=4$, and a subscript names the factor, $\operatorname{tr}_{\mathbb{B}}(e_t)=2$. This is the trace of the $4\times4$ image of $\mathbb{B}\otimes\mathbb{B}$, and it needs no second convention.
 
 **The factor cancels in a ratio and does not cancel in a normalisation.** The Born weight is a ratio,
 
 $$
-p=\frac{\operatorname{Tr}(\tilde{Ϛ}_\Psi\tilde H_\Psi)}{\operatorname{Tr}\tilde{Ϛ}_\Psi},
+p=\frac{\operatorname{tr}(\tilde{Ϛ}_\Psi\tilde H_\Psi)}{\operatorname{tr}\tilde{Ϛ}_\Psi},
 $$
 
-and the factor $2$ cancels. But the normalisation itself is $\operatorname{Tr}\tilde{Ϛ}_\Psi=1$, which is $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi)=1$, not $\mathrm{Sc}=1$. Dropping the factor from the trace, or inserting it in the ratio, are the two opposite mistakes that *Norm and Pairing Conventions* names.
+and the factor $2$ cancels. But the normalisation itself is $\operatorname{tr}\tilde{Ϛ}_\Psi=1$, which is $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi)=1$, not $\mathrm{Sc}=1$. Dropping the factor from the trace, or inserting it in the ratio, are the two opposite mistakes that *Norm and Pairing Conventions* names.
 
 **The rule of thumb.** A trace statement has three parts: the carrier, the symbol, and the factor. An article that writes the symbol and omits either of the other two has written an equation that is true only in the carrier its author had in mind.
 
@@ -220,17 +220,17 @@ $$
 Each is one half of the trace of the corresponding product in the $2\times2$ carrier:
 
 $$
-P=\tfrac12\operatorname{Tr}(\tilde Q_1\tilde Q_2),\quad
-N=\tfrac12\operatorname{Tr}(\tilde Q_1^{\natural}\tilde Q_2),\quad
-H=\tfrac12\operatorname{Tr}(\tilde Q_1\tilde Q_2^{*}),\quad
-\mathrm{Kr}=\tfrac12\operatorname{Tr}(\tilde Q_1^{\natural}\tilde Q_2^{*}).
+P=\tfrac12\operatorname{tr}(\tilde Q_1\tilde Q_2),\quad
+N=\tfrac12\operatorname{tr}(\tilde Q_1^{\natural}\tilde Q_2),\quad
+H=\tfrac12\operatorname{tr}(\tilde Q_1\tilde Q_2^{*}),\quad
+\mathrm{Kr}=\tfrac12\operatorname{tr}(\tilde Q_1^{\natural}\tilde Q_2^{*}).
 $$
 
 The four differ only in where the conjugation sits: in neither slot, in the first, in the second, in both. So the four forms are the four readings of one trace pairing, and the trace is the reason there are exactly four and not more.
 
 **The four algebraic norms are the diagonals.** Read at equal arguments, the four forms give $\langle\tilde Q\rangle$, $\langle\tilde Q\rangle_{\natural}$, $\langle\tilde Q\rangle_{*}$ and $\langle\tilde Q\rangle_{\natural*}$, which are $P$, $N$, $H$ and $\mathrm{Kr}$. The quaternionic one is the determinant, $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)$; the Hermitian one is positive definite and its square root is the unique topological norm.
 
-**The trace gives none of the four norms by itself.** $\operatorname{Tr}(\tilde Q)=2Q_t$ is complex and forgets the vector part. $P(\tilde Q)=\tfrac12\operatorname{Tr}(\tilde Q^2)$ is complex and vanishes on the plain-form null cone $Q_t^2=(\vec Q,\vec Q)$. $H(\tilde Q)=\tfrac12\operatorname{Tr}(\tilde Q\tilde Q^{*})$ is real and positive, and it is the square of the topological norm. So the trace is one functional, the form is one bilinear map, and the norm is one function of one argument. The three are related and none is the other.
+**The trace gives none of the four norms by itself.** $\operatorname{tr}(\tilde Q)=2Q_t$ is complex and forgets the vector part. $P(\tilde Q)=\tfrac12\operatorname{tr}(\tilde Q^2)$ is complex and vanishes on the plain-form null cone $Q_t^2=(\vec Q,\vec Q)$. $H(\tilde Q)=\tfrac12\operatorname{tr}(\tilde Q\tilde Q^{*})$ is real and positive, and it is the square of the topological norm. So the trace is one functional, the form is one bilinear map, and the norm is one function of one argument. The three are related and none is the other.
 
 **The check.** At $n=2$ the trace-form null vector has $\operatorname{tr}(X^2)=0$ exactly, and the trace form's Gram matrix has signature $(3,1)$. The biquaternion identities hold to $1.4\times10^{-14}$ on $100$ random pairs.
 
@@ -242,7 +242,7 @@ The four differ only in where the conjugation sits: in neither slot, in the firs
 
 **The traceless part can carry everything interesting.** In linearized gravity the most obvious single-biquaternion packaging of $h_{{\imath}{\jmath}}$ collapses to $h\,e_t$, the trace. It is blind to the traceless part, which is nine of the ten components and carries the two gravitational-wave polarisations. The computation is *Linearized Gravity in Biquaternionic Form*.
 
-**The commutator obstruction.** A commutator is traceless, and $\operatorname{Tr}(e_t)=2$. So there is no pair $a,b\in\mathbb{B}$ with $[a,b]=e_t$. This is the algebraic reason the finite-dimensional algebra carries no bosonic mode, and it is the argument of *The Bell Inequality for Continuous Variables in Biquaternionic Form*. It is not a defect of the framework; it is the trace doing its job.
+**The commutator obstruction.** A commutator is traceless, and $\operatorname{tr}(e_t)=2$. So there is no pair $a,b\in\mathbb{B}$ with $[a,b]=e_t$. This is the algebraic reason the finite-dimensional algebra carries no bosonic mode, and it is the argument of *The Bell Inequality for Continuous Variables in Biquaternionic Form*. It is not a defect of the framework; it is the trace doing its job.
 
 **The rule.** *Traceless* means *in the kernel of a named trace*. It never means zero, and it never means *has no scalar part* unless the scalar part is the trace of the carrier in use.
 
@@ -255,12 +255,12 @@ The corpus uses the word in seven further senses. Each is a matrix trace of a ca
 **The trace is a sum over an orthonormal basis.** For a positive operator $T$,
 
 $$
-\operatorname{Tr}T=\sum_k\langle e_k,Te_k\rangle,
+\operatorname{tr}T=\sum_k\langle e_k,Te_k\rangle,
 $$
 
 and the sum is independent of the basis when it converges. The operators for which it converges are the **trace class** $\mathcal{B}_1(\mathcal{H})$. The identity of $B(\mathcal{H})$ is not trace class, so the trace is not defined on the whole algebra. This is the infinite-dimensional caveat to the matrix statement.
 
-**The physics.** A state is a positive trace-class operator with trace one. The thermal state is $\rho=\exp(-\beta H)/Z$ with $Z=\operatorname{Tr}\exp(-\beta H)$. A unit-weight state is the normalisation that makes the Born weight a probability. The corpus uses this in *Quantum Thermodynamics in Biquaternionic Form*, *Curved Spacetime, KMS and Modular Flow* and *Quantum Physics Foundations and Structure*.
+**The physics.** A state is a positive trace-class operator with trace one. The thermal state is $\rho=\exp(-\beta H)/Z$ with $Z=\operatorname{tr}\exp(-\beta H)$. A unit-weight state is the normalisation that makes the Born weight a probability. The corpus uses this in *Quantum Thermodynamics in Biquaternionic Form*, *Curved Spacetime, KMS and Modular Flow* and *Quantum Physics Foundations and Structure*.
 
 **The defect.** In infinite dimension the trace is not a linear functional on all operators, and it is not continuous in the operator norm. The correct statement is that the trace is a faithful normal semifinite trace on a von Neumann algebra, or a functional on the trace ideal. The article *Infinite-Dimensional Hermitian Operators and CAR* states this and replaces the trace by a state where the trace is not available.
 
@@ -269,12 +269,12 @@ and the sum is independent of the basis when it converges. The operators for whi
 **The partial trace reduces a tensor factor.** For $T$ on $\mathcal{H}_1\otimes\mathcal{H}_2$,
 
 $$
-\operatorname{Tr}_2T=\sum_k(\mathrm{I}\otimes\langle f_k|)T(\mathrm{I}\otimes|f_k\rangle),
+\operatorname{tr}_2T=\sum_k(\mathrm{I}\otimes\langle f_k|)T(\mathrm{I}\otimes|f_k\rangle),
 $$
 
-with $\{f_k\}$ an orthonormal basis of $\mathcal{H}_2$. The result acts on $\mathcal{H}_1$. It is the unique map with $\operatorname{Tr}((\operatorname{Tr}_2T)A)=\operatorname{Tr}(T(A\otimes\mathrm{I}))$.
+with $\{f_k\}$ an orthonormal basis of $\mathcal{H}_2$. The result acts on $\mathcal{H}_1$. It is the unique map with $\operatorname{tr}((\operatorname{tr}_2T)A)=\operatorname{tr}(T(A\otimes\mathrm{I}))$.
 
-**The physics.** Entanglement, reduced states and the irreversible part of a quantum channel are read through $\operatorname{Tr}_2$. The corpus uses it in *Quantum Gates and Circuits in Biquaternionic Form*, *Quantum Channels and the Reversible–Irreversible Dichotomy* and *The Four Products: Composition, Probability, Causality and the Indefinite Form*.
+**The physics.** Entanglement, reduced states and the irreversible part of a quantum channel are read through $\operatorname{tr}_2$. The corpus uses it in *Quantum Gates and Circuits in Biquaternionic Form*, *Quantum Channels and the Reversible–Irreversible Dichotomy* and *The Four Products: Composition, Probability, Causality and the Indefinite Form*.
 
 **The carrier.** The carrier is the tensor square, and the factor of the partial trace is the dimension of the factor that is summed. It is not the dimension of the whole space.
 
@@ -283,16 +283,16 @@ with $\{f_k\}$ an orthonormal basis of $\mathcal{H}_2$. The result acts on $\mat
 **The character is the trace of the image.** For a representation $\rho\colon G\to\mathrm{GL}(V)$,
 
 $$
-\chi_V(g)=\operatorname{Tr}\rho(g).
+\chi_V(g)=\operatorname{tr}\rho(g).
 $$
 
-It is a class function because the trace is conjugation invariant, it is additive on direct sums, and it is multiplicative on tensor products because $\operatorname{Tr}(A\otimes B)=\operatorname{Tr}A\operatorname{Tr}B$. The irreducible characters are orthonormal, and the regular representation has character $|G|\delta_{g,1}$.
+It is a class function because the trace is conjugation invariant, it is additive on direct sums, and it is multiplicative on tensor products because $\operatorname{tr}(A\otimes B)=\operatorname{tr}A\operatorname{tr}B$. The irreducible characters are orthonormal, and the regular representation has character $|G|\delta_{g,1}$.
 
 **The carrier.** The carrier is $V$, and the factor is $\dim V$. The trace is what makes the representation theory a theory of numbers rather than of matrices, and *Representations of Groups* is where the corpus uses it.
 
 ### The Reduced Trace
 
-**The reduced trace is the canonical one.** For a central simple algebra of degree $n$, $\operatorname{Trd}(a)=\operatorname{tr}(a\otimes1)$ in a splitting field. It is independent of the splitting, it is additive, and it satisfies $\operatorname{Trd}(xy)=\operatorname{Trd}(yx)$. It is the trace the corpus means by $\operatorname{Tr}$ on an element of $\mathbb{B}$, and its value is $2Q_t$.
+**The reduced trace is the canonical one.** For a central simple algebra of degree $n$, $\operatorname{Trd}(a)=\operatorname{tr}(a\otimes1)$ in a splitting field. It is independent of the splitting, it is additive, and it satisfies $\operatorname{Trd}(xy)=\operatorname{Trd}(yx)$. It is the trace the corpus means by $\operatorname{tr}$ on an element of $\mathbb{B}$, and its value is $2Q_t$.
 
 **The semi-trace.** In characteristic two the symmetric and antisymmetric parts coalesce, and the involution alone no longer classifies. The repair adds a linear functional $f$ on the symmetric part with $f(a+\sigma(a))=\operatorname{Trd}(a)$. This is the **semi-trace**, and the pair $(\sigma,f)$ is a quadratic pair. So the reduced trace is not only a reading of an element; it is a datum used to define another object. The construction is *Quadratic Pairs and Semi-Traces on an Algebra with Involution*.
 
@@ -301,12 +301,12 @@ It is a class function because the trace is conjugation invariant, it is additiv
 **The field trace is the trace of multiplication.** For a finite separable extension $L/k$ and $x\in L$, let $m_x\colon L\to L$ be multiplication by $x$. Then
 
 $$
-\operatorname{Tr}_{L/k}(x)=\operatorname{tr}(m_x),
+\operatorname{tr}_{L/k}(x)=\operatorname{tr}(m_x),
 $$
 
-and the **trace form** of the extension is $\mathfrak{Q}(x,y)=\operatorname{Tr}_{L/k}(xy)$. The carrier is $L$ as a $k$-vector space, and the factor is $[L:k]$. The form is nondegenerate exactly when the extension is separable, and its multiplicative companion is the norm $N_{L/k}(x)=\det(m_x)$. This is *The Weil Restriction and the Trace Form*.
+and the **trace form** of the extension is $\mathfrak{Q}(x,y)=\operatorname{tr}_{L/k}(xy)$. The carrier is $L$ as a $k$-vector space, and the factor is $[L:k]$. The form is nondegenerate exactly when the extension is separable, and its multiplicative companion is the norm $N_{L/k}(x)=\det(m_x)$. This is *The Weil Restriction and the Trace Form*.
 
-**The two uses of the word *trace form*.** The trace form of an algebra with an involution, $(x,y)\mapsto\operatorname{Trd}(xy)$, and the trace form of a field extension, $(x,y)\mapsto\operatorname{Tr}_{L/k}(xy)$, are different objects with the same name. The first is the trace of a product in a central simple algebra; the second is the trace of a product in a field extension. Both are $\operatorname{tr}(xy)$ in a carrier, and the carrier is what separates them.
+**The two uses of the word *trace form*.** The trace form of an algebra with an involution, $(x,y)\mapsto\operatorname{Trd}(xy)$, and the trace form of a field extension, $(x,y)\mapsto\operatorname{tr}_{L/k}(xy)$, are different objects with the same name. The first is the trace of a product in a central simple algebra; the second is the trace of a product in a field extension. Both are $\operatorname{tr}(xy)$ in a carrier, and the carrier is what separates them.
 
 ### The Tensor Contraction
 
@@ -325,12 +325,12 @@ So the *trace of a tensor* is the matrix trace of the associated endomorphism, a
 **The trace on a representative factor is representation-dependent.** For a Lie algebra element $X=X_{a}T_{a}$ in a representation $R$,
 
 $$
-\operatorname{Tr}_R(T_{a}T_{b})=T(R)\delta_{ab},
+\operatorname{tr}_R(T_{a}T_{b})=T(R)\delta_{ab},
 $$
 
-with $T(R)$ the Dynkin index, equal to $\tfrac12$ for the fundamental of $\mathrm{SU}(2)$. The trace in the adjoint is the Killing form, up to normalization. So the value of $\operatorname{Tr}(F\wedge F)$ depends on the representation and on the normalization, and the topological charge is normalized by the index.
+with $T(R)$ the Dynkin index, equal to $\tfrac12$ for the fundamental of $\mathrm{SU}(2)$. The trace in the adjoint is the Killing form, up to normalization. So the value of $\operatorname{tr}(F\wedge F)$ depends on the representation and on the normalization, and the topological charge is normalized by the index.
 
-**The corpus keeps this apart from the informational trace.** *Instantons and Solitons in Biquaternionic Form* states explicitly that its $\operatorname{Tr}$ is the matrix trace on the $\mathrm{SU}(2)$ representative factor, not the informational trace $\operatorname{Tr}(\tilde Q_1\tilde Q_2)=2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$. The two traces have different carriers and different factors, and the article says so.
+**The corpus keeps this apart from the informational trace.** *Instantons and Solitons in Biquaternionic Form* states explicitly that its $\operatorname{tr}$ is the matrix trace on the $\mathrm{SU}(2)$ representative factor, not the informational trace $\operatorname{tr}(\tilde Q_1\tilde Q_2)=2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$. The two traces have different carriers and different factors, and the article says so.
 
 ## Three Places Where the Distinction Decides an Argument
 
@@ -352,13 +352,13 @@ with $T(R)$ the Dynkin index, equal to $\tfrac12$ for the fundamental of $\mathr
 
 **Why the pair is needed.** The anomaly and the chiral statements need the vector and axial parts separately. Using the regular trace as if it were the axial trace adds $4\operatorname{Re}b_0$ to $4i\operatorname{Im}b_0$. The article *The Vector and the Axial Traces of $M_4(\mathbb{C})$* states the identity, the two coordinates that carry the pair, and the vanishing on the odd sector.
 
-**The sharpest illustration.** For $b=i$, $\operatorname{Tr}_\Delta(i)=0$ and $\operatorname{Tr}_{\Delta,5}(i)=4i$, while $\operatorname{Tr}_{\mathrm{reg}}(i)=4i$. The vector trace does not see the central imaginary; the axial trace sees only it. A reader who assumes that the matrix trace is complex-linear in the Dirac carrier predicts $4i$ for the vector trace and gets the anomaly wrong.
+**The sharpest illustration.** For $b=i$, $\operatorname{tr}_\Delta(i)=0$ and $\operatorname{tr}_{\Delta,5}(i)=4i$, while $\operatorname{tr}_{\mathrm{reg}}(i)=4i$. The vector trace does not see the central imaginary; the axial trace sees only it. A reader who assumes that the matrix trace is complex-linear in the Dirac carrier predicts $4i$ for the vector trace and gets the anomaly wrong.
 
 ## After the Pass: What the Rewritten Articles Say Instead
 
 **The short statement of the reading is *The Trace Is a Matrix Notion*.** It gives the definition, the one carrier of this corpus, the factor $2$ and the four forms as half-traces, in the space of a single sitting; this article is the inventory behind it.
 
-**A reader who meets a migrated article meets $\mathrm{Sc}$ where the older text had $\operatorname{Tr}$.** The change is a spelling of rule 1 and rule 2, not a change of mathematics. The substitution is fixed, and it is worth writing out once.
+**A reader who meets a migrated article meets $\mathrm{Sc}$ where the older text had $\operatorname{tr}$.** The change is a spelling of rule 1 and rule 2, not a change of mathematics. The substitution is fixed, and it is worth writing out once.
 
 | argument of the old symbol | the migrated text | the factor | why |
 |---|---|---|---|
@@ -368,13 +368,13 @@ with $T(R)$ the Dynkin index, equal to $\tfrac12$ for the fundamental of $\mathr
 | a partial trace in the factor $B$ | $2\,\mathrm{Sc}_B(\cdots)$ | $2$ | the dimension of the discarded factor |
 | a matrix $M$, $\rho$, $U$, a generator, a field strength | unchanged | $1$ | the argument is already an array |
 
-**The factor is the whole content of the rewrite.** Deleting $\operatorname{Tr}$ and writing $\mathrm{Sc}$ alone would halve every entropy, every purity and every normalisation. The pass therefore writes the factor out on every line, and a line without one is a defect.
+**The factor is the whole content of the rewrite.** Deleting $\operatorname{tr}$ and writing $\mathrm{Sc}$ alone would halve every entropy, every purity and every normalisation. The pass therefore writes the factor out on every line, and a line without one is a defect.
 
-**The four forms survive the pass unchanged, because they were half-traces all along.** $P(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ is what remains of $\operatorname{Tr}(\tilde Q_1\tilde Q_2)$ after the factor $2$ is absorbed, and the other three forms sit the conjugation in the first slot, the second or both. So a migrated article that writes $2\,\mathrm{Sc}(\tilde X\tilde Y)$ writes twice the plain form, and the four norms $P$, $N$, $H$ and $\mathrm{Kr}$ are read off the same product with the conjugation moved.
+**The four forms survive the pass unchanged, because they were half-traces all along.** $P(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ is what remains of $\operatorname{tr}(\tilde Q_1\tilde Q_2)$ after the factor $2$ is absorbed, and the other three forms sit the conjugation in the first slot, the second or both. So a migrated article that writes $2\,\mathrm{Sc}(\tilde X\tilde Y)$ writes twice the plain form, and the four norms $P$, $N$, $H$ and $\mathrm{Kr}$ are read off the same product with the conjugation moved.
 
 **The pass does not touch a matrix.** Where the article declares a $4\times4$ density matrix, a coefficient matrix or a generator of a representation, the symbol stays and the carrier is the array itself. The two exercises on the partial trace keep their matrix solutions for exactly this reason, and *Strong Subadditivity* keeps the trace on $\rho_{AB}$.
 
-**The surviving uses are therefore findable.** After the pass the string `\operatorname{Tr}\tilde` returns nothing in the migrated articles, and every remaining occurrence of a trace symbol in those files has a matrix or another named carrier in its argument.
+**The surviving uses are therefore findable.** After the pass the string `\operatorname{tr}\tilde` returns nothing in the migrated articles, and every remaining occurrence of a trace symbol in those files has a matrix or another named carrier in its argument.
 
 **The migration is recorded file by file.** *Trace Migration: The Purge of the Informational Trace*, the internal companion, holds the substitution map, the traps, the per-file counts and the order of the passes. This article holds the reading that makes the map correct.
 
@@ -384,8 +384,8 @@ The corpus is consistent when the following nine rules are kept. Each rule is a 
 
 1. **Name the carrier.** A trace is a trace of a matrix, an operator, a representation or a field extension. Write which one.
 2. **Write the factor.** $1$ for a matrix, $2$ for the $2\times2$ image, $4$ for a $4\times4$ carrier, $\dim V$ for a representation, $[L:k]$ for a field extension, the product for a tensor product.
-3. **Do not use one symbol for two carriers in one article.** If both are needed, subscript them, as $\operatorname{Tr}_\Delta$, $\operatorname{Tr}_{\Delta,5}$, $\operatorname{tr}L$, $\operatorname{Tr}_1$, $\operatorname{Tr}_2$ already do.
-4. **The trace is not a norm.** $\operatorname{Tr}(\tilde Q)$ is complex; $\operatorname{tr}(X^2)$ is indefinite; only the Hermitian algebraic norm is positive, and only its square root is a topological norm.
+3. **Do not use one symbol for two carriers in one article.** If both are needed, subscript them, as $\operatorname{tr}_\Delta$, $\operatorname{tr}_{\Delta,5}$, $\operatorname{tr}L$, $\operatorname{tr}_1$, $\operatorname{tr}_2$ already do.
+4. **The trace is not a norm.** $\operatorname{tr}(\tilde Q)$ is complex; $\operatorname{tr}(X^2)$ is indefinite; only the Hermitian algebraic norm is positive, and only its square root is a topological norm.
 5. **The trace form is not the trace.** $\operatorname{tr}(XY)$ is bilinear, $\operatorname{tr}X$ is linear. The first can be indefinite and can have null vectors.
 6. **Traceless is not zero.** It is the kernel of a named trace, of codimension one.
 7. **A tensor trace needs a metric.** $T_{\imath,\imath}$ is the matrix trace of $T_{\imath,\jmath}$, and the index was raised with $g$.
@@ -411,15 +411,15 @@ Three results turn on the carrier. The conformal anomaly counts the dimension of
 | Symbol | Carrier | Value | Factor |
 |---|---|---|---|
 | $\operatorname{tr}$ | an $n\times n$ matrix | $\sum_iX_{ii}$ | $1$ |
-| $\operatorname{Tr}$ | the $2\times2$ image of $\mathbb{B}$ | $2Q_t$ | $2$ |
+| $\operatorname{tr}$ | the $2\times2$ image of $\mathbb{B}$ | $2Q_t$ | $2$ |
 | $\operatorname{tr}L$, $\operatorname{tr}R$ | the $4\times4$ regular representation | $4Q_t$ | $4$ |
-| $\operatorname{Tr}_\Delta$ | the $4\times4$ Dirac image | $4\operatorname{Re}b_0$ | $4$ |
-| $\operatorname{Tr}_{\Delta,5}$ | the $4\times4$ Dirac image, axial | $4i\operatorname{Im}b_0$ | $4$ |
-| $\operatorname{Tr}_{\mathrm{reg}}$ | the regular trace | $4b_0$ | $4$ |
-| $\operatorname{Tr}_{L/k}$ | the field $L$ as a $k$-space | $\operatorname{tr}(m_x)$ | $[L:k]$ |
-| $\operatorname{Tr}\rho$ | the representation $V$ | $\chi_V(g)$ | $\dim V$ |
+| $\operatorname{tr}_\Delta$ | the $4\times4$ Dirac image | $4\operatorname{Re}b_0$ | $4$ |
+| $\operatorname{tr}_{\Delta,5}$ | the $4\times4$ Dirac image, axial | $4i\operatorname{Im}b_0$ | $4$ |
+| $\operatorname{tr}_{\mathrm{reg}}$ | the regular trace | $4b_0$ | $4$ |
+| $\operatorname{tr}_{L/k}$ | the field $L$ as a $k$-space | $\operatorname{tr}(m_x)$ | $[L:k]$ |
+| $\operatorname{tr}\rho$ | the representation $V$ | $\chi_V(g)$ | $\dim V$ |
 | $\operatorname{Trd}$ | a splitting representation | $\operatorname{tr}(a\otimes1)$ | $n$ |
-| $\operatorname{Tr}_2$ | a tensor factor | partial trace | $\dim\mathcal{H}_2$ |
+| $\operatorname{tr}_2$ | a tensor factor | partial trace | $\dim\mathcal{H}_2$ |
 | $T_{\imath,\imath}$ | the endomorphism $T_{\imath,\jmath}$ | $\operatorname{tr}(T_{\imath,\jmath})$ | $1$ |
 | $2\,\mathrm{Sc}$ | one element of $\mathbb{B}$ | $2Q_t$ | $2$ |
 | $4\,\mathrm{Sc}$ | two factors $x\otimes y$ | $4x_ty_t$ | $4$ |
@@ -435,7 +435,7 @@ Three results turn on the carrier. The conformal anomaly counts the dimension of
 - [The Elementary Symmetric Functions: $\operatorname{tr}$ and $\det$ in Dimension Two](../articles_maths/the-elementary-symmetric-functions-trace-and-determinant-in-dimension-two.html). The invariant ring, Newton's identities and the Jacobian of the pair.
 - [The Four Forms and Their Algebraic Norms over $\mathbb{R}$](../articles_maths/the-four-forms-and-their-algebraic-norms-over-r.html). The trace form, the Hilbert–Schmidt form, the Killing form and the determinant side by side.
 - [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html). The letters $P$, $N$, $H$, $\mathrm{Kr}$ and the four norms.
-- [The Vector and the Axial Traces of $M_4(\mathbb{C})$](../articles_maths/the-vector-and-the-axial-traces-of-m4c.html). The real-linear embedding and the identity $\operatorname{Tr}_{\mathrm{reg}}=\operatorname{Tr}_\Delta+\operatorname{Tr}_{\Delta,5}$.
+- [The Vector and the Axial Traces of $M_4(\mathbb{C})$](../articles_maths/the-vector-and-the-axial-traces-of-m4c.html). The real-linear embedding and the identity $\operatorname{tr}_{\mathrm{reg}}=\operatorname{tr}_\Delta+\operatorname{tr}_{\Delta,5}$.
 - [Families of Matrix Representations](../articles_maths/families-of-matrix-representations.html). The regular trace $4Q_t$ and the trace pairing of the two families.
 - [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html). The $2\times2$ trace, the $4\times4$ trace and the factor between them.
 - [Norm and Pairing Conventions](../articles_physics/norm-and-pairing-conventions.html). The unit-weight normalisation, the Born ratio and the domains of the three pairings.

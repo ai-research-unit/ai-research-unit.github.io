@@ -47,7 +47,7 @@ and in biquaternion form the corresponding density is $\mathrm{Sc}(\tilde F\star
 $$
 Ϙ = \frac{1}{16\pi^2}\int d^4r\;\mathrm{tr}\big(\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}\big) \in\mathbb{Z},
 $$
-with $F_{\imath\jmath}$ the components of the curvature and the trace over the symmetry index. That symmetry trace is written $\mathrm{tr}$, lower case, to distinguish it from the framework's own scalar pairing $\mathrm{Tr}$; it is the same object *Instantons and Solitons in Biquaternionic Form* writes with the capital symbol, so the two articles' charges agree. In the framework's notation the curvature is $\mathcal{F}=\tfrac12\sum_{\imath\jmath}F_{\imath\jmath}\bar e_{\imath} e_{\jmath}$, and the density is the trace of the product of $\mathcal{F}$ with its dual; the integral is an integer for a configuration that is pure gradient at infinity. This is standard (Belavin, Polyakov, Schwarz, and Tyupkin 1975; 't Hooft 1976), and the instanton article computes the explicit configuration and the value $Ϙ=1$ for the one-instanton solution. That value is inherited here.
+with $F_{\imath\jmath}$ the components of the curvature and the trace over the symmetry index. That symmetry trace is written $\mathrm{tr}$, lower case, to distinguish it from the framework's own scalar pairing $\mathrm{tr}$; it is the same object *Instantons and Solitons in Biquaternionic Form* writes with the capital symbol, so the two articles' charges agree. In the framework's notation the curvature is $\mathcal{F}=\tfrac12\sum_{\imath\jmath}F_{\imath\jmath}\bar e_{\imath} e_{\jmath}$, and the density is the trace of the product of $\mathcal{F}$ with its dual; the integral is an integer for a configuration that is pure gradient at infinity. This is standard (Belavin, Polyakov, Schwarz, and Tyupkin 1975; 't Hooft 1976), and the instanton article computes the explicit configuration and the value $Ϙ=1$ for the one-instanton solution. That value is inherited here.
 
 **The $\theta_{\mathrm{vac}}$ term.** The topological term is
 $$
@@ -236,7 +236,7 @@ its abelian density is $\mathrm{Sc}(\tilde F\star\tilde F)=I_2=\vec E\cdot\vec B
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Scalar-part reading of the plain form; $2\,\mathrm{Sc}(e_t)=2$ |
 | $Ϙ$ | Topological charge, $\frac{1}{16\pi^2}\int d^4r\,\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath})\in\mathbb{Z}$; equals the second Chern number $\frac{1}{8\pi^2}\int\mathrm{tr}(F\wedge F)$ |
-| $\mathrm{tr}$ | Representative Lie-algebra trace in the fundamental representation, distinct from the framework's $\mathrm{Tr}$ |
+| $\mathrm{tr}$ | Representative Lie-algebra trace in the fundamental representation, distinct from the framework's $\mathrm{tr}$ |
 | $\theta_{\mathrm{vac}}$ | Topological angle; $\theta_{\mathrm{vac}}\sim\theta_{\mathrm{vac}}+2\pi$; lives in the central circle |
 | $S_{\mathrm{vac}}=\theta_{\mathrm{vac}} Ϙ$ | Topological term; a total derivative |
 | $v_{\theta_{\mathrm{vac}}}=\sum_Ϙ \exp(i\theta_{\mathrm{vac}} Ϙ)v_Ϙ$ | $\theta_{\mathrm{vac}}$ vacuum; central weighting |

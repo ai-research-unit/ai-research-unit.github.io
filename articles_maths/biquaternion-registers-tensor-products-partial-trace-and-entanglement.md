@@ -109,9 +109,9 @@ $$
 $$
 give four mutually orthogonal rank-one Hermitian idempotents summing to $e_t\otimes e_t$. They form a complete orthogonal idempotent basis of $\mathbb B\otimes_{\mathbb C}\mathbb B$.
 
-**Their partial traces.** With the partial trace over the second factor denoted $\operatorname{Tr}_B$,
+**Their partial traces.** With the partial trace over the second factor denoted $\operatorname{tr}_B$,
 $$
-\operatorname{Tr}_B\bigl(\widetilde\Pi_{\mathrm{id},\epsilon}\bigr)
+\operatorname{tr}_B\bigl(\widetilde\Pi_{\mathrm{id},\epsilon}\bigr)
  =\frac12 e_t
 $$
 for every $\epsilon$. Indeed only the term $e_t\otimes e_t$ survives the partial trace, because the scalar convention $2\,\mathrm{Sc}(\vec e_k)=0$; hence $\frac14\cdot 2e_t=\frac12e_t$.
@@ -126,23 +126,23 @@ $$
 $$
 The **partial trace over the second factor** is the linear map
 $$
-\operatorname{Tr}_B:\mathbb B\otimes\mathbb B\longrightarrow\mathbb B,
+\operatorname{tr}_B:\mathbb B\otimes\mathbb B\longrightarrow\mathbb B,
 \qquad
-\operatorname{Tr}_B(\tilde Q)
+\operatorname{tr}_B(\tilde Q)
  =\sum_\mu\Bigl(\sum_\nu \tilde Q_{\mu\nu}\,2\,\mathrm{Sc}(e_\nu)\Bigr)e_\mu
  =2\sum_\mu \tilde Q_{\mu t}\,e_\mu,
 $$
 where at the element level the second factor is tested by $2\,\mathrm{Sc}$, with $2\,\mathrm{Sc}(e_t)=2$. Equivalently,
 $$
-\operatorname{Tr}_B=(\mathrm{id}\otimes 2\,\mathrm{Sc})\circ(\text{embedding}).
+\operatorname{tr}_B=(\mathrm{id}\otimes 2\,\mathrm{Sc})\circ(\text{embedding}).
 $$
 For a product $A\otimes B$,
 $$
-\operatorname{Tr}_B(A\otimes B)=A\,2\,\mathrm{Sc}(B).
+\operatorname{tr}_B(A\otimes B)=A\,2\,\mathrm{Sc}(B).
 $$
 The partial trace over $A$ is defined symmetrically.
 
-**Proposition (reduction of a state).** If $\tilde\rho$ is a two-factor state, then $\tilde\rho_A=\operatorname{Tr}_B\tilde\rho$ is a single-factor state:
+**Proposition (reduction of a state).** If $\tilde\rho$ is a two-factor state, then $\tilde\rho_A=\operatorname{tr}_B\tilde\rho$ is a single-factor state:
 $$
 \tilde\rho_A\ge0,\qquad 2\,\mathrm{Sc}(\tilde\rho_A)=1.
 $$
@@ -159,7 +159,7 @@ $$
 $$
 The reduction sums the diagonal corner coefficients in the second index and forgets that index:
 $$
-\operatorname{Tr}_B(\tilde\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)\,\widetilde E_{km}.
+\operatorname{tr}_B(\tilde\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)\,\widetilde E_{km}.
 $$
 Equivalently, the pinch $\sum_l(e_t\otimes\widetilde\Pi_{\mathrm{id},l})\tilde\rho(e_t\otimes\widetilde\Pi_{\mathrm{id},l})$ retains the diagonal second-index corners on the tensor square; applying $2\,\mathrm{Sc}$ to the second factor then gives the reduction in the first factor. This is the finite-dimensional form of *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*.
 

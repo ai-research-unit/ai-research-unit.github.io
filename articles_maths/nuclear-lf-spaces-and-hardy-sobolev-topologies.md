@@ -134,7 +134,7 @@ A Fréchet space is metrisable and complete, an LF-space is a countable inductiv
 | $h_n$ | The $n$-th Hermite function, orthonormal on $\mathbb{R}$ |
 | $a_n$ | Hermite coefficient $\int fh_n$ |
 | $\widehat E_q\to\widehat E_p$ | The canonical map whose nuclearity defines a nuclear space |
-| $\operatorname{Tr}$ | The trace, defined by Lidskii for trace-class operators |
+| $\operatorname{tr}$ | The trace, defined by Lidskii for trace-class operators |
 | $X_\gamma$ | The multiplicative circle of *Periodic Schauder Bases on Modulated Groups* |
 
 ## Further Reading

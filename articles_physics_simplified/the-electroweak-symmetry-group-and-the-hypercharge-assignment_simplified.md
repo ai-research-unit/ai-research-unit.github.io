@@ -62,10 +62,10 @@ Five independent numbers, not fifteen: the seven rows carry five distinct hyperc
 A local symmetry whose left- and right-handed couplings differ can be broken by the quantum measure, the failure being the triangle diagram with three currents and its coefficient a sum over left-handed Weyl fields minus the same sum over right-handed ones:
 
 $$
-A_{abc}(R)=\operatorname{Tr}_R\bigl[T_a\{T_b,T_c\}\bigr],\qquad \sum_{\text{left}}A_{abc}(R)-\sum_{\text{right}}A_{abc}(R)=0.
+A_{abc}(R)=\operatorname{tr}_R\bigl[T_a\{T_b,T_c\}\bigr],\qquad \sum_{\text{left}}A_{abc}(R)-\sum_{\text{right}}A_{abc}(R)=0.
 $$
 
-Three lemmas remove most of the conditions: $\mathrm{SU}(2)_L^3$ vanishes identically because $\{T_b,T_c\}=\tfrac12\delta_{bc}\mathrm{I}$ makes each term a multiple of a traceless generator, and every $\mathrm{SU}(2)$ representation is real or pseudoreal; any condition with at most one non-abelian generator vanishes because it factorises a single trace, $Y^2\operatorname{Tr}[T_a]$ or $Y\operatorname{Tr}[T_{a,c}]\operatorname{Tr}[T_{b,L}]$; and the triplet cubic cancels because the triplet content is vector-like, $2A(3)-A(3)-A(3)=0$ with $A(3)=1$ and $A(\bar{3})=-1$.
+Three lemmas remove most of the conditions: $\mathrm{SU}(2)_L^3$ vanishes identically because $\{T_b,T_c\}=\tfrac12\delta_{bc}\mathrm{I}$ makes each term a multiple of a traceless generator, and every $\mathrm{SU}(2)$ representation is real or pseudoreal; any condition with at most one non-abelian generator vanishes because it factorises a single trace, $Y^2\operatorname{tr}[T_a]$ or $Y\operatorname{tr}[T_{a,c}]\operatorname{tr}[T_{b,L}]$; and the triplet cubic cancels because the triplet content is vector-like, $2A(3)-A(3)-A(3)=0$ with $A(3)=1$ and $A(\bar{3})=-1$.
 
 Four survive, three linear and one cubic, with $Y_u$, $Y_d$, $Y_e$ the singlet values:
 

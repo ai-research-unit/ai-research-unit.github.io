@@ -37,7 +37,7 @@ This identity follows from the $\mathrm{U}(1)_{\mathrm{em}}$ gauge invariance of
 - The photon self-energy $\Pi_{\imath\jmath}(k)$ is transverse: $k_{\imath}\Pi_{\imath\jmath}(k)=0$. Hence no photon mass term is generated; a mass term would require a longitudinal pole.
 - The electric vertex renormalisation is tied to the fermion field renormalisation: $Z_{\psi,1,e}=Z_{2,\psi}$ (with the charge renormalisation carried by the photon field and coupling). There is one electric coupling $e$, not one independent coupling per species.
 - The electron anomalous magnetic moment is finite after the standard charge and mass renormalisation; the Ward identity fixes the vertex at zero momentum transfer.
-- The mixed quark–photon–gluon amplitude satisfies the abelian Ward identity for the photon leg; the colour trace $\mathrm{Tr}(T_{a})=0$ and the transverse projection kill the would-be mixed two-gluon–photon counterterm.
+- The mixed quark–photon–gluon amplitude satisfies the abelian Ward identity for the photon leg; the colour trace $\mathrm{tr}(T_{a})=0$ and the transverse projection kill the would-be mixed two-gluon–photon counterterm.
 
 **Anomalous axial Ward identity.** The axial current is not conserved:
 $$
@@ -85,7 +85,7 @@ After regulation, the divergences are removed by the counterterms of the next ar
 
 **Colour transversality.** $k_{\imath}\Pi_{ab,\imath\jmath}=0$ modulo gauge-fixing; the gluon remains massless.
 
-**Trace checks.** $\mathrm{Tr}(T_{a})=0$; the mixed photon–gluon counterterm vanishes.
+**Trace checks.** $\mathrm{tr}(T_{a})=0$; the mixed photon–gluon counterterm vanishes.
 
 **Anomaly check.** The coefficient of $G\tilde G$ in $\partial_{\imath} j_{5,\imath}$ matches the coefficient of the theta term: $N_fg_s^2/(16\pi^2)$ versus $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)$ with the generator normalisation.
 
@@ -103,7 +103,7 @@ The quantum construction starts from the generating functional with sources for 
 
 The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT_{a}$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f_{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
-Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
+Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
 The renormalisation program is most transparent in a mass-independent subtraction scheme. Divergences are local polynomials in external momenta and masses, so they are absorbed into the twelve parameters and the field normalisations. The Ward identity for the abelian current keeps the electric charge unrenormalised in the on-shell sense, while the non-abelian Slavnov–Taylor identity relates the gluon and ghost self-energies and the quark–gluon vertex. At one loop the beta coefficients are $b_0=7$ with all six quark flavours active and $b_{\mathrm{em}}=32/3$ with all nine charged species active; at thresholds the active content changes and the coefficients step. The signs are opposite in physics: asymptotic freedom in the colour sector, screening in the electromagnetic sector. No scalar, weak-boson, or neutrino loop contributes because those fields are not present.
 

@@ -92,7 +92,7 @@ contribution, at every background and every coupling, which is why the category 
 
 ## What a Constant Determinant Does to a Correlator
 
-A determinant enters the effective action as $\tfrac12\operatorname{Tr}\ln O$, and everything the gauge sector does or
+A determinant enters the effective action as $\tfrac12\operatorname{tr}\ln O$, and everything the gauge sector does or
 fails to do follows from one question about that trace: does $O$ depend on the background? When it does, the trace is
 a functional — it shifts the background's two-point function, curves the potential, and needs a counterterm to be
 finite. When it does not, the trace is a number: the same number added to every correlator, which is a normalisation

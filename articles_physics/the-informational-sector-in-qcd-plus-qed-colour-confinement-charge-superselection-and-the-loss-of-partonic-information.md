@@ -45,7 +45,7 @@ Signal the linear potential and the confinement of colour. In the dual language,
 
 **Hadronization.** As the partonic system evolves to distances $\gtrsim1/\Lambda_{\mathrm{QCD}}$, confinement forces it into colour-singlet hadrons. The mapping from partonic state to hadronic final state is not one-to-one: many partonic configurations yield the same hadronic final state, and the hadronic state carries only colour-singlet quantum numbers. The reduced density matrix of the observed hadrons is obtained by tracing over the unobserved colour, spin and flavour correlations:
 $$
-\rho_{\mathrm{had}}=\mathrm{Tr}_{\mathrm{unobserved}}\,\rho_{\mathrm{parton}}\quad\text{at the hadronization scale}.
+\rho_{\mathrm{had}}=\mathrm{tr}_{\mathrm{unobserved}}\,\rho_{\mathrm{parton}}\quad\text{at the hadronization scale}.
 $$
 The entropy of $\rho_{\mathrm{had}}$ is larger than that of the pure partonic state; the difference is the information lost to the unobserved colour correlations. This is not a violation of unitarity: the full quantum evolution is unitary, but the final-state colour-singlet filter traces out the coloured/confined degrees of freedom that are never observed as asymptotic particles.
 

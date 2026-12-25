@@ -195,7 +195,7 @@ one basis vector for each binary string of length $n$. There are $2^{n}$ strings
 
 **The isomorphism.** $\mathbb{B}^{\otimes n}\cong M_{2}(\mathbb{C})^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ by the matrix tensor-product rule, proved in [Tensor Products of Algebras](tensor-products-of-algebras.html): $M_{m}(\mathbb{C})\otimes_{\mathbb{C}}M_{n}(\mathbb{C})\cong M_{mn}(\mathbb{C})$ through the Kronecker product, applied $n-1$ times with all factors equal to two.
 
-**The trace.** The trace on the tensor power is the tensor product of the traces, $\operatorname{Tr}=\operatorname{Tr}_{\mathbb{B}}^{\otimes n}$, with $\operatorname{Tr}_{\mathbb{B}}(e_{t})=2$ and $\operatorname{Tr}_{\mathbb{B}}(\vec e_{\imath})=0$. On a product basis vector this gives $2^{n}$, the dimension, as it must for the trace of the identity. This normalisation is the one used throughout the informational sector; the choice of $\operatorname{Tr}_{\mathbb{B}}(e_{t})=2$ rather than $1$ is what supplies the factor $\tfrac12$ in the state normalisation.
+**The trace.** The trace on the tensor power is the tensor product of the traces, $\operatorname{tr}=\operatorname{tr}_{\mathbb{B}}^{\otimes n}$, with $\operatorname{tr}_{\mathbb{B}}(e_{t})=2$ and $\operatorname{tr}_{\mathbb{B}}(\vec e_{\imath})=0$. On a product basis vector this gives $2^{n}$, the dimension, as it must for the trace of the identity. This normalisation is the one used throughout the informational sector; the choice of $\operatorname{tr}_{\mathbb{B}}(e_{t})=2$ rather than $1$ is what supplies the factor $\tfrac12$ in the state normalisation.
 
 ## The Degree Table
 
@@ -293,7 +293,7 @@ For $n$ factors the complex tensor product is $\mathbb{B}^{\otimes n}\cong M_{2^
 | $S^{\otimes n}$ | the register's state space, complex dimension $2^{n}$ |
 | $\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ | the register's algebra |
 | $I$ | the index set, one index per factor |
-| $\operatorname{Tr}_{\mathbb{B}}$ | the algebra trace, $\operatorname{Tr}_{\mathbb{B}}(e_{t})=2$ |
+| $\operatorname{tr}_{\mathbb{B}}$ | the algebra trace, $\operatorname{tr}_{\mathbb{B}}(e_{t})=2$ |
 
 ## Further Reading
 

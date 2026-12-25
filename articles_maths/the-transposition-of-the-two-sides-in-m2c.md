@@ -260,7 +260,7 @@ On the operator space this is the map $\sigma(X)=F X^{\mathsf T}F$ of [Operators
 **The Hermitian adjoint.** With the Frobenius form on operators, the adjoint of $L_A$ is $L_{A^{\dagger}}$, because
 
 $$
-\operatorname{Tr}\bigl((AX)^{\dagger}Y\bigr)=\operatorname{Tr}\bigl(X^{\dagger}A^{\dagger}Y\bigr).
+\operatorname{tr}\bigl((AX)^{\dagger}Y\bigr)=\operatorname{tr}\bigl(X^{\dagger}A^{\dagger}Y\bigr).
 $$
 
 It does not exchange the families at all: it is the map of [Adjoint Pair of $L$ and $R$ Operators in $M_2(\mathbb{C})$](adjoint-pair-of-l-and-r-operators-in-m2c.html), and its conjugation of the parameter is the Hermitian adjoint and not $\natural$.

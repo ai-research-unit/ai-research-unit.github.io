@@ -43,7 +43,7 @@ This article lists the norms, seminorms and families of seminorms that the corpu
 | the Neumann-series bound $(1-x)^{-1} = \sum_n x^n$ for $\lVert x\rVert<1$ | the openness of the group of invertibles in a normed algebra | *Topological Algebras and Banach Algebras* |
 | the spectral radius $r(a) = \lim_n \lVert a^n\rVert^{1/n}$ | a quantity bounded above by the norm, $r(a) \leq \lVert a\rVert$, but not a norm itself | *Topological Algebras and Banach Algebras* |
 | the Hilbert–Schmidt norm | $L^2(H)$; complete, an inner-product norm | *Operator Algebras* |
-| the trace-class norm $\lVert T\rVert_1 = \operatorname{Tr}\lvert T\rvert$ | $L^1(H)$; complete | *Operator Algebras* |
+| the trace-class norm $\lVert T\rVert_1 = \operatorname{tr}\lvert T\rvert$ | $L^1(H)$; complete | *Operator Algebras* |
 | the strong and weak operator seminorms | the initial topologies of the operator families; not norms | *Operator Algebras* |
 | the polar and the Minkowski gauge $p_A$ | a seminorm when $A$ is convex, balanced and absorbing; gives local convexity | *Locally Convex Spaces* |
 | the seminorm of a topological vector space | a locally convex topology, complete exactly when the space is Fréchet or otherwise as stated | *Locally Convex Spaces* |

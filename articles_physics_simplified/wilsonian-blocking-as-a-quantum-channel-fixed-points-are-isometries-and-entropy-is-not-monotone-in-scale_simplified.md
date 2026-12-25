@@ -14,27 +14,27 @@ A **conditional expectation** keeps a description and discards a distinction ins
 A **reduction** keeps a subsystem and discards the rest. On a chain of $N$ modes with algebra $\mathbb{B}^{\otimes N}\cong M_{2^{N}}(\mathbb{C})$ it is the partial trace
 
 $$
-\tilde{Ϛ}_{<m}=\mathrm{Tr}_{>m}\,\tilde{Ϛ},\qquad
-\mathrm{Tr}_{>m}\bigl(\mathrm{I}^{\otimes N}\bigr)=2^{N-m}\,\mathrm{I}^{\otimes m},
+\tilde{Ϛ}_{<m}=\mathrm{tr}_{>m}\,\tilde{Ϛ},\qquad
+\mathrm{tr}_{>m}\bigl(\mathrm{I}^{\otimes N}\bigr)=2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. It is completely positive and trace preserving and fails three of the conditional expectation's properties: not idempotent (a second application reduces a different factor), not unital, and not commutative in its image ($M_{2^{m}}(\mathbb{C})$ retains all its non-commuting structure).
+normalised so that $\mathrm{tr}$ is $2\,\mathrm{Sc}$ on one factor. It is completely positive and trace preserving and fails three of the conditional expectation's properties: not idempotent (a second application reduces a different factor), not unital, and not commutative in its image ($M_{2^{m}}(\mathbb{C})$ retains all its non-commuting structure).
 
 ### 2. The step, and why unitality is the decisive property
 
 The Wilsonian step at RG time $\ell$ is
 
 $$
-Ξ_{\ell}=\mathcal{U}_{\ell}\circ\mathrm{Tr}_{>m},\qquad \ell=\log\frac{\Lambda}{k},
+Ξ_{\ell}=\mathcal{U}_{\ell}\circ\mathrm{tr}_{>m},\qquad \ell=\log\frac{\Lambda}{k},
 $$
 
-a reduction composed with the unitary of momentum, field and coordinate rescaling. In Kraus form the reduction is a sum of $2^{N-m}$ conjugations, $\mathrm{Tr}_{>m}(\tilde{Ϛ})=\sum_{j=1}^{2^{N-m}}(\mathrm{I}^{\otimes m}\otimes\langle j\rvert)\tilde{Ϛ}(\mathrm{I}^{\otimes m}\otimes\lvert j\rangle)$, so it is completely positive by Choi–Kraus, trace preserving by $\sum_{j}(\mathrm{I}\otimes\lvert j\rangle)(\mathrm{I}\otimes\langle j\rvert)=\mathrm{I}^{\otimes N}$, and of Choi rank $2^{N-m}$ — the dimension of what it discards. Unitality is the one that matters: the reduction multiplies the identity by that same factor and is therefore not unital.
+a reduction composed with the unitary of momentum, field and coordinate rescaling. In Kraus form the reduction is a sum of $2^{N-m}$ conjugations, $\mathrm{tr}_{>m}(\tilde{Ϛ})=\sum_{j=1}^{2^{N-m}}(\mathrm{I}^{\otimes m}\otimes\langle j\rvert)\tilde{Ϛ}(\mathrm{I}^{\otimes m}\otimes\lvert j\rangle)$, so it is completely positive by Choi–Kraus, trace preserving by $\sum_{j}(\mathrm{I}\otimes\lvert j\rangle)(\mathrm{I}\otimes\langle j\rvert)=\mathrm{I}^{\otimes N}$, and of Choi rank $2^{N-m}$ — the dimension of what it discards. Unitality is the one that matters: the reduction multiplies the identity by that same factor and is therefore not unital.
 
 ### 3. The corpus's second law does not apply, and the counterexamples run both ways
 
 The proof of the second law begins with the Kadison–Schwarz inequality, which needs $Ξ(e_{t})=e_{t}$. With that premise missing the chain of implications does not begin, and no inequality in the entropy survives in either direction:
 
-| state | $\mathcal{S}$ of the whole | after $\mathrm{Tr}_{>1}$ | $\mathcal{S}$ of the part |
+| state | $\mathcal{S}$ of the whole | after $\mathrm{tr}_{>1}$ | $\mathcal{S}$ of the part |
 |---|---:|---|---:|
 | the singlet $(\lvert00\rangle-\lvert11\rangle)/\sqrt2$ | $0$ | $\tfrac12\mathrm{I}$ | $\log 2=0.6931$ |
 | $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ | $\log 2=0.6931$ | $\lvert0\rangle\langle0\rvert$ | $0$ |
@@ -86,7 +86,7 @@ Integrating out a shell is a non-unital channel, so entropy is not monotone in s
 
 ## What This Simplification Omits
 
-- The full Kraus derivation's bookkeeping, the discussion of the two normalisation conventions for $\mathrm{Tr}$, and the argument that no result depends on which is chosen.
+- The full Kraus derivation's bookkeeping, the discussion of the two normalisation conventions for $\mathrm{tr}$, and the argument that no result depends on which is chosen.
 - The brief against reading the corpus's arrow of unitality as an arrow of scale, which the full article gives in the vocabulary of the covariant-channel article.
 - The table comparing what exists on a finite chain and in the continuum, and the discussion of the fixed-point definition's independence from the beta functions.
 - The four open questions on the modular isometry, the interacting mode factorisation, a computed diagnostic on a four-mode chain, and the two sectors.

@@ -29,7 +29,7 @@ S(\rho_{n+m})\le S(\rho_n)+S(\rho_m)\qquad(n,m\ge1),
 $$
 and **consistent** if the partial trace over the last factor,
 $$
-\operatorname{Tr}_{n}:\ A^{\otimes n}\to A^{\otimes (n-1)},
+\operatorname{tr}_{n}:\ A^{\otimes n}\to A^{\otimes (n-1)},
 $$
 sends $\rho_n$ to $\rho_{n-1}$ for every $n\ge2$. A **stationary** sequence is consistent and has the state of every block of length $m$ independent of the position of the block.
 
@@ -82,7 +82,7 @@ For a state $\rho$ of $A$ the tensor power has $S(\rho^{\otimes n})=nS(\rho)$. F
 | $\rho_n$ | state of the register |
 | $a_n=S(\rho_n)$ | block entropy |
 | $h(\rho)$ | entropy rate |
-| $\operatorname{Tr}_n$ | partial trace over the last factor |
+| $\operatorname{tr}_n$ | partial trace over the last factor |
 
 ## Further Reading
 

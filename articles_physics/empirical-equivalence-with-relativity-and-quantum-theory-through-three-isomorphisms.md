@@ -41,7 +41,7 @@ Equivalence is a relation between two formulations on a domain, not between two 
 The identification $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ is a theorem of the corpus and not a modelling choice. The isomorphism is written $\mathsf{M}_2$, and it preserves the sum, the product and the involution. It also carries the scalar part to half the trace,
 
 $$
-\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2\operatorname{Sc}(\tilde Q),
+\operatorname{tr}\mathsf{M}_2(\tilde Q)=2\operatorname{Sc}(\tilde Q),
 $$
 
 so every bilinear written with the scalar part has a matrix reading with the same value up to the factor of two the carrier supplies.
@@ -164,7 +164,7 @@ The Hamiltonian is imported; the algebra selects none. The element algebra is a 
 | evolution | $\tilde{Ϛ}_\Psi\mapsto\tilde U\tilde{Ϛ}_\Psi\tilde U^{*}$ | $\varrho\mapsto U\varrho U^{\dagger}$ | $\mathsf{M}_2$ |
 | measurement | the update normalised by $2\langle\cdot,e_t\rangle_{*}$ | the update normalised by $\operatorname{tr}$ | $\mathsf{M}_2$ and $2\operatorname{Sc}=\operatorname{tr}$ |
 
-*Proof.* Each row is an identity between finite matrix expressions, and each follows from the multiplicativity of $\mathsf{M}_2$ together with four scalar identities: $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2\operatorname{Sc}(\tilde Q)$, $\det\mathsf{M}_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$, $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\tfrac12\operatorname{tr}\bigl(\mathsf{M}_2(\tilde Q_1)\mathsf{M}_2(\tilde Q_2)^{\dagger}\bigr)$ and $\mathsf{M}_2(\tilde Q^{*})=\mathsf{M}_2(\tilde Q)^{\dagger}$. A prediction is a finite composition of the six operations, so an induction on the number of operations in its expression carries it row by row to the standard expression, and no step of the induction uses a property of a particular state or observable.
+*Proof.* Each row is an identity between finite matrix expressions, and each follows from the multiplicativity of $\mathsf{M}_2$ together with four scalar identities: $\operatorname{tr}\mathsf{M}_2(\tilde Q)=2\operatorname{Sc}(\tilde Q)$, $\det\mathsf{M}_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$, $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\tfrac12\operatorname{tr}\bigl(\mathsf{M}_2(\tilde Q_1)\mathsf{M}_2(\tilde Q_2)^{\dagger}\bigr)$ and $\mathsf{M}_2(\tilde Q^{*})=\mathsf{M}_2(\tilde Q)^{\dagger}$. A prediction is a finite composition of the six operations, so an induction on the number of operations in its expression carries it row by row to the standard expression, and no step of the induction uses a property of a particular state or observable.
 
 **What the lemma covers and what it does not.** It yields (E2), (E3) and (E4) on the developed domains in one step, because composition is the only structure a prediction uses. It does not yield (E1). Bijectivity of the state space is a separate statement, and on the informational sector it is the statement that the positive elements at unit weight are the density matrices, which the spectral theorem supplies. On the material side (E1) is the coordinate map, which is a bijection by construction.
 

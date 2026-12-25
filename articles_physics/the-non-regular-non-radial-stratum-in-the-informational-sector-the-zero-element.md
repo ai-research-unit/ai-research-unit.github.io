@@ -76,7 +76,7 @@ $$
 
 The zero element is the unique Hermitian matrix whose determinant vanishes along with its vector square. On the Hermitian slice the determinant is a Lorentzian quadratic form of signature $(1,3)$; the origin is its unique critical point where the gradient vanishes. The pair $(N,B^{2})=(0,0)$ is the pair of vanishing invariants of the zero matrix.
 
-**The trace and the state slice.** The state slice is the affine hyperplane $\operatorname{Tr}\tilde Q=1$. The zero matrix has trace zero, so it lies on the hyperplane $\operatorname{Tr}\tilde Q=0$, not on the state slice. A state slice is an affine section of the cone of positive elements; the origin is the vertex of the cone, and a section at positive height never meets the vertex.
+**The trace and the state slice.** The state slice is the affine hyperplane $\operatorname{tr}\tilde Q=1$. The zero matrix has trace zero, so it lies on the hyperplane $\operatorname{tr}\tilde Q=0$, not on the state slice. A state slice is an affine section of the cone of positive elements; the origin is the vertex of the cone, and a section at positive height never meets the vertex.
 
 ## The Geometry of the Apex
 
@@ -114,7 +114,7 @@ Each line is parabolic in the complexified algebra: a non-zero nilpotent $N$ sat
 ## Checks
 
 - $B^{2}=-\lvert\vec h\rvert^{2}=0$ forces $\vec h=0$ on the Hermitian slice; then $N=h_t^{2}=0$ forces $h_t=0$.
-- The zero element has trace zero and lies on $\operatorname{Tr}\tilde Q=0$, not on the unit-trace state slice.
+- The zero element has trace zero and lies on $\operatorname{tr}\tilde Q=0$, not on the unit-trace state slice.
 - The determinant $N$ is a Lorentzian quadratic form; its gradient vanishes only at the origin.
 - The null cone $N=0$ has two sheets meeting at the apex; the apex is their only common point with the scalar line.
 - A non-zero nilpotent matrix has a non-nilpotent Hermitian part with eigenvalues $\pm\tfrac12$; no non-zero nilpotent is Hermitian.

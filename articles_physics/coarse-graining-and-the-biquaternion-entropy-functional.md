@@ -245,20 +245,20 @@ It must be said plainly that a coarse-graining of a single qubit is **binary**. 
 The map of the previous subsection is one of two kinds of coarse-graining, and the second must be named here because the rest of the corpus uses it. A **reduction** forgets a factor of a tensor product. On a chain of $N$ modes the algebra is $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, and a state is reduced over the modes above $m$ by the partial trace
 
 $$
-\tilde{Ϛ}_{<m} = \mathrm{Tr}_{>m}\,\tilde{Ϛ},
+\tilde{Ϛ}_{<m} = \mathrm{tr}_{>m}\,\tilde{Ϛ},
 \qquad
-\mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+\mathrm{tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) and of the entanglement exercise, and it is not a conditional expectation.
+normalised so that $\mathrm{tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) and of the entanglement exercise, and it is not a conditional expectation.
 
 Four properties separate the two, and the reduction fails three of them.
 
-- **Not idempotent.** Applying $\mathrm{Tr}_{>m}$ twice reduces two different sets of modes, and there is no image to which the second application could return. Forgetting is not a projection.
+- **Not idempotent.** Applying $\mathrm{tr}_{>m}$ twice reduces two different sets of modes, and there is no image to which the second application could return. Forgetting is not a projection.
 - **Not unital.** It multiplies the identity by the dimension of what it discards, $2^{N-m}$, so the maximally mixed state of the whole is not sent to the maximally mixed state of the part. Only a reduction over a factor of dimension one would be unital, and no mode has dimension one.
 - **Not commutative in its image.** The image of a reduction is again a full matrix algebra, $M_{2^m}(\mathbb{C})$, with all of its non-commuting structure intact. A conditional expectation destroys that structure by construction, and destroying it is what makes the image classical.
 
-**The consequence is a scoping, not a defect.** The second law proved below is a statement about unital maps: its first step is the Kadison–Schwarz inequality, which needs $Ξ(e_t) = e_t$. A reduction does not satisfy the premise, so **no monotonicity follows for it in either direction**. Writing $\mathcal{S}(\tilde{Ϛ}) = -\mathrm{Tr}(\tilde{Ϛ}\log\tilde{Ϛ})$ for the entropy of a state on the whole chain, a reduction can raise the entropy of what it keeps and it can lower it:
+**The consequence is a scoping, not a defect.** The second law proved below is a statement about unital maps: its first step is the Kadison–Schwarz inequality, which needs $Ξ(e_t) = e_t$. A reduction does not satisfy the premise, so **no monotonicity follows for it in either direction**. Writing $\mathcal{S}(\tilde{Ϛ}) = -\mathrm{tr}(\tilde{Ϛ}\log\tilde{Ϛ})$ for the entropy of a state on the whole chain, a reduction can raise the entropy of what it keeps and it can lower it:
 
 | state | $\mathcal{S}$ of the whole | state after the reduction | $\mathcal{S}$ of the part |
 |---|---:|---|---:|

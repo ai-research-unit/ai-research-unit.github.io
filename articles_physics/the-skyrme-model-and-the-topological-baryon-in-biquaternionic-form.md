@@ -19,7 +19,7 @@ The findings are the following.
 
 - **Established, and recomputed below.** The topological current
 $$
-B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\,\mathrm{Tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),
+B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\,\mathrm{tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),
 \qquad
 j_{\imath} = \tilde U^{-1}\partial/\partial R_{\imath}\,\tilde U ,
 $$
@@ -131,7 +131,7 @@ Baryon number is the degree of the skyrmion field, and it is computed from the f
 **The topological current.** Define
 
 $$
-\boxed{\;B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\,\mathrm{Tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),
+\boxed{\;B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\,\mathrm{tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),
 \qquad
 j_{\imath} = \tilde U^{-1}\partial/\partial R_{\imath}\,\tilde U\;}
 $$
@@ -237,7 +237,7 @@ $$
 and the topological current is
 
 $$
-B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\,\mathrm{Tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),
+B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\,\mathrm{tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\,\partial/\partial R_{\imath} B_{\imath} = 0 \text{ identically.}
 $$
@@ -261,7 +261,7 @@ The framework supplies the target manifold, the flat current, the commutator str
 | $\mathcal{L}_2 = -\frac{f_\pi^2}{2}\mathrm{S}(\bar j_{\imath} j_{\imath})$ | Two-derivative (chiral) term |
 | $\mathcal{L}_4 = \frac{1}{16e^2}\mathrm{S}([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}])$ | Skyrme term |
 | $f_\pi, e$ | Decay constant; dimensionless Skyrme parameter |
-| $B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(j_{\jmath} j_\rho j_\sigma)$ | Topological (baryon) current |
+| $B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\mathrm{tr}(j_{\jmath} j_\rho j_\sigma)$ | Topological (baryon) current |
 | $B = \int d^3r\,B_0$ | Winding number; baryon number |
 | $\pi_3(\mathbb{S}^3) = \mathbb{Z}$ | Homotopy group making the charge an integer |
 | $\tilde U = \cos F\,e_t + \sin F\,\vec u_r$, $\vec u_r = \sum_a x_a e_a/r$ | Hedgehog ansatz |

@@ -21,9 +21,9 @@
 
 **The one-loop term, and where its infinity sits.** The first quantum correction to the effective action is [The Generating Functional and the Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)'s
 $$
-\Gamma_1[\tilde\Xi_{\mathrm{cl}}]=\frac{1}{4\pi}\,\mathrm{Tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}],
+\Gamma_1[\tilde\Xi_{\mathrm{cl}}]=\frac{1}{4\pi}\,\mathrm{tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}],
 $$
-and $\mathrm{Tr}\log S^{(2)}$ is a sum over the operator's spectrum. For the free scalar column the spectrum is labelled by the momentum, and a momentum is continuous: the sum is an integral over $\mathbb{R}^{4}$, of a logarithm of a polynomial in the momentum, and the integral diverges at large momentum. Each term of the sum is finite. The number of terms is not.
+and $\mathrm{tr}\log S^{(2)}$ is a sum over the operator's spectrum. For the free scalar column the spectrum is labelled by the momentum, and a momentum is continuous: the sum is an integral over $\mathbb{R}^{4}$, of a logarithm of a polynomial in the momentum, and the integral diverges at large momentum. Each term of the sum is finite. The number of terms is not.
 
 **The shape of the counting.** Two features of the counting fix the shape of the divergence, and both are structural.
 
@@ -33,7 +33,7 @@ and $\mathrm{Tr}\log S^{(2)}$ is a sum over the operator's spectrum. For the fre
 
 **The carrier of the divergence.** The precise object is a coefficient of the heat kernel, and the corpus already has it: the small-proper-time expansion
 $$
-G_{\mathrm{prop}}(r'_t)=\mathrm{Tr}\,\exp(-r'_tS^{(2)})\sim(4\pi r'_t)^{-d/2}\sum_{n}a_{n}{r'_{t}}^{n}
+G_{\mathrm{prop}}(r'_t)=\mathrm{tr}\,\exp(-r'_tS^{(2)})\sim(4\pi r'_t)^{-d/2}\sum_{n}a_{n}{r'_{t}}^{n}
 $$
 of [The Functional Determinant](the-functional-determinant-in-biquaternionic-form.html), whose coefficients $a_n$ are local curvature polynomials of the operator. The divergence in $d=4$ is carried by $a_{2}$, and the statement that the one-loop divergence is local is the statement that $a_{2}$ is a polynomial in the field's derivatives and not a functional of the field's global shape. **The article uses this and does not derive it**: what it adds is the reading — $a_{d/2}$ is the *address* of the divergence in the term list, and §*The Counterterm Is Local, and the Term List Is Why* is the statement that this address is always occupied.
 
@@ -162,7 +162,7 @@ and the finite limit as $\Lambda\to\infty$ (or $\epsilon\to0$) exists by constru
 
 **What "finite" does not mean.** A finite correlator is finite at each order in the loop expansion and at each order in the momentum. It is not finite as a function of momentum — it has poles and cuts, and the poles are the particles — and it is not finite uniformly in $n$, since the loop expansion is asymptotic. The corpus's articles use "finite" in the first sense, and the article says which sense is meant because the three are routinely confused. **A renormalised theory is a theory whose perturbative coefficients are finite**, and the statement says nothing about the convergence of the series they form.
 
-**The one place the count shows.** For the central scalar column the trace in $\Gamma_1$ is over eight real dimensions, so the per-mode contribution to $\mathrm{Tr}\log S^{(2)}$ carries the factor that [The Functional Determinant](the-functional-determinant-in-biquaternionic-form.html) computes, and the divergence inherits it. **The counterterm's coefficient therefore carries the module's dimension**, and a computation that quotes a residue without it has silently used a different column. This is the same warning as the trace rule of [The Chain After the Action](the-chain-after-the-action-from-the-integral-to-the-cross-section.html)'s conventions, applied to the subtraction rather than to the action.
+**The one place the count shows.** For the central scalar column the trace in $\Gamma_1$ is over eight real dimensions, so the per-mode contribution to $\mathrm{tr}\log S^{(2)}$ carries the factor that [The Functional Determinant](the-functional-determinant-in-biquaternionic-form.html) computes, and the divergence inherits it. **The counterterm's coefficient therefore carries the module's dimension**, and a computation that quotes a residue without it has silently used a different column. This is the same warning as the trace rule of [The Chain After the Action](the-chain-after-the-action-from-the-integral-to-the-cross-section.html)'s conventions, applied to the subtraction rather than to the action.
 
 ## What $b_0$ Buys Without the Subtraction
 

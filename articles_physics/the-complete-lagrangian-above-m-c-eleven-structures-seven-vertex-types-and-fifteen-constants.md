@@ -77,7 +77,7 @@ $$
 
 The commutator on the scalar and the matrix on the fermion are the two ways one connection can act. The scalar carries one line index up and one down, so the adjoint action is the only invariant derivative. The fermion carries the quartet index and not the copy index, hence $t_{a}\otimes\mathbb 1_{2}$: the copy index is a commutant and no generator sees it.
 
-The content is vector-like, and that is what makes the expression gauge-consistent. It is $\mathbf4\oplus\bar{\mathbf4}$, so the cubic anomaly $\mathrm{Tr}\,[t_{a}\{t_{b},t_{c}\}]$ cancels between the $\mathbf4$ and the $\bar{\mathbf4}$. The cancellation is a property of the content and not of a coefficient, and it is the reason no row below is adjusted to secure it. [The anomalies article](anomalies-and-anomaly-cancellation.html) states the condition and its solution.
+The content is vector-like, and that is what makes the expression gauge-consistent. It is $\mathbf4\oplus\bar{\mathbf4}$, so the cubic anomaly $\mathrm{tr}\,[t_{a}\{t_{b},t_{c}\}]$ cancels between the $\mathbf4$ and the $\bar{\mathbf4}$. The cancellation is a property of the content and not of a coefficient, and it is the reason no row below is adjusted to secure it. [The anomalies article](anomalies-and-anomaly-cancellation.html) states the condition and its solution.
 
 Numbered as the census numbers them — the row table is in §*The Five-Block Decomposition* below — rows $4$–$9$ are one potential: two quadratics and four quartics. They are the invariant monomials of a Hermitian $4\times4$ matrix — the eleven monomials of the potential, the six zeros and the partition count $1,2,3,5$ are [the scalar article](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html)'s.
 

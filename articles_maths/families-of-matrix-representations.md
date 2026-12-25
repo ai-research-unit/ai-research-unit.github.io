@@ -49,7 +49,7 @@ a line, and the two four-dimensional families together span seven dimensions, no
 
 **The invariants agree.** A transposition and a conjugation by a fixed matrix change neither a trace nor a determinant, so the two matrices of an element carry the same invariants:
 $$
-\operatorname{Tr}L(\tilde Q)=\operatorname{Tr}R(\tilde Q)=4Q_t,\qquad
+\operatorname{tr}L(\tilde Q)=\operatorname{tr}R(\tilde Q)=4Q_t,\qquad
 \det L(\tilde Q)=\det R(\tilde Q)=\langle\tilde Q\rangle_{\natural}^{2},
 $$
 with $\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$ the norm of the element, which is also the determinant of the $2\times2$ matrix of $\tilde Q$. The characteristic polynomial is the same in the two families,
@@ -62,12 +62,12 @@ so the spectrum is $Q_t\pm iB$, each value twice. The rank is the same too: it i
 
 **The trace pairing.** Within one family the trace pairing is the scalar product of the algebra,
 $$
-\operatorname{Tr}\bigl(L(\tilde Q_2)L(\tilde Q)\bigr)=4\operatorname{Sc}(\tilde Q_2\tilde Q),\qquad
-\operatorname{Tr}\bigl(R(\tilde Q_2)R(\tilde Q)\bigr)=4\operatorname{Sc}(\tilde Q_2\tilde Q),
+\operatorname{tr}\bigl(L(\tilde Q_2)L(\tilde Q)\bigr)=4\operatorname{Sc}(\tilde Q_2\tilde Q),\qquad
+\operatorname{tr}\bigl(R(\tilde Q_2)R(\tilde Q)\bigr)=4\operatorname{Sc}(\tilde Q_2\tilde Q),
 $$
 because the product of two matrices of one side is again a matrix of that side. Across the two families it collapses to the product of the scalar parts,
 $$
-\operatorname{Tr}\bigl(L(\tilde Q_2)R(\tilde Q)\bigr)=4P_tQ_t .
+\operatorname{tr}\bigl(L(\tilde Q_2)R(\tilde Q)\bigr)=4P_tQ_t .
 $$
 So the two sides are orthogonal for the trace form exactly when one of the two scalar parts vanishes, and what couples them is the centre and nothing else.
 
@@ -192,7 +192,7 @@ The intermediate factors cancel, so the switch of the new frame is the switch of
 
 **One family without a frame.** The isomorphism $A:\mathbb{B}\to M_2(\mathbb{C})$ reads the element at its own size and needs no frame. Its arrays carry the same invariants at half the size:
 $$
-\operatorname{Tr}A(\tilde Q)=2Q_t,\qquad
+\operatorname{tr}A(\tilde Q)=2Q_t,\qquad
 \det A(\tilde Q)=\langle\tilde Q\rangle_{\natural},\qquad
 \operatorname{spec}A(\tilde Q)=\bigl\{Q_t+iB,\;Q_t-iB\bigr\},
 $$

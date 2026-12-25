@@ -33,7 +33,7 @@ with
 $$
 D_{\imath}=\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q A_{\imath},
 $$
-$T_{a}=\lambda_{a}/2$ the eight Gell-Mann generators, and $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
+$T_{a}=\lambda_{a}/2$ the eight Gell-Mann generators, and $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
 
 ### 4. Each absence is a statement
 - **Gauge-boson masses** are forbidden: $G_{a,\imath} G_{a,\imath}$ and $A_{\imath} A_{\imath}$ are not gauge invariant.
@@ -44,7 +44,7 @@ $T_{a}=\lambda_{a}/2$ the eight Gell-Mann generators, and $\mathrm{Tr}(T_{a}T_{b
 - **Theta**: only $\theta_{\mathrm{QCD}}$; $F\tilde F$ brings no independent angle.
 
 ### 5. Numerical data behind the list
-$\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$. The electromagnetic charge sum is
+$\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$. The electromagnetic charge sum is
 $$
 \sum_{\text{fermions}}N_cQ_f^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3\cdot 1=8.
 $$

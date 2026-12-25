@@ -38,8 +38,8 @@ where the second form records that the $i$ of the phase is carried by the materi
 For a non-abelian connection the potential is a Lie-algebra-valued one-form, and the holonomy is the path-ordered exponential
 
 $$
-W(C) = \mathrm{Tr}\,\mathcal{P}\exp\left(2\pi q\oint_C \sum_{\imath}\varepsilon_{\imath} A_{\imath}\,dx_{\imath}\right)
-= \mathrm{Tr}\,\mathcal{P}\exp\left(2\pi q\oint_C \sum_{\imath,a}\varepsilon_{\imath} A_{\imath a} T_a\,dx_{\imath}\right),
+W(C) = \mathrm{tr}\,\mathcal{P}\exp\left(2\pi q\oint_C \sum_{\imath}\varepsilon_{\imath} A_{\imath}\,dx_{\imath}\right)
+= \mathrm{tr}\,\mathcal{P}\exp\left(2\pi q\oint_C \sum_{\imath,a}\varepsilon_{\imath} A_{\imath a} T_a\,dx_{\imath}\right),
 $$
 
 where the generators $T_a$ are realized in the informational sector of the algebra. Without the trace, the holonomy is a group element $U(C)=\mathcal{P}\exp(2\pi q\oint_C \sum_{\imath}\varepsilon_{\imath} A_{\imath} dx_{\imath})$; with the trace it is an invariant number. In the quaternion realization the generators are the imaginary units $i\vec e_a$, the group element is a unit quaternion $Q$, and the trace is $2Q_t$ — twice the scalar part. The Wilson loop is therefore, in the framework's own terms, the scalar part of the holonomy element of the informational sector, and the connection whose holonomy it is lies in the material sector. The loop is a bilinear object that joins the two sectors.
@@ -193,7 +193,7 @@ so that the loop is the worldline of a pair of static sources separated by $L$ a
 In the framework the order parameter is the expectation of the scalar part of the holonomy of a material-sector connection, taken around a closed curve,
 
 $$
-\langle W(C)\rangle = \left\langle \mathrm{Tr}\,\mathcal{P}\exp\left(2\pi q\oint_C \sum_{\imath}\varepsilon_{\imath}\tilde{A}_{\Phi,\imath} dx_{\imath}\right)\right\rangle ,
+\langle W(C)\rangle = \left\langle \mathrm{tr}\,\mathcal{P}\exp\left(2\pi q\oint_C \sum_{\imath}\varepsilon_{\imath}\tilde{A}_{\Phi,\imath} dx_{\imath}\right)\right\rangle ,
 $$
 
 with the trace over the informational realization of the symmetry group and the average over the material-sector configurations. The two fixed-point sectors appear in the two operations: the average is over $\mathbb{B}_{\Phi}$ configurations, and the trace is over the $\mathbb{B}_{\Psi}$ realization of the group. The order parameter is thus the expectation of a two-sector bilinear, and the confinement transition is a statement about its long-distance behaviour.
@@ -218,7 +218,7 @@ The quantum Wilson loop is constrained by the Schwinger–Dyson equation of the 
 
 $$
 \frac{\delta}{\delta\sigma_{\imath\jmath}(x)}\langle W(C)\rangle
-= \left\langle \mathrm{Tr}\,\mathcal{P}\left(F_{\imath\jmath}(x)\,\exp(2\pi q\oint_C A)\right)\right\rangle ,
+= \left\langle \mathrm{tr}\,\mathcal{P}\left(F_{\imath\jmath}(x)\,\exp(2\pi q\oint_C A)\right)\right\rangle ,
 $$
 
 the statement that the area derivative inserts the field strength at a point of the loop. Iterating and using the field equation produces the loop equation. For the abelian theory the content is the free-field equation for the field strength; for the non-abelian theory the equation couples loops with different numbers of windings, and closing it requires an additional assumption such as the factorization of the large-$N$ limit. These equations are standard and are cited below; their biquaternion rendition adds nothing beyond the observation already made, that the loop is twice the scalar part of a holonomy of a material connection over an informational realization, and that the loop equation is the statement that this holonomy is a functional of the field strength obeying the nonlinear field equation of the companion articles.
@@ -275,7 +275,7 @@ verified in the $2\times2$ representation, so that the two Lorentz invariants of
 | $\tilde{A}_{\Phi}=\sum_{\imath}\varepsilon_{\imath}\tilde{A}_{\Phi,\imath} dx_{\imath}$ | Connection one-form; $\tilde{A}_{\Phi,\imath}\in\mathbb{B}_{\Phi}$ |
 | $W(C)=\exp(2\pi q\oint_C \sum_{\imath}\varepsilon_{\imath} A_{\imath} dx_{\imath})$ | Abelian Wilson loop; a phase |
 | $U(C)=\mathcal{P}\exp(2\pi q\oint_C \sum_{\imath}\varepsilon_{\imath} A_{\imath} dx_{\imath})$ | Holonomy (group element), non-abelian |
-| $W(C)=\mathrm{Tr}\,\mathcal{P}\exp(2\pi q\oint_C \sum_{\imath,a}\varepsilon_{\imath} A_{\imath a}T_a dx_{\imath})$ | Non-abelian Wilson loop |
+| $W(C)=\mathrm{tr}\,\mathcal{P}\exp(2\pi q\oint_C \sum_{\imath,a}\varepsilon_{\imath} A_{\imath a}T_a dx_{\imath})$ | Non-abelian Wilson loop |
 | $\mathcal{P}$ | Path ordering |
 | $T_a=i\vec e_a\in\mathbb{B}_{\Psi}$ | Symmetry generators realized in the informational sector |
 | $U(C)\mapsto Q\,U(C)\,Q^{-1}$ | Conjugation of the holonomy; trace invariant |

@@ -21,18 +21,18 @@ A reader who knows the standard formalism does not need a new physics in order t
 
 | usual formulation | biquaternion formulation | what moves in the translation |
 | --- | --- | --- |
-| state $\rho\in M_2(\mathbb{C})$, $\rho\ge0$, $\mathrm{Tr}\,\rho=1$ | state $\tilde{Ϛ}_\Psi\in\mathbb{B}_{\Psi}$, positive, $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ | the object is an element; the matrix is a display of it |
+| state $\rho\in M_2(\mathbb{C})$, $\rho\ge0$, $\mathrm{tr}\,\rho=1$ | state $\tilde{Ϛ}_\Psi\in\mathbb{B}_{\Psi}$, positive, $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ | the object is an element; the matrix is a display of it |
 | observable $A=A^{\dagger}$ | observable $\tilde H_\Psi\in\mathbb{B}_{\Psi}$ | states and observables share one subspace |
 | adjoint $A^{\dagger}$ | star $\tilde Q^{*}$ | the conjugation of the algebra |
 | the $i$ of the Schrödinger equation | the scalar imaginary $i$, in the centre | unchanged; it is not a quaternion unit |
 | Pauli matrices $\sigma_x,\sigma_y,\sigma_z$ | vector units, $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ | the spin directions become elements, not matrices |
-| $\mathrm{Tr}$ | $2\,\mathrm{Sc}$ | the factor $2$ sits on the trace |
+| $\mathrm{tr}$ | $2\,\mathrm{Sc}$ | the factor $2$ sits on the trace |
 | $\det$ | the biquaternion norm $\langle\cdot\rangle_{\natural}$ | the product with the reversion |
 | $U\rho U^{\dagger}$ with $UU^{\dagger}=I$ | $\tilde Q\tilde{Ϛ}_\Psi\tilde Q^{*}$ with $\tilde Q\tilde Q^{*}=e_t$ | on this group the congruence is a similarity |
 | spinor column $\varpi_{\mathrm{twz}}\in S\cong\mathbb{C}^2$, with its index | a basis vector of the module $S$ | the column is a choice of representative |
-| $\varpi_{\mathrm{twz}}^{\dagger}A\,\varpi_{\mathrm{twz}}=\mathrm{Tr}(\rho A)$ | $\dfrac{\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_\Psi)}$ | the Born weight is a ratio of scalar parts |
+| $\varpi_{\mathrm{twz}}^{\dagger}A\,\varpi_{\mathrm{twz}}=\mathrm{tr}(\rho A)$ | $\dfrac{\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_\Psi)}$ | the Born weight is a ratio of scalar parts |
 
-**First, the matrix is a display and not the object.** The isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$ is an isomorphism of algebras, so every formula of this article has a $2\times2$ form and is written in the biquaternion form because that is the form closed under the operations the framework uses. The consequence is that the column, the ket, the basis and the index of the standard formalism are features of the display; a state is not a two-component column but the element $\tfrac12(e_t+i\vec u)$, and the two amplitudes of the standard formalism are the two coefficients of that element in a basis of the module $S\cong\mathbb{C}^2$. When a standard formula carries a basis, the biquaternion form either does not carry it or carries it as a choice, and normalisations move with the choice: the $\tfrac12$ of an idempotent is where $\operatorname{diag}(1,0)$ becomes a statement about the algebra. The two invariants of the display translate as $\mathrm{Tr}\,\mathsf M_2(x)=2\,\mathrm{Sc}(x)$ and $\det\mathsf M_2(x)=\langle x\rangle_{\natural}$, which is where the factor $2$ of the table on the trace comes from.
+**First, the matrix is a display and not the object.** The isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$ is an isomorphism of algebras, so every formula of this article has a $2\times2$ form and is written in the biquaternion form because that is the form closed under the operations the framework uses. The consequence is that the column, the ket, the basis and the index of the standard formalism are features of the display; a state is not a two-component column but the element $\tfrac12(e_t+i\vec u)$, and the two amplitudes of the standard formalism are the two coefficients of that element in a basis of the module $S\cong\mathbb{C}^2$. When a standard formula carries a basis, the biquaternion form either does not carry it or carries it as a choice, and normalisations move with the choice: the $\tfrac12$ of an idempotent is where $\operatorname{diag}(1,0)$ becomes a statement about the algebra. The two invariants of the display translate as $\mathrm{tr}\,\mathsf M_2(x)=2\,\mathrm{Sc}(x)$ and $\det\mathsf M_2(x)=\langle x\rangle_{\natural}$, which is where the factor $2$ of the table on the trace comes from.
 
 **Second, the two imaginary units must not be exchanged.** The standard formalism has one $i$ — in the coefficient field — and buys its spin directions with matrices. Here the coefficient field is $\mathbb{C}$, with centre $\mathbb{C}e_t$, and the directions are the units $\vec e_x,\vec e_y,\vec e_z$ with $\vec e_{\imath}^{2}=-e_t$. The dictionary therefore moves the Pauli matrices onto the units, $\sigma_{\imath}\mapsto i\vec e_{\imath}$ (equivalently $\vec e_{\imath}\mapsto-i\sigma_{\imath}$), and the Pauli relation $\sigma_{\imath}\sigma_{\jmath}=\delta_{\imath\jmath}I+i\epsilon_{\imath\jmath k}\sigma_{k}$ becomes
 
@@ -48,7 +48,7 @@ The $i$ multiplying a Pauli matrix is the coefficient $i$ and stays a coefficien
 
 **What does not translate, and is imported.** The algebra supplies the states, the observables, the dynamics and the measurement rule for a fixed number of degrees of freedom, and that is the whole content of this article. Everything that needs a second quantisation — the bracket of fields and momenta, the anticommutator of fermions, the trace over Fock space and the measure of the functional integral — is imported from the standard theory and applied to the biquaternion objects; no section of this article derives it. A translation that seems to produce the bracket from the algebra has produced the standard postulate with biquaternion letters.
 
-**The test that a translated formula has closed.** Replace $\rho$ by $\tilde{Ϛ}_\Psi$, $A$ by $\tilde H_\Psi$, $A^{\dagger}$ by ${}^{*}$, $U$ by $\tilde Q$ with $\tilde Q\tilde Q^{*}=e_t$, $\mathrm{Tr}$ by $2\,\mathrm{Sc}$, $\sigma_{\imath}$ by $i\vec e_{\imath}$; keep $i$; and replace each column by the element it represents. The result must be an element of $\mathbb{B}_{\Psi}$, and its kind fixes the test: a state formula returns a positive element of scalar part $\tfrac12$, an observable formula a Hermitian element of any scalar part, and a dynamics formula a $*$-unitary element, an idempotent or a generator, according to which of the three it is. A factor of $2$ left over is a trace read under the wrong name; a stray $\sqrt{-1}$ is a unit read as a coefficient; and a surviving matrix is a display mistaken for the object.
+**The test that a translated formula has closed.** Replace $\rho$ by $\tilde{Ϛ}_\Psi$, $A$ by $\tilde H_\Psi$, $A^{\dagger}$ by ${}^{*}$, $U$ by $\tilde Q$ with $\tilde Q\tilde Q^{*}=e_t$, $\mathrm{tr}$ by $2\,\mathrm{Sc}$, $\sigma_{\imath}$ by $i\vec e_{\imath}$; keep $i$; and replace each column by the element it represents. The result must be an element of $\mathbb{B}_{\Psi}$, and its kind fixes the test: a state formula returns a positive element of scalar part $\tfrac12$, an observable formula a Hermitian element of any scalar part, and a dynamics formula a $*$-unitary element, an idempotent or a generator, according to which of the three it is. A factor of $2$ left over is a trace read under the wrong name; a stray $\sqrt{-1}$ is a unit read as a coefficient; and a surviving matrix is a display mistaken for the object.
 
 ## The Hermitian Subspace
 
@@ -267,7 +267,7 @@ $$
 \tilde{Ϛ}_{\Psi,\mathrm{out}} = \frac{\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)}{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})}.
 $$
 
-Since $\tilde\Pi_{\mathrm{id},++}$ is idempotent and rank one, the two-sided operator is a real multiple of $\tilde\Pi_{\mathrm{id},++}$: in $M_2(\mathbb{C})$ a rank-one projection satisfies $P\,R\,P=(\operatorname{Tr}PR)P$, and $\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$ reads the multiple back as $p_+ = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}^{*})$. Hence the post-measurement state is simply
+Since $\tilde\Pi_{\mathrm{id},++}$ is idempotent and rank one, the two-sided operator is a real multiple of $\tilde\Pi_{\mathrm{id},++}$: in $M_2(\mathbb{C})$ a rank-one projection satisfies $P\,R\,P=(\operatorname{tr}PR)P$, and $\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$ reads the multiple back as $p_+ = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde{Ϛ}_{\Psi}^{*})$. Hence the post-measurement state is simply
 
 $$
 \boxed{\;\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},++}(\vec u_\Psi)\;}.
@@ -291,7 +291,7 @@ $$
 p=\frac{\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})},
 $$
 
-the star being inert because both arguments are Hermitian. The matrix image carries a factor $2$ that the ratio does not see, because it multiplies both terms. The trace belongs to the image alone, $\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$, so the normalised state has unit trace, which is the density-matrix form of the statement; the element $\tilde{Ϛ}_{\Psi}$ itself carries no trace, only a scalar part. That the ratio is real, and that it lies in $[0,1]$, are the scalar-part and cone statements of *States, Observables and the Born Weight*.
+the star being inert because both arguments are Hermitian. The matrix image carries a factor $2$ that the ratio does not see, because it multiplies both terms. The trace belongs to the image alone, $\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$, so the normalised state has unit trace, which is the density-matrix form of the statement; the element $\tilde{Ϛ}_{\Psi}$ itself carries no trace, only a scalar part. That the ratio is real, and that it lies in $[0,1]$, are the scalar-part and cone statements of *States, Observables and the Born Weight*.
 
 ## Dynamics
 
@@ -399,7 +399,7 @@ $$
 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^2) = \tfrac{1}{2}\left(1 + |\vec s_{\Psi}|^2\right),
 $$
 
-which ranges from $\tfrac{1}{2}$ (maximally mixed, $\vec s_{\Psi} = 0$) to $1$ (pure, $|\vec s_{\Psi}| = 1$); the factor $2$ is the trace convention of the image, $\mathrm{Tr}=2\,\mathrm{Sc}$, as in the Born weight. The deviation of the element from being idempotent is the same number read the other way,
+which ranges from $\tfrac{1}{2}$ (maximally mixed, $\vec s_{\Psi} = 0$) to $1$ (pure, $|\vec s_{\Psi}| = 1$); the factor $2$ is the trace convention of the image, $\mathrm{tr}=2\,\mathrm{Sc}$, as in the Born weight. The deviation of the element from being idempotent is the same number read the other way,
 
 $$
 \tilde{Ϛ}_{\Psi}^2 - \tilde{Ϛ}_{\Psi} = \tfrac{1}{4}\left(|\vec s_{\Psi}|^2 - 1\right)e_t,
@@ -489,7 +489,7 @@ $$
 \tilde{Ϛ}_{\Psi,A} = 2\,\mathrm{Sc}_2\bigl(\tilde{Ϛ}_{\Psi,AB}\bigr),
 $$
 
-which is the partial trace on the image, $\operatorname{Tr}_2(a\otimes b)=2a\,\mathrm{Sc}(b)$. The partial star does not descend, because a star on one factor alone sends the relation $i\otimes e_t-e_t\otimes i$ to $-2i\,\mathrm I_4$ and not to a multiple of itself; a factor of the tensor product therefore carries no sector label of its own, and $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$ is a symbol and not a product of two sectors (*The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy*, §*The Antilinear Obstruction*).
+which is the partial trace on the image, $\operatorname{tr}_2(a\otimes b)=2a\,\mathrm{Sc}(b)$. The partial star does not descend, because a star on one factor alone sends the relation $i\otimes e_t-e_t\otimes i$ to $-2i\,\mathrm I_4$ and not to a multiple of itself; a factor of the tensor product therefore carries no sector label of its own, and $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$ is a symbol and not a product of two sectors (*The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy*, §*The Antilinear Obstruction*).
 
 **7. Symmetry group.** The $*$-unitary group $\mathrm{U}(2)$ acts by conjugation, with $SU(2)$ generating the spin rotations and $SO(3)$ acting on the Bloch sphere.
 

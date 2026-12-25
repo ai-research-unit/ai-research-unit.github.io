@@ -33,7 +33,7 @@ The findings are the following, and they are separated at the outset in the corp
 
 - Companion article *The Higgs Mechanism in Biquaternionic Form*, for the tree-level central potential and the symmetry-breaking conventions.
 - Companion article *Goldstone's Theorem in Biquaternionic Form*, for the flat Goldstone direction whose loop treatment is discussed here.
-- Companion article *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion*, for the effective action, its Legendre structure, and the identification of its one-loop term with $\tfrac12\mathrm{Tr}\log S^{(2)}$.
+- Companion article *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion*, for the effective action, its Legendre structure, and the identification of its one-loop term with $\tfrac12\mathrm{tr}\log S^{(2)}$.
 - Companion article *The Functional Determinant in Biquaternionic Form*, for the determinant, its proper-time form and its regularization.
 - Companion article *The Renormalization Group in Biquaternionic Form*, for the scale dependence of the renormalized couplings.
 - Companion article *The Conformal Anomaly in Biquaternionic Form*, for the anomalous part of the one-loop effective action.
@@ -86,7 +86,7 @@ The effective potential is a restriction of the effective action, and the restri
 **The Legendre transform, the loop expansion and the constant-field reduction are the standard machinery, and this subsection states them.** The effective action $\Gamma[\xi]$ is the Legendre transform of the connected generating functional; when its argument is a constant classical field every derivative term vanishes, $\Gamma[\xi_c]=-\int d^4x\,\mathcal V_{\text{eff}}(\xi_c)$, and the tree value is the potential of the Lagrangian. The one-loop term is the trace of the logarithm of the second variation,
 
 $$
-\mathcal{V}_{1\text{-loop}} = \frac{1}{2}\,\mathrm{Tr}\ln\!\left(\frac{\delta^2 S}{\delta\xi^2}\Big|_{\xi_c}\right)
+\mathcal{V}_{1\text{-loop}} = \frac{1}{2}\,\mathrm{tr}\ln\!\left(\frac{\delta^2 S}{\delta\xi^2}\Big|_{\xi_c}\right)
 = \frac{1}{64\pi^2}\sum_i n_i\,m_i^4(\xi_c)\left(\ln\frac{m_i^2(\xi_c)}{\mu^2}-c_i\right),
 $$
 
@@ -289,7 +289,7 @@ The loop integral, its regularization and its renormalization are standard and a
 | $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$, $\kappa =2\pi q$ | Covariant derivative of the central phase |
 | $q$ | Symmetry charge (parameter) |
 | $\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = \langle\tilde{J}_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle - W[\tilde{J}_{\Phi}]$ | Effective action (Legendre transform) |
-| $\Gamma_1 = \tfrac12\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | One-loop effective action (determinant) |
+| $\Gamma_1 = \tfrac12\mathrm{tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | One-loop effective action (determinant) |
 | $V_\text{eff} = -\Gamma/\text{vol}$, $\mathcal{V}_\text{eff}(\rho)$ | Effective potential; its restriction to the invariant |
 | $S^{(2)}[\xi_c] = -\Box_\Phi + \mathcal{H}(\rho_c)$ | Central fluctuation operator; $\mathcal{H}$ the scalar Hessian |
 | $\mathcal{V}_1(\rho) = \frac{1}{64\pi^2}\sum_i n_i m_i^4[\ln(m_i^2/\mu^2) - c_i]$ | One-loop effective potential (Coleman–Weinberg form) |

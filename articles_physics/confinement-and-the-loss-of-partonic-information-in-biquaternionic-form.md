@@ -483,7 +483,7 @@ What the framework supplies here is the function theory, the reduction and the F
 | $S(\tilde{Ϛ}_{\Psi,1}\|\tilde{Ϛ}_{\Psi,2})$ | Relative entropy; monotone under channels |
 | $E(\tilde{Q}) = \int_G dU\, U\tilde{Q}U^{-1}$ | Singlet conditional expectation; a channel that fixes its image |
 | $\beta_g = -(g^3/16\pi^2)b_0$, $b_0 = 11 - \tfrac{2}{3}N_f$ | One-loop running (transcribed) |
-| $\mathrm{Tr}$ | The trace, twice the scalar part, *Norm and Pairing Conventions* |
+| $\mathrm{tr}$ | The trace, twice the scalar part, *Norm and Pairing Conventions* |
 | $\mathrm{U}(2)$, $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$, $\dim_\mathbb{R} = 4$ | Ceiling on the framework's compact algebra |
 | $A$ | Real-linear bijection from the source's four-component functions to biquaternion-valued functions (bag model) |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | One-sided Dirac pair; the subscripts $L$ and $R$ are the two values of the chirality |

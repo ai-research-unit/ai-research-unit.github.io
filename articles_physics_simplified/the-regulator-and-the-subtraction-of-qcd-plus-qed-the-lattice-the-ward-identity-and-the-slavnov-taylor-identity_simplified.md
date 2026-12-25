@@ -18,7 +18,7 @@ $$
 It implies:
 - $k_{\imath}\Pi_{\imath\jmath}(k)=0$: the photon self-energy is transverse, so no photon mass is generated;
 - $Z_{\psi,1,e}=Z_{2,\psi}$: the vertex renormalisation is tied to the fermion field renormalisation, leaving one electric coupling $e$;
-- no mixed photon–gluon counterterm (together with $\mathrm{Tr}(T_{a})=0$).
+- no mixed photon–gluon counterterm (together with $\mathrm{tr}(T_{a})=0$).
 
 ### 3. Anomalous axial Ward identity
 $$

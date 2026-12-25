@@ -48,8 +48,8 @@ $\mathrm{SU}(N_f)$ and transforms as $U\mapsto LUR^\dagger$.
 **The Lagrangian at leading order.**
 
 $$
-\mathcal L_{\chi}=\frac{f_\pi^2}{4}\sum_{\imath}\mathrm{Tr}\big(\partial_{\imath} U\,\partial_{\imath} U^\dagger\big)
-+\frac{f_\pi^2}{4}\mathrm{Tr}\big(\chi U^\dagger+U\chi^\dagger\big),
+\mathcal L_{\chi}=\frac{f_\pi^2}{4}\sum_{\imath}\mathrm{tr}\big(\partial_{\imath} U\,\partial_{\imath} U^\dagger\big)
++\frac{f_\pi^2}{4}\mathrm{tr}\big(\chi U^\dagger+U\chi^\dagger\big),
 $$
 
 with $\chi$ proportional to the quark mass matrix. The first term is the nonlinear sigma model; the second is what the
@@ -111,8 +111,8 @@ constant. $U$ takes values in $\mathrm{SU}(N_f)$ and transforms as $U\mapsto LUR
 **The leading order.** With $N_f=2$ or $3$ and the mass matrix $\mathcal M=\mathrm{diag}(m_u,m_d,m_s)$,
 
 $$
-\mathcal L_{\chi}=\frac{f_\pi^2}{4}\mathrm{Tr}\bigl(\partial_{\imath} U\,\partial_{\imath} U^\dagger\bigr)
-+\frac{f_\pi^2}{4}\mathrm{Tr}\bigl(\chi U^\dagger+U\chi^\dagger\bigr),
+\mathcal L_{\chi}=\frac{f_\pi^2}{4}\mathrm{tr}\bigl(\partial_{\imath} U\,\partial_{\imath} U^\dagger\bigr)
++\frac{f_\pi^2}{4}\mathrm{tr}\bigl(\chi U^\dagger+U\chi^\dagger\bigr),
 \qquad \chi=2B_0\mathcal M,
 $$
 

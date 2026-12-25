@@ -26,7 +26,7 @@ Colour is a gauge restriction, stronger than ordinary superselection. The Wilson
 ### 3. Loss of partonic information
 A hard process prepares a partonic state with colour, spin and flavour correlations. Hadronization maps it to colour-singlet hadrons; many partonic configurations give the same hadronic final state. The observed hadronic density matrix is
 $$
-\rho_{\mathrm{had}}=\mathrm{Tr}_{\mathrm{unobserved}}\,\rho_{\mathrm{parton}},
+\rho_{\mathrm{had}}=\mathrm{tr}_{\mathrm{unobserved}}\,\rho_{\mathrm{parton}},
 $$
 so its entropy is larger than that of the pure partonic state; the difference is the lost colour/spin/flavour information. Unitarity is preserved in the full evolution; the trace is over degrees of freedom that cannot appear asymptotically.
 

@@ -109,13 +109,13 @@ The functional's sources are worth listing, because their number is itself a res
 The Yukawa determinant is an object, and the article's later uses of it are best read against its expansion.
 
 $$
-\ln\det M(\Xi)=-\int_{0}^{\infty}\frac{ds}{s}\,\operatorname{Tr}\,e^{-sM^{\dagger}M},
+\ln\det M(\Xi)=-\int_{0}^{\infty}\frac{ds}{s}\,\operatorname{tr}\,e^{-sM^{\dagger}M},
 $$
 
 and the proper-time integral's divergences sit in the small-$s$ behaviour of the trace, which is the heat kernel's Seeley–DeWitt series:
 
 $$
-\operatorname{Tr}e^{-sM^{\dagger}M}\sim\frac{1}{(4\pi s)^{2}}\sum_{n\ge0}s^{n}\,a_{n}(\Xi).
+\operatorname{tr}e^{-sM^{\dagger}M}\sim\frac{1}{(4\pi s)^{2}}\sum_{n\ge0}s^{n}\,a_{n}(\Xi).
 $$
 
 **The two coefficients that matter.** $a_{0}$ is the volume times the multiplicity — sixteen, the number of fermion states — and it produces the quartic divergence that is the vacuum energy. $a_{2}$ contains the field-dependent terms, and for a fermion mass matrix linear in $\Xi$ it is where the $\rho^{4}\ln(\rho^{2}/\mu^{2})$ term of the effective potential comes from. So the regulator's two objects are not two computations: they are $a_{0}$ and $a_{2}$ of one expansion.

@@ -12,7 +12,7 @@ It exists for every matrix, and it inverts $A$ between the row space and the col
 
 The general theory is *The Moore–Penrose Inverse in an Involutive Algebra*: the four equations, their uniqueness, the characterisation by the two ideals and the algebraic identities are proved there for an arbitrary algebra with involution, and they are cited here rather than repeated. The matrix case adds three things: the rank factorisation, which gives the inverse in closed form; the singular value form, which gives it entry by entry in a unitary basis; and the numerical analysis, the least-squares reading and the limit formula. The tensor case is *The Moore-Penrose Inverse of a Reduced Biquaternion Tensor*; the biquaternion case, where the inverse of a Hermitian factor drives the polar decomposition, is *The Polar Decomposition of a Biquaternion*.
 
-Throughout, $A\in M_{m\times n}(\mathbb{C})$, $A^{*}=\overline{A}^{\mathsf T}$ is the conjugate transpose, and $I=I_{m}$ or $I_{n}$ according to the side. The rank is $\operatorname{rk}A$. A **projection** is a matrix $\mathsf{P}$ with $\mathsf{P}^{2}=\mathsf{P}=\mathsf{P}^{*}$, that is the orthogonal projection onto its range. The **operator norm** is $\lVert A\rVert_{2}=\max_{\lVert x\rVert=1}\lVert Ax\rVert$ and the **Frobenius norm** is $\langle A\rangle_*=\operatorname{Tr}(A^{*}A)$. On square matrices the conjugate transpose is the involution of the algebra $M_{n}(\mathbb{C})$, and it is the only involution used; on rectangular matrices it maps $M_{m\times n}(\mathbb{C})$ to $M_{n\times m}(\mathbb{C})$ and is read with it.
+Throughout, $A\in M_{m\times n}(\mathbb{C})$, $A^{*}=\overline{A}^{\mathsf T}$ is the conjugate transpose, and $I=I_{m}$ or $I_{n}$ according to the side. The rank is $\operatorname{rk}A$. A **projection** is a matrix $\mathsf{P}$ with $\mathsf{P}^{2}=\mathsf{P}=\mathsf{P}^{*}$, that is the orthogonal projection onto its range. The **operator norm** is $\lVert A\rVert_{2}=\max_{\lVert x\rVert=1}\lVert Ax\rVert$ and the **Frobenius norm** is $\langle A\rangle_*=\operatorname{tr}(A^{*}A)$. On square matrices the conjugate transpose is the involution of the algebra $M_{n}(\mathbb{C})$, and it is the only involution used; on rectangular matrices it maps $M_{m\times n}(\mathbb{C})$ to $M_{n\times m}(\mathbb{C})$ and is read with it.
 
 ## The Four Conditions
 
@@ -36,7 +36,7 @@ $$
 **Corollary (the rank).** The four matrices $A$, $A^{+}$, $AA^{+}$ and $A^{+}A$ have the same rank,
 
 $$
-\operatorname{rk}A^{+}=\operatorname{rk}A=\operatorname{rk}AA^{+}=\operatorname{rk}A^{+}A=\operatorname{Tr}(AA^{+}),
+\operatorname{rk}A^{+}=\operatorname{rk}A=\operatorname{rk}AA^{+}=\operatorname{rk}A^{+}A=\operatorname{tr}(AA^{+}),
 $$
 
 and $\operatorname{rk}A^{+}$ is the number of nonzero singular values of $A$.

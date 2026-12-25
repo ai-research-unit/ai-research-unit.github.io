@@ -40,7 +40,7 @@ so the coordinate column of a $2\times2$ matrix $Y$ is $(y_{11},y_{21},y_{12},y_
 $$
 \mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i\bigl(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3\bigr),
 $$
-where $\sigma_1,\sigma_2,\sigma_3$ are the Pauli matrices; the four units map to $\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3$. The trace is $\operatorname{Tr}A=2Q_t$, and the determinant is $\det A=\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the quaternionic norm. A second element is $\tilde Q_2$, with $B=\mathsf M_2(\tilde Q_2)$. The $4\times4$ matrices $L,R$ are those of the Pauli Representation article, and $\otimes$ is the Kronecker product in the frame order.
+where $\sigma_1,\sigma_2,\sigma_3$ are the Pauli matrices; the four units map to $\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3$. The trace is $\operatorname{tr}A=2Q_t$, and the determinant is $\det A=\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the quaternionic norm. A second element is $\tilde Q_2$, with $B=\mathsf M_2(\tilde Q_2)$. The $4\times4$ matrices $L,R$ are those of the Pauli Representation article, and $\otimes$ is the Kronecker product in the frame order.
 
 ## The One-Sided Operators
 
@@ -67,7 +67,7 @@ The second block is a copy of the first, which is the compression of the Pauli R
 
 **The law.** The composition is $L_A L_C=L_{AC}$, and the map $A\mapsto L_A$ is injective. The left copy is the four-dimensional subalgebra $\mathbb{B}_L=\{\mathrm I_2\otimes A\}$.
 
-**The invariants.** The rank is $2\operatorname{rank}A$, because the matrix is two copies of $A$. The trace is $2\operatorname{Tr}A=4Q_t$, and the determinant is $(\det A)^2=\langle\tilde Q\rangle_{\natural}^2$.
+**The invariants.** The rank is $2\operatorname{rank}A$, because the matrix is two copies of $A$. The trace is $2\operatorname{tr}A=4Q_t$, and the determinant is $(\det A)^2=\langle\tilde Q\rangle_{\natural}^2$.
 
 ### The Right Operator
 
@@ -90,7 +90,7 @@ The transpose is the price of the column-major frame: the block matrix records $
 
 **The law.** The composition is anti-multiplicative, $R_B R_D=R_{DB}$, and the map $B\mapsto R_B$ is injective. The right copy is the four-dimensional subalgebra $\mathbb{B}_R=\{B^{\mathsf T}\otimes\mathrm I_2\}$.
 
-**The invariants.** The rank is $2\operatorname{rank}B$. The trace is $2\operatorname{Tr}B=4P_t$, and the determinant is $(\det B)^2=\langle\tilde Q_2\rangle_{\natural}^2$.
+**The invariants.** The rank is $2\operatorname{rank}B$. The trace is $2\operatorname{tr}B=4P_t$, and the determinant is $(\det B)^2=\langle\tilde Q_2\rangle_{\natural}^2$.
 
 ### The Two Copies
 
@@ -264,11 +264,11 @@ The $4\times4$ matrix and the $2\times2$ pair have the same rank.
 
 **The invariants.** The trace and the determinant of the pair are
 $$
-\operatorname{Tr}L_AR_B=4Q_tP_t,\qquad
+\operatorname{tr}L_AR_B=4Q_tP_t,\qquad
 \det L_AR_B=\langle\tilde Q\rangle_{\natural}^2\langle\tilde Q_2\rangle_{\natural}^2.
 $$
 
-*Proof.* The $4\times4$ matrix is $B^{\mathsf T}\otimes A$. The trace of a Kronecker product is the product of the traces, and $\operatorname{Tr}A=2Q_t$, $\operatorname{Tr}B=2P_t$. The determinant of a Kronecker product is $\det(B^{\mathsf T})^2\det(A)^2=(\det B)^2(\det A)^2$, and the determinants are the norms.
+*Proof.* The $4\times4$ matrix is $B^{\mathsf T}\otimes A$. The trace of a Kronecker product is the product of the traces, and $\operatorname{tr}A=2Q_t$, $\operatorname{tr}B=2P_t$. The determinant of a Kronecker product is $\det(B^{\mathsf T})^2\det(A)^2=(\det B)^2(\det A)^2$, and the determinants are the norms.
 
 **The inverse.** If $A$ and $B$ are invertible, the inverse is $(L_AR_B)^{-1}=L_{A^{-1}}R_{B^{-1}}$. If one of them is singular, the rank is at most two and the operator is not invertible.
 
@@ -459,7 +459,7 @@ In one line: one matrix per side, a pair for the product, four pairs for the gen
 | $\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$ | the quaternionic norm, $\det A$ |
 | $L_{e_\mu}R_{e_\nu}$ | the sixteen basis products |
 | $[Q],[P]$ | the coefficient columns $(Q_t,Q_x,Q_y,Q_z)^{\mathsf T}$ and $(P_t,P_x,P_y,P_z)^{\mathsf T}$ |
-| $c(M)$ | the coefficient matrix, $c_{\mu\nu}=\frac14\operatorname{Tr}((L_{e_\mu}R_{e_\nu})^{\dagger}M)$ |
+| $c(M)$ | the coefficient matrix, $c_{\mu\nu}=\frac14\operatorname{tr}((L_{e_\mu}R_{e_\nu})^{\dagger}M)$ |
 | $\ell(M)=\operatorname{rank}c(M)$ | the length, the least number of pairs summing to $M$ |
 | $\operatorname{rank}$ | the matrix rank |
 | $PGL_2(\mathbb{C})$ | the inner automorphism group |

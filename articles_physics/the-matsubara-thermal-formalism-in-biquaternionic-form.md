@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The **Matsubara formalism** is the Euclidean formulation of quantum field theory at finite temperature. The thermal partition function $Z=\mathrm{Tr}\,\exp(-\beta H)$ is written as a functional integral over fields living on a Euclidean space whose time direction is compactified to a circle of circumference $\beta$ in the time coordinate $t'=r'_t$, with $\beta=\frac{1}{2\pi T}$; the Fourier modes on that circle are the **Matsubara frequencies**, and the propagator becomes a discrete sum over them rather than a continuous integral. It is the standard machinery of thermal field theory, and it is the analytic continuation of the real-time formalisms.
+The **Matsubara formalism** is the Euclidean formulation of quantum field theory at finite temperature. The thermal partition function $Z=\mathrm{tr}\,\exp(-\beta H)$ is written as a functional integral over fields living on a Euclidean space whose time direction is compactified to a circle of circumference $\beta$ in the time coordinate $t'=r'_t$, with $\beta=\frac{1}{2\pi T}$; the Fourier modes on that circle are the **Matsubara frequencies**, and the propagator becomes a discrete sum over them rather than a continuous integral. It is the standard machinery of thermal field theory, and it is the analytic continuation of the real-time formalisms.
 
 This article asks what the biquaternion algebra $\mathbb{B}$ contributes. The answer is one structural identification and a set of transcriptions, stated at the outset.
 
@@ -64,7 +64,7 @@ t' \sim  t'+i\beta ,
 \qquad
 \beta=\frac{1}{2\pi T},
 $$
-so the configuration manifold is $S^1_{\beta}\times\mathbb{R}^3$ with the circle of circumference $\beta$ drawn in the imaginary material direction; write $\tau$ for the real parameter along the circle. The compactification is the statement of thermal equilibrium: the partition function $Z=\mathrm{Tr}\,\exp(-\beta H)$ is the functional integral on that manifold, with the circle's circumference playing the role of the inverse temperature. This is standard (Matsubara 1955; Fetter–Walecka; Kapusta–Gale) and is transcribed.
+so the configuration manifold is $S^1_{\beta}\times\mathbb{R}^3$ with the circle of circumference $\beta$ drawn in the imaginary material direction; write $\tau$ for the real parameter along the circle. The compactification is the statement of thermal equilibrium: the partition function $Z=\mathrm{tr}\,\exp(-\beta H)$ is the functional integral on that manifold, with the circle's circumference playing the role of the inverse temperature. This is standard (Matsubara 1955; Fetter–Walecka; Kapusta–Gale) and is transcribed.
 
 **Periodicity and statistics.** The fields on the circle must be single-valued up to the statistics sign. The KMS boundary relation for a thermal two-point function,
 $$
@@ -124,13 +124,13 @@ The partition function is the Gaussian integral of the thermal theory, and its l
 
 **The functional integral.** Under the complexification and the compactification, the thermal partition function is
 $$
-Z(\beta) = \mathrm{Tr}\,\exp(-\beta H) = \int_{\text{periodic}}\mathcal{D}\tilde{Ξ}\;\exp(-S_E[\tilde{Ξ}]),
+Z(\beta) = \mathrm{tr}\,\exp(-\beta H) = \int_{\text{periodic}}\mathcal{D}\tilde{Ξ}\;\exp(-S_E[\tilde{Ξ}]),
 $$
 the integral taken over field configurations obeying the periodicity appropriate to the grading, on $S^1_{\beta}\times\mathbb{R}^3$. This is the Euclidean functional integral of the previous articles with the time direction compactified, and everything said there about the module, the central quadratic operator, and the Gaussian determinant applies verbatim; only the mode set changes from $\int dp_0$ to $(1/\beta)\sum_n$.
 
 **One-loop free energy.** For the free biquaternion scalar the Euclidean action is quadratic with operator $\mathcal{M}_E$, and the Gaussian integral gives
 $$
-\log Z(\beta) = -\frac12\,\mathrm{Tr}\log\mathcal{M}_E
+\log Z(\beta) = -\frac12\,\mathrm{tr}\log\mathcal{M}_E
 = -\frac{1}{2}\sum_{n}\sum_{\vec p}\sum_{j}\log\big(\omega_n^2+\vec p^2+m^2\big)
 = -\beta\,F(\beta),
 $$
@@ -233,7 +233,7 @@ The interaction theory is the vacuum perturbation theory with the discrete sums 
 - The Euclidean mass-shell operator is the Hermitian form of the material wave biquaternion, $\mathcal{M}_E=\langle\tilde P_{\Phi,E},\tilde P_{\Phi,E}\rangle_{*}+m^2=k_{\mathrm{eu}}^2+m^2$ with $\tilde P_{\Phi,E}=i\omega_n e_t+\vec p_\Phi\in\mathbb{B}_{\Phi}$, central and positive, with no real pole; the norm $\langle\tilde P_{\Phi,E}\rangle_{\natural}=-\omega_n^2+\vec p_\Phi^2$ is indefinite; the Lorentzian mass shell maps to complex momentum.
 - The thermal correlator's positivity is the Bochner theorem at the central root, $\rho=i$, the root of the kernel $\exp(i\theta_{\mathrm{mat}})$.
 - The two frequency sets are the two grading classes' Fourier spectra; the periodic/antiperiodic split is the even/odd split.
-- The free energy carries the multiplicity of the module trace; the one-loop free energy is $\log Z=-\tfrac12\mathrm{Tr}\log\mathcal{M}_E$.
+- The free energy carries the multiplicity of the module trace; the one-loop free energy is $\log Z=-\tfrac12\mathrm{tr}\log\mathcal{M}_E$.
 
 **Standard, and transcribed.**
 - The Wick rotation (quoted above as the standard route, not used in the body) and the compactification of the time direction; the Matsubara frequencies; the contour evaluation of the sums and the thermal factors; the occupation numbers; the finite-temperature Feynman rules; the zero mode and the high-temperature expansion; the Gibbs state and its modular Hamiltonian.
@@ -293,8 +293,8 @@ were checked numerically ($0.4463328$ and $0.3314319$ against $0.4463329$ and $0
 | $\mathcal{M}_E=\langle\tilde P_{\Phi,E},\tilde P_{\Phi,E}\rangle_{*}+m^2=k_{\mathrm{eu}}^2+m^2$ | Euclidean mass-shell operator (Hermitian form of the material element) |
 | $D_E=1/(k_{\mathrm{eu}}^2+m^2)$ | Euclidean (thermal) propagator |
 | $(1/\beta)\sum_n$ | Matsubara sum replacing $\int dp_0/2\pi$ |
-| $Z=\mathrm{Tr}\,\exp(-\beta H)=\int_{\text{per}}\mathcal{D}\tilde{Ξ}\,\exp(-S_E)$ | Thermal partition function |
-| $\log Z=-\beta F=-\tfrac12\mathrm{Tr}\log\mathcal{M}_E$ | Free energy (one loop) |
+| $Z=\mathrm{tr}\,\exp(-\beta H)=\int_{\text{per}}\mathcal{D}\tilde{Ξ}\,\exp(-S_E)$ | Thermal partition function |
+| $\log Z=-\beta F=-\tfrac12\mathrm{tr}\log\mathcal{M}_E$ | Free energy (one loop) |
 | $n_{\mathrm B}=1/(\exp(\beta E)-1)$, $n_{\mathrm F}=1/(\exp(\beta E)+1)$ | Bose / Fermi occupation numbers |
 
 ## Further Reading

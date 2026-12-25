@@ -57,7 +57,7 @@ in the corpus's original Planck units. The energy scales as $v/g$: it is set by 
 **What it does not do.** It does not change any fermion number, because the model has no spin-half fields, no baryon-number current and no lepton-number current. The anomaly equation
 
 $$
-\partial_{\imath} j_{\mathrm{B},\imath}\propto N_f\,g^2\operatorname{Tr}(F\widetilde F)
+\partial_{\imath} j_{\mathrm{B},\imath}\propto N_f\,g^2\operatorname{tr}(F\widetilde F)
 $$
 
 belongs to the parent with chiral fermions and its right side multiplies a current that does not exist here. Setting $N_f=0$ is the statement of this category: the topological change is present, the fermionic consequence is absent.

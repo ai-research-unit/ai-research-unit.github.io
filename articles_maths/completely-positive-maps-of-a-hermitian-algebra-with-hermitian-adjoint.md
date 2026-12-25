@@ -69,7 +69,7 @@ of minimal length $R = \operatorname{rank}C_{\Lambda}$, and $\Lambda$ is unital 
 
 ## Channels with a Clifford Structure
 
-**Definition.** A **Clifford channel** of the algebra is a completely positive, trace-preserving map $\Lambda$ with respect to the trace form $T(x,y) = \operatorname{Tr}(m_{xy})$ of *The Blade Form and the Hermitian Structure with Hermitian Adjoint*.
+**Definition.** A **Clifford channel** of the algebra is a completely positive, trace-preserving map $\Lambda$ with respect to the trace form $T(x,y) = \operatorname{tr}(m_{xy})$ of *The Blade Form and the Hermitian Structure with Hermitian Adjoint*.
 
 **Proposition.** The two-sided operator $\mathrm{Sd}_x$ preserves the trace functional $\mathrm{Sc}$ exactly when $x \in U$:
 
@@ -79,7 +79,7 @@ $$
 
 **Proof.** By cyclicity of the scalar part, $\mathrm{Sc}(xyx^{\dagger}) = \mathrm{Sc}(y\,x^{\dagger}x)$, so the condition is $\mathrm{Sc}\bigl(y\,(x^{\dagger}x)\bigr) = \mathrm{Sc}(y)$ for all $y$. Since $x^{\dagger}x = 1$ for $x \in U$ this is satisfied, and conversely the trace form $T(y,z) = 2^{n}\mathrm{Sc}(yz)$ of *The Blade Form and the Hermitian Structure with Hermitian Adjoint* is non-degenerate, so the vanishing of $\mathrm{Sc}\bigl(y(x^{\dagger}x-1)\bigr)$ for all $y$ forces $x^{\dagger}x = 1$.
 
-**Corollary.** A two-sided operator is trace-preserving exactly when it is unital, and then it is the unitary channel $\mathrm{Ad}_x$; the trace form is invariant under the automorphisms $\mathrm{Ad}_x$, $x \in U$, because $T(xyx^{-1}, xzx^{-1}) = \operatorname{Tr}(m_ym_z) = T(y,z)$ by cyclicity of the trace.
+**Corollary.** A two-sided operator is trace-preserving exactly when it is unital, and then it is the unitary channel $\mathrm{Ad}_x$; the trace form is invariant under the automorphisms $\mathrm{Ad}_x$, $x \in U$, because $T(xyx^{-1}, xzx^{-1}) = \operatorname{tr}(m_ym_z) = T(y,z)$ by cyclicity of the trace.
 
 **Remark.** The statement is the trace-preservation condition, and it is the same as the unitarity condition because the trace and the involution are compatible when the involution is positive. The channels of the algebra are thus the completely positive maps whose Kraus operators have $\sum_rx_rx_r^{\dagger} = \sum_rx_r^{\dagger}x_r = 1$; the unitary slice is the group of invertible channels, and the non-invertible ones have Kraus rank larger than one.
 
@@ -123,7 +123,7 @@ When the dagger is a positive involution, the Clifford algebra is a finite-dimen
 | $C_{\Lambda}$ | Choi matrix, $\sum_{ij}E_{ij}\otimes\Lambda(E_{ij})$ |
 | $U$ | Unitary slice, group of unitary channels |
 | $U/Z(U)$ | Group of inner automorphisms |
-| $T(x,y) = \operatorname{Tr}(m_{xy})$ | Trace form, defining trace-preserving channels |
+| $T(x,y) = \operatorname{tr}(m_{xy})$ | Trace form, defining trace-preserving channels |
 | $\mathbb{B}\cong M_2(\mathbb{C})$ | The biquaternion instance, of dimension $d=2$ |
 | $r\le d^{2}=4$ | The bound on the Kraus length in the biquaternion instance |
 

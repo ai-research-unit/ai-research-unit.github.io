@@ -53,7 +53,7 @@ The Maxwell fixing parameter has no Proca analogue: there the longitudinal coeff
 
 The saddle is the classical field, and it splits with the operator: $P\tilde A_{\mathrm{cl},\Phi}=-\tilde J_\Phi$ implies $\tilde A_{\mathrm{cl},\Phi}=-\frac{P_T\tilde J_\Phi}{\Box_\Phi-4\pi^2\nu_m^2}+\frac{P_L\tilde J_\Phi}{4\pi^2\nu_m^2}$ — the transverse part propagates, the longitudinal part does not, its operator being a constant, so a gradient source produces an unsuppressed classical field with no wave equation in it.
 
-The one-loop term is $\Gamma_{\mathrm{1\,loop}}=\frac12\mathrm{Tr}\log P=3\cdot\frac12\mathrm{Tr}\log(\Box_\Phi-4\pi^2\nu_m^2)+\frac12\mathrm{Tr}\log(-4\pi^2\nu_m^2)$, the last term field-free: the one-loop effective action of the free Proca field is exactly three times a free scalar's, and the ghost adds a constant.
+The one-loop term is $\Gamma_{\mathrm{1\,loop}}=\frac12\mathrm{tr}\log P=3\cdot\frac12\mathrm{tr}\log(\Box_\Phi-4\pi^2\nu_m^2)+\frac12\mathrm{tr}\log(-4\pi^2\nu_m^2)$, the last term field-free: the one-loop effective action of the free Proca field is exactly three times a free scalar's, and the ghost adds a constant.
 
 The saddle's divergence is fixed by the source and not the equation: applying $D$ to $P\tilde A_{\mathrm{cl},\Phi}=-\tilde J_\Phi$ kills the first two terms and gives $-4\pi^2\nu_m^2D\tilde A_{\mathrm{cl},\Phi}=D\tilde J_\Phi$, so the Lorenz condition holds exactly when the source is conserved — the constraint is neither imposed nor lost but a relation between saddle and source.
 

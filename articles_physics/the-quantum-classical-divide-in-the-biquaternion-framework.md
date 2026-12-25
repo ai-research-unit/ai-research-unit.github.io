@@ -17,7 +17,7 @@ The answer to the second part is a qualified **not yet**. The framework expresse
 
 The article is organized as follows. *The Operational Criterion* presents the criterion in the paper's own terms. *The Criterion in the Biquaternion Language* gives it in the framework's language: idempotent/$*$-unitary on the two partitions. *The Four Subsets Mapped to the Framework* maps the paper's four subsets (I, IIa, IIb, III) to the framework's algebra. *Fundamental versus Derived* discusses the distinction that the framework suggests but the operational criterion does not require. *What the Framework Adds, and What Remains Open* states what is added and what is open. The *Summary* closes.
 
-The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with the Hermitian subspace $\mathbb{B}_{\Psi}$ and the anti-Hermitian subspace $\mathbb{B}_{\Phi}$. The quaternion units are $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, and $i$ is the scalar imaginary. The trace of the matrix image of an element of $\mathbb{B}_{\Psi}$ is twice its scalar part: $2\,\mathrm{Sc}(\tilde Q)$. Two-qubit states live in $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, with the tensor-product trace $\mathrm{Tr}\bigl(\mathsf M_2(x)\otimes\mathsf M_2(y)\bigr) = \mathrm{Tr}_\mathbb{B}\mathsf M_2(x)\cdot\mathrm{Tr}_\mathbb{B}\mathsf M_2(y)$.
+The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with the Hermitian subspace $\mathbb{B}_{\Psi}$ and the anti-Hermitian subspace $\mathbb{B}_{\Phi}$. The quaternion units are $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, and $i$ is the scalar imaginary. The trace of the matrix image of an element of $\mathbb{B}_{\Psi}$ is twice its scalar part: $2\,\mathrm{Sc}(\tilde Q)$. Two-qubit states live in $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, with the tensor-product trace $\mathrm{tr}\bigl(\mathsf M_2(x)\otimes\mathsf M_2(y)\bigr) = \mathrm{tr}_\mathbb{B}\mathsf M_2(x)\cdot\mathrm{tr}_\mathbb{B}\mathsf M_2(y)$.
 
 ## The Operational Criterion
 
@@ -79,7 +79,7 @@ In the companion articles, this dichotomy is presented as a *structural* feature
 **Quantum entanglement: two idempotents.** A bipartite state $\tilde{Ϛ}_{\Psi}$ on $\mathbb{B}\otimes\mathbb{B}$ undergoes two projective measurements, one on each partition. The joint probability of outcomes $i,j$ is
 
 $$
-p(i,j) = \mathrm{Tr}\!\left(\bigl(\tilde\Pi_{\mathrm{id},A}^{(i)}\otimes \tilde\Pi_{\mathrm{id},B}^{(j)}\bigr)\circ \tilde{Ϛ}_{\Psi}\right),
+p(i,j) = \mathrm{tr}\!\left(\bigl(\tilde\Pi_{\mathrm{id},A}^{(i)}\otimes \tilde\Pi_{\mathrm{id},B}^{(j)}\bigr)\circ \tilde{Ϛ}_{\Psi}\right),
 $$
 
 where $\tilde\Pi_{\mathrm{id},A}^{(i)}$ and $\tilde\Pi_{\mathrm{id},B}^{(j)}$ are the idempotents corresponding to the measurement outcomes. The joint distribution is the normalised Hermitian form of the state with a **product of two idempotents**, read as the Hermitian pairing. The pattern is exactly the one used in [Operator Correlation Bounds and the Bell Inequality](operator-correlation-bounds-and-the-bell-inequality.html), question 4: the Born rule applied twice, with the joint probability being the tensor-product Hermitian form of the state with the joint idempotent, read as the Hermitian pairing. The result is a **statistical correlation** between the two outcomes.
@@ -87,13 +87,13 @@ where $\tilde\Pi_{\mathrm{id},A}^{(i)}$ and $\tilde\Pi_{\mathrm{id},B}^{(j)}$ ar
 **Classical non-separability: one idempotent, one $*$-unitary.** A bipartite state $\tilde{Ϛ}_{\Psi}$ on $\mathbb{B}\otimes\mathbb{B}$ undergoes one $*$-unitary filtering operation on partition $A$ and one projective measurement on partition $B$. The conditional probability of outcome $j$ given filter setting $k$ is
 
 $$
-p(j\mid k) = \mathrm{Tr}\!\left(\bigl(e_t\otimes \tilde\Pi_{\mathrm{id},B}^{(j)}\bigr)\circ\bigl(\tilde Q_A^{(k)}\otimes e_t\bigr)\circ \tilde{Ϛ}_{\Psi}\circ\bigl(\tilde Q_A^{(k){}^{*}}\otimes e_t\bigr)\right),
+p(j\mid k) = \mathrm{tr}\!\left(\bigl(e_t\otimes \tilde\Pi_{\mathrm{id},B}^{(j)}\bigr)\circ\bigl(\tilde Q_A^{(k)}\otimes e_t\bigr)\circ \tilde{Ϛ}_{\Psi}\circ\bigl(\tilde Q_A^{(k){}^{*}}\otimes e_t\bigr)\right),
 $$
 
 using the cyclicity of the trace. This is a **single pairing formula**, preceded by a $*$-unitary conjugation. For the classical non-separable states of interest — those in which the excitation is not attached to either partition — the trace over partition $A$ collapses, because $\tilde Q_A^{(k)}$ acts only on $A$ and the trace is cyclic:
 
 $$
-p(j\mid k) = \mathrm{Tr}_{\mathbb{B}}\!\left(\tilde\Pi_{\mathrm{id},B}^{(j)}\,\tilde{Ϛ}_{\Psi,B}\right), \qquad \tilde{Ϛ}_{\Psi,B} = \mathrm{Tr}_A \tilde{Ϛ}_{\Psi}.
+p(j\mid k) = \mathrm{tr}_{\mathbb{B}}\!\left(\tilde\Pi_{\mathrm{id},B}^{(j)}\,\tilde{Ϛ}_{\Psi,B}\right), \qquad \tilde{Ϛ}_{\Psi,B} = \mathrm{tr}_A \tilde{Ϛ}_{\Psi}.
 $$
 
 The conditional probability is therefore **independent of the filter setting** $k$, and it equals $1$ only when the reduced state $\tilde{Ϛ}_{\Psi,B}$ is pure — which makes $\tilde{Ϛ}_{\Psi}$ separable. The general formula above gives the conditional probability for any state and any pair of operations, but it does not by itself reproduce the deterministic filter-outcome correlation of the classical configuration: that correlation is a feature of the one-idempotent-one-$*$-unitary setup itself, not a consequence of this pairing formula.
@@ -233,8 +233,8 @@ The paper and the framework are complementary. The paper tells us what to look f
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\tilde\Pi_{\mathrm{id},A}^{(i)}, \tilde\Pi_{\mathrm{id},B}^{(j)}$ | Idempotents on partitions $A,B$ (measurements) |
 | $\tilde Q_A^{(k)}$ | $*$-Unitary on partition $A$ (filter, sorter, basis choice) |
-| $p(i,j) = \operatorname{Tr}((\tilde\Pi_{\mathrm{id},A}^{(i)}\otimes \tilde\Pi_{\mathrm{id},B}^{(j)})\circ \tilde{Ϛ}_{\Psi})$ | Joint probability, quantum case (trace reading at normalisation) |
-| $p(j\mid k) = \mathrm{Tr}((e_t\otimes \tilde\Pi_{\mathrm{id},B}^{(j)})\circ(\tilde Q_A^{(k)}\otimes e_t)\circ \tilde{Ϛ}_{\Psi}\circ(\tilde Q_A^{(k){}^{*}}\otimes e_t))$ | Conditional probability, classical case |
+| $p(i,j) = \operatorname{tr}((\tilde\Pi_{\mathrm{id},A}^{(i)}\otimes \tilde\Pi_{\mathrm{id},B}^{(j)})\circ \tilde{Ϛ}_{\Psi})$ | Joint probability, quantum case (trace reading at normalisation) |
+| $p(j\mid k) = \mathrm{tr}((e_t\otimes \tilde\Pi_{\mathrm{id},B}^{(j)})\circ(\tilde Q_A^{(k)}\otimes e_t)\circ \tilde{Ϛ}_{\Psi}\circ(\tilde Q_A^{(k){}^{*}}\otimes e_t))$ | Conditional probability, classical case |
 | $\tilde\Pi_{\mathrm{id},A} \otimes \tilde\Pi_{\mathrm{id},B}$ | Quantum: two idempotents, statistical correlation |
 | $\tilde Q_A \otimes \tilde\Pi_{\mathrm{id},B}$ | Classical: one idempotent, one $*$-unitary |
 | $W_{ij} = \langle E_i^* E_j\rangle$ | Coherence matrix (derived element) |

@@ -114,7 +114,7 @@ The claims of this section are checked numerically on the slice. On a hundred ra
 ### The Trace as Twice the Time
 
 $$
-\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t .
+\operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t .
 $$
 
 On the Hermitian slice this is twice the time coordinate. The trace is therefore the one linear datum of the model, and its factor of two is not a normalisation: it comes with $\mathsf{M}_2(e_t)=I_2$ and cannot be divided out without changing the map. On the four-component carrier representation, which is the congruence action of *The Two Actions of One Group: Adjoint and Congruence*, the corresponding trace is twice the trace here, and a reader comparing the two must keep the factor.
@@ -157,7 +157,7 @@ $$
 \eta_{\pm}=Q_t\pm iB,
 $$
 
-and they are the subject of *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined*, §*The Two Eigenvalues Are the Two Weyl Weights*. The model does not only display them; it displays the eigenlines, because an eigenvector of $\mathsf{M}_2(\tilde Q)$ is a spinor and the eigenline is a point of the projective line. That is the one place where the matrix model shows more than the four scalar data of $\operatorname{Tr}$ and $\det$.
+and they are the subject of *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined*, §*The Two Eigenvalues Are the Two Weyl Weights*. The model does not only display them; it displays the eigenlines, because an eigenvector of $\mathsf{M}_2(\tilde Q)$ is a spinor and the eigenline is a point of the projective line. That is the one place where the matrix model shows more than the four scalar data of $\operatorname{tr}$ and $\det$.
 
 ## The Images of the Two Walls
 

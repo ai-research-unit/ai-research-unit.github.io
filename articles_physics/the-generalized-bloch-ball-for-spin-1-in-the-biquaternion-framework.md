@@ -21,7 +21,7 @@ The article is organised as follows. The next section fixes the qubit result as 
 
 Throughout, the geometric formulae measure the spin in units of $\frac{1}{2\pi}$, so that the spin-$1$ matrices have eigenvalues $+1,0,-1$; the factor $\frac{1}{2\pi}$ multiplies every matrix element.
 
-**Relation to Quantum Physics.** The tensor-square conventions — the algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, its scalar part, the partial scalar parts and the reduction (partial trace), the singlet idempotent, and the normalisation $4\,\mathrm{Sc}=\mathrm{Tr}_{2Q}$ — are those of the mathematics corpus ([Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html), [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html)). This article does not redefine the composition or the reduction; it applies them to the symmetric face that carries spin $1$. The single-factor state, observable and Born weight are those of [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) and are used unchanged in the operational core of this category; the three-level boundary is the one recorded in [The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra](the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html).
+**Relation to Quantum Physics.** The tensor-square conventions — the algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, its scalar part, the partial scalar parts and the reduction (partial trace), the singlet idempotent, and the normalisation $4\,\mathrm{Sc}=\mathrm{tr}_{2Q}$ — are those of the mathematics corpus ([Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html), [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html)). This article does not redefine the composition or the reduction; it applies them to the symmetric face that carries spin $1$. The single-factor state, observable and Born weight are those of [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) and are used unchanged in the operational core of this category; the three-level boundary is the one recorded in [The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra](the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html).
 
 ## The Qubit Bloch Ball as the Reference Point
 
@@ -78,10 +78,10 @@ which is the total spin operator of the two-spin problem. On the three-dimension
 A state of spin $1$ is a positive, unit-trace element of the symmetric sector. In the two-qubit language,
 
 $$
-\tilde{Ϛ}_{\Psi}\ge0,\qquad \mathrm{Tr}_{2Q}(\tilde{Ϛ}_{\Psi})=1,\qquad \tilde\Pi_{\mathrm{id,singlet}}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id,singlet}}=0 ,
+\tilde{Ϛ}_{\Psi}\ge0,\qquad \mathrm{tr}_{2Q}(\tilde{Ϛ}_{\Psi})=1,\qquad \tilde\Pi_{\mathrm{id,singlet}}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id,singlet}}=0 ,
 $$
 
-where $\mathrm{Tr}_{2Q}=4\,\mathrm{Sc}$ is the trace on $\mathbb{B}\otimes\mathbb{B}$ and $\tilde\Pi_{\mathrm{id,singlet}}=\tfrac14(e_t\otimes e_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\otimes \vec e_{\imath})$ is the singlet idempotent of the mathematics registers articles. The last condition says that the support of $\tilde{Ϛ}_{\Psi}$ lies in the symmetric subspace; the spin-$1$ state space is therefore **the face of the two-qubit state space orthogonal to the singlet (antisymmetric) idempotent**. This is the precise sense in which spin-$1$ states are two-qubit states with no singlet component.
+where $\mathrm{tr}_{2Q}=4\,\mathrm{Sc}$ is the trace on $\mathbb{B}\otimes\mathbb{B}$ and $\tilde\Pi_{\mathrm{id,singlet}}=\tfrac14(e_t\otimes e_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\otimes \vec e_{\imath})$ is the singlet idempotent of the mathematics registers articles. The last condition says that the support of $\tilde{Ϛ}_{\Psi}$ lies in the symmetric subspace; the spin-$1$ state space is therefore **the face of the two-qubit state space orthogonal to the singlet (antisymmetric) idempotent**. This is the precise sense in which spin-$1$ states are two-qubit states with no singlet component.
 
 For the geometry it is convenient to work in the three-dimensional matrix realisation that $\mathsf{M}_2\otimes\mathsf{M}_2$ provides on the symmetric sector. There the states are the $3\times3$ Hermitian, positive, unit-trace matrices. The framework's Born rule reduces on the sector to $\mathrm{tr}(\rho P)$ for the projector $P$ of a pure state, and observables are the Hermitian $3\times3$ matrices obtained from the symmetric elements of $\mathbb{B}\otimes\mathbb{B}$.
 
@@ -101,7 +101,7 @@ which is the realisation used from here on; their matrix elements follow from th
 
 ### Bloch coordinates and the two invariants
 
-A Hermitian unit-trace $3\times3$ matrix can be written in the Gell-Mann basis $\digamma_{\mathrm{gmn}}{}_1,\dots,\digamma_{\mathrm{gmn}}{}_8$ (traceless, Hermitian, $\mathrm{Tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$) as
+A Hermitian unit-trace $3\times3$ matrix can be written in the Gell-Mann basis $\digamma_{\mathrm{gmn}}{}_1,\dots,\digamma_{\mathrm{gmn}}{}_8$ (traceless, Hermitian, $\mathrm{tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$) as
 
 $$
 \rho=\tfrac{1}{3}I_3+\frac{1}{\sqrt3}\,b_a\digamma_{\mathrm{gmn},a},\qquad \vec b=(b_1,\dots,b_8)\in\mathbb{R}^8 ,
@@ -112,20 +112,20 @@ the **generalized Bloch vector** being $b_a=\tfrac{3\sqrt3}{2}\mathrm{tr}(\rho\d
 Two invariants determine the spectrum of $\rho$, namely
 
 $$
-\mathrm{Tr}(\rho^2)=\tfrac{1}{3}\left(1+2|\vec b|^2\right),\qquad \det\rho ,
+\mathrm{tr}(\rho^2)=\tfrac{1}{3}\left(1+2|\vec b|^2\right),\qquad \det\rho ,
 $$
 
 through the characteristic equation
 
 $$
-\eta^3-\eta^2+\tfrac{1}{2}\left(1-\mathrm{Tr}(\rho^2)\right)\eta-\det\rho=0 ,
+\eta^3-\eta^2+\tfrac{1}{2}\left(1-\mathrm{tr}(\rho^2)\right)\eta-\det\rho=0 ,
 $$
 
-in which the coefficients use $\mathrm{Tr}\rho=1$. Since the trace is positive, the boundary of positivity is reached when an eigenvalue vanishes, that is, when $\det\rho=0$; and $\mathrm{Tr}(\rho^2)$ fixes the eccentricity of the spectrum about the maximally mixed value $\tfrac13$.
+in which the coefficients use $\mathrm{tr}\rho=1$. Since the trace is positive, the boundary of positivity is reached when an eigenvalue vanishes, that is, when $\det\rho=0$; and $\mathrm{tr}(\rho^2)$ fixes the eccentricity of the spectrum about the maximally mixed value $\tfrac13$.
 
 ### The necessary condition and the cubic boundary
 
-The spectrum of a positive unit-trace element satisfies $\mathrm{Tr}(\rho^2)\le1$, with equality exactly for the pure states, because $\rho^2\le\rho$ for $0\le\rho\le I$ and the trace is $1$. Hence
+The spectrum of a positive unit-trace element satisfies $\mathrm{tr}(\rho^2)\le1$, with equality exactly for the pure states, because $\rho^2\le\rho$ for $0\le\rho\le I$ and the trace is $1$. Hence
 
 $$
 |\vec b|^2\le1 ,
@@ -139,7 +139,7 @@ $$
 \boxed{\;|\vec b|\le1\qquad\text{and}\qquad \det\rho\ge0\;}.
 $$
 
-*Proof.* Positivity is equivalent to the non-negativity of all three eigenvalues. If $|\vec b|\le1$ then $\mathrm{Tr}(\rho^2)\le1$. Suppose an eigenvalue $\eta_1<0$; then $\det\rho\ge0$ forces $\eta_2\eta_3\le0$, and since $\eta_1\le\eta_2\le\eta_3$ and $\eta_1<0$ the only possibility is $\eta_2\le0$, whence $\eta_3=1-\eta_1-\eta_2\ge1$ and $\mathrm{Tr}(\rho^2)\ge\eta_3^2>1$, contradicting $|\vec b|\le1$. Thus $\det\rho\ge0$ together with $|\vec b|\le1$ forces $\eta_1\ge0$. The converse is immediate.
+*Proof.* Positivity is equivalent to the non-negativity of all three eigenvalues. If $|\vec b|\le1$ then $\mathrm{tr}(\rho^2)\le1$. Suppose an eigenvalue $\eta_1<0$; then $\det\rho\ge0$ forces $\eta_2\eta_3\le0$, and since $\eta_1\le\eta_2\le\eta_3$ and $\eta_1<0$ the only possibility is $\eta_2\le0$, whence $\eta_3=1-\eta_1-\eta_2\ge1$ and $\mathrm{tr}(\rho^2)\ge\eta_3^2>1$, contradicting $|\vec b|\le1$. Thus $\det\rho\ge0$ together with $|\vec b|\le1$ forces $\eta_1\ge0$. The converse is immediate.
 
 The state space is therefore the intersection of the eight-dimensional unit ball with the region $\det\rho\ge0$, whose boundary is the cubic hypersurface $\det\rho=0$. A numerical scan confirms the structure: along the $\digamma_{\mathrm{gmn}}{}_8$ axis the boundary is at $|\vec b|=\tfrac12$ exactly, and the states with $|\vec b|>1$ are excluded everywhere.
 
@@ -171,10 +171,10 @@ The unit ball is the smallest ball containing the state space. The natural gener
 
 **Proposition.** *Every Hermitian unit-trace $\rho$ with $|\vec b|\le\tfrac12$ is a state, and the radius $\tfrac12$ is sharp.*
 
-*Proof.* Write $\rho=\tfrac13 I+T$ with $T=\frac{1}{\sqrt3}b_a\digamma_{\mathrm{gmn},a}$ traceless Hermitian, so that $\mathrm{Tr}(T^2)=\tfrac23|\vec b|^2$. Let the eigenvalues of $T$ be $\mu_1,\mu_2,\mu_3$; they sum to zero, and their largest value is bounded by
+*Proof.* Write $\rho=\tfrac13 I+T$ with $T=\frac{1}{\sqrt3}b_a\digamma_{\mathrm{gmn},a}$ traceless Hermitian, so that $\mathrm{tr}(T^2)=\tfrac23|\vec b|^2$. Let the eigenvalues of $T$ be $\mu_1,\mu_2,\mu_3$; they sum to zero, and their largest value is bounded by
 
 $$
-\mu_{\max}\le\sqrt{\tfrac{2}{3}\,\mathrm{Tr}(T^2)}=\tfrac23|\vec b| ,
+\mu_{\max}\le\sqrt{\tfrac{2}{3}\,\mathrm{tr}(T^2)}=\tfrac23|\vec b| ,
 $$
 
 the bound being attained by the spectrum $(\mu_{\max},-\tfrac12\mu_{\max},-\tfrac12\mu_{\max})$. Hence, for any unit module vector $v$,
@@ -202,7 +202,7 @@ The **generalized Bloch ball** of the spin-$1$ state space is this inscribed bal
 
 ### The pure states form $\mathbb{CP}^2$
 
-The pure states are the unit-trace states of rank one. For a positive unit-trace matrix the purity invariant is $\mathrm{Tr}(\rho^2)=\tfrac13(1+2|\vec b|^2)$, so $|\vec b|=1$ is equivalent to $\mathrm{Tr}(\rho^2)=1$, which for a positive unit-trace matrix is exactly the rank-one condition. Hence, among states,
+The pure states are the unit-trace states of rank one. For a positive unit-trace matrix the purity invariant is $\mathrm{tr}(\rho^2)=\tfrac13(1+2|\vec b|^2)$, so $|\vec b|=1$ is equivalent to $\mathrm{tr}(\rho^2)=1$, which for a positive unit-trace matrix is exactly the rank-one condition. Hence, among states,
 
 $$
 \boxed{\;\rho^2=\rho\iff|\vec b|=1\iff\det\rho=0\ \text{with}\ |\vec b|=1\;}.
@@ -251,7 +251,7 @@ The last description fixes the topology: the coherent states form a two-sphere $
 The spin vector $\vec s=\langle\vec F\rangle$ has $|\vec s|\le1$ for every state. The proof is one line: for any unit vector $\vec u$ the operator $\vec u\cdot\vec F$ has eigenvalues $+1,0,-1$, hence $\vec u\cdot\vec F\le I$ and
 
 $$
-\vec s\cdot\vec u=\mathrm{Tr}\left(\rho\,\vec u\cdot\vec F\right)\le\mathrm{Tr}(\rho)=1 ,
+\vec s\cdot\vec u=\mathrm{tr}\left(\rho\,\vec u\cdot\vec F\right)\le\mathrm{tr}(\rho)=1 ,
 $$
 
 with equality exactly when $\rho$ is supported on the eigenvalue-$+1$ eigenspace of $\vec u\cdot\vec F$, that is, when $\rho=\rho_{\mathrm{coh}}(\vec u)$. Since the map $\rho\mapsto\vec s$ is affine and the state space is convex, its image is convex; it contains the origin (the maximally mixed state) and the whole unit sphere (the coherent states), so it is the closed unit ball $|\vec s|\le1$, and every vector of length less than one is attained by mixing a coherent state with the maximally mixed state.
@@ -297,10 +297,10 @@ The article established the following.
 
 - **Spin-one operators.** The adjoint action on the vector part $\mathbb{B}_V$, $\mathrm{ad}_{\tilde S_{\Psi,k}}(ie_l)=i\,\frac{1}{2\pi}\,\epsilon_{k l\,n_{\mathrm{idx}}}\,ie_{m}$, and the symmetric combination $\tilde F_{\imath}=\tilde S_{\Psi,k}^{(1)}+\tilde S_{\Psi,k}^{(2)}$ of two fundamental factors give the same spin-$1$ operators, with $[F_i,F_j]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,F_{\imath}$ and $\sum_{\imath\in\{x,y,z\}} F_{\imath}^2=2\,\frac{1}{4\pi^{2}}\,I_{3}$.
 - **The state space.** Spin-$1$ states are the positive unit-trace elements of the symmetric sector; in the two-qubit language they are the states whose support lies in the symmetric subspace, $\tilde\Pi_{\mathrm{id,singlet}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id,singlet}}=0$, that is, the face of the two-qubit state space orthogonal to the singlet (antisymmetric) idempotent.
-- **Bloch coordinates.** $\rho=\tfrac13 I_3+\tfrac{1}{\sqrt3}b_a\digamma_{\mathrm{gmn},a}$ with a real eight-vector $\vec b$ normalised so that the pure states have $|\vec b|=1$; the spectrum is determined by $\mathrm{Tr}(\rho^2)=\tfrac13(1+2|\vec b|^2)$ and $\det\rho$ through the characteristic cubic.
+- **Bloch coordinates.** $\rho=\tfrac13 I_3+\tfrac{1}{\sqrt3}b_a\digamma_{\mathrm{gmn},a}$ with a real eight-vector $\vec b$ normalised so that the pure states have $|\vec b|=1$; the spectrum is determined by $\mathrm{tr}(\rho^2)=\tfrac13(1+2|\vec b|^2)$ and $\det\rho$ through the characteristic cubic.
 - **The positivity condition.** $\rho$ is a state if and only if $|\vec b|\le1$ and $\det\rho\ge0$; the unit ball is necessary, the cubic inequality is what cuts it down, and positivity is no longer a single quadratic condition.
 - **The spin directions.** $F_1=\tfrac{1}{\sqrt2}(\digamma_{\mathrm{gmn}}{}_1+\digamma_{\mathrm{gmn}}{}_6)$, $F_2=\tfrac{1}{\sqrt2}(\digamma_{\mathrm{gmn}}{}_2+\digamma_{\mathrm{gmn}}{}_7)$, $F_3=\tfrac12\digamma_{\mathrm{gmn}}{}_3+\tfrac{\sqrt3}{2}\digamma_{\mathrm{gmn}}{}_8$, so the spin vector mixes Bloch coordinates: $s_1=\sqrt{2/3}(b_1+b_6)$, $s_2=\sqrt{2/3}(b_2+b_7)$, $s_3=\tfrac{1}{\sqrt3}b_3+b_8$.
-- **The inscribed ball.** Every Hermitian unit-trace $\rho$ with $|\vec b|\le\tfrac12$ is a state, and $\tfrac12$ is sharp, attained along $\digamma_{\mathrm{gmn}}{}_8$; the proof uses $\mu_{\max}\le\sqrt{\tfrac23\mathrm{Tr}(T^2)}=\tfrac23|\vec b|$ for the traceless part, so that the eigenvalues of $\rho$ are bounded below by $\tfrac13-\tfrac23|\vec b|\ge0$ on the ball.
+- **The inscribed ball.** Every Hermitian unit-trace $\rho$ with $|\vec b|\le\tfrac12$ is a state, and $\tfrac12$ is sharp, attained along $\digamma_{\mathrm{gmn}}{}_8$; the proof uses $\mu_{\max}\le\sqrt{\tfrac23\mathrm{tr}(T^2)}=\tfrac23|\vec b|$ for the traceless part, so that the eigenvalues of $\rho$ are bounded below by $\tfrac13-\tfrac23|\vec b|\ge0$ on the ball.
 - **Pure and coherent states.** The pure states have $|\vec b|=1$ and $\det\rho=0$ and form $\mathbb{CP}^2$, of real dimension $4$; the coherent states have a closed form $\rho_{\mathrm{coh}}(\vec u)=\tfrac12(M^2+M)$ with $M=\vec u\cdot\vec F$, satisfy $\langle\vec F\rangle=\vec u$, form an $S^2$, and are the symmetrised products of two fundamental idempotents.
 - **Two three-balls.** The generalized Bloch ball (radius $\tfrac12$, in the eight-dimensional Bloch space) is a set of states; the polarization ball $|\langle\vec F\rangle|\le1$ is its shadow and is not the state space. They coincide only for the qubit.
 - **What is lost.** The qubit picture as a cone slice is not available for spin $1$; the state space is not a ball and positivity is not a quadratic condition. The reason is that a three-level system is not a module of $\mathbb{B}$ but a sector of a tensor square.
@@ -316,9 +316,9 @@ The article established the following.
 | $\tilde\Pi_{\mathrm{id,sym}},\tilde\Pi_{\mathrm{id,singlet}}$ | Triplet and singlet idempotents of $\mathbb{B}\otimes\mathbb{B}$ |
 | $F_{\imath}$ | Spin-$1$ operators, $[F_i,F_j]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,F_{\imath}$ |
 | $\mathrm{ad}_{\tilde S_{\Psi,k}}$ | Adjoint action on the traceless part $W$ |
-| $\digamma_{\mathrm{gmn},a}$, $a=1,\dots,8$ | Gell-Mann basis, $\mathrm{Tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$ |
+| $\digamma_{\mathrm{gmn},a}$, $a=1,\dots,8$ | Gell-Mann basis, $\mathrm{tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$ |
 | $\rho=\tfrac13I+\tfrac{1}{\sqrt3}b_a\digamma_{\mathrm{gmn},a}$ | Qutrit state, generalized Bloch vector $\vec b$ |
-| $\mathrm{Tr}(\rho^2)=\tfrac13(1+2\lvert\vec b\rvert^2)$ | Purity invariant |
+| $\mathrm{tr}(\rho^2)=\tfrac13(1+2\lvert\vec b\rvert^2)$ | Purity invariant |
 | $\det\rho$ | Cubic invariant; boundary $\det\rho=0$ |
 | $\lvert\vec b\rvert\le\tfrac12$ | Generalized Bloch ball (inscribed) |
 | $\vec s=\langle\vec F\rangle$, $\lvert\vec s\rvert\le1$ | Spin vector; polarization ball |

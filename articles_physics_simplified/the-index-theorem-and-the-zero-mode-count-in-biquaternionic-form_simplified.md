@@ -40,10 +40,10 @@ $$
 \mathrm{ind}\,\tilde D_{R}=\int_{M}A_{\mathrm{aro}}(TM)\wedge\mathrm{ch}(E_{R}),
 $$
 
-with $A_{\mathrm{aro}}(TM)$ the A-roof genus of the tangent bundle and $\mathrm{ch}(E_{R})$ the Chern character of the twisting bundle — standard, transcribed, not derived; its power here is that the right-hand side is purely topological. On the flat four-dimensional slice the tangent bundle is trivial, $A_{\mathrm{aro}}=1-p_{1}/24+\cdots$ and $p_{1}$ vanishes, so only the degree-four part of the Chern character survives, proportional to $\mathrm{Tr}_{R}(F\wedge F)$ with constant $1/(8\pi^{2})$, the overall sign being fixed by the orientation of $M$ and the naming of positive chirality:
+with $A_{\mathrm{aro}}(TM)$ the A-roof genus of the tangent bundle and $\mathrm{ch}(E_{R})$ the Chern character of the twisting bundle — standard, transcribed, not derived; its power here is that the right-hand side is purely topological. On the flat four-dimensional slice the tangent bundle is trivial, $A_{\mathrm{aro}}=1-p_{1}/24+\cdots$ and $p_{1}$ vanishes, so only the degree-four part of the Chern character survives, proportional to $\mathrm{tr}_{R}(F\wedge F)$ with constant $1/(8\pi^{2})$, the overall sign being fixed by the orientation of $M$ and the naming of positive chirality:
 
 $$
-\mathrm{ind}\,\tilde D_{R}=\frac{1}{8\pi^{2}}\int_{\mathbb{R}^{4}}\mathrm{Tr}_{R}\bigl(F\wedge F\bigr)=2T(R)\,Q,
+\mathrm{ind}\,\tilde D_{R}=\frac{1}{8\pi^{2}}\int_{\mathbb{R}^{4}}\mathrm{tr}_{R}\bigl(F\wedge F\bigr)=2T(R)\,Q,
 $$
 
 where $T(R)$ is the Dynkin index, normalised so that the defining representation of $\mathrm{SU}(2)$ has $T=\tfrac12$ (equivalently $2\,\mathrm{S}(T_{a}T_{b})=\tfrac12\delta_{ab}$ there), and $Q$ the integer topological charge of the instanton article, defined with the trace in the defining representation. Two statements are read from it: the index is proportional to the charge, and the constant of proportionality is a representation-theoretic number.
@@ -73,13 +73,13 @@ with $h$ the dimension of the boundary zero-mode space and $\varsigma_{\mathrm{a
 The reason the index is topological is that its density is a total derivative: the companion article established
 
 $$
-\mathrm{Tr}(F\wedge F)=d\,\Omega_{\mathrm{CS}},\qquad
-\Omega_{\mathrm{CS}}=\mathrm{Tr}\Bigl(\mathcal{A}\wedge d\mathcal{A}+\tfrac23 i\kappa\,\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A}\Bigr),
+\mathrm{tr}(F\wedge F)=d\,\Omega_{\mathrm{CS}},\qquad
+\Omega_{\mathrm{CS}}=\mathrm{tr}\Bigl(\mathcal{A}\wedge d\mathcal{A}+\tfrac23 i\kappa\,\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A}\Bigr),
 \qquad
 Q=\frac{1}{8\pi^{2}}\oint_{\partial\mathbb{R}^{4}}\Omega_{\mathrm{CS}},
 $$
 
-a surface integral over the three-sphere at infinity. The coefficient $\tfrac23 i\kappa$ is exactly what makes the identity hold: the derivative of the cubic term contributes $3\cdot\tfrac23 i\kappa=2i\kappa$ times $\mathrm{Tr}(d\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A})$, the cross term of $\mathrm{Tr}(F\wedge F)$, and the quartic term vanishes because the trace is cyclic and the wedge graded antisymmetric — moving one of four factors past the other three multiplies by the sign of a four-cycle, which is $-1$. So the theorem's integral and the instanton's charge are the same integral computed twice: as the bulk index density, and as the Chern–Simons flux through the boundary. They agree in the defining representation and differ by $2T(R)$ otherwise.
+a surface integral over the three-sphere at infinity. The coefficient $\tfrac23 i\kappa$ is exactly what makes the identity hold: the derivative of the cubic term contributes $3\cdot\tfrac23 i\kappa=2i\kappa$ times $\mathrm{tr}(d\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A})$, the cross term of $\mathrm{tr}(F\wedge F)$, and the quartic term vanishes because the trace is cyclic and the wedge graded antisymmetric — moving one of four factors past the other three multiplies by the sign of a four-cycle, which is $-1$. So the theorem's integral and the instanton's charge are the same integral computed twice: as the bulk index density, and as the Chern–Simons flux through the boundary. They agree in the defining representation and differ by $2T(R)$ otherwise.
 
 In the abelian case the density collapses to the framework's own invariant. With $\epsilon_{0123}=+1$ in the Lorentzian ordering and $\epsilon_{4123}=+1$ in the Euclidean one, and $F_{0k}=iE_{\imath}$, $F_{j\imath}=\epsilon_{j\imath l}B_{l}$ (Lorentzian) or $F_{4k}=E_{\imath}$ (Euclidean),
 
@@ -109,7 +109,7 @@ Two consequences: the adjoint zero modes are the infinitesimal deformations of t
 
 The framework's contribution is not the theorem but the identification of its ingredients: the operator is the covariant gradient with scalar composition $\Box_{\Phi}$; the carrier is $\mathbb{B}$ as a module over itself, with chiral halves $\mathbb{B}_{L}$ and $\mathbb{B}_{R}$; the adjoint representation is $\mathfrak{su}(2)=\mathrm{span}_{\mathbb{R}}\{\vec e_{x},\vec e_{y},\vec e_{z}\}\subset\mathbb{B}_{\Phi}$, the algebra's own commutator algebra; and the Dynkin indices come from $[\vec e_{a},\vec e_{b}]=2\varepsilon_{abc}\vec e_{c}$. So $k$ and $4k$ are statements about the algebra's modules: the defining module gives one mode per unit charge, and the adjoint, being the algebra acting on itself, gives four.
 
-What it does not supply is the *invariant* expression of the non-abelian index density. $\mathrm{Tr}(F\wedge F)$ needs the matrix trace over the group factor and the wedge of two algebra-valued two-forms, while the biquaternion norm pairs a *single* algebra element with its conjugate and returns one scalar — it has one algebra slot, and the index density needs two. This is the same rank-two limitation found for the topological density and for the stress tensor. The consequence is precise: the framework can write the index density in components with the matrix trace and identify its integral as the topological charge, but the density is not an object of the biquaternion-norm invariant calculus — the zero-mode count is expressible, the non-abelian invariant whose integral computes it is not one of the framework's invariants.
+What it does not supply is the *invariant* expression of the non-abelian index density. $\mathrm{tr}(F\wedge F)$ needs the matrix trace over the group factor and the wedge of two algebra-valued two-forms, while the biquaternion norm pairs a *single* algebra element with its conjugate and returns one scalar — it has one algebra slot, and the index density needs two. This is the same rank-two limitation found for the topological density and for the stress tensor. The consequence is precise: the framework can write the index density in components with the matrix trace and identify its integral as the topological charge, but the density is not an object of the biquaternion-norm invariant calculus — the zero-mode count is expressible, the non-abelian invariant whose integral computes it is not one of the framework's invariants.
 
 ## What the Article Does Not Claim
 
@@ -124,7 +124,7 @@ What it does not supply is the *invariant* expression of the non-abelian index d
 1. The index of the twisted biquaternionic Dirac operator is the difference of the graded kernel dimensions, and it equals the integral of $A_{\mathrm{aro}}\wedge\mathrm{ch}(E_{R})$.
 2. On the flat slice the A-roof genus is trivial, so the index is $2T(R)Q$, proportional to the instanton charge with a representation-theoretic constant.
 3. The Dynkin indices are $T(\text{defining})=\tfrac12$ and $T(\text{adjoint})=2$, giving $n_{+}=k$ and $n_{+}=4k$ for a self-dual charge-$k$ background.
-4. The density $\mathrm{Tr}(F\wedge F)$ is a total derivative, so the bulk count and the Chern–Simons flux through the boundary are the same integral, and in the abelian case the density is the framework's $I_{2}=\vec E\cdot\vec B$.
+4. The density $\mathrm{tr}(F\wedge F)$ is a total derivative, so the bulk count and the Chern–Simons flux through the boundary are the same integral, and in the abelian case the density is the framework's $I_{2}=\vec E\cdot\vec B$.
 5. The zero-mode counts are statements about the algebra's modules, but the non-abelian density itself lies outside the single-slot biquaternion-norm calculus — the rank-two limitation.
 
 ## One-Sentence Version

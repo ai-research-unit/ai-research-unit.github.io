@@ -24,12 +24,12 @@ The article proceeds as follows. The two kinds of coarse-graining are separated 
 **A reduction keeps a subsystem and discards the rest.** On a chain of $N$ modes the algebra is $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, a state is a positive element of trace one, and the reduction over the modes above $m$ is the partial trace
 
 $$
-\tilde{Ϛ}_{<m} = \mathrm{Tr}_{>m}\,\tilde{Ϛ},
+\tilde{Ϛ}_{<m} = \mathrm{tr}_{>m}\,\tilde{Ϛ},
 \qquad
-\mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+\mathrm{tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) and of the entanglement exercise.
+normalised so that $\mathrm{tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html) and of the entanglement exercise.
 
 **The two differ in three of the four defining properties**, and the differences are not technical.
 
@@ -38,7 +38,7 @@ normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the 
 | completely positive | yes | yes |
 | trace preserving | yes | yes |
 | idempotent | yes: $Ξ\circΞ=Ξ$ | no: the second application reduces a different factor |
-| unital | yes: $Ξ(e_t)=e_t$ | no: $\mathrm{Tr}_{>m}(\mathrm{I}^{\otimes N})=2^{N-m}\mathrm{I}^{\otimes m}$ |
+| unital | yes: $Ξ(e_t)=e_t$ | no: $\mathrm{tr}_{>m}(\mathrm{I}^{\otimes N})=2^{N-m}\mathrm{I}^{\otimes m}$ |
 | image | a commutative subalgebra | a full matrix algebra $M_{2^m}(\mathbb{C})$ |
 
 The reduction is the map with the larger image and the weaker structure. It keeps all of the non-commuting content of the surviving modes and throws away the modes themselves; the conditional expectation does the opposite, keeping the modes and making them classical.
@@ -48,7 +48,7 @@ The reduction is the map with the larger image and the weaker structure. It keep
 **The Wilsonian step.** Integrate out the modes between two scales, then rescale the momenta, the fields and the coordinates so that the retained modes are described in the original units. The first operation is a reduction, the second is a unitary on the retained factor, and the composition is
 
 $$
-Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{Tr}_{>m},
+Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{tr}_{>m},
 \qquad
 \ell = \log\frac{\Lambda}{k},
 $$
@@ -58,7 +58,7 @@ where $\ell$ is the RG time of [the renormalization-group article](the-renormali
 **It is completely positive and trace preserving.** In the Kraus form the reduction is
 
 $$
-\mathrm{Tr}_{>m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes v_j^{\dagger}\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes v_j\big),
+\mathrm{tr}_{>m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes v_j^{\dagger}\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes v_j\big),
 $$
 
 a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Kraus theorem; and the normalisation $\sum_j(\mathrm{I}\otimes v_j)(\mathrm{I}\otimes v_j^{\dagger})=\mathrm{I}^{\otimes N}$ makes it trace preserving. The composition with the unitary is a composition of two channels, hence a channel. **The Choi rank of the step is $2^{N-m}$**, the number of modes discarded, and that number is the reason the step is irreversible in the sense of [the channels article](quantum-channels-and-the-reversible-irreversible-dichotomy.html): a Kraus rank above one is exactly the loss of invertibility.
@@ -67,7 +67,7 @@ a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Krau
 
 **It is not unital.** The reduction multiplies the identity by $2^{N-m}$, so the maximally mixed state of the chain is not sent to the maximally mixed state of the retained modes. This is the single property that decides everything below, and it is the one property the corpus's second law presupposes.
 
-**The scalar-part convention is the only place a normalisation enters.** With $\mathrm{Tr}$ read as $2\,\mathrm{Sc}$ on one factor, every statement above is exact; with $\mathrm{Tr}$ read as $\mathrm{Sc}$, the same statements carry a factor $2^{N-m}$ on the identity and the same conclusions. No result depends on which is chosen, and the article uses the trace throughout.
+**The scalar-part convention is the only place a normalisation enters.** With $\mathrm{tr}$ read as $2\,\mathrm{Sc}$ on one factor, every statement above is exact; with $\mathrm{tr}$ read as $\mathrm{Sc}$, the same statements carry a factor $2^{N-m}$ on the identity and the same conclusions. No result depends on which is chosen, and the article uses the trace throughout.
 
 ## Why the Second Law of the Corpus Does Not Apply
 
@@ -75,7 +75,7 @@ a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Krau
 
 **Nor is there a substitute in the same direction.** A reduction can raise the entropy of what it keeps and it can lower it, and the two examples are one number.
 
-| state | $\mathcal{S}$ of the whole | state after $\mathrm{Tr}_{>1}$ | $\mathcal{S}$ of the part |
+| state | $\mathcal{S}$ of the whole | state after $\mathrm{tr}_{>1}$ | $\mathcal{S}$ of the part |
 |---|---:|---|---:|
 | the singlet $(v_{00}-v_{11})/\sqrt2$ | $0$ | $\tfrac12\mathrm{I}$ | $\ln 2 = 0.6931$ |
 | $\tilde Q_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ | $\ln 2 = 0.6931$ | $\tilde Q_{\mathrm{id},0}$ | $0$ |
@@ -132,7 +132,7 @@ the statement that no physical process can make two states more distinguishable.
 
 | object | finite chain | continuum |
 |---|---|---|
-| the reduction $\mathrm{Tr}_{>m}$ | exists | does not exist (type III, no trace) |
+| the reduction $\mathrm{tr}_{>m}$ | exists | does not exist (type III, no trace) |
 | entropy of a subsystem | exists | does not exist (no density matrix) |
 | relative entropy | exists | exists (Araki) |
 | the data-processing inequality | holds | holds |
@@ -182,9 +182,9 @@ the statement that no physical process can make two states more distinguishable.
 Integrating out a shell of modes is a map on states. On a chain of $N$ modes with algebra $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, the step is a reduction followed by a unitary,
 
 $$
-Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{Tr}_{>m},
+Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{tr}_{>m},
 \qquad
-\mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+\mathrm{tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
 completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\ln 2=0.6931$ — and it can lower it, since $\tilde Q_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\ln 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.
@@ -199,14 +199,14 @@ Two boundaries are left visible. The construction is exact on a finite chain and
 |---|---|
 | $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra, $\cong M_2(\mathbb{C})$ |
 | $\mathbb{B}^{\otimes N} \cong M_{2^N}(\mathbb{C})$ | Chain of $N$ modes |
-| $\tilde{Ϛ}$ | A state; positive, $\mathrm{Tr}\,\tilde{Ϛ}=1$ |
-| $\mathrm{Tr}$ | Trace; $2\,\mathrm{Sc}$ on one factor, $2^N\mathrm{Sc}$ on the chain |
-| $\mathrm{Tr}_{>m}$ | Partial trace over the modes above $m$; the reduction |
+| $\tilde{Ϛ}$ | A state; positive, $\mathrm{tr}\,\tilde{Ϛ}=1$ |
+| $\mathrm{tr}$ | Trace; $2\,\mathrm{Sc}$ on one factor, $2^N\mathrm{Sc}$ on the chain |
+| $\mathrm{tr}_{>m}$ | Partial trace over the modes above $m$; the reduction |
 | $Ξ$ | A state map; $Ξ_\ell$ the Wilsonian step at RG time $\ell$ |
 | $\mathcal{U}_\ell$ | The unitary part of the step: momentum, field and coordinate rescaling |
 | $\ell = \log(\Lambda/k)$ | RG time; increases toward the infrared |
 | $2^{N-m}$ | Dimension of the discarded factor; the Choi rank of the step |
-| $\mathcal{S}(\tilde{Ϛ})$ | Entropy, $-\mathrm{Tr}(\tilde{Ϛ}\log\tilde{Ϛ})$ |
+| $\mathcal{S}(\tilde{Ϛ})$ | Entropy, $-\mathrm{tr}(\tilde{Ϛ}\log\tilde{Ϛ})$ |
 | $\mathcal{S}(\tilde{Ϛ}\|\tilde{σ})$ | Relative entropy; monotone under every channel |
 | $\ln 2 = 0.6931$ | The one number in the two examples |
 | KMS | Kubo–Martin–Schwinger condition; the thermal state is not pure |

@@ -180,7 +180,7 @@ The invariance characterises the norm up to a scale. The algebra is an irreducib
 The matrix picture makes the same statement in one line. In $M_2(\mathbb{C})$ the Hermitian norm is half the squared Hilbert–Schmidt norm,
 
 $$
-2H(\tilde Q)=\operatorname{Tr}\bigl(\rho_{\mathrm{rep}}(\tilde Q)\rho_{\mathrm{rep}}(\tilde Q)^{*}\bigr)=\bigl\lVert\rho_{\mathrm{rep}}(\tilde Q)\bigr\rVert_{\mathrm{HS}}^{2},
+2H(\tilde Q)=\operatorname{tr}\bigl(\rho_{\mathrm{rep}}(\tilde Q)\rho_{\mathrm{rep}}(\tilde Q)^{*}\bigr)=\bigl\lVert\rho_{\mathrm{rep}}(\tilde Q)\bigr\rVert_{\mathrm{HS}}^{2},
 $$
 
 and the Hilbert–Schmidt norm of a matrix is invariant under left and right unitary multiplication by construction. The factor $2$ is the reduction convention, $2\,\mathrm{Sc}=2\operatorname{Sc}$, and it returns in the composition bound of a later section.

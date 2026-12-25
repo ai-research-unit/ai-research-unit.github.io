@@ -26,7 +26,7 @@ $$
 
 The twisted pairing is the plain pairing composed with the involution in the second argument, and the two carry the same information as soon as $\sigma$ is known. It is the pairing adapted to the involutive structure: it is the pairing for which the one-sided multiplications have adjoints on the same side, as the dictionary below shows.
 
-**Example (the matrix algebra and the transpose).** For $A=M_n(k)$, $\sigma$ the transpose and $\tau=\operatorname{Tr}$, the twisted pairing is $\{X,Y\}=\operatorname{Tr}(XY^{\mathsf{T}})=\sum_{i,j}X_{ij}Y_{ij}$, the pairing of the coefficient matrices of $X$ and $Y$; it is symmetric and nondegenerate, while the plain pairing $\langle X,Y\rangle=\operatorname{Tr}(XY)$ pairs $X$ with $Y$ through the matrix product.
+**Example (the matrix algebra and the transpose).** For $A=M_n(k)$, $\sigma$ the transpose and $\tau=\operatorname{tr}$, the twisted pairing is $\{X,Y\}=\operatorname{tr}(XY^{\mathsf{T}})=\sum_{i,j}X_{ij}Y_{ij}$, the pairing of the coefficient matrices of $X$ and $Y$; it is symmetric and nondegenerate, while the plain pairing $\langle X,Y\rangle=\operatorname{tr}(XY)$ pairs $X$ with $Y$ through the matrix product.
 
 **Example (the group algebra).** For $A=k[G]$ with $G$ finite, $\sigma(g)=g^{-1}$ and $\tau$ the coefficient of the identity, the twisted pairing is $\{g,h\}=\tau(gh^{-1})=\delta_{g,h}$, the orthonormal pairing of the group basis, while the plain pairing is $\langle g,h\rangle=\tau(gh)=\delta_{g,h^{-1}}$ and pairs $g$ with $h=g^{-1}$.
 

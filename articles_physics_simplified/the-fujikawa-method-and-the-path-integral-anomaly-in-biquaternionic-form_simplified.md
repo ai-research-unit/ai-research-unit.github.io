@@ -25,7 +25,7 @@ The question is then exact: a change of variables multiplies the measure by the 
 
 ### 3. The Jacobian and the regulated trace
 
-Writing the rotation as $\tilde{\Xi}_2=\tilde{\Xi}e^{\alpha\omega}$ with $U=e^{\alpha\omega}$, the measure transforms as $\mathcal{D}\tilde{\Xi}_2\mathcal{D}\tilde{\Xi}_2^{\dagger}=(\det U)^{-2}\mathcal{D}\tilde{\Xi}\mathcal{D}\tilde{\Xi}^{\dagger}$, and the regulated logarithm is $\ln\det U=i\,\mathrm{Tr}(\alpha\omega)_{\mathrm{reg}}=i\int d^4r\,\alpha(x)\,\mathrm{tr}[\rho_\omega e^{-\mathcal{H}/M^2}]_x$. The subscript on $\rho$ is load-bearing: the rotation multiplies on the right, so the insertion is the right multiplication, while the heat kernel is a left action since $\mathcal{H}$ is built from $\tilde{D}$ and its conjugate.
+Writing the rotation as $\tilde{\Xi}_2=\tilde{\Xi}e^{\alpha\omega}$ with $U=e^{\alpha\omega}$, the measure transforms as $\mathcal{D}\tilde{\Xi}_2\mathcal{D}\tilde{\Xi}_2^{\dagger}=(\det U)^{-2}\mathcal{D}\tilde{\Xi}\mathcal{D}\tilde{\Xi}^{\dagger}$, and the regulated logarithm is $\ln\det U=i\,\mathrm{tr}(\alpha\omega)_{\mathrm{reg}}=i\int d^4r\,\alpha(x)\,\mathrm{tr}[\rho_\omega e^{-\mathcal{H}/M^2}]_x$. The subscript on $\rho$ is load-bearing: the rotation multiplies on the right, so the insertion is the right multiplication, while the heat kernel is a left action since $\mathcal{H}$ is built from $\tilde{D}$ and its conjugate.
 
 Hence $(\det U)^{-2}=\exp(-i\theta_{\mathrm{anm}})$ with $\theta_{\mathrm{anm}}=2\int d^4r\,\alpha(x)a(x)$ and $a(x)=\lim_{M\to\infty}\mathrm{tr}[\rho_\omega e^{-\mathcal{H}/M^2}]_x$; the factor $2$ is the two determinants, one for $\tilde{\Xi}$ and one for $\tilde{\Xi}^{\dagger}$.
 

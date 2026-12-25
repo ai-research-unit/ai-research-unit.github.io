@@ -424,7 +424,7 @@ $$
 $$
 the second term being $\mathsf M_2(\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}})=\mathsf M_2(\bar{\tilde Q}_2^{\natural}\tilde Q_1^{\natural})$, of block $\overline{A_2}^{\mathsf T}A_1^{\natural}$. The antisymmetric part is traceless.
 
-**The trace.** $\operatorname{Tr}(A_1^{\natural}A_2^{\dagger})=2\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$, so the Krein form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
+**The trace.** $\operatorname{tr}(A_1^{\natural}A_2^{\dagger})=2\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$ and $\operatorname{tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4\mathrm{Kr}(\tilde Q_1,\tilde Q_2)$, so the Krein form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
 
 ## Summary
 

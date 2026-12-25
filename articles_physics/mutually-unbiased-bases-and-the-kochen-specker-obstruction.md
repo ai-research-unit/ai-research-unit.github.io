@@ -55,7 +55,7 @@ and division by $d-1>0$ gives $m\le d+1$.
 
 **Theorem (existence for prime power $d$).** If $d=p^k$ is a prime power, there exists a complete set of $d+1$ mutually unbiased bases in $\mathbb C^d$.
 
-*Construction and proof sketch.* Let $d=p^k$ be a prime power, identify the standard basis of $\mathbb C^d$ with the additive group of the finite field $\mathbb F_d$, and let $\psi:\mathbb F_d\to\mathbb C^\times$ be the additive character $\psi(x)=\exp\bigl(2\pi i\,\operatorname{Tr}_{\mathbb F_d/\mathbb F_p}(x)/p\bigr)$. For $a,c\in\mathbb F_d$ define
+*Construction and proof sketch.* Let $d=p^k$ be a prime power, identify the standard basis of $\mathbb C^d$ with the additive group of the finite field $\mathbb F_d$, and let $\psi:\mathbb F_d\to\mathbb C^\times$ be the additive character $\psi(x)=\exp\bigl(2\pi i\,\operatorname{tr}_{\mathbb F_d/\mathbb F_p}(x)/p\bigr)$. For $a,c\in\mathbb F_d$ define
 
 $$
 X_a\lvert b\rangle=\lvert b+a\rangle,\qquad Z_c\lvert b\rangle=\psi(cb)\lvert b\rangle,\qquad T_{a,c}=X_aZ_c .

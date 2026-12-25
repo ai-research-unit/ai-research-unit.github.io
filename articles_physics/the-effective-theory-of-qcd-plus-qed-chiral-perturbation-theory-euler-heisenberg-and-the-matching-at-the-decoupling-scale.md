@@ -22,8 +22,8 @@ in the light three-flavour space; because $Q$ is not proportional to the identit
 **The chiral Lagrangian.** The leading-order Lagrangian in the external photon field is
 $$
 \mathcal L_{\chi\mathrm{PT}}^{(2)}
-=\frac{f_\pi^2}{4}\mathrm{Tr}\!\left[D_{\imath} U\,D_{\imath} U^\dagger\right]
-+\frac{f_\pi^2B_0}{2}\mathrm{Tr}\!\left[M_q^\dagger U+U^\dagger M_q\right]
+=\frac{f_\pi^2}{4}\mathrm{tr}\!\left[D_{\imath} U\,D_{\imath} U^\dagger\right]
++\frac{f_\pi^2B_0}{2}\mathrm{tr}\!\left[M_q^\dagger U+U^\dagger M_q\right]
 +\cdots,
 \qquad
 D_{\imath} U=\partial_{\imath} U-i e A_{\imath}[Q,U],

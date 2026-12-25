@@ -192,7 +192,7 @@ g_\infty : S^3_\infty \longrightarrow SU(2),
 [g_\infty]\in\pi_3(SU(2))\cong\mathbb Z ,
 $$
 
-whose integer is the instanton number of *Instantons and Solitons in Biquaternionic Form*. The parametrised identity map of $SU(2)$ is the generator, and because $SU(2)\cong S^3$ it is precisely the Hopf total space with its group structure. The minimal instanton, whose curvature saturates the self-duality condition, has $[g_\infty]$ equal to the generator and is the BPST solution of that article; its boundary map has winding one, and the winding is computed by the same integral $\int\mathrm{Tr}(F\wedge F)$ that computes the charge.
+whose integer is the instanton number of *Instantons and Solitons in Biquaternionic Form*. The parametrised identity map of $SU(2)$ is the generator, and because $SU(2)\cong S^3$ it is precisely the Hopf total space with its group structure. The minimal instanton, whose curvature saturates the self-duality condition, has $[g_\infty]$ equal to the generator and is the BPST solution of that article; its boundary map has winding one, and the winding is computed by the same integral $\int\mathrm{tr}(F\wedge F)$ that computes the charge.
 
 There is in this way a single object behind the three articles: the manifold $S^3$, read as a circle bundle over $S^2$ for the abelian charge, as a structure group for the non-abelian connection, and as a boundary condition for the instanton. The framework's contribution is that all three interpretations are level sets of the same algebra: the unit quaternions, the idempotent sphere, and the biquaternion-norm sphere.
 

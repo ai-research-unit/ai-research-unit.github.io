@@ -24,7 +24,7 @@ so the leading term is the classical action and the first correction is the dete
 | order in $\frac{1}{2\pi}$ | the object | what it is |
 |---|---|---|
 | $0$ | the tree diagrams | the perturbative classical solution |
-| $1$ | the determinant of $S^{(2)}$ | the one-loop effective action, $\tfrac12\mathrm{Tr}\log S^{(2)}$ |
+| $1$ | the determinant of $S^{(2)}$ | the one-loop effective action, $\tfrac12\mathrm{tr}\log S^{(2)}$ |
 | $L$ | the $L$-loop diagrams | the $L$-th semiclassical correction |
 
 ### 2. The tree series is the classical solution, order by order

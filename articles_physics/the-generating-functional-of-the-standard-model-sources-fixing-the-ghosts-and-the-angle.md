@@ -123,7 +123,7 @@ The argument is the one the corpus states for the analogous primordial object: a
 **Why a chiral rotation moves it, and what it cannot move.** The axial rotation of the quarks is anomalous, and the anomaly is exactly this density: rotating the quark fields by $\alpha$ shifts
 
 $$
-\theta\;\longrightarrow\;\theta+2\,\mathrm{Tr}\,\alpha ,
+\theta\;\longrightarrow\;\theta+2\,\mathrm{tr}\,\alpha ,
 $$
 
 and simultaneously rotates the mass matrix, so the combination
@@ -146,7 +146,7 @@ is invariant. That is the physical angle: the strong $CP$ parameter is not $\the
 
 ## The Chiral Measure and the Four Conditions
 
-**The measure of a chiral fermion is not invariant, and the anomaly is what the non-invariance is.** The chiral measure's phase changes under a rotation of the fields by the index of the Dirac operator, and the change is the triangle coefficient $\mathrm{Tr}_{R}[T_{a}\{T_{b},T_{c}\}]$. For $Z$ to be a functional of the gauge field alone, the coefficients must vanish for every triple of generators the theory gauges, and that is a condition on the spectrum.
+**The measure of a chiral fermion is not invariant, and the anomaly is what the non-invariance is.** The chiral measure's phase changes under a rotation of the fields by the index of the Dirac operator, and the change is the triangle coefficient $\mathrm{tr}_{R}[T_{a}\{T_{b},T_{c}\}]$. For $Z$ to be a functional of the gauge field alone, the coefficients must vanish for every triple of generators the theory gauges, and that is a condition on the spectrum.
 
 **The four conditions, verified and transcribed.** $\sum Y=0$, $\sum Y^{3}=0$, $\sum YT_{3}^{2}=0$, and the sum over the triplet index: four conditions on the hypercharges and the multiplicities, verified generation by generation in [the anomaly article](anomalies-and-anomaly-cancellation.html) and **transcribed** rather than derived. The framework has no chiral symmetry group of its own — the central phase is vector-like — so it cannot derive the spectrum from which the conditions are read, and the article says so in as many words.
 
@@ -176,7 +176,7 @@ $$
 \mathcal{D}\tilde{Ξ}\,\mathcal{D}\bar{\tilde{Ξ}}\;\longrightarrow\;
 \mathcal{D}\tilde{Ξ}\,\mathcal{D}\bar{\tilde{Ξ}}\;\exp\Bigl(i\,2\pi\,\mathcal{A}[\alpha,A]\Bigr),
 \qquad
-\mathcal{A}[\alpha,A]=\frac{1}{2\pi}\cdot\frac{1}{16\pi^{2}}\int\alpha\,\mathrm{Tr}\bigl[F\tilde F\bigr]+\cdots,
+\mathcal{A}[\alpha,A]=\frac{1}{2\pi}\cdot\frac{1}{16\pi^{2}}\int\alpha\,\mathrm{tr}\bigl[F\tilde F\bigr]+\cdots,
 $$
 
 where the coefficient is the triangle's. The statement is worth separating from the action's: the density is invariant under the chiral rotation, and the measure is not. That difference *is* the anomaly, and everything the corpus says about anomaly cancellation is a statement about this line.

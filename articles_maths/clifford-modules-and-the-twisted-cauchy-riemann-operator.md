@@ -132,7 +132,7 @@ is a finite integer, equal to $\dim\ker D_+-\dim\ker D_-$ because $D_E$ is self-
 **Theorem (McKean–Singer).** For $t>0$ the index is given by the heat-kernel supertrace
 
 $$
-\operatorname{ind}(D_+)=\operatorname{Tr}\bigl(\exp(-tD_-D_+)\bigr)-\operatorname{Tr}\bigl(\exp(-tD_+D_-)\bigr),
+\operatorname{ind}(D_+)=\operatorname{tr}\bigl(\exp(-tD_-D_+)\bigr)-\operatorname{tr}\bigl(\exp(-tD_+D_-)\bigr),
 $$
 
 and the right-hand side is independent of $t$.
@@ -202,7 +202,7 @@ On a compact Riemann surface this reduces to the degree of the twisting line bun
 | $D_E^2=\nabla^{E,*}\nabla^E+\mathcal{R}^E$ | Weitzenböck formula |
 | $\mathcal{R}^E=\tfrac14s+c(F^W)$ | Weitzenböck curvature, $s$ the scalar curvature |
 | $D^2=\nabla^*\nabla+\tfrac14s$ | Lichnerowicz formula, untwisted case |
-| $\operatorname{Tr}(\exp(-tD_-D_+))-\operatorname{Tr}(\exp(-tD_+D_-))$ | McKean–Singer supertrace, equal to the index |
+| $\operatorname{tr}(\exp(-tD_-D_+))-\operatorname{tr}(\exp(-tD_+D_-))$ | McKean–Singer supertrace, equal to the index |
 | $\hat{A}(TM)$ | $\hat{A}$-class of the tangent bundle |
 | $\operatorname{ch}(W)$ | Chern character of the twisting bundle |
 | $\int_M\hat{A}(TM)\operatorname{ch}(W)$ | Twisted index formula |

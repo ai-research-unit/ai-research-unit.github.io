@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-osterwalder-schrader-axioms-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The five Osterwalder–Schrader axioms — regularity, analyticity, invariance, reflection positivity, clustering — are the conditions under which Euclidean correlation functions are the shadow of a relativistic quantum field theory, and in the biquaternion chart the fourth has an exact algebraic form: the time reflection is minus the natural conjugation, $\mathrm{J}_{\mathrm{rfl}}=-\natural$, so that reflection positivity *is* the positivity of the transfer matrix, $\mathrm{Tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, while clustering — the axiom that decides whether the vacuum is unique — is the one the algebra cannot supply.
+**Claim.** The five Osterwalder–Schrader axioms — regularity, analyticity, invariance, reflection positivity, clustering — are the conditions under which Euclidean correlation functions are the shadow of a relativistic quantum field theory, and in the biquaternion chart the fourth has an exact algebraic form: the time reflection is minus the natural conjugation, $\mathrm{J}_{\mathrm{rfl}}=-\natural$, so that reflection positivity *is* the positivity of the transfer matrix, $\mathrm{tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, while clustering — the axiom that decides whether the vacuum is unique — is the one the algebra cannot supply.
 
 ## The Load-Bearing Ideas
 
@@ -40,10 +40,10 @@ The coordinate reflection is only half of the field-level reflection: the axiom 
 
 ### 4. Reflection positivity is a positive transfer matrix
 
-On a lattice with a time direction the weight factorizes into transfer matrices between consecutive slices, with $Z=\mathrm{Tr}(T^{N})$; reflection positivity at a slice is the statement that the quadratic form built from the fields on one side is positive. The identity is short:
+On a lattice with a time direction the weight factorizes into transfer matrices between consecutive slices, with $Z=\mathrm{tr}(T^{N})$; reflection positivity at a slice is the statement that the quadratic form built from the fields on one side is positive. The identity is short:
 
 $$
-\mathrm{Tr}\bigl(TA^{\dagger}TA\bigr)=\mathrm{Tr}\Bigl(\bigl(T^{1/2}A^{\dagger}T^{1/2}\bigr)\bigl(T^{1/2}AT^{1/2}\bigr)\Bigr)=\bigl\lVert T^{1/2}AT^{1/2}\bigr\rVert_{2}^{2}\ge0,
+\mathrm{tr}\bigl(TA^{\dagger}TA\bigr)=\mathrm{tr}\Bigl(\bigl(T^{1/2}A^{\dagger}T^{1/2}\bigr)\bigl(T^{1/2}AT^{1/2}\bigr)\Bigr)=\bigl\lVert T^{1/2}AT^{1/2}\bigr\rVert_{2}^{2}\ge0,
 $$
 
 holding for Hermitian positive $T$ and any operator $A$ on the slice. On fifty random $2\times2$ matrices the two sides agree to $1.8\times10^{-15}$ for $T=\mathrm{diag}(1,0.5)$ and to $8.9\times10^{-16}$ for $T=\mathrm{diag}(1,0.1)$, with the value never negative: this is the Osterwalder–Seiler statement that reflection positivity is equivalent to the positivity of the transfer matrix. The failure is visible in the other direction too — with $T=\mathrm{diag}(1,-0.5)$, one negative eigenvalue, the same quantity is negative for $48$ of $100$ random matrices.
@@ -75,7 +75,7 @@ The finite model shows the mechanism: a two-state transfer matrix with eigenvalu
 1. The five axioms — regularity, analyticity, invariance, reflection positivity, clustering — are conditions on Euclidean Schwinger functions sufficient for reconstruction of a relativistic theory.
 2. On the Euclidean slice of the algebra the time reflection is minus the natural conjugation, whose composite with spatial parity is the central $-1$, harmless on a ray.
 3. The field-level value-map is the real structure $\flat$, identity on the material sector and minus identity on the informational one.
-4. Reflection positivity is exactly the positivity of the transfer matrix, $\mathrm{Tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, checked numerically in both directions.
+4. Reflection positivity is exactly the positivity of the transfer matrix, $\mathrm{tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, checked numerically in both directions.
 5. Reconstruction then builds the Hilbert space, the bounded Hamiltonian and local fields, leaving clustering — the uniqueness of the vacuum — as the axiom the algebra cannot supply.
 
 ## One-Sentence Version

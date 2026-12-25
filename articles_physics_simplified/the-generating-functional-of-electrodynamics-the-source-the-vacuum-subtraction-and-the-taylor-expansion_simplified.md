@@ -69,7 +69,7 @@ $$
 Inverting the first relation and differentiating once more gives $\Gamma^{(2)}W^{(2)}=1$, so the 1PI two-point function is the inverse of the full propagator. At tree order $\Gamma=S$, and the first correction is the functional determinant,
 
 $$
-\Gamma[\varphi]=S[\varphi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
+\Gamma[\varphi]=S[\varphi]+\frac{1}{4\pi}\,\mathrm{tr}\ln S^{(2)}[\varphi]+\cdots,
 $$
 
 with $1/4\pi$ the product of the bosonic $\tfrac12$ and the inverse of the angle's $2\pi$. Only 1PI diagrams survive: a connected diagram that falls apart on cutting one line corrects a line already present at tree order. The expansion is in powers of $1/(2\pi)$, one per additional loop: Euler's $L=I-V+1$ makes each loop cost exactly one power, which is why weak-coupling and loop expansions differ.
@@ -84,7 +84,7 @@ Z_0[J,\bar\eta,\eta]
 -i\int\bar\eta\,S\,\eta\Bigr],
 $$
 
-with $D$ and $S$ the photon and Dirac propagators. The free action is quadratic, so the integral returns the inverses of its quadratic forms; completing the square shifts $A$ by the kernel acting on $J$ and $\psi$ by $S\eta$, a change of variable that leaves the measure alone. The photon's determinant needs the gauge: the unfixed operator $k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}$ has one zero eigenvalue at every $k$, so its determinant vanishes; the fixing replaces it by $k^{2}/\xi$, the determinant becomes $(k^{2})^{4}/\xi$ per mode, and the $1/\xi$ is source-independent and cancels in $Z/Z[0]$, while the surviving $\xi$ cancels only against a conserved source. The photon's $-\tfrac{i}{2}$ is the symmetric kernel's $\tfrac12$ and the Gaussian's $i$, the fermion's $-i$ the Grassmann Gaussian's, and the determinants carry $-\tfrac12\mathrm{Tr}\ln K_B$ and $+\mathrm{Tr}\ln K_F$, the relative sign being the statistics.
+with $D$ and $S$ the photon and Dirac propagators. The free action is quadratic, so the integral returns the inverses of its quadratic forms; completing the square shifts $A$ by the kernel acting on $J$ and $\psi$ by $S\eta$, a change of variable that leaves the measure alone. The photon's determinant needs the gauge: the unfixed operator $k^{2}\delta_{\imath\jmath}-k_{\imath} k_{\jmath}$ has one zero eigenvalue at every $k$, so its determinant vanishes; the fixing replaces it by $k^{2}/\xi$, the determinant becomes $(k^{2})^{4}/\xi$ per mode, and the $1/\xi$ is source-independent and cancels in $Z/Z[0]$, while the surviving $\xi$ cancels only against a conserved source. The photon's $-\tfrac{i}{2}$ is the symmetric kernel's $\tfrac12$ and the Gaussian's $i$, the fermion's $-i$ the Grassmann Gaussian's, and the determinants carry $-\tfrac12\mathrm{tr}\ln K_B$ and $+\mathrm{tr}\ln K_F$, the relative sign being the statistics.
 
 ## What the Article Does Not Claim
 
@@ -98,7 +98,7 @@ with $D$ and $S$ the photon and Dirac propagators. The free action is quadratic,
 1. $Z$ is the integral of the exponentiated action with one source per field, and the photon's source is the external current, whose conservation is forced by gauge invariance.
 2. Division by $Z[0]$ removes the no-external-point diagrams, the logarithm turns products of clusters into sums, and $W$'s second derivative is the propagator.
 3. Each functional derivative brings one factor $2\pi i$, so the Taylor coefficients are the correlators, with $(2n-1)!!$ pairings in the free case and Grassmann degree $4N_f$.
-4. The Legendre transform gives the 1PI effective action, $\Gamma^{(2)}W^{(2)}=1$, with $\Gamma_{\mathrm{tree}}=S$ and a one-loop term $(1/4\pi)\mathrm{Tr}\ln S^{(2)}$.
+4. The Legendre transform gives the 1PI effective action, $\Gamma^{(2)}W^{(2)}=1$, with $\Gamma_{\mathrm{tree}}=S$ and a one-loop term $(1/4\pi)\mathrm{tr}\ln S^{(2)}$.
 5. The free integral is Gaussian and exact, with signs and determinant powers fixed by the bosonic and fermionic statistics and the photon's gauge fixing.
 
 ## One-Sentence Version

@@ -7,7 +7,7 @@ Every finite field carries a canonical operator: the **Frobenius**, the map that
 
 The article assumes the finite field, its prime field $\mathbb{F}_p$, its multiplicative group, the degree $f = [\mathbb{F}_q : \mathbb{F}_p]$ and the cyclicity of the multiplicative group from *Finite Fields* and *Fields*; the additive group of a finite field as an $\mathbb{F}_p$-vector space, its dimension and its linear operators from *Linear Algebra*; and the discrete topology, the continuity of maps with a finite target, the compactness of a finite space and the trivial absolute value from *Topological Spaces* and *Absolute Values, Valuations and Completions*. The lifting of the Frobenius of the residue field to an unramified extension of local fields is *Local Fields*, and is named only. No measure, no norm and no form occurs.
 
-Throughout, $p$ is a prime, $q = p^f$ with $f \geq 1$, $\mathbb{F}_q$ is the field with $q$ elements, $\mathbb{F}_p$ its prime field, $\digamma_{\mathrm{map}}$ is the Frobenius $x \mapsto x^p$ and $\digamma_{\mathrm{map},a}$ the iterate $x \mapsto x^{p^a}$; the norm and the trace of the extension $\mathbb{F}_q/\mathbb{F}_p$ are written $N$ and $\mathrm{Tr}$.
+Throughout, $p$ is a prime, $q = p^f$ with $f \geq 1$, $\mathbb{F}_q$ is the field with $q$ elements, $\mathbb{F}_p$ its prime field, $\digamma_{\mathrm{map}}$ is the Frobenius $x \mapsto x^p$ and $\digamma_{\mathrm{map},a}$ the iterate $x \mapsto x^{p^a}$; the norm and the trace of the extension $\mathbb{F}_q/\mathbb{F}_p$ are written $N$ and $\mathrm{tr}$.
 
 ## The Frobenius
 
@@ -66,12 +66,12 @@ and in particular the fixed field of $\digamma_{\mathrm{map}}$ itself is the pri
 **Proposition (the trace and the norm).** The **trace** and the **norm**
 
 $$
-\boxed{\;\mathrm{Tr}(x) = \sum_{i=0}^{f-1} \digamma_{\mathrm{map}}^i(x) = \sum_{i=0}^{f-1} x^{p^i}, \qquad N(x) = \prod_{i=0}^{f-1} \digamma_{\mathrm{map}}^i(x) = x^{\frac{q-1}{p-1}} \ (x \neq 0)\;},
+\boxed{\;\mathrm{tr}(x) = \sum_{i=0}^{f-1} \digamma_{\mathrm{map}}^i(x) = \sum_{i=0}^{f-1} x^{p^i}, \qquad N(x) = \prod_{i=0}^{f-1} \digamma_{\mathrm{map}}^i(x) = x^{\frac{q-1}{p-1}} \ (x \neq 0)\;},
 $$
 
-satisfy $\mathrm{Tr}(x) \in \mathbb{F}_p$, $N(x) \in \mathbb{F}_p^\times$ and $\digamma_{\mathrm{map}} \circ \mathrm{Tr} = \mathrm{Tr} \circ \digamma_{\mathrm{map}}$, $\digamma_{\mathrm{map}} \circ N = N \circ \digamma_{\mathrm{map}}$; the trace is a surjective $\mathbb{F}_p$-linear map $\mathbb{F}_q \to \mathbb{F}_p$ and the norm is a surjective homomorphism $\mathbb{F}_q^\times \to \mathbb{F}_p^\times$.
+satisfy $\mathrm{tr}(x) \in \mathbb{F}_p$, $N(x) \in \mathbb{F}_p^\times$ and $\digamma_{\mathrm{map}} \circ \mathrm{tr} = \mathrm{tr} \circ \digamma_{\mathrm{map}}$, $\digamma_{\mathrm{map}} \circ N = N \circ \digamma_{\mathrm{map}}$; the trace is a surjective $\mathbb{F}_p$-linear map $\mathbb{F}_q \to \mathbb{F}_p$ and the norm is a surjective homomorphism $\mathbb{F}_q^\times \to \mathbb{F}_p^\times$.
 
-**Proof.** The trace and the norm are invariant under $\digamma_{\mathrm{map}}$ because $\digamma_{\mathrm{map}}$ permutes the summands and the factors cyclically, so their values lie in the fixed field $\mathbb{F}_p$. The trace is additive and $\mathbb{F}_p$-linear because each $\digamma_{\mathrm{map}}^i$ is; it is not identically zero because the distinct field homomorphisms $\mathrm{id}, \digamma_{\mathrm{map}}, \ldots, \digamma_{\mathrm{map}}^{f-1}$ are linearly independent (Dedekind's independence lemma), so their sum $\mathrm{Tr}$ is not the zero map, and a nonzero $\mathbb{F}_p$-linear map to a field is surjective. The norm is multiplicative, its value is nonzero for nonzero $x$, and for a primitive element $\omega$ the value $N(\omega) = \omega^{(q-1)/(p-1)}$ is a primitive $(p-1)$-th root, so the norm is surjective.
+**Proof.** The trace and the norm are invariant under $\digamma_{\mathrm{map}}$ because $\digamma_{\mathrm{map}}$ permutes the summands and the factors cyclically, so their values lie in the fixed field $\mathbb{F}_p$. The trace is additive and $\mathbb{F}_p$-linear because each $\digamma_{\mathrm{map}}^i$ is; it is not identically zero because the distinct field homomorphisms $\mathrm{id}, \digamma_{\mathrm{map}}, \ldots, \digamma_{\mathrm{map}}^{f-1}$ are linearly independent (Dedekind's independence lemma), so their sum $\mathrm{tr}$ is not the zero map, and a nonzero $\mathbb{F}_p$-linear map to a field is surjective. The norm is multiplicative, its value is nonzero for nonzero $x$, and for a primitive element $\omega$ the value $N(\omega) = \omega^{(q-1)/(p-1)}$ is a primitive $(p-1)$-th root, so the norm is surjective.
 
 ## The Topological Interpretation
 
@@ -89,7 +89,7 @@ satisfy $\mathrm{Tr}(x) \in \mathbb{F}_p$, $N(x) \in \mathbb{F}_p^\times$ and $\
 
 **Example ($\mathbb{F}_4$ over $\mathbb{F}_2$).** Here $p=2$, $f=2$ and $\digamma_{\mathrm{map}}(x) = x^2$; with $\mathbb{F}_4 = \mathbb{F}_2[t]/(t^2 + t + 1)$, the element $t$ is primitive, $\digamma_{\mathrm{map}}(t) = t + 1 = t^{-1}$, and $\digamma_{\mathrm{map}}$ has order $2$ with fixed field $\mathbb{F}_2$; the two nontrivial elements $t$ and $t+1$ are exchanged, and the trace sends both to $1$.
 
-**Example ($\mathbb{F}_8$ over $\mathbb{F}_2$).** Here $f = 3$ and $\digamma_{\mathrm{map}}$ has order $3$; the fixed field of $\digamma_{\mathrm{map}}$ is $\mathbb{F}_2$, the fixed field of $\digamma_{\mathrm{map}}^2$ is also $\mathbb{F}_2$, and there are no proper intermediate fields because $3$ is prime; the trace $\mathrm{Tr}(x) = x + x^2 + x^4$ is $\mathbb{F}_2$-valued and the norm is $N(x) = x^7 = 1$ for $x \neq 0$.
+**Example ($\mathbb{F}_8$ over $\mathbb{F}_2$).** Here $f = 3$ and $\digamma_{\mathrm{map}}$ has order $3$; the fixed field of $\digamma_{\mathrm{map}}$ is $\mathbb{F}_2$, the fixed field of $\digamma_{\mathrm{map}}^2$ is also $\mathbb{F}_2$, and there are no proper intermediate fields because $3$ is prime; the trace $\mathrm{tr}(x) = x + x^2 + x^4$ is $\mathbb{F}_2$-valued and the norm is $N(x) = x^7 = 1$ for $x \neq 0$.
 
 **Example ($\mathbb{F}_{16}$ over $\mathbb{F}_2$).** Here $f = 4$; the fixed field of $\digamma_{\mathrm{map}}$ is $\mathbb{F}_2$, of $\digamma_{\mathrm{map}}^2$ is $\mathbb{F}_4$, and of $\digamma_{\mathrm{map}}^4$ is $\mathbb{F}_{16}$; the Frobenius therefore carries the unique intermediate field $\mathbb{F}_4$, which is why $\operatorname{gal}(\mathbb{F}_{16}/\mathbb{F}_2) \cong \mathbb{Z}/4$ has the single subgroup of order two.
 
@@ -99,7 +99,7 @@ satisfy $\mathrm{Tr}(x) \in \mathbb{F}_p$, $N(x) \in \mathbb{F}_p^\times$ and $\
 
 The Frobenius of the finite field $\mathbb{F}_q$, $q = p^f$, is the map $\digamma_{\mathrm{map}}(x) = x^p$. It is a field automorphism, because in characteristic $p$ the binomial theorem gives additivity and a field homomorphism is injective and hence bijective on a finite field; it fixes the prime field $\mathbb{F}_p$ and its order is the degree $f$, so that $\operatorname{Aut}(\mathbb{F}_q) = \langle \digamma_{\mathrm{map}} \rangle \cong \mathbb{Z}/f$. The fixed field of the iterate $\digamma_{\mathrm{map},a}$ is $\mathbb{F}_{p^{\gcd(a,f)}}$, so the operator and its iterates generate the lattice of subfields, which consists of the unique $\mathbb{F}_{p^d}$ for $d | f$.
 
-Additively the Frobenius is $\mathbb{F}_p$-linear and not $\mathbb{F}_q$-linear for $f > 1$; in a normal basis it is the cyclic shift, its fixed space is one-dimensional and its eigenvalues are the $f$-th roots of unity. The trace $\mathrm{Tr}(x) = \sum_{i=0}^{f-1} x^{p^i}$ is a surjective $\mathbb{F}_p$-linear map to $\mathbb{F}_p$ and the norm $N(x) = \prod_{i=0}^{f-1} x^{p^i} = x^{(q-1)/(p-1)}$ is a surjective homomorphism $\mathbb{F}_q^\times \to \mathbb{F}_p^\times$, both invariant under $\digamma_{\mathrm{map}}$. Topologically the finite field is discrete, so every operator is continuous, and the Frobenius is a topological automorphism and an isometry for the trivial absolute value, with every subfield closed; the operator is the finite model of the Frobenius of the residue field of an unramified extension of local fields.
+Additively the Frobenius is $\mathbb{F}_p$-linear and not $\mathbb{F}_q$-linear for $f > 1$; in a normal basis it is the cyclic shift, its fixed space is one-dimensional and its eigenvalues are the $f$-th roots of unity. The trace $\mathrm{tr}(x) = \sum_{i=0}^{f-1} x^{p^i}$ is a surjective $\mathbb{F}_p$-linear map to $\mathbb{F}_p$ and the norm $N(x) = \prod_{i=0}^{f-1} x^{p^i} = x^{(q-1)/(p-1)}$ is a surjective homomorphism $\mathbb{F}_q^\times \to \mathbb{F}_p^\times$, both invariant under $\digamma_{\mathrm{map}}$. Topologically the finite field is discrete, so every operator is continuous, and the Frobenius is a topological automorphism and an isometry for the trivial absolute value, with every subfield closed; the operator is the finite model of the Frobenius of the residue field of an unramified extension of local fields.
 
 ## Summary of Notation
 
@@ -112,7 +112,7 @@ Additively the Frobenius is $\mathbb{F}_p$-linear and not $\mathbb{F}_q$-linear 
 | $\operatorname{Aut}(\mathbb{F}_q) = \langle \digamma_{\mathrm{map}} \rangle \cong \mathbb{Z}/f$ | The automorphism group is cyclic of order $f$ |
 | $\mathbb{F}_q^{\digamma_{\mathrm{map},a}} = \mathbb{F}_{p^{\gcd(a,f)}}$ | The fixed field of an iterate |
 | $\{a, \digamma_{\mathrm{map}}(a), \ldots, \digamma_{\mathrm{map}}^{f-1}(a)\}$ | A normal basis |
-| $\mathrm{Tr}(x) = \sum_{i=0}^{f-1} x^{p^i}$ | The trace, $\mathbb{F}_q \to \mathbb{F}_p$ |
+| $\mathrm{tr}(x) = \sum_{i=0}^{f-1} x^{p^i}$ | The trace, $\mathbb{F}_q \to \mathbb{F}_p$ |
 | $N(x) = x^{(q-1)/(p-1)}$ | The norm, $\mathbb{F}_q^\times \to \mathbb{F}_p^\times$ |
 | $\lvert \cdot \rvert$ trivial | The trivial absolute value; the discrete topology |
 | $\digamma_{\mathrm{map}}^{f-1}$ | The inverse of the Frobenius |

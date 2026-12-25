@@ -46,7 +46,7 @@ $$
 
 the $i$ of the Minkowski weight being the central imaginary that turns the exponent into $\theta_{\mathrm{act}}$. Checked by exact quadrature, not by trusting the formula: for one hundred random positive-definite $2\times2$ matrices and one hundred random sources, and again in dimension four, the integral was computed in the eigenbasis of $A$ (where it factorises into one-dimensional quadratures) and compared with the closed form — the largest relative deviation was $8.3\times10^{-15}$ at $2\times2$ and $1.4\times10^{-14}$ at $4\times4$, which is the quadrature's own error and not the identity's. The check fixes the sign of the exponent, the one thing a reader is entitled to doubt.
 
-The leftover determinant is not zero: $(\det W)^{-1/2}$ is the vacuum's own factor, and its logarithm $\Gamma_{1}=\tfrac12\mathrm{Tr}\log W$ is the sum of one-loop diagrams with no external legs — the one-loop effective action. A computation wanting correlators divides it out; one wanting the vacuum energy keeps it. This is why stage $2$ is exact and stage $4$ approximate: the inversion and its leftover are exact, the series of which the leftover is the first term is not.
+The leftover determinant is not zero: $(\det W)^{-1/2}$ is the vacuum's own factor, and its logarithm $\Gamma_{1}=\tfrac12\mathrm{tr}\log W$ is the sum of one-loop diagrams with no external legs — the one-loop effective action. A computation wanting correlators divides it out; one wanting the vacuum energy keeps it. This is why stage $2$ is exact and stage $4$ approximate: the inversion and its leftover are exact, the series of which the leftover is the first term is not.
 
 ### 3. The inverse is the propagator
 

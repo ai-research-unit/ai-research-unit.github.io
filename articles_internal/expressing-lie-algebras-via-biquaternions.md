@@ -254,7 +254,7 @@ $\mathfrak{sl}(2,\mathbb{R})_L\oplus\mathfrak{sl}(2,\mathbb{R})_R\cong\mathfrak{
 
 Take $\mathfrak{g}=\mathbb{B}_V$, the scalar-free biquaternions, of real dimension six and trivial centre, so the sum is direct of dimension twelve. Two facts fix it.
 
-**The left copy is complex orthogonal.** For traceless $X$ the operator $\rho_L(X)$ is anti-self-adjoint for the norm, $\rho_L(X)^{T}+\rho_L(X)=0$, checked on one hundred random traceless elements with defect $0$; with a nonzero scalar part the defect is $2$, so the condition is exactly tracelessness. The reason is the multiplicativity of the norm: $N((e_t+tX)\tilde Q)=N(e_t+tX)N(\tilde Q)=(1+t^2N(X))N(\tilde Q)$, whose linear term vanishes exactly when $\operatorname{Tr}X=0$. Hence $\rho_L(\mathbb{B}_V)\subset\mathfrak{so}(4,\mathbb{C})$ and $\rho_R(\mathbb{B}_V)\subset\mathfrak{so}(4,\mathbb{C})$, the complex orthogonal algebra of the norm, of real dimension twelve.
+**The left copy is complex orthogonal.** For traceless $X$ the operator $\rho_L(X)$ is anti-self-adjoint for the norm, $\rho_L(X)^{T}+\rho_L(X)=0$, checked on one hundred random traceless elements with defect $0$; with a nonzero scalar part the defect is $2$, so the condition is exactly tracelessness. The reason is the multiplicativity of the norm: $N((e_t+tX)\tilde Q)=N(e_t+tX)N(\tilde Q)=(1+t^2N(X))N(\tilde Q)$, whose linear term vanishes exactly when $\operatorname{tr}X=0$. Hence $\rho_L(\mathbb{B}_V)\subset\mathfrak{so}(4,\mathbb{C})$ and $\rho_R(\mathbb{B}_V)\subset\mathfrak{so}(4,\mathbb{C})$, the complex orthogonal algebra of the norm, of real dimension twelve.
 
 **The two copies fill it.** The twelve operators are independent, of rank $12$, so the sum is a twelve-dimensional subalgebra of a twelve-dimensional algebra, hence the whole:
 $\rho_L(\mathbb{B}_V)+\rho_R(\mathbb{B}_V)=\mathfrak{so}(4,\mathbb{C})$. Its Killing form has signature $(6,6)$, and each of the two summands alone has signature $(3,3)$.
@@ -278,17 +278,17 @@ of real dimension $32$. The isomorphism is the entrywise $\mathsf{M}_2$: the arr
 Two operations come with the array. The **star-transpose** is $(Y^{*})_{\lambda\rho}=(Y_{\rho\lambda})^{*}$, the star applied entrywise after transposition, and its image is the conjugate transpose: computed on one hundred random arrays, $\mathsf{M}_4(Y^{*})=\mathsf{M}_4(Y)^{\dagger}$ with defect $0$. The **trace** is the trace of the image, and it reads in coefficients as twice the scalar coefficient of the two diagonal slots,
 
 $$
-\operatorname{Tr}Y=\operatorname{tr}\mathsf{M}_4(Y)=2\bigl(Y_{00}+Y_{11}\bigr)_t ,
+\operatorname{tr}Y=\operatorname{tr}\mathsf{M}_4(Y)=2\bigl(Y_{00}+Y_{11}\bigr)_t ,
 $$
 
-because the $2\times2$ image of one slot has trace $2\,\mathrm{Sc}(\tilde Q)=2Q_t$, and the two diagonal slots add. Computed on one hundred random arrays, the defect is $8.9\times10^{-16}$. Note that $\operatorname{Tr}Y$ is complex, so the trace condition is two real conditions on the scalar coefficient, and not the vanishing of the biquaternion $Y_{00}+Y_{11}$.
+because the $2\times2$ image of one slot has trace $2\,\mathrm{Sc}(\tilde Q)=2Q_t$, and the two diagonal slots add. Computed on one hundred random arrays, the defect is $8.9\times10^{-16}$. Note that $\operatorname{tr}Y$ is complex, so the trace condition is two real conditions on the scalar coefficient, and not the vanishing of the biquaternion $Y_{00}+Y_{11}$.
 
 ### $\mathfrak{su}(4)\cong\mathfrak{so}(6)$
 
 The anti-Hermitian traceless part of $M_4(\mathbb{C})$ is $\mathfrak{su}(4)$, of real dimension $15$. Transcribed to arrays it is
 
 $$
-\mathfrak{su}(4)=\{Y\in\mathbb{B}^{2\times2}:Y^{*}=-Y,\ \operatorname{Tr}Y=0\},
+\mathfrak{su}(4)=\{Y\in\mathbb{B}^{2\times2}:Y^{*}=-Y,\ \operatorname{tr}Y=0\},
 $$
 
 that is: anti-Hermitian for the star-transpose, and with vanishing trace. Computed as the null space of the two conditions, the dimension is $15$ and the conditions hold on the basis to $4\times10^{-16}$; the Killing form is negative definite, of signature $(0,15)$, as a compact algebra must be.
@@ -302,7 +302,7 @@ The isomorphism $\mathfrak{su}(4)\cong\mathfrak{so}(6)$ of the two real algebras
 Take the form with matrix $G=\operatorname{diag}(e_t,-e_t)$ in the two slots, of image $\operatorname{diag}(1,1,-1,-1)$, and put
 
 $$
-\mathfrak{su}(2,2)=\{Y\in\mathbb{B}^{2\times2}:Y^{*}G+GY=0,\ \operatorname{Tr}Y=0\}.
+\mathfrak{su}(2,2)=\{Y\in\mathbb{B}^{2\times2}:Y^{*}G+GY=0,\ \operatorname{tr}Y=0\}.
 $$
 
 The image of the first condition is $X^{\dagger}G+GX=0$ with $G=\operatorname{diag}(1,1,-1,-1)$, because the star-transpose is the dagger and $G$ is carried by the slots. Computed as a null space, the dimension is $15$; the first condition holds on the basis to $2.4\times10^{-16}$; the trace condition holds to $4.3\times10^{-16}$; and the Killing form has signature $(8,7)$, which is the signature of the real form $\mathfrak{su}(2,2)$ of $\mathfrak{sl}(4,\mathbb{C})$, with eight non-compact and seven compact directions.

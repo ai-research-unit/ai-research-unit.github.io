@@ -92,7 +92,7 @@ The integer $r$ is then the number of conjugacy classes of $G$, by the character
 Assume for this section that $F=\mathbb{C}$, so that the Wedderburn factors are matrix algebras over $\mathbb{C}$ and the simple modules are absolutely irreducible. For a finite-dimensional representation $\rho: G\to GL(V)$, the **character** is the function
 
 $$
-\chi_V : G \longrightarrow \mathbb{C}, \qquad \chi_V(g)=\operatorname{Tr}\rho(g).
+\chi_V : G \longrightarrow \mathbb{C}, \qquad \chi_V(g)=\operatorname{tr}\rho(g).
 $$
 
 It depends only on the isomorphism class of $V$, because the trace is invariant under conjugation. The following are immediate from the linear algebra of the trace.
@@ -100,7 +100,7 @@ It depends only on the isomorphism class of $V$, because the trace is invariant 
 - $\chi_V(1)=\dim_{\mathbb{C}}V$.
 - $\chi_V(hgh^{-1})=\chi_V(g)$: the character is a **class function**.
 - $\chi_V(g^{-1})=\overline{\chi_V(g)}$, because $\rho(g^{-1})=\rho(g)^{-1}$ has eigenvalues the inverses of the eigenvalues of $\rho(g)$, which are roots of unity.
-- $\chi_{V\oplus W}=\chi_V+\chi_W$ and $\chi_{V\otimes W}=\chi_V\chi_W$, the second since $\operatorname{Tr}(A\otimes B)=\operatorname{Tr}A\operatorname{Tr}B$.
+- $\chi_{V\oplus W}=\chi_V+\chi_W$ and $\chi_{V\otimes W}=\chi_V\chi_W$, the second since $\operatorname{tr}(A\otimes B)=\operatorname{tr}A\operatorname{tr}B$.
 - $\chi_{V^*}(g)=\chi_V(g^{-1})=\overline{\chi_V(g)}$ for the dual.
 
 The characters of the irreducible representations are the **irreducible characters**, and they are the simple characters of the group algebra.
@@ -271,7 +271,7 @@ with five irreducible characters of degrees $1,1,1,1,2$ and $\sum_i d_i^2=8=|Q_8
 
 A representation of a group $G$ over a field $F$ is a group homomorphism $G\to GL_F(V)$, equivalently a left module over the group algebra $F[G]$, and the two notions form equivalent categories. Submodules, quotients, direct sums, duality and tensor products of representations are the corresponding module constructions, the tensor product existing because $F[G]$ is a Hopf algebra with comultiplication $\Delta(g)=g\otimes g$. When $G$ is finite and $\operatorname{char} F$ does not divide $|G|$, Maschke's theorem makes $F[G]$ semisimple and every representation completely reducible; the Wedderburn–Artin theorem then writes $F[G]\cong\prod_i M_{n_i}(D_i)$, with $|G|=\sum_i n_i^2\dim_F D_i$, and over an algebraically closed field of characteristic zero this is $|G|=\sum_i d_i^2$ with the number of factors equal to the number of conjugacy classes.
 
-Over $\mathbb{C}$, the character $\chi_V(g)=\operatorname{Tr}\rho(g)$ is a class function, additive on direct sums, multiplicative on tensor products, and the irreducible characters are orthonormal under $\langle\chi,Ξ_{\mathrm{wfn}}\rangle_G=|G|^{-1}\sum_g\chi(g)\overline{Ξ_{\mathrm{wfn}}(g)}$; the second orthogonality relation gives orthogonality down the columns of the character table, so that the number of irreducible characters equals the number of conjugacy classes, and the multiplicity of an irreducible in any representation is an inner product of characters. The regular representation has character $|G|\delta_{g,1}$ and decomposes as $\bigoplus_i V_i^{\oplus d_i}$, so its dimension identity is $\sum_i d_i^2=|G|$. Tensor products decompose with the Clebsch–Gordan multiplicities $c_{ijk}=\langle\chi_i\chi_j,\chi_k\rangle$, which give the representation ring $R(G)$ its multiplication; for $S_3$ the computation $V_{\mathrm{std}}\otimes V_{\mathrm{std}}\cong V_{\mathrm{triv}}\oplus V_{\mathrm{sign}}\oplus V_{\mathrm{std}}$ illustrates the general formula, and the Lie-theoretic Clebsch–Gordan rule is the continuous analogue, treated in the companion Lie theory article. Induction and restriction are extension and restriction of scalars along $F[H]\hookrightarrow F[G]$ and satisfy Frobenius reciprocity. Every result is a statement about modules over the group algebra, and none of them requires a physical interpretation.
+Over $\mathbb{C}$, the character $\chi_V(g)=\operatorname{tr}\rho(g)$ is a class function, additive on direct sums, multiplicative on tensor products, and the irreducible characters are orthonormal under $\langle\chi,Ξ_{\mathrm{wfn}}\rangle_G=|G|^{-1}\sum_g\chi(g)\overline{Ξ_{\mathrm{wfn}}(g)}$; the second orthogonality relation gives orthogonality down the columns of the character table, so that the number of irreducible characters equals the number of conjugacy classes, and the multiplicity of an irreducible in any representation is an inner product of characters. The regular representation has character $|G|\delta_{g,1}$ and decomposes as $\bigoplus_i V_i^{\oplus d_i}$, so its dimension identity is $\sum_i d_i^2=|G|$. Tensor products decompose with the Clebsch–Gordan multiplicities $c_{ijk}=\langle\chi_i\chi_j,\chi_k\rangle$, which give the representation ring $R(G)$ its multiplication; for $S_3$ the computation $V_{\mathrm{std}}\otimes V_{\mathrm{std}}\cong V_{\mathrm{triv}}\oplus V_{\mathrm{sign}}\oplus V_{\mathrm{std}}$ illustrates the general formula, and the Lie-theoretic Clebsch–Gordan rule is the continuous analogue, treated in the companion Lie theory article. Induction and restriction are extension and restriction of scalars along $F[H]\hookrightarrow F[G]$ and satisfy Frobenius reciprocity. Every result is a statement about modules over the group algebra, and none of them requires a physical interpretation.
 
 ## Summary of Notation
 
@@ -285,7 +285,7 @@ Over $\mathbb{C}$, the character $\chi_V(g)=\operatorname{Tr}\rho(g)$ is a class
 | $\operatorname{Rep}_F(G)$ | category of representations, $\cong\operatorname{Mod}(F[G])$ |
 | $\operatorname{End}_G(V)$ | intertwining operators, $\cong\operatorname{End}_{F[G]}(V)$ |
 | $\Delta$, $\varepsilon$, $S$ | comultiplication, counit, antipode of $F[G]$ |
-| $\chi_V(g)=\operatorname{Tr}\rho(g)$ | character of $V$ |
+| $\chi_V(g)=\operatorname{tr}\rho(g)$ | character of $V$ |
 | $\langle\chi,Ξ_{\mathrm{wfn}}\rangle_G=\frac{1}{|G|}\sum_g\chi(g)\overline{Ξ_{\mathrm{wfn}}(g)}$ | inner product of class functions |
 | $\chi_i$, $d_i$ | irreducible characters and their degrees |
 | $r$ | number of irreducible complex characters, $=$ number of conjugacy classes |

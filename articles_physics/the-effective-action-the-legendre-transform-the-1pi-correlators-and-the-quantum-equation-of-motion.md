@@ -33,7 +33,7 @@ $$
 since the Legendre transform of a sum of independent functionals is the sum of the Legendre transforms.
 - **The one-loop term.** The first quantum correction to the effective action is the functional determinant,
 $$
-\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}),
+\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{4\pi}\,\mathrm{tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}),
 $$
 where $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ is the second variation of the action about the classical field. In the biquaternion framework $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ is an operator on the module, and the trace is taken in the scalar pairing; the determinant is the subject of *The Functional Determinant in Biquaternionic Form*.
 - **The vacuum condition.** The classical field that extremizes $\Gamma$ is the theory's vacuum expectation value, and in the framework the tree-level vacuum is a **minimal idempotent** of $\mathbb{B}_{\Psi}$, selected by the sign of the quadratic term, as *The Biquaternion Vacuum as a Minimal Idempotent* establishes. The effective-action version of that statement is that the vacuum minimizes the effective potential on the manifold of normalizable states.
@@ -135,7 +135,7 @@ $$
 $$
 The tree term is the classical action. The one-loop term is the functional determinant of the second variation,
 $$
-\boxed{\;\Gamma_1[\tilde{Ξ}_{\mathrm{cl}}] = \frac12\,\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]\;},
+\boxed{\;\Gamma_1[\tilde{Ξ}_{\mathrm{cl}}] = \frac12\,\mathrm{tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]\;},
 $$
 evaluated on the module, with $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ the operator of the quadratic fluctuations about the classical field. In the biquaternion framework $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ is an operator on the module and the trace is taken in the scalar pairing of the algebra, so the one-loop effective action is the logarithm of a determinant of $\mathbb{B}$-module operators. This is the object that the next article computes.
 
@@ -155,13 +155,13 @@ because $\log$ of a product is a sum. The Legendre transform of a sum of indepen
 $$
 \boxed{\;\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = \Gamma_-[\tilde{Ξ}_{\mathrm{cl},-}]+\Gamma_+[\tilde{Ξ}_{\mathrm{cl},+}]\;}.
 $$
-At one loop the same statement holds with $\Gamma_{1,\pm}=\tfrac12\mathrm{Tr}\log S_\pm^{(2)}$, and the determinant factorizes, $\det S^{(2)}=\det S_-^{(2)}\det S_+^{(2)}$.
+At one loop the same statement holds with $\Gamma_{1,\pm}=\tfrac12\mathrm{tr}\log S_\pm^{(2)}$, and the determinant factorizes, $\det S^{(2)}=\det S_-^{(2)}\det S_+^{(2)}$.
 
 **What breaks the factorization.** Any term that is not sector-diagonal — that is, one that carries each of $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ into itself. The three candidates, in order of importance, are: an interaction that couples the sectors, such as a term built from $\mathrm{Sc}(\tilde{Ξ}\tilde{Ξ}^{\natural}\tilde{Ξ}\tilde{Ξ}^{\natural})$ with a non-central contraction; a kinetic operator that is not central; and the value-mixing Dirac mass. A central scalar theory factorizes at all loops.
 
 **The factorized one-loop structure.** For the free biquaternion scalar the one-loop effective action is the sum
 $$
-\Gamma_1 = \frac12\mathrm{Tr}\log\big(-\Box_\Phi+4\pi^{2}\nu_m^{2}\big)\Big|_{\mathbb{B}_{\Phi}} + \frac12\mathrm{Tr}\log\big(-\Box_\Phi+4\pi^{2}\nu_m^{2}\big)\Big|_{\mathbb{B}_{\Psi}} ,
+\Gamma_1 = \frac12\mathrm{tr}\log\big(-\Box_\Phi+4\pi^{2}\nu_m^{2}\big)\Big|_{\mathbb{B}_{\Phi}} + \frac12\mathrm{tr}\log\big(-\Box_\Phi+4\pi^{2}\nu_m^{2}\big)\Big|_{\mathbb{B}_{\Psi}} ,
 $$
 and, because the two sectors are isomorphic as real vector spaces and the operator is the same central scalar, the two terms are equal. The two sectors are not independent field copies — they are related by multiplication by the central $i$, $\mathbb{B}_{\Phi}=i\mathbb{B}_{\Psi}$ — so this is a component count and not a doubling of the field content; the same caution applies as in *The Functional Integral in Biquaternionic Form* and *The Harmonic Oscillator in Biquaternionic Form*.
 
@@ -204,27 +204,27 @@ S[\tilde{Ξ}_{\mathrm{cl}}+\delta\tilde{Ξ}] = S[\tilde{Ξ}_{\mathrm{cl}}] + \tf
 $$
 where the linear term vanishes by the classical equation of motion, $\delta S/\delta\tilde{Ξ}_{\mathrm{cl}}=0$. The Gaussian integral over the fluctuation $\delta\tilde{Ξ}$ gives
 $$
-W[\tilde J_{\Phi}] = S[\tilde{Ξ}_{\mathrm{cl}}] + \tfrac12\big\langle  \tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\big\rangle  -\frac{i}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}) ,
+W[\tilde J_{\Phi}] = S[\tilde{Ξ}_{\mathrm{cl}}] + \tfrac12\big\langle  \tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\big\rangle  -\frac{i}{4\pi}\,\mathrm{tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}) ,
 $$
 so that
 $$
-\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] -\frac{i}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}})
+\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] -\frac{i}{4\pi}\,\mathrm{tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}})
 \;\;\xrightarrow[\text{Euclidean}]{}\;\;
-S_E[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{4\pi}\,\mathrm{Tr}\log  S_E^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}),
+S_E[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{4\pi}\,\mathrm{tr}\log  S_E^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}),
 $$
 the last form under the Wick rotation that turns $iS$ into $-S_E$. The logarithm of the fluctuation operator's determinant is thus the whole of the one-loop effective action, and its regularization is the source of the conformal anomaly of *The Conformal Anomaly in Biquaternionic Form*.
 
-**Biquaternion content.** Two features are the algebra's. First, $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ acts on the field's fibre, the algebra, so its determinant is a determinant on four complex dimensions — eight real — per mode, and the trace in $\mathrm{Tr}\log$ is the trace of the image on the algebra, which is $4\,\mathrm{Sc}$: the $2\times2$ trace of one minimal left ideal, $2\,\mathrm{Sc}$, doubled by the second ideal. Second, when $S^{(2)}$ is central the logarithm factorizes over the sectors, giving the factorized one-loop expressions above. These are the only two places the algebra enters; the rest — the loop integral, the regularization, the renormalization — is standard.
+**Biquaternion content.** Two features are the algebra's. First, $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ acts on the field's fibre, the algebra, so its determinant is a determinant on four complex dimensions — eight real — per mode, and the trace in $\mathrm{tr}\log$ is the trace of the image on the algebra, which is $4\,\mathrm{Sc}$: the $2\times2$ trace of one minimal left ideal, $2\,\mathrm{Sc}$, doubled by the second ideal. Second, when $S^{(2)}$ is central the logarithm factorizes over the sectors, giving the factorized one-loop expressions above. These are the only two places the algebra enters; the rest — the loop integral, the regularization, the renormalization — is standard.
 
 ### The Proper-Time Form
 
 The determinant is often traded for an integral over a **proper time** $s$, by
 $$
-\frac12\,\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] = -\frac12\int_0^\infty\frac{ds}{s}\;\mathrm{Tr}\,\exp(-s\,S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]),
+\frac12\,\mathrm{tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] = -\frac12\int_0^\infty\frac{ds}{s}\;\mathrm{tr}\,\exp(-s\,S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]),
 $$
 which is exact when the integral converges and is defined by regularization otherwise. In the biquaternion framework $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ is an operator on the module and the trace is the pairing, so the integrand is a one-loop **heat kernel** on the module,
 $$
-K(s) = \mathrm{Tr}\,\exp(-s\,S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]) ,
+K(s) = \mathrm{tr}\,\exp(-s\,S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]) ,
 $$
 whose small-$s$ expansion
 $$
@@ -265,7 +265,7 @@ in the Euclidean sign fixed in the previous section. Both $W$ and $\Gamma$ are e
 **Three places the analogy stops.**
 
 - **Both classical against both quantum.** $\mathrm{Lag}$ and $H$ are functions of numbers, and $\frac{1}{2\pi}$ appears in neither. $W$ and $\Gamma$ carry $\frac{1}{2\pi}$ in their definitions, and the step that inserts it, $S\to Z$, is the functional integral, which has no mechanical counterpart. The mechanical transform is a change of variables between two classical descriptions; this one is a change of variables between two quantum ones.
-- **Local against non-local.** $H$ is a function of the variables at one point, and the constraint count is read at that point. $\Gamma$ is non-local at every loop: the one-loop term $\Gamma_1=\tfrac12\mathrm{Tr}\log S^{(2)}$ is the logarithm of the determinant of the fluctuation operator, so in momentum space it is a logarithm of the inverse propagator, and the term is a functional of the field at separated points. That is why *The Effective Action of the Standard Model* calls each loop term a nonlocal functional at fixed dimension. The non-locality belongs to the loop and not to the transform, and it has no counterpart in $H$.
+- **Local against non-local.** $H$ is a function of the variables at one point, and the constraint count is read at that point. $\Gamma$ is non-local at every loop: the one-loop term $\Gamma_1=\tfrac12\mathrm{tr}\log S^{(2)}$ is the logarithm of the determinant of the fluctuation operator, so in momentum space it is a logarithm of the inverse propagator, and the term is a functional of the field at separated points. That is why *The Effective Action of the Standard Model* calls each loop term a nonlocal functional at fixed dimension. The non-locality belongs to the loop and not to the transform, and it has no counterpart in $H$.
 - **The anomaly has no mechanical analogue.** A symmetry of $S$ that fails in $\Gamma$ fails through the regulated measure, as *The Conformal Anomaly in Biquaternionic Form* records. $\mathrm{Lag}$ and $H$ share their symmetries exactly, since Noether's theorem holds in both, and no transform alone can break one.
 
 **The row that does not carry over.** In the standard pairing the Hamiltonian is also where quantisation is easiest, because $\{q,p\}=1$ is promoted to a commutator. Nothing of the kind holds here: no pair inside $\mathbb{B}$ has a nonzero central commutator, so the algebra carries no Heisenberg pair, as *Similitudes Between the Poisson Bracket and the Quantum Commutator* and *The Non-Quantum Limit of the Action Principle and the Lagrangian* establish. The effective action does not supply one either. The passage $W\to\Gamma$ is therefore a statement about what is manifest and not a route to a canonical algebra.
@@ -278,7 +278,7 @@ in the Euclidean sign fixed in the previous section. Both $W$ and $\Gamma$ are e
 - The connected and effective functionals are the quadratic forms $W=\tfrac12\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}{}^{-1}\tilde J_{\Phi}\rangle$ and $\Gamma=\tfrac12\langle\tilde{Ξ}_{\mathrm{cl}},W_{\mathrm{kinetic}}\tilde{Ξ}_{\mathrm{cl}}\rangle$ for a free theory, with the inverse-Hessian relation and the Legendre identity; verified in finite dimension.
 - The Legendre transform is taken on the module, and its convexity is convexity in the real form $\langle\tilde{Q},\tilde{Q}_1\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$, which is positive definite on the algebra; the sector split enters through the orthogonality of the sectors.
 - For a sector-diagonal action the effective action factorizes, $\Gamma=\Gamma_-+\Gamma_+$, at tree level and at one loop, with the determinant factorizing.
-- The one-loop effective action is $\Gamma_1=\tfrac12\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$, the logarithm of a module determinant.
+- The one-loop effective action is $\Gamma_1=\tfrac12\mathrm{tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$, the logarithm of a module determinant.
 
 **Standard, and transcribed.**
 - The loop expansion, the 1PI interpretation, the Coleman–Weinberg potential, the Maxwell construction as convexification, and the free-energy Legendre structure.
@@ -309,7 +309,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 
 ## Summary
 
-The connected functional and the effective action of a biquaternion field are functionals on the module, built from the real form $\langle\tilde{Q},\tilde{Q}_1\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$. For a free theory they are the quadratics $W[\tilde J_{\Phi}]=\tfrac12\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}{}^{-1}\tilde J_{\Phi}\rangle$ and $\Gamma[\tilde{Ξ}_{\mathrm{cl}}]=\tfrac12\langle\tilde{Ξ}_{\mathrm{cl}},W_{\mathrm{kinetic}}\tilde{Ξ}_{\mathrm{cl}}\rangle$, with $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$, the inverse-Hessian relation $\Gamma^{(2)}W^{(2)}=I$, and the Legendre identity $W+\Gamma=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$ at $\tilde{Ξ}_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$ — all verified in finite dimension. The one-loop effective action is the logarithm of the module determinant of the second variation, $\Gamma_1=\tfrac12\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$, which the next article computes and regularizes.
+The connected functional and the effective action of a biquaternion field are functionals on the module, built from the real form $\langle\tilde{Q},\tilde{Q}_1\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$. For a free theory they are the quadratics $W[\tilde J_{\Phi}]=\tfrac12\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}{}^{-1}\tilde J_{\Phi}\rangle$ and $\Gamma[\tilde{Ξ}_{\mathrm{cl}}]=\tfrac12\langle\tilde{Ξ}_{\mathrm{cl}},W_{\mathrm{kinetic}}\tilde{Ξ}_{\mathrm{cl}}\rangle$, with $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$, the inverse-Hessian relation $\Gamma^{(2)}W^{(2)}=I$, and the Legendre identity $W+\Gamma=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$ at $\tilde{Ξ}_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$ — all verified in finite dimension. The one-loop effective action is the logarithm of the module determinant of the second variation, $\Gamma_1=\tfrac12\mathrm{tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$, which the next article computes and regularizes.
 
 Because a central kinetic operator does not mix the material and informational sectors, the effective action factorizes, $\Gamma=\Gamma_-+\Gamma_+$, at tree level and at one loop, with the determinant factorizing with it; any non-central term — an interaction, a non-central kinetic operator, or the value-mixing Dirac mass — breaks the factorization. The tree-level effective potential $V=\tfrac12 m^2\langle\tilde{Ξ}_{\mathrm{cl}},\tilde{Ξ}_{\mathrm{cl}}\rangle$ has its minimum at the symmetric point $\tilde{Ξ}_{\mathrm{cl}}=0$; in a one-mode truncation the ground state is a minimal idempotent of $\mathbb{B}_{\Psi}$, the field-theoretic counterpart of the vacuum-selection rule of *The Biquaternion Vacuum as a Minimal Idempotent*.
 
@@ -333,7 +333,7 @@ The transform is the same operation as the passage from a Lagrangian to a Hamilt
 | $\mathrm{Lag}\leftrightarrow W$, $H\leftrightarrow\Gamma$ | Correspondence with the mechanical transform; $S$ is the skeleton beneath the pair |
 | $\Gamma^{(2)}W^{(2)}=I$, $W+\Gamma=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$ | Inverse-Hessian relation; Legendre identity |
 | $\Gamma=S+\frac{1}{2\pi}\,\Gamma_{1}+\cdots$ | Loop expansion |
-| $\Gamma_1=\tfrac12\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | One-loop effective action |
+| $\Gamma_1=\tfrac12\mathrm{tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | One-loop effective action |
 | $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | Second variation of the action on the module |
 | $\Gamma=\Gamma_-+\Gamma_+$ | Sector factorization for a central (sector-diagonal) action |
 | $V_{\mathrm{eff}}(\tilde{Ξ}_{\mathrm{cl}})=-\Gamma/\text{vol}$ | Effective potential |
@@ -356,4 +356,4 @@ The transform is the same operation as the passage from a Lagrangian to a Hamilt
 - P. B. Gilkey, *Invariance Theory, the Heat Equation, and the Atiyah–Singer Index Theorem* (Publish or Perish, 1984), for the Seeley–DeWitt coefficients and their geometric content.
 - J. S. Schwinger, "On gauge invariance and vacuum polarization," *Physical Review* **82** (1951) 664–679, for the proper-time representation of the one-loop determinant.
 - P. Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the module on which the fluctuation operator and its determinant are taken.
-- Companion articles: [The Functional Integral in Biquaternionic Form](the-functional-integral-in-biquaternionic-form.html), for $Z[\tilde J_{\Phi}]$, the real form, and the sector factorization; [The Functional Determinant in Biquaternionic Form](the-functional-determinant-in-biquaternionic-form.html), for the computation and regularization of $\mathrm{Tr}\log S^{(2)}$; [The Conformal Anomaly in Biquaternionic Form](the-conformal-anomaly-in-biquaternionic-form.html), for the anomalous part of the one-loop effective action; [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html), for the vacuum as a minimal idempotent and the one-mode two-level structure; [The Hermitian GNS Construction in the Biquaternion Framework](the-hermitian-gns-construction-in-the-biquaternion-framework.html), for the state space on which the vacuum expectation is taken; [The Feynman Propagator in Biquaternionic Form](the-feynman-propagator-in-biquaternionic-form.html) and [The S-Matrix in Biquaternionic Form](the-s-matrix-in-biquaternionic-form.html), for the propagator and the trace conventions.
+- Companion articles: [The Functional Integral in Biquaternionic Form](the-functional-integral-in-biquaternionic-form.html), for $Z[\tilde J_{\Phi}]$, the real form, and the sector factorization; [The Functional Determinant in Biquaternionic Form](the-functional-determinant-in-biquaternionic-form.html), for the computation and regularization of $\mathrm{tr}\log S^{(2)}$; [The Conformal Anomaly in Biquaternionic Form](the-conformal-anomaly-in-biquaternionic-form.html), for the anomalous part of the one-loop effective action; [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html), for the vacuum as a minimal idempotent and the one-mode two-level structure; [The Hermitian GNS Construction in the Biquaternion Framework](the-hermitian-gns-construction-in-the-biquaternion-framework.html), for the state space on which the vacuum expectation is taken; [The Feynman Propagator in Biquaternionic Form](the-feynman-propagator-in-biquaternionic-form.html) and [The S-Matrix in Biquaternionic Form](the-s-matrix-in-biquaternionic-form.html), for the propagator and the trace conventions.

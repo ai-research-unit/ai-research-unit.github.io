@@ -66,7 +66,7 @@ The density is a divergence of a Chern–Simons current, $F\tilde F=\partial_{\i
 
 The measure's phase changes under a chiral rotation by the index of the Dirac operator, and the change is the triangle coefficient. Four conditions — $\sum Y=0$, $\sum Y^{3}=0$, $\sum YT_{3}^{2}=0$, the triplet sum — make the phase cancel between the twelve species, verified generation by generation and **transcribed, not derived**, because the framework has no chiral group of its own.
 
-The reason they are four and not six is worth keeping: the coefficients are $\mathrm{Tr}_R[T_{a}\{T_{b},T_{c}\}]$ for every triple the theory gauges, and for this spectrum the independent ones are $\sum Y$, $\sum Y^{3}$, $\sum YT_{3}^{2}$ and the triplet sum. The corpus's anomaly article verifies those four; a list of six would be a list of one condition written twice.
+The reason they are four and not six is worth keeping: the coefficients are $\mathrm{tr}_R[T_{a}\{T_{b},T_{c}\}]$ for every triple the theory gauges, and for this spectrum the independent ones are $\sum Y$, $\sum Y^{3}$, $\sum YT_{3}^{2}$ and the triplet sum. The corpus's anomaly article verifies those four; a list of six would be a list of one condition written twice.
 
 ### 7. The expansion point is not a gauge choice
 

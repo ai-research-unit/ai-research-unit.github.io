@@ -51,7 +51,7 @@ For hypercharge the abelian gauge boson has no self-interaction. The only contri
 
 $$
 16\pi^2\beta_{g_{\mathrm Y}}
-=\frac13\operatorname{Tr}_{\text{scalar}}Y^2\,g_{\mathrm Y}^3
+=\frac13\operatorname{tr}_{\text{scalar}}Y^2\,g_{\mathrm Y}^3
 =\frac13\left(\frac12\right)g_{\mathrm Y}^3
 =\frac16 g_{\mathrm Y}^3 .
 $$
@@ -189,7 +189,7 @@ There is no $g_s$ or colour contribution because the colour group is absent. The
 
 ## Checks on the One-Loop Coefficients
 
-First, the $\mathrm{SU}(2)_L$ coefficient is $-\tfrac{43}{6}=-\tfrac{22}{3}+\tfrac16$, with the pure-gauge antiscreening and the single-doublet screening; there is no fermion $+4$ term. Second, the hypercharge coefficient is $+\tfrac16$, from the scalar trace $\operatorname{Tr}Y^2=\tfrac12$; there is no fermion trace. Third, the quartic beta has the scalar $24\lambda^2$, the mixed $-(9g^2+3g_{\mathrm Y}^2)\lambda$ and the pure gauge $\tfrac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$ terms, with no Yukawa terms. Fourth, at the quoted physical couplings the numerical values are $16\pi^2\beta_g\simeq-1.984$, $16\pi^2\beta_{g_{\mathrm Y}}\simeq0.00761$ and $16\pi^2\beta_\lambda\simeq0.1068$, corresponding to $\beta_g\simeq-0.01257$, $\beta_{g_{\mathrm Y}}\simeq4.82\times10^{-5}$ and $\beta_\lambda\simeq6.76\times10^{-4}$. Fifth, there is no $g_s$, colour, Yukawa or independent $\theta_W$ beta function. Sixth, $\beta_g<0$ gives asymptotic freedom of $\mathrm{SU}(2)_L$ and $\beta_{g_{\mathrm Y}}>0$ gives weak screening. These checks verify the coefficients and their physical interpretation.
+First, the $\mathrm{SU}(2)_L$ coefficient is $-\tfrac{43}{6}=-\tfrac{22}{3}+\tfrac16$, with the pure-gauge antiscreening and the single-doublet screening; there is no fermion $+4$ term. Second, the hypercharge coefficient is $+\tfrac16$, from the scalar trace $\operatorname{tr}Y^2=\tfrac12$; there is no fermion trace. Third, the quartic beta has the scalar $24\lambda^2$, the mixed $-(9g^2+3g_{\mathrm Y}^2)\lambda$ and the pure gauge $\tfrac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$ terms, with no Yukawa terms. Fourth, at the quoted physical couplings the numerical values are $16\pi^2\beta_g\simeq-1.984$, $16\pi^2\beta_{g_{\mathrm Y}}\simeq0.00761$ and $16\pi^2\beta_\lambda\simeq0.1068$, corresponding to $\beta_g\simeq-0.01257$, $\beta_{g_{\mathrm Y}}\simeq4.82\times10^{-5}$ and $\beta_\lambda\simeq6.76\times10^{-4}$. Fifth, there is no $g_s$, colour, Yukawa or independent $\theta_W$ beta function. Sixth, $\beta_g<0$ gives asymptotic freedom of $\mathrm{SU}(2)_L$ and $\beta_{g_{\mathrm Y}}>0$ gives weak screening. These checks verify the coefficients and their physical interpretation.
 
 ## Standing
 

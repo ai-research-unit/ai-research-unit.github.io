@@ -19,7 +19,7 @@
 
 5. **Same marginals, different states.** $\lvert\Phi_{+}\rangle$ and $\lvert+\rangle\lvert0\rangle$ have identical corner traces and identical corner spectra, and one is maximally entangled. Their corners differ as matrices, in the position of a single $\tfrac12$.
 
-6. **The reduction is a sum over one family.** $\operatorname{Tr}_{2}\rho$ keeps the entries diagonal in the second index and discards the cross blocks; for both states above it is $\tfrac12\mathrm I$, so an agreeing reduction does not mean an agreeing state.
+6. **The reduction is a sum over one family.** $\operatorname{tr}_{2}\rho$ keeps the entries diagonal in the second index and discards the cross blocks; for both states above it is $\tfrac12\mathrm I$, so an agreeing reduction does not mean an agreeing state.
 
 ## One-Sentence Version
 

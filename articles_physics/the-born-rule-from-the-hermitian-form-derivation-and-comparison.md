@@ -57,7 +57,7 @@ Four properties follow immediately from the algebra and are the whole derivation
 
 1. **Reality.** On $\mathbb B_\Psi$, $\mathrm{Sc}(\tilde\varrho_\Psi\tilde E_\Psi)$ is the scalar part of a product of Hermitian elements. Its conjugate is $\mathrm{Sc}(\tilde E_\Psi\tilde\varrho_\Psi)=\mathrm{Sc}(\tilde\varrho_\Psi\tilde E_\Psi)$ by cyclicity of the scalar part, so the weight is real.
 
-2. **Positivity.** For the state and the effect, $2\,\mathrm{Sc}$ is the trace in the $\mathsf M_2(\mathbb C)$ image. The image of $\tilde\varrho_\Psi$ is a positive matrix and that of $\tilde E_\Psi$ is a positive matrix, so $\operatorname{Tr}(\varrho E)\ge0$; the weight is non-negative.
+2. **Positivity.** For the state and the effect, $2\,\mathrm{Sc}$ is the trace in the $\mathsf M_2(\mathbb C)$ image. The image of $\tilde\varrho_\Psi$ is a positive matrix and that of $\tilde E_\Psi$ is a positive matrix, so $\operatorname{tr}(\varrho E)\ge0$; the weight is non-negative.
 
 3. **Normalisation.** At $\tilde E_\Psi=e_t$, $p(e_t)=2\,\mathrm{Sc}(\tilde\varrho_\Psi)=1$. For a POVM $\{\tilde E_{\Psi,k}\}$ with $\sum_k\tilde E_{\Psi,k}=e_t$, linearity gives $\sum_k p(\tilde E_{\Psi,k})=1$.
 
@@ -114,15 +114,15 @@ For the observable $\tilde H_\Psi=\tfrac{\omega}{2}i e_z$, the eigenvalues are $
 $$
 2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\tilde H_\Psi\bigr)=\vec s_\Psi\cdot\vec h_\Psi=0.4\cdot\tfrac{\omega}{2}=0.2\,\omega,
 $$
-while the spectral sum gives $0.7(\omega/2)+0.3(-\omega/2)=0.2\,\omega$. The same number is obtained from the matrix trace $\operatorname{Tr}(\varrho H)$ in the $\mathsf M_2(\mathbb C)$ image. The check is exact arithmetic, not a fit.
+while the spectral sum gives $0.7(\omega/2)+0.3(-\omega/2)=0.2\,\omega$. The same number is obtained from the matrix trace $\operatorname{tr}(\varrho H)$ in the $\mathsf M_2(\mathbb C)$ image. The check is exact arithmetic, not a fit.
 
 ## Comparison with the Hilbert-Space Born Rule
 
-The Hilbert-space rule states that for a density operator $\varrho$ and a projector $P_\phi$, $p=\operatorname{Tr}(\varrho P_\phi)$. The biquaternion formula has the same numerical content under the *-isomorphism $\mathbb B\cong\mathsf M_2(\mathbb C)$:
+The Hilbert-space rule states that for a density operator $\varrho$ and a projector $P_\phi$, $p=\operatorname{tr}(\varrho P_\phi)$. The biquaternion formula has the same numerical content under the *-isomorphism $\mathbb B\cong\mathsf M_2(\mathbb C)$:
 $$
 p=2\,\mathrm{Sc}\bigl(\tilde\varrho\,\tilde E\bigr)
 \;\longleftrightarrow\;
-p=\operatorname{Tr}\bigl(\varrho E\bigr).
+p=\operatorname{tr}\bigl(\varrho E\bigr).
 $$
 The differences are structural, not numerical.
 

@@ -19,7 +19,7 @@ chemical potentials and one neutrality condition. One temperature, two statistic
 
 $$
 \boxed{\;
-Z=\mathrm{Tr}\,e^{-H/T},
+Z=\mathrm{tr}\,e^{-H/T},
 \qquad
 \varepsilon_\gamma=\frac{8\pi^{5}}{15}(T)^{4},
 \qquad
@@ -46,10 +46,10 @@ The thermal state is
 $$
 \rho=\frac{1}{Z}e^{-H/T},
 \qquad
-Z=\mathrm{Tr}\,e^{-H/T},
+Z=\mathrm{tr}\,e^{-H/T},
 $$
 
-and the trace is over the Fock space the promotion built. Every thermal expectation is $\mathrm{Tr}(\rho\,\mathcal O)$,
+and the trace is over the Fock space the promotion built. Every thermal expectation is $\mathrm{tr}(\rho\,\mathcal O)$,
 and the two statistics enter through the trace's basis: the bosonic modes count with $+$, the fermionic with $-$.
 
 **The trace factorises, and the factorisation is the derivation.** The Hamiltonian is a sum of mode terms,
@@ -308,7 +308,7 @@ $g_*=5.5$ and the photon's two polarisations are one part in $5.5$ of the total.
 
 ## Checks
 
-1. The trace. $Z=\mathrm{Tr}\,e^{-H/T}$ over the Fock space; the modes factorise.
+1. The trace. $Z=\mathrm{tr}\,e^{-H/T}$ over the Fock space; the modes factorise.
 2. The occupations. Bose–Einstein and Fermi–Dirac, with $\mu=0$ for the photon.
 3. The photon density. $aT^{4}$ with $a=1.632\times10^{2}$.
 4. The photon pressure. $\varepsilon/3$ from $\partial\omega/\partial V=-\omega/(3V)$.

@@ -4,7 +4,7 @@
 
 **A trace is the sum of the diagonal entries of a matrix.** That is the whole definition. An element of the biquaternion algebra has no diagonal, because it is not an array. Every sentence of the corpus that traces an element therefore rests on a chosen matrix, and the matrix is usually not written in the same line.
 
-**Before the migration the corpus wrote a trace symbol $1{,}760$ times in $609$ physics articles, and $7{,}441$ times across the $3{,}123$ articles of the repository**, counting the four spellings $\operatorname{tr}$, $\operatorname{Tr}$, $\mathrm{tr}$ and $\mathrm{Tr}$. Of the $1{,}454$ uppercase sites in the physics tree, $566$ stood in front of an element of $\mathbb{B}$ and $888$ in front of a matrix or another named carrier. The first group was what the migration removed; the second is what stays. **After the migration the physics tree carries $855$ sites in $166$ articles, of which $557$ are uppercase**, and every one of them has a matrix, an operator, a representation or a field extension in the argument. The mathematics tree carries $5{,}295$ sites in $622$ of its $2{,}465$ articles, almost all of them in the matrix-algebra series, where the argument is an array by construction. A reader who cannot tell the two groups apart gets numbers wrong by a factor of two, and the factor of two is the difference between a normalised state and a state of scalar part one.
+**Before the migration the corpus wrote a trace symbol $1{,}760$ times in $609$ physics articles, and $7{,}441$ times across the $3{,}123$ articles of the repository**, counting the four spellings $\operatorname{tr}$, $\operatorname{tr}$, $\mathrm{tr}$ and $\mathrm{tr}$. Of the $1{,}454$ uppercase sites in the physics tree, $566$ stood in front of an element of $\mathbb{B}$ and $888$ in front of a matrix or another named carrier. The first group was what the migration removed; the second is what stays. **After the migration the physics tree carries $855$ sites in $166$ articles, of which $557$ are uppercase**, and every one of them has a matrix, an operator, a representation or a field extension in the argument. The mathematics tree carries $5{,}295$ sites in $622$ of its $2{,}465$ articles, almost all of them in the matrix-algebra series, where the argument is an array by construction. A reader who cannot tell the two groups apart gets numbers wrong by a factor of two, and the factor of two is the difference between a normalised state and a state of scalar part one.
 
 **This article is the short reading of that fact.** It says what a matrix trace is, why an element needs a carrier, which carrier this corpus uses, why the factor $2$ is not decoration, and how the four forms and the four norms of the algebra sit on top of the same trace. The long inventory is *The Trace: The Carrier and the Factor*, and the file-by-file record is *Trace Migration: The Purge of the Informational Trace*.
 
@@ -40,7 +40,7 @@ $$
 \operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t=2\,\mathrm{Sc}\,\tilde Q .
 $$
 
-**The factor $2$ is the degree of the algebra and the size of the matrix.** It is not a convention and it cannot be divided out without changing the symbol. That is why the corpus writes $2\,\mathrm{Sc}$ and not $\operatorname{Tr}$ after the migration: the number stays, and the matrix disappears from the line where no matrix is present.
+**The factor $2$ is the degree of the algebra and the size of the matrix.** It is not a convention and it cannot be divided out without changing the symbol. That is why the corpus writes $2\,\mathrm{Sc}$ and not $\operatorname{tr}$ after the migration: the number stays, and the matrix disappears from the line where no matrix is present.
 
 **The scalar part exists without a matrix, and the trace does not.** $\mathrm{Sc}$ is the coefficient of $e_t$, an operation defined on the algebra alone. A trace needs an array. This asymmetry is the whole argument of the internal articles, and it is the reason the physics corpus was rewritten and the matrix articles were not.
 
@@ -120,11 +120,11 @@ $$
 
 **A tensor product.** On $\mathbb{B}\otimes\mathbb{B}$ the carrier is the $4\times4$ image, so the factor is $4$ and a factor trace is $2\,\mathrm{Sc}_B$. The identity $\operatorname{tr}(x\otimes y)=\operatorname{tr}(x)\operatorname{tr}(y)$ is what makes the factors multiply, and it is a matrix identity.
 
-**A representative factor.** $\operatorname{Tr}_R(T_{a}T_{b})=T(R)\delta_{ab}$ is a trace in a representation, its value is the Dynkin index, and it sets the normalisation of $\operatorname{Tr}(F\wedge F)$. Lattice connection theory is written entirely in this trace, and the lattice article keeps all of its $30$ sites for that reason, each one now written on the explicit $2\times2$ image $\mathsf{M}_2(\cdot)$.
+**A representative factor.** $\operatorname{tr}_R(T_{a}T_{b})=T(R)\delta_{ab}$ is a trace in a representation, its value is the Dynkin index, and it sets the normalisation of $\operatorname{tr}(F\wedge F)$. Lattice connection theory is written entirely in this trace, and the lattice article keeps all of its $30$ sites for that reason, each one now written on the explicit $2\times2$ image $\mathsf{M}_2(\cdot)$.
 
 **A regular representation.** In the reduced biquaternion articles the trace of an element is the trace of its left multiplication operator, $\operatorname{tr} L_{\breve Q} = Q_+ + Q_- = 2Q_t$. The symbol is correct there and the carrier was missing, so the pass kept the trace and named $L$.
 
-**An operator or a transfer matrix.** $Z=\operatorname{Tr}\exp(-\beta H)$ on a Hilbert space whose $H$ is an operator, and $Z=\operatorname{Tr}T^{N_t}$ on a lattice transfer matrix, are matrix statements of the usual kind; they carry their matrix in the argument. The biquaternion case is not of this kind, because there $H$ is an element and the reading is $2\,\mathrm{Sc}\exp(-\beta H)$.
+**An operator or a transfer matrix.** $Z=\operatorname{tr}\exp(-\beta H)$ on a Hilbert space whose $H$ is an operator, and $Z=\operatorname{tr}T^{N_t}$ on a lattice transfer matrix, are matrix statements of the usual kind; they carry their matrix in the argument. The biquaternion case is not of this kind, because there $H$ is an element and the reading is $2\,\mathrm{Sc}\exp(-\beta H)$.
 
 ## How to Read a Migrated Article
 
@@ -138,7 +138,7 @@ $$
 | a reduction in one factor | $2\,\mathrm{Sc}_B(\cdots)$ | $2$ | the dimension of the discarded factor |
 | a matrix, a density operator, a generator, a field strength | unchanged | $1$ | the argument is already an array |
 
-**A line without a factor is a defect.** If a migrated line states that a state has scalar part one, the factor was dropped and the statement is wrong by a factor of two. The mechanical check is the string `\operatorname{Tr}\tilde`, which must not occur in a migrated file: a trace symbol followed directly by an element is a site that was missed.
+**A line without a factor is a defect.** If a migrated line states that a state has scalar part one, the factor was dropped and the statement is wrong by a factor of two. The mechanical check is the string `\operatorname{tr}\tilde`, which must not occur in a migrated file: a trace symbol followed directly by an element is a site that was missed.
 
 ## The Five Rules
 
@@ -146,7 +146,7 @@ $$
 
 **Write the factor.** $1$ for a matrix, $2$ for the $2\times2$ image, $4$ for a $4\times4$ carrier, $2^n$ for $\mathbb{B}^{\otimes n}$, $\dim V$ for a representation, $[L:k]$ for a field extension.
 
-**One symbol, one carrier, per article.** If two carriers are needed, subscript them, as $\operatorname{tr}\mathsf{M}_2$ and $\operatorname{Tr}_R$ already do.
+**One symbol, one carrier, per article.** If two carriers are needed, subscript them, as $\operatorname{tr}\mathsf{M}_2$ and $\operatorname{tr}_R$ already do.
 
 **The trace is not a norm.** It is complex in general, it is indefinite on the real matrices, and it forgets the traceless part. Only the Hermitian algebraic norm is positive.
 

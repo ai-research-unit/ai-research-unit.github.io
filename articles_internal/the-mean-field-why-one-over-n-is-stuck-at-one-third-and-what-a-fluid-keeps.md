@@ -127,7 +127,7 @@ corner's predictions are checked against $N=3$ data with a $1/3$ error rather th
 
 ### 3.1 The weight of a diagram
 
-Work in the normalization where the gauge action is $(1/4g^{2})\int\mathrm{Tr}\,F^{2}$, so a propagator carries
+Work in the normalization where the gauge action is $(1/4g^{2})\int\mathrm{tr}\,F^{2}$, so a propagator carries
 $g^{2}$ and a vertex carries $1/g^{2}$. Draw the diagram in the double-line notation, where each gluon is a pair of
 colour lines. Let $V$ be the number of vertices, $E$ the number of propagators, $F$ the number of closed colour
 loops, and $L$ the number of loops.

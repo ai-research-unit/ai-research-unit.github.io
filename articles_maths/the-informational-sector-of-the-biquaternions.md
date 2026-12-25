@@ -64,7 +64,7 @@ So $\mathbb B$ is the operator algebra of a single qubit, not the qubit state sp
   the points of the Bloch sphere.
 - **Mixed qubit states** are density matrices
   $$
-  \rho\in M_2(\mathbb C),\qquad \rho=\rho^{\dagger},\quad \rho\ge0,\quad \operatorname{Tr}\rho=1,
+  \rho\in M_2(\mathbb C),\qquad \rho=\rho^{\dagger},\quad \rho\ge0,\quad \operatorname{tr}\rho=1,
   $$
   equivalently the elements of the informational sector $\mathbb B_\Psi$ with $\rho\ge0$ and $2\,\mathrm{Sc}(\rho)=1$.
 - **Observables** are Hermitian operators in $M_2(\mathbb C)$, i.e. elements of $\mathbb B_\Psi$.
@@ -94,7 +94,7 @@ The three layers are therefore:
 |---|---|---|
 | carrier module (pure spinor) | $\mathbb C^2$, a unit vector modulo phase | the spinor $\Xi$ of the Peirce coordinates |
 | operator algebra | $M_2(\mathbb C)$ | $\mathbb B$, with $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ and $\mathbb B_\Phi=\mathfrak u(2)$ |
-| state space | $\{\rho\in\mathrm{Herm}_2(\mathbb C):\rho\ge0,\ \operatorname{Tr}\rho=1\}$ | the trace-one slice of the Lorentz cone in $\mathbb B_\Psi$ |
+| state space | $\{\rho\in\mathrm{Herm}_2(\mathbb C):\rho\ge0,\ \operatorname{tr}\rho=1\}$ | the trace-one slice of the Lorentz cone in $\mathbb B_\Psi$ |
 
 The two state conventions agree: the **element convention** of the finite-dimensional wing takes states to be positive $\rho\in\mathbb B_\Psi$ with $\tau(\rho)=1$; the **functional convention** takes positive normalized linear functionals $\omega$ on $\mathbb B$, and $\rho\mapsto\tau(\rho\,\cdot)$ is an affine isomorphism between the two sets. The positive cone lives in $\mathbb B_\Psi$, and the trace is defined on $\mathbb B$ with real values on $\mathbb B_\Psi$; neither lives on the anti-fixed sector.
 

@@ -51,7 +51,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | anti-Hermitian and Hermitian subspaces of $\mathbb{B}$; material and informational sectors |
 | $\mathbb{B}_{H}$ | real-quaternion subspace |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | biquaternion norm; $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)$ |
-| $\mathrm{S}$, $\mathrm{Tr}$ | scalar part and trace |
+| $\mathrm{S}$, $\mathrm{tr}$ | scalar part and trace |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{S}(\tilde Q_1^{\natural}\tilde Q_2)$ | the general quaternionic bilinear form on $\mathbb{B}_{\Phi}$, the interval, of inertia $(3,1)$ |
 | $Ξ$ | matrix realization $\mathbb{B}\to M_2(\mathbb{C})$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ |
 | $S$, $\bar S$ | spinor module and its conjugate, $S\cong\mathbb{C}^2$ |

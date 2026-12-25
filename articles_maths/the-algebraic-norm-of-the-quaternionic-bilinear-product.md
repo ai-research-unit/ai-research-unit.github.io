@@ -120,7 +120,7 @@ and the complex-linear substitution $(Q_t,Q_x,Q_y,Q_z)\mapsto(Q_t,iQ_x,iQ_y,iQ_z
 
 Let $A=\mathsf M_2(\tilde Q)$, $L(\tilde Q)=\mathrm I_2\otimes A$ and $M=L_{\mathrm{axf}}(\tilde Q)$. The quaternionic norm is the determinant and a trace word:
 $$
-N(\tilde Q)=\det A=\tfrac12\operatorname{Tr}(A^{\natural}A)=\tfrac14\operatorname{Tr}(L^{\mathsf T}L)=\tfrac14\operatorname{Tr}(M^{\mathsf T}M),
+N(\tilde Q)=\det A=\tfrac12\operatorname{tr}(A^{\natural}A)=\tfrac14\operatorname{tr}(L^{\mathsf T}L)=\tfrac14\operatorname{tr}(M^{\mathsf T}M),
 $$
 where $A^{\natural}=\sigma_2A^{\mathsf T}\sigma_2=\operatorname{adj}A$ and $M^{\mathsf T}=L_{\mathrm{axf}}(\tilde Q^{\natural})$.
 

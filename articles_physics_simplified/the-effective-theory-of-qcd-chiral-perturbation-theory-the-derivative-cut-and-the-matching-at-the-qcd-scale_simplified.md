@@ -16,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 With $N_f$ massless flavours the quark kinetic term has $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$, broken to the diagonal by the condensate. The pions are the $N_f^2-1$ broken generators, collected in $U=\exp(2i\boldsymbol{\pi}/f_\pi)$.
 
 $$
-\mathcal L_\chi=\frac{f_\pi^2}{4}\sum_{\imath}\mathrm{Tr}\big(\partial_{\imath} U\,\partial_{\imath} U^\dagger\big)+\frac{f_\pi^2}{4}\mathrm{Tr}\big(\chi U^\dagger+U\chi^\dagger\big).
+\mathcal L_\chi=\frac{f_\pi^2}{4}\sum_{\imath}\mathrm{tr}\big(\partial_{\imath} U\,\partial_{\imath} U^\dagger\big)+\frac{f_\pi^2}{4}\mathrm{tr}\big(\chi U^\dagger+U\chi^\dagger\big).
 $$
 
 $f_\pi\simeq3.01\times10^{-21}$ measured; Gell-Mann–Oakes–Renner, $m_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle/f_\pi^2$, fixes the *form* and leaves the condensate measured.
@@ -31,7 +31,7 @@ Correlation functions must agree at the meeting scale; that fixes the coefficien
 The heavy-quark expansion and the operator product expansion.
 
 ### 6. The chiral Lagrangian, written
-$\tfrac{f_\pi^2}{4}\mathrm{Tr}(\partial U\partial U^\dagger)+\tfrac{f_\pi^2}{4}\mathrm{Tr}(\chi U^\dagger+U\chi^\dagger)$, with $U=e^{2i\boldsymbol{\pi}/f_\pi}$ and $\chi=2B_0\mathcal M$. Two parameters plus three masses; the pion, kaon and $\eta$ masses and the Gell-Mann–Okubo relation follow.
+$\tfrac{f_\pi^2}{4}\mathrm{tr}(\partial U\partial U^\dagger)+\tfrac{f_\pi^2}{4}\mathrm{tr}(\chi U^\dagger+U\chi^\dagger)$, with $U=e^{2i\boldsymbol{\pi}/f_\pi}$ and $\chi=2B_0\mathcal M$. Two parameters plus three masses; the pion, kaon and $\eta$ masses and the Gell-Mann–Okubo relation follow.
 
 ### 7. Power counting
 A diagram's order is $p^{2L+2+\sum(d_i-2)N_{d_i}}$: finitely many terms at each order, and the $L_i$ absorb the one-loop divergences. The counting fails only in the infrared near the chiral limit.

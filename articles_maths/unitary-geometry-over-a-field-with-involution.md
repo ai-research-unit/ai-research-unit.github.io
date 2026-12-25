@@ -21,7 +21,7 @@ $$
 
 The involution is **trivial** when $\sigma = \mathrm{id}$; otherwise $K/K_0$ is a Galois extension of degree two when $K_0$ is the whole fixed field, and the involution is the nontrivial element of the Galois group. The coefficient conjugation is written with a bar, $\bar{x} = \sigma(x)$, and the elements of $K_0$ are the **fixed** or **scalar** elements of the geometry.
 
-**Proposition.** Let $\sigma$ be a nontrivial involution of a field $K$ and let $K_0$ be its fixed field; then $K/K_0$ is a quadratic extension, $K = K_0(\theta)$ for an element $\theta$ with $\sigma(\theta) = -\theta$, and the **norm** $N(x) = x\bar{x}$ and the **trace** $\operatorname{Tr}(x) = x + \bar{x}$ are the two maps from $K$ to $K_0$; the norm is multiplicative and the trace is additive, and an element is fixed exactly when it equals its conjugate.
+**Proposition.** Let $\sigma$ be a nontrivial involution of a field $K$ and let $K_0$ be its fixed field; then $K/K_0$ is a quadratic extension, $K = K_0(\theta)$ for an element $\theta$ with $\sigma(\theta) = -\theta$, and the **norm** $N(x) = x\bar{x}$ and the **trace** $\operatorname{tr}(x) = x + \bar{x}$ are the two maps from $K$ to $K_0$; the norm is multiplicative and the trace is additive, and an element is fixed exactly when it equals its conjugate.
 
 **Proof.** The fixed field of an automorphism of order two has index two by the artin–Schreier argument, and the extension is Galois of degree two; the element $x - \bar{x}$ is negated by $\sigma$, so any $x$ with $x \neq \bar{x}$ generates $K$ over $K_0$ and is a candidate for $\theta$; the norm and the trace lie in the fixed field by inspection, and the multiplicativity and the additivity are the definitions. The statement is in *Field Extensions*.
 
@@ -128,7 +128,7 @@ A field with an involution $(K,\sigma)$ has a fixed field $K_0$, equal to $K$ fo
 | $(K,\sigma)$ | Field with involution |
 | $\bar{x} = \sigma(x)$ | Conjugation of a coefficient |
 | $K_0 = K^\sigma$ | Fixed field |
-| $N(x) = x\bar{x}$, $\operatorname{Tr}(x) = x + \bar{x}$ | Norm and trace to $K_0$ |
+| $N(x) = x\bar{x}$, $\operatorname{tr}(x) = x + \bar{x}$ | Norm and trace to $K_0$ |
 | $h(x,y) = \overline{h(y,x)}$ | Hermitian form |
 | $H^{*} = H$, $(H^{*})_{ij} = \overline{H_{ji}}$ | Hermitian matrix condition |
 | $\operatorname{rad}(h)$ | Radical of the form |

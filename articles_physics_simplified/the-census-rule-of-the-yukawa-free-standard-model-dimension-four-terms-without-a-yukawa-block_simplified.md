@@ -31,7 +31,7 @@ $$
 
 ## Additional Review Points
 
-- The curvature squares carry no dimensionful coefficient; their normalisation is fixed by $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ and the canonical $-\frac14$.
+- The curvature squares carry no dimensionful coefficient; their normalisation is fixed by $\mathrm{tr}(T_{A}T_{B})=\frac12\delta_{AB}$ and the canonical $-\frac14$.
 - The fermion kinetic term has one derivative and no mass coefficient; the $45$ Weyl components enter with colour and weak indices contracted by $D_{\imath}$.
 - The scalar potential has two parameters, $\mu^2$ and $\lambda$; breaking trades $\mu^2$ for $v=\sqrt{\mu^2/\lambda}$ and gives $m_h^2=2\lambda v^2$.
 - No dimension-four operator mixes the gauge curvatures with $H$ or fermion bilinears because gauge and Lorentz invariance forbid it.

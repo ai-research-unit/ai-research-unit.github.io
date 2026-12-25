@@ -50,7 +50,7 @@ $$
 In the $2\times2$ image, under $e_t\mapsto I_2$ and $\vec e_{\imath}\mapsto -i\sigma_{\imath}$, twice the scalar part is the matrix trace of the image and the quaternionic norm is its determinant:
 
 $$
-\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t,\qquad \det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_\natural .
+\operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t,\qquad \det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_\natural .
 $$
 
 Write $B^2=\vec Q\cdot\vec Q$. The two eigenvalues of the element are

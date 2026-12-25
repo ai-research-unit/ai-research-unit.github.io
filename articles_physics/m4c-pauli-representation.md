@@ -66,7 +66,7 @@ the idempotents are the first and fourth frame vectors, and the stitch is a pure
 At size two the same data appear at half the size.
 
 $$
-\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t,\qquad \det\mathsf M_2(\tilde Q)=N,\qquad \operatorname{spec}=\{Q_t+iB,\ Q_t-iB\},\qquad \operatorname{rank}\in\{0,1,2\} .
+\operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t,\qquad \det\mathsf M_2(\tilde Q)=N,\qquad \operatorname{spec}=\{Q_t+iB,\ Q_t-iB\},\qquad \operatorname{rank}\in\{0,1,2\} .
 $$
 
 The larger size is the smaller one written twice.

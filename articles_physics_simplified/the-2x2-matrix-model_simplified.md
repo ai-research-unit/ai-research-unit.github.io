@@ -25,7 +25,7 @@ The disagreement is not pedantic, and the cases are explicit: for $\tilde Q=e_t+
 
 ### 2. What the matrix computes
 
-The trace is twice the time: $\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$, the one linear datum of the model, its factor of two coming with $\mathsf M_2(e_t)=I_2$ and not dividable out without changing the map. It carries the time and nothing else — blind to the vector part, hence to the direction of motion, the axis of rotation and the modulus.
+The trace is twice the time: $\operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t$, the one linear datum of the model, its factor of two coming with $\mathsf M_2(e_t)=I_2$ and not dividable out without changing the map. It carries the time and nothing else — blind to the vector part, hence to the direction of motion, the axis of rotation and the modulus.
 
 The determinant is the modulus squared: with modulus $\varrho e^{i\theta_{\mathrm{pha}}}$ a chosen square root of $N$, $\det\mathsf M_2(\tilde Q)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ — which is why the model computes every norm in the series, since the determinant is multiplicative and the modulus of a product is the product of the moduli.
 

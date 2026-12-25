@@ -309,7 +309,7 @@ $$
 $$
 nonzero off $\zeta=0$, and the symbol is invertible there. Note that $\sigma^2$ is *not* a multiple of $e_t$ — its scalar part is $\zeta_t^2-|\vec\zeta|^2$ — so the ellipticity is read from the quaternionic norm, not from the square. It is the square that is scalar in the Euclidean frame, where the four actions anticommute: there $D=-i\sum_{\imath} E_{\imath}\partial/\partial R_{\imath}$ gives $D^2=-\sum_{\imath}\partial^2/\partial R_{\imath}^2$, of Laplace type, and the ${r'_t}^{-2}$ growth that gives $d=4$ is the symbol's and not an assumption. Equivalently the trace of the heat kernel grows as
 $$
-\boxed{\;\mathrm{Tr}\,\exp(-r'_t D^2)\;\sim\;{r'_{t}}^{-d/2}\quad(r'_t\to0^+)\;},
+\boxed{\;\mathrm{tr}\,\exp(-r'_t D^2)\;\sim\;{r'_{t}}^{-d/2}\quad(r'_t\to0^+)\;},
 $$
 and the coefficients of the small-$r'_t$ expansion are the Seeley–DeWitt coefficients $a_n$ of the determinant article, in its normalisation
 $$
@@ -467,7 +467,7 @@ antilinear, so the candidate real structure $J_{\flat}$ has $J_{\flat}^2=+1$, th
 
 Three of the four failures have one reason: the coefficients of the gradient are elements of the algebra. The bounded-commutator condition holds for the functions and fails for the non-central elements under the left action, while the right action passes it but is not a representation on the field. The first-order condition holds for the vector-like candidate, whose mass is a multiple of the identity, but that candidate has no odd part; for the chiral candidate it holds exactly on the pairs in which one of the two multipliers is fixed by the conjugation, that is, on the real sector $\mathbb{B}_{H}$. Neither candidate is a spectral triple. The grading itself is the finite chirality $\xi$, the right action by $-i\vec e_z$, which commutes with the gradient and anticommutes with the mass, so the finite candidate has an odd mass while the whole operator on $\mathbb{B}$ is graded by nothing, and a graded triple would need $G_M\otimes\xi$. The fourth failure is self-adjointness: $\mathcal{D}$ is self-adjoint only for the indefinite Dirac form, not for the Hermitian one. The framework's mass is antilinear, so it is not a finite Dirac operator in the standard sense; the algebra's linear odd actions have negative squares, $-|m|^2e_t$, so they are not the mass.
 
-The spectral dimension is read from the heat-kernel growth $\mathrm{Tr}\,\exp(-r'_t D^2)\sim {r'_{t}}^{-d/2}$ and coincides with the Seeley–DeWitt data of the determinant and anomaly articles, giving $d=4$ for the almost-commutative triple and $d=0$ for the bare finite algebra. The computation is conditional on an elliptic self-adjoint linear operator, which the candidate is not; it is the formal Euclidean-sector statement. The distance formula's metric-as-output is the spectral triple's counterpart of the framework's signs-as-output, similar in shape and different in content. Inner fluctuations, the symmetry group, and the spectral action $2\,\mathrm{Sc}\,f(D_A/\Lambda)$ are the standard neighbouring construction, cited and not developed here.
+The spectral dimension is read from the heat-kernel growth $\mathrm{tr}\,\exp(-r'_t D^2)\sim {r'_{t}}^{-d/2}$ and coincides with the Seeley–DeWitt data of the determinant and anomaly articles, giving $d=4$ for the almost-commutative triple and $d=0$ for the bare finite algebra. The computation is conditional on an elliptic self-adjoint linear operator, which the candidate is not; it is the formal Euclidean-sector statement. The distance formula's metric-as-output is the spectral triple's counterpart of the framework's signs-as-output, similar in shape and different in content. Inner fluctuations, the symmetry group, and the spectral action $2\,\mathrm{Sc}\,f(D_A/\Lambda)$ are the standard neighbouring construction, cited and not developed here.
 
 ## Appendix: Explicit Checks
 
@@ -522,7 +522,7 @@ The square root is the modulus, and the numbers $2.34,1.61,2.61$ quoted in the t
 | $D_{\mathrm{mass}}:\tilde{Ξ}\mapsto m\overline{\tilde{Ξ}}$ | The mass, the candidate finite operator; antilinear, so not a finite Dirac operator in the standard sense; $D_{\mathrm{mass}}^2=\lvert m\rvert^2e_t$, $\{\xi,D_{\mathrm{mass}}\}=0$ |
 | $\mathbb{B}_{H}$ | The real sector, the elements with real coefficients; the fixed set of the coefficient conjugation, and the set on which the mass commutes with the left action |
 | $d(\xi_{\mathrm{alt}},\omega)=\sup_{a\in\mathcal{A}}\{\lvert\xi_{\mathrm{alt}}(a)-\omega(a)\rvert:\lVert[D,a]\rVert\le1\}$ | Distance formula between two states |
-| $\mathrm{Tr}\,\exp(-r'_t D^2)\sim {r'_{t}}^{-d/2}$ | Heat-kernel growth; the spectral dimension |
+| $\mathrm{tr}\,\exp(-r'_t D^2)\sim {r'_{t}}^{-d/2}$ | Heat-kernel growth; the spectral dimension |
 | $D_A=D+\sum a_i[D,b_i]$ | Inner fluctuation; the connection |
 | $2\,\mathrm{Sc}\,f(D_A/\Lambda)$ | Spectral action |
 | $\mathcal{A}_F,\mathcal{H}_F,D_F$ | Finite algebra $\mathbb{B}_{\mathbb{R}}$, finite Hilbert space $\mathbb{B}$, and the standard finite Dirac operator; the candidate would use $D_{\mathrm{mass}}$ in that slot if antilinearity were admitted |

@@ -95,7 +95,7 @@ Why the internal case cannot produce a law: a force law is an equation for a tra
 
 |  | Schrödinger | Klein–Gordon | Dirac | Proca | $\mathrm{SU}(4)$ |
 |---|---|---|---|---|---|
-| S1 | first order in time, kinetic $+\tfrac{h^{2}}{8\pi^{2}m}\lvert\nabla\tilde\Xi\rvert^{2}$, potential $V$ | second order, kinetic $+$ mass | first order, the Dirac kinetic term with the field space | second order, kinetic $+\tfrac12m^{2}A^{2}$ | second order, $\mathrm{Tr}(D_{\imath}PD_{\imath}P)$ plus the eigenvalue potential |
+| S1 | first order in time, kinetic $+\tfrac{h^{2}}{8\pi^{2}m}\lvert\nabla\tilde\Xi\rvert^{2}$, potential $V$ | second order, kinetic $+$ mass | first order, the Dirac kinetic term with the field space | second order, kinetic $+\tfrac12m^{2}A^{2}$ | second order, $\mathrm{tr}(D_{\imath}PD_{\imath}P)$ plus the eigenvalue potential |
 | S2 | $\varrho e^{i\theta}\varepsilon e_t$, $2+1$ data | same | $\varrho e^{i\theta}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$, $1+1+3+3$ | $\varepsilon i\varrho\tilde U_{\Psi,\mathrm{b}}$ | $U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, $4+12$ |
 | S3 | real central, central imaginary | same | four types | real central, Hermitian traceless | four eigenvalues, frame's twelve |
 | S4 | phase first order, scale second | phase first order, scale second | phase first order, frame's | frame first order, scale second | frame's guidance algebraic, density second |

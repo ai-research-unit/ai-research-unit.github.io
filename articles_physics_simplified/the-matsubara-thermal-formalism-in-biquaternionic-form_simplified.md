@@ -17,7 +17,7 @@ $$
 \tilde P_{\Phi,E}=i\omega_ne_t+\vec p\in\mathbb{B}_{\Phi},\qquad \beta=\frac{1}{2\pi T},\qquad t'\sim t'+i\beta .
 $$
 
-On this element the interval keeps its sign, $\langle\tilde P_{\Phi,E}\rangle_{\natural}=-\omega_n^2+\vec p^2$ (the biquaternion norm), indefinite; the norm cannot supply the positivity the rotated route got from the metric. The definite form does, $\langle\tilde P_{\Phi,E},\tilde P_{\Phi,E}\rangle_{*}=\omega_n^2+\vec p^2=k_{\mathrm{eu}}^2$. The two routes agree on the propagator, $D_E=1/(k_{\mathrm{eu}}^2+m^2)$, and differ in what they change: the standard route rotates the metric and leaves the form implicit, this one keeps the metric and names the form — which is why it is used, needing no change of sector and naming the form for which the companion Bochner theorem is stated. Both are successful; the alternative is the one taken. The configuration manifold is $S^1_\beta\times\mathbb{R}^3$, and the compactification is the statement of thermal equilibrium: $Z=\mathrm{Tr}\exp(-\beta H)$ is the functional integral on that manifold, the circumference playing the role of inverse temperature.
+On this element the interval keeps its sign, $\langle\tilde P_{\Phi,E}\rangle_{\natural}=-\omega_n^2+\vec p^2$ (the biquaternion norm), indefinite; the norm cannot supply the positivity the rotated route got from the metric. The definite form does, $\langle\tilde P_{\Phi,E},\tilde P_{\Phi,E}\rangle_{*}=\omega_n^2+\vec p^2=k_{\mathrm{eu}}^2$. The two routes agree on the propagator, $D_E=1/(k_{\mathrm{eu}}^2+m^2)$, and differ in what they change: the standard route rotates the metric and leaves the form implicit, this one keeps the metric and names the form — which is why it is used, needing no change of sector and naming the form for which the companion Bochner theorem is stated. Both are successful; the alternative is the one taken. The configuration manifold is $S^1_\beta\times\mathbb{R}^3$, and the compactification is the statement of thermal equilibrium: $Z=\mathrm{tr}\exp(-\beta H)$ is the functional integral on that manifold, the circumference playing the role of inverse temperature.
 
 ### 2. The Euclidean mass-shell operator is a Hermitian form, and that is why there is no pole
 
@@ -47,10 +47,10 @@ $$
 
 The angle is $\theta_{\mathrm{mat}}=\omega_n\tau$, real because both factors are real.
 
-### 4. The partition function, and the free energy as $-\tfrac12\mathrm{Tr}\log\mathcal{M}_E$
+### 4. The partition function, and the free energy as $-\tfrac12\mathrm{tr}\log\mathcal{M}_E$
 
 $$
-Z(\beta)=\mathrm{Tr}\exp(-\beta H)=\int_{\text{periodic}}\mathcal{D}\tilde\Xi\;\exp(-S_E[\tilde\Xi]),\qquad \log Z(\beta)=-\tfrac12\mathrm{Tr}\log\mathcal{M}_E=-\frac12\sum_n\sum_{\vec p}\sum_j\log(\omega_n^2+\vec p^2+m^2)=-\beta F(\beta),
+Z(\beta)=\mathrm{tr}\exp(-\beta H)=\int_{\text{periodic}}\mathcal{D}\tilde\Xi\;\exp(-S_E[\tilde\Xi]),\qquad \log Z(\beta)=-\tfrac12\mathrm{tr}\log\mathcal{M}_E=-\frac12\sum_n\sum_{\vec p}\sum_j\log(\omega_n^2+\vec p^2+m^2)=-\beta F(\beta),
 $$
 
 the trace over the module, $S_E$ the Euclidean action, $F=E-TS$ the free energy; the index $j$ runs over the directions the module's traces contribute — a component count, not a sum over independent fields, the central eigenvalue repeated as many times as the trace requires, the sectors graded parts of one field related by the central $i$. The single-mode results are the geometric sums of the table, both checked numerically against the sums, and the occupation numbers follow. The thermal state whose correlators are the KMS functions is the Gibbs state $\rho=\exp(-\beta H)/Z$, with modular Hamiltonian $H_{\mathrm{modular}}=-\log\rho=\beta H+\log Z\in\mathbb{B}_{\Psi}$ — the Matsubara formalism is the Euclidean evaluation of that state's correlation functions, and it reproduces the Unruh and Hawking results when $\beta$ is the appropriate $2\pi/\kappa$ ($\kappa$ the surface gravity): the temperature is *not* produced by the formalism, it is the input $\beta$.
@@ -89,7 +89,7 @@ What the framework does not supply: the value of $\beta$. Temperature is a state
 
 1. The Matsubara circle of circumference $\beta=\frac{1}{2\pi T}$ is the compactification of the material sector's own imaginary time, the same $\beta$ as the KMS strip width, so no Wick rotation is needed and the computation never leaves $\mathbb{B}_{\Phi}$.
 2. On that grid the wave biquaternion is $\tilde P_{\Phi,E}=i\omega_ne_t+\vec p$, whose Hermitian form $\omega_n^2+\vec p^2=k_{\mathrm{eu}}^2$ gives the positive operator $\mathcal{M}_E=k_{\mathrm{eu}}^2+m^2$, while its indefinite norm $-\omega_n^2+\vec p^2$ cannot — so the propagator $D_E=1/(k_{\mathrm{eu}}^2+m^2)$ has no real pole and the Lorentzian shell lies at complex momentum.
-3. Periodicity with the statistics sign gives $\omega_n=2\pi n/\beta$ for bosons and $(2n+1)\pi/\beta$ for fermions, the two gradings' Fourier sets, with $\log Z=-\tfrac12\mathrm{Tr}\log\mathcal{M}_E=-\beta F$ and the single-mode partition functions and occupations following.
+3. Periodicity with the statistics sign gives $\omega_n=2\pi n/\beta$ for bosons and $(2n+1)\pi/\beta$ for fermions, the two gradings' Fourier sets, with $\log Z=-\tfrac12\mathrm{tr}\log\mathcal{M}_E=-\beta F$ and the single-mode partition functions and occupations following.
 4. The contour kernels $\tfrac12\coth$ and $\tfrac12\tanh$ give the sum rules $\coth(\beta E/2)/(2E)$ and $\tanh(\beta E/2)/(2E)$, checked numerically at $0.4463328$ vs $0.4463329$ and $0.3314319$ vs $0.3314320$, with the $\tfrac12$ the vacuum piece and $n$ the thermal population.
 5. The correlator's positivity is the biquaternion Bochner theorem at the degenerate central root $\rho=i$, the continuation to real frequencies is a movement within the material complexification made well posed by KMS analyticity, and the temperature itself is an input the algebra does not derive.
 

@@ -23,7 +23,7 @@ $$
 +\bigl(h\text{ sector if }m_h<M_W\bigr);\;}
 $$
 
-with $\mathcal L_{\mathrm{EM}}=-\frac14F^2+O((2\pi\alpha_u)^{2}F^4/M_W^4)$ and the chiral term $\frac{v^2}{4}\operatorname{Tr}[(D_{\imath} U)^\dagger D_{\imath} U]$.
+with $\mathcal L_{\mathrm{EM}}=-\frac14F^2+O((2\pi\alpha_u)^{2}F^4/M_W^4)$ and the chiral term $\frac{v^2}{4}\operatorname{tr}[(D_{\imath} U)^\dagger D_{\imath} U]$.
 
 ## The Decoupling Argument
 
@@ -43,7 +43,7 @@ The matching is performed at $\mu=M_W$. The Wilson coefficients are fixed by the
 | Operator | Coefficient at $M_W$ | Origin |
 |---|---|---|
 | $-\frac14F^2$ | $1$ | photon kinetic term |
-| $\frac{v^2}{4}\operatorname{Tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ | $1$ | scalar kinetic term |
+| $\frac{v^2}{4}\operatorname{tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ | $1$ | scalar kinetic term |
 | $hVV$ and $h^2VV$ | $2M_V^2/v$, $M_V^2/v^2$ | scalar kinetic term (if $h$ kept) |
 | $(F^2)^2/M_W^4$ | $O((2\pi\alpha_u)^{2})$ | one-loop $W$ exchange |
 | $\theta$-type operators | none | no $\theta$ term |
@@ -71,7 +71,7 @@ The matching is performed by computing amplitudes in the full bosonic theory at 
 | Operator | Coefficient at $M_W$ | Origin |
 |---|---|---|
 | $-\frac14F_{\imath\jmath}F_{\imath\jmath}$ | $1$ | photon kinetic term |
-| $\frac{v^2}{4}\operatorname{Tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ | $1$ | scalar kinetic term |
+| $\frac{v^2}{4}\operatorname{tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ | $1$ | scalar kinetic term |
 | $hVV$ and $h^2VV$ | $2M_V^2/v$, $M_V^2/v^2$ | scalar kinetic term, if $h$ kept |
 | $h^3$, $h^4$ | fixed by $m_h,v$ | scalar potential, if $h$ kept |
 | $(F_{\imath\jmath}F_{\imath\jmath})^2/M_W^4$ | $O((2\pi\alpha_u)^{2})$ | one-loop $W$ exchange |

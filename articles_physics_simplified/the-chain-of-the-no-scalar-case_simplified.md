@@ -18,7 +18,7 @@ no scalar to source.
 
 $$
 Z_{0}=(\det K_{A})^{-1/2}\,\det K_{c}\,\det(iD),\qquad
-\Gamma_{1}=\tfrac12\operatorname{Tr}\ln K_{A}-\operatorname{Tr}\ln K_{c}-\operatorname{Tr}\ln(iD).
+\Gamma_{1}=\tfrac12\operatorname{tr}\ln K_{A}-\operatorname{tr}\ln K_{c}-\operatorname{tr}\ln(iD).
 $$
 
 Gauge $+44/3$, fermion $-8/3$, sum $12$; no scalar term to contribute the $-2/3$.

@@ -40,12 +40,12 @@ $$
 
 **Theorem (the orbifold trace formula).** Let $G$ be a finite group acting on a finite set $X$, let $T$ be an endomorphism of the vector space $\mathbb{C}[X]$ with kernel $k$, so that $(Tf)(x)=\sum_{y}k(x,y)f(y)$, and suppose $T$ commutes with the action of $G$. Then
 $$
-\boxed{\;\operatorname{Tr}_{\mathbb{C}[X]^{G}}(T)=\frac{1}{\lvert G\rvert}\sum_{g\in G}\operatorname{Tr}(gT)=\sum_{[g]}\frac{1}{\lvert C(g)\rvert}\operatorname{Tr}(gT)=\frac{1}{\lvert G\rvert}\sum_{g\in G}\sum_{x\in X}k(g^{-1}x,x).\;}
+\boxed{\;\operatorname{tr}_{\mathbb{C}[X]^{G}}(T)=\frac{1}{\lvert G\rvert}\sum_{g\in G}\operatorname{tr}(gT)=\sum_{[g]}\frac{1}{\lvert C(g)\rvert}\operatorname{tr}(gT)=\frac{1}{\lvert G\rvert}\sum_{g\in G}\sum_{x\in X}k(g^{-1}x,x).\;}
 $$
 
-**Proof.** Let $P=\frac{1}{\lvert G\rvert}\sum_g g$ be the projector onto the invariants. Since $T$ commutes with $G$, $PT=TPT$ and $P^2=P$; then $\operatorname{Tr}(PT)=\operatorname{Tr}(PTP)=\operatorname{Tr}(TP)$, and $\operatorname{Tr}(PT)$ is the trace of $T$ on the image of $P$, which is $\mathbb{C}[X]^{G}$. This gives the first equality. The second groups the sum by conjugacy classes, using that $\operatorname{Tr}(hgh^{-1}T)=\operatorname{Tr}(g\,h^{-1}Th)=\operatorname{Tr}(gT)$ when $T$ commutes with $h$. For the third, $(gT)_{xy}=k(g^{-1}x,y)$, so $\operatorname{Tr}(gT)=\sum_xk(g^{-1}x,x)$.
+**Proof.** Let $P=\frac{1}{\lvert G\rvert}\sum_g g$ be the projector onto the invariants. Since $T$ commutes with $G$, $PT=TPT$ and $P^2=P$; then $\operatorname{tr}(PT)=\operatorname{tr}(PTP)=\operatorname{tr}(TP)$, and $\operatorname{tr}(PT)$ is the trace of $T$ on the image of $P$, which is $\mathbb{C}[X]^{G}$. This gives the first equality. The second groups the sum by conjugacy classes, using that $\operatorname{tr}(hgh^{-1}T)=\operatorname{tr}(g\,h^{-1}Th)=\operatorname{tr}(gT)$ when $T$ commutes with $h$. For the third, $(gT)_{xy}=k(g^{-1}x,y)$, so $\operatorname{tr}(gT)=\sum_xk(g^{-1}x,x)$.
 
-**Corollary (Burnside is the identity operator).** For $T=\mathrm{id}$, $k(x,y)=\delta_{xy}$ and $\operatorname{Tr}(g\,\mathrm{id})=\lvert X^{g}\rvert$, so the formula reduces to Burnside's lemma.
+**Corollary (Burnside is the identity operator).** For $T=\mathrm{id}$, $k(x,y)=\delta_{xy}$ and $\operatorname{tr}(g\,\mathrm{id})=\lvert X^{g}\rvert$, so the formula reduces to Burnside's lemma.
 
 **Remark (where the fixed points enter).** The double sum $\sum_g\sum_xk(g^{-1}x,x)$ is supported on the pairs with $g^{-1}x=x$ only when the kernel is diagonal; for a general kernel the off-diagonal terms contribute, and the localisation onto the fixed-point sets is a limit, not an identity. This is precisely the reason the manuscript's §12.1 and §12.2 smoothen the kernel along the diagonal and then apply Lebesgue differentiation: the fixed-point contribution is the limit of the diagonal averages, and the off-diagonal part is what has to be shown to vanish. In the discrete formula above the corresponding statement is exact, because the set is finite and every sum converges.
 
@@ -61,19 +61,19 @@ $$
 
 **Example (a swap).** Let $G=\mathbb{Z}/2$ act on $X=\{a,b\}$ by the swap $s$. Then $X^{e}=X$ and $X^{s}=\varnothing$, so Burnside gives $\lvert X/G\rvert=(2+0)/2=1$, the correct number of orbits.
 
-**Example (the orbifold trace).** With the same action, let $T$ be the swap operator, which commutes with $G$. The invariants are spanned by $a+b$, and $T(a+b)=a+b$, so the trace on the invariants is $1$. The formula gives $\frac12\bigl(\operatorname{Tr}(T)+\operatorname{Tr}(sT)\bigr)=\frac12(0+2)=1$.
+**Example (the orbifold trace).** With the same action, let $T$ be the swap operator, which commutes with $G$. The invariants are spanned by $a+b$, and $T(a+b)=a+b$, so the trace on the invariants is $1$. The formula gives $\frac12\bigl(\operatorname{tr}(T)+\operatorname{tr}(sT)\bigr)=\frac12(0+2)=1$.
 
 **Example (Burnside on symmetric groups).** For $S_3$ acting on three points, the fixed-point counts are $3$ for the identity, $1$ for each of the three transpositions and $0$ for each of the two three-cycles, summing to $6$; divided by $\lvert S_3\rvert=6$ this is $1$, the number of orbits. For $S_4$ on four points the counts are $4$, $2$ for each of the six transpositions, $1$ for each of the eight three-cycles, $0$ for each of the six four-cycles and $4$ for each of the three double transpositions, summing to $24$; divided by $24$ this is $1$. For $\mathbb{Z}/4$ acting on four points by translation the sum is $4$ and the quotient has one orbit; for $\mathbb{Z}/6$ on six points the sum is $6$ and again one orbit. All the computations reproduce the orbit counts exactly.
 
 ## Failures
 
-**An infinite group needs a measure, not a sum.** For $G$ infinite and discrete, $\sum_{g}\operatorname{Tr}(gT)$ diverges, and the correct statement replaces the average over $G$ by an integral over a fundamental domain, or by a sum over the conjugacy classes that meet the support of the kernel. This is why the geometric side of a trace formula over a number field is a sum over the closed orbits with finite stabiliser and not over the whole group.
+**An infinite group needs a measure, not a sum.** For $G$ infinite and discrete, $\sum_{g}\operatorname{tr}(gT)$ diverges, and the correct statement replaces the average over $G$ by an integral over a fundamental domain, or by a sum over the conjugacy classes that meet the support of the kernel. This is why the geometric side of a trace formula over a number field is a sum over the closed orbits with finite stabiliser and not over the whole group.
 
 **A continuous stabiliser needs a volume.** When $G_x$ is a compact continuous group, the weight $1/\lvert C(g)\rvert$ becomes $1/\operatorname{vol}(C(g))$ for a fixed Haar measure, and the measure must be normalised compatibly on the orbit and on the stabiliser. A wrong normalisation is a wrong constant in the trace formula, not a wrong shape, which is the kind of error that survives a dimensional check.
 
 **The coarse quotient forgets the stabiliser.** For $\mathbb{Z}/2$ acting trivially on a point, the coarse quotient is a point, with one point, while the stack has a point with automorphism group $\mathbb{Z}/2$ and the inertia has two components. A formula that counts conjugacy classes gives $2$ where a formula that counts orbits gives $1$; both are correct for their own question, and using the wrong one is the standard error of the subject.
 
-**The trace formula needs the commutation.** The identity $\operatorname{Tr}(PT)=\operatorname{Tr}(T|_{\mathbb{C}[X]^{G}})$ requires $T$ to commute with $G$. Without it, $\operatorname{Tr}(PT)$ is the trace of the composition, which is not the trace of $T$ on any invariant subspace. A numerical instance: for $G=\mathbb{Z}/2$ swapping $a,b$ and $T=\operatorname{diag}(3,5)$, the formula gives $(3+5)/2=4$, while $T$ does not preserve the invariants at all.
+**The trace formula needs the commutation.** The identity $\operatorname{tr}(PT)=\operatorname{tr}(T|_{\mathbb{C}[X]^{G}})$ requires $T$ to commute with $G$. Without it, $\operatorname{tr}(PT)$ is the trace of the composition, which is not the trace of $T$ on any invariant subspace. A numerical instance: for $G=\mathbb{Z}/2$ swapping $a,b$ and $T=\operatorname{diag}(3,5)$, the formula gives $(3+5)/2=4$, while $T$ does not preserve the invariants at all.
 
 ## Summary
 

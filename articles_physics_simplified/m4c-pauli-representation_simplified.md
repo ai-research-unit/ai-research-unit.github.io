@@ -31,7 +31,7 @@ the idempotents being the first and fourth frame vectors and the stitch a pure s
 
 ### 2. The doubling rule
 
-At size two the same data appear at half the size: $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t$, $\det\mathsf{M}_2(\tilde Q)=N$ (the quaternionic norm), spectrum $\{Q_t+iB,\ Q_t-iB\}$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, and rank in $\{0,1,2\}$.
+At size two the same data appear at half the size: $\operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t$, $\det\mathsf{M}_2(\tilde Q)=N$ (the quaternionic norm), spectrum $\{Q_t+iB,\ Q_t-iB\}$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, and rank in $\{0,1,2\}$.
 
 | Quantity | Size two | Size four | Rule |
 |---|---|---|---|

@@ -72,20 +72,20 @@ The definition depends on the base field. The rotation matrix of *The Algebra Ge
 Let $L : k[a] \to \operatorname{End}_k(k[a])$ be the regular representation, $L_x(y) = xy$, and let
 
 $$
-\tau(x,y) = \operatorname{Tr}(L_{xy})
+\tau(x,y) = \operatorname{tr}(L_{xy})
 $$
 
 be the **trace form** of the algebra $k[a]$. In the power basis $1, a, \dots, a^{d-1}$ with $d = \deg m_a$, the matrix of $\tau$ is
 
 $$
-T_{ij} = \operatorname{Tr}(L_{a^{i+j}}) = \operatorname{Tr}(a^{i+j}), \qquad 0 \le i,j \le d-1,
+T_{ij} = \operatorname{tr}(L_{a^{i+j}}) = \operatorname{tr}(a^{i+j}), \qquad 0 \le i,j \le d-1,
 $$
 
 where the trace is that of the multiplication operator on $k[a]$.
 
 **Theorem.** The element $a$ is separable if and only if the trace form $\tau$ on $k[a]$ is nondegenerate. In the power basis, $\det T = \Delta(m_a)$.
 
-*Proof.* Over a splitting field, let $\alpha_1, \dots, \alpha_d$ be the roots of $m_a$ counted with multiplicity. The multiplication by $a$ on $k[a]$ has the companion matrix of $m_a$ as its matrix, and its eigenvalues are the $\alpha_i$. Hence $\operatorname{Tr}(a^k) = \sum_i \alpha_i^k$, and
+*Proof.* Over a splitting field, let $\alpha_1, \dots, \alpha_d$ be the roots of $m_a$ counted with multiplicity. The multiplication by $a$ on $k[a]$ has the companion matrix of $m_a$ as its matrix, and its eigenvalues are the $\alpha_i$. Hence $\operatorname{tr}(a^k) = \sum_i \alpha_i^k$, and
 
 $$
 \boxed{\;T_{ij} = \sum_{\ell=1}^{d} \alpha_\ell^{i+j} = (V V^{\mathsf T})_{ij}\;},
@@ -184,7 +184,7 @@ This is why the eigenvalue decomposition is stated for an element, and not for a
 
 A monic polynomial is separable when its roots are distinct, equivalently when $\gcd(f,f') = 1$, equivalently when its discriminant is nonzero. Over a perfect field every irreducible polynomial is separable; in characteristic $p$ the polynomial $x^p - t$ over $\mathbb{F}_p(t)$ is the standard inseparable example. An element of a finite-dimensional algebra is separable when its minimal polynomial is, and split when its minimal polynomial splits over the base field.
 
-For an element $a$, separability is equivalent to the nondegeneracy of the trace form $\tau(x,y) = \operatorname{Tr}(L_{xy})$ on $k[a]$, and the determinant of that form in the power basis is the discriminant of $m_a$. Separability is stronger than the reducedness of $k[a]$ in characteristic $p$: $x^p - t$ generates a field but is inseparable. Over a perfect field the two notions coincide.
+For an element $a$, separability is equivalent to the nondegeneracy of the trace form $\tau(x,y) = \operatorname{tr}(L_{xy})$ on $k[a]$, and the determinant of that form in the power basis is the discriminant of $m_a$. Separability is stronger than the reducedness of $k[a]$ in characteristic $p$: $x^p - t$ generates a field but is inseparable. Over a perfect field the two notions coincide.
 
 The split condition gives eigenvalues in $k$ and the Chinese remainder decomposition into the linear factors $(x-\lambda_i)^{e_i}$, with generalized eigenprojectors and nilpotent parts. The separable condition kills the nilpotent parts. The two conditions are independent, and the eigenvalue decomposition needs both: split squarefree. Split non-separable gives the Jordan–Chevalley decomposition; separable non-split gives a product of field extensions and no eigenvalues in $k$. Separable elements and separable algebras are different notions: $M_n(k)$ is a separable algebra that may contain inseparable elements when $k$ is imperfect.
 
@@ -200,8 +200,8 @@ The split condition gives eigenvalues in $k$ and the Chinese remainder decomposi
 | perfect field | A field over which every irreducible polynomial is separable |
 | separable element | An element whose minimal polynomial is separable |
 | split element | An element whose minimal polynomial splits over $k$ |
-| $\tau(x,y) = \operatorname{Tr}(L_{xy})$ | The trace form of $k[a]$, taken in the regular representation of $k[a]$ |
-| $T_{ij} = \operatorname{Tr}(a^{i+j})$ | The matrix of the trace form in the power basis; $\det T = \Delta(m_a)$ |
+| $\tau(x,y) = \operatorname{tr}(L_{xy})$ | The trace form of $k[a]$, taken in the regular representation of $k[a]$ |
+| $T_{ij} = \operatorname{tr}(a^{i+j})$ | The matrix of the trace form in the power basis; $\det T = \Delta(m_a)$ |
 | $m_a = \prod_i (x-\lambda_i)^{e_i}$ | The split form, with distinct $\lambda_i$ and exponents $e_i \ge 1$ |
 | $x^p - t$ | The standard inseparable polynomial over $\mathbb{F}_p(t)$ |
 

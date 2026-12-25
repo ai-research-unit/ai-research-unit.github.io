@@ -488,7 +488,7 @@ $$
 The trace and the determinant follow:
 
 $$
-\operatorname{Tr}\mathrm{Hp}_{\tilde Q}=|\lambda_1+\lambda_2|^{2}=4|Q_t|^{2},\qquad
+\operatorname{tr}\mathrm{Hp}_{\tilde Q}=|\lambda_1+\lambda_2|^{2}=4|Q_t|^{2},\qquad
 \det\mathrm{Hp}_{\tilde Q}=|\lambda_1\lambda_2|^{4}=|\langle\tilde Q\rangle_{\natural}|^{4}.
 $$
 
@@ -496,7 +496,7 @@ $$
 
 **The verification.** The matrix verification is in *The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces*, §*The Anti-Hermitian Half as Four-Vectors* and §*The Two Halves Are One Action*, both in that article. In the $2\times2$ model the Hermitian pair is the congruence $X\mapsto MXM^{\dagger}$; its eigenvalues are the products of an eigenvalue of $M$ with the conjugate of an eigenvalue of $M$, which is the display. The abstract statement is the same computation read in the $2\times2$ model of the algebra; the spectrum is a similarity invariant, so the choice of model does not change it.
 
-**The trace.** The trace is $|\operatorname{Tr}\mathsf M_2(\tilde Q)|^{2}=4|Q_t|^{2}$, the squared modulus of the trace of the model matrix. The determinant is the fourth power of the modulus of the norm, $|\langle\tilde Q\rangle_{\natural}|^{4}$, which is also the determinant of the Hermitian pair as a linear operator on the complex four-dimensional algebra. The two invariants are real and nonnegative; the spectrum carries the phase information in its off-diagonal pair.
+**The trace.** The trace is $|\operatorname{tr}\mathsf M_2(\tilde Q)|^{2}=4|Q_t|^{2}$, the squared modulus of the trace of the model matrix. The determinant is the fourth power of the modulus of the norm, $|\langle\tilde Q\rangle_{\natural}|^{4}$, which is also the determinant of the Hermitian pair as a linear operator on the complex four-dimensional algebra. The two invariants are real and nonnegative; the spectrum carries the phase information in its off-diagonal pair.
 
 ## The Image and the Kernel
 

@@ -11,8 +11,8 @@
 In the massless three-flavour limit the colour sector has $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$ broken to $\mathrm{SU}(3)_V$, giving eight pseudoscalars ($\pi_{\pm},\pi_{0},K_{\pm},K_{0},\bar K_{0},\eta$). With the photon,
 $$
 \mathcal L_{\chi\mathrm{PT}}^{(2)}
-=\frac{f_\pi^2}{4}\mathrm{Tr}[D_{\imath} U D_{\imath} U^\dagger]
-+\frac{f_\pi^2B_0}{2}\mathrm{Tr}[M_q^\dagger U+U^\dagger M_q]+\cdots,
+=\frac{f_\pi^2}{4}\mathrm{tr}[D_{\imath} U D_{\imath} U^\dagger]
++\frac{f_\pi^2B_0}{2}\mathrm{tr}[M_q^\dagger U+U^\dagger M_q]+\cdots,
 \qquad
 D_{\imath} U=\partial_{\imath} U-i e A_{\imath}[Q,U].
 $$

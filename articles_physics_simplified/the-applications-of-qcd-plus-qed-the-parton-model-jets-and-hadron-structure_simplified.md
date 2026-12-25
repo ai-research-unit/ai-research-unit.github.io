@@ -63,7 +63,7 @@ The full article writes the factorisation convolution, the colour and charge fac
 
 **Derivation snapshot.** The parton-model cross section is written as a convolution of a hard partonic cross section with parton distribution functions for the initial hadrons and fragmentation functions for the final hadrons. The hard cross section is expanded in $\alpha_s$ and $2\pi\alpha_u$; the colour factors come from traces of $T_{a}$ and the charge factors from $Q_f$, so a photon emission is suppressed by $2\pi\alpha_u$ relative to a gluon emission by $2\pi\alpha_u/\alpha_s$.
 
-**Counting check.** The hard partonic cross section has colour factors from $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and charge factors $Q_f$; the distribution functions and fragmentation functions are non-perturbative inputs, not parameters of the Lagrangian.
+**Counting check.** The hard partonic cross section has colour factors from $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and charge factors $Q_f$; the distribution functions and fragmentation functions are non-perturbative inputs, not parameters of the Lagrangian.
 
 **Limit check.** Delete the photon: the result reduces to the QCD parton-model article. Set $g_s=0$: the colour splitting kernels disappear and the remaining electromagnetic splitting is the usual QED evolution, while colour labels become inert.
 

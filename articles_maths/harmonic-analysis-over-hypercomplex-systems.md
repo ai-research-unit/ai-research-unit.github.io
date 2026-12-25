@@ -337,7 +337,7 @@ is the standard identity relating the two lattices and requires no new argument 
 The quaternion systems supply the group transforms in which commutativity fails, and they show where the analysis of the additive group stops applying. For a finite group $G$ the correct object is not a function on characters but a function on the irreducible unitary representations, with **matrix values**: for $f \in \mathbb{C}[G]$, a complex-valued function on $G$,
 
 $$
-(\mathcal F f)(\rho) = \sum_{g \in G}f(g)\,\rho(g), \qquad \widehat{f * h}(\rho) = (\mathcal F f)(\rho)\,(\mathcal F h)(\rho), \qquad f(g) = \frac{1}{|G|}\sum_{\rho}d_\rho\,\mathrm{Tr}\bigl(\rho(g^{-1})(\mathcal F f)(\rho)\bigr),
+(\mathcal F f)(\rho) = \sum_{g \in G}f(g)\,\rho(g), \qquad \widehat{f * h}(\rho) = (\mathcal F f)(\rho)\,(\mathcal F h)(\rho), \qquad f(g) = \frac{1}{|G|}\sum_{\rho}d_\rho\,\mathrm{tr}\bigl(\rho(g^{-1})(\mathcal F f)(\rho)\bigr),
 $$
 
 the last being Fourier inversion and the accompanying Plancherel identity being

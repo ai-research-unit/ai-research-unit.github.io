@@ -37,7 +37,7 @@ F_2=\tfrac12(i\vec e_x+\vec e_y),\qquad
 F_3=\tfrac12(i\vec e_x-\vec e_y),\qquad
 F_4=\tfrac12(e_t-i\vec e_z),
 $$
-are the preimages under $\mathsf M_2$ of the four matrix units $E_{11},E_{21},E_{12},E_{22}$. The matrix units are $E_{ij}$, $\operatorname{Tr}$ is the $2\times2$ trace, and the Pauli matrices are
+are the preimages under $\mathsf M_2$ of the four matrix units $E_{11},E_{21},E_{12},E_{22}$. The matrix units are $E_{ij}$, $\operatorname{tr}$ is the $2\times2$ trace, and the Pauli matrices are
 $$
 \sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
 \sigma_2=\begin{pmatrix}0&-i\\ i&0\end{pmatrix},\qquad
@@ -278,7 +278,7 @@ $$
 $$
 It preserves the trace and the determinant,
 $$
-\operatorname{Tr}A^{\mathsf T}=\operatorname{Tr}A,\qquad
+\operatorname{tr}A^{\mathsf T}=\operatorname{tr}A,\qquad
 \det A^{\mathsf T}=\det A,
 $$
 so the two matrices of the same element have the same invariants.
@@ -336,11 +336,11 @@ The compression is defined on the two copies, in their own orders, not on the am
 
 **The invariants under compression.** The tensor forms give
 $$
-\operatorname{Tr}L(\tilde Q)=2\operatorname{Tr}A=4Q_t,\qquad
+\operatorname{tr}L(\tilde Q)=2\operatorname{tr}A=4Q_t,\qquad
 \det L(\tilde Q)=(\det A)^2=\langle\tilde Q\rangle_{\natural}^2,
 $$
 $$
-\operatorname{Tr}R(\tilde Q)=2\operatorname{Tr}A^{\mathsf T}=4Q_t,\qquad
+\operatorname{tr}R(\tilde Q)=2\operatorname{tr}A^{\mathsf T}=4Q_t,\qquad
 \det R(\tilde Q)=(\det A)^2=\langle\tilde Q\rangle_{\natural}^2,
 $$
 and
@@ -360,7 +360,7 @@ The matrix $C_{\mathrm{mu}}$ mixes the four basis vectors across the two coordin
 
 **What does not compress.** The two $4\times4$ families commute, $L(\tilde Q_1)R(\tilde Q_2)=R(\tilde Q_2)L(\tilde Q_1)$, because they act on the two tensor factors. The two $2\times2$ matrices need not commute, and they are not operators on one space. The mixed trace
 $$
-\operatorname{Tr}\bigl(L(\tilde Q_1)R(\tilde Q_2)\bigr)=4Q_{1t}Q_{2t}
+\operatorname{tr}\bigl(L(\tilde Q_1)R(\tilde Q_2)\bigr)=4Q_{1t}Q_{2t}
 $$
 is a trace over both factors; it does not descend to a trace of $A_1A_2^{\mathsf T}$. The two bases are two bases of the same $2\times2$ space, not bases of two different subspaces. These are the three places where the compression changes the statement, and they are the reason the $2\times2$ article is not a verbatim copy of the $4\times4$ one.
 
@@ -397,7 +397,7 @@ The two matrices are the left and right matrices of the same element, but they a
 
 **The mixed trace.** The product $A_1A_2^{\mathsf T}$ is a matrix product, not the compression of $L(\tilde Q_1)R(\tilde Q_2)$. Its trace is
 $$
-\operatorname{Tr}(A_1A_2^{\mathsf T})=2\operatorname{Sc}\bigl(\tilde Q_1\varrho(\tilde Q_2)\bigr),
+\operatorname{tr}(A_1A_2^{\mathsf T})=2\operatorname{Sc}\bigl(\tilde Q_1\varrho(\tilde Q_2)\bigr),
 $$
 which involves the vector parts through the reflection $\varrho$. The $4\times4$ mixed trace $4Q_{1t}Q_{2t}$ is the trace over the two tensor factors, and it is not the trace of this $2\times2$ product. The $2\times2$ mixed trace reduces to $2Q_{1t}Q_{2t}$ when the vector parts vanish, so the two differ by the factor $2$ and by the vector terms.
 
@@ -409,19 +409,19 @@ A=\begin{pmatrix}Q_t-iQ_z&-iQ_x-Q_y\\-iQ_x+Q_y&Q_t+iQ_z\end{pmatrix},
 $$
 the diagonal entries are $Q_t-iQ_z$ and $Q_t+iQ_z$, so
 $$
-\operatorname{Tr}A=2Q_t,\qquad
-Q_t=\tfrac12\operatorname{Tr}A .
+\operatorname{tr}A=2Q_t,\qquad
+Q_t=\tfrac12\operatorname{tr}A .
 $$
 The trace kills the vector part. A matrix is traceless exactly when $Q_t=0$.
 
 **The trace of a product.** For two elements,
 $$
-\operatorname{Tr}(A_1A_2)=2\operatorname{Sc}(\tilde Q_1\tilde Q_2)
+\operatorname{tr}(A_1A_2)=2\operatorname{Sc}(\tilde Q_1\tilde Q_2)
 =2(Q_{1t}Q_{2t}-Q_{1x}Q_{2x}-Q_{1y}Q_{2y}-Q_{1z}Q_{2z}).
 $$
 The trace pairing
 $$
-\langle\tilde Q_2,\tilde Q\rangle=\tfrac12\operatorname{Tr}(A_PA_Q)
+\langle\tilde Q_2,\tilde Q\rangle=\tfrac12\operatorname{tr}(A_PA_Q)
 $$
 is the plain bilinear form of the algebra. Its Gram matrix on the coefficient basis is
 $$
@@ -431,8 +431,8 @@ and it is non-degenerate. The factor is $\tfrac12$ in the $2\times2$ model and $
 
 **The trace of the regular matrices.** The compression gives
 $$
-\operatorname{Tr}L(\tilde Q)=2\operatorname{Tr}A=4Q_t,\qquad
-\operatorname{Tr}R(\tilde Q)=2\operatorname{Tr}A^{\mathsf T}=4Q_t,
+\operatorname{tr}L(\tilde Q)=2\operatorname{tr}A=4Q_t,\qquad
+\operatorname{tr}R(\tilde Q)=2\operatorname{tr}A^{\mathsf T}=4Q_t,
 $$
 which is the $4Q_t$ of §*The Trace* of the $4\times4$ article. The factor $2$ is the number of blocks.
 
@@ -460,7 +460,7 @@ Each matrix in the two families has determinant $1$, so the four left matrices a
 
 **The characteristic polynomial.** The characteristic polynomial is
 $$
-\chi_A(\lambda)=\lambda^2-(\operatorname{Tr}A)\lambda+\det A
+\chi_A(\lambda)=\lambda^2-(\operatorname{tr}A)\lambda+\det A
 =\lambda^2-2Q_t\lambda+\langle\tilde Q\rangle_{\natural}
 =(\lambda-Q_t)^2+B^2 .
 $$
@@ -485,7 +485,7 @@ and the same for $R$.
 
 **Cayley–Hamilton.** The matrix satisfies its characteristic polynomial:
 $$
-A^2-(\operatorname{Tr}A)A+(\det A)\mathrm I_2
+A^2-(\operatorname{tr}A)A+(\det A)\mathrm I_2
 =A^2-2Q_tA+\langle\tilde Q\rangle_{\natural}\mathrm I_2=0 .
 $$
 The identity is the matrix form of $\tilde Q^2-2Q_t\tilde Q+\langle\tilde Q\rangle_{\natural}e_t=0$ in the coefficient basis. Its consequence is the one used elsewhere: for a non-scalar element,
@@ -527,7 +527,7 @@ $$
 \rho_-^2=\rho_-,\quad
 \rho_+\rho_-=\rho_-\rho_+=0,\quad
 \rho_++\rho_-=\mathrm I_2,\quad
-\operatorname{Tr}\rho_\pm=1,\quad
+\operatorname{tr}\rho_\pm=1,\quad
 \det\rho_\pm=0,\quad
 A\rho_\pm=\rho_\pm A .
 $$
@@ -553,7 +553,7 @@ $$
 A=\lambda_+\rho_++\lambda_-\rho_-,\qquad
 \lambda_\pm=Q_t\pm iB .
 $$
-The trace and the determinant of §*The Trace* and §*The Determinant* are the symmetric functions of the pair: $\operatorname{Tr}A=\lambda_++\lambda_-=2Q_t$ and $\det A=\lambda_+\lambda_-=\langle\tilde Q\rangle_{\natural}$. The two sections are therefore the spectral theorem of this article, read without naming the projectors.
+The trace and the determinant of §*The Trace* and §*The Determinant* are the symmetric functions of the pair: $\operatorname{tr}A=\lambda_++\lambda_-=2Q_t$ and $\det A=\lambda_+\lambda_-=\langle\tilde Q\rangle_{\natural}$. The two sections are therefore the spectral theorem of this article, read without naming the projectors.
 
 **The coordinate projections are one case.** On the axis $\vec Q=-B\vec e_z$, that is $Q_x=Q_y=0$ and $Q_z=-B$, the square root is $\vec{Ζ}=i\vec e_z$ and the two projectors are $E_{11}$ and $E_{22}$. The coordinate pair of the matrix-unit basis is the spectral pair of the element $Q_te_t-B\vec e_z$; for $Q_z=+B$ the two labels are exchanged. That coordinate pair is one point of the family, not a separate construction.
 
@@ -605,11 +605,11 @@ because a diagonal matrix commutes with a diagonal matrix. The scalar $\lambda$ 
 
 **The adjugate.** For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ the classical adjugate is
 $$
-\operatorname{adj}A=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}=(\operatorname{Tr}A)\mathrm I_2-A .
+\operatorname{adj}A=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}=(\operatorname{tr}A)\mathrm I_2-A .
 $$
 For the image of an element,
 $$
-\operatorname{adj}\mathsf M_2(\tilde Q)=(\operatorname{Tr}A)\mathrm I_2-A
+\operatorname{adj}\mathsf M_2(\tilde Q)=(\operatorname{tr}A)\mathrm I_2-A
 =Q_t\mathrm I_2-\mathsf M_2(\vec Q)=\mathsf M_2(\tilde Q^{\natural}),
 $$
 so the adjugate is the matrix of the quaternion conjugation $\natural$. It is not the transpose: the transpose of $A$ is the image of $\varrho$, the reflection that fixes $e_t,\vec e_x,\vec e_z$ and negates $\vec e_y$.
@@ -642,24 +642,24 @@ which is the inverse of an element, in contrast with the pair inverse of *$M_2(\
 
 | Norm | Algebra value | Matrix formula | Value ring | Definite |
 |---|---|---|---|---|
-| Plain $P$ | $Q_t^2-B^2$ | $\tfrac12\operatorname{Tr}(A^2)$ | $\mathbb{C}$ | no |
+| Plain $P$ | $Q_t^2-B^2$ | $\tfrac12\operatorname{tr}(A^2)$ | $\mathbb{C}$ | no |
 | Quaternionic $N$ | $Q_t^2+B^2$ | $\det A$ | $\mathbb{C}$ | no |
-| Hermitian $H$ | $\sum_\mu\lvert Q_\mu\rvert^2$ | $\tfrac12\operatorname{Tr}(A^{\dagger}A)$ | $\mathbb{R}$ | yes |
-| Krein $K$ | $\lvert Q_t\rvert^2-\sum_k\lvert Q_k\rvert^2$ | $\tfrac12\operatorname{Tr}(\operatorname{adj}(A)A^{\dagger})$ | $\mathbb{R}$ | no |
+| Hermitian $H$ | $\sum_\mu\lvert Q_\mu\rvert^2$ | $\tfrac12\operatorname{tr}(A^{\dagger}A)$ | $\mathbb{R}$ | yes |
+| Krein $K$ | $\lvert Q_t\rvert^2-\sum_k\lvert Q_k\rvert^2$ | $\tfrac12\operatorname{tr}(\operatorname{adj}(A)A^{\dagger})$ | $\mathbb{R}$ | no |
 
 **The plain norm.** Since $A=Q_t\mathrm I_2+\mathsf M_2(\vec Q)$ with a traceless second term,
 $$
 A^2=Q_t^2\mathrm I_2+2Q_t\mathsf M_2(\vec Q)+\mathsf M_2(\vec Q)^2,
 \qquad
-\operatorname{Tr}\bigl(\mathsf M_2(\vec Q)^2\bigr)=-2B^2,
+\operatorname{tr}\bigl(\mathsf M_2(\vec Q)^2\bigr)=-2B^2,
 $$
-so $\tfrac12\operatorname{Tr}(A^2)=Q_t^2-B^2=P$. The word is the square of the matrix, closed by a trace; it is the bilinear form of §*The Trace* read on one element.
+so $\tfrac12\operatorname{tr}(A^2)=Q_t^2-B^2=P$. The word is the square of the matrix, closed by a trace; it is the bilinear form of §*The Trace* read on one element.
 
 **The quaternionic norm.** The determinant is $N=Q_t^2+B^2$, and it is the only one of the four that is multiplicative. On the trace pairing of §*The Trace* it is the quadratic form of the plain pairing with the sign of the vector part reversed.
 
-**The Hermitian norm.** Since $\operatorname{Tr}(A^{\dagger}A)=\sum_{ij}\lvert A_{ij}\rvert^2$,
+**The Hermitian norm.** Since $\operatorname{tr}(A^{\dagger}A)=\sum_{ij}\lvert A_{ij}\rvert^2$,
 $$
-\tfrac12\operatorname{Tr}(A^{\dagger}A)
+\tfrac12\operatorname{tr}(A^{\dagger}A)
 =\tfrac12\Bigl(\lvert Q_t-iQ_z\rvert^2+\lvert -iQ_x-Q_y\rvert^2
 +\lvert -iQ_x+Q_y\rvert^2+\lvert Q_t+iQ_z\rvert^2\Bigr)
 =\sum_\mu\lvert Q_\mu\rvert^2=H .
@@ -668,12 +668,12 @@ It is half the square of the Hilbert–Schmidt norm of $A$, and it is the only o
 
 **The Krein norm.** Since $\operatorname{adj}A=Q_t\mathrm I_2-\mathsf M_2(\vec Q)$ and $A^{\dagger}=\overline{Q_t}\mathrm I_2-\mathsf M_2(\overline{\vec Q})$, the two traceless parts contribute only through their product, whose trace is $-2\sum_k\lvert Q_k\rvert^2$, and
 $$
-\tfrac12\operatorname{Tr}(\operatorname{adj}(A)A^{\dagger})
+\tfrac12\operatorname{tr}(\operatorname{adj}(A)A^{\dagger})
 =\lvert Q_t\rvert^2-\sum_k\lvert Q_k\rvert^2=K .
 $$
 It is of inertia $(2,6)$ on the real algebra.
 
-**Two pairings, not one.** The trace pairing of §*The Trace* is $\tfrac12\operatorname{Tr}(A_PA_Q)$, the plain word; the Hermitian product is $\tfrac12\operatorname{Tr}(A_P^{\dagger}A_Q)$. The first is complex bilinear and indefinite, the second is a Hilbert–Schmidt product and positive definite, and the four norms are the four ways of reading one element against the two.
+**Two pairings, not one.** The trace pairing of §*The Trace* is $\tfrac12\operatorname{tr}(A_PA_Q)$, the plain word; the Hermitian product is $\tfrac12\operatorname{tr}(A_P^{\dagger}A_Q)$. The first is complex bilinear and indefinite, the second is a Hilbert–Schmidt product and positive definite, and the four norms are the four ways of reading one element against the two.
 
 
 ## Summary
@@ -707,7 +707,7 @@ The compression keeps the product, the trace and the determinant. The normal for
 | $\kappa_L,\kappa_R$ | the compressions, the inverses of $\iota_L,\iota_R$ on the copies |
 | $\rho_\pm=\tfrac12(\mathrm I_2\pm\mathsf M_2(\vec{Ζ}))$ | the spectral projectors of the element, $\vec{Ζ}=-i\vec Q/B$ |
 | $\mathsf C_Q$ | the diagonalising matrix, $\mathsf C_Q^{-1}A\mathsf C_Q=\operatorname{diag}(\lambda_+,\lambda_-)$ |
-| $\operatorname{adj}A=(\operatorname{Tr}A)\mathrm I_2-A$ | the adjugate, the image of $\tilde Q^{\natural}$ |
+| $\operatorname{adj}A=(\operatorname{tr}A)\mathrm I_2-A$ | the adjugate, the image of $\tilde Q^{\natural}$ |
 | $P,N,H,K$ | the four norms: plain, quaternionic, Hermitian, Krein |
 | $E_{ij}$ | the matrix units |
 

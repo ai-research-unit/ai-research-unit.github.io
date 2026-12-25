@@ -9,7 +9,7 @@ The article states the decomposition and its counts, then shows how a binary ref
 **The reduction is a sum of diagonal corners.** With families $\{P_k\}$ on $A$ and $\{Q_l\}$ on $B$, the joint family is $\{P_k\otimes Q_l\}$ and the corners are one-dimensional. The partial trace over $B$ is the sum of the diagonal corners in the second index,
 
 $$
-\operatorname{Tr}_B(\rho)=\sum_l (1\otimes Q_l)\,\rho\,(1\otimes Q_l),
+\operatorname{tr}_B(\rho)=\sum_l (1\otimes Q_l)\,\rho\,(1\otimes Q_l),
 $$
 
 with the labels $l$ discarded after the sum. The reduction carries no inverse: it is invariant under permuting the labels and under any change of the summed family, and it discards $d_A^{2}(d_B^{2}-1)$ real parameters. The second half of the article proves this identity, computes the count, and isolates the invariance that makes the sum blind.
@@ -133,13 +133,13 @@ The table separates the frame group into the $n$ local relative phases and the r
 **The expansion.** Every element is the sum of its corners, $\rho=\sum_{k,m}\sum_{l,n}(P_k\otimes Q_l)\,\rho\,(P_m\otimes Q_n)$, and each corner is one-dimensional: $(P_k\otimes Q_l)\,\rho\,(P_m\otimes Q_n)=c_{kl,mn}\,P_k\otimes Q_l$ for a complex number $c_{kl,mn}$. The partial trace removes the second factor:
 
 $$
-\operatorname{Tr}_B\bigl(P_k\otimes Q_l\bigr)=P_k\,\operatorname{Tr}(Q_l)=P_k .
+\operatorname{tr}_B\bigl(P_k\otimes Q_l\bigr)=P_k\,\operatorname{tr}(Q_l)=P_k .
 $$
 
-**The sum of corners.** Applying $\operatorname{Tr}_B$ to the expansion and using the displayed value,
+**The sum of corners.** Applying $\operatorname{tr}_B$ to the expansion and using the displayed value,
 
 $$
-\operatorname{Tr}_B(\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)P_k ,
+\operatorname{tr}_B(\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)P_k ,
 $$
 
 which is the same element as $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$, since that sum kills every term with $l\ne n$ and leaves the diagonal ones with coefficient one. **The two expressions are the same map written twice**: once as a trace and once as a finite sum of conjugations.
@@ -191,7 +191,7 @@ The reduction part is an identity and a count. It does not treat the conditional
 
 ## Summary
 
-A register of $n$ two-level factors is a complete family of $d=2^{n}$ rank-one idempotents together with a hierarchical binary refinement of its $d$ values; the family gives $d$ values and $d^{2}$ lines, the refinement is one of $d!/2^{n}$ ordered coordinate systems, and the $n$ coordinates give the $n$ tensor factors. The frame group has dimension $d-1$, of which $n$ is local and $d-1-n$ is non-local, and the Hermitian case halves the off-diagonal parameters to $d(d-1)/2$. The partial trace over one factor is the sum of the diagonal corners in that factor's family, $\operatorname{Tr}_B(\rho)=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$; it discards $d_A^{2}(d_B^{2}-1)$ real parameters, and its blindness to the summed labels is the invariance of the finite sum under permutation of the family. The first family is not summed, which is the asymmetry between the kept and the discarded factor.
+A register of $n$ two-level factors is a complete family of $d=2^{n}$ rank-one idempotents together with a hierarchical binary refinement of its $d$ values; the family gives $d$ values and $d^{2}$ lines, the refinement is one of $d!/2^{n}$ ordered coordinate systems, and the $n$ coordinates give the $n$ tensor factors. The frame group has dimension $d-1$, of which $n$ is local and $d-1-n$ is non-local, and the Hermitian case halves the off-diagonal parameters to $d(d-1)/2$. The partial trace over one factor is the sum of the diagonal corners in that factor's family, $\operatorname{tr}_B(\rho)=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$; it discards $d_A^{2}(d_B^{2}-1)$ real parameters, and its blindness to the summed labels is the invariance of the finite sum under permutation of the family. The first family is not summed, which is the asymmetry between the kept and the discarded factor.
 
 ## Summary of Notation
 
@@ -205,7 +205,7 @@ A register of $n$ two-level factors is a complete family of $d=2^{n}$ rank-one i
 | $d!/2^{n}$ | number of ordered tensor decompositions compatible with the family |
 | $\{P_k\}$, $\{Q_l\}$ | complete families of rank-one idempotents on $A$, $B$ |
 | $d_A,d_B$ | the degrees, so $d_Ad_B$ is the degree of the joint algebra |
-| $\operatorname{Tr}_B$ | the partial trace over the second factor |
+| $\operatorname{tr}_B$ | the partial trace over the second factor |
 | $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ | the reduction as a sum of corners |
 | $d_A^{2}(d_B^{2}-1)$ | the number of real parameters the reduction discards |
 

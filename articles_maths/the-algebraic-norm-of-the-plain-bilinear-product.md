@@ -103,7 +103,7 @@ with $\lvert\vec Q\rvert^{2}_{\mathrm{alg}}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, and the co
 
 Let $A=\mathsf M_2(\tilde Q)$ be the Pauli block of *$M_2(\mathbb{C})$ Pauli Representation*, $L(\tilde Q)=\mathrm I_2\otimes A$ and $M=L_{\mathrm{axf}}(\tilde Q)$ the left matrix of *$M_4(\mathbb{C})$ Axis-Free Representation*. The plain norm is the trace word
 $$
-P(\tilde Q)=\tfrac12\operatorname{Tr}(A^2)=\tfrac14\operatorname{Tr}(L^2)=\tfrac14\operatorname{Tr}(M^2).
+P(\tilde Q)=\tfrac12\operatorname{tr}(A^2)=\tfrac14\operatorname{tr}(L^2)=\tfrac14\operatorname{tr}(M^2).
 $$
 
 **The square is not a scalar matrix.** With $A=Q_t\mathrm I_2-iW(\tilde Q)$ and $W(\tilde Q)^2=B^2\mathrm I_2$,
@@ -116,7 +116,7 @@ so the traceless part $-2iQ_tW(\tilde Q)$ is the obstruction: $P$ is a trace and
 
 **The defect in matrix form.** The failure of multiplicativity reads
 $$
-\tfrac12\operatorname{Tr}\bigl((A_1A_2)^2\bigr)\neq P(\tilde Q_1)P(\tilde Q_2),
+\tfrac12\operatorname{tr}\bigl((A_1A_2)^2\bigr)\neq P(\tilde Q_1)P(\tilde Q_2),
 $$
 with the difference $-2(\vec Q_1\times\vec Q_2,\vec Q_1\times\vec Q_2)-4Q_{1t}Q_{2t}(\vec Q_1,\vec Q_2)$.
 

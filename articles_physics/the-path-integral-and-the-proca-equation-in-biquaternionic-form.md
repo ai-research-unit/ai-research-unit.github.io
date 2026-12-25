@@ -186,8 +186,8 @@ The one-loop term is three times the scalar's. Expanding about the saddle,
 $$
 Z[\tilde J_\Phi]=Z[0]\exp\Bigl(-\frac{i}{2\frac{1}{2\pi}}\int\tilde J_\Phi P^{-1}\tilde J_\Phi\Bigr),
 \qquad
-\Gamma_{\mathrm{1\,loop}}=\tfrac12\mathrm{Tr}\log P
-=3\cdot\tfrac12\mathrm{Tr}\log(\Box_\Phi-4\pi^{2}\nu_m^{2})+\tfrac12\mathrm{Tr}\log(-4\pi^{2}\nu_m^{2}),
+\Gamma_{\mathrm{1\,loop}}=\tfrac12\mathrm{tr}\log P
+=3\cdot\tfrac12\mathrm{tr}\log(\Box_\Phi-4\pi^{2}\nu_m^{2})+\tfrac12\mathrm{tr}\log(-4\pi^{2}\nu_m^{2}),
 $$
 
 and the last term has no field in it. **The one-loop effective action of the free Proca field is exactly three times that of a free scalar**, and the ghost adds a constant. This is the determinant's cube read as a statement about the effective action, and it is the reason the massive vector's vacuum polarisation carries three.

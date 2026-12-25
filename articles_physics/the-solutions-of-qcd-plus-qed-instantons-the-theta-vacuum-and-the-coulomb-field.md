@@ -85,7 +85,7 @@ The classical solutions are the content of [The Classical Solutions of QCD+QED](
 
 ## Checks
 
-**Instanton charge.** The integral $\int G\tilde G\,g_s^2/(32\pi^2)=1$ for the BPST instanton with the trace normalisation $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
+**Instanton charge.** The integral $\int G\tilde G\,g_s^2/(32\pi^2)=1$ for the BPST instanton with the trace normalisation $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
 
 **Action.** $S_{\mathrm{inst}}=8\pi^2/g_s^2$ per unit topological charge, the standard value.
 

@@ -275,15 +275,15 @@ The two multiplications by $D$ are the two sign changes: one on the rows, one on
 
 **An involution, and what it preserves.** Applying the stitch twice returns the left matrix, because $D^2=\mathrm I_4$ and transposition is an involution. The stitch preserves the trace and the determinant, since neither a transposition nor a conjugation by a fixed matrix changes them:
 $$
-\operatorname{Tr}R_{\mathrm{axf}}(\tilde Q)=\operatorname{Tr}L_{\mathrm{axf}}(\tilde Q),\qquad
+\operatorname{tr}R_{\mathrm{axf}}(\tilde Q)=\operatorname{tr}L_{\mathrm{axf}}(\tilde Q),\qquad
 \det R_{\mathrm{axf}}(\tilde Q)=\det L_{\mathrm{axf}}(\tilde Q).
 $$
 
 **The sixteen products.** The products $L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$ are again signed permutation matrices, and they form an orthogonal basis of $M_4(\mathbb{C})$:
 $$
-\operatorname{Tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}L_{\mathrm{axf},e_\rho}R_{\mathrm{axf},e_\sigma}\bigr)=4\,\delta_{\mu\rho}\delta_{\nu\sigma}.
+\operatorname{tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}L_{\mathrm{axf},e_\rho}R_{\mathrm{axf},e_\sigma}\bigr)=4\,\delta_{\mu\rho}\delta_{\nu\sigma}.
 $$
-The transpose suffices because the sixteen are real. So every $4\times4$ matrix is a unique complex combination of the sixteen, with coefficients $\tfrac14\operatorname{Tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$.
+The transpose suffices because the sixteen are real. So every $4\times4$ matrix is a unique complex combination of the sixteen, with coefficients $\tfrac14\operatorname{tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$.
 
 **What the image is.** The ambient $M_4(\mathbb{C})$ has complex dimension sixteen and $\mathbb{B}_L$ has complex dimension four, so twelve dimensions are transverse to the image. No image has odd rank: the rank is twice the rank of the $2\times2$ matrix of the element, hence $0$, $2$ or $4$. A matrix of rank one or three is a general matrix of the ambient and not the left matrix of any element.
 
@@ -417,27 +417,27 @@ In this frame every word is a real signed permutation matrix, and $\operatorname
 
 **The trace is the scalar part.** For every $\tilde Q$,
 $$
-\operatorname{Tr}L_{\mathrm{axf}}(\tilde Q)=\operatorname{Tr}R_{\mathrm{axf}}(\tilde Q)=4Q_t.
+\operatorname{tr}L_{\mathrm{axf}}(\tilde Q)=\operatorname{tr}R_{\mathrm{axf}}(\tilde Q)=4Q_t.
 $$
 The trace is the sum of the four diagonal entries, each equal to $Q_t$; the factor $4$ is the dimension of $\mathbb{B}$. The trace sees the scalar part and no vector coefficient.
 
 **The trace of a basis matrix.** On the basis,
 $$
-\operatorname{Tr}L_{\mathrm{axf},e_t}=\operatorname{Tr}R_{\mathrm{axf},e_t}=4,\qquad
-\operatorname{Tr}L_{\mathrm{axf},\vec e_x}=\operatorname{Tr}L_{\mathrm{axf},\vec e_y}=\operatorname{Tr}L_{\mathrm{axf},\vec e_z}=0,
+\operatorname{tr}L_{\mathrm{axf},e_t}=\operatorname{tr}R_{\mathrm{axf},e_t}=4,\qquad
+\operatorname{tr}L_{\mathrm{axf},\vec e_x}=\operatorname{tr}L_{\mathrm{axf},\vec e_y}=\operatorname{tr}L_{\mathrm{axf},\vec e_z}=0,
 \qquad
-\operatorname{Tr}R_{\mathrm{axf},\vec e_x}=\operatorname{Tr}R_{\mathrm{axf},\vec e_y}=\operatorname{Tr}R_{\mathrm{axf},\vec e_z}=0.
+\operatorname{tr}R_{\mathrm{axf},\vec e_x}=\operatorname{tr}R_{\mathrm{axf},\vec e_y}=\operatorname{tr}R_{\mathrm{axf},\vec e_z}=0.
 $$
 The trace is $\mathbb{C}$-linear and additive. It is not multiplicative; the trace of a product is not the product of the traces.
 
 **The trace of a product.** For all $\tilde Q_1,\tilde Q_2$,
 $$
-\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)\bigr)
+\operatorname{tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)\bigr)
 =4\operatorname{Sc}(\tilde Q_1\tilde Q_2),
 $$
 where $\operatorname{Sc}$ is the scalar part. The identity is the trace of the left matrix of the product, read through the preceding formula. The same identity holds for two right matrices. A left and a right matrix give
 $$
-\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)R_{\mathrm{axf}}(\tilde Q_2)\bigr)=4Q_{1t}Q_{2t};
+\operatorname{tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)R_{\mathrm{axf}}(\tilde Q_2)\bigr)=4Q_{1t}Q_{2t};
 $$
 the mixed trace sees the two scalar parts only.
 
@@ -481,7 +481,7 @@ The determinant of a sum is not the sum of the determinants; a sum of two invert
 | characteristic polynomial | degree $2$ | its square | square |
 | spectrum | $\lambda_\pm$, once each | each twice | repeat |
 | rank | $r$ | $2r$ | double |
-| adjugate | $(\operatorname{Tr}A)\mathrm I_2-A$ | $\langle\tilde Q\rangle_{\natural}M^{\mathsf T}$ | changes shape |
+| adjugate | $(\operatorname{tr}A)\mathrm I_2-A$ | $\langle\tilde Q\rangle_{\natural}M^{\mathsf T}$ | changes shape |
 | inverse | $\operatorname{adj}A/\det A$ | $M^{\mathsf T}/\langle\tilde Q\rangle_{\natural}$ | changes shape |
 | minimal polynomial | degree $2$ | degree $2$ | unchanged |
 
@@ -491,7 +491,7 @@ The first five rows are the block form: the $4\times4$ matrix is two copies of t
 $$
 \operatorname{adj}M=\det(M)M^{-1}=\langle\tilde Q\rangle_{\natural}M^{\mathsf T},
 $$
-using the identity $M^{-1}=M^{\mathsf T}/\langle\tilde Q\rangle_{\natural}$ above. It is of degree three in the entries of $M$, and it is not $(\operatorname{Tr}M)\mathrm I_4-M$, which is linear. The iteration is
+using the identity $M^{-1}=M^{\mathsf T}/\langle\tilde Q\rangle_{\natural}$ above. It is of degree three in the entries of $M$, and it is not $(\operatorname{tr}M)\mathrm I_4-M$, which is linear. The iteration is
 $$
 \operatorname{adj}\bigl(\operatorname{adj}M\bigr)=\langle\tilde Q\rangle_{\natural}^4M,
 $$
@@ -505,16 +505,16 @@ so the adjugate is not an involution at this size, in contrast with the $2\times
 
 | Norm | Algebra value | Matrix formula | Value ring | Definite |
 |---|---|---|---|---|
-| Plain $P$ | $Q_t^2-B^2$ | $\tfrac14\operatorname{Tr}(M^2)$ | $\mathbb{C}$ | no |
-| Quaternionic $N$ | $Q_t^2+B^2$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ | $\mathbb{C}$ | no |
-| Hermitian $H$ | $\sum_\mu\lvert Q_\mu\rvert^2$ | $\tfrac14\operatorname{Tr}(M^{\dagger}M)$ | $\mathbb{R}$ | yes |
-| Krein $K$ | $\lvert Q_t\rvert^2-\sum_k\lvert Q_k\rvert^2$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M^{\dagger})$ | $\mathbb{R}$ | no |
+| Plain $P$ | $Q_t^2-B^2$ | $\tfrac14\operatorname{tr}(M^2)$ | $\mathbb{C}$ | no |
+| Quaternionic $N$ | $Q_t^2+B^2$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M)$ | $\mathbb{C}$ | no |
+| Hermitian $H$ | $\sum_\mu\lvert Q_\mu\rvert^2$ | $\tfrac14\operatorname{tr}(M^{\dagger}M)$ | $\mathbb{R}$ | yes |
+| Krein $K$ | $\lvert Q_t\rvert^2-\sum_k\lvert Q_k\rvert^2$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M^{\dagger})$ | $\mathbb{R}$ | no |
 
-**The plain norm.** The identity $\operatorname{Tr}(\mathsf M_2(\vec Q)^2)=-2B^2$, together with $\operatorname{Tr}(\mathsf M_2(\vec Q))=0$ and $\operatorname{Tr}\mathrm I_4=4$, gives
+**The plain norm.** The identity $\operatorname{tr}(\mathsf M_2(\vec Q)^2)=-2B^2$, together with $\operatorname{tr}(\mathsf M_2(\vec Q))=0$ and $\operatorname{tr}\mathrm I_4=4$, gives
 $$
-\operatorname{Tr}(M^2)=4(Q_t^2-B^2)=4P .
+\operatorname{tr}(M^2)=4(Q_t^2-B^2)=4P .
 $$
-The word is the square of the $4\times4$ matrix closed by a trace. Since $\operatorname{Tr}(M^2)=2\operatorname{Tr}(A^2)$ and $\operatorname{Tr}(A^2)=2P$ for the $2\times2$ image $A$, the factor $4$ is the product of the repetition of the block and the factor $2$ of the trace of $A^2$.
+The word is the square of the $4\times4$ matrix closed by a trace. Since $\operatorname{tr}(M^2)=2\operatorname{tr}(A^2)$ and $\operatorname{tr}(A^2)=2P$ for the $2\times2$ image $A$, the factor $4$ is the product of the repetition of the block and the factor $2$ of the trace of $A^2$.
 
 **The quaternionic norm.** In this basis $M^{\mathsf T}=M^{\natural}$, so
 $$
@@ -524,17 +524,17 @@ and the quarter-trace is $N$. The determinant is the square of the same number, 
 
 **The Hermitian norm.** The dagger is the entrywise conjugate transpose, so
 $$
-\operatorname{Tr}(M^{\dagger}M)=\sum_{ij}\lvert M_{ij}\rvert^2=2\sum_{ij}\lvert\mathsf M_2(\tilde Q)_{ij}\rvert^2=4H .
+\operatorname{tr}(M^{\dagger}M)=\sum_{ij}\lvert M_{ij}\rvert^2=2\sum_{ij}\lvert\mathsf M_2(\tilde Q)_{ij}\rvert^2=4H .
 $$
 It is a quarter of the square of the Hilbert–Schmidt norm of the $4\times4$ matrix and a half of the square of that of the $2\times2$ matrix, and it is the only one of the four that is positive definite on the complex algebra.
 
 **The Krein norm.** The mixed word is the one of the $2\times2$ model in the same basis,
 $$
-\operatorname{Tr}(M^{\mathsf T}M^{\dagger})=\operatorname{Tr}\bigl(M(\tilde Q^{\natural})M(\tilde Q^{*})\bigr)=4K,
+\operatorname{tr}(M^{\mathsf T}M^{\dagger})=\operatorname{tr}\bigl(M(\tilde Q^{\natural})M(\tilde Q^{*})\bigr)=4K,
 $$
 because the product of the two conjugates has scalar part $K$. The norm is of inertia $(2,6)$ on the real algebra.
 
-**The basis again.** The second and fourth rows use $M^{\mathsf T}=M^{\natural}$, which is a property of the axis-free basis and not of the algebra. In a frame where the transpose is another word, the two words must be written with the conjugation, and $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ is then none of the four norms: the entries of the transposed matrix are not the coefficients of the conjugate element, and the quarter-trace is a different quadratic form.
+**The basis again.** The second and fourth rows use $M^{\mathsf T}=M^{\natural}$, which is a property of the axis-free basis and not of the algebra. In a frame where the transpose is another word, the two words must be written with the conjugation, and $\tfrac14\operatorname{tr}(M^{\mathsf T}M)$ is then none of the four norms: the entries of the transposed matrix are not the coefficients of the conjugate element, and the quarter-trace is a different quadratic form.
 
 
 ## Summary

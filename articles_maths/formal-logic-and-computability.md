@@ -224,7 +224,7 @@ The second theorem is the reason consistency cannot be established by elementary
 
 **Theorem (Tarski).** The set of Gödel numbers of the sentences true in $(\mathbb{N}, +, \cdot)$ is not definable in $(\mathbb{N}, +, \cdot)$.
 
-**Proof sketch.** If a formula $\mathrm{Tr}(x)$ defined truth, the diagonal lemma applied to $\neg\mathrm{Tr}(x)$ would give a sentence $\lambda$ with $\lambda \leftrightarrow \neg\mathrm{Tr}(\#\lambda)$, which is the liar paradox in formal dress, and it is unsatisfiable.
+**Proof sketch.** If a formula $\mathrm{tr}(x)$ defined truth, the diagonal lemma applied to $\neg\mathrm{tr}(x)$ would give a sentence $\lambda$ with $\lambda \leftrightarrow \neg\mathrm{tr}(\#\lambda)$, which is the liar paradox in formal dress, and it is unsatisfiable.
 
 ## Summary
 

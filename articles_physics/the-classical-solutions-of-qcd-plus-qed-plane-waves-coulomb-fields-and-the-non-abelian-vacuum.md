@@ -55,7 +55,7 @@ F_{\imath\jmath}=0.
 $$
 For the abelian factor $U=e^{-ie\Lambda(x)}$ is a phase and the pure-gauge configurations are all continuously connected to $A_{\imath}=0$ on $\mathbb R^4$ (the abelian bundle is trivial). For the colour factor, a gauge transformation $U(\mathbf x)$ that tends to a constant at spatial infinity carries a winding number
 $$
-n[U]=\frac{1}{24\pi^2}\int\mathrm d^3x\,\varepsilon_{ijk}\,\mathrm{Tr}\big[(U^{-1}\partial_iU)(U^{-1}\partial_jU)(U^{-1}\partial_kU)\big]\in\mathbb Z.
+n[U]=\frac{1}{24\pi^2}\int\mathrm d^3x\,\varepsilon_{ijk}\,\mathrm{tr}\big[(U^{-1}\partial_iU)(U^{-1}\partial_jU)(U^{-1}\partial_kU)\big]\in\mathbb Z.
 $$
 Gauge transformations with different $n$ cannot be continuously deformed into one another without leaving the set of vacuum configurations.
 

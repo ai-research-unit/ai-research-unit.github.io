@@ -21,7 +21,7 @@ Why the number three is not in the Lagrangian. Nothing in the algebra or in the 
 
 The corpus's coordinates, stated once. The derivative is $\partial/\partial R_{\imath}$, every four-index sum obeys the sign rule $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$, and the metric is the corpus's $(1,1,1,1)$ on the biquaternion coordinates, so a display here and the same display in a text with a mostly-minus metric differ by the sign of every summed pair. The frame basis operator is written low and contracted as $i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}X_{\imath}$ with $\varepsilon_t=+1$. The measure is $\mathrm{d}^4r$.
 
-The index bookkeeping. Triplet indices are $i,j,k,l=1,2,3$; adjoint indices are $a,b,c,d,e=1,\dots,8$; flavour is $f$, and the triplet index never mixes with flavour. The generators are $T_{a}=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{Tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$; the covariant derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath} T_{a}$ on the triplet, $-T_{a}^{*}$ on the antitriplet, and $-if_{abc}$ on the octet.
+The index bookkeeping. Triplet indices are $i,j,k,l=1,2,3$; adjoint indices are $a,b,c,d,e=1,\dots,8$; flavour is $f$, and the triplet index never mixes with flavour. The generators are $T_{a}=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$; the covariant derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath} T_{a}$ on the triplet, $-T_{a}^{*}$ on the antitriplet, and $-if_{abc}$ on the octet.
 
 The couplings and the parameters. $g_s$ is the strong coupling, taken positive, and $\alpha_s=g_s^2/4\pi$. The parameter is $\zeta$, with $\zeta=1$ the Feynman fixing condition. The quark mass $m_f$ is an input from the Yukawa sector and not a parameter of this action. Of the numbers used below, $T_R$ is a convention and $N_c=3$ is a measurement; $C_F=4/3$ and $C_A=3$ are facts once $N_c$ is granted.
 
@@ -123,12 +123,12 @@ The two invariant tensors $f_{abc}$ and $d_{abc}$, their nonzero components and 
 The normalisation, which is a choice. The trace is fixed by convention,
 
 $$
-\mathrm{Tr}\left(T_{a}T_{b}\right)=T_R\,\delta_{ab} ,
+\mathrm{tr}\left(T_{a}T_{b}\right)=T_R\,\delta_{ab} ,
 \qquad
 T_R=\frac12 ,
 $$
 
-the value that follows from $\mathrm{Tr}\left(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b}\right)=2\delta_{ab}$. This is a convention and not a fact: a rescaling $T_{a}\to\kappa T_{a}$ changes $T_R\to\kappa^2T_R$ and can be compensated by $g_s\to g_s/\kappa$, leaving every product $g_sT_{a}$ unchanged. What is convention-independent is the combination that appears in observables, and the invariant way to say it is that the three numbers below are tied together by $C_F=T_R(N^2-1)/N$, which a rescaling of $T_{a}$ leaves unchanged because $\kappa^2$ cancels between $C_F$ and $T_R$:
+the value that follows from $\mathrm{tr}\left(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b}\right)=2\delta_{ab}$. This is a convention and not a fact: a rescaling $T_{a}\to\kappa T_{a}$ changes $T_R\to\kappa^2T_R$ and can be compensated by $g_s\to g_s/\kappa$, leaving every product $g_sT_{a}$ unchanged. What is convention-independent is the combination that appears in observables, and the invariant way to say it is that the three numbers below are tied together by $C_F=T_R(N^2-1)/N$, which a rescaling of $T_{a}$ leaves unchanged because $\kappa^2$ cancels between $C_F$ and $T_R$:
 
 $$
 C_F=\frac{N^2-1}{2N}=\frac43 ,
@@ -144,7 +144,7 @@ What each number counts. $C_F$ is the strong charge of a quark, the value of $\s
 |---|---|---|
 | $C_F$ | $\sum_aT_{a}T_{a}$ on the $\mathbf{3}$ | $4/3=1.3333$ |
 | $C_A$ | $\sum_{c,e}f_{ace}f_{bce}=C_A\delta_{ab}$ | $3$ |
-| $T_R$ | $\mathrm{Tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$ | $1/2$ |
+| $T_R$ | $\mathrm{tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$ | $1/2$ |
 | $\dfrac{11C_A/3}{4T_R/3}$ | The margin per flavour in $b_0$ | $16.5$ |
 | $C_A/C_F$ | Two Casimirs divided; **not** in $b_0$ | $9/4=2.25$ |
 
@@ -153,7 +153,7 @@ The ratio that sets asymptotic freedom. The gluon and ghost loops contribute $11
 The trace identity that is used most often. For three generators,
 
 $$
-\mathrm{Tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right) ,
+\mathrm{tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right) ,
 $$
 
 which is checked below to machine precision and which is the reason the symmetric tensor $d_{abc}$ is not decorative: it is the real part of a trace, so any process with three gluons attached to a quark loop sees it.
@@ -363,13 +363,13 @@ Everything in this section was computed, not quoted. The Gell-Mann matrices were
 
 | Check | Residual |
 |---|---|
-| $\mathrm{Tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$ | exact |
+| $\mathrm{tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$ | exact |
 | $\left[T_{a},T_{b}\right]=i\sum_cf_{abc}T_{c}$ | $0$ |
 | $\{T_{a},T_{b}\}=\frac13\delta_{ab}I+\sum_cd_{abc}T_{c}$ | $0$ |
 | Jacobi identity on $f_{abc}$ | $3.3\times10^{-16}$ |
 | $\sum_aT_{a}T_{a}=C_FI$ with $C_F=4/3$ | $2.2\times10^{-16}$ |
 | $\sum_{c,e}f_{ace}f_{bce}=3\delta_{ab}$ | $1.3\times10^{-15}$ |
-| $\mathrm{Tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right)$ | $0$ |
+| $\mathrm{tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right)$ | $0$ |
 | $T_{a,ij}T_{a,k l}=\frac12\left(\delta_{il}\delta_{j\imath}-\frac13\delta_{ij}\delta_{\imath l}\right)$ | $5.6\times10^{-17}$ |
 | $\sum_{abc}\left(f_{abc}\right)^2=24$ | exact |
 | $\sum_{abc}\left(d_{abc}\right)^2=40/3$ | exact |
@@ -461,7 +461,7 @@ The framework supplies the sign rule and the projectors and nothing else. The gr
 | $g_s$ | Strong coupling; $\alpha_s=g_s^2/4\pi$ |
 | $T_{a}=\digamma_{\mathrm{gmn},a}/2$ | Generators of the triplet; $\digamma_{\mathrm{gmn},a}$ the Gell-Mann matrices |
 | $f_{abc}$, $d_{abc}$ | Antisymmetric and symmetric invariant tensors of $SU(3)$ |
-| $T_R=1/2$ | Trace normalisation, $\mathrm{Tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$ |
+| $T_R=1/2$ | Trace normalisation, $\mathrm{tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$ |
 | $C_F=4/3$ | Quadratic Casimir of the triplet, $\sum_aT_{a}T_{a}=C_FI$ |
 | $C_A=3$ | Quadratic Casimir of the adjoint, $\sum_{c,e}f_{ace}f_{bce}=C_A\delta_{ab}$ |
 | $D_{\imath}$ | Covariant derivative, $\partial_{\imath}-ig_sG_{a,\imath} T_{a}$ |

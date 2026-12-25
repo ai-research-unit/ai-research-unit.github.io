@@ -59,7 +59,7 @@ For $n \geq 2$ the algebra is non-commutative, since $E_{12}E_{21} = E_{11}$ whi
 
 ## Trace and Determinant
 
-**Definition.** The **trace** of $A \in M_n(R)$ is $\operatorname{Tr} A = \sum_{i=1}^n A_{ii} \in R$, and the **determinant** is
+**Definition.** The **trace** of $A \in M_n(R)$ is $\operatorname{tr} A = \sum_{i=1}^n A_{ii} \in R$, and the **determinant** is
 
 $$
 \det A = \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma) \prod_{i=1}^n A_{i,\sigma(i)} \in R .
@@ -68,24 +68,24 @@ $$
 Both are polynomial functions of the entries, so they are defined over any commutative ring. For $n = 2$, with $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ and $B = \begin{pmatrix} a' & b' \\ c' & d' \end{pmatrix}$, they read
 
 $$
-\operatorname{Tr} A = a + d, \qquad \det A = ad - bc,
+\operatorname{tr} A = a + d, \qquad \det A = ad - bc,
 $$
 
 $$
 AB=\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} a' & b' \\ c' & d' \end{pmatrix}=\begin{pmatrix} aa'+bc' & ab'+bd' \\ ca'+dc' & cb'+dd' \end{pmatrix},\qquad
-\operatorname{Tr}(AB)=\operatorname{Tr}(BA)=aa'+bc'+cb'+dd',
+\operatorname{tr}(AB)=\operatorname{tr}(BA)=aa'+bc'+cb'+dd',
 $$
 
 the last identity exhibiting the cyclic invariance on the entries.
 
 **Proposition (properties).** For $A, B \in M_n(R)$:
 
-1. $\operatorname{Tr}(A+B) = \operatorname{Tr}A + \operatorname{Tr}B$ and $\operatorname{Tr}(\lambda A) = \lambda\operatorname{Tr}A$;
-2. $\operatorname{Tr}(AB) = \operatorname{Tr}(BA)$, and more generally the trace is invariant under cyclic permutation of a product;
+1. $\operatorname{tr}(A+B) = \operatorname{tr}A + \operatorname{tr}B$ and $\operatorname{tr}(\lambda A) = \lambda\operatorname{tr}A$;
+2. $\operatorname{tr}(AB) = \operatorname{tr}(BA)$, and more generally the trace is invariant under cyclic permutation of a product;
 3. $\det(AB) = \det A \cdot \det B$ and $\det I_n = 1$;
-4. the characteristic polynomial $\chi_A(t) = \det(tI_n - A)$ has constant term $(-1)^n\det A$ and coefficient of $t^{n-1}$ equal to $-\operatorname{Tr}A$.
+4. the characteristic polynomial $\chi_A(t) = \det(tI_n - A)$ has constant term $(-1)^n\det A$ and coefficient of $t^{n-1}$ equal to $-\operatorname{tr}A$.
 
-*Proof.* The trace identities follow from the definitions, since $\operatorname{Tr}(AB) = \sum_{i,j}A_{ij}B_{ji} = \sum_{i,j}B_{ji}A_{ij} = \operatorname{Tr}(BA)$. The multiplicativity of the determinant is the classical theorem, proved by expanding both sides as sums over $S_n$ and reindexing; over a general commutative ring it follows from the universal polynomial identity over $\mathbb{Z}$, which is then evaluated in $R$. The two coefficients of $\chi_A$ are read off from the Leibniz formula.
+*Proof.* The trace identities follow from the definitions, since $\operatorname{tr}(AB) = \sum_{i,j}A_{ij}B_{ji} = \sum_{i,j}B_{ji}A_{ij} = \operatorname{tr}(BA)$. The multiplicativity of the determinant is the classical theorem, proved by expanding both sides as sums over $S_n$ and reindexing; over a general commutative ring it follows from the universal polynomial identity over $\mathbb{Z}$, which is then evaluated in $R$. The two coefficients of $\chi_A$ are read off from the Leibniz formula.
 
 **Theorem (unit criterion).** A matrix $A \in M_n(R)$ is invertible if and only if $\det A \in R^\times$.
 
@@ -199,21 +199,21 @@ the four one-dimensional Peirce spaces being the matrix units themselves. The of
 **Proposition (the trace form).** The bilinear form on $M_n(k)$ defined by
 
 $$
-\langle A, B\rangle = \operatorname{Tr}(AB)
+\langle A, B\rangle = \operatorname{tr}(AB)
 $$
 
 is symmetric, associative in the sense that $\langle AB, C\rangle = \langle A, BC\rangle$, and non-degenerate. In the basis $(E_{11},E_{12},E_{21},E_{22})$ of $M_2(k)$ its Gram matrix is
 
 $$
 \bigl(\langle E_{ij},E_{kl}\rangle\bigr)
-=\bigl(\operatorname{Tr}(E_{ij}E_{kl})\bigr)
+=\bigl(\operatorname{tr}(E_{ij}E_{kl})\bigr)
 =\bigl(\delta_{jk}\delta_{il}\bigr)
 =\begin{pmatrix} 1&0&0&0\\ 0&0&1&0\\ 0&1&0&0\\ 0&0&0&1 \end{pmatrix},
 $$
 
 of rank $4$ and signature $(3,1)$, the general count for $M_n$ being $\bigl(\tfrac{n^2+n}{2},\tfrac{n^2-n}{2}\bigr)$.
 
-*Proof.* Symmetry is $\operatorname{Tr}(AB) = \operatorname{Tr}(BA)$. Associativity is $\operatorname{Tr}((AB)C) = \operatorname{Tr}(A(BC))$. For non-degeneracy, suppose $\langle A, B\rangle = 0$ for all $B$; taking $B = E_{ji}$ gives $\operatorname{Tr}(AE_{ji}) = A_{ij} = 0$ for all $i,j$, hence $A = 0$.
+*Proof.* Symmetry is $\operatorname{tr}(AB) = \operatorname{tr}(BA)$. Associativity is $\operatorname{tr}((AB)C) = \operatorname{tr}(A(BC))$. For non-degeneracy, suppose $\langle A, B\rangle = 0$ for all $B$; taking $B = E_{ji}$ gives $\operatorname{tr}(AE_{ji}) = A_{ij} = 0$ for all $i,j$, hence $A = 0$.
 
 The trace form is the concrete case of the non-degenerate associative form that makes $M_n(k)$ a **symmetric Frobenius algebra**, and it can be used in place of the matrix units in many arguments, for instance to identify the dual of $M_n(k)$ with itself.
 
@@ -237,7 +237,7 @@ This is the finite-dimensional case of the innerness theorem for von Neumann alg
 
 ## Summary
 
-The matrix algebra $M_n(R)$ over a commutative ring $R$ has $R$-basis the matrix units $E_{ij}$, $1 \leq i,j \leq n$, with multiplication $E_{ij}E_{kl} = \delta_{jk}E_{il}$ and dimension $n^2$. It is isomorphic to the endomorphism algebra $\operatorname{End}_R(R^n)$, it is associative with unit $I_n$, and it is non-commutative for $n \geq 2$. **Trace** is $R$-linear and satisfies $\operatorname{Tr}(AB) = \operatorname{Tr}(BA)$, and **determinant** is multiplicative; a matrix is invertible if and only if its determinant lies in $R^\times$, with $A^{-1} = (\det A)^{-1}\operatorname{adj}(A)$. Over a field, $M_n(k)$ is **simple**: its only two-sided ideals are $0$ and itself, proved by writing each matrix unit as $E_{pi}AE_{jq}$ scaled; its left ideals correspond to subspaces of $k^n$, and its centre is $kI_n$. The tensor product formula $M_m(k)\otimes_k M_n(k)\cong M_{mn}(k)$ holds, and the regular module is a direct sum of $n$ copies of the simple module $k^n$. The **trace form** $\langle A,B\rangle = \operatorname{Tr}(AB)$ is symmetric, associative and non-degenerate, and by the Skolem–Noether theorem every automorphism of $M_n(k)$ is inner, $\digamma_{\mathrm{map}}(A) = PAP^{-1}$, so that $\operatorname{Aut}_k(M_n(k)) \cong \mathrm{PGL}_n(k)$ and every derivation is inner.
+The matrix algebra $M_n(R)$ over a commutative ring $R$ has $R$-basis the matrix units $E_{ij}$, $1 \leq i,j \leq n$, with multiplication $E_{ij}E_{kl} = \delta_{jk}E_{il}$ and dimension $n^2$. It is isomorphic to the endomorphism algebra $\operatorname{End}_R(R^n)$, it is associative with unit $I_n$, and it is non-commutative for $n \geq 2$. **Trace** is $R$-linear and satisfies $\operatorname{tr}(AB) = \operatorname{tr}(BA)$, and **determinant** is multiplicative; a matrix is invertible if and only if its determinant lies in $R^\times$, with $A^{-1} = (\det A)^{-1}\operatorname{adj}(A)$. Over a field, $M_n(k)$ is **simple**: its only two-sided ideals are $0$ and itself, proved by writing each matrix unit as $E_{pi}AE_{jq}$ scaled; its left ideals correspond to subspaces of $k^n$, and its centre is $kI_n$. The tensor product formula $M_m(k)\otimes_k M_n(k)\cong M_{mn}(k)$ holds, and the regular module is a direct sum of $n$ copies of the simple module $k^n$. The **trace form** $\langle A,B\rangle = \operatorname{tr}(AB)$ is symmetric, associative and non-degenerate, and by the Skolem–Noether theorem every automorphism of $M_n(k)$ is inner, $\digamma_{\mathrm{map}}(A) = PAP^{-1}$, so that $\operatorname{Aut}_k(M_n(k)) \cong \mathrm{PGL}_n(k)$ and every derivation is inner.
 
 ## Summary of Notation
 
@@ -249,14 +249,14 @@ The matrix algebra $M_n(R)$ over a commutative ring $R$ has $R$-basis the matrix
 | $I_n$ | Identity matrix |
 | $E_{ij}$ | Matrix unit, $E_{ij}E_{kl} = \delta_{jk}E_{il}$ |
 | $A_{ij}$ | Entries of $A$ |
-| $\operatorname{Tr}A$ | Trace |
+| $\operatorname{tr}A$ | Trace |
 | $\det A$ | Determinant |
 | $\operatorname{adj}(A)$ | Adjugate, $A\operatorname{adj}(A) = (\det A)I_n$ |
 | $\mathrm{GL}_n(k)$ | Units of $M_n(k)$, $= \{A : \det A \neq 0\}$ |
 | $\operatorname{End}_R(R^n)$ | Endomorphism algebra, $\cong M_n(R)$ |
 | $I_V$ | Left ideal of matrices with rows in $V$ |
 | $M_n(D)$ | Matrix algebra over a division ring $D$ |
-| $\langle A,B\rangle = \operatorname{Tr}(AB)$ | Trace form |
+| $\langle A,B\rangle = \operatorname{tr}(AB)$ | Trace form |
 | $\operatorname{Aut}_k(M_n(k)) \cong \mathrm{PGL}_n(k)$ | Automorphisms, all of them inner; $\operatorname{Out}_k(M_n(k)) = 1$ |
 | $\otimes_k$ | Tensor product of algebras |
 

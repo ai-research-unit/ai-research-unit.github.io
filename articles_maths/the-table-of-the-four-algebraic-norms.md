@@ -111,10 +111,10 @@ because the commutator is purely vector, $[\tilde Q_1,\tilde Q_2]=2\vec Q_1\time
 
 | Norm | Block $A=\mathsf M_2(\tilde Q)$ | Pauli $4\times4$, $L=\mathrm I_2\otimes A$ | Axis-free $M=L_{\mathrm{axf}}(\tilde Q)$ |
 |---|---|---|---|
-| $P$ | $\tfrac12\operatorname{Tr}(A^2)$ | $\tfrac14\operatorname{Tr}(L^2)$ | $\tfrac14\operatorname{Tr}(M^2)$ |
-| $N$ | $\det A=\tfrac12\operatorname{Tr}(A^{\natural}A)$ | $\tfrac14\operatorname{Tr}(L^{\mathsf T}L)$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ |
-| $H$ | $\tfrac12\operatorname{Tr}(A^{\dagger}A)$ | $\tfrac14\operatorname{Tr}(L^{\dagger}L)$ | $\tfrac14\operatorname{Tr}(M^{\dagger}M)$ |
-| $\mathrm{Kr}$ | $\tfrac12\operatorname{Tr}(A^{\natural}A^{\dagger})$ | $\tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger})$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M^{\dagger})$ |
+| $P$ | $\tfrac12\operatorname{tr}(A^2)$ | $\tfrac14\operatorname{tr}(L^2)$ | $\tfrac14\operatorname{tr}(M^2)$ |
+| $N$ | $\det A=\tfrac12\operatorname{tr}(A^{\natural}A)$ | $\tfrac14\operatorname{tr}(L^{\mathsf T}L)$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M)$ |
+| $H$ | $\tfrac12\operatorname{tr}(A^{\dagger}A)$ | $\tfrac14\operatorname{tr}(L^{\dagger}L)$ | $\tfrac14\operatorname{tr}(M^{\dagger}M)$ |
+| $\mathrm{Kr}$ | $\tfrac12\operatorname{tr}(A^{\natural}A^{\dagger})$ | $\tfrac14\operatorname{tr}(L^{\mathsf T}L^{\dagger})$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M^{\dagger})$ |
 
 **The one collapse.** Only the quaternionic word is a scalar matrix: $A^{\natural}A=N(\tilde Q)\mathrm I_2$ and $L^{\mathsf T}L=M^{\mathsf T}M=N(\tilde Q)\mathrm I_4$. The determinants are $\det A=N(\tilde Q)$ and $\det L=\det M=N(\tilde Q)^2$: the quaternionic norm is the determinant at the element size and the square root of the determinant at the regular size.
 

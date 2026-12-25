@@ -185,7 +185,7 @@ $$
 so $M=\bar M$ entrywise: the matrix has real entries. Its invariants are
 
 $$
-\operatorname{Tr}M=4q_t,\qquad
+\operatorname{tr}M=4q_t,\qquad
 \det\mathsf M_2(\tilde Q)=q_t^2+q_x^2+q_y^2+q_z^2,\qquad
 \det M=\bigl(q_t^2+q_x^2+q_y^2+q_z^2\bigr)^2,
 $$
@@ -213,7 +213,7 @@ $$
 so $M=-\bar M$ entrywise: the matrix is purely imaginary. Its invariants are
 
 $$
-\operatorname{Tr}M=4iq'_t,\qquad
+\operatorname{tr}M=4iq'_t,\qquad
 \det\mathsf M_2(\tilde Q)=-\bigl(q_t'^2+q_x'^2+q_y'^2+q_z'^2\bigr),\qquad
 \det M=\bigl(q_t'^2+q_x'^2+q_y'^2+q_z'^2\bigr)^2,
 $$

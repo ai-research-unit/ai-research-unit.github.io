@@ -31,7 +31,7 @@ Density and flow come from the block chart; pressure does not. Pressure is a res
 Stefan–Boltzmann $p=\tfrac{\pi^2T^4}{90}(16+\tfrac78\cdot4N_cN_f)$, corrected by $-\tfrac{15}{4}\alpha_s/\pi$ and a non-analytic $\alpha_s^{3/2}$ from plasmon screening. Below $T\approx3T_c$ the expansion stops and the lattice takes over.
 
 ### 8. The Polyakov loop
-$L=\tfrac1{N_c}\mathrm{Tr}\,\mathcal P e^{ig_s\int_0^{1/T}G_4}$: the free energy of a static colour source. It vanishes when confined, is nonzero when deconfined, and the centre $\mathbb Z_3$ multiplies it by a cube root.
+$L=\tfrac1{N_c}\mathrm{tr}\,\mathcal P e^{ig_s\int_0^{1/T}G_4}$: the free energy of a static colour source. It vanishes when confined, is nonzero when deconfined, and the centre $\mathbb Z_3$ multiplies it by a cube root.
 
 ### 9. The transition, in numbers
 $T_c=\left(5.114\pm0.049\right)\times10^{-21}$ from two coincident susceptibilities; a crossover of width about $6.535\times10^{-22}$; the condensate halves at $T_c$; the trace anomaly peaks just above it.

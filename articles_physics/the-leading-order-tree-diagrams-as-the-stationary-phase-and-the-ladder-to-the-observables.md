@@ -78,7 +78,7 @@ and the semiclassical expansion's $L$-th term is the $L$-th power of the action 
 | order in $\frac{1}{2\pi}$ | the object | what it is |
 |---|---|---|
 | $0$ | the tree diagrams | the perturbative classical solution |
-| $1$ | the determinant of $S^{(2)}$ | the one-loop effective action, $\frac12\mathrm{Tr}\log S^{(2)}$ |
+| $1$ | the determinant of $S^{(2)}$ | the one-loop effective action, $\frac12\mathrm{tr}\log S^{(2)}$ |
 | $L$ | the $L$-loop diagrams | the $L$-th semiclassical correction |
 
 The two expansions are different groupings of one series, and the difference was checked numerically. In a zero-dimensional model with $S=\tfrac12m^{2}x^{2}+\lambda x^{4}-Jx$ and $m=1$, $\lambda=0.5$, $J=0.05$, the expectation $\langle x\rangle$ was computed by quadrature at four values of the action quantum, and the deviation from the classical value $x_{\mathrm c}=0.049754$ was $-4.56\times10^{-3}$, $-2.54\times10^{-3}$, $-1.35\times10^{-3}$, $-6.99\times10^{-4}$ at $\varepsilon_{\mathrm{cls}}=0.02,0.01,0.005,0.0025$. Successive deviations have ratio $0.557$, $0.532$, $0.517$: the deviation halves when the parameter halves, so it is linear in the parameter — one power, one loop. The ratio of the deviation to the parameter drifted from $-0.228$ to $-0.280$ over the four values, converging on the analytic first-order coefficient $-\tfrac12 S'''/S''^{2}=-0.290$; that drift is the $O\bigl((\frac{1}{2\pi})^{2}\bigr)$ contamination and the reason four values are quoted rather than one.

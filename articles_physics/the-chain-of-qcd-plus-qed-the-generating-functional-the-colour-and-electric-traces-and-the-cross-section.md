@@ -61,7 +61,7 @@ where $\mathcal C_{\mathrm{colour}}$ is a product of $T_{a}$'s and $f_{abc}$'s c
 
 **Colour trace rules.** For a closed quark line with $n$ gluons:
 $$
-\mathrm{Tr}(T_{a_1}T_{a_2}\cdots T_{a_n}),\qquad \mathrm{Tr}(T_{a})=0,\qquad \mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}.
+\mathrm{tr}(T_{a_1}T_{a_2}\cdots T_{a_n}),\qquad \mathrm{tr}(T_{a})=0,\qquad \mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}.
 $$
 For an external quark line, the ordered matrix $(T_{a_1}T_{a_2}\cdots)_{ij}$. For an external antiquark, $(\cdots T_{a_n}T_{a_1})_{ij}$, with the reversed order. The structure-constant contractions satisfy $f_{acd}f_{bcd}=C_A\delta_{ab}$, $C_A=3$. Quark loops with an odd number of photon insertions do not vanish by colour (photons carry no colour) but the charge trace may vanish or be nonzero according to the charges; e.g. $\sum_f Q_f^3$ is nonzero in this category.
 
@@ -69,11 +69,11 @@ For an external quark line, the ordered matrix $(T_{a_1}T_{a_2}\cdots)_{ij}$. Fo
 $$
 \sum_\psi N_cQ_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3\cdot1=8.
 $$
-A closed quark line with one photon and one gluon carries $\mathrm{Tr}(T_{a})\sum_f Q_f=0$: the colour trace kills it, consistent with the absence of a mixed two-gluon–photon local counterterm.
+A closed quark line with one photon and one gluon carries $\mathrm{tr}(T_{a})\sum_f Q_f=0$: the colour trace kills it, consistent with the absence of a mixed two-gluon–photon local counterterm.
 
 **Averaging and summing.** Physical cross-sections average over initial colour ($1/N_c$ per initial quark) and spin ($1/2$ per initial fermion polarisation; $1/2$ per gauge-boson polarisation), and sum over final colour and spin. For an initial $q\bar q$ pair with colour average,
 $$
-\frac{1}{N_c}\sum_{a,ij}(T_{a,ij})(T_{a,ij})^*=\frac{1}{N_c}\mathrm{Tr}(T_{a}T_{a})=C_F=\frac43.
+\frac{1}{N_c}\sum_{a,ij}(T_{a,ij})(T_{a,ij})^*=\frac{1}{N_c}\mathrm{tr}(T_{a}T_{a})=C_F=\frac43.
 $$
 For an initial colour-singlet hadron the average is over its colour-singlet state, which is one colour state.
 
@@ -112,7 +112,7 @@ Summing over flavours gives the $R$-ratio of the previous application article.
 
 **Factorisation.** In every amplitude the colour and charge factors are multiplicative and independent; the Lorentz/spinor factor is the same as in a theory with a single abelian factor for each diagram topology.
 
-**Trace checks.** $\mathrm{Tr}(T_{a})=0$ (no mixed kinematic gluon–photon vertex); $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ (gluon vacuum polarisation colour factor); $\sum_fQ_f=2$ and $\sum_fN_cQ_f^2=4$ for the six quarks; $\sum_\alpha Q_\alpha^{2}=3$; total charge sum of squares $4+3+1=8$ with $N_c=3$ included.
+**Trace checks.** $\mathrm{tr}(T_{a})=0$ (no mixed kinematic gluon–photon vertex); $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ (gluon vacuum polarisation colour factor); $\sum_fQ_f=2$ and $\sum_fN_cQ_f^2=4$ for the six quarks; $\sum_\alpha Q_\alpha^{2}=3$; total charge sum of squares $4+3+1=8$ with $N_c=3$ included.
 
 **Cross-section limit.** $e_{+}e_{-}\to\mu_{+}\mu_{-}$ gives $\sigma=16\pi^3\alpha_u^2/(3s)$; the photon propagator and vertex normalisation are consistent with [The Feynman Rules of Electrodynamics](../articles_physics/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html).
 
@@ -120,7 +120,7 @@ Summing over flavours gives the $R$-ratio of the previous application article.
 
 ## Summary
 
-The chain from action to cross-section runs through the generating functional $Z$ with sources for the gluon, photon, quarks, charged leptons and colour ghosts, the LSZ reduction to amplitudes, the factorisation of colour factors (from $T_{a}$, $f_{abc}$, $\mathrm{Tr}$) and electric factors (from $Q_\psi$, $e$), and the cross-section formula with initial averaging and final summing. The charge sum $\sum_\psi N_cQ_\psi^2=8$ and the colour average $C_F=\tfrac43$ are the two numbers most used in the chain. No weak, scalar, neutrino or CKM element enters it.
+The chain from action to cross-section runs through the generating functional $Z$ with sources for the gluon, photon, quarks, charged leptons and colour ghosts, the LSZ reduction to amplitudes, the factorisation of colour factors (from $T_{a}$, $f_{abc}$, $\mathrm{tr}$) and electric factors (from $Q_\psi$, $e$), and the cross-section formula with initial averaging and final summing. The charge sum $\sum_\psi N_cQ_\psi^2=8$ and the colour average $C_F=\tfrac43$ are the two numbers most used in the chain. No weak, scalar, neutrino or CKM element enters it.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -130,7 +130,7 @@ The quantum construction starts from the generating functional with sources for 
 
 The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT_{a}$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f_{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
-Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
+Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
 The renormalisation program is most transparent in a mass-independent subtraction scheme. Divergences are local polynomials in external momenta and masses, so they are absorbed into the twelve parameters and the field normalisations. The Ward identity for the abelian current keeps the electric charge unrenormalised in the on-shell sense, while the non-abelian Slavnov–Taylor identity relates the gluon and ghost self-energies and the quark–gluon vertex. At one loop the beta coefficients are $b_0=7$ with all six quark flavours active and $b_{\mathrm{em}}=32/3$ with all nine charged species active; at thresholds the active content changes and the coefficients step. The signs are opposite in physics: asymptotic freedom in the colour sector, screening in the electromagnetic sector. No scalar, weak-boson, or neutrino loop contributes because those fields are not present.
 
@@ -138,7 +138,7 @@ The loop expansion is organised by the number of closed loops and by the power o
 
 Renormalisability follows from power counting and gauge invariance. The propagators fall as $1/p^2$ (or $1/p$ for fermions), the vertices are dimension four or less, and the gauge-fixing terms are quadratic; the superficial degree of divergence is bounded as in Yang–Mills and QED. The only allowed counterterms are the twelve parameters, the field normalisations, and the gauge-fixing/ghost terms. The theta term is not renormalised multiplicatively in perturbation theory because it is a total derivative; it can be shifted by a chiral rotation only when the corresponding anomaly is included. The article's quantum checks verify this finite list and do not introduce a new counterterm for the mixed sector.
 
-The generating functional $Z[J,\eta,\bar\eta]$ includes sources for the gauge fields and fermions, with the gauge-fixed action and ghost determinant. Taking functional derivatives gives the Green functions; dividing out disconnected pieces gives the connected functions, and the Legendre transform gives the effective action. The S-matrix is obtained from amputated on-shell Green functions, with the external legs projected onto physical polarisations and spinors. A closed quark loop carries a colour trace $\mathrm{Tr}(T_{a_1}\cdots T_{a_k})$ and a factor $N_c=3$ for a closed fundamental loop, together with the product of electric charges at photon attachments. A closed lepton loop carries no colour trace and only the charge product. For an amplitude with external quarks, averaging over initial colours divides by $N_c$ and $N_c^2-1$ for gluons, while summing over final colours multiplies by the representation dimension; the colour algebra is simplified with $T_{a}T_{a}=C_F\mathbf1$, $f_{acd}f_{bcd}=C_A\delta_{ab}$, and the Jacobi identity. The squared amplitude is summed over spins and colours, and the cross section is the flux factor times the Lorentz-invariant phase-space integral. The same chain reduces to the QCD or QED calculation when the other coupling is set to zero; the mixed terms are proportional to products of the two couplings and the corresponding colour and charge factors.
+The generating functional $Z[J,\eta,\bar\eta]$ includes sources for the gauge fields and fermions, with the gauge-fixed action and ghost determinant. Taking functional derivatives gives the Green functions; dividing out disconnected pieces gives the connected functions, and the Legendre transform gives the effective action. The S-matrix is obtained from amputated on-shell Green functions, with the external legs projected onto physical polarisations and spinors. A closed quark loop carries a colour trace $\mathrm{tr}(T_{a_1}\cdots T_{a_k})$ and a factor $N_c=3$ for a closed fundamental loop, together with the product of electric charges at photon attachments. A closed lepton loop carries no colour trace and only the charge product. For an amplitude with external quarks, averaging over initial colours divides by $N_c$ and $N_c^2-1$ for gluons, while summing over final colours multiplies by the representation dimension; the colour algebra is simplified with $T_{a}T_{a}=C_F\mathbf1$, $f_{acd}f_{bcd}=C_A\delta_{ab}$, and the Jacobi identity. The squared amplitude is summed over spins and colours, and the cross section is the flux factor times the Lorentz-invariant phase-space integral. The same chain reduces to the QCD or QED calculation when the other coupling is set to zero; the mixed terms are proportional to products of the two couplings and the corresponding colour and charge factors.
 
 ### Consistency Audit
 

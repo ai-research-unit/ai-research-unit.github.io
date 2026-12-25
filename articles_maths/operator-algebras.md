@@ -168,13 +168,13 @@ On $B(H)$ the algebra has a distinguished functional, and the ideals it defines 
 **Definition.** For $T \in B(H)$ the **absolute value** is $|T| = (T^*T)^{1/2}$, and the **singular values** $s_1 \geq s_2 \geq \dots \geq 0$ are the eigenvalues of $|T|$ counted with multiplicity. Then
 
 $$
-L^1(H) = \{T : \mathrm{Tr}|T| = \textstyle\sum_n s_n < \infty\}, \qquad L^2(H) = \{T : \mathrm{Tr}(T^*T) = \textstyle\sum_n s_n^2 < \infty\}
+L^1(H) = \{T : \mathrm{tr}|T| = \textstyle\sum_n s_n < \infty\}, \qquad L^2(H) = \{T : \mathrm{tr}(T^*T) = \textstyle\sum_n s_n^2 < \infty\}
 $$
 
 are the **trace class** and the **Hilbert–Schmidt class**, and on the trace class the **trace** is
 
 $$
-\mathrm{Tr}\,T = \sum_n \langle T e_n, e_n\rangle,
+\mathrm{tr}\,T = \sum_n \langle T e_n, e_n\rangle,
 $$
 
 the sum being absolutely convergent and independent of the orthonormal basis $(e_n)$.
@@ -187,13 +187,13 @@ $$
 
 $L^1(H)$ and $L^2(H)$ are two-sided $*$-ideals, $L^2(H)$ is dense in $K(H)$ in the norm of $B(H)$, and
 
-1. $\langle S, T\rangle_2 = \mathrm{Tr}(T^*S)$ is an inner product making $L^2(H)$ a Hilbert space, the **Hilbert–Schmidt space**, with $\|T\| \leq \|T\|_2 = (\mathrm{Tr}\,T^*T)^{1/2}$;
-2. $\mathrm{Tr}(ST) = \mathrm{Tr}(TS)$ whenever $S \in L^1(H)$ and $T \in B(H)$, and $\mathrm{Tr}$ is the unique normal tracial weight on $B(H)$ up to scaling;
-3. the pairing $(S,T) \mapsto \mathrm{Tr}(ST)$ identifies $L^1(H)$ with the dual of $K(H)$, and $B(H)$ with the dual of $L^1(H)$.
+1. $\langle S, T\rangle_2 = \mathrm{tr}(T^*S)$ is an inner product making $L^2(H)$ a Hilbert space, the **Hilbert–Schmidt space**, with $\|T\| \leq \|T\|_2 = (\mathrm{tr}\,T^*T)^{1/2}$;
+2. $\mathrm{tr}(ST) = \mathrm{tr}(TS)$ whenever $S \in L^1(H)$ and $T \in B(H)$, and $\mathrm{tr}$ is the unique normal tracial weight on $B(H)$ up to scaling;
+3. the pairing $(S,T) \mapsto \mathrm{tr}(ST)$ identifies $L^1(H)$ with the dual of $K(H)$, and $B(H)$ with the dual of $L^1(H)$.
 
 *Proof.* The first two statements are the standard theory of the Schatten classes: $|ST| \leq \|S\|\,|T|$ gives the ideal property, the Schmidt decomposition of a Hilbert–Schmidt operator gives the inner product and the norm inequality, and the trace identity follows from the absolute convergence of the series by a rearrangement. The duality statements are the standard duality of the Schatten classes; the second identification is the one that exhibits the weak operator topology as the $\sigma(B(H), L^1(H))$-topology on bounded sets.
 
-**Example (the finite-dimensional case).** For $H = \mathbb{C}^n$ all classes coincide with $B(H) = M_n(\mathbb{C})$, the trace is the matrix trace and $\tau = \mathrm{Tr}/n$ is the unique **tracial state**, $\tau(1) = 1$. For a general von Neumann algebra $\mathcal{M}$ a **trace** is a map $\tau : \mathcal{M}_+ \to [0,\infty]$ that is additive, positively homogeneous and unitarily invariant; it is **faithful** if $\tau(x^*x) = 0$ forces $x = 0$, **finite** if $\tau(1) < \infty$, **semifinite** if every nonzero positive element dominates a positive element of finite trace, and a **tracial state** if $\tau(1) = 1$. The existence of a faithful normal tracial weight is the dividing line between the types of the next section, and the trace class is the model: $\mathrm{Tr}$ on $B(H)$ is faithful, normal and semifinite, but not finite when $H$ is infinite-dimensional.
+**Example (the finite-dimensional case).** For $H = \mathbb{C}^n$ all classes coincide with $B(H) = M_n(\mathbb{C})$, the trace is the matrix trace and $\tau = \mathrm{tr}/n$ is the unique **tracial state**, $\tau(1) = 1$. For a general von Neumann algebra $\mathcal{M}$ a **trace** is a map $\tau : \mathcal{M}_+ \to [0,\infty]$ that is additive, positively homogeneous and unitarily invariant; it is **faithful** if $\tau(x^*x) = 0$ forces $x = 0$, **finite** if $\tau(1) < \infty$, **semifinite** if every nonzero positive element dominates a positive element of finite trace, and a **tracial state** if $\tau(1) = 1$. The existence of a faithful normal tracial weight is the dividing line between the types of the next section, and the trace class is the model: $\mathrm{tr}$ on $B(H)$ is faithful, normal and semifinite, but not finite when $H$ is infinite-dimensional.
 
 ## Factors and the Classification into Types
 
@@ -285,7 +285,7 @@ $$
 
 is a subgroup of $\mathbb{R}$ independent of $\omega$; it is the **Connes invariant** $T(\mathcal{M})$ of $\mathcal{M}$.
 
-**Theorem (the finite-dimensional case).** Let $\mathcal{M} = M_n(\mathbb{C}) \subseteq B(L^2(\mathcal{M}))$ act on the Hilbert–Schmidt space $L^2(\mathcal{M}) = M_n(\mathbb{C})$ with $\langle A, B\rangle = \mathrm{Tr}(B^*A)$, let $\rho$ be a positive definite density matrix with $\mathrm{Tr}\,\rho = 1$, and let $\omega(a) = \mathrm{Tr}(\rho a)$ with $\Omega = \rho^{1/2}$. Then $\Omega$ is cyclic and separating, and
+**Theorem (the finite-dimensional case).** Let $\mathcal{M} = M_n(\mathbb{C}) \subseteq B(L^2(\mathcal{M}))$ act on the Hilbert–Schmidt space $L^2(\mathcal{M}) = M_n(\mathbb{C})$ with $\langle A, B\rangle = \mathrm{tr}(B^*A)$, let $\rho$ be a positive definite density matrix with $\mathrm{tr}\,\rho = 1$, and let $\omega(a) = \mathrm{tr}(\rho a)$ with $\Omega = \rho^{1/2}$. Then $\Omega$ is cyclic and separating, and
 
 $$
 \Delta_\omega = L_\rho R_\rho^{-1}, \qquad \Delta_\omega^{it}a = \rho^{it}a\rho^{-it}, \qquad J(a) = a^*, \qquad \log\Delta_\omega = \log\rho \otimes 1 - 1\otimes \log\rho,
@@ -303,13 +303,13 @@ so $S = J\Delta_\omega^{1/2}$ with $\Delta_\omega^{1/2}(a\rho^{1/2}) = \rho^{1/2
 
 
 $$
-F(z) = \mathrm{Tr}\bigl(\rho^{1+iz}\,a\,\rho^{-iz}\,b\bigr) = \mathrm{Tr}\bigl(\rho\,\varsigma_z(a)\,b\bigr), \qquad \varsigma_z(a) = \rho^{iz}a\rho^{-iz},
+F(z) = \mathrm{tr}\bigl(\rho^{1+iz}\,a\,\rho^{-iz}\,b\bigr) = \mathrm{tr}\bigl(\rho\,\varsigma_z(a)\,b\bigr), \qquad \varsigma_z(a) = \rho^{iz}a\rho^{-iz},
 $$
 
 an entire function of $z$ because $z \mapsto \rho^{iz}$ is entire and matrix multiplication and the trace are polynomial. At $z = t$ real, $F(t) = \omega(\varsigma_t(a)b)$. At $z = t+i$ one has $\rho^{1+i(t+i)} = \rho^{it}\rho^{-1}\rho = \rho^{it}$ and $\rho^{-i(t+i)} = \rho^{1-it} = \rho\rho^{-it}$, so
 
 $$
-F(t+i) = \mathrm{Tr}\bigl(\rho^{it}a\rho^{-it}\rho b\bigr) = \mathrm{Tr}\bigl(\rho b\rho^{it}a\rho^{-it}\bigr) = \omega\bigl(b\,\varsigma_t(a)\bigr),
+F(t+i) = \mathrm{tr}\bigl(\rho^{it}a\rho^{-it}\rho b\bigr) = \mathrm{tr}\bigl(\rho b\rho^{it}a\rho^{-it}\bigr) = \omega\bigl(b\,\varsigma_t(a)\bigr),
 $$
 
 the middle equality being the cyclicity of the trace. This is the KMS condition at $\beta = 1$.
@@ -354,7 +354,7 @@ A **$\mathrm{C}^*$-algebra** is a complex Banach algebra with an involution sati
 
 Closed two-sided ideals of a $\mathrm{C}^*$-algebra are self-adjoint, quotients are again $\mathrm{C}^*$-algebras, and the finite-dimensional algebra $\mathbb{M}_n(\mathbb{C})$ is simple, while $K(H)$ is simple with **Calkin algebra** $B(H)/K(H)$ as quotient. **Von Neumann algebras** are the weakly closed $*$-subalgebras containing $1$; the **bicommutant theorem** characterises them by $\mathcal{M} = \mathcal{M}''$, the centre is $Z(\mathcal{M}) = \mathcal{M} \cap \mathcal{M}'$ and decomposes $\mathcal{M}$ as a direct integral of **factors**, classified into types I, II and III; the direct integral itself is the measure-theoretic device of Part III, quoted here, while the classification of the factors is this Part's. **Derivations** of a $\mathrm{C}^*$-algebra are automatically bounded, and every derivation of a von Neumann algebra is inner, $\delta = \operatorname{ad}_h$ for some $h$; the outer derivation space $\operatorname{Der}(\mathcal{M})/\operatorname{Inn}(\mathcal{M})$ of a von Neumann algebra therefore vanishes. Matrix algebras, the reduced group $\mathrm{C}^*$-algebra $C^*_r(G)$ and group von Neumann algebra $L(G)$, the commutative algebras $C(X)$ and the Toeplitz algebra illustrate the theory.
 
-The finite-rank ideals of $B(H)$ are the **trace class** $L^1(H)$ and the **Hilbert–Schmidt class** $L^2(H)$, with $L^1(H) \subseteq L^2(H) \subseteq K(H)$, the trace $\mathrm{Tr}\,T = \sum_n\langle Te_n,e_n\rangle$ independent of the basis, $\mathrm{Tr}(ST) = \mathrm{Tr}(TS)$, and the dualities $K(H)^* \cong L^1(H)$, $L^1(H)^* \cong B(H)$. A **factor** is a von Neumann algebra with centre $\mathbb{C}1$, and the classification runs by the structure of its projections: type I, isomorphic to $B(H)$, with the minimal projection present; type II, no minimal projection but a faithful normal tracial weight, unique up to scaling, of type $\mathrm{II}_1$ when the trace is finite and $\mathrm{II}_\infty$ otherwise; type III, admitting no faithful normal semifinite trace, refined into $\mathrm{III}_\lambda$. In place of the missing trace, a **faithful normal state** $\omega$ realised by a cyclic and separating vector $\Omega$ has a **modular operator** $\Delta_\omega$ and **modular conjugation** $J$ through the polar decomposition $S = J\Delta_\omega^{1/2}$ of the Tomita operator $S(a\Omega) = a^*\Omega$, and the **Tomita–Takesaki theorem** gives $\Delta_\omega^{it}\mathcal{M}\Delta_\omega^{-it} = \mathcal{M}$ and $J\mathcal{M}J = \mathcal{M}'$. The resulting **modular automorphism group** $\varsigma_t^\omega = \operatorname{Ad}\Delta_\omega^{it}$ is characterised by the **KMS condition** at $\beta = 1$, different states give groups differing by the **Connes cocycle**, and on $M_n(\mathbb{C})$ the theory is explicit: for $\omega(a) = \mathrm{Tr}(\rho a)$ one has $\Delta_\omega = L_\rho R_\rho^{-1}$, $J(a) = a^*$ and $\varsigma_t(a) = \rho^{it}a\rho^{-it}$.
+The finite-rank ideals of $B(H)$ are the **trace class** $L^1(H)$ and the **Hilbert–Schmidt class** $L^2(H)$, with $L^1(H) \subseteq L^2(H) \subseteq K(H)$, the trace $\mathrm{tr}\,T = \sum_n\langle Te_n,e_n\rangle$ independent of the basis, $\mathrm{tr}(ST) = \mathrm{tr}(TS)$, and the dualities $K(H)^* \cong L^1(H)$, $L^1(H)^* \cong B(H)$. A **factor** is a von Neumann algebra with centre $\mathbb{C}1$, and the classification runs by the structure of its projections: type I, isomorphic to $B(H)$, with the minimal projection present; type II, no minimal projection but a faithful normal tracial weight, unique up to scaling, of type $\mathrm{II}_1$ when the trace is finite and $\mathrm{II}_\infty$ otherwise; type III, admitting no faithful normal semifinite trace, refined into $\mathrm{III}_\lambda$. In place of the missing trace, a **faithful normal state** $\omega$ realised by a cyclic and separating vector $\Omega$ has a **modular operator** $\Delta_\omega$ and **modular conjugation** $J$ through the polar decomposition $S = J\Delta_\omega^{1/2}$ of the Tomita operator $S(a\Omega) = a^*\Omega$, and the **Tomita–Takesaki theorem** gives $\Delta_\omega^{it}\mathcal{M}\Delta_\omega^{-it} = \mathcal{M}$ and $J\mathcal{M}J = \mathcal{M}'$. The resulting **modular automorphism group** $\varsigma_t^\omega = \operatorname{Ad}\Delta_\omega^{it}$ is characterised by the **KMS condition** at $\beta = 1$, different states give groups differing by the **Connes cocycle**, and on $M_n(\mathbb{C})$ the theory is explicit: for $\omega(a) = \mathrm{tr}(\rho a)$ one has $\Delta_\omega = L_\rho R_\rho^{-1}$, $J(a) = a^*$ and $\varsigma_t(a) = \rho^{it}a\rho^{-it}$.
 
 ## Summary of Notation
 
@@ -382,7 +382,7 @@ The finite-rank ideals of $B(H)$ are the **trace class** $L^1(H)$ and the **Hilb
 | $\operatorname{ad}_h(a) = [h,a]$ | Inner derivation |
 | $\operatorname{Der}(\mathcal{M})$, $\operatorname{Inn}(\mathcal{M})$ | Derivations and inner derivations of $\mathcal{M}$ |
 | $L^1(H)$, $L^2(H)$ | Trace class and Hilbert–Schmidt class |
-| $\mathrm{Tr}$ | Trace, $\mathrm{Tr}\,T = \sum_n\langle Te_n,e_n\rangle$ |
+| $\mathrm{tr}$ | Trace, $\mathrm{tr}\,T = \sum_n\langle Te_n,e_n\rangle$ |
 | $\tau$ | Tracial weight, or tracial state when $\tau(1) = 1$ |
 | $p \sim q$, $p \preceq q$ | Murray–von Neumann equivalence and subordination of projections |
 | $S$ | Tomita operator, $S(a\Omega) = a^*\Omega$ |

@@ -214,10 +214,10 @@ of real dimensions $12$, $12$, $16$ and $16$.
 
 **The four forms are half-traces and quarter-traces.** With $A=\mathsf M_2(\tilde Q)$ the Pauli block, $L(\tilde Q)=\mathrm I_2\otimes A$ and $L_{\mathrm{axf}}(\tilde Q)$ the axis-free left matrix,
 $$
-P=\tfrac12\operatorname{Tr}(A_1A_2),\qquad N=\tfrac12\operatorname{Tr}(A_1^{\natural}A_2),\qquad
-H=\tfrac12\operatorname{Tr}(A_1A_2^{\dagger}),\qquad \mathrm{Kr}=\tfrac12\operatorname{Tr}(A_1^{\natural}A_2^{\dagger}),
+P=\tfrac12\operatorname{tr}(A_1A_2),\qquad N=\tfrac12\operatorname{tr}(A_1^{\natural}A_2),\qquad
+H=\tfrac12\operatorname{tr}(A_1A_2^{\dagger}),\qquad \mathrm{Kr}=\tfrac12\operatorname{tr}(A_1^{\natural}A_2^{\dagger}),
 $$
-and the same four words with $\tfrac14\operatorname{Tr}$ in the two $4\times4$ frames, $L_1L_2$, $L_1^{\mathsf T}L_2$, $L_1L_2^{\dagger}$, $L_1^{\mathsf T}L_2^{\dagger}$. The factor is the reciprocal of the dimension of the carrier of the left action, $2$ for the plane and $4$ for the algebra.
+and the same four words with $\tfrac14\operatorname{tr}$ in the two $4\times4$ frames, $L_1L_2$, $L_1^{\mathsf T}L_2$, $L_1L_2^{\dagger}$, $L_1^{\mathsf T}L_2^{\dagger}$. The factor is the reciprocal of the dimension of the carrier of the left action, $2$ for the plane and $4$ for the algebra.
 
 **The twelve products in the axis-free frame.** Each row is one product, its word, and its trace.
 
@@ -258,8 +258,8 @@ Three of the four restrictions degenerate: the plain form vanishes on $\vec\Pi_{
 
 **The trace sees the symmetric part only.** For each of the four products the antisymmetric word is traceless and the symmetric word carries the trace:
 $$
-\operatorname{Tr}\mathsf M_2 f^{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=0,\qquad
-\operatorname{Tr}\mathsf M_2 f^{\mathrm{s}}(\tilde Q_1,\tilde Q_2)=\operatorname{Tr}\mathsf M_2 f(\tilde Q_1,\tilde Q_2),
+\operatorname{tr}\mathsf M_2 f^{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=0,\qquad
+\operatorname{tr}\mathsf M_2 f^{\mathrm{s}}(\tilde Q_1,\tilde Q_2)=\operatorname{tr}\mathsf M_2 f(\tilde Q_1,\tilde Q_2),
 $$
 and the same in the two $4\times4$ frames. The four upper rows of the table repeat the four forms and the four lower rows carry none of them.
 

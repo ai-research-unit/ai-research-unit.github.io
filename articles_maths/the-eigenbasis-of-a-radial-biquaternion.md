@@ -476,7 +476,7 @@ The two columns are the two spinor spaces, and the two rows are the two spectral
 **Proposition (doubled scalar part and determinant).** For every $\tilde Q_2\in\mathbb{B}$,
 
 $$
-\operatorname{Tr}\mathsf M_2^{Q}(\tilde Q_2)=Q_{2,11}+Q_{2,22}=2Q_{2,t},\qquad
+\operatorname{tr}\mathsf M_2^{Q}(\tilde Q_2)=Q_{2,11}+Q_{2,22}=2Q_{2,t},\qquad
 \det\mathsf M_2^{Q}(\tilde Q_2)=Q_{2,11}Q_{2,22}-Q_{2,12}Q_{2,21}=\langle\tilde Q_2\rangle_{\natural}.
 $$
 

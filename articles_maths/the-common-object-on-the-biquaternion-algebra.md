@@ -104,7 +104,7 @@ It is $\mathbb C$-linear, cyclic ($\tau(xy)=\tau(yx)$) and complex-valued on $\m
 $$
 \tau(e_t)=2,\qquad \tau(\tilde\Pi_{\mathrm{id}})=1.
 $$
-In the matrix model it is the matrix trace, $\tau(T)=\operatorname{Tr}T$ under $\mathbb B\cong M_2(\mathbb C)$.
+In the matrix model it is the matrix trace, $\tau(T)=\operatorname{tr}T$ under $\mathbb B\cong M_2(\mathbb C)$.
 
 The positive cone is
 $$

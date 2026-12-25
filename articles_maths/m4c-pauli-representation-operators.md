@@ -93,7 +93,7 @@ $$
 L(\tilde Q)=\mathrm I_2\otimes A=\operatorname{diag}(A,A),\qquad
 A=\mathsf M_2(\tilde Q).
 $$
-Its image is the four-dimensional subalgebra $\mathbb{B}_L$. The composition law is $L(\tilde Q)L(\tilde Q_3)=L(\tilde Q\tilde Q_3)$, and the map $\tilde Q\mapsto L(\tilde Q)$ is injective. The rank is $2\operatorname{rank}A$, the trace is $2\operatorname{Tr}A=4Q_t$, and the determinant is $(\det A)^2=\langle\tilde Q\rangle_{\natural}^2$. The four basis matrices $L_{\mathrm{pau},e_\mu}$ are the images of the four units, and they are the four matrices of the Pauli Representation article.
+Its image is the four-dimensional subalgebra $\mathbb{B}_L$. The composition law is $L(\tilde Q)L(\tilde Q_3)=L(\tilde Q\tilde Q_3)$, and the map $\tilde Q\mapsto L(\tilde Q)$ is injective. The rank is $2\operatorname{rank}A$, the trace is $2\operatorname{tr}A=4Q_t$, and the determinant is $(\det A)^2=\langle\tilde Q\rangle_{\natural}^2$. The four basis matrices $L_{\mathrm{pau},e_\mu}$ are the images of the four units, and they are the four matrices of the Pauli Representation article.
 
 **The four left matrices.** Each is the image of an invertible element under the left matrix map, in the canonical frame,
 $$
@@ -111,7 +111,7 @@ $$
 R(\tilde Q_2)=B^{\mathsf T}\otimes\mathrm I_2,\qquad
 B=\mathsf M_2(\tilde Q_2),
 $$
-a block matrix whose four blocks are scalar multiples of $\mathrm I_2$. Its image is the four-dimensional subalgebra $\mathbb{B}_R$. The composition law is anti-multiplicative, $R(\tilde Q_2)R(\tilde Q_4)=R(\tilde Q_4\tilde Q_2)$, and the map $\tilde Q_2\mapsto R(\tilde Q_2)$ is injective. The rank is $2\operatorname{rank}B$, the trace is $2\operatorname{Tr}B=4P_t$, and the determinant is $(\det B)^2=\langle\tilde Q_2\rangle_{\natural}^2$. The four basis matrices $R_{\mathrm{pau},e_\mu}$ are the images of the four units.
+a block matrix whose four blocks are scalar multiples of $\mathrm I_2$. Its image is the four-dimensional subalgebra $\mathbb{B}_R$. The composition law is anti-multiplicative, $R(\tilde Q_2)R(\tilde Q_4)=R(\tilde Q_4\tilde Q_2)$, and the map $\tilde Q_2\mapsto R(\tilde Q_2)$ is injective. The rank is $2\operatorname{rank}B$, the trace is $2\operatorname{tr}B=4P_t$, and the determinant is $(\det B)^2=\langle\tilde Q_2\rangle_{\natural}^2$. The four basis matrices $R_{\mathrm{pau},e_\mu}$ are the images of the four units.
 
 **The four right matrices.** Each is the image of an invertible element under the right matrix map,
 $$
@@ -252,12 +252,12 @@ The sixteen are closed under multiplication up to sign, with unit $L_{\mathrm{pa
 
 **Trace and determinant.** For $\tilde Q,\tilde Q_2$ with $\langle\tilde Q\rangle_{\natural}\langle\tilde Q_2\rangle_{\natural}\neq0$,
 $$
-\operatorname{Tr}L_{\tilde Q}R_{\tilde Q_2}=4\,Q_tP_t,\qquad
+\operatorname{tr}L_{\tilde Q}R_{\tilde Q_2}=4\,Q_tP_t,\qquad
 \det L_{\tilde Q}R_{\tilde Q_2}=\langle\tilde Q\rangle_{\natural}^{2}\langle\tilde Q_2\rangle_{\natural}^{2},
 \qquad
 (L_{\tilde Q}R_{\tilde Q_2})^{-1}=L_{\tilde Q^{-1}}R_{\tilde Q_2^{-1}}.
 $$
-*Proof.* In the Pauli evaluation $L_{\tilde Q}R_{\tilde Q_2}=\mathsf M_2(\tilde Q_2)^{\mathsf T}\otimes\mathsf M_2(\tilde Q)$. The trace of a Kronecker product is the product of the traces, $\operatorname{Tr}\mathsf M_2(\tilde Q_2)^{\mathsf T}=2P_t$ and $\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$; the determinant is $\det(\mathsf M_2(\tilde Q_2))^{2}\det(\mathsf M_2(\tilde Q))^{2}$, and $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$. The inverse is the inverse of each factor.
+*Proof.* In the Pauli evaluation $L_{\tilde Q}R_{\tilde Q_2}=\mathsf M_2(\tilde Q_2)^{\mathsf T}\otimes\mathsf M_2(\tilde Q)$. The trace of a Kronecker product is the product of the traces, $\operatorname{tr}\mathsf M_2(\tilde Q_2)^{\mathsf T}=2P_t$ and $\operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t$; the determinant is $\det(\mathsf M_2(\tilde Q_2))^{2}\det(\mathsf M_2(\tilde Q))^{2}$, and $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$. The inverse is the inverse of each factor.
 
 **The basis values.** Every basis matrix is invertible, of determinant $1$ and rank $4$; the trace is $4$ only for $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ and $0$ for the other fifteen. The basis consists of invertibles, but its span does not: for example
 $$
@@ -273,9 +273,9 @@ has rank two. A basis of invertible matrices does not make the algebra a divisio
 
 ### Orthogonality
 
-**Theorem (orthogonality).** For the Hilbert–Schmidt inner product $\langle A,B\rangle=\operatorname{Tr}(A^{\dagger}B)$,
+**Theorem (orthogonality).** For the Hilbert–Schmidt inner product $\langle A,B\rangle=\operatorname{tr}(A^{\dagger}B)$,
 $$
-\operatorname{Tr}\bigl((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}L_{\mathrm{pau},e_\rho}R_{\mathrm{pau},e_\sigma}\bigr)=4\,\delta_{\mu\rho}\,\delta_{\nu\sigma}.
+\operatorname{tr}\bigl((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}L_{\mathrm{pau},e_\rho}R_{\mathrm{pau},e_\sigma}\bigr)=4\,\delta_{\mu\rho}\,\delta_{\nu\sigma}.
 $$
 The sixteen basis matrices are orthogonal, each of Hilbert–Schmidt norm $2$.
 
@@ -283,7 +283,7 @@ The sixteen basis matrices are orthogonal, each of Hilbert–Schmidt norm $2$.
 
 **The coefficient formula.** If $M=\sum c_{\mu\nu}L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$, then orthogonality gives
 $$
-c_{\mu\nu}=\tfrac14\operatorname{Tr}\bigl((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M\bigr).
+c_{\mu\nu}=\tfrac14\operatorname{tr}\bigl((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M\bigr).
 $$
 The map $M\mapsto c(M)$ is a linear isomorphism of $M_4(\mathbb{C})$ onto itself. It is the coordinate chart used in §*The Cone of Products*.
 
@@ -401,7 +401,7 @@ M=\sum_{\mu,\nu}c_{\mu\nu}L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}.
 $$
 The $4\times4$ matrix $c(M)=(c_{\mu\nu})$ is the **coefficient matrix** of $M$. Orthogonality gives it directly:
 $$
-c(M)_{\mu\nu}=\tfrac14\operatorname{Tr}\bigl((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M\bigr).
+c(M)_{\mu\nu}=\tfrac14\operatorname{tr}\bigl((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M\bigr).
 $$
 The map $M\mapsto c(M)$ is a linear isomorphism of $M_4(\mathbb{C})$ onto itself.
 
@@ -448,7 +448,7 @@ so $c=\mathsf Cc'\mathsf C^{\mathsf T}$ by linear independence of the sixteen. (
 
 **Only the determinant is used.** The Peirce change $C_{\Pi}$ of §*The Sixteen Matrices $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$* is not orthogonal: $C_{\Pi}^{\dagger}C_{\Pi}=\tfrac12\mathrm I_4$, the product $C_{\Pi}^{\mathsf T}C_{\Pi}$ is not diagonal, and $\det C_{\Pi}=-\tfrac14$. None of this enters. A shortcut from the transpose — "the transpose of a monomial basis operator is another basis operator, so the coefficients do not move" — would fail here, because the transpose of a matrix is not a frame-free operation and the basis operators are not closed under it in an ordered way. The congruence is the statement that survives every basis, orthogonal or not.
 
-**The two displays of the corpus.** The sixteen of the coefficient basis are $C_{\Pi}L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}C_{\Pi}^{-1}$, the same four units in the same order, so the abstract basis is common, only the display moves, the coefficient matrix is literally unchanged, and the two operator articles compute one number. The congruence answers a different question: what happens when the sixteen are built from another basis of *elements*, for instance from the four Peirce elements themselves. That basis is not orthogonal, so the extraction $\tfrac14\operatorname{Tr}(T^{\dagger}M)$ no longer applies to it and the dual basis must be used; the rank, and with it the length, is unchanged by (iii).
+**The two displays of the corpus.** The sixteen of the coefficient basis are $C_{\Pi}L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}C_{\Pi}^{-1}$, the same four units in the same order, so the abstract basis is common, only the display moves, the coefficient matrix is literally unchanged, and the two operator articles compute one number. The congruence answers a different question: what happens when the sixteen are built from another basis of *elements*, for instance from the four Peirce elements themselves. That basis is not orthogonal, so the extraction $\tfrac14\operatorname{tr}(T^{\dagger}M)$ no longer applies to it and the dual basis must be used; the rank, and with it the length, is unchanged by (iii).
 
 **An array is not an operator.** The same array read in two frames names two different operators, and the lengths can differ. The array $E_{11}$ has length one here and four in the coefficient basis. Both statements are true. Here $E_{11}$ is the projector onto $\tilde\Pi_{\mathrm{id},++}$ along the other three frame vectors, a single product; there it is $X\mapsto\operatorname{Sc}(X)e_t$, which keeps the scalar coordinate and discards the vector part, and no sum of fewer than four products produces it. The two operators are conjugates of one another, and each keeps its length in every frame. So "the length of a matrix" means "the length of the operator whose display it is in the frame at hand", and no array has a length on its own.
 
@@ -505,7 +505,7 @@ with $u_i$ the $i$-th standard column, has $\operatorname{rank}M_1=1$ and coeffi
 | $M_1=(u_2+u_3)(u_2+u_3)^{\mathsf T}$ | $1$ | $4$ | $4$ | $\tfrac12(L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}+L_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y}+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_z})$ |
 | generic $M$ | $4$ | $4$ | $4$ | four terms, none removable |
 
-**How to decide.** Compute the sixteen numbers $\tfrac14\operatorname{Tr}((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M)$ and form $c$. If $\operatorname{rank}c=1$, take $[Q]$ to be a nonzero column of $c$; choose a nonzero entry $Q_i$ of that column and take $[P]^{\mathsf T}$ to be the $i$-th row of $c$ divided by $Q_i$. If $\operatorname{rank}c=r>1$, a rank factorization $c=UV$ gives the $r$ terms. No test on $\operatorname{rank}M$ alone decides the question.
+**How to decide.** Compute the sixteen numbers $\tfrac14\operatorname{tr}((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M)$ and form $c$. If $\operatorname{rank}c=1$, take $[Q]$ to be a nonzero column of $c$; choose a nonzero entry $Q_i$ of that column and take $[P]^{\mathsf T}$ to be the $i$-th row of $c$ divided by $Q_i$. If $\operatorname{rank}c=r>1$, a rank factorization $c=UV$ gives the $r$ terms. No test on $\operatorname{rank}M$ alone decides the question.
 
 ### The Two One-Sided Boundaries
 
@@ -732,7 +732,7 @@ In one line: every two-sided operator is a single product of one left and one ri
 | $[Q]=(Q_t,Q_x,Q_y,Q_z)^{\mathsf T}$ | the coefficient column of $\tilde Q$ |
 | $\mathsf M_2(\tilde Q)$ | the $2\times2$ model, $\det=\langle\tilde Q\rangle_{\natural}$ |
 | $\sigma_1,\sigma_2,\sigma_3$ | the Pauli matrices, $\mathsf M_2(\vec e_k)=-i\sigma_k$ |
-| $c(M)$ | the coefficient matrix, $c(M)_{\mu\nu}=\tfrac14\operatorname{Tr}((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M)$ |
+| $c(M)$ | the coefficient matrix, $c(M)_{\mu\nu}=\tfrac14\operatorname{tr}((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M)$ |
 | $\ell(M)$ | the least number of products summing to $M$; equal to $\operatorname{rank}c(M)$ |
 | $\digamma_{\mathrm{rep}}(\tilde Q,\tilde Q_2)=L_{\tilde Q}R_{\tilde Q_2}$ | the factorisation map |
 | $\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$ | the quaternionic norm, $\det\mathsf M_2(\tilde Q)$ |

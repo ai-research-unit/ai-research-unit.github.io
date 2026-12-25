@@ -103,8 +103,8 @@ and the sign flip carries the positive definite Hermitian norm into the indefini
 
 Let $A=\mathsf M_2(\tilde Q)$, $L(\tilde Q)=\mathrm I_2\otimes A$ and $M=L_{\mathrm{axf}}(\tilde Q)$. The Hermitian norm is the Hilbert–Schmidt square:
 $$
-H(\tilde Q)=\tfrac12\operatorname{Tr}(A^{\dagger}A)=\tfrac12\lVert A\rVert^2_{\mathrm{HS}}
-=\tfrac14\operatorname{Tr}(L^{\dagger}L)=\tfrac14\lVert M\rVert^2_{\mathrm{HS}}.
+H(\tilde Q)=\tfrac12\operatorname{tr}(A^{\dagger}A)=\tfrac12\lVert A\rVert^2_{\mathrm{HS}}
+=\tfrac14\operatorname{tr}(L^{\dagger}L)=\tfrac14\lVert M\rVert^2_{\mathrm{HS}}.
 $$
 It is positive definite because $A^{\dagger}A$ is positive semidefinite and vanishes only at $A=0$; the word is not a scalar matrix, and $H$ is not multiplicative. The witness is $\tilde Q=\vec e_x+i\vec e_y$, of block
 $$

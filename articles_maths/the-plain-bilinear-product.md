@@ -815,7 +815,7 @@ $$
 $$
 and the same two words with $L_{\mathrm{axf}}$ in the axis-free frame. The symmetric part is the anticommutator and the antisymmetric part the commutator.
 
-**The trace.** $\operatorname{Tr}(A_1A_2)=2P(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)\bigr)=4P(\tilde Q_1,\tilde Q_2)$, so the plain form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices. The antisymmetric part is the block of the pure vector $\vec Q_1\times\vec Q_2$ and its trace vanishes, so the trace of the product is the trace of its symmetric part.
+**The trace.** $\operatorname{tr}(A_1A_2)=2P(\tilde Q_1,\tilde Q_2)$ and $\operatorname{tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)\bigr)=4P(\tilde Q_1,\tilde Q_2)$, so the plain form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices. The antisymmetric part is the block of the pure vector $\vec Q_1\times\vec Q_2$ and its trace vanishes, so the trace of the product is the trace of its symmetric part.
 
 ## Summary
 

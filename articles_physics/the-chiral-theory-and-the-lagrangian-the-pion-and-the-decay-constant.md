@@ -125,7 +125,7 @@ $$
 \left[T_j,T_{\imath}\right] = i\sum_l\epsilon_{j\imath l}T_l .
 $$
 
-The last vanishing is the statement that the symmetric symbol of $SU(2)$ vanishes: the symmetrised product of two vector units is central, and the third unit has no scalar part to meet it. The algebra trace reads the same identities with the factor two of its own normalisation, $\mathrm{Tr}\mathsf M_2(T_jT_{\imath}) = \tfrac12\delta_{j\imath}$ and $\mathrm{Tr}\mathsf M_2(\vec e_j\vec e_{\imath}) = -2\delta_{j\imath}$. The factor $i$ in $T_{\imath}$ makes the generators Hermitian, and the units are anti-Hermitian, $\vec e_{\imath}^{*} = -\vec e_{\imath}$.
+The last vanishing is the statement that the symmetric symbol of $SU(2)$ vanishes: the symmetrised product of two vector units is central, and the third unit has no scalar part to meet it. The algebra trace reads the same identities with the factor two of its own normalisation, $\mathrm{tr}\mathsf M_2(T_jT_{\imath}) = \tfrac12\delta_{j\imath}$ and $\mathrm{tr}\mathsf M_2(\vec e_j\vec e_{\imath}) = -2\delta_{j\imath}$. The factor $i$ in $T_{\imath}$ makes the generators Hermitian, and the units are anti-Hermitian, $\vec e_{\imath}^{*} = -\vec e_{\imath}$.
 
 ## The Chiral Lagrangian
 
@@ -363,7 +363,7 @@ $$
 = \frac12\left[\sum_{\imath\in\{x,y,z\}}\left(\frac{\partial\pi_{\imath}}{\partial r'_t}\right)^2-\sum_{\imath\in\{x,y,z\}}\sum_j\left(\frac{\partial\pi_{\imath}}{\partial R_j}\right)^2\right] + O(\pi^4)\;},
 $$
 
-with the coefficient exactly one, fixed by $\mathrm{Sc}(T_jT_{\imath}) = \tfrac14\delta_{j\imath}$ for $T_{\imath} = \tfrac{i}{2}\vec e_{\imath}$, equivalently $\mathrm{Tr}\mathsf M_2(T_jT_{\imath}) = \tfrac12\delta_{j\imath}$ with $\mathrm{Tr}\mathsf M_2(\vec e_j\vec e_{\imath}) = -2\delta_{j\imath}$ and $\mathrm{Sc}(\vec e_j^{\natural}\vec e_{\imath}) = \delta_{j\imath}$. These identities were checked on generic elements of the algebra, and the kinetic coefficient was verified numerically on the expansion, coming out exactly $1$.
+with the coefficient exactly one, fixed by $\mathrm{Sc}(T_jT_{\imath}) = \tfrac14\delta_{j\imath}$ for $T_{\imath} = \tfrac{i}{2}\vec e_{\imath}$, equivalently $\mathrm{tr}\mathsf M_2(T_jT_{\imath}) = \tfrac12\delta_{j\imath}$ with $\mathrm{tr}\mathsf M_2(\vec e_j\vec e_{\imath}) = -2\delta_{j\imath}$ and $\mathrm{Sc}(\vec e_j^{\natural}\vec e_{\imath}) = \delta_{j\imath}$. These identities were checked on generic elements of the algebra, and the kinetic coefficient was verified numerically on the expansion, coming out exactly $1$.
 
 The quark mass element adds the symmetry-breaking term $f_\pi^2B_0\,\mathrm{Sc}(M\tilde U + M^{*}\tilde U^{*})$ with $B_0 = -\langle\bar qq\rangle/f_\pi^2$, whose quadratic part gives the degenerate $m_{\pi_{\pm}}^2 = m_{\pi_{0}}^2 = B_0(m_u+m_d)$ and hence the Gell-Mann–Oakes–Renner relation $m_\pi^2 f_\pi^2 = -(m_u+m_d)\langle\bar qq\rangle$. For the inputs $m_\pi = 4.5624\times10^{-21}$, $f_\pi = 3.0098\times10^{-21}$, $m_u+m_d = 2.2876\times10^{-22}$, the relation gives $B_0 = 9.0972\times10^{-20}$ and $|\langle\bar qq\rangle|^{1/3} = 9.3758\times10^{-21}$, of the standard order.
 
@@ -401,7 +401,7 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 | $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi\,m_\pi^2\pi_{\imath}$ | PCAC |
 | $g_Am_N = f_\pi\,g_{\pi\,NN}$ | Goldberger–Treiman relation (spin-$\tfrac12$ companion) |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, used for index contractions; the $\gamma$ identities of the Dirac display use the weight with the opposite sign, $-\varepsilon_{\imath}\delta_{\imath\jmath}$ |
-| $\mathrm{Tr}$ | The trace of the algebra, used in $2\,\mathrm{Sc}(T_jT_{\imath})=\tfrac12\delta_{j\imath}$ (*Norm and Pairing Conventions*) |
+| $\mathrm{tr}$ | The trace of the algebra, used in $2\,\mathrm{Sc}(T_jT_{\imath})=\tfrac12\delta_{j\imath}$ (*Norm and Pairing Conventions*) |
 | $j,k,l$ | Triplet indices, written low; every contraction over them is an explicit sum |
 
 ## Further Reading

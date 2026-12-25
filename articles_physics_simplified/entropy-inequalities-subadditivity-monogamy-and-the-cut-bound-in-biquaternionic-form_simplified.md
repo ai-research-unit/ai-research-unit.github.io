@@ -23,7 +23,7 @@ For pure three-qubit states $\mathcal C_{AB}^2+\mathcal C_{AC}^2\le\mathcal C_{A
 
 ### 4. Replica moments, cut bound, Shearer
 
-$\operatorname{Tr}\rho_A^n$ determines $S(A)$; the cut bound $S(A)\le c\,\lvert\partial A\rvert\log d$ holds for gapped ground states and not for arbitrary states. Shearer is classical (diagonal Peirce) and does not imply SSA.
+$\operatorname{tr}\rho_A^n$ determines $S(A)$; the cut bound $S(A)\le c\,\lvert\partial A\rvert\log d$ holds for gapped ground states and not for arbitrary states. Shearer is classical (diagonal Peirce) and does not imply SSA.
 
 ## What the Article Does Not Claim
 

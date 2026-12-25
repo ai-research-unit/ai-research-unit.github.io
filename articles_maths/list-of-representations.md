@@ -8,7 +8,7 @@ Every entry points to the article that introduces the representation and names t
 
 ## Representations of Finite Groups
 
-A representation of a finite group $G$ over a field $F$ is a module over the group algebra $F[G]$. **Maschke's theorem** states that the category of representations is semisimple when the characteristic of $F$ does not divide $|G|$, so every representation is a direct sum of irreducibles; the **character** $\chi_V(g) = \operatorname{Tr}\rho(g)$ is a class function, the irreducible characters satisfy the orthogonality relations, and the number of irreducible complex characters equals the number of conjugacy classes.
+A representation of a finite group $G$ over a field $F$ is a module over the group algebra $F[G]$. **Maschke's theorem** states that the category of representations is semisimple when the characteristic of $F$ does not divide $|G|$, so every representation is a direct sum of irreducibles; the **character** $\chi_V(g) = \operatorname{tr}\rho(g)$ is a class function, the irreducible characters satisfy the orthogonality relations, and the number of irreducible complex characters equals the number of conjugacy classes.
 
 | Representation | The property it has | Introduced in |
 |---|---|---|

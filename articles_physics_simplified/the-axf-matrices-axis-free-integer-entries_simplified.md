@@ -80,11 +80,11 @@ Each norm is the quarter-trace of one word in the array, the quarter being the p
 | Norm | Algebra value | Matrix formula | Value ring | Definite |
 |---|---|---|---|---|
 | plain $P$ | $Q_t^{2}-B^{2}$ | $\tfrac142\,\mathrm{Sc}(M^{2})$ | $\mathbb{C}$ | no |
-| quaternionic $N$ | $Q_t^{2}+B^{2}$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ | $\mathbb{C}$ | no |
+| quaternionic $N$ | $Q_t^{2}+B^{2}$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M)$ | $\mathbb{C}$ | no |
 | Hermitian $H$ | $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ | $\tfrac142\,\mathrm{Sc}(M^{\dagger}M)$ | $\mathbb{R}$ | yes |
-| Krein $K$ | $\lvert Q_t\rvert^{2}-\sum_{\imath\in\{x,y,z\}}\lvert Q_{\imath}\rvert^{2}$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M^{\dagger})$ | $\mathbb{R}$ | no |
+| Krein $K$ | $\lvert Q_t\rvert^{2}-\sum_{\imath\in\{x,y,z\}}\lvert Q_{\imath}\rvert^{2}$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M^{\dagger})$ | $\mathbb{R}$ | no |
 
-The second and fourth rows use the transpose identity $M^{\mathsf T}=M^{\natural}$; in another frame $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ is none of the four norms.
+The second and fourth rows use the transpose identity $M^{\mathsf T}=M^{\natural}$; in another frame $\tfrac14\operatorname{tr}(M^{\mathsf T}M)$ is none of the four norms.
 
 The determinant is one function with three readings: on the material slice it is $-(q'_t)^{2}+\lvert\vec q\rvert^{2}$, the interval; on the informational slice $q_t^{2}-\lvert\vec q'\rvert^{2}$, the causal type; on the unit-weight state slice $\tfrac14(1-\lvert\vec s_\Psi\rvert^{2})$, the mixedness. One zero set, three meanings — the light cone, the boundary of the state space and the set of pure states are one locus in three slices, and a statement about the determinant must say which slice it is on.
 
@@ -93,7 +93,7 @@ The determinant is one function with three readings: on the material slice it is
 | Subspace | Condition on $\tilde Q$ | Condition on $M$ | Real dim. |
 |---|---|---|---|
 | $\mathbb{B}_{C}$ | $\tilde Q^{\natural}=\tilde Q$ | $M=\alpha\mathrm{I}_4$ | $2$ |
-| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{Tr}M=0$, equivalently $M^{\mathsf T}=-M$ | $6$ |
+| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{tr}M=0$, equivalently $M^{\mathsf T}=-M$ | $6$ |
 | $\mathbb{B}_{H}$ | $\bar{\tilde Q}=\tilde Q$ | $M=\overline M$ | $4$ |
 | $\mathbb{B}_{iH}$ | $\bar{\tilde Q}=-\tilde Q$ | $M=-\overline M$ | $4$ |
 | $\mathbb{B}_{\Psi}$ | $\tilde Q^{*}=\tilde Q$ | $M=M^{\dagger}$ | $4$ |

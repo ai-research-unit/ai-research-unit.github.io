@@ -109,7 +109,7 @@ so that $s_g(y)$ is the coefficient of $\vartheta_{\mathrm{rts}}^{n-1}$ in the e
 **Proposition (trace description).** Let $g \in F[t]$ be monic of degree $n$ and square-free, let $\alpha_1, \ldots, \alpha_n$ be its roots in a splitting field, and let $y \in F[t]$. Then
 
 $$
-s_g(y \bmod g) = \sum_{i=1}^n \frac{y(\alpha_i)}{g'(\alpha_i)} = \operatorname{Tr}_{E_g/F}\!\left(\frac{y(\vartheta_{\mathrm{rts}})}{g'(\vartheta_{\mathrm{rts}})}\right),
+s_g(y \bmod g) = \sum_{i=1}^n \frac{y(\alpha_i)}{g'(\alpha_i)} = \operatorname{tr}_{E_g/F}\!\left(\frac{y(\vartheta_{\mathrm{rts}})}{g'(\vartheta_{\mathrm{rts}})}\right),
 $$
 
 the last term being the trace of the element $y(\vartheta_{\mathrm{rts}})/g'(\vartheta_{\mathrm{rts}})$ of $E_g$ over $F$.
@@ -332,7 +332,7 @@ $$
 
 the ramification map is injective on $k_2(F)$ and its image is the **group of ramification sequences** $R_2(F)$, the kernel of the norm. The support and the degree of a sequence measure the places carrying it, and a sequence is **represented by a symbol** when it is $\partial(\{f,g\})$ for a single symbol.
 
-The **Bezoutian form** of $f$ modulo a monic square-free $g$ is the form $m_{f,g}(x) = s_g(f(\vartheta_{\mathrm{rts}})x^2)$ on $E_g = F[t]/(g)$, where $s_g$ is the coefficient of $\vartheta_{\mathrm{rts}}^{n-1}$ in the basis $1,\vartheta_{\mathrm{rts}},\ldots,\vartheta_{\mathrm{rts}}^{n-1}$; equivalently $s_g(y\bmod g) = \operatorname{Tr}_{E_g/F}(y(\vartheta_{\mathrm{rts}})/g'(\vartheta_{\mathrm{rts}}))$. It is non-degenerate exactly when $f$ is coprime to $g$, and its class $B(f/g)$ in the Witt group is computed by the two rules
+The **Bezoutian form** of $f$ modulo a monic square-free $g$ is the form $m_{f,g}(x) = s_g(f(\vartheta_{\mathrm{rts}})x^2)$ on $E_g = F[t]/(g)$, where $s_g$ is the coefficient of $\vartheta_{\mathrm{rts}}^{n-1}$ in the basis $1,\vartheta_{\mathrm{rts}},\ldots,\vartheta_{\mathrm{rts}}^{n-1}$; equivalently $s_g(y\bmod g) = \operatorname{tr}_{E_g/F}(y(\vartheta_{\mathrm{rts}})/g'(\vartheta_{\mathrm{rts}}))$. It is non-degenerate exactly when $f$ is coprime to $g$, and its class $B(f/g)$ in the Witt group is computed by the two rules
 
 $$
 B\!\left(\frac{f}{g_1g_2}\right) = B\!\left(\frac{fg_2}{g_1}\right) + B\!\left(\frac{fg_1}{g_2}\right), \qquad
@@ -360,7 +360,7 @@ Over $\mathbb{Q}$ the class $\{g_1,2\}+\{g_2,6\}$ with $g_1 = (t+1)(t+2)$ and $g
 | $R(f/g)$ | The sequence with entry $\{f\}$ at each divisor of $g$ and $1$ elsewhere |
 | $E_g = F[t]/(g)$ | The $F$-algebra of a monic square-free $g$, of degree $n$ |
 | $\vartheta_{\mathrm{rts}}$ | The class of $t$ in $E_g$ |
-| $s_g$ | Coefficient functional of $\vartheta_{\mathrm{rts}}^{n-1}$; $\operatorname{Tr}_{E_g/F}(\cdot/g'(\vartheta_{\mathrm{rts}}))$ |
+| $s_g$ | Coefficient functional of $\vartheta_{\mathrm{rts}}^{n-1}$; $\operatorname{tr}_{E_g/F}(\cdot/g'(\vartheta_{\mathrm{rts}}))$ |
 | $m_{f,g}$, $B(f/g)$ | Bezoutian form of $f$ modulo $g$; its class in $W(F)$ |
 | $G_{ij} = s_g(f\vartheta_{\mathrm{rts}}^{i+j})$ | Gram matrix of the Bezoutian form |
 | $\langle\!\langle a,b\rangle\!\rangle$ | Pfister form $\langle 1,-a,-b,ab\rangle$ |

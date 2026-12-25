@@ -77,7 +77,7 @@ every supercharge is a $\mathbb{B}$-multiple of $u$, and the odd slot carries th
 
 ### 6. Supersymmetric quantum mechanics, beyond the superalgebra
 
-The superalgebra gives the grading and the supercharge; supersymmetric quantum mechanics gives three further statements. The Hamiltonian factorises, $H_+=A^{\dagger}A$ and $H_-=AA^{\dagger}$, so the two sectors' spectra agree above zero. The partner potentials are $V_\pm=W^{2}\mp W'$ with $W$ the superpotential, and they are the two values of one Hermitian element. A zero mode exists exactly when $A\psi=0$ is normalisable — the criterion for unbroken supersymmetry — and the imbalance of zero modes, $\mathrm{Tr}(-1)^{F}$, is the Witten index, invariant under gap-preserving deformations. In the framework the chiral pair *is* the factorisation, the mass is the superpotential, and the Dirac oscillator is the solvable realisation; the index's dynamics is imported, not supplied.
+The superalgebra gives the grading and the supercharge; supersymmetric quantum mechanics gives three further statements. The Hamiltonian factorises, $H_+=A^{\dagger}A$ and $H_-=AA^{\dagger}$, so the two sectors' spectra agree above zero. The partner potentials are $V_\pm=W^{2}\mp W'$ with $W$ the superpotential, and they are the two values of one Hermitian element. A zero mode exists exactly when $A\psi=0$ is normalisable — the criterion for unbroken supersymmetry — and the imbalance of zero modes, $\mathrm{tr}(-1)^{F}$, is the Witten index, invariant under gap-preserving deformations. In the framework the chiral pair *is* the factorisation, the mass is the superpotential, and the Dirac oscillator is the solvable realisation; the index's dynamics is imported, not supplied.
 
 ## What the Article Does Not Claim
 

@@ -133,7 +133,7 @@ The third row is the row that fails, and it fails before any loop is drawn. The 
 The leftover factor is a closed loop, and this is the first appearance of the count that organises the quantum corrections. The Gaussian's $(\det W)^{-1/2}$ is the product over modes of $W$'s eigenvalues, and its logarithm is a trace,
 
 $$
-\Gamma_{1}=\tfrac12\,\mathrm{Tr}\log W ,
+\Gamma_{1}=\tfrac12\,\mathrm{tr}\log W ,
 $$
 
 which is the sum of the one-loop diagrams with no external legs. [The Functional Determinant](the-functional-determinant-in-biquaternionic-form.html) states what the algebra contributes to it — the pairing, the sector factorisation, the axis of the $i\epsilon$ — and what it does not: the regularisation, which is not a four-dimensional biquaternion construct.

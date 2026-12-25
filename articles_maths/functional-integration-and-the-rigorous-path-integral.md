@@ -57,7 +57,7 @@ The theorem is stated for the product space and it is complete there; the passag
 **Theorem (existence of a Gaussian measure on a Hilbert space).** Let $Q$ be a positive self-adjoint operator on the separable Hilbert space $H$ with eigenvalues $(q_k)$. The Gaussian cylinder measure with covariance $Q$ extends to a Borel probability measure on $H$ if and only if
 
 $$
-\operatorname{Tr}Q=\sum_{k\geq1}q_k<\infty .
+\operatorname{tr}Q=\sum_{k\geq1}q_k<\infty .
 $$
 
 *Proof.* Suppose first that $\mu$ is a Borel probability on $H$ with covariance $Q$. Then $\int_H\langle x,e_k\rangle^2\,d\mu(x)=q_k$ and $\|x\|^2=\sum_k\langle x,e_k\rangle^2$ for every $x$, so by the monotone convergence theorem
@@ -69,7 +69,7 @@ $$
 the last inequality because $\|x\|<\infty$ for $\mu$-almost every $x$. Conversely, suppose that $\sum_kq_k<\infty$, and let $(g_k)$ be independent real Gaussian variables with $g_k\sim N(0,q_k)$ on a common probability space. Then
 
 $$
-\mathbb{E}\Bigl\|\sum_{k=1}^{N}g_ke_k\Bigr\|^2=\sum_{k=1}^{N}q_k\le\operatorname{Tr}Q
+\mathbb{E}\Bigl\|\sum_{k=1}^{N}g_ke_k\Bigr\|^2=\sum_{k=1}^{N}q_k\le\operatorname{tr}Q
 $$
 
 for every $N$, so the partial sums form a Cauchy sequence in $L^2$ and converge in $L^2(H)$ and almost surely to a random variable $X$ with values in $H$; the law of $X$ is a Borel probability on $H$ whose cylinder measure is the given one.
@@ -92,7 +92,7 @@ for every $\zeta\in H$. The operator $Q$ is then positive, self-adjoint and trac
 
 For a Gaussian *cylinder* measure the defining formula is the same on the finite-dimensional projections, and the integral in the definition is then a finite-dimensional Gaussian integral rather than an integral over $H$.
 
-**Proposition (the covariance as a quadratic form).** For a Gaussian measure with covariance $Q$, $\int_H\langle x,u\rangle\langle x,v\rangle\,d\mu(x)=\langle Qu,v\rangle$ and $\int_H\|x-m\|^2\,d\mu(x)=\operatorname{Tr}Q$. The second identity is the reason the trace-class condition is a condition on the *second* moment and not on higher ones: all moments of a Gaussian measure are determined by $m$ and $Q$, and the only one that can diverge is the second.
+**Proposition (the covariance as a quadratic form).** For a Gaussian measure with covariance $Q$, $\int_H\langle x,u\rangle\langle x,v\rangle\,d\mu(x)=\langle Qu,v\rangle$ and $\int_H\|x-m\|^2\,d\mu(x)=\operatorname{tr}Q$. The second identity is the reason the trace-class condition is a condition on the *second* moment and not on higher ones: all moments of a Gaussian measure are determined by $m$ and $Q$, and the only one that can diverge is the second.
 
 ### Support and the Cameron–Martin Space
 
@@ -126,7 +126,7 @@ $$
 
 (ii) The eigenfunctions are $v_k(t)=\sqrt2\sin\bigl((k-\tfrac12)\pi t\bigr)$, $k\geq1$, with eigenvalues $\lambda_k=\left((k-\tfrac12)^2\pi^2\right)^{-1}$.
 
-(iii) $\operatorname{Tr}Q=\sum_k\lambda_k=\tfrac12<\infty$, so the Gaussian cylinder measure with covariance $Q$ is a Borel probability measure on $L^2(0,1)$.
+(iii) $\operatorname{tr}Q=\sum_k\lambda_k=\tfrac12<\infty$, so the Gaussian cylinder measure with covariance $Q$ is a Borel probability measure on $L^2(0,1)$.
 
 (iv) The measure admits a version with continuous paths, and the induced measure on $C[0,1]$ is the **Wiener measure** $\mathbb{W}$, the law of standard Brownian motion.
 
@@ -136,9 +136,9 @@ $$
 \int_0^1\min(s,t)\sin\bigl((k-\tfrac12)\pi s\bigr)\,ds=\frac{1}{(k-\frac12)^2\pi^2}\sin\bigl((k-\tfrac12)\pi t\bigr)
 $$
 
-is checked by splitting the integral at $s=t$ and using the boundary conditions $v(0)=0$, $v'(1)=0$ that the kernel imposes. For (iii), $\sum_{k\geq1}(k-\tfrac12)^{-2}=\pi^2/2$, so $\operatorname{Tr}Q=\frac12$, which is also $\int_0^1R(t,t)\,dt=\int_0^1t\,dt$. For (iv), the finite-dimensional distributions are those of Brownian motion and the moments $\mathbb{E}|x(t)-x(s)|^{2m}=C_m|t-s|^m$ satisfy Kolmogorov's continuity criterion, whose statement and proof are in *Brownian Motion and Stochastic Calculus*; the continuous version is unique up to indistinguishability.
+is checked by splitting the integral at $s=t$ and using the boundary conditions $v(0)=0$, $v'(1)=0$ that the kernel imposes. For (iii), $\sum_{k\geq1}(k-\tfrac12)^{-2}=\pi^2/2$, so $\operatorname{tr}Q=\frac12$, which is also $\int_0^1R(t,t)\,dt=\int_0^1t\,dt$. For (iv), the finite-dimensional distributions are those of Brownian motion and the moments $\mathbb{E}|x(t)-x(s)|^{2m}=C_m|t-s|^m$ satisfy Kolmogorov's continuity criterion, whose statement and proof are in *Brownian Motion and Stochastic Calculus*; the continuous version is unique up to indistinguishability.
 
-The verification of (ii) by quadrature gives $(Qv_k)(t)/v_k(t)=0.4052847346,\,0.0450316372,\,0.0162113894$ for $k=1,2,3$, reproducing $\lambda_k$ to ten decimal places, and the partial sums of $\sum_k\lambda_k$ approach $0.49999\ldots$ as $k$ increases. The number $\tfrac12$ is the trace $\operatorname{Tr}Q=\int_0^1R(t,t)\,dt$, while the variance of $x(1)$ is $R(1,1)=1$.
+The verification of (ii) by quadrature gives $(Qv_k)(t)/v_k(t)=0.4052847346,\,0.0450316372,\,0.0162113894$ for $k=1,2,3$, reproducing $\lambda_k$ to ten decimal places, and the partial sums of $\sum_k\lambda_k$ approach $0.49999\ldots$ as $k$ increases. The number $\tfrac12$ is the trace $\operatorname{tr}Q=\int_0^1R(t,t)\,dt$, while the variance of $x(1)$ is $R(1,1)=1$.
 
 **Remark (the kernel is forced).** The evaluation functionals $\delta_t:x\mapsto x(t)$ are not in $H=L^2(0,1)$ — they are distributions — so the cylinder measure cannot be described by a covariance matrix with entries $Q_{st}$ inside the Hilbert space; the kernel $R(s,t)$ is the distributional form of the covariance, and the scalar product it defines is the one on the Cameron–Martin space $H^1$ and not on $H$. The gain is that the measure is then supported on functions rather than on distributions.
 
@@ -318,7 +318,7 @@ $$
 
 ## Summary
 
-A cylinder measure on a vector space is a finitely additive set function on the algebra generated by the finite-dimensional projections; it is specified by a consistent family of finite-dimensional distributions, and its countable additivity is not automatic. For a Gaussian cylinder measure on a separable Hilbert space with covariance operator $Q$, the measure is a genuine Borel probability if and only if $\operatorname{Tr}Q=\sum_kq_k<\infty$: if the measure exists then the second moment $\int\|x\|^2d\mu=\operatorname{Tr}Q$ is finite, and if the trace is finite the series $\sum_kg_ke_k$ with independent $g_k\sim N(0,q_k)$ converges almost surely, and its law is the measure. The identity covariance is the boundary case in which the trace diverges: there is no Gaussian measure with covariance $I$, white noise is the associated distribution-valued object, and the general criteria for the extension are the theorems of Sazonov and Minlos. The Gaussian measure is determined by its mean and its covariance through the characteristic functional $\exp(i\langle m,\zeta\rangle-\tfrac12\langle Q\zeta,\zeta\rangle)$; it is concentrated on the closure of the range of $Q^{1/2}$, and its Cameron–Martin space $H_\mu=Q^{1/2}(H)$ is the range with the inverse covariance as inner product, a null set in infinite dimension and nevertheless the space of admissible translations.
+A cylinder measure on a vector space is a finitely additive set function on the algebra generated by the finite-dimensional projections; it is specified by a consistent family of finite-dimensional distributions, and its countable additivity is not automatic. For a Gaussian cylinder measure on a separable Hilbert space with covariance operator $Q$, the measure is a genuine Borel probability if and only if $\operatorname{tr}Q=\sum_kq_k<\infty$: if the measure exists then the second moment $\int\|x\|^2d\mu=\operatorname{tr}Q$ is finite, and if the trace is finite the series $\sum_kg_ke_k$ with independent $g_k\sim N(0,q_k)$ converges almost surely, and its law is the measure. The identity covariance is the boundary case in which the trace diverges: there is no Gaussian measure with covariance $I$, white noise is the associated distribution-valued object, and the general criteria for the extension are the theorems of Sazonov and Minlos. The Gaussian measure is determined by its mean and its covariance through the characteristic functional $\exp(i\langle m,\zeta\rangle-\tfrac12\langle Q\zeta,\zeta\rangle)$; it is concentrated on the closure of the range of $Q^{1/2}$, and its Cameron–Martin space $H_\mu=Q^{1/2}(H)$ is the range with the inverse covariance as inner product, a null set in infinite dimension and nevertheless the space of admissible translations.
 
 The Wiener measure is the Gaussian measure on $L^2(0,1)$ with the covariance kernel $R(s,t)=\min(s,t)$; its eigenfunctions are $\sqrt2\sin((k-\tfrac12)\pi t)$, its eigenvalues are $((k-\tfrac12)^2\pi^2)^{-1}$, its trace is $\tfrac12$, and the Kolmogorov continuity criterion upgrades it to a measure on $C[0,1]$, the law of Brownian motion. Its paths are Hölder of every exponent below $\tfrac12$ and not of exponent $\tfrac12$; the Cameron–Martin space is $H^1_0(0,1)$ with norm $\int(h')^2$, and the measure is quasi-invariant under exactly these translations, with the Radon–Nikodym derivative $\exp(\int h'\,dx-\tfrac12\|h\|^2_{H^1})$, and mutually singular under every other translation. The finite-dimensional model of the theorem is the translated Gaussian $\mu_v\ll\mu$ with density $\exp(\langle v,C^{-1}y\rangle-\tfrac12\langle v,C^{-1}v\rangle)$, finite exactly when $v$ lies in the range of $C^{1/2}$.
 
@@ -333,7 +333,7 @@ The Feynman–Kac formula identifies the Euclidean path integral with an integra
 | $Z(\digamma_{\mathrm{map},1},\dots,\digamma_{\mathrm{map},n};B)$ | cylinder set of a finite list of functionals |
 | $\mu$, $\widehat\mu$ | cylinder measure and its characteristic functional |
 | $H$, $\langle\cdot,\cdot\rangle$, $(e_k)$ | separable Hilbert space, inner product, orthonormal basis |
-| $Q$, $q_k$, $\operatorname{Tr}Q$ | covariance operator, its eigenvalues, its trace |
+| $Q$, $q_k$, $\operatorname{tr}Q$ | covariance operator, its eigenvalues, its trace |
 | $H_\mu=Q^{1/2}(H)$ | Cameron–Martin space with inverse-covariance inner product |
 | $W_t=\sum_k\beta_ke_k$ | cylindrical Wiener process (does not converge in $H$) |
 | $\mathbb{W}$, $x$ | Wiener measure on $C[0,1]$ and the canonical path |

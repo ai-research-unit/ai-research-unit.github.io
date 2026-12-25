@@ -127,11 +127,11 @@ $$
 | norm | algebra value | matrix formula | value ring | definite |
 | --- | --- | --- | --- | --- |
 | plain $P$ | $Q_t^2-B^2$ | $\tfrac142\,\mathrm{Sc}(M^2)$ | $\mathbb{C}$ | no |
-| quaternionic $N$ | $Q_t^2+B^2$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ | $\mathbb{C}$ | no |
+| quaternionic $N$ | $Q_t^2+B^2$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M)$ | $\mathbb{C}$ | no |
 | Hermitian $H$ | $\sum_{\imath}\lvert Q_{\imath}\rvert^2$ | $\tfrac142\,\mathrm{Sc}(M^{\dagger}M)$ | $\mathbb{R}$ | yes |
-| Krein $K$ | $\lvert Q_t\rvert^2-\sum_{\imath\in\{x,y,z\}}\lvert Q_{\imath}\rvert^2$ | $\tfrac14\operatorname{Tr}(M^{\mathsf T}M^{\dagger})$ | $\mathbb{R}$ | no |
+| Krein $K$ | $\lvert Q_t\rvert^2-\sum_{\imath\in\{x,y,z\}}\lvert Q_{\imath}\rvert^2$ | $\tfrac14\operatorname{tr}(M^{\mathsf T}M^{\dagger})$ | $\mathbb{R}$ | no |
 
-**The second and the fourth rows use the transpose identity,** $M^{\mathsf T}=M^{\natural}$, and that identity is a property of this basis. In another frame the words have to be written with the conjugation, and $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ is then none of the four norms.
+**The second and the fourth rows use the transpose identity,** $M^{\mathsf T}=M^{\natural}$, and that identity is a property of this basis. In another frame the words have to be written with the conjugation, and $\tfrac14\operatorname{tr}(M^{\mathsf T}M)$ is then none of the four norms.
 
 ### The Six Subspaces
 
@@ -140,7 +140,7 @@ $$
 | subspace | condition on $\tilde Q$ | condition on $M$ | real dim. |
 | --- | --- | --- | --- |
 | $\mathbb{B}_{C}$ | $\tilde Q^{\natural}=\tilde Q$ | $M=\alpha\mathrm I_4$ | $2$ |
-| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{Tr}M=0$, equivalently $M^{\mathsf T}=-M$ | $6$ |
+| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{tr}M=0$, equivalently $M^{\mathsf T}=-M$ | $6$ |
 | $\mathbb{B}_{H}$ | $\overline{\tilde Q}=\tilde Q$ | $M=\overline M$ | $4$ |
 | $\mathbb{B}_{iH}$ | $\overline{\tilde Q}=-\tilde Q$ | $M=-\overline M$ | $4$ |
 | $\mathbb{B}_{\Psi}$ | $\tilde Q^{*}=\tilde Q$ | $M=M^{\dagger}$ | $4$ |

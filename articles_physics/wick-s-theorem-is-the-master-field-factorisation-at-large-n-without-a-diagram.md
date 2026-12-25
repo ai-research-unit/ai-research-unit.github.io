@@ -197,7 +197,7 @@ strong sector rather than merely degenerate.
 1. The pairings. Four points have three pairings, and Wick's theorem gives exactly three terms.
 2. The connected part. The fourth cumulant of a Gaussian is zero, so the connected four-point function vanishes
    identically.
-3. The free energy. In the vacuum-energy convention $F=N_cF_1$ with $F_1=\tfrac12\mathrm{Tr}\ln G^{-1}$; at
+3. The free energy. In the vacuum-energy convention $F=N_cF_1$ with $F_1=\tfrac12\mathrm{tr}\ln G^{-1}$; at
    $N_c=3$, $F=3F_1$.
 4. The strong sector's correction. A non-planar diagram weighs $1/N^{2}=0.111$ relative to the planar one; here the
    coefficient is $0$.

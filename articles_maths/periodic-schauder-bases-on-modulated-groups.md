@@ -109,7 +109,7 @@ $$
 
 **Theorem (the trace formula).** For $f\in S_E(\mathbb{R}_{>0})$ the operator $A(f)$ is nuclear on $L^2(X_\gamma,\mu)$, and
 $$
-\boxed{\;\operatorname{Tr}A(f)=\sum_{m\in\mathbb{Z}}M(f)(z_m)=L\sum_{k\in\mathbb{Z}}f(\gamma^{k})\;}
+\boxed{\;\operatorname{tr}A(f)=\sum_{m\in\mathbb{Z}}M(f)(z_m)=L\sum_{k\in\mathbb{Z}}f(\gamma^{k})\;}
 $$
 
 **Proof.** Nuclearity: the eigenvalues are $M(f)(z_m)$, and $M(f)$ restricted to the imaginary axis is the Fourier transform of the Schwartz function $\tilde f$, hence Schwartz; so $\sum_m\lvert M(f)(z_m)\rvert<\infty$ and the operator is trace class, hence nuclear. The trace: The basis $\{e_m/\sqrt{L}\}$ is orthonormal, and $A(f)$ is diagonal in it with eigenvalues $M(f)(z_m)$; for a trace-class operator the trace is the sum of the diagonal matrix elements in any orthonormal basis, and the diagonal matrix element in the normalised basis is $M(f)(z_m)$. This gives the first equality. For the second, put $\tilde f(u)=f(e^{u})$, so that $M(f)(2\pi im/L)=\int\tilde f(u)e^{2\pi imu/L}du=\hat{\tilde f}(-m/L)$ with $\hat{}$ the Fourier transform $\hat h(\xi)=\int h(u)e^{-2\pi i\xi u}du$. Poisson summation on the lattice $L\mathbb{Z}$ gives
@@ -120,7 +120,7 @@ which is the second equality.
 
 **Remark (the normalisation of the manuscript).** The manuscript writes the second sum without the factor $L$ because its coefficient functionals carry $1/L$: with $\delta_{z_m}$ as in §*The Exponential System*, the trace is $\sum_m\langle A(f)e_m,\delta_{z_m}\rangle=\sum_m M(f)(z_m)$ and the Poisson sum is quoted as $\sum_k f(\gamma^{k})$ after the same normalisation is absorbed into $M$. With the measure $dt/t$ and the unnormalised Mellin transform the factor is $\log\gamma$, and it is not removable: the total mass of the quotient is $\log\gamma$.
 
-**Corollary (the vanishing).** If the support of $f$ is strictly contained in $(1,\gamma)$, then $\operatorname{Tr}A(f)=0$.
+**Corollary (the vanishing).** If the support of $f$ is strictly contained in $(1,\gamma)$, then $\operatorname{tr}A(f)=0$.
 
 **Proof.** The geometric side is $L\sum_k f(\gamma^{k})$; the only lattice point in the open interval $(1,\gamma)$ is none, since $\gamma^{0}=1$ and $\gamma^{\pm1}$ are the endpoints, so every term vanishes.
 

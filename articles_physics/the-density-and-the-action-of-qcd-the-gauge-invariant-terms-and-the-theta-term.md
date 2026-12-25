@@ -57,7 +57,7 @@ a consequence rather than a postulate.
 **The curvature square.** $-\tfrac14\sum G G$. Expanding it produces three kinds of term: quadratic in $G$ with two
 derivatives (the gluon propagator's inverse), cubic with one derivative (the three-gluon vertex), and quartic with no
 derivative (the four-gluon vertex). The coefficient $-\tfrac14$ is the normalisation that makes the quadratic part
-canonical once $T_a$ is normalised by $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$.
+canonical once $T_a$ is normalised by $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$.
 
 **The quark kinetic term.** $\sum_f\bar q_f(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath})q_f$, one per
 flavour, with $D$ in the triplet. Expanding $D$ gives the free Dirac term plus the quark–gluon vertex; there is no
@@ -173,20 +173,20 @@ The factor $-\tfrac14$ looks like the electromagnetic one and is not quite: in t
 generators supplies a second factor of one half, and getting the two halves right is the difference between a
 canonical kinetic term and one off by two.
 
-**The convention.** $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ with $T_a=\digamma_{\mathrm{gmn},a}/2$ and
+**The convention.** $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$ with $T_a=\digamma_{\mathrm{gmn},a}/2$ and
 $\digamma_{\mathrm{gmn},a}$ the eight Gell-Mann matrices. This is the fundamental-representation normalisation $T_R=\tfrac12$
 and it is a convention: a rescaling $T_a\mapsto\lambda T_a$ would move the normalisation into $g_s$.
 
 **Where the factor enters.** With $\mathcal G_{\imath}=g_sG_{a,\imath}T_a$,
-$\mathrm{Tr}(\mathcal G_{\imath}\mathcal G_{\jmath})=\tfrac12g_s^2\sum_aG_{a,\imath}G_{a,\jmath}$, so
-$-\tfrac12\mathrm{Tr}(G_{\imath\jmath}G_{\imath\jmath})=-\tfrac14g_s^2\sum_aG_{a,\imath\jmath}G_{a,\imath\jmath}$ if
+$\mathrm{tr}(\mathcal G_{\imath}\mathcal G_{\jmath})=\tfrac12g_s^2\sum_aG_{a,\imath}G_{a,\jmath}$, so
+$-\tfrac12\mathrm{tr}(G_{\imath\jmath}G_{\imath\jmath})=-\tfrac14g_s^2\sum_aG_{a,\imath\jmath}G_{a,\imath\jmath}$ if
 the curvature is written with $\mathcal G$. Writing the density in terms of $G_{a,\imath}$ with the coupling extracted
 therefore requires the $-\tfrac14$ and the $1/g_s^2$ to cancel, which is why the article's display has $-\tfrac14$ and
 no visible $g_s$ in the kinetic term. Both conventions are in use in the literature, and a reader comparing two texts
 should compare the vertex coefficients, which are convention-independent once $g_s$ is defined.
 
 **Why the normalisation matters for the theta term.** The topological density is normalised by the same trace:
-$\int\sum_aG\tilde G=4\int\mathrm{Tr}(G\wedge G)=32\pi^2\varkappa$. A different $T_R$ would change the $32\pi^2$, and
+$\int\sum_aG\tilde G=4\int\mathrm{tr}(G\wedge G)=32\pi^2\varkappa$. A different $T_R$ would change the $32\pi^2$, and
 with it the periodicity of the angle. The angle's period $2\pi$ is therefore a statement about the trace normalisation
 as much as about the topology, and the two cannot be adjusted independently.
 
@@ -317,7 +317,7 @@ irrelevant at this order.
 two structure constants contracted in one of three ways, of which two are independent after the Jacobi identity. The
 Feynman-rules article prints both, and the count of independent colour structures is two.
 
-**The trace check.** $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ gives $C_F=\tfrac43$ at $N_c=3$;
+**The trace check.** $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$ gives $C_F=\tfrac43$ at $N_c=3$;
 $f_{acd}f_{bcd}=C_A\delta_{ab}$ gives $C_A=3$; the ratio is $\tfrac94$. All three appear again in the one-loop
 article, and the ratio's value is the reason antiscreening wins.
 

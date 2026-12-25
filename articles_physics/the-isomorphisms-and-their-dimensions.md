@@ -112,10 +112,10 @@ The form $N$ is **complex**. On the element $e_t+i\vec e_x$ it takes the value $
 ### The Subspace
 
 $$
-\mathfrak{sl}(2,\mathbb{C})=\{\tilde X\in\mathbb{B}:\operatorname{Tr}\mathsf{M}_2(\tilde X)=0\}.
+\mathfrak{sl}(2,\mathbb{C})=\{\tilde X\in\mathbb{B}:\operatorname{tr}\mathsf{M}_2(\tilde X)=0\}.
 $$
 
-Since $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t$, the traceless part is the set of elements with vanishing scalar part, that is the pure biquaternions. As a complex vector space it is spanned by $\vec e_x,\vec e_y,\vec e_z$, so
+Since $\operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t$, the traceless part is the set of elements with vanishing scalar part, that is the pure biquaternions. As a complex vector space it is spanned by $\vec e_x,\vec e_y,\vec e_z$, so
 
 $$
 \dim_{\mathbb{C}}\mathfrak{sl}(2,\mathbb{C})=3,\qquad \dim_{\mathbb{R}}\mathfrak{sl}(2,\mathbb{C})=6 .

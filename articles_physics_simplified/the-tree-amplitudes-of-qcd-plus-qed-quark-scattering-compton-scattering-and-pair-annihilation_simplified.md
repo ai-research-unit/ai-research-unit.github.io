@@ -35,7 +35,7 @@ For $g q\to g q$, the two diagrams carry $(T_{a}T_{b})_{ij}$ and $(T_{b}T_{a})_{
 - $e_{+}e_{-}\to\mu_{+}\mu_{-}$: photon $s$-channel only, $\overline{|\mathcal M|^2}=2e^4(t^2+u^2)/s^2$; no gluon channel because leptons are colour singlets.
 
 ### 4. Order counting and trace checks
-Orders: $q\bar q\to\gamma$ ($e$), $\to g$ ($g_s$), $\to g\gamma$ ($g_se$), $\to\gamma\gamma$ ($e^2$), $\to gg$ ($g_s^2$); $e_{+}e_{-}\to\mu_{+}\mu_{-}$ ($e^2$); Compton ($e^2$). Key traces: $\mathrm{Tr}(T_{a})=0$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $\sum_\psi N_cQ_\psi^2=8$.
+Orders: $q\bar q\to\gamma$ ($e$), $\to g$ ($g_s$), $\to g\gamma$ ($g_se$), $\to\gamma\gamma$ ($e^2$), $\to gg$ ($g_s^2$); $e_{+}e_{-}\to\mu_{+}\mu_{-}$ ($e^2$); Compton ($e^2$). Key traces: $\mathrm{tr}(T_{a})=0$, $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $\sum_\psi N_cQ_\psi^2=8$.
 
 ### 5. Absence checks
 No photon self-vertex, no mixed photon–gluon vertex, no $W/Z$, no scalar exchange, no CKM factor, no neutrino leg.
@@ -45,7 +45,7 @@ No photon self-vertex, no mixed photon–gluon vertex, no $W/Z$, no scalar excha
 - Quark scattering receives both gluon exchange with colour factor $T_{a}T_{a}$ and photon exchange with charge factor $Q_fQ_{f'}$.
 - Compton scattering is the gauge-invariant sum of two photon attachments to the fermion line and scales as $e^2Q_f^2$.
 - Colour-singlet and octet channels are separated by the Fierz identity for $T_{a,ij}T_{a,kl}$.
-- Pair annihilation into two photons has no gluon exchange; annihilation into two gluons has colour factor $\mathrm{Tr}(T_{a}T_{b})$ and no photon exchange.
+- Pair annihilation into two photons has no gluon exchange; annihilation into two gluons has colour factor $\mathrm{tr}(T_{a}T_{b})$ and no photon exchange.
 - Mixed final states with one photon and one gluon carry the product of an electric charge and a colour generator.
 
 ### Why this article is longer than a bare definition

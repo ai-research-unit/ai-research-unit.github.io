@@ -88,22 +88,22 @@ The two families are contrasted in the following table.
 
 ## The Topological Charge and Its Density
 
-The charge that classifies an instanton is the integral of a four-form built from the field strength. In the non-abelian case, with $F=d\mathcal{A}+i\kappa\,\mathcal{A}\wedge\mathcal{A}$ the curvature of the parent article and $\mathrm{Tr}$ the matrix trace on the group factor,
+The charge that classifies an instanton is the integral of a four-form built from the field strength. In the non-abelian case, with $F=d\mathcal{A}+i\kappa\,\mathcal{A}\wedge\mathcal{A}$ the curvature of the parent article and $\mathrm{tr}$ the matrix trace on the group factor,
 
 $$
-\boxed{\;Ϙ \;=\; \frac{1}{8\pi^2}\int_{\mathbb R^4}\mathrm{Tr}\!\left(F\wedge F\right)
-\;=\; \frac{1}{8\pi^2}\int_{\mathbb R^4} d^4r\;\frac{1}{4}\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\,\mathrm{Tr}\!\left(F_{\imath\jmath}F_{\rho\sigma}\right),
+\boxed{\;Ϙ \;=\; \frac{1}{8\pi^2}\int_{\mathbb R^4}\mathrm{tr}\!\left(F\wedge F\right)
+\;=\; \frac{1}{8\pi^2}\int_{\mathbb R^4} d^4r\;\frac{1}{4}\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\,\mathrm{tr}\!\left(F_{\imath\jmath}F_{\rho\sigma}\right),
 \qquad Ϙ\in\mathbb Z\;},
 $$
 
 for configurations of finite action. The density is
 
 $$
-q_{\mathrm{top}}(x)= \frac{1}{4}\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\,\mathrm{Tr}\!\left(F_{\imath\jmath}F_{\rho\sigma}\right)
-= \frac{1}{2}\,\mathrm{Tr}\!\left(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\right),
+q_{\mathrm{top}}(x)= \frac{1}{4}\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\,\mathrm{tr}\!\left(F_{\imath\jmath}F_{\rho\sigma}\right)
+= \frac{1}{2}\,\mathrm{tr}\!\left(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\right),
 $$
 
-using the definition of the star. The trace here is the **matrix trace** on the $\mathrm{SU}(2)$ factor, the one the parent article uses for the invariant density $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$; it is *not* the informational reduction $2\,\mathrm{S}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable, not two algebra elements. The integer character of $Ϙ$ is the statement that $\pi_3(SU(2))=\mathbb Z$: a finite-action connection on $\mathbb R^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map. The same invariant is the one the Skyrme model uses: the baryon number of *The Skyrme Model and the Topological Baryon in Biquaternionic Form* is the degree of a map into the unit real quaternions $\mathbb{H}^1_{\mathbb{B}}\cong S^3$, so the instanton winding and the baryon winding are the same $\pi_3$ of the same group, read on two different fields. The density is a total derivative, as the next section shows, so $Ϙ$ is unchanged by any continuous deformation of the connection that keeps the boundary data fixed; this is the content of the next section.
+using the definition of the star. The trace here is the **matrix trace** on the $\mathrm{SU}(2)$ factor, the one the parent article uses for the invariant density $-\tfrac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$; it is *not* the informational reduction $2\,\mathrm{S}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable, not two algebra elements. The integer character of $Ϙ$ is the statement that $\pi_3(SU(2))=\mathbb Z$: a finite-action connection on $\mathbb R^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map. The same invariant is the one the Skyrme model uses: the baryon number of *The Skyrme Model and the Topological Baryon in Biquaternionic Form* is the degree of a map into the unit real quaternions $\mathbb{H}^1_{\mathbb{B}}\cong S^3$, so the instanton winding and the baryon winding are the same $\pi_3$ of the same group, read on two different fields. The density is a total derivative, as the next section shows, so $Ϙ$ is unchanged by any continuous deformation of the connection that keeps the boundary data fixed; this is the content of the next section.
 
 In the abelian case the same object collapses to the framework's second invariant. With the field-strength biquaternion $\tilde{F}=i\vec E-\vec B$ and its components, the density is
 
@@ -121,7 +121,7 @@ $$
 
 which was recomputed symbolically from the component matrix of the field-strength article in both cases. Thus in the Maxwell sector the topological density *is* a function of the framework's invariant $I_2$ alone; no new invariant is required. That is the affirmative half of the answer to the parent's question, and it is developed in Section *Do the Framework's Invariants Supply the Density?*. The non-abelian density, by contrast, is not a function of $I_2$; it requires the matrix trace and has no biquaternion-norm expression, which is the gap of that section.
 
-The parity of the density is worth recording. The quantity $\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})$ is a pseudoscalar under the Lorentz group, and in the abelian case it is proportional to $I_2=\vec E\cdot\vec B$, which the field-strength article identifies as the pseudoscalar invariant (parity-even $I_1$, parity-odd $I_2$). The topological charge is therefore an integral of a pseudoscalar density; under a parity transformation it changes sign, so it labels an orientation as well as a bundle. This is the standard statement that instantons carry a handedness, and it is the reason the self-dual and anti-self-dual sectors have charges $+1$ and $-1$.
+The parity of the density is worth recording. The quantity $\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\mathrm{tr}(F_{\imath\jmath}F_{\rho\sigma})$ is a pseudoscalar under the Lorentz group, and in the abelian case it is proportional to $I_2=\vec E\cdot\vec B$, which the field-strength article identifies as the pseudoscalar invariant (parity-even $I_1$, parity-odd $I_2$). The topological charge is therefore an integral of a pseudoscalar density; under a parity transformation it changes sign, so it labels an orientation as well as a bundle. This is the standard statement that instantons carry a handedness, and it is the reason the self-dual and anti-self-dual sectors have charges $+1$ and $-1$.
 
 ## The Density Is a Total Derivative
 
@@ -144,9 +144,9 @@ as an identity in the derivatives of $A_{\imath}$, with every second derivative 
 The non-abelian identity is the same statement one integration by parts further along. With $F=d\mathcal{A}+i\kappa\,\mathcal{A}\wedge\mathcal{A}$,
 
 $$
-\mathrm{Tr}\!\left(F\wedge F\right)=d\,\Omega_{\mathrm{CS}},
+\mathrm{tr}\!\left(F\wedge F\right)=d\,\Omega_{\mathrm{CS}},
 \qquad
-\Omega_{\mathrm{CS}}=\mathrm{Tr}\!\left(\mathcal{A}\wedge d\mathcal{A}+\tfrac{2}{3}\,i\kappa\,\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A}\right),
+\Omega_{\mathrm{CS}}=\mathrm{tr}\!\left(\mathcal{A}\wedge d\mathcal{A}+\tfrac{2}{3}\,i\kappa\,\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A}\right),
 $$
 
 the Chern–Simons three-form, so the topological charge is a surface integral,
@@ -160,7 +160,7 @@ and the boundary is the three-sphere at infinity. The total-derivative property 
 Two consequences deserve to be stated because they are the traps of the subject.
 
 - **No abelian instanton on $\mathbb R^4$.** For a smooth abelian field of finite action, $A_{\imath}$ falls off at infinity and $J_{\mathrm{CS},\imath}$ falls off faster, so the surface term at infinity vanishes and $Ϙ=0$ for every such field. Equivalently, the density integrates to zero on $\mathbb R^4$ (or on its one-point compactification $S^4$, where $H^2(S^4;\mathbb Z)=0$). A nonzero abelian charge requires a nontrivial line bundle, which a four-sphere does not admit; it can occur only on a manifold with nonzero second cohomology, such as $\mathbb{CP}^2$, where the field is not a single globally defined connection. On the framework's flat background, therefore, the Maxwell sector has **no instanton**. Instantons are intrinsically non-abelian, and in this framework they live in the $\mathfrak{su}(2)=\mathrm{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi}$ factor, not in the $\mathfrak u(1)$ scalar sector.
-- **The charge is metric independent.** The density $\mathrm{Tr}(F\wedge F)$ is built from the field strength and the totally antisymmetric symbol alone; no metric enters. The action $\int\mathrm{Tr}(F\wedge\star F)$, by contrast, uses the star and hence the metric. The charge is therefore the same on any conformally related metric, which is one way to see why the instanton problem is conformally invariant and why the moduli of instantons on $\mathbb R^4$ and on $S^4$ coincide.
+- **The charge is metric independent.** The density $\mathrm{tr}(F\wedge F)$ is built from the field strength and the totally antisymmetric symbol alone; no metric enters. The action $\int\mathrm{tr}(F\wedge\star F)$, by contrast, uses the star and hence the metric. The charge is therefore the same on any conformally related metric, which is one way to see why the instanton problem is conformally invariant and why the moduli of instantons on $\mathbb R^4$ and on $S^4$ coincide.
 
 ## Self-Duality in the Euclidean Case
 
@@ -188,7 +188,7 @@ $$
 
 so every self-dual finite-action field is automatically a source-free solution of the second-order equation. The non-abelian statement is the same with $\partial/\partial R_{\imath}$ replaced by the covariant derivative $D_{\imath}=\partial/\partial R_{\imath}+i\kappa[\mathcal{A}_{\imath},\;\cdot\;]$: the Bianchi identity is $D_{[\imath}F_{\jmath\rho]}=0$, equivalently $\sum_{\imath} D_{\imath}\star F_{\imath\jmath}=0$, and self-duality turns it into the Yang–Mills equation $\sum_{\imath} D_{\imath} F_{\imath\jmath}=0$. The economy is exact: a second-order equation has been replaced by a first-order one, and every solution of the first-order equation is a solution of the second-order one. The converse is false — not every solution is self-dual — so self-duality selects a distinguished subclass, the one that is also a minimiser, as the next paragraph shows.
 
-**Self-duality saturates the Bogomolny bound.** The pointwise identity $|F\mp\star F|^2=2\,\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})\mp2\,\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$ was verified symbolically on a generic Euclidean field strength, both signs; the left side is a sum of squares, so its integral is non-negative, and that integral is the completing-the-square argument. With $\int\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})=16\pi^2|Ϙ|$ and the Euclidean action $S=\frac{1}{2g^2}\int\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ of the non-abelian sector (Hermitian generators, $2\,\mathrm{S}(T_aT_b)=\tfrac12\delta_{ab}$),
+**Self-duality saturates the Bogomolny bound.** The pointwise identity $|F\mp\star F|^2=2\,\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})\mp2\,\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$ was verified symbolically on a generic Euclidean field strength, both signs; the left side is a sum of squares, so its integral is non-negative, and that integral is the completing-the-square argument. With $\int\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})=16\pi^2|Ϙ|$ and the Euclidean action $S=\frac{1}{2g^2}\int\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ of the non-abelian sector (Hermitian generators, $2\,\mathrm{S}(T_aT_b)=\tfrac12\delta_{ab}$),
 
 $$
 \boxed{\;S\;\ge\;\frac{8\pi^2}{g^2}\,|Ϙ|\;},
@@ -222,14 +222,14 @@ $$
 
 both recomputed from the component convention of the field-strength article. So the imaginary part of the biquaternion norm, which is $I_2$, *is* the Pontryagin density up to the stated constant. The framework does not need a new invariant to write the abelian topological charge; it already has the density, and the charge is its integral. This is a genuine affirmative finding: in the Maxwell sector the topological density is not foreign to the framework's invariant theory but is one of its two invariants.
 
-**The non-abelian case: no, and the reason is a rank-two limitation.** The non-abelian density is $\mathrm{Tr}(F\wedge F)$, and it needs two things that the abelian density does not: the **wedge** of two algebra-valued two-forms, and the **matrix trace** over the algebra. The wedge is available — the parent packs the components into the single biquaternion $\mathcal{F}=\tfrac12\sum_{\imath,\jmath} F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ — but the trace is not, and the biquaternion norm that produces $I_1$ and $I_2$ is the wrong bilinear for it. The biquaternion norm is a **rank-two bilinear of a single algebra element**: it pairs $\tilde{F}$ with $\tilde{F}^{\natural}$ through the quaternion product and produces one scalar, using its one algebra slot. The non-abelian density pairs *two* algebra-valued objects in a matrix trace, and the biquaternion norm has no second slot in which to do that. The point is not a matter of notation; it is visible in the transformation law. Under a local transformation with $\tilde U\in SU(2)$ the components transform as $F_{\imath\jmath}\mapsto \tilde UF_{\imath\jmath}\tilde U^{-1}$, which does *not* extend to a conjugation of $\mathcal{F}$, because $\tilde U^{-1}$ does not commute with the basis elements $\bar{e}_{\imath} e_{\jmath}$:
+**The non-abelian case: no, and the reason is a rank-two limitation.** The non-abelian density is $\mathrm{tr}(F\wedge F)$, and it needs two things that the abelian density does not: the **wedge** of two algebra-valued two-forms, and the **matrix trace** over the algebra. The wedge is available — the parent packs the components into the single biquaternion $\mathcal{F}=\tfrac12\sum_{\imath,\jmath} F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ — but the trace is not, and the biquaternion norm that produces $I_1$ and $I_2$ is the wrong bilinear for it. The biquaternion norm is a **rank-two bilinear of a single algebra element**: it pairs $\tilde{F}$ with $\tilde{F}^{\natural}$ through the quaternion product and produces one scalar, using its one algebra slot. The non-abelian density pairs *two* algebra-valued objects in a matrix trace, and the biquaternion norm has no second slot in which to do that. The point is not a matter of notation; it is visible in the transformation law. Under a local transformation with $\tilde U\in SU(2)$ the components transform as $F_{\imath\jmath}\mapsto \tilde UF_{\imath\jmath}\tilde U^{-1}$, which does *not* extend to a conjugation of $\mathcal{F}$, because $\tilde U^{-1}$ does not commute with the basis elements $\bar{e}_{\imath} e_{\jmath}$:
 
 $$
 \mathcal{F}\;\longmapsto\;\mathcal{F}_2=\tfrac12\sum_{\imath\jmath}\left(\tilde UF_{\imath\jmath}\tilde U^{-1}\right)\bar{e}_{\imath} e_{\jmath}
 \;\neq\;\tilde U\,\mathcal{F}\,\tilde U^{-1}.
 $$
 
-Consequently the biquaternion norm of the representative is not invariant. This was checked numerically on a random $\mathrm{SU}(2)$-valued two-form and a random $SU(2)$ element: $\langle \mathcal{F}\rangle_{\natural}$ changed from $17.1838$ to $17.3970$ in the sample (an exact symbolic evaluation on a rational configuration gave the same non-invariance, with the transformed value a nontrivial trigonometric expression), while the matrix-trace density $\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$ was invariant to machine precision, $-24.6702$ before and after. The invariant content of the non-abelian representative is therefore the matrix trace, exactly as the parent article says for $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$, and the biquaternion norm does not supply it.
+Consequently the biquaternion norm of the representative is not invariant. This was checked numerically on a random $\mathrm{SU}(2)$-valued two-form and a random $SU(2)$ element: $\langle \mathcal{F}\rangle_{\natural}$ changed from $17.1838$ to $17.3970$ in the sample (an exact symbolic evaluation on a rational configuration gave the same non-invariance, with the transformed value a nontrivial trigonometric expression), while the matrix-trace density $\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$ was invariant to machine precision, $-24.6702$ before and after. The invariant content of the non-abelian representative is therefore the matrix trace, exactly as the parent article says for $-\tfrac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$, and the biquaternion norm does not supply it.
 
 This is the point at which the framework's established **rank-two limitation** meets the topological density. The series has already recorded, in the electromagnetic energy–momentum tensor, that a single biquaternion cannot carry a rank-two tensor — the object whose components are $T_{\imath\jmath}$ needs a bilinear of two field strengths, $\tfrac12\mathrm{S}(\tilde{F}\mathcal{E}_{\imath}\tilde{F}^{*}\mathcal{E}_{\jmath})$, and the algebra supplies that pairing only through an explicit second field-strength factor. The same limitation appears here in the algebra direction: the topological density needs a bilinear carrying a second algebra index that the biquaternion norm does not have. A biquaternion's quadratic invariant is rank-two and single-slot; the non-abelian topological density is rank-two in spacetime and traced over a *second* algebra factor. **The framework's invariants supply the abelian topological density and do not supply the non-abelian one.** This is left as a gap rather than closed by forcing a construction: the density can be written in components, with the matrix trace, and the total-derivative identity of the previous section holds for it, but it is not an object of the biquaternion-norm invariant calculus, and no biquaternion-norm expression for it was found.
 
@@ -247,7 +247,7 @@ $$
 2\,\mathrm{S}(T_aT_b)=-\tfrac12\delta_{ab},
 $$
 
-the second following from $\vec e_a=-i\sigma_a$ and $\mathrm{Tr}(\sigma_a\sigma_b)=2\delta_{ab}$. Write the connection and curvature as
+the second following from $\vec e_a=-i\sigma_a$ and $\mathrm{tr}(\sigma_a\sigma_b)=2\delta_{ab}$. Write the connection and curvature as
 
 $$
 \mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} T_a,
@@ -273,7 +273,7 @@ The configuration was checked by substitution, not quoted. At a generic point $x
 
 The residual in the self-duality check is at the level of the arithmetic, and the residual in the equation-of-motion check is the expected finite-difference error; the solution is genuine. The equation-of-motion check is a guard against sign and factor slips in the transcription; the structural reason it must hold is the previous section's argument — self-duality plus the Bianchi identity — which is the real content.
 
-The charge, the action and the moduli are those of the standard solution. The self-dual configuration has $|Ϙ|=1$ (the sign is the orientation of the self-dual half and depends on the sign convention for the generators and for $\epsilon$: with Hermitian generators and $Ϙ=(1/8\pi^2)\int\mathrm{Tr}(F\wedge F)$, the self-dual representative has $Ϙ=+1$), and by the saturated bound its action is
+The charge, the action and the moduli are those of the standard solution. The self-dual configuration has $|Ϙ|=1$ (the sign is the orientation of the self-dual half and depends on the sign convention for the generators and for $\epsilon$: with Hermitian generators and $Ϙ=(1/8\pi^2)\int\mathrm{tr}(F\wedge F)$, the self-dual representative has $Ϙ=+1$), and by the saturated bound its action is
 
 $$
 \boxed{\;S=\frac{8\pi^2}{g^2}\;},
@@ -340,7 +340,7 @@ This is a gap in the framework's field content, not a defect in its algebra. The
 This article has treated the localised finite-energy solutions of the biquaternion framework in the two settings in which they occur, and has kept the settings apart.
 
 - **Instantons are Euclidean.** The Hodge star on two-forms has $\star^2=+1$ in the Euclidean case and $\star^2=-1$ in the Lorentzian one; consequently $F=\star F$ has nonzero real solutions only in the Euclidean case, and a real self-dual Lorentzian field is the zero field. The framework's Wick rotation, the identification $\mathbb{B}_{\Phi}\leftrightarrow\mathbb{B}_{H}$, is the passage between the two stars, and the explicit factor $i$ of the $i r'_t$ convention is the Lorentzian structure that the Euclidean solution does not carry.
-- **The topological charge is an integral of a total derivative.** The density is $q_{\mathrm{top}}=\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$, and in the abelian case it equals $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural}$ with $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$; this was verified symbolically, in both the flat Euclidean and the $i r'_t$ conventions, with the second derivatives cancelling. In the non-abelian case $F\wedge F=d\Omega_{\mathrm{CS}}$. The primitive is what makes the charge topological: it is fixed by the boundary winding and is insensitive to the local shape.
+- **The topological charge is an integral of a total derivative.** The density is $q_{\mathrm{top}}=\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\mathrm{tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$, and in the abelian case it equals $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural}$ with $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$; this was verified symbolically, in both the flat Euclidean and the $i r'_t$ conventions, with the second derivatives cancelling. In the non-abelian case $F\wedge F=d\Omega_{\mathrm{CS}}$. The primitive is what makes the charge topological: it is fixed by the boundary winding and is insensitive to the local shape.
 - **The framework's invariants supply the abelian density.** $\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4iI_2$ (Lorentzian) and $=4I_2$ (Euclidean) were recomputed; the imaginary part of the biquaternion norm, $I_2=\vec E\cdot\vec B$, *is* the abelian topological density. In the non-abelian case the density needs the matrix trace, and the rank-two, single-slot biquaternion norm of the biquaternion representative is not invariant under $F_{\imath\jmath}\mapsto \tilde UF_{\imath\jmath}\tilde U^{-1}$; this was checked numerically. That the framework's invariant apparatus does not produce the non-abelian topological density is recorded as a gap.
 - **There is no abelian instanton.** For finite-action abelian fields on $\mathbb R^4$ the charge is a vanishing surface term; instantons are intrinsically non-abelian, and in this framework they live in the $\mathfrak{su}(2)$ factor inside $\mathbb{B}_{\Phi}$.
 - **An explicit solution exists and was checked.** The $SU(2)$ BPST instanton in the framework's $\mathrm{SU}(2)$ satisfies $F=\pm\star F$ (residual at the arithmetic level) and $D_{\imath} F_{\imath\jmath}=0$ (to finite-difference accuracy). It saturates the Bogomolny bound $S\ge 8\pi^2|Ϙ|/g^2$ that self-duality establishes, and its charge is $|Ϙ|=1$.
@@ -369,11 +369,11 @@ This article has treated the localised finite-energy solutions of the biquaterni
 | $\mathcal{F}=\tfrac12\sum_{\imath,\jmath} F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ | Biquaternion representative of the non-abelian curvature |
 | $T_a=\tfrac12 \vec e_a$ | $\mathfrak{su}(2)$ generators, $[T_a,T_b]=\sum_c\epsilon_{abc}T_c$ |
 | $D_{\imath}$ | Covariant derivative |
-| $\mathrm{Tr}$ | Matrix trace on the group factor |
+| $\mathrm{tr}$ | Matrix trace on the group factor |
 | $\mathrm{S}$ | Scalar part of an element; the reading of a biquaternion product |
-| $q_{\mathrm{top}}=\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})$ | Topological density |
+| $q_{\mathrm{top}}=\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\mathrm{tr}(F_{\imath\jmath}F_{\rho\sigma})$ | Topological density |
 | $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$ | Abelian Chern–Simons current |
-| $\Omega_{\mathrm{CS}}$ | Chern–Simons three-form, $d\Omega_{\mathrm{CS}}=\mathrm{Tr}(F\wedge F)$ |
+| $\Omega_{\mathrm{CS}}$ | Chern–Simons three-form, $d\Omega_{\mathrm{CS}}=\mathrm{tr}(F\wedge F)$ |
 | $Ϙ$ | Topological (instanton) charge, $Ϙ\in\mathbb Z$ |
 | $Ϙ_m\propto\oint_{S^2}\vec B\cdot d\vec A$ | Magnetic (topological) charge |
 | $\epsilon_{\imath\jmath\rho\sigma}$ | Totally antisymmetric symbol, $\epsilon_{0123}=+1$ |

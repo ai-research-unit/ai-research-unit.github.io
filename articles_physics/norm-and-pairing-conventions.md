@@ -75,7 +75,7 @@ $$
 \langle\mathsf M\rangle_{*}^{1/2}=\bigl(\operatorname{tr}(\mathsf M^{*}\mathsf M)\bigr)^{1/2}.
 $$
 
-The two spellings differ by the normalisation of the scalar part, $\mathrm{Sc}=\tfrac12\operatorname{Tr}$ on the $2\times2$ image, so
+The two spellings differ by the normalisation of the scalar part, $\mathrm{Sc}=\tfrac12\operatorname{tr}$ on the $2\times2$ image, so
 
 $$
 \langle\mathsf M_2(\tilde Q)\rangle_{*}=2\langle\tilde Q\rangle_{*},\qquad \lVert\mathsf M_2(\tilde Q)\rVert=\sqrt2\,\lVert\tilde Q\rVert .
@@ -244,7 +244,7 @@ The word's parameter here is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$, a
 The trace is the trace of the $2\times2$ image and nothing else,
 
 $$
-\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\,\tilde Q=2Q_t.
+\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\,\tilde Q=2Q_t.
 $$
 
 The word *trace* is used for the matrix image and for nothing else in the series, and no element, operator, tensor or module is its carrier: an element is read in $\mathrm{Sc}$, a module in its pairing, and *traceless* on an element is written *scalar-free*. An operator is never called traceless, and no representing matrix is fixed for it; a rank-two tensor keeps the word, because its components form a matrix and the sentence names the tensor. The factor $2$ is forced by $\mathsf M_2(e_t)=I_2$ and cannot be divided out. It cancels in every ratio, and the Born weight is a ratio:
@@ -262,7 +262,7 @@ $$
 \det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-so an element is read in $\langle\cdot\rangle_{\natural}$ and not in $\det$, exactly as it is read in $\mathrm{Sc}$ and not in $\operatorname{Tr}$. The factor that the trace carries is absent here, because a product of eigenvalues needs no dimension count. The word *determinant* is used for an array: the metric, a Jacobian, a symbol matrix, a transfer matrix, a mass matrix, a fluctuation operator, and the functional determinant of a path integral. The condition $\langle\tilde Q\rangle_{\natural}=0$ is the zero-divisor cone, and the corpus names it as a norm condition.
+so an element is read in $\langle\cdot\rangle_{\natural}$ and not in $\det$, exactly as it is read in $\mathrm{Sc}$ and not in $\operatorname{tr}$. The factor that the trace carries is absent here, because a product of eigenvalues needs no dimension count. The word *determinant* is used for an array: the metric, a Jacobian, a symbol matrix, a transfer matrix, a mass matrix, a fluctuation operator, and the functional determinant of a path integral. The condition $\langle\tilde Q\rangle_{\natural}=0$ is the zero-divisor cone, and the corpus names it as a norm condition.
 
 **The pairing formula.** The ratio is called the *pairing formula* in the exercises and in the summaries: two elements in, one normalised number out, with the star on the second slot. It is the Born weight written as a pairing, and it carries no trace word, because neither slot is a matrix. Where a table says *pairing formula*, this ratio is meant.
 

@@ -34,7 +34,7 @@ the free layer has no interaction. It writes the partition function, the statist
 The partition function is the trace of the exponential of the Hamiltonian:
 
 $$
-Z=\mathrm{Tr}\,e^{-\beta H}.
+Z=\mathrm{tr}\,e^{-\beta H}.
 $$
 
 For a free gas the trace factorises over the modes:

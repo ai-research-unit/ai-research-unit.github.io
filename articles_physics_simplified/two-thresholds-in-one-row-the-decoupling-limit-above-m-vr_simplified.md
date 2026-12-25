@@ -69,7 +69,7 @@ If the trace freezes first, fifteen traceless scalars survive, charged in the ad
 
 ### 9. The endpoint is the density plus a tower
 
-Integrating out a scalar at tree level turns each exchange into a local vertex suppressed by $1/m^{2}$, and every induced term is dimension six: $(\bar\xi\xi)^{2}$, $(\bar\xi\xi)\mathrm{Tr}\,\Xi^{2}$, $(\partial\Xi)^{2}\mathrm{Tr}\,\Xi^{2}$, $\mathrm{Tr}\,\Xi^{6}$. The endpoint is therefore not the density with a row deleted but the density with a row deleted and an appendix added — and the appendix is not among the eleven rows.
+Integrating out a scalar at tree level turns each exchange into a local vertex suppressed by $1/m^{2}$, and every induced term is dimension six: $(\bar\xi\xi)^{2}$, $(\bar\xi\xi)\mathrm{tr}\,\Xi^{2}$, $(\partial\Xi)^{2}\mathrm{tr}\,\Xi^{2}$, $\mathrm{tr}\,\Xi^{6}$. The endpoint is therefore not the density with a row deleted but the density with a row deleted and an appendix added — and the appendix is not among the eleven rows.
 
 ### 10. The sequence changes the list, not just the numbers
 

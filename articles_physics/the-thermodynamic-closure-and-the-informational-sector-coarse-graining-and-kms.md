@@ -41,7 +41,7 @@ $$
 \tilde\rho_{\mathrm{loc}}
 =\frac{e^{-\beta\tilde H_{\mathrm{loc}}}}{Z_{\mathrm{loc}}},
 \qquad
-Z_{\mathrm{loc}}=\operatorname{Tr}e^{-\beta\tilde H_{\mathrm{loc}}}.
+Z_{\mathrm{loc}}=\operatorname{tr}e^{-\beta\tilde H_{\mathrm{loc}}}.
 $$
 
 The operator $\tilde H_{\mathrm{loc}}$ is the local Hamiltonian constructed from the fluid frame and the carrier; the coefficient $\beta$ is the inverse temperature.
@@ -66,8 +66,8 @@ with the analytic continuation in the complex time plane. The condition characte
 **The finite-dimensional shadow.** On a finite-dimensional factor the KMS condition is an identity for the Gibbs state $\tilde\rho_\beta=e^{-\beta\tilde H}/Z$. For any two operators $A,B$,
 
 $$
-\operatorname{Tr}\left(\tilde\rho_\beta A B(t)\right)
-=\operatorname{Tr}\left(\tilde\rho_\beta B(t-i\hbar\beta)A\right),
+\operatorname{tr}\left(\tilde\rho_\beta A B(t)\right)
+=\operatorname{tr}\left(\tilde\rho_\beta B(t-i\hbar\beta)A\right),
 $$
 
 which follows by cyclicity of the trace and the commutation of $e^{-\beta\tilde H}$ with the time translation. The finite-dimensional statement is exact, not a limit.

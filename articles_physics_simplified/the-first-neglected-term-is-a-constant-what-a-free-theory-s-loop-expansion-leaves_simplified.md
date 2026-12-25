@@ -28,7 +28,7 @@ The series is not asymptotic. It ends, for want of objects to add.
 The determinant's logarithm is
 
 $$
-\frac{1}{4\pi}\mathrm{Tr}\ln K=-\int\mathrm d^{4}x\;\mathcal E_{0},
+\frac{1}{4\pi}\mathrm{tr}\ln K=-\int\mathrm d^{4}x\;\mathcal E_{0},
 $$
 
 the zero-point energy density times the volume. In the display the one-loop term is a function of the field, because the loop's mass depends on the field. Here the masses are constants, so the trace is field independent and the term is a constant.

@@ -257,7 +257,7 @@ compactness is what makes the integral finite and what the continuum's gauge fix
 Jacobian. The ghost appears only when the continuum limit is taken, and its appearance is the statement that the
 gauge fixing is a continuum artefact.
 
-**The action.** The Wilson plaquette, $\beta\sum_{\square}\bigl(1-\tfrac1{N_c}\mathrm{Re}\,\mathrm{Tr}\,U_\square\bigr)$
+**The action.** The Wilson plaquette, $\beta\sum_{\square}\bigl(1-\tfrac1{N_c}\mathrm{Re}\,\mathrm{tr}\,U_\square\bigr)$
 with $\beta=2N_c/g_s^2$. Its expansion in $a$ reproduces the curvature square plus irrelevant terms, and the expansion's
 first correction is the smallest lattice artefact.
 

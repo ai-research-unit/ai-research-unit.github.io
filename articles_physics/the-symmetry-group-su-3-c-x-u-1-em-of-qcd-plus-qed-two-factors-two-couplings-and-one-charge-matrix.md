@@ -29,7 +29,7 @@ $$
 **Colour generators.** Eight Hermitian generators $T_{a}=\lambda_{a}/2$, $a=1,\dots,8$, satisfy
 $$
 [T_{a},T_{b}]=i f_{abc}T_{c},\qquad
-\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}.
+\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}.
 $$
 They act in the fundamental on the quark triplet, in the conjugate on the antiquark, in the adjoint on the gluon via the structure constants, and trivially on leptons and the photon. The Casimirs are
 $$
@@ -106,16 +106,16 @@ $$
 \partial_{\imath} j_{5,\imath}=\frac{g_s^2 N_f}{16\pi^2}\sum_a G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
 +\alpha_u/2\sum_\psi N_c Q_\psi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath},
 $$
-with the trace normalisation $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and $N_f=6$ coloured quark flavours. The colour coefficient is fixed by the same normalisation that fixes the coefficient of the theta term; the anomaly and $\theta_{\mathrm{QCD}}$ are two readings of one number. This surviving axial anomaly is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
+with the trace normalisation $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and $N_f=6$ coloured quark flavours. The colour coefficient is fixed by the same normalisation that fixes the coefficient of the theta term; the anomaly and $\theta_{\mathrm{QCD}}$ are two readings of one number. This surviving axial anomaly is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
 
 ## Trace Factorisation and the Biquaternion Language
 
 The trace conventions are inherited from the QCD parent:
 $$
-\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab},\qquad
+\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab},\qquad
 \sum_a T_{a,ij}T_{a,kl}=C_F\left(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl}\right).
 $$
-Because $Q$ is proportional to the identity in colour, a closed quark loop with both gluons and photons attached factorises into a colour trace $\mathrm{Tr}(T_{a_1}\cdots T_{a_m})$ and a charge factor $\prod Q_f$. Every mixed amplitude therefore has a colour factor equal to the pure QCD factor times a charge factor.
+Because $Q$ is proportional to the identity in colour, a closed quark loop with both gluons and photons attached factorises into a colour trace $\mathrm{tr}(T_{a_1}\cdots T_{a_m})$ and a charge factor $\prod Q_f$. Every mixed amplitude therefore has a colour factor equal to the pure QCD factor times a charge factor.
 
 In the biquaternion language the algebra carries the Lorentz/spinor structure, while the group acts on internal indices and commutes with the spacetime algebra. The $\mathrm{U}(1)_{\mathrm{em}}$ factor is the charge matrix $Q$, and the colour factor is the set of Gell-Mann matrices transcribed from the QCD parent (the algebra has no $\mathfrak{su}(3)$). The combined covariant derivative $D_{\imath}=\partial_{\imath}-ig_sT_{a}G_{a,\imath}-ieQA_{\imath}$ is the one that enters the retained Dirac kinetic term in [The Density and the Action of QCD+QED](the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html).
 
@@ -139,7 +139,7 @@ The group is the direct product $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em
 
 On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.
 
-Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$, and the theta term uses $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
+Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$, and the theta term uses $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
 
 Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.
 

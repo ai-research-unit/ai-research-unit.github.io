@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A local CPTP map on one factor of $\mathbb{B}\otimes\mathbb{B}$ leaves the other factor's marginal unchanged, $\operatorname{Tr}_A((\Phi_A\otimes I)(\tilde\rho_{AB}))=\tilde\rho_B$; this is the no-signalling condition and gives the no-communication theorem. It is marginal blindness of the partial trace, not the linearity obstruction of no-cloning.
+**Claim.** A local CPTP map on one factor of $\mathbb{B}\otimes\mathbb{B}$ leaves the other factor's marginal unchanged, $\operatorname{tr}_A((\Phi_A\otimes I)(\tilde\rho_{AB}))=\tilde\rho_B$; this is the no-signalling condition and gives the no-communication theorem. It is marginal blindness of the partial trace, not the linearity obstruction of no-cloning.
 
 **Symbols:** $\tilde\rho_{AB}$ state; $\Phi_A$ local CPTP; $\tilde\rho_A,\tilde\rho_B$ marginals; $\mathrm{Sc}_A$ partial scalar part.
 

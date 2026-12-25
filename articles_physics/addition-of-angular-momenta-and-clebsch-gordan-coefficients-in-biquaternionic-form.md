@@ -125,10 +125,10 @@ The coupled weight module vectors $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}$ are 
 For the spin factors the two-factor space is the algebra $\mathbb{B}\otimes\mathbb{B}$ itself. Its trace is the product of the factor traces,
 
 $$
-\mathrm{Tr}\bigl(\mathsf M_2(x)\otimes\mathsf M_2(y)\bigr)=\mathrm{Tr}_\mathbb{B}\mathsf M_2(x)\,\mathrm{Tr}_\mathbb{B}\mathsf M_2(y),\qquad \mathrm{Tr}_\mathbb{B}\mathsf M_2(e_t)=2,\quad \mathrm{Tr}_\mathbb{B}\mathsf M_2(\vec e_{\imath})=0 ,
+\mathrm{tr}\bigl(\mathsf M_2(x)\otimes\mathsf M_2(y)\bigr)=\mathrm{tr}_\mathbb{B}\mathsf M_2(x)\,\mathrm{tr}_\mathbb{B}\mathsf M_2(y),\qquad \mathrm{tr}_\mathbb{B}\mathsf M_2(e_t)=2,\quad \mathrm{tr}_\mathbb{B}\mathsf M_2(\vec e_{\imath})=0 ,
 $$
 
-so that $\mathrm{Tr}\bigl(\mathsf M_2(e_t)\otimes\mathsf M_2(e_t)\bigr)=4$. A product state is represented by the idempotent
+so that $\mathrm{tr}\bigl(\mathsf M_2(e_t)\otimes\mathsf M_2(e_t)\bigr)=4$. A product state is represented by the idempotent
 
 $$
 P_{\vec u_m}\otimes P_{\vec u}
@@ -472,7 +472,7 @@ The article established the following.
 | $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp \vec e_y)$ | Spin ladder operators, $\tilde S_{\Psi,\pm}^2=0$ |
 | $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}\cong M_4(\mathbb{C})$ | Two-factor algebra |
 | $\tilde S_{\Psi,1,k}=\tilde S_{\Psi,k}\otimes e_t,\ \tilde S_{\Psi,2,k}=e_t\otimes\tilde S_{\Psi,k}$ | Factor operators |
-| $\mathrm{Tr}\bigl(\mathsf M_2(x)\otimes\mathsf M_2(y)\bigr)=\mathrm{Tr}_\mathbb{B}\mathsf M_2(x)\mathrm{Tr}_\mathbb{B}\mathsf M_2(y)$ | Trace on the tensor product |
+| $\mathrm{tr}\bigl(\mathsf M_2(x)\otimes\mathsf M_2(y)\bigr)=\mathrm{tr}_\mathbb{B}\mathsf M_2(x)\mathrm{tr}_\mathbb{B}\mathsf M_2(y)$ | Trace on the tensor product |
 | $V_{s_{\mathrm{tot}}}$ | Rotation multiplet of spin $s_{\mathrm{tot}}$, highest weight $2s_{\mathrm{tot}}$, $\dim_{\mathbb{C}}V_{s_{\mathrm{tot}}}=2s_{\mathrm{tot}}+1$ |
 | $C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}$ | Imported scalar Clebsch–Gordan coefficient (Condon–Shortley phase), not a state-space bracket |
 | $\tilde\Pi_{\mathrm{id,sym}},\tilde\Pi_{\mathrm{id,singlet}}$ | Coupled idempotents for $\tfrac12\otimes\tfrac12$ |

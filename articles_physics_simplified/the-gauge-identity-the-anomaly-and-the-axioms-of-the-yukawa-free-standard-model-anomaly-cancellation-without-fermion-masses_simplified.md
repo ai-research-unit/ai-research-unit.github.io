@@ -10,7 +10,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Local anomalies.** The sums $\sum\mathrm{Tr}(T^2Y)$, $\sum\mathrm{Tr}(\tau^2Y)$, $\sum Y^3$ and $\sum Y$ vanish per generation.
+1. **Local anomalies.** The sums $\sum\mathrm{tr}(T^2Y)$, $\sum\mathrm{tr}(\tau^2Y)$, $\sum Y^3$ and $\sum Y$ vanish per generation.
 2. **Witten anomaly.** Absent because there are $12$ electroweak doublets, an even number.
 3. **Gauge identity.** BRST Slavnov–Taylor $s_{\mathrm{BRST}}\Gamma=0$ ensures gauge independence.
 4. **Axial anomaly.** Gives the $\eta'$ its mass and removes $\theta_{\mathrm{QCD}}$ via chiral rephasing; no axion.

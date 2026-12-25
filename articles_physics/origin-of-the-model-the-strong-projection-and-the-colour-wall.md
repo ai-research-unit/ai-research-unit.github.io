@@ -173,7 +173,7 @@ $\sum_{\imath}\varepsilon_{\imath}$, with $\varepsilon_t=+1$.
 term is $\sum_{\imath}\varepsilon_{\imath}e_{\imath}(D_{\imath}q)e_{\mathrm{spt}(\imath)}-m_fq$.
 
 **Indices.** Triplet $i,j,k,l=1,2,3$; adjoint $a,b,,\dots,8$; flavour $f$. The triplet index never mixes with
-flavour. Generators $T_a=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; the covariant
+flavour. Generators $T_a=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$; the covariant
 derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath}T_a$ on the triplet, $-T_a^{*}$ on the
 antitriplet, and $-if_{abc}$ on the octet.
 
@@ -182,7 +182,7 @@ antitriplet, and $-if_{abc}$ on the octet.
 **Theta term.** $\mathcal L_\theta=\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$,
 so that the action is $\theta_{\mathrm{QCD}}\varkappa$ with
 $\varkappa=(1/32\pi^2)\int\mathrm d^4r\sum_{a,\imath,\jmath}G\tilde G\in\mathbb Z$, the normalisation in which
-$\int\sum F F_{\mathrm{dual}}=4\int\mathrm{Tr}(F\wedge F)=32\pi^2\varkappa$.
+$\int\sum F F_{\mathrm{dual}}=4\int\mathrm{tr}(F\wedge F)=32\pi^2\varkappa$.
 
 **Beta coefficient.** $\beta_{g_s}=\mu\,\mathrm dg_s/\mathrm d\mu=-g_s^3b_0/(16\pi^2)$ with
 $b_0=11-\tfrac23N_f$. The coupling falls for $b_0>0$, which holds for $N_f\le16$. In the coupling itself,

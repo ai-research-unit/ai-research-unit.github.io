@@ -257,7 +257,7 @@ The ring of adeles, its topology, its locally compactness and the discreteness a
 | $C_K = \mathbb{I}_K / K^\times$ | Idele class group |
 | $C_K^1 = \mathbb{I}_K^1 K^\times / K^\times$ | Norm-one idele class group, compact for a number field |
 | $\operatorname{rec}_K$ | Global reciprocity map |
-| $N_{L/K}$, $\operatorname{Tr}_{L/K}$ | Norm and trace, assembled adelicwise |
+| $N_{L/K}$, $\operatorname{tr}_{L/K}$ | Norm and trace, assembled adelicwise |
 
 
 ## Further Reading

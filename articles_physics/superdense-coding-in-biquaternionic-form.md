@@ -43,8 +43,8 @@ according to the sign pattern $\epsilon$; the companion article fixes the corres
 The state $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ has the following properties, all used in the protocol:
 
 - it is **pure**, $\tilde\Pi_{\mathrm{id},Ξ_{+}}^2 = \tilde\Pi_{\mathrm{id},Ξ_{+}}$, and positive, with trace one;
-- it is **maximally entangled**: its partial traces are both maximally mixed, $\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}} = \mathrm{Tr}_A \tilde\Pi_{\mathrm{id},Ξ_{+}} = \tfrac12 e_t$;
-- it is a **maximal-uncertainty** state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\vec u)\,\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}}\bigr) = \tfrac12$ for every direction $\vec u$.
+- it is **maximally entangled**: its partial traces are both maximally mixed, $\mathrm{tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}} = \mathrm{tr}_A \tilde\Pi_{\mathrm{id},Ξ_{+}} = \tfrac12 e_t$;
+- it is a **maximal-uncertainty** state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\vec u)\,\mathrm{tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}}\bigr) = \tfrac12$ for every direction $\vec u$.
 
 The last property is what makes the protocol worth performing: **Alice's half, on its own, contains no information about anything**, so all the transmitted information must be created by her local operation and revealed only by Bob's joint measurement. This is the operational meaning of maximal entanglement in the algebra.
 
@@ -121,7 +121,7 @@ so the outcome identifies the operation with certainty. Bob recovers two bits: t
 
 ### Why the measurement can be joint
 
-The measurement is a joint measurement on the two-qubit module. It is not a pair of local measurements, and it could not be: no local measurement on either qubit alone can distinguish the Bell states, because the reduced states are all maximally mixed, $\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},\epsilon} = \mathrm{Tr}_A \tilde\Pi_{\mathrm{id},\epsilon} = \tfrac12 e_t$. The information is stored entirely in the **correlations**, which are accessible only to a joint measurement. This is the operational content of maximal entanglement in the framework: the local reductions are informationless, and the whole message lives in the tensor structure.
+The measurement is a joint measurement on the two-qubit module. It is not a pair of local measurements, and it could not be: no local measurement on either qubit alone can distinguish the Bell states, because the reduced states are all maximally mixed, $\mathrm{tr}_B \tilde\Pi_{\mathrm{id},\epsilon} = \mathrm{tr}_A \tilde\Pi_{\mathrm{id},\epsilon} = \tfrac12 e_t$. The information is stored entirely in the **correlations**, which are accessible only to a joint measurement. This is the operational content of maximal entanglement in the framework: the local reductions are informationless, and the whole message lives in the tensor structure.
 
 ## Why Entanglement Helps
 

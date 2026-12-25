@@ -23,7 +23,7 @@ $$
 
 ## The Definition and Its Interpretation
 
-**What is standard.** With $\log$ read spectrally on the finite-dimensional algebra, $D$ is the Umegaki relative entropy. The matrix image of $\mathbb{B}_{\Psi}$ is the qubit density matrix, and $2\,\mathrm{Sc}$ is the matrix trace; hence the formula is the usual $D(\rho\|\sigma)=\operatorname{Tr}\rho(\log\rho-\log\sigma)$.
+**What is standard.** With $\log$ read spectrally on the finite-dimensional algebra, $D$ is the Umegaki relative entropy. The matrix image of $\mathbb{B}_{\Psi}$ is the qubit density matrix, and $2\,\mathrm{Sc}$ is the matrix trace; hence the formula is the usual $D(\rho\|\sigma)=\operatorname{tr}\rho(\log\rho-\log\sigma)$.
 
 **What the biquaternion reading adds.** The logarithms live in the algebra, the products are algebra products, and the trace is the scalar part normalized by the state weight. The relative entropy is therefore an element-level expression on $\mathbb{B}_{\Psi}$; the article uses only the spectral decomposition and the normalisation $2\,\mathrm{Sc}(\tilde\rho_{\Psi})=1$, exactly as the mathematics article does.
 

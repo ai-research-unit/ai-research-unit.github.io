@@ -62,7 +62,7 @@ $$
 **The coefficient array.** The sixteen arrays $L_{e_\mu}R_{e_\nu}$ are a basis of $M_4(\mathbb{C})$, of Hilbert–Schmidt norm two and pairwise orthogonal. The coefficient array of an operator is
 
 $$
-c(M)_{\mu\nu}=\tfrac14\operatorname{Tr}\bigl((L_{e_\mu}R_{e_\nu})^{\mathsf T}M\bigr),
+c(M)_{\mu\nu}=\tfrac14\operatorname{tr}\bigl((L_{e_\mu}R_{e_\nu})^{\mathsf T}M\bigr),
 \qquad
 M=\sum_{\mu,\nu}c_{\mu\nu}L_{e_\mu}R_{e_\nu}.
 $$

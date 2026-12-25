@@ -226,7 +226,7 @@ A noncontextual $\pm1$ assignment would multiply the three row products to $+1$ 
 
 Two orthonormal idempotent bases $\{\tilde Q_i\}$ and $\{\tilde Q_{1j}\}$ of a module of dimension $d$ are **mutually unbiased** when
 $$
-\operatorname{Tr}(\tilde Q_i\tilde Q_{1j})=\frac1d\qquad\text{for all }i,j.
+\operatorname{tr}(\tilde Q_i\tilde Q_{1j})=\frac1d\qquad\text{for all }i,j.
 $$
 In $\mathbb B$ the trace is $2\,\mathrm{Sc}$ and $d=2$. For the three coordinate axes $\vec u\in\{\vec e_x,\vec e_y,\vec e_z\}$, the pairs
 $$

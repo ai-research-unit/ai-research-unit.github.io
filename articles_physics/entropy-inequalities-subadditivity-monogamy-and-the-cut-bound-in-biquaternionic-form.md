@@ -19,7 +19,7 @@ $$
 S(ABC)+S(B)\le S(AB)+S(BC).
 $$
 
-For concurrence, $\mathcal C_{AB}^2+\mathcal C_{AC}^2\le \mathcal C_{A(BC)}^2$ (monogamy). The replica moments $\operatorname{Tr}\rho_A^n$ determine $S(A)$ by $-\partial_n\operatorname{Tr}\rho_A^n|_{n=1}$, and for a chain the dependence on the cut suggests the area-law bound.
+For concurrence, $\mathcal C_{AB}^2+\mathcal C_{AC}^2\le \mathcal C_{A(BC)}^2$ (monogamy). The replica moments $\operatorname{tr}\rho_A^n$ determine $S(A)$ by $-\partial_n\operatorname{tr}\rho_A^n|_{n=1}$, and for a chain the dependence on the cut suggests the area-law bound.
 
 **Status.** All are standard finite-dimensional quantum information theorems. The monogamy inequality is a theorem for pure three-qubit states and a definition-level constraint for mixed; the area law is a statement about ground states of local Hamiltonians, not a theorem of finite-dimensional systems, and is marked as such.
 
@@ -53,7 +53,7 @@ so entanglement of $A$ with $B$ excludes entanglement of $A$ with $C$ beyond the
 
 ## Replica Moments and the Cut Bound
 
-**Replica moments.** The Rényi moments $S_n(A)=(1-n)^{-1}\log\operatorname{Tr}\rho_A^n$ recover the von Neumann entropy in the limit $n\to1$; in the biquaternion register the trace is twice the scalar part and $\rho_A$ is the reduction of a $d=2^n$ state. The moments are the algebraic objects behind the replica trick.
+**Replica moments.** The Rényi moments $S_n(A)=(1-n)^{-1}\log\operatorname{tr}\rho_A^n$ recover the von Neumann entropy in the limit $n\to1$; in the biquaternion register the trace is twice the scalar part and $\rho_A$ is the reduction of a $d=2^n$ state. The moments are the algebraic objects behind the replica trick.
 
 **The cut bound.** For a chain of qubits in a gapped ground state, the entanglement entropy of an interval is bounded by a constant times the number of cut bonds, $S(A)\le c\,|\partial A|\log d$. In the finite-dimensional algebra this is a structural bound on the *family* of states, not a universal inequality on an arbitrary state: a random pure state has volume-law entropy. The corpus states the bound with its hypotheses; the article does not claim it for all states.
 
@@ -80,7 +80,7 @@ Shearer's inequality is a classical entropy inequality: if a family of subsets c
 | $S(A)$ | von Neumann entropy of the reduction |
 | $I(A:B)$, $I(A:C|B)$ | mutual information; conditional mutual information |
 | $\mathcal C_{AB}$ | concurrence |
-| $S_n(A)$ | Rényi moment, $\operatorname{Tr}\rho_A^n$ |
+| $S_n(A)$ | Rényi moment, $\operatorname{tr}\rho_A^n$ |
 
 ## Further Reading
 

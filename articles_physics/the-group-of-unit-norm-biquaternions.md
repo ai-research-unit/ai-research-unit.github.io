@@ -85,7 +85,7 @@ Every element of $G$ is a product of a Hermitian factor and a unitary one,
 
 $$
 \tilde U=\tilde Q_\Psi\tilde\Upsilon,\qquad
-\tilde Q_\Psi=\tilde Q_\Psi^{*},\quad \operatorname{Tr}\mathsf{M}_2(\tilde Q_\Psi)>0,\quad \det\mathsf{M}_2(\tilde Q_\Psi)=1,
+\tilde Q_\Psi=\tilde Q_\Psi^{*},\quad \operatorname{tr}\mathsf{M}_2(\tilde Q_\Psi)>0,\quad \det\mathsf{M}_2(\tilde Q_\Psi)=1,
 \qquad \tilde\Upsilon^{*}\tilde\Upsilon=e_t,
 $$
 
@@ -144,7 +144,7 @@ The two parametrisations are therefore coordinates and not just labels. Every el
 This is the one count that readers get wrong, and the two answers are different for two different reasons.
 
 - The **associative algebra** $\mathbb{B}$ has real dimension eight. The group is cut out of it by the norm condition, which is one complex equation, so the group has six. The two directions lost are the scale $r$ and the central phase $\theta_{\mathrm{pha}}$: a unit-norm element has neither, and every element of the group of invertibles is a positive scale times a central phase times an element of $G$.
-- The **Lie algebra** of $G$ has real dimension six, and it is the traceless part — traceless in the $2\times2$ image, which for an element means a vanishing scalar part ($\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$). It is *not* the associative algebra under the commutator, which has eight; the two extra directions are the centre, and the centre exponentiates to the scale and to the phase, neither of which lies in $G$.
+- The **Lie algebra** of $G$ has real dimension six, and it is the traceless part — traceless in the $2\times2$ image, which for an element means a vanishing scalar part ($\operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t$). It is *not* the associative algebra under the commutator, which has eight; the two extra directions are the centre, and the centre exponentiates to the scale and to the phase, neither of which lies in $G$.
 
 So "the group is six-dimensional while the algebra is eight" is true of the associative algebra and false of the Lie algebra, and a sentence that does not say which is meant cannot be checked.
 
@@ -165,7 +165,7 @@ of real dimension three. Because the elements of $K$ have real quaternion coeffi
 The complement of $K$ in the group is where the boosts live. The set of positive Hermitian elements of unit norm,
 
 $$
-P=\{\tilde Q_\Psi\in G:\tilde Q_\Psi^{*}=\tilde Q_\Psi,\ \operatorname{Tr}\mathsf{M}_2(\tilde Q_\Psi)>0\},
+P=\{\tilde Q_\Psi\in G:\tilde Q_\Psi^{*}=\tilde Q_\Psi,\ \operatorname{tr}\mathsf{M}_2(\tilde Q_\Psi)>0\},
 $$
 
 is a closed submanifold of dimension three, diffeomorphic to $\mathbb{R}^{3}$ through the rapidity vector, and it is not a subgroup: the product of two of its elements is generally not Hermitian. It is the symmetric space $G/K$, and the identification is the polar decomposition.

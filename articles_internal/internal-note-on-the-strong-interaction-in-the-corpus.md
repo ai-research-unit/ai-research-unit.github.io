@@ -73,7 +73,7 @@ So the theta term's *density* is native. Its coefficient is not, and the note re
 **The Skyrme field, its current and its winding.** The skyrmion field *is* the pion's chiral field, a map from spacetime to the group; the current is its Maurer–Cartan form; the topological current is the contraction of three of them,
 
 $$
-B_{\imath}=\frac{1}{24\pi^2}\sum_{{\jmath},\rho,\sigma}\varepsilon_{{\imath}{\jmath}\rho\sigma}\,\mathrm{Tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),\qquad j_{\imath}=\tilde U^{-1}\partial/\partial R_{\imath}\,\tilde U ,
+B_{\imath}=\frac{1}{24\pi^2}\sum_{{\jmath},\rho,\sigma}\varepsilon_{{\imath}{\jmath}\rho\sigma}\,\mathrm{tr}\!\left(j_{\jmath} j_\rho j_\sigma\right),\qquad j_{\imath}=\tilde U^{-1}\partial/\partial R_{\imath}\,\tilde U ,
 $$
 
 and its conservation is an identity, not an equation of motion. Baryon number is a winding number with no colour in it.

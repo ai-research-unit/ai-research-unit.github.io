@@ -91,7 +91,7 @@ with $B=\lvert\vec p\rvert$ and eigenvalues $\eta_{\pm}=Q_t\pm iB=im\,e^{\pm\the
 The trace is the trace of the $2\times2$ image and nothing else:
 
 $$
-\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\,\tilde Q=2Q_t .
+\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\,\tilde Q=2Q_t .
 $$
 
 The factor $2$ is forced by $\mathsf M_2(e_t)=I_2$ and cannot be divided out; it cancels in every ratio, and the Born weight *is* a ratio:

@@ -35,7 +35,7 @@ $$
 \{\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}\}=\frac43\delta_{ab}I+2\sum_c d_{abc}\digamma_{\mathrm{gmn},c},
 $$
 
-$\digamma_{\mathrm{gmn},a}$ the Gell-Mann matrices normalised by $\operatorname{Tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$, the first tensor totally antisymmetric and the second totally symmetric. The independent nonzero components were recomputed directly from the Gell-Mann matrices, the signs reproduced exactly, the imaginary parts zero to machine precision:
+$\digamma_{\mathrm{gmn},a}$ the Gell-Mann matrices normalised by $\operatorname{tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$, the first tensor totally antisymmetric and the second totally symmetric. The independent nonzero components were recomputed directly from the Gell-Mann matrices, the signs reproduced exactly, the imaginary parts zero to machine precision:
 
 $$
 f_{123}=1,\quad f_{147}=f_{246}=f_{257}=f_{345}=\tfrac12,\quad f_{156}=f_{367}=-\tfrac12,\quad f_{458}=f_{678}=\tfrac{\sqrt3}{2},

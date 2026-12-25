@@ -63,10 +63,10 @@ The data that distinguish $M_n(R)$ from a general ring are the scalar centre, th
 | The centre $Z(M_n(R)) = R I_n$ | the scalar matrices; $M_n(R)$ is a central $R$-algebra | *Matrix Algebras* |
 | The unit criterion | $A$ is invertible if and only if $\det A \in R^\times$, with $A^{-1} = (\det A)^{-1}\operatorname{adj}(A)$ | *Matrix Algebras* |
 | $\mathrm{GL}_n(k)$, the units over a field | the matrices with $\det A \neq 0$ | *Matrix Algebras* |
-| The trace $\operatorname{Tr} A$ | $R$-linear, with $\operatorname{Tr}(AB) = \operatorname{Tr}(BA)$ and invariance under cyclic permutation | *Matrix Algebras* |
+| The trace $\operatorname{tr} A$ | $R$-linear, with $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ and invariance under cyclic permutation | *Matrix Algebras* |
 | The determinant $\det A$ | multiplicative, $\det(AB) = \det A \cdot \det B$ and $\det I_n = 1$ | *Matrix Algebras* |
-| The characteristic polynomial $\chi_A(t) = \det(tI_n - A)$ | constant term $(-1)^n \det A$ and coefficient of $t^{n-1}$ equal to $-\operatorname{Tr} A$ | *Matrix Algebras* |
-| The trace form $\langle A,B\rangle = \operatorname{Tr}(AB)$ | symmetric, associative and non-degenerate; $M_n(k)$ is a symmetric Frobenius algebra | *Matrix Algebras* |
+| The characteristic polynomial $\chi_A(t) = \det(tI_n - A)$ | constant term $(-1)^n \det A$ and coefficient of $t^{n-1}$ equal to $-\operatorname{tr} A$ | *Matrix Algebras* |
+| The trace form $\langle A,B\rangle = \operatorname{tr}(AB)$ | symmetric, associative and non-degenerate; $M_n(k)$ is a symmetric Frobenius algebra | *Matrix Algebras* |
 | Skolem–Noether | every $k$-automorphism of $M_n(k)$ is inner, and $\operatorname{Aut}_k(M_n(k)) \cong \mathrm{PGL}_n(k)$ | *Matrix Algebras* |
 | Derivations of $M_n(k)$ | every $k$-derivation is inner, $\delta(A) = [H,A]$ | *Matrix Algebras* |
 
@@ -130,7 +130,7 @@ The warnings state the two directions in which the class is rigid: the full matr
 
 ## Summary
 
-This article has listed the matrix rings and matrix algebras of the corpus, and the rings that are not of that form. The matrix ring $M_n(R)$ has $R$-basis the matrix units $E_{ij}$ with $E_{ij}E_{kl} = \delta_{jk}E_{il}$ and dimension $n^2$, it is isomorphic to $\operatorname{End}_R(R^n)$, it is associative with unit $I_n$, and it is non-commutative with zero divisors as soon as $n \geq 2$. Over a field it is simple, its left ideals are the sets of matrices with columns in a subspace, its regular module is a direct sum of $n$ copies of the simple module $k^n$, and its centre is $kI_n$; its units are the matrices of nonzero determinant, its trace form $\langle A,B\rangle = \operatorname{Tr}(AB)$ is symmetric, associative and non-degenerate, and by Skolem–Noether every automorphism is inner and every derivation is inner. The tensor product of two matrix algebras is a matrix algebra of the product size, and the factors of the Wedderburn–Artin decomposition of a semisimple ring are matrix rings over division rings. A ring is a matrix ring over a division ring exactly when it is simple Artinian, by Wedderburn–Artin; the division rings themselves are the boundary case of a single factor of size one. The non-examples — the split-complex numbers, the dual numbers, the upper triangular matrix ring, the integers, the polynomial algebra, the group algebra of a nontrivial finite group and the octonions — each name the failure of simplicity, of the Artinian condition or of associativity.
+This article has listed the matrix rings and matrix algebras of the corpus, and the rings that are not of that form. The matrix ring $M_n(R)$ has $R$-basis the matrix units $E_{ij}$ with $E_{ij}E_{kl} = \delta_{jk}E_{il}$ and dimension $n^2$, it is isomorphic to $\operatorname{End}_R(R^n)$, it is associative with unit $I_n$, and it is non-commutative with zero divisors as soon as $n \geq 2$. Over a field it is simple, its left ideals are the sets of matrices with columns in a subspace, its regular module is a direct sum of $n$ copies of the simple module $k^n$, and its centre is $kI_n$; its units are the matrices of nonzero determinant, its trace form $\langle A,B\rangle = \operatorname{tr}(AB)$ is symmetric, associative and non-degenerate, and by Skolem–Noether every automorphism is inner and every derivation is inner. The tensor product of two matrix algebras is a matrix algebra of the product size, and the factors of the Wedderburn–Artin decomposition of a semisimple ring are matrix rings over division rings. A ring is a matrix ring over a division ring exactly when it is simple Artinian, by Wedderburn–Artin; the division rings themselves are the boundary case of a single factor of size one. The non-examples — the split-complex numbers, the dual numbers, the upper triangular matrix ring, the integers, the polynomial algebra, the group algebra of a nontrivial finite group and the octonions — each name the failure of simplicity, of the Artinian condition or of associativity.
 
 ## Summary of Notation
 
@@ -142,9 +142,9 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 | $n$, $I_n$ | the size and the identity matrix |
 | $E_{ij}$ | the matrix units, $E_{ij}E_{kl} = \delta_{jk}E_{il}$ |
 | $A_{ij}$ | the entries of a matrix $A$ |
-| $\operatorname{Tr} A$, $\det A$, $\operatorname{adj}(A)$ | trace, determinant and adjugate |
+| $\operatorname{tr} A$, $\det A$, $\operatorname{adj}(A)$ | trace, determinant and adjugate |
 | $\chi_A(t) = \det(tI_n - A)$ | the characteristic polynomial |
-| $\langle A,B\rangle = \operatorname{Tr}(AB)$ | the trace form |
+| $\langle A,B\rangle = \operatorname{tr}(AB)$ | the trace form |
 | $\mathrm{GL}_n(k)$, $\mathrm{PGL}_n(k)$ | the invertibles and the projective general linear group |
 | $\operatorname{End}_R(R^n)$ | the endomorphism ring, isomorphic to $M_n(R)$ |
 | $I_V$ | the left ideal of matrices whose rows lie in the subspace $V$ |

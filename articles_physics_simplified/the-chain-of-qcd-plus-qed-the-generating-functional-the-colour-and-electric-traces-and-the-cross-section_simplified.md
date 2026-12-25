@@ -22,13 +22,13 @@ Every amplitude splits as
 $$
 \mathcal M=\mathcal M_{\mathrm{Lor/spin}}\times\mathcal C_{\mathrm{colour}}\times\mathcal Q_{\mathrm{charge}}.
 $$
-Colour rules: $\mathrm{Tr}(T_{a})=0$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $f_{acd}f_{bcd}=3\delta_{ab}$, and an external quark line carries $(T_{a_1}T_{a_2}\cdots)_{ij}$. Charge rules: $Q_f=+\tfrac23,-\tfrac13$ for quarks and $Q_\alpha=-1$ for leptons, with colour factor $N_c$ for a closed quark loop and $1$ for a lepton loop. The key sums are
+Colour rules: $\mathrm{tr}(T_{a})=0$, $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $f_{acd}f_{bcd}=3\delta_{ab}$, and an external quark line carries $(T_{a_1}T_{a_2}\cdots)_{ij}$. Charge rules: $Q_f=+\tfrac23,-\tfrac13$ for quarks and $Q_\alpha=-1$ for leptons, with colour factor $N_c$ for a closed quark loop and $1$ for a lepton loop. The key sums are
 $$
 \sum_\psi N_cQ_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8,
 \qquad
 \frac1{N_c}\sum_{a,ij}T_{a,ij}(T_{a,ij})^*=C_F=\frac43.
 $$
-A quark loop with one photon and one gluon has $\mathrm{Tr}(T_{a})\sum_fQ_f=0$.
+A quark loop with one photon and one gluon has $\mathrm{tr}(T_{a})\sum_fQ_f=0$.
 
 ### 4. The cross-section formula
 $$

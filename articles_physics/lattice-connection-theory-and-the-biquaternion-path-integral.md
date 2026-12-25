@@ -35,7 +35,7 @@ The continuum object,
 $$
 Z=\int\mathcal{D}\mathcal{A}\;\exp(i\theta_{\mathrm{ym}}),
 \qquad
-S_{\mathrm{YM}}=-\tfrac12\int d^4r\,\mathrm{Tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right),
+S_{\mathrm{YM}}=-\tfrac12\int d^4r\,\mathrm{tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right),
 $$
 is not an integral in the sense of measure theory. The symbol $\mathcal{D}\mathcal{A}$ denotes a limit of products of finitely many ordinary integrals, and the limit is not known to exist without a regulator; the perturbative expansion assumes that a regulator has been chosen and that the counterterms remove its dependence. Three properties are needed of the regulator: it must make the measure finite, it must preserve the local invariance of the action, and it must admit a limit in which the regulator dependence is absorbed into the parameters of the theory.
 
@@ -107,18 +107,18 @@ $$
 with $\beta$ the lattice coupling. It is invariant because the scalar part of each plaquette is; it is real and bounded below because twice that scalar part lies in $[-2,2]$; and its small-$a$ limit is the Yang–Mills action. To fix $\beta$ one expands the scalar part. Using $\tilde U_{\imath\jmath}=\exp(ia^2\kappa F_{\imath\jmath}+\ldots)$ and the vanishing of the matrix trace of the curvature,
 $$
 \frac{2}{N}\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath}
-=1-\frac{a^4\kappa^2}{2N}\mathrm{Tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)+O(a^6),
+=1-\frac{a^4\kappa^2}{2N}\mathrm{tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)+O(a^6),
 $$
 so that
 $$
 1-\frac{2}{N}\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath}
-=\frac{a^4\kappa^2}{2N}\mathrm{Tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)+O(a^6).
+=\frac{a^4\kappa^2}{2N}\mathrm{tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)+O(a^6).
 $$
-The numerical check of the previous paragraph confirmed the coefficient: for a constant non-abelian field the ratio of the measured plaquette deficit to $\frac{a^4\kappa^2}{2N}\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ was $1$ to better than one part in $10^{3}$ at $a=2\times10^{-3}$. Multiplying by $\beta$ and summing over ${\imath}<\jmath$, the lattice action reproduces
+The numerical check of the previous paragraph confirmed the coefficient: for a constant non-abelian field the ratio of the measured plaquette deficit to $\frac{a^4\kappa^2}{2N}\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ was $1$ to better than one part in $10^{3}$ at $a=2\times10^{-3}$. Multiplying by $\beta$ and summing over ${\imath}<\jmath$, the lattice action reproduces
 $$
-S_W\longrightarrow \frac{\beta\kappa^2}{4N}\int d^4r\,\mathrm{Tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)
+S_W\longrightarrow \frac{\beta\kappa^2}{4N}\int d^4r\,\mathrm{tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)
 $$
-with the standard identification of the sum over ${\imath}<\jmath$ with half the double sum. Matching to the Euclidean Yang–Mills density $+\frac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ — in this normalization $\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})=\tfrac12\sum_a F_{\imath\jmath a}F_{\imath\jmath a}$, so this is the standard $\tfrac14\sum_a F_{\imath\jmath a}F_{\imath\jmath a}$ — fixes
+with the standard identification of the sum over ${\imath}<\jmath$ with half the double sum. Matching to the Euclidean Yang–Mills density $+\frac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ — in this normalization $\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})=\tfrac12\sum_a F_{\imath\jmath a}F_{\imath\jmath a}$, so this is the standard $\tfrac14\sum_a F_{\imath\jmath a}F_{\imath\jmath a}$ — fixes
 $$
 \beta=\frac{2N}{\kappa^2}=\frac{4}{\kappa^2}
 \qquad (N=2),
@@ -147,7 +147,7 @@ The Faddeev–Popov determinant and its ghosts are absent from the lattice integ
 
 ### Transfer Matrix and Positivity
 
-The Euclidean lattice theory has a transfer matrix: writing the four-dimensional lattice as a three-dimensional lattice with a time direction, the Boltzmann weight factorizes into a product of transfer matrices between consecutive time slices, $Z=\mathrm{Tr}\,T^{N_t}$, and the standard positivity properties of the Wilson action make $T$ self-adjoint and positive on the physical Hilbert space. The construction is the lattice version of the Hamiltonian formulation of the companion articles; reflection positivity is the property that guarantees a positive-definite inner product and a self-adjoint Hamiltonian in the continuum limit. The framework's lattice is not special here — the unit-quaternion measure is the standard $SU(2)$ measure — but the transfer matrix is what makes the lattice a *quantum* regulator rather than merely a finite-dimensional approximation, and it is what allows the spectrum to be read off from the exponential decay of correlators.
+The Euclidean lattice theory has a transfer matrix: writing the four-dimensional lattice as a three-dimensional lattice with a time direction, the Boltzmann weight factorizes into a product of transfer matrices between consecutive time slices, $Z=\mathrm{tr}\,T^{N_t}$, and the standard positivity properties of the Wilson action make $T$ self-adjoint and positive on the physical Hilbert space. The construction is the lattice version of the Hamiltonian formulation of the companion articles; reflection positivity is the property that guarantees a positive-definite inner product and a self-adjoint Hamiltonian in the continuum limit. The framework's lattice is not special here — the unit-quaternion measure is the standard $SU(2)$ measure — but the transfer matrix is what makes the lattice a *quantum* regulator rather than merely a finite-dimensional approximation, and it is what allows the spectrum to be read off from the exponential decay of correlators.
 
 ### The Lattice as the Regulator of the Biquaternion Integral
 
@@ -164,8 +164,8 @@ In the framework's terms, the lattice accomplishes the following.
 
 At small $\beta$ the weight can be expanded in powers of $\beta$,
 $$
-\exp(-2\pi\,S_W)=\prod_{p}\exp\left(-\beta\left(1-\frac1N\mathrm{Re}\,\mathrm{Tr}\,\mathsf M_2(\tilde U_p)\right)\right)
-=\exp(-\beta N_p)\prod_p\left[1+\frac{\beta}{N}\mathrm{Re}\,\mathrm{Tr}\,\mathsf M_2(\tilde U_p)+O(\beta^2)\right],
+\exp(-2\pi\,S_W)=\prod_{p}\exp\left(-\beta\left(1-\frac1N\mathrm{Re}\,\mathrm{tr}\,\mathsf M_2(\tilde U_p)\right)\right)
+=\exp(-\beta N_p)\prod_p\left[1+\frac{\beta}{N}\mathrm{Re}\,\mathrm{tr}\,\mathsf M_2(\tilde U_p)+O(\beta^2)\right],
 $$
 where $N_p$ is the number of plaquettes and $\tilde U_p$ denotes the plaquette variable. The integral of a product of links around a set of plaquettes is evaluated with the group integral identities
 $$
@@ -253,9 +253,9 @@ $$
 $$
 The Wilson action $S_W=\beta\sum(1-\frac2N\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath})$ has the small-$a$ expansion
 $$
-1-\frac2N\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath}=\frac{a^4\kappa^2}{2N}\mathrm{Tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)+O(a^6),
+1-\frac2N\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath}=\frac{a^4\kappa^2}{2N}\mathrm{tr}\left(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)+O(a^6),
 $$
-so that with $\beta=2N/\kappa^2=4/\kappa^2$ it reduces to the Euclidean Yang–Mills density $\frac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$; both the plaquette identity and the normalization were checked numerically on a constant non-abelian field. The path integral is the finite product of normalized Haar measures on the unit quaternions,
+so that with $\beta=2N/\kappa^2=4/\kappa^2$ it reduces to the Euclidean Yang–Mills density $\frac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$; both the plaquette identity and the normalization were checked numerically on a constant non-abelian field. The path integral is the finite product of normalized Haar measures on the unit quaternions,
 $$
 Z=\int\prod_{n,\imath}dU_{\imath}(n)\;\exp(-2\pi\,S_W[\tilde U]),
 \qquad

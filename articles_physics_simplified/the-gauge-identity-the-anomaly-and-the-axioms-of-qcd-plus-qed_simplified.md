@@ -24,7 +24,7 @@ $$
 ### 3. Why gauge anomalies cancel
 The gauge anomaly coefficient is the left-minus-right difference of
 $$
-\mathrm{Tr}(\{T_{A},T_{B}\}T_{C}).
+\mathrm{tr}(\{T_{A},T_{B}\}T_{C}).
 $$
 Because the fermions are vector-like (left and right in the same representation with the same charge), left and right cancel pairwise for every diagram: colour–colour–colour, colour–colour–photon, photon–photon–photon, and gravitational. No new fields, scalars or Green–Schwarz mechanism are required.
 

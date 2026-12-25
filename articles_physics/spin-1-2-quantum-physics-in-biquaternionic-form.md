@@ -57,7 +57,7 @@ The observables form a real 4-dimensional vector space, closed under addition an
 For a state $\rho$ and an observable $A$, the expectation value is
 
 $$
-\langle A \rangle_\rho = \mathrm{Tr}(\rho A).
+\langle A \rangle_\rho = \mathrm{tr}(\rho A).
 $$
 
 For a pure state $\rho_{\mathrm{sp}} = \widetilde Q_{\mathrm{id}}(\tilde\Xi)$ and an observable $A$, this reduces to $2\,\mathrm{Sc}(\rho_{\mathrm{sp}}A)$.

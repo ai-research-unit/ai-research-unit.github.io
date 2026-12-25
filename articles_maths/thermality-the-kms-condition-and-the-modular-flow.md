@@ -9,10 +9,10 @@ Thermality is the name for the analytic condition on a state of a $C^*$-algebra 
 **Definition.** Let $\mathcal A=M_n(\mathbb C)$ and let $H$ be a self-adjoint Hamiltonian (that is, a self-adjoint element with real spectrum). For the inverse-temperature parameter $\beta>0$ define
 
 $$
-\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=\operatorname{Tr}(e^{-\beta H}).
+\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=\operatorname{tr}(e^{-\beta H}).
 $$
 
-The **Gibbs state** at $\beta$ is the positive linear functional $\omega_\beta(a)=\operatorname{Tr}(\rho_\beta a)$. The **partition function** is $Z(\beta)$ and the **free energy** is the normalising function $F(\beta)=-\beta^{-1}\log Z(\beta)$.
+The **Gibbs state** at $\beta$ is the positive linear functional $\omega_\beta(a)=\operatorname{tr}(\rho_\beta a)$. The **partition function** is $Z(\beta)$ and the **free energy** is the normalising function $F(\beta)=-\beta^{-1}\log Z(\beta)$.
 
 **Definition (KMS condition).** A state $\omega$ on a $C^*$-algebra $\mathcal A$ satisfies the **KMS condition** at $\beta\in\mathbb R$ for a one-parameter group $\sigma_t$ of automorphisms if for all $a,b\in\mathcal A$ the function
 
@@ -26,7 +26,7 @@ $$
 F_{a,b}(t+i\beta)=\omega(\sigma_{t}(b)a).
 $$
 
-In the finite-dimensional case $\omega=\operatorname{Tr}(\rho_\beta\,\cdot)$ and $\sigma_t(a)=e^{itH}ae^{-itH}$ satisfy the KMS condition at $\beta$, as one checks by inserting the trace and using cyclicity.
+In the finite-dimensional case $\omega=\operatorname{tr}(\rho_\beta\,\cdot)$ and $\sigma_t(a)=e^{itH}ae^{-itH}$ satisfy the KMS condition at $\beta$, as one checks by inserting the trace and using cyclicity.
 
 **Theorem (KMS as thermality).** For $M_n(\mathbb C)$ with self-adjoint $H$, the unique state satisfying the KMS condition at $\beta$ for the group $\sigma_t(a)=e^{itH}ae^{-itH}$ is the Gibbs state $\rho_\beta$. For a general von Neumann algebra with a faithful normal state, the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $\beta=1$ for the state itself. Rescaling it to $\tau_t=\sigma_{t/\beta}$ gives the KMS condition at $\beta$; the strip width in $t$ is then $\beta$.
 
@@ -39,7 +39,7 @@ In the finite-dimensional case $\omega=\operatorname{Tr}(\rho_\beta\,\cdot)$ and
 For fixed $\beta>0$ and $a,b\in M_n(\mathbb C)$, put $a(\tau)=e^{\tau H}ae^{-\tau H}$ and define the analytically continued two-point function
 
 $$
-G_{a,b}(\tau)=\operatorname{Tr}\bigl(\rho_\beta\,a(\tau)b\bigr).
+G_{a,b}(\tau)=\operatorname{tr}\bigl(\rho_\beta\,a(\tau)b\bigr).
 $$
 
 The parameter $\beta$ is the circumference of the thermal circle $\mathbb R/\beta\mathbb Z$, but the fixed-order function has a twisted boundary condition. Cyclicity of the trace gives

@@ -187,7 +187,7 @@ returns the quadratic form and the quadratic form is the free action. The first 
 determinant,
 
 $$
-\Gamma[\xi]=S[\xi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\xi]+\cdots,
+\Gamma[\xi]=S[\xi]+\frac{1}{4\pi}\,\mathrm{tr}\ln S^{(2)}[\xi]+\cdots,
 $$
 
 with $1/4\pi$ the product of the bosonic $\tfrac12$ and the inverse of the angle's $2\pi$.
@@ -234,8 +234,8 @@ propagator, and that one cancels only against a conserved source.
 $-i$ is the Grassmann Gaussian's. The signs are the conventions', and the article states them so that the two
 propagators are read consistently.
 
-**The two determinants' signs.** The bosonic Gaussian contributes $-\tfrac12\mathrm{Tr}\ln K_B$ to $\ln Z_0$ and the
-fermionic one $+\mathrm{Tr}\ln K_F$. The relative minus sign is the statistics, and it is the reason the vacuum's mode
+**The two determinants' signs.** The bosonic Gaussian contributes $-\tfrac12\mathrm{tr}\ln K_B$ to $\ln Z_0$ and the
+fermionic one $+\mathrm{tr}\ln K_F$. The relative minus sign is the statistics, and it is the reason the vacuum's mode
 sum has one sign for the photon and the opposite for the electron.
 
 ## What It Does Not Do
@@ -264,7 +264,7 @@ convention, and the amplitudes' independence of it is the amputation's statement
 8. The fourth order. Three products plus one connected part; the free connected part is zero.
 9. The Grassmann degree. Four in each source per Dirac species, $4N_f$ for $N_f$ species.
 10. The Legendre pair. $\Gamma^{(2)}W^{(2)}=1$; and $\Gamma_{\mathrm{tree}}=S$.
-11. The one-loop term. $1/4\pi=\tfrac12\cdot 1/(2\pi)$, times $\mathrm{Tr}\ln S^{(2)}$.
+11. The one-loop term. $1/4\pi=\tfrac12\cdot 1/(2\pi)$, times $\mathrm{tr}\ln S^{(2)}$.
 12. The free photon. $-\tfrac{i}{2}\langle J,DJ\rangle$; the bosonic determinant to the power $-\tfrac12$.
 13. The free fermion. $-i\langle\bar\eta,S\eta\rangle$; the fermionic determinant to the power $+1$.
 14. The gauge. The unfixed longitudinal eigenvalue is zero; the fixing makes it $k^{2}/\xi$, so $\det=(k^{2})^{4}/\xi$ per mode.

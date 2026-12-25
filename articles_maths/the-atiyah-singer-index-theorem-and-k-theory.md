@@ -176,7 +176,7 @@ In general the Chern character converts the $K$-theoretic statement into a cohom
 **Theorem (Atiyah–Singer–Patodi, local form).** Let $D$ be an elliptic operator on a closed manifold, and let $\exp(-tD^{*}D)$, $\exp(-tDD^{*})$ be the heat kernels of the Laplace-type operators formed from $D$ and its adjoint. Then for every $t>0$
 
 $$
-\operatorname{ind}_a(D)=\operatorname{Tr}\bigl(\exp(-tD^{*}D)\bigr)-\operatorname{Tr}\bigl(\exp(-tDD^{*})\bigr),
+\operatorname{ind}_a(D)=\operatorname{tr}\bigl(\exp(-tD^{*}D)\bigr)-\operatorname{tr}\bigl(\exp(-tDD^{*})\bigr),
 $$
 
 and as $t\to0^{+}$ the pointwise supertrace of the heat kernel has an asymptotic expansion whose constant term is the local index density, a differential form depending only on the symbol and the geometry; integrating it gives the topological index.
@@ -243,7 +243,7 @@ For a closed spin manifold with a twisted Clifford module bundle the index reduc
 | $\operatorname{ind}_t$ | Topological index, pushforward $K^0_c(TM)\to\mathbb{Z}$ |
 | $\operatorname{td}(TM)$, $\hat{A}(TM)$, $L(TM)$, $e(TM)$ | Todd, $\hat{A}$, $L$ and Euler classes |
 | $\int_X\operatorname{ch}(E)\operatorname{td}(TX)$, $\int_M\hat{A}(TM)\operatorname{ch}(W)$ | Cohomological forms of the index (Riemann–Roch, spin) |
-| $\operatorname{Tr}(\exp(-tD^{*}D))-\operatorname{Tr}(\exp(-tDD^{*}))$ | Heat-kernel supertrace, equal to the index |
+| $\operatorname{tr}(\exp(-tD^{*}D))-\operatorname{tr}(\exp(-tDD^{*}))$ | Heat-kernel supertrace, equal to the index |
 | $\chi(M)=\int_Me(TM)$ | Gauss–Bonnet |
 | $\sigma(M)=\int_ML(TM)$ | Signature theorem |
 | $\chi(X,E)=\int_X\operatorname{ch}(E)\operatorname{td}(TX)$ | Hirzebruch–Riemann–Roch |

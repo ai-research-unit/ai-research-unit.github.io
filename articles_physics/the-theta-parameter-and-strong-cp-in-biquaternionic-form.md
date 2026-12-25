@@ -22,14 +22,14 @@ $$
 as *Instantons and Solitons in Biquaternionic Form* recomputed from the component conventions of *The Field-Strength Biquaternion and Its Invariants*. The quarter-density is one half of the full density $\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4iI_2$ used below, because the $\tfrac12$ in the definition of the dual is counted once there and twice in $\tfrac14\sum\epsilon FF$. Both displays are written out, so that neither is read as the other. The theta term of the Maxwell sector is therefore proportional to the integral of one of the framework's own invariants, and it is specifically the **parity-odd** invariant: $I_1=\vec E^2-\vec B^2$ is parity-even and $I_2$ is parity-odd. The CP-odd character of the theta term, which is the source of the strong CP problem, is thus visible in the algebra as the parity of the second invariant.
 
 $$
-Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\in\mathbb Z ,
+Ϙ=\frac{1}{8\pi^2}\int\mathrm{tr}\bigl(F\wedge F\bigr)\in\mathbb Z ,
 \qquad
 S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath} ,
 \qquad
 F_{\mathrm{dual},\imath\jmath}=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma} ,
 $$
 
-with all indices summed in the $i r'_t$ convention as in the companion connection articles. A quantisation statement carries the factor $2\pi$ beside the charge product. The trace $\mathrm{Tr}$ is the matrix trace on the group factor, distinguished from the trace of an element of the algebra, and it is taken in the fundamental representation with $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; that normalization is what makes $Ϙ$ an integer.
+with all indices summed in the $i r'_t$ convention as in the companion connection articles. A quantisation statement carries the factor $2\pi$ beside the charge product. The trace $\mathrm{tr}$ is the matrix trace on the group factor, distinguished from the trace of an element of the algebra, and it is taken in the fundamental representation with $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; that normalization is what makes $Ϙ$ an integer.
 
 Two things follow, and the article states them separately. The framework **supplies** the theta term's density and its discrete periodicity; it **does not supply** the value of $\theta_{\mathrm{vac}}$, because $\theta_{\mathrm{vac}}$ is a parameter labelling the vacuum and not an output of a complexified classical algebra. The strong CP problem is the statement that the observed near-vanishing of the physical theta parameter is not explained by the framework — or by the Standard Model without additional structure. This is reported as the boundary of what the algebra can address.
 
@@ -57,10 +57,10 @@ The theta term of a Yang–Mills theory is
 
 $$
 \boxed{\;S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int d^4r\,\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}
-=\frac{\theta_{\mathrm{vac}}}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\;},
+=\frac{\theta_{\mathrm{vac}}}{8\pi^2}\int\mathrm{tr}\bigl(F\wedge F\bigr)\;},
 $$
 
-so that $S_\theta=\theta_{\mathrm{vac}}\,Ϙ$ with the charge normalisation used here, since $\int\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}=4\int\mathrm{Tr}(F\wedge F)=32\pi^2Ϙ$. In the five-block decomposition of the Standard Model density this term is $\mathcal L_{1,\mathrm{top}}$, the block with no row. It is a total derivative,
+so that $S_\theta=\theta_{\mathrm{vac}}\,Ϙ$ with the charge normalisation used here, since $\int\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}=4\int\mathrm{tr}(F\wedge F)=32\pi^2Ϙ$. In the five-block decomposition of the Standard Model density this term is $\mathcal L_{1,\mathrm{top}}$, the block with no row. It is a total derivative,
 
 $$
 \sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}
@@ -209,7 +209,7 @@ The field content is carried by the gradient and by the value subscript: the gra
 | $\theta_{\mathrm{vac}}$ | Theta angle; coefficient of the topological term |
 | $S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}$ | Theta term of the action |
 | $F_{\mathrm{dual},\imath\jmath}=\frac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ | Hodge dual field strength |
-| $Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}(F\wedge F)$ | Topological charge, $Ϙ\in\mathbb Z$ |
+| $Ϙ=\frac{1}{8\pi^2}\int\mathrm{tr}(F\wedge F)$ | Topological charge, $Ϙ\in\mathbb Z$ |
 | $J_{\mathrm{CS},\imath}$ | Chern–Simons current, $\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural}$ |
 | $Z(\theta_{\mathrm{vac}})=\sum_Ϙ \exp(iϘ\theta_{\mathrm{vac}})Z_Ϙ$ | Theta-dependent partition function, period $2\pi$ |
 | $\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q$ | Physical CP-violating parameter |

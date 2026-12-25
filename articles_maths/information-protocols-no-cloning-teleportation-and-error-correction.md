@@ -42,7 +42,7 @@ form an orthonormal basis of $H\otimes H$.
 
 *Proof.* For the outcome $k$, the unnormalised post-measurement state on $B$ is
 $$
-\sigma_k=\operatorname{Tr}_{A'A}\Bigl((|\Omega_k\rangle\langle\Omega_k|\otimes1_B)(\rho_A\otimes|\Omega\rangle\langle\Omega|)\Bigr)
+\sigma_k=\operatorname{tr}_{A'A}\Bigl((|\Omega_k\rangle\langle\Omega_k|\otimes1_B)(\rho_A\otimes|\Omega\rangle\langle\Omega|)\Bigr)
 =\frac{1}{d^{2}}\,U_k^{*}\rho U_k .
 $$
 Its trace is $1/d^{2}$, so every outcome has probability $1/d^{2}$. The correction $U_k\sigma_kU_k^{*}=\rho/d^{2}$ is the same for every $k$, and summing over the $d^{2}$ outcomes gives $\rho$.

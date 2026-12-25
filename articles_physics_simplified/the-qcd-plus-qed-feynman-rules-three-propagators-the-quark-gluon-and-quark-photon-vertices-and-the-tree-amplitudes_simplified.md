@@ -35,12 +35,12 @@ and the same for a charged lepton without colour indices. Ghost propagator: $i\d
 **Absent vertices:** three-photon, four-photon, any mixed photon–gluon, any scalar or weak vertex, any four-fermion vertex.
 
 ### 3. Colour and charge factorisation
-Every amplitude splits into a colour factor from $T_{a}$ and $f_{abc}$ times a charge factor from $Q_\psi$ and $e$. A quark loop with two gluons gives $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; one photon plus one gluon gives $\mathrm{Tr}(T_{a})=0$, matching the absence of a mixed two-gluon–photon local vertex. Diagrams with $n_\gamma$ photons and $n_g$ gluons scale as $e^{n_\gamma}g_s^{n_g}$ times charges and colour tensors.
+Every amplitude splits into a colour factor from $T_{a}$ and $f_{abc}$ times a charge factor from $Q_\psi$ and $e$. A quark loop with two gluons gives $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; one photon plus one gluon gives $\mathrm{tr}(T_{a})=0$, matching the absence of a mixed two-gluon–photon local vertex. Diagrams with $n_\gamma$ photons and $n_g$ gluons scale as $e^{n_\gamma}g_s^{n_g}$ times charges and colour tensors.
 
 ### 4. Tree amplitudes
 - $q\bar q\to\gamma$: $\mathcal M=i(-ieQ_f)\sum_{\imath}\varepsilon_{\imath}\bar v\mathbf{g}_{\imath} u\,\epsilon_{\imath}$, colour $\delta_{ij}$.
 - $q\bar q\to g$: $\mathcal M=-ig_sT_{a,ij}\sum_{\imath}\varepsilon_{\imath}\bar v\mathbf{g}_{\imath} u\,\epsilon_{a,\imath}^{*}$.
-- $q\bar q\to g\gamma$: two quark-exchange diagrams in $t,u$ channels, amplitude $\propto g_s eQ_fT_{a,ij}$, colour-summed squared coefficient $\mathrm{Tr}(T_{a}T_{a})/N_c=C_F=\tfrac43$.
+- $q\bar q\to g\gamma$: two quark-exchange diagrams in $t,u$ channels, amplitude $\propto g_s eQ_fT_{a,ij}$, colour-summed squared coefficient $\mathrm{tr}(T_{a}T_{a})/N_c=C_F=\tfrac43$.
 - $q_fq_{f'}\to q_fq_{f'}$: $t$-channel gluon and photon exchanges add coherently; gluon term has $T_{a,i'i}T_{a,j'j}$, photon term has $\delta_{i'i}\delta_{j'j}Q_fQ_{f'}$.
 - $e_{-}\mu_{-}\to e_{-}\mu_{-}$: photon exchange only, since leptons are colour singlets.
 - $qg\to qg$ and $q\gamma\to q\gamma$: $s$ and $u$ quark-exchange diagrams, with colour factors $(T_{a}T_{b})_{ij}$ and $(T_{b}T_{a})_{ij}$ in the QCD case.

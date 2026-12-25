@@ -163,13 +163,13 @@ defines a duality under which $(E\widehat{\otimes}_\pi F)'$ is isometrically iso
 
 **Corollary (the finite-dimensional duality).** For $E = \mathbb{K}^m$ and $F = \mathbb{K}^n$, with $E\otimes F = M_{m,n}(\mathbb{K})$ as in the previous section, the theorem says that the nuclear norm and the operator norm are dual to one another: the supremum of $\lvert\operatorname{tr}(A^{\mathsf T}B)\rvert$ over the matrices $B$ with $\lVert B\rVert\leq1$ equals $\lVert A\rVert_{\mathrm{nuc}}$, so that $(M_{m,n},\lVert\cdot\rVert)' \cong (M_{m,n},\lVert\cdot\rVert_{\mathrm{nuc}})$ isometrically. In the diagonal case $A = \operatorname{diag}(\sigma_1,\sigma_2)$ with $\sigma_1 \geq \sigma_2 \geq 0$ the value $\sigma_1+\sigma_2$ is attained at the diagonal $B$ with entries $1$ and $\operatorname{sign}$; both norms are invariant under the changes of orthonormal bases that conjugate $A$ into that form, so the identity holds in general, and the inequality $\lvert\operatorname{tr}(A^{\mathsf T}B)\rvert \leq \lVert A\rVert_{\mathrm{nuc}}\lVert B\rVert$ has been checked on the general case, with equality at the orthogonal factor of the polar decomposition of $A$.
 
-**Example (the trace class as a predual).** For a Hilbert space $H$ the projective tensor product $H\widehat{\otimes}_\pi H'$, in which the second factor is the dual identified with the conjugate Hilbert space, is isometrically the trace class $S_1(H)$ of operators with $\operatorname{Tr}\lvert T\rvert < \infty$, and the theorem gives
+**Example (the trace class as a predual).** For a Hilbert space $H$ the projective tensor product $H\widehat{\otimes}_\pi H'$, in which the second factor is the dual identified with the conjugate Hilbert space, is isometrically the trace class $S_1(H)$ of operators with $\operatorname{tr}\lvert T\rvert < \infty$, and the theorem gives
 
 $$
 S_1(H)' \cong B(H)
 $$
 
-isometrically, with the pairing $\langle T, A\rangle = \operatorname{Tr}(TA)$. Thus the trace class is a predual of $B(H)$; in finite dimensions this is the duality of the preceding corollary.
+isometrically, with the pairing $\langle T, A\rangle = \operatorname{tr}(TA)$. Thus the trace class is a predual of $B(H)$; in finite dimensions this is the duality of the preceding corollary.
 
 **Remark.** The dual $(E\widehat{\otimes}_\varepsilon F)'$ is described in the metric theory of tensor products by the integral operators — a notion of Part III, since an integral operator factors through an $L^\infty \to L^1$ map — and the comparison of that description with the nuclear operators of *Nuclear Spaces* involves hypotheses of approximation type on $E$; these are standard results of the metric theory and are quoted where used, while the present article needs only the projective duality above.
 

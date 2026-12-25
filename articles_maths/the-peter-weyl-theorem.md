@@ -9,7 +9,7 @@ The theorem was proved by F. Peter and H. Weyl in 1927 for compact Lie groups; t
 
 The boundaries of the block hold as stated in the two preceding articles. The **representation theory** — unitary representations, irreducibility, Schur's lemma, intertwiners, the unitary dual as an object of Part II, induced representations, Mackey theory, type classification, property (T) — is Part II's: *Representation Theory of Locally Compact Groups*, *Induced Representations of Locally Compact Groups*, *Mackey Theory*, *Type I Groups*. The **Haar measure** is *Locally Compact Groups and Haar Measure*, in this Part. The **general measure theory** — the integral, $L^{n}$ spaces, Fubini, the Stone–Weierstrass theorem — is *Measure Theory and Integration* and *Modes of Convergence*, in the Foundations slot of this Part, and the **functional analysis** — the spectral theorem for compact self-adjoint operators, Hilbert–Schmidt operators — is standard and is quoted as it is used, its development in this Part belonging to the laterin the Analysis on Linear Spaces slot. The **abelian theory** is *Harmonic Analysis on Groups*, and the **general non-abelian theory** is not developed here.
 
-Throughout, $K$ is a compact Hausdorff group with normalised Haar measure $dk$, $\int_K dk = 1$; $\operatorname{Irr}(K)$ is the set of equivalence classes of irreducible unitary representations, $\mathcal{H}_\pi$ the finite-dimensional representation space, $d_\pi = \dim\mathcal{H}_\pi$, $\pi_{ij}(k) = \langle\pi(k)e_j,e_i\rangle$ the matrix coefficients in an orthonormal basis, $\chi_\pi = \operatorname{Tr}\pi$ the character, $\lambda$ and $\rho$ the left and right regular representations on $L^2(K)$, and $A(K)$ the representative-function algebra. The unitary dual is written $\operatorname{Irr}(K)$, not $\widehat{K}$. No physics is invoked.
+Throughout, $K$ is a compact Hausdorff group with normalised Haar measure $dk$, $\int_K dk = 1$; $\operatorname{Irr}(K)$ is the set of equivalence classes of irreducible unitary representations, $\mathcal{H}_\pi$ the finite-dimensional representation space, $d_\pi = \dim\mathcal{H}_\pi$, $\pi_{ij}(k) = \langle\pi(k)e_j,e_i\rangle$ the matrix coefficients in an orthonormal basis, $\chi_\pi = \operatorname{tr}\pi$ the character, $\lambda$ and $\rho$ the left and right regular representations on $L^2(K)$, and $A(K)$ the representative-function algebra. The unitary dual is written $\operatorname{Irr}(K)$, not $\widehat{K}$. No physics is invoked.
 
 ## The Statement
 
@@ -197,7 +197,7 @@ The Peter–Weyl theorem states that for a compact group $K$ the representative-
 | $\operatorname{Irr}(K)$ | Equivalence classes of irreducible unitary representations |
 | $\mathcal{H}_\pi$, $d_\pi$ | Representation space and its finite dimension |
 | $\pi_{ij}(k) = \langle\pi(k)e_j,e_i\rangle$ | Matrix coefficients |
-| $\chi_\pi = \operatorname{Tr}\pi$ | Character |
+| $\chi_\pi = \operatorname{tr}\pi$ | Character |
 | $\lambda$, $\rho$ | Left and right regular representations on $L^2(K)$ |
 | $T_f h = f*h$ | Convolution operator with $f$ |
 | $h^{\#}(x) = \overline{h(x^{-1})}$ | The adjoint-producing involution |

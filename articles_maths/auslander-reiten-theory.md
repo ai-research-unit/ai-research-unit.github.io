@@ -37,9 +37,9 @@ is an **almost split sequence**, or **Auslander–Reiten sequence**, if it does 
 
 **Theorem (Auslander–Reiten).** Let $A$ be a finite-dimensional $k$-algebra. For every indecomposable finite-dimensional module $N$ that is not projective there is an almost split sequence $0\to\tau N\to M\to N\to0$, and it is unique up to isomorphism of short exact sequences; dually for every indecomposable $L$ that is not injective there is an almost split sequence $0\to L\to M\to\tau^{-1}L\to0$. The middle term $M$ is a direct sum of copies of the indecomposable modules $X$ occurring in irreducible morphisms $\tau N\to X$ and $X\to N$, with multiplicities equal to the dimensions of the spaces of irreducible morphisms.
 
-*Proof (in outline).* The existence is proved by constructing, for a non-projective $N$, a minimal **right** almost split map $M\to N$ out of the direct sum of the indecomposables $X$ for which there is an irreducible morphism $X\to N$; the map is obtained from a minimal projective presentation of $N$ by applying the transpose $\operatorname{Tr}$ and the duality $D=\operatorname{Hom}_k(-,k)$, its kernel is $\tau N=D\operatorname{Tr}N$, and the resulting class in $\operatorname{Ext}^1_A(N,\tau N)$ is the required sequence. Uniqueness follows because two such sequences have the same class up to the action of the automorphism group of $N$. The multiplicities are computed from the irreducibility quotient of the previous proposition.
+*Proof (in outline).* The existence is proved by constructing, for a non-projective $N$, a minimal **right** almost split map $M\to N$ out of the direct sum of the indecomposables $X$ for which there is an irreducible morphism $X\to N$; the map is obtained from a minimal projective presentation of $N$ by applying the transpose $\operatorname{tr}$ and the duality $D=\operatorname{Hom}_k(-,k)$, its kernel is $\tau N=D\operatorname{tr}N$, and the resulting class in $\operatorname{Ext}^1_A(N,\tau N)$ is the required sequence. Uniqueness follows because two such sequences have the same class up to the action of the automorphism group of $N$. The multiplicities are computed from the irreducibility quotient of the previous proposition.
 
-**Definition.** The **transpose** of a module $M$ with minimal projective presentation $P_1\to P_0\to M\to0$ is $\operatorname{Tr}M=\operatorname{coker}(\operatorname{Hom}_A(P_0,A)\to\operatorname{Hom}_A(P_1,A))$, and the **Auslander–Reiten translation** of a module $N$ without projective summands is $\tau N=D\operatorname{Tr}N$.
+**Definition.** The **transpose** of a module $M$ with minimal projective presentation $P_1\to P_0\to M\to0$ is $\operatorname{tr}M=\operatorname{coker}(\operatorname{Hom}_A(P_0,A)\to\operatorname{Hom}_A(P_1,A))$, and the **Auslander–Reiten translation** of a module $N$ without projective summands is $\tau N=D\operatorname{tr}N$.
 
 **Theorem (Auslander–Reiten formula).** Let $A$ be a finite-dimensional $k$-algebra, and let $\underline{\operatorname{Hom}}$ denote $\operatorname{Hom}$ modulo the morphisms that factor through a projective module and $\overline{\operatorname{Hom}}$ the same modulo the morphisms that factor through an injective module. For every finite-dimensional module $M$ without projective summands and every finite-dimensional module $N$ there is a natural isomorphism
 $$
@@ -66,14 +66,14 @@ $$
 in which $P_0$ is a projective cover of $M$ and $P_1$ is a projective cover of the kernel of the cover. It is unique up to a non-canonical isomorphism, and the syzygy $\Omega M=\ker f$ is well defined up to projective summands; the **transpose** of $M$ is
 
 $$
-\operatorname{Tr}M=\operatorname{coker}\bigl(\operatorname{Hom}_A(f,A):\operatorname{Hom}_A(P_0,A)\to\operatorname{Hom}_A(P_1,A)\bigr),
+\operatorname{tr}M=\operatorname{coker}\bigl(\operatorname{Hom}_A(f,A):\operatorname{Hom}_A(P_0,A)\to\operatorname{Hom}_A(P_1,A)\bigr),
 $$
 
-which has no projective summands when $M$ has none, and $\operatorname{Tr}$ is a contravariant functor on the stable category.
+which has no projective summands when $M$ has none, and $\operatorname{tr}$ is a contravariant functor on the stable category.
 
-**Proposition.** The transpose satisfies $\operatorname{Tr}\operatorname{Tr}M\cong M$ for modules without projective summands, and it exchanges the projective and injective dimensions. The Auslander–Reiten translation is $\tau=D\operatorname{Tr}$ and the inverse translation is $\tau^{-1}=\operatorname{Tr}D$, so that $\tau$ and $\tau^{-1}$ are mutually inverse on the stable categories.
+**Proposition.** The transpose satisfies $\operatorname{tr}\operatorname{tr}M\cong M$ for modules without projective summands, and it exchanges the projective and injective dimensions. The Auslander–Reiten translation is $\tau=D\operatorname{tr}$ and the inverse translation is $\tau^{-1}=\operatorname{tr}D$, so that $\tau$ and $\tau^{-1}$ are mutually inverse on the stable categories.
 
-*Proof.* The double transpose is the identity on the stable category, computed from the same minimal presentation, because the two Hom-dualities compose to the identity up to the canonical identification of a module with its double dual over a field. The dimension statement is that the transpose of a projective resolution of $M$ is an injective coresolution of $\operatorname{Tr}M$ under the duality. The formula for $\tau$ is the definition, and the inverse is obtained by dualising the presentation.
+*Proof.* The double transpose is the identity on the stable category, computed from the same minimal presentation, because the two Hom-dualities compose to the identity up to the canonical identification of a module with its double dual over a field. The dimension statement is that the transpose of a projective resolution of $M$ is an injective coresolution of $\operatorname{tr}M$ under the duality. The formula for $\tau$ is the definition, and the inverse is obtained by dualising the presentation.
 
 **Example.** For $A=kQ$ the path algebra of an acyclic quiver and a vertex $i$, the minimal projective presentation of the simple module $S_i$ is $0\to\bigoplus_{s(a)=i}P_{t(a)}\to P_i\to S_i\to0$, minimal because the kernel has no projective summand in the acyclic case; the transpose and the dual give the dimension vector $\underline{\dim}\,\tau S_i$, the reflection of $\underline{\dim}S_i$ in the corresponding simple root.
 
@@ -133,7 +133,7 @@ and the six irreducible morphisms occurring in them are the six arrows of the qu
 
 **Definition.** The **Nakayama functor** is $\nu=D\operatorname{Hom}_A(-,A):\mathrm{mod}\,A\to\mathrm{mod}\,A$, and the **inverse Nakayama functor** is $\nu^{-1}=\operatorname{Hom}_A(D(A),-)$. The functor $\nu$ is right exact and sends the projective $P_i$ to the injective $I_i$; it is an equivalence if and only if $A$ is self-injective.
 
-**Proposition.** The composition $\nu^{-1}\circ\nu$ is isomorphic to the identity on the full subcategory of modules without projective summands, and $\nu$ induces an equivalence between the projectives and the injectives. Moreover on the stable category the translation is $\tau=D\operatorname{Tr}=\nu^{-1}\circ\Omega$ in the sense that there is a natural isomorphism $\underline{\operatorname{Hom}}_A(\tau M,N)\cong D\operatorname{Ext}^1_A(N,M)$ for modules without projective summands.
+**Proposition.** The composition $\nu^{-1}\circ\nu$ is isomorphic to the identity on the full subcategory of modules without projective summands, and $\nu$ induces an equivalence between the projectives and the injectives. Moreover on the stable category the translation is $\tau=D\operatorname{tr}=\nu^{-1}\circ\Omega$ in the sense that there is a natural isomorphism $\underline{\operatorname{Hom}}_A(\tau M,N)\cong D\operatorname{Ext}^1_A(N,M)$ for modules without projective summands.
 
 *Proof.* The Nakayama functor is the functor represented by $D(A)$ composed with the duality, and the identification $\nu P_i\cong I_i$ is the definition of the injective hull of the simple module at $i$. The syzygy $\Omega M$ is the kernel of a projective cover, and the transpose of $M$ is the dual of the syzygy under the Nakayama identification, from which the two formulas follow.
 
@@ -154,7 +154,7 @@ The Auslander–Reiten quiver assembles this data into a translation quiver with
 | $\underline{\operatorname{Hom}}_A$, $\overline{\operatorname{Hom}}_A$ | Hom modulo morphisms factoring through projectives, injectives |
 | $\Gamma(A)$ | Auslander–Reiten quiver |
 | $\tau$, $\tau^{-1}$ | Auslander–Reiten translation and its inverse |
-| $\operatorname{Tr}M$ | transpose of $M$ |
+| $\operatorname{tr}M$ | transpose of $M$ |
 | $\nu=D\operatorname{Hom}_A(-,A)$ | Nakayama functor |
 | $D=\operatorname{Hom}_k(-,k)$ | duality |
 | $\underline{\mathrm{mod}}\,A$, $\overline{\mathrm{mod}}\,A$ | stable categories modulo projectives, injectives |

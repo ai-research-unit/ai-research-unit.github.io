@@ -69,7 +69,7 @@ $$
 The promotion supplies the algebra; the state supplies $\vec s$. The entropy
 
 $$
-S(\tilde\rho_\Psi)=-\operatorname{Tr}(\tilde\rho_\Psi\log\tilde\rho_\Psi)
+S(\tilde\rho_\Psi)=-\operatorname{tr}(\tilde\rho_\Psi\log\tilde\rho_\Psi)
 =-\sum_{\pm}\tfrac12(1\pm\lvert\vec s\rvert)\log\tfrac12(1\pm\lvert\vec s\rvert)
 $$
 

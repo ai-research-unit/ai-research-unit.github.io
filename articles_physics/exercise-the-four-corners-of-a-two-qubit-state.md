@@ -107,11 +107,11 @@ $$
 
 ## Problem 4: The Reduction
 
-**Statement.** Show that $\operatorname{Tr}_2\rho$ equals the sum of the reductions of the diagonal corners, and compute it for the three states.
+**Statement.** Show that $\operatorname{tr}_2\rho$ equals the sum of the reductions of the diagonal corners, and compute it for the three states.
 
-**Solution.** By *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*, $\operatorname{Tr}_2\rho=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over a family $\{Q_l\}$ on the second factor. Take the family to be the two projectors of the second qubit's basis; the sum keeps exactly the entries whose second index agrees in row and column, so it keeps every entry of $A_{11}$ and $A_{22}$ that is already diagonal in the second index, and it kills $A_{12}$ and $A_{21}$ on these three states because their only entries are off-diagonal there. Tracing out the second index then gives $\operatorname{diag}(p_{0},p_{1})$.
+**Solution.** By *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*, $\operatorname{tr}_2\rho=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over a family $\{Q_l\}$ on the second factor. Take the family to be the two projectors of the second qubit's basis; the sum keeps exactly the entries whose second index agrees in row and column, so it keeps every entry of $A_{11}$ and $A_{22}$ that is already diagonal in the second index, and it kills $A_{12}$ and $A_{21}$ on these three states because their only entries are off-diagonal there. Tracing out the second index then gives $\operatorname{diag}(p_{0},p_{1})$.
 
-| state | $\operatorname{Tr}_2\rho$ |
+| state | $\operatorname{tr}_2\rho$ |
 | --- | --- |
 | $\tilde Q_{\Phi_{+}}$ | $\tfrac12\mathrm I$ |
 | $\tilde Q_{\mathrm{id},00}$ | $\operatorname{diag}(1,0)$ |

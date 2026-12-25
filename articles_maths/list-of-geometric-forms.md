@@ -23,7 +23,7 @@ The bilinear form is the basic datum: a rule linear in each argument, represente
 | a $\sigma$-sesquilinear form | linear in one argument and $\sigma$-linear in the other for an involution $\sigma$ of the ring | *Hilbert Algebras* |
 | a Hermitian form $s(x,y)$ | $s(x,y) = \sigma(s(y,x))$; the diagonal $\mathfrak{Q}(x) = s(x,x)$ is a quadratic form over the fixed ring | *Hilbert Algebras* |
 | the Hermitian Gram matrix $H$ | $H^\dagger = \sigma(H)^T = H$; the unitary group is its isometry group | *Hilbert Algebras*; *The Unitary and Symplectic Groups* |
-| the trace form $T(x,y) = \operatorname{Tr}(m_{xy})$ | the regular trace of a finite-dimensional algebra; the reduced trace form in the central simple case | *Hilbert Algebras* |
+| the trace form $T(x,y) = \operatorname{tr}(m_{xy})$ | the regular trace of a finite-dimensional algebra; the reduced trace form in the central simple case | *Hilbert Algebras* |
 | the reduced norm $\operatorname{Nrd}$ | the norm of a central simple algebra of degree $d$; a form of dimension $d^2$ | *Hilbert Algebras* |
 
 ## The Quadratic Forms
@@ -134,7 +134,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 | $Sp(V,\omega)$ | the symplectic group |
 | $W(F)$, $GW(F)$, $I$ | the Witt ring, the Grothendieck–Witt ring, the fundamental ideal |
 | $\langle\!\langle a_1,\ldots,a_n\rangle\!\rangle$ | a Pfister form |
-| $N$, $\operatorname{Nrd}$, $\operatorname{Tr}$, $\operatorname{Trd}$ | a norm, the reduced norm, the trace and reduced trace |
+| $N$, $\operatorname{Nrd}$, $\operatorname{tr}$, $\operatorname{Trd}$ | a norm, the reduced norm, the trace and reduced trace |
 | $s(x,y)$, $\sigma$, $A^\sigma$ | a sesquilinear form, an involution, its fixed ring |
 
 ## Further Reading

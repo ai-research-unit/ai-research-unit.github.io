@@ -68,7 +68,7 @@ confinement, not the value of $\theta$.
 
 Unit metric $(1,1,1,1)$ with $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$; every index low, every contraction weighted by
 $\varepsilon_{\imath}$ with $\varepsilon_t=+1$; $T_a=\digamma_{\mathrm{gmn},a}/2$ and
-$\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; gauge parameter $\zeta$; theta normalised so that
+$\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$; gauge parameter $\zeta$; theta normalised so that
 $\int\sum F F_{\mathrm{dual}}=32\pi^2\varkappa$ with $\varkappa$ an integer; and
 $\beta_{g_s}=-g_s^3b_0/(16\pi^2)$ with $b_0=11-\tfrac23N_f$.
 

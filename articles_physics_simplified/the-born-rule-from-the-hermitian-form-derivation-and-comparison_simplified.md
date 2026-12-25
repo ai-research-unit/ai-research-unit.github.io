@@ -40,7 +40,7 @@ For a pure state $\widetilde Q_{\Psi,\mathrm{id}}(\vec s)$ the pure-state overla
 
 ### 4. Comparison with the Hilbert-space rule
 
-Under the $*$-isomorphism $\mathbb B\cong\mathsf M_2(\mathbb C)$ the formula is $\operatorname{Tr}(\varrho E)$. The structural differences are that the state is an element rather than a vector ray, the observable is an element of the same sector, the pairing is the algebra's Hermitian form, and the central phase has already disappeared before the weight is formed. The empirical bridge from weights to frequencies is still a postulate, in both frameworks.
+Under the $*$-isomorphism $\mathbb B\cong\mathsf M_2(\mathbb C)$ the formula is $\operatorname{tr}(\varrho E)$. The structural differences are that the state is an element rather than a vector ray, the observable is an element of the same sector, the pairing is the algebra's Hermitian form, and the central phase has already disappeared before the weight is formed. The empirical bridge from weights to frequencies is still a postulate, in both frameworks.
 
 ## Worked Check
 

@@ -3,14 +3,14 @@
 ----> <a href="../articles_physics/the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{Tr}\,e^{-H/T}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(T)^{4}$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e_{-}}=n_{e_{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
+**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{tr}\,e^{-H/T}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(T)^{4}$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e_{-}}=n_{e_{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
 
 ### 1. The trace and its factorisation
 
-The thermal state is $\rho=Z^{-1}e^{-H/T}$ with $Z=\mathrm{Tr}\,e^{-H/T}$, and every expectation is $\mathrm{Tr}(\rho\,\mathcal O)$; the two statistics enter through the trace's basis, bosons with $+$ and fermions with $-$. Because $H=\sum_r\omega_r n_r$ and the modes are independent, the trace factorises into a product of geometric series:
+The thermal state is $\rho=Z^{-1}e^{-H/T}$ with $Z=\mathrm{tr}\,e^{-H/T}$, and every expectation is $\mathrm{tr}(\rho\,\mathcal O)$; the two statistics enter through the trace's basis, bosons with $+$ and fermions with $-$. Because $H=\sum_r\omega_r n_r$ and the modes are independent, the trace factorises into a product of geometric series:
 
 $$
 Z_{\mathrm B}=\prod_r\bigl(1-e^{-\omega_r/T}\bigr)^{-1},

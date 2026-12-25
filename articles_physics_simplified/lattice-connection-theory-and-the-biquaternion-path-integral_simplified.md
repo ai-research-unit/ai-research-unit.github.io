@@ -52,7 +52,7 @@ $$
 
 with $\beta$ the lattice coupling; it is invariant because the scalar part of each plaquette is, real and bounded below because twice that scalar part lies in $[-2,2]$, and its small-$a$ limit is the Yang–Mills action.
 
-Expanding, $\frac{2}{N}\mathrm{Re}\,\mathrm{Sc}\,\tilde{U}_{\imath\jmath}=1-\frac{a^4\kappa^2}{2N}\mathrm{Tr}\bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\bigr)+O(a^6)$, and the numerical check confirmed the coefficient — the ratio of measured deficit to $\frac{a^4\kappa^2}{2N}\mathrm{Tr}(\sum F F)$ was $1$ to better than one part in $10^{3}$ at $a=2\times10^{-3}$.
+Expanding, $\frac{2}{N}\mathrm{Re}\,\mathrm{Sc}\,\tilde{U}_{\imath\jmath}=1-\frac{a^4\kappa^2}{2N}\mathrm{tr}\bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\bigr)+O(a^6)$, and the numerical check confirmed the coefficient — the ratio of measured deficit to $\frac{a^4\kappa^2}{2N}\mathrm{tr}(\sum F F)$ was $1$ to better than one part in $10^{3}$ at $a=2\times10^{-3}$.
 
 Matching to the Euclidean density gives $\beta=\frac{2N}{\kappa^2}=\frac{4}{\kappa^2}$ for $N=2$: the lattice coupling is not an independent parameter but the reciprocal square of the continuum coupling, and the continuum limit is $\kappa\to0$, $\beta\to\infty$, with the physical scale fixed.
 
@@ -60,7 +60,7 @@ Matching to the Euclidean density gives $\beta=\frac{2N}{\kappa^2}=\frac{4}{\kap
 
 The Faddeev–Popov determinant and its ghosts are absent, because the integration variable is the group element $\tilde{U}_{\imath}(n)$ itself and not the algebra element $\mathcal{A}_{\imath}$, so the redundancy is a finite-dimensional compact symmetry and the integral converges without fixing a representative — the fixing determinant reappearing only in the continuum description.
 
-The Euclidean theory has a transfer matrix: writing the lattice as a three-dimensional lattice with a time direction, the weight factorises into transfer matrices between consecutive slices, $Z=\mathrm{Tr}\,T^{N_t}$, with the standard positivity properties of the Wilson action.
+The Euclidean theory has a transfer matrix: writing the lattice as a three-dimensional lattice with a time direction, the weight factorises into transfer matrices between consecutive slices, $Z=\mathrm{tr}\,T^{N_t}$, with the standard positivity properties of the Wilson action.
 
 ### 4. Strong coupling: the area law
 
@@ -106,4 +106,4 @@ The unit-quaternion lattice makes the biquaternion path integral a finite produc
 
 - The introduction's companion-article list, the full regulator discussion, the discrete-covariant-derivative variants, the transfer-matrix proof, the strong-coupling derivation in detail, the informational reading of confinement, the section on the algebra's integral orders as a simulation lattice, the summary, the notation table and the further reading.
 
-Kept: the claim with the link variable and the failure of the formal measure; the four-row regulator table; the measure with the Haar element $dU$ and its normalisation; the transformation law and the discrete covariant derivative; the plaquette with the $a^2\kappa F$ identity and the numerical check on a generic configuration; the Wilson action with $N=2$, its invariance and boundedness; the expansion and the one-part-in-$10^3$ check at $a=2\times10^{-3}$; $\beta=2N/\kappa^2=4/\kappa^2$; the absence of ghosts with its reason; the transfer matrix $Z=\mathrm{Tr}\,T^{N_t}$; the four group integrals including the $N\ge3$ vanishing; the area law with $V(r)\sim\sigma r$ and the string tension; the $N=2$ Bessel identity with its exact form; the two-regime remark; the running with $22/3$; the three placing remarks; and the supplied/not-supplied items.
+Kept: the claim with the link variable and the failure of the formal measure; the four-row regulator table; the measure with the Haar element $dU$ and its normalisation; the transformation law and the discrete covariant derivative; the plaquette with the $a^2\kappa F$ identity and the numerical check on a generic configuration; the Wilson action with $N=2$, its invariance and boundedness; the expansion and the one-part-in-$10^3$ check at $a=2\times10^{-3}$; $\beta=2N/\kappa^2=4/\kappa^2$; the absence of ghosts with its reason; the transfer matrix $Z=\mathrm{tr}\,T^{N_t}$; the four group integrals including the $N\ge3$ vanishing; the area law with $V(r)\sim\sigma r$ and the string tension; the $N=2$ Bessel identity with its exact form; the two-regime remark; the running with $22/3$; the three placing remarks; and the supplied/not-supplied items.

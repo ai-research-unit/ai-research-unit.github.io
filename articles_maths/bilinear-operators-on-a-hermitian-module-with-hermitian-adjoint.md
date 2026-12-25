@@ -65,7 +65,7 @@ span the space of bilinear forms on $S$, and every bilinear form is a linear com
 
 **Proof.** The dagger acts on a blade by $\Gamma_A^{\dagger} = \sigma(\alpha(\Gamma_A^{r})) = (-1)^{|A|(|A|-1)/2}(-1)^{|A|}\sigma(\Gamma_A) = (-1)^{T_{|A|}}\sigma(\Gamma_A)$ with $T_{|A|} = |A|(|A|+1)/2$ the triangular number, which is even exactly for $|A|\equiv0,3\pmod4$; the covariant inherits the sign by the corollary above. This was checked on the blades of $\mathrm{Cl}_{2,0}(\mathbb{C})$, $\mathrm{Cl}_{0,3}(\mathbb{R})$ and $\mathrm{Cl}_{3,0}(\mathbb{R})$: degrees $0$ and $3$ self-adjoint, degrees $1$ and $2$ anti-self-adjoint.
 
-**Remark (the Fierz coefficients).** The expansion of a bilinear form in the covariants $b_A$ is the **Fierz rearrangement**. Because the blades are orthogonal for the trace form of *The Blade Form and the Hermitian Structure with Hermitian Adjoint*, the coefficient of $b_A$ in a form $b$ is $\mathrm{Tr}(\rho(\Gamma_A)^{*}T_b)$ up to the normalisation of the trace form, so the expansion is obtained by orthogonality and is a finite computation on the algebra.
+**Remark (the Fierz coefficients).** The expansion of a bilinear form in the covariants $b_A$ is the **Fierz rearrangement**. Because the blades are orthogonal for the trace form of *The Blade Form and the Hermitian Structure with Hermitian Adjoint*, the coefficient of $b_A$ in a form $b$ is $\mathrm{tr}(\rho(\Gamma_A)^{*}T_b)$ up to the normalisation of the trace form, so the expansion is obtained by orthogonality and is a finite computation on the algebra.
 
 ## The Invariance Under the Slice
 

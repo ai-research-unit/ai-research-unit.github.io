@@ -60,7 +60,7 @@ The operator built from a functional is $L_{u_0}R_{\digamma_{\mathrm{map}}}=u_0\
 
 ### The Adjoints of the Two Sides
 
-**Definition.** With the complex bilinear form $\langle X,Y\rangle=\operatorname{Tr}(X^{\mathsf T}Y)$ on the operator space, the **transpose adjoint** of $L_A$ is $L_{A^{\mathsf T}}$; with the Hermitian form $\langle X,Y\rangle_{H}=\operatorname{Tr}(X^{\dagger}Y)$ the **Hermitian adjoint** is $L_{A^{\dagger}}$.
+**Definition.** With the complex bilinear form $\langle X,Y\rangle=\operatorname{tr}(X^{\mathsf T}Y)$ on the operator space, the **transpose adjoint** of $L_A$ is $L_{A^{\mathsf T}}$; with the Hermitian form $\langle X,Y\rangle_{H}=\operatorname{tr}(X^{\dagger}Y)$ the **Hermitian adjoint** is $L_{A^{\dagger}}$.
 
 **Proposition (the two adjoints of the left operator).** For every $A$ and every $u,v$,
 $$
@@ -457,7 +457,7 @@ for every $M$.
 
 ### The Transpose Adjoint
 
-**Definition.** With the complex bilinear form $\langle X,Y\rangle=\operatorname{Tr}(X^{\mathsf T}Y)$ on $M_2(\mathbb{C})$, the **transpose adjoint** of $T$ is the unique $T^{\mathsf T}$ with $\langle TX,Y\rangle=\langle X,T^{\mathsf T}Y\rangle$.
+**Definition.** With the complex bilinear form $\langle X,Y\rangle=\operatorname{tr}(X^{\mathsf T}Y)$ on $M_2(\mathbb{C})$, the **transpose adjoint** of $T$ is the unique $T^{\mathsf T}$ with $\langle TX,Y\rangle=\langle X,T^{\mathsf T}Y\rangle$.
 
 **Proposition (the transpose swaps the slots).** For every pair,
 $$
@@ -483,7 +483,7 @@ that is $\digamma_{\mathrm{map}} u^{\mathsf T}$ in coordinates.
 
 ### The Hermitian Adjoint
 
-**Definition.** With $\langle X,Y\rangle_{H}=\operatorname{Tr}(X^{\dagger}Y)$, the **Hermitian adjoint** of $L_{u}R_{\digamma_{\mathrm{map}}}$ is
+**Definition.** With $\langle X,Y\rangle_{H}=\operatorname{tr}(X^{\dagger}Y)$, the **Hermitian adjoint** of $L_{u}R_{\digamma_{\mathrm{map}}}$ is
 $$
 \bigl(L_{u}R_{\digamma_{\mathrm{map}}}\bigr)^{\dagger}=L_{\bar\digamma_{\mathrm{map}}}R_{\bar u}=\bar\digamma_{\mathrm{map}}\,\bar u^{\mathsf T}.
 $$

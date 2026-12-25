@@ -17,7 +17,7 @@ This article assembles the arithmetic of number fields: the ring of integers and
 **Definition.** Let $\sigma_1, \ldots, \sigma_n$ be the distinct embeddings $K \hookrightarrow \mathbb{C}$. The **discriminant** of an $n$-tuple $\alpha_1, \ldots, \alpha_n \in K$ is
 
 $$
-\operatorname{disc}(\alpha_1, \ldots, \alpha_n) = \Bigl(\det\bigl(\sigma_i(\alpha_j)\bigr)_{i,j=1}^{n}\Bigr)^{2} = \det\bigl(\operatorname{Tr}_{K/\mathbb{Q}}(\alpha_i\alpha_j)\bigr)_{i,j=1}^{n},
+\operatorname{disc}(\alpha_1, \ldots, \alpha_n) = \Bigl(\det\bigl(\sigma_i(\alpha_j)\bigr)_{i,j=1}^{n}\Bigr)^{2} = \det\bigl(\operatorname{tr}_{K/\mathbb{Q}}(\alpha_i\alpha_j)\bigr)_{i,j=1}^{n},
 $$
 
 and the two expressions agree. If $K = \mathbb{Q}(\alpha)$ with $f \in \mathbb{Q}[x]$ the minimal polynomial of $\alpha$, then
@@ -184,7 +184,7 @@ so that the **rank** of the group of invertibles is $r_1 + r_2 - 1$; the free pa
 **Definition.** Let $L/K$ be a finite extension of number fields. The **inverse different** is
 
 $$
-\mathrm{D}_{L/K}^{-1} = \{x \in L : \operatorname{Tr}_{L/K}(x\,\mathcal{O}_L) \subseteq \mathcal{O}_K\},
+\mathrm{D}_{L/K}^{-1} = \{x \in L : \operatorname{tr}_{L/K}(x\,\mathcal{O}_L) \subseteq \mathcal{O}_K\},
 $$
 
 a fractional ideal of $L$ containing $\mathcal{O}_L$; its inverse $\mathrm{D}_{L/K}$ is the **different**, a nonzero ideal of $\mathcal{O}_L$, and the **relative discriminant** is $\mathrm{d}_{L/K} = \operatorname{N}_{L/K}(\mathrm{D}_{L/K})$, an ideal of $\mathcal{O}_K$. For $K = \mathbb{Q}$ one has $\operatorname{N}(\mathrm{d}_{L/\mathbb{Q}}) = \lvert d_L\rvert$.
@@ -197,7 +197,7 @@ a fractional ideal of $L$ containing $\mathcal{O}_L$; its inverse $\mathrm{D}_{L
 
 **(c)** If $L/K$ is Galois with group $G$ and $\mathrm{p}$ is unramified, then $\mathrm{D}_{L/K} = (1)$ over $\mathrm{p}$, and the Frobenius element $\operatorname{Frob}_{\mathrm{P}}$ of *Class Field Theory* describes the splitting completely.
 
-**Proof sketch.** (a) The trace pairing $L \times L \to K$, $(x,y) \mapsto \operatorname{Tr}_{L/K}(xy)$, is nondegenerate, and its behaviour modulo $\mathrm{P}$ is governed by the residue extension; the pairing is nondegenerate on $\mathcal{O}_L/\mathrm{P}$ exactly when the residue extension is separable with the same degree as the field extension, which by the fundamental identity means $e = 1$. (b) Norms of prime ideals are prime powers, so the prime divisors are the same. (c) If $e = 1$ then the different is coprime to $\mathrm{P}$ by (a), so it is the unit ideal above $\mathrm{p}$.
+**Proof sketch.** (a) The trace pairing $L \times L \to K$, $(x,y) \mapsto \operatorname{tr}_{L/K}(xy)$, is nondegenerate, and its behaviour modulo $\mathrm{P}$ is governed by the residue extension; the pairing is nondegenerate on $\mathcal{O}_L/\mathrm{P}$ exactly when the residue extension is separable with the same degree as the field extension, which by the fundamental identity means $e = 1$. (b) Norms of prime ideals are prime powers, so the prime divisors are the same. (c) If $e = 1$ then the different is coprime to $\mathrm{P}$ by (a), so it is the unit ideal above $\mathrm{p}$.
 
 **Theorem (conductor–discriminant formula).** Let $L/K$ be a finite abelian extension and let $\widehat{G}$ be the group of irreducible characters of $G = \operatorname{gal}(L/K)$. Then
 
@@ -259,7 +259,7 @@ Nonzero ideals of $\mathcal{O}_K$ factor uniquely into prime ideals, the class g
 | $r_1$, $r_2$ | Number of real embeddings; number of conjugate pairs of complex embeddings |
 | $\mathcal{O}_K$, $\mathcal{O}_L$ | Rings of integers |
 | $\sigma_1, \ldots, \sigma_n$ | The distinct embeddings $K \hookrightarrow \mathbb{C}$ |
-| $\operatorname{Tr}_{K/\mathbb{Q}}$, $\operatorname{N}_{K/\mathbb{Q}}$ | Field trace and norm |
+| $\operatorname{tr}_{K/\mathbb{Q}}$, $\operatorname{N}_{K/\mathbb{Q}}$ | Field trace and norm |
 | $\operatorname{disc}(\alpha_1,\ldots,\alpha_n)$ | Discriminant of an $n$-tuple |
 | $d_K$ | Discriminant of $K$ |
 | $\mathrm{p}, \mathrm{P}$ | Nonzero prime ideals of $\mathcal{O}_K$, of $\mathcal{O}_L$ over $\mathrm{p}$ |

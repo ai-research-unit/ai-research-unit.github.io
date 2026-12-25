@@ -33,7 +33,7 @@ $$
 \qquad
 T_a=\tfrac12 \vec e_a ,\ \ [T_a,T_b]=\sum_c\varepsilon_{abc}T_c ,\ \ 2\,\mathrm{Sc}(T_aT_b)=-\tfrac12\delta_{ab},
 $$
-with the connection $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\in\mathrm{SU}(2)$, the coupling $\kappa=2\pi q$, the covariant derivative $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$, the curvature $F_{\imath\jmath}=\partial/\partial R_{\imath}\,\mathcal{A}_{\jmath}-\partial/\partial R_{\jmath}\,\mathcal{A}_{\imath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, its adjoint law $F_{2,\imath\jmath}=\tilde UF_{\imath\jmath}\tilde U^{-1}$ for a unit real quaternion $\tilde U$, and the adjoint covariant derivative $D_{\imath} \tilde{Q}=\partial/\partial R_{\imath} \tilde{Q}+i\kappa[\mathcal{A}_{\imath},\tilde{Q}]$. The connection components are taken in the unnormalized basis $\vec e_a$, in which the structure constants are $f_{abc}=2\varepsilon_{abc}$; in the normalized basis $T_a=\tfrac12 \vec e_a$ the same algebra reads $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$, with $f_{abc}=\varepsilon_{abc}$, and in the Hermitian-generator realization $T_a=i\vec e_a\in\mathbb{B}_{\Psi}$ of the BRST companion it reads $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c=i\sum_c f_{abc}T_c$, with $f_{abc}=2\varepsilon_{abc}$ in that realization. The two realizations are related by the central $i$, which exchanges the sectors, and the same structure constants $f_{abc}$ serve both. The matrix trace on the $\mathfrak{su}(2)$ factor is written $\mathrm{Tr}$ and is distinct from the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$. The constants are carried in every exponent, which reads $2\pi iS$ with $\frac{1}{2\pi}$ the action quantum; no unit is set to one.
+with the connection $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\in\mathrm{SU}(2)$, the coupling $\kappa=2\pi q$, the covariant derivative $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$, the curvature $F_{\imath\jmath}=\partial/\partial R_{\imath}\,\mathcal{A}_{\jmath}-\partial/\partial R_{\jmath}\,\mathcal{A}_{\imath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, its adjoint law $F_{2,\imath\jmath}=\tilde UF_{\imath\jmath}\tilde U^{-1}$ for a unit real quaternion $\tilde U$, and the adjoint covariant derivative $D_{\imath} \tilde{Q}=\partial/\partial R_{\imath} \tilde{Q}+i\kappa[\mathcal{A}_{\imath},\tilde{Q}]$. The connection components are taken in the unnormalized basis $\vec e_a$, in which the structure constants are $f_{abc}=2\varepsilon_{abc}$; in the normalized basis $T_a=\tfrac12 \vec e_a$ the same algebra reads $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$, with $f_{abc}=\varepsilon_{abc}$, and in the Hermitian-generator realization $T_a=i\vec e_a\in\mathbb{B}_{\Psi}$ of the BRST companion it reads $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c=i\sum_c f_{abc}T_c$, with $f_{abc}=2\varepsilon_{abc}$ in that realization. The two realizations are related by the central $i$, which exchanges the sectors, and the same structure constants $f_{abc}$ serve both. The matrix trace on the $\mathfrak{su}(2)$ factor is written $\mathrm{tr}$ and is distinct from the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$. The constants are carried in every exponent, which reads $2\pi iS$ with $\frac{1}{2\pi}$ the action quantum; no unit is set to one.
 
 - Companion article *The Connection Path Integral in Biquaternionic Form*, for the abelian Faddeev–Popov construction, the fixing parameter and the propagator.
 - Companion article *The Yang–Mills Equation in Biquaternionic Form*, for the non-abelian curvature, the field equation and covariant conservation.
@@ -50,7 +50,7 @@ with the connection $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\
 
 The Yang–Mills action of the framework is the invariant density of the companion articles,
 $$
-S_{\mathrm{YM}}[\mathcal{A}]=-\int d^4r\,\mathrm{Tr}\langle\tilde{\mathcal{F}}\rangle_{\natural},
+S_{\mathrm{YM}}[\mathcal{A}]=-\int d^4r\,\mathrm{tr}\langle\tilde{\mathcal{F}}\rangle_{\natural},
 \qquad
 \tilde{\mathcal{F}}=\tilde\nabla_\Phi\mathcal{A}+\tfrac{i\kappa}{2}\,[\mathcal{A},\mathcal{A}],\qquad \mathcal{A}=\sum_a\mathcal{A}_aT_a .
 $$
@@ -73,7 +73,7 @@ Z=\int\mathcal{D}\mathcal{A}\,\exp(i\theta_{\mathrm{ym}})
 $$
 with $\mathrm{Vol}(\mathcal{G})$ the infinite volume of the group of local transformations. The factor is an artifact of the parameterization and must be removed; the Faddeev–Popov construction removes it, and in the non-abelian case it does so at the cost of the determinant and the ghosts.
 
-Throughout, $\theta_{\mathrm{ym}}:=2\pi S_{\mathrm{YM}}[\mathcal{A}]$ is real: the Yang--Mills action is $-\int d^4r\,\mathrm{Tr}\langle\tilde{\mathcal{F}},\tilde{\mathcal{F}}\rangle$, a real number for real potentials, so $\exp(i\theta_{\mathrm{ym}})$ is a phase of modulus one and the weight on each orbit is unitary.
+Throughout, $\theta_{\mathrm{ym}}:=2\pi S_{\mathrm{YM}}[\mathcal{A}]$ is real: the Yang--Mills action is $-\int d^4r\,\mathrm{tr}\langle\tilde{\mathcal{F}},\tilde{\mathcal{F}}\rangle$, a real number for real potentials, so $\exp(i\theta_{\mathrm{ym}})$ is a phase of modulus one and the weight on each orbit is unitary.
 
 ## Choice of Representative and the Faddeev–Popov Determinant
 
@@ -299,7 +299,7 @@ The algebra's contribution is therefore specific and limited: it supplies the co
 | $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\in\mathrm{SU}(2)$, $\kappa=2\pi q$ | Connection and coupling |
 | $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$, $D_{\imath} \tilde{Q}=\partial/\partial R_{\imath} \tilde{Q}+i\kappa[\mathcal{A}_{\imath},\tilde{Q}]$ | Covariant derivative; adjoint action |
 | $\tilde{\mathcal{F}}=\tilde\nabla_\Phi\mathcal{A}+\tfrac{i\kappa}{2}[\mathcal{A},\mathcal{A}]$ | Non-abelian curvature |
-| $S_{\mathrm{YM}}=-\int\mathrm{Tr}\langle\tilde{\mathcal{F}}\rangle_{\natural}$ | Yang–Mills action (matrix trace) |
+| $S_{\mathrm{YM}}=-\int\mathrm{tr}\langle\tilde{\mathcal{F}}\rangle_{\natural}$ | Yang–Mills action (matrix trace) |
 | $\mathcal{D}\mathcal{A}=\prod_{\imath}\prod_a\mathcal{D}\mathcal{A}_{\imath a}$ | Measure on $\mathrm{SU}(2)$-valued configurations |
 | $G_a[\mathcal{A}]=\sum_{\imath}\partial/\partial R_{\imath}\,\mathcal{A}_{\imath a}-\omega_a$ | Lorenz fixing condition |
 | $1=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]\int\mathcal{D}\tilde U\,\delta(G[\mathcal{A}_{\tilde U}])$ | Faddeev–Popov identity |

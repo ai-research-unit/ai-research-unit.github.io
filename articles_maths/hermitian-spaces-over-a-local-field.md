@@ -27,7 +27,7 @@ a discrete valuation ring with the unique maximal ideal $\mathfrak{p} = \{x : |x
 
 ### The Norm and the Discriminant
 
-**Definition.** For a quadratic extension $K/K_0$ with the conjugation $c$ the **norm** is $N(x) = x\,c(x)$ and the **trace** is $\operatorname{Tr}(x) = x + c(x)$, both landing in $K_0$; the group $N(K^\times)$ is an open subgroup of $K_0^\times$ of finite index, and the quotient $K_0^\times/N(K^\times)$ is the group of the **norm classes** of the extension.
+**Definition.** For a quadratic extension $K/K_0$ with the conjugation $c$ the **norm** is $N(x) = x\,c(x)$ and the **trace** is $\operatorname{tr}(x) = x + c(x)$, both landing in $K_0$; the group $N(K^\times)$ is an open subgroup of $K_0^\times$ of finite index, and the quotient $K_0^\times/N(K^\times)$ is the group of the **norm classes** of the extension.
 
 **Theorem.** For a nondegenerate Hermitian form $H$ over a non-Archimedean local field with an involution, the **discriminant** is the class
 
@@ -104,7 +104,7 @@ A Hermitian space over a local field $(K,c)$ is classified non-Archimedeanly by 
 | $(K,c)$ | Local field with an involution |
 | $\vert x\vert$ | Absolute value of the local field |
 | $\mathcal{O}_K$, $\mathfrak{p}$ | Ring of integers and its maximal ideal |
-| $N(x) = x\,c(x)$, $\operatorname{Tr}(x) = x + c(x)$ | Norm and trace to $K_0$ |
+| $N(x) = x\,c(x)$, $\operatorname{tr}(x) = x + c(x)$ | Norm and trace to $K_0$ |
 | $n$, $r$ | Rank (dimension) and Witt index |
 | $V = \mathbb{H}_1 \perp \cdots \perp \mathbb{H}_r \perp V_0$ | Witt decomposition, $\dim V_0 \in \{0,1,2\}$ |
 | $\operatorname{disc}(H) = \det(H)$ | Discriminant in $K_0^\times/N(K^\times)$ |

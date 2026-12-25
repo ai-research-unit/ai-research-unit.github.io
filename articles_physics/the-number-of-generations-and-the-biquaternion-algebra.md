@@ -110,7 +110,7 @@ A single copy of the centre therefore survives: the algebra's central phase acts
 **The trace.** The framework's pairing formula applies to the enlarged space by factorisation. For $\tilde{Q}_1\otimes M$ and $\tilde{Q}_2\otimes N$,
 
 $$
-\mathrm{Tr}\big((\tilde{Q}_1\otimes M)(\tilde{Q}_2\otimes N)\big)
+\mathrm{tr}\big((\tilde{Q}_1\otimes M)(\tilde{Q}_2\otimes N)\big)
 = 2\,\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)\,\mathrm{tr}(MN)
 = 2\,\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)\,\mathrm{tr}(MN) ,
 $$

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** On the informational slice $\tilde Q_\Psi=s_0e_t+i\vec s$ the four forms are $P=s_0^{2}+\lvert\vec s\rvert^{2}=H$, $N=s_0^{2}-\lvert\vec s\rvert^{2}$, $\mathrm{Kr}=-s_0^{2}+\lvert\vec s\rvert^{2}=-N$. On the state slice $2s_0=1$, $4N=1-\lvert\vec s\rvert^{2}$ is the linear entropy and $2H=\mathrm{Tr}(\tilde\rho_\Psi^{2})$ is the purity.
+**Claim.** On the informational slice $\tilde Q_\Psi=s_0e_t+i\vec s$ the four forms are $P=s_0^{2}+\lvert\vec s\rvert^{2}=H$, $N=s_0^{2}-\lvert\vec s\rvert^{2}$, $\mathrm{Kr}=-s_0^{2}+\lvert\vec s\rvert^{2}=-N$. On the state slice $2s_0=1$, $4N=1-\lvert\vec s\rvert^{2}$ is the linear entropy and $2H=\mathrm{tr}(\tilde\rho_\Psi^{2})$ is the purity.
 
 **Symbols:** $\tilde Q_\Psi=s_0e_t+i\vec s$; $\tilde\rho_\Psi=\tfrac12(e_t+i\vec s)$; $\vec s$ the Bloch vector, $\lvert\vec s\rvert\le1$.
 
@@ -27,7 +27,7 @@ With $s_0=\tfrac12$ the ball is $\lvert\vec s\rvert\le1$ and
 $$
 N(\tilde\rho_\Psi)=\tfrac14(1-\lvert\vec s\rvert^{2}),\quad
 H(\tilde\rho_\Psi)=\tfrac14(1+\lvert\vec s\rvert^{2}),\quad
-2H=\mathrm{Tr}(\tilde\rho_\Psi^{2}).
+2H=\mathrm{tr}(\tilde\rho_\Psi^{2}).
 $$
 
 The boundary $\lvert\vec s\rvert=1$ is the pure-state sphere; outside the ball $N<0$.

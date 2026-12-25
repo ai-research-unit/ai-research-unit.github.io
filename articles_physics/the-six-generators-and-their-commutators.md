@@ -140,7 +140,7 @@ The identification is confirmed by the invariant form rather than by the table's
 The simplest invariant form is read from the $2\times2$ image:
 
 $$
-\langle T_a,T_b\rangle_{\mathrm{tr}}:=\operatorname{Tr}\bigl(\mathsf{M}_2(T_a)\mathsf{M}_2(T_b)\bigr).
+\langle T_a,T_b\rangle_{\mathrm{tr}}:=\operatorname{tr}\bigl(\mathsf{M}_2(T_a)\mathsf{M}_2(T_b)\bigr).
 $$
 
 Direct computation gives
@@ -258,7 +258,7 @@ The six generators are $J_{\imath}=\tfrac12\vec e_{\imath}$, anti-Hermitian and 
 | $K_{\imath}=\tfrac12 i\vec e_{\imath}$ | the boost generators, Hermitian |
 | $\mathfrak{k}$, $\mathfrak{p}$ | the spans of the $J$ and of the $K$ |
 | $f_{abc}$ | the structure constants, $[T_a,T_b]=f_{abc}T_c$ |
-| $\langle\cdot,\cdot\rangle_{\mathrm{tr}}$ | the trace form $\operatorname{Tr}(\mathsf{M}_2(T_a)\mathsf{M}_2(T_b))$ |
+| $\langle\cdot,\cdot\rangle_{\mathrm{tr}}$ | the trace form $\operatorname{tr}(\mathsf{M}_2(T_a)\mathsf{M}_2(T_b))$ |
 | $B$ | the Killing form |
 | $C=\tfrac12(\vec K^{2}-\vec J^{2})$ | the quadratic Casimir in the anti-Hermitian convention |
 | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rot}}$ | rapidity and rotation angle |

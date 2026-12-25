@@ -160,7 +160,7 @@ so the familiar $\frac{1}{2E}$ is a Jacobian and not a convention. **Invariance 
 **One loop is a trace of a logarithm of the map.** At a mode the fluctuation operator is central and equal to the map, $S^{(2)}=\kappa\,e_t$ with $\kappa=\mathcal{M}(\tilde Q_{\Phi})$. On the two-complex-dimensional module its determinant is the square of the single value,
 
 $$
-\det\bigl(S^{(2)}\bigr)\Big|_{\text{module}}=\kappa^{2},\qquad \Gamma_1=\tfrac12\,\mathrm{Tr}\log S^{(2)},\qquad \log Z=-\tfrac12\,\mathrm{Tr}\log\mathcal{M},
+\det\bigl(S^{(2)}\bigr)\Big|_{\text{module}}=\kappa^{2},\qquad \Gamma_1=\tfrac12\,\mathrm{tr}\log S^{(2)},\qquad \log Z=-\tfrac12\,\mathrm{tr}\log\mathcal{M},
 $$
 
 so the one-loop effective action is a functional of the same object that defines the propagator, and the factor two is the module's dimension rather than a convention. The functional determinant article states the central case in exactly this form.
@@ -244,7 +244,7 @@ is zero on the shell, positive inside it and outside the light cone, and negativ
 
 - [The LSZ Reduction Formula in Biquaternionic Form](../articles_physics/the-lsz-reduction-formula-in-biquaternionic-form.html), for the operator's definition at the head of the findings, the amputation per leg, and the dimensional form of $E_{\vec p}$.
 - [The Feynman Propagator in Biquaternionic Form](../articles_physics/the-feynman-propagator-in-biquaternionic-form.html), for $D_F=1/(\mathcal{M}-i\epsilon)$ and the Feynman shift as a deformation of the scalar.
-- [The Functional Determinant in Biquaternionic Form](../articles_physics/the-functional-determinant-in-biquaternionic-form.html), for $\log Z=-\tfrac12\mathrm{Tr}\log\mathcal{M}$.
+- [The Functional Determinant in Biquaternionic Form](../articles_physics/the-functional-determinant-in-biquaternionic-form.html), for $\log Z=-\tfrac12\mathrm{tr}\log\mathcal{M}$.
 - [The Functional Integral in Biquaternionic Form](../articles_physics/the-functional-integral-in-biquaternionic-form.html), for the kinetic operator's symbol.
 - [The Generating Functional and the Effective Action in Biquaternionic Form](../articles_physics/the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html), for the relative sign of the source kernel and the classical field.
 - [The Matsubara Thermal Formalism in Biquaternionic Form](../articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.html), for $\mathcal{M}_E=k_{\mathrm{eu}}^{2}+m^{2}$ and the analyticity of the thermal propagator.

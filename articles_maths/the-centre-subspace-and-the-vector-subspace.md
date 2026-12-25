@@ -249,7 +249,7 @@ $$
 so the centre is the set of scalar matrices. Its invariants are
 
 $$
-\operatorname{Tr}M=4Q_t,\qquad
+\operatorname{tr}M=4Q_t,\qquad
 \det M=Q_t^4,\qquad
 \chi_M(X)=(X-Q_t)^4 ,
 $$
@@ -271,7 +271,7 @@ $$
 which is traceless and complex antisymmetric. Its invariants are
 
 $$
-\operatorname{Tr}M=0,\qquad
+\operatorname{tr}M=0,\qquad
 \det\mathsf M_2(\tilde Q)=B^2,\qquad
 \det M=(B^2)^2,\qquad
 \chi_M(X)=(X^2+B^2)^2,
@@ -303,7 +303,7 @@ A=
 \end{pmatrix},
 $$
 
-with trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$. The rank is $2$ when $B^2\neq0$, $1$ on the isotropic cone $B^2=0$ away from the origin, and $0$ at the origin. The condition $\operatorname{Tr}A=0$ is exact on all of $M_2(\mathbb{C})$, since the traceless $2\times2$ matrices have complex dimension three, hence real dimension six. The real basis is
+with trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$. The rank is $2$ when $B^2\neq0$, $1$ on the isotropic cone $B^2=0$ away from the origin, and $0$ at the origin. The condition $\operatorname{tr}A=0$ is exact on all of $M_2(\mathbb{C})$, since the traceless $2\times2$ matrices have complex dimension three, hence real dimension six. The real basis is
 
 $$
 \vec e_x\mapsto-i\sigma_1,\quad

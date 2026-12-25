@@ -64,7 +64,7 @@ $$
 and the matrix trace is twice the scalar part,
 
 $$
-\mathrm{Tr}\,\mathsf M_2(\tilde Q)=2Q_t=2\,\mathrm{S}\,\tilde Q ,
+\mathrm{tr}\,\mathsf M_2(\tilde Q)=2Q_t=2\,\mathrm{S}\,\tilde Q ,
 $$
 
 so that every trace of a product of curvatures is a scalar extraction and nothing else. The weight of $\mathrm{S}(\tilde F\tilde F)$ is four, of $\mathrm{S}((\tilde D\tilde F)(\tilde D\tilde F))$ is six, and a term of weight $d$ is accompanied by the power $a^{-d}$ of the spacing in the lattice representative.

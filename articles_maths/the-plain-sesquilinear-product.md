@@ -429,7 +429,7 @@ $$
 $$
 The antisymmetric part is traceless, so the trace sees the symmetric part alone.
 
-**The trace.** $\operatorname{Tr}(A_1A_2^{\dagger})=2H(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4H(\tilde Q_1,\tilde Q_2)$, so the Hermitian form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
+**The trace.** $\operatorname{tr}(A_1A_2^{\dagger})=2H(\tilde Q_1,\tilde Q_2)$ and $\operatorname{tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)L_{\mathrm{axf}}(\tilde Q_2)^{\dagger}\bigr)=4H(\tilde Q_1,\tilde Q_2)$, so the Hermitian form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
 
 ## Summary
 

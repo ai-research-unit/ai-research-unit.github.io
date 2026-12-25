@@ -30,7 +30,7 @@ With no quark mass matrix, left and right quark multiplets rotate independently.
 Goldstone's theorem gives $N_f^2-1$ massless pseudoscalars. In the chiral Lagrangian
 
 $$
-\mathcal L_{\chi}=\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)+\cdots,
+\mathcal L_{\chi}=\frac{f_\pi^2}{4}\mathrm{tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)+\cdots,
 \qquad U=e^{2i\boldsymbol{\pi}/f_\pi},
 $$
 
@@ -81,7 +81,7 @@ The statement of this article follows from the field content, the gauge group an
 2. At low energies colour confines and the chiral symmetry breaks spontaneously to the diagonal vector subgroup $\mathrm{SU}(6)_V$.
 3. Goldstone theorem gives $6^2-1=35$ massless pseudoscalar Goldstones, one per broken generator of the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$.
 4. Explicit breaking terms are absent because all six quark masses vanish; therefore the Goldstone masses vanish in the strict chiral limit.
-5. Write the leading chiral Lagrangian $\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)$ with $U=\exp(i\lambda_{a}\pi_{a}/f_\pi)$ and the WZW term encoding the anomaly.
+5. Write the leading chiral Lagrangian $\frac{f_\pi^2}{4}\mathrm{tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)$ with $U=\exp(i\lambda_{a}\pi_{a}/f_\pi)$ and the WZW term encoding the anomaly.
 6. The theta angle is removed by a chiral rephasing because the quarks are massless; the strong CP phase is absent.
 
 The order of the steps matters. One first fixes the representations and the symmetry group, because those determine which local operators are allowed. One then writes all independent dimension-four operators invariant under the group, with the fermion content kept chiral and massless. One separates the classical density from the quantum gauge-fixed action: gauge-fixing and ghost terms are not physical and do not enter the census of parameters. One checks that the parameter count is exactly the number of independent coefficients in the allowed operator list, with derived scales such as $\Lambda_{\mathrm{QCD}}$, the vacuum value $v$ where appropriate, and group constants such as $N_c=3$ and $C_F=4/3$ excluded from the count. Finally one verifies that setting all interactions to zero, or deleting the appropriate fields, reproduces the stated particular cases. This is the same procedure used in the QCD, QED, QCD+QED, Electroweak Model and Bosonic Electroweak categories, so the conventions and the counting rules agree across categories.
@@ -105,7 +105,7 @@ The load-bearing facts specific to this article are:
 
 - In the massless-quark limit the QCD Lagrangian has exact chiral symmetry; the singlet axial current is anomalous, so the would-be $\eta_{\mathrm{s}}$ is not a Goldstone boson.
 - Spontaneous breaking gives $N_{GB}=N_f^2-1=36-1=35$ massless Goldstones for $N_f=6$.
-- The chiral effective Lagrangian is $\mathcal L_{\mathrm{eff}}=\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)+\cdots$, with $U$ taking values in the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$.
+- The chiral effective Lagrangian is $\mathcal L_{\mathrm{eff}}=\frac{f_\pi^2}{4}\mathrm{tr}(\partial_{\imath} U^\dagger\partial_{\imath} U)+\cdots$, with $U$ taking values in the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$.
 - The WZW term reproduces the anomaly and the $\pi_{0}\to\gamma\gamma$ amplitude in the massless-quark limit.
 - The theta angle is removed by a chiral rephasing of the massless quark fields, so no strong CP phase appears.
 
@@ -160,7 +160,7 @@ The answer would change if any of the defining specialisations were relaxed. Res
 
 ### Sign, Factor and Convention Notes
 
-Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau_{a}\tau_{b})=2\delta_{ab}$ for the Pauli matrices with $T_{a}=\tau_{a}/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G_{A,\imath\jmath}=\frac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{A,\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
+Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{tr}(T_{A}T_{B})=\frac12\delta_{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{tr}(\tau_{a}\tau_{b})=2\delta_{ab}$ for the Pauli matrices with $T_{a}=\tau_{a}/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G_{A,\imath\jmath}=\frac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{A,\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
 
 ### Cross-Checks Against the Parent and Siblings
 

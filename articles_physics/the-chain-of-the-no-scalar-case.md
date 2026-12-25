@@ -78,14 +78,14 @@ of the one-loop content in the free limit.
 **The exponents.** The one-loop effective action is
 
 $$
-\Gamma_{1}=\tfrac12\operatorname{Tr}\ln K_{A}-\operatorname{Tr}\ln K_{c}
--\operatorname{Tr}\ln(iD),
+\Gamma_{1}=\tfrac12\operatorname{tr}\ln K_{A}-\operatorname{tr}\ln K_{c}
+-\operatorname{tr}\ln(iD),
 $$
 
 and the three terms' coefficients sum to $b_{0}=12$. The gauge and ghost terms give the $+44/3$; the fermion
 term gives the $-8/3$. No fourth term exists, because there is no scalar determinant to contribute the $-2/3$.
 
-**Why the fermion term is the whole of the matter.** In the parent the exponent also has $-\operatorname{Tr}\ln K_{\Xi}$,
+**Why the fermion term is the whole of the matter.** In the parent the exponent also has $-\operatorname{tr}\ln K_{\Xi}$,
 the scalar's determinant, and a mixed term from the Yukawa coupling's expansion. Both are absent. The
 case's matter content in the exponent is a single trace-log, and that is the chain's structural simplification.
 
@@ -213,7 +213,7 @@ which does not exist here: *The Effective Theory* states why.
 
 1. Two source blocks: $J_{a,\imath}$ and $\eta_{f},\bar\eta_{f}$; no scalar source.
 2. $Z_{0}=(\det K_{A})^{-1/2}\det K_{c}\det(iD)$: three factors, the signs the measure gives.
-3. $\Gamma_{1}=\tfrac12\operatorname{Tr}\ln K_{A}-\operatorname{Tr}\ln K_{c}-\operatorname{Tr}\ln(iD)$.
+3. $\Gamma_{1}=\tfrac12\operatorname{tr}\ln K_{A}-\operatorname{tr}\ln K_{c}-\operatorname{tr}\ln(iD)$.
 4. The three terms sum to $b_{0}=44/3-8/3=12$; no scalar term.
 5. $W=-\ln Z$; two derivatives give the connected propagator.
 6. $\Gamma$ has three vertex types; no scalar vertex.

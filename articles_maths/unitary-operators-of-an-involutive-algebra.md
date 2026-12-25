@@ -88,7 +88,7 @@ so the unitary elements of the algebra form a subgroup of the unitary operators,
 
 ## Examples
 
-**(a) The matrix algebra with the transpose.** For $A=M_n(k)$ with $\sigma$ the transpose and $\tau=\operatorname{Tr}$, a matrix $X$ is unitary in the algebra exactly when $X^{\mathsf{T}}X=1$, that is when $X$ is orthogonal over $k$; the left and the right multiplications by such an $X$ are unitary operators for the coefficient pairing $\{X,Y\}=\sum X_{ij}Y_{ij}$. Over $\mathbb{R}$ the group is the orthogonal group of order $n$, and over $\mathbb{C}$ with the conjugate transpose it is the unitary group, which is Part II.
+**(a) The matrix algebra with the transpose.** For $A=M_n(k)$ with $\sigma$ the transpose and $\tau=\operatorname{tr}$, a matrix $X$ is unitary in the algebra exactly when $X^{\mathsf{T}}X=1$, that is when $X$ is orthogonal over $k$; the left and the right multiplications by such an $X$ are unitary operators for the coefficient pairing $\{X,Y\}=\sum X_{ij}Y_{ij}$. Over $\mathbb{R}$ the group is the orthogonal group of order $n$, and over $\mathbb{C}$ with the conjugate transpose it is the unitary group, which is Part II.
 
 **(b) The group algebra.** For $A=k[G]$ with $\sigma(g)=g^{-1}$, every group element is unitary, $\mathrm{U}(A)=G$, and the left regular representation $g \mapsto L_g$ is an injective homomorphism of $G$ into the unitary operators for the pairing $\{g,h\}=\delta_{g,h}$; the right regular representation gives the other copy, and the two-sided operators $L_{g}R_{h}$ with $g,h \in G$ are unitary operators for this pairing as well.
 

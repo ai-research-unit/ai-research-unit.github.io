@@ -216,7 +216,7 @@ $$
 The diagonal entries are the real number $q_t$, and the entry below the diagonal is the complex conjugate of the entry above it; hence $M=M^{\dagger}$. The invariants are
 
 $$
-\operatorname{Tr}M=4q_t,\qquad
+\operatorname{tr}M=4q_t,\qquad
 \det\mathsf M_2(\tilde Q)=q_t^2-\lvert\vec q'\rvert^2,\qquad
 \det M=\bigl(q_t^2-\lvert\vec q'\rvert^2\bigr)^2,
 $$
@@ -244,7 +244,7 @@ $$
 The diagonal entries are the purely imaginary number $iq'_t$, and the entry below the diagonal is minus the complex conjugate of the entry above it; hence $M=-M^{\dagger}$. Its invariants are
 
 $$
-\operatorname{Tr}M=4iq'_t,\qquad
+\operatorname{tr}M=4iq'_t,\qquad
 \det\mathsf M_2(\tilde Q)=-(q'_t)^2+\lvert\vec q\rvert^2,\qquad
 \det M=\bigl(-(q'_t)^2+\lvert\vec q\rvert^2\bigr)^2,
 $$
@@ -302,8 +302,8 @@ where $\sigma_1,\sigma_2,\sigma_3$ are the Pauli matrices; the anti-Hermitian bl
 
 $$
 \begin{aligned}
-A_{\Psi}:&\quad \operatorname{Tr}A=2q_t, &\det A&=q_t^2-\lvert\vec q'\rvert^2, &\chi_A(X)&=(X-q_t)^2-\lvert\vec q'\rvert^2,\\
-A_{\Phi}:&\quad \operatorname{Tr}A=2iq'_t, &\det A&=\lvert\vec q\rvert^2-(q'_t)^2, &\chi_A(X)&=(X-iq'_t)^2+\lvert\vec q\rvert^2,
+A_{\Psi}:&\quad \operatorname{tr}A=2q_t, &\det A&=q_t^2-\lvert\vec q'\rvert^2, &\chi_A(X)&=(X-q_t)^2-\lvert\vec q'\rvert^2,\\
+A_{\Phi}:&\quad \operatorname{tr}A=2iq'_t, &\det A&=\lvert\vec q\rvert^2-(q'_t)^2, &\chi_A(X)&=(X-iq'_t)^2+\lvert\vec q\rvert^2,
 \end{aligned}
 $$
 
@@ -337,7 +337,7 @@ $$
 The block is Hermitian, so $M=M^{\dagger}$. Its invariants are
 
 $$
-\operatorname{Tr}A=2q_t,\qquad
+\operatorname{tr}A=2q_t,\qquad
 \det A=q_t^2-\lvert\vec q'\rvert^2,\qquad
 \chi_A(X)=(X-q_t)^2-\lvert\vec q'\rvert^2 ,
 $$
@@ -370,7 +370,7 @@ $$
 The block is anti-Hermitian, so $M=-M^{\dagger}$. Its invariants are
 
 $$
-\operatorname{Tr}A=2iq'_t,\qquad
+\operatorname{tr}A=2iq'_t,\qquad
 \det A=\lvert\vec q\rvert^2-(q'_t)^2,\qquad
 \chi_A(X)=(X-iq'_t)^2+\lvert\vec q\rvert^2 ,
 $$

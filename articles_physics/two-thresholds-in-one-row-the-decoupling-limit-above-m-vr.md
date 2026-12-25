@@ -204,7 +204,7 @@ $$
 D_{\imath}\left(\frac{\xi}{2}\mathbb{1}\right)=\frac{\partial_{\imath}\xi}{2}\mathbb{1},
 $$
 
-so the surviving scalar is gauge-neutral. It keeps a quartic coupling, from $\mathrm{Tr}\,\Xi^{4}$ evaluated at
+so the surviving scalar is gauge-neutral. It keeps a quartic coupling, from $\mathrm{tr}\,\Xi^{4}$ evaluated at
 $\Xi=(\xi/2)\mathbb{1}$, which is $\xi^{4}/4$, and it has no gauge vertex at all.
 
 | intermediate theory | light scalars | symmetry of the constraint | charged under $\mathrm{SU}(4)$? | gauge vertices left |
@@ -239,9 +239,9 @@ loop.
 | induced operator | how it arises | coefficient scale | dimension |
 |---|---|---|---|
 | $(\bar\xi\xi)^{2}$ | scalar exchange between two fermion bilinears | $y^{2}/m^{2}$ | six |
-| $(\bar\xi\xi)\,\mathrm{Tr}\,\Xi^{2}$ | mixed exchange with one heavy, one light insertion | $y\lambda/m^{2}$ | six |
-| $(\partial\Xi)^{2}\,\mathrm{Tr}\,\Xi^{2}$ | derivative exchange among the light scalars | $\lambda^{2}/m^{2}$ | six |
-| $\mathrm{Tr}\,\Xi^{6}$ | three heavy insertions contracted | $\lambda^{3}/m^{2}$ | six |
+| $(\bar\xi\xi)\,\mathrm{tr}\,\Xi^{2}$ | mixed exchange with one heavy, one light insertion | $y\lambda/m^{2}$ | six |
+| $(\partial\Xi)^{2}\,\mathrm{tr}\,\Xi^{2}$ | derivative exchange among the light scalars | $\lambda^{2}/m^{2}$ | six |
+| $\mathrm{tr}\,\Xi^{6}$ | three heavy insertions contracted | $\lambda^{3}/m^{2}$ | six |
 
 **Why every entry is dimension six.** The heavy field is a scalar, so its propagator is $1/m^{2}$ at leading order and
 carries no index; each induced term therefore has the dimension of the operators it multiplies plus two. Since the
@@ -265,18 +265,18 @@ If the sign of $\mu_s$ is unknown, the operator list is unknown in a way that is
 steps.
 
 **The insertions differ.** In the traceless sequence, the heavy field that is integrated out is the trace mode
-$\xi$, and it couples to the light fields only through $\mathrm{Tr}\,\Xi^{2}=\xi^{2}/4+\mathrm{Tr}\,\tilde\Xi^{2}$.
-So the induced operators carry $\mathrm{Tr}\,\tilde\Xi^{2}$ insertions — gauge-invariant, but built from the traceless
+$\xi$, and it couples to the light fields only through $\mathrm{tr}\,\Xi^{2}=\xi^{2}/4+\mathrm{tr}\,\tilde\Xi^{2}$.
+So the induced operators carry $\mathrm{tr}\,\tilde\Xi^{2}$ insertions — gauge-invariant, but built from the traceless
 matrix. In the singlet sequence, the heavy fields are the fifteen, and what is integrated out is a matrix-valued field,
-so the induced operators carry $\mathrm{Tr}\,(\cdots\tilde\Xi)$ structures with colour indices contracted in the
+so the induced operators carry $\mathrm{tr}\,(\cdots\tilde\Xi)$ structures with colour indices contracted in the
 adjoint.
 
-**A concrete difference.** The operator $(\bar\xi\xi)\,\mathrm{Tr}\,\Xi^{2}$ exists in both sequences. Its coefficient
+**A concrete difference.** The operator $(\bar\xi\xi)\,\mathrm{tr}\,\Xi^{2}$ exists in both sequences. Its coefficient
 is $y\lambda/m_{\xi}^{2}$ in the first and $y\lambda/m_{15}^{2}$ in the second, and the two masses are different
 numbers. So the *same* operator arrives with a different coefficient, and the difference is not a correction: it is
 the whole coefficient, because there is no leading term to correct.
 
-**A difference that is not a coefficient.** In the traceless sequence the induced $(\partial\Xi)^{2}\mathrm{Tr}\,\Xi^{2}$
+**A difference that is not a coefficient.** In the traceless sequence the induced $(\partial\Xi)^{2}\mathrm{tr}\,\Xi^{2}$
 carries derivatives of the fifteen light scalars; in the singlet sequence the analogous term is
 $(\partial\xi)^{2}\xi^{2}$, which involves a single field and therefore reduces, after the equation of motion, to
 a renormalisation of the singlet's own kinetic and quartic terms. So one sequence's operator couples two different

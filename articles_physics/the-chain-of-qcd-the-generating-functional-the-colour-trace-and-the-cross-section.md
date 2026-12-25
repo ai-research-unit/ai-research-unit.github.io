@@ -43,7 +43,7 @@ statement that the functional's expansion stops at its first term.
 
 ## The Colour Trace
 
-**Where it enters.** Every closed colour line contributes a trace: $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ for a
+**Where it enters.** Every closed colour line contributes a trace: $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$ for a
 quark loop, $f_{acd}f_{bcd}=C_A\delta_{ab}$ for a gluon or ghost loop, and the appropriate tensor for a loop with more
 external legs.
 
@@ -54,7 +54,7 @@ combination — multiplying the squared kinematic amplitude. This factorisation 
 
 **What it forbids.** A process whose colour factor vanishes is absent, not small. The classic case is the
 $q\bar q\to gg$ amplitude with the two gluons in the *antisymmetric* octet: its colour weight is the structure-constant
-combination $f_{abc}$, while the quark loop's $\mathrm{Tr}(T_aT_b)$ is symmetric in $a,b$, so the antisymmetric part
+combination $f_{abc}$, while the quark loop's $\mathrm{tr}(T_aT_b)$ is symmetric in $a,b$, so the antisymmetric part
 vanishes identically. The vanishing is a group-theoretic fact and it is why the colour factor is worth computing before
 the integrals.
 
@@ -130,16 +130,16 @@ the one-loop article can compute it from the self-energy alone.
 The trace is one line of algebra and it appears at four different points of the chain, each time with a different
 interpretation.
 
-**In the amplitude.** Every closed colour line gives $\mathrm{Tr}(T_{a_1}\dots T_{a_n})$, and the trace is what makes
+**In the amplitude.** Every closed colour line gives $\mathrm{tr}(T_{a_1}\dots T_{a_n})$, and the trace is what makes
 the amplitude a scalar in colour. For two generators the trace is $\tfrac12\delta_{ab}$; for three it is
 $\tfrac14(d_{abc}+if_{abc})$; for four it is a combination of the two invariant tensors.
 
-**In the squared amplitude.** Squaring and summing over colours produces $\sum_a\mathrm{Tr}(T_aXT_aY)$, which is the
+**In the squared amplitude.** Squaring and summing over colours produces $\sum_a\mathrm{tr}(T_aXT_aY)$, which is the
 colour factor of the exchange. The identity $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij} \delta_{kl})$
 is what evaluates it, and the second term is the one that distinguishes $\mathrm{SU}(N_c)$ from
 $\mathrm{U}(N_c)$.
 
-**In the loop.** A closed gluon loop gives $\mathrm{Tr}(T_aT_b)=T_R\delta_{ab}$ with the trace over the adjoint
+**In the loop.** A closed gluon loop gives $\mathrm{tr}(T_aT_b)=T_R\delta_{ab}$ with the trace over the adjoint
 representation's generators, which is $C_A\delta_{ab}$. The two traces differ by a factor $2N_c$, and the difference is
 why the gluon loop and the quark loop contribute with different weights to the beta function.
 
@@ -147,7 +147,7 @@ why the gluon loop and the quark loop contribute with different weights to the b
 the $R$ ratio three times the muon cross section. In the functional integral the same trace is the volume of the colour
 orbit, and it is absorbed into the normalisation.
 
-**The one trace that vanishes.** $\mathrm{Tr}(T_a)=0$: the generators are traceless, which is the statement that the
+**The one trace that vanishes.** $\mathrm{tr}(T_a)=0$: the generators are traceless, which is the statement that the
 gluon carries no colour singlet piece. A theory with a $\mathrm{U}(1)$ factor would have a nonzero trace for the extra
 generator and a corresponding extra singlet gauge field; QCD has neither.
 
@@ -216,8 +216,8 @@ the $n$-point irreducible one. The counts match and the difference is the propag
 $\Gamma$ have the same dimension — none — and the loop terms carry powers of the
 coupling over $16\pi^{2}$.
 
-**The trace identities.** $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$, $\mathrm{Tr}(T_a)=0$,
-$\mathrm{Tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c} \delta_{ij}\delta_{kl})$.
+**The trace identities.** $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$, $\mathrm{tr}(T_a)=0$,
+$\mathrm{tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c} \delta_{ij}\delta_{kl})$.
 Four identities, consistent with one another, and all four are used in the Feynman-rules
 article.
 

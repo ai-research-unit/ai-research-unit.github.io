@@ -118,7 +118,7 @@ The axiom E3 has a lattice form that can be proved, and the proof is short.
 **The transfer matrix.** On a lattice with a time direction, the weight factorizes into a product of transfer matrices between consecutive time slices, and the partition function is the trace of a power,
 
 $$
-Z=\mathrm{Tr}\big(T^{N}\big).
+Z=\mathrm{tr}\big(T^{N}\big).
 $$
 
 Reflection positivity at a time slice is the statement that the quadratic form built from the fields on one side of the slice is positive.
@@ -126,8 +126,8 @@ Reflection positivity at a time slice is the statement that the quadratic form b
 **The identity.** For a Hermitian positive transfer matrix $T$ and any operator $A$ on the slice,
 
 $$
-\mathrm{Tr}\big(T A^{\dagger}T A\big)
-=\mathrm{Tr}\Big(\big(T^{1/2}A^{\dagger}T^{1/2}\big)\big(T^{1/2}AT^{1/2}\big)\Big)
+\mathrm{tr}\big(T A^{\dagger}T A\big)
+=\mathrm{tr}\Big(\big(T^{1/2}A^{\dagger}T^{1/2}\big)\big(T^{1/2}AT^{1/2}\big)\Big)
 =\big\lVert T^{1/2}AT^{1/2}\big\rVert_{2}^{2}\;\ge\;0 .
 $$
 
@@ -183,7 +183,7 @@ E4 is the axiom with a physical reading and the one the algebra cannot supply.
 
 ## Summary
 
-The five Osterwalder–Schrader axioms are conditions on Euclidean correlations: regularity, analyticity, invariance, reflection positivity and clustering. The first three are smoothness and symmetry and are supplied by any regulated theory in the limit. The fourth is an inequality, and on the algebra it is the positivity of the transfer matrix: $\mathrm{Tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, which holds exactly when $T\ge0$. The fifth is clustering, and it is the axiom the algebra cannot supply.
+The five Osterwalder–Schrader axioms are conditions on Euclidean correlations: regularity, analyticity, invariance, reflection positivity and clustering. The first three are smoothness and symmetry and are supplied by any regulated theory in the limit. The fourth is an inequality, and on the algebra it is the positivity of the transfer matrix: $\mathrm{tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, which holds exactly when $T\ge0$. The fifth is clustering, and it is the axiom the algebra cannot supply.
 
 The reflection the axioms use has an exact algebraic form. The time reflection is minus the natural conjugation, $\mathrm{J}_{\mathrm{rfl}}=-\natural$; the spatial parity is $\natural$; their composite is the central $-1$, which is a phase on every ray and therefore compatible with positivity. The value-map of the field-level reflection is the real structure $\flat=-{}^{*}$, which fixes the material sector and reverses the informational one, the same sign that the Hermitian GNS construction records as the indefiniteness of the biquaternion form.
 
@@ -202,7 +202,7 @@ The reconstruction turns the five axioms into a relativistic theory: a Hilbert s
 | $S_n(x_1,\ldots,x_n)$ | Schwinger functions |
 | E0, E1, E2, E3, E4 | Regularity, analyticity, invariance, reflection positivity, clustering |
 | $(A,B)_{\mathrm{rfl}}=\langle\mathrm{J}_{\mathrm{rfl}} A,B\rangle$ | Osterwalder–Schrader form; positive semidefinite by E3 |
-| $T$, $Z=\mathrm{Tr}(T^{N})$ | Transfer matrix and partition function; E3 is $T\ge0$ |
+| $T$, $Z=\mathrm{tr}(T^{N})$ | Transfer matrix and partition function; E3 is $T\ge0$ |
 | $\mathcal{H}$, $\Omega$, $H\ge0$ | Reconstructed Hilbert space, vacuum and Hamiltonian |
 | $\Lambda\mapsto u\,\tilde Q\,v^{-1}$ | Euclidean rotation from unit quaternions; $O(4)$ in the two-sided form |
 

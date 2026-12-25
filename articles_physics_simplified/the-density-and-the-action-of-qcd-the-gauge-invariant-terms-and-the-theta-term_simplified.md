@@ -35,7 +35,7 @@ The equation of motion, the vertices and the anomaly's coefficient are all laten
 $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$. The first two terms are the abelian curl; the third is the commutator, and squaring it is the source of the three-gluon and four-gluon vertices.
 
 ### 7. The trace normalisation
-$\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ fixes every coefficient in the density: the $-\tfrac14$ of the curvature square, the $1$ of the Dirac term, and the $g_s$ in the covariant derivative. Change the normalisation and all four pieces rescale together, which is why the normalisation is a convention and not a parameter.
+$\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$ fixes every coefficient in the density: the $-\tfrac14$ of the curvature square, the $1$ of the Dirac term, and the $g_s$ in the covariant derivative. Change the normalisation and all four pieces rescale together, which is why the normalisation is a convention and not a parameter.
 
 ### 8. Three readings of the theta coefficient
 The theta term is a total derivative (so it does not affect the equations of motion), a topological charge (so on a compactified configuration space it is an integer times $g_s^2/32\pi^2$), and a vacuum parameter (so it labels a family of vacua with inequivalent physics). The article gives all three.

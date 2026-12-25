@@ -8,7 +8,7 @@
 Frame. Displays are read in the $\mathbb{B}$ frame, in its Euclidean form:
 
 $$
-\varrho=\frac{1}{8\pi^2}\int\operatorname{Tr}(F\wedge F)\in\mathbb{Z},\qquad S=\frac{1}{2g^2}\int\operatorname{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)\ge\frac{8\pi^2}{g^2}|\varrho|,
+\varrho=\frac{1}{8\pi^2}\int\operatorname{tr}(F\wedge F)\in\mathbb{Z},\qquad S=\frac{1}{2g^2}\int\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)\ge\frac{8\pi^2}{g^2}|\varrho|,
 $$
 
 with equality for self-dual or anti-self-dual fields; the Lorentzian sign pattern appears only where the continuation is discussed, and there $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial{r'_t}^2$ is the series d'Alembertian, with $c=1/\sqrt{\epsilon\mu}$ the speed of light in the medium.
@@ -153,7 +153,7 @@ for massive flavours and vanishes when any flavour is massless. The resulting $2
 
 The saddle is the framework's: the self-dual connection is the BPST instanton built in $\mathrm{SU}(2)=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_\Phi$, its action fixed by the Bogomolny bound — and it is an object of the non-abelian factor and not of the abelian centre, since a smooth abelian configuration of finite action has $\varrho=0$ on $\mathbb{R}^4$, so the semiclassical expansion of the Maxwell sector has no instanton saddle at all.
 
-The density is the framework's in the abelian case and the matrix trace otherwise: in the abelian sector the theta-term integrand is proportional to $I_2=\vec E\cdot\vec B$; in the non-abelian sector it is $\operatorname{Tr}(F\wedge F)$ with the matrix trace, which the rank-two, single-slot biquaternion norm does not supply — so the sum over sectors is written in components rather than in the biquaternion-norm invariant calculus.
+The density is the framework's in the abelian case and the matrix trace otherwise: in the abelian sector the theta-term integrand is proportional to $I_2=\vec E\cdot\vec B$; in the non-abelian sector it is $\operatorname{tr}(F\wedge F)$ with the matrix trace, which the rank-two, single-slot biquaternion norm does not supply — so the sum over sectors is written in components rather than in the biquaternion-norm invariant calculus.
 
 The moduli are the framework's: the collective-coordinate measure integrates over the ADHM moduli space, whose dimension $8k$ and physical dimension $8k-3$ come from the quaternionic quotient, the five collective coordinates of the charge-one saddle being the datum $\rho$ together with the translations of the quaternionic coordinate.
 

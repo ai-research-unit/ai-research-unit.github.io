@@ -24,7 +24,7 @@ unknowns.
 
 **The two closures available.** The classical closure is a coherent mode's: a single fluid element with a definite
 phase, for which the pressure is a function of the density alone. The quantised closure is a trace over the Fock space
-built by the promotion: $p=T\partial\ln Z/\partial V$ with $Z=\mathrm{Tr}\,e^{-\beta H}$. The first is the fluid
+built by the promotion: $p=T\partial\ln Z/\partial V$ with $Z=\mathrm{tr}\,e^{-\beta H}$. The first is the fluid
 article's; the second is this one's.
 
 **What changes between them.** The classical closure has no notion of occupation and therefore no notion of
@@ -141,7 +141,7 @@ rise is the transition's thermodynamic signature.
 
 ## The Polyakov Loop, Written
 
-**The definition.** $L(\vec x)=\dfrac1{N_c}\mathrm{Tr}\,\mathcal P\exp\Bigl(ig_s\int_0^{1/T}\mathrm d\tau\, G_{a,4}(\tau,\vec x)T_a\Bigr)$,
+**The definition.** $L(\vec x)=\dfrac1{N_c}\mathrm{tr}\,\mathcal P\exp\Bigl(ig_s\int_0^{1/T}\mathrm d\tau\, G_{a,4}(\tau,\vec x)T_a\Bigr)$,
 the trace of the Wilson line along the Euclidean time direction.
 
 **What it measures.** The free energy of a static colour source: $\langle L\rangle=e^{-F_q/T}$. In the confined phase

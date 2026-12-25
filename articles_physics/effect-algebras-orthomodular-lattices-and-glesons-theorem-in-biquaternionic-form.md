@@ -23,7 +23,7 @@ The measurement structure of the framework is an effect algebra: the effects of 
 
 ## Gleason's Theorem and the $d=2$ Exception
 
-**$d\ge3$.** A finitely additive probability on the projection lattice of $\mathbb{C}^d$ is of the form $\operatorname{Tr}(\rho P)$ with a unique density matrix $\rho$. In the biquaternion framework the first nontrivial case is the two-factor algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, where $d=4\ge3$: every additive weight on its projections is the Born weight of a unique two-qubit state.
+**$d\ge3$.** A finitely additive probability on the projection lattice of $\mathbb{C}^d$ is of the form $\operatorname{tr}(\rho P)$ with a unique density matrix $\rho$. In the biquaternion framework the first nontrivial case is the two-factor algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, where $d=4\ge3$: every additive weight on its projections is the Born weight of a unique two-qubit state.
 
 **$d=2$.** The projection lattice of $\mathbb{C}^2$ is the lattice of the Bloch sphere and the two trivial projections. The Gleason theorem fails because the constraints on the rank-one projections are too weak: the rank-one projections are parameterised by the sphere, and finitely additive weights exist that are not of Born form. The failure is the $d=2$ exception, not a defect of the framework: the biquaternion algebra itself is the qubit, and the exception is the statement that the qubit's sharp measurements do not determine the state without further structure.
 

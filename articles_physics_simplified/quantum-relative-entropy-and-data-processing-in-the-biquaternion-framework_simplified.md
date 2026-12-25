@@ -11,7 +11,7 @@
 
 ### 1. The definition is the standard one with twice the scalar part
 
-The logarithms are spectral in the algebra and $2\mathrm{Sc}$ is the matrix trace: $D$ is the Umegaki relative entropy, $\operatorname{Tr}\rho(\log\rho-\log\sigma)$, transcribed to the biquaternion letters.
+The logarithms are spectral in the algebra and $2\mathrm{Sc}$ is the matrix trace: $D$ is the Umegaki relative entropy, $\operatorname{tr}\rho(\log\rho-\log\sigma)$, transcribed to the biquaternion letters.
 
 ### 2. Non-negativity and equality
 

@@ -31,7 +31,7 @@ with the covariant derivative $D_{\imath} = \partial/\partial R_{\imath} + i\kap
 The division between what is established and what is interpretation is kept explicit.
 
 - **Established, and recomputed below.** The curvature identity $[D_{\imath},D_{\jmath}] = i\kappa F_{\imath\jmath}$; the Bianchi identity $D_{\imath} F_{\imath\jmath} + D_{\imath} F_{\jmath k} + D_{\jmath} F_{k\imath} = 0$; the Yang–Mills equation $\sum_{\imath} D_{\imath} F_{\imath\jmath} = J_{\jmath}$ with the commutator term $i\kappa[\mathcal{A}_{\imath},F_{\imath\jmath}]$; the covariant conservation $\sum_{\imath} D_{\imath} J_{\imath} = 0$ and the failure of ordinary conservation; the reduction to Maxwell on a commuting generator set; and the adjoint transformation $J_{2,\jmath} = \tilde U J_{\jmath} \tilde U^{-1}$ of the source. Each was recomputed on a generic, non-constant $\mathfrak{su}(2)$-valued connection — all three generators, non-commuting — at four generic points, by exact polynomial arithmetic; no claim below rests on the abelian case.
-- **Established, and recomputed below: the action.** The density $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$, with $\mathrm{Tr}$ the matrix trace on the $\mathrm{SU}(2)$ factor, is invariant because the trace is cyclic, and it is *not* the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, which is not cyclic and would cost the invariance. Its variation is $\delta S_{\mathrm{YM}} = 2\int d^4r\,\mathrm{Tr}(\sum_{\jmath}\delta\mathcal{A}_{\jmath} D_{\imath}F_{\imath\jmath})$, so stationarity is the field equation. The constraints are first class and leave two polarizations per generator; the currents are covariantly conserved and their ordinary divergence is not zero; and the ceiling at $\mathfrak u(1)\oplus\mathfrak{su}(2)$ is a property of the algebra and not of the density.
+- **Established, and recomputed below: the action.** The density $-\tfrac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$, with $\mathrm{tr}$ the matrix trace on the $\mathrm{SU}(2)$ factor, is invariant because the trace is cyclic, and it is *not* the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, which is not cyclic and would cost the invariance. Its variation is $\delta S_{\mathrm{YM}} = 2\int d^4r\,\mathrm{tr}(\sum_{\jmath}\delta\mathcal{A}_{\jmath} D_{\imath}F_{\imath\jmath})$, so stationarity is the field equation. The constraints are first class and leave two polarizations per generator; the currents are covariantly conserved and their ordinary divergence is not zero; and the ceiling at $\mathfrak u(1)\oplus\mathfrak{su}(2)$ is a property of the algebra and not of the density.
 - **Interpretation.** Reading $\sum_{\imath} D_{\imath} F_{\imath\jmath}$ as the conserved current of a non-abelian connection, and the density as the standard Yang–Mills action, is the standard interpretation of the algebra, placed in the framework's notation. It is labelled as interpretation where it occurs.
 - **Gaps and defects, left visible.** The biquaternion packaging of the curvature that the parent articles use, $\mathcal{F} = \tfrac12\sum_{\imath\jmath}F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$, does not inherit the adjoint transformation as a single algebra conjugation, and the naive product $\vec\nabla_\Phi\!\cdot\!(\sum_{\jmath} F_{\imath\jmath}e_{\jmath})$ is not the covariant divergence of the field equation; both are stated precisely and neither is smoothed over. The framework's inability to fix the fixing condition is inherited unchanged and bounds the whole construction; no representative is chosen anywhere below.
 
@@ -89,10 +89,10 @@ It collects the six independent curvature components against the quaternion-basi
 
 The field equation this article is about is the stationarity condition of one functional. The functional settles three things the equation alone cannot: which pairing makes the density invariant, where the coupling sits, and why the theory is interacting. This section writes it, and §*The Variation* takes its derivative.
 
-**The density, and the invariance in one line.** With $\mathrm{Tr}$ the matrix trace on $\mathbb{B}\cong M_2(\mathbb{C})$ restricted to the $\mathrm{SU}(2)$ factor,
+**The density, and the invariance in one line.** With $\mathrm{tr}$ the matrix trace on $\mathbb{B}\cong M_2(\mathbb{C})$ restricted to the $\mathrm{SU}(2)$ factor,
 
 $$
-\mathcal{L}=-\tfrac12\,\mathrm{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr),
+\mathcal{L}=-\tfrac12\,\mathrm{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr),
 \qquad
 S_{\mathrm{YM}}=\int d^4r\;\mathcal{L}.
 $$
@@ -100,9 +100,9 @@ $$
 The curvature rotates in the adjoint, $F_{\mathrm g,\imath\jmath}=\tilde QF_{\imath\jmath}\tilde Q^{-1}$, so the density is unchanged, and the reason is one line:
 
 $$
-\mathrm{Tr}\Bigl(\sum_{\imath,\jmath}F_{\mathrm g,\imath\jmath}F_{\mathrm g,\imath\jmath}\Bigr)
-=\mathrm{Tr}\Bigl(\sum_{\imath,\jmath}\bigl(\tilde QF_{\imath\jmath}\tilde Q^{-1}\bigr)\bigl(\tilde QF_{\imath\jmath}\tilde Q^{-1}\bigr)\Bigr)
-=\mathrm{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr).
+\mathrm{tr}\Bigl(\sum_{\imath,\jmath}F_{\mathrm g,\imath\jmath}F_{\mathrm g,\imath\jmath}\Bigr)
+=\mathrm{tr}\Bigl(\sum_{\imath,\jmath}\bigl(\tilde QF_{\imath\jmath}\tilde Q^{-1}\bigr)\bigl(\tilde QF_{\imath\jmath}\tilde Q^{-1}\bigr)\Bigr)
+=\mathrm{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr).
 $$
 
 Two facts and nothing else are used: the adjoint law of the field strength, and the cyclicity of the trace. In the abelian case the adjoint law degenerates to invariance and cyclicity is not needed; here cyclicity is the whole of the invariance.
@@ -119,7 +119,7 @@ Two facts and nothing else are used: the adjoint law of the field strength, and 
 
 ### The Two Settings
 
-**The element setting.** The density as $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ with $F$ an algebra element. The invariance is one line and the trace-versus-reduction distinction is visible; the vertices are not.
+**The element setting.** The density as $-\tfrac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ with $F$ an algebra element. The invariance is one line and the trace-versus-reduction distinction is visible; the vertices are not.
 
 **The component setting.** The same density with the structure constants written out,
 
@@ -147,8 +147,8 @@ That display is the whole content of "the curvature is a tensor": the variation 
 
 $$
 \delta S_{\mathrm{YM}}
-=-\int d^4r\;\mathrm{Tr}\Bigl(\sum_{\imath,\jmath}\delta F_{\imath\jmath}\,F_{\imath\jmath}\Bigr)
-=2\int d^4r\;\mathrm{Tr}\Bigl(\sum_{\jmath}\delta\mathcal{A}_{\jmath}\,D_{\imath}F_{\imath\jmath}\Bigr).
+=-\int d^4r\;\mathrm{tr}\Bigl(\sum_{\imath,\jmath}\delta F_{\imath\jmath}\,F_{\imath\jmath}\Bigr)
+=2\int d^4r\;\mathrm{tr}\Bigl(\sum_{\jmath}\delta\mathcal{A}_{\jmath}\,D_{\imath}F_{\imath\jmath}\Bigr).
 $$
 
 The factor two comes from the two ways the variation meets the two curvature slots, and the two ways are equal by the trace's symmetry. The derivative that has been moved onto $F$ is covariant, because the integration by parts on an adjoint-valued field must use the adjoint covariant derivative and not the ordinary one; using the ordinary derivative would leave a non-covariant boundary term.
@@ -287,7 +287,7 @@ Noether's theorem itself, and the reason the current is a bivector contracted in
 **Energy–momentum.** Translation invariance gives
 
 $$
-T_{\imath\jmath}=\mathrm{Tr}\Bigl(\sum_{k}F_{\imath k}F_{\jmath k}\Bigr)-\tfrac14\delta_{\imath\jmath}\,\mathrm{Tr}\Bigl(\sum_{a,b}F_{ab}F_{ab}\Bigr),
+T_{\imath\jmath}=\mathrm{tr}\Bigl(\sum_{k}F_{\imath k}F_{\jmath k}\Bigr)-\tfrac14\delta_{\imath\jmath}\,\mathrm{tr}\Bigl(\sum_{a,b}F_{ab}F_{ab}\Bigr),
 $$
 
 symmetric and traceless at the classical level. The tracelessness is the classical scale invariance of a density with no dimensionful parameter. Its violation in the quantum theory is the beta function, so the trace anomaly and the running coupling are one statement seen twice; [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html) takes the running, and [The Conformal Anomaly in Biquaternionic Form](the-conformal-anomaly-in-biquaternionic-form.html) takes the trace.
@@ -375,7 +375,7 @@ Its strength $L_{\imath\jmath}=\tfrac12\left(\partial/\partial R_{\imath}\,N_{\j
 
 **The statement.** Everything above holds for any subalgebra of the algebra's compact part. It gives $\mathfrak u(1)$ and $\mathfrak{su}(2)$ exactly. It gives nothing for $\mathfrak{su}(3)$.
 
-**Where the ceiling sits.** Not in the density. The functional $-\tfrac12\mathrm{Tr}(\sum F F)$ is form-invariant: written for a connection valued in any matrix algebra it defines a Yang–Mills action, and the strong-force articles do write one, in components and on a transcribed matrix connection. The obstruction is the carrier. The compact part of $\mathbb{B}$ has real dimension four and consists of $\mathfrak u(1)\oplus\mathfrak{su}(2)$; a connection in $\mathfrak{su}(3)$ needs eight independent anti-Hermitian generators with $\mathfrak{su}(3)$ commutators, and the algebra supplies no such eight. The action can be written for a group the algebra cannot carry, and then it is a matrix transcription rather than an action on the algebra's own elements.
+**Where the ceiling sits.** Not in the density. The functional $-\tfrac12\mathrm{tr}(\sum F F)$ is form-invariant: written for a connection valued in any matrix algebra it defines a Yang–Mills action, and the strong-force articles do write one, in components and on a transcribed matrix connection. The obstruction is the carrier. The compact part of $\mathbb{B}$ has real dimension four and consists of $\mathfrak u(1)\oplus\mathfrak{su}(2)$; a connection in $\mathfrak{su}(3)$ needs eight independent anti-Hermitian generators with $\mathfrak{su}(3)$ commutators, and the algebra supplies no such eight. The action can be written for a group the algebra cannot carry, and then it is a matrix transcription rather than an action on the algebra's own elements.
 
 **What follows for the four strata.** The electromagnetic and weak densities are written on the algebra's elements; the strong density only in components, on the transcribed side of the ceiling; and the gravitational one as a quadratic density without a carrier. The asymmetry among the sectors is therefore a statement about the algebra, and the ceiling article argues it once: [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html). Nothing in this article weakens or repairs it, and a reader who wants a $\mathrm{SU}(3)$ action written on elements will not get one here.
 
@@ -470,7 +470,7 @@ the outgoing and incoming spherical waves dressed by the exponential weight, and
 
 5. **Fixing the representative.** The framework cannot fix the representative, and the Yang–Mills equation supplies no selection principle. The non-abelian case adds the Gribov question of whether an orbit meets a fixing surface more than once; nothing here addresses it.
 
-6. **Topological terms.** The Bianchi identity and the invariant density are the ingredients of $\int\mathrm{Tr}(F\wedge F)$ and of instanton solutions. The self-dual truncation of the field equation is treated elsewhere; its relation to the biquaternion packaging is open.
+6. **Topological terms.** The Bianchi identity and the invariant density are the ingredients of $\int\mathrm{tr}(F\wedge F)$ and of instanton solutions. The self-dual truncation of the field equation is treated elsewhere; its relation to the biquaternion packaging is open.
 
 7. **Empirical contact.** As everywhere in the framework, whether any of this yields a prediction distinguishing it from standard Yang–Mills theory is untouched. The construction is a reformulation.
 
@@ -478,9 +478,9 @@ the outgoing and incoming spherical waves dressed by the exponential weight, and
 
 ## Summary
 
-The action of the non-abelian connection is $S_{\mathrm{YM}}=\int d^4r\,\mathcal{L}$ with $\mathcal{L}=-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$, the matrix trace on the $\mathrm{SU}(2)$ factor. The trace is the matrix trace and not the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, which is not cyclic; with the reduction in place of the trace the action would be moved by a local transformation and the theory would not be a connection theory. The invariance is one line, $\mathrm{Tr}(F_{\mathrm g}F_{\mathrm g})=\mathrm{Tr}(\tilde QF\tilde Q^{-1}\tilde QF\tilde Q^{-1})=\mathrm{Tr}(FF)$, and it uses the adjoint law of the field strength and the cyclicity of the trace and nothing else. At dimension four the square of the curvature is the only invariant: a cubic term vanishes by the trace of an odd number of generators, and a derivative term has dimension five.
+The action of the non-abelian connection is $S_{\mathrm{YM}}=\int d^4r\,\mathcal{L}$ with $\mathcal{L}=-\tfrac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$, the matrix trace on the $\mathrm{SU}(2)$ factor. The trace is the matrix trace and not the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, which is not cyclic; with the reduction in place of the trace the action would be moved by a local transformation and the theory would not be a connection theory. The invariance is one line, $\mathrm{tr}(F_{\mathrm g}F_{\mathrm g})=\mathrm{tr}(\tilde QF\tilde Q^{-1}\tilde QF\tilde Q^{-1})=\mathrm{tr}(FF)$, and it uses the adjoint law of the field strength and the cyclicity of the trace and nothing else. At dimension four the square of the curvature is the only invariant: a cubic term vanishes by the trace of an odd number of generators, and a derivative term has dimension five.
 
-The variation is $\delta S_{\mathrm{YM}}=2\int d^4r\,\mathrm{Tr}(\sum_{\jmath}\delta\mathcal{A}_{\jmath}\,D_{\imath}F_{\imath\jmath})$, from $\delta F_{\imath\jmath}=D_{\imath}\delta\mathcal{A}_{\jmath}-D_{\jmath}\delta\mathcal{A}_{\imath}$, the antisymmetry of $F$, the cyclicity of the trace and an integration by parts. The derivative that the integration by parts moves onto $F$ is covariant, not ordinary, because the field is adjoint-valued. Stationarity is $\sum_{\imath}D_{\imath}F_{\imath\jmath}=0$, the source-free equation, with the contraction between the derivative index and the curvature's first index. The commutator makes $F$ quadratic in $\mathcal{A}$, so the density carries cubic and quartic terms, which are the self-coupling; the coupling sits in the commutator against a derivative term that carries none, so its ratio is physical and the coupling runs. The time component of the equation is a first-class constraint, the non-linear Gauss law, which leaves two polarizations per generator; the current of the global symmetry is bilinear in the connection and covariantly conserved, with a non-vanishing ordinary divergence; and the energy–momentum is symmetric and traceless classically, its trace anomaly being the beta function. The ceiling at $\mathfrak u(1)\oplus\mathfrak{su}(2)$ is a property of the algebra that carries the connection and not of the density, which is form-invariant.
+The variation is $\delta S_{\mathrm{YM}}=2\int d^4r\,\mathrm{tr}(\sum_{\jmath}\delta\mathcal{A}_{\jmath}\,D_{\imath}F_{\imath\jmath})$, from $\delta F_{\imath\jmath}=D_{\imath}\delta\mathcal{A}_{\jmath}-D_{\jmath}\delta\mathcal{A}_{\imath}$, the antisymmetry of $F$, the cyclicity of the trace and an integration by parts. The derivative that the integration by parts moves onto $F$ is covariant, not ordinary, because the field is adjoint-valued. Stationarity is $\sum_{\imath}D_{\imath}F_{\imath\jmath}=0$, the source-free equation, with the contraction between the derivative index and the curvature's first index. The commutator makes $F$ quadratic in $\mathcal{A}$, so the density carries cubic and quartic terms, which are the self-coupling; the coupling sits in the commutator against a derivative term that carries none, so its ratio is physical and the coupling runs. The time component of the equation is a first-class constraint, the non-linear Gauss law, which leaves two polarizations per generator; the current of the global symmetry is bilinear in the connection and covariantly conserved, with a non-vanishing ordinary divergence; and the energy–momentum is symmetric and traceless classically, its trace anomaly being the beta function. The ceiling at $\mathfrak u(1)\oplus\mathfrak{su}(2)$ is a property of the algebra that carries the connection and not of the density, which is form-invariant.
 
 The Yang–Mills equation in biquaternionic form is the covariant divergence equation
 
@@ -537,13 +537,13 @@ A second, independent route to a biquaternion equation with a Yang–Mills-type 
 | $\mathcal{J} = \sum_{\jmath} J_{\jmath} e_{\jmath}$ | Source biquaternion |
 | $\sum_{\jmath} \bigl(D_{\imath} F_{\imath\jmath}\bigr) e_{\jmath} = \mathcal{J}$ | Biquaternionic form of the field equation |
 | $\mathcal{F} = \tfrac12\sum_{\imath\jmath}F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ | Curvature biquaternion (componentwise adjoint law) |
-| $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ | Invariant Yang–Mills density (matrix trace) |
+| $-\tfrac12\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ | Invariant Yang–Mills density (matrix trace) |
 | $S_{\mathrm{YM}}=\int d^4r\,\mathcal{L}$ | Yang–Mills action |
 | $\delta F_{\imath\jmath}=D_{\imath}\delta\mathcal{A}_{\jmath}-D_{\jmath}\delta\mathcal{A}_{\imath}$ | Variation of the curvature; a covariant derivative of the variation |
-| $\delta S_{\mathrm{YM}}=2\int d^4r\,\mathrm{Tr}(\sum_{\jmath}\delta\mathcal{A}_{\jmath}D_{\imath}F_{\imath\jmath})$ | Variation of the action; stationarity is the field equation |
+| $\delta S_{\mathrm{YM}}=2\int d^4r\,\mathrm{tr}(\sum_{\jmath}\delta\mathcal{A}_{\jmath}D_{\imath}F_{\imath\jmath})$ | Variation of the action; stationarity is the field equation |
 | $\sum_{j}D_{j}F_{j0}=0$ | Non-abelian Gauss law; first-class constraint |
 | $j_{a,\imath}=\sum_{b,c}\varepsilon_{abc}F_{b,\imath\jmath}\mathcal{A}_{c,\jmath}$ | Noether current of the global $\mathrm{SU}(2)$ (component setting, real coupling) |
-| $T_{\imath\jmath}=\mathrm{Tr}(\sum_{k}F_{\imath k}F_{\jmath k})-\tfrac14\delta_{\imath\jmath}\mathrm{Tr}(\sum_{a,b}F_{ab}F_{ab})$ | Energy–momentum of the connection; traceless classically |
+| $T_{\imath\jmath}=\mathrm{tr}(\sum_{k}F_{\imath k}F_{\jmath k})-\tfrac14\delta_{\imath\jmath}\mathrm{tr}(\sum_{a,b}F_{ab}F_{ab})$ | Energy–momentum of the connection; traceless classically |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Inherited plain trace reading (distinct from the matrix trace) |
 | $Z\,\tilde{J}_{\Phi}$, with $\tilde J_{\Phi}=ic\rho\,e_t+\vec J$ | Parent's abelian source; plays the role of $-\mathcal{J}$ up to the parent's normalisation |
 | $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |

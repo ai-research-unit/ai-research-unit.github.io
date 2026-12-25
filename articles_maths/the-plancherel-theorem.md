@@ -20,7 +20,7 @@ Throughout, $G$ is a locally compact Hausdorff group with left Haar measure $dx$
 **Theorem (Plancherel).** Let $G$ be a second countable unimodular group of type I. There is a unique Radon measure $\mu_P$ on the unitary dual $\operatorname{Irr}(G)$, the **Plancherel measure**, such that for all $f, h \in L^1(G)\cap L^2(G)$
 
 $$
-\int_{\operatorname{Irr}(G)} \operatorname{Tr}\bigl((\mathcal F f)(\pi)\,(\mathcal F h)(\pi)^*\bigr)\,d\mu_P(\pi) \;=\; \int_G f(g)\,\overline{h(g)}\,dg ,
+\int_{\operatorname{Irr}(G)} \operatorname{tr}\bigl((\mathcal F f)(\pi)\,(\mathcal F h)(\pi)^*\bigr)\,d\mu_P(\pi) \;=\; \int_G f(g)\,\overline{h(g)}\,dg ,
 $$
 
 where the trace is the ordinary trace on the finite-rank operators and $(\mathcal F f)(\pi)(\mathcal F h)(\pi)^*$ is trace class. Taking $h = f$ gives the **isometric form**
@@ -32,27 +32,27 @@ $$
 and taking $h$ to be an approximate identity concentrated at $e$ and passing to the limit gives the **definite form**
 
 $$
-f(e) = \int_{\operatorname{Irr}(G)} \operatorname{Tr}\bigl((\mathcal F f)(\pi)\bigr)\,d\mu_P(\pi) ,
+f(e) = \int_{\operatorname{Irr}(G)} \operatorname{tr}\bigl((\mathcal F f)(\pi)\bigr)\,d\mu_P(\pi) ,
 $$
 
 valid for $f$ in the coefficient algebra for which the integral converges absolutely.
 
-**Proof sketch.** The theorem is proved by first establishing the definite form for a suitable dense algebra of functions and then polarising. Let $\mathcal{A} \subseteq L^1(G)\cap L^2(G)$ be the coefficient algebra, the span of the matrix coefficients of the finite-dimensional representations together with the functions $f*h^*$. For $f, h \in \mathcal{A}$, the operators $(\mathcal F f)(\pi), (\mathcal F h)(\pi)$ are Hilbert–Schmidt for $\mu_P$-almost every $\pi$ and their product $(\mathcal F f)(\pi)(\mathcal F h)(\pi)^*$ is trace class; the function $\pi \mapsto \operatorname{Tr}((\mathcal F f)(\pi)(\mathcal F h)(\pi)^*)$ is Borel and integrable with respect to the measure constructed below, and its integral is a positive-definite bilinear form on $\mathcal{A}$ dominated by the $L^2$ inner product. The isometry then follows from the identification of the two inner products, and the extension to $L^2(G)$ is by density and completeness. The construction of $\mu_P$ is the subject of the next section and is Dixmier's theorem.
+**Proof sketch.** The theorem is proved by first establishing the definite form for a suitable dense algebra of functions and then polarising. Let $\mathcal{A} \subseteq L^1(G)\cap L^2(G)$ be the coefficient algebra, the span of the matrix coefficients of the finite-dimensional representations together with the functions $f*h^*$. For $f, h \in \mathcal{A}$, the operators $(\mathcal F f)(\pi), (\mathcal F h)(\pi)$ are Hilbert–Schmidt for $\mu_P$-almost every $\pi$ and their product $(\mathcal F f)(\pi)(\mathcal F h)(\pi)^*$ is trace class; the function $\pi \mapsto \operatorname{tr}((\mathcal F f)(\pi)(\mathcal F h)(\pi)^*)$ is Borel and integrable with respect to the measure constructed below, and its integral is a positive-definite bilinear form on $\mathcal{A}$ dominated by the $L^2$ inner product. The isometry then follows from the identification of the two inner products, and the extension to $L^2(G)$ is by density and completeness. The construction of $\mu_P$ is the subject of the next section and is Dixmier's theorem.
 
-**Remark (the definite form determines everything).** The definite form is the primitive statement: it says that the delta mass at the identity, regarded as a distribution on the coefficient algebra, is the integral of the character distributions $\operatorname{Tr}\pi$ against $\mu_P$. Equivalently, in the distributional sense on the group,
+**Remark (the definite form determines everything).** The definite form is the primitive statement: it says that the delta mass at the identity, regarded as a distribution on the coefficient algebra, is the integral of the character distributions $\operatorname{tr}\pi$ against $\mu_P$. Equivalently, in the distributional sense on the group,
 
 $$
 \int_{\operatorname{Irr}(G)} \chi_\pi(g)\,d\mu_P(\pi) = \delta_e(g),
 $$
 
-where $\chi_\pi(g) = \operatorname{Tr}\pi(g)$ is the (possibly distributional, for infinite-dimensional $\pi$) character. For a compact group this is the completeness of the characters at the identity, $\sum_\pi d_\pi\chi_\pi(g) = \delta_e(g)$; for an abelian group it is the Fourier inversion theorem for the delta mass; for the line it is $\int_{\mathbb{R}}\exp(2\pi i\zeta x)d\zeta = \delta_0(x)$. The three are one identity, and the two below are its explicitly computable cases.
+where $\chi_\pi(g) = \operatorname{tr}\pi(g)$ is the (possibly distributional, for infinite-dimensional $\pi$) character. For a compact group this is the completeness of the characters at the identity, $\sum_\pi d_\pi\chi_\pi(g) = \delta_e(g)$; for an abelian group it is the Fourier inversion theorem for the delta mass; for the line it is $\int_{\mathbb{R}}\exp(2\pi i\zeta x)d\zeta = \delta_0(x)$. The three are one identity, and the two below are its explicitly computable cases.
 
 ### Inversion
 
-**Theorem (inversion).** Let $G$ be unimodular of type I and let $f \in L^1(G)\cap L^2(G)$ be such that $\pi \mapsto \operatorname{Tr}((\mathcal F f)(\pi)\pi(g)^{-1})$ is integrable against $\mu_P$ for almost every $g$. Then
+**Theorem (inversion).** Let $G$ be unimodular of type I and let $f \in L^1(G)\cap L^2(G)$ be such that $\pi \mapsto \operatorname{tr}((\mathcal F f)(\pi)\pi(g)^{-1})$ is integrable against $\mu_P$ for almost every $g$. Then
 
 $$
-\boxed{\;f(g) = \int_{\operatorname{Irr}(G)} \operatorname{Tr}\bigl((\mathcal F f)(\pi)\,\pi(g)^{-1}\bigr)\,d\mu_P(\pi)\;}
+\boxed{\;f(g) = \int_{\operatorname{Irr}(G)} \operatorname{tr}\bigl((\mathcal F f)(\pi)\,\pi(g)^{-1}\bigr)\,d\mu_P(\pi)\;}
 $$
 
 for almost every $g$; the integral converges in $L^2(G)$ for every $f \in L^2(G)$ and defines the inverse transform. In the abelian case $\operatorname{Irr}(G) = G^\vee$, $d_\pi = 1$, and the formula is the inversion theorem of *Harmonic Analysis on Groups*; in the compact case it is the Fourier inversion of *Analysis on Compact Groups*.
@@ -67,7 +67,7 @@ $$
 \boxed{\;\mathcal{F} : L^2(G) \;\longrightarrow\; \int_{\operatorname{Irr}(G)}^{\oplus} \bigl(\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*\bigr)\,d\mu_P(\pi)\;},
 $$
 
-where the fibre $\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*$ carries the Hilbert–Schmidt inner product $\langle A,B\rangle = \operatorname{Tr}(AB^*)$. Under $\mathcal{F}$, left convolution by $f \in L^1(G)$ corresponds to the field of operators $(\mathcal F f)(\pi)$, and the left regular representation corresponds to the field $\pi\otimes\pi^*$; equivalently $\mathcal{F}\,\lambda(f)\,\mathcal{F}^{-1}$ is multiplication by $(\mathcal F f)(\pi)$ on the fibres.
+where the fibre $\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*$ carries the Hilbert–Schmidt inner product $\langle A,B\rangle = \operatorname{tr}(AB^*)$. Under $\mathcal{F}$, left convolution by $f \in L^1(G)$ corresponds to the field of operators $(\mathcal F f)(\pi)$, and the left regular representation corresponds to the field $\pi\otimes\pi^*$; equivalently $\mathcal{F}\,\lambda(f)\,\mathcal{F}^{-1}$ is multiplication by $(\mathcal F f)(\pi)$ on the fibres.
 
 **Proof.** The transform is isometric on the dense subspace $L^1\cap L^2$ by the Plancherel identity, and its image is dense in the direct integral because it contains the fields of finite rank supported on compact subsets of the dual; density of the image follows from the definite form applied to $f*h^*$ for $f,h$ in the coefficient algebra, which produces the rank-one fields $(\mathcal F f)(\pi)(\mathcal F h)(\pi)^* = |(\mathcal F f)(\pi)\rangle\langle(\mathcal F h)(\pi)|$. Hence the extension is unitary and onto. The intertwining statement is the convolution theorem, $\widehat{f*h}(\pi) = (\mathcal F f)(\pi)(\mathcal F h)(\pi)$, applied to the definition of $\lambda(f)$.
 
@@ -84,13 +84,13 @@ $$
 with centre $Z(L(G))\cong L^\infty(\operatorname{Irr}(G),\mu_P)$ and faithful normal semifinite trace
 
 $$
-\tau(a) = \int_{\operatorname{Irr}(G)} \operatorname{Tr}\bigl(a(\pi)\bigr)\,d\mu_P(\pi).
+\tau(a) = \int_{\operatorname{Irr}(G)} \operatorname{tr}\bigl(a(\pi)\bigr)\,d\mu_P(\pi).
 $$
 
 **Theorem (the measure is the trace).** The Plancherel measure is the measure on $\operatorname{Irr}(G)$ for which the trace of the group von Neumann algebra is integration, normalised by
 
 $$
-\tau\bigl(\lambda(f)\lambda(h)^*\bigr) = \int_{\operatorname{Irr}(G)}\operatorname{Tr}\bigl((\mathcal F f)(\pi)(\mathcal F h)(\pi)^*\bigr)\,d\mu_P(\pi) = \langle f,h\rangle_{L^2(G)} .
+\tau\bigl(\lambda(f)\lambda(h)^*\bigr) = \int_{\operatorname{Irr}(G)}\operatorname{tr}\bigl((\mathcal F f)(\pi)(\mathcal F h)(\pi)^*\bigr)\,d\mu_P(\pi) = \langle f,h\rangle_{L^2(G)} .
 $$
 
 Consequently $\mu_P$ is unique once the normalisation of the Haar measure is fixed, and it is the measure of the central decomposition of $L(G)$: the dual is the spectrum of the centre, and $\mu_P$ is the spectral measure of the trace.
@@ -138,7 +138,7 @@ $$
 \int_K |f(k)|^2\,dk = \sum_{\pi\in\operatorname{Irr}(K)} d_\pi\,\langle (\mathcal F f)(\pi)\rangle_* ,
 $$
 
-and inversion is $f(k) = \sum_\pi d_\pi\operatorname{Tr}((\mathcal F f)(\pi)\pi(k)^{-1})$, both of *Analysis on Compact Groups*, §The Inversion and Plancherel Formulas. The definite form $f(e) = \sum_\pi d_\pi\operatorname{Tr}(\mathcal F f)(\pi)$ is the expansion of the delta mass at $e$. The weights $d_\pi$ are the multiplicities of the Peter–Weyl decomposition of *The Peter–Weyl Theorem*: the general abstract multiplicity $d_\pi = \dim\mathcal{H}_\pi$ becomes, in the compact case, the multiplicity of $\pi$ in the regular representation. Checking the normalisation, the Plancherel measure of $S^1$ is counting measure on $\mathbb{Z}$ with weights $d_n = 1$, and that of $SU(2)$ is $\sum_j(2j+1)\delta_j$ on the half-integer spins.
+and inversion is $f(k) = \sum_\pi d_\pi\operatorname{tr}((\mathcal F f)(\pi)\pi(k)^{-1})$, both of *Analysis on Compact Groups*, §The Inversion and Plancherel Formulas. The definite form $f(e) = \sum_\pi d_\pi\operatorname{tr}(\mathcal F f)(\pi)$ is the expansion of the delta mass at $e$. The weights $d_\pi$ are the multiplicities of the Peter–Weyl decomposition of *The Peter–Weyl Theorem*: the general abstract multiplicity $d_\pi = \dim\mathcal{H}_\pi$ becomes, in the compact case, the multiplicity of $\pi$ in the regular representation. Checking the normalisation, the Plancherel measure of $S^1$ is counting measure on $\mathbb{Z}$ with weights $d_n = 1$, and that of $SU(2)$ is $\sum_j(2j+1)\delta_j$ on the half-integer spins.
 
 **Finite groups.** For a finite group $K$ with the normalised counting measure, $(\mathcal F f)(\pi) = \frac{1}{|K|}\sum_{k}f(k)\pi(k)$, and the Plancherel identity reads
 
@@ -156,7 +156,7 @@ $$
 d\mu_P(\pi_\lambda) = c\,|\lambda|\,d\lambda ,
 $$
 
-where the constant $c > 0$ depends on the normalisation of the Haar measure $dx\,dy\,dz$ and of the Schrödinger representation, both fixed above, for which $c = 1$. The computation is a direct application of the definite form: for $f$ in the coefficient algebra, $\operatorname{Tr}(\mathcal F f)(\pi_\lambda)$ is the trace of an integral operator on $L^2(\mathbb{R})$ whose kernel is the Fourier transform of $f$ in the $z$-variable, and the integral over $\lambda$ against $|\lambda|d\lambda$ reproduces $f(0,0,0)$ by Fourier inversion; the factor $|\lambda|$ is the Jacobian of the orbit parametrisation of the coadjoint representation. The result is the Plancherel theorem for the Heisenberg group, and it is the simplest non-compact, non-abelian instance of the theorem.
+where the constant $c > 0$ depends on the normalisation of the Haar measure $dx\,dy\,dz$ and of the Schrödinger representation, both fixed above, for which $c = 1$. The computation is a direct application of the definite form: for $f$ in the coefficient algebra, $\operatorname{tr}(\mathcal F f)(\pi_\lambda)$ is the trace of an integral operator on $L^2(\mathbb{R})$ whose kernel is the Fourier transform of $f$ in the $z$-variable, and the integral over $\lambda$ against $|\lambda|d\lambda$ reproduces $f(0,0,0)$ by Fourier inversion; the factor $|\lambda|$ is the Jacobian of the orbit parametrisation of the coadjoint representation. The result is the Plancherel theorem for the Heisenberg group, and it is the simplest non-compact, non-abelian instance of the theorem.
 
 **Remark (the characters of the abelianisation carry no measure).** The characters of $H/[H,H]$ are the one-dimensional representations, $d_\pi = 1$, and they form a set of measure zero for $\mu_P$; they contribute nothing to the Plancherel formula, and the whole of the $L^2$ analysis is carried by the infinite-dimensional series. This is the exact opposite of the compact case, where the measure is supported on finitely many points per compact set and every irreducible contributes.
 
@@ -215,7 +215,7 @@ If $G$ is not of type I, no Plancherel measure exists. For the free group $F_2$,
 
 ## Summary
 
-For a second countable unimodular group $G$ of type I the Plancherel theorem states that there is a unique Radon measure $\mu_P$ on the unitary dual $\operatorname{Irr}(G)$ — the Plancherel measure — such that the operator-valued Fourier transform $(\mathcal F f)(\pi) = \int_G f(g)\pi(g)dg$ is isometric, $\int_{\operatorname{Irr}(G)}\langle (\mathcal F f)(\pi)\rangle_*d\mu_P(\pi) = \int_G|f(g)|^2dg$, definite, $f(e) = \int_{\operatorname{Irr}(G)}\operatorname{Tr}((\mathcal F f)(\pi))d\mu_P(\pi)$, and invertible, $f(g) = \int_{\operatorname{Irr}(G)}\operatorname{Tr}((\mathcal F f)(\pi)\pi(g)^{-1})d\mu_P(\pi)$; equivalently, the transform extends to a unitary equivalence $L^2(G)\cong\int^\oplus(\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*)d\mu_P$. The measure is uniquely determined by the trace of the group von Neumann algebra, $\tau(a) = \int\operatorname{Tr}(a(\pi))d\mu_P(\pi)$, and its existence is Dixmier's abstract theorem, the fibres of the central decomposition $L(G)\cong\int^\oplus B(\mathcal{H}_\pi)d\mu_P$ being the irreducibles with multiplicity $d_\pi = \dim\mathcal{H}_\pi$. The abelian case recovers the dual Haar measure and the classical Plancherel identity, the compact case is the weighted counting measure $\sum_\pi d_\pi\delta_\pi$ and the Peter–Weyl Plancherel identity, and the finite case is Parseval for the discrete transform; the Heisenberg group has density $|\lambda|d\lambda$ on its infinite-dimensional series, the semisimple groups have Harish-Chandra's measure with the $c$-function density on the tempered part and formal-degree atoms on the discrete series, the spherical transform on a symmetric space is the class-one part, and the nilpotent groups are governed by Kirillov's orbit method with the pushforward of Lebesgue measure on $\mathfrak{g}^*/\operatorname{Ad}^*(G)$. Outside the hypotheses the theorem changes form for non-unimodular groups, where the transform acquires a $\Delta^{1/2}$ correction, and fails altogether for non-type-I groups, where $F_2$ exhibits a $\mathrm{II}_1$ factor and no Plancherel measure.
+For a second countable unimodular group $G$ of type I the Plancherel theorem states that there is a unique Radon measure $\mu_P$ on the unitary dual $\operatorname{Irr}(G)$ — the Plancherel measure — such that the operator-valued Fourier transform $(\mathcal F f)(\pi) = \int_G f(g)\pi(g)dg$ is isometric, $\int_{\operatorname{Irr}(G)}\langle (\mathcal F f)(\pi)\rangle_*d\mu_P(\pi) = \int_G|f(g)|^2dg$, definite, $f(e) = \int_{\operatorname{Irr}(G)}\operatorname{tr}((\mathcal F f)(\pi))d\mu_P(\pi)$, and invertible, $f(g) = \int_{\operatorname{Irr}(G)}\operatorname{tr}((\mathcal F f)(\pi)\pi(g)^{-1})d\mu_P(\pi)$; equivalently, the transform extends to a unitary equivalence $L^2(G)\cong\int^\oplus(\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*)d\mu_P$. The measure is uniquely determined by the trace of the group von Neumann algebra, $\tau(a) = \int\operatorname{tr}(a(\pi))d\mu_P(\pi)$, and its existence is Dixmier's abstract theorem, the fibres of the central decomposition $L(G)\cong\int^\oplus B(\mathcal{H}_\pi)d\mu_P$ being the irreducibles with multiplicity $d_\pi = \dim\mathcal{H}_\pi$. The abelian case recovers the dual Haar measure and the classical Plancherel identity, the compact case is the weighted counting measure $\sum_\pi d_\pi\delta_\pi$ and the Peter–Weyl Plancherel identity, and the finite case is Parseval for the discrete transform; the Heisenberg group has density $|\lambda|d\lambda$ on its infinite-dimensional series, the semisimple groups have Harish-Chandra's measure with the $c$-function density on the tempered part and formal-degree atoms on the discrete series, the spherical transform on a symmetric space is the class-one part, and the nilpotent groups are governed by Kirillov's orbit method with the pushforward of Lebesgue measure on $\mathfrak{g}^*/\operatorname{Ad}^*(G)$. Outside the hypotheses the theorem changes form for non-unimodular groups, where the transform acquires a $\Delta^{1/2}$ correction, and fails altogether for non-type-I groups, where $F_2$ exhibits a $\mathrm{II}_1$ factor and no Plancherel measure.
 
 ## Summary of Notation
 
@@ -228,7 +228,7 @@ For a second countable unimodular group $G$ of type I the Plancherel theorem sta
 | $\mu_P$ | Plancherel measure |
 | $\int^\oplus$ | Direct integral |
 | $\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*$ | Fibre of the Plancherel decomposition, with Hilbert–Schmidt inner product |
-| $\tau(a) = \int\operatorname{Tr}(a(\pi))\,d\mu_P(\pi)$ | Trace on $L(G)$ |
+| $\tau(a) = \int\operatorname{tr}(a(\pi))\,d\mu_P(\pi)$ | Trace on $L(G)$ |
 | $\delta_e$ | Delta mass at the identity; definite form |
 | $c(\lambda)$ | Harish-Chandra $c$-function |
 | $\digamma_{\mathrm{map},\lambda}$ | Spherical function; spherical transform |

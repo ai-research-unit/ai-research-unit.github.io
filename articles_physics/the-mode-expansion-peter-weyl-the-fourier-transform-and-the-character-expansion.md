@@ -55,7 +55,7 @@ each irreducible occurring with multiplicity $d_\pi$;
 
 **(c)** every continuous unitary representation of $K$ is a direct sum of finite-dimensional irreducibles;
 
-**(d)** the characters $\chi_\pi(k)=\operatorname{Tr}\pi(k)$ form an orthonormal basis of the subspace $L^2(K)^K$ of class functions.
+**(d)** the characters $\chi_\pi(k)=\operatorname{tr}\pi(k)$ form an orthonormal basis of the subspace $L^2(K)^K$ of class functions.
 
 The transform is the coefficient map of (b),
 
@@ -155,7 +155,7 @@ $$
 
 the class-function part of the dual is a single point, and there is no family $\exp(ik\cdot g)$ to expand a function of $g$ in. The obstruction is not that the transform is hard; it is that the object the abelian transform is indexed by does not exist.
 
-The characters of the group are not the characters of its representations. The statement above concerns the homomorphisms $G\to S^1$, of which there is one. The functions $\chi_\pi=\operatorname{Tr}\pi$ exist in abundance, one per irreducible representation, and they are what (d) of Peter–Weyl makes an orthonormal basis of the class functions. The two uses of the word differ, and the corpus's $\mathrm{SU}(N)$ bands use the second.
+The characters of the group are not the characters of its representations. The statement above concerns the homomorphisms $G\to S^1$, of which there is one. The functions $\chi_\pi=\operatorname{tr}\pi$ exist in abundance, one per irreducible representation, and they are what (d) of Peter–Weyl makes an orthonormal basis of the class functions. The two uses of the word differ, and the corpus's $\mathrm{SU}(N)$ bands use the second.
 
 What survives is the other factor. The translations are abelian whatever the carrier's group is, so the momentum label is untouched by the obstruction. A mode of an $\mathrm{SU}(4)$ field still carries a wave number; what it does not carry is a group-valued plane wave. This is why the corpus has articles titled *in momentum space* for the carriers whose group is abelian or trivial and none for the Yang–Mills bands, and why that absence is a statement about one of the two labels and not about the transform as a whole.
 
@@ -241,7 +241,7 @@ A field on spacetime with values in a carrier is a function of two groups, the t
 | $K^{\vee}$ | the character group of an abelian $K$ |
 | $d_\pi$ | the dimension of the irreducible $\pi$ |
 | $\pi_{ij}(k)$ | a matrix coefficient, $\langle\pi(k)e_j,e_i\rangle$ |
-| $\chi_\pi$ | the character $\operatorname{Tr}\pi$, an orthonormal basis of $L^2(K)^K$ |
+| $\chi_\pi$ | the character $\operatorname{tr}\pi$, an orthonormal basis of $L^2(K)^K$ |
 | $(\mathcal F f)(\pi)$ | the transform, $\int_K f(k)\pi(k)\,dk\in\operatorname{End}(\mathcal H_\pi)$ |
 | $\lambda_\pi(f)$ | the scalar $d_\pi^{-1}\int_K f\overline{\chi_\pi}$ for a class function |
 | $m_{\tau,\pi\sigma}$ | the multiplicity of $\tau$ in $\pi\otimes\sigma$ |

@@ -266,7 +266,7 @@ the third step using $u\,u^{*}=\varepsilon q(u)e_t=e_t$, the sign $\varepsilon$ 
 
 **Unbroken supersymmetry.** A zero-energy state exists exactly when $A\tilde{Ξ}=0$ has a normalisable solution, which is exactly when $\int W$ is bounded at both ends. The zero mode is the ground state, and its existence is the criterion that the supersymmetry is unbroken — a spectral statement, not a symmetry-breaking parameter.
 
-**The Witten index.** $\mathrm{Tr}(-1)^{F}=n_{B}^{0}-n_{F}^{0}$ counts the imbalance of zero modes between the sectors and is invariant under deformations that close no gap. That is why it can be computed in a free limit and trusted in the interacting case.
+**The Witten index.** $\mathrm{tr}(-1)^{F}=n_{B}^{0}-n_{F}^{0}$ counts the imbalance of zero modes between the sectors and is invariant under deformations that close no gap. That is why it can be computed in a free limit and trusted in the interacting case.
 
 **Where the framework sits.** The chiral pair is exactly a supersymmetric factorisation: one first-order operator whose square is the central d'Alembertian, two members carrying no mass, the mass the only term naming the other value. So the mass is the superpotential, the two values of the subscript are the graded sectors, and the Dirac oscillator is the exactly solvable relativistic realisation of the partner structure. What the framework cannot supply is the index's *dynamics*; that is imported, and saying so separates the algebra's content from the physics built on it.
 

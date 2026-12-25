@@ -30,7 +30,7 @@ Four points have three pairings, so the four-point function has three terms and 
 ### 3. The free energy is exact
 
 $$
-F=N_cF_1,\qquad F_1=\tfrac12\mathrm{Tr}\ln G^{-1}.
+F=N_cF_1,\qquad F_1=\tfrac12\mathrm{tr}\ln G^{-1}.
 $$
 
 At $N_c=3$ the total is three times the one-colour value, exactly. QCD's corresponding statement holds only as $N\to\infty$.

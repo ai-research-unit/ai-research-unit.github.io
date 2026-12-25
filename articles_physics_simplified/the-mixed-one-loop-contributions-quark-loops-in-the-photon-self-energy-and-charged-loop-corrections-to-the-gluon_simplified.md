@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The two gauge sectors meet through the charged quark loop: it screens the photon with weight $N_cQ_f^2$ and contributes to the gluon self-energy with weight $T_R=\tfrac12$ independent of charge. Gluon–photon two-point mixing vanishes because $\mathrm{Tr}(T_{a})=0$.
+**Claim.** The two gauge sectors meet through the charged quark loop: it screens the photon with weight $N_cQ_f^2$ and contributes to the gluon self-energy with weight $T_R=\tfrac12$ independent of charge. Gluon–photon two-point mixing vanishes because $\mathrm{tr}(T_{a})=0$.
 
 ## The Load-Bearing Ideas
 
@@ -30,12 +30,12 @@ giving $b_0=11-4=7$. Leptons cannot enter because they are colour singlets.
 ### 3. No gluon–photon mixing
 The mixed two-point diagram has colour trace
 $$
-\mathrm{Tr}(T_{a})=0,
+\mathrm{tr}(T_{a})=0,
 $$
 so it vanishes at every loop order. There is no kinetic or mass mixing $F_{\imath\jmath}G_{a,\imath\jmath}$.
 
 ### 4. Genuine mixed loop contributions
-At the level of vertices, a quark loop with two gluons and a photon has colour factor $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and charge factor $\sum_fQ_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=1$. A gluon exchanged inside the quark–photon vertex or a photon inside the quark–gluon vertex gives mixed one-loop corrections proportional to $e g_s^2$ or $g_s e^2$ with colour factor $C_F=\tfrac43$. Their divergences are not new parameters: the Ward and Slavnov–Taylor identities tie them to the existing field and coupling renormalisations.
+At the level of vertices, a quark loop with two gluons and a photon has colour factor $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and charge factor $\sum_fQ_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=1$. A gluon exchanged inside the quark–photon vertex or a photon inside the quark–gluon vertex gives mixed one-loop corrections proportional to $e g_s^2$ or $g_s e^2$ with colour factor $C_F=\tfrac43$. Their divergences are not new parameters: the Ward and Slavnov–Taylor identities tie them to the existing field and coupling renormalisations.
 
 ### 5. What is absent
 No lepton loop in the gluon self-energy; no gluon loop in the photon self-energy; no weak, scalar or neutrino loop; no mixed mass term. The one-loop signs $b_0>0$ and $b_{\mathrm{em}}>0$ are unchanged by mixed corrections.
@@ -68,7 +68,7 @@ The full article writes the quark and lepton loop factors, explains the vanishin
 A closed quark loop screens the photon with colour factor $N_c=3$ and charge squared $Q_f^2$, giving a quark contribution of $5$ to the charge sum; the three leptons add $3$ for a total of $8$ and $b_{\mathrm{em}}=32/3$. The same quark loop contributes to the gluon self-energy with $T_R=\tfrac12$ per flavour, independent of electric charge, giving $-4$ in $b_0=7$. The gluon–photon two-point function vanishes identically because the single-generator colour trace is zero. Mixed vertex corrections involve both couplings with colour factor $C_F$ and are constrained by the Ward and Slavnov–Taylor identities. The quark-loop $gg\gamma$ three-point amplitude is finite and has colour factor $\tfrac12\delta_{ab}$ and charge sum $1$.
 
 ## The One-Sentence Version
-Quark loops screen the photon with $N_cQ_f^2$ and contribute to the gluon with $T_R$, with no gluon–photon mixing because $\mathrm{Tr}(T_{a})=0$.
+Quark loops screen the photon with $N_cQ_f^2$ and contribute to the gluon with $T_R$, with no gluon–photon mixing because $\mathrm{tr}(T_{a})=0$.
 
 ## What This Simplification Omits
 The explicit vacuum-polarisation integral, the detailed two-loop mixed diagrams, the matching discussion, and the full mixed contribution table are compressed. The full article includes the table and the trace checks.

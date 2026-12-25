@@ -161,7 +161,7 @@ The set of the four left matrices together with their negatives is the quaternio
 **The trace and the determinant.** Every left basis matrix is invertible, with
 $$
 \det L_{\mathrm{pau},e_\mu}=1,\qquad
-\operatorname{Tr}L_{\mathrm{pau},e_\mu}=4\delta_{\mu t}.
+\operatorname{tr}L_{\mathrm{pau},e_\mu}=4\delta_{\mu t}.
 $$
 A sum of basis matrices need not be invertible: $L_{\mathrm{pau},\vec e_x}+R_{\mathrm{pau},\vec e_x}$ has rank $2$, for instance. The algebra is simple and has zero divisors, and the invertibility of each basis vector does not extend to the complex span.
 
@@ -236,7 +236,7 @@ The four right matrices together with their negatives are again the quaternion g
 **The trace and the determinant.** The right matrices have the same invariants as the left ones,
 $$
 \det R_{\mathrm{pau},e_\mu}=1,\qquad
-\operatorname{Tr}R_{\mathrm{pau},e_\mu}=4\delta_{\mu t},
+\operatorname{tr}R_{\mathrm{pau},e_\mu}=4\delta_{\mu t},
 $$
 because the stitch of §*The Stitch Between the Two Families* is a transposition composed with a fixed permutation, and neither changes a determinant or a trace.
 
@@ -296,7 +296,7 @@ b&0&d&0\\
 $$
 The swap sends a block in the second tensor slot to the first slot, and conversely. The stitch is an involution, because $\mathsf P^2=\mathrm I_4$ and transposition is an involution. It preserves the trace and the determinant:
 $$
-\operatorname{Tr}R(\tilde Q)=\operatorname{Tr}L(\tilde Q),\qquad
+\operatorname{tr}R(\tilde Q)=\operatorname{tr}L(\tilde Q),\qquad
 \det R(\tilde Q)=\det L(\tilde Q),
 $$
 since neither transposition nor conjugation by a fixed matrix changes them.
@@ -620,7 +620,7 @@ and $C_{\mathrm{mu}}^{-1}L_{\mathrm{axf}}(\tilde Q)C_{\mathrm{mu}}$ returns the 
 
 **(f) The switch is half a swap.** The Gram matrix of the plain product in this basis is $\tfrac12\mathsf P$, so $C_{\mathrm{mu}}^{\mathsf T}DC_{\mathrm{mu}}=\tfrac12\mathsf P$ and the two bases differ by a swap and a factor two.
 
-**(g) The invariants of an invertible element are trivial.** $\operatorname{Tr}L_{\mathrm{pau},e_\mu}=4\delta_{\mu t}$ and $\det L_{\mathrm{pau},e_\mu}=1$, and the same on the right.
+**(g) The invariants of an invertible element are trivial.** $\operatorname{tr}L_{\mathrm{pau},e_\mu}=4\delta_{\mu t}$ and $\det L_{\mathrm{pau},e_\mu}=1$, and the same on the right.
 
 **(h) The transpose is two copies of $\sigma_2$.** $L(\tilde Q)^{\mathsf T}=C_LL(\tilde Q^{\natural})C_L$ and $R(\tilde Q)^{\mathsf T}=C_RR(\tilde Q^{\natural})C_R$.
 
@@ -662,27 +662,27 @@ The identity is the associativity of the product, read on the two sides. It says
 
 **The trace is the scalar part.** For every $\tilde Q$,
 $$
-\operatorname{Tr}L(\tilde Q)=\operatorname{Tr}R(\tilde Q)=4Q_t.
+\operatorname{tr}L(\tilde Q)=\operatorname{tr}R(\tilde Q)=4Q_t.
 $$
 The trace is the sum of the four diagonal entries, each pair contributing $2Q_t$; the factor $4$ is the dimension of $\mathbb{B}$. The trace sees the scalar part and no vector coefficient.
 
 **The trace of a basis matrix.** On the basis,
 $$
-\operatorname{Tr}L_{\mathrm{pau},e_t}=\operatorname{Tr}R_{\mathrm{pau},e_t}=4,\qquad
-\operatorname{Tr}L_{\mathrm{pau},\vec e_x}=\operatorname{Tr}L_{\mathrm{pau},\vec e_y}=\operatorname{Tr}L_{\mathrm{pau},\vec e_z}=0,
+\operatorname{tr}L_{\mathrm{pau},e_t}=\operatorname{tr}R_{\mathrm{pau},e_t}=4,\qquad
+\operatorname{tr}L_{\mathrm{pau},\vec e_x}=\operatorname{tr}L_{\mathrm{pau},\vec e_y}=\operatorname{tr}L_{\mathrm{pau},\vec e_z}=0,
 \qquad
-\operatorname{Tr}R_{\mathrm{pau},\vec e_x}=\operatorname{Tr}R_{\mathrm{pau},\vec e_y}=\operatorname{Tr}R_{\mathrm{pau},\vec e_z}=0.
+\operatorname{tr}R_{\mathrm{pau},\vec e_x}=\operatorname{tr}R_{\mathrm{pau},\vec e_y}=\operatorname{tr}R_{\mathrm{pau},\vec e_z}=0.
 $$
 The trace is $\mathbb{C}$-linear and additive. It is not multiplicative; the trace of a product is not the product of the traces.
 
 **The trace of a product.** For all $\tilde Q_1,\tilde Q_2$,
 $$
-\operatorname{Tr}\bigl(L(\tilde Q_1)L(\tilde Q_2)\bigr)
+\operatorname{tr}\bigl(L(\tilde Q_1)L(\tilde Q_2)\bigr)
 =4\operatorname{Sc}(\tilde Q_1\tilde Q_2),
 $$
 where $\operatorname{Sc}$ is the scalar part. The identity is the trace of the left matrix of the product, read through the preceding formula. The same identity holds for two right matrices. A left and a right matrix give
 $$
-\operatorname{Tr}\bigl(L(\tilde Q_1)R(\tilde Q_2)\bigr)=4Q_{1t}Q_{2t};
+\operatorname{tr}\bigl(L(\tilde Q_1)R(\tilde Q_2)\bigr)=4Q_{1t}Q_{2t};
 $$
 the mixed trace sees the two scalar parts only.
 
@@ -730,7 +730,7 @@ Write $\vec q=(q_x,q_y,q_z)$ and $\vec q'=(q'_x,q'_y,q'_z)$, and recall $Q_\mu=q
 | Subspace | Defining condition | Condition on $M$ in the image | Real dim. | Trace | $\det\mathsf M_2(\tilde Q)$ |
 |---|---|---|---|---|---|
 | $\mathbb{B}_{C}$ | $\tilde Q^{\natural}=\tilde Q$ | $M=\lambda\mathrm I_4$ | $2$ | $4Q_t$ | $Q_t^2$ |
-| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{Tr}M=0$ | $6$ | $0$ | $B^2$ |
+| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{tr}M=0$ | $6$ | $0$ | $B^2$ |
 | $\mathbb{B}_{H}$ | $\overline{\tilde Q}=\tilde Q$ | $M=\mathrm I_2\otimes A_{\mathbb{H}}(a,b)$ | $4$ | $4q_t$ | $\sum q_\mu^2$ |
 | $\mathbb{B}_{iH}$ | $\overline{\tilde Q}=-\tilde Q$ | $M=\mathrm I_2\otimes A_{i\mathbb{H}}(a,b)$ | $4$ | $4iq'_t$ | $-\sum(q'_\mu)^2$ |
 | $\mathbb{B}_{\Psi}$ | $\tilde Q^{*}=\tilde Q$ | $M=M^{\dagger}$ | $4$ | $4q_t$ | $q_t^2-\lvert\vec q'\rvert^2$ |
@@ -745,7 +745,7 @@ Write $\vec q=(q_x,q_y,q_z)$ and $\vec q'=(q'_x,q'_y,q'_z)$, and recall $Q_\mu=q
 **The scalar matrices.** For $\tilde Q=Q_te_t$,
 $$
 L(Q_te_t)=Q_t\mathrm I_4,\qquad
-\operatorname{Tr}M=4Q_t,\qquad
+\operatorname{tr}M=4Q_t,\qquad
 \det M=Q_t^4,\qquad
 \det\mathsf M_2(\tilde Q)=Q_t^2.
 $$
@@ -770,7 +770,7 @@ a=q_t-iq_z,\quad b=-iq_x-q_y .
 $$
 Then
 $$
-\operatorname{Tr}M=4q_t,\qquad
+\operatorname{tr}M=4q_t,\qquad
 \det\mathsf M_2(\tilde Q)=\sum_{\mu}q_\mu^2=q_t^2+q_x^2+q_y^2+q_z^2 .
 $$
 The image is the space of quaternion-shaped blocks, of real dimension $4$. The quadratic determinant of the matrix is positive definite, and it vanishes only at $\tilde Q=0$. The image is closed under multiplication and is a division algebra. The block display is the usual quaternion matrix $\begin{pmatrix}a&b\\-\bar b&\bar a\end{pmatrix}$, written in the matrix-unit basis.
@@ -785,7 +785,7 @@ a=q'_z+iq'_t,\quad b=q'_x-iq'_y .
 $$
 Then
 $$
-\operatorname{Tr}M=4iq'_t,\qquad
+\operatorname{tr}M=4iq'_t,\qquad
 \det\mathsf M_2(\tilde Q)=-\sum_{\mu}(q'_\mu)^2 .
 $$
 The image is the space of anti-quaternion-shaped blocks, of real dimension $4$. The quadratic determinant of the matrix is non-positive, and it vanishes only at $\tilde Q=0$. The image is not closed under multiplication: the product of two anti-quaternion-shaped blocks is quaternion-shaped.
@@ -800,7 +800,7 @@ q'_x+iq'_y&q_t-q'_z
 \end{pmatrix},
 \qquad
 L(\tilde Q)=L(\tilde Q)^{\dagger},\qquad
-\operatorname{Tr}M=4q_t,\qquad
+\operatorname{tr}M=4q_t,\qquad
 \det\mathsf M_2(\tilde Q)=q_t^2-\lvert\vec q'\rvert^2 .
 $$
 The image is the space of Hermitian matrices of the regular form, of real dimension $4$. The condition is exact inside the image because $L(\tilde Q)^{\dagger}=L(\tilde Q^{*})$ and $L$ is injective. The quadratic determinant of the matrix is indefinite: it is positive when $q_t^2>\lvert\vec q'\rvert^2$ and negative when $q_t^2<\lvert\vec q'\rvert^2$. The image is not a subalgebra.
@@ -815,7 +815,7 @@ i(q'_t-q_z)&-iq_x-q_y\\
 \end{pmatrix},
 \qquad
 L(\tilde Q)=-L(\tilde Q)^{\dagger},\qquad
-\operatorname{Tr}M=4iq'_t,\qquad
+\operatorname{tr}M=4iq'_t,\qquad
 \det\mathsf M_2(\tilde Q)=-(q'_t)^2+\lvert\vec q\rvert^2 .
 $$
 The image is the space of anti-Hermitian matrices of the regular form, of real dimension $4$. The condition is $\tilde Q^{\flat}=\tilde Q$, that is $\tilde Q^{*}=-\tilde Q$. The quadratic determinant of the matrix is indefinite, with the sign opposite to the Hermitian determinant. The image is a Lie algebra under the commutator, not a subalgebra under the product.

@@ -107,7 +107,7 @@ $$
 1. $\lambda\bigl(\mu(\Omega)\bigr) = \dim_k A$, where $\mu$ is the multiplication of $A$.
 2. For every $a \in A$ the trace of the left multiplication $L_a$ is
 $$
-\boxed{\;\operatorname{Tr}(L_a) \;=\; \lambda\Bigl(\sum_i a\,a_i\,\check a_i\Bigr)\;},
+\boxed{\;\operatorname{tr}(L_a) \;=\; \lambda\Bigl(\sum_i a\,a_i\,\check a_i\Bigr)\;},
 $$
 so the trace is computed by contracting the Casimir element with $a$ in the first tensor factor.
 3. If $A$ is symmetric, then $\Omega$ is fixed by the flip $\tau(x\otimes y) = y\otimes x$; if $A$ is Frobenius but not symmetric then $\Omega$ is not flip-fixed, and the failure is measured by $\nu$.
@@ -118,11 +118,11 @@ $$
 \lambda\bigl(a\,a_i\,\check a_i\bigr) = \sum_j c_{ij}\lambda\bigl(a_j \check a_i\bigr) = c_{ii},
 $$
 
-and summing over $i$ gives $\lambda\bigl(\sum_i a\,a_i\,\check a_i\bigr) = \sum_i c_{ii} = \operatorname{Tr}(L_a)$. For 3, the flip sends $\Omega$ to $\sum_i \check a_i\otimes a_i$; when $\lambda(ab) = \lambda(ba)$ the pairing is invariant under the flip and the metric-dual bases may be interchanged, so the two sums agree, while for a general $\nu$ they differ, the defect being the twist $\nu$ of the pairing.
+and summing over $i$ gives $\lambda\bigl(\sum_i a\,a_i\,\check a_i\bigr) = \sum_i c_{ii} = \operatorname{tr}(L_a)$. For 3, the flip sends $\Omega$ to $\sum_i \check a_i\otimes a_i$; when $\lambda(ab) = \lambda(ba)$ the pairing is invariant under the flip and the metric-dual bases may be interchanged, so the two sums agree, while for a general $\nu$ they differ, the defect being the twist $\nu$ of the pairing.
 
 ### Examples
 
-**Example (matrix algebras).** $A = M_n(k)$ with $\lambda = \operatorname{Tr}$, the matrix trace. The pairing $(X,Y)\mapsto\operatorname{Tr}(XY)$ is non-degenerate because the trace form is non-degenerate on $M_n(k)$; and $\operatorname{Tr}(XY) = \operatorname{Tr}(YX)$, so $M_n(k)$ is symmetric. The Casimir element is $\sum_{i,j}E_{ij}\otimes E_{ji}$.
+**Example (matrix algebras).** $A = M_n(k)$ with $\lambda = \operatorname{tr}$, the matrix trace. The pairing $(X,Y)\mapsto\operatorname{tr}(XY)$ is non-degenerate because the trace form is non-degenerate on $M_n(k)$; and $\operatorname{tr}(XY) = \operatorname{tr}(YX)$, so $M_n(k)$ is symmetric. The Casimir element is $\sum_{i,j}E_{ij}\otimes E_{ji}$.
 
 **Example (truncated polynomial algebras).** $A = k[x]/(x^n)$ with basis $1, x, \dots, x^{n-1}$ and $\lambda$ the coefficient of $x^{n-1}$. Then $\lambda(x^ix^j) \neq 0$ exactly when $i+j=n-1$, and $\lambda(x^ix^j) = \lambda(x^jx^i)$, so $A$ is symmetric. The Casimir element is $\sum_{i=0}^{n-1} x^i \otimes x^{n-1-i}$, and $A$ is a local Frobenius algebra with socle spanned by $x^{n-1}$, the unique simple module being $k$.
 
@@ -220,7 +220,7 @@ A Frobenius algebra is at once an algebra and a coalgebra, with comultiplication
 | $\Delta$, $\varepsilon = \lambda$ | comultiplication and counit of the dual coalgebra |
 | $\iota_u(x) = uxu^{-1}$ | inner automorphism |
 | $\operatorname{soc}(A)$, $J(A)$ | socle and Jacobson radical |
-| $\operatorname{Tr}$, $\operatorname{Trd}$ | matrix trace, reduced trace |
+| $\operatorname{tr}$, $\operatorname{Trd}$ | matrix trace, reduced trace |
 | $M_n(k)$, $k[G]$, $k[x]/(x^n)$, $\Lambda(V)$ | standard Frobenius examples |
 | $k[x_1,\dots,x_n]/(f_1,\dots,f_n)$ | complete intersection, Frobenius for a regular sequence |
 

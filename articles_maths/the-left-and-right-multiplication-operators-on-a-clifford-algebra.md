@@ -85,7 +85,7 @@ When $q$ is non-degenerate the two are equal for $\dim V$ even, and the inclusio
 
 **Remark (where the form enters).** The two families are defined for any associative algebra, but their relation to the quadratic form is in the Clifford relations: the operators $L_u$ and $R_u$ for a vector $u$ satisfy $L_uL_v+L_vL_u=2B(u,v)\operatorname{id}$ and $R_uR_v+R_vR_u=2B(u,v)\operatorname{id}$, so each family is a representation of the Clifford algebra of $(V,\mathfrak{Q})$ on the algebra itself. The form is therefore what makes the two families Clifford representations rather than arbitrary ring actions, and the reflection and rotation structure of the category is carried by the products $L_aR_b$, not by either family alone.
 
-**Remark (the pairing with the adjoint).** The two families are adjoint to one another for the trace form of the algebra: for the bilinear form $\langle x,y\rangle=\operatorname{Sc}(xy)$ or the form $\operatorname{Tr}(L_aR_b)$ induced by the regular representation, the adjoint of $L_a$ is $R_{a^*}$ and the adjoint of $R_b$ is $L_{b^*}$ in the conventions of *The Adjoint of the Left Multiplication on a Clifford Algebra*, written in the next group; the derivation of the adjoint pairs is not repeated here.
+**Remark (the pairing with the adjoint).** The two families are adjoint to one another for the trace form of the algebra: for the bilinear form $\langle x,y\rangle=\operatorname{Sc}(xy)$ or the form $\operatorname{tr}(L_aR_b)$ induced by the regular representation, the adjoint of $L_a$ is $R_{a^*}$ and the adjoint of $R_b$ is $L_{b^*}$ in the conventions of *The Adjoint of the Left Multiplication on a Clifford Algebra*, written in the next group; the derivation of the adjoint pairs is not repeated here.
 
 ## Worked Cases
 

@@ -34,7 +34,7 @@ $$
 
 The compatibility is what makes the pairing the one of the category: the product acts on the pairing by moving an element from one argument to the other, and this move is the reason the one-sided multiplications have adjoints at all. The functional $\tau$ is the abstract trace, and $\langle x,y\rangle=\tau(xy)$ is its associated pairing in the sense of *Frobenius Algebras*; the nondegeneracy is the Frobenius condition, a condition on $\tau$ and not on $A$.
 
-**Example (the matrix algebra).** For $A=M_n(k)$ and $\tau=\operatorname{Tr}$ the matrix trace, $\langle X,Y\rangle=\operatorname{Tr}(XY)$ is symmetric and nondegenerate; the pairing of the category is the trace pairing of the matrix algebra.
+**Example (the matrix algebra).** For $A=M_n(k)$ and $\tau=\operatorname{tr}$ the matrix trace, $\langle X,Y\rangle=\operatorname{tr}(XY)$ is symmetric and nondegenerate; the pairing of the category is the trace pairing of the matrix algebra.
 
 **Example (the group algebra).** For $A=k[G]$ with $G$ finite and $\tau$ the coefficient of the identity element, $\langle x,y\rangle$ is the coefficient of $1$ in $xy$; it is symmetric, and it is nondegenerate because the coefficient of $1$ in $gh$ is nonzero exactly for $h=g^{-1}$. The Frobenius trace is the coefficient functional of the group algebra.
 
@@ -150,7 +150,7 @@ the twisted adjoint is the conjugate of the plain adjoint by the element involut
 
 The proposition is the reason the element involution and the operator involution are two structures and not one: a single pairing produces the operator involution, and the element involution acts on it by conjugation, so that a second pairing must be chosen before the two agree. When the left regular representation satisfies $L_{\sigma(a)}=L_a^{*_\sigma}$ the representation is a `*`-representation, and that agreement is proved, not assumed, in *The Adjoint of the Left Multiplication on an Algebra*.
 
-**Example (the matrix algebra with the transpose).** Let $A=M_n(k)$, $\sigma$ the transpose and $\tau=\operatorname{Tr}$. The plain pairing is $\langle X,Y\rangle=\operatorname{Tr}(XY)$ and the twisted pairing is $\{X,Y\}=\operatorname{Tr}(XY^{\mathsf{T}})=\sum_{i,j}X_{ij}Y_{ij}$, the positive definite trace pairing of the matrix algebra; the conjugation $c_{\sigma}(T)$ is the transpose-conjugate of an operator on matrices, and the two operator involutions differ by it.
+**Example (the matrix algebra with the transpose).** Let $A=M_n(k)$, $\sigma$ the transpose and $\tau=\operatorname{tr}$. The plain pairing is $\langle X,Y\rangle=\operatorname{tr}(XY)$ and the twisted pairing is $\{X,Y\}=\operatorname{tr}(XY^{\mathsf{T}})=\sum_{i,j}X_{ij}Y_{ij}$, the positive definite trace pairing of the matrix algebra; the conjugation $c_{\sigma}(T)$ is the transpose-conjugate of an operator on matrices, and the two operator involutions differ by it.
 
 ## Summary
 

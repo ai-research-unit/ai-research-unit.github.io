@@ -10,12 +10,12 @@ Two subsystems of a composite state may be correlated; a local operation on one 
 **Statement.** Let $\tilde\rho_{AB}$ be a state on $\mathbb{B}\otimes\mathbb{B}$ and let $\Phi_A$ be a completely positive trace-preserving map on the first factor. Then
 
 $$
-\operatorname{Tr}_A\bigl((\Phi_A\otimes I_B)(\tilde\rho_{AB})\bigr) = \operatorname{Tr}_A(\tilde\rho_{AB}) = \tilde\rho_B .
+\operatorname{tr}_A\bigl((\Phi_A\otimes I_B)(\tilde\rho_{AB})\bigr) = \operatorname{tr}_A(\tilde\rho_{AB}) = \tilde\rho_B .
 $$
 
 The second marginal does not depend on $\Phi_A$; no local operation on $A$ alone can change the statistics of any observable on $B$. The same holds with the factors exchanged.
 
-**Status.** Standard finite-dimensional quantum information. The biquaternion content is the explicit reading of $\operatorname{Tr}_A$ as the corner sum and of trace preservation as weight preservation; no new prediction is made.
+**Status.** Standard finite-dimensional quantum information. The biquaternion content is the explicit reading of $\operatorname{tr}_A$ as the corner sum and of trace preservation as weight preservation; no new prediction is made.
 
 ## The Operational Condition
 
@@ -25,7 +25,7 @@ The second marginal does not depend on $\Phi_A$; no local operation on $A$ alone
 
 ## Partial-Trace Blindness
 
-The reduction $\tilde\rho_A=\operatorname{Tr}_B\tilde\rho_{AB}$ is a sum over the four Peirce corners of the traced factor. The corners of $B$ include the correlation terms; their sum is the marginal and is fixed by the state's normalisation, while their distribution carries the correlations. A local operation on $B$ acts inside the corner sum and does not change the sum over $A$. This is the biquaternion form of "the marginal is blind": the reduction discards the correlation data, and the discarded data are exactly what a local operation can alter.
+The reduction $\tilde\rho_A=\operatorname{tr}_B\tilde\rho_{AB}$ is a sum over the four Peirce corners of the traced factor. The corners of $B$ include the correlation terms; their sum is the marginal and is fixed by the state's normalisation, while their distribution carries the correlations. A local operation on $B$ acts inside the corner sum and does not change the sum over $A$. This is the biquaternion form of "the marginal is blind": the reduction discards the correlation data, and the discarded data are exactly what a local operation can alter.
 
 **Entanglement is not signalling.** A Bell pair has $\tilde\rho_A=\tilde\rho_B=\tfrac12 e_t$ whatever local operation is done on either side; a measurement on one side conditions the other only after the outcome is communicated. The correlation is carried by the tensor terms, not by the marginals.
 

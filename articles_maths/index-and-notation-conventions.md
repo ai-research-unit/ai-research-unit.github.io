@@ -219,7 +219,7 @@ which for a matrix is $\bigl(\operatorname{tr}(X^{*}X)\bigr)^{1/2}$, the norm th
 | $\mathrm{pre}$ | the presheaf |
 | $\mathrm{prm}$ | the perimeter coefficient, $\mu_{\mathrm{prm}}$ |
 | $\mathrm{red}$ | the reduced object |
-| $\mathrm{reg}$ | the regular representation, $\rho_{\mathrm{reg}}$, $\operatorname{Tr}_{\mathrm{reg}}$, $\chi_{\mathrm{reg}}$ |
+| $\mathrm{reg}$ | the regular representation, $\rho_{\mathrm{reg}}$, $\operatorname{tr}_{\mathrm{reg}}$, $\chi_{\mathrm{reg}}$ |
 | $\mathrm{rel}$ | the relative transfer |
 | $\mathrm{rep}$ | the representing function |
 | $\mathrm{res}$ | the residual part; the residue field |

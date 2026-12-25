@@ -33,7 +33,7 @@ $$
 
 A single copy of the centre survives: the algebra's central phase acts on every generation in the same way, and there is no central phase that distinguishes one from another — a generation-dependent phase would have to live in $I_{\mathcal{S}_{\mathrm{rep}}}\otimes M_{N_g}(\mathbb{C})$, a broken flavour symmetry, which is why the CP-violating phase must sit in the flavour factor and not in the centre.
 
-The trace factorises: $\operatorname{Tr}((\tilde Q_1\otimes M)(\tilde Q_2\otimes N))=2\operatorname{Sc}(\tilde Q_1\tilde Q_2)\operatorname{tr}(MN)$, so the single-generation trace is multiplied by the flavour trace, and setting $M=N=I_{N_g}$ multiplies it by $N_g$ — nothing in the trace distinguishes one generation from another unless a flavour operator does, which is the precise sense in which the spectrum is $N_g$ identical copies. And any $*$-unitary mixing of the copies is an automorphism of the free theory, broken only by the mass and Yukawa matrices — the standard statement of flavour universality.
+The trace factorises: $\operatorname{tr}((\tilde Q_1\otimes M)(\tilde Q_2\otimes N))=2\operatorname{Sc}(\tilde Q_1\tilde Q_2)\operatorname{tr}(MN)$, so the single-generation trace is multiplied by the flavour trace, and setting $M=N=I_{N_g}$ multiplies it by $N_g$ — nothing in the trace distinguishes one generation from another unless a flavour operator does, which is the precise sense in which the spectrum is $N_g$ identical copies. And any $*$-unitary mixing of the copies is an automorphism of the free theory, broken only by the mass and Yukawa matrices — the standard statement of flavour universality.
 
 ### 4. The count is experimental, and the table shows it
 

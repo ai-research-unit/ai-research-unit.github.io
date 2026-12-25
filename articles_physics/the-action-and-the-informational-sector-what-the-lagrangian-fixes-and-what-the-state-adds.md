@@ -72,7 +72,7 @@ which is zero at $\lvert\vec s\rvert=1$ and $\log2$ at $\lvert\vec s\rvert=0$. T
 $$
 \tilde\rho_\beta=\frac{e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}}{Z(\beta)},
 \qquad
-Z(\beta)=\operatorname{Tr}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}},
+Z(\beta)=\operatorname{tr}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}},
 $$
 
 with free energy $F(\beta)=-\beta^{-1}\log Z(\beta)$. The Gibbs state is the stationary point of $F$ at fixed $\beta$; it is selected by the thermodynamic principle, not by the action. The action supplies $\tilde H_{\Psi,\mathrm{ham}}$; the principle supplies the exponential and the inverse temperature.

@@ -97,7 +97,7 @@ $$
 
 This is the maximum of the von Neumann entropy over the state slice. For a qubit the maximum is achieved only at the centre; for a general factor the maximally mixed state is the unique maximiser of the von Neumann entropy.
 
-**The linear entropy and the purity.** The linear entropy is $S_{\mathrm{lin}}=2N=\tfrac12$, and the purity is $\operatorname{Tr}\tilde\rho^2=\tfrac12$. The purity is minimal at the centre and maximal on the pure boundary; the linear entropy is maximal at the centre and vanishes on the boundary. The norm $N=\tfrac14$ is the product of the two equal weights.
+**The linear entropy and the purity.** The linear entropy is $S_{\mathrm{lin}}=2N=\tfrac12$, and the purity is $\operatorname{tr}\tilde\rho^2=\tfrac12$. The purity is minimal at the centre and maximal on the pure boundary; the linear entropy is maximal at the centre and vanishes on the boundary. The norm $N=\tfrac14$ is the product of the two equal weights.
 
 **The relative entropy from the centre.** For any state $\tilde\rho$, the relative entropy to the maximally mixed state is
 

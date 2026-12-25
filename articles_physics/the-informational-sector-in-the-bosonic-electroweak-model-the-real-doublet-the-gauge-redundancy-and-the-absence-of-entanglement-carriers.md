@@ -77,7 +77,7 @@ Consequently:
 - there is no chiral hypercharge qubit;
 - the only entropy is the bosonic entropy of the gauge and Higgs modes in a thermal or reduced state.
 
-The gauge redundancy is a redundancy of description, not an entanglement carrier. A density matrix on the physical subspace is block-diagonal in charge sectors and has $S=-\operatorname{Tr}\rho\ln\rho$ bounded by the dimension of the bosonic singlet sector; it cannot acquire entanglement through gauge transformations.
+The gauge redundancy is a redundancy of description, not an entanglement carrier. A density matrix on the physical subspace is block-diagonal in charge sectors and has $S=-\operatorname{tr}\rho\ln\rho$ bounded by the dimension of the bosonic singlet sector; it cannot acquire entanglement through gauge transformations.
 
 ## What the Informational Sector Contains
 
@@ -132,7 +132,7 @@ Entanglement requires a tensor-product decomposition into two or more distinguis
 The entropy of a reduced state on the physical subspace is the von Neumann entropy
 
 $$
-S=-\operatorname{Tr}\rho\ln\rho,
+S=-\operatorname{tr}\rho\ln\rho,
 $$
 
 with $\rho$ a positive operator on $\mathcal H_{\mathrm{phys}}$. Because the physical states are bosonic, the entropy is the bosonic entropy of the gauge and Higgs modes. At high temperature it reproduces the twelve bosonic degrees of freedom of [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html), with no Fermi–Dirac term and no $\ln 3$ colour entropy. The gauge-singlet constraint restricts the allowed density matrices to block-diagonal form in the conserved charge sectors; it does not create entanglement between gauge-equivalent descriptions.
@@ -176,7 +176,7 @@ There are no spin-half qubits, no colour copies and no chiral fermion multiplets
 | $Q_{\mathrm{BRST}}$ | BRST charge |
 | $\mathcal H_{\mathrm{phys}}$ | Physical gauge-singlet Hilbert space |
 | $\rho^2=H^\dagger H$ | Modulus-squared observable |
-| $S$ | Entropy $-\operatorname{Tr}\rho\ln\rho$ |
+| $S$ | Entropy $-\operatorname{tr}\rho\ln\rho$ |
 
 ## Further Reading
 

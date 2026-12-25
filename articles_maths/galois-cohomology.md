@@ -50,7 +50,7 @@ the second with the convention that $H^n(G_K,A)$ is the direct limit $\varinjlim
 
 **Example (the absolute Galois group of a finite field).** Let $K = \mathbb{F}_q$. Then $\overline K = \overline{\mathbb{F}_q}$ and $G_K$ is the inverse limit of the groups $\operatorname{gal}(\mathbb{F}_{q^n}/\mathbb{F}_q) \cong \mathbb{Z}/n\mathbb{Z}$ under the natural compatible maps, which we may write $\widehat{\mathbb{Z}}$; it is generated in the natural sense by the Frobenius. It is abelian, and $H^1(G_K, A) = \operatorname{Hom}(G_K, A)$ for trivial coefficients.
 
-**Example (the absolute Galois group of a real closed field).** For $K = \mathbb{R}$, $\overline K = \mathbb{C}$ and $G_K = \mathbb{Z}/2\mathbb{Z}$ with the nontrivial element acting by complex conjugation. Hence $H^n(\mathbb{R}, A) = H^n(\mathbb{Z}/2\mathbb{Z}, A)$, which by the periodicity of the cohomology of a cyclic group is $2$-periodic: $H^{2i}(\mathbb{R},A) = A^{\mathbb{Z}/2}/\{\text{norms}\}$ and $H^{2i+1}(\mathbb{R}, A) = \{a \in A : \operatorname{Tr}(a) = 0\}/(\sigma-1)A$, for the action of complex conjugation.
+**Example (the absolute Galois group of a real closed field).** For $K = \mathbb{R}$, $\overline K = \mathbb{C}$ and $G_K = \mathbb{Z}/2\mathbb{Z}$ with the nontrivial element acting by complex conjugation. Hence $H^n(\mathbb{R}, A) = H^n(\mathbb{Z}/2\mathbb{Z}, A)$, which by the periodicity of the cohomology of a cyclic group is $2$-periodic: $H^{2i}(\mathbb{R},A) = A^{\mathbb{Z}/2}/\{\text{norms}\}$ and $H^{2i+1}(\mathbb{R}, A) = \{a \in A : \operatorname{tr}(a) = 0\}/(\sigma-1)A$, for the action of complex conjugation.
 
 **Proposition (the zeroth cohomology of the multiplicative group).** For $L/K$ finite Galois with group $G$, $H^0(L/K, L^\times) = K^\times$ and $H^0(L/K, L) = K$. For the absolute Galois group, $H^0(K, \overline K^\times) = K^\times$ and $H^0(K, \overline K) = K$.
 
@@ -281,7 +281,7 @@ Hilbert's theorem 90, in the multiplicative form $H^1(L/K,L^\times) = 0$ and the
 | $\delta$ | Connecting homomorphism of a coefficient sequence |
 | $\operatorname{res}$, $\operatorname{cor}$, $\inf$, $\operatorname{tg}$ | Restriction, corestriction, inflation, transgression |
 | $\operatorname{N}_{L/K}$ | Field norm, the multiplicative $H^0$ |
-| $\operatorname{Tr}$ | Field trace, the additive $H^0$ |
+| $\operatorname{tr}$ | Field trace, the additive $H^0$ |
 | $\mu_n$ | Group of $n$-th roots of unity, with the natural action |
 | ${}_n \operatorname{Br}(K)$ | $n$-torsion of the Brauer group $H^2(K,\overline K^\times)$ |
 | $\operatorname{cd}(G)$, $\operatorname{cd}(K)$ | Cohomological dimension |

@@ -61,7 +61,7 @@ With this normalisation the vacuum has $\langle x^2\rangle=\langle p^2\rangle=\t
 $$
 \alpha=\frac{x+ip}{\sqrt2},\qquad |\alpha|^2=\frac{x^2+p^2}{2},
 $$
-so that the coherent-state density operator $\rho_\alpha$ has $\mathrm{Tr}(\rho_\alpha x)=\sqrt2\,\mathrm{Re}\,\alpha$ and $\mathrm{Tr}(\rho_\alpha p)=\sqrt2\,\mathrm{Im}\,\alpha$. The factor of $\sqrt2$ and the sign of $i$ in $p$ are conventions, and the correlation function below is stated in this one; a different normalisation of $\alpha$ rescales the optimum but not the physics.
+so that the coherent-state density operator $\rho_\alpha$ has $\mathrm{tr}(\rho_\alpha x)=\sqrt2\,\mathrm{Re}\,\alpha$ and $\mathrm{tr}(\rho_\alpha p)=\sqrt2\,\mathrm{Im}\,\alpha$. The factor of $\sqrt2$ and the sign of $i$ in $p$ are conventions, and the correlation function below is stated in this one; a different normalisation of $\alpha$ rescales the optimum but not the physics.
 
 The **displacement operator** is $D(\alpha)=\exp(\alpha a_{\mathrm{fop}}^{\dagger}-\bar\alpha a_{\mathrm{fop}})$, and the **displaced parity**
 $$
@@ -73,11 +73,11 @@ Two facts about $\mathsf{P}(\alpha)$ are used below. First, its expectation is a
 $$
 \langle\mathsf{P}(\alpha)\rangle=\pi\,W(\alpha),
 $$
-where $W$ is the Wigner function in the standard $x$–$p$ normalisation, so that a single mode has $\int W\,d^2\alpha=\tfrac12$. (The factor is $\pi$ and not $\pi/2$; the elementary vacuum value settles it, since $\mathrm{Tr}(\rho_\alpha(-1)^{\vec u})=\exp(-2|\alpha|^2)$ (the vacuum value is $\alpha=0$) and the vacuum Wigner in this convention is $\pi^{-1}\exp(-2|\alpha|^2)$.) Second, $\mathsf{P}(\alpha)^2=1$: the eigenvalues are $\pm1$, so the classical CHSH proof applies to any two settings per party on each mode.
+where $W$ is the Wigner function in the standard $x$–$p$ normalisation, so that a single mode has $\int W\,d^2\alpha=\tfrac12$. (The factor is $\pi$ and not $\pi/2$; the elementary vacuum value settles it, since $\mathrm{tr}(\rho_\alpha(-1)^{\vec u})=\exp(-2|\alpha|^2)$ (the vacuum value is $\alpha=0$) and the vacuum Wigner in this convention is $\pi^{-1}\exp(-2|\alpha|^2)$.) Second, $\mathsf{P}(\alpha)^2=1$: the eigenvalues are $\pm1$, so the classical CHSH proof applies to any two settings per party on each mode.
 
 For a two-mode state the correlation of two displacements is
 $$
-E(\alpha,\beta)=\mathrm{Tr}\bigl[\rho_r\bigl(\mathsf{P}(\alpha)\otimes\mathsf{P}(\beta)\bigr)\bigr] .
+E(\alpha,\beta)=\mathrm{tr}\bigl[\rho_r\bigl(\mathsf{P}(\alpha)\otimes\mathsf{P}(\beta)\bigr)\bigr] .
 $$
 
 ### The two-mode squeezed vacuum
@@ -89,7 +89,7 @@ c_n=\mathrm{sech}\,r\,(\tanh r)^n,
 $$
 where $\Pi_{m,n}^{(12)}$ are the standard two-mode Fock matrix units relative to the number idempotents $\Pi_n^{(1)}\otimes\Pi_n^{(2)}$. Its reduced state on one mode is thermal with mean occupation $\bar n=\sinh^2 r$:
 $$
-\rho_1=\mathrm{Tr}_2\rho_r=\sum_n p_n\Pi_n,\qquad
+\rho_1=\mathrm{tr}_2\rho_r=\sum_n p_n\Pi_n,\qquad
 p_n=\frac{1}{\cosh^2 r}\,(\tanh^2 r)^n ,
 $$
 with $\Pi_n$ the one-mode Fock number idempotents.

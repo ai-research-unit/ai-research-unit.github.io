@@ -325,7 +325,7 @@ grep -n "It forbids calling the family" articles_physics/the-lagrangian-and-the-
 
 **What the commands cannot show.** They show that the articles exist and that the quotes are where this note says they are. They do not show that the articles are correct. That is a separate question, and it is the one the corpus answers in the "what was checked" section of each article.
 
-**On the trace argument.** The obstruction is usually written as $\mathrm{Tr}[A,B]=0$ in a matrix algebra. The corpus writes it in its own terms: the scalar part of a commutator vanishes, while $2\,\mathrm{Sc}(e_t)=2$. For $\mathbb{B}\cong M_2(\mathbb{C})$ the scalar part is half the trace, so the two are the same argument. The corpus's form is the one native to the framework.
+**On the trace argument.** The obstruction is usually written as $\mathrm{tr}[A,B]=0$ in a matrix algebra. The corpus writes it in its own terms: the scalar part of a commutator vanishes, while $2\,\mathrm{Sc}(e_t)=2$. For $\mathbb{B}\cong M_2(\mathbb{C})$ the scalar part is half the trace, so the two are the same argument. The corpus's form is the one native to the framework.
 
 ## Summary
 

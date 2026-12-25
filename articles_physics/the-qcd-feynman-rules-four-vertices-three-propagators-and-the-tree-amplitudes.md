@@ -70,7 +70,7 @@ Every closed colour line contributes a trace, and three traces exhaust the arith
 | $\sum_aT_{a,ij}T_{a,kl}=C_F\big(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl}\big)$ | $C_F=\tfrac43$ | quark self-energy, quark–gluon vertex correction |
 | $f_{abc}f_{dbc}=C_A\delta_{ad}$ | $C_A=3$ | gluon self-energy, three-gluon vertex, ghost loop |
 | $T_R$ | $\tfrac12$ | quark loop in the gluon self-energy |
-| $\mathrm{Tr}(T_aT_b)$ | $\tfrac12\delta_{ab}$ | every closed quark loop |
+| $\mathrm{tr}(T_aT_b)$ | $\tfrac12\delta_{ab}$ | every closed quark loop |
 
 **The one identity worth remembering.** $C_A/C_F=2N_c^2/(N_c^2-1)$, which is $\tfrac94$ at $N_c=3$ and tends to
 $2$ as $N_c\to\infty$: it is $N_c$ against $(N_c^2-1)/2N_c$, and a ratio above one is what makes the gluon's
@@ -170,7 +170,7 @@ the antisymmetry of $f_{abc}$ makes one linear combination of the three vanish, 
 structures and not three.
 
 **The two structures, named.** In the trace basis the vertex is a sum of products of two traces,
-$\mathrm{Tr}(T_aT_bT_cT_d)$ and $\mathrm{Tr}(T_aT_bT_dT_c)$ and their permutations, and the two structures' coefficients
+$\mathrm{tr}(T_aT_bT_cT_d)$ and $\mathrm{tr}(T_aT_bT_dT_c)$ and their permutations, and the two structures' coefficients
 are $1$ and $-1/N_c$ after Fierz. The $1/N_c$ term is the one that distinguishes the gluon's self-coupling from a
 generic four-vector coupling, and it is the term a large-$N_c$ counting drops.
 
@@ -283,7 +283,7 @@ promotion's ghost term produce exactly these, and the count is the article's fir
 the $gg$ channel's $\tfrac92$ is $C_A^2/2$; the ratio $\tfrac{81}{8}$ is the squared ratio of the couplings' colour
 weights.
 
-**The trace-identity check.** $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ and
+**The trace-identity check.** $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$ and
 $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl})$ reproduce every colour factor
 in the article, and both are used in the chain article with the same normalisation.
 

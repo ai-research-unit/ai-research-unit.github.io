@@ -84,7 +84,7 @@ defines a symmetric $R^{\varsigma}$-bilinear form on $J(A)$, the trace form of t
 
 **Proof.** $\tau(x \circ y) = \tfrac12\bigl(\tau(xy) + \tau(yx)\bigr) = \tau(xy)$ by the trace property, and $\tau(xy) = \tau(yx)$ shows the symmetry. The $R^{\varsigma}$-bilinearity is inherited from the product.
 
-**Remark.** For $A = M_n(\mathbb{C})$ with the ordinary trace the form is $\mathrm{Tr}(x \circ y) = \mathrm{Tr}(xy)$, and on Hermitian $x, y$ it takes real values, being the trace of the product of two Hermitian matrices; it is the trace form of the Jordan algebra and not a form on the ambient algebra, and its general theory and its non-degeneracy are *The Jordan Multiplication Operators*, §*The Trace Form*. No positivity, no order and no distance is claimed of it here.
+**Remark.** For $A = M_n(\mathbb{C})$ with the ordinary trace the form is $\mathrm{tr}(x \circ y) = \mathrm{tr}(xy)$, and on Hermitian $x, y$ it takes real values, being the trace of the product of two Hermitian matrices; it is the trace form of the Jordan algebra and not a form on the ambient algebra, and its general theory and its non-degeneracy are *The Jordan Multiplication Operators*, §*The Trace Form*. No positivity, no order and no distance is claimed of it here.
 
 ## Idempotents and the Peirce Decomposition
 
@@ -162,7 +162,7 @@ $$
 
 ### The Complex Matrices
 
-For $A = M_n(\mathbb{C})$ with the conjugate transpose the Hermitian Jordan algebra is the real vector space of the Hermitian matrices with the symmetrised product $\tfrac12(xy + yx)$, spanned over $\mathbb{R}$ by the $n$ diagonal units $E_{ii}$ and the $n(n-1)$ Hermitian and anti-Hermitian off-diagonal combinations $E_{ij} + E_{ji}$ and $i(E_{ij} - E_{ji})$. Its degree is $n$; its trace form is $\mathrm{Tr}(xy)$, real-valued on it; its idempotents are the orthogonal projections; and at the idempotent $E_{11}$ its Peirce spaces are $\mathbb{R}E_{11}$, the Hermitian off-diagonal matrices, and $\mathbb{R}E_{22}$, the eigenvalues being $1, \tfrac12, 0$. The algebra is the Jordan algebra of the Hermitian matrices of *Jordan Algebras*, §*Hermitian Matrices*, read over the fixed ring.
+For $A = M_n(\mathbb{C})$ with the conjugate transpose the Hermitian Jordan algebra is the real vector space of the Hermitian matrices with the symmetrised product $\tfrac12(xy + yx)$, spanned over $\mathbb{R}$ by the $n$ diagonal units $E_{ii}$ and the $n(n-1)$ Hermitian and anti-Hermitian off-diagonal combinations $E_{ij} + E_{ji}$ and $i(E_{ij} - E_{ji})$. Its degree is $n$; its trace form is $\mathrm{tr}(xy)$, real-valued on it; its idempotents are the orthogonal projections; and at the idempotent $E_{11}$ its Peirce spaces are $\mathbb{R}E_{11}$, the Hermitian off-diagonal matrices, and $\mathbb{R}E_{22}$, the eigenvalues being $1, \tfrac12, 0$. The algebra is the Jordan algebra of the Hermitian matrices of *Jordan Algebras*, §*Hermitian Matrices*, read over the fixed ring.
 
 ### The Field
 

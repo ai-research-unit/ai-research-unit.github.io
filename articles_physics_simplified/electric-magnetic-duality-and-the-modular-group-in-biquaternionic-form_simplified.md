@@ -36,16 +36,16 @@ The phase lies in the unit circle of the centre $\mathbb{C}_{\mathbb{B}}=\mathrm
 Once the theory has a theta angle, the continuous rotation is only half of the structure. The Euclidean action
 
 $$
-S=\frac{1}{2g^2}\int\operatorname{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)+\frac{i\theta_{\mathrm{dua}}}{16\pi^2}\int\operatorname{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}(\star F)_{\imath\jmath}\Bigr)
+S=\frac{1}{2g^2}\int\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)+\frac{i\theta_{\mathrm{dua}}}{16\pi^2}\int\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}(\star F)_{\imath\jmath}\Bigr)
 $$
 
 is equivalently
 
 $$
-S=\frac{1}{g^2}\int\operatorname{Tr}(F\wedge\star F)+\frac{i\theta_{\mathrm{dua}}}{8\pi^2}\int\operatorname{Tr}(F\wedge F),
+S=\frac{1}{g^2}\int\operatorname{tr}(F\wedge\star F)+\frac{i\theta_{\mathrm{dua}}}{8\pi^2}\int\operatorname{tr}(F\wedge F),
 $$
 
-the real and imaginary parts of a single complex number multiplying the (anti-)self-dual parts of the curvature, the two forms agreeing via $\int\operatorname{Tr}(F\wedge\star F)=\tfrac12\int d^4r\operatorname{Tr}(\sum F F)$ and $\int\operatorname{Tr}(F\wedge F)=\tfrac12\int d^4r\operatorname{Tr}(\sum F F_{\mathrm{dual}})$. The complex coupling is
+the real and imaginary parts of a single complex number multiplying the (anti-)self-dual parts of the curvature, the two forms agreeing via $\int\operatorname{tr}(F\wedge\star F)=\tfrac12\int d^4r\operatorname{tr}(\sum F F)$ and $\int\operatorname{tr}(F\wedge F)=\tfrac12\int d^4r\operatorname{tr}(\sum F F_{\mathrm{dual}})$. The complex coupling is
 
 $$
 \tau=\frac{\theta_{\mathrm{dua}}}{2\pi}+\frac{4\pi i}{g^2},

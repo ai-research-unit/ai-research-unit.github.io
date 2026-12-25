@@ -69,7 +69,7 @@ The series does not fail to converge. It terminates, at the second term, for wan
 second is the determinant, which is the product of the eigenvalues of $K$ and whose logarithm is
 
 $$
-\frac{1}{4\pi}\mathrm{Tr}\ln K=-\int\mathrm d^4x\;\mathcal E_0,
+\frac{1}{4\pi}\mathrm{tr}\ln K=-\int\mathrm d^4x\;\mathcal E_0,
 $$
 
 with $\mathcal E_0$ the zero-point energy density. The right-hand side is a constant times the volume: the
@@ -156,7 +156,7 @@ functional; its derivative gives the one-particle-irreducible vertices. In an in
 one-particle-irreducible diagrams. In this layer there are no such diagrams beyond the determinant, so
 
 $$
-\Gamma[\xi_{\mathrm{cl}}]=S[\xi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{Tr}\ln K.
+\Gamma[\xi_{\mathrm{cl}}]=S[\xi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{tr}\ln K.
 $$
 
 **The comparison with the display.** The display's effective action begins with the classical action, continues with
@@ -216,7 +216,7 @@ something the layer never had.
 
 ## Checks
 
-1. The determinant's order. $\Gamma=S+\tfrac{1}{4\pi}\mathrm{Tr}\ln K+\mathcal O(\text{two loops})$, and the
+1. The determinant's order. $\Gamma=S+\tfrac{1}{4\pi}\mathrm{tr}\ln K+\mathcal O(\text{two loops})$, and the
    $\mathcal O(\text{two loops})$ term needs a vertex, so it is $0$.
 2. The scan of the vertex count. $53$ printed vertices, $53$ deleted by the ray, $0$ available, so the number of
    diagrams at every loop order is $0$.

@@ -17,7 +17,7 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. Definitions
-With $T_{a}=\lambda_{a}/2$, $a=1,\dots,8$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$:
+With $T_{a}=\lambda_{a}/2$, $a=1,\dots,8$, $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$:
 $$
 G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath},
 \qquad

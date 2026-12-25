@@ -147,9 +147,9 @@ The derivative is twisted by a representation $R$, and the index is taken of the
 
 | article | complete equation |
 |---|---|
-| [The Index Theorem and the Zero-Mode Count in Biquaternionic Form](../articles_physics/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form.html) | $\tilde D_R=\sum_{{\imath}}e_{\imath} D_{\imath}$, $D_{\imath}\tilde{Ξ}_{\mathrm{sp}}=\frac{\partial\tilde{Ξ}_{\mathrm{sp}}}{\partial Q_{\imath}}+i\kappa\mathcal{A}_{\imath}\tilde{Ξ}_{\mathrm{sp}}$; $[D_{\imath},D_{\jmath}]\tilde{Ξ}_{\mathrm{sp}}=i\kappa F_{{\imath}{\jmath}}\tilde{Ξ}_{\mathrm{sp}}$; $\mathrm{ind}\,\tilde D_R=\int_M A_{\mathrm{aro}}(TM)\wedge\mathrm{ch}(E_R)=\frac{1}{8\pi^2}\int_{\mathbb{R}^4}\mathrm{Tr}_R(F\wedge F)$ |
+| [The Index Theorem and the Zero-Mode Count in Biquaternionic Form](../articles_physics/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form.html) | $\tilde D_R=\sum_{{\imath}}e_{\imath} D_{\imath}$, $D_{\imath}\tilde{Ξ}_{\mathrm{sp}}=\frac{\partial\tilde{Ξ}_{\mathrm{sp}}}{\partial Q_{\imath}}+i\kappa\mathcal{A}_{\imath}\tilde{Ξ}_{\mathrm{sp}}$; $[D_{\imath},D_{\jmath}]\tilde{Ξ}_{\mathrm{sp}}=i\kappa F_{{\imath}{\jmath}}\tilde{Ξ}_{\mathrm{sp}}$; $\mathrm{ind}\,\tilde D_R=\int_M A_{\mathrm{aro}}(TM)\wedge\mathrm{ch}(E_R)=\frac{1}{8\pi^2}\int_{\mathbb{R}^4}\mathrm{tr}_R(F\wedge F)$ |
 
-**The subscript $R$ is a representation label and not a side.** The article says so where it introduces the symbol. It also fixes which trace it means, in its own words: "the trace is the matrix trace, and the framework's biquaternion norm does not supply it", writing $\mathrm{Tr}_R$ in the index.
+**The subscript $R$ is a representation label and not a side.** The article says so where it introduces the symbol. It also fixes which trace it means, in its own words: "the trace is the matrix trace, and the framework's biquaternion norm does not supply it", writing $\mathrm{tr}_R$ in the index.
 
 ## Type 8: The Lattice Derivative
 

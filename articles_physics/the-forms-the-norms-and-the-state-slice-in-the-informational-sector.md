@@ -135,7 +135,7 @@ where $\vec s_{\mathrm B}$ is the Bloch vector and the vector coefficient of the
 $$
 N(\tilde\rho_\Psi)=\tfrac14\bigl(1-\lvert\vec s_{\mathrm B}\rvert^{2}\bigr),\qquad
 H(\tilde\rho_\Psi)=\tfrac14\bigl(1+\lvert\vec s_{\mathrm B}\rvert^{2}\bigr),\qquad
-2H(\tilde\rho_\Psi)=\mathrm{Tr}\,\tilde\rho_\Psi^{2}.
+2H(\tilde\rho_\Psi)=\mathrm{tr}\,\tilde\rho_\Psi^{2}.
 $$
 
 The quaternionic norm vanishes on the boundary sphere $\lvert\vec s_{\mathrm B}\rvert=1$ (pure states), is positive inside the ball and negative outside; the linear entropy is $1-\lvert\vec s_{\mathrm B}\rvert^{2}=4N$. The Hermitian norm is the Euclidean content and is positive definite everywhere; its value at the centre is $H=\tfrac14$ and at the boundary $H=\tfrac12$, so it grows from the maximally mixed state to the pure states, the opposite monotonicity to $N$.
@@ -207,7 +207,7 @@ An informational element is positive when $s_0\ge0$ and $N\ge0$; in the matrix i
 - The Gram matrices in $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ are diagonal with inertias $(4,0)$, $(1,3)$, $(4,0)$, $(3,1)$; the null cone is the zero-divisor cone for the two indefinite forms and $\{0\}$ for the two definite ones.
 - $H$ is the only positive-definite form and the only norm in the analytic sense; it is not multiplicative.
 - $N$ is the unique multiplicative quadratic form; it is indefinite and vanishes on the pure-state sphere, so it is not a norm in the analytic sense.
-- On the state slice $2\,\mathrm{Sc}=1$: $N=\tfrac14(1-\lvert\vec s_{\mathrm B}\rvert^{2})$, $2H=\mathrm{Tr}\,\tilde\rho_\Psi^{2}$, and the positivity cone is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$.
+- On the state slice $2\,\mathrm{Sc}=1$: $N=\tfrac14(1-\lvert\vec s_{\mathrm B}\rvert^{2})$, $2H=\mathrm{tr}\,\tilde\rho_\Psi^{2}$, and the positivity cone is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$.
 - The state slice is the affine hyperplane $2\,\mathrm{Sc}=1$, not a level set of $N$; the mass shell of the material sector is the level $N=-m^{2}$.
 - The congruence group with $N(\tilde U)=\pm1$ preserves $N$; the unitary subgroup preserves $H$.
 - $H+N=2s_0^{2}$ and $H-N=2\lvert\vec s\rvert^{2}$, so $(H,N)$ are coordinates on the slice; the null cone $N=0$ cuts the state slice in the pure-state sphere.

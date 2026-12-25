@@ -101,7 +101,7 @@ without a force has none of the three.
 
 The density is where each corner's deleted term lives, and the four terms have four different characters.
 
-**The four deletions.** The action corner's term is the constant $\tfrac12\mathrm{Tr}\ln G^{-1}$; the speed
+**The four deletions.** The action corner's term is the constant $\tfrac12\mathrm{tr}\ln G^{-1}$; the speed
 corner's is $p^{4}/8m^{3}$; the length corner's is the packet's diffraction, of order $\varepsilon_{\mathrm{ad}}$; the
 multiplicity corner's is the quantum potential $\mathcal Q$. Four terms, four coefficients.
 

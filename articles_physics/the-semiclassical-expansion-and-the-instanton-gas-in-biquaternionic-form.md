@@ -11,14 +11,14 @@
 
 The subject straddles a boundary that this corpus keeps sharp. The path integral itself, its measure, the fixing the representative and the Faddeev–Popov procedure belong to the quantisation programme, developed in the articles of *Biquaternion Universe Quantum Fields*, and *Interpretation of the Wick Rotation in the Biquaternion Universe* fixes the Euclidean continuation that the instanton calculus requires. Those results are used here, not re-derived. What belongs to the present article is the *use* of the instanton configurations: the steepest-descent evaluation around a saddle, the collective-coordinate measure that the ADHM moduli space supplies, the sum over topological sectors that produces the theta vacuum, and the dilute-gas approximation with its range of validity. The companion article *The Theta Parameter and Strong CP in Biquaternionic Form* takes the theta angle so obtained and develops its consequences.
 
-Two of the framework's own results enter directly. First, the topological charge and its density were identified in *Instantons and Solitons in Biquaternionic Form*: the abelian density is the framework's invariant $I_2=\vec E\cdot\vec B$, and the non-abelian density is the matrix trace $\mathrm{Tr}(F\wedge F)$, which the biquaternion norm does not supply. Second, the moduli space of the saddle is the ADHM quotient of *The ADHM Construction and Biquaternion Instanton Data*, whose dimension fixes the number of collective coordinates and hence the measure. The semiclassical expansion is therefore built on the framework's topology and the framework's moduli; what it adds, and what it must import, is the fluctuation calculus of quantum field theory.
+Two of the framework's own results enter directly. First, the topological charge and its density were identified in *Instantons and Solitons in Biquaternionic Form*: the abelian density is the framework's invariant $I_2=\vec E\cdot\vec B$, and the non-abelian density is the matrix trace $\mathrm{tr}(F\wedge F)$, which the biquaternion norm does not supply. Second, the moduli space of the saddle is the ADHM quotient of *The ADHM Construction and Biquaternion Instanton Data*, whose dimension fixes the number of collective coordinates and hence the measure. The semiclassical expansion is therefore built on the framework's topology and the framework's moduli; what it adds, and what it must import, is the fluctuation calculus of quantum field theory.
 
 **Frame.** Displays are read in the $\mathbb{B}$ frame, in its Euclidean form.
 
 $$
-Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\in\mathbb Z ,
+Ϙ=\frac{1}{8\pi^2}\int\mathrm{tr}\bigl(F\wedge F\bigr)\in\mathbb Z ,
 \qquad
-S=\frac{1}{2g^2}\int\mathrm{Tr}\bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\bigr)\ge\frac{8\pi^2}{g^2}|Ϙ| ,
+S=\frac{1}{2g^2}\int\mathrm{tr}\bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\bigr)\ge\frac{8\pi^2}{g^2}|Ϙ| ,
 $$
 
 with equality for self-dual or anti-self-dual fields. The Lorentzian sign pattern appears only where the continuation is discussed, and there $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ is the series d'Alembertian. As throughout the corpus, $c=1/\sqrt{\epsilon\mu}$ is the speed of light in the medium.
@@ -228,7 +228,7 @@ For a parabolic barrier $V=V_0-\tfrac12m\omega^{2}x^{2}$ the exponent is $\pi(V_
 The framework's role in the semiclassical expansion is the supply of the saddle and its moduli, and it is worth stating precisely what that amounts to.
 
 - **The saddle is the framework's.** The self-dual connection is the BPST instanton built in $\mathfrak{su}(2)=\mathrm{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi}$, and its action is fixed by the Bogomolny bound. The instanton is an object of the algebra's non-abelian factor and not of the abelian centre: the companion article *Instantons and Solitons in Biquaternionic Form* showed that a smooth abelian configuration of finite action has $Ϙ=0$ on $\mathbb R^4$, so the semiclassical expansion of the Maxwell sector has no instanton saddle at all.
-- **The density is the framework's in the abelian case and the matrix trace otherwise.** The theta term's integrand is the topological density. In the abelian sector it is proportional to the invariant $I_2=\vec E\cdot\vec B$; in the non-abelian sector it is $\mathrm{Tr}(F\wedge F)$ with the matrix trace, which the rank-two, single-slot biquaternion norm does not supply. The semiclassical sum over sectors is therefore written in components rather than in the biquaternion-norm invariant calculus.
+- **The density is the framework's in the abelian case and the matrix trace otherwise.** The theta term's integrand is the topological density. In the abelian sector it is proportional to the invariant $I_2=\vec E\cdot\vec B$; in the non-abelian sector it is $\mathrm{tr}(F\wedge F)$ with the matrix trace, which the rank-two, single-slot biquaternion norm does not supply. The semiclassical sum over sectors is therefore written in components rather than in the biquaternion-norm invariant calculus.
 - **The moduli are the framework's.** The collective-coordinate measure integrates over the ADHM moduli space, whose dimension $8k$ and physical dimension $8k-3$ come from the quaternionic quotient of *The ADHM Construction and Biquaternion Instanton Data*. The five collective coordinates of the charge-one saddle are the quaternionic datum $\rho$ together with the translations of the quaternionic coordinate.
 - **The dynamics is imported.** The measure, the Faddeev–Popov procedure, the one-loop determinants, the beta function and the numerical prefactors are quantum field theory. The algebra is a complexified classical structure; it contains no $\frac{1}{2\pi}$, no running coupling and no action principle of its own. The semiclassical expansion is thus a physical use of the framework's topology that the framework itself cannot validate; it is validated by the standard quantum field theory of the companion quantisation articles.
 
@@ -251,8 +251,8 @@ The dilute instanton gas exponentiates the one-instanton weight into a pressure 
 | $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ | Biquaternion algebra |
 | $\mathfrak{su}(2)=\operatorname{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}$ | Compact factor; home of the instanton |
 | $\mathcal A_{\imath}$, $F_{\imath\jmath}$ | Connection and curvature |
-| $Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}(F\wedge F)$ | Topological charge |
-| $S=\frac{1}{2g^2}\int\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ | Euclidean action |
+| $Ϙ=\frac{1}{8\pi^2}\int\mathrm{tr}(F\wedge F)$ | Topological charge |
+| $S=\frac{1}{2g^2}\int\mathrm{tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ | Euclidean action |
 | $S_{\mathrm{cl}}=\frac{8\pi^2}{g^2}\lvert Ϙ\rvert$ | Saturated (Bogomolny) classical action |
 | $Z=\int\mathcal D\mathcal A\,\exp(-S)$ | Euclidean partition function |
 | $Z_Ϙ$ | Contribution of the topological sector of charge $Ϙ$ |
@@ -262,7 +262,7 @@ The dilute instanton gas exponentiates the one-instanton weight into a pressure 
 | $x_{0\imath}$, $\rho$ | Instanton collective coordinates (translation, scale) |
 | $8k$, $8k-3$ | ADHM moduli dimensions; collective-coordinate count |
 | $I_2=\vec E\cdot\vec B$ | Abelian topological density (framework invariant) |
-| $\mathrm{Tr}(F\wedge F)$ | Non-abelian density (matrix trace, not biquaternion norm) |
+| $\mathrm{tr}(F\wedge F)$ | Non-abelian density (matrix trace, not biquaternion norm) |
 | $b_0$ | One-loop beta-function coefficient; $b_0=\tfrac{22-2N_f}{3}$ for $SU(2)$ with $N_f$ Dirac flavours, $b_0=22/3$ pure |
 | $g(\rho)$ | Running coupling at the instanton scale |
 

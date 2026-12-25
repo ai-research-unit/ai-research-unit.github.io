@@ -97,13 +97,13 @@ is diagonalisable, the matrix $A_n=A-A_s$ is nilpotent, and $A_sA_n=A_nA_s$. The
 **Theorem.** Let $P_i$ be the spectral projection of $\lambda_i$ in the primary decomposition. Then
 
 $$
-\operatorname{rk}P_i=m_i, \qquad \operatorname{Tr}P_i=m_i,
+\operatorname{rk}P_i=m_i, \qquad \operatorname{tr}P_i=m_i,
 $$
 
 where $m_i$ is the algebraic multiplicity of $\lambda_i$. Consequently
 
 $$
-\boxed{\;\operatorname{Tr}A=\sum_{i=1}^{r}\lambda_im_i, \qquad \det A=\prod_{i=1}^{r}\lambda_i^{m_i}\;}.
+\boxed{\;\operatorname{tr}A=\sum_{i=1}^{r}\lambda_im_i, \qquad \det A=\prod_{i=1}^{r}\lambda_i^{m_i}\;}.
 $$
 
 *Proof.* The projection $P_i$ is the identity on $V_i$ and zero on $V_j$ for $j\neq i$. Hence its rank is $\dim V_i=m_i$, and its trace is the trace of the identity on $V_i$, which is $m_i$. On $V_i$ the matrix has the form $\lambda_iI+N_i$ with $N_i$ nilpotent, so its trace is $\lambda_im_i$ and its determinant is $\lambda_i^{m_i}$; the trace and the determinant of $A$ are the sum and the product of the contributions of the primary blocks.
@@ -343,7 +343,7 @@ Let $\sigma$ be the $3$-cycle and let $C$ be the permutation matrix of $\sigma$.
 
 ## Summary
 
-A matrix $A\in M_n(k)$ has spectral projections $P_i$ onto its generalized eigenspaces whenever its characteristic polynomial splits. The projections are polynomials in $A$, orthogonal, and sum to the identity; they can be computed by Lagrange interpolation when the eigenvalues are distinct and by the contour integral of the resolvent in general. Their ranks and traces are the algebraic multiplicities $m_i$, so $\operatorname{Tr}A=\sum_i\lambda_im_i$ and $\det A=\prod_i\lambda_i^{m_i}$. The eigenvalue decomposition $A=\sum_i\lambda_iP_i$ exists exactly when the nilpotent part $A_n=A-\sum_i\lambda_iP_i$ vanishes, that is exactly when $A$ is diagonalisable; in general $A=A_s+A_n$ is the Jordan–Chevalley decomposition, with $A_s=\sum_i\lambda_iP_i$ diagonalisable and $A_n$ nilpotent. The spectral projections give the Peirce decomposition $M_n(k)=\bigoplus_{i,j}P_iM_nP_j$, whose diagonal part contains the centraliser of $A$ and equals it exactly in the diagonalisable case. The matrix case is the concrete model of *The Eigenvalue Decomposition of an Element*, *The Lagrange–Sylvester Eigenprojector Formula*, *Nilpotent Elements and the Jordan–Chevalley Decomposition* and *The Centraliser and the Diagonal Peirce Part*; the diagonalisation theory is *Eigenvalues and Diagonalisation*, and the matrix algebra is *Matrix Algebras*.
+A matrix $A\in M_n(k)$ has spectral projections $P_i$ onto its generalized eigenspaces whenever its characteristic polynomial splits. The projections are polynomials in $A$, orthogonal, and sum to the identity; they can be computed by Lagrange interpolation when the eigenvalues are distinct and by the contour integral of the resolvent in general. Their ranks and traces are the algebraic multiplicities $m_i$, so $\operatorname{tr}A=\sum_i\lambda_im_i$ and $\det A=\prod_i\lambda_i^{m_i}$. The eigenvalue decomposition $A=\sum_i\lambda_iP_i$ exists exactly when the nilpotent part $A_n=A-\sum_i\lambda_iP_i$ vanishes, that is exactly when $A$ is diagonalisable; in general $A=A_s+A_n$ is the Jordan–Chevalley decomposition, with $A_s=\sum_i\lambda_iP_i$ diagonalisable and $A_n$ nilpotent. The spectral projections give the Peirce decomposition $M_n(k)=\bigoplus_{i,j}P_iM_nP_j$, whose diagonal part contains the centraliser of $A$ and equals it exactly in the diagonalisable case. The matrix case is the concrete model of *The Eigenvalue Decomposition of an Element*, *The Lagrange–Sylvester Eigenprojector Formula*, *Nilpotent Elements and the Jordan–Chevalley Decomposition* and *The Centraliser and the Diagonal Peirce Part*; the diagonalisation theory is *Eigenvalues and Diagonalisation*, and the matrix algebra is *Matrix Algebras*.
 
 ## Summary of Notation
 

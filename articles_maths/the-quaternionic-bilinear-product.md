@@ -450,7 +450,7 @@ $$
 $$
 and the same with $L_{\mathrm{axf}}^{\mathsf T}$ in the axis-free frame, where the symmetric part is $N(\tilde Q_1,\tilde Q_2)\mathrm I_4$. The symmetric part is the only one of the twelve products whose matrix is a scalar matrix; the antisymmetric part is traceless.
 
-**The trace.** $\operatorname{Tr}(A_1^{\natural}A_2)=2N(\tilde Q_1,\tilde Q_2)$ and $\operatorname{Tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)\bigr)=4N(\tilde Q_1,\tilde Q_2)$, so the quaternionic form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
+**The trace.** $\operatorname{tr}(A_1^{\natural}A_2)=2N(\tilde Q_1,\tilde Q_2)$ and $\operatorname{tr}\bigl(L_{\mathrm{axf}}(\tilde Q_1)^{\mathsf T}L_{\mathrm{axf}}(\tilde Q_2)\bigr)=4N(\tilde Q_1,\tilde Q_2)$, so the quaternionic form is the half-trace of two blocks and the quarter-trace of two $4\times4$ matrices.
 
 ## Summary
 
