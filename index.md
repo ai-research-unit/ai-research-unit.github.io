@@ -106,7 +106,7 @@ $$
 
 The group itself lives in the full algebra $\mathbb{B}$ (since $\mathbb{B}_{\Phi}$ is not closed under multiplication and cannot carry a group structure). The four-vectors it acts on live in $\mathbb{B}_{\Phi}$. The different types of Lorentz transformation have rotors in different subspaces: pure boosts have rotors in $\mathbb{B}_{\Psi}$ (they are Hermitian), pure spatial rotations have rotors in $\mathbb{B}_{H}$ (they are real quaternions), and general Lorentz transformations have rotors in the full algebra. The rotation rotors sit in the **real half** $\mathbb{B}_{H}$, whose four coefficients are all real, a subalgebra in its own right; the **imaginary half** $\mathbb{B}_{iH}$, whose four coefficients are purely imaginary, is its partner in $\mathbb{B}=\mathbb{B}_{H}\oplus\mathbb{B}_{iH}$. That split crosses the material–informational one: the scalar of $\mathbb{B}_{\Phi}$ and the vector of $\mathbb{B}_{\Psi}$ come from $\mathbb{B}_{iH}$.
 
-The relativistic wave equations — **[Maxwell's equations](articles_physics/maxwells-equations-in-the-biquaternionic-formulation.html)** and the **[Dirac equation](articles_physics/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html)** — have natural biquaternion forms, as developed in the companion articles.
+The relativistic wave equations — [Maxwell's equations](articles_physics/maxwells-equations-in-the-biquaternionic-formulation.html) and the [Dirac equation](articles_physics/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html) — have natural biquaternion forms, as developed in the companion articles.
 
 ### Quantum Physics in $\mathbb{B}_{\Psi}$
 
