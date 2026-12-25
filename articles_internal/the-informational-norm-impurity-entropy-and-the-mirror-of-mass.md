@@ -4,7 +4,7 @@
 
 **The claim.** One form, $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, measures the interval on the material sector and the impurity of a state on the informational one. It is the same algebraic expression on both, it is real on both once a sector is fixed, and it is indefinite on both. What changes between the sectors is not the expression. It is the real four-plane it is read on, and that plane is fixed by which coefficient carries the one $i$.
 
-**The symbol.** The corpus writes the quaternionic norm $\langle\cdot\rangle_{\natural}$; this article writes $N$ for it, as the physics articles do, and the two names are one object. $N$ is the norm before any representation is chosen, and it is read in $\langle\cdot\rangle_{\natural}$ and not in a word that belongs to an array.
+**The symbol.** The corpus writes the quaternionic norm $\langle\cdot\rangle_{\natural}$; this article writes $N$ for it, as the physics articles do, and the two names are one object. $N$ is the norm before any representation is chosen, and it is read in $\langle\cdot\rangle_{\natural}$; the word *determinant* is written where its carrier is named, the $2\times2$ image $\mathsf M_2(\tilde Q)$ being the standard one.
 
 **What it measures on a state.** $N=\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)$ on the normalised slice. It is zero exactly on the pure states, it is largest at the maximally mixed state, and the entropy of the state is a function of it and of nothing else. High $N$ means low information: the quantity is a deficit and not a content.
 
@@ -938,7 +938,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 - [Frame and Metric Conventions](../articles_physics/frame-and-metric-conventions.html), for rule 9, the inertia $(n,m,r)$ and the excess $\sigma$.
 - [Algebra and Element Conventions](../articles_physics/algebra-and-element-conventions.html), for the reading of an element in $\mathrm{Sc}$ and in $\langle\cdot\rangle_{\natural}$.
 - [Norm and Pairing Conventions](../articles_physics/norm-and-pairing-conventions.html), for the normalised state and the factor two.
-- [The N Norm: Mass, Angle and the Cone](../articles_physics/the-n-norm-mass-angle-and-the-cone.html), for the mass as a level set of the norm.
+- [The N Norm: Mass, Angle and the Cone](../articles_physics/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the mass as a level set of the norm.
 - [The Fubini–Study Geometry and the Biquaternion Norm](../articles_physics/the-fubini-study-geometry-and-the-biquaternion-norm.html), for the hemisphere, the latitude as purity and the distances on it.
 - [Quantum Thermodynamics in Biquaternionic Form](../articles_physics/quantum-thermodynamics-in-biquaternionic-form.html), for the Gibbs state as a path in the ball, the potentials, the Schottky heat capacity and the KMS reading.
 - [Quantum Channels and the Reversible–Irreversible Dichotomy](../articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the Kraus decomposition and the GKSL generator that a thermal path would need.

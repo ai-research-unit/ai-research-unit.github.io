@@ -209,7 +209,7 @@ A real scalar is central and Hermitian, so it lies in $\mathbb{B}_{\Psi}$. An im
 ## Further Reading
 
 - [The Null Four-Momentum: What the Cone Derives and What Must Be Added](../articles_physics/the-null-four-momentum.html), for the boxed definition $m^{2}=-\langle\tilde P_{\Phi}\rangle_{\natural}$ and the massless shell as the material part of the zero-divisor set.
-- [The N Norm: Mass, Angle and the Cone](../articles_physics/the-n-norm-mass-angle-and-the-cone.html), for the mass as the modulus and the level sets as shells.
+- [The N Norm: Mass, Angle and the Cone](../articles_physics/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the mass as the modulus and the level sets as shells.
 - [The Four Forms and the Four Norms](../articles_physics/the-four-forms-and-the-four-norms.html), for the statement that the mass is the value of the spectral product on the sector.
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_physics/the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the two representative values and the sentence that the sign is the representative's.
 - [Four-Vectors and the Interval](../articles_physics/four-vectors-and-the-interval.html), for the imaginary spectrum on $\mathbb{B}_{\Phi}$ and the Hermitian projectors on $\mathbb{B}_{\Psi}$.

@@ -250,7 +250,7 @@ is zero on the shell, positive inside it and outside the light cone, and negativ
 - [The Matsubara Thermal Formalism in Biquaternionic Form](../articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.html), for $\mathcal{M}_E=k_{\mathrm{eu}}^{2}+m^{2}$ and the analyticity of the thermal propagator.
 - [The Invariant Measure on the Mass Shell](../articles_physics/the-invariant-measure-on-the-mass-shell.html), for $\delta\bigl(N(\tilde Q_{\Phi})+m^{2}\bigr)$ and the $\frac{1}{2E}$ Jacobian.
 - [The Null Four-Momentum: What the Cone Derives and What Must Be Added](../articles_physics/the-null-four-momentum.html), for why the mass is readable on the material sector and nowhere else.
-- [The N Norm: Mass, Angle and the Cone](../articles_physics/the-n-norm-mass-angle-and-the-cone.html), for the multiplicativity of the norm and the level sets as shells.
+- [The N Norm: Mass, Angle and the Cone](../articles_physics/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the multiplicativity of the norm and the level sets as shells.
 - [Mass: The Definition, the Representatives and the Limits](mass-definition-and-interpretations.html), for the single definition of the mass and the six readings of it.
 - [Common Elements Conventions](../articles_physics/common-elements-conventions.html), for the $\tilde P_{\Phi}$ and $\tilde Q_{\Phi}$ rows and the operator's dimension.
 - [Introduction to the Biquaternion Universe](../articles_physics/introduction-to-the-biquaternion-universe.html), for the material part $\tilde Q_{\Phi}$ and the informational part $\tilde Q_{\Psi}$ of a general element.
