@@ -147,7 +147,7 @@ The four maps. The tensor product $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is 
 
 The fourth column is what the two questions separate. The bar acts on the scalars and on nothing else, so it is an order-two automorphism, $\mathbb{C}$-antilinear and not an anti-automorphism. The quaternion conjugation and the Hermitian conjugation are the two genuine involutions of the ring, $(\tilde{Q}_1\tilde{Q}_2)^{\natural} = \tilde{Q}_2^{\natural}\tilde{Q}_1^{\natural}$ and $(\tilde{Q}_1\tilde{Q}_2)^{*} = \tilde{Q}_2^{*}\tilde{Q}_1^{*}$, the quaternion conjugation being the one that touches only the quaternion factor. The anti-Hermitian sign is neither: it reverses with a twist, $(\tilde{Q}_1\tilde{Q}_2)^{\flat} = -\tilde{Q}_2^{\flat}\tilde{Q}_1^{\flat}$, so it is an involution of the underlying real vector space and nothing more. It is a derived sign and not a fifth map: it is minus the star, its fixed space is the material sector alone, and a text that counts it as a fifth map will misread the lattice. The four maps, the sign they derive, their fixed and anti-fixed spaces, and the lattice they form are *Comparison of the Remarkable Subspaces*.
 
-The generic form. The series writes a **generic form** $\mathrm{Form}(\tilde{Q}_1,\tilde{Q}_2)$, the form of the statement at hand, of which the four below are the instances; the matching generic norm is stated with the norms in *Norm and Pairing Conventions*, §*The Four Algebraic Norms and the $*$-Unitary Convention*.
+The form symbol. The series writes $\mathrm{Form}(\tilde{Q}_1,\tilde{Q}_2)$, the form of the statement at hand, of which the four below are the instances; the matching norm $\mathrm{Norm}(\tilde Q)$ is stated with the norms in *Norm and Pairing Conventions*, §*The Four Algebraic Norms and the $*$-Unitary Convention*.
 
 The four forms, written out. Each conjugation applied to the first argument and each to the second gives one form. The four are written with the single bracket $\langle\cdot,\cdot\rangle$, whose subscript records the pair of conjugations — nothing when the identity sits in both, ${}^{\natural}$ when the quaternion conjugation sits in the first, ${}^{*}$ when the Hermitian conjugation sits in the second, and $\natural*$ when both sit.
 
@@ -334,7 +334,7 @@ The Hermitian form is the one that carries probability: $\langle e_t,e_t\rangle_
 | $B$, $N$, $H$, $\mathrm{Kr}$ | The four forms: plain, quaternionic, Hermitian, Krein |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$ | The Hermitian form, $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ |
 | $\natural$, ${}^{*}$, $\flat=-{}^{*}$ | The quaternion, star and flat conjugations |
-| $\mathrm{Form}$, $\mathrm{Norm}$ | The generic form of the statement and the form at its two equal arguments |
+| $\mathrm{Form}$, $\mathrm{Norm}$ | The form symbol of the statement and the form at its two equal arguments |
 
 ## Further Reading
 

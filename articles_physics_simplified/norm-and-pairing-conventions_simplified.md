@@ -88,7 +88,7 @@ with $B=\lvert\vec p\rvert$ and eigenvalues $\eta_{\pm}=Q_t\pm iB=im\,e^{\pm\the
 
 ### 5. Trace, determinant and the Born ratio
 
-The trace is the trace of the $2\times2$ image and nothing else:
+The trace in this series is read on the $2\times2$ image:
 
 $$
 \operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\,\tilde Q=2Q_t .
@@ -100,7 +100,7 @@ $$
 p=\frac{\langle\tilde{Ϛ}_{\Psi},\tilde H_{\Psi}\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}=\frac{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi})}{2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}},\qquad 2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1\iff\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12,
 $$
 
-with $\tilde{Ϛ}_{\Psi}$ a state and $\tilde H_{\Psi}$ an effect. A normalised state therefore has matrix trace one; dropping the $2$ from the trace and inserting it in the ratio are the two opposite mistakes. The word *trace* is used for the trace of a carrier named in the sentence: the matrix image here, or a cyclic functional on the algebra; an element is read in $\mathrm{Sc}$, and *traceless* on an element is written *scalar-free*. The determinant is the determinant of the image and equals the quaternionic norm with no factor, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$; the factor is absent because a product of eigenvalues needs no dimension count.
+with $\tilde{Ϛ}_{\Psi}$ a state and $\tilde H_{\Psi}$ an effect. A normalised state therefore has matrix trace one; dropping the $2$ from the trace and inserting it in the ratio are the two opposite mistakes. The word *trace* is used for the trace of a carrier named in the sentence: the matrix image here, or a cyclic functional on the algebra, $\tau(xy)=\tau(yx)$; an element is read in $\mathrm{Sc}$, and *traceless* on an element is written *scalar-free*. A determinant is the multiplicative norm of the algebra and the determinant of the image is its carrier, at exponent $1$: $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$; the exponent is the multiplicity of the image because a product of eigenvalues needs no dimension count.
 
 ### The three pairings are three bracketings with non-nested domains
 
@@ -119,7 +119,7 @@ The domains are not nested: the quaternion construction can fail where the word 
 2. The base bar is the square root of the Hermitian norm and is written bare; the plain, quaternionic and Krein norms never take bars, and a labelled bar is reserved for a different norm altogether.
 3. The glyph $\tilde U$ means $N$-norm one, $\mathbb{B}^{\times}_{1}\cong\mathrm{SL}(2,\mathbb{C})$, which is not the $*$-unitary condition $\mathrm{U}(\mathbb{B})\cong\mathrm{U}(2)$ of real dimension four, since neither group contains the other.
 4. The polar word $\tilde Q=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ exists off the zero-divisor cone, with modulus the quaternionic root and the Hermitian norm entering only as the topological size.
-5. The trace is $2\,\mathrm{Sc}\,\tilde Q=2Q_t$ with a forced factor $2$ that cancels in the Born ratio, the determinant is $N$ with no factor, and the three pairings' domains are not nested.
+5. The trace is $2\,\mathrm{Sc}\,\tilde Q=2Q_t$ with a forced factor $2$ that cancels in the Born ratio, the determinant is $N$ at exponent one, and the three pairings' domains are not nested.
 
 ## One-Sentence Version
 

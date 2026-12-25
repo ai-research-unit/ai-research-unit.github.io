@@ -34,7 +34,7 @@ The article is the ninth of the ten and the index of the notation: the table bel
 
 - A coefficient is low: $A_\mu$, $x_\mu$, $p_\mu$, $k_\mu$, $j_\mu$, $F_{\mu\nu}$, $T_{\mu\nu}$, $\epsilon_{L,\mu}$, $\partial_\mu$. The raised spelling of a coefficient is a defect, and the series prints none of them.
 - A gamma is low, $\gamma_\mu$. A basis operator is low, $\mathsf C_\mu$, $\vec e_i$. The raised spelling of either is a defect, and the series prints none of them.
-- A trace is a sum, $\sum_\mu\varepsilon_\mu T_{\mu\mu}$. A trace that would carry one index up and one down is a defect, and the series prints none.
+- A trace is written as a sum, $\sum_\mu\varepsilon_\mu T_{\mu\mu}$. A trace that would carry one index up and one down is a defect, and the series prints none.
 - A contraction names its summed index and carries the weight, $\sum_\mu\varepsilon_\mu A_\mu B_\mu$. A repeated index left to the summation convention is a defect, and so is a contraction that would carry one index up and one down.
 - The weight does what a raising would have done: $\gamma_\mu\gamma_\mu=\varepsilon_\mu I_4$ with no sum, so a Dirac sum is $\sum_\mu\varepsilon_\mu\gamma_\mu\gamma_\mu=4I_4$ and a Dirac operator is $-i\sum_\mu\varepsilon_\mu\gamma_\mu\partial_\mu$.
 

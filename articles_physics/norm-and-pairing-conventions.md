@@ -241,13 +241,13 @@ The word's parameter here is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$, a
 
 ### The Trace and the Normalised State
 
-The trace is the trace of the $2\times2$ image and nothing else,
+The trace in this series is read on the $2\times2$ image,
 
 $$
 \operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\,\tilde Q=2Q_t.
 $$
 
-The word *trace* is used for the trace of a carrier named in the sentence: the matrix image in this series, or a cyclic functional on the algebra; the carrier is named and the factor is its dimension. An element is read in $\mathrm{Sc}$, a module in its pairing, and *traceless* on an element is written *scalar-free*. An operator is never called traceless, and no representing matrix is fixed for it; a rank-two tensor keeps the word, because its components form a matrix and the sentence names the tensor. The factor $2$ is forced by $\mathsf M_2(e_t)=I_2$ and cannot be divided out. It cancels in every ratio, and the Born weight is a ratio:
+The word *trace* is used for the trace of a carrier named in the sentence: the matrix image in this series, or a cyclic functional on the algebra, $\tau(xy)=\tau(yx)$; the carrier is named and the factor is its dimension. An element is read in $\mathrm{Sc}$, a module in its pairing, and *traceless* on an element is written *scalar-free*. An operator is never called traceless, and no representing matrix is fixed for it; a rank-two tensor keeps the word, because its components form a matrix and the sentence names the tensor. The factor $2$ is forced by $\mathsf M_2(e_t)=I_2$ and cannot be divided out. It cancels in every ratio, and the Born weight is a ratio:
 
 $$
 p=\frac{\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}=\frac{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)}{2\,\mathrm{Sc}\tilde{Ϛ}_{\Psi}},
@@ -256,13 +256,13 @@ $$
 
 A normalised state therefore has matrix trace one; the factor $2$ belongs in the definition of the trace and cancels in the probability. Dropping it from the trace or inserting it in the ratio are the two opposite mistakes.
 
-The determinant and the norm. The companion rule holds here. The determinant is the determinant of the $2\times2$ image, and its value on an element is the quaternionic norm with no factor,
+The determinant and the norm. The companion rule holds here. A determinant is the multiplicative norm of the algebra, the matrix determinant its standard carrier, and the determinant of the $2\times2$ image is the quaternionic norm at exponent $1$,
 
 $$
 \det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-so an element is read in $\langle\cdot\rangle_{\natural}$ and not in $\det$, exactly as it is read in $\mathrm{Sc}$ and not in $\operatorname{tr}$. The factor that the trace carries is absent here, because a product of eigenvalues needs no dimension count. The word *determinant* is used for an array: the metric, a Jacobian, a symbol matrix, a transfer matrix, a mass matrix, a fluctuation operator, and the functional determinant of a path integral. The condition $\langle\tilde Q\rangle_{\natural}=0$ is the zero-divisor cone, and the corpus names it as a norm condition.
+so an element is read in $\langle\cdot\rangle_{\natural}$, the norm of which the determinant of the image is the carrier statement, exactly as it is read in $\mathrm{Sc}$. The exponent one is the multiplicity of the image, where the trace's factor is $2$, because a product of eigenvalues needs no dimension count. The word *determinant* is written where the carrier is named in the sentence: the metric, a Jacobian, a symbol matrix, a transfer matrix, a mass matrix, a fluctuation operator. The functional determinant of a path integral is a different object, the regularised eigenvalue product defined by zeta regularisation. The condition $\langle\tilde Q\rangle_{\natural}=0$ is the zero-divisor cone, and the corpus names it as a norm condition.
 
 **The pairing formula.** The ratio is called the *pairing formula* in the exercises and in the summaries: two elements in, one normalised number out, with the star on the second slot. It is the Born weight written as a pairing, and it carries no trace word, because neither slot is a matrix. Where a table says *pairing formula*, this ratio is meant.
 

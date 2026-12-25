@@ -958,7 +958,7 @@ The reading is a prohibition. Any interpretation that makes $N$ a Born weight, a
 
 The prohibition bites hardest exactly where a reader most wants it not to. A massless state is the natural place to hope that a null norm means a null probability; the rank-one projector shows that a state of zero norm is a perfectly good state of unit weight. The two quantities are different quantities, and the algebra keeps them apart.
 
-The boundary. The trace is the trace of the $2\times2$ image and the norm is the quaternionic norm; the identification of either with a physical normalisation is a further step that this entry does not take.
+The boundary. The trace is read on the $2\times2$ image and the norm is the quaternionic norm; the identification of either with a physical normalisation is a further step that this entry does not take.
 
 ### I.10.al — No Inverse and No Generator: a Ray Is One-Way
 

@@ -150,7 +150,7 @@ $$
 \{q_t=\tfrac12,\ \lvert\vec q'\rvert>\tfrac12\}\ \ (\text{exterior of the ball}),
 $$
 
-and on this hyperplane $N=\tfrac14-\lvert\vec q'\rvert^2$ (the determinant of the element). The interior piece is positive regular, the exterior piece is negative regular, and the sphere $\{q_t=\tfrac12,\ \lvert\vec q'\rvert=\tfrac12\}$ is the null cone in this section: the pure boundary of the state set. The centre $\vec q'=0$ is the maximally mixed state $\frac12e_t$ and lies on the scalar line, not in the cell.
+and on this hyperplane $N=\tfrac14-\lvert\vec q'\rvert^2$ (the determinant of $\mathsf M_2(\tilde Q)$, the quaternionic norm). The interior piece is positive regular, the exterior piece is negative regular, and the sphere $\{q_t=\tfrac12,\ \lvert\vec q'\rvert=\tfrac12\}$ is the null cone in this section: the pure boundary of the state set. The centre $\vec q'=0$ is the maximally mixed state $\frac12e_t$ and lies on the scalar line, not in the cell.
 
 *Proof.* $2\,\mathrm{Sc}(q_te_t+i\vec q')=2q_t$. On $q_t=\frac12$, $N=\frac14-\lvert\vec q'\rvert^2$, which is positive inside the sphere and negative outside. The states are the elements of the positive cone with $2\,\mathrm{Sc}=1$, that is the closed ball $\{\lvert\vec q'\rvert\le\frac12\}$, as in [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html); its interior is the mixed and polarised part, its boundary the pure part, its centre the maximally mixed state.
 

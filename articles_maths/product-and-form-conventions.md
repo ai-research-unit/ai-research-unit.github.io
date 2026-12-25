@@ -6,7 +6,7 @@ The algebra carries twelve products and four forms. This article fixes their nam
 
 The products come first because they are algebraic and need no form. Four general products answer the four choices of conjugation on the two slots, and each splits into a symmetric and an antisymmetric part. The operator names the operation by itself — the two slots, the conjugation each one carries, and the dot or the wedge for a symmetric or an antisymmetric part — and the same operator is read on the reduced biquaternion space, where four of the twelve coincide.
 
-The form comes second. A form is the scalar part of a product, with a conjugation named on each slot; the corpus writes a generic form $\mathrm{Form}(\tilde Q_1,\tilde Q_2)$, and the four brackets $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\natural}$, $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$ name the four. The letters $P$, $N$, $H$ and $\mathrm{Kr}$ name each form with two arguments and the corresponding norm with one, and the last section fixes how the names are read in a layer.
+The form comes second. A form is the scalar part of a product, with a conjugation named on each slot; the corpus writes the form symbol $\mathrm{Form}(\tilde Q_1,\tilde Q_2)$ for the form of the statement at hand, and the four brackets $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\natural}$, $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$ name the four. The letters $P$, $N$, $H$ and $\mathrm{Kr}$ name each form with two arguments and the corresponding norm with one, and the last section fixes how the names are read in a layer.
 
 The article assumes the base of *Algebra and Element Conventions*; the norm is read in the companion article, and the calculus that applies the forms to the gradient in *Operator and Calculus Conventions*.
 
@@ -132,11 +132,13 @@ The products themselves — their coordinates, their laws, their units and their
 
 **The order is product, then form, then norm.** A form is the scalar part of a product, with a conjugation named on each slot; the norm is that form at its two equal arguments, and it is read in *Norm and Unitary Conventions*. The product comes first and needs no form: the four general products are algebraic, and only their scalar parts are forms.
 
-The corpus writes a **generic form** and a **generic norm**, the norm being the form read at its two equal arguments:
+The corpus writes the **form symbol** and its **norm**, the norm being the form read at its two equal arguments:
 
 $$
 \mathrm{Form}(\tilde Q_1,\tilde Q_2) , \qquad \mathrm{Norm}(\tilde Q) = \mathrm{Form}(\tilde Q,\tilde Q) .
 $$
+
+**The word *generic norm* is the Jordan theorist's name for the determinant**, the homogeneous polynomial of degree $n$ of *The Jordan Algebra $\operatorname{Sym}_n(\mathbb R)$* and its companions; it is not the norm written here.
 
 **One bracket, two arities.** A **bracket** names a **form** when it carries two arguments and its **algebraic norm** when it carries one, the single argument standing for the two equal ones. Each form is built from its own conjugation in the first argument and its own in the second, and the bracket's subscript records the two. Written out, the **plain form** is
 
@@ -191,8 +193,8 @@ Four general products, one for each choice of conjugation on the two slots — p
 | $\tilde Q_1\tilde Q_2$, $\tilde Q_1^{\natural}\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2^{*}$ | The four general products: plain bilinear, quaternionic bilinear, plain sesquilinear, quaternionic sesquilinear |
 | $\tilde Q_1\bullet\tilde Q_2$, $\tilde Q_1\bullet_{\natural}\tilde Q_2$, $\tilde Q_1\bullet_{*}\tilde Q_2$, $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ | Their four symmetric parts |
 | $\tilde Q_1\wedge\tilde Q_2$, $\tilde Q_1\wedge_{\natural}\tilde Q_2$, $\tilde Q_1\wedge_{*}\tilde Q_2$, $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ | Their four antisymmetric parts |
-| $\mathrm{Form}(\tilde Q_1,\tilde Q_2)$ | The generic form, the form of the statement at hand |
-| $\mathrm{Norm}(\tilde Q)=\mathrm{Form}(\tilde Q,\tilde Q)$ | The generic norm, the form at its two equal arguments |
+| $\mathrm{Form}(\tilde Q_1,\tilde Q_2)$ | The form symbol, the form of the statement at hand |
+| $\mathrm{Norm}(\tilde Q)=\mathrm{Form}(\tilde Q,\tilde Q)$ | Its norm, the form at its two equal arguments |
 | $\langle\tilde Q_1,\tilde Q_2\rangle$ | The plain form; $\langle\tilde Q\rangle$ the plain norm |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}$ | The quaternionic form; $\langle\tilde Q\rangle_{\natural}$ the quaternionic norm |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$ | The Hermitian form; $\langle\tilde Q\rangle_{*}$ the Hermitian norm |

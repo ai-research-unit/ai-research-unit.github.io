@@ -35,7 +35,7 @@ Every index is low, and the weight replaces the raising.
 
 - A coefficient is low: $A_{\imath}$, $x_{\imath}$, $p_{\imath}$, $k_{\imath}$, $j_{\imath}$, $F_{\imath\jmath}$, $T_{\imath\jmath}$, $\epsilon_{L,\imath}$, $\partial_{\imath}$. The raised spelling of a coefficient is a defect, and the series prints none of them.
 - A gamma is low, $\gamma_{\imath}$. A basis operator is low, $\mathsf C_{\imath}$, $\vec e_i$. The raised spelling of either is a defect, and the series prints none of them.
-- A trace is a sum, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}$. A trace that would carry one index up and one down is a defect, and the series prints none.
+- A trace is written as a sum, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}$. A trace that would carry one index up and one down is a defect, and the series prints none.
 - A contraction names its summed index and carries the weight, $\sum_{\imath}\varepsilon_{\imath} A_{\imath} B_{\imath}$. A repeated index left to the summation convention is a defect, and so is a contraction that would carry one index up and one down.
 - The weight does what a raising would have done: $\gamma_{\imath}\gamma_{\imath}=\varepsilon_{\imath} I_4$ with no sum, so a Dirac sum is $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_{\imath}=4I_4$ and a Dirac operator is $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}$.
 

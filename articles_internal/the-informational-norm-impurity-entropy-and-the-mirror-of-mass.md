@@ -663,7 +663,7 @@ $$
 \mathsf M_2(\tilde Q)=Q_tI_2-i\bigl(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3\bigr),
 $$
 
-and the determinant of that array is the norm with no factor, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$. The identity is stated once, in *Matrix Representations Conventions*, and used afterwards as a bridge; outside it the word *determinant* is not applied to an element. Here it is the reason multiplicativity is forced, because the determinant of a product of arrays is the product of the determinants. Two hundred random draws: zero failures, worst error $2.0\times10^{-15}$.
+and the determinant of that array is the norm at exponent $1$, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$. A determinant is the multiplicative norm of the algebra and the matrix determinant is its standard carrier, the exponent the multiplicity of the carrier: $1$ on the $2\times2$ image and $2$ on the regular representation. Here it is the reason multiplicativity is forced, because the determinant of a product of arrays is the product of the determinants. Two hundred random draws: zero failures, worst error $2.0\times10^{-15}$.
 
 **Invariance under every reversible motion follows from the same property.** For $U$ with $U^{*}U=e_t$, so that $N(U)N(U^{*})=1$,
 
@@ -795,7 +795,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | *What the Biquaternion Algebra Cannot Do* | a pure state has $N=0$ and is a zero divisor; a mixed state has $N\neq0$ and is invertible |
 | *The Unit Metric in the Biquaternion Universe* | one metric $\delta_{{\imath}{\jmath}}=(1,1,1,1)$; the sign delivered by the coordinate; *there is no sign to pick* |
 | *Frame and Metric Conventions* | one metric of four equal coefficients; rule 9, with the inertia $(n,m,r)$ and the excess $\sigma=n-m$ |
-| *Algebra and Element Conventions* | an element is read in $\mathrm{Sc}$ and in $\langle\cdot\rangle_{\natural}$; *a trace is a cyclic functional, the matrix trace its standard carrier*; the determinant identity stated once and used as a bridge |
+| *Algebra and Element Conventions* | an element is read in $\mathrm{Sc}$ and in $\langle\cdot\rangle_{\natural}$; *a trace is a cyclic functional, the matrix trace its standard carrier*; *a determinant is the multiplicative norm, the matrix determinant its standard carrier* |
 | *Norm and Pairing Conventions* | the normalised state has matrix trace one; the factor two cancels in the pairing formula; the condition $\langle\tilde Q\rangle_{\natural}=0$ is the zero-divisor cone |
 | *The N Norm: Mass, Angle and the Cone* | the mass is a level set of the norm on a sector, and the sector's form has inertia $(3,1)$ |
 
@@ -806,8 +806,8 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | one metric, $\delta_{{\imath}{\jmath}}=(1,1,1,1)$ | no count of directions is ever carried by the metric | *Frame and Metric Conventions*, rule 9 |
 | inertia $(n,m,r)$, excess $\sigma=n-m$ | the count names a form, positive directions counted first | *Frame and Metric Conventions*, rule 9 |
 | an element is read in $\mathrm{Sc}$ | the word *trace* takes its carrier from a matrix, a tensor, an operator or a module, never from an element | *Algebra and Element Conventions* |
-| an element is read in $\langle\cdot\rangle_{\natural}$ | the word *determinant* belongs to an array; the identity with the determinant of the image is stated once and used as a bridge | *Algebra and Element Conventions* |
-| the zero-divisor cone | written as $\{\langle\tilde Q\rangle_{\natural}=0\}$, not as a vanishing determinant | *Algebra and Element Conventions* |
+| an element is read in $\langle\cdot\rangle_{\natural}$ | a determinant is the multiplicative norm of the algebra, the matrix determinant its standard carrier; the identity with the determinant of the image is the carrier statement | *Algebra and Element Conventions* |
+| the zero-divisor cone | written as $\{\langle\tilde Q\rangle_{\natural}=0\}$, the vanishing of the determinant of the $2\times2$ image | *Algebra and Element Conventions* |
 | multiplicativity | the property that separates the norm from the doubled scalar part | *Norm and Pairing Conventions* |
 
 **Three wording cautions, and they are matters of naming, not of physics.**

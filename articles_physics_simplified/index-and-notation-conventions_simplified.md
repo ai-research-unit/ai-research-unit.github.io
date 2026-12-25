@@ -25,7 +25,7 @@ No label stands in the caret. A variant of an object is a name, and every name s
 Contravariant notation is not allowed. With one metric, the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, a metric that is the identity raises nothing: a raised index would name the same index. So the raised form is a defect wherever it stands, and the series prints none — a rule stated in words, never by example, because a rule that printed the defect it forbids would print the defect. It is repeated in every convention article so that no reader meets a raised form without meeting the ban in the same article.
 
 - A coefficient is low, $A_{\imath}$, $x_{\imath}$, $p_{\imath}$, $F_{\imath\jmath}$, $T_{\imath\jmath}$, $\partial_{\imath}$; a gamma is low, $\gamma_{\imath}$; a basis operator is low, $\mathsf{C}_{\imath}$, $\vec e_i$.
-- A trace is a sum, $\sum_{\imath}\varepsilon_{\imath}T_{\imath\imath}$; a trace carrying one index up and one down is a defect.
+- A trace is written as a sum, $\sum_{\imath}\varepsilon_{\imath}T_{\imath\imath}$; a trace carrying one index up and one down is a defect.
 - A contraction names its summed index and carries the weight, $\sum_{\imath}\varepsilon_{\imath}A_{\imath}B_{\imath}$.
 - The weight does what a raising would have done: $\gamma_{\imath}\gamma_{\imath}=\varepsilon_{\imath}I_4$ with no sum, so a Dirac sum is $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_{\imath}=4I_4$ and a Dirac operator is $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}$.
 

@@ -4,7 +4,7 @@
 
 ## Introduction
 
-**A trace is the sum of the diagonal entries of a matrix.** That is the whole definition. An element of the biquaternion algebra has no diagonal, because it is not an array. Every sentence of the corpus that traces an element therefore rests on a chosen matrix, and the matrix is usually not written in the same line.
+**A trace is a cyclic linear functional, and the matrix trace is its standard carrier.** The matrix trace is the sum of the diagonal entries of an array, $\operatorname{tr}X=\sum_iX_{ii}$, and the functional it computes is defined on the algebra by $\tau(xy)=\tau(yx)$ before any matrix is chosen. An element of the biquaternion algebra has no diagonal, because it is not an array, so every sentence of the corpus that traces an element names its carrier — the matrix image $\mathsf M_2(\tilde Q)$, the regular representation $L$, a module $\rho$ — and the carrier is usually not written in the same line.
 
 **Before the migration the corpus wrote a trace symbol $1{,}760$ times in $609$ physics articles, and $7{,}441$ times across the $3{,}123$ articles of the repository**, counting the four spellings $\operatorname{tr}$, $\operatorname{tr}$, $\mathrm{tr}$ and $\mathrm{tr}$. Of the $1{,}454$ uppercase sites in the physics tree, $566$ stood in front of an element of $\mathbb{B}$ and $888$ in front of a matrix or another named carrier. The first group was what the migration removed; the second is what stays. **After the migration the physics tree carries $855$ sites in $166$ articles, of which $557$ are uppercase**, and every one of them has a matrix, an operator, a representation or a field extension in the argument. The mathematics tree carries $5{,}295$ sites in $622$ of its $2{,}465$ articles, almost all of them in the matrix-algebra series, where the argument is an array by construction. A reader who cannot tell the two groups apart gets numbers wrong by a factor of two, and the factor of two is the difference between a normalised state and a state of scalar part one.
 
@@ -26,7 +26,7 @@ $$
 
 ## Why an Element Needs a Carrier
 
-**An abstract element has no entries.** The trace is defined on an array of numbers. An element of $\mathbb{B}$ is a linear combination of four units with complex coefficients, and there is no diagonal to sum until a matrix is produced.
+**An abstract element has no entries.** The matrix trace is computed on an array of numbers; the functional is defined on the algebra, and the array is the carrier it is computed on. An element of $\mathbb{B}$ is a linear combination of four units with complex coefficients, and there is no diagonal to sum until a matrix is produced.
 
 **Three classical repairs exist, and each one chooses a different matrix.** The **reduced trace** reads the element in a splitting representation, $\operatorname{Trd}(a)=\operatorname{tr}(a\otimes 1)$, and for $\mathbb{B}$ the splitting field is $\mathbb{C}$ itself. The **regular trace** reads left multiplication, $\operatorname{tr}L(a)$, where the carrier is the algebra as a vector space. The **representation trace** reads a module, $\operatorname{tr}\rho(a)$. Each gives a number, and the three numbers differ by factors, because the three matrices have different sizes.
 
@@ -62,21 +62,21 @@ $$
 | $\langle\tilde Q\rangle_\natural$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the product | fixed | fixed: it is the mass squared |
 | $\langle\tilde Q\rangle_{*}$ | $\lvert Q_t\rvert^2+\lvert\vec Q\rvert^2$ | fixed only when $\tilde U$ is unitary | fixed under a rotation, changes under a boost |
 
-## The Determinant Follows, With No Factor
+## The Determinant Follows the Same Carrier Rule
 
-**The word *determinant* belongs to a matrix in the same way, and the factor is $1$.** The determinant of the $2\times2$ image is the quaternionic norm exactly,
+**The determinant has the same carrier rule as the trace, with the exponent in place of the factor.** A determinant is the multiplicative norm of the algebra — the reduced norm on a central simple algebra, the generic norm on a Jordan algebra — and the matrix determinant is its standard carrier: $1$ on the $2\times2$ image, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$; $2$ on the regular representation; $4$ on its realification.
 
 $$
 \det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-with no dimension in front, because a product of eigenvalues counts no dimension. The asymmetry with the trace is the whole distinction between the two readings: a sum of diagonal entries is $n$ times the scalar part, a product of eigenvalues is the norm itself. Verified on random complex elements, the residual is $10^{-15}$.
+at exponent $1$, the multiplicity of the carrier, because a product of eigenvalues counts no dimension. The asymmetry with the trace is the whole distinction between the two readings: a sum of diagonal entries is $n$ times the scalar part, a product of eigenvalues is the norm itself. Verified on random complex elements, the residual is $10^{-15}$.
 
-**An element is read in $\langle\cdot\rangle_{\natural}$, and the corpus is checked for it.** The removal ran at two levels. At the symbol level, $\det$ is no longer applied to an element anywhere in the physics tree or in Part VI: fifty-two sites in physics and thirteen in Part VI lost the symbol, and each one now writes either the norm or a carrier, $\det\mathsf M_2(\tilde Q)$ for the $2\times2$ image and $\det L_{\breve Q}$ for the left multiplication of the reduced biquaternions. At the prose level, the word is gone from every sentence whose subject is an element, and the theorem headings, table rows and invariant lists that kept it now name the matrix they mean. A three-part check enforces the rule: $\det$ is never followed by an element glyph; the phrase *determinant of* never takes an element as its argument; and a sentence that gives $\langle\tilde Q\rangle_{\natural}$ or $N(\tilde Q)$ as *the determinant* must name a matrix, an operator or a map. The check returns nothing on either corpus except the determinants of operators, maps and modules, where the argument is not an element. The regular representation doubles the exponent rather than the value, $\det L_{\tilde Q}=\langle\tilde Q\rangle_{\natural}^{2}$, which is the same factor $2$ that the trace shows.
+**An element is read in $\langle\cdot\rangle_{\natural}$, and the word is written where the carrier is named.** The conventions are *Algebra and Element Conventions*: a determinant is the multiplicative norm of the algebra and the matrix determinant its standard carrier, with the exponent the multiplicity of the carrier. The regular representation doubles the exponent rather than the value, $\det L_{\tilde Q}=\langle\tilde Q\rangle_{\natural}^{2}$, where the trace's factor is $2$.
 
-**The null condition is a norm condition.** The zero-divisor cone is $\{\langle\tilde Q\rangle_{\natural}=0\}$, and the corpus names it that way rather than as a vanishing determinant.
+**The null condition is a norm condition.** The zero-divisor cone is $\{\langle\tilde Q\rangle_{\natural}=0\}$; the corpus names it as the norm condition and writes the vanishing determinant only on the named carrier, $\det\mathsf M_2(\tilde Q)=0$.
 
-**The word stays wherever an array carries it.** The determinant of the metric, of a Jacobian, of a symbol matrix, of a transfer matrix, of a mass matrix, of a fluctuation operator, and the functional determinant of a path integral. The five rules above apply verbatim, with the factor $1$ in place of the factor $2$.
+**The word stays wherever a carrier carries it.** The determinant of the metric, of a Jacobian, of a symbol matrix, of a transfer matrix, of a mass matrix, of a fluctuation operator; the functional determinant of an operator, which is the zeta-regularised eigenvalue product and not the determinant of an algebra; the determinant line bundle $\det E=\Lambda^{\mathrm{top}}E$; the Study and Dieudonné determinants of matrices over a division ring; and the determinant character. The five rules above apply with the exponent of the carrier in place of the factor.
 
 ## The Four Forms Are Half-Traces
 
@@ -159,13 +159,13 @@ $$
 
 ## Summary
 
-The trace is a sum of diagonal entries, and it is defined on matrices alone. An element of $\mathbb{B}$ is not a matrix, so a trace of an element always names a carrier, and this corpus names the $2\times2$ image. In that carrier the trace is twice the scalar part, and the factor $2$ is the degree of the algebra, not a convention. The migrated articles write $2\,\mathrm{Sc}$ and keep the factor visible. The four forms are the four half-traces of the four products, the four norms are their diagonals, and the count of four comes from the placement of the conjugations and not from the trace. The trace itself is neither positive, nor multiplicative, nor separating, and the places where the symbol remains are the places where a matrix stands in the argument.
+A trace is a cyclic linear functional, the sum of the diagonal entries of an array being its standard carrier. An element of $\mathbb{B}$ is not a matrix, so a trace of an element always names a carrier, and this corpus names the $2\times2$ image. In that carrier the trace is twice the scalar part, and the factor $2$ is the degree of the algebra, not a convention. The migrated articles write $2\,\mathrm{Sc}$ and keep the factor visible. The four forms are the four half-traces of the four products, the four norms are their diagonals, and the count of four comes from the placement of the conjugations and not from the trace. The trace itself is neither positive, nor multiplicative, nor separating, and the places where the symbol remains are the places where a matrix stands in the argument.
 
 ## Further Reading
 
 - [The Trace: The Carrier and the Factor](the-trace-the-carrier-and-the-factor.html). The six carriers, the factors $1$, $2$, $4$, $\dim V$ and $[L:k]$, the Dirac pair of traces and the four counterexamples.
 - Trace Migration: The Purge of the Informational Trace. The criterion, the substitution map, the per-file record and the corpus census.
-- [The Four Forms and the Four Norms](../articles_physics/the-four-forms-and-the-four-norms.html). The four brackets, the four letters $P$, $N$, $H$ and $\mathrm{Kr}$, and the four algebraic norms.
+- [The Four Products, Their Forms and Their Algebraic Norms](../articles_maths/the-four-products-their-forms-and-their-algebraic-norms.html). The four brackets, the four letters $P$, $N$, $H$ and $\mathrm{Kr}$, and the four algebraic norms.
 - [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html). The signatures, the null sets and the multiplicativity proofs.
 - [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html). The $2\times2$ and $4\times4$ images, and the factor between them.
 - [Norm and Pairing Conventions](../articles_physics/norm-and-pairing-conventions.html). The three pairings, the normalisation and the Born ratio.

@@ -118,7 +118,7 @@ because the commutator is purely vector, $[\tilde Q_1,\tilde Q_2]=2\vec Q_1\time
 
 **The one collapse.** Only the quaternionic word is a scalar matrix: $A^{\natural}A=N(\tilde Q)\mathrm I_2$ and $L^{\mathsf T}L=M^{\mathsf T}M=N(\tilde Q)\mathrm I_4$. The determinants are $\det A=N(\tilde Q)$ and $\det L=\det M=N(\tilde Q)^2$: the quaternionic norm is the determinant at the element size and the square root of the determinant at the regular size.
 
-**The factor.** A trace word carries the reciprocal of the dimension of its carrier, $\tfrac12$ for the plane and $\tfrac14$ for the algebra; the determinants carry no factor because they are normalised at the identity.
+**The factor.** A trace word carries the reciprocal of the dimension of its carrier, $\tfrac12$ for the plane and $\tfrac14$ for the algebra; the determinants carry the exponent of their carrier, $1$ at the element size and $2$ at the regular size, because they are normalised at the identity.
 
 ## The Four Algebraic Norms on the Remarkable Subspaces
 

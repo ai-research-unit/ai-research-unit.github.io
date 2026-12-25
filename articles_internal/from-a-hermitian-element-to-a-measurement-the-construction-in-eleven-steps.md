@@ -32,7 +32,7 @@ Everything below uses the corpus's own letters. **The table is the whole of the 
 | the state | $\tilde{Ϛ}_\Psi$ | $\tfrac12(e_t+i\vec s_\Psi)$, $\lvert\vec s_\Psi\rvert\le1$ |
 | the state vector | $\tilde\Xi$ | an element of the module, the carrier of the flow |
 
-**Two identities make the table usable.** $\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$, and $\det\mathsf M_2(\tilde Q)=N(\tilde Q)$. **The factor $2$ in the trace is the dimension of the carrier and cancels in every ratio; there is no factor in the determinant.** Both are stated in [Norm and Pairing Conventions](../articles_physics/norm-and-pairing-conventions.html) and both are used below.
+**Two identities make the table usable.** $\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$, and $\det\mathsf M_2(\tilde Q)=N(\tilde Q)$. **The factor $2$ in the trace is the dimension of the carrier and cancels in every ratio; the determinant carries the exponent $1$ of the $2\times2$ image, the multiplicity of the carrier, and no dimension count.** Both are stated in [Norm and Pairing Conventions](../articles_physics/norm-and-pairing-conventions.html) and both are used below.
 
 **The two forms do two different jobs, and this is the crux of the whole construction.**
 

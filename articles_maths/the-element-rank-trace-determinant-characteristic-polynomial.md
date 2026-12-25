@@ -44,7 +44,7 @@ At $n=3$ the values are $0,5,8$ for $r=0,1,2$, and at $n=4$ they are $0,7,12,15$
 
 ## The Trace
 
-**The trace is linear, vanishes on commutators, and is the only such functional up to scale.** Linearity is clear, and
+**On $M_n$ the trace is linear, vanishes on commutators, and is the only such functional up to scale; a functional with the same rule on an algebra is a trace in the cyclic sense.** Linearity is clear, and
 
 $$
 \operatorname{tr}(AB)=\sum_{i,j}A_{ij}B_{ji}=\operatorname{tr}(BA)

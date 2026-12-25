@@ -99,7 +99,7 @@ $$
 $$
 confirming the second. The eigenvalues of $\mathsf{M}_2(\tilde Q)$ are $1.520333+0.407233i$ and $-0.120333-0.007233i$, whose product is $-0.18-0.06i$, as required.
 
-**Interpretation of the result.** The determinant of an element of the framework's algebra is the biquaternion norm, so a vanishing determinant — a zero divisor — is a vanishing norm, i.e. an element of the zero-divisor cone. In the material reading $Q_t=i r'_t$ the condition is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2=0$, the light cone of *Four-Vectors and the Interval*, so there the singular locus and the light cone are the same set. Over the whole algebra the identification is not literal: $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ has real solutions forming a six-real-dimensional set for general complex coefficients, strictly larger than the three-dimensional light cone, and the light cone is the material-sector section of the zero-divisor cone. The regular-representation determinant being the square is the algebraic statement that the left and right actions see the same norm; there is no separate "left determinant" and "right determinant".
+**Interpretation of the result.** The determinant of the element is the biquaternion norm, read on the $2\times2$ image, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$, so a vanishing determinant — a zero divisor — is a vanishing norm, i.e. an element of the zero-divisor cone. In the material reading $Q_t=i r'_t$ the condition is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2=0$, the light cone of *Four-Vectors and the Interval*, so there the singular locus and the light cone are the same set. Over the whole algebra the identification is not literal: $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ has real solutions forming a six-real-dimensional set for general complex coefficients, strictly larger than the three-dimensional light cone, and the light cone is the material-sector section of the zero-divisor cone. The regular-representation determinant being the square is the algebraic statement that the left and right actions see the same norm; there is no separate "left determinant" and "right determinant".
 
 ## The Determinant in the Gaussian Integral
 
@@ -217,7 +217,7 @@ the trace of the energy-momentum tensor being the conformal variation of the one
 ## What Is Established and What Is Interpretation
 
 **Established (algebra).**
-- The fundamental determinant of an element is the biquaternion norm, $\det\mathsf{M}_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\mathrm{Sc}(\tilde Q\tilde Q^{\natural})$; verified and proved.
+- The fundamental determinant, the biquaternion norm, is read on the $2\times2$ image, $\det\mathsf{M}_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\mathrm{Sc}(\tilde Q\tilde Q^{\natural})$; verified and proved.
 - Left and right multiplication by $\tilde Q$ on the algebra have equal determinant $\langle\tilde Q\rangle_{\natural}^2$; verified and proved.
 - A central operator's determinant on one minimal left ideal is the square of its single-complex-dimension value, $\det(\kappa e_t)|_{\text{ideal}}=\kappa^2$, and on the field's fibre, the algebra, the fourth power, $\kappa^4$; a non-central operator's determinant does not factor.
 

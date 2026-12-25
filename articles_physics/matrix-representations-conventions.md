@@ -1022,7 +1022,7 @@ which is the $a,b,c,d$ of §*The Two Tensor Factors*, and the reason the Pauli d
 
 **No frame is needed.** The isomorphism is a map of algebras and does not depend on a frame of $\mathbb{B}$. The four matrices above are the images of the units, not the entries of a matrix read in a basis, and no Peirce family enters. The frame enters only in the two $4\times4$ displays, which read operators on the algebra.
 
-**The trace is a cyclic functional, and the matrix trace is its standard carrier.** The Hermitian form is defined on the algebra and needs no matrix. In this presentation the carrier named in the sentence is the image, and the trace of the image is a reading of the Hermitian form, not a second pairing. The trace of the image is written out,
+**The trace is a cyclic functional, $\tau(xy)=\tau(yx)$, and the matrix trace is its standard carrier.** The Hermitian form is defined on the algebra and needs no matrix. In this presentation the carrier named in the sentence is the image, and the trace of the image is a reading of the Hermitian form, not a second pairing. The trace of the image is written out,
 $$
 \operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t .
 $$
